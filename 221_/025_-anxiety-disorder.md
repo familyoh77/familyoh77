@@ -205,6 +205,38 @@ _<mark style="color:$info;">저자 재구성 (참고 문헌 : Ferri's Clinical A
 ***
 
 ```mermaid
+flowchart TD
+    Start["불안·걱정으로 내원"] --> RF["즉각 조치가 필요한 위험징후?"]
+    RF -- "예" --> ER["안전 확보·<br/>응급 평가/이송"]
+    RF -- "아니오" --> Eval["<u>당일·조기 평가 필요성 확인</u><br/>• 병력·진찰·표적 검사"]
+    Eval --> Dx["<u>GAD-2/GAD-7 + 임상면담</u><br/>• 원인·동반질환·<br/>DSM-5-TR 확인"]
+    Dx --> Q["GAD 확진 후<br/>중등도 이상 증상 또는<br/>유의한 기능 손상?"]
+    Q -- "아니오" --> Low["심리교육·저강도 중재<br/>감별·추적 평가"]
+    Q -- "예" --> Tx["환자 선호에 따라 CBT 또는 SSRI/SNRI, 필요시 병행"]
+    Tx --> Review["<u>초기 안전성 추적</u><br/>• 4~6주 1차 반응 평가"]
+    Review --> R["증상·기능 개선?"]
+    R -- "충분" --> Keep["<u>관해 후 약물 ≥12개월 유지</u><br/>• 이후 개별 감량"]
+    R -- "부분/불충분" --> Opt["<u>진단·순응도·용량 재평가</u><br/>• 증량·CBT 추가 또는 교체"]
+    Opt --> Trial["치료용량에서 <br/>8~12주까지 평가"]
+    Trial --> Resist["2가지 이상 충분한 치료에<br/>충분한 반응?"]
+    Resist -- "아니오" --> Ref["정신건강의학과 <br/>의뢰"]
+    Resist -- "예" --> Plan["현재 반응에 맞춰 <br/>치료·추적"]
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef question fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#ffdddd,stroke:#d32f2f,stroke-width:2px
+classDef plain fill:#ECECFF,stroke:#9370DB
+class Eval,Dx,Review,Opt,Trial plain
+
+    classDef treatment fill:#e3f2fd,stroke:#64b5f6
+    class Start start
+    class RF,Q,R,Resist question
+    class ER emergency
+    class Tx,Keep treatment
+classDef followup fill:#d0e8ff,stroke:#1a6abf
+class Low,Plan followup
+classDef caution fill:#fdebd0,stroke:#e67e22
+class Ref caution
+
 ```
 
 <p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : NICE CG113; KMAP-GAD 2024)</mark></em></p>
@@ -284,28 +316,28 @@ _<mark style="color:$info;">저자 재구성 (참고 문헌 : Ferri's Clinical A
 * 금연, 금주 : 술로 문제를 해결하게 해서는 안 됨
 * 피해야 할 것 : 에너지음료, pseudoephedrine(코감기약), 대마(불안 악화 가능), 고용량 카페인 음료
 * 신체 활동, 이완 요법 : 규칙적 운동을 권장. 요가, 태극권, 기공, 명상은 보조적으로 고려할 수 있으나 연구의 이질성이 크고 근거 확실성은 제한적
-* 디지털 중재 : 인터넷·앱 기반 CBT는 접근성을 보완하는 보조 수단으로 활용할 수 있으나 제품별 임상 근거, 규제기관 허가 대상·사용조건과 국내 허가·급여 여부를 확인
-  * 대면 평가와 필요한 치료를 대체하지 않음
+* 디지털 중재 : 인터넷·앱 기반 CBT는 접근성을 보완하는 보조 수단으로 활용할 수 있으나 제품별 임상 근거, 규제기관 허가 대상·사용조건과 국내 허가·급여 여부를 확인; 대면 평가와 필요한 치료를 대체하지 않음
+  * [엥자이랙스](https://anzeilax.com) : 식약처 품목허가를 획득한 디지털 치료기기(DTx); 의료기관에서 의사의 진료를 받고 처방전(처방 코드)을 발급받아 사용
 * 허브(근거 부족) : St. John's wort(서양고추나물), 시계풀(passionflower), 쥐오줌풀(valerian)
   * St. John's wort는 SSRI/SNRI와 병용 시 세로토닌 증후군 위험, CYP3A4 유도로 다른 약물 효과 감소 가능 - 복용 여부를 반드시 확인
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
-### <mark style="color:orange;">치료 timeline</mark>
+#### <mark style="color:$primary;">치료 timeline</mark>
 
-1. 0\~2주 : 초기 불안 일시 악화 가능; 환자에게 사전 안내
-   * 저용량으로 시작
-   * 1차 선택 : SSRI/SNRI
-2. 2\~4주 : 수면·신체 증상부터 부분 반응 시작
-   * 항우울제의 부분 효과는 2\~4주부터 나타날 수 있음
-3. 4\~6주 : 1차 반응 평가 시점
-   * 충분한 반응은 보통 4\~6주 이상 걸림
-4. 8\~12주 : 충분한 치료 용량에서 최종 반응 판정 시점
-5. 3\~6개월 : 관해(remission) 도달 목표
-   * 관해까지는 수개월이 필요할 수 있음
-6. 치료 유지 기간 : 효과가 있으면 재발 방지를 위해 관해 후 최소 12개월 유지
-   * 재발력·잔여 증상·중증 동반질환이 있으면 2년 이상을 개별적으로 고려
-   * 약제 중단 시 tapering 하며(갑자기 중단하지 않음) 증상 재발, 약물 금단 증상 등 모니터링
+* 0\~2주 : 초기 불안 일시 악화 가능; 환자에게 사전 안내
+  * 저용량으로 시작
+  * 1차 선택 : SSRI/SNRI
+* 2\~4주 : 수면·신체 증상부터 부분 반응 시작
+  * 항우울제의 부분 효과는 2\~4주부터 나타날 수 있음
+* 4\~6주 : 1차 반응 평가 시점
+  * 충분한 반응은 보통 4\~6주 이상 걸림
+* 8\~12주 : 충분한 치료 용량에서 최종 반응 판정 시점
+* 3\~6개월 : 관해(remission) 도달 목표
+  * 관해까지는 수개월이 필요할 수 있음
+* 치료 유지 기간 : 효과가 있으면 재발 방지를 위해 관해 후 최소 12개월 유지
+  * 재발력·잔여 증상·중증 동반질환이 있으면 2년 이상을 개별적으로 고려
+  * 약제 중단 시 tapering 하며(갑자기 중단하지 않음) 증상 재발, 약물 금단 증상 등 모니터링
 
 <mark style="color:cyan;">**추적 관찰**</mark>
 
@@ -318,7 +350,8 @@ _<mark style="color:$info;">저자 재구성 (참고 문헌 : Ferri's Clinical A
 
 ### <mark style="color:orange;">초기 약물치료 전략</mark>
 
-* 근거 기반 1차 약물은 SSRI 또는 SNRI. 저용량으로 시작하여 1\~2주 내 최소 유효용량으로 증량
+* 근거 기반 1차 약물은 SSRI 또는 SNRI
+  * 저용량으로 시작하여 1\~2주 내 최소 유효용량으로 증량
   * 치료 시작 후 4\~6주 시점에 1차 반응 평가, 부분 반응 시 1\~2주 간격으로 추가 증량
   * 충분한 용량에서 8\~12주까지 반응을 판정
   * <mark style="background-color:yellow;">SSRI/SNRI 시작 전 과거 조증·경조증, 수면욕 감소, 과대감·충동적 행동, 항우울제 유발 활성화와 양극성장애 가족력을 확인</mark>
@@ -326,9 +359,9 @@ _<mark style="color:$info;">저자 재구성 (참고 문헌 : Ferri's Clinical A
 * 급성 불안·불면·초기 초조감이 심하면 BZD를 단기간 병용할 수 있으나, 의존·낙상·인지저하·운전 위험을 평가하고 가능한 한 짧게 사용
 
 {% hint style="info" %}
-**한국형 범불안장애 약물치료지침 2024 (KMAP-GAD 2024, 대한불안의학회) 국내 전문가 합의** : 국내 전문가 설문에서는 초기 치료로 항우울제+항불안제 병용이 최우선 치료, 항우울제 단독이 다음 1차 선택이었음. 여기서 항불안제에는 BZD와 azapirone(buspirone 등)이 모두 포함됨.
+**한국형 범불안장애 약물치료지침 2024** (KMAP-GAD 2024, 대한불안의학회) 국내 전문가 합의 : 국내 전문가 설문에서는 초기 치료로 **항우울제+항불안제 병용**이 최우선 치료, 항우울제 단독이 다음 1차 선택이었음. 여기서 항불안제에는 BZD와 azapirone(buspirone 등)이 모두 포함됨.
 
-NICE 등 다수의 국제 근거기반 지침과 일차의료 리뷰 <mark style="color:$info;">\[JAMA Intern Med 2026]</mark>는 SSRI/SNRI 또는 CBT 단독을 우선 권고하며 BZD를 권고하지 않으므로, 환자별 위험·선호와 총 약물 노출을 함께 고려.
+**국제 근거기반 지침**(NICE 등)과 일차의료 리뷰 <mark style="color:$info;">\[JAMA Intern Med 2026]</mark>는 SSRI/SNRI 또는 CBT 단독을 우선 권고하며 BZD를 권고하지 않으므로, 환자별 위험·선호와 총 약물 노출을 함께 고려.
 
 BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지속사용 등으로 응답이 분산되어 합의된 권장기간으로 볼 수 없음.
 {% endhint %}
@@ -375,9 +408,9 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 
 ### <mark style="color:orange;">약물 종류</mark>
 
-#### [<mark style="color:$primary;">세로토닌계 항우울제(SSRI/SNRI 등)</mark>](../231_/213_-antidepressants-and-anxiolytics.md)
+#### <mark style="color:$primary;">세로토닌계 항우울제(SSRI/SNRI 등)</mark>
 
-* SSRIs 사이의 효과 차이는 입증되지 않음(개인차는 있음)
+* SSRIs 사이의 효과 차이는 입증되지 않음(개인차는 있음) (☞ [항우울제](../231_/213_-antidepressants-and-anxiolytics.md#ssri))
 * 저용량으로 시작 → 내약성을 확인하면서 1\~2주 내 최소 유효용량으로 증량 → 치료용량에서 4\~6주 시점에 1차 반응 평가; 부분 반응이면 1\~2주 간격으로 추가 증량
 * 부작용 : 위장 장애(예: 구역, 설사), 불면, 과민, 체중↑, 혈압↑(venlafaxine)
 * 자살 위험 모니터링 : 24세 이하(25세 미만)의 소아·청소년·젊은 성인은 투여 초기와 용량 변경 시 자살사고·행동 악화 여부를 면밀히 <mark style="background-color:red;">확인</mark>
@@ -387,7 +420,8 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
   * 저용량 시작 및 환자 사전 설명으로 예방
 * 성기능 장애 : 발생률 30\~50%
   * 주요 증상 - 성욕 저하, 불감증, 사정 지연
-  * 대책 : 증상 조절을 유지할 수 있는 범위에서 용량 감량 또는 약제 변경을 고려. <mark style="background-color:red;">vortioxetine</mark>·bupropion은 우울증에서 성기능 부작용을 줄이기 위한 대안이지만 GAD 치료 근거가 충분하지 않으므로 GAD 조절 상태와 별도 치료 계획 없이 단독 전환하지 않음
+  * 대책 : 증상 조절을 유지할 수 있는 범위에서 용량 감량 또는 약제 변경을 고려
+    * <mark style="background-color:red;">vortioxetine</mark>·bupropion은 우울증에서 성기능 부작용을 줄이기 위한 대안이지만 GAD 치료 근거가 충분하지 않으므로 GAD 조절 상태와 별도 치료 계획 없이 단독 전환하지 않음
     * buspirone 병용도 SSRI 유발 성기능 부작용 완화에 도움될 수 있음
 * GI 출혈 : 혈소판 세로토닌 고갈로 NSAID·aspirin·항혈소판제·항응고제 병용 시 위장관 출혈 위험 증가
   * 대책 : 고위험군에서 PPI 병용 고려
@@ -404,7 +438,6 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 * 고령자 : SSRI/SNRI 투여 시 저나트륨혈증(SIADH) 위험을 고려하여 고위험군에서 기저 및 투약 초기 전해질 확인
   * <mark style="background-color:red;">duloxetine</mark>은 고령이라는 이유만으로 일률적으로 회피하는 약물은 아님
     * <mark style="background-color:red;">투여 금기 : 간질환, CrCl ＜30 ㎖/min의 중증 신장애·투석이 필요한 말기 신질환, 조절되지 않는 고혈압·협우각 녹내장, MAOI 병용, 강력한 CYP1A2 억제제(예: fluvoxamine) 병용</mark>
-* 기존 듀미록스 50·100 ㎎은 2022년 공급 중단 공지가 있어 현재 처방 선택표에서 제외함. Fluvoxamine의 해외 사용·기존 처방을 확인할 때에는 상호작용에 유의
 * <mark style="background-color:red;">fluvoxamine</mark> : CYP1A2·CYP2C19·CYP3A4 억제 작용이 있어 diazepam 등 이 경로로 대사되는 benzodiazepine과 병용 시 혈중농도 상승 위험
   * tizanidine(근이완제)·pimozide·thioridazine·ramelteon 병용 금기(미국 제품정보 기준)
 * 임신·수유 : 임신 후기 노출 시 신생아 적응증후군과 PPHN 가능성을 고려하되 절대위험, 치료하지 않은 중증 불안·우울의 위험, 기존 치료반응과 수유 계획을 함께 평가
@@ -437,8 +470,8 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 
 #### <mark style="color:$primary;">Agomelatine</mark>
 
-* 현행 [<mark style="color:blue;">아고틴</mark>](https://health.kr/drug/2024122700008)은 주요우울증·범불안장애 적응증이 있음. SSRI/SNRI의 일반적 1차 선택과 구분하여, 불내성·반응 불충분 시 대안으로 개별 고려
-* 25 ㎎ qd 취침 시, GAD에서는 4주 후에도 개선이 없으면 이익·위험을 평가하여 최대 50 ㎎ qd로 증량 <mark style="color:blue;">\[아고틴]</mark>
+* 현행 <mark style="color:blue;">아고틴</mark>은 주요우울증·범불안장애 적응증이 있음. SSRI/SNRI의 일반적 1차 선택과 구분하여, 불내성·반응 불충분 시 대안으로 개별 고려
+* 25 ㎎ qd 취침 시, GAD에서는 4주 후에도 개선이 없으면 이익·위험을 평가하여 최대 50 ㎎ qd로 증량 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아고틴</mark>](https://health.kr/drug/2024122700008)<mark style="color:blue;">]</mark>
 * 치료 전 및 약 3·6·12·24주에 간기능검사; 증량 시 같은 일정으로 반복. ALT/AST ＞정상 상한의 3배이면 시작하지 않거나 중단
 * 간장애·활동성 간질환, fluvoxamine·ciprofloxacin 병용은 금기. GAD에서는 65세 이상에게 투여하지 않음(우울증 적응증의 75세 이상 제한과 구분). 세부 사항은 [우울증](027_-depression.md#agomelatine) 참조
 
@@ -475,9 +508,11 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 * 투여 방식 : PRN과 단기 scheduled 투여 모두 장단점이 있으므로 증상 양상과 총 노출을 고려하고, 최소 유효용량·최단기간 사용
 * opioid, gabapentinoid 및 그 밖의 중추신경억제제 병용 시 과도한 진정·호흡 억제 위험 증가 (특히 고령, COPD 환자)
 * 고령에서는 진정·인지저하·섬망·낙상 등의 위험으로 감량 투여 (특히 long-acting 제제 주의)
-* 수주 이상 규칙적으로 사용했거나 신체의존 가능성이 있으면 갑자기 중단하지 않음. 일반적으로 초기 5\~10% 감량을 2\~4주 간격으로 고려하고 2주에 25%를 넘지 않도록 하되, 복용기간·용량·금단증상에 따라 개별화하도록 권고 <mark style="color:$info;">\[ASAM 2025]</mark>
+* 수주 이상 규칙적으로 사용했거나 신체의존 가능성이 있으면 갑자기 중단하지 않음
+  * 일반적으로 초기 5\~10% 감량을 2\~4주 간격으로 고려하고 2주에 25%를 넘지 않도록 하되, 복용기간·용량·금단증상에 따라 개별화하도록 권고 <mark style="color:$info;">\[ASAM 2025]</mark>
   * 장시간 작용 약제(clonazepam, diazepam 등)로 전환할 수 있으나 일률적으로 선호하지 않으며 간기능·병용약을 고려. 고령자에서는 장시간형 전환이 오히려 부적절할 수 있음
-* 역설적 탈억제(Paradoxical disinhibition) : 드물게 고령자, 기질적 뇌질환(치매·뇌손상) 환자, 소아에서 BZD 복용 후 오히려 불안·흥분·공격성이 심해지는 반응이 나타날 수 있음. 이 경우 추가 투여를 보류하고 즉시 평가. 다만 수주 이상 규칙적으로 복용한 환자는 금단 위험을 고려하여 갑자기 중단하지 말고 개별화된 속도로 감량
+* 역설적 탈억제(Paradoxical disinhibition) : 드물게 고령자, 기질적 뇌질환(치매·뇌손상) 환자, 소아에서 BZD 복용 후 오히려 불안·흥분·공격성이 심해지는 반응이 나타날 수 있음. 이 경우 추가 투여를 보류하고 즉시 평가.
+  * 수주 이상 규칙적으로 복용한 환자는 금단 위험을 고려하여 갑자기 중단하지 말고 개별화된 속도로 감량
 
 <table><thead><tr><th width="251.52630615234375">성분명 [상품명]</th><th width="130.15789794921875" align="center">통상 용량 (㎎/d)</th><th width="129.8076171875" align="center">반감기 (hr)¹⁾</th></tr></thead><tbody><tr><td>alprazolam <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB0920"><mark style="color:blue;">자낙스</mark></a><mark style="color:blue;">]</mark></td><td align="center">0.25~4</td><td align="center">11~15</td></tr><tr><td>lorazepam <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB0915"><mark style="color:blue;">아티반</mark></a><mark style="color:blue;">]</mark></td><td align="center">0.5~6</td><td align="center">10~14</td></tr><tr><td>bromazepam <mark style="color:blue;">[브로마제팜]</mark></td><td align="center">3~18</td><td align="center">10~20</td></tr><tr><td>clonazepam²⁾ <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB1153"><mark style="color:blue;">리보트릴</mark></a><mark style="color:blue;">]</mark></td><td align="center">0.5~4</td><td align="center">18~50</td></tr><tr><td>chlordiazepoxide <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB1149"><mark style="color:blue;">리버티</mark></a><mark style="color:blue;">]</mark></td><td align="center">15~100</td><td align="center">24~48</td></tr><tr><td>diazepam <mark style="color:blue;">[디아제팜]</mark></td><td align="center">4~40</td><td align="center">20~50</td></tr></tbody></table>
 
@@ -500,14 +535,16 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 * 진정 작용으로 수면 장애 동반 시 유리
 * 주의 : 졸음, 입마름, 요저류, 낙상; 고령자에서는 Beers Criteria상 회피 권고
   * QT 연장·torsades 위험이 있으므로 기존 QT 연장, 유의한 서맥·심혈관질환·전해질 이상 또는 QT 연장 약물 병용 시 피함
-* 정신과 영역 : 1일 50 ㎎ 분할 투여, 최대 100 ㎎/d. 고령자는 가급적 피하고, 불가피하면 성인 용량의 절반으로 시작하여 최대 50 ㎎/d. 최소 유효용량을 최단기간 사용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아디팜</mark>](https://health.kr/drug/A11AFFFFF0070)<mark style="color:blue;">]</mark>
+* 정신과 영역 용량: 1일 50 ㎎ 분할 투여, 최대 100 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아디팜</mark>](https://health.kr/drug/A11AFFFFF0070)<mark style="color:blue;">]</mark>&#x20;
+* 고령자는 가급적 피하고, 불가피하면 성인 용량의 절반으로 시작하여 최대 50 ㎎/d. 최소 유효용량을 최단기간 사용
 
 #### <mark style="color:$primary;">β-차단제</mark>
 
 * 발한, 심박수 증가 등 불안에 따른 증상 억제 효과; 불안 자체에는 효과 없음
 * 금기·주의 : 천식·중증 COPD(비선택성 제제), 서맥·방실차단, 비대상성 심부전
   * 당뇨병 환자에서 저혈당 증상 은폐 가능
-* propranolol : 10\~40 ㎎ PRN (상황불안·performance anxiety 기준; <mark style="background-color:red;">GAD·상황불안 모두</mark> 허가 외 사용이며 고용량 사용은 근거 제한적) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">인데놀</mark>](https://health.kr/drug/A11ABBBBB0903)<mark style="color:blue;">]</mark>
+* propranolol : 10\~40 ㎎ PRN (상황불안·performance anxiety 기준 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">인데놀</mark>](https://health.kr/drug/A11ABBBBB0903)<mark style="color:blue;">]</mark>
+  * <mark style="background-color:red;">GAD·상황불안 모두</mark> 허가 외 사용이며 고용량 사용은 근거 제한적)
 
 #### <mark style="color:$primary;">환자 유형별 약제 선택</mark>
 
