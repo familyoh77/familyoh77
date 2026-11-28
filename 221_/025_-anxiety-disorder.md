@@ -159,7 +159,7 @@
   * 교감신경흥분제/기관지확장제 : β2-작용제, pseudoephedrine, theophylline
   * 호르몬·대사성 : corticosteroid, levothyroxine 과량
   * 활성화 작용이 있는 항우울제 : bupropion
-  * 금단 : cannabis·니코틴·카페인 금단(불안 악화 가능)
+  * 금단 : 대마·니코틴·카페인 금단(불안 악화 가능)
 * 약물 유발 정좌불능(akathisia) : 항정신병약, metoclopramide 등이 원인이 될 수 있으며 불안·초조로 오인되기 쉬움
 * 다른 정신 질환 : 우울증, 공황장애, 양극성장애, 강박장애, 외상후스트레스장애, 신체증상장애, 질병불안장애, 조현병, 망상장애
   * DSM-5-TR에서 강박장애와 외상후스트레스장애는 불안장애와 별도 범주이지만 증상이 중첩될 수 있어 감별 필요
@@ -211,32 +211,30 @@ flowchart TD
     RF -- "아니오" --> Eval["<u>당일·조기 평가 필요성 확인</u><br/>• 병력·진찰·표적 검사"]
     Eval --> Dx["<u>GAD-2/GAD-7 + 임상면담</u><br/>• 원인·동반질환·<br/>DSM-5-TR 확인"]
     Dx --> Q["GAD 확진 후<br/>중등도 이상 증상 또는<br/>유의한 기능 손상?"]
-    Q -- "아니오" --> Low["심리교육·저강도 중재<br/>감별·추적 평가"]
-    Q -- "예" --> Tx["환자 선호에 따라 CBT 또는 SSRI/SNRI, 필요시 병행"]
+    Q -- "없음" --> Low["심리교육·저강도 중재<br/>감별·추적 평가"]
+    Q -- "있음" --> Tx["환자 선호에 따라 CBT 또는 SSRI/SNRI, 필요시 병행"]
     Tx --> Review["<u>초기 안전성 추적</u><br/>• 4~6주 1차 반응 평가"]
     Review --> R["증상·기능 개선?"]
     R -- "충분" --> Keep["<u>관해 후 약물 ≥12개월 유지</u><br/>• 이후 개별 감량"]
     R -- "부분/불충분" --> Opt["<u>진단·순응도·용량 재평가</u><br/>• 증량·CBT 추가 또는 교체"]
     Opt --> Trial["치료용량에서 <br/>8~12주까지 평가"]
-    Trial --> Resist["2가지 이상 충분한 치료에<br/>충분한 반응?"]
-    Resist -- "아니오" --> Ref["정신건강의학과 <br/>의뢰"]
+    Trial --> Resist["2가지 이상 치료에<br/>충분한 반응?"]
     Resist -- "예" --> Plan["현재 반응에 맞춰 <br/>치료·추적"]
+    Resist -- "아니오" --> Ref["정신건강의학과 <br/>의뢰"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef question fill:#fff9c4,stroke:#ffe082
     classDef emergency fill:#ffdddd,stroke:#d32f2f,stroke-width:2px
-classDef plain fill:#ECECFF,stroke:#9370DB
-class Eval,Dx,Review,Opt,Trial plain
-
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    class Eval,Dx,Review,Opt,Trial plain
     classDef treatment fill:#e3f2fd,stroke:#64b5f6
     class Start start
     class RF,Q,R,Resist question
     class ER emergency
     class Tx,Keep treatment
-classDef followup fill:#d0e8ff,stroke:#1a6abf
-class Low,Plan followup
-classDef caution fill:#fdebd0,stroke:#e67e22
-class Ref caution
-
+    classDef followup fill:#d0e8ff,stroke:#1a6abf
+    class Low,Plan followup
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    class Ref caution
 ```
 
 <p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : NICE CG113; KMAP-GAD 2024)</mark></em></p>
@@ -262,7 +260,7 @@ class Ref caution
   * <mark style="background-color:yellow;">통상 진료보다 반응·관해를 개선시킴</mark>
 
 {% hint style="info" %}
-**Measurement-based care** : 치료 중 정기적으로 GAD-7과 기능 수준을 함께 측정하여 경과를 추적. 치료 강화·유지·감량은 한 번의 점수로 자동 결정하지 않고 증상 변화, 기능 손상, 자살 위험, 동반질환, 부작용, 환자 선호, 재발력을 함께 판단 (☞ GAD-7 해석 원칙)
+**Measurement-based care** : 치료 중 정기적으로 GAD-7과 기능 수준을 함께 측정하여 경과를 추적. 치료 강화·유지·감량은 한 번의 점수로 자동 결정하지 않고 증상 변화, 기능 손상, 자살 위험, 동반질환, 부작용, 환자 선호, 재발력을 함께 판단 (☞ [GAD-7 해석 원칙](025_-anxiety-disorder.md#generalized-anxiety-disorder-7-item-gad-7))
 {% endhint %}
 
 #### <mark style="color:$primary;">일차 진료 단계별 접근 Step</mark>
@@ -317,7 +315,7 @@ class Ref caution
 * 피해야 할 것 : 에너지음료, pseudoephedrine(코감기약), 대마(불안 악화 가능), 고용량 카페인 음료
 * 신체 활동, 이완 요법 : 규칙적 운동을 권장. 요가, 태극권, 기공, 명상은 보조적으로 고려할 수 있으나 연구의 이질성이 크고 근거 확실성은 제한적
 * 디지털 중재 : 인터넷·앱 기반 CBT는 접근성을 보완하는 보조 수단으로 활용할 수 있으나 제품별 임상 근거, 규제기관 허가 대상·사용조건과 국내 허가·급여 여부를 확인; 대면 평가와 필요한 치료를 대체하지 않음
-  * [엥자이랙스](https://anzeilax.com) : 식약처 품목허가를 획득한 디지털 치료기기(DTx); 의료기관에서 의사의 진료를 받고 처방전(처방 코드)을 발급받아 사용
+  * [엥자이랙스](https://anzeilax.com) : 수용전념치료(ACT) 기반 디지털 치료기기(DTx)로, 범불안장애 처방약을 복용 중인 환자의 불안 증상 개선(약물치료 보조) 목적으로 식약처 허가; 의사의 처방(처방 코드)을 받아 사용
 * 허브(근거 부족) : St. John's wort(서양고추나물), 시계풀(passionflower), 쥐오줌풀(valerian)
   * St. John's wort는 SSRI/SNRI와 병용 시 세로토닌 증후군 위험, CYP3A4 유도로 다른 약물 효과 감소 가능 - 복용 여부를 반드시 확인
 
@@ -511,7 +509,7 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 * 수주 이상 규칙적으로 사용했거나 신체의존 가능성이 있으면 갑자기 중단하지 않음
   * 일반적으로 초기 5\~10% 감량을 2\~4주 간격으로 고려하고 2주에 25%를 넘지 않도록 하되, 복용기간·용량·금단증상에 따라 개별화하도록 권고 <mark style="color:$info;">\[ASAM 2025]</mark>
   * 장시간 작용 약제(clonazepam, diazepam 등)로 전환할 수 있으나 일률적으로 선호하지 않으며 간기능·병용약을 고려. 고령자에서는 장시간형 전환이 오히려 부적절할 수 있음
-* 역설적 탈억제(Paradoxical disinhibition) : 드물게 고령자, 기질적 뇌질환(치매·뇌손상) 환자, 소아에서 BZD 복용 후 오히려 불안·흥분·공격성이 심해지는 반응이 나타날 수 있음. 이 경우 추가 투여를 보류하고 즉시 평가.
+* 역설적 탈억제(Paradoxical disinhibition) : 드물게 고령자, 기질적 뇌질환(치매·뇌손상) 환자, 소아에서 BZD 복용 후 오히려 불안·흥분·공격성이 심해지는 반응이 나타날 수 있음. 이 경우 추가 투여를 보류하고 즉시 평가
   * 수주 이상 규칙적으로 복용한 환자는 금단 위험을 고려하여 갑자기 중단하지 말고 개별화된 속도로 감량
 
 <table><thead><tr><th width="251.52630615234375">성분명 [상품명]</th><th width="130.15789794921875" align="center">통상 용량 (㎎/d)</th><th width="129.8076171875" align="center">반감기 (hr)¹⁾</th></tr></thead><tbody><tr><td>alprazolam <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB0920"><mark style="color:blue;">자낙스</mark></a><mark style="color:blue;">]</mark></td><td align="center">0.25~4</td><td align="center">11~15</td></tr><tr><td>lorazepam <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB0915"><mark style="color:blue;">아티반</mark></a><mark style="color:blue;">]</mark></td><td align="center">0.5~6</td><td align="center">10~14</td></tr><tr><td>bromazepam <mark style="color:blue;">[브로마제팜]</mark></td><td align="center">3~18</td><td align="center">10~20</td></tr><tr><td>clonazepam²⁾ <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB1153"><mark style="color:blue;">리보트릴</mark></a><mark style="color:blue;">]</mark></td><td align="center">0.5~4</td><td align="center">18~50</td></tr><tr><td>chlordiazepoxide <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB1149"><mark style="color:blue;">리버티</mark></a><mark style="color:blue;">]</mark></td><td align="center">15~100</td><td align="center">24~48</td></tr><tr><td>diazepam <mark style="color:blue;">[디아제팜]</mark></td><td align="center">4~40</td><td align="center">20~50</td></tr></tbody></table>
@@ -535,7 +533,7 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 * 진정 작용으로 수면 장애 동반 시 유리
 * 주의 : 졸음, 입마름, 요저류, 낙상; 고령자에서는 Beers Criteria상 회피 권고
   * QT 연장·torsades 위험이 있으므로 기존 QT 연장, 유의한 서맥·심혈관질환·전해질 이상 또는 QT 연장 약물 병용 시 피함
-* 정신과 영역 용량: 1일 50 ㎎ 분할 투여, 최대 100 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아디팜</mark>](https://health.kr/drug/A11AFFFFF0070)<mark style="color:blue;">]</mark>&#x20;
+* 정신과 영역 용량 : 1일 50 ㎎ 분할 투여, 최대 100 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아디팜</mark>](https://health.kr/drug/A11AFFFFF0070)<mark style="color:blue;">]</mark>
 * 고령자는 가급적 피하고, 불가피하면 성인 용량의 절반으로 시작하여 최대 50 ㎎/d. 최소 유효용량을 최단기간 사용
 
 #### <mark style="color:$primary;">β-차단제</mark>
@@ -543,8 +541,8 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 * 발한, 심박수 증가 등 불안에 따른 증상 억제 효과; 불안 자체에는 효과 없음
 * 금기·주의 : 천식·중증 COPD(비선택성 제제), 서맥·방실차단, 비대상성 심부전
   * 당뇨병 환자에서 저혈당 증상 은폐 가능
-* propranolol : 10\~40 ㎎ PRN (상황불안·performance anxiety 기준 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">인데놀</mark>](https://health.kr/drug/A11ABBBBB0903)<mark style="color:blue;">]</mark>
-  * <mark style="background-color:red;">GAD·상황불안 모두</mark> 허가 외 사용이며 고용량 사용은 근거 제한적)
+* propranolol : 10\~40 ㎎ PRN(상황불안·performance anxiety 기준) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">인데놀</mark>](https://health.kr/drug/A11ABBBBB0903)<mark style="color:blue;">]</mark>
+  * GAD·상황불안 모두 허가 외 사용이며 고용량 사용은 근거 제한적
 
 #### <mark style="color:$primary;">환자 유형별 약제 선택</mark>
 
