@@ -118,7 +118,7 @@
 
     ⑤ 너무 안절부절못해서 가만히 있기 힘들다. ⑥ 쉽게 짜증이 나거나 쉽게 화를 내게 된다.
 
-    ⑦ 마치 끔찍한 일이 생길 것 같은 두려움을 느낀다.  (☞  서울시교육청 [서울 위플](https://weepl.sen.go.kr/heartTest/gad7rTest.do))
+    ⑦ 마치 끔찍한 일이 생길 것 같은 두려움을 느낀다. (☞ 서울시교육청 [서울 위플](https://weepl.sen.go.kr/heartTest/gad7rTest.do))
 * 배점 : 전혀 없음 = 0점, 수일 = 1점, 절반 이상 = 2점, 거의 매일 = 3점
 * 판정 : 0\~4점 = minimal, 5\~9점 = mild, 10\~14점 = moderate, 15\~21점 = severe
   * 10점 이상 : GAD 민감도 89%, 특이도 82% <mark style="color:$info;">\[Arch Intern Med 2006]</mark>; USPSTF 근거 검토의 통합 결과는 민감도 79%, 특이도 89% <mark style="color:$info;">\[JAMA 2023]</mark>
@@ -142,7 +142,7 @@
 * 총점은 16\~80점
   * 원판의 1·3·8·10·11번은 역채점(1↔5점, 2↔4점)하되, 사용 중인 검증 한국어판의 문항 순서와 채점지침을 반드시 확인
 * cutoff와 의미 있는 변화량은 연구 대상 집단에 따라 다르므로 특정 점수만으로 GAD를 확진하거나 사회불안장애와 감별하지 않음
-* ☞  서울시교육청 [서울 위플](https://weepl.sen.go.kr/heartTest/pwsqckTest.do)
+* ☞ 서울시교육청 [서울 위플](https://weepl.sen.go.kr/heartTest/pwsqckTest.do)
 
 ### <mark style="color:orange;">검사</mark>
 
@@ -215,7 +215,8 @@ _<mark style="color:$info;">저자 재구성 (참고 문헌 : Ferri's Clinical A
 
 ### <mark style="color:orange;">치료 방침</mark>
 
-* GAD는 SSRI/SNRI와 인지행동요법(CBT)이 모두 효과적인 1차 치료이며, 환자 선호·중증도·접근성을 고려하여 단독 또는 병행하고 measurement-based follow-up을 시행
+* GAD에 대하여 SSRI/SNRI와 인지행동요법(CBT)이 모두 효과적인 1차 치료 방법임
+  * 환자 선호·중증도·접근성을 고려하여 단독 또는 병행하고 measurement-based follow-up을 시행
 * <mark style="background-color:yellow;">GAD로 진단되면 조기에 치료 시작</mark>
 * <mark style="background-color:yellow;">단계적 접근</mark>
   * <mark style="background-color:yellow;">경도 증상 : 낮은 강도의 심리적 중재(개별 또는 그룹)</mark>
@@ -226,10 +227,10 @@ _<mark style="color:$info;">저자 재구성 (참고 문헌 : Ferri's Clinical A
 * 공유의사결정(shared decision-making) : 약물·정신치료·병행 중 환자의 선호를 적극 반영
   * 환자가 선호하는 치료를 받을 때 치료 만족도·순응도·예후가 더 좋음
 * <mark style="background-color:yellow;">통합협력진료(Collaborative Care Management) : 가능한 기관에서는 일차진료의사, care manager와 정신건강의학과 자문이 측정기반 추적과 치료 조정을 함께하는 모델을 고려</mark>
-  * <mark style="background-color:yellow;">통상 진료보다 반응·관해를 개선</mark>
+  * <mark style="background-color:yellow;">통상 진료보다 반응·관해를 개선시킴</mark>
 
 {% hint style="info" %}
-**Measurement-based care - GAD-7 점수만으로 치료를 결정하지 않음** : 정기적으로 GAD-7과 기능 수준을 함께 측정하여 경과를 추적. 5·10·15점은 중증도 구간이고 10점 이상은 추가 진단 평가가 필요한 선별 기준이지만, 치료 시작·강화·유지·감량을 한 번의 점수로 자동 결정하지 않음. 증상 변화, 기능 손상, 자살 위험, 동반질환, 부작용, 환자 선호, 재발력과 관해 후 유지 기간을 함께 판단
+**Measurement-based care** : 치료 중 정기적으로 GAD-7과 기능 수준을 함께 측정하여 경과를 추적. 치료 강화·유지·감량은 한 번의 점수로 자동 결정하지 않고 증상 변화, 기능 손상, 자살 위험, 동반질환, 부작용, 환자 선호, 재발력을 함께 판단 (☞ GAD-7 해석 원칙)
 {% endhint %}
 
 #### <mark style="color:$primary;">일차 진료 단계별 접근 Step</mark>
@@ -281,7 +282,7 @@ _<mark style="color:$info;">저자 재구성 (참고 문헌 : Ferri's Clinical A
 * 카페인 : 용량 의존적으로 불안을 유발하며 민감한 사람은 저용량에서도 악화 가능
   * 성인 일일 상한 400 ㎎은 안전 기준이며 불안 역치가 아님
 * 금연, 금주 : 술로 문제를 해결하게 해서는 안 됨
-* 피해야 할 것(Avoid list) : 에너지음료, pseudoephedrine(코감기약), cannabis(불안 악화 가능), 고용량 카페인 음료
+* 피해야 할 것 : 에너지음료, pseudoephedrine(코감기약), 대마(불안 악화 가능), 고용량 카페인 음료
 * 신체 활동, 이완 요법 : 규칙적 운동을 권장. 요가, 태극권, 기공, 명상은 보조적으로 고려할 수 있으나 연구의 이질성이 크고 근거 확실성은 제한적
 * 디지털 중재 : 인터넷·앱 기반 CBT는 접근성을 보완하는 보조 수단으로 활용할 수 있으나 제품별 임상 근거, 규제기관 허가 대상·사용조건과 국내 허가·급여 여부를 확인
   * 대면 평가와 필요한 치료를 대체하지 않음
