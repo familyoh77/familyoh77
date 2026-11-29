@@ -272,7 +272,8 @@ class B2,N,Q caution;
   * 중증 근무력증에서는 금기
   * 드물게 쇼크·아나필락시스 및 중증피부반응 가능
 * tizanidine : 허가 용법은 1회 1\~2 ㎎, 1일 3회 식후 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">솝튼</mark>](https://www.health.kr/drug/2011091400003)<mark style="color:blue;">]</mark>
-  * 졸음·저혈압·서맥·간기능 이상이 나타날 수 있으므로 투여 중 발생 여부를 관찰
+  * 졸음·저혈압·서맥에 주의
+  * 원인 불명의 구역·식욕부진·피로 등 간기능 장애 증상이 나타나면 간기능 검사를 시행하고, AST 또는 ALT가 지속적으로 정상 상한의 3배를 넘으면 중단
   * 현저한 간기능 장애 환자 및 강력한 CYP1A2 억제제(fluvoxamine·ciprofloxacin 등) 병용은 금기
   * 졸음·저혈압 위험을 고려하여 1\~2 ㎎ hs부터 시작하는 방법은 허가 외 용법임
 * cyclobenzaprine : 급성 동통성 근골격계 질환의 근연축에 한해 2\~3주 이내 사용
