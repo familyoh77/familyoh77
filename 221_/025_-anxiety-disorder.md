@@ -9,7 +9,7 @@
 
 * 실제 발생한 위험에 비하여 과도하고 지속되며 조절하기 어려운, 불편하고 일상생활에 지장을 주는 걱정; 일상적인 상황에 대하여 과도한 불안감
 * 불안감을 유발하는 실체나 상황을 피하기 위해 부적절한 행동을 취하기도 함
-* 흔히 주요우울증, 지속적인 기분 저하, 사회불안장애 등을 동반
+* 흔히 주요우울장애, 지속성 우울장애, 사회불안장애 등을 동반
 
 {% hint style="info" %}
 **과도한 걱정** : 우려하는 사건의 실제 발생 가능성이나 예상되는 영향에 비해 걱정의 강도·빈도·지속기간이 지나친 상태. 범불안장애에서는 여러 사건이나 활동에 대한 걱정을 조절하기 어렵고, 임상적으로 유의한 고통이나 기능 손상을 동반하여 일상적인 걱정과 구분됨.
@@ -23,7 +23,7 @@
 * GAD의 발병 연령은 특정공포증·분리불안장애 등 일부 불안장애보다 상대적으로 늦을 수 있음(연구와 정의에 따라 다름)
 * 만성통증, 심혈관·호흡기·위장관질환 등 만성 신체질환이 흔히 동반되며, 신체질환과 불안 증상이 서로 악화시킬 수 있음
 * 만성적인 신체적 건강 문제가 있거나, 신체적 건강 문제는 없지만 이에 대한 확신을 갖고자 하거나, 여러 다른 문제들에 대하여 반복적으로 걱정을 하고 있는 경우 불안증 감별을 요함
-* <mark style="background-color:yellow;">예후 : 만성·재발성 경과를 보일 수 있으나 근거기반 정신치료·약물치료로 호전 가능</mark>
+* 예후 : 만성·재발성 경과를 보일 수 있으나 근거기반 정신치료·약물치료로 호전 가능
 
 ## <mark style="color:green;">원인</mark>
 
@@ -54,14 +54,14 @@
   * 소화기·비뇨기 : 복통, 소화불량, 식욕 저하, 구역, 구토, 설사, 빈뇨
 * 수면·기타 : 수면 장애, 악몽, 성욕 감퇴
 * 경과 특징 : 만성적·지속적인 경과를 보임
-  * 자율신경 증상 자체는 GAD에서도 나타날 수 있음
   * 공황장애처럼 갑자기 시작해 수분 내 최고조에 이르는 발작 양상은 드묾
+  * 다만 자율신경 증상 자체는 GAD에서도 나타날 수 있음
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 현재 자살·자해 의도나 구체적 계획이 있거나, 자살사고와 함께 치명적 수단에 접근할 수 있거나, 자해 충동을 조절하지 못해 스스로 안전을 유지하기 <mark style="background-color:yellow;">어려움</mark> `자살 고위험`
+* 현재 자살·자해 의도나 구체적 계획이 있거나, 자살사고와 함께 치명적 수단에 접근할 수 있거나, 자해 충동을 조절하지 못해 스스로 안전을 유지하기 어려움 `자살 고위험`
 * 타인에 대한 위해 의도·계획 `타해 위험`
 * 환청·망상·와해 행동, 조증·혼재성 양상 또는 급성 의식 변화 `급성 정신증` `조증` `섬망`
 * 진전·발한·빈맥과 함께 심한 초조·환각·발작이 동반되거나 급성 중독 의심 `알코올 금단` `BZD 금단` `물질 중독`
@@ -91,7 +91,7 @@
 * <mark style="color:$info;">\[DSM-5-TR]</mark>
 * A. 최소 6개월 동안 많은 사건이나 활동(예: 직장이나 학교생활 수행)에 대하여 과도한 걱정과 불안감(예기 불안)이 발생한 날이 그렇지 않은 날보다 많음
 * B. 환자는 걱정을 조절하기 어려워함
-* C. 불안감과 걱정은 다음 6가지 중 성인은 ≥3가지, 소아는 ≥1가지와 관련 있음; 복수의 증상이 과거 6개월 동안 발생한 날이 그렇지 않은 날보다 많음
+* C. 불안감과 걱정은 다음 6가지 중 성인은 ≥3가지, 소아는 ≥1가지와 관련 있음; 이 중 일부 증상이 지난 6개월 동안 발생한 날이 그렇지 않은 날보다 많음
   1. 차분하지 못함, 또는 안절부절
   2. 쉽게 피로
   3. 집중하기 어려움 또는 멍함
@@ -118,7 +118,7 @@
 
     ⑤ 너무 안절부절못해서 가만히 있기 힘들다. ⑥ 쉽게 짜증이 나거나 쉽게 화를 내게 된다.
 
-    ⑦ 마치 끔찍한 일이 생길 것 같은 두려움을 느낀다. (☞ 서울시교육청 [서울 위플](https://weepl.sen.go.kr/heartTest/gad7rTest.do))
+    ⑦ 마치 끔찍한 일이 생길 것 같은 두려움을 느낀다. (☞ [원문 및 공식 번역본](https://www.phqscreeners.com))
 * 배점 : 전혀 없음 = 0점, 수일 = 1점, 절반 이상 = 2점, 거의 매일 = 3점
 * 판정 : 0\~4점 = minimal, 5\~9점 = mild, 10\~14점 = moderate, 15\~21점 = severe
   * 10점 이상 : GAD 민감도 89%, 특이도 82% <mark style="color:$info;">\[Arch Intern Med 2006]</mark>; USPSTF 근거 검토의 통합 결과는 민감도 79%, 특이도 89% <mark style="color:$info;">\[JAMA 2023]</mark>
@@ -142,7 +142,6 @@
 * 총점은 16\~80점
   * 원판의 1·3·8·10·11번은 역채점(1↔5점, 2↔4점)하되, 사용 중인 검증 한국어판의 문항 순서와 채점지침을 반드시 확인
 * cutoff와 의미 있는 변화량은 연구 대상 집단에 따라 다르므로 특정 점수만으로 GAD를 확진하거나 사회불안장애와 감별하지 않음
-* ☞ 서울시교육청 [서울 위플](https://weepl.sen.go.kr/heartTest/pwsqckTest.do)
 
 ### <mark style="color:orange;">검사</mark>
 
@@ -181,7 +180,7 @@
 #### <mark style="color:$primary;">질병불안장애 (Illness anxiety disorder)</mark>
 
 * 질병불안장애(과거 건강염려증)는 주로 중대한 질병에 걸렸거나 걸릴 것이라는 걱정이 중심
-  * <mark style="background-color:yellow;">반면 GAD는</mark> 건강 이외의 여러 영역을 지속적으로 걱정함
+  * 반면 GAD는 건강 이외의 여러 영역을 지속적으로 걱정함
 
 #### <mark style="color:$primary;">사회불안장애 (Social anxiety disorder)</mark>
 
@@ -218,9 +217,9 @@ flowchart TD
     R -- "충분" --> Keep["<u>관해 후 약물 ≥12개월 유지</u><br/>• 이후 개별 감량"]
     R -- "부분/불충분" --> Opt["<u>진단·순응도·용량 재평가</u><br/>• 증량·CBT 추가 또는 교체"]
     Opt --> Trial["치료용량에서 <br/>8~12주까지 평가"]
-    Trial --> Resist["2가지 이상 치료에<br/>충분한 반응?"]
-    Resist -- "예" --> Plan["현재 반응에 맞춰 <br/>치료·추적"]
-    Resist -- "아니오" --> Ref["정신건강의학과 <br/>의뢰"]
+    Trial --> Resist["2가지 이상 충분한 치료에도<br/>반응 불충분?"]
+    Resist -- "예" --> Ref["정신건강의학과 <br/>의뢰"]
+    Resist -- "아니오" --> Plan["현재 반응에 맞춰 <br/>치료·추적"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef question fill:#fff9c4,stroke:#ffe082
     classDef emergency fill:#ffdddd,stroke:#d32f2f,stroke-width:2px
@@ -247,17 +246,17 @@ flowchart TD
 
 * GAD에 대하여 SSRI/SNRI와 인지행동요법(CBT)이 모두 효과적인 1차 치료 방법임
   * 환자 선호·중증도·접근성을 고려하여 단독 또는 병행하고 measurement-based follow-up을 시행
-* <mark style="background-color:yellow;">GAD로 진단되면 조기에 치료 시작</mark>
-* <mark style="background-color:yellow;">단계적 접근</mark>
-  * <mark style="background-color:yellow;">경도 증상 : 낮은 강도의 심리적 중재(개별 또는 그룹)</mark>
-  * <mark style="background-color:yellow;">현저한 기능 장애가 있거나 낮은 강도의 중재로 호전되지 않으면 고강도 정신치료(예: CBT) 및/또는 약물치료</mark>
+* GAD로 진단되면 조기에 치료 시작
+* 단계적 접근
+  * 경도 증상 : 낮은 강도의 심리적 중재(개별 또는 그룹)
+  * 현저한 기능 장애가 있거나 낮은 강도의 중재로 호전되지 않으면 고강도 정신치료(예: CBT) 및/또는 약물치료
 * 역치하 불안(subthreshold anxiety) : 진단 기준(예: 6개월 지속)에 못 미치지만 임상적으로 유의한 증상군
   * 자가관리·행동치료부터 시작하며 약물치료의 근거는 약함
   * GAD-7 점수만으로 역치하 불안을 정의하지 않음
 * 공유의사결정(shared decision-making) : 약물·정신치료·병행 중 환자의 선호를 적극 반영
   * 환자가 선호하는 치료를 받을 때 치료 만족도·순응도·예후가 더 좋음
-* <mark style="background-color:yellow;">통합협력진료(Collaborative Care Management) : 가능한 기관에서는 일차진료의사, care manager와 정신건강의학과 자문이 측정기반 추적과 치료 조정을 함께하는 모델을 고려</mark>
-  * <mark style="background-color:yellow;">통상 진료보다 반응·관해를 개선시킴</mark>
+* 통합협력진료(Collaborative Care Management) : 가능한 기관에서는 일차진료의사, care manager와 정신건강의학과 자문이 측정기반 추적과 치료 조정을 함께하는 모델을 고려
+  * 통상 진료보다 반응·관해를 개선시킴
 
 {% hint style="info" %}
 **Measurement-based care** : 치료 중 정기적으로 GAD-7과 기능 수준을 함께 측정하여 경과를 추적. 치료 강화·유지·감량은 한 번의 점수로 자동 결정하지 않고 증상 변화, 기능 손상, 자살 위험, 동반질환, 부작용, 환자 선호, 재발력을 함께 판단 (☞ [GAD-7 해석 원칙](025_-anxiety-disorder.md#generalized-anxiety-disorder-7-item-gad-7))
@@ -288,9 +287,9 @@ flowchart TD
 
 ### <mark style="color:orange;">자살 위험 평가 및 관리</mark>
 
-* <mark style="background-color:yellow;">치료 시작 시와 경과 중</mark> 자살 위험, <mark style="background-color:yellow;">물질 남용</mark>, 다른 정신 질환 여부를 확인하고 관리
+* 치료 시작 시와 경과 중 자살 위험, 물질 남용, 다른 정신 질환 여부를 확인하고 관리
 * 자살 사고가 있는 경우 : 구조화된 위험평가 후 환자와 함께 안전 계획(Safety Planning)을 작성
-  * <mark style="background-color:red;">안전 계획에는</mark> 경고신호, 혼자 시행할 대처법, 도움을 받을 사람·장소, 가족·지지자, 진료기관·자살예방 상담전화 109, 치명적 수단 제한과 단기 재평가 계획을 기록함
+  * 안전 계획에는 경고신호, 혼자 시행할 대처법, 도움을 받을 사람·장소, 가족·지지자, 진료기관·자살예방 상담전화 109, 치명적 수단 제한과 단기 재평가 계획을 기록함
 * 구체적 계획·의도가 없는 자살사고(PHQ-9 9번 항목 양성 포함)도 당일 위험평가 후 추적 간격을 결정
 * 현재 자살 의도나 구체적 계획이 있거나, 자살사고와 함께 치명적 수단에 접근할 수 있거나, 안전한 귀가를 보장할 수 없으면 안전 계획만으로 대체하지 말고 즉시 응급 평가·이송
 
@@ -315,7 +314,8 @@ flowchart TD
 * 피해야 할 것 : 에너지음료, pseudoephedrine(코감기약), 대마(불안 악화 가능), 고용량 카페인 음료
 * 신체 활동, 이완 요법 : 규칙적 운동을 권장. 요가, 태극권, 기공, 명상은 보조적으로 고려할 수 있으나 연구의 이질성이 크고 근거 확실성은 제한적
 * 디지털 중재 : 인터넷·앱 기반 CBT는 접근성을 보완하는 보조 수단으로 활용할 수 있으나 제품별 임상 근거, 규제기관 허가 대상·사용조건과 국내 허가·급여 여부를 확인; 대면 평가와 필요한 치료를 대체하지 않음
-  * [엥자이랙스](https://anzeilax.com) : 수용전념치료(ACT) 기반 디지털 치료기기(DTx)로, 범불안장애 처방약을 복용 중인 환자의 불안 증상 개선(약물치료 보조) 목적으로 식약처 허가; 의사의 처방(처방 코드)을 받아 사용
+  * [엥자이랙스](https://anzeilax.com) : 수용전념치료(ACT) 기반 디지털 치료기기(DTx). 만 19세 이상으로 GAD-7 ≥10점이며 GAD 약물을 복용 중인 환자의 약물치료 보조로 사용(약물을 대체하지 않음)
+    * 평가유예 신의료기술(비급여)로, 고시상 정신건강의학과 전문의의 처방·지도하에 사용
 * 허브(근거 부족) : St. John's wort(서양고추나물), 시계풀(passionflower), 쥐오줌풀(valerian)
   * St. John's wort는 SSRI/SNRI와 병용 시 세로토닌 증후군 위험, CYP3A4 유도로 다른 약물 효과 감소 가능 - 복용 여부를 반드시 확인
 
@@ -335,15 +335,15 @@ flowchart TD
   * 관해까지는 수개월이 필요할 수 있음
 * 치료 유지 기간 : 효과가 있으면 재발 방지를 위해 관해 후 최소 12개월 유지
   * 재발력·잔여 증상·중증 동반질환이 있으면 2년 이상을 개별적으로 고려
-  * 약제 중단 시 tapering 하며(갑자기 중단하지 않음) 증상 재발, 약물 금단 증상 등 모니터링
+  * 약제 중단 시 tapering하며(갑자기 중단하지 않음) 증상 재발, 중단 증상 등 모니터링
 
 <mark style="color:cyan;">**추적 관찰**</mark>
 
 * 첫 3개월 동안 2\~4주마다, 이후 3개월마다 약효와 부작용 평가
   * 새로운 약제 투여 시 일반적으로 2\~4주 내 F/U
   * 30세 미만은 투약 후 1주 이내 첫 추적, 이후 첫 4주간 매주 자살사고·자해 위험과 초조를 확인함 <mark style="color:$info;">\[NICE CG113]</mark>
-    * <mark style="background-color:red;">자살위험이 높으면 연령과 관계없이 위험도에 따라 같은 강도 또는 더 자주 추적함</mark>
-    * <mark style="background-color:red;">24세 이하는 식약처·FDA 자살 관련 경고 대상임</mark>
+    * 자살위험이 높으면 연령과 관계없이 위험도에 따라 같은 강도 또는 더 자주 추적함
+    * 24세 이하는 식약처·FDA 자살 관련 경고 대상임
   * 자살사고·과거 자살시도, 양극성장애 가능성, 심한 초기 activation·불면, BZD 병용 또는 물질사용장애가 있으면 1주 이내 또는 더 이른 시점에 F/U
 
 ### <mark style="color:orange;">초기 약물치료 전략</mark>
@@ -352,8 +352,8 @@ flowchart TD
   * 저용량으로 시작하여 1\~2주 내 최소 유효용량으로 증량
   * 치료 시작 후 4\~6주 시점에 1차 반응 평가, 부분 반응 시 1\~2주 간격으로 추가 증량
   * 충분한 용량에서 8\~12주까지 반응을 판정
-  * <mark style="background-color:yellow;">SSRI/SNRI 시작 전 과거 조증·경조증, 수면욕 감소, 과대감·충동적 행동, 항우울제 유발 활성화와 양극성장애 가족력을 확인</mark>
-* <mark style="background-color:red;">buspirone</mark>은 BZD 의존 위험이 높거나 SSRI/SNRI를 사용할 수 없는 환자의 대안 또는 병용약으로 고려하되, 항우울제와 동등한 일반적 1차 단독약으로 보지는 않음
+  * SSRI/SNRI 시작 전 과거 조증·경조증, 수면욕 감소, 과대감·충동적 행동, 항우울제 유발 활성화와 양극성장애 가족력을 확인
+* buspirone은 BZD 의존 위험이 높거나 SSRI/SNRI를 사용할 수 없는 환자의 대안 또는 병용약으로 고려하되, 항우울제와 동등한 일반적 1차 단독약으로 보지는 않음
 * 급성 불안·불면·초기 초조감이 심하면 BZD를 단기간 병용할 수 있으나, 의존·낙상·인지저하·운전 위험을 평가하고 가능한 한 짧게 사용
 
 {% hint style="info" %}
@@ -368,8 +368,8 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
   * vortioxetine은 국내 전문가 합의상 상위 2차 선택제이나, 국제 지침 기준으로는 GAD 미승인 약물의 허가 외 사용에 해당
   * mirtazapine은 국내 전문가 합의상 초기 1차 선택제이지만, GAD 허가·근거수준은 SSRI/SNRI와 구분하여 설명
 * 항우울제+비정형 항정신병약물은 국내 합의에서도 전체 초기 전략상 상위 2차 선택제이고, 비정형 항정신병약물 단독은 하위 2차 선택제
-  * <mark style="background-color:red;">aripiprazole</mark>·quetiapine의 ‘1차’는 해당 약물군 안에서의 선호도이며, 전체 치료제 중 1차라는 뜻이 아님
-* <mark style="background-color:red;">propranolol</mark>은 ‘기타약물군 안에서’ 선호되지만, GAD 전체의 1차 약물은 아니며, 주로 자율신경계 신체증상·상황불안에 제한적으로 고려
+  * aripiprazole·quetiapine의 ‘1차’는 해당 약물군 안에서의 선호도이며, 전체 치료제 중 1차라는 뜻이 아님
+* propranolol은 ‘기타약물군 안에서’ 선호되지만, GAD 전체의 1차 약물은 아니며, 주로 자율신경계 신체증상·상황불안에 제한적으로 고려
 
 ### <mark style="color:orange;">유지 약물치료 전략</mark>
 
@@ -377,28 +377,28 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 * 선호 항우울제 : escitalopram, sertraline, venlafaxine이 1차이며 escitalopram이 최우선
 * 상위 2차 : fluoxetine, paroxetine, desvenlafaxine, duloxetine, mirtazapine
 * 유지단계의 항불안제 : buspirone·alprazolam·clonazepam·lorazepam은 하위 2차, bromazepam·diazepam은 3차
-  * <mark style="background-color:red;">buspirone</mark>의 낮은 순위는 의존성 때문이 아니라 장기 효과 근거와 전문가 선호도를 반영한 것임
+  * buspirone의 낮은 순위는 의존성 때문이 아니라 장기 효과 근거와 전문가 선호도를 반영한 것임
 * BZD는 관성적으로 지속하지 말고 감량 가능성, 의존·인지저하·낙상 위험을 매 방문 평가
 
 ### <mark style="color:orange;">치료 반응 불충분 시 전략</mark>
 
 * 먼저 진단, 동반 우울·양극성장애·다른 불안장애, 알코올·물질사용, 복약 순응도, 충분한 용량·기간, 정신치료의 회기·질을 재평가
-  * <mark style="background-color:yellow;">GAD는 만성 경과를 보이므로 갑작스러운 악화 시 공황장애, 갑상선 질환 등 다른 질환이나 악화 요인을 확인</mark>
+  * GAD는 만성 경과를 보이므로 갑작스러운 악화 시 공황장애, 갑상선 질환 등 다른 질환이나 악화 요인을 확인
 * 약물치료만 시행했다면 → 약물 조정+정신치료 추가가 가장 선호되며, 약물 유지+정신치료 추가도 1차 선택
 * 정신치료만 시행했다면 → 정신치료 유지+약물 추가가 가장 선호되며, 정신치료 조정+약물 추가도 1차 선택
-* 항우울제 조정 : <mark style="background-color:red;">국내 합의상 다른 계열 항우울제로 교체가 가장 선호되었고 다른 계열 항우울제 추가도 1차 방침이며, 같은 계열 내 교체는 2차 방침</mark>
-  * <mark style="background-color:red;">NICE는 첫 SSRI에 반응하지 않으면 다른 SSRI 또는 SNRI로 교체를 권고함</mark>
-  * 항우울제 추가 병용은 <mark style="background-color:red;">국제적으로</mark> 근거가 제한적이고 상호작용·이상반응 부담이 있으므로 정신건강의학과 협진하에 개별적으로 고려
+* 항우울제 조정 : 국내 합의상 다른 계열 항우울제로 교체가 가장 선호되었고 다른 계열 항우울제 추가도 1차 방침이며, 같은 계열 내 교체는 2차 방침
+  * NICE는 첫 SSRI에 반응하지 않으면 다른 SSRI 또는 SNRI로 교체를 권고함
+  * 항우울제 추가 병용은 국제적으로 근거가 제한적이고 상호작용·이상반응 부담이 있으므로 정신건강의학과 협진하에 개별적으로 고려
 * 비정형 항정신병약물 추가 : 국내 합의상 1차 방침이지만 해외 지침과 차이가 크고 효과 근거가 제한적
   * 대사·신경학적 부작용이 있으므로 정신건강의학과 협진하에 고려
-* <mark style="background-color:red;">pregabalin</mark> 추가 : 국내 합의상 2차 방침이지만 일부 해외 지침에서는 더 높은 순위로 권고됨
+* pregabalin 추가 : 국내 합의상 2차 방침이지만 일부 해외 지침에서는 더 높은 순위로 권고됨
   * 국내 허가·급여, 신기능, 진정 및 남용 위험을 함께 확인
 
 ### <mark style="color:orange;">동반질환이 있는 경우</mark>
 
 * 우울장애, 다른 불안장애 또는 알코올·물질사용장애가 동반되면 약물치료+정신치료 병행이 국내 합의상 최우선
 * 범불안장애와 동반질환 중 임상적 중증도·자살 위험·기능 손상이 큰 질환을 우선하되 두 질환을 함께 치료
-* <mark style="background-color:yellow;">GAD와 주요우울장애 진단을 모두 충족하면 SSRI/SNRI를 공통 1차 치료제로 고려</mark>
+* GAD와 주요우울장애 진단을 모두 충족하면 SSRI/SNRI를 공통 1차 치료제로 고려
 * 동반질환이 있는 경우에 선호되는 항우울제 : escitalopram, sertraline, venlafaxine, paroxetine, desvenlafaxine, duloxetine, fluoxetine, mirtazapine
 * 알코올·물질사용장애 동반 시 해당 장애를 적극적으로 함께 치료
   * BZD·pregabalin 등 남용 가능 약물은 가능한 한 피하거나 정신건강의학과·중독 전문진료하에 제한적으로 사용
@@ -411,7 +411,7 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 * SSRIs 사이의 효과 차이는 입증되지 않음(개인차는 있음) (☞ [항우울제](../231_/213_-antidepressants-and-anxiolytics.md#ssri))
 * 저용량으로 시작 → 내약성을 확인하면서 1\~2주 내 최소 유효용량으로 증량 → 치료용량에서 4\~6주 시점에 1차 반응 평가; 부분 반응이면 1\~2주 간격으로 추가 증량
 * 부작용 : 위장 장애(예: 구역, 설사), 불면, 과민, 체중↑, 혈압↑(venlafaxine)
-* 자살 위험 모니터링 : 24세 이하(25세 미만)의 소아·청소년·젊은 성인은 투여 초기와 용량 변경 시 자살사고·행동 악화 여부를 면밀히 <mark style="background-color:red;">확인</mark>
+* 자살 위험 모니터링 : 24세 이하(25세 미만)의 소아·청소년·젊은 성인은 투여 초기와 용량 변경 시 자살사고·행동 악화 여부를 면밀히 확인
   * 연령과 관계없이 임상적 악화·초조·자살사고가 나타나면 즉시 평가
 * 초기 불안 악화(jitteriness syndrome) : 투약 첫 1\~2주에 불안·초조가 일시 악화될 수 있음
   * 위험인자 : 공황장애 동반, 기저 불안 수준 높음, 급격한 증량
@@ -419,8 +419,8 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 * 성기능 장애 : 발생률 30\~50%
   * 주요 증상 - 성욕 저하, 불감증, 사정 지연
   * 대책 : 증상 조절을 유지할 수 있는 범위에서 용량 감량 또는 약제 변경을 고려
-    * <mark style="background-color:red;">vortioxetine</mark>·bupropion은 우울증에서 성기능 부작용을 줄이기 위한 대안이지만 GAD 치료 근거가 충분하지 않으므로 GAD 조절 상태와 별도 치료 계획 없이 단독 전환하지 않음
-    * buspirone 병용도 SSRI 유발 성기능 부작용 완화에 도움될 수 있음
+    * vortioxetine·bupropion은 우울증에서 성기능 부작용을 줄이기 위한 대안이지만 GAD 치료 근거가 충분하지 않으므로 GAD 조절 상태와 별도 치료 계획 없이 단독 전환하지 않음
+    * buspirone 병용도 SSRI 유발 성기능 부작용 완화에 도움될 수 있으나, 병용 시 세로토닌 증후군 증상을 관찰
 * GI 출혈 : 혈소판 세로토닌 고갈로 NSAID·aspirin·항혈소판제·항응고제 병용 시 위장관 출혈 위험 증가
   * 대책 : 고위험군에서 PPI 병용 고려
 * 세로토닌 증후군 : 세로토닌 활성 약물과 병용 시 세로토닌 증후군(정신상태변화·자율신경불안정·신경근증상) 위험
@@ -429,37 +429,35 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
   * triptan 병용 위험은 실제로는 매우 낮은 것으로 평가되나 병용 여부는 확인 필요
 * QT 간격 연장 : escitalopram은 용량 의존적으로 QT가 연장될 수 있음
   * 대책 : 권장 최대 20 ㎎/d를 초과하지 않으며 QT 연장 유발 약물과의 병용은 금기
-    * <mark style="background-color:red;">고령자는 5 ㎎/d로 시작하고 QT 연장 위험을 고려하여 통상 10 ㎎/d 이내로 사용함(제품정보에는 초기용량 절반 감량 및 더 낮은 최대용량 고려로만 기재되어 있고 구체적 상한 수치는 없음)</mark>
+    * 고령자는 5 ㎎/d로 시작하고 QT 연장 위험을 고려하여 통상 10 ㎎/d 이내로 사용함(제품정보에는 초기용량 절반 감량 및 더 낮은 최대용량 고려로만 기재되어 있고 구체적 상한 수치는 없음)
     * 기저 심질환·저칼륨혈증 등 QT 위험인자가 있으면 ECG와 전해질 확인 고려
 * 폐쇄각 녹내장 : SSRI/SNRI 공통으로 산동(mydriasis) 효과에 의해 안압이 상승할 수 있음
   * 대책 : 위험 환자(고령, 좁은 전방각)에서 투여 전 안과 확인 권고
 * 고령자 : SSRI/SNRI 투여 시 저나트륨혈증(SIADH) 위험을 고려하여 고위험군에서 기저 및 투약 초기 전해질 확인
-  * <mark style="background-color:red;">duloxetine</mark>은 고령이라는 이유만으로 일률적으로 회피하는 약물은 아님
-    * <mark style="background-color:red;">투여 금기 : 간질환, CrCl ＜30 ㎖/min의 중증 신장애·투석이 필요한 말기 신질환, 조절되지 않는 고혈압·협우각 녹내장, MAOI 병용, 강력한 CYP1A2 억제제(예: fluvoxamine) 병용</mark>
-* <mark style="background-color:red;">fluvoxamine</mark> : CYP1A2·CYP2C19·CYP3A4 억제 작용이 있어 diazepam 등 이 경로로 대사되는 benzodiazepine과 병용 시 혈중농도 상승 위험
-  * tizanidine(근이완제)·pimozide·thioridazine·ramelteon 병용 금기(미국 제품정보 기준)
+  * duloxetine은 고령이라는 이유만으로 일률적으로 회피하는 약물은 아님
+    * 투여 금기 : 간질환, CrCl ＜30 ㎖/min의 중증 신장애·투석이 필요한 말기 신질환, 조절되지 않는 고혈압·협우각 녹내장, MAOI 병용, 강력한 CYP1A2 억제제(예: fluvoxamine) 병용
 * 임신·수유 : 임신 후기 노출 시 신생아 적응증후군과 PPHN 가능성을 고려하되 절대위험, 치료하지 않은 중증 불안·우울의 위험, 기존 치료반응과 수유 계획을 함께 평가
   * 치료력이 없는 임신·임신 계획 환자에서 새로 시작할 때에는 sertraline 또는 escitalopram을 우선 고려할 수 있음
-  * <mark style="background-color:red;">paroxetine</mark>은 임신 1삼분기 노출과 심혈관 기형 위험 증가의 연관성이 보고되어 대안이 있으면 새로 시작하지 않는 편이 합리적임. 다만 이미 안정적으로 복용 중인 환자는 재발·금단 위험을 포함해 개별적으로 판단하며 임의 중단·일률적 변경을 피하고 산부인과·정신건강의학과와 협의
-* 약물 중단 시 반동 증상 : 어지럼, 이상 감각, 구역/구토, 두통, 발한, 불안, 수면 장애
+  * paroxetine은 임신 1삼분기 노출과 심혈관 기형 위험 증가의 연관성이 보고되어 대안이 있으면 새로 시작하지 않는 편이 합리적임. 다만 이미 안정적으로 복용 중인 환자는 재발·중단 증상 위험을 포함해 개별적으로 판단하며 임의 중단·일률적 변경을 피하고 산부인과·정신건강의학과와 협의
+* 항우울제 중단 증상 : 어지럼, 이상 감각, 구역/구토, 두통, 발한, 불안, 수면 장애
 * Tapering 원칙 : 용량이 낮아질수록 더 작은 폭으로 천천히 감량(hyperbolic tapering). 특히 paroxetine, venlafaxine은 discontinuation syndrome 위험이 높아 더욱 천천히 감량
-  * 격일 복용은 혈중 농도 변동으로 금단 증상을 악화시킬 수 있어 일률적으로 권하지 않음. 가능한 경우 저함량 제제 또는 액상 제형 등을 활용하여 매일 복용 용량을 줄임
+  * 격일 복용은 혈중 농도 변동으로 중단 증상을 악화시킬 수 있어 일률적으로 권하지 않음. 가능한 경우 저함량 제제 또는 액상 제형 등을 활용하여 매일 복용 용량을 줄임
 
 {% hint style="info" %}
-**Hyperbolic tapering** 개념 : SSRI의 세로토닌 수송체(SERT) 점유율은 약물 용량에 비례하지 않고 쌍곡선(hyperbolic) 관계로 변화함. 즉 고용량 구간에서는 용량을 크게 줄여도 수송체 점유율 변화가 작지만, 저용량 구간에서는 조금만 줄여도 수송체 점유율이 급격히 변함. 따라서 감량 후반부일수록 더 작은 폭으로, 더 천천히 줄이는 접근을 고려함. 이는 약리학적 모델에 근거한 설명이며, 실제 감량 속도는 금단 증상·치료기간·환자 선호에 따라 개별화함.\
-예) escitalopram은 고용량 구간보다 저용량 구간, 특히 5 ㎎ 이하에서 더 작은 절대량으로 감량함. 저함량 제제·정제 분할·액상 제형의 <mark style="background-color:red;">가용성</mark>을 확인하여 조정하며, 장기 복용 또는 과거 금단 경험이 있으면 단계별 감량폭을 줄이고 간격을 수 주\~수개월까지 개별화함.
+**Hyperbolic tapering** 개념 : SSRI의 세로토닌 수송체(SERT) 점유율은 약물 용량에 비례하지 않고 쌍곡선(hyperbolic) 관계로 변화함. 즉 고용량 구간에서는 용량을 크게 줄여도 수송체 점유율 변화가 작지만, 저용량 구간에서는 조금만 줄여도 수송체 점유율이 급격히 변함. 따라서 감량 후반부일수록 더 작은 폭으로, 더 천천히 줄이는 접근을 고려함. 이는 약리학적 모델에 근거한 설명이며, 실제 감량 속도는 중단 증상·치료기간·환자 선호에 따라 개별화함.\
+예) escitalopram은 고용량 구간보다 저용량 구간, 특히 5 ㎎ 이하에서 더 작은 절대량으로 감량함. 저함량 제제·정제 분할·액상 제형의 가용성을 확인하여 조정하며, 장기 복용 또는 과거 중단 증상 경험이 있으면 단계별 감량폭을 줄이고 간격을 수 주\~수개월까지 개별화함.
 {% endhint %}
 
 <table data-search="false"><thead><tr><th width="270.15789794921875">성분명 [상품명]</th><th width="119.73681640625" align="center">시작 (㎎/d)</th><th width="119.8076171875" align="center">유지 (㎎/d)</th></tr></thead><tbody><tr><td>escitalopram¹⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11AOOOOO5475"><mark style="color:blue;">렉사프로</mark></a><mark style="color:blue;">]</mark></td><td align="center">5~10</td><td align="center">10~20</td></tr><tr><td>sertraline²⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A0310A0239"><mark style="color:blue;">졸로푸트</mark></a><mark style="color:blue;">]</mark></td><td align="center">25~50</td><td align="center">50~200</td></tr><tr><td>paroxetine IR¹⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A0740A0377"><mark style="color:blue;">세로자트</mark></a><mark style="color:blue;">]</mark></td><td align="center">10~20</td><td align="center">20~50</td></tr><tr><td>fluoxetine²⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB0367"><mark style="color:blue;">푸록틴</mark></a><mark style="color:blue;">]</mark></td><td align="center">10~20</td><td align="center">20~60</td></tr><tr><td>duloxetine¹⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/2014052800008"><mark style="color:blue;">드록틴</mark></a><mark style="color:blue;">]</mark></td><td align="center">30</td><td align="center">60~120</td></tr><tr><td>venlafaxine¹⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ADDDDD0700"><mark style="color:blue;">이팩사 XR</mark></a><mark style="color:blue;">]</mark></td><td align="center">37.5</td><td align="center">75~225</td></tr><tr><td>vortioxetine²⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/2014082000025"><mark style="color:blue;">브린텔릭스</mark></a><mark style="color:blue;">]</mark></td><td align="center">10</td><td align="center">10~20</td></tr></tbody></table>
 
 > ¹⁾_표에 실린 약제 중 GAD 허가 : escitalopram, paroxetine IR, venlafaxine XR, duloxetine_\
-> ²⁾_GAD 허가 외 사용 : sertraline, fluoxetine, vortioxetine. <mark style="background-color:red;">vortioxetine</mark>은 주요우울장애 적응증 약물이며 GAD의 일반적 치료제로 권고하지 않음_\
+> ²⁾_GAD 허가 외 사용 : sertraline, fluoxetine, vortioxetine. vortioxetine은 주요우울장애 적응증 약물이며 GAD의 일반적 치료제로 권고하지 않음_\
 > ✽_mirtazapine도 GAD 허가 외 사용(SSRI/SNRI 표에는 미포함)_
 
 {% hint style="info" %}
 **국내 전문가 실사용 용량(KMAP-GAD 2024)**
 
-아래 수치는 국내 전문가 설문에서 가장 많이 응답한 최빈값이며 허가용량이나 권장 최대용량을 뜻하지 않음. 단위는 원문과 같이 <mark style="background-color:red;">㎎으로</mark> 표시하며, 이 표만으로 1회 용량·1일 총용량·투여 횟수를 결정하지 않음. 제품별 용법·용량과 환자별 내약성을 우선하고, 설문에서 보고된 허가범위 초과 용량을 그대로 처방 근거로 사용하지 않음.
+아래 수치는 국내 전문가 설문에서 가장 많이 응답한 최빈값이며 허가용량이나 권장 최대용량을 뜻하지 않음. 단위는 원문과 같이 ㎎으로 표시하며, 이 표만으로 1회 용량·1일 총용량·투여 횟수를 결정하지 않음. 제품별 용법·용량과 환자별 내약성을 우선하고, 설문에서 보고된 허가범위 초과 용량을 그대로 처방 근거로 사용하지 않음.
 
 <table data-search="false"><thead><tr><th>성분명</th><th align="center">시작용량 최빈값</th><th align="center">유지용량 최빈값</th><th align="center">최대사용용량 최빈값</th></tr></thead><tbody><tr><td>escitalopram</td><td align="center">5 ㎎</td><td align="center">10 ㎎</td><td align="center">20 ㎎</td></tr><tr><td>sertraline</td><td align="center">25 ㎎</td><td align="center">100 ㎎</td><td align="center">200 ㎎</td></tr><tr><td>paroxetine</td><td align="center">10 ㎎</td><td align="center">20 ㎎</td><td align="center">40 ㎎</td></tr><tr><td>duloxetine</td><td align="center">30 ㎎</td><td align="center">60 ㎎</td><td align="center">120 ㎎</td></tr><tr><td>venlafaxine</td><td align="center">37.5 ㎎</td><td align="center">150 ㎎</td><td align="center">225 ㎎</td></tr><tr><td>mirtazapine</td><td align="center">7.5 ㎎</td><td align="center">15 ㎎</td><td align="center">30 ㎎</td></tr><tr><td>buspirone</td><td align="center">15 ㎎</td><td align="center">30 ㎎</td><td align="center">30 ㎎</td></tr></tbody></table>
 
@@ -468,7 +466,7 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 
 #### <mark style="color:$primary;">Agomelatine</mark>
 
-* 현행 <mark style="color:blue;">아고틴</mark>은 주요우울증·범불안장애 적응증이 있음. SSRI/SNRI의 일반적 1차 선택과 구분하여, 불내성·반응 불충분 시 대안으로 개별 고려
+* <mark style="color:blue;">아고틴</mark>은 주요우울증·범불안장애 적응증이 있음. SSRI/SNRI의 일반적 1차 선택과 구분하여, 불내성·반응 불충분 시 대안으로 개별 고려
 * 25 ㎎ qd 취침 시, GAD에서는 4주 후에도 개선이 없으면 이익·위험을 평가하여 최대 50 ㎎ qd로 증량 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아고틴</mark>](https://health.kr/drug/2024122700008)<mark style="color:blue;">]</mark>
 * 치료 전 및 약 3·6·12·24주에 간기능검사; 증량 시 같은 일정으로 반복. ALT/AST ＞정상 상한의 3배이면 시작하지 않거나 중단
 * 간장애·활동성 간질환, fluvoxamine·ciprofloxacin 병용은 금기. GAD에서는 65세 이상에게 투여하지 않음(우울증 적응증의 75세 이상 제한과 구분). 세부 사항은 [우울증](027_-depression.md#agomelatine) 참조
@@ -514,8 +512,8 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 
 <table><thead><tr><th width="251.52630615234375">성분명 [상품명]</th><th width="130.15789794921875" align="center">통상 용량 (㎎/d)</th><th width="129.8076171875" align="center">반감기 (hr)¹⁾</th></tr></thead><tbody><tr><td>alprazolam <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB0920"><mark style="color:blue;">자낙스</mark></a><mark style="color:blue;">]</mark></td><td align="center">0.25~4</td><td align="center">11~15</td></tr><tr><td>lorazepam <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB0915"><mark style="color:blue;">아티반</mark></a><mark style="color:blue;">]</mark></td><td align="center">0.5~6</td><td align="center">10~14</td></tr><tr><td>bromazepam <mark style="color:blue;">[브로마제팜]</mark></td><td align="center">3~18</td><td align="center">10~20</td></tr><tr><td>clonazepam²⁾ <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB1153"><mark style="color:blue;">리보트릴</mark></a><mark style="color:blue;">]</mark></td><td align="center">0.5~4</td><td align="center">18~50</td></tr><tr><td>chlordiazepoxide <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB1149"><mark style="color:blue;">리버티</mark></a><mark style="color:blue;">]</mark></td><td align="center">15~100</td><td align="center">24~48</td></tr><tr><td>diazepam <mark style="color:blue;">[디아제팜]</mark></td><td align="center">4~40</td><td align="center">20~50</td></tr></tbody></table>
 
-> ¹⁾_모약물 기준. <mark style="background-color:red;">diazepam</mark>·chlordiazepoxide는 작용이 오래 지속되는 활성 대사체가 있어 반복 투여 시 축적될 수 있음_\
-> ²⁾_<mark style="background-color:red;">clonazepam</mark>은 GAD 허가 외 사용_
+> ¹⁾_모약물 기준. diazepam·chlordiazepoxide는 작용이 오래 지속되는 활성 대사체가 있어 반복 투여 시 축적될 수 있음_\
+> ²⁾_clonazepam은 GAD 허가 외 사용_
 
 #### <mark style="color:$primary;">항정신병 약물</mark>
 
@@ -546,7 +544,7 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 
 #### <mark style="color:$primary;">환자 유형별 약제 선택</mark>
 
-<table><thead><tr><th width="135">환자 유형</th><th>고려할 약제와 주의사항</th></tr></thead><tbody><tr><td>불면 심함</td><td>mirtazapine 또는 진정성이 있는 약제를 고려하되 체중 증가·주간 졸림 평가</td></tr><tr><td>통증 동반</td><td>duloxetine 고려; 간질환·CrCl ＜30 ㎖/min·투석이 필요한 말기 신질환은 <mark style="background-color:red;">투여 금기</mark>. 상당한 음주가 있는 환자에서도 회피를 고려; 60 ㎎/d 초과 시 GAD에서 추가 이득이 뚜렷하지 않으면서 이상반응 부담이 증가할 수 있음</td></tr><tr><td>성기능 중요</td><td>pregabalin 또는 buspirone 등을 고려하되 GAD 허가·근거와 신기능·남용 위험 확인; vortioxetine은 GAD 미승인</td></tr><tr><td>고령</td><td>sertraline, escitalopram을 저용량으로 시작할 수 있음. <mark style="background-color:red;">hydroxyzine</mark>·BZD는 Beers Criteria상 회피; pregabalin은 신기능에 따라 감량하고 opioid 병용 회피; duloxetine은 CrCl ＜30 ㎖/min·간질환 등 <mark style="background-color:red;">투여 금기</mark> 적용</td></tr><tr><td>급성 불안</td><td>원인·응급상황을 먼저 평가하고, 비약물적 안정화와 함께 환자별 QT·항콜린·의존 위험을 비교하여 단기 약제 선택</td></tr><tr><td>BZD 의존 위험</td><td>SSRI/SNRI, buspirone 또는 정신치료를 우선 고려</td></tr></tbody></table>
+<table><thead><tr><th width="135">환자 유형</th><th>고려할 약제와 주의사항</th></tr></thead><tbody><tr><td>불면 심함</td><td>mirtazapine 또는 진정성이 있는 약제를 고려하되 체중 증가·주간 졸림 평가</td></tr><tr><td>통증 동반</td><td>duloxetine 고려; 간질환·CrCl ＜30 ㎖/min·투석이 필요한 말기 신질환은 투여 금기. 상당한 음주가 있는 환자에서도 회피를 고려; 60 ㎎/d 초과 시 GAD에서 추가 이득이 뚜렷하지 않으면서 이상반응 부담이 증가할 수 있음</td></tr><tr><td>성기능 중요</td><td>pregabalin 또는 buspirone 등을 고려하되 GAD 허가·근거와 신기능·남용 위험 확인; vortioxetine은 GAD 미승인</td></tr><tr><td>고령</td><td>sertraline, escitalopram을 저용량으로 시작할 수 있음. hydroxyzine·BZD는 Beers Criteria상 회피; pregabalin은 신기능에 따라 감량하고 opioid 병용 회피; duloxetine은 CrCl ＜30 ㎖/min·간질환 등 투여 금기 적용</td></tr><tr><td>급성 불안</td><td>원인·응급상황을 먼저 평가하고, 비약물적 안정화와 함께 환자별 QT·항콜린·의존 위험을 비교하여 단기 약제 선택</td></tr><tr><td>BZD 의존 위험</td><td>SSRI/SNRI, buspirone 또는 정신치료를 우선 고려</td></tr></tbody></table>
 
 ***
 
@@ -669,7 +667,7 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* [NICE NG222. Depression in adults: treatment and management. Stopping antidepressant medication.](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication) - 단계적 감량·금단 증상 관리
+* [NICE NG222. Depression in adults: treatment and management. Stopping antidepressant medication.](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication) - 단계적 감량·중단 증상 관리
 * [Horowitz MA, Taylor D. Tapering of SSRI treatment to mitigate withdrawal symptoms. Lancet Psychiatry. 2019;6(6):538-546.](https://doi.org/10.1016/S2215-0366\(19\)30032-X) - SERT 점유율과 감량의 약리학적 모델
 * [Kim MK, et al. Korean Guidelines for the Treatment of Generalized Anxiety Disorder 2024: Initial and Maintenance Treatment Strategies for the Pharmacological Treatment of Generalized Anxiety Disorder. Anxiety Mood. 2024;20(2):54-64.](https://doi.org/10.24986/anxmod.2024.20.2.004) - 2024 한국형 범불안장애 치료지침; 국내 전문가 합의의 초기·유지 전략
 * [Park CI, et al. Korean Guidelines for the Treatment of Generalized Anxiety Disorder 2024 Part II: Psychological Treatment Strategies. Anxiety Mood. 2024;20(2):65-71.](https://doi.org/10.24986/anxmod.2024.20.2.005) - 국내 전문가 합의의 정신치료 전략
@@ -684,12 +682,12 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 * \[Ann Intern Med 2007] [Kroenke K, et al. Anxiety disorders in primary care: prevalence, impairment, comorbidity, and detection. Ann Intern Med. 2007;146(5):317-325.](https://doi.org/10.7326/0003-4819-146-5-200703060-00004) - 일차진료 환자의 불안장애 유병률
 * \[DSM-5-TR] [American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR). 2022.](https://doi.org/10.1176/appi.books.9780890425787) - 범불안장애 진단 기준
 * \[정신건강실태조사 2021] 보건복지부·국립정신건강센터. 2021년 정신건강실태조사. - 국내 불안장애 평생·1년 유병률
-* Ferri FF. Ferri's Clinical Advisor 2024. Elsevier; 2024. - 본문 표 출처(Table E2)
+* Ferri FF. Ferri's Clinical Advisor 2024. Elsevier; 2024. - 본문 비교표 재구성 참고(Table E2)
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [삼성서울병원 약제부. 듀미록스 50·100 ㎎ 공급 중단 공지. 2022.](https://www.samsunghospital.com/dept/main/bbsView.do?CID=33388\&DP_CODE=PH\&MENU_ID=006029\&cPage=30)
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* [보건복지부. 평가 유예 신의료기술 고시(제2026-226호), 별표 56.](https://www.khidi.or.kr/fileDownload?fileDownType=C&fileId=1&paramMenuId=MENU01516&titleId=534896) - 엥자이랙스의 사용 대상·실시 조건
 
 ***
 
