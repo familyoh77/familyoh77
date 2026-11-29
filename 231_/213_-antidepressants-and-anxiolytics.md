@@ -195,12 +195,7 @@ venlafaxine XR·duloxetine도 같은 원리가 적용되나, 서방·장용 제�
 
 > Levomilnacipran은 국내 허가·유통 여부를 확인하기 전 처방용 표에서 제외함. Milnacipran <mark style="color:blue;">\[익셀]</mark>은 국내에서 우울증과 섬유근육통 모두 허가되어 있음. 미국 Savella는 섬유근육통 적응증만 있으므로 국가별 적응증과 질환별 용법을 구분함. 정확한 국내 적응증·보험기준은 최신 허가사항으로 확인함.
 
-{% hint style="danger" %}
-**세로토닌 증후군(Serotonin Syndrome) 주의**
-
-* MAOI, linezolid, 정맥 methylene blue와의 병용은 금기 또는 원칙적 회피 (파킨슨병 치료용 MAO-B 억제제는 약제별 허가사항 확인)
-* tramadol, meperidine, fentanyl, dextromethorphan, 성요한풀 등 다른 세로토닌성 약물을 병용하거나 증량한 뒤, 자발성·유발성·안구 clonus 또는 과반사·진전 등의 **신경근육 항진**과 초조·혼돈, 발한·고열 등의 **정신상태·자율신경 변화**가 함께 나타나면 세로토닌 증후군을 의심하여 세로토닌성 약물을 중단하고 응급 평가
-{% endhint %}
+* 세로토닌성 약물 병용과 세로토닌증후군은 ☞ [세로토닌증후군](#serotonin-syndrome)
 
 ### <mark style="color:orange;">기타 항우울제</mark>
 
@@ -281,7 +276,7 @@ FDA는 미국 benzodiazepine 계열 허가문서에 오남용, 중독, 신체의
 * 과거 물질사용장애(알코올·약물사용장애) 병력이 있으면 오남용·의존 위험이 높아 처방·모니터링에 더 주의함.
 * 신기능에 따라 감량함. 단일 최대용량으로 일률 표기하지 않고 적응증·제품 허가사항에 따라 개별화함.
 
-## <mark style="color:green;">Serotonin syndrome</mark>
+## <mark style="color:green;">세로토닌증후군 (Serotonin syndrome)</mark> <a href="#serotonin-syndrome" id="serotonin-syndrome"></a>
 
 * 정신상태 변화, 자율신경 항진 및 신경근육 이상이 조합되어 나타나는 잠재적으로 치명적인 약물독성임. 세 영역의 증상이 모두 나타나거나 고열이 생길 때까지 기다리지 않음.
 * Clonus와 hyperreflexia가 중요한 단서임. 중증에서는 고체온, 근육강직, 횡문근융해, 발작 및 장기부전이 생길 수 있음.
