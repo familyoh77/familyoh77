@@ -233,6 +233,41 @@
 ***
 
 ```mermaid
+flowchart TD
+    Start["공황발작 의심"] --> RF["신체 응급징후 또는<br/>정신과적 즉각 조치 필요?"]
+    RF -- "예" --> ER["안전 확보·<br/>응급 평가/이송"]
+    RF -- "아니오" --> First["첫 발작·<br/>평소와 다른 양상?"]
+    First -- "예" --> Check["<u>신체질환을 우선 평가</u><br/>• 활력징후·진찰·<br/>SpO₂·ECG 등"]
+    First -- "아니오" --> Eval["<u>물질·약물·신체질환 감별</u><br/>• 광장공포·우울·<br/>자살위험 평가"]
+    Check --> Eval
+    Eval --> Day["Red Flags의 당일 평가 항목?"]
+    Day -- "예" --> DayEval["당일 위험평가·전문평가 연계"]
+    Day -- "아니오" --> Cause["교정할 원인 확인?"]
+    Cause -- "예" --> Correct["원인 치료·필요시 의뢰"]
+    Cause -- "아니오" --> Dx["DSM-5-TR 공황장애<br/>진단 기준 충족?"]
+    Dx -- "예" --> Tx["<u>공황 특이적 CBT 또는 SSRI/SNRI</u><br/>• PDSS-SR로 <br/>기저 중증도 기록<br/>• 선호·중증도에 따라 병행"]
+    Dx -- "아니오" --> NoDx["<u>발작 원인·<br/>다른 정신질환 평가</u><br/>• 교육 및 경과 관찰"]
+    Tx --> Follow["<u>2주 이내 내약성 확인</u><br/>• 고위험군은 1주 이내·<br/>빈번한 추적"]
+    Follow --> Review["<u>4~6주 중간 평가</u><br/>• 8~12주 최종 반응 평가"]
+    Review --> R["충분한 반응?"]
+    R -- "예" --> Keep["<u>반응·관해 후 <br/>6~12개월 이상 유지</u><br/>• 이후 개별 감량"]
+    R -- "아니오" --> Adjust["<u>진단·순응도 재평가</u><br/>• CBT 추가 또는 약물 교체"]
+    Adjust --> Resist["충분한 치료 2가지에도<br/>반응 불충분?"]
+    Resist -- "예" --> Ref["정신건강의학과 협진"]
+    Resist -- "아니오" --> Plan["반응에 맞춰 치료·추적"]
+
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    class Start start
+    classDef question fill:#fff9c4,stroke:#ffe082
+    class RF,First,Day,Cause,Dx,R,Resist question
+    classDef emergency fill:#ffdddd,stroke:#d32f2f,stroke-width:2px
+    class ER,DayEval emergency
+classDef caution fill:#fdebd0,stroke:#e67e22
+class Ref,Adjust,NoDx caution
+classDef plain fill:#ECECFF,stroke:#9370DB
+class Check,Eval,Follow,Review plain
+    classDef treatment fill:#e3f2fd,stroke:#64b5f6
+    class Correct,Tx,Keep,Plan treatment
 ```
 
 <p align="center"><strong>공황장애 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : WHO mhGAP Guideline 3rd ed., Anxiety module (2023);</mark></em> <br><em><mark style="color:$info;">NICE CG113 (2011, 2020 update); 대한불안의학회 2018 한국형 공황장애 치료지침서)</mark></em></p>
@@ -320,22 +355,24 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
   * 일부 호전은 수 주 내 나타날 수 있으나 충분한 반응 평가는 치료용량에서 8\~12주까지 필요할 수 있음
 * 치료 기간 : 충분한 반응 또는 관해 후 최소 6\~12개월 유지
   * 재발력, 잔류 증상, 광장공포 또는 반복 삽화가 있으면 12\~24개월 이상 개별화
-* 투여 중단 시 tapering (갑자기 중단하지 않음); 용량이 낮아질수록 더 천천히 감량(hyperbolic tapering)
+* 투여 중단 시 tapering (갑자기 중단하지 않음); 용량이 낮아질수록 더 천천히 감량([hyperbolic tapering](../231_/213_-antidepressants-and-anxiolytics.md#antidepressants))
   * 특히 paroxetine, venlafaxine은 discontinuation syndrome 위험이 높아 더욱 서서히 감량
   * 약물 중단 증상 : 어지럼, 이상 감각, 위장 장애(예: 구역/구토), 두통, 발한, 불안, 수면 장애
 
 {% hint style="info" %}
 **초기 추적 일정**
 
-* 일반 성인 : 투약 후 2주 이내 첫 추적
-* 30세 미만 <mark style="color:$info;">\[NICE CG113]</mark> : 투약 후 1주 이내 첫 추적, 이후 첫 4주간 매주 자살사고·자해 위험 확인. ✽<mark style="background-color:red;">식약처</mark>·FDA의 자살 관련 경고는 24세 이하 기준이며, 30세 미만 매주 추적은 NICE의 보다 보수적인 권고임
-* 자살위험이 높은 환자(연령 무관) : 위와 같은 강도로 추적할 것을 임상적으로 확대 적용 (NICE 인용 범위는 아님)
+• 일반 성인 : 투약 후 2주 이내 첫 추적\
+• 24세 이하 <mark style="color:$info;">\[식약처·FDA]</mark> : 항우울제 투여 시 자살사고·행동 위험 증가 경고 대상. 투약 초기 수개월과 용량 변경 시 임상 악화·자살사고·평소와 다른 행동 변화를 더 짧은 간격으로 면밀히 관찰\
+• 자살위험이 높은 환자(연령 무관) : 같은 강도로 면밀히 관찰
 {% endhint %}
 
-* 고령자 : SSRI 투여 시 저나트륨혈증(SIADH) 위험 - 기저 Na와 위험인자를 평가하고 고위험 환자에서 투약 초기 재검 고려. 낙상·골절 위험도 함께 평가
-* <mark style="background-color:red;">임부</mark> : SSRI 사용 시 신생아 지속성 폐고혈압(PPHN) 및 신생아 적응곤란 증후군(poor neonatal adaptation syndrome) 위험을 고려. 다만 PPHN의 절대 위험은 매우 낮으며, 이를 이유로 한 자의적 중단이 재발 위험을 더 키울 수 있음을 함께 설명. 정신건강의학과 협진 권고
-* 세로토닌 증후군 주의 : 증량 또는 다른 세로토닌성 약물 병용 후 초조·발한·설사·고열·진전·과반사·클로누스가 나타나면 원인 약물을 중단하고 중증도에 따라 응급 평가
-* 성기능 장애 및 체중 증가 : SSRI/SNRI 장기 복용 시 성기능 장애(약 30\~60%)와 체중 증가가 흔한 중단 원인임. 투약 전 미리 안내하고, 부작용이 현저한 경우 다른 SSRI/SNRI로 교체하거나 감량을 시도하며, 호전되지 않으면 정신건강의학과 협진
+* 고령자 : SSRI 투여 시 저나트륨혈증(SIADH) 위험 - 기저 Na와 위험인자를 평가하고 고위험 환자에서 투약 초기 재검 고려
+  * 낙상·골절 위험도 함께 평가
+* <mark style="background-color:red;">임부</mark> : SSRI 사용 시 신생아 지속성 폐고혈압(PPHN) 및 신생아 적응곤란 증후군 위험을 고려. 다만 PPHN의 절대 위험은 매우 낮으며, 이를 이유로 한 자의적 중단이 재발 위험을 더 키울 수 있음을 함께 설명. 정신건강의학과 협진 권고
+* [세로토닌 증후군](../231_/213_-antidepressants-and-anxiolytics.md#antidepressants) 주의 : 증량 또는 다른 세로토닌성 약물 병용 후 초조·발한·설사·고열·진전·과반사·클로누스가 나타나면 원인 약물을 중단하고 중증도에 따라 응급 평가
+* 성기능 장애 및 체중 증가 : SSRI/SNRI 장기 복용 시 성기능 장애(약 30\~60%)와 체중 증가가 흔한 중단 원인임
+  * 투약 전 미리 안내하고, 부작용이 현저한 경우 다른 SSRI/SNRI로 교체하거나 감량을 시도하며, 호전되지 않으면 정신건강의학과 협진
 
 #### <mark style="color:$primary;">SSRI / SNRI</mark>
 
@@ -362,55 +399,38 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
 
 #### <mark style="color:$primary;">항우울제 선택 가이드</mark>
 
-<table data-search="false"><thead><tr><th width="152">환자 특성</th><th>고려할 선택</th><th>주의</th></tr></thead><tbody><tr><td>기본 1차 선택</td><td>escitalopram, sertraline, paroxetine 또는 venlafaxine XR 중 과거 반응·부작용·상호작용을 고려</td><td>초기 활성화 증상을 줄이기 위해 저용량 시작</td></tr><tr><td>성기능 부작용 민감</td><td>공황 특이적 CBT를 우선 또는 병용하고 치료 중 성기능을 적극 확인</td><td>모든 SSRI/SNRI에서 발생 가능; paroxetine은 상대적으로 부담이 큼</td></tr><tr><td>체중 증가 우려</td><td>sertraline, escitalopram 등 개별화</td><td>paroxetine은 상대적으로 체중 증가 부담이 큼</td></tr><tr><td>복약 불규칙·중단증상 우려</td><td>반감기가 긴 fluoxetine을 허가 외 대안으로 고려 가능</td><td>국내 공황장애 적응증 미승인; 초기 활성화 및 상호작용 고려</td></tr><tr><td>고령자</td><td>저용량 시작, 낙상·골절·다약제·QT 위험 고려</td><td>기저 Na와 저나트륨혈증 위험인자를 평가하고 필요시 초기 재검</td></tr><tr><td>임신·임신 계획</td><td>기존 치료 반응과 재발위험을 고려하여 개별 결정; 새로 시작할 때 sertraline을 흔히 고려</td><td>약물의 임의 중단을 피하고 산부인과·정신건강의학과 협진 고려</td></tr><tr><td>QT 연장 위험</td><td>심장질환·전해질 이상·병용약을 평가</td><td><mark style="background-color:red;">고용량 escitalopram 주의</mark></td></tr><tr><td>조증·경조증 의심</td><td>양극성장애 평가 및 정신건강의학과 협진</td><td>특히 양극성 I형에서는 항우울제 단독치료를 피함</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="152">환자 특성</th><th>고려할 선택</th><th>주의</th></tr></thead><tbody><tr><td>기본 <strong>1차 선택</strong></td><td>escitalopram, sertraline, paroxetine 또는 venlafaxine XR 중 과거 반응·부작용·상호작용을 고려</td><td>초기 활성화 증상을 줄이기 위해 저용량 시작</td></tr><tr><td><strong>성기능 부작용</strong> 민감</td><td>공황 특이적 CBT를 우선 또는 병용하고 치료 중 성기능을 적극 확인</td><td>모든 SSRI/SNRI에서 발생 가능; paroxetine은 상대적으로 부담이 큼</td></tr><tr><td><strong>체중 증가</strong> 우려</td><td>sertraline, escitalopram 등 개별화</td><td>paroxetine은 상대적으로 체중 증가 부담이 큼</td></tr><tr><td><strong>불규칙 복약·중단증상</strong> 우려</td><td>반감기가 긴 fluoxetine을 허가 외 대안으로 고려 가능</td><td>국내 공황장애 적응증 미승인; 초기 활성화 및 상호작용 고려</td></tr><tr><td><strong>고령자</strong></td><td>저용량 시작, 낙상·골절·다약제·QT 위험 고려</td><td>기저 Na와 저나트륨혈증 위험인자를 평가하고 필요시 초기 재검</td></tr><tr><td><strong>임신</strong>·임신 계획</td><td>기존 치료 반응과 재발위험을 고려하여 개별 결정; 새로 시작할 때 sertraline을 흔히 고려</td><td>약물의 임의 중단을 피하고 산부인과·정신건강의학과 협진 고려</td></tr><tr><td><strong>QT 연장</strong> 위험</td><td>심장질환·전해질 이상·병용약을 평가</td><td><mark style="background-color:red;">고용량 escitalopram 주의</mark></td></tr><tr><td><strong>조증·경조증</strong> 의심</td><td>양극성장애 평가 및 정신건강의학과 협진</td><td>특히 양극성 I형에서는 항우울제 단독치료를 피함</td></tr></tbody></table>
 
 ### <mark style="color:orange;">Benzodiazepine (BZD)</mark>
 
-* 급성·중증 증상으로 즉각적 완화가 불가피한 경우에 한하여, 기간을 미리 정해 놓고(가능하면 1주 이내, 길어도 수 주) 최소 용량으로 사용
-  * <mark style="color:$info;">\[NICE CG113]</mark> 공황장애에서 장기 예후가 좋지 않아 처방하지 않을 것을 권고
-  * <mark style="color:$info;">\[WHO mhGAP 2023]</mark> 범불안장애·공황장애 성인의 치료제로 권고하지 않으며, 급성·중증 불안 증상의 응급 관리에 한하여 최대 3\~7일의 단기 조치로만 고려 가능(강한 권고)
-
-
-
-BZD는 일률적인 1차 병용약이 아님
-
-* 급성·중증 증상으로 즉각적 완화가 불가피한 경우에 한하여, 기간을 미리 정해 놓고(가능하면 1주 이내, 길어도 수 주) 최소 용량으로 사용
-* 항우울제 효과 발현까지의 기간 전체를 BZD로 메우는 방식은 권고하지 않음
-* 주요 지침의 BZD 권고
-  * WHO mhGAP (2023) : 범불안장애·공황장애 성인의 치료제로 BZD를 권고하지 않음
-    * 급성·중증 불안 증상의 응급 관리에 한하여 최대 3\~7일의 단기 조치로만 고려 가능
-  * NICE CG113 : 공황장애에서 BZD는 장기 예후가 좋지 않아 처방하지 않을 것을 권고
-  * 대한불안의학회 (2018) : 항우울제·BZD·CBT를 초기 치료 선택지로 제시 \[국내 전문가 합의]
-
-
-
-
-
-* 단기 효능은 있으나 의존·금단·장기 위험 때문에 일률적인 1차 병용약으로 권고하지 않음
-* 항우울제 효과 발현까지의 기간 전체를 BZD로 메우는 방식은 권고하지 않음
-* BZD를 예외적으로 사용하는 경우 정규 분할 투여와 필요시 투여 중 어느 방식이 우월하다고 일반화하지 않음. 사용 조건, 1일 최대 횟수, 총 사용기간, 중단 계획을 처방 시점에 미리 정하고 기록하며, 필요시 복용이 반복되면 치료 계획 자체를 재평가
-  * 반복적 필요시 복용은 "약을 지녀야 안전하다"는 '안전행동'을 강화하여 신체감각·상황 노출의 학습을 방해할 수 있으며, 짧은 반감기 약물에서는 투여 간 금단과 반동불안을 공황 재발로 오인할 위험도 있음
-* 알코올·BZD·오피오이드 사용장애가 있거나 과량복용 위험이 높은 환자에서는 가급적 피하고, 불가피하면 전문의 협진과 면밀한 모니터링. 제품별 투여 금기는 협진 여부와 관계없이 준수하며, 물질 금단의 치료는 공황 증상 완화 목적의 처방과 구분하여 별도 지침에 따라 관리
-* 고령자 : <mark style="background-color:red;">약물 감수성이 커 과진정·인지 저하·낙상 위험이 높으므로 가급적 피하고, 불가피하면 감량 투여</mark>
-* 규칙적으로 사용한 뒤에는 갑작스러운 중단을 피하고 사용기간·용량·금단 위험에 따라 감량을 개별화
+* 사용 원칙 : 급성·중증 증상으로 즉각적 완화가 불가피한 경우에 한하여, 기간을 미리 정해 놓고(가능하면 1주 이내, 길어도 수 주) 최소 용량으로 사용
+  * 단기 효능은 있으나 의존·금단·장기 위험 때문에 일률적인 1차 병용약으로 권고하지 않음
+  * 항우울제 효과 발현까지의 기간 전체를 BZD로 메우는 방식은 권고하지 않음
+* 주요 지침의 권고
+  * <mark style="color:$info;">\[WHO mhGAP 2023]</mark> : 범불안장애·공황장애 성인의 치료제로 권고하지 않음(강한 권고). 급성·중증 불안 증상의 응급 관리에 한하여 최대 3\~7일의 단기 조치로만 고려 가능
+  * <mark style="color:$info;">\[NICE CG113]</mark> : 공황장애에서 장기 예후가 좋지 않아 처방하지 않을 것을 권고
+  * <mark style="color:$info;">\[대한불안의학회 2018]</mark> : 항우울제·BZD·CBT를 초기 치료 선택지로 제시한 국내 전문가 합의
+* 투여 방식 : 정규 분할 투여와 필요시 투여 중 어느 방식이 우월하다고 일반화하지 않음
+  * 사용 조건, 1일 최대 횟수, 총 사용기간, 중단 계획을 처방 시점에 미리 정하고 기록
+  * 필요시 복용이 반복되면 치료 계획 자체를 재평가
+    * 반복적 필요시 복용은 "약을 지녀야 안전하다"는 '안전행동'을 강화하여 신체감각·상황 노출의 학습을 방해할 수 있음
+    * 짧은 반감기 약물에서는 투여 간 금단과 반동불안을 공황 재발로 오인할 위험이 있음
+* 알코올·BZD·오피오이드 사용장애가 있거나 과량복용 위험이 높은 환자 : 가급적 피하고, 불가피하면 전문의 협진과 면밀한 모니터링
+  * 제품별 투여 금기는 협진 여부와 관계없이 준수(예: [<mark style="color:blue;">자낙스</mark>](https://health.kr/drug/A11ABBBBB0920) - 수면무호흡증·중증 호흡부전·중증 간부전·알코올 또는 약물의존성)
+  * 물질 금단의 치료는 공황 증상 완화 목적의 처방과 구분하여 별도 지침에 따라 관리
+* 고령자 : 약물 감수성이 커 과진정·인지 저하·낙상 위험이 높으므로 가급적 피하고, 불가피하면 감량 투여
+* 운전 : 복용 후 운전 및 위험한 기계 조작을 금지하며, 다음 날 아침까지 잔류 진정이 있을 수 있음을 안내
+* 임신 후기·수유 : 신생아 진정·호흡 억제·금단 증상을 고려하여 산부인과·정신건강의학과 협진
+* 중단 : 규칙적으로 사용한 뒤에는 갑작스러운 중단을 피하고 사용기간·용량·금단 위험에 따라 감량을 개별화 <mark style="color:$info;">\[Joint BZD Tapering Guideline 2025]</mark>
+  * 장기 복용 : 5\~10%씩 2\~4주 간격으로 시작하고 통상 2주에 25%를 넘지 않도록 조절
+  * 저용량 단기 사용 : 더 빠른 감량 가능
+  * alprazolam : 짧은 반감기로 투여 간 금단·반동불안이 나타날 수 있어 작은 용량 단위로 감량. 감량이 어려우면 등가용량의 불확실성·간기능·상호작용을 고려하여 장시간형 BZD 전환을 선택적으로 고려약제 선택 : 연령, 간·신기능, 병용 진정제, 낙상·운전 위험과 허가사항을 확인
 
 {% hint style="danger" %}
-**Benzodiazepine 병용 및 활동 관련 경고**
-
-* 오피오이드·알코올·기타 진정제와 병용 시 과도한 진정, 호흡 억제, 혼수 및 사망 위험이 증가함. 불가피한 경우 최소 용량·최단 기간으로 제한하고 호흡 상태를 면밀히 관찰
-* 복용 후 운전 및 위험 기계 조작을 금지하며, 다음 날 아침까지 잔류 진정이 있을 수 있음을 안내
-* [<mark style="color:blue;">자낙스</mark>](https://health.kr/drug/A11ABBBBB0920)는 수면무호흡증·중증 호흡부전·중증 간부전·알코올 또는 약물의존성 환자 등에 투여 금기. 다른 BZD도 제품별 금기를 확인하고, 고령·허약 환자에서는 낙상·진정 위험 때문에 가급적 회피
-* 임신 후기·수유 중 사용은 신생아 진정·호흡 억제·금단 증상을 고려하여 산부인과·정신건강의학과 협진
+**오피오이드·알코올 병용 경고** : 오피오이드·알코올·기타 진정제와 병용 시 과도한 진정, 호흡 억제, 혼수 및 사망 위험이 증가함. 불가피한 경우 최소 용량·최단 기간으로 제한하고 호흡 상태를 면밀히 관찰
 {% endhint %}
 
-<table><thead><tr><th width="197">Benzodiazepine</th><th width="196">저용량 시작 예</th><th>주의</th></tr></thead><tbody><tr><td>alprazolam<br><mark style="color:blue;">[자낙스]</mark></td><td>0.25~0.5 ㎎ 필요시<br>(1일 2~3회 이내)</td><td>공황장애 적응증 보유; 짧은 반감기와 고효능으로 투여 간 금단·반동불안·의존 위험에 주의</td></tr><tr><td>clonazepam <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB1153"><mark style="color:blue;">리보트릴</mark></a><mark style="color:blue;">]</mark></td><td>0.25~0.5 ㎎ 1일 1~2회</td><td>긴 반감기로 투여 간 금단이 적어 예기불안이 지속될 때 유리; 낙상·운전 주의</td></tr><tr><td>lorazepam <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB0914"><mark style="color:blue;">아티반</mark></a><mark style="color:blue;">]</mark></td><td>0.25~0.5 ㎎ 1일 1~2회</td><td>반감기·금단·진정 고려</td></tr><tr><td>diazepam <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11AFFFFF0149"><mark style="color:blue;">디아제팜</mark></a><mark style="color:blue;">]</mark></td><td>2 ㎎ 1일 1~2회</td><td>긴 반감기와 활성 대사체; 고령자에서 축적 - 공황장애 브릿지 목적으로는 우선 선택하지 않음</td></tr></tbody></table>
-
-{% hint style="info" %}
-BZD의 선택·용량은 환자 연령, 간·신기능, 병용 진정제, 낙상·운전 위험과 <mark style="background-color:red;">허가사항</mark>을 확인하여 최소화한다.\
-장기 복용에서 감량이 필요한 경우 일반적으로 5\~10%씩 2\~4주 간격으로 시작하고 통상 2주에 25%를 넘지 않도록 개별화한다. 다만 저용량을 짧게 사용한 환자는 더 빠른 감량이 가능하다.\
-Alprazolam은 짧은 반감기로 투여 간 금단과 반동불안이 나타날 수 있으므로 작은 용량 단위로 감량하고, 감량이 어려우면 등가용량의 불확실성·간기능·상호작용을 고려하여 장시간형 BZD 전환을 선택적으로 고려한다.\
-[<mark style="color:$info;">Joint BZD Tapering Guideline 2025</mark>](https://pmc.ncbi.nlm.nih.gov/articles/PMC12463801/) / 국내 지침 간 BZD 권고 차이는 대한불안의학회지 2025;21(2):35-41 참조
-{% endhint %}
+<table><thead><tr><th width="126">BZD</th><th width="196">저용량 시작 예</th><th>주의</th></tr></thead><tbody><tr><td>alprazolam<br><mark style="color:blue;">[자낙스]</mark></td><td>0.25~0.5 ㎎ 필요시<br>(1일 2~3회 이내)</td><td>공황장애 적응증 보유; 짧은 반감기와 고효능으로 투여 간 금단·반동불안·의존 위험에 주의</td></tr><tr><td>clonazepam <br><mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB1153"><mark style="color:blue;">리보트릴</mark></a><mark style="color:blue;">]</mark></td><td>0.25~0.5 ㎎ 1일 1~2회</td><td>긴 반감기로 투여 간 금단이 적어 예기불안이 지속될 때 유리; 낙상·운전 주의</td></tr><tr><td>lorazepam <br><mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB0914"><mark style="color:blue;">아티반</mark></a><mark style="color:blue;">]</mark></td><td>0.25~0.5 ㎎ 1일 1~2회</td><td>반감기·금단·진정 고려</td></tr><tr><td>diazepam <br><mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11AFFFFF0149"><mark style="color:blue;">디아제팜</mark></a><mark style="color:blue;">]</mark></td><td>2 ㎎ 1일 1~2회</td><td>긴 반감기와 활성 대사체; 고령자에서 축적 - 공황장애 브릿지 목적으로는 우선 선택하지 않음</td></tr></tbody></table>
 
 ***
 
