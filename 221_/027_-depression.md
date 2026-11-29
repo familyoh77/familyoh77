@@ -182,8 +182,8 @@
   5. 낮은 집중력 또는 의사 결정 장애
   6. 절망감
 * C. 2년 동안 A 및 B의 증상이 없던 기간이 ＞2달 지속된 적이 없음
-* D. <mark style="background-color:red;">주요우울장애의 진단 기준이 2년 동안 지속적으로 충족될 수 있음</mark>
-  * <mark style="background-color:red;">이 2년 중 주요우울 삽화의 진단 기준을 충족하는 시기가 있으면 주요우울장애를 추가로 진단함</mark>
+* D. 주요우울장애의 진단 기준이 2년 동안 지속적으로 충족될 수 있음
+  * 이 2년 중 주요우울 삽화의 진단 기준을 충족하는 시기가 있으면 주요우울장애를 추가로 진단함
 * E. 조증 삽화 또는 경조증 삽화가 있었던 적이 없음
 * F. 증상이 조현병 스펙트럼 또는 기타 정신병적 장애로 더 잘 설명되지 않음
 * G. 증상은 물질(예: 약물) 또는 다른 의학적 상태(예: 갑상선저하증)의 생리학적 영향에 의한 것이 아님
@@ -192,7 +192,7 @@
 #### <mark style="color:$primary;">계절성 정동장애 (Seasonal affective disorder)</mark>
 
 * 계절적 특성을 갖는 우울증
-* DSM-5-TR에서는 독립 진단이 아닌 <mark style="background-color:red;">재발성 주요우울장애·양극성장애(제I·II형)</mark>의 명시자(with seasonal pattern)
+* DSM-5-TR에서는 독립 진단이 아닌 재발성 주요우울장애·양극성장애(제I·II형)의 명시자(with seasonal pattern)
 * 여성에서 흔함
 * 증상 : 무기력, 피로, 체중 증가, 과다 수면, 탄수화물 갈망
 * 치료 : 광선치료가 1차 치료(1만 lux 광원을 매일 아침 약 30분 노출; 항우울제 병행 가능)
@@ -630,7 +630,7 @@ class Ref caution
 
 <table data-search="false"><thead><tr><th>동반 질환</th><th>선호 1순위</th><th>선호 2순위</th><th>선호 3순위</th></tr></thead><tbody><tr><td><strong>당뇨</strong></td><td>escitalopram</td><td>sertraline</td><td>bupropion</td></tr><tr><td><strong>고혈압</strong></td><td>escitalopram</td><td>sertraline</td><td>tianeptine</td></tr><tr><td><strong>갑상선 질환</strong></td><td>escitalopram</td><td>sertraline</td><td>fluoxetine</td></tr><tr><td><strong>간/신장 질환</strong></td><td>escitalopram</td><td>sertraline</td><td>tianeptine</td></tr><tr><td><strong>뇌전증</strong></td><td>escitalopram</td><td>sertraline</td><td>tianeptine</td></tr><tr><td><strong>파킨슨병</strong></td><td>escitalopram</td><td>sertraline</td><td>bupropion</td></tr><tr><td><strong>만성통증</strong></td><td>duloxetine</td><td>milnacipran</td><td>venlafaxine</td></tr><tr><td><strong>심혈관 질환</strong></td><td>sertraline</td><td>escitalopram</td><td>tianeptine</td></tr><tr><td><strong>부정맥</strong></td><td>sertraline</td><td>escitalopram</td><td>fluoxetine</td></tr></tbody></table>
 
-* <mark style="background-color:red;">이 표와 아래 두 표(약물 안전성·약물 부작용)는</mark> 전문가 설문의 선호 순위이며, 치료 단계나 권고등급을 의미하지 않음
+* 이 표와 아래 두 표(약물 안전성·약물 부작용)는 전문가 설문의 선호 순위이며, 치료 단계나 권고등급을 의미하지 않음
 * 간·신장질환에서는 중증도와 약제별 금기·감량 기준을 우선 적용함. sertraline은 중등도\~중증 간장애에 투여하지 않음
 * escitalopram은 QT 연장 또는 QT 연장 약물 병용 시 금기. 심장질환에서는 ECG·전해질과 병용약물을 확인
 
