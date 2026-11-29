@@ -343,19 +343,21 @@ flowchart TD
     R -- "충분" --> Keep["<u>관해까지 치료</u><br/>• 관해 후 6~12개월 이상 유지"]
     R -- "부분/불충분" --> Adj["<u>순응도·진단·용량 재점검</u><br/>• 최적화·교체·병행 또는 의뢰"]
     Mild -- "약물 시작" --> Early
-    Mild -- "약물 없이 관찰" --> Follow["2~4주 내 추적·악화 시 <br/>치료 강화"]
+    Mild -- "약물 없이 관찰" --> Follow["2~4주 내 추적·<br/>악화 시 치료 강화"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef question fill:#fff9c4,stroke:#ffe082
     classDef emergency fill:#ffdddd,stroke:#d32f2f,stroke-width:2px
-    classDef evaluation fill:#f1f8e9,stroke:#9ccc65
+classDef plain fill:#ECECFF,stroke:#9370DB
+class Diff,Dx,P2,Early,Review plain
+classDef caution fill:#fdebd0,stroke:#e67e22
+class Ref caution
     classDef treatment fill:#e3f2fd,stroke:#64b5f6
-    classDef followup fill:#e8eaf6,stroke:#7986cb
+    classDef followup fill:#d0e8ff,stroke:#1a6abf
     class Start start
     class RF,Q,Bipolar,Sev,R question
     class ER emergency
-    class P2,Dx,Diff,Ref,Early,Review,Adj evaluation
     class Mild,Mod,Keep treatment
-    class Obs,Follow followup
+    class Obs,Follow,,Adj followup
 ```
 
 <p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : USPSTF 2023; NICE NG222 2022; KMAP-DD 2025)</mark></em></p>
