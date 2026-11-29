@@ -144,7 +144,8 @@ flowchart TD
 KMAP-GAD 2024·KMAP-DD 2025는 국내 전문가 합의이며 국제 근거기반 지침과 권고 순위가 다를 수 있음. KMAP-GAD에서 초기 항우울제+항불안제 병용이 선호되었다는 결과를 모든 환자의 BZD 병용 권고로 해석하지 않음. 질환별 상세 전략은 025\~028을 참조함.
 {% endhint %}
 
-## <mark style="color:green;">항우울제</mark>
+## <mark style="color:green;">항우울제</mark><a href="#antidepressants" id="antidepressants"></a>
+
 
 {% hint style="info" %}
 **Hyperbolic tapering 개념** : SSRI·SNRI의 세로토닌 수송체(SERT) 점유율은 약물 용량에 비례하지 않고 쌍곡선(hyperbolic) 관계로 변화함. 즉 고용량 구간에서는 용량을 크게 줄여도 수송체 점유율 변화가 작지만, 저용량 구간에서는 조금만 줄여도 수송체 점유율이 급격히 변함. 따라서 감량 후반부일수록 더 작은 폭으로, 더 천천히 줄이는 접근을 고려함. 이는 약리학적 모델에 근거한 설명이며, 실제 감량 속도는 중단 증상·치료기간·환자 선호에 따라 개별화함.\
@@ -230,7 +231,8 @@ venlafaxine XR·duloxetine도 같은 원리가 적용되나, 서방·장용 제�
 
 > Amoxapine \[아디센]은 현행 국내 공급을 확인하지 못하여 현재 처방용 표에서 제외함. 국내 미유통 또는 사용이 드문 desipramine, protriptyline, trimipramine, maprotiline 등은 국내 허가·공급을 확인한 경우에만 처방표에 포함함. 표의 대표 제품명 역시 실제 유통 여부를 재확인함.
 
-## <mark style="color:green;">항불안제</mark>
+## <mark style="color:green;">항불안제</mark><a href="#anxiolytics" id="anxiolytics"></a>
+
 
 ### <mark style="color:orange;">Benzodiazepine</mark>
 
