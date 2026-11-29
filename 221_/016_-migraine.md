@@ -401,7 +401,7 @@ flowchart TD
 ### <mark style="color:orange;">예방 치료 용법</mark>
 
 * 예방 치료 목표 : 일반적으로 두통 빈도 ≥50% 감소를 목표로 하되, 만성편두통에서는 두통일수 ≥30% 감소와 기능·삶의 질 개선도 임상적으로 의미 있는 반응으로 평가할 수 있음
-  * 빈도, 강도, 동반 증상, 급성약 사용, 환자별 목표를 함께 평가
+  * 월 두통일수·편두통일수·급성기 약물 사용일수를 구분해 기록하고, 강도·동반 증상·환자별 목표를 함께 평가
 * 저용량 투여 → 2\~4주마다 효과와 부작용 평가 → 효과가 나타날 때까지 증량
 * 효과 및 부작용 모니터링을 위하여 두통일기 작성 권고
 * 대부분의 예방약은 권장 내약 용량에서 최소 8\~12주 투여 후 효과 판정 <mark style="color:$info;">\[AAN/AHS 2026]</mark>
@@ -437,6 +437,7 @@ flowchart TD
 * topiramate : 보통 25 ㎎ hs로 시작하여 1주 이상 간격으로 25 ㎎/일씩 증량, 권장 목표 100 ㎎/일을 2회 분복; 내약성에 따라 더 낮은 용량 사용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">토파맥스</mark>](https://www.health.kr/drug/2020080600008)<mark style="color:blue;">]</mark>
   * 부작용 : 감각 이상(저림), 복통, 구역, 피로, 맛 변화, 설사, 체중 감소, 기억/집중력 장애, 신결석
   * 주의 : 신결석 병력; 급성 근시·이차 폐쇄각녹내장 가능성. 갑작스러운 시력 저하·안통 시 즉시 중단·긴급 안과 평가
+  * 고염소혈증성 정상 음이온차 대사성 산증이 생길 수 있으므로 투여 전과 치료 중 혈청 중탄산염 확인을 권장
   * 200 ㎎/d 초과 용량에서는 호르몬 피임 효과가 감소할 수 있음을 설명
   * 신장애 : CrCl ＜70 ㎖/min/1.73 m²에서 시작·유지 용량을 1/2로 감량
 * divalproex 서방정 : 500 ㎎ qd로 1주 시작 후 1,000 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">데파코트서방 500 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO4807)<mark style="color:blue;">]</mark>
@@ -444,6 +445,8 @@ flowchart TD
 * valproate 제제 공통
   * 부작용 : 구역, 체중 증가, 떨림, 탈모, 졸림
   * 주의/금기 : 간질환, 췌장염, 저혈소판증
+  * 투여 전 간기능·혈소판·응고 검사 시행. 간기능은 특히 첫 6개월 동안, 혈소판·응고 검사는 치료 중 주기적으로 확인
+  * 설명되지 않는 기면·구토·의식 변화가 생기면 간기능이 정상이더라도 고암모니아혈증성 뇌병증을 고려하여 혈중 암모니아 확인
   * 다낭성 난소 증후군(PCOS) 병력 여성에서도 주의 - 안드로겐 과잉 및 배란 장애를 악화시킬 수 있음
 
 #### <mark style="color:$primary;">항우울제</mark>
@@ -469,6 +472,7 @@ flowchart TD
 #### <mark style="color:$primary;">항고혈압제 (ARB·ACE 억제제)</mark>
 
 * 편두통 예방은 모두 허가 외 사용
+* 시작 전 및 시작·증량 후 1\~2주 이내 Cr/eGFR·K 확인. 이후 위험도에 따라 추적
 * 삽화편두통 예방에 telmisartan의 근거를 낮은 확실성으로 평가. 치료하지 않은 고혈압이 동반된 편두통 환자에게는 enalapril·nifedipine·telmisartan으로 두 질환을 함께 치료할 수 있음을 안내할 수 있음. 널리 사용되는 candesartan은 해당 지침의 분석 기준상 근거 불충분 <mark style="color:$info;">\[AAN/AHS 2026]</mark>
   * 대한두통학회는 candesartan(근거수준 I, 약한 찬성)과 lisinopril(근거수준 IV, 약한 찬성)을 고려할 수 있는 약제로 제시하고 nifedipine·telmisartan은 권고하지 않아 지침 간 차이가 있음 <mark style="color:$info;">\[Headache Pain Res 2025]</mark>
   * AAN/AHS 2026의 체계적 고찰은 2024년 6월까지의 연구를 바탕으로 함. 이후 발표된 삽화편두통 무작위시험에서 candesartan 16 ㎎/d가 위약보다 월 편두통일수를 유의하게 줄였음 <mark style="color:$info;">\[Lancet Neurol 2025]</mark>; 국내 지침과 동반 고혈압을 종합하여 선택
