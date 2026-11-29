@@ -19,7 +19,8 @@
 #### <mark style="color:$primary;">신체증상 중심의 우울증 표현 (Somatic presentations of depression)</mark>
 
 * 일차 의료 기관을 방문하는 우울증 환자의 상당수는 우울한 기분보다 두통, 만성 통증, 소화불량, 피로감, 기력 저하 등 신체 증상을 주 호소로 먼저 제시함. 특히 노인 우울증에서 흔함
-* 신체 증상이 반복되고 기질적 원인이 불명확한 경우 우울증을 적극적으로 감별해야 하는 한편, 신체 증상만으로 우울증을 진단하지 않고 전체 우울 증상과 기능 손상을 평가함
+* <mark style="background-color:red;">신체 증상이 반복되고 기질적 원인이 불명확하면 우울증을 적극적으로 감별함</mark>
+  * <mark style="background-color:red;">단, 신체 증상만으로 진단하지 않고 전체 우울 증상과 기능 손상을 평가함</mark>
 * 전통적 용어인 가면우울증(masked depression)은 DSM-5-TR의 공식 진단명이 아님
 
 ## <mark style="color:green;">원인</mark>
@@ -131,7 +132,7 @@
   * 양성 시 진단·치료·추적이 가능한 체계와 연계하며, 선별검사는 임상적 평가를 대신하지 않음
 * 자살 위험 선별 : 무증상 성인의 일률적 자살 위험 선별은 근거 불충분(I statement). 우울 증상이 있으면 자살 위험을 반드시 평가
 * 검사 주기 : 정해지지 않음. 임상적으로 결정
-* 검사 도구 : 특정하지 않음; 일반 인구- PHQ, 고령- GDS, [임신 - 에든버러척도](028_-postpartum-depression.md#edinburgh-postnatal-depression-scale-epds)
+* 검사 도구 : 특정하지 않음; <mark style="background-color:red;">일반 성인 - PHQ, 고령 - GDS, 임신·산후 - EPDS</mark>(☞ [<mark style="background-color:red;">주산기/산후 우울증</mark>](028_-postpartum-depression.md#edinburgh-postnatal-depression-scale-epds))
 * 선별검사에서 양성 시 다른 정신 질환(예: 불안, 공황장애)에 대해서도 검사 시행
 
 <a id="dsm-5-tr"></a>
@@ -204,7 +205,7 @@ C. 2년 동안 A 및 B의 증상이 없던 기간이 ＞2달 지속된 적이 �
 
 D. 주요우울증의 진단 기준이 2년 동안 지속될 수 있음
 
-E. 조증 삽화 또는 경조증 삽화가 있었던 적이 없음
+E. 조증 삽화 또는 경조증 삽화가 있었던 적이 없으며<mark style="background-color:red;">, 순환성장애의 진단 기준을 충족한 적도 없음</mark>
 
 F. 증상이 조현병 스펙트럼 또는 기타 정신병적 장애로 더 잘 설명되지 않음
 
@@ -217,7 +218,7 @@ H. 증상이 사회적, 직업적, 또는 다른 중요한 기능 영역에서 �
 * 계절적 특성을 갖는 우울증
 * DSM-5-TR에서는 독립 진단이 아닌 주요우울장애·양극성장애의 명시자(with seasonal pattern)
 * 여성에서 흔함
-* 증상 : 무기력, 피로, 체중 증가, 과다 수면, 삽화적 탄수화물 갈망
+* 증상 : 무기력, 피로, 체중 증가, 과다 수면, <mark style="background-color:red;">탄수화물 갈망</mark>
 * 치료 : 광선치료가 1차 치료(1만 lux 광원을 매일 아침 약 30분 노출; 항우울제 병행 가능)
   * bupropion XL은 계절성 삽화 예방에 FDA 승인
 
@@ -388,7 +389,7 @@ flowchart TD
 ### <mark style="color:orange;">치료 방침</mark>
 
 * 덜 심한 우울증(less severe; 역치하·경도 포함) : 정신치료·운동·가이드 자가치료 등을 우선 선택. NICE는 PHQ-9 ＜16을 구분의 참고 지표로 사용하지만, 점수만으로 중증도나 치료를 결정하지 않음
-  * 항우울제는 환자가 원하거나 과거 반응이 좋았던 경우 외에는 일률적 1차 치료로 권하지 않음 <mark style="color:$info;">\[NICE NG222, 2022]</mark>
+  * 항우울제는 환자가 원하거나 과거 반응이 좋았던 경우 외에는 일률적 1차 치료로 권하지 않음 <mark style="color:$info;background-color:red;">\[NICE NG222]</mark>
 * 중등도 이상 : 항우울제 또는 근거기반 정신치료; 중증에서는 병합 권장 <mark style="color:$info;">\[CANMAT 2023]</mark>
 * 고령에서는 심리사회적 치료를 선호하는 경우가 많음
 * 방문마다 PHQ-9로 반응을 측정하여 치료를 조정(measurement-based care)
@@ -408,7 +409,8 @@ flowchart TD
   * 식이 중재가 중등도 이상 우울증의 보조 치료로 효과를 보인 RCT(SMILES)가 있음 <mark style="color:$info;">\[BMC Med 2017]</mark>
 * [운동](../231_/216_-physical-activity-guideline.md) : 걷기·조깅, 요가, 근력운동이 우울 증상 감소에 효과적이며 강도가 높을수록 효과가 큼 <mark style="color:$info;">\[BMJ 2024]</mark>
 * 디지털 치료기기(DTx) : CBT 기반 디지털 중재를 경증\~중등도 우울증의 보조치료로 고려할 수 있음
-  * [블루케어](https://www.bluekare.kr/)(CBT 기반 모바일)와 [치유포레스트](https://www.mindsai.co.kr/ko/rnd)(VR 기반) 등 제품별로 허가된 대상·사용 목적과 임상 근거를 확인하여 적용. 모바일 앱과 의료기관의 VR 프로그램은 이용 방식이 다르므로 각 제품의 처방·사용 절차와 비용·급여 여부를 확인
+  * [블루케어](https://www.bluekare.kr/)(CBT 기반 모바일), [치유포레스트](https://www.mindsai.co.kr/ko/rnd)(VR 기반) 등<mark style="background-color:red;"> - 제품별 허가 대상·사용 목적과 임상 근거를 확인하여 적용</mark>
+  * <mark style="background-color:red;">모바일 앱과 의료기관의 VR 프로그램은 이용 방식이 다르므로 처방·사용 절차와 비용·급여 여부를 각각 확인</mark>
 
 ### <mark style="color:orange;">정신 치료</mark>
 
@@ -437,8 +439,8 @@ flowchart TD
 * 부작용 : 성 기능 저하, 구역, 복통, 어지럼, 불면증, 두통; 특히 복용 첫 주에 많음
 * 성기능 장애 : SSRI/SNRI 장기 복용 시 성기능 장애(약 30\~60%)가 흔한 중단 원인
   * 투약 전 미리 안내하고, 부작용이 현저한 경우 bupropion 또는 mirtazapine으로 교체하거나 용량 감량
-* 세로토닌 증후군 주의 : clonus·반사항진, 고열, 발한, 빈맥, 의식 변화 등 발생 즉시 약물 중단 후 응급 평가
-  * 정신질환 치료용 MAOI와 병용 금기이며 약제별 휴약기간을 지킴. Linezolid·정맥주사용 methylene blue 투여 중 항우울제 시작도 제품별 금기를 확인
+* <mark style="background-color:red;">세로토닌증후군</mark> 주의 : clonus·반사항진, 고열, 발한, 빈맥, 의식 변화 등 발생 즉시 약물 중단 후 응급 평가
+  * 정신질환 치료용 MAOI와 병용 금기이며 약제별 휴약기간을 지킴. <mark style="background-color:red;">linezolid</mark>·정맥주사용 methylene blue 투여 중 항우울제 시작도 제품별 금기를 확인
   * 그 외 tramadol, fentanyl, dextromethorphan, lithium, St John’s wort 등 세로토닌성 약물 병용 시 세로토닌증후군 위험에 주의
 * CYP2D6 억제 작용 주의 : 강력한 CYP2D6 억제제 - fluoxetine, paroxetine, bupropion
   * 다약제 복용 환자와 고령자에서 상호작용·내약성에 주의
@@ -449,14 +451,15 @@ flowchart TD
   * 고위험군은 PPI 병용 고려
 * escitalopram, sertraline : 약물 상호 작용이 적음
 * escitalopram : 10 ㎎/d, 10\~20 ㎎/d <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11AOOOOO5474">렉사프로</a>]</mark>
-  * 고령자는 5 ㎎/d로 시작하고 통상 10 ㎎/d 이내 (QT 연장; 국내 허가사항은 구체적 상한 수치 미명시)
+  * 고령자는 5 ㎎/d로 시작하고 통상 10 ㎎/d 이내<mark style="background-color:red;">(QT 연장 위험; 허가사항은 시작 용량 절반·더 낮은 최대 용량 고려로만 기술)</mark>
 * fluoxetine : 20 ㎎/d 아침, 20\~60 ㎎/d <mark style="color:blue;">[<a href="https://health.kr/drug/A11ABBBBB0367">푸록틴</a>]</mark> (8세 이상 소아·청소년 주요우울장애 FDA 승인)
   * 신경성 폭식증 적응
 * paroxetine : 10 ㎎/d, 20\~50 ㎎/d <mark style="color:blue;">[<a href="https://health.kr/drug/A11A0740A0377">세로자트</a>]</mark>; CR 25 ㎎/d, 25\~62.5 ㎎/d <mark style="color:blue;">[<a href="https://health.kr/drug/A11AOOOOO2721">팍실 CR</a>]</mark>
   * 항콜린 작용·체중 증가
   * 고령자에서 가급적 회피
 * sertraline : 25\~50 ㎎/d, 50\~200 ㎎/d <mark style="color:blue;">[<a href="https://health.kr/drug/A11A0310A0239">졸로푸트</a>]</mark>
-* Fluvoxamine의 기존 듀미록스 50·100 ㎎은 2022년 공급 중단 공지가 있어 현행 처방 선택목록에서 제외함. 해외 약물·기존 복용력을 확인할 때 CYP1A2·2C19 억제 작용과 tizanidine 병용 금기, theophylline·clozapine 상호작용에 유의
+* <mark style="background-color:red;">fluvoxamine : 듀미록스 50·100 ㎎은 2022년 공급 중단 공지가 있어 처방 선택목록에서 제외함</mark>
+  * <mark style="background-color:red;">해외 처방·기존 복용력이 있으면 CYP1A2·2C19 억제 작용, tizanidine 병용 금기, theophylline·clozapine 상호작용에 유의</mark>
 * 고령 및 청소년, 간질환/불안증/공황장애 동반 시 저용량으로 시작
 
 {% hint style="warning" %}
@@ -474,23 +477,24 @@ flowchart TD
 * duloxetine : 적응을 위해 30 ㎎ qd로 1주간 시작 가능, 통상 60 ㎎ qd <mark style="color:blue;">[<a href="https://health.kr/drug/2014052800008">드록틴</a>]</mark>, <mark style="color:blue;">\[<a href="https://health.kr/drug/2014063000023">듀로셉톨</a>]</mark>
   * 최대 120 ㎎/d까지 연구되었으나 60 ㎎/d 초과 용량의 추가 이익 근거는 없음
   * neuropathic pain 적응
-  * 국내 금기 : 간질환, 중증 신장애(CrCl ＜30 ㎖/min)·투석이 필요한 말기 신질환, 조절되지 않는 고혈압·협우각 녹내장 및 MAOI 관련 병용·휴약기간 금기(☞ [통증](../220_/001_-pain.md)). 과음 환자에서도 간독성 위험을 고려하여 회피
-  * 정신질환 치료용 MAOI 중단 후 14일 이내 duloxetine을 시작하지 않으며, duloxetine 중단 후 5일 이내 MAOI를 시작하지 않음. Linezolid·정맥주사용 methylene blue 등 MAOI 작용 약물도 제품별 금기 확인
+  * <mark style="background-color:red;">금기</mark> : 간질환, 중증 신장애(CrCl ＜30 ㎖/min)·투석이 필요한 말기 신질환, 조절되지 않는 고혈압·협우각 녹내장 및 MAOI 관련 병용·휴약기간 금기(☞ [통증](../220_/001_-pain.md)). 과음 환자에서도 간독성 위험을 고려하여 회피
+  * 정신질환 치료용 MAOI 중단 후 14일 이내 duloxetine을 시작하지 않으며, duloxetine 중단 후 5일 이내 MAOI를 시작하지 않음. <mark style="background-color:red;">linezolid</mark>·정맥주사용 methylene blue 등 MAOI 작용 약물도 제품별 금기 확인
 * venlafaxine XR : 37.5 ㎎/d, 최대 225 ㎎/d <mark style="color:blue;">[<a href="https://health.kr/drug/A11ADDDDD0700">이팩사 XR</a>]</mark>
 * desvenlafaxine : 50 ㎎ qd (50 ㎎ 초과 시 추가 이익 근거 없고 이상반응 증가) <mark style="color:blue;">[<a href="https://health.kr/drug/2014020700002">프리스틱</a>]</mark>
 * milnacipran : 우울증은 25 ㎎/d로 시작하여 점차 증량, 유지 50 ㎎ bid(100 ㎎/d), 아침·저녁 식사 중 복용 <mark style="color:blue;">[<a href="https://health.kr/drug/A11ACCCCC0074">익셀</a>]</mark>
   * 고령자의 우울증은 25 ㎎/d를 2\~3회 분할하여 시작하고 최대 60 ㎎/d; 신부전 환자는 신기능에 따라 감량
-  * 국내 적응증은 우울증과 섬유근육통
+  * <mark style="background-color:red;">적응증은</mark> 우울증과 섬유근육통
 
 #### <mark style="color:$primary;">TCA</mark>
 
 * 부작용 및 과용 시 치명적 손상 위험을 고려하여 2차 선택
 * 주의 : 고령(부작용 증가), 갑상선항진증, 심혈관 질환, 간질환, 당뇨병(혈당 상승) 등. 약제별 금기를 먼저 확인하고 투여 가능한 환자에서 신중히 사용
-* 국내 amitriptyline([<mark style="color:blue;">에트라빌</mark>](https://www.health.kr/drug/A11A0570A0148)) 금기 : 심근경색 회복 초기, 녹내장, 전립선비대 등 배뇨장애, 부정맥, 급성 섬망, 중추신경억제제·알코올 급성 중독, 대뇌손상·무과립구증, MAOI 투여 중인 환자 등. TCA 과민증 및 첨가제 관련 금기도 확인하며, 다른 TCA에는 해당 제품의 허가사항을 각각 적용(☞ [통증](../220_/001_-pain.md))
+* amitriptyline([<mark style="color:blue;">에트라빌</mark>](https://www.health.kr/drug/A11A0570A0148)) 금기 : 심근경색 회복 초기, 녹내장, 전립선비대 등 배뇨장애, 부정맥, 급성 섬망, 중추신경억제제·알코올 급성 중독, 대뇌손상·무과립구증, MAOI 투여 중인 환자 등
+  * <mark style="background-color:red;">TCA 과민증·첨가제 관련 금기도 확인하며, 다른 TCA는 해당 제품의 허가사항을 각각 적용</mark>(☞ [통증](../220_/001_-pain.md))
 * 부작용 : 입마름, 시야 흐림, 변비, 요 정체, 빈맥, 혼돈
 * 과량 복용 시 치명적이므로 자살 위험 환자에서는 처방량을 제한 (예: 1주분)
 * amitriptyline : 30\~75 ㎎/d를 2\~3회 분할 투여, 필요시 150 ㎎/d까지 점차 증량, 드물게 300 ㎎/d까지 증량 <mark style="color:blue;">[에트라빌]</mark>
-  * 위 용량은 국내 우울증 허가 용법이며, 고용량은 전문진료에서 독성·심혈관 위험을 평가하여 결정. [통증](../220_/001_-pain.md)의 저용량 허가 외 통증 용법과 구분
+  * 위 용량은 <mark style="background-color:red;">우울증 허가 용법이며,</mark> 고용량은 전문진료에서 독성·심혈관 위험을 평가하여 결정. [통증](../220_/001_-pain.md)의 저용량 허가 외 통증 용법과 구분
 * imipramine : 25\~50 ㎎/d, 100\~300 ㎎/d <mark style="color:blue;">[<a href="https://health.kr/drug/A11A0970A0140">이미프라민</a>]</mark>
 * nortriptyline : 25 ㎎/d, 50\~150 ㎎/d <mark style="color:blue;">[<a href="https://health.kr/drug/A11A1130A0033">센시발</a>]</mark>
 
@@ -502,10 +506,10 @@ flowchart TD
   * 정신운동 지체, 피로감, 집중력 저하에 유용
   * 초기 불안·불면 악화 가능
   * 뇌전증 또는 현재·과거 신경성 식욕부진증·폭식증 환자에게 금기; 강력한 CYP2D6 억제 작용
-* vilazodone : serotonin partial agonist & reuptake inhibitor(SPARI); 10\~40 ㎎/d (국내 미허가)
+* vilazodone : serotonin partial agonist & reuptake inhibitor(SPARI); 10\~40 ㎎/d <mark style="background-color:red;">(미허가)</mark>
 * vortioxetine : 성인 10 ㎎ qd 시작, 반응·내약성에 따라 5\~20 ㎎/d <mark style="color:blue;">\[<a href="https://health.kr/drug/2014082000025">브린텔릭스</a>]</mark>
   * serotonin 수용체 조절/자극; 인지 증상 개선 근거(일부 RCT)
-  * 구역 흔함; 65세 이상은 5 ㎎ qd 시작, 10 ㎎/d 이상은 신중히 사용. Bupropion·fluoxetine·paroxetine 등 강력한 CYP2D6 억제제 병용 시 감량 고려
+  * 구역 흔함; 65세 이상은 5 ㎎ qd 시작, 10 ㎎/d 이상은 신중히 사용. <mark style="background-color:red;">bupropion</mark>·fluoxetine·paroxetine 등 강력한 CYP2D6 억제제 병용 시 감량 고려
 * mirtazapine : 15\~45 ㎎/d <mark style="color:blue;">[<a href="https://health.kr/drug/A11ABBBBB1118">레메론</a>]</mark>
   * 진정·졸림, 식욕 및 체중 증가, 어지럼에 주의
 * tianeptine : 12.5 ㎎ tid; 70세 이상·신장애·중증 간장애 시 12.5 ㎎ bid <mark style="color:blue;">[<a href="https://health.kr/drug/A11ABBBBB2430">스타브론</a>]</mark>
@@ -522,7 +526,7 @@ flowchart TD
 #### <mark style="color:$primary;">대체 요법</mark>
 
 * s-adenosyl-L-methionine : 근거 제한적
-* St John’s wort(Hypericum perforatum) : 일부에서 경증 우울증에 대하여 유효하나 치료 적정량 및 효과의 지속 여부에 대한 연구가 미흡하며 다른 약물과의 상호 작용 문제로 처방 권고 안 함 <mark style="color:$info;">\[NICE NG222, 2022]</mark>
+* St John’s wort(Hypericum perforatum) : 일부에서 경증 우울증에 대하여 유효하나 치료 적정량 및 효과의 지속 여부에 대한 연구가 미흡하며 다른 약물과의 상호 작용 문제로 처방 권고 안 함 <mark style="color:$info;background-color:red;">\[NICE NG222]</mark>
 
 ### <mark style="color:orange;">부작용 관리 원칙</mark>
 
@@ -533,7 +537,7 @@ flowchart TD
 ### <mark style="color:orange;">약제 선택</mark>
 
 {% hint style="warning" %}
-**KMAP-DD 2025 치료전략 활용 시 주의** : 아래 치료전략은 정신건강의학과 전문치료 상황을 포함한 전문가 합의 결과이며 근거기반 권고등급과 동일하지 않음. 항우울제 다제 병용, 비정형 항정신병제·기분조절제·정신자극제 강화요법은 부작용, 국내 허가 적응증 및 근거수준을 검토하여 정신건강의학과에서 시행하거나 협진함.
+**KMAP-DD 2025 치료전략 활용 시 주의** : 아래 치료전략은 정신건강의학과 전문치료 상황을 포함한 전문가 합의 결과이며 근거기반 권고등급과 동일하지 않음. 항우울제 다제 병용, 비정형 항정신병제·기분조절제·정신자극제 강화요법은 부작용, <mark style="background-color:red;">허가 적응증</mark> 및 근거수준을 검토하여 정신건강의학과에서 시행하거나 협진함.
 
 일차진료에서는 항우울제 단독 또는 근거기반 정신치료로 시작하고, 정신병적 양상·혼재성 양상·치료저항성이 있으면 의뢰
 {% endhint %}
@@ -641,8 +645,8 @@ flowchart TD
 
 <table data-search="false"><thead><tr><th>동반 질환</th><th>1차 선택</th><th>2차 선택</th><th>3차 선택</th></tr></thead><tbody><tr><td>당뇨</td><td>escitalopram</td><td>sertraline</td><td>bupropion</td></tr><tr><td>고혈압</td><td>escitalopram</td><td>sertraline</td><td>tianeptine</td></tr><tr><td>갑상선 질환</td><td>escitalopram</td><td>sertraline</td><td>fluoxetine</td></tr><tr><td>간/신장 질환</td><td>escitalopram</td><td>sertraline</td><td>tianeptine</td></tr><tr><td>뇌전증</td><td>escitalopram</td><td>sertraline</td><td>tianeptine</td></tr><tr><td>파킨슨병</td><td>escitalopram</td><td>sertraline</td><td>bupropion</td></tr><tr><td>만성통증</td><td>duloxetine</td><td>milnacipran</td><td>venlafaxine</td></tr><tr><td>심혈관 질환</td><td>sertraline</td><td>escitalopram</td><td>tianeptine</td></tr><tr><td>부정맥</td><td>sertraline</td><td>escitalopram</td><td>fluoxetine</td></tr></tbody></table>
 
-> _간·신장질환에서는 중증도와 약제별 금기·감량 기준을 우선 적용함. Sertraline은 중등도\~중증 간장애에 투여하지 않음_\
-> _Escitalopram은 QT 연장 또는 QT 연장 약물 병용 시 금기. 심장질환에서는 ECG·전해질과 병용약물을 확인_
+> _간·신장질환에서는 중증도와 약제별 금기·감량 기준을 우선 적용함. <mark style="background-color:red;">sertraline</mark>은 중등도\~중증 간장애에 투여하지 않음_\
+> _<mark style="background-color:red;">escitalopram</mark>은 QT 연장 또는 QT 연장 약물 병용 시 금기. 심장질환에서는 ECG·전해질과 병용약물을 확인_
 
 #### <mark style="color:$primary;">약물 안전성을 고려한 항우울제의 선택</mark> <mark style="color:$info;">\[KMAP-DD 2025 (V)]</mark>
 
@@ -666,7 +670,7 @@ flowchart TD
 * 저용량으로 시작하고 초기 내약성·자살 위험·임상적 필요에 따라 추적 간격을 정함
 * 18\~25세 또는 자살 위험이 높은 환자는 항우울제 시작·증량 후 1주 이내 대면 또는 원격으로 검토하고, 이후 위험이 안정될 때까지 필요에 따라 자주 평가함
   * 그 외 성인은 보통 2주 이내 첫 검토를 시행
-  * 조기 추적 연령은 적용 지침에 따라 다름: 우울증은 NICE NG222의 18\~25세 기준을 적용하며, NICE CG113의 범불안장애 권고는 30세 미만을 대상으로 함
+  * <mark style="background-color:red;">조기 추적 연령 기준은 지침마다 다름 - 우울증은 NICE NG222의 18\~25세, 범불안장애는 NICE CG113의 30세 미만</mark>
 * 고령자에서는 ½ 용량으로 시작, 2\~4주마다 용량 조절
 * 불안 또는 공황 증상이 동반되면 초기 활성화를 줄이기 위해 저용량으로 시작할 수 있으나, 목표 용량은 진단·반응·내약성에 따라 조절함
 
@@ -690,9 +694,9 @@ flowchart TD
 
 #### <mark style="color:$primary;">초기 4주 관리 체크리스트</mark>
 
-* 첫째주 : 18\~25세 또는 자살 위험이 높은 환자: 자살사고·초조·활성화, 부작용, 순응도 확인
-* 둘째주 : 그 외 성인의 첫 검토; 복약 순응도·부작용·자살 위험 확인, 증량 여부 결정, 임의 중단 금지 교육
-* 넷째주 : PHQ-9와 기능을 함께 재평가; 수면·식욕·기력 및 전반적 반응 확인
+* <mark style="background-color:red;">첫째 주 : 18\~25세 또는 자살 위험이 높은 환자의 자살사고·초조·활성화, 부작용, 순응도 확인</mark>
+* <mark style="background-color:red;">둘째 주</mark> : 그 외 성인의 첫 검토; 복약 순응도·부작용·자살 위험 확인, 증량 여부 결정, 임의 중단 금지 교육
+* <mark style="background-color:red;">넷째 주</mark> : PHQ-9와 기능을 함께 재평가; 수면·식욕·기력 및 전반적 반응 확인
 
 #### <mark style="color:$primary;">반응 부족에 대한 대처</mark>
 
@@ -706,7 +710,8 @@ flowchart TD
 
 * 약물 교체 시 이전 약물의 반감기와 전환 대상에 따른 감량·교차감량·휴약기간을 확인함
   * fluoxetine은 norfluoxetine을 포함해 중단 후에도 수 주간 상호작용 가능성이 있으므로 washout을 일률적으로 생략하지 않으며, 특히 MAOI로 전환할 때는 충분한 휴약기간이 필요함
-* SSRI에서 TCA로 교체 시 TCA 저용량으로 시작 (✽잔류 SSRI의 영향으로 TCA의 대사가 억제됨)
+* SSRI에서 TCA로 교체 시 TCA 저용량으로 시작
+  * <mark style="background-color:red;">잔류 SSRI(특히 fluoxetine·paroxetine의 CYP2D6 억제)가 TCA 대사를 억제하여 혈중농도가 상승할 수 있음</mark>
 * paroxetine·venlafaxine을 매우 느리게 감량해도 중단 증상이 반복되는 일부 환자에서는 상호작용과 금기를 검토한 뒤 저용량 fluoxetine으로 치환하여 감량하는 fluoxetine bridge를 전문적으로 고려할 수 있음. 일상적인 전환법은 아님
 
 ### <mark style="color:orange;">치료 기간</mark>
@@ -717,11 +722,11 @@ flowchart TD
 
 * 1차 진료에서 장기 복용 중 안정된 환자의 항우울제 중단 시 52주 재발률 56% vs 유지군 39%(ANTLER 시험) <mark style="color:$info;">\[NEJM 2021]</mark>
   * 조기 중단은 재발을 높이며, 재발 횟수가 증가할수록 치료가 더 어려워짐
-* 장기 유지 치료는 반복 삽화, 잔류 증상, 중증·정신병적 삽화, 자살 위험, 만성 경과, 동반 질환 및 중단 후 재발 병력을 종합하여 결정함.
+* 장기 유지 치료는 반복 삽화, 잔류 증상, 중증·정신병적 삽화, 자살 위험, 만성 경과, 동반 질환 및 중단 후 재발 병력을 종합하여 <mark style="background-color:red;">결정함</mark>
 
 #### <mark style="color:$primary;">약제 중단 방법</mark>
 
-* 갑자기 투여를 중단하는 경우 중단 증상(예: 어지럼, 구역, 두통, 감각 이상)이 발생할 수 있으므로 수주\~수개월에 걸쳐 tapering
+* 갑자기 투여를 중단하는 경우 중단 증상(예: 어지럼, 구역, 두통, 감각 이상)이 발생할 수 있으므로 <mark style="background-color:red;">수 주</mark>\~수개월에 걸쳐 tapering
   * 용량이 낮아질수록 더 천천히 감량(hyperbolic tapering)
 * 반감기가 짧은 약제(예: paroxetine, venlafaxine)는 중단하는 데 더 긴 기간이 필요할 수 있음
 * 중단 후에도 수개월간 매달 추적 관찰
@@ -754,7 +759,8 @@ RCT 메타분석에서 중단 1주 후 평균 증상 수의 차이는 작았고 
 ### <mark style="color:orange;">치료</mark>
 
 * 항우울제 치료 최적화 : 투여 용량/기간, 약물 순응도 확인 및 시정
-* 항우울제 교체 또는 병용 : 기존 항우울제의 효과가 미약(＜25% 호전)한 경우 교체 (✽다른 계열로의 교체는 근거가 불명확)
+* 항우울제 교체 또는 병용 : 기존 항우울제의 효과가 미약(＜25% 호전)한 경우 교체
+  * <mark style="background-color:red;">같은 계열보다 다른 계열로 교체하는 것이 더 유리하다는 근거는 불명확</mark>
 
 #### <mark style="color:$primary;">강화 요법</mark>
 
@@ -767,7 +773,7 @@ RCT 메타분석에서 중단 1주 후 평균 증상 수의 차이는 작았고 
 
 <a id="esketamine"></a>
 
-* esketamine : NMDA 수용체 길항을 통해 빠른 항우울 효과를 나타내는 비강분무제 (국내 허가사항 기준)
+* esketamine : NMDA 수용체 길항을 통해 빠른 항우울 효과를 나타내는 비강분무제 <mark style="background-color:red;">(허가사항 기준)</mark>
   * TRD(＜65세) : 유도기(1\~4주, 주 2회) 1일째 56 ㎎ → 이후 56 또는 84 ㎎; 유지기 5\~8주 매주, 9주 이후 2주마다 또는 매주 56\~84 ㎎; 증상 개선 후에도 최소 6개월 치료
   * TRD(≥65세) : 초회 28 ㎎ → 이후 28\~84 ㎎(28 ㎎ 단위 증감)
   * 자살사고·행동 동반 MDD : 84 ㎎ 주 2회 4주(내약성에 따라 56 ㎎), 4주 후 경구 항우울제 지속 여부는 임상적 판단
@@ -784,12 +790,14 @@ RCT 메타분석에서 중단 1주 후 평균 증상 수의 차이는 작았고 
 
 * 전기경련치료(ECT), 신경조절술(Neuromodulation)
 * 반복적 경두개 자기자극술(rTMS) : 주로 좌측 배외측 전전두엽(DLPFC)을 자극하며 약물 불내성 또는 충분한 항우울제 치료에 반응이 부족할 때 고려
-  * 국내 허가·급여 기준을 확인하며, 일반적으로 ECT보다 효과 크기는 작지만 전신마취가 필요 없고 인지 부작용 부담이 낮음
+  * <mark style="background-color:red;">허가·급여 기준을 확인</mark>
+  * <mark style="background-color:red;">일반적으로</mark> ECT보다 효과 크기는 작지만 전신마취가 필요 없고 인지 부작용 부담이 낮음
   * 부작용 : 두통, 두피 불편감, 드문 경련
   * 간헐적 세타버스트(iTBS)는 1회 약 3분으로 기존 rTMS와 비열등
 * 경두개 직류자극술(tDCS) : 약한 직류 전류로 피질 흥분성 조절
   * 단독 사용보다 항우울제 병용 시 효과 보고
-  * 치료 선택의 근거와 기기별 허가 범위를 구분. 미국 FDA는 2025-12-08 Flow FL-100을 약물치료 저항성이 아닌 18세 이상 중등도~중증 MDD의 단독 또는 보조 치료용으로 승인함. 이는 모든 tDCS 기기나 TRD에 대한 승인·일반 권고를 뜻하지 않으며, 사용하려는 기기의 허가·적용 조건은 별도로 확인
+  * <mark style="background-color:red;">미국 FDA는 2025-12-08 Flow FL-100을 약물치료 저항성이 아닌 18세 이상 중등도\~중증 MDD의 단독 또는 보조 치료용으로 승인함</mark>
+    * <mark style="background-color:red;">모든 tDCS 기기나 TRD에 대한 승인·일반 권고가 아니므로, 사용하려는 기기의 허가·적용 조건을 별도로 확인</mark>
 * ECT : 중증·치료저항성·정신병적 양상·급성 자살 위기 시 가장 효과적; 전신마취 필요
 
 <mark style="color:cyan;">**심리 사회적 치료**</mark>
@@ -820,7 +828,7 @@ RCT 메타분석에서 중단 1주 후 평균 증상 수의 차이는 작았고 
 
 ## <mark style="color:purple;">처방례</mark>
 
-> **처방례 1.** 기본 - SSRI 단독
+> <mark style="background-color:red;">**처방례 1. 기본 - SSRI 단독**</mark>
 >
 > ```
 > 렉사프로정 5 ㎎/T  1T  qd  조식 후  (첫 1~2주)
@@ -833,7 +841,7 @@ RCT 메타분석에서 중단 1주 후 평균 증상 수의 차이는 작았고 
 > 약제 정보: [렉사프로정·5 ㎎](https://health.kr/drug/A11AOOOOO5475)
 
 
-> **처방례 2.** SNRI 선택 (SSRI 불내성 또는 기존 반응이 확인된 경우)
+> <mark style="background-color:red;">**처방례 2. SNRI 선택 - SSRI 불내성 또는 기존 반응이 확인된 경우**</mark>
 >
 > ```
 > 이팩사엑스알서방캡슐 37.5 ㎎  1C  qd  조식 후  (첫 4~7일)
@@ -845,7 +853,7 @@ RCT 메타분석에서 중단 1주 후 평균 증상 수의 차이는 작았고 
 > 약제 정보: [이팩사엑스알서방캡슐·37.5 ㎎](https://health.kr/drug/A11ADDDDD0700)
 
 
-> **처방례 3.** 수면 장애 동반
+> <mark style="background-color:red;">**처방례 3. 수면 장애 동반**</mark>
 >
 > ```
 > 레메론정 15 ㎎/T  1T  hs
@@ -856,7 +864,7 @@ RCT 메타분석에서 중단 1주 후 평균 증상 수의 차이는 작았고 
 > 약제 정보: [레메론정·15 ㎎](https://health.kr/drug/A11ABBBBB1118)
 
 
-> **처방례 4.** 신경성 폭식증 동반
+> <mark style="background-color:red;">**처방례 4. 신경성 폭식증 동반**</mark>
 >
 > ```
 > 푸록틴캡슐 20 ㎎/C  1C  qd  아침
@@ -867,7 +875,7 @@ RCT 메타분석에서 중단 1주 후 평균 증상 수의 차이는 작았고 
 > 약제 정보: [푸록틴캡슐·20 ㎎](https://health.kr/drug/A11ABBBBB0367)
 
 
-> **처방례 5.** 고령자
+> <mark style="background-color:red;">**처방례 5. 고령자**</mark>
 >
 > ```
 > 렉사프로정 5 ㎎/T  1T  qd  조식 후
@@ -892,7 +900,7 @@ RCT 메타분석에서 중단 1주 후 평균 증상 수의 차이는 작았고 
 > * 진통소염제(NSAID)·아스피린·항응고제를 함께 복용하면 위장 출혈 위험이 높아질 수 있으므로 복용 중인 약을 모두 알려 주십시오.
 > * 졸림을 유발하는 약(미르타자핀, 트라조돈 등)은 효과를 확인하기 전까지 운전·위험한 기계 조작을 피하십시오.
 > * 임신 중이거나 임신을 계획 중이면 임의로 중단하지 말고 주치의와 상의하십시오.
-> * 18~25세이거나 자살 위험이 있는 경우에는 복용 초기와 용량 변경 후 더 이른 추적이 필요합니다. 연령과 관계없이 우울감 악화나 자해 충동이 생기면 즉시 주치의에게 알려 주십시오.
+> * <mark style="background-color:red;">18\~25세</mark>이거나 자살 위험이 있는 경우에는 복용 초기와 용량 변경 후 더 이른 추적이 필요합니다. 연령과 관계없이 우울감 악화나 자해 충동이 생기면 즉시 주치의에게 알려 주십시오.
 
 > **언제 다시 병원을 방문해야 하나요?**
 >
@@ -903,7 +911,7 @@ RCT 메타분석에서 중단 1주 후 평균 증상 수의 차이는 작았고 
 
 ***
 
-## <mark style="color:green;">참고문헌</mark>
+## <mark style="color:green;background-color:red;">주요 참고문헌 및 확인 자료</mark>
 
 ### <mark style="color:orange;">임상 근거</mark>
 
@@ -913,7 +921,7 @@ RCT 메타분석에서 중단 1주 후 평균 증상 수의 차이는 작았고 
 * \[KMAP-DD 2025 (V)] [이정구 외. 한국형 우울장애 약물치료 알고리듬 2025 (V): 안전성, 부작용, 동반 신체질환을 고려한 항우울제 선택 및 치료저항성 우울증의 임상적 정의. 신경정신의학. 2025;64(3):221-229.](https://doi.org/10.4306/jknpa.2025.64.3.221) - 안전성·부작용·동반질환별 선택, TRD 정의
 * \[정신건강실태조사 2021] [국립정신건강센터 정신건강연구소. 2021 정신건강실태조사(성인): 정신장애 유병률.](https://mhs.ncmh.go.kr/menu.es?mid=a10501010000) - 주요우울장애의 평생·1년 유병률
 * \[CANMAT 2023] [Lam RW, et al. Canadian Network for Mood and Anxiety Treatments (CANMAT) 2023 Update on Clinical Guidelines for Management of Major Depressive Disorder in Adults. Can J Psychiatry. 2024;69(9):641-687.](https://doi.org/10.1177/07067437241245384) - 치료 선택·증강·유지 치료와 권고 수준; 지침명은 2023, 출판은 2024년
-* \[NICE NG222, 2022] [NICE. Depression in adults: treatment and management. NICE guideline NG222. 2022.](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations) - 중증도·선호에 따른 치료, St John's wort 비권고, 재발 예방과 항우울제 중단
+* <mark style="background-color:red;">\[NICE NG222]</mark> [NICE. Depression in adults: treatment and management. NICE guideline NG222. 2022.](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations) - 중증도·선호에 따른 치료, St John's wort 비권고, 재발 예방과 항우울제 중단
 * \[USPSTF 2023] [US Preventive Services Task Force. Screening for Depression and Suicide Risk in Adults: US Preventive Services Task Force Recommendation Statement. JAMA. 2023;329(23):2057-2067.](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-depression-suicide-risk-adults) - 임신·산후 여성을 포함한 성인 우울증 선별과 후속 평가 체계; 자살위험 선별 권고와 구분
 * \[DSM-5-TR] [American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR). 2022.](https://www.psychiatry.org/psychiatrists/practice/dsm) - 진단 기준과 감별; APA의 후속 정정·개정 자료와 함께 확인
 * \[BMJ 2019] [Levis B, et al. Accuracy of Patient Health Questionnaire-9 (PHQ-9) for screening to detect major depression: individual participant data meta-analysis. BMJ. 2019;365:l1476.](https://doi.org/10.1136/bmj.l1476) - PHQ-9 절단점별 진단 정확도와 선별검사의 한계
@@ -927,17 +935,13 @@ RCT 메타분석에서 중단 1주 후 평균 증상 수의 차이는 작았고 
 * 기백석. 한국판 노인 우울 척도 단축형의 표준화 예비연구. 신경정신의학. 1996;35(2):298-307. - 한국판 GDS 단축형
 * [Hirschfeld RM, et al. Development and validation of a screening instrument for bipolar spectrum disorder: the Mood Disorder Questionnaire. Am J Psychiatry. 2000;157(11):1873-1875.](https://doi.org/10.1176/appi.ajp.157.11.1873) - MDQ 원개발 연구
 
-### <mark style="color:orange;">허가·급여 및 안전성 확인 자료</mark>
+### <mark style="color:orange;background-color:red;">허가·급여 확인 자료</mark>
 
-* 건강보험심사평가원. KCD 9차 개정을 반영한 상병분류기호. KCD9_251216.xlsx. - F32.20·F32.21 세분코드, F33.2 및 F34.1 표제어 대조
-
+* <mark style="background-color:red;">통계청.</mark> [<mark style="background-color:red;">한국표준질병·사인분류(KCD-9)</mark>](https://www.koicd.kr/kcd/kcd9.do)
 * [삼성서울병원 약제부. 듀미록스 50·100 ㎎ 공급 중단 공지. 2022.](https://www.samsunghospital.com/dept/main/bbsView.do?CID=33388&DP_CODE=PH&MENU_ID=006029&cPage=30)
-* [아고틴정25 ㎎ 현행 품목 허가사항](https://health.kr/drug/2024122700008) - 적응증·간기능 및 연령 제한
-
-* [FDA. Flow FL-100 PMA P230024; approval 2025-12-08.](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P230024) - 약물치료 저항성이 아닌 성인 중등도~중증 주요우울장애에 대한 기기별 승인
+* [FDA. Flow FL-100 PMA P230024; approval 2025-12-08.](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P230024) - 약물치료 저항성이 아닌 성인 <mark style="background-color:red;">중등도\~중증</mark> 주요우울장애에 대한 기기별 승인
 * [블루케어 제품 정보](https://www.bluekare.kr/) · [마인즈에이아이 제품 개발·허가 현황](https://www.mindsai.co.kr/ko/rnd) - 디지털 중재 제품별 사용 방식 확인
-
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/) - 항우울제·증강 약제·esketamine의 적응증, 용량·연령 제한·안전성; duloxetine의 간·신장애 등 금기와 MAOI 휴약기간, amitriptyline의 제품별 금기를 확인
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - <mark style="background-color:red;">제품별 적응증·용법·금기 및 허가 상태 확인</mark>
 * [건강보험심사평가원. SSRI 등 항우울제 급여기준 관련 질의 및 응답. 고시 제2022-268호 관련 (2022-12-01 시행).](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20221201&mtgMtrRegSno=0011&sno=8) - 타 진료과의 우울증상에 대한 반복 처방·의뢰 조건; 개별 약제의 현행 급여 기준은 별도 확인 (확인일 2026-10-11)
 
 
