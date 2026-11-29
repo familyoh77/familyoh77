@@ -69,7 +69,7 @@
 * 환청·망상·와해 행동, 조증·혼재성 양상 또는 급성 의식 변화 `급성 정신증` `조증` `섬망`
 * 진전·발한·빈맥과 함께 심한 초조·환각·발작이 동반되거나 급성 중독 의심 `알코올 금단` `BZD 금단` `물질 중독`
 * 흉통, 호흡곤란·저산소증, 실신, 지속성 빈맥·부정맥, 고열·의식 변화를 동반한 갑상선 증상, 발한·떨림·공복감·의식 변화를 동반한 저혈당 의심 등 불안처럼 보이는 응급 신체질환 `급성관상동맥증후군` `폐색전증` `부정맥` `갑상선 중독 위기` `저혈당`
-* 세로토닌성 약물 복용 중 고열·근경직·간대성 근경련·의식 변화 `세로토닌 증후군`
+* 세로토닌성 약물 복용 중 고열·근경직·간대성 근경련·의식 변화 `세로토닌증후군`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
@@ -320,7 +320,7 @@ flowchart TD
   * [엥자이랙스](https://anzeilax.com) : 수용전념치료(ACT) 기반 디지털 치료기기(DTx). 만 19세 이상으로 GAD-7 ≥10점이며 GAD 약물을 복용 중인 환자의 약물치료 보조로 사용(약물을 대체하지 않음)
     * 평가유예 신의료기술(비급여)로, 고시상 정신건강의학과 전문의의 처방·지도하에 사용
 * 허브(근거 부족) : St. John's wort(서양고추나물), 시계풀(passionflower), 쥐오줌풀(valerian)
-  * St. John's wort는 SSRI/SNRI와 병용 시 세로토닌 증후군 위험, CYP3A4 유도로 다른 약물 효과 감소 가능 - 복용 여부를 반드시 확인
+  * St. John's wort는 SSRI/SNRI와 병용 시 세로토닌증후군 위험, CYP3A4 유도로 다른 약물 효과 감소 가능 - 복용 여부를 반드시 확인
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
@@ -423,13 +423,14 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
   * 주요 증상 - 성욕 저하, 불감증, 사정 지연
   * 대책 : 증상 조절을 유지할 수 있는 범위에서 용량 감량 또는 약제 변경을 고려
     * vortioxetine·bupropion은 우울증에서 성기능 부작용을 줄이기 위한 대안이지만 GAD 치료 근거가 충분하지 않으므로 GAD 조절 상태와 별도 치료 계획 없이 단독 전환하지 않음
-    * buspirone 병용도 SSRI 유발 성기능 부작용 완화에 도움될 수 있으나, 병용 시 세로토닌 증후군 증상을 관찰
+    * buspirone 병용도 SSRI 유발 성기능 부작용 완화에 도움될 수 있으나, 병용 시 세로토닌증후군 증상을 관찰
 * GI 출혈 : 혈소판 세로토닌 고갈로 NSAID·aspirin·항혈소판제·항응고제 병용 시 위장관 출혈 위험 증가
   * 대책 : 고위험군에서 PPI 병용 고려
-* [세로토닌 증후군](../231_/213_-antidepressants-and-anxiolytics.md#serotonin-syndrome) : 세로토닌 활성 약물과 병용 시 세로토닌 증후군(정신상태변화·자율신경불안정·신경근증상) 위험
-  * SSRI/SNRI 처방 전 병용 약물 확인 필수. 다른 과 처방 여부 반드시 확인
-  * 위험 약물 : MAO 억제제, linezolid, 정맥용 methylene blue, tramadol(오피오이드계 진통제), fentanyl, dextromethorphan(일반 감기약), St. John's wort, lithium, tryptophan, buspirone
-  * triptan 병용 위험은 실제로는 매우 낮은 것으로 평가되나 병용 여부는 확인 필요
+* [세로토닌증후군](../231_/213_-antidepressants-and-anxiolytics.md#serotonin-syndrome) 주의 : 세로토닌성 약물의 시작·증량·병용 후 clonus·반사항진·진전, 초조·의식 변화, 발한·고열·빈맥이 나타나면 원인 약물을 중단하고 응급 평가
+  * 처방 전 다른 진료과 처방·일반의약품·건강기능식품을 포함한 병용 약물을 반드시 확인
+  * 병용 금기 : 정신질환 치료용 MAOI(약제별 휴약기간 준수). linezolid·정맥주사용 methylene blue 투여 중 항우울제 시작도 제품별 금기를 확인
+  * 병용 주의 : tramadol, fentanyl, dextromethorphan(감기약), lithium, buspirone, tryptophan, St. John's wort 등
+  * triptan 병용의 실제 위험은 매우 낮은 것으로 평가되나 병용 여부는 확인
 * QT 간격 연장 : escitalopram은 용량 의존적으로 QT가 연장될 수 있음
   * 대책 : 권장 최대 20 ㎎/d를 초과하지 않으며 QT 연장 유발 약물과의 병용은 금기
     * 고령자는 5 ㎎/d로 시작하고 QT 연장 위험을 고려하여 통상 10 ㎎/d 이내로 사용함(제품정보에는 초기용량 절반 감량 및 더 낮은 최대용량 고려로만 기재되어 있고 구체적 상한 수치는 없음)
@@ -446,7 +447,7 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 * Tapering 원칙 : 용량이 낮아질수록 더 작은 폭으로 천천히 감량([hyperbolic tapering](../231_/213_-antidepressants-and-anxiolytics.md#antidepressants)). 특히 paroxetine, venlafaxine은 discontinuation syndrome 위험이 높아 더욱 천천히 감량
   * 격일 복용은 혈중 농도 변동으로 중단 증상을 악화시킬 수 있어 일률적으로 권하지 않음. 가능한 경우 저함량 제제 또는 액상 제형 등을 활용하여 매일 복용 용량을 줄임
 
-<table data-search="false"><thead><tr><th width="270.15789794921875">성분명 [상품명]</th><th width="119.73681640625" align="center">시작 (㎎/d)</th><th width="119.8076171875" align="center">유지 (㎎/d)</th></tr></thead><tbody><tr><td>escitalopram¹⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11AOOOOO5475"><mark style="color:blue;">렉사프로</mark></a><mark style="color:blue;">]</mark></td><td align="center">5~10</td><td align="center">10~20</td></tr><tr><td>sertraline²⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A0310A0239"><mark style="color:blue;">졸로푸트</mark></a><mark style="color:blue;">]</mark></td><td align="center">25~50</td><td align="center">50~200</td></tr><tr><td>paroxetine IR¹⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A0740A0377"><mark style="color:blue;">세로자트</mark></a><mark style="color:blue;">]</mark></td><td align="center">10~20</td><td align="center">20~50</td></tr><tr><td>fluoxetine²⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB0367"><mark style="color:blue;">푸록틴</mark></a><mark style="color:blue;">]</mark></td><td align="center">10~20</td><td align="center">20~60</td></tr><tr><td>duloxetine¹⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/2014052800008"><mark style="color:blue;">드록틴</mark></a><mark style="color:blue;">]</mark></td><td align="center">30</td><td align="center">60~120</td></tr><tr><td>venlafaxine¹⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ADDDDD0700"><mark style="color:blue;">이팩사 XR</mark></a><mark style="color:blue;">]</mark></td><td align="center">37.5</td><td align="center">75~225</td></tr><tr><td>vortioxetine²⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/2014082000025"><mark style="color:blue;">브린텔릭스</mark></a><mark style="color:blue;">]</mark></td><td align="center">10</td><td align="center">10~20</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="270.15789794921875">성분명 [상품명]</th><th width="119.73681640625" align="center">시작 (㎎/d)</th><th width="119.8076171875" align="center">유지 (㎎/d)</th></tr></thead><tbody><tr><td>escitalopram¹⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11AOOOOO5475"><mark style="color:blue;">렉사프로</mark></a><mark style="color:blue;">]</mark></td><td align="center">5~10</td><td align="center">10~20</td></tr><tr><td>sertraline²⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A0310A0239"><mark style="color:blue;">졸로푸트</mark></a><mark style="color:blue;">]</mark></td><td align="center">25~50</td><td align="center">50~200</td></tr><tr><td>paroxetine IR¹⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A0740A0377"><mark style="color:blue;">세로자트</mark></a><mark style="color:blue;">]</mark></td><td align="center">10~20</td><td align="center">20~50</td></tr><tr><td>fluoxetine²⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB0367"><mark style="color:blue;">푸록틴</mark></a><mark style="color:blue;">]</mark></td><td align="center">10~20</td><td align="center">20~60</td></tr><tr><td>duloxetine¹⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/2014052800008"><mark style="color:blue;">듀로셉톨</mark></a><mark style="color:blue;">]</mark></td><td align="center">30</td><td align="center">60~120</td></tr><tr><td>venlafaxine¹⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ADDDDD0700"><mark style="color:blue;">이팩사 XR</mark></a><mark style="color:blue;">]</mark></td><td align="center">37.5</td><td align="center">75~225</td></tr><tr><td>vortioxetine²⁾<mark style="color:blue;">[</mark><a href="https://health.kr/drug/2014082000025"><mark style="color:blue;">브린텔릭스</mark></a><mark style="color:blue;">]</mark></td><td align="center">10</td><td align="center">10~20</td></tr></tbody></table>
 
 > ¹⁾_표에 실린 약제 중 GAD 허가 : escitalopram, paroxetine IR, venlafaxine XR, duloxetine_\
 > ²⁾_GAD 허가 외 사용 : sertraline, fluoxetine, vortioxetine. vortioxetine은 주요우울장애 적응증 약물이며 GAD의 일반적 치료제로 권고하지 않음_\
