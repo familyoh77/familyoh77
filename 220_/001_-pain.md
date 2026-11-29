@@ -670,7 +670,7 @@ flowchart TD
 
 <table><thead><tr><th width="140">CrCl (㎖/min)</th><th width="169">pregabalin 시작용량</th><th width="144">최대용량</th><th>투여 방법</th></tr></thead><tbody><tr><td><strong>≥60</strong></td><td>150 ㎎/d</td><td>600 ㎎/d</td><td>2~3회 분할(BID or TID)</td></tr><tr><td><strong>30~&#x3C;60</strong></td><td>75 ㎎/d</td><td>300 ㎎/d</td><td>2~3회 분할(BID or TID)</td></tr><tr><td><strong>15~&#x3C;30</strong></td><td>25~50 ㎎/d</td><td>150 ㎎/d</td><td>1~2회 분할(QD or BID)</td></tr><tr><td><strong>&#x3C;15</strong></td><td>25 ㎎/d</td><td>75 ㎎/d</td><td>1일 1회(QD)</td></tr><tr><td><strong>혈액투석 후 추가</strong></td><td colspan="2">평소 투여 용량에 따라 25~100 ㎎ 추가</td><td>혈액투석 4시간 시행 후 즉시 단회 추가*</td></tr></tbody></table>
 
-> _\*pregabalin은 혈액투석으로 4시간 내 약 50%가 제거되므로, 위 1일 투여용량과 별도로 혈액투석 시행 후 보충 용량을 즉시 추가 투여_
+> _\*pregabalin은 혈액투석으로 4시간 내 약 50%가 제거되므로, 위 1일 투여 용량과 별도로 혈액투석 시행 후 보충 용량을 즉시 추가 투여_
 
 #### <mark style="color:$primary;">Others</mark>
 
