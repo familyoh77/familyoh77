@@ -63,7 +63,7 @@
     * <mark style="background-color:red;">야경증 : 각성이 불명료하고 깨어난 뒤 기억하지 못하는 경우가 많음</mark>
     * <mark style="background-color:red;">악몽 : 불쾌한 꿈의 내용과 연관되어 깨어남</mark>
     * <mark style="background-color:red;">야간 공황 : 뚜렷한 꿈 내용 없이 갑자기 공포·자율신경 증상으로 깨어남</mark>
-* 수면무호흡, 야간 부정맥, 위식도역류와 감별 필요
+  * <mark style="background-color:red;">수면무호흡, 야간 부정맥, 위식도역류와 감별 필요</mark>
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
@@ -126,7 +126,7 @@
 
 > _\*A-8번은 아찔함·불안정감 등을 포함함. 회전성 어지럼이 뚜렷하거나 안진·청력 변화·신경학적 증상이 동반되면 전정기관·중추신경계 질환을 우선 감별하며, 회전감만으로 공황의 동반을 배제하지 않음_
 >
-> _✽DSM-5-TR<mark style="background-color:red;">은</mark> 이명, 목 뻣뻣함, 두통, 통제되지 않는 비명이나 울음 등 문화특이적 증상이 나타날 수 있으나 A 조건-4개 증상 산정에는 포함하지 않는다고 명시_
+> _✽DSM-5-TR<mark style="background-color:red;">은</mark> 이명, 목 뻣뻣함, 두통, 통제되지 않는 비명이나 울음 등 문화특이적 증상이 나타날 수 있으나 <mark style="background-color:red;">A 기준의 4개 증상 산정</mark>에는 포함하지 않는다고 명시_
 
 #### <mark style="color:$primary;">광장공포증</mark>
 
@@ -176,12 +176,9 @@
   * 임상상과 ECG·트로포닌을 종합하여 판단
 * [Tachyarrhythmia](../225_/099_1-atrial-fibrillation.md) : 두근거림이 주증상, 갑자기 시작해 갑자기 멈춤
   * Holter 또는 사건기록계에서 부정맥 확인
-*   체위기립빈맥증후군([POTS](030_-autonomic-dysfunction.md#pots)) :&#x20;
-
-    기립 시 두근거림·어지럼 등 기립불내성 증상, 누우면 호전; 젊은 여성에 많음
-
-    * 기립 후 10분 이내 심박수가 ≥30회/분 증가(12\~19세는 ≥40회/분)하고 유의한 기립성저혈압이 없음
-    * 공포보다 체위 연관성이 뚜렷
+* 체위기립빈맥증후군([POTS](030_-autonomic-dysfunction.md#pots)) : <mark style="background-color:red;">기립 시 두근거림·어지럼 등 기립불내성 증상, 누우면 호전; 젊은 여성에 많음</mark>
+  * 기립 후 10분 이내 심박수가 ≥30회/분 증가(12\~19세는 ≥40회/분)하고 유의한 기립성저혈압이 없음
+  * 공포보다 체위 연관성이 뚜렷
 * [폐색전증](../220_/007_-dyspnea.md#vs-vs) : 호흡곤란·흉막성 흉통, 빈맥, 저산소증, 편측 하지 부종·통증
   * 임상 사전확률과 PERC·연령보정 D-dimer 등을 이용하여 영상검사 필요성 결정
 * [천식](../223_/071_-asthma.md) / [COPD](../223_/072_-copd.md) : 호흡곤란·과호흡이 주증상, 천명음
@@ -247,7 +244,7 @@ flowchart TD
     Cause -- "아니오" --> Dx["DSM-5-TR 공황장애<br/>진단 기준 충족?"]
     Dx -- "예" --> Tx["<u>공황 특이적 CBT 또는 SSRI/SNRI</u><br/>• PDSS-SR로 <br/>기저 중증도 기록<br/>• 선호·중증도에 따라 병행"]
     Dx -- "아니오" --> NoDx["<u>발작 원인·<br/>다른 정신질환 평가</u><br/>• 교육 및 경과 관찰"]
-    Tx --> Follow["<u>2주 이내 내약성 확인</u><br/>• 고위험군은 1주 이내·<br/>빈번한 추적"]
+    Tx --> Follow["<u>2주 이내 내약성 확인</u><br/>• 고위험군은 더 짧은<br/>간격으로 추적"]
     Follow --> Review["<u>4~6주 중간 평가</u><br/>• 8~12주 최종 반응 평가"]
     Review --> R["충분한 반응?"]
     R -- "예" --> Keep["<u>반응·관해 후 <br/>6~12개월 이상 유지</u><br/>• 이후 개별 감량"]
@@ -297,7 +294,7 @@ class Check,Eval,Follow,Review plain
 
 #### <mark style="color:$primary;">단계적 치료 알고리듬</mark>
 
-<table><thead><tr><th width="125">단계</th><th>평가 및 치료</th></tr></thead><tbody><tr><td><strong>Step 1</strong><br>진단·선호 확인</td><td>신체 응급질환과 물질·약물 유발 상태를 감별하고, 광장공포·우울증·자살위험·기능 저하를 평가. 질환 교육과 치료 선택의 공동 의사결정</td></tr><tr><td><strong>Step 2</strong><br>1차 치료</td><td>공황 특이적 CBT 또는 SSRI/SNRI 시작. 중증·광장공포·현저한 기능 저하 또는 환자 선호에 따라 병용. BZD는 급성·중증 증상의 예외적 단기 완화에 한정</td></tr><tr><td><strong>Step 3</strong><br>부분·무반응</td><td>2주 이내(30세 미만 또는 자살위험이 높으면 1주 이내)에 내약성과 위험을 확인하고, 치료 용량에서 8~12주 후 반응을 평가. 순응도·진단·동반 질환을 재확인하고 CBT 추가 또는 다른 SSRI/SNRI로 교체</td></tr><tr><td><strong>Step 4</strong><br>치료저항성</td><td>충분한 근거 기반 치료 2가지 이상에 반응하지 않거나 자살위험·심한 기능 저하가 지속되면 정신건강의학과 협진. TCA 및 기타 강화전략은 전문의 감독하에 개별화</td></tr></tbody></table>
+<table><thead><tr><th width="125">단계</th><th>평가 및 치료</th></tr></thead><tbody><tr><td><strong>Step 1</strong><br>진단·선호 확인</td><td>신체 응급질환과 물질·약물 유발 상태를 감별하고, 광장공포·우울증·자살위험·기능 저하를 평가. 질환 교육과 치료 선택의 공동 의사결정</td></tr><tr><td><strong>Step 2</strong><br>1차 치료</td><td>공황 특이적 CBT 또는 SSRI/SNRI 시작. 중증·광장공포·현저한 기능 저하 또는 환자 선호에 따라 병용. BZD는 급성·중증 증상의 예외적 단기 완화에 한정</td></tr><tr><td><strong>Step 3</strong><br>부분·무반응</td><td>2주 이내(<mark style="background-color:red;">24세 이하 또는 자살위험이 높으면 더 짧은 간격</mark>)에 내약성과 위험을 확인하고, 치료 용량에서 8~12주 후 반응을 평가. 순응도·진단·동반 질환을 재확인하고 CBT 추가 또는 다른 SSRI/SNRI로 교체</td></tr><tr><td><strong>Step 4</strong><br>치료저항성</td><td>충분한 근거 기반 치료 2가지 이상에 반응하지 않거나 자살위험·심한 기능 저하가 지속되면 정신건강의학과 협진. TCA 및 기타 강화전략은 전문의 감독하에 개별화</td></tr></tbody></table>
 
 ## <mark style="color:green;">비약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
@@ -424,7 +421,8 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
 * 중단 : 규칙적으로 사용한 뒤에는 갑작스러운 중단을 피하고 사용기간·용량·금단 위험에 따라 감량을 개별화 <mark style="color:$info;">\[Joint BZD Tapering Guideline 2025]</mark>
   * 장기 복용 : 5\~10%씩 2\~4주 간격으로 시작하고 통상 2주에 25%를 넘지 않도록 조절
   * 저용량 단기 사용 : 더 빠른 감량 가능
-  * alprazolam : 짧은 반감기로 투여 간 금단·반동불안이 나타날 수 있어 작은 용량 단위로 감량. 감량이 어려우면 등가용량의 불확실성·간기능·상호작용을 고려하여 장시간형 BZD 전환을 선택적으로 고려약제 선택 : 연령, 간·신기능, 병용 진정제, 낙상·운전 위험과 허가사항을 확인
+  * alprazolam : 짧은 반감기로 투여 간 금단·반동불안이 나타날 수 있어 작은 용량 단위로 감량. 감량이 어려우면 등가용량의 불확실성·간기능·상호작용을 고려하여 장시간형 BZD 전환을 선택적으로 고려
+* <mark style="background-color:red;">약제 선택 : 연령, 간·신기능, 병용 진정제, 낙상·운전 위험과 허가사항을 확인</mark>
 
 {% hint style="danger" %}
 **오피오이드·알코올 병용 경고** : 오피오이드·알코올·기타 진정제와 병용 시 과도한 진정, 호흡 억제, 혼수 및 사망 위험이 증가함. 불가피한 경우 최소 용량·최단 기간으로 제한하고 호흡 상태를 면밀히 관찰
@@ -466,7 +464,7 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
 >
 > _✽ 고령자: 기저 Na와 저나트륨혈증 위험인자를 평가하고 고위험 환자는 시작·증량 1\~2주 후 재검 고려_
 >
-> _✽ F/U: 2주 이내 추적 (초기 불안 악화, 내약성, 자살 사고 확인); 30세 미만은 1주 이내 첫 추적 후 4주간 매주 확인 <mark style="background-color:red;">\[NICE CG113]</mark>; 자살위험이 높으면 연령과 무관하게 같은 강도로 확대 적용_
+> _✽ F/U: 2주 이내 추적 (초기 불안 악화, 내약성, 자살 사고 확인); <mark style="background-color:red;">24세 이하 또는 자살위험이 높으면 더 짧은 간격으로 면밀히 관찰</mark>_
 
 > **처방례 2.** 유지기 - 항우울제 단독
 >
@@ -517,7 +515,7 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
 > * 약 효과는 수 주에 걸쳐 서서히 나타납니다. 처음에는 불안·초조가 더 느껴질 수 있습니다. 임의로 중단하지 말되 증상이 심하거나 자해 충동, 잠을 거의 자지 않아도 지나치게 활발해지는 증상이 나타나면 즉시 연락하십시오.
 > * 반드시 주치의와 상의한 후 서서히 줄여야 합니다. 갑자기 끊으면 어지럼, 저림, 구역 등 금단 증상이 생길 수 있습니다.
 > * 안정제(항불안제)는 **주치의와 미리 정한 조건과 횟수 안에서만 사용하십시오.** 장기 복용 시 의존성이 생길 수 있어 주치의의 지시대로 복용해 주십시오.
-> * 안정제를 드시는 동안에는 **술을 드시지 마십시오.** 진통제(마약성)나 수면제를 함께 드시는 경우 반드시 주치의에게 알리십시오. 함께 복용하면 숨쉬기가 억제되어 위험할 수 있습니다.
+> * 안정제를 드시는 동안에는 **술을 드시지 마십시오.** <mark style="background-color:red;">진통제(마약성)나 수면제는 함께 드시기 전에 반드시 주치의와 상의하십시오.</mark> 함께 복용하면 숨쉬기가 억제되어 위험할 수 있습니다.
 > * 안정제 복용 후에는 **운전과 위험한 기계 조작을 하지 마십시오.** 다음 날 아침까지 졸리거나 반응이 느려질 수 있습니다.
 > * 커피·에너지음료 등 카페인을 줄이고 술로 불안을 달래지 마십시오. 매일 많은 술을 마신다면 금단 위험이 있으므로 의료진과 상의하여 안전한 금주 계획을 세우십시오.
 > * 규칙적인 운동과 수면은 회복에 도움이 됩니다.
@@ -527,7 +525,7 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
 > **언제 다시 병원을 방문해야 하나요?**
 >
 > * 공황 발작이 악화되거나 빈도가 늘어나는 경우, 또는 처음 겪는 발작·평소와 다른 발작인 경우
-> * 자해나 자살에 대한 생각이 들면 당일 도움을 받으십시오. 구체적 계획이 있거나 스스로 안전을 지키기 어렵다면 혼자 있지 말고 즉시 응급실로 이동하십시오. 상담: **자살예방 상담전화** [**109**](tel:+82109?oai_link_source=model_response_hotline)
+> * 자해나 자살에 대한 생각이 들면 당일 도움을 받으십시오. 구체적 계획이 있거나 스스로 안전을 지키기 어렵다면 혼자 있지 말고 즉시 응급실로 이동하십시오. 상담: **자살예방 상담전화** [**109**](tel:109)
 > * 약 복용 후 심한 위장 장애, 두근거림, 혈압 이상 등이 나타나는 경우
 > * 예정된 초기 추적일에 내원하고, 심한 초조·불면·자살사고·경조증 또는 조증 증상이 생기면 기다리지 말고 즉시 연락
 
@@ -538,7 +536,7 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
 ### <mark style="color:orange;">임상 근거</mark>
 
 * \[DSM-5-TR] [American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR). 2022.](https://www.psychiatry.org/psychiatrists/practice/dsm) - 진단 기준과 감별; APA의 후속 정정·개정 자료와 함께 확인
-* \[NICE CG113] [NICE. Generalised anxiety disorder and panic disorder in adults: management. Clinical guideline CG113. 2011; updated 2020.](https://www.nice.org.uk/guidance/cg113/chapter/Recommendations) - 공황장애의 CBT·항우울제 치료, 추적 시점과 benzodiazepine 사용 제한
+* \[NICE CG113] [NICE. Generalised anxiety disorder and panic disorder in adults: management. Clinical guideline CG113. 2011; updated 2020.](https://www.nice.org.uk/guidance/cg113/chapter/Recommendations) - 공황장애의 CBT·항우울제 치료와 benzodiazepine 사용 제한
 * \[WHO mhGAP 2023] [World Health Organization. Benzodiazepines in treatment of adults with generalized anxiety disorder and/or panic disorder. mhGAP evidence centre. 2023.](https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/anxiety/benzodiazepines-in-treatment-of-adults-with-generalized-anxiety-disorder-and-or-panic-disorder) - benzodiazepine의 통상적 사용 제한과 급성 중증 불안에서의 단기 사용 범위
 * [World Health Organization. Mental Health Gap Action Programme (mhGAP) guideline for mental, neurological and substance use disorders. 3rd ed. 2023.](https://www.who.int/publications/i/item/9789240084278) - mhGAP 불안 모듈 전체 권고
 * [김민경 외. 2018 한국형 공황장애 치료지침서: 초기 및 유지 약물치료 전략. 대한불안의학회지. 2018;14(2):53-62.](https://public.anxiety.or.kr/html/?pmode=journal\&seq=242\&smode=view) - 국내 전문가 합의에 따른 초기·유지 치료; benzodiazepine에 관한 국제 지침과의 차이 확인
@@ -656,5 +654,5 @@ flowchart TD
 * 처음 겪는 발작, 평소와 다른 발작, 운동 중 흉통·실신, 지속되는 심한 호흡곤란, 마비·언어장애가 있을 때
 * 발작 중 의식을 잃거나, 소변을 지리거나, 발작 후 한동안 멍하고 기억이 나지 않을 때
 * 공황 발작의 빈도가 갑자기 늘어나거나 일상생활이 불가능할 때
-* 우울감이 심해지거나 스스로를 해치고 싶은 생각이 들면 당일 도움을 받으십시오. 구체적 계획이 있거나 안전을 지키기 어렵다면 혼자 있지 말고 즉시 응급실로 이동하십시오. 상담: **자살예방 상담전화** [**109**](tel:+82109?oai_link_source=model_response_hotline)
+* 우울감이 심해지거나 스스로를 해치고 싶은 생각이 들면 당일 도움을 받으십시오. 구체적 계획이 있거나 안전을 지키기 어렵다면 혼자 있지 말고 즉시 응급실로 이동하십시오. 상담: **자살예방 상담전화** [**109**](tel:109)
 * 약 복용 후 심한 부작용(혈압 이상, 심한 위장 장애 등)이 나타날 때
