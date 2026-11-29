@@ -239,8 +239,8 @@ class G,K care;
     * 반복·장기 사용 시 1일 3 g 이하를 보수적으로 권장
     * 연령·체중·간질환·음주 등을 고려하여 용량 결정
     * acetaminophen 함유 감기약·진통제와 중복 복용을 피함(☞ [통증](../220_/001_-pain.md))
-* 주요 금기(타이레놀정) : 소화성궤양, 심한 신장애·심한 간장애, 아스피린 천식 또는 그 병력, 바르비탈계 약물·삼환계 항우울제(TCA) 복용, 음주
-  * NSAID를 사용하기 어려워 대체하는 경우에도 품목별 금기를 먼저 확인
+  * 주요 금기 : 소화성궤양, 심한 신장애·심한 간장애, 아스피린 천식 또는 그 병력, 바르비탈계 약물·삼환계 항우울제(TCA) 복용, 음주
+    * NSAID를 사용하기 어려워 대체하는 경우에도 위 금기를 먼저 확인
 * aspirin : 500\~1,000 ㎎ 필요시 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">바이엘아스피린</mark>](https://www.health.kr/drug/A11A1380A0008)<mark style="color:blue;">]</mark>
   * 이 품목은 만 15세 미만 금기. NICE는 라이증후군 위험을 고려해 만 16세 미만 환자의 긴장형두통에 사용하지 않도록 권고 <mark style="color:$info;">\[NICE CG150]</mark>
 
@@ -275,12 +275,15 @@ class G,K care;
   * 100 ㎎/d에서 4주·8주 두통 일수 감소가 보고되었으나 근거 확실성이 낮고 이상반응 우려가 있어 일상적인 증량은 권장하지 않음 <mark style="color:$info;">\[Ann Med 2026]</mark>
   * 반응 불충분 : 내약 가능한 유지용량으로 약 1\~2개월 사용 후에도 반응이 불충분하면 진단, 복약 순응도, MOH를 재평가하고 신경과 의뢰 고려
   * 부작용 : 구갈, 졸림, 변비, 체중 증가 등; 고령자에서는 섬망·낙상·요폐 위험도 고려
+  * 안전성 검사
+    * 심전도 : 심질환·서맥·전해질 이상·QT 연장 약물 병용 등 위험 요인이 있으면 투여 전·치료 중 시행을 고려
+    * 혈액검사 : 골수기능억제(무과립구증·혈소판감소 등) 가능성이 있어 치료 중 정기적으로 시행하고, 발열·인후통이 나타나면 확인
   * TCA는 과량 복용 시 치명적일 수 있으므로 자살 위험이 있는 환자에서는 약제 선택과 처방량을 신중히 결정 <mark style="color:$info;">\[VA/DoD 2023]</mark>
 * amitriptyline을 포함하여 아래 항우울제 모두 긴장형두통 예방 목적 사용은 허가 외 사용임
 
 #### <mark style="color:$primary;">대안 - 기타 항우울제</mark>
 
-* nortriptyline : [10](https://www.health.kr/drug/A11A1130A0032)\~[25 ㎎](https://www.health.kr/drug/A11A1130A0033)/d 취침 시 <mark style="color:blue;">\[센시발]</mark>
+* nortriptyline : [10](https://www.health.kr/drug/A11A1130A0032)\~[25 ㎎](https://www.health.kr/drug/A11A1130A0033)/d 취침 시 <mark style="color:blue;">\[센시발]</mark> (안전성 검사는 amitriptyline과 같음)
   * amitriptyline의 항콜린 부작용이 문제될 때 전환을 고려. TTH 직접 근거가 amitriptyline보다 제한적이며 항콜린 부작용은 남을 수 있음
 * mirtazapine : [15 ㎎](https://www.health.kr/drug/A11ABBBBB1118)/d 취침 시 시작 → 필요시 [30 ㎎](https://www.health.kr/drug/A11AKP08K0193)/d <mark style="color:blue;">\[레메론]</mark>
   * amitriptyline 내약성이 좋지 않은 경우 대안
@@ -338,7 +341,7 @@ class G,K care;
 >
 > 약제 정보: [타이레놀정·500 ㎎](https://www.health.kr/drug/2021082400002)
 >
-> _✽NSAID 사용이 어려운 환자 중 타이레놀정 자체의 금기에 해당하지 않는 경우에 고려. 소화성궤양, 심한 신장애·심한 간장애, 아스피린 천식 또는 그 병력, TCA 복용 등에서는 투여하지 않으며, 위장관 출혈·신기능 저하의 원인과 중증도를 먼저 평가함. warfarin 복용 중 수일 이상 반복 사용하면 INR 상승 가능성을 고려(☞_ [_통증_](../220_/001_-pain.md)_)_
+> _✽NSAID 사용이 어려운 환자 중 acetaminophen의 금기에 해당하지 않는 경우에 고려. 소화성궤양, 심한 신장애·심한 간장애, 아스피린 천식 또는 그 병력, TCA 복용 등에서는 투여하지 않으며, 위장관 출혈·신기능 저하의 원인과 중증도를 먼저 평가함. warfarin 복용 중 수일 이상 반복 사용하면 INR 상승 가능성을 고려(☞_ [_통증_](../220_/001_-pain.md)_)_
 
 > **처방례 3. 만성, 예방 - 일반**
 >
