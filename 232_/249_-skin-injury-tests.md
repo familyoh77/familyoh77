@@ -1,7 +1,7 @@
 # 피부·외상·환경 손상 평가 Skin, Injury & Environmental Assessment
 
 {% hint style="info" %}
-작성 예정 : 광첩포검사·광과민 검사, 혈관염 생검의 직접면역형광검사 상세, 저체온증 중심체온 측정·Swiss staging, 일산화탄소 중독(CO-oximetry), 소아 비우발성 손상 평가
+작성 예정 : 광첩포검사·광과민 검사, 혈관염 생검의 직접면역형광검사 상세, 저체온증 중심체온 측정·Swiss staging, 소아 비우발성 손상 평가
 {% endhint %}
 
 ## <mark style="color:green;">피부 병변 기술과 색소성 병변 평가 (ABCDE·Ugly Duckling·피부경)</mark>

@@ -42,6 +42,27 @@
 
 ***
 
+## <mark style="color:green;">유두부종·시기능 평가 (안저·시야·OCT)</mark>
+
+**무엇을 보는가·언제 시행하는가**
+
+* 시신경유두 부종과 시기능 손상을 평가. 두통에 일시적 시력 흐림·박동성 이명·복시가 동반되거나 안저에서 유두 경계 불명확·융기가 보일 때
+* 두통·충혈·안통과 시력 저하에서는 유두부종 외에 급성 폐쇄각녹내장 등 안과 질환도 평가
+
+**검사 방법**
+
+* 시력은 양안을 각각 기록하고 동공·안구운동을 확인. 전문진료에서 산동 안저검사·유두 사진, 정량 시야검사 및 OCT로 유두·망막신경섬유층 상태를 기록하여 추적
+* OCT는 구조, 시야는 기능을 평가하므로 서로 완전히 대체하지 않음. 대면 시야검사 정상만으로 초기 시야 손상을 배제하지 않음
+
+**해석·위양성·위음성**
+
+* 유두부종이 확인되거나 의심되면 당일 전문 평가. 급격한 시력·시야 악화는 응급 평가하며 정기 검사 일정까지 기다리지 않음
+* 유두부종은 두개내압 상승의 단서이지 IIH 확진이 아님. 뇌영상·정맥영상 후 금기가 없으면 LP의 개방압·CSF 성분으로 원인을 평가 <mark style="color:$info;">\[J Neurol Neurosurg Psychiatry 2018]</mark>
+* 시신경유두 드루젠 등 가성유두부종과 감별이 필요. OCT 두께 감소는 부종 호전뿐 아니라 시신경 위축일 수도 있어 시야·시력과 함께 해석
+* 정상 직접검안경 검사만으로 유두부종·두개내압 상승을 완전히 배제하지 않음. 관찰이 어렵거나 의심이 지속되면 안과 평가
+
+***
+
 ## <mark style="color:green;">안구건조 검사 (OSDI-6·눈물막 파괴 시간·안구 표면 염색·Schirmer)</mark>
 
 **무엇을 보는가**
@@ -288,6 +309,7 @@
 **언제 시행하는가**
 
 * 코골이, 목격된 무호흡, 주간 졸림, 비만, 치료 저항성 고혈압·AF·심부전·뇌졸중
+* 수면두통·아침 두통 감별에서도 OSA 증상·위험을 확인하여 적응증에 따라 검사. 야간 두통만으로 모든 환자에게 PSG를 시행하지 않음
 * 불면 환자에서 진단이 불확실하거나 치료 반응이 없고 다른 수면장애가 의심될 때 PSG
 * 하지불안증후군은 대부분 임상 진단 - OSA 동반 의심·비전형 증상일 때만 PSG
 * HSAT : 중등도 이상 OSA 가능성이 높고 검사에 영향을 주는 동반 질환이 없는 성인
@@ -441,6 +463,8 @@
 ## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
 ### <mark style="color:orange;">임상 근거</mark>
+
+* [Mollan SP, et al. Idiopathic intracranial hypertension: consensus guidelines on management. J Neurol Neurosurg Psychiatry 2018;89:1088-1100.](https://doi.org/10.1136/jnnp-2017-317440)
 
 * [Ha JG, et al. Development of a Korean Culture-Friendly Olfactory Function Test and Optimization of a Diagnostic Cutoff Value. Clin Exp Otorhinolaryngol 2020.](https://doi.org/10.21053/ceo.2020.00864)
 * [Whitcroft KL, et al. Position paper on olfactory dysfunction: 2023. Rhinology.](https://doi.org/10.4193/Rhin22.483)

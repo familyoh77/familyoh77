@@ -1,28 +1,5 @@
 # 신경 검사 Neurological Tests
 
-{% hint style="info" %}
-작성 예정 : 요추천자·뇌척수액 검사
-{% endhint %}
-
-## <mark style="color:green;">뇌영상 선택 (CT·CTA·MRI·MRA·CTV·MRV)</mark> <a href="#brain-imaging-selection" id="brain-imaging-selection"></a>
-
-**무엇을 보는가**
-
-<table><thead><tr><th width="150">검사</th><th width="460">주로 확인하는 것</th></tr></thead><tbody><tr><td><strong>비조영 뇌 CT</strong></td><td>급성 두개내출혈, 두개골 골절, 뇌압박·수두증. 촬영이 빠르며 급성 출혈과 두부 외상 평가에 우선</td></tr><tr><td><strong>CTA (CT 혈관조영)</strong></td><td>요오드 조영제로 두개내·경부 동맥을 평가. 큰혈관 폐색·협착, 동맥류, 경부 동맥박리 의심 시 사용</td></tr><tr><td><strong>뇌 MRI</strong></td><td>뇌 실질 평가. DWI는 급성 허혈, FLAIR는 백질·부종, GRE/SWI는 혈액분해산물 평가에 유용. 급성 허혈은 보통 비조영 MRI로 평가하고, 종양·감염·수막 병변이 의심되면 조영 전후 MRI를 고려</td></tr><tr><td><strong>MRA (MR 혈관조영)</strong></td><td>동맥 평가. 뇌 MRI와 함께 시행할 수 있고, 두개내 MRA는 비조영 TOF 기법을 흔히 사용. 경부 혈관은 의심 병변에 맞춰 촬영 범위·조영 여부를 정함</td></tr><tr><td><strong>CTV / MRV (정맥조영)</strong></td><td>뇌정맥·정맥동 혈전증이 의심될 때 선택. CTV는 빠르게 시행할 수 있고, MRI와 MRV를 함께 시행하면 정맥과 뇌 실질을 함께 평가</td></tr></tbody></table>
-
-**언제 시행하는가**
-
-<table><thead><tr><th width="210">임상 상황</th><th width="470">우선 검사와 다음 단계</th></tr></thead><tbody><tr><td><strong>급성 국소 신경학적 결손이 지속</strong></td><td>뇌졸중 응급 경로에서 비조영 뇌 CT로 출혈을 먼저 확인. 큰혈관 폐색이 의심되면 두부·경부 CTA를 신속히 추가. 혈전제거술 대상 선별에 필요한 혈관영상은 신기능 검사 결과를 기다리며 늦추지 않음. 지체 없이 시행 가능한 기관에서는 MRI/MRA 경로도 가능. 정맥혈전용해 대상이면 추가 혈관영상·관류영상 때문에 치료를 늦추지 않음 <mark style="color:$info;">[AHA/ASA 2026]</mark></td></tr><tr><td><strong>증상이 소실된 TIA 의심</strong></td><td>가능하면 증상 시작 24시간 이내에 뇌 MRI(DWI 포함)로 경색 여부를 확인하고, 두개내·경부 동맥을 CTA 또는 MRA로 신속히 평가. MRI가 바로 어렵다면 비조영 CT와 두부·경부 CTA를 먼저 시행할 수 있음 <mark style="color:$info;">[AHA 2023]</mark></td></tr><tr><td><strong>벼락두통 / 지주막하출혈 의심</strong></td><td>비조영 뇌 CT 우선. 음성이면 발병부터 촬영까지 시간·새 신경학적 결손·판독 조건에 따라 요추천자 등 추가 평가. 지주막하출혈이 확인되면 원인 동맥류를 찾기 위해 CTA를 시행하고, CTA 음성·불확실인데 동맥류성 출혈이 계속 의심되면 전문팀에서 카테터 혈관조영(DSA)을 시행 <mark style="color:$info;">[AHA/ASA 2023]</mark></td></tr><tr><td><strong>경부 동맥박리 의심</strong></td><td>새 편측 두통·목 통증에 부분 Horner 증후군이나 허혈 증상이 동반되면 두부·경부 CTA 또는 MRI/MRA로 신속히 평가. CTA 음성이어도 의심이 높으면 지방억제 T1 영상을 포함한 MRI/MRA로 혈관벽 혈종을 확인할 수 있음 <mark style="color:$info;">[AHA 경부 동맥박리 2024]</mark></td></tr><tr><td><strong>뇌정맥동혈전증 의심</strong></td><td>산욕기·혈전 위험·유두부종 등이 단서이면 CTV 또는 MRI/MRV. 일반 비조영 CT가 정상이더라도 의심이 지속되면 정맥영상을 시행 <mark style="color:$info;">[AHA 뇌정맥혈전증 2024]</mark></td></tr><tr><td><strong>급성 지속성 어지럼</strong></td><td>훈련된 검사자의 HINTS가 중추성·불확실하면 뇌 MRI(DWI 포함)와 MRA로 평가. 뚜렷한 국소 결손 또는 큰혈관 폐색이 의심되면 뇌졸중 응급 경로를 우선. 유발 요인 없는 일과성 어지럼에서 TIA가 의심되면 두부·경부 CTA 또는 MRA. 전형적 BPPV에서 영상검사는 통상 필요하지 않음 <mark style="color:$info;">[GRACE-3 2023]</mark></td></tr><tr><td><strong>급성 두부 외상에서 영상 적응증에 해당</strong></td><td>비조영 뇌 CT 우선. CT로 설명되지 않는 신경학적 이상이 지속되면 MRI를 고려 <mark style="color:$info;">[ACR Head Trauma 2021]</mark></td></tr><tr><td><strong>진행성 두통 또는 구조 병변 의심</strong></td><td>응급 출혈 소견 없이 종괴·후두와·뇌하수체·수막 병변을 의심하면 뇌 MRI 우선. 의심 병변에 따라 조영 및 전용 촬영을 선택 <mark style="color:$info;">[ACR Headache 2022]</mark></td></tr></tbody></table>
-
-**검사 방법·해석**
-
-* CTA와 MRA 중 선택할 때는 검사까지 걸리는 시간, 요오드 조영제 과민반응 병력·신기능, MRI 적합성·움직임을 고려. 비조영 TOF MRA에서는 느린 혈류로 협착이 실제보다 심해 보일 수 있음
-* CT 또는 MRI 관류영상은 발병 시각이 불명확하거나 늦게 내원한 환자에서 재관류치료 대상 선정에 도움이 될 때 뇌졸중팀이 선택
-* 비조영 CT가 정상이어도 초기 허혈, 특히 뇌간·소뇌 경색을 배제하기 어려움. 초기 MRI DWI가 음성이어도 중추성 소견이 지속되면 신경과 평가와 반복 영상을 고려
-* 응급 이송이 필요한 상황에서는 외래 영상 예약이나 촬영으로 이송을 지연하지 않음
-
-***
-
 ## <mark style="color:green;">두통의 영상 검사 적응증 (SNNOOP10·Ottawa SAH rule)</mark>
 
 **무엇을 보는가**
@@ -31,28 +8,136 @@
 
 **언제 시행하는가**
 
-* SNNOOP10 경고 징후가 있을 때 원인과 상황에 맞춰 영상검사나 요추천자를 선택 (☞ [뇌영상 선택](#brain-imaging-selection))
-* 신경학적 검사가 정상인 새로 진단된 편두통·긴장형두통, 만성적으로 안정된 두통에서 안심 목적의 영상검사는 권고하지 않음 <mark style="color:$info;">\[ACR AC 2022; NICE CG150]</mark>
+* SNNOOP10 경고 징후가 있을 때 원인과 상황에 맞춰 CT, MRI, 혈관영상(CTA/MRA, CTV/MRV), 요추천자를 선택
+* 경고 징후가 없고 신경학적 검사가 정상인 새로 진단된 편두통·긴장형두통, 만성적으로 안정된 두통에서 안심 목적의 영상검사는 권고하지 않음 <mark style="color:$info;">\[ACR AC 2022; NICE CG150]</mark>
 
 **검사 방법**
 
-<table><thead><tr><th width="70">기호</th><th width="270">경고 징후</th><th>의심 질환</th></tr></thead><tbody><tr><td><strong>S</strong></td><td>발열·체중 감소 등 전신 증상</td><td>CNS·전신 감염, 전신 염증 질환</td></tr><tr><td><strong>N1</strong></td><td>악성종양 병력</td><td>뇌전이, 암성수막염</td></tr><tr><td><strong>N2</strong></td><td>국소 신경학적 이상, 의식 저하</td><td>뇌졸중, 종괴, 뇌염</td></tr><tr><td><strong>O1</strong></td><td>벼락두통 (1분 이내 최고조)</td><td>SAH, RCVS, 뇌정맥동혈전증(CVST), 동맥박리, 뇌하수체 졸중</td></tr><tr><td><strong>O2</strong></td><td>고령에 새로 생긴 두통 (원저 ＞65세; 거대세포동맥염은 ≥50세부터 주의)</td><td>거대세포동맥염, 종괴</td></tr><tr><td><strong>P1</strong></td><td>두통 양상의 변화, 최근 새로 생긴 두통</td><td>종괴, 출혈, 혈관 질환</td></tr><tr><td><strong>P2</strong></td><td>자세에 따른 두통</td><td>두개내압 상승·저하</td></tr><tr><td><strong>P3</strong></td><td>재채기·기침·운동으로 유발</td><td>후두와 병변, Chiari 기형</td></tr><tr><td><strong>P4</strong></td><td>유두부종</td><td>종괴, 특발성 두개내 고혈압, CVST</td></tr><tr><td><strong>P5</strong></td><td>진행성·비전형 양상</td><td>종괴</td></tr><tr><td><strong>P6</strong></td><td>임신·산욕기</td><td>CVST, 자간전증, RCVS, 뇌하수체 졸중</td></tr><tr><td><strong>P7</strong></td><td>자율신경 증상을 동반한 눈 통증</td><td>급성 녹내장, 후두와·해면정맥동 병변</td></tr><tr><td><strong>P8</strong></td><td>외상 후 두통</td><td>경막하·경막외 혈종</td></tr><tr><td><strong>P9</strong></td><td>면역저하 (HIV 등)</td><td>기회감염</td></tr><tr><td><strong>P10</strong></td><td>진통제 과용, 새 약물 시작</td><td>약물과용두통, 약물 부작용</td></tr></tbody></table>
+<table><thead><tr><th width="70">기호</th><th width="270">경고 징후</th><th>의심 질환</th></tr></thead><tbody><tr><td><strong>S</strong></td><td>발열·체중 감소 등 전신 증상</td><td>CNS·전신 감염, 전신 염증 질환</td></tr><tr><td><strong>N1</strong></td><td>악성종양 병력</td><td>뇌전이, 암성수막염</td></tr><tr><td><strong>N2</strong></td><td>국소 신경학적 이상, 의식 저하</td><td>뇌졸중, 종괴, 뇌염</td></tr><tr><td><strong>O1</strong></td><td>벼락두통 (1분 미만에 최고조)</td><td>SAH, RCVS, 뇌정맥동혈전증(CVST), 동맥박리, 뇌하수체 졸중</td></tr><tr><td><strong>O2</strong></td><td>고령에 새로 생긴 두통 (원저 표 1은 ＞50세, 본문은 ＞65세; 이 파트에서는 거대세포동맥염을 고려하여 ≥50세의 새 두통도 평가)</td><td>거대세포동맥염, 종괴</td></tr><tr><td><strong>P1</strong></td><td>두통 양상의 변화, 최근 새로 생긴 두통</td><td>종괴, 출혈, 혈관 질환</td></tr><tr><td><strong>P2</strong></td><td>자세에 따른 두통</td><td>두개내압 상승·저하</td></tr><tr><td><strong>P3</strong></td><td>재채기·기침·운동으로 유발</td><td>후두와 병변, Chiari 기형</td></tr><tr><td><strong>P4</strong></td><td>유두부종</td><td>종괴, 특발성 두개내 고혈압, CVST</td></tr><tr><td><strong>P5</strong></td><td>진행성·비전형 양상</td><td>종괴</td></tr><tr><td><strong>P6</strong></td><td>임신·산욕기</td><td>CVST, 자간전증, RCVS, 뇌하수체 졸중</td></tr><tr><td><strong>P7</strong></td><td>자율신경 증상을 동반한 눈 통증</td><td>급성 녹내장, 후두와·해면정맥동 병변</td></tr><tr><td><strong>P8</strong></td><td>외상 후 두통</td><td>경막하·경막외 혈종</td></tr><tr><td><strong>P9</strong></td><td>면역저하 (HIV 등)</td><td>기회감염</td></tr><tr><td><strong>P10</strong></td><td>진통제 과용, 새 약물 시작</td><td>약물과용두통, 약물 부작용</td></tr></tbody></table>
 
 > _Do TP, et al. Neurology 2019 (SNNOOP10)._
 
-* Ottawa SAH rule : 16세 이상, 의식 명료·새 국소 신경학적 결손 없음, 1시간 이내 최고조에 이른 새로운 심한 비외상성 두통이 발병 14일 이내에 내원한 경우에 적용. 유두부종, 알려진 뇌동맥류·SAH, 같은 양상·강도의 두통이 6개월 넘게 3회 이상 반복된 경우 등은 검증 대상에서 제외 <mark style="color:$info;">\[CMAJ 2017]</mark>
-  * ① ≥40세 ② 목 통증·뻣뻣함 ③ 목격된 의식 소실 ④ 활동 중 발생 ⑤ 벼락두통 ⑥ 목 굴곡 제한 중 하나라도 있으면 SAH를 배제할 수 없음 - 즉시 비조영 뇌 CT
-  * 민감도 100%, 특이도 약 15% - 배제(rule-out) 도구
+* Ottawa SAH rule : ≥16세, 의식 명료(GCS 15)·새 국소 신경학적 결손 없음, 새로 발생한 중증 비외상성 두통이 시작 후 1시간 이내에 최고 강도에 도달하고 발병 14일 이내에 내원한 경우에 적용 <mark style="color:$info;">\[CMAJ 2017]</mark>
+  * 적용 제외 : 새 국소 신경학적 결손·유두부종, 뇌동맥류·SAH·뇌종양·수두증·뇌실 단락술 병력, 내원 전 7일 이내 직접 두부 외상, 같은 양상·강도의 두통이 6개월을 넘는 기간에 3회 이상 반복된 경우, 같은 두통으로 이미 CT와 LP를 모두 시행받고 재내원한 경우, SAH 확진 후 전원된 경우
+  * ① ≥40세 ② 목 통증·뻣뻣함 ③ 목격된 의식 소실 ④ 힘을 쓰는 활동 중 발생 ⑤ 벼락두통(시작과 동시에 최고 강도) ⑥ 목 굴곡 제한 중 하나라도 있으면 SAH 평가 필요 - 초기 검사로 비조영 뇌 CT
+  * 목 굴곡 제한 : 턱이 가슴에 닿지 않거나, 바로 누워 머리를 침상면에서 8 ㎝ 들어 올리지 못함
+  * 전향적 검증 연구에서 민감도 100%, 특이도 13.6%. 적용 대상에서 평가 필요성을 선별하는 도구이며, 적용 제외 환자의 위험을 낮추는 데 사용하지 않음
+  * SNNOOP10·ICHD-3의 벼락두통 정의(1분 미만 최고조)와 Ottawa 항목의 정의(시작과 동시에 최고 강도)를 구분. 수 분에 걸쳐 최고조에 이른 급성 중증 두통도 SAH 평가 대상이 될 수 있음
 
 **해석·절단값**
 
-<table><thead><tr><th width="210">의심 상황</th><th>우선 검사</th></tr></thead><tbody><tr><td><strong>벼락두통 (SAH)</strong></td><td>비조영 뇌 CT - 발병 6시간 이내, 신경학적 결손 없음, 고품질 CT를 숙련자가 판독하여 음성이면 SAH 가능성 매우 낮음; 6시간 초과 또는 새 신경학적 결손이 있으면 비조영 CT부터 시행하고, CT 음성이라도 SAH가 의심되면 요추천자 추가. 6시간 이내라도 촬영·판독 조건이 충족되지 않거나 의심이 지속되면 추가 평가</td></tr><tr><td><strong>반복 벼락두통 (RCVS)</strong></td><td>CTA 또는 MRA - 초기 정상일 수 있어 추적 혈관영상</td></tr><tr><td><strong>CVST (임신·산후, 혈전 위험, 유두부종)</strong></td><td>CTV 또는 MRV</td></tr><tr><td><strong>종괴·후두와·뇌하수체·수막 병변</strong></td><td>MRI</td></tr><tr><td><strong>거대세포동맥염 (≥50세)</strong></td><td>ESR·CRP·CBC(혈소판) + 신속 의뢰 - 시각 증상이 있으면 검사 결과를 기다리지 않고 glucocorticoid</td></tr></tbody></table>
+<table><thead><tr><th width="210">의심 상황</th><th>우선 검사</th></tr></thead><tbody><tr><td><strong>벼락두통 (SAH)</strong></td><td>비조영 뇌 CT - 발병 후 ＜6시간, 새 신경학적 결손 없음, 고품질 CT를 신경영상 전문의가 판독해 음성이면 동맥류성 SAH 가능성 매우 낮음. 발병 후 ≥6시간 또는 새 신경학적 결손이 있으면 CT부터 시행하고 음성이어도 금기를 확인한 뒤 요추천자로 추가 평가. ＜6시간이라도 촬영·판독 조건이 불충분하거나 의심이 지속되면 추가 평가</td></tr><tr><td><strong>반복 벼락두통 (RCVS)</strong></td><td>CTA 또는 MRA - 초기 정상일 수 있어 추적 혈관영상</td></tr><tr><td><strong>CVST (임신·산후, 혈전 위험, 유두부종)</strong></td><td>CTV 또는 MRV</td></tr><tr><td><strong>종괴·후두와·뇌하수체·수막 병변</strong></td><td>MRI</td></tr><tr><td><strong>거대세포동맥염 (≥50세)</strong></td><td>ESR·CRP·CBC(혈소판) + 신속 의뢰 - 시각 증상이 있거나 임상적 의심이 높으면 확진검사 결과를 기다리지 않고 glucocorticoid. 정상 ESR·CRP만으로 배제하지 않음</td></tr></tbody></table>
 
 **위양성·위음성**
 
 * CT는 발병 후 시간이 지날수록 SAH 민감도가 떨어짐
 * CTA는 우연한 미파열 동맥류를 발견하여 혼동을 줄 수 있음
-* 일반 맥박산소측정기로 일산화탄소 중독을 배제하지 못함 - 동거인 동시 두통 등 병력이 있으면 CO-oximetry
+* 일반 맥박산소측정기로 일산화탄소 중독을 배제하지 못함 - 동거인 동시 두통 등 노출 병력이 있으면 혈액 CO-oximetry로 COHb 확인 (☞ 공통 기본 검사의 일산화탄소헤모글로빈)
+
+***
+
+## <mark style="color:green;">두통의 뇌영상 선택 (CT·CTA·MRI·MRA·CTV·MRV)</mark>
+
+**무엇을 보는가**
+
+* CT·MRI는 뇌실질·출혈·종괴, CTA·MRA는 동맥, CTV·MRV는 정맥동을 평가. 검사명에 같은 부위가 들어가도 서로 대체하지 못함
+
+**언제 시행하는가·검사 순서**
+
+<table><thead><tr><th width="220">임상 상황</th><th>우선 검사와 후속 평가</th></tr></thead><tbody><tr><td>급성 벼락두통·SAH 의심</td><td>비조영 뇌 CT부터 시행. 음성 후에는 발병 시간·새 신경학적 결손·CT 질과 판독 조건에 따라 LP 등 추가 평가</td></tr><tr><td>갑작스러운 국소 신경학적 결손</td><td>응급 뇌졸중 경로에서 CT/CTA 또는 MRI(DWI)/MRA 선택. 외래 MRI 예약을 기다리지 않음</td></tr><tr><td>반복 벼락두통·RCVS 의심</td><td>CTA 또는 MRA. 초기 정상 소견으로 배제하지 않으며 전문진료에서 추적 혈관영상 판단</td></tr><tr><td>새 편측 두경부 통증·부분 Horner·동맥박리 의심</td><td>응급 평가 후 두개내·경부 동맥을 포함하는 CTA 또는 MRI/MRA. 비조영 뇌 CT만으로 배제하지 않음</td></tr><tr><td>CVST·유두부종·IIH 의심</td><td>뇌 MRI + MRV, 또는 CT + CTV. 일반 CT·MRI 또는 동맥영상만으로 정맥동혈전증을 배제하지 않음</td></tr><tr><td>종양·감염·수막·해면정맥동·뇌하수체 병변 의심</td><td>적응증에 맞춘 조영 전·후 MRI와 부위별 프로토콜. 급성 불안정 상태에서는 응급 CT 등을 먼저 선택할 수 있음</td></tr><tr><td>기침·Valsalva 유발 두통, 후두와·Chiari 의심</td><td>두개경추 접합부·후두와를 포함한 MRI</td></tr><tr><td>새로 시작해 지속되는 두통·한쪽에 고정된 두통·수면 중 반복되는 새 두통</td><td>발병 양상·진찰·경고 징후에 따라 MRI 등으로 이차성 원인 평가. 안정된 기존 만성 두통의 영상 비권고 원칙과 구분</td></tr><tr><td>기립 시 악화되는 두통·SIH 의심</td><td>조영증강 뇌 MRI + 전척추 MRI를 우선. LP를 확인 목적으로 일상적으로 시행하지 않음</td></tr></tbody></table>
+
+* 조짐 : 갑작스러운 음성 증상, 새 운동 조짐·뇌간 증상, 불완전 회복은 지속시간·증상 소실 여부와 무관하게 뇌졸중/TIA 평가. 서서히 퍼졌다가 완전히 회복된 첫 시각·감각 조짐은 당일 평가하고, 평소와 다른 조짐도 신속한 전문 평가 후 영상 필요성을 판단
+* 전형적 조짐에서 여러 증상이 순차적으로 나타나면 각 비운동성 증상의 5\~60분을 각각 평가. 3개 증상의 총 지속시간이 60분을 넘었다는 사실만으로 비전형 조짐으로 판정하지 않음. 단일 비운동성 증상이 ＞60분 지속되면 응급 뇌졸중/TIA 평가
+* 수면두통 의심 시 야간 혈압·저혈당·OSA·약물 과용 평가와 함께 새 야간 두통의 이차성 원인을 감별. 모든 야간 두통에 같은 검사 묶음을 일률적으로 시행하지 않음
+
+**위양성·위음성**
+
+* MRI의 비특이적 백질 병변·부비동 점막 변화·경추 퇴행 소견만으로 두통 원인을 확정하지 않음
+* 정상 뇌영상은 수막염·GCA·CO 중독 등을 배제하지 못함. 의심 질환에 맞는 혈액·CSF 검사와 진찰을 병행
+* 조영제 사용, 신기능, 임신 가능성, 금속·삽입기기 등은 검사기관과 확인하여 프로토콜을 선택
+
+***
+
+## <mark style="color:green;">요추천자와 뇌척수액 검사 (LP·CSF)</mark>
+
+**무엇을 보는가**
+
+* 개방압, 세포수·감별계산, 단백·포도당, 미생물 검사 등으로 중추신경계 감염·SAH·두개내압 이상을 평가
+
+**언제 시행하는가**
+
+* 수막염·뇌염 의심, CT 음성 후에도 해당 평가 경로상 SAH 추가 검사가 필요한 경우, 영상 후 IIH 의심 등. 편두통·긴장형두통의 일률적 진단 검사가 아님
+
+**검사 순서·방법**
+
+* 먼저 활력·기도·의식·국소 신경학적 소견과 출혈 위험(항응고제·혈소판·응고장애), 천자 부위 감염을 확인. 쇼크·호흡장애·조절되지 않는 발작 등은 안정화하고, 뇌탈출 위험이나 종괴가 의심되면 LP를 보류하여 평가
+* 수막염이 의심된다는 이유만으로 모든 환자에게 CT를 선행하지 않음. 새 국소 신경학적 이상·비정상 동공반응·현저한 의식 저하 또는 빠른 악화·종괴 위험 등 영상 선행 소견이 있는지 판단
+* 안전하고 항생제를 임상적으로 유의하게 지연시키지 않으면 혈액배양 등 채혈 후 LP를 항생제 전에 시행. 영상·LP가 지연되거나 안전하지 않으면 채혈 후 항생제·안정화를 먼저 진행하고, 안전해지는 대로 LP. CT·LP 결과를 기다리며 항생제를 미루지 않음 <mark style="color:$info;">\[NICE NG240]</mark>
+* 개방압이 필요하면 CSF를 빼기 전에 측와위에서 측정. 이완·안정 상태에서 다리를 펴고 압력이 안정된 뒤 기록. 앉은 자세의 값은 같은 절단값으로 해석하지 않음
+* 세포수·감별, 단백, 포도당과 동시 혈당을 기본으로 원인별 Gram 염색·배양·PCR 등을 선택. 검체관별 용도·처리 시간은 검사실 지침에 따름
+
+**해석·절단값**
+
+* 감염 : 호중구 우세·낮은 CSF/혈당 비·높은 단백은 세균성, 림프구 우세는 바이러스성·결핵성 등에서 보이나 서로 겹침. 초기 감염·면역저하·항생제 선행 시 전형적 패턴이 없을 수 있음
+* SAH : 적혈구와 황색변조(xanthochromia)를 검사 시점·검사법 및 영상과 함께 해석. 채혈성 천자에서 뒤 검체관의 적혈구가 줄었다는 사실만으로 SAH를 배제하지 않음. CTA에서 동맥류가 보이는 것과 CSF에서 출혈을 확인하는 것은 목적이 다름
+* IIH : 성인 개방압 ＞25 ㎝CSF가 진단 기준의 일부. 유두부종·정맥영상·정상 CSF 성분 등과 함께 판단하며 수치 하나로 확진하지 않음
+
+**위양성·위음성**
+
+* 힘주기·통증·불안·부적절한 자세는 개방압에 영향을 줌. 임상상과 맞지 않으면 전문진료에서 측정 조건과 재검 필요성을 판단
+* 정상 CT가 LP의 안전성을 모두 보장하지 않음. 영상이 정상이더라도 임상적 금기·출혈 위험을 다시 확인
+* 항생제 선행은 배양 수율을 낮추지만 LP의 가치가 없어지는 것은 아님
+
+***
+
+## <mark style="color:green;">두개내압 상승·저하 평가 (IIH·SIH)</mark>
+
+**언제 시행하는가**
+
+* IIH : 유두부종, 일시적 시력 흐림, 박동성 이명, 외전신경 마비·수평 복시와 두통
+* SIH : 일어서면 악화되고 누우면 호전되는 두통, 청각 증상·목 통증 등. 만성화하면 자세 의존성이 약해질 수 있음
+
+**검사 순서·해석**
+
+* IIH : 유두부종·시력·시야 확인 → 뇌 MRI + MRV(대안 CT + CTV)로 종괴·수두증·CVST 배제 → 금기 확인 후 LP의 개방압·CSF 성분 평가 <mark style="color:$info;">\[J Neurol Neurosurg Psychiatry 2018]</mark>
+  * 유두부종은 당일 전문 평가. 시력·시야가 위협받으면 검사 일정 때문에 평가·치료가 지연되지 않도록 함
+  * 성인 개방압 ＞25 ㎝CSF를 단독 사용하지 않음. 측와위·이완·다리 편 상태 등 측정 조건과 임상상을 함께 해석
+  * Empty sella·시신경초 확장·횡정맥동 협착 등 MRI 소견만으로 IIH를 확진하지 않음. 약물·빈혈 등 이차성 원인도 확인
+* SIH : 조영증강 뇌 MRI와 전척추 MRI를 1차로 선택. 동시에 시행하기 어려우면 조영증강 뇌 MRI 우선 <mark style="color:$info;">\[J Neurol Neurosurg Psychiatry 2023]</mark>
+  * 전척추 MRI는 CSF 저류와 이후 척수조영술 선택에 도움을 주지만 누출 부위를 항상 특정하지는 못함
+  * 확인 목적만으로 LP를 일상적으로 시행하지 않음. 다른 감별 목적으로 LP를 시행하면 개방압도 측정
+  * 개방압이 낮지 않거나 MRI가 정상이어도 SIH를 배제하지 못함. 의심이 지속되면 전문센터에서 영상 재검토·CT myelography 또는 digital subtraction myelography 등을 선택
+* 비루·이루의 β₂-transferrin은 주로 두개저 누출 분비물 검사. 척추 CSF 누출에 의한 SIH의 선별검사로 대체하지 않음
+
+***
+
+## <mark style="color:green;">두개 주위 근육 촉진과 압통 점수 (TTS)</mark>
+
+**무엇을 보는가·언제 시행하는가**
+
+* 긴장형두통에서 두개 주위 근육 압통의 유무에 따른 하위 분류와 치료 전후 비교. 압통은 진단의 필수 조건이 아님
+
+**검사 방법**
+
+* 전두근·측두근·교근·익돌근·흉쇄유돌근·두판상근·승모근을 좌우 각각 평가
+* 둘째·셋째 손가락으로 작은 원을 그리며 일정한 압력으로 촉진. 가능한 한 같은 부위·순서·유사한 압력으로 추적 <mark style="color:$info;">\[ICHD-3]</mark>
+* 부위별 Local tenderness score 0\~3점을 기록하고 합산하여 Total tenderness score(TTS)로 표시. 검사 부위·좌우·사용한 평가 방식을 함께 기록
+
+**해석·위양성·위음성**
+
+* ICHD-3는 0\~3점과 합산을 제시하지만 표정·회피 반응 등 점수별 세부 행동 기준이나 긴장형두통 확진용 총점 절단값을 정하지 않음. 별도로 검증된 도구 없이 임의 기준을 추가하지 않음
+* 압통은 편두통·턱관절장애·경부 근육통에서도 나타날 수 있어 원인 확정에 단독 사용하지 않음
+* 경추 기능·신경학적 진찰이나 턱관절·저작근 평가는 동반 증상에 따라 선택 (☞ 근골격 검사의 경추 진찰·턱관절 진찰). 두통 환자 모두에게 경추 영상·전기생리 검사를 시행하지 않음
+
+***
+
+## <mark style="color:green;">Indomethacin 반응 평가</mark>
+
+**언제 시행하는가·해석**
+
+* 지속반두통·돌발반두통 의심 시 전문진료에서 적절한 용량에 대한 완전 반응을 확인. 일부 호전이나 다른 NSAID에 대한 반응만으로 같은 진단 기준을 충족하지 않음 <mark style="color:$info;">\[ICHD-3]</mark>
+* ICHD-3의 성인 진단적 경구 용량은 ≥150 ㎎/일, 필요시 225 ㎎/일이나, 국내 인도메타캡슐 품목 최대량은 200 ㎎/일. 진단 기준의 용량과 국내 품목 최대량을 구분하여 고용량 평가는 전문의가 판단
+* 금기·위장관 출혈 위험·신기능·혈압·상호작용을 먼저 확인하고 반응을 두통일기로 기록. 불내성 때문에 충분히 평가하지 못했다면 이를 음성 검사로 단정하지 않음
 
 ***
 
@@ -80,7 +165,7 @@
 
 <table><thead><tr><th width="160">소견</th><th width="260">말초성 패턴 (모두 충족)</th><th>중추성 또는 불확실 (하나라도)</th></tr></thead><tbody><tr><td><strong>Head impulse</strong></td><td>병변 쪽으로 머리를 돌릴 때 표적을 놓치고 반대 방향의 교정성 단속운동으로 표적을 다시 주시</td><td>정상 (AVS에서 정상 HIT는 중추성 시사)</td></tr><tr><td><strong>안진</strong></td><td>방향고정성 수평(-회선성) 안진</td><td>주시 방향에 따라 바뀌는 안진, 수직·순수 회선성 안진</td></tr><tr><td><strong>Skew</strong></td><td>없음</td><td>수직 재정렬 있음</td></tr><tr><td><strong>청력</strong></td><td>새 일측 청력 저하 없음</td><td>새 일측 청력 저하 (AICA 경색 위험)</td></tr></tbody></table>
 
-* 중추성·불확실 패턴이면 뇌 MRI(DWI 포함)와 MRA 및 신경과 평가 (☞ [뇌영상 선택](#brain-imaging-selection))
+* 중추성·불확실 패턴이면 MRI(DWI) ± MRA와 신경과 평가
 
 **위양성·위음성**
 
@@ -140,7 +225,7 @@
 **검사 방법**
 
 * 영상 : 가능한 즉시, 원칙적으로 응급실 퇴실 전에 뇌영상과 두개내·두개외 혈관영상
-  * 가능하면 증상 시작 24시간 이내에 뇌 MRI(DWI 포함). 두개내·경부 동맥은 CTA 또는 MRA로 신속히 평가하며, MRI를 바로 시행하기 어려우면 비조영 CT와 두부·경부 CTA를 먼저 시행할 수 있음 (☞ [뇌영상 선택](#brain-imaging-selection))
+  * MRI DWI(가능하면 24시간 이내)가 작은 경색에 가장 민감; CT/CTA는 출혈 배제와 대동맥궁\~두정부 혈관 평가
 * 심장 : 12유도 ECG와 심전도 감시; 원인 불명·색전성 양상이면 장기 심전도 모니터링, 심초음파 (18\~60세는 거품 조영으로 PFO)
 * 혈액 : CBC, 전해질, Cr/eGFR, 혈당·A1C, 지질, ALT, PT/INR·aPTT; 50세 이상 일과성 단안 시력 상실 + 새 두통·턱 파행이면 ESR·CRP
 
@@ -385,12 +470,13 @@
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* [AHA/ASA. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke. Stroke 2026.](https://doi.org/10.1161/STR.0000000000000513)
-* [Amin HP, et al. Diagnosis, Workup, Risk Reduction of Transient Ischemic Attack in the Emergency Department Setting. Stroke 2023.](https://doi.org/10.1161/STR.0000000000000418)
-* [Yaghi S, et al. Treatment and Outcomes of Cervical Artery Dissection in Adults. Stroke 2024.](https://doi.org/10.1161/STR.0000000000000457)
-* [AHA. Diagnosis and Management of Cerebral Venous Thrombosis. 2024.](https://professional.heart.org/en/science-news/diagnosis-and-management-of-cerebral-venous-thrombosis)
-* [ACR Appropriateness Criteria. Headache. 2022.](https://acsearch.acr.org/docs/69482/Narrative/)
-* [ACR Appropriateness Criteria. Head Trauma. 2021.](https://doi.org/10.1016/j.jacr.2021.01.006)
+* [Yaghi S, et al. Treatment and Outcomes of Cervical Artery Dissection in Adults. Stroke 2024;55:e91-e106.](https://doi.org/10.1161/STR.0000000000000457)
+
+* [NICE NG240. Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management.](https://www.nice.org.uk/guidance/ng240/chapter/recommendations)
+* [Mollan SP, et al. Idiopathic intracranial hypertension: consensus guidelines on management. J Neurol Neurosurg Psychiatry 2018;89:1088-1100.](https://doi.org/10.1136/jnnp-2017-317440)
+* [Cheema S, et al. Multidisciplinary consensus guideline for the diagnosis and management of spontaneous intracranial hypotension. J Neurol Neurosurg Psychiatry 2023;94:835-843.](https://doi.org/10.1136/jnnp-2023-331166)
+* [ACR. Appropriateness Criteria: Headache. Revised 2022.](https://acsearch.acr.org/docs/69482/Narrative/)
+* [IHS. ICHD-3: Tension-type headache; Migraine with aura; Hemicrania continua; Paroxysmal hemicrania.](https://ichd-3.org/)
 
 * [NICE NG217. Epilepsies in children, young people and adults: diagnosis and assessment.](https://www.nice.org.uk/guidance/ng217/chapter/1-Diagnosis-and-assessment-of-epilepsy)
 * [ARUP Consult. Cerebrospinal Fluid Leak: Beta-2 Transferrin.](https://arupconsult.com/content/csf-leak-beta-2-transferrin)

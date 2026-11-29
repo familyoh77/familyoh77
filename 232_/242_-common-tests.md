@@ -1,7 +1,7 @@
 # 공통 기본 검사 Common Laboratory Tests
 
 {% hint style="info" %}
-작성 예정 : ESR, 전해질·산염기(음이온 간격·요 전해질), 엽산
+작성 예정 : 전해질·산염기(음이온 간격·요 전해질), 엽산
 {% endhint %}
 
 ## <mark style="color:green;">빈혈 평가 (CBC 지수·망상적혈구·말초혈액도말·용혈 검사)</mark>
@@ -196,6 +196,30 @@
 **급여**
 
 * 급여
+
+***
+
+## <mark style="color:green;">적혈구침강속도 ESR와 거대세포동맥염의 염증 검사</mark>
+
+**무엇을 보는가**
+
+* ESR : 항응고 전혈에서 적혈구가 침강하는 속도(㎜/h). CRP·CBC와 함께 비특이적 염증을 평가
+
+**언제 시행하는가**
+
+* ≥50세의 새 두통, 턱파행·두피 압통·시각 증상, 류마티스성 다발근통 양상 등으로 거대세포동맥염(GCA)이 의심될 때 ESR·CRP·CBC(혈소판 포함)를 함께 확인
+* 염증성 류마티스 질환·감염 등에서 병력·진찰에 따라 진단 보조와 경과 평가. 단독으로 감염·암을 선별하지 않음
+
+**검사 방법·해석**
+
+* 검사법·검사실 참고구간과 과거 수치를 함께 기록. ESR·CRP 상승과 혈소판 증가는 GCA를 지지하지만 진단 특이 소견은 아님
+* GCA의 확진은 전문진료에서 측두·액와동맥 초음파 또는 측두동맥 생검 등을 임상 상황·검사 접근성에 따라 선택. 염증 수치만으로 확진하지 않음
+* 시각 증상이 있으면 응급 평가. 시각 증상이 없더라도 임상적 의심이 높으면 확진검사 결과를 기다리지 않고 glucocorticoid 치료와 신속한 전문 평가를 진행 <mark style="color:$info;">\[Rheumatology (Oxford) 2020]</mark>
+
+**위양성·위음성**
+
+* 정상 ESR·CRP만으로 GCA를 배제하지 않음. 치료 후 수치가 낮아질 수 있으므로 채혈·치료 시점을 기록
+* ESR은 빈혈·고령·임신·면역글로불린 증가 등으로 높아지고 적혈구 형태·수와 검사 조건의 영향을 받음. CRP와 수치 크기를 직접 비교하지 않음
 
 ***
 
@@ -439,9 +463,78 @@
 
 ***
 
+## <mark style="color:green;">일산화탄소헤모글로빈 COHb (혈액 CO-oximetry)</mark>
+
+**무엇을 보는가·언제 시행하는가**
+
+* 일산화탄소(CO) 노출로 헤모글로빈에 결합한 CO의 비율. 난방·연소기구·발전기·밀폐 공간 노출, 동거인의 동시 두통·구역·어지럼, 장소를 벗어나면 호전되는 증상 등에서 의심
+
+**검사 방법**
+
+* 정맥혈 또는 동맥혈의 CO-oximetry로 COHb를 측정. 흡연 여부, 노출 종료·산소 투여·채혈 시각을 기록. 채혈 때문에 산소 투여·응급 평가를 늦추지 않음
+
+**해석·위양성·위음성**
+
+* 비흡연자에서 COHb 약 2% 이상, 흡연자에서 ＞9%는 CO 중독을 강하게 지지하는 참고 수치. 병력·임상 소견과 함께 해석 <mark style="color:$info;">\[CDC]</mark>
+* 노출 종료 후 시간이 지나거나 산소를 투여받으면 COHb가 낮아질 수 있어 낮은 수치로 배제하지 않음. COHb는 중증도·예후와 잘 일치하지 않음
+* 일반 맥박산소측정기의 정상 SpO₂나 정상 PaO₂로 CO 중독을 배제하지 못함. 경피 CO 측정만으로 혈액 COHb를 대체하여 확진·배제하지 않음
+
+***
+
+## <mark style="color:green;">리튬 혈중농도와 안전성 검사</mark>
+
+**무엇을 보는가·언제 시행하는가**
+
+* 치료 중 노출량·독성 위험을 평가하는 치료약물농도감시. 수면두통에 저용량으로 사용하더라도 신기능·상호작용·독성 평가를 생략하지 않음
+
+**검사 방법·추적 간격**
+
+* 시작 전 : 신기능(Cr/eGFR), 요소·전해질, TSH(필요시 free T4), Ca, CBC, 체중을 확인. 심혈관 위험·고령 등에서는 ECG를 고려하고, 임신 가능성이 있으면 임신 여부 확인
+* 시작·용량 변경 약 1주 후 혈중농도 확인. 정기 추적은 마지막 복용 약 12시간 후, 다음 복용 전에 채혈하고 마지막 복용·채혈 시각 및 제형을 기록
+
+<table><thead><tr><th width="200">근거</th><th>혈중농도 추적 간격</th></tr></thead><tbody><tr><td>국내 탄산리튬 품목정보</td><td>투여 초기·증량 시 주 1~2회, 유지 시 약 월 1회. 국내 품목 기준을 적용할 때 이 간격을 유지</td></tr><tr><td>NHS SPS</td><td>시작·용량 변경 1주 후, 안정될 때까지 매주. 첫 1년은 3개월마다, 이후 안정 시 3~6개월마다. 국내 품목의 월 1회와 출처·적용 조건을 구분</td></tr></tbody></table>
+
+* 신기능·전해질·갑상선기능·Ca를 정기 추적. 간격은 임상 위험과 적용 지침에 따라 정하며, NICE CG185는 6개월마다 이들 항목을 확인하고 이상 시 더 자주 추적하도록 제시
+* 탈수·발열·구토·설사, Na·수분 섭취 변화, 신기능 변화, 제형 변경, NSAID·ACE 억제제·ARB·이뇨제 등 상호작용 약물 추가·중단 시 더 일찍 재평가
+
+**해석·위양성·위음성**
+
+* 검사실 치료범위는 주로 양극성장애의 목표를 반영. 수면두통 저용량 치료에 같은 목표를 기계적으로 적용하거나 수치만 맞추려고 증량하지 않음
+* 약 1.5 mmol/L(mEq/L) 이상에서 독성 위험이 커지지만 그보다 낮거나 치료범위 안에서도 독성이 생길 수 있음
+* 새 조대진전·실조·구토·설사·의식 변화 등 독성이 의심되면 투여를 보류하고 혈중 리튬·신기능·전해질을 즉시 확인하여 전문 평가. 정기 추적의 12시간 채혈 시점을 기다리지 않음
+* 신장애·심혈관질환·탈수 등 국내 품목의 투여금기와 병용금기를 먼저 확인. 농도 모니터링이 금기 약물의 병용을 허용하는 것은 아님
+
+***
+
+## <mark style="color:green;">두통 치료 약물의 안전성 검사</mark>
+
+**언제 시행하는가·검사 방법**
+
+* 예방약·근이완제 등은 약제·동반 질환·투여량에 맞춰 선택적으로 검사. 모든 두통 환자에게 같은 검사 묶음을 시행하지 않음
+
+<table><thead><tr><th width="170">약제</th><th>투여 전·치료 중 검사</th></tr></thead><tbody><tr><td>Topiramate</td><td>투여 전과 치료 중 혈청 중탄산염(검사실 total CO₂ 포함) 확인을 권장. 고염소혈증성 정상 음이온차 대사성 산증 가능. 지속적인 저하·과호흡·설명되지 않는 피로 등이 있으면 전해질·신기능 및 필요시 혈액가스로 평가</td></tr><tr><td>Valproate·divalproex</td><td>시작 전 간기능·CBC/혈소판·응고검사. 간기능은 특히 첫 6개월 동안, 혈소판·응고검사는 치료 중 주기적으로 확인. 설명되지 않는 기면·구토·의식 변화 시 간기능이 정상이더라도 암모니아 측정</td></tr><tr><td>Amitriptyline·nortriptyline 등 TCA</td><td>골수기능억제 가능성에 따라 치료 중 정기 CBC·혈소판 확인. 발열·인후통 등 발생 시 신속히 확인. 심질환·서맥·전해질 이상·QT 연장 약물 병용 등 위험 요인이 있으면 투여 전·치료 중 ECG 고려</td></tr><tr><td>ACE 억제제·ARB</td><td>시작 전 Cr/eGFR·K, 시작·증량 후 1~2주 이내 재검. 고령·CKD·탈수·이뇨제/NSAID 병용 등에서는 더 이른 확인을 고려하고 이후 위험도에 따라 추적</td></tr><tr><td>Verapamil (군발두통 예방)</td><td>투여 전 ECG로 PR 간격·방실전도·심박수 확인. 매 증량 후 및 유지 용량 도달 후에도 정기 ECG 추적을 계획하며 서맥·실신·새 전도장애 시 즉시 재평가. 단일한 보편적 추적 간격으로 고정하지 않고 전문진료 계획에 따름</td></tr><tr><td>Tizanidine</td><td>원인 불명의 구역·식욕부진·피로 등 간기능 장애 의심 증상이 있으면 간기능 검사. 국내 품목은 ≥12 ㎎/일 투여 또는 해당 증상이 있는 환자에서 초기 4개월간 매월 검사를 권고. AST 또는 ALT가 지속적으로 정상 상한의 3배를 넘으면 중단. 근육연축의 통상 저용량 단기 투여 모두에 월별 검사를 확대하지 않음</td></tr><tr><td>NSAID·gabapentin·pregabalin</td><td>NSAID의 신손상 위험에 따른 Cr/eGFR·K 추적과 gabapentinoid의 Cockcroft–Gault CrCl별 용량 조절은 기존 신기능 지표 항목을 적용</td></tr></tbody></table>
+
+* Topiramate·valproate 제제를 편두통 예방에 사용하는 가임기 여성은 투여 전 임신검사와 해당 임신예방 요건을 확인
+
+**해석·위양성·위음성**
+
+* 암모니아는 모든 무증상 valproate 복용자의 정기 선별검사가 아님. 채혈·운반 지연 등에 의한 오차를 줄이도록 검사실 지침 준수
+* TCA의 정기 CBC와 위험 요인에 따른 ECG를 구분. 정기 검사 간격이 품목에 명시되지 않은 경우 임의의 월별 주기를 만들지 않고 환자 위험에 맞춰 정함
+* 검사 정상만으로 약제 금기·이상반응을 배제하지 않으며 증상 발생 시 예정된 검사일까지 기다리지 않음
+
+***
+
 ## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
 ### <mark style="color:orange;">임상 근거</mark>
+
+* [NICE CG185. Bipolar disorder: assessment and management.](https://www.nice.org.uk/guidance/cg185/chapter/recommendations) - 리튬 관련 신기능·전해질·Ca·갑상선기능 추적
+* [May A, et al. European Academy of Neurology guidelines on the treatment of cluster headache. Eur J Neurol 2023;30:2955-2979.](https://doi.org/10.1111/ene.15956) - verapamil 심전도 추적
+
+* [CDC. Clinical Guidance for Carbon Monoxide Poisoning.](https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/)
+* [NHS Specialist Pharmacy Service. Lithium monitoring.](https://www.sps.nhs.uk/monitorings/lithium-monitoring/)
+* [Mackie SL, et al. British Society for Rheumatology guideline on diagnosis and treatment of giant cell arteritis. Rheumatology (Oxford) 2020;59:e1-e23.](https://doi.org/10.1093/rheumatology/kez672)
+* [NHS Specialist Pharmacy Service. ACE inhibitors and angiotensin II receptor blockers monitoring.](https://www.sps.nhs.uk/monitorings/ace-inhibitors-and-angiotensin-ii-receptor-blockers-monitoring/)
 
 * [ASH 2026. Clinical practice guidelines on diagnosis of iron deficiency.](https://doi.org/10.1182/bloodadvances.2025015950)
 * [NICE NG12. Suspected cancer: recognition and referral.](https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-site-of-cancer)
@@ -469,3 +562,11 @@
 * Ko CW, et al. AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia. Gastroenterology 2020.
 * 2026 ESC Guidelines for the management of heart failure - 철결핍 정의.
 * Steffel J, et al. 2021 EHRA Practical Guide on the Use of Non-Vitamin K Antagonist Oral Anticoagulants. Europace 2021.
+
+### <mark style="color:orange;">허가·급여 확인 자료</mark>
+
+* [약학정보원. 탄산리튬 품목정보(식약처 자료).](https://www.health.kr/drug/A11A0920A0030) - 초기·증량 및 유지 시 농도 추적
+* [약학정보원. 토파맥스정 품목정보(식약처 자료).](https://www.health.kr/drug/2020080600008) - 대사성 산증·중탄산염
+* [약학정보원. 데파코트서방정 품목정보(식약처 자료).](https://www.health.kr/drug/A11AOOOOO4807) - 간기능·혈소판·응고·고암모니아혈증
+* [약학정보원. 에트라빌정 품목정보(식약처 자료).](https://www.health.kr/drug/A11A0570B0082) - 정기 혈액검사·심장 전도 위험
+* [약학정보원. 솝튼정 품목정보(식약처 자료).](https://www.health.kr/drug/2011091400003) - 간기능 검사와 중단 기준

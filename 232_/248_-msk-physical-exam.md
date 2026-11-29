@@ -207,6 +207,12 @@
   * MRI : 말총증후군, 진행하는 신경학적 결손, 감염·종양 의심, 약 6주 이상의 신경근병증에서 시술·수술 고려
   * X선 : 골다공증성 압박골절 등 골절 의심
   * 4\~6주 지속만으로 MRI를 자동 시행하지 않음
+* 경추·경추성두통 의심 <mark style="color:$info;">\[J Am Coll Radiol 2025]</mark>
+  * 안정된 증상·정상 신경학적 진찰·경고 징후 없음 : 진단 목적의 일률적 영상 불필요. 지속 증상·예상과 다른 경과·구조적 병변 의심 시 비조영 경추 MRI를 선택적으로 고려
+  * 진행성 신경학적 이상·척수증·신경근병증·염증성 질환 또는 수술 가능한 구조적 병변 의심 : 경추 MRI. 감염·종양 의심 시 일반적으로 조영 전·후 MRI
+  * 급성 외상에서 영상검사가 필요하면 골절 평가에 비조영 경추 CT
+  * 경부동맥 박리 의심 시 응급 평가 후 경부·두개내 CTA 또는 MRI/MRA. 비조영 경추 CT가 혈관 평가를 대신하지 않음
+  * 2~4주 재평가는 임상 경과를 다시 보는 시점이며 자동 MRI 기준이 아님. 차단술 전 약 6주 보존치료와도 목적이 다름
 * 어깨 : 급성·아급성 비외상성 통증에서 회전근개 건병증이 명확하면 초기 영상 불필요
 * 발목·무릎 외상 : Ottawa rule로 X선 대상 선별 (☞ Ottawa 규칙)
 
@@ -564,9 +570,86 @@
 
 ***
 
+## <mark style="color:green;">경추 진찰 (운동 범위·FRT·신경근·척수증)</mark>
+
+**무엇을 보는가·언제 시행하는가**
+
+* 목 통증·경부 운동과 관련된 두통·상지 방사통에서 경추 기능, 신경근·척수 침범 및 이차성 원인의 단서를 평가
+* 편두통·긴장형두통에서도 목 통증·운동 제한이 흔하므로 경부 증상만으로 경추성두통을 확진하지 않음
+
+**검사 순서·방법**
+
+* 수동검사 전에 외상·환축추 불안정성·척수증·경부동맥 병리 가능성을 확인. RA 환자의 새 상부 경부 통증, 새로운 편측 두경부 통증·부분 Horner·복시·구음장애·실조 등에서는 유발검사보다 해당 질환 평가를 우선
+* 경추 능동 운동 범위와 평소 두통의 재현 여부를 기록. 상지 근력·감각·반사 및 보행·손 미세운동·병적반사를 확인
+* FRT : 누운 자세에서 경추를 최대로 굴곡하여 중·하부 경추 회전을 줄인 뒤 수동적으로 좌우 회전. 각도와 좌우 차이를 기록하여 C1~2 회전 제한의 보조 단서로 활용
+  * 급성 외상·환축추 불안정성·척수증·경부동맥 병리가 의심되면 시행하지 않음
+
+**해석·절단값**
+
+<table><thead><tr><th width="180">진찰</th><th>의미와 한계</th></tr></thead><tbody><tr><td>FRT</td><td>증상 측 회전각 약 32° 이하를 양성 절단값으로 제안. 숙련 검사자·선택 표본에서 얻은 수치로, 편두통·하부 경추 통증에서도 제한될 수 있어 단독 확진에 사용하지 않음</td></tr><tr><td>Spurling</td><td>팔 방사통 재현이 신경근병증을 지지. 목·어깨 국소 통증만으로 양성 판정하지 않으며, 경추성두통의 확진 검사가 아님</td></tr><tr><td>척수증 진찰</td><td>반사항진·병적반사·손 미세운동 저하·보행/협응 장애 등을 종합. 급성 또는 진행성 이상·새 배뇨배변 장애는 신속한 MRI·전문 평가</td></tr></tbody></table>
+
+* FRT 원저는 결과의 ROC 설명에서 ≤32°, 결론에서 ＜32°로 표현하여, 여기서는 약 32° 이하로 제시 <mark style="color:$info;">\[Man Ther 2007]</mark>
+
+**위양성·위음성**
+
+* Hautant·Underberg 등 자세유발검사 음성으로 경부동맥 병리를 배제하거나 도수치료·수동검사의 안전성을 보장하지 않음. 병력·신경학적 소견·혈관 위험 단서로 판단 <mark style="color:$info;">\[J Orthop Sports Phys Ther 2023]</mark>
+* 정상 또는 단일 음성 신경학적 진찰 소견만으로 초기 척수증을 배제하지 않음
+
+***
+
+## <mark style="color:green;">경추 후관절 차단 평가 (진단차단·예후차단)</mark>
+
+**무엇을 보는가·언제 시행하는가**
+
+* 경추 구조물과 두통·목 통증의 인과관계를 평가하거나 고주파치료 반응 가능성을 예측. 원인 후관절이 의심되고 평가 결과가 치료 결정을 바꿀 때 통증중재 전문의가 선택
+
+**검사 순서·방법**
+
+* 병력·진찰과 필요한 영상으로 위험 질환을 배제하고, 통증 위치만으로 표적 관절을 확정하지 않음
+* 고주파치료 전에는 대개 약 6주 보존치료 후 영상 유도 medial branch block 또는 third occipital nerve block 등을 판단. 기간은 통증 경과·중증도에 따라 개별화 <mark style="color:$info;">\[Reg Anesth Pain Med 2022]</mark>
+* 차단 전후 통증 강도, 평소 유발 동작·기능, 완화 지속시간을 기록. 국소마취제 작용 시간과 증상 변화를 함께 평가
+
+**해석·절단값**
+
+<table><thead><tr><th width="220">평가 목적</th><th>판정 원칙</th></tr></thead><tbody><tr><td>ICHD-3 경추성두통의 인과관계</td><td>원인 경추 구조물 또는 신경의 진단차단 후 두통 소실은 인과관계 기준 중 하나. 시간적 연관·병변 호전과 동반 호전·운동 제한과 유발 악화 등을 포함한 네 항목 중 둘 이상으로 평가하므로 모든 환자에게 차단술이 필수는 아님</td></tr><tr><td>고주파치료 대상 선정을 위한 예후차단</td><td>경추 후관절 합의지침은 통증 감소 ≥50%를 양성 기준으로 제안. 전문기관·보험자 등에 따라 횟수·판정 기준이 다를 수 있으며, ICHD-3의 두통 소실과 같은 기준으로 사용하지 않음</td></tr></tbody></table>
+
+**위양성·위음성**
+
+* 대후두신경차단 반응은 편두통 등에서도 나타나 경추성두통 확진의 특이적 근거가 아님
+* 진정·주사액 확산·시술 오차·평소 유발 동작의 차이는 반응을 왜곡할 수 있음. 일시적 부분 호전만으로 원인 구조물을 확정하지 않음
+* 외측 환축관절 주사는 척추동맥·신경·척수막에 인접한 고위험 시술. 촉지 기반 외래 진단검사로 시행하지 않으며 전문 영상 유도 평가가 필요
+
+***
+
+## <mark style="color:green;">턱관절·저작근 진찰 (TMD 관련 두통)</mark>
+
+**언제 시행하는가**
+
+* 씹기·하품·이갈이·이 악물기에 따라 변하는 측두부 두통, 귀 앞·턱 통증, 개구 제한·잠김이 있을 때
+
+**검사 방법·해석**
+
+* 통증 위치와 턱 운동·기능에 따른 변화를 확인하고, 개구 범위·편위·잠김·관절음을 기록
+* 측두근·교근과 턱관절을 평가하고 턱 운동 또는 촉진으로 환자가 평소 경험한 통증·두통이 재현되는지 확인. 단순히 누르면 아프다는 소견과 평소 증상의 재현을 구분 <mark style="color:$info;">\[J Oral Facial Pain Headache 2014]</mark>
+* TMD 관련 두통은 통증성 턱관절·저작근 병변과 두통의 인과관계를 함께 판단. 긴장형두통의 TTS 평가와 목적·촉진 부위가 완전히 같지는 않음
+
+**위양성·위음성**
+
+* 관절음·영상의 관절 변화 또는 압통만으로 두통의 원인을 확정하지 않음. 치성 통증·감염·염증성 관절질환·다른 두통을 감별
+* 영상은 외상·심한 제한·관절 내 병변 의심 등 임상 적응증에 따라 선택하며 모든 두통 환자에게 시행하지 않음
+
+***
+
 ## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
 ### <mark style="color:orange;">임상 근거</mark>
+
+* [Ogince M, et al. The diagnostic validity of the cervical flexion–rotation test in C1/2-related cervicogenic headache. Man Ther 2007;12:256-262.](https://doi.org/10.1016/j.math.2006.06.016)
+* [Eldaya RW, et al. ACR Appropriateness Criteria: Cervical Pain or Cervical Radiculopathy: 2024 Update. J Am Coll Radiol 2025.](https://doi.org/10.1016/j.jacr.2025.02.035)
+* [Hurley RW, et al. Consensus practice guidelines on interventions for cervical spine (facet) joint pain. Reg Anesth Pain Med 2022;47:3-59.](https://rapm.bmj.com/content/47/1/3)
+* [Rushton A, et al. International IFOMPT Cervical Framework. J Orthop Sports Phys Ther 2023;53:7-22.](https://pubmed.ncbi.nlm.nih.gov/36099171/)
+* [Schiffman E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD). J Oral Facial Pain Headache 2014;28:6-27.](https://doi.org/10.11607/jop.1151)
+* [IHS. ICHD-3: Cervicogenic headache; Headache attributed to temporomandibular disorder.](https://ichd-3.org/)
 
 * [Katzouraki G, et al. Bladder scanning and post-void residual measurement in suspected cauda equina syndrome. Bone Joint J 2020.](https://pubmed.ncbi.nlm.nih.gov/32475252/)
 * [GIRFT. National Suspected Cauda Equina Syndrome Pathway. March 2026.](https://gettingitrightfirsttime.co.uk/wp-content/uploads/2026/04/National-Suspected-Cauda-Equina-Pathway-March-2026.pdf)
