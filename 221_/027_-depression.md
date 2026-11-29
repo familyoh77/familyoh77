@@ -19,22 +19,18 @@
 #### <mark style="color:$primary;">신체 증상 중심의 우울증 표현 (Somatic presentations of depression)</mark>
 
 * 일차의료기관을 방문하는 우울증 환자의 상당수는 우울한 기분보다 두통, 만성 통증, 소화불량, 피로감, 기력 저하 등 신체 증상을 주 호소로 먼저 제시함. 특히 노인 우울증에서 흔함
-* <mark style="background-color:red;">신체 증상이 반복되고 기질적 원인이 불명확하면 우울증을 적극적으로 감별함</mark>
-  * <mark style="background-color:red;">단, 신체 증상만으로 진단하지 않고 전체 우울 증상과 기능 손상을 평가함</mark>
+* 신체 증상이 반복되고 기질적 원인이 불명확하면 우울증을 적극적으로 감별함
+  * 단, 신체 증상만으로 진단하지 않고 전체 우울 증상과 기능 손상을 평가함
 * 전통적 용어인 가면우울증(masked depression)은 DSM-5-TR의 공식 진단명이 아님
 
 ## <mark style="color:green;">원인</mark>
 
-* 유전적 취약성
-* 발달 문제(예: 인성, 유년기 사건)
-* 정신적 스트레스(예: 이혼, 실직)
+* 여러 원인이 복합적으로 작용하며, 발병 원인과 위험인자를 명확히 구분하기 어려움
+* 취약성-스트레스 모델 : 우울에 취약한 특성을 지닌 사람이 스트레스 사건을 경험하면 우울 삽화가 발현될 수 있음
+  * 취약성 : 유전적 소인, 발달 문제(예: 인성, 유년기 사건)
+  * 스트레스 : 정신적 스트레스(예: 이혼, 실직)
 
-### <mark style="color:orange;">기전</mark>
-
-{% hint style="info" %}
-우울증은 복합적 원인에 의해 유발되며, 발병 원인과 위험인자의 구별이 어려움.\
-우울에 취약한 특성을 지닌 사람이 스트레스 사건을 경험하면 우울 삽화가 발현됨.
-{% endhint %}
+### <mark style="color:orange;">병태생리</mark>
 
 * 우울증은 특정 신경전달물질 하나의 결핍만으로 설명되지 않음
 * 유전적 취약성, 신경회로·신경가소성, 스트레스 반응, 수면·일주기, 염증·면역 및 심리사회적 요인이 상호 작용하는 생물-심리-사회적 질환으로 이해함
@@ -70,8 +66,8 @@
 ### <mark style="color:orange;">재발 위험인자</mark>
 
 * 질병 경과 관련
-  * 주요우울증의 복수 episode 병력
-  * 중증의 첫 증상 및 중증의 후속 episode
+  * 주요우울증 삽화의 반복(복수 삽화 병력)
+  * 첫 삽화 또는 이후 삽화가 중증이었던 경우
   * 이른 연령에 발생
   * sub-threshold 우울 증상의 지속
 * 유전·가족력
@@ -89,15 +85,16 @@
 
 * 슬픔, 불안, 짜증, 걱정, 집중력 부족, 좌절
 * 불면 또는 과다 수면, 식욕 저하 또는 증가, 체중 변화, 성욕 저하, 신체적 불편
-* 집중력·기억력 저하, 우유부단 (노인에서는 치매와 혼동될 수 있음)
-* 정신운동성 동요나 지체, 활동 저하; 중증 삽화에서는 망상·환각 등 정신병적 증상이 동반될 수 있음
+* 집중력·기억력 저하, 우유부단 - 노인에서는 치매와 혼동될 수 있음
+* 정신운동성 동요나 지체, 활동 저하
+  * 중증 삽화에서는 망상·환각 등 정신병적 증상이 동반될 수 있음
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 실행 의도가 있거나 수단에 접근 가능한 구체적 자살사고, 최근 자살 시도·중단된 시도, 스스로 안전을 유지하기 어려운 상태 `고위험 자살 위기`
-* 타인에 대한 위해 의도 또는 계획 `타해 위험`
+* 실행 의도가 있거나 수단에 접근 가능한 구체적 자살사고, 최근 자살 시도·중단된 시도, 스스로 안전을 유지하기 어려운 상태
+* 타인에 대한 위해 의도 또는 계획
 * 환청·망상·심한 와해 행동 동반 `정신병적 우울증` `조증·혼재성 삽화` `물질 유발 정신병` `일차성 정신병적 장애`
 * 무언증·혼미·거부증·자세 유지 `긴장증`
 * 출산 후 수주 이내 급격한 혼돈·환각·망상 `산후 정신병`
@@ -107,74 +104,64 @@
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* 자살·자해 사고 또는 수동적 죽음 소망이 있으나 즉각 위해가 명확하지 않음 `자살 위험`
+* 자살·자해 사고 또는 수동적 죽음 소망이 있으나 즉각 위해가 명확하지 않음
 * 과거 조증/경조증 삽화 `양극성장애`
 * 우울 삽화 중 초조·과민·사고 비약·수면 욕구 감소·과대성 동반 `혼재성 양상` `양극성장애`
 * 항우울제 시작·증량 후 새로 생긴 초조·불안·충동성(특히 25세 미만) `항우울제 관련 활성화`
 * 50세 이후 첫 발병이면서 인지저하·국소 신경학적 징후·체중 감소 등 비전형 경과 `치매` `뇌혈관질환` `뇌종양` `악성종양`
-* 알코올·약물 남용 동반 `물질사용장애`
-* 중증 삽화로 일상생활 전면 불가 `중증 주요우울삽화`
+* 알코올·약물 남용 동반
+* 중증 삽화로 일상생활 전면 불가
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 충분한 용량으로 4\~6주 치료 후 반응 부족(＜25% 호전) `치료 반응 부족`
-* 서로 다른 항우울제 2가지 이상을 적절한 용량·기간 사용 후에도 미호전 `치료저항성 우울증`
-* 치료 1년 이내 재발 `재발성 우울장애`
-* 인격장애 동반 또는 복잡한 심리사회적 문제 `동반 정신질환`
-* 동반 신체질환(갑상선, 당뇨, 만성통증 등) 조절 불량 `신체질환 동반 우울증`
-* 임신·수유 중이거나 임신 계획 `주산기 우울증`
+* 충분한 용량으로 4\~6주 치료 후 반응 부족(＜25% 호전)
+* 서로 다른 항우울제 2가지 이상을 적절한 용량·기간 사용 후에도 미호전
+* 치료 1년 이내 재발
+* 인격장애 동반 또는 복잡한 심리사회적 문제
+* 동반 신체질환(갑상선, 당뇨, 만성통증 등) 조절 불량
+* 임신·수유 중이거나 임신 계획
 
 ## <mark style="color:green;">진단</mark>
 
-### <mark style="color:orange;">선별검사</mark> <mark style="color:$info;">\[USPSTF 2023]</mark>
+### <mark style="color:orange;">선별검사</mark>
 
+* &#x20;<mark style="color:$info;">\[USPSTF 2023]</mark>
 * 대상 : 임신·산후 여성과 고령자를 포함한 모든 성인
-  * 양성 시 진단·치료·추적이 가능한 체계와 연계하며, 선별검사는 임상적 평가를 대신하지 않음
-* 자살 위험 선별 : 무증상 성인의 일률적 자살 위험 선별은 근거 불충분(I statement). 우울 증상이 있으면 자살 위험을 반드시 평가
+  * 양성 시 진단·치료·추적이 가능한 체계와 연계;  선별검사는 임상적 평가를 대신하지 않음
+* 자살 위험 선별 : 무증상 성인의 일률적 자살 위험 선별은 근거가 불충분하지만, 우울 증상이 있으면 자살 위험을 반드시 평가해야 함
 * 검사 주기 : 정해지지 않음. 임상적으로 결정
-* 검사 도구 : 특정하지 않음; <mark style="background-color:red;">일반 성인 - PHQ, 고령 - GDS, 임신·산후 - EPDS</mark>(☞ [<mark style="background-color:red;">주산기/산후 우울증</mark>](028_-postpartum-depression.md#edinburgh-postnatal-depression-scale-epds))
+* 검사 도구 : 특정하지 않음; 일반 성인 - PHQ, 고령 - GDS, 임신·산후 - EPDS(☞ [주산기/산후 우울증](028_-postpartum-depression.md#edinburgh-postnatal-depression-scale-epds))
 * 선별검사에서 양성 시 다른 정신 질환(예: 불안, 공황장애)에 대해서도 검사 시행
 
-### <mark style="color:orange;">진단 기준</mark> <mark style="color:$info;">\[DSM-5-TR]</mark>
+### <mark style="color:orange;">진단 기준</mark>
+
+* &#x20;<mark style="color:$info;">\[DSM-5-TR]</mark>
 
 #### <mark style="color:$primary;">주요우울장애 (Major depressive disorder)</mark>
 
 * A\~C는 주요우울 삽화 기준이며, 주요우울장애 진단에는 D와 E까지 확인해야 함
-
-A. 다음 중 ≥5개의 증상이(1과 2중 최소 하나는 반드시 포함) 같은 2주 동안 지속되고 이전 기능에 변화가 발생함
-
-\[Depression]
-
-1. 거의 하루 종일, 거의 매일 우울한 기분을 호소하거나(예: 슬픔, 공허감) 객관적으로 관찰됨(예: 울먹이는 모습)
-
-\[Anhedonia]
-
-2. 거의 하루 종일, 거의 매일, 거의 모든 일상에 대하여 흥미 또는 즐거움이 뚜렷이 저하되어 있음(주관적 호소 또는 객관적 관찰)
-
-\[Physical Sx]
-
-3. 체중 조절을 하고 있지 않는 상태에서 의미 있는 체중 감소나 증가(예: 1개월 동안 ＞5% 변화), 또는 거의 매일 식욕의 증가나 감소가 있음 \[appetite/weight change]
-4. 거의 매일 나타나는 불면 또는 과다 수면 \[sleep disturbance]
-5. 거의 매일 나타나는 정신 운동성 동요 또는 지체(주관적 감정 뿐 아니라 객관적으로 관찰되는 안절부절 또는 느려짐) \[psychomotor disorder]
-6. 거의 매일 나타나는 피로 또는 무기력함 \[fatigue]
-
-\[Psychologic Sx]
-
-7. 거의 매일 무가치감 또는 과도하거나 부적절한 죄책감을 느낌(단지 아픈 것에 대한 자책이나 죄책감이 아님) \[guilty/worthlessness]
-8. 거의 매일 사고력이나 집중력의 감소 또는 우유부단함(주관적 호소나 객관적 관찰) \[concentration difficulty/indecisiveness]
-9. 반복적인 죽음에 대한 생각(단순히 죽는 것에 대한 두려움이 아님), 구체적 계획 없는 반복적 자살 사고, 자살 시도 또는 구체적 자살 계획 \[suicidal ideation/attempt]
-
-B. 증상이 사회적, 직업적, 또는 기타 중요한 기능 영역에서 임상적으로 의미 있는 고통이나 장애를 초래함
-
-C. 증상은 물질(예: 약물) 또는 일반적인 의학적 상태(예: 갑상선저하증)의 직접적인 생리학적 영향에 의한 것이 아님
-
-D. 적어도 하나의 주요우울 삽화가 조현정동장애로 더 잘 설명되지 않으며, 조현병·조현양상장애·망상장애 또는 기타 명시되거나 명시되지 않은 조현병 스펙트럼 및 정신병적 장애에 중첩되어 발생한 것이 아님
-
-E. 조증 삽화 또는 경조증 삽화가 있었던 적이 없음. 단, 물질이나 다른 의학적 상태의 생리적 영향에 의한 삽화는 제외함
+* A. 다음 중 ≥5개의 증상이(1과 2중 최소 하나는 반드시 포함) 같은 2주 동안 지속되고 이전 기능에 변화가 발생함
+  * \[Depression]
+    * 1\. 거의 하루 종일, 거의 매일 우울한 기분을 호소하거나(예: 슬픔, 공허감) 객관적으로 관찰됨(예: 울먹이는 모습)
+  * \[Anhedonia]
+    * 2\. 거의 하루 종일, 거의 매일, 거의 모든 일상에 대하여 흥미 또는 즐거움이 뚜렷이 저하되어 있음(주관적 호소 또는 객관적 관찰)
+  * \[Physical Sx]
+    * 3\. 체중 조절을 하고 있지 않는 상태에서 의미 있는 체중 감소나 증가(예: 1개월 동안 ＞5% 변화), 또는 거의 매일 식욕의 증가나 감소가 있음 \[appetite/weight change]
+    * 4\. 거의 매일 나타나는 불면 또는 과다 수면 \[sleep disturbance]
+    * 5\. 거의 매일 나타나는 정신 운동성 동요 또는 지체(주관적 감정 뿐 아니라 객관적으로 관찰되는 안절부절 또는 느려짐) \[psychomotor disorder]
+    * 6\. 거의 매일 나타나는 피로 또는 무기력함 \[fatigue]
+  * \[Psychologic Sx]
+    * 7\. 거의 매일 무가치감 또는 과도하거나 부적절한 죄책감을 느낌(단지 아픈 것에 대한 자책이나 죄책감이 아님) \[guilty/worthlessness]
+    * 8\. 거의 매일 사고력이나 집중력의 감소 또는 우유부단함(주관적 호소나 객관적 관찰) \[concentration difficulty/indecisiveness]
+    * 9\. 반복적인 죽음에 대한 생각(단순히 죽는 것에 대한 두려움이 아님), 구체적 계획 없는 반복적 자살 사고, 자살 시도 또는 구체적 자살 계획 \[suicidal ideation/attempt]
+* B. 증상이 사회적, 직업적, 또는 기타 중요한 기능 영역에서 임상적으로 의미 있는 고통이나 장애를 초래함
+* C. 증상은 물질(예: 약물) 또는 일반적인 의학적 상태(예: 갑상선저하증)의 직접적인 생리학적 영향에 의한 것이 아님
+* D. 적어도 하나의 주요우울 삽화가 조현정동장애로 더 잘 설명되지 않으며, 조현병·조현양상장애·망상장애 또는 기타 명시되거나 명시되지 않은 조현병 스펙트럼 및 정신병적 장애에 중첩되어 발생한 것이 아님
+* E. 조증 삽화 또는 경조증 삽화가 있었던 적이 없음. 단, 물질이나 다른 의학적 상태의 생리적 영향에 의한 삽화는 제외함
 
 #### <mark style="color:$primary;">DSM-5-TR Specifiers</mark>
 
-<table data-search="false"><thead><tr><th width="183">Specifiers</th><th>특징</th><th>치료 시 유의점</th></tr></thead><tbody><tr><td>Anxious distress<br>(불안 고통 동반)</td><td>긴장, 안절부절, 걱정으로 인한 집중 곤란, 파국적 예감, 자제력 상실에 대한 두려움 중 ≥2개</td><td>불안의 중증도와 자살 위험을 함께 평가; 초기 활성화 부작용을 고려해 저용량 시작</td></tr><tr><td>Mixed features<br>(혼재성)*</td><td>우울 삽화 중 ≥3가지 조증/경조증 증상 동반</td><td>혼재성 양상 자체가 양극성장애를 확정하지는 않음. 양극성장애를 재평가하고 항우울제 단독 사용은 신중히 결정</td></tr><tr><td>With psychotic features<br>(정신병적 양상)</td><td>우울 삽화 중 망상 또는 환각 동반; 기분 일치성·불일치성으로 세분</td><td>중증도·자살 위험·영양 및 수분 섭취를 평가하고 항우울제+항정신병약물 또는 ECT 고려; 정신건강의학과 협진</td></tr><tr><td>Melancholic features<br>(멜랑콜리아)</td><td>쾌감 소실, 아침 악화, 조기 각성, 죄책감, 정신운동 변화</td><td>중증도·정신병적 증상·영양상태와 ECT 필요성을 함께 평가</td></tr><tr><td>Atypical features<br>(비전형적)</td><td>기분 반응성 유지, 과식, 과수면, 납 마비, 거절 예민성</td><td>양극성장애와 수면·섭식 문제를 함께 평가</td></tr><tr><td>Peripartum onset<br>(주산기)</td><td>임신 중 또는 출산 후 4주 이내 발병</td><td>태아·영아 노출, 과거 치료 반응 및 치료하지 않은 우울증의 위험을 개별적으로 비교</td></tr><tr><td>Seasonal pattern<br>(계절성)</td><td>특정 계절과 삽화·관해 사이에 반복적 시간 관계</td><td>광선치료, 정신치료 및 항우울제를 중증도와 선호에 따라 선택</td></tr><tr><td>With catatonia<br>(긴장증 동반)</td><td>혼미, 무언증, 거부증, 자세 유지, 강경증 등</td><td>응급 평가 및 정신건강의학과 의뢰; lorazepam·ECT가 치료 선택지</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="174">Specifiers</th><th>특징</th><th>치료 시 유의점</th></tr></thead><tbody><tr><td><strong>Anxious distress</strong><br>(불안 고통 동반)</td><td>긴장, 안절부절, 걱정으로 인한 집중 곤란, 파국적 예감, 자제력 상실에 대한 두려움 중 ≥2개</td><td>불안의 중증도와 자살 위험을 함께 평가; 초기 활성화 부작용을 고려해 저용량 시작</td></tr><tr><td><strong>Mixed features</strong><br>(혼재성)*</td><td>우울 삽화 중 ≥3가지 조증/경조증 증상 동반</td><td>혼재성 양상 자체가 양극성장애를 확정하지는 않음. 양극성장애를 재평가하고 항우울제 단독 사용은 신중히 결정</td></tr><tr><td><strong>With psychotic features</strong><br>(정신병적 양상)</td><td>우울 삽화 중 망상 또는 환각 동반; 기분 일치성·불일치성으로 세분</td><td>중증도·자살 위험·영양 및 수분 섭취를 평가하고 항우울제+항정신병약물 또는 ECT 고려; 정신건강의학과 협진</td></tr><tr><td><strong>Melancholic features</strong><br>(멜랑콜리아)</td><td>쾌감 소실, 아침 악화, 조기 각성, 죄책감, 정신운동 변화</td><td>중증도·정신병적 증상·영양상태와 ECT 필요성을 함께 평가</td></tr><tr><td><strong>Atypical features</strong><br>(비전형적)</td><td>기분 반응성 유지, 과식, 과수면, 납 마비, 거절 예민성</td><td>양극성장애와 수면·섭식 문제를 함께 평가</td></tr><tr><td><strong>Peripartum onset</strong><br>(주산기)</td><td>임신 중 또는 출산 후 4주 이내 발병</td><td>태아·영아 노출, 과거 치료 반응 및 치료하지 않은 우울증의 위험을 개별적으로 비교</td></tr><tr><td><strong>Seasonal pattern</strong><br>(계절성)</td><td>특정 계절과 삽화·관해 사이에 반복적 시간 관계</td><td>광선치료, 정신치료 및 항우울제를 중증도와 선호에 따라 선택</td></tr><tr><td><strong>With catatonia</strong><br>(긴장증 동반)</td><td>혼미, 무언증, 거부증, 자세 유지, 강경증 등</td><td>응급 평가 및 정신건강의학과 의뢰; lorazepam·ECT가 치료 선택지</td></tr></tbody></table>
 
 > _\*조증 전환 가능성을 관찰하고 양극성장애를 면밀히 감별함. 혼재성 양상이 있다는 이유만으로 양극성장애로 확진하거나 모든 환자에게 병용치료를 의무화하지 않음_
 
@@ -186,46 +173,50 @@ E. 조증 삽화 또는 경조증 삽화가 있었던 적이 없음. 단, 물질
 
 #### <mark style="color:$primary;">지속성 우울장애 (Persistent depressive disorder)</mark>
 
-A. 최소 2년 동안 주관적 호소 또는 다른 사람에 의해 관찰되는 거의 하루 종일 우울한 기분의 날이 그렇지 않은 날보다 더 많음
-
-B. 우울이 있는 동안 다음 중 ≥2개 존재
-
-1. 식욕 저하 또는 과식
-2. 불면 또는 과다 수면
-3. 기력 저하 또는 피로
-4. 낮은 자존감
-5. 낮은 집중력 또는 의사 결정 장애
-6. 절망감
-
-C. 2년 동안 A 및 B의 증상이 없던 기간이 ＞2달 지속된 적이 없음
-
-D. 주요우울증의 진단 기준이 2년 동안 지속될 수 있음
-
-E. 조증 삽화 또는 경조증 삽화가 있었던 적이 없으며<mark style="background-color:red;">, 순환성장애의 진단 기준을 충족한 적도 없음</mark>
-
-F. 증상이 조현병 스펙트럼 또는 기타 정신병적 장애로 더 잘 설명되지 않음
-
-G. 증상은 물질(예: 약물) 또는 다른 의학적 상태(예: 갑상선저하증)의 생리학적 영향에 의한 것이 아님
-
-H. 증상이 사회적, 직업적, 또는 다른 중요한 기능 영역에서 임상적으로 유의미한 고통이나 장애를 야기함
+* A. 최소 2년 동안 주관적 호소 또는 다른 사람에 의해 관찰되는 거의 하루 종일 우울한 기분의 날이 그렇지 않은 날보다 더 많음
+* B. 우울이 있는 동안 다음 중 ≥2개 존재
+  1. 식욕 저하 또는 과식
+  2. 불면 또는 과다 수면
+  3. 기력 저하 또는 피로
+  4. 낮은 자존감
+  5. 낮은 집중력 또는 의사 결정 장애
+  6. 절망감
+* C. 2년 동안 A 및 B의 증상이 없던 기간이 ＞2달 지속된 적이 없음
+* D. 주요우울증의 진단 기준이 2년 동안 지속될 수 있음
+* E. 조증 삽화 또는 경조증 삽화가 있었던 적이 없으며, 순환성장애의 진단 기준을 충족한 적도 없음
+* F. 증상이 조현병 스펙트럼 또는 기타 정신병적 장애로 더 잘 설명되지 않음
+* G. 증상은 물질(예: 약물) 또는 다른 의학적 상태(예: 갑상선저하증)의 생리학적 영향에 의한 것이 아님
+* H. 증상이 사회적, 직업적, 또는 다른 중요한 기능 영역에서 임상적으로 유의미한 고통이나 장애를 야기함
 
 #### <mark style="color:$primary;">계절성 정동장애 (Seasonal affective disorder)</mark>
 
 * 계절적 특성을 갖는 우울증
 * DSM-5-TR에서는 독립 진단이 아닌 주요우울장애·양극성장애의 명시자(with seasonal pattern)
 * 여성에서 흔함
-* 증상 : 무기력, 피로, 체중 증가, 과다 수면, <mark style="background-color:red;">탄수화물 갈망</mark>
+* 증상 : 무기력, 피로, 체중 증가, 과다 수면, 탄수화물 갈망
 * 치료 : 광선치료가 1차 치료(1만 lux 광원을 매일 아침 약 30분 노출; 항우울제 병행 가능)
   * bupropion XL은 계절성 삽화 예방에 FDA 승인
 
 ### <mark style="color:orange;">검사</mark>
 
-* 모든 신환에게 동일한 검사를 일률적으로 시행하지 않으며, 병력·진찰·연령·복용약물과 감별진단에 따라 표적 검사를 선택함
-* TSH, CBC, 전해질, 간·신장기능, 혈당, 임신검사, vitamin B12/folate 등은 갑상선질환·빈혈·대사질환·영양결핍·약물 부작용 가능성 또는 치료 전 기초치가 필요한 경우 고려
-* ECG는 심혈관 위험, QT 연장 약물 또는 TCA 사용 시 고려함
-* EEG·뇌영상은 일상적으로 시행하지 않고 신경학적 이상, 비전형적 경과, 인지저하 또는 다른 신경계 질환이 의심될 때 시행함
+* 모든 신환에게 동일한 검사를 일률적으로 시행하지 않음
+  * 병력·진찰·연령·복용약물과 감별진단에 따라 표적 검사를 선택
+* 갑상선질환·빈혈·대사질환·영양결핍·약물 부작용 가능성 또는 치료 전 기초치가 필요한 경우 혈액검사고려
+  * TSH, CBC, 전해질, 간·신장기능, 혈당, 임신검사, vitamin B12/folate&#x20;
+* ECG : 심혈관 위험, QT 연장 약물 또는 TCA 사용 시 고려
+* EEG, 뇌영상 검사 : 일상적으로 시행하지 않고 신경학적 이상, 비전형적 경과, 인지저하 또는 다른 신경계 질환이 의심될 때 시행
 
 ### <mark style="color:orange;">우울 척도 문진표</mark>
+
+##### <mark style="color:$primary;">척도별 특징과 선택</mark>
+
+<table data-search="false"><thead><tr><th width="106">척도</th><th width="145">문항·평가 기간</th><th width="182">주 용도·대상</th><th>특징·주의</th></tr></thead><tbody><tr><td><a href="027_-depression.md#phq-2"><strong>PHQ-2</strong></a></td><td>2문항, 최근 2주</td><td>일반 성인의 1차 선별</td><td>우울 기분·흥미 저하 2문항; 양성이면 PHQ-9로 진행</td></tr><tr><td><a href="027_-depression.md#phq-9"><strong>PHQ-9</strong></a></td><td>9문항, 최근 2주</td><td>일반 성인의 선별·중증도 평가·치료 반응 추적</td><td>DSM 진단 기준 9개 증상에 대응; 9번 자살 문항과 기능 곤란도 문항 별도 확인</td></tr><tr><td><a href="027_-depression.md#who-5-well-being-index"><strong>WHO-5</strong></a></td><td>5문항, 최근 2주</td><td>웰빙 저하 선별</td><td>우울 증상을 직접 묻지 않는 긍정 문항으로 구성; 웰빙 척도이며 진단 도구 아님</td></tr><tr><td><a href="027_-depression.md#ces-d"><strong>CES-D</strong></a></td><td>20문항, 최근 1주</td><td>지역사회 자가검진·역학 조사</td><td>일반 인구용으로 개발; 4개 문항 역채점</td></tr><tr><td><a href="027_-depression.md#beck-depression-inventory-bdi"><strong>BDI</strong></a></td><td>21문항, <br>판본별 상이</td><td>우울 증상의 중증도 평가</td><td>BDI-II는 저작권이 있는 정식 한국판 검사지 필요</td></tr><tr><td><a href="027_-depression.md#gds-sf-k"><strong>GDS-SF-K</strong></a></td><td>15문항, 예/아니오</td><td>고령자</td><td>신체 증상 문항을 줄여 신체질환이 많은 노인에서 유리; 응답이 간단함. 인지저하가 뚜렷하면 해석 주의</td></tr><tr><td><a href="028_-postpartum-depression.md#edinburgh-postnatal-depression-scale-epds"><strong>EPDS</strong></a></td><td>10문항, 최근 7일</td><td>임신·산후 여성</td><td>불안 관련 증상도 포착; 10번 자해 문항 별도 확인</td></tr></tbody></table>
+
+* 일차진료의 기본 흐름 : PHQ-2로 1차 선별 → 양성이거나 임상적으로 의심되면 PHQ-9와 진단 면담
+  * 고령자는 GDS-SF-K, 임신·산후 여성은 EPDS를 우선 고려
+* 같은 환자의 경과는 같은 도구로 반복 측정하여 변화량을 추적
+* 모든 척도는 선별·중증도 평가 도구이며 진단을 대신하지 않음. 양성이면 진단 면담과 자살 위험 평가를 시행
+* MDQ는 우울 척도가 아닌 양극성장애 선별 도구임(☞ 기타 선별)
 
 #### <mark style="color:$primary;">PHQ-2</mark>
 
@@ -237,11 +228,11 @@ H. 증상이 사회적, 직업적, 또는 다른 중요한 기능 영역에서 �
   * 민감도를 중시하면 ≥2점에서 PHQ-9로 진행
   * 양성 시 PHQ-9 등 추가 평가
 
-#### [<mark style="color:$primary;">PHQ-9</mark>](https://www.phqscreeners.com/images/sites/g/files/g10060481/f/201412/PHQ9_Korean%20for%20Korea.pdf)
+#### <mark style="color:$primary;">PHQ-9</mark>
 
 * 민감도/특이도 : 성인에서 ≥10점 기준 88%/85% <mark style="color:$info;">\[BMJ 2019]</mark>; 대상군과 진단 면담 방식에 따라 달라질 수 있음
   * cut-off를 ≥15점으로 높이면 민감도↓/특이도↑
-* 질문 : 지난 2주 동안, 아래 나열되는 증상들에 얼마나 자주 시달렸습니까?
+* 질문 : 지난 2주 동안, 아래 나열되는 증상들에 얼마나 자주 시달렸습니까?&#x20;
   1. 일을 하는 것에 대한 흥미나 재미가 거의 없음
   2. 가라앉은 느낌, 우울감 혹은 절망감
   3. 잠들기 어렵거나 자꾸 깨어남, 혹은 너무 많이 잠
@@ -252,7 +243,7 @@ H. 증상이 사회적, 직업적, 또는 다른 중요한 기능 영역에서 �
   8. 남들이 알아챌 정도로 거동이나 말이 느림, 또는 반대로 너무 초조하고 안절부절 못해서 평소보다 많이 돌아다니고 서성거림
   9. 나는 차라리 죽는 것이 낫겠다는 등의 생각 혹은 어떤 식으로든 스스로를 자해하는 생각들
 * 배점 : 9개 항목에 각각 전혀 아니다=0점, 여러날 동안=1점, 일주일 이상=2점, 거의 매일=3점 (총 0\~27점)
-* 출처 : 건강검진 실시기준 <mark style="color:$info;">\[별지 제14호 서식]</mark> [정신건강검사 평가도구](https://law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000212249\&admRulNm=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84%20%EC%8B%A4%EC%8B%9C%EA%B8%B0%EC%A4%80\&bylNo=0014\&bylBrNo=00\&bylCls=BF\&bylClsCd=BF\&joEfYd=\&bylEfYd=)(PHQ-9)
+* 출처 : 건강검진 실시기준 <mark style="color:$info;">\[별지 제14호 서식]</mark> [정신건강검사 평가도구(PHQ-9)](https://law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2100000212249\&admRulNm=%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84%20%EC%8B%A4%EC%8B%9C%EA%B8%B0%EC%A4%80\&bylNo=0014\&bylBrNo=00\&bylCls=BF\&bylClsCd=BF\&joEfYd=\&bylEfYd=)
 
 **\[기능 곤란도 문항]** (참고 문항)
 
@@ -261,7 +252,7 @@ H. 증상이 사회적, 직업적, 또는 다른 중요한 기능 영역에서 �
 
 **PHQ-9 점수별 권장 조치**
 
-<table><thead><tr><th width="120">점수</th><th width="160">증상 범위</th><th>임상적 활용</th></tr></thead><tbody><tr><td>0~4점</td><td>최소</td><td>임상적으로 필요하면 경과 관찰·재평가</td></tr><tr><td>5~9점</td><td>경도</td><td>기능 손상·지속 기간·환자 선호를 평가하고 심리교육·생활중재·적극적 관찰을 고려</td></tr><tr><td>10~14점</td><td>중등도</td><td>진단 면담 후 정신치료 및 약물치료 필요성을 개별 결정</td></tr><tr><td>15~19점</td><td>중등도-중증</td><td>진단·기능 손상·양극성 및 자살 위험을 평가하고 적극적 치료 고려</td></tr><tr><td>20~27점</td><td>중증</td><td>신속한 임상평가와 적극적 치료·전문의뢰 고려</td></tr></tbody></table>
+<table><thead><tr><th width="109">점수</th><th width="120">증상 범위</th><th>임상적 활용</th></tr></thead><tbody><tr><td>0~4점</td><td><strong>최소</strong></td><td>임상적으로 필요하면 경과 관찰·재평가</td></tr><tr><td>5~9점</td><td><strong>경도</strong></td><td>기능 손상·지속 기간·환자 선호를 평가하고 심리교육·생활중재·적극적 관찰을 고려</td></tr><tr><td>10~14점</td><td><strong>중등도</strong></td><td>진단 면담 후 정신치료 및 약물치료 필요성을 개별 결정</td></tr><tr><td>15~19점</td><td><strong>중등도-중증</strong></td><td>진단·기능 손상·양극성 및 자살 위험을 평가하고 적극적 치료 고려</td></tr><tr><td>20~27점</td><td><strong>중증</strong></td><td>신속한 임상평가와 적극적 치료·전문의뢰 고려</td></tr></tbody></table>
 
 * **PHQ-9 9번 항목 양성**은 수동적 죽음 소망부터 적극적 자살사고까지 포함함. 총점과 무관하게 즉시 추가 질문을 시행하되, 일괄 응급이송하지 않고 현재 의도·계획·수단 접근성·과거 시도·급성 악화요인·보호요인을 종합하여 조치함
 * **PHQ-9의 기능 곤란도 문항**은 DSM-5-TR 진단기준 B의 기능 손상 평가에 대응함. ‘매우 힘들다’ 이상의 응답은 총점이 낮더라도 기능 손상을 반드시 함께 확인함. 치료 반응을 평가할 때에도 증상 점수와 함께 확인함
@@ -292,14 +283,13 @@ H. 증상이 사회적, 직업적, 또는 다른 중요한 기능 영역에서 �
 * ☞ [국립나주병원 자가진단](https://www.najumh.go.kr/html/content.do?depth=cp\&menu_cd=05_01_02_03)
 * BDI-II(1996, 개정판)를 사용하려면 저작권이 있는 정식 한국판 검사지를 별도로 구입·사용해야 함
 
-#### <mark style="color:$primary;">노인 우울 척도 : GDS-SF-K (Geriatric Depression Scale-한국판 단축형)</mark>
+#### <mark style="color:$primary;">한국판 노인 우울 척도 단축형 (GDS-SF-K)</mark>
 
 <table data-search="false"><thead><tr><th width="425">문항</th><th align="center">예</th><th align="center">아니오</th></tr></thead><tbody><tr><td>1. 평소 자신의 생활에 만족합니까?</td><td align="center">0</td><td align="center">1</td></tr><tr><td>2.* 활동과 흥미가 많이 저하되었습니까?</td><td align="center">1</td><td align="center">0</td></tr><tr><td>3. 앞날에 대해서 희망적입니까?</td><td align="center">0</td><td align="center">1</td></tr><tr><td>4. 대부분의 시간을 맑은 정신으로 지냅니까?</td><td align="center">0</td><td align="center">1</td></tr><tr><td>5. 대부분의 시간이 행복하다고 느낍니까?</td><td align="center">0</td><td align="center">1</td></tr><tr><td>6. 지금 살아있다는 것이 아름답다고 생각합니까?</td><td align="center">0</td><td align="center">1</td></tr><tr><td>7.* 가끔 낙담하고 우울하다고 느낍니까?</td><td align="center">1</td><td align="center">0</td></tr><tr><td>8.* 지금 자신의 인생이 가치가 없다고 느낍니까?</td><td align="center">1</td><td align="center">0</td></tr><tr><td>9. 인생이 흥미롭다고 느낍니까?</td><td align="center">0</td><td align="center">1</td></tr><tr><td>10. 활력이 충만하다고 느낍니까?</td><td align="center">0</td><td align="center">1</td></tr><tr><td>11.* 사소한 일에 자주 감정의 동요를 느낍니까?</td><td align="center">1</td><td align="center">0</td></tr><tr><td>12.* 자주 울고 싶다고 느낍니까?</td><td align="center">1</td><td align="center">0</td></tr><tr><td>13. 아침에 일어나는 것이 즐겁습니까?</td><td align="center">0</td><td align="center">1</td></tr><tr><td>14. 결정을 내리는 것이 수월합니까?</td><td align="center">0</td><td align="center">1</td></tr><tr><td>15. 당신의 마음은 이전처럼 편안합니까?</td><td align="center">0</td><td align="center">1</td></tr></tbody></table>
 
-* 배점 : '아니오'에 1점; \*2, 7, 8, 11, 12번은 '예'에 1점
-* 판정 : 0\~5점 정상, 6\~9점 중등도 우울 증상, 10\~15점 중증 우울 증상. 선별도구이므로 진단이나 중증도 분류를 대신하지 않으며, 증상이 의심되면 임상적 진단평가 시행
-
-<p align="center"><em><mark style="color:$info;">Ref. 기백석. 한국판 노인 우울 척도 단축형의 표준화 예비연구. 신경정신의학 1996;35(2):298-307</mark></em></p>
+* 평가 기간 : 지난 1주일
+* 배점 : 2·7·8·11·12번은 ‘예’에 1점, 나머지는 ‘아니오’에 1점; 총 0～15점
+* 판정 : 8점 이상이면 정신건강의학과 전문의 진료를 권유함. 점수만으로 우울장애를 확진하거나 중증도를 분류하지 않음 <mark style="color:$info;">\[출처: 국립정신건강센터 '노인우울증']</mark>
 
 ### <mark style="color:orange;">기타 선별</mark>
 
@@ -310,9 +300,8 @@ H. 증상이 사회적, 직업적, 또는 다른 중요한 기능 영역에서 �
 
 **MDQ (Mood Disorder Questionnaire)**
 
-* 평생 조증/경조증 증상 유무를 선별하는 13문항 자가보고형 척도(양극성장애 감별용)
+* 평생 조증/경조증 증상 유무를 선별하는 13문항 자가보고형 척도(양극성장애 감별용) <mark style="color:$info;">\[Am J Psychiatry 2000]</mark>
 * 판정 : ① 13문항 중 ≥7개 "예" AND ② 여러 증상이 같은 시기에 동반 AND ③ 문제의 정도가 "중등도" 또는 "심각" - 세 조건을 모두 충족해야 양성
-* 출처 : Hirschfeld RMA, et al. Development and validation of a screening instrument for bipolar spectrum disorder: the Mood Disorder Questionnaire. Am J Psychiatry 2000;157:1873-1875
 
 #### <mark style="color:$primary;">자살 위험 구조화 평가</mark>
 
@@ -326,48 +315,15 @@ H. 증상이 사회적, 직업적, 또는 다른 중요한 기능 영역에서 �
 
 #### <mark style="color:$primary;">신체 질환·약물 및 기타 정신질환</mark>
 
-<table data-search="false"><thead><tr><th width="172">감별 대상</th><th width="393">의심 단서</th><th>확인</th></tr></thead><tbody><tr><td>갑상선저하증</td><td>피로, 체중 증가, 한랭 불내성, 변비</td><td>TSH</td></tr><tr><td>양극성장애</td><td>과거 경조증, 가족력, 이른 발병, 항우울제 후 활성화</td><td>병력, MDQ</td></tr><tr><td>치매·경도인지장애</td><td>고령 첫 발병, 기억장애 선행</td><td>인지선별검사</td></tr><tr><td>물질·약물 유발</td><td>음주, corticosteroid, interferon, isotretinoin 등</td><td>복용력</td></tr><tr><td>폐쇄성 수면무호흡</td><td>코골이, 주간 졸림</td><td>STOP-BANG</td></tr><tr><td>빈혈·B12 결핍</td><td>피로, 신경 증상</td><td>CBC, B12</td></tr><tr><td>적응장애</td><td>스트레스 사건 후 3개월 내, 주요우울 기준 미달</td><td>병력</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="172">감별 대상</th><th width="393">의심 단서</th><th>확인</th></tr></thead><tbody><tr><td><strong>갑상선저하증</strong></td><td>피로, 체중 증가, 한랭 불내성, 변비</td><td>TSH</td></tr><tr><td><strong>양극성장애</strong></td><td>과거 경조증, 가족력, 이른 발병, 항우울제 후 활성화</td><td>병력, MDQ</td></tr><tr><td><strong>치매·경도인지장애</strong></td><td>고령 첫 발병, 기억장애 선행</td><td>인지선별검사</td></tr><tr><td><strong>물질·약물 유발</strong></td><td>음주, corticosteroid, interferon, isotretinoin 등</td><td>복용력</td></tr><tr><td><strong>폐쇄성 수면무호흡</strong></td><td>코골이, 주간 졸림</td><td>STOP-BANG</td></tr><tr><td><strong>빈혈·B12 결핍</strong></td><td>피로, 신경 증상</td><td>CBC, B12</td></tr><tr><td><strong>적응장애</strong></td><td>스트레스 사건 후 3개월 내, 주요우울 기준 미달</td><td>병력</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">우울증 vs 슬픔 vs</mark> [<mark style="color:$primary;">번아웃</mark>](032_1-burnout-stress-disorder.md)
 
-<table data-search="false"><thead><tr><th width="109">구분</th><th>우울증 (Major depression)</th><th>정상적 슬픔 (Grief)</th><th>번아웃 (Burnout)</th></tr></thead><tbody><tr><td>유발 요인</td><td>명확하지 않을 수 있음 (내인성 + 스트레스)</td><td>명확한 상실/스트레스 사건</td><td>직무 스트레스, 과로</td></tr><tr><td>지속 기간</td><td>≥2주 지속, 흔히 수개월</td><td>파동성, 점진적 완화</td><td>업무 환경 지속 시 악화</td></tr><tr><td>기분 특성</td><td>지속적 저하 (하루 대부분)</td><td>파동성 (좋아지는 순간 있음)</td><td>무기력, 냉소, 감정 소진</td></tr><tr><td>흥미/즐거움</td><td>거의 모든 활동에서 감소 (anhedonia)</td><td>일부 유지됨</td><td>일 관련 활동에서 주로 감소</td></tr><tr><td>자존감</td><td>저하 (무가치감, 죄책감)</td><td>대체로 유지됨</td><td>성취감 감소, 무력감</td></tr><tr><td>자살 사고</td><td>가능 (중요 red flag)</td><td>드묾</td><td>드묾 (있다면 우울증 의심)</td></tr><tr><td>반응성</td><td>긍정 자극에 대한 반응이 저하될 수 있으나 개인차가 있음</td><td>긍정 자극에 반응 가능</td><td>휴식 시 일부 회복</td></tr><tr><td>핵심 구분</td><td>지속성 + 전반성 + 자존감 저하</td><td>파동성 + 자존감 유지</td><td>직무 특이성 + 소진</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="109">구분</th><th>우울증 (Major depression)</th><th>정상적 슬픔 (Grief)</th><th>번아웃 (Burnout)</th></tr></thead><tbody><tr><td><strong>유발 요인</strong></td><td>명확하지 않을 수 있음 (내인성 + 스트레스)</td><td>명확한 상실/스트레스 사건</td><td>직무 스트레스, 과로</td></tr><tr><td><strong>지속 기간</strong></td><td>≥2주 지속, 흔히 수개월</td><td>파동성, 점진적 완화</td><td>업무 환경 지속 시 악화</td></tr><tr><td><strong>기분 특성</strong></td><td>지속적 저하 (하루 대부분)</td><td>파동성 (좋아지는 순간 있음)</td><td>무기력, 냉소, 감정 소진</td></tr><tr><td><strong>흥미/즐거움</strong></td><td>거의 모든 활동에서 감소 (anhedonia)</td><td>일부 유지됨</td><td>일 관련 활동에서 주로 감소</td></tr><tr><td><strong>자존감</strong></td><td>저하 (무가치감, 죄책감)</td><td>대체로 유지됨</td><td>성취감 감소, 무력감</td></tr><tr><td><strong>자살 사고</strong></td><td>가능 (중요 red flag)</td><td>드묾</td><td>드묾 (있다면 우울증 의심)</td></tr><tr><td><strong>반응성</strong></td><td>긍정 자극에 대한 반응이 저하될 수 있으나 개인차가 있음</td><td>긍정 자극에 반응 가능</td><td>휴식 시 일부 회복</td></tr><tr><td><strong>핵심 구분</strong></td><td>지속성 + 전반성 + 자존감 저하</td><td>파동성 + 자존감 유지</td><td>직무 특이성 + 소진</td></tr></tbody></table>
 
 ***
 
 ```mermaid
-flowchart TD
-    Start["우울 증상 또는 선별 대상 성인"] --> RF["자살 위기·정신증·긴장증 등<br/>즉각 조치 필요?"]
-    RF -- "예" --> ER["<u>혼자 두지 않음·수단 제한</u><br/>• 응급 평가/이송"]
-    RF -- "아니오" --> P2["PHQ-2 또는 임상면담"]
-    P2 --> Q["선별 양성 또는<br/>임상적으로 우울증 의심?"]
-    Q -- "아니오" --> Obs["경과 관찰·필요시 재평가"]
-    Q -- "예" --> Dx["<u>PHQ-9 + 진단 면담</u><br/>• 기간·기능·자살위험 평가"]
-    Dx --> Diff["<u>양극성·물질·신체질환 감별</u><br/>• 자살사고 시 당일 위험평가·안전계획"]
-    Diff --> Bipolar["양극성·혼재성·정신병적 양상?"]
-    Bipolar -- "예" --> Ref["정신건강의학과 신속 의뢰"]
-    Bipolar -- "아니오" --> Sev["임상적 중증도·선호·기능 손상"]
-    Sev -- "덜 심함" --> Mild["<u>정신치료·생활중재·적극적 관찰</u><br/>• 선호·과거 반응에 따라 약물 선택 가능"]
-    Sev -- "더 심함" --> Mod["<u>항우울제 또는 정신치료</u><br/>• 중증은 병합 고려"]
-    Mod --> Early["<u>통상 2주 이내 안전성 확인</u><br/>• 18~25세·자살위험은 1주 이내"]
-    Early --> Review["4~6주 증상·기능·내약성 평가"]
-    Review --> R["치료 반응?"]
-    R -- "충분" --> Keep["<u>관해까지 치료</u><br/>• 관해 후 6~12개월 이상 유지"]
-    R -- "부분/불충분" --> Adj["<u>순응도·진단·용량 재점검</u><br/>• 최적화·교체·병행 또는 의뢰"]
-    Mild -- "약물 시작" --> Early
-    Mild -- "약물 없이 관찰" --> Follow["2~4주 내 추적·악화 시 치료 강화"]
-
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef question fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#ffdddd,stroke:#d32f2f,stroke-width:2px
-    classDef evaluation fill:#f1f8e9,stroke:#9ccc65
-    classDef treatment fill:#e3f2fd,stroke:#64b5f6
-    classDef followup fill:#e8eaf6,stroke:#7986cb
-    class Start start
-    class RF,Q,Bipolar,Sev,R question
-    class ER emergency
-    class P2,Dx,Diff,Ref,Early,Review,Adj evaluation
-    class Mild,Mod,Keep treatment
-    class Obs,Follow followup
 ```
 
 <p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : USPSTF 2023; NICE NG222 2022; KMAP-DD 2025)</mark></em></p>
@@ -379,7 +335,7 @@ flowchart TD
 ### <mark style="color:orange;">치료 방침</mark>
 
 * 덜 심한 우울증(less severe; 역치하·경도 포함) : 정신치료·운동·가이드 자가치료 등을 우선 선택. NICE는 PHQ-9 ＜16을 구분의 참고 지표로 사용하지만, 점수만으로 중증도나 치료를 결정하지 않음
-  * 항우울제는 환자가 원하거나 과거 반응이 좋았던 경우 외에는 일률적 1차 치료로 권하지 않음 <mark style="color:$info;background-color:red;">\[NICE NG222]</mark>
+  * 항우울제는 환자가 원하거나 과거 반응이 좋았던 경우 외에는 일률적 1차 치료제로 권하지 않음 <mark style="color:$info;">\[NICE NG222]</mark>
 * 중등도 이상 : 항우울제 또는 근거기반 정신치료; 중증에서는 병합 권장 <mark style="color:$info;">\[CANMAT 2023]</mark>
 * 고령에서는 심리사회적 치료를 선호하는 경우가 많음
 * 방문마다 PHQ-9로 반응을 측정하여 치료를 조정(measurement-based care)
@@ -388,19 +344,19 @@ flowchart TD
 {% hint style="info" %}
 **SSRI 비정신건강의학과 처방** [**급여기준**](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20221201\&sno=8\&mtgMtrRegSno=0011) : 2주 이상 우울 증상이 지속되고 아래 정신건강의학과 자문 의뢰 대상이 아니면, 상용량으로 1회 60일 범위 내에서 반복 처방 가능.
 
-자문 의뢰 대상 : 1\~2가지 약물 무반응, 치료 1년 이내 재발, 양극성장애 의심, 환자·가족의 전과 요구, 지속되는 자살 생각, 알코올·약물남용·인격장애 동반, 중증 우울, 자기 관리 불가
+* 자문 의뢰 대상 : 1\~2가지 약물 무반응, 치료 1년 이내 재발, 양극성장애 의심, 환자·가족의 전과 요구, 지속되는 자살 생각, 알코올·약물남용·인격장애 동반, 중증 우울, 자기 관리 불가
 {% endhint %}
 
 ## <mark style="color:green;">비약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
 ### <mark style="color:orange;">생활 습관 중재</mark>
 
-* [식이](../231_/217_-nutritiondiet-guideline.md) : 지중해식 식단 - 채소·과일·전곡류·생선·올리브유
+* 식이 : [지중해식 식단](../231_/217_-nutritiondiet-guideline.md#management) - 채소·과일·전곡류·생선·올리브유
   * 식이 중재가 중등도 이상 우울증의 보조 치료로 효과를 보인 RCT(SMILES)가 있음 <mark style="color:$info;">\[BMC Med 2017]</mark>
 * [운동](../231_/216_-physical-activity-guideline.md) : 걷기·조깅, 요가, 근력운동이 우울 증상 감소에 효과적이며 강도가 높을수록 효과가 큼 <mark style="color:$info;">\[BMJ 2024]</mark>
 * 디지털 치료기기(DTx) : CBT 기반 디지털 중재를 경증\~중등도 우울증의 보조치료로 고려할 수 있음
-  * [블루케어](https://www.bluekare.kr/)(CBT 기반 모바일), [치유포레스트](https://www.mindsai.co.kr/ko/rnd)(VR 기반) 등 <mark style="background-color:red;">- 제품별 허가 대상·사용 목적과 임상 근거를 확인하여 적용</mark>
-  * <mark style="background-color:red;">모바일 앱과 의료기관의 VR 프로그램은 이용 방식이 다르므로 처방·사용 절차와 비용·급여 여부를 각각 확인</mark>
+  * [블루케어](https://www.bluekare.kr/)(CBT 기반 모바일), [치유포레스트](https://www.mindsai.co.kr/ko/rnd)(VR 기반) 등 - 제품별 허가 대상·사용 목적과 임상 근거를 확인하여 적용
+  * 모바일 앱과 의료기관의 VR 프로그램은 이용 방식이 다르므로 처방·사용 절차와 비용·급여 여부를 각각 확인
 
 ### <mark style="color:orange;">정신 치료</mark>
 
@@ -421,7 +377,7 @@ flowchart TD
 
 ### <mark style="color:orange;">약제 종류</mark>
 
-* 아래 용량은 일반적인 시작 및 유지 용량임 (☞ [항우울제](../231_/213_-antidepressants-and-anxiolytics.md))
+* 아래 용량은 일반적인 시작 및 유지 용량임 (☞ [항우울제](../231_/213_-antidepressants-and-anxiolytics.md#antidepressants))
 * 평균 효과와 내약성에는 약제별 차이가 있으나, 개인의 반응을 확실히 예측하는 단일 우선 약제는 없음. 과거 반응·증상·동반질환·상호작용·환자 선호로 선택
 
 #### <mark style="color:$primary;">SSRI</mark>
@@ -429,8 +385,8 @@ flowchart TD
 * 부작용 : 성 기능 저하, 구역, 복통, 어지럼, 불면증, 두통; 특히 복용 첫 주에 많음
 * 성기능 장애 : SSRI/SNRI 장기 복용 시 성기능 장애(약 30\~60%)가 흔한 중단 원인
   * 투약 전 미리 안내하고, 부작용이 현저한 경우 bupropion 또는 mirtazapine으로 교체하거나 용량 감량
-* <mark style="background-color:red;">세로토닌증후군</mark> 주의 : clonus·반사항진, 고열, 발한, 빈맥, 의식 변화 등 발생 즉시 약물 중단 후 응급 평가
-  * 정신질환 치료용 MAOI와 병용 금기이며 약제별 휴약기간을 지킴. <mark style="background-color:red;">linezolid</mark>·정맥주사용 methylene blue 투여 중 항우울제 시작도 제품별 금기를 확인
+* [세로토닌증후군](../231_/213_-antidepressants-and-anxiolytics.md#serotonin-syndrome) 주의 : clonus·반사항진, 고열, 발한, 빈맥, 의식 변화 등 발생 즉시 약물 중단 후 응급 평가
+  * 정신질환 치료용 MAOI와 병용 금기이며 약제별 휴약기간을 지킴. linezolid·정맥주사용 methylene blue 투여 중 항우울제 시작도 제품별 금기를 확인
   * 그 외 tramadol, fentanyl, dextromethorphan, lithium, St John’s wort 등 세로토닌성 약물 병용 시 세로토닌증후군 위험에 주의
 * CYP2D6 억제 작용 주의 : 강력한 CYP2D6 억제제 - fluoxetine, paroxetine, bupropion
   * 다약제 복용 환자와 고령자에서 상호작용·내약성에 주의
@@ -441,24 +397,16 @@ flowchart TD
   * 고위험군은 PPI 병용 고려
 * escitalopram, sertraline : 약물 상호 작용이 적음
 * escitalopram : 10 ㎎/d, 10\~20 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">렉사프로</mark>](https://www.health.kr/drug/A11AOOOOO5474)<mark style="color:blue;">]</mark>
-  * 고령자는 5 ㎎/d로 시작하고 통상 10 ㎎/d 이내<mark style="background-color:red;">(QT 연장 위험; 허가사항은 시작 용량 절반·더 낮은 최대 용량 고려로만 기술)</mark>
+  * 고령자는 5 ㎎/d로 시작하고 통상 10 ㎎/d 이내(QT 연장 위험; 허가사항은 시작 용량 절반·더 낮은 최대 용량 고려로만 기술)
 * fluoxetine : 20 ㎎/d 아침, 20\~60 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">푸록틴</mark>](https://health.kr/drug/A11ABBBBB0367)<mark style="color:blue;">]</mark> (8세 이상 소아·청소년 주요우울장애 FDA 승인)
   * 신경성 폭식증 적응
 * paroxetine : 10 ㎎/d, 20\~50 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">세로자트</mark>](https://health.kr/drug/A11A0740A0377)<mark style="color:blue;">]</mark>; CR 25 ㎎/d, 25\~62.5 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">팍실 CR</mark>](https://health.kr/drug/A11AOOOOO2721)<mark style="color:blue;">]</mark>
   * 항콜린 작용·체중 증가
   * 고령자에서 가급적 회피
 * sertraline : 25\~50 ㎎/d, 50\~200 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">졸로푸트</mark>](https://health.kr/drug/A11A0310A0239)<mark style="color:blue;">]</mark>
-* <mark style="background-color:red;">fluvoxamine : 듀미록스 50·100 ㎎은 2022년 공급 중단 공지가 있어 처방 선택목록에서 제외함</mark>
-  * <mark style="background-color:red;">해외 처방·기존 복용력이 있으면 CYP1A2·2C19 억제 작용, tizanidine 병용 금기, theophylline·clozapine 상호작용에 유의</mark>
+* fluvoxamine : 듀미록스 50·100 ㎎은 2022년 공급 중단 공지가 있어 처방 선택목록에서 제외함
+  * 해외 처방·기존 복용력이 있으면 CYP1A2·2C19 억제 작용, tizanidine 병용 금기, theophylline·clozapine 상호작용에 유의
 * 고령 및 청소년, 간질환/불안증/공황장애 동반 시 저용량으로 시작
-
-{% hint style="warning" %}
-**세로토닌증후군(SS)과 신경이완제 악성증후군(NMS) 감별**
-
-<table><thead><tr><th width="89">구분</th><th width="319">세로토닌증후군</th><th>신경이완제 악성증후군</th></tr></thead><tbody><tr><td>신경근육</td><td>clonus, 반사항진, 진전</td><td>lead-pipe rigidity, 반사 저하 또는 정상</td></tr><tr><td>위장관</td><td>설사·장음 증가가 흔함</td><td>상대적으로 덜 흔함</td></tr><tr><td>경과</td><td>대개 원인약 시작·증량·상호작용 후 수시간 이내</td><td>보통 1~3일에 걸쳐 진행</td></tr><tr><td>검사</td><td>CK 상승 가능</td><td>CK의 현저한 상승이 흔함</td></tr></tbody></table>
-
-두 질환 모두 고열·의식 변화·자율신경 불안정을 보일 수 있고 CK만으로 구분할 수 없음. 의심 시 원인약을 중단하고 응급 평가함.
-{% endhint %}
 
 #### <mark style="color:$primary;">SNRI</mark>
 
@@ -915,7 +863,7 @@ RCT 메타분석에서 중단 1주 후 평균 증상 수의 차이는 작았고 
 * \[BMJ 2024] [Noetel M, et al. Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials. BMJ. 2024;384:e075847.](https://doi.org/10.1136/bmj-2023-075847) - 운동의 우울증 치료 효과와 연구별 근거 확실성
 * 전겸구, 최상진, 양병창. 통합적 한국판 CES-D 개발. 한국심리학회지: 건강. 2001;6(1):59-76. - 한국판 CES-D 자가검진 도구
 * 기백석. 한국판 노인 우울 척도 단축형의 표준화 예비연구. 신경정신의학. 1996;35(2):298-307. - 한국판 GDS 단축형
-* [Hirschfeld RM, et al. Development and validation of a screening instrument for bipolar spectrum disorder: the Mood Disorder Questionnaire. Am J Psychiatry. 2000;157(11):1873-1875.](https://doi.org/10.1176/appi.ajp.157.11.1873) - MDQ 원개발 연구
+* \[Am J Psychiatry 2000] [Hirschfeld RM, et al. Development and validation of a screening instrument for bipolar spectrum disorder: the Mood Disorder Questionnaire. Am J Psychiatry. 2000;157(11):1873-1875.](https://doi.org/10.1176/appi.ajp.157.11.1873) - MDQ 원개발 연구
 
 ### <mark style="color:orange;background-color:red;">허가·급여 확인 자료</mark>
 

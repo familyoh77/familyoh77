@@ -27,10 +27,13 @@
 
 ## <mark style="color:green;">원인</mark>
 
-* 기전(추정)
-  * neurocircuit 이상 : 편도체(amygdala) 과활성 + 전전두엽(PFC) 조절 기능 저하에 의한 top-down regulation 감소
-  * neurotransmitter 이상 : serotonin system 활성 저하, norepinephrine system 활성 증가, GABA inhibitory tone 감소
-* 기저질환 : 갑상선항진증, 갈색세포종, 저혈당, 부정맥, COPD·천식, 폐색전증, 측두엽 뇌전증, 파킨슨병, 폐경 이행기 증상
+* 이차 원인(기저질환) : 갑상선항진증, 갈색세포종, 저혈당, 부정맥, COPD·천식, 폐색전증, 측두엽 뇌전증, 파킨슨병, 폐경 이행기 증상
+
+### <mark style="color:orange;">병태생리</mark>
+
+* 확립된 단일 기전은 없으며 아래는 추정 기전임
+* neurocircuit 이상 : 편도체(amygdala) 과활성 + 전전두엽(PFC) 조절 기능 저하에 의한 top-down regulation 감소
+* neurotransmitter 이상 : serotonin system 활성 저하, norepinephrine system 활성 증가, GABA inhibitory tone 감소
 
 ### <mark style="color:orange;">위험인자</mark>
 
@@ -423,7 +426,7 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
     * buspirone 병용도 SSRI 유발 성기능 부작용 완화에 도움될 수 있으나, 병용 시 세로토닌 증후군 증상을 관찰
 * GI 출혈 : 혈소판 세로토닌 고갈로 NSAID·aspirin·항혈소판제·항응고제 병용 시 위장관 출혈 위험 증가
   * 대책 : 고위험군에서 PPI 병용 고려
-* 세로토닌 증후군 : 세로토닌 활성 약물과 병용 시 세로토닌 증후군(정신상태변화·자율신경불안정·신경근증상) 위험
+* [세로토닌 증후군](../231_/213_-antidepressants-and-anxiolytics.md#serotonin-syndrome) : 세로토닌 활성 약물과 병용 시 세로토닌 증후군(정신상태변화·자율신경불안정·신경근증상) 위험
   * SSRI/SNRI 처방 전 병용 약물 확인 필수. 다른 과 처방 여부 반드시 확인
   * 위험 약물 : MAO 억제제, linezolid, 정맥용 methylene blue, tramadol(오피오이드계 진통제), fentanyl, dextromethorphan(일반 감기약), St. John's wort, lithium, tryptophan, buspirone
   * triptan 병용 위험은 실제로는 매우 낮은 것으로 평가되나 병용 여부는 확인 필요

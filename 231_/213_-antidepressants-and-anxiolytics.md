@@ -144,8 +144,7 @@ flowchart TD
 KMAP-GAD 2024·KMAP-DD 2025는 국내 전문가 합의이며 국제 근거기반 지침과 권고 순위가 다를 수 있음. KMAP-GAD에서 초기 항우울제+항불안제 병용이 선호되었다는 결과를 모든 환자의 BZD 병용 권고로 해석하지 않음. 질환별 상세 전략은 025\~028을 참조함.
 {% endhint %}
 
-## <mark style="color:green;">항우울제</mark><a href="#antidepressants" id="antidepressants"></a>
-
+## <mark style="color:green;">항우울제</mark> <a href="#antidepressants" id="antidepressants"></a>
 
 {% hint style="info" %}
 **Hyperbolic tapering 개념** : SSRI·SNRI의 세로토닌 수송체(SERT) 점유율은 약물 용량에 비례하지 않고 쌍곡선(hyperbolic) 관계로 변화함. 즉 고용량 구간에서는 용량을 크게 줄여도 수송체 점유율 변화가 작지만, 저용량 구간에서는 조금만 줄여도 수송체 점유율이 급격히 변함. 따라서 감량 후반부일수록 더 작은 폭으로, 더 천천히 줄이는 접근을 고려함. 이는 약리학적 모델에 근거한 설명이며, 실제 감량 속도는 중단 증상·치료기간·환자 선호에 따라 개별화함.\
@@ -231,8 +230,7 @@ venlafaxine XR·duloxetine도 같은 원리가 적용되나, 서방·장용 제�
 
 > Amoxapine \[아디센]은 현행 국내 공급을 확인하지 못하여 현재 처방용 표에서 제외함. 국내 미유통 또는 사용이 드문 desipramine, protriptyline, trimipramine, maprotiline 등은 국내 허가·공급을 확인한 경우에만 처방표에 포함함. 표의 대표 제품명 역시 실제 유통 여부를 재확인함.
 
-## <mark style="color:green;">항불안제</mark><a href="#anxiolytics" id="anxiolytics"></a>
-
+## <mark style="color:green;">항불안제</mark> <a href="#anxiolytics" id="anxiolytics"></a>
 
 ### <mark style="color:orange;">Benzodiazepine</mark>
 
@@ -309,6 +307,14 @@ Serotonergic 약물 노출 후 다음 중 하나이면 serotonin toxicity를 강
 * lithium, buspirone, amphetamine계 약물, triptan, tryptophan, St. John's wort
 
 > Bupropion, carbamazepine 및 valproate를 serotonin 재흡수 억제제로 분류하지 않음. Ondansetron 등 5-HT3 수용체 길항제는 규제기관 경고가 있으나, 강한 serotonergic 약물과 동일한 위험도로 일괄 분류하지 않음.
+
+### <mark style="color:orange;">세로토닌증후군(SS)과 신경이완제 악성증후군(NMS) 감별</mark>
+
+<table><thead><tr><th width="89">구분</th><th width="319">세로토닌증후군</th><th>신경이완제 악성증후군</th></tr></thead><tbody><tr><td>신경근육</td><td>clonus, 반사항진, 진전</td><td>lead-pipe rigidity, 반사 저하 또는 정상</td></tr><tr><td>위장관</td><td>설사·장음 증가가 흔함</td><td>상대적으로 덜 흔함</td></tr><tr><td>경과</td><td>대개 원인약 시작·증량·상호작용 후 수시간 이내</td><td>보통 1~3일에 걸쳐 진행</td></tr><tr><td>검사</td><td>CK 상승 가능</td><td>CK의 현저한 상승이 흔함</td></tr></tbody></table>
+
+* 두 질환 모두 고열·의식 변화·자율신경 불안정을 보일 수 있고 CK만으로 구분할 수 없음. 의심 시 원인약을 중단하고 응급 평가함.
+
+####
 
 ## <mark style="color:green;">주요 부작용과 대처</mark>
 
