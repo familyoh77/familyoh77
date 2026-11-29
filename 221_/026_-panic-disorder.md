@@ -10,16 +10,16 @@
 * 공황발작(Panic attack) : 갑작스럽게 밀려오는 극심한 공포 또는 불편감과 함께 두근거림, 호흡곤란, 흉부 불편감, 어지럼, 감각 이상 등의 신체·인지 증상이 나타나는 현상
   * 보통 수 분 내 절정에 도달하지만, 전체 지속시간은 다양함
   * 공황발작은 공황장애 외의 정신질환·의학적 상태·물질 사용에서도 나타날 수 있음
-  * DSM-5-TR에서는 다른 정신질환의 명시자(specifier)<mark style="background-color:red;">로도</mark> 사용됨
+  * DSM-5-TR에서는 다른 정신질환의 명시자(specifier)로도 사용됨
 * 유병률
   * 국외 : 12개월 유병률 - 2\~3%, 평생 유병률 - 4\~5%
-    * 여성이 남성의 2배; <mark style="background-color:red;">발병 연령 중앙값</mark> - 20\~24세
+    * 여성이 남성의 2배; 발병 연령 중앙값 - 20\~24세
   * 국내 지역사회 : 평생 유병률 - 0.4% <mark style="color:$info;">\[정신건강실태조사 2021]</mark>
   * 국내 진료 인원 : 2017년 13만 8,736명 → 2021년 20만 540명으로 증가
     * 진료 연령대별로는 40대가 가장 많음 <mark style="color:$info;">\[건강보험 진료통계]</mark>
-    * <mark style="background-color:red;">지역사회 조사와 진료통계는 조사방법·진단기준·의료이용 반영 범위가 달라 직접 비교하지 않음</mark>
-    * <mark style="background-color:red;">진료 인원이 가장 많은 연령대가 곧 발병 연령이나 진단 지연을 뜻하지는 않음</mark>
-* 동반 증상 : 우울, 자살 위험 증가(특히 우울증 동반 시 현저히 증가), <mark style="background-color:red;">강박장애</mark>, 위장 증상(복통, 가슴쓰림, 설사, 변비, 구역/구토)
+    * 지역사회 조사와 진료통계는 조사방법·진단기준·의료이용 반영 범위가 달라 직접 비교하지 않음
+    * 진료 인원이 가장 많은 연령대가 곧 발병 연령이나 진단 지연을 뜻하지는 않음
+* 동반 증상 : 우울, 자살 위험 증가(특히 우울증 동반 시 현저히 증가), 강박장애, 위장 증상(복통, 가슴쓰림, 설사, 변비, 구역/구토)
 * 광장공포증(Agoraphobia) : 대중교통, 열린 공간, 밀폐된 공간, 줄서기·군중, 혼자 외출 등의 상황에서 도피가 어렵거나 도움받기 힘들 것이라는 공포로 이를 두려워하거나 회피하는 불안장애
   * DSM-5부터 공황장애와 별개의 독립 진단으로 분리됨(공황발작이 전혀 없어도 진단 가능)
   * 공황장애를 포함한 다른 불안장애와 공존하는 경우가 흔하며 각각 독립적으로 진단·치료함
@@ -33,7 +33,7 @@
 ### <mark style="color:orange;">병태생리</mark>
 
 * 공황장애의 병태생리는 단일 기전으로 확립되어 있지 않음
-* 아래는 널리 인용되는 설명 모형 중 하나로, <mark style="background-color:red;">다음</mark> 세 요소를 조절하는 호흡 교육(과도한 심호흡을 피하고 속도를 늦춤)과 신체 감각 노출(interoceptive exposure) 치료의 이론적 근거임
+* 아래는 널리 인용되는 설명 모형 중 하나로, 다음 세 요소를 조절하는 호흡 교육(과도한 심호흡을 피하고 속도를 늦춤)과 신체 감각 노출(interoceptive exposure) 치료의 이론적 근거임
 
 1. 질식 경보 오작동(false suffocation alarm)
    * 뇌간의 이산화탄소 감지 체계가 과민해져 실제 질식 위험이 없는데도 '숨이 막힌다'는 경보를 울린다는 모형
@@ -46,11 +46,11 @@
 ### <mark style="color:orange;">위험인자</mark>
 
 * 스트레스, 대인 관계 갈등 또는 상실, 학대/성폭력 피해 과거력, 불안 또는 과보호 부모
-* <mark style="background-color:red;">양극성장애</mark>, 주요우울증, 강박장애, 특정공포증
+* 양극성장애, 주요우울증, 강박장애, 특정공포증
 * 손상(예: 사고, 수술), 질병
 * 흡연·니코틴 의존 : 공황장애 발병 위험 증가와 연관되며 금연 시 금단 증상이 발작을 유발할 수 있음
-* 물질·약물 : 카페인·교감신경작용제·각성제 등의 사용, 알코올·오피오이드·<mark style="background-color:red;">BZD</mark>의 중독 또는 금단, 일부 기관지확장제·갑상선호르몬·<mark style="background-color:red;">스테로이드</mark> 등
-  * <mark style="background-color:red;">흔한 유발 약물 : 슈도에페드린 함유 감기약, 체중 감량 보조제, ADHD 치료 각성제</mark>
+* 물질·약물 : 카페인·교감신경작용제·각성제 등의 사용, 알코올·오피오이드·BZD의 중독 또는 금단, 일부 기관지확장제·갑상선호르몬·스테로이드 등
+  * 흔한 유발 약물 : 슈도에페드린 함유 감기약, 체중 감량 보조제, ADHD 치료 각성제
   * 시간적 연관성을 확인하고 물질/약물 유발 불안장애와 감별
 
 ## <mark style="color:green;">임상 양상</mark>
@@ -59,11 +59,11 @@
   * 발작 사이에는 재발에 대한 예기불안, 신체 감각에 대한 과도한 경계, 운동·외출·낯선 장소 회피가 나타날 수 있음
 * 야간 공황발작(nocturnal panic) : 수면 중 갑작스러운 공포와 자율신경 증상으로 깨어남
   * 공황장애 환자의 상당수가 경험
-  * <mark style="background-color:red;">야경증·악몽과의 구분</mark>
-    * <mark style="background-color:red;">야경증 : 각성이 불명료하고 깨어난 뒤 기억하지 못하는 경우가 많음</mark>
-    * <mark style="background-color:red;">악몽 : 불쾌한 꿈의 내용과 연관되어 깨어남</mark>
-    * <mark style="background-color:red;">야간 공황 : 뚜렷한 꿈 내용 없이 갑자기 공포·자율신경 증상으로 깨어남</mark>
-  * <mark style="background-color:red;">수면무호흡, 야간 부정맥, 위식도역류와 감별 필요</mark>
+  * 야경증·악몽과의 구분
+    * 야경증 : 각성이 불명료하고 깨어난 뒤 기억하지 못하는 경우가 많음
+    * 악몽 : 불쾌한 꿈의 내용과 연관되어 깨어남
+    * 야간 공황 : 뚜렷한 꿈 내용 없이 갑자기 공포·자율신경 증상으로 깨어남
+  * 수면무호흡, 야간 부정맥, 위식도역류와 감별 필요
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
@@ -100,7 +100,7 @@
 * 갑상선질환, 부정맥, 천식·COPD, 저혈당 등 관련 의학적 병력
 * 우울증, 조증·경조증, 정신증, 외상 관련 증상 및 자살·자해 위험
 * 혼자 외출, 대중교통, 줄서기·군중, 밀폐공간에서의 회피 여부 - 광장공포증 동반 가능성
-* ※ <mark style="background-color:red;">위 사항은 진단과 치료 방향 결정에 직접 영향을 미치므로 초진 시 빠짐없이 확인</mark>
+* ※ 위 사항은 진단과 치료 방향 결정에 직접 영향을 미치므로 초진 시 빠짐없이 확인
 
 ### <mark style="color:orange;">진단 기준</mark> <mark style="color:$info;">\[DSM-5-TR]</mark>
 
@@ -126,7 +126,7 @@
 
 > _\*A-8번은 아찔함·불안정감 등을 포함함. 회전성 어지럼이 뚜렷하거나 안진·청력 변화·신경학적 증상이 동반되면 전정기관·중추신경계 질환을 우선 감별하며, 회전감만으로 공황의 동반을 배제하지 않음_
 >
-> _✽DSM-5-TR<mark style="background-color:red;">은</mark> 이명, 목 뻣뻣함, 두통, 통제되지 않는 비명이나 울음 등 문화특이적 증상이 나타날 수 있으나 <mark style="background-color:red;">A 기준의 4개 증상 산정</mark>에는 포함하지 않는다고 명시_
+> _✽DSM-5-TR은 이명, 목 뻣뻣함, 두통, 통제되지 않는 비명이나 울음 등 문화특이적 증상이 나타날 수 있으나 A 기준의 4개 증상 산정에는 포함하지 않는다고 명시_
 
 #### <mark style="color:$primary;">광장공포증</mark>
 
@@ -149,7 +149,7 @@
 
 ### <mark style="color:orange;">중증도 평가</mark>
 
-**Panic Disorder Severity Scale - Self Report (PDSS-SR)** :&#x20;
+**Panic Disorder Severity Scale - Self Report (PDSS-SR)** :
 
 * 지난 1주를 기준으로 7개 항목을 각 0\~4점으로 자가평가 (총 0\~28점) (☞ 대한불안의학회-공황장애 [자기평가도구](https://public.anxiety.or.kr/html/?pmode=evaluationtool))
 * 평가 영역 : ① 발작 빈도, ② 발작 시 고통, ③ 예기불안, ④ 광장공포적 회피, ⑤ 신체감각 회피, ⑥ 직업/가정 기능 장애, ⑦ 사회적 기능 장애
@@ -176,7 +176,7 @@
   * 임상상과 ECG·트로포닌을 종합하여 판단
 * [Tachyarrhythmia](../225_/099_1-atrial-fibrillation.md) : 두근거림이 주증상, 갑자기 시작해 갑자기 멈춤
   * Holter 또는 사건기록계에서 부정맥 확인
-* 체위기립빈맥증후군([POTS](030_-autonomic-dysfunction.md#pots)) : <mark style="background-color:red;">기립 시 두근거림·어지럼 등 기립불내성 증상, 누우면 호전; 젊은 여성에 많음</mark>
+* 체위기립빈맥증후군([POTS](030_-autonomic-dysfunction.md#pots)) : 기립 시 두근거림·어지럼 등 기립불내성 증상, 누우면 호전; 젊은 여성에 많음
   * 기립 후 10분 이내 심박수가 ≥30회/분 증가(12\~19세는 ≥40회/분)하고 유의한 기립성저혈압이 없음
   * 공포보다 체위 연관성이 뚜렷
 * [폐색전증](../220_/007_-dyspnea.md#vs-vs) : 호흡곤란·흉막성 흉통, 빈맥, 저산소증, 편측 하지 부종·통증
@@ -186,7 +186,7 @@
   * 공황장애와 공존 빈도 높음, 두 질환 공존 시 증상 상호 악화 가능
 * [갑상선항진증](../226_/106_-hyperthyroidism.md) : 환자는 삽화성으로 느낄 수 있으나 발작 사이에도 빈맥·진전·열 불내성·체중 감소가 지속되는 경우가 많음. 안구 돌출 동반 가능
   * TSH 저하로 확인
-* [저혈당](../226_/103_-hypoglycemia-diabetic.md) : 식사 거름 또는 <mark style="background-color:red;">당뇨병</mark> 치료 중 발생
+* [저혈당](../226_/103_-hypoglycemia-diabetic.md) : 식사 거름 또는 당뇨병 치료 중 발생
   * 혈당 측정으로 즉시 확인
 * 갈색세포종 : 두통·발한·발작성 고혈압이 반복
   * 의심 시 혈장 유리 metanephrine 또는 24시간 소변 fractionated metanephrine 검사 고려
@@ -209,8 +209,8 @@
   * 이런 소견이 있으면 공황으로 단정하지 말고 아나필락시스를 우선 평가·치료
   * 피부 증상이 없다고 배제할 수 없으며, 공황·불안이 동시에 나타날 수도 있음
 * 야간 증상 : 수면무호흡(코골이·목격된 무호흡·주간 졸림), 야경증(각성 불명료·기억 없음), 악몽, 위식도역류와 야간 공황발작을 구분
-* 다른 <mark style="background-color:red;">정신질환</mark> : 특정 상황에서만 발생(<mark style="background-color:red;">사회불안장애</mark>, 특정공포증); 외상 관련(PTSD); 강박 사고 동반(강박장애)
-* 범불안장애·공황장애·<mark style="background-color:red;">특정공포증</mark> 비교 → [불안장애](025_-anxiety-disorder.md#gad-panic-phobia)
+* 다른 정신질환 : 특정 상황에서만 발생(사회불안장애, 특정공포증); 외상 관련(PTSD); 강박 사고 동반(강박장애)
+* 범불안장애·공황장애·특정공포증 비교 → [불안장애](025_-anxiety-disorder.md#gad-panic-phobia)
 
 {% hint style="info" %}
 **공황장애가 늦게 진단되는 전형적 패턴**
@@ -267,7 +267,7 @@ class Check,Eval,Follow,Review plain
     class Correct,Tx,Keep,Plan treatment
 ```
 
-<p align="center"><strong>공황장애 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : WHO mhGAP Guideline 3rd ed., Anxiety module (2023);</mark></em> <br><em><mark style="color:$info;">NICE CG113 (2011, 2020 update); 대한불안의학회 2018 한국형 공황장애 치료지침서)</mark></em></p>
+<p align="center"><strong>공황장애 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : WHO mhGAP Guideline 3rd ed., Anxiety module (2023);</mark></em><br><em><mark style="color:$info;">NICE CG113 (2011, 2020 update); 대한불안의학회 2018 한국형 공황장애 치료지침서)</mark></em></p>
 
 ***
 
@@ -304,13 +304,13 @@ class Check,Eval,Follow,Review plain
   * 신체 감각 노출(Interoceptive Exposure) : 공황 유사 신체 감각을 의도적으로 유발하여 둔감화; CBT의 핵심 기법
     * 예시 : 회전하기, 제자리 뛰기, 호흡을 변화시켜 신체 감각 경험하기. 초기에는 치료자 지도하에 시행
     * 심혈관·호흡기·신경계 질환, 임신 또는 근골격계 제한이 있으면 의학적 안전성을 먼저 평가하고 노출 과제를 생략하거나 변형
-  * <mark style="background-color:red;">의뢰 경로 : 공황 특이적 CBT를 제공하는 기관이 제한적이므로 아래 순서로 현실적인 경로를 안내</mark>
-    * <mark style="background-color:red;">① 정신건강의학과 의원·병원(개인정신치료·인지행동치료 시행 여부 확인) → ② 지역 정신건강복지센터 → ③ 근거 기반 인터넷·앱 CBT</mark>
-    * <mark style="background-color:red;">의뢰가 지연되는 동안에도 질환 교육·호흡 교육·회피 감소는 1차 진료에서 시작할 수 있음</mark>
+  * 의뢰 경로 : 공황 특이적 CBT를 제공하는 기관이 제한적이므로 아래 순서로 현실적인 경로를 안내
+    * ① 정신건강의학과 의원·병원(개인정신치료·인지행동치료 시행 여부 확인) → ② 지역 정신건강복지센터 → ③ 근거 기반 인터넷·앱 CBT
+    * 의뢰가 지연되는 동안에도 질환 교육·호흡 교육·회피 감소는 1차 진료에서 시작할 수 있음
 * 구조화된 규칙적 운동 : WHO mhGAP(2023)에서 범불안장애·공황장애 성인에 대해 조건부 권고
   * 마음챙김·이완 등 스트레스 관리 기법도 함께 고려하되, 공황 특이적 CBT를 대체하지 않음
-  * <mark style="background-color:red;">고강도 간헐운동 :</mark> 감독하 고강도 간헐운동(걷기 중 30초 전력 질주 반복, 12주)을 신체감각 노출 전략으로 활용한 프로그램이 이완훈련보다 공황 중증도와 발작 빈도를 더 크게 감소시킴 <mark style="color:$info;">\[Front Psychiatry 2026]</mark>
-    * <mark style="background-color:red;">단일 RCT이며 감독하 프로토콜(무작위배정 102명 중 완료자 72명 분석)이므로 독립 치료로 권고하려면 추가 검증이 필요함</mark>
+  * 고강도 간헐운동 : 감독하 고강도 간헐운동(걷기 중 30초 전력 질주 반복, 12주)을 신체감각 노출 전략으로 활용한 프로그램이 이완훈련보다 공황 중증도와 발작 빈도를 더 크게 감소시킴 <mark style="color:$info;">\[Front Psychiatry 2026]</mark>
+    * 단일 RCT이며 감독하 프로토콜(무작위배정 102명 중 완료자 72명 분석)이므로 독립 치료로 권고하려면 추가 검증이 필요함
 * 카페인을 감량하고 과음·금단을 피함
 
 #### <mark style="color:$primary;">호흡 교육</mark>
@@ -325,7 +325,7 @@ class Check,Eval,Follow,Review plain
   4. 이것을 반복하면서 호흡 속도 자체를 늦추는 데 집중한다
 
 {% hint style="danger" %}
-**종이봉투 재호흡은 권고하지 않음 :** 과거 과호흡 대처법으로 알려졌으나 현재는 권고되지 않음. 저산소증을 유발할 수 있고, 심근경색·폐색전증 등 감별이 끝나지 않은 상태에서 시행하면 위험함. \
+**종이봉투 재호흡은 권고하지 않음 :** 과거 과호흡 대처법으로 알려졌으나 현재는 권고되지 않음. 저산소증을 유발할 수 있고, 심근경색·폐색전증 등 감별이 끝나지 않은 상태에서 시행하면 위험함.\
 신체 응급질환을 배제한 전형적 공황·과호흡에서는 편안하게 호흡 속도를 늦추도록 교육하며, 환자와 보호자에게 이 통념을 적극적으로 교정해야 함
 {% endhint %}
 
@@ -335,7 +335,7 @@ class Check,Eval,Follow,Review plain
 * TCA는 부작용 때문에 2차 약제로 고려
 
 {% hint style="info" %}
-**BZD**(Benzodiazepine)에 대한 이 챕터의 기술은 국내 처방 현실과 국제 지침들 사이의 절충안이며, WHO·NICE 권고를 그대로 따른 것이 아님. BZD를 사용하기로 결정했다면 총 사용기간 목표를 처음부터 환자와 공유하고, 3\~7일을 넘기는 경우 그 근거를 진료기록에 남기는 것을 권함. \
+**BZD**(Benzodiazepine)에 대한 이 챕터의 기술은 국내 처방 현실과 국제 지침들 사이의 절충안이며, WHO·NICE 권고를 그대로 따른 것이 아님. BZD를 사용하기로 결정했다면 총 사용기간 목표를 처음부터 환자와 공유하고, 3\~7일을 넘기는 경우 그 근거를 진료기록에 남기는 것을 권함.\
 WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중재를 강하게 권고(중등도 확실성)하고, **SSRI**는 조건부 권고(낮은 확실성, SSRI 사용이 어려우면 TCA 고려)함. 접근이 가능하다면 CBT를 먼저 제안하거나 병용을 권하는 근거가 됨.
 
 **TCA**도 효과 근거는 있으나, 부작용·상호작용·과량복용 독성을 고려하여 이 챕터에서는 SSRI/SNRI 이후의 2차 약물로 배치함
@@ -344,9 +344,9 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
 ### <mark style="color:orange;">항우울제</mark>
 
 * 선호 약제 : escitalopram, sertraline, paroxetine, venlafaxine XR (과거 반응·부작용·상호작용을 고려한 동급 1차 선택). venlafaxine XR은 혈압 상승과 중단증상 위험을 고려하여 개별 선택
-* 급여 : <mark style="background-color:red;">공황장애 적응증이 있는 제품은 허가 범위 내 인정</mark>([SSRI 등 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20170101\&mtgMtrRegSno=0004\&sno=1) · [venlafaxine XR 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20170101\&mtgMtrRegSno=0005\&sno=1))
-  * <mark style="background-color:red;">escitalopram·paroxetine·sertraline·venlafaxine XR : 공황장애 적응증 있음</mark>
-  * <mark style="background-color:red;">fluoxetine : 공황장애 적응증 없음</mark>
+* 급여 : 공황장애 적응증이 있는 제품은 허가 범위 내 인정([SSRI 등 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20170101\&mtgMtrRegSno=0004\&sno=1) · [venlafaxine XR 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20170101\&mtgMtrRegSno=0005\&sno=1))
+  * escitalopram·paroxetine·sertraline·venlafaxine XR : 공황장애 적응증 있음
+  * fluoxetine : 공황장애 적응증 없음
 * 투여 용량 : 저용량으로 시작(통상 우울증 시작 용량의 절반 수준) → 점차 증량하여 초기 불안 악화·jitteriness를 줄이고, 모든 SSRI/SNRI에서 초기 활성화가 가능함을 사전 안내
 * 치료 반응 평가 : 2주(내약성 확인) → 4\~6주(부분 반응 확인) → 8\~12주까지 충분 용량 유지 후 치료 반응 최종 평가
   * 일부 호전은 수 주 내 나타날 수 있으나 충분한 반응 평가는 치료용량에서 8\~12주까지 필요할 수 있음
@@ -366,7 +366,7 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
 
 * 고령자 : SSRI 투여 시 저나트륨혈증(SIADH) 위험 - 기저 Na와 위험인자를 평가하고 고위험 환자에서 투약 초기 재검 고려
   * 낙상·골절 위험도 함께 평가
-* <mark style="background-color:red;">임부</mark> : SSRI 사용 시 신생아 지속성 폐고혈압(PPHN) 및 신생아 적응곤란 증후군 위험을 고려. 다만 PPHN의 절대 위험은 매우 낮으며, 이를 이유로 한 자의적 중단이 재발 위험을 더 키울 수 있음을 함께 설명. 정신건강의학과 협진 권고
+* 임부 : SSRI 사용 시 신생아 지속성 폐고혈압(PPHN) 및 신생아 적응곤란 증후군 위험을 고려. 다만 PPHN의 절대 위험은 매우 낮으며, 이를 이유로 한 자의적 중단이 재발 위험을 더 키울 수 있음을 함께 설명. 정신건강의학과 협진 권고
 * [세로토닌 증후군](../231_/213_-antidepressants-and-anxiolytics.md#antidepressants) 주의 : 증량 또는 다른 세로토닌성 약물 병용 후 초조·발한·설사·고열·진전·과반사·클로누스가 나타나면 원인 약물을 중단하고 중증도에 따라 응급 평가
 * 성기능 장애 및 체중 증가 : SSRI/SNRI 장기 복용 시 성기능 장애(약 30\~60%)와 체중 증가가 흔한 중단 원인임
   * 투약 전 미리 안내하고, 부작용이 현저한 경우 다른 SSRI/SNRI로 교체하거나 감량을 시도하며, 호전되지 않으면 정신건강의학과 협진
@@ -377,7 +377,7 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
 
 > _¹⁾escitalopram : 공황장애 허가 용법 - 초기 1일 5 ㎎을 1주간 투여 후 1일 10 ㎎까지 증량, 반응에 따라 최대 1일 20 ㎎. 최대 효과는 약 3개월 후 발현_
 >
-> _²⁾fluoxetine <mark style="background-color:red;">: 공황장애에서 근거가 있으나 적응증은 없음(허가 외 사용);</mark> 60 ㎎/d 초과는 공황장애에서 체계적으로 평가되지 않음_
+> _²⁾fluoxetine : 공황장애에서 근거가 있으나 적응증은 없음(허가 외 사용); 60 ㎎/d 초과는 공황장애에서 체계적으로 평가되지 않음_
 >
 > _³⁾paroxetine : 공황장애에 대한 적응증과 오랜 사용 근거가 있으나 체중 증가·성기능 장애·중단증상 부담이 상대적으로 커, 환자 특성에 따라 다른 SSRI를 우선할 수 있음_
 >
@@ -385,9 +385,9 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
 
 #### <mark style="color:$primary;">TCA</mark>
 
-* <mark style="background-color:red;">2차 약물 :</mark> SSRI/SNRI 불내성 또는 불충분 반응에서 고려
+* 2차 약물 : SSRI/SNRI 불내성 또는 불충분 반응에서 고려
 * 항콜린성 부작용, 기립성저혈압, QT·전도 이상 및 과량복용 독성 확인
-* <mark style="background-color:red;">허가사항은</mark> 제품별로 다르므로 실제 처방 전 반드시 제품 허가사항을 확인
+* 허가사항은 제품별로 다르므로 실제 처방 전 반드시 제품 허가사항을 확인
 
 <table><thead><tr><th width="247">성분명 (상품명)</th><th width="146">저용량 시작 예 (㎎/d)</th><th width="134">치료 범위 (㎎/d)</th></tr></thead><tbody><tr><td>clomipramine <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A0920A0125"><mark style="color:blue;">그로민</mark></a><mark style="color:blue;">]</mark>¹⁾</td><td>10~25</td><td>50~150</td></tr><tr><td>imipramine <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A0920B0090"><mark style="color:blue;">이미프라민</mark></a><mark style="color:blue;">]</mark>²⁾</td><td>10~25</td><td>50~150</td></tr></tbody></table>
 
@@ -422,13 +422,13 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
   * 장기 복용 : 5\~10%씩 2\~4주 간격으로 시작하고 통상 2주에 25%를 넘지 않도록 조절
   * 저용량 단기 사용 : 더 빠른 감량 가능
   * alprazolam : 짧은 반감기로 투여 간 금단·반동불안이 나타날 수 있어 작은 용량 단위로 감량. 감량이 어려우면 등가용량의 불확실성·간기능·상호작용을 고려하여 장시간형 BZD 전환을 선택적으로 고려
-* <mark style="background-color:red;">약제 선택 : 연령, 간·신기능, 병용 진정제, 낙상·운전 위험과 허가사항을 확인</mark>
+* 약제 선택 : 연령, 간·신기능, 병용 진정제, 낙상·운전 위험과 허가사항을 확인
 
 {% hint style="danger" %}
 **오피오이드·알코올 병용 경고** : 오피오이드·알코올·기타 진정제와 병용 시 과도한 진정, 호흡 억제, 혼수 및 사망 위험이 증가함. 불가피한 경우 최소 용량·최단 기간으로 제한하고 호흡 상태를 면밀히 관찰
 {% endhint %}
 
-<table><thead><tr><th width="126">BZD</th><th width="196">저용량 시작 예</th><th>주의</th></tr></thead><tbody><tr><td>alprazolam<br><mark style="color:blue;">[자낙스]</mark></td><td>0.25~0.5 ㎎ 필요시<br>(1일 2~3회 이내)</td><td>공황장애 적응증 보유; 짧은 반감기와 고효능으로 투여 간 금단·반동불안·의존 위험에 주의</td></tr><tr><td>clonazepam <br><mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB1153"><mark style="color:blue;">리보트릴</mark></a><mark style="color:blue;">]</mark></td><td>0.25~0.5 ㎎ 1일 1~2회</td><td>긴 반감기로 투여 간 금단이 적어 예기불안이 지속될 때 유리; 낙상·운전 주의</td></tr><tr><td>lorazepam <br><mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB0914"><mark style="color:blue;">아티반</mark></a><mark style="color:blue;">]</mark></td><td>0.25~0.5 ㎎ 1일 1~2회</td><td>반감기·금단·진정 고려</td></tr><tr><td>diazepam <br><mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11AFFFFF0149"><mark style="color:blue;">디아제팜</mark></a><mark style="color:blue;">]</mark></td><td>2 ㎎ 1일 1~2회</td><td>긴 반감기와 활성 대사체; 고령자에서 축적 - 공황장애 브릿지 목적으로는 우선 선택하지 않음</td></tr></tbody></table>
+<table><thead><tr><th width="126">BZD</th><th width="196">저용량 시작 예</th><th>주의</th></tr></thead><tbody><tr><td>alprazolam<br><mark style="color:blue;">[자낙스]</mark></td><td>0.25~0.5 ㎎ 필요시<br>(1일 2~3회 이내)</td><td>공황장애 적응증 보유; 짧은 반감기와 고효능으로 투여 간 금단·반동불안·의존 위험에 주의</td></tr><tr><td>clonazepam<br><mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB1153"><mark style="color:blue;">리보트릴</mark></a><mark style="color:blue;">]</mark></td><td>0.25~0.5 ㎎ 1일 1~2회</td><td>긴 반감기로 투여 간 금단이 적어 예기불안이 지속될 때 유리; 낙상·운전 주의</td></tr><tr><td>lorazepam<br><mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB0914"><mark style="color:blue;">아티반</mark></a><mark style="color:blue;">]</mark></td><td>0.25~0.5 ㎎ 1일 1~2회</td><td>반감기·금단·진정 고려</td></tr><tr><td>diazepam<br><mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11AFFFFF0149"><mark style="color:blue;">디아제팜</mark></a><mark style="color:blue;">]</mark></td><td>2 ㎎ 1일 1~2회</td><td>긴 반감기와 활성 대사체; 고령자에서 축적 - 공황장애 브릿지 목적으로는 우선 선택하지 않음</td></tr></tbody></table>
 
 ***
 
@@ -464,7 +464,7 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
 >
 > _✽ 고령자: 기저 Na와 저나트륨혈증 위험인자를 평가하고 고위험 환자는 시작·증량 1\~2주 후 재검 고려_
 >
-> _✽ F/U: 2주 이내 추적 (초기 불안 악화, 내약성, 자살 사고 확인); <mark style="background-color:red;">24세 이하 또는 자살위험이 높으면 더 짧은 간격으로 면밀히 관찰</mark>_
+> _✽ F/U: 2주 이내 추적 (초기 불안 악화, 내약성, 자살 사고 확인); 24세 이하 또는 자살위험이 높으면 더 짧은 간격으로 면밀히 관찰_
 
 > **처방례 2.** 유지기 - 항우울제 단독
 >
@@ -515,7 +515,7 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
 > * 약 효과는 수 주에 걸쳐 서서히 나타납니다. 처음에는 불안·초조가 더 느껴질 수 있습니다. 임의로 중단하지 말되 증상이 심하거나 자해 충동, 잠을 거의 자지 않아도 지나치게 활발해지는 증상이 나타나면 즉시 연락하십시오.
 > * 반드시 주치의와 상의한 후 서서히 줄여야 합니다. 갑자기 끊으면 어지럼, 저림, 구역 등 금단 증상이 생길 수 있습니다.
 > * 안정제(항불안제)는 **주치의와 미리 정한 조건과 횟수 안에서만 사용하십시오.** 장기 복용 시 의존성이 생길 수 있어 주치의의 지시대로 복용해 주십시오.
-> * 안정제를 드시는 동안에는 **술을 드시지 마십시오.** <mark style="background-color:red;">진통제(마약성)나 수면제는 함께 드시기 전에 반드시 주치의와 상의하십시오.</mark> 함께 복용하면 숨쉬기가 억제되어 위험할 수 있습니다.
+> * 안정제를 드시는 동안에는 **술을 드시지 마십시오.** 진통제(마약성)나 수면제는 함께 드시기 전에 반드시 주치의와 상의하십시오. 함께 복용하면 숨쉬기가 억제되어 위험할 수 있습니다.
 > * 안정제 복용 후에는 **운전과 위험한 기계 조작을 하지 마십시오.** 다음 날 아침까지 졸리거나 반응이 느려질 수 있습니다.
 > * 커피·에너지음료 등 카페인을 줄이고 술로 불안을 달래지 마십시오. 매일 많은 술을 마신다면 금단 위험이 있으므로 의료진과 상의하여 안전한 금주 계획을 세우십시오.
 > * 규칙적인 운동과 수면은 회복에 도움이 됩니다.
@@ -531,7 +531,7 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
 
 ***
 
-## <mark style="color:green;background-color:red;">주요 참고문헌 및 확인 자료</mark>
+## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
 ### <mark style="color:orange;">임상 근거</mark>
 
@@ -545,9 +545,9 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
 * \[Front Psychiatry 2026] [Muotri RW, et al. Brief intermittent intense exercise as interoceptive exposure for panic disorder: a randomized controlled clinical trial. Front Psychiatry. 2026;16:1739639.](https://doi.org/10.3389/fpsyt.2025.1739639) - 감독하 고강도 간헐운동을 이용한 신체감각 노출; 단일 RCT
 * [장윤영, 문은수, 김원. 국내외 불안장애 약물치료 지침에서의 벤조디아제핀 처방 기준: 공황장애와 범불안장애를 중심으로. 대한불안의학회지. 2025;21(2):35-41.](https://doi.org/10.24986/anxmod.2025.21.2.001) - 국내외 지침 간 BZD 권고 차이
 
-### <mark style="color:orange;background-color:red;">허가·급여 확인 자료</mark>
+### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - <mark style="background-color:red;">제품별 적응증·용법·금기 및 허가 상태 확인</mark>
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
 * [건강보험심사평가원. SSRI 등 항우울제 급여기준. 고시 제2016-263호.](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20170101\&mtgMtrRegSno=0004\&sno=1) - 제품별 허가 범위 내 급여 원칙
 * [건강보험심사평가원. Venlafaxine HCl 서방경구제 급여기준. 고시 제2016-263호.](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20170101\&mtgMtrRegSno=0005\&sno=1) - 허가 범위 내 급여 원칙
 * 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
@@ -576,10 +576,10 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
 ***
 
 ```mermaid
-flowchart TD
+flowchart LR
     A["<u>신체 감각을 느낌</u><br/>• 두근거림·어지럼"] --> B["<u>위협으로 해석</u><br/>• '죽을 것 같다'<br/>• '쓰러질 것 같다'"]
     B --> C["<u>공포 반응</u><br/>• 교감신경 활성화"]
-    C --> D["<u>증상이 더 심해짐</u><br/>• 호흡 빨라짐·심박수 증가"]
+    C --> D["<u>증상이 더 심해짐</u><br/>• 호흡 빨라짐·<br/>심박수 증가"]
     D --> B
 
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
