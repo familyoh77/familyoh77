@@ -210,7 +210,7 @@ flowchart TD
 * 성인 약물 선택
   * 단기 노출(≤6시간)
     * 경도\~중등도 자극 : meclizine 또는 dimenhydrinate
-    * 강한 자극 : promethazine(국내 유통 제품 없음)
+    * 강한 자극 : promethazine(국내 시판 품목 확인되지 않음)
   * 장기 노출(＞6시간)
     * 경도 자극 : meclizine 또는 dimenhydrinate
     * 중등도 이상 자극 : scopolamine 패취
@@ -267,13 +267,13 @@ flowchart TD
   * 만 13세 이상 : meclizine <mark style="color:blue;">\[파비스염산메클리진]</mark>, <mark style="color:blue;">\[노보민시럽]</mark>
 * 소아용 스코폴라민 패취(<mark style="color:blue;">어린이키미테패취</mark>)는 허가 유효기간이 만료되어 현재 없음
   * ＜16세에게 성인용 패취를 자르거나 임의로 사용하지 않음
-* 6\~12세에 dimenhydrinate 12\~25 ㎎(소아용 씹는 정제)을 여행 1\~2시간 전 투여 가능 <mark style="color:$info;">\[CDC Yellow Book 2026]</mark>; 보나링에이 50 ㎎을 분할하여 소아에게 투여하라는 의미는 아님
+* 해외 소아용 제형의 투여 예 : 6\~12세에 dimenhydrinate 12\~25 ㎎(소아용 씹는 정제)을 여행 1\~2시간 전 투여 가능 <mark style="color:$info;">\[CDC Yellow Book 2026]</mark>; 보나링에이 50 ㎎을 분할하여 소아에게 투여하라는 의미는 아님
 * 수면유도용 diphenhydramine 단일제는 일시적 불면증 완화에 사용하며 ＜15세 금기이고, 진정과 역설적 흥분 위험이 있으므로 소아 멀미약으로 사용하지 않음
 
 ### <mark style="color:orange;">임신·수유 중 멀미 치료</mark>
 
 * 비약물 요법 우선 : 좌석 선택, 시선 고정, 머리 움직임 최소화 등
-  * P6 지압·생강은 효과가 일관되지 않음
+  * 멀미에 대한 생강의 효과 근거는 제한적·일관되지 않으며, P6 지압은 실험실 연구에서 위약 이상의 효과가 확인되지 않음
 * 치료 약물
   * dimenhydrinate : 인체 임신 자료가 비교적 축적되어 있으므로 필요성에 따라 최소 유효용량으로 단기간 고려 <mark style="color:blue;">\[보나링에이]</mark>
   * meclizine 단일제(파비스염산메클리진)는 임신 중이거나 임신했을 가능성이 있는 여성에게 금기
@@ -387,8 +387,8 @@ flowchart TD
 
 * \[CDC Yellow Book 2026] [Golding JF. Motion Sickness. In: CDC Yellow Book 2026: Health Information for International Travel. Published April 23, 2025.](https://www.cdc.gov/yellow-book/hcp/travel-air-sea/motion-sickness.html) - 비약물 예방·약제 선택과 투여 시점 (확인일 2026-10-11)
 * \[Bárány Society 2021] [Cha YH, et al. Motion sickness diagnostic criteria: Consensus Document of the Classification Committee of the Bárány Society. J Vestib Res. 2021;31(5):327-344.](https://doi.org/10.3233/VES-200005) - 멀미·시각유발 멀미 및 장애의 진단 기준
-* [Cha YH, et al. Mal de débarquement syndrome diagnostic criteria: Consensus document of the Classification Committee of the Bárány Society. J Vestib Res. 2020;30(5):285-293.](https://doi.org/10.3233/VES-200714) - MdDS의 진단 기준
-* [Karrim N, et al. Antihistamines for motion sickness. Cochrane Database Syst Rev. 2022;10:CD012715.](https://doi.org/10.1002/14651858.CD012715.pub2) - 항히스타민제의 예방 효과와 졸음 등 이상반응
+* \[J Vestib Res 2020] [Cha YH, et al. Mal de débarquement syndrome diagnostic criteria: Consensus document of the Classification Committee of the Bárány Society. J Vestib Res. 2020;30(5):285-293.](https://doi.org/10.3233/VES-200714) - MdDS의 진단 기준
+* \[Cochrane 2022] [Karrim N, et al. Antihistamines for motion sickness. Cochrane Database Syst Rev. 2022;10:CD012715.](https://doi.org/10.1002/14651858.CD012715.pub2) - 항히스타민제의 예방 효과와 졸음 등 이상반응
 
 ### <mark style="color:orange;">허가·급여 및 안전성 확인 자료</mark>
 

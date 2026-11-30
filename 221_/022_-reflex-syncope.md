@@ -101,7 +101,7 @@
 * Implantable loop recorder(ILR) : 원인 불명의 재발성 실신에서 부정맥 가능성이 있고 기기 수명 내 재발 가능성이 높으면 조기에 고려
 * 표적 혈액검사 : 출혈 의심 시 CBC, 대사 이상 의심 시 혈당·전해질·콩팥기능, 심근허혈 의심 시 troponin 등
   * 폐색전증 의심 : 임상 사전확률에 따라 단계적으로 평가 <mark style="color:$info;">\[Circulation 2026]</mark>
-    * 사전확률이 낮으면 PERC를 먼저 적용하고, 모두 충족하면 추가 검사 없이 배제
+    * 혈역학적으로 안정적이고 임상 판단상 PE 사전확률이 ＜15%이면 PERC를 적용하며, 8개 배제 기준을 모두 충족하는 PERC 음성이면 추가 검사 없이 배제
     * 저위험이지만 PERC 음성이 아니거나, 사전확률이 중간이면 D-dimer
     * 사전확률이 높으면 D-dimer 없이 영상 평가로 진행
 * 뇌 CT/MRI : 국소 신경학적 이상, 지속적 의식 변화 또는 유의한 두부 외상이 있을 때 적응증에 따라 시행
@@ -320,7 +320,7 @@ _표의 혈관미주신경성 실신 횟수 구분은 ACC/AHA/HRS 2017 Table 10�
 >
 > 약제 정보: <mark style="color:blue;">\[</mark>[<mark style="color:blue;">미드론정 2.5 ㎎</mark>](https://www.health.kr/drug/A11A3180A0335)<mark style="color:blue;">]</mark>
 >
-> _✽ 누운자세·기립 혈압과 배뇨 증상 확인. 수분·소금 섭취 및 맞압력 조작 교육 병행. VVS는 허가 효능에 명시되어 있지 않음._
+> _✽ 누운자세·기립 혈압과 배뇨 증상 확인. 낮 시간 복용 후에도 바로 눕지 않도록 안내. 수분·소금 섭취 및 맞압력 조작 교육 병행. VVS는 허가 효능에 명시되어 있지 않음._
 >
 > _✽ 고혈압·심한 심질환·배뇨장애 등 금기를 먼저 확인._
 
@@ -369,7 +369,7 @@ _표의 혈관미주신경성 실신 횟수 구분은 ACC/AHA/HRS 2017 Table 10�
 > * 체내에 나트륨과 수분을 보유하여 혈압을 올리는 데 도움을 줄 수 있습니다.
 > * 부종, 빠른 체중 증가, 두통 또는 혈압 상승이 있으면 진료받으십시오.
 > * 아침에 하루 한 번 처방량을 복용하며 임의로 증량하거나 중단하지 마십시오.
-> * 시작·증량 후 약 1\~2주에 혈압·체중·혈청 K⁺·콩팥기능을 확인하고 이후 정기 추적합니다. 위험이 높으면 더 일찍 검사합니다.
+> * 시작·증량 후 약 1\~2주 내 혈압·체중·부종·혈청 K⁺·콩팥기능의 첫 추적을 고려하며, 환자 상태와 위험도에 따라 시기를 조정합니다. 이후 정기적으로 추적합니다.
 > * 플로리네프정은 밀폐하여 2\~8℃에서 냉장 보관하십시오.
 
 > **푸록틴 Fluoxetine**
@@ -411,10 +411,10 @@ _표의 혈관미주신경성 실신 횟수 구분은 ACC/AHA/HRS 2017 Table 10�
 * \[Europace 2019] [Sheldon RS, et al. A proof of principle study of atomoxetine for the prevention of vasovagal syncope: the Prevention of Syncope Trial VI. Europace. 2019;21(11):1733-1741.](https://doi.org/10.1093/europace/euz250) - POST VI의 기립경사 유발 실신 결과
 * \[Int J Cardiol Heart Vasc 2021] [Tajdini M, et al. Atomoxetine as an adjunct to nonpharmacological treatments for preventing vasovagal attacks in patients with recurrent vasovagal syncope: A pilot randomized-controlled trial. Int J Cardiol Heart Vasc. 2021;34:100789.](https://doi.org/10.1016/j.ijcha.2021.100789) - Atomoxetine 소규모 파일럿 RCT의 실신·전실신 복합 종료점
 * \[J Am Coll Cardiol 2025] [Tavolinejad H, et al. Using Compression Stockings to Prevent Recurrence of Vasovagal Syncope: A Randomized Sham-Controlled Trial. J Am Coll Cardiol. 2025;86(6):412-422.](https://doi.org/10.1016/j.jacc.2025.05.049) - COMFORTS-II의 허벅지 길이 압박 스타킹과 실신 재발 결과
-* [Aksu T, et al. Cardioneuroablation for the treatment of reflex syncope and functional bradyarrhythmias: A Scientific Statement of EHRA/HRS/APHRS/LAHRS. Europace. 2024;26(8):euae206.](https://doi.org/10.1093/europace/euae206) - CNA의 근거 한계·환자 선택과 안전성
+* \[Europace 2024] [Aksu T, et al. Cardioneuroablation for the treatment of reflex syncope and functional bradyarrhythmias: A Scientific Statement of EHRA/HRS/APHRS/LAHRS. Europace. 2024;26(8):euae206.](https://doi.org/10.1093/europace/euae206) - CNA의 근거 한계·환자 선택과 안전성
 * \[Circulation 2026] [Creager MA, et al. 2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults. Circulation. 2026;153(12):e977-e1051.](https://doi.org/10.1161/CIR.0000000000001415) - 폐색전증 사전확률에 따른 PERC·D-dimer·영상검사 적용
-* [Hewett Brumberg EK, et al. 2024 American Heart Association and American Red Cross Guidelines for First Aid. Circulation. 2024;150(24):e519-e579.](https://doi.org/10.1161/CIR.0000000000001281) - 전실신 시 자세와 맞압력 조작
-* 질병관리청·대한심폐소생협회. [2025년 한국 심폐소생술 가이드라인.](https://www.kdca.go.kr/injury/biz/injury/recsroom/ruleNdManual/ruleNdManualView.do?no=213) - 일반인 구조자의 성인 심장정지 대응
+* \[Circulation 2024] [Hewett Brumberg EK, et al. 2024 American Heart Association and American Red Cross Guidelines for First Aid. Circulation. 2024;150(24):e519-e579.](https://doi.org/10.1161/CIR.0000000000001281) - 전실신 시 자세와 맞압력 조작
+* \[한국 심폐소생술 가이드라인 2025] 질병관리청·대한심폐소생협회. [2025년 한국 심폐소생술 가이드라인.](https://www.kdca.go.kr/injury/biz/injury/recsroom/ruleNdManual/ruleNdManualView.do?no=213) - 일반인 구조자의 성인 심장정지 대응
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 

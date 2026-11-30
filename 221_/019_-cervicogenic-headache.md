@@ -128,7 +128,7 @@
 * Cervical flexion-rotation test(FRT) : C1\~2 회전 제한을 보는 보조 검사
   * 급성 외상·환축추 불안정성·척수증·경부동맥 병리가 의심되면 시행하지 않음
   * [방법](https://www.youtube.com/watch?v=TziMAn77ZRU) : 누운자세에서 경추를 최대로 굴곡시켜 중·하부 경추의 회전을 줄인 뒤 수동적으로 좌우 회전
-  * 해석 : 증상 측 회전각 약 32° 이하를 양성 절단값으로 제안 <mark style="color:$info;">\[Man Ther 2007]</mark>
+  * 해석 : 회전이 제한된 쪽의 회전각 32° 미만을 양성 절단값으로 제안 <mark style="color:$info;">\[Man Ther 2007]</mark>
   * 숙련 검사자·선택 표본에서 얻은 수치이고 편두통·하부 경추 통증에서도 회전이 제한될 수 있으므로 단독으로 확진하지 않음
 
 ### <mark style="color:orange;">검사</mark>
@@ -273,7 +273,7 @@ class B2,N,Q caution;
   * 드물게 쇼크·아나필락시스 및 중증피부반응 가능
 * tizanidine : 허가 용법은 1회 1\~2 ㎎, 1일 3회 식후 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">솝튼</mark>](https://www.health.kr/drug/2011091400003)<mark style="color:blue;">]</mark>
   * 졸음·저혈압·서맥에 주의
-  * 원인 불명의 구역·식욕부진·피로 등 간기능 장애 증상이 나타나면 간기능 검사를 시행하고, AST 또는 ALT가 지속적으로 정상 상한의 3배를 넘으면 중단
+  * 원인 불명의 구역·식욕부진·피로 등 간기능 장애 증상이 나타나면 간기능 검사를 시행하고, AST·ALT가 지속적으로 정상 상한의 3배를 넘으면 중단
   * 현저한 간기능 장애 환자 및 강력한 CYP1A2 억제제(fluvoxamine·ciprofloxacin 등) 병용은 금기
   * 졸음·저혈압 위험을 고려하여 1\~2 ㎎ hs부터 시작하는 방법은 허가 외 용법임
 * cyclobenzaprine : 급성 동통성 근골격계 질환의 근연축에 한해 2\~3주 이내 사용

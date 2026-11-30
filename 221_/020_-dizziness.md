@@ -520,7 +520,7 @@ flowchart TD
     class A start
 classDef decision fill:#fff9c4,stroke:#ffe082;
 class D,O,S decision;
-    class U,U1 emergency
+    class U emergency
     class T1,T2,T3 treatment
 ```
 
@@ -618,7 +618,7 @@ class E,N,H decision;
 * 다른 방법으로 조절되지 않는 심한 급성 증상에서만 금기·병용 약물·낙상 위험을 확인한 후 예외적으로 단기 사용 고려
 * 최소 유효용량으로 사용;  현훈에는 허가 외 사용임
 * diazepam : 1회 [2](https://www.health.kr/drug/A11AFFFFF0149)\~[5 ㎎](https://www.health.kr/drug/A11AFFFFF0150)을 필요시 8시간 간격으로 경구투여. 2 ㎎부터 시작하여 반응과 진정 정도에 따라 조절 \[디아제팜정]
-* lorazepam : 1회 [0.5](https://health.kr/drug/A11ABBBBB0914?utm_source=chatgpt.com)\~[1 ㎎](https://www.health.kr/drug/A11ABBBBB0915)을 필요시 8\~12시간 간격으로 경구투여. 0.5 ㎎부터 시작하여 반응과 진정 정도에 따라 조절 \[아티반]
+* lorazepam : 1회 [0.5](https://www.health.kr/drug/A11ABBBBB0914)\~[1 ㎎](https://www.health.kr/drug/A11ABBBBB0915)을 필요시 8\~12시간 간격으로 경구투여. 0.5 ㎎부터 시작하여 반응과 진정 정도에 따라 조절 \[아티반]
 * 사용 기간 : 최대 2\~3일 이내로 제한하고 증상이 조절되면 중단. 계속 필요한 경우 원인과 치료 방침을 재평가
 * 주요 금기 : 중증 호흡부전, 수면무호흡증후군, 중증 근무력증, 급성 협우각형 녹내장
   * diazepam : 중증 간장애에서 금기
@@ -626,6 +626,8 @@ class E,N,H decision;
 * 알코올·opioid·다른 진정성 약물과의 병용을 피하고, 복용 중 운전·위험한 기계 조작을 하지 않도록 안내
 
 #### <mark style="color:$primary;">Antihistamine</mark>
+
+* 용법은 적응증에 따라 구분하며, 일반 어지럼·구역의 대증치료와 멀미 예방의 투여량·시점·반복 간격을 구분함 (☞ 멀미)
 
 * meclizine
   * 미로염·메니에르증후군·방사선·숙취에 의한 구역·구토·어지러움 : 1회 25 ㎎, 1일 2\~3회; 최대 75 ㎎/d \[[<mark style="color:blue;">염산메클리진</mark>](https://www.health.kr/drug/A11A2240B0022)<mark style="color:blue;">]</mark>

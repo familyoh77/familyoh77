@@ -117,7 +117,7 @@
 
 #### <mark style="color:$primary;">영상검사</mark>
 
-* 경고 징후 또는 기질적 문제가 의심되는 경우 원인과 임상 상황에 따라 CT, MRI, 혈관영상(CTA/MRA, CTV/MRV)을 선택 (☞ 검사 방법별 특징은 [영상검사](../232_/251_-neuro-tests.md#brain-imaging-selection) 챕터참조)
+* 경고 징후 또는 기질적 문제가 의심되는 경우 원인과 임상 상황에 따라 CT, MRI, 혈관영상(CTA/MRA, CTV/MRV)을 선택 (☞ 검사 방법별 특징은 [영상검사](../232_/251_-neuro-tests.md#brain-imaging-selection) 챕터 참조)
 * SAH가 의심되는 급성 중증 두통(벼락두통 등) : 우선 비조영 뇌 CT로 평가 <mark style="color:$info;">\[Stroke 2023]</mark>
   * 다음에 모두 해당 시 동맥류성 SAH 가능성이 매우 낮음 : ① 발병 후 ＜6시간에 촬영한 고품질 비조영 뇌 CT를 신경영상 전문의가 판독해 음성, ② 새로운 신경학적 결손 없음
     * 발병 후 ＜6시간에 촬영했더라도 CT의 질·판독 조건이 불충분하거나 임상적 의심이 지속되면 추가 평가
@@ -159,7 +159,7 @@
 
 > _<mark style="color:$info;">RCVS=reversible cerebral vasoconstriction syndrome; CVST=cerebral venous sinus thrombosis; IIH=idiopathic intracranial hypertension; MOH=medication overuse headache; TACs=trigeminal autonomic cephalalgias</mark>_
 >
-> _⁶⁾<mark style="color:$info;">SNNOOP10 원저 \[Neurology 2019]의 고령 신규 두통 기준은 표 1에서</mark>_ ＞_<mark style="color:$info;">50세, 본문에서</mark>_ ＞_<mark style="color:$info;">65세 로 제시됨. 이 장에서는 거대세포동맥염을 고려하여</mark>_ ≥_<mark style="color:$info;">50세에서 새로 발생한 두통도 평가함</mark>_
+> _⁶⁾<mark style="color:$info;">SNNOOP10 원저 \[Neurology 2019]의 고령 신규 두통 기준은 표 1에서 ＞50세, 본문에서 ＞65세로 제시됨. 이 장에서는 거대세포동맥염을 고려하여 ≥50세에서 새로 발생한 두통도 평가함</mark>_
 >
 > _⁷⁾<mark style="color:$info;">P7 소견은 1차성 삼차자율신경두통(TACs)에서도 나타나므로, TACs로 판단하기 전에 표의 2차 원인을 먼저 감별</mark>_
 

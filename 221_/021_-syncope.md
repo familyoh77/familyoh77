@@ -248,11 +248,10 @@ class M,N,F caution
   1. 전형적인 반사성 실신의 유발 인자와 전구 증상(오래 서 있음, 더위, 통증·감정, 채혈, 창백·발한·구역 등)이 있거나, 기립 후 발생하고 증상과 연관된 OH가 확인됨
   2. 구조적 심질환·관상동맥질환 병력, 고위험 가족력, 비정상 심장 진찰 및 고위험 ECG가 없음
   3. 활력징후가 회복되고 중증 외상·출혈·기타 응급질환이 없음
-* 중대 결과 위험 예측 도구 활용 : Canadian Syncope Risk Score (CSRS)
 
-**Canadian Syncope Risk Score (CSRS)**
+### <mark style="color:orange;">위험도 평가 보조 도구 - Canadian Syncope Risk Score (CSRS)</mark>
 
-* 응급실 내원 실신 환자의 30일 내 중대 결과 발생 위험 예측 도구
+* 초기 응급실 평가에서 중대한 원인이 확인되지 않은 실신 환자의 30일 내 중대 결과 위험을 추정하는 보조 도구. 매우 낮은 위험부터 매우 높은 위험까지 위험군 전반을 분류
 * 9개 항목(병력, 활력징후, ECG, troponin, 응급실 진단)으로 구성; 점수범위 −3\~+11점. (☞ [계산기](https://www.mdcalc.com/canadian-syncope-risk-score))
   * 매우 낮은 위험(−3, −2점) + 낮은 위험(−1, 0점) 30일 중대 결과 발생률 : 약 0.4%(개별군 0.2%, 0.7%) <mark style="color:$info;">\[JAMA Intern Med 2020]</mark>
   * 중간 위험(1\~3점) : 관찰·신속 추적 또는 입원을 임상적으로 결정
@@ -445,10 +444,10 @@ class M,N,F caution
 * \[ACC/AHA/HRS 2017] [Shen WK, et al. 2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope. Circulation. 2017;136(5):e60-e122.](https://doi.org/10.1161/CIR.0000000000000499) - 검사·입원 판단과 반사성 실신 치료의 적용 범위
 * \[NEJM 2002] [Soteriades ES, et al. Incidence and prognosis of syncope. N Engl J Med. 2002;347(12):878-885.](https://doi.org/10.1056/NEJMoa012407) - 지역사회 코호트의 원인별 실신 예후
 * \[Europace 2024] [de Lange FJ, et al. Carotid sinus massage in clinical practice: the Six-Step-Method. Europace. 2024;26(11):euae266.](https://doi.org/10.1093/europace/euae266) - 누운자세·기립 경동맥동 마사지의 단계별 시행법
-* [Möckel M, et al. The syncope core management process in the emergency department: a consensus statement of the EUSEM syncope group. Eur J Emerg Med. 2024;31(4):250-259.](https://doi.org/10.1097/MEJ.0000000000001146) - 응급실 실신 평가·처치 과정
+* \[Eur J Emerg Med 2024] [Möckel M, et al. The syncope core management process in the emergency department: a consensus statement of the EUSEM syncope group. Eur J Emerg Med. 2024;31(4):250-259.](https://doi.org/10.1097/MEJ.0000000000001146) - 응급실 실신 평가·처치 과정
 * \[JAMA Intern Med 2020] [Thiruganasambandamoorthy V, et al. Multicenter Emergency Department Validation of the Canadian Syncope Risk Score. JAMA Intern Med. 2020;180(5):737-744.](https://doi.org/10.1001/jamainternmed.2020.0288) - 캐나다 다기관 검증의 위험군별 30일 중대 결과
 * \[JAMA Netw Open 2026] [Suh EH, et al. Validation of 2 Syncope Risk Scores and Comparison With Physician Risk Estimation. JAMA Netw Open. 2026;9(5):e2617362.](https://doi.org/10.1001/jamanetworkopen.2026.17362) - 40세 이상 실신·전실신 환자의 미국 외부 검증과 점수의 한계
-* 질병관리청·대한심폐소생협회. [2025년 한국 심폐소생술 가이드라인.](https://www.kdca.go.kr/injury/biz/injury/recsroom/ruleNdManual/ruleNdManualView.do?no=213) - 일반인 구조자의 성인 심장정지 대응
+* \[한국 심폐소생술 가이드라인 2025] 질병관리청·대한심폐소생협회. [2025년 한국 심폐소생술 가이드라인.](https://www.kdca.go.kr/injury/biz/injury/recsroom/ruleNdManual/ruleNdManualView.do?no=213) - 일반인 구조자의 성인 심장정지 대응
 
 ### <mark style="color:orange;">허가·급여 및 안전성 확인 자료</mark>
 
