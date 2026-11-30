@@ -55,10 +55,10 @@
 
 ## <mark style="color:green;">임상 양상</mark>
 
-**핵심 증상** (DSM-5-TR 진단에 필수 - 반드시 1개 이상 포함)
+**핵심 증상** (주요우울삽화 진단 시 아래 두 증상 중 적어도 하나가 반드시 포함되어야 함)
 
-* 우울한 기분 (산후에는 과민성·불안이 두드러질 수 있으나, 성인에서 과민성은 우울 기분 기준을 대체하지 않음)
-* 흥미 또는 즐거움의 현저한 저하(Anhedonia)
+1. 우울한 기분 - 산후에는 과민성·불안이 두드러질 수 있으나, 성인에서 과민성은 우울 기분 기준을 대체하지 않음
+2. 흥미 또는 즐거움의 현저한 저하(Anhedonia)
 
 **흔한 증상**
 
@@ -78,18 +78,22 @@
 
 * 신생아 또는 다른 자녀에 대한 관심 상실
 * 엄마로서의 능력에 대한 의심
-* 아기의 건강과 안전에 대한 과도하고 침습적인 걱정
-  * 예) "아기를 떨어뜨리면 어쩌지", "수유가 잘못되면 어쩌지" 등 반복적으로 떠오르는 자아이질적(ego-dystonic) 사고
-  * <mark style="background-color:red;">침습적 사고는 실제 해코지 의도와 다르므로 환자를 과도하게 낙인찍지 않도록 주의하고, 강박증(OCD)과 감별함</mark>
-  * <mark style="background-color:red;">실제 해코지 의도가 있으면 즉각 이송</mark>
+* 아기의 건강·안전에 대한 과도한 걱정 또는 원치 않는 반복적 침습 사고
+  * 예) “아기를 떨어뜨리면 어쩌지” 등 자신의 바람과 달리 반복적으로 떠올라 두려움·고통을 유발하는 자아이질적(ego-dystonic) 사고
 * 부모-영아 유대 형성의 어려움(bonding difficulties)
-  * <mark style="background-color:red;">눈맞춤 감소</mark>, 영아 신호에 대한 반응성 저하, 유대 형성 지연 등으로 나타남
-  * <mark style="background-color:red;">중요한 기능적 결과(functional outcome)이므로 적극 평가</mark>
-* 망상 또는 환각 (산후 정신증 감별 필요)
+  * 눈맞춤 감소, 영아 신호에 대한 반응성 저하, 유대 형성 지연 등으로 나타남
+* 망상 또는 환각
 
 **침습적 사고(Intrusive thoughts) vs 해코지 의도(Infanticidal ideation)**
 
 <table><thead><tr><th width="107">항목</th><th>침습적 사고</th><th>해코지 의도</th></tr></thead><tbody><tr><td>자아 일치성</td><td>대개 자아이질적(ego-dystonic)</td><td>자아동조적(ego-syntonic)이거나 현실검증력 저하 가능</td></tr><tr><td>환자 반응</td><td>사고를 두려워하고 회피하며 도움을 구함</td><td>실행 의도·계획·명령 환청·망상이 있거나 사고로 인한 괴로움이 적을 수 있음</td></tr><tr><td>임상 대응</td><td>의도·계획·정신증 여부를 평가하고 OCD 감별, 교육·CBT 등 치료</td><td>영아 안전 확보 후 즉시 응급 평가; 포괄적 평가 전까지 영아와 단둘이 두지 않음</td></tr></tbody></table>
+
+{% hint style="info" %}
+**자아이질적(ego-dystonic) 사고와 자아동조적(ego-syntonic) 사고**
+
+* 자아이질적 : 자신의 가치·바람과 맞지 않는 생각을 원치 않는데 경험하며 두려워함. 예) “아기를 해치고 싶지 않은데, 계단에서 떨어뜨리는 생각이 자꾸 떠올라 무섭다.”
+* 자아동조적 : 생각을 자신의 믿음·판단과 일치하는 것으로 받아들임. 산후 정신증에서는 “아기를 해치는 것이 오히려 아기를 구하는 길이다”라는 망상적 확신으로 나타날 수 있음.
+{% endhint %}
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
@@ -104,32 +108,24 @@
 
 > ¹⁾_아기를 다치게 할까 봐 두려운 자아이질적 침습적 사고와 구별 필요; 보존된 현실검증력 아래 실제 의도·계획이 없는 자아이질적 침습적 사고만으로 일률적으로 응급이송하지는 않으나, 안전을 확인하고 OCD·우울증을 평가_
 
-{% hint style="info" %}
-**실무 경로** : 산모를 혼자 보내지 않고 보호자가 동행하도록 하며, 포괄적 위험 평가 전까지 영아·다른 자녀와 단둘이 두지 않음. 즉각적 위해 가능성이 있으면 119를 통해 응급실로 이송하고 정신건강의학과 응급·입원 평가를 요청함
-{% endhint %}
-
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
 * <mark style="background-color:red;">**(당일)**</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">자살·자해 사고 또는 EPDS 10번 문항 1점 이상이나 즉각적 위해가 명확하지 않음</mark>
+* <mark style="background-color:red;">**(당일)**</mark> 극도의 무기력으로 영아 돌봄 불가·방치 위험 또는 섭식·수분 섭취 현저한 저하 `중증 우울삽화`
+* <mark style="background-color:red;">**(당일)**</mark> 항우울제 복용 중 수유 영아의 과도한 졸림·수유 불량·체중 증가 불량 <mark style="background-color:red;">`영아 약물 이상반응`</mark>
 * 우울 증상과 함께 초조·과민·수면욕구 감소·사고 비약 동반 [`혼재성 양상`](027_-depression.md#dsm-5-tr-specifiers) `양극성장애`
 * 조증·경조증 과거력 또는 양극성장애·산후 정신증 가족력이 있는 산후 우울 삽화²⁾ [`양극성 우울증`](027_-depression.md#bipolar-screen)
-* <mark style="background-color:red;">**(당일)**</mark> 극도의 무기력으로 영아 돌봄 불가·방치 위험 또는 섭식·수분 섭취 현저한 저하 `중증 우울삽화`
 * 현재 진행 중인 친밀한 파트너 폭력 또는 아동 안전 우려
-* <mark style="background-color:red;">**(당일)**</mark> 항우울제 복용 중 수유 영아의 과도한 졸림·수유 불량·체중 증가 불량 <mark style="background-color:red;">`영아 약물 이상반응`</mark>
 
-> ²⁾_다음 중 1개 이상 해당 시 항우울제 단독 투여 전 양극성장애 배제 필수 : ① 과거 짧은 수면에도 피로 없이 활력이 유지되고 활동성이 증가한 시기(조증·경조증) 경험 ② 산후 수일\~수주 내 급격한 발병 ③ 양극성장애 또는 산후 정신증의 개인력·가족력 ④ 항우울제 시작 후 초조·불면·충동성·혼재성 양상 출현_
-
-{% hint style="info" %}
-**실무 경로** : <mark style="background-color:red;">자살·자해 사고 또는 EPDS 10번 문항 양성은 당일 자살위험 면담으로 의도·계획·수단·보호요인을 확인하여 긴급도를 결정함. 수유 영아의 이상은 당일 소아청소년과 평가를 의뢰함.</mark> 각 항목의 위험도에 따라 당일 평가를 우선하며, 즉시 위해 가능성 또는 당일 평가를 확보할 수 없는 경우 응급실로 의뢰함
-{% endhint %}
+> ²⁾_다음 중 1개 이상 해당 시 항우울제 단독 투여 전 양극성장애 배제 필수 : ① 과거 짧은 수면에도 피로 없이 활력이 유지되고 활동성이 증가한 시기(조증·경조증) 경험, ② 산후 수일\~수주 내 급격한 발병, ③ 양극성장애 또는 산후 정신증의 개인력·가족력, ④ 항우울제 시작 후 초조·불면·충동성·혼재성 양상 출현_
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
 * 선별 양성이나 자살·영아 위해·정신증 소견 없음
 * 산후우울기분(Postpartum blues)이 2주 이상 지속
 * 적절한 용량·기간의 치료 후에도 미호전
-* 2회 이상의 적절한 항우울제 치료에도 반응이 불충분한 경우 [`치료저항성 우울증`](027_-depression.md#treatment-resistant-depression-trd)
-* 산후 1년 이내 피로·체중 변화·두근거림 등 갑상선 증상 동반 [`산후갑상선염`](../226_/105_-hypothyroidism.md#postpartum-thyroiditis)
+* 2회 이상의 적절한 항우울제 치료에도 반응이 불충분한 경우
+* 산후 1년 이내 피로·체중 변화·두근거림 등 갑상선 증상 동반
 * 산후우울증·양극성장애·산후 정신증 병력자의 다음 임신 계획
 
 ## <mark style="color:green;">진단</mark>
@@ -142,7 +138,7 @@
 
 ### <mark style="color:orange;">감별</mark>
 
-<table data-search="false"><thead><tr><th width="148">감별 질환</th><th>감별 단서</th></tr></thead><tbody><tr><td>양극성장애</td><td>수면 욕구 감소, 들뜬 기분·과민성, 사고·말·활동 증가, 반복 삽화, 개인력·가족력 → 항우울제 단독 투여 시작 전 확인</td></tr><tr><td>산후 정신증</td><td>급격한 발병, 망상·환각, 심한 혼란·와해, 조증·혼재성 또는 긴장증 → 즉시 응급·입원 평가</td></tr><tr><td>주산기 OCD</td><td>자아이질적 침습 사고, 보존된 현실검증력, 회피·확인 행동 → 실제 의도·계획·정신증과 감별</td></tr><tr><td>출산 관련 PTSD</td><td>외상성 분만·임신 상실 후 재경험, 회피, 과각성, 부정적 인지·기분 변화</td></tr><tr><td>산후 갑상선염</td><td>갑상선중독기(산후 1~4개월) 두근거림·진전·체중 감소, 저하기(산후 4~8개월) 추위 민감·변비·피로; 우울은 주로 저하기와 연관 → 임상적으로 의심되면 TSH ± free T4</td></tr><tr><td>빈혈·철결핍</td><td>산후 출혈, 창백, 호흡곤란, 심한 피로 → CBC ± ferritin</td></tr><tr><td>Sheehan 증후군</td><td>산후 대량출혈 후 수유 불가, 무월경, 심한 피로·저혈압·저나트륨혈증 → 의심 시 내분비 평가</td></tr><tr><td>수면 박탈·기타 의학적 원인</td><td>영아 돌봄과 연동된 수면 분절, 약물·물질사용, 감염·영양결핍 등 → 병력과 진찰에 따라 선택 검사</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="157">감별 질환</th><th>감별 단서</th></tr></thead><tbody><tr><td><strong>양극성장애</strong></td><td>수면 욕구 감소, 들뜬 기분·과민성, 사고·말·활동 증가, 반복 삽화, 개인력·가족력 → 항우울제 단독 투여 시작 전 확인</td></tr><tr><td><strong>산후 정신증</strong></td><td>급격한 발병, 망상·환각, 심한 혼란·와해, 조증·혼재성 또는 긴장증 → 즉시 응급·입원 평가</td></tr><tr><td><strong>주산기 OCD</strong></td><td>자아이질적 침습 사고, 보존된 현실검증력, 회피·확인 행동 → 실제 의도·계획·정신증과 감별</td></tr><tr><td><strong>출산 관련 PTSD</strong></td><td>외상성 분만·임신 상실 후 재경험, 회피, 과각성, 부정적 인지·기분 변화</td></tr><tr><td><strong>산후 갑상선염</strong></td><td>갑상선중독기(산후 1~4개월) 두근거림·진전·체중 감소, 저하기(산후 4~8개월) 추위 민감·변비·피로; 우울은 주로 저하기와 연관 → 임상적으로 의심되면 TSH ± free T4</td></tr><tr><td><strong>빈혈·철결핍</strong></td><td>산후 출혈, 창백, 호흡곤란, 심한 피로 → CBC ± ferritin</td></tr><tr><td><strong>Sheehan 증후군</strong></td><td>산후 대량출혈 후 수유 불가, 무월경, 심한 피로·저혈압·저나트륨혈증 → 의심 시 내분비 평가</td></tr><tr><td><strong>수면 박탈·</strong><br><strong>기타 의학적 원인</strong></td><td>영아 돌봄과 연동된 수면 분절, 약물·물질사용, 감염·영양결핍 등 → 병력과 진찰에 따라 선택 검사</td></tr></tbody></table>
 
 ### <mark style="color:orange;">선별검사</mark>
 
@@ -157,18 +153,19 @@
 * 모자보건법에 따라 보건소 선별 후 고위험군은 정신건강복지센터 또는 난임·임산부 심리상담센터로 연계 가능
 
 {% hint style="info" %}
-EPDS는 주산기 집단에서 널리 검증되었고 불안 관련 증상을 함께 포착하는 장점이 있음. PHQ-9도 실무적으로 사용할 수 있고 검사 특성은 대체로 비슷하므로, 동일한 검증 도구를 반복 사용하여 변화량을 추적하는 것이 중요함
+EPDS는 주산기 집단에서 널리 검증되었고 불안 관련 증상을 함께 포착하는 장점이 있음. PHQ-9도 실무적으로 사용할 수 있고 검사 특성은 대체로 비슷하므로, 동일한 검증 도구를 반복 사용하여 변화를 추적하는 것이 중요함
 {% endhint %}
 
 #### <mark style="color:$primary;">에든버러 산후우울증 척도 (Edinburgh Postnatal Depression Scale, EPDS)</mark>
 
-* <mark style="background-color:red;">10문항 자기보고식 척도</mark>
+* [10문항 자기보고식 척도](https://ourbaby.seoul.kr/program/universal?utm_source=chatgpt.com)
 * 최근 7일의 상태를 평가; 임신 중 및 출산 후 첫 1년 동안 반복 적용 가능
-* 각 문항의 응답 문구와 채점 방향이 서로 다르므로 검증된 공식 한국어판 전체 양식을 그대로 사용함; 공통 응답 열로 재구성하거나 임의 번역하지 않음
-* 절단점 ≥13점을 흔히 사용함(<mark style="background-color:red;">한국판 검증 연구에서는 9/10점, 즉 ≥10점을 절단점으로 제안함</mark> <mark style="color:$info;">\[신경정신의학 2008]</mark>)
-  * 절단점 이상은 선별 양성이며 진단 면담이 필요함; 총점만으로 진단하거나 중증도를 확정하지 않음
-  * 국제 개별 환자 자료 메타분석에서는 ≥11점이 민감도와 특이도의 균형이 가장 좋았음 <mark style="color:$info;">\[BMJ 2020]</mark>
-* 10번 자해 문항이 1점 이상이면 총점과 무관하게 즉시 자살위험을 면담하고 계획·의도·수단·보호요인에 따라 긴급도를 결정함
+* 선별 기준
+  * 국제 개별 환자 자료 메타분석에서는 ≥11점에서 민감도와 특이도의 균형이 가장 좋았음 <mark style="color:$info;">\[BMJ 2020]</mark>
+  * 서울아기 건강 첫걸음 사업 사이트에서도 10점 초과(≥11점)를 추가 평가 기준으로 안내함
+  * 한국판 검증 연구에서는 ≥10점을 절단점으로 제안함 <mark style="color:$info;">\[신경정신의학 2008]</mark>
+* 적용 기준 이상이면 선별 양성이며 진단 면담이 필요함; 총점만으로 진단하거나 중증도를 확정하지 않음
+* 10번 자해 문항이 1점 이상이면 총점과 무관하게 즉시 자살위험을 면담하고, 계획·의도·수단·보호요인에 따라 긴급도를 결정함
 
 ### <mark style="color:orange;">검사</mark>
 
@@ -180,34 +177,6 @@ EPDS는 주산기 집단에서 널리 검증되었고 불안 관련 증상을 �
 ***
 
 ```mermaid
-flowchart TD
-    A["선별 양성 또는 임상적 의심"] --> B["<u>진단 면담</u><br/>• 자살·영아 위해·정신증 평가"]
-    B --> Risk["즉각 위험·정신증·조증?"]
-    Risk -- "예" --> C["<u>산모·영아 안전 확보</u><br/>• 응급 이송·입원 평가"]
-    Risk -- "아니오" --> D["<u>자살사고는 당일 위험평가·안전계획</u><br/>• 중증도·수유·과거 반응 확인"]
-    D --> BP["양극성장애 의심?"]
-    BP -- "예" --> K["<u>정신건강의학과 평가</u><br/>• 치료전략 결정"]
-    BP -- "아니오" --> Q["단극성 우울증의 임상적 중증도·기능 손상"]
-    Q -- "경증" --> E["<u>CBT·IPT·지지</u><br/>• 수면·사회적 개입"]
-    Q -- "중등증" --> F["<u>심리치료 또는 항우울제</u><br/>• 필요시 병행"]
-    Q -- "중증 비정신병성" --> G["<u>항우울제+심리치료</u><br/>• 정신건강의학과 협진"]
-    E --> H["<u>초기 1~2주·안정화 후 2~4주 추적</u><br/>• 18~25세·자살위험은 1주 이내"]
-    F --> H
-    G --> H
-    H --> R["증상·기능·안전성 개선?"]
-    R -- "충분" --> J["<u>관해 후 6~12개월 이상 유지</u><br/>• 재발 예방"]
-    R -- "불충분" --> I["<u>순응도·진단·용량·기간 재평가</u><br/>• 전환·병행 또는 전문치료"]
-
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef question fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#ffdddd,stroke:#d32f2f,stroke-width:2px
-    classDef evaluation fill:#f1f8e9,stroke:#9ccc65
-    classDef treatment fill:#e3f2fd,stroke:#64b5f6
-    class A start
-    class Risk,BP,Q,R question
-    class C emergency
-    class B,D,H,I,K evaluation
-    class E,F,G,J treatment
 ```
 
 <p align="center"><strong>주산기/산후 우울증 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : ACOG Clinical Practice Guideline No. 4·5, 2023; USPSTF 2023)</mark></em></p>
@@ -230,7 +199,7 @@ flowchart TD
 
 **KMAP-DD 2025 국내 전문가 합의 설문 결과**
 
-<table><thead><tr><th width="177">임상 상황</th><th>1차 치료</th><th>2차 치료</th></tr></thead><tbody><tr><td>경증~중등증</td><td>항우울제 단독, 항우울제+비정형 항정신병제</td><td>AAP 단독, AD+AD, AD+기분조절제, 기분조절제+AAP, 기분조절제 단독</td></tr><tr><td>정신병적 양상(-) 중증</td><td>항우울제+비정형 항정신병제, 항우울제 단독</td><td>AAP 단독, AD+AD, AD+기분조절제, 기분조절제+AAP, 기분조절제 단독</td></tr><tr><td>정신병적 양상(+) 중증</td><td>항우울제+비정형 항정신병제 (최우선*)<br>비정형 항정신병제 단독</td><td>기분조절제+AAP, AD+기분조절제, AD 단독, AD+AD, 기분조절제 단독</td></tr></tbody></table>
+<table><thead><tr><th width="57"></th><th width="145">임상 상황</th><th>1차 치료</th><th>2차 치료</th></tr></thead><tbody><tr><td colspan="2"><strong>경증~중등증</strong></td><td>항우울제 단독, 항우울제+비정형 항정신병제</td><td>AAP 단독, AD+AD, AD+기분조절제, 기분조절제+AAP, 기분조절제 단독</td></tr><tr><td rowspan="2"><strong>중증</strong></td><td><strong>정신병적 양상(-)</strong></td><td>항우울제+비정형 항정신병제, 항우울제 단독</td><td>AAP 단독, AD+AD, AD+기분조절제, 기분조절제+AAP, 기분조절제 단독</td></tr><tr><td><strong>정신병적 양상(+)</strong></td><td>항우울제+비정형 항정신병제 (최우선*)<br>비정형 항정신병제 단독</td><td>기분조절제+AAP, AD+기분조절제, AD 단독, AD+AD, 기분조절제 단독</td></tr></tbody></table>
 
 > _<mark style="color:$info;">\*최우선(treatment of choice). AD=항우울제, AAP=비정형 항정신병제.</mark>_\
 > _<mark style="color:$info;">국내 전문가 합의 결과이며 RCT 기반의 국제 주산기 지침과 권고 강도가 다를 수 있음.</mark>_
@@ -243,10 +212,10 @@ flowchart TD
 {% hint style="danger" %}
 **임상에서 자주 놓치는 점**
 
-**선별 양성=진단으로 간주** → 반드시 진단 면담·중증도·기능·자살위험 평가\
-**양극성 장애 미감별** → 항우울제 단독 투여 후 조증 전환 또는 혼재성 삽화 유발\
-**자아이질적 침습적 사고=해코지 의도로 간주** → 의도·계획·정신증 여부를 구분하여 낙인과 실제 위험 누락을 모두 방지\
-**수면 부족 미개입** → 중요한 교정 가능 악화 요인, 특히 양극성장애·산후 정신증 위험군에서 수면 보호 필요
+• **선별 양성=진단으로 간주** → 반드시 진단 면담·중증도·기능·자살위험 평가\
+• **양극성 장애 미감별** → 항우울제 단독 투여 후 조증 전환 또는 혼재성 삽화 유발\
+• **자아이질적 침습적 사고=해코지 의도로 간주** → 의도·계획·정신증 여부를 구분하여 낙인과 실제 위험 누락을 모두 방지\
+• **수면 부족 미개입** → 중요한 교정 가능 악화 요인, 특히 양극성장애·산후 정신증 위험군에서 수면 보호 필요
 {% endhint %}
 
 ### <mark style="color:orange;">임신 중 우울증 치료 결정</mark>
