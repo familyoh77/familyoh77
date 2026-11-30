@@ -107,31 +107,31 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 의식 변화, 경련, 수막자극징후, 급성 국소 신경학적 결손 또는 뇌졸중 의심  `중추신경계·뇌졸중`
-* 호흡곤란, 저혈압, 심한 전신독성 또는 폐렴·간염 등 내장 침범 의심  `내장 침범·쇼크`
-* 급격한 시력저하, 심한 안구 통증 또는 급성 망막괴사 의심  `안과 응급`
-* 새로 발생한 사지 근력저하, 보행장애, 척수병증 의심  `운동신경·척수 침범`
-* 천수 대상포진에 요폐, 대소변 장애 또는 회음부 감각저하 동반  `천수 신경계 합병증`
-* 중증 면역저하자에서 파종성·출혈괴사성 병변 또는 빠른 진행  `중증 면역저하`
-* 항바이러스제 복용 중 새 착란·환각·의식저하·경련 또는 뚜렷한 소변량 감소  `약물 신경독성` `급성 신손상` `CNS 감염`
+* 의식 변화, 경련, 수막자극징후, 급성 국소 신경학적 결손 또는 뇌졸중 의심 `중추신경계·뇌졸중`
+* 호흡곤란, 저혈압, 심한 전신독성 또는 폐렴·간염 등 내장 침범 의심 `내장 침범·쇼크`
+* 급격한 시력저하, 심한 안구 통증 또는 급성 망막괴사 의심 `안과 응급`
+* 새로 발생한 사지 근력저하, 보행장애, 척수병증 의심 `운동신경·척수 침범`
+* 천수 대상포진에 요폐, 대소변 장애 또는 회음부 감각저하 동반 `천수 신경계 합병증`
+* 중증 면역저하자에서 파종성·출혈괴사성 병변 또는 빠른 진행 `중증 면역저하`
+* 항바이러스제 복용 중 새 착란·환각·의식저하·경련 또는 뚜렷한 소변량 감소 `약물 신경독성` `급성 신손상` `CNS 감염`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* V1 분포 발진과 안구 통증·충혈·눈부심·시력 변화·각막 이상 또는 Hutchinson sign  `안구 침범 위험`
-* 이개·외이도 수포와 안면마비, 청력저하 또는 현훈  `Ramsay Hunt syndrome`
-* 면역저하자의 대상포진 또는 다분절·파종성 대상포진  `면역저하` `파종성 대상포진`
-* 경구약으로 조절되지 않는 심한 통증, 광범위 발진 또는 출혈괴사성 병변  `중증 통증·발진`
-* 임신 중 중증·파종성 대상포진 또는 산과적 고위험 상태  `임신 고위험`
-* 빠르게 확대되는 홍반·열감과 발열·전신 증상을 동반한 병변  `중증 2차 세균감염`
+* V1 분포 발진과 안구 통증·충혈·눈부심·시력 변화·각막 이상 또는 Hutchinson sign `안구 침범 위험`
+* 이개·외이도 수포와 안면마비, 청력저하 또는 현훈 `Ramsay Hunt syndrome`
+* 면역저하자의 대상포진 또는 다분절·파종성 대상포진 `면역저하` `파종성 대상포진`
+* 경구약으로 조절되지 않는 심한 통증, 광범위 발진 또는 출혈괴사성 병변 `중증 통증·발진`
+* 임신 중 중증·파종성 대상포진 또는 산과적 고위험 상태 `임신 고위험`
+* 빠르게 확대되는 홍반·열감과 발열·전신 증상을 동반한 병변 `중증 2차 세균감염`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* V1 발진만 있고 안구 증상·Hutchinson sign이 없는 경우  `V1 침범`
-* 진단이 불확실하거나 반복 재발하여 HSV 등 감별이 필요한 경우; 생식기·둔부 병변에서 특히 주의  `감별 진단`
-* 발진 초기 3\~5일의 새 수포는 자연 경과일 수 있으나, 치료 중 병변이 계속 확대되거나 발진 발생 7일 이후에도 새 수포가 출현함  `치료 반응 불량`
-* 적절한 치료에도 호전이 없거나 전신 증상 없이 국소 2차 세균감염이 의심됨  `2차 세균감염`
-* 발진 발생 4주 이후에도 중등도 이상의 신경병성 통증이 지속됨  `지속성 통증`
-* 1차 PHN 치료에 반응하지 않거나 약물 부작용으로 치료가 어려움  `PHN 치료 조정`
+* V1 발진만 있고 안구 증상·Hutchinson sign이 없는 경우 `V1 침범`
+* 진단이 불확실하거나 반복 재발하여 HSV 등 감별이 필요한 경우; 생식기·둔부 병변에서 특히 주의 `감별 진단`
+* 발진 초기 3\~5일의 새 수포는 자연 경과일 수 있으나, 치료 중 병변이 계속 확대되거나 발진 발생 7일 이후에도 새 수포가 출현함 `치료 반응 불량`
+* 적절한 치료에도 호전이 없거나 전신 증상 없이 국소 2차 세균감염이 의심됨 `2차 세균감염`
+* 발진 발생 4주 이후에도 중등도 이상의 신경병성 통증이 지속됨 `지속성 통증`
+* 1차 PHN 치료에 반응하지 않거나 약물 부작용으로 치료가 어려움 `PHN 치료 조정`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -181,12 +181,11 @@ flowchart TD
 
 <p align="center"><strong>진단 및 초기 치료 결정 알고리듬</strong></p>
 
-<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : CDC Clinical Overview of Shingles; NHS Ayrshire &amp; Arran, Varicella zoster virus infections)</mark></em></p>
+<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : CDC Clinical Overview of Shingles; NHS Ayrshire &#x26; Arran, Varicella zoster virus infections)</mark></em></p>
 
 ***
 
 ## <mark style="background-color:$warning;">Management</mark>
-
 
 ### <mark style="color:orange;">치료 방침</mark>
 
@@ -223,7 +222,6 @@ flowchart TD
   * 생백신이므로 임신부 및 중증 면역저하자에게 금기
   * Acyclovir·valacyclovir·famciclovir는 생백신의 효과를 낮출 수 있으므로 가능하면 접종 24시간 전부터 접종 후 14일까지 피함; 치료상 필수이면 접종 시기를 조정함(☞ [수두](179_-varicella.md))
   * 조스타박스는 공급이 중단됨
-
 * ZVL 기접종자도 RZV 2회 접종 가능
   * 대한감염학회 2023 : 일반적으로 5년 간격을 고려하되 고령·위험 증가·환자 선호에 따라 앞당길 수 있음; ZVL 후 2개월 이내 RZV 접종은 권고하지 않음
 * 백신 성분 또는 이전 접종에 중증 알레르기 반응이 있었으면 해당 백신 금기
@@ -251,10 +249,9 @@ flowchart TD
 ### <mark style="color:orange;">최신 지견 - 대상포진 백신과 치매 위험</mark>
 
 {% hint style="info" %}
-대상포진 백신 접종과 이후 치매 진단 위험 감소 사이의 연관성이 관찰연구와 자연실험에서 보고되었습니다. Taquet 등은 RZV 접종자를 ZVL 접종자와 비교했고(*Nat Med* 2024;30:2777), Eyting 등은 Wales의 생년월일 기준 접종정책을 이용하여 ZVL의 효과를 평가했습니다(*Nature* 2025;641:438).\
+대상포진 백신 접종과 이후 치매 진단 위험 감소 사이의 연관성이 관찰연구와 자연실험에서 보고되었습니다. Taquet 등은 RZV 접종자를 ZVL 접종자와 비교했고(_Nat Med_ 2024;30:2777), Eyting 등은 Wales의 생년월일 기준 접종정책을 이용하여 ZVL의 효과를 평가했습니다(_Nature_ 2025;641:438).\
 다만 이러한 결과만으로 치매 예방 효과나 기전이 확립된 것은 아니며, 치매 예방을 목적으로 대상포진 백신을 권고하는 공식 지침은 없습니다. 환자 상담 시 참고할 수 있는 최신 근거로만 소개합니다.
 {% endhint %}
-
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
@@ -272,20 +269,20 @@ flowchart TD
 
 <table><thead><tr><th width="170">성분명 [상품명]</th><th width="200">성인 예시 용법</th><th>주요 주의사항</th></tr></thead><tbody><tr><td><strong>acyclovir</strong><br><mark style="color:blue;">[메노바 등]</mark></td><td>800 ㎎ 1일 5회 × 7일<br>(메노바 허가 용법; 취침시간 제외 약 4시간 간격)</td><td>신기능에 따라 감량, 충분한 수분섭취<br>두통, 구역, 신독성·신경독성</td></tr><tr><td><strong>valacyclovir</strong><br><mark style="color:blue;">[발트렉스 등]</mark></td><td>1 g tid × 7일</td><td>신기능에 따라 감량<br>두통, 구역, 복통, 드물게 신경독성</td></tr><tr><td><strong>famciclovir</strong><br><mark style="color:blue;">[팜비어 등]</mark></td><td><strong>허가 용법 : 250 ㎎ tid × 7일</strong></td><td>신기능에 따라 감량<br>해외 문헌의 500 ㎎ tid는 일반 성인 허가 용량과 다름</td></tr><tr><td><strong>IV acyclovir</strong><br><mark style="color:blue;">[에크로바주 등]</mark></td><td>중증·파종성·내장/CNS 감염의 지침 용법 예시 : 10 ㎎/㎏ IV q8h<br>에크로바 허가 용법(VZV 감염) : 정상 면역 5 ㎎/㎏ q8h, 면역저하 10 ㎎/㎏ q8h<br>침범 장기·면역상태에 따라 전문의 결정</td><td>중증 면역저하, 파종성·내장 또는 중증 신경계 합병증<br>신기능에 따라 용량·간격 조절, bolus 투여 금지<br>적절한 수분상태를 유지하고 최소 1시간 이상 점적</td></tr></tbody></table>
 
-* 정상 면역자의 중증·파종성·CNS 감염에 대한 10 ㎎/㎏ q8h는 지침에 근거한 전문진료 용법이며 정상 면역 VZV 허가 용량과 구분함. 비만에서는 실제체중을 일률 적용하지 않고 투여체중·신기능을 약제부와 결정함
+* 정상 면역자의 중증·파종성·CNS 감염에 대한 10 ㎎/㎏ q8h는 지침에 근거한 전문진료 용법이며 정상 면역 VZV 허가 용량과 구분함. 비만에서는 실제체중을 일률 적용하지 않고 투여체중·신기능을 고려해서 결
 * 파종성·내장 침범에서는 IV acyclovir로 시작하고 새 수포 발생이 멎고 임상적으로 호전되면 경구제로 전환할 수 있음; 총 10\~14일을 예로 들 수 있으나 CNS·망막 침범이나 지속성 면역저하에서는 더 긴 치료 등 전문의 결정이 필요함
 * 면역저하자라도 경증 국소 병변이고 경구 투여·면밀한 추적이 가능하면 경구 치료를 선택할 수 있음; 면역저하라는 이유만으로 IV 요법을 일률 적용하지 않음
   * HIV 감염인의 국소 대상포진은 NIH 지침상 7\~10일 치료하며 병변 치유가 느리면 연장을 고려함. 해외 지침의 famciclovir 500 ㎎ tid를 일반 성인 250 ㎎ tid 표와 혼용하지 않으며, 면역저하자의 용량·기간은 협진 하에 결정
 
 #### <mark style="color:$primary;">신기능별 경구 항바이러스제 감량</mark>
 
-<table><thead><tr><th width="135">약제</th><th width="125">CrCl (㎖/min)</th><th>대상포진 성인 용법 예시</th></tr></thead><tbody><tr><td rowspan="3"><strong>acyclovir</strong></td><td>＞25</td><td>800 ㎎ 1일 5회</td></tr><tr><td>10\~25</td><td>800 ㎎ q8h</td></tr><tr><td>＜10</td><td>800 ㎎ q12h</td></tr><tr><td rowspan="4"><strong>valacyclovir</strong></td><td>≥50</td><td>1 g q8h</td></tr><tr><td>30 이상 50 미만</td><td>1 g q12h</td></tr><tr><td>10 이상 30 미만</td><td>1 g q24h</td></tr><tr><td>＜10</td><td>500 ㎎ q24h</td></tr><tr><td rowspan="4"><strong>famciclovir</strong><br>(허가 용법)</td><td>≥60</td><td>250 ㎎ tid</td></tr><tr><td>30\~59</td><td>250 ㎎ bid</td></tr><tr><td>10\~29</td><td>250 ㎎ qd</td></tr><tr><td>＜10, 비투석</td><td>허가사항에 명확한 별도 기준이 없어 제품설명서·약제부 확인 후 개별 결정</td></tr></tbody></table>
+<table><thead><tr><th width="135">약제</th><th width="125">CrCl (㎖/min)</th><th>대상포진 성인 용법 예시</th></tr></thead><tbody><tr><td rowspan="3"><strong>acyclovir</strong></td><td>＞25</td><td>800 ㎎ 1일 5회</td></tr><tr><td>10\~25</td><td>800 ㎎ q8h</td></tr><tr><td>＜10</td><td>800 ㎎ q12h</td></tr><tr><td rowspan="4"><strong>valacyclovir</strong></td><td>≥50</td><td>1 g q8h</td></tr><tr><td>30 이상 50 미만</td><td>1 g q12h</td></tr><tr><td>10 이상 30 미만</td><td>1 g q24h</td></tr><tr><td>＜10</td><td>500 ㎎ q24h</td></tr><tr><td rowspan="4"><strong>famciclovir</strong><br>(허가 용법)</td><td>≥60</td><td>250 ㎎ tid</td></tr><tr><td>30\~59</td><td>250 ㎎ bid</td></tr><tr><td>10\~29</td><td>250 ㎎ qd</td></tr><tr><td>＜10, 비투석</td><td>허가사항에 명확한 별도 기준이 없어 제품설명서 확인 후 개별 결정</td></tr></tbody></table>
 
 * 혈액투석 환자는 valacyclovir를 투석 후 투여함
 * Famciclovir는 투석 간격을 고려하여 48시간마다 투여하며, 대상포진 권장용량은 투석 직후 250 ㎎임
 * 치료 시작 전과 필요시 치료 중 CrCl·수분상태를 확인함. 특히 고령·탈수·기존 신장질환·신독성 약물 병용 시 주의하며, 혼돈·환각·떨림·의식저하가 나타나면 약물 축적을 즉시 평가함
 * 약제 감량은 제품별 CrCl 기준을 따르며 검사실 eGFR과 동일한 수치로 간주하지 않음; famciclovir 제품설명서는 청소율 단위를 ㎖/min/1.73 ㎡로 표기하면서 Cockcroft–Gault 계산식을 제시하므로 제품 원문과 환자 체격을 함께 확인
-* 위 표는 성인 대상포진 용법에 한정한 요약이며, 고령·급성 신손상·신기능 변동 또는 투석 환자에서는 제품설명서와 약제부 확인이 필요
+* 위 표는 성인 대상포진 용법에 한정한 요약이며, 고령·급성 신손상·신기능 변동 또는 투석 환자에서는 제품설명서 확인이 필요
 
 {% hint style="danger" %}
 **⚠️ Brivudine 안전성 경고**\
@@ -343,7 +340,7 @@ brivudine 종료 후 최소 4주가 지난 뒤 fluoropyrimidine 또는 flucytosi
 
 ### <mark style="color:orange;">2차 세균감염</mark>
 
-* 홍반·열감·압통이 확대되거나 화농성 분비물, 악취, 발열이 새로 발생하면 *Staphylococcus aureus* 및 *Streptococcus pyogenes* 감염을 평가
+* 홍반·열감·압통이 확대되거나 화농성 분비물, 악취, 발열이 새로 발생하면 _Staphylococcus aureus_ 및 _Streptococcus pyogenes_ 감염을 평가
 * 단순 가피·혼탁한 수포만으로 세균감염으로 판단하지 않음(☞ [피부감염](165_-skin-and-soft-tissue-infection.md))
 
 ### <mark style="color:orange;">대상포진후신경통(PHN) 약물치료</mark>
@@ -369,7 +366,7 @@ brivudine 종료 후 최소 4주가 지난 뒤 fluoropyrimidine 또는 flucytosi
 
 * Gabapentin 표는 허가사항의 일반 신장애 용량표이며, 시작용량을 뜻하지 않음. 같은 허가사항의 신경병증성 통증 항목은 정상 신기능 성인에서 최대 3,600 ㎎/day를 별도로 명시함; 통상 900\~1,800 ㎎/day부터 반응·내약성을 평가함. 고령·쇠약 환자는 더 낮게 시작하고 서서히 증량함
 * 뉴론틴 표는 1일 총량의 tid 분할을 기본으로 하며, 평균 150 ㎎/day는 100 ㎎ tid 격일 투여를 뜻함. 150 ㎎을 매일 한 번 복용하는 용법으로 바꾸어 읽지 않음
-* Gabapentin 혈액투석 : 뉴론틴 허가 예시는 초회 300\~400 ㎎, 이후 4시간 투석 직후 200\~300 ㎎이며 비투석일에는 투여하지 않음. Pregabalin은 신기능별 유지용량 외에 투석 후 보충용량을 적용함. 잔여 신기능·투석 조건에 따른 최종 용량은 약제부·전문의와 결정함
+* Gabapentin 혈액투석 : 뉴론틴 허가 예시는 초회 300\~400 ㎎, 이후 4시간 투석 직후 200\~300 ㎎이며 비투석일에는 투여하지 않음. Pregabalin은 신기능별 유지용량 외에 투석 후 보충용량을 적용함. 잔여 신기능·투석 조건에 따른 최종 용량은 해당전문의와 결정함
 * Pregabalin 행은 신장애 표의 시작·최대용량과 분할횟수를 표시함. 본문의 일반 성인 말초 신경병증성 통증 예시는 기본 용법인 bid로 통일함; 혈액투석 후에는 신장애 표의 단회 보충용량 25\~100 ㎎ 범위에서 유지용량·투석 조건에 맞추어 결정함. <mark style="color:$info;">\[뉴론틴·리리카 허가사항]</mark>
 
 {% hint style="info" %}
@@ -389,7 +386,6 @@ brivudine 종료 후 최소 4주가 지난 뒤 fluoropyrimidine 또는 flucytosi
   * 약물치료에 박동성 고주파술(pulsed radiofrequency)을 추가 : 강한 권고, 근거수준 낮음
   * 신경차단·박동성 고주파술 등에도 불응하면 척수자극술을 전문의가 선별적으로 고려(조건부 권고, 근거수준 중등도). 근거시험은 주로 1\~2주 단기 자극이므로 영구 삽입술의 장기효과로 그대로 해석하지 않음
 * 시술은 출혈·감염·신경손상 및 흉부 시술의 기흉 위험, 항응고제 복용 여부와 환자 선호를 평가하여 결정 <mark style="color:$info;">\[Korean J Pain 2026]</mark>
-
 
 ***
 
@@ -504,7 +500,6 @@ brivudine 종료 후 최소 4주가 지난 뒤 fluoropyrimidine 또는 flucytosi
 * [Yoon JG, et al. Herpes Zoster Reactivation After mRNA and Adenovirus-Vectored Coronavirus Disease 2019 Vaccination](https://doi.org/10.1093/infdis/jiad297). J Infect Dis. 2023;228:1326–1335
 * [Taquet M, et al. The recombinant shingles vaccine is associated with lower risk of dementia](https://doi.org/10.1038/s41591-024-03201-5). Nat Med. 2024;30:2777–2781
 * [Eyting M, et al. A natural experiment on the effect of herpes zoster vaccination on dementia](https://doi.org/10.1038/s41586-025-08800-x). Nature. 2025;641:438–446
-
 * [EMA. Brivudine safety communication](https://www.ema.europa.eu/en/medicines/dhpc/brivudine) - fluoropyrimidine·flucytosine 병용 금기 및 4주 간격
 * [Werner RN, et al. European consensus-based S2k guideline, Part 1: Diagnosis](https://doi.org/10.1111/jdv.13995) - 면역저하·HIV 평가와 일률적인 잠재암 검사 비권고
 * [RCOG. Chickenpox and pregnancy](https://www.rcog.org.uk/for-the-public/browse-our-patient-information/chickenpox-and-pregnancy/) - 임신 중 국소 대상포진과 초감염 수두 구분
@@ -513,7 +508,7 @@ brivudine 종료 후 최소 4주가 지난 뒤 fluoropyrimidine 또는 flucytosi
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
 * [건강보험심사평가원](https://www.hira.or.kr/) - Lidocaine 패취제(고시 제2016-31호), Pregabalin 일반형 경구제(고시 제2019-191호) 등
-* KCD9_251216(6).xlsx - 저장된 KCD-9 상병분류기호(전체·완전코드) 실물 대조
+* KCD9\_251216(6).xlsx - 저장된 KCD-9 상병분류기호(전체·완전코드) 실물 대조
 
 ***
 

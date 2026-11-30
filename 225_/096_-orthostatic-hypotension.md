@@ -1,4 +1,4 @@
-# 기립성 저혈압 Orthostatic Hypotension, OH
+# 기립성 저혈압 Orthostatic Hypotension
 
 ## <mark style="color:green;">일반 사항</mark>
 
@@ -85,25 +85,25 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 실신·전실신에 흉통·호흡곤란 또는 급성 허혈성 심전도 변화 동반 → 응급 평가·이송  `급성 관상동맥증후군·폐색전증`
-* 운동 중 또는 누운 자세에서 실신, 실신 직전 갑작스러운 심계항진, 중증 구조적 심질환과 실신 동반 → 심장성 원인에 대한 응급 평가  `심장성 실신`
-* 실신 후 의식 회복 지연, 지속적인 국소 신경학적 이상 또는 지속적 경련 → 응급 평가·이송  `뇌졸중·발작`
-* 급성 출혈·심한 탈수·감염과 함께 저혈압·말초관류 저하 등 쇼크 소견 → 원인 평가와 소생술, 응급 이송  `출혈성·저혈량성·패혈성 쇼크`
-* 실신과 연관된 고도 방실차단·중증 서맥·심실성 부정맥, 또는 심한 두통·흉통·호흡곤란·신경학적 이상을 동반한 혈압 상승 → 응급 평가·이송  `위험 부정맥·고혈압 응급증`
+* 실신·전실신에 흉통·호흡곤란 또는 급성 허혈성 심전도 변화 동반 → 응급 평가·이송 `급성 관상동맥증후군·폐색전증`
+* 운동 중 또는 누운 자세에서 실신, 실신 직전 갑작스러운 심계항진, 중증 구조적 심질환과 실신 동반 → 심장성 원인에 대한 응급 평가 `심장성 실신`
+* 실신 후 의식 회복 지연, 지속적인 국소 신경학적 이상 또는 지속적 경련 → 응급 평가·이송 `뇌졸중·발작`
+* 급성 출혈·심한 탈수·감염과 함께 저혈압·말초관류 저하 등 쇼크 소견 → 원인 평가와 소생술, 응급 이송 `출혈성·저혈량성·패혈성 쇼크`
+* 실신과 연관된 고도 방실차단·중증 서맥·심실성 부정맥, 또는 심한 두통·흉통·호흡곤란·신경학적 이상을 동반한 혈압 상승 → 응급 평가·이송 `위험 부정맥·고혈압 응급증`
 
-<mark style="color:$warning;">**당일~수일 내 평가**</mark>
+<mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* 항고혈압제·α1-차단제·이뇨제 시작 또는 증량 후 반복 실신·낙상 → 당일 약물·체액 상태 평가  `약물 관련 OH`
-* 새로 확인된 QT 연장·전도 장애 또는 설명되지 않는 반복 실신이 있으나 현재 안정적임 → 당일 심전도·심장성 원인 평가  `부정맥 의심`
-* 앙와위 SBP ≥180 또는 DBP ≥110 ㎜Hg가 반복되나 급성 장기손상 증상은 없음 → 당일 승압제·야간 혈압·치료 조정 평가  `중증 앙와위 고혈압`
-* 빠르게 진행하는 OH에 요저류·심한 위장관 운동장애·광범위 발한 이상 등 새 자율신경 증상 동반 → 수일 내 전문 평가  `진행성 자율신경부전`
+* 항고혈압제·α1-차단제·이뇨제 시작 또는 증량 후 반복 실신·낙상 → 당일 약물·체액 상태 평가 `약물 관련 OH`
+* 새로 확인된 QT 연장·전도 장애 또는 설명되지 않는 반복 실신이 있으나 현재 안정적임 → 당일 심전도·심장성 원인 평가 `부정맥 의심`
+* 앙와위 SBP ≥180 또는 DBP ≥110 ㎜Hg가 반복되나 급성 장기손상 증상은 없음 → 당일 승압제·야간 혈압·치료 조정 평가 `중증 앙와위 고혈압`
+* 빠르게 진행하는 OH에 요저류·심한 위장관 운동장애·광범위 발한 이상 등 새 자율신경 증상 동반 → 수일 내 전문 평가 `진행성 자율신경부전`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 비약물 치료와 유발 약물 조정에도 증상 지속 → 원인·치료 재평가; 반복 실신·낙상이 있으면 위 긴급도에 따라 평가  `지속성 OH`
-* 파킨슨 증상·소뇌 실조·감각 이상·배뇨 장애 동반 → 신경학적·자율신경 평가  `신경퇴행성 질환·말초신경병증`
-* 젊은 환자에서 원인 불명의 지속성 OH → 초기형 OH·POTS·내분비질환 등 감별  `이차성 OH`
-* 당뇨병 환자에서 nOH 의심 → 자율신경 기능과 당뇨병 관리 평가  `당뇨병성 자율신경병증`
+* 비약물 치료와 유발 약물 조정에도 증상 지속 → 원인·치료 재평가; 반복 실신·낙상이 있으면 위 긴급도에 따라 평가 `지속성 OH`
+* 파킨슨 증상·소뇌 실조·감각 이상·배뇨 장애 동반 → 신경학적·자율신경 평가 `신경퇴행성 질환·말초신경병증`
+* 젊은 환자에서 원인 불명의 지속성 OH → 초기형 OH·POTS·내분비질환 등 감별 `이차성 OH`
+* 당뇨병 환자에서 nOH 의심 → 자율신경 기능과 당뇨병 관리 평가 `당뇨병성 자율신경병증`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -202,7 +202,7 @@ nOH·nSH·국내 허가 및 금기 반영
 
 <p align="center"><strong>기립성 저혈압 진단 및 관리 알고리듬</strong></p>
 
-<mark style="color:$info;">Lancet Neurol 2022·AHA 2024 등을 바탕으로 저자 재구성. 당일~수일 내 평가 항목은 본문의 긴급도를 적용함.</mark>
+<mark style="color:$info;">Lancet Neurol 2022·AHA 2024 등을 바탕으로 저자 재구성. 당일\~수일 내 평가 항목은 본문의 긴급도를 적용함.</mark>
 
 ***
 
@@ -220,7 +220,7 @@ nOH·nSH·국내 허가 및 금기 반영
 ### <mark style="color:orange;">Supine Hypertension 관리 (nOH 환자)</mark>
 
 * nOH 환자의 약 50%에서 동반
-* OH 치료와 상충되므로 개별화된 접근 필요; 아래 혈압 범주는 nSH의 중증도 분류이며, 약물 개시의 절대 기준은 아님. 특히 160~179/100~109 ㎜Hg에서는 장기손상 위험과 기립 시 혈압 하강 정도를 함께 판단함
+* OH 치료와 상충되므로 개별화된 접근 필요; 아래 혈압 범주는 nSH의 중증도 분류이며, 약물 개시의 절대 기준은 아님. 특히 160~~179/100~~109 ㎜Hg에서는 장기손상 위험과 기립 시 혈압 하강 정도를 함께 판단함
 * 낮에는 장시간 편평하게 눕는 것을 피하고 승압제 투여 시간·필요성을 재검토함
 * 24시간 활동혈압 모니터링(ABPM)으로 야간 혈압 패턴을 평가하면 치료 조정에 유용
 
@@ -264,7 +264,6 @@ nOH·nSH·국내 허가 및 금기 반영
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
 * 아래 용법은 성인 기준임
-
 * 원인 교정·비약물 치료에도 일상 기능을 제한하는 증상 또는 반복 실신·낙상이 있는 경우 고려함. 무증상 혈압 하강 수치만으로 승압제를 시작하지 않으며, 단일 약제를 낮은 용량부터 조정함
 * 국제 문헌에서 nOH의 주요 약제는 Midodrine·Droxidopa임. 국내에서는 Midodrine의 허가·금기를 따르고, Droxidopa는 긴급도입 공급 범위·용법을 구분함. Fludrocortisone은 선별 환자의 후순위·보조요법임
 * 2025년 CONFORM-OH는 13명만 무작위 배정된 내부 예비시험 단계에서 종료되어 약제 간 우열이나 장기 예후 효과를 확정하지 못함 <mark style="color:$info;">\[Pilot Feasibility Stud 2025]</mark>
@@ -277,13 +276,13 @@ nOH·nSH·국내 허가 및 금기 반영
 * 국내 허가사항상 금기 : 고혈압, 심한 심질환, 급성 신장염, 갑상선기능항진증, 갈색세포종, 폐쇄각 녹내장, 혈관경련·혈관폐색, 배뇨장애(특히 전립선종), 빈맥성 부정맥
 * 신중 투여 : 심한 신장애, 부정맥; 신 기능·배뇨 및 앙와위·기립혈압 확인
 * 국제 nOH 문헌에는 nSH 동반 시 전문적으로 용량·시각을 조절한 사용이 제시되나, 국내의 고혈압 금기와 구분하며 nSH 환자의 일반 외래 처방으로 적용하지 않음
-* 국내 허가사항 용법 : 성인 1회 2.5 ㎎(2.5 ㎎정 1정), 1일 2\~3회 경구투여; 연령·증상에 따라 증감함. 장기치료 시 최소 유효량 사용. 누운 자세 고혈압 위험을 줄이기 위해 늦어도 취침 4시간 전 복용을 마치며, 복용 후 약효가 지속되는 동안 장시간 편평하게 눕지 않음 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A3180A0335" title="약학정보원: 미드론정" data-kpic-body="1">미드론</a>]</mark>
+* 국내 허가사항 용법 : 성인 1회 2.5 ㎎(2.5 ㎎정 1정), 1일 2\~3회 경구투여; 연령·증상에 따라 증감함. 장기치료 시 최소 유효량 사용. 누운 자세 고혈압 위험을 줄이기 위해 늦어도 취침 4시간 전 복용을 마치며, 복용 후 약효가 지속되는 동안 장시간 편평하게 눕지 않음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">미드론</mark>](https://www.health.kr/drug/A11A3180A0335)<mark style="color:blue;">]</mark>
 
 #### <mark style="color:$primary;">Droxidopa</mark>
 
 * 기전 : norepinephrine 전구물질; 국제 문헌에서 증상성 nOH의 주요 치료약으로 사용함
 * **국내 공급** : 한국희귀필수의약품센터의 긴급도입품목 <mark style="color:blue;">\[돕스오디정 100 ㎎]</mark>이 비급여로 공급됨; 대상 질환과 공급 절차는 일반 허가약과 구분함
-* 국내 공급 자료의 대상은 파킨슨병에서 보행동결·기립 시 현기증 개선임 <mark style="color:$info;">\[삼성서울병원 약제부 공급 안내]</mark>. 공급 용법은 **100 ㎎ qd 시작 → 격일로 하루 총량 100 ㎎씩 증량, 최대 900 ㎎/d**로 안내되어 있으며, 실제 도입품의 공급 조건·첨부문서에 맞춰 전문 진료하에 사용함
+* 국내 공급 자료의 대상은 파킨슨병에서 보행동결·기립 시 현기증 개선임. 공급 용법은 **100 ㎎ qd 시작 → 격일로 하루 총량 100 ㎎씩 증량, 최대 900 ㎎/d**로 안내되어 있으며, 실제 도입품의 공급 조건·첨부문서에 맞춰 전문 진료하에 사용함
 * **미국 nOH 허가 용법과 구분** : 100 ㎎ tid 시작, 반응에 따라 증량하여 최대 600 ㎎ tid(1,800 ㎎/d); 마지막 투여는 취침 최소 3시간 전으로 함. 이 용법을 국내 긴급도입품의 용법으로 옮겨 적용하지 않음
 * 앙와위 고혈압, 허혈성 심질환·부정맥·심부전 악화 가능성에 주의함. 미국 허가문서상 2주를 넘는 유효성이 확립되지 않았으므로 지속 효과를 주기적으로 평가함 <mark style="color:$info;">\[DailyMed]</mark>
 
@@ -295,8 +294,7 @@ nOH·nSH·국내 허가 및 금기 반영
   * 시작 전 및 시작·증량 후 초기에 혈중 K·Cr, 앙와위·기립혈압·체중을 확인하고 이후 정기 추적함; 저칼륨혈증은 식이 또는 K 보충을 임의로 시행하지 말고 검사 결과에 따라 조정
   * 급격한 체중 증가, 부종, 호흡곤란은 체액 과다·심부전 악화 가능성이 있으므로 감량 또는 중단을 검토
 * OH 치료 목적에서 심부전 동반 시 사용을 피함 <mark style="color:$info;">\[AHA 2024]</mark>. CKD·저칼륨혈증·supine hypertension에서는 위험을 면밀히 평가. 국내 허가 적응증은 부신피질 기능부전 관련 질환이며 **OH 치료는 허가 적응증 외 사용**
-* 용법 : 일반적으로 0.05\~0.1 ㎎ qd로 시작하여 반응에 따라 최대 0.2 ㎎/d까지 개별화함. 0.2 ㎎/d 초과는 추가 이득 없이 부작용 위험이 증가할 수 있어 권하지 않음; OH에 대한 허가 외 용량임 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11ABBBBB1694" title="약학정보원: 플로리네프정" data-kpic-body="1">플로리네프</a>]</mark>
-
+* 용법 : 일반적으로 0.05\~0.1 ㎎ qd로 시작하여 반응에 따라 최대 0.2 ㎎/d까지 개별화함. 0.2 ㎎/d 초과는 추가 이득 없이 부작용 위험이 증가할 수 있어 권하지 않음; OH에 대한 허가 외 용량임 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">플로리네프</mark>](https://www.health.kr/drug/A11ABBBBB1694)<mark style="color:blue;">]</mark>
 * 보관 : 국내 플로리네프정은 **2\~8℃ 냉장 보관** 제제임; 허가문서상 25℃에서 최대 30일 보관 가능하며, 실온 보관한 약을 다시 냉장하지 않고 30일 경과 후 남은 약은 폐기함
 
 #### <mark style="color:$primary;">Pyridostigmine</mark>
@@ -305,8 +303,7 @@ nOH·nSH·국내 허가 및 금기 반영
 * 특징 : supine hypertension을 상대적으로 덜 악화시키는 것으로 알려져 있어 nOH + 앙와위 고혈압에서 선택적 보조요법으로 고려
 * 부작용 : 콜린성 증상(침·기관지 분비 증가, 발한, 설사·복통, 근경련·섬유성연축, 서맥)
 * 국내 허가사항상 금기 : 기질적 소화기·요로 폐색/협착/경련, 기관지천식·경련성 기관지염, 파킨슨증후군, 갑상선기능항진증 등. 서맥·부정맥·신 기능 저하에서도 주의; Parkinson병 관련 nOH에 일반적인 대안으로 제시하지 않음
-* 국내 허가 적응증은 중증근무력증이며 **OH 치료는 허가 적응증 외 사용**. 연구에서는 30\~60 ㎎ bid\~tid 범위가 사용됨; 국내 <a href="https://www.health.kr/drug/A11A1590B0047" title="약학정보원: 메스티논정" data-kpic-body="1">메스티논</a>은 60 ㎎정으로, 1회 30 ㎎ 투여 시 ½정에 해당 <mark style="color:blue;">\[메스티논]</mark>
-
+* 국내 허가 적응증은 중증근무력증이며 **OH 치료는 허가 적응증 외 사용**. 연구에서는 30\~60 ㎎ bid\~tid 범위가 사용됨; 국내 [메스티논](https://www.health.kr/drug/A11A1590B0047)은 60 ㎎정으로, 1회 30 ㎎ 투여 시 ½정에 해당 <mark style="color:blue;">\[메스티논]</mark>
 * 효과는 제한적이며 잔여 자율신경 기능에 따라 다름; 38명 자료의 후향 분석에서 중증 자율신경부전·nSH 동반군의 효과가 제한적이었으므로 nSH 여부만으로 자동 선택하지 않음 <mark style="color:$info;">\[Hypertension 2025]</mark>
 
 #### <mark style="color:$primary;">Octreotide</mark>
@@ -314,13 +311,12 @@ nOH·nSH·국내 허가 및 금기 반영
 * 기전 : somatostatin analogue → gastrointestinal peptide 분비 억제 → 내장 혈관 확장 억제
 * 생활요법에도 중증 식후 저혈압이 반복되는 자율신경부전 환자에서 전문적으로 고려하며 routine 외래 치료로 사용하지 않음
 * 부작용 : 구역, 복통, 설사, 서맥, 고혈당·저혈당, 담석 및 앙와위 고혈압 악화 가능
-* 국내 허가 적응증은 식후 저혈압이 아니므로 **허가 적응증 외 사용**. 전문 진료하에 주 식사 전 저용량 피하 투여를 고려할 수 있으나, 국내 제제의 허가사항·제형을 확인하여 사용 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11ACCCCC0365" title="약학정보원: 산도스타틴주사0.1mg/mL" data-kpic-body="1">산도스타틴 주</a>]</mark>
+* 국내 허가 적응증은 식후 저혈압이 아니므로 **허가 적응증 외 사용**. 전문 진료하에 주 식사 전 저용량 피하 투여를 고려할 수 있으나, 국내 제제의 허가사항·제형을 확인하여 사용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">산도스타틴 주</mark>](https://www.health.kr/drug/A11ACCCCC0365)<mark style="color:blue;">]</mark>
 * 당뇨병, 특히 당뇨병성 위마비가 있으면 혈당 변동·위장관 부작용 때문에 식후 저혈압 치료제로 일반적으로 권하지 않음. 혈당·맥박·앙와위 혈압을 추적하고 장기 사용 시 담낭 이상을 확인함 <mark style="color:$info;">\[J Neural Transm 2017]</mark>
 
 ### <mark style="color:orange;">기타 약물</mark>
 
 * Acarbose : 생활요법에도 식후 저혈압이 지속되는 선택된 자율신경부전·당뇨병 환자에서 전문적으로 고려 가능; 소규모 시험에서 식후 혈압 하락 감소가 보고됨. 식후 저혈압 치료는 허가 외 사용이며 복부팽만·설사 등 내약성 및 당뇨병 치료와 함께 판단 <mark style="color:$info;">\[Hypertension 2007; J Investig Med 2017]</mark>
-
 * Desmopressin(dDAVP) : OH 치료는 허가 외 사용이며, 저나트륨혈증·수분 저류·앙와위 고혈압 악화 위험 때문에 routine 사용을 권하지 않음. 야간 다뇨가 뚜렷한 일부 환자에서만 전문적으로 검토하며, OH의 수분 증량 교육을 그대로 병행해서는 안 됨
 * Atomoxetine : OH 치료는 허가 외 사용임. 단회 승압 반응과 달리 2024년 40명 무작위 교차시험에서 2주·4주 증상 개선이 위약보다 우월하지 않아 routine 처방을 권하지 않음 <mark style="color:$info;">\[Clin Auton Res 2024]</mark>
 * NSAID, ephedrine/pseudoephedrine, yohimbine, fluoxetine 등은 제한된 연구 또는 부작용 문제로 **routine OH 치료약으로 권하지 않음**
@@ -413,7 +409,7 @@ I95.1 기립성 저혈압 Orthostatic hypotension
 > * 혈액 내 수분과 염분을 늘려 기립 시 혈압을 유지하는 데 도움을 줄 수 있습니다.
 > * 복용 중 **발목·다리 부종, 체중 증가, 두통, 숨참**이 생기면 알려 주세요.
 > * 혈압과 혈중 칼륨·신장기능을 정기적으로 확인하십시오.
-> * 플로리네프은 **2~8℃ 냉장 보관**합니다. 25℃에서 최대 30일까지 둘 수 있으나, 실온 보관을 시작한 날짜를 표시하고 30일 뒤 남은 약은 폐기하십시오. 실온에 둔 약을 다시 냉장하지 말고 보관 방법을 약사와 확인하십시오.
+> * 플로리네프은 **2\~8℃ 냉장 보관**합니다. 25℃에서 최대 30일까지 둘 수 있으나, 실온 보관을 시작한 날짜를 표시하고 30일 뒤 남은 약은 폐기하십시오. 실온에 둔 약을 다시 냉장하지 말고 보관 방법을 약사와 확인하십시오.
 > * 칼륨 보충제나 고칼륨 식품을 임의로 늘리기보다 혈액검사 결과에 따라 의사의 지시에 따르십시오.
 
 > **Pyridostigmine (메스티논)**
@@ -457,7 +453,6 @@ I95.1 기립성 저혈압 Orthostatic hypotension
   * https://doi.org/10.1186/s40814-025-01704-7
 * Eschlböck S, Wenning G, Fanciulli A. Evidence-based treatment of neurogenic orthostatic hypotension and related symptoms. J Neural Transm. 2017;124:1567–1605. - 복부 압박 및 식후 저혈압 치료, Octreotide의 당뇨병 관련 주의
   * https://doi.org/10.1007/s00702-017-1791-y
-
 * Juraschek SP, et al. Orthostatic Hypotension in Adults With Hypertension: A Scientific Statement From the AHA. Hypertension. 2024;81:e16–e30. - 고혈압과 OH 병존, 강압제 조정, 비약물·약물 치료
   * https://doi.org/10.1161/HYP.0000000000000236
 * Wieling W, et al. Diagnosis and treatment of orthostatic hypotension. Lancet Neurol. 2022;21:735–746. - Initial·classical·delayed OH 및 연속 혈압 측정
@@ -467,7 +462,7 @@ I95.1 기립성 저혈압 Orthostatic hypotension
 * Fanciulli A, et al. Consensus statement on the definition of neurogenic supine hypertension in cardiovascular autonomic failure. Clin Auton Res. 2018;28:355–362. - nSH 정의 및 중증도
   * https://doi.org/10.1007/s10286-018-0529-8
 * 대한고혈압학회. 고혈압 진료지침 2026. 제6판 수정본. - 국내 고혈압 환자의 기립혈압 평가와 목표 개별화
-  * https://www.koreanhypertension.org/reference/guide?idno=10446&mode=read
+  * https://www.koreanhypertension.org/reference/guide?idno=10446\&mode=read
 * AHA/ACC et al. 2025 Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults.
   * https://doi.org/10.1161/CIR.0000000000001356
 * McEvoy JW, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45:3912–4018.
@@ -491,10 +486,6 @@ I95.1 기립성 저혈압 Orthostatic hypotension
   * https://www.hira.or.kr
 * 한국희귀필수의약품센터. 긴급도입의약품 면세 적용 품목 안내(2026-08-07 기준) - 돕스오디정 포함
   * https://wos.kodc.or.kr/Contents/Popup/popup.asp?rsNum=31
-* 삼성서울병원 약제부. 한국희귀필수의약품센터 공급의약품 코드오픈공지: Droxidopa 100 ㎎(2021-02-10) - 공급 대상·시작 용량·최대 900 ㎎/d
-  * https://www.samsunghospital.com/dept/main/bbsView.do?CID=32496&DP_CODE=PH&MENU_ID=006029&cPage=52
-* 분당서울대학교병원. 비급여항목안내 - 돕스오디정 100 ㎎ 등재(2026-05-01 변경)
-  * https://snubh.org/medical/out/clinic05_2.do?CG_CD=03&cPage=31
 * US FDA / DailyMed. Droxidopa prescribing information. - 미국 nOH 적응증·용법; 국내 일반 처방과 구분
   * https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aa3ce55a-1ea9-4b50-b682-6f25398bcc29
 
@@ -540,11 +531,10 @@ I95.1 기립성 저혈압 Orthostatic hypotension
 
 #### <mark style="color:$primary;">이럴 때는 즉시 병원을 방문하세요</mark>
 
-* 일어서다가 **실신(의식 소실)**이 발생하거나 넘어져 다쳤을 때
+* 일어서다가 \*\*실신(의식 소실)\*\*이 발생하거나 넘어져 다쳤을 때
 * **가슴 통증이나 호흡 곤란**이 함께 생길 때
 * 실신이 운동 중 또는 누워 있는 상태에서 발생했을 때
 * 말이 어눌해지거나 한쪽 팔다리에 힘이 빠지는 등 새로운 신경학적 증상이 있을 때
 * 치료 중에도 반복 실신·낙상이 계속되거나 증상이 빠르게 악화될 때
-
 
 ***

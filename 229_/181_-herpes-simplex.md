@@ -97,28 +97,28 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 의식 변화, 성격 변화, 경련, 국소 신경학적 결손, 심한 두통·경부강직  `HSV 뇌염` `HSV 수막염`
-* 쇼크, 파종성 수포, 급격한 전신 악화, 중증 간염·폐렴  `파종성 HSV`
-* 신생아 및 생후 6주 이내 영아의 수포·발열·저체온·수유 저하·처짐 또는 경련(피부 병변이나 산모의 알려진 HSV 병력이 없는 경우 포함)  `신생아 HSV`
-* Eczema herpeticum에 전신독성, 급속한 진행 또는 광범위 병변이 동반된 경우  `중증 헤르페스습진`
-* 요폐, 중증 탈수 또는 통증·섭취 불가로 수분·경구약을 유지할 수 없는 경우  `요폐` `중증 탈수`
-* 급격하거나 심한 시력저하  `안과 응급`
+* 의식 변화, 성격 변화, 경련, 국소 신경학적 결손, 심한 두통·경부강직 `HSV 뇌염` `HSV 수막염`
+* 쇼크, 파종성 수포, 급격한 전신 악화, 중증 간염·폐렴 `파종성 HSV`
+* 신생아 및 생후 6주 이내 영아의 수포·발열·저체온·수유 저하·처짐 또는 경련(피부 병변이나 산모의 알려진 HSV 병력이 없는 경우 포함) `신생아 HSV`
+* Eczema herpeticum에 전신독성, 급속한 진행 또는 광범위 병변이 동반된 경우 `중증 헤르페스습진`
+* 요폐, 중증 탈수 또는 통증·섭취 불가로 수분·경구약을 유지할 수 없는 경우 `요폐` `중증 탈수`
+* 급격하거나 심한 시력저하 `안과 응급`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* HSV가 의심되는 병변과 함께 안구통, 눈부심, 시력저하, 편측 충혈 또는 각막병변 의심  `안구 헤르페스`
-* 아토피피부염 등 기존 피부질환 부위에 갑자기 확산하는 단형성 수포·천공성 미란(발열 유무와 관계없음)  `헤르페스습진`
-* 중증 면역저하자의 광범위·괴사성·비전형적 또는 지속성 병변  `중증 면역저하`
-* 심한 생식기 통증·배뇨곤란 또는 탈수 위험이 있으나 수분·경구약 복용이 가능한 경우  `중증 생식기 증상`
-* 임신 후반기에 처음 발생한 생식기 HSV, 또는 분만 시점의 생식기 병변·전구 증상  `임신·분만`
-* 적절한 항바이러스 치료 중 빠르게 진행하는 병변 또는 면역저하자의 치료 불응 병변  `치료 실패·내성`
+* HSV가 의심되는 병변과 함께 안구통, 눈부심, 시력저하, 편측 충혈 또는 각막병변 의심 `안구 헤르페스`
+* 아토피피부염 등 기존 피부질환 부위에 갑자기 확산하는 단형성 수포·천공성 미란(발열 유무와 관계없음) `헤르페스습진`
+* 중증 면역저하자의 광범위·괴사성·비전형적 또는 지속성 병변 `중증 면역저하`
+* 심한 생식기 통증·배뇨곤란 또는 탈수 위험이 있으나 수분·경구약 복용이 가능한 경우 `중증 생식기 증상`
+* 임신 후반기에 처음 발생한 생식기 HSV, 또는 분만 시점의 생식기 병변·전구 증상 `임신·분만`
+* 적절한 항바이러스 치료 중 빠르게 진행하는 병변 또는 면역저하자의 치료 불응 병변 `치료 실패·내성`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 첫 임상 발현으로 의심되는 생식기 병변  `첫 임상 발현`
-* 잦은 재발, 삶의 질 저하, 전파 불안 또는 임신 계획이 있는 환자  `억제치료·상담`
-* 2\~3주 이상 낫지 않는 구강·생식기 궤양 또는 비전형 병변  `비치유 궤양` `대체 진단`
-* 진행·전신 증상 없이 치료 후에도 남는 안정된 병변  `치료 반응 불량`
+* 첫 임상 발현으로 의심되는 생식기 병변 `첫 임상 발현`
+* 잦은 재발, 삶의 질 저하, 전파 불안 또는 임신 계획이 있는 환자 `억제치료·상담`
+* 2\~3주 이상 낫지 않는 구강·생식기 궤양 또는 비전형 병변 `비치유 궤양` `대체 진단`
+* 진행·전신 증상 없이 치료 후에도 남는 안정된 병변 `치료 반응 불량`
 
 ***
 
@@ -211,7 +211,6 @@ flowchart TD
 
 ## <mark style="background-color:$warning;">Management</mark>
 
-
 {% hint style="info" %}
 **부위별 우선순위**\
 구강·안면은 탈수·경구섭취 여부, 생식기는 "첫 임상 발현인가 재발인가", 안구는 "당일 안과 의뢰가 필요한가"를 가장 먼저 판단함.
@@ -257,7 +256,7 @@ flowchart TD
 
 * 임상적 이득은 제한적이며 전구기 또는 병변 초기부터 사용해야 함
 * acyclovir 5% cream : 5회/d ×5일, 미치유 시 5일 추가 가능 <mark style="color:blue;">\[바이버]</mark>; 소아의 안전성·유효성은 확립되지 않음
-* penciclovir 1% cream <mark style="color:blue;">\[펜시비어]</mark> : 2026년 2월 생산 중지·코드 불용 공지가 있어 기본 처방 선택지에서 제외함. 기존 허가 용법은 16세 이상, 깨어 있는 동안 q2h ×4일임. <mark style="color:$info;">\[대구파티마병원 약제부 공지 2026-02-19]</mark>
+* penciclovir 1% cream <mark style="color:blue;">\[펜시비어]</mark> : 2026년 2월 생산 중지·코드 불용 공지가 있어 기본 처방 선택지에서 제외함. 기존 허가 용법은 16세 이상, 깨어 있는 동안 q2h ×4일임
 * docosanol 10% cream : 성인 및 12세 이상에서 5회/d(미국 일반의약품 허가 기준, 국내 유통 확인 안 됨)
 * 피부용 cream은 눈·구강 안쪽 등 점막에 바르지 않음; 치은구내염에는 국소 acyclovir의 효과가 입증되지 않음
 
@@ -351,7 +350,7 @@ Acyclovir·valacyclovir·famciclovir는 신장으로 배설되므로 신기능 �
 
 {% hint style="info" %}
 **최신 국외 허가 동향**\
-**Pritelivir [Hovilpri]는 2026년 10월 9일 미국 FDA 허가를 받음.** 허가 대상은 acyclovir, valacyclovir 또는 famciclovir 치료에 불응하는 피부·점막 HSV 감염이 있는 **면역저하 성인**이며, 내성 확인 유무와 관계없이 적용됨. Helicase-primase inhibitor 계열의 경구 약제로, PRIOH-1 무작위 공개 비교시험에서 28일 이내 전체 병변 치유율은 63% 대 34%였음. 정상 면역자의 통상적 구순포진·생식기 재발 치료나 CNS·신생아 HSV에 일반화하지 않음. 미국 허가와 국내 허가·공급은 별개이며 국내 사용 가능 품목을 확인하지 못했으므로 본 챕터의 기본 처방에는 포함하지 않음. <mark style="color:$info;">\[FDA 승인 안내 2026; Asahi Kasei 2026-10-13]</mark>
+**Pritelivir \[Hovilpri]는 2026년 10월 9일 미국 FDA 허가를 받음.** 허가 대상은 acyclovir, valacyclovir 또는 famciclovir 치료에 불응하는 피부·점막 HSV 감염이 있는 **면역저하 성인**이며, 내성 확인 유무와 관계없이 적용됨. Helicase-primase inhibitor 계열의 경구 약제로, PRIOH-1 무작위 공개 비교시험에서 28일 이내 전체 병변 치유율은 63% 대 34%였음. 정상 면역자의 통상적 구순포진·생식기 재발 치료나 CNS·신생아 HSV에 일반화하지 않음. 미국 허가와 국내 허가·공급은 별개이며 국내 사용 가능 품목을 확인하지 못했으므로 본 챕터의 기본 처방에는 포함하지 않음. <mark style="color:$info;">\[FDA 승인 안내 2026; Asahi Kasei 2026-10-13]</mark>
 
 Amenamevir는 일본에서 2017년 대상포진, 2023년 재발성 단순포진의 환자 주도 치료(초기 증상 후 6시간 이내 식후 1,200 ㎎ 1회)로 허가됨. 이는 **일본 허가 용법**이며 국내 기본 처방으로 제시하지 않음. <mark style="color:$info;">\[Maruho 2023]</mark>
 {% endhint %}
@@ -489,7 +488,7 @@ Amenamevir는 일본에서 2017년 대상포진, 2023년 재발성 단순포진�
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* [질병관리청·대한요로생식기감염학회. 성매개감염 진료지침 2023 - 성기단순포진](https://stiguide.kr/성기단순포진-herpes/)
+* [질병관리청·대한요로생식기감염학회. 성매개감염 진료지침 2023 - 성기단순포진](https://stiguide.kr/%EC%84%B1%EA%B8%B0%EB%8B%A8%EC%88%9C%ED%8F%AC%EC%A7%84-herpes/)
 * [유럽 생식기 헤르페스 지침 2024 (2025 출판)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11934026/) - 감별진단·단기 재발치료·상담
 * [ACOG. Practice Bulletin No. 220 - Management of Genital Herpes in Pregnancy (2020, 2026 재확인)](https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/05/management-of-genital-herpes-in-pregnancy)
 * [BASHH/RCOG. HSV in pregnancy and the neonate - 2024 update](https://doi.org/10.1177/09564624241280734) - 임신 후기 첫 감염·분만 계획·억제치료 시작 시점
@@ -512,7 +511,6 @@ Amenamevir는 일본에서 2017년 대상포진, 2023년 재발성 단순포진�
 * [FDA. Pritelivir(Hovilpri) 허가 안내 (2026)](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-drug-treat-lesions-caused-herpes-simplex-virus) - 미국 허가 대상·효과 확인
 * [Asahi Kasei. Hovilpri FDA 승인 발표 (2026-10-13)](https://www.asahi-kasei.com/news/2026/e261013)
 * [Maruho. Amenamevir 재발성 단순포진 일본 허가 (2023)](https://www.maruho.co.jp/english/information/20230224.html)
-* [대구파티마병원 약제부. 펜시비어크림 생산 중지·코드 불용 공지 (2026-02-19)](https://www.fatima.or.kr/main/contents.do?a_num=88924595&b_num=3115&proc_type=view)
 * [DailyMed. Acyclovir injection](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=babdbce2-5cbd-4943-bc38-9ebdd696a77a) - 최소 1시간 주입·신독성 주의
 * 한국표준질병·사인분류 제9차 개정(KCD-9, 2026-01-01 시행) - 질병코드 확인
 

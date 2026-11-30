@@ -165,7 +165,7 @@
 <table><thead><tr><th width="146">Osmotic gap (mOsm/kg)</th><th>임상 해석</th></tr></thead><tbody><tr><td><strong>＜50</strong></td><td>분비성 설사 (secretory) - 금식 중에도 지속 가능</td></tr><tr><td><strong>50~100</strong></td><td>혼합형/indeterminate - 두 기전 공존 가능; 추가 평가 필요</td></tr><tr><td><strong>＞100</strong>*</td><td>삼투압성 설사 (osmotic) - 금식 시 호전 기대</td></tr></tbody></table>
 
 > _\*삼투압성 설사의 gap 기준을 ＞125로 쓰는 문헌도 있음._\
-> _gap 해석 전 검체 확인 : 측정 대변 삼투압(gap이 아님)이 ＜250 mOsm/kg이면 물·희석뇨 오염 검체로 보고 gap을 해석하지 않음_
+> _&#x67;ap 해석 전 검체 확인 : 측정 대변 삼투압(gap이 아님)이 ＜250 mOsm/kg이면 물·희석뇨 오염 검체로 보고 gap을 해석하지 않음_
 
 <mark style="color:cyan;">**분변 칼프로텍틴(fecal calprotectin)**</mark>
 
@@ -356,7 +356,7 @@ Loperamide 단독은 urgency·묽은 변에 효과적이지만, 복통 dominant 
 
 #### <mark style="color:$primary;">5-HT3 receptor antagonists</mark>
 
-* ondansetron : 4 ㎎ qd에서 시작하여 변 형태·빈도에 따라 감량 또는 증량(예: bid) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">조프란자이디스</mark>](https://www.health.kr/drug/A11ABBBBB1538)<mark style="color:blue;">]</mark>&#x20;
+* ondansetron : 4 ㎎ qd에서 시작하여 변 형태·빈도에 따라 감량 또는 증량(예: bid) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">조프란자이디스</mark>](https://www.health.kr/drug/A11ABBBBB1538)<mark style="color:blue;">]</mark>
   * 장 통과시간 지연 → urgency·묽은 변 개선; IBS-D에서 RCT·메타분석 근거가 있으나 복통 개선 근거는 없음 <mark style="color:$info;">\[Gut 2014]</mark> <mark style="color:$info;">\[Aliment Pharmacol Ther 2023]</mark>. (IBS-D에는 허가 외 사용)
   * 기능성 설사의 일률적 1차 약제로 사용하지 않음
   * 변비가 생기면 감량·휴약
@@ -704,10 +704,6 @@ Loperamide 단독은 urgency·묽은 변에 효과적이지만, 복통 dominant 
 [https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100\&brdScnBltNo=4\&brdBltNo=12034](https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100\&brdScnBltNo=4\&brdBltNo=12034)
 
 * <mark style="color:$info;">건강보험심사평가원. Rifaximin 경구제(노르믹스정) 보험인정기준. 고시 제2013-127호(2013.9.1. 시행)</mark>
-
-[https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901\&sno=1\&mtgMtrRegSno=418\&brdScnBltNo=4\&brdBltNo=\&isPopupYn=Y](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901\&sno=1\&mtgMtrRegSno=418\&brdScnBltNo=4\&brdBltNo=\&isPopupYn=Y)
-
-* <mark style="color:$info;">전남대학교병원 약제부. 에픽 콜레스티라민 현탁용 산 4g 처방가능 알림(2026.5.15.부터). 2026.5.6. - 한국희귀필수의약품센터 공급 제품의 병원 처방 확인</mark>
 
 [https://www.cnuh.com/pharm/board/B0150.cs?act=read\&articleId=48081\&m=\&pageIndex=1\&pageUnit=15\&searchCondition=\&searchEndDt=\&searchKeyword=\&searchStartDt=](https://www.cnuh.com/pharm/board/B0150.cs?act=read\&articleId=48081\&m=\&pageIndex=1\&pageUnit=15\&searchCondition=\&searchEndDt=\&searchKeyword=\&searchStartDt=)
 

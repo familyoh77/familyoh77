@@ -53,7 +53,7 @@
 
 #### <mark style="color:$primary;">Parasitic blepharitis</mark>
 
-* _D. folliculorum_은 주로 속눈썹 모낭, _D. brevis_는 피지샘·meibomian gland와 관련
+* \_D. folliculorum\_은 주로 속눈썹 모낭, \_D. brevis\_는 피지샘·meibomian gland와 관련
 * 속눈썹 뿌리의 collarette(cylindrical dandruff)는 Demodex 안검염의 pathognomonic 임상 소견; 일반적인 scurf·crust와 구분
 * chronic blepharitis 환자에서 높은 빈도로 발견되며, 고령에서 유병률 증가
 
@@ -187,9 +187,9 @@ flowchart TD
 
 * 대상 : 위생 관리에 반응하지 않거나 중등도 이상의 포도알균성 전-안검염; 약제별 허가 용법을 확인하고 1\~2주 후 재평가 (☞ [안과계 약제](037_1-ophthalmic-med.md))
   * 해외 지침에서의 erythromycin·bacitracin 안연고, topical azithromycin은 국내 유통 제품이 없거나 제한적 (✽ 피부용 bacitracin 연고를 눈에 사용하지 않음)
-* ofloxacin 0.3% 점안액 : 1회 1방울 1일 3회 점안 <mark style="color:blue;">[푸가신](https://health.kr/drug/A11A0030A0412)</mark>; 국내 허가 적응증에 안검염 포함. fluoroquinolone 내성 증가를 고려해 단기간 사용하고 반복·장기 사용을 피함 (✽ 1세 미만의 영아에 대한 안전성 및 유효성이 확립되어 있지 않음)
+* ofloxacin 0.3% 점안액 : 1회 1방울 1일 3회 점안 [<mark style="color:blue;">푸가신</mark>](https://health.kr/drug/A11A0030A0412); 국내 허가 적응증에 안검염 포함. fluoroquinolone 내성 증가를 고려해 단기간 사용하고 반복·장기 사용을 피함 (✽ 1세 미만의 영아에 대한 안전성 및 유효성이 확립되어 있지 않음)
 * 국소 각막 침윤·상피 결손은 당일 안과 의뢰, 빠르게 진행하는 침윤·궤양·전방축농은 즉시 의뢰 (✽단순 안검염 처방으로 경험적 치료를 하지 않음)
-* 복합제 : polymyxin-B/neomycin + dexamethasone 안연고 <mark style="color:blue;">[포러스안연고](https://www.health.kr/drug/2016110200015)</mark>
+* 복합제 : polymyxin-B/neomycin + dexamethasone 안연고 [<mark style="color:blue;">포러스안연고</mark>](https://www.health.kr/drug/2016110200015)
   * 허가 용법 : 결막낭 내 소량을 1일 3\~4회 도포. 전-안검염의 눈꺼풀 가장자리 직접 도포는 이 제품의 허가 용법과 구분함
   * 스테로이드 복합제이므로 1차 선택으로 사용하지 않음. 위생 관리·항생제 치료에도 염증이 지속되면 진단을 재평가하고 안과 평가 후 필요한 경우 사용
   * 단순포진성 각막염, 진균·마이코박테리아 안감염, 각막 손상·궤양, 본인 또는 가족의 녹내장 병력, 신생아 및 성분 과민증은 포러스안연고의 금기
@@ -201,10 +201,10 @@ flowchart TD
 
 * 대상 : 온찜질·눈꺼풀 위생 등 보존적 치료에도 지속되는 중등도\~중증 MGD 또는 ocular rosacea
   * 단순 포도알균성 전-안검염에는 일상적으로 사용하지 않음
-* doxycycline 50\~100 ㎎/d <mark style="color:blue;">[모노신](https://www.health.kr/drug/A11A1590B0042)</mark> : 국내 안검염/MGD 적응증 미승인(허가 외 사용)이며 용량·기간의 표준화가 부족함
+* doxycycline 50\~100 ㎎/d [<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042) : 국내 안검염/MGD 적응증 미승인(허가 외 사용)이며 용량·기간의 표준화가 부족함
   * 환자별로 용량을 선택하고 4\~6주 후 반응을 평가하여 감량·중단 여부 결정; 50 ㎎/일을 선택할 때에는 100 ㎎ 정제의 분할 적합성 또는 적절한 대체 제형을 확인
-* minocycline <mark style="color:blue;">[미노씬](https://www.health.kr/drug/A11AOOOOO7422)</mark> : 대체제로 고려할 수 있으나 어지럼증·색소침착 및 드문 자가면역 이상에 유의
-* azithromycin 1 g 주 1회 ×3주 <mark style="color:blue;">[지스로맥스](https://www.health.kr/drug/A11AGGGGA5794)</mark> : 중등도\~중증 MGD에서 doxycycline 200 ㎎/d ×6주와 동등한 효과를 보였고 위장관 부작용은 더 적었음(4.4% vs 15.9%) <mark style="color:$info;">\[JAMA Ophthalmol 2023]</mark>
+* minocycline [<mark style="color:blue;">미노씬</mark>](https://www.health.kr/drug/A11AOOOOO7422) : 대체제로 고려할 수 있으나 어지럼증·색소침착 및 드문 자가면역 이상에 유의
+* azithromycin 1 g 주 1회 ×3주 [<mark style="color:blue;">지스로맥스</mark>](https://www.health.kr/drug/A11AGGGGA5794) : 중등도\~중증 MGD에서 doxycycline 200 ㎎/d ×6주와 동등한 효과를 보였고 위장관 부작용은 더 적었음(4.4% vs 15.9%) <mark style="color:$info;">\[JAMA Ophthalmol 2023]</mark>
   * 위약군이 없는 동등성 시험으로, 두 치료 모두 보존적 치료보다 우월한지는 확인되지 않음
   * 심혈관 질환자에서 부정맥 위험이 있으므로 QT 연장·병용약물 확인 <mark style="color:$info;">\[Ophthalmology 2024]</mark>
 * 경구 doxycycline·minocycline·azithromycin의 MGD/안검염 치료는 허가 외 사용임
@@ -216,18 +216,18 @@ flowchart TD
 ### <mark style="color:orange;">국소 항염증제</mark>
 
 * 대상 : 위생 관리와 원인별 치료에도 호전되지 않는 중증 염증 또는 동반 안구 표면 염증; 안과 평가 후 사용
-* 스테로이드 : loteprednol <mark style="color:blue;">[로테프로](https://www.health.kr/drug/2020032300023)</mark>(안검염에 대한 허가 외 사용); HSV·진균·세균성 각막염 등을 배제하고 최저 유효역가·최단기간 사용 (☞ [안과계 약제](037_1-ophthalmic-med.md))
+* 스테로이드 : loteprednol [<mark style="color:blue;">로테프로</mark>](https://www.health.kr/drug/2020032300023)(안검염에 대한 허가 외 사용); HSV·진균·세균성 각막염 등을 배제하고 최저 유효역가·최단기간 사용 (☞ [안과계 약제](037_1-ophthalmic-med.md))
   * 10일 이상 사용 시 안압을 확인하고, 반복 처방 시 수정체·각막 상태도 재평가
   * fluorometholone([오큐메토론](https://www.health.kr/drug/A11ABBBBB0296))은 품목허가사항에 만성 안검염이 금기로 명시되어 있어 이 챕터의 치료 선택지에서 제외
-* calcineurin inhibitor : cyclosporine <mark style="color:blue;">[레스타시스](https://www.health.kr/drug/A11AOOOOO9647)</mark>; 동반 건성각결막염·안구 표면 염증에서 고려하며, 안검염/MGD 자체에 대한 국내 적응증은 아님
+* calcineurin inhibitor : cyclosporine [<mark style="color:blue;">레스타시스</mark>](https://www.health.kr/drug/A11AOOOOO9647); 동반 건성각결막염·안구 표면 염증에서 고려하며, 안검염/MGD 자체에 대한 국내 적응증은 아님
   * [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20170701\&sno=1\&mtgMtrRegSno=0009)은 건성각결막염 관련하여 인정
 * 항생제/스테로이드 복합제는 진단을 재평가하고 각막 침범·헤르페스 등 금기 질환을 배제한 뒤, 감염과 염증을 함께 치료할 필요가 있는 선별 환자에게 안과 평가 후 단기간 사용
 
 ### <mark style="color:orange;">인공 눈물</mark>
 
 * 대상 : 안구건조증 동반 시; 증발성 안구건조에서는 지질 성분을 포함한 제제를 고려할 수 있으나 국내 유통 제품은 제한적임 (☞ [안과계 약제](037_1-ophthalmic-med.md)) (☞ [안구건조증](042_-dry-eye.md))
-* carbomer 제제 <mark style="color:blue;">[리포직](https://www.health.kr/drug/A11AOOOOO3874)</mark> : 점도를 높여 안구 표면 체류시간을 연장하는 겔 제제이며 지질층 보충제로 분류하지 않음
-* hyaluronate <mark style="color:blue;">[히알루드롭](https://www.health.kr/drug/2019102400045)</mark>, CMC 등 수성 보충형은 환자의 눈물막 이상과 증상에 따라 선택·병용
+* carbomer 제제 [<mark style="color:blue;">리포직</mark>](https://www.health.kr/drug/A11AOOOOO3874) : 점도를 높여 안구 표면 체류시간을 연장하는 겔 제제이며 지질층 보충제로 분류하지 않음
+* hyaluronate [<mark style="color:blue;">히알루드롭</mark>](https://www.health.kr/drug/2019102400045), CMC 등 수성 보충형은 환자의 눈물막 이상과 증상에 따라 선택·병용
 * [리프레쉬플러스](https://www.health.kr/drug/A11AHHHHH0268)는 수입 중단 공지가 있어 대체 CMC 제제를 확인하여 선택
 * 콘택트렌즈 착용자 : 무방부제 제형 선택; 증상 악화 시 착용 중단하고 회복 후 재착용
 
@@ -235,7 +235,7 @@ flowchart TD
 
 * lotilaner 0.25% 점안액 : Demodex 안검염 표적치료제(FDA 2023), 양안 각각 1방울 bid(약 12시간 간격) ×6주. 국내 허가·유통 확인 안 됨
   * Demodex 안검염 의심 시 안과 의뢰
-* ivermectin : 200 ㎍/㎏ PO, 1주 후 반복&#x20;
+* ivermectin : 200 ㎍/㎏ PO, 1주 후 반복
   * 일부 연구에서 보고되나 표준 치료로 권고되지 않음; 국내 안검염 적응증 미승인
 * tea tree oil : 안구 주변 사용을 위해 제조된 TTO/terpinen-4-ol 함유 전용 패드·티슈 등 시판 제형을 제품 설명에 따라 보조적으로 고려할 수 있으나, 농도·용법이 표준화되지 않았고 효과 근거도 불확실함
   * 자극·접촉피부염에 유의하며 고농도·원액 또는 임의 희석액을 자가 사용하지 않음
@@ -356,9 +356,9 @@ flowchart TD
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* \[Ophthalmology 2024] [American Academy of Ophthalmology. Blepharitis Preferred Practice Pattern. Ophthalmology. 2024;131(4):P50-P86.](https://www.aaojournal.org/article/S0161-6420%2824%2900008-3/fulltext) - 안검염·MGD 치료 및 전신 약제의 선택적 사용
+* \[Ophthalmology 2024] [American Academy of Ophthalmology. Blepharitis Preferred Practice Pattern. Ophthalmology. 2024;131(4):P50-P86.](https://www.aaojournal.org/article/S0161-6420\(24\)00008-3/fulltext) - 안검염·MGD 치료 및 전신 약제의 선택적 사용
 * \[Am J Ophthalmol 2025] [Jones L, et al. TFOS DEWS III: Management and Therapy. Am J Ophthalmol. 2025;279:289-386.](https://doi.org/10.1016/j.ajo.2025.05.039) - 원인 기전에 따른 건성안·MGD 치료
-* \[JAMA Ophthalmol 2023] [Upaphong P, Tangmonkongvoragul C, Phinyo P. Pulsed Oral Azithromycin vs 6-Week Oral Doxycycline for Moderate to Severe Meibomian Gland Dysfunction: A Randomized Clinical Trial. JAMA Ophthalmol. 2023;141(5):423-429.](https://doi.org/10.1001/jamaophthalmol.2023.0302) - 중등도~중증 MGD에서 두 경구 항생제의 효과·내약성 비교
+* \[JAMA Ophthalmol 2023] [Upaphong P, Tangmonkongvoragul C, Phinyo P. Pulsed Oral Azithromycin vs 6-Week Oral Doxycycline for Moderate to Severe Meibomian Gland Dysfunction: A Randomized Clinical Trial. JAMA Ophthalmol. 2023;141(5):423-429.](https://doi.org/10.1001/jamaophthalmol.2023.0302) - 중등도\~중증 MGD에서 두 경구 항생제의 효과·내약성 비교
 * \[NEJM 2018] [Dry Eye Assessment and Management Study Research Group. n-3 Fatty Acid Supplementation for the Treatment of Dry Eye Disease. N Engl J Med. 2018;378:1681-1690.](https://doi.org/10.1056/NEJMoa1709691) - DREAM trial; 오메가-3 보충의 효과 평가
 * \[JAMA Ophthalmol 2024] [Eom Y, et al. Re-Esterified Triglyceride ω-3 Fatty Acids in Dry Eye Disease With Meibomian Gland Dysfunction: A Randomized Clinical Trial. JAMA Ophthalmol. 2024;142(7):617-624.](https://doi.org/10.1001/jamaophthalmol.2024.1482) - 국내 다기관 무작위시험; 오메가-3 보충의 효과 평가
 * \[J Ocul Pharmacol Ther 2025] [Hong S, et al. A Multicenter, Randomized, Clinical Trial Assessing the Effect of rTG-Omega 3 Supplementation on Meibomian Gland Dysfunction Patients after Cataract Surgery. J Ocul Pharmacol Ther. 2025;41(2):65-74.](https://doi.org/10.1089/jop.2024.0160) - 백내장 수술 후 MGD 환자 대상 국내 다기관시험
@@ -367,11 +367,9 @@ flowchart TD
 
 * [약학정보원. 오큐메토론점안액0.1% 허가사항](https://www.health.kr/drug/A11ABBBBB0296) - 만성 안검염 금기 확인
 * [약학정보원. 미노씬캡슐50 ㎎ 허가사항](https://www.health.kr/drug/A11AOOOOO7422) - 공복 복용 및 금기 확인
-* [건강보험심사평가원. Sodium hyaluronate 외용제 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20241201&mtgMtrRegSno=0005&sno=3) - 내인성 각결막상피장애 인정 범위
-* [삼성서울병원 약제부. 리프레쉬플러스 수입 중단 안내](https://www.samsunghospital.com/dept/main/bbsView.do?CID=35409&DP_CODE=PH&MENU_ID=006029&cPage=11)
+* [건강보험심사평가원. Sodium hyaluronate 외용제 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20241201\&mtgMtrRegSno=0005\&sno=3) - 내인성 각결막상피장애 인정 범위
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인
 * [U.S. Food and Drug Administration. Drugs@FDA - FDA-Approved Drugs.](https://www.accessdata.fda.gov/scripts/cder/daf/) - 국외 허가 약제의 제품별 허가서·처방정보 확인; 국내 허가와 구분
-
 
 ***
 
@@ -424,7 +422,6 @@ flowchart TD
 * **심한 눈의 통증** 또는 강한 눈부심이 동반되는 경우
 * 콘택트렌즈를 끼는 분이 눈 통증·충혈·눈부심을 느끼는 경우: 렌즈를 즉시 제거하고 당일 신속히 안과 진료를 받으십시오. 시력이 갑자기 뚜렷하게 떨어지거나 증상이 빠르게 악화하면 즉시 진료받으십시오.
 * 눈꺼풀·이마에 **물집**이 생기거나 눈꺼풀이 **빠르게 붓고 붉어지는** 경우: 당일 진료받으십시오.
-
 * 아이에게 안검염이 있으면서 눈부심이나 충혈이 심한 경우: 당일 안과 진료를 받으십시오. 시력이 갑자기 떨어지거나 심한 통증이 있으면 즉시 진료받으십시오.
 
 #### <mark style="color:$primary;">이럴 때는 가까운 시일 내에 진료를 받으세요</mark>

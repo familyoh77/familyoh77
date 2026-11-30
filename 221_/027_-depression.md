@@ -125,7 +125,7 @@
 
 ### <mark style="color:orange;">선별검사</mark>
 
-* &#x20;<mark style="color:$info;">\[USPSTF 2023]</mark>
+* <mark style="color:$info;">\[USPSTF 2023]</mark>
 * 대상 : 임신·산후 여성과 고령자를 포함한 모든 성인
   * 양성 시 진단·치료·추적이 가능한 체계와 연계; 선별검사는 임상적 평가를 대신하지 않음
 * 자살 위험 선별 : 무증상 성인의 일률적 자살 위험 선별은 근거가 불충분하지만, 우울 증상이 있으면 자살 위험을 반드시 평가해야 함
@@ -135,7 +135,7 @@
 
 ### <mark style="color:orange;">진단 기준</mark>
 
-* &#x20;<mark style="color:$info;">\[DSM-5-TR]</mark>
+* <mark style="color:$info;">\[DSM-5-TR]</mark>
 
 #### <mark style="color:$primary;">주요우울장애 (Major depressive disorder)</mark>
 
@@ -211,7 +211,7 @@
 
 #### <mark style="color:$primary;">척도별 특징과 선택</mark>
 
-<table data-search="false"><thead><tr><th width="106">척도</th><th width="145">문항·평가 기간</th><th width="182">주 용도·대상</th><th>특징·주의</th></tr></thead><tbody><tr><td><a href="027_-depression.md#phq-2"><strong>PHQ-2</strong></a></td><td>2문항, 최근 2주</td><td>일반 성인의 1차 선별</td><td>우울 기분·흥미 저하 2문항; 양성이면 PHQ-9로 진행</td></tr><tr><td><a href="027_-depression.md#phq-9"><strong>PHQ-9</strong></a></td><td>9문항, 최근 2주</td><td>일반 성인의 선별·중증도 평가·치료 반응 추적</td><td>DSM 진단 기준 9개 증상에 대응; 9번 자살 문항과 기능 곤란도 문항 별도 확인</td></tr><tr><td><a href="027_-depression.md#who-5-well-being-index"><strong>WHO-5</strong></a></td><td>5문항, 최근 2주</td><td>웰빙 저하 선별</td><td>우울 증상을 직접 묻지 않는 긍정 문항으로 구성; 웰빙 척도이며 진단 도구 아님</td></tr><tr><td><a href="027_-depression.md#ces-d"><strong>CES-D</strong></a></td><td>20문항, 최근 1주</td><td>지역사회 자가검진·역학 조사</td><td>일반 인구용으로 개발; 4개 문항 역채점</td></tr><tr><td><a href="027_-depression.md#beck-depression-inventory-bdi"><strong>BDI</strong></a></td><td>21문항, <br>판본별 상이</td><td>우울 증상의 중증도 평가</td><td>BDI-II는 저작권이 있는 정식 한국판 검사지 필요</td></tr><tr><td><a href="027_-depression.md#gds-sf-k"><strong>GDS-SF-K</strong></a></td><td>15문항, 예/아니오</td><td>고령자</td><td>신체 증상 문항을 줄여 신체질환이 많은 노인에서 유리; 응답이 간단함. 인지저하가 뚜렷하면 해석 주의</td></tr><tr><td><a href="028_-postpartum-depression.md#edinburgh-postnatal-depression-scale-epds"><strong>EPDS</strong></a></td><td>10문항, 최근 7일</td><td>임신·산후 여성</td><td>불안 관련 증상도 포착; 10번 자해 문항 별도 확인</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="106">척도</th><th width="145">문항·평가 기간</th><th width="182">주 용도·대상</th><th>특징·주의</th></tr></thead><tbody><tr><td><a href="027_-depression.md#phq-2"><strong>PHQ-2</strong></a></td><td>2문항, 최근 2주</td><td>일반 성인의 1차 선별</td><td>우울 기분·흥미 저하 2문항; 양성이면 PHQ-9로 진행</td></tr><tr><td><a href="027_-depression.md#phq-9"><strong>PHQ-9</strong></a></td><td>9문항, 최근 2주</td><td>일반 성인의 선별·중증도 평가·치료 반응 추적</td><td>DSM 진단 기준 9개 증상에 대응; 9번 자살 문항과 기능 곤란도 문항 별도 확인</td></tr><tr><td><a href="027_-depression.md#who-5-well-being-index"><strong>WHO-5</strong></a></td><td>5문항, 최근 2주</td><td>웰빙 저하 선별</td><td>우울 증상을 직접 묻지 않는 긍정 문항으로 구성; 웰빙 척도이며 진단 도구 아님</td></tr><tr><td><a href="027_-depression.md#ces-d"><strong>CES-D</strong></a></td><td>20문항, 최근 1주</td><td>지역사회 자가검진·역학 조사</td><td>일반 인구용으로 개발; 4개 문항 역채점</td></tr><tr><td><a href="027_-depression.md#beck-depression-inventory-bdi"><strong>BDI</strong></a></td><td>21문항,<br>판본별 상이</td><td>우울 증상의 중증도 평가</td><td>BDI-II는 저작권이 있는 정식 한국판 검사지 필요</td></tr><tr><td><a href="027_-depression.md#gds-sf-k"><strong>GDS-SF-K</strong></a></td><td>15문항, 예/아니오</td><td>고령자</td><td>신체 증상 문항을 줄여 신체질환이 많은 노인에서 유리; 응답이 간단함. 인지저하가 뚜렷하면 해석 주의</td></tr><tr><td><a href="028_-postpartum-depression.md#edinburgh-postnatal-depression-scale-epds"><strong>EPDS</strong></a></td><td>10문항, 최근 7일</td><td>임신·산후 여성</td><td>불안 관련 증상도 포착; 10번 자해 문항 별도 확인</td></tr></tbody></table>
 
 * 일차진료의 기본 흐름 : PHQ-2로 1차 선별 → 양성이거나 임상적으로 의심되면 PHQ-9와 진단 면담
   * 고령자는 GDS-SF-K, 임신·산후 여성은 EPDS를 우선 고려
@@ -233,7 +233,7 @@
 
 * 민감도/특이도 : 성인에서 ≥10점 기준 88%/85% <mark style="color:$info;">\[BMJ 2019]</mark>; 대상군과 진단 면담 방식에 따라 달라질 수 있음
   * cut-off를 ≥15점으로 높이면 민감도↓/특이도↑
-* 질문 : 지난 2주 동안, 아래 나열되는 증상들에 얼마나 자주 시달렸습니까?&#x20;
+* 질문 : 지난 2주 동안, 아래 나열되는 증상들에 얼마나 자주 시달렸습니까?
   1. 일을 하는 것에 대한 흥미나 재미가 거의 없음
   2. 가라앉은 느낌, 우울감 혹은 절망감
   3. 잠들기 어렵거나 자꾸 깨어남, 혹은 너무 많이 잠
@@ -288,11 +288,9 @@
 
 <table data-search="false"><thead><tr><th width="425">문항</th><th align="center">예</th><th align="center">아니오</th></tr></thead><tbody><tr><td>1. 평소 자신의 생활에 만족합니까?</td><td align="center">0</td><td align="center">1</td></tr><tr><td>2.* 활동과 흥미가 많이 저하되었습니까?</td><td align="center">1</td><td align="center">0</td></tr><tr><td>3. 앞날에 대해서 희망적입니까?</td><td align="center">0</td><td align="center">1</td></tr><tr><td>4. 대부분의 시간을 맑은 정신으로 지냅니까?</td><td align="center">0</td><td align="center">1</td></tr><tr><td>5. 대부분의 시간이 행복하다고 느낍니까?</td><td align="center">0</td><td align="center">1</td></tr><tr><td>6. 지금 살아있다는 것이 아름답다고 생각합니까?</td><td align="center">0</td><td align="center">1</td></tr><tr><td>7.* 가끔 낙담하고 우울하다고 느낍니까?</td><td align="center">1</td><td align="center">0</td></tr><tr><td>8.* 지금 자신의 인생이 매우 가치가 없다고 느낍니까?</td><td align="center">1</td><td align="center">0</td></tr><tr><td>9. 인생이 매우 흥미롭다고 느낍니까?</td><td align="center">0</td><td align="center">1</td></tr><tr><td>10. 활력이 충만하다고 느낍니까?</td><td align="center">0</td><td align="center">1</td></tr><tr><td>11.* 사소한 일에 자주 감정의 동요를 느낍니까?</td><td align="center">1</td><td align="center">0</td></tr><tr><td>12.* 자주 울고 싶다고 느낍니까?</td><td align="center">1</td><td align="center">0</td></tr><tr><td>13. 아침에 일어나는 것이 즐겁습니까?</td><td align="center">0</td><td align="center">1</td></tr><tr><td>14. 결정을 내리는 것이 수월합니까?</td><td align="center">0</td><td align="center">1</td></tr><tr><td>15. 당신의 마음은 이전처럼 편안합니까?</td><td align="center">0</td><td align="center">1</td></tr></tbody></table>
 
-<p align="center"><em><mark style="color:$info;">Ref. 기백석. 한국판 노인 우울 척도 단축형의 표준화 예비연구. 신경정신의학 1996;35(2):298-307</mark></em></p>
-
 * 평가 기간 : 지난 1주일
 * 배점 : 2·7·8·11·12번은 ‘예’에 1점, 나머지는 ‘아니오’에 1점; 총 0\~15점
-* 판정 : 8점 이상이면 정신건강의학과 전문의 진료를 권유함. 점수만으로 우울장애를 확진하거나 중증도를 분류하지 않음 <mark style="color:$info;">\[국립정신건강센터]</mark>
+* 판정 : 8점 이상이면 정신건강의학과 전문의 진료를 권유함. 점수만으로 우울장애를 확진하거나 중증도를 분류하지 않음 <mark style="color:$info;">\[</mark>[<mark style="color:$info;">국립정신건강센터</mark>](https://www.ncmh.go.kr/ncmh/board/commonView.do?bn=newsView\&depart=13\&fno=112\&menu_cd=04_01_00_02\&no=2491\&pageIndex=1\&utm_source=chatgpt.com)<mark style="color:$info;">]</mark>
 
 ### <mark style="color:orange;">기타 선별</mark>
 
@@ -502,9 +500,6 @@ class Ref caution
   * 세로토닌 재흡수 억제와 여러 세로토닌 수용체 조절을 함께 하는 multimodal 항우울제; 인지 증상 개선 근거가 일부 RCT에서 보고됨
   * 부작용 : 구역이 흔함
   * 65세 이상은 5 ㎎ qd로 시작하고 10 ㎎/d 이상은 신중히 사용; 강력한 CYP2D6 억제제 병용 시 감량 고려
-
-<a id="agomelatine"></a>
-
 * agomelatine : 25 ㎎ qd 취침 전, 2주 후 반응이 부족하면 50 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아고틴</mark>](https://health.kr/drug/2024122700008)<mark style="color:blue;">]</mark>
   * melatonin MT1/MT2 수용체 작용제·5-HT2C 수용체 길항제
   * 간기능검사 : 시작 전과 약 3·6·12·24주(증량 후 같은 일정 반복). 투여 전 ALT/AST ＞정상 상한의 3배이면 시작하지 않고, 치료 중 3배를 넘으면 중단
@@ -525,7 +520,7 @@ class Ref caution
 ### <mark style="color:orange;">약제 선택</mark>
 
 {% hint style="warning" %}
-**KMAP-DD 2025 치료전략 활용 시 주의** <mark style="color:$info;">\[KMAP-DD 2025]</mark> : 아래의 1·2단계 치료 전략, 임상 아형·고령에서의 선택, 동반 질환·약물 안전성·부작용에 따른 약제 선택은 KMAP-DD 2025 (I)·(II)·(IV)·(V)의 전문가 합의 결과이며 근거기반 권고등급과 동일하지 않음. \
+**KMAP-DD 2025 치료전략 활용 시 주의** <mark style="color:$info;">\[KMAP-DD 2025]</mark> : 아래의 1·2단계 치료 전략, 임상 아형·고령에서의 선택, 동반 질환·약물 안전성·부작용에 따른 약제 선택은 KMAP-DD 2025 (I)·(II)·(IV)·(V)의 전문가 합의 결과이며 근거기반 권고등급과 동일하지 않음.\
 항우울제 다제 병용, 비정형 항정신병제·기분조절제·정신자극제 강화요법은 부작용, 허가 적응증 및 근거수준을 검토하여 정신건강의학과에서 시행하거나 협진함.
 {% endhint %}
 
@@ -624,7 +619,7 @@ class Ref caution
 
 #### <mark style="color:$primary;">임상 표현형(Phenotype)에 따른 항우울제 선택</mark>
 
-<table data-search="false"><thead><tr><th width="166">임상 표현형</th><th width="143">고려 약물</th><th>근거/특징</th></tr></thead><tbody><tr><td><strong>불면 동반</strong> (Insomnia dominant)</td><td>mirtazapine</td><td>진정·졸림과 체중 증가 가능성을 사전 설명. 저용량에서 진정이 두드러질 수 있으나 개인차가 크며 증량 시 반드시 감소한다고 단정하지 않음</td></tr><tr><td><strong>무기력/무쾌감</strong> (Fatigue/Anhedonia dominant)</td><td>bupropion</td><td>도파민/노르에피네프린 작용; 진정과 체중 증가 부담이 상대적으로 낮음</td></tr><tr><td><strong>불안 동반</strong> (Anxiety dominant)</td><td>escitalopram, sertraline</td><td>SSRI 고려; 초기 불안 악화 가능 → 저용량 시작</td></tr><tr><td><strong>만성 통증 동반</strong> <br>(Pain dominant)</td><td>duloxetine</td><td>SNRI; 신경병증성 통증 적응; milnacipran 대안</td></tr><tr><td><strong>체중 증가 우려</strong></td><td>bupropion, fluoxetine</td><td>체중 증가 부담이 상대적으로 낮음<br>(bupropion은 체중 감소 가능)</td></tr><tr><td><strong>성기능 장애 우려</strong></td><td>bupropion, vortioxetine</td><td>SSRI/SNRI보다 성기능 부작용 부담이 상대적으로 낮음</td></tr><tr><td><strong>인지 기능 저하 동반</strong></td><td>vortioxetine</td><td>인지 증상 개선 근거가 있으나 원인 감별과 기능 평가를 병행</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="166">임상 표현형</th><th width="143">고려 약물</th><th>근거/특징</th></tr></thead><tbody><tr><td><strong>불면 동반</strong> (Insomnia dominant)</td><td>mirtazapine</td><td>진정·졸림과 체중 증가 가능성을 사전 설명. 저용량에서 진정이 두드러질 수 있으나 개인차가 크며 증량 시 반드시 감소한다고 단정하지 않음</td></tr><tr><td><strong>무기력/무쾌감</strong> (Fatigue/Anhedonia dominant)</td><td>bupropion</td><td>도파민/노르에피네프린 작용; 진정과 체중 증가 부담이 상대적으로 낮음</td></tr><tr><td><strong>불안 동반</strong> (Anxiety dominant)</td><td>escitalopram, sertraline</td><td>SSRI 고려; 초기 불안 악화 가능 → 저용량 시작</td></tr><tr><td><strong>만성 통증 동반</strong><br>(Pain dominant)</td><td>duloxetine</td><td>SNRI; 신경병증성 통증 적응; milnacipran 대안</td></tr><tr><td><strong>체중 증가 우려</strong></td><td>bupropion, fluoxetine</td><td>체중 증가 부담이 상대적으로 낮음<br>(bupropion은 체중 감소 가능)</td></tr><tr><td><strong>성기능 장애 우려</strong></td><td>bupropion, vortioxetine</td><td>SSRI/SNRI보다 성기능 부작용 부담이 상대적으로 낮음</td></tr><tr><td><strong>인지 기능 저하 동반</strong></td><td>vortioxetine</td><td>인지 증상 개선 근거가 있으나 원인 감별과 기능 평가를 병행</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">동반 질환에 따른 항우울제의 선택</mark>
 
@@ -911,13 +906,12 @@ RCT 메타분석에서 중단 1주 후 평균 증상 수의 차이는 작았고 
 * \[BMJ 2024] [Noetel M, et al. Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials. BMJ. 2024;384:e075847.](https://doi.org/10.1136/bmj-2023-075847) - 운동의 우울증 치료 효과와 연구별 근거 확실성
 * 전겸구, 최상진, 양병창. 통합적 한국판 CES-D 개발. 한국심리학회지: 건강. 2001;6(1):59-76. - 한국판 CES-D 자가검진 도구
 * 기백석. 한국판 노인 우울 척도 단축형의 표준화 예비연구. 신경정신의학. 1996;35(2):298-307. - 한국판 GDS 단축형
-* \[국립정신건강센터] [국립정신건강센터. 「노인 우울증」 안내자료.](https://www.ncmh.go.kr/static/jsp/viewHtmlDownload.jsp?filePath=%2F2018%2F07%2F20180711161738635282_1.pdf\&filename=%EB%85%B8%EC%9D%B8%EC%9A%B0%EC%9A%B8%EC%A6%9D.pdf) - 노인 우울 척도 단축형 문항과 진료 권유 기준
+* \[국립정신건강센터] [국립정신건강센터. 「노인우울증」 안내자료. 2018.](https://www.ncmh.go.kr/ncmh/board/commonView.do?bn=newsView\&depart=13\&fno=112\&menu_cd=04_01_00_02\&no=2491\&pageIndex=1\&utm_source=chatgpt.com) - 노인 우울 척도 단축형 문항·채점 및 진료 권유 기준
 * \[Am J Psychiatry 2000] [Hirschfeld RM, et al. Development and validation of a screening instrument for bipolar spectrum disorder: the Mood Disorder Questionnaire. Am J Psychiatry. 2000;157(11):1873-1875.](https://doi.org/10.1176/appi.ajp.157.11.1873) - MDQ 원개발 연구
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
-* [삼성서울병원 약제부. 듀미록스 50·100 ㎎ 공급 중단 공지. 2022.](https://www.samsunghospital.com/dept/main/bbsView.do?CID=33388\&DP_CODE=PH\&MENU_ID=006029\&cPage=30)
 * [블루케어 제품 정보](https://www.bluekare.kr/) · [마인즈에이아이 제품 개발·허가 현황](https://www.mindsai.co.kr/ko/rnd) - 디지털 중재 제품별 사용 방식 확인
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
 * [건강보험심사평가원. SSRI 등 항우울제 급여기준 관련 질의 및 응답. 고시 제2022-268호 관련 (2022-12-01 시행).](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20221201\&mtgMtrRegSno=0011\&sno=8) - 타 진료과의 우울증상에 대한 반복 처방·의뢰 조건; 개별 약제의 현행 급여 기준은 별도 확인 (확인일 2026-10-11)

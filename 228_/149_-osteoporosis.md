@@ -44,27 +44,27 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 새로 발생한 요통과 함께 하지 위약·감각 저하·배뇨 또는 배변 장애  `척수·마미총 압박`
-* 경미한 외상 후 또는 뚜렷한 외상 없이 발생한 심한 고관절 통증 + 체중 부하 불능 또는 하지 단축·외회전  `대퇴골 골절`
-* 급성 심한 요통 + 발열·전신 상태 악화  `척추 감염`
-* Romosozumab 투여 중 새 흉통·호흡곤란 또는 편측 위약·언어장애  `심근경색·뇌졸중`
-* 골흡수억제제 투여 후 경련·의식 변화·심한 근육 경련·부정맥 증상  `중증 저칼슘혈증`
+* 새로 발생한 요통과 함께 하지 위약·감각 저하·배뇨 또는 배변 장애 `척수·마미총 압박`
+* 경미한 외상 후 또는 뚜렷한 외상 없이 발생한 심한 고관절 통증 + 체중 부하 불능 또는 하지 단축·외회전 `대퇴골 골절`
+* 급성 심한 요통 + 발열·전신 상태 악화 `척추 감염`
+* Romosozumab 투여 중 새 흉통·호흡곤란 또는 편측 위약·언어장애 `심근경색·뇌졸중`
+* 골흡수억제제 투여 후 경련·의식 변화·심한 근육 경련·부정맥 증상 `중증 저칼슘혈증`
 
-<mark style="color:$warning;">**당일~수일 내 평가**</mark>
+<mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* 새로 발생한 급성 요통 + 신장 감소 또는 후만증 진행 **(당일)**  `척추 압박골절`
-* Bisphosphonate·denosumab 투여 중 새 대퇴부·서혜부 통증 **(당일)**  `비정형 대퇴골 골절`
-* Denosumab 다음 주사 일정 경과 또는 중단 예정인데 후속 요법이 없음  `반동성 골소실·척추 골절 위험`
-* 골흡수억제제 사용 중 구강의 노출 뼈·지속되는 누공·치유 지연  `약제관련악골괴사`
+* 새로 발생한 급성 요통 + 신장 감소 또는 후만증 진행 **(당일)** `척추 압박골절`
+* Bisphosphonate·denosumab 투여 중 새 대퇴부·서혜부 통증 **(당일)** `비정형 대퇴골 골절`
+* Denosumab 다음 주사 일정 경과 또는 중단 예정인데 후속 요법이 없음 `반동성 골소실·척추 골절 위험`
+* 골흡수억제제 사용 중 구강의 노출 뼈·지속되는 누공·치유 지연 `약제관련악골괴사`
 
 고관절 골절이 의심되면 체중 부하를 피하고 신속히 영상검사·정형외과 평가를 시행함. 비정형 대퇴골 골절 의심 시 양측 대퇴골 전체 X선을 확인하고, 정상 영상이어도 의심이 지속되면 MRI 등 추가 검사를 시행함. Denosumab 지연 시에는 신속히 투여·전환 계획을 마련하며, 급성 심한 요통이 동반되면 척추 골절을 평가함. 악골괴사 의심 시 치과/구강악안면외과와 협진함.
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 치료 중 새 골절 또는 LSC를 초과하는 골밀도 감소  `순응도·이차성 원인·치료 전략 재평가`
-* Z-score ≤-2.0 또는 젊은 연령의 낮은 골밀도  `이차성 골다공증`
-* 발치·임플란트 등 침습적 치과 시술 예정  `치과 시술·골다공증 치료 계획 조정`
-* 급성 신경학적 징후 없이 지속되는 만성 요통  `척추 질환·기존 골절 후 통증`
+* 치료 중 새 골절 또는 LSC를 초과하는 골밀도 감소 `순응도·이차성 원인·치료 전략 재평가`
+* Z-score ≤-2.0 또는 젊은 연령의 낮은 골밀도 `이차성 골다공증`
+* 발치·임플란트 등 침습적 치과 시술 예정 `치과 시술·골다공증 치료 계획 조정`
+* 급성 신경학적 징후 없이 지속되는 만성 요통 `척추 질환·기존 골절 후 통증`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -92,7 +92,7 @@
 
 * 해석 가능한 L1\~L4의 통합 BMD로 판정하며 각 척추 T-score의 단순 산술평균이나 가장 낮은 단일 척추값을 사용하지 않음; 유효 요추·대퇴경부·total hip 중 가장 낮은 T-score를 진단에 사용함
 * 제외 : 국소 구조적 이상 또는 artifact가 있는 요추(예: 수술 부위 등), 해당 척추의 T-score가 인접 척추와 ＞1.0 차이 나는 경우 등
-* **요추 BMD로 진단하려면 해석 가능한 요추가 최소 2개 필요함**. 1개만 남으면 단일 척추값으로 진단하지 않고 고관절 등 다른 유효 측정부위를 사용함 <mark style="color:$info;">[ISCD 2023]</mark>
+* **요추 BMD로 진단하려면 해석 가능한 요추가 최소 2개 필요함**. 1개만 남으면 단일 척추값으로 진단하지 않고 고관절 등 다른 유효 측정부위를 사용함 <mark style="color:$info;">\[ISCD 2023]</mark>
 
 **T-score**
 
@@ -127,7 +127,7 @@
 
 #### <mark style="color:$primary;">골밀도 선별 검사 대상</mark>
 
-**임상적으로 골밀도 검사를 고려하는 대상** <mark style="color:$info;">[ISCD 2023·대한폐경학회 2024]</mark>
+**임상적으로 골밀도 검사를 고려하는 대상** <mark style="color:$info;">\[ISCD 2023·대한폐경학회 2024]</mark>
 
 1. 무월경·저estrogen 상태, 저체중·섭식장애, 취약 골절 등 이차성 골소실이 의심되는 폐경 전 여성
 2. 골다공증 위험 인자가 있는 폐경 이행기 여성
@@ -150,7 +150,7 @@
 2. ＜65세 폐경 여성 : 1개 이상의 골다공증 위험 인자가 있으면 임상 위험평가도구로 위험도를 평가하고, 골절 위험이 증가되어 있으면 DXA 시행 (Grade B)
 3. 남성 : 선별검사의 이득과 위해를 판단하기에 근거 불충분 (I statement)
 
-* FRAX는 40~90세 범위의 10년 골절 확률 평가 도구이며, 이 범위 밖의 연령을 임의로 대입하거나 소아·젊은 성인의 치료 여부를 이 수치로 결정하지 않음
+* FRAX는 40\~90세 범위의 10년 골절 확률 평가 도구이며, 이 범위 밖의 연령을 임의로 대입하거나 소아·젊은 성인의 치료 여부를 이 수치로 결정하지 않음
 * 10년 골절 확률 : [FRAX](https://frax.shef.ac.uk/FRAX/tool.aspx?country=25)에서 대한민국 모델 선택; 주요 골다공증성 골절은 임상적 척추·고관절·원위 전완·근위 상완골 골절을 포함함
 * BMD 입력 시 **대퇴경부 BMD**를 사용하며 요추·total hip BMD를 대신 넣지 않음. 낙상, 최근·다발 골절, 2형 당뇨병 등은 표준 FRAX에 충분히 반영되지 않으므로 임상적으로 함께 판단함; FRAX 변화 자체를 약제 치료 반응 지표로 사용하지 않음
 
@@ -270,7 +270,7 @@ Ref. 대한골대사학회 2024 치료 전략, Endocrine Society 2019/2020, NOGG
 #### <mark style="color:$primary;">Vit D</mark>
 
 * 골 석회화 촉진, 혈청 칼슘/인산 농도 조절, 골 흡수 억제; 근육/신경 기능에도 관여
-* 혈중 25(OH)D : 과거에는 ＜20 ng/㎖를 결핍, 20\~29 ng/㎖를 부족으로 흔히 분류하였으나, Endocrine Society 2024는 기저질환이 없는 일반 건강 성인의 질병 예방을 위한 보편적 sufficiency/insufficiency cut-off를 제시하지 않음. 골다공증 환자에서는 치료 전 Vit D 결핍 여부를 평가하고 결핍 시 교정하며, 대한골대사학회 입장문은 골다공증 약물 치료 환자 등에서 25(OH)D ≥20 및 ＜50 ng/㎖를 제시하고, 골흡수억제제 사용 중에는 약 30 ng/㎖가 유익할 수 있다고 제안함. 30 ng/㎖를 모든 건강인의 필수 목표치로 적용하지 않음 <mark style="color:$info;">[대한골대사학회 Vit D 입장문 2022]</mark>
+* 혈중 25(OH)D : 과거에는 ＜20 ng/㎖를 결핍, 20\~29 ng/㎖를 부족으로 흔히 분류하였으나, Endocrine Society 2024는 기저질환이 없는 일반 건강 성인의 질병 예방을 위한 보편적 sufficiency/insufficiency cut-off를 제시하지 않음. 골다공증 환자에서는 치료 전 Vit D 결핍 여부를 평가하고 결핍 시 교정하며, 대한골대사학회 입장문은 골다공증 약물 치료 환자 등에서 25(OH)D ≥20 및 ＜50 ng/㎖를 제시하고, 골흡수억제제 사용 중에는 약 30 ng/㎖가 유익할 수 있다고 제안함. 30 ng/㎖를 모든 건강인의 필수 목표치로 적용하지 않음 <mark style="color:$info;">\[대한골대사학회 Vit D 입장문 2022]</mark>
 * VITAL 연구에서는 골다공증·Vit D 결핍을 기준으로 선별하지 않은 중·노년 성인에게 Vit D 2,000 IU/d를 투여해도 골절 감소가 확인되지 않음; 이 결과를 골다공증 환자의 결핍 교정이나 치료제 병용 보충이 불필요하다는 근거로 일반화하지 않음
 * 일반 건강 성인에서 암·자가면역질환 등 골격 외 효과를 목적으로 한 고용량 Vit D 보충을 일률적으로 권고할 만한 근거는 부족함(Endocrine Society 2024)
 
@@ -285,7 +285,7 @@ Ref. 대한골대사학회 2024 치료 전략, Endocrine Society 2019/2020, NOGG
   * 피부 합성은 계절·위도·연령·노출 부위 등에 따라 달라 특정 노출 시간으로 충분한 합성을 보장할 수 없음; Vit D 보충을 위해 과도한 자외선 노출을 권하지 않음
 * ergocalciferol(D2) : 효모와 식물 스테롤인 에르고스테롤로부터 합성
 * calcitriol (1,25-(OH)2D3) : 활성형 Vit D; 경구 0.25 ㎍ 제제 등. 일반적인 cholecalciferol 영양 보충을 대체하는 1차 선택은 아니며 CKD 등 특정 상황에서 사용; 고칼슘혈증·고칼슘뇨 위험 때문에 모니터링 필요
-* alfacalcidol(1-α-(OH)D3) : 간에서 calcitriol로 전환됨; 0.5 ㎍ <mark style="color:blue;">\[[알파본](https://www.health.kr/drug/A11A0350A0322)]</mark>. 활성형 Vit D와 같은 모니터링 주의 필요
+* alfacalcidol(1-α-(OH)D3) : 간에서 calcitriol로 전환됨; 0.5 ㎍ <mark style="color:blue;">\[</mark>[<mark style="color:blue;">알파본</mark>](https://www.health.kr/drug/A11A0350A0322)<mark style="color:blue;">]</mark>. 활성형 Vit D와 같은 모니터링 주의 필요
 * 고용량 간헐적 투여 : 고령 여성에게 **연 1회 500,000 IU를 한 번에 경구 투여**한 RCT에서 낙상·골절 증가가 관찰됨(Sanders 등, JAMA 2010). 이를 '연간 누적 500,000\~600,000 IU 이상이면 위험'이라는 기준으로 바꾸거나 모든 주사 용법의 결과로 일반화하지 않음. 보통 매일 경구 보충을 우선하며, 경구 투여가 어려워 주사제를 고려할 때에는 제제별 허가 용량·간격과 혈중 25(OH)D·칼슘을 확인함
 
 #### <mark style="color:$primary;">칼슘 & Vit D 보충제</mark>
@@ -317,7 +317,7 @@ Ref. 각 제품설명서. 보충량은 식사·다른 복합제의 Ca/Vit D까�
 
 #### <mark style="color:$primary;">Glucocorticoid 유발 골다공증, GIOP</mark>
 
-* prednisone 상당량 ≥2.5 ㎎/d를 ＞3개월 사용하는 성인은 조기 위험평가와 DXA·VFA/척추 영상을 고려하며, 지속 사용 중 대체로 1~2년마다 재평가함. 일반 원발성 골다공증의 T-score ≤-2.5만 기다리지 않음
+* prednisone 상당량 ≥2.5 ㎎/d를 ＞3개월 사용하는 성인은 조기 위험평가와 DXA·VFA/척추 영상을 고려하며, 지속 사용 중 대체로 1\~2년마다 재평가함. 일반 원발성 골다공증의 T-score ≤-2.5만 기다리지 않음
 * ACR 2022는 ≥40세에서 중등도 이상 골절 위험이면 약물 치료를 권고하고, 초고위험에서는 PTH 계열 우선 사용을 고려함. ＜40세는 FRAX가 검증되지 않아 골절력·약제 노출·Z-score·유의한 골소실로 평가함
 * ≥40세에서 prednisone ＞7.5 ㎎/d이면 표준 FRAX의 주요 골다공증성 골절 확률 ×1.15, 고관절 골절 확률 ×1.20의 용량 보정을 고려함; 최근·다발 골절과 낙상도 함께 판단함
 * 국내 경구 alendronate/risedronate(단일제 및 cholecalciferol 복합제) 급여는 **최근 6개월 내 ＞90일 및 prednisolone 누적 ≥450 ㎎** 노출과, 폐경 후 여성·≥50세 남성은 **T-score ＜-1.5**, 폐경 전 여성·＜50세 남성은 **Z-score ＜-3.0** 등 별도 조건을 적용함. 임상 위험평가 기준과 동일하지 않으며 주사제는 각 약제 고시를 적용함
@@ -333,8 +333,8 @@ Ref. 각 제품설명서. 보충량은 식사·다른 복합제의 Ca/Vit D까�
 * 골감소증이라도 골절 위험이 높다고 판단되면(FRAX 등) 골다공증에 준하여 치료를 시작하는 것이 바람직함
 
 {% hint style="info" %}
-**저빈도 zoledronate의 새로운 골절 예방 근거** <mark style="color:$info;">[Bolland 등, NEJM 2025]</mark>\
-50~60세 폐경 여성 1,054명(T-score가 -2.5 초과 0 미만인 부위가 있고 골다공증 범위는 제외)을 10년 추적한 RCT에서 zoledronate 5 ㎎을 시작 시 및 5년 후 투여한 군의 신규 형태계측 척추 골절은 6.3%, 위약군은 11.1%였음(RR 0.56, 95% CI 0.34~0.92). 이는 골다공증 진단 역치 이전의 골절 예방 가능성을 보여 주지만, 국내 골다공증 치료의 연 1회 허가 용법·급여를 5년 간격으로 바꾸거나 모든 저위험 폐경 여성에게 투여하라는 권고는 아님.
+**저빈도 zoledronate의 새로운 골절 예방 근거** <mark style="color:$info;">\[Bolland 등, NEJM 2025]</mark>\
+50~~60세 폐경 여성 1,054명(T-score가 -2.5 초과 0 미만인 부위가 있고 골다공증 범위는 제외)을 10년 추적한 RCT에서 zoledronate 5 ㎎을 시작 시 및 5년 후 투여한 군의 신규 형태계측 척추 골절은 6.3%, 위약군은 11.1%였음(RR 0.56, 95% CI 0.34~~0.92). 이는 골다공증 진단 역치 이전의 골절 예방 가능성을 보여 주지만, 국내 골다공증 치료의 연 1회 허가 용법·급여를 5년 간격으로 바꾸거나 모든 저위험 폐경 여성에게 투여하라는 권고는 아님.
 {% endhint %}
 
 {% hint style="info" %}
@@ -355,7 +355,7 @@ HIRA 고시 제2026-42호(2026.3.1 시행)에서 [포스테오](https://www.heal
 * 폐경 전 여성 : 이차성 원인 치료가 우선; 낮은 BMD만으로 BP를 일률 처방하지 않음. 취약 골절·지속적 골소실·glucocorticoid 사용 등에서는 임신 계획과 약제의 장기 잔류를 고려하여 전문의와 개별 결정
 * 골흡수억제제 사용이 어렵거나 치료 중에도 골절이 발생하는 고위험 환자 → teriparatide 등 골형성제 고려
 * 골절 초고위험군 → teriparatide(통상 18\~24개월), abaloparatide(18개월; NOGG 2024 기준, 국가별 허가사항 확인) 또는 romosozumab(12개월) 등 골형성 중심 치료 우선 고려 → 이후 bisphosphonate 또는 denosumab 등 항흡수제로 전환(국내 급여 기준은 상단 hint 참고)
-* 척추 골절 예방이 주목적이고 VTE 위험이 낮으며 유방암 위험 감소의 이득이 있는 폐경 여성 : raloxifene <mark style="color:blue;">\[[에비스타](https://www.health.kr/drug/A11AHHHHH0378)]</mark>
+* 척추 골절 예방이 주목적이고 VTE 위험이 낮으며 유방암 위험 감소의 이득이 있는 폐경 여성 : raloxifene <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에비스타</mark>](https://www.health.kr/drug/A11AHHHHH0378)<mark style="color:blue;">]</mark>
 * BMD가 증가하지 않았다는 이유만으로 치료 실패로 판단하지 않음; 골절 여부, LSC를 초과한 BMD 감소, 순응도·흡수·이차성 원인을 평가한 뒤 필요 시 약제 변경
 * 경구제 복용이 곤란한 경우, 경구제 복용 순응도가 좋지 않은 경우 → 주사제 고려
 * 골형성제(teriparatide 등)와 denosumab의 순차 치료를 고려하는 경우 → **PTH 선투여 후 denosumab 순서**가 권장되며, denosumab 선투여 후 PTH로 전환하는 순서는 급격한 골소실 위험으로 피함(하단 PTH 항목 hint 참고)
@@ -379,38 +379,38 @@ HIRA 고시 제2026-42호(2026.3.1 시행)에서 [포스테오](https://www.heal
   * NOGG 2024 장기치료 고려 : 치료 시작 당시 ≥70세, 고관절/척추 골절력, prednisolone ≥7.5 ㎎/d 상당량 사용, 치료 중 취약 골절 등. 경구 BP 약 10년·zoledronate 약 6년까지의 연장 전략을 고려하되 개별 판단
   * 휴약 후 새 골절이 없으면 risedronate/ibandronate 약 18개월, alendronate 약 2년, zoledronate 약 3년 후 위험도 재평가(NOGG 2024). 새 골절·LSC를 초과한 BMD 감소·위험도 증가 시 더 일찍 치료 재개; 일률적인 장기 휴약은 피함
   * 치과 시술(발치, 임플란트) 시 주의 : 약제 종류, 투여 기간, 골절 위험 및 MRONJ 위험 인자를 종합하여 치과의사와 협의. 예방적 bisphosphonate drug holiday가 MRONJ 위험을 감소시키는지는 근거가 확립되지 않았으므로 중단 여부는 개별적으로 결정하며, denosumab은 반동성 골소실·척추골절 위험 때문에 임의로 중단하지 않음
-  * **치과 치료 전후 약물 조정** : 대한골대사학회 2026 공개 권고 도표는 치료 시작 전 치과 검진과 협진을 강조함. 침습 시술은 ALN/RIS/IBN 마지막 투약 약 2개월 후, zoledronate 약 6~12개월 후, denosumab 약 3~4개월 후에 계획하고, 시술 후 약 6~8주 치유를 확인하여 재투여하는 전략을 제시함. 칼슘·Vit D, 호르몬요법, SERM은 해당 시술을 위한 일률적 중단 대상이 아님
+  * **치과 치료 전후 약물 조정** : 대한골대사학회 2026 공개 권고 도표는 치료 시작 전 치과 검진과 협진을 강조함. 침습 시술은 ALN/RIS/IBN 마지막 투약 약 2개월 후, zoledronate 약 6~~12개월 후, denosumab 약 3~~4개월 후에 계획하고, 시술 후 약 6\~8주 치유를 확인하여 재투여하는 전략을 제시함. 칼슘·Vit D, 호르몬요법, SERM은 해당 시술을 위한 일률적 중단 대상이 아님
   * 위 시기는 예방적 휴약의 확정된 효과를 뜻하지 않으며, 골절 위험·치과 감염·시술 긴급성과 치유 상태에 따라 개별화함. 특히 denosumab은 **6개월 정기 투여가 원칙**이고, 치과 권고 도표의 '9개월 이상 지연 금지'를 9개월까지 안전하게 미뤄도 된다는 뜻으로 해석하지 않음; 지연이 예상되면 즉시 처방의·치과의사가 치료 연속성을 협의함
-  * CTX는 골다공증 치료 반응·denosumab 중단 후 골교체 추적에 활용할 수 있으나 **MRONJ 발생 위험 또는 발치 가능 시점을 예측하는 검사로 사용하지 않음** <mark style="color:$info;">[국내 다학제 MRONJ 입장문 2025·대한골대사학회 치과 약물 조정 권고 2026]</mark>
+  * CTX는 골다공증 치료 반응·denosumab 중단 후 골교체 추적에 활용할 수 있으나 **MRONJ 발생 위험 또는 발치 가능 시점을 예측하는 검사로 사용하지 않음** <mark style="color:$info;">\[국내 다학제 MRONJ 입장문 2025·대한골대사학회 치과 약물 조정 권고 2026]</mark>
 
 #### <mark style="color:$primary;">Alendronate</mark>
 
-* 용법 : 10 ㎎ qd 또는 70 ㎎ qwk <mark style="color:blue;">\[[포사맥스](https://www.health.kr/drug/A11ADDDDD0798)]</mark>, <mark style="color:blue;">\[[마시본 액](https://www.health.kr/drug/2014110300016)]</mark>, <mark style="color:blue;">\[[포사맥스 플러스](https://www.health.kr/drug/A11AOOOOO7568)]</mark>(Vit D 복합제)
+* 용법 : 10 ㎎ qd 또는 70 ㎎ qwk <mark style="color:blue;">\[</mark>[<mark style="color:blue;">포사맥스</mark>](https://www.health.kr/drug/A11ADDDDD0798)<mark style="color:blue;">]</mark>, <mark style="color:blue;">\[</mark>[<mark style="color:blue;">마시본 액</mark>](https://www.health.kr/drug/2014110300016)<mark style="color:blue;">]</mark>, <mark style="color:blue;">\[</mark>[<mark style="color:blue;">포사맥스 플러스</mark>](https://www.health.kr/drug/A11AOOOOO7568)<mark style="color:blue;">]</mark>(Vit D 복합제)
 
 #### <mark style="color:$primary;">Ibandronate</mark>
 
 * 척추 골절 감소 근거가 확립됨. 고관절 골절 감소는 입증되지 않았고 비척추 골절은 일부 고위험 하위군·사후 분석 근거가 있어, 고관절/비척추 골절 예방의 우선 약제로 선택하지 않음
-* 경구제 : 150 ㎎ qmo <mark style="color:blue;">\[[본비바](https://www.health.kr/drug/A11APPPPP0371)]</mark>, <mark style="color:blue;">\[[본비바 플러스](https://www.health.kr/drug/2013070900009)]</mark>(Vit D 복합제)
+* 경구제 : 150 ㎎ qmo <mark style="color:blue;">\[</mark>[<mark style="color:blue;">본비바</mark>](https://www.health.kr/drug/A11APPPPP0371)<mark style="color:blue;">]</mark>, <mark style="color:blue;">\[</mark>[<mark style="color:blue;">본비바 플러스</mark>](https://www.health.kr/drug/2013070900009)<mark style="color:blue;">]</mark>(Vit D 복합제)
   * 복용법 : 밤 동안 ≥6시간 공복 후 물 180\~240 ㎖와 함께 복용, 음식·음료(물 제외)·다른 약까지 ≥60분 간격 및 복용 후 60분간 눕지 않음
   * 누락 시 : 다음 예정일까지 **7일 초과** 남았으면 기억한 다음 날 아침 1정 복용 후 원래 일정 유지; **7일 이내**이면 다음 예정일에 복용. 같은 주에 2정을 복용하지 않음
-* 주사제 : 3 ㎎ 3개월마다, 15\~30초간 IV <mark style="color:blue;">\[[본비바 주](https://www.health.kr/drug/A11APPPPP0962)]</mark>
+* 주사제 : 3 ㎎ 3개월마다, 15\~30초간 IV <mark style="color:blue;">\[</mark>[<mark style="color:blue;">본비바 주</mark>](https://www.health.kr/drug/A11APPPPP0962)<mark style="color:blue;">]</mark>
 
 #### <mark style="color:$primary;">Pamidronate</mark>
 
 * 국내 경구제·주사제 허가 용법이 있으나, 주요 국제 가이드라인의 표준 1차 bisphosphonate는 alendronate·risedronate·zoledronate가 중심이며 pamidronate는 1차 선택제로 흔히 권고되지 않음
 * 경구제 : 200 ㎎ qd, 식전 1시간 복용 <mark style="color:blue;">\[파노린]</mark>
-* 주사제 : 30 ㎎ 3개월마다, 생리 식염주사액 희석 1\~4시간 IV <mark style="color:blue;">\[[파노린 주](https://www.health.kr/drug/A11A3780A0274)]</mark>
+* 주사제 : 30 ㎎ 3개월마다, 생리 식염주사액 희석 1\~4시간 IV <mark style="color:blue;">\[</mark>[<mark style="color:blue;">파노린 주</mark>](https://www.health.kr/drug/A11A3780A0274)<mark style="color:blue;">]</mark>
 * 부작용 : 발열(보통 자연 소실), 주사 부위 통증/정맥염, 근골격 통증, 위장관 증상, 두통, 어지럼
 
 #### <mark style="color:$primary;">Risedronate</mark>
 
-* 용법 : 5 ㎎ qd, 35 ㎎ qwk, 75 ㎎을 매월 같은 날짜부터 연속 2일, [150 ㎎](https://www.health.kr/drug/A11AKP08H0034) qmo <mark style="color:blue;">\[[악토넬](https://www.health.kr/drug/A11AOOOOO0804)]</mark>, <mark style="color:blue;">\[[리세넥스엠](https://www.health.kr/drug/2012040400013)]</mark>(Vit D 복합제)
+* 용법 : 5 ㎎ qd, 35 ㎎ qwk, 75 ㎎을 매월 같은 날짜부터 연속 2일, [150 ㎎](https://www.health.kr/drug/A11AKP08H0034) qmo <mark style="color:blue;">\[</mark>[<mark style="color:blue;">악토넬</mark>](https://www.health.kr/drug/A11AOOOOO0804)<mark style="color:blue;">]</mark>, <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리세넥스엠</mark>](https://www.health.kr/drug/2012040400013)<mark style="color:blue;">]</mark>(Vit D 복합제)
 
 #### <mark style="color:$primary;">Zoledronate</mark>
 
-* 골다공증 치료 : 5 ㎎/100 ㎖를 연 1회, ≥15분간 IV <mark style="color:blue;">\[[대웅졸레드론산주사액](https://www.health.kr/drug/2020022800023) 등 5 ㎎/100 ㎖ 제제]</mark>; 종양용 4 ㎎ 제제의 용법과 혼동하지 않음
+* 골다공증 치료 : 5 ㎎/100 ㎖를 연 1회, ≥15분간 IV <mark style="color:blue;">\[</mark>[<mark style="color:blue;">대웅졸레드론산주사액</mark>](https://www.health.kr/drug/2020022800023) <mark style="color:blue;">등 5 ㎎/100 ㎖ 제제]</mark>; 종양용 4 ㎎ 제제의 용법과 혼동하지 않음
 * 매 투여 전 혈청 creatinine·CrCl, 칼슘·Vit D 상태 확인; 탈수 교정 및 충분한 수분 섭취. CrCl ＜35 ㎖/min 또는 급성 신손상에서는 금기
-  * NSAID 등 신독성 가능 약물·이뇨제 병용을 확인하고, 고령·탈수·기저 신장애에서는 급성 신손상 위험에 특히 주의함. 주입 후 발열·근육통에 NSAID를 자동 추가하지 않음. 필요 시 acetaminophen을 우선 고려하되 소화성궤양·심한 간·신장·심장기능 장애, TCA·바르비탈계 복용 등 선택 제품의 자체 금기를 확인함(001 참조); 신기능·수분 상태를 함께 평가함 <mark style="color:$info;">[Zoledronic acid 허가정보]</mark>
+  * NSAID 등 신독성 가능 약물·이뇨제 병용을 확인하고, 고령·탈수·기저 신장애에서는 급성 신손상 위험에 특히 주의함. 주입 후 발열·근육통에 NSAID를 자동 추가하지 않음. 필요 시 acetaminophen을 우선 고려하되 소화성궤양·심한 간·신장·심장기능 장애, TCA·바르비탈계 복용 등 선택 제품의 자체 금기를 확인함(001 참조); 신기능·수분 상태를 함께 평가함 <mark style="color:$info;">\[Zoledronic acid 허가정보]</mark>
 * 부작용 : 심방세동, 발열, 두통, 관절통, 근육통; 초회 주사에서 보다 흔히 발생
 
 ***
@@ -448,7 +448,7 @@ Ref. NOGG 2024, Section 7을 반영하여 재구성.
 * 주의 : 중단 시 급격한 골 소실(잔류 효과 없음) 및 반동 골절 위험
   * 저위험군에는 일반적으로 약물 치료가 불필요함; 젊은 환자라는 이유만으로 금기인 것은 아니지만 시작 전 장기 유지·중단 계획을 특히 신중히 마련함
 * 금기 : 저칼슘혈증, 임신, 성분 과민반응; 엑스지바 등 다른 denosumab 제제와 중복 투여하지 않음. 임신 가능성이 있으면 투여 전 임신 여부와 피임 계획을 확인함
-* 용법 : 60 ㎎ 피하주사, 6개월마다 <mark style="color:blue;">\[[프롤리아프리필드시린지](https://www.health.kr/drug/2014093000020)]</mark>; 매 투여 전 칼슘 확인, 저칼슘혈증 교정 및 적정 Ca/Vit D 확보
+* 용법 : 60 ㎎ 피하주사, 6개월마다 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">프롤리아프리필드시린지</mark>](https://www.health.kr/drug/2014093000020)<mark style="color:blue;">]</mark>; 매 투여 전 칼슘 확인, 저칼슘혈증 교정 및 적정 Ca/Vit D 확보
 * 치료 기간
   * denosumab을 투여받는 골다공증이 있는 폐경 여성에서 5\~10년 후 골절 위험도를 재평가하여 높은 골절 위험도가 지속되는 경우 투여를 지속하거나 다른 골다공증 요법을 시행할 것을 고려
   * denosumab 투여를 지연하거나 중단할 때에는 무치료 상태가 지속되지 않도록 마지막 투여 약 6개월 후 zoledronate 5 ㎎ IV 등 후속 antiresorptive 치료로 전환하여 반동성 bone turnover, 빠른 골밀도 감소 및 다발성 척추 골절 위험을 줄여야 함
@@ -466,7 +466,7 @@ Denosumab은 진행성 CKD(eGFR ＜30 ㎖/min/1.73m² 또는 투석 환자, 특�
 ### <mark style="color:orange;">PTH</mark>
 
 * 재조합 부갑상선 호르몬(teriparatide), PTH–related protein analog(abaloparatide)
-* 작용 : 골 형성 자극. 골흡수억제제와의 일률적인 병용은 권하지 않음; teriparatide+denosumab 병용은 DATA 연구에서 단독요법보다 BMD 증가가 컸으나 추가 골절 감소 효과는 확립되지 않았고 국내 일반적 허가·급여 순차치료와 구분함 <mark style="color:$info;">[DATA RCT 2013]</mark>
+* 작용 : 골 형성 자극. 골흡수억제제와의 일률적인 병용은 권하지 않음; teriparatide+denosumab 병용은 DATA 연구에서 단독요법보다 BMD 증가가 컸으나 추가 골절 감소 효과는 확립되지 않았고 국내 일반적 허가·급여 순차치료와 구분함 <mark style="color:$info;">\[DATA RCT 2013]</mark>
 * 적용 : 골절의 고위험군 또는 골 흡수 억제제 치료에도 골절이 계속 발생할 경우, 골 흡수 억제제 투여가 어렵거나 금기인 경우
 * 국내 허가 : 포스테오(teriparatide 20 ㎍/일)는 폐경 후 여성·골절 고위험 남성의 골다공증 및 골절 고위험 여성·남성의 지속적 glucocorticoid 관련 골다공증 치료. **테리본(teriparatide acetate 56.5 ㎍/주)은 골절 고위험 폐경 후 여성의 골다공증**으로 구분함
 * 부작용 : 근육통, 현훈, 구역, 두통, 일시적 고칼슘혈증·기립성 저혈압; 초기 투여 후 낙상에 주의
@@ -485,14 +485,14 @@ Denosumab 투여 후 이어서 teriparatide 등 PTH 제제로 전환하면, 억�
 
 * sclerostin(골 형성 신호 체계 억제)에 대한 단클론 항체; 골형성 촉진과 골흡수 억제의 이중 작용; 골형성 자극은 시간에 따라 감소하므로 12개월 치료 후 항흡수제로 전환함
 * 국내 허가 : 골절 고위험 폐경 후 여성 골다공증 치료 및 **골절 고위험 남성 골다공증의 골밀도 증가**; 남성에서의 골절 감소 근거와 보험 급여는 별도로 해석함
-* 용법 : 210 ㎎(105 ㎎씩 다른 부위), 월 1회, 총 12회 피하 주사 <mark style="color:blue;">\[[이베니티 프리필드](https://www.health.kr/drug/2019060400003)]</mark>; 칼슘, Vit D 보조제 추가 복용 필요
+* 용법 : 210 ㎎(105 ㎎씩 다른 부위), 월 1회, 총 12회 피하 주사 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">이베니티 프리필드</mark>](https://www.health.kr/drug/2019060400003)<mark style="color:blue;">]</mark>; 칼슘, Vit D 보조제 추가 복용 필요
 * 임상 원칙 : 총 12회 종료 후 지체 없이 항흡수제로 연계하여 획득한 골량을 유지함. 국내 급여의 종료 후 BMD 평가·전환 시점·후속 약제 인정 기간은 별도 고시 조건이며, 평가 수치가 나쁘다는 이유만으로 후속 치료를 생략하지 않음
 * 국내 금기 : **지난 1년 이내 심근경색·뇌졸중**, 저칼슘혈증, 성분 과민반응. 심혈관 고위험 및 eGFR ＜30 ㎖/min/1.73 m²·투석은 신중 투여(저칼슘혈증 위험); 중증 신장애 자체를 절대 금기로 묶지 않음
 * 종료 후 항흡수제 연계를 사전에 계획함; MRONJ·비정형 대퇴골 골절도 드물게 보고되므로 증상 교육 필요
 
 {% hint style="danger" %}
 **⚠️ Romosozumab 심혈관 위험 경고 (FDA Boxed Warning)**\
-ARCH의 첫 12개월에 판정된 주요 심혈관 사건(MACE)은 romosozumab 2.0% 대 alendronate 1.1%(HR 1.87, 95% CI 1.11~3.14)로 증가함. FRAME 위약 대조에서는 같은 불균형이 관찰되지 않았으나, 이를 심혈관 안전성이 확정된 것으로 해석하지 않음. 최근 1년 이내 심근경색·뇌졸중 병력이 있는 환자에서는 투여를 시작하지 않으며, 심혈관 위험 인자가 있는 환자에서는 투여 여부를 신중히 판단. 치료 중 심근경색·뇌졸중 발생 시 투여를 중단함.
+ARCH의 첫 12개월에 판정된 주요 심혈관 사건(MACE)은 romosozumab 2.0% 대 alendronate 1.1%(HR 1.87, 95% CI 1.11\~3.14)로 증가함. FRAME 위약 대조에서는 같은 불균형이 관찰되지 않았으나, 이를 심혈관 안전성이 확정된 것으로 해석하지 않음. 최근 1년 이내 심근경색·뇌졸중 병력이 있는 환자에서는 투여를 시작하지 않으며, 심혈관 위험 인자가 있는 환자에서는 투여 여부를 신중히 판단. 치료 중 심근경색·뇌졸중 발생 시 투여를 중단함.
 {% endhint %}
 
 ### <mark style="color:orange;">SERM (Selective estrogen receptor modulator)</mark>
@@ -515,7 +515,7 @@ ARCH의 첫 12개월에 판정된 주요 심혈관 사건(MACE)은 romosozumab 2
 
 * 3년 투여 시 골밀도 1.1%(대퇴)\~2.3%(척추)↑, 척추 골절 42%↓, 비척추 골절 영향 없음의 보고가 있음
 * 부작용 : 안면 홍조, 근육 경련, 말초 부종, 혈전색전증 등; 과거 VTE가 있으면 금기. Raloxifene의 유방암 예방 근거를 bazedoxifene에 그대로 적용하지 않음
-* 용법 : 20 ㎎ qd <mark style="color:blue;">\[[비비안트](https://www.health.kr/drug/2011111700001)]</mark>; Vit D 복합제 <mark style="color:blue;">\[바펜디]</mark>
+* 용법 : 20 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">비비안트</mark>](https://www.health.kr/drug/2011111700001)<mark style="color:blue;">]</mark>; Vit D 복합제 <mark style="color:blue;">\[바펜디]</mark>
 
 ### <mark style="color:orange;">Menopausal hormone therapy & tibolone</mark>
 
@@ -535,7 +535,7 @@ ARCH의 첫 12개월에 판정된 주요 심혈관 사건(MACE)은 romosozumab 2
 * 작용 : 조직 특이적인 estrogen 유사 효과, 약한 androgen 효과
 * 효과 : 골 소실 예방, 폐경 증상 감소; 유방·자궁내막에 대한 영향이 기존 estrogen-progestogen therapy와는 다르나, 유방암·자궁내막 관련 위험이 전혀 없는 것은 아니므로 개별 위험도 평가 필요
 * 부작용 : 하복부 통증, 비정상적 체모 증가, 질 분비물, 질 출혈, 유방 압통, 체중 증가; 고령 여성에서는 뇌졸중 위험 증가에 특히 주의하며, 유방암·VTE·뇌졸중/관상동맥질환 병력 등 제품별 금기 확인
-* 용법 : 2.5 ㎎ qd <mark style="color:blue;">\[[리비알](https://www.health.kr/drug/2009092300016)]</mark>(일부 연구에서는 1.25 ㎎/d도 사용; 국내 허가사항 확인)
+* 용법 : 2.5 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리비알</mark>](https://www.health.kr/drug/2009092300016)<mark style="color:blue;">]</mark>(일부 연구에서는 1.25 ㎎/d도 사용; 국내 허가사항 확인)
 
 \*HT(Hormonal therapy): uterus(-) 시 estrogen, uterus(+) 시 estrogen + progestin
 
@@ -600,7 +600,7 @@ Ref. NOGG 2024 Table 6 및 각 약제 주요 임상시험/메타분석을 바탕
 * 고관절 골절 또는 신경학적 결손을 동반한 척추 골절은 신속히 전문기관으로 의뢰함. 안정된 척추 골절은 통증을 조절하며 가능한 조기 보행·재활을 시작하고 장기간 침상 안정을 피함
 * 진통제는 가장 낮은 유효 용량·짧은 기간으로 사용하며, 고령자의 NSAID는 위장관·신장·심혈관 위험을 고려함. Opioid가 필요하면 변비 예방과 진정·낙상 위험 관리를 병행함(001 통증 참조)
 * 보조기는 선별 환자의 통증·활동 보조를 위해 단기간 고려하며, 골절 유합을 촉진한다는 근거로 일률적으로 처방하지 않음. 통증에 맞춰 등 폄근·하지 근력·균형 훈련을 단계적으로 시행함
-* 고관절 골절 후에는 신기능·칼슘·Vit D·전신 상태가 허용하면 zoledronate 등 이차골절예방 약제를 신속히 검토함. 급성 골절 자체만을 이유로 골다공증 치료를 수개월 일률적으로 유예하지 않음 <mark style="color:$info;">[NOGG 2024, Sections 6·8]</mark>
+* 고관절 골절 후에는 신기능·칼슘·Vit D·전신 상태가 허용하면 zoledronate 등 이차골절예방 약제를 신속히 검토함. 급성 골절 자체만을 이유로 골다공증 치료를 수개월 일률적으로 유예하지 않음 <mark style="color:$info;">\[NOGG 2024, Sections 6·8]</mark>
 
 ### <mark style="color:orange;">경피적 척추성형술 / 후만풍선복원술 (Vertebroplasty/Kyphoplasty)</mark>
 
@@ -618,13 +618,37 @@ Ref. NOGG 2024 Table 6 및 각 약제 주요 임상시험/메타분석을 바탕
 
 ### <mark style="color:red;">질병코드</mark>
 
-저장된 **KCD9_251216(6).xlsx**의 「상병분류기호(전체)」 및 「상병분류기호(완전코드)」 시트와 대조함. 아래 M80·M81 및 4자리 분류는 **불완전코드(N)**이므로 진료기록에 맞는 부위 세분코드를 선택함.
+저장된 **KCD9\_251216(6).xlsx**의 「상병분류기호(전체)」 및 「상병분류기호(완전코드)」 시트와 대조함. 아래 M80·M81 및 4자리 분류는 \*\*불완전코드(N)\*\*이므로 진료기록에 맞는 부위 세분코드를 선택함.
 
-<table><thead><tr><th>분류코드</th><th>KCD-9 공식 명칭</th></tr></thead><tbody><tr><td>M80</td><td>병적 골절을 동반한 골다공증</td></tr><tr><td>M80.0</td><td>병적 골절을 동반한 폐경후골다공증</td></tr><tr><td>M80.4</td><td>병적 골절을 동반한 약물유발 골다공증</td></tr><tr><td>M80.5</td><td>병적 골절을 동반한 특발성 골다공증</td></tr><tr><td>M80.8</td><td>병적 골절을 동반한 기타 골다공증</td></tr><tr><td>M80.9</td><td>병적 골절을 동반한 상세불명의 골다공증</td></tr><tr><td>M81</td><td>병적 골절이 없는 골다공증</td></tr><tr><td>M81.0</td><td>폐경후골다공증</td></tr><tr><td>M81.4</td><td>약물유발 골다공증</td></tr><tr><td>M81.5</td><td>특발성 골다공증</td></tr><tr><td>M81.8</td><td>기타 골다공증</td></tr><tr><td>M81.9</td><td>상세불명의 골다공증</td></tr></tbody></table>
+| 분류코드  | KCD-9 공식 명칭           |
+| ----- | --------------------- |
+| M80   | 병적 골절을 동반한 골다공증       |
+| M80.0 | 병적 골절을 동반한 폐경후골다공증    |
+| M80.4 | 병적 골절을 동반한 약물유발 골다공증  |
+| M80.5 | 병적 골절을 동반한 특발성 골다공증   |
+| M80.8 | 병적 골절을 동반한 기타 골다공증    |
+| M80.9 | 병적 골절을 동반한 상세불명의 골다공증 |
+| M81   | 병적 골절이 없는 골다공증        |
+| M81.0 | 폐경후골다공증               |
+| M81.4 | 약물유발 골다공증             |
+| M81.5 | 특발성 골다공증              |
+| M81.8 | 기타 골다공증               |
+| M81.9 | 상세불명의 골다공증            |
 
 **부위가 포함된 완전코드 예**
 
-<table><thead><tr><th>완전코드 예</th><th>KCD-9 공식 명칭</th></tr></thead><tbody><tr><td>M80.05</td><td>병적 골절을 동반한 폐경후골다공증, 골반 부분 및 대퇴</td></tr><tr><td>M80.08</td><td>병적 골절을 동반한 폐경후골다공증, 기타 부분</td></tr><tr><td>M80.09</td><td>병적 골절을 동반한 폐경후골다공증, 상세불명 부분</td></tr><tr><td>M80.49</td><td>병적 골절을 동반한 약물유발 골다공증, 상세불명 부분</td></tr><tr><td>M80.99</td><td>병적 골절을 동반한 상세불명의 골다공증, 상세불명 부분</td></tr><tr><td>M81.09</td><td>폐경후골다공증, 상세불명 부분</td></tr><tr><td>M81.49</td><td>약물유발 골다공증, 상세불명 부분</td></tr><tr><td>M81.59</td><td>특발성 골다공증, 상세불명 부분</td></tr><tr><td>M81.89</td><td>기타 골다공증, 상세불명 부분</td></tr><tr><td>M81.99</td><td>상세불명의 골다공증, 상세불명 부분</td></tr></tbody></table>
+| 완전코드 예 | KCD-9 공식 명칭                    |
+| ------ | ------------------------------ |
+| M80.05 | 병적 골절을 동반한 폐경후골다공증, 골반 부분 및 대퇴 |
+| M80.08 | 병적 골절을 동반한 폐경후골다공증, 기타 부분      |
+| M80.09 | 병적 골절을 동반한 폐경후골다공증, 상세불명 부분    |
+| M80.49 | 병적 골절을 동반한 약물유발 골다공증, 상세불명 부분  |
+| M80.99 | 병적 골절을 동반한 상세불명의 골다공증, 상세불명 부분 |
+| M81.09 | 폐경후골다공증, 상세불명 부분               |
+| M81.49 | 약물유발 골다공증, 상세불명 부분             |
+| M81.59 | 특발성 골다공증, 상세불명 부분              |
+| M81.89 | 기타 골다공증, 상세불명 부분               |
+| M81.99 | 상세불명의 골다공증, 상세불명 부분            |
 
 * 부위의 마지막 자리 : 0 여러 부위, 1 어깨부분, 2 위팔, 3 아래팔, 4 손, 5 골반 부분 및 대퇴, 6 아래다리, 7 발목 및 발, 8 기타 부분, 9 상세불명 부분. **척주는 '기타 부분(8)'에 포함됨**; 예: 폐경후골다공증성 척추 골절은 M80.08의 포함 부위에 해당
 * M80 계열은 골다공증성 병적 골절 동반, M81 계열은 병적 골절 없음으로 구분함. 단순히 과거 골절력이 있다는 이유만으로 현재의 M80을 자동 선택하지 않으며, 골절의 현재 상태·원인·부위를 기록하여 코딩함
@@ -641,6 +665,7 @@ Ref. NOGG 2024 Table 6 및 각 약제 주요 임상시험/메타분석을 바탕
 > ※ 원소 칼슘 600 ㎎ + Vit D3 400 IU/정; 식사와 다른 제제를 합산해 보충량 결정
 > ※ 이 처방만으로 골다공증 치료를 대신하지 않음; Vit D 총 섭취량도 별도 확인
 > ```
+>
 > 약제 정보: [칼디텍 츄어블·원소 칼슘 600 ㎎/비타민D3 400 IU](https://www.health.kr/drug/A11AOOOOO6082)
 
 > **처방례 2. 폐경 후 골다공증, 경구 bisphosphonate 표준 요법**
@@ -651,6 +676,7 @@ Ref. NOGG 2024 Table 6 및 각 약제 주요 임상시험/메타분석을 바탕
 > ※ 복용 후 최소 30분 및 첫 식사 전까지 눕지 않음
 > ※ Vit D 2,800 IU/주는 일평균 400 IU에 해당; 식사·다른 보충제를 합쳐 부족분 별도 보충
 > ```
+>
 > 약제 정보: [포사맥스플러스정·70 ㎎/2,800 IU](https://www.health.kr/drug/A11AOOOOO7568)
 
 > **처방례 3. 경구제 복용 곤란 또는 순응도 저하, 폐경 후 고위험군**
@@ -661,6 +687,7 @@ Ref. NOGG 2024 Table 6 및 각 약제 주요 임상시험/메타분석을 바탕
 > ※ eGFR ＜30 또는 투석이면 CKD-MBD 평가·전문의 감독 및 강화된 칼슘 모니터링 필요
 > ※ 투여 중단 시 반드시 bisphosphonate 등 후속 항흡수제로 연계(반동 골절 예방)
 > ```
+>
 > 약제 정보: [프롤리아 프리필드시린지·60 ㎎/1 ㎖](https://www.health.kr/drug/2014093000020)
 
 > **처방례 4. 골절 초고위험군(최근·다발 골절, T-score ＜-3.0 등)**
@@ -671,6 +698,7 @@ Ref. NOGG 2024 Table 6 및 각 약제 주요 임상시험/메타분석을 바탕
 > ※ 최초 투여는 앉거나 누운 자세에서(기립성 저혈압 가능)
 > ※ 치료 종료 후 반드시 항흡수제로 전환하여 획득된 골밀도 유지
 > ```
+>
 > 약제 정보: [포스테오주·250 ㎍/㎖(600 ㎍/2.4 ㎖ 펜)](https://www.health.kr/drug/A11AKP08G0658)
 
 > **처방례 5. 척추 골절 예방이 주목적이며 유방암 위험이 높은 폐경 여성**
@@ -679,6 +707,7 @@ Ref. NOGG 2024 Table 6 및 각 약제 주요 임상시험/메타분석을 바탕
 > 에비스타 60 ㎎  1T  qd
 > ※ 정맥혈전색전증 병력은 금기, 고위험이면 회피; 안면홍조 등 갱년기 증상을 악화시킬 수 있음을 설명
 > ```
+>
 > 약제 정보: [에비스타·60 ㎎](https://www.health.kr/drug/A11AHHHHH0378)
 
 ***
@@ -728,7 +757,7 @@ Ref. NOGG 2024 Table 6 및 각 약제 주요 임상시험/메타분석을 바탕
 * ISCD. [2023 Official Adult Positions](https://iscd.org/official-positions-2023/) — DXA 측정부위·T/Z-score·VFA·LSC 및 추적검사 원칙
 * NOGG. [Full Guideline](https://www.nogg.org.uk/full-guideline) — 특히 Section 5(비약물요법), [Section 6](https://www.nogg.org.uk/full-guideline/section-6-pharmacological-treatment-options)(약물·순차치료), [Section 7](https://www.nogg.org.uk/full-guideline/section-7-strategies-management-osteoporosis-and-fracture-risk)(장기치료·휴약), Section 8(척추 골절 관리)
 * Endocrine Society. [Pharmacological Management of Osteoporosis in Postmenopausal Women, 2019/2020](https://www.endocrine.org/clinical-practice-guidelines/osteoporosis-in-postmenopausal-women)
-* 대한골대사학회. [골다공증 진료지침 2026 개정판 출간 공지](https://www.ksbmr.org/bbs/index.html?code=notice&mode=view&number=2006) — 2026.9.3 출간 확인. 개정판 전문은 이번 검토에서 열람하지 못했으므로 세부 권고를 2026판에서 직접 확인한 것으로 표기하지 않음
+* 대한골대사학회. [골다공증 진료지침 2026 개정판 출간 공지](https://www.ksbmr.org/bbs/index.html?code=notice\&mode=view\&number=2006) — 2026.9.3 출간 확인. 개정판 전문은 이번 검토에서 열람하지 못했으므로 세부 권고를 2026판에서 직접 확인한 것으로 표기하지 않음
 * 대한골대사학회. 골다공증 진료지침 2024, 11판; [대한내분비학회 2024 지침 개정 소개](https://www.endocrinology.or.kr/webzine/202412/sub03.html) — 국내 골절 위험군 분류·치료 전략. 비공개 책자 세부 문구는 해당 원문 확인 필요
 * 대한폐경학회. The 2024 Guidelines for Osteoporosis: [Part I](https://e-jmm.org/DOIx.php?id=10.6118/jmm.24000), [Part II](https://e-jmm.org/DOIx.php?id=10.6118/jmm.300001)
 * USPSTF. [Osteoporosis to Prevent Fractures: Screening, 2025](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening)
@@ -738,7 +767,7 @@ Ref. NOGG 2024 Table 6 및 각 약제 주요 임상시험/메타분석을 바탕
 * Kanis JA, et al. [Raloxifene in women with osteopenia or osteoporosis: MORE reanalysis](https://pubmed.ncbi.nlm.nih.gov/13678769/). Bone. 2003;33:293–300
 * Reid IR, et al. [Fracture Prevention with Zoledronate in Older Women with Osteopenia](https://www.nejm.org/doi/full/10.1056/NEJMoa1808082). N Engl J Med. 2018;379:2407–2416
 * Sanders KM, et al. [Annual high-dose oral vitamin D and falls and fractures in older women](https://pubmed.ncbi.nlm.nih.gov/20460620/). JAMA. 2010;303:1815–1822 — 연 1회 500,000 IU 경구 투여 시험
-* 대한골대사학회. [치과 치료 전후 골다공증 약물 조정 지침, 2026.8.4](https://www.ksbmr.org/bbs/index.html?code=notice&mode=view&number=1979) — 게시된 MRONJ 임상권고안(2026) PDF 원본 도표 확인
+* 대한골대사학회. [치과 치료 전후 골다공증 약물 조정 지침, 2026.8.4](https://www.ksbmr.org/bbs/index.html?code=notice\&mode=view\&number=1979) — 게시된 MRONJ 임상권고안(2026) PDF 원본 도표 확인
 * 국내 다학제 위원회. [Medication-related osteonecrosis of the jaw: 2025 position statement](https://synapse.koreamed.org/upload/synapsexml/2008enm/pdf/enm-2025-2712.pdf) — 약제별 치과 시술 시기·휴약의 개별화
 * 보건복지부. [2025 한국인 영양소 섭취기준 활용](https://health.seoulmc.or.kr/uploadFiles/2025_%ED%95%9C%EA%B5%AD%EC%9D%B8%EC%98%81%EC%96%91%EC%86%8C%EC%84%AD%EC%B7%A8%EA%B8%B0%EC%A4%80_%ED%99%9C%EC%9A%A9.pdf) — 칼슘·Vit D 섭취기준 및 상한섭취량
 * 질병관리청. [2024년 국민건강영양조사 결과 발표, 2025.10.1](https://m.korea.kr/briefing/pressReleaseView.do?endDate=2025-10-21\&newsId=156720998\&pageIndex=1\&period=\&repCode=B00023\&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98\&srchWord=\&startDate=2025-10-21) — ≥65세 골다공증 유병률 잠정치
@@ -749,7 +778,6 @@ Ref. NOGG 2024 Table 6 및 각 약제 주요 임상시험/메타분석을 바탕
 * 대한골대사학회. [Position Statement: Vitamin D Intake to Prevent Osteoporosis and Fracture in Adults](https://pmc.ncbi.nlm.nih.gov/articles/PMC9760769/). J Bone Metab. 2022;29:205–215.
 * Bolland MJ, et al. [Fracture Prevention with Infrequent Zoledronate in Women 50 to 60 Years of Age](https://doi.org/10.1056/NEJMoa2407031). N Engl J Med. 2025;392:239–248.
 * Tsai JN, et al. [Teriparatide and denosumab, alone or combined: the DATA study randomised trial](https://pubmed.ncbi.nlm.nih.gov/23683600/). Lancet. 2013 — BMD 평가변수 연구.
-
 * Cummings SR, et al. [Denosumab for Prevention of Fractures in Postmenopausal Women with Osteoporosis](https://www.nejm.org/doi/full/10.1056/NEJMoa0809493). N Engl J Med. 2009;361:756–765 — FREEDOM의 BMD·골절 효과
 * Saag KG, et al. [Romosozumab or Alendronate for Fracture Prevention in Women with Osteoporosis](https://www.nejm.org/doi/full/10.1056/NEJMoa1708322). N Engl J Med. 2017;377:1417–1427 — ARCH의 효과·심혈관 안전성
 
@@ -759,10 +787,8 @@ Ref. NOGG 2024 Table 6 및 각 약제 주요 임상시험/메타분석을 바탕
 * 식품의약품안전처. [의약품안전나라](https://nedrug.mfds.go.kr/searchDrug) — 프롤리아·이베니티·포스테오·테리본 및 경구/주사 bisphosphonate, 칼슘·Vit D 복합제 등의 국내 적응증·용량·금기 확인 자료.
 * FDA. [Prolia prescribing information, 2025](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125320Orig1s221lbl.pdf) — 진행성 CKD의 중증 저칼슘혈증 및 칼슘 모니터링.
 * 칼디텍츄어블정 제품설명서·종근당 애드칼큐정 제품정보 — 원소 칼슘·Vit D 함량 및 제형별 복용법 대조 자료. 기존 애드칼정과 구분함
-* 국립중앙의료원 약제부. [애드칼정 공급중단에 따른 원외 코드 종료, 2026.4.28](https://www.nmc.or.kr/mdntf/board/B0000073/27101) — 제조사 공급중단 공문 접수 및 해당 기관 원외 약국 재고 소진 확인
-* 건강보험심사평가원. [칼슘 및 비타민D 포함 복합경구제 일반원칙](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260201&mtgMtrRegSno=0007&sno=1) — 제2026-24호, 2026.2.1 시행
-* KCD-9 대조 자료 : 저장된 KCD9_251216(6).xlsx, 「상병분류기호(전체)」·「상병분류기호(완전코드)」.
-
+* 건강보험심사평가원. [칼슘 및 비타민D 포함 복합경구제 일반원칙](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260201\&mtgMtrRegSno=0007\&sno=1) — 제2026-24호, 2026.2.1 시행
+* KCD-9 대조 자료 : 저장된 KCD9\_251216(6).xlsx, 「상병분류기호(전체)」·「상병분류기호(완전코드)」.
 * FDA. [Zoledronic acid (Reclast) prescribing information, 2026.](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021817s032lbl.pdf) — NSAID 등 신독성 약물 병용·탈수·신장애의 신장 안전성 및 주입 후 급성기 반응에 대한 acetaminophen 사용 참고; 국내 제품 허가와 구분함.
 
 ***

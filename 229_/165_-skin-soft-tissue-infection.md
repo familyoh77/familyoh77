@@ -3,7 +3,6 @@
 ## <mark style="color:green;">일반 사항</mark>
 
 * 본 장의 항생제 용량은 **성인 세균성 SSTI**를 대상으로 함. 질병관리청 2026 실무지침의 적용 대상은 19세 이상이며 병원급 이상 의료기관의 항생제 사용을 중심으로 함. 농가진·모낭염은 해당 장을, 교상·수술부위 감염·당뇨병성 족부 감염은 별도 치료 원칙을 함께 참조함. 소아에게 성인 용량을 그대로 적용하지 않음
-
 * 농가진 (Impetigo) : 세균성 다발성 표재성 화농성 병변 (☞ [농가진](166_-impetigo.md))
 * 모낭염 (Folliculitis) : 모낭의 표재성 염증으로, 세균성인 경우 모낭 중심의 농포를 형성함; 진균성·비감염성 원인도 있음 (☞ [모낭염](167_-folliculitis.md))
 * 종기 (Furuncle) : 모낭의 심재성 화농성 염증. 피하조직까지 침범하는 작은 농양 형성 (☞ [종기](170_-abscess-furunculosis.md))
@@ -39,9 +38,18 @@
 
 ### <mark style="color:orange;">원인균</mark>
 
-<table><thead><tr><th>임상형</th><th>주요 원인균</th><th>임상적 단서</th></tr></thead><tbody><tr><td>화농성 피부농양/종기/큰 종기</td><td><em>Staphylococcus aureus</em> (MSSA/MRSA)</td><td>농, fluctuation, purulent drainage</td></tr><tr><td>단독(Erysipelas)</td><td>주로 β-hemolytic streptococci</td><td>경계가 비교적 명확하고 융기된 홍반</td></tr><tr><td>연조직염(Cellulitis)</td><td>β-hemolytic streptococci, 일부 <em>S. aureus</em></td><td>경계가 불명확한 홍반·열감·종창·압통</td></tr><tr><td>당뇨병성 족부 감염</td><td>감염 중증도·만성도·선행 항생제 노출 등에 따라 원인균이 다양</td><td>일반 cellulitis와 별도로 평가하며 당뇨병성 족부궤양/감염 chapter 참조</td></tr><tr><td>괴사성 근막염</td><td>Polymicrobial 또는 <em>S. pyogenes</em>, <em>S. aureus</em>, <em>Clostridium</em> spp. 등</td><td>피부 소견에 비해 극심한 통증, 빠른 진행, 전신독성</td></tr><tr><td>따뜻한 해수/기수 노출, 해산물 섭취 + 간경화/만성 음주</td><td><em>Vibrio vulnificus</em></td><td>수포·출혈성 병변, 빠른 진행 시 응급질환으로 접근</td></tr><tr><td>담수 노출 창상·수산물 취급 중 상처 등</td><td><em>Aeromonas hydrophila</em></td><td>빠른 진행 또는 괴사성 감염 가능</td></tr><tr><td>동물/사람 교상</td><td>구강 flora를 포함한 polymicrobial infection</td><td>일반적인 cellulitis와 별도 항생제 선택 필요; 파상풍 예방접종력 확인</td></tr></tbody></table>
+| 임상형                              | 주요 원인균                                                            | 임상적 단서                                          |
+| -------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------- |
+| 화농성 피부농양/종기/큰 종기                 | _Staphylococcus aureus_ (MSSA/MRSA)                               | 농, fluctuation, purulent drainage               |
+| 단독(Erysipelas)                   | 주로 β-hemolytic streptococci                                       | 경계가 비교적 명확하고 융기된 홍반                             |
+| 연조직염(Cellulitis)                 | β-hemolytic streptococci, 일부 _S. aureus_                          | 경계가 불명확한 홍반·열감·종창·압통                            |
+| 당뇨병성 족부 감염                       | 감염 중증도·만성도·선행 항생제 노출 등에 따라 원인균이 다양                                | 일반 cellulitis와 별도로 평가하며 당뇨병성 족부궤양/감염 chapter 참조 |
+| 괴사성 근막염                          | Polymicrobial 또는 _S. pyogenes_, _S. aureus_, _Clostridium_ spp. 등 | 피부 소견에 비해 극심한 통증, 빠른 진행, 전신독성                   |
+| 따뜻한 해수/기수 노출, 해산물 섭취 + 간경화/만성 음주 | _Vibrio vulnificus_                                               | 수포·출혈성 병변, 빠른 진행 시 응급질환으로 접근                    |
+| 담수 노출 창상·수산물 취급 중 상처 등           | _Aeromonas hydrophila_                                            | 빠른 진행 또는 괴사성 감염 가능                              |
+| 동물/사람 교상                         | 구강 flora를 포함한 polymicrobial infection                             | 일반적인 cellulitis와 별도 항생제 선택 필요; 파상풍 예방접종력 확인     |
 
-_✽당뇨병성 족부 감염은 원인균 구성·항생제 선택·창상 관리가 일반 cellulitis와 다르므로, 궤양이 동반된 당뇨병 환자에서는 **IWGDF/IDSA 감염 중증도 분류** 등 별도 프로토콜로 접근하는 것을 권장 (☞ [당뇨병성 족부감염](171_-diabetic-foot-infection.md))_
+_✽당뇨병성 족부 감염은 원인균 구성·항생제 선택·창상 관리가 일반 cellulitis와 다르므로, 궤양이 동반된 당뇨병 환자에서는 **IWGDF/IDSA 감염 중증도 분류** 등 별도 프로토콜로 접근하는 것을 권장 (☞_ [_당뇨병성 족부감염_](171_-diabetic-foot-infection.md)_)_
 
 ### <mark style="color:orange;">위험 인자</mark>
 
@@ -98,17 +106,17 @@ MRSA-active therapy는 위 급성기 임상 단서, 중증 감염, 적절한 sou
 
 응급실 이송 및 해당 전문과 협진을 즉시 시행함
 
-* 피부 소견에 비해 **극심한 통증(pain out of proportion)**  `괴사성 감염`
-* 수시간 단위의 빠른 진행 또는 전신독성과 함께 급격한 악화  `급속 진행`
-* 긴장성 부종(tense edema), 수포/출혈성 수포  `괴사성 감염`
-* 반상출혈, 피부 괴사  `조직 괴사`
-* crepitus  `가스 형성 감염`
-* 국소 피부 감각 저하  `심부 조직 손상`
-* 저혈압, 의식 변화, 장기기능장애 등 패혈증/혈역학적 불안정  `패혈증`
-* 호중구감소증 환자에서 발열 또는 패혈증 의심  `호중구감소성 발열`
-* 안와 주위 감염에 시력 저하·안구운동 통증/제한·안구돌출 동반  `안와연조직염`
-* 회음부·생식기의 심한 통증과 빠른 종창/피부색 변화  `Fournier 괴저`
-* 간경화/만성 음주 환자에서 해수·기수 노출 또는 해산물 섭취 후 빠르게 진행하는 수포성/괴사성 감염  `비브리오 감염`
+* 피부 소견에 비해 **극심한 통증(pain out of proportion)** `괴사성 감염`
+* 수시간 단위의 빠른 진행 또는 전신독성과 함께 급격한 악화 `급속 진행`
+* 긴장성 부종(tense edema), 수포/출혈성 수포 `괴사성 감염`
+* 반상출혈, 피부 괴사 `조직 괴사`
+* crepitus `가스 형성 감염`
+* 국소 피부 감각 저하 `심부 조직 손상`
+* 저혈압, 의식 변화, 장기기능장애 등 패혈증/혈역학적 불안정 `패혈증`
+* 호중구감소증 환자에서 발열 또는 패혈증 의심 `호중구감소성 발열`
+* 안와 주위 감염에 시력 저하·안구운동 통증/제한·안구돌출 동반 `안와연조직염`
+* 회음부·생식기의 심한 통증과 빠른 종창/피부색 변화 `Fournier 괴저`
+* 간경화/만성 음주 환자에서 해수·기수 노출 또는 해산물 섭취 후 빠르게 진행하는 수포성/괴사성 감염 `비브리오 감염`
 {% endhint %}
 
 {% hint style="warning" %}
@@ -116,12 +124,12 @@ MRSA-active therapy는 위 급성기 임상 단서, 중증 감염, 적절한 sou
 
 입원 또는 전문진료 필요성을 결정함. 면역저하·호중구감소증에서 발열/패혈증이 의심되면 즉각 조치를 적용함
 
-* 전신 증상이 심하거나 고열이 지속  `전신 감염`
-* 중등도\~중증 면역저하, 항암화학요법 또는 호중구감소증  `면역저하`
-* 간부전·심부전·심한 림프부종 등 중증 진행 위험이 높은 환자  `고위험 기저질환`
-* 외래 경구 항생제 및 적절한 source control에도 악화/치료 실패  `치료 실패`
-* 얼굴/안와 주위, 손, 회음부 등 기능적·해부학적으로 중요한 부위의 중증 감염  `주요 부위 감염`
-* 깊은 농양, 화농성 근육염, 골·관절 침범 의심  `심부 감염`
+* 전신 증상이 심하거나 고열이 지속 `전신 감염`
+* 중등도\~중증 면역저하, 항암화학요법 또는 호중구감소증 `면역저하`
+* 간부전·심부전·심한 림프부종 등 중증 진행 위험이 높은 환자 `고위험 기저질환`
+* 외래 경구 항생제 및 적절한 source control에도 악화/치료 실패 `치료 실패`
+* 얼굴/안와 주위, 손, 회음부 등 기능적·해부학적으로 중요한 부위의 중증 감염 `주요 부위 감염`
+* 깊은 농양, 화농성 근육염, 골·관절 침범 의심 `심부 감염`
 {% endhint %}
 
 {% hint style="info" %}
@@ -129,9 +137,9 @@ MRSA-active therapy는 위 급성기 임상 단서, 중증 감염, 적절한 sou
 
 재발 위험인자를 교정하고 치료 반응에 따라 조기에 재평가함. 악화하면 즉각 조치 또는 당일 평가를 적용함
 
-* 치료 후 48\~72시간 내 임상적 호전이 시작되지 않으나 병변 진행·전신 상태는 안정적임  `반응 지연`
-* 반복성 cellulitis 또는 반복성 abscess  `반복 감염`
-* 조절되지 않는 edema/lymphedema, venous insufficiency, obesity, eczema, tinea pedis 등 재발 요인  `재발 위험`
+* 치료 후 48\~72시간 내 임상적 호전이 시작되지 않으나 병변 진행·전신 상태는 안정적임 `반응 지연`
+* 반복성 cellulitis 또는 반복성 abscess `반복 감염`
+* 조절되지 않는 edema/lymphedema, venous insufficiency, obesity, eczema, tinea pedis 등 재발 요인 `재발 위험`
 {% endhint %}
 
 ## <mark style="color:green;">진단</mark>
@@ -312,7 +320,13 @@ flowchart TD
 
 ### <mark style="color:orange;">비화농성 연조직염의 경험적 항생제</mark>
 
-<table><thead><tr><th>상황</th><th>경구</th><th>정주/입원</th><th>비고</th></tr></thead><tbody><tr><td>경증 cellulitis</td><td><p>Cephalexin 500 ㎎ qid<br>또는 Cephradine 500 ㎎ qid<br>또는 Cefadroxil 500 ㎎ bid(주석 참조)<br>또는 Amoxicillin-clavulanate 500/125 ㎎ tid</p></td><td>-</td><td>streptococci ± MSSA 표적; 전형적 경증에서는 좁은 범위의 1세대 cephalosporin을 우선 고려하며 amoxicillin-clavulanate가 반드시 필요한 것은 아님</td></tr><tr><td>β-lactam 사용이 어려운 경우</td><td>Clindamycin 450 ㎎ qid</td><td>Clindamycin 600~900 ㎎ q8h IV</td><td>훌그램은 경미한 세균감염에 투여하지 않도록 경고하므로 경증에서는 알레르기 유형을 확인하여 대체 β-lactam 가능성을 먼저 평가; <em>C. difficile</em> 관련 장염 등 주의; 배양에서 erythromycin-resistant/clindamycin-susceptible <em>S. aureus</em>가 확인되면 유도성 clindamycin 내성(D-test) 확인; D-test 양성이면 사용하지 않음</td></tr><tr><td>중등증 또는 경구치료가 부적절</td><td>-</td><td><p>Cefazolin 2 g q8h IV<br>또는 Ampicillin-sulbactam 3 g q6h IV<br>또는 Nafcillin 2 g q4h IV</p></td><td>호전 시 조기 경구 전환 고려</td></tr><tr><td>중증 또는 중증 면역저하</td><td>-</td><td>Vancomycin 등 MRSA-active agent + 필요 시 Piperacillin-tazobactam 또는 carbapenem 등 broad-spectrum coverage</td><td>패혈증/괴사성 감염 가능성과 특수 노출을 함께 평가</td></tr><tr><td>최근 MRSA 감염/집락 등 MRSA 고위험</td><td>감염 부위·중증도 및 감수성에 따라 선택</td><td><p>Vancomycin 15 ㎎/㎏ q12h IV는 질병관리청 2026 실무지침의 초기 예시; 실제 체중·신기능·중증도 및 TDM으로 개별화<br>또는 Teicoplanin/Linezolid 등</p></td><td>routine cellulitis에 일률적으로 MRSA coverage를 추가하지 않음</td></tr></tbody></table>
+| 상황                       | 경구                                                                                                                                   | 정주/입원                                                                                                             | 비고                                                                                                                                                                                                                                        |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 경증 cellulitis            | <p>Cephalexin 500 ㎎ qid<br>또는 Cephradine 500 ㎎ qid<br>또는 Cefadroxil 500 ㎎ bid(주석 참조)<br>또는 Amoxicillin-clavulanate 500/125 ㎎ tid</p> | -                                                                                                                 | streptococci ± MSSA 표적; 전형적 경증에서는 좁은 범위의 1세대 cephalosporin을 우선 고려하며 amoxicillin-clavulanate가 반드시 필요한 것은 아님                                                                                                                                |
+| β-lactam 사용이 어려운 경우      | Clindamycin 450 ㎎ qid                                                                                                                | Clindamycin 600\~900 ㎎ q8h IV                                                                                     | 훌그램은 경미한 세균감염에 투여하지 않도록 경고하므로 경증에서는 알레르기 유형을 확인하여 대체 β-lactam 가능성을 먼저 평가; _C. difficile_ 관련 장염 등 주의; 배양에서 erythromycin-resistant/clindamycin-susceptible _S. aureu&#x73;_&#xAC00; 확인되면 유도성 clindamycin 내성(D-test) 확인; D-test 양성이면 사용하지 않음 |
+| 중등증 또는 경구치료가 부적절         | -                                                                                                                                    | <p>Cefazolin 2 g q8h IV<br>또는 Ampicillin-sulbactam 3 g q6h IV<br>또는 Nafcillin 2 g q4h IV</p>                      | 호전 시 조기 경구 전환 고려                                                                                                                                                                                                                          |
+| 중증 또는 중증 면역저하            | -                                                                                                                                    | Vancomycin 등 MRSA-active agent + 필요 시 Piperacillin-tazobactam 또는 carbapenem 등 broad-spectrum coverage             | 패혈증/괴사성 감염 가능성과 특수 노출을 함께 평가                                                                                                                                                                                                              |
+| 최근 MRSA 감염/집락 등 MRSA 고위험 | 감염 부위·중증도 및 감수성에 따라 선택                                                                                                               | <p>Vancomycin 15 ㎎/㎏ q12h IV는 질병관리청 2026 실무지침의 초기 예시; 실제 체중·신기능·중증도 및 TDM으로 개별화<br>또는 Teicoplanin/Linezolid 등</p> | routine cellulitis에 일률적으로 MRSA coverage를 추가하지 않음                                                                                                                                                                                          |
 
 _✽Cefadroxil은 피부·피부조직 감염 허가 기본 용량(1일 1 g, 1\~2회 분복)에 맞춰 500 ㎎ bid로 제시함. **질병관리청 2026 표의 1,000 ㎎ bid는 지침상 더 높은 용량**으로, 허가 기본 용량과 구분하고 중증도·신기능·제품별 증감 규정에 따라 선택함_
 
@@ -387,7 +401,7 @@ _✽Vancomycin의 AUC 기반 조절은 중증/침습성 MRSA 감염에서 근거
 
 * 깊은 국소 근육통·발열·압통이 있으면 당일 입원 평가. 혈역학적 불안정이나 괴사성 감염 단서가 있으면 즉각 응급 이송함
 * **MRI가 우선 영상검사**이며 CT·초음파를 상황에 따라 이용함. 혈액 및 농양 검체 배양을 시행하고 농양은 조기 배농함. 정상 CK나 피부 파동 부재로 배제하지 않음
-* 주요 원인균은 _S. aureus_임. 질병관리청 2026 실무지침의 경험적 선택지(ampicillin-sulbactam, piperacillin-tazobactam 등)와 MRSA 위험·중증도·지역 역학을 반영하여 정주요법을 선택함. 중증 또는 중등도\~중증 면역저하에서는 **vancomycin(또는 teicoplanin) + piperacillin-tazobactam 또는 meropenem/imipenem** 등을 고려하고, MSSA 확인 시 cefazolin/nafcillin 등으로 좁힘
+* 주요 원인균은 \_S. aureus\_임. 질병관리청 2026 실무지침의 경험적 선택지(ampicillin-sulbactam, piperacillin-tazobactam 등)와 MRSA 위험·중증도·지역 역학을 반영하여 정주요법을 선택함. 중증 또는 중등도\~중증 면역저하에서는 **vancomycin(또는 teicoplanin) + piperacillin-tazobactam 또는 meropenem/imipenem** 등을 고려하고, MSSA 확인 시 cefazolin/nafcillin 등으로 좁힘
 * 보통 **2\~3주 치료**를 고려하며 5일 연조직염 요법을 적용하지 않음. 경구 전환은 임상 호전과 신속한 균혈증 소실, 심내막염·전이성 농양 부재를 확인한 후 결정함. 지속 균혈증이면 잔존 농양·전이성 병소를 재평가함
 
 <mark style="color:$info;">Ref. 질병관리청 2026 실무지침, 화농성 근육염; IDSA 2014, IX.</mark>
@@ -415,25 +429,66 @@ _✽Vancomycin의 AUC 기반 조절은 중증/침습성 MRSA 감염에서 근거
 
 ## <mark style="color:red;">질병코드</mark>
 
-저장된 **KCD9_251216(6).xlsx**의 「상병분류기호(전체)」 및 「상병분류기호(완전코드)」와 대조함(2026-10-30). 엑셀의 점 없는 코드는 아래에서 점을 넣어 표시함.
+저장된 **KCD9\_251216(6).xlsx**의 「상병분류기호(전체)」 및 「상병분류기호(완전코드)」와 대조함(2026-10-30). 엑셀의 점 없는 코드는 아래에서 점을 넣어 표시함.
 
 **L01.0·L02·L03·M72.6은 불완전코드**이므로 그대로 최종 진단·청구 코드로 사용하지 않음. 부위·병변 유형이 확인되면 해당 완전코드를 선택하고, 상세불명 코드는 실제로 정보가 불충분할 때 사용함.
 
 ### <mark style="color:orange;">농가진·단독</mark>
 
-<table><thead><tr><th>코드</th><th>공식 한글명</th><th>공식 영문명</th></tr></thead><tbody><tr><td>L01.00</td><td>비수포성 농가진</td><td>Non-bullous impetigo</td></tr><tr><td>L01.02</td><td>수포성 농가진</td><td>Bullous impetigo</td></tr><tr><td>L01.08</td><td>기타 농가진</td><td>Other impetigo</td></tr><tr><td>L01.09</td><td>상세불명의 농가진</td><td>Impetigo, unspecified</td></tr><tr><td>A46</td><td>단독(丹毒)</td><td>Erysipelas</td></tr></tbody></table>
+| 코드     | 공식 한글명    | 공식 영문명                |
+| ------ | --------- | --------------------- |
+| L01.00 | 비수포성 농가진  | Non-bullous impetigo  |
+| L01.02 | 수포성 농가진   | Bullous impetigo      |
+| L01.08 | 기타 농가진    | Other impetigo        |
+| L01.09 | 상세불명의 농가진 | Impetigo, unspecified |
+| A46    | 단독(丹毒)    | Erysipelas            |
 
 ### <mark style="color:orange;">피부농양·종기·큰종기</mark>
 
-<table><thead><tr><th>부위</th><th>피부농양</th><th>종기</th><th>큰종기</th></tr></thead><tbody><tr><td>얼굴</td><td>L02.00</td><td>L02.01</td><td>L02.02</td></tr><tr><td>목</td><td>L02.10</td><td>L02.11</td><td>L02.12</td></tr><tr><td>몸통</td><td>L02.20</td><td>L02.21</td><td>L02.22</td></tr><tr><td>둔부</td><td>L02.30</td><td>L02.31</td><td>L02.32</td></tr><tr><td>사지</td><td>L02.40</td><td>L02.41</td><td>L02.42</td></tr><tr><td>기타 부위</td><td>L02.80</td><td>L02.81</td><td>L02.82</td></tr><tr><td>상세불명</td><td>L02.90</td><td>L02.91</td><td>L02.92</td></tr></tbody></table>
+| 부위    | 피부농양   | 종기     | 큰종기    |
+| ----- | ------ | ------ | ------ |
+| 얼굴    | L02.00 | L02.01 | L02.02 |
+| 목     | L02.10 | L02.11 | L02.12 |
+| 몸통    | L02.20 | L02.21 | L02.22 |
+| 둔부    | L02.30 | L02.31 | L02.32 |
+| 사지    | L02.40 | L02.41 | L02.42 |
+| 기타 부위 | L02.80 | L02.81 | L02.82 |
+| 상세불명  | L02.90 | L02.91 | L02.92 |
 
 ### <mark style="color:orange;">연조직염</mark>
 
-<table><thead><tr><th>코드</th><th>공식 한글명</th></tr></thead><tbody><tr><td>L03.00</td><td>손가락의 연조직염</td></tr><tr><td>L03.01</td><td>발가락의 연조직염</td></tr><tr><td>L03.10</td><td>팔의 연조직염</td></tr><tr><td>L03.11</td><td>다리의 연조직염</td></tr><tr><td>L03.2</td><td>얼굴의 연조직염</td></tr><tr><td>L03.30</td><td>흉벽의 연조직염</td></tr><tr><td>L03.31</td><td>복벽의 연조직염</td></tr><tr><td>L03.32</td><td>배꼽의 연조직염</td></tr><tr><td>L03.33</td><td>사타구니의 연조직염</td></tr><tr><td>L03.34</td><td>등[둔부를 제외한 모든 부분]의 연조직염</td></tr><tr><td>L03.35</td><td>둔부의 연조직염</td></tr><tr><td>L03.36</td><td>회음의 연조직염</td></tr><tr><td>L03.38</td><td>몸통의 기타 및 상세불명 연조직염</td></tr><tr><td>L03.8</td><td>기타 부위의 연조직염</td></tr><tr><td>L03.9</td><td>상세불명의 연조직염</td></tr></tbody></table>
+| 코드     | 공식 한글명                  |
+| ------ | ----------------------- |
+| L03.00 | 손가락의 연조직염               |
+| L03.01 | 발가락의 연조직염               |
+| L03.10 | 팔의 연조직염                 |
+| L03.11 | 다리의 연조직염                |
+| L03.2  | 얼굴의 연조직염                |
+| L03.30 | 흉벽의 연조직염                |
+| L03.31 | 복벽의 연조직염                |
+| L03.32 | 배꼽의 연조직염                |
+| L03.33 | 사타구니의 연조직염              |
+| L03.34 | 등\[둔부를 제외한 모든 부분]의 연조직염 |
+| L03.35 | 둔부의 연조직염                |
+| L03.36 | 회음의 연조직염                |
+| L03.38 | 몸통의 기타 및 상세불명 연조직염      |
+| L03.8  | 기타 부위의 연조직염             |
+| L03.9  | 상세불명의 연조직염              |
 
 ### <mark style="color:orange;">괴사성 근막염·감염성 근염</mark>
 
-<table><thead><tr><th>부위</th><th>괴사성 근막염</th><th>감염성 근염</th></tr></thead><tbody><tr><td>여러 부위</td><td>M72.60</td><td>M60.00</td></tr><tr><td>어깨부분</td><td>M72.61</td><td>M60.01</td></tr><tr><td>위팔</td><td>M72.62</td><td>M60.02</td></tr><tr><td>아래팔</td><td>M72.63</td><td>M60.03</td></tr><tr><td>손</td><td>M72.64</td><td>M60.04</td></tr><tr><td>골반 부분 및 대퇴</td><td>M72.65</td><td>M60.05</td></tr><tr><td>아래다리</td><td>M72.66</td><td>M60.06</td></tr><tr><td>발목 및 발</td><td>M72.67</td><td>M60.07</td></tr><tr><td>기타 부분</td><td>M72.68</td><td>M60.08</td></tr><tr><td>상세불명 부분</td><td>M72.69</td><td>M60.09</td></tr></tbody></table>
+| 부위         | 괴사성 근막염 | 감염성 근염 |
+| ---------- | ------- | ------ |
+| 여러 부위      | M72.60  | M60.00 |
+| 어깨부분       | M72.61  | M60.01 |
+| 위팔         | M72.62  | M60.02 |
+| 아래팔        | M72.63  | M60.03 |
+| 손          | M72.64  | M60.04 |
+| 골반 부분 및 대퇴 | M72.65  | M60.05 |
+| 아래다리       | M72.66  | M60.06 |
+| 발목 및 발     | M72.67  | M60.07 |
+| 기타 부분      | M72.68  | M60.08 |
+| 상세불명 부분    | M72.69  | M60.09 |
 
 _✽M60.0 역시 불완전코드임. 화농성 근육염은 확정 진단과 발생 부위에 맞는 감염성 근염 세부코드를 선택함. 안와·눈꺼풀·항문직장·유방·생식기 등은 별도 부위 분류와 포함·제외 지침을 확인하여 일반 L02/L03 표를 기계적으로 적용하지 않음._
 
@@ -529,7 +584,7 @@ _✽M60.0 역시 불완전코드임. 화농성 근육염은 확정 진단과 발
 * [ACE. Bacterial skin and soft tissue infections - diagnosis and antibiotic prescribing. 2026](https://www.ace-hta.gov.sg/healthcare-professionals/ace-repository-for-clinical-guidelines/bacterial-skin-and-soft-tissue-infections----diagnosis-and-antibiotic-prescribing/) - 일차진료의 좁은 범위 항생제·최단 유효기간 원칙 및 보조 corticosteroid 근거 검토
 * [Talan DA, et al. Trimethoprim-Sulfamethoxazole versus Placebo for Uncomplicated Skin Abscess. N Engl J Med. 2016](https://pubmed.ncbi.nlm.nih.gov/26962903/)
 * [Daum RS, et al. A Placebo-Controlled Trial of Antibiotics for Smaller Skin Abscesses. N Engl J Med. 2017](https://pubmed.ncbi.nlm.nih.gov/28657870/)
-* [Babiker A, et al. Adjunctive linezolid versus clindamycin for toxin inhibition in β-lactam-treated patients with invasive group A streptococcal infections: a retrospective cohort study with target trial emulation. Lancet Infect Dis. 2025;25(3):265-275](https://doi.org/10.1016/S1473-3099(24)00507-3)
+* [Babiker A, et al. Adjunctive linezolid versus clindamycin for toxin inhibition in β-lactam-treated patients with invasive group A streptococcal infections: a retrospective cohort study with target trial emulation. Lancet Infect Dis. 2025;25(3):265-275](https://doi.org/10.1016/S1473-3099\(24\)00507-3)
 * [ASHP/IDSA/PIDS/SIDP. Vancomycin therapeutic monitoring consensus guideline. 2020](https://www.idsociety.org/practice-guideline/vancomycin/)
 * [CDC. Clinical Overview of Vibriosis. 2024](https://www.cdc.gov/vibrio/hcp/clinical-overview/)
 * [NICE NG141. Cellulitis and erysipelas: antimicrobial prescribing. 2019](https://www.nice.org.uk/guidance/ng141/chapter/Recommendations) - 정주요법 48시간 재검토·재발 예방요법의 선택 기준
@@ -539,8 +594,7 @@ _✽M60.0 역시 불완전코드임. 화농성 근육염은 확정 진단과 발
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인. 허가 외 사용과 급여 인정은 동일하지 않음
-* 저장된 KCD9_251216(6).xlsx - 상병분류기호(전체), 상병분류기호(완전코드); 불완전코드 표기 및 부위별 세부코드 대조
-* [삼성서울병원 약제부. 약품정보변경 공지: Cephalexin 500mg(제약회사 변경). 2026](https://www.samsunghospital.com/dept/main/bbsView.do?CID=35876&DP_CODE=PH&MENU_ID=006029) - 케파신캡슐 생산 중단 및 팔렉신캡슐 대체 공지
+* 저장된 KCD9\_251216(6).xlsx - 상병분류기호(전체), 상병분류기호(완전코드); 불완전코드 표기 및 부위별 세부코드 대조
 
 ***
 
