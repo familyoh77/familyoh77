@@ -17,7 +17,7 @@
 
 #### <mark style="color:$primary;">산후우울기분 (Postpartum blues)</mark>
 
-* 출산 후 일시적으로 발생하는 경증 우울
+* 출산 후 일시적으로 발생하는 가벼운 기분 변화
 * 출산 후 2\~3일 내 발생하여 2주 내 자연 소실
 * 빈도 : 산모의 30\~70%
 * 증상 : 불쾌감, 불면, 감정 기복/정서 불안, 집중력 저하
@@ -68,7 +68,7 @@
 * 체중 또는 식욕 변화
 * 집중력 저하
 
-**중등도 이상에서 두드러지는 증상**
+**추가로 확인할 증상**
 
 * 스스로 가치가 없다는 생각 또는 죄책감
 * 사회적 상호 작용 또는 책임 있는 일을 피함
@@ -79,20 +79,20 @@
 * 신생아 또는 다른 자녀에 대한 관심 상실
 * 엄마로서의 능력에 대한 의심
 * 아기의 건강·안전에 대한 과도한 걱정 또는 원치 않는 반복적 침습 사고
-  * 예) “아기를 떨어뜨리면 어쩌지” 등 자신의 바람과 달리 반복적으로 떠올라 두려움·고통을 유발하는 자아이질적(ego-dystonic) 사고
+  * 예) "아기를 떨어뜨리면 어쩌지" 등 자신의 바람과 달리 반복적으로 떠올라 두려움·고통을 유발하는 자아이질적(ego-dystonic) 사고
 * 부모-영아 유대 형성의 어려움(bonding difficulties)
   * 눈맞춤 감소, 영아 신호에 대한 반응성 저하, 유대 형성 지연 등으로 나타남
-* 망상 또는 환각
+* 망상 또는 환각 (산후 정신증 감별 필요)
 
-**침습적 사고(Intrusive thoughts) vs 해코지 의도(Infanticidal ideation)**
+**침습적 사고 vs 실제 영아 위해 의도**
 
-<table><thead><tr><th width="107">항목</th><th>침습적 사고</th><th>해코지 의도</th></tr></thead><tbody><tr><td>자아 일치성</td><td>대개 자아이질적(ego-dystonic)</td><td>자아동조적(ego-syntonic)이거나 현실검증력 저하 가능</td></tr><tr><td>환자 반응</td><td>사고를 두려워하고 회피하며 도움을 구함</td><td>실행 의도·계획·명령 환청·망상이 있거나 사고로 인한 괴로움이 적을 수 있음</td></tr><tr><td>임상 대응</td><td>의도·계획·정신증 여부를 평가하고 OCD 감별, 교육·CBT 등 치료</td><td>영아 안전 확보 후 즉시 응급 평가; 포괄적 평가 전까지 영아와 단둘이 두지 않음</td></tr></tbody></table>
+<table><thead><tr><th width="107">항목</th><th>침습적 사고</th><th>실제 영아 위해 의도</th></tr></thead><tbody><tr><td><strong>자아 일치성</strong></td><td>대개 자아이질적(ego-dystonic)</td><td>자아동조적(ego-syntonic)이거나 현실검증력 저하 가능</td></tr><tr><td><strong>환자 반응</strong></td><td>사고를 두려워하고 회피하며 도움을 구함</td><td>실행 의도·계획·명령 환청·망상이 있거나 사고로 인한 괴로움이 적을 수 있음</td></tr><tr><td><strong>임상 대응</strong></td><td>의도·계획·정신증 여부를 평가하고 OCD 감별, 교육·CBT 등 치료</td><td>영아 안전 확보 후 즉시 응급 평가; 포괄적 평가 전까지 영아와 단둘이 두지 않음</td></tr></tbody></table>
 
 {% hint style="info" %}
 **자아이질적(ego-dystonic) 사고와 자아동조적(ego-syntonic) 사고**
 
-* 자아이질적 : 자신의 가치·바람과 맞지 않는 생각을 원치 않는데 경험하며 두려워함. 예) “아기를 해치고 싶지 않은데, 계단에서 떨어뜨리는 생각이 자꾸 떠올라 무섭다.”
-* 자아동조적 : 생각을 자신의 믿음·판단과 일치하는 것으로 받아들임. 산후 정신증에서는 “아기를 해치는 것이 오히려 아기를 구하는 길이다”라는 망상적 확신으로 나타날 수 있음.
+* 자아이질적 : 자신의 가치·바람과 맞지 않는 생각을 원치 않는데 경험하며 두려워함. 예) "아기를 해치고 싶지 않은데, 계단에서 떨어뜨리는 생각이 자꾸 떠올라 무섭다."
+* 자아동조적 : 생각을 자신의 믿음·판단과 일치하는 것으로 받아들임. 산후 정신증에서는 "아기를 해치는 것이 오히려 아기를 구하는 길이다"라는 망상적 확신으로 나타날 수 있음.
 {% endhint %}
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
@@ -100,24 +100,24 @@
 <mark style="color:$danger;">**즉각 조치**</mark>
 
 * 자살 실행 의도, 수단에 접근 가능한 구체적 계획, 최근 자살 시도·중단된 시도 또는 스스로 안전을 유지하기 어려운 상태
-* 영아 또는 다른 자녀를 해칠 의도·계획, 또는 해치라는 명령 환청¹⁾ `산후 정신증`
-* 출산 후 급격히 발생한 환청·망상, 조증·혼재성 증상, 심한 혼란·긴장증·와해 행동 (대개 출산 후 2주 이내, 4주 이후에도 가능) `산후 정신증` `양극성장애`
-* 정신 증상과 함께 의식 변화·경련·심한 두통·시야 이상·발열 동반 `산후 자간증` `뇌정맥동혈전증` `섬망`
-* 섭취 불가로 인한 탈수·신체 상태 악화 `중증 우울삽화`
-* 수유 영아가 깨우기 어렵거나 호흡 이상·청색증 `영아 약물 이상반응`
+* 영아 또는 다른 자녀를 해칠 의도·계획, 또는 해치라는 명령 환청¹⁾  `산후 정신증`
+* 출산 후 급격히 발생한 환청·망상, 조증·혼재성 증상, 심한 혼란·긴장증·와해 행동 (대개 출산 후 2주 이내, 4주 이후에도 가능)  `산후 정신증` `양극성장애`
+* 정신 증상과 함께 의식 변화·경련·심한 두통·시야 이상·발열 동반  `산후 자간증` `뇌정맥동혈전증` `섬망`
+* 섭취 불가로 인한 탈수·신체 상태 악화  `중증 우울삽화`
+* 수유 영아가 깨우기 어렵거나 호흡 이상·청색증  `영아 약물 이상반응`
 
-> ¹⁾_아기를 다치게 할까 봐 두려운 자아이질적 침습적 사고와 구별 필요; 보존된 현실검증력 아래 실제 의도·계획이 없는 자아이질적 침습적 사고만으로 일률적으로 응급이송하지는 않으나, 안전을 확인하고 OCD·우울증을 평가_
+> ¹⁾_아기를 다치게 할까 봐 두려워하는 자아이질적 침습적 사고와 구별 필요; 이러한 사고는 자신의 바람과 달리 떠오르며, 대개 현실검증력이 보존되고 실제 위해 의도·계획이 없음_
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
 * **(당일)** 자살·자해 사고 또는 EPDS 10번 문항 1점 이상이나 즉각적 위해가 명확하지 않음
-* **(당일)** 극도의 무기력으로 영아 돌봄 불가·방치 위험 또는 섭식·수분 섭취 현저한 저하 `중증 우울삽화`
-* **(당일)** 항우울제 복용 중 수유 영아의 과도한 졸림·수유 불량·체중 증가 불량 `영아 약물 이상반응`
-* 우울 증상과 함께 초조·과민·수면욕구 감소·사고 비약 동반 [`혼재성 양상`](027_-depression.md#dsm-5-tr-specifiers) `양극성장애`
-* 조증·경조증 과거력 또는 양극성장애·산후 정신증 가족력이 있는 산후 우울 삽화²⁾ [`양극성 우울증`](027_-depression.md#bipolar-screen)
+* **(당일)** 극도의 무기력으로 영아 돌봄 불가·방치 위험 또는 섭식·수분 섭취 현저한 저하  `중증 우울삽화`
+* **(당일)** 항우울제 복용 중 수유 영아의 과도한 졸림·수유 불량·체중 증가 불량  `영아 약물 이상반응`
+* 우울 증상과 함께 초조·과민·수면욕구 감소·사고 비약 동반  [`혼재성 양상`](027_-depression.md#dsm-5-tr-specifiers) `양극성장애`
+* 조증·경조증 과거력 또는 양극성장애·산후 정신증 가족력이 있는 산후 우울 삽화²⁾  [`양극성 우울증`](027_-depression.md#bipolar-screen)
 * 현재 진행 중인 친밀한 파트너 폭력 또는 아동 안전 우려
 
-> ²⁾_다음 중 1개 이상 해당 시 항우울제 단독 투여 전 양극성장애 배제 필수 : ① 과거 짧은 수면에도 피로 없이 활력이 유지되고 활동성이 증가한 시기(조증·경조증) 경험, ② 산후 수일\~수주 내 급격한 발병, ③ 양극성장애 또는 산후 정신증의 개인력·가족력, ④ 항우울제 시작 후 초조·불면·충동성·혼재성 양상 출현_
+> ²⁾_양극성장애를 의심할 단서(이 소견만으로 진단하지 않음) : ① 과거 짧은 수면에도 피로 없이 활력이 유지되고 활동성이 증가한 시기(조증·경조증) 경험, ② 산후 수일\~수주 내 급격한 발병, ③ 양극성장애 또는 산후 정신증의 개인력·가족력, ④ 항우울제 시작 후 초조·불면·충동성·혼재성 양상 출현_
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
@@ -130,7 +130,7 @@
 
 ## <mark style="color:green;">진단</mark>
 
-* DSM-5-TR의 주산기 발병 명시자는 임신 중 또는 산후 4주 이내 발병에 적용하나, 임상적으로는 산후 12개월까지 평가·관리하며, 진단 기준 자체는 일반적인 [주요우울장애](027_-depression.md#dsm-5-tr)와 동일함
+* 진단 기준은 일반 [주요우울장애](027_-depression.md#dsm-5-tr)와 동일하며, 산후 12개월까지 평가·관리함
 * 선별검사는 진단 기준이 아니라 위험군 선별 도구이며, 확진은 면담으로 함
   * 자살·영아 위해·정신증 소견이 없는 선별 양성자는 1\~2주 내 진단 면담을 시행함
 * 면담에서는 증상 수·지속기간·기능 저하를 확인하고, 자살·영아 위해 위험, 조증·경조증, 정신증, 불안·OCD·PTSD·물질사용 및 의학적 원인을 함께 평가함
@@ -156,15 +156,15 @@
 EPDS는 주산기 집단에서 널리 검증되었고 불안 관련 증상을 함께 포착하는 장점이 있음. PHQ-9도 실무적으로 사용할 수 있고 검사 특성은 대체로 비슷하므로, 동일한 검증 도구를 반복 사용하여 변화를 추적하는 것이 중요함
 {% endhint %}
 
-#### <mark style="color:$primary;">에든버러 산후우울증 척도 (Edinburgh Postnatal Depression Scale, EPDS)</mark>
+#### <mark style="color:$primary;">에든버러 산후우울증 척도 (Edinburgh Postnatal Depression Scale, EPDS)</mark> <a href="#edinburgh-postnatal-depression-scale-epds" id="edinburgh-postnatal-depression-scale-epds"></a>
 
-* [10문항 자기보고식 척도](https://ourbaby.seoul.kr/program/universal?utm_source=chatgpt.com)
+* [10문항 자기보고식 척도](https://ourbaby.seoul.kr/program/universal)
 * 최근 7일의 상태를 평가; 임신 중 및 출산 후 첫 1년 동안 반복 적용 가능
 * 선별 기준
   * 국제 개별 환자 자료 메타분석에서는 ≥11점에서 민감도와 특이도의 균형이 가장 좋았음 <mark style="color:$info;">\[BMJ 2020]</mark>
   * 서울아기 건강 첫걸음 사업 사이트에서도 10점 초과(≥11점)를 추가 평가 기준으로 안내함
   * 한국판 검증 연구에서는 ≥10점을 절단점으로 제안함 <mark style="color:$info;">\[신경정신의학 2008]</mark>
-* 적용 기준 이상이면 선별 양성이며 진단 면담이 필요함; 총점만으로 진단하거나 중증도를 확정하지 않음
+* 선택한 절단점 이상이면 선별 양성이며 진단 면담이 필요함; 총점만으로 진단하거나 중증도를 확정하지 않음
 * 10번 자해 문항이 1점 이상이면 총점과 무관하게 즉시 자살위험을 면담하고, 계획·의도·수단·보호요인에 따라 긴급도를 결정함
 
 ### <mark style="color:orange;">검사</mark>
@@ -226,14 +226,14 @@ class B,H,I plain
   * 수유만을 이유로 효과적인 유지약을 일률적으로 교체하지 않음
 * 산후 정신증·조증·혼재성 양상은 일반 단극성 우울증 알고리듬에서 분리함
 
-**KMAP-DD 2025 국내 전문가 합의 설문 결과**
+**KMAP-DD 2025 산후 주요우울장애 약물치료 전문가 합의**
 
 <table><thead><tr><th width="57"></th><th width="145">임상 상황</th><th>1차 치료</th><th>2차 치료</th></tr></thead><tbody><tr><td colspan="2"><strong>경증~중등증</strong></td><td>항우울제 단독, 항우울제+비정형 항정신병제</td><td>AAP 단독, AD+AD, AD+기분조절제, 기분조절제+AAP, 기분조절제 단독</td></tr><tr><td rowspan="2"><strong>중증</strong></td><td><strong>정신병적 양상(-)</strong></td><td>항우울제+비정형 항정신병제, 항우울제 단독</td><td>AAP 단독, AD+AD, AD+기분조절제, 기분조절제+AAP, 기분조절제 단독</td></tr><tr><td><strong>정신병적 양상(+)</strong></td><td>항우울제+비정형 항정신병제 (최우선*)<br>비정형 항정신병제 단독</td><td>기분조절제+AAP, AD+기분조절제, AD 단독, AD+AD, 기분조절제 단독</td></tr></tbody></table>
 
 > _<mark style="color:$info;">\*최우선(treatment of choice). AD=항우울제, AAP=비정형 항정신병제.</mark>_\
 > _<mark style="color:$info;">국내 전문가 합의 결과이며 RCT 기반의 국제 주산기 지침과 권고 강도가 다를 수 있음.</mark>_
 >
-> _<mark style="color:$info;">Ref. 대한우울·조울병학회, 대한정신약물학회. 한국형 우울장애 약물치료 지침서 2025 (Wang SM et al. J Korean Neuropsychiatr Assoc 2025;64(3):213-220)</mark>_
+> _<mark style="color:$info;">Ref. 대한우울·조울병학회, 대한정신약물학회. 한국형 우울장애 약물치료 알고리듬 2025 (Wang SM et al. J Korean Neuropsychiatr Assoc 2025;64(3):213-220)</mark>_
 
 * 정신병적 양상은 산후 정신증·양극성장애 여부를 먼저 평가하고, 응급·입원 경로를 우선함
 * 경증\~중등증 주산기·산후우울증에서 비정형 항정신병제 병합을 일률적인 초기 치료로 적용하지 않으며, 일반적으로 심리치료 또는 항우울제 단독을 우선함
@@ -242,7 +242,7 @@ class B,H,I plain
 **임상에서 자주 놓치는 점**
 
 • **선별 양성=진단으로 간주** → 반드시 진단 면담·중증도·기능·자살위험 평가\
-• **양극성 장애 미감별** → 항우울제 단독 투여 후 조증 전환 또는 혼재성 삽화 유발\
+• **양극성장애 미감별** → 항우울제 단독 투여 후 조증 전환 또는 혼재성 삽화 유발\
 • **자아이질적 침습적 사고=해코지 의도로 간주** → 의도·계획·정신증 여부를 구분하여 낙인과 실제 위험 누락을 모두 방지\
 • **수면 부족 미개입** → 중요한 교정 가능 악화 요인, 특히 양극성장애·산후 정신증 위험군에서 수면 보호 필요
 {% endhint %}
@@ -250,18 +250,18 @@ class B,H,I plain
 ### <mark style="color:orange;">임신 중 우울증 치료 결정</mark>
 
 * **모성 우울증의 위험** : 조산(OR 1.46), 저체중출생(OR 1.90), 제왕절개(위험차 +3.5%p) 등 불리한 임신 결과와 연관됨 <mark style="color:$info;">\[JAMA Psychiatry 2026]</mark>
-  * 임신 전 우울증 병력은 임신오조(OR 5.2), 임신 초기 우울 증상은 전자간증(보정 OR 2.5)과도 연관되나, 관찰 연구로 인과관계를 확정할 수 없음
-* **선천 기형** : 모성 우울증과 기타 특성을 보정한 대규모 코호트에서 SSRI와 심장 기형의 연관성은 유의하지 않았음(보정 RR 1.06, 95% CI 0.93\~1.22) \[NEJM 2014]
-  * 상담용 절대위험은 전체 선천 기형 약 3/100 vs 항우울제 노출 3.2/100, 심장 기형 약 1/100 vs 1.1/100으로 제시됨 \[JAMA Psychiatry 2026]; 작은 잔여 위험은 배제할 수 없음
-* **신경발달장애** : 항우울제 노출과 자폐스펙트럼장애의 연관성은 교란 보정 후 약화되었으며, 형제자매 비교에서는 뚜렷하지 않았음(HR 0.86, 95% CI 0.60\~1.23); 신경발달장애 전체도 유사했음(HR 0.97) \[JAMA Intern Med 2022]
-* **신생아 지속성 폐고혈압(PPHN)** : 임신 후기 SSRI 노출군과 비노출군의 비보정 절대위험은 약 3명 vs 2명/1,000명이며, 우울증 산모로 제한하고 교란을 보정하면 연관성이 유의하지 않았음(OR 1.10, 95% CI 0.94\~1.29) \[JAMA 2015]
-  * 일차성 PPHN에 한정하면 작은 연관성이 보고됨(OR 1.28, 95% CI 1.01\~1.64)
+  * 임신 전 우울증 병력은 임신오조(OR 5.2 <mark style="color:$info;">\[JAMA Psychiatry 2026]</mark>), 임신 초기 우울 증상은 전자간증(보정 OR 2.5 <mark style="color:$info;">\[Obstet Gynecol 2000]</mark>)과도 연관되나, 관찰 연구로 인과관계를 확정할 수 없음
+* **선천 기형** : 모성 우울증과 기타 특성을 보정한 대규모 코호트에서 SSRI와 심장 기형의 연관성은 유의하지 않았음(보정 RR 1.06, 95% CI 0.93\~1.22) <mark style="color:$info;">\[NEJM 2014]</mark>
+  * 상담용 절대위험은 전체 선천 기형 약 3/100 vs 항우울제 노출 3.2/100, 심장 기형 약 1/100 vs 1.1/100으로 제시됨 <mark style="color:$info;">\[JAMA Psychiatry 2026]</mark>; 작은 잔여 위험은 배제할 수 없음
+* **신경발달장애** : 항우울제 노출과 자폐스펙트럼장애의 연관성은 교란 보정 후 약화되었으며, 형제자매 비교에서는 뚜렷하지 않았음(HR 0.86, 95% CI 0.60\~1.23); 신경발달장애 전체도 유사했음(HR 0.97) <mark style="color:$info;">\[JAMA Intern Med 2022]</mark>
+* **신생아 지속성 폐고혈압(PPHN)** : 임신 후기 SSRI 노출군과 비노출군의 비보정 절대위험은 약 3명 vs 2명/1,000명이며, 우울증 산모로 제한하고 교란을 보정하면 연관성이 유의하지 않았음(보정 OR 1.10, 95% CI 0.94\~1.29) <mark style="color:$info;">\[JAMA 2015]</mark>
+  * 일차성 PPHN에 한정하면 작은 연관성이 보고됨(보정 OR 1.28, 95% CI 1.01\~1.64)
 * **신생아 적응 증후군(PNAS)** : 임신 후기 SSRI 노출 신생아의 최대 30%에서 신경과민·호흡곤란·수유 곤란 등이 나타날 수 있으나, 대부분 수일\~2주 내 지지치료로 호전됨
   * 출생 후 호흡·체온·수유 상태를 관찰하고 증상이 있으면 평가함; 건강한 만삭아·후기 미숙아에게 일률적인 추가 검사는 필요하지 않으며, benzodiazepine 병용 시 관찰을 강화함
 * **산후 출혈** : 분만 전 1개월 이내 SSRI·SNRI 노출은 위험의 소폭 증가(2배 미만)와 연관되나 적응증에 의한 교란이 있을 수 있음; 분만 담당 의료진과 복용 사실을 공유함
-* **중단과 재발** : 중증·재발성 우울증에서는 임신 중 항우울제 중단 시 재발 위험이 증가할 수 있음 \[JAMA 2006]
-  * 메타분석에서 중증·재발성 우울증은 RR 2.30(95% CI 1.58\~3.35)이었으나, 경증·중등증에서는 유의하지 않았음 \[J Clin Psychiatry 2020]
-  * 다른 산전 코호트에서는 항우울제 사용군과 비사용군 간 주요우울삽화 발생 위험에 뚜렷한 차이가 없었음(HR 0.88, 95% CI 0.51\~1.50) \[Epidemiology 2011]
+* **중단과 재발** : 중증·재발성 우울증에서는 임신 중 항우울제 중단 시 재발 위험이 증가할 수 있음 <mark style="color:$info;">\[JAMA 2006]</mark>
+  * 메타분석에서 중증·재발성 우울증은 RR 2.30(95% CI 1.58\~3.35)이었으나, 경증·중등증에서는 유의하지 않았음 <mark style="color:$info;">\[J Clin Psychiatry 2020]</mark>
+  * 다른 산전 코호트에서는 항우울제 사용군과 비사용군 간 주요우울삽화 발생 위험에 뚜렷한 차이가 없었음(HR 0.88, 95% CI 0.51\~1.50) <mark style="color:$info;">\[Epidemiology 2011]</mark>
   * 과거 삽화 수·중증도, 이전 중단 후 재발, 치료 반응 및 환자 선호를 반영하여 개별 결정함
 * **용량 조정** : 임신 중 약동학 변화로 혈중 농도가 낮아질 수 있음; 증상 악화 시 복약순응도와 진단을 재확인하고 검증 척도로 추적하며 용량을 개별 조정함
 * **상담 원칙** : 미치료 질환의 모체·태아 위험, 치료의 이익, 약물 노출의 잠재적 위험과 불확실성을 가능하면 절대위험으로 설명함; 필요한 치료를 임의로 중단하지 않도록 안내하며, 개별화된 의사결정을 시행함 <mark style="color:$info;">\[CANMAT 2024]</mark>
@@ -281,7 +281,7 @@ Society for Maternal-Fetal Medicine은 SSRI의 잠재적 위험을 미치료 우
 * 규칙적 신체활동 : 산후 회복 상태에 맞춰 걷기 등 가벼운 활동부터 점진적으로 늘림
 * 수면 박탈 적극 관리 : 보호자와 야간 돌봄·수유 시간을 미리 나누고 필요시 분유 보충을 고려하며, 휴대전화 알림을 줄여 가능한 수면 구간을 보호함
 * 실제 수면시간과 수면욕구 감소·기분 변화를 간단히 기록
-  * 양극성장애·산후정신증 고위험군에서 '잠을 거의 자지 않아도 피곤하지 않은 상태'를 경고 신호로 평가
+  * 양극성장애·산후 정신증 고위험군에서 '잠을 거의 자지 않아도 피곤하지 않은 상태'를 경고 신호로 평가
 * 신생아 수면 관리 (필요시 주변의 도움 요청)
 * 적당한 영양 및 수분 섭취
 * 균형 잡힌 식사와 결핍 교정
@@ -300,7 +300,7 @@ Society for Maternal-Fetal Medicine은 SSRI의 잠재적 위험을 미치료 우
 ### <mark style="color:orange;">신경조절치료</mark>
 
 * 반복적 경두개 자기자극술(rTMS) : 일반 주요우울장애의 근거를 토대로 항우울제 반응이 불충분한 환자에서 전문기관이 고려할 수 있으나, 주산기·산후 집단에 특화된 연구는 적고 비무작위 연구가 포함되어 근거의 확실성이 낮음
-  * KMAP-DD 2025에서는 임신 중 경도·중등도 및 정신병적 양상이 없는 중증 삽화에서 rTMS가 1차 치료로 새로 포함됨
+  * KMAP-DD 2025에서는 임신 중 경증·중등증 및 정신병적 양상이 없는 중증 삽화에서 rTMS가 1차 치료로 새로 포함됨
 * 경두개 직류자극(tDCS) : 주산기·산후우울증에 대한 효과와 장기 안전성이 확립되지 않은 연구 단계의 치료이며 표준치료 또는 특정 재택기기를 권고하지 않음
 * 전기경련요법(ECT) : 정신병적·긴장성 우울증, 급성 자살위험, 심한 영양·신체상태 악화 또는 신속한 반응이 필요한 경우 정신건강의학과에서 고려
 
@@ -324,16 +324,18 @@ Society for Maternal-Fetal Medicine은 SSRI의 잠재적 위험을 미치료 우
 
 * 과거 효과적이었던 항우울제가 있으면 임신·수유 안전성과 환자 선호를 함께 고려하여 우선 검토함
 * 새로 시작하는 경우 sertraline, escitalopram을 우선 고려할 수 있음 - 수유 중 자료가 비교적 충분하고 영아 노출이 낮음
+* 국제 수유 자료(LactMed 등)와 국내 제품 설명서의 수유 관련 권고가 다를 수 있으므로, 제품별 제한을 확인하고 치료·수유 계획을 개별 결정함
+  * sertraline 설명서는 유익성이 위험성을 상회한다고 판단되지 않는 한 수유 중 투여를 권장하지 않으며, escitalopram 설명서는 투여하지 않거나 투여 시 수유 중단을 안내함
 * 저용량으로 시작하여 증상·내약성에 따라 치료용량까지 증량
   * 용량 조절 중 검증된 척도의 점수 변화와 일상 기능의 회복 정도로 치료 반응을 추적함
 * paroxetine : 수유 중 영아 노출은 낮지만 다음 임신 가능성까지 고려하면 새로 시작하는 약으로는 후순위가 될 수 있음; 이미 효과적으로 복용 중이면 임의 교체하지 않음
 * mirtazapine : 수유 중 자료가 sertraline·escitalopram보다 적고 산모 진정·체중 증가 가능성이 있어 보통 후순위로 고려함; SSRI 불내성이거나 불면·식욕저하가 두드러진 경우 선택할 수 있으며 영아의 졸림·수유 상태를 관찰함
-* nortriptyline : TCA 계열은 과량 복용 시 치명적이므로 자살 위험이 있는 경우 1차 선택으로는 피함
+* nortriptyline : TCA 계열은 과량 복용 시 치명적이므로 자살 위험이 있는 경우 1차 선택으로는 피함; 설명서상 수유부 투여 금기
 * fluoxetine : 반감기가 길고 활성 대사체로 영아 혈중농도가 상대적으로 높아, 수유 중 새로 시작하는 약으로는 후순위; 임신 중부터 효과적으로 복용해 왔다면 유지 가능
 * venlafaxine·duloxetine 등 SNRI : 수유 자료가 sertraline·escitalopram보다 적어, 과거 효과가 확인된 경우의 유지를 우선 고려
 * 신생아 모니터링 : 모유 수유 중 항우울제 복용 시 영아의 졸림, 수유 장애, 체중 증가 불량 여부 관찰
 
-<table><thead><tr><th width="210">항우울제</th><th width="106">시작 (㎎/d)</th><th width="134">주요우울장애 범위 (㎎/d)</th><th>비고</th></tr></thead><tbody><tr><td>sertraline <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A0310A0239"><mark style="color:blue;">졸로푸트</mark></a><mark style="color:blue;">]</mark></td><td>25~50</td><td>50~200</td><td>새로 시작하는 경우 고려</td></tr><tr><td>escitalopram <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11AOOOOO5475"><mark style="color:blue;">렉사프로</mark></a><mark style="color:blue;">]</mark></td><td>5~10</td><td>10~20</td><td>새로 시작하는 경우 고려</td></tr><tr><td>paroxetine <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A0740A0377"><mark style="color:blue;">세로자트</mark></a><mark style="color:blue;">]</mark></td><td>10~20</td><td>20~50</td><td>수유 중 영아 노출 낮음; 새로 시작 시 후순위</td></tr><tr><td>mirtazapine <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB1118"><mark style="color:blue;">레메론</mark></a><mark style="color:blue;">]</mark></td><td>15</td><td>15~45</td><td>2차 선택; 진정·체중 증가</td></tr><tr><td>nortriptyline <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A1130A0033"><mark style="color:blue;">센시발</mark></a><mark style="color:blue;">]</mark></td><td>25</td><td>25~150</td><td>자살 위험이 있는 경우 주의</td></tr></tbody></table>
+<table><thead><tr><th width="210">항우울제</th><th width="106">시작 (㎎/d)</th><th width="134">주요우울장애 범위 (㎎/d)</th><th>비고</th></tr></thead><tbody><tr><td>sertraline <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A0310A0239"><mark style="color:blue;">졸로푸트</mark></a><mark style="color:blue;">]</mark></td><td>25~50</td><td>50~200</td><td>새로 시작하는 경우 고려</td></tr><tr><td>escitalopram <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11AOOOOO5475"><mark style="color:blue;">렉사프로</mark></a><mark style="color:blue;">]</mark></td><td>5~10</td><td>10~20</td><td>새로 시작하는 경우 고려</td></tr><tr><td>paroxetine <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A0740A0377"><mark style="color:blue;">세로자트</mark></a><mark style="color:blue;">]</mark></td><td>10~20</td><td>20~50</td><td>수유 중 영아 노출 낮음; 새로 시작 시 후순위</td></tr><tr><td>mirtazapine <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB1118"><mark style="color:blue;">레메론</mark></a><mark style="color:blue;">]</mark></td><td>15</td><td>15~45</td><td>2차 선택; 진정·체중 증가</td></tr><tr><td>nortriptyline <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A1130A0033"><mark style="color:blue;">센시발</mark></a><mark style="color:blue;">]</mark></td><td>25</td><td>50~150</td><td>자살 위험 시 주의; 설명서상 수유부 금기</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">Neuroactive Steroids (GABA-A 양성 조절제)</mark>
 
@@ -342,7 +344,7 @@ Society for Maternal-Fetal Medicine은 SSRI의 잠재적 위험을 미치료 우
 **Zuranolone**
 
 * 경구 GABA-A 양성 조절제; 미국·영국·EU 승인, 국내 미허가
-* 임신 3분기 또는 산후 4주 이내 시작된 중증 산후우울증으로 출산 후 12개월 이내인 환자에서 고려하도록 권고 \[ACOG 2026]
+* 임신 3분기 또는 산후 4주 이내 시작된 중증 산후우울증으로 출산 후 12개월 이내인 환자에서 고려하도록 권고 <mark style="color:$info;">\[ACOG 2026]</mark>
 * 미국 허가 용법 : 50 ㎎ qd 취침 전 지방 함유 음식과 함께 14일
 * 임상시험에서 위약 대비 효과 차이가 3일째부터 관찰되었으나, 장기 효과 지속성과 반복 투여에 관한 자료는 제한적임
 * 모유 이행량은 낮지만 영아 안전성 자료가 제한적이므로, 수유 여부는 치료 필요와 영아의 잠재적 위험을 함께 고려하여 결정
@@ -356,7 +358,6 @@ Society for Maternal-Fetal Medicine은 SSRI의 잠재적 위험을 미치료 우
 * 망상·환각, 혼란·와해 행동, 심한 기분 변동, 과민·초조, 수면욕구 감소, 조증·혼재성 증상 등으로 나타남
 * 자살·영아 살해 위험이 있는 정신과적 응급으로, 의심되면 즉시 응급실 또는 정신건강의학과로 의뢰하며 대개 입원 치료가 필요함
   * 전문 평가가 이루어질 때까지 보호자가 동행하고, 산모를 영아 또는 다른 자녀와 단둘이 두지 않도록 함
-  * 의식 변화·경련·발열·심한 두통 등이 동반되면 자간전증·자간증, 뇌정맥동혈전증, 감염 등 의학적 응급 원인도 함께 평가
 * 양극성장애 및 과거 산후 정신증과 강하게 연관되므로 관련 병력을 확인하고 의뢰 시 전달함; 항우울제 단독 치료는 피함
 * 급성 발병 시 산후 자간전증·자간증, 뇌정맥동혈전증, 감염·섬망, 갑상선 기능 이상, 자가면역 뇌염, 물질 관련 장애 등 의학적 원인도 감별함
 * 과거 산후 정신증 또는 양극성 I형 환자는 산전부터 정신건강의학과와 연계하여 출산 전후 예방치료·수면 보호·가족의 관찰 계획을 수립함
@@ -372,14 +373,14 @@ Society for Maternal-Fetal Medicine은 SSRI의 잠재적 위험을 미치료 우
 * 다음 임신 전 항우울제를 일률적으로 중단하거나 지속하지 않고, 특히 중증·재발성 우울증에서 중단 시 재발 위험이 증가할 수 있음을 설명하여 공동 결정함
 
 {% hint style="info" %}
-분만 직후 [esketamine](027_-depression.md#treatment-resistant-depression-trd) 0.2 ㎎/㎏ 단회 정맥 투여가 산전 우울 증상 산모의 산후 주요우울삽화를 줄였다는 RCT가 있으나 <mark style="color:$info;">\[BMJ 2024]</mark>, 단일 국가·단기 추적 연구로 표준 예방법은 아님
+분만 직후 esketamine 0.2 ㎎/㎏을 40분에 걸쳐 단회 정맥 주입하여 산전 우울 증상 산모의 산후 주요우울삽화를 줄였다는 RCT가 있으나 <mark style="color:$info;">\[BMJ 2024]</mark>, 단일 국가·단기 추적 연구로 표준 예방법은 아님
 {% endhint %}
 
 ***
 
-## <mark style="color:green;">배우자·공동양육자 우울증</mark>
+## <mark style="color:green;">배우자·공동양육자 우울증</mark> <a href="#partner-depression" id="partner-depression"></a>
 
-* 아기아버지에서 임상적으로 유의한 주산기 우울 증상은 약 8\~10%에서 보고됨
+* 아기 아버지에서 임상적으로 유의한 주산기 우울 증상은 약 8\~10%에서 보고됨
 * 산모의 우울증·관계 갈등·재정 불안·실업·정신질환 과거력이 위험인자임
 * 아버지 우울·불안은 자녀의 정서·행동 문제와 약한 연관성이 보고되며 산모의 정신건강과도 상호 영향을 줄 수 있음
 * 모든 배우자의 의무적 선별 근거는 충분하지 않지만, 산모 또는 영아를 진료하는 의료진은 공동양육자의 정신건강에도 주의를 기울이고 증상·위험이 있으면 표준화 도구로 평가함
@@ -426,7 +427,7 @@ Society for Maternal-Fetal Medicine은 SSRI의 잠재적 위험을 미치료 우
 * O99.3 임신, 출산 및 산후기에 합병된 신경계통의 질환 및 정신장애 Mental disorders and diseases of the nervous system complicating pregnancy, childbirth and the puerperium
 
 {% hint style="info" %}
-F53은 출산 후 6주 이내 시작되고 다른 분류 기준을 충족하지 않는 경우에만 사용함.
+F53은 출산 후 6주 이내 시작되고 다른 분류 기준을 충족하지 않는 경우에만 사용함(F53.0에는 출산후·분만후 우울증 NOS가 포함됨).
 
 주요우울삽화 진단 기준을 충족하면 F32.- 또는 F33.-, 양극성장애는 F31.-로 분류하며, O99.3의 병용 여부는 발병 시점·주진단 선정 및 실제 청구기준에 따라 확인함.
 {% endhint %}
@@ -435,19 +436,19 @@ F53은 출산 후 6주 이내 시작되고 다른 분류 기준을 충족하지 
 
 ## <mark style="color:purple;">처방례</mark>
 
-> **처방례 1.** 기본 - SSRI 단독 (모유 수유 산모)
+> **처방례 1. 기본 - SSRI 단독 (모유 수유 산모)**
 >
 > ```
 > 졸로푸트정 50 ㎎/T  0.5T  qd  아침  7~14일
 > 이후 졸로푸트정 50 ㎎/T  1T  qd  아침
-> ※ 수유와 병행을 고려할 수 있으나 영아 상태·과거 치료반응을 함께 평가; 영아 졸림·수유 장애 모니터링
+> ※ 제품 설명서의 수유 제한을 확인하고 영아 상태·과거 치료반응을 함께 평가; 영아 졸림·수유 장애 모니터링
 > ※ 18~25세 또는 자살위험이 높으면 시작·증량 1주 이내 검토; 그 외는 초기 1~2주 이내 추적, 안정화 후 2~4주 간격으로 조정(전화·원격 확인 병행 가능); 충분한 치료반응은 대개 4~8주에 평가
 > ※ 관해 후 최소 6~12개월 유지; 중단 기간은 용량·복용기간·중단증상에 따라 개별화
 > ```
 >
 > 약제 정보: [졸로푸트정·50 ㎎](https://health.kr/drug/A11A0310A0239)
 
-> **처방례 2.** 수면 장애 동반
+> **처방례 2. 수면 장애 동반**
 >
 > ```
 > 레메론정 15 ㎎/T  1T  qd  취침 시
@@ -459,30 +460,31 @@ F53은 출산 후 6주 이내 시작되고 다른 분류 기준을 충족하지 
 >
 > 약제 정보: [레메론정·15 ㎎](https://health.kr/drug/A11ABBBBB1118)
 
-> **처방례 3.** 불안 동반 또는 sertraline 대체
+> **처방례 3. 불안 동반 또는 sertraline 대체**
 >
 > ```
 > 렉사프로정 5 ㎎/T  1T  qd  아침  7~14일
 > 이후 렉사프로정 10 ㎎/T  1T  qd  아침
 > ※ 경증~중등도 간장애는 첫 2주 5 ㎎/d, 이후 반응에 따라 10 ㎎/d까지; 중증 간장애는 신중히 조절
-> ※ 수유와 병행을 고려할 수 있으나 영아 상태·과거 치료반응을 함께 평가
+> ※ QT 연장(선천성 포함)·QT 연장 약물 병용·MAO 억제제·pimozide 병용 금기
+> ※ 제품 설명서의 수유 제한을 확인하고 영아 상태·과거 치료반응을 함께 평가
 > ```
 >
 > 약제 정보: [렉사프로정·5 ㎎](https://health.kr/drug/A11AOOOOO5475) · [렉사프로정·10 ㎎](https://www.health.kr/drug/A11AOOOOO5474)
 
-> **처방례 4.** TCA 선택 시 (SSRI/SNRI 불내성, 만성 통증 동반)
+> **처방례 4. TCA 선택 시 (SSRI/SNRI 불내성, 만성 통증 동반)**
 >
 > ```
 > 센시발정 25 ㎎/T  1T  qd  취침 시  (저용량 시작 예)
 > → 내약성·우울 증상에 따라 치료용량으로 조절; 25 ㎎/d를 모든 환자의 유지용량으로 고정하지 않음
 > ※ TCA 계열은 과량 복용 시 치명적 - 자살 위험이 있는 경우 1차 선택 피함
 > ※ 항콜린성 부작용(입마름, 변비, 요 정체) 사전 설명
-> ※ 모유로 소량 분비 - 영아 모니터링 필요
+> ※ 제품 설명서상 수유부 투여 금기 - 수유 중 대체 처방으로 일률 적용하지 않음
 > ```
 >
 > 약제 정보: [센시발정·25 ㎎](https://health.kr/drug/A11A1130A0033)
 
-_✽비정형 항정신병제 증강, lithium, zuranolone 및 ECT는 양극성장애·정신증·치료저항성 여부와 수유·안전성을 평가하여 정신건강의학과 협진하에 결정함. quetiapine 25\~50 ㎎은 주로 진정 용량이므로 일반 산후우울증의 표준 증강 처방례로 제시하지 않음._
+_✽비정형 항정신병제 증강, lithium, zuranolone 및 ECT는 양극성장애·정신증·치료저항성 여부와 수유·안전성을 평가하여 정신건강의학과 협진하에 결정함. quetiapine 25\~50 ㎎은 주로 진정 용량이므로 일반 산후우울증의 표준 증강 처방례로 제시하지 않음. 각 약제의 금기·상호작용은 (☞ [항우울제](../231_/213_-antidepressants-and-anxiolytics.md#antidepressants))._
 
 ***
 
@@ -490,7 +492,7 @@ _✽비정형 항정신병제 증강, lithium, zuranolone 및 ECT는 양극성�
 
 > **산후우울증 약물 복용 안내**
 >
-> * 항우울제는 복용 후 **2\~4주 후부터** 서서히 효과가 나타납니다. 처음에는 효과가 느껴지지 않더라도 임의로 중단하지 마십시오.
+> * 항우울제는 복용 **2\~4주 후부터** 서서히 효과가 나타납니다. 처음에는 효과가 느껴지지 않더라도 임의로 중단하지 마십시오.
 > * 모유 수유 중에도 사용할 수 있는 항우울제가 있습니다. 약마다 모유 이행량과 영아 자료가 다르므로 주치의가 효과와 안전성을 함께 고려하여 선택합니다.
 > * 의료진이 수유와 병행하기로 선택한 항우울제는 대개 모유를 짜서 버리거나 수유 시간을 따로 맞출 필요가 없습니다. 약제가 바뀌면 수유 계획도 다시 확인하십시오.
 > * 임신 중 약을 복용했다면 분만 병원과 소아청소년과에 알려, 출생 후 아기 상태를 관찰받으십시오.
@@ -500,9 +502,9 @@ _✽비정형 항정신병제 증강, lithium, zuranolone 및 ECT는 양극성�
 
 > **언제 다시 병원을 방문해야 하나요?**
 >
-> * 자해나 자살 생각이 들면 당일 도움을 받으십시오. 구체적 계획이 있거나 안전을 지키기 어렵다면 혼자 있지 말고 즉시 응급실로 이동하십시오. 상담: **자살예방 상담전화** [**109**](tel:+82109?oai_link_source=model_response_hotline)
-> * 아기를 해칠 의도·계획이 있거나, 해치라는 목소리가 들리거나, 현실과 다른 확신이 드는 경우 - 아기와 단둘이 있지 말고 즉시 내원
-> * 원하지 않는데 아기를 다치게 할까 봐 두려운 생각이 반복되는 경우 - 실제 의도와 다를 수 있으나 숨기지 말고 주치의에게 알려 평가받기
+> * 자해나 자살 생각이 들면 당일 도움을 받으십시오. 실제로 실행하려는 의도가 있거나, 구체적 계획이 있거나, 스스로 안전을 지키기 어렵다면 혼자 있지 말고 즉시 응급실로 이동하십시오. 상담: **자살예방 상담전화** [**109**](tel:109)
+> * 아기를 해칠 의도·계획이 있거나, 해치라는 목소리가 들리거나, 현실과 다른 확신이 들면 아기와 단둘이 있지 말고 즉시 응급실로 이동하십시오.
+> * 원하지 않는데 아기를 다치게 할까 봐 두려운 생각이 반복되면 실제 의도와 다를 수 있으나, 숨기지 말고 주치의에게 알려 평가받으십시오.
 > * 2\~4주 복용 후에도 증상이 전혀 나아지지 않는 경우
 > * 영아가 평소보다 많이 졸리거나 수유를 잘 못 하면 당일 평가받으십시오. 깨우기 어렵거나 호흡 이상·청색증이 있으면 즉시 응급실로 이동하십시오.
 
@@ -513,21 +515,20 @@ _✽비정형 항정신병제 증강, lithium, zuranolone 및 ECT는 양극성�
 ### <mark style="color:orange;">임상 근거</mark>
 
 * \[ACOG 2023] [American College of Obstetricians and Gynecologists. Screening and Diagnosis of Mental Health Conditions During Pregnancy and Postpartum. Clinical Practice Guideline No. 4. Obstet Gynecol. 2023;141(6):1232-1261.](https://doi.org/10.1097/AOG.0000000000005200) - 주산기 우울·불안 선별 시점, 양극성장애·자살위험 평가와 감별
-* [American College of Obstetricians and Gynecologists. Treatment and Management of Mental Health Conditions During Pregnancy and Postpartum. Clinical Practice Guideline No. 5. Obstet Gynecol. 2023;141(6):1262-1288.](https://doi.org/10.1097/AOG.0000000000005202) - 임신·수유 중 심리·약물 치료의 선택과 위험·이익 상담
+* \[ACOG 2023] [American College of Obstetricians and Gynecologists. Treatment and Management of Mental Health Conditions During Pregnancy and Postpartum. Clinical Practice Guideline No. 5. Obstet Gynecol. 2023;141(6):1262-1288.](https://doi.org/10.1097/AOG.0000000000005202) - 임신·수유 중 심리·약물 치료의 선택과 위험·이익 상담
 * \[ACOG 2026] [American College of Obstetricians and Gynecologists. Zuranolone and Brexanolone for the Treatment of Postpartum Depression. Obstet Gynecol. 2026;147(1):e24-e28.](https://doi.org/10.1097/AOG.0000000000006093) - 산후우울증 특이 치료의 대상·투여·안전성; [2026년 정정문](https://pubmed.ncbi.nlm.nih.gov/41855550/)과 함께 확인하며 국내 허가·접근성과 구분
 * \[USPSTF 2023] [US Preventive Services Task Force. Screening for Depression and Suicide Risk in Adults: US Preventive Services Task Force Recommendation Statement. JAMA. 2023;329(23):2057-2067.](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-depression-suicide-risk-adults) - 임신·산후 여성을 포함한 성인 우울증 선별과 후속 평가 체계; 자살위험 선별 권고와 구분
-* \[USPSTF 2019] [US Preventive Services Task Force. Interventions to Prevent Perinatal Depression: US Preventive Services Task Force Recommendation Statement. JAMA. 2019;321(6):580-587.](https://doi.org/10.1001/jama.2019.0007) - 고위험 임신부·산후 여성의 상담 중재(B등급)
+* \[USPSTF 2019] [US Preventive Services Task Force. Interventions to Prevent Perinatal Depression: US Preventive Services Task Force Recommendation Statement. JAMA. 2019;321(6):580-587.](https://doi.org/10.1001/jama.2019.0007) - 고위험 임신부·산후 여성의 상담 중재
 * \[AAP 2019] [Earls MF, et al. Incorporating Recognition and Management of Perinatal Depression Into Pediatric Practice. Pediatrics. 2019;143(1):e20183259.](https://doi.org/10.1542/peds.2018-3259) - 영아 검진 방문 시 모성 우울 선별
 * \[CANMAT 2024] [Vigod SN, et al. Canadian Network for Mood and Anxiety Treatments 2024 Clinical Practice Guideline for the Management of Perinatal Mood, Anxiety, and Related Disorders. Can J Psychiatry. 2025;70(6):429-489.](https://doi.org/10.1177/07067437241303031) - 임신·산후·수유 시기별 치료와 근거 수준; 지침명은 2024, 출판은 2025년
-* [왕성민 외. 한국형 우울장애 약물치료 알고리듬 2025 (IV): 여성 및 노인. 신경정신의학. 2025;64(3):213-220.](https://doi.org/10.4306/jknpa.2025.64.3.213) - 여성·주산기 우울장애의 국내 전문가 합의에 따른 약물 선택
-* \[신경정신의학 2008] [김용구 외. 한국판 Edinburgh Postnatal Depression Scale의 임상적 적용. 신경정신의학. 2008;47(1):36-44.](https://www.kci.go.kr/) - 한국판 EPDS 절단점
+* \[KMAP-DD 2025] [왕성민 외. 한국형 우울장애 약물치료 알고리듬 2025 (IV): 여성 및 노인. 신경정신의학. 2025;64(3):213-220.](https://doi.org/10.4306/jknpa.2025.64.3.213) - 여성·주산기 우울장애의 국내 전문가 합의에 따른 약물 선택
+* \[신경정신의학 2008] [김용구 외. 한국판 Edinburgh Postnatal Depression Scale의 임상적 적용. 신경정신의학. 2008;47(1):36-44.](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001224614) - 한국판 EPDS 절단점
 * \[BMJ 2020] [Levis B, et al. Accuracy of the Edinburgh Postnatal Depression Scale (EPDS) for screening to detect major depression among pregnant and postpartum women: systematic review and meta-analysis of individual participant data. BMJ. 2020;371:m4022.](https://doi.org/10.1136/bmj.m4022) - EPDS 절단점별 민감도·특이도와 확진 면담의 필요성
 * \[JAMA Psychiatry 2026] [Wisner KL, et al. Depression and SSRI Treatment During Pregnancy: Prioritizing Maternal Mental Health. JAMA Psychiatry. 2026;83(10):1062-1069.](https://doi.org/10.1001/jamapsychiatry.2026.2405) - 미치료 우울증과 SSRI 노출의 위험·이익, 절대위험 상담
 * \[Obstet Gynecol 2000] [Kurki T, et al. Depression and anxiety in early pregnancy and risk for preeclampsia. Obstet Gynecol. 2000;95(4):487-490.](https://doi.org/10.1016/S0029-7844\(99\)00602-X) - 임신 초기 우울·불안과 전자간증 위험
 * \[NEJM 2014] [Huybrechts KF, et al. Antidepressant Use in Pregnancy and the Risk of Cardiac Defects. N Engl J Med. 2014;370(25):2397-2407.](https://doi.org/10.1056/NEJMoa1312828) - 모성 우울증 보정 후 SSRI와 심장 기형
 * \[JAMA 2015] [Huybrechts KF, et al. Antidepressant Use Late in Pregnancy and Risk of Persistent Pulmonary Hypertension of the Newborn. JAMA. 2015;313(21):2142-2151.](https://doi.org/10.1001/jama.2015.5605) - 임신 후기 노출과 PPHN의 절대위험
 * \[JAMA Intern Med 2022] [Suarez EA, et al. Association of Antidepressant Use During Pregnancy With Risk of Neurodevelopmental Disorders in Children. JAMA Intern Med. 2022;182(11):1149-1160.](https://doi.org/10.1001/jamainternmed.2022.4268) - 보정·형제 비교 분석에서 신경발달장애 연관성 소실
-* \[Am J Psychiatry 2015] [Malm H, et al. Pregnancy Complications Following Prenatal Exposure to SSRIs or Maternal Psychiatric Disorders: Results From Population-Based National Register Data. Am J Psychiatry. 2015;172(12):1224-1232.](https://doi.org/10.1176/appi.ajp.2015.14121575) - 핀란드 코호트의 조산·제왕절개 위험
 * \[JAMA 2006] [Cohen LS, et al. Relapse of Major Depression During Pregnancy in Women Who Maintain or Discontinue Antidepressant Treatment. JAMA. 2006;295(5):499-507.](https://doi.org/10.1001/jama.295.5.499) - 전문 프로그램 코호트의 중단 후 재발
 * \[J Clin Psychiatry 2020] [Bayrampour H, et al. The Risk of Relapse of Depression During Pregnancy After Discontinuation of Antidepressants: A Systematic Review and Meta-Analysis. J Clin Psychiatry. 2020;81(4):19r13134.](https://doi.org/10.4088/JCP.19r13134) - 중증도별 중단 후 재발 위험
 * \[Epidemiology 2011] [Yonkers KA, et al. Does antidepressant use attenuate the risk of a major depressive episode in pregnancy? Epidemiology. 2011;22(6):848-854.](https://doi.org/10.1097/EDE.0b013e3182306847) - 항우울제 사용·비사용군의 임신 중 주요우울삽화 위험 비교
@@ -560,7 +561,7 @@ _✽비정형 항정신병제 증강, lithium, zuranolone 및 ECT는 양극성�
 #### <mark style="color:$primary;">어떻게 치료하나요?</mark>
 
 * **약물 치료** : 주로 항우울제를 사용합니다. 모유 수유 중에도 사용할 수 있는 약이 있으며, 효과는 2\~4주에 걸쳐 서서히 나타납니다.
-* **심리 치료** : 인지행동치료(CBT), 대인관계치료(IPT) 등이 도움이 되며, 약물 치료와 함께 받으면 더 효과적입니다.
+* **심리치료** : 인지행동치료(CBT), 대인관계치료(IPT) 등이 도움이 되며, 약물 치료와 함께 받으면 더 효과적입니다.
 * **치료 기간** : 증상이 좋아져도 재발을 막기 위해 관해 후 보통 6\~12개월 이상 치료를 유지합니다.
 
 #### <mark style="color:$primary;">임신 중에도 항우울제를 복용해도 되나요?</mark>
@@ -572,15 +573,15 @@ _✽비정형 항정신병제 증강, lithium, zuranolone 및 ECT는 양극성�
 
 #### <mark style="color:$primary;">생활 속 실천 사항</mark>
 
-* **도움 요청하기** : 혼자 모든 것을 감당하려 하지 말고 배우자, 가족, 지인에게 도움을 요청하세요
-* **수면 확보** : 아기가 잘 때 함께 쉬고, 밤중 수유는 가능하면 교대로 하세요
-* **규칙적인 가벼운 운동** : 산책 등 가벼운 활동이 기분 개선에 도움이 됩니다
-* **사회적 연결** : 산후우울증 자조 모임이나 육아 커뮤니티를 통해 비슷한 경험을 나누세요
-* **배우자도 살펴보세요** : 아기 아빠에서도 주산기에 약 8\~10%가 임상적으로 유의한 우울 증상을 경험한다고 보고됩니다. 배우자가 무기력하거나 평소와 다른 기분 변화를 보인다면 함께 상담을 권해 주세요
-* **도움받을 수 있는 곳** : 가까운 보건소, 정신건강복지센터, 난임·임산부 심리상담센터에서 검사와 상담을 받을 수 있습니다. 아이사랑 포털([www.childcare.go.kr](https://www.childcare.go.kr))에서도 산후우울증 정보와 상담을 이용할 수 있습니다
+* **도움 요청하기** : 혼자 모든 것을 감당하려 하지 말고 배우자, 가족, 지인에게 도움을 요청하세요.
+* **수면 확보** : 아기가 잘 때 함께 쉬고, 밤중 수유는 가능하면 교대로 하세요.
+* **규칙적인 가벼운 운동** : 산책 등 가벼운 활동이 기분 개선에 도움이 됩니다.
+* **사회적 연결** : 산후우울증 자조 모임이나 육아 커뮤니티를 통해 비슷한 경험을 나누세요.
+* **배우자도 살펴보세요** : 아기 아빠에서도 주산기에 약 8\~10%가 임상적으로 유의한 우울 증상을 경험한다고 보고됩니다. 배우자가 무기력하거나 평소와 다른 기분 변화를 보인다면 함께 상담을 권해 주세요.
+* **도움받을 수 있는 곳** : 가까운 보건소, 정신건강복지센터, 난임·임산부 심리상담센터에서 검사와 상담을 받을 수 있습니다. 아이사랑 포털([www.childcare.go.kr](https://www.childcare.go.kr))에서도 산후우울증 정보와 상담을 이용할 수 있습니다.
 
 #### <mark style="color:$primary;">이럴 때는 즉시 도움을 요청하세요</mark>
 
-* 스스로를 해치거나 죽고 싶다는 생각이 들면 당일 도움을 받으십시오. 구체적 계획이 있거나 안전을 지키기 어렵다면 혼자 있지 말고 즉시 응급실로 이동하십시오. 상담: **자살예방 상담전화** [**109**](tel:+82109?oai_link_source=model_response_hotline)
-* 아기를 해칠 의도·계획이 있거나, 아기를 해치라는 목소리가 들리거나, 현실과 다른 확신이 드는 경우 - 아기와 단둘이 있지 말고 즉시 내원
-* 환청, 망상, 심한 혼란, 잠을 거의 자지 않아도 피곤하지 않으면서 지나치게 들뜨거나 행동이 빨라지는 경우 - 산후 정신증·조증 가능성이 있으므로 즉시 내원
+* 스스로를 해치거나 죽고 싶다는 생각이 들면 당일 도움을 받으십시오. 실제로 실행하려는 의도가 있거나, 구체적 계획이 있거나, 스스로 안전을 지키기 어렵다면 혼자 있지 말고 즉시 응급실로 이동하십시오. 상담: **자살예방 상담전화** [**109**](tel:109)
+* 아기를 해칠 의도·계획이 있거나, 아기를 해치라는 목소리가 들리거나, 현실과 다른 확신이 들면 아기와 단둘이 있지 말고 즉시 응급실로 이동하십시오.
+* 환청·망상·심한 혼란이 있거나, 잠을 거의 자지 않아도 피곤하지 않으면서 지나치게 들뜨거나 행동이 빨라지면 산후 정신증·조증 가능성이 있습니다. 아기와 단둘이 있지 말고 즉시 응급실로 이동하십시오.
