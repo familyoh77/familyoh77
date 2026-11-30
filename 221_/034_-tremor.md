@@ -19,13 +19,13 @@
   * 강화 생리적·본태성·근긴장이상 떨림 및 기립 떨림(서 있을 때 다리의 등척성 수축) 포함
 * 운동 떨림(kinetic tremor) : 수의 운동 시 발생
   * 본태성·소뇌·근긴장이상·약물 유발 떨림 포함
-* 의도 떨림(intention tremor) : 운동 떨림의 아형으로 목표를 향한 움직임 시 심해짐
+* 의도 떨림(intention tremor) : 운동 떨림의 아형으로 목표에 가까워질수록 떨림의 진폭이 커짐
   * 소뇌 관련
 
 #### <mark style="color:$primary;">안정 떨림(Resting tremor)</mark>
 
 * 중력에 대해 완전히 지지되고 있는 이완 상태(예: 무릎에 올려 놓은 손)에서의 떨림
-* 수의 운동 시 호전
+* 파킨슨병의 안정 떨림은 해당 부위의 수의 운동을 시작하면 대개 일시적으로 감소하거나 소실됨
 * 관련 질환 : 파킨슨병 및 기타 파킨슨증, Holmes tremor, Wilson병 등
 
 ## <mark style="color:green;">주요 떨림 증후군과 유사 증상</mark>
@@ -53,7 +53,7 @@
 ### <mark style="color:orange;">기능성 떨림 (Functional tremor)</mark>
 
 * 기능성 신경학적 장애(Functional Neurological Disorder)의 한 표현형
-* 진찰에서 확인되는 특징적 징후의 조합으로 진단; 다른 원인을 배제하거나 정신과적 병력만으로 진단하지 않음
+* 진찰에서 확인되는 특징적 양성 징후의 조합으로 진단; 다른 원인의 배제만으로 또는 정신과적 병력만으로 진단하지 않음
   * 변동성 : 떨림의 속도·크기·방향이 진찰 중에도 수시로 바뀜
   * 주의분산성 : 다른 과제(숫자 거꾸로 세기 등)에 집중시키면 떨림이 줄거나 멈춤
   * entrainment : 반대쪽 손으로 일정한 박자를 두드리게 하면, 떨리는 손의 리듬이 그 박자에 끌려가 맞춰짐
@@ -90,8 +90,8 @@
 * 급성 발생 떨림과 함께 편측 위약·감각저하, 실어증, 복시, 심한 실조, 구음장애, 의식 변화 또는 갑작스러운 심한 두통 동반 `뇌졸중` `두개내출혈`
 * 알코올·진정제 금단 또는 약물·독성물질 중독이 의심되는 병력과 함께 현저한 빈맥·발한·발열 등 자율신경 항진, 혼돈·섬망 또는 경련 동반 `금단 증상` `중독`
 * 갑상선중독증 환자에서 떨림과 함께 고열, 심한 빈맥 또는 의식 변화 동반 `갑상선 폭풍`
-* 떨림·식은땀과 함께 혼돈 또는 의식 저하가 동반되면 약물 사용 여부와 관계없이 즉시 혈당 확인 `저혈당`
-* 세로토닌성 약물 시작·증량·병용 후 떨림과 함께 간대성 근경련(유발·안구 clonus), 반사항진, 고열 또는 의식 변화 동반 `세로토닌 증후군`
+* 떨림·식은땀과 함께 혼돈 또는 의식 저하 동반(당뇨약 사용 여부와 무관) `저혈당`
+* 세로토닌성 약물 시작·증량·병용 후 떨림과 함께 clonus(자발·유발·안구), 반사항진, 고열 또는 의식 변화 동반 `세로토닌 증후군`
 * 항정신병약 등 dopamine 차단제 복용 중 떨림과 함께 심한 근강직, 고열, 의식 변화, 자율신경 불안정 동반 `신경이완제 악성 증후군`
 * 파킨슨병의 도파민성 약물(levodopa 등)을 갑자기 중단·대폭 감량한 뒤 심한 경직, 고열, 의식 변화 또는 자율신경 불안정 동반 `파킨슨증-고열 증후군`
 * lithium 복용 중 거친 떨림과 함께 구토·설사, 실조, 혼돈 동반 `lithium 독성`
@@ -112,53 +112,53 @@
 
 ### <mark style="color:orange;">감별</mark>
 
-* 편측 떨림, 다리 떨림, 강직, 서동, 안정 떨림(resting tremor) → 파킨슨병
+* 편측 떨림, 다리 떨림, 경직, 서동, 안정 떨림(resting tremor) → 파킨슨병
 * 재출현 떨림(re-emergent tremor) : 팔을 뻗은 직후에는 없다가 수 초의 잠복기 후 발생하는 자세 떨림은 파킨슨병을 시사하지만 단독으로 확진하지 않음
 * 보행 장애 → 파킨슨병, 소뇌 떨림
 * 불규칙, 경련성 떨림 → 근긴장이상 떨림(dystonic tremor)
 * 두부 떨림, 두부 위치 이상(head tilting or turning) → 근긴장이상 떨림
 * 기립 시에만 다리가 후들거리며 '불안정감', '넘어질 것 같음'으로 호소 → 기립 떨림 (orthostatic tremor) 고려
   * 전형적인 일차성 기립 떨림은 13\~18 Hz의 고주파수 떨림으로, 앉거나 걸으면 대개 호전
+  * 아형 : 일차성 기립 떨림(단독 13\~18 Hz), OT-plus(추가 신경학적 소견 동반), pseudo-OT(13 Hz 미만)
   * 청진 시 허벅지·종아리 근육에서 "헬리콥터(helicopter sign)" 소리 (진단적 단서)
-  * 표면근전도 또는 accelerometry로 주파수와 근육 간 동기성을 확인; 저주파 기립 떨림과 orthostatic myoclonus 감별
+  * 표면근전도로 주파수·근육 간 동기성 및 방전 양상을 확인(필요시 accelerometry로 떨림 주파수 평가를 보조); 저주파 기립 떨림과 orthostatic myoclonus 감별을 위해 의뢰
 * 갑작스럽거나 빠른 시작 → 기능성 떨림, 약물·독성·대사성 떨림을 우선 감별하되 동반 신경학적 징후가 있으면 급성 구조 병변 평가
 * 최근 약물 치료 후 떨림 시작 또는 악화 → 약물 유발 또는 독성 떨림
 
-<table data-search="false"><thead><tr><th width="126">분류</th><th width="240">임상 특징</th><th>진단적 검사</th><th>치료</th></tr></thead><tbody><tr><td>강화 생리적 떨림</td><td>Postural/kinetic T; 저진폭·고주파수; 불안, 피로, 카페인·니코틴, 갑상선항진증, 저혈당, 발열, 약물 또는 금단</td><td>병력에 따라 혈당, TSH, 전해질 등</td><td>유발 원인 교정</td></tr><tr><td>기립 떨림</td><td>서 있을 때 다리·몸통에 발생하고 앉거나 걸으면 호전; 전형적 일차성은 13\~18 Hz</td><td>표면근전도로 주파수와 근육 간 동기성 확인</td><td>신경과 의뢰; 확진 후 약물의 선택적 시도</td></tr><tr><td>기능성 떨림</td><td>큰 변동성, 주의분산성, entrainment, 일시적 억제 등 양성 징후</td><td>양성 임상 징후의 조합; 필요시 표면근전도·accelerometry</td><td>진단 설명, 운동 재훈련 중심 물리치료, 필요시 심리치료</td></tr><tr><td>본태성 떨림</td><td>3년 이상 지속된 양측 상지 action T; 두부·음성·하지 떨림 동반 가능, 다른 신경학적 징후 없음</td><td>임상 진단; 병력과 진찰에 따른 선택적 검사</td><td>기능장애가 있을 때 약물·작업치료, 불응 시 시술 고려</td></tr><tr><td><a href="035_-parkinsons-disease.md">파킨슨병</a></td><td>주로 비대칭성 rest T; 서동·경직, 작은 글씨증, 보행·자세 이상 동반</td><td>임상 진단; 불확실한 경우 선택적으로 도파민운반체 영상(국내는 주로 18F-FP-CIT PET)</td><td>파킨슨병 치료</td></tr><tr><td>약물 유발¹⁾</td><td>약물 시작·증량과 시간적 연관; 동작 떨림 또는 약물 유발 파킨슨증 등</td><td>투약·보충제·노출력 검토</td><td>가능하면 원인 약물 감량·교체</td></tr><tr><td>대사 이상²⁾</td><td>다양한 양상; 전신 증상 동반 가능</td><td>의심 원인에 따라 혈당, TSH, 간·신기능, 전해질 등</td><td>원인 치료</td></tr><tr><td>소뇌 떨림</td><td>Intention/postural T; 저주파수, 측정이상·실조·구음장애·안진 등 동반</td><td>급성 또는 국소 병변 의심 시 뇌 MRI 중심 영상검사</td><td>원인 치료 및 신경과 의뢰</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="126">분류</th><th width="240">임상 특징</th><th>진단적 검사</th><th>치료</th></tr></thead><tbody><tr><td>강화 생리적 떨림</td><td>Postural/kinetic T; 저진폭·고주파수; 불안, 피로, 카페인·니코틴, 갑상선항진증, 저혈당, 발열, 약물 또는 금단</td><td>병력에 따라 혈당, TSH, 전해질 등</td><td>유발 원인 교정</td></tr><tr><td>기립 떨림</td><td>서 있을 때 다리·몸통에 발생하고 앉거나 걸으면 호전; 전형적 일차성은 13~18 Hz</td><td>표면근전도로 주파수와 근육 간 동기성 확인</td><td>신경과 의뢰; 확진 후 약물의 선택적 시도</td></tr><tr><td>기능성 떨림</td><td>큰 변동성, 주의분산성, entrainment, 일시적 억제 등 양성 징후</td><td>양성 임상 징후의 조합; 필요시 표면근전도·accelerometry</td><td>진단 설명, 운동 재훈련 중심 물리치료, 필요시 심리치료</td></tr><tr><td>본태성 떨림</td><td>3년 이상 지속된 양측 상지 action T; 두부·음성·하지 떨림 동반 가능, 다른 신경학적 징후 없음</td><td>임상 진단; 병력과 진찰에 따른 선택적 검사</td><td>기능장애가 있을 때 약물·작업치료, 불응 시 시술 고려</td></tr><tr><td><a href="035_-parkinsons-disease.md">파킨슨병</a></td><td>주로 비대칭성 rest T; 서동·경직, 작은 글씨증, 보행·자세 이상 동반</td><td>임상 진단; 불확실한 경우 선택적으로 도파민운반체 영상(예: ¹⁸F-FP-CIT PET)</td><td>파킨슨병 치료</td></tr><tr><td>약물 유발¹⁾</td><td>약물 시작·증량과 시간적 연관; 동작 떨림 또는 약물 유발 파킨슨증 등</td><td>투약·보충제·노출력 검토</td><td>가능하면 원인 약물 감량·교체</td></tr><tr><td>대사 이상²⁾</td><td>다양한 양상; 전신 증상 동반 가능</td><td>의심 원인에 따라 혈당, TSH, 간·신기능, 전해질 등</td><td>원인 치료</td></tr><tr><td>소뇌 떨림</td><td>Intention/postural T; 저주파수, 측정이상·실조·구음장애·안진 등 동반</td><td>급성 또는 국소 병변 의심 시 뇌 MRI 중심 영상검사</td><td>원인 치료 및 신경과 의뢰</td></tr></tbody></table>
 
-> ¹⁾_동작 또는 강화 생리적 떨림 : lithium, valproate, amiodarone, SSRI/SNRI, TCA, stimulant, β₂-작용제, theophylline, calcineurin inhibitor, 과량 갑상선호르몬, corticosteroid, epinephrine, pseudoephedrine 등. 약물 유발 파킨슨증 : haloperidol 등 항정신병약, metoclopramide, levosulpiride, flunarizine, cinnarizine, valproate 등(dopamine 수용체 차단제는 akathisia·지연성 운동장애도 유발). 당뇨약제는 주로 저혈당을 통해 떨림을 유발한다._\
+> ¹⁾_동작 또는 강화 생리적 떨림 : lithium, valproate, amiodarone, SSRI/SNRI, TCA, stimulant, β₂-작용제, theophylline, calcineurin inhibitor, 과량 갑상선호르몬, corticosteroid, epinephrine, pseudoephedrine 등. 약물 유발 파킨슨증 : haloperidol 등 항정신병약, metoclopramide, levosulpiride, flunarizine, cinnarizine, valproate 등(dopamine 수용체 차단제는 akathisia·지연성 운동장애도 유발). 당뇨약제는 주로 저혈당을 통해 떨림을 유발함._\
 > ²⁾_저혈당, 갑상선항진증, 간·신부전, 저칼슘혈증, 저나트륨혈증, 저마그네슘혈증, 부갑상선기능항진증, vitamin B₁₂ 결핍 등_
 
 ***
 
 ```mermaid
 flowchart TD
-    A(["떨림 호소 환자"]) --> B{"즉각 조치가 필요한 징후?"}
-    B -- "예" --> C["응급 평가·원인별 처치"]
-    B -- "아니요" --> D{"빠른 진행 또는 Wilson병 단서?"}
+    A["떨림 호소 환자"] --> B["Red Flags의 즉각 조치 항목에 해당?"]
+    B -- "예" --> C["응급 평가·혈당 확인·원인별 처치"]
+    B -- "아니요" --> D["Red Flags의 당일~수일 내 평가 항목에 해당?"]
     D -- "예" --> E["당일~수일 내 원인 평가"]
-    D -- "아니요" --> F{"주된 증상 유형"}
+    D -- "아니요" --> F["주된 증상 유형"]
     F -- "안정 떨림" --> G["서동·경직·약물력 확인 후 신경과 평가"]
     F -- "눈꺼풀·얼굴 경련" --> H["근파동·반얼굴연축·눈꺼풀연축 감별"]
-    F -- "동작 떨림" --> I{"동반 징후·가역적 원인"}
+    F -- "동작 떨림" --> I["동반 징후·가역적 원인"]
     I -- "약물·대사·불안 등" --> J["원인 교정 후 재평가"]
     I -- "실조·근긴장이상·기립 시 증상" --> K["소뇌·근긴장이상·기립 떨림 평가 및 의뢰"]
     I -- "기능성 양성 징후" --> L["진단 설명·운동 재훈련 및 협진"]
-    I -- "양측 상지 동작 떨림" --> M{"3년 이상이며 다른 신경학적 징후 없음?"}
+    I -- "기타·분류 불확실" --> P["단독 두부·음성 떨림 등: 신경과 평가 및 추적"]
+    I -- "양측 상지 동작 떨림" --> M["3년 이상, ET 제외 기준·다른 신경학적 징후 없음?"]
     M -- "예" --> N["본태성 떨림: 기능장애에 따라 치료"]
     M -- "아니요" --> O["미확정·ET plus·다른 증후군 평가 및 추적"]
-    style A fill:#eee,stroke:#888,stroke-width:2px
-    classDef decision fill:#fff9c4,stroke:#f9a825
+    style A fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
     classDef emergency fill:#ffebee,stroke:#c62828,stroke-width:2px
     classDef action fill:#e3f2fd,stroke:#1565c0
     class B,D,F,I,M decision
     class C emergency
-    class E,G,H,J,K,L,N,O action
+    class E,G,H,J,K,L,N,O,P action
 ```
 
-<p align="center"><strong>떨림의 진단 알고리듬</strong></p>
-
-<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Mov Disord 2018)</mark></em></p>
+<p align="center"><strong>떨림의 진단 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Mov Disord 2018)</mark></em></p>
 
 ***
 
@@ -166,22 +166,21 @@ flowchart TD
 
 ### <mark style="color:orange;">본태성 떨림</mark>
 
-☞ 아래 본태성 떨림 참조
+☞ 아래 '[본태성 떨림](034_-tremor.md#essential-tremor)' 참조
 
 ### <mark style="color:orange;">기립 떨림</mark>
 
 * 지팡이·보행기 또는 고정된 물체에 기대기, 오래 서 있는 상황 줄이기 등으로 증상과 낙상 위험을 완화할 수 있음
-* 아형 : 일차성 기립 떨림(단독 13\~18 Hz), OT-plus(추가 신경학적 소견 동반), pseudo-OT(13 Hz 미만)
-* 임상적으로 의심되면 표면근전도로 떨림 주파수와 근육 간 동기성을 확인
-  * 저주파 기립 떨림(pseudo-OT)·orthostatic myoclonus 및 다른 보행장애와 감별하기 위해 의뢰
 * 확립된 표준 치료는 없으며 근거는 소규모 시험과 관찰자료 중심임
-  * 단일기관 코호트에서는 clonazepam, gabapentin, alprazolam이 가장 흔히 시도되고 상대적으로 효과적이었으나, 효과 부족이나 이상반응(진정·어지럼·보행 불안정)으로 중단한 경우가 많았고 여러 약제를 시도한 뒤에도 부분 호전에 그치는 경우가 많았음 <mark style="color:$info;">\[[J Neurol 2026](https://link.springer.com/article/10.1007/s00415-026-13625-3)]</mark>
+  * 단일기관 후향 코호트에서 clonazepam·gabapentin·alprazolam 투여 후 증상 호전이 보고되었으나, 효과 부족이나 이상반응(진정·어지럼·보행 불안정)으로 중단한 경우가 많았음. 약제 간 효과를 직접 비교한 근거는 아님 <mark style="color:$info;">\[[J Neurol 2026](https://link.springer.com/article/10.1007/s00415-026-13625-3)]</mark>
 * clonazepam : 0.25\~0.5 ㎎ hs 시작 → 반응에 따라 천천히 적정(통상 0.25\~2 ㎎/d) <mark style="color:blue;">\[[리보트릴](https://health.kr/drug/A11ABBBBB1153)]</mark>
   * 진정·인지저하·의존성·보행 불안 및 낙상에 주의
+  * 금기 : 중증 호흡부전, 중증 간장애, 중증 근무력증, 급성 폐쇄각녹내장
+  * COPD·수면무호흡증 환자와 opioid 병용 시 호흡억제에 특히 주의
 * gabapentin : 100\~300 ㎎ hs 시작 → 통상 300\~1,800 ㎎/d 범위에서 분할 투여 <mark style="color:blue;">\[[뉴론틴](https://health.kr/drug/A11ABBBBB1033) · [300 ㎎](https://www.health.kr/drug/A11ABBBBB1034)]</mark>
   * 신기능에 따라 감량하고 어지럼·졸림·운동실조에 주의
 * 가능하면 치료 전후 기립 지속 시간을 기록하되, 지속 여부는 환자가 체감하는 서 있기·보행 기능의 개선과 이상반응을 함께 고려하여 판단
-* clonazepam·gabapentin 두 약제 모두 국내 기립 떨림 적응증은 없어 허가 외 사용
+* clonazepam·gabapentin 두 약제 모두 기립 떨림 적응증은 없어 허가 외 사용
 * 약물 불응성·불내성 중증 : 극히 선택된 환자에서 전문센터가 DBS 시술 가능성을 평가할 수 있으나, 근거는 소규모 증례 연구 수준임
 
 ### <mark style="color:orange;">강화 생리적 떨림</mark>
@@ -191,11 +190,11 @@ flowchart TD
 * 일상생활에 지장을 주는 특별한 경우(예: 발표, 공연 전) β-차단제 단회 투여 고려
 * propranolol : 10\~40 ㎎ 상황 발생 1\~2시간 전 단회 투여 <mark style="color:blue;">\[[인데놀](https://health.kr/drug/A11ABBBBB0903) · [40 ㎎](https://health.kr/drug/A11ABBBBB0904)]</mark>
   * 투여 전 COPD, 천식·기관지경련, 저혈압, 서맥 및 심부전 여부 확인
-  * 국내 허가 외 사용
+  * 허가 외 사용
 
 ### <mark style="color:orange;">반얼굴연축</mark>
 
-☞ 아래 반얼굴연축 참조
+☞ 아래 '[반얼굴연축](034_-tremor.md#hemifacial-spasm)' 참조
 
 ***
 
@@ -234,7 +233,7 @@ flowchart TD
 
 * 3년 이상 지속된 양측 상지의 동작(postural and/or kinetic) 떨림 + 근긴장이상·실조·파킨슨증 등 다른 신경학적 징후 없음
 * 두부·음성·하지 떨림이 동반될 수 있음
-* ET 제외 기준 : 단독 국소 떨림(두부·음성 등), 12 Hz 초과 기립 떨림, 과제·자세 특이 떨림, 갑작스러운 시작 또는 계단식 악화
+* ET 및 ET plus 제외 기준 : 단독 국소 떨림(두부·음성 등), 12 Hz 초과 기립 떨림, 과제·자세 특이 떨림, 갑작스러운 시작 또는 계단식 악화
 * 강화 생리적 떨림, 약물 유발 떨림 등 다른 원인으로 설명되는 떨림은 별도 증후군으로 분류
 
 <mark style="color:cyan;">**미확정 떨림 증후군(indeterminate tremor)**</mark>
@@ -243,7 +242,7 @@ flowchart TD
 
 <mark style="color:cyan;">**ET plus**</mark>
 
-* ET 기준을 충족하면서 의미가 불확실한 경미한 추가 신경학적 징후 동반
+* ET의 떨림 양상과 기간 기준을 충족하면서 임상적 의미가 불확실한 경미한 추가 신경학적 징후 동반; 별도 신경학적 증후군으로 진단하기에는 불충분
   * 신경학적 징후 : 경도 인지저하, 의심스러운 근긴장이상 자세, tandem gait 이상, 안정 시 떨림
   * 독립 질환인지 확립되지 않은 분류상 범주이므로 경과 중 진단을 재평가
 
@@ -255,39 +254,37 @@ flowchart TD
   * 파킨슨병에서는 나선 크기 감소·작고 조밀한 그림이 단서가 될 수 있으나, 나선 검사만으로 감별하지 않음. 작은 글씨증(micrographia)은 글쓰기 검사에서 평가
 * 전형적 ET에서 일률적인 검사 패널은 필요하지 않으나 초진 시 TSH는 확인을 권장
   * 병력·진찰에 따라 혈당, 전해질, BUN/Cr, LFT, CBC, vitamin B₁₂ 등을 선택
-* Wilson병 감별 : 젊은 환자(보통 ＜40세 발병), 특히 간기능 이상·정신행동 변화·근긴장이상·구음장애·파킨슨증 또는 빠른 진행이 동반되면 혈청 ceruloplasmin, 혈청 구리, 24시간 소변 구리 및 세극등 검사를 고려
-  * 추가 단서 : Kayser-Fleischer ring (세극등 검사), AST/ALT 이상 (간 침범 시)
+* Wilson병 감별 : 젊은 환자(보통 ＜40세 발병), 특히 간기능 이상·정신행동 변화·근긴장이상·구음장애·파킨슨증 또는 빠른 진행이 동반되면 혈청 ceruloplasmin, 혈청 구리, 24시간 소변 구리 검사 및 세극등 검사로 Kayser-Fleischer ring 확인을 고려
+  * 정상 ceruloplasmin만으로 Wilson병을 배제할 수 없으며, 혈청 총 구리는 낮거나 정상일 수 있으므로 단독으로 판단하지 않음
 
 ***
 
 ```mermaid
 flowchart TD
-    A(["본태성 떨림"]) --> B{"일상 기능장애?"}
+    A["본태성 떨림"] --> B["일상 기능장애?"]
     B -- "없음" --> C["상담·유발 인자 조절·경과 관찰"]
-    B -- "있음" --> D{"베타차단제 사용 가능?"}
+    B -- "있음" --> D["β-차단제 사용 가능?"]
     D -- "예" --> E["arotinolol 또는 propranolol 시도"]
     D -- "아니요" --> F["primidone 초저용량 시작 고려"]
-    E --> G{"기능 개선과 내약성 충분?"}
+    E --> G["기능 개선과 내약성 충분?"]
     F --> G
     G -- "예" --> H["최소 유효용량 유지·추적"]
     G -- "아니요" --> I["금기·불내성에 따라 변경 또는 병용: primidone·topiramate 등"]
-    I --> J{"충분한 치료 후에도 불편 지속?"}
+    I --> J["충분한 치료 후에도 불편 지속?"]
     J -- "아니요" --> H
     J -- "예" --> K["신경과: botulinum toxin·DBS·집속초음파 평가"]
-    style A fill:#eee,stroke:#888,stroke-width:2px
-    classDef decision fill:#fff9c4,stroke:#f9a825
+    style A fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
     classDef action fill:#e3f2fd,stroke:#1565c0
     class B,D,G,J decision
     class C,E,F,H,I,K action
 ```
 
-<p align="center"><strong>본태성 떨림의 치료 알고리듬</strong></p>
-
-<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : 분류 기준 - Mov Disord 2018; 약물 근거 - Mov Disord 2026; 국내 허가·급여 - 식약처 허가사항, HIRA 고시 제2018-18호)</mark></em></p>
+<p align="center"><strong>본태성 떨림의 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : 분류 기준 - Mov Disord 2018; 약물 근거 - Mov Disord 2026; 허가·급여 - 식약처 허가사항, HIRA 고시 제2018-18호)</mark></em></p>
 
 ***
 
-## <mark style="background-color:$warning;">Management</mark>
+## <mark style="color:green;">Management</mark>
 
 ### <mark style="color:orange;">치료 방침</mark>
 
@@ -305,7 +302,7 @@ flowchart TD
 ### <mark style="color:orange;">약물 치료</mark>
 
 * 전통적인 초기 선택 : propranolol 또는 primidone; arotinolol도 초기 선택으로 고려
-  * primidone 급여는 β-blocker의 부작용·금기·효과 불충분 시 인정됨. β-blocker 금기가 확인되면 선행 투여 없이 첫 약제로 선택할 때도 해당 기준을 충족할 수 있음
+  * primidone 급여는 β-차단제의 부작용·금기·효과 불충분 시 인정됨. β-차단제 금기가 확인되면 선행 투여 없이 첫 약제로 선택할 때도 해당 기준을 충족할 수 있음
 * 불충분하거나 사용할 수 없는 경우 : propranolol + primidone 병용 또는 topiramate 고려
   * gabapentin은 근거가 제한적이므로 개별적으로 선택
 * benzodiazepine : 근거가 매우 제한적이고 낙상·인지저하·의존성 위험이 있어 불안이 뚜렷한 선택된 환자에서 예외적으로 단기간 고려
@@ -318,29 +315,31 @@ flowchart TD
 
 **상황별 특수 전략**
 
-* 낙상 고위험 : primidone, gabapentin 및 benzodiazepine; 진정·어지럼·운동실조에 주의하면서 초저용량부터 천천히 적정
+* 낙상 고위험 : primidone, gabapentin 및 benzodiazepine은 진정·어지럼·운동실조에 주의하면서 초저용량부터 천천히 적정
 * 인지저하 (MCI/치매) 환자 : topiramate와 benzodiazepine을 가급적 피함
-* COPD / 천식 환자 : propranolol과 arotinolol 등 비선택적 β-blocker를 피하고 다른 약제를 고려
+* COPD / 천식 환자 : propranolol과 arotinolol 등 비선택적 β-차단제를 피하고 다른 약제를 고려
 * 저체중 / frailty 환자 : topiramate 피함(체중 감소), ultra-low dose 전략
 
 #### <mark style="color:$primary;">약물</mark>
 
 **Arotinolol**
 
-* 국내에서 본태성 떨림 적응증이 허가된 α/β 차단제 <mark style="color:blue;">\[[알말](https://health.kr/drug/A11A1160A0128) · [5 ㎎](https://health.kr/drug/A11A1160A0129)]</mark>
+* 본태성 떨림 적응증이 허가된 α/β 차단제 <mark style="color:blue;">\[[알말](https://health.kr/drug/A11A1160A0128) · [5 ㎎](https://health.kr/drug/A11A1160A0129)]</mark>
 * 시작 : 10 ㎎/d
 * 유지 : 20 ㎎/d, 2회 분할; 최대 30 ㎎/d
 * 고령자·쇠약 환자 : 5 ㎎ qd 또는 bid부터 시작하여 맥박·혈압과 어지럼을 확인한 뒤 증량
-* 주의/금기 : 서맥, 저혈압, 심부전, 기관지천식·기관지경련 등 β-blocker 관련 위험을 투여 전 확인
+* 주의/금기 : 서맥, 저혈압, 심부전, 기관지천식·기관지경련 등 β-차단제 관련 위험을 투여 전 확인
 
 **Propranolol**
 
 * 시작 : 10 ㎎ bid (고령자는 10 ㎎/d 고려) <mark style="color:blue;">\[인데놀]</mark>
 * 증량 : 1\~2주 간격으로 천천히 증량
-* 목표 : 40\~320 ㎎/d (고령자에서는 낮게 유지 권장)
+* 목표 : 1일 총량 40\~320 ㎎을 2\~3회 분할하여 반응과 내약성에 따라 적정; 기능 개선이 있는 최소 유효용량 유지(고령자는 낮게)
 * 본태성 떨림에는 허가 외 사용
-  * 갑상선중독증의 보조요법은 국내 허가 적응증이므로, 갑상선중독증에 동반된 떨림에는 허가 범위 내 사용
-* 주의/금기 : 현저한 서맥, 저혈압, 피로, 당뇨 환자의 저혈당 증상 은폐, COPD, 기관지천식·기관지경련, 2\~3도 방실차단, 조절되지 않는 심부전
+  * 갑상선중독증의 보조요법은 허가 적응증이므로, 갑상선중독증에 동반된 떨림에는 허가 범위 내 사용
+* 금기 : 현저한 서맥, 2\~3도 방실차단, 저혈압, 울혈심부전·조절되지 않는 심부전, COPD·기관지천식·기관지경련
+* 병용금기 : thioridazine, rizatriptan
+* 주의 : 피로, 당뇨 환자의 저혈당 증상 은폐
 
 {% hint style="info" %}
 상황성 떨림(예: 공연, 발표)에서 1회성으로 투여하는 경우에는 이벤트 1\~2시간 전에 10\~40 ㎎을 1회 투여하는 것을 고려(대개 10\~20 ㎎으로 시작); 처음 사용 시 중요한 일정 전에 미리 복용해 효과와 어지럼·피로 등 이상반응을 확인
@@ -351,9 +350,13 @@ flowchart TD
 * 시작 : 12.5\~25 ㎎ hs; 특히 고령자·낙상 고위험군에서는 가능한 가장 낮은 용량으로 시작 <mark style="color:blue;">\[[프리미돈](https://health.kr/drug/A11A0430A0168)]</mark>
 * 증량 : 1\~2주 간격
 * 목표 : 50\~250 ㎎/d
-* 본태성 떨림에는 허가 외 사용; 단, β-blocker(propranolol, arotinolol)에 부작용·금기가 있거나 효과가 불충분한 본태성 진전에는 급여 인정 (☞ [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20180201\&sno=1\&mtgMtrRegSno=0002))
-* 분할 조제 : 국내 대표 제형은 250 ㎎ 정제이므로 12.5\~25 ㎎ 투여에는 정확한 산제 분할 조제가 필요. 조제가 어려우면 대체 약제 또는 전문의 상담을 고려하며, 환자의 임의 4등분을 권하지 않음
+* 본태성 떨림에는 허가 외 사용; 단, β-차단제(propranolol, arotinolol)에 부작용·금기가 있거나 효과가 불충분한 본태성 진전에는 급여 인정 (☞ [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20180201\&sno=1\&mtgMtrRegSno=0002))
+* 분할 조제 : 사용 제형은 250 ㎎ 정제이므로 12.5\~25 ㎎ 투여에는 정확한 산제 분할 조제가 필요. 조제가 어려우면 대체 약제 또는 전문의 상담을 고려하며, 환자의 임의 4등분을 권하지 않음
 * 주의 : 초회 급성 독성 반응으로 심한 진정, 어지럼, 실조, 오심·혼돈 등이 생길 수 있어 초저용량에서 천천히 적정; 고령자·간질환·낙상 고위험군에서 특히 주의
+* 금기 : 급성 간헐성 포르피린증, 바르비탈계 약물 과민증, 중추신경억제제·알코올 중독
+* 병용금기 : nirmatrelvir/ritonavir, sofosbuvir 함유 요법
+  * 중단 후에도 효소 유도 효과가 지속될 수 있으므로 일시 중단만으로 병용 위험이 해소되지 않음
+  * 다른 의료기관에서 코로나19 치료제를 처방받는 경우 primidone 복용 사실을 알리도록 안내
 
 **Gabapentin**
 
@@ -367,18 +370,20 @@ flowchart TD
 **Topiramate**
 
 * 시작 : 25 ㎎ hs <mark style="color:blue;">\[[토파맥스](https://health.kr/drug/2020080600008)]</mark>
-* 목표 : 통상 100\~300 ㎎/d 범위에서 반응과 내약성에 따라 개별화하며, 필요시 최대 400 ㎎/d까지 고려
+* 목표 : 통상 100\~300 ㎎/d(2회 분할) 범위에서 반응과 내약성에 따라 개별화하며, 필요시 최대 400 ㎎/d까지 고려
   * 고령자는 낮게 유지
 * 본태성 떨림에는 허가 외 사용
 * 주의 : 인지 저하, 체중 감소, 신결석, paresthesia, 대사성 산증
   * 신기능에 따라 감량하고 투여 전·치료 중 혈청 중탄산염 측정을 고려
   * 갑작스러운 시력 저하·안통은 급성 근시·이차성 폐쇄각녹내장 가능성이 있어 즉시 안과 평가
   * 고령자에서는 우선순위 낮음
-* 가임 환자 : 태아 기형·성장 제한 위험이 알려져 있고 신경발달 장애 위험 증가 가능성도 보고되어, 처방 전 임신 여부·계획을 확인하고 효과적인 피임을 논의하며 가능하면 다른 약제를 우선 고려
+  * 병용금기 : acetazolamide
+* 가임 환자 : 태아 기형·성장 제한 위험이 알려져 있고 신경발달 장애 위험 증가 가능성도 보고되어, 처방 전 임신 여부·계획을 확인하고 가능하면 다른 약제를 우선 고려
+  * 호르몬 피임제의 효과가 저하될 수 있으므로 병용약을 고려하여 확실한 피임법을 상담
 
 **Benzodiazepine**
 
-* alprazolam 또는 clonazepam이 일부 환자에서 사용되지만 근거가 매우 제한적이며 본태성 떨림 적응증은 국내 미승인
+* alprazolam 또는 clonazepam이 일부 환자에서 사용되지만 근거가 매우 제한적이며 본태성 떨림 적응증은 없어 허가 외 사용
 * 낙상·인지저하·진정·의존성 위험 때문에 일상적 처방이나 장기 사용을 피하고, 불안이 떨림을 뚜렷하게 악화시키는 선택된 환자에서만 예외적으로 고려
 
 ### <mark style="color:orange;">시술 치료</mark>
@@ -391,7 +396,7 @@ flowchart TD
   * cervical dystonia, blepharospasm 등은 별도 적응 질환
 * 상지 떨림 시술 주의 : 관련 근육을 개별적으로 선정하고 용량을 조절해야 하며 손·손가락 근력 약화 위험
 * 음성 떨림 : 이비인후과와 운동질환 전문의 협진 후 후두근 주입 고려
-* 국내 허가 상태 : 본태성 떨림 적응증은 없어 허가 외 사용
+* 허가 상태 : 본태성 떨림 적응증은 없어 허가 외 사용
 * 신경과 의뢰 후 시행
 
 #### <mark style="color:$primary;">수술적 치료</mark>
@@ -404,7 +409,8 @@ flowchart TD
 **MR 유도 집속초음파 시상절개술(MR-guided focused ultrasound thalamotomy)**
 
 * 피부 절개나 두개골 천공 없이 VIM에 비가역적 병변을 만드는 치료로 DBS의 대안 ([비급여](https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA030051000009\&brdScnBltNo=4\&brdBltNo=45960\&pageIndex=1))
-* 절개가 없다는 점에서 비침습적이지만 영구적인 파괴술로, DBS와 달리 효과와 부작용을 되돌릴 수 없음
+* 절개가 없다는 점에서 비침습적이지만 영구적인 병변을 만드는 치료로, DBS처럼 자극을 조절하거나 중단하여 치료 효과와 부작용을 조정할 수 없음
+* 대개 일측 시술로 시작하며, 단계적 양측 시술은 선택된 환자에서 전문센터가 평가 [JAMA Neurol 2024]
 * 부작용 : 감각 이상, 보행·균형장애, 구음장애, 삼킴장애, 미각 이상 등이 발생하고 일부는 지속될 수 있음
 
 #### <mark style="color:$primary;">개발 중인 치료</mark>
@@ -454,7 +460,7 @@ flowchart TD
 * 수 주 이상 지속되거나, 눈이 감길 정도로 강해지거나, 같은 쪽 뺨·입가로 퍼지면 반얼굴연축 또는 눈꺼풀연축을 평가
 {% endhint %}
 
-## <mark style="background-color:$warning;">Management</mark>
+## <mark style="color:green;">Management</mark>
 
 * 경미하고 생활 불편이 없으면 증상 경과를 관찰할 수 있으나, 지속·확산하거나 눈이 강제로 감기면 전문 진료를 권고
 * **botulinum toxin 주사** : 1차 증상 치료법으로 선택
@@ -462,17 +468,17 @@ flowchart TD
   * 눈꺼풀 처짐, 눈의 건조·눈물 흘림, 일시적인 얼굴 비대칭 등을 설명
 * **경구 약물** : carbamazepine, clonazepam, baclofen 등
   * 효과가 일정하지 않고 졸음·어지럼 등의 이상반응이 있어 일률적인 초기 치료로 권하지 않음
-* **미세혈관감압술(MVD)** : 증상과 일치하는 혈관 압박이 확인되고 장기적인 증상 조절을 원하거나 주사 치료가 충분하지 않은 경우에는 신경외과에서 미세혈관감압술(MVD)의 이득과 안면마비·청력 손상 등 수술 위험을 상담
+* **미세혈관감압술(MVD)** : 증상과 일치하는 혈관 압박이 확인되고 장기적인 증상 조절을 원하거나 주사 치료가 충분하지 않은 경우에는 신경외과에서 수술의 이득과 안면마비·청력 손상 등 수술 위험을 상담
   * 주사 치료 실패가 수술 상담의 필수 조건은 아님
 
 ***
 
 ## <mark style="color:red;">질병코드</mark>
 
+* G24.5 안검연축 Blepharospasm
 * G25.0 본태성 떨림 Essential tremor
 * G25.1 약물유발 떨림 Drug-induced tremor
 * G25.2 기타 명시된 떨림 형태 Other specified forms of tremor
-* G24.5 안검연축 Blepharospasm
 * G51.3 간대성 반쪽얼굴연축 Clonic hemifacial spasm
 * G51.4 안면근파동 Facial myokymia
 * R25.1 상세불명의 떨림 Tremor, unspecified
@@ -481,7 +487,7 @@ flowchart TD
 
 ## <mark style="color:purple;">처방례</mark>
 
-> **처방례 1.** 본태성 떨림 - arotinolol (국내 허가 약제)
+> **처방례 1.** 본태성 떨림 - arotinolol (허가 약제)
 >
 > ```
 > 알말정 10 ㎎/T  1T  qd
@@ -491,7 +497,7 @@ flowchart TD
 > ```
 > 약제 정보: [알말정·10 ㎎](https://health.kr/drug/A11A1160A0128) · [알말정·5 ㎎](https://health.kr/drug/A11A1160A0129)
 
-> **처방례 2.** 본태성 떨림 - propranolol (전통적 초기 약제; 국내 허가 외 사용)
+> **처방례 2.** 본태성 떨림 - propranolol (전통적 초기 약제; 허가 외 사용)
 >
 > ```
 > 인데놀정 10 ㎎/T  1T  bid
@@ -499,21 +505,24 @@ flowchart TD
 > ※ 투여 전 COPD, 천식·기관지경련, 서맥, 저혈압, 방실차단 및 심부전 여부 확인
 > ※ 당뇨 환자는 저혈당 증상 은폐에 주의
 > ※ 정기적으로 복용한 경우 갑작스럽게 중단하지 말고 서서히 감량
+> ※ thioridazine·rizatriptan 복용 환자에게는 투여하지 않음
 > ```
 > 약제 정보: [인데놀정·10 ㎎](https://health.kr/drug/A11ABBBBB0903)
 
-> **처방례 3.** 본태성 떨림 - primidone (국내 허가 외 사용, β-blocker 부작용·금기·효과 불충분 시 급여 인정)
+> **처방례 3.** 본태성 떨림 - primidone (허가 외 사용, β-차단제 부작용·금기·효과 불충분 시 급여 인정)
 >
 > ```
 > 대웅프리미돈정 250 ㎎/T  산제 분할조제로 12.5~25 ㎎  취침 시
 > → 내약성과 반응에 따라 1~2주 간격으로 천천히 증량(통상 50~250 ㎎/d 범위에서 개별화)
 > ※ 처방 전 약국의 산제 분할조제 가능 여부를 먼저 확인
+> ※ 급성 간헐성 포르피린증, 바르비탈계 약물 과민증, 중추신경억제제·알코올 중독에서는 금기
+> ※ nirmatrelvir/ritonavir(코로나19 치료제)·sofosbuvir 함유 요법과 병용금기
 > ※ 정확한 분할조제가 어려우면 대체 약제 또는 전문의 상담을 고려; 환자가 임의로 4등분하여 시작하지 않음
 > ※ 초회부터 심한 어지럼·진정·실조·오심·혼돈이 나타날 수 있어 고령자와 낙상 고위험군에서 특히 주의
 > ```
 > 약제 정보: [대웅프리미돈정·250 ㎎](https://health.kr/drug/A11A0430A0168)
 
-> **처방례 4.** 본태성 떨림 - topiramate (국내 허가 외 사용; 초기 약제 불응 또는 금기 시)
+> **처방례 4.** 본태성 떨림 - topiramate (허가 외 사용; 초기 약제 불응 또는 금기 시)
 >
 > ```
 > 토파맥스정 25 ㎎/T  1T  취침 시
@@ -523,11 +532,12 @@ flowchart TD
 > ※ 신결석 위험 - 충분한 수분 섭취 권고
 > ※ 갑작스러운 시력 저하·안통은 즉시 안과 평가
 > ※ 신기능 저하 시 용량 조절 필요
-> ※ 가임 환자는 처방 전 임신 여부·계획 확인 및 피임 상담; 임신 계획 시 다른 약제로 전환
+> ※ acetazolamide와 병용금기
+> ※ 가임 환자는 처방 전 임신 여부·계획 확인 및 피임 상담(호르몬 피임제 효과 저하 가능); 임신 계획 시 다른 약제로 전환
 > ```
 > 약제 정보: [토파맥스정·25 ㎎](https://health.kr/drug/2020080600008)
 
-> **처방례 5.** 본태성 떨림 - gabapentin (국내 허가 외 사용; 선택적 대안)
+> **처방례 5.** 본태성 떨림 - gabapentin (허가 외 사용; 선택적 대안)
 >
 > ```
 > 뉴론틴캡슐 300 ㎎/C  1C  취침 시
@@ -538,12 +548,13 @@ flowchart TD
 > ```
 > 약제 정보: [뉴론틴캡슐·300 ㎎](https://www.health.kr/drug/A11ABBBBB1034)
 
-> **처방례 6.** 상황성 강화 생리적 떨림 - propranolol 단회 투여(국내 허가 외 사용)
+> **처방례 6.** 상황성 강화 생리적 떨림 - propranolol 단회 투여(허가 외 사용)
 >
 > ```
 > 인데놀정 10 ㎎/T  1~4T  상황 발생 1~2시간 전 1회 투여
 > ※ 처음에는 1~2T로 시작; 이전에 확인한 반응·내약성에 따라 조정
 > ※ 투여 전 COPD, 천식·기관지경련, 서맥, 저혈압, 방실차단 및 심부전 여부 확인
+> ※ thioridazine·rizatriptan 복용 환자에게는 투여하지 않음
 > ```
 > 약제 정보: [인데놀정·10 ㎎](https://health.kr/drug/A11ABBBBB0903)
 
@@ -553,21 +564,21 @@ flowchart TD
 
 > **떨림 약물 복용 안내**
 >
-> * arotinolol(알말)과 propranolol(인데놀)은 심박수와 혈압을 낮출 수 있습니다. 어지럼, 피로감이 생길 수 있으며 COPD·천식·서맥·저혈압·심부전이 있으면 반드시 의사에게 알려 주십시오.
-> * β-blocker를 정기적으로 복용한 경우 갑자기 끊으면 맥박이 빨라지거나 가슴 통증이 생길 수 있습니다. 중단이 필요한 경우 의사와 상의하여 서서히 줄이십시오.
-> * primidone(프리미돈)은 첫 복용부터 심한 어지럼, 졸음, 비틀거림, 오심 또는 혼돈이 생길 수 있습니다. 취침 전 낮은 용량으로 시작하고 첫 복용 뒤 증상이 심하면 다음 복용 전 진료를 받으십시오. 장기간 복용한 약은 임의로 갑자기 끊지 마십시오.
-> * 프리미돈·뉴론틴·토파맥스 및 리보트릴을 꾸준히 복용했다면 의사 지시에 따라 서서히 줄입니다. 졸리거나 어지러우면 운전·위험 작업을 피하고 술이나 다른 진정제를 함께 사용하지 마십시오.
+> * arotinolol(알말)과 propranolol(인데놀)은 심박수와 혈압을 낮출 수 있습니다. 어지럼, 피로감이 생길 수 있으며 COPD·천식·서맥·저혈압·심부전이 있으면 반드시 주치의에게 알려 주십시오.
+> * β-차단제를 정기적으로 복용한 경우 갑자기 끊으면 맥박이 빨라지거나 가슴 통증이 생길 수 있습니다. 중단이 필요한 경우 주치의와 상의하여 서서히 줄이십시오.
+> * primidone(프리미돈)은 첫 복용부터 심한 어지럼, 졸음, 비틀거림, 오심 또는 혼돈이 생길 수 있습니다. 취침 전 낮은 용량으로 시작하고 첫 복용 뒤 증상이 심하면 다음 복용 전 진료를 받으십시오. 장기간 복용한 약은 임의로 갑자기 끊지 마십시오. 다른 의료기관에서 코로나19 치료제를 처방받을 때는 프리미돈 복용 사실을 알려 주십시오.
+> * 프리미돈·뉴론틴·토파맥스 및 리보트릴을 꾸준히 복용했다면 주치의 지시에 따라 서서히 줄입니다. 졸리거나 어지러우면 운전·위험 작업을 피하고 술이나 다른 진정제를 함께 사용하지 마십시오.
 > * 토파맥스 복용 중 갑자기 눈이 아프거나 시력이 떨어지면 즉시 진료를 받으십시오.
-> * 카페인(커피, 에너지 음료)과 흡연은 떨림을 악화시킵니다. 가능한 줄여 주십시오.
+> * 카페인(커피, 에너지 음료)과 흡연은 떨림을 악화시킵니다. 가능한 한 줄여 주십시오.
 > * 소량의 알코올로 떨림이 일시적으로 좋아질 수 있지만 내성·의존·금단 시 악화 위험이 있어 치료 목적으로 음주하지 마십시오.
 > * **치료 효과에 대하여** : 약물 반응은 개인차가 큽니다. 완전한 소실보다 식사, 글쓰기, 직업 활동 등 본인에게 중요한 기능의 의미 있는 개선을 목표로 합니다.
 
 > **언제 다시 병원을 방문해야 하나요?**
 >
-> * 떨림이 갑자기 발생하면서 한쪽 힘 빠짐·감각저하, 말하기 어려움, 심한 균형장애, 의식 변화 또는 갑작스러운 심한 두통이 동반되는 경우에는 즉시 응급진료
-> * 원인 불명의 한쪽 떨림이 새로 생기거나 손발이 뻣뻣하고 동작이 느려지는 경우에는 조기에 진료
-> * 약 복용 후 심한 어지럼, 호흡 곤란, 맥박이 지나치게 느려지는 경우
-> * 예정된 추적 진료까지 기능 개선이 없거나 약을 증량하기 어려운 부작용이 생긴 경우
+> * 떨림이 갑자기 발생하면서 한쪽 힘 빠짐·감각저하, 말하기 어려움, 심한 균형장애, 의식 변화 또는 갑작스러운 심한 두통이 동반되면 즉시 응급진료를 받으십시오.
+> * 원인 불명의 한쪽 떨림이 새로 생기거나 손발이 뻣뻣하고 동작이 느려지면 조기에 진료를 받으십시오.
+> * 약 복용 후 심한 어지럼, 호흡곤란이 생기거나 맥박이 지나치게 느려지면 즉시 진료를 받으십시오.
+> * 예정된 추적 진료까지 기능 개선이 없거나 약을 증량하기 어려운 부작용이 생기면 진료를 받으십시오.
 
 ***
 
@@ -575,15 +586,16 @@ flowchart TD
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* \[Mov Disord 2018] [Bhatia KP, et al. Consensus Statement on the classification of tremors. From the task force on tremor of the International Parkinson and Movement Disorder Society. Mov Disord. 2018;33(1):75-87.](https://doi.org/10.1002/mds.27121) - 본태떨림·ET-plus와 다른 떨림 증후군의 분류·감별
-* \[Mov Disord 2026] [Dash D, et al. Update on Medical Treatments for Essential Tremor: An International Parkinson and Movement Disorder Society Evidence-Based Medicine Review. Mov Disord. 2026;41(4):815-825.](https://doi.org/10.1002/mds.70184) - 본태떨림 약제의 효과와 낮거나 매우 낮은 근거 확실성; 기존 약제의 사용 금지로 해석하지 않음
-* \[J Neurol 2026] [Jesuthasan A, et al. Orthostatic tremor and its subtypes: a single centre cohort of 74 patients. J Neurol. 2026;273(2):100.](https://doi.org/10.1007/s00415-026-13625-3) - 기립떨림 하위 유형·치료 반응; 단일기관 코호트의 적용 한계
-* [Elias WJ, et al. A Randomized Trial of Focused Ultrasound Thalamotomy for Essential Tremor. N Engl J Med. 2016;375(8):730-739.](https://doi.org/10.1056/NEJMoa1600159) - 약물 불응성 본태떨림에서 일측 집속초음파 시상절개술의 효과·이상반응; 양측 시술에 일괄 적용하지 않음
+* \[Mov Disord 2018] [Bhatia KP, et al. Consensus Statement on the classification of tremors. From the task force on tremor of the International Parkinson and Movement Disorder Society. Mov Disord. 2018;33(1):75-87.](https://doi.org/10.1002/mds.27121) - 본태성 떨림·ET plus와 다른 떨림 증후군의 분류·감별
+* \[Mov Disord 2026] [Dash D, et al. Update on Medical Treatments for Essential Tremor: An International Parkinson and Movement Disorder Society Evidence-Based Medicine Review. Mov Disord. 2026;41(4):815-825.](https://doi.org/10.1002/mds.70184) - 본태성 떨림 약제의 효과와 낮거나 매우 낮은 근거 확실성; 기존 약제의 사용 금지로 해석하지 않음
+* \[J Neurol 2026] [Jesuthasan A, et al. Orthostatic tremor and its subtypes: a single centre cohort of 74 patients. J Neurol. 2026;273(2):100.](https://doi.org/10.1007/s00415-026-13625-3) - 기립 떨림 하위 유형·치료 반응; 단일기관 코호트의 적용 한계
+* [Elias WJ, et al. A Randomized Trial of Focused Ultrasound Thalamotomy for Essential Tremor. N Engl J Med. 2016;375(8):730-739.](https://doi.org/10.1056/NEJMoa1600159) - 약물 불응성 본태성 떨림에서 일측 집속초음파 시상절개술의 효과·이상반응; 양측 시술에 일괄 적용하지 않음
+* \[JAMA Neurol 2024] [Kaplitt MG, et al. Safety and Efficacy of Staged, Bilateral Focused Ultrasound Thalamotomy in Essential Tremor: An Open-Label Clinical Trial. JAMA Neurol. 2024;81(9):939-946.](https://doi.org/10.1001/jamaneurol.2024.2295) - 선택된 환자에서 단계적 양측 집속초음파 시상절개술의 효과·안전성; 공개 단일군 연구의 적용 한계
 
 ### <mark style="color:orange;">허가·급여 및 안전성 확인 자료</mark>
 
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/) - propranolol·primidone·topiramate 등 떨림 치료 약물의 적응증·안전성과 허가 외 사용 여부
-* [건강보험심사평가원. 「요양급여의 적용기준 및 방법에 관한 세부사항(약제)」 일부개정. 고시 제2018-18호: Primidone 경구제 관련.](https://www.hira.or.kr/bbsDummy.do?brdBltNo=6722&brdScnBltNo=4&pageIndex=2&pgmid=HIRAA020002000100) - 본태떨림의 primidone 급여 관련 개정 자료; 처방 시 후속 개정·현행 기준 확인 (확인일 2026-10-11)
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - propranolol·primidone·topiramate 등 떨림 치료 약물의 적응증·안전성과 허가 외 사용 여부
+* [건강보험심사평가원. 「요양급여의 적용기준 및 방법에 관한 세부사항(약제)」 일부개정. 고시 제2018-18호: Primidone 경구제 관련.](https://www.hira.or.kr/bbsDummy.do?brdBltNo=6722&brdScnBltNo=4&pageIndex=2&pgmid=HIRAA020002000100) - 본태성 떨림의 primidone 급여 관련 개정 자료; 처방 시 후속 개정·현행 기준 확인 (확인일 2026-10-11)
 
 
 ***
@@ -614,11 +626,10 @@ flowchart TD
 
 #### <mark style="color:$primary;">약 복용 시 꼭 지켜주세요</mark>
 
-* **임의로 끊지 마십시오.** 인데놀·알말뿐 아니라 프리미돈·뉴론틴·토파맥스·리보트릴도 꾸준히 복용했다면 의사와 상의하여 서서히 줄이십시오.
+* **임의로 끊지 마십시오.** 인데놀·알말뿐 아니라 프리미돈·뉴론틴·토파맥스·리보트릴도 꾸준히 복용했다면 주치의와 상의하여 서서히 줄이십시오.
 * **처음 복용할 때 주의하십시오.** 프리미돈은 첫 복용부터 심한 어지럼, 졸음, 비틀거림, 메스꺼움, 혼돈이 생길 수 있어 낮은 용량으로 시작합니다.
-* **만성폐쇄성폐질환(COPD)·천식·느린 맥박·저혈압·심부전**이 있으면 약을 먹기 전에 반드시 의사에게 알려 주십시오. 복용 중 숨이 차거나 쓰러질 것 같으면 즉시 진료를 받으십시오.
-
-* 졸리거나 어지러우면 운전·위험 작업을 피하고, 술이나 다른 진정제를 함께 사용하지 마십시오. 토파맥스 복용 중 갑작스러운 시력 저하·눈 통증이 생기면 즉시 진료를 받으십시오.
+* **만성폐쇄성폐질환(COPD)·천식·느린 맥박·저혈압·심부전**이 있으면 약을 먹기 전에 반드시 주치의에게 알려 주십시오. 복용 중 숨이 차거나 쓰러질 것 같으면 즉시 진료를 받으십시오.
+* **운전·병용약에 주의하십시오.** 졸리거나 어지러우면 운전·위험 작업을 피하고, 술이나 다른 진정제를 함께 사용하지 마십시오. 토파맥스 복용 중 갑작스러운 시력 저하·눈 통증이 생기면 즉시 진료를 받으십시오.
 
 #### <mark style="color:$primary;">생활 속 실천 사항</mark>
 
@@ -627,7 +638,7 @@ flowchart TD
 * **술로 떨림을 다스리지 마십시오.** 술을 마시면 잠시 떨림이 줄 수 있지만, 내성·의존이 생기고 술이 깰 때 오히려 악화될 수 있습니다.
 * **충분히 자고 스트레스를 관리하십시오.** 피로와 스트레스는 떨림을 악화시키는 주요 요인입니다.
 * **영양제(마그네슘)·침 치료에 대하여** : 눈꺼풀 떨림에 마그네슘 영양제를 먹거나 침을 맞는 분이 있지만, 어느 쪽도 효과가 과학적으로 확인되지 않았습니다. 흔한 눈꺼풀 떨림은 대부분 며칠에서 몇 주 안에 저절로 좋아지므로, 그동안 복용하거나 시술받은 것이 효과가 있었던 것처럼 느껴지기 쉽습니다.
-  * 마그네슘을 일반적인 용량으로 잠시 복용하는 것은 대체로 큰 문제가 없지만, 설사가 생길 수 있고 콩팥 기능이 떨어진 분은 몸에 쌓일 수 있으므로 복용 전에 의사와 상의하십시오.
+  * 마그네슘을 일반적인 용량으로 잠시 복용하는 것은 대체로 큰 문제가 없지만, 설사가 생길 수 있고 콩팥 기능이 떨어진 분은 몸에 쌓일 수 있으므로 복용 전에 주치의와 상의하십시오.
   * 침을 맞으려면 피를 묽게 하는 약(항응고제·항혈소판제)을 복용 중인지 먼저 알리십시오.
   * 반얼굴연축이나 눈꺼풀연축에서 영양제나 침의 치료 효과는 충분히 입증되지 않았습니다. 몇 주 이상 계속되거나, 눈이 감길 정도로 심해지거나, 뺨·입가로 퍼지면 진료를 미루지 마십시오.
 * **보조 도구를 활용하십시오.** 손잡이가 굵거나 무게가 있는 식기, 뚜껑 있는 컵 등이 도움이 됩니다. 작업치료를 통해 자신에게 맞는 도구를 고를 수 있습니다.
@@ -635,6 +646,6 @@ flowchart TD
 #### <mark style="color:$primary;">이럴 때는 빨리 진료를 받으세요</mark>
 
 * 떨림이 갑자기 생기면서 한쪽 팔다리의 힘 빠짐·감각 저하, 말하기 어려움, 심한 균형장애, 의식 변화 또는 갑작스러운 심한 두통이 함께 나타나면 즉시 응급실을 방문하십시오.
-* 원인을 모르는 한쪽 떨림이 새로 생기거나 손발이 뻣뻣하고 동작이 느려지면 가능한 빨리 진료를 받으십시오.
+* 원인을 모르는 한쪽 떨림이 새로 생기거나 손발이 뻣뻣하고 동작이 느려지면 가능한 한 빨리 진료를 받으십시오.
 * 한쪽 눈이 반복해서 강하게 감기거나 경련이 뺨·입가로 퍼지면 진료를 받으십시오. 청력 저하나 얼굴 감각 변화가 함께 생겨도 조기에 평가받으십시오. 갑자기 얼굴 한쪽이 처지거나 말이 어눌해지면 즉시 응급진료를 받으십시오.
 * 약을 먹은 뒤 숨이 차거나, 쓰러지거나, 심하게 어지럽거나, 맥박이 지나치게 느려지면 즉시 진료를 받으십시오.
