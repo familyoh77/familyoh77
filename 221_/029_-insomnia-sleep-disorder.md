@@ -6,7 +6,12 @@
 * 임상적으로 입면 잠복기나 입면 후 각성시간이 30분을 넘으면 불면증 가능성을 고려하되, 시간 수치만으로 진단하지 않음
 * 적절한 수면 기회와 환경이 주어졌음에도 발생하는 것이 진단의 전제 조건
   * 소음·빛 등 환경 요인이나 수면 기회 부족에 따른 단순 수면 부족과 구별
-* 수면시간이 짧더라도 주간 기능장애나 유의한 고통이 없다면 불면장애로 진단하지 않음
+
+{% hint style="info" %}
+**Short sleeper vs Insomnia** (치료 전 감별 필수)\
+• Short sleeper : 수면 시간이 짧아도 주간 기능 정상 → 치료 불필요; 과치료 주의\
+• Insomnia : 수면 문제 + 주간 기능 장애 동반 → 치료 대상
+{% endhint %}
 
 ### <mark style="color:orange;">기간에 따른 분류</mark>
 
@@ -251,6 +256,44 @@
 ***
 
 ```mermaid
+flowchart TD
+    A["불면 증상과 주간 기능장애"] --> B["Red Flags의 즉각 조치 <br/>항목에 해당?"]
+    B -- "예" --> E["즉각 조치·<br/>응급 평가/이송"]
+    B -- "아니오" --> C["Red Flags의 당일~수일 내 <br/>평가 항목에 해당?"]
+    C -- "예" --> U["위험도에 맞춘 신속 평가<br/>• 자살사고는 당일 위험평가"]
+    C -- "아니오" --> Assess["수면력·수면일기·<br/>동반 질환 평가"]
+    Assess --> Opp["수면 기회·환경 충분?"]
+    Opp -- "아니오" --> Fix["수면 기회 확보·<br/>환경 교정 후 재평가"]
+    Opp -- "예" --> Other["다른 수면장애 의심?"]
+    Other -- "예" --> Test["적응증에 따른 검사·<br/>전문 평가"]
+    Other -- "아니오" --> Duration["주 3회 이상·3개월 이상?"]
+    Test -- "불면장애 동반 시" --> Duration
+    Duration -- "예" --> Chronic["만성 불면장애"]
+    Duration -- "아니오" --> Short["단기 불면장애 또는 불면 증상<br/>(반복성 경과 ☞ 본문 기준)"]
+    Short --> Cause["유발 요인 교정·<br/>단기 관리"]
+    Chronic --> CBT["<u>비약물 치료 선택·시작</u><br/>• 표준 CBT-I 우선<br/>• 접근이 어려우면 BBT-I 또는<br/>근거 기반 디지털 CBT-I"]
+    Cause --> Follow["수면일기·증상·주간 기능·<br/>안전성 평가"]
+    CBT --> Follow
+    Follow --> Response["반응이 충분하고<br/>안전하게 지속 가능?"]
+    Response -- "예" --> Maintain["수면 일정 조정·유지<br/>재발 예방 교육"]
+    Response -- "아니오" --> Reassess["진단·동반 질환·<br/>치료 수행 여부<br/>졸림·낙상 등 안전성 재평가"]
+    Reassess --> Adjust["수행 문제 교정·<br/>치료 강도 조정<br/>비약물 치료 방법 전환<br/>필요시 약물 보조·전문의뢰"]
+    Adjust --> Follow
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef question fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#ffdddd,stroke:#d32f2f,stroke-width:2px
+    classDef treatment fill:#e3f2fd,stroke:#64b5f6
+    class A start
+    class B,C,Opp,Other,Duration,Response question
+    class U,E emergency
+    class Cause,CBT,Maintain treatment
+classDef plain fill:#ECECFF,stroke:#9370DB
+class Fix,Assess,Test,Follow,Reassess plain
+classDef followup fill:#d0e8ff,stroke:#1a6abf
+class Adjust followup
+classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+class Chronic,Short diagnosis
+
 ```
 
 <p align="center"><strong>불면증 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : ICSD-3-TR; European Insomnia Guideline 2023;</mark></em> <br><em><mark style="color:$info;">VA/DoD CPG 2025; AASM 2026)</mark></em></p>
@@ -261,86 +304,103 @@
 
 ### <mark style="color:orange;">치료 방침</mark>
 
-* (특히 다제약물 복용 환자) 진료 시 수면 장애 확인
-  * 수면 장애 환자의 ＜⅓만 주치의와 의논함
-* 유발·지속 요인 교정, 동반 질환 치료, 수면 환경 개선, CBT-I, 필요한 경우 약물 치료
-  * 약물의 의존·내성·금단 위험은 계열별로 다르므로 약제별 허가사항과 환자 위험을 확인
-* 구체적 계획·의도가 없는 자살 사고도 당일 위험평가 후 긴급도를 결정
+* 유발·지속 요인을 교정하고 동반 질환을 치료하면서 불면증을 함께 관리
+* 만성 불면장애에서는 구조화된 비약물 치료를 우선하며, 필요한 경우 약물 치료를 병행
+* 치료 목표는 불면 증상과 수면에 대한 고통을 줄이고 주간 기능을 개선하는 것
+* 수면일기를 바탕으로 치료를 개별화하고, 추적 시 치료 수행 여부·반응·안전성을 확인
+
+### <mark style="color:orange;">1차 진료의 치료 흐름</mark>
+
+**Step 1. 위험징후·동반 질환 평가**
+
+* Red Flags에 따라 즉각 조치 또는 신속 평가 여부를 결정
+  * 구체적 계획·의도가 없는 자살 사고도 당일 위험평가 후 긴급도를 결정
+* OSA·하지불안증후군·사건수면·일주기리듬 수면-각성장애 등 다른 수면장애와 동반 정신·신체 질환을 평가
+* 약물·카페인·음주·근무 일정 등 불면을 유발하거나 지속시키는 요인을 확인
+* 야간 저산소증이 있는 만성 폐질환 또는 수면무호흡증 환자는 원질환 평가·치료를 우선하고 불면을 병행 관리
 
 {% hint style="warning" %}
 **과도한 주간졸림과 안전**\
 운전·고위험 작업을 하면서 과도한 주간졸림이 있는 경우 평가 전까지 운전·위험작업을 중단
 {% endhint %}
 
-{% hint style="info" %}
-**Short sleeper vs Insomnia** (치료 전 감별 필수)\
-• Short sleeper : 수면 시간이 짧아도 주간 기능 정상 → 치료 불필요; 과치료 주의\
-• Insomnia : 수면 문제 + 주간 기능 장애 동반 → 치료 대상
-{% endhint %}
+**Step 2. 수면일기 작성과 초기 교육**
 
-### <mark style="color:orange;">불면증 1차 치료 Step</mark>
+* 수면일기를 1\~2주간 작성하여 취침·기상 시각, 입면 잠복기, 야간 각성, 총 수면시간과 낮잠을 확인
+* 기상 시간을 일정하게 유지하고, 카페인·음주·수면 환경 등 교정 가능한 요인을 점검
+* 수면 위생 교육만으로 치료를 끝내지 않고 구조화된 비약물 치료로 연결
+* 수면일기 작성법과 계산 방법은 「CBT-I의 개별 기법 → 수면일기」 참조
 
-**Step 1.** Red flag 확인
+**Step 3. 비약물 치료 방법 선택·시작**
 
-**Step 2.** 2차 원인 평가 및 다른 질환 감별(OSA·사건수면·하지불안·기면증 등)
+* 만성 불면장애에서는 표준 CBT-I를 우선 권고 <mark style="color:$info;">\[AASM 2021]</mark>
+* 표준 CBT-I에 접근하기 어렵다면 환자의 선호·수행 능력·접근성을 고려하여 BBT-I 또는 근거 기반 디지털 CBT-I를 선택
+* BBT-I를 시행하는 경우 수면일기를 바탕으로 기상 시각과 침상 시간을 개별 처방하고, 자극조절 지침을 교육한 뒤 추적 일정까지 정함
+  * 구체적인 시행 방법은 「비약물 치료 및 예방 → 1차 진료에서 BBT-I 시행」 참조
+* 디지털 CBT-I를 선택한 경우 프로그램 참여 여부와 수면일기·증상 변화를 진료에서 함께 확인
 
-_✽ Step 1 & 2 는 "위 진단 및 치료 알고리듬" 참조_
+**Step 4. 치료 반응·주간 기능·안전성 평가**
 
-**Step 3. Insomnia phenotype 분류**
+* 추적 시 수면일기와 ISI 등을 활용하여 불면 증상과 치료 반응을 평가
+  * ISI의 특정 점수만으로 치료 성공이나 약물치료 여부를 결정하지 않음
+* 주간 기능, 졸림·낙상 위험 및 지침 수행의 어려움을 함께 확인
+* 호전되면 적절한 수면 일정을 유지하도록 조정하고 재발 대처 방법을 교육
+* 반응이 부족하면 다음을 먼저 확인
+  * 기상 시간·자극조절·침상 시간 처방의 실제 수행 여부
+  * 수면제한에 따른 과도한 졸림이나 실행을 방해하는 생활 여건
+  * OSA·하지불안증후군·우울증·불안장애·통증 등 동반 질환
+  * 약물·카페인·음주 및 수면 기회 부족
+* 확인 결과에 따라 지침·치료 강도를 조정하거나 표준 CBT-I로 전환·전문 평가를 고려
 
-* 잠들기까지 대체로 30분 이상 → 입면 장애
-* 야간 각성 잦음, 새벽 조기 기상 → 유지 장애
-* 입면 + 유지 장애 동반 → 혼합형
+**Step 5. 약물 보조 여부 결정**
 
-**Step 4. 기본 치료 - 모든 환자에게 적용**
-
-* CBT-I (± dCBT-I) : 만성 불면증의 중증도와 동반 질환에 관계없이 1차 치료법
-* 수면 위생 교육 : CBT-I의 다른 구성 요소와 병행
-* 수면 일지 작성
-
-**Step 5. 약물 치료 필요성 판단**
-
+* CBT-I 시행 중에도 증상이 심하거나 단기간의 신속한 완화가 필요하거나, CBT-I 접근이 어렵고 기능장애가 큰 경우 환자와 이익·위험을 논의하여 약물 보조를 고려
 * ISI는 중증도와 치료 반응 평가에 활용하며, 특정 점수만으로 약물치료 여부를 결정하지 않음
-* CBT-I 시행 중에도 증상이 심하거나 단기간의 신속한 완화가 필요하거나, CBT-I 접근이 어렵고 기능장애가 큰 경우 → 환자와 이익·위험을 논의한 뒤 **Step 6**으로.
 * 처음부터 병용치료를 고려할 때는 CBT-I 단독을 CBT-I＋약물보다 우선하고, 약물치료만 시행하려는 경우에는 CBT-I를 함께 시작하는 병용치료를 약물 단독보다 우선 고려(조건부 권고) <mark style="color:$info;">\[AASM 2026]</mark>
-  * 이 권고의 병용치료는 CBT-I와 약물을 동시에 시작하는 경우이며, CBT-I 불충분 반응 후 약물을 추가하는 순차치료나 특정 약제의 우열에 대한 권고가 아님. DORA 병용 근거도 아직 불충분
+  * 이 권고는 CBT-I와 약물을 동시에 시작하는 경우에 해당하며, CBT-I 불충분 반응 후 약물을 추가하는 순차치료나 특정 약제의 우열에 대한 권고가 아님
+  * DORA 병용 근거도 아직 불충분
 
-**Step 6. 환자 특성 확인** (약물 선택 전 필수)
+**Step 6. 약물 선택 전 환자 특성 확인**
 
 * ≥65세 또는 낙상 위험 → BZD·Z-drug 원칙적 회피
-* OSA 동반 또는 의심 → OSA 평가·치료 우선
+* OSA 동반 또는 의심 → 평가·치료 우선
   * zolpidem·triazolam은 수면무호흡증에서 금기이며, BZD는 원칙적으로 회피
-    * 그 밖의 수면제도 약제별 금기·호흡기능·상호작용을 확인하여 선택
-  * 야간 저산소증이 있는 만성 폐질환 또는 수면무호흡증 환자는 원질환 평가·치료를 우선하고 불면을 병행 관리
-* 우울·불안 동반 → 해당 질환의 적응증과 중증도에 따라 치료
+  * 그 밖의 수면제도 약제별 금기·호흡기능·상호작용을 확인하여 선택
+* 우울증·불안장애 동반 → 해당 질환의 적응증과 중증도에 따라 치료
   * 불면만을 목적으로 진정성 항우울제를 자동 선택하지 않음
-* 교대근무·circadian 장애 → 수면 일정과 개인 위상에 맞춘 빛 치료·melatonin을 선택적으로 고려
-* 임신·수유, 물질사용장애, 양극성장애, 간·신장·폐질환, 고위험 운전/작업 여부 확인
+* 교대근무·일주기리듬 장애 → 수면 일정과 개인 위상에 맞춘 빛 치료·melatonin을 선택적으로 고려
+* 임신·수유 여부와 임신 가능성 확인
+* 물질사용장애, 양극성장애, 간·신장·폐질환, 병용약 및 고위험 운전·작업 여부 확인
 
 {% hint style="info" %}
 **임신·수유기 원칙**\
 • CBT-I와 원인 교정을 우선\
 • 수면제는 약제별 안전성 자료, 임신 시기, 치료 필요성을 개별 평가\
 • BZD·Z-drug·DORA·진정성 항우울제를 계열 전체로 안전하다고 단정하지 않음\
-• 수면박탈이 조증이나 산후 정신증의 단서인 경우 신속 평가
+• 수면욕구 감소·기분 고양·혼돈·환각 등 조증이나 산후 정신증의 단서가 있으면 신속 평가
 {% endhint %}
 
-**Step 7. 약물 선택**
+**Step 7. 상황별 약물 선택**
 
-<table><thead><tr><th width="116">상황</th><th>고려 약제</th><th>주의점</th></tr></thead><tbody><tr><td><strong>입면 장애</strong></td><td>Z-drug(zaleplon, zolpidem, eszopiclone); <mark style="background-color:red;">DORA(lemborexant)</mark></td><td>최저 유효용량·다음날 기능·복합수면행동 확인</td></tr><tr><td><strong>유지 장애</strong></td><td>doxepin, zolpidem CR, eszopiclone; <mark style="background-color:red;">DORA(lemborexant)</mark></td><td>잔류 졸림·낙상·식사와의 간격 확인</td></tr><tr><td><strong>고령자</strong></td><td>저용량 doxepin; 불가피하면 Z-drug 최저용량·최단기간</td><td>BZD·Z-drug 원칙적 회피; 항콜린성 부담과 낙상 위험 확인</td></tr><tr><td><strong>OSA 동반</strong></td><td>OSA 치료가 우선; 약물이 꼭 필요하면 개별 선택</td><td>zolpidem·triazolam 금기, BZD 원칙적 회피. DORA의 호흡 안전성 근거는 약제별로 다름; lemborexant의 단기 자료를 장기 안전성으로 일반화하지 않음</td></tr><tr><td><strong>우울증 동반</strong></td><td>우울증 적응증에 따른 치료 + CBT-I</td><td>저용량 mirtazapine·trazodone은 불면증 단독 치료의 1차 약이 아님</td></tr><tr><td><strong>일주기리듬 장애</strong></td><td>적절한 시각의 빛 치료·melatonin 선택적 고려</td><td>수면 위상과 <mark style="background-color:red;">허가 여부</mark> 확인</td></tr></tbody></table>
+* Step 6에서 확인한 금기·주의사항을 적용한 뒤 증상 유형과 환자 선호에 따라 선택
+* 최저 유효용량으로 시작하고, 용량·복용 시점·필요한 수면 가능 시간·치료 기간은 「약물 치료」의 약제별 설명 참조
 
-{% hint style="info" %}
-• 고령자·낙상 위험 → BZD/Z-drug 원칙적 회피\
-• 자살 위험 → Z-drug 신중 사용\
-• OSA 의심 → 평가·치료 우선; zolpidem·triazolam 금기, BZD 원칙적 회피; 그 밖의 진정수면제도 신중히 선택
-{% endhint %}
+<table><thead><tr><th width="120">상황</th><th>고려 약제 및 치료 방향</th><th>선택 시 확인할 점</th></tr></thead><tbody><tr><td><strong>입면 장애</strong></td><td>zaleplon, zolpidem 속방형, eszopiclone 또는 DORA</td><td>입면 효과, 다음날 기능 저하, 복합수면행동 및 실제 공급 여부</td></tr><tr><td><strong>수면 유지 장애</strong></td><td>저용량 doxepin, zolpidem 서방형, eszopiclone 또는 DORA</td><td>작용 지속 시간, 잔류 졸림, 식사와의 간격</td></tr><tr><td><strong>고령자</strong></td><td>수면 유지 장애에서는 저용량 doxepin 우선 고려. DORA는 접근성과 환자 위험을 평가하여 고려</td><td>BZD·Z-drug은 불가피한 경우에만 최소 용량·최단기간 사용</td></tr><tr><td><strong>OSA 동반</strong></td><td>OSA 치료와 불면의 비약물 치료를 병행. 약물이 꼭 필요하면 개별 선택</td><td>Step 6의 금기 적용. DORA의 호흡 안전성 근거는 약제별로 다르며, lemborexant의 단기 자료를 장기 안전성으로 일반화하지 않음</td></tr><tr><td><strong>우울증·불안장애 동반</strong></td><td>동반 질환의 적응증에 따른 치료＋CBT-I</td><td>저용량 mirtazapine·trazodone을 불면증 단독 치료의 1차 약으로 선택하지 않음</td></tr><tr><td><strong>일주기리듬 장애</strong></td><td>적절한 시각의 빛 치료·melatonin을 선택적으로 고려</td><td>수면 위상, 제형 및 허가 적응증 확인</td></tr></tbody></table>
 
-**Step 8. 재평가** (2\~4주 후)
+* 서로 다른 수면제를 임의로 병용하거나 같은 밤에 추가 복용하지 않음
+* 근거 없는 다제 수면제 병합은 피함
 
-* 호전 → 지속 필요성 평가. BZD 및 장기·고용량 Z-drug은 점진 감량
-  * DORA·저용량 doxepin 등은 약제 특성에 따라 중단 계획 개별화
-* 미호전 → 진단·순응도·동반 질환·약물/물질 사용 재평가 후 약물 변경 또는 전문과 의뢰 고려
-  * 근거 없는 다제 수면제 병합은 피함
+**Step 8. 약물 치료 후 재평가**
+
+* 대개 2\~4주 이내 재평가하되, 약제별 치료 기간과 환자 위험에 따라 더 일찍 확인
+* 불면 증상·주간 기능의 개선과 함께 다음날 졸림, 어지럼·낙상, 기억상실·비정상 행동 및 복합수면행동을 확인
+* 호전 → 약물 지속 필요성과 감량·중단 가능성을 평가하고 비약물 치료를 지속
+  * BZD 및 장기·고용량 Z-drug은 금단·반동 불면 위험을 고려하여 점진 감량
+  * DORA·저용량 doxepin 등은 약제 특성에 따라 중단 계획을 개별화
+* 미호전 → 진단·복약 수행·동반 질환·약물 및 물질 사용을 재평가
+  * 약물을 단순 추가하기보다 비약물 치료 보완, 약제 변경 또는 전문과 의뢰를 고려
+* 유의한 부작용 → 감량·중단 또는 약제 변경을 검토하고 운전·위험작업을 피하도록 안내
+  * 복합수면행동이 발생한 해당 약제는 즉시 중단하고 신속히 평가
 
 ***
 
@@ -402,46 +462,70 @@ _✽ Step 1 & 2 는 "위 진단 및 치료 알고리듬" 참조_
 
 ## <mark style="color:green;">비약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
-### <mark style="color:orange;">인지행동치료 (Cognitive behavioral therapy for Insomnia, CBT-I)</mark>
+### <mark style="color:orange;">치료 방법의 선택</mark>
 
-* 만성 불면증의 1차 치료로 강력 권고됨 <mark style="color:$info;">\[AASM 2021]</mark>
-* 단기 효과는 약물과 유사하나 장기 효과 및 안전성에서 우수하며 치료 종결 후에도 효과가 지속됨
-* 만성 불면증에서는 중증도와 동반 질환에 관계없이 CBT-I(또는 근거 기반 dCBT-I)를 우선 권장
+* 만성 불면장애에서는 다요소 인지행동치료(CBT-I)를 1차 치료로 강력 권고 <mark style="color:$info;">\[AASM 2021]</mark>
+* 수면 위생·자극조절·수면제한·이완·인지 재구성 등을 환자에 맞게 조합하며, 수면일기로 처방과 반응을 평가
+* 치료 제공 방법은 환자의 선호·수행 능력과 접근성을 고려하여 선택
+
+##### <mark style="color:cyan;">표준 CBT-I</mark>
+
 * 일반적으로 4\~8주, 주 1회 세션으로 구성
-* 초기 부작용 : 수면 제한 단계에서 일시적 주간 졸림·피로·과민성·집중력 저하가 나타날 수 있으나 대부분 1\~2주 내 호전
-* CBT-I의 6가지 구성 요소
-  1. 수면 위생 교육 (Sleep hygiene education)
-  2. 자극 조절 (Stimulus control)
-  3. 수면 제한 (Sleep restriction)
-  4. 이완 요법 (Relaxation technique)
-  5. 인지 재구성 (Cognitive restructuring)
-  6. 수면 일기 (Sleep diary) 및 재발 방지 교육 - 필수
+* 행동적 중재와 함께 수면에 대한 비현실적 기대·걱정·과도한 노력을 다룸
+* 치료 종결 후에도 효과가 지속될 수 있음
+* 수면제한 초기에는 일시적인 주간졸림·피로·과민성·집중력 저하가 나타날 수 있으므로 안전성을 확인하며 조정
 
-##### <mark style="color:cyan;">단축형 CBT-I</mark>
+##### <mark style="color:cyan;">단축형 행동치료(BBT-I)</mark>
 
-* 1\~4회 세션으로 구성된 축약형 치료
+* 단축형 다요소 치료는 일반적으로 1\~4회 세션으로 구성하며 조건부 권고 <mark style="color:$info;">\[AASM 2021]</mark>
 * 대표적으로 불면증 단기 행동치료(BBT-I, Brief Behavioral Treatment for Insomnia)
-  * 자극조절과 수면제한을 중심으로 구성
-  * 핵심 지침 : 침상 시간 줄이기, 기상 시간 고정, 졸릴 때만 잠자리에 들기, 잠이 오지 않으면 침대에서 나오기
-  * 시행 예 : 4주간 대면 2회 + 전화 2회 <mark style="color:$info;">\[Arch Intern Med 2011]</mark>
-* 표준 CBT-I에 접근하기 어려운 1차 의료 환경에서 활용 가능
+* 자극조절과 수면제한을 중심으로 구성하며, 표준 CBT-I에 접근하기 어려운 1차 의료 환경에서 활용 가능
+* 단순한 생활습관 안내에 그치지 않고 수면일기에 근거한 개별 처방과 추적 조정을 시행
+* 구체적인 방법은 아래 「1차 진료에서 BBT-I 시행」 참조
 
 ##### <mark style="color:cyan;">디지털 CBT-I (dCBT-I)</mark>
 
-* 앱·웹 기반 CBT-I
-* 1차 진료에서 접근성 낮은 환경의 효과적 대안
-* <mark style="background-color:red;">식약처 허가</mark> 디지털 치료기기 (DTx)
-  * [솜즈](https://www.aimnext.co.kr/main/pipelines_Somzz) (Somzz) : 국내 1호 DTx, 2023년 2월 허가, 6\~9주 프로그램
-  * [슬립큐](https://sleepq.ai/) (SleepQ) : 국내 2호 DTx, 2023년 4월 허가, 현재 [제품 안내상 6주 프로그램](https://www.youtube.com/watch?v=oT-kpCDn5vc)
-* 처방 대상 : 만 19세 이상, 만성 불면증(3개월 이상, 주 3회 이상 증상)으로 진단된 환자
-* 처방 절차 : 의사가 처방 코드 발행 → 환자 앱 설치 → 제품별 6\~9주 CBT-I 과정 수행
-* <mark style="background-color:red;">처방 전 확인 : 아래 사항은 기관·시점에 따라 달라지므로 처방 시점의 공식 공고와 실시기관 안내를 확인</mark>
-  * <mark style="background-color:red;">비용 및 급여 - 혁신의료기술 임시등재 가격과 실제 비급여 판매가격이 다를 수 있음</mark>
-  * <mark style="background-color:red;">혁신의료기술 실시기관 등록 여부, 동의서 및 앱 설치 절차</mark>
-  * <mark style="background-color:red;">임시등재·평가유예·재평가 상태와 적용 종료일</mark>
-* 사용 전 주의 (수면 제한 요법 포함으로 인한 졸음 위험)
-  * 장거리 운전기사, 항공교통관제사, 중장비·기계 조작자, 일부 조립라인 작업자 등 졸음으로 심각한 사고가 발생할 수 있는 직업군
-  * 조절되지 않은 양극성장애, 경련성 질환은 수면제한 강도를 조정하거나 안정화 후 시행
+* 앱·웹을 통해 구조화된 CBT-I를 제공하는 방법
+* 근거가 확인된 프로그램을 선택하며, 참여 여부·증상 변화·주간졸림과 안전성을 진료에서 함께 확인
+* 식약처 허가 디지털 치료기기
+  * [솜즈](https://www.aimnext.co.kr/main/pipelines_Somzz) : 2023년 2월 허가, 6\~9주 프로그램
+  * [슬립큐](https://sleepq.ai/) : 2023년 4월 허가, 현재 [제품 안내상 6주 프로그램](https://www.youtube.com/watch?v=oT-kpCDn5vc)
+* 처방 대상 : 만 19세 이상, 만성 불면증으로 진단된 환자
+* 처방 절차 : 주치의가 처방 코드 발행 → 환자 앱 설치 → 제품별 CBT-I 과정 수행 → 진료에서 치료 경과 확인
+* 비용 및 급여 : 혁신의료기술 임시등재 가격과 실제 비급여 판매가격이 다를 수 있고 실시기관·시기에 따라 적용 방식이 달라지므로 처방 전 기관별 확인
+* 혁신의료기술 실시기관 등록 여부, 동의서 및 앱 설치 절차도 처방 전 기관별 확인
+* 임시등재·평가유예·재평가 상태와 적용 종료일은 변동될 수 있으므로 처방 시점의 공식 공고·실시기관 안내를 확인
+* 수면제한에 따른 졸림 위험이 있으므로 고위험 운전·작업 여부를 확인
+  * 조절되지 않은 양극성장애·경련성 질환에서는 안정화 여부를 평가하고 수면제한 강도를 조정
+
+### <mark style="color:orange;">1차 진료에서 BBT-I 시행</mark>
+
+* 주치의가 초기 평가와 치료 계획을 수립하고, 정해진 프로토콜에 따라 교육받은 의료진과 추적 관리를 분담할 수 있음
+* 치료 전 수면일기로 평균 수면시간과 침상 시간을 확인하고, 환자가 지킬 수 있는 기상 시각을 정함
+* 수면제한 전 과도한 주간졸림, 고위험 운전·작업, 양극성장애·뇌전증 등의 주의사항을 확인
+* 핵심 지침
+  * 기상 시간을 매일 일정하게 유지
+  * 졸릴 때만 잠자리에 들어감
+  * 잠이 오지 않으면 침대에서 나왔다가 졸릴 때 다시 들어감
+  * 침상 시간을 실제 수면시간에 맞춰 조정
+
+##### <mark style="color:$primary;">시행 예 - 약 4주간 대면 2회 + 전화 2회</mark>
+
+* 아래 일정은 연구 프로토콜을 바탕으로 진료 시 확인할 내용을 정리한 예이며, 환자 위험과 반응에 따라 조정 <mark style="color:$info;">(</mark>_<mark style="color:$info;">저자 재구성. 참고 문헌 : Arch Intern Med 2011; AASM 2021)</mark>_
+
+<table><thead><tr><th width="143">시점</th><th>시행 내용</th></tr></thead><tbody><tr><td>초진 - 대면</td><td>수면일기를 검토하고 기상 시각과 침상 시간을 개별 처방. 자극조절 지침을 교육하고 환자가 실행할 수 있는지 확인</td></tr><tr><td>1주 후 - 전화</td><td>지침 수행 여부, 주간졸림·어지럼·안전 문제, 실행을 방해하는 요인을 확인하고 필요한 조정</td></tr><tr><td>2주 후 - 대면</td><td>수면일기로 입면·야간 각성·수면시간과 주간 기능을 평가. 침상 시간을 재조정하고 지침을 보완</td></tr><tr><td>3주 후 - 전화</td><td>조정한 일정의 수행 여부와 안전성을 확인하고, 호전 후 유지 방법과 재발 시 대처를 교육</td></tr></tbody></table>
+
+* 이 연구에서는 초기 침상 시간을 수면일기로 추정한 평균 수면시간＋30분으로 정하되 최소 6시간을 확보
+  * 예 : 평균 수면시간이 6시간이고 목표 기상 시각이 오전 7시라면, 초기 침상 시간은 6시간 30분으로 정하여 오전 0시 30분 이후 졸릴 때 잠자리에 들도록 안내
+  * 이 수치는 해당 BBT-I 시행 예의 기준이며, 모든 수면제한 프로토콜에 일률적으로 적용하는 기준은 아님
+* 추적 시 수면일기와 함께 불면 증상·주간 기능·졸림 및 안전성을 평가하고 침상 시간을 개별 조정
+* 반응이 부족하면 지침 수행의 어려움과 동반 질환을 재평가하고 표준 CBT-I로 전환·전문 평가 또는 약물 보조를 고려
+* 자극조절·수면제한의 구체적인 시행법과 주의사항은 아래 개별 기법 참조
+
+#### <mark style="color:orange;">CBT-I의 개별 기법</mark>
+
+* 아래 기법을 환자의 수면 패턴과 치료 목표에 맞게 조합
+* 수면 위생 교육만으로 치료를 끝내지 않으며, 수면일기를 바탕으로 처방과 반응을 확인
 
 ##### <mark style="color:cyan;">1. 수면 위생 (Sleep hygiene)</mark>
 
@@ -592,21 +676,21 @@ _✽ Step 1 & 2 는 "위 진단 및 치료 알고리듬" 참조_
 
 * 향기요법·동종요법·foot reflexology·침·뜸 : 만성 불면증 치료로 권고할 근거가 불충분
 
-<mark style="color:cyan;">**마음챙김 기반 치료 (Mindfulness-Based Therapy for Insomnia, MBTI)**</mark>
+##### <mark style="color:cyan;">마음챙김 기반 치료 (Mindfulness-Based Therapy for Insomnia, MBTI)</mark>
 
 * 임상 활용 증가 추세이나 단독 치료에 관한 권고를 제시하기에 근거가 불충분함 <mark style="color:$info;">\[AASM 2021]</mark>
 * 수면에 대한 과도한 집착·각성 완화에 도움이 될 수 있음
 
-<mark style="color:cyan;">**역설적 의도 (Paradoxical intention)**</mark>
+##### <mark style="color:cyan;">역설적 의도 (Paradoxical intention)</mark>
 
 * 잠들지 않으려고 노력하여 수면 불안을 완화
 * 단독 치료에 관한 권고를 제시하기에 근거가 불충분함 <mark style="color:$info;">\[AASM 2021]</mark>
 
-<mark style="color:cyan;">**바이오피드백 (Biofeedback)**</mark>
+##### <mark style="color:cyan;">바이오피드백 (Biofeedback)</mark>
 
 * 단독 치료에 관한 권고를 제시하기에 근거가 불충분함 <mark style="color:$info;">\[AASM 2021]</mark>
 
-<mark style="color:cyan;">**집중 수면 재훈련 (Intensive sleep retraining)**</mark>
+##### <mark style="color:cyan;">집중 수면 재훈련 (Intensive sleep retraining)</mark>
 
 * 단독 치료에 관한 권고를 제시하기에 근거가 불충분함 <mark style="color:$info;">\[AASM 2021]</mark>
 
@@ -642,19 +726,22 @@ _✽ Step 1 & 2 는 "위 진단 및 치료 알고리듬" 참조_
 
 #### <mark style="color:$primary;">Orexin 수용체 길항제 (Dual Orexin Receptor Antagonist, DORA)</mark>
 
-<table><thead><tr><th width="207">약제</th><th>허가·접근성 확인 정보(2026-11-12 검토)</th></tr></thead><tbody><tr><td>lemborexant <mark style="color:blue;">[</mark><a href="https://health.kr/drug/2026062400007"><mark style="color:blue;">데이비고</mark></a><mark style="color:blue;">]</mark></td><td>2026-06-23 허가(5·<a href="https://www.health.kr/drug/2026062400008">10</a> ㎎), 향정신성의약품. 비대면진료 처방 제한 대상이며 실제 공급·비용은 처방기관에서 확인</td></tr><tr><td>daridorexant</td><td>국내 유통 제품 없음</td></tr><tr><td>suvorexant</td><td>국내 미허가·미도입</td></tr></tbody></table>
+<table><thead><tr><th width="207">약제</th><th>허가·접근성 확인 정보(2026-11-12 검토)</th></tr></thead><tbody><tr><td>lemborexant <mark style="color:blue;">[데이비고]</mark></td><td>향정신성의약품. 비대면진료 처방 제한 대상</td></tr><tr><td>daridorexant</td><td>유통 제품 없음</td></tr><tr><td>suvorexant</td><td>미허가·미도입</td></tr></tbody></table>
 
 * 각성을 유지하는 orexin/hypocretin 신호를 차단하여 수면을 유도하며, GABA 작용 약물과 수면 구조에 미치는 영향이 다름. 정상 수면 구조를 완전히 보존한다고 단정하지 않음
 * BZD/Z-drug보다 의존·호흡억제 위험이 낮을 가능성이 있으나 향정신성의약품이며 남용 가능성과 다음날 기능저하가 있음
 * Lemborexant는 중등도\~중증 OSA·COPD의 단기 호흡 안전성 연구가 있으나, 소규모·8일 시험의 한계로 장기적인 임상 위해를 배제할 수 없음. DORA 전체에 동일하게 일반화하거나 OSA 환자의 일률적 우선약으로 제시하지 않음
 * 입면 및 수면 유지 장애 모두에 효과
 * 기면병 환자에게 금기
-* lemborexant <mark style="color:blue;">\[데이비고]</mark> : 5 ㎎ qd 취침 직전, 반응·내약성에 따라 최대 10 ㎎; 최소 7시간의 수면 가능 시간 확보
-  * 향정신성의약품으로 마약류 관리 규정을 적용(허가·공급 정보는 위 표 참조)
-  * 강력한 또는 중등도 [CYP3A 억제제](../231_/220_-caution_drugs.md#cyp3a4-억제제)(예: clarithromycin, itraconazole, fluconazole, diltiazem)와 병용 회피; 약한 CYP3A 억제제 병용 시 최대 5 ㎎
-  * 중등도 간장애 환자에서 최대 5 ㎎, 중증 간장애에서는 회피
-  * 강력한·중등도 CYP3A 유도제(예: rifampin, carbamazepine)와도 병용하지 않음. 식사와 함께 또는 식사 직후 복용하면 입면 효과가 지연될 수 있음
-  * 한밤중에 깨어 업무 등 활동을 해야 할 가능성이 있으면 복용하지 않음
+
+**Lemborexant**
+
+* [5 ㎎](https://health.kr/drug/2026062400007) qd 취침 직전, 반응·내약성에 따라 최대 [10 ㎎](https://www.health.kr/drug/2026062400008); 최소 7시간의 수면 가능 시간 확보 <mark style="color:blue;">\[데이비고]</mark>&#x20;
+* 향정신성의약품으로 마약류 관리 규정을 적용
+* 강력한 또는 중등도 [CYP3A 억제제](../231_/220_-caution_drugs.md#cyp3a4-억제제)(예: clarithromycin, itraconazole, fluconazole, diltiazem)와 병용 회피; 약한 CYP3A 억제제 병용 시 최대 5 ㎎
+* 중등도 간장애 환자에서 최대 5 ㎎, 중증 간장애에서는 회피
+* 강력한·중등도 CYP3A 유도제(예: rifampin, carbamazepine)와도 병용하지 않음. 식사와 함께 또는 식사 직후 복용하면 입면 효과가 지연될 수 있음
+* 한밤중에 깨어 업무 등 활동을 해야 할 가능성이 있으면 복용하지 않음
 
 #### <mark style="color:$primary;">Benzodiazepine</mark>
 
@@ -694,21 +781,29 @@ _✽ Step 1 & 2 는 "위 진단 및 치료 알고리듬" 참조_
 
 #### <mark style="color:$primary;">항우울제</mark>
 
-* doxepin : 입면 후 각성 시간, 총 수면 시간, 수면 효율 개선; 수면 유지 장애에 고려 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">사일레노</mark>](https://health.kr/drug/2013122600005)<mark style="color:blue;">]</mark>
-  * 부작용 : 낮졸림, 어지럼, 두통, 구역
-  * 저용량(≤6 ㎎/d)의 항콜린성 부담은 항우울 용량보다 작으나, 졸림·낙상 위험을 개별 평가하며 모든 고령자에게 안전하다고 단정하지 않음
-  * 취침 전 30분 이내 복용하되 다음날 영향을 줄이기 위해 식후 3시간 이내에는 복용하지 않음
-  * 금기 : MAO 억제제 투여 중 또는 중단 후 2주 이내, 치료되지 않은 폐쇄각녹내장·중증 요저류
-* trazodone : 수면 개시 후 각성 시간(WASO), 총 수면 시간, 수면 효율, 서파 수면 증가 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">트리티코</mark>](https://health.kr/drug/A11A0300A0250)<mark style="color:blue;">]</mark>
-  * 불면증 단독 치료 목적으로 권고되지 않음 <mark style="color:$info;">\[AASM 2017, VA/DoD 2025]</mark>
-  * 우울증 치료 적응증과 전체 용량을 고려해 선택적으로 사용
-  * 불면증 단독 치료 목적의 저용량 사용은 <mark style="background-color:red;">허가 외 사용</mark>이며, 동반 우울증의 적응증·치료용량과 구분
-  * 부작용 : 두통, 기립저혈압(고령자 낙상), QT 연장, 드물게 지속발기증(priapism)
-  * 남용 문제는 상대적으로 적음
-* mirtazapine : 우울증 치료가 필요한 환자에서 진정 특성을 고려할 수 있으나 불면증 단독 치료의 1차 약이 아님 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레메론</mark>](https://health.kr/drug/A11ABBBBB1118)<mark style="color:blue;">]</mark>
-  * 불면증 단독 치료 목적의 저용량 사용은 <mark style="background-color:red;">허가 외 사용</mark>임
-  * 동반 우울증의 적응증·치료용량과 구분
-  * 부작용 : 과도한 진정, 식욕/체중 증가, 입마름, 하지불안증후군·주기성 사지운동 악화 가능. 체중 증가로 OSA·대사질환이 악화될 수 있음
+**Doxepin**&#x20;
+
+* 입면 후 각성 시간, 총 수면 시간, 수면 효율 개선; 수면 유지 장애에 고려 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">사일레노</mark>](https://health.kr/drug/2013122600005)<mark style="color:blue;">]</mark>
+* 부작용 : 낮졸림, 어지럼, 두통, 구역
+* 저용량(≤6 ㎎/d)의 항콜린성 부담은 항우울 용량보다 작으나, 졸림·낙상 위험을 개별 평가하며 모든 고령자에게 안전하다고 단정하지 않음
+* 취침 전 30분 이내 복용하되 다음날 영향을 줄이기 위해 식후 3시간 이내에는 복용하지 않음
+* 금기 : MAO 억제제 투여 중 또는 중단 후 2주 이내, 치료되지 않은 폐쇄각녹내장·중증 요저류
+
+**Trazodone**
+
+* 수면 개시 후 각성 시간(WASO), 총 수면 시간, 수면 효율, 서파 수면 증가 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">트리티코</mark>](https://health.kr/drug/A11A0300A0250)<mark style="color:blue;">]</mark>
+* 불면증 단독 치료 목적으로 권고되지 않음 <mark style="color:$info;">\[AASM 2017, VA/DoD 2025]</mark>
+* 우울증 치료 적응증과 전체 용량을 고려해 선택적으로 사용
+* 불면증 단독 치료 목적의 저용량 사용은 <mark style="background-color:red;">허가 외 사용</mark>이며, 동반 우울증의 적응증·치료용량과 구분
+* 부작용 : 두통, 기립저혈압(고령자 낙상), QT 연장, 드물게 지속발기증(priapism)
+* 남용 문제는 상대적으로 적음
+
+**Mirtazapine**
+
+* 우울증 치료가 필요한 환자에서 진정 특성을 고려할 수 있으나 불면증 단독 치료의 1차 약이 아님 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레메론</mark>](https://health.kr/drug/A11ABBBBB1118)<mark style="color:blue;">]</mark>
+* 불면증 단독 치료 목적의 저용량 사용은 <mark style="background-color:red;">허가 외 사용</mark>임
+* 동반 우울증의 적응증·치료용량과 구분
+* 부작용 : 과도한 진정, 식욕/체중 증가, 입마름, 하지불안증후군·주기성 사지운동 악화 가능. 체중 증가로 OSA·대사질환이 악화될 수 있음
 
 #### <mark style="color:$primary;">기타</mark>
 
