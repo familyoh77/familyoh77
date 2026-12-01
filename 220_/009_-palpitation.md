@@ -87,7 +87,7 @@
 * 경미한 활동에도 과도한 심박수 반응을 보일 수 있음
 * 불안장애로 오진되는 경우 많음 - 구조적 심질환 및 이차 원인 배제 후 진단
 
-#### <mark style="color:$primary;">체위성 기립성 빈맥 증후군(</mark>[<mark style="color:$primary;">POTS</mark>](../221_/030_-autonomic-dysfunction.md)<mark style="color:$primary;">)</mark>
+#### <mark style="color:$primary;">기립빈맥증후군(</mark>[<mark style="color:$primary;">POTS</mark>](../221_/030_-autonomic-dysfunction.md)<mark style="color:$primary;">)</mark>
 
 * 다음을 모두 충족할 때 진단 <mark style="color:$info;">\[CMAJ 2022]</mark>
   1. 누운 자세에서 5\~10분 안정한 뒤 측정한 값에 비해, 기립 후 10분 이내 HR이 ≥30회/분(12\~19세에서 ≥40회/분) 지속적으로 증가
