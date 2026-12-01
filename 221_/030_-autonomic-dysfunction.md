@@ -7,19 +7,20 @@
   * 신경퇴행성 : PAF, MSA, [파킨슨병](035_-parkinsons-disease.md), [루이소체 치매](033_-dementia.md#dementia-with-lewy-bodies)
   * 비퇴행성 : POTS, [반사성 실신](022_-reflex-syncope.md) - 감염·수술·외상 등 선행 사건이 있어도 다른 질환의 합병증이 아니면 여기에 포함
 * 이차성 : 다른 질환이나 약물에 의해 자율신경이 손상된 경우 - 당뇨병, 아밀로이드증, 알코올, 자가면역 질환, 약물 등
-  * 1차 진료에서는 약물·탈수·당뇨병처럼 교정 가능한 이차 원인을 먼저 확인
+  * 1차 진료에서는 약물·탈수·당뇨병처럼 교정 가능한 이차 원인을 먼저 파악하는 것이 중요
 * '특발성(idiopathic)'은 원인을 특정할 수 없다는 뜻으로, 원발성 중 원인이 규명되지 않은 경우에 붙임(예: 순수 자율신경 부전)
 * 증상이 다양하고 비특이적이어서 [신체증상장애](031_-somatic-symptom-disorder.md)와 감별이 필요함
 
 ### <mark style="color:orange;">대표적 증후군</mark>
 
-<mark style="color:cyan;">**당뇨병성 자율신경병증**</mark>
+##### <mark style="color:cyan;">당뇨병성 자율신경병증</mark>
 
 * 장기간 고혈당에 의한 자율신경 손상
 * 이차성 자율신경기능장애의 가장 흔한 원인
 
-<mark style="color:cyan;">**자세성 기립성 빈맥 증후군 (Postural orthostatic tachycardia syndrome, POTS; 체위성 빈맥 증후군)**</mark>
+##### <mark style="color:cyan;">기립빈맥증후군 (Postural orthostatic tachycardia syndrome, POTS)</mark>
 
+* 다른 명칭 : 자세성 기립성 빈맥 증후군, 체위성 빈맥 증후군
 * 3개월 이상 지속되는 기립불내성 증상과 함께, 기립 또는 head-up tilt 후 10분 이내 심박수가 ≥30회/분(12\~19세에서는 ≥40회/분) 증가하고 그 증가가 최소 1분 간격으로 2회 이상 연속 측정에서 지속되는 만성 자율신경질환
 * 지속성 [기립성 저혈압](../225_/096_-orthostatic-hypotension.md) 기준(수축기 ≥20 ㎜Hg 또는 이완기 ≥10 ㎜Hg 감소)을 충족하지 않아야 하며, 빈혈·탈수·급성 감염·내분비질환·심장질환·약물 등 다른 빈맥 원인을 배제해야 함
 * 기립 직후의 일과성 혈압저하(Initial OH)는 POTS와 공존할 수 있음
@@ -38,7 +39,7 @@
   * 생존자료는 제한적이나 현재까지 사망률 증가와 관련된 것으로 보이지 않음
   * 근거는 3차 의료기관 소규모 코호트 중심이므로 일반화에 주의 <mark style="color:$info;">\[JAMA 2026]</mark>
 
-<mark style="color:cyan;">**순수 자율신경 부전증 (Pure autonomic failure, PAF)**</mark>
+##### <mark style="color:cyan;">순수 자율신경 부전증 (Pure autonomic failure, PAF)</mark>
 
 * 기립성 저혈압이 주증상
 * 서서히 진행
@@ -48,13 +49,13 @@
   * 후각 보존은 MSA, 후각저하·경도인지장애는 루이소체 질환(PD·DLB) 이행 가능성과 관련
   * MSA 이행은 추적 초기 수년에 집중됨
 
-<mark style="color:cyan;">**다계통 위축증 (Multiple system atrophy, MSA)**</mark>
+##### <mark style="color:cyan;">다계통 위축증 (Multiple system atrophy, MSA)</mark>
 
 * 자율신경 부전 + 파킨슨증 또는 소뇌실조
 * 파킨슨병보다 빠르게 진행
 * 조기 의뢰 단서 : 발병 초기의 중증 배뇨장애(요실금·잔뇨) 또는 발기부전, levodopa 반응 불량, stridor(특히 야간), REM 수면행동장애, 지지적 MRI 소견 <mark style="color:$info;">\[MDS 2022]</mark>
 
-<mark style="color:cyan;">**자가면역 자율신경절병증 (Autoimmune autonomic ganglionopathy, AAG)**</mark>
+##### <mark style="color:cyan;">자가면역 자율신경절병증 (Autoimmune autonomic ganglionopathy, AAG)</mark>
 
 * 수일\~수주에 걸친 급성·아급성 광범위 자율신경 부전
 * 증상 : 기립성 저혈압, 위장관 운동장애, 요폐, 무한증, 구강·안구건조, 동공 이상
