@@ -90,7 +90,7 @@
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark> <a href="#red-flags" id="red-flags"></a>
 
-* 두통의 일반적인 경고 징후는 [두통 Red Flags](015_-headache.md#red-flags), 2차성 두통 선별 기준은 [SNNOOP10](015_-headache.md#snnoop10) 참조
+* 두통의 일반적인 경고 징후는 [두통 Red Flags](015_-headache.md#red-flags), 이차성 두통 선별 기준은 [SNNOOP10](015_-headache.md#snnoop10) 참조
 * 아래는 편두통에 특이적인 위험 신호임
 
 <mark style="color:$danger;">**즉각 조치**</mark>
@@ -105,8 +105,8 @@
 
 * **(당일)** Status migrainosus(＞72시간 지속) - 수분·약물 복용 가능, 다른 위험 신호 없음  `편두통지속상태` `약물과용두통`
 * **(당일)** 서서히 퍼졌다가 완전히 회복된 첫 시각·감각 조짐 `조짐편두통`
-* 평소와 확연히 다른 두통 양상 또는 급격한 악화 `2차성 두통`
-* 평소와 다른 양상의 조짐 `조짐편두통` `2차성 두통`
+* 평소와 확연히 다른 두통 양상 또는 급격한 악화 `이차성 두통`
+* 평소와 다른 양상의 조짐 `조짐편두통` `이차성 두통`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
@@ -182,7 +182,7 @@
 ```mermaid
 flowchart TD
     A["반복성 두통 또는 조짐 증상"] --> B["Red Flags·<br/>비전형적 신경학적 소견?"]
-    B -- "예" --> C["위험도에 맞는 긴급 평가·<br/>2차성 원인 배제"]
+    B -- "예" --> C["위험도에 맞는 긴급 평가·<br/>이차성 원인 배제"]
     B -- "아니요" --> D["ICHD-3 무조짐·조짐 <br/>기준을 각각 평가"]
     D --> E["무조짐 발작 ≥5회 또는 <br/>조짐 발작 ≥2회와 해당 기준 <br/>충족?"]
     E -- "아니요" --> F["개연편두통·다른 두통 <br/>또는 조짐 원인 평가"]
@@ -215,7 +215,7 @@ class L care;
 
 ### <mark style="color:orange;">감별</mark>
 
-* 유사한 양상으로 내원할 수 있는 질환, 특히 놓치면 위험한 2차성 두통과의 감별이 중요
+* 유사한 양상으로 내원할 수 있는 질환, 특히 놓치면 위험한 이차성 두통과의 감별이 중요
 
 <table><thead><tr><th width="145">질환</th><th>편두통과의 차이점</th><th>핵심 감별 포인트</th></tr></thead><tbody><tr><td><strong>긴장형두통</strong></td><td>양측성·압박성, 일상 활동에 의한 악화 없음, 구역/구토 드묾</td><td>통증 강도 경함, 구역 동반 적음</td></tr><tr><td><a href="015_-headache.md#cluster-treatment"><strong>군발두통</strong></a></td><td>편측 안와/측두부 극심한 통증, 동측 자율신경 증상(눈물, 코막힘) 또는 안절부절못함·초조, 15~180분의 짧은 발작</td><td>발작이 훨씬 짧고 반복적(1일 수회), 초조·안절부절 양상</td></tr><tr><td><strong>지주막하출혈(SAH)</strong></td><td>돌발적 "벼락두통"(thunderclap), 생애 최악의 두통</td><td>1분 미만에 최고 강도 도달(벼락두통) → 즉시 영상검사. 수 분에 걸쳐 최고조에 이른 급성 중증 두통도 SAH 평가 대상</td></tr><tr><td><strong>거대세포동맥염(GCA)</strong></td><td>새로 발생한 두통(주로 ≥50세), 측두동맥 압통, 턱파행</td><td>ESR/CRP 상승, 시력 저하 위험 → 즉시 스테로이드 및 안과/류마티스내과 의뢰</td></tr><tr><td><strong>뇌졸중 / TIA</strong></td><td>국소 신경학적 결손이 조짐과 유사하게 나타날 수 있음</td><td>단일 비운동성 조짐 ＞60분, 갑작스러운 음성 증상, 새 운동 조짐, 불완전 회복 → 영상검사</td></tr><tr><td><strong>약물과용두통(MOH)</strong></td><td>기존 편두통 환자에서 두통이 매일 또는 거의 매일 발생</td><td>진통제·트립탄 사용일수 증가 병력</td></tr></tbody></table>
 

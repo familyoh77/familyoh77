@@ -4,21 +4,21 @@
 
 * 두통은 눈확귀길선(orbitomeatal line) &/or 목덜미능선(nuchal ridge) 위쪽의 머리에 생기는 통증이며, 그 아래 얼굴의 통증은 안면통으로 구분 <mark style="color:$info;">\[ICHD-3]</mark>
 * 재발성 두통의 가장 흔한 형태는 편두통과 긴장형두통이며, 종종 약물과용두통도 해당됨
-* 병력 청취와 진찰을 통해 2차성 두통 가능성을 선별하고 필요한 검사·의뢰를 결정하는 것이 긴요
-* 두통 평가 시 [SNNOOP10](015_-headache.md#snnoop10) 경고 징후를 활용하여 2차성 두통 가능성을 체계적으로 평가
+* 병력 청취와 진찰을 통해 이차성 두통 가능성을 선별하고 필요한 검사·의뢰를 결정하는 것이 긴요
+* 두통 평가 시 [SNNOOP10](015_-headache.md#snnoop10) 경고 징후를 활용하여 이차성 두통 가능성을 체계적으로 평가
 
 ### <mark style="color:orange;">분류</mark> <mark style="color:$info;">\[</mark>[<mark style="color:$info;">ICHD-3</mark>](https://ichd-3.org/)<mark style="color:$info;">]</mark>
 
-<mark style="color:cyan;">**1차성 두통 (Primary headache)**</mark>
+<mark style="color:cyan;">**일차성 두통 (Primary headache)**</mark>
 
 * Migraine (편두통)
 * Tension-type headache (긴장형두통)
 * Trigeminal autonomic cephalalgias (삼차자율신경두통) - 군발두통(cluster headache), [paroxysmal hemicrania](018_-chronic-headache.md#short-lasting-headache), SUNCT/SUNA, [hemicrania continua](018_-chronic-headache.md#hemicrania-continua) 등
-* Other primary headache disorders (기타 1차성 두통) - primary cough/exercise/sexual activity headache, primary thunderclap headache\*, [hypnic headache](018_-chronic-headache.md#hypnic-headache), [new daily persistent headache(NDPH)](018_-chronic-headache.md#ndph) 등
+* Other primary headache disorders (기타 일차성 두통) - primary cough/exercise/sexual activity headache, primary thunderclap headache\*, [hypnic headache](018_-chronic-headache.md#hypnic-headache), [new daily persistent headache(NDPH)](018_-chronic-headache.md#ndph) 등
 
 > _\*primary thunderclap headache(1차 **벼락두통**)는 1분 미만에 최고조에 이르고 ≥5분 지속되는 폭발적인 심한 두통으로, 지주막하출혈(SAH), 가역성 뇌혈관수축증후군(RCVS), 뇌정맥동혈전증(CVST), 뇌동맥박리, 뇌내출혈, 뇌하수체졸중 등 2차 원인을 충분히 배제한 후에 진단해야 함_
 
-<mark style="color:cyan;">**2차성 두통 (Secondary headache)**</mark>
+<mark style="color:cyan;">**이차성 두통 (Secondary headache)**</mark>
 
 * 두부·경부 외상
 * 두개·경부 혈관 질환 - 뇌졸중, RCVS, CVST, 동맥박리 등
@@ -94,7 +94,7 @@
 
 #### <mark style="color:$primary;">실험실검사</mark>
 
-* 경고 징후가 없는 전형적 1차성 두통에서는 일상적인 혈액검사가 필요하지 않음
+* 경고 징후가 없는 전형적 일차성 두통에서는 일상적인 혈액검사가 필요하지 않음
 * 2차 원인이 의심되면 원인에 따라 선택
   * 거대세포동맥염(GCA) 의심 : ESR/CRP와 CBC(혈소판 포함)를 측정하고 신속히 전문 진료 의뢰
   * 중추신경계 감염 의심 : CBC, CRP, 혈액배양. 금기를 확인한 후 LP(요추천자) 직전에 혈당을 측정하고(뇌척수액 당과 비교), LP로 뇌척수액 검사(세포수·단백·당·그람염색·배양, 필요시 PCR)를 시행
@@ -133,7 +133,7 @@
 
 <table data-search="false"><thead><tr><th>두통 특성</th><th>우선 고려 진단</th></tr></thead><tbody><tr><td>양측·압박감, 경증~중등도, 구역·구토 없음(삽화형)</td><td><strong>긴장형두통</strong></td></tr><tr><td>편측 또는 양측·흔히 박동성, 구역·구토 또는 빛공포와 소리공포, 4~72시간</td><td><strong>편두통</strong></td></tr><tr><td>≥15일/월, ＞3개월 지속</td><td><strong>만성 두통</strong> - 만성편두통·만성긴장형두통·MOH 감별</td></tr><tr><td>편측·극심, 눈 주변, 동측 자율신경 증상 또는 안절부절못함·초조, 15~180분</td><td><strong>군발두통</strong></td></tr><tr><td>편측, 경부 움직임으로 유발, ROM 감소</td><td><strong>경추성두통</strong></td></tr><tr><td>갑작스럽게 시작하여 수 분 내 최고조에 이르는 새로운 중증 두통</td><td><strong>SAH·RCVS</strong> 등 → 즉각 응급 평가</td></tr><tr><td>발열과 경부 강직·의식 변화·점상 또는 자반성 발진 등</td><td><strong>수막염·뇌염</strong> → 즉각 응급 평가</td></tr></tbody></table>
 
-#### <mark style="color:$primary;">1차성 두통의 감별</mark>
+#### <mark style="color:$primary;">일차성 두통의 감별</mark>
 
 <table><thead><tr><th width="105">두통 특성</th><th>긴장형두통</th><th>편두통</th><th>군발두통</th></tr></thead><tbody><tr><td><strong>통증 부위</strong>¹⁾</td><td>양측</td><td>편측 또는 양측</td><td>엄격한 편측 안와·안와상부 및/또는 측두부</td></tr><tr><td><strong>통증 양상</strong></td><td>압박감/조임(비박동성)</td><td>박동성</td><td>찌르거나 타는 듯한 통증</td></tr><tr><td><strong>통증 세기</strong></td><td>경증~중등도</td><td>중등도 이상</td><td>중증 이상</td></tr><tr><td><strong>생활에 미치는 영향</strong></td><td>일상 신체 활동에 의해 악화되지 않음</td><td>일상 신체 활동에 의하여 악화되거나 활동을 회피하게 됨</td><td>초조 또는 동요</td></tr><tr><td><strong>기타 증상</strong></td><td>•삽화형은 구역·구토 없음. 빛공포 또는 소리공포 중 하나는 동반 가능. •만성형은 빛공포·소리공포·경한 구역 중 최대 하나를 동반할 수 있으며, 중등도 이상의 구역이나 구토는 없음</td><td>구역 &#x26;/or 구토, 또는 빛공포와 소리공포 모두. •조짐(aura)²⁾: 완전히 가역적인 시각·감각·언어 등의 증상으로, 대개 점진적으로 발생하며 각 비운동 조짐 증상은 보통 5~60분 지속</td><td>동측 자율신경 증상 &#x26;/or 안절부절못함·초조. •자율신경 증상: 결막충혈 &#x26;/or 눈물, 코막힘 &#x26;/or 콧물, 눈꺼풀부종, 이마와 얼굴의 땀, 동공수축 &#x26;/or 눈꺼풀 처짐</td></tr><tr><td><strong>두통 지속 시간</strong></td><td>•삽화형: 30분~7일. •만성형: 수시간~수일 또는 지속적</td><td>4~72시간(치료하지 않았거나 치료 실패 시, 18세 미만 2~72시간)</td><td>치료하지 않았을 때 15~180분</td></tr></tbody></table>
 
@@ -153,7 +153,7 @@
 > _&#x2074;⁾삽화형과 만성형에 공통 적용하는 군발기 중 발작 빈도_\
 > _&#x2075;⁾군발기들 사이의 무통증 기간_
 
-#### <mark style="color:$primary;">2차성 두통 선별을 위한 SNNOOP10 경고 징후</mark> <a href="#snnoop10" id="snnoop10"></a>
+#### <mark style="color:$primary;">이차성 두통 선별을 위한 SNNOOP10 경고 징후</mark> <a href="#snnoop10" id="snnoop10"></a>
 
 <table data-search="false"><thead><tr><th width="60">기호</th><th>경고 징후</th><th>특징</th><th>감별 진단</th></tr></thead><tbody><tr><td><strong>S</strong></td><td>Systemic symptoms</td><td>발열, 오한, 야간 발한, 체중 감소 등 전신 증상</td><td>감염(CNS, 전신), 전신 염증성 질환</td></tr><tr><td><strong>N1</strong></td><td>Neoplasm history</td><td>활동성 또는 과거 악성종양 병력</td><td>뇌전이, 암성수막염(leptomeningeal metastasis)</td></tr><tr><td><strong>N2</strong></td><td>Neurologic deficit/dysfunction</td><td>국소 신경학적 이상 또는 의식 저하</td><td>뇌졸중, 종괴 병변, 뇌염</td></tr><tr><td><strong>O1</strong></td><td>Onset sudden or abrupt</td><td>벼락두통(1분 미만에 최고조 도달)</td><td>SAH, RCVS, CVST, 동맥박리, 뇌하수체졸중</td></tr><tr><td><strong>O2</strong></td><td>Older age</td><td>고령⁶⁾에 새로이 발생한 두통</td><td>거대세포동맥염(GCA), 종괴 병변</td></tr><tr><td><strong>P1</strong></td><td>Pattern change</td><td>기존과 다른 양상으로 변화 또는 새로 발생</td><td>종괴 병변, 감염(CNS, 전신)</td></tr><tr><td><strong>P2</strong></td><td>Positional</td><td>기립 시 악화 또는 누울 때 악화</td><td>저뇌척수압(CSF leak), CVST, 종괴 병변</td></tr><tr><td><strong>P3</strong></td><td>Precipitated by sneezing, coughing, or exercise</td><td>기침, 재채기, 운동으로 유발</td><td>두개내/후두와 종괴, Chiari malformation</td></tr><tr><td><strong>P4</strong></td><td>Papilledema</td><td>안저검사에서 시신경유두 경계 불명확·융기</td><td>IIH, 두개내 종양, 수두증, 뇌정맥동혈전증</td></tr><tr><td><strong>P5</strong></td><td>Progressive, atypical presentation</td><td>점진적 악화 또는 비전형적 양상</td><td>종괴 병변</td></tr><tr><td><strong>P6</strong></td><td>Pregnancy/<br>Postpartum</td><td>임신 중 또는 산후 새로 발생</td><td>CVST, 자간전증/자간증, RCVS, 뇌하수체 병변</td></tr><tr><td><strong>P7</strong>⁷⁾</td><td>Painful eye with autonomic features</td><td>눈 통증과 함께 결막충혈·눈물 등 자율신경 증상</td><td>급성 폐쇄각녹내장 등 안과 질환, 해면정맥동·뇌하수체 주변·후두와 병변, Tolosa-Hunt 증후군</td></tr><tr><td><strong>P8</strong></td><td>Post-traumatic onset</td><td>두부·경부 외상 후 발생</td><td>급·만성 경막하혈종, 경막외혈종, 외상후두통</td></tr><tr><td><strong>P9</strong></td><td>Pathology of immune system</td><td>HIV, 면역억제제 장기 복용 등</td><td>기회감염, 중추신경계 림프종</td></tr><tr><td><strong>P10</strong></td><td>Painkiller overuse/new drug</td><td>진통제 과용 또는 새로운 약물 시작과 시점이 일치</td><td>약물과용두통(MOH), 약물유발두통</td></tr></tbody></table>
 
@@ -161,9 +161,9 @@
 >
 > _⁶⁾<mark style="color:$info;">SNNOOP10 원저 \[Neurology 2019]의 고령 신규 두통 기준은 표 1에서 ＞50세, 본문에서 ＞65세로 제시됨. 이 장에서는 거대세포동맥염을 고려하여 ≥50세에서 새로 발생한 두통도 평가함</mark>_
 >
-> _⁷⁾<mark style="color:$info;">P7 소견은 1차성 삼차자율신경두통(TACs)에서도 나타나므로, TACs로 판단하기 전에 표의 2차 원인을 먼저 감별</mark>_
+> _⁷⁾<mark style="color:$info;">P7 소견은 일차성 삼차자율신경두통(TACs)에서도 나타나므로, TACs로 판단하기 전에 표의 2차 원인을 먼저 감별</mark>_
 
-#### <mark style="color:$primary;">2차성 두통의 감별</mark>
+#### <mark style="color:$primary;">이차성 두통의 감별</mark>
 
 * 지주막하출혈 : 폭발적인 심한 두통(벼락두통); 수 분에 걸쳐 최고조에 이른 급성 중증 두통도 평가 대상
 
@@ -233,7 +233,7 @@ flowchart TD
     B -- "아니요" --> D["당일~수일 내 평가 또는 <br/>조기 평가 징후?"]
     D -- "예" --> E["위험도에 맞춰 검사·전문 진료"]
     D -- "아니요" --> F["두통 양상·빈도·<br/>급성기 약물 사용일수 확인"]
-    E --> G["2차성 두통 원인이 <br/>배제되었는가?"]
+    E --> G["이차성 두통 원인이 <br/>배제되었는가?"]
     G -- "아니요" --> H["원인별 평가·<br/>치료 지속"]
     G -- "예" --> F
     F --> I["편두통·긴장형두통·군발두통 <br/>등 분류"]
@@ -263,7 +263,7 @@ class K followup;
 
 ### <mark style="color:orange;">치료 원칙</mark>
 
-* 이 챕터는 두통의 초기 분류와 2차성 두통 가능성 평가를 중심으로 하며, 1차성 두통의 상세 약물 선택은 각 질환별 챕터를 참조
+* 이 챕터는 두통의 초기 분류와 이차성 두통 가능성 평가를 중심으로 하며, 일차성 두통의 상세 약물 선택은 각 질환별 챕터를 참조
   * [편두통](016_-migraine.md)
   * [긴장형두통](017_-tension-type-headache.md)
   * [만성 두통 및 약물과용두통](018_-chronic-headache.md)
@@ -377,8 +377,8 @@ class K followup;
 * \[한국정신신체의학회 2019] [한국정신신체의학회. 두통 진료지침. 2019.](https://www.guideline.or.kr/guide/view.php?cate=A\&number=1082) - 1차 두통의 진단·영상검사 등을 다룬 13개 핵심질문
 * \[AAN/AHS 2026] [Potrebic S, et al. Pharmacologic Treatment for Migraine Prevention in Adults: Practice Guideline Recommendations. Headache. 2026;66(9):2173-2184.](https://doi.org/10.1111/head.70199) - 편두통 예방약의 효과 판정 시점
 * \[NICE CG150] [NICE. Headaches in over 12s: diagnosis and management. Clinical guideline CG150. 2012; updated June 3, 2025.](https://www.nice.org.uk/guidance/cg150/chapter/recommendations) - 두통 감별·영상검사 및 급성·예방 치료의 적용 범위
-* \[ACR AC 2022] [Utukuri PS, et al. ACR Appropriateness Criteria® Headache: 2022 Update. J Am Coll Radiol. 2023;20(5S):S70-S93.](https://doi.org/10.1016/j.jacr.2023.02.018) - 신경학적 이상이 없는 1차성 두통의 영상검사 비권고와 2차성 두통 의심 시 영상 선택
-* [Do TP, et al. Red and orange flags for secondary headaches in clinical practice: SNNOOP10 list. Neurology. 2019;92(3):134-144.](https://doi.org/10.1212/WNL.0000000000006697) - 2차성 두통의 경고 징후와 평가
+* \[ACR AC 2022] [Utukuri PS, et al. ACR Appropriateness Criteria® Headache: 2022 Update. J Am Coll Radiol. 2023;20(5S):S70-S93.](https://doi.org/10.1016/j.jacr.2023.02.018) - 신경학적 이상이 없는 일차성 두통의 영상검사 비권고와 이차성 두통 의심 시 영상 선택
+* [Do TP, et al. Red and orange flags for secondary headaches in clinical practice: SNNOOP10 list. Neurology. 2019;92(3):134-144.](https://doi.org/10.1212/WNL.0000000000006697) - 이차성 두통의 경고 징후와 평가
 * [Jung JS, et al. 2017년 근거기반 임상영상 가이드라인에서 연구된 두통 환자 진단을 위한 한국형 영상 검사 권고안. J Korean Soc Radiol. 2019;80(5):880-895.](https://doi.org/10.3348/jksr.2019.80.5.880) - 두통 영상검사 권고안
 * [Choi CH. Development of the 2024 Korean Guidelines for the Justification of Patient Imaging. Public Health Wkly Rep. 2025;18(46):1835-1852.](https://doi.org/10.56786/PHWR.2025.18.46.1) - 벼락두통, 임신·산후 두통과 편두통·긴장형두통의 영상검사 권고
 * [Chu MK, et al. Validity and Reliability Assessment of Korean Headache Impact Test-6 (HIT-6). J Korean Neurol Assoc. 2009;27(1):1-6.](https://www.jkna.org/upload/pdf/200901001.pdf) - 한국어판 HIT-6의 타당도·신뢰도
@@ -389,7 +389,7 @@ class K followup;
 * [Perry JJ, et al. Validation of the Ottawa Subarachnoid Hemorrhage Rule in patients with acute headache. CMAJ. 2017;189:E1379-E1385.](https://doi.org/10.1503/cmaj.170072) - Ottawa SAH Rule 적용 대상과 전향적 검증 결과
 * [NICE. Head injury: assessment and early management. NG232. 2023.](https://www.nice.org.uk/guidance/ng232/chapter/recommendations) - 두부 외상 후 응급실 의뢰 기준
 * [NICE. Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management. NG240. 2024.](https://www.nice.org.uk/guidance/ng240/chapter/Recommendations) - 수막염의 임상 경고 징후와 응급 의뢰
-* [ACOG. Headaches in Pregnancy and Postpartum. Obstet Gynecol. 2022;139(5):944-972.](https://doi.org/10.1097/AOG.0000000000004766) - 임신·산후의 2차성 두통 평가
+* [ACOG. Headaches in Pregnancy and Postpartum. Obstet Gynecol. 2022;139(5):944-972.](https://doi.org/10.1097/AOG.0000000000004766) - 임신·산후의 이차성 두통 평가
 * [Amin HP, et al. Diagnosis, Workup, Risk Reduction of Transient Ischemic Attack in the Emergency Department Setting. Stroke. 2023;54(3):e109-e121.](https://doi.org/10.1161/STR.0000000000000418) - 증상이 회복된 환자의 TIA 응급 평가
 * [Yaghi S, et al. Treatment and Outcomes of Cervical Artery Dissection in Adults. Stroke. 2024;55(3):e91-e106.](https://doi.org/10.1161/STR.0000000000000457) - 경부동맥 박리 의심 소견과 혈관영상
 * [Jones DW, et al. 2025 AHA/ACC High Blood Pressure Guideline. Circulation. 2025;152(11):e114-e218.](https://doi.org/10.1161/CIR.0000000000001356) - 고혈압 응급과 급성 표적장기 손상
@@ -406,7 +406,7 @@ class K followup;
 {% hint style="info" %}
 **두통, 언제 걱정해야 할까요?**
 
-대부분의 반복성 두통은 편두통이나 긴장형두통 같은 1차성 두통이지만, 일부는 즉각적인 치료가 필요한 위험 신호일 수 있습니다.
+대부분의 반복성 두통은 편두통이나 긴장형두통 같은 일차성 두통이지만, 일부는 즉각적인 치료가 필요한 위험 신호일 수 있습니다.
 {% endhint %}
 
 #### <mark style="color:$primary;">즉시 응급실로 가야 하는 두통</mark>
