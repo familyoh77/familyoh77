@@ -420,6 +420,7 @@ class Ref caution
 * 부작용 : 성 기능 저하, 구역, 복통, 어지럼, 불면증, 두통; 특히 복용 첫 주에 많음
 * 성기능 장애 : SSRI/SNRI 장기 복용 시 성기능 장애(약 30\~60%)가 흔한 중단 원인
   * 투약 전 미리 안내하고, 부작용이 현저한 경우 bupropion 또는 mirtazapine으로 교체하거나 용량 감량
+  * GAD·공황장애가 동반된 경우 bupropion·mirtazapine은 불안장애 치료 근거가 SSRI/SNRI보다 제한적이고 bupropion은 초기 불안·불면을 악화시킬 수 있으므로, 동반질환의 치료 효과와 재악화 가능성을 함께 평가하며 성기능 부작용만을 이유로 단독 전환하지 않음
 * CYP2D6 억제 작용 주의 : 강력한 CYP2D6 억제제 - fluoxetine, paroxetine, bupropion
   * 다약제 복용 환자와 고령자에서 상호작용·내약성에 주의
 * 고령자에서 SIADH에 의한 저나트륨혈증 주의 : 고령, 여성, 저체중, 낮은 기초 Na·과거 저나트륨혈증, thiazide 등 이뇨제, carbamazepine·oxcarbazepine 또는 다른 SIADH 유발약물 병용 시 위험 증가
@@ -439,7 +440,9 @@ class Ref caution
 * fluvoxamine : 듀미록스 50·100 ㎎은 2022년 공급 중단 공지가 있어 처방 선택목록에서 제외함
   * 해외 처방·기존 복용력이 있으면 CYP1A2·2C19 억제 작용, tizanidine 병용 금기, theophylline·clozapine 상호작용에 유의
 * 고령 및 청소년, 간질환/불안증/공황장애 동반 시 저용량으로 시작
-* [세로토닌증후군](../231_/213_-antidepressants-and-anxiolytics.md#serotonin-syndrome) 주의 : 세로토닌성 약물(SSRI/SNRI)의 시작·증량·병용 후 clonus·반사항진·진전, 초조·의식 변화, 발한·고열·빈맥이 나타나면 원인 약물을 중단하고 응급 평가
+* [세로토닌증후군](../231_/213_-antidepressants-and-anxiolytics.md#serotonin-syndrome) 주의 : 세로토닌성 약물의 시작·증량·병용 후 새로 발생한 clonus·반사항진·진전 등의 신경근육 소견과 초조·발한·빈맥 등으로 세로토닌증후군이 의심되면 원인 약물을 중단하고 신속히 당일 평가
+  * 고열이 없어도 의심할 수 있음
+  * 고체온·심한 근강직·의식 변화·활력징후 불안정이 있으면 즉각 응급 평가
   * 처방 전 다른 진료과 처방·일반의약품·건강기능식품을 포함한 병용 약물을 반드시 확인
   * 병용 금기 : 정신질환 치료용 MAOI(약제별 휴약기간 준수). linezolid·정맥주사용 methylene blue 투여 중 항우울제 시작도 제품별 금기를 확인
   * 병용 주의 : tramadol, fentanyl, dextromethorphan(감기약), lithium, buspirone, tryptophan, St. John's wort 등
@@ -475,6 +478,7 @@ class Ref caution
 * amitriptyline([<mark style="color:blue;">에트라빌</mark>](https://www.health.kr/drug/A11A0570A0148)) 금기 : 심근경색 회복 초기, 녹내장, 전립선비대 등 배뇨장애, 부정맥, 급성 섬망, 중추신경억제제·알코올 급성 중독, 대뇌손상·무과립구증, MAOI 투여 중인 환자 등
   * TCA 과민증·첨가제 관련 금기도 확인하며, 다른 TCA는 해당 제품의 허가사항을 각각 적용(☞ [통증](../220_/001_-pain.md))
 * 부작용 : 입마름, 시야 흐림, 변비, 요 정체, 빈맥, 혼돈
+* 혈액 : 무과립구증·혈소판감소 등 골수기능억제가 드물게 나타날 수 있어 제품정보에 따라 치료 중 정기 혈액검사(CBC)를 시행함. 발열·인두통·인플루엔자양 증상이 생기면 신속히 CBC로 평가하고 이상이 확인되면 중단함. 검사 간격은 환자 위험과 제품정보에 따라 결정
 * 과량 복용 시 치명적이므로 자살 위험 환자에서는 처방량을 제한 (예: 1주분)
 * amitriptyline : 30\~75 ㎎/d를 2\~3회 분할 투여, 필요시 150 ㎎/d까지 점차 증량, 드물게 300 ㎎/d까지 증량 <mark style="color:blue;">\[에트라빌]</mark>
   * 위 용량은 우울증 허가 용법이며, 고용량은 전문진료에서 독성·심혈관 위험을 평가하여 결정. [통증](../220_/001_-pain.md)의 저용량 허가 외 통증 용법과 구분
@@ -502,7 +506,7 @@ class Ref caution
   * 65세 이상은 5 ㎎ qd로 시작하고 10 ㎎/d 이상은 신중히 사용; 강력한 CYP2D6 억제제 병용 시 감량 고려
 * agomelatine : 25 ㎎ qd 취침 전, 2주 후 반응이 부족하면 50 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아고틴</mark>](https://health.kr/drug/2024122700008)<mark style="color:blue;">]</mark>
   * melatonin MT1/MT2 수용체 작용제·5-HT2C 수용체 길항제
-  * 간기능검사 : 시작 전과 약 3·6·12·24주(증량 후 같은 일정 반복). 투여 전 ALT/AST ＞정상 상한의 3배이면 시작하지 않고, 치료 중 3배를 넘으면 중단
+  * 간기능검사 : 시작 전과 약 3·6·12·24주(증량 후 같은 일정 반복). 투여 전 ALT/AST ＞정상 상한의 3배이면 시작하지 않음. 치료 중 ALT/AST 상승 시 48시간 이내 재검. 다만 정상 상한의 3배를 초과하거나 간손상 의심 증상이 있으면 재검을 기다리지 않고 즉시 중단하며, 정상화될 때까지 추적함
   * 금기 : 간장애·간경변·활동성 간질환, 강력한 CYP1A2 억제제(fluvoxamine, ciprofloxacin) 병용, 75세 이상
 * vilazodone : serotonin partial agonist & reuptake inhibitor(SPARI); 10\~40 ㎎/d (미허가)
 
