@@ -51,7 +51,7 @@
 * 개요 : 기립성 저혈압이 주증상인 자율신경질환
 * 경과·예후
   * 서서히 진행하며, 일부에서 파킨슨병·DLB·MSA 등 중추성 α-synucleinopathy로 이행
-  * 2026년 메타분석(9개 코호트, 900명)에서는 평균 6.4년 동안 약 30%가 이행 <mark style="color:$info;">\[JAMA Neurol 2026]</mark>
+  * 2026년 메타분석에서는 평균 6.4년 동안 약 30%가 이행 <mark style="color:$info;">\[JAMA Neurol 2026]</mark>
   * MSA 이행은 추적 초기 수년에 집중됨
 * 이행 예측 단서
   * 배뇨장애·REM 수면행동장애·경미한 운동 징후
@@ -138,38 +138,38 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 실신 후 <mark style="background-color:red;">활력징후가 신속히 회복되지 않거나 저혈압·쇼크가 지속됨</mark>  `심장성 실신` `쇼크`
-* 실신 + 흉통·심한 호흡곤란·혈역학적 불안정  `급성관상동맥증후군` `폐색전증` `대동맥박리`
-* 실신 후 회복되지 않는 의식장애 또는 중증 외상  `비실신성 의식소실` `외상성 손상`
-* 지속적 중증 서맥·빈맥, <mark style="background-color:red;">현재 심전도상 Mobitz II형·3도 방실차단 또는 급성 심근허혈 소견</mark>, 또는 실신·전실신 중 기록된 지속성 심실빈맥  `부정맥` `급성관상동맥증후군`
-* 안정 시 호흡곤란 또는 심한 stridor  `다계통 위축증` `기도 폐쇄`
-* 급격히 진행하는 근력저하·호흡근 약화·연하곤란  `길랭-바레 증후군`
-* 새로 발생한 급성 기립성 저혈압 + 흑색변·토혈 또는 발열·의식 변화  `급성 출혈` `패혈증`
-* 저혈압 + 구토·복통·저나트륨혈증·고칼륨혈증  `부신 위기`
-* T6 이상 척수손상 성인에서 평소보다 수축기혈압 ＞20 ㎜Hg 상승  <mark style="background-color:red;">`자율신경성 반사이상`</mark>
-* desmopressin 복용 중 혼동·경련·의식 저하 또는 심한 두통·구역  `중증 저나트륨혈증`
+* 실신 후 <mark style="background-color:red;">활력징후가 신속히 회복되지 않거나 저혈압·쇼크가 지속됨</mark> `심장성 실신` `쇼크`
+* 실신 + 흉통·심한 호흡곤란·혈역학적 불안정 `급성관상동맥증후군` `폐색전증` `대동맥박리`
+* 실신 후 회복되지 않는 의식장애 또는 중증 외상 `비실신성 의식소실` `외상성 손상`
+* 지속적 중증 서맥·빈맥, <mark style="background-color:red;">현재 심전도상 Mobitz II형·3도 방실차단 또는 급성 심근허혈 소견</mark>, 또는 실신·전실신 중 기록된 지속성 심실빈맥 `부정맥` `급성관상동맥증후군`
+* 안정 시 호흡곤란 또는 심한 stridor `다계통 위축증` `기도 폐쇄`
+* 급격히 진행하는 근력저하·호흡근 약화·연하곤란 `길랭-바레 증후군`
+* 새로 발생한 급성 기립성 저혈압 + 흑색변·토혈 또는 발열·의식 변화 `급성 출혈` `패혈증`
+* 저혈압 + 구토·복통·저나트륨혈증·고칼륨혈증 `부신 위기`
+* T6 이상 척수손상 성인에서 평소보다 수축기혈압 ＞20 ㎜Hg 상승 <mark style="background-color:red;">`자율신경성 반사이상`</mark>
+* desmopressin 복용 중 혼동·경련·의식 저하 또는 심한 두통·구역 `중증 저나트륨혈증`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* **(당일)** <mark style="background-color:red;">운동 중·누운자세 실신 또는 갑작스러운 심계항진 직후 실신 후 완전히 회복되어 현재 안정적</mark>  `심장성 실신` `부정맥`
-* **(당일)** 회복된 실신 + 알려진 구조적 심질환·관상동맥질환  `심장성 실신`
-* **(당일)** 회복된 실신 + 젊은 나이 급사 가족력 또는 고위험 심전도 소견  `심장성 실신` `유전성 부정맥`
-* 기립성 저혈압이 조절되지 않아 낙상·외상 반복  `신경인성 기립성 저혈압`
-* 수일\~수주 사이 급속히 발생한 중증 기립성 저혈압 + 요폐·장마비/심한 변비·광범위 무한증·구강/안구건조·동공반응 이상  `자가면역 자율신경절병증` `부종양성 자율신경병증`
-* 새로 발생한 자율신경 증상 + 파킨슨증·소뇌실조·stridor 또는 조기 중증 배뇨장애  `다계통 위축증` `파킨슨병`
-* 자율신경 부전 + 의도하지 않은 체중 감소·야간 발한  `부종양 증후군` `아밀로이드증`
-* **(당일)** 승압제 복용 중 누운자세 수축기 ≥180 ㎜Hg 또는 이완기 ≥110 ㎜Hg가 반복  `중증 누운자세 고혈압`
+* **(당일)** <mark style="background-color:red;">운동 중·누운자세 실신 또는 갑작스러운 심계항진 직후 실신 후 완전히 회복되어 현재 안정적</mark> `심장성 실신` `부정맥`
+* **(당일)** 회복된 실신 + 알려진 구조적 심질환·관상동맥질환 `심장성 실신`
+* **(당일)** 회복된 실신 + 젊은 나이 급사 가족력 또는 고위험 심전도 소견 `심장성 실신` `유전성 부정맥`
+* 기립성 저혈압이 조절되지 않아 낙상·외상 반복 `신경인성 기립성 저혈압`
+* 수일\~수주 사이 급속히 발생한 중증 기립성 저혈압 + 요폐·장마비/심한 변비·광범위 무한증·구강/안구건조·동공반응 이상 `자가면역 자율신경절병증` `부종양성 자율신경병증`
+* 새로 발생한 자율신경 증상 + 파킨슨증·소뇌실조·stridor 또는 조기 중증 배뇨장애 `다계통 위축증` `파킨슨병`
+* 자율신경 부전 + 의도하지 않은 체중 감소·야간 발한 `부종양 증후군` `아밀로이드증`
+* **(당일)** 승압제 복용 중 누운자세 수축기 ≥180 ㎜Hg 또는 이완기 ≥110 ㎜Hg가 반복 `중증 누운자세 고혈압`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 당뇨병 환자에서 설명되지 않는 저혈압, 안정 시 빈맥, 소화 장애, 배뇨 장애  `당뇨병성 자율신경병증`
-* 만성 기립불내성 증상 + 기립 빈맥  `POTS`
-* PAF 진단 환자에서 새로 발생한 배뇨장애·REM 수면행동장애·경미한 운동 징후·후각저하  `시누클레인병증 이행`
-* 비전형적 경과 또는 초기 치료에도 지속되는 기능장애  `다른 자율신경질환`
+* 당뇨병 환자에서 설명되지 않는 저혈압, 안정 시 빈맥, 소화 장애, 배뇨 장애 `당뇨병성 자율신경병증`
+* 만성 기립불내성 증상 + 기립 빈맥 `POTS`
+* PAF 진단 환자에서 새로 발생한 배뇨장애·REM 수면행동장애·경미한 운동 징후·후각저하 `시누클레인병증 이행`
+* 비전형적 경과 또는 초기 치료에도 지속되는 기능장애 `다른 자율신경질환`
 
-_✽ 고위험 심전도 소견의 기준과 해석은 ☞ [실신의 고위험 ECG 소견](021_-syncope.md#high-risk-ecg) 참조_
-
-_✽ 자율신경성 반사이상은 박동성 두통·손상 부위 위쪽 홍조·발한이 동반될 수 있으나, 증상이 거의 없을 수도 있음_
+> _고위험 심전도 소견의 기준과 해석은_ [_실신의 고위험 ECG 소견_](021_-syncope.md#high-risk-ecg) _참조._
+>
+> _자율신경성 반사이상은 박동성 두통·손상 부위 위쪽 홍조·발한이 동반될 수 있으나, 증상이 거의 없을 수도 있음_
 
 ## <mark style="color:green;">진단</mark>
 
@@ -229,7 +229,7 @@ _✽ 자율신경성 반사이상은 박동성 두통·손상 부위 위쪽 홍�
 
 ##### <mark style="color:cyan;">기립성 저혈압의 심박수 반응과 원인 감별</mark>
 
-<table><thead><tr><th width="220">상황</th><th>HR 반응</th><th>해석</th></tr></thead><tbody><tr><td><strong>신경인성 OH (PAF, 파킨슨병, MSA, 당뇨병성 자율신경병증)</strong></td><td>ΔHR/ΔSBP ＜0.5 (회/분)/㎜Hg; HR 증가 ＜15회/분이 흔함</td><td>압력수용체 반사궁의 교감 출력 저하를 시사</td></tr><tr><td><strong>탈수·저혈량·약물성 OH</strong></td><td>ΔHR/ΔSBP ≥0.5 (회/분)/㎜Hg; HR 증가 ≥15~20회/분이 흔함</td><td>보상성 빈맥을 지지; 탈수·저혈량·약물 등 비신경인성 원인을 평가</td></tr></tbody></table>
+<table><thead><tr><th width="220">상황</th><th>HR 반응</th><th>해석</th></tr></thead><tbody><tr><td><strong>신경인성 OH</strong> (PAF, 파킨슨병, MSA, 당뇨병성 자율신경병증)</td><td>ΔHR/ΔSBP ＜0.5 (회/분)/㎜Hg; HR 증가 ＜15회/분이 흔함</td><td>압력수용체 반사궁의 교감 출력 저하를 시사</td></tr><tr><td><strong>탈수·저혈량·약물성 OH</strong></td><td>ΔHR/ΔSBP ≥0.5 (회/분)/㎜Hg; HR 증가 ≥15~20회/분이 흔함</td><td>보상성 빈맥을 지지; 탈수·저혈량·약물 등 비신경인성 원인을 평가</td></tr></tbody></table>
 
 * 절대 HR 증가량은 1차 진료에서 빠른 선별에 유용하고, ΔHR/ΔSBP 비율은 혈압 하강 폭을 함께 반영하므로 신경인성 원인 감별을 보완함(ΔSBP는 수축기혈압 하강폭을 양수로 계산) <mark style="color:$info;">\[Ann Neurol 2018]</mark>
 * 심박수 반응의 교란 요인이 없을 때 두 지표가 어긋나면 ΔHR/ΔSBP 비율을 더 중시하되, 단독으로 병인을 확정하지 않음 (예: ΔHR 20회/분, ΔSBP 50 ㎜Hg이면 비율 0.4로 신경인성 시사)
@@ -286,40 +286,46 @@ _✽ 자율신경성 반사이상은 박동성 두통·손상 부위 위쪽 홍�
 flowchart TD
     S["기립 어지럼·실신·두근거림"] --> R["Red Flags의 즉각 조치 항목에 해당?"]
     R -- "예" --> E["응급 평가·전원"]
-    R -- "아니요" --> R2["Red Flags의 당일 평가 항목에 해당?"]
-    R2 -- "예" --> E2["당일 원인 평가·필요시 심전도 감시"]
-    R2 -- "아니요" --> M["약력·진찰·심전도와 기립 혈압·맥박 측정"]
+    R -- "아니요" --> R2["Red Flags의 <br/>당일 평가 항목에 해당?"]
+    R2 -- "예" --> E2["당일 원인 평가·<br/>필요시 심전도 감시"]
+    R2 -- "아니요" --> M["약력·진찰·심전도와 <br/>기립 혈압·맥박 측정"]
     M --> Q["수축기 ≥20 또는 이완기 ≥10 ㎜Hg의 지속적 하강?"]
-    Q -- "예" --> O["발생 시점으로 고전적·지연성 OH 구분"]
-    O --> N["심박수 반응·병력상 신경인성 OH 의심?"]
-    N -- "예" --> A["신경인성 원인·누운자세 고혈압 평가"]
-    N -- "아니요" --> V["탈수·저혈량·약물 등 평가·교정"]
-    A --> AT["비약물 치료·원인 평가
-맞춤 약물·전문 의뢰"]
+    Q -- "예" --> O["발생 시점으로 <br/>고전적·지연성 OH 구분"]
+    O --> N["심박수 반응·병력상 <br/>신경인성 OH 의심?"]
+    N -- "예" --> A["신경인성 원인·<br/>누운자세 고혈압 평가"]
+    N -- "아니요" --> V["탈수·저혈량·약물 등 <br/>평가·교정"]
+    A --> AT["비약물 치료·원인 평가<br/>맞춤 약물·전문 의뢰"]
     V --> AT
-    Q -- "아니요" --> P["10분 내 지속 심박수 증가 ≥30회/분?
-12~19세는 ≥40회/분"]
+    Q -- "아니요" --> P["10분 내 <br/>지속 심박수 증가 ≥30회/분?<br/>12~19세는 ≥40회/분"]
     P -- "예" --> C["기립 증상 ≥3개월이며 다른 빈맥 원인 배제?"]
-    C -- "예" --> PT["POTS
-비약물 치료와 필요시 맞춤 약물"]
-    C -- "아니요" --> B["이차 원인 교정·추적 재평가"]
-    P -- "아니요" --> D["초기 OH·반사성 실신·부정맥 등 평가"]
-
+    C -- "예" --> PT["POTS<br/>비약물 치료와 <br/>필요시 맞춤 약물"]
+    C -- "아니요" --> B["이차 원인 교정·<br/>추적 재평가"]
+    P -- "아니요" --> D["초기 OH·반사성 실신·<br/>부정맥 등 평가"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef question fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#ffdddd,stroke:#d32f2f,stroke-width:2px
-    classDef evaluation fill:#f1f8e9,stroke:#9ccc65
-    classDef treatment fill:#e3f2fd,stroke:#64b5f6
     class S start
+    classDef question fill:#fff9c4,stroke:#ffe082
     class R,R2,Q,N,P,C question
+    classDef emergency fill:#ffdddd,stroke:#d32f2f,stroke-width:2px
     class E emergency
-    class M,O,A,D,E2 evaluation
-    class V,AT,PT,B treatment
+    classDef treatment fill:#e3f2fd,stroke:#64b5f6
+    class PT,V treatment
+classDef plain fill:#ECECFF,stroke:#9370DB
+class AT,B plain
+classDef lab fill:#e8f8e8,stroke:#4caf50
+class E2,M lab
+classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+class O,D,A diagnosis
 ```
 
-<p align="center"><strong>자율신경기능장애 1차 진료 접근 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Freeman R 2011 Clin Auton Res; Sheldon RS 2015 Heart Rhythm; Fanciulli A 2018 Clin Auton Res; Chung TH 2026 JAMA; Virameteekul S 2026 JAMA Neurol)</mark></em></p>
+<p align="center"><strong>자율신경기능장애 1차 진료 접근 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Freeman R 2011 Clin Auton Res; Sheldon RS 2015 Heart Rhythm;</mark></em> <br><em><mark style="color:$info;">Fanciulli A 2018 Clin Auton Res; Chung TH 2026 JAMA; Virameteekul S 2026 JAMA Neurol)</mark></em></p>
 
-> _✽ POTS의 심박수 증가는 최소 1분 간격으로 2회 이상 측정에서 지속되어야 하며, 기립 증상은 누우면 호전되는 양상이어야 함. 신경인성 OH 감별에는 ΔHR/ΔSBP ＜0.5를 보조적으로 사용하되, β차단제·부정맥·심박조율기 등 교란 요인을 확인하고 반응이 불명확하면 병인 판단을 유보. 누운자세 고혈압에서는 수축기혈압 ≥30 ㎜Hg 감소 기준을 고려할 수 있음. 초기 OH는 능동 기립 중 연속혈압으로 확인하며 POTS와 공존 가능. 10분 검사 음성이라도 지연성 OH가 의심되면 관찰을 연장._
+> _POTS의 심박수 증가는 최소 1분 간격으로 2회 이상 측정에서 지속되어야 하며, 기립 증상은 누우면 호전되는 양상이어야 함._&#x20;
+>
+> _신경인성 OH 감별에는 ΔHR/ΔSBP ＜0.5를 보조적으로 사용하되, β차단제·부정맥·심박조율기 등 교란 요인을 확인하고 반응이 불명확하면 병인 판단을 유보._&#x20;
+>
+> _누운자세 고혈압에서는 수축기혈압 ≥30 ㎜Hg 감소 기준을 고려할 수 있음._&#x20;
+>
+> _초기 OH는 능동 기립 중 연속혈압으로 확인하며 POTS와 공존 가능. 10분 검사 음성이라도 지연성 OH가 의심되면 관찰을 연장._
 
 ***
 
@@ -343,10 +349,10 @@ flowchart TD
   * 실신 후 완전히 회복되어 현재 안정적이어도 다음 소견이 있으면 당일 심장 평가와 필요시 심전도 감시
     * 운동 중·누운자세 실신, 심계항진 직후 실신
     * 심질환, 젊은 나이 급사 가족력, 고위험 심전도 소견
-* 척수손상 환자의 자율신경성 반사이상(autonomic dysreflexia) <mark style="color:$info;">\[Top Spinal Cord Inj Rehabil 2021]</mark>
+* 척수손상 환자의 자율신경성 반사이상 <mark style="color:$info;">\[Top Spinal Cord Inj Rehabil 2021]</mark>
   * 상체를 세우고 다리를 내린 뒤 압박복·복대를 느슨하게 함
   * 혈압·맥박을 반복 측정하며 방광팽만·도뇨관 폐색·변 매복 등 유발 원인을 확인
-  * 혈압 상승이 지속되거나 원인 교정이 어려우면 응급 평가<mark style="color:$info;">\[Top Spinal Cord Inj Rehabil 2021]</mark>
+  * 혈압 상승이 지속되거나 원인 교정이 어려우면 응급 평가
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
@@ -360,24 +366,33 @@ flowchart TD
 
 ### <mark style="color:orange;">POTS</mark>
 
-* 정상 신기능 환자에서 수분 약 2\~3 L/일, 소금(NaCl) 10\~12 g/일(식사에 포함된 양을 합한 하루 총량; 나트륨 약 4\~4.7 g)을 목표로 개별 조절; 심부전·신부전·조절되지 않는 고혈압·부종이 있으면 제한하거나 전문의와 상의
-  * 소금 정제는 위장관 불편·삼투성 설사를 유발할 수 있어 식사에 나누어 첨가하거나 경구 수분 보충액을 고려
-* 구조화된 단계적 운동 : POTS 비약물 1차 치료의 핵심이나 과도한 운동은 증상을 악화시킬 수 있어 가능하면 물리치료사·운동전문가 감독하에 약 12주 단위로 평가
+* 소금·수분 섭취 조절&#x20;
+  * 소금 : 염분 제한이 없고 저혈량이 의심되면 소금을 하루 총 10\~12 g(Na 4\~4.7 g)까지 고려
+  * 수분 : 수분 제한이 없으면 약 2\~3 L/일을 고려
+  * 섭취량은 평소 섭취량·연령·혈압·증상·내약성·신기능·심혈관질환·부종에 따라 개별 조절
+  * 고혈압·누운자세 고혈압·심부전·신장질환·부종이 있으면 임의로 증량하지 않음
+* 구조화된 단계적 운동&#x20;
+  * POTS 비약물 1차 치료의 핵심이나 과도한 운동은 증상을 악화시킬 수 있어 가능하면 물리치료사·운동전문가 감독하에 약 12주 단위로 평가
   * 초기 : 수영, 로잉 머신, recumbent cycling 등 서지 않고 하는 유산소운동 + 내약도에 따른 하지·코어 저항운동
   * 이후 : 증상과 내약도에 따라 강도와 직립 정도를 서서히 높여 걷기 등으로 이행
   * ME/CFS 또는 postexertional malaise가 있으면 고정된 증량 일정보다 활동 pacing을 우선하고 운동 후 악화를 피함
 * 수면 위생을 최적화하고 활동을 pacing하며, 인지 부담이 큰 일은 증상이 덜한 시간대에 배치
-* 철결핍이 확인되면 교정 (기립불내성의 가역적 악화 요인)
-* 반복 정맥 생리식염수는 장기 치료로 권고하지 않음; 드물고 단기간인 증상 악화 시에만 전문의 판단하에 구조요법으로 고려(반복 중심정맥 접근은 감염·혈전 위험)
+* 철결핍이 확인되면 교정 (철결핍은 기립불내성의 가역적 악화 요인이 될 수 있음)
+* 정맥 생리식염수의 반복적 투여는 장기 치료로 권고하지 않음(정맥염·감염 등 위험)
+  * 드물고 단기간인 증상 악화 시에만 전문의 판단하에 구조요법으로 고려
 
 ### <mark style="color:orange;">신경인성 기립성 저혈압</mark>
 
-* 수분 제한이 없으면 수분 약 2.0\~2.5 L/일을 고려. 소금(NaCl)은 염분 증량이 가능한 선별 환자에서 약 6\~10 g/일(식사에 포함된 양을 합한 하루 총량)을 고려하며, 연령·신기능·심혈관질환·부종·누운자세 혈압에 따라 개별화
+* 소금·수분 섭취 조절
+  * 소금 : 염분 증량이 가능한 선별 환자에서 소금을 하루 총 6\~10 g까지 고려
+  * 수분 : 수분 제한이 없으면 약 2.0\~3 L/일을 고려
+  * 섭취량은 평소 섭취량·연령·혈압·증상·내약성·신기능·심혈관질환·부종에 따라 개별 조절
+  * 고혈압·누운자세 고혈압·심부전·신장질환·부종이 있으면 임의로 증량하지 않음
 * 예정된 활동이나 증상이 심한 시간 전에 물 약 500 ㎖를 빠르게 마시면 단시간 혈압 상승에 도움이 될 수 있으나 심부전·신부전·저나트륨혈증 위험이 있으면 사용하지 않음
 
 **누운자세 고혈압 관리** (신경인성 기립성 저혈압 환자에서 흔히 동반)
 
-* 5분 이상 누운자세 안정 후 수축기 ≥140 ㎜Hg 또는 이완기 ≥90 ㎜Hg이면 신경인성 누운자세 고혈압으로 정의하며, 필요시 24시간 활동혈압으로 야간 혈압 양상을 평가
+* 5분 이상 누운자세 안정 후 수축기 ≥140 ㎜Hg 또는 이완기 ≥90 ㎜Hg이면 **신경인성 누운자세 고혈압**으로 정의하며, 필요시 24시간 활동혈압으로 야간 혈압 양상을 평가
 * 침대 머리 쪽 거상(Head-up tilt sleeping) : 베개로 머리만 높이거나 상체만 굽히지 말고, 침대 머리 쪽 다리를 약 15\~23 ㎝ 올리는 방법부터 내약성·침상 안전성에 따라 개별화 (☞ [기립성 저혈압](../225_/096_-orthostatic-hypotension.md#non-drug-treatment))
   * 야간 나트륨이뇨·야뇨를 줄여 아침 기립 증상 완화에 도움이 될 수 있으나, 2026년 소규모 시험에서는 평균 야간 수축기혈압 감소가 확인되지 않음
 * 저녁 염분 섭취 제한
@@ -397,26 +412,27 @@ flowchart TD
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
-**증상을 악화시킬 수 있는 동반 약물 점검 (처방 전 필수 확인)**
+##### 약물 복용력점검
 
-* 기립성 저혈압·POTS 환자는 다음 약물이 증상을 유발·악화시킬 수 있으므로 약력 재검토·용량 조정 또는 대체를 우선 고려.
-* **α-차단제** : 전립선비대증에 흔히 처방되는 기립성 저혈압 주요 유발 약물
-  * tamsulosin [<mark style="color:blue;">하루날디</mark>](https://www.health.kr/drug/A11AOOOOO9776), alfuzosin [<mark style="color:blue;">자트랄</mark>](https://www.health.kr/drug/A11AJJJJJ0228), doxazosin [<mark style="color:blue;">카두라</mark>](https://www.health.kr/drug/A11AGGGGA5795)
-* **삼환계 항우울제(TCA)** : 항콜린·α차단 효과로 OH 악화
-  * amitriptyline [<mark style="color:blue;">에트라빌</mark>](https://www.health.kr/drug/A11A0570A0148), nortriptyline [<mark style="color:blue;">센시발</mark>](https://www.health.kr/drug/A11A1130A0033)
-* **이뇨제·SGLT2 억제제** : 혈장량 감소
-  * furosemide [<mark style="color:blue;">라식스</mark>](https://www.health.kr/drug/A11A0740A0095), hydrochlorothiazide
-* <mark style="background-color:red;">**levodopa**</mark>**·도파민 작용제** : 파킨슨병 동반 신경인성 기립성 저혈압의 흔한 악화 요인; 복용 시각과 기립 증상의 관계 확인
-* <mark style="background-color:red;">**norepinephrine**</mark>**&#x20;작용을 높이는 약물** : 기립 빈맥·심계항진 악화 가능
+* 증상을 악화시킬 수 있는 동반 약물 점검 (처방 전 필수 확인)
+* 기립성 저혈압·POTS 환자는 아래 약물들이 증상을 유발·악화시킬 수 있으므로 약력 재검토·용량 조정 또는 대체를 우선 고려
+* α-차단제 : 전립선비대증에 흔히 처방되는 기립성 저혈압 주요 유발 약물
+  * tamsulosin [하루날디](https://www.health.kr/drug/A11AOOOOO9776), alfuzosin [자트랄](https://www.health.kr/drug/A11AJJJJJ0228), doxazosin [카두라](https://www.health.kr/drug/A11AGGGGA5795)
+* 삼환계 항우울제(TCA) : 항콜린·α차단 효과로 OH 악화
+  * amitriptyline [에트라빌](https://www.health.kr/drug/A11A0570A0148), nortriptyline [센시발](https://www.health.kr/drug/A11A1130A0033)
+* 이뇨제·SGLT2 억제제 : 혈장량 감소
+  * furosemide [라식스](https://www.health.kr/drug/A11A0740A0095), hydrochlorothiazide
+* levodopa·도파민 작용제 : 파킨슨병 동반 신경인성 기립성 저혈압의 흔한 악화 요인; 복용 시각과 기립 증상의 관계 확인
+* norepinephrine 작용을 높이는 약물 : 기립 빈맥·심계항진 악화 가능
   * atomoxetine, amphetamine, methylphenidate, SNRI(duloxetine, venlafaxine, desvenlafaxine)
-* <mark style="background-color:red;">**drospirenone**</mark>**&#x20;함유 경구피임약** : antimineralocorticoid 효과로 일부 POTS 환자의 저혈량·기립 증상 악화 가능
-* **PDE5 억제제** : 혈관 확장. 특히 α-차단제 병용 시 위험
-  * sildenafil [<mark style="color:blue;">비아그라</mark>](https://www.health.kr/drug/A11ABBBBB0961), tadalafil [<mark style="color:blue;">시알리스</mark>](https://www.health.kr/drug/A11AKP08G3782)
-* **혈관확장제·nitrate** : 정맥환류 감소·반사성 빈맥 악화 가능
+* drospirenone 함유 경구피임약 : antimineralocorticoid 효과로 일부 POTS 환자의 저혈량·기립 증상 악화 가능 \[야스민], \[야즈]
+* PDE5 억제제 : 혈관 확장. 특히 α-차단제 병용 시 위험
+  * sildenafil [비아그라](https://www.health.kr/drug/A11ABBBBB0961), tadalafil [시알리스](https://www.health.kr/drug/A11AKP08G3782)
+* 혈관확장제·nitrate : 정맥환류 감소·반사성 빈맥 악화 가능
   * amlodipine, hydralazine, nitroglycerin, isosorbide mononitrate
-* **항정신병제·진정성 항우울제** : α차단 효과. 고령자 수면 목적 사용 시 특히 주의
+* 항정신병제·진정성 항우울제 : α차단 효과. 고령자 수면 목적 사용 시 특히 주의
   * chlorpromazine, olanzapine, quetiapine, trazodone
-* **GLP-1 수용체 작용제·opioid** : 위배출 지연·변비 등 위장관 자율신경 증상 악화
+* GLP-1 수용체 작용제·opioid : 위배출 지연·변비 등 위장관 자율신경 증상 악화
 * 모두 절대금기는 아니며 적응증과 이익을 고려하여 증상 악화 여부에 따라 개별적으로 감량·대체
 * clonidine·guanfacine·methyldopa는 저혈압·피로를 유발할 수 있으나, 과아드레날린 양상의 POTS에서는 전문가 판단하에 치료제로 사용할 수 있음
 
@@ -450,7 +466,7 @@ flowchart TD
 <mark style="background-color:red;">아래 용량과 처방례는 성인 기준임. propranolol·modafinil은 품목 설명서에 소아 투여 금기로 되어 있으므로, 소아·청소년 약물치료는 금기와 연령별 근거를 확인하여 전문 진료에서 별도로 결정</mark>
 {% endhint %}
 
-**두드러진 빈맥**
+##### 두드러진 빈맥
 
 * propranolol 저용량 : 10\~20 ㎎/회, 단시간 작용을 이용해 증상·활동 시간대에 맞추어 최대 qid 범위에서 개별화 [<mark style="color:blue;">인데놀</mark>](https://www.health.kr/drug/A11ABBBBB0903)
   * 고용량은 HR을 더 낮춰도 증상 이득이 늘지 않고 기립 증상을 악화시킬 수 있음
@@ -465,7 +481,7 @@ flowchart TD
   * 자몽주스는 피함
   * <mark style="background-color:red;">허가 적응증은</mark> 만성 심부전·만성 안정형 협심증의 증상적 치료
 
-**심한 기립불내성 + 낮거나 정상 저범위 수축기혈압(예: 약 105 ㎜Hg 미만)**
+##### 심한 기립불내성 + 낮거나 정상 저범위 수축기혈압(예: 약 105 ㎜Hg 미만)
 
 * midodrine : 2.5\~10 ㎎ tid 또는 약 4시간 간격으로 활동 시간대에 맞추어 사용 [<mark style="color:blue;background-color:red;">미드론</mark>](https://www.health.kr/drug/A11A3180A0335)
   * 105 ㎜Hg는 절대 처방 역치가 아님
@@ -473,13 +489,13 @@ flowchart TD
   * 마지막 복용은 늦어도 취침 4시간 전
   * 주의 : 누운자세 고혈압·요절박·요폐·두피 가려움
 
-**저혈량이 의심되고 비약물치료만으로 부족**
+##### 저혈량이 의심되고 비약물치료만으로 부족
 
 * fludrocortisone : 0.05\~0.1 ㎎ 1일 1회 아침으로 시작, 필요시 1일 0.2 ㎎까지 [<mark style="color:blue;background-color:red;">플로리네프</mark>](https://www.health.kr/drug/A11ABBBBB1694)
   * POTS 무작위시험 근거는 없음
   * 용량 변경 약 1주 후 및 유지치료 중 K·혈압·부종 모니터링
 
-**선별적 혈량 확장**
+##### 선별적 혈량 확장
 
 * desmopressin : 비약물치료에도 반응이 부족한 저혈량형 POTS에서 특별한 일정 전 0.2 ㎎ 1회 간헐 투여를 제한적으로 고려 [<mark style="color:blue;">미니린</mark>](https://www.health.kr/drug/A11ABBBBB2540)
   * 반복·장기 투여의 효과와 안전성은 확립되지 않음
@@ -489,7 +505,7 @@ flowchart TD
   * 금기 : 중등도 이상 신기능장애(CrCl ＜50 ㎖/분), 저나트륨혈증, 이뇨제 복용 중, 대상부전성 심부전, SIADH, 습관성·심인성 다음증; 과거 저나트륨혈증·고령은 특히 신중
   * POTS의 일상 처방으로 사용하지 않으며, 수분 제한과 Na 추적이 가능한 전문 진료에서만 고려
 
-**병용치료 또는 변비 동반**
+##### 병용치료 또는 변비 동반
 
 * pyridostigmine : 60 ㎎ 1/2T bid 시작 → 30\~60 ㎎ bid\~tid로 점진 증량 [<mark style="color:blue;background-color:red;">메스티논</mark>](https://www.health.kr/drug/A11A1590B0047)
   * HR 감소 효과는 크지 않으나 병용치료 또는 변비 동반 시 유용할 수 있음
@@ -497,14 +513,14 @@ flowchart TD
   * 금기 : 파킨슨증후군, 기관지 천식·경련성 기관지염, 소화기·요로의 기질적 폐색, 갑상선기능항진증, 미주신경 긴장증 (국내 허가사항)
   * 신중 : 부정맥·서맥·저혈압, 관상동맥질환·최근 심근경색, 심부전, 소화성 궤양, 신기능장애(저용량 투여), 뇌전증
 
-**야간 빈맥·발한·떨림·adrenaline surge 등 과아드레날린 양상**
+##### 야간 빈맥·발한·떨림·adrenaline surge 등 과아드레날린 양상
 
 * clonidine·guanfacine·methyldopa는 과아드레날린 양상이 뚜렷한 선별 환자에서 전문가 판단하에 고려; 저혈압·피로 모니터링
   * <mark style="background-color:red;">clonidine은 ADHD용 서방정</mark> [<mark style="color:blue;">켑베이</mark>](https://www.health.kr/drug/2013013100009) <mark style="background-color:red;">0.1 ㎎만 확인되며 속방정은 유통 확인 안 됨 - 해외 POTS 용법(속방정)을 서방정에 그대로 적용하지 않음</mark>
   * <mark style="background-color:red;">guanfacine·methyldopa는 유통 확인 안 됨(methyldopa 조회 품목은 수출용)</mark>
 * ADHD가 동반되고 amphetamine·atomoxetine 등으로 빈맥이 악화되면 α2 작용제를 대안으로 고려할 수 있으나, 기립 저혈압과 피로는 별도로 감시
 
-**심한 피로·brain fog가 주된 선별 환자**
+##### 심한 피로·brain fog가 주된 선별 환자
 
 * modafinil : 1일 1회 아침 100\~200 ㎎(필요시 오전·정오 분할) [<mark style="color:blue;">프로비질</mark>](https://www.health.kr/drug/A11AOOOOO0813)
   * POTS·brain fog에는 허가 외 사용. 소규모 급성 무작위시험(100 ㎎ 단회)에서 기립 심박수의 유의한 악화는 없었으나, brain fog·피로 개선 효과는 확립되지 않음 <mark style="color:$info;">\[J Clin Psychopharmacol 2014]</mark>
@@ -515,9 +531,12 @@ flowchart TD
 
 ### <mark style="color:orange;">소화기 증상</mark>
 
-* metoclopramide : 파킨슨병·MSA 등 파킨슨증 환자에서는 사용하지 않음(추체외로 증상 악화); 그 외에도 지연성 운동장애 위험으로 최단기간 사용([<mark style="color:blue;">맥페란</mark>](https://www.health.kr/drug/A11A0570A0089)의 최대 권장 치료기간 5일); 위마비 장기 유지요법으로 제시하지 않음
-* [domperidone](../224_/073_-gidrugs.md#gi-prokinetic-agent) : 말초 D2 차단으로 파킨슨증 환자의 구역·구토에 고려할 수 있으나 QT 연장 위험; 단순 만성 위마비의 일상 유지요법과 구분
+* [domperidone](../224_/073_-gidrugs.md#gi-prokinetic-agent) : 말초 D2 차단으로 파킨슨증 환자의 구역·구토에 고려할 수 있으나 QT 연장 위험
+  * 단순 만성 위마비의 일상 유지요법과 구분
   * 1회 10 ㎎(levodopa 투여 시 5 ㎎) 1일 3회 식전, 최대 30 ㎎/일, 일반적으로 1주 이내 사용 [<mark style="color:blue;">돔피돈</mark>](https://health.kr/drug/A11A0570A0382)
+* metoclopramide : 파킨슨병·MSA 등 파킨슨증 환자에서는 사용하지 않음(추체외로 증상 악화)
+  * 그 외에도 지연성 운동장애 위험으로 최단기간 사용([<mark style="color:blue;">맥페란</mark>](https://www.health.kr/drug/A11A0570A0089)의 최대 권장 치료기간 5일)
+  * 위마비 장기 유지요법으로 제시하지 않음
 
 ### <mark style="color:orange;">기저질환 치료</mark>
 
