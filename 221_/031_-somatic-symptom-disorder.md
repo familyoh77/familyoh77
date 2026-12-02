@@ -92,12 +92,7 @@ Long COVID, ME/CFS, POTS 등은 증상이 겹칠 수 있으나 각각 평가하�
 
 ## <mark style="color:green;">진단</mark>
 
-{% hint style="info" %}
-**SSD의 양성 진단** : 신체 증상이 일으키는 고통이나 일상생활의 지장(기준 A), 증상 또는 건강 문제에 대한 과도한 반응(기준 B), 증상이 있는 상태의 지속(기준 C)을 함께 평가함
-
-* 확인된 신체 질환이 있어도 <mark style="background-color:red;">기준 A\~C</mark>를 모두 충족하면 SSD가 공존할 수 있음. 반응의 과도성은 질환의 성격·중증도·경과와 문화적 맥락을 고려하여 판단함
-* 적절한 의학적 평가를 시행하고, 검사 반복 여부는 새 증상·객관적 소견·경과 변화에 따라 결정함
-{% endhint %}
+### <mark style="color:orange;">초기 평가</mark>
 
 * 신체 진찰
 * 과거 병력, 약물 복용력 및 가족 병력
@@ -105,10 +100,99 @@ Long COVID, ME/CFS, POTS 등은 증상이 겹칠 수 있으나 각각 평가하�
 * 실험실/영상검사 : 증상·연령·병력·진찰·기존 검사와 가능성에 따라 필요한 항목만 선택. 모든 환자에게 동일한 일괄검사 패널을 적용하지 않음
 * 정신건강 평가 : 우울([PHQ-9](027_-depression.md#phq-9)), 불안([GAD-7](025_-anxiety-disorder.md#generalized-anxiety-disorder-7-item-gad-7)), 자살 위험, 외상, 수면, 처방·비처방 진통제, 수면제, 알코올 등의 사용력을 확인하고 의존·오남용 위험을 개인별로 평가
   * 자살사고가 있으면 의도·수단 접근성·과거 시도·우울·물질사용·충동성 등 위험요인과 가족·사회적 지지 등 보호요인을 당일 평가. 즉각 조치 소견이 있으면 응급 평가·안전 확보
-* 증상 척도 : PHQ-15 또는 SSS-8은 신체 증상 부담, SSD-12는 '기준 B' 관련 반응의 정도를 평가하는 보조도구이며 진단을 대신하지 않음
 
-{% hint style="warning" %}
-기존 SSD 진단이 있더라도 새 증상, 객관적 이상, 경과 변화는 일반 환자와 동일하게 평가. 중증 질환 가능성이 낮은 상태에서 반복적 검사를 통한 '단순 안심'은 위양성·우연종·추가 처치와 건강 불안을 늘릴 수 있음.
+{% hint style="info" %}
+**SSD 진단 시 유의점**
+
+- 증상에 대한 반응이 과도한지는 동반 신체 질환의 성격·중증도·경과와 문화적 맥락을 고려하여 판단
+- 기존 SSD 진단이 있어도 새 증상·객관적 이상·경과 변화가 생기면 다시 평가하고, 검사 반복 여부를 결정
+- 중증 질환 가능성이 낮은 상태에서 안심을 위한 반복 검사는 위양성·우연종·추가 처치와 건강 불안을 늘릴 수 있음
+{% endhint %}
+
+### <mark style="color:orange;">감별</mark>
+
+<table data-search="false"><thead><tr><th width="189">감별 질환</th><th>주요 단서</th></tr></thead><tbody><tr><td><mark style="background-color:red;"><strong>갑상선 기능 이상</strong></mark></td><td>피로, 체중 변화, 한열 불내성, 두근거림</td></tr><tr><td><mark style="background-color:red;"><strong>SLE 등 염증성·자가면역 질환</strong></mark></td><td>관절염, 발진, 광과민성, 발열, 객관적 다장기 이상</td></tr><tr><td><mark style="background-color:red;"><strong>다발성 경화증 등 신경계 질환</strong></mark></td><td>객관적 국소 신경학적 결손, 재발-완화 또는 진행성 경과</td></tr><tr><td><mark style="background-color:red;"><strong>부갑상선기능항진증·전해질 이상</strong></mark></td><td>근위부 근력저하, 결석, 변비, 고칼슘혈증 등 임상 단서</td></tr><tr><td><mark style="background-color:red;"><strong>당뇨병</strong></mark></td><td>다음, 다뇨, 체중 감소, 말초신경병증</td></tr><tr><td><mark style="background-color:red;"><strong>기립빈맥증후군(POTS)</strong></mark></td><td>기립 시 어지럼·두근거림·피로·인지 저하가 ≥3개월 지속되고 누우면 호전. 기립 10분 이내 심박수가 누운자세의 기저치 대비 성인 ≥30회/분(12~19세 ≥40회/분) 지속적으로 증가. 유의한 기립성 저혈압과 빈맥의 다른 원인을 배제</td></tr><tr><td><mark style="background-color:red;"><strong>Long COVID</strong></mark></td><td>SARS-CoV-2 감염 후 지속하거나 재발하는 다장기 증상</td></tr><tr><td><mark style="background-color:red;"><strong>ME/CFS</strong></mark></td><td>≥6개월의 기능 저하를 동반한 피로, 활동 후 증상 악화(PEM), 개운하지 않은 수면, 인지 저하 또는 기립불내성. 감염 선행은 필수 요건이 아님</td></tr><tr><td><mark style="background-color:red;"><strong>약물 부작용·다약제</strong></mark></td><td>스타틴 근육통, 항콜린제, β차단제 피로, 약물 금단; 증상 시작과 약물 변경 시점의 관련성</td></tr><tr><td><mark style="background-color:red;"><strong>부신기능저하증</strong></mark></td><td>피로, 식욕 부진, 체중 감소, 복통, 저혈압·저나트륨·고칼륨; 스테로이드 중단력</td></tr><tr><td><mark style="background-color:red;"><strong>빈혈·철결핍</strong></mark></td><td>피로, 운동 시 호흡곤란, 두근거림; CBC·페리틴</td></tr><tr><td><mark style="background-color:red;"><strong>폐쇄성 수면무호흡증</strong></mark></td><td>피로, 두통, 인지 저하; 코골이·무호흡 목격</td></tr><tr><td><mark style="background-color:red;"><strong>고령 신규 발생 증상</strong></mark></td><td>악성종양·다발성 골수종·초기 파킨슨병 등; 연령과 새 증상 자체가 사전확률을 높임</td></tr><tr><td><mark style="background-color:red;"><strong>우울·불안·공황·PTSD</strong></mark></td><td>신체 증상이 두드러질 수 있으므로 핵심 정신증상과 시간 경과를 별도 평가</td></tr></tbody></table>
+
+#### <mark style="color:$primary;">MUS · SSD · FNSD의 비교</mark>
+
+<table><thead><tr><th width="91">항목</th><th>핵심 개념</th><th>진단의 초점</th></tr></thead><tbody><tr><td><strong>MUS</strong></td><td>현재의 적절한 평가로 충분히 설명되지 않는 신체 증상</td><td>진단명이 아닌 서술적 용어; SSD와 부분적으로 중첩</td></tr><tr><td><strong>SSD</strong></td><td>고통스럽거나 기능을 방해하는 신체 증상 + 증상에 대한 과도한 반응</td><td>인지·정서·행동 반응; 신체 질환 공존 가능</td></tr><tr><td><strong>FNSD</strong></td><td>운동·감각 기능의 변화 + 알려진 신경학적 질환과의 불일치를 보여 주는 양성 임상 소견</td><td>Hoover 징후, 떨림 동조 등 증상별 양성 징후</td></tr></tbody></table>
+
+#### <mark style="color:$primary;">신체증상장애 vs 질병불안장애</mark>
+
+<table><thead><tr><th width="104">항목</th><th>신체증상장애</th><th>질병불안장애</th></tr></thead><tbody><tr><td><mark style="background-color:red;"><strong>고통의 중심</strong></mark></td><td>신체 증상과 그에 대한 과도한 반응</td><td>심각한 병을 앓거나 걸릴 것이라는 집착</td></tr><tr><td><mark style="background-color:red;"><strong>신체 증상</strong></mark></td><td>하나 이상 뚜렷하게 존재</td><td>없거나 경미</td></tr><tr><td><mark style="background-color:red;"><strong>의료 이용</strong></mark></td><td>다양할 수 있으며, 신체 질환 공존 가능</td><td>반복 검사·확인을 추구하거나, 반대로 진료를 회피</td></tr><tr><td><mark style="background-color:red;"><strong>우선 치료</strong></mark></td><td>구조화된 설명·기능 회복·CBT 등</td><td>CBT 등 심리치료; 동반 우울·불안 또는 중증 건강불안에는 SSRI 고려</td></tr></tbody></table>
+
+#### <mark style="color:$primary;">SSD · FNSD · 공황발작 · POTS 비교</mark>
+
+<table><thead><tr><th width="92">항목</th><th>SSD</th><th>FNSD</th><th>공황발작</th><th>POTS</th></tr></thead><tbody><tr><td><mark style="background-color:red;"><strong>핵심</strong></mark></td><td>신체 증상 + 과도한 인지·정서·행동 반응</td><td>운동·감각 증상 + 양성 신경학적 불일치</td><td>갑작스러운 공포·불편과 동반 증상</td><td>만성 기립불내성 + 객관적 심박수 증가</td></tr><tr><td><mark style="background-color:red;"><strong>시간·상황</strong></mark></td><td>증상이 있는 상태가 지속적</td><td>지속·발작·변동 모두 가능</td><td>발작적으로 시작해 수분 이내 최고조</td><td>기립 시 악화, 누우면 호전</td></tr><tr><td><mark style="background-color:red;"><strong>객관적 소견</strong></mark></td><td>신체 질환 소견이 있거나 없을 수 있음</td><td>증상별 양성 진찰소견</td><td>발작 사이 정상일 수 있음</td><td>기립검사에서 진단기준 확인</td></tr><tr><td><mark style="background-color:red;"><strong>주의</strong></mark></td><td>의학적 설명 유무만으로 진단하지 않음</td><td>스트레스 요인은 필수조건 아님</td><td>ACS·부정맥·갑상선질환 등 감별</td><td>탈수·빈혈·약물·부적절 동빈맥 등 배제</td></tr></tbody></table>
+
+#### <mark style="color:$primary;">Bedside 감별 포인트</mark>
+
+* **공황발작과 POTS** : 공황발작은 자세와 무관하게 발생할 수 있고 수분 이내 최고조에 도달하는 공포·불편이 핵심. POTS는 만성 기립불내성과 기준에 맞는 심박수 증가를 확인
+* <mark style="background-color:red;">**FNSD와 SSD**</mark> : FNSD는 Hoover 징후 등 증상별 양성 신경학적 소견으로 진단하며, SSD는 신체 증상에 대한 과도한 인지·정서·행동 반응으로 진단함. 두 질환은 공존할 수 있음
+* **SSD와 공황발작** : SSD는 증상이 있는 상태와 관련 반응이 지속적이며, 공황발작은 발작적으로 시작해 수분 이내 최고조에 도달
+
+{% hint style="info" %}
+다음 질문은 검증된 진단 도구는 아니지만 증상 양상을 정리하는 데 도움이 될 수 있음. 단, 답변만으로 질환을 확정하지 않음\
+1\. "증상은 계속되나요, 발작적으로 심해지나요? 어떤 상황·자세·활동과 관련됩니까?"\
+2\. "누워 있을 때보다 서 있을 때 악화되고 다시 누우면 좋아집니까?"\
+3\. "증상 자체의 고통과 특정 질병에 대한 두려움 중 어느 것이 일상을 더 방해합니까?"
+{% endhint %}
+
+{% hint style="info" %}
+**동반 질환과 진단 재검토** : SSD에는 공황장애·POTS 등이 동반될 수 있으므로 각각의 단서와 진단 기준을 확인. 치료 후 호전이 없으면 SSD 진단 자체와 함께 섬유근육통·Long COVID·ME/CFS 등 다른 질환의 가능성도 재검토
+{% endhint %}
+
+### <mark style="color:orange;">증상 척도</mark>
+
+PHQ-15 또는 SSS-8은 신체 증상 부담, SSD-12는 '기준 B' 관련 반응의 정도를 평가하는 보조도구이며 진단을 대신하지 않음
+
+#### <mark style="color:$primary;">PHQ-15</mark>
+
+* 독립형 PHQ-15 : 최근 4주 동안 다음 문제로 얼마나 고통을 받았습니까? 없음=0점, 약간=1점, 많이=2점
+  1. 복통
+  2. 등 또는 허리 통증
+  3. 팔, 다리, 관절(예: 무릎, 엉덩이) 통증
+  4. (여성) 월경통 또는 월경 관련 문제
+  5. 두통
+  6. 흉통
+  7. 어지럼
+  8. 기절 또는 실신
+  9. 두근거림
+  10. 호흡곤란
+  11. 성관계 중 통증 또는 문제
+  12. 변비, 무른 변, 또는 설사
+  13. 구역, 복부 가스, 또는 소화불량
+  14. 피로감 또는 기력 저하
+  15. 수면 문제
+* 판정(신체 증상 부담 단계) : 총점 0\~30점. 0\~4점 최소, 5\~9점 낮음, 10\~14점 중등도, ≥15점 높음(SSD 진단 절단점은 아님)
+  * 월경 문항이 해당되지 않는 경우 총점 범위 0\~28점
+* PHQ-15의 한계 : 신체 증상의 부담은 측정하지만 신체 질환에 의한 증상도 함께 반영하며, 증상에 대한 과도한 생각·불안·행동(기준 B)은 평가하지 못하므로 점수만으로 SSD를 진단하지 않음(SSS-8도 동일)
+
+#### <mark style="color:$primary;">SSS-8 (Somatic Symptom Scale-8)</mark>
+
+* 구성 : 최근 1주 동안 다음 8가지 신체 증상 영역이 얼마나 힘들었는지를 각각 0(전혀 없음)\~4점(매우 심함)으로 평가; 총점 0\~32점
+  * 위장·배변 증상, 요통, 사지·관절 통증, 두통, 흉통 또는 호흡곤란, 어지럼, 피로·기력 저하, 수면 문제
+* 판정 : 0\~3점 없음/최소, 4\~7점 낮음, 8\~11점 중간, 12\~15점 높음, 16\~32점 매우 높음
+* 위 구간은 신체 증상 부담의 단계로만 해석하고 SSD 진단 절단점으로 사용하지 않음('기준 B'의 심리·행동 특성은 평가하지 않음)
+* 한국판 8번 문항은 ‘잠드는 데 어려움’으로 번역됨. [K-SSS-8 한국판 문항(PDF)](https://www.psychiatryinvestigation.org/upload/media/pi-2020-0112-suppl.pdf) <mark style="color:$info;">\[Psychiatry Investig 2020]</mark>
+
+#### <mark style="color:$primary;">SSD-12 (Somatic Symptom Disorder-B Criteria Scale)</mark>
+
+* '기준 B'를 평가하기 위해 개발된 12문항 자기보고식 도구
+* 구성 : 3영역 각 4문항씩 총 12문항을 0\~4점의 5점 척도로 평가. 총점 0\~48점. 4점은 영문판 ‘매우 자주’, 한국판 ‘항상 그렇다’에 해당
+  * 생각(인지) : 증상을 심각한 질병의 신호로 여기는 정도, 그리고 의사나 주변 사람이 자신의 증상을 가볍게 여긴다고 느끼는 정도
+  * 감정(정서) : 건강과 증상에 대한 걱정·두려움, 증상이 지속되거나 앞으로 악영향을 미칠 것에 대한 걱정
+  * 행동 : 증상과 건강 걱정에 쏟는 시간과 에너지, 그로 인한 일상생활 지장과 집중 곤란
+* 판정 : 공식 중증도 구간은 없으며, 점수가 높을수록 기준 B의 심리·행동 부담이 큰 것으로 해석
+  * 독일 정신신체의학과 외래 연구의 병용 절단점 : PHQ-15 또는 SSS-8 ≥9점이면서 SSD-12 ≥23점(민감도 69%, 특이도 70%) <mark style="color:$info;">\[Psychol Med 2020]</mark>
+  * <mark style="background-color:red;">독일 일차진료 환자 420명에 같은 병용 기준(PHQ-15 ≥9점, SSD-12 ≥23점)을 적용한 결과 양성은 38명(9%)으로 예상보다 낮았음. 일차진료에는 지나치게 엄격할 수 있으나, 진단 면담을 시행하지 않아 정확도는 확인되지 않음</mark> <mark style="color:$info;">\[Front Psychiatry 2024]</mark>
+  * 한국 정신건강의학과 외래 연구의 단독 절단점 : SSD-12 ≥29점 <mark style="color:$info;">\[Psychiatry Investig 2024]</mark>
+  * 절단점의 성능은 연구집단과 진료 환경에 따라 달라질 수 있음. 확진에는 임상 면담으로 반응의 맥락·비례성·기능 손상과 다른 정신질환을 평가
+* 응답 기간을 정하지 않고 신체 증상에 대한 평소의 생각·감정·행동을 묻는 형식. 독일 정신신체 재활 입원군에서 치료 전후 점수의 변화 민감도가 확인됨 <mark style="color:$info;">\[Gen Hosp Psychiatry 2018]</mark>
+* 한국판 문항(K-SSD-12)은 타당화 논문 부록에서 확인 : [K-SSD-12 한국판 문항(PDF)](https://psychiatryinvestigation.org/upload/media/pi-2023-0352-Supplementary-Material.pdf)
+
+{% hint style="info" %}
+척도 점수만으로 SSD·질병불안장애·신체 질환을 구분할 수 없음. 고득점은 임상 면담을 통해 증상과 관련 반응·기능 손상을 자세히 평가해야 한다는 신호로 해석
 {% endhint %}
 
 ### <mark style="color:orange;">DSM-5-TR 신체증상 및 관련 장애</mark>
@@ -116,11 +200,6 @@ Long COVID, ME/CFS, POTS 등은 증상이 겹칠 수 있으나 각각 평가하�
 <table><thead><tr><th width="216">진단</th><th width="337">핵심 특징</th><th>기간</th></tr></thead><tbody><tr><td><mark style="background-color:red;"><strong>신체증상장애</strong></mark></td><td>≥1개의 고통스럽거나 일상을 방해하는 신체 증상 + 과도한 생각·불안·시간·행동</td><td>증상이 있는 상태가 지속적(전형적으로 ＞6개월)</td></tr><tr><td><mark style="background-color:red;"><strong>질병불안장애</strong></mark></td><td>신체 증상은 없거나 경미함 + 심각한 병을 앓거나 걸릴 것이라는 집착</td><td>≥6개월</td></tr><tr><td><mark style="background-color:red;"><strong>기능성 신경학적 증상장애/전환장애</strong></mark></td><td>운동·감각 기능의 변화 + 알려진 질환과의 불일치를 입증하는 임상 소견</td><td>-</td></tr><tr><td><mark style="background-color:red;"><strong>인위성 장애</strong></mark></td><td>확인된 기만과 함께 증상·징후를 의도적으로 위조 또는 유발; 명백한 외적 보상이 없어도 지속</td><td>-</td></tr><tr><td><mark style="background-color:red;"><strong>다른 의학적 상태에 영향을 미치는 심리적 요인</strong></mark></td><td>의학적 상태의 경과·치료에 심리·행동 요인이 악영향</td><td>-</td></tr><tr><td><mark style="background-color:red;"><strong>기타 명시된/명시되지 않은 신체증상 및 관련 장애</strong></mark></td><td>위 기준을 모두 충족하지 않지만 임상적으로 유의한 고통·기능 장애</td><td>-</td></tr></tbody></table>
 
 ### <mark style="color:orange;">신체증상장애 (Somatic symptom disorder, SSD)</mark>
-
-* 신체 증상이 상당한 고통이나 일상생활의 지장을 일으키고, 증상 또는 건강에 대한 과도한 인지·정서·행동 반응과 함께 지속되는 상태
-* 증상이 의학적으로 설명되는지 여부는 필수 진단 요건이 아님
-* 신체 질환의 존재가 SSD 진단을 배제하지 않음
-  * 단, 신체 질환이 있을 때 반응의 과도성은 질환의 성격·중증도·경과와 문화적 맥락을 고려하여 신중히 판단
 
 #### <mark style="color:$primary;">진단 기준</mark>
 
@@ -167,10 +246,6 @@ F. 질병에 대한 집착은 신체증상장애, 공황장애, 범불안장애,
 
 * 진료추구형(Care-seeking type) : 의사 방문·검사·시술 등 의료 이용이 잦은 경우
 * 진료회피형(Care-avoidant type) : 질병에 대한 불안 때문에 필요한 진료도 회피하는 경우
-
-#### <mark style="color:$primary;">신체증상장애 vs 질병불안장애</mark>
-
-<table><thead><tr><th width="104">항목</th><th>신체증상장애</th><th>질병불안장애</th></tr></thead><tbody><tr><td><mark style="background-color:red;"><strong>고통의 중심</strong></mark></td><td>신체 증상과 그에 대한 과도한 반응</td><td>심각한 병을 앓거나 걸릴 것이라는 집착</td></tr><tr><td><mark style="background-color:red;"><strong>신체 증상</strong></mark></td><td>하나 이상 뚜렷하게 존재</td><td>없거나 경미</td></tr><tr><td><mark style="background-color:red;"><strong>의료 이용</strong></mark></td><td>다양할 수 있으며, 신체 질환 공존 가능</td><td>반복 검사·확인을 추구하거나, 반대로 진료를 회피</td></tr><tr><td><mark style="background-color:red;"><strong>우선 치료</strong></mark></td><td>구조화된 설명·기능 회복·CBT 등</td><td>CBT 등 심리치료; 동반 우울·불안 또는 중증 건강불안에는 SSRI 고려</td></tr></tbody></table>
 
 ### <mark style="color:orange;">기능성 신경학적 증상장애 / 전환장애 (Functional Neurological Symptom Disorder, FNSD / Conversion disorder)</mark>
 
@@ -255,10 +330,6 @@ D. 증상은 임상적으로 유의한 고통 또는 사회적·직업적·기�
 
 ✽위 징후들은 한 가지만으로 진단하지 않으며, 여러 양성 소견과 전체 임상 양상을 종합하여 판단
 
-#### <mark style="color:$primary;">MUS · SSD · FNSD의 비교</mark>
-
-<table><thead><tr><th width="91">항목</th><th>핵심 개념</th><th>진단의 초점</th></tr></thead><tbody><tr><td><strong>MUS</strong></td><td>현재의 적절한 평가로 충분히 설명되지 않는 신체 증상</td><td>진단명이 아닌 서술적 용어; SSD와 부분적으로 중첩</td></tr><tr><td><strong>SSD</strong></td><td>고통스럽거나 기능을 방해하는 신체 증상 + 증상에 대한 과도한 반응</td><td>인지·정서·행동 반응; 신체 질환 공존 가능</td></tr><tr><td><strong>FNSD</strong></td><td>운동·감각 기능의 변화 + 알려진 신경학적 질환과의 불일치를 보여 주는 양성 임상 소견</td><td>Hoover 징후, 떨림 동조 등 증상별 양성 징후</td></tr></tbody></table>
-
 ### <mark style="color:orange;">다른 의학적 상태에 영향을 미치는 심리적 요인 (Psychological Factors Affecting Other Medical Conditions)</mark>
 
 * <mark style="background-color:red;">의학적 상태의 발생·경과·치료가 심리적 또는 행동적 요인에 의해 악영향을 받는 상태</mark>
@@ -332,83 +403,6 @@ D. 이 행위는 망상장애를 비롯한 다른 정신 장애로 더 잘 설�
 #### <mark style="color:$primary;">명시되지 않은(Unspecified) 신체증상 및 관련 장애 진단 기준</mark>
 
 * 임상적으로 유의한 고통이나 기능 손상을 일으키는 신체증상 및 관련 장애의 특성이 있으나, 이 범주의 개별 장애 진단 기준을 모두 충족하지 않는 상태. 더 구체적인 진단을 내릴 정보가 부족한 예외적 상황에서만 사용
-
-### <mark style="color:orange;">증상 척도</mark>
-
-#### <mark style="color:$primary;">PHQ-15</mark>
-
-* 독립형 PHQ-15 : 최근 4주 동안 다음 문제로 얼마나 고통을 받았습니까? 없음=0점, 약간=1점, 많이=2점
-  1. 복통
-  2. 등 또는 허리 통증
-  3. 팔, 다리, 관절(예: 무릎, 엉덩이) 통증
-  4. (여성) 월경통 또는 월경 관련 문제
-  5. 두통
-  6. 흉통
-  7. 어지럼
-  8. 기절 또는 실신
-  9. 두근거림
-  10. 호흡곤란
-  11. 성관계 중 통증 또는 문제
-  12. 변비, 무른 변, 또는 설사
-  13. 구역, 복부 가스, 또는 소화불량
-  14. 피로감 또는 기력 저하
-  15. 수면 문제
-* 판정(신체 증상 부담 단계) : 총점 0\~30점. 0\~4점 최소, 5\~9점 낮음, 10\~14점 중등도, ≥15점 높음(SSD 진단 절단점은 아님)
-  * 월경 문항이 해당되지 않는 경우 총점 범위 0\~28점
-* PHQ-15의 한계 : 신체 증상의 부담은 측정하지만 신체 질환에 의한 증상도 함께 반영하며, 증상에 대한 과도한 생각·불안·행동(기준 B)은 평가하지 못하므로 점수만으로 SSD를 진단하지 않음(SSS-8도 동일)
-
-#### <mark style="color:$primary;">SSS-8 (Somatic Symptom Scale-8)</mark>
-
-* 구성 : 최근 1주 동안 다음 8가지 신체 증상 영역이 얼마나 힘들었는지를 각각 0(전혀 없음)\~4점(매우 심함)으로 평가; 총점 0\~32점
-  * 위장·배변 증상, 요통, 사지·관절 통증, 두통, 흉통 또는 호흡곤란, 어지럼, 피로·기력 저하, 수면 문제
-* 판정 : 0\~3점 없음/최소, 4\~7점 낮음, 8\~11점 중간, 12\~15점 높음, 16\~32점 매우 높음
-* 위 구간은 신체 증상 부담의 단계로만 해석하고 SSD 진단 절단점으로 사용하지 않음('기준 B'의 심리·행동 특성은 평가하지 않음)
-* 한국판 8번 문항은 ‘잠드는 데 어려움’으로 번역됨. [K-SSS-8 한국판 문항(PDF)](https://www.psychiatryinvestigation.org/upload/media/pi-2020-0112-suppl.pdf) <mark style="color:$info;">\[Psychiatry Investig 2020]</mark>
-
-#### <mark style="color:$primary;">SSD-12 (Somatic Symptom Disorder-B Criteria Scale)</mark>
-
-* '기준 B'를 평가하기 위해 개발된 12문항 자기보고식 도구
-* 구성 : 3영역 각 4문항씩 총 12문항을 0\~4점의 5점 척도로 평가. 총점 0\~48점. 4점은 영문판 ‘매우 자주’, 한국판 ‘항상 그렇다’에 해당
-  * 생각(인지) : 증상을 심각한 질병의 신호로 여기는 정도, 그리고 의사나 주변 사람이 자신의 증상을 가볍게 여긴다고 느끼는 정도
-  * 감정(정서) : 건강과 증상에 대한 걱정·두려움, 증상이 지속되거나 앞으로 악영향을 미칠 것에 대한 걱정
-  * 행동 : 증상과 건강 걱정에 쏟는 시간과 에너지, 그로 인한 일상생활 지장과 집중 곤란
-* 판정 : 공식 중증도 구간은 없으며, 점수가 높을수록 기준 B의 심리·행동 부담이 큰 것으로 해석
-  * 독일 정신신체의학과 외래 연구의 병용 절단점 : PHQ-15 또는 SSS-8 ≥9점이면서 SSD-12 ≥23점(민감도 69%, 특이도 70%) <mark style="color:$info;">\[Psychol Med 2020]</mark>
-  * <mark style="background-color:red;">독일 1차 진료 환자 420명에 같은 병용 기준(PHQ-15 ≥9점, SSD-12 ≥23점)을 적용한 결과 양성은 38명(9%)으로 예상보다 낮았음. 1차 진료에는 지나치게 엄격할 수 있으나, 진단 면담을 시행하지 않아 정확도는 확인되지 않음</mark> <mark style="color:$info;">\[Front Psychiatry 2024]</mark>
-  * 한국 정신건강의학과 외래 연구의 단독 절단점 : SSD-12 ≥29점 <mark style="color:$info;">\[Psychiatry Investig 2024]</mark>
-  * 절단점의 성능은 연구집단과 진료 환경에 따라 달라질 수 있음. 확진에는 임상 면담으로 반응의 맥락·비례성·기능 손상과 다른 정신질환을 평가
-* 응답 기간을 정하지 않고 신체 증상에 대한 평소의 생각·감정·행동을 묻는 형식. 독일 정신신체 재활 입원군에서 치료 전후 점수의 변화 민감도가 확인됨 <mark style="color:$info;">\[Gen Hosp Psychiatry 2018]</mark>
-* 한국판 문항(K-SSD-12)은 타당화 논문 부록에서 확인 : [K-SSD-12 한국판 문항(PDF)](https://psychiatryinvestigation.org/upload/media/pi-2023-0352-Supplementary-Material.pdf)
-
-{% hint style="info" %}
-**PHQ-15·SSS-8과 SSD-12를 함께 쓰는 이유** : PHQ-15와 SSS-8은 신체 질환에서 비롯된 증상도 포함한 신체 증상 부담을 측정하고, SSD-12는 DSM-5-TR '기준 B'에 해당하는 인지·정서·행동 반응을 평가. 점수 조합만으로 SSD·질병불안장애·신체 질환을 구분할 수 없으며, 고득점은 구조화된 임상평가가 필요하다는 신호로 해석.
-{% endhint %}
-
-### <mark style="color:orange;">감별</mark>
-
-<table data-search="false"><thead><tr><th width="189">감별 질환</th><th>주요 단서</th></tr></thead><tbody><tr><td><mark style="background-color:red;"><strong>갑상선 기능 이상</strong></mark></td><td>피로, 체중 변화, 한열 불내성, 두근거림</td></tr><tr><td><mark style="background-color:red;"><strong>SLE 등 염증성·자가면역 질환</strong></mark></td><td>관절염, 발진, 광과민성, 발열, 객관적 다장기 이상</td></tr><tr><td><mark style="background-color:red;"><strong>다발성 경화증 등 신경계 질환</strong></mark></td><td>객관적 국소 신경학적 결손, 재발-완화 또는 진행성 경과</td></tr><tr><td><mark style="background-color:red;"><strong>부갑상선기능항진증·전해질 이상</strong></mark></td><td>근위부 근력저하, 결석, 변비, 고칼슘혈증 등 임상 단서</td></tr><tr><td><mark style="background-color:red;"><strong>당뇨병</strong></mark></td><td>다음, 다뇨, 체중 감소, 말초신경병증</td></tr><tr><td><mark style="background-color:red;"><strong>기립빈맥증후군(POTS)</strong></mark></td><td>기립 시 어지럼·두근거림·피로·인지 저하가 ≥3개월 지속되고 누우면 호전. 기립 10분 이내 심박수가 누운자세의 기저치 대비 성인 ≥30회/분(12~19세 ≥40회/분) 지속적으로 증가. 유의한 기립성 저혈압과 빈맥의 다른 원인을 배제</td></tr><tr><td><mark style="background-color:red;"><strong>Long COVID</strong></mark></td><td>SARS-CoV-2 감염 후 지속하거나 재발하는 다장기 증상</td></tr><tr><td><mark style="background-color:red;"><strong>ME/CFS</strong></mark></td><td>≥6개월의 기능 저하를 동반한 피로, 활동 후 증상 악화(PEM), 개운하지 않은 수면, 인지 저하 또는 기립불내성. 감염 선행은 필수 요건이 아님</td></tr><tr><td><mark style="background-color:red;"><strong>약물 부작용·다약제</strong></mark></td><td>스타틴 근육통, 항콜린제, β차단제 피로, 약물 금단; 증상 시작과 약물 변경 시점의 관련성</td></tr><tr><td><mark style="background-color:red;"><strong>부신기능저하증</strong></mark></td><td>피로, 식욕 부진, 체중 감소, 복통, 저혈압·저나트륨·고칼륨; 스테로이드 중단력</td></tr><tr><td><mark style="background-color:red;"><strong>빈혈·철결핍</strong></mark></td><td>피로, 운동 시 호흡곤란, 두근거림; CBC·페리틴</td></tr><tr><td><mark style="background-color:red;"><strong>폐쇄성 수면무호흡증</strong></mark></td><td>피로, 두통, 인지 저하; 코골이·무호흡 목격</td></tr><tr><td><mark style="background-color:red;"><strong>고령 신규 발생 증상</strong></mark></td><td>악성종양·다발성 골수종·초기 파킨슨병 등; 연령과 새 증상 자체가 사전확률을 높임</td></tr><tr><td><mark style="background-color:red;"><strong>우울·불안·공황·PTSD</strong></mark></td><td>신체 증상이 두드러질 수 있으므로 핵심 정신증상과 시간 경과를 별도 평가</td></tr></tbody></table>
-
-#### <mark style="color:$primary;">SSD · FNSD · 공황발작 · POTS 비교</mark>
-
-<table><thead><tr><th width="92">항목</th><th>SSD</th><th>FNSD</th><th>공황발작</th><th>POTS</th></tr></thead><tbody><tr><td><mark style="background-color:red;"><strong>핵심</strong></mark></td><td>신체 증상 + 과도한 인지·정서·행동 반응</td><td>운동·감각 증상 + 양성 신경학적 불일치</td><td>갑작스러운 공포·불편과 동반 증상</td><td>만성 기립불내성 + 객관적 심박수 증가</td></tr><tr><td><mark style="background-color:red;"><strong>시간·상황</strong></mark></td><td>증상이 있는 상태가 지속적</td><td>지속·발작·변동 모두 가능</td><td>발작적으로 시작해 수분 이내 최고조</td><td>기립 시 악화, 누우면 호전</td></tr><tr><td><mark style="background-color:red;"><strong>객관적 소견</strong></mark></td><td>신체 질환 소견이 있거나 없을 수 있음</td><td>증상별 양성 진찰소견</td><td>발작 사이 정상일 수 있음</td><td>기립검사에서 진단기준 확인</td></tr><tr><td><mark style="background-color:red;"><strong>주의</strong></mark></td><td>의학적 설명 유무만으로 진단하지 않음</td><td>스트레스 요인은 필수조건 아님</td><td>ACS·부정맥·갑상선질환 등 감별</td><td>탈수·빈혈·약물·부적절 동빈맥 등 배제</td></tr></tbody></table>
-
-#### <mark style="color:$primary;">Bedside 감별 포인트</mark>
-
-* **공황발작과 POTS** : 공황발작은 자세와 무관하게 발생할 수 있고 수분 이내 최고조에 도달하는 공포·불편이 핵심. POTS는 만성 기립불내성과 기준에 맞는 심박수 증가를 확인
-* <mark style="background-color:red;">**FNSD와 SSD**</mark> : FNSD는 Hoover 징후 등 증상별 양성 신경학적 소견으로 진단하며, SSD는 신체 증상에 대한 과도한 인지·정서·행동 반응으로 진단함. 두 질환은 공존할 수 있음
-* **SSD와 공황발작** : SSD는 증상이 있는 상태와 관련 반응이 지속적이며, 공황발작은 발작적으로 시작해 수분 이내 최고조에 도달
-* **동반 질환 평가** : SSD와 공황장애 또는 POTS가 함께 있을 수 있으므로 각각의 단서와 진단 기준을 확인
-
-{% hint style="info" %}
-**동반 질환과 진단 재검토** : 만성 신체 증상 환자에서 호전이 없다면 SSD 진단 자체와 함께 공황장애, POTS, 섬유근육통, Long COVID, ME/CFS 등 독립적 또는 동반 진단을 재검토. 검사 결과가 정상이라는 이유만으로 이러한 질환을 SSD로 귀속하지 않음
-{% endhint %}
-
-{% hint style="info" %}
-다음 질문은 검증된 진단 도구는 아니지만 증상 양상을 정리하는 데 도움이 될 수 있음. 단, 답변만으로 질환을 확정하지 않음\
-1\. "증상은 계속되나요, 발작적으로 심해지나요? 어떤 상황·자세·활동과 관련됩니까?"\
-2\. "누워 있을 때보다 서 있을 때 악화되고 다시 누우면 좋아집니까?"\
-3\. "증상 자체의 고통과 특정 질병에 대한 두려움 중 어느 것이 일상을 더 방해합니까?"
-{% endhint %}
 
 ***
 
