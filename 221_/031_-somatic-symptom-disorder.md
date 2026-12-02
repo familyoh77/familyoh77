@@ -6,14 +6,16 @@
 * **신체증상장애(SSD)**&#xB294; 일상생활을 방해하거나 상당한 고통을 일으키는 신체 증상과, 그 증상 또는 건강 염려에 대한 과도한 인지·정서·행동 반응이 함께 지속되는 상태
   * 개념의 전환 <mark style="color:$info;">\[DSM-5]</mark> : SSD는 "의학적으로 설명되지 않는 증상(MUS)의 존재"가 아니라 증상과 관련된 과도한 생각·불안·시간 및 행동(진단 기준 B)에 진단의 초점을 둠
   * SSD의 진단과 치료에 있어서 신체 증상에 영향을 미치는 심리적, 사회적, 문화적 요소를 고려해야 함
-  * 의학적으로 설명되는 신체 증상이나 다른 신체 질환이 있어도 기준 A~C를 모두 충족하면 SSD가 공존할 수 있음
+  * 의학적으로 설명되는 신체 증상이나 다른 신체 질환이 있어도 <mark style="background-color:red;">기준 A\~C</mark>를 모두 충족하면 SSD가 공존할 수 있음
 * **MUS**는 진단명이 아니며, 현재 평가로 충분히 설명되지 않는 증상을 가리키는 서술적 용어임
   * SSD와 MUS(medically unexplained symptoms)는 부분적으로 겹치지만 서로 다른 개념임
   * '기준 B' 증상이 없는 MUS는 SSD에 해당되지 않음
-* SSD와 FNSD의 증상은 실제로 경험하는 증상임. 확인된 조직 손상이나 신체 질환의 유무와 증상의 진실성은 별개의 문제
+* <mark style="background-color:red;">SSD와 FNSD의 증상은 의도적으로 만든 것이 아니라 실제로 경험하는 증상임. 확인된 조직 손상이나 신체 질환의 유무는 증상의 진실성과 별개의 문제</mark>
 * 최근에는 원인을 단정하지 않는 중립적 임상 용어로 지속적 신체 증상(persistent physical symptoms, PPS; persistent somatic symptoms)도 사용함
 * 유병률
-  * SSD : DSM-5-TR의 일반 성인 인구 추정치는 약 4\~6%. Löwe 등의 문헌고찰에서 일반 인구의 설문 기반 추정치 평균은 12.9%, 일반 진료 환경의 연구 평균은 35%였음. 일반 인구에서 표준 진단 면담으로 확진한 유병률 연구는 없었으며, 일반 진료 수치는 연구 대상과 평가 방법에 따라 차이가 큼 <mark style="color:$info;">\[Psychol Med 2022]</mark>
+  * SSD : DSM-5-TR의 일반 성인 인구 추정치는 약 4\~6%
+    * <mark style="background-color:red;">문헌고찰에서 설문 기반 추정치의 평균은 일반 인구 12.9%, 일반 진료 환경 35%</mark> <mark style="color:$info;">\[Psychol Med 2022]</mark>
+    * <mark style="background-color:red;">이 문헌고찰 시점에는 표준 진단 면담으로 확진한 일반 인구 유병률 연구가 없었으며, 일반 진료 수치는 연구 대상과 평가 방법에 따라 차이가 큼</mark>
   * MUS : 1차 진료에서 흔함(연구별 정의에 따라 차이가 큼)
 * 경과 : MUS 연구에서는 약 50\~75%가 호전되고 10\~30%가 악화된 것으로 보고되었으나 <mark style="color:$info;">\[J Psychosom Res 2009]</mark>, 이를 DSM-5-TR SSD의 개별 예후 수치로 그대로 적용할 수는 없음
   * 성별·연령 차이는 연구마다 일관되지 않으며, SSD의 발병 연령과 자연 경과는 아직 충분히 연구되지 않음
@@ -68,7 +70,7 @@ Long COVID, ME/CFS, POTS 등은 증상이 겹칠 수 있으나 각각 평가하�
 * 빠르게 악화하는 호흡곤란·연하곤란·구음장애 또는 상행성 위약 `중증근무력증 위기` `길랭-바레 증후군`
 * 운동·안정 시 지속되는 압박성 흉통, 식은땀·호흡곤란 동반 `급성관상동맥증후군`
 * 활력징후 불안정, 발열과 저혈압, 심한 탈수·영양실조 또는 음식·수분 거부 `패혈증` `중증 탈수`
-* 구체적 실행 계획, 뚜렷한 실행 의도, 최근 자살 시도·실행 준비, 현재 안전을 유지하기 어려운 상태 또는 즉각적인 자해·타해 위험
+* <mark style="background-color:red;">자살의 구체적 실행 계획 또는 뚜렷한 실행 의도</mark>, 최근 자살 시도·실행 준비, 현재 안전을 유지하기 어려운 상태 또는 즉각적인 자해·타해 위험
 * 보호자에 의한 아동의 증상 위조·유발 의심 `다른 사람에게 적용하는 인위성 장애` `아동학대`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
@@ -94,13 +96,13 @@ Long COVID, ME/CFS, POTS 등은 증상이 겹칠 수 있으나 각각 평가하�
 {% hint style="info" %}
 **SSD의 양성 진단** : 신체 증상이 일으키는 고통이나 일상생활의 지장(기준 A), 증상 또는 건강 문제에 대한 과도한 반응(기준 B), 증상이 있는 상태의 지속(기준 C)을 함께 평가함
 
-- 확인된 신체 질환이 있어도 기준 A~C를 모두 충족하면 SSD가 공존할 수 있음. 반응의 과도성은 질환의 성격·중증도·경과와 문화적 맥락을 고려하여 판단함
+- 확인된 신체 질환이 있어도 <mark style="background-color:red;">기준 A\~C</mark>를 모두 충족하면 SSD가 공존할 수 있음. 반응의 과도성은 질환의 성격·중증도·경과와 문화적 맥락을 고려하여 판단함
 - 적절한 의학적 평가를 시행하고, 검사 반복 여부는 새 증상·객관적 소견·경과 변화에 따라 결정함
 {% endhint %}
 
 * 신체 진찰
 * 과거 병력, 약물 복용력 및 가족 병력
-* 환자의 불안감을 비롯한 정신적 사회적 상황, 통증 양상
+* <mark style="background-color:red;">불안 등 심리·사회적 상황과 통증 양상</mark>
 * 실험실/영상검사 : 증상·연령·병력·진찰·기존 검사와 가능성에 따라 필요한 항목만 선택. 모든 환자에게 동일한 일괄검사 패널을 적용하지 않음
 * 정신건강 평가 : 우울([PHQ-9](027_-depression.md#phq-9)), 불안([GAD-7](025_-anxiety-disorder.md#generalized-anxiety-disorder-7-item-gad-7)), 자살 위험, 외상, 수면, 처방·비처방 약물 및 알코올 사용을 필요에 따라 평가
   * 자살사고가 있으면 의도·수단 접근성·과거 시도·우울·물질사용·충동성 등 위험요인과 가족·사회적 지지 등 보호요인을 당일 평가. 즉각 조치 소견이 있으면 응급 평가·안전 확보
@@ -112,7 +114,7 @@ Long COVID, ME/CFS, POTS 등은 증상이 겹칠 수 있으나 각각 평가하�
 
 ### <mark style="color:orange;">DSM-5-TR 신체증상 및 관련 장애</mark>
 
-<table><thead><tr><th width="216">진단</th><th width="337">핵심 특징</th><th>기간</th></tr></thead><tbody><tr><td>신체증상장애</td><td>≥1개의 고통스럽거나 일상을 방해하는 신체 증상 + 과도한 생각·불안·시간·행동</td><td>증상이 있는 상태가 지속적(전형적으로 ＞6개월)</td></tr><tr><td>질병불안장애</td><td>신체 증상은 없거나 경미함 + 심각한 병을 앓거나 걸릴 것이라는 집착</td><td>≥6개월</td></tr><tr><td>기능성 신경학적 증상장애/전환장애</td><td>운동·감각 기능의 변화 + 알려진 질환과의 불일치를 입증하는 임상 소견</td><td>-</td></tr><tr><td>인위성 장애</td><td>확인된 기만과 함께 증상·징후를 의도적으로 위조 또는 유발; 명백한 외적 보상이 없어도 지속</td><td>-</td></tr><tr><td>다른 의학적 상태에 영향을 미치는 심리적 요인</td><td>의학적 상태의 경과·치료에 심리·행동 요인이 악영향</td><td>-</td></tr><tr><td>기타 명시된/명시되지 않은 신체증상 및 관련 장애</td><td>위 기준을 모두 충족하지 않지만 임상적으로 유의한 고통·기능 장애</td><td>-</td></tr></tbody></table>
+<table><thead><tr><th width="216">진단</th><th width="337">핵심 특징</th><th>기간</th></tr></thead><tbody><tr><td><mark style="background-color:red;"><strong>신체증상장애</strong></mark></td><td>≥1개의 고통스럽거나 일상을 방해하는 신체 증상 + 과도한 생각·불안·시간·행동</td><td>증상이 있는 상태가 지속적(전형적으로 ＞6개월)</td></tr><tr><td><mark style="background-color:red;"><strong>질병불안장애</strong></mark></td><td>신체 증상은 없거나 경미함 + 심각한 병을 앓거나 걸릴 것이라는 집착</td><td>≥6개월</td></tr><tr><td><mark style="background-color:red;"><strong>기능성 신경학적 증상장애/전환장애</strong></mark></td><td>운동·감각 기능의 변화 + 알려진 질환과의 불일치를 입증하는 임상 소견</td><td>-</td></tr><tr><td><mark style="background-color:red;"><strong>인위성 장애</strong></mark></td><td>확인된 기만과 함께 증상·징후를 의도적으로 위조 또는 유발; 명백한 외적 보상이 없어도 지속</td><td>-</td></tr><tr><td><mark style="background-color:red;"><strong>다른 의학적 상태에 영향을 미치는 심리적 요인</strong></mark></td><td>의학적 상태의 경과·치료에 심리·행동 요인이 악영향</td><td>-</td></tr><tr><td><mark style="background-color:red;"><strong>기타 명시된/명시되지 않은 신체증상 및 관련 장애</strong></mark></td><td>위 기준을 모두 충족하지 않지만 임상적으로 유의한 고통·기능 장애</td><td>-</td></tr></tbody></table>
 
 ### <mark style="color:orange;">신체증상장애 (Somatic symptom disorder, SSD)</mark>
 
@@ -169,7 +171,7 @@ F. 질병에 대한 집착은 신체증상장애, 공황장애, 범불안장애,
 
 #### <mark style="color:$primary;">신체증상장애 vs 질병불안장애</mark>
 
-<table><thead><tr><th width="104">항목</th><th>신체증상장애</th><th>질병불안장애</th></tr></thead><tbody><tr><td>고통의 중심</td><td>신체 증상과 그에 대한 과도한 반응</td><td>심각한 병을 앓거나 걸릴 것이라는 집착</td></tr><tr><td>신체 증상</td><td>하나 이상 뚜렷하게 존재</td><td>없거나 경미</td></tr><tr><td>의료 이용</td><td>다양할 수 있으며, 신체 질환 공존 가능</td><td>반복 검사·확인을 추구하거나, 반대로 진료를 회피</td></tr><tr><td>우선 치료</td><td>구조화된 설명·기능 회복·CBT 등</td><td>CBT 등 심리치료; 동반 우울·불안 또는 중증 건강불안에는 SSRI 고려</td></tr></tbody></table>
+<table><thead><tr><th width="104">항목</th><th>신체증상장애</th><th>질병불안장애</th></tr></thead><tbody><tr><td><mark style="background-color:red;"><strong>고통의 중심</strong></mark></td><td>신체 증상과 그에 대한 과도한 반응</td><td>심각한 병을 앓거나 걸릴 것이라는 집착</td></tr><tr><td><mark style="background-color:red;"><strong>신체 증상</strong></mark></td><td>하나 이상 뚜렷하게 존재</td><td>없거나 경미</td></tr><tr><td><mark style="background-color:red;"><strong>의료 이용</strong></mark></td><td>다양할 수 있으며, 신체 질환 공존 가능</td><td>반복 검사·확인을 추구하거나, 반대로 진료를 회피</td></tr><tr><td><mark style="background-color:red;"><strong>우선 치료</strong></mark></td><td>구조화된 설명·기능 회복·CBT 등</td><td>CBT 등 심리치료; 동반 우울·불안 또는 중증 건강불안에는 SSRI 고려</td></tr></tbody></table>
 
 ### <mark style="color:orange;">기능성 신경학적 증상장애 / 전환장애 (Functional Neurological Symptom Disorder, FNSD / Conversion disorder)</mark>
 
@@ -221,9 +223,9 @@ D. 증상은 임상적으로 유의한 고통 또는 사회적·직업적·기�
   * 통증으로 제한된 위약, 반대쪽 다리 위약, 무시증 등은 결과를 혼동하게 할 수 있음
 * [**Tremor entrainment test**](https://neurosymptoms.org/en/symptoms/fnd-symptoms/functional-tremor/) : 떨림이 없는 반대쪽 손(또는 발)으로 검사자가 보여 주는 일정한 리듬의 두드리기를 따라 하게 했을 때, 떨림의 리듬이 그 리듬을 따라가거나(entrainment) 현저히 변하거나 멈추면 기능성 떨림을 지지
 * Hip abductor sign
-  1. 환자를 바로 눕히고 양 다리를 약간 벌린 상태에서 검사자는 양쪽 종아리 바깥쪽에 손을 댐
+  1. <mark style="background-color:red;">환자를 바로 눕히고 검사자는 양쪽 다리 바깥쪽에 손을 댐</mark>
   2. 양 다리를 동시에 저항에 맞서 밖으로 벌리게 하여 각 다리의 기준 외전력을 확인
-  3. 한쪽 다리를 몸의 정중선에 두고 반대쪽 다리를 약간 벌린 상태에서, 벌린 쪽만 저항에 맞서 더 벌리도록 지시하고 정중선에 둔 다리의 자동 외전력을 관찰. 양쪽을 번갈아 검사하고 기준 외전력과 비교
+  3. <mark style="background-color:red;">한쪽 다리만 저항에 맞서 벌리게 하면서, 반대쪽 다리가 바깥으로 미는 불수의적 외전력을 관찰. 양쪽을 번갈아 검사하고 2의 기준 외전력과 비교</mark>
   * 판정 : 보존된 쪽을 벌리게 할 때 약한 쪽 외전력이 기준보다 증가하거나, 약한 쪽을 벌리게 할 때 보존된 쪽 외전력이 기준보다 감소하면 기능성 위약을 시사
   * 통증이나 검사 지시 이해·주의 유지의 어려움이 결과에 영향을 줄 수 있음
 * 회내 없는 상지 떨어짐(drift without pronation)
@@ -260,7 +262,7 @@ D. 증상은 임상적으로 유의한 고통 또는 사회적·직업적·기�
 
 ### <mark style="color:orange;">다른 의학적 상태에 영향을 미치는 심리적 요인 (Psychological Factors Affecting Other Medical Conditions)</mark>
 
-* 일반적인 건강 문제가 정신이나 행동 요소에 의하여 발병 또는 치료에 악영향을 받는 상태
+* <mark style="background-color:red;">의학적 상태의 발생·경과·치료가 심리적 또는 행동적 요인에 의해 악영향을 받는 상태</mark>
 
 #### <mark style="color:$primary;">진단 기준</mark>
 
@@ -275,7 +277,12 @@ B. 정신이나 행동 요소는 다음 중 하나 이상에 해당되는 방법
 
 C. B에 해당되는 요소들은 다른 정신 장애(예: 공황장애, 주요우울증, 외상후스트레스장애)로 더 잘 설명되지 않음
 
-* 현재 중증도 : 경도(의학적 위험 증가), 중등도(기저 질환 악화), 고도(입원 또는 응급실 방문을 초래), 극도(생명을 위협하는 심각한 위험을 초래)
+<mark style="background-color:red;">**현재 중증도**</mark>
+
+* <mark style="background-color:red;">경도(mild) : 의학적 위험을 높임</mark>
+* <mark style="background-color:red;">중등도(moderate) : 기저 의학적 상태를 악화시킴</mark>
+* <mark style="background-color:red;">고도(severe) : 입원 또는 응급실 방문을 초래</mark>
+* <mark style="background-color:red;">극도(extreme) : 생명을 위협하는 심각한 위험을 초래</mark>
 
 ### <mark style="color:orange;">인위성 장애 (Factitious disorder)</mark>
 
@@ -304,11 +311,13 @@ C. 명백한 외부 보상이 없는 경우에도 기만 행동을 함
 
 D. 이 행위는 망상장애를 비롯한 다른 정신 장애로 더 잘 설명되지 않음
 
-✽가해자가 진단의 대상임. 예) 소아가 희생자, 보호자가 가해자인 경우 보호자를 진단
+✽가해자가 진단의 대상임. 예) 소아가 <mark style="background-color:red;">피해자</mark>, 보호자가 가해자인 경우 보호자를 진단
+
+<mark style="background-color:red;">✽두 유형 모두 세부 명시자로 단일 삽화(single episode) 또는 반복 삽화(recurrent episodes)를 명시</mark>
 
 #### <mark style="color:$primary;">인위성 장애 vs 꾀병(Malingering)</mark>
 
-<table><thead><tr><th width="94">항목</th><th>인위성 장애</th><th>꾀병</th></tr></thead><tbody><tr><td>행동</td><td>확인된 기만과 함께 증상·징후를 위조 또는 유발</td><td>증상·장애를 의도적으로 과장 또는 가장</td></tr><tr><td>외적 보상</td><td>명백한 외적 보상이 없어도 지속</td><td>경제적 보상, 병역·업무 회피, 약물 획득, 형사책임 회피 등</td></tr><tr><td>분류</td><td>DSM-5-TR 정신장애</td><td>정신장애 진단이 아니며 임상적 관심의 대상이 될 수 있는 상태</td></tr><tr><td>접근</td><td>안전 확보, 객관적 기록 통합, 비대립적 다학제 접근</td><td>의학적 질환을 먼저 평가한 뒤 객관적 기능·맥락·법적 문제를 구분</td></tr></tbody></table>
+<table><thead><tr><th width="94">항목</th><th>인위성 장애</th><th>꾀병</th></tr></thead><tbody><tr><td><mark style="background-color:red;"><strong>행동</strong></mark></td><td>확인된 기만과 함께 증상·징후를 위조 또는 유발</td><td>증상·장애를 의도적으로 과장 또는 가장</td></tr><tr><td><mark style="background-color:red;"><strong>외적 보상</strong></mark></td><td>명백한 외적 보상이 없어도 지속</td><td>경제적 보상, 병역·업무 회피, 약물 획득, 형사책임 회피 등</td></tr><tr><td><mark style="background-color:red;"><strong>분류</strong></mark></td><td>DSM-5-TR 정신장애</td><td>정신장애 진단이 아니며 임상적 관심의 대상이 될 수 있는 상태</td></tr><tr><td><mark style="background-color:red;"><strong>접근</strong></mark></td><td>안전 확보, 객관적 기록 통합, 비대립적 다학제 접근</td><td>의학적 질환을 먼저 평가한 뒤 객관적 기능·맥락·법적 문제를 구분</td></tr></tbody></table>
 
 ### <mark style="color:orange;">기타 명시된/명시되지 않은 신체증상 및 관련 장애 (Other Specified and Unspecified Somatic Symptom and Related Disorders)</mark>
 
@@ -366,7 +375,7 @@ D. 이 행위는 망상장애를 비롯한 다른 정신 장애로 더 잘 설�
   * 행동 : 증상과 건강 걱정에 쏟는 시간과 에너지, 그로 인한 일상생활 지장과 집중 곤란
 * 판정 : 공식 중증도 구간은 없으며, 점수가 높을수록 기준 B의 심리·행동 부담이 큰 것으로 해석
   * 독일 정신신체의학과 외래 연구의 병용 절단점 : PHQ-15 또는 SSS-8 ≥9점이면서 SSD-12 ≥23점(민감도 69%, 특이도 70%) <mark style="color:$info;">\[Psychol Med 2020]</mark>
-  * 독일 1차 진료 환자 420명에서 PHQ-15 ≥9점과 SSD-12 ≥23점의 병용 기준으로 38명(9%)이 양성. 양성률이 예상보다 낮아 이 기준은 1차 진료에 지나치게 엄격할 수 있음. 진단 면담을 시행하지 않아 정확도는 확인하지 못함 <mark style="color:$info;">\[Front Psychiatry 2024]</mark>
+  * <mark style="background-color:red;">독일 1차 진료 환자 420명에 같은 병용 기준(PHQ-15 ≥9점, SSD-12 ≥23점)을 적용한 결과 양성은 38명(9%)으로 예상보다 낮았음. 1차 진료에는 지나치게 엄격할 수 있으나, 진단 면담을 시행하지 않아 정확도는 확인되지 않음</mark> <mark style="color:$info;">\[Front Psychiatry 2024]</mark>
   * 한국 정신건강의학과 외래 연구의 단독 절단점 : SSD-12 ≥29점 <mark style="color:$info;">\[Psychiatry Investig 2024]</mark>
   * 절단점의 성능은 연구집단과 진료 환경에 따라 달라질 수 있음. 확진에는 임상 면담으로 반응의 맥락·비례성·기능 손상과 다른 정신질환을 평가
 * 응답 기간을 정하지 않고 신체 증상에 대한 평소의 생각·감정·행동을 묻는 형식. 독일 정신신체 재활 입원군에서 치료 전후 점수의 변화 민감도가 확인됨 <mark style="color:$info;">\[Gen Hosp Psychiatry 2018]</mark>
@@ -378,16 +387,16 @@ D. 이 행위는 망상장애를 비롯한 다른 정신 장애로 더 잘 설�
 
 ### <mark style="color:orange;">감별</mark>
 
-<table data-search="false"><thead><tr><th width="189">감별 질환</th><th>주요 단서</th></tr></thead><tbody><tr><td>갑상선 기능 이상</td><td>피로, 체중 변화, 한열 불내성, 두근거림</td></tr><tr><td>SLE 등 염증성·자가면역 질환</td><td>관절염, 발진, 광과민성, 발열, 객관적 다장기 이상</td></tr><tr><td>다발성 경화증 등 신경계 질환</td><td>객관적 국소 신경학적 결손, 재발-완화 또는 진행성 경과</td></tr><tr><td>부갑상선기능항진증·전해질 이상</td><td>근위부 근력저하, 결석, 변비, 고칼슘혈증 등 임상 단서</td></tr><tr><td>당뇨병</td><td>다음, 다뇨, 체중 감소, 말초신경병증</td></tr><tr><td>체위성 빈맥 증후군(POTS)</td><td>기립 시 어지럼·두근거림·피로·인지 저하가 ≥3개월 지속되고 누우면 호전. 기립 10분 이내 심박수가 누운 자세의 기저치 대비 성인 ≥30 bpm(12~19세 ≥40 bpm) 지속적으로 증가. 유의한 기립성 저혈압과 빈맥의 다른 원인을 배제</td></tr><tr><td>Long COVID</td><td>SARS-CoV-2 감염 후 지속하거나 재발하는 다장기 증상</td></tr><tr><td>ME/CFS</td><td>≥6개월의 기능 저하를 동반한 피로, 활동 후 증상 악화(PEM), 개운하지 않은 수면, 인지 저하 또는 기립불내성. 감염 선행은 필수 요건이 아님</td></tr><tr><td>약물 부작용·다약제</td><td>스타틴 근육통, 항콜린제, β차단제 피로, 약물 금단; 증상 시작과 약물 변경 시점의 관련성</td></tr><tr><td>부신기능저하증</td><td>피로, 식욕 부진, 체중 감소, 복통, 저혈압·저나트륨·고칼륨; 스테로이드 중단력</td></tr><tr><td>빈혈·철결핍</td><td>피로, 운동 시 호흡곤란, 두근거림; CBC·페리틴</td></tr><tr><td>폐쇄성 수면무호흡증</td><td>피로, 두통, 인지 저하; 코골이·무호흡 목격</td></tr><tr><td>고령 신규 발생 증상</td><td>악성종양·다발성 골수종·초기 파킨슨병 등; 연령과 새 증상 자체가 사전확률을 높임</td></tr><tr><td>우울·불안·공황·PTSD</td><td>신체 증상이 두드러질 수 있으므로 핵심 정신증상과 시간 경과를 별도 평가</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="189">감별 질환</th><th>주요 단서</th></tr></thead><tbody><tr><td><mark style="background-color:red;"><strong>갑상선 기능 이상</strong></mark></td><td>피로, 체중 변화, 한열 불내성, 두근거림</td></tr><tr><td><mark style="background-color:red;"><strong>SLE 등 염증성·자가면역 질환</strong></mark></td><td>관절염, 발진, 광과민성, 발열, 객관적 다장기 이상</td></tr><tr><td><mark style="background-color:red;"><strong>다발성 경화증 등 신경계 질환</strong></mark></td><td>객관적 국소 신경학적 결손, 재발-완화 또는 진행성 경과</td></tr><tr><td><mark style="background-color:red;"><strong>부갑상선기능항진증·전해질 이상</strong></mark></td><td>근위부 근력저하, 결석, 변비, 고칼슘혈증 등 임상 단서</td></tr><tr><td><mark style="background-color:red;"><strong>당뇨병</strong></mark></td><td>다음, 다뇨, 체중 감소, 말초신경병증</td></tr><tr><td><mark style="background-color:red;"><strong>기립빈맥증후군(POTS)</strong></mark></td><td>기립 시 어지럼·두근거림·피로·인지 저하가 ≥3개월 지속되고 누우면 호전. 기립 10분 이내 심박수가 누운자세의 기저치 대비 성인 ≥30회/분(12~19세 ≥40회/분) 지속적으로 증가. 유의한 기립성 저혈압과 빈맥의 다른 원인을 배제</td></tr><tr><td><mark style="background-color:red;"><strong>Long COVID</strong></mark></td><td>SARS-CoV-2 감염 후 지속하거나 재발하는 다장기 증상</td></tr><tr><td><mark style="background-color:red;"><strong>ME/CFS</strong></mark></td><td>≥6개월의 기능 저하를 동반한 피로, 활동 후 증상 악화(PEM), 개운하지 않은 수면, 인지 저하 또는 기립불내성. 감염 선행은 필수 요건이 아님</td></tr><tr><td><mark style="background-color:red;"><strong>약물 부작용·다약제</strong></mark></td><td>스타틴 근육통, 항콜린제, β차단제 피로, 약물 금단; 증상 시작과 약물 변경 시점의 관련성</td></tr><tr><td><mark style="background-color:red;"><strong>부신기능저하증</strong></mark></td><td>피로, 식욕 부진, 체중 감소, 복통, 저혈압·저나트륨·고칼륨; 스테로이드 중단력</td></tr><tr><td><mark style="background-color:red;"><strong>빈혈·철결핍</strong></mark></td><td>피로, 운동 시 호흡곤란, 두근거림; CBC·페리틴</td></tr><tr><td><mark style="background-color:red;"><strong>폐쇄성 수면무호흡증</strong></mark></td><td>피로, 두통, 인지 저하; 코골이·무호흡 목격</td></tr><tr><td><mark style="background-color:red;"><strong>고령 신규 발생 증상</strong></mark></td><td>악성종양·다발성 골수종·초기 파킨슨병 등; 연령과 새 증상 자체가 사전확률을 높임</td></tr><tr><td><mark style="background-color:red;"><strong>우울·불안·공황·PTSD</strong></mark></td><td>신체 증상이 두드러질 수 있으므로 핵심 정신증상과 시간 경과를 별도 평가</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">SSD · FNSD · 공황발작 · POTS 비교</mark>
 
-<table><thead><tr><th width="92">항목</th><th>SSD</th><th>FNSD</th><th>공황발작</th><th>POTS</th></tr></thead><tbody><tr><td>핵심</td><td>신체 증상 + 과도한 인지·정서·행동 반응</td><td>운동·감각 증상 + 양성 신경학적 불일치</td><td>갑작스러운 공포·불편과 동반 증상</td><td>만성 기립불내성 + 객관적 심박수 증가</td></tr><tr><td>시간·상황</td><td>증상이 있는 상태가 지속적</td><td>지속·발작·변동 모두 가능</td><td>발작적으로 시작해 수분 이내 최고조</td><td>기립 시 악화, 누우면 호전</td></tr><tr><td>객관적 소견</td><td>신체 질환 소견이 있거나 없을 수 있음</td><td>증상별 양성 진찰소견</td><td>발작 사이 정상일 수 있음</td><td>기립검사에서 진단기준 확인</td></tr><tr><td>주의</td><td>의학적 설명 유무만으로 진단하지 않음</td><td>스트레스 요인은 필수조건 아님</td><td>ACS·부정맥·갑상선질환 등 감별</td><td>탈수·빈혈·약물·부적절 동빈맥 등 배제</td></tr></tbody></table>
+<table><thead><tr><th width="92">항목</th><th>SSD</th><th>FNSD</th><th>공황발작</th><th>POTS</th></tr></thead><tbody><tr><td><mark style="background-color:red;"><strong>핵심</strong></mark></td><td>신체 증상 + 과도한 인지·정서·행동 반응</td><td>운동·감각 증상 + 양성 신경학적 불일치</td><td>갑작스러운 공포·불편과 동반 증상</td><td>만성 기립불내성 + 객관적 심박수 증가</td></tr><tr><td><mark style="background-color:red;"><strong>시간·상황</strong></mark></td><td>증상이 있는 상태가 지속적</td><td>지속·발작·변동 모두 가능</td><td>발작적으로 시작해 수분 이내 최고조</td><td>기립 시 악화, 누우면 호전</td></tr><tr><td><mark style="background-color:red;"><strong>객관적 소견</strong></mark></td><td>신체 질환 소견이 있거나 없을 수 있음</td><td>증상별 양성 진찰소견</td><td>발작 사이 정상일 수 있음</td><td>기립검사에서 진단기준 확인</td></tr><tr><td><mark style="background-color:red;"><strong>주의</strong></mark></td><td>의학적 설명 유무만으로 진단하지 않음</td><td>스트레스 요인은 필수조건 아님</td><td>ACS·부정맥·갑상선질환 등 감별</td><td>탈수·빈혈·약물·부적절 동빈맥 등 배제</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">Bedside 감별 포인트</mark>
 
 * **공황발작과 POTS** : 공황발작은 자세와 무관하게 발생할 수 있고 수분 이내 최고조에 도달하는 공포·불편이 핵심. POTS는 만성 기립불내성과 기준에 맞는 심박수 증가를 확인
-* **FNSD vs SSD** : FNSD는 Hoover 징후 등 증상별 양성 신경학적 소견으로 진단하며, SSD는 신체 증상에 대한 과도한 인지·정서·행동 반응으로 진단함. 두 질환은 공존할 수 있음
+* <mark style="background-color:red;">**FNSD와 SSD**</mark> : FNSD는 Hoover 징후 등 증상별 양성 신경학적 소견으로 진단하며, SSD는 신체 증상에 대한 과도한 인지·정서·행동 반응으로 진단함. 두 질환은 공존할 수 있음
 * **SSD와 공황발작** : SSD는 증상이 있는 상태와 관련 반응이 지속적이며, 공황발작은 발작적으로 시작해 수분 이내 최고조에 도달
 * **동반 질환 평가** : SSD와 공황장애 또는 POTS가 함께 있을 수 있으므로 각각의 단서와 진단 기준을 확인
 
@@ -430,15 +439,15 @@ flowchart TD
     F --> X["새 변화·약물 안전성·기능 재평가"]
 
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef question fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#ffdddd,stroke:#d32f2f,stroke-width:2px
-    classDef evaluation fill:#f1f8e9,stroke:#9ccc65
-    classDef treatment fill:#e3f2fd,stroke:#64b5f6
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef care fill:#e3f2ff,stroke:#2196f3
     class S start
-    class R,U,Q,C question
+    class R,U,Q,C decision
     class E emergency
-    class P,B,D,SSD,IAD,FND,O,RV,X evaluation
-    class T,F treatment
+    class P caution
+    class T,F care
 ```
 
 <p align="center"><strong>신체증상 및 관련 장애 1차 진료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : DSM-5-TR (APA, 2022); Kurlansik SL, Maffei MS. Am Fam Physician 2016; Henningsen P, et al. Lancet 2007; AAN 2026)</mark></em></p>
@@ -453,19 +462,19 @@ flowchart TD
 
 ### <mark style="color:orange;">치료 방침</mark>
 
-* 공감 및 지지 : 검사로 원인이 확인되지 않는다고 해서 모두 정신적 문제인 것은 아님
+* 공감 및 지지 : <mark style="background-color:red;">검사로 원인이 확인되지 않았다고 해서 정신적 문제로 단정하지 않음</mark>
   * 환자의 괴로움을 인정하고 라포(rapport) 또는 치료적 제휴 관계를 형성
 * 진료 조정 : 한 명의 주치의를 중심으로 기존 기록과 검사를 통합하고 필요한 전문의뢰를 조율
 * 계획된 방문 : 중증도와 치료 단계에 따라 방문 간격을 개별화
   * 안정기에는 4\~6주 간격을 고려하되 새 Red Flag는 예정일을 기다리지 않음
 * 다른 신체 및 정신적 질환을 평가하고 치료
 * 기능 회복 중심 목표 설정 : 증상 제거가 아닌 "일·가정·여가의 복귀"를 치료 목표로 함
-* 불필요한 검사와 치료를 하지 않도록 주의. 불필요한 약물 사용도 서서히 중단
+* <mark style="background-color:red;">불필요한 검사와 치료를 피하고, 불필요한 약물은 환자와 합의하여 서서히 중단</mark>
 * 환자가 언급한 증상 변화와 심리사회적 단서를 추적 진료에서 다시 확인
 * 심리치료 : 인지행동치료가 가장 잘 연구된 치료이며, 필요에 따라 마음챙김 기반 치료·가족 개입 등을 고려
   * 신체형장애·MUS에서 통상 진료 또는 대기군 대비 CBT의 신체 증상 감소 효과는 작았음 <mark style="color:$info;">\[Cochrane 2014]</mark>
 * iCBT(internet-based CBT) : 대면치료 접근이 어려울 때 고려할 수 있으나 검증된 한국어 프로그램의 가용성을 확인
-* 필요시 의뢰 또는 다른 분야(특히 정신과)와 협력
+* 필요시 의뢰 또는 다른 분야(특히 <mark style="background-color:red;">정신건강의학과</mark>)와 협력
 
 #### <mark style="color:$primary;">진단 설명의 기술 (Explanation & Framing)</mark>
 
@@ -491,7 +500,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">환자 유형별 접근</mark>
 
-<table><thead><tr><th width="170">진료 양상</th><th width="170">특징</th><th>핵심 대응 전략</th></tr></thead><tbody><tr><td>의료 이용이 잦은 경우</td><td>잦은 방문·응급실 이용·중복 검사</td><td>주치의가 기록을 통합하고 계획 방문과 응급 안전망을 합의; 검사 필요성을 공유의사결정</td></tr><tr><td>반복 확인을 구하는 경우</td><td>"진짜 이상 없는 거 맞죠?" 반복 질문</td><td>정상 결과의 의미와 남은 불확실성을 구조화해 설명하고, 다음 평가 기준을 반복 확인</td></tr><tr><td>진료 회피가 있는 경우</td><td>질병 불안 때문에 필요한 진료도 회피</td><td>치료적 제휴를 우선하고 필요한 평가를 단계적으로 진행</td></tr><tr><td>재앙화·회피가 두드러진 경우</td><td>증상을 최악으로 해석하고 활동을 줄임</td><td>CBT 등 심리치료와 단계적 기능 회복; 임상적으로 유의한 동반 우울·불안이 있으면 해당 적응증에 따라 약물 고려</td></tr></tbody></table>
+<table><thead><tr><th width="170">진료 양상</th><th width="170">특징</th><th>핵심 대응 전략</th></tr></thead><tbody><tr><td><mark style="background-color:red;"><strong>의료 이용이 잦은 경우</strong></mark></td><td>잦은 방문·응급실 이용·중복 검사</td><td>주치의가 기록을 통합하고 계획 방문과 응급 안전망을 합의; 검사 필요성을 공유의사결정</td></tr><tr><td><mark style="background-color:red;"><strong>반복 확인을 구하는 경우</strong></mark></td><td>"진짜 이상 없는 거 맞죠?" 반복 질문</td><td>정상 결과의 의미와 남은 불확실성을 구조화해 설명하고, 다음 평가 기준을 반복 확인</td></tr><tr><td><mark style="background-color:red;"><strong>진료 회피가 있는 경우</strong></mark></td><td>질병 불안 때문에 필요한 진료도 회피</td><td>치료적 제휴를 우선하고 필요한 평가를 단계적으로 진행</td></tr><tr><td><mark style="background-color:red;"><strong>재앙화·회피가 두드러진 경우</strong></mark></td><td>증상을 최악으로 해석하고 활동을 줄임</td><td>CBT 등 심리치료와 단계적 기능 회복; 임상적으로 유의한 동반 우울·불안이 있으면 해당 적응증에 따라 약물 고려</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">질환별 치료 추가 원칙</mark>
 
@@ -499,7 +508,8 @@ flowchart TD
 
 * 알려진 구조적 신경계 손상만으로 충분히 설명되지 않는, 신경계의 기능·조절 문제임을 비대립적으로 설명
   * 다른 신경계 질환과 공존할 수 있으며, Hoover 징후 등 재현 가능한 양성 소견을 진단 근거로 제시
-* 진찰 소견(예: Hoover 징후 양성)을 환자에게 직접 보여주며 "움직임을 자동으로 조절하는 신경계 기능의 문제"로 설명하면 수용도 향상; "기능성(functional)"이라는 표현이 환자 수용도가 높음
+* <mark style="background-color:red;">진찰 소견(예: Hoover 징후 양성)을 환자에게 직접 보여 주며 "움직임을 자동으로 조절하는 신경계 기능의 문제"로 설명하면 수용도가 높아짐</mark>
+  * <mark style="background-color:red;">"기능성(functional)"이라는 용어가 환자에게 잘 받아들여짐</mark>
 * 기능성 운동 증상 : FND 특화 물리치료·작업치료와 운동 재훈련
   * 대규모 RCT에서 일반 신경계 물리치료 대비 12개월 신체 기능의 우월성은 입증되지 않았으나 증상 개선 자가평가는 더 좋았음 <mark style="color:$info;">\[Lancet Neurol 2024]</mark>
 * 기능성 발작 : 목격자 병력·스마트폰 영상을 활용하고, 가능하면 환자가 경험하는 전형적 발작 유형을 모두 video-EEG로 확인. 유형별로 해석하며 동반 뇌전증·정신질환을 평가
@@ -516,7 +526,9 @@ flowchart TD
 
 * CBT를 우선 고려 (☞ [약물 치료](#drug-treatment))
 * 진료추구형(Care-seeking type) : 주치의가 진료를 조정하고 계획된 방문·검사 기준·응급 안전망을 함께 정함
-* 진료회피형(Care-avoidant type) : 불안이 너무 커서 오히려 병원 방문을 회피, 진단 지연 위험 → 환자와의 신뢰 관계(라포)를 형성하여 필요한 최소한의 검사라도 받게 유도하는 것이 우선 (치료적 제휴 형성) → 단계적 노출 치료 고려
+* 진료회피형(Care-avoidant type) : <mark style="background-color:red;">불안 때문에 필요한 진료도 회피하여 진단이 지연될 위험</mark>
+  * <mark style="background-color:red;">신뢰 관계(치료적 제휴)를 먼저 형성하고, 필요한 최소한의 검사부터 받도록 유도</mark>
+  * <mark style="background-color:red;">단계적 노출 치료 고려</mark>
 
 <mark style="color:cyan;">**인위성 장애(Factitious disorder)**</mark>
 
@@ -535,7 +547,9 @@ flowchart TD
 ### <mark style="color:orange;">적응증에 따른 항우울제 사용</mark>
 
 * 동반 주요우울장애·불안장애 : SSRI 또는 SNRI를 해당 진단의 권고에 따라 고려 (예: escitalopram <mark style="color:blue;">\[</mark>[<mark style="color:blue;">렉사프로</mark>](https://www.health.kr/drug/A11AOOOOO5474)<mark style="color:blue;">]</mark>) (☞ [우울증](027_-depression.md), [불안장애](025_-anxiety-disorder.md))
-* 질병불안장애 : CBT가 우선. 중증 건강불안에는 SSRI를 고려할 수 있음(질병불안장애 적응증 미허가. 약물 근거는 주로 DSM-IV 건강염려증 연구 <mark style="color:$info;">\[Am J Psychiatry 2017]</mark>). 동반 우울·불안장애는 해당 질환의 적응증에 따라 치료
+* 질병불안장애 : CBT가 우선. 중증 건강불안에는 SSRI를 고려할 수 있음
+  * <mark style="background-color:red;">질병불안장애 적응증은 미허가이며, 약물 근거는 주로 DSM-IV 건강염려증 연구에서 나옴</mark> <mark style="color:$info;">\[Am J Psychiatry 2017]</mark>
+  * <mark style="background-color:red;">동반 우울·불안장애는 해당 질환의 적응증에 따라 치료</mark>
 * 통증 우세형 : 먼저 통증 질환을 진단하고 비약물치료를 포함한 질환별 치료 시행
   * duloxetine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">듀로셉톨</mark>](https://www.health.kr/drug/2014063000023)<mark style="color:blue;">]</mark> 또는 TCA는 해당 통증 적응증과 제품별 금기·부작용을 확인한 경우에 고려
   * duloxetine 금기 : 간질환, 중증 신장애(CrCl ＜30 ㎖/분) 또는 투석이 필요한 말기 신질환, 조절되지 않는 고혈압, 조절되지 않는 협우각 녹내장 및 정신질환 치료용 MAOI 관련 병용·휴약기간 금기
@@ -591,8 +605,6 @@ MAOI·linezolid 등 병용 금기와 상세 상호작용 (☞ [항우울제](../
 * F68.1 신체적 또는 심리학적인 증상 또는 불구의 가장이나 고의적 유발\[꾸며낸 장애] Intentional production or feigning of symptoms or disabilities, either physical or psychological \[factitious disorder]
 * Z76.5 꾀병자\[의식적 모방] Malingerer \[conscious simulation]
 
-* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
-
 ***
 
 ## <mark style="color:purple;">처방례</mark>
@@ -601,7 +613,7 @@ MAOI·linezolid 등 병용 금기와 상세 상호작용 (☞ [항우울제](../
 아래는 동반 질환의 처방례임. 해당 품목의 허가사항·금기·상호작용을 확인하여 적용
 {% endhint %}
 
-> **처방례 1.** 주요우울장애 또는 범불안장애가 동반된 경우
+> <mark style="background-color:red;">**처방례 1. 주요우울장애 또는 범불안장애가 동반된 경우**</mark>
 >
 > ```
 > 렉사프로정 10 ㎎/T  1T  qd  조식 후
@@ -616,12 +628,14 @@ MAOI·linezolid 등 병용 금기와 상세 상호작용 (☞ [항우울제](../
 >
 > 약제 정보: [렉사프로정 10 ㎎](https://www.health.kr/drug/A11AOOOOO5474) · [렉사프로정 5 ㎎](https://www.health.kr/drug/A11AOOOOO5475)
 
-> **처방례 2.** 섬유근육통 또는 NSAID 반응이 불충분한 골관절염 통증이 동반된 경우
+> <mark style="background-color:red;">**처방례 2. 섬유근육통 또는 NSAID 반응이 불충분한 골관절염 통증이 동반된 경우**</mark>
 >
 > ```
 > 듀로셉톨캡슐 30 ㎎/C  1C  qd  1주
 > 이후 듀로셉톨캡슐 60 ㎎/C  1C  qd
-> ※ 주요우울장애·범불안장애·당뇨병성 말초신경병증성 통증은 통상 60 ㎎ qd로 시작. 주요우울장애·범불안장애는 일부 환자에서 30 ㎎ qd를 1주 투여한 뒤 증량. 당뇨병성 말초신경병증성 통증에서는 내약성 우려 또는 신장애가 있으면 저용량 시작을 고려
+> ※ 주요우울장애·범불안장애·당뇨병성 말초신경병증성 통증은 통상 60 ㎎ qd로 시작
+>   - 주요우울장애·범불안장애 : 일부 환자에서 30 ㎎ qd를 1주 투여한 뒤 증량
+>   - 당뇨병성 말초신경병증성 통증 : 내약성 우려 또는 신장애가 있으면 저용량 시작을 고려
 > ※ 식사와 관계없이 복용 가능; 구역이 있으면 식후 복용 고려
 > ※ 장용캡슐은 통째로 삼키며 씹거나 부수거나 열어 과립을 흩어 복용하지 않음
 > ※ 혈압은 시작 전과 치료 중 확인. 섬유근육통·골관절염 통증은 통상 60 ㎎/d를 목표로 하며, 이를 초과해도 추가 이득이 입증되지 않음
@@ -659,7 +673,7 @@ MAOI·linezolid 등 병용 금기와 상세 상호작용 (☞ [항우울제](../
 > * 심한 초조나 자살사고가 나타나는 경우
 > * 4\~6주 동안 적절히 복용했는데 표적 우울·불안 증상의 호전이 없는 경우
 > * 기분이 지나치게 고양되거나 잠이 전혀 없어지는 경우
-> * 자해·자살에 대한 구체적 계획이 있거나 실행하려는 마음이 뚜렷하거나 스스로 안전을 지키기 어렵다고 느끼면, 혼자 있지 말고 즉시 119에 연락하거나 응급실로 가십시오. 그 밖에 자살에 대한 생각이 들 때도 당일 주치의에게 알리고 자살예방상담전화 109를 이용하십시오.
+> * 자해·자살에 대한 구체적 계획이 있거나 실행하려는 마음이 뚜렷하거나 스스로 안전을 지키기 어렵다고 느끼면, 혼자 있지 말고 즉시 119에 연락하거나 응급실로 가십시오. 그 밖에 자살에 대한 생각이 들 때도 당일 주치의에게 알리고 <mark style="background-color:red;">**자살예방상담전화** [**109**](tel:109)</mark>를 이용하십시오.
 
 ***
 
@@ -691,6 +705,7 @@ MAOI·linezolid 등 병용 금기와 상세 상호작용 (☞ [항우울제](../
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* <mark style="background-color:red;">통계청.</mark> [<mark style="background-color:red;">한국표준질병·사인분류(KCD-9)</mark>](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
@@ -739,4 +754,4 @@ MAOI·linezolid 등 병용 금기와 상세 상호작용 (☞ [항우울제](../
 * 갑자기 한쪽 팔다리에 힘이 빠지거나 말이 어눌해지는 경우, 처음 발생한 경련 - 즉시 119
 * 가슴을 조이는 통증이 계속되거나 숨이 점점 차는 경우 - 즉시 119
 * 열·체중 감소·밤에 땀이 나는 증상이 새로 생긴 경우
-* 자해·자살에 대한 구체적 계획이 있거나 실행하려는 마음이 뚜렷하거나 스스로 안전을 지키기 어렵다고 느끼면, 혼자 있지 말고 즉시 119에 연락하거나 응급실로 가십시오. 그 밖에 자살에 대한 생각이 들 때도 당일 주치의에게 알리고 자살예방상담전화 109를 이용하십시오.
+* 자해·자살에 대한 구체적 계획이 있거나 실행하려는 마음이 뚜렷하거나 스스로 안전을 지키기 어렵다고 느끼면, 혼자 있지 말고 즉시 119에 연락하거나 응급실로 가십시오. 그 밖에 자살에 대한 생각이 들 때도 당일 주치의에게 알리고 <mark style="background-color:red;">**자살예방상담전화** [**109**](tel:109)</mark>를 이용하십시오.
