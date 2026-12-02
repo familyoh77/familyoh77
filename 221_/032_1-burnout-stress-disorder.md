@@ -1,8 +1,6 @@
-# 번아웃 / 스트레스 관련 장애 Burnout and Stress-Related Disorders
+# 번아웃 / 스트레스 관련 장애 Burnout and Stress-related Disorders
 
 ## <mark style="color:green;">일반 사항</mark>
-
-이 장에서는 직업적 번아웃과 적응장애를 다룸
 
 ### <mark style="color:orange;">번아웃(Burnout)</mark>
 
@@ -17,8 +15,7 @@
   * 정신적 거리감·냉소(mental distance / cynicism) : 직무에 대한 부정적·냉소적 태도, 정서적 거리감
   * 효능감 저하(reduced professional efficacy) : 성취감 감소, 업무 효과에 대한 부정적 평가
 * 유병률 : 측정 도구·정의·직종·절단점에 따라 편차가 매우 커 일반 인구의 단일 수치를 제시하기 어려움
-  * <mark style="background-color:red;">의사 대상 체계적 문헌고찰(182개 연구)에서 전체 번아웃 유병률을 보고한 122개 연구의 범위는 0\~80.5%였음</mark> <mark style="color:$info;">\[JAMA 2018]</mark>
-    * <mark style="background-color:red;">전체 번아웃과 하위 척도 판정에 142가지 이상의 서로 다른 정의가 사용됨</mark>
+  * 의사 대상 체계적 문헌고찰(182개 연구)에서 전체 번아웃과 하위 척도 판정에 142가지 이상의 서로 다른 정의가 사용됨. 전체 번아웃을 보고한 122개 연구의 유병률 추정치는 0\~80.5%였으며, 판정 기준과 측정 방법이 달라 하나의 유병률로 요약하기 어려웠음 <mark style="color:$info;">\[JAMA 2018]</mark>
 
 ### <mark style="color:orange;">적응장애(Adjustment Disorder)</mark>
 
@@ -34,7 +31,7 @@
 * 번아웃 : 만성적인 직업 스트레스가 핵심
 * 적응장애 : 직장 상실·위협, 이별·이혼, 질병·사별, 재정적 위기, 이주 등 식별 가능한 스트레스 요인
 
-### <mark style="color:orange;">직업·환경적 요인 (번아웃의 주요 원인)</mark>
+#### <mark style="color:$primary;">직업·환경적 요인 (번아웃의 주요 원인)</mark>
 
 * 아래 요인은 Maslach-Leiter의 6대 직무 영역(업무량, 자율성, 보상, 공동체, 공정성, 가치)과 대응됨
 
@@ -48,7 +45,7 @@
    * 노력-보상 불균형 모델(Effort-Reward Imbalance, ERI) : 투입한 노력에 비해 보상(임금·인정·승진 기회)이 낮은 상황은 번아웃과 연관됨
 6. 고위험 직업군 : 콜센터·고객 응대직, 돌봄 노동자, 교사, 사회복지사, IT 개발자, 의료인
 
-### <mark style="color:orange;">개인적 요인</mark>
+#### <mark style="color:$primary;">개인적 요인</mark>
 
 * 완벽주의, 과도한 자기 요구, 낮은 자기효능감
 * 부적절한 대처 전략(회피, 반추)
@@ -56,7 +53,7 @@
 
 ## <mark style="color:green;">임상 양상</mark>
 
-### <mark style="color:orange;">정서·인지 증상</mark>
+#### <mark style="color:$primary;">정서·인지 증상</mark>
 
 * 지속적인 피로감, 탈진, 무기력감
 * 냉소, 무관심, 직무 의욕 상실
@@ -64,13 +61,13 @@
 * 좌절감, 무력감, 직업적 성취감 감소
 * 불안, 과민성, 기분 저하
 
-### <mark style="color:orange;">신체 증상</mark>
+#### <mark style="color:$primary;">신체 증상</mark>
 
 * 수면 장애(불면 또는 과수면), 피로 회복 불량
 * 두통, 근육 긴장·통증, 위장 증상(복통, 소화불량)
 * 심계항진 등 자율신경 증상
 
-### <mark style="color:orange;">행동 증상</mark>
+#### <mark style="color:$primary;">행동 증상</mark>
 
 * 직무 회피, 잦은 지각·결근, 업무 효율 저하
 * 프레젠티즘(Presenteeism) : 질병이나 소진 상태에서도 결근하지 않고 출근하는 행동, 그리고 그로 인해 집중력·업무 기능이 현저히 떨어진 채 근무하는 상태
@@ -78,40 +75,40 @@
 * 사회적 위축, 대인 관계 어려움
 * 알코올·카페인 섭취 증가, 진정제·수면제 사용 증가, 흡연 증가
 
-### <mark style="color:orange;">번아웃 아형 (Burnout Subtypes)</mark>
+### <mark style="color:orange;">번아웃의 양상</mark>
 
 <table><thead><tr><th width="172">아형</th><th>핵심 특징</th><th>임상 단서</th></tr></thead><tbody><tr><td><strong>과부하형</strong><br>(Frenetic)</td><td>과도한 업무·헌신; 한계를 무시하고 밀어붙임 [overload]</td><td>"더 하면 된다" "조금만 더 버티면"</td></tr><tr><td><strong>무자극형</strong><br>(Under-challenged)</td><td>단조롭고 성장 없는 업무; 지루함·냉소 주도 [lack of development]</td><td>"이 일이 의미 없다" "능력 낭비 같다"</td></tr><tr><td><strong>방치형</strong><br>(Worn-out)</td><td>무력감·포기; 노력 자체를 포기한 상태 [neglect]</td><td>"어차피 안 된다" "해봤자 달라지는 게 없다"</td></tr></tbody></table>
 
-> _<mark style="color:$info;">Montero-Marín(2009)이 제안한 탐색적 분류로, ICD-11 공식 분류가 아니며 아형별 개입의 효과는 검증되지 않음. 면담 시 환자의 소진 양상을 이해하는 참고틀로 활용</mark>_
+> _Montero-Marín 등이 제안한 탐색적 분류로, 면담에서 환자의 업무 반응과 소진 양상을 이해하는 데 참고함. 아형에 따라 치료를 달리했을 때의 효과는 확립되지 않음._
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
 * <mark style="background-color:red;">현재 자살 의도·구체적 계획, 계획과 관련된 자살 수단에 대한 접근, 최근 자살 시도 또는 준비 행동</mark>
-* 약물·알코올 과량복용  `약물·알코올 중독`
+* 약물·알코올 과량복용 `약물·알코올 중독`
 * 자살사고가 확인되었으나 임박 위험을 배제할 수 없거나 안전계획·지지체계를 확보할 수 없는 경우
 * 특정 대상(동료·상사 등)에 대한 위해 의도 또는 계획
-* 환청·망상·심한 와해 행동, 조증 또는 심한 초조로 자신이나 타인에게 위해 가능성  `급성 정신증` `조증`
-* 알코올·진정제 중단 후 경련·의식 변화·환각 또는 심한 진전과 자율신경 항진  `알코올·진정제 금단`
+* 환청·망상·심한 와해 행동, 조증 또는 심한 초조로 자신이나 타인에게 위해 가능성 `급성 정신증` `조증`
+* 알코올·진정제 중단 후 경련·의식 변화·환각 또는 심한 진전과 자율신경 항진 `알코올·진정제 금단`
 * 심한 자기 방임, 탈수·영양 결핍으로 기본적인 안전 유지 불가
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* 자살사고가 있으나 현재 의도·구체적 계획·관련 수단 접근성·최근 시도나 준비 행동이 없고 안전 확보가 가능한 경우 **(당일)**
-* 주요우울장애·양극성장애·물질사용장애가 의심되고 <mark style="background-color:red;">기능 저하가 심한 경우</mark>
+* **(당일)** 자살사고가 있으나 현재 의도·구체적 계획·관련 수단 접근성·최근 시도나 준비 행동이 없고 안전 확보가 가능한 경우
+* **(당일)** 항우울제 시작·증량 후 새로 생기거나 악화된 자살사고, 초조·정좌불능 또는 조증·경조증 증상 `SSRI 활성화 증후군` `양극성 전환`
+* **(당일)** 알코올·진정제 중단 후 새로 생긴 손 떨림 `알코올·진정제 금단`
+* 주요우울장애·양극성장애·물질사용장애가 의심되고 <mark style="background-color:red;">기능 저하가 심함</mark>
 * 직장·가정생활을 거의 수행할 수 없거나 알코올·수면제 사용이 빠르게 증가하는 경우
-* 항우울제 시작·증량 후 새로 생기거나 악화된 자살사고, 초조·정좌불능 또는 조증·경조증 증상 **(당일)**  `SSRI 활성화 증후군` `양극성 전환`
-* 알코올·진정제 중단 후 새로 생긴 손 떨림 **(당일)**  `알코올·진정제 금단`
-* 피로에 의도하지 않은 체중 감소·발열·야간 발한 동반  <mark style="background-color:red;">`악성 종양`</mark> `만성 감염`
+* 피로에 의도하지 않은 체중 감소·발열·야간 발한 동반 <mark style="background-color:red;">`악성 종양`</mark> `만성 감염`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 증상이 지속·악화되거나 수면·업무·가정생활에 유의한 지장을 주는 경우  `적응장애` `우울장애`
+* 증상이 지속·악화되거나 수면·업무·가정생활에 유의한 지장을 주는 경우 `적응장애` `우울장애`
 * 반복적인 직업 관련 병가, 기능 회복 지연 또는 복직 후 재악화
 * 직장 내 괴롭힘 경험(현재 안전 위협이 없을 때)
-* 극도로 위협적이거나 참혹한 사건 노출 후 사건이 지금 다시 일어나는 듯한 재경험, 회피 및 지속되는 위협감  `PTSD` `CPTSD`
-* 피로에 활동 후 증상 악화·기립불내성·인지 변화 동반  `Long COVID` `ME/CFS`
+* 극도로 위협적이거나 참혹한 사건 노출 후 사건이 지금 다시 일어나는 듯한 재경험, 회피 및 지속되는 위협감 `PTSD` `CPTSD`
+* 피로에 활동 후 증상 악화·기립불내성·인지 변화 동반 `Long COVID` `ME/CFS`
 
 {% hint style="warning" %}
 자살사고가 확인되면 위험도 평가(현재 의도·계획·관련 수단 접근성·최근 시도나 준비 행동·안전 확보 가능성)는 항상 당일 시행하며, 뒤로 미루지 않음. 외래 관리가 가능하면 안전계획을 세우고 수일 내 재접촉 및 전문 진료 연계를 진행. 새로 조증이 의심되면 당일 긴급 전문 평가
@@ -124,7 +121,7 @@
   2. 일에 대해 냉소적이거나 의미 없다고 느끼십니까? \[냉소(cynicism)·정신적 거리감]
   3. 예전에 비해 업무 능력이 떨어졌다고 느끼십니까? \[효능감(efficacy) 저하]
   * ICD-11 번아웃의 3가지 차원을 각각 확인하는 임상 질문이며, 양성 문항 수로 번아웃을 진단하거나 중증도를 판정하지 않음. 직업적 맥락·지속 기간·기능 저하와 동반 질환을 추가 평가
-  * 퇴근 후에도 업무 관련 사고가 지속되는지, 업무로부터 심리적으로 단절(psychological detachment)할 수 있는지 함께 확인
+* 퇴근 후에도 업무 관련 사고가 지속되는지, 업무로부터 심리적으로 단절(psychological detachment)할 수 있는지 함께 확인
 
 ### <mark style="color:orange;">선별검사</mark>
 
@@ -132,7 +129,9 @@
 WHO는 고용 중 선별 프로그램의 잠재적 이득이 위해보다 큰지 불분명하다고 보아, 찬성·반대 어느 쪽 권고도 하지 않음. 아래 도구는 개별 진료에서 면담을 보조하는 용도로 사용
 {% endhint %}
 
-#### <mark style="color:$primary;">Maslach Burnout Inventory (MBI)</mark>
+#### <mark style="color:$primary;">번아웃 평가도구</mark>
+
+##### <mark style="color:cyan;">Maslach Burnout Inventory (MBI)</mark>
 
 * 널리 사용되는 [유료 평가도구](https://www.mindgarden.com/maslach-burnout-inventory-mbi/685-mbi-manual.html?search_query=Maslach+Burnout+Inventory+MBI\&results=40)이며 판본에 따라 문항과 소척도가 다름
   * MBI-HSS(22항목) : 정서적 소진(EE), 비인격화(DP), 개인적 성취감(PA)
@@ -143,16 +142,22 @@ WHO는 고용 중 선별 프로그램의 잠재적 이득이 위해보다 큰지
   * 비인격화(depersonalization)는 정신과의 이인증(해리 증상)이 아니라 서비스 대상자를 사무적·냉소적으로 대하는 태도를 의미함
   * 개인적 성취감(PA, MBI-HSS)과 직업적 효능감(MBI-GS)은 각 판본의 다른 소척도와 채점 방향이 반대로, 점수가 낮을수록 번아웃을 시사함
 
-#### <mark style="color:$primary;">번아웃 단일 문항 선별 (Single-item Burnout Measure)</mark>
+##### <mark style="color:cyan;">번아웃 단일 문항 선별 (Single-item Burnout Measure)</mark>
 
 * 본인이 생각하는 번아웃의 정의를 바탕으로 현재 상태를 5단계로 답하는 자기보고 문항 <mark style="color:$info;">\[Stress Health 2004; JGIM 2015; Psychiatry Investig 2023]</mark>
-* 문항과 응답 보기 : [한국어판 SIBM 보충표 1](https://www.psychiatryinvestigation.org/upload/pdf/pi-2022-0339.pdf#page=9) 참조
+* 문항의 취지 : 본인이 생각하는 번아웃의 의미에 비추어 현재 자신의 상태를 평가함
+* 응답 및 점수 : 번아웃 정도를 나타내는 아래 다섯 문장 중 현재 자신의 상태를 가장 잘 설명하는 문장 하나를 선택함. 선택한 보기의 번호가 곧 점수임(1\~5점) (☞ [한국어판 SIBM 보충표 1](https://www.psychiatryinvestigation.org/upload/pdf/pi-2022-0339.pdf#page=9))
+  1. 일에 만족하며 번아웃 증상을 느끼지 않음
+  2. 때때로 스트레스를 받거나 기운이 떨어지지만 번아웃으로 느끼지는 않음
+  3. 신체적·정서적 소진 등 번아웃 증상을 하나 이상 뚜렷하게 느낌
+  4. 번아웃 증상이 계속되고 직장에서 겪는 좌절을 자주 떠올림
+  5. 소진이 심해 일을 계속할 수 있을지 걱정하며, 변화나 도움이 필요하다고 느낌
 * 판정 : 연구에서는 흔히 ≥3점을 "번아웃 증상 있음"으로 분류함. 확립된 임상 진단 절단점은 없음
   * 한국어판 타당화 연구의 분석 표본은 국내 남성 공중보건의사 294명으로, 다른 직종이나 집단에 대한 일반화에 한계가 있음
 * 선별 양성은 추가 면담의 출발점으로 사용. <mark style="background-color:red;">주로 정서적 소진을 반영하므로 냉소·직업적 효능감 저하는 면담으로 별도 확인</mark>
-* <mark style="background-color:red;">MBI 정서적 소진 소척도와의 상관이 보고됨 - 단일 문항과 비교</mark> <mark style="color:$info;">\[JGIM 2015]</mark>, <mark style="background-color:red;">소척도 전체와 비교</mark> <mark style="color:$info;">\[Stress Health 2004]</mark>
+* 번아웃 단일 문항 점수는 MBI 정서적 소진 소척도의 단일 문항 점수<mark style="color:$info;">\[JGIM 2015]</mark> 및 소척도 전체 점수<mark style="color:$info;">\[Stress Health 2004]</mark>와 각각 상관관계를 보였음
 
-#### <mark style="color:$primary;">한국어판 척도</mark>
+##### <mark style="color:cyan;">기타 한국어판 척도</mark>
 
 * [한국어판 코펜하겐 소진척도(K-CBI)](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002826910) : 개인적·업무 관련·클라이언트 관련 소진의 세 영역을 평가 <mark style="color:$info;">\[Work Stress 2005; 사회복지정책과실천 2022]</mark>
 * [한국판 올덴버그 소진척도(K-OLBI)](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002932065) : 탈진(exhaustion)과 일로부터의 이탈(disengagement) 2요인 16문항 <mark style="color:$info;">\[인문사회21 2023]</mark>. 긍정문·부정문이 각 8문항으로 역채점이 필요하며, 다양한 직종에서 사용 가능
@@ -171,7 +176,9 @@ WHO는 고용 중 선별 프로그램의 잠재적 이득이 위해보다 큰지
 
 ### <mark style="color:orange;">진단 기준 및 기술 요건</mark>
 
-#### <mark style="color:$primary;">번아웃 - ICD-11 기술 요건</mark> <mark style="color:$info;">\[ICD-11 QD85]</mark>
+#### <mark style="color:$primary;">번아웃</mark>
+
+##### <mark style="color:cyan;">ICD-11 정의와 세 가지 차원</mark>
 
 1. 에너지 고갈 또는 탈진감
 2. 직무에 대한 정신적 거리감, 또는 직무 관련 부정적·냉소적 감정
@@ -180,27 +187,22 @@ WHO는 고용 중 선별 프로그램의 잠재적 이득이 위해보다 큰지
 * 정의상 직업적 맥락에 한정됨. 우울감·무쾌감·기능 저하가 직업 외 영역(가정·취미·대인관계)에서도 지속되면 번아웃의 단순한 확산으로 설명하지 말고 주요우울장애·불안장애·수면장애 등 별도 질환을 평가
 * 독립 질환이 아니며 검사실 검사나 생체표지로 진단하지 않음. 만성 스트레스와 HPA(시상하부-뇌하수체-부신)축·자율신경계·면역계 변화의 연관성이 연구되고 있으나, 번아웃의 진단이나 단계 판정에 쓸 수 있는 생체표지는 확립되지 않음
 
-#### <mark style="color:$primary;">적응장애</mark> <mark style="color:$info;">\[DSM-5-TR / ICD-11 6B43]</mark>
+#### <mark style="color:$primary;">적응장애</mark>
 
-<mark style="color:cyan;">**DSM-5-TR 핵심 기준**</mark>
+##### <mark style="color:cyan;">DSM-5-TR 핵심 기준</mark>
 
-A. 식별 가능한 스트레스 요인 발생 후 3개월 이내 감정적·행동적 증상 발생
-
-B. 임상적으로 중요한 고통 또는 기능 장애 (다음 중 하나 이상)
-
-　1. 스트레스 요인의 강도·심각도에 비해 과도한 고통(외부 맥락과 문화적 요인을 고려)\
-　2. 사회·직업 기능의 유의한 손상
-
-C. 다른 정신 질환 진단 기준을 충족하지 않으며, 기존 정신질환의 단순한 악화가 아님
-
-D. 증상이 정상적인 사별 반응 또는 지속성 애도장애로 더 잘 설명되지 않음
-
-E. 스트레스 요인 또는 그 결과가 종료된 뒤 증상이 추가로 6개월을 초과하여 지속되지 않음
+* A. 식별 가능한 스트레스 요인 발생 후 3개월 이내 감정적·행동적 증상 발생
+* B. 임상적으로 중요한 고통 또는 기능 장애 (다음 중 하나 이상)
+  1. 스트레스 요인의 강도·심각도에 비해 과도한 고통(외부 맥락과 문화적 요인을 고려)
+  2. 사회·직업 기능의 유의한 손상
+* C. 다른 정신 질환 진단 기준을 충족하지 않으며, 기존 정신질환의 단순한 악화가 아님
+* D. 증상이 정상적인 사별 반응 또는 지속성 애도장애로 더 잘 설명되지 않음
+* E. 스트레스 요인 또는 그 결과가 종료된 뒤 증상이 추가로 6개월을 초과하여 지속되지 않음
 
 > _<mark style="color:$info;">스트레스 요인이나 그 결과가 계속되면 증상도 6개월을 넘어 지속될 수 있음.</mark>_\
-> _<mark style="color:$info;">스트레스 요인과 그 결과가 모두 끝난 뒤에도 증상이 6개월을 초과하여 지속되거나 증상 양상이 달라지면 주요우울장애, 범불안장애 등에 대한 진단 재검토</mark>_
+> _<mark style="color:$info;">스트레스 요인과 그 결과가 모두 끝난 뒤에도 증상이 6개월을 초과하여 지속되거나 증상 양상이 달라지면 주요우울장애, 범불안장애 등에 대한 진단 재검토.</mark>_
 
-<mark style="color:cyan;">**DSM-5-TR 임상 명세자**</mark>
+**DSM-5-TR 임상 명세자**
 
 * 우울 기분 동반(with depressed mood)
 * 불안 동반(with anxiety)
@@ -210,7 +212,7 @@ E. 스트레스 요인 또는 그 결과가 종료된 뒤 증상이 추가로 6�
 * 명시되지 않는 형태(unspecified)
 * 기간 명세 : 급성(6개월 미만) / 지속성(6개월 이상)
 
-<mark style="color:cyan;">**ICD-11 핵심 특징**</mark>
+##### <mark style="color:cyan;">ICD-11 핵심 특징</mark>
 
 * 식별 가능한 심리사회적 스트레스 요인에 노출된 뒤 증상 발생
 * 스트레스 요인이나 그 결과에 대한 과도한 집착·반추(preoccupation)
@@ -227,12 +229,10 @@ E. 스트레스 요인 또는 그 결과가 종료된 뒤 증상이 추가로 6�
 * 번아웃과 우울증 감별 시 참고 사항
   * 직장에서 벗어났을 때 증상이 호전되는지는 감별의 참고사항일 뿐, 이 반응만으로 번아웃과 우울장애를 구분할 수 없음
   * 심하게 소진되면 운동·취미 등 회복 행동을 시작하기 어려울 수 있으므로 이를 의지 부족으로 단정하지 않음
-*   도덕적 상해(Moral Injury) 탐색 - 의료직·교직·공직 종사자에서 핵심 확인 사항
-
-    * "조직의 방침이나 시스템 때문에 자신의 가치관에 어긋나는 행동을 해야 한다고 느끼십니까?"
-    * "환자(또는 학생·민원인)를 위해 최선을 다하지 못하는 상황이 반복됩니까?"
-
-    → 이러한 질문은 환자가 경험한 가치 충돌을 구체화하고 라포 형성에 도움이 될 수 있음. 도덕적 상해·도덕적 고뇌와 번아웃은 연관될 수 있으나 동일한 개념은 아니며, 조직·업무 환경 요인을 함께 평가
+* 도덕적 상해(Moral Injury) 탐색 - 의료직·교직·공직 종사자에서 핵심 확인 사항
+  * "조직의 방침이나 시스템 때문에 자신의 가치관에 어긋나는 행동을 해야 한다고 느끼십니까?"
+  * "환자(또는 학생·민원인)를 위해 최선을 다하지 못하는 상황이 반복됩니까?"
+  * → 이러한 질문은 환자가 경험한 가치 충돌을 구체화하고 라포 형성에 도움이 될 수 있음. 도덕적 상해·도덕적 고뇌와 번아웃은 연관될 수 있으나 동일한 개념은 아니며, 조직·업무 환경 요인을 함께 평가
 
 ### <mark style="color:orange;">의학적·정신과적 감별</mark>
 
@@ -254,23 +254,22 @@ E. 스트레스 요인 또는 그 결과가 종료된 뒤 증상이 추가로 6�
 ```mermaid
 flowchart TD
     A["번아웃·적응장애 의심"] --> B["Red Flags의 즉각 조치 항목에 해당?"]
-    B -- "예" --> E["안전 확보·즉시 응급 평가 및 이송"]
+    B -- "예" --> E["안전 확보·<br/>즉시 응급 평가 및 이송"]
     B -- "아니요" --> C["자살사고?"]
-    C -- "예" --> C2["<u>당일 자살 위험 평가</u><br/>• 현재 의도·구체적 계획·수단 접근성<br/>• 최근 시도·준비 행동·안전 유지 가능성"]
+    C -- "예" --> C2["<u>당일 자살 위험 평가</u><br/>• 현재 의도·구체적 계획·<br/>수단 접근성<br/>• 최근 시도·준비 행동·<br/>안전 유지 가능성"]
     C2 --> Q["임박 위험 또는 안전 확보 불가?"]
-    Q -- "예" --> E2["혼자 두지 않고 즉시 응급 평가 및 이송"]
-    Q -- "아니요" --> S["안전계획·수단 제한·지지체계·수일 내 재접촉"]
-    C -- "아니요" --> D["직업·생활 스트레스·기능·동반 질환 평가"]
+    Q -- "예" --> E2["혼자 두지 않고 즉시 <br/>응급 평가 및 이송"]
+    Q -- "아니요" --> S["안전계획·수단 제한·<br/>지지체계·수일 내 재접촉"]
+    C -- "아니요" --> D["직업·생활 스트레스·기능·<br/>동반 질환 평가"]
     S --> D
-    D --> F["별도 치료가 필요한 동반 질환?"]
-    F -- "예" --> T["해당 질환의 치료와 스트레스 요인 조정"]
-    F -- "아니요" --> G["스트레스 요인 조정과 심리사회적 지원"]
+    D --> F["별도 치료가 필요한 <br/>동반 질환?"]
+    F -- "예" --> T["해당 질환의 치료와 <br/>스트레스 요인 조정"]
+    F -- "아니요" --> G["스트레스 요인 조정과 <br/>심리사회적 지원"]
     T --> H["증상·기능·안전 재평가"]
     G --> H
-    H --> R["증상이 호전되고 안전한 일상·업무 참여 가능?"]
-    R -- "예" --> W["일상 회복·재발 대처<br/>• 해당 시 안전한 업무 유지 또는 복직 계획"]
-    R -- "아니요" --> I["진단·치료·업무 조정 재검토와 전문 의뢰"]
-
+    H --> R["증상이 호전되고 안전한 <br/>일상·업무 참여 가능?"]
+    R -- "예" --> W["일상 회복·재발 대처<br/>• 해당 시 안전한 업무 유지 <br/>또는 복직 계획"]
+    R -- "아니요" --> I["진단·치료·<br/>업무 조정 재검토와 <br/>전문 의뢰"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
     classDef caution fill:#fdebd0,stroke:#e67e22
@@ -301,7 +300,7 @@ flowchart TD
 * 자살사고가 확인된 환자에게 약물을 처방할 때는 소량·단기로 처방하여 치명적 수단 접근을 제한
 * 회복 목표는 증상 감소뿐 아니라 기능 회복, 안전한 업무 참여와 재발 예방을 포함하여 환자와 함께 설정
 
-#### <mark style="color:$primary;">번아웃/적응장애 - 1차 진료 단계적 접근 안</mark>
+#### <mark style="color:$primary;">번아웃/적응장애 - 일차진료 단계적 접근 안</mark>
 
 * 다음은 치료 단계 예시로 확립된 표준 프로토콜이 아니며, 임상 상황에 따라 조정이 필요함
 
@@ -318,19 +317,19 @@ flowchart TD
 * 문제 해결 치료(PST, Problem-Solving Therapy) : 조정 가능한 스트레스 요인과 대처 방안을 구조화하는 데 활용. WHO 권고 대상 개입에 포함되나(조건부·매우 낮은 확실성) 번아웃·적응장애에 대한 질환 특이적 근거는 제한적
 * 수용-전념 치료(ACT) : 가치와 심리적 유연성을 다루는 선택지이나 번아웃 특이적 근거는 제한적
 * 특정 심리치료가 다른 기법보다 일관되게 우월하다고 확립되지 않았으므로 환자 선호·접근성·동반 질환과 치료자 숙련도를 고려해 선택
-* 1차 진료에서의 단시간 지지적 면담 : 짧은 진료 시간 안에 심리사회적 문제를 다루도록 고안된 BATHE 기법(Stuart & Lieberman)을 활용할 수 있음
+* 가치관 면담 : 성과와 자기 가치를 과도하게 동일시하는지 탐색하고, 직업 외 정체성과 회복 목표를 함께 설정
+* 1차 진료에서의 단시간 지지적 면담 : 짧은 진료 시간 안에 심리사회적 문제를 다루도록 고안된 **BATHE** 기법(Stuart & Lieberman)을 활용할 수 있음
   * 전문 심리치료를 대신하지는 않으나 치료적 관계 형성과 의뢰 연결에 도움이 될 수 있음
 
 <table><thead><tr><th width="192">단계</th><th>질문 예시</th></tr></thead><tbody><tr><td><strong>B</strong>ackground (배경)</td><td>"요즘 직장이나 생활에 어떤 일이 있으신가요?"</td></tr><tr><td><strong>A</strong>ffect (감정)</td><td>"그 일에 대해 어떤 기분이 드세요?"</td></tr><tr><td><strong>T</strong>rouble (가장 힘든 점)</td><td>"그 상황에서 가장 힘든 점은 무엇인가요?"</td></tr><tr><td><strong>H</strong>andling (대처)</td><td>"지금은 어떻게 대처하고 계세요?"</td></tr><tr><td><strong>E</strong>mpathy (공감)</td><td>"그런 상황이면 정말 힘드셨겠습니다. 많은 분들이 비슷한 상황에서 이런 증상을 경험합니다."</td></tr></tbody></table>
 
 > _<mark style="color:$info;">BATHE는 환자 만족도 개선이 보고되었으나 번아웃·적응장애 증상 개선에 대한 근거는 제한적임</mark>_
 
-* 가치관 면담 : 성과와 자기 가치를 과도하게 동일시하는지 탐색하고, 직업 외 정체성과 회복 목표를 함께 설정
-
 ### <mark style="color:orange;">생활 습관 중재</mark>
 
 * 가벼운 활동 뒤 증상이 뒤늦게 또는 반복해서 뚜렷하게 악화되면 정해진 목표에 맞춰 활동량을 늘리지 않고, 견딜 수 있는 범위에서 활동을 조절하며 Long COVID·ME/CFS 등 의학적 원인을 평가
-* 그 외에는 신체 상태와 선호에 맞춘 규칙적인 신체활동을 작은 양부터 시작. 활동 목표는 환자의 기능과 동반 질환에 따라 조정
+* 그 외에는 신체 상태와 선호에 맞춘 규칙적인 신체활동을 작은 양부터 시작
+  * 활동 목표는 환자의 기능과 동반 질환에 따라 조정
   * WHO는 정서적 고통이 있는 근로자에게 신체활동을 고려할 수 있다고 제안함(조건부 권고, 근거 확실성 매우 낮음)
 * Micro-break(초단기 휴식) : 업무 중 짧게 화면과 업무에서 벗어나는 단절이 피로 감소와 활력 회복에 도움이 될 수 있으나 전체 과제 수행 개선 효과는 뚜렷하지 않음 <mark style="color:$info;">\[PLoS One 2022]</mark>
 * [수면 위생 교육](029_-insomnia-sleep-disorder.md)
@@ -342,16 +341,17 @@ flowchart TD
 * 업무량·근무시간·일정·자율성·역할 명확성·의사소통·괴롭힘·조직 내 공정성 등 조정 가능한 위험 요인을 확인
 * 필요시 환자의 동의와 비밀 보장을 전제로 관리자·인사·산업보건 담당자와 협의하여 합리적 업무 조정, 단축 근무, 직무 전환 또는 병가 고려
   * WHO는 정신건강 문제가 있는 근로자에게 합리적 편의 제공을 강력 권고함(근거 확실성 매우 낮음)
-* 복직은 증상·기능·직무 안전 민감도·근무 조정 가능성에 따라 개별화; WHO는 업무 지향 개입과 근거 기반 임상 치료의 병행 또는 임상 치료 단독을 모두 고려 대상으로 제시함(조건부·낮은 확실성)
+* 복직은 증상·기능·직무 안전 민감도·근무 조정 가능성에 따라 개별화
+  * WHO는 업무 지향 개입과 근거 기반 임상 치료의 병행 또는 임상 치료 단독을 모두 고려 대상으로 제시함(조건부·낮은 확실성)
 * 법·제도 연계
   * 직장 내 괴롭힘 : 근로기준법 제76조의2·3에 따른 사업장 신고·조치 절차 안내
   * 고객 응대 근로자 : 산업안전보건법 제41조의 사업주 건강장해 예방 조치 대상
   * 업무 관련 폭력·폭언 등으로 발생한 적응장애·우울병 에피소드는 산재보험법 시행령 별표 3에 따라 업무상 질병으로 인정될 수 있음
 * 필요시 직업환경의학과·직업 재활 서비스, 안전보건공단 근로자건강센터(직무스트레스 상담), 사업장 근로자지원프로그램(EAP) 연계
-* 정신건강 심리상담 바우처사업(구 전국민 마음투자 지원사업) : 전문 심리상담 총 8회 지원
+* [정신건강 심리상담 바우처사업](https://www.mohw.go.kr/menu.es?mid=a10706040800) : 전문 심리상담 총 8회 지원
   * <mark style="background-color:red;">신청 서류 : 정신건강복지센터 등 지정기관의 의뢰서, 정신건강의학과 의사·한방신경정신과 한의사의 진단서 또는 소견서, 국가건강검진 우울증 선별검사(PHQ-9) 10점 이상 결과 등</mark>
-  * <mark style="background-color:red;">일반 의원에서 직접 의뢰할 때는 동네의원 마음건강돌봄 연계 시범사업 참여 의원의 연계의뢰서가 필요함</mark>\
-    ✽ 대상 요건과 증빙 서류는 매년 변경될 수 있으므로 보건복지부·복지로의 해당 연도 안내를 확인
+  * <mark style="background-color:red;">일반 의원에서 직접 의뢰할 때는 동네의원 마음건강돌봄 연계 시범사업 참여 의원의 연계의뢰서가 필요함</mark>
+  * 대상 요건과 증빙 서류는 매년 변경될 수 있으므로 보건복지부·복지로의 해당 연도 안내를 확인
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
@@ -369,7 +369,7 @@ flowchart TD
 * 지속적인 불안은 불안장애·공황장애 등 별도 질환 여부를 확인하고 해당 지침에 따라 치료
 * propranolol : 무대공포증·발표 불안 등 특정 수행 상황의 말초 자율신경 증상에 제한적으로 사용할 수 있으나 허가 외 사용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">인데놀</mark>](https://www.health.kr/drug/A11ABBBBB0903)<mark style="color:blue;">]</mark>
   * 번아웃이나 불안장애 자체를 치료하지 않음
-  * 금기 확인 : 기관지천식·COPD·기관지경련 위험, 현저한 동서맥·2~3도 방실차단·동기능부전증후군, 울혈심부전·조절되지 않은 심부전, 저혈압, 심인성 쇼크, 소아 등
+  * 금기 확인 : 기관지천식·COPD·기관지경련 위험, 현저한 동서맥·2\~3도 방실차단·동기능부전증후군, 울혈심부전·조절되지 않은 심부전, 저혈압, 심인성 쇼크, 소아 등
   * 병용 금기 : rizatriptan, thioridazine
   * 저혈당 인지 저하 위험 평가
 * 항우울제 : 활성화·진정·인지 효과는 개인차가 크고 주로 MDD 환자에서 연구되었으며, 번아웃 또는 적응장애에서 특정 약물이 우월하다는 비교 근거는 없음
@@ -384,7 +384,7 @@ flowchart TD
   * 허가 적응증 : 수술 후 또는 신경증에서의 불안·긴장·초조, 두드러기 등 피부질환에 동반된 가려움. 불면 자체는 허가 적응증에 포함되지 않음
   * 정신과 영역 용법 : 1일 50 ㎎을 3회 분할(12.5 ㎎·12.5 ㎎·25 ㎎). 1일 최대 100 ㎎ <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아디팜</mark>](https://www.health.kr/drug/A11AFFFFF0070)<mark style="color:blue;">]</mark>
   * 고령자는 강항콜린성 약물로 가능하면 회피. 불가피하면 성인 권장량의 절반으로 시작하고 1일 최대 50 ㎎
-  * QT 연장, 심혈관질환, 급성 심장사 가족력, 유의한 서맥, 유의한 저칼륨혈증·저마그네슘혈증, QT 연장 또는 torsades de pointes 유발 약물 병용은 금기. <mark style="background-color:red;">escitalopram과</mark> 병용하지 않음
+  * QT 연장, 심혈관질환, 급성 심장사 가족력, 유의한 서맥, 유의한 저칼륨혈증·저마그네슘혈증, QT 연장 또는 torsades de pointes 유발 약물 병용은 금기; <mark style="background-color:red;">escitalopram과</mark> 병용하지 않음
   * 간·신기능 저하 시 감량하고 최단기간 최소 유효량 사용
 * [BZD](../231_/213_-antidepressants-and-anxiolytics.md#benzodiazepine) : 다른 방법으로 조절하기 어려운 심한 단기 증상에서 위험·편익을 평가해 제한적으로 사용
   * 시작 시 감량·중단 계획을 수립하고, 감량 필요성과 속도는 복용 용량·빈도·기간과 의존 위험에 따라 정함
@@ -395,7 +395,8 @@ flowchart TD
 
 ### <mark style="color:orange;">천연물·영양 요법 - 근거 수준</mark>
 
-* 번아웃에 대한 확립된 치료법이 없는 탓에 검증되지 않은 건강 제품들이 널리 유통되고 있음. 아래는 근거 수준에 따른 분류이며, 환자 상담 시 근거 기반 정보를 제공하는 데 활용함
+* 번아웃에 대한 확립된 치료법이 없는 탓에 검증되지 않은 건강 제품들이 널리 유통되고 있음
+* 아래는 근거 수준에 따른 분류이며, 환자 상담 시 근거 기반 정보를 제공하는 데 활용함
 
 <table><thead><tr><th width="205">근거 수준</th><th width="237">제품</th><th>비고</th></tr></thead><tbody><tr><td><strong>결핍 교정 시에만 의미 있음</strong><br>(번아웃 치료 효과 근거 없음)</td><td>마그네슘, 비타민 B군(B1·B6·B12), 비타민 D</td><td>결핍이 없는 경우 추가 복용의 번아웃 개선 효과는 입증되지 않음. 병력·위험 요인에 따라 결핍을 평가하고 해당 결핍 지침에 따라 보충</td></tr><tr><td><strong>근거 제한적</strong><br>(소규모 연구; 번아웃 특이적 근거 부족)</td><td>홍경천(Rhodiola rosea), 아슈와간다(Ashwagandha)</td><td>홍경천: 항우울제 등과의 상호작용 자료가 제한적이므로 병용 주의<br>아슈와간다: 갑상선·자가면역 질환, 임신 및 드문 간손상에 주의</td></tr><tr><td><strong>근거 없음 / 주의 필요</strong></td><td>부신 피로(Adrenal Fatigue) 관련 제품*, 고용량 비타민 C IV, 에너지 드링크·카페인 보충제</td><td>'부신 피로'는 의학적으로 인정된 진단이 아님. 에너지 드링크·고용량 카페인은 불안과 수면을 악화시킬 수 있음</td></tr></tbody></table>
 
@@ -518,7 +519,7 @@ flowchart TD
 * \[인문사회21 2023] [강종수. 한국판 올덴버그소진척도(K-OLBI) 타당화 연구. 인문사회21. 2023;14(1):4129-4144.](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002932065)
 * \[Int J Environ Res Public Health 2020] [Schaufeli WB, et al. Burnout Assessment Tool (BAT)-Development, Validity, and Reliability. Int J Environ Res Public Health. 2020;17(24):9495.](https://doi.org/10.3390/ijerph17249495) - BAT 원척도
 * \[한국심리학회지: 산업 및 조직 2020] [조수현. 한국판 직무소진평가척도(K-BAT) 타당화를 위한 예비연구. 한국심리학회지: 산업 및 조직. 2020;33(4):461-499.](https://doi.org/10.24230/kjiop.v33i4.461-499)
-* \[Lancet 2016] [West CP, et al. Interventions to prevent and reduce physician burnout: a systematic review and meta-analysis. Lancet. 2016;388(10057):2272-2281.](https://doi.org/10.1016/S0140-6736(16)31279-X) - 의사 대상 개인·조직 중재의 효과와 연구 간 이질성
+* \[Lancet 2016] [West CP, et al. Interventions to prevent and reduce physician burnout: a systematic review and meta-analysis. Lancet. 2016;388(10057):2272-2281.](https://doi.org/10.1016/S0140-6736\(16\)31279-X) - 의사 대상 개인·조직 중재의 효과와 연구 간 이질성
 * \[JAMA Intern Med 2017] [Panagioti M, et al. Controlled Interventions to Reduce Burnout in Physicians: A Systematic Review and Meta-analysis. JAMA Intern Med. 2017;177(2):195-205.](https://doi.org/10.1001/jamainternmed.2016.7674) - 의사 번아웃 중재 효과와 조직 수준 접근의 근거
 * \[Psychiatry Res 2025] [Cowansage KP, et al. Treatments for adjustment disorder: A systematic review and meta-analysis of randomized controlled trials. Psychiatry Res. 2025;353:116739.](https://doi.org/10.1016/j.psychres.2025.116739) - 적응장애 중재 무작위시험 16개(3,027명)의 메타분석
 * \[PLoS One 2022] [Albulescu P, et al. “Give me a break!” A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance. PLoS One. 2022;17(8):e0272460.](https://doi.org/10.1371/journal.pone.0272460)
@@ -536,7 +537,7 @@ flowchart TD
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
 * [복지로. 정신건강 심리상담 바우처사업. 2026.](https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005567) - 현행 지원 대상·신청 서류
 * [의정부시 보건소. 정신건강 심리상담 바우처 사업 안내. 2026.](https://ui4u.go.kr/health/contents.do?mId=0304030000) - 심리상담 지원 대상·신청·이용의 공공기관 확인 자료; 해당 지역의 현행 시행 안내 확인 (확인일 2026-10-11)
-* 국가법령정보센터. [근로기준법](https://www.law.go.kr/법령/근로기준법) 제76조의2·제76조의3, [산업안전보건법](https://www.law.go.kr/법령/산업안전보건법) 제41조, [산업재해보상보험법 시행령](https://www.law.go.kr/법령/산업재해보상보험법시행령) 별표 3. - 직장 내 괴롭힘·고객 폭언 등의 보호 조치와 업무상 질병 관련 확인 자료; 상담·의뢰 시 현행 조문 확인 (확인일 2026-10-11)
+* 국가법령정보센터. [근로기준법](https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95) 제76조의2·제76조의3, [산업안전보건법](https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EB%B2%95) 제41조, [산업재해보상보험법 시행령](https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%B0%EC%97%85%EC%9E%AC%ED%95%B4%EB%B3%B4%EC%83%81%EB%B3%B4%ED%97%98%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9) 별표 3. - 직장 내 괴롭힘·고객 폭언 등의 보호 조치와 업무상 질병 관련 확인 자료; 상담·의뢰 시 현행 조문 확인 (확인일 2026-10-11)
 
 ***
 
