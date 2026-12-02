@@ -13,7 +13,7 @@
 * 유병률
   *   SSD : 정확한 유병률은 불확실하며, DSM-5-TR은 유럽·북미 연구를 바탕으로 일반 성인 인구에서 약 4\~6%로 추정(연구마다 차이가 큼)
 
-      &#x20;<mark style="color:$info;">\[Psychol Med 2022]</mark>
+      <mark style="color:$info;">\[Psychol Med 2022]</mark>
   * MUS : 일차진료 환자 중 MUS가 하나 이상 있는 비율은 약 40\~50%로 추정 <mark style="color:$info;">\[Dtsch Arztebl Int 2015]</mark>
     * MUS 때문에 반복적으로 진료받는 환자는 전체 일차진료 환자의 약 3\~11% <mark style="color:$info;">\[BJGP Open 2017]</mark>
 * 경과 : MUS 연구에서는 약 50\~75%가 호전되고 10\~30%가 악화된 것으로 보고되었으나 <mark style="color:$info;">\[J Psychosom Res 2009]</mark>, 이를 DSM-5-TR SSD의 개별 예후 수치로 그대로 적용할 수는 없음
@@ -104,22 +104,22 @@ Long COVID, ME/CFS, POTS 등은 증상이 겹칠 수 있으나 각각 평가하�
 {% hint style="info" %}
 **SSD 진단 시 유의점**
 
-- 증상에 대한 반응이 과도한지는 동반 신체 질환의 성격·중증도·경과와 문화적 맥락을 고려하여 판단
-- 기존 SSD 진단이 있어도 새 증상·객관적 이상·경과 변화가 생기면 다시 평가하고, 검사 반복 여부를 결정
-- 중증 질환 가능성이 낮은 상태에서 안심을 위한 반복 검사는 위양성·우연종·추가 처치와 건강 불안을 늘릴 수 있음
+* 증상에 대한 반응이 과도한지는 동반 신체 질환의 성격·중증도·경과와 문화적 맥락을 고려하여 판단
+* 기존 SSD 진단이 있어도 새 증상·객관적 이상·경과 변화가 생기면 다시 평가하고, 검사 반복 여부를 결정
+* 중증 질환 가능성이 낮은 상태에서 안심을 위한 반복 검사는 위양성·우연종·추가 처치와 건강 불안을 늘릴 수 있음
 {% endhint %}
 
 ### <mark style="color:orange;">감별</mark>
 
-<table data-search="false"><thead><tr><th width="189">감별 질환</th><th>주요 단서</th></tr></thead><tbody><tr><td><mark style="background-color:red;"><strong>갑상선 기능 이상</strong></mark></td><td>피로, 체중 변화, 한열 불내성, 두근거림</td></tr><tr><td><mark style="background-color:red;"><strong>SLE 등 염증성·자가면역 질환</strong></mark></td><td>관절염, 발진, 광과민성, 발열, 객관적 다장기 이상</td></tr><tr><td><mark style="background-color:red;"><strong>다발성 경화증 등 신경계 질환</strong></mark></td><td>객관적 국소 신경학적 결손, 재발-완화 또는 진행성 경과</td></tr><tr><td><mark style="background-color:red;"><strong>부갑상선기능항진증·전해질 이상</strong></mark></td><td>근위부 근력저하, 결석, 변비, 고칼슘혈증 등 임상 단서</td></tr><tr><td><mark style="background-color:red;"><strong>당뇨병</strong></mark></td><td>다음, 다뇨, 체중 감소, 말초신경병증</td></tr><tr><td><mark style="background-color:red;"><strong>기립빈맥증후군(POTS)</strong></mark></td><td>기립 시 어지럼·두근거림·피로·인지 저하가 ≥3개월 지속되고 누우면 호전. 기립 10분 이내 심박수가 누운자세의 기저치 대비 성인 ≥30회/분(12~19세 ≥40회/분) 지속적으로 증가. 유의한 기립성 저혈압과 빈맥의 다른 원인을 배제</td></tr><tr><td><mark style="background-color:red;"><strong>Long COVID</strong></mark></td><td>SARS-CoV-2 감염 후 지속하거나 재발하는 다장기 증상</td></tr><tr><td><mark style="background-color:red;"><strong>ME/CFS</strong></mark></td><td>≥6개월의 기능 저하를 동반한 피로, 활동 후 증상 악화(PEM), 개운하지 않은 수면, 인지 저하 또는 기립불내성. 감염 선행은 필수 요건이 아님</td></tr><tr><td><mark style="background-color:red;"><strong>약물 부작용·다약제</strong></mark></td><td>스타틴 근육통, 항콜린제, β차단제 피로, 약물 금단; 증상 시작과 약물 변경 시점의 관련성</td></tr><tr><td><mark style="background-color:red;"><strong>부신기능저하증</strong></mark></td><td>피로, 식욕 부진, 체중 감소, 복통, 저혈압·저나트륨·고칼륨; 스테로이드 중단력</td></tr><tr><td><mark style="background-color:red;"><strong>빈혈·철결핍</strong></mark></td><td>피로, 운동 시 호흡곤란, 두근거림; CBC·페리틴</td></tr><tr><td><mark style="background-color:red;"><strong>폐쇄성 수면무호흡증</strong></mark></td><td>피로, 두통, 인지 저하; 코골이·무호흡 목격</td></tr><tr><td><mark style="background-color:red;"><strong>고령 신규 발생 증상</strong></mark></td><td>악성종양·다발성 골수종·초기 파킨슨병 등; 연령과 새 증상 자체가 사전확률을 높임</td></tr><tr><td><mark style="background-color:red;"><strong>우울·불안·공황·PTSD</strong></mark></td><td>신체 증상이 두드러질 수 있으므로 핵심 정신증상과 시간 경과를 별도 평가</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="170.90478515625">감별 질환</th><th>주요 단서</th></tr></thead><tbody><tr><td><mark style="background-color:red;"><strong>갑상선 기능 이상</strong></mark></td><td>피로, 체중 변화, 한열 불내성, 두근거림</td></tr><tr><td><mark style="background-color:red;"><strong>SLE 등 염증성·</strong></mark><br><mark style="background-color:red;"><strong>자가면역 질환</strong></mark></td><td>관절염, 발진, 광과민성, 발열, 객관적 다장기 이상</td></tr><tr><td><mark style="background-color:red;"><strong>다발성 경화증 등</strong></mark> <br><mark style="background-color:red;"><strong>신경계 질환</strong></mark></td><td>객관적 국소 신경학적 결손, 재발-완화 또는 진행성 경과</td></tr><tr><td><mark style="background-color:red;"><strong>부갑상선기능항진증·</strong></mark><br><mark style="background-color:red;"><strong>전해질 이상</strong></mark></td><td>근위부 근력저하, 결석, 변비, 고칼슘혈증 등 임상 단서</td></tr><tr><td><mark style="background-color:red;"><strong>당뇨병</strong></mark></td><td>다음, 다뇨, 체중 감소, 말초신경병증</td></tr><tr><td><a href="030_-autonomic-dysfunction.md#postural-orthostatic-tachycardia-syndrome-pots"><mark style="background-color:red;"><strong>기립빈맥증후군</strong></mark></a><br><mark style="background-color:red;"><strong>(POTS)</strong></mark></td><td>기립 시 어지럼·두근거림·피로·인지 저하가 ≥3개월 지속되고 누우면 호전. 기립 10분 이내 심박수가 누운자세의 기저치 대비 성인 ≥30회/분(12~19세 ≥40회/분) 지속적으로 증가. 유의한 기립성 저혈압과 빈맥의 다른 원인을 배제</td></tr><tr><td><mark style="background-color:red;"><strong>Long COVID</strong></mark></td><td>SARS-CoV-2 감염 후 지속하거나 재발하는 다장기 증상</td></tr><tr><td><mark style="background-color:red;"><strong>ME/CFS</strong></mark></td><td>≥6개월의 기능 저하를 동반한 피로, 활동 후 증상 악화(PEM), 개운하지 않은 수면, 인지 저하 또는 기립불내성. 감염 선행은 필수 요건이 아님</td></tr><tr><td><mark style="background-color:red;"><strong>약물 부작용·</strong></mark><br><mark style="background-color:red;"><strong>다약제</strong></mark></td><td>스타틴 근육통, 항콜린제, β차단제 피로, 약물 금단; 증상 시작과 약물 변경 시점의 관련성</td></tr><tr><td><mark style="background-color:red;"><strong>부신기능저하증</strong></mark></td><td>피로, 식욕 부진, 체중 감소, 복통, 저혈압·저나트륨·고칼륨; 스테로이드 중단력</td></tr><tr><td><mark style="background-color:red;"><strong>빈혈·철결핍</strong></mark></td><td>피로, 운동 시 호흡곤란, 두근거림; CBC·페리틴</td></tr><tr><td><mark style="background-color:red;"><strong>폐쇄성 수면무호흡증</strong></mark></td><td>피로, 두통, 인지 저하; 코골이·무호흡 목격</td></tr><tr><td><mark style="background-color:red;"><strong>고령 신규 발생 증상</strong></mark></td><td>악성종양·다발성 골수종·초기 파킨슨병 등; 연령과 새 증상 자체가 사전확률을 높임</td></tr><tr><td><mark style="background-color:red;"><strong>우울·불안·공황·PTSD</strong></mark></td><td>신체 증상이 두드러질 수 있으므로 핵심 정신증상과 시간 경과를 별도 평가</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">MUS · SSD · FNSD의 비교</mark>
 
-<table><thead><tr><th width="91">항목</th><th>핵심 개념</th><th>진단의 초점</th></tr></thead><tbody><tr><td><strong>MUS</strong></td><td>현재의 적절한 평가로 충분히 설명되지 않는 신체 증상</td><td>진단명이 아닌 서술적 용어; SSD와 부분적으로 중첩</td></tr><tr><td><strong>SSD</strong></td><td>고통스럽거나 기능을 방해하는 신체 증상 + 증상에 대한 과도한 반응</td><td>인지·정서·행동 반응; 신체 질환 공존 가능</td></tr><tr><td><strong>FNSD</strong></td><td>운동·감각 기능의 변화 + 알려진 신경학적 질환과의 불일치를 보여 주는 양성 임상 소견</td><td>Hoover 징후, 떨림 동조 등 증상별 양성 징후</td></tr></tbody></table>
+<table><thead><tr><th width="85.33331298828125">항목</th><th>핵심 개념</th><th>진단의 초점</th></tr></thead><tbody><tr><td><strong>MUS</strong></td><td>현재의 적절한 평가로 충분히 설명되지 않는 신체 증상</td><td>진단명이 아닌 서술적 용어; SSD와 부분적으로 중첩</td></tr><tr><td><strong>SSD</strong></td><td>고통스럽거나 기능을 방해하는 신체 증상 + 증상에 대한 과도한 반응</td><td>인지·정서·행동 반응; 신체 질환 공존 가능</td></tr><tr><td><strong>FNSD</strong></td><td>운동·감각 기능의 변화 + 알려진 신경학적 질환과의 불일치를 보여 주는 양성 임상 소견</td><td>Hoover 징후, 떨림 동조 등 증상별 양성 징후</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">신체증상장애 vs 질병불안장애</mark>
 
-<table><thead><tr><th width="104">항목</th><th>신체증상장애</th><th>질병불안장애</th></tr></thead><tbody><tr><td><mark style="background-color:red;"><strong>고통의 중심</strong></mark></td><td>신체 증상과 그에 대한 과도한 반응</td><td>심각한 병을 앓거나 걸릴 것이라는 집착</td></tr><tr><td><mark style="background-color:red;"><strong>신체 증상</strong></mark></td><td>하나 이상 뚜렷하게 존재</td><td>없거나 경미</td></tr><tr><td><mark style="background-color:red;"><strong>의료 이용</strong></mark></td><td>다양할 수 있으며, 신체 질환 공존 가능</td><td>반복 검사·확인을 추구하거나, 반대로 진료를 회피</td></tr><tr><td><mark style="background-color:red;"><strong>우선 치료</strong></mark></td><td>구조화된 설명·기능 회복·CBT 등</td><td>CBT 등 심리치료; 동반 우울·불안 또는 중증 건강불안에는 SSRI 고려</td></tr></tbody></table>
+<table><thead><tr><th width="112">항목</th><th>신체증상장애</th><th>질병불안장애</th></tr></thead><tbody><tr><td><mark style="background-color:red;"><strong>고통의 중심</strong></mark></td><td>신체 증상과 그에 대한 과도한 반응</td><td>심각한 병을 앓거나 걸릴 것이라는 집착</td></tr><tr><td><mark style="background-color:red;"><strong>신체 증상</strong></mark></td><td>하나 이상 뚜렷하게 존재</td><td>없거나 경미</td></tr><tr><td><mark style="background-color:red;"><strong>의료 이용</strong></mark></td><td>다양할 수 있으며, 신체 질환 공존 가능</td><td>반복 검사·확인을 추구하거나, 반대로 진료를 회피</td></tr><tr><td><mark style="background-color:red;"><strong>우선 치료</strong></mark></td><td>구조화된 설명·기능 회복·CBT 등</td><td>CBT 등 심리치료; 동반 우울·불안 또는 중증 건강불안에는 SSRI 고려</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">SSD · FNSD · 공황발작 · POTS 비교</mark>
 
@@ -131,16 +131,11 @@ Long COVID, ME/CFS, POTS 등은 증상이 겹칠 수 있으나 각각 평가하�
 * <mark style="background-color:red;">**FNSD와 SSD**</mark> : FNSD는 Hoover 징후 등 증상별 양성 신경학적 소견으로 진단하며, SSD는 신체 증상에 대한 과도한 인지·정서·행동 반응으로 진단함. 두 질환은 공존할 수 있음
 * **SSD와 공황발작** : SSD는 증상이 있는 상태와 관련 반응이 지속적이며, 공황발작은 발작적으로 시작해 수분 이내 최고조에 도달
 
-{% hint style="info" %}
-다음 질문은 검증된 진단 도구는 아니지만 증상 양상을 정리하는 데 도움이 될 수 있음. 단, 답변만으로 질환을 확정하지 않음\
-1\. "증상은 계속되나요, 발작적으로 심해지나요? 어떤 상황·자세·활동과 관련됩니까?"\
-2\. "누워 있을 때보다 서 있을 때 악화되고 다시 누우면 좋아집니까?"\
-3\. "증상 자체의 고통과 특정 질병에 대한 두려움 중 어느 것이 일상을 더 방해합니까?"
-{% endhint %}
+<table><thead><tr><th width="201.047607421875">질문</th><th>답변 양상</th><th>의심 질환·추가 평가</th></tr></thead><tbody><tr><td rowspan="2">증상은 계속되나요, 발작적으로 심해지나요?</td><td>지속되거나 반복됨</td><td>신체 질환·우울·불안 등을 평가. 증상 관련 걱정·불안·행동이 과도하면 SSD 기준 확인</td></tr><tr><td>갑자기 심해지며 심한 공포·불편이 동반됨</td><td>공황발작 고려. 부정맥 등 신체 원인 감별</td></tr><tr><td>서 있을 때 악화되고 누우면 좋아집니까?</td><td>기립 시 악화되고 누우면 호전됨</td><td>기립빈맥증후군(POTS)·기립성 저혈압 등 고려. 기립 전후 혈압·심박수 확인</td></tr><tr><td rowspan="2">증상 자체의 고통과 특정 질병에 대한 두려움 중 어느 것이 일상을 더 방해합니까?</td><td>증상 자체의 고통과 그에 대한 걱정이 큼</td><td>SSD 기준 확인</td></tr><tr><td>신체 증상 자체보다 심각한 질병에 대한 두려움이 큼</td><td>신체 증상이 없거나 경미하면 질병불안장애 기준 확인</td></tr></tbody></table>
 
-{% hint style="info" %}
-**동반 질환과 진단 재검토** : SSD에는 공황장애·POTS 등이 동반될 수 있으므로 각각의 단서와 진단 기준을 확인. 치료 후 호전이 없으면 SSD 진단 자체와 함께 섬유근육통·Long COVID·ME/CFS 등 다른 질환의 가능성도 재검토
-{% endhint %}
+> _답변은 감별의 단서로 활용하며, 진찰·검사와 질환별 진단 기준을 함께 평가함._
+>
+> _SSD에 공황장애·POTS 등이 동반될 수 있으므로 각각의 진단 기준을 확인. 치료 후 호전이 없으면 SSD 진단을 재검토하고 섬유근육통·Long COVID·ME/CFS 등 다른 질환의 가능성도 평가_
 
 ### <mark style="color:orange;">증상 척도</mark>
 
