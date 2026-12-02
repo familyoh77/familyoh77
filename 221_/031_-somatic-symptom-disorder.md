@@ -73,7 +73,8 @@ Long COVID, ME/CFS, POTS 등은 증상이 겹칠 수 있으나 각각 평가하�
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* 새로 발생하거나 진행하는 객관적 신경학적 이상, 반복 실신, 원인 불명의 발작 유사 사건 `신경계 질환` `부정맥성 실신`
+* 새로 발생하거나 진행하는 객관적 신경학적 이상, 원인 불명의 발작 유사 사건 `신경계 질환`
+* **(당일)** 처음 발생했거나 이전과 양상이 달라진 실신, 또는 아직 초기 평가를 받지 않은 원인 불명 반복 실신 `심장성 실신` `비실신성 의식소실`
 * 발열, 체중 감소, 야간 발한, 출혈, 진행성 통증 `악성종양` `감염` `염증성 질환`
 * 중·고령에서 새로 발생하거나 빠르게 진행하는 다발성 증상, 객관적 이상 또는 기능 저하 `악성종양` `내분비·대사 질환` `신경계 질환`
 * 즉각 조치 소견이 없는 자살사고
@@ -84,6 +85,9 @@ Long COVID, ME/CFS, POTS 등은 증상이 겹칠 수 있으나 각각 평가하�
 * 동반 신체 질환의 조절 불량 `동반 신체질환 악화`
 * 우울·불안·외상·수면·물질사용 문제 `동반 정신질환`
 * 초기 치료에 반응하지 않거나 진단이 불확실한 경우 `다른 진단 가능성`
+* 초기 평가에서 즉각 조치·당일 평가 소견이 배제된 반복적 원인 불명 실신 또는 원인불명 낙상 `잠재성 부정맥`
+
+> _실신은 먼저 즉각 조치 소견을 확인하며, 세부 응급도는 [실신](021_-syncope.md) 참조._
 
 ## <mark style="color:green;">진단</mark>
 
@@ -530,13 +534,14 @@ flowchart TD
 
 ### <mark style="color:orange;">적응증에 따른 항우울제 사용</mark>
 
-* 동반 주요우울장애·불안장애 : SSRI 또는 SNRI를 해당 진단의 권고에 따라 고려 (예: escitalopram [<mark style="color:blue;">렉사프로</mark>](https://www.health.kr/drug/A11AOOOOO5474)) (☞ [우울증](027_-depression.md), [불안장애](025_-anxiety-disorder.md))
+* 동반 주요우울장애·불안장애 : SSRI 또는 SNRI를 해당 진단의 권고에 따라 고려 (예: escitalopram <mark style="color:blue;">\[</mark>[<mark style="color:blue;">렉사프로</mark>](https://www.health.kr/drug/A11AOOOOO5474)<mark style="color:blue;">]</mark>) (☞ [우울증](027_-depression.md), [불안장애](025_-anxiety-disorder.md))
 * 질병불안장애 : CBT가 우선. 중증 건강불안에는 SSRI를 고려할 수 있음(질병불안장애 적응증 미허가. 약물 근거는 주로 DSM-IV 건강염려증 연구 <mark style="color:$info;">\[Am J Psychiatry 2017]</mark>). 동반 우울·불안장애는 해당 질환의 적응증에 따라 치료
 * 통증 우세형 : 먼저 통증 질환을 진단하고 비약물치료를 포함한 질환별 치료 시행
-  * duloxetine [<mark style="color:blue;">듀로셉톨</mark>](https://www.health.kr/drug/2014063000023) 또는 TCA는 해당 통증 적응증과 제품별 금기·부작용을 확인한 경우에 고려
+  * duloxetine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">듀로셉톨</mark>](https://www.health.kr/drug/2014063000023)<mark style="color:blue;">]</mark> 또는 TCA는 해당 통증 적응증과 제품별 금기·부작용을 확인한 경우에 고려
   * duloxetine 금기 : 간질환, 중증 신장애(CrCl ＜30 ㎖/분) 또는 투석이 필요한 말기 신질환, 조절되지 않는 고혈압, 조절되지 않는 협우각 녹내장 및 정신질환 치료용 MAOI 관련 병용·휴약기간 금기
   * linezolid 또는 정맥주사용 methylene blue 투여 중에는 duloxetine 투여를 시작하지 않음. fluvoxamine 등 강력한 CYP1A2 억제제와 병용하지 않음 (☞ [통증](../220_/001_-pain.md), [우울증](027_-depression.md))
   * TCA는 통증 적응증이 없으면 허가 외 사용임
+* POTS·기립성 저혈압이 동반되면 빈맥·기립 혈압·증상에 미치는 영향을 고려하여 약제를 선택. SNRI는 POTS의 기립 빈맥을, TCA는 기립성 저혈압을 악화시킬 수 있어 대체 약제를 우선 고려 (☞ [자율신경기능장애](030_-autonomic-dysfunction.md#drug-treatment))
 * 시작 전 양극성장애·조증/경조증 병력, 자살 위험, 출혈 위험, 저나트륨혈증 위험, 상호작용을 평가
 * 저용량으로 시작하여 내약성·표적 증상에 따라 조절
 * 약물 효과와 유지기간은 SSD가 아니라 실제 치료하는 동반 질환을 기준으로 평가
@@ -609,7 +614,7 @@ MAOI·linezolid 등 병용 금기와 상세 상호작용 (☞ [항우울제](../
 > ※ 유지기간과 감량 속도는 동반 질환의 경과와 항우울제 지침에 따라 결정
 > ```
 >
-> 약제 정보: <mark style="color:blue;">\[</mark>[<mark style="color:blue;">렉사프로정·10 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO5474)<mark style="color:blue;">]</mark> · <mark style="color:blue;">\[</mark>[<mark style="color:blue;">렉사프로정·5 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO5475)<mark style="color:blue;">]</mark>
+> 약제 정보: [렉사프로정 10 ㎎](https://www.health.kr/drug/A11AOOOOO5474) · [렉사프로정 5 ㎎](https://www.health.kr/drug/A11AOOOOO5475)
 
 > **처방례 2.** 섬유근육통 또는 NSAID 반응이 불충분한 골관절염 통증이 동반된 경우
 >
@@ -627,7 +632,7 @@ MAOI·linezolid 등 병용 금기와 상세 상호작용 (☞ [항우울제](../
 > ※ 갑자기 중단하지 않고 임상상태에 따라 점진적으로 감량
 > ```
 >
-> 약제 정보: <mark style="color:blue;">\[</mark>[<mark style="color:blue;">듀로셉톨캡슐·30 ㎎</mark>](https://www.health.kr/drug/2014063000023)<mark style="color:blue;">]</mark> · <mark style="color:blue;">\[</mark>[<mark style="color:blue;">듀로셉톨캡슐·60 ㎎</mark>](https://www.health.kr/drug/2014063000024)<mark style="color:blue;">]</mark>
+> 약제 정보: [듀로셉톨캡슐 30 ㎎](https://www.health.kr/drug/2014063000023) · [듀로셉톨캡슐 60 ㎎](https://www.health.kr/drug/2014063000024)
 >
 > *금기·상호작용 (☞ [통증](../220_/001_-pain.md), [우울증](027_-depression.md))*
 

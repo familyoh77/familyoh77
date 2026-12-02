@@ -353,6 +353,7 @@ flowchart TD
 * 번아웃 자체에 승인된 약물은 없으며 약물로 직업 환경 개입을 대체하지 않음
 * 순수 적응장애에도 확립된 특이적 약물치료가 없고 SSRI·buspirone·BZD 등의 비교 근거가 제한적이므로 심리사회적 개입을 우선
 * SSRI/SNRI는 PHQ-9 점수나 번아웃·적응장애 자체가 아니라, 별도로 확인된 [주요우울장애](027_-depression.md) 또는 [불안장애](025_-anxiety-disorder.md)에 대해 세부 진단별 약제 근거와 허가사항을 확인하여 처방
+  * POTS·기립성 저혈압이 동반되면 빈맥·기립 혈압·증상에 미치는 영향을 고려하여 약제를 선택. 특히 SNRI는 POTS의 기립 빈맥을 악화시킬 수 있어 대체 약제를 우선 고려 (☞ [자율신경기능장애](030_-autonomic-dysfunction.md#drug-treatment))
   * PHQ-9 ≥10 또는 우울감·무쾌감 문항 양성 → 최근 2주간의 빈도·지속성, 총 증상 수와 기능 저하, 양극성장애 가능성, 자살 위험을 추가 평가한 뒤 치료 결정
   * PHQ-9 9번 문항(죽음·자해에 대한 생각)이 1점 이상이면 총점과 관계없이 당일 자살 위험을 평가
   * 항우울제 유지기간은 동반 질환의 진단·중증도와 관해 시점을 기준으로 결정
@@ -361,21 +362,22 @@ flowchart TD
 ### <mark style="color:orange;">불안·자율신경 증상 동반 시</mark>
 
 * 지속적인 불안은 불안장애·공황장애 등 별도 질환 여부를 확인하고 해당 지침에 따라 치료
-* propranolol : 무대공포증·발표 불안 등 특정 수행 상황의 말초 자율신경 증상에 제한적으로 사용할 수 있으나 허가 외 사용 <mark style="color:blue;">[인데놀](https://www.health.kr/drug/A11ABBBBB0903)</mark>
+* propranolol : 무대공포증·발표 불안 등 특정 수행 상황의 말초 자율신경 증상에 제한적으로 사용할 수 있으나 허가 외 사용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">인데놀</mark>](https://www.health.kr/drug/A11ABBBBB0903)<mark style="color:blue;">]</mark>
   * 번아웃이나 불안장애 자체를 치료하지 않음
-  * 금기 확인 : 기관지천식·COPD·기관지경련 위험, 현저한 동서맥·2~3도 방실차단·동기능부전증후군, 울혈심부전, 저혈압, 심인성 쇼크 등
+  * 금기 확인 : 기관지천식·COPD·기관지경련 위험, 현저한 동서맥·2~3도 방실차단·동기능부전증후군, 울혈심부전·조절되지 않은 심부전, 저혈압, 심인성 쇼크, 소아 등
+  * 병용 금기 : rizatriptan, thioridazine
   * 저혈당 인지 저하 위험 평가
 * 항우울제 : 활성화·진정·인지 효과는 개인차가 크고 주로 MDD 환자에서 연구되었으며, 번아웃 또는 적응장애에서 특정 약물이 우월하다는 비교 근거는 없음
 
 ### <mark style="color:orange;">단기 불안·불면 완화</mark>
 
 * 수면·급성 불안 증상에 약물이 필요하면 가능한 짧게 사용하고 졸림·운전·낙상·상호작용 위험을 안내
-* trazodone : 불면증에 흔히 허가 외 사용되나 허가 적응증은 우울증이며, AASM(2017) 및 VA/DoD(2025) 지침은 만성 불면장애 치료에 사용하지 않도록 제안함 <mark style="color:blue;">[트리티코](https://www.health.kr/drug/A11A0300A0250)</mark>
+* trazodone : 불면증에 흔히 허가 외 사용되나 허가 적응증은 우울증이며, AASM(2017) 및 VA/DoD(2025) 지침은 만성 불면장애 치료에 사용하지 않도록 제안함 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">트리티코</mark>](https://www.health.kr/drug/A11A0300A0250)<mark style="color:blue;">]</mark>
   * 졸림·기립성 저혈압·드문 지속발기증에 주의
   * 스트레스 관련 급성 불면에서 효과 근거는 제한적임. 원인 평가와 비약물적 조치 후에도 심한 단기 불면에서만 제한적으로 고려
 * hydroxyzine : BZD형 의존 위험은 없지만 졸림·항콜린성 부작용·QT 연장 위험을 고려
   * 허가 적응증 : 수술 후 또는 신경증에서의 불안·긴장·초조, 두드러기 등 피부질환에 동반된 가려움. 불면 자체는 허가 적응증에 포함되지 않음
-  * 정신과 영역 용법 : 1일 50 ㎎을 3회 분할(12.5 ㎎·12.5 ㎎·25 ㎎). 1일 최대 100 ㎎ <mark style="color:blue;">[아디팜](https://www.health.kr/drug/A11AFFFFF0070)</mark>
+  * 정신과 영역 용법 : 1일 50 ㎎을 3회 분할(12.5 ㎎·12.5 ㎎·25 ㎎). 1일 최대 100 ㎎ <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아디팜</mark>](https://www.health.kr/drug/A11AFFFFF0070)<mark style="color:blue;">]</mark>
   * 고령자는 강항콜린성 약물로 가능하면 회피. 불가피하면 성인 권장량의 절반으로 시작하고 1일 최대 50 ㎎
   * QT 연장, 심혈관질환, 급성 심장사 가족력, 유의한 서맥, 유의한 저칼륨혈증·저마그네슘혈증, QT 연장 또는 torsades de pointes 유발 약물 병용은 금기. Escitalopram과 병용하지 않음
   * 간·신기능 저하 시 감량하고 최단기간 최소 유효량 사용
@@ -428,7 +430,7 @@ flowchart TD
 > ※ 유지기간은 동반 질환의 진단·중증도와 관해 시점을 기준으로 결정
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">렉사프로정·5 ㎎</mark>](https://health.kr/drug/A11AOOOOO5475) · [<mark style="color:blue;">렉사프로정·10 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO5474)
+> 약제 정보: [렉사프로정 5 ㎎](https://health.kr/drug/A11AOOOOO5475) · [렉사프로정 10 ㎎](https://www.health.kr/drug/A11AOOOOO5474)
 
 > **처방례 2.** 원인 평가와 비약물 치료 후에도 심한 단기 불면 - trazodone 제한적 고려(허가 외 사용)
 >
@@ -445,7 +447,7 @@ flowchart TD
 > ※ 통증을 동반하거나 4시간 이상 지속되는 발기는 즉시 응급진료
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">트리티코정·25 ㎎</mark>](https://www.health.kr/drug/A11A0300A0250)
+> 약제 정보: [트리티코정 25 ㎎](https://www.health.kr/drug/A11A0300A0250)
 
 > **처방례 3.** 적응장애 - 심한 급성 불안으로 잠들기 어려운 경우, 단기 증상 완화
 >
@@ -460,7 +462,7 @@ flowchart TD
 > ※ 처음에는 수일분만 처방하고 3~7일 내 효과·과진정·호흡·낙상 및 지속 필요성을 재평가
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">아티반정·0.5 ㎎</mark>](https://health.kr/drug/A11ABBBBB0914)
+> 약제 정보: [아티반정 0.5 ㎎](https://health.kr/drug/A11ABBBBB0914)
 
 ***
 
