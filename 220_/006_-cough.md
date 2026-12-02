@@ -147,7 +147,7 @@
   * 기저질환의 유무·종류와 무관하게 기침반사 자체가 과민해진 병태생리적 특성(treatable trait)으로, 천식·GERD·UACS 등 다른 만성기침 원인과 동반될 수도 있고 단독으로 나타날 수도 있음 <mark style="color:$info;">\[BTS 2023]</mark>
   * 기침과민성의 유무와 RCC/UCC 여부는 구분하여 평가함
     * RCC(난치성 만성기침) : 원인 질환을 적절히 치료했음에도 기침이 지속됨
-    * UCC(원인불명 만성기침) : 체계적인 평가와 필요한 치료적 시도 후에도 원인을 찾지 못하고 기침이 지속됨
+    * UCC(원인 불명 만성기침) : 체계적인 평가와 필요한 치료적 시도 후에도 원인을 찾지 못하고 기침이 지속됨
 * 기전 : 미주신경 신호전달의 신경병증성 과민(neuropathic sensitization)으로 추정
 * 임상 양상
   * 대화·웃음·찬 공기·향수·연기 등 낮은 수준의 자극에도 기침 발작이 유발됨
@@ -519,9 +519,9 @@ flowchart TD
 * 심리적 고통 또는 기능 저하가 있으면 인지행동치료(CBT), 상담·심리치료 등을 고려
 * 진해제나 benzodiazepine을 기침 자체의 일상적 치료로 사용하지 않음
 
-#### <mark style="color:$primary;">원인불명 만성기침(UCC)/난치성 만성기침(RCC)</mark>
+#### <mark style="color:$primary;">원인 불명 만성기침(UCC)/난치성 만성기침(RCC)</mark>
 
-* 원인불명 만성기침(Unexplained chronic cough, UCC) : 체계적인 평가와 필요한 치료적 시도 후에도 원인을 찾지 못하고 기침이 지속되는 경우
+* 원인 불명 만성기침(Unexplained chronic cough, UCC) : 체계적인 평가와 필요한 치료적 시도 후에도 원인을 찾지 못하고 기침이 지속되는 경우
 * 난치성 만성기침(Refractory chronic cough, RCC) : 원인 질환을 확인하여 지침에 따라 치료했음에도 기침이 지속되는 경우
 * 평가·치료
   * 복약 순응도·흡입기 사용법과 원인 평가·치료의 충분성을 확인하고, 필요시 전문진료 의뢰
@@ -576,7 +576,7 @@ flowchart TD
 #### <mark style="color:$primary;">P2X3 수용체 길항제</mark>
 
 * **Gefapixant** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">Lyfnua</mark>](https://www.ema.europa.eu/en/medicines/human/EPAR/lyfnua)<mark style="color:blue;">]</mark>
-  * RCC/UCC(난치성/원인불명 만성기침)에 대해 일본·유럽 등에서 승인되었으나 미국에서는 미승인(FDA 2차례 반려)
+  * RCC/UCC(난치성/원인 불명 만성기침)에 대해 일본·유럽 등에서 승인되었으나 미국에서는 미승인(FDA 2차례 반려)
   * 기침 빈도 감소 효과는 크지 않으며 주요 이상반응은 미각 이상(dysgeusia), 미각 저하·소실 등임
   * 식약처 미허가
 * **Camlipixant**
