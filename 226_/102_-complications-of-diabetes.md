@@ -310,7 +310,7 @@ GLP-1 기반 치료 등 혈당 조절을 강화할 때 망막병증 상태를 �
 
 ***
 
-## ■ 당뇨병신경병증 (Diabetic Neuropathy)
+## ■ 당뇨병신경병증 (Diabetic Neuropathy) <a href="#diabetic-neuropathy" id="diabetic-neuropathy"></a>
 
 * 흔한 만성 합병증이며 유병 기간이 길수록 위험 증가. 연구별 정의·검사법·대상군 차이가 커 특정 연수의 발생률을 일률 적용하지 않음
 * 통증·감각 이상, 부상·낙상 위험 증가, 발 궤양의 가장 중요한 원인
