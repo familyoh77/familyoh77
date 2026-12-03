@@ -4,9 +4,10 @@
 
 * 휴식하거나 움직이지 않을 때 다리를 움직이고 싶은 강한 충동(urge to move)이 발생 또는 악화되고, 움직이는 동안 부분적 또는 완전하게 호전되는 감각운동 신경계 질환
   * 환자가 느끼는 증상은 움직임 충동이며, 실제 다리 움직임은 대개 불편감을 줄이기 위한 의식적 대처 행동임
-  * 수면 중 주기적 사지 움직임(PLMS)은 불수의적 움직임으로 구분
+  * 반면, 수면 중 주기적 사지 움직임(PLMS)은 자신의 의지와 관계없이 저절로 발생하는 움직임임
 * 증상은 대개 다리에서 시작하지만 팔·몸통 등에도 나타날 수 있음
-* 중증도와 경과는 변동함; 연령과 함께 악화되기도 하지만 경증에서는 관해될 수 있음
+* 중증도와 경과는 변동함
+  * 연령과 함께 악화되기도 하지만 경증에서는 관해될 수 있음
 * 유병률 : 임상적으로 유의한 RLS(주 ≥2회, 중등도 이상 고통)는 성인의 약 1.5\~3%
 
 ## <mark style="color:green;">분류 및 원인</mark>
@@ -21,26 +22,26 @@
 
 #### <mark style="color:$primary;">원발성(primary) RLS</mark>
 
-* 뚜렷한 원인 질환 없이 발생하며 대부분을 차지
-* 가족력이 흔하며 특히 45세 이전 조기 발병에서 가족 집적성이 높음
-  * 다수의 유전적 위험 변이가 관여하며 서서히 진행하는 경향
+* 뚜렷한 원인 질환 없이 발생. 대부분을 차지
 * RLS에서 원발성은 특발성(idiopathic)과 같은 의미로 쓰임
+* 다수의 유전적 위험 변이가 관여하며, 조기 발병형은 서서히 진행하는 경향
 * 원발성도 늦게 발병할 수 있고 원발성 환자에게 철분 결핍 등 이차 요인이 겹칠 수 있으므로, 분류와 관계없이 모든 환자에서 철 상태와 동반 질환을 평가
 
 #### <mark style="color:$primary;">이차성(secondary) 또는 동반 RLS</mark>
 
 * 특정 상태와 함께 발생하거나 그 상태에 의해 증상이 악화될 수 있음
 * 대표적 관련 상태 : 철분 결핍, 만성콩팥병·말기콩팥병(특히 투석), 임신(주로 3분기)
-* 신경질환과의 동반·감별 : 말초신경병증, 다발경화증, 파킨슨병. 동반 관계만으로 각 질환이 RLS의 직접 원인이라고 단정하지 않음
-* 악화·유발 요인 : 치료하지 않은 폐쇄수면무호흡증(OSA), opioid 감량·금단, 수면 부족, 일부 약물(아래 참조)
+* 신경질환과의 동반·감별 : 말초신경병증, 다발경화증, 파킨슨병
+  * 동반 관계만으로 해당 질환이 RLS의 직접 원인이라고 단정하지 않음
 * 일부 교정 가능한 상태에서는 호전·소실될 수 있음(철 보충, 콩팥이식, 분만 후 등)
 
 ### <mark style="color:orange;">악화 요인</mark>
 
-* 수면 부족·장시간 비활동, 갑작스러운 운동량 증가, 스트레스, 알코올, 카페인, 니코틴, 일부 약물
-* 약물
+* 수면·생활 요인 : 수면 부족, 장시간 비활동, 갑작스러운 운동량 증가, 스트레스, 알코올, 카페인, 니코틴
+* 동반 질환 : 치료하지 않은 폐쇄수면무호흡증(OSA)
+* 약물 관련 요인 : 증상을 악화하는 약물의 복용, opioid 감량·금단
   * 항우울제 : 특히 SSRI/SNRI, mirtazapine, 일부 TCA가 RLS를 악화할 수 있음
-    * 항우울제 치료가 필요하면 임의로 중단하지 말고, 증상 악화 여부에 따라 약제 조정 또는 RLS 치료를 고려
+    * 항우울제 투여 중이면 임의로 중단하지 말고, 증상 악화 여부에 따라 약제 조정 또는 RLS 치료를 고려
     * bupropion은 다른 항우울제보다 RLS 악화 가능성이 낮을 수 있으나, 복용 중에도 증상 변화 확인이 필요
   * 항정신병제
   * 중추성 H1 항히스타민제(특히 diphenhydramine 등 1세대 항히스타민제)
@@ -49,8 +50,7 @@
 ### <mark style="color:orange;">위험인자</mark>
 
 * 철분 결핍, 만성콩팥병·말기콩팥병, 임신, 말초신경병증
-* 가족력 : 특히 조기 발병 환자에서 흔함
-  * 다수의 유전적 위험 변이가 확인되었으나 가족력의 빈도와 유전율을 동일시하지 않음
+* 가족력 : 특히 조기 발병(대개 45세 이전) 환자에서 흔함
 * 여성, 고령(약 70세까지 유병률 증가)
 
 ## <mark style="color:green;">임상 양상</mark>
@@ -58,46 +58,48 @@
 * 핵심 증상은 다리를 움직이고 싶은 충동
   * 벌레가 기어 다니는 느낌, 불안정감, 가려움, 통증 등 피부보다 깊은 부위의 불쾌한 감각이 흔히 동반되지만 필수는 아님
 * 활동으로 호전, 비활동으로 재발
-* 발생 빈도 : 다양(매일 \~ ＜1회/월)
-* 발생 시기 : 저녁\~밤(주로 잠들기 전); 낮에도 발생할 수 있음
-* 중증도 : 다양(무시할 만함\~생활에 지장을 줌)
+* 증상 빈도 : 매일 발생하는 경우부터 월 1회 미만까지 다양
+* 일중 양상 : 저녁\~밤, 특히 잠들기 전에 심해지며 낮에도 발생할 수 있음
+* 증상 정도 : 경미한 불편감부터 수면·일상생활을 방해하는 수준까지 다양
 * 동반 증상 : 수면 장애(수면 개시 어려움), 피로, 불안. 주간 피로·기능 저하가 나타날 수 있으며, 일부에서는 주간 졸음도 동반됨
-* 수면 중 주기적 사지 움직임(periodic limb movements during sleep, PLMS) : 0.5\~10초 지속, 5\~90초 간격의 불수의적·반복적 사지 움직임. RLS의 약 80%에서 동반되나 비특이적이며 RLS 진단에 필수적이지 않음
+* 수면 중 주기적 사지 움직임(periodic limb movements during sleep, PLMS) : 0.5\~10초 지속, 5\~90초 간격의 불수의적·반복적 사지 움직임
+  * RLS의 약 80%에서 동반되나 비특이적이며 RLS 진단에 필수적이지 않음
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 급성 근력 저하 또는 급성 보행 불능  `길랭-바레 증후군` `척수병증`
-* 감각 수준(sensory level), 새로 발생한 배뇨·배변 장애, 안장 감각 저하  `척수 압박` `마미증후군`
-* 급성 국소 신경학적 결손 또는 의식 변화  `뇌졸중`
-* 한쪽 다리 부종·통증과 함께 새로 생긴 호흡곤란·흉통  `폐색전증`
-* gabapentinoid·opioid·진정제 복용 중 깨우기 어려운 졸림, 느리거나 얕은 호흡  `약물 관련 호흡억제`
-* 도파민 작용제 감량 중 구체적 자살 계획·의도, 수단 확보 또는 안전 확보 불가  `DAWS`
+* 급성 근력 저하 또는 급성 보행 불능 `길랭-바레 증후군` `척수병증`
+* 감각 수준(sensory level), 새로 발생한 배뇨·배변 장애, 안장 감각 저하 `척수 압박` `마미증후군`
+* 급성 국소 신경학적 결손 또는 의식 변화 `뇌졸중`
+* 한쪽 다리 부종·통증과 함께 새로 생긴 호흡곤란·흉통 `폐색전증`
+* gabapentinoid·opioid·진정제 복용 중 깨우기 어려운 졸림, 느리거나 얕은 호흡 `약물 관련 호흡억제`
+* 도파민 작용제 감량 중 구체적 자살 계획·의도, 수단 확보 또는 안전 확보 불가 `DAWS`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* 도파민 작용제 복용 중 증상 시작이 앞당겨지거나 상지·몸통으로 확산, 또는 증량 요구  `augmentation(증강)`
-* 도파민 작용제 감량 중 심한 반동 증상, 불안·우울 악화  `DAWS`
-* 도파민 작용제 복용 중 병적 도박·충동구매·과식 등 새로운 충동 행동  `충동조절장애`
-* **(당일)** 한쪽 다리에 새로 생긴 부종·통증·열감  `심부정맥혈전증`
+* **(당일)** 한쪽 다리에 새로 생긴 부종·통증·열감 `심부정맥혈전증`
+* 도파민 작용제 복용 중 증상 시작이 앞당겨지거나 상지·몸통으로 확산, 또는 증량 요구 `augmentation(증강)`
+* 도파민 작용제 감량 중 심한 반동 증상, 불안·우울 악화 `DAWS`
+* 도파민 작용제 복용 중 병적 도박·충동구매·과식 등 새로운 충동 행동 `충동조절장애`
 * 임신 중 일상생활·수면을 현저히 방해하는 중증 증상
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 편측성, 낮 동안 지속되는 통증·감각 이상, 신경학적 진찰 이상  `말초신경병증` `신경근병증` `혈관질환`
-* 새로 확인된 철분 결핍(특히 남성·폐경 후 여성)  `위장관 출혈` `월경과다` `흡수장애`
-* TSAT ≥45%가 반복됨  `혈색소증`
-* 적절한 철 치료와 gabapentinoid에도 조절되지 않음  `난치성 RLS`
+* 편측성, 낮 동안 지속되는 통증·감각 이상, 신경학적 진찰 이상 `말초신경병증` `신경근병증` `혈관질환`
+* 새로 확인된 철분 결핍(특히 남성·폐경 후 여성) `위장관 출혈` `월경과다` `흡수장애`
+* TSAT ≥45%가 반복됨 `혈색소증`
+* 적절한 철 치료와 gabapentinoid에도 조절되지 않음 `난치성 RLS`
 
 {% hint style="warning" %}
-자살사고는 계획 유무와 관계없이 당일 안전·위험도 평가가 필요함. 임박한 위험이 없다고 판단된 뒤에만 수일 내 재접촉을 계획
+자살사고는 계획 유무와 관계없이 당일 안전·위험도 평가가 필요함. 임박한 위험이 없다고 판단된 뒤에만 수일 내 추적 평가를 계획
 {% endhint %}
 
 ## <mark style="color:green;">진단</mark>
 
 * 병력으로 진단 : 움직임 충동이 휴식 시 시작되고, 움직이는 동안 일시적으로 호전되며, 저녁·야간에 심해지는지 확인
-* 철분 검사 : 아침 공복에 채혈. 철분 함유 음식·보충제는 채혈 최소 24시간 전부터 피하고 <mark style="color:$info;">\[AASM 2025]</mark>, 경구 철분제는 48시간 전 중단 <mark style="color:$info;">\[RLS Foundation 2026]</mark>
+* 철분 검사 : 혈청 철·TSAT의 시간대·식사에 따른 변동을 줄이기 위해 가능하면 아침 공복에 채혈
+  * 철분 함유 음식·보충제는 채혈 최소 24시간 전부터 피하고 <mark style="color:$info;">\[AASM 2025]</mark>, 경구 철분제는 48시간 전 중단 <mark style="color:$info;">\[RLS Foundation 2026]</mark>
   * Ferritin, TSAT(= Fe/TIBC × 100), Fe, TIBC를 확인
   * TSAT ≥45%가 반복되면 철분 투여를 보류하고 ferritin, 간질환·수혈력·가족력 및 다른 원인을 함께 평가
   * 설명되지 않는 TSAT의 지속적 상승이나 철 과부하(ferritin 상승 동반 등)가 의심되면 혈액내과·소화기내과 의뢰 또는 혈색소증 유전자 검사를 고려
@@ -142,37 +144,11 @@ Ferritin 수치는 측정법에 따라 차이가 큼. RLS Foundation 2026은 Bec
 
 ### <mark style="color:orange;">감별</mark>
 
-<table data-search="false"><thead><tr><th width="184">질환</th><th>RLS와의 차이점</th><th>핵심 감별 포인트</th></tr></thead><tbody><tr><td><strong>야간 다리 경련<br>(Nocturnal leg cramp)</strong></td><td>근육의 지속적 수축·뭉침이 보이거나 촉진되고 국소 통증이 뚜렷함</td><td>수축된 근육의 스트레칭으로 호전; 움직임 <em>충동</em>은 없음</td></tr><tr><td><strong>말초신경병증<br>(Peripheral neuropathy)</strong></td><td>저림·화끈거림·감각저하가 지속적이고 양말·장갑 분포를 보일 수 있음</td><td>움직이는 동안의 일관된 호전과 뚜렷한 저녁·야간 우세가 없을 수 있음; RLS와 동반 가능하므로 신경학적 진찰 병행</td></tr><tr><td><strong>정좌불능증<br>(Akathisia)</strong></td><td>전신적 안절부절못함과 내적 초조감; 다리에 국한되지 않음</td><td>항정신병제·항구토제 등 원인 약물 확인; RLS 특유의 국소 감각과 저녁·야간 우세가 대개 없음</td></tr><tr><td><strong>PLMD<br>(Periodic limb movement disorder)</strong></td><td>수면 중 반복적 사지 움직임과 수면·주간 기능 장애</td><td>깨어 있을 때의 움직임 충동·이상 감각이 없음. PSG로 PLMS를 확인하고 RLS·OSA·약물 등 다른 원인을 배제해야 진단</td></tr><tr><td><strong>하지정맥류<br>(Varicose veins)</strong></td><td>정맥 확장, 부종·묵직함·통증</td><td>육안·진찰 소견과 기립 시 악화 여부 확인; RLS의 네 가지 시간·활동 특성을 모두 충족하지 않음</td></tr><tr><td><strong>혈관성 파행<br>(Vascular claudication)</strong></td><td>보행으로 악화, 휴식으로 호전</td><td>움직임 충동 없음; 맥박·ABI 이상 여부 확인</td></tr><tr><td><strong>섬유근육통<br>(Fibromyalgia)</strong></td><td>광범위 통증·피로·수면 장애</td><td>휴식 유발·움직이는 동안 호전·저녁 우세의 조합이 전형적이지 않음 (☞ <a href="../228_/153_-fibromyalgia.md">섬유근육통</a>)</td></tr><tr><td><strong>Positional discomfort</strong></td><td>특정 자세를 오래 유지할 때 발생</td><td>단순 자세 변경만으로 즉시 호전하며 반복적으로 움직일 충동이 없음</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="184">질환</th><th>RLS와의 차이점</th><th>핵심 감별 포인트</th></tr></thead><tbody><tr><td><strong>야간 다리 경련</strong><br>(Nocturnal leg cramp)</td><td>근육의 지속적 수축·뭉침이 보이거나 촉진되고 국소 통증이 뚜렷함</td><td>수축된 근육의 스트레칭으로 호전; 움직임 <em>충동</em>은 없음</td></tr><tr><td><strong>말초신경병증</strong></td><td>저림·화끈거림·감각저하가 지속적이고 양말·장갑 분포를 보일 수 있음</td><td>움직이는 동안의 일관된 호전과 뚜렷한 저녁·야간 우세가 없을 수 있음; RLS와 동반 가능하므로 신경학적 진찰 병행</td></tr><tr><td><strong>정좌불능증</strong><br>(Akathisia)</td><td>전신적 안절부절못함과 내적 초조감; 다리에 국한되지 않음</td><td>항정신병제·항구토제 등 원인 약물 확인; RLS 특유의 국소 감각과 저녁·야간 우세가 대개 없음</td></tr><tr><td><strong>PLMD</strong><br>(Periodic limb movement disorder)</td><td>수면 중 반복적 사지 움직임과 수면·주간 기능 장애</td><td>깨어 있을 때의 움직임 충동·이상 감각이 없음. PSG로 PLMS를 확인하고 RLS·OSA·약물 등 다른 원인을 배제해야 진단</td></tr><tr><td><strong>하지정맥류</strong></td><td>정맥 확장, 부종·묵직함·통증</td><td>육안·진찰 소견과 기립 시 악화 여부 확인; RLS의 네 가지 시간·활동 특성을 모두 충족하지 않음</td></tr><tr><td><strong>혈관성 파행</strong></td><td>보행으로 악화, 휴식으로 호전</td><td>움직임 충동 없음; 맥박·ABI 이상 여부 확인</td></tr><tr><td><strong>섬유근육통</strong></td><td>광범위 통증·피로·수면 장애</td><td>휴식 유발·움직이는 동안 호전·저녁 우세의 조합이 전형적이지 않음 (☞ <a href="../228_/153_-fibromyalgia.md">섬유근육통</a>)</td></tr><tr><td><strong>자세성 불편감</strong></td><td>특정 자세를 오래 유지할 때 발생</td><td>단순 자세 변경만으로 즉시 호전하며 반복적으로 움직일 충동이 없음</td></tr></tbody></table>
 
 ***
 
 ```mermaid
-flowchart TD
-    A["휴식 시 다리를 움직이고 싶은 충동"] --> B["Red Flags의 즉각 조치 항목에 해당?"]
-    B -- "예" --> C["즉각 조치 - 원인별 응급 평가"]
-    B -- "아니요" --> D["IRLSSG 5개 기준 충족?"]
-    D -- "아니요" --> E["경련·신경병증·정좌불능증 등 감별"]
-    D -- "예" --> F["철 상태·악화 약물·OSA 평가 및 교정"]
-    F --> M["도파민성 약물 복용 중 증강 의심?"]
-    M -- "예" --> N["증량하지 않음·대체 치료 도입 후 서서히 감량 및 협진"]
-    M -- "아니요" --> G["치료가 필요한 불편의 빈도"]
-    G -- "간헐적" --> H["비약물 치료·적응 시 철분 치료 및 제한적 간헐 약물"]
-    H --> H2["증상 빈도·철 지표 추적"]
-    G -- "만성 지속형" --> I["철 상태에 따른 치료·gabapentinoid 고려"]
-    I --> J["기능·수면 개선과 내약성 충분?"]
-    J -- "예" --> K["증상·부작용·철 지표 추적"]
-    J -- "아니요" --> L["교정 요인 재평가·전문의: 저용량 opioid 또는 제한적 대안"]
-    style A fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef decision fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef caution fill:#fdebd0,stroke:#e67e22
-    classDef plain fill:#ECECFF,stroke:#9370DB
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    class B,D,G,J,M decision
-    class C emergency
-    class N caution
-    class E,F plain
-    class H,H2,I,K,L care
 ```
 
 <p align="center"><strong>하지불안증후군 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : IRLSSG 2014, AASM 2025, RLS Foundation 2026)</mark></em></p>
@@ -193,11 +169,12 @@ flowchart TD
 
 **Step 3. 관련 약물 파악**
 
-* 악화 가능 약물 검토 및 필요시 대체 - SSRI/SNRI·mirtazapine 등 일부 항우울제, 1세대 항히스타민제(특히 diphenhydramine 함유 감기약·수면제), 도파민 차단제(metoclopramide 등)
+* 악화 가능 약물 검토 및 필요시 대체&#x20;
+  * SSRI/SNRI·mirtazapine 등 일부 항우울제, 1세대 항히스타민제(특히 diphenhydramine 함유 감기약·수면제), 도파민 차단제(metoclopramide 등)
   * 필요한 약물을 임의로 중단하지 않음
 * 우울증 동반 시 항우울제 선택
   * 항우울제가 의학적으로 필요하면 유지하고 RLS를 별도로 치료
-  * bupropion <mark style="color:blue;">\[[웰부트린](https://health.kr/drug/A11APPPPP1135)]</mark>은 다른 항우울제보다 RLS 악화 가능성이 낮을 수 있어 항우울제를 교체해야 하는 상황에서 고려 가능
+  * bupropion <mark style="color:blue;">\[</mark>[<mark style="color:blue;">웰부트린</mark>](https://health.kr/drug/A11APPPPP1135)<mark style="color:blue;">]</mark>은 다른 항우울제보다 RLS 악화 가능성이 낮을 수 있어 항우울제를 교체해야 하는 상황에서 고려 가능
   * 다만 RLS 자체의 치료제로는 효과가 불충분하여 AASM 조건부 권고 반대
 
 **Step 4. 철분 보충** - ferritin/TSAT에 따라 (아래 약물 치료 참조)
@@ -212,7 +189,7 @@ flowchart TD
 
 **Step 6. 1차 치료** : 철분 치료 및 gabapentinoid
 
-* **First-line** : Gabapentinoid <mark style="color:$info;">\[AASM 2025 강력 권고]</mark>
+* **First-line** : gabapentinoid <mark style="color:$info;">\[AASM 2025 강력 권고]</mark>
   * gabapentin 300 ㎎(고령자 100 ㎎) 시작 → 통상 900\~1,800 ㎎/d
   * pregabalin 75 ㎎(고령자 50 ㎎) 시작 → 통상 300 ㎎/d(필요시 150\~600 ㎎/d 범위에서 조절, 최대 600 ㎎/d)
 * **제한적 대안** : 저용량 opioid·도파민 작용제
@@ -230,7 +207,7 @@ flowchart TD
 * 철분 상태(필요시 IV 철분)와 악화 약물을 재평가하고, 다른 계열 약제(대개 저용량 opioid, 이전에 실패하지 않았다면 gabapentinoid)를 먼저 도입하여 치료 용량에 도달한 뒤 도파민 작용제를 서서히 감량
 * 가능하면 수면의학·신경과 전문의 의뢰
 
-**Step 9. gabapentinoid 실패·불내성 시**
+**Step 9. Gabapentinoid 실패·불내성 시**
 
 * 교정 가능한 요인(철, 악화 약물, OSA) 재확인 → 저용량 opioid 또는 도파민 작용제 중 공유 의사결정으로 선택
 * 1차 진료에서 opioid 처방이 어려우면 수면의학·신경과 의뢰
@@ -242,13 +219,14 @@ flowchart TD
 * 운동 : 주간의 활발한 활동, 저녁 때 가벼운 걷기, 규칙적 유산소 운동(아침 운동이 특히 도움이 될 수 있음)
   * 갑작스러운 운동량 증가는 피함
 * 적절한 규칙적 수면
-* 수면무호흡증(OSA) 동반 시 CPAP 치료 - OSA 치료 후 RLS 호전되는 경우 있음
+* 수면무호흡증(OSA) 동반 시 CPAP 치료 - OSA 치료 후 RLS가 호전되는 경우가 있음
   * 일부에서는 CPAP 치료 후 RLS가 드러나기도 함(unmasking)
 * 다리 마사지, 온찜질 또는 온냉 교대 샤워·목욕, 다리 보온(긴 양말)
 * 저녁 때 알코올, 카페인, 니코틴 회피
   * 알코올 섭취를 중단하고 증상 빈도 변화를 확인
-* 증상이 있을 때 정신적 각성 활동(게임, 퍼즐)
-* 양측 고주파 비골신경 자극(bilateral high-frequency peroneal nerve stimulation) : 약물 1종 이상에 실패한 성인 RLS의 보조 치료 <mark style="color:$info;">\[AASM 2025 조건부 권고]</mark>; 국내 도입·이용 가능 여부는 전문센터에 확인
+* 정신적 집중 활동 : 깨어 있는 동안 휴식 시 발생하는 증상 완화에 퍼즐·게임 등을 활용
+  * 취침 직전에는 과도한 각성이나 화면 노출을 유발하는 활동을 피함
+* 양측 고주파 비골신경 자극(bilateral high-frequency peroneal nerve stimulation) : 약물 치료로 충분히 호전되지 않거나 부작용으로 약물 사용이 어려운 환자에서 고려
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
@@ -262,7 +240,7 @@ flowchart TD
 * 모든 임상적으로 유의한 RLS에서 ferritin과 TSAT를 측정 (채혈 조건은 진단 참조)
 * AASM 2025와 RLS Foundation 2026은 근거의 성격과 IV 철분 고려 범위가 다르므로 구분하여 적용
 
-<table><thead><tr><th width="172">기준</th><th>철 지표</th><th>임상적 해석</th></tr></thead><tbody><tr><td><strong>AASM 2025<br>Good practice statement</strong></td><td>Ferritin ≤75 ng/㎖ 또는 TSAT ＜20%</td><td>경구 또는 IV 철분 고려. Ferritin 75~100 ng/㎖ 구간은 다음 행 참조</td></tr><tr><td><strong>AASM 2025<br>Good practice statement</strong></td><td>Ferritin 75~100 ng/㎖</td><td>철분 치료 시 IV 제형 사용</td></tr><tr><td><strong>RLS Foundation 2026<br>전문가 알고리듬</strong></td><td>Ferritin ≤75 ng/㎖ 및 TSAT ＜45%</td><td>경구 철분 고려. 염증성 질환에서는 TSAT ＜20%가 더 나은 결핍 지표</td></tr><tr><td><strong>RLS Foundation 2026<br>전문가 알고리듬</strong></td><td>만성 지속형 RLS, ferritin 75~300 ng/㎖ 및 TSAT ＜45%</td><td>IV 철분 고려. AASM 기준보다 넓은 전문가 합의 범위로, 증상 정도·철 과부하 위험을 함께 평가</td></tr><tr><td><strong>RLS Foundation 2026<br>전문가 알고리듬</strong></td><td>만성 지속형 RLS, ferritin ＜75 ng/㎖ 및 TSAT ＜45%</td><td>경구 흡수장애·불내성, 3개월 경구 치료 후 호전 없음, 또는 중증으로 빠른 반응이 필요할 때 IV 철분 고려</td></tr></tbody></table>
+<table><thead><tr><th width="172">기준</th><th>철 지표</th><th>임상적 해석</th></tr></thead><tbody><tr><td><strong>AASM 2025</strong><br><strong>Good practice statement</strong></td><td>Ferritin ≤75 ng/㎖ 또는 TSAT ＜20%</td><td>경구 또는 IV 철분 고려. Ferritin 75~100 ng/㎖ 구간은 다음 행 참조</td></tr><tr><td><strong>AASM 2025</strong><br><strong>Good practice statement</strong></td><td>Ferritin 75~100 ng/㎖</td><td>철분 치료 시 IV 제형 사용</td></tr><tr><td><strong>RLS Foundation 2026</strong><br><strong>전문가 알고리듬</strong></td><td>Ferritin ≤75 ng/㎖ 및 TSAT ＜45%</td><td>경구 철분 고려. 염증성 질환에서는 TSAT ＜20%가 더 나은 결핍 지표</td></tr><tr><td><strong>RLS Foundation 2026</strong><br><strong>전문가 알고리듬</strong></td><td>만성 지속형 RLS, ferritin 75~300 ng/㎖ 및 TSAT ＜45%</td><td>IV 철분 고려. AASM 기준보다 넓은 전문가 합의 범위로, 증상 정도·철 과부하 위험을 함께 평가</td></tr><tr><td><strong>RLS Foundation 2026</strong><br><strong>전문가 알고리듬</strong></td><td>만성 지속형 RLS, ferritin ＜75 ng/㎖ 및 TSAT ＜45%</td><td>경구 흡수장애·불내성, 3개월 경구 치료 후 호전 없음, 또는 중증으로 빠른 반응이 필요할 때 IV 철분 고려</td></tr></tbody></table>
 
 * ferritin 75 ng/㎖는 경구 철분(≤75 ng/㎖)과 IV 철분(75\~300 ng/㎖) 고려 범위가 겹치며, 증상과 치료 상황에 따라 경로를 결정
 * ferritin ＞300 ng/㎖ 또는 TSAT ≥45%이면 철 과부하 위험 때문에 IV 철분을 투여하지 않음
@@ -288,7 +266,7 @@ flowchart TD
 
 **IV ferric carboxymaltose**
 
-* 적절한 철 상태의 성인 RLS에서 강력 권고 <mark style="color:$info;">\[AASM 2025]</mark>. 임상 반응은 최대 6\~8주까지 지연될 수 있음 <mark style="color:blue;">\[[페린젝트주](https://health.kr/drug/2010061500005) · [500 ㎎/10 ㎖](https://health.kr/drug/2024042900002)]</mark>
+* 적절한 철 상태의 성인 RLS에서 강력 권고 <mark style="color:$info;">\[AASM 2025]</mark>. 임상 반응은 최대 6\~8주까지 지연될 수 있음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">페린젝트주</mark>](https://health.kr/drug/2010061500005) <mark style="color:blue;">·</mark> [<mark style="color:blue;">500 ㎎/10 ㎖</mark>](https://health.kr/drug/2024042900002)<mark style="color:blue;">]</mark>
 * 철결핍에 대한 제품 적응증·용법을 충족하는 투여와, 이를 벗어난 RLS 증상 치료 목적의 투여를 구분함. 후자는 허가 외 사용에 해당하며, 급여 여부는 별도 기준 확인
   * <mark style="background-color:red;">RLS 연구에서 흔히 쓰는 총 1,000 ㎎은 제품 허가사항의 Hb·체중별 총 투여량과 다를 수 있음 (처방례 3-1 참조)</mark>
 * 금기 : 철결핍 이외의 빈혈, 철 과부하·철 이용장애, 진행형 세균혈증, 다른 비경구 철 제제에 대한 중대한 과민반응 병력
@@ -306,7 +284,7 @@ flowchart TD
 **IV iron sucrose**
 
 * 경구 철분이 불가능하거나 효과가 불충분한 철분 결핍·빈혈의 치료에 사용
-* RLS 증상 개선에 대한 AASM 2025의 조건부 권고는 ferritin ＜200 ng/㎖ 및 TSAT ＜20%인 말기콩팥병 환자에 한정됨(투석 회로로 투여 가능) <mark style="color:blue;">\[[베노훼럼주](https://health.kr/drug/A11ABBBBB2087)]</mark>
+* RLS 증상 개선에 대한 AASM 2025의 조건부 권고는 ferritin ＜200 ng/㎖ 및 TSAT ＜20%인 말기콩팥병 환자에 한정됨(투석 회로로 투여 가능) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">베노훼럼주</mark>](https://health.kr/drug/A11ABBBBB2087)<mark style="color:blue;">]</mark>
 * 1회 최대 : 정맥점적 철 500 ㎎(주 1회 7 ㎎/㎏ 이내), 정맥주사 200 ㎎(10분 이상). 투여 중과 투여 후 최소 30분간 과민반응 관찰
 * 금기 : 철결핍 이외의 빈혈, 철 과부하·철 이용장애, 세균혈증, 만성 알코올 중독, 임신 1분기
 * 경구 철분과 병용하지 않으며, 마지막 주사 5일 이후 경구제를 시작. 철분주사제 급여기준 확인
@@ -318,7 +296,7 @@ flowchart TD
 #### <mark style="color:$primary;">Gabapentinoids (α2δ 칼슘통로 리간드)</mark>
 
 * 1차 선택 <mark style="color:$info;">\[AASM 2025 강력 권고]</mark>. 치료 용량에서 약 70%에서 유효
-* gabapentin <mark style="color:blue;">\[[뉴론틴](https://www.health.kr/drug/A11ABBBBB1034) · [100 ㎎](https://health.kr/drug/A11ABBBBB1033)]</mark>·pregabalin <mark style="color:blue;">\[[리리카](https://health.kr/drug/A11AOOOOO8537) · [50 ㎎](https://health.kr/drug/2018022700008)]</mark> : <mark style="background-color:red;">두 약제 모두 RLS 적응증 미승인(허가 외 사용, 비급여 가능)</mark>
+* gabapentin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">뉴론틴</mark>](https://www.health.kr/drug/A11ABBBBB1034) <mark style="color:blue;">·</mark> [<mark style="color:blue;">100 ㎎</mark>](https://health.kr/drug/A11ABBBBB1033)<mark style="color:blue;">]</mark>·pregabalin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리리카</mark>](https://health.kr/drug/A11AOOOOO8537) <mark style="color:blue;">·</mark> [<mark style="color:blue;">50 ㎎</mark>](https://health.kr/drug/2018022700008)<mark style="color:blue;">]</mark> : <mark style="background-color:red;">두 약제 모두 RLS 적응증 미승인(허가 외 사용, 비급여 가능)</mark>
 * 장점 : 도파민성 약물에서와 같은 augmentation 위험이 낮고 수면 개선, 불안·통증 동반 시 유리
 * 주의 : 어지럼, 보행 불안정·낙상, 졸림, 인지 저하, 부종, 체중 증가(약 20%), 우울 악화·자살사고, 오남용 가능성(특히 opioid 사용장애 병력)
   * 고령자, OSA·COPD 등 호흡기 질환, opioid·benzodiazepine·기타 중추신경억제제 병용 시 진정과 호흡억제 위험 증가
@@ -345,12 +323,12 @@ flowchart TD
   * 최대 용량을 넘기지 않고, 최소 6개월마다 재방문하여 환자와 배우자에게 증상 악화와 충동 행동을 확인 <mark style="color:$info;">\[RLS Foundation 2026]</mark>
 * Augmentation이 의심되면 증량하지 말고, 대체 치료를 먼저 도입한 뒤 서서히 감량
 * pramipexole : 0.125 ㎎ qd, 취침 2\~3시간 전 → 필요시 4\~7일마다 0.25 ㎎, 0.5 ㎎으로 증량
-  * <mark style="background-color:red;">허가사항의 권장 증량표는</mark> 0.5 ㎎ qd까지이며, 전문가 권장 최대량도 0.5 ㎎/d임. 임상시험에서 0.75 ㎎까지 사용되었으나 추가 이득은 입증되지 않음 <mark style="color:blue;">\[[미라프](https://health.kr/drug/2015031700013) · [0.25 ㎎](https://health.kr/drug/2014061100005) · [0.5 ㎎](https://health.kr/drug/2015031700014)]</mark>
+  * <mark style="background-color:red;">허가사항의 권장 증량표는</mark> 0.5 ㎎ qd까지이며, 전문가 권장 최대량도 0.5 ㎎/d임. 임상시험에서 0.75 ㎎까지 사용되었으나 추가 이득은 입증되지 않음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">미라프</mark>](https://health.kr/drug/2015031700013) <mark style="color:blue;">·</mark> [<mark style="color:blue;">0.25 ㎎</mark>](https://health.kr/drug/2014061100005) <mark style="color:blue;">·</mark> [<mark style="color:blue;">0.5 ㎎</mark>](https://health.kr/drug/2015031700014)<mark style="color:blue;">]</mark>
   * 중등증 및 중증의 특발성 RLS에 허가
   * CrCl 20\~60 ㎖/min에서는 14일 간격으로 증량
   * RLS 유효 용량(0.125\~0.5 ㎎/d)은 파킨슨병 용량보다 훨씬 낮으므로 파킨슨병 용량 기준으로 처방하지 않도록 주의
 * ropinirole : 0.25 ㎎ qd 취침 1\~3시간 전(2일) → 3일째부터 0.5 ㎎ → 이후 주 단위 증량
-  * 최대 4 ㎎/d 허가이지만 augmentation 위험 때문에 2 ㎎/d를 넘기지 않음 <mark style="color:blue;">\[[리큅](https://health.kr/drug/A11ABBBBB0597)]</mark>
+  * 최대 4 ㎎/d 허가이지만 augmentation 위험 때문에 2 ㎎/d를 넘기지 않음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리큅</mark>](https://health.kr/drug/A11ABBBBB0597)<mark style="color:blue;">]</mark>
   * 중등증 및 중증의 원발성 RLS에 허가
   * <mark style="background-color:red;">금기 : 임부·수유부·임신 가능성이 있는 여성</mark>
   * 이차성 RLS(신부전·철분 결핍·임신)와 약물 유발 정좌불능증에는 사용하지 않음
@@ -390,7 +368,7 @@ flowchart TD
 
 * 특정 상황에서 발생하는 간헐적 증상에 필요시 선택할 수 있으나 주 3회 이내로 제한
 * 만성 지속형 RLS의 일상적 사용은 높은 augmentation 위험 때문에 피함 <mark style="color:$info;">\[AASM 2025 표준 사용 조건부 권고 반대]</mark>
-* carbidopa/levodopa : 25/100 ㎎ ½\~1정을 유발 상황 30분 전 또는 증상 시작 시 간헐적으로 사용(주 3회 이내), 고단백 식사와 함께 복용하지 않음 - <mark style="background-color:red;">RLS 적응증 미승인(허가 외 사용)</mark> <mark style="color:blue;">\[[퍼킨정 25-100](https://health.kr/drug/A11A0920A0216)]</mark>
+* carbidopa/levodopa : 25/100 ㎎ ½\~1정을 유발 상황 30분 전 또는 증상 시작 시 간헐적으로 사용(주 3회 이내), 고단백 식사와 함께 복용하지 않음 - <mark style="background-color:red;">RLS 적응증 미승인(허가 외 사용)</mark> <mark style="color:blue;">\[</mark>[<mark style="color:blue;">퍼킨정 25-100</mark>](https://health.kr/drug/A11A0920A0216)<mark style="color:blue;">]</mark>
   * 금기 : 협우각형 녹내장, 흑색종 병력 또는 미진단·의심 피부병변, MAO 억제제 투여 중. haloperidol·metoclopramide와 병용금기
 
 #### <mark style="color:$primary;">저용량 Opioid</mark>
@@ -405,17 +383,17 @@ flowchart TD
 • 의존성·오남용 위험 - 처방 전 위험 평가, 정기적 재평가, <mark style="background-color:red;">처방 의사 1인 원칙</mark>\
 • <mark style="background-color:red;">마약류 처방 규제(서류, 진료 기록 등) 확인</mark>\
 • 중추성 수면무호흡증 위험, OSA 악화 가능 - 특히 gabapentinoid·benzodiazepine 등 진정제 병용 시 호흡억제 주의\
-• MAOI(MAO-B 억제제 포함) 투여 중이거나 중단 후 2주 이내에는 투여하지 않음 - tramadol·oxycodone/naloxone·buprenorphine 공통 <mark style="background-color:red;">(☞ [파킨슨병](035_-parkinsons-disease.md))</mark>\
+• MAOI(MAO-B 억제제 포함) 투여 중이거나 중단 후 2주 이내에는 투여하지 않음 - tramadol·oxycodone/naloxone·buprenorphine 공통 <mark style="background-color:red;">(☞</mark> [<mark style="background-color:red;">파킨슨병</mark>](035_-parkinsons-disease.md)<mark style="background-color:red;">)</mark>\
 • <mark style="background-color:red;">RLS 치료 목적은 허가 외 사용이며 비급여 가능성이 높음</mark>
 {% endhint %}
 
-* oxycodone/naloxone 서방정 : 5/2.5 ㎎ 저녁 또는 bid로 시작, 통상 oxycodone 10\~30 ㎎/d <mark style="color:blue;">\[[타진서방정](https://health.kr/drug/2011071900001)]</mark>
+* oxycodone/naloxone 서방정 : 5/2.5 ㎎ 저녁 또는 bid로 시작, 통상 oxycodone 10\~30 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타진서방정</mark>](https://health.kr/drug/2011071900001)<mark style="color:blue;">]</mark>
   * 저녁·야간에 주로 증상이 발생하면 저녁에 비중을 둔 비대칭 투여 가능
   * <mark style="background-color:red;">위 저녁 1회 시작 등은 RLS의 허가 외 용법임</mark>
     * <mark style="background-color:red;">타진서방정의 통증 허가 용법은 정해진 용량을 1일 2회(통상 12시간 간격) 투여하는 방식이며, RLS 처방은 전문진료에서 개별화</mark>
     * <mark style="background-color:red;">비암성 통증용 속효성 제제 선행 원칙을 RLS에 일률 적용하지 않음</mark> (☞ [통증](../220_/001_-pain.md))
   * 금기 : 저산소증 또는 과탄산혈증을 동반한 중증 호흡저하, 중증 COPD, 폐성심, 중증 천식, 중등도 이상 간장애, 임부·수유부
-* buprenorphine 경피 패취 : 5 ㎍/h 7일 부착으로 시작, 용량은 3일(72시간) 이상 간격으로 조절; 용량 안정 후 패취는 7일마다 교체 <mark style="color:blue;">\[[노스판패취](https://www.health.kr/drug/A11APPPPP0767)]</mark>. 용량 조절 간격과 정기 교체 간격을 구분 (☞ [통증](../220_/001_-pain.md))
+* buprenorphine 경피 패취 : 5 ㎍/h 7일 부착으로 시작, 용량은 3일(72시간) 이상 간격으로 조절; 용량 안정 후 패취는 7일마다 교체 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">노스판패취</mark>](https://www.health.kr/drug/A11APPPPP0767)<mark style="color:blue;">]</mark>. 용량 조절 간격과 정기 교체 간격을 구분 (☞ [통증](../220_/001_-pain.md))
   * 신기능에 따른 용량 조절이 필요 없음. 금기 : 중증 호흡기능 장애·호흡억제상태, 임부·임신 가능성이 있는 여성
   * 부착 부위를 온찜질·핫팩·전기담요·온탕 등 외부 열원에 노출하지 않음(흡수 증가). 발열·체온 상승도 흡수를 증가시킬 수 있으므로 과진정·호흡억제를 관찰하고 필요시 용량 조정
 * tramadol은 만성 사용 시 augmentation 유사 악화가 보고되어 만성 지속형에는 쓰지 않음
@@ -493,6 +471,7 @@ flowchart TD
 > ※ 신기능 저하 시 CrCl과 제품 첨부문서에 따라 감량
 > ※ 어지럼·졸림·낙상·호흡억제 주의; 고령자와 opioid·기타 진정제 병용 환자는 특히 주의
 > ```
+>
 > 약제 정보: [<mark style="background-color:red;">뉴론틴캡슐 300 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1034) · [<mark style="background-color:red;">뉴론틴캡슐 100 ㎎</mark>](https://health.kr/drug/A11ABBBBB1033)
 
 > <mark style="background-color:red;">**처방례 2. 1차 선택 - pregabalin (gabapentin 불내성 또는 신경병증 동반)**</mark>
@@ -507,6 +486,7 @@ flowchart TD
 > ※ 체중 증가·어지럼·부종·낙상·호흡억제 주의
 > ※ 중단 시 최소 1주 이상에 걸쳐 감량; 장기·고용량 사용에서는 더 천천히 감량
 > ```
+>
 > 약제 정보: [<mark style="background-color:red;">리리카캡슐 75 ㎎</mark>](https://health.kr/drug/A11AOOOOO8537) · [<mark style="background-color:red;">리리카캡슐 50 ㎎</mark>](https://health.kr/drug/2018022700008)
 
 > <mark style="background-color:red;">**처방례 3. 경구 철분 보충(서방형 제제 사용 예) - ferritin ≤75 ng/㎖ 및 TSAT ＜45%; ferritin ＞75 ng/㎖에서 TSAT만 낮으면 IV 철분 적합성 평가**</mark>
@@ -524,6 +504,7 @@ flowchart TD
 > ※ 약 3개월 후 증상과 ferritin·TSAT 재평가. 철분 결핍 원인도 확인
 > ※ 3개월 후에도 증상이 지속되면 ferritin·TSAT를 재확인하고 IV 철분 적합성을 평가: ferritin 75~300 ng/㎖ 및 TSAT ＜45%, 또는 ferritin ＜75 ng/㎖ 및 TSAT ＜45%에서 경구 치료 실패·불내성·흡수장애나 빠른 반응이 필요한 경우
 > ```
+>
 > 약제 정보: [<mark style="background-color:red;">훼로바-유서방정 80 ㎎</mark>](https://health.kr/drug/A11AHHHHH0249)
 
 > <mark style="background-color:red;">**처방례 3-1. 정맥 철분 보충 - ferric carboxymaltose**</mark>
@@ -542,6 +523,7 @@ flowchart TD
 > ※ 저인산혈증 위험군에서는 투여 전·후 인산염 평가를 고려하고, 기존 저인산혈증은 투여 전 교정. 직전 투여 후 3개월 이내 재투여 시 재투여 전 인산염 확인
 > ※ 투여 후 근력 저하·근육통·뼈 통증·심한 피로가 새로 생기면 저인산혈증을 의심하고 검사
 > ```
+>
 > 약제 정보: [<mark style="background-color:red;">페린젝트주 500 ㎎/10 ㎖</mark>](https://health.kr/drug/2024042900002) · [<mark style="background-color:red;">페린젝트주 1,000 ㎎/20 ㎖</mark>](https://health.kr/drug/2010061500005)
 
 > <mark style="background-color:red;">**처방례 4. 도파민 작용제 - gabapentinoid 실패·불내성 후 공유 의사결정으로 선택한 경우**</mark>
@@ -557,6 +539,7 @@ flowchart TD
 > ※ 증상이 낮 시간대로 앞당겨지거나 팔로 확산되면 약을 증량하지 말고 처방의에게 신속히 연락
 > ※ Augmentation 의심 시 증량 금지 - 증량은 augmentation을 가속화함 (초기 titration 제외)
 > ```
+>
 > 약제 정보: [<mark style="background-color:red;">미라프정 0.125 ㎎</mark>](https://health.kr/drug/2015031700013) · [<mark style="background-color:red;">미라프정 0.25 ㎎</mark>](https://health.kr/drug/2014061100005) · [<mark style="background-color:red;">미라프정 0.5 ㎎</mark>](https://health.kr/drug/2015031700014)
 
 > <mark style="background-color:red;">**처방례 5. 간헐형 RLS - 예측 가능한 유발 상황(장거리 이동, 공연 관람 등)**</mark>
@@ -568,6 +551,7 @@ flowchart TD
 > ※ 협우각형 녹내장·흑색종 병력 또는 미진단·의심 피부병변, haloperidol·metoclopramide 복용 중에는 사용하지 않음
 > ※ RLS 적응증 미승인(허가 외 사용)
 > ```
+>
 > 약제 정보: [<mark style="background-color:red;">퍼킨정 25-100 ㎎</mark>](https://health.kr/drug/A11A0920A0216)
 
 ***
@@ -662,7 +646,7 @@ flowchart TD
 * **다리 마사지, 온찜질, 따뜻한 목욕** : 증상 완화에 도움이 됩니다. 다만 진통제 패취를 붙인 부위에는 온찜질을 하지 마십시오
 * **머리를 쓰는 활동** : 증상이 있을 때 퍼즐이나 게임처럼 집중하는 활동이 도움이 될 수 있습니다
 * **수면무호흡증 치료** : 코골이·수면무호흡이 있다면 함께 치료하면 RLS 증상도 좋아질 수 있습니다
-* **⚠️ 감기약·수면보조제 주의** : 일반의약품 수면유도제와 종합감기약에 들어 있는 1세대 항히스타민제, 특히 diphenhydramine <mark style="color:blue;">\[[쿨드림연질캡슐](https://health.kr/drug/2009071505939)]</mark>·doxylamine <mark style="color:blue;">\[[아졸정](https://health.kr/drug/A11A2350A0139)]</mark>·chlorpheniramine 등은 RLS를 악화할 수 있습니다. 불면이 심하더라도 임의로 복용하지 말고, 약국에서 수면유도제나 감기약을 구입할 때 RLS가 있음을 알리고 성분을 확인하십시오
+* **⚠️ 감기약·수면보조제 주의** : 일반의약품 수면유도제와 종합감기약에 들어 있는 1세대 항히스타민제, 특히 diphenhydramine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">쿨드림연질캡슐</mark>](https://health.kr/drug/2009071505939)<mark style="color:blue;">]</mark>·doxylamine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아졸정</mark>](https://health.kr/drug/A11A2350A0139)<mark style="color:blue;">]</mark>·chlorpheniramine 등은 RLS를 악화할 수 있습니다. 불면이 심하더라도 임의로 복용하지 말고, 약국에서 수면유도제나 감기약을 구입할 때 RLS가 있음을 알리고 성분을 확인하십시오
 * **우울증 약 복용 중이라면** : 일부 항우울제가 RLS를 악화시킬 수 있습니다. 임의로 중단하지 말고 주치의와 상의하십시오. Bupropion은 다른 항우울제보다 RLS를 악화시킬 가능성이 낮을 수 있지만 RLS 자체를 치료하는 약은 아닙니다
 
 #### <mark style="color:$primary;">이럴 때는 의료진에게 알려 주세요</mark>
