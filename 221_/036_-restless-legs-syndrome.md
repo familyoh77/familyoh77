@@ -97,23 +97,7 @@
 
 ## <mark style="color:green;">진단</mark>
 
-* 병력으로 진단 : 움직임 충동이 휴식 시 시작되고, 움직이는 동안 일시적으로 호전되며, 저녁·야간에 심해지는지 확인
-* 철분 검사 : 혈청 철·TSAT의 시간대·식사에 따른 변동을 줄이기 위해 가능하면 아침 공복에 채혈
-  * 철분 함유 음식·보충제는 채혈 최소 24시간 전부터 피하고 <mark style="color:$info;">\[AASM 2025]</mark>, 경구 철분제는 48시간 전 중단 <mark style="color:$info;">\[RLS Foundation 2026]</mark>
-  * Ferritin, TSAT(= Fe/TIBC × 100), Fe, TIBC를 확인
-  * TSAT ≥45%가 반복되면 철분 투여를 보류하고 ferritin, 간질환·수혈력·가족력 및 다른 원인을 함께 평가
-  * 설명되지 않는 TSAT의 지속적 상승이나 철 과부하(ferritin 상승 동반 등)가 의심되면 혈액내과·소화기내과 의뢰 또는 혈색소증 유전자 검사를 고려
-  * 일반적인 철분 결핍 기준에 해당하거나 철결핍빈혈이 확인되면 원인 평가 : 월경과다, 상·하부 위장관 병변, 흡수장애, 채식, 잦은 헌혈, PPI·H2 차단제 사용 등
-
-{% hint style="info" %}
-Ferritin 수치는 측정법에 따라 차이가 큼. RLS Foundation 2026은 Beckman 또는 이에 상응하는 측정법을 기준으로 하며, 이 알고리듬의 기준값 75/100/300 ng/㎖는 Roche 측정법에서 각각 약 121/158/457 ng/㎖에 해당 <mark style="color:$info;">\[RLS Foundation 2026]</mark>. 가능하면 소속 검사실의 측정법을 확인
-{% endhint %}
-
-* 필요시 : CBC(철 지표 이상·빈혈 의심 시), BUN/Cr (신기능 평가), 혈당, 말초신경병증 평가
-* 필요시 수면다원검사(polysomnography) - 대부분 임상 진단으로 충분하여 일상적으로 불필요
-  * 동반 수면장애(특히 OSA)가 의심되거나, 증상이 비전형적이어서 감별이 어렵거나, RLS 조절 후에도 수면 문제가 지속될 때 시행
-* 중증도·치료 반응 평가 : 치료 전후의 빈도, 시작 시각, 수면 지연, 야간 각성과 재입면 시간을 문진으로 비교
-  * 정량 평가가 필요하면 IRLS 중증도 척도<mark style="background-color:red;">(10문항, 0\~40점; 0점 증상 없음, 1\~10점 경증, 11\~20점 중등도, 21\~30점 중증, 31\~40점 최중증)</mark> 사용 - 임상의는 [ePROVIDE](https://eprovide.mapi-trust.org/instruments/international-restless-legs-syndrome-study-group-severity-rating-scale#languages)에서 무료로 이용 가능
+* 병력으로 진단 : 움직임 충동이 휴식 시 시작되고, 움직이는 동안 일시적으로 호전되며, 저녁·야간에 심해지는지 확인 <mark style="background-color:red;">(진단 기준 참조)</mark>
 
 ### <mark style="color:orange;">진단 기준</mark>
 
@@ -145,6 +129,39 @@ Ferritin 수치는 측정법에 따라 차이가 큼. RLS Foundation 2026은 Bec
 ### <mark style="color:orange;">감별</mark>
 
 <table data-search="false"><thead><tr><th width="184">질환</th><th>RLS와의 차이점</th><th>핵심 감별 포인트</th></tr></thead><tbody><tr><td><strong>야간 다리 경련</strong><br>(Nocturnal leg cramp)</td><td>근육의 지속적 수축·뭉침이 보이거나 촉진되고 국소 통증이 뚜렷함</td><td>수축된 근육의 스트레칭으로 호전; 움직임 <em>충동</em>은 없음</td></tr><tr><td><strong>말초신경병증</strong></td><td>저림·화끈거림·감각저하가 지속적이고 양말·장갑 분포를 보일 수 있음</td><td>움직이는 동안의 일관된 호전과 뚜렷한 저녁·야간 우세가 없을 수 있음; RLS와 동반 가능하므로 신경학적 진찰 병행</td></tr><tr><td><strong>정좌불능증</strong><br>(Akathisia)</td><td>전신적 안절부절못함과 내적 초조감; 다리에 국한되지 않음</td><td>항정신병제·항구토제 등 원인 약물 확인; RLS 특유의 국소 감각과 저녁·야간 우세가 대개 없음</td></tr><tr><td><strong>PLMD</strong><br>(Periodic limb movement disorder)</td><td>수면 중 반복적 사지 움직임과 수면·주간 기능 장애</td><td>깨어 있을 때의 움직임 충동·이상 감각이 없음. PSG로 PLMS를 확인하고 RLS·OSA·약물 등 다른 원인을 배제해야 진단</td></tr><tr><td><strong>하지정맥류</strong></td><td>정맥 확장, 부종·묵직함·통증</td><td>육안·진찰 소견과 기립 시 악화 여부 확인; RLS의 네 가지 시간·활동 특성을 모두 충족하지 않음</td></tr><tr><td><strong>혈관성 파행</strong></td><td>보행으로 악화, 휴식으로 호전</td><td>움직임 충동 없음; 맥박·ABI 이상 여부 확인</td></tr><tr><td><strong>섬유근육통</strong></td><td>광범위 통증·피로·수면 장애</td><td>휴식 유발·움직이는 동안 호전·저녁 우세의 조합이 전형적이지 않음 (☞ <a href="../228_/153_-fibromyalgia.md">섬유근육통</a>)</td></tr><tr><td><strong>자세성 불편감</strong></td><td>특정 자세를 오래 유지할 때 발생</td><td>단순 자세 변경만으로 즉시 호전하며 반복적으로 움직일 충동이 없음</td></tr></tbody></table>
+
+### <mark style="color:orange;background-color:red;">검사</mark>
+
+* 철분 검사 : 혈청 철·TSAT의 시간대·식사에 따른 변동을 줄이기 위해 가능하면 아침 공복에 채혈
+  * 철분 함유 음식·보충제는 채혈 최소 24시간 전부터 피하고 <mark style="color:$info;">\[AASM 2025]</mark>, 경구 철분제는 48시간 전 중단 <mark style="color:$info;">\[RLS Foundation 2026]</mark>
+  * Ferritin, TSAT(= Fe/TIBC × 100), Fe, TIBC를 확인
+  * <mark style="background-color:red;">TSAT ≥45%가 반복되거나 설명되지 않는 상승이 지속되면 간질환·수혈력·가족력 등 원인을 평가하고, 철 과부하가 의심되면 혈액내과·소화기내과 의뢰 또는 혈색소증 유전자 검사를 고려 (철분 투여 여부는 약물 치료 참조)</mark>
+  * 일반적인 철분 결핍 기준에 해당하거나 철결핍빈혈이 확인되면 원인 평가 : 월경과다, 상·하부 위장관 병변, 흡수장애, 채식, 잦은 헌혈, PPI·H2 차단제 사용 등
+
+{% hint style="info" %}
+Ferritin 수치는 측정법에 따라 차이가 큼. RLS Foundation 2026은 Beckman 또는 이에 상응하는 측정법을 기준으로 하며, 이 알고리듬의 기준값 75/100/300 ng/㎖는 Roche 측정법에서 각각 약 121/158/457 ng/㎖에 해당 <mark style="color:$info;">\[RLS Foundation 2026]</mark>. 가능하면 소속 검사실의 측정법을 확인
+{% endhint %}
+
+* 필요시 : CBC(철 지표 이상·빈혈 의심 시), BUN/Cr (신기능 평가), 혈당, 말초신경병증 평가
+* 필요시 수면다원검사(polysomnography) - 대부분 임상 진단으로 충분하여 일상적으로 불필요
+  * 동반 수면장애(특히 OSA)가 의심되거나, 증상이 비전형적이어서 감별이 어렵거나, RLS 조절 후에도 수면 문제가 지속될 때 시행
+
+### <mark style="color:orange;">중증도 및 치료 반응 평가</mark>
+
+* 치료 전후의 증상 빈도, 시작 시각, 수면 지연, 야간 각성과 재입면 시간을 문진으로 비교
+* 정량 평가 : **한국판 국제하지불안척도(Korean version of the International Restless Legs Scale, K-IRLS, ver 2.2)** 사용 <mark style="color:$info;">\[대한신경과학회지 2010]</mark>
+  * <mark style="background-color:red;">지난 1주 동안의 증상을 환자 스스로 평가하며, 검사자는 환자가 문항을 잘못 이해한 경우 이를 명확히 설명하고 환자의 답변을 기록</mark>
+  * 총 10문항, 문항당 0\~4점, 총점 0\~40점. 점수가 높을수록 증상이 심함
+  * 진단을 대신하는 척도가 아니며, 치료 전후 중증도와 치료 반응을 비교하는 데 활용
+
+<table><thead><tr><th>총점</th><th>해석</th></tr></thead><tbody><tr><td><strong>0점</strong></td><td>평가 기간에 증상 없음</td></tr><tr><td><strong>1~10점</strong></td><td>경도</td></tr><tr><td><strong>11~20점</strong></td><td>중등도</td></tr><tr><td><strong>21~30점</strong></td><td>중증</td></tr><tr><td><strong>31~40점</strong></td><td>최중증</td></tr></tbody></table>
+
+* 해석 시 주의
+  * 2010년 한국판 타당도 연구에서는 0\~10점을 경도로 분류하였으나, 여기서는 0점을 별도로 표시함. 0점만으로 기존 RLS 진단이 배제되는 것은 아님
+  * 3번 문항 : 움직임에 의한 증상 완화를 평가. 0점은 '하지불안증상이 없었다', 1점은 '거의 완전히 줄어들었다'이므로, 움직여서 증상이 완전히 호전된다는 이유로 0점을 부여하지 않음
+  * <mark style="background-color:red;">8번 문항 : 증상이 있을 때의 평균적인 심한 정도를 묻지만, 응답 선택지는 하루 중 증상 지속시간(＜1시간, 1\~3시간, 3\~8시간, ≥8시간)으로 구분되며, 0점은 '없었다'임. 원문 문항과 응답 선택지를 그대로 사용</mark>
+* 설문 원문 : [대한신경과학회지 2010, 부록 1(268쪽)](https://www.jkna.org/upload/pdf/201004003.pdf#page=6)
+  * 설문지 이용·복제·재수록 조건은 [ePROVIDE](https://eprovide.mapi-trust.org/instruments/international-restless-legs-syndrome-study-group-severity-rating-scale)에서 확인
 
 ***
 
@@ -266,7 +283,7 @@ Ferritin 수치는 측정법에 따라 차이가 큼. RLS Foundation 2026은 Bec
 
 **IV ferric carboxymaltose**
 
-* 적절한 철 상태의 성인 RLS에서 강력 권고 <mark style="color:$info;">\[AASM 2025]</mark>. 임상 반응은 최대 6\~8주까지 지연될 수 있음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">페린젝트주</mark>](https://health.kr/drug/2010061500005) <mark style="color:blue;">·</mark> [<mark style="color:blue;">500 ㎎/10 ㎖</mark>](https://health.kr/drug/2024042900002)<mark style="color:blue;">]</mark>
+* 적절한 철 상태<mark style="background-color:red;">(위 표의 AASM 2025 기준)</mark>의 성인 RLS에서 강력 권고 <mark style="color:$info;">\[AASM 2025]</mark>. 임상 반응은 최대 6\~8주까지 지연될 수 있음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">페린젝트주</mark>](https://health.kr/drug/2010061500005) <mark style="color:blue;">·</mark> [<mark style="color:blue;">500 ㎎/10 ㎖</mark>](https://health.kr/drug/2024042900002)<mark style="color:blue;">]</mark>
 * 철결핍에 대한 제품 적응증·용법을 충족하는 투여와, 이를 벗어난 RLS 증상 치료 목적의 투여를 구분함. 후자는 허가 외 사용에 해당하며, 급여 여부는 별도 기준 확인
   * <mark style="background-color:red;">RLS 연구에서 흔히 쓰는 총 1,000 ㎎은 제품 허가사항의 Hb·체중별 총 투여량과 다를 수 있음 (처방례 3-1 참조)</mark>
 * 금기 : 철결핍 이외의 빈혈, 철 과부하·철 이용장애, 진행형 세균혈증, 다른 비경구 철 제제에 대한 중대한 과민반응 병력
@@ -295,10 +312,10 @@ Ferritin 수치는 측정법에 따라 차이가 큼. RLS Foundation 2026은 Bec
 
 #### <mark style="color:$primary;">Gabapentinoids (α2δ 칼슘통로 리간드)</mark>
 
-* 1차 선택 <mark style="color:$info;">\[AASM 2025 강력 권고]</mark>. 치료 용량에서 약 70%에서 유효
+* 1차 선택 <mark style="color:$info;">\[AASM 2025 강력 권고]</mark>
 * gabapentin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">뉴론틴</mark>](https://www.health.kr/drug/A11ABBBBB1034) <mark style="color:blue;">·</mark> [<mark style="color:blue;">100 ㎎</mark>](https://health.kr/drug/A11ABBBBB1033)<mark style="color:blue;">]</mark>·pregabalin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리리카</mark>](https://health.kr/drug/A11AOOOOO8537) <mark style="color:blue;">·</mark> [<mark style="color:blue;">50 ㎎</mark>](https://health.kr/drug/2018022700008)<mark style="color:blue;">]</mark> : <mark style="background-color:red;">두 약제 모두 RLS 적응증 미승인(허가 외 사용, 비급여 가능)</mark>
 * 장점 : 도파민성 약물에서와 같은 augmentation 위험이 낮고 수면 개선, 불안·통증 동반 시 유리
-* 주의 : 어지럼, 보행 불안정·낙상, 졸림, 인지 저하, 부종, 체중 증가(약 20%), 우울 악화·자살사고, 오남용 가능성(특히 opioid 사용장애 병력)
+* 주의 : 어지럼, 보행 불안정·낙상, 졸림, 인지 저하, 부종, <mark style="background-color:red;">체중 증가</mark>, 우울 악화·자살사고, 오남용 가능성(특히 opioid 사용장애 병력)
   * 고령자, OSA·COPD 등 호흡기 질환, opioid·benzodiazepine·기타 중추신경억제제 병용 시 진정과 호흡억제 위험 증가
   * gabapentin 금기 : 급성췌장염, 결신발작 또는 이를 포함한 혼합발작
 * 용법 : 증상 발생 1\~2시간 전 저녁 또는 취침 전, 필요하면 저녁·취침 전 2회로 분할 (고령자에서는 low & slow)
@@ -373,7 +390,7 @@ Ferritin 수치는 측정법에 따라 차이가 큼. RLS Foundation 2026은 Bec
 
 #### <mark style="color:$primary;">저용량 Opioid</mark>
 
-* 저용량에서는 효과가 대체로 좋고, 장기간 용량이 안정적으로 유지되는 경우가 대부분임
+* 저용량에서는 효과가 대체로 좋고, 장기간 용량이 안정적으로 유지되는 경우가 대부분임 <mark style="color:$info;background-color:red;">\[AASM 2025 조건부 권고]</mark>
 * 철분 치료와 gabapentinoid가 불충분하거나 불내성인 만성 지속형 RLS에서 환자와 상의하여 저용량 opioid 또는 도파민 작용제를 선택
 * 도파민 작용제의 augmentation이 발생한 경우에는 감량을 돕기 위해 저용량 opioid를 도입할 수 있음
 
@@ -405,8 +422,11 @@ Ferritin 수치는 측정법에 따라 차이가 큼. RLS Foundation 2026은 Bec
 
 * dipyridamole : AASM 2025 조건부 권고(낮은 근거 확실성)이나 국내 유통 확인 안 됨
 
-#### <mark style="color:$primary;">근거 불충분 약제·보충제</mark>
+#### <mark style="color:$primary;background-color:red;">권고하지 않거나 근거가 불충분한 약제·보충제</mark>
 
+* <mark style="background-color:red;">clonazepam·carbamazepine·valproic acid·valerian : 사용하지 않을 것을 제안</mark> <mark style="color:$info;background-color:red;">\[AASM 2025 조건부 권고 반대]</mark>
+  * <mark style="background-color:red;">clonazepam은 수면 개선 목적으로 흔히 쓰이나 RLS 치료제로 권하지 않음</mark>
+* <mark style="background-color:red;">cabergoline : 사용하지 않을 것을 권고</mark> <mark style="color:$info;background-color:red;">\[AASM 2025 강력 권고 반대]</mark>
 * clonidine·baclofen : 근거가 매우 제한적이며 AASM 2025 권고 약제가 아니므로 일상적 사용을 권고하지 않음
 * Mg, Vit B12, folate 등 비타민·미네랄 : 확인된 결핍이 있을 때만 보충; RLS 자체 치료 효과는 확립되지 않음(투석 환자의 비타민 C는 예외, 아래 참조)
 
@@ -440,7 +460,7 @@ Ferritin 수치는 측정법에 따라 차이가 큼. RLS Foundation 2026은 Bec
 * pregabalin : <mark style="background-color:red;">CrCl에 따라 감량한 매일 용량에 4시간 혈액투석 후 보충용량을 추가하는 제품 용법을 기준으로 개별화</mark>
   * <mark style="background-color:red;">투석일에만 투여하는 gabapentin 용법과 구분하며, 두 약제 모두 진정·보행 불안정·호흡억제를 주의 깊게 관찰</mark> (☞ [통증](../220_/001_-pain.md))
 * opioid가 필요하면 신기능에 따른 용량 조절이 필요 없는 buprenorphine 패취를 우선 고려
-* 도파민 작용제 : pramipexole은 콩팥으로 배설되고, ropinirole은 CrCl ＜30 ㎖/min에서 <mark style="background-color:red;">권장되지 않음</mark>
+* <mark style="background-color:red;">도파민성 약물 : levodopa의 표준적 사용은 피함</mark> <mark style="color:$info;background-color:red;">\[AASM 2025 조건부 권고 반대]</mark><mark style="background-color:red;">.</mark> pramipexole은 콩팥으로 배설되고, ropinirole은 CrCl ＜30 ㎖/min에서 <mark style="background-color:red;">권장되지 않음</mark>
 
 #### <mark style="color:$primary;">수술 전후 관리</mark>
 
@@ -588,6 +608,7 @@ Ferritin 수치는 측정법에 따라 차이가 큼. RLS Foundation 2026은 Bec
 ### <mark style="color:orange;">임상 근거</mark>
 
 * \[IRLSSG 2014] [Allen RP, et al. Restless legs syndrome/Willis-Ekbom disease diagnostic criteria: updated International Restless Legs Syndrome Study Group (IRLSSG) consensus criteria - history, rationale, description, and significance. Sleep Med. 2014;15(8):860-873.](https://doi.org/10.1016/j.sleep.2014.03.025) - 하지불안증후군의 필수 진단 기준과 유사 증상 배제
+* \[대한신경과학회지 2010] [양준규 외. 한국판 국제하지불안척도와 하지불안증후군 삶의 질 설문지의 신뢰도 및 타당도 연구. 대한신경과학회지. 2010;28(4):263-269.](https://www.jkna.org/upload/pdf/201004003.pdf) - K-IRLS ver 2.2의 신뢰도·타당도 및 한국어 설문 원문(부록 1)
 * \[AASM 2025] [Winkelman JW, et al. Treatment of restless legs syndrome and periodic limb movement disorder: an American Academy of Sleep Medicine clinical practice guideline. J Clin Sleep Med. 2025;21(1):137-152.](https://doi.org/10.5664/jcsm.11390) - 철 상태 평가·보충, gabapentinoid와 dopamine agonist의 권고 강도; 증강 위험
 * \[RLS Foundation 2026] [Silber MH, et al.; Scientific and Medical Advisory Board of the RLS Foundation. An Updated Algorithm for the Management of Restless Legs Syndrome. Mayo Clin Proc. 2026;101(9):1561-1588.](https://doi.org/10.1016/j.mayocp.2026.05.010) - 2026년 철 보충·약물 선택·난치성 RLS 알고리듬; 철 지표 기준은 AASM 2025와 구분해 확인
 * \[Sleep Med 2007] [García-Borreguero D, et al. Diagnostic standards for dopaminergic augmentation of restless legs syndrome: report from a World Association of Sleep Medicine - International Restless Legs Syndrome Study Group consensus conference at the Max Planck Institute. Sleep Med. 2007;8(5):520-530.](https://doi.org/10.1016/j.sleep.2007.03.022) - 도파민성 약물에 의한 증강의 진단 기준; 단순 악화·반동과 구분
