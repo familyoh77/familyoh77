@@ -128,7 +128,7 @@
 
 ### <mark style="color:orange;">감별</mark>
 
-<table data-search="false"><thead><tr><th width="184">질환</th><th>RLS와의 차이점</th><th>핵심 감별 포인트</th></tr></thead><tbody><tr><td><strong>야간 다리 경련</strong><br/>(Nocturnal leg cramp)</td><td>근육의 지속적 수축·뭉침이 보이거나 촉진되고 국소 통증이 뚜렷함</td><td>수축된 근육의 스트레칭으로 호전; 움직임 <em>충동</em>은 없음</td></tr><tr><td><strong>말초신경병증</strong></td><td>저림·화끈거림·감각저하가 지속적이고 양말·장갑 분포를 보일 수 있음</td><td>움직이는 동안의 일관된 호전과 뚜렷한 저녁·야간 우세가 없을 수 있음; RLS와 동반 가능하므로 신경학적 진찰 병행</td></tr><tr><td><strong>정좌불능증</strong><br/>(Akathisia)</td><td>전신적 안절부절못함과 내적 초조감; 다리에 국한되지 않음</td><td>항정신병제·항구토제 등 원인 약물 확인; RLS 특유의 국소 감각과 저녁·야간 우세가 대개 없음</td></tr><tr><td><strong>PLMD</strong><br/>(Periodic limb movement disorder)</td><td>수면 중 반복적 사지 움직임과 수면·주간 기능 장애</td><td>깨어 있을 때의 움직임 충동·이상 감각이 없음. PSG로 PLMS를 확인하고 RLS·OSA·약물 등 다른 원인을 배제해야 진단</td></tr><tr><td><strong>하지정맥류</strong></td><td>정맥 확장, 부종·묵직함·통증</td><td>육안·진찰 소견과 기립 시 악화 여부 확인; RLS의 네 가지 시간·활동 특성을 모두 충족하지 않음</td></tr><tr><td><strong>혈관성 파행</strong></td><td>보행으로 악화, 휴식으로 호전</td><td>움직임 충동 없음; 맥박·ABI 이상 여부 확인</td></tr><tr><td><strong>섬유근육통</strong></td><td>광범위 통증·피로·수면 장애</td><td>휴식 유발·움직이는 동안 호전·저녁 우세의 조합이 전형적이지 않음 (☞ <a href="../228_/153_-fibromyalgia.md">섬유근육통</a>)</td></tr><tr><td><strong>자세성 불편감</strong></td><td>특정 자세를 오래 유지할 때 발생</td><td>단순 자세 변경만으로 즉시 호전하며 반복적으로 움직일 충동이 없음</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="184">질환</th><th>RLS와의 차이점</th><th>핵심 감별 포인트</th></tr></thead><tbody><tr><td><strong>야간 다리 경련</strong><br>(Nocturnal leg cramp)</td><td>근육의 지속적 수축·뭉침이 보이거나 촉진되고 국소 통증이 뚜렷함</td><td>수축된 근육의 스트레칭으로 호전; 움직임 <em>충동</em>은 없음</td></tr><tr><td><strong>말초신경병증</strong></td><td>저림·화끈거림·감각저하가 지속적이고 양말·장갑 분포를 보일 수 있음</td><td>움직이는 동안의 일관된 호전과 뚜렷한 저녁·야간 우세가 없을 수 있음; RLS와 동반 가능하므로 신경학적 진찰 병행</td></tr><tr><td><strong>정좌불능증</strong><br>(Akathisia)</td><td>전신적 안절부절못함과 내적 초조감; 다리에 국한되지 않음</td><td>항정신병제·항구토제 등 원인 약물 확인; RLS 특유의 국소 감각과 저녁·야간 우세가 대개 없음</td></tr><tr><td><strong>PLMD</strong><br>(Periodic limb movement disorder)</td><td>수면 중 반복적 사지 움직임과 수면·주간 기능 장애</td><td>깨어 있을 때의 움직임 충동·이상 감각이 없음. PSG로 PLMS를 확인하고 RLS·OSA·약물 등 다른 원인을 배제해야 진단</td></tr><tr><td><strong>하지정맥류</strong></td><td>정맥 확장, 부종·묵직함·통증</td><td>육안·진찰 소견과 기립 시 악화 여부 확인; RLS의 네 가지 시간·활동 특성을 모두 충족하지 않음</td></tr><tr><td><strong>혈관성 파행</strong></td><td>보행으로 악화, 휴식으로 호전</td><td>움직임 충동 없음; 맥박·ABI 이상 여부 확인</td></tr><tr><td><strong>섬유근육통</strong></td><td>광범위 통증·피로·수면 장애</td><td>휴식 유발·움직이는 동안 호전·저녁 우세의 조합이 전형적이지 않음 (☞ <a href="../228_/153_-fibromyalgia.md">섬유근육통</a>)</td></tr><tr><td><strong>자세성 불편감</strong></td><td>특정 자세를 오래 유지할 때 발생</td><td>단순 자세 변경만으로 즉시 호전하며 반복적으로 움직일 충동이 없음</td></tr></tbody></table>
 
 ### <mark style="color:orange;">검사</mark>
 
@@ -191,7 +191,7 @@ flowchart TD
     class H,I,K,F care
 ```
 
-<p align="center"><strong>하지불안증후군 진단 및 치료 알고리듬</strong><br/><em><mark style="color:$info;">저자 재구성 (참고 문헌 : IRLSSG 2014, AASM 2025, RLS Foundation 2026)</mark></em></p>
+<p align="center"><strong>하지불안증후군 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : IRLSSG 2014, AASM 2025, RLS Foundation 2026)</mark></em></p>
 
 ***
 
@@ -280,7 +280,7 @@ flowchart TD
 * 모든 임상적으로 유의한 RLS에서 ferritin과 TSAT를 측정 (채혈 조건은 진단 참조)
 * AASM 2025와 RLS Foundation 2026은 근거의 성격과 IV 철분 고려 범위가 다르므로 구분하여 적용
 
-<table><thead><tr><th width="172">기준</th><th>철 지표</th><th>임상적 해석</th></tr></thead><tbody><tr><td><strong>AASM 2025</strong><br/><strong>Good practice statement</strong></td><td>Ferritin ≤75 ng/㎖ 또는 TSAT ＜20%</td><td>경구 또는 IV 철분 고려. Ferritin 75~100 ng/㎖ 구간은 다음 행 참조</td></tr><tr><td><strong>AASM 2025</strong><br/><strong>Good practice statement</strong></td><td>Ferritin 75~100 ng/㎖</td><td>철분 치료 시 IV 제형 사용</td></tr><tr><td><strong>RLS Foundation 2026</strong><br/><strong>전문가 알고리듬</strong></td><td>Ferritin ≤75 ng/㎖ 및 TSAT ＜45%</td><td>경구 철분 고려. 염증성 질환에서는 TSAT ＜20%가 더 나은 결핍 지표</td></tr><tr><td><strong>RLS Foundation 2026</strong><br/><strong>전문가 알고리듬</strong></td><td>만성 지속형 RLS, ferritin 75~300 ng/㎖ 및 TSAT ＜45%</td><td>IV 철분 고려. AASM 기준보다 넓은 전문가 합의 범위로, 증상 정도·철 과부하 위험을 함께 평가</td></tr><tr><td><strong>RLS Foundation 2026</strong><br/><strong>전문가 알고리듬</strong></td><td>만성 지속형 RLS, ferritin ＜75 ng/㎖ 및 TSAT ＜45%</td><td>경구 흡수장애·불내성, 3개월 경구 치료 후 호전 없음, 또는 중증으로 빠른 반응이 필요할 때 IV 철분 고려</td></tr></tbody></table>
+<table><thead><tr><th width="172">기준</th><th>철 지표</th><th>임상적 해석</th></tr></thead><tbody><tr><td><strong>AASM 2025</strong><br><strong>Good practice statement</strong></td><td>Ferritin ≤75 ng/㎖ 또는 TSAT ＜20%</td><td>경구 또는 IV 철분 고려. Ferritin 75~100 ng/㎖ 구간은 다음 행 참조</td></tr><tr><td><strong>AASM 2025</strong><br><strong>Good practice statement</strong></td><td>Ferritin 75~100 ng/㎖</td><td>철분 치료 시 IV 제형 사용</td></tr><tr><td><strong>RLS Foundation 2026</strong><br><strong>전문가 알고리듬</strong></td><td>Ferritin ≤75 ng/㎖ 및 TSAT ＜45%</td><td>경구 철분 고려. 염증성 질환에서는 TSAT ＜20%가 더 나은 결핍 지표</td></tr><tr><td><strong>RLS Foundation 2026</strong><br><strong>전문가 알고리듬</strong></td><td>만성 지속형 RLS, ferritin 75~300 ng/㎖ 및 TSAT ＜45%</td><td>IV 철분 고려. AASM 기준보다 넓은 전문가 합의 범위로, 증상 정도·철 과부하 위험을 함께 평가</td></tr><tr><td><strong>RLS Foundation 2026</strong><br><strong>전문가 알고리듬</strong></td><td>만성 지속형 RLS, ferritin ＜75 ng/㎖ 및 TSAT ＜45%</td><td>경구 흡수장애·불내성, 3개월 경구 치료 후 호전 없음, 또는 중증으로 빠른 반응이 필요할 때 IV 철분 고려</td></tr></tbody></table>
 
 * ferritin 75 ng/㎖는 경구 철분(≤75 ng/㎖)과 IV 철분(75\~300 ng/㎖) 고려 범위가 겹치며, 증상과 치료 상황에 따라 경로를 결정
 * ferritin ＞300 ng/㎖ 또는 TSAT ≥45%이면 철 과부하 위험 때문에 IV 철분을 투여하지 않음
@@ -306,7 +306,7 @@ flowchart TD
 
 **IV ferric carboxymaltose**
 
-* 적절한 철 상태(위 표의 AASM 2025 기준)의 성인 RLS에서 강력 권고 <mark style="color:$info;">\[AASM 2025]</mark>. 임상 반응은 최대 6\~8주까지 지연될 수 있음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">페린젝트주</mark>](https://health.kr/drug/2010061500005) <mark style="color:blue;">·</mark> [<mark style="color:blue;">500 ㎎/10 ㎖</mark>](https://health.kr/drug/2024042900002)<mark style="color:blue;">]</mark>
+* 적절한 철 상태(위 표의 AASM 2025 기준)의 성인 RLS에서 강력 권고 <mark style="color:$info;">\[AASM 2025]</mark>. 임상 반응은 최대 6\~8주까지 지연될 수 있음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">페린젝트주</mark>](https://health.kr/drug/2010061500005)<mark style="color:blue;">]</mark>
 * 철결핍에 대한 제품 적응증·용법을 충족하는 투여와, 이를 벗어난 RLS 증상 치료 목적의 투여를 구분함. 후자는 허가 외 사용에 해당하며, 급여 여부는 별도 기준 확인
   * RLS 연구에서 흔히 쓰는 총 1,000 ㎎은 제품 허가사항의 Hb·체중별 총 투여량과 다를 수 있음 (처방례 3-1 참조)
 * 금기 : 철결핍 이외의 빈혈, 철 과부하·철 이용장애, 진행형 세균혈증, 다른 비경구 철 제제에 대한 중대한 과민반응 병력
@@ -336,15 +336,15 @@ flowchart TD
 #### <mark style="color:$primary;">Gabapentinoids (α2δ 칼슘통로 리간드)</mark>
 
 * 1차 선택 <mark style="color:$info;">\[AASM 2025 강력 권고]</mark>
-* gabapentin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">뉴론틴</mark>](https://www.health.kr/drug/A11ABBBBB1034) <mark style="color:blue;">·</mark> [<mark style="color:blue;">100 ㎎</mark>](https://health.kr/drug/A11ABBBBB1033)<mark style="color:blue;">]</mark>·pregabalin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리리카</mark>](https://health.kr/drug/A11AOOOOO8537) <mark style="color:blue;">·</mark> [<mark style="color:blue;">50 ㎎</mark>](https://health.kr/drug/2018022700008)<mark style="color:blue;">]</mark> : 두 약제 모두 RLS 적응증 미승인(허가 외 사용, 비급여 가능)
+* gabapentin·pregabalin : 두 약제 모두 RLS 적응증 미승인(허가 외 사용, 비급여 가능)
 * 장점 : 도파민성 약물에서와 같은 augmentation 위험이 낮고 수면 개선, 불안·통증 동반 시 유리
 * 주의 : 어지럼, 보행 불안정·낙상, 졸림, 인지 저하, 부종, 체중 증가, 우울 악화·자살사고, 오남용 가능성(특히 opioid 사용장애 병력)
   * 고령자, OSA·COPD 등 호흡기 질환, opioid·benzodiazepine·기타 중추신경억제제 병용 시 진정과 호흡억제 위험 증가
   * gabapentin 금기 : 급성췌장염, 결신발작 또는 이를 포함한 혼합발작
 * 용법 : 증상 발생 1\~2시간 전 저녁 또는 취침 전, 필요하면 저녁·취침 전 2회로 분할 (고령자에서는 low & slow)
-* gabapentin : 300 ㎎(고령자 100 ㎎) qd(저녁)로 시작, 수일 간격으로 증량 → 통상 유효 용량 900\~1,800 ㎎/d, 드물게 3,600 ㎎/d
+* gabapentin <mark style="color:blue;">\[뉴론틴]</mark> : [300 ㎎](https://www.health.kr/drug/A11ABBBBB1034)(고령자 [<mark style="color:blue;">100 ㎎</mark>](https://health.kr/drug/A11ABBBBB1033)) qd(저녁)로 시작, 수일 간격으로 증량 → 통상 유효 용량 900\~1,800 ㎎/d, 드물게 3,600 ㎎/d
   * 600 ㎎을 넘는 단회 투여에서는 흡수가 용량에 비례하지 않으므로 고용량이 필요하면 저녁 시간대 분할 투여
-* pregabalin : 75 ㎎(고령자 50 ㎎) qd(저녁)로 시작 → 통상 300 ㎎/d(필요시 150\~600 ㎎/d 범위에서 조절, 최대 600 ㎎/d)
+* pregabalin <mark style="color:blue;">\[리리카]</mark> : [75 ㎎](https://health.kr/drug/A11AOOOOO8537)(고령자 [<mark style="color:blue;">50 ㎎</mark>](https://health.kr/drug/2018022700008)) qd(저녁)로 시작 → 통상 [300 ㎎](https://health.kr/drug/A11AOOOOO9637)/d(필요시 [150](https://health.kr/drug/A11AOOOOO8538)\~600 ㎎/d 범위에서 조절, 최대 600 ㎎/d)
 * gabapentin enacarbil : 미허가 (FDA가 RLS에 허가한 유일한 gabapentinoid)
 * 중단 : gabapentin·pregabalin을 갑자기 끊지 않고, 통상 최소 1주 이상에 걸쳐 감량; 장기·고용량 복용에서는 더 긴 감량 기간을 개별화
 
@@ -362,13 +362,13 @@ flowchart TD
 * 사용 조건 : augmentation과 충동조절장애를 교육하고, 스스로 증량하지 않으며 악화 시 즉시 알리도록 함
   * 최대 용량을 넘기지 않고, 최소 6개월마다 재방문하여 환자와 배우자에게 증상 악화와 충동 행동을 확인 <mark style="color:$info;">\[RLS Foundation 2026]</mark>
 * Augmentation이 의심되면 증량하지 말고, 대체 치료를 먼저 도입한 뒤 서서히 감량
-* pramipexole : 0.125 ㎎ qd, 취침 2\~3시간 전 → 필요시 4\~7일마다 0.25 ㎎, 0.5 ㎎으로 증량
-  * 허가사항의 권장 증량표는 0.5 ㎎ qd까지이며, 전문가 권장 최대량도 0.5 ㎎/d임. 임상시험에서 0.75 ㎎까지 사용되었으나 추가 이득은 입증되지 않음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">미라프</mark>](https://health.kr/drug/2015031700013) <mark style="color:blue;">·</mark> [<mark style="color:blue;">0.25 ㎎</mark>](https://health.kr/drug/2014061100005) <mark style="color:blue;">·</mark> [<mark style="color:blue;">0.5 ㎎</mark>](https://health.kr/drug/2015031700014)<mark style="color:blue;">]</mark>
+* pramipexole <mark style="color:blue;">\[미라프]</mark> : [0.125 ㎎](https://health.kr/drug/2015031700013) qd, 취침 2\~3시간 전 → 필요시 4\~7일마다 [<mark style="color:blue;">0.25 ㎎</mark>](https://health.kr/drug/2014061100005), [<mark style="color:blue;">0.5 ㎎</mark>](https://health.kr/drug/2015031700014)으로 증량
+  * 허가사항의 권장 증량표는 0.5 ㎎ qd까지이며, 전문가 권장 최대량도 0.5 ㎎/d임. 임상시험에서 0.75 ㎎까지 사용되었으나 추가 이득은 입증되지 않음
   * 중등증 및 중증의 특발성 RLS에 허가
   * CrCl 20\~60 ㎖/min에서는 14일 간격으로 증량
   * RLS 유효 용량(0.125\~0.5 ㎎/d)은 파킨슨병 용량보다 훨씬 낮으므로 파킨슨병 용량 기준으로 처방하지 않도록 주의
-* ropinirole : 0.25 ㎎ qd 취침 1\~3시간 전(2일) → 3일째부터 0.5 ㎎ → 이후 주 단위 증량
-  * 최대 4 ㎎/d 허가이지만 augmentation 위험 때문에 2 ㎎/d를 넘기지 않음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리큅</mark>](https://health.kr/drug/A11ABBBBB0597)<mark style="color:blue;">]</mark>
+* ropinirole <mark style="color:blue;">\[리큅]</mark> : [0.25 ㎎](https://health.kr/drug/A11ABBBBB0597) qd 취침 1\~3시간 전(2일) → 3일째부터 0.5 ㎎ → 이후 주 단위 증량
+  * 최대 4 ㎎/d 허가이지만 augmentation 위험 때문에 [2 ㎎](https://health.kr/drug/A11AKP08G2620)/d를 넘기지 않음
   * 중등증 및 중증의 원발성 RLS에 허가
   * 금기 : 임부·수유부·임신 가능성이 있는 여성
   * 이차성 RLS(신부전·철분 결핍·임신)와 약물 유발 정좌불능증에는 사용하지 않음
@@ -408,7 +408,7 @@ flowchart TD
 
 * 특정 상황에서 발생하는 간헐적 증상에 필요시 선택할 수 있으나 주 3회 이내로 제한
 * 만성 지속형 RLS의 일상적 사용은 높은 augmentation 위험 때문에 피함 <mark style="color:$info;">\[AASM 2025 표준 사용 조건부 권고 반대]</mark>
-* carbidopa/levodopa : 25/100 ㎎ ½\~1정을 유발 상황 30분 전 또는 증상 시작 시 간헐적으로 사용(주 3회 이내), 고단백 식사와 함께 복용하지 않음 - RLS 적응증 미승인(허가 외 사용) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">퍼킨정 25-100</mark>](https://health.kr/drug/A11A0920A0216)<mark style="color:blue;">]</mark>
+* carbidopa/levodopa <mark style="color:blue;">\[퍼킨정]</mark> : [25/100 ㎎](https://health.kr/drug/A11A0920A0216) ½\~1정을 유발 상황 30분 전 또는 증상 시작 시 간헐적으로 사용(주 3회 이내), 고단백 식사와 함께 복용하지 않음 - RLS 적응증 미승인(허가 외 사용)
   * 금기 : 협우각형 녹내장, 흑색종 병력 또는 미진단·의심 피부병변, MAO 억제제 투여 중. haloperidol·metoclopramide와 병용금기
 
 #### <mark style="color:$primary;">저용량 Opioid</mark>
@@ -427,13 +427,13 @@ flowchart TD
 • RLS 치료 목적은 허가 외 사용이며 비급여 가능성이 높음
 {% endhint %}
 
-* oxycodone/naloxone 서방정 : 5/2.5 ㎎ 저녁 또는 bid로 시작, 통상 oxycodone 10\~30 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타진서방정</mark>](https://health.kr/drug/2011071900001)<mark style="color:blue;">]</mark>
+* oxycodone/naloxone 서방정 <mark style="color:blue;">\[타진서방정]</mark> : [5/2.5 ㎎](https://health.kr/drug/2011071900001) 저녁 또는 bid로 시작, 통상 oxycodone 10\~30 ㎎/d
   * 저녁·야간에 주로 증상이 발생하면 저녁에 비중을 둔 비대칭 투여 가능
   * 위 저녁 1회 시작 등은 RLS의 허가 외 용법임
     * 타진서방정의 통증 허가 용법은 정해진 용량을 1일 2회(통상 12시간 간격) 투여하는 방식이며, RLS 처방은 전문진료에서 개별화
     * 비암성 통증용 속효성 제제 선행 원칙을 RLS에 일률 적용하지 않음 (☞ [통증](../220_/001_-pain.md))
   * 금기 : 저산소증 또는 과탄산혈증을 동반한 중증 호흡저하, 중증 COPD, 폐성심, 중증 천식, 중등도 이상 간장애, 임부·수유부
-* buprenorphine 경피 패취 : 5 ㎍/h 7일 부착으로 시작, 용량은 3일(72시간) 이상 간격으로 조절; 용량 안정 후 패취는 7일마다 교체 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">노스판패취</mark>](https://www.health.kr/drug/A11APPPPP0767)<mark style="color:blue;">]</mark>. 용량 조절 간격과 정기 교체 간격을 구분 (☞ [통증](../220_/001_-pain.md))
+* buprenorphine 경피 패취 <mark style="color:blue;">\[노스판패취]</mark> : [5 ㎍](https://www.health.kr/drug/A11APPPPP0767)/h 7일 부착으로 시작, 용량은 3일(72시간) 이상 간격으로 조절; 용량 안정 후 패취는 7일마다 교체. 용량 조절 간격과 정기 교체 간격을 구분 (☞ [통증](../220_/001_-pain.md))
   * 신기능에 따른 용량 조절이 필요 없음. 금기 : 중증 호흡기능 장애·호흡억제상태, 임부·임신 가능성이 있는 여성. morphine과 병용금기
   * 다른 opioid로 전환할 때는 일반적으로 패취 제거 후 24시간 이내에 다른 opioid를 연속 투여하지 않음
   * 부착 부위를 온찜질·핫팩·전기담요·온탕 등 외부 열원에 노출하지 않음(흡수 증가). 발열·체온 상승도 흡수를 증가시킬 수 있으므로 과진정·호흡억제를 관찰하고 필요시 용량 조정
@@ -476,7 +476,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">말기콩팥병·투석 환자</mark>
 
-* 철분 결핍 교정 : ferritin ＜200 ng/㎖ 및 TSAT ＜20%인 말기콩팥병 환자에서 IV iron sucrose를 AASM 2025가 조건부 권고(투석 회로 투여 가능) <mark style="color:blue;">\[베노훼럼주]</mark>
+* 철분 결핍 교정 : ferritin ＜200 ng/㎖ 및 TSAT ＜20%인 말기콩팥병 환자에서 IV iron sucrose를 AASM 2025가 조건부 권고(투석 회로 투여 가능) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">베노훼럼주</mark>](https://www.health.kr/drug/A11ABBBBB2087)<mark style="color:blue;">]</mark>
 * 비타민 C 보충 <mark style="color:$info;">\[AASM 2025 조건부 권고]</mark>, 운동, 마사지, 투석액 온도 낮추기
 * 콩팥이식 후 호전되거나 소실되는 경우가 많음
 * gabapentin : 저용량 투석 후 투여를 전문진료에서 개별화 <mark style="color:$info;">\[AASM 2025 조건부 권고]</mark>
