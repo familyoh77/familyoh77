@@ -97,7 +97,7 @@
 
 ## <mark style="color:green;">진단</mark>
 
-* 병력으로 진단 : 움직임 충동이 휴식 시 시작되고, 움직이는 동안 일시적으로 호전되며, 저녁·야간에 심해지는지 확인 <mark style="background-color:red;">(진단 기준 참조)</mark>
+* 병력으로 진단 : 움직임 충동이 휴식 시 시작되고, 움직이는 동안 일시적으로 호전되며, 저녁·야간에 심해지는지 확인
 
 ### <mark style="color:orange;">진단 기준</mark>
 
@@ -149,15 +149,13 @@ Ferritin 수치는 측정법에 따라 차이가 큼. RLS Foundation 2026은 Bec
 ### <mark style="color:orange;">중증도 및 치료 반응 평가</mark>
 
 * 치료 전후의 증상 빈도, 시작 시각, 수면 지연, 야간 각성과 재입면 시간을 문진으로 비교
-* 정량 평가 : **한국판 국제하지불안척도(Korean version of the International Restless Legs Scale, K-IRLS, ver 2.2)** 사용 <mark style="color:$info;">\[대한신경과학회지 2010]</mark>
-  * <mark style="background-color:red;">지난 1주 동안의 증상을 환자 스스로 평가하며, 검사자는 환자가 문항을 잘못 이해한 경우 이를 명확히 설명하고 환자의 답변을 기록</mark>
-  * 총 10문항, 문항당 0\~4점, 총점 0\~40점. 점수가 높을수록 증상이 심함
+* 정량 평가 : 한국판 국제하지불안척도(Korean version of the International Restless Legs Scale, K-IRLS, ver 2.2) 사용 <mark style="color:$info;">\[대한신경과학회지 2010]</mark>
+  * <mark style="background-color:red;">지난 1주 동안의 증상을 환자 스스로 평가</mark>
+  * 총 10문항으로, 각 문항은 0점(해당 증상·영향 없음)\~4점(해당 항목에서 가장 심한 상태)으로 평가하여 합산(총점 0\~40점). 구체적인 응답 기준은 문항마다 다르며, 총점이 높을수록 증상이 심함
+  * 총점에 따른 해석 : 0점은 평가 기간에 증상 없음, 1\~10점은 경도, 11\~20점은 중등도, 21\~30점은 중증, 31\~40점은 최중증
   * 진단을 대신하는 척도가 아니며, 치료 전후 중증도와 치료 반응을 비교하는 데 활용
-
-<table><thead><tr><th>총점</th><th>해석</th></tr></thead><tbody><tr><td><strong>0점</strong></td><td>평가 기간에 증상 없음</td></tr><tr><td><strong>1~10점</strong></td><td>경도</td></tr><tr><td><strong>11~20점</strong></td><td>중등도</td></tr><tr><td><strong>21~30점</strong></td><td>중증</td></tr><tr><td><strong>31~40점</strong></td><td>최중증</td></tr></tbody></table>
-
 * 해석 시 주의
-  * 2010년 한국판 타당도 연구에서는 0\~10점을 경도로 분류하였으나, 여기서는 0점을 별도로 표시함. 0점만으로 기존 RLS 진단이 배제되는 것은 아님
+  * 2010년 한국판 타당도 연구에서는 총점 0\~10점을 경도로 분류하였으나, 여기서는 0점을 별도로 구분함. 치료로 증상이 조절된 환자도 0점일 수 있으므로, 이를 RLS 진단의 취소나 완치로 해석하지 않음
   * 3번 문항 : 움직임에 의한 증상 완화를 평가. 0점은 '하지불안증상이 없었다', 1점은 '거의 완전히 줄어들었다'이므로, 움직여서 증상이 완전히 호전된다는 이유로 0점을 부여하지 않음
   * <mark style="background-color:red;">8번 문항 : 증상이 있을 때의 평균적인 심한 정도를 묻지만, 응답 선택지는 하루 중 증상 지속시간(＜1시간, 1\~3시간, 3\~8시간, ≥8시간)으로 구분되며, 0점은 '없었다'임. 원문 문항과 응답 선택지를 그대로 사용</mark>
 * 설문 원문 : [대한신경과학회지 2010, 부록 1(268쪽)](https://www.jkna.org/upload/pdf/201004003.pdf#page=6)
@@ -166,6 +164,32 @@ Ferritin 수치는 측정법에 따라 차이가 큼. RLS Foundation 2026은 Bec
 ***
 
 ```mermaid
+flowchart TD
+    A["휴식 시 다리를 <br/>움직이고 싶은 충동"] --> B["Red Flags의 즉각 조치 <br/>항목에 해당?"]
+    B -- "예" --> C["즉각 조치 - <br/>원인별 응급 평가"]
+    B -- "아니요" --> D["IRLSSG 5개 <br/>기준 충족?"]
+    D -- "아니요" --> E["경련·신경병증·<br/>정좌불능증 등 감별"]
+    D -- "예" --> F["철 상태·악화 약물·<br/>OSA 평가 및 교정"]
+    F --> M["도파민성 약물 복용 중 <br/>증강 의심?"]
+    M -- "예" --> N["증량하지 않음·<br/>대체 치료 도입 후 <br/>서서히 감량 및 협진"]
+    M -- "아니요" --> G["치료가 필요한 <br/>불편의 빈도"]
+    G -- "간헐적" --> H["비약물 치료·<br/>적응 시 철분 치료 및 <br/>제한적 간헐 약물"]
+    H --> H2["증상 빈도·<br/>철 지표 추적"]
+    G -- "만성 지속형" --> I["철 상태에 따른 치료·<br/>gabapentinoid 고려"]
+    I --> J["기능·수면 개선과 <br/>내약성 충분?"]
+    J -- "예" --> K["증상·부작용·<br/>철 지표 추적"]
+    J -- "아니요" --> L["교정 요인 재평가·전문의: <br/>저용량 opioid 또는 <br/>제한적 대안"]
+    style A fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    class B,D,G,J,M decision
+    class C emergency
+    class N,L caution
+    class E,H2 plain
+    class H,I,K,F care
 ```
 
 <p align="center"><strong>하지불안증후군 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : IRLSSG 2014, AASM 2025, RLS Foundation 2026)</mark></em></p>
@@ -186,7 +210,7 @@ Ferritin 수치는 측정법에 따라 차이가 큼. RLS Foundation 2026은 Bec
 
 **Step 3. 관련 약물 파악**
 
-* 악화 가능 약물 검토 및 필요시 대체&#x20;
+* 악화 가능 약물 검토 및 필요시 대체
   * SSRI/SNRI·mirtazapine 등 일부 항우울제, 1세대 항히스타민제(특히 diphenhydramine 함유 감기약·수면제), 도파민 차단제(metoclopramide 등)
   * 필요한 약물을 임의로 중단하지 않음
 * 우울증 동반 시 항우울제 선택
