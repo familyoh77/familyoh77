@@ -228,7 +228,7 @@ class L followup;
 * [긴장형](017_-tension-type-headache.md#management) : amitriptyline, nortriptyline, mirtazapine 등
 * 위 약제의 NDPH 치료는 허가 외 사용임
 * topiramate·divalproex는 임부에게 투여하지 않음
-  * 가임기 여성 : topiramate는 매우 효과적인 피임법을 사용할 때만, divalproex는 임신예방프로그램 요건을 모두 충족할 때만 투여
+  * 가임기 여성 : topiramate는 투여 전 임신검사를 시행하고 매우 효과적인 피임법을 사용할 때만, divalproex는 임신예방프로그램 요건을 모두 충족할 때만 투여
 * doxycycline, mexiletine 등이 증례 수준에서 보고되었으나 근거가 매우 제한적이므로 표준 치료로 권고하지 않음
 * Self-limiting subtype은 수개월 내 자연 소실 가능
 * Refractory subtype은 적극적인 치료에도 반응이 제한적이며 장기간 지속될 수 있음
@@ -296,7 +296,7 @@ class L followup;
 * 예방약의 투여 전 검사와 치료 중 안전성 검사는 [편두통](016_-migraine.md)·[긴장형두통](017_-tension-type-headache.md)의 해당 약제 항목을 준용
 * 편두통형 : topiramate, divalproex, amitriptyline 등
   * topiramate·divalproex는 임부에게 투여하지 않음
-    * 가임기 여성 : topiramate는 매우 효과적인 피임법을 사용할 때만, divalproex는 임신예방프로그램 요건을 모두 충족할 때만 투여
+    * 가임기 여성 : topiramate는 투여 전 임신검사를 시행하고 매우 효과적인 피임법을 사용할 때만, divalproex는 임신예방프로그램 요건을 모두 충족할 때만 투여
 * 긴장형 : amitriptyline (1차), nortriptyline, mirtazapine
 * amitriptyline·nortriptyline 등 TCA를 예방약으로 선택할 때 급성기 약제도 함께 검토
   * TCA 복용 환자에게 acetaminophen은 투여 금기이므로 병용하지 않음
@@ -337,7 +337,7 @@ class L followup;
 >   → 2~4주 간격으로 반응·내약성에 따라 10 ㎎씩 증량, 50 ㎎/일까지 고려
 > 또는 토파맥스정25㎎  1회 1T  취침 전
 >   → 반응·내약성에 따라 2~4주마다 1일 용량을 25 ㎎씩 증량, 목표 50~100 ㎎/일을 2회 분복
-> ※ 토피라메이트는 임부 금기. 가임기 여성은 매우 효과적인 피임법 사용 시에만 투여
+> ※ 토피라메이트는 임부 금기. 가임기 여성은 투여 전 임신검사를 시행하고, 매우 효과적인 피임법을 사용할 때만 투여
 > ```
 >
 > 약제 정보: [에트라빌정·10 ㎎](https://www.health.kr/drug/A11A0570B0082) · [토파맥스정·25 ㎎](https://www.health.kr/drug/2020080600008)
@@ -399,7 +399,7 @@ class L followup;
 >   → 1주 이상 간격으로 1일 용량을 25 ㎎씩 증량, 권장량 100 ㎎/일을 2회 분복
 >   → 내약성이 낮으면 증량 간격을 늘리고, 50 ㎎/일에서 반응이 충분하면 유지 가능
 > 또는 에트라빌정10㎎  1회 1T  취침 전부터 시작하여 반응·내약성에 따라 증량 (긴장형두통 동반 시 고려)
-> ※ 토피라메이트는 임부 금기. 가임기 여성은 매우 효과적인 피임법 사용 시에만 투여
+> ※ 토피라메이트는 임부 금기. 가임기 여성은 투여 전 임신검사를 시행하고, 매우 효과적인 피임법을 사용할 때만 투여
 > ```
 >
 > 약제 정보: [낙센정·250 ㎎](https://www.health.kr/drug/A11A0120A0286) · [토파맥스정·25 ㎎](https://www.health.kr/drug/2020080600008) · [에트라빌정·10 ㎎](https://www.health.kr/drug/A11A0570B0082)

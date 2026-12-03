@@ -530,9 +530,10 @@ flowchart TD
 * atogepant는 기존 경구 예방치료 2\~4종에 실패한 삽화편두통 환자에서도 효과가 입증됨(ELEVATE 임상)
 * 부작용 : 구역, 변비, 졸림/피로; 드물게 간효소 상승
 * 금기 : 성분 과민증, 중증 간장애(Child-Pugh C)
-* 용량 조절 : 강력한 CYP3A4 억제제 또는 OATP 억제제 병용, 중증 신장애(CLcr 15\~29 ㎖/min)·ESRD에서 [10 ㎎](https://www.health.kr/drug/2023111600012) qd
+* 용량 조절 : 강력한 CYP3A4 억제제 또는 OATP 억제제 병용, 중증 신장애(CLcr 15\~29 ㎖/min)·ESRD에서 [10 ㎎](https://www.health.kr/drug/2023111600012) qd. 감량 시 10 ㎎ 제형을 사용하며 60 ㎎ 정제를 분할하지 않음
 * atogepant <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아큅타</mark>](https://www.health.kr/drug/2023111600013)<mark style="color:blue;">]</mark> : 예방 60 ㎎ qd (삽화성·만성편두통 모두 적응); 급성기 용법은 위 「Gepants」 참조
   * 국내 최초 경구 CGRP 예방치료제로 2023년 11월 식약처 허가, 2026년 11월 급성치료 적응증 추가(비급여)
+  * 예방 목적으로 60 ㎎을 복용한 날에는 발작이 생겨도 추가 복용하지 않음(1일 최대 60 ㎎)
 
 ### <mark style="color:orange;">OnabotulinumtoxinA</mark> <mark style="color:blue;">\[</mark>[<mark style="color:blue;">보톡스</mark>](https://www.health.kr/drug/A11AKP08G2664)<mark style="color:blue;">]</mark>
 
@@ -564,7 +565,7 @@ flowchart TD
 ## <mark style="color:green;">급성기·예방 약제의 CYP3A4 상호작용</mark>
 
 * rimegepant : 강력한 CYP3A4 억제제(예: clarithromycin, itraconazole)와 병용을 피하고, 중등도 CYP3A4 억제제 또는 강력한 P-gp 억제제 병용 시 48시간 이내 추가 복용을 피함. 강력한·중등도 CYP3A 유도제와의 병용을 피함
-* atogepant : 강력한 CYP3A4 억제제 또는 OATP 억제제 병용 시 10 ㎎ qd로 감량
+* atogepant : 강력한 CYP3A4 억제제 또는 OATP 억제제 병용 시 10 ㎎ qd로 감량(10 ㎎ 제형 사용)
 * Triptans : eletriptan은 강력한 CYP3A4 억제제(ketoconazole, itraconazole, clarithromycin, ritonavir, nefazodone 등) 투여 중 및 투여 중단 후 최소 72시간 이내 병용 금기(유통 제품 없으나 안전성 정보로 기재)
 * Ergotamine 계열 : 강력한 CYP3A4 억제제와 병용 금기(혈관 수축 부작용·맥각 중독 위험)
 
