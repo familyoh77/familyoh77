@@ -229,9 +229,7 @@ flowchart TD
 
 **Step 6. 1차 치료** : 철분 치료 및 gabapentinoid
 
-* **First-line** : gabapentinoid <mark style="color:$info;">\[AASM 2025 강력 권고]</mark>
-  * gabapentin 300 ㎎(고령자 100 ㎎) 시작 → 통상 900\~1,800 ㎎/d
-  * pregabalin 75 ㎎(고령자 50 ㎎) 시작 → 통상 300 ㎎/d(필요시 150\~600 ㎎/d 범위에서 조절, 최대 600 ㎎/d)
+* **First-line** : gabapentinoid <mark style="color:$info;">\[AASM 2025 강력 권고]</mark> - 용량은 약물 치료 참조
 * **제한적 대안** : 저용량 opioid·도파민 작용제
   * gabapentinoid가 불충분·불내성일 때 공유 의사결정으로 선택 (Step 9)
 
@@ -243,8 +241,7 @@ flowchart TD
 
 **Step 8. Augmentation 발생 시**
 
-* 도파민 작용제 증량 금지
-* 철분 상태(필요시 IV 철분)와 악화 약물을 재평가하고, 다른 계열 약제(대개 저용량 opioid, 이전에 실패하지 않았다면 gabapentinoid)를 먼저 도입하여 치료 용량에 도달한 뒤 도파민 작용제를 서서히 감량
+* 도파민 작용제 증량 금지 - 다른 계열 약제를 먼저 도입한 뒤 서서히 감량 (약물 치료의 「도파민 작용제 Augmentation」 참조)
 * 가능하면 수면의학·신경과 전문의 의뢰
 
 **Step 9. Gabapentinoid 실패·불내성 시**
@@ -266,7 +263,7 @@ flowchart TD
   * 알코올 섭취를 중단하고 증상 빈도 변화를 확인
 * 정신적 집중 활동 : 깨어 있는 동안 휴식 시 발생하는 증상 완화에 퍼즐·게임 등을 활용
   * 취침 직전에는 과도한 각성이나 화면 노출을 유발하는 활동을 피함
-* 양측 고주파 비골신경 자극(bilateral high-frequency peroneal nerve stimulation) : 약물 치료로 충분히 호전되지 않거나 부작용으로 약물 사용이 어려운 환자에서 고려 <mark style="color:$info;background-color:red;">\[AASM 2025 조건부 권고]</mark>; 국내 이용 가능 여부는 전문센터에 확인
+* 양측 고주파 비골신경 자극(bilateral high-frequency peroneal nerve stimulation) : 약물 치료로 충분히 호전되지 않거나 부작용으로 약물 사용이 어려운 환자에서 고려 <mark style="color:$info;">\[AASM 2025 조건부 권고]</mark>; 국내 이용 가능 여부는 전문센터에 확인
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
@@ -307,31 +304,12 @@ flowchart TD
 **IV ferric carboxymaltose**
 
 * 적절한 철 상태(위 표의 AASM 2025 기준)의 성인 RLS에서 강력 권고 <mark style="color:$info;">\[AASM 2025]</mark>. 임상 반응은 최대 6\~8주까지 지연될 수 있음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">페린젝트주</mark>](https://health.kr/drug/2010061500005)<mark style="color:blue;">]</mark>
-* 철결핍에 대한 제품 적응증·용법을 충족하는 투여와, 이를 벗어난 RLS 증상 치료 목적의 투여를 구분함. 후자는 허가 외 사용에 해당하며, 급여 여부는 별도 기준 확인
-  * RLS 연구에서 흔히 쓰는 총 1,000 ㎎은 제품 허가사항의 Hb·체중별 총 투여량과 다를 수 있음 (처방례 3-1 참조)
+* 철결핍에 대한 제품 적응증·용법을 충족하는 투여와 이를 벗어난 RLS 증상 치료 목적의 투여(허가 외 사용)를 구분하며, 급여 여부는 별도 기준 확인
 * 금기 : 철결핍 이외의 빈혈, 철 과부하·철 이용장애, 진행형 세균혈증, 다른 비경구 철 제제에 대한 중대한 과민반응 병력
-* 심한 과민반응·아나필락시스가 드물게 발생할 수 있으므로 소생술과 즉각 처치가 가능한 환경에서 투여
-  * 투여 후 최소 30분간 관찰
-  * 항히스타민제 전처치는 하지 않음(부작용이 주입 반응과 비슷하고 RLS를 악화시킴)
-* 저인산혈증은 성인의 약 40\~70%에서 발생하나 대개 무증상. 다만 기저 인산염이 정상이고 뚜렷한 위험인자가 없어도 증상성 저인산혈증이 발생할 수 있음
-  * 저인산혈증 위험 환자 또는 직전 투여 후 3개월 이내 재투여 예정 환자에서는 재투여 전 혈청 인산염 확인, 기존 저인산혈증은 투여 전 교정
-  * 투여 후 근력 저하·근육통·뼈 통증·심한 피로 등이 나타나면 인산염을 검사하고, 위험군에서는 추적 검사를 고려
-* 경구 철분과 동시에 투여하지 않으며, 경구제를 다시 시작해야 하면 마지막 IV 투여 후 최소 5일 간격을 둠
-* 투여 직후 ferritin을 일률적으로 재검할 필요는 없으나, 증상이 지속·재발하거나 재투여를 판단할 때는 ferritin·TSAT를 다시 확인
-  * 초기 호전 후 첫 투여 3개월 이후 재발하면 ferritin ≤300 ng/㎖·TSAT ＜45%를 확인하고 재투여 고려
+* 드물게 심한 과민반응·아나필락시스가 발생하므로 소생술이 가능한 환경에서 투여하고 투여 후 최소 30분간 관찰. 항히스타민제 전처치는 하지 않음(RLS 악화)
+* 저인산혈증이 흔하며(약 40\~70%, 대개 무증상) 투여 후 근력 저하·뼈 통증·심한 피로가 생기면 인산염 검사
 * 임신 1분기에는 투여하지 않음
-
-**IV iron sucrose**
-
-* 경구 철분이 불가능하거나 효과가 불충분한 철분 결핍·빈혈의 치료에 사용
-* RLS 증상 개선에 대한 AASM 2025의 조건부 권고는 ferritin ＜200 ng/㎖ 및 TSAT ＜20%인 말기콩팥병 환자에 한정됨(투석 회로로 투여 가능) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">베노훼럼주</mark>](https://health.kr/drug/A11ABBBBB2087)<mark style="color:blue;">]</mark>
-* 1회 최대 : 정맥점적 철 7 ㎎/㎏(최대 500 ㎎), 주 1회 - 최대량 투여 시 3시간 30분 이상 점적. 정맥주사 철 200 ㎎ - 10분 이상(분당 1 ㎖ 이하) 투여. 투여 중과 투여 후 최소 30분간 과민반응 관찰
-* 금기 : 철결핍 이외의 빈혈, 철 과부하·철 이용장애, 세균혈증, 만성 알코올 중독, 임신 1분기
-* 경구 철분과 병용하지 않으며, 마지막 주사 5일 이후 경구제를 시작. 철분주사제 급여기준 확인
-
-**IV low molecular weight iron dextran, IV ferumoxytol**
-
-* AASM 조건부 권고. 미허가
+* 투여량·주입 방법, 재투여 기준, 경구 철분 재개 간격은 처방례 3-1 참조
 
 #### <mark style="color:$primary;">Gabapentinoids (α2δ 칼슘통로 리간드)</mark>
 
@@ -345,15 +323,12 @@ flowchart TD
 * gabapentin <mark style="color:blue;">\[뉴론틴]</mark> : [300 ㎎](https://www.health.kr/drug/A11ABBBBB1034)(고령자 [<mark style="color:blue;">100 ㎎</mark>](https://health.kr/drug/A11ABBBBB1033)) qd(저녁)로 시작, 수일 간격으로 증량 → 통상 유효 용량 900\~1,800 ㎎/d, 드물게 3,600 ㎎/d
   * 600 ㎎을 넘는 단회 투여에서는 흡수가 용량에 비례하지 않으므로 고용량이 필요하면 저녁 시간대 분할 투여
 * pregabalin <mark style="color:blue;">\[리리카]</mark> : [75 ㎎](https://health.kr/drug/A11AOOOOO8537)(고령자 [<mark style="color:blue;">50 ㎎</mark>](https://health.kr/drug/2018022700008)) qd(저녁)로 시작 → 통상 [300 ㎎](https://health.kr/drug/A11AOOOOO9637)/d(필요시 [150](https://health.kr/drug/A11AOOOOO8538)\~600 ㎎/d 범위에서 조절, 최대 600 ㎎/d)
-* gabapentin enacarbil : 미허가 (FDA가 RLS에 허가한 유일한 gabapentinoid)
 * 중단 : gabapentin·pregabalin을 갑자기 끊지 않고, 통상 최소 1주 이상에 걸쳐 감량; 장기·고용량 복용에서는 더 긴 감량 기간을 개별화
 
-**신기능 저하 시 용량 조절 원칙**
+**신기능 저하 시**
 
-* 두 약제 모두 신장 배설되므로 CrCl에 따라 감량. RLS 목표 용량과 다른 적응증의 제품 허가상 최대용량을 혼용하지 않음
-* 정상 신기능에서 정한 RLS 목표 일일용량을 기준으로 각 제품의 CrCl별 용량·투여 간격 조절표를 적용하고 환자 반응과 이상반응에 따라 추가 감량
-* 혈액투석 용법은 약제별로 구분 : gabapentin은 투석 후 투여·비투석일 미투여, pregabalin은 신기능별 매일 용량에 투석 후 보충용량 추가 - 두 용법을 혼용하지 않음
-  * RLS에서는 저용량부터 전문적으로 개별화 (☞ [통증](../220_/001_-pain.md))
+* 두 약제 모두 신장 배설되므로 정상 신기능에서 정한 RLS 목표 일일용량을 기준으로 각 제품의 CrCl별 조절표를 적용하고 저용량부터 개별화. 다른 적응증의 허가상 최대용량을 RLS 목표 용량으로 삼지 않음 (☞ [통증](../220_/001_-pain.md))
+* 혈액투석 환자는 아래 「말기콩팥병·투석 환자」 참조
 
 #### <mark style="color:$primary;">도파민 작용제</mark>
 
@@ -374,7 +349,6 @@ flowchart TD
   * 이차성 RLS(신부전·철분 결핍·임신)와 약물 유발 정좌불능증에는 사용하지 않음
   * CrCl ＜30 ㎖/min·간장애에서는 권장되지 않음
   * CYP1A2 억제제(ciprofloxacin, fluvoxamine 등) 병용, 흡연 시작·중단 시 용량 조절
-* rotigotine 패취 : 국내 유통 확인 안 됨
 * 충동조절장애 주의 : 병적 도박, 과식, 과성욕, 충동구매 등이 6\~17%에서 발생하며 평균 약 9개월 후 시작 - 매 방문마다 확인
 * 정신병적 증상·충동조절장애 병력, 주간 졸림·수면발작, 기립성 저혈압에서는 신중히 사용. 도파민 길항제 병용 시 효과가 감소하거나 증상이 악화될 수 있으며, pramipexole은 amisulpride와 병용금기
 
@@ -394,15 +368,11 @@ flowchart TD
   * ferritin 낮음 (＜75 ng/㎖)
 * 증상이 심해졌다고 증량하면 augmentation이 가속화됨
   * Augmentation이 의심되면 초기 용량 적정 중이라도 증량하지 않음. Augmentation 징후가 없는 초기 치료에서는 정해진 용법에 따라 증량 가능
-* Augmentation 발생 시 교체 전략 (Tapering + Overlapping)
-  1. 철 상태, 악화 약물, OSA 등 교정 가능한 요인을 재평가하고 적응증에 해당하면 IV 철분 투여
-  2. 다른 계열 약제를 먼저 도입 - 대개 저용량 opioid가 필요하며, 이전에 실패하지 않았다면 gabapentinoid를 시도할 수 있음
-  3. 대체 약제가 치료 용량에 도달한 뒤 도파민 작용제를 단계적으로 감량(pramipexole 0.25 ㎎, ropinirole 1 ㎎ 단위, 저용량에서는 더 작은 폭)
-     * 간격은 최소 3일에서 1개월까지 개별화하며 수 주\~수개월이 걸릴 수 있음
-  4. 감량할 때마다 일시적 반동을 예상하고 대체 약제 용량을 조절
-     * 급격한 중단은 피하고, 심한 반동 증상뿐 아니라 불안·우울·자살사고를 동반한 도파민 작용제 금단 증후군(dopamine agonist withdrawal syndrome, DAWS)을 모니터링
-  5. 장시간형 도파민 작용제(서방형 제제 등)로 전환하지 않으며, 중단 후 도파민 작용제를 재도입하지 않음(augmentation이 더 빨리 재발)
-  6. 충분한 대체 치료에도 중단이 어려우면 최소 용량 유지를 선택할 수 있음
+* Augmentation 발생 시 대처 : 증량하지 않고, 가능하면 수면의학·신경과 전문의와 협진
+  * 철 상태(적응증에 해당하면 IV 철분)·악화 약물·OSA를 재평가
+  * 다른 계열 약제(대개 저용량 opioid, 이전에 실패하지 않았다면 gabapentinoid)를 먼저 도입해 치료 용량에 도달한 뒤 도파민 작용제를 단계적으로 감량(예: pramipexole 0.25 ㎎, ropinirole 1 ㎎ 단위, 저용량에서는 더 작은 폭으로, 3일\~1개월 간격으로 개별화) <mark style="color:$info;">\[RLS Foundation 2026]</mark>
+  * 급격한 중단은 피하고, 감량 중 반동 증상과 불안·우울·자살사고를 동반한 도파민 작용제 금단 증후군(dopamine agonist withdrawal syndrome, DAWS)을 감시
+  * 서방형 등 장시간형 도파민 작용제로 전환하지 않으며, 중단 후 재도입하지 않음. 충분한 대체 치료에도 중단이 어려우면 최소 용량 유지를 선택할 수 있음
 
 #### <mark style="color:$primary;">Levodopa</mark>
 
@@ -428,23 +398,19 @@ flowchart TD
 {% endhint %}
 
 * oxycodone/naloxone 서방정 <mark style="color:blue;">\[타진서방정]</mark> : [5/2.5 ㎎](https://health.kr/drug/2011071900001) 저녁 또는 bid로 시작, 통상 oxycodone 10\~30 ㎎/d
-  * 저녁·야간에 주로 증상이 발생하면 저녁에 비중을 둔 비대칭 투여 가능
-  * 위 저녁 1회 시작 등은 RLS의 허가 외 용법임
-    * 타진서방정의 통증 허가 용법은 정해진 용량을 1일 2회(통상 12시간 간격) 투여하는 방식이며, RLS 처방은 전문진료에서 개별화
-    * 비암성 통증용 속효성 제제 선행 원칙을 RLS에 일률 적용하지 않음 (☞ [통증](../220_/001_-pain.md))
+  * 저녁 1회나 저녁에 비중을 둔 비대칭 투여는 RLS의 허가 외 용법(허가 용법은 1일 2회)으로 전문진료에서 개별화
   * 금기 : 저산소증 또는 과탄산혈증을 동반한 중증 호흡저하, 중증 COPD, 폐성심, 중증 천식, 중등도 이상 간장애, 임부·수유부
-* buprenorphine 경피 패취 <mark style="color:blue;">\[노스판패취]</mark> : [5 ㎍](https://www.health.kr/drug/A11APPPPP0767)/h 7일 부착으로 시작, 용량은 3일(72시간) 이상 간격으로 조절; 용량 안정 후 패취는 7일마다 교체. 용량 조절 간격과 정기 교체 간격을 구분 (☞ [통증](../220_/001_-pain.md))
+* buprenorphine 경피 패취 <mark style="color:blue;">\[노스판패취]</mark> : [5 ㎍](https://www.health.kr/drug/A11APPPPP0767)/h로 시작, 용량은 3일(72시간) 이상 간격으로 조절하고 패취는 7일마다 교체 (☞ [통증](../220_/001_-pain.md))
   * 신기능에 따른 용량 조절이 필요 없음. 금기 : 중증 호흡기능 장애·호흡억제상태, 임부·임신 가능성이 있는 여성. morphine과 병용금기
-  * 다른 opioid로 전환할 때는 일반적으로 패취 제거 후 24시간 이내에 다른 opioid를 연속 투여하지 않음
-  * 부착 부위를 온찜질·핫팩·전기담요·온탕 등 외부 열원에 노출하지 않음(흡수 증가). 발열·체온 상승도 흡수를 증가시킬 수 있으므로 과진정·호흡억제를 관찰하고 필요시 용량 조정
+  * 부착 부위의 외부 열원(온찜질·핫팩·전기담요·온탕) 노출을 피함. 발열 시 흡수가 증가할 수 있어 과진정·호흡억제를 관찰
 * tramadol은 만성 사용 시 augmentation 유사 악화가 보고되어 만성 지속형에는 쓰지 않음
   * 간헐형에서만 주 3회 이내로 사용
   * SSRI/SNRI·TCA·mirtazapine 등과 병용 시 세로토닌 증후군, bupropion 등 발작역치를 낮추는 약물과 병용 시 경련 위험 증가 - 간헐적 사용에서도 확인
   * 중증 신장애·간장애는 금기 (☞ [통증](../220_/001_-pain.md))
 
-#### <mark style="color:$primary;">기타 조건부 대안</mark>
+#### <mark style="color:$primary;">미허가·미유통 약제</mark>
 
-* dipyridamole : AASM 2025 조건부 권고(낮은 근거 확실성)이나 국내 유통 확인 안 됨
+* AASM 2025가 다룬 약제 중 IV low molecular weight iron dextran·IV ferumoxytol·gabapentin enacarbil(미허가), rotigotine 패취·dipyridamole(유통 확인 안 됨)은 국내에서 사용하기 어려움
 
 #### <mark style="color:$primary;">권고하지 않거나 근거가 불충분한 약제·보충제</mark>
 
@@ -459,12 +425,8 @@ flowchart TD
 * 임신 중 RLS 유병률 : 약 20\~26%
 * 주로 3분기에 악화, 대부분 분만 전후에 소실되나 이후 재발할 수 있음
 * 1차 : 비약물 치료(저강도 유산소 운동·스트레칭, 온냉 교대 샤워·목욕, 낮 시간 압박스타킹, 이완 요법, 카페인·알코올 회피)와 철 상태 평가. 비타민 D가 낮으면 보충
-* 임신 중 철 치료는 임신·수유 합의 지침의 보수적 기준을 참고하여 개별화 <mark style="color:$info;">\[Sleep Med Rev 2015]</mark>
-  * RLS Foundation 2026은 비임신 성인과 같은 철 치료 기준을 제시하므로, 이 기준의 적용 범위는 산부인과 협진하에 판단 <mark style="color:$info;">\[RLS Foundation 2026]</mark>
-  * ferritin ＜75 ng/㎖이면 경구 철분을 고려
-  * 2015 합의 지침은 중증 증상이 경구 철분에 반응하지 않고 ferritin ＜30 ng/㎖일 때 IV 철분을 고려하도록 함
-  * IV 철분은 1분기에는 투여하지 않고, 필요시 2·3분기에 산부인과 협진하에 투여. 임신 중 철분 결핍·빈혈의 적응증과 RLS 증상 치료 목적을 구분
-  * ferric carboxymaltose의 임신 중 태아 안전성 자료는 제한적임
+* 철 치료 : ferritin ＜75 ng/㎖이면 경구 철분을 우선 고려. IV 철분은 경구 철분에 반응하지 않는 중증(2015 합의 지침은 ferritin ＜30 ng/㎖)에서 2·3분기에 산부인과 협진하에 투여하며 1분기에는 투여하지 않음 <mark style="color:$info;">\[Sleep Med Rev 2015]</mark>
+  * RLS Foundation 2026은 비임신 성인과 같은 철 치료 기준을 제시하나 임신 중 적용 범위는 협진하에 판단하며, ferric carboxymaltose의 태아 안전성 자료는 제한적임 <mark style="color:$info;">\[RLS Foundation 2026]</mark>
 * 약물은 행동요법·철 치료에 반응하지 않는 2·3분기 중증 RLS에서만 공유 의사결정으로 저용량·간헐적 사용 고려
   * gabapentin : 신생아 중환자실 입원 증가, 일부 연구에서 조산·부당경량아 증가, 반복 노출 시 심장 기형 위험을 시사한 연구가 있음. 산부인과·신경과 협진하에 최소 유효 용량
   * pregabalin : 임신 중 안전성이 확립되지 않음. 관찰연구에서 주요 선천성 기형 등 일부 위험 증가 신호가 보고되었으나 교란 가능성이 있어 인과관계는 확정되지 않음 - 산모의 이득이 태아의 잠재적 위험을 상회하는 경우에만 협진하에 고려 <mark style="color:$info;">\[Drug Saf 2023]</mark>
@@ -477,6 +439,7 @@ flowchart TD
 #### <mark style="color:$primary;">말기콩팥병·투석 환자</mark>
 
 * 철분 결핍 교정 : ferritin ＜200 ng/㎖ 및 TSAT ＜20%인 말기콩팥병 환자에서 IV iron sucrose를 AASM 2025가 조건부 권고(투석 회로 투여 가능) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">베노훼럼주</mark>](https://www.health.kr/drug/A11ABBBBB2087)<mark style="color:blue;">]</mark>
+  * 대개 투석기관에서 투여하며, 1회량·주입 시간·금기는 제품 허가사항에 따름
 * 비타민 C 보충 <mark style="color:$info;">\[AASM 2025 조건부 권고]</mark>, 운동, 마사지, 투석액 온도 낮추기
 * 콩팥이식 후 호전되거나 소실되는 경우가 많음
 * gabapentin : 저용량 투석 후 투여를 전문진료에서 개별화 <mark style="color:$info;">\[AASM 2025 조건부 권고]</mark>
@@ -488,10 +451,8 @@ flowchart TD
 
 #### <mark style="color:$primary;">수술 전후 관리</mark>
 
-* 유지 치료는 가능한 한 같은 용량·시간으로 계속하고, 수면 박탈을 피하며 부동을 최소화하고 조기 보행
-* 억제대를 사용하지 않으며, 심한 RLS 움직임을 수술 후 섬망과 구별
-* 항히스타민제와 도파민 차단 항구토제(metoclopramide 등)를 피하고, 수술 후 구역에는 ondansetron 사용 가능
-* opioid를 쓰지 않던 환자에게 수술 후 opioid를 썼다면 최소 유효용량·최단 기간으로 사용하고, 고용량 또는 반복 투여 후에는 사용량·기간과 반동 위험에 따라 서서히 감량
+* 유지 치료는 가능한 한 같은 용량·시간으로 계속하고 부동을 최소화하여 조기 보행. 억제대를 쓰지 않으며 심한 RLS 움직임을 수술 후 섬망과 구별
+* 항히스타민제와 도파민 차단 항구토제(metoclopramide 등)는 피하고(구역에는 ondansetron 사용 가능), 수술 후 새로 추가한 opioid는 최소 유효용량·최단 기간으로 사용하며 고용량·반복 투여 후에는 서서히 감량
 
 ***
 
