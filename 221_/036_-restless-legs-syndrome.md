@@ -266,7 +266,7 @@ flowchart TD
   * 알코올 섭취를 중단하고 증상 빈도 변화를 확인
 * 정신적 집중 활동 : 깨어 있는 동안 휴식 시 발생하는 증상 완화에 퍼즐·게임 등을 활용
   * 취침 직전에는 과도한 각성이나 화면 노출을 유발하는 활동을 피함
-* 양측 고주파 비골신경 자극(bilateral high-frequency peroneal nerve stimulation) : 약물 치료로 충분히 호전되지 않거나 부작용으로 약물 사용이 어려운 환자에서 고려 <mark style="color:$info;background-color:red;">\[AASM 2025 조건부 권고]</mark>; 국내 이용 가능 여부는 전문센터에 확인
+* 양측 고주파 비골신경 자극(bilateral high-frequency peroneal nerve stimulation) : 약물 치료로 충분히 호전되지 않거나 부작용으로 약물 사용이 어려운 환자에서 고려 <mark style="color:$info;">\[AASM 2025 조건부 권고]</mark>; 국내 이용 가능 여부는 전문센터에 확인
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
