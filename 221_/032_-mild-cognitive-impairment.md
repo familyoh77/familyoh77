@@ -236,38 +236,6 @@ K-MoCA 원 논문의 부록에 검사 문항이 수록되어 있음([이 pdf](ht
 ***
 
 ```mermaid
-flowchart TD
-    A["인지·기능 변화 호소"] --> B["Red Flags의 즉각 조치 항목에 해당?"]
-    B -- "예" --> E["<u>즉각 조치</u><br/>• 섬망·뇌졸중·감염 등 즉각 평가"]
-    B -- "아니요" --> B2["Red Flags의 당일~수일 내 평가 항목에 해당?"]
-    B2 -- "예" --> E2["<u>당일~수일 내 평가</u><br/>• 급속 진행·약물 유발 악화·학대 의심"]
-    B2 -- "아니요" --> C["환자·보호자 병력, 약물·기분·수면·감각 검토<br/>인지검사·IADL·신경학적 검사"]
-    C --> Q1["객관적 인지 저하 또는 높은 임상적 의심?"]
-    Q1 -- "아니요" --> F["<u>SCD 또는 정상 범위</u><br/>• 원인 관리·위험도별 추적"]
-    Q1 -- "예" --> D["기본 혈액검사·구조적 뇌영상<br/>필요시 정밀신경심리검사"]
-    D --> Q2["객관적 인지 저하와 독립성 상태?"]
-    Q2 -- "객관적 저하 없음" --> F2["<u>SCD 또는 정상 범위</u><br/>• 원인 관리·위험도별 추적"]
-    Q2 -- "객관적 저하·독립 유지" --> G["<u>MCI</u><br/>• 원인 평가·관리와 6~12개월 추적"]
-    Q2 -- "객관적 인지 저하로 독립성 손상" --> H["치매 평가·전문 의뢰"]
-    G --> R["진단 불확실·통상적인 양상과 다름·치료 적격성 평가 필요?"]
-    R -- "예" --> I["전문 의뢰"]
-    R -- "아니요" --> J["비약물 관리·동반 위험 인자 치료 지속"]
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef decision fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef caution fill:#fdebd0,stroke:#e67e22
-    classDef lab fill:#e8f8e8,stroke:#4caf50
-    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    classDef plain fill:#ECECFF,stroke:#9370DB
-    class A start
-    class B,B2,Q1,Q2,R decision
-    class E emergency
-    class E2 caution
-    class D lab
-    class G diagnosis
-    class F,F2,J care
-    class C,H,I plain
 ```
 
 <p align="center"><mark style="background-color:red;"><strong>경도인지장애 일차진료 알고리듬</strong></mark><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Alzheimer's Association DETeCD-ADRD 2024-2025;</mark></em><br><em><mark style="color:$info;">Revised Criteria for Diagnosis and Staging of Alzheimer's Disease 2024)</mark></em></p>
