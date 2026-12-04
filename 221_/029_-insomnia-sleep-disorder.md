@@ -141,7 +141,7 @@
 * ECG, EEG, CT/MRI, circadian markers(melatonin, 체온) : 특정 원인 질환 의심 시에만 시행
 * 수면다원검사 : 진단이 불확실하거나 치료 반응이 없고, 다른 수면장애 또는 객관적 수면 평가가 임상적 의사결정에 영향을 줄 때 고려
 * OSA 의심 시 STOP 또는 STOP-Bang 등 선별도구를 사용할 수 있으나 확진은 수면다원검사 또는 적절한 환자에서 가정수면무호흡검사(HSAT)로 시행
-  * HSAT는 주요 동반질환이 없는 중등도\~중증 OSA 의심 성인에서 고려. 중증 불면증, 유의한 심폐질환, 저환기 의심 등이 있으면 수면다원검사를 우선하며, HSAT가 음성·불확실하거나 기술적으로 부적절하면 수면다원검사 시행 <mark style="color:$info;">\[AASM OSA 진단 2017]</mark>
+  * HSAT는 주요 동반질환이 없는 중등도\~중증 OSA 의심 성인에서 고려. 중증 불면증, 유의한 심폐질환, 신경근육질환에 따른 호흡근 약화 가능성, 각성 시 저환기 또는 수면 관련 저환기 의심, 만성 opioid 사용, 뇌졸중 병력이 있으면 수면다원검사를 우선하며, HSAT가 음성·불확실하거나 기술적으로 부적절하면 수면다원검사 시행 <mark style="color:$info;">\[AASM OSA 진단 2017]</mark>
 
 ### <mark style="color:orange;">자가 평가</mark>
 
@@ -208,7 +208,7 @@
 * RLS의 원인·악화 요인 : 유전, 도파민 기능 이상, 철 결핍(빈혈·출혈·임신·출산·만성 신부전), 도파민 길항제(항정신병제, metoclopramide), 세로토닌계 항우울제(SSRI·SNRI·mirtazapine), 진정성 항히스타민제
 * 치료 <mark style="color:$info;">\[AASM RLS·PLMD 2025]</mark>
   * RLS : ferritin·transferrin saturation을 포함한 철 상태와 악화 약물·치료되지 않은 OSA 등을 먼저 평가·교정하고, 필요시 gabapentin·pregabalin 등 α2δ ligand를 우선 고려
-    * ferritin ≤75 ㎍/L 또는 transferrin saturation ＜20%이면 철 보충을 고려하며, ferritin 75\~100 ㎍/L에서는 정맥 철분만 고려
+    * ferritin ≤75 ng/㎖ 또는 transferrin saturation ＜20%이면 경구 또는 정맥 철분을 고려하며, 75 ＜ ferritin ≤100 ng/㎖에서 철분을 보충할 때는 정맥 제형을 사용
     * 도파민 작용제는 augmentation 위험 때문에 일상적 1차 선택으로 권하지 않으며, clonazepam도 RLS 치료 목적으로 권하지 않음
   * PLMD : RLS·치료되지 않은 OSA·약물 영향 등을 먼저 배제하며, 독립적인 약물치료 근거가 부족하므로 전문 평가 후 결정
 

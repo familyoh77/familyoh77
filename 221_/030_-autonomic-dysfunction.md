@@ -450,7 +450,7 @@ flowchart TD
 * fludrocortisone : 저혈량이 의심될 때 혈장량 증가를 위한 보조약
   * 0.05\~0.1 ㎎ 1일 1회 아침으로 시작, 반응에 따라 1\~2주 간격으로 증량하되 1일 0.2 ㎎을 넘기지 않음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">플로리네프</mark>](https://www.health.kr/drug/A11ABBBBB1694)<mark style="color:blue;">]</mark>
   * 부작용 : 누운자세 고혈압, 저칼륨혈증, 부종, 심부전·신기능 악화
-  * 심부전 동반 시 사용을 피하며, 누운자세 고혈압·신기능 저하에서는 신중히 판단
+  * 심부전에서는 사용을 피함. 고혈압(누운자세 고혈압 포함)·부종에서는 원칙적으로 피하고, 특히 필요한 경우에 한하여 신중히 투여함. 신기능 저하에서도 신중히 판단
   * 시작 및 증량 약 1주 후 K·혈압·부종 확인
   * 기립성 저혈압·POTS 사용은 허가 외 사용
   * 보관 : 냉장(2\~8℃) 보관
@@ -499,7 +499,7 @@ flowchart TD
 
 * fludrocortisone : 0.05\~0.1 ㎎ 1일 1회 아침으로 시작, 필요시 1일 0.2 ㎎까지 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">플로리네프</mark>](https://www.health.kr/drug/A11ABBBBB1694)<mark style="color:blue;">]</mark>
   * POTS 무작위시험 근거는 없음
-  * 심부전 동반 시 사용을 피하며, 누운자세 고혈압·신기능 저하에서는 신중히 판단
+  * 심부전에서는 사용을 피함. 고혈압(누운자세 고혈압 포함)·부종에서는 원칙적으로 피하고, 특히 필요한 경우에 한하여 신중히 투여함. 신기능 저하에서도 신중히 판단
   * 용량 변경 약 1주 후 및 유지치료 중 K·혈압·부종 모니터링
 
 ##### <mark style="color:cyan;">선별적 혈량 확장</mark>

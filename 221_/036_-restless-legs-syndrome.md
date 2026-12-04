@@ -276,7 +276,7 @@ flowchart TD
 * 모든 임상적으로 유의한 RLS에서 ferritin과 TSAT를 측정 (채혈 조건은 진단 참조)
 * AASM 2025와 RLS Foundation 2026은 근거의 성격과 IV 철분 고려 범위가 다르므로 구분하여 적용
 
-<table><thead><tr><th width="172">기준</th><th>철 지표</th><th>임상적 해석</th></tr></thead><tbody><tr><td><strong>AASM 2025</strong><br><strong>Good practice statement</strong></td><td>Ferritin ≤75 ng/㎖ 또는 TSAT ＜20%</td><td>경구 또는 IV 철분 고려. Ferritin 75~100 ng/㎖ 구간은 다음 행 참조</td></tr><tr><td><strong>AASM 2025</strong><br><strong>Good practice statement</strong></td><td>Ferritin 75~100 ng/㎖</td><td>철분 치료 시 IV 제형 사용</td></tr><tr><td><strong>RLS Foundation 2026</strong><br><strong>전문가 알고리듬</strong></td><td>Ferritin ≤75 ng/㎖ 및 TSAT ＜45%</td><td>경구 철분 고려. 염증성 질환에서는 TSAT ＜20%가 더 나은 결핍 지표</td></tr><tr><td><strong>RLS Foundation 2026</strong><br><strong>전문가 알고리듬</strong></td><td>만성 지속형 RLS, ferritin 75~300 ng/㎖ 및 TSAT ＜45%</td><td>IV 철분 고려. AASM 기준보다 넓은 전문가 합의 범위로, 증상 정도·철 과부하 위험을 함께 평가</td></tr><tr><td><strong>RLS Foundation 2026</strong><br><strong>전문가 알고리듬</strong></td><td>만성 지속형 RLS, ferritin ＜75 ng/㎖ 및 TSAT ＜45%</td><td>경구 흡수장애·불내성, 3개월 경구 치료 후 호전 없음, 또는 중증으로 빠른 반응이 필요할 때 IV 철분 고려</td></tr></tbody></table>
+<table><thead><tr><th width="172">기준</th><th>철 지표</th><th>임상적 해석</th></tr></thead><tbody><tr><td><strong>AASM 2025</strong><br><strong>Good practice statement</strong></td><td>Ferritin ≤75 ng/㎖ 또는 TSAT ＜20%</td><td>경구 또는 IV 철분 고려. 75 ＜ ferritin ≤100 ng/㎖ 구간은 다음 행 참조</td></tr><tr><td><strong>AASM 2025</strong><br><strong>Good practice statement</strong></td><td>75 ＜ ferritin ≤100 ng/㎖</td><td>철분 치료 시 IV 제형 사용</td></tr><tr><td><strong>RLS Foundation 2026</strong><br><strong>전문가 알고리듬</strong></td><td>Ferritin ≤75 ng/㎖ 및 TSAT ＜45%</td><td>경구 철분 고려. 염증성 질환에서는 TSAT ＜20%가 더 나은 결핍 지표</td></tr><tr><td><strong>RLS Foundation 2026</strong><br><strong>전문가 알고리듬</strong></td><td>만성 지속형 RLS, ferritin 75~300 ng/㎖ 및 TSAT ＜45%</td><td>IV 철분 고려. AASM 기준보다 넓은 전문가 합의 범위로, 증상 정도·철 과부하 위험을 함께 평가</td></tr><tr><td><strong>RLS Foundation 2026</strong><br><strong>전문가 알고리듬</strong></td><td>만성 지속형 RLS, ferritin ＜75 ng/㎖ 및 TSAT ＜45%</td><td>경구 흡수장애·불내성, 3개월 경구 치료 후 호전 없음, 또는 중증으로 빠른 반응이 필요할 때 IV 철분 고려</td></tr></tbody></table>
 
 * ferritin 75 ng/㎖는 경구 철분(≤75 ng/㎖)과 IV 철분(75\~300 ng/㎖) 고려 범위가 겹치며, 증상과 치료 상황에 따라 경로를 결정
 * ferritin ＞300 ng/㎖ 또는 TSAT ≥45%이면 철 과부하 위험 때문에 IV 철분을 투여하지 않음
@@ -515,7 +515,7 @@ flowchart TD
 >
 > ```
 > 페린젝트주 500 ㎎/10 ㎖ 또는 1,000 ㎎/20 ㎖  IV infusion - 투여량은 개별 결정
-> ※ AASM 2025 : ferritin 75~100 ng/㎖이면 철분 치료 시 IV 제형 사용. RLS Foundation 2026 : 만성 지속형에서 ferritin 75~300 ng/㎖ 및 TSAT ＜45%이면 고려; ferritin ＜75 ng/㎖ 및 TSAT ＜45%에서는 경구 치료 실패·불내성·흡수장애 또는 빠른 반응 필요시 고려
+> ※ AASM 2025 : 75 ＜ ferritin ≤100 ng/㎖이면 철분 치료 시 IV 제형 사용. RLS Foundation 2026 : 만성 지속형에서 ferritin 75~300 ng/㎖ 및 TSAT ＜45%이면 고려; ferritin ＜75 ng/㎖ 및 TSAT ＜45%에서는 경구 치료 실패·불내성·흡수장애 또는 빠른 반응 필요시 고려
 > ※ RLS 연구·알고리듬은 총 철 1,000 ㎎을 흔히 사용하지만, 제품 적응증은 철분 결핍이며 총량은 Hb와 체중에 따라 결정(예: Hb ≥14 g/㎗, 체중 ≥35 ㎏이면 총 500 ㎎). 이 적응증·용법을 충족하는 철결핍 치료와 이를 벗어난 RLS 증상 치료 목적의 투여를 구분하며, 허가 총량을 넘는 투여는 허가 외 사용에 해당. 급여 여부는 별도 기준 확인
 > ※ 허가 최대 1회량(성인·14세 이상) : 철 1,000 ㎎ 또는 20 ㎎/㎏ 중 적은 양. 혈액투석 의존 환자는 1회 최대 200 ㎎. 철 1,000 ㎎ 투여는 주 1회를 초과하지 않음
 > ※ 생리식염주사액으로만 희석하고 용량별 희석량·주입시간은 첨부문서에 따름; 철 1,000 ㎎은 15분 이상 정맥 점적
