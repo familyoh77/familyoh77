@@ -233,8 +233,8 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* 수주\~수개월에 걸친 급속 진행성 인지 저하  `RPD` `CJD` `자가면역뇌염` `부종양 증후군`
-* 낙상·두부외상 후 수주에 걸친 인지 저하, 두통, 보행 악화  `만성 경막하혈종`
+* 수 주\~수개월에 걸친 급속 진행성 인지 저하  `RPD` `CJD` `자가면역뇌염` `부종양 증후군`
+* 낙상·두부외상 후 수 주에 걸친 인지 저하, 두통, 보행 악화  `만성 경막하혈종`
 * 기존 치매 환자에서 새로 생긴 환각·망상·초조의 급격한 악화  `섬망 동반` `통증/감염/약물 유발`
 * 급격한 체중 감소, 연하곤란, 사레 반복  `흡인성 폐렴 위험` `영양실조`
 * 보호자 부재·소진으로 가정 내 안전 유지가 어려움  `돌봄 위기`
@@ -395,7 +395,7 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
 * CT 허용 : MRI 촬영이 불가능한 환자(MRI 비적합 삽입물, 조절되지 않는 폐쇄 공포증·협조 어려움 등; 금속 삽입물은 종류별 안전성 확인)에서 대체 가능
 * 다음 경우는 영상검사를 지체 없이 시행하고 전문의 평가를 병행
   * 비전형적 임상 양상 (atypical presentation)
-  * 급속 진행하는 인지 저하 (수주\~수개월 이내)
+  * 급속 진행하는 인지 저하 (수 주\~수개월 이내)
   * 국소 신경학적 징후 (focal deficit)
   * 65세 미만 조기 발생
   * 낙상·두부 외상 병력 또는 항응고제 사용 중인 경우
@@ -441,7 +441,7 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
 
 #### <mark style="color:$primary;">고령자 인지 장애 감별</mark>
 
-<table data-search="false"><thead><tr><th width="107">상태</th><th>주요 병력</th><th>진찰 소견</th><th>영상·검사 단서</th><th>비고</th></tr></thead><tbody><tr><td><strong>정상 노화</strong></td><td>처리·회상이 느려질 수 있으나 독립적 기능 유지</td><td>특이 소견 없음</td><td>연령 관련 변화 가능</td><td>진행성 기능 저하가 있으면 정상 노화로 보지 않음</td></tr><tr><td><strong>MCI</strong></td><td>객관적 인지저하가 있으나 독립성은 대체로 유지</td><td>원인에 따라 다양</td><td>원인에 따라 다양</td><td>AD로 인한 MCI인지 평가</td></tr><tr><td><strong>AD</strong></td><td>잠행성·점진적 기억저하가 흔함</td><td>초기에는 정상일 수 있음</td><td>내측 측두엽·두정엽 위축, Aβ·tau 바이오마커</td><td>비전형적 언어·시각형도 있음</td></tr><tr><td><strong>혈관성 인지장애</strong></td><td>혈관 위험, 뇌졸중 병력, 계단식 또는 처리속도·집행기능 저하</td><td>국소신경학적 징후 가능</td><td>경색·출혈·백질질환</td><td>AD와 혼합병리 흔함</td></tr><tr><td><strong>DLB/PDD</strong></td><td>인지 변동, 구체적 환시, RBD, 파킨슨증</td><td>경직·서동·자율신경장애</td><td>DAT 영상, MIBG, PSG가 진단을 지지</td><td>임상적으로 1년 규칙 적용</td></tr><tr><td><strong>FTD</strong></td><td>행동·인격 또는 언어 변화가 선행</td><td>전두엽 해제 징후, 운동신경·추체외로 징후 가능</td><td>전두·전측두엽 위축</td><td>초기 기억·시공간 기능이 상대적으로 보존될 수 있음</td></tr><tr><td><strong>RPD</strong></td><td>수주~수개월에 빠르게 진행</td><td>원인별 소견; myoclonus 등</td><td>MRI·EEG·CSF 등 긴급 원인평가</td><td>즉시 또는 긴급 전문 평가</td></tr><tr><td><strong>섬망</strong></td><td>급성 발병, 하루 중 변동</td><td>부주의·의식수준 변화</td><td>감염·약물·대사 등 원인 탐색</td><td>치매와 병존 가능</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="107">상태</th><th>주요 병력</th><th>진찰 소견</th><th>영상·검사 단서</th><th>비고</th></tr></thead><tbody><tr><td><strong>정상 노화</strong></td><td>처리·회상이 느려질 수 있으나 독립적 기능 유지</td><td>특이 소견 없음</td><td>연령 관련 변화 가능</td><td>진행성 기능 저하가 있으면 정상 노화로 보지 않음</td></tr><tr><td><strong>MCI</strong></td><td>객관적 인지저하가 있으나 독립성은 대체로 유지</td><td>원인에 따라 다양</td><td>원인에 따라 다양</td><td>AD로 인한 MCI인지 평가</td></tr><tr><td><strong>AD</strong></td><td>잠행성·점진적 기억저하가 흔함</td><td>초기에는 정상일 수 있음</td><td>내측 측두엽·두정엽 위축, Aβ·tau 바이오마커</td><td>비전형적 언어·시각형도 있음</td></tr><tr><td><strong>혈관성 인지장애</strong></td><td>혈관 위험, 뇌졸중 병력, 계단식 또는 처리속도·집행기능 저하</td><td>국소신경학적 징후 가능</td><td>경색·출혈·백질질환</td><td>AD와 혼합병리 흔함</td></tr><tr><td><strong>DLB/PDD</strong></td><td>인지 변동, 구체적 환시, RBD, 파킨슨증</td><td>경직·서동·자율신경장애</td><td>DAT 영상, MIBG, PSG가 진단을 지지</td><td>임상적으로 1년 규칙 적용</td></tr><tr><td><strong>FTD</strong></td><td>행동·인격 또는 언어 변화가 선행</td><td>전두엽 해제 징후, 운동신경·추체외로 징후 가능</td><td>전두·전측두엽 위축</td><td>초기 기억·시공간 기능이 상대적으로 보존될 수 있음</td></tr><tr><td><strong>RPD</strong></td><td>수 주~수개월에 빠르게 진행</td><td>원인별 소견; myoclonus 등</td><td>MRI·EEG·CSF 등 긴급 원인평가</td><td>즉시 또는 긴급 전문 평가</td></tr><tr><td><strong>섬망</strong></td><td>급성 발병, 하루 중 변동</td><td>부주의·의식수준 변화</td><td>감염·약물·대사 등 원인 탐색</td><td>치매와 병존 가능</td></tr></tbody></table>
 
 > _<mark style="color:$info;">MCI=mild cognitive impairment, DLB=dementia with Lewy bodies, PDD=Parkinson disease dementia, RBD=REM sleep behavior disorder, FTD=frontotemporal dementia, RPD=rapidly progressive dementia, DAT=dopamine transporter, MIBG=metaiodobenzylguanidine, PSG=polysomnography. Ref. Ferri's Clinical Advisor 2024, Table 2 참고, 저자 재구성</mark>_
 
@@ -458,7 +458,7 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
 * [우울 선별](027_-depression.md#undefined-8) : 인지 저하를 평가하는 모든 환자에서 시행
   * 한국판 단축형 노인우울척도(GDS-SF-K) 또는 PHQ-9를 사용하고, 양성이면 우울 치료와 인지 평가를 병행
 
-<table><thead><tr><th>특징</th><th>주요 신경인지장애</th><th>우울증</th><th>섬망</th></tr></thead><tbody><tr><td>시작·경과</td><td>대개 잠행성, 원인에 따라 점진적·계단식</td><td>수주~수개월, 삽화성 가능</td><td>수 시간~수일, 하루 중 변동</td></tr><tr><td>주의력·각성</td><td>초기에는 비교적 유지되나 DLB 등에서는 변동 가능</td><td>저하될 수 있으나 의식수준은 정상</td><td>부주의와 각성수준 변동이 핵심</td></tr><tr><td>기능</td><td>치매에서는 독립적 일상기능 저하</td><td>의욕저하로 수행이 감소할 수 있음</td><td>급격한 기능 변화</td></tr><tr><td>관계</td><td colspan="3">서로 배타적이지 않으며 치매 환자에게 우울과 섬망이 동반될 수 있음</td></tr></tbody></table>
+<table><thead><tr><th>특징</th><th>주요 신경인지장애</th><th>우울증</th><th>섬망</th></tr></thead><tbody><tr><td>시작·경과</td><td>대개 잠행성, 원인에 따라 점진적·계단식</td><td>수 주~수개월, 삽화성 가능</td><td>수 시간~수일, 하루 중 변동</td></tr><tr><td>주의력·각성</td><td>초기에는 비교적 유지되나 DLB 등에서는 변동 가능</td><td>저하될 수 있으나 의식수준은 정상</td><td>부주의와 각성수준 변동이 핵심</td></tr><tr><td>기능</td><td>치매에서는 독립적 일상기능 저하</td><td>의욕저하로 수행이 감소할 수 있음</td><td>급격한 기능 변화</td></tr><tr><td>관계</td><td colspan="3">서로 배타적이지 않으며 치매 환자에게 우울과 섬망이 동반될 수 있음</td></tr></tbody></table>
 
 ***
 
@@ -946,7 +946,7 @@ _<mark style="color:$info;">✽ 원인질환과 치매 발현을 함께 표시�
 #### <mark style="color:$primary;">이럴 때는 며칠 안에 진료를 받으세요</mark>
 
 * 혼란 없이 환각(없는 것이 보이거나 들림)이나 의심이 새로 나타날 때
-* 인지 기능이 수주 이내로 빠르게 나빠질 때
+* 인지 기능이 수 주 이내로 빠르게 나빠질 때
 * 걸음걸이가 불안정해지거나 자주 넘어질 때
 * 식사량이 크게 줄거나 삼킬 때 자주 사레가 들릴 때
 * 약 복용 후 구역, 어지럼이 계속될 때

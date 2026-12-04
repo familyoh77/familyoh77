@@ -92,7 +92,7 @@
     * 예: penicillin, cephalosporin, sulfonamides, nitrofurantoin, phenytoin, quinidine
   * 주입반응·사이토카인 방출 : 투여 직후\~수일
     * 예: amphotericin B, 일부 항암제·생물학적 제제
-  * 약물유발 자가면역질환 : 수주\~수개월 이상 후
+  * 약물유발 자가면역질환 : 수 주\~수개월 이상 후
     * 예: hydralazine, procainamide 등에 의한 drug-induced lupus
 
 <mark style="color:cyan;">**약물성 고체온증**</mark>
@@ -134,7 +134,7 @@
 * 생후 3\~6개월 영아의 체온이 ≥39.0℃ `중증 감염`
 * 중증 면역저하자의 발열 `기회감염`
 * 소아에서 5일 이상 지속되는 발열(발진·결막충혈 등 주요 소견이 없거나 이미 사라졌어도 해당) `가와사키병(불완전형 포함)` <mark style="color:$info;">\[NICE NG143]</mark>
-* SARS-CoV-2 감염·노출 후 수주 내 발생한 발열과 위장관 증상, 결막충혈·발진 등 점막피부 소견 또는 심혈관 이상 동반 `MIS-C`
+* SARS-CoV-2 감염·노출 후 수 주 내 발생한 발열과 위장관 증상, 결막충혈·발진 등 점막피부 소견 또는 심혈관 이상 동반 `MIS-C`
 * 최근 12개월 이내 해외 말라리아 유행 지역 여행력 또는 국내 말라리아 위험지역의 거주·방문·군 복무력과 함께 발생한 발열 `말라리아`
 * 열대·아열대 지역에서 귀국 후 14일 이내 발열 `뎅기열`
 * 진드기 노출·야외 활동 후 발열 `쯔쯔가무시증` `SFTS`
@@ -242,7 +242,7 @@ flowchart TD
 
 * 표의 위험 소견 중 Red Flags 즉각 조치에 해당하는 소견(저혈압, 패혈증 소견, 복막자극징후 등)이 있으면 안정화와 응급 의뢰를 우선
 
-<table data-search="false"><thead><tr><th width="147">동반 증상</th><th>주요 감별 진단</th><th>위험 소견·진단 단서</th><th>초기 조치</th></tr></thead><tbody><tr><td><strong>두통·의식 변화</strong></td><td>수막염, 뇌염</td><td>경부 강직, 광선공포, 경련</td><td>응급 의뢰·요추천자 검토¹⁾</td></tr><tr><td><strong>기침·호흡곤란</strong></td><td>폐렴, 바이러스 하기도감염, 폐색전증</td><td>SpO₂ 저하, 빈호흡</td><td>CXR ± 호흡기 PCR. 필요시 산소·항생제</td></tr><tr><td><strong>흉통</strong></td><td>심근염, 심낭염, 폐렴, 폐색전증</td><td>저혈압, 부정맥</td><td>ECG·troponin·CXR. 필요시 심초음파</td></tr><tr><td><strong>요통·국소 골통</strong></td><td>척추 경막외 농양, 골수염</td><td>국소 척추 압통, 신경학적 결손</td><td>척추 감염 의심 시 신속히 MRI. 신경학적 결손 시 응급 의뢰</td></tr><tr><td><strong>배뇨 증상</strong></td><td>요로감염, 신우신염</td><td>옆구리 통증, 패혈증 소견</td><td>U/A·소변배양. 신우신염 의심 시 항생제</td></tr><tr><td><strong>복통</strong></td><td>충수염, 담낭염, 복강 농양</td><td>반발 압통</td><td>복막자극징후가 있으면 응급 의뢰. 영상검사(복부 초음파 또는 CT)는 임상 소견에 따라 선택</td></tr><tr><td><strong>발진</strong></td><td>수막구균혈증, 바이러스 감염, 약물열·중증 약물이상반응</td><td>비창백성 점상출혈·자반, 점막 침범, 수포·표피박리</td><td>위험 소견에 따라 즉각 또는 당일 평가²⁾</td></tr><tr><td><strong>심잡음·색전 소견</strong></td><td>감염성 심내막염</td><td>정맥주사 약물 사용력, 색전 징후</td><td>혈액배양·심초음파³⁾</td></tr><tr><td><strong>야간 발한·</strong><br><strong>체중 감소</strong></td><td>결핵, 림프종 등 악성 종양</td><td>만성 경과</td><td>임상 단서에 따라 CXR·결핵 검사·CBC/LDH. 필요시 CT·조직검사</td></tr><tr><td><strong>소아의 지속 발열</strong></td><td>가와사키병(불완전형 포함)</td><td>발열 ≥5일, 결막충혈, 발진, 구강·손발 변화, 경부 림프절 비대</td><td>소아청소년과 의뢰·심초음파⁴⁾</td></tr><tr><td><strong>코로나19 감염·노출 후 수주 내 발열</strong></td><td>MIS-C</td><td>저혈압, 심기능 이상, 심한 복통</td><td>응급 평가⁵⁾</td></tr><tr><td><strong>뚜렷한 국소 증상 없음</strong></td><td>약물열, 결핵, 악성 종양, 심내막염</td><td>상대적 서맥(보조 단서)</td><td>병력·진찰 반복, 약물 검토⁶⁾</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="147">동반 증상</th><th>주요 감별 진단</th><th>위험 소견·진단 단서</th><th>초기 조치</th></tr></thead><tbody><tr><td><strong>두통·의식 변화</strong></td><td>수막염, 뇌염</td><td>경부 강직, 광선공포, 경련</td><td>응급 의뢰·요추천자 검토¹⁾</td></tr><tr><td><strong>기침·호흡곤란</strong></td><td>폐렴, 바이러스 하기도감염, 폐색전증</td><td>SpO₂ 저하, 빈호흡</td><td>CXR ± 호흡기 PCR. 필요시 산소·항생제</td></tr><tr><td><strong>흉통</strong></td><td>심근염, 심낭염, 폐렴, 폐색전증</td><td>저혈압, 부정맥</td><td>ECG·troponin·CXR. 필요시 심초음파</td></tr><tr><td><strong>요통·국소 골통</strong></td><td>척추 경막외 농양, 골수염</td><td>국소 척추 압통, 신경학적 결손</td><td>척추 감염 의심 시 신속히 MRI. 신경학적 결손 시 응급 의뢰</td></tr><tr><td><strong>배뇨 증상</strong></td><td>요로감염, 신우신염</td><td>옆구리 통증, 패혈증 소견</td><td>U/A·소변배양. 신우신염 의심 시 항생제</td></tr><tr><td><strong>복통</strong></td><td>충수염, 담낭염, 복강 농양</td><td>반발 압통</td><td>복막자극징후가 있으면 응급 의뢰. 영상검사(복부 초음파 또는 CT)는 임상 소견에 따라 선택</td></tr><tr><td><strong>발진</strong></td><td>수막구균혈증, 바이러스 감염, 약물열·중증 약물이상반응</td><td>비창백성 점상출혈·자반, 점막 침범, 수포·표피박리</td><td>위험 소견에 따라 즉각 또는 당일 평가²⁾</td></tr><tr><td><strong>심잡음·색전 소견</strong></td><td>감염성 심내막염</td><td>정맥주사 약물 사용력, 색전 징후</td><td>혈액배양·심초음파³⁾</td></tr><tr><td><strong>야간 발한·</strong><br><strong>체중 감소</strong></td><td>결핵, 림프종 등 악성 종양</td><td>만성 경과</td><td>임상 단서에 따라 CXR·결핵 검사·CBC/LDH. 필요시 CT·조직검사</td></tr><tr><td><strong>소아의 지속 발열</strong></td><td>가와사키병(불완전형 포함)</td><td>발열 ≥5일, 결막충혈, 발진, 구강·손발 변화, 경부 림프절 비대</td><td>소아청소년과 의뢰·심초음파⁴⁾</td></tr><tr><td><strong>코로나19 감염·노출 후 수 주 내 발열</strong></td><td>MIS-C</td><td>저혈압, 심기능 이상, 심한 복통</td><td>응급 평가⁵⁾</td></tr><tr><td><strong>뚜렷한 국소 증상 없음</strong></td><td>약물열, 결핵, 악성 종양, 심내막염</td><td>상대적 서맥(보조 단서)</td><td>병력·진찰 반복, 약물 검토⁶⁾</td></tr></tbody></table>
 
 > ¹⁾_**수막염·뇌염** : 새 국소 신경학적 소견·경련, 유두부종, 심한 의식 저하 등으로 두개내압 상승이나 공간점유 병변이 의심되면 요추천자 전에 뇌 영상검사를 시행. 세균성 수막염 의심 시 영상검사나 요추천자 때문에 경험적 항생제를 지연하지 않으며, 적응증이 있으면 dexamethasone 병용. 뇌염 의심 시 검사 결과를 기다리지 않고 경험적 IV acyclovir 시작_
 >

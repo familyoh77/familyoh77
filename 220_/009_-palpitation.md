@@ -179,7 +179,7 @@
 
 * 증상 빈도에 따라 권장 검사
 
-<table><thead><tr><th width="299">증상 빈도</th><th>권장 검사</th></tr></thead><tbody><tr><td><strong>매일</strong></td><td>24~48시간 Holter 검사</td></tr><tr><td><strong>수일 ~ 수주</strong></td><td>패치형 장기 심전도(예: 메모패치) - 수일~14일 연속 기록</td></tr><tr><td><strong>수주 ~ 수개월</strong></td><td>이벤트/외부 루프 기록기 또는 환자 작동형 휴대 ECG(예: KardiaMobile) - 증상 발생 시 기록; 환자 작동형은 의식이 유지되고 증상이 기록할 만큼 지속될 때 적합</td></tr><tr><td><strong>수개월에 1회 등 매우 드물고 실신·고위험 부정맥이 의심됨</strong></td><td>이식형 루프 기록기(ILR) - 상급병원 의뢰</td></tr></tbody></table>
+<table><thead><tr><th width="299">증상 빈도</th><th>권장 검사</th></tr></thead><tbody><tr><td><strong>매일</strong></td><td>24~48시간 Holter 검사</td></tr><tr><td><strong>수일 ~ 수 주</strong></td><td>패치형 장기 심전도(예: 메모패치) - 수일~14일 연속 기록</td></tr><tr><td><strong>수 주 ~ 수개월</strong></td><td>이벤트/외부 루프 기록기 또는 환자 작동형 휴대 ECG(예: KardiaMobile) - 증상 발생 시 기록; 환자 작동형은 의식이 유지되고 증상이 기록할 만큼 지속될 때 적합</td></tr><tr><td><strong>수개월에 1회 등 매우 드물고 실신·고위험 부정맥이 의심됨</strong></td><td>이식형 루프 기록기(ILR) - 상급병원 의뢰</td></tr></tbody></table>
 
 * 스마트워치 ECG : 환자가 증상 발생 시 직접 기록한 ECG를 외래에서 활용 가능
   * 불규칙 맥박 알림·자동 판정만으로 AF를 진단하지 않음 - 위양성 주의

@@ -4,10 +4,10 @@
 
 * 눈꺼풀 피지선(주로 meibomian gland, 드물게 Zeis gland)의 폐쇄로 생기는 비감염성 만성 육아종성 염증(lipogranuloma) ([콩다래끼 이미지](https://my.clevelandclinic.org/health/diseases/17657-chalazion))
 * 다른 이름 : meibomian cyst, 산립종
-* 기전 : 주로 meibomian gland 폐쇄 → meibum/지질 성분의 정체 및 주변 조직으로의 유출 → 국소 lipogranulomatous inflammation(눈꺼풀 부종·홍반) → 섬유화; 수주\~수개월에 걸쳐 성장
+* 기전 : 주로 meibomian gland 폐쇄 → meibum/지질 성분의 정체 및 주변 조직으로의 유출 → 국소 lipogranulomatous inflammation(눈꺼풀 부종·홍반) → 섬유화; 수 주\~수개월에 걸쳐 성장
   * hordeolum(다래끼)과 임상적으로 연속선상에 있는 경우가 있음 - 급성 감염성 병변(hordeolum)이 치유되며 만성 육아종(chalazion)으로 전환되기도 함
 * 발생 연령 : 모든 연령에서 발생하며 성인 30\~50세에 흔하지만 소아에서도 흔함
-* 경과 : 작은 병변은 자연 흡수될 수 있으나 수주\~수개월이 걸릴 수 있음; 드물게 이차 감염 또는 급성 염증이 동반될 수 있으며 재발·만성 경과를 보이기도 함
+* 경과 : 작은 병변은 자연 흡수될 수 있으나 수 주\~수개월이 걸릴 수 있음; 드물게 이차 감염 또는 급성 염증이 동반될 수 있으며 재발·만성 경과를 보이기도 함
 
 ## <mark style="color:green;">원인 및 위험 인자</mark>
 
@@ -81,7 +81,7 @@
 
 ### <mark style="color:orange;">감별</mark>
 
-<table data-search="false"><thead><tr><th width="119">항목</th><th>콩다래끼 (Chalazion)</th><th>겉다래끼</th><th>속다래끼</th></tr></thead><tbody><tr><td><strong>기전</strong></td><td>피지선 폐쇄 후 비감염성 육아종성 염증</td><td>Zeis/Moll gland의 급성 화농성 감염</td><td>Meibomian gland의 급성 화농성 감염</td></tr><tr><td><strong>주요 위치</strong></td><td>주로 눈꺼풀판(tarsus) 내부</td><td>속눈썹 인접 눈꺼풀 가장자리</td><td>눈꺼풀판 내부·결막면</td></tr><tr><td><strong>통증·압통</strong></td><td>없거나 경미함</td><td>뚜렷함</td><td>뚜렷함</td></tr><tr><td><strong>발적·부종</strong></td><td>초기에 경미할 수 있으나 만성기에는 감소</td><td>국소적으로 뚜렷함</td><td>깊고 넓게 나타날 수 있음</td></tr><tr><td><strong>경과</strong></td><td>만성; 수주~수개월</td><td>급성; 농포가 피부 쪽으로 배출될 수 있음</td><td>급성; 결막면으로 배출되거나 chalazion으로 이행 가능</td></tr><tr><td><strong>치료 원칙</strong></td><td>온찜질·눈꺼풀 위생; 지속 시 병변 내 스테로이드 주사 또는 절개·소파술(Incision &#x26; Curettage, I&#x26;C)</td><td colspan="2">온찜질 우선; 항생제는 감염 범위·안검염·연조직염 동반 여부에 따라 선택</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="119">항목</th><th>콩다래끼 (Chalazion)</th><th>겉다래끼</th><th>속다래끼</th></tr></thead><tbody><tr><td><strong>기전</strong></td><td>피지선 폐쇄 후 비감염성 육아종성 염증</td><td>Zeis/Moll gland의 급성 화농성 감염</td><td>Meibomian gland의 급성 화농성 감염</td></tr><tr><td><strong>주요 위치</strong></td><td>주로 눈꺼풀판(tarsus) 내부</td><td>속눈썹 인접 눈꺼풀 가장자리</td><td>눈꺼풀판 내부·결막면</td></tr><tr><td><strong>통증·압통</strong></td><td>없거나 경미함</td><td>뚜렷함</td><td>뚜렷함</td></tr><tr><td><strong>발적·부종</strong></td><td>초기에 경미할 수 있으나 만성기에는 감소</td><td>국소적으로 뚜렷함</td><td>깊고 넓게 나타날 수 있음</td></tr><tr><td><strong>경과</strong></td><td>만성; 수 주~수개월</td><td>급성; 농포가 피부 쪽으로 배출될 수 있음</td><td>급성; 결막면으로 배출되거나 chalazion으로 이행 가능</td></tr><tr><td><strong>치료 원칙</strong></td><td>온찜질·눈꺼풀 위생; 지속 시 병변 내 스테로이드 주사 또는 절개·소파술(Incision &#x26; Curettage, I&#x26;C)</td><td colspan="2">온찜질 우선; 항생제는 감염 범위·안검염·연조직염 동반 여부에 따라 선택</td></tr></tbody></table>
 
 * 속다래끼와 콩다래끼는 모두 meibomian gland·눈꺼풀판 내부에서 발생할 수 있으므로 위치만으로 구분하지 않음
 * 급성 발병, 뚜렷한 통증·압통, 발적과 화농성 염증은 속다래끼를 지지
@@ -154,7 +154,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">병변 특성에 따른 의사결정</mark>
 
-<table data-search="false"><thead><tr><th width="260">임상 상황</th><th>치료 방향</th></tr></thead><tbody><tr><td>발생 수주 이내, 작고 시기능 영향 없음</td><td>온찜질·눈꺼풀 위생 2~4주 후 재평가</td></tr><tr><td>처음 진료 시 이미 2개월 이상 경과</td><td>보존 치료 효과가 낮으므로 처음부터 안과 의뢰</td></tr><tr><td>보존 치료 실패 또는 지속 병변</td><td>안과 의뢰; 병변 내 triamcinolone 주사 또는 절개·소파술을 병변 특성과 환자 선호에 따라 선택</td></tr><tr><td>큰 병변, 각막 압박·시력 저하·기계적 안검하수</td><td>조기 안과 의뢰; 빠른 감압이 필요하면 절개·소파술 선호</td></tr><tr><td>누점 인접·다발성, 진단이 명확함</td><td>누점 손상·흉터를 고려하여 병변 내 스테로이드 주사를 선택할 수 있음</td></tr><tr><td>반복·비전형·악성 의심</td><td>통상의 콩다래끼 소파술이 아니라 충분한 깊이의 진단 생검과 종양 평가를 위해 신속 안과 의뢰</td></tr><tr><td>재발성 + MGD·rosacea·Demodex 안검염</td><td>기저 눈꺼풀 질환을 평가·치료; 약물·IPL은 적응 환자에서 선택적으로 고려</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="260">임상 상황</th><th>치료 방향</th></tr></thead><tbody><tr><td>발생 수 주 이내, 작고 시기능 영향 없음</td><td>온찜질·눈꺼풀 위생 2~4주 후 재평가</td></tr><tr><td>처음 진료 시 이미 2개월 이상 경과</td><td>보존 치료 효과가 낮으므로 처음부터 안과 의뢰</td></tr><tr><td>보존 치료 실패 또는 지속 병변</td><td>안과 의뢰; 병변 내 triamcinolone 주사 또는 절개·소파술을 병변 특성과 환자 선호에 따라 선택</td></tr><tr><td>큰 병변, 각막 압박·시력 저하·기계적 안검하수</td><td>조기 안과 의뢰; 빠른 감압이 필요하면 절개·소파술 선호</td></tr><tr><td>누점 인접·다발성, 진단이 명확함</td><td>누점 손상·흉터를 고려하여 병변 내 스테로이드 주사를 선택할 수 있음</td></tr><tr><td>반복·비전형·악성 의심</td><td>통상의 콩다래끼 소파술이 아니라 충분한 깊이의 진단 생검과 종양 평가를 위해 신속 안과 의뢰</td></tr><tr><td>재발성 + MGD·rosacea·Demodex 안검염</td><td>기저 눈꺼풀 질환을 평가·치료; 약물·IPL은 적응 환자에서 선택적으로 고려</td></tr></tbody></table>
 
 * 병변 크기별 단일 검증 절단값은 없으므로 3·5·7 ㎜ 등의 수치만으로 치료법이나 triamcinolone 농도를 결정하지 않음
 * 진단이 불명확하거나 악성 의심 소견 동반 시 → 크기·기간에 관계없이 신속히 안과 의뢰하고 생검을 적극 고려
@@ -372,14 +372,14 @@ flowchart TD
 {% hint style="info" %}
 **콩다래끼(산립종)란 무엇인가요?**
 
-콩다래끼는 눈꺼풀 안의 기름샘(meibomian gland)이 막혀 생기는 **만성 육아종성 염증**입니다. 세균 감염 없이 기름샘 분비물이 쌓여 생기므로, 통증이 없는 단단한 혹(결절)이 특징입니다. 보통 서서히 줄어들지만 수주에서 수개월간 지속될 수 있으며 드물게 결막면이나 피부면으로 자연 배출되기도 합니다.
+콩다래끼는 눈꺼풀 안의 기름샘(meibomian gland)이 막혀 생기는 **만성 육아종성 염증**입니다. 세균 감염 없이 기름샘 분비물이 쌓여 생기므로, 통증이 없는 단단한 혹(결절)이 특징입니다. 보통 서서히 줄어들지만 수 주에서 수개월간 지속될 수 있으며 드물게 결막면이나 피부면으로 자연 배출되기도 합니다.
 
 대부분 양성으로 경과하고 적절히 치료하면 최종 시력 예후는 양호합니다. 다만 어린 소아에서 큰 상안검 병변이 동공을 가리거나 각막을 압박하면 난시·약시를 유발할 수 있으므로 조기 진료가 필요합니다.
 {% endhint %}
 
 #### <mark style="color:$primary;">콩다래끼와 다래끼는 어떻게 다른가요?</mark>
 
-* **콩다래끼(산립종)** : 감염 없이 기름샘이 막혀 생기는 만성 염증. 눈꺼풀 속에 **통증이 없는** 단단한 종괴로 나타나며 수주\~수개월 지속됩니다.
+* **콩다래끼(산립종)** : 감염 없이 기름샘이 막혀 생기는 만성 염증. 눈꺼풀 속에 **통증이 없는** 단단한 종괴로 나타나며 수 주\~수개월 지속됩니다.
 * **다래끼** : 세균 감염으로 생기는 급성 염증. 눈꺼풀 가장자리가 빨갛게 부어오르며 **통증**이 있으며, 대개 1\~2주 안에 좋아지고 저절로 터지기도 합니다.
 * 다래끼가 치유된 후 콩다래끼로 전환되는 경우도 있습니다.
 

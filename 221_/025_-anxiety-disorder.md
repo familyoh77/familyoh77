@@ -506,11 +506,11 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 * 투여 방식 : PRN과 단기 scheduled 투여 모두 장단점이 있으므로 증상 양상과 총 노출을 고려하고, 최소 유효용량·최단기간 사용
 * opioid, gabapentinoid 및 그 밖의 중추신경억제제 병용 시 과도한 진정·호흡 억제 위험 증가 (특히 고령, COPD 환자)
 * 고령에서는 진정·인지저하·섬망·낙상 등의 위험으로 감량 투여 (특히 long-acting 제제 주의)
-* 수주 이상 규칙적으로 사용했거나 신체의존 가능성이 있으면 갑자기 중단하지 않음
+* 수 주 이상 규칙적으로 사용했거나 신체의존 가능성이 있으면 갑자기 중단하지 않음
   * 일반적으로 초기 5\~10% 감량을 2\~4주 간격으로 고려하고 2주에 25%를 넘지 않도록 하되, 복용기간·용량·금단증상에 따라 개별화하도록 권고 <mark style="color:$info;">\[ASAM 2025]</mark>
   * 장시간 작용 약제(clonazepam, diazepam 등)로 전환할 수 있으나 일률적으로 선호하지 않으며 간기능·병용약을 고려. 고령자에서는 장시간형 전환이 오히려 부적절할 수 있음
 * 역설적 탈억제(Paradoxical disinhibition) : 드물게 고령자, 기질적 뇌질환(치매·뇌손상) 환자, 소아에서 BZD 복용 후 오히려 불안·흥분·공격성이 심해지는 반응이 나타날 수 있음. 이 경우 추가 투여를 보류하고 즉시 평가
-  * 수주 이상 규칙적으로 복용한 환자는 금단 위험을 고려하여 갑자기 중단하지 말고 개별화된 속도로 감량
+  * 수 주 이상 규칙적으로 복용한 환자는 금단 위험을 고려하여 갑자기 중단하지 말고 개별화된 속도로 감량
 
 <table><thead><tr><th width="251.52630615234375">성분명 [상품명]</th><th width="130.15789794921875" align="center">통상 용량 (㎎/d)</th><th width="129.8076171875" align="center">반감기 (hr)¹⁾</th></tr></thead><tbody><tr><td>alprazolam <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB0920"><mark style="color:blue;">자낙스</mark></a><mark style="color:blue;">]</mark></td><td align="center">0.25~4</td><td align="center">11~15</td></tr><tr><td>lorazepam <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB0915"><mark style="color:blue;">아티반</mark></a><mark style="color:blue;">]</mark></td><td align="center">0.5~6</td><td align="center">10~14</td></tr><tr><td>bromazepam <mark style="color:blue;">[브로마제팜]</mark></td><td align="center">3~18</td><td align="center">10~20</td></tr><tr><td>clonazepam²⁾ <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB1153"><mark style="color:blue;">리보트릴</mark></a><mark style="color:blue;">]</mark></td><td align="center">0.5~4</td><td align="center">18~50</td></tr><tr><td>chlordiazepoxide <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB1149"><mark style="color:blue;">리버티</mark></a><mark style="color:blue;">]</mark></td><td align="center">15~100</td><td align="center">24~48</td></tr><tr><td>diazepam <mark style="color:blue;">[디아제팜]</mark></td><td align="center">4~40</td><td align="center">20~50</td></tr></tbody></table>
 
@@ -609,7 +609,7 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 > ※ clonazepam은 간질·발작 및 공황장애 적응증만 허가되어 있으며 GAD 적응증은 미승인(허가 외 사용) - 처방 전 환자에게 설명
 > ※ BZD는 위기 수준의 급성 불안이 심한 경우에 한해 최소 유효용량으로 단기 사용; 항우울제 시작 시 일률적으로 병용하지 않음
 > ※ 고령자·운전자: 낙상, 졸음 위험 설명; 복용 중 음주 및 운전 금지
-> ※ 중단 방법은 복용 기간·용량·금단 위험에 따라 결정; 수주간 규칙적으로 복용했거나 신체의존 가능성이 있으면 갑자기 중단하지 않고 감량
+> ※ 중단 방법은 복용 기간·용량·금단 위험에 따라 결정; 수 주간 규칙적으로 복용했거나 신체의존 가능성이 있으면 갑자기 중단하지 않고 감량
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">렉사프로정·5 ㎎</mark>](https://health.kr/drug/A11AOOOOO5475) · [<mark style="color:blue;">리보트릴정·0.5 ㎎</mark>](https://health.kr/drug/A11ABBBBB1153)
