@@ -62,13 +62,21 @@
 
 **검사 방법**
 
-* 하지불안증후군의 철 상태 검사 : 아침 채혈을 권장하고 철분 함유 음식·보충제는 최소 24시간 전부터 피함 <mark style="color:$info;">\[AASM 2025]</mark>. 경구 철분제 중단 시간은 적용 지침과 수탁 검사기관의 채혈 지침을 확인
+* <mark style="background-color:yellow;">하지불안증후군의 철 상태 검사 : 가능하면 아침 공복에 ferritin·혈청 철·TIBC를 채혈하고 TSAT를 계산. AASM 2025는 철분 함유 음식·보충제를 최소 24시간 피하도록 하며, RLS Foundation 2026은 경구 철분제를 48시간 중단하도록 제시. 적용 지침과 수탁 검사기관의 채혈 지침을 구분하여 확인</mark>
 
 **해석·절단값**
 
 * RLS의 철 보충 기준 <mark style="color:$info;">\[AASM 2025]</mark>
   * ferritin ≤75 ng/㎖ 또는 TSAT ＜20% : 경구 또는 정맥 철분 고려
   * 75 ＜ ferritin ≤100 ng/㎖에서 철분 보충이 필요하다면 정맥 철분을 고려
+* <mark style="background-color:yellow;">RLS Foundation 2026 전문가 알고리듬은 AASM 2025와 구분하여 적용</mark>
+  * <mark style="background-color:yellow;">ferritin ≤75 ng/㎖ 및 TSAT ＜45% : 경구 철분 고려</mark>
+  * <mark style="background-color:yellow;">만성 지속형 RLS, ferritin 75\~300 ng/㎖ 및 TSAT ＜45% : 정맥 철분 고려</mark>
+  * <mark style="background-color:yellow;">만성 지속형 RLS, ferritin ＜75 ng/㎖ 및 TSAT ＜45% : 흡수장애·불내성, 3개월 경구 치료 후 불충분한 반응 또는 중증으로 빠른 반응이 필요한 경우 정맥 철분 고려</mark>
+  * <mark style="background-color:yellow;">ferritin 75 ng/㎖는 경구·정맥 철분 고려 범위가 겹치므로 증상과 치료 상황에 따라 경로를 결정. 이 알고리듬의 정맥 철분 고려 범위는 AASM보다 넓은 전문가 합의임</mark>
+  * <mark style="background-color:yellow;">RLS에서 ferritin ＞300 ng/㎖ 또는 TSAT ≥45%이면 경험적 정맥 철분을 투여하지 않으며, TSAT ≥45%이면 경구 철분도 경험적으로 시작하지 않고 원인을 평가</mark>
+* <mark style="background-color:yellow;">말기콩팥병 동반 RLS : ferritin ＜200 ng/㎖이면서 TSAT ＜20%인 경우 IV iron sucrose를 고려하는 별도 AASM 2025 기준이 있음. 일반 성인 RLS 기준과 혼용하지 않음</mark>
+* <mark style="background-color:yellow;">RLS 경구 철분 치료는 약 3개월 후 증상·ferritin·TSAT를 재평가하여 지속·전환 여부를 판단</mark>
 * 정맥 철분 투여 전 철 과부하 가능성, ferritin 측정법과 사용하려는 치료 지침의 적용 기준을 확인
 * TSAT ≥45%가 반복되면 철분 투여를 보류하고 간질환·수혈력·가족력 평가, 필요하면 혈색소증 유전자 검사·전문의 의뢰
 * 성인 철결핍
@@ -85,6 +93,7 @@
 * ferritin 결과의 측정법 간 차이 : 검체 116개를 비교한 연구에서 Beckman의 75·100·300 ng/㎖는 Roche의 약 121·158·457 ng/㎖에 해당. 이 연구의 환산값을 다른 시약·장비의 치료 기준으로 일반화하지 않음 <mark style="color:$info;">\[J Clin Sleep Med 2025]</mark>
 * 염증·감염·간질환·악성종양에서 ferritin 거짓 상승 - 이때는 TSAT ＜20%가 철 부족을 더 잘 반영
 * 최근 철분 복용·식사 후 채혈은 혈청 철·TSAT를 일시적으로 올림
+* <mark style="background-color:yellow;">출산 직후에는 염증 반응으로 ferritin이 상승할 수 있어 정상·고 ferritin만으로 철결핍을 배제하지 않음. 산후 출혈·빈혈 의심 시 CBC를 우선하고, ferritin은 산후 경과와 염증 상태(필요시 CRP)를 고려하여 해석</mark>
 
 ***
 
@@ -381,7 +390,8 @@
 
 **언제 시행하는가**
 
-* 급성 흉통·실신·두근거림, 새로 발견된 불규칙 맥박, 전해질 이상, 심질환 및 QT 연장 약제 위험에 따라 시행
+* 급성 흉통·두근거림, 새로 발견된 불규칙 맥박, 전해질 이상, 심질환 및 QT 연장 약제 위험에 따라 시행
+* 실신 환자의 초기 평가에는 병력·진찰·안전한 기립혈압 측정과 함께 12유도 ECG를 시행
 * 급성 관상동맥증후군(ACS)이 의심되면 의료기관 도착 후 10분 이내 12유도 ECG를 기록·판독. 외래에서는 응급 이송을 지연시키지 않는 범위에서 기록
   * 첫 ECG가 정상·비진단적이어도 증상이 지속·재발하거나 ACS 의심이 높으면 hs-cTn 결과를 기다리지 않고 반복. V1~V3의 ST 하강 등 후벽 경색이 의심되면 후벽 유도 V7~V9를 추가
 * 성인 심장정지에서 자발순환 회복 후에는 가능한 한 신속히 12유도를 기록. 소생 중 리듬 확인·제세동과 시점을 구분 <mark style="color:$info;">[AHA 2025]</mark>
@@ -396,6 +406,12 @@
 * 심박수·리듬 → P파·PR → QRS 폭·축 → ST·T → QTc 순으로 확인. QTc는 심박수 보정법이 무엇인지 확인하고 자동 판독이 의심스러우면 직접 확인
 * QT가 길어 보이면 측정·보정법과 병용약, K·Mg·Ca, 서맥을 확인하고 이전 기록과 비교
   * QT 연장 약제 사용 중 QTc ＞500 ms 또는 기저 대비 ≥60 ms 증가 시 측정값을 확인하고 약물·전해질·증상 및 추가 평가 필요성을 신속히 검토 <mark style="color:$info;">[Circulation 2020]</mark>
+* QTc 절단값은 적용 목적을 구분
+  * 반복 ECG에서 QTc ＞460 ㎳ : 실신 고위험 ECG 평가의 소견 중 하나 <mark style="color:$info;">\[ESC 2018]</mark>
+  * QTc ＞480 ㎳ : CSRS 점수 항목
+  * QTc ＞500 ㎳ 또는 기저 대비 ≥60 ㎳ 증가 : 약물 관련 QT 연장 안전성 평가
+  * 어느 수치도 단독으로 선천성 long-QT syndrome을 확진하는 기준으로 사용하지 않음
+* 실신에서 급성 허혈, Mobitz II형·3도 방실차단, 심실빈맥 등은 즉각적인 병원 평가가 필요. 각차단·심실내 전도지연, 설명되지 않는 뚜렷한 서맥·휴지기, type 1 Brugada pattern 등도 위험 소견으로 평가. 조기흥분·짧은 QT 등은 실신 병력과 동반 이상을 함께 판단
 
 **위양성·위음성**
 
@@ -512,7 +528,7 @@
 
 * 예방약·근이완제 등은 약제·동반 질환·투여량에 맞춰 선택적으로 검사. 모든 두통 환자에게 같은 검사 묶음을 시행하지 않음
 
-<table><thead><tr><th width="170">약제</th><th>투여 전·치료 중 검사</th></tr></thead><tbody><tr><td>Topiramate</td><td>투여 전과 치료 중 혈청 중탄산염(검사실 total CO₂ 포함) 확인을 권장. 고염소혈증성 정상 음이온차 대사성 산증 가능. 지속적인 저하·과호흡·설명되지 않는 피로 등이 있으면 전해질·신기능 및 필요시 혈액가스로 평가</td></tr><tr><td>Valproate·divalproex</td><td>시작 전 간기능·CBC/혈소판·응고검사. 간기능은 특히 첫 6개월 동안, 혈소판·응고검사는 치료 중 주기적으로 확인. 설명되지 않는 기면·구토·의식 변화 시 간기능이 정상이더라도 암모니아 측정</td></tr><tr><td>Amitriptyline·nortriptyline 등 TCA</td><td>골수기능억제 가능성에 따라 치료 중 정기 CBC·혈소판 확인. 발열·인후통 등 발생 시 신속히 확인. 심질환·서맥·전해질 이상·QT 연장 약물 병용 등 위험 요인이 있으면 투여 전·치료 중 ECG 고려</td></tr><tr><td>ACE 억제제·ARB</td><td>시작 전 Cr/eGFR·K, 시작·증량 후 1~2주 이내 재검. 고령·CKD·탈수·이뇨제/NSAID 병용 등에서는 더 이른 확인을 고려하고 이후 위험도에 따라 추적</td></tr><tr><td>Verapamil (군발두통 예방)</td><td>투여 전 ECG로 PR 간격·방실전도·심박수 확인. 매 증량 후 및 유지 용량 도달 후에도 정기 ECG 추적을 계획하며 서맥·실신·새 전도장애 시 즉시 재평가. 단일한 보편적 추적 간격으로 고정하지 않고 전문진료 계획에 따름</td></tr><tr><td>Tizanidine</td><td>원인 불명의 구역·식욕부진·피로 등 간기능 장애 의심 증상이 있으면 간기능 검사. 국내 품목은 ≥12 ㎎/일 투여 또는 해당 증상이 있는 환자에서 초기 4개월간 매월 검사를 권고. AST 또는 ALT가 지속적으로 정상 상한의 3배를 넘으면 중단. 근육연축의 통상 저용량 단기 투여 모두에 월별 검사를 확대하지 않음</td></tr><tr><td>NSAID·gabapentin·pregabalin</td><td>NSAID의 신손상 위험에 따른 Cr/eGFR·K 추적과 gabapentinoid의 Cockcroft–Gault CrCl별 용량 조절은 기존 신기능 지표 항목을 적용</td></tr></tbody></table>
+<table><thead><tr><th width="170">약제</th><th>투여 전·치료 중 검사</th></tr></thead><tbody><tr><td>Topiramate</td><td>투여 전과 치료 중 혈청 중탄산염(검사실 total CO₂ 포함) 확인을 권장. 고염소혈증성 정상 음이온차 대사성 산증 가능. 지속적인 저하·과호흡·설명되지 않는 피로 등이 있으면 전해질·신기능 및 필요시 혈액가스로 평가</td></tr><tr><td>Valproate·divalproex</td><td>시작 전 간기능·CBC/혈소판·응고검사. 간기능은 특히 첫 6개월 동안, 혈소판·응고검사는 치료 중 주기적으로 확인. 설명되지 않는 기면·구토·의식 변화 시 간기능이 정상이더라도 암모니아 측정</td></tr><tr><td>Amitriptyline·nortriptyline 등 TCA</td><td><mark style="background-color:yellow;">제품정보에 따라 치료 중 정기 CBC 확인. 발열·인두통·인플루엔자양 증상이 생기면 신속히 평가하고 혈구 이상이 확인되면 중단.</mark> 심질환·서맥·전해질 이상·QT 연장 약물 병용 등 위험 요인이 있으면 투여 전·치료 중 ECG 고려</td></tr><tr><td>ACE 억제제·ARB</td><td>시작 전 Cr/eGFR·K, 시작·증량 후 1~2주 이내 재검. 고령·CKD·탈수·이뇨제/NSAID 병용 등에서는 더 이른 확인을 고려하고 이후 위험도에 따라 추적</td></tr><tr><td>Verapamil (군발두통 예방)</td><td>투여 전 ECG로 PR 간격·방실전도·심박수 확인. 매 증량 후 및 유지 용량 도달 후에도 정기 ECG 추적을 계획하며 서맥·실신·새 전도장애 시 즉시 재평가. 단일한 보편적 추적 간격으로 고정하지 않고 전문진료 계획에 따름</td></tr><tr><td>Tizanidine</td><td>원인 불명의 구역·식욕부진·피로 등 간기능 장애 의심 증상이 있으면 간기능 검사. 국내 품목은 ≥12 ㎎/일 투여 또는 해당 증상이 있는 환자에서 초기 4개월간 매월 검사를 권고. AST 또는 ALT가 지속적으로 정상 상한의 3배를 넘으면 중단. 근육연축의 통상 저용량 단기 투여 모두에 월별 검사를 확대하지 않음</td></tr><tr><td>NSAID·gabapentin·pregabalin</td><td>NSAID의 신손상 위험에 따른 Cr/eGFR·K 추적과 gabapentinoid의 Cockcroft–Gault CrCl별 용량 조절은 기존 신기능 지표 항목을 적용</td></tr></tbody></table>
 
 * Topiramate·valproate 제제를 편두통 예방에 사용하는 가임기 여성은 투여 전 임신검사와 해당 임신예방 요건을 확인
 
@@ -524,9 +540,113 @@
 
 ***
 
+## <mark style="color:green;">실신 치료 약물의 안전성 검사 (midodrine·fludrocortisone)</mark> <a href="#syncope-drug-safety" id="syncope-drug-safety"></a>
+
+**언제 시행하는가·검사 방법**
+
+* 저혈압 우세형 실신·기립성 저혈압 치료에서 약제별 위험을 평가. 반사성 실신에 사용하는 경우 약제의 허가 적응증과 구분
+
+<table><thead><tr><th width="180">약제</th><th>투여 전·치료 중 평가</th></tr></thead><tbody><tr><td>Midodrine</td><td>누운자세·기립 혈압, 배뇨 증상과 콩팥기능 확인. 누운자세 고혈압이 있으면 시작하지 않으며, 치료 중 혈압 상승·서맥·요저류를 평가</td></tr><tr><td>Fludrocortisone</td><td>혈압·체중·부종·혈청 K⁺·콩팥기능 평가. 시작·증량 후 약 1~2주 내 첫 추적을 고려하고 환자 상태·위험도에 따라 조정. 이후 정기 추적하며, 급성 질환·체액 상태 변화·새 병용약이 있으면 더 일찍 확인</td></tr></tbody></table>
+
+**해석·위양성·위음성**
+
+* 정상 검사 결과로 투여금기를 해제하지 않음. Midodrine의 고혈압·심한 심질환·급성 신장염·배뇨장애 등 품목별 금기를 확인
+* <mark style="background-color:yellow;">Fludrocortisone은 심부전에서는 사용을 피함. 고혈압(누운자세 고혈압 포함)·부종에서는 원칙적으로 피하고, 특히 필요한 경우에 한하여 신중히 투여하며 신기능 저하에서도 신중히 판단. 체액저류·저칼륨혈증을 평가하고 추적 시기는 위험도에 따라 조정</mark>
+
+***
+
+## <mark style="color:green;">CYP2C19 유전자검사 (clopidogrel 반응)</mark> <a href="#cyp2c19-clopidogrel" id="cyp2c19-clopidogrel"></a>
+
+**무엇을 보는가**
+
+* Clopidogrel의 활성 대사체 형성에 영향을 주는 CYP2C19 기능소실 변이와 대사 표현형. 혈소판 반응을 직접 측정하는 혈소판기능검사와 구분
+
+**언제 시행하는가**
+
+* 결과가 항혈소판제 선택을 바꿀 수 있는 경우 적용 지침·검사 접근성·임상 상황에 따라 판단
+* 이미 확인된 기능소실 변이를 특정 요법 선택에 사용하는 것과 모든 TIA 환자에게 검사를 시행하는 것은 별개. NICE HTG724는 최근 허혈뇌졸중·TIA 후 clopidogrel 선택을 위한 검사를 권고하므로 지침별 적용 범위를 명시
+* 급성기 항혈소판 치료를 검사 결과 때문에 지연하지 않음 <mark style="color:$info;">\[NICE HTG724]</mark>
+
+**검사 방법·해석**
+
+* 검사실 유전자검사 또는 검증된 현장검사를 사용. 검출하는 변이 범위·대사 표현형·판정 불가 여부를 확인
+* 기능소실 변이가 있으면 clopidogrel 반응이 감소할 수 있어 전문진료에서 대안을 검토. 결과 하나로 특정 약제·병용 기간을 일률적으로 결정하지 않음
+* 항혈소판제 복용 중 재발하면 순응도·약물상호작용·사건 원인도 재평가. 정상 유전형이 충분한 약효나 재발 방지를 보장하지 않음
+* TIA·뇌졸중의 치료 선택에 PT/INR·aPTT를 clopidogrel 약효검사로 사용하지 않음
+
+***
+
+## <mark style="color:green;background-color:yellow;">항우울제의 안전성 검사 (Na·간기능·CBC·ECG)</mark> <a id="antidepressant-safety-tests"></a>
+
+<mark style="background-color:yellow;"><strong>언제 시행하는가</strong></mark>
+
+* <mark style="background-color:yellow;">항우울제 시작·증량 또는 이상반응 의심 시 약제·병용약·고령·동반 질환에 따라 검사. 모든 환자에게 같은 검사 묶음이나 고정 주기를 적용하지 않음</mark>
+
+<mark style="background-color:yellow;"><strong>검사 방법·추적</strong></mark>
+
+* <mark style="background-color:yellow;">SSRI·SNRI 관련 저나트륨혈증 : 고령, 저나트륨혈증 병력, 낮은 기저 Na, 저체중, thiazide 등 병용 시 투여 전 Na와 시작·증량 약 1\~2주 후 Na를 확인하고 위험도·결과에 따라 추적</mark>
+  * <mark style="background-color:yellow;">두통·구역·무기력·혼돈·보행 악화·경련 등이 새로 생기면 예정된 검사일을 기다리지 않고 Na를 확인. 심한 신경학적 증상은 즉각 응급 평가</mark>
+  * <mark style="background-color:yellow;">저Na가 확인되면 혈당·혈청 삼투질농도, 체액 상태, 신기능과 원인 약물을 평가하고 필요시 요 삼투질농도·요 Na 및 갑상선·부신기능을 확인. 저Na나 요 Na 한 값만으로 SIADH를 확진하지 않음</mark>
+* <mark style="background-color:yellow;">Agomelatine : 치료 전과 약 3·6·12·24주에 ALT/AST를 확인하고, 증량 시 같은 일정으로 반복. 이후에도 간손상 의심 증상이나 임상적 필요가 있으면 검사</mark>
+  * <mark style="background-color:yellow;">투여 전 ALT 또는 AST가 정상 상한의 3배를 초과하면 시작하지 않음. 치료 중 ALT/AST가 상승하면 48시간 이내 재검</mark>
+  * <mark style="background-color:yellow;">ALT/AST가 정상 상한의 3배를 초과하거나 간손상 의심 증상이 있으면 재검을 기다리지 않고 즉시 중단하며, 정상화될 때까지 추적</mark>
+* <mark style="background-color:yellow;">TCA : 제품정보에 따라 치료 중 정기 CBC를 시행. 발열·인두통·인플루엔자양 증상이 생기면 신속히 CBC로 평가하고 혈구 이상이 확인되면 중단. 검사 간격은 제품정보와 환자 위험에 따라 결정</mark>
+* <mark style="background-color:yellow;">ECG : 심질환·서맥·전해질 이상·실신 병력·QT 연장 약물 병용 등의 위험과 약제별 제품정보에 따라 시행. QTc의 일반 위험 절단값과 개별 약제의 투여금기를 구분</mark>
+
+<mark style="background-color:yellow;"><strong>해석·위양성·위음성</strong></mark>
+
+* <mark style="background-color:yellow;">CBC에는 혈소판 수가 포함됨. 혈액검사 정상만으로 약물 이상반응을 배제하지 않으며, CBC와 ECG는 서로 다른 위험을 평가함</mark>
+* <mark style="background-color:yellow;">조증 전환·자살 위험·활성화·정좌불능 등은 혈액검사로 선별할 수 없으므로 치료 초기에 임상 평가를 함께 시행</mark>
+
+***
+
+## <mark style="color:green;background-color:yellow;">소변 약물 선별검사 (Urine drug screen)</mark> <a id="urine-drug-screen"></a>
+
+<mark style="background-color:yellow;"><strong>무엇을 보는가·언제 시행하는가</strong></mark>
+
+* <mark style="background-color:yellow;">검사 패널에 포함된 약물·대사산물의 노출을 확인. 갑작스럽거나 비전형적인 불안·공황·의식 변화에서 물질사용·중독·금단이 의심되고 결과가 평가·치료를 바꿀 때 선택</mark>
+* <mark style="background-color:yellow;">만성 불안·불면·우울 또는 신체증상장애라는 이유만으로 일률적으로 검사하지 않음</mark>
+
+<mark style="background-color:yellow;"><strong>검사 방법·해석</strong></mark>
+
+* <mark style="background-color:yellow;">처방약·일반약·보충제, 마지막 복용·노출 시각과 채뇨 시각을 확인. 검사기관의 패널·검출한계·교차반응과 검출 기간을 확인</mark>
+* <mark style="background-color:yellow;">면역측정 선별 결과는 잠정 결과임. 예상 밖 양성·음성이거나 결과가 중요한 임상 판단을 바꾸면 검사실과 상의하여 새 검체 재검 또는 GC-MS·LC-MS/MS 등 확인검사를 선택</mark>
+* <mark style="background-color:yellow;">일부 opioid·benzodiazepine·합성 약물은 통상 패널에서 검출되지 않을 수 있음. 음성만으로 노출을 배제하지 않음</mark>
+* <mark style="background-color:yellow;">양성은 최근 중독의 정도·노출 시각·현재 증상의 원인을 확정하지 않음. 대마 등은 급성 효과가 사라진 뒤에도 양성이 지속될 수 있어 병력·진찰과 함께 해석</mark>
+* <mark style="background-color:yellow;">중독·금단의 응급 처치와 이송을 검사 결과 대기로 지연하지 않음</mark>
+
+***
+
+## <mark style="color:green;background-color:yellow;">정맥 철분 투여 후 인산염 검사</mark> <a id="iv-iron-phosphate"></a>
+
+<mark style="background-color:yellow;"><strong>언제 시행하는가</strong></mark>
+
+* <mark style="background-color:yellow;">Ferric carboxymaltose 투여 후 새로 생긴 심한 피로·근력 저하·근육통·뼈 통증에서 저인산혈증을 의심할 때</mark>
+* <mark style="background-color:yellow;">저인산혈증 위험군(흡수장애, 영양불량, 비타민 D 결핍, 반복 투여 등)의 투여 전후 및 재투여 판단 시</mark>
+
+<mark style="background-color:yellow;"><strong>검사 방법·해석</strong></mark>
+
+* <mark style="background-color:yellow;">혈청 인산염(P)을 측정하고 증상·신기능·영양 상태와 함께 해석. 기존 저인산혈증은 투여 전 교정</mark>
+* <mark style="background-color:yellow;">저인산혈증 위험군의 재투여 전 및 직전 치료 후 3개월 이내 재투여하는 환자는 재투여 전 인산염을 확인. 제품정보와 기관 지침에 따라 추적 시점을 결정 [FDA Injectafer 2026]</mark>
+* <mark style="background-color:yellow;">증상성·지속성 저인산혈증이면 추가 투여를 재평가하고 필요시 Ca·Mg·25(OH)D·PTH 및 신장 인산 소실을 평가</mark>
+* <mark style="background-color:yellow;">투여 후 피로를 철결핍 지속으로만 판단하여 반복 투여하지 않음. 철 지표와 인산염은 각각 철 상태와 투여 관련 이상반응을 평가하는 검사임</mark>
+
+***
+
 ## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
 ### <mark style="color:orange;">임상 근거</mark>
+
+* <mark style="background-color:yellow;">[European Medicines Agency. Valdoxan (agomelatine): Product information.](https://www.ema.europa.eu/en/documents/product-information/valdoxan-epar-product-information_en.pdf) - 간기능 검사 일정·48시간 재검과 중단 기준</mark>
+* <mark style="background-color:yellow;">[Issa I, et al. The association of selective serotonin reuptake inhibitors and venlafaxine with profound hyponatremia. Eur J Endocrinol. 2025;193(1):179.](https://academic.oup.com/ejendo/article/193/1/179/8193926) - 투여 초기 저Na 위험과 고위험군 Na 추적</mark>
+* <mark style="background-color:yellow;">[ARUP Consult. Urine Drug Testing (Unexpected Results) Algorithm.](https://arupconsult.com/algorithm/urine-drug-testing-unexpected-results) - 선별검사 해석·확인검사 선택</mark>
+* <mark style="background-color:yellow;">[Silber MH, et al. An Updated Algorithm for the Management of Restless Legs Syndrome. Mayo Clin Proc. 2026;101(9):1561-1588.](https://doi.org/10.1016/j.mayocp.2026.05.010) - 철분 채혈 준비·철 보충 범위와 3개월 재평가</mark>
+* <mark style="background-color:yellow;">[FDA. Injectafer (ferric carboxymaltose) prescribing information. Revised August 2026.](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/203565s030lbl.pdf) - 저인산혈증 위험과 반복 투여 전 인산염 확인</mark>
+* <mark style="background-color:yellow;">[약학정보원. 플로리네프정 품목정보(식약처 자료).](https://www.health.kr/drug/A11ABBBBB1694) - 고혈압·부종의 원칙적 회피와 신중 투여 구분</mark>
+* <mark style="background-color:yellow;">[약학정보원. 아고틴정 품목정보(식약처 자료).](https://health.kr/drug/2024122700008) - agomelatine 간기능 검사·중단 기준</mark>
+* \[Circulation 2017] [Shen WK, et al. 2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope.](https://doi.org/10.1161/CIR.0000000000000499)
+* \[Clin Pharmacol Ther 2022] [Lee CR, et al. CPIC Guideline for CYP2C19 Genotype and Clopidogrel Therapy: 2022 Update.](https://doi.org/10.1002/cpt.2526)
+* \[NICE HTG724] [CYP2C19 genotype testing to guide clopidogrel use after ischaemic stroke or transient ischaemic attack.](https://www.nice.org.uk/guidance/htg724)
 
 * [NICE CG185. Bipolar disorder: assessment and management.](https://www.nice.org.uk/guidance/cg185/chapter/recommendations) - 리튬 관련 신기능·전해질·Ca·갑상선기능 추적
 * [May A, et al. European Academy of Neurology guidelines on the treatment of cluster headache. Eur J Neurol 2023;30:2955-2979.](https://doi.org/10.1111/ene.15956) - verapamil 심전도 추적

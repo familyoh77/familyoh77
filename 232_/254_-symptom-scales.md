@@ -4,7 +4,7 @@
 수면 관련 척도는 [감각·수면·구강 검사](252_-sensory-sleep-oral-tests.md) 참조
 {% endhint %}
 
-## <mark style="color:green;">우울 선별 척도 (PHQ-2·PHQ-9·노인우울척도 GDS)</mark>
+## <mark style="color:green;">우울 선별 척도 (PHQ-2·PHQ-9·노인우울척도 GDS)</mark> <a id="depression-scales"></a>
 
 **무엇을 보는가**
 
@@ -29,7 +29,8 @@
 * PHQ-9 : ≥10점 기준 민감도 88%, 특이도 85% <mark style="color:$info;">\[BMJ 2019]</mark>
   * 중증도 : 0\~4점 최소, 5\~9점 경도, 10\~14점 중등도, 15\~19점 중등도-중증, 20\~27점 중증
 * 9번 문항(죽음·자해 생각)이 1점 이상이면 총점과 관계없이 그 자리에서 자살 위험 면담
-* GDS-15 : 대개 ≥5\~6점이면 추가 평가 (국내 판본의 기준 확인)
+* <mark style="background-color:yellow;">GDS-15 계열은 사용 판본의 문항·채점법·절단값을 확인. 일반적으로 쓰이는 ≥5\~6점과 한국판의 기준을 혼용하지 않음</mark>
+  * <mark style="background-color:yellow;">GDS-SF-K : 국립정신건강센터 안내자료의 해당 15문항 판본은 지난 1주를 평가하고 ≥8점이면 정신건강의학과 전문의 진료를 권유. 점수만으로 확진·중증도 판정을 하지 않음</mark>
 
 **위양성·위음성**
 
@@ -56,13 +57,13 @@
 
 **해석·절단값**
 
-* ≥13점을 흔히 선별 양성으로 사용 (한국판 검증 연구는 ≥10점)
+* <mark style="background-color:yellow;">EPDS ≥11점은 국제 개별 환자 자료 메타분석에서 민감도·특이도의 균형이 가장 좋았던 기준. ≥13점은 특이도를 중시할 때 흔히 사용하며, 한국판 검증 연구의 ≥10점과 출처·적용 대상을 구분 [BMJ 2020]</mark>
 * 10번 자해 문항이 1점 이상이면 총점과 무관하게 즉시 자살 위험 면담
 
 **위양성·위음성**
 
 * 총점만으로 진단하거나 중증도를 정하지 않음 - 진단 면담 필요
-* 산후 갑상선염, 빈혈·철결핍, 수면 부족이 비슷한 증상을 만듦 - TSH, CBC ± ferritin
+* <mark style="background-color:yellow;">산후 갑상선염, 빈혈·철결핍, 수면 부족 등은 임상 단서에 따라 감별. 출혈·빈혈 의심 시 CBC를 우선하고 초기 ferritin 상승에 주의. 산후 대량출혈 후 수유 불가·저혈압·저Na이면 Sheehan 증후군을 고려하여 TSH 단독이 아닌 fT4·부신축 평가</mark>
 * PHQ-9도 사용 가능 - 같은 도구로 반복 측정하여 변화를 추적
 
 ***
@@ -93,7 +94,7 @@
 
 ***
 
-## <mark style="color:green;">불안·공황 척도 (GAD-2·GAD-7·PDSS-SR)</mark>
+## <mark style="color:green;">불안·공황 척도 (GAD-2·GAD-7·PDSS-SR)</mark> <a id="anxiety-panic-scales"></a>
 
 **무엇을 보는가**
 
@@ -118,6 +119,7 @@
 * PDSS 중증도 (임상의 평정판 기준, 자기보고판은 참고) <mark style="color:$info;">\[Depress Anxiety 2009]</mark>
   * 광장공포 없음 : 0\~1 정상, 2\~5 경계, 6\~9 경도, 10\~13 중등도, ≥14 현저
   * 광장공포 있음 : 3\~7 경계, 8\~10 경도, 11\~15 중등도, ≥16 현저
+* <mark style="background-color:yellow;">임상의 평정 PDSS에서는 기저치 대비 ≥40% 감소를 반응, ≤5점을 관해의 참고 기준으로 제안했으나 현재 광장공포증이 지속되면 관해로 판단하지 않음. PDSS-SR에는 참고치로만 적용</mark>
 
 **위양성·위음성**
 
@@ -142,13 +144,15 @@
 
 * PHQ-15 : 최근 4주 15개 증상, 각 0\~2점 (0\~30점)
 * SSS-8 : 최근 1주 8개 증상 영역(위장, 요통, 사지·관절, 두통, 흉통·호흡곤란, 어지럼, 피로, 입면 곤란), 각 0\~4점 (0\~32점)
-* SSD-12 : 생각·감정·행동 3영역 12문항, 각 0\~4점 (0\~48점)
+* <mark style="background-color:yellow;">SSD-12 : 생각·감정·행동 3영역 12문항, 각 0\~4점(0\~48점). 고정된 회상 기간을 정하지 않는 해당 판본의 문항·응답 기준을 사용</mark>
 
 **해석·절단값**
 
 * PHQ-15 : 5·10·15점이 경도·중등도·고도 부담의 기준
 * SSS-8 : 0\~3 없음/최소, 4\~7 낮음, 8\~11 중간, 12\~15 높음, 16\~32 매우 높음
 * SSD-12 : 한국 정신건강의학과 외래 최적 절단점 ≥29점 <mark style="color:$info;">\[Psychiatry Investig 2024]</mark>
+* <mark style="background-color:yellow;">병용 선별 : PHQ-15 또는 SSS-8 ≥9점이면서 SSD-12 ≥23점은 독일 정신신체의학과 외래 연구 기준(민감도 69%, 특이도 70%). 한국 외래의 SSD-12 단독 ≥29점 기준과 구분 [Psychol Med 2020]</mark>
+* <mark style="background-color:yellow;">같은 병용 기준을 독일 일차진료 420명에 적용한 연구의 양성률은 9%였으나 진단 면담을 시행하지 않아 정확도는 확인되지 않음. 연구집단의 성능을 일차진료 전체에 그대로 적용하지 않음 [Front Psychiatry 2024]</mark>
 
 **위양성·위음성**
 
@@ -199,7 +203,7 @@
 
 ***
 
-## <mark style="color:green;">번아웃 평가 도구 (MBI·단일 문항·국내 척도)</mark>
+## <mark style="color:green;">번아웃 평가 도구 (MBI·단일 문항·국내 척도)</mark> <a id="burnout-scales"></a>
 
 **무엇을 보는가**
 
@@ -212,13 +216,14 @@
 **검사 방법**
 
 * MBI(Maslach Burnout Inventory, 유료) : MBI-HSS(대인서비스 직종; 정서적 소진·비인격화·개인적 성취감)와 MBI-GS(일반 직종; 소진·냉소·효능감)
-* 단일 문항 번아웃 척도 : MBI 정서적 소진과 상관이 검증된 간이 선별 <mark style="color:$info;">\[JGIM 2015]</mark>
+* <mark style="background-color:yellow;">단일 문항 번아웃 척도(SIBM) : 현재 상태를 나타내는 다섯 진술문 중 하나를 선택하며 보기 번호가 1\~5점의 점수. MBI 정서적 소진과 상관이 보고된 간이 도구로, 검증된 한국어판 진술문을 그대로 사용 [JGIM 2015; Psychiatry Investig 2023]</mark>
 * 국내 척도 : K-CBI(코펜하겐 소진척도), K-OLBI(올덴버그), K-BAT(직무소진평가척도)
 
 **해석·절단값**
 
 * 개인의 번아웃을 진단하거나 약물치료·병가를 결정하는 보편적 절단점은 없음 - MBI 4판은 과거 규준 절단점을 삭제
-* 개인적 성취감은 점수가 낮을수록 번아웃을 시사 (다른 소척도와 채점 방향이 반대)
+* <mark style="background-color:yellow;">개인적 성취감(MBI-HSS)과 직업적 효능감(MBI-GS)은 점수가 낮을수록 번아웃을 시사하며, 각 판본의 다른 소척도와 채점 방향이 반대</mark>
+* <mark style="background-color:yellow;">SIBM은 연구에서 흔히 ≥3점을 번아웃 증상 있음으로 분류하나 확립된 임상 진단 절단점은 아님. 한국어판 타당화 분석 표본은 남성 공중보건의사 294명으로 다른 직종·집단에 대한 일반화에 한계가 있음</mark>
 
 **위양성·위음성**
 
@@ -384,6 +389,7 @@
 * 피로 NRS : 0(피로 없음)~10(상상할 수 있는 가장 심한 피로). 회상 기간을 정해 기록하고 같은 기간·질문으로 추적
 * PEM 확인 : 1~2주간 활동 당일과 이후 며칠간의 증상을 기록. 활동 시점, 증상 악화까지 걸린 시간, 회복까지 걸린 시간을 확인
 * 기본 감별검사(NICE NG206) : CBC, ESR 또는 혈장점도, CRP, 전해질·신기능, 간기능, 갑상선기능, Ca·P, HbA1c, ferritin, 요검사, 셀리악 선별, CK. B12·엽산·비타민 D 등은 임상 판단에 따라 추가
+  * <mark style="background-color:yellow;">이 목록은 ME/CFS가 의심되는 지속 피로의 감별 맥락에서 적용. 직업적 번아웃·단순 피로만으로 같은 패널이나 cortisol 검사를 일률적으로 시행하지 않음</mark>
 * 기립불내성 의심 : 10분 능동 기립 검사 또는 NASA lean test (☞ [능동 기립 검사](243_-cardiovascular-tests.md#active-stand-test)) - 중증 환자는 PEM·실신 위험에 주의
 
 **해석·절단값**
@@ -446,10 +452,53 @@
 
 ***
 
+## <mark style="color:green;background-color:yellow;">적응장애 평가 도구 (ADNM·IADQ)</mark> <a id="adjustment-disorder-scales"></a>
+
+<mark style="background-color:yellow;"><strong>무엇을 보는가·언제 시행하는가</strong></mark>
+
+* <mark style="background-color:yellow;">확인 가능한 스트레스 요인 이후의 집착적 사고·적응 실패·기능 저하를 면담과 함께 평가하는 자기보고 도구</mark>
+* <mark style="background-color:yellow;">ADNM-20, 단축형 ADNM-8·ADNM-4, International Adjustment Disorder Questionnaire(IADQ) 등이 있으며 사용한 도구와 언어판을 기록</mark>
+
+<mark style="background-color:yellow;"><strong>검사 방법·해석</strong></mark>
+
+* <mark style="background-color:yellow;">스트레스 요인의 시작·지속·종료와 증상 발생의 관계, 기능 손상, 우울·불안·PTSD·물질사용 등 동반 질환을 먼저 평가</mark>
+* <mark style="background-color:yellow;">각 도구의 공식 문항·채점법과 검증된 언어판·표본·사용 조건을 확인. 한 도구의 절단값을 다른 단축형이나 일반 인구에 이식하지 않음</mark>
+* <mark style="background-color:yellow;">점수만으로 적응장애를 확진하거나 약물치료·병가를 결정하지 않으며, 양성이면 해당 진단 체계의 임상 면담과 자살 위험 평가를 시행</mark>
+
+***
+
+## <mark style="color:green;background-color:yellow;">한국판 국제하지불안척도 (K-IRLS)</mark> <a id="k-irls"></a>
+
+<mark style="background-color:yellow;"><strong>무엇을 보는가·언제 시행하는가</strong></mark>
+
+* <mark style="background-color:yellow;">하지불안증후군의 중증도와 수면·주간 기능에 미치는 영향 및 치료 반응. RLS 진단을 대신하지 않음</mark>
+
+<mark style="background-color:yellow;"><strong>검사 방법</strong></mark>
+
+* <mark style="background-color:yellow;">K-IRLS ver 2.2는 지난 1주를 평가하는 10문항 척도. 검사자가 설명·기록을 보조하는 면담형으로 시행하고 각 문항 0\~4점을 합산(총 0\~40점)</mark>
+* <mark style="background-color:yellow;">문항마다 응답 기준이 다르므로 공식 한국어판을 사용. 3번 문항은 움직임으로 거의 완전히 줄어들면 1점, 평가 기간에 하지불안 증상이 없었으면 0점임</mark>
+
+<mark style="background-color:yellow;"><strong>해석·절단값</strong></mark>
+
+* <mark style="background-color:yellow;">0점은 평가 기간에 증상 없음, 1\~10점 경도, 11\~20점 중등도, 21\~30점 중증, 31\~40점 최중증</mark>
+* <mark style="background-color:yellow;">2010년 한국판 연구는 0\~10점을 경도로 분류했으나 여기서는 0점을 별도 표시. 치료 중 0점이라는 이유만으로 진단 취소·완치로 해석하지 않음</mark>
+* <mark style="background-color:yellow;">치료 전후 점수와 함께 증상 빈도·시작 시각·수면 및 주간 기능을 비교. 도파민성 약물 사용 중 점수 악화만으로 증량하지 말고 augmentation 여부를 평가</mark>
+
+***
+
 ## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
 ### <mark style="color:orange;">임상 근거</mark>
 
+* <mark style="background-color:yellow;">[국립정신건강센터. 노인 우울증 안내자료: 한국판 노인 우울 척도 단축형.](https://www.ncmh.go.kr/static/jsp/viewHtmlDownload.jsp?filePath=%2F2018%2F07%2F20180711161738635282_1.pdf&filename=%EB%85%B8%EC%9D%B8%EC%9A%B0%EC%9A%B8%EC%A6%9D.pdf) - 해당 GDS-SF-K 판본의 ≥8점 진료 권유 기준</mark>
+* <mark style="background-color:yellow;">[Levis B, et al. Accuracy of the Edinburgh Postnatal Depression Scale for screening to detect major depression among pregnant and postpartum women. BMJ. 2020;371:m4022.](https://doi.org/10.1136/bmj.m4022) - EPDS 절단점별 성능</mark>
+* <mark style="background-color:yellow;">[Furukawa TA, et al. Evidence-based guidelines for interpretation of the Panic Disorder Severity Scale. Depress Anxiety. 2009;26:922-929.](https://doi.org/10.1002/da.20532) - 임상의 평정 PDSS의 중증도·반응·관해 참고 기준</mark>
+* <mark style="background-color:yellow;">[Toussaint A, et al. Detecting DSM-5 somatic symptom disorder: criterion validity of PHQ-15 and SSS-8 in combination with SSD-12. Psychol Med. 2020;50(2):324-333.](https://doi.org/10.1017/S003329171900014X) - 병용 선별 절단점</mark>
+* <mark style="background-color:yellow;">[von Schrottenberg V, et al. Lessons learned from applying established cut-off values of questionnaires to detect somatic symptom disorders in primary care. Front Psychiatry. 2024;14:1289186.](https://doi.org/10.3389/fpsyt.2023.1289186) - 일차진료 적용의 한계</mark>
+* <mark style="background-color:yellow;">[Dolan ED, et al. Using a single item to measure burnout in primary care staff. J Gen Intern Med. 2015;30:582-587.](https://doi.org/10.1007/s11606-014-3112-6) - 단일 문항 번아웃 평가</mark>
+* <mark style="background-color:yellow;">[Song H, et al. Validating a Korean Version of the Single-Item Burnout Measure for Evaluating Burnout Among Doctors. Psychiatry Investig. 2023;20:681-688.](https://doi.org/10.30773/pi.2022.0339) - 한국어판 SIBM과 검증 표본</mark>
+* <mark style="background-color:yellow;">[International Trauma Consortium. International Adjustment Disorder Questionnaire (IADQ).](https://www.traumameasuresglobal.com/iadq) - 도구·공식 사용 자료</mark>
+* <mark style="background-color:yellow;">[양준규 외. 한국판 국제하지불안척도와 하지불안증후군 삶의 질 설문지의 신뢰도 및 타당도 연구. 대한신경과학회지. 2010;28(4):263-269.](https://www.jkna.org/upload/pdf/201004003.pdf) - K-IRLS ver 2.2 원문·채점</mark>
 * [NICE CG150. Headaches in over 12s: diagnosis and management.](https://www.nice.org.uk/guidance/cg150/chapter/recommendations) - 진단 목적 두통일기 최소 8주
 * [National Headache Foundation. MIDAS questionnaire and scoring instructions.](https://headaches.org/wp-content/uploads/midas.pdf)
 * [Chu MK, et al. Validity and Reliability Assessment of Korean Headache Impact Test-6 (HIT-6). J Korean Neurol Assoc 2009;27:1-6.](https://www.jkna.org/upload/pdf/200901001.pdf)

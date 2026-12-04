@@ -165,13 +165,15 @@
 
 <table><thead><tr><th width="160">소견</th><th width="260">말초성 패턴 (모두 충족)</th><th>중추성 또는 불확실 (하나라도)</th></tr></thead><tbody><tr><td><strong>Head impulse</strong></td><td>병변 쪽으로 머리를 돌릴 때 표적을 놓치고 반대 방향의 교정성 단속운동으로 표적을 다시 주시</td><td>정상 (AVS에서 정상 HIT는 중추성 시사)</td></tr><tr><td><strong>안진</strong></td><td>방향고정성 수평(-회선성) 안진</td><td>주시 방향에 따라 바뀌는 안진, 수직·순수 회선성 안진</td></tr><tr><td><strong>Skew</strong></td><td>없음</td><td>수직 재정렬 있음</td></tr><tr><td><strong>청력</strong></td><td>새 일측 청력 저하 없음</td><td>새 일측 청력 저하 (AICA 경색 위험)</td></tr></tbody></table>
 
-* 중추성·불확실 패턴이면 MRI(DWI) ± MRA와 신경과 평가
+* 중추성·불확실 패턴이면 뇌졸중 평가. 일차진료에서는 영상 확보를 기다리지 않고 즉시 이송하며, 수용기관에서 MRI(DWI) ± MRA 등 급성 뇌졸중 경로에 따라 평가
+* 안정 시 안진이 없는 AVS는 HINTS로 판정하지 않고 보행·체간 불안정과 신경학적 소견을 평가
 
 **위양성·위음성**
 
 * 비정상 head impulse도 AICA 경색에서 나타날 수 있어 단독으로 말초성을 확정하지 않음
 * 비조영 CT는 후순환 경색에 민감도가 낮음; 초기 DWI 음성도 소경색을 배제하지 못함 - 의심이 지속되면 반복 영상
-* 미숙련자가 시행하면 정확도가 크게 떨어짐 - 수행·판독이 어려우면 BPPV·기립성 저혈압으로 명확히 설명되지 않는 한 의뢰
+* 미숙련자가 시행하면 정확도가 크게 떨어짐. 안정 시 안진이 있는 AVS에서 적절히 수행·판독할 수 없으면 즉시 전문 평가로 연결
+* 이미 소실된 자발성 발작성 어지럼은 HINTS 대상이 아님. TIA가 의심되면 신경학적 평가와 CTA/MRA 등 혈관영상을 선택
 
 ***
 
@@ -185,6 +187,7 @@
 
 * 누울 때·돌아누울 때·고개를 들 때 수십 초의 회전성 현훈이 반복되는 경우
 * 중추성 위험 징후가 없음을 먼저 확인
+* 최근 경부 외상·경추 불안정 또는 경부동맥박리가 의심되면 체위검사·정복술을 보류하고 원인을 우선 평가. 경추가 안정적이지만 가동 범위가 제한되면 변형법·전문 평가 고려
 
 **검사 방법**
 
@@ -192,7 +195,7 @@
   1. 무릎을 펴고 길게 앉힌 뒤 머리를 한쪽으로 45° 돌림
   2. 머리가 수평보다 약 30° 아래로 내려가도록 빠르게 눕히고 30초간 안진 관찰
   3. 다시 앉혀 30초 관찰 후 반대쪽 시행
-* Supine roll (수평반고리관; Dix-Hallpike 음성일 때)
+* Supine roll (수평반고리관; BPPV에 합당한 병력에서 Dix-Hallpike가 수평안진 또는 무안진일 때)
   1. 반듯이 눕히고 고개를 약간 굴곡
   2. 한쪽으로 빠르게 90° 돌려 30초 관찰, 정면으로 돌아온 뒤 반대쪽 시행
 
@@ -206,7 +209,9 @@
 
 **위양성·위음성**
 
-* 비전형적·지속성 안진(잠복기 없음, 피로 없음, 순수 수직 하방 안진)은 중추성 체위 안진 - 영상 평가
+* 비전형적·지속성 안진은 중추성 체위안진 등을 감별. 순수 수직·회선성 안진, 반고리관 평면과 맞지 않는 양상, 새 신경학적 이상 등을 함께 평가
+* 팽대부릉정결석형에서도 체위안진이 지속될 수 있으므로 지속성 단독으로 중추성 여부를 판단하지 않음
+* 정복술 후 증상이 지속되거나 안진이 수평성으로 바뀌면 미해결 BPPV·반고리관 전환을 고려하여 Dix-Hallpike·supine roll로 재평가
 * 경추 질환·심한 비만·척추 수술 후에는 검사가 어려움 - 경사 침대·변형 자세 사용
 * 최근 증상이 있었어도 검사 시점에 이석이 이동해 음성일 수 있음
 
@@ -226,8 +231,16 @@
 
 * 영상 : 가능한 즉시, 원칙적으로 응급실 퇴실 전에 뇌영상과 두개내·두개외 혈관영상
   * MRI DWI(가능하면 24시간 이내)가 작은 경색에 가장 민감; CT/CTA는 출혈 배제와 대동맥궁\~두정부 혈관 평가
-* 심장 : 12유도 ECG와 심전도 감시; 원인 불명·색전성 양상이면 장기 심전도 모니터링, 심초음파 (18\~60세는 거품 조영으로 PFO)
+* 심장 : 12유도 ECG와 심전도 감시. 원인 불명·색전성 양상이면 장기 심전도 모니터링, 심인성 색전 의심 또는 원인 불명이면 TTE와 선별적 TEE
+  * 18\~60세에서 다른 원인으로 설명되지 않는 색전성 양상이고 결과가 치료를 바꿀 수 있으면 거품 조영검사로 PFO 평가. 발견만으로 원인으로 단정하지 않음
+  * 충분한 원인 평가 후 비열공성 PFO 연관 허혈뇌졸중의 폐쇄술 여부를 판단. 영상 음성의 순수 TIA만으로 일상적 폐쇄술을 권고하지 않음
 * 혈액 : CBC, 전해질, Cr/eGFR, 혈당·A1C, 지질, ALT, PT/INR·aPTT; 50세 이상 일과성 단안 시력 상실 + 새 두통·턱 파행이면 ESR·CRP
+  * GCA가 의심되면 CBC의 혈소판도 함께 확인. 시력이 위협받으면 확진검사 결과 때문에 glucocorticoid·전문 평가를 지연하지 않음
+  * 유전성 thrombophilia 패널은 동맥성 TIA의 일률적 검사로 시행하지 않음. 젊은 환자라도 정맥혈전·반복 혈전·강한 가족력 등 선별 상황에서 혈액내과/혈전 전문가와 상의
+* 경동맥 협착 : NASCET 기준인지 확인하고 증상 관련 혈관·협착률을 기록. 사지 증상은 반대쪽, 단안 시력 증상은 같은 쪽 경동맥과 대조
+  * 증상 관련 두개외 경동맥 50\~99% 협착은 신속한 전문가 평가. 수술 적응증은 협착 정도·성별·연령·위험도를 함께 판단
+  * CTA가 어렵다면 상황에 따라 MRA·경동맥 초음파를 선택. 경동맥 초음파만으로 두개내·척추뇌바닥동맥 평가가 완료된 것으로 보지 않음
+* ABCD²는 최초 평가 혈압을 사용하고 임상 특징·지속시간은 각각 가장 높은 점수 하나만 합산(총 0\~7점)
 
 <table><thead><tr><th width="170">ABCD² 항목</th><th width="300">조건</th><th>점수</th></tr></thead><tbody><tr><td><strong>Age</strong></td><td>≥60세</td><td>1</td></tr><tr><td><strong>BP</strong></td><td>SBP ≥140 또는 DBP ≥90 ㎜Hg</td><td>1</td></tr><tr><td><strong>Clinical</strong></td><td>편측 위약 / 위약 없는 언어장애</td><td>2 / 1</td></tr><tr><td><strong>Duration</strong></td><td>≥60분 / 10~59분</td><td>2 / 1</td></tr><tr><td><strong>Diabetes</strong></td><td>있음</td><td>1</td></tr></tbody></table>
 
@@ -261,6 +274,7 @@
 
 * 인지 평가와 함께 IADL(도구적 일상생활 능력)을 평가하고, 보호자 병력을 환자와 따로 청취
 * 기본 혈액검사(CBC, 전해질, 혈당·A1C, Ca, 신·간기능, TSH, Vit B12)와 구조적 뇌영상(MRI 우선)으로 원인 평가
+  * <mark style="background-color:yellow;">이 목록은 일차진료의 실용적 기본 항목임. DETeCD-ADRD의 Tier 1 패널은 Mg·인산염·homocysteine·ESR·CRP도 포함하며 진료 여건·임상상과 적용 지침을 구분. B12 경계 결과에서는 증상·징후에 따라 MMA를 추가하고 신기능과 함께 해석</mark>
 
 **해석·절단값**
 
@@ -338,6 +352,7 @@
   * 민감도 ≥90%·특이도 ≥75% : 선별(triage)용 - 양성이면 PET·CSF로 확인
   * 민감도·특이도 모두 ≥90% : PET·CSF를 대체하는 확인 검사
 * 중간 결과나 임상상과 불일치하는 결과는 PET·CSF로 추가 평가
+* <mark style="background-color:yellow;">충분한 성능의 혈액 확인검사라는 점과 특정 항아밀로이드 약제의 치료 전 검사 요건은 별개임. 예를 들어 lecanemab의 치료 적격성은 해당 품목정보의 amyloid PET·CSF 확인, APOE 검사와 기저·추적 MRI 요건을 전문기관에서 별도로 확인</mark>
 * 바이오마커 양성 ≠ 증상의 원인 확정 - 혼합 병리(혈관성, LATE, 루이체) 흔함
 
 **위양성·위음성**
@@ -359,7 +374,7 @@
 * 파킨슨증의 원인이 불확실할 때 (전문의)
   * 파킨슨병 vs 본태성 떨림
   * 파킨슨병 vs 약물 유발 파킨슨증·심인성 파킨슨증
-* 확진 검사가 아니라 다른 질환을 배제하기 위한 검사
+* <mark style="background-color:yellow;">시냅스전 도파민 신경 소실 여부를 평가하는 보조 검사로, 임상 진단이 불확실한 환자에서 선택. 파킨슨병이라는 개별 질환을 확진하는 검사는 아님</mark>
 
 **검사 방법**
 
@@ -391,11 +406,12 @@
 **언제 시행하는가**
 
 * 신경인성 기립성 저혈압, 당뇨병·파킨슨병 등의 자율신경병증, POTS의 기전 평가가 필요한 불확실한 사례 - 전문 검사실 의뢰
-* 1차 진료의 선별은 능동 기립 검사로 충분 (☞ 능동 기립 검사)
+* <mark style="background-color:yellow;">기립불내성의 초기 평가는 능동 기립검사를 중심으로 병력·진찰·ECG와 필요한 원인 검사를 함께 판단. 기립검사 정상만으로 발한·위장관·배뇨 기능장애 등 자율신경질환 전반을 배제하지 않음</mark>
+* <mark style="background-color:yellow;">급성·아급성 광범위 자율신경부전이나 진행성 신경학적 소견은 전문 평가. 신경절 AChR 항체·부종양 항체 등은 임상 단서에 따라 전문의가 선택하며, POTS 환자 전체의 일률적 검사가 아님</mark>
 
 **검사 방법**
 
-* 카페인·니코틴, 항콜린제·교감신경작용제 등 결과에 영향을 주는 약물을 검사기관 지침에 따라 중단
+* <mark style="background-color:yellow;">카페인·니코틴 및 항콜린제·교감신경작용제 등 결과에 영향을 주는 약물을 검사기관에 알리고, 중단 필요성·기간은 처방 의료진과 검사기관이 안전성을 고려하여 결정</mark>
 
 **해석·절단값**
 
@@ -466,9 +482,68 @@
 
 ***
 
+## <mark style="color:green;">NIH Stroke Scale (NIHSS)</mark> <a href="#nihss" id="nihss"></a>
+
+**무엇을 보는가·언제 시행하는가**
+
+* 급성 뇌졸중의 신경학적 결손을 정량화하고 경과·치료 판단을 보조. 의식, 주시, 시야, 안면·사지 운동, 실조, 감각, 언어·구음, 무시 등 11개 영역(15항목), 총 0\~42점
+* 발병 시각·last known well과 함께 기록. 증상이 소실된 TIA는 대개 0점이므로 증상 당시의 결손을 별도 기록
+
+**해석·위양성·위음성**
+
+* 총점이 낮아도 실어증·시야장애·손 기능 상실 등 장애성 결손이 있으면 급성 뇌졸중 평가·재관류 적응증 검토. 낮은 점수만으로 긴급성을 낮추지 않음 <mark style="color:$info;">\[AHA/ASA 2026]</mark>
+* 후순환의 어지럼·보행/체간실조·연하곤란 등이 점수에 충분히 반영되지 않을 수 있어 NIHSS 0점으로 뇌졸중을 배제하지 않음
+* DAPT 연구의 NIHSS ≤3·≤5, TIA의 ABCD² ≥4·≥6은 요법별 대상 선정 기준. 점수만으로 약제·기간을 결정하지 않고 비심인성 여부·영상·발병 시각·출혈 위험·재관류치료 여부를 함께 평가
+
+***
+
+## <mark style="color:green;">실신·발작·심인성 가성실신의 EEG 선택</mark> <a href="#eeg-syncope-seizure" id="eeg-syncope-seizure"></a>
+
+**언제 시행하는가**
+
+* 병력상 뇌전증 발작이 의심되거나 실신과의 감별이 불확실할 때 선택. 전형적인 실신에서 일률적 EEG는 권하지 않음 <mark style="color:$info;">\[ESC 2018]</mark>
+* PPS·경련성 실신 감별이 필요하면 기립경사검사 중 비디오·연속 혈압·ECG를 함께 기록하고 필요시 EEG·video-EEG 병행
+
+**해석·위양성·위음성**
+
+* 전형적 사건 당시의 행동, 의식 반응, 혈압·심박수와 EEG 변화를 함께 판단. PPS에서는 외관상 무반응 중 저혈압·서맥이 없고 정상 각성 EEG가 기록될 수 있음
+* 사건 사이 정상 EEG만으로 뇌전증을 배제하거나 PPS를 진단하지 않음. 눈 감김·삽화 지속시간 등 단일 특징으로 확진하지 않음
+* <mark style="background-color:yellow;">기능성 발작 의심 시 환자·목격자 병력과 스마트폰 영상을 확인하고, 가능하면 환자의 전형적 발작 유형을 각각 video-EEG로 평가하여 동반 뇌전증을 확인. 사건 포착이 불가능한 경우에는 전문의가 확보된 병력·영상·EEG를 통합하여 진단 확실성을 판단</mark>
+* <mark style="background-color:yellow;">Prolactin·lactate·CK는 위양성·위음성이 있어 기능성 발작·뇌전증·실신을 단독으로 구분하는 검사가 아님</mark>
+
+***
+
+## <mark style="color:green;background-color:yellow;">기능성 신경증상의 양성 징후 (Hoover·떨림 동조)</mark> <a id="functional-positive-signs"></a>
+
+<mark style="background-color:yellow;"><strong>언제 시행하는가</strong></mark>
+
+* <mark style="background-color:yellow;">기능성 위약·떨림이 의심될 때, 알려진 신경학적 질환과의 불일치를 보여 주는 양성 임상 징후를 확인</mark>
+
+<mark style="background-color:yellow;"><strong>검사 방법·해석</strong></mark>
+
+* <mark style="background-color:yellow;">Hoover 징후 : 약한 쪽 발뒤꿈치 아래에 손을 두고 자발적 고관절 신전을 평가한 뒤, 반대쪽 다리를 저항에 맞서 굴곡하게 함. 자발적 신전은 약하나 이때 자동 고관절 신전이 회복되면 기능성 위약을 지지</mark>
+  * <mark style="background-color:yellow;">통증, 반대쪽 다리 위약, 무시증·검사 지시 이해의 어려움 등이 결과를 혼동할 수 있음</mark>
+* <mark style="background-color:yellow;">떨림 동조(entrainment) : 떨리지 않는 손·발로 일정 리듬의 두드리기를 따라 하게 하여 떨림이 그 리듬을 따라가거나 현저히 변하는지 관찰. 주의분산성·변동성 등 여러 소견과 함께 판단</mark>
+
+<mark style="background-color:yellow;"><strong>위양성·위음성</strong></mark>
+
+* <mark style="background-color:yellow;">단일 징후나 정상 영상·검사 결과만으로 FND를 진단하지 않음. 증상별 양성 소견과 임상 양상을 종합하며 기질성 신경질환과의 공존도 평가</mark>
+* <mark style="background-color:yellow;">급성 국소 결손·의식 변화·손상 위험 등 응급 단서가 있으면 기능성 소견이 의심되어도 응급 평가를 늦추지 않음</mark>
+
+***
+
 ## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
 ### <mark style="color:orange;">임상 근거</mark>
+
+* <mark style="background-color:yellow;">[Tolchin B, et al. Management of Functional Seizures Practice Guideline Executive Summary. Neurology. 2026;106(1):e214466.](https://doi.org/10.1212/WNL.0000000000214466) - 전형적 사건 평가·video-EEG·검사 한계</mark>
+* <mark style="background-color:yellow;">[Neurosymptoms.org. Functional Limb Weakness.](https://neurosymptoms.org/en/symptoms/fnd-symptoms/functional-limb-weakness/) - Hoover 징후와 양성 임상 소견</mark>
+* <mark style="background-color:yellow;">[Neurosymptoms.org. Functional Tremor.](https://neurosymptoms.org/en/symptoms/fnd-symptoms/functional-tremor/) - 떨림 동조·주의분산성</mark>
+* <mark style="background-color:yellow;">[Morbelli S, et al. EANM practice guideline/SNMMI procedure standard for dopaminergic imaging in Parkinsonian syndromes 1.0. Eur J Nucl Med Mol Imaging. 2020;47:1885-1912.](https://doi.org/10.1007/s00259-020-04817-8) - DAT 영상 목적·약물 영향</mark>
+* \[Acad Emerg Med 2023] [Edlow JA, et al. GRACE-3: Acute dizziness and vertigo in the emergency department.](https://doi.org/10.1111/acem.14728)
+* \[AHA/ASA 2026] [Prabhakaran S, et al. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke.](https://doi.org/10.1161/STR.0000000000000513)
+* \[Eur Stroke J 2024] [Caso V, et al. ESO Guidelines on the diagnosis and management of PFO after stroke.](https://doi.org/10.1177/23969873241247978)
+* [Canadian Stroke Best Practices. Triage and Initial Diagnostic Evaluation of TIA and Non-Disabling Stroke.](https://www.strokebestpractices.ca/recommendations/acute-stroke-management/triage-and-initial-diagnostic-evaluation-of-transient-ischemic-attack-and-non-disabling-stroke)
 
 * [Yaghi S, et al. Treatment and Outcomes of Cervical Artery Dissection in Adults. Stroke 2024;55:e91-e106.](https://doi.org/10.1161/STR.0000000000000457)
 

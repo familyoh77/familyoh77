@@ -377,6 +377,7 @@
 
 * 원발성 이상 의심 : TSH로 시작하고 이상이면 fT4 추가 가능
 * 뇌하수체 질환·중추성 원인이 의심되면 처음부터 TSH와 fT4를 함께 측정
+  * <mark style="background-color:yellow;">산후 대량출혈 후 수유 불가·무월경·저혈압·저Na 등이 있으면 Sheehan 증후군을 고려. TSH가 정상일 수 있으므로 fT4와 아침 cortisol 등 뇌하수체·부신축 평가를 함께 시행하고, 갑상선호르몬 투여 전 부신기능저하 여부를 확인</mark>
 * 갑상선중독증 의심 : TSH·fT4 + 필요 시 T3 (국내에서는 total T3를 흔히 사용)
 * LT4 복용자는 가능하면 아침 복용 전에 채혈하고 채혈·복용 시각을 일정하게 유지
 * 고용량 biotin 보충제는 면역측정법을 간섭 - 검사 전 중단 기간을 검사실과 협의
@@ -650,6 +651,7 @@
 
 * 설명되지 않는 체중 감소·피로에 저혈압·기립 증상·저Na·저혈당이 동반될 때. 고K·피부 착색은 원발성의 단서. 장기간 glucocorticoid 투여·중단, 뇌하수체 질환 병력을 확인
 * 부신위기가 의심되면 가능할 때 치료 전에 cortisol과 ACTH를 채혈하되, 채혈이나 결과를 기다리지 않고 hydrocortisone·수액 등 응급 처치 및 이송
+* <mark style="background-color:yellow;">산후 대량출혈 후 저혈압·저혈당·저Na 등으로 불안정하면 Sheehan 증후군에 의한 중추성 부신기능저하를 고려하며, 아침 채혈 시각이나 검사 결과를 기다리지 않고 응급 평가·처치를 시행</mark>
 
 **검사 순서·해석**
 
@@ -677,6 +679,7 @@
 
 ### <mark style="color:orange;">임상 근거</mark>
 
+* <mark style="background-color:yellow;">[Fleseriu M, et al. Hormonal Replacement in Hypopituitarism in Adults: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2016;101:3888-3921.](https://doi.org/10.1210/jc.2016-2118) - 중추성 갑상선·부신기능 평가와 갑상선호르몬 투여 전 부신축 확인</mark>
 * [NICE NG243. Adrenal insufficiency: identification and management.](https://www.nice.org.uk/guidance/ng243/chapter/recommendations)
 * [Endocrine Society. Diagnosis and Treatment of Primary Adrenal Insufficiency. 2016.](https://doi.org/10.1210/jc.2015-1710)
 * [GeneReviews. Primary Trimethylaminuria.](https://www.ncbi.nlm.nih.gov/books/NBK1103/)

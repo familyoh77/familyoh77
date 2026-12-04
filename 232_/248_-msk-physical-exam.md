@@ -517,7 +517,7 @@
 
 * 과량복용 환자군에서 개발된 기준 - 충족하지 않아도 초기·비전형 세로토닌 증후군을 배제하지 않음
 * 감별 : 신경이완제 악성 증후군(서서히 발생, 납파이프 강직·운동완만), 항콜린성 독성(건조한 피부·장음 감소), 감염, 알코올·진정제 금단
-* 고체온·강직·의식 변화는 즉시 응급 조치
+* <mark style="background-color:yellow;">고열이 없어도 clonus·반사항진·진전 등으로 세로토닌 독성을 의심할 수 있음. 의심 시 원인 약물을 중단하고 신속히 당일 평가하며, 고체온·심한 근강직·의식 변화·활력징후 불안정이 있으면 즉각 응급 평가</mark>
 
 ***
 
@@ -531,6 +531,8 @@
 
 * 골연화증·흡수장애·칼슘 또는 인 대사 이상, 골다공증의 이차성 원인 평가 등 적응증이 있을 때 25(OH)D를 고려. 일반 건강 성인의 일률적 선별은 권하지 않음
 * 만성 통증 자체만으로 25(OH)D를 일률적으로 검사하지 않음. 결핍 위험이나 골질환 등 검사 적응증이 있는지 평가
+* BPPV 정복술 후 재발 예방을 위한 비타민 D 보충 대상 확인에 25(OH)D를 고려. 2020년 무작위시험은 ＜20 ng/㎖인 경우 보충 전략을 적용했으며, 이 수치를 모든 질환의 보편적 결핍 절단값이나 모든 어지럼의 원인 판정 기준으로 확대하지 않음 <mark style="color:$info;">\[Neurology 2020]</mark>
+  * 정상 농도에서 추가 보충의 BPPV 재발 예방 효과는 확립되지 않음. 칼슘 병용은 식이섭취·신기능·결석 위험 등에 따라 개별화
 * P1NP·CTX는 골다공증 치료 전 기저값과 치료 반응·복약 여부를 평가하는 보조 검사
 
 **검사 방법·해석**
@@ -586,9 +588,9 @@
 
 **해석·절단값**
 
-<table><thead><tr><th width="180">진찰</th><th>의미와 한계</th></tr></thead><tbody><tr><td>FRT</td><td>증상 측 회전각 약 32° 이하를 양성 절단값으로 제안. 숙련 검사자·선택 표본에서 얻은 수치로, 편두통·하부 경추 통증에서도 제한될 수 있어 단독 확진에 사용하지 않음</td></tr><tr><td>Spurling</td><td>팔 방사통 재현이 신경근병증을 지지. 목·어깨 국소 통증만으로 양성 판정하지 않으며, 경추성두통의 확진 검사가 아님</td></tr><tr><td>척수증 진찰</td><td>반사항진·병적반사·손 미세운동 저하·보행/협응 장애 등을 종합. 급성 또는 진행성 이상·새 배뇨배변 장애는 신속한 MRI·전문 평가</td></tr></tbody></table>
+<table><thead><tr><th width="180">진찰</th><th>의미와 한계</th></tr></thead><tbody><tr><td>FRT</td><td>회전이 제한된 쪽의 회전각 32° 미만을 양성 절단값으로 제안. 숙련 검사자·선택 표본에서 얻은 수치로, 편두통·하부 경추 통증에서도 제한될 수 있어 단독 확진에 사용하지 않음</td></tr><tr><td>Spurling</td><td>팔 방사통 재현이 신경근병증을 지지. 목·어깨 국소 통증만으로 양성 판정하지 않으며, 경추성두통의 확진 검사가 아님</td></tr><tr><td>척수증 진찰</td><td>반사항진·병적반사·손 미세운동 저하·보행/협응 장애 등을 종합. 급성 또는 진행성 이상·새 배뇨배변 장애는 신속한 MRI·전문 평가</td></tr></tbody></table>
 
-* FRT 원저는 결과의 ROC 설명에서 ≤32°, 결론에서 ＜32°로 표현하여, 여기서는 약 32° 이하로 제시 <mark style="color:$info;">\[Man Ther 2007]</mark>
+* FRT 절단값은 원저 결론의 “rotation less than 32°”에 따라 ＜32°로 표기 <mark style="color:$info;">\[Man Ther 2007]</mark>
 
 **위양성·위음성**
 
@@ -643,6 +645,8 @@
 ## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
 ### <mark style="color:orange;">임상 근거</mark>
+
+* \[Neurology 2020] [Jeong SH, et al. Prevention of benign paroxysmal positional vertigo with vitamin D supplementation: A randomized trial.](https://doi.org/10.1212/WNL.0000000000010343)
 
 * [Ogince M, et al. The diagnostic validity of the cervical flexion–rotation test in C1/2-related cervicogenic headache. Man Ther 2007;12:256-262.](https://doi.org/10.1016/j.math.2006.06.016)
 * [Eldaya RW, et al. ACR Appropriateness Criteria: Cervical Pain or Cervical Radiculopathy: 2024 Update. J Am Coll Radiol 2025.](https://doi.org/10.1016/j.jacr.2025.02.035)

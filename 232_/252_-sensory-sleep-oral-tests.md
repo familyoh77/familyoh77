@@ -177,7 +177,8 @@
 **언제 시행하는가**
 
 * 청력 저하, 귀 먹먹함, 이명, 어지럼 동반 청각 증상
-* 갑작스러운 일측 청력 저하 : 돌발성 감각신경성 난청(SSNHL)을 먼저 의심 - 즉시 의뢰
+* 갑작스러운 일측 청력 저하 : 돌발성 감각신경성 난청(SSNHL) 등을 고려하여 당일 평가
+* AVS와 새 일측 청력 저하가 동반되면 AICA·미로 경색을 감별하기 위해 즉시 뇌졸중 평가와 청각 평가를 병행. 지속성 AVS 없이 새 청력 저하가 주증상이면 24시간 이내 이비인후과 평가
 
 **검사 방법**
 
@@ -264,7 +265,7 @@
 
 ***
 
-## <mark style="color:green;">불면·주간졸림 평가 (수면일기·ISI·ESS·활동기록계)</mark>
+## <mark style="color:green;">불면·주간졸림 평가 (수면일기·ISI·ESS·활동기록계)</mark> <a id="insomnia-sleepiness-assessment"></a>
 
 **무엇을 보는가**
 
@@ -280,9 +281,13 @@
 
 **검사 방법**
 
-* 수면일기 : 최소 1\~2주 기록
+* <mark style="background-color:yellow;">수면일기 : 최소 1주, 가능하면 2주간 매일 기록. 잠자리에 누운 시각·잠을 청한 시각·입면까지 걸린 시간·입면 후 야간 각성·최종 각성·침상에서 나온 시각을 구분</mark>
 * ISI : 입면 곤란, 수면 유지 곤란, 조기 각성, 수면 만족도, 일상 기능 영향, 타인이 알아챈 정도, 수면 문제 걱정 7문항, 각 0\~4점
 * ESS(K-ESS) : 독서, TV 시청, 공공장소 착석, 차량 동승, 오후 누워 휴식, 앉아서 대화, 점심 식후, 운전 중 정차 8가지 상황의 졸림을 각 0\~3점
+
+<table><thead><tr><th><mark style="background-color:yellow;">지표</mark></th><th><mark style="background-color:yellow;">계산·기록</mark></th><th><mark style="background-color:yellow;">해석</mark></th></tr></thead><tbody><tr><td><mark style="background-color:yellow;">입면 잠복기(SOL)</mark></td><td><mark style="background-color:yellow;">잠을 청한 뒤 잠들기까지의 시간</mark></td><td><mark style="background-color:yellow;">일반적으로 ≤30분을 참고</mark></td></tr><tr><td><mark style="background-color:yellow;">입면 후 각성시간(WASO)</mark></td><td><mark style="background-color:yellow;">입면 후부터 최종 각성 전까지 깨어 있던 시간의 합</mark></td><td><mark style="background-color:yellow;">최종 각성 후 침상에서 깨어 있던 시간과 구분</mark></td></tr><tr><td><mark style="background-color:yellow;">총 수면시간(TST)</mark></td><td><mark style="background-color:yellow;">(최종 각성 시각 − 잠을 청한 시각) − SOL − WASO</mark></td><td><mark style="background-color:yellow;">자정을 넘는 시각·분 단위를 일치시켜 계산</mark></td></tr><tr><td><mark style="background-color:yellow;">침상 시간(TIB)</mark></td><td><mark style="background-color:yellow;">침상에서 나온 시각 − 잠자리에 누운 시각</mark></td><td><mark style="background-color:yellow;">소등 시각과 잠자리에 누운 시각을 구분</mark></td></tr><tr><td><mark style="background-color:yellow;">수면효율(SE)</mark></td><td><mark style="background-color:yellow;">(TST ÷ TIB) ×100 (%)</mark></td><td><mark style="background-color:yellow;">일반적으로 ≥85%를 참고</mark></td></tr></tbody></table>
+
+* <mark style="background-color:yellow;">수면효율은 CBT-I의 처방·조정 지표 중 하나로 사용. SE ＜85%만으로 불면증을 진단하거나 치료 적응증을 자동 결정하지 않고 증상·주간 기능·안전 위험을 함께 평가</mark>
 
 **해석·절단값**
 
@@ -310,8 +315,8 @@
 
 * 코골이, 목격된 무호흡, 주간 졸림, 비만, 치료 저항성 고혈압·AF·심부전·뇌졸중
 * 수면두통·아침 두통 감별에서도 OSA 증상·위험을 확인하여 적응증에 따라 검사. 야간 두통만으로 모든 환자에게 PSG를 시행하지 않음
-* 불면 환자에서 진단이 불확실하거나 치료 반응이 없고 다른 수면장애가 의심될 때 PSG
-* 하지불안증후군은 대부분 임상 진단 - OSA 동반 의심·비전형 증상일 때만 PSG
+* <mark style="background-color:yellow;">불면 환자에서 진단이 불확실하거나 치료 반응이 없고, 다른 수면장애 또는 객관적 수면 평가가 임상적 의사결정에 영향을 줄 때 PSG 고려</mark>
+* <mark style="background-color:yellow;">하지불안증후군 자체의 진단에는 통상 PSG가 필요하지 않으나, 동반 수면장애가 의심되거나 비전형적이어서 감별이 어렵거나 RLS 조절 후에도 수면 문제가 지속되면 고려</mark>
 * HSAT : 중등도 이상 OSA 가능성이 높고 검사에 영향을 주는 동반 질환이 없는 성인
 * 처음부터 검사실 PSG : 중요한 심폐질환, 신경근육질환에 따른 호흡근 약화 의심, 각성 시 저환기 또는 수면 관련 저환기 의심, 만성 opioid 사용, 뇌졸중 병력, 심한 불면 <mark style="color:$info;">[J Clin Sleep Med 2017]</mark>
 
@@ -326,8 +331,8 @@
 
 * STOP-Bang : 0\~2점 저위험, 3\~4점 중간 위험, 5\~8점 고위험
   * 3~4점에서 STOP 항목 ≥2개에 남성, BMI ＞35 ㎏/㎡, 목둘레 ＞40 ㎝ 중 하나가 동반되면 고위험으로 재분류할 수 있음 <mark style="color:$info;">[Chest 2016]</mark>
-* 무호흡-저호흡 지수(AHI, 수면 1시간당 10초 이상 무호흡·저호흡 횟수) : 5\~14 경증, 15\~29 중등도, ≥30 중증
-* 성인의 주기성 사지운동장애 : PLMI ＞15회/시간에 임상적으로 유의한 수면장애 또는 주간 기능 저하가 동반되고, 하지불안증후군·치료하지 않은 OSA 등으로 더 잘 설명되지 않을 때 진단 <mark style="color:$info;">\[J Clin Sleep Med 2025]</mark>
+* <mark style="background-color:yellow;">무호흡-저호흡 지수(AHI, 수면 1시간당 무호흡·저호흡 횟수) : 5 ≤ AHI ＜15 경증, 15 ≤ AHI ＜30 중등도, AHI ≥30 중증</mark>
+* 성인의 주기성 사지운동장애 : PLMI ＞15회/시간에 임상적으로 유의한 수면장애 또는 주간 기능 저하가 동반되고, <mark style="background-color:yellow;">하지불안증후군·기면병·렘수면행동장애·치료하지 않은 OSA 등으로 더 잘 설명되지 않을 때 진단</mark> <mark style="color:$info;">\[J Clin Sleep Med 2025]</mark>
 
 **위양성·위음성**
 
@@ -460,9 +465,74 @@
 
 ***
 
+## <mark style="color:green;">전정기능검사 (VNG·온도안진·vHIT·VEMP·회전의자)</mark> <a href="#vestibular-function-tests" id="vestibular-function-tests"></a>
+
+**무엇을 보는가·언제 시행하는가**
+
+* 전정기능 저하의 유무·병변 측·정도를 확인하고 재활 계획에 참고. 병력·침상진찰 후에도 불확실하거나 기능 정량화가 진료 결정을 바꿀 때 전문 평가
+* 전형적 BPPV는 대개 추가 전문 전정검사가 필요하지 않으며 모든 어지럼 환자에게 검사 묶음을 일괄 시행하지 않음 <mark style="color:$info;">\[Otolaryngol Clin North Am 2021; AAO-HNS 2017]</mark>
+
+**검사 선택·해석**
+
+<table><thead><tr><th width="200">검사</th><th>평가 대상</th></tr></thead><tbody><tr><td>VNG·ENG</td><td>안구운동과 자발·주시·체위안진 기록. 검사 구성에 온도안진검사가 포함될 수 있음</td></tr><tr><td>온도안진검사</td><td>주로 수평반고리관의 저주파 전정안반사와 좌우 차이</td></tr><tr><td>vHIT</td><td>반고리관의 고주파 전정안반사 gain과 교정성 단속운동을 정량화. AUVP·양측 전정기능 저하의 확인·추적에 활용</td></tr><tr><td>VEMP</td><td>이석기관 관련 반사 경로. cVEMP는 주로 구형낭, oVEMP는 주로 난형낭 기능 반영</td></tr><tr><td>회전의자검사</td><td>회전 자극의 전정안반사. 특히 양측 전정기능 저하와 잔존 기능 평가</td></tr></tbody></table>
+
+**위양성·위음성**
+
+* 서로 다른 주파수·반사 경로를 평가하므로 검사 결과가 일치하지 않을 수 있음. 정상 vHIT로 온도안진검사의 기능 저하를 배제하지 않음
+* 측정 조건·기기·연령의 영향을 고려하고 검사실의 검증된 규준으로 해석. 임의의 보편 절단값을 추가하지 않음
+* vHIT를 포함한 검사 결과 하나로 급성 중추성 원인을 배제하지 않으며, 필요한 뇌졸중 평가·영상검사를 대체하지 않음
+
+***
+
+## <mark style="color:green;background-color:yellow;">주간졸림의 전문 검사 (야간 PSG·MSLT)</mark> <a id="mslt"></a>
+
+<mark style="background-color:yellow;"><strong>무엇을 보는가·언제 시행하는가</strong></mark>
+
+* <mark style="background-color:yellow;">다중수면잠복기검사(MSLT) : 주간의 잠드는 경향과 입면 REM 수면(SOREMP)을 평가. 충분한 수면에도 지속되는 심한 졸림에서 기면병·중추성 과다수면장애가 의심될 때 수면전문 평가 후 선택</mark>
+* <mark style="background-color:yellow;">불면증이나 ESS 점수 상승만으로 일률적으로 시행하지 않음</mark>
+
+<mark style="background-color:yellow;"><strong>검사 순서·준비</strong></mark>
+
+* <mark style="background-color:yellow;">검사 전 약 2주간 수면일기, 필요시 활동기록계로 충분하고 규칙적인 수면을 확인. 수면부족·교대근무·일주기 지연과 치료되지 않은 OSA를 먼저 평가·교정</mark>
+* <mark style="background-color:yellow;">각성·진정·REM 수면에 영향을 주는 처방약·일반약·물질을 검토하고, 중단 여부와 기간은 환자 안전을 고려해 검사기관과 계획. 항우울제 등을 임의로 중단하지 않음</mark>
+* <mark style="background-color:yellow;">통상 검사실 야간 PSG 후 다음 날 MSLT를 시행. 선행 PSG에서 적절한 수면 기회와 실제 수면을 확보하며 일반적인 HSAT로 대체하지 않음</mark>
+
+<mark style="background-color:yellow;"><strong>해석·절단값</strong></mark>
+
+* <mark style="background-color:yellow;">기면병 평가의 주요 MSLT 기준 : 평균 수면잠복기 ≤8분 및 SOREMP ≥2회. 선행 야간 PSG에서 입면 후 15분 이내 REM 수면이 확인되면 SOREMP 1회로 인정</mark>
+* <mark style="background-color:yellow;">결과는 탈력발작, 수면·약물 조건 및 적용 진단 기준과 함께 해석. 제1형 기면병에는 명확한 탈력발작＋야간 PSG SOREMP 또는 CSF hypocretin 결핍 등 별도 진단 경로가 있어 MSLT 결과만으로 일괄 진단·배제하지 않음</mark>
+* <mark style="background-color:yellow;">특발성 과다수면증은 긴 총 수면시간 평가 등 다른 객관적 기준이 필요할 수 있어 MSLT 한 값만으로 확정하지 않음</mark>
+
+<mark style="background-color:yellow;"><strong>위양성·위음성</strong></mark>
+
+* <mark style="background-color:yellow;">수면부족·일주기 변화·치료되지 않은 OSA·REM 반동은 위양성, REM 억제 약물은 SOREMP 위음성을 유발할 수 있음. 준비 조건이 부적절하거나 임상상과 불일치하면 전문의가 재평가</mark>
+
+***
+
+## <mark style="color:green;background-color:yellow;">사건수면의 비디오 수면다원검사 (RBD)</mark> <a id="parasomnia-video-psg"></a>
+
+<mark style="background-color:yellow;"><strong>언제 시행하는가·검사 방법</strong></mark>
+
+* <mark style="background-color:yellow;">꿈을 행동으로 옮기는 발성·팔다리 움직임·수면 중 손상 등 렘수면행동장애(RBD)가 의심될 때 전문 평가와 비디오 PSG를 시행</mark>
+* <mark style="background-color:yellow;">뇌파·안구운동·턱 및 사지 근전도와 동시 비디오를 기록하여 REM 수면 중 무긴장 소실(REM sleep without atonia, RSWA)과 행동 양상을 확인</mark>
+* <mark style="background-color:yellow;">위험한·비전형적 비렘수면 사건수면 또는 야간 발작과의 감별에서도 선택적으로 고려</mark>
+
+<mark style="background-color:yellow;"><strong>해석·위양성·위음성</strong></mark>
+
+* <mark style="background-color:yellow;">목격자 병력·영상과 PSG 소견을 통합하며, 행동 병력이나 RSWA 한 소견만으로 확진하지 않음. OSA 관련 각성 행동·야간 뇌전증·약물 영향을 함께 감별</mark>
+* <mark style="background-color:yellow;">검사 의뢰·결과 대기 중에도 손상을 줄이기 위한 침실 환경 조정을 시행. 손상이 발생했거나 현재 안전 확보가 어려우면 평가를 앞당김</mark>
+
+***
+
 ## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
 ### <mark style="color:orange;">임상 근거</mark>
+
+* <mark style="background-color:yellow;">[Carney CE, et al. The consensus sleep diary: standardizing prospective sleep self-monitoring. Sleep. 2012;35(2):287-302.](https://doi.org/10.5665/sleep.1642) - 수면일기 항목과 지표</mark>
+* <mark style="background-color:yellow;">[Krahn LE, et al. Recommended protocols for the Multiple Sleep Latency Test and Maintenance of Wakefulness Test in adults: guidance from the AASM. J Clin Sleep Med. 2021;17(12):2489-2498.](https://doi.org/10.5664/jcsm.9620) - MSLT 준비와 선행 PSG</mark>
+* <mark style="background-color:yellow;">[Cesari M, et al. Video-polysomnography procedures for diagnosis of RBD and the identification of its prodromal stages: Guidelines from the International RBD Study Group. Sleep. 2022;45(3):zsab257.](https://doi.org/10.1093/sleep/zsab257) - RBD 비디오 PSG</mark>
+* \[Otolaryngol Clin North Am 2021] [Zuniga SA, Adams ME. Efficient Use of Vestibular Testing. 2021;54:875-891.](https://doi.org/10.1016/j.otc.2021.05.011)
+* \[AAO-HNS 2017] [Bhattacharyya N, et al. Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update).](https://doi.org/10.1177/0194599816689667)
 
 * [Mollan SP, et al. Idiopathic intracranial hypertension: consensus guidelines on management. J Neurol Neurosurg Psychiatry 2018;89:1088-1100.](https://doi.org/10.1136/jnnp-2017-317440)
 
