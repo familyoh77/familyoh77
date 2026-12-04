@@ -158,6 +158,7 @@
   * CIST 또는 K-MMSE-2가 정상 범위이더라도 환자·보호자가 분명한 변화를 호소하거나 병전기능이 높다면 K-MoCA 또는 정밀신경심리검사(SNSB, CERAD-K)를 고려
 * 기본 검사
   * <mark style="background-color:red;">일차진료</mark>의 실용적 기본 항목 : CBC, 전해질, glucose 또는 HbA1c, calcium, 신장·간기능, TSH, Vit B12
+    * <mark style="background-color:yellow;">Vit B12가 경계 범위이고 결핍에 합당한 증상·징후가 있으면 혈청 methylmalonic acid(MMA)를 고려. 신기능 저하는 MMA를 높일 수 있어 검사실 기준·신기능과 함께 해석하며, 빈혈·거대적혈구증이 없다고 B12 결핍을 배제하지 않음</mark>
   * DETeCD-ADRD의 Tier 1 인지검사실 패널에는 Mg, 인산염, homocysteine, CRP, ESR도 포함됨
     * <mark style="background-color:red;">진료 여건과 임상상을 고려하여 검사 범위를 정함</mark>
     * <mark style="background-color:red;">folate, thiamine, HIV, 매독, 자가면역·독성·감염 검사 등은 필요시 선택</mark>
@@ -236,6 +237,38 @@ K-MoCA 원 논문의 부록에 검사 문항이 수록되어 있음([이 pdf](ht
 ***
 
 ```mermaid
+flowchart TD
+    A["인지·기능 변화 호소"] --> B["Red Flags의 즉각 조치 항목에 해당?"]
+    B -- "예" --> E["<u>즉각 조치</u><br/>• 섬망·뇌졸중·감염 등 즉각 평가"]
+    B -- "아니요" --> B2["Red Flags의 당일~수일 내 평가 항목에 해당?"]
+    B2 -- "예" --> E2["<u>당일~수일 내 평가</u><br/>• 급속 진행·약물 유발 악화·학대 의심"]
+    B2 -- "아니요" --> C["환자·보호자 병력, 약물·기분·수면·감각 검토<br/>인지검사·IADL·신경학적 검사"]
+    C --> Q1["객관적 인지 저하 또는 높은 임상적 의심?"]
+    Q1 -- "아니요" --> F["<u>SCD 또는 정상 범위</u><br/>• 원인 관리·위험도별 추적"]
+    Q1 -- "예" --> D["기본 혈액검사·구조적 뇌영상<br/>필요시 정밀신경심리검사"]
+    D --> Q2["객관적 인지 저하와 독립성 상태?"]
+    Q2 -- "객관적 저하 없음" --> F2["<u>SCD 또는 정상 범위</u><br/>• 원인 관리·위험도별 추적"]
+    Q2 -- "객관적 저하·독립 유지" --> G["<u>MCI</u><br/>• 원인 평가·관리와 6~12개월 추적"]
+    Q2 -- "객관적 인지 저하로 독립성 손상" --> H["치매 평가·전문 의뢰"]
+    G --> R["진단 불확실·통상적인 양상과 다름·치료 적격성 평가 필요?"]
+    R -- "예" --> I["전문 의뢰"]
+    R -- "아니요" --> J["비약물 관리·동반 위험 인자 치료 지속"]
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef lab fill:#e8f8e8,stroke:#4caf50
+    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    class A start
+    class B,B2,Q1,Q2,R decision
+    class E emergency
+    class E2 caution
+    class D lab
+    class G diagnosis
+    class F,F2,J care
+    class C,H,I plain
 ```
 
 <p align="center"><mark style="background-color:red;"><strong>경도인지장애 일차진료 알고리듬</strong></mark><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Alzheimer's Association DETeCD-ADRD 2024-2025;</mark></em><br><em><mark style="color:$info;">Revised Criteria for Diagnosis and Staging of Alzheimer's Disease 2024)</mark></em></p>
@@ -437,6 +470,7 @@ K-MoCA 원 논문의 부록에 검사 문항이 수록되어 있음([이 pdf](ht
 
 ### <mark style="color:orange;">임상 근거</mark>
 
+* <mark style="background-color:yellow;">[NICE. Vitamin B12 deficiency in over 16s: diagnosis and management. NICE guideline NG239. 2024.](https://www.nice.org.uk/guidance/ng239/chapter/Recommendations) - B12 경계 결과에서 증상·징후에 따른 MMA 추가 검사와 해석</mark>
 * [Palmqvist S, et al. Alzheimer's Association Clinical Practice Guideline on the use of blood-based biomarkers in the diagnostic workup of suspected Alzheimer's disease within specialized care settings. Alzheimers Dement. 2025;21(7):e70535.](https://doi.org/10.1002/alz.70535) - 전문 진료에서 검사 성능에 따른 선별·확인검사 활용
 * [Atri A, et al. Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for primary care. Alzheimers Dement. 2025;21(6):e14333.](https://doi.org/10.1002/alz.14333) - <mark style="background-color:red;">일차진료</mark>의 인지·기능 평가, 원인 감별과 의뢰; 2024년 온라인 공개, 2025년 정식 출판
 * \[Alzheimers Dement 2024] [Jack CR Jr, et al. Revised criteria for diagnosis and staging of Alzheimer's disease: Alzheimer's Association Workgroup. Alzheimers Dement. 2024;20(8):5143-5169.](https://doi.org/10.1002/alz.13859) - 생물학적 진단·병기 기준; 임상 적용 대상과 IWG 견해의 차이 확인

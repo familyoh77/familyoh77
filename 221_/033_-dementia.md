@@ -308,7 +308,7 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
 #### <mark style="color:$primary;">한국판 확장판 임상 치매 평가 척도 (Expanded clinical dementia rating, CDR)</mark>
 
 * ① 기억력, ② 지남력, ③ 판단력과 문제 해결 능력, ④ 사회 활동, ⑤ 집안 생활과 취미, ⑥ 위생 및 몸치장의 여섯 가지 항목으로 전반적인 인지 및 사회 기능을 평가 (설문은 이 [pdf의 부록2](https://www.jkna.org/upload/pdf/200106005.pdf) 참조)
-* 환자와 보호자와의 자세한 면담을 통하여 각 영역에 대하여 0, 0.5, 1, 2, 3, 4, 5점을 부여
+* <mark style="background-color:yellow;">환자·보호자와의 자세한 면담으로 각 영역을 평가. 표준판은 0·0.5·1·2·3점(위생 및 몸치장에는 0.5점 없음), 한국판 확장판은 4·5단계를 추가하며 사용한 판본의 채점표를 따름</mark>
 * 판정 : 영역 점수로부터 두 가지 요약 점수를 산출
   * 전반 점수(global CDR) : 기억력을 주 영역으로 하는 채점 규칙에 따라 결정하며, 영역 점수의 합이나 평균이 아님. 확장판에서 0=치매 아님, 0.5=의심(최경도), 1=경증, 2=중등도, 3=중증, 4=매우 중증, 5=말기
   * 영역 점수 합계(CDR-SB) : 여섯 영역 점수의 합(기본 CDR 기준 0\~18점). 경과 추적과 임상시험 결과 지표로 사용하며 전반 단계 판정에 직접 쓰지 않음
@@ -366,9 +366,10 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
 
 * 거의 모든 환자에서 시행
 * CBC(감별 포함), 신·간기능, 전해질, 혈당, 칼슘·마그네슘·인, TSH, Vit B12, homocysteine, ESR, CRP
-* homocysteine : Vit B12 혈중 농도로 드러나지 않는 기능적 Vit B12 결핍의 단서이자 뇌혈관 위험 지표
+* <mark style="background-color:yellow;">homocysteine : 기능적 Vit B12 결핍과 혈관 위험 평가의 보조 지표이나, 엽산 결핍·신기능 저하 등에서도 상승하므로 단독으로 B12 결핍을 진단하지 않음</mark>
+* <mark style="background-color:yellow;">Vit B12가 경계 범위이고 결핍에 합당한 증상·징후가 있으면 혈청 methylmalonic acid(MMA)를 고려. 신기능 저하는 MMA를 높일 수 있어 검사실 기준·신기능과 함께 해석하며, 빈혈·거대적혈구증이 없다고 B12 결핍을 배제하지 않음</mark>
 * ESR/CRP : 잠재된 염증·감염·종양을 거르는 비특이적 선별
-* BUN/Cr 비 ＞20 : 탈수 시사
+* <mark style="background-color:yellow;">탈수 평가 : BUN/Cr 비만으로 탈수를 판정하지 않고 수분 섭취·손실, 활력징후·기립 증상, 소변량, Na·신기능을 함께 평가. 필요시 직접 측정 혈청 삼투질농도 ＞300 mOsm/㎏는 고장성 탈수를 시사하나 혈당·요소 상승의 영향도 확인하며, 정상 삼투질농도에서도 등장성 체액량 감소는 가능</mark>
 
 {% hint style="info" %}
 기본 검사는 인지저하를 악화시키는 교정 가능한 동반 요인을 찾기 위한 것임.\
@@ -417,7 +418,7 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
 #### <mark style="color:$primary;">전문의 평가 단계</mark>
 
 * 진찰실 인지검사로 판단이 불분명하면 표준화 신경심리검사(SNSB-II, CERAD-K 등)로 기억(지연 자유회상·단서회상·재인), 주의, 집행, 시공간, 언어 기능을 평가
-* 불확실성이 남으면 FDG-PET, 뇌척수액 검사, amyloid PET을 순차적으로 활용
+* <mark style="background-color:yellow;">원인 불확실성이 남으면 전문의가 구조적 뇌영상·인지평가 결과와 임상 질문에 따라 추가 검사를 선택. AD 병리 확인에는 검증된 CSF 바이오마커 또는 amyloid PET을, 신경퇴행성 질환의 아형 감별에는 FDG-PET을 고려</mark>
 * 유전자 검사 : <mark style="background-color:red;">2세대 이상 상염색체 우성 양상의 가족력 또는 조기 발병 시 고려하며, 전 과정에 유전상담을 동반</mark>
   * <mark style="background-color:red;">대상 유전자 : PSEN1·PSEN2·APP(AD), MAPT·GRN·C9orf72(FTLD), 헌팅턴 유전자</mark>
   * <mark style="background-color:red;">진단 목적의 APOE 검사는 권고하지 않으며, APOE는 항아밀로이드 치료 계획 시에만 시행</mark>
@@ -864,6 +865,8 @@ _<mark style="color:$info;">✽ 원인질환과 치매 발현을 함께 표시�
 
 ### <mark style="color:orange;">임상 근거</mark>
 
+* <mark style="background-color:yellow;">[NICE. Vitamin B12 deficiency in over 16s: diagnosis and management. NICE guideline NG239. 2024.](https://www.nice.org.uk/guidance/ng239/chapter/Recommendations) - B12 경계 결과에서 증상·징후에 따른 MMA 추가 검사와 해석</mark>
+* <mark style="background-color:yellow;">[Volkert D, et al. ESPEN practical guideline: Clinical nutrition and hydration in geriatrics. Clin Nutr. 2022;41(4):958-989.](https://www.espen.org/files/ESPEN-Guidelines/ESPEN_practical_guideline_Clinical_nutrition_and_hydration_in_geriatrics.pdf) - 고령자의 탈수 평가와 혈청 삼투질농도 해석</mark>
 * [American Psychiatric Association. DSM-5-TR Update: Supplement to the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision. September 2024.](https://www.psychiatry.org/getmedia/2ed086b0-ec88-42ec-aa0e-f442e4af74e6/APA-DSM5TR-Update-September-2024.pdf) - probable AD 기준의 mixed etiology 조건 삭제; D 기준 유지
 * [van Dyck CH, et al. Lecanemab in Early Alzheimer's Disease. N Engl J Med. 2023;388(1):9-21.](https://doi.org/10.1056/NEJMoa2212948) - Clarity AD; 2022년 온라인 공개, 2023년 정식 출판
 * [Sims JR, et al. Donanemab in Early Symptomatic Alzheimer Disease: The TRAILBLAZER-ALZ 2 Randomized Clinical Trial. JAMA. 2023;330(6):512-527.](https://doi.org/10.1001/jama.2023.13239) - ARIA-E·ARIA-H 빈도

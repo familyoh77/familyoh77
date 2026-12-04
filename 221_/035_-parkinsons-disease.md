@@ -195,11 +195,12 @@
 
 ### <mark style="color:orange;">검사</mark>
 
-* 확진 검사 방법은 없음; 다른 질환 배제를 위해 고려
+* <mark style="background-color:yellow;">임상적으로 진단하며, 진단이 불확실하거나 비전형적 소견이 있을 때 DAT 영상·MRI 등 검사를 임상 질문에 따라 선택</mark>
 * DAT 영상 (도파민 수송체 영상) : 국내에서는 주로 ¹⁸F-FP-CIT PET으로 시행(해외는 DaTscan SPECT)
   * 순수 약물 유발 파킨슨증에서는 대체로 정상이지만, 약물이 잠복 파킨슨병을 드러낸 경우 감소할 수 있음
   * 파킨슨병 vs 본태성 떨림 감별에 유용; 약물 유발 파킨슨증과 PD 감별에도 도움
   * 파킨슨병 확진 검사가 아니며, PD와 PSP·MSA·DLB를 구분하지 못함
+  * <mark style="background-color:yellow;">Bupropion·중추신경 자극제 등 일부 약물은 DAT 영상 결과에 영향을 줄 수 있으므로, 사용하는 추적자와 복용약에 따라 검사기관과 중단 필요성·기간을 사전 조율하며 임의로 중단하지 않음</mark>
 * MIBG 심장 스캔 : <mark style="background-color:red;">심장 교감신경 탈신경</mark> 확인
   * 파킨슨병에서 감소할 수 있으나 심장질환, 당뇨병성 자율신경병증 및 약물의 영향을 받으므로 단독 판정하지 않음
 * Brain MRI : 혈관성 파킨슨증, 정상압수두증, 종양 및 PSP·MSA를 시사하는 구조적 소견 평가
@@ -480,6 +481,8 @@ flowchart TD
 ### <mark style="color:orange;">운동 증상 이외 증상의 치료</mark>
 
 * 기립성 저혈압 : 원인 약제와 탈수·빈혈을 먼저 교정
+  * <mark style="background-color:yellow;">누운자세에서 5분 이상 안정 후 혈압·맥박을 측정하고, 기립 1·3분에 반복. 기립 3분 이내 수축기 ≥20 또는 이완기 ≥10 ㎜Hg의 지속 감소가 있으면 기립성 저혈압으로 판단하며, 실신이 동반되면 12유도 ECG 등 심장성 원인도 평가</mark>
+  * <mark style="background-color:yellow;">위 MDS red flag의 수축기 ≥30 또는 이완기 ≥15 ㎜Hg 감소는 조기 중증 자율신경부전을 평가하는 기준으로, 일반 기립성 저혈압 판정 기준과 용도가 다름</mark>
   * 금기가 없으면 수분·염분 섭취 조정, 복부 압박대 또는 허리까지 오는 압박 의류, 머리쪽 침대 높이기를 고려
   * 과식·고탄수화물 식사를 피하고 소량씩 자주 식사
   * 증상이 지속되면 midodrine <mark style="color:blue;">\[[미드론](https://health.kr/drug/A11A3180A0335)]</mark> 2.5 ㎎ bid\~tid로 시작하여 반응과 누운 상태 혈압에 따라 조절(해외에서는 10 ㎎ tid까지 사용; 늦어도 취침 4시간 전 복용) (☞ [자율신경기능장애](030_-autonomic-dysfunction.md))
@@ -654,6 +657,8 @@ flowchart TD
 
 ### <mark style="color:orange;">임상 근거</mark>
 
+* <mark style="background-color:yellow;">[Morbelli S, et al. EANM practice guideline/SNMMI procedure standard for dopaminergic imaging in Parkinsonian syndromes 1.0. Eur J Nucl Med Mol Imaging. 2020;47:1885-1912.](https://doi.org/10.1007/s00259-020-04817-8) - DAT 영상 적응증·약물 영향과 검사 준비</mark>
+* <mark style="background-color:yellow;">[Wieling W, et al. Diagnosis and treatment of orthostatic hypotension. Lancet Neurol. 2022;21(8):735-746.](https://doi.org/10.1016/S1474-4422(22)00169-7) - 기립혈압 측정과 원인 평가</mark>
 * \[MDS 임상 진단 기준 2015] [Postuma RB, et al. MDS clinical diagnostic criteria for Parkinson's disease. Mov Disord. 2015;30(12):1591-1601.](https://doi.org/10.1002/mds.26424) - 파킨슨병의 임상 진단, 지지 소견·배제 기준과 red flags
 * \[MDS 전구기 연구 기준 2015·2019] [Berg D, et al. MDS research criteria for prodromal Parkinson's disease. Mov Disord. 2015;30(12):1600-1611.](https://doi.org/10.1002/mds.26431) - 전구기 파킨슨병의 연구용 확률 기준
 * \[MDS 전구기 연구 기준 2015·2019] [Heinzel S, et al. Update of the MDS research criteria for prodromal Parkinson's disease. Mov Disord. 2019;34(10):1464-1470.](https://doi.org/10.1002/mds.27802) - 전구기 기준의 2019년 개정

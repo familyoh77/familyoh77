@@ -397,7 +397,8 @@ flowchart TD
   * 고령자는 낮게 유지
 * 본태성 떨림에는 허가 외 사용
 * 주의 : 인지 저하, 체중 감소, 신결석, paresthesia, 대사성 산증
-  * 신기능에 따라 감량하고 투여 전·치료 중 혈청 중탄산염 측정을 고려
+  * <mark style="background-color:yellow;">신기능에 따라 감량하고 투여 전·치료 중 혈청 중탄산염(검사실 total CO₂ 포함) 측정을 권장. 추적 간격은 환자 위험과 검사 결과에 따라 결정</mark>
+  * <mark style="background-color:yellow;">중탄산염이 지속적으로 낮거나 과호흡·설명되지 않는 피로 등이 있으면 전해질·신기능 및 필요시 혈액가스로 평가</mark>
   * 갑작스러운 시력 저하·안통은 급성 근시·이차성 폐쇄각녹내장 가능성이 있어 즉시 안과 평가
   * 고령자에서는 우선순위 낮음
 * <mark style="background-color:red;">병용금기 : acetazolamide</mark>
@@ -614,6 +615,7 @@ flowchart TD
 
 ### <mark style="color:orange;">임상 근거</mark>
 
+* <mark style="background-color:yellow;">[DailyMed. TOPAMAX (topiramate): Prescribing information.](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=21628112-0c47-11df-95b3-498d55d89593&type=display) - 투여 전·치료 중 중탄산염 검사와 대사성 산증 평가</mark>
 * \[Mov Disord 2018] [Bhatia KP, et al. Consensus Statement on the classification of tremors. From the task force on tremor of the International Parkinson and Movement Disorder Society. Mov Disord. 2018;33(1):75-87.](https://doi.org/10.1002/mds.27121) - 본태성 떨림·ET plus와 다른 떨림 증후군의 분류·감별
 * \[Mov Disord 2026] [Dash D, et al. Update on Medical Treatments for Essential Tremor: An International Parkinson and Movement Disorder Society Evidence-Based Medicine Review. Mov Disord. 2026;41(4):815-825.](https://doi.org/10.1002/mds.70184) - 본태성 떨림 약제의 효과와 낮거나 매우 낮은 근거 확실성; 기존 약제의 사용 금지로 해석하지 않음
 * \[J Neurol 2026] [Jesuthasan A, et al. Orthostatic tremor and its subtypes: a single centre cohort of 74 patients. J Neurol. 2026;273(2):100.](https://doi.org/10.1007/s00415-026-13625-3) - 기립 떨림 하위 유형·치료 반응; 단일기관 코호트의 적용 한계
