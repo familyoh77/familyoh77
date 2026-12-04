@@ -2,34 +2,37 @@
 
 ## <mark style="color:green;">일반 사항</mark>
 
-* 연령·교육·문화적 배경으로 예상되는 수준을 넘어선 객관적인 인지 저하가 ≥1개의 인지 영역에서 확인되지만, 일상생활의 독립성은 대체로 유지되어 치매(주요 신경인지장애) 기준에는 이르지 않은 임상 증후군
+### <mark style="color:green;">일반 사항</mark>
+
+* 연령·교육·문화적 배경으로 예상되는 수준을 넘어선 객관적인 인지 저하가 1개 이상의 인지 영역에서 확인되지만, 일상생활의 독립성은 대체로 유지되어 치매(주요 신경인지장애) 기준에는 이르지 않은 임상 증후군
 * DSM-5에서는 경도 신경인지장애(Mild Neurocognitive Disorder)라는 용어를 사용
-* 복잡한 일상 업무에서 이전보다 시간이 더 걸리거나 실수가 늘고 보조 전략이 필요할 수 있으나, 독립적으로 수행할 수 있음
-* 일상생활 기능의 유의미한 손상 여부가 MCI와 치매를 구분하는 핵심이며, 인지 선별검사 점수만으로 구분하지 않음
+* MCI와 치매의 구분 : 일상생활 기능의 유의미한 손상 여부가 핵심이며, 인지 선별검사 점수만으로 구분하지 않음
+  * MCI에서는 복잡한 일상 업무에서 이전보다 시간이 더 걸리거나 실수가 늘고 보조 전략이 필요할 수 있으나, 다른 사람의 도움 없이 또는 최소한의 도움만으로 독립적으로 수행할 수 있음
 * 반드시 치매로 진행하는 선형 단계가 아니라, 다양한 원인과 예후를 포함하는 이질적인 증후군임
 * 임상 아형 : 기억상실형(amnestic)/비기억상실형(non-amnestic), 단일영역(single-domain)/다영역(multiple-domain)으로 분류
   * 기억상실형은 알츠하이머병과 연관되는 경우가 많고, 비기억상실형은 혈관성 인지장애·루이소체병·전두측두엽변성 등에서 나타날 수 있음
   * 아형만으로 원인질환이나 진행 방향을 확정할 수 없음
 * 유병률 : 진단 정의와 표본에 따라 크게 다르며 연령과 함께 증가
-  * 60\~64세 - 6.7%, 65\~69세 - 8.4%, 70\~74세 - 10.1%, 75\~79세 - 14.8%, 80\~84세 - 25.2%의 보고가 있음 <mark style="color:$info;">\[AAN 2018]</mark> (2024년 retired)
+  * 60\~64세 - 6.7%, 65\~69세 - 8.4%, 70\~74세 - 10.1%, 75\~79세 - 14.8%, 80\~84세 - 25.2%의 보고가 있음 <mark style="color:$info;">\[AAN 2018]</mark> (2024년 폐기된 지침으로 역학 자료로만 인용)
 * 경과
-  * 치매 전환율은 진단기준, 원인, 모집 경로와 추적기간에 따라 크게 다름
+  * 65세 이상 MCI의 2년 누적 치매 발생률은 약 14.9%로 보고됨 <mark style="color:$info;">\[AAN 2018]</mark>
+    * 전환율은 진단 기준, 원인, 모집 경로와 추적 기간에 따라 크게 달라 일률적으로 적용할 수 없음
     * 일반적으로 지역사회 표본보다 기억클리닉 등 임상 표본에서 높음
-  * ≥65세 MCI의 2년 누적 치매 발생률은 약 14.9%로 보고됨 <mark style="color:$info;">\[AAN 2018]</mark>
-  * 일부는 장기간 안정적으로 유지되거나 정상 범위로 회귀하지만, 회귀한 경우에도 이후 인지 저하 위험이 일반인과 같아졌다고 단정할 수 없음
+  * 일부는 장기간 안정적으로 유지되거나 정상 범위로 회귀
+    * 회귀한 경우에도 이후 인지 저하 위험이 일반인과 같아졌다고 단정할 수 없음
 * 무증상 선별과 증상 평가를 구분
-  * USPSTF는 인지 저하 징후가 없는 지역사회 거주 65세 이상 성인의 일률적 선별에 대해 이득과 위해의 근거가 불충분하다는 I statement를 제시함
+  * USPSTF는 인지 저하 징후가 없는 지역사회 거주 65세 이상 성인의 일률적 선별에 대해 이득과 위해의 근거가 불충분하다고 판단함(I statement) <mark style="color:$info;">\[USPSTF 2020]</mark>
   * 환자·가족의 우려나 인지·기능 변화가 있으면 이 권고와 무관하게 평가
 
 {% hint style="warning" %}
-2018 AAN MCI 진료지침은 2024년 2월 10일자로 "retired" 처리되었으며, AAN은 해당 권고와 결론을 더 이상 유효한 것으로 지지하지 않음. <mark style="background-color:red;">과거 역학·연구 결과의 출처로만 인용하고 현행 권고로 사용하지 않음.</mark>
-
-<mark style="background-color:red;">현재 인지장애의 진단 평가·검사·상담·결과 설명에는 Alzheimer's Association DETeCD-ADRD 2024-2025 지침을 참고. 다만 DETeCD-ADRD는 약물치료 지침이 아니므로 과거 AAN MCI 치료 권고를 그대로 대체하지 않음</mark>
+현재 인지장애의 진단 평가·검사·상담·결과 설명에는 Alzheimer's Association DETeCD-ADRD 2024-2025 지침을 참고. 다만 DETeCD-ADRD는 약물치료 지침이 아니므로 폐기된 AAN 지침의 치료 권고를 그대로 대체하지 않음
 {% endhint %}
 
 ### <mark style="color:orange;">인지 저하의 임상 범주</mark>
 
 <table><thead><tr><th width="160">범주</th><th>핵심 특징</th><th>해석</th></tr></thead><tbody><tr><td><strong>주관적 인지 저하</strong><br><strong>(SCD)</strong></td><td>스스로 지속적인 인지 저하를 느끼지만 표준화 검사에서 객관적 저하가 확인되지 않음</td><td>수면·기분·약물·감각 문제 등을 평가하고 위험도와 임상 경과에 따라 추적; 반드시 MCI로 진행하는 단계는 아님</td></tr><tr><td><strong>경도인지장애</strong><br><strong>(MCI)</strong></td><td>≥1개 인지 영역의 객관적 저하가 있으나 일상생활의 독립성 유지</td><td>임상 증후군을 확인한 뒤 원인질환을 평가</td></tr><tr><td><strong>치매</strong><br><strong>(주요 신경인지장애)</strong></td><td>≥1개 인지 영역의 저하가 독립적인 일상생활을 유의미하게 방해</td><td>손상된 인지 영역의 수가 아니라 기능적 독립성 저하가 핵심</td></tr></tbody></table>
+
+> _SCD = subjective cognitive decline_
 
 ## <mark style="color:green;">원인 및 위험 인자</mark>
 
@@ -46,33 +49,33 @@
 
 ### <mark style="color:orange;">위험 인자</mark> <a href="#undefined-11" id="undefined-11"></a>
 
-<mark style="color:cyan;">**교정 불가능하거나 현재 시점에 직접 교정하기 어려운 요인**</mark>
+##### <mark style="color:cyan;">교정 불가능하거나 현재 시점에 직접 교정하기 어려운 요인</mark>
 
 * 고령
 * 가족력
 * apolipoprotein E(APOE) ε4 유전자형
 * 낮은 교육 기회 등 생애 초기 요인
 
-<mark style="color:cyan;">**평가하고 관리할 요인**</mark>
+##### <mark style="color:cyan;">평가하고 관리할 요인</mark>
 
 * 고혈압, 당뇨병, 이상지질혈증, 비만, 뇌졸중·심혈관질환
 * 흡연, 과도한 음주, 신체 활동 부족, 사회적 고립
 * 청력·시력 저하
-  * <mark style="background-color:red;">ACHIEVE 무작위시험 : 전체군에서는 3년 인지 변화에 유의한 차이가 없었음</mark>
-    * <mark style="background-color:red;">인지 저하 위험이 더 높았던 사전지정 ARIC 하위집단에서는 청력 중재가 인지 저하를 48% 늦췄으나, 모든 고령자에게 같은 효과로 일반화할 수 없음</mark>
 * 우울, 불안, 무욕 등 신경정신 증상
 * 수면무호흡증 및 수면장애
 * 인지 기능에 영향을 줄 수 있는 약물
   * 항콜린성 약물 : diphenhydramine, chlorpheniramine, amitriptyline, oxybutynin, benztropine 등
-  * benzodiazepine, Z-drug, 일부 항정신병약·항경련제·opioid 등은 적응증, 용량, 병용약 및 환자 취약성을 함께 검토
+  * 진정·수면제 : benzodiazepine, Z-drug(zolpidem 등)
+  * 기타 : 일부 항정신병약·항경련제·opioid 등
+  * 적응증, 용량, 병용약 및 환자 취약성을 함께 검토
 
 {% hint style="info" %}
-2024 Lancet Commission은 생애주기 전반의 14개 교정 가능한 치매 위험요인을 제시함 (괄호 : 인구기여위험도). 14개 요인의 통합 인구기여위험도는 약 45%로 추정됨. 이는 인구집단의 위험 추정치이며 MCI 환자에서 위험요인 관리로 치매 전환의 45%를 예방한다는 뜻은 아님.\
-• 초기 (Early life) : 낮은 교육 수준(5%)\
-• 중년기 (Midlife) : 청력 저하(7%), 고 LDL 콜레스테롤(7%), 우울증(3%), 두부 외상(3%), 신체 활동 부족(2%), 당뇨병(2%), 흡연(2%), 고혈압(2%), 비만(1%), 과도한 음주(1%)\
-• 노년기 (Late life) : 사회적 고립(5%), 대기 오염(3%), 치료되지 않은 시력 저하(2%)
+2024 Lancet Commission은 생애주기 전반의 **14개 교정 가능한 치매 위험요인**을 제시함 (괄호 : 인구기여위험도). 14개 요인의 통합 인구기여위험도는 약 45%로 추정됨. 이는 인구집단의 위험 추정치이며 MCI 환자에서 위험요인 관리로 치매 전환의 45%를 예방한다는 뜻은 아님.
 
-고 LDL 콜레스테롤과 치료되지 않은 시력 저하는 2024년 새로 추가됨.\
+• **초기** (Early life) : 낮은 교육 수준(5%)\
+• **중년기** (Midlife) : 청력 저하(7%), 고 LDL 콜레스테롤(7%), 우울증(3%), 두부 외상(3%), 신체 활동 부족(2%), 당뇨병(2%), 흡연(2%), 고혈압(2%), 비만(1%), 과도한 음주(1%)\
+• **노년기** (Late life) : 사회적 고립(5%), 대기 오염(3%), 치료되지 않은 시력 저하(2%)
+
 생애주기 구분은 근거가 가장 강한 시기를 나타낼 뿐 다른 시기의 관리가 무의미하다는 뜻은 아니며, 추정치는 관찰 연구에 근거하므로 개별 환자의 치매 예방을 보장하지 않음.
 {% endhint %}
 
@@ -86,7 +89,7 @@
 * 행동·정서 : 우울, 불안, 과민, 무욕, 사회적 위축 등이 동반될 수 있음
 * 기능
   * 약 복용, 금전 관리, 장보기, 요리, 교통수단 이용 등 복잡한 IADL에서 시간 증가·실수·보조전략 사용이 나타날 수 있음
-  * 인지 저하 때문에 도움 없이는 복잡한 일상 업무를 안전하고 정확하게 수행하기 어려워졌다면 치매로의 이행을 평가
+  * 인지 저하 때문에 다른 사람의 실질적인 도움 없이는 복잡한 일상 업무를 안전하고 정확하게 수행하기 어려워졌다면 치매로의 이행을 평가
 
 **추적 시 진행을 의심할 소견**
 
@@ -233,9 +236,41 @@ K-MoCA 원 논문의 부록에 검사 문항이 수록되어 있음([이 pdf](ht
 ***
 
 ```mermaid
+flowchart TD
+    A["인지·기능 변화 호소"] --> B["Red Flags의 즉각 조치 항목에 해당?"]
+    B -- "예" --> E["<u>즉각 조치</u><br/>• 섬망·뇌졸중·감염 등 즉각 평가"]
+    B -- "아니요" --> B2["Red Flags의 당일~수일 내 평가 항목에 해당?"]
+    B2 -- "예" --> E2["<u>당일~수일 내 평가</u><br/>• 급속 진행·약물 유발 악화·학대 의심"]
+    B2 -- "아니요" --> C["환자·보호자 병력, 약물·기분·수면·감각 검토<br/>인지검사·IADL·신경학적 검사"]
+    C --> Q1["객관적 인지 저하 또는 높은 임상적 의심?"]
+    Q1 -- "아니요" --> F["<u>SCD 또는 정상 범위</u><br/>• 원인 관리·위험도별 추적"]
+    Q1 -- "예" --> D["기본 혈액검사·구조적 뇌영상<br/>필요시 정밀신경심리검사"]
+    D --> Q2["객관적 인지 저하와 독립성 상태?"]
+    Q2 -- "객관적 저하 없음" --> F2["<u>SCD 또는 정상 범위</u><br/>• 원인 관리·위험도별 추적"]
+    Q2 -- "객관적 저하·독립 유지" --> G["<u>MCI</u><br/>• 원인 평가·관리와 6~12개월 추적"]
+    Q2 -- "객관적 인지 저하로 독립성 손상" --> H["치매 평가·전문 의뢰"]
+    G --> R["진단 불확실·통상적인 양상과 다름·치료 적격성 평가 필요?"]
+    R -- "예" --> I["전문 의뢰"]
+    R -- "아니요" --> J["비약물 관리·동반 위험 인자 치료 지속"]
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef lab fill:#e8f8e8,stroke:#4caf50
+    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    class A start
+    class B,B2,Q1,Q2,R decision
+    class E emergency
+    class E2 caution
+    class D lab
+    class G diagnosis
+    class F,F2,J care
+    class C,H,I plain
 ```
 
-<p align="center"><mark style="background-color:red;"><strong>경도인지장애 일차진료 알고리듬</strong></mark><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Alzheimer's Association DETeCD-ADRD 2024-2025;</mark></em> <br><em><mark style="color:$info;">Revised Criteria for Diagnosis and Staging of Alzheimer's Disease 2024)</mark></em></p>
+<p align="center"><mark style="background-color:red;"><strong>경도인지장애 일차진료 알고리듬</strong></mark><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Alzheimer's Association DETeCD-ADRD 2024-2025;</mark></em><br><em><mark style="color:$info;">Revised Criteria for Diagnosis and Staging of Alzheimer's Disease 2024)</mark></em></p>
 
 ***
 
@@ -280,6 +315,8 @@ K-MoCA 원 논문의 부록에 검사 문항이 수록되어 있음([이 pdf](ht
 ### <mark style="color:orange;">감각·수면·동반 질환</mark>
 
 * 청력·시력을 평가하고 필요한 보청기·안경 및 전문 치료를 제공
+  * ACHIEVE 무작위시험에서 청력 중재는 전체군의 3년 인지 변화에 유의한 차이가 없었음
+  * 인지 저하 위험이 더 높았던 사전지정 ARIC 하위집단에서는 인지 저하를 48% 늦췄으나, 모든 고령자에게 같은 효과로 일반화할 수 없음
 * 수면무호흡증은 표준 적응증에 따라 치료
   * CPAP가 주간 졸림·주의력과 삶의 질을 개선할 수 있으나 MCI의 치매 전환을 예방한다고 단정하지 않음
 * 수면시간과 수면의 질은 인지 건강과 연관되지만 glymphatic system 가설을 근거로 특정 수면시간이 알츠하이머병을 예방한다고 단정하지 않음
