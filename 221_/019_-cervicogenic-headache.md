@@ -112,7 +112,7 @@
 ### <mark style="color:orange;">주요 감별</mark>
 
 * [편두통](016_-migraine.md)의 경부 증상, [긴장형두통](017_-tension-type-headache.md) 및 경부 근막통증
-* 후두신경통 : 대개 수초\~수분 지속되는 찌르거나 전기 오는 발작성 통증, 후두신경 분포의 압통·감각 이상, 해당 신경의 국소마취 차단으로 일시적 완화
+* 후두신경통 : 대개 수 초\~수분 지속되는 찌르거나 전기 오는 발작성 통증, 후두신경 분포의 압통·감각 이상, 해당 신경의 국소마취 차단으로 일시적 완화
 * 상부 경추 신경근병증
 * [지속반두통](018_-chronic-headache.md#hemicrania-continua)(hemicrania continua), [돌발반두통](018_-chronic-headache.md#short-lasting-headache)(paroxysmal hemicrania)
 * 턱관절 장애(TMD), 인두뒤건염, 두개경부 근긴장이상

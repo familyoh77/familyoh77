@@ -393,7 +393,7 @@
     → 다시 앉게 하고 30초간 안진 관찰\
     → 반대 방향으로 머리를 돌려 다시 시행
 * 진단 : 검사한 귀가 아래로 향했을 때 일시적 torsional-upbeating 안진과 전형적 현훈이 유발되면 해당 쪽 posterior canal BPPV
-  * 전형적으로 수초의 잠복기 후 안진 강도가 증가했다가 감소하는 crescendo-decrescendo 양상을 보이며 대개 1분 이내 소실됨. 피로성 확인만을 위해 검사를 반복할 필요는 없음
+  * 전형적으로 수 초의 잠복기 후 안진 강도가 증가했다가 감소하는 crescendo-decrescendo 양상을 보이며 대개 1분 이내 소실됨. 피로성 확인만을 위해 검사를 반복할 필요는 없음
   * 비전형적·지속성 안진은 중추성 체위안진 등 감별
 
 #### <mark style="color:$primary;">Supine roll test</mark>

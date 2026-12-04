@@ -187,7 +187,7 @@
 
 #### <mark style="color:$primary;">우상복부 및 상복부 복통</mark>
 
-* Biliary colic : RUQ 또는 epigastrium의 심한 둔한 통증(대개 30분 이상 지속되다 수시간 내 소실), 구역, 구토, 발한
+* Biliary colic : RUQ 또는 epigastrium의 심한 둔한 통증(대개 30분 이상 지속되다 수 시간 내 소실), 구역, 구토, 발한
 * Acute cholecystitis : RUQ 또는 epigastrium의 통증이 소실되지 않고 지속·악화(대개 4\~6시간 이상), 발열, 우상복부 압통·Murphy's sign
   * 통증 지속 시간만으로 확진·배제하지 않음
   * 복부 강직 등 복막자극 소견이 있으면 합병증 평가

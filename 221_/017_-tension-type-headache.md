@@ -99,7 +99,7 @@
 ### <mark style="color:orange;">Chronic tension-type headache (만성긴장형두통)</mark>
 
 * A. 진단 기준 B\~D를 충족하는 두통이 ＞3개월 동안 월평균 ≥15일, 연간 ≥180일에 해당(연간 환산값; 진단에 1년 관찰은 필요하지 않음)
-* B. 지속 시간 : 수 시간\~수 일, 또는 지속(unremitting)
+* B. 지속 시간 : 수 시간\~수일, 또는 지속(unremitting)
 * C. 다음 네 가지 두통의 특성 중 ≥2가지 해당
   1. 양측
   2. 압박 또는 조임(비-박동성)
@@ -116,7 +116,7 @@
 
 ### <mark style="color:orange;">긴장형두통 vs 편두통 감별</mark>
 
-<table data-search="false"><thead><tr><th width="120">구분</th><th>긴장형두통(TTH)</th><th>편두통(Migraine)</th></tr></thead><tbody><tr><td><strong>통증 부위</strong></td><td>대개 양측성</td><td>편측성이 흔하나 양측도 가능</td></tr><tr><td><strong>통증 양상</strong></td><td>압박감, 조이는 느낌(Band-like, 비박동성)</td><td>박동성이 흔함</td></tr><tr><td><strong>통증 강도</strong></td><td>경증~중등증</td><td>중등증~중증이 흔함</td></tr><tr><td><strong>신체 활동</strong></td><td>일상적 신체 활동으로 악화되지 않음</td><td>일상적 신체 활동으로 악화되는 경우가 흔함</td></tr><tr><td><strong>구역/구토</strong></td><td>삽화형에서는 없음; 만성형은 경미한 구역이 하나의 동반 증상으로 가능</td><td>구역 및/또는 구토가 흔함</td></tr><tr><td><strong>빛·소리 공포</strong></td><td>둘 다 없거나 하나만 존재</td><td>빛공포증과 소리공포증이 함께 흔함</td></tr><tr><td><strong>조짐</strong></td><td>없음</td><td>일부 환자에서 시각·감각·언어 조짐 동반</td></tr><tr><td><strong>지속 시간</strong></td><td>삽화형 30분~7일; 만성형은 수시간~수일 또는 지속</td><td>치료하지 않거나 치료가 실패한 성인에서 대개 4~72시간</td></tr><tr><td><strong>흔한 유발·악화 요인</strong></td><td>스트레스, 수면 장애, 지속 자세 부담 등과 연관 가능</td><td>호르몬 변화, 수면 변화, 스트레스, 감각 자극 등 개인별 유발 요인</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="120">구분</th><th>긴장형두통(TTH)</th><th>편두통(Migraine)</th></tr></thead><tbody><tr><td><strong>통증 부위</strong></td><td>대개 양측성</td><td>편측성이 흔하나 양측도 가능</td></tr><tr><td><strong>통증 양상</strong></td><td>압박감, 조이는 느낌(Band-like, 비박동성)</td><td>박동성이 흔함</td></tr><tr><td><strong>통증 강도</strong></td><td>경증~중등증</td><td>중등증~중증이 흔함</td></tr><tr><td><strong>신체 활동</strong></td><td>일상적 신체 활동으로 악화되지 않음</td><td>일상적 신체 활동으로 악화되는 경우가 흔함</td></tr><tr><td><strong>구역/구토</strong></td><td>삽화형에서는 없음; 만성형은 경미한 구역이 하나의 동반 증상으로 가능</td><td>구역 및/또는 구토가 흔함</td></tr><tr><td><strong>빛·소리 공포</strong></td><td>둘 다 없거나 하나만 존재</td><td>빛공포증과 소리공포증이 함께 흔함</td></tr><tr><td><strong>조짐</strong></td><td>없음</td><td>일부 환자에서 시각·감각·언어 조짐 동반</td></tr><tr><td><strong>지속 시간</strong></td><td>삽화형 30분~7일; 만성형은 수 시간~수일 또는 지속</td><td>치료하지 않거나 치료가 실패한 성인에서 대개 4~72시간</td></tr><tr><td><strong>흔한 유발·악화 요인</strong></td><td>스트레스, 수면 장애, 지속 자세 부담 등과 연관 가능</td><td>호르몬 변화, 수면 변화, 스트레스, 감각 자극 등 개인별 유발 요인</td></tr></tbody></table>
 
 * 혼합형 주의 : 긴장형두통과 편두통은 동일 환자에서 공존할 수 있으므로, 두통일기로 각각의 두통 양상과 빈도를 구분하여 진단
 
