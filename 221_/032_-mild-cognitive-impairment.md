@@ -32,7 +32,7 @@
 
 > _SCD = subjective cognitive decline_
 
-## <mark style="color:green;">원인 및 위험 인자</mark>
+## <mark style="color:green;">원인 및 위험인자</mark>
 
 ### <mark style="color:orange;">원인</mark>
 
@@ -45,7 +45,7 @@
 * 청력·시력 저하, 교육·언어·문화적 요인에 의한 검사 수행 저하
 * 고령에서는 여러 병리가 함께 존재하는 혼합 원인이 흔함
 
-### <mark style="color:orange;">위험 인자</mark>
+### <mark style="color:orange;">위험인자</mark>
 
 ##### <mark style="color:cyan;">교정 불가능하거나 현재 시점에 직접 교정하기 어려운 요인</mark>
 
@@ -68,7 +68,7 @@
   * 적응증, 용량, 병용약 및 환자 취약성을 함께 검토
 
 {% hint style="info" %}
-2024 Lancet Commission은 생애주기 전반의 **14개 교정 가능한 치매 위험요인**을 제시함 (괄호 : 인구기여위험도). 14개 요인의 통합 인구기여위험도는 약 45%로 추정됨. 이는 인구집단의 위험 추정치이며 MCI 환자에서 위험요인 관리로 치매 전환의 45%를 예방한다는 뜻은 아님.
+2024 Lancet Commission은 생애주기 전반의 **14개 교정 가능한 치매 위험요인**을 제시함 <mark style="color:$info;">\[Lancet 2024]</mark> (괄호 : 인구기여위험도). 14개 요인의 통합 인구기여위험도는 약 45%로 추정됨. 이는 인구집단의 위험 추정치이며 MCI 환자에서 위험요인 관리로 치매 전환의 45%를 예방한다는 뜻은 아님.
 
 • **초기** (Early life) : 낮은 교육 수준(5%)\
 • **중년기** (Midlife) : 청력 저하(7%), 고 LDL 콜레스테롤(7%), 우울증(3%), 두부 외상(3%), 신체 활동 부족(2%), 당뇨병(2%), 흡연(2%), 고혈압(2%), 비만(1%), 과도한 음주(1%)\
@@ -86,7 +86,7 @@
 * 시공간 기능 : 길 찾기, 주차, 물건 위치와 공간관계 파악의 어려움
 * 행동·정서 : 우울, 불안, 과민, 무욕, 사회적 위축 등이 동반될 수 있음
 * 기능
-  * 약 복용, 금전 관리, 장보기, 요리, 교통수단 이용 등 복잡한 IADL에서 시간 증가·실수·보조전략 사용이 나타날 수 있음
+  * 약 복용, 금전 관리, 장보기, 요리, 교통수단 이용 등 복잡한 IADL에서 시간 증가·실수·보조 전략 사용이 나타날 수 있음
   * 인지 저하 때문에 다른 사람의 실질적인 도움 없이는 복잡한 일상 업무를 안전하고 정확하게 수행하기 어려워졌다면 치매로의 이행을 평가
 
 **추적 시 진행을 의심할 소견**
@@ -125,7 +125,7 @@
 
 * 이전 수준과 비교한 인지 변화에 대한 환자·보호자 또는 의료진의 우려
 * 연령·교육·언어·문화적 배경을 고려했을 때 ≥1개 인지 영역의 객관적 저하가 있음
-* 복잡한 업무에서 효율 저하·실수·보조전략 사용은 있을 수 있으나 일상생활의 독립성은 유지
+* 복잡한 업무에서 효율 저하·실수·보조 전략 사용은 있을 수 있으나 일상생활의 독립성은 유지
 * 인지 저하가 섬망 중에만 나타나는 것이 아니며 다른 정신질환만으로 더 잘 설명되지 않음
 * 치매(주요 신경인지장애)는 아님
 
@@ -133,7 +133,7 @@
 **임상 적용 포인트** - MCI 진단 시 반드시 확인해야 함\
 • 인지검사 점수가 아니라 '일상생활의 독립성 유지' 여부(치매와의 구분 핵심)\
 • 기본 평가 : 환자와 보호자 병력, IADL, 약물·기분·수면·청력·시력, 신경학적 검사, 기본 혈액검사와 구조적 뇌영상\
-• 치료 원칙 : 교정 가능한 악화요인과 혈관 위험 인자를 관리하고 비약물 중재를 우선함(원인 미확정 MCI에 치매 전환 예방 효과가 입증된 일률적 경구약은 없음)\
+• 치료 원칙 : 교정 가능한 악화요인과 혈관 위험인자를 관리하고 비약물 중재를 우선함(원인 미확정 MCI에 치매 전환 예방 효과가 입증된 일률적 경구약은 없음)\
 • 의뢰 : 급속 진행, 통상적이지 않은 양상, 독립성 저하, 알츠하이머병 바이오마커·항아밀로이드 치료 적격성 평가가 필요한 경우\
 • MCI 증후군을 확인한 후 신경퇴행성·혈관성·정신건강·약물·전신질환 등 원인 또는 복합 원인을 평가
 {% endhint %}
@@ -150,9 +150,9 @@
 * 인지·기능 평가
   * 검증된 인지 선별검사와 함께 [IADL](../231_/215_-elderly.md#functional-assessment)을 평가
   * 선별검사가 정상이어도 병력상 의심이 높거나 고학력·높은 병전 기능 환자에서는 정밀신경심리검사를 고려
-  * 국내 국가 치매조기검진과 치매안심센터에서는 [CIST](033_-dementia.md#cist-cognitive-impairment-screening-test)(Cognitive Impairment Screening Test)를 1단계 선별검사로 사용하며, 의료기관에서는 [K-MMSE-2](033_-dementia.md#k-mmse-mini-mental-state-examination)도 활용 중임
+  * 국가 치매조기검진과 치매안심센터에서는 [CIST](033_-dementia.md#cist-cognitive-impairment-screening-test)(Cognitive Impairment Screening Test)를 1단계 선별검사로 사용하며, 의료기관에서는 [K-MMSE-2](033_-dementia.md#k-mmse-mini-mental-state-examination)도 활용 중임
   * CIST와 K-MMSE-2는 MCI 확진 검사가 아니며, 특히 K-MMSE-2는 정상 노화와 MCI의 구분 민감도에 한계가 있음
-  * CIST 또는 K-MMSE-2가 정상 범위이더라도 환자·보호자가 분명한 변화를 호소하거나 병전기능이 높다면 K-MoCA 또는 정밀신경심리검사(SNSB, CERAD-K)를 고려
+  * CIST 또는 K-MMSE-2가 정상 범위이더라도 환자·보호자가 분명한 변화를 호소하거나 병전 기능이 높다면 K-MoCA 또는 정밀신경심리검사(SNSB, CERAD-K)를 고려
 * 기본 검사
   * 일차진료의 실용적 기본 항목 : CBC, 전해질, glucose 또는 HbA1c, calcium, 신장·간기능, TSH, Vit B12
     * Vit B12가 경계 범위이고 결핍에 합당한 증상·징후가 있으면 혈청 methylmalonic acid(MMA)를 고려. 신기능 저하는 MMA를 높일 수 있어 검사실 기준·신기능과 함께 해석하며, 빈혈·거대적혈구증이 없다고 B12 결핍을 배제하지 않음 <mark style="color:$info;">\[NICE NG239]</mark>
@@ -228,7 +228,7 @@
 
 #### <mark style="color:$primary;">정상 노화·MCI·우울 관련 인지 저하의 실용적 비교</mark>
 
-<table><thead><tr><th width="110">구분</th><th>정상 노화</th><th>MCI</th><th>우울 관련 인지 저하</th></tr></thead><tbody><tr><td><strong>인지 변화</strong></td><td>가끔 인출이 늦지만 학습·기능은 대체로 유지</td><td>이전 수준보다 객관적인 저하가 ≥1개 영역에서 확인</td><td>주의력·처리속도·실행기능 저하가 흔하나 양상은 다양</td></tr><tr><td><strong>일상 기능</strong></td><td>독립성 유지</td><td>독립적이나 효율 저하·보조전략 사용 가능</td><td>의욕·정신운동속도 저하로 기능이 감소할 수 있음</td></tr><tr><td><strong>정서·행동</strong></td><td>뚜렷한 변화 없음</td><td>우울·불안·무욕이 동반될 수 있음</td><td>우울감, 흥미 저하, 수면·식욕 변화 등이 동반될 수 있음</td></tr><tr><td><strong>평가 원칙</strong></td><td>임상 우려가 없으면 경과 관찰</td><td>인지검사·IADL·원인 평가를 통합</td><td>우울을 치료하면서 인지 평가와 추적을 병행</td></tr></tbody></table>
+<table><thead><tr><th width="110">구분</th><th>정상 노화</th><th>MCI</th><th>우울 관련 인지 저하</th></tr></thead><tbody><tr><td><strong>인지 변화</strong></td><td>가끔 인출이 늦지만 학습·기능은 대체로 유지</td><td>이전 수준보다 객관적인 저하가 ≥1개 영역에서 확인</td><td>주의력·처리속도·실행기능 저하가 흔하나 양상은 다양</td></tr><tr><td><strong>일상 기능</strong></td><td>독립성 유지</td><td>독립적이나 효율 저하·보조 전략 사용 가능</td><td>의욕·정신운동속도 저하로 기능이 감소할 수 있음</td></tr><tr><td><strong>정서·행동</strong></td><td>뚜렷한 변화 없음</td><td>우울·불안·무욕이 동반될 수 있음</td><td>우울감, 흥미 저하, 수면·식욕 변화 등이 동반될 수 있음</td></tr><tr><td><strong>평가 원칙</strong></td><td>임상 우려가 없으면 경과 관찰</td><td>인지검사·IADL·원인 평가를 통합</td><td>우울을 치료하면서 인지 평가와 추적을 병행</td></tr></tbody></table>
 
 ***
 
@@ -248,7 +248,7 @@ flowchart TD
     Q2 -- "객관적 인지 저하로 <br/>독립성 손상" --> H["치매 평가·<br/>전문 의뢰"]
     G --> R["진단 불확실·<br/>통상적인 양상과 다름·<br/>치료 적격성 평가 필요?"]
     R -- "예" --> I["전문 의뢰"]
-    R -- "아니요" --> J["비약물 관리·<br/>동반 위험 인자 치료 지속"]
+    R -- "아니요" --> J["비약물 관리·<br/>동반 위험인자 치료 지속"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
     classDef emergency fill:#f8d7da,stroke:#dc3545
@@ -313,13 +313,13 @@ flowchart TD
 
 <table data-search="false"><thead><tr><th width="129.952392578125">권장 식품군</th><th width="229.95233154296875">기준</th><th width="141.857177734375">제한 식품군</th><th>기준</th></tr></thead><tbody><tr><td>녹색 잎채소</td><td>주 6회 이상</td><td>붉은 고기</td><td>주 4회 미만</td></tr><tr><td>기타 채소</td><td>하루 1회 이상</td><td>버터·마가린</td><td>하루 1큰술 미만</td></tr><tr><td>베리류</td><td>주 2회 이상</td><td>치즈</td><td>주 1회 미만</td></tr><tr><td>견과류</td><td>주 5회 이상</td><td>과자·단 음식</td><td>주 5회 미만</td></tr><tr><td>콩류</td><td>주 3회 초과(통상 ≥4회)</td><td>튀김·패스트푸드</td><td>주 1회 미만</td></tr><tr><td>통곡물</td><td>하루 3회 이상</td><td></td><td></td></tr><tr><td>생선</td><td>주 1회 이상</td><td></td><td></td></tr><tr><td>가금류</td><td>주 2회 이상</td><td></td><td></td></tr><tr><td>올리브유</td><td>주된 식용유</td><td></td><td></td></tr></tbody></table>
 
-*섭취 빈도는 해당 식품의 1회 제공량(serving)을 기준으로 함*
+> _섭취 빈도는 해당 식품의 1회 제공량(serving)을 기준으로 함_
 
 ### <mark style="color:orange;">감각·수면·동반 질환</mark>
 
 * 청력·시력을 평가하고 필요한 보청기·안경 및 전문 치료를 제공
   * ACHIEVE 무작위시험에서 청력 중재는 전체군의 3년 인지 변화에 유의한 차이가 없었음
-  * 인지 저하 위험이 더 높았던 사전지정 ARIC 하위집단에서는 인지 저하를 48% 늦췄으나, 모든 고령자에게 같은 효과로 일반화할 수 없음
+  * 인지 저하 위험이 더 높았던 사전지정 ARIC 하위집단에서는 인지 저하를 48% 늦췄으나, 모든 고령자에게 같은 효과로 일반화할 수 없음 <mark style="color:$info;">\[Lancet 2023]</mark>
 * 수면무호흡증은 표준 적응증에 따라 치료
   * CPAP가 주간 졸림·주의력과 삶의 질을 개선할 수 있으나 MCI의 치매 전환을 예방한다고 단정하지 않음
 * 불면·수면 부족 등 수면 문제를 평가하고 치료 (☞ [불면증](029_-insomnia-sleep-disorder.md))
@@ -330,7 +330,7 @@ flowchart TD
 ### <mark style="color:orange;">안전과 향후 계획</mark>
 
 * 운전, 약물 복용, 금전 관리, 사기 취약성, 조리·화기 사용, 낙상 위험을 평가
-  * 인지검사 점수나 MCI 진단명만으로 운전 적합성을 확정하지 않으며, 실제 운전행동·사고·근접사고 이력·시력·약물 등을 함께 평가함. (☞ [고령 환자 진료-운전](../231_/215_-elderly.md#driving))
+  * 인지검사 점수나 MCI 진단명만으로 운전 적합성을 확정하지 않으며, 실제 운전행동·사고·근접사고 이력·시력·약물 등을 함께 평가함 (☞ [고령 환자 진료-운전](../231_/215_-elderly.md#driving))
 * 독립성이 유지될 때 환자의 선호, 의료 의사결정 대리인, 재정·생활 계획을 논의할 기회를 제공
 
 ### <mark style="color:orange;">디지털 치료기기</mark>
@@ -359,7 +359,7 @@ flowchart TD
 * choline alfoscerate : 800\~1,200 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">글리아티린</mark>](https://www.health.kr/drug/A11APPPPP1870)<mark style="color:blue;">]</mark>
 * MCI의 치매 전환을 예방하는 질병 수정 효과는 입증되지 않음
 * 임상재평가 자료와 최종 허가 변경 여부를 확인하여 처방. 공개된 일부 보조분석만으로 MCI 진행 억제 효과를 확정하지 않으며, 허가된 증상 치료와 치매 전환 예방 효과는 구분함
-* [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20200901\&mtgMtrRegSno=0001\&sno=4) : 허가사항 범위 내 투여를 전제로, 치매 관련 인정기준 이외(F06.7 경도인지장애 포함)에는 선별급여 본인부담 80%를 적용
+* [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20200901\&mtgMtrRegSno=0001\&sno=4) : 허가사항 범위 내 투여를 전제로, 치매 관련 인정기준 이외(F06.7 경도 인지장애 포함)에는 선별급여 본인부담 80%를 적용
 * [경구용 뇌대사개선제 일반원칙](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20181201\&mtgMtrRegSno=0007\&sno=1) : 원칙적으로 1종만 요양급여를 인정하므로 병용 처방에 유의
 * 투여하기로 한 경우 치료 목표와 평가 시점을 미리 정하고 객관적·기능적 이득이 없거나 이상반응이 있으면 중단을 고려
 
@@ -400,8 +400,9 @@ flowchart TD
 > ※ 보호자 병력, IADL, 약물·기분·수면·청력·시력 평가
 > ※ CBC, 전해질, glucose/HbA1c, calcium, 신장·간기능, TSH, Vit B12
 > ※ 가능한 경우 비조영 뇌 MRI(불가 시 CT)로 원인 감별
-> ※ 고혈압·당뇨병·이상지질혈증 등 혈관 위험 인자 개별화 관리
-> ※ 중등도 유산소운동은 주 150분을 목표로 점진적으로 늘리고, 근력·균형운동과 인지·사회 활동 병행
+> ※ 고혈압·당뇨병·이상지질혈증 등 혈관 위험인자 개별화 관리
+> ※ 중등도 유산소운동은 주 150분을 목표로 점진적으로 늘리고,
+>    근력·균형운동과 인지·사회 활동 병행
 > ※ 일반적으로 6~12개월 후 인지 기능과 IADL 재평가
 > ※ 진행·안전 문제 발생 시 예정일 전 조기 내원
 > ```
@@ -412,11 +413,11 @@ flowchart TD
 > 글리아티린연질캡슐 400 ㎎/C  1C  tid
 > ※ MCI 진단만으로 일률 처방하지 않으며, 치매 전환 예방을 위한 표준 처방이 아님
 > ※ 허가사항 범위 내 투여 시 치매 관련 인정기준 이외에는 선별급여
->    본인부담 80% 적용(2025.9.21. 시행); F06.7 경도인지장애 포함
+>    본인부담 80% 적용(2025.9.21. 시행); F06.7 경도 인지장애 포함
 > ※ 경구용 뇌대사개선제는 원칙적으로 1종만 급여 인정(병용 제한)
 > ※ 처방 전 비용, 치매 예방 효과 미입증 및 임상재평가 불확실성 설명
 > ※ 치료 목표와 평가 시점을 정하고 객관적·기능적 이득이 없으면 중단 고려
-> ※ 비약물 치료와 동반 위험 인자 관리 병행
+> ※ 비약물 치료와 동반 위험인자 관리 병행
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">글리아티린연질캡슐 400 ㎎</mark>](https://www.health.kr/drug/A11APPPPP1870)
@@ -501,7 +502,7 @@ flowchart TD
 * [심평원. 코그테라 인지중재치료 비급여 평가결과.](https://www.hira.or.kr/bbsDummy.do?brdBltNo=19\&brdScnBltNo=4\&pgmid=HIRAA030051000017) - 고시 제2026-114호, 2026-06-01 시행, TX013
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
 * [건강보험심사평가원. Choline alfoscerate 경구제·시럽제·주사제 급여기준. 고시 제2020-183호 및 집행정지 해제 관련 안내.](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20200901\&mtgMtrRegSno=0001\&sno=4) - 2025-09-21 집행정지 해제 후 적용되는 급여·선별급여 범위; 허가 적응증·임상 유효성과 구분 (확인일 2026-10-11)
-* [U.S. Food and Drug Administration. FDA to recommend additional, earlier MRI monitoring for patients with Alzheimer's disease taking Leqembi (lecanemab). Drug Safety Communication. August 28, 2025.](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommend-additional-earlier-mri-monitoring-patients-alzheimers-disease-taking-leqembi-lecanemab) - ARIA 관련 MRI 감시의 해외 안전성 자료; 국내 처방에는 국내 허가사항·감시 기준 우선 적용
+* [U.S. Food and Drug Administration. FDA to recommend additional, earlier MRI monitoring for patients with Alzheimer's disease taking Leqembi (lecanemab). Drug Safety Communication. August 28, 2025.](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommend-additional-earlier-mri-monitoring-patients-alzheimers-disease-taking-leqembi-lecanemab) - ARIA 관련 MRI 감시의 해외 안전성 자료; 처방에는 허가사항·감시 기준을 우선 적용
 
 ***
 
