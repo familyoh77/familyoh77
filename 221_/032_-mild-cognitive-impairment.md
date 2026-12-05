@@ -69,7 +69,7 @@
   * 적응증, 용량, 병용약 및 환자 취약성을 함께 검토
 
 {% hint style="info" %}
-2024 Lancet Commission이 제시한 14가지 교정 가능한 치매 위험인자와 인구기여위험도는 ☞ [치매](033_-dementia.md#risk-factors) 참조. 통합 인구기여위험도 약 45%는 인구 집단의 추정치이며, MCI 환자에서 위험인자 관리로 치매 전환의 45%를 예방한다는 뜻은 아님 <mark style="color:$info;">\[Lancet 2024]</mark>
+2024 Lancet Commission이 제시한 14가지 교정 가능한 치매 위험인자와 인구기여위험도는 [치매](033_-dementia.md#risk-factors) 참조. 통합 인구기여위험도 약 45%는 인구 집단의 추정치이며, MCI 환자에서 위험인자 관리로 치매 전환의 45%를 예방한다는 뜻은 아님 <mark style="color:$info;">\[Lancet 2024]</mark>
 {% endhint %}
 
 ## <mark style="color:green;">임상 양상</mark>
@@ -144,10 +144,13 @@
 * 진찰 : 신경학적 검사, 보행, 파킨슨증, 국소 신경 징후, 청력·시력 및 전신 상태
 * 인지·기능 평가
   * 검증된 인지 선별검사와 함께 [IADL](../231_/215_-elderly.md#functional-assessment)을 평가
-  * 선별검사가 정상이어도 병력상 의심이 높거나 고학력·높은 병전 기능 환자에서는 정밀신경심리검사를 고려
-  * 치매조기검진사업과 치매안심센터에서는 [CIST](033_-dementia.md#cist-cognitive-impairment-screening-test)(Cognitive Impairment Screening Test)를 1단계 선별검사로 사용하며, 의료기관에서는 [K-MMSE-2](033_-dementia.md#k-mmse-mini-mental-state-examination)도 활용 중임
-  * CIST와 K-MMSE-2는 MCI 확진 검사가 아니며, 특히 K-MMSE-2는 정상 노화와 MCI의 구분 민감도에 한계가 있음
-  * CIST 또는 K-MMSE-2가 정상 범위이더라도 환자·보호자가 분명한 변화를 호소하거나 병전 기능이 높다면 K-MoCA 또는 정밀신경심리검사(SNSB, CERAD-K)를 고려
+  * CIST·K-MMSE-2 : 치매 선별 중심의 도구
+    * 치매조기검진사업과 치매안심센터에서는 [CIST](033_-dementia.md#cist-cognitive-impairment-screening-test)(Cognitive Impairment Screening Test)를 1단계 선별검사로 사용하며, 의료기관에서는 [K-MMSE-2](033_-dementia.md#k-mmse-mini-mental-state-examination)도 활용 중임
+    * MCI 확진 검사가 아니며, 정상 노화와 MCI의 구분 민감도에 한계가 있음(특히 K-MMSE-2)
+  * K-MoCA : 실행기능·주의력 문항을 포함하여 MCI 선별에 더 민감
+    * CIST 또는 K-MMSE-2가 정상 범위이더라도 환자·보호자가 분명한 변화를 호소하면 시행을 고려
+    * 단일 절단점이 아니라 연령·교육수준별 규준으로 해석 (아래 K-MoCA 참조)
+  * 정밀신경심리검사(SNSB, CERAD-K) : 선별검사가 정상이어도 병력상 의심이 높거나 고학력·높은 병전 기능 환자, 또는 진단이 불확실한 경우에 고려
 * 기본 검사
   * 일차진료의 실용적 기본 항목 : CBC, 전해질, glucose 또는 HbA1c, calcium, 신장·간기능, TSH, Vit B12
     * Vit B12가 경계 범위이고 결핍에 합당한 증상·징후가 있으면 혈청 methylmalonic acid(MMA)를 고려. 신기능 저하는 MMA를 높일 수 있어 검사실 기준·신기능과 함께 해석하며, 빈혈·거대적혈구증이 없다고 B12 결핍을 배제하지 않음 <mark style="color:$info;">\[NICE NG239]</mark>
@@ -261,6 +264,8 @@ flowchart TD
 ***
 
 ## <mark style="background-color:$warning;">Management</mark>
+
+
 
 * 진단명만 전달하지 말고 MCI는 치매와 동일하지 않으며 경과와 원인이 다양하다는 점을 설명
 * 교정하거나 악화를 줄일 수 있는 동반 질환과 약물을 우선 관리
