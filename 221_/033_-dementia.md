@@ -171,7 +171,7 @@
   * 광범위하고 융합된 백질 고신호
   * 크거나 뇌엽·전략적 위치의 뇌내출혈 1개, 또는 뇌내출혈 ≥2개
 * 미세출혈·피질 표재 철침착만으로는 위 영상 요건을 충족하지 않음
-* **확실성**&#x20;
+* **확실성**
   * 임상 요건을 영상이 뒷받침하거나 임상·유전 근거가 함께 있으면 probable
   * 임상 요건은 맞지만 영상·유전 근거를 이용할 수 없으면 possible
 * 병변의 위치·범위와 인지 양상의 관련성을 판단하며, 경미한 영상 변화나 혈관 위험인자만으로 확정하지 않음. AD·DLB 등이 기여하면 혼합 원인과 주된 원인을 명시
@@ -378,11 +378,11 @@
   * 널리 사용되는 선택지이나, 모든 상황에서 우선하는 기본 검사는 아님
   * 초기 인지저하에 대한 민감도가 낮고 천장 효과가 있어, 초기 장애가 의심되면 K-MoCA 등 추가 평가를 고려
   * 검사판에 맞는 연령·학력별 규준을 적용하며 고정 절단점만으로 판정하지 않음
-* **MCI·초기 인지저하 또는&#x20;****집행기능****&#x20;저하 의심 → K-MoCA** (약 10\~15분)
+* **MCI·초기 인지저하 또는 집행기능 저하 의심 → K-MoCA** (약 10\~15분)
   * 여러 인지 영역을 평가하여 초기 인지저하 탐지와 MMSE의 천장 효과 보완에 유용
   * 검사만으로 MCI와 치매를 확정·감별하지 않으며, 일상생활의 독립성에 대한 평가를 함께 시행
   * 낮은 교육수준·문해력이 점수에 영향을 줄 수 있으므로 한국판의 규준과 해석 기준을 적용
-* **치매조기검진사업****·치매안심센터 연계 → CIST**
+* **치매조기검진사업**\*\*·치매안심센터 연계 → CIST\*\*
   * 치매조기검진사업의 표준 1차 선별검사
   * 연령·학력별 판정 결과를 확인하고 K-MMSE 점수나 절단점으로 일대일 환산하지 않음
 * **인지·일상기능을 종합한 중증도 평가 → CDR 또는 GDS**
@@ -461,7 +461,7 @@
 
 * AD 바이오마커 계층 (접근성 순)
 
-<table><thead><tr><th width="76">단계</th><th width="92">검사</th><th width="223">주요 지표</th><th>임상적 역할</th></tr></thead><tbody><tr><td><strong>1단계</strong></td><td>혈액</td><td>p-tau217(또는 %p-tau217), p-tau181, Aβ₄₂/₄₀ 비</td><td>증상 환자의 AD 병리 분류(triage) 또는 확인 검사; 무증상 선별용 아님</td></tr><tr><td><strong>2단계</strong></td><td>CSF</td><td>Aβ₄₂/₄₀ 비, p-tau181/Aβ₄₂ 비, total tau(신경손상 보조 지표)</td><td>AD 병리 확인; 침습적이나 PET 대비 저비용</td></tr><tr><td><strong>3단계</strong></td><td>Amyloid PET</td><td>뇌 아밀로이드 침착 직접 시각화</td><td>AD 병리 확인; 항아밀로이드 치료 적격성 평가</td></tr></tbody></table>
+<table><thead><tr><th width="76">단계</th><th width="121.5238037109375">검사</th><th width="238.238037109375">주요 지표</th><th>임상적 역할</th></tr></thead><tbody><tr><td><strong>1단계</strong></td><td>혈액</td><td>p-tau217(또는 %p-tau217), p-tau181, Aβ₄₂/₄₀ 비</td><td>증상 환자의 AD 병리 분류(triage) 또는 확인 검사; 무증상 선별용 아님</td></tr><tr><td><strong>2단계</strong></td><td>CSF</td><td>Aβ₄₂/₄₀ 비, p-tau181/Aβ₄₂ 비, total tau(신경손상 보조 지표)</td><td>AD 병리 확인; 침습적이나 PET 대비 저비용</td></tr><tr><td><strong>3단계</strong></td><td>Amyloid PET</td><td>뇌 아밀로이드 침착 직접 시각화</td><td>AD 병리 확인; 항아밀로이드 치료 적격성 평가</td></tr></tbody></table>
 
 * 영상 : AD 환자의 뇌에서 증가한 Aβ(amyloid β)와 tau 단백질을 PET으로 촬영
   * 아밀로이드 양성은 AD 병리를 반영하나 DLB, 뇌아밀로이드혈관병증, 인지 정상 고령자에서도 나타날 수 있음
@@ -520,7 +520,7 @@
 
 <table data-search="false"><thead><tr><th width="107">상태</th><th>주요 병력</th><th>진찰 소견</th><th>영상·검사 단서</th><th>비고</th></tr></thead><tbody><tr><td><strong>정상 노화</strong></td><td>처리·회상이 느려질 수 있으나 독립적 기능 유지</td><td>특이 소견 없음</td><td>연령 관련 변화 가능</td><td>진행성 기능 저하가 있으면 정상 노화로 보지 않음</td></tr><tr><td><strong>MCI</strong></td><td>객관적 인지저하가 있으나 독립성은 대체로 유지</td><td>원인에 따라 다양</td><td>원인에 따라 다양</td><td>AD로 인한 MCI인지 평가</td></tr><tr><td><strong>AD</strong></td><td>잠행성·점진적 기억저하가 흔함</td><td>초기에는 정상일 수 있음</td><td>내측 측두엽·두정엽 위축, Aβ·tau 바이오마커</td><td>비전형적 언어·시각형도 있음</td></tr><tr><td><strong>혈관성 인지장애</strong></td><td>혈관 위험, 뇌졸중 병력, 계단식 또는 처리속도·집행기능 저하</td><td>국소신경학적 징후 가능</td><td>경색·출혈·백질질환</td><td>AD와 혼합병리 흔함</td></tr><tr><td><strong>DLB/PDD</strong></td><td>인지 변동, 구체적 환시, RBD, 파킨슨증</td><td>경직·서동·자율신경장애</td><td>DAT 영상, MIBG, PSG가 진단을 지지</td><td>임상적으로 1년 규칙 적용</td></tr><tr><td><strong>FTD</strong></td><td>행동·인격 또는 언어 변화가 선행</td><td>전두엽 해제 징후, 운동신경·추체외로 징후 가능</td><td>전두·전측두엽 위축</td><td>초기 기억·시공간 기능이 상대적으로 보존될 수 있음</td></tr><tr><td><strong>RPD</strong></td><td>수 주~수개월에 빠르게 진행</td><td>원인별 소견; myoclonus 등</td><td>MRI·EEG·CSF 등 긴급 원인평가</td><td>즉시 또는 긴급 전문 평가</td></tr><tr><td><strong>섬망</strong></td><td>급성 발병, 하루 중 변동</td><td>부주의·의식수준 변화</td><td>감염·약물·대사 등 원인 탐색</td><td>치매와 병존 가능</td></tr></tbody></table>
 
-> _<mark style="color:$info;">MCI=mild cognitive impairment, DLB=dementia with Lewy bodies, PDD=Parkinson disease dementia, RBD=REM sleep behavior disorder, FTD=frontotemporal dementia, RPD=rapidly progressive dementia, DAT=dopamine transporter, MIBG=metaiodobenzylguanidine, PSG=polysomnography. Ref. Ferri's Clinical Advisor 2024, Table 2 참고, 저자 재구성</mark>_
+> _<mark style="color:$info;">MCI=mild cognitive impairment, DLB=dementia with Lewy bodies, PDD=Parkinson disease dementia, RBD=REM sleep behavior disorder, FTD=frontotemporal dementia, RPD=rapidly progressive dementia, DAT=dopamine transporter, MIBG=metaiodobenzylguanidine, PSG=polysomnography. Ref. Ferri's Clinical Advisor 2024, Table 2</mark>_
 
 #### <mark style="color:$primary;">Hachinski ischemic score</mark>
 
@@ -636,7 +636,7 @@ flowchart TD
 #### <mark style="color:$primary;">루이소체치매·파킨슨병 치매</mark>
 
 * ChEI(rivastigmine, donepezil)를 인지 변동·환시 개선 목적으로 1차 고려<mark style="background-color:orange;">; rivastigmine은 파킨슨병 치매 적응증으로 허가</mark>
-* <mark style="background-color:orange;">항정신병제 과민성 : haloperidol 투여 금기, 다른 전형적 항정신병제도 회피</mark> (☞ [DLB의 neuroleptic sensitivity](#dementia-with-lewy-bodies))
+* <mark style="background-color:orange;">항정신병제 과민성 : haloperidol 투여 금기, 다른 전형적 항정신병제도 회피</mark> (☞ [DLB의 neuroleptic sensitivity](033_-dementia.md#dementia-with-lewy-bodies))
 
 #### <mark style="color:$primary;">전두측두치매</mark>
 
