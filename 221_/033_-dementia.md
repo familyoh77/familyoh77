@@ -48,7 +48,7 @@
 * 노년기 (Late life) : 사회적 고립(5%), 대기 오염(3%), 미교정 시력 저하(2%)
 
 {% hint style="info" %}
-위에서의괄호 안은 각 요인의 인구기여위험도이며, 14개 요인의 통합 인구기여위험도는 약 45%로 추정됨. 이는 인구 집단 수준의 추정치로, 모든 위험인자를 교정하면 개별 환자의 치매 위험이 실제로 45% 감소한다는 뜻은 아님.\
+<mark style="background-color:red;">괄호 안은</mark> 각 요인의 인구기여위험도이며, 14개 요인의 통합 인구기여위험도는 약 45%로 추정됨. 이는 인구 집단 수준의 추정치로, 모든 위험인자를 교정하면 개별 환자의 치매 위험이 실제로 45% 감소한다는 뜻은 아님.\
 생애주기 구분은 근거가 가장 강한 시기를 나타낼 뿐 다른 시기의 관리가 무의미하다는 뜻은 아니며, 추정치는 관찰 연구에 근거하므로 개별 환자의 치매 예방을 보장하지 않음.
 {% endhint %}
 
@@ -69,6 +69,7 @@
 
 * 발생 연령 : 고령(대부분 ＞65세)
 * 잠행성 시작, 점진적 진행; 의식 저하는 없음
+  * <mark style="background-color:red;">갑작스러운 발병, 초기의 국소 신경학적 징후(편마비, 감각·시야 장애), 경련, 보행 장애는 AD보다 다른 원인을 시사함</mark>
 * 기대 여명 : 진단 후 3\~11년
   * 주요 사망 원인 : 탈수, 영양실조, 감염
 
@@ -132,10 +133,11 @@
   * 환자·정보제공자 병력, 객관적 인지평가, 기능 평가, 신경학적 진찰, 단계별 검사를 통합하여 진단하고, 결과를 환자·보호자에게 설명·상담
 * 바이오마커 결과의 해석과 항아밀로이드 치료 적격성 판단에는 아래 진단 체계의 차이를 알아야 함
 
-<table><thead><tr><th width="150">체계</th><th width="120">성격</th><th>진료에서 알아 둘 점</th></tr></thead><tbody><tr><td><strong>NIA-AA 2011</strong></td><td>임상 기준</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/21514249/">MCI due to AD</a> 와 <a href="https://pubmed.ncbi.nlm.nih.gov/21514250/">Dementia due to AD</a>를 핵심 임상 기준으로 진단; 바이오마커는 AD 병리의 확실성을 높이는 보조 수단</td></tr><tr><td><a href="https://www.alz.org/research/for_researchers/diagnostic-criteria-guidelines"><strong>2024 Alzheimer's Association</strong></a></td><td>생물학적 정의</td><td>핵심(Core 1) 바이오마커(아밀로이드 PET, CSF, 성능이 검증된 혈액 p-tau217 등)가 양성이면 AD로 정의; 임상 병기(0~6단계)와 생물학적 병기(A~D단계)를 따로 매김</td></tr><tr><td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12010406/"><strong>IWG 2024</strong></a></td><td>임상-생물학적 정의</td><td>증상과 바이오마커가 함께 있어야 AD로 진단; 증상 없는 바이오마커 양성자는 '위험 상태(at risk)'</td></tr></tbody></table>
+<table><thead><tr><th width="150">체계</th><th width="120">성격</th><th>진료에서 알아 둘 점</th></tr></thead><tbody><tr><td><strong>NIA-AA 2011</strong></td><td>임상 기준</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/21514249/">MCI due to AD</a><mark style="background-color:red;">와</mark> <a href="https://pubmed.ncbi.nlm.nih.gov/21514250/">Dementia due to AD</a>를 핵심 임상 기준으로 진단; 바이오마커는 AD 병리의 확실성을 높이는 보조 수단</td></tr><tr><td><a href="https://www.alz.org/research/for_researchers/diagnostic-criteria-guidelines"><strong>2024 Alzheimer's Association</strong></a></td><td>생물학적 정의</td><td>핵심(Core 1) 바이오마커(아밀로이드 PET, CSF, 성능이 검증된 혈액 p-tau217 등)가 양성이면 AD로 정의; 임상 병기(0~6단계)와 생물학적 병기(A~D단계)를 따로 매김</td></tr><tr><td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12010406/"><strong>IWG 2024</strong></a></td><td>임상-생물학적 정의</td><td>증상과 바이오마커가 함께 있어야 AD로 진단; 증상 없는 바이오마커 양성자는 '위험 상태(at risk)'</td></tr></tbody></table>
 
 * 어느 체계에서도 바이오마커 양성은 임상적 치매와 동의어가 아니며, 무증상 일반인에게 일률적으로 검사하거나 혈액검사 하나만으로 AD를 진단·치료하지 않음
 * 혼합 병리가 흔하므로 바이오마커 양성만으로 치매의 원인을 AD 하나로 확정하지 않음
+* <mark style="background-color:red;">NINCDS-ADRDA 기준(1984년)은 과거의 임상 진단 기준으로, 현재는 NIA-AA 2011 이후 기준으로 대체됨</mark>
 
 ### <mark style="color:orange;">혈관성 치매(Vascular dementia)</mark>
 
@@ -167,7 +169,7 @@
 * DLB와 파킨슨병 치매의 1년 규칙은 임상적 명명 규칙이며, 서로 완전히 다른 병태생리라는 의미는 아님
 
 {% hint style="danger" %}
-**DLB의 neuroleptic sensitivity** ; 항정신병제에 대한 심한 과민반응은 DLB의 지지 임상 특징으로, 급격하고 심한 파킨슨증 악화, 의식저하, 자율신경 불안정, 신경이완제 악성증후군 및 사망을 초래할 수 있음. Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여 금기이며, 다른 전형적 항정신병제도 회피
+**DLB의 neuroleptic sensitivity** <mark style="background-color:red;">:</mark> 항정신병제에 대한 심한 과민반응은 DLB의 지지 임상 특징으로, 급격하고 심한 파킨슨증 악화, 의식저하, 자율신경 불안정, 신경이완제 악성증후군 및 사망을 초래할 수 있음. Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여 금기이며, 다른 전형적 항정신병제도 회피
 {% endhint %}
 
 ### <mark style="color:orange;">전두측두치매(Frontotemporal dementia; FTD)</mark>
@@ -244,7 +246,7 @@
 
 #### <mark style="color:$primary;">Mini-Cog test</mark>
 
-* 장점 : 약 3분 내 시행 가능하며 기억과 시공간·집행 기능을 함께 선별
+* 장점 : <mark style="background-color:red;">약 2\~4분</mark> 내 시행 가능하며 기억과 시공간·집행 기능을 함께 선별
 * 문맹, 시력 저하, 운동 장애가 있는 경우 시계 그리기 점수가 실제 인지 기능보다 낮을 수 있음
 * 선별검사일 뿐 치매 확진검사가 아니며, 양성 또는 임상 의심이 지속되면 정보제공자 면담, 기능 평가와 정밀 인지평가를 시행
 * [검사 내용](https://mini-cog.com/wp-content/uploads/2022/09/KOREAN-Mini-Cog.pdf)
@@ -328,6 +330,8 @@
 
 * 치매의 원인 감별, 치매 상태 평가, 치매로 인한 영양 상태 저하 감별 목적
 
+#### <mark style="color:$primary;background-color:red;">혈액·기타 검사</mark>
+
 ##### <mark style="color:cyan;">기본 검사 (Tier 1, 인지 검사 패널)</mark>
 
 * 거의 모든 환자에서 시행
@@ -358,7 +362,7 @@
 * 원칙 : 인지·행동 증상의 원인 평가를 위해 영상검사를 시행
   * 다음 경우는 지체 없이 시행하고 전문의 평가를 병행
     * 비전형적 임상 양상
-    * 급속 진행하는 인지 저하(수주\~수개월 이내)
+    * 급속 진행하는 인지 저하(<mark style="background-color:red;">수 주</mark>\~수개월 이내)
     * 국소 신경학적 징후
     * 65세 미만 발병
     * 낙상·두부 외상 병력 또는 항응고제 복용
@@ -382,13 +386,14 @@
   * 엽성(lobar) 미세출혈·표재성 철침착은 뇌아밀로이드혈관병증을, 심부 미세출혈은 고혈압성 소혈관질환을 시사
   * 항응고제 사용 판단과 항아밀로이드 치료 적격성·ARIA 위험 평가에 영향
 
-#### <mark style="color:$primary;">AD 바이오마커</mark>
+#### <mark style="color:$primary;">AD 바이오마커</mark> <a href="#a-d-1" id="a-d-1"></a>
 
 * AD 바이오마커 계층 (접근성 순)
 
-<table><thead><tr><th width="76">단계</th><th width="92">검사</th><th width="223">주요 지표</th><th>임상적 역할</th></tr></thead><tbody><tr><td><strong>1단계</strong></td><td>혈액*</td><td>p-tau217(또는 %p-tau217), p-tau181, Aβ₄₂/₄₀ 비</td><td>증상 환자의 AD 병리 분류(triage) 또는 확인 검사; 무증상 선별용 아님</td></tr><tr><td><strong>2단계</strong></td><td>CSF</td><td>Aβ₄₂/₄₀ 비, p-tau181/Aβ₄₂ 비, total tau(신경손상 보조 지표)</td><td>AD 병리 확인; 침습적이나 PET 대비 저비용</td></tr><tr><td><strong>3단계</strong></td><td>Amyloid PET</td><td>뇌 아밀로이드 침착 직접 시각화</td><td>AD 병리 확인; 항아밀로이드 치료 적격성 평가</td></tr></tbody></table>
+<table><thead><tr><th width="76">단계</th><th width="92">검사</th><th width="223">주요 지표</th><th>임상적 역할</th></tr></thead><tbody><tr><td><strong>1단계</strong></td><td>혈액</td><td>p-tau217(또는 %p-tau217), p-tau181, Aβ₄₂/₄₀ 비</td><td>증상 환자의 AD 병리 분류(triage) 또는 확인 검사; 무증상 선별용 아님</td></tr><tr><td><strong>2단계</strong></td><td>CSF</td><td>Aβ₄₂/₄₀ 비, p-tau181/Aβ₄₂ 비, total tau(신경손상 보조 지표)</td><td>AD 병리 확인; 침습적이나 PET 대비 저비용</td></tr><tr><td><strong>3단계</strong></td><td>Amyloid PET</td><td>뇌 아밀로이드 침착 직접 시각화</td><td>AD 병리 확인; 항아밀로이드 치료 적격성 평가</td></tr></tbody></table>
 
 * 영상 : AD 환자의 뇌에서 증가한 Aβ(amyloid β)와 tau 단백질을 PET으로 촬영
+  * <mark style="background-color:red;">아밀로이드 양성은 AD 병리를 반영하나 DLB, 뇌아밀로이드혈관병증, 인지 정상 고령자에서도 나타날 수 있음</mark>
 * 뇌척수액 : 뇌에 amyloid plaque가 침착되면 CSF Aβ₄₂(또는 Aβ₄₂/₄₀ 비)가 감소하고, tau 병리와 신경세포 손상이 진행하면 CSF p-tau와 total tau가 증가함
 * 혈액 : 임상 활용이 확대 중이나 검사법별 성능·절단점과 적용 대상이 다름
   * FDA 허가 검사(2026년 9월 기준 4종) : Lumipulse G pTau217/β-amyloid 1-42 plasma ratio, Elecsys pTau181(일차진료 배제 보조), PrecivityAD2(≥40세), Elecsys pTau217(포함·배제 평가)
@@ -460,6 +465,43 @@
 ***
 
 ```mermaid
+flowchart TD
+    A["인지·일상기능 변화"] --> B["Red Flags의 즉각 조치 항목에 해당?"]
+    B -- "예" --> C["섬망·뇌졸중 등 즉각 평가"]
+    B -- "아니요" --> B2["Red Flags의 당일~수일 내 평가 항목에 해당?"]
+    B2 -- "예" --> C2["RPD·만성 경막하혈종 등 신속 평가·전문 의뢰"]
+    B2 -- "아니요" --> D["환자·보호자 병력·인지검사·IADL 평가"]
+    D --> E["기분·수면·약물·감각·혈액검사·뇌영상 평가"]
+    E --> F["인지 저하와 독립성 상태?"]
+    F -- "객관적 저하 없음·독립 유지" --> S["<u>SCD·정상 범위</u><br/>• 위험인자 관리·추적"]
+    F -- "객관적 저하·독립 유지" --> M["<u>MCI</u><br/>• 원인 관리·6~12개월 추적<br/>• AD 의심 시 항체 적격성 의뢰"]
+    F -- "인지 저하로 독립성 상실" --> T["<u>치매</u><br/>• 원인·병기·혼합 병리 평가"]
+    T --> Q["주된 원인?"]
+    Q -- "알츠하이머병" --> AD["<u>ChEI·memantine 선택</u><br/>• 경증 치매는 항체 적격성 의뢰"]
+    Q -- "혈관성" --> V["혈관 위험 관리·혼합 AD 여부 확인"]
+    Q -- "DLB·PDD" --> L["<u>ChEI 고려</u><br/>• 항정신병제 과민성 주의"]
+    Q -- "FTD" --> FT["<u>증상별 관리</u><br/>• ChEI·memantine 회피"]
+    Q -- "정상압수두증·경막하혈종 등" --> R["<u>원인 치료</u><br/>• 전문 의뢰"]
+    AD --> U["<u>3~6개월 추적</u><br/>• 안전·보호자·지역 지원"]
+    V --> U
+    L --> U
+    FT --> U
+    R --> U
+
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    class A start
+    class B,B2,F,Q decision
+    class C emergency
+    class C2 caution
+    class D,E,U plain
+    class S,M,T diagnosis
+    class AD,V,L,FT,R care
 ```
 
 <p align="center"><strong>치매 진단 및 치료 결정 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : DETeCD-ADRD 2025; NICE NG97 2018; 레켐비 품목허가정보)</mark></em></p>
