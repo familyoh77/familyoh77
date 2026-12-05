@@ -30,7 +30,7 @@
   * 혈관성 병리, 루이소체, LATE(Limbic-predominant Age-related TDP-43 encephalopathy) 등 다른 병리와 흔히 혼합되어, 한 지역사회 부검 연구에서는 치매 환자 중 AD 병리만 단독으로 있는 경우가 약 30%에 그침 <mark style="color:$info;">\[Neurology 2007]</mark>
     * 평가하는 병리 범위를 넓힌 다른 코호트에서는 임상적 probable AD의 95% 이상에서 둘 이상의 병리가 확인됨 <mark style="color:$info;">\[Acta Neuropathol 2017]</mark>
   * 혼합 병리는 진행 속도와 치료 반응에 영향을 주므로, AD로 진단한 환자에서도 혈관 위험인자 관리를 병행
-* 혈관성 치매 : 뇌혈관질환에 의한 허혈·출혈 → 신경세포와 백질 연결의 손상
+* <mark style="background-color:red;">혈관성 인지장애</mark> : 뇌혈관질환에 의한 허혈·출혈 → 신경세포와 백질 연결의 손상
   * 퇴행성 질환이 아니라 혈관 손상의 결과이므로, 손상 부위와 양에 따라 갑자기 또는 계단식으로 나타나고 추가 혈관 손상 예방이 진행 억제의 핵심
   * 소혈관질환(세동맥경화, 열공경색, 백질 고신호, 미세출혈)이 가장 흔한 기전이며, 대혈관 경색·색전, 전략적 부위 경색, 뇌출혈도 원인이 됨
   * 오래 지속된 고혈압, 당뇨병, 뇌졸중 병력 환자에서 흔함. AD와 병발 가능
@@ -71,7 +71,7 @@
 ### <mark style="color:orange;">주요 신경인지장애의 공통 진단 기준</mark>
 
 * DSM-5-TR의 A\~D를 모두 충족 <mark style="color:$info;">\[DSM-5-TR]</mark>
-* **A. 객관적인 인지 저하** : 다음 6개 영역 중 1개이상에서 이전 수준보다 상당한 저하가 있으며, 본인·정보제공자·임상의의 우려와 표준화 신경심리검사 또는 다른 정량적 임상 평가로 확인된 손상에 근거
+* **A. 객관적인 인지 저하** : 다음 6개 영역 중 <mark style="background-color:red;">1개 이상</mark>에서 이전 수준보다 상당한 저하가 있으며, 본인·정보제공자·임상의의 우려와 표준화 신경심리검사 또는 다른 정량적 임상 평가로 확인된 손상에 근거
   1. 복합 주의력(complex attention) : 다중 작업, 집중력 유지, 암산 능력 저하
   2. 집행기능(executive function) : 계획 수립, 의사 결정, 오류 수정, 정신적 유연성 저하
   3. 학습·기억(learning & memory) : 같은 말 반복, 최근 정보 회상 곤란, 반복적인 상기 필요
@@ -133,10 +133,11 @@
 
 * A. 위 주요 신경인지장애의 공통 기준을 충족
 * B. 잠행성 발병과 점진적인 진행이 있으며, 주요 신경인지장애에서는 ≥2개 인지 영역의 장애가 필요
-* C. Probable AD : 원인성 AD 유전자 변이의 증거가 있거나, 다음 두 조건을 모두 충족
-  * 학습·기억과 최소 하나의 다른 인지 영역에서 분명한 저하
-  * 장기간의 뚜렷한 정체기 없이 꾸준하고 점진적인 인지 저하
-* Probable 요건을 충족하지 않으면 possible AD로 분류하되, A·B·D는 충족해야 함
+* C. <mark style="background-color:red;">확실성 분류</mark>
+  * Probable AD : 원인성 AD 유전자 변이의 증거가 있거나, 다음 두 조건을 모두 충족
+    * 학습·기억과 최소 하나의 다른 인지 영역에서 분명한 저하
+    * 장기간의 뚜렷한 정체기 없이 꾸준하고 점진적인 인지 저하
+  * <mark style="background-color:red;">Possible AD : probable 요건을 충족하지 않는 경우로, A·B·D는 충족해야 함</mark>
 * D. 이 장애는 뇌혈관 질환, 다른 신경퇴행성 질환, substance의 영향, 또는 다른 정신/신경/전신 질환으로 더 잘 설명되지 않음
 * 2024년 9월 개정에서 probable AD의 C 기준에 있던 혼합 원인 배제 조건은 삭제되었으며, NIA-AA 2011의 probable·possible 분류와 동일시하지 않음 <mark style="color:$info;">\[DSM-5-TR 2024 개정]</mark>
 
@@ -176,7 +177,6 @@
 
 * 파킨슨 운동 증상이 시작되기 전 또는 1년 이내에 치매 발생 (파킨슨병 치매와의 감별 기준)
 * Lewy body : 뇌간, 변연계, 전뇌 및 신피질에 α-synuclein 및 ubiquitin을 함유하는 intraneuronal inclusion
-* 주의력 및 executive 기능 결함이 서서히 진행
 * ChEI는 DLB·PDD에서 인지 변동·환시 개선 근거가 있어 1차로 고려
   * <mark style="background-color:red;">rivastigmine은 파킨슨병 치매에 허가되어 있으며, DLB에는 허가 외 사용</mark>
 * DLB와 파킨슨병 치매의 1년 규칙은 임상적 명명 규칙이며, 서로 완전히 다른 병태생리라는 의미는 아님
@@ -212,7 +212,7 @@
 
 * 전두엽 및 측두엽에 주로 영향을 미치는 일차적인 신경 퇴행성 질환 그룹; 유전 경향 있음
 * 점진적 발병 및 악화
-* 조기에 현저한 성격 및 행동 변화(예: executive 기능 장애, <mark style="background-color:red;">무감동</mark>, social cognition 악화, 반복적 행동 및 식이 변화), 언어 결함(paraphasias, anomia, 유창성 감소)
+* 조기에 현저한 성격 및 행동 변화(예: <mark style="background-color:red;">집행기능 장애</mark>, <mark style="background-color:red;">무감동</mark>, <mark style="background-color:red;">사회 인지 저하</mark>, 반복적 행동 및 식이 변화), 언어 결함(paraphasias, anomia, 유창성 감소)
 * Progressive supranuclear palsy, corticobasal syndrome, amyotrophic lateral sclerosis와 임상·병리학적으로 중첩될 수 있음
 * 초기에는 기억·시공간 기능이 상대적으로 보존될 수 있으나, 기억장애가 있다고 bvFTD를 배제하지 않음
 * tau 또는 TDP-43 단백병증이 주된 기전(AD와는 다른 기전)
@@ -240,7 +240,7 @@
 * 뇌졸중·종양 등 다른 원인이나 정신질환으로 더 잘 설명되지 않아야 하며, 초기의 현저한 일화·시각 기억장애, 시지각장애 또는 행동장애가 주된 양상이면 PPA 진단을 재검토
 * 공통 요건을 확인한 뒤 다음 언어 특징으로 아형을 분류
 
-<table><thead><tr><th width="160">아형</th><th>핵심 특징</th><th>추가 요건</th></tr></thead><tbody><tr><td>비유창성/비문법형</td><td>비문법적 언어 산출 또는 말실행증에 의한 힘들고 끊기는 발화 중 ≥1개</td><td>복잡한 문장 이해 저하, 단일 단어 이해 보존, 사물 지식 보존 중 ≥2개</td></tr><tr><td>의미형</td><td>이름대기 저하와 단일 단어 이해 저하가 모두 있음</td><td>사물 지식 저하, 표면 난독·난서, 따라 말하기 보존, 문법·운동성 발화 보존 중 ≥3개</td></tr><tr><td>로고페닉형</td><td>자발화·이름대기에서 단어 인출 저하와 구·문장 따라 말하기 저하가 모두 있음</td><td>음운 오류, 단어 이해·사물 지식 보존, 운동성 발화 보존, 뚜렷한 비문법성 부재 중 ≥3개</td></tr></tbody></table>
+<table><thead><tr><th width="160">아형</th><th>핵심 특징</th><th>추가 요건</th></tr></thead><tbody><tr><td><strong><mark style="background-color:red;">비유창성/비문법형</mark></strong></td><td>비문법적 언어 산출 또는 말실행증에 의한 힘들고 끊기는 발화 중 ≥1개</td><td>복잡한 문장 이해 저하, 단일 단어 이해 보존, 사물 지식 보존 중 ≥2개</td></tr><tr><td><strong><mark style="background-color:red;">의미형</mark></strong></td><td>이름대기 저하와 단일 단어 이해 저하가 모두 있음</td><td>사물 지식 저하, 표면 난독·난서, 따라 말하기 보존, 문법·운동성 발화 보존 중 ≥3개</td></tr><tr><td><strong><mark style="background-color:red;">로고페닉형</mark></strong></td><td>자발화·이름대기에서 단어 인출 저하와 구·문장 따라 말하기 저하가 모두 있음</td><td>음운 오류, 단어 이해·사물 지식 보존, 운동성 발화 보존, 뚜렷한 비문법성 부재 중 ≥3개</td></tr></tbody></table>
 
 * 임상 분류와 원인 병리는 일대일로 대응하지 않으며, 로고페닉형은 흔히 AD 병리와 관련됨. 언어·신경심리검사와 영상 등을 종합하여 전문평가
 
@@ -325,7 +325,7 @@
 #### <mark style="color:$primary;">K-MMSE</mark> <mark style="color:$primary;">(Mini-Mental State Examination)</mark> <a href="#k-mmse-mini-mental-state-examination" id="k-mmse-mini-mental-state-examination"></a>
 
 * 점수 구성 : 시간 지남력 5점, 장소 지남력 5점, 기억 등록 3점, 기억 회상 3점, 주의 집중 및 계산 능력 5점, 언어 능력 8점, 시각 구성 1점(총 30점) <mark style="color:$info;">\[대한신경과학회지 1997]</mark> (검사 문항은 [원 논문의 부록1](https://www.jkna.org/upload/pdf/9702006.pdf) 참조)
-* 국내에는 K-MMSE(1997)와 MMSE-2 한국판인 K-MMSE\~2(2020)가 함께 쓰이며, 판본마다 규준이 다르므로 사용한 판본의 기준을 적용하고 두 판본의 점수·절단점을 그대로 교환하여 적용하지 않음 <mark style="color:$info;">\[Dement Neurocogn Disord 2024]</mark>
+* <mark style="background-color:red;">K-MMSE(1997)와 K-MMSE\~2(2020)는 일부 문항과 규준이 다름. K-MMSE와 K-MMSE\~2:SV의 심리측정적 동등성이 보고되었으나, 임상 판정에는 사용한 판본의 규준·해석 기준을 적용함</mark> <mark style="color:$info;">\[Dement Neurocogn Disord 2024]</mark>
 * 총점만으로 정상·치매 또는 중증도를 확정하지 않으며, 검사판에 맞는 연령·교육수준별 국내 규준과 환자의 기저 기능을 적용하여 해석
 * 경증 치매에 민감하지 않고 언어·운동·시각 장애, 연령, 교육수준에 영향을 받으며 천장 효과로 초기 AD 및 전두측두치매의 변별력이 낮음
 * 초기 치매가 의심되나 MMSE 점수가 높게 나오는 경우, K-MoCA를 병행하여 <mark style="background-color:red;">집행기능</mark>과 시공간 능력을 재평가할 것 (☞ [경도인지장애](032_-mild-cognitive-impairment.md#k-moca))
@@ -358,7 +358,7 @@
 * 검사 구성 : 지남력, 기억력, 주의력, 언어기능, 시공간 기능, 집행기능으로 총 13문항, 30점 만점이며 검사 시간은 약 5\~10분 소요
 * 시행 방식 : 검사자와 대상자의 1:1 문답 및 지필문항으로 시행하며, 인지저하 의심 여부 판단을 위한 연령·학력별 규준을 제공
 * 사용 제한 : 저작권자 : 보건복지부, 검사지 사용 전 국가치매교육 홈페이지([edu.nid.or.kr](https://edu.nid.or.kr))에서 치매선별검사 수행교육(CIST)을 이수해야 함
-* K-MMSE와의 관계 : CIST와 K-MMSE-2 총점 간 높은 상관관계가 보고됨
+* K-MMSE와의 관계 : CIST와 <mark style="background-color:red;">K-MMSE\~2</mark> 총점 간 높은 상관관계가 보고됨
   * CIST는 총 30점이라도 연령·학력별 규준에 따라 인지저하 의심 여부를 판정하므로 K-MMSE 점수나 절단점으로 일대일 환산하지 않음
 
 #### <mark style="color:$primary;">일차진료에서 인지 기능 검사 선택</mark>
@@ -444,7 +444,7 @@
   * AD : 내측 측두엽(해마·내후각피질) 위축이 특징적이며, 판독 시 시각 평가 척도(MTA scale)로 정도를 확인할 수 있음
     * LATE·해마경화증에서도 나타나 AD에 특이적이지 않고, 전반적 뇌위축은 비특이적
     * 65세 미만 발병 AD에서는 해마보다 두정엽·후대상피질 위축이 두드러질 수 있음
-  * 혈관성 치매 : 다발성 경색, 전략적 부위 경색, 열공경색, 광범위한 백질 고신호
+  * <mark style="background-color:red;">혈관성 인지장애</mark> : 다발성 경색, 전략적 부위 경색, 열공경색, 광범위한 백질 고신호
   * 루이소체치매 : 내측 측두엽이 비교적 보존되는 경향
   * 전두측두치매 : 전두엽·전측두엽 위축(흔히 비대칭)
   * 정상압수두증 : 뇌위축에 비해 불균형하게 큰 뇌실 확장
@@ -579,7 +579,7 @@
 * 명백한 호전이 없어도 악화를 지연시키고 있을 수 있으므로 6\~8주 무호전만으로 자동 중단하지 않음
 * 중대한 부작용, 순응 불가, 치료 목표와 불일치, 충분한 치료 후 의미 있는 이득이 없다고 공동 판단한 경우 점진 감량하며, 중단 후 악화하면 재시작 고려
 
-#### <mark style="color:$primary;">혈관성 치매</mark>
+#### <mark style="color:$primary;background-color:red;">혈관성 인지장애</mark>
 
 * 혈압·당뇨병·지질·심방세동·흡연 등 추가 뇌혈관 손상 위험을 관리
 * <mark style="background-color:red;">항혈소판제는 허혈성 뇌졸중·TIA 등 별도 적응증에 따라 사용하며, MRI의 백질고신호·무증상 열공만을 근거로 일률적으로 시작하지 않음</mark>
@@ -767,8 +767,10 @@
 * F00\* 알츠하이머병에서의 치매 Dementia in Alzheimer disease (G30†와 함께 코딩)
 * F01 혈관성 치매 Vascular dementia
 * F02\* 달리 분류된 기타 질환에서의 치매 Dementia in other diseases classified elsewhere
+* <mark style="background-color:red;">F02.3\* 파킨슨병에서의 치매 Dementia in Parkinson disease (G20†와 함께 코딩)</mark>
 * F03 상세불명의 치매 Unspecified dementia
 * F05.1 치매에 병발된 섬망 Delirium superimposed on dementia
+* <mark style="background-color:red;">G20† 파킨슨병 Parkinson disease (F02.3\*와 함께 코딩)</mark>
 * G30† 알츠하이머병 Alzheimer disease
 * G31.00† 행동변이전두측두치매 Behavioral variant frontotemporal dementia (F02.0\*와 함께 코딩)
 * G31.82† 루이소체치매 Dementia with Lewy bodies (F02.8\*와 함께 코딩)
@@ -912,6 +914,9 @@ _<mark style="color:$info;">✽ 원인질환과 치매 발현을 함께 표시�
 * [Atri A, et al. Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for primary care. Alzheimers Dement. 2025;21(6):e14333.](https://doi.org/10.1002/alz.14333) - 일차의료의 인지·기능 평가, 원인 감별과 의뢰; 2024년 온라인 공개, 2025년 정식 출판
 * \[DETeCD-ADRD 검사도구 2025] [Atri A, et al. The Alzheimer's Association clinical practice guideline for the diagnostic evaluation, testing, counseling, and disclosure of suspected Alzheimer's disease and related disorders (DETeCD-ADRD): Validated clinical assessment instruments. Alzheimers Dement. 2025;21(1):e14335.](https://doi.org/10.1002/alz.14335) - Table 4·5의 인지검사별 소요 시간·특성과 CDR 등 인지·기능 평가도구; 2024년 온라인 공개, 2025년 정식 출판
 * \[SIGN 168] [Burton JK, Soiza RL, Quinn TJ, on behalf of the SIGN 168 guideline development group. Guideline summary: assessment, diagnosis, care and support for people with dementia and their carers \[Scottish Intercollegiate Guidelines Network SIGN Guideline 168\]. Age Ageing. 2024;53(7):afae147.](https://doi.org/10.1093/ageing/afae147) - SIGN 168(2023)의 검사 선택 원칙과 시간·문해력·시행 여건에 따른 검사도구 구분
+* <mark style="background-color:red;">\[대한신경과학회지 1997]</mark> [<mark style="background-color:red;">강연욱 등. 치매환자들을 대상으로 한 K-MMSE의 타당도 연구. 대한신경과학회지. 1997;15(2):300-308.</mark>](https://www.jkna.org/upload/pdf/9702006.pdf) <mark style="background-color:red;">- K-MMSE의 문항 구성과 치매 환자 대상 타당도</mark>
+* <mark style="background-color:red;">강연욱 등. 한국판 간이정신상태검사 2판(K-MMSE\~2). 서울: 학지사; 2020. - K-MMSE\~2 간이판·표준판·확장판의 표준화와 규준(사용자지침서)</mark>
+* <mark style="background-color:red;">\[Dement Neurocogn Disord 2024]</mark> [<mark style="background-color:red;">Kim J, et al. A Comparison of Item Characteristics and Test Information Between the K-MMSE\~2:SV and K-MMSE. Dement Neurocogn Disord. 2024;23(3):117-126.</mark>](https://doi.org/10.12779/dnd.2024.23.3.117) <mark style="background-color:red;">- K-MMSE와 K-MMSE\~2:SV의 문항 특성·검사 정보량 비교와 심리측정적 동등성</mark>
 * <mark style="background-color:red;">\[DETeCD-ADRD 2025]</mark> [Dickerson BC, et al. The Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for specialty care. Alzheimers Dement. 2025;21(1):e14337.](https://doi.org/10.1002/alz.14337) - 전문의 단계의 진단 검사·상담과 바이오마커 적용 범위
 * [Jack CR Jr, et al. Revised criteria for diagnosis and staging of Alzheimer's disease: Alzheimer's Association Workgroup. Alzheimers Dement. 2024;20(8):5143-5169.](https://doi.org/10.1002/alz.13859) - 생물학적 진단·병기 기준; 임상 적용 대상과 IWG 견해의 차이 확인
 * [Dubois B, et al. Alzheimer Disease as a Clinical-Biological Construct - An International Working Group Recommendation. JAMA Neurol. 2024;81(12):1304-1311.](https://doi.org/10.1001/jamaneurol.2024.3770) - 임상 증상과 바이오마커를 함께 해석하는 IWG 견해; 무증상자 진단에 관한 논쟁
