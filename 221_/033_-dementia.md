@@ -132,7 +132,7 @@
   * 환자·정보제공자 병력, 객관적 인지평가, 기능 평가, 신경학적 진찰, 단계별 검사를 통합하여 진단하고, 결과를 환자·보호자에게 설명·상담
 * 바이오마커 결과의 해석과 항아밀로이드 치료 적격성 판단에는 아래 진단 체계의 차이를 알아야 함
 
-<table><thead><tr><th width="150">체계</th><th width="120">성격</th><th>진료에서 알아 둘 점</th></tr></thead><tbody><tr><td><strong>NIA-AA 2011</strong></td><td>임상 기준</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/21514249/">MCI due to AD</a> 와  <a href="https://pubmed.ncbi.nlm.nih.gov/21514250/">Dementia due to AD</a>를 핵심 임상 기준으로 진단; 바이오마커는 AD 병리의 확실성을 높이는 보조 수단</td></tr><tr><td><a href="https://www.alz.org/research/for_researchers/diagnostic-criteria-guidelines"><strong>2024 Alzheimer's Association</strong></a> </td><td>생물학적 정의</td><td>핵심(Core 1) 바이오마커(아밀로이드 PET, CSF, 성능이 검증된 혈액 p-tau217 등)가 양성이면 AD로 정의; 임상 병기(0~6단계)와 생물학적 병기(A~D단계)를 따로 매김</td></tr><tr><td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12010406/"><strong>IWG 2024</strong></a> </td><td>임상-생물학적 정의</td><td>증상과 바이오마커가 함께 있어야 AD로 진단; 증상 없는 바이오마커 양성자는 '위험 상태(at risk)'</td></tr></tbody></table>
+<table><thead><tr><th width="150">체계</th><th width="120">성격</th><th>진료에서 알아 둘 점</th></tr></thead><tbody><tr><td><strong>NIA-AA 2011</strong></td><td>임상 기준</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/21514249/">MCI due to AD</a> 와 <a href="https://pubmed.ncbi.nlm.nih.gov/21514250/">Dementia due to AD</a>를 핵심 임상 기준으로 진단; 바이오마커는 AD 병리의 확실성을 높이는 보조 수단</td></tr><tr><td><a href="https://www.alz.org/research/for_researchers/diagnostic-criteria-guidelines"><strong>2024 Alzheimer's Association</strong></a></td><td>생물학적 정의</td><td>핵심(Core 1) 바이오마커(아밀로이드 PET, CSF, 성능이 검증된 혈액 p-tau217 등)가 양성이면 AD로 정의; 임상 병기(0~6단계)와 생물학적 병기(A~D단계)를 따로 매김</td></tr><tr><td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12010406/"><strong>IWG 2024</strong></a></td><td>임상-생물학적 정의</td><td>증상과 바이오마커가 함께 있어야 AD로 진단; 증상 없는 바이오마커 양성자는 '위험 상태(at risk)'</td></tr></tbody></table>
 
 * 어느 체계에서도 바이오마커 양성은 임상적 치매와 동의어가 아니며, 무증상 일반인에게 일률적으로 검사하거나 혈액검사 하나만으로 AD를 진단·치료하지 않음
 * 혼합 병리가 흔하므로 바이오마커 양성만으로 치매의 원인을 AD 하나로 확정하지 않음
@@ -297,7 +297,6 @@
 
 * 검사 목적, 가용 시간, 교육·문해력, 언어·감각·운동 기능 및 검사자의 시행 여건을 고려하여 선택
 * 아래는 주요 지침과 검사별 특성을 바탕으로 저자가 정리한 실무 안내임. 모든 검사를 순서대로 시행하는 프로토콜은 아님 <mark style="color:$info;">\[DETeCD-ADRD 검사도구 2025; SIGN 168]</mark>
-
 * **짧은 시간의 인지 선별 → Mini-Cog (약 2\~4분)**
   * 인지저하 의심 여부를 신속히 선별하며, MCI보다 치매 탐지에 적합
   * 정상 결과만으로 MCI·초기 인지저하를 배제하지 않음
@@ -316,17 +315,14 @@
 * **인지·일상기능을 종합한 중증도 평가 → CDR 또는 GDS**
   * 인지 선별과 구분하여 치매 단계 평가와 경과 추적에 활용
   * CDR은 환자·정보제공자 면담을 바탕으로 인지 저하와 일상기능 영향을 종합하며, 상대적으로 시간이 많이 소요됨
-
+* **가정·대기실 자가 모니터링**
+  * 중앙치매센터-지원-[치매위험체크](https://www.nid.or.kr/riskcheck/riskcheck_step02.aspx)(KDSQ)(15문항) 또는 [치매체크앱](https://www.nid.or.kr/support/hi_list_1.aspx)
+  * 진료 전 대기실에서 미리 작성하게 하여 면담 효율화 가능
+  * 결과 이상 시 치매안심센터(치매상담콜센터 1899-9988) 연계
+  * 국가치매검진사업은 선별검사(CIST) → 진단검사(신경심리검사) → 감별검사(영상·혈액검사) 단계로 연계
 * 공통 원칙 : 검사 점수를 병력, 정보제공자 면담 및 일상기능 평가와 함께 해석
   * 검사 결과가 정상이어도 환자·보호자가 보고하는 변화와 불일치하거나 임상적 의심이 지속되면 정밀 신경심리평가 또는 전문의 평가를 고려
   * 언어·교육·감각·운동 문제로 검사 수행이 제한되면 이를 인지저하로 단정하지 않고, 해당 특성에 적합하게 타당화된 도구 또는 전문평가를 고려
-
-**가정·대기실 자가 모니터링**
-
-* 중앙치매센터-지원-[치매위험체크](https://www.nid.or.kr/riskcheck/riskcheck_step02.aspx)(KDSQ)(15문항) 또는 [치매체크앱](https://www.nid.or.kr/support/hi_list_1.aspx)
-* 진료 전 대기실에서 미리 작성하게 하여 면담 효율화 가능
-* 결과 이상 시 치매안심센터(치매상담콜센터 1899-9988) 연계
-* 국가치매검진사업은 선별검사(CIST) → 진단검사(신경심리검사) → 감별검사(영상·혈액검사) 단계로 연계
 
 ### <mark style="color:orange;">실험실/영상검사</mark>
 
@@ -359,23 +355,32 @@
 
 #### <mark style="color:$primary;">영상검사</mark>
 
-* 인지·행동 증상의 원인 평가를 위해 비조영 MRI를 기본으로 시행
-  * 장기간 와상 상태이고 의사소통이 불가능한 중증 치매에서는 뚜렷한 임상적 이유 없이 영상검사를 시행하지 않음
-* MRI 우선 : 구조적 원인(뇌졸중, 뇌종양, 수두증, 백질 변성 등) 감별에 CT보다 우수
-* CT 허용 : MRI 촬영이 불가능한 환자(MRI 비적합 삽입물, 조절되지 않는 폐쇄 공포증·협조 어려움 등; 금속 삽입물은 종류별 안전성 확인)에서 대체 가능
-* 다음 경우는 영상검사를 지체 없이 시행하고 전문의 평가를 병행
-  * 비전형적 임상 양상 (atypical presentation)
-  * 급속 진행하는 인지 저하 (수 주\~수개월 이내)
-  * 국소 신경학적 징후 (focal deficit)
-  * 65세 미만 조기 발생
-  * 낙상·두부 외상 병력 또는 항응고제 사용 중인 경우
-* 인지 증상이 있는 환자의 판독지에서 뇌위축, 백질 변성(leukoaraiosis), 미세출혈을 일률적으로 '연령 관련 변화'로 해석하지 않음
-  * 매우 경미하고 미만성이 아니라면 분포와 정도를 확인하고 임상 소견과 대조하며, 필요하면 판독의와 소통
-* AD의 MRI 소견&#x20;
-  * 내측 측두엽(해마·내후각피질) 위축이 특징적이며, 판독 시 시각 평가 척도(MTA scale)로 정도를 확인할 수 있음
-    * 다만 LATE, 해마경화증에서도 나타나 AD에 특이적이지 않고, 전반적 뇌위축은 비특이적
-  * 65세 미만 조기 발병 AD에서는 해마보다 두정엽·후대상피질 위축이 두드러질 수 있고, 루이소체치매에서는 내측 측두엽이 비교적 보존되는 경향이 있음
-* MRI에서 미세출혈(뇌아밀로이드혈관병증) 소견은 항응고제 사용 판단과 항아밀로이드 치료 적격성·ARIA 위험 평가에 영향
+* 원칙 : 인지·행동 증상의 원인 평가를 위해 영상검사를 시행
+  * 다음 경우는 지체 없이 시행하고 전문의 평가를 병행
+    * 비전형적 임상 양상
+    * 급속 진행하는 인지 저하(수주\~수개월 이내)
+    * 국소 신경학적 징후
+    * 65세 미만 발병
+    * 낙상·두부 외상 병력 또는 항응고제 복용
+  * 장기간 와상 상태이고 의사소통이 불가능한 중증 치매에서는 뚜렷한 임상적 이유 없이 시행하지 않음
+* 검사 선택
+  * 비조영 MRI가 기본이며, 구조적 원인(뇌졸중, 뇌종양, 수두증, 경막하혈종, 백질 변성 등) 감별에 CT보다 우수
+  * 종양·감염·염증이 의심되면 조영 증강 MRI를 추가
+  * CT는 MRI 촬영이 불가능한 환자(MRI 비적합 삽입물, 조절되지 않는 폐쇄 공포증·협조 어려움 등)에서 대체; 금속 삽입물은 종류별 MRI 안전성을 확인
+* 판독 해석
+  * 인지 증상이 있는 환자에서 뇌위축, 백질 변성(leukoaraiosis), 미세출혈을 일률적으로 '연령 관련 변화'로 해석하지 않음
+  * 매우 경미하고 미만성인 경우가 아니라면 분포와 정도를 확인하여 임상 소견과 대조하고, 필요하면 판독의와 소통
+* 원인별 MRI 소견
+  * AD : 내측 측두엽(해마·내후각피질) 위축이 특징적이며, 판독 시 시각 평가 척도(MTA scale)로 정도를 확인할 수 있음
+    * LATE·해마경화증에서도 나타나 AD에 특이적이지 않고, 전반적 뇌위축은 비특이적
+    * 65세 미만 발병 AD에서는 해마보다 두정엽·후대상피질 위축이 두드러질 수 있음
+  * 혈관성 치매 : 다발성 경색, 전략적 부위 경색, 열공경색, 광범위한 백질 고신호
+  * 루이소체치매 : 내측 측두엽이 비교적 보존되는 경향
+  * 전두측두치매 : 전두엽·전측두엽 위축(흔히 비대칭)
+  * 정상압수두증 : 뇌위축에 비해 불균형하게 큰 뇌실 확장
+* 미세출혈
+  * 엽성(lobar) 미세출혈·표재성 철침착은 뇌아밀로이드혈관병증을, 심부 미세출혈은 고혈압성 소혈관질환을 시사
+  * 항응고제 사용 판단과 항아밀로이드 치료 적격성·ARIA 위험 평가에 영향
 
 #### <mark style="color:$primary;">AD 바이오마커</mark>
 
@@ -403,17 +408,21 @@
 * 혈액검사 결과만으로 치매를 진단하거나 항아밀로이드 치료를 결정하지 않으며 임상상과 함께 해석
   * lecanemab 치료 전에 amyloid PET 또는 CSF 검사로 Aβ 병리를 확인
 
-#### <mark style="color:$primary;">전문의 평가 단계</mark>
+### <mark style="color:orange;">전문의 평가 단계</mark>
 
 * 진찰실 인지검사로 판단이 불분명하면 표준화 신경심리검사(SNSB-II, CERAD-K 등)로 기억(지연 자유회상·단서회상·재인), 주의, 집행, 시공간, 언어 기능을 평가
-* <mark style="background-color:yellow;">원인 불확실성이 남으면 전문의가 구조적 뇌영상·인지평가 결과와 임상 질문에 따라 추가 검사를 선택. AD 병리 확인에는 검증된 CSF 바이오마커 또는 amyloid PET을, 신경퇴행성 질환의 아형 감별에는 FDG-PET을 고려</mark>
-* 유전자 검사 : <mark style="background-color:red;">2세대 이상 상염색체 우성 양상의 가족력 또는 조기 발병 시 고려하며, 전 과정에 유전상담을 동반</mark>
-  * <mark style="background-color:red;">대상 유전자 : PSEN1·PSEN2·APP(AD), MAPT·GRN·C9orf72(FTLD), 헌팅턴 유전자</mark>
-  * <mark style="background-color:red;">진단 목적의 APOE 검사는 권고하지 않으며, APOE는 항아밀로이드 치료 계획 시에만 시행</mark>
+* 원인 불확실성이 남으면 전문의가 구조적 뇌영상·인지평가 결과와 임상 질문에 따라 추가 검사를 선택
+  * AD 병리 확인 : 검증된 CSF 바이오마커 또는 amyloid PET
+  * 신경퇴행성 질환의 아형 감별 : FDG-PET
+  * DLB 의심 : dopamine transporter 영상, MIBG 심근 섬광조영술
+* 유전자 검사 : 2세대 이상 상염색체 우성 양상의 가족력 또는 조기 발병 시 고려하며, 전 과정에 유전상담을 동반
+  * 대상 유전자 : PSEN1·PSEN2·APP(AD), MAPT·GRN·C9orf72(FTLD), 헌팅턴 유전자
+  * 진단 목적의 APOE 검사는 권고하지 않으며, APOE는 항아밀로이드 치료 계획 시에만 시행
 
 ### <mark style="color:orange;">감별</mark>
 
-* 정상 노화 관련 인지 기능 저하 : 기능 장애는 없으며 일상생활에 심각한 장애를 일으키지는 않는 정도의, 비진행성의 가벼운 기억력 저하, 새로운 정보 습득의 어려움. 적절한 평가 없이 인지·행동 증상을 정상 노화로 돌리지 않음
+* 정상 노화 관련 인지 기능 저하 : 기능 장애는 없으며 일상생활에 심각한 장애를 일으키지는 않는 정도의, 비진행성의 가벼운 기억력 저하, 새로운 정보 습득의 어려움
+  * 주의 : 적절한 평가 없이 인지·행동 증상을 정상 노화로 돌리지 않음
 * [경도인지장애](032_-mild-cognitive-impairment.md) : 인지 기능의 감소; 일상생활 능력은 유지됨
 * 섬망 : 급성 발병, 주의력 저하와 하루 중 의식 수준의 변동 (치매 초기에는 주의력이 비교적 보존됨)
 * 우울증성 인지장애 : 우울, 불안, 불면, 의욕 저하와 함께 주의·기억·집행 기능 저하가 나타날 수 있음
@@ -446,7 +455,7 @@
 * [우울 선별](027_-depression.md#undefined-8) : 인지 저하를 평가하는 모든 환자에서 시행
   * 한국판 단축형 노인우울척도(GDS-SF-K) 또는 PHQ-9를 사용하고, 양성이면 우울 치료와 인지 평가를 병행
 
-<table><thead><tr><th>특징</th><th>주요 신경인지장애</th><th>우울증</th><th>섬망</th></tr></thead><tbody><tr><td>시작·경과</td><td>대개 잠행성, 원인에 따라 점진적·계단식</td><td>수 주~수개월, 삽화성 가능</td><td>수 시간~수일, 하루 중 변동</td></tr><tr><td>주의력·각성</td><td>초기에는 비교적 유지되나 DLB 등에서는 변동 가능</td><td>저하될 수 있으나 의식수준은 정상</td><td>부주의와 각성수준 변동이 핵심</td></tr><tr><td>기능</td><td>치매에서는 독립적 일상기능 저하</td><td>의욕저하로 수행이 감소할 수 있음</td><td>급격한 기능 변화</td></tr><tr><td>관계</td><td colspan="3">서로 배타적이지 않으며 치매 환자에게 우울과 섬망이 동반될 수 있음</td></tr></tbody></table>
+<table><thead><tr><th width="114.71429443359375">특징</th><th>주요 신경인지장애</th><th>우울증</th><th>섬망</th></tr></thead><tbody><tr><td><strong>시작·경과</strong></td><td>대개 잠행성, 원인에 따라 점진적·계단식</td><td>수 주~수개월, 삽화성 가능</td><td>수 시간~수일, 하루 중 변동</td></tr><tr><td><strong>주의력·각성</strong></td><td>초기에는 비교적 유지되나 DLB 등에서는 변동 가능</td><td>저하될 수 있으나 의식수준은 정상</td><td>부주의와 각성수준 변동이 핵심</td></tr><tr><td><strong>기능</strong></td><td>치매에서는 독립적 일상기능 저하</td><td>의욕저하로 수행이 감소할 수 있음</td><td>급격한 기능 변화</td></tr><tr><td><strong>관계</strong></td><td colspan="3">서로 배타적이지 않으며 치매 환자에게 우울과 섬망이 동반될 수 있음</td></tr></tbody></table>
 
 ***
 
@@ -827,7 +836,7 @@ _<mark style="color:$info;">✽ 원인질환과 치매 발현을 함께 표시�
 * [US Preventive Services Task Force. Screening for Cognitive Impairment in Older Adults: US Preventive Services Task Force Recommendation Statement. JAMA. 2020;323(8):757-763.](https://doi.org/10.1001/jama.2020.0435) - 무증상 지역사회 거주 65세 이상 성인의 인지 선별에 대한 I statement
 * [Atri A, et al. Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for primary care. Alzheimers Dement. 2025;21(6):e14333.](https://doi.org/10.1002/alz.14333) - 일차의료의 인지·기능 평가, 원인 감별과 의뢰; 2024년 온라인 공개, 2025년 정식 출판
 * \[DETeCD-ADRD 검사도구 2025] [Atri A, et al. The Alzheimer's Association clinical practice guideline for the diagnostic evaluation, testing, counseling, and disclosure of suspected Alzheimer's disease and related disorders (DETeCD-ADRD): Validated clinical assessment instruments. Alzheimers Dement. 2025;21(1):e14335.](https://doi.org/10.1002/alz.14335) - Table 4·5의 인지검사별 소요 시간·특성과 CDR 등 인지·기능 평가도구; 2024년 온라인 공개, 2025년 정식 출판
-* \[SIGN 168] [Burton JK, Soiza RL, Quinn TJ, on behalf of the SIGN 168 guideline development group. Guideline summary: assessment, diagnosis, care and support for people with dementia and their carers [Scottish Intercollegiate Guidelines Network SIGN Guideline 168]. Age Ageing. 2024;53(7):afae147.](https://doi.org/10.1093/ageing/afae147) - SIGN 168(2023)의 검사 선택 원칙과 시간·문해력·시행 여건에 따른 검사도구 구분
+* \[SIGN 168] [Burton JK, Soiza RL, Quinn TJ, on behalf of the SIGN 168 guideline development group. Guideline summary: assessment, diagnosis, care and support for people with dementia and their carers \[Scottish Intercollegiate Guidelines Network SIGN Guideline 168\]. Age Ageing. 2024;53(7):afae147.](https://doi.org/10.1093/ageing/afae147) - SIGN 168(2023)의 검사 선택 원칙과 시간·문해력·시행 여건에 따른 검사도구 구분
 * [Dickerson BC, et al. The Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for specialty care. Alzheimers Dement. 2025;21(1):e14337.](https://doi.org/10.1002/alz.14337) - 전문의 단계의 진단 검사·상담과 바이오마커 적용 범위
 * [Jack CR Jr, et al. Revised criteria for diagnosis and staging of Alzheimer's disease: Alzheimer's Association Workgroup. Alzheimers Dement. 2024;20(8):5143-5169.](https://doi.org/10.1002/alz.13859) - 생물학적 진단·병기 기준; 임상 적용 대상과 IWG 견해의 차이 확인
 * [Dubois B, et al. Alzheimer Disease as a Clinical-Biological Construct - An International Working Group Recommendation. JAMA Neurol. 2024;81(12):1304-1311.](https://doi.org/10.1001/jamaneurol.2024.3770) - 임상 증상과 바이오마커를 함께 해석하는 IWG 견해; 무증상자 진단에 관한 논쟁
