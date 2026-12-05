@@ -223,7 +223,7 @@
 
 * 정상 노화 및 주관적 인지 저하
 * 섬망
-* [우울증](027_-depression.md)·[불안장애](025_-anxiety-disorder.md) 등 정신질환과 관련된 인지 저하 (☞ [치매 - 우울증성 인지장애](033_-dementia.md#dep-related-mci))
+* [우울증](027_-depression.md)·[불안장애](025_-anxiety-disorder.md) 등 정신질환과 관련된 인지 저하 (☞ [치매 - 감별](033_-dementia.md#dep-related-ci))
 * [알츠하이머병](033_-dementia.md), 루이소체병, 혈관성 인지장애, 전두측두엽변성, [파킨슨병](035_-parkinsons-disease.md) 관련 인지장애
 * 약물·물질, [수면무호흡증](029_-insomnia-sleep-disorder.md#obstructive-sleep-apnea-osa), 감각 저하, [갑상선기능 이상](../226_/105_-hypothyroidism.md), [Vit B12 결핍](../230_/192_-anemia.md#vitamin-b12-cobalamin-deficiency) 및 기타 전신질환
 
