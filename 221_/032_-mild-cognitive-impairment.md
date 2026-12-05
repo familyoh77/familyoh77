@@ -69,7 +69,7 @@
   * 적응증, 용량, 병용약 및 환자 취약성을 함께 검토
 
 {% hint style="info" %}
-2024 Lancet Commission이 제시한 14가지 교정 가능한 치매 위험인자와 인구기여위험도는 [치매](033_-dementia.md#risk-factors) 참조. 통합 인구기여위험도 약 45%는 인구 집단의 추정치이며, MCI 환자에서 위험인자 관리로 치매 전환의 45%를 예방한다는 뜻은 아님 <mark style="color:$info;">\[Lancet 2024]</mark>
+2024 Lancet Commission이 제시한 14가지 교정 가능한 치매 위험인자와 인구기여위험도는 ☞ [치매](033_-dementia.md#risk-factors) 참조. 통합 인구기여위험도 약 45%는 인구 집단의 추정치이며, MCI 환자에서 위험인자 관리로 치매 전환의 45%를 예방한다는 뜻은 아님 <mark style="color:$info;">\[Lancet 2024]</mark>
 {% endhint %}
 
 ## <mark style="color:green;">임상 양상</mark>
@@ -118,15 +118,11 @@
 
 ### <mark style="color:orange;">임상적 진단 기준</mark>
 
-* MCI는 단일 검사로 진단하지 않으며, 환자·보호자 병력, 인지검사(필요시 정밀신경심리검사)와 일상생활 기능 평가를 종합하여 아래 기준에 따라 내리는 임상 진단임
-* 아래 기준은 DSM-5-TR 경도 신경인지장애 기준과 NIA-AA MCI 기준을 일차진료에 맞게 요약한 것임 <mark style="color:$info;">\[DSM-5-TR, Alzheimers Dement 2011]</mark>
-* 인지 저하 : 다음 두 가지를 모두 충족
-  * 이전 수준과 비교한 인지 변화에 대한 환자·보호자 또는 의료진의 우려
-  * 표준화 검사(가능하면 정밀신경심리검사)에서 연령·교육·언어·문화적 배경을 고려했을 때 1개 이상 인지 영역의 경미한 객관적 저하
-* 일상생활 기능 : 독립성 유지
-  * 복잡한 업무에서 효율 저하·실수·보조 전략 사용은 있을 수 있음
-* 배제 : 섬망 중에만 나타나지 않으며, 우울증 등 다른 정신질환으로 더 잘 설명되지 않음
-* 치매(주요 신경인지장애) 기준을 충족하지 않음
+* 이전 수준과 비교한 인지 변화에 대한 환자·보호자 또는 의료진의 우려
+* 연령·교육·언어·문화적 배경을 고려했을 때 ≥1개 인지 영역의 객관적 저하가 있음
+* 복잡한 업무에서 효율 저하·실수·보조 전략 사용은 있을 수 있으나 일상생활의 독립성은 유지
+* 인지 저하가 섬망 중에만 나타나는 것이 아니며 다른 정신질환만으로 더 잘 설명되지 않음
+* 치매(주요 신경인지장애)는 아님
 
 {% hint style="info" %}
 **임상 적용 포인트** - MCI 진단 시 반드시 확인해야 함\
@@ -148,13 +144,10 @@
 * 진찰 : 신경학적 검사, 보행, 파킨슨증, 국소 신경 징후, 청력·시력 및 전신 상태
 * 인지·기능 평가
   * 검증된 인지 선별검사와 함께 [IADL](../231_/215_-elderly.md#functional-assessment)을 평가
-  * CIST·K-MMSE-2 : 치매 선별 중심의 도구
-    * 치매조기검진사업과 치매안심센터에서는 [CIST](033_-dementia.md#cist-cognitive-impairment-screening-test)(Cognitive Impairment Screening Test)를 1단계 선별검사로 사용하며, 의료기관에서는 [K-MMSE-2](033_-dementia.md#k-mmse-mini-mental-state-examination)도 활용 중임
-    * MCI 확진 검사가 아니며, 정상 노화와 MCI의 구분 민감도에 한계가 있음(특히 K-MMSE-2)
-  * K-MoCA : 실행기능·주의력 문항을 포함하여 MCI 선별에 더 민감
-    * CIST 또는 K-MMSE-2가 정상 범위이더라도 환자·보호자가 분명한 변화를 호소하면 시행을 고려
-    * 단일 절단점이 아니라 연령·교육수준별 규준으로 해석 (아래 K-MoCA 참조)
-  * 정밀신경심리검사(SNSB, CERAD-K) : 선별검사가 정상이어도 병력상 의심이 높거나 고학력·높은 병전 기능 환자, 또는 진단이 불확실한 경우에 고려
+  * 선별검사가 정상이어도 병력상 의심이 높거나 고학력·높은 병전 기능 환자에서는 정밀신경심리검사를 고려
+  * 치매조기검진사업과 치매안심센터에서는 [CIST](033_-dementia.md#cist-cognitive-impairment-screening-test)(Cognitive Impairment Screening Test)를 1단계 선별검사로 사용하며, 의료기관에서는 [K-MMSE-2](033_-dementia.md#k-mmse-mini-mental-state-examination)도 활용 중임
+  * CIST와 K-MMSE-2는 MCI 확진 검사가 아니며, 특히 K-MMSE-2는 정상 노화와 MCI의 구분 민감도에 한계가 있음
+  * CIST 또는 K-MMSE-2가 정상 범위이더라도 환자·보호자가 분명한 변화를 호소하거나 병전 기능이 높다면 K-MoCA 또는 정밀신경심리검사(SNSB, CERAD-K)를 고려
 * 기본 검사
   * 일차진료의 실용적 기본 항목 : CBC, 전해질, glucose 또는 HbA1c, calcium, 신장·간기능, TSH, Vit B12
     * Vit B12가 경계 범위이고 결핍에 합당한 증상·징후가 있으면 혈청 methylmalonic acid(MMA)를 고려. 신기능 저하는 MMA를 높일 수 있어 검사실 기준·신기능과 함께 해석하며, 빈혈·거대적혈구증이 없다고 B12 결핍을 배제하지 않음 <mark style="color:$info;">\[NICE NG239]</mark>
@@ -268,8 +261,6 @@ flowchart TD
 ***
 
 ## <mark style="background-color:$warning;">Management</mark>
-
-
 
 * 진단명만 전달하지 말고 MCI는 치매와 동일하지 않으며 경과와 원인이 다양하다는 점을 설명
 * 교정하거나 악화를 줄일 수 있는 동반 질환과 약물을 우선 관리
@@ -477,8 +468,6 @@ flowchart TD
 * \[Alzheimers Dement 2025] [Palmqvist S, et al. Alzheimer's Association Clinical Practice Guideline on the use of blood-based biomarkers in the diagnostic workup of suspected Alzheimer's disease within specialized care settings. Alzheimers Dement. 2025;21(7):e70535.](https://doi.org/10.1002/alz.70535) - 전문 진료에서 검사 성능에 따른 분류(triage)·확인검사 활용
 * \[Alzheimers Dement 2025] [Atri A, et al. Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for primary care. Alzheimers Dement. 2025;21(6):e14333.](https://doi.org/10.1002/alz.14333) - 일차진료의 인지·기능 평가, 원인 감별과 의뢰; 2024년 온라인 공개, 2025년 정식 출판
 * \[Alzheimers Dement 2024] [Jack CR Jr, et al. Revised criteria for diagnosis and staging of Alzheimer's disease: Alzheimer's Association Workgroup. Alzheimers Dement. 2024;20(8):5143-5169.](https://doi.org/10.1002/alz.13859) - 생물학적 진단·병기 기준; 임상 적용 대상과 IWG 견해의 차이 확인
-* \[DSM-5-TR] [American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR). 2022.](https://doi.org/10.1176/appi.books.9780890425787) - 경도 신경인지장애 진단 기준
-* \[Alzheimers Dement 2011] [Albert MS, et al. The diagnosis of mild cognitive impairment due to Alzheimer's disease: recommendations from the National Institute on Aging-Alzheimer's Association workgroups on diagnostic guidelines for Alzheimer's disease. Alzheimers Dement. 2011;7(3):270-279.](https://doi.org/10.1016/j.jalz.2011.03.008) - MCI 임상 진단 기준(NIA-AA)
 * \[JAMA Neurol 2024] [Dubois B, et al. Alzheimer Disease as a Clinical-Biological Construct - An International Working Group Recommendation. JAMA Neurol. 2024;81(12):1304-1311.](https://doi.org/10.1001/jamaneurol.2024.3770) - 임상 증상과 바이오마커를 함께 해석하는 IWG 견해; 무증상자 진단에 관한 논쟁
 * \[JAMA 2015] [Jansen WJ, et al. Prevalence of cerebral amyloid pathology in persons without dementia: a meta-analysis. JAMA. 2015;313(19):1924-1938.](https://doi.org/10.1001/jama.2015.4668) - 인지 정상·MCI의 연령별 아밀로이드 양성률
 * \[Dement Neurocogn Disord 2026] [Kang Y, Jahng S, Song M. National Age- and Education-Specific Normative Data for K-MoCA Total Score, Domain Index Scores, and K-MoCA-22. Dement Neurocogn Disord. 2026;25(3):164-177.](https://doi.org/10.12779/dnd.2026.25.3.164) - K-MoCA의 국내 연령·교육 수준별 규준과 점수 해석
