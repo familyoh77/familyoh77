@@ -32,9 +32,9 @@
 
 > _SCD = subjective cognitive decline_
 
-## <mark style="color:green;">원인 및 위험인자</mark>
+## <mark style="color:green;">원인</mark>
 
-### <mark style="color:orange;">원인</mark>
+### <mark style="color:orange;">원인 질환</mark>
 
 * 신경퇴행성 : 알츠하이머병, 루이소체병, 전두측두엽변성, 파킨슨병 관련 인지장애 등
 * 혈관성 : 뇌경색, 소혈관질환, 전략적 병변, 혼합형 병리
@@ -60,7 +60,7 @@
 * 두부 외상 병력
 * 흡연, 과도한 음주, 신체 활동 부족, 사회적 고립
 * 청력·시력 저하
-* 우울, 불안, 무욕 등 신경정신 증상
+* 우울, 불안, 무감동(의욕·동기 저하) 등 신경정신 증상
 * 수면무호흡증 및 수면장애
 * 인지 기능에 영향을 줄 수 있는 약물
   * 항콜린성 약물 : diphenhydramine, chlorpheniramine, amitriptyline, oxybutynin, benztropine 등
@@ -69,18 +69,18 @@
   * 적응증, 용량, 병용약 및 환자 취약성을 함께 검토
 
 {% hint style="info" %}
-2024 Lancet Commission이 제시한 14가지 교정 가능한 치매 위험인자와 인구기여위험도는 치매 챕터 참조. 통합 인구기여위험도 약 45%는 인구 집단의 추정치이며, MCI 환자에서 위험인자 관리로 치매 전환의 45%를 예방한다는 뜻은 아님 <mark style="color:$info;">\[Lancet 2024]</mark>
+2024 Lancet Commission이 제시한 14가지 교정 가능한 치매 위험인자와 인구기여위험도는 ☞ [치매](033_-dementia.md#risk-factors) 참조. 통합 인구기여위험도 약 45%는 인구 집단의 추정치이며, MCI 환자에서 위험인자 관리로 치매 전환의 45%를 예방한다는 뜻은 아님 <mark style="color:$info;">\[Lancet 2024]</mark>
 {% endhint %}
 
 ## <mark style="color:green;">임상 양상</mark>
 
 * 기억 : 새로운 정보의 학습·저장 저하, 같은 질문 반복, 약속이나 최근 사건을 잊음
-* 실행기능 : 계획 세우기, 순서 지키기, 문제 해결, 멀티태스킹이 이전보다 느리거나 어려움
+* 집행기능 : 계획 세우기, 순서 지키기, 문제 해결, 멀티태스킹이 이전보다 느리거나 어려움
 * 언어 : 단어 찾기, 이름대기, 문장 이해 또는 표현의 변화
 * 주의력·처리속도 : 복잡한 대화나 업무를 따라가기 어려움, 일 처리 속도 저하
 * 시공간 기능 : 길 찾기, 주차, 물건 위치와 공간관계 파악의 어려움
-* 행동·정서 : 우울, 불안, 과민, 무욕, 사회적 위축 등이 동반될 수 있음
-* 일상 생활 기능
+* 행동·정서 : 우울, 불안, 과민, 무감동, 사회적 위축 등이 동반될 수 있음
+* 일상생활 기능
   * 약 복용, 금전 관리, 장보기, 요리, 교통수단 이용 등 복잡한 IADL에서 시간 증가·실수·보조 전략 사용이 나타날 수 있음
   * 인지 저하 때문에 다른 사람의 실질적인 도움 없이는 복잡한 일상 업무를 안전하고 정확하게 수행하기 어려워졌다면 치매로의 이행을 평가
 
@@ -88,14 +88,14 @@
 
 * 환자가 느끼거나 보호자가 관찰한 지속적인 인지·기능 저하
 * 약 복용, 금전 관리, 운전, 길 찾기 등에서 독립성 저하
-* 이전에 없던 무욕, 성격·행동 또는 신경학적 변화
+* 이전에 없던 무감동, 성격·행동 또는 신경학적 변화
 * 동일 조건의 반복검사에서 임상적으로 의미 있는 하락
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 시간\~수일 내 갑자기 발생하거나 하루 중 변동하는 인지·주의력·의식 변화 `섬망` `약물 독성` `대사성 뇌병증` `감염`
+* 수 시간\~수일 내 갑자기 발생하거나 하루 중 변동하는 인지·주의력·의식 변화 `섬망` `약물 독성` `대사성 뇌병증` `감염`
 * 새 국소 신경학적 결손, 급성 보행·언어장애, 심한 두통 `뇌졸중` `두개강내 출혈` `경막하혈종`
 * 발작, 발열·수막자극징후, 최근 두부외상 `뇌전증` `뇌수막염·뇌염` `외상성 뇌손상`
 * 심한 저혈당·저산소증·전해질 이상 등 급성 전신질환 의심 `대사성 뇌병증`
@@ -145,14 +145,13 @@
 * 인지·기능 평가
   * 검증된 인지 선별검사와 함께 [IADL](../231_/215_-elderly.md#functional-assessment)을 평가
   * 선별검사가 정상이어도 병력상 의심이 높거나 고학력·높은 병전 기능 환자에서는 정밀신경심리검사를 고려
-  * 국가 치매조기검진과 치매안심센터에서는 [CIST](033_-dementia.md#cist-cognitive-impairment-screening-test)(Cognitive Impairment Screening Test)를 1단계 선별검사로 사용하며, 의료기관에서는 [K-MMSE-2](033_-dementia.md#k-mmse-mini-mental-state-examination)도 활용 중임
+  * 치매조기검진사업과 치매안심센터에서는 [CIST](033_-dementia.md#cist-cognitive-impairment-screening-test)(Cognitive Impairment Screening Test)를 1단계 선별검사로 사용하며, 의료기관에서는 [K-MMSE-2](033_-dementia.md#k-mmse-mini-mental-state-examination)도 활용 중임
   * CIST와 K-MMSE-2는 MCI 확진 검사가 아니며, 특히 K-MMSE-2는 정상 노화와 MCI의 구분 민감도에 한계가 있음
   * CIST 또는 K-MMSE-2가 정상 범위이더라도 환자·보호자가 분명한 변화를 호소하거나 병전 기능이 높다면 K-MoCA 또는 정밀신경심리검사(SNSB, CERAD-K)를 고려
 * 기본 검사
   * 일차진료의 실용적 기본 항목 : CBC, 전해질, glucose 또는 HbA1c, calcium, 신장·간기능, TSH, Vit B12
     * Vit B12가 경계 범위이고 결핍에 합당한 증상·징후가 있으면 혈청 methylmalonic acid(MMA)를 고려. 신기능 저하는 MMA를 높일 수 있어 검사실 기준·신기능과 함께 해석하며, 빈혈·거대적혈구증이 없다고 B12 결핍을 배제하지 않음 <mark style="color:$info;">\[NICE NG239]</mark>
-  * DETeCD-ADRD의 Tier 1 인지검사실 패널에는 Mg, 인산염, homocysteine, CRP, ESR도 포함됨
-    * 진료 여건과 임상상을 고려하여 검사 범위를 정함
+  * DETeCD-ADRD는 위 기본 항목에 Mg·인산염, homocysteine, CRP, ESR 등을 포함한 Tier 1 패널을 거의 모든 인지·행동 증후군 의심 환자에게 권고함. 실제 시행 범위는 임상상과 진료 여건을 고려하여 결정
     * folate, thiamine, HIV, 매독, 자가면역·독성·감염 검사 등은 필요시 선택
   * 지질 검사는 인지 저하의 직접적인 교정 원인 검사가 아니라 혈관 위험 평가·관리를 위해 시행
 * 구조적 뇌영상
@@ -165,7 +164,7 @@
 
 #### <mark style="color:$primary;">한국판 몬트리올 인지평가(K-MoCA)</mark> <a href="#k-moca" id="k-moca"></a>
 
-* 주의력, 실행기능, 기억, 언어, 시공간 기능, 추상력, 계산 및 지남력을 평가하는 선별검사(약 10분 소요, 검사 문항은 [원 논문 부록](https://accesson.kr/kjcp/assets/pdf/16582/journal-28-2-549.pdf) 참조)
+* 주의력, 집행기능, 기억, 언어, 시공간 기능, 추상력, 계산 및 지남력을 평가하는 선별검사(약 10\~15분 소요, 검사 문항은 [원 논문 부록](https://accesson.kr/kjcp/assets/pdf/16582/journal-28-2-549.pdf) 참조)
 * 총점만으로 정상·MCI·치매를 확정하지 않음. 일상생활 독립성, 보호자 병력 및 필요시 정밀신경심리검사와 함께 해석
 * ≥26점 기준과 교육 12년 이하 1점 보정은 원 개발 표본의 기준임. 한국 고령자에게 단일 절단점을 기계적으로 적용하면 저학력·고령자를 과잉 분류하거나 고학력자의 저하를 놓칠 수 있음
 * 2026년, 인지적으로 건강한 19\~90세 성인 1,177명의 연령·교육수준별 K-MoCA 총점, 6개 영역 지수 및 K-MoCA-22 규준이 제시됨. 연령과 교육은 총점 변이의 약 66%를 설명했으며, 가능하면 이 연령·교육수준별 규준을 참고. <mark style="color:$info;">\[Dement Neurocogn Disord 2026]</mark>
@@ -180,14 +179,9 @@
 
 #### <mark style="color:$primary;">알츠하이머병 혈액 바이오마커</mark>
 
-* 혈장 p-tau217 등 혈액 바이오마커는 인지 저하 유증상자에서 알츠하이머병 관련 아밀로이드 병리를 확인하는 보조 검사이며, 무증상 선별이나 단독 임상진단에는 사용하지 않음 (☞ [치매](033_-dementia.md#a-d-1))
-* MCI에서는 알츠하이머병 병리 확인이 진료 결정(항아밀로이드 치료 적격성 등)을 바꿀 환자를 선별하여 전문의와 협진
-* 2025 Alzheimer's Association 혈액 바이오마커 지침 : 전문 진료의 객관적 인지장애 환자를 대상으로 검사 성능에 따라 조건부 제안
-  * 선별검사 : 민감도 ≥90%·특이도 ≥75%
-  * PET·CSF 대체 확인검사 : 민감도·특이도 모두 ≥90%
-  * 검사별 성능 검증이 필요하며, 항아밀로이드 치료 적격성은 해당 약제의 허가 기준에 따라 별도 확인
-* 결과는 검사별 검증 기준에 따라 임상정보와 함께 해석
-  * 선별검사 성능 기준만 충족한 검사의 양성, 중간 결과, 임상상과 불일치하는 결과는 아밀로이드 PET·CSF 검사 등으로 확인
+* 혈장 p-tau217 등 혈액 바이오마커는 인지 저하 유증상자에서 알츠하이머병 관련 아밀로이드 병리를 확인하는 보조 검사이며, 무증상 선별이나 단독 임상진단에는 사용하지 않음
+* MCI에서는 알츠하이머병 병리 확인이 진료 결정(항아밀로이드 치료 적격성 등)을 바꿀 환자를 가려 전문의와 협진
+* 검사별 허가 현황, 분류(triage)·확인(confirmatory) 검사의 성능 기준과 결과 해석은 ☞ [치매 - AD 바이오마커](033_-dementia.md#a-d-1)
 
 #### <mark style="color:$primary;">임상증후군과 원인 병리의 구분</mark>
 
@@ -223,7 +217,7 @@
 
 #### <mark style="color:$primary;">정상 노화·MCI·우울 관련 인지 저하의 실용적 비교</mark>
 
-<table><thead><tr><th width="110">구분</th><th>정상 노화</th><th>MCI</th><th>우울 관련 인지 저하</th></tr></thead><tbody><tr><td><strong>인지 변화</strong></td><td>가끔 인출이 늦지만 학습·기능은 대체로 유지</td><td>이전 수준보다 객관적인 저하가 ≥1개 영역에서 확인</td><td>주의력·처리속도·실행기능 저하가 흔하나 양상은 다양</td></tr><tr><td><strong>일상 기능</strong></td><td>독립성 유지</td><td>독립적이나 효율 저하·보조 전략 사용 가능</td><td>의욕·정신운동속도 저하로 기능이 감소할 수 있음</td></tr><tr><td><strong>정서·행동</strong></td><td>뚜렷한 변화 없음</td><td>우울·불안·무욕이 동반될 수 있음</td><td>우울감, 흥미 저하, 수면·식욕 변화 등이 동반될 수 있음</td></tr><tr><td><strong>평가 원칙</strong></td><td>임상 우려가 없으면 경과 관찰</td><td>인지검사·IADL·원인 평가를 통합</td><td>우울을 치료하면서 인지 평가와 추적을 병행</td></tr></tbody></table>
+<table><thead><tr><th width="110">구분</th><th>정상 노화</th><th>MCI</th><th>우울 관련 인지 저하</th></tr></thead><tbody><tr><td><strong>인지 변화</strong></td><td>가끔 인출이 늦지만 학습·기능은 대체로 유지</td><td>이전 수준보다 객관적인 저하가 ≥1개 영역에서 확인</td><td>주의력·처리속도·집행기능 저하가 흔하나 양상은 다양</td></tr><tr><td><strong>일상 기능</strong></td><td>독립성 유지</td><td>독립적이나 효율 저하·보조 전략 사용 가능</td><td>의욕·정신운동속도 저하로 기능이 감소할 수 있음</td></tr><tr><td><strong>정서·행동</strong></td><td>뚜렷한 변화 없음</td><td>우울·불안·무감동이 동반될 수 있음</td><td>우울감, 흥미 저하, 수면·식욕 변화 등이 동반될 수 있음</td></tr><tr><td><strong>평가 원칙</strong></td><td>임상 우려가 없으면 경과 관찰</td><td>인지검사·IADL·원인 평가를 통합</td><td>우울을 치료하면서 인지 평가와 추적을 병행</td></tr></tbody></table>
 
 ***
 
@@ -270,7 +264,7 @@ flowchart TD
 
 * 진단명만 전달하지 말고 MCI는 치매와 동일하지 않으며 경과와 원인이 다양하다는 점을 설명
 * 교정하거나 악화를 줄일 수 있는 동반 질환과 약물을 우선 관리
-* 환자와 care partner를 함께 의사결정에 참여시키되 환자의 자율성과 사생활을 존중
+* 환자와 보호자를 함께 의사결정에 참여시키되 환자의 자율성과 사생활을 존중
 * 추적 때마다 인지점수뿐 아니라 IADL, 행동·정서, 안전, 운전·금전·약물관리와 돌봄 부담을 확인
 * 일반적으로 6\~12개월 간격으로 추적
   * 환자·보호자가 진행을 느끼거나 빠른 진행, 안전·독립성 문제, 통상적인 양상과 다른 경우 또는 치료 적격성 평가가 필요하면 예정된 방문을 기다리지 않고 조기 재평가
@@ -293,8 +287,7 @@ flowchart TD
 * 고혈압, 당뇨병, 이상지질혈증, 비만, 심방세동·뇌혈관질환을 해당 지침에 따라 관리
 * 혈압 목표는 기립저혈압, 허약, 낙상, 신장기능과 전체 심혈관 위험을 고려하여 개별화
   * SPRINT-MIND에서 SBP ＜120 ㎜Hg 집중치료는 ＜140 ㎜Hg보다 MCI 발생을 줄였으나, 1차 결과인 probable dementia 감소는 유의하지 않았음. 대상이 심혈관 고위험·비당뇨 성인이었으므로 모든 MCI 환자의 일률적 목표로 적용하지 않음 <mark style="color:$info;">\[JAMA 2019]</mark>
-* 항혈소판제는 허혈성 뇌졸중·TIA 등 이차예방 적응증에 따라 사용
-  * MRI에서 백질고신호·열공 등 소혈관질환이 보여도 MCI 또는 무증상 영상 소견만을 이유로 aspirin·clopidogrel을 시작하지 않음
+* 항혈소판제는 허혈성 뇌졸중·TIA 등 별도 적응증에 따라 사용하며, MRI의 백질고신호·무증상 열공만을 근거로 일률적으로 시작하지 않음
 * 금연하고 과음을 피함
   * 인지 보호 목적의 음주는 권하지 않음
 * 균형 잡힌 식사와 지중해식 식사 또는 MIND 식사 패턴을 고려 (☞ [식이지침](../231_/217_-nutritiondiet-guideline.md))
@@ -372,7 +365,7 @@ flowchart TD
   * APOE 검사는 일반 MCI의 치매 전환 예측용 검사가 아니며, 주로 항아밀로이드 치료 전 위험 설명에 활용
 * 일차진료의 역할
   * 후보 환자를 인지신경 전문기관에 의뢰 - 아밀로이드 확인검사, 투여 적격성 평가, 투여와 MRI 감시는 전문기관에서 시행
-  * 투여 중 새 두통·혼동·시야 이상·어지럼·보행 이상이 생기면 치료 기관에 즉시 연락하도록 안내하고, 국소 신경학적 결손·발작·의식 저하는 응급 평가
+  * 투여 중 새 두통·혼돈·시야 이상·어지럼·보행 이상이 생기면 치료 기관에 즉시 연락하도록 안내하고, 국소 신경학적 결손·발작·의식 저하는 응급 평가
   * 항응고제·항혈소판제를 새로 시작하거나 혈전용해 치료가 논의될 때에는 항체 치료 중임을 확인하고 치료 기관과 상의
   * 약제비 외에 아밀로이드 확인검사·MRI·주입 비용이 크고 급여 여부가 별도임을 설명
 * lecanemab <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레켐비</mark>](https://www.health.kr/drug/2024052700001)<mark style="color:blue;">]</mark> : 알츠하이머병으로 인한 MCI 또는 경증 알츠하이머병 치매 성인 환자 치료제로 허가·출시
@@ -448,15 +441,15 @@ flowchart TD
 > **항아밀로이드 항체 치료를 받는 경우**
 >
 > * 레켐비는 치료 전과 제3·5·7·14회 투여 전 뇌 MRI 검사를 반드시 받으십시오. 부작용(뇌부종·미세출혈)은 증상 없이 MRI에서만 발견되는 경우가 많습니다.
-> * 새로운 두통·혼동·시야 이상·어지럼·걸음 이상은 다음 주사를 기다리지 말고 즉시 치료 병원에 연락하십시오. 한쪽 마비·언어장애·발작·의식 저하·갑작스러운 심한 두통은 119를 부르십시오.
+> * 새로운 두통·혼란·시야 이상·어지럼·걸음 이상은 다음 주사를 기다리지 말고 즉시 치료 병원에 연락하십시오. 한쪽 마비·언어장애·발작·의식 저하·갑작스러운 심한 두통은 119를 부르십시오.
 > * 주입 중 숨참·목이나 얼굴 부종·전신 두드러기가 생기면 즉시 의료진에게 알리십시오.
 > * 항응고제·항혈소판제를 새로 시작하거나 응급실에서 혈전용해 치료가 논의될 때에는 항체 치료 중임을 반드시 알리십시오.
 
 > **즉시 응급 평가가 필요한 경우**
 >
-> * 갑자기 혼동하거나 졸리고, 증상이 하루 중 심하게 변할 때
+> * 갑자기 혼란스러워하거나 졸리고, 증상이 하루 중 심하게 변할 때
 > * 말이 어눌해지거나 한쪽 팔다리 힘이 빠지는 등 새 신경학적 증상이 있을 때
-> * 발작, 갑작스러운 심한 두통, 발열과 목 경직, 두부외상 후 새로 혼동하거나 졸릴 때
+> * 발작, 갑작스러운 심한 두통, 발열과 목 경직, 두부외상 후 새로 혼란스러워하거나 졸릴 때
 > * 구체적인 자해·타해 계획·의도·행동 또는 통제하기 어려운 초조·공격성으로 안전을 지킬 수 없으면 혼자 두지 말고 119 또는 응급의료기관의 도움을 받으십시오. 그 밖의 자살사고도 당일 의료진에게 알리고 **자살예방 상담전화** [**109**](tel:109)를 이용하십시오.
 
 > **예약을 앞당겨 조기 평가받아야 하는 경우**
@@ -472,7 +465,7 @@ flowchart TD
 ### <mark style="color:orange;">임상 근거</mark>
 
 * \[NICE NG239] [NICE. Vitamin B12 deficiency in over 16s: diagnosis and management. NICE guideline NG239. 2024.](https://www.nice.org.uk/guidance/ng239/chapter/Recommendations) - B12 경계 결과에서 증상·징후에 따른 MMA 추가 검사와 해석
-* \[Alzheimers Dement 2025] [Palmqvist S, et al. Alzheimer's Association Clinical Practice Guideline on the use of blood-based biomarkers in the diagnostic workup of suspected Alzheimer's disease within specialized care settings. Alzheimers Dement. 2025;21(7):e70535.](https://doi.org/10.1002/alz.70535) - 전문 진료에서 검사 성능에 따른 선별·확인검사 활용
+* \[Alzheimers Dement 2025] [Palmqvist S, et al. Alzheimer's Association Clinical Practice Guideline on the use of blood-based biomarkers in the diagnostic workup of suspected Alzheimer's disease within specialized care settings. Alzheimers Dement. 2025;21(7):e70535.](https://doi.org/10.1002/alz.70535) - 전문 진료에서 검사 성능에 따른 분류(triage)·확인검사 활용
 * \[Alzheimers Dement 2025] [Atri A, et al. Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for primary care. Alzheimers Dement. 2025;21(6):e14333.](https://doi.org/10.1002/alz.14333) - 일차진료의 인지·기능 평가, 원인 감별과 의뢰; 2024년 온라인 공개, 2025년 정식 출판
 * \[Alzheimers Dement 2024] [Jack CR Jr, et al. Revised criteria for diagnosis and staging of Alzheimer's disease: Alzheimer's Association Workgroup. Alzheimers Dement. 2024;20(8):5143-5169.](https://doi.org/10.1002/alz.13859) - 생물학적 진단·병기 기준; 임상 적용 대상과 IWG 견해의 차이 확인
 * \[JAMA Neurol 2024] [Dubois B, et al. Alzheimer Disease as a Clinical-Biological Construct - An International Working Group Recommendation. JAMA Neurol. 2024;81(12):1304-1311.](https://doi.org/10.1001/jamaneurol.2024.3770) - 임상 증상과 바이오마커를 함께 해석하는 IWG 견해; 무증상자 진단에 관한 논쟁
@@ -480,7 +473,7 @@ flowchart TD
 * \[Dement Neurocogn Disord 2026] [Kang Y, Jahng S, Song M. National Age- and Education-Specific Normative Data for K-MoCA Total Score, Domain Index Scores, and K-MoCA-22. Dement Neurocogn Disord. 2026;25(3):164-177.](https://doi.org/10.12779/dnd.2026.25.3.164) - K-MoCA의 국내 연령·교육 수준별 규준과 점수 해석
 * \[NEJM 2023] [Barnes LL, et al. Trial of the MIND Diet for Prevention of Cognitive Decline in Older Persons. N Engl J Med. 2023;389(7):602-611.](https://doi.org/10.1056/NEJMoa2302368) - 인지 정상 고령자의 MIND 식단 RCT
 * \[NEJM 2005] [Petersen RC, et al. Vitamin E and Donepezil for the Treatment of Mild Cognitive Impairment. N Engl J Med. 2005;352(23):2379-2388.](https://doi.org/10.1056/NEJMoa050151) - 전체군에서 vitamin E·donepezil의 3년간 알츠하이머병 전환 예방 효과 확인되지 않음(donepezil은 초기 12개월 분석에서 전환 감소)
-* \[Lancet 2024] [Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. Lancet. 2024;404(10452):572-628.](https://doi.org/10.1016/S0140-6736\(24\)01296-0) - 수정 가능한 위험요인과 인구 수준 예방 효과 추정; 개인의 위험 감소와 구분
+* \[Lancet 2024] [Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. Lancet. 2024;404(10452):572-628.](https://doi.org/10.1016/S0140-6736\(24\)01296-0) - 교정 가능한 위험인자와 인구 수준 예방 효과 추정; 개인의 위험 감소와 구분
 * \[JAMA 2025] [Baker LD, et al. Structured vs Self-Guided Multidomain Lifestyle Interventions for Global Cognitive Function: The US POINTER Randomized Clinical Trial. JAMA. 2025;334(8):681-691.](https://doi.org/10.1001/jama.2025.12923) - 인지저하 위험이 높은 성인의 다영역 생활습관 중재; MCI 치료 효과의 직접 근거와 구분
 * \[AAN 2018] [Petersen RC, et al. Practice guideline update summary: Mild cognitive impairment. Neurology. 2018;90(3):126-135.](https://doi.org/10.1212/WNL.0000000000004826) - 2024년 2월 10일 retired([AAN 공식 지침 상태](https://www.aan.com/Guidelines/home/GuidelineDetail/881)); 과거 역학·평가 자료의 확인용이며 현행 치료 권고로 사용하지 않음
 * \[JMIR Mhealth Uhealth 2026] [Kang S, et al. Efficacy and Safety of Mobile App-Based Metamemory Cognitive Training for Mild Cognitive Impairment: Multicenter Randomized Clinical Trial. JMIR Mhealth Uhealth. 2026;14:e73464.](https://doi.org/10.2196/73464) - 기억상실형 MCI에서 12주 치료 후 24주 인지검사 결과; 치매 전환 예방 효과와 구분
@@ -542,9 +535,9 @@ flowchart TD
 
 **즉시 응급 평가**
 
-* 갑자기 혼동하거나 의식·주의력이 변할 때
+* 갑자기 혼란스러워하거나 의식·주의력이 변할 때
 * 말이 어눌하거나 한쪽 팔다리 힘이 빠질 때
-* 발작, 갑작스러운 심한 두통, 발열과 목 경직, 두부외상 후 새로 혼동하거나 졸릴 때
+* 발작, 갑작스러운 심한 두통, 발열과 목 경직, 두부외상 후 새로 혼란스러워하거나 졸릴 때
 * 구체적인 자해·타해 계획·의도·행동 또는 통제하기 어려운 초조·공격성으로 안전을 지킬 수 없으면 혼자 두지 말고 119 또는 응급의료기관의 도움을 받으십시오. 그 밖의 자살사고도 당일 의료진에게 알리고 **자살예방 상담전화** [**109**](tel:109)를 이용하십시오.
 
 **예약을 앞당겨 조기 평가**
