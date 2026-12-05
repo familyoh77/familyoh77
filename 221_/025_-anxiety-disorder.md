@@ -563,7 +563,7 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 
 ## <mark style="color:purple;">처방례</mark>
 
-> **처방례 1.** GAD - 초기치료, SSRI 단독
+> **처방례 1. GAD - 초기치료, SSRI 단독**
 >
 > ```
 > 렉사프로정 5 ㎎/T  1T  qd  조식 후  (첫 1~2주)
@@ -576,7 +576,7 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 >
 > 약제 정보: [<mark style="color:blue;">렉사프로정·5 ㎎</mark>](https://health.kr/drug/A11AOOOOO5475)
 
-> **처방례 2.** GAD - 초기치료, SNRI 단독 (SSRI 불내성 또는 기존 반응이 확인된 경우)
+> **처방례 2. GAD - 초기치료, SNRI 단독 (SSRI 불내성 또는 기존 반응이 확인된 경우)**
 >
 > ```
 > 이팩사엑스알서방캡슐 37.5 ㎎  1C  qd  조식 후  (첫 4~7일)
@@ -587,7 +587,7 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 >
 > 약제 정보: [<mark style="color:blue;">이팩사엑스알서방캡슐·37.5 ㎎</mark>](https://health.kr/drug/A11ADDDDD0700)
 
-> **처방례 3.** GAD - Buspirone 대안요법 (BZD 의존 위험 또는 SSRI/SNRI 불내성)
+> **처방례 3. GAD - Buspirone 대안요법 (BZD 의존 위험 또는 SSRI/SNRI 불내성)**
 >
 > ```
 > 보령부스파정 5 ㎎/T  1T  tid  식후  (초회용량)
@@ -599,7 +599,7 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 >
 > 약제 정보: [<mark style="color:blue;">보령부스파정·5 ㎎</mark>](https://health.kr/drug/A11A0930A0238)
 
-> **처방례 4.** GAD - 항우울제+단기 BZD 병용 (급성 불안·수면 장애 동반)
+> **처방례 4. GAD - 항우울제+단기 BZD 병용 (급성 불안·수면 장애 동반)**
 >
 > ```
 > 렉사프로정 5 ㎎/T  1T  qd  조식 후  (첫 1~2주)
@@ -614,7 +614,7 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 >
 > 약제 정보: [<mark style="color:blue;">렉사프로정·5 ㎎</mark>](https://health.kr/drug/A11AOOOOO5475) · [<mark style="color:blue;">리보트릴정·0.5 ㎎</mark>](https://health.kr/drug/A11ABBBBB1153)
 
-> **처방례 5.** GAD - Paroxetine IR 대안 (다른 1차 약물 불내성 또는 기존 치료반응이 확인된 경우)
+> **처방례 5. GAD - Paroxetine IR 대안 (다른 1차 약물 불내성 또는 기존 치료반응이 확인된 경우)**
 >
 > ```
 > 한독세로자트정 20 ㎎/T  0.5T  qd  조식 후  (첫 1~2주)
@@ -628,7 +628,7 @@ BZD 병합 기간은 8주가 최다 응답(28.1%)이었으나 4주·12주·지�
 >
 > 약제 정보: [<mark style="color:blue;">한독세로자트정·20 ㎎</mark>](https://health.kr/drug/A11A0740A0377)
 
-> **처방례 6.** GAD - 고령 환자
+> **처방례 6. GAD - 고령 환자**
 >
 > ```
 > 졸로푸트정 50 ㎎/T  0.5T  qd  조식 후  (첫 1~2주)
