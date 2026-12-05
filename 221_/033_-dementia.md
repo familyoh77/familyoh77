@@ -293,24 +293,33 @@
 * K-MMSE와의 관계 : CIST와 K-MMSE-2 총점 간 높은 상관관계가 보고됨
   * CIST는 총 30점이라도 연령·학력별 규준에 따라 인지저하 의심 여부를 판정하므로 K-MMSE 점수나 절단점으로 일대일 환산하지 않음
 
-#### <mark style="color:$primary;background-color:red;">일차진료용 상황별 인지 기능 검사 가이드 안</mark>
+#### <mark style="color:$primary;">일차진료에서 인지 기능 검사 선택</mark>
 
-* 입증된 프로토콜은 아님
+* 검사 목적, 가용 시간, 교육·문해력, 언어·감각·운동 기능 및 검사자의 시행 여건을 고려하여 선택
+* 아래는 주요 지침과 검사별 특성을 바탕으로 저자가 정리한 실무 안내임. 모든 검사를 순서대로 시행하는 프로토콜은 아님 <mark style="color:$info;">\[DETeCD-ADRD 검사도구 2025; SIGN 168]</mark>
 
-1. 시간이 부족할 때 (3\~5분) → **Mini-Cog**
-   * 민감도가 높고 교육 수준 영향이 적음
-   * 주의: 문맹·시력 저하 시 '시계 그리기'가 부적합할 수 있으므로 임상 판단으로 보완
-2. 기본 선별 (7\~10분) → **K-MMSE**
-   * 가장 광범위하게 사용
-   * 점수와 임상상이 불일치하거나 초기 장애가 의심되면 K-MoCA 등 추가 평가
-   * 해석: 검사판에 맞는 연령·학력별 국내 규준값을 적용하며 고정 절단점만으로 판정하지 않음
-   * 참고: **국가치매검진사업의 표준 1차 검사는 CIST**임
-     * 보건소·치매안심센터 연계 시 CIST의 연령·학력별 판정 결과를 확인하고 K-MMSE 점수와 직접 환산하지 않음
-3. 경증 치매·집행 기능 의심 (10\~15분) → **K-MoCA**
-   * 경도인지장애(MCI) 감별에 우수
-   * MMSE의 천장 효과(Ceiling effect) 보완
-4. 중증도 평가 (15\~20분) → **CDR** 또는 **GDS**
-   * 치매 단계(Staging) 평가, 경과 추적 및 장기요양 의사소견서 작성에 활용
+* **짧은 시간의 인지 선별 → Mini-Cog (약 2\~4분)**
+  * 인지저하 의심 여부를 신속히 선별하며, MCI보다 치매 탐지에 적합
+  * 정상 결과만으로 MCI·초기 인지저하를 배제하지 않음
+  * 문맹·시력 저하·운동 장애가 있으면 시계 그리기 수행이 제한될 수 있어 검사 선택과 해석에 주의
+* **일반적인 인지 선별·경과 평가 → K-MMSE (약 7\~10분)**
+  * 널리 사용되는 선택지이나, 모든 상황에서 우선하는 기본 검사는 아님
+  * 초기 인지저하에 대한 민감도가 낮고 천장 효과가 있어, 초기 장애가 의심되면 K-MoCA 등 추가 평가를 고려
+  * 검사판에 맞는 연령·학력별 규준을 적용하며 고정 절단점만으로 판정하지 않음
+* **MCI·초기 인지저하 또는 집행 기능 저하 의심 → K-MoCA (약 10\~15분)**
+  * 여러 인지 영역을 평가하여 초기 인지저하 탐지와 MMSE의 천장 효과 보완에 유용
+  * 검사만으로 MCI와 치매를 확정·감별하지 않으며, 일상생활의 독립성에 대한 평가를 함께 시행
+  * 낮은 교육수준·문해력이 점수에 영향을 줄 수 있으므로 한국판의 규준과 해석 기준을 적용
+* **국가치매검진사업·치매안심센터 연계 → CIST**
+  * 국가치매검진사업의 표준 1차 선별검사
+  * 연령·학력별 판정 결과를 확인하고 K-MMSE 점수나 절단점으로 일대일 환산하지 않음
+* **인지·일상기능을 종합한 중증도 평가 → CDR 또는 GDS**
+  * 인지 선별과 구분하여 치매 단계 평가와 경과 추적에 활용
+  * CDR은 환자·정보제공자 면담을 바탕으로 인지 저하와 일상기능 영향을 종합하며, 상대적으로 시간이 많이 소요됨
+
+* 공통 원칙 : 검사 점수를 병력, 정보제공자 면담 및 일상기능 평가와 함께 해석
+  * 검사 결과가 정상이어도 환자·보호자가 보고하는 변화와 불일치하거나 임상적 의심이 지속되면 정밀 신경심리평가 또는 전문의 평가를 고려
+  * 언어·교육·감각·운동 문제로 검사 수행이 제한되면 이를 인지저하로 단정하지 않고, 해당 특성에 적합하게 타당화된 도구 또는 전문평가를 고려
 
 **가정·대기실 자가 모니터링**
 
@@ -817,6 +826,8 @@ _<mark style="color:$info;">✽ 원인질환과 치매 발현을 함께 표시�
 * \[JAMA Neurol 2025] [The VasCog-2-WSO Criteria Consortium. Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia <mark style="background-color:red;">-</mark> The VasCog-2-WSO Criteria. JAMA Neurol. 2025;82(11):1103-1112.](https://doi.org/10.1001/jamaneurol.2025.3242) - 뇌졸중 관련 경로와 피질하 허혈성 경로를 포함한 혈관성 인지장애 진단 기준
 * [US Preventive Services Task Force. Screening for Cognitive Impairment in Older Adults: US Preventive Services Task Force Recommendation Statement. JAMA. 2020;323(8):757-763.](https://doi.org/10.1001/jama.2020.0435) - 무증상 지역사회 거주 65세 이상 성인의 인지 선별에 대한 I statement
 * [Atri A, et al. Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for primary care. Alzheimers Dement. 2025;21(6):e14333.](https://doi.org/10.1002/alz.14333) - 일차의료의 인지·기능 평가, 원인 감별과 의뢰; 2024년 온라인 공개, 2025년 정식 출판
+* \[DETeCD-ADRD 검사도구 2025] [Atri A, et al. The Alzheimer's Association clinical practice guideline for the diagnostic evaluation, testing, counseling, and disclosure of suspected Alzheimer's disease and related disorders (DETeCD-ADRD): Validated clinical assessment instruments. Alzheimers Dement. 2025;21(1):e14335.](https://doi.org/10.1002/alz.14335) - Table 4·5의 인지검사별 소요 시간·특성과 CDR 등 인지·기능 평가도구; 2024년 온라인 공개, 2025년 정식 출판
+* \[SIGN 168] [Burton JK, Soiza RL, Quinn TJ, on behalf of the SIGN 168 guideline development group. Guideline summary: assessment, diagnosis, care and support for people with dementia and their carers [Scottish Intercollegiate Guidelines Network SIGN Guideline 168]. Age Ageing. 2024;53(7):afae147.](https://doi.org/10.1093/ageing/afae147) - SIGN 168(2023)의 검사 선택 원칙과 시간·문해력·시행 여건에 따른 검사도구 구분
 * [Dickerson BC, et al. The Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for specialty care. Alzheimers Dement. 2025;21(1):e14337.](https://doi.org/10.1002/alz.14337) - 전문의 단계의 진단 검사·상담과 바이오마커 적용 범위
 * [Jack CR Jr, et al. Revised criteria for diagnosis and staging of Alzheimer's disease: Alzheimer's Association Workgroup. Alzheimers Dement. 2024;20(8):5143-5169.](https://doi.org/10.1002/alz.13859) - 생물학적 진단·병기 기준; 임상 적용 대상과 IWG 견해의 차이 확인
 * [Dubois B, et al. Alzheimer Disease as a Clinical-Biological Construct - An International Working Group Recommendation. JAMA Neurol. 2024;81(12):1304-1311.](https://doi.org/10.1001/jamaneurol.2024.3770) - 임상 증상과 바이오마커를 함께 해석하는 IWG 견해; 무증상자 진단에 관한 논쟁
