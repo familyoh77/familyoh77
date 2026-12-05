@@ -118,11 +118,15 @@
 
 ### <mark style="color:orange;">임상적 진단 기준</mark>
 
-* 이전 수준과 비교한 인지 변화에 대한 환자·보호자 또는 의료진의 우려
-* 연령·교육·언어·문화적 배경을 고려했을 때 ≥1개 인지 영역의 객관적 저하가 있음
-* 복잡한 업무에서 효율 저하·실수·보조 전략 사용은 있을 수 있으나 일상생활의 독립성은 유지
-* 인지 저하가 섬망 중에만 나타나는 것이 아니며 다른 정신질환만으로 더 잘 설명되지 않음
-* 치매(주요 신경인지장애)는 아님
+* MCI는 단일 검사로 진단하지 않으며, 환자·보호자 병력, 인지검사(필요시 정밀신경심리검사)와 일상생활 기능 평가를 종합하여 아래 기준에 따라 내리는 임상 진단임
+* 아래 기준은 DSM-5-TR 경도 신경인지장애 기준과 NIA-AA MCI 기준을 일차진료에 맞게 요약한 것임 <mark style="color:$info;">\[DSM-5-TR, Alzheimers Dement 2011]</mark>
+* 인지 저하 : 다음 두 가지를 모두 충족
+  * 이전 수준과 비교한 인지 변화에 대한 환자·보호자 또는 의료진의 우려
+  * 표준화 검사(가능하면 정밀신경심리검사)에서 연령·교육·언어·문화적 배경을 고려했을 때 1개 이상 인지 영역의 경미한 객관적 저하
+* 일상생활 기능 : 독립성 유지
+  * 복잡한 업무에서 효율 저하·실수·보조 전략 사용은 있을 수 있음
+* 배제 : 섬망 중에만 나타나지 않으며, 우울증 등 다른 정신질환으로 더 잘 설명되지 않음
+* 치매(주요 신경인지장애) 기준을 충족하지 않음
 
 {% hint style="info" %}
 **임상 적용 포인트** - MCI 진단 시 반드시 확인해야 함\
@@ -473,6 +477,8 @@ flowchart TD
 * \[Alzheimers Dement 2025] [Palmqvist S, et al. Alzheimer's Association Clinical Practice Guideline on the use of blood-based biomarkers in the diagnostic workup of suspected Alzheimer's disease within specialized care settings. Alzheimers Dement. 2025;21(7):e70535.](https://doi.org/10.1002/alz.70535) - 전문 진료에서 검사 성능에 따른 분류(triage)·확인검사 활용
 * \[Alzheimers Dement 2025] [Atri A, et al. Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for primary care. Alzheimers Dement. 2025;21(6):e14333.](https://doi.org/10.1002/alz.14333) - 일차진료의 인지·기능 평가, 원인 감별과 의뢰; 2024년 온라인 공개, 2025년 정식 출판
 * \[Alzheimers Dement 2024] [Jack CR Jr, et al. Revised criteria for diagnosis and staging of Alzheimer's disease: Alzheimer's Association Workgroup. Alzheimers Dement. 2024;20(8):5143-5169.](https://doi.org/10.1002/alz.13859) - 생물학적 진단·병기 기준; 임상 적용 대상과 IWG 견해의 차이 확인
+* \[DSM-5-TR] [American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR). 2022.](https://doi.org/10.1176/appi.books.9780890425787) - 경도 신경인지장애 진단 기준
+* \[Alzheimers Dement 2011] [Albert MS, et al. The diagnosis of mild cognitive impairment due to Alzheimer's disease: recommendations from the National Institute on Aging-Alzheimer's Association workgroups on diagnostic guidelines for Alzheimer's disease. Alzheimers Dement. 2011;7(3):270-279.](https://doi.org/10.1016/j.jalz.2011.03.008) - MCI 임상 진단 기준(NIA-AA)
 * \[JAMA Neurol 2024] [Dubois B, et al. Alzheimer Disease as a Clinical-Biological Construct - An International Working Group Recommendation. JAMA Neurol. 2024;81(12):1304-1311.](https://doi.org/10.1001/jamaneurol.2024.3770) - 임상 증상과 바이오마커를 함께 해석하는 IWG 견해; 무증상자 진단에 관한 논쟁
 * \[JAMA 2015] [Jansen WJ, et al. Prevalence of cerebral amyloid pathology in persons without dementia: a meta-analysis. JAMA. 2015;313(19):1924-1938.](https://doi.org/10.1001/jama.2015.4668) - 인지 정상·MCI의 연령별 아밀로이드 양성률
 * \[Dement Neurocogn Disord 2026] [Kang Y, Jahng S, Song M. National Age- and Education-Specific Normative Data for K-MoCA Total Score, Domain Index Scores, and K-MoCA-22. Dement Neurocogn Disord. 2026;25(3):164-177.](https://doi.org/10.12779/dnd.2026.25.3.164) - K-MoCA의 국내 연령·교육 수준별 규준과 점수 해석
