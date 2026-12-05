@@ -65,6 +65,23 @@
 
 ## <mark style="color:green;">주요 아형 및 임상 양상</mark>
 
+* 치매 증후군의 공통 요건과 원인별 진단을 구분하여 평가. 아래는 DSM-5-TR 공통 기준과 아형별 대표 임상 기준의 핵심 요건을 정리한 것으로, 바이오마커 기반 AD 진단·병기는 별도로 기술
+
+### <mark style="color:orange;">주요 신경인지장애의 공통 진단 기준</mark>
+
+* DSM-5-TR의 A\~D를 모두 충족 <mark style="color:$info;">\[DSM-5-TR]</mark>
+* **A. 객관적인 인지 저하** : 다음 6개 영역 중 ≥1개에서 이전 수준보다 상당한 저하가 있으며, 본인·정보제공자·임상의의 우려와 표준화 신경심리검사 또는 다른 정량적 임상 평가로 확인된 손상에 근거
+  1. 복합 주의력(complex attention) : 다중 작업, 집중력 유지, 암산 능력 저하
+  2. 집행기능(executive function) : 계획 수립, 의사 결정, 오류 수정, 정신적 유연성 저하
+  3. 학습·기억(learning & memory) : 같은 말 반복, 최근 정보 회상 곤란, 반복적인 상기 필요
+  4. 언어(language) : 이름·단어 회상, 표현·이해 또는 문법 능력 저하
+  5. 지각-운동(perceptual-motor) : 시공간 처리, 사물 인식 또는 익숙한 동작 수행의 장애
+  6. 사회 인지(social cognition) : 사회적 규범·타인의 감정에 대한 이해와 판단 저하
+* **B. 독립성 저해** : 인지 저하로 일상생활의 독립성이 저해되며, 적어도 금전·약물 관리 등 복잡한 도구적 일상생활활동에 도움이 필요
+* **C. 섬망과의 구분** : 인지 결손이 섬망의 맥락에서만 발생하는 것은 아님
+* **D. 다른 정신질환과의 구분** : 우울증·조현병 등 다른 정신질환으로 더 잘 설명되지 않음
+* 위의 ≥1개 영역은 공통 기준이며, 원인별 임상 기준에서 요구하는 인지 영역 수와 발현 양상은 별도로 적용
+
 ### <mark style="color:orange;">알츠하이머병(Alzheimer disease; AD)</mark>
 
 * 발생 연령 : 고령(대부분 ＞65세)
@@ -98,40 +115,36 @@
 * 기초적 작업 수행 장애 : 식사, 목욕, 옷 입기
 * 대소변 실금
 
-#### <mark style="color:$primary;">DSM-5-TR 진단 기준 : 알츠하이머병에 의한 주요 신경인지장애</mark>
+#### <mark style="color:$primary;">NIA-AA 2011 진단 기준의 핵심 요건</mark>
 
-**A. 주요 신경인지장애의 일반 기준**
+* **Probable AD dementia** : 치매의 임상 요건을 충족하고 다음을 확인 <mark style="color:$info;">\[NIA-AA 2011 치매]</mark>
+  * 수개월\~수년에 걸쳐 서서히 발병하며, 병력·관찰에서 인지 기능의 뚜렷한 악화가 확인됨
+  * 인지 양상은 다음 중 하나
+    * 기억형 : 최근 정보의 학습·회상 저하와 다른 인지 영역의 장애가 동반
+    * 비기억형 : 언어·시공간·집행기능 중 하나가 주된 장애이며 다른 인지 영역의 장애도 동반
+  * 뚜렷한 뇌혈관질환, DLB의 핵심 특징, bvFTD 또는 의미형·비유창성/비문법형 PPA의 뚜렷한 특징, 인지 저하를 상당히 설명할 다른 질환·약물 영향이 없어야 함
+* **Possible AD dementia** : AD에 합당한 인지 양상이지만 갑작스러운 발병·점진적 악화의 근거 불충분 등 비전형적 경과이거나, 뇌혈관질환·DLB 등 다른 원인의 기여가 함께 있는 경우
+  * 갑작스러운 발병이나 급격한 악화에서는 섬망·뇌졸중 등 즉각 평가할 원인을 먼저 확인
+* NIA-AA 2011의 치매 요건은 인지·행동 증상의 ≥2개 영역 장애를 요구하며, 위 DSM-5-TR 공통 기준의 ≥1개와 구분
+* 바이오마커는 AD 병리의 확실성을 높이는 데 활용하며, 임상적 치매 여부와 구분하여 해석
 
-1. 다음 <mark style="background-color:red;">여섯 가지</mark> 인지 영역 중 1개 이상에서 이전보다 상당한 저하가 있으며, 이는 (1) 본인·정보제공자·임상의의 우려와 (2) 표준화 신경심리검사 또는 다른 정량적 임상 평가로 확인된 상당한 손상에 근거함
-   1. complex attention : 다중 작업, 집중력 유지, 암산 능력 저하
-   2. executive function : 계획 수립, 의사 결정, 오류 수정, 정신적 유연성 등 감퇴
-   3. learning & memory : 같은 말을 반복, 쇼핑 목록을 기억할 수 없음, 자주 상기시켜야 함
-   4. language : 가족 이름 회상, 단어 회상("신발" 대신 "발에 있는 저것"), 문법 능력 저하
-   5. perceptual-motor : 익숙한 장소에서 길을 잃음, 익숙한 활동, 공간 작업 능력 저하
-   6. social cognition : 허용되는 사회적 범위를 벗어나는 행동, 사회적 표준에 대한 무감각, 안전에 대한 고려 없이 작업
-2. 인지 장애는 일상 활동의 수행에 지장을 줌. 예) 청구서 관리, 약물 관리 등의 complex instrumental activities of daily living에 조력자가 필요함
-3. 인지 결손은 delirium의 맥락에서만 발생하는 것은 아님
-4. 인지 결손은 우울증, 조현병 등의 다른 정신 질환으로 더 잘 설명되지 않음
+#### <mark style="color:$primary;">DSM-5-TR의 AD 추가 진단 요건(참고)</mark>
 
-**B\~D. 알츠하이머병에 의한 경우의 추가 기준**
-
-* B. 인지 장애가 잠행성으로 시작하여 점진적으로 진행(주요 신경인지장애에서는 적어도 2개 인지 영역의 장애)\*
-* C. 알츠하이머병에 의한 주요 신경인지장애의 확실성
-  1. Probable Alzheimer's disease : 다음 중 하나를 충족
-     1. 가족력 또는 유전자검사로 확인된 원인성 AD 유전자 변이의 증거가 있음
-     2. 다음 두 임상 조건을 모두 충족
-        * learning & memory와 최소 하나의 다른 인지 영역에서 분명한 저하
-        * 장기간의 뚜렷한 정체기 없이 꾸준하고 점진적인 인지 저하
-  2. Possible Alzheimer's disease : 원인성 유전자 변이의 증거가 없고 위 두 임상 조건을 모두 충족하지는 않지만, 임상적으로 AD가 가능한 경우
+* A. 위 주요 신경인지장애의 공통 기준을 충족
+* B. 잠행성 발병과 점진적인 진행이 있으며, 주요 신경인지장애에서는 ≥2개 인지 영역의 장애가 필요
+* C. Probable AD : 원인성 AD 유전자 변이의 증거가 있거나, 다음 두 조건을 모두 충족
+  * 학습·기억과 최소 하나의 다른 인지 영역에서 분명한 저하
+  * 장기간의 뚜렷한 정체기 없이 꾸준하고 점진적인 인지 저하
+* Probable 요건을 충족하지 않으면 possible AD로 분류하되, A·B·D는 충족해야 함
 * D. 이 장애는 뇌혈관 질환, 다른 신경퇴행성 질환, substance의 영향, 또는 다른 정신/신경/전신 질환으로 더 잘 설명되지 않음
-
-> _\*A의 "1개 이상"은 원인과 무관한 '주요 신경인지장애'의 일반 기준이며, 'AD'에 의한 경우에는 2개 이상을 요구함_
+* 2024년 9월 개정에서 probable AD의 C 기준에 있던 혼합 원인 배제 조건은 삭제되었으며, NIA-AA 2011의 probable·possible 분류와 동일시하지 않음 <mark style="color:$info;">\[DSM-5-TR 2024 개정]</mark>
 
 #### <mark style="color:$primary;">알츠하이머병의 진단 기준 체계</mark> <a href="#undefined-12" id="undefined-12"></a>
 
 * 진료 현장에서는 임상 증후군(MCI·치매)을 먼저 판정하고, 원인으로 AD를 추정한 뒤 필요하면 바이오마커로 확인함 [<mark style="color:$info;">\[DETeCD-ADRD 2025\]</mark>](https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.14337)
   * 환자·정보제공자 병력, 객관적 인지평가, 기능 평가, 신경학적 진찰, 단계별 검사를 통합하여 진단하고, 결과를 환자·보호자에게 설명·상담
 * 바이오마커 결과의 해석과 항아밀로이드 치료 적격성 판단에는 아래 진단 체계의 차이를 알아야 함
+  * 2024 Alzheimer's Association 기준은 AD의 생물학적 진단·병기 체계이며, 일차진료의 단계별 평가 절차나 치료 프로토콜을 제시하는 임상진료지침과는 구분
 
 <table><thead><tr><th width="150">체계</th><th width="120">성격</th><th>진료에서 알아 둘 점</th></tr></thead><tbody><tr><td><strong>NIA-AA 2011</strong></td><td>임상 기준</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/21514249/">MCI due to AD</a><mark style="background-color:red;">와</mark> <a href="https://pubmed.ncbi.nlm.nih.gov/21514250/">Dementia due to AD</a>를 핵심 임상 기준으로 진단; 바이오마커는 AD 병리의 확실성을 높이는 보조 수단</td></tr><tr><td><a href="https://www.alz.org/research/for_researchers/diagnostic-criteria-guidelines"><strong>2024 Alzheimer's Association</strong></a></td><td>생물학적 정의</td><td>핵심(Core 1) 바이오마커(아밀로이드 PET, CSF, 성능이 검증된 혈액 p-tau217 등)가 양성이면 AD로 정의; 임상 병기(0~6단계)와 생물학적 병기(A~D단계)를 따로 매김</td></tr><tr><td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12010406/"><strong>IWG 2024</strong></a></td><td>임상-생물학적 정의</td><td>증상과 바이오마커가 함께 있어야 AD로 진단; 증상 없는 바이오마커 양성자는 '위험 상태(at risk)'</td></tr></tbody></table>
 
@@ -139,31 +152,30 @@
 * 혼합 병리가 흔하므로 바이오마커 양성만으로 치매의 원인을 AD 하나로 확정하지 않음
 * <mark style="background-color:red;">NINCDS-ADRDA 기준(1984년)은 과거의 임상 진단 기준으로, 현재는 NIA-AA 2011 이후 기준으로 대체됨</mark>
 
-### <mark style="color:orange;">혈관성 치매(Vascular dementia)</mark>
+### <mark style="color:orange;">혈관성 인지장애·치매(Vascular cognitive impairment and dementia; VCID)</mark>
 
-* 뇌혈관질환과 관련된 인지 저하
-* 뇌졸중 후 갑자기 시작하거나 계단식으로 진행할 수 있으며, 소혈관질환에서는 뚜렷한 뇌졸중 없이 서서히 진행하기도 함
-* 인지 능력의 저하는 정보 처리 속도, 복잡한 주의력 및 frontal-executive 기능에서 현저함
+* 뇌혈관 손상에 의한 인지 저하; 경도인지장애와 치매를 포괄
 
-#### <mark style="color:$primary;">ICD-10 진단 기준</mark>
+#### <mark style="color:$primary;">VasCog-2-WSO 2025 진단 기준의 핵심 요건</mark>
 
-* A. 치매의 일반 기준에서 기술한 대로 특정 수준의 중증도를 가진 인지 기능의 쇠퇴와 장애의 증거
-* B. higher cognitive function에서의 균등하지 않은 장애. 장애가 있는 부분이 있고 그렇지 않은 부분이 있음. 기억에는 심한 장애가 있으면서 사고, 추론, 정보 처리 과정 등에서는 아주 경미한 장애만 가질 수 있음
-* C. 다음 중 하나 또는 그 이상의 국소적 뇌 손상의 증거가 있음
-  1. 사지의 편측 강직성 약화
-  2. 편측 심부 건반사 항진
-  3. extensor plantar response
-  4. pseudobulbar palsy
-* D. 병인으로서 치매와 관련되었다고 판단할 만한 중요한 뇌혈관 질환의 병력, 진찰, 검사 증거가 있음
-* <mark style="background-color:red;">위 ICD-10 기준은 국소 신경학적 징후를 요구하므로 소혈관질환에 의한 잠행성 혈관성 인지장애를 충분히 포괄하지 못함. 현재는 VasCog-2-WSO 기준 등으로 뇌졸중 관련 경로와 피질하 허혈성 경로를 구분하여 평가함</mark> <mark style="color:$info;">\[JAMA Neurol 2025]</mark>
+* 객관적 인지 저하를 확인하고 독립성 유지 여부에 따라 경도인지장애·치매를 구분. 마비 등 신체장애의 영향은 구별 <mark style="color:$info;">\[JAMA Neurol 2025]</mark>
+* **혈관성 원인을 지지하는 임상 양상** : 다음 중 하나
+  * 뇌졸중과 인지 저하 발생의 시간적 관련성; 뇌졸중 후 3개월을 넘어 지속되는 저하를 평가의 지침으로 삼음
+  * 뇌졸중·TIA 병력 없이 피질하 허혈성 병리와 관련된 주의력·처리 속도·집행기능 중심의 점진적 저하
+* **유의한 뇌혈관질환의 영상 근거** : MRI 우선, 불가능하면 CT. 다음 중 하나 이상
+  * 다발성 경색 또는 광범위·전략적 부위의 단일 경색
+  * 뇌간 외 열공 ≥2개; 전략적 위치 또는 광범위 백질 고신호 동반 시 1개도 가능
+  * 광범위하고 융합된 백질 고신호
+  * 크거나 뇌엽·전략적 위치의 뇌내출혈 1개, 또는 뇌내출혈 ≥2개
+* 미세출혈·피질 표재 철침착만으로는 위 영상 요건을 충족하지 않음
+* **확실성** : 임상 요건을 영상이 뒷받침하거나 임상·유전 근거가 함께 있으면 probable; 임상 요건은 맞지만 영상·유전 근거를 이용할 수 없으면 possible
+* 병변의 위치·범위와 인지 양상의 관련성을 판단하며, 경미한 영상 변화나 혈관 위험인자만으로 확정하지 않음. AD·DLB 등이 기여하면 혼합 원인과 주된 원인을 명시
 
 ### <mark style="color:orange;">루이소체치매(Dementia with Lewy bodies; DLB)</mark> <a href="#dementia-with-lewy-bodies" id="dementia-with-lewy-bodies"></a>
 
 * 파킨슨 운동 증상이 시작되기 전 또는 1년 이내에 치매 발생 (파킨슨병 치매와의 감별 기준)
 * Lewy body : 뇌간, 변연계, 전뇌 및 신피질에 α-synuclein 및 ubiquitin을 함유하는 intraneuronal inclusion
 * 주의력 및 executive 기능 결함이 서서히 진행
-* 2017 DLB Consortium 핵심 임상 특징 : 인지 변동, 반복적이고 구체적인 환시, REM수면행동장애, 자발성 파킨슨증
-* 지표 바이오마커(indicative biomarkers) : 선조체 dopamine transporter 섭취 감소, MIBG 심근섭취 감소, 수면다원검사에서 REM수면 무긴장 소실
 * ChEI는 DLB·PDD에서 인지 변동·환시 개선 근거가 있어 1차로 고려
   * <mark style="background-color:red;">rivastigmine은 파킨슨병 치매에 허가되어 있으며, DLB에는 허가 외 사용</mark>
 * DLB와 파킨슨병 치매의 1년 규칙은 임상적 명명 규칙이며, 서로 완전히 다른 병태생리라는 의미는 아님
@@ -172,16 +184,64 @@
 **DLB의 neuroleptic sensitivity** <mark style="background-color:red;">:</mark> 항정신병제에 대한 심한 과민반응은 DLB의 지지 임상 특징으로, 급격하고 심한 파킨슨증 악화, 의식저하, 자율신경 불안정, 신경이완제 악성증후군 및 사망을 초래할 수 있음. Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여 금기이며, 다른 전형적 항정신병제도 회피
 {% endhint %}
 
+#### <mark style="color:$primary;">2017 DLB Consortium 진단 기준의 핵심 요건</mark>
+
+* **필수** : 일상생활·사회·직업 기능에 지장을 주는 진행성 인지 저하(치매). 초기에는 기억보다 주의력·집행기능·시공간 기능 저하가 두드러질 수 있음 <mark style="color:$info;">\[Neurology 2017]</mark>
+* **핵심 임상 특징** : 인지·주의력·각성의 뚜렷한 변동, 반복적이고 구체적인 환시, REM수면행동장애, 자발성 파킨슨증
+* **지표 바이오마커** : SPECT·PET에서 선조체 dopamine transporter 섭취 감소, MIBG 심근섭취 감소, 수면다원검사에서 REM수면 무긴장 소실
+* **판정**
+  * Probable DLB : 핵심 임상 특징 ≥2개, 또는 핵심 임상 특징 1개＋지표 바이오마커 ≥1개
+  * Possible DLB : 핵심 임상 특징 1개이고 지표 바이오마커가 없거나, 핵심 임상 특징 없이 지표 바이오마커 ≥1개
+  * 바이오마커만으로 probable DLB를 진단하지 않음
+* 다른 뇌질환·전신질환이 임상상을 충분히 설명하거나 파킨슨증이 중증 치매 단계에서만 처음 나타나면 진단 가능성이 낮아짐. 다른 병리의 동반만으로 DLB가 배제되는 것은 아님
+
+### <mark style="color:orange;">파킨슨병 치매(Parkinson disease dementia; PDD)</mark>
+
+#### <mark style="color:$primary;">MDS 2007 진단 기준의 핵심 요건</mark>
+
+* 확립된 파킨슨병을 배경으로 잠행성·점진적인 인지 저하가 발생 <mark style="color:$info;">\[Mov Disord 2007]</mark>
+* 주의력·집행기능·시공간 기능·기억의 네 핵심 영역 중 ≥2개에서 저하가 확인됨
+* 인지 저하 자체가 일상생활을 방해하며, 운동·자율신경 증상만으로 인한 기능 저하와 구분
+* 섬망·약물·전신질환·주요우울증 등으로 인지장애가 더 잘 설명되는지 확인
+* 환각·망상·무감동 등의 행동 증상은 진단을 지지하지만 필수는 아님
+* 치매가 파킨슨 운동 증상보다 먼저 또는 1년 이내에 발생하면 DLB로 구분. 발병 순서가 불명확하거나 비전형적 인지 양상·다른 원인의 기여가 있으면 전문평가로 probable·possible을 구분
+* 파킨슨병의 진단·관리는 ☞ [파킨슨병](035_-parkinsons-disease.md) 참조
+
 ### <mark style="color:orange;">전두측두치매(Frontotemporal dementia; FTD)</mark>
 
 * 전두엽 및 측두엽에 주로 영향을 미치는 일차적인 신경 퇴행성 질환 그룹; 유전 경향 있음
 * 점진적 발병 및 악화
 * 조기에 현저한 성격 및 행동 변화(예: executive 기능 장애, <mark style="background-color:red;">무감동</mark>, social cognition 악화, 반복적 행동 및 식이 변화), 언어 결함(paraphasias, anomia, 유창성 감소)
 * Progressive supranuclear palsy, corticobasal syndrome, amyotrophic lateral sclerosis와 임상·병리학적으로 중첩될 수 있음
-* 기억력, 시공간 능력은 비교적 유지됨
+* 초기에는 기억·시공간 기능이 상대적으로 보존될 수 있으나, 기억장애가 있다고 bvFTD를 배제하지 않음
 * tau 또는 TDP-43 단백병증이 주된 기전(AD와는 다른 기전)
-* 임상 아형 : 행동변이형(bvFTD, <mark style="color:$info;">\[Brain 2011]</mark> 기준)과 원발진행실어증(PPA; 비유창형·의미형). 로고페닉형 PPA는 대개 AD 병리
+* 주요 임상 발현 : 행동변이형(bvFTD)과 언어 우세형. 언어 우세형은 PPA 기준에 따라 분류하되, PPA 전체를 FTD 병리와 동일시하지 않음
 * 행동 증상에는 SSRI·trazodone을 제한적 근거로 사용하며, ChEI는 행동 악화 가능성 때문에 권고하지 않음
+
+#### <mark style="color:$primary;">bvFTD 진단 기준의 핵심 요건(FTDC 2011)</mark>
+
+* **필수** : 관찰 또는 정보제공자 병력에서 확인된 진행성 행동·인지 저하 <mark style="color:$info;">\[Brain 2011]</mark>
+* **Possible bvFTD** : 다음 6가지 중 ≥3개. 증상은 일회성이 아니라 지속되거나 반복되어야 함
+  1. 초기 행동 탈억제
+  2. 초기 무감동 또는 자발적 활동 개시 저하
+  3. 초기 공감·동정심 상실
+  4. 초기 보속적·상동적·강박적 또는 의례적 행동
+  5. 과구강성·식이 변화
+  6. 집행기능 저하와 일화기억·시공간 기능의 상대적 보존이 함께 있는 신경심리 양상
+* '초기'는 일반적으로 발병 후 첫 3년 이내를 뜻하며, 엄격한 시간 절단점은 아님
+* **Probable bvFTD** : possible 요건＋뚜렷한 기능 저하＋전두엽 및/또는 전측두엽 위축(MRI·CT) 또는 같은 부위의 관류·대사 저하(SPECT·PET)
+* **배제 요건** : 다른 비퇴행성 신경계·의학적 질환 또는 정신질환으로 더 잘 설명되지 않아야 함. Probable에서는 AD나 다른 신경퇴행성 질환을 강하게 시사하는 바이오마커가 없어야 함
+* 기억·시공간 기능의 상대적 보존은 여섯 특징 중 하나의 구성 요건이며, 모든 bvFTD 환자에게 필수인 것은 아님
+
+#### <mark style="color:$primary;">원발진행실어증(PPA) 진단·분류 기준의 핵심 요건(2011)</mark>
+
+* 발병 초기부터 언어장애가 가장 두드러지고 일상기능 저하의 주된 원인이며, 서서히 진행함 <mark style="color:$info;">\[Neurology 2011]</mark>
+* 뇌졸중·종양 등 다른 원인이나 정신질환으로 더 잘 설명되지 않아야 하며, 초기의 현저한 일화·시각 기억장애, 시지각장애 또는 행동장애가 주된 양상이면 PPA 진단을 재검토
+* 공통 요건을 확인한 뒤 다음 언어 특징으로 아형을 분류
+
+<table><thead><tr><th width="160">아형</th><th>핵심 특징</th><th>추가 요건</th></tr></thead><tbody><tr><td>비유창성/비문법형</td><td>비문법적 언어 산출 또는 말실행증에 의한 힘들고 끊기는 발화 중 ≥1개</td><td>복잡한 문장 이해 저하, 단일 단어 이해 보존, 사물 지식 보존 중 ≥2개</td></tr><tr><td>의미형</td><td>이름대기 저하와 단일 단어 이해 저하가 모두 있음</td><td>사물 지식 저하, 표면 난독·난서, 따라 말하기 보존, 문법·운동성 발화 보존 중 ≥3개</td></tr><tr><td>로고페닉형</td><td>자발화·이름대기에서 단어 인출 저하와 구·문장 따라 말하기 저하가 모두 있음</td><td>음운 오류, 단어 이해·사물 지식 보존, 운동성 발화 보존, 뚜렷한 비문법성 부재 중 ≥3개</td></tr></tbody></table>
+
+* 임상 분류와 원인 병리는 일대일로 대응하지 않으며, 로고페닉형은 흔히 AD 병리와 관련됨. 언어·신경심리검사와 영상 등을 종합하여 전문평가
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
@@ -841,7 +901,9 @@ _<mark style="color:$info;">✽ 원인질환과 치매 발현을 함께 표시�
 
 * <mark style="background-color:red;">\[NICE NG239]</mark> [<mark style="background-color:yellow;">NICE. Vitamin B12 deficiency in over 16s: diagnosis and management. NICE guideline NG239. 2024.</mark>](https://www.nice.org.uk/guidance/ng239/chapter/Recommendations) <mark style="background-color:yellow;">- B12 경계 결과에서 증상·징후에 따른 MMA 추가 검사와 해석</mark>
 * [<mark style="background-color:yellow;">Volkert D, et al. ESPEN practical guideline: Clinical nutrition and hydration in geriatrics. Clin Nutr. 2022;41(4):958-989.</mark>](https://www.espen.org/files/ESPEN-Guidelines/ESPEN_practical_guideline_Clinical_nutrition_and_hydration_in_geriatrics.pdf) <mark style="background-color:yellow;">- 고령자의 탈수 평가와 혈청 삼투질농도 해석</mark>
-* [American Psychiatric Association. DSM-5-TR Update: Supplement to the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision. September 2024.](https://www.psychiatry.org/getmedia/2ed086b0-ec88-42ec-aa0e-f442e4af74e6/APA-DSM5TR-Update-September-2024.pdf) - probable AD 기준의 mixed etiology 조건 삭제; D 기준 유지
+* \[DSM-5-TR] American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders. 5th ed., text rev. American Psychiatric Association Publishing; 2022. - 주요 신경인지장애의 공통 진단 기준
+* \[NIA-AA 2011 치매] [McKhann GM, et al. The diagnosis of dementia due to Alzheimer's disease: recommendations from the National Institute on Aging-Alzheimer's Association workgroups on diagnostic guidelines for Alzheimer's disease. Alzheimers Dement. 2011;7(3):263-269.](https://doi.org/10.1016/j.jalz.2011.03.005) - probable·possible AD dementia의 임상 진단 기준
+* \[DSM-5-TR 2024 개정] [American Psychiatric Association. DSM-5-TR Update: Supplement to the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision. September 2024.](https://www.psychiatry.org/getmedia/2ed086b0-ec88-42ec-aa0e-f442e4af74e6/APA-DSM5TR-Update-September-2024.pdf) - probable AD 기준의 mixed etiology 조건 삭제; D 기준 유지
 * [van Dyck CH, et al. Lecanemab in Early Alzheimer's Disease. N Engl J Med. 2023;388(1):9-21.](https://doi.org/10.1056/NEJMoa2212948) - Clarity AD; 2022년 온라인 공개, 2023년 정식 출판
 * [Sims JR, et al. Donanemab in Early Symptomatic Alzheimer Disease: The TRAILBLAZER-ALZ 2 Randomized Clinical Trial. JAMA. 2023;330(6):512-527.](https://doi.org/10.1001/jama.2023.13239) - ARIA-E·ARIA-H 빈도
 * \[JAMA Neurol 2025] [The VasCog-2-WSO Criteria Consortium. Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia <mark style="background-color:red;">-</mark> The VasCog-2-WSO Criteria. JAMA Neurol. 2025;82(11):1103-1112.](https://doi.org/10.1001/jamaneurol.2025.3242) - 뇌졸중 관련 경로와 피질하 허혈성 경로를 포함한 혈관성 인지장애 진단 기준
@@ -855,7 +917,9 @@ _<mark style="color:$info;">✽ 원인질환과 치매 발현을 함께 표시�
 * <mark style="background-color:red;">\[Alzheimers Dement 2025]</mark> [Palmqvist S, et al. Alzheimer's Association Clinical Practice Guideline on the use of blood-based biomarkers in the diagnostic workup of suspected Alzheimer's disease within specialized care settings. Alzheimers Dement. 2025;21(7):e70535.](https://doi.org/10.1002/alz.70535) - 인지장애 환자의 전문 진료 환경에서 혈액 바이오마커 사용; 무증상 일반인 선별과 구분
 * [American Geriatrics Society 2023 updated AGS Beers Criteria](https://doi.org/10.1111/jgs.18372) - BZD·Z-drug의 고령자 위험과 ChEI 관련 서맥·실신; 상세 약물 검토는 ☞ [고령 환자 진료](../231_/215_-elderly.md) 참조
 * [NICE. Dementia: assessment, management and support for people living with dementia and their carers. NICE guideline NG97. 2018.](https://www.nice.org.uk/guidance/ng97/chapter/Recommendations) - 치매 유형별 약물 선택, 행동·심리 증상과 돌봄 지원
-* [McKeith IG, et al. Diagnosis and management of dementia with Lewy bodies: Fourth consensus report of the DLB Consortium. Neurology. 2017;89(1):88-100.](https://doi.org/10.1212/WNL.0000000000004058) - 루이소체치매의 핵심 임상 특징·바이오마커와 약물 주의사항
+* \[Neurology 2017] [McKeith IG, et al. Diagnosis and management of dementia with Lewy bodies: Fourth consensus report of the DLB Consortium. Neurology. 2017;89(1):88-100.](https://doi.org/10.1212/WNL.0000000000004058) - 루이소체치매의 핵심 임상 특징·바이오마커와 약물 주의사항
+* \[Mov Disord 2007] [Emre M, et al. Clinical diagnostic criteria for dementia associated with Parkinson's disease. Mov Disord. 2007;22(12):1689-1707.](https://doi.org/10.1002/mds.21507) - MDS 파킨슨병 치매의 임상 진단 기준
+* \[Neurology 2011] [Gorno-Tempini ML, et al. Classification of primary progressive aphasia and its variants. Neurology. 2011;76(11):1006-1014.](https://doi.org/10.1212/WNL.0b013e31821103e6) - PPA의 공통 요건과 세 임상 아형의 진단·분류 기준
 * \[Brain 2011] [Rascovsky K, et al. Sensitivity of revised diagnostic criteria for the behavioural variant of frontotemporal dementia. Brain. 2011;134(Pt 9):2456-2477.](https://doi.org/10.1093/brain/awr179) - bvFTD 진단 기준
 * \[APA 2016] [Reus VI, et al. The American Psychiatric Association Practice Guideline on the Use of Antipsychotics to Treat Agitation or Psychosis in Patients With Dementia. Am J Psychiatry. 2016;173(5):543-546.](https://doi.org/10.1176/appi.ajp.2015.173501) - 치매 환자 항정신병약물의 최소 용량·기간과 감량 시도
 * \[JAMA 2025] [Baker LD, et al. Structured vs Self-Guided Multidomain Lifestyle Interventions for Global Cognitive Function: The US POINTER Randomized Clinical Trial. JAMA. 2025;334(8):681-691.](https://doi.org/10.1001/jama.2025.12923) - 인지저하 위험이 높은 성인의 다영역 생활습관 중재; 이미 치매로 진단된 환자의 치료 효과로 일반화하지 않음
