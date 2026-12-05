@@ -2,7 +2,8 @@
 
 ## <mark style="color:green;">일반 사항</mark>
 
-* 주의력, 집행 기능, 언어, 학습·기억, 지각-운동 또는 사회 인지 중 1개 이상의 인지 영역이 이전보다 저하되어 독립적인 일상생활 수행을 방해하는 임상 증후군
+* 복합 주의력, 집행 기능, 언어, 학습·기억, 지각-운동 또는 사회 인지 중 1개 이상의 인지 영역에서 이전 수준보다 뚜렷한 저하가 객관적으로 확인되고, 이로 인해 일상생활의 독립성이 저해되는 임상 증후군
+  * DSM-5-TR의 주요 신경인지장애(Major Neurocognitive Disorder)는 임상적으로 치매에 대체로 대응하며, 알츠하이머병·혈관성 질환·루이소체병 등 원인에 따른 아형을 명시하는 진단 범주임
 * 원인에 따라 진행성, 계단식 또는 비교적 안정된 경과를 보일 수 있음
 * 대부분 65세 이후 발생하며 연령이 가장 강한 위험인자
   * 65세 미만에서도 발생할 수 있으며 이때는 비전형적·유전성·교정 가능한 원인을 포함한 평가가 중요
@@ -53,12 +54,14 @@
 
 **그 외 위험인자**
 
-* 수정 불가 인자 : 고령, 가족력
-* 인지·정신 관련 : 경도인지장애(MCI), 수면 장애(수면무호흡증, 수면 분절, 수면 시간 단축)
+* 교정 불가 인자 : 고령, 가족력, APOE ε4 대립유전자 보유
+* 인지·정신 관련 : 경도인지장애(MCI), 수면장애(수면무호흡증, 수면 분절, 수면 시간 단축)
 * 대사·혈관 관련 : 심방세동, 뇌졸중(허혈성/출혈성), 만성콩팥병, 고호모시스테인혈증
-* 유전·약물 : APOE ε4 대립유전자 보유, 항콜린제 사용
+* 약물 : 항콜린제, benzodiazepine 장기 사용
   * 항콜린 부담(anticholinergic burden)은 인지 수행 저하를 유발할 수 있고, 누적 노출은 관찰 연구에서 치매 위험 증가와 연관됨
-    * <mark style="background-color:red;">대표 약제 : TCA, oxybutynin, 1세대 항히스타민 → 고령 환자에서 정기적 복용 약물 점검 필수</mark>
+    * 대표 약제 : TCA, 1세대 항히스타민제, 방광 항무스카린제(oxybutynin 등), 항파킨슨 항콜린제(benztropine 등)
+  * benzodiazepine 장기 투여도 관찰 연구에서 치매 위험 증가와 연관됨
+  * 고령 환자에서 정기적 복용 약물 점검 필수
 
 ## <mark style="color:green;">주요 아형 및 임상 양상</mark>
 
@@ -69,7 +72,9 @@
 * 기대 여명 : 진단 후 3\~11년
   * 주요 사망 원인 : 탈수, 영양실조, 감염
 
-#### <mark style="color:$primary;">조기 변화</mark>
+#### <mark style="color:$primary;">임상 양상</mark>
+
+##### <mark style="color:cyan;">조기 변화</mark>
 
 * 일상생활에 지장을 주는 기억력 상실 : 가장 흔한 초기 증상
   * 상실 기억 내역 : 이름, 전화번호, 최근의 대화/행동, 중요한 일정
@@ -85,118 +90,70 @@
 * 성격 및 감정 변화 : 무관심, 위축, 우울, 기타 성격 변화
 * 직장 또는 사회 활동에서 멀어짐
 
-#### <mark style="color:$primary;">후기 변화</mark>
+##### <mark style="color:cyan;">후기 변화</mark>
 
 * 정신/행동 증상 : 화/공격적 행동(일부에서는 수동적 행동), 환각, 망상
 * 방향 감각 상실, 돌아다님(친숙한 장소에서 길을 잃음)
 * 기초적 작업 수행 장애 : 식사, 목욕, 옷 입기
 * 대소변 실금
 
-#### <mark style="color:$primary;">DSM-5-TR 진단 기준 (Major neurocognitive disorder due to Alzheimer's disease)</mark>
+#### <mark style="color:$primary;">DSM-5-TR 진단 기준 : 알츠하이머병에 의한 주요 신경인지장애</mark>
 
-A. Major neurocognitive disorder에 부합
+**A. 주요 신경인지장애의 일반 기준**
 
-1. 다음 <mark style="background-color:red;">여섯 가지</mark> 인지 영역 중 ≥1개에서 이전보다 상당한 저하가 있으며, 이는 (1) 본인·정보제공자·임상의의 우려와 (2) 표준화 신경심리검사 또는 다른 정량적 임상 평가로 확인된 상당한 손상에 근거함
-   * complex attention : 다중 작업, 집중력 유지, 암산 능력 저하
-   * executive function : 계획 수립, 의사 결정, 오류 수정, 정신적 유연성 등 감퇴
-   * learning & memory : 같은 말을 반복, 쇼핑 목록을 기억할 수 없음, 자주 상기시켜야 함
-   * language : 가족 이름 회상, 단어 회상("신발" 대신 "발에 있는 저것"), 문법 능력 저하
-   * perceptual-motor : 익숙한 장소에서 길을 잃음, 익숙한 활동, 공간 작업 능력 저하
-   * social cognition : 허용되는 사회적 범위를 벗어나는 행동, 사회적 표준에 대한 무감각, 안전에 대한 고려 없이 작업
+1. 다음 <mark style="background-color:red;">여섯 가지</mark> 인지 영역 중 1개 이상에서 이전보다 상당한 저하가 있으며, 이는 (1) 본인·정보제공자·임상의의 우려와 (2) 표준화 신경심리검사 또는 다른 정량적 임상 평가로 확인된 상당한 손상에 근거함
+   1. complex attention : 다중 작업, 집중력 유지, 암산 능력 저하
+   2. executive function : 계획 수립, 의사 결정, 오류 수정, 정신적 유연성 등 감퇴
+   3. learning & memory : 같은 말을 반복, 쇼핑 목록을 기억할 수 없음, 자주 상기시켜야 함
+   4. language : 가족 이름 회상, 단어 회상("신발" 대신 "발에 있는 저것"), 문법 능력 저하
+   5. perceptual-motor : 익숙한 장소에서 길을 잃음, 익숙한 활동, 공간 작업 능력 저하
+   6. social cognition : 허용되는 사회적 범위를 벗어나는 행동, 사회적 표준에 대한 무감각, 안전에 대한 고려 없이 작업
 2. 인지 장애는 일상 활동의 수행에 지장을 줌. 예) 청구서 관리, 약물 관리 등의 complex instrumental activities of daily living에 조력자가 필요함
 3. 인지 결손은 delirium의 맥락에서만 발생하는 것은 아님
 4. 인지 결손은 우울증, 조현병 등의 다른 정신 질환으로 더 잘 설명되지 않음
 
-B. 인지 장애가 잠행성으로 시작하여 점진적으로 진행(주요 신경인지장애에서는 적어도 2개 인지 영역의 장애)
+**B\~D. 알츠하이머병에 의한 경우의 추가 기준**
 
-C. 알츠하이머병에 의한 주요 신경인지장애의 확실성
+* B. 인지 장애가 잠행성으로 시작하여 점진적으로 진행(주요 신경인지장애에서는 적어도 2개 인지 영역의 장애)\*
+* C. 알츠하이머병에 의한 주요 신경인지장애의 확실성
+  1. Probable Alzheimer's disease : 다음 중 하나를 충족
+     1. 가족력 또는 유전자검사로 확인된 원인성 AD 유전자 변이의 증거가 있음
+     2. 다음 두 임상 조건을 모두 충족
+        * learning & memory와 최소 하나의 다른 인지 영역에서 분명한 저하
+        * 장기간의 뚜렷한 정체기 없이 꾸준하고 점진적인 인지 저하
+  2. Possible Alzheimer's disease : 원인성 유전자 변이의 증거가 없고 위 두 임상 조건을 모두 충족하지는 않지만, 임상적으로 AD가 가능한 경우
+* D. 이 장애는 뇌혈관 질환, 다른 신경퇴행성 질환, substance의 영향, 또는 다른 정신/신경/전신 질환으로 더 잘 설명되지 않음
 
-* Probable Alzheimer's disease : 다음 중 하나를 충족
-  1. 가족력 또는 유전자검사로 확인된 원인성 AD 유전자 변이의 증거가 있음
-  2. 다음 두 임상 조건을 모두 충족
-     * learning & memory와 최소 하나의 다른 인지 영역에서 분명한 저하
-     * 장기간의 뚜렷한 정체기 없이 꾸준하고 점진적인 인지 저하
-* Possible Alzheimer's disease : 원인성 유전자 변이의 증거가 없고 위 두 임상 조건을 모두 충족하지는 않지만, 임상적으로 AD가 가능한 경우
-
-D. 이 장애는 뇌혈관 질환, 다른 신경퇴행성 질환, substance의 영향, 또는 다른 정신/신경/전신 질환으로 더 잘 설명되지 않음
+> _\*A의 "1개 이상"은 원인과 무관한 '주요 신경인지장애'의 일반 기준이며, 'AD'에 의한 경우에는 2개 이상을 요구함_
 
 #### <mark style="color:$primary;">알츠하이머병의 진단 기준 체계</mark> <a href="#undefined-12" id="undefined-12"></a>
 
-* <mark style="color:$info;">NIA-AA 2011 임상 단계</mark>
-  1. [Preclinical AD](https://pubmed.ncbi.nlm.nih.gov/21514248/) : 증상(-), 바이오마커로 정의되는 연구용 개념
-  2. [MCI(경도인지장애) due to AD](https://pubmed.ncbi.nlm.nih.gov/21514249/) : 인지 저하에 대한 우려, 기억 등 ≥1개 영역의 객관적 인지 저하, 독립적 일상기능 유지, 치매가 아님을 핵심 임상 기준으로 평가
-     * AD 병리 가능성(높음·중간·낮음·판단 불가)을 세분하는 데 바이오마커를 활용
-  3. [Dementia due to AD](https://pubmed.ncbi.nlm.nih.gov/21514250/) : 기능 장애를 초래하는 인지 능력 저하 등 핵심 임상 기준으로 probable/possible AD 치매를 진단. 바이오마커는 AD 병태생리에 대한 확실성을 높이는 데 사용
-* [<mark style="color:$info;">NIA-AA 2018 AT(N) research framework</mark>](https://pubmed.ncbi.nlm.nih.gov/29653606/) : 연구용 기준으로, AD 바이오마커를 아밀로이드(A), tau(T), 신경퇴행(N)의 세 범주로 분류하고 AD는 A와 T로 정의
-  * A (Amyloid-β 단백) : 아밀로이드 PET 양성 또는 CSF Aβ₄₂(또는 Aβ₄₂/₄₀ 비) 감소; AD 관련 아밀로이드 병리를 반영하나 DLB, 뇌아밀로이드혈관병증, 인지 정상 고령자에서도 양성일 수 있음
-  * T (Pathologic Tau 단백) : CSF p-tau 상승 또는 tau PET 양성; AD 관련 병적 tau를 반영
-  * (N) (Neuro-degeneration / Neuronal Injury) : 뇌척수액 총 타우(T-tau) 상승, 구조적 MRI상 뇌 위축, FDG-PET 상의 대사 저하; AD뿐 아니라 혈관성 손상, FTLD, 루이소체병, 외상 등 각종 신경 손상에서 양성 결과; 병기·중증도를 보여주는 보조 지표로 괄호에 넣어 구분함
-  * 이 체계에서 A+T−는 AD 병리 변화(Alzheimer's pathologic change), A+T+는 AD로 분류함. 다만 바이오마커 양성만으로 임상 치매의 원인을 AD 하나로 확정하지 않음(혼합 병리 흔함)
-* [<mark style="color:$info;">2024 Alzheimer's Association</mark>](https://www.alz.org/research/for_researchers/diagnostic-criteria-guidelines) : 혈액 바이오마커를 포함한 생물학적 진단과 통합 임상 병기(0\~6단계)·생물학적 병기(A\~D단계) 체계를 제시함.
-  * 단, 바이오마커 양성은 임상적 치매와 동의어가 아니며, 무증상 일반인에게 일률적으로 검사하거나 혈액검사 하나만으로 AD를 진단 또는 치료하지 않음
-* [<mark style="color:$info;">IWG 2024</mark>](https://pmc.ncbi.nlm.nih.gov/articles/PMC12010406/) : AD를 임상-생물학적(Clinical-biological) 개념으로 보며, 증상 없는 바이오마커 양성자는 AD 환자가 아닌 '위험 상태(at risk)'로 분류함
-* 실제 임상 평가는 [<mark style="color:$info;">2024\~2025 DETeCD-ADRD 지침</mark>](https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.14337)에 따라 환자와 정보제공자의 병력, 객관적 인지평가, 기능 평가, 신경학적 진찰, 단계별 검사, 진단 설명과 상담을 통합
+* 진료 현장에서는 임상 증후군(MCI·치매)을 먼저 판정하고, 원인으로 AD를 추정한 뒤 필요하면 바이오마커로 확인함 [<mark style="color:$info;">\[DETeCD-ADRD 2025\]</mark>](https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.14337)
+  * 환자·정보제공자 병력, 객관적 인지평가, 기능 평가, 신경학적 진찰, 단계별 검사를 통합하여 진단하고, 결과를 환자·보호자에게 설명·상담
+* 바이오마커 결과의 해석과 항아밀로이드 치료 적격성 판단에는 아래 진단 체계의 차이를 알아야 함
 
-#### <mark style="color:$primary;">AD 바이오마커 계층 (접근성 순)</mark> <a href="#a-d-1" id="a-d-1"></a>
+<table><thead><tr><th width="150">체계</th><th width="120">성격</th><th>진료에서 알아 둘 점</th></tr></thead><tbody><tr><td><strong>NIA-AA 2011</strong></td><td>임상 기준</td><td><a href="https://pubmed.ncbi.nlm.nih.gov/21514249/">MCI due to AD</a> 와  <a href="https://pubmed.ncbi.nlm.nih.gov/21514250/">Dementia due to AD</a>를 핵심 임상 기준으로 진단; 바이오마커는 AD 병리의 확실성을 높이는 보조 수단</td></tr><tr><td><a href="https://www.alz.org/research/for_researchers/diagnostic-criteria-guidelines"><strong>2024 Alzheimer's Association</strong></a> </td><td>생물학적 정의</td><td>핵심(Core 1) 바이오마커(아밀로이드 PET, CSF, 성능이 검증된 혈액 p-tau217 등)가 양성이면 AD로 정의; 임상 병기(0~6단계)와 생물학적 병기(A~D단계)를 따로 매김</td></tr><tr><td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12010406/"><strong>IWG 2024</strong></a> </td><td>임상-생물학적 정의</td><td>증상과 바이오마커가 함께 있어야 AD로 진단; 증상 없는 바이오마커 양성자는 '위험 상태(at risk)'</td></tr></tbody></table>
 
-<table><thead><tr><th width="76">단계</th><th width="92">검사</th><th width="223">주요 지표</th><th>임상적 역할</th></tr></thead><tbody><tr><td>1단계</td><td>혈액</td><td>p-tau217(또는 %p-tau217), p-tau181, Aβ₄₂/₄₀ 비</td><td>전문 진료의 객관적 인지장애 환자 대상 <a href="https://doi.org/10.1002/alz.70535"><mark style="color:$info;">[Alzheimers Dement 2025]</mark></a>. 분류(triage) 검사: 민감도 ≥90%·특이도 ≥75%; 음성이면 AD 병리 가능성이 낮고 양성이면 PET·CSF 확인 필요. 확인(confirmatory) 검사: 민감도·특이도 모두 ≥90%일 때 PET·CSF 대체 가능. 무증상 선별용 아님</td></tr><tr><td>2단계</td><td>CSF</td><td>Aβ₄₂/₄₀ 비, p-tau181/Aβ₄₂ 비, total tau(신경손상 보조 지표)</td><td>AD 병리 확인; 침습적이나 PET 대비 저비용</td></tr><tr><td>3단계</td><td>Amyloid PET</td><td>뇌 아밀로이드 침착 직접 시각화</td><td>AD 병리 확인; 항아밀로이드 치료 적격성 평가</td></tr></tbody></table>
-
-> _<mark style="color:$info;">✽FDA 허가 혈액 검사(2026년 9월 기준 4종) : Lumipulse G pTau217/β-amyloid 1-42 plasma ratio, Elecsys pTau181, PrecivityAD2, Elecsys pTau217.</mark>_\
-> _<mark style="color:$info;">모두 인지 저하 증상 환자가 검사 대상이며 단독 확진·무증상 선별용이 아님. 결과 구간 체계는 검사별로 다르며(양성·중간·음성 3구간 또는 배제 중심 판정), 중간 결과나 임상상과 불일치하는 결과는 PET·CSF로 추가 평가.</mark>_\
-> _<mark style="color:$info;">양성·음성 예측도는 대상군의 AD 병리 유병률과 검사 전 확률에 따라 달라짐. 만성콩팥병 등 동반 질환은 p-tau 농도와 결과 해석에 영향을 줄 수 있음.</mark>_\
-> _<mark style="color:$info;">2025 AA 진료지침은 전문 진료 환경의 인지장애 환자를 대상으로 하며</mark> <mark style="background-color:red;">일차진료</mark><mark style="color:$info;">에 대한 권고는 포함하지 않음. FDA 허가 범위(예: Elecsys pTau181의</mark> <mark style="background-color:red;">일차진료</mark> <mark style="color:$info;">배제 보조)와 학회 지침의 권고 범위는 다를 수 있으며, 상용 검사 상당수가 지침의 권고 성능 기준에 미달함.</mark>_\
-> _<mark style="color:$info;">국내 허가 여부는 제품·검체(혈장/CSF)별 최신 식약처 정보를 확인하며 FDA 허가를 국내 허가로 간주하지 않음.</mark>_
-
-#### <mark style="color:$primary;">NINCDS-ADRDA 진단 기준</mark>
-
-* NINCDS-ADRDA 기준(1984년)은 과거 임상 진단 기준으로, 이후 NIA-AA 2011 임상 기준과 바이오마커 기반 진단 체계가 제시됨. 아래는 역사적 참고용임
-
-**Definite AD**
-
-* probable AD criteria에 부합하고, 부검 또는 생검에서 알츠하이머병에 합당한 조직병리학적 소견
-
-**Probable AD**
-
-* clinical & neuropsychological 검사를 통해 확인함(예: MMSE, Blessed dementia scale)
-* 두 개 이상의 인지 영역의 결함
-* 기억력 및 기타 인지 기능의 점진적 악화
-* 의식 장애는 없음
-* 40\~90세에서 발병(대부분 65세 이후에 발병)
-* 기억과 인지 장애의 점진적인 진행을 설명할 수 있는 전신 장애 또는 다른 뇌 질환은 없음
-
-**Possible AD**
-
-* 치매를 유발하기에 충분한 다른 신경, 정신 또는 전신 장애가 없으며, 개시, 양상 또는 경과에 변수가 존재함
-* 치매를 유발할 수 있는 제2의 전신 질환이나 다른 뇌 질환이 있으나, 환자에게서 보이는 치매의 원인으로 여겨지지 않음
-* 다른 식별 가능한 원인이 없는 상태에서 하나의 점진적인 중증 인지적 결함이 확인됨
-
-**Unlikely AD**
-
-* 갑작스런 발병
-* 국소 신경학적 증상(편마비, 감각 장애, 시야 장애, 초기에 나타나는 균형 장애)
-* 질병의 시작 또는 매우 이른 시기에 나타난 발작 또는 보행 장애
+* 어느 체계에서도 바이오마커 양성은 임상적 치매와 동의어가 아니며, 무증상 일반인에게 일률적으로 검사하거나 혈액검사 하나만으로 AD를 진단·치료하지 않음
+* 혼합 병리가 흔하므로 바이오마커 양성만으로 치매의 원인을 AD 하나로 확정하지 않음
 
 ### <mark style="color:orange;">혈관성 치매(Vascular dementia)</mark>
 
-* 뇌혈관질환과 관련된 인지 저하. 뇌졸중 후 갑자기 시작하거나 계단식으로 진행할 수 있으며, 소혈관질환에서는 뚜렷한 뇌졸중 없이 서서히 진행하기도 함
+* 뇌혈관질환과 관련된 인지 저하
+* 뇌졸중 후 갑자기 시작하거나 계단식으로 진행할 수 있으며, 소혈관질환에서는 뚜렷한 뇌졸중 없이 서서히 진행하기도 함
 * 인지 능력의 저하는 정보 처리 속도, 복잡한 주의력 및 frontal-executive 기능에서 현저함
 
 #### <mark style="color:$primary;">ICD-10 진단 기준</mark>
 
-> _<mark style="background-color:red;">아래 ICD-10 기준은 국소 신경학적 징후를 요구하므로 소혈관질환에 의한 잠행성 혈관성 인지장애를 충분히 포괄하지 못함. 현재는 VasCog-2-WSO 기준 등으로 뇌졸중 관련 경로와 피질하 허혈성 경로를 구분하여 평가함</mark>_ <mark style="color:$info;">\[JAMA Neurol 2025]</mark>
-
-A. 치매의 일반 기준에서 기술한 대로 특정 수준의 중증도를 가진 인지 기능의 쇠퇴와 장애의 증거
-
-B. higher cognitive function에서의 균등하지 않은 장애. 장애가 있는 부분이 있고 그렇지 않은 부분이 있음. 기억에는 심한 장애가 있으면서 사고, 추론, 정보 처리 과정 등에서는 아주 경미한 장애만 가질 수 있음
-
-C. 다음 중 하나 또는 그 이상의 국소적 뇌 손상의 증거가 있음
-
-* 사지의 편측 강직성 약화
-* 편측 심부 건반사 항진
-* extensor plantar response
-* pseudobulbar palsy
-
-D. 병인으로서 치매와 관련되었다고 판단할 만한 중요한 뇌혈관 질환의 병력, 진찰, 검사 증거가 있음
+* A. 치매의 일반 기준에서 기술한 대로 특정 수준의 중증도를 가진 인지 기능의 쇠퇴와 장애의 증거
+* B. higher cognitive function에서의 균등하지 않은 장애. 장애가 있는 부분이 있고 그렇지 않은 부분이 있음. 기억에는 심한 장애가 있으면서 사고, 추론, 정보 처리 과정 등에서는 아주 경미한 장애만 가질 수 있음
+* C. 다음 중 하나 또는 그 이상의 국소적 뇌 손상의 증거가 있음
+  1. 사지의 편측 강직성 약화
+  2. 편측 심부 건반사 항진
+  3. extensor plantar response
+  4. pseudobulbar palsy
+* D. 병인으로서 치매와 관련되었다고 판단할 만한 중요한 뇌혈관 질환의 병력, 진찰, 검사 증거가 있음
+* <mark style="background-color:red;">위 ICD-10 기준은 국소 신경학적 징후를 요구하므로 소혈관질환에 의한 잠행성 혈관성 인지장애를 충분히 포괄하지 못함. 현재는 VasCog-2-WSO 기준 등으로 뇌졸중 관련 경로와 피질하 허혈성 경로를 구분하여 평가함</mark> <mark style="color:$info;">\[JAMA Neurol 2025]</mark>
 
 ### <mark style="color:orange;">루이소체치매(Dementia with Lewy bodies; DLB)</mark> <a href="#dementia-with-lewy-bodies" id="dementia-with-lewy-bodies"></a>
 
@@ -210,9 +167,7 @@ D. 병인으로서 치매와 관련되었다고 판단할 만한 중요한 뇌�
 * DLB와 파킨슨병 치매의 1년 규칙은 임상적 명명 규칙이며, 서로 완전히 다른 병태생리라는 의미는 아님
 
 {% hint style="danger" %}
-**DLB의 neuroleptic sensitivity**
-
-Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여 금기. 다른 전형적 항정신병제도 급격하고 심한 파킨슨증 악화, 의식저하, 자율신경 불안정, 신경이완제 악성증후군 및 사망을 초래할 수 있으므로 회피. 항정신병제가 불가피하면 먼저 섬망·통증·감염·약물·환경 요인을 교정하고 전문의와 상의하며, quetiapine 등을 저용량으로 신중히 사용하더라도 안전성이 보장되는 것은 아님
+**DLB의 neuroleptic sensitivity** ; 항정신병제에 대한 심한 과민반응은 DLB의 지지 임상 특징으로, 급격하고 심한 파킨슨증 악화, 의식저하, 자율신경 불안정, 신경이완제 악성증후군 및 사망을 초래할 수 있음. Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여 금기이며, 다른 전형적 항정신병제도 회피
 {% endhint %}
 
 ### <mark style="color:orange;">전두측두치매(Frontotemporal dementia; FTD)</mark>
@@ -272,7 +227,8 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
 
 ### <mark style="color:orange;">선별검사 : 인지 기능 검사</mark>
 
-* 증상이 없는 지역사회 거주 65세 이상 성인의 일률적 인지 선별은 USPSTF에서 이득·위해 근거 불충분(I statement)으로 평가함. 선별 반대 권고와 구분하며, 국내 치매검진사업과 증상 환자의 진단 평가는 별도로 적용
+* 증상이 없는 지역사회 거주 65세 이상 성인의 일률적 인지 선별은 USPSTF에서 이득·위해 근거 불충분으로 평가함(I statement)
+  * 선별 반대 권고와 구분하며, 국내 치매검진사업과 증상 환자의 진단 평가는 별도로 적용
 * 인지 장애 병력(+) & 인지 검사 정상
   * 경증 치매, 높은 지적 수준, 우울 가능성 고려
   * 보호자가 일상 기능의 뚜렷한 변화를 보고하는데 진찰실 검사가 정상이면 표준화 신경심리검사(SNSB-II, CERAD-K 등) 의뢰를 적극 고려
@@ -301,18 +257,18 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
 
 #### <mark style="color:$primary;">K-MMSE</mark> <mark style="color:$primary;">(Mini-Mental State Examination)</mark> <a href="#k-mmse-mini-mental-state-examination" id="k-mmse-mini-mental-state-examination"></a>
 
-* 점수 구성 : 시간 지남력 5점, 장소 지남력 5점, 기억 등록 3점, 기억 회상 3점, 주의 집중 및 계산 능력 5점, 언어 능력 8점, 시각 구성 1점(총 30점) (설문은 이 [pdf의 부록1](https://www.jkna.org/upload/pdf/200304004.pdf) 참조)
+* 점수 구성 : 시간 지남력 5점, 장소 지남력 5점, 기억 등록 3점, 기억 회상 3점, 주의 집중 및 계산 능력 5점, 언어 능력 8점, 시각 구성 1점(총 30점) (검사 문항은 [원 논문의 부록1](https://www.jkna.org/upload/pdf/200304004.pdf) 참조)
 * 총점만으로 정상·치매 또는 중증도를 확정하지 않으며, 검사판에 맞는 연령·교육수준별 국내 규준과 환자의 기저 기능을 적용하여 해석
 * 경증 치매에 민감하지 않고 언어·운동·시각 장애, 연령, 교육수준에 영향을 받으며 천장 효과로 초기 AD 및 전두측두치매의 변별력이 낮음
 * 초기 치매가 의심되나 MMSE 점수가 높게 나오는 경우, K-MoCA를 병행하여 집행 기능과 시공간 능력을 재평가할 것 (☞ [경도인지장애](032_-mild-cognitive-impairment.md#k-moca))
 
 #### <mark style="color:$primary;">한국판 몬트리올 인지평가 (K-MoCA)</mark>
 
-* ☞ [경도인지장애](032_-mild-cognitive-impairment.md#k-moca) (설문은 이 [pdf의 부록](https://accesson.kr/kjcp/assets/pdf/16582/journal-28-2-549.pdf) 참조)
+* ☞ [경도인지장애](032_-mild-cognitive-impairment.md#k-moca) (검사 문항은 [원 논문의 부록](https://accesson.kr/kjcp/assets/pdf/16582/journal-28-2-549.pdf) 참조)
 
 #### <mark style="color:$primary;">한국판 확장판 임상 치매 평가 척도 (Expanded clinical dementia rating, CDR)</mark>
 
-* ① 기억력, ② 지남력, ③ 판단력과 문제 해결 능력, ④ 사회 활동, ⑤ 집안 생활과 취미, ⑥ 위생 및 몸치장의 여섯 가지 항목으로 전반적인 인지 및 사회 기능을 평가 (설문은 이 [pdf의 부록2](https://www.jkna.org/upload/pdf/200106005.pdf) 참조)
+* ① 기억력, ② 지남력, ③ 판단력과 문제 해결 능력, ④ 사회 활동, ⑤ 집안 생활과 취미, ⑥ 위생 및 몸치장의 여섯 가지 항목으로 전반적인 인지 및 사회 기능을 평가 (검사 문항은 [원 논문의 부록2](https://www.jkna.org/upload/pdf/200106005.pdf) 참조)
 * <mark style="background-color:yellow;">환자·보호자와의 자세한 면담으로 각 영역을 평가. 표준판은 0·0.5·1·2·3점(위생 및 몸치장에는 0.5점 없음), 한국판 확장판은 4·5단계를 추가하며 사용한 판본의 채점표를 따름</mark>
 * 판정 : 영역 점수로부터 두 가지 요약 점수를 산출
   * 전반 점수(global CDR) : 기억력을 주 영역으로 하는 채점 규칙에 따라 결정하며, 영역 점수의 합이나 평균이 아님. 확장판에서 0=치매 아님, 0.5=의심(최경도), 1=경증, 2=중등도, 3=중증, 4=매우 중증, 5=말기
@@ -323,7 +279,7 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
 
 #### <mark style="color:$primary;">한국판 Global Deterioration Scale(GDS)</mark>
 
-* 환자 및 보호자와의 구체적인 면담을 통해 퇴행성 치매의 중증도를 1\~7단계로 평가 (평가표는 이 [pdf의 표1](https://www.jkna.org/upload/pdf/200206005.pdf) 참조)
+* 환자 및 보호자와의 구체적인 면담을 통해 퇴행성 치매의 중증도를 1\~7단계로 평가 (평가표는 [원 논문의 표1](https://www.jkna.org/upload/pdf/200206005.pdf) 참조)
   * 집 주소나 전화 번호, 본인 이름, 배우자, 자녀 및 손자의 이름, 시간 및 장소에 대한 지남력, 100에서 7씩 빼기, 40에서 4씩, 20에서 2씩 거꾸로 빼나가기, 1에서 10까지 또는 10에서 1까지 세기, 이상 행동, 일상생활 기능 등
   * 1단계 = 인지 장애 없음, 2단계 = 매우 경미, 3단계 = 경미, 4단계 = 중등도, 5단계 = 초기 중증, 6단계 = 중증, 7단계 = 후기 중증 인지 장애
 * CDR에 비해 상대적으로 짧은 시간에 판단할 수 있음
@@ -339,7 +295,7 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
 
 #### <mark style="color:$primary;background-color:red;">일차진료용 상황별 인지 기능 검사 가이드 안</mark>
 
-* ✽ 입증된 프로토콜은 아님
+* 입증된 프로토콜은 아님
 
 1. 시간이 부족할 때 (3\~5분) → **Mini-Cog**
    * 민감도가 높고 교육 수준 영향이 적음
@@ -356,7 +312,7 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
 4. 중증도 평가 (15\~20분) → **CDR** 또는 **GDS**
    * 치매 단계(Staging) 평가, 경과 추적 및 장기요양 의사소견서 작성에 활용
 
-<mark style="color:cyan;">**가정·대기실 자가 모니터링**</mark>
+**가정·대기실 자가 모니터링**
 
 * 중앙치매센터-지원-[치매위험체크](https://www.nid.or.kr/riskcheck/riskcheck_step02.aspx)(KDSQ)(15문항) 또는 [치매체크앱](https://www.nid.or.kr/support/hi_list_1.aspx)
 * 진료 전 대기실에서 미리 작성하게 하여 면담 효율화 가능
@@ -367,7 +323,7 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
 
 * 치매의 원인 감별, 치매 상태 평가, 치매로 인한 영양 상태 저하 감별 목적
 
-**기본 검사 (Tier 1, 인지 검사 패널)**
+##### <mark style="color:cyan;">기본 검사 (Tier 1, 인지 검사 패널)</mark>
 
 * 거의 모든 환자에서 시행
 * CBC(감별 포함), 신·간기능, 전해질, 혈당, 칼슘·마그네슘·인, TSH, Vit B12, homocysteine, ESR, CRP
@@ -381,14 +337,14 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
 과거 치매 환자 연구에서 잠재적으로 교정 가능한 원인이 약 9%였고 실제 가역성은 약 0.6%로 보고됨. 연구 시기·대상·호전 정의에 따라 달라 현재의 모든 인지장애 환자에게 일률 적용하지 않음 <mark style="color:$info;">\[Arch Intern Med 2003]</mark>
 {% endhint %}
 
-**선택 검사 (Tier 2, 임상상에 따라 일부 환자)**
+##### <mark style="color:cyan;">선택 검사 (Tier 2, 임상상에 따라 일부 환자)</mark>
 
 * ANA, HbA1c, 지질, folate, MMA, 암모니아, 납, RPR, HIV, SPEP, PT/PTT, 요검사·요배양
 * 흉부 X선, 수면다원검사(수면무호흡 또는 렘수면행동장애 의심 시)
 * 섬망 또는 급성 정신상태 변화에서는 저혈당·저산소증·감염·약물 등을 신속히 평가. 암모니아는 간질환 등 단서가 있을 때, 흉부 X선·요검사·요배양은 호흡기·요로 증상 또는 전신 감염 단서에 따라 선택하며 일률 시행하지 않음
   * 고령자에서는 무증상 세균뇨가 흔하므로, 요로 증상·발열 등 국소·전신 감염 징후 없이 세균뇨와 섬망만으로 요로감염을 진단하거나 항생제를 투여하지 않음
 
-**전문 검사 (Tier 3\~4, 비전형·급속 진행 시)**
+##### <mark style="color:cyan;">전문 검사 (Tier 3\~4, 비전형·급속 진행 시)</mark>
 
 * 갑상선 자가항체, ACE, ANCA, 바이러스 항체, CSF 검사, 부종양 항체, 중금속 등
 
@@ -406,18 +362,36 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
   * 낙상·두부 외상 병력 또는 항응고제 사용 중인 경우
 * 인지 증상이 있는 환자의 판독지에서 뇌위축, 백질 변성(leukoaraiosis), 미세출혈을 일률적으로 '연령 관련 변화'로 해석하지 않음
   * 매우 경미하고 미만성이 아니라면 분포와 정도를 확인하고 임상 소견과 대조하며, 필요하면 판독의와 소통
-* AD의 MRI 소견 : 내측 측두엽(해마·내후각피질) 위축이 특징적이며, 판독 시 시각 평가 척도(MTA scale)로 정도를 확인할 수 있음. 다만 LATE, 해마경화증에서도 나타나 AD에 특이적이지 않고, 전반적 뇌위축은 비특이적
+* AD의 MRI 소견&#x20;
+  * 내측 측두엽(해마·내후각피질) 위축이 특징적이며, 판독 시 시각 평가 척도(MTA scale)로 정도를 확인할 수 있음
+    * 다만 LATE, 해마경화증에서도 나타나 AD에 특이적이지 않고, 전반적 뇌위축은 비특이적
   * 65세 미만 조기 발병 AD에서는 해마보다 두정엽·후대상피질 위축이 두드러질 수 있고, 루이소체치매에서는 내측 측두엽이 비교적 보존되는 경향이 있음
 * MRI에서 미세출혈(뇌아밀로이드혈관병증) 소견은 항응고제 사용 판단과 항아밀로이드 치료 적격성·ARIA 위험 평가에 영향
 
-#### <mark style="color:$primary;">AD 표지자(biomarker)</mark>
+#### <mark style="color:$primary;">AD 바이오마커</mark>
+
+* AD 바이오마커 계층 (접근성 순)
+
+<table><thead><tr><th width="76">단계</th><th width="92">검사</th><th width="223">주요 지표</th><th>임상적 역할</th></tr></thead><tbody><tr><td><strong>1단계</strong></td><td>혈액*</td><td>p-tau217(또는 %p-tau217), p-tau181, Aβ₄₂/₄₀ 비</td><td>증상 환자의 AD 병리 분류(triage) 또는 확인 검사; 무증상 선별용 아님</td></tr><tr><td><strong>2단계</strong></td><td>CSF</td><td>Aβ₄₂/₄₀ 비, p-tau181/Aβ₄₂ 비, total tau(신경손상 보조 지표)</td><td>AD 병리 확인; 침습적이나 PET 대비 저비용</td></tr><tr><td><strong>3단계</strong></td><td>Amyloid PET</td><td>뇌 아밀로이드 침착 직접 시각화</td><td>AD 병리 확인; 항아밀로이드 치료 적격성 평가</td></tr></tbody></table>
 
 * 영상 : AD 환자의 뇌에서 증가한 Aβ(amyloid β)와 tau 단백질을 PET으로 촬영
 * 뇌척수액 : 뇌에 amyloid plaque가 침착되면 CSF Aβ₄₂(또는 Aβ₄₂/₄₀ 비)가 감소하고, tau 병리와 신경세포 손상이 진행하면 CSF p-tau와 total tau가 증가함
 * 혈액 : 임상 활용이 확대 중이나 검사법별 성능·절단점과 적용 대상이 다름
-  * FDA 허가 검사 : Lumipulse pTau217/Aβ₄₂ 비, Elecsys pTau181(<mark style="background-color:red;">일차진료</mark> 배제 보조), PrecivityAD2(≥40세), Elecsys pTau217(포함·배제 평가)
+  * FDA 허가 검사(2026년 9월 기준 4종) : Lumipulse G pTau217/β-amyloid 1-42 plasma ratio, Elecsys pTau181(일차진료 배제 보조), PrecivityAD2(≥40세), Elecsys pTau217(포함·배제 평가)
+    * 모두 인지 저하 증상이 있는 환자가 대상이며, 단독 확진이나 무증상 선별용이 아님
+    * FDA 허가를 국내 허가로 간주하지 않으며, 국내 허가 여부는 제품·검체(혈장/CSF)별로 확인
+  * 결과 해석
+    * 결과 구간 체계는 검사별로 다름(양성·중간·음성 3구간 또는 배제 중심 판정)
+    * 중간 결과나 임상상과 맞지 않는 결과는 PET·CSF로 추가 평가
+    * 양성·음성 예측도는 대상군의 AD 병리 유병률과 검사 전 확률에 따라 달라짐
+    * 만성콩팥병 등 동반 질환은 p-tau 농도를 높여 해석에 영향을 줄 수 있음
+  * 지침과 허가 범위의 차이
+    * 2025 AA 진료지침은 전문 진료 환경의 인지장애 환자를 대상으로 하며, 일차진료 권고는 포함하지 않음 <mark style="color:$info;">\[Alzheimers Dement 2025]</mark>
+    * 분류(triage) 검사 : 민감도 ≥90%·특이도 ≥75%를 충족하는 검사; 음성이면 AD 병리 가능성이 낮고, 양성이면 PET·CSF로 확인
+    * 확인(confirmatory) 검사 : 민감도·특이도 모두 ≥90%를 충족하면 PET·CSF를 대체할 수 있음
+    * FDA 허가 범위와 지침의 권고 범위는 다를 수 있으며, 상용 검사 상당수가 지침의 권고 성능 기준에 미달함
   * neurofilament light chain(NfL), GFAP 등은 AD 특이적이지 않은 보조 마커로 연구 중
-  * 혈액검사 결과만으로 치매를 진단하거나 항아밀로이드 치료를 결정하지 않으며 임상상과 함께 해석
+* 혈액검사 결과만으로 치매를 진단하거나 항아밀로이드 치료를 결정하지 않으며 임상상과 함께 해석
   * lecanemab 치료 전에 amyloid PET 또는 CSF 검사로 Aβ 병리를 확인
 
 #### <mark style="color:$primary;">전문의 평가 단계</mark>
@@ -613,7 +587,9 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
   * <mark style="background-color:red;">적정 용량 4주 사용 후 의미 있는 반응이 없으면 감량·중단</mark>
   * <mark style="background-color:red;">반응이 있더라도 시작 후 4개월 이내 감량·중단을 시도(이전 중단 시 재발 이력이 있으면 예외)</mark>
   * <mark style="background-color:red;">약제별 투여기간 제한을 우선 적용하며, risperidone의 해당 적응증은 6주까지임</mark>
-* <mark style="background-color:red;">루이소체치매·파킨슨병 치매에서는 항정신병제 과민성이 있으므로 특히 주의</mark> (☞ [DLB의 neuroleptic sensitivity](033_-dementia.md#dementia-with-lewy-bodies))
+* 루이소체치매·파킨슨병 치매에서는 항정신병제 과민성이 있으므로 특히 주의 (☞ [DLB의 neuroleptic sensitivity](033_-dementia.md#dementia-with-lewy-bodies))
+  * 불가피하면 먼저 섬망·통증·감염·약물·환경 요인을 교정하고 전문의와 상의
+  * quetiapine 등을 저용량으로 신중히 사용하더라도 안전성이 보장되는 것은 아님
 
 #### <mark style="color:$primary;">Atypical antipsychotics</mark>
 
