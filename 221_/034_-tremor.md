@@ -129,7 +129,7 @@
 * 갑작스럽거나 빠른 시작 → 기능성 떨림, 약물·독성·대사성 떨림을 우선 감별하되 동반 신경학적 징후가 있으면 급성 구조 병변 평가
 * 최근 약물 치료 후 떨림 시작 또는 악화 → 약물 유발 또는 독성 떨림
 
-<table data-search="false"><thead><tr><th width="126">분류</th><th width="240">임상 특징</th><th>진단적 검사</th><th>치료</th></tr></thead><tbody><tr><td><strong>강화 생리적 떨림</strong></td><td>Postural/kinetic T; 저진폭·고주파수; 불안, 피로, 카페인·니코틴, 갑상선항진증, 저혈당, 발열, 약물 또는 금단</td><td>병력에 따라 혈당, TSH, 전해질 등</td><td>유발 원인 교정</td></tr><tr><td><strong>기립 떨림</strong></td><td>서 있을 때 다리·몸통에 발생하고 앉거나 걸으면 호전; 전형적 일차성은 13~18 Hz</td><td>표면근전도로 주파수와 근육 간 동기성 확인</td><td>신경과 의뢰; 확진 후 약물의 선택적 시도</td></tr><tr><td><strong>기능성 떨림</strong></td><td>큰 변동성, 주의분산성, entrainment, 일시적 억제 등 양성 징후</td><td>양성 임상 징후의 조합; 필요시 표면근전도·accelerometry</td><td>진단 설명, 운동 재훈련 중심 물리치료, 필요시 심리치료</td></tr><tr><td><strong>본태성 떨림</strong></td><td>3년 이상 지속된 양측 상지 action T; 두부·음성·하지 떨림 동반 가능, 다른 신경학적 징후 없음</td><td>임상 진단; 병력과 진찰에 따른 선택적 검사</td><td>기능장애가 있을 때 약물·작업치료, 불응 시 시술 고려</td></tr><tr><td><strong><a href="035_-parkinsons-disease.md">파킨슨병</a></strong></td><td>주로 비대칭성 rest T; 서동·경직, 작은 글씨증, 보행·자세 이상 동반</td><td>임상 진단; 불확실한 경우 선택적으로 도파민운반체 영상(예: ¹⁸F-FP-CIT PET)</td><td>파킨슨병 치료</td></tr><tr><td><strong>약물 유발¹⁾</strong></td><td>약물 시작·증량과 시간적 연관; 동작 떨림 또는 약물 유발 파킨슨증 등</td><td>투약·보충제·노출력 검토</td><td>가능하면 원인 약물 감량·교체</td></tr><tr><td><strong>대사 이상²⁾</strong></td><td>다양한 양상; 전신 증상 동반 가능</td><td>의심 원인에 따라 혈당, TSH, 간·신기능, 전해질 등</td><td>원인 치료</td></tr><tr><td><strong>소뇌 떨림</strong></td><td>Intention/postural T; 저주파수, 측정이상·실조·구음장애·안진 등 동반</td><td>급성 또는 국소 병변 의심 시 뇌 MRI 중심 영상검사</td><td>원인 치료 및 신경과 의뢰</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="126">분류</th><th width="240">임상 특징</th><th>진단적 검사</th><th>치료</th></tr></thead><tbody><tr><td><strong>강화 생리적 떨림</strong></td><td>Postural/kinetic T; 저진폭·고주파수; 불안, 피로, 카페인·니코틴, 갑상선항진증, 저혈당, 발열, 약물 또는 금단</td><td><mark style="background-color:red;">TSH; 병력에 따라 혈당·전해질 등</mark></td><td>유발 원인 교정</td></tr><tr><td><strong>기립 떨림</strong></td><td>서 있을 때 다리·몸통에 발생하고 앉거나 걸으면 호전; 전형적 일차성은 13~18 Hz</td><td>표면근전도로 주파수와 근육 간 동기성 확인</td><td>신경과 의뢰; 확진 후 약물의 선택적 시도</td></tr><tr><td><strong>기능성 떨림</strong></td><td>큰 변동성, 주의분산성, entrainment, 일시적 억제 등 양성 징후</td><td>양성 임상 징후의 조합; 필요시 표면근전도·accelerometry</td><td>진단 설명, 운동 재훈련 중심 물리치료, 필요시 심리치료</td></tr><tr><td><strong>본태성 떨림</strong></td><td>3년 이상 지속된 양측 상지 action T; 두부·음성·하지 떨림 동반 가능, 다른 신경학적 징후 없음</td><td>임상 진단; 병력과 진찰에 따른 선택적 검사</td><td>기능장애가 있을 때 약물·작업치료, 불응 시 시술 고려</td></tr><tr><td><strong><a href="035_-parkinsons-disease.md">파킨슨병</a></strong></td><td>주로 비대칭성 rest T; 서동·경직, 작은 글씨증, 보행·자세 이상 동반</td><td>임상 진단; 불확실한 경우 선택적으로 도파민운반체 영상(예: ¹⁸F-FP-CIT PET)</td><td>파킨슨병 치료</td></tr><tr><td><strong>약물 유발¹⁾</strong></td><td>약물 시작·증량과 시간적 연관; 동작 떨림 또는 약물 유발 파킨슨증 등</td><td>투약·보충제·노출력 검토</td><td>가능하면 원인 약물 감량·교체</td></tr><tr><td><strong>대사 이상²⁾</strong></td><td>다양한 양상; 전신 증상 동반 가능</td><td>의심 원인에 따라 혈당, TSH, 간·신기능, 전해질 등</td><td>원인 치료</td></tr><tr><td><strong>소뇌 떨림</strong></td><td>Intention/postural T; 저주파수, 측정이상·실조·구음장애·안진 등 동반</td><td>급성 또는 국소 병변 의심 시 뇌 MRI 중심 영상검사</td><td>원인 치료 및 신경과 의뢰</td></tr></tbody></table>
 
 > ¹⁾_동작 또는 강화 생리적 떨림 : lithium, valproate, amiodarone, SSRI/SNRI, TCA, stimulant, β₂-작용제, theophylline, calcineurin inhibitor, 과량 갑상선호르몬, corticosteroid, epinephrine, pseudoephedrine 등. 약물 유발 파킨슨증 : haloperidol 등 항정신병약, metoclopramide, levosulpiride, flunarizine, cinnarizine, valproate 등(dopamine 수용체 차단제는 akathisia·지연성 운동장애도 유발). 당뇨약제는 주로 저혈당을 통해 떨림을 유발함._\
 > ²⁾_저혈당, 갑상선항진증, 간·신부전, 저칼슘혈증, 저나트륨혈증, 저마그네슘혈증, 부갑상선기능항진증, vitamin B₁₂ 결핍 등_
@@ -139,9 +139,9 @@
 ```mermaid
 flowchart TD
     A["떨림 호소 환자"] --> B["Red Flags의 즉각 조치 항목에 해당?"]
-    B -- "예" --> C["응급 평가·혈당 확인·원인별 처치"]
+    B -- "예" --> C["즉각 조치"]
     B -- "아니요" --> D["Red Flags의 당일~수일 내 평가 항목에 해당?"]
-    D -- "예" --> E["당일~수일 내 원인 평가"]
+    D -- "예" --> E["당일~수일 내 평가"]
     D -- "아니요" --> F["주된 증상 유형"]
     F -- "안정 떨림" --> G["서동·경직·약물력 확인 후 신경과 평가"]
     F -- "눈꺼풀·얼굴 경련" --> H["근파동·반얼굴연축·눈꺼풀연축 감별"]
@@ -149,7 +149,7 @@ flowchart TD
     I -- "약물·대사·불안 등" --> J["원인 교정 후 재평가"]
     I -- "실조·근긴장이상·기립 시 증상" --> K["소뇌·근긴장이상·기립 떨림 평가 및 의뢰"]
     I -- "기능성 양성 징후" --> L["진단 설명·운동 재훈련 및 협진"]
-    I -- "기타·분류 불확실" --> P["단독 두부·음성 떨림 등: 신경과 평가 및 추적"]
+    I -- "기타·분류 불확실" --> P["단독 국소 떨림(두부·음성) 등: 근긴장이상 여부 포함 신경과 평가 및 추적"]
     I -- "양측 상지 동작 떨림" --> M["3년 이상, ET 제외 기준·다른 신경학적 징후 없음?"]
     M -- "예" --> N["본태성 떨림: 기능장애에 따라 치료"]
     M -- "아니요" --> O["미확정·ET plus·다른 증후군 평가 및 추적"]
@@ -307,7 +307,7 @@ flowchart TD
 * 치료 여부는 떨림 진폭보다 식사·글쓰기·직업 활동·사회생활 등 환자가 느끼는 기능장애를 기준으로 결정
 * 경미하고 기능장애가 없으면 상담과 비-약물 치료로 경과 관찰
 * 치료 목표 : 환자가 중요하게 여기는 활동의 의미 있는 개선과 허용 가능한 이상반응으로 개별화 (✽일정한 감소율이 아님)
-* 적절한 약물 치료에 불응하는 중증 떨림 : 신경과 의뢰 - botulinum toxin A 주사 또는 <mark style="background-color:red;">수술적 치료(DBS, 집속초음파 시상절개술)</mark> 고려
+* 적절한 약물 치료에 불응하는 중증 떨림 : 신경과 의뢰 - botulinum toxin A 주사 또는 <mark style="background-color:red;">시술(DBS, 집속초음파 시상절개술)</mark> 고려
 
 ### <mark style="color:orange;">비-약물 치료</mark>
 
@@ -317,7 +317,8 @@ flowchart TD
 
 ### <mark style="color:orange;">약물 치료</mark>
 
-* 전통적인 초기 선택 : propranolol 또는 primidone; arotinolol도 초기 선택으로 고려
+* <mark style="background-color:red;">초기 선택 : β-차단제(arotinolol 또는 propranolol)를 우선 시도하고, 사용할 수 없거나 효과·내약성이 불충분하면 primidone</mark>
+  * <mark style="background-color:red;">propranolol과 primidone은 국제적으로 전통적인 1차 약제이나, primidone은 급여상 β-차단제의 부작용·금기·효과 불충분 시 인정</mark>
   * <mark style="background-color:red;">primidone 급여 : β-차단제의 부작용·금기·효과 불충분 시 인정</mark>
   * <mark style="background-color:red;">β-차단제 금기가 확인되면 선행 투여 없이 primidone을 첫 약제로 선택해도 급여 기준을 충족할 수 있음</mark>
 * 불충분하거나 사용할 수 없는 경우 : propranolol + primidone 병용 또는 topiramate 고려
@@ -335,9 +336,9 @@ flowchart TD
 
 **상황별 특수 전략**
 
-* 낙상 고위험 : primidone, gabapentin 및 benzodiazepine은 진정·어지럼·운동실조에 주의하면서 초저용량부터 천천히 적정
+* 낙상 고위험 : <mark style="background-color:red;">primidone·gabapentin은 진정·어지럼·운동실조에 주의하면서 초저용량부터 천천히 적정하고, benzodiazepine은 피함</mark>
 * 인지저하 (MCI/치매) 환자 : topiramate와 benzodiazepine을 가급적 피함
-* COPD / 천식 환자 : propranolol과 arotinolol 등 비선택적 β-차단제를 피하고 다른 약제를 고려
+* <mark style="background-color:red;">천식·기관지경련 : propranolol·arotinolol 모두 금기 / COPD : propranolol은 금기, arotinolol은 주의하며 다른 약제를 우선 고려</mark>
 * 저체중 / frailty 환자 : topiramate 피함(체중 감소), ultra-low dose 전략
 
 #### <mark style="color:$primary;">약물</mark>
@@ -397,8 +398,7 @@ flowchart TD
   * 고령자는 낮게 유지
 * 본태성 떨림에는 허가 외 사용
 * 주의 : 인지 저하, 체중 감소, 신결석, paresthesia, 대사성 산증
-  * <mark style="background-color:yellow;">신기능에 따라 감량하고 투여 전·치료 중 혈청 중탄산염(검사실 total CO₂ 포함) 측정을 권장. 추적 간격은 환자 위험과 검사 결과에 따라 결정</mark>
-  * <mark style="background-color:yellow;">중탄산염이 지속적으로 낮거나 과호흡·설명되지 않는 피로 등이 있으면 전해질·신기능 및 필요시 혈액가스로 평가</mark>
+  * 신기능에 따라 감량하고 투여 전·치료 중 혈청 중탄산염 측정을 고려
   * 갑작스러운 시력 저하·안통은 급성 근시·이차성 폐쇄각녹내장 가능성이 있어 즉시 안과 평가
   * 고령자에서는 우선순위 낮음
 * <mark style="background-color:red;">병용금기 : acetazolamide</mark>
@@ -423,7 +423,7 @@ flowchart TD
 * 허가 상태 : 본태성 떨림 적응증은 없어 허가 외 사용
 * 신경과 의뢰 후 시행
 
-#### <mark style="color:$primary;">수술적 치료</mark>
+#### <mark style="color:$primary;">DBS·집속초음파</mark>
 
 **Deep brain stimulation (DBS)**
 
@@ -449,7 +449,7 @@ flowchart TD
 
 ## <mark style="color:green;">일반 사항</mark>
 
-* 한쪽 안면신경이 지배하는 근육에 반복적으로 나타나는 불수의적 경련으로, 규칙적인 진전과 구별되는 떨림 유사 증상
+* 한쪽 안면신경이 지배하는 근육에 반복적으로 나타나는 불수의적 경련으로, 규칙적인 <mark style="background-color:red;">떨림</mark>과 구별되는 떨림 유사 증상
 * 흔히 뇌간에서 나오는 안면신경 부근의 혈관 압박과 관련되나, 병력과 진찰에 따라 다른 원인도 평가
 
 ## <mark style="color:green;">임상 양상</mark>
@@ -615,7 +615,6 @@ flowchart TD
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* <mark style="background-color:yellow;">[DailyMed. TOPAMAX (topiramate): Prescribing information.](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=21628112-0c47-11df-95b3-498d55d89593&type=display) - 투여 전·치료 중 중탄산염 검사와 대사성 산증 평가</mark>
 * \[Mov Disord 2018] [Bhatia KP, et al. Consensus Statement on the classification of tremors. From the task force on tremor of the International Parkinson and Movement Disorder Society. Mov Disord. 2018;33(1):75-87.](https://doi.org/10.1002/mds.27121) - 본태성 떨림·ET plus와 다른 떨림 증후군의 분류·감별
 * \[Mov Disord 2026] [Dash D, et al. Update on Medical Treatments for Essential Tremor: An International Parkinson and Movement Disorder Society Evidence-Based Medicine Review. Mov Disord. 2026;41(4):815-825.](https://doi.org/10.1002/mds.70184) - 본태성 떨림 약제의 효과와 낮거나 매우 낮은 근거 확실성; 기존 약제의 사용 금지로 해석하지 않음
 * \[J Neurol 2026] [Jesuthasan A, et al. Orthostatic tremor and its subtypes: a single centre cohort of 74 patients. J Neurol. 2026;273(2):100.](https://doi.org/10.1007/s00415-026-13625-3) - 기립 떨림 하위 유형·치료 반응; 단일기관 코호트의 적용 한계

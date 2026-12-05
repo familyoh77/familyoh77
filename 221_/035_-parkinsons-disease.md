@@ -7,7 +7,7 @@
   * 비정형 파킨슨증(진행성 핵상마비, 다계통위축증 등) 및 이차성 파킨슨증(약물, 혈관성 등)과 구별이 중요
 * 평균 발병 연령은 약 60세이며, 연령이 증가할수록 발생률과 유병률이 증가함
 * 자세 불안정, 치매는 주로 후기에 발생
-* 질환 자체보다 낙상·폐렴·연하 장애 등 합병증으로 인한 사망 위험이 증가
+* 질환 자체보다 낙상·폐렴·<mark style="background-color:red;">연하장애</mark> 등 합병증으로 인한 사망 위험이 증가
 * 적절한 치료 시 장기간 기능 유지가 가능함
 
 ## <mark style="color:green;">원인</mark>
@@ -25,23 +25,6 @@
 * 유전 요인 : GBA1 변이(가장 흔한 유전 위험인자), LRRK2 변이 등; 단일유전자형은 전체의 약 5\~10%
 * 반복적인 두부 외상, 일부 살충제·용매 노출과 연관성이 보고되었으나 발병 원인으로 단정할 수 없음
 * 흡연과 카페인 섭취가 낮은 파킨슨병 발생 위험과 연관된 관찰 연구가 있으나 인과관계나 예방 효과가 확립된 것은 아니며, '예방 목적의 흡연'은 권고하지 않음
-
-### <mark style="color:orange;">약물 유발 파킨슨증의 원인 약물</mark>
-
-* 위장 운동 촉진제 : metoclopramide, levosulpiride
-* 항정신병제 : chlorpromazine, haloperidol, perphenazine, fluphenazine, olanzapine, risperidone, aripiprazole, amisulpride, sulpiride
-* 도파민 고갈제 : reserpine, tetrabenazine 등 VMAT2 억제제
-* <mark style="background-color:red;">Ca channel blocker : flunarizine, cinnarizine</mark>
-  * <mark style="background-color:red;">어지럼 치료 목적으로 흔히 처방되므로 시작 전·장기 처방 중 서동증, 경직, 떨림과 보행 변화를 확인</mark>
-* 기타 중추신경계 약물 : lithium, valproic acid
-* 기타 보고 약물 : methyldopa
-  * amiodarone과 diltiazem의 연관 근거는 제한적임
-
-> ※ clozapine, quetiapine은 D2 수용체 결합력이 낮고 수용체에서 빨리 해리되어 항정신병제 중 위험이 가장 낮음. 단, 위험이 없는 것은 아니며 quetiapine은 고용량에서 운동 악화가 나타날 수 있음. clozapine은 무과립구증 때문에 정기 혈액검사가 필수이고, 두 약제 모두 진정·기립성 저혈압에 주의해야 함.
->
-> ※ 파킨슨병 환자의 구역·구토 치료 시 주의 : metoclopramide, levosulpiride 등 중추성 도파민 차단제는 파킨슨 증상을 악화시킬 수 있으므로 피함. domperidone은 혈액뇌장벽 투과가 적어 대안으로 고려할 수 있으나 QT 연장·심실부정맥 위험 때문에 금기와 상호작용을 확인하고 1회 10 ㎎, 1일 최대 30 ㎎, 가능한 한 1주 이내로 사용
->
-> ※ 약물 유발 파킨슨증(drug-induced parkinsonism) : 위 약물들에 의한 증상은 약물 중단 후 수 주\~6개월 이상에 걸쳐 서서히 회복됨 - 즉각 회복을 기대하지 않도록 환자에게 설명 필요; 회복이 불완전하거나 6개월 이상 지속되는 경우 기저 파킨슨병 가능성을 고려하여 신경과 의뢰
 
 ## <mark style="color:green;">임상 양상</mark>
 
@@ -97,7 +80,7 @@
 * 기분 장애 : 우울, 불안, 무관심/무욕, 의지 상실
 * 인지 기능 장애, 치매 : 집중력, 수행 능력, 언어적 기억, 공간시각화 등의 장애, 환각, 망상
   * 경도 인지 저하는 여러 단계에서 나타날 수 있고, 파킨슨병 치매는 보통 진행기에 흔함
-* 수면 장애 : 불면, 수면 단절, 악몽, 주간 졸음, REM 수면 행동 장애(수면 중 발성이나 행동)
+* <mark style="background-color:red;">수면장애</mark> : 불면, 수면 단절, 악몽, 주간 졸음, REM 수면 행동 장애(수면 중 발성이나 행동)
 * 기타 : 피로감, 지루성 피부 질환
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
@@ -124,7 +107,7 @@
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 빠른 진행, 발병 3년 이내 반복 낙상, 5년 이내 중증 구음·연하 장애 또는 중증 자율신경 기능 상실, 수직 핵상주시마비, 소뇌 징후, 설명되지 않는 추체로 징후  `PSP` `MSA` `CBS`
+* 빠른 진행, 발병 3년 이내 반복 낙상, 5년 이내 중증 <mark style="background-color:red;">구음장애·연하장애</mark> 또는 중증 자율신경 기능 상실, 수직 핵상주시마비, 소뇌 징후, 설명되지 않는 추체로 징후  `PSP` `MSA` `CBS`
 * 충분한 용량의 levodopa에 무반응, 지속적 양측 대칭 또는 하지 우세 파킨슨증  `혈관성 파킨슨증` `정상압수두증`
 * 젊은 발병(대략 40세 미만은 Wilson병 선별), 비전형적 근긴장이상, 가족력  `Wilson병` `유전성 파킨슨병`
 * wearing-off, dyskinesia, 보행 동결, 치료 반응 불충분  `운동 합병증`
@@ -150,10 +133,6 @@
 * 사지의 안정 시 떨림 존재
 * 후각 상실 또는 <mark style="background-color:red;">심장 교감신경 탈신경</mark>
 
-{% hint style="warning" %}
-**급성 levodopa/apomorphine challenge는 파킨슨증 감별을 위해 사용하지 않음 <mark style="color:$info;">\[NICE NG71]</mark>.** 진단이 불확실하면 운동장애 전문의가 통상적인 치료 과정에서 충분한 용량과 기간에 걸친 반응을 평가함.
-{% endhint %}
-
 **절대 배제 기준 (Absolute exclusion criteria)**
 
 * 명확한 소뇌 이상 징후
@@ -171,7 +150,7 @@
 
 * 발병 5년 이내 빠른 보행 장애 진행으로 휠체어 의존
 * 치료와 무관하게 5년간 운동 증상의 진행이 없음
-* 발병 5년 이내 중증 구음·연하 장애
+* 발병 5년 이내 중증 <mark style="background-color:red;">구음장애·연하장애</mark>
 * 흡기성 호흡 장애 : 주·야간 흡기성 협착음 또는 잦은 흡기성 한숨
 * 발병 5년 이내 중증 자율신경 기능 상실\*
   * <mark style="color:$info;">\*탈수·약물·다른 질환으로 설명되지 않는 기립 3분 내 수축기 ≥30 또는 이완기 ≥15 ㎜Hg 저하, 또는 중증 요폐·요실금(기능성 요실금 및 여성의 오래된 소량 복압성 요실금 제외; 남성 요폐는 전립선질환에 의한 것이 아니고 발기부전을 동반)</mark>
@@ -195,16 +174,19 @@
 
 ### <mark style="color:orange;">검사</mark>
 
-* <mark style="background-color:yellow;">임상적으로 진단하며, 진단이 불확실하거나 비전형적 소견이 있을 때 DAT 영상·MRI 등 검사를 임상 질문에 따라 선택</mark>
+* 확진 검사 방법은 없음; 다른 질환 배제를 위해 고려
 * DAT 영상 (도파민 수송체 영상) : 국내에서는 주로 ¹⁸F-FP-CIT PET으로 시행(해외는 DaTscan SPECT)
   * 순수 약물 유발 파킨슨증에서는 대체로 정상이지만, 약물이 잠복 파킨슨병을 드러낸 경우 감소할 수 있음
   * 파킨슨병 vs 본태성 떨림 감별에 유용; 약물 유발 파킨슨증과 PD 감별에도 도움
   * 파킨슨병 확진 검사가 아니며, PD와 PSP·MSA·DLB를 구분하지 못함
-  * <mark style="background-color:yellow;">Bupropion·중추신경 자극제 등 일부 약물은 DAT 영상 결과에 영향을 줄 수 있으므로, 사용하는 추적자와 복용약에 따라 검사기관과 중단 필요성·기간을 사전 조율하며 임의로 중단하지 않음</mark>
 * MIBG 심장 스캔 : <mark style="background-color:red;">심장 교감신경 탈신경</mark> 확인
   * 파킨슨병에서 감소할 수 있으나 심장질환, 당뇨병성 자율신경병증 및 약물의 영향을 받으므로 단독 판정하지 않음
 * Brain MRI : 혈관성 파킨슨증, 정상압수두증, 종양 및 PSP·MSA를 시사하는 구조적 소견 평가
   * 정상 MRI가 파킨슨병을 확진하지 않음
+
+{% hint style="warning" %}
+**급성 levodopa/apomorphine challenge는 파킨슨증 감별을 위해 사용하지 않음 <mark style="color:$info;">\[NICE NG71]</mark>.** 진단이 불확실하면 운동장애 전문의가 통상적인 치료 과정에서 충분한 용량과 기간에 걸친 반응을 평가함.
+{% endhint %}
 
 ### <mark style="color:orange;">감별</mark>
 
@@ -214,6 +196,21 @@
 
 * 우울증 : 무표정, 고저가 없는 발성, 활동 감소; 가족력, 떨림의 특징, 다른 운동 증상으로 감별
 * Wilson병 : 대략 40세 미만 발병, 다른 비정상적 움직임, Kayser-Fleischer rings, 만성 간염, 조직 내 구리 농도 증가
+
+#### <mark style="color:$primary;">약물 유발 파킨슨증</mark>
+
+* 위장 운동 촉진제 : metoclopramide, levosulpiride
+* 항정신병제 : chlorpromazine, haloperidol, perphenazine, fluphenazine, olanzapine, risperidone, aripiprazole, amisulpride, sulpiride
+* 도파민 고갈제 : reserpine, tetrabenazine 등 VMAT2 억제제
+* <mark style="background-color:red;">Ca channel blocker : flunarizine, cinnarizine</mark>
+  * <mark style="background-color:red;">어지럼 치료 목적으로 흔히 처방되므로 시작 전·장기 처방 중 서동증, 경직, 떨림과 보행 변화를 확인</mark>
+* 기타 중추신경계 약물 : lithium, valproic acid
+* 기타 보고 약물 : methyldopa
+  * amiodarone과 diltiazem의 연관 근거는 제한적임
+
+> ※ <mark style="background-color:red;">항정신병제가 꼭 필요하면 clozapine·quetiapine이 상대적으로 안전함(☞ 아래 비-운동 증상 치료의 psychosis 항목)</mark>
+>
+> ※ 약물 유발 파킨슨증(drug-induced parkinsonism) : 위 약물들에 의한 증상은 약물 중단 후 수 주\~6개월 이상에 걸쳐 서서히 회복됨 - 즉각 회복을 기대하지 않도록 환자에게 설명 필요; 회복이 불완전하거나 6개월 이상 지속되는 경우 기저 파킨슨병 가능성을 고려하여 신경과 의뢰
 
 ***
 
@@ -260,7 +257,7 @@ flowchart TD
   * 치료가 필요한 초기 파킨슨병에서는 일반적으로 levodopa를 우선 권고
   * 초기 levodopa는 속방형을 우선하고 최소 유효용량을 사용
   * 운동 증상이 경미하면 MAO-B 억제제를 고려할 수 있으나 levodopa보다 증상 개선 효과가 작음
-  * 도파민 작용제(dopamine agonist)는 운동이상증 위험을 중요하게 고려하는 일부 젊은 환자에서 선택할 수 있음
+  * 도파민 작용제(dopamine agonist)는 <mark style="background-color:red;">dyskinesia</mark> 위험을 중요하게 고려하는 일부 젊은 환자에서 선택할 수 있음
   * 70세 이상, 인지 저하·환각·충동조절장애·과도한 졸림이 있거나 운전 직업인 경우 도파민 작용제를 피함
   * 연령만으로 약제를 정하지 않고 증상, 인지·정신 상태, 직업, 동반 질환, 부작용 위험과 환자 선호를 함께 고려
 * 반응 평가 : 충분한 용량까지 적정하기 전에 'levodopa 무반응'으로 판정하지 않음
@@ -270,7 +267,7 @@ flowchart TD
   * 낙상, 연하, 체중·영양과 운전 안전도 정기적으로 확인
 
 {% hint style="info" %}
-**급여기준 (고시** [**제2024-235호**](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20241201\&sno=3\&mtgMtrRegSno=0002)**)** : 항파킨슨 약제는 최대 6품목까지 인정하며 중증 파킨슨병은 최대 7품목까지 인정함. 복합제는 포함된 성분을 각각 1품목으로 계산함. 대상 약제군은 levodopa, 도파민 작용제, MAO-B 억제제, antiviral(amantadine), 항콜린제, COMT 억제제임
+**급여기준 (고시** [**제2024-235호**](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20241201\&sno=3\&mtgMtrRegSno=0002)**)** : 항파킨슨 약제는 최대 6품목까지 인정하며 중증 파킨슨병은 최대 7품목까지 인정함<mark style="background-color:red;">(고시에 '중증'의 별도 판단 기준은 없음)</mark>. 복합제는 포함된 성분을 각각 1품목으로 계산함. 대상 약제군은 levodopa, 도파민 작용제, MAO-B 억제제, antiviral(amantadine), 항콜린제, COMT 억제제임
 {% endhint %}
 
 ***
@@ -337,15 +334,11 @@ flowchart TD
   * lixisenatide는 위장관 이상반응이 많았고 질병 조절 효과는 확정되지 않음
   * exenatide는 질병 진행 억제 효과를 입증하지 못함
   * α-synuclein 표적 항체 등은 임상시험 단계임
-* 장기 치료 중 발생하는 주요 합병증
-  * <a id="wearing-off"></a>wearing-off : 다음 복용 전 약 효과가 떨어지면서 운동 증상이 다시 악화되는 현상
-    * levodopa 장기 사용 후 점차 발생
-    * 비운동 OFF 증상이 운동 증상보다 먼저 나타나거나 동반될 수 있음 - 불안, 발한, 통증, 기분 저하, 급박뇨 등이 운동 증상 악화 전 전구 징후로 나타날 수 있음
-  * dyskinesia : 주로 levodopa 혈중 농도가 최고조일 때 발생하는 불수의적 이상 운동(몸이 흔들리거나 뒤틀리는 움직임)
-    * <mark style="background-color:red;">peak-dose dyskinesia는 levodopa 단회 용량 감량·분할 및 amantadine을 고려</mark>
-    * <mark style="background-color:red;">diphasic dyskinesia·OFF 근긴장이상은 양상을 구분하여 전문의와 조정</mark>
-    * COMT·MAO-B 억제제는 wearing-off에는 유용하지만 dyskinesia를 유발·악화할 수 있음
 * 항파킨슨제는 임의로 갑자기 중단하지 않으며, 감량·중단·전환은 약제와 임상 상황(이상반응의 중증도 포함)에 따라 계획함
+
+#### <mark style="color:$primary;">운동 증상 약제 비교</mark>
+
+<table><thead><tr><th width="119">약제군</th><th>주요 성분명 [상품명]</th><th>주요 부작용</th><th>비고</th></tr></thead><tbody><tr><td><strong><mark style="background-color:red;">Levodopa</mark></strong></td><td>levodopa/carbidopa <mark style="color:blue;">[퍼킨정]</mark><br>levodopa/benserazide <mark style="color:blue;">[마도파]</mark></td><td>구역, 운동이상증, 기립성 저혈압, 환각</td><td>모든 연령에서 운동 증상 개선 효과가 가장 크며 일반적으로 초기 우선 치료</td></tr><tr><td><strong><mark style="background-color:red;">도파민 작용제</mark></strong></td><td>pramipexole <mark style="color:blue;">[미라프]</mark><br>ropinirole <mark style="color:blue;">[리큅]</mark></td><td>충동조절장애, 졸림·갑작스러운 수면, 환각, 부종, DAWS</td><td>일부 젊은 환자에서 고려; 고령·인지 저하·환각·충동조절장애에서는 회피</td></tr><tr><td><strong><mark style="background-color:red;">MAO-B 억제제</mark></strong></td><td>rasagiline <mark style="color:blue;">[아질렉트]</mark><br>safinamide <mark style="color:blue;">[에퀴피나]</mark><br>selegiline <mark style="color:blue;">[마오비]</mark></td><td>불면, 두통, 구역, 환각</td><td>selegiline·rasagiline은 초기 단독 또는 보조요법; safinamide는 levodopa 보조요법; 병용금기(dextromethorphan 등)와 세로토닌성 약물 상호작용 확인</td></tr><tr><td><strong><mark style="background-color:red;">COMT 억제제</mark></strong></td><td>entacapone <mark style="color:blue;">[콤탄]</mark><br>opicapone <mark style="color:blue;">[온젠티스]</mark></td><td>설사, 운동이상증, 착란; entacapone은 소변 변색</td><td>Wearing-off 개선; 추가 시 levodopa 감량이 필요할 수 있음</td></tr><tr><td><strong><mark style="background-color:red;">Amantadine</mark></strong></td><td>amantadine <mark style="color:blue;">[피케이멜즈]</mark></td><td>망상피반, 부종, 착란, 환각, QT 연장</td><td>Levodopa 유발 운동이상증에 고려; 신기능·연령별 감량; 심전도 확인</td></tr><tr><td><strong><mark style="background-color:red;">항콜린제</mark></strong></td><td>trihexyphenidyl <mark style="color:blue;">[트리헥신]</mark><br>benztropine <mark style="color:blue;">[벤즈트로핀]</mark></td><td>입마름, 요폐, 흐린 시야, 인지 저하</td><td>일부 젊은 떨림 우세 환자에서 제한적으로 고려; 고령자 회피</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">Levodopa</mark>
 
@@ -353,7 +346,7 @@ flowchart TD
 * 말초 도파탈탄산효소 억제제(DDCI)인 carbidopa와 benserazide는 levodopa의 말초 전환을 억제하며 이들 약제를 병용함으로써 levodopa의 투여량과 부작용 발생을 줄일 수 있음
 * 갑작스러운 투여 중단 또는 흡수 장애는 고열·경직·의식 변화와 자율신경 불안정을 동반한 파킨슨증-고열 증후군을 일으킬 수 있음
 * 부작용 : 구역, 두통, 기립성 저혈압, 어지럼, 착란, 환각, 부정맥, dyskinesia(장기 사용 시), 충동조절장애(드묾)
-* 금기 : 협우각형 녹내장, MAO 억제제\* 투여 중, 미진단 피부 병변·흑색종 병력
+* 금기 : <mark style="background-color:red;">폐쇄각 녹내장</mark>, MAO 억제제\* 투여 중, 미진단 피부 병변·흑색종 병력
   * <mark style="color:$info;">\*비선택적 MAO 억제제 해당; 선택적 MAO-B 억제제는 보조요법으로 병용 가능</mark>
 * 주의 : 활동성 정신병, 심한 기립성 저혈압, 소화성 궤양, 중증 심혈관·폐질환, 당뇨병(혈당 상승)
 * levodopa/carbidopa : 레보도파로서 1회 100\~125 ㎎, 1일 100\~300 ㎎으로 시작하여 매일 또는 격일로 100\~125 ㎎씩 증량 <mark style="color:blue;">\[[퍼킨정 25-100](https://health.kr/drug/A11A0920A0216)]</mark>
@@ -373,18 +366,11 @@ flowchart TD
 * 치료 반응 조절
   * low dose 시작 → 점진 증량
   * 반응 부족 : <mark style="background-color:red;">levodopa 사용 중이면 증량, 도파민 작용제 사용 중이면 levodopa 추가</mark>
-  * wearing-off 발생 : 투여 간격 단축(예: q6h → q4h), MAO-B 억제제 추가, COMT 억제제 추가
-  * dyskinesia : levodopa 감량, amantadine 추가
-  * 불응성 떨림 : 일부 젊은 환자에서 항콜린제 또는 DBS 고려
 * 복용과 식사 : 가능하면 식전 30분 또는 식후 1시간에 복용하되 구역이 심하면 소량의 비단백 간식과 복용할 수 있음
   * 단백질 재분배는 식사와 연관된 운동 동요가 확인된 환자에서 총 단백질과 영양 상태를 유지하며 고려
-* 초기 구역·구토 : 소량의 비단백 간식과 함께 복용하고, metoclopramide, levosulpiride 등 중추성 도파민 차단 항구토제는 피함. 지속되면 QT 연장 위험과 금기를 확인한 뒤 domperidone을 최소 유효 용량으로 단기간 고려
+* 초기 구역·구토 : 소량의 비단백 간식과 함께 복용하고, metoclopramide, levosulpiride 등 중추성 도파민 차단 항구토제는 피함. 지속되면 QT 연장 위험과 금기를 확인한 뒤 domperidone을 <mark style="background-color:red;">1회 10 ㎎, 1일 최대 30 ㎎, 가능한 한 1주 이내로</mark> 고려
 * 지속 주입 치료 : levodopa/carbidopa 장관겔 <mark style="color:blue;">\[듀오도파장내겔]</mark>(일반 유통 여부·공급 경로는 전문센터 또는 한국희귀·필수의약품센터에 확인)
   * foslevodopa/foscarbidopa 피하주입제는 2026년 2월 국내 희귀의약품으로 지정됨
-
-#### <mark style="color:$primary;">운동 합병증 관리 요약</mark>
-
-<table><thead><tr><th width="124">합병증</th><th>특징</th><th>1차 대응</th><th>전문 치료</th></tr></thead><tbody><tr><td><strong>Wearing-off</strong></td><td>다음 복용 전 운동·비운동 증상 재출현; 불안, 발한, 통증 등이 먼저 나타날 수 있음</td><td>levodopa 단회 용량·간격 조정; MAO-B 또는 COMT 억제제 추가 고려</td><td>서방형 제제, 도파민 작용제, 지속 주입 치료 또는 수술 치료 평가</td></tr><tr><td><strong>Peak-dose dyskinesia</strong></td><td>levodopa 최고 혈중 농도 시 몸이 흔들리거나 뒤틀리는 불수의운동</td><td>levodopa 단회 용량 감량·분할; dyskinesia를 악화시키는 보조약 재평가</td><td>amantadine; 약물 조절 한계 시 DBS 등 평가</td></tr><tr><td><strong>보행 동결</strong></td><td>걷기 시작·방향 전환·좁은 공간에서 발이 멈춤; OFF 시 악화 가능</td><td>ON/OFF 연관성을 확인하여 levodopa 최적화; 청각·시각 큐 활용</td><td>파킨슨병 전문 물리치료; levodopa 반응성 증상에 한해 수술 치료 평가</td></tr><tr><td><strong>갑작스러운 중증 OFF</strong></td><td>예측하기 어려운 OFF로 일상생활에 심한 지장</td><td>복약 누락·식사·위장관 흡수와 기존 요법을 재평가하고 신경과 의뢰</td><td>허가·유통 제형을 확인하여 간헐적 구조요법 또는 지속 주입 치료를 개별 선택</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">도파민 작용제(Dopamine agonists)</mark>
 
@@ -408,10 +394,10 @@ flowchart TD
 * apomorphine : 간헐적 피하주사 또는 지속 피하주입 제형; 5-HT3 길항제와 병용 금기
   * 전문센터에서 도입·공급 경로를 확인하여 사용
 
-#### <mark style="color:$primary;">MAO-B(Monoamine Oxidase type B) Inhibitor</mark>
+#### <mark style="color:$primary;">MAO-B 억제제(Monoamine Oxidase type B Inhibitor)</mark>
 
 * 내약성 좋음
-* 부작용 : 구역, 두통, 수면 장애, 환각
+* 부작용 : 구역, 두통, <mark style="background-color:red;">수면장애</mark>, 환각
   * 심한 불면(특히 selegiline)
 * tramadol 병용 금기 : selegiline·rasagiline·safinamide와 병용하지 않음. 진통 목적으로도 예외가 아니며, 중단·전환 시 제품별 휴약기간 확인(☞ [통증](../220_/001_-pain.md))
 * 기타 병용 금기/주의 : meperidine, methadone, dextromethorphan(기침약), 다른 MAO 억제제(성분별 허가사항 확인)
@@ -429,16 +415,17 @@ flowchart TD
   * 금기 : 중증 간장애(Child-Pugh C); 중등증 간장애(Child-Pugh B)는 최대 50 ㎎/d
   * 통증 개선 가능성이 보고되었으나 통증 치료제로 확립된 것은 아님
 
-#### <mark style="color:$primary;">COMT(Catechol-O-Methyltransferase) Inhibitor</mark>
+#### <mark style="color:$primary;">COMT 억제제(Catechol-O-Methyltransferase Inhibitor)</mark>
 
 * 도파민 반응을 연장시킴. levodopa에 반응하는 경우 부가 사용 (wearing-off 개선 목적)
-* 부작용 : 구역, 설사, 기립성 저혈압, 착란, 운동이상증, 간독성(tolcapone)
+* 부작용 : 구역, 설사, 기립성 저혈압, 착란, <mark style="background-color:red;">dyskinesia</mark>, 간독성(tolcapone)
   * entacapone은 소변을 적갈색·주황색으로 변색시킬 수 있음
 * entacapone의 금기·상호작용
   * 간장애 환자 금기; 철분제와 2\~3시간 간격
   * <mark style="color:blue;">[콤탄](https://health.kr/drug/A11ALLLLL0186)</mark> 허가사항은 selegiline(1일 10 ㎎ 이하) 외 MAO-B 억제제와의 병용을 금기로 기재하고 있어 rasagiline·safinamide와의 병용을 통상 요법으로 제시하지 않으며, 전문의가 제제별 허가사항을 확인하여 대안을 선택
 * entacapone : levodopa와 동시 복용 필수; 복용 횟수 많음
   * 200 ㎎, levodopa 복용 때마다; 최대 1회 200 ㎎ 1일 10회(2,000 ㎎/d) <mark style="color:blue;">\[콤탄]</mark>
+  * <mark style="background-color:red;">levodopa/carbidopa/entacapone 복합제</mark> <mark style="color:blue;">\[[스타레보](https://www.health.kr/drug/A11AOOOOO4880)]</mark> <mark style="background-color:red;">: 복용 횟수를 줄일 수 있음 (☞ 처방례 4)</mark>
 * tolcapone : 치명적 간독성 위험 때문에 다른 COMT 억제제로 충분히 조절되지 않는 경우에만 제한적으로 고려하고 간기능 모니터링 필수
 * opicapone : 50 ㎎ qd(취침 전, levodopa/DDCI와 최소 1시간 간격; 투여 전 1시간부터 투여 후 1시간까지 공복 유지) <mark style="color:blue;">\[[온젠티스](https://health.kr/drug/2019112700012)]</mark>
   * 1일 1회 복용으로 편의성 우수
@@ -459,7 +446,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">항콜린제</mark>
 
-* tremor 및 rigidity 완화에 도움
+* <mark style="background-color:red;">떨림·경직 완화에 도움</mark>
 * 젊은 연령에서 심한 <mark style="background-color:red;">떨림</mark> 조절을 위해 고려
 * 저용량으로 시작하여 점차 증량; <mark style="background-color:red;">효과가 없으면 서서히 감량하여 중단</mark>
 * 부작용 : 입마름, 기억력/시각 장애, <mark style="background-color:red;">요폐</mark>; 고령자에서 인지 기능 저하 위험 주의
@@ -470,46 +457,50 @@ flowchart TD
 * benztropine : 1일 0.5\~1 ㎎으로 시작하여 5\~6일 간격으로 1일 0.5 ㎎씩 증량; 최대 1일 6 ㎎ <mark style="color:blue;">\[[벤즈트로핀](https://health.kr/drug/A11A0970A0190)]</mark>
   * 파킨슨병에서는 항콜린 부작용 때문에 가능한 한 저용량(대개 1일 2 ㎎ 이하)으로 사용
 
-#### <mark style="color:$primary;">복합제</mark>
+### <mark style="color:orange;">운동 합병증</mark>
 
-* levodopa + carbidopa + entacapone <mark style="color:blue;">\[[스타레보](https://www.health.kr/drug/A11AOOOOO4880)]</mark>
+* <a id="wearing-off"></a>wearing-off : 다음 복용 전 약 효과가 떨어지면서 운동 증상이 다시 악화되는 현상
+  * levodopa 장기 사용 후 점차 발생
+  * 비운동 OFF 증상이 운동 증상보다 먼저 나타나거나 동반될 수 있음 - 불안, 발한, 통증, 기분 저하, 급박뇨 등이 운동 증상 악화 전 전구 징후로 나타날 수 있음
+* dyskinesia : 주로 levodopa 혈중 농도가 최고조일 때 발생하는 불수의적 이상 운동(몸이 흔들리거나 뒤틀리는 움직임)
+  * COMT·MAO-B 억제제는 wearing-off에는 유용하지만 dyskinesia를 유발·악화할 수 있음
 
-### <mark style="color:orange;">운동 증상 약제 비교</mark>
+<table><thead><tr><th width="124">합병증</th><th>특징</th><th>1차 대응</th><th>전문 치료</th></tr></thead><tbody><tr><td><strong>Wearing-off</strong></td><td>다음 복용 전 운동·비운동 증상 재출현; 불안, 발한, 통증 등이 먼저 나타날 수 있음</td><td>levodopa 단회 용량·간격 조정; MAO-B 또는 COMT 억제제 추가 고려</td><td>서방형 제제, 도파민 작용제, 지속 주입 치료 또는 수술 치료 평가</td></tr><tr><td><strong>Peak-dose dyskinesia</strong></td><td>levodopa 최고 혈중 농도 시 몸이 흔들리거나 뒤틀리는 불수의운동</td><td>levodopa 단회 용량 감량·분할; dyskinesia를 악화시키는 보조약 재평가</td><td>amantadine; 약물 조절 한계 시 DBS 등 평가</td></tr><tr><td><strong>보행 동결</strong></td><td>걷기 시작·방향 전환·좁은 공간에서 발이 멈춤; OFF 시 악화 가능</td><td>ON/OFF 연관성을 확인하여 levodopa 최적화; 청각·시각 큐 활용</td><td>파킨슨병 전문 물리치료; levodopa 반응성 증상에 한해 수술 치료 평가</td></tr><tr><td><strong>갑작스러운 중증 OFF</strong></td><td>예측하기 어려운 OFF로 일상생활에 심한 지장</td><td>복약 누락·식사·위장관 흡수와 기존 요법을 재평가하고 신경과 의뢰</td><td>허가·유통 제형을 확인하여 간헐적 구조요법 또는 지속 주입 치료를 개별 선택</td></tr></tbody></table>
 
-<table><thead><tr><th width="119">약제군</th><th>주요 성분명 [상품명]</th><th>주요 부작용</th><th>비고</th></tr></thead><tbody><tr><td><strong><mark style="background-color:red;">Levodopa</mark></strong></td><td>levodopa/carbidopa <mark style="color:blue;">[퍼킨정]</mark><br>levodopa/benserazide <mark style="color:blue;">[마도파]</mark></td><td>구역, 운동이상증, 기립성 저혈압, 환각</td><td>모든 연령에서 운동 증상 개선 효과가 가장 크며 일반적으로 초기 우선 치료</td></tr><tr><td><strong><mark style="background-color:red;">도파민 작용제</mark></strong></td><td>pramipexole <mark style="color:blue;">[미라프]</mark><br>ropinirole <mark style="color:blue;">[리큅]</mark></td><td>충동조절장애, 졸림·갑작스러운 수면, 환각, 부종, DAWS</td><td>일부 젊은 환자에서 고려; 고령·인지 저하·환각·충동조절장애에서는 회피</td></tr><tr><td><strong><mark style="background-color:red;">MAO-B 억제제</mark></strong></td><td>rasagiline <mark style="color:blue;">[아질렉트]</mark><br>safinamide <mark style="color:blue;">[에퀴피나]</mark><br>selegiline <mark style="color:blue;">[마오비]</mark></td><td>불면, 두통, 구역, 환각</td><td>selegiline·rasagiline은 초기 단독 또는 보조요법; safinamide는 levodopa 보조요법; 병용금기(dextromethorphan 등)와 세로토닌성 약물 상호작용 확인</td></tr><tr><td><strong><mark style="background-color:red;">COMT 억제제</mark></strong></td><td>entacapone <mark style="color:blue;">[콤탄]</mark><br>opicapone <mark style="color:blue;">[온젠티스]</mark></td><td>설사, 운동이상증, 착란; entacapone은 소변 변색</td><td>Wearing-off 개선; 추가 시 levodopa 감량이 필요할 수 있음</td></tr><tr><td><strong><mark style="background-color:red;">Amantadine</mark></strong></td><td>amantadine <mark style="color:blue;">[피케이멜즈]</mark></td><td>망상피반, 부종, 착란, 환각, QT 연장</td><td>Levodopa 유발 운동이상증에 고려; 신기능·연령별 감량; 심전도 확인</td></tr><tr><td><strong><mark style="background-color:red;">항콜린제</mark></strong></td><td>trihexyphenidyl <mark style="color:blue;">[트리헥신]</mark><br>benztropine <mark style="color:blue;">[벤즈트로핀]</mark></td><td>입마름, 요폐, 흐린 시야, 인지 저하</td><td>일부 젊은 떨림 우세 환자에서 제한적으로 고려; 고령자 회피</td></tr></tbody></table>
+### <mark style="color:orange;">비-운동 증상 치료</mark>
 
-### <mark style="color:orange;">운동 증상 이외 증상의 치료</mark>
+#### <mark style="color:$primary;">자율신경 증상</mark>
 
 * 기립성 저혈압 : 원인 약제와 탈수·빈혈을 먼저 교정
-  * <mark style="background-color:yellow;">누운자세에서 5분 이상 안정 후 혈압·맥박을 측정하고, 기립 1·3분에 반복. 기립 3분 이내 수축기 ≥20 또는 이완기 ≥10 ㎜Hg의 지속 감소가 있으면 기립성 저혈압으로 판단하며, 실신이 동반되면 12유도 ECG 등 심장성 원인도 평가</mark>
-  * <mark style="background-color:yellow;">위 MDS red flag의 수축기 ≥30 또는 이완기 ≥15 ㎜Hg 감소는 조기 중증 자율신경부전을 평가하는 기준으로, 일반 기립성 저혈압 판정 기준과 용도가 다름</mark>
   * 금기가 없으면 수분·염분 섭취 조정, 복부 압박대 또는 허리까지 오는 압박 의류, 머리쪽 침대 높이기를 고려
   * 과식·고탄수화물 식사를 피하고 소량씩 자주 식사
   * 증상이 지속되면 midodrine <mark style="color:blue;">\[[미드론](https://health.kr/drug/A11A3180A0335)]</mark> 2.5 ㎎ bid\~tid로 시작하여 반응과 누운 상태 혈압에 따라 조절(해외에서는 10 ㎎ tid까지 사용; 늦어도 취침 4시간 전 복용) (☞ [자율신경기능장애](030_-autonomic-dysfunction.md))
     * 금기 : 고혈압, 심한 심질환, 급성 신장염, 배뇨장애(특히 전립선비대) 등
-* 주간 졸음 : 도파민 작용제 등 유발 약물, 수면무호흡, RBD와 야간 수면 장애를 먼저 평가
+* [변비](../224_/082_-constipation.md) : 항콜린제 등 악화 약물을 검토
+  * 금기가 없으면 충분한 수분·식이 섬유와 활동을 권고
+  * polyethylene glycol 또는 lubiprostone 등 고려
+  * 일부 probiotics·prebiotic fiber 제제는 파킨슨병 관련 변비 개선 근거가 있음 <mark style="color:$info;">\[MDS 2019]</mark>; 모든 균주·제품에 일반화하지 않음
+* 야간뇨·과민성 방광 : 항뮤스카린제는 인지 저하 위험이 있으므로 mirabegron 등 β3 작용제를 우선 고려
+* 침 흘림 : 연하 평가와 자세·행동요법을 먼저 고려
+  * 침샘 botulinum toxin 주사 또는 경구 glycopyrrolate(허가 외 사용)를 고려
+  * 설하 atropine·ipratropium은 근거와 허가 범위가 제한적이며, 다른 약제를 포함한 총 항콜린 부담과 인지 저하·변비·요폐 악화에 주의
+* 콧물 : 비내 ipratropium
+
+#### <mark style="color:$primary;">수면</mark>
+
+* 주간 졸음 : 도파민 작용제 등 유발 약물, 수면무호흡, RBD와 야간 <mark style="background-color:red;">수면장애</mark>를 먼저 평가
   * 운전 등 위험 작업 제한
   * modafinil, methylphenidate 투여 근거는 제한적이며 전문의 감독하에 선별적으로 고려; safinamide 복용 중에는 methylphenidate 병용 금기 (☞ [불면증](029_-insomnia-sleep-disorder.md#management))
 * REM 수면 행동 장애 : 우선 침실 안전 조치를 시행
   * 즉방형 melatonin, clonazepam을 조건부 권고하며, 파킨슨병에 동반된 이차성 RBD에서는 rivastigmine 패취도 조건부 권고(RBD에는 허가 외 사용) <mark style="color:$info;">\[AASM 2023]</mark>
   * clonazepam : 0.25\~0.5 ㎎ 취침 전 <mark style="color:blue;">\[[리보트릴](https://health.kr/drug/A11ABBBBB1153)]</mark>(허가 외 사용); 고령, 낙상·인지 저하·수면무호흡에서 주의
   * 즉방형 melatonin : 허가 제품 없음 (melatonin 서방정은 55세 이상 [불면증](029_-insomnia-sleep-disorder.md#management) 적응증)
+
+#### <mark style="color:$primary;">정신·인지 증상</mark>
+
 * [우울증](027_-depression.md) : 정신치료와 약물치료를 중증도·인지·수면·기립성 저혈압 및 상호작용에 따라 개별화
   * SSRI/SNRI 등을 고려하되, MAO-B 억제제 복용 중이면 성분별 병용금기·회피 권고를 확인(위 MAO-B 억제제 항목)
   * 근거 평가 : pramipexole·venlafaxine은 efficacious(clinically useful), nortriptyline·CBT는 likely efficacious(possibly useful), citalopram·sertraline·paroxetine·fluoxetine은 insufficient evidence(possibly useful) <mark style="color:$info;">\[MDS 2019]</mark>
-* 통증 : 발생 시간 먼저 확인
-  * 통증이 약효가 떨어지는 시간(OFF 상태, 예: 이른 아침 첫 복용 전이나 다음 복용 직전)에 나타나거나 심해지면 levodopa 투여 간격·용량 조정 등 도파민 치료를 우선 최적화
-  * 복용 시간과 무관하면 근골격계·신경병성 등 다른 원인을 평가하며, duloxetine 등은 통증 유형과 동반 우울에 따라 고려할 수 있으나 파킨슨병 특이 근거는 제한적
-  * 진통제·항우울제 선택 전 MAO-B 억제제 복용 여부를 확인. tramadol 병용은 금기이며, duloxetine·TCA 등 항우울제는 성분별 병용금기·회피 권고와 휴약기간을 확인(☞ [통증](../220_/001_-pain.md), [우울증](027_-depression.md) 및 위 MAO-B 억제제 항목)
-* 침 흘림 : 연하 평가와 자세·행동요법을 먼저 고려
-  * 침샘 botulinum toxin 주사 또는 경구 glycopyrrolate(허가 외 사용)를 고려
-  * 설하 atropine·ipratropium은 근거와 허가 범위가 제한적이며, 다른 약제를 포함한 총 항콜린 부담과 인지 저하·변비·요폐 악화에 주의
-* 콧물 : 비내 ipratropium
-* [변비](../224_/082_-constipation.md) : 항콜린제 등 악화 약물을 검토
-  * 금기가 없으면 충분한 수분·식이 섬유와 활동을 권고
-  * polyethylene glycol 또는 lubiprostone 등 고려
-  * 일부 probiotics·prebiotic fiber 제제는 파킨슨병 관련 변비 개선 근거가 있음 <mark style="color:$info;">\[MDS 2019]</mark>; 모든 균주·제품에 일반화하지 않음
-* 야간뇨·과민성 방광 : 항뮤스카린제는 인지 저하 위험이 있으므로 mirabegron 등 β3 작용제를 우선 고려
 * 충동조절장애 : 매 방문 시 도박·과소비·과식·과성욕을 보호자와 함께 확인
   * 발생 시 도파민 작용제 감량·중단(DAWS 주의)이 1차 대응
 * [치매](033_-dementia.md) : 파킨슨증 발생 후 1년을 초과하여 치매가 나타나면 파킨슨병 치매(PDD)를 우선 고려
@@ -526,6 +517,13 @@ flowchart TD
   * clozapine은 무과립구증 혈액 모니터링이 필수
   * quetiapine 저용량(예: 12.5\~50 ㎎ qhs)은 운동 악화가 비교적 적으나 효능 근거가 제한적이고 기립성 저혈압·진정에 주의; 인지 저하 동반 환자는 위험·편익을 따로 평가 <mark style="color:$info;">\[NICE NG71]</mark>
   * risperidone 등 도파민 차단 항정신병제는 피함
+
+#### <mark style="color:$primary;">통증</mark>
+
+* 통증 : 발생 시간 먼저 확인
+  * 통증이 약효가 떨어지는 시간(OFF 상태, 예: 이른 아침 첫 복용 전이나 다음 복용 직전)에 나타나거나 심해지면 levodopa 투여 간격·용량 조정 등 도파민 치료를 우선 최적화
+  * 복용 시간과 무관하면 근골격계·신경병성 등 다른 원인을 평가하며, duloxetine 등은 통증 유형과 동반 우울에 따라 고려할 수 있으나 파킨슨병 특이 근거는 제한적
+  * 진통제·항우울제 선택 전 MAO-B 억제제 복용 여부를 확인. tramadol 병용은 금기이며, duloxetine·TCA 등 항우울제는 성분별 병용금기·회피 권고와 휴약기간을 확인(☞ [통증](../220_/001_-pain.md), [우울증](027_-depression.md) 및 위 MAO-B 억제제 항목)
 
 ## <mark style="color:green;">시술 및 기타 처치</mark>
 
@@ -571,7 +569,7 @@ flowchart TD
 > ※ 갑작스러운 중단 금지 (고열·심한 경직을 동반한 파킨슨증-고열 증후군 위험)
 > ※ 레보도파로서 1일 1,500 ㎎ 초과 금지
 > ```
-> 약제 정보: [<mark style="background-color:red;">퍼킨정 25-100 ㎎</mark>](https://health.kr/drug/A11A0920A0216)
+> 약제 정보: [<mark style="background-color:red;"><mark style="color:blue;">퍼킨정 25-100 ㎎</mark></mark>](https://health.kr/drug/A11A0920A0216)
 
 > **처방례 2. <mark style="background-color:red;">일부 젊은 환자의 초기 치료 - 도파민 작용제</mark>**
 >
@@ -584,7 +582,7 @@ flowchart TD
 > ※ 갑작스러운 수면 위험이 있어 운전 제한 안내
 > ※ 갑작스러운 중단 금지; DAWS를 피하도록 서서히 감량
 > ```
-> 약제 정보: [<mark style="background-color:red;">미라프정 0.125 ㎎</mark>](https://health.kr/drug/2015031700013) · [<mark style="background-color:red;">미라프정 0.25 ㎎</mark>](https://health.kr/drug/2014061100005) · [<mark style="background-color:red;">미라프정 0.5 ㎎</mark>](https://health.kr/drug/2015031700014)
+> 약제 정보: [<mark style="background-color:red;"><mark style="color:blue;">미라프정 0.125 ㎎</mark></mark>](https://health.kr/drug/2015031700013) · [<mark style="background-color:red;"><mark style="color:blue;">미라프정 0.25 ㎎</mark></mark>](https://health.kr/drug/2014061100005) · [<mark style="background-color:red;"><mark style="color:blue;">미라프정 0.5 ㎎</mark></mark>](https://health.kr/drug/2015031700014)
 
 > **처방례 3. <mark style="background-color:red;">경증 초기 운동 증상 - MAO-B 억제제 단독요법</mark>**
 >
@@ -595,7 +593,7 @@ flowchart TD
 > ※ 중등증·중증 간장애 금기, 경증 간장애 주의
 > ※ 운동 동요가 있어 levodopa 보조로 쓸 때는 0.5 ㎎ qd로 시작하여 내약성·반응에 따라 1 ㎎ qd까지 증량 가능
 > ```
-> 약제 정보: [<mark style="background-color:red;">아질렉트정 1 ㎎</mark>](https://www.health.kr/drug/2013091600006) · [<mark style="background-color:red;">아질렉트정 0.5 ㎎</mark>](https://health.kr/drug/2018090400002)
+> 약제 정보: [<mark style="background-color:red;"><mark style="color:blue;">아질렉트정 1 ㎎</mark></mark>](https://www.health.kr/drug/2013091600006) · [<mark style="background-color:red;"><mark style="color:blue;">아질렉트정 0.5 ㎎</mark></mark>](https://health.kr/drug/2018090400002)
 
 > **처방례 4. <mark style="background-color:red;">Levodopa + COMT 억제제 병용 (wearing-off 발생 시)</mark>**
 >
@@ -606,10 +604,10 @@ flowchart TD
 > ※ 기존 levodopa 1회 용량과 복용 횟수에 맞는 함량을 선택하고, 추가 entacapone으로 dyskinesia가 악화되면 levodopa를 감량
 > ※ entacapone 성분으로 인해 소변이 적갈색이나 주황색으로 변할 수 있음 (정상 반응)
 > ※ 정제를 쪼개거나 부수지 말고 통째로 복용; 이 함량의 최대는 1일 10정
-> ※ 설사, 운동이상증 발생 시 용량 조절 또는 신경과 의뢰
+> ※ 설사, dyskinesia 발생 시 용량 조절 또는 신경과 의뢰
 > ※ entacapone의 병용금기 확인: selegiline 10 ㎎/d 이하를 제외한 MAO-B 억제제와의 병용은 피함
 > ```
-> 약제 정보: [<mark style="background-color:red;">스타레보필름코팅정 100/25/200 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO4880)
+> 약제 정보: [<mark style="background-color:red;"><mark style="color:blue;">스타레보필름코팅정 100/25/200 ㎎</mark></mark>](https://www.health.kr/drug/A11AOOOOO4880)
 
 > **처방례 5. <mark style="background-color:red;">파킨슨병 치매 (경증\~중등도)</mark>**
 >
@@ -622,7 +620,7 @@ flowchart TD
 > ※ 서맥·방실차단, 소화성 궤양, 천식에서 주의; β-차단제 병용 시 서맥 확인
 > ※ 항콜린제는 rivastigmine과 효과가 상쇄되고 인지 저하를 악화시키므로 가능한 한 중단
 > ```
-> 약제 정보: [<mark style="background-color:red;">엑셀론캡슐 1.5 ㎎</mark>](https://health.kr/drug/A11ABBBBB1422) · [<mark style="background-color:red;">엑셀론캡슐 3 ㎎</mark>](https://health.kr/drug/A11ABBBBB1423) · [<mark style="background-color:red;">엑셀론캡슐 4.5 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1424) · [<mark style="background-color:red;">엑셀론캡슐 6 ㎎</mark>](https://health.kr/drug/A11ABBBBB1425)
+> 약제 정보: [<mark style="background-color:red;"><mark style="color:blue;">엑셀론캡슐 1.5 ㎎</mark></mark>](https://health.kr/drug/A11ABBBBB1422) · [<mark style="background-color:red;"><mark style="color:blue;">엑셀론캡슐 3 ㎎</mark></mark>](https://health.kr/drug/A11ABBBBB1423) · [<mark style="background-color:red;"><mark style="color:blue;">엑셀론캡슐 4.5 ㎎</mark></mark>](https://www.health.kr/drug/A11ABBBBB1424) · [<mark style="background-color:red;"><mark style="color:blue;">엑셀론캡슐 6 ㎎</mark></mark>](https://health.kr/drug/A11ABBBBB1425)
 
 ***
 
@@ -657,8 +655,6 @@ flowchart TD
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* <mark style="background-color:yellow;">[Morbelli S, et al. EANM practice guideline/SNMMI procedure standard for dopaminergic imaging in Parkinsonian syndromes 1.0. Eur J Nucl Med Mol Imaging. 2020;47:1885-1912.](https://doi.org/10.1007/s00259-020-04817-8) - DAT 영상 적응증·약물 영향과 검사 준비</mark>
-* <mark style="background-color:yellow;">[Wieling W, et al. Diagnosis and treatment of orthostatic hypotension. Lancet Neurol. 2022;21(8):735-746.](https://doi.org/10.1016/S1474-4422(22)00169-7) - 기립혈압 측정과 원인 평가</mark>
 * \[MDS 임상 진단 기준 2015] [Postuma RB, et al. MDS clinical diagnostic criteria for Parkinson's disease. Mov Disord. 2015;30(12):1591-1601.](https://doi.org/10.1002/mds.26424) - 파킨슨병의 임상 진단, 지지 소견·배제 기준과 red flags
 * \[MDS 전구기 연구 기준 2015·2019] [Berg D, et al. MDS research criteria for prodromal Parkinson's disease. Mov Disord. 2015;30(12):1600-1611.](https://doi.org/10.1002/mds.26431) - 전구기 파킨슨병의 연구용 확률 기준
 * \[MDS 전구기 연구 기준 2015·2019] [Heinzel S, et al. Update of the MDS research criteria for prodromal Parkinson's disease. Mov Disord. 2019;34(10):1464-1470.](https://doi.org/10.1002/mds.27802) - 전구기 기준의 2019년 개정
@@ -695,7 +691,7 @@ flowchart TD
 
 * **파킨슨병**은 뇌에서 운동을 조절하는 도파민이라는 물질이 줄어들어 발생하는 신경계 질환입니다.
 * 주요 증상으로는 손 떨림, 몸이 뻣뻣해짐(경직), 동작이 느려짐, 자세 불안정(넘어질 것 같은 느낌) 등이 있습니다.
-* 운동 증상 외에도 변비, 후각 감소, 우울, 수면 장애 등 다양한 증상이 동반될 수 있습니다.
+* 운동 증상 외에도 변비, 후각 감소, 우울, <mark style="background-color:red;">수면장애</mark> 등 다양한 증상이 동반될 수 있습니다.
 * 진행성 질환이지만 적절한 치료로 오랫동안 일상생활을 유지할 수 있습니다.
 
 #### <mark style="color:$primary;">어떻게 치료하나요?</mark>
