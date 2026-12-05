@@ -2,7 +2,7 @@
 
 ## <mark style="color:green;">일반 사항</mark>
 
-* 주의력, 집행 기능, 언어, 학습·기억, 지각-운동 또는 사회 인지 중 하나 이상의 인지 영역이 이전보다 저하되어 독립적인 일상생활 수행을 방해하는 임상 증후군
+* 주의력, 집행 기능, 언어, 학습·기억, 지각-운동 또는 사회 인지 중 1개 이상의 인지 영역이 이전보다 저하되어 독립적인 일상생활 수행을 방해하는 임상 증후군
 * 원인에 따라 진행성, 계단식 또는 비교적 안정된 경과를 보일 수 있음
 * 대부분 65세 이후 발생하며 연령이 가장 강한 위험인자
   * 65세 미만에서도 발생할 수 있으며 이때는 비전형적·유전성·교정 가능한 원인을 포함한 평가가 중요
@@ -24,23 +24,32 @@
 ### <mark style="color:orange;">병태생리</mark>
 
 * 알츠하이머병 : 고령자 치매의 60\~80% 차지
+  * amyloid β 단백 축적과 신경원섬유 엉킴(tau 단백) → 시냅스 기능 이상·소실 → 신경 퇴행·사멸
+  * choline acetyltransferase↓ → acetylcholine synthesis↓ → cholinergic function↓
   * 혈관성 병리, 루이소체, LATE(Limbic-predominant Age-related TDP-43 encephalopathy) 등 다른 병리와 흔히 혼합되어, 한 지역사회 부검 연구에서는 치매 환자 중 AD 병리만 단독으로 있는 경우가 약 30%에 그침 <mark style="color:$info;">\[Neurology 2007]</mark>
     * 평가하는 병리 범위를 넓힌 다른 코호트에서는 임상적 probable AD의 95% 이상에서 둘 이상의 병리가 확인됨 <mark style="color:$info;">\[Acta Neuropathol 2017]</mark>
   * 혼합 병리는 진행 속도와 치료 반응에 영향을 주므로, AD로 진단한 환자에서도 혈관 위험인자 관리를 병행
-  * amyloid β 단백 축적, 신경원섬유 엉킴(tau 단백), 시냅스 이상 → 신경 퇴행/사멸
-  * choline acetyltransferase↓ → acetylcholine synthesis↓ → cholinergic function↓
-* 혈관성 치매 : 오래 지속된 고혈압, 당뇨병, 뇌졸중 병력 환자에서 흔함. AD와 병발 가능
+* 혈관성 치매 : 뇌혈관질환에 의한 허혈·출혈 → 신경세포와 백질 연결의 손상
+  * 퇴행성 질환이 아니라 혈관 손상의 결과이므로, 손상 부위와 양에 따라 갑자기 또는 계단식으로 나타나고 추가 혈관 손상 예방이 진행 억제의 핵심
   * 소혈관질환(세동맥경화, 열공경색, 백질 고신호, 미세출혈)이 가장 흔한 기전이며, 대혈관 경색·색전, 전략적 부위 경색, 뇌출혈도 원인이 됨
-* 루이소체치매 : 뇌세포에서 비정상 단백인 Lewy body(α-synuclein) 형성
-* 전두측두치매 : tau 또는 TDP-43 단백 이상 집적에 의한 전두엽·측두엽 뇌세포 사멸
+  * 오래 지속된 고혈압, 당뇨병, 뇌졸중 병력 환자에서 흔함. AD와 병발 가능
+* 루이소체치매 : α-synuclein이 신경세포 안에 응집하여 Lewy body 형성 → 뇌간·변연계·신피질의 신경 퇴행·사멸
+  * 콜린성 신경세포 소실이 AD보다 뚜렷하여 ChEI에 비교적 잘 반응하며, AD 병리가 흔히 동반됨
+* 전두측두치매 : tau 또는 TDP-43 단백 이상 집적 → 전두엽·측두엽의 신경 퇴행·사멸
+  * 콜린성 결핍이 뚜렷하지 않아 ChEI의 이득이 없음
 
 ### <mark style="color:orange;">위험인자</mark>
 
-**주요 14가지 위험인자**
+**주요 14가지 위험인자** <mark style="color:$info;">\[Lancet 2024]</mark>
 
-* 초기 (Early life) : 낮은 교육 수준
-* 중년기 (Midlife) : 청력 저하, 고 LDL 콜레스테롤, 우울증, 두부 외상, 신체 활동 부족, 당뇨병, 흡연, 고혈압, 비만, 과도한 음주
-* 노년기 (Late life) : 사회적 고립, 대기 오염, 미교정 시력 저하
+* 초기 (Early life) : 낮은 교육 수준(5%)
+* 중년기 (Midlife) : 청력 저하(7%), 고 LDL 콜레스테롤(7%), 우울증(3%), 두부 외상(3%), 신체 활동 부족(2%), 당뇨병(2%), 흡연(2%), 고혈압(2%), 비만(1%), 과도한 음주(1%)
+* 노년기 (Late life) : 사회적 고립(5%), 대기 오염(3%), 미교정 시력 저하(2%)
+
+{% hint style="info" %}
+위에서의괄호 안은 각 요인의 인구기여위험도이며, 14개 요인의 통합 인구기여위험도는 약 45%로 추정됨. 이는 인구 집단 수준의 추정치로, 모든 위험인자를 교정하면 개별 환자의 치매 위험이 실제로 45% 감소한다는 뜻은 아님.\
+생애주기 구분은 근거가 가장 강한 시기를 나타낼 뿐 다른 시기의 관리가 무의미하다는 뜻은 아니며, 추정치는 관찰 연구에 근거하므로 개별 환자의 치매 예방을 보장하지 않음.
+{% endhint %}
 
 **그 외 위험인자**
 
@@ -50,10 +59,6 @@
 * 유전·약물 : APOE ε4 대립유전자 보유, 항콜린제 사용
   * 항콜린 부담(anticholinergic burden)은 인지 수행 저하를 유발할 수 있고, 누적 노출은 관찰 연구에서 치매 위험 증가와 연관됨
     * <mark style="background-color:red;">대표 약제 : TCA, oxybutynin, 1세대 항히스타민 → 고령 환자에서 정기적 복용 약물 점검 필수</mark>
-
-{% hint style="info" %}
-2024년 Lancet Commission 보고서에서 기존 12가지 위험인자에 미교정 시력 저하와 고 LDL 콜레스테롤을 추가하여 총 14가지로 확대. 인구 집단 수준의 이론적 예방 가능 분율은 약 45%로, 모든 위험인자를 교정하면 개별 환자의 치매 위험이 실제로 45% 감소한다는 뜻은 아님
-{% endhint %}
 
 ## <mark style="color:green;">주요 아형 및 임상 양상</mark>
 
@@ -115,31 +120,31 @@ C. 알츠하이머병에 의한 주요 신경인지장애의 확실성
 
 D. 이 장애는 뇌혈관 질환, 다른 신경퇴행성 질환, substance의 영향, 또는 다른 정신/신경/전신 질환으로 더 잘 설명되지 않음
 
-#### <mark style="color:$primary;">알츠하이머병의 진단 기준 체계</mark> <a id="undefined-12"></a>
+#### <mark style="color:$primary;">알츠하이머병의 진단 기준 체계</mark> <a href="#undefined-12" id="undefined-12"></a>
 
 * <mark style="color:$info;">NIA-AA 2011 임상 단계</mark>
   1. [Preclinical AD](https://pubmed.ncbi.nlm.nih.gov/21514248/) : 증상(-), 바이오마커로 정의되는 연구용 개념
   2. [MCI(경도인지장애) due to AD](https://pubmed.ncbi.nlm.nih.gov/21514249/) : 인지 저하에 대한 우려, 기억 등 ≥1개 영역의 객관적 인지 저하, 독립적 일상기능 유지, 치매가 아님을 핵심 임상 기준으로 평가
      * AD 병리 가능성(높음·중간·낮음·판단 불가)을 세분하는 데 바이오마커를 활용
   3. [Dementia due to AD](https://pubmed.ncbi.nlm.nih.gov/21514250/) : 기능 장애를 초래하는 인지 능력 저하 등 핵심 임상 기준으로 probable/possible AD 치매를 진단. 바이오마커는 AD 병태생리에 대한 확실성을 높이는 데 사용
-* <mark style="color:$info;">[NIA-AA 2018 AT(N) research framework](https://pubmed.ncbi.nlm.nih.gov/29653606/)</mark> : 연구용 기준으로, AD 바이오마커를 아밀로이드(A), tau(T), 신경퇴행(N)의 세 범주로 분류하고 AD는 A와 T로 정의
+* [<mark style="color:$info;">NIA-AA 2018 AT(N) research framework</mark>](https://pubmed.ncbi.nlm.nih.gov/29653606/) : 연구용 기준으로, AD 바이오마커를 아밀로이드(A), tau(T), 신경퇴행(N)의 세 범주로 분류하고 AD는 A와 T로 정의
   * A (Amyloid-β 단백) : 아밀로이드 PET 양성 또는 CSF Aβ₄₂(또는 Aβ₄₂/₄₀ 비) 감소; AD 관련 아밀로이드 병리를 반영하나 DLB, 뇌아밀로이드혈관병증, 인지 정상 고령자에서도 양성일 수 있음
   * T (Pathologic Tau 단백) : CSF p-tau 상승 또는 tau PET 양성; AD 관련 병적 tau를 반영
   * (N) (Neuro-degeneration / Neuronal Injury) : 뇌척수액 총 타우(T-tau) 상승, 구조적 MRI상 뇌 위축, FDG-PET 상의 대사 저하; AD뿐 아니라 혈관성 손상, FTLD, 루이소체병, 외상 등 각종 신경 손상에서 양성 결과; 병기·중증도를 보여주는 보조 지표로 괄호에 넣어 구분함
   * 이 체계에서 A+T−는 AD 병리 변화(Alzheimer's pathologic change), A+T+는 AD로 분류함. 다만 바이오마커 양성만으로 임상 치매의 원인을 AD 하나로 확정하지 않음(혼합 병리 흔함)
-* <mark style="color:$info;">[2024 Alzheimer's Association](https://www.alz.org/research/for_researchers/diagnostic-criteria-guidelines)</mark> : 혈액 바이오마커를 포함한 생물학적 진단과 통합 임상 병기(0\~6단계)·생물학적 병기(A\~D단계) 체계를 제시함.
+* [<mark style="color:$info;">2024 Alzheimer's Association</mark>](https://www.alz.org/research/for_researchers/diagnostic-criteria-guidelines) : 혈액 바이오마커를 포함한 생물학적 진단과 통합 임상 병기(0\~6단계)·생물학적 병기(A\~D단계) 체계를 제시함.
   * 단, 바이오마커 양성은 임상적 치매와 동의어가 아니며, 무증상 일반인에게 일률적으로 검사하거나 혈액검사 하나만으로 AD를 진단 또는 치료하지 않음
-* <mark style="color:$info;">[IWG 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC12010406/)</mark> : AD를 임상-생물학적(Clinical-biological) 개념으로 보며, 증상 없는 바이오마커 양성자는 AD 환자가 아닌 '위험 상태(at risk)'로 분류함
-* 실제 임상 평가는 <mark style="color:$info;">[2024\~2025 DETeCD-ADRD 지침](https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.14337)</mark>에 따라 환자와 정보제공자의 병력, 객관적 인지평가, 기능 평가, 신경학적 진찰, 단계별 검사, 진단 설명과 상담을 통합
+* [<mark style="color:$info;">IWG 2024</mark>](https://pmc.ncbi.nlm.nih.gov/articles/PMC12010406/) : AD를 임상-생물학적(Clinical-biological) 개념으로 보며, 증상 없는 바이오마커 양성자는 AD 환자가 아닌 '위험 상태(at risk)'로 분류함
+* 실제 임상 평가는 [<mark style="color:$info;">2024\~2025 DETeCD-ADRD 지침</mark>](https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.14337)에 따라 환자와 정보제공자의 병력, 객관적 인지평가, 기능 평가, 신경학적 진찰, 단계별 검사, 진단 설명과 상담을 통합
 
-#### <mark style="color:$primary;">AD 바이오마커 계층 (접근성 순)</mark> <a id="a-d-1"></a>
+#### <mark style="color:$primary;">AD 바이오마커 계층 (접근성 순)</mark> <a href="#a-d-1" id="a-d-1"></a>
 
-<table><thead><tr><th width="76">단계</th><th width="92">검사</th><th width="223">주요 지표</th><th>임상적 역할</th></tr></thead><tbody><tr><td>1단계</td><td>혈액</td><td>p-tau217(또는 %p-tau217), p-tau181, Aβ₄₂/₄₀ 비</td><td>전문 진료의 객관적 인지장애 환자 대상 <mark style="color:$info;"><a href="https://doi.org/10.1002/alz.70535">[Alzheimers Dement 2025]</a></mark>. 분류(triage) 검사: 민감도 ≥90%·특이도 ≥75%; 음성이면 AD 병리 가능성이 낮고 양성이면 PET·CSF 확인 필요. 확인(confirmatory) 검사: 민감도·특이도 모두 ≥90%일 때 PET·CSF 대체 가능. 무증상 선별용 아님</td></tr><tr><td>2단계</td><td>CSF</td><td>Aβ₄₂/₄₀ 비, p-tau181/Aβ₄₂ 비, total tau(신경손상 보조 지표)</td><td>AD 병리 확인; 침습적이나 PET 대비 저비용</td></tr><tr><td>3단계</td><td>Amyloid PET</td><td>뇌 아밀로이드 침착 직접 시각화</td><td>AD 병리 확인; 항아밀로이드 치료 적격성 평가</td></tr></tbody></table>
+<table><thead><tr><th width="76">단계</th><th width="92">검사</th><th width="223">주요 지표</th><th>임상적 역할</th></tr></thead><tbody><tr><td>1단계</td><td>혈액</td><td>p-tau217(또는 %p-tau217), p-tau181, Aβ₄₂/₄₀ 비</td><td>전문 진료의 객관적 인지장애 환자 대상 <a href="https://doi.org/10.1002/alz.70535"><mark style="color:$info;">[Alzheimers Dement 2025]</mark></a>. 분류(triage) 검사: 민감도 ≥90%·특이도 ≥75%; 음성이면 AD 병리 가능성이 낮고 양성이면 PET·CSF 확인 필요. 확인(confirmatory) 검사: 민감도·특이도 모두 ≥90%일 때 PET·CSF 대체 가능. 무증상 선별용 아님</td></tr><tr><td>2단계</td><td>CSF</td><td>Aβ₄₂/₄₀ 비, p-tau181/Aβ₄₂ 비, total tau(신경손상 보조 지표)</td><td>AD 병리 확인; 침습적이나 PET 대비 저비용</td></tr><tr><td>3단계</td><td>Amyloid PET</td><td>뇌 아밀로이드 침착 직접 시각화</td><td>AD 병리 확인; 항아밀로이드 치료 적격성 평가</td></tr></tbody></table>
 
 > _<mark style="color:$info;">✽FDA 허가 혈액 검사(2026년 9월 기준 4종) : Lumipulse G pTau217/β-amyloid 1-42 plasma ratio, Elecsys pTau181, PrecivityAD2, Elecsys pTau217.</mark>_\
 > _<mark style="color:$info;">모두 인지 저하 증상 환자가 검사 대상이며 단독 확진·무증상 선별용이 아님. 결과 구간 체계는 검사별로 다르며(양성·중간·음성 3구간 또는 배제 중심 판정), 중간 결과나 임상상과 불일치하는 결과는 PET·CSF로 추가 평가.</mark>_\
 > _<mark style="color:$info;">양성·음성 예측도는 대상군의 AD 병리 유병률과 검사 전 확률에 따라 달라짐. 만성콩팥병 등 동반 질환은 p-tau 농도와 결과 해석에 영향을 줄 수 있음.</mark>_\
-> _<mark style="color:$info;">2025 AA 진료지침은 전문 진료 환경의 인지장애 환자를 대상으로 하며 <mark style="background-color:red;">일차진료</mark>에 대한 권고는 포함하지 않음. FDA 허가 범위(예: Elecsys pTau181의 <mark style="background-color:red;">일차진료</mark> 배제 보조)와 학회 지침의 권고 범위는 다를 수 있으며, 상용 검사 상당수가 지침의 권고 성능 기준에 미달함.</mark>_\
+> _<mark style="color:$info;">2025 AA 진료지침은 전문 진료 환경의 인지장애 환자를 대상으로 하며</mark> <mark style="background-color:red;">일차진료</mark><mark style="color:$info;">에 대한 권고는 포함하지 않음. FDA 허가 범위(예: Elecsys pTau181의</mark> <mark style="background-color:red;">일차진료</mark> <mark style="color:$info;">배제 보조)와 학회 지침의 권고 범위는 다를 수 있으며, 상용 검사 상당수가 지침의 권고 성능 기준에 미달함.</mark>_\
 > _<mark style="color:$info;">국내 허가 여부는 제품·검체(혈장/CSF)별 최신 식약처 정보를 확인하며 FDA 허가를 국내 허가로 간주하지 않음.</mark>_
 
 #### <mark style="color:$primary;">NINCDS-ADRDA 진단 기준</mark>
@@ -193,7 +198,7 @@ C. 다음 중 하나 또는 그 이상의 국소적 뇌 손상의 증거가 있�
 
 D. 병인으로서 치매와 관련되었다고 판단할 만한 중요한 뇌혈관 질환의 병력, 진찰, 검사 증거가 있음
 
-### <mark style="color:orange;">루이소체치매(Dementia with Lewy bodies; DLB)</mark> <a id="dementia-with-lewy-bodies"></a>
+### <mark style="color:orange;">루이소체치매(Dementia with Lewy bodies; DLB)</mark> <a href="#dementia-with-lewy-bodies" id="dementia-with-lewy-bodies"></a>
 
 * 파킨슨 운동 증상이 시작되기 전 또는 1년 이내에 치매 발생 (파킨슨병 치매와의 감별 기준)
 * Lewy body : 뇌간, 변연계, 전뇌 및 신피질에 α-synuclein 및 ubiquitin을 함유하는 intraneuronal inclusion
@@ -225,27 +230,27 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 수 시간\~수일 사이의 급성 인지 저하, 주의력 장애, 의식 수준 변동  `섬망` `뇌졸중` `비경련성 뇌전증지속상태`
-* 새 국소신경학적 결손, 경련, 발열·수막자극징후, 의식 저하 또는 최근 두부외상(특히 항응고제 복용 중) 동반  `뇌졸중` `급성 경막하혈종` `뇌수막염/뇌염`
-* 항아밀로이드 항체 투여 중 새 두통, 혼돈, 시각 이상, 보행장애, 경련  `ARIA`
-* ChEI 복용 중 실신 또는 심한 서맥  `약물 유발 서맥/방실차단`
+* 수 시간\~수일 사이의 급성 인지 저하, 주의력 장애, 의식 수준 변동 `섬망` `뇌졸중` `비경련성 뇌전증지속상태`
+* 새 국소신경학적 결손, 경련, 발열·수막자극징후, 의식 저하 또는 최근 두부외상(특히 항응고제 복용 중) 동반 `뇌졸중` `급성 경막하혈종` `뇌수막염/뇌염`
+* 항아밀로이드 항체 투여 중 새 두통, 혼돈, 시각 이상, 보행장애, 경련 `ARIA`
+* ChEI 복용 중 실신 또는 심한 서맥 `약물 유발 서맥/방실차단`
 * 자살·타해 위험, 안전 유지가 불가능한 심한 초조·정신병적 증상, 즉각적 위험이 있는 학대·방임 의심
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* 수 주\~수개월에 걸친 급속 진행성 인지 저하  `RPD` `CJD` `자가면역뇌염` `부종양 증후군`
-* 낙상·두부외상 후 수 주에 걸친 인지 저하, 두통, 보행 악화  `만성 경막하혈종`
-* 기존 치매 환자에서 새로 생긴 환각·망상·초조의 급격한 악화  `섬망 동반` `통증/감염/약물 유발`
-* 급격한 체중 감소, 연하곤란, 사레 반복  `흡인성 폐렴 위험` `영양실조`
-* 보호자 부재·소진으로 가정 내 안전 유지가 어려움  `돌봄 위기`
+* 수 주\~수개월에 걸친 급속 진행성 인지 저하 `RPD` `CJD` `자가면역뇌염` `부종양 증후군`
+* 낙상·두부외상 후 수 주에 걸친 인지 저하, 두통, 보행 악화 `만성 경막하혈종`
+* 기존 치매 환자에서 새로 생긴 환각·망상·초조의 급격한 악화 `섬망 동반` `통증/감염/약물 유발`
+* 급격한 체중 감소, 연하곤란, 사레 반복 `흡인성 폐렴 위험` `영양실조`
+* 보호자 부재·소진으로 가정 내 안전 유지가 어려움 `돌봄 위기`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 65세 미만 발병 또는 비전형적 경과  `조발성 AD` `FTD` `유전성 치매`
-* 언어·행동·인격 변화가 기억 장애보다 선행  `FTD` `PPA`
-* 인지 변동, 구체적 환시, 렘수면행동장애, 파킨슨증 동반  `DLB` `PDD`
-* 보행 장애·요실금·인지 저하의 삼증  `정상압수두증`
-* 실어증, 피질성 시각 이상, 사지 실행증, 비대칭 강직, 근간대경련, 안구운동 이상, 운동실조  `PCA` `CBS` `PSP`
+* 65세 미만 발병 또는 비전형적 경과 `조발성 AD` `FTD` `유전성 치매`
+* 언어·행동·인격 변화가 기억 장애보다 선행 `FTD` `PPA`
+* 인지 변동, 구체적 환시, 렘수면행동장애, 파킨슨증 동반 `DLB` `PDD`
+* 보행 장애·요실금·인지 저하의 삼증 `정상압수두증`
+* 실어증, 피질성 시각 이상, 사지 실행증, 비대칭 강직, 근간대경련, 안구운동 이상, 운동실조 `PCA` `CBS` `PSP`
 * 병력과 검사 결과가 불일치하거나 교육·직업 수준 때문에 인지검사 해석이 어려움
 * 가족이 먼저 알아채는 서서히 진행하는 기억력·판단력 저하, MCI 추적 중 일상기능 저하 발생
 * 우울 증상 또는 항콜린제·진정제 사용과 동반된 인지 저하
@@ -294,7 +299,7 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
      * ＜3점 : 표준적으로 인지장애 선별 양성, 추가 평가 필요
      * 민감도를 우선할 때는 ＜4점을 추가 평가 기준으로 고려할 수 있음
 
-#### <mark style="color:$primary;">K-MMSE</mark> <mark style="color:$primary;">(Mini-Mental State Examination)</mark> <a id="k-mmse-mini-mental-state-examination"></a>
+#### <mark style="color:$primary;">K-MMSE</mark> <mark style="color:$primary;">(Mini-Mental State Examination)</mark> <a href="#k-mmse-mini-mental-state-examination" id="k-mmse-mini-mental-state-examination"></a>
 
 * 점수 구성 : 시간 지남력 5점, 장소 지남력 5점, 기억 등록 3점, 기억 회상 3점, 주의 집중 및 계산 능력 5점, 언어 능력 8점, 시각 구성 1점(총 30점) (설문은 이 [pdf의 부록1](https://www.jkna.org/upload/pdf/200304004.pdf) 참조)
 * 총점만으로 정상·치매 또는 중증도를 확정하지 않으며, 검사판에 맞는 연령·교육수준별 국내 규준과 환자의 기저 기능을 적용하여 해석
@@ -323,7 +328,7 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
   * 1단계 = 인지 장애 없음, 2단계 = 매우 경미, 3단계 = 경미, 4단계 = 중등도, 5단계 = 초기 중증, 6단계 = 중증, 7단계 = 후기 중증 인지 장애
 * CDR에 비해 상대적으로 짧은 시간에 판단할 수 있음
 
-#### <mark style="color:$primary;">CIST (인지선별검사, Cognitive Impairment Screening Test)</mark> <a id="cist-cognitive-impairment-screening-test"></a>
+#### <mark style="color:$primary;">CIST (인지선별검사, Cognitive Impairment Screening Test)</mark> <a href="#cist-cognitive-impairment-screening-test" id="cist-cognitive-impairment-screening-test"></a>
 
 * 개요 : 국가 치매검진사업에 활용이 용이하고 인지기능저하 변별력이 우수한 도구로 개발되어 2021년 1월 1일부터 적용 중. 기존 MMSE-DS를 대체한 국가치매검진사업의 표준 1차 선별검사
 * 검사 구성 : 지남력, 기억력, 주의력, 언어기능, 시공간 기능, 집행기능으로 총 13문항, 30점 만점이며 검사 시간은 약 5\~10분 소요
@@ -463,43 +468,6 @@ Haloperidol은 루이소체치매·파킨슨병·진행성핵상마비에 투여
 ***
 
 ```mermaid
-flowchart TD
-    A["인지·일상기능 변화"] --> B["Red Flags의 즉각 조치 항목에 해당?"]
-    B -- "예" --> C["섬망·뇌졸중 등 즉각 평가"]
-    B -- "아니요" --> B2["Red Flags의 당일~수일 내 평가 항목에 해당?"]
-    B2 -- "예" --> C2["RPD·만성 경막하혈종 등 신속 평가·전문 의뢰"]
-    B2 -- "아니요" --> D["환자·보호자 병력·인지검사·IADL 평가"]
-    D --> E["기분·수면·약물·감각·혈액검사·뇌영상 평가"]
-    E --> F["인지 저하와 독립성 상태?"]
-    F -- "객관적 저하 없음·독립 유지" --> S["<u>SCD·정상 범위</u><br/>• 위험요인 관리·추적"]
-    F -- "객관적 저하·독립 유지" --> M["<u>MCI</u><br/>• 원인 관리·6~12개월 추적<br/>• AD 의심 시 항체 적격성 의뢰"]
-    F -- "인지 저하로 독립성 상실" --> T["<u>치매</u><br/>• 원인·병기·혼합 병리 평가"]
-    T --> Q["주된 원인?"]
-    Q -- "알츠하이머병" --> AD["<u>ChEI·memantine 선택</u><br/>• 경증 치매는 항체 적격성 의뢰"]
-    Q -- "혈관성" --> V["혈관 위험 관리·혼합 AD 여부 확인"]
-    Q -- "DLB·PDD" --> L["<u>ChEI 고려</u><br/>• 항정신병제 과민성 주의"]
-    Q -- "FTD" --> FT["<u>증상별 관리</u><br/>• ChEI·memantine 회피"]
-    Q -- "정상압수두증·경막하혈종 등" --> R["<u>원인 치료</u><br/>• 전문 의뢰"]
-    AD --> U["<u>3~6개월 추적</u><br/>• 안전·보호자·지역 지원"]
-    V --> U
-    L --> U
-    FT --> U
-    R --> U
-
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef decision fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef caution fill:#fdebd0,stroke:#e67e22
-    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    classDef plain fill:#ECECFF,stroke:#9370DB
-    class A start
-    class B,B2,F,Q decision
-    class C emergency
-    class C2 caution
-    class D,E,U plain
-    class S,M,T diagnosis
-    class AD,V,L,FT,R care
 ```
 
 <p align="center"><strong>치매 진단 및 치료 결정 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : DETeCD-ADRD 2025; NICE NG97 2018; 레켐비 품목허가정보)</mark></em></p>
@@ -581,9 +549,9 @@ flowchart TD
   * <mark style="background-color:red;">항콜린제 : ChEI 약효 저하</mark>
 * 병용 요법 : 중등도·중증 AD에서 ChEI에 memantine 추가를 고려. 평균 이득은 작으며 인지·기능·행동과 내약성을 종합하여 결정
   * 급여 기준은 별도 적용
-* 은행잎추출물(Ginkgo biloba extract) 병용 : 인지기능 장애를 동반한 치매(알츠하이머형, 혈관성)에서 ChEI, memantine 또는 donepezil/memantine 복합제(<mark style="color:blue;">[디엠듀오정](https://www.health.kr/drug/2024102100007)</mark> 등)와 병용하면 1종만 본인 일부부담하고, 투약비용이 저렴한 약제는 약값 전액을 환자가 부담 (☞ [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250301\&sno=1\&mtgMtrRegSno=0008))
+* 은행잎추출물(Ginkgo biloba extract) 병용 : 인지기능 장애를 동반한 치매(알츠하이머형, 혈관성)에서 ChEI, memantine 또는 donepezil/memantine 복합제([<mark style="color:blue;">디엠듀오정</mark>](https://www.health.kr/drug/2024102100007) 등)와 병용하면 1종만 본인 일부부담하고, 투약비용이 저렴한 약제는 약값 전액을 환자가 부담 (☞ [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250301\&sno=1\&mtgMtrRegSno=0008))
 
-<table><thead><tr><th width="147">성분명 [상품명]</th><th width="369">용량 [시작 → 유지]</th><th>비고</th></tr></thead><tbody><tr><td>donepezil<br><mark style="color:blue;"><a href="https://www.health.kr/drug/A11ABBBBB0292">아리셉트</a></mark><br><mark style="color:blue;"><a href="https://health.kr/drug/2021110800003">도네리온패취</a></mark></td><td>• 경구 5 ㎎ qd → 4~6주 후 <a href="https://health.kr/drug/A11ADDDDD0063">10 ㎎</a> qd<br>• 중등도~중증 AD에서 10 ㎎ qd를 최소 3개월 유지한 뒤 필요·내약 시 <a href="https://www.health.kr/drug/2013052000002">23 ㎎</a> qd 고려<br>• 패취 87.5 ㎎을 4~6주간 주 2회(3일과 4일 간격으로 교대) 부착 → <a href="https://health.kr/drug/2021110800004">175 ㎎</a> 주 2회로 증량 가능</td><td>23 ㎎ 제형은 경증 AD의 시작 용량이 아님</td></tr><tr><td>galantamine<br><mark style="color:blue;"><a href="https://www.health.kr/drug/2021063000006">레미닐피알</a></mark></td><td>• 서방형 8 ㎎ qd 아침 식사와 함께 → 최소 4주 간격으로 증량, 유지 <a href="https://health.kr/drug/2021063000005">16 ㎎</a> 또는 <a href="https://www.health.kr/drug/2021063000004">24 ㎎</a> qd<br>• 속방형 4 ㎎ bid → 최소 4주 간격으로 증량, 유지 8~12 ㎎ bid(국내 현재 유통 확인 안 됨)</td><td>금기 : 중증 간장애(Child-Pugh ＞9)·중증 신장애(CrCl ＜9 ㎖/min); 중등도 간장애는 서방형 8 ㎎ 격일로 ≥1주 → 8 ㎎ qd ≥4주, 최대 16 ㎎/d</td></tr><tr><td>rivastigmine<br><mark style="color:blue;"><a href="https://www.health.kr/drug/A11ABBBBB1422">엑셀론</a></mark><br><mark style="color:blue;"><a href="https://www.health.kr/drug/A11AKP08F0803">엑셀론패취</a></mark></td><td>• 1.5 ㎎ bid 조식·석식과 함께 → AD는 ≥2주, PDD는 ≥4주 간격으로 증량, 유지 <a href="https://health.kr/drug/A11ABBBBB1423">3</a>~<a href="https://health.kr/drug/A11ABBBBB1425">6</a> ㎎ bid<br>• 패취 4.6 ㎎/24 h → 최소 4주 후 <a href="https://www.health.kr/drug/A11AKP08F0800">9.5 ㎎/24 h</a>. 경도~중등도 AD·PDD는 9.5 ㎎/24 h를 ≥6개월 유지해도 유의한 저하가 있고 내약성이 좋으면 <a href="https://www.health.kr/drug/2013061200006">13.3 ㎎/24 h</a> 고려; 중증 AD는 각 용량을 ≥4주 유지 후 증량하여 13.3 ㎎/24 h 목표</td><td>파킨슨병 치매 적응증 허가; 금기(경구·패취 공통) : 중증 간장애, 패취에 의한 알레르기성 접촉피부염 의심 병력; 신장애·저체중 환자에서 용량 적정에 주의; 패취 부착 위치를 매일 변경</td></tr></tbody></table>
+<table><thead><tr><th width="147">성분명 [상품명]</th><th width="369">용량 [시작 → 유지]</th><th>비고</th></tr></thead><tbody><tr><td>donepezil<br><a href="https://www.health.kr/drug/A11ABBBBB0292"><mark style="color:blue;">아리셉트</mark></a><br><a href="https://health.kr/drug/2021110800003"><mark style="color:blue;">도네리온패취</mark></a></td><td>• 경구 5 ㎎ qd → 4~6주 후 <a href="https://health.kr/drug/A11ADDDDD0063">10 ㎎</a> qd<br>• 중등도~중증 AD에서 10 ㎎ qd를 최소 3개월 유지한 뒤 필요·내약 시 <a href="https://www.health.kr/drug/2013052000002">23 ㎎</a> qd 고려<br>• 패취 87.5 ㎎을 4~6주간 주 2회(3일과 4일 간격으로 교대) 부착 → <a href="https://health.kr/drug/2021110800004">175 ㎎</a> 주 2회로 증량 가능</td><td>23 ㎎ 제형은 경증 AD의 시작 용량이 아님</td></tr><tr><td>galantamine<br><a href="https://www.health.kr/drug/2021063000006"><mark style="color:blue;">레미닐피알</mark></a></td><td>• 서방형 8 ㎎ qd 아침 식사와 함께 → 최소 4주 간격으로 증량, 유지 <a href="https://health.kr/drug/2021063000005">16 ㎎</a> 또는 <a href="https://www.health.kr/drug/2021063000004">24 ㎎</a> qd<br>• 속방형 4 ㎎ bid → 최소 4주 간격으로 증량, 유지 8~12 ㎎ bid(국내 현재 유통 확인 안 됨)</td><td>금기 : 중증 간장애(Child-Pugh ＞9)·중증 신장애(CrCl ＜9 ㎖/min); 중등도 간장애는 서방형 8 ㎎ 격일로 ≥1주 → 8 ㎎ qd ≥4주, 최대 16 ㎎/d</td></tr><tr><td>rivastigmine<br><a href="https://www.health.kr/drug/A11ABBBBB1422"><mark style="color:blue;">엑셀론</mark></a><br><a href="https://www.health.kr/drug/A11AKP08F0803"><mark style="color:blue;">엑셀론패취</mark></a></td><td>• 1.5 ㎎ bid 조식·석식과 함께 → AD는 ≥2주, PDD는 ≥4주 간격으로 증량, 유지 <a href="https://health.kr/drug/A11ABBBBB1423">3</a>~<a href="https://health.kr/drug/A11ABBBBB1425">6</a> ㎎ bid<br>• 패취 4.6 ㎎/24 h → 최소 4주 후 <a href="https://www.health.kr/drug/A11AKP08F0800">9.5 ㎎/24 h</a>. 경도~중등도 AD·PDD는 9.5 ㎎/24 h를 ≥6개월 유지해도 유의한 저하가 있고 내약성이 좋으면 <a href="https://www.health.kr/drug/2013061200006">13.3 ㎎/24 h</a> 고려; 중증 AD는 각 용량을 ≥4주 유지 후 증량하여 13.3 ㎎/24 h 목표</td><td>파킨슨병 치매 적응증 허가; 금기(경구·패취 공통) : 중증 간장애, 패취에 의한 알레르기성 접촉피부염 의심 병력; 신장애·저체중 환자에서 용량 적정에 주의; 패취 부착 위치를 매일 변경</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">N-methyl-D-aspartate receptor antagonist</mark>
 
@@ -594,7 +562,7 @@ flowchart TD
 * 기전 : NMDA 수용체 비경쟁적 길항 → glutamate 매개 흥분독성 억제
 * 효과 : 중등도·중증 AD에서 인지·일상기능·행동 또는 전반적 상태의 악화를 소폭 지연할 수 있음. 경증 AD에 일률적으로 사용하지 않으며 전두측두치매에는 권고하지 않음
 * 부작용 : 어지럼, 두통, 시야 흐림, 부종, 체중 증가, 과민, 혼돈 (✽심각한 부작용은 매우 드묾)
-* memantine : 5 ㎎/d로 시작하여 1주마다 5 ㎎씩 증량, 넷째 주부터 20 ㎎ qd 유지(필요시 [10](https://www.health.kr/drug/A11AOOOOO2372) ㎎ bid) <mark style="color:blue;">[에빅사](https://health.kr/drug/2021111100001)</mark>
+* memantine : 5 ㎎/d로 시작하여 1주마다 5 ㎎씩 증량, 넷째 주부터 20 ㎎ qd 유지(필요시 [10](https://www.health.kr/drug/A11AOOOOO2372) ㎎ bid) [<mark style="color:blue;">에빅사</mark>](https://health.kr/drug/2021111100001)
 * 신기능별 용량 조절(Cockcroft-Gault CrCl)
   * 30\~49 ㎖/min : 1일 용량을 10 ㎎으로 감량; 최소 7일 후 내약성이 좋으면 표준 증량법에 따라 20 ㎎/d까지 증량 가능
   * 5\~29 ㎖/min : 1일 최대 10 ㎎
@@ -607,7 +575,7 @@ flowchart TD
 * lecanemab : Aβ soluble protofibril에 결합하는 인간화(humanized) IgG1 단클론항체
   * 적응증 : Aβ 병리가 확인된 알츠하이머병으로 인한 MCI 또는 경증 치매
   * 효과 : Clarity AD에서 18개월 CDR-SB 악화를 위약 대비 상대적으로 27% 감소(절대 평균 차이 -0.45점). 증상 회복이나 진행 정지를 의미하지 않음
-  * <mark style="background-color:red;">용법</mark> : 10 ㎎/㎏ IV, 2주마다 <mark style="color:blue;">[레켐비](https://www.health.kr/drug/2024052700001)</mark> (비급여)
+  * <mark style="background-color:red;">용법</mark> : 10 ㎎/㎏ IV, 2주마다 [<mark style="color:blue;">레켐비</mark>](https://www.health.kr/drug/2024052700001) (비급여)
     * <mark style="background-color:red;">미국에서는 18개월 투여 후 4주마다 유지 정맥 투여와 주 1회 피하 자가주사 유지 제형이 승인됨(국내 허가 여부는 별도 확인)</mark>
   * 부작용 : ARIA 약 21% 발생
     * ARIA-E (amyloid-related imaging abnormalities - edema/effusion) : 뇌 부종 또는 삼출; MRI FLAIR에서 고신호
@@ -645,7 +613,7 @@ flowchart TD
   * <mark style="background-color:red;">적정 용량 4주 사용 후 의미 있는 반응이 없으면 감량·중단</mark>
   * <mark style="background-color:red;">반응이 있더라도 시작 후 4개월 이내 감량·중단을 시도(이전 중단 시 재발 이력이 있으면 예외)</mark>
   * <mark style="background-color:red;">약제별 투여기간 제한을 우선 적용하며, risperidone의 해당 적응증은 6주까지임</mark>
-* <mark style="background-color:red;">루이소체치매·파킨슨병 치매에서는 항정신병제 과민성이 있으므로 특히 주의</mark> (☞ [DLB의 neuroleptic sensitivity](#dementia-with-lewy-bodies))
+* <mark style="background-color:red;">루이소체치매·파킨슨병 치매에서는 항정신병제 과민성이 있으므로 특히 주의</mark> (☞ [DLB의 neuroleptic sensitivity](033_-dementia.md#dementia-with-lewy-bodies))
 
 #### <mark style="color:$primary;">Atypical antipsychotics</mark>
 
@@ -653,17 +621,17 @@ flowchart TD
 * 단점 : 뇌졸중 위험 증가; 체중 증가, 당뇨병 환자에서 고혈당과 관련
 * 주의 : 혈관 위험이 있는 환자에서 주의 사용
 * 용법 : 저용량으로 시작하고 증상·내약성에 따라 조정. 투여 시각과 분할 횟수는 약제별로 정하며, aripiprazole처럼 활성화·불면을 유발할 수 있는 약을 모두 취침 시로 고정하지 않음
-* quetiapine : 12.5\~25 ㎎ hs로 시작하여 반응과 내약성에 따라 신중히 조정 <mark style="color:blue;">[쎄로켈](https://health.kr/drug/A11AGGGGA5276)</mark>
-* aripiprazole : 2 ㎎/d로 시작, [5](https://health.kr/drug/A11AOOOOO5484)\~[10](https://www.health.kr/drug/A11AOOOOO0681) ㎎/d <mark style="color:blue;">[아빌리파이](https://www.health.kr/drug/A11AKP08K0192)</mark>
+* quetiapine : 12.5\~25 ㎎ hs로 시작하여 반응과 내약성에 따라 신중히 조정 [<mark style="color:blue;">쎄로켈</mark>](https://health.kr/drug/A11AGGGGA5276)
+* aripiprazole : 2 ㎎/d로 시작, [5](https://health.kr/drug/A11AOOOOO5484)\~[10](https://www.health.kr/drug/A11AOOOOO0681) ㎎/d [<mark style="color:blue;">아빌리파이</mark>](https://www.health.kr/drug/A11AKP08K0192)
 * brexpiprazole : AD 치매 관련 초조에 FDA 승인(2023년); 수출용 허가 품목은 있으나 내수용 시판 제품은 확인되지 않음(확인일 2026-11-29)
-* olanzapine : 2.5\~[10](https://www.health.kr/drug/2024032800003) ㎎/d hs <mark style="color:blue;">[자이프렉사](https://www.health.kr/drug/2024032800001)</mark>; 항콜린 부담이 있으므로 인지 저하·변비·배뇨 장애 악화에 주의
-* risperidone : 0.25 ㎎ bid 시작 → 필요시 최소 2일 간격으로 1회 0.25 ㎎씩 조절; 통상 [0.5](https://www.health.kr/drug/2021032900023) ㎎ bid, 일부 1 ㎎ bid. 유지용량 확립 후 qd 전환 고려 <mark style="color:blue;">[리스페달](https://www.health.kr/drug/2021032900022)</mark>; 허가 적응증의 투여기간은 6주까지
+* olanzapine : 2.5\~[10](https://www.health.kr/drug/2024032800003) ㎎/d hs [<mark style="color:blue;">자이프렉사</mark>](https://www.health.kr/drug/2024032800001); 항콜린 부담이 있으므로 인지 저하·변비·배뇨 장애 악화에 주의
+* risperidone : 0.25 ㎎ bid 시작 → 필요시 최소 2일 간격으로 1회 0.25 ㎎씩 조절; 통상 [0.5](https://www.health.kr/drug/2021032900023) ㎎ bid, 일부 1 ㎎ bid. 유지용량 확립 후 qd 전환 고려 [<mark style="color:blue;">리스페달</mark>](https://www.health.kr/drug/2021032900022); 허가 적응증의 투여기간은 6주까지
 
 #### <mark style="color:$primary;">Typical antipsychotics</mark>
 
 * haloperidol은 급성의 심한 공격성 등에 제한적 효과가 있을 수 있으나 추체외로 증상, QT 연장과 사망 위험 때문에 일상적 BPSD 치료로 사용하지 않음
 * haloperidol이 불가피하면 저용량·단기 사용으로 제한하며, DLB·PDD에는 투여 금기
-* haloperidol : 0.5\~2 ㎎/d <mark style="color:blue;">[페리돌](https://www.health.kr/drug/A11A0970A0131)</mark>
+* haloperidol : 0.5\~2 ㎎/d [<mark style="color:blue;">페리돌</mark>](https://www.health.kr/drug/A11A0970A0131)
 
 ### <mark style="color:orange;">기타 초조 치료제(해외 승인)</mark>
 
@@ -689,10 +657,10 @@ flowchart TD
 * 부작용 : 구역/구토, 흥분, 추체외로 증상(드묾), 성 기능 저하; 고령자에서는 저나트륨혈증, 낙상, 출혈 위험(항혈소판제·항응고제 병용 시)에 주의
 * 1차 선택 : 저용량 SSRI
   * citalopram : 치매 관련 초조에 대한 RCT(CitAD) 근거가 있으나 고용량의 QT 연장·인지 악화 위험이 있고, 국내 유통 제품 없음
-  * escitalopram : 고령자 5 ㎎/d로 시작, 1일 최대 [10](https://www.health.kr/drug/A11AOOOOO5474) ㎎ <mark style="color:blue;">[렉사프로](https://health.kr/drug/A11AOOOOO5475)</mark>
+  * escitalopram : 고령자 5 ㎎/d로 시작, 1일 최대 [10](https://www.health.kr/drug/A11AOOOOO5474) ㎎ [<mark style="color:blue;">렉사프로</mark>](https://health.kr/drug/A11AOOOOO5475)
     * 금기 : QT 연장(선천성 QT 연장 증후군 포함), QT 연장 약물 병용(haloperidol·domperidone·hydroxyzine·pimozide 등)
-  * sertraline : 고령자 25 ㎎/d로 시작, 통상 50\~[100](https://www.health.kr/drug/2010122700001) ㎎/d <mark style="color:blue;">[졸로푸트](https://health.kr/drug/A11A0310A0239)</mark>
-* 대안 : venlafaxine 서방형(SNRI) <mark style="background-color:red;">37.5 ㎎ qd(음식과 함께)로 시작하여</mark> 반응·내약성에 따라 증량 <mark style="color:blue;">[이팩사](https://health.kr/drug/A11ADDDDD0700)</mark>; 상세 용법·간신기능별 조절은 ☞ [우울증](027_-depression.md#management)
+  * sertraline : 고령자 25 ㎎/d로 시작, 통상 50\~[100](https://www.health.kr/drug/2010122700001) ㎎/d [<mark style="color:blue;">졸로푸트</mark>](https://health.kr/drug/A11A0310A0239)
+* 대안 : venlafaxine 서방형(SNRI) <mark style="background-color:red;">37.5 ㎎ qd(음식과 함께)로 시작하여</mark> 반응·내약성에 따라 증량 [<mark style="color:blue;">이팩사</mark>](https://health.kr/drug/A11ADDDDD0700); 상세 용법·간신기능별 조절은 ☞ [우울증](027_-depression.md#management)
 * paroxetine과 TCA는 항콜린 부작용 문제로 피함
 
 ### <mark style="color:orange;">항불안제</mark>
@@ -701,26 +669,26 @@ flowchart TD
 * 비약물 중재와 원인 교정이 우선이며 benzodiazepine은 원칙적으로 회피. 다른 접근이 어렵고 급성의 심한 불안에 불가피하면 저용량·최단기간으로 제한함
 * <mark style="background-color:red;">단시간 작용제라고 해서 장시간 작용제보다 낙상·인지저하·섬망 측면에서 안전한 것은 아니며,</mark> 장기 투여 시 행동 이상과 의존·금단 위험을 함께 평가함
 * 장기 사용 주의 : benzodiazepine 장기 투여는 치매 발생 위험 증가와 관련될 수 있으며, 낙상·섬망·인지저하 위험을 높임; 최소 용량·최단 기간 원칙 준수, 가능하면 비약물 접근 우선
-* lorazepam : 0.25\~0.5 ㎎ 필요시, 단기 사용 <mark style="color:blue;">[아티반](https://health.kr/drug/A11ABBBBB0914)</mark>
+* lorazepam : 0.25\~0.5 ㎎ 필요시, 단기 사용 [<mark style="color:blue;">아티반</mark>](https://health.kr/drug/A11ABBBBB0914)
   * 금기 : 중증근무력증, 수면무호흡증후군, 중증 호흡부전, 중증 간부전, 중증 신부전 등
 
 ### <mark style="color:orange;">수면 유도</mark>
 
 * 치매 환자의 수면 장애는 비약물 치료(환경 구조화, 빛 치료, 수면 위생)를 먼저 시도; 약물은 보조적으로 사용 (☞ 상세 용법·용량은 [불면증](029_-insomnia-sleep-disorder.md#management) 참조)
 * lemborexant : DORA(dual orexin receptor antagonist) 계열
-  * 5 ㎎ 취침 직전(기상까지 ≥7시간 확보), 필요시 최대 [10](https://www.health.kr/drug/2026062400008) ㎎ <mark style="color:blue;">[데이비고](https://www.health.kr/drug/2026062400007)</mark> (비급여)
+  * 5 ㎎ 취침 직전(기상까지 ≥7시간 확보), 필요시 최대 [10](https://www.health.kr/drug/2026062400008) ㎎ [<mark style="color:blue;">데이비고</mark>](https://www.health.kr/drug/2026062400007) (비급여)
   * 치매 환자 대상 근거는 제한적
   * 기면증 금기; 중증 간장애에는 권장하지 않음
   * 중등도 간장애 또는 약한 CYP3A 억제제 병용 시 최대 5 ㎎; 강력·중등도 CYP3A 억제제/유도제 병용 회피
   * 다음 날 졸림·낙상 확인
   * ✽suvorexant는 경도\~중등도 AD 환자 불면 RCT 근거가 있으나 미허가
 * trazodone : 치매 환자의 수면에 대한 근거는 소규모 연구에 그치며, 만성 불면증 단독 치료의 통상적 1차 약제로 권하지 않음. 선택적으로 사용하더라도 진정·기립저혈압·낙상 위험과 실제 이득을 재평가
-  * 25\~100 ㎎ hs <mark style="color:blue;">[트리티코](https://www.health.kr/drug/A11A0300A0250)</mark>
+  * 25\~100 ㎎ hs [<mark style="color:blue;">트리티코</mark>](https://www.health.kr/drug/A11A0300A0250)
 * mirtazapine : 우울증 치료 적응증이 있으면서 식욕저하·체중감소 또는 불면이 동반된 경우 선택할 수 있으나, 단순 식욕촉진 또는 치매 관련 불면만을 위한 표준 치료로 권고할 근거는 부족
-  * 고령·쇠약 환자는 7.5 ㎎ hs(15 ㎎ 정제 0.5정)로 시작할 수 있음 <mark style="color:blue;">[레메론](https://www.health.kr/drug/A11ABBBBB1118)</mark>
+  * 고령·쇠약 환자는 7.5 ㎎ hs(15 ㎎ 정제 0.5정)로 시작할 수 있음 [<mark style="color:blue;">레메론</mark>](https://www.health.kr/drug/A11ABBBBB1118)
   * 통상 시작 15 ㎎/d, 유효 15\~45 ㎎/d; 우울증 치료 용량·증량은 ☞ [우울증](027_-depression.md#management)
 * zolpidem : 치매·고령 환자에서는 낙상·섬망 위험 때문에 원칙적으로 회피하며, 비약물 접근과 대안을 검토한 뒤 불가피한 경우만 최저용량·최단기간 사용
-  * 고령자는 5 ㎎ hs로 제한하고 원칙적으로 증량하지 않음. 치료기간과 감량 계획은 ☞ [불면증](029_-insomnia-sleep-disorder.md#management) 참조 <mark style="color:blue;">[스틸녹스](https://www.health.kr/drug/A11ADDDDD0794)</mark>
+  * 고령자는 5 ㎎ hs로 제한하고 원칙적으로 증량하지 않음. 치료기간과 감량 계획은 ☞ [불면증](029_-insomnia-sleep-disorder.md#management) 참조 [<mark style="color:blue;">스틸녹스</mark>](https://www.health.kr/drug/A11ADDDDD0794)
   * 금기 : 폐쇄성 수면무호흡증후군, 중증근무력증, 중증 간부전, 급성·중증 호흡부전, 복합 수면 행동 병력
 * benzodiazepine : 주간 진정, 내성, 반동성 불면, 인지저하, 낙상, 섬망 등의 위험이 있음 (회피)
 * diphenhydramine : 인지 기능에 대한 나쁜 영향, 남성 배뇨 장애를 유발할 수 있음 (회피)
@@ -744,7 +712,7 @@ _<mark style="color:$info;">✽ 원인질환과 치매 발현을 함께 표시�
 
 ## <mark style="color:purple;">처방례</mark>
 
-> **<mark style="background-color:red;">처방례 1. 알츠하이머 치매 - 경증, 초기 치료</mark>**
+> <mark style="background-color:red;">**처방례 1. 알츠하이머 치매 - 경증, 초기 치료**</mark>
 >
 > ```
 > 아리셉트정 5 ㎎/T  1T  qd  취침 전  (4~6주)
@@ -758,7 +726,7 @@ _<mark style="color:$info;">✽ 원인질환과 치매 발현을 함께 표시�
 >
 > 약제 정보: [<mark style="background-color:red;">아리셉트정 5 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB0292) · [<mark style="background-color:red;">아리셉트정 10 ㎎</mark>](https://health.kr/drug/A11ADDDDD0063)
 
-> **<mark style="background-color:red;">처방례 2. 알츠하이머 치매 - 중등도\~중증 (ChEIs + memantine 병용)</mark>**
+> <mark style="background-color:red;">**처방례 2. 알츠하이머 치매 - 중등도\~중증 (ChEIs + memantine 병용)**</mark>
 >
 > ```
 > 아리셉트정 10 ㎎/T  1T  qd  취침 전
@@ -774,7 +742,7 @@ _<mark style="color:$info;">✽ 원인질환과 치매 발현을 함께 표시�
 >
 > 약제 정보: [<mark style="background-color:red;">아리셉트정 10 ㎎</mark>](https://health.kr/drug/A11ADDDDD0063) · [<mark style="background-color:red;">에빅사정 10 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO2372) · [<mark style="background-color:red;">에빅사정 20 ㎎</mark>](https://health.kr/drug/2021111100001)
 
-> **<mark style="background-color:red;">처방례 3. 치매 - 행동심리증상(BPSD) 동반 시 (초조/공격성)</mark>**
+> <mark style="background-color:red;">**처방례 3. 치매 - 행동심리증상(BPSD) 동반 시 (초조/공격성)**</mark>
 >
 > ```
 > 쎄로켈정 25 ㎎/T  0.5T  hs  (→ 1주 간격으로 반응 보며 조정)
@@ -789,7 +757,7 @@ _<mark style="color:$info;">✽ 원인질환과 치매 발현을 함께 표시�
 >
 > 약제 정보: [<mark style="background-color:red;">쎄로켈정 25 ㎎</mark>](https://health.kr/drug/A11AGGGGA5276)
 
-> **<mark style="background-color:red;">처방례 4. 치매 - 우울/불안 동반 시</mark>**
+> <mark style="background-color:red;">**처방례 4. 치매 - 우울/불안 동반 시**</mark>
 >
 > ```
 > 렉사프로정 5 ㎎/T  1T  qd  (2주 후 내약성 평가; 필요시 10 ㎎ qd까지 증량)
@@ -801,7 +769,7 @@ _<mark style="color:$info;">✽ 원인질환과 치매 발현을 함께 표시�
 >
 > 약제 정보: [<mark style="background-color:red;">렉사프로정 5 ㎎</mark>](https://health.kr/drug/A11AOOOOO5475) · [<mark style="background-color:red;">렉사프로정 10 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO5474)
 
-> **<mark style="background-color:red;">처방례 5. 조기 알츠하이머병 - lecanemab 치료 적격성 평가 및 의뢰</mark>**
+> <mark style="background-color:red;">**처방례 5. 조기 알츠하이머병 - lecanemab 치료 적격성 평가 및 의뢰**</mark>
 >
 > ```
 > 대상 확인: 알츠하이머병으로 인한 MCI 또는 경증 치매 여부
@@ -817,7 +785,7 @@ _<mark style="color:$info;">✽ 원인질환과 치매 발현을 함께 표시�
 >
 > 약제 정보: [<mark style="background-color:red;">레켐비주 100 ㎎/㎖</mark>](https://www.health.kr/drug/2024052700001)
 
-> **<mark style="background-color:red;">처방례 6. 경구 ChEI 불내성 또는 파킨슨병 치매 - rivastigmine 패취 시작·전환</mark>**
+> <mark style="background-color:red;">**처방례 6. 경구 ChEI 불내성 또는 파킨슨병 치매 - rivastigmine 패취 시작·전환**</mark>
 >
 > ```
 > 엑셀론패취5 (총 함량 9 ㎎/매, 방출량 4.6 ㎎/24 h)  1매  qd
@@ -865,8 +833,8 @@ _<mark style="color:$info;">✽ 원인질환과 치매 발현을 함께 표시�
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* <mark style="background-color:yellow;">[NICE. Vitamin B12 deficiency in over 16s: diagnosis and management. NICE guideline NG239. 2024.](https://www.nice.org.uk/guidance/ng239/chapter/Recommendations) - B12 경계 결과에서 증상·징후에 따른 MMA 추가 검사와 해석</mark>
-* <mark style="background-color:yellow;">[Volkert D, et al. ESPEN practical guideline: Clinical nutrition and hydration in geriatrics. Clin Nutr. 2022;41(4):958-989.](https://www.espen.org/files/ESPEN-Guidelines/ESPEN_practical_guideline_Clinical_nutrition_and_hydration_in_geriatrics.pdf) - 고령자의 탈수 평가와 혈청 삼투질농도 해석</mark>
+* [<mark style="background-color:yellow;">NICE. Vitamin B12 deficiency in over 16s: diagnosis and management. NICE guideline NG239. 2024.</mark>](https://www.nice.org.uk/guidance/ng239/chapter/Recommendations) <mark style="background-color:yellow;">- B12 경계 결과에서 증상·징후에 따른 MMA 추가 검사와 해석</mark>
+* [<mark style="background-color:yellow;">Volkert D, et al. ESPEN practical guideline: Clinical nutrition and hydration in geriatrics. Clin Nutr. 2022;41(4):958-989.</mark>](https://www.espen.org/files/ESPEN-Guidelines/ESPEN_practical_guideline_Clinical_nutrition_and_hydration_in_geriatrics.pdf) <mark style="background-color:yellow;">- 고령자의 탈수 평가와 혈청 삼투질농도 해석</mark>
 * [American Psychiatric Association. DSM-5-TR Update: Supplement to the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision. September 2024.](https://www.psychiatry.org/getmedia/2ed086b0-ec88-42ec-aa0e-f442e4af74e6/APA-DSM5TR-Update-September-2024.pdf) - probable AD 기준의 mixed etiology 조건 삭제; D 기준 유지
 * [van Dyck CH, et al. Lecanemab in Early Alzheimer's Disease. N Engl J Med. 2023;388(1):9-21.](https://doi.org/10.1056/NEJMoa2212948) - Clarity AD; 2022년 온라인 공개, 2023년 정식 출판
 * [Sims JR, et al. Donanemab in Early Symptomatic Alzheimer Disease: The TRAILBLAZER-ALZ 2 Randomized Clinical Trial. JAMA. 2023;330(6):512-527.](https://doi.org/10.1001/jama.2023.13239) - ARIA-E·ARIA-H 빈도
@@ -888,15 +856,15 @@ _<mark style="color:$info;">✽ 원인질환과 치매 발현을 함께 표시�
 * \[Arch Intern Med 2003] [Clarfield AM. The decreasing prevalence of reversible dementias: an updated meta-analysis. Arch Intern Med. 2003;163(18):2219-2229.](https://doi.org/10.1001/archinte.163.18.2219) - 교정 가능한 치매 원인의 빈도와 실제 호전율
 * \[Neurology 1997] [Moroney JT, et al. Meta-analysis of the Hachinski Ischemic Score in pathologically verified dementias. Neurology. 1997;49(4):1096-1105.](https://doi.org/10.1212/WNL.49.4.1096) - Hachinski 허혈 점수의 진단 정확도
 * \[2023년 전국 치매역학조사] 보건복지부·중앙치매센터. 2023년 치매역학조사 및 실태조사. - 65세 이상 치매 유병률
-* [Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. Lancet. 2024;404(10452):572-628.](https://doi.org/10.1016/S0140-6736(24)01296-0) - 수정 가능한 위험요인과 인구 수준 예방 효과 추정; 개인의 위험 감소와 구분
+* [Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. Lancet. 2024;404(10452):572-628.](https://doi.org/10.1016/S0140-6736\(24\)01296-0) - 수정 가능한 위험요인과 인구 수준 예방 효과 추정; 개인의 위험 감소와 구분
 * Ferri FF. Ferri's Clinical Advisor 2024. Elsevier; 2024. - 본문 감별 표 출처(Table 2)
 
 ### <mark style="color:orange;">허가·급여 및 안전성 확인 자료</mark>
 
 * 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
-* [심평원. Donepezil 경구제 허가사항 변경 안내. 2019-07-26.](https://www.hira.or.kr/bbsDummy.do?brdBltNo=7440&brdScnBltNo=4&pgmid=HIRAA020002000100) - 2019-07-21 혈관성 치매 적응증 삭제
+* [심평원. Donepezil 경구제 허가사항 변경 안내. 2019-07-26.](https://www.hira.or.kr/bbsDummy.do?brdBltNo=7440\&brdScnBltNo=4\&pgmid=HIRAA020002000100) - 2019-07-21 혈관성 치매 적응증 삭제
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
-* [건강보험심사평가원. Donepezil 경구제·패취제 급여기준. 고시 제2025-73호 (2025-05-01 시행).](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250501&mtgMtrRegSno=0003&sno=2) - donepezil의 진단·평가 점수·추적 및 병용 급여 조건; 다른 치매 약제는 각각의 현행 기준 확인 (확인일 2026-10-11)
+* [건강보험심사평가원. Donepezil 경구제·패취제 급여기준. 고시 제2025-73호 (2025-05-01 시행).](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250501\&mtgMtrRegSno=0003\&sno=2) - donepezil의 진단·평가 점수·추적 및 병용 급여 조건; 다른 치매 약제는 각각의 현행 기준 확인 (확인일 2026-10-11)
 * [U.S. Food and Drug Administration. Auvelity prescribing information. 2026.](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215430Orig1s022lbl.pdf) - AD 치매 관련 초조 적응증과 필요시 투여 제한
 * [U.S. Food and Drug Administration. FDA to recommend additional, earlier MRI monitoring for patients with Alzheimer's disease taking Leqembi (lecanemab). Drug Safety Communication. August 28, 2025.](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommend-additional-earlier-mri-monitoring-patients-alzheimers-disease-taking-leqembi-lecanemab) - ARIA 관련 MRI 감시의 해외 안전성 자료; 국내 처방에는 국내 허가사항·감시 기준 우선 적용
 
