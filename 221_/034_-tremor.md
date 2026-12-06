@@ -38,46 +38,81 @@
 
 ### <mark style="color:orange;">생리적 떨림 (Physiologic tremor)</mark>
 
-* 누구에게나 있는 미세한 postural/kinetic 떨림(8\~12 Hz, 저진폭)으로 평소에는 대개 눈에 띄지 않음
-* 기능 장애는 없으나 눈에 띄게 심해진 경우는 '강화 생리적 떨림'으로 평가
+* <mark style="background-color:red;">양상 : 누구에게나 있는 미세한 자세·운동 떨림(8\~12 Hz, 저진폭)으로 평소에는 대개 눈에 띄지 않음</mark>
+* <mark style="background-color:red;">눈에 띄게 심해져 증상을 일으키면 '강화 생리적 떨림'으로 평가</mark>
 
 ### <mark style="color:orange;">강화 생리적 떨림 (Enhanced physiologic tremor)</mark>
 
-* 정상 '생리적 떨림'이 뚜렷하게 심해진 상태로 외래에서 흔하게 접함
+* <mark style="background-color:red;">양상 : 생리적 떨림이 뚜렷하게 심해진 상태로 외래에서 흔하게 접함</mark>
+  * <mark style="background-color:red;">양측 대칭의 저진폭·고주파수 자세 떨림이 주로 나타나며, 다른 신경학적 징후는 없음</mark>
 * 원인
   * <mark style="background-color:red;">내분비·대사 : 갑상선항진증, 저혈당</mark>
   * 심리 : 불안
   * 금단 : 알코올 금단, 진정제 금단
   * 약물 : β₂-작용제, SSRI, lithium, valproate 등 (약물 유발 떨림과 일부 중복)
   * <mark style="background-color:red;">기타 : 카페인, 니코틴, 수면 부족, 피로, 발열</mark>
-* <mark style="background-color:red;">원인을 교정하면 대개 호전됨</mark>
-* <mark style="background-color:red;">새로 발생했거나 원인 불명인 떨림 : TSH와 약물력을 확인하고, 임상 상황에 따라 혈당·전해질 등을 추가</mark>
+* <mark style="background-color:red;">진단 : 새로 발생했거나 원인 불명인 떨림은 TSH와 약물력을 확인하고, 임상 상황에 따라 혈당·전해질 등을 추가</mark>
+* <mark style="background-color:red;">치료 : 원인을 교정하면 대개 호전됨; 상황성 떨림의 약물 투여는 아래 Management의 「강화 생리적 떨림」 참조</mark>
+
+### <mark style="color:orange;background-color:red;">약물 유발 떨림 (Drug-induced tremor)</mark>
+
+* <mark style="background-color:red;">양상 : 약물 시작·증량과 시간적으로 연관된 떨림으로, 대개 양측성 자세·운동 떨림</mark>
+  * <mark style="background-color:red;">dopamine 수용체 차단제는 약물 유발 파킨슨증의 안정 떨림을 일으킬 수 있음</mark>
+* <mark style="background-color:red;">원인 : 감별 표의 각주 ¹⁾ 참조</mark>
+* <mark style="background-color:red;">진단 : 처방약·일반약·보충제와 독성물질 노출력을 검토</mark>
+* <mark style="background-color:red;">치료 : 가능하면 원인 약물을 감량·교체</mark>
+
+### <mark style="color:orange;background-color:red;">파킨슨병 떨림 (Parkinsonian tremor)</mark>
+
+* <mark style="background-color:red;">양상 : 주로 한쪽에서 시작하는 4\~6 Hz의 안정 떨림(pill-rolling)으로, 서동·경직이 동반됨</mark>
+* <mark style="background-color:red;">진단 : 자세 유지 시 수 초 후 다시 나타나는 재출현 떨림이 단서</mark>
+* <mark style="background-color:red;">치료 : 파킨슨병 치료</mark> (☞ [파킨슨병](035_-parkinsons-disease.md))
+
+### <mark style="color:orange;">근긴장이상 떨림 (Dystonic tremor)</mark>
+
+* <mark style="background-color:red;">양상 : 근긴장이상이 있는 신체 부위의 떨림으로, 불규칙하고 방향성이 있으며 특정 자세·과제에서 심해짐</mark>
+  * <mark style="background-color:red;">근긴장이상과 연관된 떨림(tremor associated with dystonia) : 근긴장이상이 없는 다른 부위의 떨림(예: 목 근긴장이상 환자의 팔 떨림)으로, 본태성 떨림으로 오인되기 쉬움</mark>
+* <mark style="background-color:red;">진단</mark>
+  * null point(떨림이 사라지는 자세)와 sensory trick(특정 부위를 만지면 호전)이 <mark style="background-color:red;">단서</mark>
+  * 머리의 단독 떨림은 본태성 떨림보다 근긴장이상 떨림을 먼저 고려
+* 치료 : botulinum toxin A가 주된 치료 → 신경과 의뢰
+
+### <mark style="color:orange;background-color:red;">소뇌 떨림 (Cerebellar tremor)</mark>
+
+* <mark style="background-color:red;">양상 : 주로 5 Hz 미만의 저주파 의도 떨림</mark>
+* <mark style="background-color:red;">원인 : 뇌졸중, 다발성 경화증, 종양, 알코올, 약물(phenytoin, lithium 독성 등)</mark>
+* <mark style="background-color:red;">진단 : 측정이상·실조·구음장애·안진 등 소뇌 징후가 동반됨; 급성 또는 국소 병변이 의심되면 뇌 MRI</mark>
+* <mark style="background-color:red;">치료 : 원인 치료 및 신경과 의뢰</mark>
+* <mark style="background-color:red;">Holmes tremor : 안정·자세·의도 떨림이 함께 나타나는 불규칙한 저주파 떨림으로, 중뇌·시상·소뇌 경로 병변 후 수 주~수개월 지나 발생할 수 있음</mark>
+
+### <mark style="color:orange;background-color:red;">기립 떨림 (Orthostatic tremor)</mark>
+
+* <mark style="background-color:red;">양상 : 서 있을 때만 다리·몸통에 발생하고 앉거나 걸으면 대개 호전; 환자는 떨림보다 '불안정감', '넘어질 것 같음'으로 호소</mark>
+  * 아형 : 일차성 기립 떨림(단독 13\~18 Hz), OT-plus(추가 신경학적 소견 동반), pseudo-OT(13 Hz 미만)
+* <mark style="background-color:red;">진단</mark>
+  * 청진 시 허벅지·종아리 근육에서 "헬리콥터(helicopter sign)" 소리가 <mark style="background-color:red;">단서</mark>
+  * <mark style="background-color:red;">표면근전도로 주파수·근육 간 동기성 및 방전 양상을 확인; 필요시 accelerometry로 주파수 평가를 보조</mark>
+  * <mark style="background-color:red;">저주파 기립 떨림(pseudo-OT)·orthostatic myoclonus와의 감별을 위해 신경과 의뢰</mark>
+* <mark style="background-color:red;">치료 : 아래 Management의 「기립 떨림」 참조</mark>
 
 ### <mark style="color:orange;">기능성 떨림 (Functional tremor)</mark>
 
 * 기능성 신경학적 장애(Functional Neurological Disorder)의 한 표현형
-* 진찰에서 확인되는 특징적 양성 징후의 조합으로 진단; 다른 원인의 배제만으로 또는 정신과적 병력만으로 진단하지 않음
+* <mark style="background-color:red;">양상 : 갑작스러운 발생과 빠른 최대 악화, 자발적 관해·재발이 흔함</mark>
+  * <mark style="background-color:red;">불안·우울, 외상 또는 스트레스가 동반될 수 있으나 진단에 필수적이지 않고, 기질성 신경계 질환과 공존할 수 있음</mark>
+* <mark style="background-color:red;">진단 : 진찰에서 확인되는 특징적 양성 징후의 조합으로 진단; 다른 원인의 배제만으로 또는 정신과적 병력만으로 진단하지 않음</mark>
   * 변동성 : 떨림의 속도·크기·방향이 진찰 중에도 수시로 바뀜
   * 주의분산성 : 다른 과제(숫자 거꾸로 세기 등)에 집중시키면 떨림이 줄거나 멈춤
   * entrainment : 반대쪽 손으로 일정한 박자를 두드리게 하면, 떨리는 손의 리듬이 그 박자에 끌려가 맞춰짐
   * 일시적 억제 : 반대쪽 손으로 빠르고 큰 동작(검사자 손가락 잡기 등; ballistic movement)을 하는 순간 떨림이 잠깐 멈춤
-* 불안·우울, 외상 또는 스트레스가 동반될 수 있고(진단에 필수적이지 않음), 기질성 신경계 질환과 공존할 수 있음
 * <mark style="background-color:red;">치료</mark>
   * 떨림은 의도적으로 만들어 내는 증상이 아니며, 신경계의 기능 이상으로 발생하고 치료로 호전될 수 있음을 설명
   * <mark style="background-color:red;">신경과 평가와 운동 재훈련 중심 물리치료를 시행하고, 필요에 따라 심리치료·정신건강의학과 협진</mark>
 
-### <mark style="color:orange;">근긴장이상 떨림 (Dystonic tremor)</mark>
-
-* 근긴장이상이 있는 신체 부위의 떨림
-* 불규칙하고 방향성이 있으며 특정 자세에서 심해짐
-* null point(떨림이 사라지는 자세)와 sensory trick(특정 부위를 만지면 호전)이 진단 단서
-* 머리의 단독 떨림은 본태성 떨림보다 근긴장이상 떨림을 먼저 고려
-* 치료 : botulinum toxin A가 주된 치료 → 신경과 의뢰
-
 ### <mark style="color:orange;">떨림 유사 증상과 관련 질환</mark>
 
 * myoclonus, asterixis, clonus, fasciculation, myokymia 및 반얼굴연축은 환자가 "떨림"으로 표현할 수 있으나 진정한 리드미컬한 떨림과 구별해야 함
-* 말초신경병증과 연관된 떨림은 감각 저하·근력 저하·반사 이상 및 균형장애 등 말초신경병증 소견을 함께 평가
+* <mark style="background-color:red;">말초신경병증성 떨림 : 주로 자세·운동 떨림이며 IgM 단클론감마병증·CIDP 등 탈수초성 신경병증에서 흔함; 감각 저하·근력 저하·반사 이상 및 균형장애 등 신경병증 소견을 함께 평가</mark>
 * 한쪽 눈둘레에서 시작해 같은 쪽 뺨·입가로 퍼지는 반복 경련은 반얼굴연축을 의심 (☞ 아래 '[반얼굴연축](034_-tremor.md#hemifacial-spasm)' 참조)
 
 ## <mark style="color:green;">임상 양상</mark>
@@ -122,12 +157,7 @@
 * 보행 장애 → 파킨슨병, 소뇌 떨림
 * 불규칙, 경련성 떨림 → 근긴장이상 떨림(dystonic tremor)
 * 두부 떨림, 두부 위치 이상(head tilting or turning) → 근긴장이상 떨림
-* 기립 시에만 다리가 후들거리며 '불안정감', '넘어질 것 같음'으로 호소 → 기립 떨림 (orthostatic tremor) 고려
-  * 전형적인 일차성 기립 떨림은 13\~18 Hz의 고주파수 떨림으로, 앉거나 걸으면 대개 호전
-  * 아형 : 일차성 기립 떨림(단독 13\~18 Hz), OT-plus(추가 신경학적 소견 동반), pseudo-OT(13 Hz 미만)
-  * 청진 시 허벅지·종아리 근육에서 "헬리콥터(helicopter sign)" 소리 (진단적 단서)
-  * <mark style="background-color:red;">표면근전도로 주파수·근육 간 동기성 및 방전 양상을 확인; 필요시 accelerometry로 주파수 평가를 보조</mark>
-  * <mark style="background-color:red;">저주파 기립 떨림(pseudo-OT)·orthostatic myoclonus와의 감별을 위해 신경과 의뢰</mark>
+* 기립 시에만 다리가 후들거리며 '불안정감', '넘어질 것 같음'으로 호소 → 기립 떨림(orthostatic tremor) 고려 <mark style="background-color:red;">(위 「기립 떨림」 참조)</mark>
 * 갑작스럽거나 빠른 시작 → 기능성 떨림, 약물·독성·대사성 떨림을 우선 감별하되 동반 신경학적 징후가 있으면 급성 구조 병변 평가
 * 최근 약물 치료 후 떨림 시작 또는 악화 → 약물 유발 또는 독성 떨림
 
@@ -289,7 +319,7 @@ flowchart TD
 ### <mark style="color:orange;">약물 치료</mark>
 
 * <mark style="background-color:red;">초기 선택 : β-차단제(arotinolol 또는 propranolol)를 우선 시도하고, 사용할 수 없거나 효과·내약성이 불충분하면 primidone</mark>
-  * <mark style="background-color:red;">propranolol과 primidone은 국제적으로 전통적인 1차 약제이나, primidone은 급여상 β-차단제의 부작용·금기·효과 불충분 시 인정</mark>
+  * <mark style="background-color:red;">propranolol과 primidone은 국제적으로 전통적인 1차 약제임</mark>
   * <mark style="background-color:red;">primidone 급여 : β-차단제의 부작용·금기·효과 불충분 시 인정</mark>
   * <mark style="background-color:red;">β-차단제 금기가 확인되면 선행 투여 없이 primidone을 첫 약제로 선택해도 급여 기준을 충족할 수 있음</mark>
 * 불충분하거나 사용할 수 없는 경우 : propranolol + primidone 병용 또는 topiramate 고려
@@ -309,7 +339,8 @@ flowchart TD
 
 * 낙상 고위험 : <mark style="background-color:red;">primidone·gabapentin은 진정·어지럼·운동실조에 주의하면서 초저용량부터 천천히 적정하고, benzodiazepine은 피함</mark>
 * 인지저하 (MCI/치매) 환자 : topiramate와 benzodiazepine을 가급적 피함
-* <mark style="background-color:red;">천식·기관지경련 : propranolol·arotinolol 모두 금기 / COPD : propranolol은 금기, arotinolol은 주의하며 다른 약제를 우선 고려</mark>
+* <mark style="background-color:red;">천식·기관지경련 : propranolol·arotinolol 모두 금기</mark>
+* <mark style="background-color:red;">COPD : propranolol은 금기, arotinolol은 주의하며 다른 약제를 우선 고려</mark>
 * 저체중 / frailty 환자 : topiramate 피함(체중 감소), ultra-low dose 전략
 
 #### <mark style="color:$primary;">약물</mark>
@@ -418,7 +449,7 @@ flowchart TD
 
 ## <mark style="color:green;">일반 사항</mark>
 
-* 한쪽 안면신경이 지배하는 근육에 반복적으로 나타나는 불수의적 경련으로, 규칙적인 <mark style="background-color:red;">떨림</mark>과 구별되는 떨림 유사 증상
+* 한쪽 안면신경이 지배하는 근육에 반복적으로 나타나는 불수의적 경련으로, <mark style="background-color:red;">리드미컬한 떨림과 구별해야 하는</mark> 떨림 유사 증상
 * 흔히 뇌간에서 나오는 안면신경 부근의 혈관 압박과 관련되나, 병력과 진찰에 따라 다른 원인도 평가
 
 ## <mark style="color:green;">임상 양상</mark>
@@ -493,7 +524,7 @@ flowchart TD
 > ※ 투여 전 COPD, 천식·기관지경련, 서맥, 저혈압, 방실차단 및 심부전 여부 확인
 > ```
 >
-> 약제 정보: [<mark style="background-color:red;">알말정 10 ㎎</mark>](https://health.kr/drug/A11A1160A0128) · [<mark style="background-color:red;">알말정 5 ㎎</mark>](https://health.kr/drug/A11A1160A0129)
+> 약제 정보: [<mark style="color:blue;background-color:red;">알말정 10 ㎎</mark>](https://health.kr/drug/A11A1160A0128) · [<mark style="color:blue;background-color:red;">알말정 5 ㎎</mark>](https://health.kr/drug/A11A1160A0129)
 
 > <mark style="background-color:red;">**처방례 2. 본태성 떨림 - propranolol (전통적 초기 약제; 허가 외 사용)**</mark>
 >
@@ -506,7 +537,7 @@ flowchart TD
 > ※ thioridazine·rizatriptan 복용 환자에게는 투여하지 않음
 > ```
 >
-> 약제 정보: [<mark style="background-color:red;">인데놀정 10 ㎎</mark>](https://health.kr/drug/A11ABBBBB0903)
+> 약제 정보: [<mark style="color:blue;background-color:red;">인데놀정 10 ㎎</mark>](https://health.kr/drug/A11ABBBBB0903)
 
 > <mark style="background-color:red;">**처방례 3. 본태성 떨림 - primidone (허가 외 사용; β-차단제 부작용·금기·효과 불충분 시 급여 인정)**</mark>
 >
@@ -520,7 +551,7 @@ flowchart TD
 > ※ nirmatrelvir/ritonavir(코로나19 치료제)·sofosbuvir 함유 요법과 병용금기
 > ```
 >
-> 약제 정보: [<mark style="background-color:red;">대웅프리미돈정 250 ㎎</mark>](https://health.kr/drug/A11A0430A0168)
+> 약제 정보: [<mark style="color:blue;background-color:red;">대웅프리미돈정 250 ㎎</mark>](https://health.kr/drug/A11A0430A0168)
 
 > <mark style="background-color:red;">**처방례 4. 본태성 떨림 - topiramate (허가 외 사용; 초기 약제 불응 또는 금기 시)**</mark>
 >
@@ -536,7 +567,7 @@ flowchart TD
 > ※ 가임 환자는 처방 전 임신 여부·계획 확인 및 피임 상담(호르몬 피임제 효과 저하 가능); 임신 계획 시 다른 약제로 전환
 > ```
 >
-> 약제 정보: [<mark style="background-color:red;">토파맥스정 25 ㎎</mark>](https://health.kr/drug/2020080600008)
+> 약제 정보: [<mark style="color:blue;background-color:red;">토파맥스정 25 ㎎</mark>](https://health.kr/drug/2020080600008)
 
 > <mark style="background-color:red;">**처방례 5. 본태성 떨림 - gabapentin (허가 외 사용; 선택적 대안)**</mark>
 >
@@ -548,7 +579,7 @@ flowchart TD
 > ※ 꾸준히 복용했다면 중단 시 서서히 감량
 > ```
 >
-> 약제 정보: [<mark style="background-color:red;">뉴론틴캡슐 300 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1034)
+> 약제 정보: [<mark style="color:blue;background-color:red;">뉴론틴캡슐 300 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1034)
 
 > <mark style="background-color:red;">**처방례 6. 상황성 강화 생리적 떨림 - propranolol 단회 투여 (허가 외 사용)**</mark>
 >
@@ -559,7 +590,7 @@ flowchart TD
 > ※ thioridazine·rizatriptan 복용 환자에게는 투여하지 않음
 > ```
 >
-> 약제 정보: [<mark style="background-color:red;">인데놀정 10 ㎎</mark>](https://health.kr/drug/A11ABBBBB0903)
+> 약제 정보: [<mark style="color:blue;background-color:red;">인데놀정 10 ㎎</mark>](https://health.kr/drug/A11ABBBBB0903)
 
 ***
 
