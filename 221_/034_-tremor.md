@@ -30,6 +30,38 @@
 * 파킨슨병의 안정 떨림은 해당 부위의 수의 운동을 시작하면 대개 일시적으로 감소하거나 소실됨
 * 관련 질환 : 파킨슨병 및 기타 파킨슨증(약물 유발 파킨슨증 포함), Holmes tremor, 안정 떨림이 동반된 ET(ET plus) 등
 
+## <mark style="color:green;">임상 양상</mark>
+
+* <mark style="background-color:red;">"손이 떨린다", "글씨가 흔들린다", "컵·숟가락을 들면 쏟는다", "목소리가 떨린다", "서 있으면 다리가 후들거린다" 등으로 호소</mark>
+* <mark style="background-color:red;">떨림 자체보다 식사·글쓰기·단추 채우기 등 일상 기능의 어려움이나 남의 시선에 대한 불편 때문에 진료를 받는 경우가 많음</mark>
+* <mark style="background-color:red;">긴장·피로·카페인으로 심해지고 수면 중에는 대개 사라짐</mark>
+* <mark style="background-color:red;">떨림이 나타나는 상황(안정 시, 자세 유지 시, 움직일 때, 서 있을 때)에 따라 원인 증후군이 달라짐</mark> (☞ 위 「근육 운동과 관련한 분류」)
+
+### <mark style="color:$danger;">🚩 Red Flags!</mark>
+
+<mark style="color:$danger;">**즉각 조치**</mark>
+
+* 급성 발생 떨림과 함께 편측 위약·감각저하, 실어증, 복시, 심한 실조, 구음장애, 의식 변화 또는 갑작스러운 심한 두통 동반 `뇌졸중` `두개내출혈`
+* 알코올·진정제 금단 또는 약물·독성물질 중독이 의심되는 병력과 함께 현저한 빈맥·발한·발열 등 자율신경 항진, 혼돈·섬망 또는 경련 동반 `금단 증상` `중독`
+* 갑상선중독증 환자에서 떨림과 함께 고열, 심한 빈맥 또는 의식 변화 동반 `갑상선 폭풍`
+* 떨림·식은땀과 함께 혼돈 또는 의식 저하 동반(당뇨약 사용 여부와 무관) `저혈당`
+* 세로토닌성 약물 시작·증량·병용 후 떨림과 함께 clonus(자발·유발·안구), 반사항진, 고열 또는 의식 변화 동반 `세로토닌 증후군`
+* 항정신병약 등 dopamine 차단제 복용 중 떨림과 함께 심한 근강직, 고열, 의식 변화, 자율신경 불안정 동반 `신경이완제 악성 증후군`
+* 파킨슨병의 도파민성 약물(levodopa 등)을 갑자기 중단·대폭 감량한 뒤 심한 경직, 고열, 의식 변화 또는 자율신경 불안정 동반 `파킨슨증-고열 증후군`
+* lithium 복용 중 거친 떨림과 함께 구토·설사, 실조, 혼돈 동반 `lithium 독성`
+
+<mark style="color:$warning;">**당일\~수일 내 평가**</mark>
+
+* 수일\~수 주에 걸쳐 빠르게 진행하는 원인 불명의 편측 떨림 `구조적 뇌병변`
+* 소아·청소년의 원인 불명 떨림, 또는 젊은 환자(보통 ＜40세 발병)에서 간기능 이상·정신행동 변화·구음장애·근긴장이상 동반 `Wilson병`
+
+<mark style="color:$info;">**조기 평가 및 추적**</mark>
+
+* 서동·경직, 근긴장이상 자세, 소뇌징후 또는 뚜렷한 보행장애 동반 `파킨슨병` `근긴장이상 떨림` `소뇌 질환`
+* 일상 기능장애가 진행하거나 떨림 증후군 분류가 불확실한 경우
+* 한쪽 눈둘레 경련이 수 주 이상 지속·확산하거나 반복해서 눈이 강하게 감김; 서서히 진행하는 안면 감각·근력 변화 또는 청력 이상 동반 `반얼굴연축` `이차성 병변`
+* 적절한 약제를 충분히 적정했음에도 효과가 없거나 부작용으로 치료를 지속하기 어려운 경우
+
 ## <mark style="color:green;">주요 떨림 증후군과 유사 증상</mark>
 
 ### <mark style="color:orange;">본태성 떨림 (Essential tremor)</mark>
@@ -62,9 +94,9 @@
 * 진단 : 처방약·일반약·보충제와 독성물질 노출력을 검토
 * 치료 : 가능하면 원인 약물을 감량·교체
 
-### <mark style="color:orange;">파킨슨병 떨림 (Parkinsonian tremor)</mark>
+### <mark style="color:orange;background-color:red;">파킨슨성 떨림 (Parkinsonian tremor)</mark>
 
-* 양상 : 주로 한쪽에서 시작하는 4\~6 Hz의 안정 떨림(pill-rolling)으로, 서동·경직이 동반됨
+* <mark style="background-color:red;">양상 : 주로 한쪽에서 시작하는 4\~6 Hz의 안정 떨림으로, pill-rolling 양상을 보일 수 있음; 서동·경직 등 동반 징후를 평가</mark>
 * 원인 : 파킨슨병(흑질 도파민 신경세포 소실); 약물 유발 파킨슨증 등 다른 파킨슨증에서도 비슷한 떨림이 나타남
 * 진단 : 자세 유지 시 수 초 후 다시 나타나는 재출현 떨림이 단서
 * 치료 : 파킨슨병 치료 (☞ [파킨슨병](035_-parkinsons-disease.md))
@@ -77,7 +109,7 @@
 * 진단
   * null point(떨림이 사라지는 자세)와 sensory trick(특정 부위를 만지면 호전)이 단서
   * 머리의 단독 떨림은 본태성 떨림보다 근긴장이상 떨림을 먼저 고려
-* 치료 : botulinum toxin A가 주된 치료 → 신경과 의뢰
+* <mark style="background-color:red;">치료 : 신경과 의뢰; 침범 부위·기능장애에 따라 botulinum toxin A 주사 등 치료를 선택</mark>
 
 ### <mark style="color:orange;">소뇌 떨림 (Cerebellar tremor)</mark>
 
@@ -85,22 +117,28 @@
 * 원인 : 뇌졸중, 다발성 경화증, 종양, 알코올, 약물(phenytoin, lithium 독성 등)
 * 진단 : 측정이상·실조·구음장애·안진 등 소뇌 징후가 동반됨; 급성 또는 국소 병변이 의심되면 뇌 MRI
 * 치료 : 원인 치료 및 신경과 의뢰
-* Holmes tremor : 안정·자세·의도 떨림이 함께 나타나는 불규칙한 저주파 떨림으로, 중뇌·시상·소뇌 경로 병변 후 수 주\~수개월 지나 발생할 수 있음
+
+### <mark style="color:orange;background-color:red;">Holmes tremor</mark>
+
+* <mark style="background-color:red;">양상 : 안정·자세·의도 떨림이 함께 나타나는 불규칙한 저주파(주로 5 Hz 미만) 떨림</mark>
+* <mark style="background-color:red;">원인 : 뇌졸중(출혈·경색), 외상, 종양 등에 의한 중뇌·시상·소뇌 경로 병변; 병변 후 수 주\~수개월 지나 발생할 수 있음</mark>
+* <mark style="background-color:red;">진단 : 병변 부위 확인을 위해 뇌 MRI</mark>
+* <mark style="background-color:red;">치료 : 신경과 의뢰; 일부 환자는 levodopa에 반응하며, 불응 시 DBS 등 시술을 고려</mark>
 
 ### <mark style="color:orange;">기립 떨림 (Orthostatic tremor)</mark>
 
-* 양상 : 서 있을 때만 다리·몸통에 발생하고 앉거나 걸으면 대개 호전; 환자는 떨림보다 '불안정감', '넘어질 것 같음'으로 호소
+* <mark style="background-color:red;">양상 : 주로 서 있을 때 다리·몸통에 발생하고 앉거나 걸으면 대개 호전; 환자는 떨림보다 '불안정감', '넘어질 것 같음'으로 호소</mark>
   * 아형 : 일차성 기립 떨림(단독 13\~18 Hz), OT-plus(추가 신경학적 소견 동반), pseudo-OT(13 Hz 미만)
 * 원인 : 일차성은 원인 불명; OT-plus는 파킨슨증·소뇌 실조 등 다른 신경 질환에 동반
 * 진단
   * 청진 시 허벅지·종아리 근육에서 "헬리콥터(helicopter sign)" 소리가 단서
   * 표면근전도로 주파수·근육 간 동기성 및 방전 양상을 확인; 필요시 accelerometry로 주파수 평가를 보조
   * 저주파 기립 떨림(pseudo-OT)·orthostatic myoclonus와의 감별을 위해 신경과 의뢰
-* 치료 : ☞ Management「기립 떨림」
+* 치료 : ☞ <mark style="background-color:red;">Management 「기립 떨림」</mark>
 
 ### <mark style="color:orange;">기능성 떨림 (Functional tremor)</mark>
 
-* 양상 : 갑작스러운 발생과 빠른 최대 악화, 자발적 관해·재발이 흔함
+* <mark style="background-color:red;">양상 : 갑작스럽게 발생하여 발병 초기부터 증상이 심하게 나타나고, 자발적 관해·재발이 흔함</mark>
   * 불안·우울, 외상 또는 스트레스가 동반될 수 있으나 진단에 필수적이지 않고, 기질성 신경계 질환과 공존할 수 있음
 * 원인 : 구조적 병변이 아닌 뇌의 운동 조절 기능 이상으로, 기능성 신경학적 장애(Functional Neurological Disorder)의 한 표현형
 * 진단 : 진찰에서 확인되는 특징적 양성 징후의 조합으로 진단
@@ -116,43 +154,19 @@
 ### <mark style="color:orange;">떨림 유사 증상과 관련 질환</mark>
 
 * myoclonus, asterixis, clonus, fasciculation, myokymia 및 반얼굴연축은 환자가 "떨림"으로 표현할 수 있으나 진정한 리드미컬한 떨림과 구별해야 함
-* 말초신경병증성 떨림 : 주로 자세·운동 떨림이며 IgM 단클론감마병증·CIDP 등 탈수초성 신경병증에서 흔함; 감각 저하·근력 저하·반사 이상 및 균형장애 등 신경병증 소견을 함께 평가
+* <mark style="background-color:red;">말초신경병증성 떨림 : 주로 자세·운동 떨림이며 IgM 단클론감마병증 관련 탈수초성 신경병증, CIDP 등에서 나타남; 감각 저하·근력 저하·반사 이상 및 균형장애 등 신경병증 소견을 함께 평가</mark>
 * 한쪽 눈둘레에서 시작해 같은 쪽 뺨·입가로 퍼지는 반복 경련은 반얼굴연축을 의심 (☞ 아래 '[반얼굴연축](034_-tremor.md#hemifacial-spasm)' 참조)
 
-## <mark style="color:green;">임상 양상</mark>
-
-* 떨림의 발생 시점, 진행 속도, 가족력, 음주·카페인·약물·독성물질 노출 및 알코올·진정제 금단 여부를 확인
-* 안정 시, 양팔을 앞으로 뻗은 자세, wing-beating 자세, 손가락-코 검사에서 떨림을 관찰
-* 글쓰기, Archimedes spiral, 컵에 물 따르기 등 기능 과제를 시행하고 가능하면 진폭과 기능장애를 기록
-* 서동·경직·보행·자세반사, 소뇌기능, 근긴장이상 자세와 null point·sensory trick을 확인
-* 기능성 떨림이 의심되면 변동성, 주의분산성, entrainment, 일시적 억제(ballistic movement 시) 여부 확인
-
-### <mark style="color:$danger;">🚩 Red Flags!</mark>
-
-<mark style="color:$danger;">**즉각 조치**</mark>
-
-* 급성 발생 떨림과 함께 편측 위약·감각저하, 실어증, 복시, 심한 실조, 구음장애, 의식 변화 또는 갑작스러운 심한 두통 동반 `뇌졸중` `두개내출혈`
-* 알코올·진정제 금단 또는 약물·독성물질 중독이 의심되는 병력과 함께 현저한 빈맥·발한·발열 등 자율신경 항진, 혼돈·섬망 또는 경련 동반 `금단 증상` `중독`
-* 갑상선중독증 환자에서 떨림과 함께 고열, 심한 빈맥 또는 의식 변화 동반 `갑상선 폭풍`
-* 떨림·식은땀과 함께 혼돈 또는 의식 저하 동반(당뇨약 사용 여부와 무관) `저혈당`
-* 세로토닌성 약물 시작·증량·병용 후 떨림과 함께 clonus(자발·유발·안구), 반사항진, 고열 또는 의식 변화 동반 `세로토닌 증후군`
-* 항정신병약 등 dopamine 차단제 복용 중 떨림과 함께 심한 근강직, 고열, 의식 변화, 자율신경 불안정 동반 `신경이완제 악성 증후군`
-* 파킨슨병의 도파민성 약물(levodopa 등)을 갑자기 중단·대폭 감량한 뒤 심한 경직, 고열, 의식 변화 또는 자율신경 불안정 동반 `파킨슨증-고열 증후군`
-* lithium 복용 중 거친 떨림과 함께 구토·설사, 실조, 혼돈 동반 `lithium 독성`
-
-<mark style="color:$warning;">**당일\~수일 내 평가**</mark>
-
-* 수일\~수 주에 걸쳐 빠르게 진행하는 원인 불명의 편측 떨림 `구조적 뇌병변`
-* 소아·청소년의 원인 불명 떨림, 또는 젊은 환자(보통 ＜40세 발병)에서 간기능 이상·정신행동 변화·구음장애·근긴장이상 동반 `Wilson병`
-
-<mark style="color:$info;">**조기 평가 및 추적**</mark>
-
-* 서동·경직, 근긴장이상 자세, 소뇌징후 또는 뚜렷한 보행장애 동반 `파킨슨병` `근긴장이상 떨림` `소뇌 질환`
-* 일상 기능장애가 진행하거나 떨림 증후군 분류가 불확실한 경우
-* 한쪽 눈둘레 경련이 수 주 이상 지속·확산하거나 반복해서 눈이 강하게 감김; 서서히 진행하는 안면 감각·근력 변화 또는 청력 이상 동반 `반얼굴연축` `이차성 병변`
-* 적절한 약제를 충분히 적정했음에도 효과가 없거나 부작용으로 치료를 지속하기 어려운 경우
-
 ## <mark style="color:green;">진단</mark>
+
+### <mark style="color:orange;background-color:red;">병력과 진찰</mark>
+
+* <mark style="background-color:red;">병력 : 발생 시점·진행 속도, 가족력, 음주·카페인·약물·독성물질 노출 및 알코올·진정제 금단 여부</mark>
+* <mark style="background-color:red;">진찰</mark>
+  * <mark style="background-color:red;">떨림 관찰 : 안정 시, 양팔을 앞으로 뻗은 자세, wing-beating 자세, 손가락-코 검사</mark>
+  * <mark style="background-color:red;">기능 과제 : 글쓰기, Archimedes spiral, 컵에 물 따르기; 가능하면 진폭과 기능장애를 기록</mark>
+  * <mark style="background-color:red;">동반 징후 : 서동·경직·보행·자세반사, 소뇌기능, 근긴장이상 자세와 null point·sensory trick</mark>
+  * <mark style="background-color:red;">기능성 떨림이 의심되면 양성 징후를 확인</mark> (☞ 위 「기능성 떨림」)
 
 ### <mark style="color:orange;">감별</mark>
 
@@ -161,7 +175,7 @@
 * 보행 장애 → 파킨슨병, 소뇌 떨림
 * 불규칙, 경련성 떨림 → 근긴장이상 떨림(dystonic tremor)
 * 두부 떨림, 두부 위치 이상(head tilting or turning) → 근긴장이상 떨림
-* 기립 시에만 다리가 후들거리며 '불안정감', '넘어질 것 같음'으로 호소 → 기립 떨림(orthostatic tremor) 고려 <mark style="background-color:red;">(위 「기립 떨림」 참조)</mark>
+* <mark style="background-color:red;">주로 서 있을 때 다리가 후들거리며</mark> '불안정감', '넘어질 것 같음'으로 호소 → 기립 떨림(orthostatic tremor) 고려 <mark style="background-color:red;">(위 「기립 떨림」 참조)</mark>
 * 갑작스럽거나 빠른 시작 → 기능성 떨림, 약물·독성·대사성 떨림을 우선 감별하되 동반 신경학적 징후가 있으면 급성 구조 병변 평가
 * 최근 약물 치료 후 떨림 시작 또는 악화 → 약물 유발 또는 독성 떨림
 
