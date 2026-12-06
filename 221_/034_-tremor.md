@@ -32,9 +32,10 @@
 
 ## <mark style="color:green;">임상 양상</mark>
 
-* "손이 떨린다", "글씨가 흔들린다", "컵·숟가락을 들면 쏟는다", "목소리가 떨린다", "서 있으면 다리가 후들거린다" 등으로 호소
+* "손이 떨린다", "글씨가 흔들린다", "컵·숟가락을 사용할 때 내용물을 흘린다", "목소리가 떨린다", "서 있으면 다리가 후들거린다" 호소
 * 떨림 자체보다 식사·글쓰기·단추 채우기 등 일상 기능의 어려움이나 남의 시선에 대한 불편 때문에 진료를 받는 경우가 많음
-* 긴장·피로·카페인으로 심해지고 수면 중에는 대개 사라짐
+* 긴장·피로·카페인으로 심해짐
+* 수면 중 떨림의 변화도 확인; 파킨슨성 떨림은 수면 중 대개 소실되지만, 반얼굴연축은 지속될 수 있음
 * 떨림이 나타나는 상황(안정 시, 자세 유지 시, 움직일 때, 서 있을 때)에 따라 원인 증후군이 달라짐 (☞ 위 「근육 운동과 관련한 분류」)
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
@@ -105,7 +106,7 @@
 
 * 양상 : 근긴장이상이 있는 신체 부위의 떨림으로, 불규칙하고 방향성이 있으며 특정 자세·과제에서 심해짐
   * 근긴장이상과 연관된 떨림(tremor associated with dystonia) : 근긴장이상이 없는 다른 부위의 떨림(예: 목 근긴장이상 환자의 팔 떨림)으로, 본태성 떨림으로 오인되기 쉬움
-* 원인 : 대부분 특발성·유전성 국소 근긴장이상(목 근긴장이상, 서경 등)에 동반되며, 약물·뇌병변에 의한 이차성 근긴장이상에서도 나타남
+* 원인 : 특발성 또는 유전성 근긴장이상(목 근긴장이상, 글쓰기로 유발되는 국소 손 근긴장이상인 서경 등)에 동반되며, 약물·뇌병변에 의한 후천성 근긴장이상에서도 나타남
 * 진단
   * null point(떨림이 사라지는 자세)와 sensory trick(특정 부위를 만지면 호전)이 단서
   * 머리의 단독 떨림은 본태성 떨림보다 근긴장이상 떨림을 먼저 고려
@@ -114,16 +115,16 @@
 ### <mark style="color:orange;">소뇌 떨림 (Cerebellar tremor)</mark>
 
 * 양상 : 주로 5 Hz 미만의 저주파 의도 떨림
-* 원인 : 뇌졸중, 다발성 경화증, 종양, 알코올, 약물(phenytoin, lithium 독성 등)
+* 원인 : 뇌졸중, 다발성 경화증, 종양, 만성 과음에 의한 소뇌 손상, 약물 독성(phenytoin, lithium 등)
 * 진단 : 측정이상·실조·구음장애·안진 등 소뇌 징후가 동반됨; 급성 또는 국소 병변이 의심되면 뇌 MRI
 * 치료 : 원인 치료 및 신경과 의뢰
 
 ### <mark style="color:orange;">Holmes tremor</mark>
 
 * 양상 : 안정·자세·의도 떨림이 함께 나타나는 불규칙한 저주파(주로 5 Hz 미만) 떨림
-* 원인 : 뇌졸중(출혈·경색), 외상, 종양 등에 의한 중뇌·시상·소뇌 경로 병변; 병변 후 수 주\~수개월 지나 발생할 수 있음
+* 원인·발생 시기 : 뇌졸중(출혈·경색), 외상, 종양 등으로 중뇌·시상 또는 소뇌 연결 경로에 병변이 생긴 뒤, 주로 수 주\~수개월 지나 발생하며 더 긴 잠복기를 보일 수 있음
 * 진단 : 병변 부위 확인을 위해 뇌 MRI
-* 치료 : 신경과 의뢰; 일부 환자는 levodopa에 반응하며, 불응 시 DBS 등 시술을 고려
+* 치료 : 원인 질환 평가·치료 및 신경과 의뢰; 일부 환자는 levodopa에 반응하며, 약물 불응성 중증 환자에서 DBS 등 시술을 개별적으로 고려
 
 ### <mark style="color:orange;">기립 떨림 (Orthostatic tremor)</mark>
 
@@ -203,12 +204,12 @@
 
 * 지팡이·보행기 또는 고정된 물체에 기대기, 오래 서 있는 상황 줄이기 등으로 증상과 낙상 위험을 완화할 수 있음
 * 확립된 표준 치료는 없으며 근거는 소규모 시험과 관찰자료 중심임
-  * 단일기관 후향 코호트에서 clonazepam·gabapentin·alprazolam 투여 후 증상 호전이 보고되었으나, 효과 부족이나 이상반응(진정·어지럼·보행 불안정)으로 중단한 경우가 많았음. 약제 간 효과를 직접 비교한 근거는 아님 <mark style="color:$info;">\[</mark>[<mark style="color:$info;">J Neurol 2026</mark>](https://link.springer.com/article/10.1007/s00415-026-13625-3)<mark style="color:$info;">]</mark>
+  * 단일기관 후향 코호트에서 clonazepam, gabapentin, alprazolam 투여 후 증상 호전이 보고되었으나, 효과 부족이나 이상반응(진정·어지럼·보행 불안정)으로 중단한 경우가 많았음. 약제 간 효과를 직접 비교한 근거는 아님 <mark style="color:$info;">\[</mark>[<mark style="color:$info;">J Neurol 2026</mark>](https://link.springer.com/article/10.1007/s00415-026-13625-3)<mark style="color:$info;">]</mark>
 * clonazepam : 0.25\~0.5 ㎎ hs 시작 → 반응에 따라 천천히 적정(통상 0.25\~2 ㎎/d) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리보트릴</mark>](https://health.kr/drug/A11ABBBBB1153)<mark style="color:blue;">]</mark>
   * 진정·인지저하·의존성·보행 불안 및 낙상에 주의
   * 금기 : 중증 호흡부전, 중증 간장애, 중증 근무력증, 급성 폐쇄각녹내장
   * COPD·수면무호흡증 환자와 opioid 병용 시 호흡억제에 특히 주의
-* gabapentin : 100\~300 ㎎ hs 시작 → 통상 300\~1,800 ㎎/d 범위에서 분할 투여 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">뉴론틴</mark>](https://health.kr/drug/A11ABBBBB1033) <mark style="color:blue;">·</mark> [<mark style="color:blue;">300 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1034)<mark style="color:blue;">]</mark>
+* gabapentin : [100](https://health.kr/drug/A11ABBBBB1033)\~[<mark style="color:blue;">300 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1034) hs 시작 → 통상 300\~1,800 ㎎/d 범위에서 분할 투여 <mark style="color:blue;">\[뉴론틴</mark><mark style="color:blue;">]</mark>
   * 신기능에 따라 감량하고 어지럼·졸림·운동실조에 주의
 * 가능하면 치료 전후 기립 지속 시간을 기록하되, 지속 여부는 환자가 체감하는 서 있기·보행 기능의 개선과 이상반응을 함께 고려하여 판단
 * clonazepam·gabapentin 두 약제 모두 기립 떨림 적응증은 없어 허가 외 사용
@@ -219,7 +220,7 @@
 * 비-약물 치료를 원칙으로 함
 * 카페인 섭취, 흡연을 피함
 * 일상생활에 지장을 주는 특별한 경우(예: 발표, 공연 전) β-차단제 단회 투여 고려
-* propranolol : 10\~40 ㎎ 상황 발생 1\~2시간 전 단회 투여 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">인데놀</mark>](https://health.kr/drug/A11ABBBBB0903) <mark style="color:blue;">·</mark> [<mark style="color:blue;">40 ㎎</mark>](https://health.kr/drug/A11ABBBBB0904)<mark style="color:blue;">]</mark>
+* propranolol : [10](https://health.kr/drug/A11ABBBBB0903)\~[<mark style="color:blue;">40 ㎎</mark>](https://health.kr/drug/A11ABBBBB0904) 상황 발생 1\~2시간 전 단회 투여 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">인데놀</mark>](https://health.kr/drug/A11ABBBBB0903) <mark style="color:blue;">]</mark>
   * <mark style="background-color:red;">투여 전 COPD·천식·기관지경련, 저혈압, 서맥, 방실차단, 심부전 여부와 병용금기 약물(thioridazine·rizatriptan) 복용 여부 확인</mark>
   * 허가 외 사용
 
