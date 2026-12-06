@@ -47,7 +47,7 @@
 * 갑상선중독증 환자에서 떨림과 함께 고열, 심한 빈맥 또는 의식 변화 동반 `갑상선 폭풍`
 * 떨림·식은땀과 함께 혼돈 또는 의식 저하 동반(당뇨약 사용 여부와 무관) `저혈당`
 * 세로토닌성 약물 시작·증량·병용 후 떨림과 함께 clonus(자발·유발·안구), 반사항진, 고열 또는 의식 변화 동반 `세로토닌 증후군`
-* 항정신병약 등 dopamine 차단제 복용 중 떨림과 함께 심한 근강직, 고열, 의식 변화, 자율신경 불안정 동반 `신경이완제 악성 증후군`
+* 항정신병약 등 dopamine 차단제 복용 중 떨림과 함께 심한 근경직, 고열, 의식 변화, 자율신경 불안정 동반 `신경이완제 악성 증후군`
 * 파킨슨병의 도파민성 약물(levodopa 등)을 갑자기 중단·대폭 감량한 뒤 심한 경직, 고열, 의식 변화 또는 자율신경 불안정 동반 `파킨슨증-고열 증후군`
 * lithium 복용 중 거친 떨림과 함께 구토·설사, 실조, 혼돈 동반 `lithium 독성`
 
@@ -130,7 +130,7 @@
 
 * 양상 : 주로 서 있을 때 다리·몸통에 발생하고 앉거나 걸으면 대개 호전; 환자는 떨림보다 '불안정감', '넘어질 것 같음'으로 호소
   * 아형 : 일차성 기립 떨림(단독 13\~18 Hz), OT-plus(추가 신경학적 소견 동반), pseudo-OT(13 Hz 미만)
-* 원인 : 일차성은 원인 불명; OT-plus는 파킨슨증·소뇌 실조 등 다른 신경 질환에 동반
+* 원인·동반 질환 : 일차성은 원인 불명; OT-plus는 파킨슨증·소뇌 실조 등과 동반될 수 있으나 인과관계는 확립되지 않음
 * 진단
   * 청진 시 허벅지·종아리 근육에서 "헬리콥터(helicopter sign)" 소리가 단서
   * 표면근전도로 주파수·근육 간 동기성 및 방전 양상을 확인; 필요시 accelerometry로 주파수 평가를 보조
@@ -139,7 +139,7 @@
 
 ### <mark style="color:orange;">기능성 떨림 (Functional tremor)</mark>
 
-* 양상 : 갑작스럽게 발생하여 발병 초기부터 증상이 심하게 나타나고, 자발적 관해·재발이 흔함
+* 양상 : 갑작스럽게 시작하거나 발병 초기부터 심한 증상을 보일 수 있으며, 증상의 변동·관해·재발이 단서
   * 불안·우울, 외상 또는 스트레스가 동반될 수 있으나 진단에 필수적이지 않고, 기질성 신경계 질환과 공존할 수 있음
 * 원인 : 구조적 병변이 아닌 뇌의 운동 조절 기능 이상으로, 기능성 신경학적 장애(Functional Neurological Disorder)의 한 표현형
 * 진단 : 진찰에서 확인되는 특징적 양성 징후의 조합으로 진단
@@ -171,19 +171,19 @@
 
 #### <mark style="color:$primary;">나선·직선 그리기의 임상 예시</mark>
 
-<figure><img src="../.gitbook/assets/떨림 나선.jpg" alt=""><figcaption></figcaption></figure>
+![본태성 떨림 환자의 나선·직선 및 글쓰기 예시 — Alty 등, Figure 4](assets/alty2017_figure4.jpg)
 
-> _**A (본태성 떨림)** : 나선에서 일정한 방향의 떨림 축이 관찰되며, 직선 그리기에서 진폭과 주파수의 규칙성을 확인할 수 있음._\
-> _**B (심한 본태성 떨림)** : 양손의 떨림으로 나선이 겹쳐 보이며, 직선 그리기에서 진폭·주파수·떨림 축이 일정함을 더 쉽게 확인할 수 있음._\
-> _**C (중증 본태성 떨림)** : 양손 나선에서 큰 진폭의 떨림과 일정한 방향의 떨림 축이 관찰되며, 진폭·주파수가 비교적 규칙적임._
+**그림. 본태성 떨림 환자의 나선·직선 및 글쓰기 예시**
 
-<p align="center"><strong>본태성 떨림 환자의 나선·직선 및 글쓰기 예시</strong></p>
+* **A (본태성 떨림)** : 나선에서 일정한 방향의 떨림 축이 관찰되며, 직선 그리기에서 진폭과 주파수의 규칙성을 확인할 수 있음
+* **B (심한 본태성 떨림)** : 양손의 떨림으로 나선이 겹쳐 보이며, 직선 그리기에서 진폭·주파수·떨림 축이 일정함을 더 쉽게 확인할 수 있음
+* **C (중증 본태성 떨림)** : 양손 나선에서 큰 진폭의 떨림과 일정한 방향의 떨림 축이 관찰되며, 진폭·주파수가 비교적 규칙적임
 
-_<mark style="color:$info;">Ref.  Alty J, Cosgrove J, Thorpe D, Kempster P. How to use pen and paper tasks to aid tremor diagnosis in the clinic. Pract Neurol. 2017;17:456–463.</mark>_ [_<mark style="color:$info;">doi:10.1136/practneurol-2017-001719</mark>_](https://doi.org/10.1136/practneurol-2017-001719)_<mark style="color:$info;">,</mark>_ [_<mark style="color:$info;">Figure 4</mark>_](https://pmc.ncbi.nlm.nih.gov/articles/PMC5739823/#F4)_<mark style="color:$info;">. © 저자(또는 소속 기관), 2017.</mark>_ [_<mark style="color:$info;">CC BY 4.0</mark>_](https://creativecommons.org/licenses/by/4.0/)_<mark style="color:$info;">.</mark>_&#x20;
+> 출처: Alty J, Cosgrove J, Thorpe D, Kempster P. *How to use pen and paper tasks to aid tremor diagnosis in the clinic.* Pract Neurol. 2017;17:456–463. [doi:10.1136/practneurol-2017-001719](https://doi.org/10.1136/practneurol-2017-001719), [Figure 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC5739823/#F4). © 저자(또는 소속 기관), 2017. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 그림은 원본 그대로 재수록하였으며, 위 설명은 원문 캡션을 한국어로 요약함.
 
 ### <mark style="color:orange;">감별</mark>
 
-* 편측 떨림, 다리 떨림, 경직, 서동, 안정 떨림(resting tremor) → 파킨슨병
+* 비대칭성 안정 떨림에 서동·경직이 동반되면 파킨슨병을 우선 고려
 * 재출현 떨림(re-emergent tremor) : 팔을 뻗은 직후에는 없다가 수 초의 잠복기 후 발생하는 자세 떨림은 파킨슨병을 시사하지만 단독으로 확진하지 않음
 * 보행 장애 → 파킨슨병, 소뇌 떨림
 * 불규칙, 경련성 떨림 → 근긴장이상 떨림(dystonic tremor)
@@ -200,6 +200,36 @@ _<mark style="color:$info;">Ref.  Alty J, Cosgrove J, Thorpe D, Kempster P. How 
 ***
 
 ```mermaid
+flowchart TD
+    A["떨림 호소 환자"] --> B["Red Flags의 즉각 조치 항목에 해당?"]
+    B -- "예" --> C["즉각 조치"]
+    B -- "아니요" --> D["Red Flags의 당일~수일 내 평가 항목에 해당?"]
+    D -- "예" --> E["당일~수일 내 평가"]
+    D -- "아니요" --> F["주된 증상 유형"]
+    F -- "안정 떨림" --> G["서동·경직·약물력 확인 후 신경과 평가"]
+    F -- "눈꺼풀·얼굴 경련" --> H["근파동·반얼굴연축·눈꺼풀연축 감별"]
+    F -- "동작 떨림" --> I["동반 징후·가역적 원인"]
+    I -- "약물·대사·불안 등" --> J["원인 교정 후 재평가"]
+    I -- "실조·근긴장이상·기립 시 증상" --> K["소뇌·근긴장이상·기립 떨림 평가 및 의뢰"]
+    I -- "기능성 양성 징후" --> L["진단 설명·운동 재훈련 및 협진"]
+    I -- "기타·분류 불확실" --> P["단독 국소 떨림(두부·음성) 등: 근긴장이상 여부 포함 신경과 평가 및 추적"]
+    I -- "양측 상지 동작 떨림" --> M["3년 이상 지속되며, ET 제외 기준에 해당하지 않고 다른 신경학적 징후가 없음?"]
+    M -- "예" --> N["본태성 떨림: 기능장애에 따라 치료"]
+    M -- "아니요" --> O["미확정·ET plus·다른 증후군 평가 및 추적"]
+
+    style A fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    class B,D,F,I,M decision
+    class C emergency
+    class E caution
+    class N diagnosis
+    class J,L care
+    class G,H,K,O,P plain
 ```
 
 <p align="center"><strong>떨림의 진단 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Mov Disord 2018)</mark></em></p>
@@ -221,7 +251,7 @@ _<mark style="color:$info;">Ref.  Alty J, Cosgrove J, Thorpe D, Kempster P. How 
   * 진정·인지저하·의존성·보행 불안 및 낙상에 주의
   * 금기 : 중증 호흡부전, 중증 간장애, 중증 근무력증, 급성 폐쇄각녹내장
   * COPD·수면무호흡증 환자와 opioid 병용 시 호흡억제에 특히 주의
-* gabapentin : [100](https://health.kr/drug/A11ABBBBB1033)\~[<mark style="color:blue;">300 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1034) hs 시작 → 통상 300\~1,800 ㎎/d 범위에서 분할 투여 <mark style="color:blue;">\[뉴론틴]</mark>
+* gabapentin : [100](https://health.kr/drug/A11ABBBBB1033)\~[<mark style="color:blue;">300 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1034) hs 시작 → 통상 300\~1,800 ㎎/d 범위에서 분할 투여 <mark style="color:blue;">\[뉴론틴</mark><mark style="color:blue;">]</mark>
   * 신기능에 따라 감량하고 어지럼·졸림·운동실조에 주의
 * 가능하면 치료 전후 기립 지속 시간을 기록하되, 지속 여부는 환자가 체감하는 서 있기·보행 기능의 개선과 이상반응을 함께 고려하여 판단
 * clonazepam·gabapentin 두 약제 모두 기립 떨림 적응증은 없어 허가 외 사용
@@ -242,7 +272,7 @@ _<mark style="color:$info;">Ref.  Alty J, Cosgrove J, Thorpe D, Kempster P. How 
 
 ***
 
-## ■ 본태성 떨림 (Essential tremor, ET)
+## ■ 본태성 떨림 (Essential tremor, ET) {#essential-tremor}
 
 ## <mark style="color:green;">일반 사항</mark>
 
@@ -476,7 +506,7 @@ flowchart TD
 
 ***
 
-## ■ 반얼굴연축 (Hemifacial spasm)
+## ■ 반얼굴연축 (Hemifacial spasm) {#hemifacial-spasm}
 
 ## <mark style="color:green;">일반 사항</mark>
 
