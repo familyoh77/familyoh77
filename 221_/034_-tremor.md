@@ -169,6 +169,18 @@
   * <mark style="background-color:red;">동반 징후 : 서동·경직·보행·자세반사, 소뇌기능, 근긴장이상 자세와 null point·sensory trick</mark>
   * <mark style="background-color:red;">기능성 떨림이 의심되면 양성 징후를 확인</mark> (☞ 위「기능성 떨림」)
 
+#### <mark style="color:$primary;">나선·직선 그리기의 임상 예시</mark>
+
+![본태성 떨림 환자의 나선·직선 및 글쓰기 예시 — Alty 등, Figure 4](assets/alty2017_figure4.jpg)
+
+**그림. 본태성 떨림 환자의 나선·직선 및 글쓰기 예시**
+
+* A : 나선에서 일정한 방향의 떨림 축이 관찰되며, 직선 그리기는 떨림의 규칙성을 판단하는 데 도움이 됨
+* B : 양손의 나선·직선 및 글쓰기 예시로, 떨림이 심해 나선이 겹칠 때 직선에서 규칙성을 더 쉽게 확인할 수 있음
+* C : 중증 본태성 떨림 환자의 양손 나선 그림으로, 큰 진폭과 비교적 일정한 떨림 축을 보임
+
+> 출처: Alty J, Cosgrove J, Thorpe D, Kempster P. *How to use pen and paper tasks to aid tremor diagnosis in the clinic.* Pract Neurol. 2017;17:456–463. [doi:10.1136/practneurol-2017-001719](https://doi.org/10.1136/practneurol-2017-001719), [Figure 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC5739823/#F4). © 저자(또는 소속 기관), 2017. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 그림은 원본 그대로 재수록하였으며, 위 설명은 원문 캡션을 한국어로 요약함.
+
 ### <mark style="color:orange;">감별</mark>
 
 * 편측 떨림, 다리 떨림, 경직, 서동, 안정 떨림(resting tremor) → 파킨슨병
@@ -188,6 +200,36 @@
 ***
 
 ```mermaid
+flowchart TD
+    A["떨림 호소 환자"] --> B["Red Flags의 즉각 조치 항목에 해당?"]
+    B -- "예" --> C["즉각 조치"]
+    B -- "아니요" --> D["Red Flags의 당일~수일 내 평가 항목에 해당?"]
+    D -- "예" --> E["당일~수일 내 평가"]
+    D -- "아니요" --> F["주된 증상 유형"]
+    F -- "안정 떨림" --> G["서동·경직·약물력 확인 후 신경과 평가"]
+    F -- "눈꺼풀·얼굴 경련" --> H["근파동·반얼굴연축·눈꺼풀연축 감별"]
+    F -- "동작 떨림" --> I["동반 징후·가역적 원인"]
+    I -- "약물·대사·불안 등" --> J["원인 교정 후 재평가"]
+    I -- "실조·근긴장이상·기립 시 증상" --> K["소뇌·근긴장이상·기립 떨림 평가 및 의뢰"]
+    I -- "기능성 양성 징후" --> L["진단 설명·운동 재훈련 및 협진"]
+    I -- "기타·분류 불확실" --> P["단독 국소 떨림(두부·음성) 등: 근긴장이상 여부 포함 신경과 평가 및 추적"]
+    I -- "양측 상지 동작 떨림" --> M["3년 이상 지속되며, ET 제외 기준에 해당하지 않고 다른 신경학적 징후가 없음?"]
+    M -- "예" --> N["본태성 떨림: 기능장애에 따라 치료"]
+    M -- "아니요" --> O["미확정·ET plus·다른 증후군 평가 및 추적"]
+
+    style A fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    class B,D,F,I,M decision
+    class C emergency
+    class E caution
+    class N diagnosis
+    class J,L care
+    class G,H,K,O,P plain
 ```
 
 <p align="center"><strong>떨림의 진단 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Mov Disord 2018)</mark></em></p>
