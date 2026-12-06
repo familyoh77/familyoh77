@@ -21,7 +21,7 @@
    * 강화 생리적, 본태성, 근긴장이상 떨림 및 기립 떨림(서 있을 때 다리의 등척성 수축) 포함
 3. 운동 떨림(kinetic tremor) : 수의 운동 시 발생
    * 단순 운동 떨림(simple kinetic tremor) : 움직이는 동안 떨림의 진폭이 대체로 일정함; 본태성 떨림이 대표적이며 강화 생리적·약물 유발 떨림에서도 나타남
-   * 과제 특이 운동 떨림(task-specific kinetic tremor) : 글쓰기 등 특정 과제를 수행할 때만 또는 주로 발생; 일차성 글쓰기 떨림이 대표적이며 국소 근긴장이상(예: 서경, <mark style="background-color:red;">writer's cramp</mark>)과의 감별이 필요
+   * 과제 특이 운동 떨림(task-specific kinetic tremor) : 글쓰기 등 특정 과제를 수행할 때만 또는 주로 발생; 일차성 글쓰기 떨림이 대표적이며 국소 근긴장이상(예: 서경, writer's cramp)과의 감별이 필요
    * 의도 떨림(intention tremor) : 목표에 가까워질수록 떨림의 진폭이 커짐; 소뇌 또는 소뇌 경로 병변을 시사
 
 #### <mark style="color:$primary;">안정 떨림(Resting tremor)</mark>
@@ -85,7 +85,7 @@
   * 약물 : β₂-작용제, SSRI, lithium, valproate 등 (약물 유발 떨림과 일부 중복)
   * 기타 : 카페인, 니코틴, 수면 부족, 피로, 발열
 * 진단 : 새로 발생했거나 원인 불명인 떨림은 TSH와 약물력을 확인하고, 임상 상황에 따라 혈당·전해질 등을 추가
-* 치료 : <mark style="background-color:red;">원인을 교정하면 대개 호전됨; 상황성 떨림의 약물 투여는 ☞ 아래 Management 「강화 생리적 떨림」</mark>
+* 치료 : 원인을 교정하면 대개 호전됨; 상황성 떨림의 약물 투여는 ☞ 아래 Management 「강화 생리적 떨림」
 
 ### <mark style="color:orange;">약물 유발 떨림 (Drug-induced tremor)</mark>
 
@@ -97,7 +97,7 @@
 
 ### <mark style="color:orange;">파킨슨성 떨림 (Parkinsonian tremor)</mark>
 
-* 양상 : 주로 한쪽에서 시작하는 <mark style="background-color:red;">4\~7 Hz</mark>의 안정 떨림으로, pill-rolling 양상을 보일 수 있음; 서동·경직 등 동반 징후를 평가
+* 양상 : 주로 한쪽에서 시작하는 4\~7 Hz의 안정 떨림으로, pill-rolling 양상을 보일 수 있음; 서동·경직 등 동반 징후를 평가
 * 원인 : 파킨슨병(흑질 도파민 신경세포 소실); 약물 유발 파킨슨증 등 다른 파킨슨증에서도 비슷한 떨림이 나타남
 * 진단 : 자세 유지 시 수 초 후 다시 나타나는 재출현 떨림이 단서
 * 치료 : 파킨슨병 치료 (☞ [파킨슨병](035_-parkinsons-disease.md))
@@ -142,7 +142,7 @@
 * 양상 : 갑작스럽게 시작하거나 발병 초기부터 심한 증상을 보일 수 있으며, 증상의 변동·관해·재발이 단서
   * 불안·우울, 외상 또는 스트레스가 동반될 수 있으나 진단에 필수적이지 않고, 기질성 신경계 질환과 공존할 수 있음
 * 원인 : 구조적 병변이 아닌 뇌의 운동 조절 기능 이상으로, 기능성 신경학적 장애(Functional Neurological Disorder)의 한 표현형
-* 진단 : <mark style="background-color:red;">진찰에서 확인되는 특징적 양성 징후의 조합으로 진단하며, 다른 원인의 배제만으로 또는 정신과적 병력만으로 진단하지 않음</mark>
+* 진단 : 진찰에서 확인되는 특징적 양성 징후의 조합으로 진단하며, 다른 원인의 배제만으로 또는 정신과적 병력만으로 진단하지 않음
   * 변동성 : 떨림의 속도·크기·방향이 진찰 중에도 수시로 바뀜
   * 주의분산성 : 다른 과제(숫자 거꾸로 세기 등)에 집중시키면 떨림이 줄거나 멈춤
   * entrainment : 반대쪽 손으로 일정한 박자를 두드리게 하면, 떨리는 손의 리듬이 그 박자에 끌려가 맞춰짐
@@ -166,28 +166,28 @@
   * 떨림 관찰 : 안정 시, 양팔을 앞으로 뻗은 자세, wing-beating 자세, 손가락-코 검사
   * 기능 과제 : 글쓰기, Archimedes spiral, 컵에 물 따르기; 가능하면 진폭과 기능장애를 기록
   * 동반 징후 : 서동·경직·보행·자세반사, 소뇌기능, 근긴장이상 자세와 null point·sensory trick
-  * 기능성 떨림이 의심되면 양성 징후를 확인 (☞ 위 <mark style="background-color:red;">「기능성 떨림」</mark>)
+  * 기능성 떨림이 의심되면 양성 징후를 확인 (☞ 위 「기능성 떨림」)
 
 #### <mark style="color:$primary;">나선·직선 그리기의 임상 예시</mark>
 
 <figure><img src="../.gitbook/assets/떨림 나선.jpg" alt=""><figcaption></figcaption></figure>
 
 > _**A (본태성 떨림)** : 나선에서 일정한 방향의 떨림 축이 관찰되며, 직선 그리기에서 진폭과 주파수의 규칙성을 확인할 수 있음_\
-> <mark style="background-color:red;">_**B (본태성 떨림)** : 떨리는 글씨만으로는 근긴장이상 떨림과 구별하기 어려우나, 양손 나선의 대칭성과 일정한 방향의 떨림 축, 직선에서의 규칙적인 진폭·주파수가 본태성 떨림을 지지함; 왼손 세로 직선에서 추정한 주파수는 약 9 Hz_</mark>\
-> <mark style="background-color:red;">_**C (중증 본태성 떨림)** : 양손 나선에서 큰 진폭과 일정한 방향의 떨림 축, 비교적 규칙적인 진폭·주파수 및 양손 간 대칭이 관찰됨; 중증에서는 나선을 크게 그리는 양상도 나타날 수 있음_</mark>
+> _**B (본태성 떨림)** : 떨리는 글씨만으로는 근긴장이상 떨림과 구별하기 어려우나, 양손 나선의 대칭성과 일정한 방향의 떨림 축, 직선에서의 규칙적인 진폭·주파수가 본태성 떨림을 지지함; 왼손 세로 직선에서 추정한 주파수는 약 9 Hz_\
+> _**C (중증 본태성 떨림)** : 양손 나선에서 큰 진폭과 일정한 방향의 떨림 축, 비교적 규칙적인 진폭·주파수 및 양손 간 대칭이 관찰됨; 중증에서는 나선을 크게 그리는 양상도 나타날 수 있음_
 
 <p align="center"><strong>본태성 떨림 환자의 나선·직선 및 글쓰기 예시</strong></p>
 
-> _Ref. Alty J, Cosgrove J, Thorpe D, Kempster P. How to use pen and paper tasks to aid tremor diagnosis in the clinic. Pract Neurol. 2017;17:<mark style="background-color:red;">456-463</mark>._ [_doi:10.1136/practneurol-2017-001719_](https://doi.org/10.1136/practneurol-2017-001719)_,_ [_Figure 4_](https://pmc.ncbi.nlm.nih.gov/articles/PMC5739823/#F4)_. © 저자(또는 소속 기관), 2017._ [_CC BY 4.0_](https://creativecommons.org/licenses/by/4.0/)_._ _그림은 원본 그대로 재수록하였으며, 설명은 원문 캡션을 한국어로 요약함._
+> _Ref. Alty J, Cosgrove J, Thorpe D, Kempster P. How to use pen and paper tasks to aid tremor diagnosis in the clinic. Pract Neurol. 2017;17:456-463._ [_doi:10.1136/practneurol-2017-001719_](https://doi.org/10.1136/practneurol-2017-001719)_,_ [_Figure 4_](https://pmc.ncbi.nlm.nih.gov/articles/PMC5739823/#F4)_. © 저자(또는 소속 기관), 2017._ [_CC BY 4.0_](https://creativecommons.org/licenses/by/4.0/)_._&#x20;
 
 ### <mark style="color:orange;">감별</mark>
 
 * 비대칭성 안정 떨림에 서동·경직이 동반되면 파킨슨병을 우선 고려
 * 재출현 떨림(re-emergent tremor) : 팔을 뻗은 직후에는 없다가 수 초의 잠복기 후 발생하는 자세 떨림은 파킨슨병을 시사하지만 단독으로 확진하지 않음
-* <mark style="background-color:red;">보행장애</mark> → 파킨슨병, 소뇌 떨림
+* 보행장애 → 파킨슨병, 소뇌 떨림
 * 불규칙, 경련성 떨림 → 근긴장이상 떨림(dystonic tremor)
 * 두부 떨림, 두부 위치 이상(head tilting or turning) → 근긴장이상 떨림
-* 주로 서 있을 때 다리가 후들거리며 '불안정감', '넘어질 것 같음'으로 호소 → 기립 떨림(orthostatic tremor) 고려 (☞ 위 <mark style="background-color:red;">「기립 떨림」</mark>)
+* 주로 서 있을 때 다리가 후들거리며 '불안정감', '넘어질 것 같음'으로 호소 → 기립 떨림(orthostatic tremor) 고려 (☞ 위 「기립 떨림」)
 * 갑작스럽거나 빠른 시작 → 기능성 떨림, 약물·독성·대사성 떨림을 우선 감별하되 동반 신경학적 징후가 있으면 급성 구조 병변 평가
 * 최근 약물 치료 후 떨림 시작 또는 악화 → 약물 유발 또는 독성 떨림
 
@@ -263,7 +263,7 @@ flowchart TD
 * 비-약물 치료를 원칙으로 함
 * 카페인 섭취, 흡연을 피함
 * 일상생활에 지장을 주는 특별한 경우(예: 발표, 공연 전) β-차단제 단회 투여 고려
-* propranolol : [<mark style="color:blue;">10</mark>](https://health.kr/drug/A11ABBBBB0903)\~[<mark style="color:blue;">40 ㎎</mark>](https://health.kr/drug/A11ABBBBB0904) 상황 발생 1\~2시간 전 단회 투여 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">인데놀</mark>](https://health.kr/drug/A11ABBBBB0903)<mark style="background-color:red;"><mark style="color:blue;">]</mark></mark>
+* propranolol : [<mark style="color:blue;">10</mark>](https://health.kr/drug/A11ABBBBB0903)\~[<mark style="color:blue;">40 ㎎</mark>](https://health.kr/drug/A11ABBBBB0904) 상황 발생 1\~2시간 전 단회 투여 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">인데놀</mark>](https://health.kr/drug/A11ABBBBB0903)<mark style="color:blue;">]</mark>
   * 투여 전 COPD·천식·기관지경련, 저혈압, 서맥, 방실차단, 심부전 여부와 병용금기 약물(thioridazine·rizatriptan) 복용 여부 확인
   * 허가 외 사용
 
@@ -331,7 +331,7 @@ flowchart TD
 * 실험실 검사 : 전형적 ET에서 일률적인 검사 패널은 필요하지 않으나 초진 시 TSH 확인을 권장
   * 병력·진찰에 따라 혈당, 전해질, BUN/Cr, LFT, CBC, vitamin B₁₂ 등을 선택
 
-### <mark style="color:orange;">감별</mark>&#x20;
+### <mark style="color:orange;">감별</mark>
 
 * Wilson병 감별 : 젊은 환자(보통 ＜40세 발병)에서 고려하며, 특히 간기능 이상·정신행동 변화·근긴장이상·구음장애·파킨슨증 또는 빠른 진행이 동반되는 경우
   * 검사 : 혈청 ceruloplasmin, 혈청 구리, 24시간 소변 구리, 세극등 검사(Kayser-Fleischer ring)
@@ -412,7 +412,7 @@ flowchart TD
 
 **Arotinolol**
 
-* 본태성 떨림 적응증이 허가된 α/β 차단제 <mark style="color:blue;background-color:red;">\[알말]</mark>
+* 본태성 떨림 적응증이 허가된 α/β 차단제 <mark style="color:blue;">\[알말]</mark>
 * 시작 : [<mark style="color:blue;">10 ㎎</mark>](https://health.kr/drug/A11A1160A0128) qd
 * 유지 : 20 ㎎/d, 2회 분할; 최대 30 ㎎/d
 * 고령자·쇠약 환자 : [<mark style="color:blue;">5 ㎎</mark>](https://health.kr/drug/A11A1160A0129) qd 또는 bid부터 시작하여 맥박·혈압과 어지럼을 확인한 뒤 증량
@@ -421,7 +421,7 @@ flowchart TD
 
 **Propranolol**
 
-* 시작 : 10 ㎎ bid (고령자는 10 ㎎/d 고려) <mark style="color:blue;">\[</mark>[<mark style="color:blue;background-color:red;">인데놀</mark>](https://health.kr/drug/A11ABBBBB0903)<mark style="color:blue;">]</mark>
+* 시작 : 10 ㎎ bid (고령자는 10 ㎎/d 고려) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">인데놀</mark>](https://health.kr/drug/A11ABBBBB0903)<mark style="color:blue;">]</mark>
 * 증량 : 1\~2주 간격으로 천천히 증량
 * 목표 : 1일 총량 40\~320 ㎎을 2\~3회 분할하여 반응과 내약성에 따라 적정
   * 기능 개선이 있는 최소 유효용량 유지(고령자는 낮게)
@@ -450,9 +450,9 @@ flowchart TD
   * 중단 후에도 효소 유도 효과가 지속될 수 있으므로 일시 중단만으로 병용 위험이 해소되지 않음
   * 다른 의료기관에서 코로나19 치료제를 처방받는 경우 primidone 복용 사실을 알리도록 안내
 
-**Gabapentin** <a href="#gabapentin-et" id="gabapentin-et"></a>
+**Gabapentin**
 
-* 시작 : 100\~300 ㎎ hs <mark style="color:blue;">\[</mark>[<mark style="color:blue;background-color:red;">뉴론틴</mark>](https://health.kr/drug/A11ABBBBB1033)<mark style="color:blue;">]</mark>
+* 시작 : 100\~300 ㎎ hs <mark style="color:blue;">\[</mark>[<mark style="color:blue;">뉴론틴</mark>](https://health.kr/drug/A11ABBBBB1033)<mark style="color:blue;">]</mark>
 * 목표 : 900\~1,800 ㎎/d, 3회 분할
 * 본태성 떨림에는 허가 외 사용
 * 다른 일부 항경련제보다 인지 부작용이 상대적으로 적을 수 있으나 본태성 떨림 근거는 제한적
@@ -503,7 +503,7 @@ flowchart TD
 
 * 피부 절개나 두개골 천공 없이 초음파 에너지로 VIM에 병변을 만드는 치료로 DBS의 대안 ([비급여](https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA030051000009\&brdScnBltNo=4\&brdBltNo=45960\&pageIndex=1))
 * 절개가 없다는 점에서 비침습적이지만 병변은 영구적이며, DBS처럼 자극을 조절하거나 중단하여 치료 효과와 부작용을 조정할 수 없음
-* 대개 일측 시술로 시작하며, 단계적 양측 시술은 선택된 환자에서 전문센터가 평가 <mark style="color:$info;">\[</mark>[<mark style="color:$info;background-color:red;">JAMA Neurol 2024</mark>](https://doi.org/10.1001/jamaneurol.2024.2295)<mark style="color:$info;">]</mark>
+* 대개 일측 시술로 시작하며, 단계적 양측 시술은 선택된 환자에서 전문센터가 평가 <mark style="color:$info;">\[</mark>[<mark style="color:$info;">JAMA Neurol 2024</mark>](https://doi.org/10.1001/jamaneurol.2024.2295)<mark style="color:$info;">]</mark>
 * 부작용 : 감각 이상, 보행·균형장애, 구음장애, 삼킴장애, 미각 이상 등이 발생하고 일부는 지속될 수 있음
 
 #### <mark style="color:$primary;">개발 중인 치료</mark>
@@ -552,7 +552,6 @@ flowchart TD
 <table data-search="false"><thead><tr><th width="89">구분</th><th>눈꺼풀 근파동 (Eyelid myokymia)</th><th>반얼굴연축 (Hemifacial spasm)</th></tr></thead><tbody><tr><td><strong>특징</strong></td><td>눈꺼풀(주로 아래눈꺼풀)의 미세하고 잔물결 같은 떨림</td><td>한쪽 얼굴 근육의 간헐적·반복적인 불수의 수축</td></tr><tr><td><strong>눈 감김</strong></td><td>없음</td><td>수축이 강하면 눈이 감김</td></tr><tr><td><strong>진행 양상</strong></td><td>눈꺼풀에 국한되며 대개 수일~수 주 내 저절로 호전</td><td>눈둘레에서 시작해 같은 쪽 뺨·입가로 퍼지며, 대개 지속되거나 서서히 진행(일부는 호전·관해)</td></tr><tr><td><strong>수면 중</strong></td><td>대개 나타나지 않음</td><td>나타날 수 있음</td></tr><tr><td><strong>원인</strong></td><td>피로, 수면 부족, 스트레스, 카페인, 눈의 피로·안구건조</td><td>대개 뇌간 부근에서 혈관이 안면신경을 압박; 드물게 종양 등 이차성 원인</td></tr><tr><td><strong>검사</strong></td><td>전형적인 일시적 증상은 필요 없음; 지속되거나 비전형적 양상·신경학적 징후 동반 시 평가</td><td>신경과 평가; 이차성 원인 배제를 위해 MRI 고려</td></tr><tr><td><strong>치료</strong></td><td>설명·안심, 휴식, 카페인 줄이기</td><td>botulinum toxin 주사가 1차 치료; 미세혈관감압술 고려; 경구약은 효과가 제한적</td></tr></tbody></table>
 
 ## <mark style="color:green;">Management</mark>
-
 
 * 경미하고 생활 불편이 없으면 증상 경과를 관찰할 수 있으나, 지속·확산하거나 눈이 강제로 감기면 전문 진료를 권고
 * botulinum toxin 주사 : 1차 증상 치료법으로 선택
@@ -691,7 +690,7 @@ flowchart TD
 * \[J Neurol 2026] [Jesuthasan A, et al. Orthostatic tremor and its subtypes: a single centre cohort of 74 patients. J Neurol. 2026;273(2):100.](https://doi.org/10.1007/s00415-026-13625-3) - 기립 떨림 하위 유형·치료 반응; 단일기관 코호트의 적용 한계
 * [Elias WJ, et al. A Randomized Trial of Focused Ultrasound Thalamotomy for Essential Tremor. N Engl J Med. 2016;375(8):730-739.](https://doi.org/10.1056/NEJMoa1600159) - 약물 불응성 본태성 떨림에서 일측 집속초음파 시상절개술의 효과·이상반응; 양측 시술에 일괄 적용하지 않음
 * \[JAMA Neurol 2024] [Kaplitt MG, et al. Safety and Efficacy of Staged, Bilateral Focused Ultrasound Thalamotomy in Essential Tremor: An Open-Label Clinical Trial. JAMA Neurol. 2024;81(9):939-946.](https://doi.org/10.1001/jamaneurol.2024.2295) - 선택된 환자에서 단계적 양측 집속초음파 시상절개술의 효과·안전성; 공개 단일군 연구의 적용 한계
-* <mark style="background-color:red;">[Alty J, et al. How to use pen and paper tasks to aid tremor diagnosis in the clinic. Pract Neurol. 2017;17(6):456-463.](https://doi.org/10.1136/practneurol-2017-001719) - 나선·직선 그리기와 글쓰기 과제를 이용한 떨림 감별; Figure 4 재수록</mark>
+* [Alty J, et al. How to use pen and paper tasks to aid tremor diagnosis in the clinic. Pract Neurol. 2017;17(6):456-463.](https://doi.org/10.1136/practneurol-2017-001719) - 나선·직선 그리기와 글쓰기 과제를 이용한 떨림 감별; Figure 4 재수록
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
