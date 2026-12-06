@@ -545,7 +545,7 @@ carbidopa/levodopa 치료 시작 전과 치료 중 주기적으로, 그리고 �
 ### <mark style="color:orange;">수술적 치료</mark>
 
 * Deep brain stimulation (DBS)
-  * 최적 약물요법에도 불편이 큰 운동 동요·levodopa 유발 <mark style="background-color:red;">dyskinesia</mark> 또는 약물 불응성 떨림이 있으면 전문센터 평가를 고려
+  * 최적 약물요법에도 불편이 큰 운동 동요·levodopa 유발 dyskinesia 또는 약물 불응성 떨림이 있으면 전문센터 평가를 고려
   * levodopa 반응성 운동 증상에 효과적이며, 떨림은 levodopa 불응성이어도 호전될 수 있음
   * levodopa에 반응하지 않는 서동증·보행·자세 불안정의 개선은 제한적
   * 인지·정신 상태 등을 고려하여 전문의가 대상자를 선정
@@ -690,7 +690,7 @@ carbidopa/levodopa 치료 시작 전과 치료 중 주기적으로, 그리고 �
 * [질병관리청. 국가건강정보포털: 파킨슨병.](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5809) - 산정특례·돌봄 지원 안내
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
 * 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
-* [건강보험심사평가원. 「일반원칙」 항파킨슨 약제. 고시 제2024-235호 (2024-12-01 시행).](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20241201\&mtgMtrRegSno=0002\&sno=3) - 병용 약제 수·복합제 성분 산정 등 급여 원칙; 개별 약제의 조건은 별도 확인 (확인일 <mark style="background-color:red;">2026-12-05</mark>)
+* [건강보험심사평가원. 「일반원칙」 항파킨슨 약제. 고시 제2024-235호 (2024-12-01 시행).](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20241201\&mtgMtrRegSno=0002\&sno=3) - 병용 약제 수·복합제 성분 산정 등 급여 원칙; 개별 약제의 조건은 별도 확인 (확인일 2026-12-05)
 * [U.S. Food and Drug Administration. FDA Is Requiring Warning about Vitamin B6 Deficiency and Associated Seizures for Drug Products Containing Carbidopa/Levodopa. Drug Safety Communication. March 20, 2026.](https://www.fda.gov/media/191605/download) - carbidopa/levodopa의 비타민 B6 결핍·관련 경련 경고와 모니터링; 국내 허가사항과 함께 확인
 
 ***
