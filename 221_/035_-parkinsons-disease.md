@@ -4,7 +4,7 @@
 
 * 파킨슨병(Parkinson's Disease) : 흑질 도파민 신경세포 소실을 주된 특징으로 하는, 알츠하이머병 다음으로 흔한 신경퇴행질환
 * 파킨슨증(parkinsonism) : 서동증(bradykinesia)과 '안정 시 떨림(rest tremor) 또는 경직(rigidity)' 중 1개 이상이 함께 있는 임상 증후군이며, 파킨슨병은 그 원인 중 가장 흔한 질환임
-  * 비정형 파킨슨증(진행성 핵상마비[PSP], 다계통위축증[MSA] 등) 및 이차성 파킨슨증(약물, 혈관성 등)과 구별이 중요
+  * 비정형 파킨슨증(진행성 핵상마비\[PSP], 다계통위축증\[MSA] 등) 및 이차성 파킨슨증(약물, 혈관성 등)과 구별이 중요
 * 평균 발병 연령은 약 60세이며, 연령이 증가할수록 발생률과 유병률이 증가함
 * 자세 불안정, 치매는 주로 후기에 발생
 * 질환 자체보다 낙상·폐렴·연하장애 등 합병증으로 인한 사망 위험이 증가
@@ -41,7 +41,7 @@
 
 ### <mark style="color:orange;">전구 증상</mark>
 
-* REM 수면 행동 장애<mark style="background-color:red;">(RBD)</mark> : 수면 중 소리를 지르거나 팔다리를 움직이는 행동
+* REM 수면 행동 장애(RBD) : 수면 중 소리를 지르거나 팔다리를 움직이는 행동
   * α-synucleinopathy(파킨슨병, 루이소체치매, 다계통위축증)로 전환되는 가장 강력한 예측 인자
 * 후각 소실 : 이유 없는 냄새 감각 저하
 * 변비 : 만성적인 배변 장애
@@ -75,7 +75,7 @@
   * 통증을 동반할 수 있음
 * resting tremor
   * 환자의 ＞70%에서 발생
-  * <mark style="background-color:red;">주로 4\~7 Hz</mark>
+  * 주로 4\~7 Hz
   * 원위부에서 흔함 - 주로 손(pill-rolling tremor), 드물게 다리/입술/턱/혀 떨림
   * 움직이거나 수면 시 호전
   * postural tremor 동반 가능
@@ -86,7 +86,7 @@
 
 ### <mark style="color:orange;">비-운동 증상</mark>
 
-* 자율신경 장애 : 기립성 저혈압, 급박뇨/빈뇨, 변비, <mark style="background-color:red;">발기부전</mark>
+* 자율신경 장애 : 기립성 저혈압, 급박뇨/빈뇨, 변비, 발기부전
 * 감각 장애 : 후각 상실, 통각/감각 이상(자발적 작열감, 저림, 찌르는 느낌)
 * 기분 장애 : 우울, 불안, 무관심/무욕, 의지 상실
 * 인지 기능 장애, 치매 : 집중력, 수행 능력, 언어적 기억, 공간시각화 등의 장애, 환각, 망상
@@ -103,7 +103,7 @@
 * 휴식 시 흡기성 협착음, 호흡곤란, 청색증 `성대 외전 마비(MSA)` `기도 흡인`
 * 음식·침을 전혀 삼키지 못하거나 흡인 후 발열·호흡곤란 `흡인성 폐렴`
 * 실신 또는 두부 손상을 동반한 낙상 `기립성 저혈압` `두개내출혈`
-* MAO-B 억제제 복용 중 tramadol, meperidine, dextromethorphan, 세로토닌성 약물 병용 후 고열, 초조, <mark style="background-color:red;">clonus(자발·유발·안구) 또는 반사항진</mark> `세로토닌 증후군`
+* MAO-B 억제제 복용 중 tramadol, meperidine, dextromethorphan, 세로토닌성 약물 병용 후 고열, 초조, clonus(자발·유발·안구) 또는 반사항진 `세로토닌 증후군`
 * 자살 의도·계획, 최근 자살 시도 또는 자신을 안전하게 지키기 어려운 상태
 * 환자·타인에게 위험한 급성 정신증 또는 의식 변화 `섬망` `약물 유발 정신증`
 * 소변이 전혀 나오지 않는 급성 요폐 `항콜린제 부작용`
@@ -119,8 +119,8 @@
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
 * 빠른 진행, 발병 3년 이내 반복 낙상, 5년 이내 중증 구음장애·연하장애 또는 중증 자율신경 기능 상실, 수직 핵상주시마비, 소뇌 징후, 설명되지 않는 추체로 징후 `PSP` `MSA` `피질기저증후군(CBS)`
-* 충분한 용량의 levodopa에 무반응, <mark style="background-color:red;">발병 초기부터 양측 대칭</mark> 또는 하지 우세 파킨슨증 `혈관성 파킨슨증` `정상압수두증`
-* 젊은 발병(<mark style="background-color:red;">보통 ＜40세 발병은</mark> Wilson병 선별), 비전형적 근긴장이상, 가족력 `Wilson병` `유전성 파킨슨병`
+* 충분한 용량의 levodopa에 무반응, 발병 초기부터 양측 대칭 또는 하지 우세 파킨슨증 `혈관성 파킨슨증` `정상압수두증`
+* 젊은 발병(보통 ＜40세 발병은 Wilson병 선별), 비전형적 근긴장이상, 가족력 `Wilson병` `유전성 파킨슨병`
 * [wearing-off](035_-parkinsons-disease.md#wearing-off), dyskinesia, 보행 동결, 치료 반응 불충분 `운동 합병증`
 
 ## <mark style="color:green;">진단</mark>
@@ -202,11 +202,11 @@
 ### <mark style="color:orange;">감별</mark>
 
 * 우울증 : 무표정, 고저가 없는 발성, 활동 감소; 가족력, 떨림의 특징, 다른 운동 증상으로 감별
-* Wilson병 : <mark style="background-color:red;">보통 ＜40세 발병</mark>, 다른 비정상적 움직임, Kayser-Fleischer rings, 만성 간염, 조직 내 구리 농도 증가
+* Wilson병 : 보통 ＜40세 발병, 다른 비정상적 움직임, Kayser-Fleischer rings, 만성 간염, 조직 내 구리 농도 증가
 
 <table data-search="false"><thead><tr><th>분류</th><th width="297">특징</th><th>예상 경과</th><th>Levodopa에 대한 반응</th></tr></thead><tbody><tr><td><a href="034_-tremor.md#essential-tremor"><strong>본태성 떨림</strong></a></td><td>주로 양측 상지의 동작 떨림; 머리·목소리 떨림 가능; 서동증과 경직 없음</td><td>서서히 진행</td><td>없음</td></tr><tr><td><strong>약물 유발</strong></td><td>도파민 차단제 등과 시간적 연관; 대칭적인 경우가 흔하나 비대칭도 가능</td><td>약물 중단 후 수 주~6개월 이상에 걸쳐 호전; 지속되면 잠복 PD 고려</td><td>대개 제한적</td></tr><tr><td><strong>혈관성</strong></td><td>단계적 악화, 국소 신경학적 이상, 하지 우세 보행 장애; 영상의 혈관 병변과 임상 연관성 확인</td><td>혈관 상태에 따름</td><td>대개 미약하나 일부 반응</td></tr><tr><td><strong>정상압수두증</strong></td><td>보행장애(발이 바닥에 붙은 듯한 자석 보행) + 인지 저하 + 요실금; MRI에서 뇌실 확대</td><td>배액 검사·션트로 호전 가능</td><td>대개 없음</td></tr><tr><td><strong>진행성 핵상마비(PSP)</strong></td><td>조기 반복 낙상, 몸통 경직, 수직 핵상주시마비, 전두엽 기능 이상; PSP-P 등 다양한 아형 존재 <mark style="color:$info;">[MDS 2017]</mark></td><td>빠른 진행</td><td>일부에서 초기·일시적 반응</td></tr><tr><td><strong>다계통위축증(MSA)</strong></td><td>자율신경 기능 상실, 파킨슨증 또는 소뇌증후군의 조합; 임상적 개연 MSA에서는 자율신경 기능 상실이 항상 필수는 아님 <mark style="color:$info;">[MDS 2022]</mark>; 흡기성 협착음이 특징적</td><td>빠른 진행</td><td>일부에서 초기·일시적 반응</td></tr><tr><td><strong>피질기저증후군(CBS)</strong></td><td>비대칭 경직·근긴장이상, 사지 실행증, 피질 감각 소실, 외계인 손</td><td>진행성</td><td>불량</td></tr><tr><td><strong>루이소체치매(DLB)</strong></td><td>치매가 파킨슨증보다 선행하거나 파킨슨증 발생 후 1년 이내에 나타남; 변동성 인지, 반복적 시각 환각, RBD가 핵심 특징</td><td>진행성</td><td>다양; 인지·정신 증상에는 cholinesterase 억제제 고려</td></tr></tbody></table>
 
-<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Höglinger GU, et al. Mov Disord 2017;</mark></em> <br><em><mark style="color:$info;">Wenning GK, et al. Mov Disord 2022; McKeith IG, et al. Neurology 2017)</mark></em></p>
+<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Höglinger GU, et al. Mov Disord 2017;</mark></em><br><em><mark style="color:$info;">Wenning GK, et al. Mov Disord 2022; McKeith IG, et al. Neurology 2017)</mark></em></p>
 
 #### <mark style="color:$primary;">약물 유발 파킨슨증</mark>
 
@@ -421,8 +421,8 @@ carbidopa/levodopa 치료 시작 전과 치료 중 주기적으로, 그리고 �
   * rasagiline : 항우울제 병용을 피함; 중단 후 최소 14일 뒤 항우울제 시작, fluoxetine 중단 후에는 최소 5주 뒤 rasagiline 시작
 * selegiline : 5 ㎎ qd\~bid, 최대 총 10 ㎎/d(아침·점심) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">마오비</mark>](https://health.kr/drug/A11ABBBBB0041)<mark style="color:blue;">]</mark>
   * 저녁 복용 시 불면 유발 가능
-* rasagiline : 초기 단독요법 또는 도파민 작용제 보조요법은 [<mark style="background-color:red;"><mark style="color:blue;">1 ㎎</mark></mark>](https://www.health.kr/drug/2013091600006) qd <mark style="color:blue;">\[아질렉트]</mark>
-  * 운동 동요가 있는 환자의 levodopa 보조요법은 [<mark style="background-color:red;"><mark style="color:blue;">0.5 ㎎</mark></mark>](https://health.kr/drug/2018090400002) qd로 시작하여 필요시 1 ㎎ qd
+* rasagiline : 초기 단독요법 또는 도파민 작용제 보조요법은 [<mark style="color:blue;">1 ㎎</mark>](https://www.health.kr/drug/2013091600006) qd <mark style="color:blue;">\[아질렉트]</mark>
+  * 운동 동요가 있는 환자의 levodopa 보조요법은 [<mark style="color:blue;">0.5 ㎎</mark>](https://health.kr/drug/2018090400002) qd로 시작하여 필요시 1 ㎎ qd
   * 금기 : 중등증·중증 간장애; 경증 간장애는 주의(중등증으로 진행하면 중단)
 * safinamide : 시작 50 ㎎ qd; 최대 100 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에퀴피나</mark>](https://www.health.kr/drug/2020062500008)<mark style="color:blue;">]</mark>
   * 운동 동요가 있는 환자에서 levodopa 보조제로 사용
@@ -444,7 +444,7 @@ carbidopa/levodopa 치료 시작 전과 치료 중 주기적으로, 그리고 �
 * opicapone : 50 ㎎ qd(취침 전, levodopa/DDCI와 최소 1시간 간격; 투여 전 1시간부터 투여 후 1시간까지 공복 유지) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">온젠티스</mark>](https://health.kr/drug/2019112700012)<mark style="color:blue;">]</mark>
   * 1일 1회 복용으로 편의성 우수
   * 금기 : 크롬친화세포종 등 카테콜아민 분비 종양, 신경이완제 악성증후군·비외상성 횡문근융해증 병력, 파킨슨병 치료제 외 MAO 억제제 병용
-  * <mark style="background-color:red;">중등증</mark> 간장애(Child-Pugh B)는 용량 조절이 필요할 수 있고, 중증 간장애(Child-Pugh C)에서는 권장되지 않음
+  * 중등증 간장애(Child-Pugh B)는 용량 조절이 필요할 수 있고, 중증 간장애(Child-Pugh C)에서는 권장되지 않음
 
 #### <mark style="color:$primary;">Amantadine</mark>
 
@@ -473,7 +473,7 @@ carbidopa/levodopa 치료 시작 전과 치료 중 주기적으로, 그리고 �
 
 ### <mark style="color:orange;">운동 합병증</mark>
 
-* <a id="wearing-off"></a>wearing-off : 다음 복용 전 약 효과가 떨어지면서 운동 증상이 다시 악화되는 현상
+* wearing-off : 다음 복용 전 약 효과가 떨어지면서 운동 증상이 다시 악화되는 현상
   * levodopa 장기 사용 후 점차 발생
   * 불안, 발한, 통증, 기분 저하, 급박뇨 등 비운동 OFF 증상이 운동 증상 악화에 앞서 나타나거나 동반될 수 있음
 * dyskinesia : 주로 levodopa 혈중 농도가 최고조일 때 발생하는 불수의적 이상 운동(몸이 흔들리거나 뒤틀리는 움직임)
@@ -519,7 +519,7 @@ carbidopa/levodopa 치료 시작 전과 치료 중 주기적으로, 그리고 �
   * 발생 시 도파민 작용제 감량·중단(DAWS 주의)이 1차 대응
 * [치매](033_-dementia.md) : 파킨슨증 발생 후 1년을 초과하여 치매가 나타나면 파킨슨병 치매(PDD)를 우선 고려
   * rivastigmine : 근거가 가장 확립되어 있으며 경증\~중등도 파킨슨병 관련 치매에 허가
-    * [<mark style="background-color:red;"><mark style="color:blue;">1.5 ㎎</mark></mark>](https://health.kr/drug/A11ABBBBB1422) bid 식사와 함께 시작, 최소 4주 간격으로 증량, 최대 [<mark style="color:blue;">6 ㎎</mark>](https://health.kr/drug/A11ABBBBB1425) bid <mark style="color:blue;">\[엑셀론 캡슐]</mark>
+    * [<mark style="color:blue;">1.5 ㎎</mark>](https://health.kr/drug/A11ABBBBB1422) bid 식사와 함께 시작, 최소 4주 간격으로 증량, 최대 [<mark style="color:blue;">6 ㎎</mark>](https://health.kr/drug/A11ABBBBB1425) bid <mark style="color:blue;">\[엑셀론 캡슐]</mark>
     * 금기 : 중증 간장애
     * 떨림 악화가 흔하므로 운동 증상을 모니터링; 3일 이상 중단 후에는 최저 용량부터 다시 적정
   * donepezil 고려 가능(허가 외 사용)
