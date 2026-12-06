@@ -32,10 +32,10 @@
 
 ## <mark style="color:green;">임상 양상</mark>
 
-* <mark style="background-color:red;">"손이 떨린다", "글씨가 흔들린다", "컵·숟가락을 들면 쏟는다", "목소리가 떨린다", "서 있으면 다리가 후들거린다" 등으로 호소</mark>
-* <mark style="background-color:red;">떨림 자체보다 식사·글쓰기·단추 채우기 등 일상 기능의 어려움이나 남의 시선에 대한 불편 때문에 진료를 받는 경우가 많음</mark>
-* <mark style="background-color:red;">긴장·피로·카페인으로 심해지고 수면 중에는 대개 사라짐</mark>
-* <mark style="background-color:red;">떨림이 나타나는 상황(안정 시, 자세 유지 시, 움직일 때, 서 있을 때)에 따라 원인 증후군이 달라짐</mark> (☞ 위 「근육 운동과 관련한 분류」)
+* "손이 떨린다", "글씨가 흔들린다", "컵·숟가락을 들면 쏟는다", "목소리가 떨린다", "서 있으면 다리가 후들거린다" 등으로 호소
+* 떨림 자체보다 식사·글쓰기·단추 채우기 등 일상 기능의 어려움이나 남의 시선에 대한 불편 때문에 진료를 받는 경우가 많음
+* 긴장·피로·카페인으로 심해지고 수면 중에는 대개 사라짐
+* 떨림이 나타나는 상황(안정 시, 자세 유지 시, 움직일 때, 서 있을 때)에 따라 원인 증후군이 달라짐 (☞ 위 「근육 운동과 관련한 분류」)
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
@@ -66,7 +66,7 @@
 
 ### <mark style="color:orange;">본태성 떨림 (Essential tremor)</mark>
 
-☞ 아래 '[본태성 떨림](034_-tremor.md#essential-tremor)' 참조
+☞ 아래 '[본태성 떨림](034_-tremor.md#essential-tremor)'
 
 ### <mark style="color:orange;">생리적 떨림 (Physiologic tremor)</mark>
 
@@ -84,7 +84,7 @@
   * 약물 : β₂-작용제, SSRI, lithium, valproate 등 (약물 유발 떨림과 일부 중복)
   * 기타 : 카페인, 니코틴, 수면 부족, 피로, 발열
 * 진단 : 새로 발생했거나 원인 불명인 떨림은 TSH와 약물력을 확인하고, 임상 상황에 따라 혈당·전해질 등을 추가
-* 치료 : 원인을 교정하면 대개 호전됨; 상황성 떨림의 약물 투여는 아래 Management의 「강화 생리적 떨림」 참조
+* 치료 : 원인을 교정하면 대개 호전됨. 아래 Management「강화 생리적 떨림」
 
 ### <mark style="color:orange;">약물 유발 떨림 (Drug-induced tremor)</mark>
 
@@ -94,9 +94,9 @@
 * 진단 : 처방약·일반약·보충제와 독성물질 노출력을 검토
 * 치료 : 가능하면 원인 약물을 감량·교체
 
-### <mark style="color:orange;background-color:red;">파킨슨성 떨림 (Parkinsonian tremor)</mark>
+### <mark style="color:orange;">파킨슨성 떨림 (Parkinsonian tremor)</mark>
 
-* <mark style="background-color:red;">양상 : 주로 한쪽에서 시작하는 4\~6 Hz의 안정 떨림으로, pill-rolling 양상을 보일 수 있음; 서동·경직 등 동반 징후를 평가</mark>
+* 양상 : 주로 한쪽에서 시작하는 4\~6 Hz의 안정 떨림으로, pill-rolling 양상을 보일 수 있음; 서동·경직 등 동반 징후를 평가
 * 원인 : 파킨슨병(흑질 도파민 신경세포 소실); 약물 유발 파킨슨증 등 다른 파킨슨증에서도 비슷한 떨림이 나타남
 * 진단 : 자세 유지 시 수 초 후 다시 나타나는 재출현 떨림이 단서
 * 치료 : 파킨슨병 치료 (☞ [파킨슨병](035_-parkinsons-disease.md))
@@ -109,7 +109,7 @@
 * 진단
   * null point(떨림이 사라지는 자세)와 sensory trick(특정 부위를 만지면 호전)이 단서
   * 머리의 단독 떨림은 본태성 떨림보다 근긴장이상 떨림을 먼저 고려
-* <mark style="background-color:red;">치료 : 신경과 의뢰; 침범 부위·기능장애에 따라 botulinum toxin A 주사 등 치료를 선택</mark>
+* 치료 : 신경과 의뢰; 침범 부위·기능장애에 따라 botulinum toxin A 주사 등 치료를 선택
 
 ### <mark style="color:orange;">소뇌 떨림 (Cerebellar tremor)</mark>
 
@@ -118,27 +118,27 @@
 * 진단 : 측정이상·실조·구음장애·안진 등 소뇌 징후가 동반됨; 급성 또는 국소 병변이 의심되면 뇌 MRI
 * 치료 : 원인 치료 및 신경과 의뢰
 
-### <mark style="color:orange;background-color:red;">Holmes tremor</mark>
+### <mark style="color:orange;">Holmes tremor</mark>
 
-* <mark style="background-color:red;">양상 : 안정·자세·의도 떨림이 함께 나타나는 불규칙한 저주파(주로 5 Hz 미만) 떨림</mark>
-* <mark style="background-color:red;">원인 : 뇌졸중(출혈·경색), 외상, 종양 등에 의한 중뇌·시상·소뇌 경로 병변; 병변 후 수 주\~수개월 지나 발생할 수 있음</mark>
-* <mark style="background-color:red;">진단 : 병변 부위 확인을 위해 뇌 MRI</mark>
-* <mark style="background-color:red;">치료 : 신경과 의뢰; 일부 환자는 levodopa에 반응하며, 불응 시 DBS 등 시술을 고려</mark>
+* 양상 : 안정·자세·의도 떨림이 함께 나타나는 불규칙한 저주파(주로 5 Hz 미만) 떨림
+* 원인 : 뇌졸중(출혈·경색), 외상, 종양 등에 의한 중뇌·시상·소뇌 경로 병변; 병변 후 수 주\~수개월 지나 발생할 수 있음
+* 진단 : 병변 부위 확인을 위해 뇌 MRI
+* 치료 : 신경과 의뢰; 일부 환자는 levodopa에 반응하며, 불응 시 DBS 등 시술을 고려
 
 ### <mark style="color:orange;">기립 떨림 (Orthostatic tremor)</mark>
 
-* <mark style="background-color:red;">양상 : 주로 서 있을 때 다리·몸통에 발생하고 앉거나 걸으면 대개 호전; 환자는 떨림보다 '불안정감', '넘어질 것 같음'으로 호소</mark>
+* 양상 : 주로 서 있을 때 다리·몸통에 발생하고 앉거나 걸으면 대개 호전; 환자는 떨림보다 '불안정감', '넘어질 것 같음'으로 호소
   * 아형 : 일차성 기립 떨림(단독 13\~18 Hz), OT-plus(추가 신경학적 소견 동반), pseudo-OT(13 Hz 미만)
 * 원인 : 일차성은 원인 불명; OT-plus는 파킨슨증·소뇌 실조 등 다른 신경 질환에 동반
 * 진단
   * 청진 시 허벅지·종아리 근육에서 "헬리콥터(helicopter sign)" 소리가 단서
   * 표면근전도로 주파수·근육 간 동기성 및 방전 양상을 확인; 필요시 accelerometry로 주파수 평가를 보조
   * 저주파 기립 떨림(pseudo-OT)·orthostatic myoclonus와의 감별을 위해 신경과 의뢰
-* 치료 : ☞ <mark style="background-color:red;">Management 「기립 떨림」</mark>
+* 치료 : ☞ Management 「기립 떨림」
 
 ### <mark style="color:orange;">기능성 떨림 (Functional tremor)</mark>
 
-* <mark style="background-color:red;">양상 : 갑작스럽게 발생하여 발병 초기부터 증상이 심하게 나타나고, 자발적 관해·재발이 흔함</mark>
+* 양상 : 갑작스럽게 발생하여 발병 초기부터 증상이 심하게 나타나고, 자발적 관해·재발이 흔함
   * 불안·우울, 외상 또는 스트레스가 동반될 수 있으나 진단에 필수적이지 않고, 기질성 신경계 질환과 공존할 수 있음
 * 원인 : 구조적 병변이 아닌 뇌의 운동 조절 기능 이상으로, 기능성 신경학적 장애(Functional Neurological Disorder)의 한 표현형
 * 진단 : 진찰에서 확인되는 특징적 양성 징후의 조합으로 진단
@@ -154,7 +154,7 @@
 ### <mark style="color:orange;">떨림 유사 증상과 관련 질환</mark>
 
 * myoclonus, asterixis, clonus, fasciculation, myokymia 및 반얼굴연축은 환자가 "떨림"으로 표현할 수 있으나 진정한 리드미컬한 떨림과 구별해야 함
-* <mark style="background-color:red;">말초신경병증성 떨림 : 주로 자세·운동 떨림이며 IgM 단클론감마병증 관련 탈수초성 신경병증, CIDP 등에서 나타남; 감각 저하·근력 저하·반사 이상 및 균형장애 등 신경병증 소견을 함께 평가</mark>
+* 말초신경병증성 떨림 : 주로 자세·운동 떨림이며 IgM 단클론감마병증 관련 탈수초성 신경병증, CIDP 등에서 나타남; 감각 저하·근력 저하·반사 이상 및 균형장애 등 신경병증 소견을 함께 평가
 * 한쪽 눈둘레에서 시작해 같은 쪽 뺨·입가로 퍼지는 반복 경련은 반얼굴연축을 의심 (☞ 아래 '[반얼굴연축](034_-tremor.md#hemifacial-spasm)' 참조)
 
 ## <mark style="color:green;">진단</mark>
@@ -166,7 +166,7 @@
   * <mark style="background-color:red;">떨림 관찰 : 안정 시, 양팔을 앞으로 뻗은 자세, wing-beating 자세, 손가락-코 검사</mark>
   * <mark style="background-color:red;">기능 과제 : 글쓰기, Archimedes spiral, 컵에 물 따르기; 가능하면 진폭과 기능장애를 기록</mark>
   * <mark style="background-color:red;">동반 징후 : 서동·경직·보행·자세반사, 소뇌기능, 근긴장이상 자세와 null point·sensory trick</mark>
-  * <mark style="background-color:red;">기능성 떨림이 의심되면 양성 징후를 확인</mark> (☞ 위 「기능성 떨림」)
+  * <mark style="background-color:red;">기능성 떨림이 의심되면 양성 징후를 확인</mark> (☞ 위「기능성 떨림」)
 
 ### <mark style="color:orange;">감별</mark>
 
@@ -175,7 +175,7 @@
 * 보행 장애 → 파킨슨병, 소뇌 떨림
 * 불규칙, 경련성 떨림 → 근긴장이상 떨림(dystonic tremor)
 * 두부 떨림, 두부 위치 이상(head tilting or turning) → 근긴장이상 떨림
-* <mark style="background-color:red;">주로 서 있을 때 다리가 후들거리며</mark> '불안정감', '넘어질 것 같음'으로 호소 → 기립 떨림(orthostatic tremor) 고려 <mark style="background-color:red;">(위 「기립 떨림」 참조)</mark>
+* <mark style="background-color:red;">주로 서 있을 때 다리가 후들거리며</mark> '불안정감', '넘어질 것 같음'으로 호소 → 기립 떨림(orthostatic tremor) 고려 <mark style="background-color:red;">(</mark>☞ <mark style="background-color:red;">위「기립 떨림」)</mark>
 * 갑작스럽거나 빠른 시작 → 기능성 떨림, 약물·독성·대사성 떨림을 우선 감별하되 동반 신경학적 징후가 있으면 급성 구조 병변 평가
 * 최근 약물 치료 후 떨림 시작 또는 악화 → 약물 유발 또는 독성 떨림
 
