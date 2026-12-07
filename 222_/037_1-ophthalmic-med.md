@@ -7,7 +7,7 @@
 * 질환별 진단·치료는 각 질환 챕터 참고
 
 {% hint style="info" %}
-이하의 용법은 대표적인 제품별 허가 용법임. 동일 성분이라도 농도·제형·연령에 따라 달라질 수 있으며, 처방 전 해당 제품의 최신 허가사항 확인이 필요할 수 있음&#x20;
+이하의 용법은 대표적인 제품별 허가 용법임. 동일 성분이라도 농도·제형·연령에 따라 달라질 수 있으며, 처방 전 해당 제품의 최신 허가사항 확인이 필요할 수 있음
 {% endhint %}
 
 ### <mark style="color:orange;">일반적인 안약 사용법</mark>
@@ -44,7 +44,7 @@
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 {% hint style="info" %}
-아래 소견이 있으면 점안제 처방으로 의뢰를 지연하지 않음. 특히 corticosteroid·국소 NSAID·국소 마취제를 경험적으로 처방하기 전에 각막 병변 유무와 감염 가능성을 먼저 평가해야 함. \
+아래 소견이 있으면 점안제 처방으로 의뢰를 지연하지 않음. 특히 corticosteroid·국소 NSAID·국소 마취제를 경험적으로 처방하기 전에 각막 병변 유무와 감염 가능성을 먼저 평가해야 함.\
 약물 사용 중 나타나는 위험 신호도 함께 확인하고, 항균제 점안 중 악화하면 기간에 관계없이 신속히 재평가함.
 {% endhint %}
 
@@ -117,7 +117,7 @@
 국소 NSAID는 각막염, 상피결손, 각막 얇아짐·미란·궤양·융해·천공을 일으킬 수 있음. 원인 불명의 통증성 충혈이나 감염성 각막염 의심 시 경험적으로 사용하지 않음. 확진된 단순 각막 찰과상에서는 일부 국소 NSAID를 짧게 보조적으로 고려할 수 있으나 약제별 근거와 허가 여부를 확인함. 투여 중 상피 결손이 새로 생기거나 확대되면, 또는 치유 지연·침윤이 나타나면 중단하고 안과 평가함. corticosteroid 점안제와 병용하면 각막 치유 지연 위험이 커짐.
 {% endhint %}
 
-<table><thead><tr><th width="218">성분 [상품명]</th><th>주요 허가 영역</th><th>비고</th></tr></thead><tbody><tr><td>ketorolac tromethamine 0.5% <a href="https://health.kr/drug/A11AKP08E0010"><mark style="color:blue;">키톨락</mark></a></td><td>알레르기 결막염 소양증 등</td><td>제품별 허가사항과 용법을 확인</td></tr><tr><td>ketorolac tromethamine 0.45% <a href="https://health.kr/drug/2011040600005"><mark style="color:blue;">아큐베일</mark></a></td><td>백내장 수술 후 염증</td><td>수술 1일 전부터 수술일 및 수술 후 2주까지 1방울 bid. 0.5% 제제와 구분</td></tr><tr><td>pranoprofen 0.1%</td><td>외안부·전안부 염증</td><td>각막 병변 배제 후 제품별 허가 용법에 따라 단기간 사용; 현재 공급 가능한 품목 확인</td></tr><tr><td>bromfenac 0.1% <a href="https://health.kr/drug/2015102100001"><mark style="color:blue;">브로낙</mark></a></td><td>수술 후 또는 외안부·전안부 염증</td><td>1방울 bid. 안과 진단 후 단기간 사용. 각막 찰과상 진통 목적은 허가 외 사용이며 직접 근거 제한적.<br>금기 : 이 약 성분 과민증, aspirin 또는 다른 COX 억제제 투여 후 천식·가려움·급성 비염 병력, <mark style="background-color:red;">임부(임신 6개월 이후)</mark></td></tr><tr><td>nepafenac 0.1% (국외 제제)</td><td>백내장 수술 후 통증·염증</td><td>미국 허가 용법 : 수술 1일 전부터 수술일 및 수술 후 첫 2주까지 1방울 tid(현탁액이므로 흔들어 사용). 처방 전 유효 허가·공급 품목 확인</td></tr><tr><td>diclofenac 0.1%</td><td>수술 후 또는 허가된 외안부·전안부 염증</td><td>안과 진단 후 단기간 사용</td></tr></tbody></table>
+<table><thead><tr><th width="218">성분 [상품명]</th><th>주요 허가 영역</th><th>비고</th></tr></thead><tbody><tr><td>ketorolac tromethamine 0.5% <a href="https://health.kr/drug/A11AKP08E0010"><mark style="color:blue;">키톨락</mark></a></td><td>알레르기 결막염 소양증 등</td><td>제품별 허가사항과 용법을 확인</td></tr><tr><td>ketorolac tromethamine 0.45% <a href="https://health.kr/drug/2011040600005"><mark style="color:blue;">아큐베일</mark></a></td><td>백내장 수술 후 염증</td><td>수술 1일 전부터 수술일 및 수술 후 2주까지 1방울 bid. 0.5% 제제와 구분</td></tr><tr><td>pranoprofen 0.1%</td><td>외안부·전안부 염증</td><td>각막 병변 배제 후 제품별 허가 용법에 따라 단기간 사용; 현재 공급 가능한 품목 확인</td></tr><tr><td>bromfenac 0.1% <a href="https://health.kr/drug/2015102100001"><mark style="color:blue;">브로낙</mark></a></td><td>수술 후 또는 외안부·전안부 염증</td><td>1방울 bid. 안과 진단 후 단기간 사용. 각막 찰과상 진통 목적은 허가 외 사용이며 직접 근거 제한적.<br>금기 : 이 약 성분 과민증, aspirin 또는 다른 COX 억제제 투여 후 천식·가려움·급성 비염 병력, 임부(임신 6개월 이후)</td></tr><tr><td>nepafenac 0.1% (국외 제제)</td><td>백내장 수술 후 통증·염증</td><td>미국 허가 용법 : 수술 1일 전부터 수술일 및 수술 후 첫 2주까지 1방울 tid(현탁액이므로 흔들어 사용). 처방 전 유효 허가·공급 품목 확인</td></tr><tr><td>diclofenac 0.1%</td><td>수술 후 또는 허가된 외안부·전안부 염증</td><td>안과 진단 후 단기간 사용</td></tr></tbody></table>
 
 * 국소 NSAID는 바이러스 결막염·각막찰과상의 일반 치료제가 아님
 * 브로낙 금기·용법 확인 : [식약처 허가정보](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201507252)
@@ -155,7 +155,7 @@
 * 성분·용법 확인 : [퀴노비드 식약처 허가정보](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199402221), [오큐라신 식약처 허가정보](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199504341)
 
 {% hint style="warning" %}
-**공급 상태 (<mark style="background-color:red;">2026년 12월</mark> 확인)**\
+**공급 상태 (**<mark style="background-color:red;">**2026년 12월**</mark>**&#x20;확인)**\
 허가·급여목록 등재와 실제 공급 여부는 다르므로 처방 전 제조사·약국의 최신 공급 상태를 확인함.\
 • [오큐프록스안연고 5 g](https://health.kr/drug/2018031900027)은 생산 중단, [타리비드안연고](https://health.kr/drug/A11AKP08G2665)는 <mark style="background-color:red;">2026년 11월 공급이 종료되어 더 이상 공급되지 않음</mark> [공급 안내](https://dailypharm.com/user/news/341348). [오큐프록스 3.5 g](https://health.kr/drug/A11ABBBBB0308)의 현재 지속 공급 여부는 확인되지 않아 공급 가능한 대체 포장으로 전제하지 않음\
 • 퀴노비드안연고의 <mark style="background-color:red;">허가 포장</mark>은 5 g이며, 2026년 7월 병원 입고가 확인됨 [입고 안내](https://www.fatima.or.kr/main/contents.do?a_num=88924595\&b_num=3515\&proc_type=view). 입고 이력만으로 현재 재고를 보장할 수 없으므로 처방 전 공급 여부 확인\
@@ -182,7 +182,7 @@
   * 녹내장 과거력·가족력, 고도근시, 당뇨병, 소아는 안압 상승 위험에 특히 주의
 * loteprednol과 fluorometholone도 dexamethasone, prednisolone acetate보다 안압 상승 위험이 상대적으로 낮을 뿐 위험이 없는 것은 아님
 
-<table><thead><tr><th width="300">분류·대표 성분</th><th>안전한 사용 원칙</th></tr></thead><tbody><tr><td>fluorometholone 0.1% <a href="https://health.kr/drug/A11ABBBBB0296"><mark style="color:blue;">오큐메토론</mark></a><br>loteprednol etabonate <a href="https://health.kr/drug/2016072500005"><mark style="color:blue;">로테프로</mark></a></td><td>안과 진단 후 제품별 적응증·금기에 맞추어 제한적으로 사용. 오큐메토론은 만성 눈꺼풀염에 금기; 눈꺼풀염에 일률적으로 적용하지 않음</td></tr><tr><td>prednisolone acetate 1% <a href="https://health.kr/drug/A11ABBBBB0520"><mark style="color:blue;">프레드포르테</mark></a><br>dexamethasone 0.1% <a href="https://health.kr/drug/A11ABBBBB0575"><mark style="color:blue;">맥시덱스</mark></a></td><td>강한 항염 효과가 필요한 전안부 염증에 사용. 안압·감염 모니터링 필수</td></tr><tr><td>tobramycin/dexamethasone <a href="https://health.kr/drug/A11ABBBBB0731"><mark style="color:blue;">토브라덱스</mark></a><br>polymyxin-B/neomycin/dexamethasone <a href="https://health.kr/drug/A11A0500A0178"><mark style="color:blue;">포러스</mark></a></td><td>감염 위험이 있는 corticosteroid 반응성 염증에서 전문의 판단으로 사용. 단순 결막염의 1차 약제로 쓰지 않음</td></tr></tbody></table>
+<table><thead><tr><th width="329">분류·대표 성분</th><th>안전한 사용 원칙</th></tr></thead><tbody><tr><td>fluorometholone 0.1% <a href="https://health.kr/drug/A11ABBBBB0296"><mark style="color:blue;">오큐메토론</mark></a><br>loteprednol etabonate <a href="https://health.kr/drug/2016072500005"><mark style="color:blue;">로테프로</mark></a></td><td>안과 진단 후 제품별 적응증·금기에 맞추어 제한적으로 사용. 오큐메토론은 만성 눈꺼풀염에 금기; 눈꺼풀염에 일률적으로 적용하지 않음</td></tr><tr><td>prednisolone acetate 1% <a href="https://health.kr/drug/A11ABBBBB0520"><mark style="color:blue;">프레드포르테</mark></a><br>dexamethasone 0.1% <a href="https://health.kr/drug/A11ABBBBB0575"><mark style="color:blue;">맥시덱스</mark></a></td><td>강한 항염 효과가 필요한 전안부 염증에 사용. 안압·감염 모니터링 필수</td></tr><tr><td>tobramycin/dexamethasone <a href="https://health.kr/drug/A11ABBBBB0731"><mark style="color:blue;">토브라덱스</mark></a><br>polymyxin-B/neomycin/dexamethasone <a href="https://health.kr/drug/A11A0500A0178"><mark style="color:blue;">포러스</mark></a></td><td>감염 위험이 있는 corticosteroid 반응성 염증에서 전문의 판단으로 사용. 단순 결막염의 1차 약제로 쓰지 않음</td></tr></tbody></table>
 
 ## <mark style="color:green;">항바이러스 안과 약제</mark>
 
@@ -246,10 +246,10 @@ MGD·안구주사·만성 눈꺼풀염에 대한 경구 tetracycline계·azithro
 
 {% hint style="danger" %}
 국소 마취 점안제는 반복 사용하면 각막 상피 치유가 지연되고 각막 궤양·융해·천공(국소마취제 각막병증)이 생길 수 있음. 일차진료에서는 진찰·처치에 사용하고, 가정에서 통증 조절용으로 반복 사용하도록 일률적으로 처방하지 않음.\
-<mark style="background-color:red;">가정에서의 통증 조절용 사용에 관하여, ACEP는 엄격히 선별된 성인의 단순 각막찰과상에 한해 24시간분 제한 공급을 제안함</mark> <mark style="color:$info;">\[Ann Emerg Med 2024]</mark>. <mark style="background-color:red;">소아·청소년에서는 근거 부족으로 이러한 가정용 사용을 피하도록 권고함. 자세한 조건과 근거 한계는</mark> [눈 충혈](037_-red-eye.md) 참조.
+가정에서의 통증 조절용 사용에 관하여, ACEP는 엄격히 선별된 성인의 단순 각막찰과상에 한해 24시간분 제한 공급을 제안함 <mark style="color:$info;">\[Ann Emerg Med 2024]</mark>. 소아·청소년에서는 근거 부족으로 이러한 가정용 사용을 피하도록 권고함. 자세한 조건과 근거 한계는 [눈 충혈](037_-red-eye.md) 참조.
 {% endhint %}
 
-* proparacaine 0.5% [<mark style="color:blue;">알카인</mark>](https://health.kr/drug/A11ABBBBB0579) 등 : 안압 측정, 이물 제거, 형광염색 검사 시 사용. <mark style="background-color:red;">소아에서도 제품별 금기·주의사항(미숙아 금기 등)을 확인</mark>
+* proparacaine 0.5% [<mark style="color:blue;">알카인</mark>](https://health.kr/drug/A11ABBBBB0579) 등 : 안압 측정, 이물 제거, 형광염색 검사 시 사용. 소아에서도 제품별 금기·주의사항(미숙아 금기 등)을 확인
 * 점안 후 통증이 소실되면 각막 기원 통증을 지지하는 진단적 단서가 됨
 * 점안 후 수십 분간 눈을 비비지 않도록 설명
 
