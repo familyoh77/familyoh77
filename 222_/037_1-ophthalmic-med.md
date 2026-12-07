@@ -155,10 +155,10 @@
 * 성분·용법 확인 : [퀴노비드 식약처 허가정보](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199402221), [오큐라신 식약처 허가정보](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199504341)
 
 {% hint style="warning" %}
-**공급 상태 (**<mark style="background-color:red;">**2026년 12월**</mark>**&#x20;확인)**\
+**공급 상태 (2026년 12월 확인)**\
 허가·급여목록 등재와 실제 공급 여부는 다르므로 처방 전 제조사·약국의 최신 공급 상태를 확인함.\
-• [오큐프록스안연고 5 g](https://health.kr/drug/2018031900027)은 생산 중단, [타리비드안연고](https://health.kr/drug/A11AKP08G2665)는 <mark style="background-color:red;">2026년 11월 공급이 종료되어 더 이상 공급되지 않음</mark> [공급 안내](https://dailypharm.com/user/news/341348). [오큐프록스 3.5 g](https://health.kr/drug/A11ABBBBB0308)의 현재 지속 공급 여부는 확인되지 않아 공급 가능한 대체 포장으로 전제하지 않음\
-• 퀴노비드안연고의 <mark style="background-color:red;">허가 포장</mark>은 5 g이며, 2026년 7월 병원 입고가 확인됨 [입고 안내](https://www.fatima.or.kr/main/contents.do?a_num=88924595\&b_num=3515\&proc_type=view). 입고 이력만으로 현재 재고를 보장할 수 없으므로 처방 전 공급 여부 확인\
+• [오큐프록스안연고 5 g](https://health.kr/drug/2018031900027)은 생산 중단, [타리비드안연고](https://health.kr/drug/A11AKP08G2665)는 2026년 11월 공급이 종료되어 더 이상 공급되지 않음 [공급 안내](https://dailypharm.com/user/news/341348). [오큐프록스 3.5 g](https://health.kr/drug/A11ABBBBB0308)의 현재 지속 공급 여부는 확인되지 않아 공급 가능한 대체 포장으로 전제하지 않음\
+• 퀴노비드안연고의 허가 포장은 5 g이며, 2026년 7월 병원 입고가 확인됨 [입고 안내](https://www.fatima.or.kr/main/contents.do?a_num=88924595\&b_num=3515\&proc_type=view). 입고 이력만으로 현재 재고를 보장할 수 없으므로 처방 전 공급 여부 확인\
 • [토라신안연고](https://health.kr/drug/2016100700004)는 공급 중단이 보고되었으며, 오큐라신을 포함한 동일 성분 안연고도 현재 공급 여부를 별도로 확인해야 함 [공급 안내](https://dailypharm.com/user/news/341248)\
 • [테라마이신안연고](https://health.kr/drug/A11AGGGGA5796)는 식약처 품목정보상 취소/취하 구분이 유효기간만료, 일자가 2025-10-01로 표시되어 현재 유효한 허가 품목으로 전제하지 않음 [식약처 품목정보](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200008819)
 {% endhint %}
