@@ -205,12 +205,12 @@ flowchart TD
 
 #### <mark style="color:$primary;">국소 항염증 치료</mark>
 
-* clobetasol propionate 0.05% 연고를 병변 위치에 따라 근위 손발톱주름 또는 hyponychium에 얇게 qd <mark style="color:blue;">\[도모호론연고]</mark>
+* clobetasol propionate 0.05% 연고를 병변 위치에 따라 근위 손발톱주름 또는 hyponychium에 얇게 qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">도모호론연고</mark>](https://www.health.kr/drug/A11A1110B0118)<mark style="color:blue;">]</mark>
   * 허가 용법은 1일 1\~2회이나 위 예시는 qd 요법임. **2주 이상의 연속 치료 및 주 50 g 이상 사용을 하지 않으며**, 1\~2주 내 반응·피부 위축 등을 재평가함. 감염성 피부병변·24개월 미만 영아에는 금기임 <mark style="color:$info;">[식약처 clobetasol 허가사항]</mark>
-* tacrolimus 0.1% 연고는 손발톱바닥 또는 손발톱바탕질 건선의 대안으로 고려할 수 있음(적응증 외 사용, 근거 제한적) <mark style="color:blue;">\[프로토픽]</mark>
+* tacrolimus 0.1% 연고는 손발톱바닥 또는 손발톱바탕질 건선의 대안으로 고려할 수 있음(적응증 외 사용, 근거 제한적) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">프로토픽</mark>](https://www.health.kr/drug/A11AJJJJJ0725)<mark style="color:blue;">]</mark>
   * 21명 대상 12주 무작위 공개 연구에서 개선이 보고되었으나 대규모 이중눈가림 근거는 부족함. 0.1% 제제의 허가 적응증은 만 16세 이상 중등증\~중증 아토피피부염의 2차 치료 및 유지요법이며, 손발톱 건선의 허가 용법으로 옮기지 않음
   * 장기간 연속 사용·밀봉을 피하며, 면역저하·감염 병변, 미란·궤양 및 중증 신장애 등 금기·주의사항을 확인. 확인한 HIRA 허가 외 급여 예외는 얼굴·접합부 건선 등이며 손발톱 건선으로 확대 적용하지 않음
-* 손발톱바닥 건선에서는 calcipotriol–betamethasone dipropionate 복합제를 국소치료의 대안으로 고려할 수 있음(손발톱 건선에 대한 적응증 외 사용, 근거 제한적) <mark style="color:blue;">\[다이보베트연고/자미올겔]</mark>
+* 손발톱바닥 건선에서는 calcipotriol–betamethasone dipropionate 복합제를 국소치료의 대안으로 고려할 수 있음(손발톱 건선에 대한 적응증 외 사용, 근거 제한적) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">다이보베트연고</mark>](https://www.health.kr/drug/A11APPPPP2024)/[<mark style="color:blue;">자미올겔</mark>](https://www.health.kr/drug/2010031600003)<mark style="color:blue;">]</mark>
   * 제형별 피부건선 허가용법을 구분: 다이보베트연고는 판상형 건선에 qd, 권장 4주; 자미올겔은 12세 이상에서 두피건선 및 두피 외 판상형 건선에 qd, 각각 권장 4주·8주. 이 기간을 손발톱 건선의 허가 치료기간으로 제시하지 않음
   * 칼슘대사 장애·중증 신장애/간질환·감염 또는 상처 부위 등 제품별 금기·주의와 밀봉 제한을 확인. 피부건선의 허가와 손발톱의 적응증 외 사용을 구분하고 급여를 자동 전제하지 않음
 
@@ -222,16 +222,16 @@ flowchart TD
 #### <mark style="color:$primary;">항진균제</mark>
 
 * 손발톱바탕질 침범이 없고 침범 범위와 손발톱 수가 제한된 조갑백선에서는 국소 항진균제를 1차 치료로 고려. 간질환·약물 상호작용 등으로 경구치료가 곤란한 경우에도 대안이 될 수 있으나, 광범위하거나 바탕질을 침범한 병변에서는 단독치료 효과가 낮음을 설명
-* efinaconazole 10% 외용액을 감염된 손발톱 전체와 손발톱–피부 경계에 qd(적응증은 피부사상균성 손발톱진균증) <mark style="color:blue;">\[주블리아]</mark>
+* efinaconazole 10% 외용액을 감염된 손발톱 전체와 손발톱–피부 경계에 qd(적응증은 피부사상균성 손발톱진균증) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">주블리아</mark>](https://www.health.kr/drug/2017051700008)<mark style="color:blue;">]</mark>
   * 허가 대상은 **성인 및 6세 이상 소아**. 같은 성분 제네릭에 소아 허가가 자동 적용되는 것은 아니므로 품목별로 확인
   * 씻거나 샤워·목욕 후 적어도 10분간 건조한 뒤 도포하고 완전히 말림. 사포질은 필수가 아님. **48주 초과 사용 시 유효성과 안전성이 확립되지 않았으므로** 불응 시 진단·복약·치료 전략을 재평가하고 관행적으로 연장하지 않음
-* amorolfine 5% 네일라카를 감염된 손발톱에 주 1\~2회 <mark style="color:blue;">\[로세릴]</mark>
+* amorolfine 5% 네일라카를 감염된 손발톱에 주 1\~2회 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">로세릴</mark>](https://www.health.kr/drug/2016040400006)<mark style="color:blue;">]</mark>
   * 로세릴의 적응증은 감염부위가 손발톱 표면의 ≤80%인 조갑진균증이나, 이 허가범위를 국소제 단독치료의 권장 기준과 동일시하지 않음
   * 도포 전 감염 조갑을 줄로 정리하고 기존 라카를 패드로 제거. 감염 조갑에 쓴 줄을 정상 조갑에 사용하지 않음. 통상 손톱 약 6개월, 발톱 9\~12개월 치료
   * 손발톱주위 염증·혈액순환장애, 영양실조·알코올중독, 영유아·소아 및 성분 과민증 환자에는 사용하지 않음. 해당 환자에게 경구제의 안전한 대안으로 자동 선택하지 않음
   * 국소제도 가능한 한 진균 감염을 확인한 뒤 사용하고, 제품별 허가사항과 도포 전 손발톱 정리 방법 및 치료 기간을 확인. 건강한 손발톱이 자라 대체될 때까지 장기간 치료가 필요하며, 광범위·바탕질 침범 또는 치료 반응 불량 시 경구제나 병합치료 필요성을 재평가
-* itraconazole 200 ㎎ bid ×7일 후 21일 휴약(pulse) - 손톱 2회(1·5주), 발톱 3회(1·5·9주; 손톱 감염 동반 여부와 무관, 허가 주기요법) <mark style="color:blue;">\[스포라녹스]</mark>
-* terbinafine 250 ㎎ qd(125 ㎎ 2정) - 손톱 6주, 발톱 12주의 대표 임상 요법 <mark style="color:blue;">\[라미실정125㎎]</mark>
+* itraconazole 200 ㎎ bid ×7일 후 21일 휴약(pulse) - 손톱 2회(1·5주), 발톱 3회(1·5·9주; 손톱 감염 동반 여부와 무관, 허가 주기요법) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">스포라녹스</mark>](https://www.health.kr/drug/2021071200003)<mark style="color:blue;">]</mark>
+* terbinafine 250 ㎎ qd(125 ㎎ 2정) - 손톱 6주, 발톱 12주의 대표 임상 요법 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">라미실정125㎎</mark>](https://www.health.kr/drug/A11ABBBBB1104)<mark style="color:blue;">]</mark>
   * 허가 용법은 손발톱진균증에 통상 6주\~3개월로 제시. 손발톱 성장·중증도·치료 반응에 따라 평가하며 외관 회복이 늦다는 이유만으로 자동 연장하지 않음
   * CrCl ＜50 ㎖/min에서는 허가 용법에 1일량 1/2 감량이 제시되어 있으나, 주의사항에는 근거 부족으로 사용이 권장되지 않는다고 병기됨. 단순 감량 처방보다 국소치료 적합성·전문의뢰를 우선 검토. 중증 신부전, 만성/활동성 간질환, 호중구감소·범혈구감소·무과립구증·혈소판감소 등 혈액질환에는 금기
   * 건선 또는 홍반루푸스 악화 가능성에 주의. 손발톱 건선과 진균감염이 공존하면 치료 중 건선 악화도 함께 평가
@@ -247,7 +247,7 @@ flowchart TD
 * 경증은 박리부를 짧게 유지하고 완전히 건조하며, 물·세제·인조손발톱 등 유발 요인을 회피하는 것이 기본
 * 초산 습포·침지는 보조적으로 사용된 사례가 있으나 효과를 확립한 근거가 부족하고 피부 자극을 일으킬 수 있음. 가정용 식초는 제품마다 농도가 다르므로 환자가 임의로 희석·사용하지 않도록 안내
 * 국소 항균제가 필요한 경우 tobramycin 등 항녹농균 항생제 단일 성분 점안액을 박리된 손발톱판 아래에 도포하는 방법이 보고됨(적응증 외 사용, 표준 용법이 확립되지 않은 증례 보고 수준) <mark style="color:$info;">[Ann Dermatol 2014]</mark>
-  * 단일 성분 제품 예: tobramycin 0.3%(3 ㎎/㎖) <mark style="color:blue;">\[오큐라신점안액]</mark>. 허가 적응증은 안과 감염이며 손발톱 도포는 허가 외 사용임. 항생제–스테로이드 복합 점안액으로 임의 대체하지 않음
+  * 단일 성분 제품 예: tobramycin 0.3%(3 ㎎/㎖) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오큐라신점안액</mark>](https://www.health.kr/drug/A11A0500A0241)<mark style="color:blue;">]</mark>. 허가 적응증은 안과 감염이며 손발톱 도포는 허가 외 사용임. 항생제–스테로이드 복합 점안액으로 임의 대체하지 않음
   * 최신 중증 녹색조갑 보고에서도 무작위 비교시험의 부족을 지적하므로, 증례의 용법을 표준 치료 횟수·기간으로 일반화하지 않음 <mark style="color:$info;">[JAAD Int 2026]</mark>
 * 경구 fluoroquinolone은 일률적으로 사용하지 않으며, 광범위·중증 감염, 면역저하, 국소치료 실패 등에서 배양·감수성 결과와 약물 위해성을 고려하여 제한적으로 사용
 
@@ -290,7 +290,9 @@ flowchart TD
 > 도모호론연고 0.05%  박리부를 짧게 정리한 뒤 hyponychium에 얇게 qd 도포
 > 1~2주 내 재평가, 2주 이상 연속 사용하지 않음
 > ```
->
+>>
+> 약제 정보: [<mark style="color:blue;">도모호론연고·0.05%</mark>](https://www.health.kr/drug/A11A1110B0118)
+
 > _✽손발톱 건선에 의한 손발톱바닥 병변이 확인되고 진균·세균 감염을 배제한 경우의 예시. qd 단기 요법의 예시이며, 허가사항의 연속 사용기간·주간 용량 제한을 적용함. 밀봉요법은 일상적으로 시행하지 않으며, 지속성 병변은 피부과에서 간헐요법·대체치료 필요성을 판단함_
 
 > **처방례 2. 조갑백선 동반 손발톱박리(손톱)**
@@ -298,7 +300,9 @@ flowchart TD
 > ```
 > 스포라녹스캡슐 100 ㎎/C　1회 2C bid, 식사 직후　×7일 복용 후 3주 휴약, 5주째 7일 복용(총 2회 pulse)
 > ```
->
+>>
+> 약제 정보: [<mark style="color:blue;">스포라녹스캡슐·100 ㎎</mark>](https://www.health.kr/drug/2021071200003)
+
 > _✽KOH·배양·PAS 등으로 진균 감염을 확인하고 균종·침범 범위에 따라 선택. 손톱에만 감염된 경우의 예시이며, 심부전·심실기능장애 병력, 간질환·임신 가능성·금기 병용약물 및 흡수에 영향을 주는 약물을 확인_
 
 > **처방례 3. Pseudomonas 이차감염(green nail syndrome)**

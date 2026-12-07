@@ -323,14 +323,14 @@ flowchart TD
 | 상황                       | 경구                                                                                                                                   | 정주/입원                                                                                                             | 비고                                                                                                                                                                                                                                        |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 경증 cellulitis            | <p>Cephalexin 500 ㎎ qid<br>또는 Cephradine 500 ㎎ qid<br>또는 Cefadroxil 500 ㎎ bid(주석 참조)<br>또는 Amoxicillin-clavulanate 500/125 ㎎ tid</p> | -                                                                                                                 | streptococci ± MSSA 표적; 전형적 경증에서는 좁은 범위의 1세대 cephalosporin을 우선 고려하며 amoxicillin-clavulanate가 반드시 필요한 것은 아님                                                                                                                                |
-| β-lactam 사용이 어려운 경우      | Clindamycin 450 ㎎ qid                                                                                                                | Clindamycin 600\~900 ㎎ q8h IV                                                                                     | 훌그램은 경미한 세균감염에 투여하지 않도록 경고하므로 경증에서는 알레르기 유형을 확인하여 대체 β-lactam 가능성을 먼저 평가; _C. difficile_ 관련 장염 등 주의; 배양에서 erythromycin-resistant/clindamycin-susceptible _S. aureu&#x73;_&#xAC00; 확인되면 유도성 clindamycin 내성(D-test) 확인; D-test 양성이면 사용하지 않음 |
+| β-lactam 사용이 어려운 경우      | Clindamycin 450 ㎎ qid                                                                                                                | Clindamycin 600\~900 ㎎ q8h IV                                                                                     | [훌그램](https://health.kr/drug/A11A1270A0184)은 경미한 세균감염에 투여하지 않도록 경고하므로 경증에서는 알레르기 유형을 확인하여 대체 β-lactam 가능성을 먼저 평가; _C. difficile_ 관련 장염 등 주의; 배양에서 erythromycin-resistant/clindamycin-susceptible _S. aureu&#x73;_&#xAC00; 확인되면 유도성 clindamycin 내성(D-test) 확인; D-test 양성이면 사용하지 않음 |
 | 중등증 또는 경구치료가 부적절         | -                                                                                                                                    | <p>Cefazolin 2 g q8h IV<br>또는 Ampicillin-sulbactam 3 g q6h IV<br>또는 Nafcillin 2 g q4h IV</p>                      | 호전 시 조기 경구 전환 고려                                                                                                                                                                                                                          |
 | 중증 또는 중증 면역저하            | -                                                                                                                                    | Vancomycin 등 MRSA-active agent + 필요 시 Piperacillin-tazobactam 또는 carbapenem 등 broad-spectrum coverage             | 패혈증/괴사성 감염 가능성과 특수 노출을 함께 평가                                                                                                                                                                                                              |
 | 최근 MRSA 감염/집락 등 MRSA 고위험 | 감염 부위·중증도 및 감수성에 따라 선택                                                                                                               | <p>Vancomycin 15 ㎎/㎏ q12h IV는 질병관리청 2026 실무지침의 초기 예시; 실제 체중·신기능·중증도 및 TDM으로 개별화<br>또는 Teicoplanin/Linezolid 등</p> | routine cellulitis에 일률적으로 MRSA coverage를 추가하지 않음                                                                                                                                                                                          |
 
 _✽Cefadroxil은 피부·피부조직 감염 허가 기본 용량(1일 1 g, 1\~2회 분복)에 맞춰 500 ㎎ bid로 제시함. **질병관리청 2026 표의 1,000 ㎎ bid는 지침상 더 높은 용량**으로, 허가 기본 용량과 구분하고 중증도·신기능·제품별 증감 규정에 따라 선택함_
 
-_✽Cephalexin 500 ㎎ qid는 질병관리청 2026 실무지침 용법임. 팔렉신캡슐의 허가사항은 성인 1일 1\~4 g 범위, 보통 500 ㎎을 1일 2\~3회로 제시하므로 허가 기본 투여 횟수와 구분함_
+_✽Cephalexin 500 ㎎ qid는 질병관리청 2026 실무지침 용법임. [팔렉신캡슐](https://health.kr/drug/A11A0570A0301)의 허가사항은 성인 1일 1\~4 g 범위, 보통 500 ㎎을 1일 2\~3회로 제시하므로 허가 기본 투여 횟수와 구분함_
 
 <mark style="color:$info;">Ref. 질병관리청 2026 실무지침; cefadroxil·cephalexin 품목정보.</mark>
 
@@ -352,14 +352,14 @@ _✽Vancomycin의 AUC 기반 조절은 중증/침습성 MRSA 감염에서 근거
 
 ### <mark style="color:orange;">배양 결과에 따른 주요 경구 선택지</mark>
 
-<table><thead><tr><th width="251">원인균</th><th>주요 경구 선택지</th></tr></thead><tbody><tr><td>β-hemolytic streptococci</td><td>Amoxicillin 500 ㎎ tid; Cephalexin 500 ㎎ qid; Cefadroxil 500 ㎎ bid(주석 참조); Clindamycin 450 ㎎ qid</td></tr><tr><td>MSSA</td><td>β-lactam 우선: Cephalexin 500 ㎎ qid; Cefadroxil 500 ㎎ bid(주석 참조); Clindamycin 450 ㎎ qid; 감수성에 따라 doxycycline 또는 TMP/SMX</td></tr><tr><td>MRSA</td><td>감수성과 중증도에 따라 선택: Linezolid 600 ㎎ bid; Clindamycin 450 ㎎ qid; Doxycycline 100 ㎎ bid; TMP/SMX 160/800~320/1,600 ㎎ bid(성분량 기준, 셉트린정 1회 2~4정; 1회 4정은 허가 최대용량 초과)</td></tr></tbody></table>
+<table><thead><tr><th width="251">원인균</th><th>주요 경구 선택지</th></tr></thead><tbody><tr><td>β-hemolytic streptococci</td><td>Amoxicillin 500 ㎎ tid; Cephalexin 500 ㎎ qid; Cefadroxil 500 ㎎ bid(주석 참조); Clindamycin 450 ㎎ qid</td></tr><tr><td>MSSA</td><td>β-lactam 우선: Cephalexin 500 ㎎ qid; Cefadroxil 500 ㎎ bid(주석 참조); Clindamycin 450 ㎎ qid; 감수성에 따라 doxycycline 또는 TMP/SMX</td></tr><tr><td>MRSA</td><td>감수성과 중증도에 따라 선택: Linezolid 600 ㎎ bid; Clindamycin 450 ㎎ qid; Doxycycline 100 ㎎ bid; TMP/SMX 160/800~320/1,600 ㎎ bid(성분량 기준, <a href="https://health.kr/drug/A11A0500A0065">셉트린정</a> 1회 2~4정; 1회 4정은 허가 최대용량 초과)</td></tr></tbody></table>
 
 {% hint style="warning" %}
 **Doxycycline 또는 TMP/SMX를 순수 비화농성 cellulitis의 단독 경험적 치료로 일률적으로 선택하지 않음.** Streptococcal coverage가 필요한 임상상인지 확인함. 농양 주변에 **광범위한 비화농성 cellulitis**가 동반되어 streptococcal coverage도 필요한 경우에는 **Cephalexin/Amoxicillin + TMP/SMX 또는 Doxycycline** 병합을 선택적으로 고려함. 전형적인 단순 비화농성 cellulitis에서 β-lactam에 MRSA 항생제를 일률적으로 추가하지 않음
 
 **TMP/SMX 용량은 TMP/SMX 성분량 기준으로 확인함.** 셉트린정 1정은 TMP/SMX 80/400 ㎎이므로 320/1,600 ㎎은 **1회 4정, 1일 2회**임. 이는 질병관리청 2026 실무지침의 고용량 예시이며, 셉트린정의 일반 감염 허가 용량(1회 2정 bid; 심한 감염의 최대 1회 3정)을 초과함. **피부·연조직 감염은 셉트린정의 명시 적응증에도 없으므로 본 장의 사용은 허가 외 사용**으로 구분함. IDSA는 MRSA SSTI에 TMP/SMX 160/800\~320/1,600 ㎎ bid 범위를 제시하므로 체격·중증도·신기능·이상반응 위험에 따라 용량을 선택함
 
-**Doxycycline 100 ㎎ bid**는 질병관리청 2026 실무지침의 SSTI 용법임. 독시정의 통상 유지량은 1일 100 ㎎이며, 중증 감염에는 100 ㎎ q12h를 유지할 수 있으나, **피부농양·연조직염은 명시 적응증에 없으므로 해당 사용은 허가 외 사용**으로 구분함
+**Doxycycline 100 ㎎ bid**는 질병관리청 2026 실무지침의 SSTI 용법임. [독시정](https://health.kr/drug/2014071100006)의 통상 유지량은 1일 100 ㎎이며, 중증 감염에는 100 ㎎ q12h를 유지할 수 있으나, **피부농양·연조직염은 명시 적응증에 없으므로 해당 사용은 허가 외 사용**으로 구분함
 
 **치료 기간도 지침과 제품 허가 문구를 구분함.** 비복잡성 연조직염의 5일 요법은 임상 호전 시 적용하는 지침상 기간임. 예를 들어 경구 clindamycin(훌그램) 허가사항에는 β-용혈성연쇄구균 감염에 최소 10일 투여가 바람직하다는 문구가 있어, 5일을 모든 품목의 허가 기간으로 설명하지 않음
 
@@ -514,6 +514,8 @@ _✽M60.0 역시 불완전코드임. 화농성 근육염은 확정 진단과 발
 > 또는 오구멘틴정 625 ㎎/T　1T tid × 5일
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">팔렉신캡슐 500 ㎎</mark>](https://health.kr/drug/A11A0570A0301) · [<mark style="color:blue;">오구멘틴정 625 ㎎</mark>](https://health.kr/drug/A11A1130A0289)
+>
 > _✽streptococci ± MSSA를 표적으로 하는 경구 β-lactam이 1차 선택; 전형적 경증에서는 cephalexin을 우선하고 amoxicillin/clavulanate(오구멘틴정 625 ㎎ = 500/125 ㎎)는 대안임. 팔렉신 qid는 지침 용법으로 허가 통상 횟수(1일 2\~3회)와 다름. 발적 경계는 5\~7일째에도 완전히 없어지지 않을 수 있음을 사전 설명_
 
 > **처방례 3. 단독(Erysipelas)**
@@ -521,6 +523,8 @@ _✽M60.0 역시 불완전코드임. 화농성 근육염은 확정 진단과 발
 > ```
 > 파목신캡슐 500 ㎎/C　1C tid × 5일
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://health.kr/drug/A11A0570A0284)
 >
 > _✽streptococci가 주 원인이므로 좁은 범위 항생제로 충분; 중증이거나 경구 곤란 시 penicillin G/ampicillin IV로 전환_
 
@@ -533,6 +537,8 @@ _✽M60.0 역시 불완전코드임. 화농성 근육염은 확정 진단과 발
 >   또는 독시정 100 ㎎/T　1T bid × 5~7일
 >   ※ 피부농양/MRSA SSTI에 대한 지침 근거의 허가 외 사용
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">셉트린정 80/400 ㎎</mark>](https://health.kr/drug/A11A0500A0065) · [<mark style="color:blue;">독시정 100 ㎎</mark>](https://health.kr/drug/2014071100006)
 >
 > _✽과거 MRSA 감염/집락 또는 적절한 배농·1차 치료에도 실패한 경우 등에 고려; 화농성 소견만으로 MRSA로 판단하지 않음. Talan 연구·질병관리청 2026의 320/1,600 ㎎ bid(1회 4정)는 허가 최대용량(1회 3정)을 넘으므로 통상 처방례로 제시하지 않으며, 체격·중증도에 따라 전문의와 개별 판단함. TMP/SMX는 신기능·K·상호작용을 확인하며 methotrexate와 병용하지 않음. 두 약제 모두 임부 금기를 확인함; doxycycline은 retinoid 병용금기·광과민·식도 자극에 주의함. 광범위 비화농성 cellulitis가 동반되면 streptococcal coverage 병용 여부를 판단함_
 

@@ -233,9 +233,9 @@ flowchart TD
 * 부위·제형·제품별 허가 용법이 다르므로 실제 처방 시 국내 허가사항 확인. 눈·점막·상처·미란에는 임의로 바르지 않으며, 얼굴·생식기 주변은 선택 제품의 적용부위 제한을 확인함
 * 두부백선·모낭 침범 수염백선·심부 모낭성 백선의 단독 치료로 사용하지 않음. 아래 피부용 크림·겔은 손발톱백선 단독 치료에도 적합하지 않음
 * Nystatin은 Candida 치료제이며 피부사상균 백선에는 효과가 없어 사용하지 않음
-* 소아·임신·수유 중에는 제제별 허가 제한을 확인함. 라미실크림1%·로세릴크림은 소아·임부·수유부에게 사용하지 않음. 임신·수유 중 국소 피부백선에는 의사의 판단 아래 clotrimazole 등을 우선 고려함
+* 소아·임신·수유 중에는 제제별 허가 제한을 확인함. [라미실크림1%](https://www.health.kr/drug/A11ABBBBB1105)·[로세릴크림](https://www.health.kr/drug/A11AJJJJJ0001)은 소아·임부·수유부에게 사용하지 않음. 임신·수유 중 국소 피부백선에는 의사의 판단 아래 clotrimazole 등을 우선 고려함
 
-<table><thead><tr><th width="220">성분·제형 (대표 상품명)</th><th width="100">일반적 도포</th><th width="230">치료 기간</th><th>임상적 특징</th></tr></thead><tbody><tr><td>terbinafine 1% cream <mark style="color:blue;">\[라미실크림1%]</mark></td><td>몸·샅: qd~bid<br>지간·발바닥: bid</td><td>몸·샅백선 1~2주<br>지간형 발백선 1주<br>발바닥형 발백선 2주</td><td>국내 크림 허가용법; 각화가 심하거나 호전 불충분하면 재평가. 외용액·덤겔·원스 제형과 용법을 혼동하지 않음</td></tr><tr><td>butenafine 1% cream <mark style="color:blue;">\[멘탁스크림]</mark></td><td>qd</td><td>몸·샅백선 약 2주<br>발백선은 2~4주 고려</td><td>통상 임상 치료기간; 부위·반응 및 제품설명서에 따라 조정</td></tr><tr><td>clotrimazole 1% cream <mark style="color:blue;">\[카네스텐크림]</mark></td><td>bid~tid</td><td>피부백선 3~4주</td><td>국내 허가용법. 진균학적 완치가 확인되지 않으면 증상 소실 후 약 2주 추가 치료를 제품설명서에 따라 고려. Candida 동반 감염에도 유용</td></tr><tr><td>ketoconazole 2% cream <mark style="color:blue;">\[태극케토코나졸크림]</mark></td><td>qd<br>심하면 bid</td><td>증상 소실 후에도 수일 추가<br>치료기간은 부위·반응에 따라 조정</td><td>제조사 공개 용법은 보통 qd, 감염이 심하면 bid. 니조랄2%액(샴푸)과 제형·용법을 구분</td></tr><tr><td>sertaconazole 2% cream <mark style="color:blue;">\[더모픽스크림]</mark></td><td>qd~bid</td><td>4주를 원칙으로 함</td><td>국내 허가용법; 보통 2~4주에 효과가 나타나나 재발방지를 위해 4주 사용</td></tr><tr><td>amorolfine 0.25% cream <mark style="color:blue;">\[로세릴크림]</mark></td><td>qd, 저녁</td><td>최소 2~3주<br>발백선은 6주 필요 가능</td><td>임상적 치유 후 수일 추가 사용. 조갑용 네일라카와 제형을 혼동하지 않음</td></tr><tr><td>ciclopirox 0.77% gel <mark style="color:blue;">\[로푸록스겔]</mark></td><td>bid</td><td>4주</td><td>지간형 발백선에 대한 국내 허가용법. 크림·액제·네일라카의 적응증과 구분</td></tr></tbody></table>
+<table><thead><tr><th width="220">성분·제형 (대표 상품명)</th><th width="100">일반적 도포</th><th width="230">치료 기간</th><th>임상적 특징</th></tr></thead><tbody><tr><td>terbinafine 1% cream <mark style="color:blue;">\[라미실크림1%]</mark></td><td>몸·샅: qd~bid<br>지간·발바닥: bid</td><td>몸·샅백선 1~2주<br>지간형 발백선 1주<br>발바닥형 발백선 2주</td><td>국내 크림 허가용법; 각화가 심하거나 호전 불충분하면 재평가. 외용액·덤겔·원스 제형과 용법을 혼동하지 않음</td></tr><tr><td>butenafine 1% cream <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2018031900013">멘탁스크림</a>]</mark></td><td>qd</td><td>몸·샅백선 약 2주<br>발백선은 2~4주 고려</td><td>통상 임상 치료기간; 부위·반응 및 제품설명서에 따라 조정</td></tr><tr><td>clotrimazole 1% cream <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A1380A0031">카네스텐크림</a>]</mark></td><td>bid~tid</td><td>피부백선 3~4주</td><td>국내 허가용법. 진균학적 완치가 확인되지 않으면 증상 소실 후 약 2주 추가 치료를 제품설명서에 따라 고려. Candida 동반 감염에도 유용</td></tr><tr><td>ketoconazole 2% cream <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A0860A0199">태극케토코나졸크림</a>]</mark></td><td>qd<br>심하면 bid</td><td>증상 소실 후에도 수일 추가<br>치료기간은 부위·반응에 따라 조정</td><td>제조사 공개 용법은 보통 qd, 감염이 심하면 bid. <a href="https://www.health.kr/drug/2018052500004">니조랄2%액</a>(샴푸)과 제형·용법을 구분</td></tr><tr><td>sertaconazole 2% cream <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2018031900010">더모픽스크림</a>]</mark></td><td>qd~bid</td><td>4주를 원칙으로 함</td><td>국내 허가용법; 보통 2~4주에 효과가 나타나나 재발방지를 위해 4주 사용</td></tr><tr><td>amorolfine 0.25% cream <mark style="color:blue;">\[로세릴크림]</mark></td><td>qd, 저녁</td><td>최소 2~3주<br>발백선은 6주 필요 가능</td><td>임상적 치유 후 수일 추가 사용. 조갑용 네일라카와 제형을 혼동하지 않음</td></tr><tr><td>ciclopirox 0.77% gel <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11AOOOOO0721">로푸록스겔</a>]</mark></td><td>bid</td><td>4주</td><td>지간형 발백선에 대한 국내 허가용법. 크림·액제·네일라카의 적응증과 구분</td></tr></tbody></table>
 
 ### <mark style="color:orange;">경구 항진균제 안전성</mark>
 
@@ -245,7 +245,7 @@ flowchart TD
 * Itraconazole은 투여 전 간기능·간질환·병용약을 확인하고 **투여 중 정기적인 간기능검사를 시행**함. 간독성이 치료 첫 1개월 이내에도 발생할 수 있어, 장기 투여·간질환·간독성 약물 병용 시 특히 면밀히 추적함. 호흡곤란·부종·급격한 체중 증가가 생기면 심부전을 평가하고 중단. 장기 투여 중 새로 발생한 고혈압·저칼륨혈증은 가성 알도스테론증 가능성을 평가함
 * 지속되는 구역·식욕저하·심한 피로·우상복부 통증·황달·진한 소변·회색변이 발생하면 약을 중단하고 즉시 평가
 * 임신·수유 중 단순 피부백선은 국소치료(clotrimazole 등)를 우선하며, 두부백선 등 경구치료가 불가피한 경우 전문과와 상의함
-* Fluconazole 처방 전 임신 계획과 피임을 확인함. **국내 확인 품목(씨플루코캡슐)은 투여 중 및 마지막 투여 후 약 1개월간 피임**을 명시함. 해외 SmPC의 마지막 투여 후 1주 권고와 구분하여 국내 선택 품목의 최신 허가사항을 우선 적용함
+* Fluconazole 처방 전 임신 계획과 피임을 확인함. **국내 확인 품목([씨플루코캡슐](https://www.health.kr/drug/A11AOOOOO4735))은 투여 중 및 마지막 투여 후 약 1개월간 피임**을 명시함. 해외 SmPC의 마지막 투여 후 1주 권고와 구분하여 국내 선택 품목의 최신 허가사항을 우선 적용함
 * 경구 terbinafine의 손백선·얼굴백선·수염백선·Majocchi granuloma 및 성인 두부백선 사용은 해당 제품의 허가 적응증에 포함되는지 확인하고, 국내 경구 terbinafine 확인 품목 기준 허가 외 사용으로 구분함. Itraconazole의 얼굴백선·두부백선·수염백선·Majocchi granuloma 사용 역시 선택 품목의 적응증·용법을 별도 확인함
 * 경구제 투여 중 진행성 전신 발진·점막병변·수포, 호흡곤란·얼굴부종 등이 발생하면 즉시 중단하고 응급 평가함. Terbinafine의 지속적인 미각·후각 이상도 보고하도록 안내함
 
@@ -362,7 +362,7 @@ flowchart TD
 
 ## <mark style="color:purple;">처방례</mark>
 
-* 경구 terbinafine 상품 예는 **무조날정125㎎**으로 정리함. 2026-10-23 인천세종병원 약제팀이 라미실정125㎎ 공급중단에 따른 대체를 공지함. 해당 공지를 전국의 허가취하 확정으로 확대 해석하지 않으며, 처방 시 제품별 공급·허가·급여상태를 재확인함. 라미실크림은 경구 정제와 별도 품목임.
+* 경구 terbinafine 상품 예는 **[무조날정125㎎](https://www.health.kr/drug/2014032400003)**으로 정리함. 2026-10-23 인천세종병원 약제팀이 [라미실정125㎎](https://www.health.kr/drug/A11ABBBBB1104) 공급중단에 따른 대체를 공지함. 해당 공지를 전국의 허가취하 확정으로 확대 해석하지 않으며, 처방 시 제품별 공급·허가·급여상태를 재확인함. 라미실크림은 경구 정제와 별도 품목임.
 
 {% hint style="info" %}
 경구 항진균제 처방 전에는 가능하면 KOH 등으로 진단을 확인하고 간질환·신장기능·심부전·임신 가능성 및 병용약을 검토한다. 단순 국소 백선에는 경구제와 국소제를 일률적으로 병용하지 않는다.
@@ -373,7 +373,9 @@ flowchart TD
 > ```
 > 라미실크림1% 15 g/tube　bid ×1주
 > ```
->
+>>
+> 약제 정보: [<mark style="color:blue;">라미실크림1%</mark>](https://www.health.kr/drug/A11ABBBBB1105)
+
 > _✽발가락 사이를 씻은 뒤 완전히 건조하고 얇게 도포_
 
 > **처방례 2. 광범위 각화형 발백선, KOH 양성**
@@ -382,7 +384,9 @@ flowchart TD
 > 무조날정125㎎ 2T　qd ×2~6주
 > 유리아크림　필요시 qd~bid
 > ```
->
+>>
+> 약제 정보: [<mark style="color:blue;">무조날정125㎎</mark>](https://www.health.kr/drug/2014032400003) · [<mark style="color:blue;">유리아크림 200 ㎎/g</mark>](https://www.health.kr/drug/A11A2140A0132)
+
 > _✽국내 허가 치료기간은 2\~6주; 균열·미란 부위에는 urea 자극에 주의하고 2주 후 임상 반응 및 간독성 증상을 재평가_
 
 > **처방례 3. 국소 몸백선**
@@ -390,7 +394,9 @@ flowchart TD
 > ```
 > 라미실크림1% 15 g/tube　qd ×1~2주
 > ```
->
+>>
+> 약제 정보: [<mark style="color:blue;">라미실크림1%</mark>](https://www.health.kr/drug/A11ABBBBB1105) · [<mark style="color:blue;">카네스텐크림 1%</mark>](https://www.health.kr/drug/A11A1380A0031)
+
 > _✽또는 카네스텐크림 20 g/tube bid\~tid ×3\~4주로 대체 가능; 제품별 추가 치료기간 확인_
 
 > **처방례 4. 샅백선**
@@ -398,7 +404,9 @@ flowchart TD
 > ```
 > 라미실크림1% 15 g/tube　qd ×1~2주
 > ```
->
+>>
+> 약제 정보: [<mark style="color:blue;">라미실크림1%</mark>](https://www.health.kr/drug/A11ABBBBB1105)
+
 > _✽동반 발백선·손발톱백선 확인; 스테로이드 복합제는 routine으로 처방하지 않음_
 
 > **처방례 5. 두부백선, 체중 20\~40 ㎏ 소아**
@@ -407,7 +415,9 @@ flowchart TD
 > 무조날정125㎎ 1T　qd ×4주
 > 니조랄2%액 100 ㎖/병　두피에 주 2회 ×2~4주 (보조요법, 허가 외)
 > ```
->
+>>
+> 약제 정보: [<mark style="color:blue;">무조날정125㎎</mark>](https://www.health.kr/drug/2014032400003) · [<mark style="color:blue;">니조랄2%액</mark>](https://www.health.kr/drug/2018052500004)
+
 > _✽Trichophyton 감염을 확인·의심할 때 고려; 2주 내 반응·안전성 확인 및 4주 후 재평가. Kerion은 당일 평가, Microsporum 의심·반응 불충분 시 조기 피부과 평가. 샴푸는 보조요법이며 소아 허가 제한을 제품별로 확인. 치료 연장은 허가 외 임상 판단_
 
 > **처방례 6. 광범위 몸백선, 국소치료 실패 및 KOH 양성**
@@ -415,7 +425,9 @@ flowchart TD
 > ```
 > 스포라녹스캡슐 100 ㎎ 1C　qd ×15일, 충분한 식사 직후
 > ```
->
+>>
+> 약제 정보: [<mark style="color:blue;">스포라녹스캡슐 100 ㎎</mark>](https://www.health.kr/drug/2021071200003)
+
 > _✽심부전·간질환·CYP3A4 병용약 확인_
 
 > **처방례 7. 어루러기, 국소 병변**
@@ -423,7 +435,9 @@ flowchart TD
 > ```
 > 니조랄2%액 100 ㎖/병　병변에 도포 후 3~5분 뒤 세척 qd ×최대 3일
 > ```
->
+>>
+> 약제 정보: [<mark style="color:blue;">니조랄2%액</mark>](https://www.health.kr/drug/2018052500004)
+
 > _✽색소 회복에는 수주\~수개월이 걸릴 수 있음을 설명_
 
 ***

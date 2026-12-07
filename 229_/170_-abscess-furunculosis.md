@@ -194,16 +194,16 @@ graph TD
 
 #### <mark style="color:$primary;">MSSA 및 연쇄구균 치료가 필요한 경우</mark>
 
-* cephalexin 500 ㎎ qid <mark style="color:blue;">\[팔렉신 등]</mark> : 지침 용법이며, 허가 기본 용법은 500 ㎎ bid\~tid(성인 1일 1\~4 g 범위)임. 신기능에 따라 감량함. 단순 MSSA·연쇄구균 감염에서는 1세대 cephalosporin을 우선 고려하고, amoxicillin/clavulanate는 복합감염 가능성 등을 함께 판단하여 선택함.
-* amoxicillin/clavulanate 500/125 ㎎ tid <mark style="color:blue;">\[오구멘틴 등]</mark>
-* clindamycin 300\~450 ㎎ qid(6시간마다) <mark style="color:blue;">\[훌그램 등]</mark> : 150 ㎎/캡슐이므로 1회 2\~3캡슐
+* cephalexin 500 ㎎ qid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">팔렉신</mark>](https://health.kr/drug/A11A0570A0301)<mark style="color:blue;"> 등]</mark> : 지침 용법이며, 허가 기본 용법은 500 ㎎ bid\~tid(성인 1일 1\~4 g 범위)임. 신기능에 따라 감량함. 단순 MSSA·연쇄구균 감염에서는 1세대 cephalosporin을 우선 고려하고, amoxicillin/clavulanate는 복합감염 가능성 등을 함께 판단하여 선택함.
+* amoxicillin/clavulanate 500/125 ㎎ tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오구멘틴</mark>](https://health.kr/drug/A11A1130A0289)<mark style="color:blue;"> 등]</mark>
+* clindamycin 300\~450 ㎎ qid(6시간마다) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">훌그램</mark>](https://health.kr/drug/A11A1270A0184)<mark style="color:blue;"> 등]</mark> : 150 ㎎/캡슐이므로 1회 2\~3캡슐
   * β-lactam 사용이 어렵거나 배양·감수성에 따라 선택함. Erythromycin 내성·clindamycin 감수성 균주에서는 유도성 내성(D-test)을 확인하며, D-test 양성이면 사용하지 않음. 중증 설사·혈변 및 C. difficile 감염 위험을 고려함.
 
 #### <mark style="color:$primary;">MRSA가 의심되거나 확인된 경우</mark>
 
-* doxycycline 100 ㎎ bid <mark style="color:blue;">\[영풍독시사이클린정100㎎ 등]</mark>
+* doxycycline 100 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">영풍독시사이클린정100㎎</mark>](https://health.kr/drug/A11A2500A0389)<mark style="color:blue;"> 등]</mark>
   * 영풍독시사이클린정은 1정 100 ㎎임. 허가 유효균종에 황색포도구균이 포함되어도 피부농양은 적응증에 없어 본 장의 사용은 허가 외임. 허가 용법은 성인 초회 100 ㎎ q12h, 유지 100 ㎎/일을 1\~2회 분할하며 중증 감염에는 초회량을 q12h로 유지함. 본 장의 100 ㎎ bid는 SSTI 지침 용법임.
-* TMP/SMX 160/800\~320/1,600 ㎎ bid <mark style="color:blue;">\[셉트린정]</mark> : 피부농양 치료는 허가 외 사용이며 급여 인정 여부는 별도 확인함.
+* TMP/SMX 160/800\~320/1,600 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">셉트린정</mark>](https://health.kr/drug/A11A0500A0065)<mark style="color:blue;">]</mark> : 피부농양 치료는 허가 외 사용이며 급여 인정 여부는 별도 확인함.
   * **셉트린정은 TMP/SMX 80/400 ㎎/정임. 1회 2\~4정 bid에 해당하며, 국외 DS 1\~2정 bid와 정수·함량을 혼동하지 않음.**
   * 허가 상용량은 1회 2정 bid임. 질병관리청 지침의 MRSA 확정 치료 용량 및 Talan 연구 용량은 TMP/SMX 320/1,600 ㎎ bid, 즉 셉트린정 1회 4정 bid에 해당함. 이 고용량은 허가사항의 심한 감염 시 1회 최대 3정 범위도 초과하므로 일률적으로 적용하지 않음. Daum 연구는 성인 TMP/SMX 160/800 ㎎ bid ×10일을 사용했으므로, 배농된 농양에서 이 표준용량에도 RCT 근거가 있으나 두 용량의 직접 비교 또는 160/800 ㎎ ×7일의 동일 근거를 뜻하지는 않음.
   * 신기능에 따라 감량함. 허가 용량 기준 **CrCl 15\~30 ㎖/min은 통상 용량의 1/2, 15 ㎖/min 이하는 투여가 권장되지 않음**. 혈중 농도를 모니터할 수 없는 중증 신부전은 금기임. 허가 외 고용량을 선택할 때는 적용 용량 기준을 명확히 하고 신기능·K를 확인함.
@@ -235,8 +235,8 @@ MRSA와 연쇄구균을 동시에 포괄해야 하면서 β-lactam 사용이 어
 * 당뇨병, 면역억제 질환·약물 및 HIV 위험요인 등 전신적 소인도 평가함.
 * 재발 병변은 조기에 배농·배양하고 배양 결과에 따라 5\~10일간 치료함.
 * 반복되는 *S. aureus* 감염 또는 가족·밀접 접촉 집단 내 반복 전파에서는 활동성 감염을 치료한 뒤 다음 5일 집락제거 요법을 고려함(IDSA: 약한 권고, 낮은 근거수준). 첫 단순 농양에서 일률적으로 시행하지 않음.
-  * 비강용 mupirocin 2% bid : 양쪽 전비공에 적용하는 요법. **비강용 제형의 사용 가능 여부를 먼저 확인함. 피부용 mupirocin 연고(예: 에스로반)는 설명서에서 코 등 점막 표면에 사용하지 않도록 되어 있으므로 임의로 비강용 제형을 대체하지 않음.** 피부용 제형의 비강 집락제거는 허가 외 사용이므로 전문과·감염관리팀과 상의하여 적용 여부를 결정함.
-  * **비강용 제형 예는 에스와이무피로신나잘연고임.** 허가 적응증은 특정 고위험군의 비강 MRSA 제균이고, 용법은 **1일 3회·필요한 최소 기간(약 3일)**임. 위 IDSA의 bid ×5일 및 일반 재발성 MSSA 탈집락은 허가 범위와 구분되는 허가 외 사용이며, 비강 손상 부위에는 사용하지 않음
+  * 비강용 mupirocin 2% bid : 양쪽 전비공에 적용하는 요법. **비강용 제형의 사용 가능 여부를 먼저 확인함. 피부용 mupirocin 연고(예: [에스로반](https://www.health.kr/drug/A11A2190A0223))는 설명서에서 코 등 점막 표면에 사용하지 않도록 되어 있으므로 임의로 비강용 제형을 대체하지 않음.** 피부용 제형의 비강 집락제거는 허가 외 사용이므로 전문과·감염관리팀과 상의하여 적용 여부를 결정함.
+  * **비강용 제형 예는 [에스와이무피로신나잘연고](https://www.health.kr/drug/2015060300147)임.** 허가 적응증은 특정 고위험군의 비강 MRSA 제균이고, 용법은 **1일 3회·필요한 최소 기간(약 3일)**임. 위 IDSA의 bid ×5일 및 일반 재발성 MSSA 탈집락은 허가 범위와 구분되는 허가 외 사용이며, 비강 손상 부위에는 사용하지 않음
   * 매일 4% chlorhexidine 피부 세정 : 세정용 수성 제제를 사용하고 제품별 접촉 시간·헹굼 방법을 따름. 눈·귀·얼굴·점막·생식기 내부 및 열린 농양강에 닿지 않도록 함. 피부자극·과민반응을 확인하며 알코올 함유 수술용 소독액으로 대체하지 않음
   * 수건, 침구, 잠옷 및 의복을 매일 세탁하고 개인위생 물품을 공유하지 않음
 * 가족 내 반복 전파가 있으면 활동성 병변이 있는 동거인도 평가하고, 동시 집락제거의 대상·시기를 개별 결정함. 무증상 동거인 모두에게 자동으로 처방하지 않음.
@@ -247,7 +247,7 @@ MRSA와 연쇄구균을 동시에 포괄해야 하면서 β-lactam 사용이 어
 ### <mark style="color:orange;">진통제</mark>
 
 * acetaminophen을 우선 고려하고, NSAID는 위험요인을 평가하여 선택적으로 사용함
-* ibuprofen 200\~400 ㎎ tid\~qid 필요시 <mark style="color:blue;">\[부루펜]</mark>
+* ibuprofen [200](https://health.kr/drug/A11A0500A0097)\~[400 ㎎](https://www.health.kr/drug/A11A0500A0131) tid\~qid 필요시 <mark style="color:blue;">\[부루펜]</mark>
   * 부루펜은 **위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, NSAID 과민반응, 중증 신·간·심장 기능장애, 심한 고혈압, 심한 혈액이상, CABG 전후 통증 및 항암용 고용량 methotrexate 병용 등은 금기**임. 임신 말기 3개월은 금기이며 임신 20주 이후에는 원칙적으로 피함
   * 탈수·항응고제 병용 등 위험을 평가하고 다른 NSAID와 병용하지 않음. 단기간 최소 유효용량을 사용하며, 심한 통증·빠른 진행을 진통제로 가리지 않음
 
@@ -295,6 +295,8 @@ MRSA와 연쇄구균을 동시에 포괄해야 하면서 β-lactam 사용이 어
 > 부루펜 200 ㎎/T　1T prn(통증 시, 1일 3회까지) × 3일
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">부루펜 200 ㎎</mark>](https://health.kr/drug/A11A0500A0097)
+>
 > _✽항생제 병용의 소폭 이득과 부작용을 설명한 뒤 I&D 단독을 선택한 전형적인 단순 농양. Routine packing이나 국소 항생제 도포는 권장하지 않음. 24\~48시간 후 상처 재평가._
 
 > **처방례 2. 배농 후 주변 연조직염 동반, MRSA 위험 낮음**
@@ -303,6 +305,8 @@ MRSA와 연쇄구균을 동시에 포괄해야 하면서 β-lactam 사용이 어
 > 팔렉신캡슐 500 ㎎/C　4C #4 × 5일
 > 부루펜 200 ㎎/T　1T prn(통증 시, 1일 3회까지) × 3일
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">팔렉신캡슐 500 ㎎</mark>](https://health.kr/drug/A11A0570A0301) · [<mark style="color:blue;">부루펜 200 ㎎</mark>](https://health.kr/drug/A11A0500A0097) · [<mark style="color:blue;">오구멘틴 625 ㎎</mark>](https://health.kr/drug/A11A1130A0289)
 >
 > _✽충분히 배농되었고 주변 연조직염이 항생제를 필요로 하며 MRSA 위험이 낮은 경우. 단순 MSSA·연쇄구균 감염에서는 1세대 cephalosporin을 우선하며, 복합감염 가능성이 있으면 오구멘틴 625 ㎎(amoxicillin/clavulanate 500/125 ㎎) tid로 대체함. 팔렉신 qid는 지침 용법으로 허가 통상 횟수(1일 2\~3회)와 다름. 24\~48시간 후 재평가하고 5일 시점에 호전이 불충분하면 잔여 농양을 확인하여 7\~10일까지 연장 여부를 결정함._
 
@@ -313,6 +317,8 @@ MRSA와 연쇄구균을 동시에 포괄해야 하면서 β-lactam 사용이 어
 > 또는 영풍독시사이클린정 100 ㎎/T　2T #2 × 7일
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">셉트린정 80/400 ㎎</mark>](https://health.kr/drug/A11A0500A0065) · [<mark style="color:blue;">영풍독시사이클린정 100 ㎎</mark>](https://health.kr/drug/A11A2500A0389)
+>
 > _✽셉트린은 1회 2정, 하루 총 4정으로 TMP/SMX 160/800 ㎎ bid에 해당함. Talan 연구의 TMP/SMX 320/1,600 ㎎ bid는 셉트린 1회 4정, 하루 총 8정이며 허가 최대용량 범위를 초과함. 피부농양에 대한 셉트린·영풍독시사이클린정의 사용은 허가 외임. 신기능·고칼륨혈증 위험·금기·병용약 및 감수성을 확인함. 광범위한 비화농성 주변 연조직염이 있으면 연쇄구균을 포괄하는 β-lactam 병용 등을 고려함. 위 7일 처방례는 반응에 따라 조정하며, 셉트린 2정 bid ×7일이 Talan의 고용량 ×7일 또는 Daum의 표준용량 ×10일과 동일한 시험 요법은 아님. Doxycycline은 위 TMP/SMX RCT의 직접 시험 약제가 아님._
 
 > **처방례 4. 재발성 농양, 집락제거 병행** (활동성 감염 치료 완료 후 시작)
@@ -321,6 +327,8 @@ MRSA와 연쇄구균을 동시에 포괄해야 하면서 β-lactam 사용이 어
 > 비강용 mupirocin 2%　양쪽 전비공 bid × 5일 (비강용 제형 사용 가능 시)
 > 4% chlorhexidine 피부 세정　1일 1회 × 5일 (세정용 수성 제제)
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">에스와이무피로신나잘연고 2%</mark>](https://www.health.kr/drug/2015060300147)
 >
 > _✽위 bid ×5일은 국외 지침 요법임. 에스와이무피로신나잘연고의 허가 용법은 tid·약 3일이며 적응증도 특정 고위험군의 비강 MRSA 제균이므로, 이 처방례는 허가 범위와 구분되는 허가 외 사용임. 피부용 mupirocin을 비강용으로 임의 대체하지 않음. 비강용 제형 확보가 어렵다면 전문과·감염관리팀과 대안을 상의함. Chlorhexidine은 열린 농양강에 사용하지 않으며 제품별 사용법을 따름. 수건·침구·잠옷을 매일 세탁하고 개인위생 물품 공유를 금지. 집락제거만으로 재발을 완전히 막지 못하므로 국소 원인(화농성 한선염, 모소낭, 이물질 등) 평가가 우선._
 

@@ -207,10 +207,10 @@ flowchart TD
 
 #### <mark style="color:$primary;">경증 경구 치료</mark>
 
-* Cephalexin 500 ㎎ qid <mark style="color:blue;">\[팔렉신]</mark> - 1차 선택
-* Cefadroxil 500 ㎎ bid <mark style="color:blue;">\[듀리세프]</mark> - 1차 선택
+* Cephalexin 500 ㎎ qid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">팔렉신</mark>](https://health.kr/drug/A11A0570A0301)<mark style="color:blue;">]</mark> - 1차 선택
+* Cefadroxil 500 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">듀리세프</mark>](https://www.health.kr/drug/A11A0930A0171)<mark style="color:blue;">]</mark> - 1차 선택
 * Cephradine 500 ㎎ qid - 질병관리청 2026 실무지침의 동급 대안
-* Clindamycin 300\~450 ㎎ qid <mark style="color:blue;">\[훌그램]</mark> - 대체 선택(150 ㎎ 캡슐 1회 2\~3개)
+* Clindamycin 300\~450 ㎎ qid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">훌그램</mark>](https://health.kr/drug/A11A1270A0184)<mark style="color:blue;">]</mark> - 대체 선택(150 ㎎ 캡슐 1회 2\~3개)
   * β-lactam을 사용할 수 없고 감수성이 적절한 경우 고려; 훌그램은 다른 항생제로 치료가 적당하지 않은 중증 감염에 사용하도록 제한되어 있어 경증에서 자동으로 선택하지 않음
   * 설사·C. difficile 감염 위험 및 지역 내 감수성 고려 - 배양균이 erythromycin 내성·clindamycin 감수성으로 보고되면 inducible resistance 확인을 위한 D-test 결과를 확인
 
@@ -223,7 +223,7 @@ flowchart TD
 
 * Cephalexin 500 ㎎ qid는 질병관리청 2026 실무지침 용법임. 팔렉신의 허가 성인 용량은 1일 1\~4 g, 통상 500 ㎎ bid\~tid로 기재되어 있어 기본 투여 횟수와 구분함
 * Cefadroxil 500 ㎎ bid는 성인 피부·피부조직 감염 허가 용법인 **1일 1 g, 1\~2회 분할**에 해당함. 질병관리청 2026 표의 1,000 ㎎ bid는 더 높은 지침 용량이므로 구분함
-* 같은 제품의 소아 피부·피부조직 감염 허가 용법은 **1일 30 ㎎/㎏을 2회 분할**임. 조제 후 125 ㎎/5 ㎖는 25 ㎎/㎖이며, 성인 캡슐 처방례를 소아에게 그대로 적용하지 않음
+* 같은 제품의 소아 피부·피부조직 감염 허가 용법은 **1일 30 ㎎/㎏을 2회 분할**임. 조제 후 [125 ㎎/5 ㎖](https://health.kr/drug/A11A0930A0186)는 25 ㎎/㎖이며, 성인 캡슐 처방례를 소아에게 그대로 적용하지 않음
 * Cefadroxil의 **최소 10일**이라는 β-용혈성 사슬알균 감염 문구는 소아 **인두염·편도염** 용법 항목에 있으며, 피부감염 항목에는 별도 기간이 명시되어 있지 않음. 연조직염의 지침상 5일 요법과 구분하고 모든 연조직염에 10일을 일률적으로 적용하지 않음. 원인균·감염 부위·반응과 허가 문구를 함께 고려하여 기간을 결정함
 * 비복잡성 연조직염의 지침상 5일 요법과 달리, 훌그램 허가사항에는 β-용혈성 사슬알균 감염에 최소 10일 투여가 바람직하다는 문구가 있음. 팔렉신에는 대부분의 급성 감염에서 증상 소실 후 최소 2일간 투여를 계속한다는 문구가 있음. 5일을 모든 약제의 허가 기간으로 일반화하지 않으며, 남아 있는 피부 변색만으로 항생제를 계속 연장하지 않음
 
@@ -265,12 +265,12 @@ flowchart TD
 
 #### <mark style="color:$primary;">경구 항-MRSA 선택지 - 성인, 정상 신기능</mark>
 
-* TMP/SMX **160/800 ㎎ bid** <mark style="color:blue;">\[셉트린]</mark> - 셉트린정(TMP/SMX 80/400 ㎎/정) **1회 2정, 1일 2회**
+* TMP/SMX **160/800 ㎎ bid** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">셉트린</mark>](https://health.kr/drug/A11A0500A0065)<mark style="color:blue;">]</mark> - 셉트린정(TMP/SMX 80/400 ㎎/정) **1회 2정, 1일 2회**
   * 해외 지침의 범위는 1회 TMP/SMX 160/800\~320/1,600 ㎎ bid(셉트린정 2\~4정/회에 해당)
   * 셉트린정 허가 용법의 중증 감염 최대용량은 1회 3정임. 질병관리청 2026 확정적 치료 표의 1회 4정 bid도 이 허가용량과 구분함. **1회 4정 bid는 허가용량 밖**이므로 통상 처방례로 제시하지 않음
   * 셉트린정의 피부농양·연조직염 치료는 **허가 외 사용**
-* Doxycycline 100 ㎎ bid <mark style="color:blue;">\[신일모노독시엠]</mark> - 해당 품목의 피부농양·연조직염 치료는 **허가 외 사용**
-* Minocycline 초회 200 ㎎, 이후 100 ㎎ q12h <mark style="color:blue;">\[미노씬]</mark> - 대체 선택
+* Doxycycline 100 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">신일모노독시엠</mark>](https://health.kr/drug/A11A2070A0389)<mark style="color:blue;">]</mark> - 해당 품목의 피부농양·연조직염 치료는 **허가 외 사용**
+* Minocycline 초회 200 ㎎, 이후 100 ㎎ q12h <mark style="color:blue;">\[</mark>[<mark style="color:blue;">미노씬</mark>](https://health.kr/drug/A11AOOOOO7422)<mark style="color:blue;">]</mark> - 대체 선택
   * 50 ㎎ 캡슐로 초회 4개, 이후 1회 2개; 피부농양·연조직염 치료는 **허가 외 사용**
 * Clindamycin 300\~450 ㎎ qid <mark style="color:blue;">\[훌그램]</mark> - 대체 선택(감수성 확인 시; 150 ㎎ 캡슐 1회 2\~3개)
 
@@ -386,6 +386,8 @@ TMP/SMX와 doxycycline·minocycline의 β-용혈성 사슬알균 치료 신뢰�
 > 팔렉신 500 ㎎/C 4C  #4 × 5일
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">팔렉신 500 ㎎</mark>](https://health.kr/drug/A11A0570A0301)
+>
 > _✽Cephalexin 500 ㎎ qid. 해열·진통제는 증상이 있을 때만 별도로 선택함. 48\~72시간 후 재평가하고 5일까지 호전이 불충분하면 진단과 치료 기간을 재검토함._
 
 > **처방례 2. 경증 비화농성 연조직염, 복약 횟수 단순화**
@@ -393,6 +395,8 @@ TMP/SMX와 doxycycline·minocycline의 β-용혈성 사슬알균 치료 신뢰�
 > ```
 > 듀리세프 500 ㎎/C 2C  #2 × 5일
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">듀리세프 500 ㎎</mark>](https://www.health.kr/drug/A11A0930A0171)
 >
 > _✽Cefadroxil 500 ㎎ bid(1일 1 g), 정상 신기능 성인 기준. 신장애에서는 용량·투여 간격을 조절함. 5일은 비복잡성 연조직염이 호전하는 경우의 지침 요법임. 해열·진통제는 증상이 있을 때만 별도로 선택함. β-lactam 즉시형 과민반응과 신기능을 확인하고 48\~72시간 후 재평가함._
 

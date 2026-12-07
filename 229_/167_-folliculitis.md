@@ -182,8 +182,8 @@ flowchart TD
 
 * **routine으로 시행하지 않으며**, 위생 관리와 적절한 감염 치료에도 재발이 지속되는 경우 선택적으로 고려
 * 지침의 예 : 비강용 mupirocin 2% bid ×5일 + chlorhexidine body wash 매일 ×5일 + 수건·침구·의복 등 개인 물품 매일 세척
-  * **에스로반 등 피부용 mupirocin 연고는 비강·점막 사용 제형이 아니며 설명서에서 이러한 사용을 피하도록 안내함**; 피부용 연고를 비강용 제형과 동일하게 처방하지 않음
-  * 비강용 제형 예 : <mark style="color:blue;">\[에스와이무피로신나잘연고]</mark>; 허가 적응증은 특정 고위험군의 비강 MRSA 제균이며, 용법은 tid·필요한 최소 기간(약 3일)임. 위 IDSA의 bid ×5일 요법 및 일반 재발성 MSSA 감염의 탈집락과 허가 범위가 다르므로 구분하여 사용함
+  * **[에스로반](https://www.health.kr/drug/A11A2190A0223) 등 피부용 mupirocin 연고는 비강·점막 사용 제형이 아니며 설명서에서 이러한 사용을 피하도록 안내함**; 피부용 연고를 비강용 제형과 동일하게 처방하지 않음
+  * 비강용 제형 예 : <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에스와이무피로신나잘연고</mark>](https://www.health.kr/drug/2015060300147)<mark style="color:blue;">]</mark>; 허가 적응증은 특정 고위험군의 비강 MRSA 제균이며, 용법은 tid·필요한 최소 기간(약 3일)임. 위 IDSA의 bid ×5일 요법 및 일반 재발성 MSSA 감염의 탈집락과 허가 범위가 다르므로 구분하여 사용함
   * chlorhexidine은 눈·귀·점막을 피하고 제품별 세척·희석 지시를 따름
 * 대안으로 희석 표백제 목욕을 선택적으로 고려
   * 목표 sodium hypochlorite 농도 약 **0.005%**; 원액의 표시 농도와 물의 양을 확인하여 처방
@@ -211,12 +211,12 @@ flowchart TD
 #### <mark style="color:$primary;">외용제</mark>
 
 * benzoyl peroxide : 세균성 모낭염의 보조 치료로 **5% wash를 샤워 시 5\~7일** 사용할 수 있음
-  * benzoyl peroxide 2.5% 겔은 소량 qd(hs)로 시작하고 내약성에 따라 bid로 증량 가능 <mark style="color:blue;">\[파티마겔2.5%]</mark>(../%EB%B9%84%EB%B3%B4%ED%97%98/); 모낭염에는 허가 외 사용
+  * benzoyl peroxide 2.5% 겔은 소량 qd(hs)로 시작하고 내약성에 따라 bid로 증량 가능 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">파티마겔2.5%</mark>](https://www.health.kr/drug/v1hu9d3ad1elx)<mark style="color:blue;">]</mark>; 모낭염에는 허가 외 사용
   * wash와 바른 채 두는 겔은 제형·사용법이 다름; 건조·자극과 모발·옷감 탈색에 주의
 * mupirocin 2% 연고 : 얇게 도포, bid\~tid, 보통 5\~7일 <mark style="color:blue;">\[에스로반]</mark>
   * **허가 용법은 1일 2\~3회 10일간**이며, 위 5\~7일은 항생제 적정사용을 위한 단기 요법으로 허가 기간과 구분함. 반응이 없다고 자동으로 연장하지 않음
   * **신질환 환자, 임부·임신하고 있을 가능성이 있는 여성 및 수유부는 에스로반 투여금기**임. 신질환 금기는 PEG 기제의 손상 피부 흡수·신장 배설과 관련됨; 눈·구강·비강 점막에 사용하지 않음
-* clindamycin 1% 외용액 : 다른 적절한 외용 항균제를 사용하기 어려울 때 대안으로 고려, bid, 보통 5\~7일 <mark style="color:blue;">\[크레오신티외용액1%]</mark>(../%EB%B9%84%EB%B3%B4%ED%97%98/); 허가 적응증은 심상성여드름으로 모낭염에는 허가 외 사용
+* clindamycin 1% 외용액 : 다른 적절한 외용 항균제를 사용하기 어려울 때 대안으로 고려, bid, 보통 5\~7일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">크레오신티외용액1%</mark>](https://www.health.kr/drug/A11AKP08G0894)<mark style="color:blue;">]</mark>; 허가 적응증은 심상성여드름으로 모낭염에는 허가 외 사용
   * 크레오신티는 **clindamycin/lincomycin 과민반응, 국한성회장염·궤양성대장염·항생제 관련 대장염 병력 및 12세 이하 소아에 금기**임. 외용제라도 심한 설사·혈변이 나타나면 중단하고 평가함
 * 세균 감염이 의심되는 국소 병변에 단기간 사용; 장기·반복 사용은 내성 위험 때문에 피함
 * 3\~5일 내 호전이 없거나 악화되면 배양·진단·치료를 재평가함
@@ -227,7 +227,7 @@ flowchart TD
 #### <mark style="color:$primary;">MSSA(methicillin-susceptible S. aureus)</mark>
 
 * 광범위하거나 외용제만으로 부족한 경우 고려
-* cephalexin : 500 ㎎ qid, **우선 5\~7일**, 반응이 느리면 재평가 후 10일 정도까지 연장 여부를 판단 <mark style="color:blue;">\[팔렉신]</mark>
+* cephalexin : 500 ㎎ qid, **우선 5\~7일**, 반응이 느리면 재평가 후 10일 정도까지 연장 여부를 판단 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">팔렉신</mark>](https://health.kr/drug/A11A0570A0301)<mark style="color:blue;">]</mark>
 * cephalexin 500 ㎎ qid는 ACE 2026 보충표의 성인 용법임. 팔렉신 통상 용법은 500 ㎎ bid\~tid, 성인 1일 용량 범위는 1\~4 g임. 허가 적응증에는 연조직염·농가진·부스럼·옹종 등이 열거되어 있으나 단순 모낭염은 명시되어 있지 않음
 * cephalosporin 과민반응 환자에는 투여하지 않으며, penicillin 중증 즉시형/중증 지연형 알레르기 병력은 별도 평가함. 신장애에서는 감량·간격 조정이 필요함
 * 만성 모창이나 흉터성 탈모는 위 단기 요법만 반복하지 않고 피부과에서 진단·치료 기간을 개별화함
@@ -237,10 +237,10 @@ flowchart TD
 
 * 단순 모낭염에서 일률적인 경험적 MRSA 치료는 필요하지 않음
 * MRSA 위험이 높거나 배양에서 확인된 경우 감수성에 따라 선택
-  * TMP/SMX : 160/800 ㎎ bid ×5\~10d <mark style="color:blue;">\[셉트린]</mark>; 1정은 TMP/SMX 80/400 ㎎이므로 **1회 2정**
+  * TMP/SMX : 160/800 ㎎ bid ×5\~10d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">셉트린</mark>](https://health.kr/drug/A11A0500A0065)<mark style="color:blue;">]</mark>; 1정은 TMP/SMX 80/400 ㎎이므로 **1회 2정**
     * 모낭염은 허가 적응증에 포함되지 않으므로 **허가 외 사용**임. 위 1회 2정은 셉트린정의 일반 감염 허가 용량에 해당하지만 적응증은 별개임. IDSA의 MRSA 피부감염 용량 범위는 TMP/SMX 160/800\~320/1,600 ㎎ bid이며, 위 셉트린 1회 2정은 하한 용량의 예임; 감염 정도·체중·신기능을 고려하고 모든 모낭염에 고용량을 적용하지 않음
     * **임부·임신하고 있을 가능성이 있는 여성·수유부·G6PD 결핍 및 생후 2개월 미만은 금기**임. **Methotrexate와 병용금기**이며, ACEi/ARB·spironolactone 병용 시 고칼륨혈증, warfarin 병용 시 INR 상승에 주의함; 신기능·혈청 K를 확인하고 고위험군은 조기에 추적함
-  * doxycycline : 100 ㎎ bid ×5\~10d; 독시정 등에는 모낭염이 명시 적응증에 없어 **허가 외 사용**임. 통상 유지량은 1일 100 ㎎이며, 중증 감염의 100 ㎎ q12h 용법과 구분함
+  * doxycycline : 100 ㎎ bid ×5\~10d; [독시정](https://health.kr/drug/2014071100006) 등에는 모낭염이 명시 적응증에 없어 **허가 외 사용**임. 통상 유지량은 1일 100 ㎎이며, 중증 감염의 100 ㎎ q12h 용법과 구분함
 * TMP/SMX·doxycycline의 연쇄구균 치료 효과는 불확실하므로 비화농성 cellulitis 동반 시 β-lactam 병용 등 별도 치료가 필요할 수 있음
 * doxycycline은 임부·임신하고 있을 가능성이 있는 여성·수유부 및 12세 미만은 원칙적으로 금기임. 독시정에는 신부전·중증 간기능 이상·중증 근무력증도 금기로 명시됨. Retinoid 계열과 병용하지 않으며, 충분한 물로 복용하고 바로 눕지 않음; 광과민·식도 자극에 주의함
 * 농양이 동반되면 절개배농 필요 여부를 우선 평가
@@ -251,7 +251,7 @@ flowchart TD
 * 대부분 자연 호전하므로 **항생제는 routine으로 필요하지 않음**
 * 오염된 수영장·온수욕조 사용을 중단하고 냉·습포 등 대증치료
 * 지속되거나 중증인 경우, 면역저하 또는 전신 증상이 동반되는 경우 배양검사 및 감수성에 따른 항녹농균 치료를 고려
-  * ciprofloxacin : 500 ㎎ bid, 통상 7일을 예로 고려하고 중증·복합감염에서만 750 ㎎ bid 또는 14일까지의 치료 필요성을 개별 판단 <mark style="color:blue;">\[씨프로바이]</mark>; 경구 치료가 적절한 안정된 성인에서 감수성 확인 후 선택하고 반응에 따라 기간을 조정
+  * ciprofloxacin : 500 ㎎ bid, 통상 7일을 예로 고려하고 중증·복합감염에서만 750 ㎎ bid 또는 14일까지의 치료 필요성을 개별 판단 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">씨프로바이</mark>](https://www.health.kr/drug/2019081900007)<mark style="color:blue;">]</mark>; 경구 치료가 적절한 안정된 성인에서 감수성 확인 후 선택하고 반응에 따라 기간을 조정
   * 씨프로바이정은 250 ㎎ 제형을 기준으로 1회 500 ㎎ = 2정; 750 ㎎ 증량은 중증 복합감염에서 별도로 판단함
   * 위 용법은 녹농균 피부·연조직 감염 치료를 참고한 예이며, 단순 hot-tub 모낭염의 표준 항생제 요법을 의미하지 않음
   * 건염·건파열, 말초신경병증 등 중대한 이상반응 위험과 신기능을 확인; **18세 미만 성장기 청소년, 간질 및 quinolone 관련 힘줄장애 병력에는 금기**임. 중증 근무력증에서는 사용을 피함. Tizanidine 병용은 금기이며, ciprofloxacin-ketoprofen 병용금기도 확인함. Ketoprofen 경구·주사 진통제 사용 여부를 확인하고, 피부 외용제는 제품·제형별 허가사항과 DUR 적용 범위를 별도로 조회함 (☞ [통증](001_-pain.md)). 철분·칼슘·마그네슘 함유제와 투여 간격을 둠
@@ -269,11 +269,11 @@ flowchart TD
 * 아래 요법은 **Malassezia 모낭염에 대한 허가 외 사용**이며, 비듬·지루피부염·어루러기 허가 용법과 구분함
 * 정상 면역자의 경증·국소 병변은 외용 항진균제 우선
   * ketoconazole 2% 또는 econazole 1% **단일성분 크림** : qd\~bid ×2\~4주; steroid 복합제를 일반적인 모낭염 치료로 사용하지 않음
-  * ketoconazole 2% 샴푸 : 보조 또는 유지요법으로 주 2\~3회, 3\~5분 유지 후 세척 <mark style="color:blue;">\[니조랄2%액]</mark>; 심한 미란·손상 부위 및 자극이 심한 두피에는 사용을 피하고, 급성 병변에서 반응이 부족하면 크림 제형 등으로 조정
+  * ketoconazole 2% 샴푸 : 보조 또는 유지요법으로 주 2\~3회, 3\~5분 유지 후 세척 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">니조랄2%액</mark>](https://www.health.kr/drug/2018052500004)<mark style="color:blue;">]</mark>; 심한 미란·손상 부위 및 자극이 심한 두피에는 사용을 피하고, 급성 병변에서 반응이 부족하면 크림 제형 등으로 조정
   * selenium sulfide 외용제를 대안으로 고려할 수 있으며, 제형별 사용 가능 부위·접촉 시간을 확인함
 * 광범위·중등도 이상, 외용치료 실패 또는 면역저하에서는 경구 azole 고려; 임상 양상과 직접 현미경검사로 진단을 뒷받침한 후 사용
-  * 정상 면역 성인 예 : itraconazole 200 ㎎ qd ×1\~2주 <mark style="color:blue;">\[스포라녹스]</mark>
-  * 또는 fluconazole 200 ㎎ qd ×1\~2주 <mark style="color:blue;">\[푸루나졸]</mark>
+  * 정상 면역 성인 예 : itraconazole 200 ㎎ qd ×1\~2주 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">스포라녹스</mark>](https://www.health.kr/drug/2021071200003)<mark style="color:blue;">]</mark>
+  * 또는 fluconazole 200 ㎎ qd ×1\~2주 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">푸루나졸</mark>](https://health.kr/drug/A11A0431A0075)<mark style="color:blue;">]</mark>
   * 위 1\~2주 경구 요법은 **정상 면역자에 대한 EADV 2023 표 2의 선택지**이며, fluconazole의 근거 수준은 itraconazole보다 낮음. 면역저하자에서는 용량·기간·상호작용을 개별화하고 피부과 평가
   * 경구 azole 전 간질환·임신/수유 여부·주요 상호작용과 기저 간기능을 평가하고, 간질환·반복/장기 치료·간독성 약물 병용 등에서는 치료 중에도 추적함. **간질환이 동반된 Malassezia 모낭염은 외용 항진균제를 우선**함; 경구 ketoconazole은 사용하지 않음
   * itraconazole은 이와 같은 표재성 감염 치료에서 **심부전/심실기능 저하 또는 그 병력, 임부·임신하고 있을 가능성이 있는 여성·수유부에 금기**임. Simvastatin·lovastatin 등과의 병용금기를 확인함; 일반 캡슐은 식사 직후 복용하고 위산억제제에 의한 흡수 감소에 주의
@@ -285,8 +285,8 @@ flowchart TD
 ### <mark style="color:orange;">Demodex folliculitis</mark>
 
 * 진단이 불확실하면 rosacea, perioral dermatitis 등과 감별
-* topical ivermectin 1% 크림 : 이환부에 얇게 qd 도포를 고려 <mark style="color:blue;">\[수란트라크림1%]</mark>; 허가 적응증은 성인 주사의 염증성 병변으로, Demodex folliculitis에는 허가 외 사용
-* permethrin 5% <mark style="color:blue;">\[오메크린크림]</mark>(../%EB%B9%84%EB%B3%B4%ED%97%98/)도 피부과에서 대안으로 고려할 수 있으나, 허가 적응증은 옴이며 모낭충증에는 허가 외 사용; 얼굴 자극에 주의하고 옴의 전신 도포·세척 용법을 그대로 적용하지 않음
+* topical ivermectin 1% 크림 : 이환부에 얇게 qd 도포를 고려 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">수란트라크림1%</mark>](https://www.health.kr/drug/2016090100022)<mark style="color:blue;">]</mark>; 허가 적응증은 성인 주사의 염증성 병변으로, Demodex folliculitis에는 허가 외 사용
+* permethrin 5% <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오메크린크림</mark>](https://www.health.kr/drug/2015111700025)<mark style="color:blue;">]</mark>도 피부과에서 대안으로 고려할 수 있으나, 허가 적응증은 옴이며 모낭충증에는 허가 외 사용; 얼굴 자극에 주의하고 옴의 전신 도포·세척 용법을 그대로 적용하지 않음
 * 눈·점막을 피하고 눈꺼풀에 수란트라를 바르지 않음. 18세 미만의 안전성·유효성은 확립되지 않았음; 치료 기간과 반응은 개별화하고 2\~4주 내 재평가
 * 경구 ivermectin은 표준화된 단일 regimen이 확립되어 있지 않으므로 routine으로 제시하지 않으며, 중증·난치성 또는 진단이 불확실한 경우 피부과 진료를 권고
 
@@ -343,6 +343,8 @@ flowchart TD
 > 에스로반연고 2% 10 g/tube  병변에 얇게 1일 2~3회  5~7일
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">에스로반연고 2%</mark>](https://www.health.kr/drug/A11A2190A0223)
+>
 > _✽아주 경미하면 보존적 치료만으로 호전될 수 있음. 위 5\~7일은 단기 요법이며 허가 기간은 10일임. 신질환·임부·임신하고 있을 가능성이 있는 여성·수유부는 에스로반 투여금기. 3\~5일 내 호전이 없거나 악화되면 재평가하고 장기간 반복 사용하지 않음._
 
 > **처방례 2. 광범위 세균성 모낭염(MSSA 의심)**
@@ -350,6 +352,8 @@ flowchart TD
 > ```
 > 팔렉신캡슐500㎎  1회 1캡슐  1일 4회  7일
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">팔렉신캡슐 500 ㎎</mark>](https://health.kr/drug/A11A0570A0301)
 >
 > _✽광범위 병변, 깊은 감염, cellulitis 동반 또는 전신 증상 등 적응증이 있을 때 사용함. 48\~72시간 내 반응을 확인하고 보통 5\~7일 치료함. 반응이 느리면 원인을 재평가한 뒤 10일 정도까지 연장 여부를 판단함. 허가 용량은 성인 1일 1\~4 g, 통상 500 ㎎ bid\~tid이며 위 qid는 피부 감염 치료 지침 용법의 예임. 단순 모낭염은 팔렉신의 명시 적응증에 없으며 알레르기·신기능을 평가함. 경구 항생제에 외용 항생제를 일률적으로 병용하지 않음._
 
@@ -359,6 +363,8 @@ flowchart TD
 > 셉트린정(TMP/SMX 80/400㎎)  1회 2정  1일 2회  5일
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">셉트린정 80/400 ㎎</mark>](https://health.kr/drug/A11A0500A0065)
+>
 > _✽모낭염에는 허가 외 사용. Methotrexate 병용금기와 임신·수유·G6PD 결핍 등 금기를 적용하고 신기능·K를 확인함. 배양·감수성 결과 또는 명확한 MRSA 위험과 전신 치료 적응증을 함께 확인함. 치료 실패 시 다른 원인도 감별하며, 임상 반응에 따라 5\~10일 범위에서 조정함. 농양은 절개배농을 우선 평가하고, 비화농성 cellulitis 동반 시 연쇄구균 치료를 추가 검토함._
 
 > **처방례 4. 경증·국소 Malassezia 모낭염의 외용 보조요법**
@@ -367,6 +373,8 @@ flowchart TD
 > 니조랄2%액  병변 부위 주 2~3회  3~5분 유지 후 세척
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">니조랄2%액</mark>](https://www.health.kr/drug/2018052500004)
+>
 > _✽모낭염에는 허가 외 사용. 2\~4주 내 반응을 확인하며 반응이 부족하면 외용 azole 크림 등으로 조정함. 상부 흉배부·어깨의 가려운 단형성 구진농포이면서 면포가 없는 경우 우선 고려하고, 경구 항진균제 사용 전에는 직접 현미경검사 등으로 진단을 확인함._
 
 > **처방례 5. 경구 치료가 필요한 녹농균 피부 감염**
@@ -374,6 +382,8 @@ flowchart TD
 > ```
 > 씨프로바이정250㎎  1회 2정(500㎎)  1일 2회  7일
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">씨프로바이정 250 ㎎</mark>](https://www.health.kr/drug/2019081900007)
 >
 > _✽단순 hot-tub 모낭염에는 통상 항생제가 필요하지 않음. 지속·중증 병변 중 경구 치료가 가능한 안정된 성인에서 배양·감수성과 위험인자를 확인한 뒤 선택함. 전신독성·중증 면역저하 시 병원 평가 및 정주 치료를 고려하며, tizanidine 병용 금기와 fluoroquinolone의 중대한 이상반응 위험을 확인함._
 

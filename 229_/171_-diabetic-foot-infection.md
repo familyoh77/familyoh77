@@ -215,7 +215,7 @@ flowchart TB
 
 > 아래 용량은 정상 신·간기능 성인의 예임. 신기능·간기능, 체중, 투석 여부, 약물상호작용에 따라 조절하고 중등증 이상은 병원 프로토콜 및 감염 전문의 자문을 우선함. 지침상 권고와 허가·급여 인정은 구분함.
 
-<table><thead><tr><th width="170">임상 상황</th><th width="180">주요 표적</th><th>예시</th></tr></thead><tbody><tr><td>경증, 최근 항생제·내성균 위험 없음</td><td>MSSA, 사슬알균</td><td>cephalexin 500 ㎎ po qid <mark style="color:blue;">[팔렉신]</mark> 또는 amoxicillin/clavulanate 500/125 ㎎ po tid <mark style="color:blue;">[오구멘틴]</mark></td></tr><tr><td>경증, 즉시형 β-lactam 알레르기</td><td>MSSA, 사슬알균</td><td>clindamycin 300\~450 ㎎ po q6h (qid; 150 ㎎ 캡슐 2\~3개/회) <mark style="color:blue;">[훌그램]</mark>. 지역 내 내성률과 <em>C. difficile</em> 위험 확인</td></tr><tr><td>경증 + MRSA 위험</td><td>MRSA + 사슬알균</td><td>doxycycline 100 ㎎ po bid <mark style="color:blue;">[신일모노독시엠]</mark> <strong>+ cephalexin 500 ㎎ po qid</strong>, 또는 TMP/SMX 160/800 ㎎ po bid (<mark style="color:blue;">[셉트린정]</mark> 80/400 ㎎ 2T/회; <strong>피부·연조직 감염은 허가 외 사용</strong>) <strong>+ cephalexin 500 ㎎ po qid</strong>. 즉시형 β-lactam 알레르기에서는 감수성 자료와 환자 위험에 따라 대체 약제를 선택</td></tr><tr><td>중등증·중증, 녹농균·ESBL 위험 낮음</td><td>G(+), G(-), 필요시 혐기성균</td><td>ampicillin/sulbactam 3 g IV q6h <mark style="color:blue;">[유박신주]</mark>, 또는 ceftriaxone 2 g IV q24h <mark style="color:blue;">[트리악손주]</mark> + metronidazole 500 ㎎ IV/po q8h, 또는 대체 요법으로 ertapenem 1 g IV q24h <mark style="color:blue;">[인반즈주]</mark> 등</td></tr><tr><td>중증·괴사/허혈 또는 녹농균 위험</td><td>광범위 G(+), G(-), 혐기성균 ± 녹농균</td><td>piperacillin/tazobactam 4.5 g IV q6h 등의 병원 요법; 타조신 허가 통상 용법은 4.5 g q8h이고 감염 정도·부위에 따라 1일 18 g까지 증량 가능. 연장주입은 병원 프로토콜에 따름. ESBL 위험이 높으면 배양·지역 역학에 따라 carbapenem 고려</td></tr><tr><td>MRSA 위험 추가</td><td>위 요법 + MRSA</td><td>vancomycin(AUC 기반 TDM 및 신기능 조절) <mark style="color:blue;">[반코마이신주]</mark>, linezolid 600 ㎎ IV/po q12h <mark style="color:blue;">[자이복스]</mark> 또는 daptomycin 4 ㎎/㎏ IV q24h (복합성 피부·연조직 감염 허가 용량; 황색포도구균 균혈증은 6 ㎎/㎏ q24h) 중 하나를 상황에 맞게 추가·대체</td></tr></tbody></table>
+<table><thead><tr><th width="170">임상 상황</th><th width="180">주요 표적</th><th>예시</th></tr></thead><tbody><tr><td>경증, 최근 항생제·내성균 위험 없음</td><td>MSSA, 사슬알균</td><td>cephalexin 500 ㎎ po qid <mark style="color:blue;">[<a href="https://health.kr/drug/A11A0570A0301">팔렉신</a>]</mark> 또는 amoxicillin/clavulanate 500/125 ㎎ po tid <mark style="color:blue;">[<a href="https://health.kr/drug/A11A1130A0289">오구멘틴</a>]</mark></td></tr><tr><td>경증, 즉시형 β-lactam 알레르기</td><td>MSSA, 사슬알균</td><td>clindamycin 300\~450 ㎎ po q6h (qid; 150 ㎎ 캡슐 2\~3개/회) <mark style="color:blue;">[<a href="https://health.kr/drug/A11A1270A0184">훌그램</a>]</mark>. 지역 내 내성률과 <em>C. difficile</em> 위험 확인</td></tr><tr><td>경증 + MRSA 위험</td><td>MRSA + 사슬알균</td><td>doxycycline 100 ㎎ po bid <mark style="color:blue;">[<a href="https://health.kr/drug/A11A2070A0389">신일모노독시엠</a>]</mark> <strong>+ cephalexin 500 ㎎ po qid</strong>, 또는 TMP/SMX 160/800 ㎎ po bid (<mark style="color:blue;">[<a href="https://health.kr/drug/A11A0500A0065">셉트린정</a>]</mark> 80/400 ㎎ 2T/회; <strong>피부·연조직 감염은 허가 외 사용</strong>) <strong>+ cephalexin 500 ㎎ po qid</strong>. 즉시형 β-lactam 알레르기에서는 감수성 자료와 환자 위험에 따라 대체 약제를 선택</td></tr><tr><td>중등증·중증, 녹농균·ESBL 위험 낮음</td><td>G(+), G(-), 필요시 혐기성균</td><td>ampicillin/sulbactam 3 g IV q6h <mark style="color:blue;">[유박신주]</mark>, 또는 ceftriaxone 2 g IV q24h <mark style="color:blue;">[<a href="https://www.health.kr/drug/2018031900021">트리악손주</a>]</mark> + metronidazole 500 ㎎ IV/po q8h, 또는 대체 요법으로 ertapenem 1 g IV q24h <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11AOOOOO0568">인반즈주</a>]</mark> 등</td></tr><tr><td>중증·괴사/허혈 또는 녹농균 위험</td><td>광범위 G(+), G(-), 혐기성균 ± 녹농균</td><td>piperacillin/tazobactam 4.5 g IV q6h 등의 병원 요법; <a href="https://www.health.kr/drug/2012070400002">타조신</a> 허가 통상 용법은 4.5 g q8h이고 감염 정도·부위에 따라 1일 18 g까지 증량 가능. 연장주입은 병원 프로토콜에 따름. ESBL 위험이 높으면 배양·지역 역학에 따라 carbapenem 고려</td></tr><tr><td>MRSA 위험 추가</td><td>위 요법 + MRSA</td><td>vancomycin(AUC 기반 TDM 및 신기능 조절) <mark style="color:blue;">[반코마이신주]</mark>, linezolid 600 ㎎ <a href="https://health.kr/drug/A11AIIIII0010">IV</a>/<a href="https://health.kr/drug/A11AIIIII0009">po</a> q12h <mark style="color:blue;">[자이복스]</mark> 또는 daptomycin 4 ㎎/㎏ IV q24h (복합성 피부·연조직 감염 허가 용량; 황색포도구균 균혈증은 6 ㎎/㎏ q24h) 중 하나를 상황에 맞게 추가·대체</td></tr></tbody></table>
 
 중등증에서 모든 환자에게 광범위 그람음성균·혐기성균 표적이 필요한 것은 아님. 최근 항생제·내성균 위험이 없고 괴사·허혈이 없는 경우에는 더 좁은 요법을 선택할 수 있음. 혐기성균 표적은 특히 허혈·괴사·가스 형성 병변에서 필요함. Ertapenem은 녹농균·장알균을 표적하지 않으며, 위 β-lactam 요법은 MRSA를 표적하지 않음. Ertapenem은 더 좁은 약제가 적절한 경우의 일률적인 우선 선택제가 아님.
 
@@ -283,6 +283,8 @@ MRSA 위험은 특히 과거 MRSA 감염·집락 및 해당 병변의 배양 결
 > 팔렉신캡슐 500 ㎎  1C  qid  7일
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">팔렉신캡슐 500 ㎎</mark>](https://health.kr/drug/A11A0570A0301)
+>
 > _✽정상 신기능 성인의 cephalexin 500 ㎎ qid 지침 용법임. 최근 항생제·내성균 위험이 없고 급성·표재성인 경우의 예로, 국내 역학·배양에 따라 조정함. 복합균 가능성이 있으면 amoxicillin/clavulanate 500/125 ㎎ tid 등을 선택할 수 있음. 48시간 이내 초기 반응을 확인하고 호전하지 않거나 악화하면 재평가함. 7일을 고정 종료일로 삼지 않고 통상 1\~2주 범위에서 반응에 따라 결정함._
 
 > **처방례 2. 안정된 경증 감염 - MRSA 위험 있음**
@@ -292,6 +294,8 @@ MRSA 위험은 특히 과거 MRSA 감염·집락 및 해당 병변의 배양 결
 > 팔렉신캡슐 500 ㎎  1C  qid  7일
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">신일모노독시엠캡슐 100 ㎎</mark>](https://health.kr/drug/A11A2070A0389) · [<mark style="color:blue;">팔렉신캡슐 500 ㎎</mark>](https://health.kr/drug/A11A0570A0301)
+>
 > _✽MRSA와 사슬알균을 함께 표적하는 예임. Doxycycline의 족부 연조직 감염 치료는 허가 외 사용이며 신부전 등 위 금기를 적용함. 48시간 이내 초기 반응을 확인하고 배양 결과·임상 반응·알레르기·지역 감수성에 따라 약제와 기간을 조정함._
 
 > **처방례 3. 중등증 감염 - 그람음성균·혐기성균 표적이 필요한 경우**
@@ -300,6 +304,8 @@ MRSA 위험은 특히 과거 MRSA 감염·집락 및 해당 병변의 배양 결
 > 트리악손주 2 g  IV  q24h
 > Metronidazole 500 ㎎  IV/po  q8h
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">트리악손주 2 g</mark>](https://www.health.kr/drug/2018031900021)
 >
 > _✽심부 침범 또는 홍반 ≥2 ㎝인 중등증 감염 중 허혈·괴사 등으로 그람음성균·혐기성균 표적이 필요한 경우의 병원 치료 예임. 모든 중등증 감염에 metronidazole을 추가하지 않음. 배양 검체 채취, 배농·변연절제와 혈관 평가 및 입원 필요성 평가를 우선함. 항생제 투여 때문에 응급 이송이나 감염원 조절을 지연하지 않으며, 배양 결과에 따라 표적 치료로 전환함. 녹농균 위험 요인이 있으면 항균범위 확대를 고려함._
 
