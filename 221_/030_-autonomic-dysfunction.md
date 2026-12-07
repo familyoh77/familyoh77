@@ -478,7 +478,7 @@ flowchart TD
   * 금기 : 기관지 천식·COPD·기관지경련 병력, 저혈압, 중증 서맥·전도장애, 울혈심부전·조절되지 않는 심부전, 소아
   * 병용 금기 : rizatriptan, thioridazine
   * CCS 2020은 저용량 propranolol을 강한 권고(중등도 근거)로, HRS 2015는 Class IIb(고려 가능)로 제시 <mark style="color:$info;">\[CCS 2020; HRS 2015]</mark> - 근거의 한계를 함께 설명
-* ivabradine : 5 ㎎ bid 시작, 증상과 내약도에 따라 최대 [7.5](https://www.health.kr/drug/2009091100002) ㎎ bid까지 조절 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">프로코라란</mark>](https://www.health.kr/drug/2009091100001)<mark style="color:blue;">]</mark>
+* ivabradine : [5 ㎎](https://www.health.kr/drug/2009091100001) bid 시작, 증상과 내약도에 따라 최대 [7.5](https://www.health.kr/drug/2009091100002) ㎎ bid까지 조절 <mark style="color:blue;">\[프로코라란]</mark>
   * β차단제 불내성뿐 아니라 두드러진 빈맥에서 대안
   * 금기 : 투여 전 안정 시 심박수 ＜70회/분, 중증 저혈압(＜90/50 ㎜Hg), 동기능부전증후군·동방차단·3도 방실차단, 급성 심근경색·불안정 협심증·불안정 심부전, 중증 간장애, 강력한 CYP3A4 억제제(clarithromycin, itraconazole, ritonavir 등)·verapamil·diltiazem 병용
     * 해외 POTS 진료에서는 기립 빈맥을 기준으로 사용하나, 안정 시 심박수 ＜70회/분은 투여 전 금기에 해당함
