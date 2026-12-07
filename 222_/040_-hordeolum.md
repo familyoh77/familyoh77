@@ -11,7 +11,7 @@
 
 * 발생 부위 : 눈꺼풀 가장자리의 속눈썹 모낭과 Zeis샘 또는 Moll샘
 * 눈꺼풀 가장자리 피부 면에 압통성 농포가 관찰됨
-* 안검염·Demodex 감염 등이 동반되면 다발성 또는 재발성일 수 있음
+* <mark style="background-color:red;">눈꺼풀염(안검염)</mark>·Demodex 감염 등이 동반되면 다발성 또는 재발성일 수 있음
 * 수일 내 자연 배농되며 호전되는 경우가 많음
 
 ### <mark style="color:orange;">속다래끼 (내맥립종, Internal hordeolum, Internal Stye)</mark>
@@ -24,11 +24,11 @@
 ## <mark style="color:green;">원인</mark>
 
 * 주로 포도알균(_Staphylococcus_ spp., 특히 _S. aureus_)에 의한 감염
-* 분비샘 폐쇄와 분비물 정체, 안검염·MGD 등이 감염 발생에 관여할 수 있음
+* 분비샘 폐쇄와 분비물 정체, <mark style="background-color:red;">눈꺼풀염</mark>·MGD 등이 감염 발생에 관여할 수 있음
 
 ### <mark style="color:orange;">위험 인자</mark>
 
-* 과거 다래끼 병력, 만성 안검염(blepharitis), 마이봄샘 기능 장애(MGD) (☞ [안검염](039_-blepharitis.md))
+* 과거 다래끼 병력, 만성 <mark style="background-color:red;">눈꺼풀염</mark>(blepharitis), 마이봄샘 기능 장애(MGD) (☞ [<mark style="background-color:red;">눈꺼풀염</mark>](039_-blepharitis.md))
 * 손으로 눈을 자주 만지거나 비비는 습관, 불량한 눈꺼풀 위생
 * 콘택트렌즈의 부적절한 관리, 눈 화장 및 오염된 화장 도구
 * 지루피부염, ocular rosacea, 여드름
@@ -39,22 +39,22 @@
 
 * 국소 눈꺼풀 부종·발적, 통증·압통, 결절 또는 농포
 * 이물감·가려움이 동반될 수 있음
-* 경미한 결막 충혈은 가능하지만 심한 안구 충혈·광과민·시력 저하는 전형적이지 않음
+* 경미한 결막 충혈은 가능하지만 심한 안구 충혈·<mark style="background-color:red;">눈부심</mark>·시력 저하는 전형적이지 않음
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 안구 운동 시 통증 또는 안구 운동 제한, 복시, 안구 돌출(proptosis) `안와 연조직염` `골막하·안와 농양`
-* 원인이 확인되지 않은 시력 저하, 색각 저하 또는 상대구심동공운동장애(RAPD) `안와 연조직염` `시신경 압박`
-* 눈꺼풀 부종으로 안구 운동·시력·동공 진찰이 불가능한 경우 `안와 연조직염`
+* 안구 운동 시 통증 또는 안구 운동 제한, 복시, 안구 돌출(proptosis) `안와연조직염` `골막하·안와 농양`
+* 원인이 확인되지 않은 시력 저하, 색각 저하 또는 상대구심동공운동장애(RAPD) `안와연조직염` `시신경 압박`
+* 눈꺼풀 부종으로 안구 운동·시력·동공 진찰이 불가능한 경우 `안와연조직염`
 * 감염이 반대측 안와로 진행하면서 안구 운동 장애·뇌신경 이상이 생기거나, 심한 두통·구토·의식 변화가 동반되는 경우 `해면정맥동 혈전증` `두개강 내 합병증`
-* 빠르게 진행하는 부종과 함께 전신 독성·의식 변화 또는 패혈증이 의심되는 경우 `중증 눈꺼풀앞 연조직염` `안와 연조직염`
+* 빠르게 진행하는 부종과 함께 전신 독성·의식 변화 또는 패혈증이 의심되는 경우 `중증 눈꺼풀앞 연조직염` `안와연조직염`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
 * 발열 유무와 관계없이 눈꺼풀 발적·열감·압통이 병변 주변으로 퍼지는 경우 `눈꺼풀앞 연조직염`
-* 발열을 동반하여 빠르게 진행하는 눈꺼풀 부종(전신 상태는 유지) `눈꺼풀앞 연조직염` `초기 안와 연조직염`
+* 발열을 동반하여 빠르게 진행하는 눈꺼풀 부종(전신 상태는 유지) `눈꺼풀앞 연조직염` `초기 안와연조직염`
 * 큰 속다래끼가 시축을 가리거나 각막을 압박하는 경우, 뚜렷한 파동·농양 또는 심한 통증 `눈꺼풀 농양`\
   \- 시력 저하가 병변에 의한 가림·각막 압박으로 설명되지 않거나 원인 확인이 어려우면 즉각 조치&#x20;
 * 영아, 예방접종(Hib·폐렴구균) 미완료 소아, 면역저하 환자 또는 조절되지 않는 당뇨병 환자의 진행성 감염 `눈꺼풀앞 연조직염`
@@ -62,27 +62,27 @@
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
 * 적절한 자가 관리에도 수일간 완화 기미가 없거나 계속 커지는 경우 `눈꺼풀 농양`&#x20;
-* 급성 통증·발적이 가라앉았으나 2주 이상 종괴가 남는 경우 `산립종`
-* 재발성 다래끼 `안검염` `MGD` `Demodex 안검염`&#x20;
-* 동일 부위 반복, 속눈썹 소실, 궤양, 황색 종괴, 눈꺼풀 가장자리 구조 파괴 또는 치료에 반응하지 않는 일측성 안검염이 있는 경우(특히 고령) `피지선암`
+* 급성 통증·발적이 가라앉았으나 2주 이상 종괴가 남는 경우 `콩다래끼`
+* 재발성 다래끼 `눈꺼풀염` `MGD` `Demodex 눈꺼풀염`&#x20;
+* 동일 부위 반복, 속눈썹 소실, 궤양, 황색 종괴, 눈꺼풀 가장자리 구조 파괴 또는 치료에 반응하지 않는 일측성 <mark style="background-color:red;">눈꺼풀염</mark>이 있는 경우(특히 고령) `피지선암`
 
 ## <mark style="color:green;">진단</mark>
 
 * 일반적으로 검사 없이 임상적으로 진단
-* 시력, 동공 반응, 안구 운동, 안구 돌출 여부 및 각막·결막 상태를 확인하여 안와 연조직염과 다른 안구 질환을 배제
+* 시력, 동공 반응, 안구 운동, 안구 돌출 여부 및 각막·결막 상태를 확인하여 <mark style="background-color:red;">안와연조직염</mark>과 다른 안구 질환을 배제
 * 속다래끼가 의심되면 눈꺼풀 외번(eversion)으로 결막 면을 확인
 * 재발·비전형적 병변, 치료 실패, 면역저하 또는 광범위 감염에서는 배양검사를 선택적으로 고려
 * 안와 침범 소견이 있거나 눈꺼풀 부종으로 안구 진찰이 불가능하면 조영증강 안와·부비동 CT 등 긴급 영상검사 필요성을 평가하기 위해 응급실로 의뢰
-* 눈물길 안쪽의 종창은 눈물소관염·눈물주머니염, 수포성 병변은 HSV 안검염, 심한 안구 통증·광과민·시력 저하는 각막염·포도막염 등을 감별 (☞ [눈 충혈](037_-red-eye.md))
-* 양측성·비압통성 부종은 알레르기·접촉피부염, 피부절을 따라 분포하는 수포는 대상포진, 치료에 반응하지 않는 일측성 안검염이나 눈꺼풀 비후는 악성 병변을 감별
+* 눈물길 안쪽의 종창은 눈물소관염·<mark style="background-color:red;">누낭염</mark>, 수포성 병변은 HSV <mark style="background-color:red;">눈꺼풀염</mark>, 심한 안구 통증·<mark style="background-color:red;">눈부심</mark>·시력 저하는 각막염·포도막염 등을 감별 (☞ [눈 충혈](037_-red-eye.md))
+* 양측성·비압통성 부종은 알레르기·접촉피부염, 피부절을 따라 분포하는 수포는 대상포진, 치료에 반응하지 않는 일측성 <mark style="background-color:red;">눈꺼풀염</mark>이나 눈꺼풀 비후는 악성 병변을 감별
 
-### <mark style="color:orange;">다래끼 vs 산립종(콩다래끼) 감별</mark>
+### <mark style="color:orange;">다래끼 vs <mark style="background-color:red;">콩다래끼(산립종)</mark> 감별</mark>
 
-<table><thead><tr><th width="99">항목</th><th>다래끼 (Hordeolum)</th><th>산립종 (Chalazion)</th></tr></thead><tbody><tr><td><strong>병태</strong></td><td>주로 포도알균에 의한 급성 국소 감염·화농성 염증</td><td>meibomian gland 폐쇄 후 발생하는 비감염성 만성 육아종성 염증</td></tr><tr><td><strong>발생 위치</strong></td><td>겉다래끼: 눈꺼풀 가장자리의 속눈썹 모낭·Zeis/Moll샘<br>속다래끼: 눈꺼풀판 내 meibomian gland, 결막 면으로 돌출 가능</td><td>주로 눈꺼풀판 내 meibomian gland를 따라 위치</td></tr><tr><td><strong>통증·압통</strong></td><td>뚜렷함</td><td>초기에는 압통이 있을 수 있으나 성숙하면 대개 통증이 없거나 경미함</td></tr><tr><td><strong>발적·화농</strong></td><td>발적과 농포·배농 가능</td><td>성숙 병변에는 대개 뚜렷한 화농이 없음</td></tr><tr><td><strong>경과</strong></td><td>급성; 외맥립종은 수일 내 자연 배농·호전 가능<br>내맥립종은 자연 배농되지 않고 농양으로 지속될 수 있음</td><td>아급성·만성; 수 주\~수개월 지속 가능</td></tr><tr><td><strong>치료</strong></td><td>온찜질이 기본; 항생제는 동반 감염 범위에 따라 선택적 사용; 지속성 농양은 절개·배농 고려</td><td>온찜질; 지속 병변은 안과에서 병변 내 스테로이드 주사 또는 절개·소파술 고려</td></tr></tbody></table>
+<table><thead><tr><th width="99">항목</th><th>다래끼 (Hordeolum)</th><th><mark style="background-color:red;">콩다래끼</mark> (Chalazion)</th></tr></thead><tbody><tr><td><strong>병태</strong></td><td>주로 포도알균에 의한 급성 국소 감염·화농성 염증</td><td>meibomian gland 폐쇄 후 발생하는 비감염성 만성 육아종성 염증</td></tr><tr><td><strong>발생 위치</strong></td><td>겉다래끼: 눈꺼풀 가장자리의 속눈썹 모낭·Zeis/Moll샘<br>속다래끼: 눈꺼풀판 내 meibomian gland, 결막 면으로 돌출 가능</td><td>주로 눈꺼풀판 내 meibomian gland를 따라 위치</td></tr><tr><td><strong>통증·압통</strong></td><td>뚜렷함</td><td>초기에는 압통이 있을 수 있으나 성숙하면 대개 통증이 없거나 경미함</td></tr><tr><td><strong>발적·화농</strong></td><td>발적과 농포·배농 가능</td><td>성숙 병변에는 대개 뚜렷한 화농이 없음</td></tr><tr><td><strong>경과</strong></td><td>급성; <mark style="background-color:red;">겉다래끼는</mark> 수일 내 자연 배농·호전 가능<br><mark style="background-color:red;">속다래끼는</mark> 자연 배농되지 않고 농양으로 지속될 수 있음</td><td>아급성·만성; 수 주\~수개월 지속 가능</td></tr><tr><td><strong>치료</strong></td><td>온찜질이 기본; 항생제는 동반 감염 범위에 따라 선택적 사용; 지속성 농양은 절개·배농 고려</td><td>온찜질; 지속 병변은 안과에서 병변 내 스테로이드 주사 또는 절개·소파술 고려</td></tr></tbody></table>
 
-> 초기 염증성 산립종과 속다래끼는 임상적으로 구별하기 어려울 수 있음. 급성 통증·압통과 화농은 다래끼를 더 시사함
+> 초기 염증성 <mark style="background-color:red;">콩다래끼와</mark> 속다래끼는 임상적으로 구별하기 어려울 수 있음. 급성 통증·압통과 화농은 다래끼를 더 시사함
 >
-> 속다래끼의 급성 통증과 발적이 사라진 뒤 무통성 결절이 남는 경우, meibomian gland 폐쇄와 잔여 지질에 의한 만성 육아종성 염증, 즉 산립종으로 이행했을 가능성을 시사함
+> 속다래끼의 급성 통증과 발적이 사라진 뒤 무통성 결절이 남는 경우, meibomian gland 폐쇄와 잔여 지질에 의한 만성 육아종성 염증, 즉 <mark style="background-color:red;">콩다래끼로</mark> 이행했을 가능성을 시사함
 
 ***
 
@@ -97,15 +97,15 @@ flowchart TD
     Q2 -- "아니요" --> Q3["농양·중증 속다래끼·시축 영향?"]
     Q3 -- "예" --> ID["당일 안과 평가·배농 검토"]
     Q3 -- "아니요" --> HC["온찜질·눈꺼풀 위생"]
-    HC --> Q4["세균성 안검염·안검결막염 동반?"]
+    HC --> Q4["세균성 눈꺼풀염·눈꺼풀결막염 동반?"]
     Q4 -- "예" --> TA["국소 항생제 선택적 사용"]
     Q4 -- "아니요" --> OBS["항생제 없이 관찰"]
     TA --> Q5["추적 경과는?"]
     OBS --> Q5
     PS --> Q5
     Q5 -- "수일간 호전 없음·악화" --> RE["조기 재평가·확산 시 당일 평가"]
-    Q5 -- "2주 이상 잔여 종괴" --> CH["산립종 평가"]
-    Q5 -- "재발" --> RC["안검염·MGD·Demodex 평가"]
+    Q5 -- "2주 이상 잔여 종괴" --> CH["콩다래끼 평가"]
+    Q5 -- "재발" --> RC["눈꺼풀염·MGD·Demodex 평가"]
     Q5 -- "동일 부위 반복·속눈썹 소실·궤양" --> MAL["조기 안과 의뢰·생검 검토"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef question fill:#fff9c4,stroke:#ffe082
@@ -135,12 +135,12 @@ flowchart TD
 * 후향 관찰연구에서 보존적 치료에 국소 또는 경구 항생제를 추가해도 치료 성공률 개선이 관찰되지 않았으며, 일률적 처방을 뒷받침하는 근거가 부족함 <mark style="color:$info;">\[Eye Contact Lens 2022]</mark>
   * 국내 전문의 설문에서 경구 cephalosporin 처방이 흔한 것으로 보고되었으나, 치료 효과를 검증한 비교시험은 아님 <mark style="color:$info;">\[Korean J Ophthalmol 2025]</mark>
 * 자연 배농 자체만으로 국소 항생제를 일률적으로 사용하지 않음
-  * 세균성 전방 안검염·안검결막염 등 치료가 필요한 동반 감염이 있는 겉다래끼에서 선택적으로 고려함
+  * 세균성 <mark style="background-color:red;">앞눈꺼풀염(전-안검염)</mark>·<mark style="background-color:red;">눈꺼풀결막염</mark> 등 치료가 필요한 동반 감염이 있는 겉다래끼에서 선택적으로 고려함
 * 속다래끼는 국소 항생제의 도달과 효과가 제한적임
   * 국한된 농양이 지속되면 국소 항생제 확대보다 안과 절개·배농 여부를 평가
 * 단순하고 국한된 다래끼에는 전신 항생제를 일률적으로 사용하지 않음
   * 눈꺼풀앞 연조직염 등 주변 조직으로 감염이 확산된 경우 사용
-  * 중증 내맥립종이나 깊은 농양에서는 안과 평가에 따라 전신 항생제 및 배농을 고려함
+  * 중증 <mark style="background-color:red;">속다래끼나</mark> 깊은 농양에서는 안과 평가에 따라 전신 항생제 및 배농을 고려함
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
@@ -148,7 +148,7 @@ flowchart TD
   * 시판 온찜질 팩은 제품의 가열·사용 지침을 따름
   * 젖은 수건을 전자레인지에 직접 가열하면 국소 과열로 화상을 입을 수 있으므로 피함
 * 온찜질 직후 깨끗한 손으로 눈꺼풀을 가장자리 방향으로 부드럽게 마사지하면 배출에 도움이 될 수 있음
-* 눈꺼풀 세척(lid hygiene) : 딱지·분비물 또는 동반 안검염이 있을 때 눈꺼풀 전용 세정제나 미지근한 물로 부드럽게 세척
+* 눈꺼풀 세척(lid hygiene) : 딱지·분비물 또는 동반 <mark style="background-color:red;">눈꺼풀염</mark>이 있을 때 눈꺼풀 전용 세정제나 미지근한 물로 부드럽게 세척
 * 농포를 손으로 짜거나 바늘로 터뜨리지 않음
 
 ### <mark style="color:orange;">예방</mark>
@@ -157,13 +157,13 @@ flowchart TD
 * 다래끼가 있는 동안 콘택트렌즈와 눈 화장을 중단
 * 콘택트렌즈·화장 도구를 위생적으로 관리하고 눈 화장품을 다른 사람과 공동 사용하지 않음
 * 눈 화장을 매일 깨끗이 제거하고 오래되거나 병변 발생 전후 오염이 의심되는 마스카라·아이라이너는 교체
-* 안검염·MGD·지루피부염·ocular rosacea와 당뇨병 등 기저 질환 관리
+* <mark style="background-color:red;">눈꺼풀염</mark>·MGD·지루피부염·ocular rosacea와 당뇨병 등 기저 질환 관리
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
 ### <mark style="color:orange;">겉다래끼 - 국소 항생제의 선택적 사용</mark>
 
-* 대상 : 세균성 전방 안검염·안검결막염 등 치료가 필요한 동반 감염이 있는 겉다래끼
+* 대상 : 세균성 <mark style="background-color:red;">앞눈꺼풀염</mark>·<mark style="background-color:red;">눈꺼풀결막염</mark> 등 치료가 필요한 동반 감염이 있는 겉다래끼
 * 자연 배농 자체만으로, 또는 회복 촉진이나 2차 감염 예방을 목적으로 일률적으로 처방하지 않음
 * 항생제 선택은 동반 감염의 양상, 알레르기, 이전 항생제 사용 및 지역 감수성을 고려함
   * 불필요한 병용·장기 사용을 피하고 치료에 필요한 최소 기간 사용함
@@ -199,8 +199,8 @@ flowchart TD
 
 * 단순 다래끼 또는 큰 속다래끼의 통상적인 치료가 아님
 * 항생제-스테로이드 복합 점안제·안연고는 감염을 가리거나 악화시킬 수 있으므로 routine 사용하지 않음
-* 동반 안검염 등 별도의 적응증에서 안과 전문의가 선택적으로 사용할 수 있음
-* 산립종의 병변 내 triamcinolone 주사와 급성 화농성 다래끼 치료를 구분함
+* 동반 <mark style="background-color:red;">눈꺼풀염</mark> 등 별도의 적응증에서 안과 전문의가 선택적으로 사용할 수 있음
+* <mark style="background-color:red;">콩다래끼</mark>의 병변 내 triamcinolone 주사와 급성 화농성 다래끼 치료를 구분함
 
 ## <mark style="color:green;">시술 및 기타 처치</mark>
 
@@ -211,10 +211,10 @@ flowchart TD
 
 <table><thead><tr><th width="96">항목</th><th>일반적 접근</th><th>절개 방향</th><th>목적</th></tr></thead><tbody><tr><td><strong>겉다래끼</strong></td><td>피부 면</td><td>피부 주름선과 평행한 수평 절개</td><td>흉터 최소화</td></tr><tr><td><strong>속다래끼</strong></td><td>눈꺼풀 외번 후 결막 면</td><td>meibomian gland 주행과 평행한 수직 절개</td><td>주변 기름샘 손상 최소화</td></tr></tbody></table>
 
-> 외/내맥립종 명칭만으로 접근 경로를 고정하지 않음. \
-> 내맥립종도 피부 쪽으로 농양이 형성되면 피부를 통한 수평 절개로 배농할 수 있음.
+> <mark style="background-color:red;">겉/속다래끼</mark> 명칭만으로 접근 경로를 고정하지 않음. \
+> <mark style="background-color:red;">속다래끼</mark>도 피부 쪽으로 농양이 형성되면 피부를 통한 수평 절개로 배농할 수 있음.
 
-* 조직병리검사 : 연령과 관계없이 동일 부위 반복, 비전형적·치료 불응성 병변, 속눈썹 소실·궤양·황색 비후·눈꺼풀 가장자리 파괴 또는 난치성 일측 안검염이 있으면 안과에서 필요성을 평가함(고령에서 특히 주의). 단순히 2주 이상 남았다는 이유만으로 시행하지 않음
+* 조직병리검사 : 연령과 관계없이 동일 부위 반복, 비전형적·치료 불응성 병변, 속눈썹 소실·궤양·황색 비후·눈꺼풀 가장자리 파괴 또는 난치성 일측 <mark style="background-color:red;">눈꺼풀염</mark>이 있으면 안과에서 필요성을 평가함(고령에서 특히 주의). 단순히 2주 이상 남았다는 이유만으로 시행하지 않음
 
 ### <mark style="color:orange;">치료 후 화농성 육아종 감별</mark>
 
@@ -242,8 +242,8 @@ flowchart TD
 * 영아는 안와 침범 여부를 평가하기 어렵거나 발열·광범위 부종이 있으면 당일 평가 문턱을 낮춤
 * 1세 미만 또는 예방접종(Hib·폐렴구균) 미완료 소아의 눈꺼풀앞 연조직염은 입원 치료 문턱을 낮춤
   * 특히 Hib 예방접종 미완료 소아의 눈꺼풀앞 연조직염은 중증 감염에 준하여 당일 전문 평가·입원 치료 여부를 판단함 [RCH 2026]
-* 반복성·다발성 병변에서는 안검염, 소아 blepharokeratoconjunctivitis, MGD 및 Demodex 관련 안검염을 평가
-* 큰 상안검 병변이나 산립종성 결절이 지속되어 시축을 가리거나 각막난시·약시 위험이 있으면 소아안과 의뢰
+* 반복성·다발성 병변에서는 <mark style="background-color:red;">눈꺼풀염</mark>, 소아 blepharokeratoconjunctivitis, MGD 및 Demodex 관련 <mark style="background-color:red;">눈꺼풀염</mark>을 평가
+* 큰 <mark style="background-color:red;">위눈꺼풀</mark> 병변이나 <mark style="background-color:red;">콩다래끼</mark>성 결절이 지속되어 시축을 가리거나 각막난시·약시 위험이 있으면 소아안과 의뢰
 
 * [UCSF IDMP - 소아 눈꺼풀앞 연조직염](https://idmp.ucsf.edu/content/periorbital-preseptal-cellulitis)
 
@@ -253,23 +253,23 @@ flowchart TD
 
 **Step 1. 기저 질환 평가**
 
-* [안검염](039_-blepharitis.md), MGD, 지루피부염, ocular rosacea 동반 여부 확인
+* [<mark style="background-color:red;">눈꺼풀염</mark>](039_-blepharitis.md), MGD, 지루피부염, ocular rosacea 동반 여부 확인
 * 당뇨병과 면역저하 상태 확인; 임상적으로 필요하면 혈당 조절 상태 점검
 
-**Step 2. Demodex 관련 안검염 감별**
+**Step 2. Demodex 관련 <mark style="background-color:red;">눈꺼풀염</mark> 감별**
 
-* 짧은 간격으로 재발하는 겉다래끼, 다발성 병변, 전방 안검염 또는 속눈썹 기저부의 원통형 비듬(collarette)이 있으면 감별 고려
+* 짧은 간격으로 재발하는 겉다래끼, 다발성 병변, <mark style="background-color:red;">앞눈꺼풀염</mark> 또는 속눈썹 기저부의 원통형 비듬(collarette)이 있으면 감별 고려
 * 국내 관찰연구에서 재발성 다래끼군의 Demodex 검출률이 대조군보다 높았지만(59.5% vs 17.5%), 인과관계가 확립된 것은 아님 <mark style="color:$info;">\[Sci Rep 2021]</mark>
   * 절개·소파술 후 3개월 이내 재발을 대상으로 한 연구로, 일반 외래 환자에게 일반화하는 데 한계가 있음
-* tea tree oil의 효과는 불확실하며 자극·접촉피부염·안구표면 독성이 가능함
+* tea tree oil의 효과는 불확실하며 자극·접촉피부염·<mark style="background-color:red;">안구 표면</mark> 독성이 가능함
   * 원액이나 자가 희석액을 눈꺼풀에 직접 도포하지 않고, 눈꺼풀용 상용 제제 또는 안과 지시에 따라 사용
-* lotilaner 0.25% 점안액 : Demodex 안검염 치료제(국내 허가·유통 확인 안 됨)
+* lotilaner 0.25% 점안액 : Demodex <mark style="background-color:red;">눈꺼풀염</mark> 치료제(국내 허가·유통 확인 안 됨)
   * 다래끼 재발 예방 효과는 확립되지 않음
 
-**Step 3. MGD·안검염·ocular rosacea 병행 치료**
+**Step 3. MGD·<mark style="background-color:red;">눈꺼풀염</mark>·ocular rosacea 병행 치료**
 
 * 온찜질과 눈꺼풀 위생을 장기적으로 유지
-* doxycycline은 재발성 다래끼 자체의 예방약이 아니라, 동반된 MGD·후방 안검염·ocular rosacea의 치료가 필요한 성인에서 선택적으로 고려하는 허가 외 사용임. 용량과 기간은 [안검염](039_-blepharitis.md) 챕터에 따름; 12세 미만 소아·임부·수유부 금기(국내 허가사항)
+* doxycycline은 재발성 다래끼 자체의 예방약이 아니라, 동반된 MGD·<mark style="background-color:red;">뒤눈꺼풀염(후-안검염)</mark>·ocular rosacea의 치료가 필요한 성인에서 선택적으로 고려하는 허가 외 사용임. 용량과 기간은 [<mark style="background-color:red;">눈꺼풀염</mark>](039_-blepharitis.md) 챕터에 따름; 12세 미만 소아·임부·수유부 금기(국내 허가사항)
 * 후향 관찰연구에서 항염 목적 장기·저용량 항생제 사용(doxycycline 2주 초과 및/또는 100 ㎎ bid 미만 등)은 다래끼 재발 증가와 연관되었으나(보정 상대위험비, adjusted RR 6.55; 95% CI 1.82\~23.56), 적응증에 따른 교란 가능성이 있어 약제가 재발을 유발한다고 단정할 수 없음
 * 재발성 다래끼 예방만을 목적으로 routine 사용하지 않음 <mark style="color:$info;">\[Eye Contact Lens 2022]</mark>
 
@@ -286,7 +286,7 @@ flowchart TD
 >
 > 약물 처방 없이 온찜질·부드러운 마사지와 경과 관찰이 기본임. 항생제가 회복률을 높인다는 근거는 부족함.
 
-> **처방례 1. 세균성 전방 안검염·안검결막염이 동반된 겉다래끼**
+> **처방례 1. 세균성 <mark style="background-color:red;">앞눈꺼풀염</mark>·<mark style="background-color:red;">눈꺼풀결막염</mark>이 동반된 겉다래끼**
 >
 > ```
 > 푸가신점안액 0.3% 5 ㎖/병  1방울 tid  ×5~7d
@@ -304,7 +304,7 @@ flowchart TD
 >
 > 약제 정보: [팔렉신·500 ㎎](https://www.health.kr/drug/A11A0570A0301)
 >
-> _✽안구 돌출·시력 저하·안구 운동 제한 또는 운동 시 통증이 없는지 먼저 확인함. 안구 진찰이 충분히 가능하고 전신 상태가 양호하며 경구 복용·추적이 가능한 성인 경증 환자에 적용함. 24\~48시간 내 반드시 재평가하고, 호전이 없거나 악화하면 안와 연조직염 및 농양을 재평가하여 의뢰함. 중증 감염, 영아, 면역저하 또는 추적이 어려운 환자에게 이 외래 처방례를 적용하지 않음. 신기능에 따라 용량 조절이 필요할 수 있음._
+> _✽안구 돌출·시력 저하·안구 운동 제한 또는 운동 시 통증이 없는지 먼저 확인함. 안구 진찰이 충분히 가능하고 전신 상태가 양호하며 경구 복용·추적이 가능한 성인 경증 환자에 적용함. 24\~48시간 내 반드시 재평가하고, 호전이 없거나 악화하면 <mark style="background-color:red;">안와연조직염</mark> 및 농양을 재평가하여 의뢰함. 중증 감염, 영아, 면역저하 또는 추적이 어려운 환자에게 이 외래 처방례를 적용하지 않음. 신기능에 따라 용량 조절이 필요할 수 있음._
 
 > **처방례 3. 부비동염 동반 또는 부비동 기원이 의심되는 성인의 경증 눈꺼풀앞 연조직염**
 >
@@ -365,7 +365,7 @@ flowchart TD
 
 > **언제 다시 병원을 방문해야 하나요?**
 >
-> * **즉시 응급 진료:** 눈을 움직일 때 통증·운동 제한, 복시·안구 돌출, 깜박이거나 분비물을 닦아도 지속되는 시력 저하, 심한 안구 충혈·광과민·두통·구토, 또는 발열 여부와 관계없이 빠른 부종 확산과 함께 심한 쇠약·처짐·의식 변화가 나타나는 경우
+> * **즉시 응급 진료:** 눈을 움직일 때 통증·운동 제한, 복시·안구 돌출, 깜박이거나 분비물을 닦아도 지속되는 시력 저하, 심한 안구 충혈·<mark style="background-color:red;">눈부심</mark>·두통·구토, 또는 발열 여부와 관계없이 빠른 부종 확산과 함께 심한 쇠약·처짐·의식 변화가 나타나는 경우
 > * **당일 진료:** 발열이 없더라도 눈꺼풀 발적·열감·통증·부종이 주변으로 빠르게 퍼지거나, 발열이 동반되는 경우
 > * **조기 진료:** 온찜질에도 수일간 완화 기미가 없거나 병변이 커지는 경우. 빠른 진행·감염 확산 또는 응급 증상이 있으면 위 기준에 따라 진료받으십시오.
 > * **가까운 시일 내 예약 진료:** 급성 염증이 가라앉은 뒤에도 2주 이상 종괴가 남거나 같은 부위에 반복되는 경우, 속눈썹 소실·궤양·눈꺼풀 변형이 있는 경우, 또는 배농 후 쉽게 출혈하고 빠르게 자라는 붉은 조직이 생기는 경우
@@ -384,7 +384,7 @@ flowchart TD
 * \[Sci Rep 2021] [Jun SY, et al. Clinical characteristics of Demodex-associated recurrent hordeola: an observational, comparative study. Sci Rep. 2021;11(1):21398.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8560857/) - 재발성 다래끼군의 Demodex 검출률(59.5% vs 17.5%)
 * [Lindsley K, Nichols JJ, Dickersin K. Non-surgical interventions for acute internal hordeolum. Cochrane Database Syst Rev. 2017;1:CD007742.](https://doi.org/10.1002/14651858.CD007742.pub4) - 속다래끼 보존 치료의 무작위시험 근거 부족
 * [American Academy of Ophthalmology. What Are Chalazia and Styes?](https://www.aao.org/eye-health/diseases/what-are-chalazia-styes) - 환자 교육 자료; 알고리듬 참고 문헌 (확인일 2026-11-13)
-* [The Royal Children's Hospital Melbourne. Clinical Practice Guidelines: Periorbital and orbital cellulitis.](https://www.rch.org.au/clinicalguide/guideline_index/Periorbital_and_orbital_cellulitis/) - 소아 눈꺼풀앞·안와 연조직염의 평가와 입원 기준; 알고리듬 참고 문헌 (확인일 2026-11-13)
+* [The Royal Children's Hospital Melbourne. Clinical Practice Guidelines: Periorbital and orbital cellulitis.](https://www.rch.org.au/clinicalguide/guideline_index/Periorbital_and_orbital_cellulitis/) - 소아 눈꺼풀앞·<mark style="background-color:red;">안와연조직염</mark>의 평가와 입원 기준; 알고리듬 참고 문헌 (확인일 2026-11-13)
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
@@ -410,7 +410,7 @@ flowchart TD
 
 * **온찜질** : 화상을 입지 않을 정도의 따뜻한 수건을 감은 눈꺼풀 위에 한 번에 10\~15분씩 하루 3\~5회 올려놓으십시오. 젖은 수건을 전자레인지에 직접 가열하면 일부가 지나치게 뜨거워져 눈꺼풀 화상을 일으킬 수 있으므로 피하십시오.
 * **부드러운 마사지** : 찜질 후 깨끗한 손으로 눈꺼풀을 가장자리 방향으로 가볍게 마사지할 수 있습니다. 농포 자체를 강하게 누르지는 마십시오.
-* **눈꺼풀 세척** : 딱지나 분비물이 있거나 안검염이 동반되었다면 눈꺼풀 전용 세정제 또는 미지근한 물로 눈꺼풀 가장자리를 부드럽게 닦으십시오.
+* **눈꺼풀 세척** : 딱지나 분비물이 있거나 <mark style="background-color:red;">눈꺼풀염</mark>이 동반되었다면 눈꺼풀 전용 세정제 또는 미지근한 물로 눈꺼풀 가장자리를 부드럽게 닦으십시오.
 * **직접 터뜨리지 마십시오** : 손으로 짜거나 바늘로 터뜨리면 조직이 손상되고 감염이 퍼질 수 있습니다.
 * 다래끼가 나아질 때까지 콘택트렌즈와 눈 화장을 중단하십시오.
 
@@ -425,15 +425,15 @@ flowchart TD
 * 눈을 만지기 전에 손을 씻고 눈을 비비지 마십시오.
 * 콘택트렌즈와 화장 도구를 청결하게 관리하고 눈 화장품을 다른 사람과 함께 사용하지 마십시오.
 * 눈 화장을 매일 깨끗이 제거하고, 오래되거나 오염이 의심되는 마스카라·아이라이너는 교체하십시오.
-* 안검염·지루피부염·ocular rosacea·당뇨병이 있다면 함께 관리하십시오.
-* 반복적으로 발생하면 마이봄샘 기능 장애나 Demodex 관련 안검염 등이 있는지 안과 진료를 받으십시오. Demodex가 의심되더라도 tea tree oil 원액이나 자가 희석액을 눈꺼풀에 직접 바르지 마십시오.
-* 재발성 다래끼를 예방할 목적으로 항생제를 장기간 복용하지 마십시오. 반복되는 경우에는 안검염·마이봄샘 기능 장애·피부질환 등 원인을 먼저 평가해야 합니다.
+* <mark style="background-color:red;">눈꺼풀염</mark>·지루피부염·ocular rosacea·당뇨병이 있다면 함께 관리하십시오.
+* 반복적으로 발생하면 마이봄샘 기능 장애나 Demodex 관련 <mark style="background-color:red;">눈꺼풀염</mark> 등이 있는지 안과 진료를 받으십시오. Demodex가 의심되더라도 tea tree oil 원액이나 자가 희석액을 눈꺼풀에 직접 바르지 마십시오.
+* 재발성 다래끼를 예방할 목적으로 항생제를 장기간 복용하지 마십시오. 반복되는 경우에는 <mark style="background-color:red;">눈꺼풀염</mark>·마이봄샘 기능 장애·피부질환 등 원인을 먼저 평가해야 합니다.
 
 #### <mark style="color:$primary;">이럴 때는 즉시 응급 진료를 받으세요</mark>
 
 * 눈을 움직일 때 아프거나 눈이 잘 움직이지 않는 경우
 * 물체가 둘로 보이거나 눈이 튀어나와 보이는 경우
-* 깜박이거나 분비물을 닦아도 시력 저하가 지속되거나, 심한 안구 충혈·광과민·심한 두통·구토가 생기는 경우
+* 깜박이거나 분비물을 닦아도 시력 저하가 지속되거나, 심한 안구 충혈·<mark style="background-color:red;">눈부심</mark>·심한 두통·구토가 생기는 경우
 * 눈꺼풀 부종과 발적이 빠르게 퍼지면서, 열이 없더라도 심하게 처지거나 의식이 흐려지는 등 전신 상태가 나빠지는 경우
 * 부종 때문에 눈을 충분히 뜰 수 없어 시력이나 눈의 움직임을 확인하기 어려운 경우
 
@@ -459,7 +459,7 @@ flowchart TD
 
 **Q. 다래끼를 손으로 짜면 빨리 낫나요?** A. 손이나 바늘로 터뜨리면 조직 손상과 감염 확산 위험이 있습니다. 온찜질로 자연 배농을 돕고, 배농이 필요하면 안과에서 안전하게 시행해야 합니다.
 
-**Q. 피곤하거나 스트레스를 받으면 다래끼가 생기나요?** A. 피로나 스트레스가 직접적인 주요 원인으로 확립된 것은 아닙니다. 안검염, 마이봄샘 기능 장애, 눈 위생과 당뇨병 등이 더 잘 알려진 관련 요인입니다.
+**Q. 피곤하거나 스트레스를 받으면 다래끼가 생기나요?** A. 피로나 스트레스가 직접적인 주요 원인으로 확립된 것은 아닙니다. <mark style="background-color:red;">눈꺼풀염</mark>, 마이봄샘 기능 장애, 눈 위생과 당뇨병 등이 더 잘 알려진 관련 요인입니다.
 
 **Q. 항생제를 사용해야 더 빨리 낫나요?** A. 단순 다래끼는 항생제 없이도 좋아지는 경우가 많고, 항생제를 추가해도 치료 성공률이 높아진다는 근거는 부족합니다. 항생제 안약·안연고·먹는 약은 모든 다래끼에 필요한 것이 아니며, 고름이 저절로 빠지는 것 자체는 회복 과정일 수 있습니다. 주변 피부로 감염이 퍼지거나 눈꺼풀 가장자리의 세균 감염이 함께 있는 경우 등 특정 상황에서만 의사가 선택합니다. 심한 속다래끼는 안과 평가에 따라 먹는 항생제나 배농이 필요할 수 있습니다.
 

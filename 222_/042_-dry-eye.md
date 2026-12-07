@@ -8,7 +8,7 @@
   * 2007년 TFOS DEWS부터 "Disease"를 사용; "Syndrome"은 원인 불명의 증후군 뉘앙스가 있어 질환 서술에서는 DED를 선호함(질병코드 등 기존 명칭은 그대로 사용)
 * 분류 : 환자를 ADDE/EDE 중 하나로만 고정 분류하지 않고, 다음 원인 기전을 개별적으로 확인하여 복수의 원인을 동시에 치료
   1. 눈물막 결핍 : 지질, 수성 눈물, mucin/glycocalyx
-  2. 눈꺼풀 이상 : 불완전 깜박임·안검폐쇄 이상, 안검연 질환·MGD
+  2. 눈꺼풀 이상 : 불완전 깜박임·<mark style="background-color:red;">눈꺼풀 닫힘</mark> 이상, <mark style="background-color:red;">눈꺼풀 가장자리</mark> 질환·MGD
   3. 안구 표면 이상 : 구조적 이상, 신경기능 이상, 세포 손상·장벽 파괴, 일차 염증·산화스트레스
   * 전통적 임상 표현형인 수성 눈물 결핍형(ADDE), 증발과다형(EDE), 혼합형도 병태 파악에 보조적으로 사용 가능하며 실제로는 중복이 흔함
 * DED 진단에는 증상과 객관적 항상성 이상 소견이 모두 필요함
@@ -43,7 +43,7 @@
 
 * 눈물막 지질층 결핍으로 인한 과도한 눈물 증발
 * Meibomian gland dysfunction(MGD)이 가장 흔한 원인
-* 유발 요인 : 안검열 이상(눈꺼풀틈 확대 등), 안검 내반/외반, Bell's palsy, 알레르기, 콘택트렌즈 착용, 안약의 잦은 장기 사용(특히 보존제 함유 안약)
+* 유발 요인 : <mark style="background-color:red;">눈꺼풀틈 이상(확대 등)</mark>, <mark style="background-color:red;">눈꺼풀</mark> 내반/외반, Bell's palsy, 알레르기, 콘택트렌즈 착용, 안약의 잦은 장기 사용(특히 보존제 함유 안약)
   * 건조한 환경(예: 냉/온풍기 사용, 높은 고도), 자극(예: 담배 연기)
   * 눈 깜빡임 감소 : IT 기기·화면 사용, 독서, 운전, 파킨슨병
 * 영양 결핍(예: Vit A 결핍) : 지질층보다 결막 술잔세포 소실·각화에 따른 mucin 결핍과 안구 표면 손상이 주된 기전
@@ -84,7 +84,7 @@
 * 화농성 분비물 또는 각막 침윤 의심 `세균성 각막염`
 * 심한 안구통(deep eye pain)·눈부심, 깊은 충혈 `공막염` `포도막염`
 * 한쪽 눈에 갑자기 생긴 통증·눈부심·시력 변화 또는 이물감·분비물 동반 `각막 이물` `감염성 각막염`
-* 안검폐쇄부전이나 각막 감각 저하와 함께 지속성 상피결손 `노출각막병증` `신경영양각막염`
+* <mark style="background-color:red;">눈꺼풀닫힘부전</mark>이나 각막 감각 저하와 함께 지속성 상피결손 `노출각막병증` `신경영양각막염`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
@@ -103,8 +103,8 @@
   * fluorescein tear breakup time(FBUT) : 비침습 검사를 할 수 없을 때 형광염색액을 최소량 점안하고 ＜5초를 양성으로 판정(TFOS DEWS III); ADES 진단기준에서는 TFBUT ≤5초
   * tear osmolarity : ≥308 mOsm/L (또는 양안 차이 ＞8 mOsm/L)
     * 절단값은 TearLab 장비에서 확립된 값
-  * 안구 표면 염색 : 각막 fluorescein punctate spot ＞5개, 결막 lissamine green spot ＞9개 또는 안검연 염색 길이 ≥2 ㎜이면서 폭 ≥25%
-  * 검사는 덜 침습적인 검사부터 시행. 검사 1가지만 음성인 경우 DED를 배제하지 않으며, 배제를 위해서는 최소 2가지 항상성 지표를 평가함(염색은 각막뿐 아니라 결막·안검연도 함께 평가)
+  * 안구 표면 염색 : 각막 fluorescein punctate spot ＞5개, 결막 lissamine green spot ＞9개 또는 <mark style="background-color:red;">눈꺼풀 가장자리</mark> 염색 길이 ≥2 ㎜이면서 폭 ≥25%
+  * 검사는 덜 침습적인 검사부터 시행. 검사 1가지만 음성인 경우 DED를 배제하지 않으며, 배제를 위해서는 최소 2가지 항상성 지표를 평가함(염색은 각막뿐 아니라 결막·<mark style="background-color:red;">눈꺼풀 가장자리</mark>도 함께 평가)
 * Schirmer's test : 5분 후 ≤5 ㎜ wetting → 수성 눈물 결핍 기전 시사(DED 자체의 필수 확진 검사는 아님)
 * MGD 평가 : meibomian gland expressibility, 눈꺼풀 가장자리 관찰
   * Meibography(마이봄샘 촬영)로 마이봄샘 위축·소실 및 구조적 손상 평가 가능
@@ -130,7 +130,7 @@
 
 #### <mark style="color:$primary;">원인 기전(driver) 평가</mark>
 
-<table><thead><tr><th width="139">영역</th><th>핵심 평가</th><th>치료 방향</th></tr></thead><tbody><tr><td>눈물막 결핍</td><td>지질층·meibum 상태, tear meniscus, Schirmer, mucin/glycocalyx 관련 염색</td><td>성분에 맞춘 윤활제·지질 보충, 눈물 보존 또는 분비 촉진</td></tr><tr><td>눈꺼풀 이상</td><td>불완전 깜박임, 안검폐쇄부전, 안검연염·Demodex·MGD</td><td>깜박임 교정, 온찜질·눈꺼풀 위생, 원인별 안검 치료</td></tr><tr><td>안구 표면 이상</td><td>결막이완증 등 구조 이상, 각막감각, 세포 손상·염색, 염증·산화스트레스</td><td>구조 이상 교정, 항염치료, 신경기능 이상 및 상피 손상 치료</td></tr><tr><td>전신 원인</td><td>Sjögren syndrome, rosacea, 갑상선질환, 약물·수술 관련 요인</td><td>원인 질환 평가·치료 및 관련 약물 조정</td></tr></tbody></table>
+<table><thead><tr><th width="139">영역</th><th>핵심 평가</th><th>치료 방향</th></tr></thead><tbody><tr><td>눈물막 결핍</td><td>지질층·meibum 상태, tear meniscus, Schirmer, mucin/glycocalyx 관련 염색</td><td>성분에 맞춘 윤활제·지질 보충, 눈물 보존 또는 분비 촉진</td></tr><tr><td>눈꺼풀 이상</td><td>불완전 깜박임, <mark style="background-color:red;">눈꺼풀닫힘부전</mark>, <mark style="background-color:red;">눈꺼풀가장자리염</mark>·Demodex·MGD</td><td>깜박임 교정, 온찜질·눈꺼풀 위생, 원인별 <mark style="background-color:red;">눈꺼풀</mark> 치료</td></tr><tr><td>안구 표면 이상</td><td>결막이완증 등 구조 이상, 각막감각, 세포 손상·염색, 염증·산화스트레스</td><td>구조 이상 교정, 항염치료, 신경기능 이상 및 상피 손상 치료</td></tr><tr><td>전신 원인</td><td>Sjögren syndrome, rosacea, 갑상선질환, 약물·수술 관련 요인</td><td>원인 질환 평가·치료 및 관련 약물 조정</td></tr></tbody></table>
 
 * ADDE, EDE 및 혼합형 표현은 임상적 방향 설정에 유용하지만, 한 환자에서 여러 원인 기전이 함께 존재할 수 있으므로 배타적으로 적용하지 않음
 
@@ -138,7 +138,7 @@
 
 * 충혈, 이물감, 불편감이 나타날 수 있는 질환들의 감별
 
-<table><thead><tr><th width="165">질환</th><th>건성안과의 차이점</th><th>핵심 감별 포인트</th></tr></thead><tbody><tr><td>결막염·안검염</td><td>가려움, 눈꺼풀 부종·가피, 화농성 분비물 등이 두드러질 수 있음</td><td>알레르기·감염·안검연 질환을 원인별로 평가</td></tr><tr><td>각막 찰과상·이물·감염성 각막염</td><td>급성 통증, 눈부심, 일측성 충혈, 시력저하; 콘택트렌즈가 위험인자</td><td>fluorescein 염색·slit-lamp 검사; 감염 의심 시 당일 안과 의뢰</td></tr><tr><td>포도막염·공막염·급성 폐쇄각녹내장</td><td>심한 통증·눈부심·시력저하, 깊은 충혈; 녹내장은 두통·구역 동반 가능</td><td>응급 안과 평가</td></tr><tr><td>상공막염<br>(Episcleritis)</td><td>국소적 선홍색 충혈(부채꼴 모양), 해당 부위 압통; 분비물 없음</td><td>재발하거나 진단이 불확실하면 안과 의뢰</td></tr><tr><td>결막이완증<br>(Conjunctivochalasis)</td><td>하결막의 과잉 주름이 각막 하부를 덮고 눈물 분포·배출을 방해</td><td>slit-lamp 검사로 확인; 윤활·항염치료 또는 필요 시 수술적 교정</td></tr><tr><td>신경병증성 각막통증·신경영양각막염</td><td>각막 징후에 비해 통증이 과도하거나, 반대로 손상에 비해 통증이 적음</td><td>각막감각검사와 전문 안과 평가</td></tr></tbody></table>
+<table><thead><tr><th width="165">질환</th><th>건성안과의 차이점</th><th>핵심 감별 포인트</th></tr></thead><tbody><tr><td>결막염·<mark style="background-color:red;">눈꺼풀염(안검염)</mark></td><td>가려움, 눈꺼풀 부종·가피, 화농성 분비물 등이 두드러질 수 있음</td><td>알레르기·감염·<mark style="background-color:red;">눈꺼풀 가장자리</mark> 질환을 원인별로 평가</td></tr><tr><td>각막 찰과상·이물·감염성 각막염</td><td>급성 통증, 눈부심, 일측성 충혈, 시력저하; 콘택트렌즈가 위험인자</td><td>fluorescein 염색·slit-lamp 검사; 감염 의심 시 당일 안과 의뢰</td></tr><tr><td>포도막염·공막염·급성 폐쇄각녹내장</td><td>심한 통증·눈부심·시력저하, 깊은 충혈; 녹내장은 두통·구역 동반 가능</td><td>응급 안과 평가</td></tr><tr><td>상공막염<br>(Episcleritis)</td><td>국소적 선홍색 충혈(부채꼴 모양), 해당 부위 압통; 분비물 없음</td><td>재발하거나 진단이 불확실하면 안과 의뢰</td></tr><tr><td>결막이완증<br>(Conjunctivochalasis)</td><td>하결막의 과잉 주름이 각막 하부를 덮고 눈물 분포·배출을 방해</td><td>slit-lamp 검사로 확인; 윤활·항염치료 또는 필요 시 수술적 교정</td></tr><tr><td>신경병증성 각막통증·신경영양각막염</td><td>각막 징후에 비해 통증이 과도하거나, 반대로 손상에 비해 통증이 적음</td><td>각막감각검사와 전문 안과 평가</td></tr></tbody></table>
 
 ***
 
@@ -158,7 +158,7 @@ flowchart TD
     Enough -- "아니요" --> Homeo
     Enough -- "예" --> Pain["다른 질환·신경병증성 각막통증 감별"]
     Positive -- "예" --> DED["DED 진단 및 복수의 원인 기전 평가"]
-    DED --> Drivers["<u>원인 기전</u><br/>• 눈물막: 지질·수성·mucin<br/>• 눈꺼풀: 깜박임·안검연·MGD<br/>• 안구 표면: 구조·신경·손상·염증"]
+    DED --> Drivers["<u>원인 기전</u><br/>• 눈물막: 지질·수성·mucin<br/>• 눈꺼풀: 깜박임·눈꺼풀 가장자리·MGD<br/>• 안구 표면: 구조·신경·손상·염증"]
     Drivers --> Tx["확인된 기전에 맞춘 복합 치료"]
     Tx --> Follow["치료 반응·순응도·부작용 재평가"]
     classDef start fill:#eee,stroke:#888,stroke-width:2px
@@ -183,7 +183,7 @@ flowchart TD
 **원인 기전 기반 치료 전략 (Driver-based Approach)**
 {% endhint %}
 
-<table><thead><tr><th width="190">확인된 기전</th><th>주요 치료 선택지</th></tr></thead><tbody><tr><td>모든 환자의 기본 관리</td><td>교육, 유발 요인 조정, 깜박임·환경·수면 개선, 적절한 인공 눈물</td></tr><tr><td>지질 결핍·MGD</td><td>온찜질·눈꺼풀 위생, 지질 함유 윤활제; 불응 시 안과에서 약물·기기 치료 선별</td></tr><tr><td>수성 눈물 결핍</td><td>무방부제 윤활제, 야간 연고; Sjögren 등 원인 평가, 선별된 환자에서 눈물 보존·분비 촉진</td></tr><tr><td>mucin/glycocalyx 이상</td><td>허가된 분비촉진제(rebamipide·diquafosol 등)를 적응증과 허가사항에 따라 고려</td></tr><tr><td>안구 표면 염증</td><td>감염 배제 후 안과 감독 아래 단기 국소 스테로이드 또는 장기 면역조절제 고려</td></tr><tr><td>구조·신경·상피 이상</td><td>원인 구조 교정, 신경병증성 통증·신경영양각막염 평가; 중증에서는 재생치료·보호렌즈 등 전문치료</td></tr></tbody></table>
+<table><thead><tr><th width="190">확인된 기전</th><th>주요 치료 선택지</th></tr></thead><tbody><tr><td>모든 환자의 기본 관리</td><td>교육, 유발 요인 조정, 깜박임·환경·수면 개선, 적절한 인공 눈물</td></tr><tr><td>지질 결핍·MGD</td><td>온찜질·눈꺼풀 위생, 지질 함유 윤활제; 불응 시 안과에서 약물·기기 치료 선별</td></tr><tr><td>수성 눈물 결핍</td><td><mark style="background-color:red;">무보존제</mark> 윤활제, 야간 연고; Sjögren 등 원인 평가, 선별된 환자에서 눈물 보존·분비 촉진</td></tr><tr><td>mucin/glycocalyx 이상</td><td>허가된 분비촉진제(rebamipide·diquafosol 등)를 적응증과 허가사항에 따라 고려</td></tr><tr><td>안구 표면 염증</td><td>감염 배제 후 안과 감독 아래 단기 국소 스테로이드 또는 장기 면역조절제 고려</td></tr><tr><td>구조·신경·상피 이상</td><td>원인 구조 교정, 신경병증성 통증·신경영양각막염 평가; 중증에서는 재생치료·보호렌즈 등 전문치료</td></tr></tbody></table>
 
 {% hint style="info" %}
 복수의 원인 기전이 동반되는 경우에는 순차적 단계 상승보다 확인된 기전에 대한 치료를 병행 적용
@@ -212,7 +212,7 @@ flowchart TD
   * 눈꺼풀 세척(lid scrub) : 온찜질 후 면봉 또는 눈꺼풀 세정제로 가장자리를 부드럽게 닦아냄
   * 화상 예방 : 지나치게 뜨거운 찜질을 피하고 젖은 수건을 전자레인지에 직접 가열하지 않음
 * 유발 약물 회피
-* 굴절교정술(라식·라섹 등) : 각막 신경 손상으로 건성안 악화 가능성이 있으므로 수술 전 안구건조증 평가 및 환자 교육 필요
+* 굴절교정술(라식·라섹 등) : 각막 신경 손상으로 건성안 악화 가능성이 있으므로 수술 전 <mark style="background-color:red;">눈마름증</mark> 평가 및 환자 교육 필요
 * 화면 사용 시 20-20-6 규칙 : 20분 사용 후 20초간 6미터 이상 먼 곳을 바라봄
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
@@ -226,14 +226,14 @@ flowchart TD
 * 사용 빈도 : 경증 - 증상 시 필요에 따라 사용; 중등도 이상 - 규칙적 사용(qid 이상) 권장
 * 경증 눈마름증에 대하여 필요시 사용
 * 정확한 점안 시 한쪽 눈에 한 방울로 충분
-* 빈번한 사용(대개 1일 4\~6회 이상), 중등도 이상 DED 또는 안구 표면 손상 시에는 무방부제 제품을 우선 고려\
-  ✽병 제품에도 무방부제 다회용 용기가 있으므로 제품별 방부제 포함 여부와 허가사항을 확인
-* 콘택트렌즈 착용 중 사용할 때는 무방부제 여부만으로 판단하지 말고 해당 제품의 렌즈 착용 중 사용 가능 여부를 확인
+* 빈번한 사용(대개 1일 4\~6회 이상), 중등도 이상 DED 또는 안구 표면 손상 시에는 <mark style="background-color:red;">무보존제</mark> 제품을 우선 고려\
+  ✽병 제품에도 <mark style="background-color:red;">무보존제</mark> 다회용 용기가 있으므로 제품별 <mark style="background-color:red;">보존제</mark> 포함 여부와 허가사항을 확인
+* 콘택트렌즈 착용 중 사용할 때는 <mark style="background-color:red;">무보존제</mark> 여부만으로 판단하지 말고 해당 제품의 렌즈 착용 중 사용 가능 여부를 확인
 * MGD에 의한 증발과다형에는 지질 함유 인공 눈물 또는 연고제 선택(특히 취침 시 적용)
 
 #### <mark style="color:$primary;">수분 보유 (Humectant)</mark>
 
-* hyaluronate : 점탄성·수분 보유 기전. 방부제 함유 병 제품과 무방부제 단회용 제품으로 구분; <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A0500A0259">라큐아</a>]</mark>, <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11APPPPP1390">히알루미니</a>]</mark>, <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2017080100075">히아레인 미니</a>]</mark>
+* hyaluronate : 점탄성·수분 보유 기전. <mark style="background-color:red;">보존제</mark> 함유 병 제품과 <mark style="background-color:red;">무보존제</mark> 단회용 제품으로 구분; <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A0500A0259">라큐아</a>]</mark>, <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11APPPPP1390">히알루미니</a>]</mark>, <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2017080100075">히아레인 미니</a>]</mark>
   * 다른 점안제와 병용 시 다른 점안제를 먼저 사용하고 약 30분 후 점안(제품별 허가사항 준수)
 
 #### <mark style="color:$primary;">점성 유지</mark>
@@ -247,8 +247,8 @@ flowchart TD
 
 #### <mark style="color:$primary;">지질층 보충 / 증발 방지 (EDE/MGD에 특히 적합)</mark>
 
-* anhydrous liquid lanolin (취침 전 연고) <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11ABBBBB0582">듀라티얼즈 안연고</a>]</mark>
-* perfluorohexyloctane : 눈물막 표면에 증발 억제층을 형성하는 무수·무방부제 제제; 제품명 Miebo (국내 미허가)
+* anhydrous liquid lanolin (취침 전 연고) <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11ABBBBB0582"><mark style="background-color:red;">듀라티얼즈안연고</mark></a>]</mark>
+* perfluorohexyloctane : 눈물막 표면에 증발 억제층을 형성하는 무수·<mark style="background-color:red;">무보존제</mark> 제제; 제품명 Miebo (국내 미허가)
 
 ### <mark style="color:orange;">분비 촉진제</mark>
 
@@ -259,7 +259,7 @@ flowchart TD
   * 다른 점안제와 병용 시 최소 5분 이상 간격
 * rebamipide : mucin 분비 촉진 및 항염 작용; 1회 1방울, 1일 4회 점안 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2022061700003">레바아이</a>]</mark>, <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2023102600007">레바케이</a>]</mark>
   * 레바아이·레바케이는 투명 용액 제형
-* recoflavone 5% (허가 후 출시 준비 단계) : 안구 표면의 점액 분비를 촉진해 성인 안구건조증 환자의 각결막 상피 장애를 개선(2026년 9월 8일 허가)
+* recoflavone 5% (허가 후 출시 준비 단계) : 안구 표면의 점액 분비를 촉진해 성인 <mark style="background-color:red;">눈마름증</mark> 환자의 각결막 상피 장애를 개선(2026년 9월 8일 허가)
   * 1회 1방울, 1일 4회 점안 <mark style="color:blue;">\[라티카점안액5%]</mark>, <mark style="color:blue;">\[레코듀점안액5%]</mark>
   * 허가와 실제 공급을 구분하며, 개발사는 2027년 하반기 출시 계획을 발표함(2026-11-13 확인). 현재 처방 가능한 유통 제품으로 제시하지 않음
 
@@ -274,7 +274,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">경구 콜린성 작용제</mark>
 
-* pilocarpine : 일반 DED의 routine 치료가 아니라 Sjögren syndrome의 구강건조증·안구건조증에서 전문의 판단으로 고려; 허가 용법은 1회 5 ㎎, 1일 4회, 6주간 투여 <mark style="color:blue;">\[<a href="https://health.kr/drug/A11ABBBBB2588">살라겐</a>]</mark>
+* pilocarpine : 일반 DED의 routine 치료가 아니라 Sjögren syndrome의 구강건조증·<mark style="background-color:red;">눈마름증</mark>에서 전문의 판단으로 고려; 허가 용법은 1회 5 ㎎, 1일 4회, 6주간 투여 <mark style="color:blue;">\[<a href="https://health.kr/drug/A11ABBBBB2588">살라겐</a>]</mark>
   * 이후 효과·내약성을 평가하여 지속 여부 결정
 * cevimeline은 미허가
 * 부작용 : 발한, 구역·설사, 빈뇨, 서맥·저혈압, 기관지수축 등의 콜린성 이상반응
@@ -296,14 +296,14 @@ flowchart TD
 * 장기 사용 시 전신 흡수가 낮아 안전성 양호
 * 이 제제의 사용이 필요한 경우 의뢰 고려
 * cyclosporine 0.05% <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11AOOOOO9647">레스타시스</a>]</mark> : 1회 1방울 bid, 약 12시간 간격; 사용 전 용기를 상하로 뒤집어 균일하게 섞음
-* cyclosporine 0.1% <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2017032000007">아이커비스</a>]</mark> : 인공눈물 치료에도 개선되지 않는 안구건조증 성인 환자의 중증 각막염에서 1회 1방울 qd, 취침 전 점안 권장
+* cyclosporine 0.1% <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2017032000007">아이커비스</a>]</mark> : 인공눈물 치료에도 개선되지 않는 <mark style="background-color:red;">눈마름증</mark> 성인 환자의 중증 각막염에서 1회 1방울 qd, 취침 전 점안 권장
   * [급여기준](https://www.hira.or.kr/bbsDummy.do?brdBltNo=12124\&brdScnBltNo=4\&pgmid=HIRAA020002000100) : cyclosporine 0.05%와 0.1% 모두 일회용 인공누액제 일반원칙에 포함되며, 허가사항과 약제별 세부 인정기준 범위에서 동일 기전 내 1종만 급여 인정
 * lifitegrast 5% : LFA-1 길항제(integrin antagonist); 국내 유통 중단
 
 ### <mark style="color:orange;">영양 요법</mark>
 
 * 연구 결과가 상반되고 DREAM trial 등에서 유의미한 효과가 확인되지 않아, 결핍이 없는 환자에게 routine 처방하지 않음
-* 오메가-3, γ-linolenic acid, 항산화제 등은 routine 치료로 권고할 근거가 충분하지 않음(오메가-3 전문의약품을 안구건조증에 사용하는 것은 허가 외 사용)
+* 오메가-3, γ-linolenic acid, 항산화제 등은 routine 치료로 권고할 근거가 충분하지 않음(오메가-3 전문의약품을 <mark style="background-color:red;">눈마름증</mark>에 사용하는 것은 허가 외 사용)
   * DREAM 연구에서는 오메가-3 총 3 g/일(EPA 2 g + DHA 1 g)을 12개월간 투여했으나 olive-oil placebo보다 유의한 호전을 보이지 못함 <mark style="color:$info;">\[NEJM 2018]</mark>
   * 국내 다기관 무작위시험(rTG형, 포도씨유 대조)에서도 대조군보다 유의한 증상 개선을 보이지 못함 <mark style="color:$info;">\[JAMA Ophthalmol 2024]</mark>
 * Vit A·B12·D 등은 결핍이 확인된 경우 보충 고려
@@ -338,7 +338,7 @@ flowchart TD
 
 * 다음 치료는 모두 안과 전문 평가와 추적관찰하에 시행
 * 최대한의 일반 치료에도 증상 또는 안구 표면 손상이 지속되면 안과에서 자가혈청·혈액유래 점안제, 보호용 또는 scleral lens, 양막 치료 등을 고려
-* 노출각막병증은 안검폐쇄부전 등 해부학적 원인을 교정하고, 신경영양각막염은 각막감각과 상피 손상 정도에 따른 전문 치료 시행
+* 노출각막병증은 <mark style="background-color:red;">눈꺼풀닫힘부전</mark> 등 해부학적 원인을 교정하고, 신경영양각막염은 각막감각과 상피 손상 정도에 따른 전문 치료 시행
 
 ***
 
@@ -361,17 +361,17 @@ flowchart TD
 > ```
 > 약제 정보: [라큐아 점안액·0.1%](https://www.health.kr/drug/A11A0500A0259)
 >
-> _✽경증에서는 히알루론산 함유 인공 눈물을 필요시 점안. 빈번하게 사용하거나 안구 표면 손상이 있는 경우에는 무방부제 제품을 우선 선택_
+> _✽경증에서는 히알루론산 함유 인공 눈물을 필요시 점안. 빈번하게 사용하거나 안구 표면 손상이 있는 경우에는 <mark style="background-color:red;">무보존제</mark> 제품을 우선 선택_
 
 > **처방례 2. 중등도 이상 (수성 결핍형)**
 >
 > ```
 > 히알루미니 점안액 0.1% (1회용)  1회 1방울, 1일 5~6회 기준으로 증상에 따라 증감
-> 듀라티얼즈 안연고  1회 약 0.5 ㎝, 취침 전 결막낭에 도포
+> 듀라티얼즈안연고  1회 약 0.5 ㎝, 취침 전 결막낭에 도포
 > ```
-> 약제 정보: [히알루미니 점안액·0.1%](https://www.health.kr/drug/A11APPPPP1390) · [듀라티얼즈 안연고·30 ㎎/g](https://www.health.kr/drug/A11ABBBBB0582)
+> 약제 정보: [히알루미니 점안액·0.1%](https://www.health.kr/drug/A11APPPPP1390) · [<mark style="background-color:red;">듀라티얼즈안연고</mark>·30 ㎎/g](https://www.health.kr/drug/A11ABBBBB0582)
 >
-> _✽중등도 이상에서는 인공 눈물을 규칙적으로 사용하며 제품별 용법에 따라 조절. 히아레인 미니 등 동등한 무방부제 제품으로 대체 가능하나 동일 목적 제품을 중복 처방하지 않음. 중증 ADDE에서는 취침 전 윤활 연고(lanolin계)를 병용_
+> _✽중등도 이상에서는 인공 눈물을 규칙적으로 사용하며 제품별 용법에 따라 조절. 히아레인 미니 등 동등한 <mark style="background-color:red;">무보존제</mark> 제품으로 대체 가능하나 동일 목적 제품을 중복 처방하지 않음. 중증 ADDE에서는 취침 전 윤활 연고(lanolin계)를 병용_
 
 > **처방례 3. 안구 표면 염증 확인 (안과 감독 아래 단기 치료)**
 >
@@ -412,7 +412,7 @@ flowchart TD
 > * 점안액은 아래 눈꺼풀을 살짝 당긴 후 결막낭(아랫 눈꺼풀 안쪽)에 1방울 떨어뜨리십시오. 한 방울이면 충분하며, 약병 끝이 눈에 닿지 않도록 주의하십시오.
 > * 점안 후 눈을 살며시 감고, 눈 안쪽(코 옆 눈물점)을 손가락으로 1\~2분간 가볍게 눌러 주십시오. 약 성분이 목으로 넘어가 나타날 수 있는 쓴맛을 줄여 줍니다.
 > * 여러 점안제를 함께 쓸 때는 5분 이상 간격을 두고 제품별 지시를 따르며(히알루론산 안약은 다른 안약 사용 약 30분 후), 안연고는 마지막에 사용하십시오. 현탁액(로테프로 등)은 사용 전 잘 흔들어 주십시오.
-> * 점안액을 자주 사용하거나 안구 표면 손상이 있는 경우에는 **무방부제 제품**을 우선 사용하십시오. 방부제가 포함된 제품을 빈번하게 장기간 사용하면 오히려 안구 표면을 자극할 수 있습니다.
+> * 점안액을 자주 사용하거나 안구 표면 손상이 있는 경우에는 **<mark style="background-color:red;">무보존제</mark> 제품**을 우선 사용하십시오. <mark style="background-color:red;">보존제</mark>가 포함된 제품을 빈번하게 장기간 사용하면 오히려 안구 표면을 자극할 수 있습니다.
 > * 단회용 제품은 개봉 후 처음 1~2방울은 버리라는 지시가 있는지 설명서를 확인하고, 즉시 사용한 뒤 남은 액과 용기는 버리십시오. 다회용 제품은 제품별 허가사항에 표시된 개봉 후 사용기간을 따르십시오.
 > * 콘택트렌즈 착용 중에는 해당 점안액을 렌즈를 낀 채 사용할 수 있는지 제품별로 확인하십시오.
 > * 취침 전 안연고를 사용하는 경우, 소량(약 0.5 ㎝)을 아래 결막낭에 도포하십시오. 도포 후 일시적으로 시야가 흐릴 수 있으므로 선명해질 때까지 운전하지 마십시오. 흐림이 지속되거나 통증·충혈이 동반되면 진료를 받으십시오.
@@ -435,7 +435,7 @@ flowchart TD
 >
 > * 점안 직후 따끔거리거나 화끈거릴 수 있으나 대개 사용하면서 줄어듭니다.
 > * 효과가 나타나기까지 보통 1\~3개월이 걸리므로 임의로 중단하지 마십시오.
-> * 레스타시스는 사용 전 상하로 뒤집어 섞고 약 12시간 간격으로 1일 2회 점안하며, 아이커비스는 안구건조증에서 취침 전 1일 1회 사용하십시오.
+> * 레스타시스는 사용 전 상하로 뒤집어 섞고 약 12시간 간격으로 1일 2회 점안하며, 아이커비스는 <mark style="background-color:red;">눈마름증</mark>에서 취침 전 1일 1회 사용하십시오.
 > * 아이커비스는 사용 전 용기를 부드럽게 흔들어 섞어 주십시오.
 > * 다른 안약과는 최소 15분 간격을 두십시오. 히알루론산 안약과 함께 쓸 때는 사용 시간대를 나누십시오(예: 아이커비스는 취침 전).
 
@@ -477,9 +477,9 @@ flowchart TD
 ## <mark style="color:blue;">환자 안내서</mark>
 
 {% hint style="info" %}
-**안구건조증, 꾸준한 관리가 중요합니다**
+**<mark style="background-color:red;">눈마름증</mark>, 꾸준한 관리가 중요합니다**
 
-안구건조증은 눈물이 부족하거나 빨리 증발하여 눈 표면이 건조해지는 만성 상태입니다. 원인을 치료하면서 증상을 조절하고 눈 표면의 손상과 악화를 예방하는 것이 치료의 목표입니다.
+<mark style="background-color:red;">눈마름증</mark>은 눈물이 부족하거나 빨리 증발하여 눈 표면이 건조해지는 만성 상태입니다. 원인을 치료하면서 증상을 조절하고 눈 표면의 손상과 악화를 예방하는 것이 치료의 목표입니다.
 {% endhint %}
 
 #### <mark style="color:$primary;">왜 눈이 건조해지나요?</mark>
@@ -493,14 +493,14 @@ flowchart TD
 
 * **눈을 자주 깜박이십시오.** 화면을 볼 때는 의식적으로 깜박임을 늘리고, 20분 사용 후 20초간 6미터 이상 먼 곳을 바라보는 '20-20-6 규칙'을 실천하십시오.
 * **건조한 환경을 피하십시오.** 실내 가습기를 사용하고, 선풍기·에어컨·온풍기 바람이 눈에 직접 닿지 않도록 하십시오.
-* **탈수를 피하고 적절한 수분 섭취를 유지하십시오.** 물을 과도하게 마시는 것 자체가 안구건조증 치료가 되는 것은 아닙니다.
+* **탈수를 피하고 적절한 수분 섭취를 유지하십시오.** 물을 과도하게 마시는 것 자체가 <mark style="background-color:red;">눈마름증</mark> 치료가 되는 것은 아닙니다.
 * **눈꺼풀을 청결하게 유지하십시오.** 따뜻한 찜질(40\~43°C, 1일 1\~2회, 5\~10분) 후 눈꺼풀 가장자리를 부드럽게 닦아 주면 기름샘 기능 개선에 도움이 됩니다.
 * **증상이 심할 때는 콘택트렌즈를 쉬고 안경으로 교체하십시오.** 콘택트렌즈는 눈물막 안정성과 안구 표면 환경에 영향을 주어 증상을 악화시킬 수 있습니다.
-* **수면을 충분히 취하고 스트레스를 관리하십시오.** 수면 장애와 심리적 스트레스는 안구건조증 증상을 악화시킬 수 있습니다.
+* **수면을 충분히 취하고 스트레스를 관리하십시오.** 수면 장애와 심리적 스트레스는 <mark style="background-color:red;">눈마름증</mark> 증상을 악화시킬 수 있습니다.
 
 #### <mark style="color:$primary;">인공 눈물, 어떻게 써야 하나요?</mark>
 
-* 처방·설명서에 정해진 점안 횟수를 기준으로 증상에 따라 조절하십시오. 자주 사용하거나 안구 표면 손상이 있다면 **무방부제 제품**을 우선 선택하십시오. 콘택트렌즈 착용 중 사용 가능 여부는 제품마다 다르므로 반드시 확인하십시오.
+* 처방·설명서에 정해진 점안 횟수를 기준으로 증상에 따라 조절하십시오. 자주 사용하거나 안구 표면 손상이 있다면 **<mark style="background-color:red;">무보존제</mark> 제품**을 우선 선택하십시오. 콘택트렌즈 착용 중 사용 가능 여부는 제품마다 다르므로 반드시 확인하십시오.
 * 건조해진 눈 표면의 자극 때문에 반사적으로 눈물이 많이 날 수 있습니다. 다만 눈물 흘림이 지속되거나 한쪽만 심하면 눈물길 질환 등 다른 원인을 확인해야 합니다.
 * 취침 전 윤활 **안연고**는 잠자는 동안 눈 표면을 오래 보호해 줍니다. 사용 후 일시적으로 눈이 뿌옇게 보일 수 있습니다. 선명해질 때까지 운전하지 마십시오. 흐림이 지속되거나 통증·충혈이 동반되면 진료를 받으십시오.
 

@@ -17,7 +17,7 @@
 
 * 급격하거나 심한 시력저하, 각막궤양·천공 의심 소견 `세균각막염` `각막궤양`
 * 급속히 진행하는 다량의 화농성 분비물, 심한 결막부종(과급성 결막염) `임균성 결막염`
-* 생후 28일 이내 신생아의 다량 농성 분비물·현저한 안검부종·각막 이상 `임균성 신생아 결막염`
+* 생후 28일 이내 신생아의 다량 농성 분비물·현저한 <mark style="background-color:red;">눈꺼풀부종</mark>·각막 이상 `임균성 신생아 결막염`
 * <mark style="background-color:yellow;">빠르게 진행하는 각막 침윤·혼탁, 각막궤양·융해·천공 의심, 광범위 상피결손 또는 전방축농</mark> `세균각막염` `가시아메바각막염`
 * 동공 산대·대광반사 소실, 심한 안구통·두통·구역, 불빛 주위 달무리 `급성 폐쇄각발작`
 * 눈꺼풀 부종·홍반과 함께 안구돌출, 안구운동 시 통증·운동 제한, 복시 또는 시력저하(발열 유무와 무관) `안와연조직염`
@@ -126,8 +126,8 @@ pH 확인·병력 청취·의뢰 때문에 지체하지 말고 즉시 다량 세
 **급성 출혈 결막염 (Acute hemorrhagic conjunctivitis)**
 
 * 원인 바이러스 : enterovirus 70, coxsackievirus A24 variant(CA24v)
-* 증상 : 급격한 충혈, 이물감·통증, 눈꺼풀부종, 수양성 또는 점액성 분비물과 함께 점상 또는 광범위 결막밑출혈(subconjunctival hemorrhage) 발생
-* 통증·이물감 없이 국소 출혈만 있는 경우 단순(외상성 등) 결막밑출혈과 감별
+* 증상 : 급격한 충혈, 이물감·통증, 눈꺼풀부종, 수양성 또는 점액성 분비물과 함께 점상 또는 광범위 <mark style="background-color:red;">결막하출혈</mark>(subconjunctival hemorrhage) 발생
+* 통증·이물감 없이 국소 출혈만 있는 경우 단순(외상성 등) <mark style="background-color:red;">결막하출혈</mark>과 감별
 
 **인두결막열 (Pharyngoconjunctival fever)**
 
@@ -237,7 +237,7 @@ pH 확인·병력 청취·의뢰 때문에 지체하지 말고 즉시 다량 세
 **렌즈 용액 독성·과민 반응**
 
 * 증상 : 보존제 함유 용액 사용 후 양측 충혈·작열감, 점상 각막염
-* 치료 : 렌즈 착용을 중단하고 안과와 상의하여 무방부제 렌즈 관리 시스템으로 변경. 과산화수소 방식은 전용 중화 용기·정제를 사용하여 제품이 정한 시간 동안 완전히 중화한 뒤 재착용하며, 원액을 눈에 넣거나 착용 직전 렌즈를 원액으로 헹구지 않음. <mark style="background-color:red;">필요시</mark> 무방부제 윤활제 사용
+* 치료 : 렌즈 착용을 중단하고 안과와 상의하여 <mark style="background-color:red;">무보존제</mark> 렌즈 관리 시스템으로 변경. 과산화수소 방식은 전용 중화 용기·정제를 사용하여 제품이 정한 시간 동안 완전히 중화한 뒤 재착용하며, 원액을 눈에 넣거나 착용 직전 렌즈를 원액으로 헹구지 않음. <mark style="background-color:red;">필요시</mark> <mark style="background-color:red;">무보존제</mark> 윤활제 사용
 
 **감염성**
 
@@ -257,9 +257,9 @@ pH 확인·병력 청취·의뢰 때문에 지체하지 말고 즉시 다량 세
 ### <mark style="color:orange;">독성 결막염 (Toxic conjunctivitis)</mark>
 
 * 원인 : 안약제(인공 눈물, 콘택트렌즈 액 포함)의 1일 다회, 장기 사용에 의한 자극 반응
-  * 흔히 안약에 포함되어 있는 방부제와 관련
+  * 흔히 안약에 포함되어 있는 <mark style="background-color:red;">보존제</mark>와 관련
 * 증상 : 가려움, 결막 충혈, chemosis, 점액성 분비물, 눈꺼풀 결막의 follicular/papillary 변화
-* 치료 : 원인 점안제·보존제 함유 제품·렌즈 용액을 중단하거나 무방부제 제품으로 변경. <mark style="background-color:red;">필요시</mark> 무방부제 윤활제
+* 치료 : 원인 점안제·보존제 함유 제품·렌즈 용액을 중단하거나 <mark style="background-color:red;">무보존제</mark> 제품으로 변경. <mark style="background-color:red;">필요시</mark> <mark style="background-color:red;">무보존제</mark> 윤활제
 
 ## <mark style="color:green;">진단</mark>
 
@@ -560,7 +560,7 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 >
 > _✽다른 점안제 사용 후 약 30분 뒤에 히알루미니를 점안. 단회용은 최초 1\~2방울을 버린 뒤 사용하고 남은 액과 용기는 즉시 폐기(해당 제품 허가사항)_
 >
-> _✽아데노바이러스 등 흔한 바이러스 결막염은 특이 치료약 없이 대증 치료가 기본이며, <mark style="background-color:yellow;">HSV 각결막염 의심 시 당일 안과 의뢰하고 안과와 협의하여 항바이러스 치료를 시작함. 대상포진 눈병증이 의심되면 경구 항바이러스제를 신속히 시작하면서 당일 안과 의뢰하며, 안과 평가를 기다리느라 투약을 지연하지 않음.</mark> 냉찜질·무방부제 인공눈물이 표준 대증 치료. 치료 여부와 관계없이 발병 초기 수일간 증상이 진행하거나 악화된 뒤 서서히 호전될 수 있음을 설명_\
+> _✽아데노바이러스 등 흔한 바이러스 결막염은 특이 치료약 없이 대증 치료가 기본이며, <mark style="background-color:yellow;">HSV 각결막염 의심 시 당일 안과 의뢰하고 안과와 협의하여 항바이러스 치료를 시작함. 대상포진 눈병증이 의심되면 경구 항바이러스제를 신속히 시작하면서 당일 안과 의뢰하며, 안과 평가를 기다리느라 투약을 지연하지 않음.</mark> 냉찜질·<mark style="background-color:red;">무보존제</mark> 인공눈물이 표준 대증 치료. 치료 여부와 관계없이 발병 초기 수일간 증상이 진행하거나 악화된 뒤 서서히 호전될 수 있음을 설명_\
 > _✽충혈이 심해 불가피한 경우에 한해 naphazoline(<mark style="background-color:red;">혈관수축제</mark>)을 단기(3일, 72시간 이내)만 사용. 장기 사용 시 반동성 충혈 위험이 있어 기본 처방례에는 포함하지 않음_\
 > _✽바이러스 결막염의 단순 대증 목적 처방은 히알루론산 점안제 급여기준에 해당하지 않아 약값 전액 본인부담. 별도로 급여 대상 내인성 각결막상피장애가 진단된 경우에는 해당 기준을 적용함(☞_ [_보험주의_](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20241201\&sno=3\&mtgMtrRegSno=0005)_)_
 

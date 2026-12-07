@@ -6,24 +6,24 @@
 * 보통 2차적 세균 감염으로 발생
 * 분류
   * 급성 vs 만성
-  * 선천성(신생아·영아, 선천성 비루관 폐쇄 동반) vs 후천성(대부분 원발성 후천성 비루관 폐쇄)
+  * 선천성(신생아·영아, 선천성 <mark style="background-color:red;">코눈물관</mark> 폐쇄 동반) vs 후천성(대부분 원발성 후천성 <mark style="background-color:red;">코눈물관</mark> 폐쇄)
 * 주요 원인균 : 포도알균·연쇄구균(_S. aureus_, _S. epidermidis_, _S. pneumoniae_ 등), 그람음성균(_P. aeruginosa_ 등)
   * 균 분포는 지역, 급성/만성, 환자군에 따라 다름. 영아에서는 _S. pneumoniae_, _H. influenzae_ 외에 _S. aureus_ 등 다양한 균이 분리됨
   * MRSA : 지역 및 의료 환경에 따라 비율이 다양함
     * 최근 입원·요양시설 거주, MRSA 감염/보균력, 최근 항생제 사용, 혈액투석 등 위험인자가 있거나 배양에서 확인된 경우 고려
     * 치료 실패만으로 MRSA로 단정하지 않음
-* 영아 및 ＞40세에서 호발, 여성에서 3:1 비율로 더 흔함(비루관 골관이 남성보다 좁은 것과 관련)
+* 영아 및 ＞40세에서 호발, 여성에서 3:1 비율로 더 흔함(<mark style="background-color:red;">코눈물관</mark> 골관이 남성보다 좁은 것과 관련)
 * 보통 편측 발생
-* 합병증 : 누낭 농양, 누낭 피부 누공(fistula), 눈꺼풀앞 연조직염, 드물게 안와 연조직염·안와 농양, 해면정맥동 혈전증, 수막염, 패혈증
+* 합병증 : 누낭 농양, 누낭 피부 누공(fistula), 눈꺼풀앞 연조직염, 드물게 <mark style="background-color:red;">안와연조직염</mark>·안와 농양, 해면정맥동 혈전증, 수막염, 패혈증
   * 누낭은 안와 격막 앞에 위치하므로 대부분 눈꺼풀앞(격막전) 연조직염 양상이며, 안와 내 확산은 드묾
 
 ## <mark style="color:green;">원인</mark>
 
-* 비루관 폐쇄로 누낭에 눈물이 정체되면서 2차 세균 감염이 발생
+* <mark style="background-color:red;">코눈물관</mark> 폐쇄로 누낭에 눈물이 정체되면서 2차 세균 감염이 발생
 
 ### <mark style="color:orange;">위험 인자</mark>
 
-* 인구학적 요인 : 여성, 고령(원발성 후천성 비루관 폐쇄)
+* 인구학적 요인 : 여성, 고령(원발성 후천성 <mark style="background-color:red;">코눈물관</mark> 폐쇄)
 * 눈물길 내 요인 : 누석(dacryolith)
 * 비강·부비동 요인 : 비중격만곡, 비염, 비갑개 비대
 * 외상·수술 : 안면(비안와·사골) 외상, 비내시경·부비동 수술 과거력
@@ -45,7 +45,7 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 안구 돌출, 안구 운동 제한 또는 안구 운동 시 통증, 시력 저하, 상대구심동공결손(RAPD), 결막 부종 중 하나 이상 `안와 연조직염·안와 골막하 농양`
+* 안구 돌출, 안구 운동 제한 또는 안구 운동 시 통증, 시력 저하, 상대구심동공결손(RAPD), 결막 부종 중 하나 이상 `안와연조직염·안와 골막하 농양`
 * 양측 눈 증상, 복시·외안근 마비, 안면(V1·V2) 감각 저하, 심한 두통, 의식 변화 `해면정맥동 혈전증` `수막염`
 * 고열·오한·빈맥·저혈압 등 전신 감염 징후 `패혈증`
 * 신생아의 누낭 부위 종창·발적, 또는 영아 내안각 종괴와 함께 호흡곤란·수유 시 청색증 `신생아 누낭염` `선천성 누낭류`
@@ -56,7 +56,7 @@
 * 안와 징후 없이 발적·부종이 눈꺼풀 전체나 뺨으로 확산 `눈꺼풀앞 연조직염`
 * 경구 항생제 치료 후 24\~48시간 내 경과 확인에서 호전 없음, 또는 치료 중 악화 `농양 형성` `내성균` `다른 원인`
 * 당뇨·면역 저하 환자의 급성 누낭염
-* 영아·소아의 급성 누낭염 `선천성 비루관 폐쇄 동반 누낭염`
+* 영아·소아의 급성 누낭염 `선천성 코눈물관 폐쇄 동반 누낭염`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
@@ -68,18 +68,18 @@
 
 * 임상 진단 : 내안각 하방 누낭 부위의 급성 압통성 발적·종창으로 진단
   * 부드러운 압박으로 확인되는 점액·농성 역류는 진단을 뒷받침하지만, 역류가 없어도 배제하지 않음
-* 함께 평가할 소견 : 종창 위치(내안각 인대 위·아래), 누점의 변화, 시력·동공 반응·안구 운동·안구 돌출
+* 함께 평가할 소견 : 종창 위치(내안각 인대 위·아래), <mark style="background-color:red;">눈물점</mark>의 변화, 시력·동공 반응·안구 운동·안구 돌출
 * 배양 : MRSA 위험군, 재발, 치료 실패, 입원 환자 또는 농양에서는 분비물·배농 검체의 그람염색·배양을 우선 고려; 가능하면 항생제 시작 전에 채취하되 치료를 지연하지 않음. 단순 첫 급성 누낭염에서 일률적 배양은 필수 아님
 * CT(조영증강, 안와·부비동) : 안와 징후, 진단 불확실, 종양 의심 시
-* 만성기 평가(안과) : 누관 세척 검사, 비내시경, 필요시 누낭조영술
+* 만성기 평가(안과) : <mark style="background-color:red;">눈물길</mark> 세척 검사, 비내시경, 필요시 누낭조영술
 
 {% hint style="warning" %}
-급성기에는 일반적인 누관 세척(irrigation)·탐침을 피함. 다만 영아의 선천성 비루관 폐쇄 동반 누낭염에서는 전신 항생제 치료와 함께 안과 전문의 판단으로 조기 탐침술·비강 내 낭종 처치를 시행할 수 있음
+급성기에는 일반적인 <mark style="background-color:red;">눈물길</mark> 세척(irrigation)·탐침을 피함. 다만 영아의 선천성 <mark style="background-color:red;">코눈물관</mark> 폐쇄 동반 누낭염에서는 전신 항생제 치료와 함께 안과 전문의 판단으로 조기 탐침술·비강 내 낭종 처치를 시행할 수 있음
 {% endhint %}
 
 ### <mark style="color:orange;">감별</mark>
 
-<table data-search="false"><thead><tr><th width="142">질환</th><th width="162">역류 성상</th><th width="162">통증</th><th>기타 특징</th></tr></thead><tbody><tr><td><strong>급성 누낭염</strong></td><td>농성 역류</td><td>심한 통증·압통</td><td>발적·발열 동반; 항생제 반응</td></tr><tr><td><strong>누낭 mucocele</strong></td><td>점액성 역류</td><td>무통성</td><td>비감염성·낭성 종괴; 서서히 커짐</td></tr><tr><td><strong>눈물소관염</strong></td><td>누점에서 고름·황색 결석(sulfur granule) 배출</td><td>경미</td><td>누점 부종·돌출(pouting punctum), 누낭 종창 없음; Actinomyces 흔함; 점안 항생제에 잘 낫지 않음 → 안과 의뢰</td></tr><tr><td><strong>선천성 누낭류</strong></td><td>-</td><td>무통성(감염 전)</td><td>신생아 내안각 하방의 청색 낭성 종괴; 비강 내 낭종으로 호흡곤란 시 → 즉시 응급 평가</td></tr><tr><td><strong>누낭 종양</strong></td><td>혈성 역류 가능</td><td>무통성(초기)</td><td>딱딱한 고형 종괴; 내안각 인대 상방 확장; 항생제 무반응<br>→ 조기 안과 의뢰</td></tr><tr><td><strong>안와 연조직염</strong></td><td>누낭염에 합병되면 역류 동반 가능</td><td>안구 운동 시 통증</td><td>안구 돌출·안구 운동 제한 동반; 누낭염의 합병증으로 함께 발생할 수 있음</td></tr><tr><td><strong>사골동염</strong></td><td>역류 없음</td><td>비부비동 압통</td><td>코 증상·비루 동반</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="142">질환</th><th width="162">역류 성상</th><th width="162">통증</th><th>기타 특징</th></tr></thead><tbody><tr><td><strong>급성 누낭염</strong></td><td>농성 역류</td><td>심한 통증·압통</td><td>발적·발열 동반; 항생제 반응</td></tr><tr><td><strong>누낭 mucocele</strong></td><td>점액성 역류</td><td>무통성</td><td>비감염성·낭성 종괴; 서서히 커짐</td></tr><tr><td><strong>눈물소관염</strong></td><td><mark style="background-color:red;">눈물점</mark>에서 고름·황색 결석(sulfur granule) 배출</td><td>경미</td><td><mark style="background-color:red;">눈물점</mark> 부종·돌출(pouting punctum), 누낭 종창 없음; Actinomyces 흔함; 점안 항생제에 잘 낫지 않음 → 안과 의뢰</td></tr><tr><td><strong>선천성 누낭류</strong></td><td>-</td><td>무통성(감염 전)</td><td>신생아 내안각 하방의 청색 낭성 종괴; 비강 내 낭종으로 호흡곤란 시 → 즉시 응급 평가</td></tr><tr><td><strong>누낭 종양</strong></td><td>혈성 역류 가능</td><td>무통성(초기)</td><td>딱딱한 고형 종괴; 내안각 인대 상방 확장; 항생제 무반응<br>→ 조기 안과 의뢰</td></tr><tr><td><strong><mark style="background-color:red;">안와연조직염</mark></strong></td><td>누낭염에 합병되면 역류 동반 가능</td><td>안구 운동 시 통증</td><td>안구 돌출·안구 운동 제한 동반; 누낭염의 합병증으로 함께 발생할 수 있음</td></tr><tr><td><strong>사골동염</strong></td><td>역류 없음</td><td>비부비동 압통</td><td>코 증상·비루 동반</td></tr></tbody></table>
 
 ***
 
@@ -131,10 +131,10 @@ flowchart TD
   * 상용 온찜질 제품은 제조사 지침을 따르고, 화상을 입을 정도의 열은 피함
   * 고령자·당뇨 환자는 피부 감각이 둔화되어 화상을 인지하지 못할 수 있으므로 사용 전 손목 안쪽으로 온도 확인
 * 배농 : 진료 중 부드러운 압박으로 역류를 확인하는 것과 달리, 환자가 집에서 누낭 부위를 반복해서 짜거나 누르는 것은 권장하지 않음; 밖으로 나온 분비물은 깨끗하게 닦도록 지도
-  * 성인 후천성 비루관 폐쇄는 퇴행성 섬유화 협착이 대부분이므로 하방 마사지로 비루관 개방을 기대할 수 없음 (비감염성 영아 선천성 비루관 폐쇄의 Crigler 마사지와 구분)
+  * 성인 후천성 <mark style="background-color:red;">코눈물관</mark> 폐쇄는 퇴행성 섬유화 협착이 대부분이므로 하방 마사지로 <mark style="background-color:red;">코눈물관</mark> 개방을 기대할 수 없음 (비감염성 영아 선천성 <mark style="background-color:red;">코눈물관</mark> 폐쇄의 Crigler 마사지와 구분)
 
 {% hint style="info" %}
-**Crigler 마사지**는 눈물주머니(누낭) 압박 마사지로, 단순히 피부 겉면을 문지르는 것이 아니라 눈물주머니 내부의 압력(수압)을 높여 눈물길 하단의 얇은 막을 뚫어 주는 것임. 의사가 선천성 비루관 폐쇄로 진단한 경우에 한해 지도함
+**Crigler 마사지**는 눈물주머니(누낭) 압박 마사지로, 단순히 피부 겉면을 문지르는 것이 아니라 눈물주머니 내부의 압력(수압)을 높여 눈물길 하단의 얇은 막을 뚫어 주는 것임. 의사가 선천성 <mark style="background-color:red;">코눈물관</mark> 폐쇄로 진단한 경우에 한해 지도함
 
 * 보호자 안내 : 눈물 고임·눈곱만으로 원인을 단정하여 마사지하지 않도록 함. 비감염성 선천성 폐쇄로 확인되면 방법을 교육한 뒤 가정에서 시행할 수 있으나, 급성 발적·통증·종창이 있으면 중단하고 신속히 진료받도록 함
 {% endhint %}
@@ -143,7 +143,7 @@ flowchart TD
 
 * 온찜질의 목적과 시행 방법은 질환에 따라 다름. 아래 빈도·시간은 실용적인 안내이며, 누낭염에서 특정 온도·시간이 확립된 치료 기준은 아님; 상용 제품은 제조사 지침을 따르고 피부를 데일 정도의 열과 강한 압박을 피함
 
-<table><thead><tr><th width="100">질환</th><th>목적</th><th>권장 빈도·시간</th><th>찜질 후 처치</th></tr></thead><tbody><tr><td><strong>누낭염</strong></td><td>보조적 증상 완화</td><td>편안한 온도,<br>하루 수 회, 5~10분</td><td>분비물 닦기</td></tr><tr><td><strong>다래끼·</strong><br><strong>콩다래끼</strong></td><td>meibum 연화·배출 및 자연 배농 유도</td><td>10~15분,<br>1일 3~5회(콩다래끼는 3~4회)</td><td>눈꺼풀 세척(lid scrub)</td></tr><tr><td><strong>안검염</strong></td><td>눈꺼풀 테두리 세정 보조, MGD 지질층 개선</td><td>5~10분,<br>1일 1~2회(필요시 증가)</td><td>눈꺼풀 세척(lid scrub)</td></tr><tr><td><strong>눈마름증</strong><br><strong>(MGD)</strong></td><td>meibomian gland 기능 개선, 증상 예방</td><td>1일 1~2회, 5~10분</td><td>눈꺼풀 세척(lid scrub)</td></tr></tbody></table>
+<table><thead><tr><th width="100">질환</th><th>목적</th><th>권장 빈도·시간</th><th>찜질 후 처치</th></tr></thead><tbody><tr><td><strong>누낭염</strong></td><td>보조적 증상 완화</td><td>편안한 온도,<br>하루 수 회, 5~10분</td><td>분비물 닦기</td></tr><tr><td><strong>다래끼·</strong><br><strong>콩다래끼</strong></td><td>meibum 연화·배출 및 자연 배농 유도</td><td>10~15분,<br>1일 3~5회(콩다래끼는 3~4회)</td><td>눈꺼풀 세척(lid scrub)</td></tr><tr><td><strong><mark style="background-color:red;">눈꺼풀염(안검염)</mark></strong></td><td>눈꺼풀 테두리 세정 보조, MGD 지질층 개선</td><td>5~10분,<br>1일 1~2회(필요시 증가)</td><td>눈꺼풀 세척(lid scrub)</td></tr><tr><td><strong>눈마름증</strong><br><strong>(MGD)</strong></td><td>meibomian gland 기능 개선, 증상 예방</td><td>1일 1~2회, 5~10분</td><td>눈꺼풀 세척(lid scrub)</td></tr></tbody></table>
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
@@ -159,7 +159,7 @@ flowchart TD
 * 경구 항생제에 반응 없거나 악화 시 당일 재평가·안과 의뢰
   * 농양·안와 확산, 복약 상태, 용량 및 내성균·다른 원인을 확인하고 배농·입원·정주 항생제 필요성을 판단
 
-<table><thead><tr><th width="144">성분명 [상품명]</th><th width="419">특징</th><th>용법</th></tr></thead><tbody><tr><td>amoxicillin/clavulanate<br><mark style="color:blue;">[오구멘틴]</mark>*</td><td>1차 선택; 광범위 그람양성균 + 일부 그람음성균 커버</td><td>375 ㎎ tid<br>중증 감염 시 <a href="https://www.health.kr/drug/A11A1130A0289">625 ㎎</a> tid</td></tr><tr><td>cefpodoxime<br><mark style="color:blue;">[바난]</mark></td><td>페니실린 비중증 알레르기·부작용 시 대안; 그람양성균 + 일부 그람음성균 커버; 단순 누낭염에서 FQ보다 우선; 100 ㎎ 정만 유통</td><td>100~200 ㎎ bid 식후<br>(중증 200 ㎎ bid)</td></tr><tr><td>levofloxacin<br><mark style="color:blue;">[크라비트]</mark></td><td>다른 대안이 없을 때 사용; 배양·감수성과 사용 불가 사유에 따라 선택; 중대한 이상반응(건 손상, 대동맥류·박리, 혈당 이상, 말초신경병증, QT 연장 등) 주의; MRSA 부적합</td><td>500 ㎎ qd</td></tr><tr><td>TMP/SMX<br><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A0500A0065">셉트린</a>]</mark></td><td>MRSA 의심 경구 옵션; 연쇄구균 커버 불확실; 피부·연조직 감염은 허가 외 사용; 2개월 미만 영아·G6PD 결핍 금기; 고칼륨혈증·warfarin 상호작용 주의</td><td>160/800 ㎎ bid<br>(80/400 ㎎ 정 2정)</td></tr><tr><td>doxycycline<br><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A1590B0042">모노신</a>]</mark></td><td>MRSA 의심 경구 옵션; 연쇄구균 커버 불확실; 허가 적응증에 급성 눈물주머니염 포함; 12세 미만·신부전·중증 간기능 이상·레티노이드(isotretinoin 등) 병용 금기; 페니실린 병용을 피함(허가사항)</td><td>100 ㎎ bid</td></tr><tr><td>clindamycin<br><mark style="color:blue;">[<a href="https://health.kr/drug/A11A1270A0184">훌그램</a>]</mark></td><td>페니실린 중증 알레르기 또는 MRSA·연쇄구균 동시 치료가 필요할 때 고려; 지역 내성·감수성 확인; C. difficile 위험 주의; erythromycin 내성·clindamycin 감수성 균주는 유도성 clindamycin 내성(D-test) 확인</td><td>300 ㎎ qid<br>(150 ㎎ 캡슐 2개)</td></tr></tbody></table>
+<table><thead><tr><th width="144">성분명 [상품명]</th><th width="419">특징</th><th>용법</th></tr></thead><tbody><tr><td>amoxicillin/clavulanate<br><mark style="color:blue;">[오구멘틴]</mark>*</td><td>1차 선택; 광범위 그람양성균 + 일부 그람음성균 커버</td><td>375 ㎎ tid<br>중증 감염 시 <a href="https://www.health.kr/drug/A11A1130A0289">625 ㎎</a> tid</td></tr><tr><td>cefpodoxime<br><mark style="color:blue;">[바난]</mark></td><td>페니실린 비중증 알레르기·부작용 시 대안; 그람양성균 + 일부 그람음성균 커버; 단순 누낭염에서 FQ보다 우선; 100 ㎎ 정만 유통</td><td>100~200 ㎎ bid 식후<br>(중증 200 ㎎ bid)</td></tr><tr><td>levofloxacin<br><mark style="color:blue;">[크라비트]</mark></td><td>다른 대안이 없을 때 사용; 배양·감수성과 사용 불가 사유에 따라 선택; 중대한 이상반응(건 손상, 대동맥류·박리, 혈당 이상, 말초신경병증, QT 연장 등) 주의; MRSA 부적합</td><td>500 ㎎ qd</td></tr><tr><td>TMP/SMX<br><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A0500A0065">셉트린</a>]</mark></td><td>MRSA 의심 경구 옵션; 연쇄구균 커버 불확실; 피부·연조직 감염은 허가 외 사용; 2개월 미만 영아·G6PD 결핍 금기; 고칼륨혈증·warfarin 상호작용 주의</td><td>160/800 ㎎ bid<br>(80/400 ㎎ 정 2정)</td></tr><tr><td>doxycycline<br><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A1590B0042">모노신</a>]</mark></td><td>MRSA 의심 경구 옵션; 연쇄구균 커버 불확실; 허가 적응증에 급성 <mark style="background-color:red;">누낭염</mark> 포함; 12세 미만·신부전·중증 간기능 이상·레티노이드(isotretinoin 등) 병용 금기; 페니실린 병용을 피함(허가사항)</td><td>100 ㎎ bid</td></tr><tr><td>clindamycin<br><mark style="color:blue;">[<a href="https://health.kr/drug/A11A1270A0184">훌그램</a>]</mark></td><td>페니실린 중증 알레르기 또는 MRSA·연쇄구균 동시 치료가 필요할 때 고려; 지역 내성·감수성 확인; C. difficile 위험 주의; erythromycin 내성·clindamycin 감수성 균주는 유도성 clindamycin 내성(D-test) 확인</td><td>300 ㎎ qid<br>(150 ㎎ 캡슐 2개)</td></tr></tbody></table>
 
 > \*amoxicillin/clavulanate 용량 참고 : 375 ㎎ 정은 amoxicillin 250 ㎎ + clavulanate 125 ㎎, 625 ㎎ 정은 amoxicillin 500 ㎎ + clavulanate 125 ㎎ 제형임. 성인 허가 용량은 250/125 ㎎ tid이며, 중증 감염 시 500/125 ㎎ tid로 증량 가능. 375 ㎎ 정 2정은 500/250 ㎎으로 두 성분 모두 2배가 되고 clavulanate 과량으로 위장관 부작용이 증가할 수 있으므로 625 ㎎ 정 1정을 대신할 수 없음. 반응이 느리면 amoxicillin 단일제를 임의로 추가하지 말고 농양·배농 필요성, 내성균 및 복약 상태를 재평가
 >
@@ -167,12 +167,12 @@ flowchart TD
 >
 > ※ 위 표와 처방례는 성인 기준이며, amoxicillin/clavulanate·cefpodoxime·levofloxacin·TMP/SMX는 신기능에 따라 용량·간격 조정 필요. TMP/SMX는 CrCl 15\~30 ㎖/분에서 상용량의 1/2, ＜15 ㎖/분에서는 투여 금지(허가사항); CKD 또는 ACEi/ARB·칼륨보존 이뇨제·NSAID 병용 시 투여 중 혈청 칼륨 확인
 
-* 입원 IV 항생제 적응증(안와 연조직염·패혈증·경구 치료 실패) 시 ampicillin/sulbactam 또는 ceftriaxone
+* 입원 IV 항생제 적응증(<mark style="background-color:red;">안와연조직염</mark>·패혈증·경구 치료 실패) 시 ampicillin/sulbactam 또는 ceftriaxone
   * MRSA 위험인자·지역 내성·중증도와 입원 기관 지침에 따라 vancomycin 병용
   * 치성 기원이 의심되면 혐기성균 범위를 확인(ceftriaxone 사용 시 metronidazole 추가 고려)
   * 두개 내 확장이 의심되면 즉시 응급 입원·전문과 협진하여 중추신경계 감염에 적합한 항생제와 용량, 배농 필요성을 결정
 * 치료 기간 : 단순 누낭염의 경구 치료는 보통 7\~10일, 임상 반응에 따라 조정
-  * 안와 연조직염·농양·두개 내 확장이 동반되면 합병증별 치료 원칙에 따라 안과·감염내과에서 기간을 결정
+  * <mark style="background-color:red;">안와연조직염</mark>·농양·두개 내 확장이 동반되면 합병증별 치료 원칙에 따라 안과·감염내과에서 기간을 결정
   * IV에서 경구로의 전환은 발열이 있었으면 해열되고, 국소 소견이 뚜렷이 호전되며, 배농 필요성이 해소되고 경구 복용이 가능한지를 함께 평가
 
 ### <mark style="color:orange;">국소 점안제</mark>
@@ -193,8 +193,8 @@ flowchart TD
 
 * 농양 형성 시 배농(바늘 흡인 또는 절개 배농, I\&D) - 의뢰
   * 피부 절개는 누낭 피부 누공을 남길 수 있음 주의
-* 급성기 탐침술(lacrimal probing)·누관 세척 : 급성 염증 중에는 취약해진 조직에 가성 통로(false passage)를 만들 위험이 있으므로 일반적으로 피함 - 급성기 해소 후 안과에서 시행
-  * 다만 영아의 선천성 비루관 폐쇄 동반 누낭염에서는 전신 항생제 치료와 함께 안과 전문의 판단으로 조기 탐침술·비강 내 낭종 처치를 시행할 수 있음
+* 급성기 탐침술(lacrimal probing)·<mark style="background-color:red;">눈물길</mark> 세척 : 급성 염증 중에는 취약해진 조직에 가성 통로(false passage)를 만들 위험이 있으므로 일반적으로 피함 - 급성기 해소 후 안과에서 시행
+  * 다만 영아의 선천성 <mark style="background-color:red;">코눈물관</mark> 폐쇄 동반 누낭염에서는 전신 항생제 치료와 함께 안과 전문의 판단으로 조기 탐침술·비강 내 낭종 처치를 시행할 수 있음
 * 수술(dacryocystorhinostomy, DCR) : 폐쇄된 눈물길을 수술로 개방
   * 만성 누낭염 또는 반복 재발에서 고려
   * 기계식 내시경 DCR(EN-DCR)의 성공률은 외부 DCR(EX-DCR)과 비슷하고 안면 흉터가 없음(레이저 내시경 DCR은 성공률이 낮음); 술자 경험 및 해부학적 조건에 따라 차이가 있을 수 있음
@@ -259,7 +259,7 @@ flowchart TD
 >
 > _✽TMP/SMX와 doxycycline은 모두 연쇄구균 커버가 불확실함. 주변 눈꺼풀앞 연조직염이 동반되어 MRSA와 연쇄구균을 함께 치료해야 하면 clindamycin 단독 또는 TMP/SMX + β-lactam 병용을 고려(doxycycline은 허가사항상 페니실린과 병용을 피함). clindamycin은 지역 내성과 감수성 결과를 고려. TMP/SMX는 허가 적응증에 피부·연조직 감염이 없어 허가 외 사용_\
 > _✽경구 치료에도 악화되거나 전신 증상 동반 시 입원; 안와 확산 등 중증 감염에서는 그람음성균·혐기성균 범위를 유지하면서 vancomycin 등 MRSA 치료제를 병용. 배농 분비물 배양 결과에 따라 약제를 조정하며, 치료 기간과 경구 전환은 합병증 및 임상 반응에 따라 판단_\
-> _✽doxycycline은 허가 적응증에 급성 눈물주머니염이 포함되나 12세 미만·신부전·중증 간기능 이상·레티노이드(isotretinoin 등) 병용은 금기(허가사항)_\
+> _✽doxycycline은 허가 적응증에 급성 <mark style="background-color:red;">누낭염</mark>이 포함되나 12세 미만·신부전·중증 간기능 이상·레티노이드(isotretinoin 등) 병용은 금기(허가사항)_\
 > _✽분비물·결막염 동반 시 국소 항생제 점안 추가. 24\~48시간 내 경과 확인; 악화 시 즉시 재내원하고 호전 없으면 당일 안과 재평가_
 
 ***
@@ -322,7 +322,7 @@ flowchart TD
 {% hint style="info" %}
 **누낭염, 항생제 치료와 막힌 눈물길의 확인이 중요합니다**
 
-누낭염은 눈물이 코로 빠져나가는 통로(비루관)가 막혀, 눈물이 고이는 주머니(누낭)에 세균 감염이 생기는 질환입니다. 눈과 코 사이 아래쪽이 붓고 빨개지며, 눈 안쪽 눈물점으로 고름이나 점액이 나올 수 있습니다. 항생제 치료로 대부분 호전되지만, 반복되거나 심한 경우 막힌 눈물길을 여는 수술이 필요할 수 있습니다.
+누낭염은 눈물이 코로 빠져나가는 통로(<mark style="background-color:red;">코눈물관</mark>)가 막혀, 눈물이 고이는 주머니(누낭)에 세균 감염이 생기는 질환입니다. 눈과 코 사이 아래쪽이 붓고 빨개지며, 눈 안쪽 눈물점으로 고름이나 점액이 나올 수 있습니다. 항생제 치료로 대부분 호전되지만, 반복되거나 심한 경우 막힌 눈물길을 여는 수술이 필요할 수 있습니다.
 {% endhint %}
 
 #### <mark style="color:$primary;">증상은 어떻게 나타나나요?</mark>
