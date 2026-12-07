@@ -2,7 +2,7 @@
 
 ## <mark style="color:green;">일반 사항</mark>
 
-* 결막·상공막·공막 혈관의 확장 또는 증식으로 눈이 붉게 보이는 증상
+* 결막·상공막·공막 혈관의 확장·증식이나 결막하출혈 등으로 눈이 붉게 보이는 증상
 * 결막염·안구건조증처럼 흔하고 양성인 원인이 많지만, 각막염·급성 전방포도막염·공막염·급성 폐쇄각발작·안내염·안와연조직염처럼 시력 또는 생명을 위협하는 질환의 초기 소견일 수 있음
 * 질병명 결정에 앞서 시력 저하, 중등도 이상의 통증, 눈부심, 각막 침범, 동공 이상, 외상·화학물질 노출, 콘택트렌즈 착용, 최근 안과수술·유리체강내 주사 여부를 우선 확인
 
@@ -13,7 +13,8 @@
 * 시력 위협 가능 원인 : 감염성 각막염, 급성 전방포도막염(홍채염), 공막염, 급성 폐쇄각발작, 안내염, 안와연조직염, 안구 개방손상, 화학적 손상
 * 약물 관련 : 녹내장 점안제(latanoprost 등 prostaglandin 유사체의 충혈, brimonidine의 지연성 알레르기 결막염), 방부제(BAK) 독성, dupilumab 관련 결막염(아토피피부염 치료 관련), isotretinoin 관련 안검염·건조
 * 장기간 지속되는 충혈에서 감별할 원인 : 갑상선 눈병증, 경동맥-해면정맥동 누공(CCF), 안구표면 종양(OSSN, 결막 림프종)
-* 충혈제거제(naphazoline, tetrahydrozoline 등 혈관수축제 점안액) : 장기간 또는 반복 사용하면 반동성 충혈(rebound hyperemia)이 발생하여 중단 시 충혈이 악화되는 악순환을 유발할 수 있음. 일반의약품으로 반복 자가 사용하기 쉬우므로 반동성 충혈과 원인 질환 진단 지연 가능성을 교육
+* 충혈제거제(naphazoline, tetrahydrozoline 등 혈관수축제 점안액) : <mark style="background-color:red;">장기간·반복 사용하면 반동성 충혈(rebound hyperemia)로 중단 시 충혈이 더 심해지는 악순환을 유발할 수 있음</mark>
+  * <mark style="background-color:red;">일반의약품이라 반복 자가 사용하기 쉬우므로 반동성 충혈과 원인 질환 진단 지연 가능성을 교육</mark>
 
 ## <mark style="color:green;">임상 양상</mark>
 
@@ -27,42 +28,42 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 산·알칼리·세제·용제 등의 눈 노출 - 병력 청취·시력 측정보다 세척이 우선
-* 날카로운 물체·고속 비산물에 의한 손상, 심한 둔상, 불규칙한 동공 또는 Seidel sign 양성
-* 급격한 시력 저하·달무리, 심한 안구통·두통, 구역·구토, 각막부종, 중간 산대된 반응 저하 동공 `급성 폐쇄각발작`
-* 통증·구토가 없더라도 갑작스럽게 발생한 뚜렷한 시력 상실 `망막동맥폐쇄` `거대세포동맥염` `망막박리`
-* 전방의 혈액층 또는 흰 고름층 `전방출혈` `전방축농`
-* 최근 안과수술·유리체강내 주사·관통상 후 빠르게 진행하는 통증·충혈·시력 저하 `안내염`
-* 발열·안검부종과 함께 안구돌출, 안구운동 제한·통증, 복시, 시력 저하 또는 RAPD `안와연조직염`
-* 외상·안와 또는 부비동 수술 후 급격한 안구돌출, 팽팽하게 긴장된 안와, 현저한 안압 상승(시력 저하·RAPD가 아직 없어도 해당) `안와구획증후군`
-* 다량의 지속적 농성 분비물, 심한 결막부종 `과급성 임균성 결막염`
-* 생후 28일 이내 신생아의 다량 농성 분비물, 현저한 안검·결막 부종 또는 각막 이상 `임균성 신생아 결막염`
-* 빠르게 진행하는 각막 침윤·혼탁, 광범위 상피 결손 또는 전방축농 동반 `중증 감염성 각막염`
+* 산·알칼리·세제·용제 등의 눈 노출
+* 날카로운 물체·고속 비산물에 의한 손상, 심한 둔상, 불규칙한 동공 또는 Seidel sign 양성  `안구 개방손상`
+* 급격한 시력 저하·달무리, 심한 안구통·두통, 구역·구토, 각막부종, 중간 산대된 반응 저하 동공  `급성 폐쇄각발작`
+* 통증·구토가 없더라도 갑작스럽게 발생한 뚜렷한 시력 상실  `망막동맥폐쇄` `거대세포동맥염` `망막박리`
+* 전방의 혈액층 또는 흰 고름층  `전방출혈` `전방축농`
+* 최근 안과수술·유리체강내 주사·관통상 후 새로 생기거나 악화되는 충혈·시력 저하(통증이 없을 수 있음)  `안내염`
+* 안검·안와주위 부종과 함께 안구돌출, 안구운동 제한·통증, 복시, 시력 저하 또는 RAPD(발열이 없을 수 있음)  `안와연조직염`
+* 급격한 안구돌출, 팽팽하게 긴장된 안와, 현저한 안압 상승<mark style="background-color:red;">(외상·안와 또는 부비동 수술 후, 또는 자발성 안와출혈; 시력 저하·RAPD가 아직 없어도 해당)</mark>  `안와구획증후군`
+* 다량의 지속적 농성 분비물, 심한 결막부종  `과급성 임균성 결막염`
+* 생후 28일 이내 신생아의 다량 농성 분비물, 현저한 안검·결막 부종 또는 각막 이상  `임균성 신생아 결막염`
+* 빠르게 진행하는 각막 침윤·혼탁, 광범위 상피 결손 또는 전방축농 동반  `중증 감염성 각막염`
 
 <mark style="color:$warning;">**당일 안과 평가**</mark>
 
-* 분비물을 닦고 깜박인 뒤에도 지속되는 시력 저하(갑작스러운 뚜렷한 시력 상실은 즉각 조치), 중등도 이상의 안구통, 뚜렷한 눈부심, 동공 모양·반응 이상 `각막염` `포도막염` `공막염`
-* 각막 침윤·백색 반점 `감염성 각막염`
-* 콘택트렌즈 착용자의 충혈에 통증·눈부심·시력 변화·분비물·각막 이상 중 하나 이상 동반
-* 교감성 눈부심, 섬모체충혈, 축소·불규칙 동공 `급성 전방포도막염`
-* 청자색 심부 충혈, 안구 압통, 수면을 방해하는 심부통 `공막염`
-* 눈꺼풀·이마·코끝·코 측면·콧등의 대상포진 수포와 동반된 충혈·통증·눈부심·시력 변화 `대상포진 눈병증`
-* fluorescein 염색상 수지상 각막 병변 `HSV 상피각막염`
-* 생후 28일 이내의 그 밖의 결막염 `신생아 결막염`
-* 각막 이물 제거 실패 또는 제거 후 지속되는 통증·이물감 `잔류 각막 이물`
-* fluorescein 염색 결손이 크거나 시축에 있는 경우, 또는 콘택트렌즈 착용·감염 의심 소견을 동반한 경우 `복잡 각막찰과상`
-* 면역저하자의 통증성 충혈 `비전형 감염성 각막염`
-* 안구돌출·눈꺼풀 뒤당김과 동반된 시력·색각 저하 `갑상선 눈병증(압박 시신경병증)`
-* 박동성 안구돌출·혈관 잡음, 나사 모양의 확장된 결막 혈관, 안압 상승 `경동맥-해면정맥동 누공`
+* 분비물을 닦고 깜박인 뒤에도 지속되는 시력 저하(갑작스러운 뚜렷한 시력 상실은 즉각 조치), 중등도 이상의 안구통, 뚜렷한 눈부심, 동공 모양·반응 이상  `각막염` `포도막염` `공막염`
+* 각막 침윤·백색 반점  `감염성 각막염`
+* 콘택트렌즈 착용자의 충혈에 통증·눈부심·시력 변화·분비물·각막 이상 중 하나 이상 동반  `콘택트렌즈 관련 각막염`
+* 교감성 눈부심, 섬모체충혈, 축소·불규칙 동공  `급성 전방포도막염`
+* 청자색 심부 충혈, 안구 압통, 수면을 방해하는 심부통  `공막염`
+* 눈꺼풀·이마·코끝·코 측면·콧등의 대상포진 수포와 동반된 충혈·통증·눈부심·시력 변화  `대상포진 눈병증`
+* fluorescein 염색상 수지상 각막 병변  `HSV 상피각막염`
+* 생후 28일 이내의 그 밖의 결막염  `신생아 결막염`
+* 각막 이물 제거 실패 또는 제거 후 지속되는 통증·이물감  `잔류 각막 이물`
+* fluorescein 염색 결손이 크거나 시축에 있는 경우, 또는 콘택트렌즈 착용·감염 의심 소견을 동반한 경우  `복잡 각막찰과상`
+* 면역저하자의 통증성 충혈  `비전형 감염성 각막염`
+* 안구돌출·눈꺼풀 뒤당김과 동반된 시력·색각 저하  `갑상선 눈병증(압박 시신경병증)`
+* 박동성 안구돌출·혈관 잡음, 나사 모양의 확장된 결막 혈관, 안압 상승  `경동맥-해면정맥동 누공`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 반복되는 상공막염 - 통증·눈부심·시력 저하·각막 침범이 동반되면 당일 평가 `전신 염증질환 동반 상공막염`
-* 적절한 치료에도 조절되지 않는 만성 안검염 `마이봄샘 기능장애` `안검 종양`
-* STI 위험이 있는 성인의 수 주 이상 지속되는 일측성 여포성·점액농성 결막염 `성인 봉입체 결막염(클라미디아)`
-* 외상 없이 반복되거나 양측성·광범위한 결막하출혈 `조절되지 않는 고혈압` `출혈 경향`
-* 세균성 결막염에서 항균제 사용 24\~48시간 후에도 호전이 없거나, 바이러스성으로 판단한 결막염이 3주 이상 지속; 악화 시에는 기간과 무관하게 신속히 재평가 `클라미디아 결막염` `HSV 결막염` `각막 침범`
-* 1차 치료에 반응하지 않는 만성 일측성 충혈 `안구표면 종양` `약물 유발 충혈`
+* 반복되는 상공막염  `전신 염증질환 동반 상공막염`
+* 적절한 치료에도 조절되지 않는 만성 안검염  `마이봄샘 기능장애` `안검 종양`
+* STI 위험이 있는 성인의 수 주 이상 지속되는 일측성 여포성·점액농성 결막염  `성인 봉입체 결막염(클라미디아)`
+* 외상 없이 반복되거나 양측성·광범위한 결막하출혈  `조절되지 않는 고혈압` `출혈 경향`
+* 세균성 결막염에서 항균제 사용 24\~48시간 후에도 호전이 없거나, 바이러스성으로 판단한 결막염이 3주 이상 지속  `클라미디아 결막염` `HSV 결막염` `각막 침범`
+* 1차 치료에 반응하지 않는 만성 일측성 충혈  `안구표면 종양` `약물 유발 충혈`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -73,7 +74,8 @@
 * 화학물질·외상·고속 금속/목재 작업, 이물 가능성
 * 최근 안과수술·유리체강내 주사, 기존 녹내장·각막질환, 사용 중인 점안액과 충혈제거제
 * 최근 시작한 약물 : topiramate, dupilumab, 녹내장 점안제 등
-* 발열·부비동염·피부 수포, 면역저하, 성접촉 위험 및 류마티스관절염·강직척추염을 포함한 척추관절염·다발혈관염 동반 육아종증·염증성 장질환 등 전신 염증·자가면역질환의 병력과 관련 증상
+* <mark style="background-color:red;">발열·부비동염·피부 수포, 면역저하, 성접촉 위험</mark>
+* <mark style="background-color:red;">전신 염증·자가면역질환의 병력과 관련 증상 : 류마티스관절염, 강직척추염을 포함한 척추관절염, 다발혈관염 동반 육아종증, 염증성 장질환 등</mark>
 
 ### <mark style="color:orange;">진찰 순서</mark>
 
@@ -94,7 +96,7 @@
 
 ### <mark style="color:orange;">감별</mark>
 
-<table data-search="false"><thead><tr><th width="126">항목</th><th width="92" align="center">시력</th><th width="75" align="center">이물감</th><th width="75" align="center">눈부심</th><th width="89.15380859375" align="center">분비물</th><th>기타</th></tr></thead><tbody><tr><td colspan="6"><mark style="background-color:$success;"><strong>눈꺼풀/속눈썹</strong></mark></td></tr><tr><td><a href="040_-hordeolum.md">다래끼</a></td><td align="center">정상</td><td align="center">-</td><td align="center">-</td><td align="center">-</td><td>국소 압통(+)</td></tr><tr><td>콩다래끼</td><td align="center">정상</td><td align="center">-</td><td align="center">-</td><td align="center">-</td><td>대개 압통(-)</td></tr><tr><td><a href="039_-blepharitis.md">안검염</a></td><td align="center">정상</td><td align="center">±</td><td align="center">-</td><td align="center">마른 눈곱</td><td>만성·재발성</td></tr><tr><td colspan="6"><mark style="background-color:$success;"><strong>결막/공막</strong></mark></td></tr><tr><td>결막염 - <br><a href="038_-conjunctivitis.md#bacterial-conjunctivitis">세균성</a></td><td align="center">정상¹⁾</td><td align="center">±</td><td align="center">-</td><td align="center">점액농성</td><td>눈꺼풀이 붙을 정도의 분비물</td></tr><tr><td>결막염 - <br><a href="038_-conjunctivitis.md#viral-conjunctivitis">바이러스성</a></td><td align="center">정상¹⁾</td><td align="center">±</td><td align="center">-</td><td align="center">수양성</td><td>URI·귀앞림프절병증 동반 가능</td></tr><tr><td>결막염 - <br><a href="038_-conjunctivitis.md#allergic-conjunctivitis">알레르기성</a></td><td align="center">정상</td><td align="center">±</td><td align="center">-</td><td align="center">수양성/<br>점액성</td><td>가려움이 핵심</td></tr><tr><td><a href="042_-dry-eye.md">안구건조증</a></td><td align="center">정상/변동</td><td align="center">+</td><td align="center">-</td><td align="center">수양성</td><td>작열감·모래알 느낌</td></tr><tr><td>상공막염²⁾</td><td align="center">정상</td><td align="center">-</td><td align="center">-</td><td align="center">-</td><td>부분적/미만성 표층 충혈, 경미한 불편감</td></tr><tr><td>공막염²⁾</td><td align="center">정상/저하</td><td align="center">-</td><td align="center">±</td><td align="center">-</td><td>깊은 청자색 충혈, 심한 야간통·압통</td></tr><tr><td><a href="044_-subconjunctival-hemorrhage.md">결막하출혈</a></td><td align="center">정상</td><td align="center">-</td><td align="center">-</td><td align="center">-</td><td>명확한 경계의 적색 반점</td></tr><tr><td colspan="6"><mark style="background-color:$success;"><strong>각막</strong></mark></td></tr><tr><td>찰과상</td><td align="center">정상/저하</td><td align="center">+</td><td align="center">+</td><td align="center">수양성</td><td>외상 병력, fluorescein 염색 결손</td></tr><tr><td>콘택트렌즈 관련 각막병증</td><td align="center">정상/저하</td><td align="center">+</td><td align="center">±</td><td align="center">수양성/<br>점액농성</td><td>통증·눈부심·시력 변화 시 당일 의뢰</td></tr><tr><td><a href="045_-foreign-body-in-the-eye.md">이물</a></td><td align="center">정상/저하</td><td align="center">+</td><td align="center">+</td><td align="center">수양성</td><td>외상·고속 작업 병력</td></tr><tr><td>감염성 각막염</td><td align="center">저하 가능</td><td align="center">+</td><td align="center">+</td><td align="center">다양</td><td>각막 침윤·혼탁·염색 결손; 즉시/당일 의뢰</td></tr><tr><td colspan="6"><mark style="background-color:$success;"><strong>전방/홍채</strong></mark></td></tr><tr><td>급성 <br>전방포도막염</td><td align="center">정상/저하</td><td align="center">-</td><td align="center">+</td><td align="center">-/수양성</td><td>섬모체충혈, 축소·불규칙 동공; 당일 의뢰</td></tr><tr><td>전방출혈</td><td align="center">정상/저하</td><td align="center">-</td><td align="center">±</td><td align="center">-</td><td>외상성인 경우가 흔함; 즉시 의뢰</td></tr><tr><td>전방축농</td><td align="center">대개 저하</td><td align="center">-</td><td align="center">±</td><td align="center">-</td><td>중증 각막염·안내염 등; 즉시 의뢰</td></tr><tr><td>급성 <br>폐쇄각발작</td><td align="center">저하</td><td align="center">-</td><td align="center">±</td><td align="center">-/수양성</td><td>각막부종, 중간 산대·반응 저하 동공, 안압 상승; 즉시 의뢰</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="126">항목</th><th width="92" align="center">시력</th><th width="75" align="center">이물감</th><th width="75" align="center">눈부심</th><th width="89.15380859375" align="center">분비물</th><th>기타</th></tr></thead><tbody><tr><td colspan="6"><mark style="background-color:$success;"><strong>눈꺼풀/속눈썹</strong></mark></td></tr><tr><td><a href="040_-hordeolum.md">다래끼</a></td><td align="center">정상</td><td align="center">-</td><td align="center">-</td><td align="center">-</td><td>국소 압통(+)</td></tr><tr><td>콩다래끼</td><td align="center">정상</td><td align="center">-</td><td align="center">-</td><td align="center">-</td><td>대개 압통(-)</td></tr><tr><td><a href="039_-blepharitis.md">안검염</a></td><td align="center">정상</td><td align="center">±</td><td align="center">-</td><td align="center">마른 눈곱</td><td>만성·재발성</td></tr><tr><td colspan="6"><mark style="background-color:$success;"><strong>결막/공막</strong></mark></td></tr><tr><td>결막염 - <br><a href="038_-conjunctivitis.md#bacterial-conjunctivitis">세균성</a></td><td align="center">정상¹⁾</td><td align="center">±</td><td align="center">-</td><td align="center">점액농성</td><td>눈꺼풀이 붙을 정도의 분비물</td></tr><tr><td>결막염 - <br><a href="038_-conjunctivitis.md#viral-conjunctivitis">바이러스성</a></td><td align="center">정상¹⁾</td><td align="center">±</td><td align="center">-</td><td align="center">수양성</td><td>URI·귀앞림프절병증 동반 가능</td></tr><tr><td>결막염 - <br><a href="038_-conjunctivitis.md#allergic-conjunctivitis">알레르기성</a></td><td align="center">정상</td><td align="center">±</td><td align="center">-</td><td align="center">수양성/<br>점액성</td><td>가려움이 핵심</td></tr><tr><td><a href="042_-dry-eye.md">안구건조증</a></td><td align="center">정상/변동</td><td align="center">+</td><td align="center">-</td><td align="center">수양성</td><td>작열감·모래알 느낌</td></tr><tr><td>상공막염²⁾</td><td align="center">정상</td><td align="center">-</td><td align="center">-</td><td align="center">-</td><td>부분적/미만성 표층 충혈, 경미한 불편감</td></tr><tr><td>공막염²⁾</td><td align="center">정상/저하</td><td align="center">-</td><td align="center">±</td><td align="center">-</td><td>깊은 청자색 충혈, 심한 야간통·압통</td></tr><tr><td><a href="044_-subconjunctival-hemorrhage.md">결막하출혈</a></td><td align="center">정상</td><td align="center">-</td><td align="center">-</td><td align="center">-</td><td>명확한 경계의 적색 반점</td></tr><tr><td colspan="6"><mark style="background-color:$success;"><strong>각막</strong></mark></td></tr><tr><td>찰과상</td><td align="center">정상/저하</td><td align="center">+</td><td align="center">+</td><td align="center">수양성</td><td>외상 병력, fluorescein 염색 결손</td></tr><tr><td>콘택트렌즈 관련 각막병증</td><td align="center">정상/저하</td><td align="center">+</td><td align="center">±</td><td align="center">수양성/<br>점액농성</td><td>통증·눈부심·시력 변화·분비물 시 당일 의뢰</td></tr><tr><td><a href="045_-foreign-body-in-the-eye.md">이물</a></td><td align="center">정상/저하</td><td align="center">+</td><td align="center">+</td><td align="center">수양성</td><td>외상·고속 작업 병력</td></tr><tr><td>감염성 각막염</td><td align="center">저하 가능</td><td align="center">+</td><td align="center">+</td><td align="center">다양</td><td>각막 침윤·혼탁·염색 결손; 즉시/당일 의뢰</td></tr><tr><td colspan="6"><mark style="background-color:$success;"><strong>전방/홍채</strong></mark></td></tr><tr><td>급성 <br>전방포도막염</td><td align="center">정상/저하</td><td align="center">-</td><td align="center">+</td><td align="center">-/수양성</td><td>섬모체충혈, 축소·불규칙 동공; 당일 의뢰</td></tr><tr><td>전방출혈</td><td align="center">정상/저하</td><td align="center">-</td><td align="center">±</td><td align="center">-</td><td>외상성인 경우가 흔함; 즉시 의뢰</td></tr><tr><td>전방축농</td><td align="center">대개 저하</td><td align="center">-</td><td align="center">±</td><td align="center">-</td><td>중증 각막염·안내염 등; 즉시 의뢰</td></tr><tr><td>급성 <br>폐쇄각발작</td><td align="center">저하</td><td align="center">-</td><td align="center">±</td><td align="center">-/수양성</td><td>각막부종, 중간 산대·반응 저하 동공, 안압 상승; 즉시 의뢰</td></tr></tbody></table>
 
 > ¹⁾_분비물에 의한 일시적 흐림은 깜박이면 호전됨_\
 > ²⁾_아래 "상공막염과 공막염의 감별" 참조_
@@ -103,20 +105,20 @@
 **단순 결막염에서 뚜렷하거나 지속적인 시력 저하는 전형적이지 않음.** 분비물을 닦고 깜박인 뒤에도 시력 저하가 지속되면 각막 침범 등 다른 원인을 평가.
 {% endhint %}
 
-**상공막염과 공막염의 감별**
+#### <mark style="color:$primary;">상공막염과 공막염의 감별</mark>
 
 * 상공막염은 대개 경미한 불편감과 표층의 밝은 적색 충혈을 보이고 시력이 유지됨
 * 공막염은 깊은 청자색 충혈, 안구 압통과 심한 심부통·야간통이 특징이며 시력 저하가 동반될 수 있음
-* phenylephrine 점안 후 표층 혈관의 소실 여부를 보조적으로 이용하기도 하나, 이 검사만으로 공막염을 배제하지 않음
+* 안과에서는 phenylephrine 점안 후 표층 혈관의 소실 여부를 보조적으로 확인하기도 하나, 산동을 일으키므로 안압·폐쇄각 위험을 평가한 뒤 시행하며 이 검사만으로 공막염을 배제하지 않음
 * 통증·시력 저하가 있거나 감별이 불확실하면 반드시 당일 안과에 의뢰
 
-**안와격막앞연조직염과 안와연조직염의 감별**
+#### <mark style="color:$primary;">안와격막앞연조직염과 안와연조직염의 감별</mark>
 
 * 안와격막앞연조직염은 안검·안와주위 발적과 부종이 있으나 시력·동공·안구운동이 정상이고 안구돌출이나 운동 시 통증이 없음
 * 안구돌출, 안구운동 제한·통증, 복시, 시력 저하 또는 RAPD는 안와연조직염을 시사하므로 즉각 영상검사와 입원 치료를 평가
 * 발열이 없다는 이유만으로 안와연조직염을 배제하지 않음
 
-**반복되거나 광범위한 결막하출혈의 추가 평가**
+#### <mark style="color:$primary;">반복되거나 광범위한 결막하출혈의 추가 평가</mark>
 
 * 혈압, 항응고제·항혈소판제 복용, 다른 출혈·멍 및 전신질환을 평가하고, 원인이 불명확하거나 출혈 경향이 의심되면 CBC·혈소판, PT/INR, aPTT 등 표적 검사를 고려
 * 항혈전제는 임의로 중단하지 않음
@@ -149,13 +151,11 @@ flowchart TD
     style G fill:#e1f5fe,stroke:#01579b
 ```
 
-<p align="center"><strong>눈 충혈 초기 분류 알고리듬</strong></p>
-
-<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ann Eye Sci 2025; Ophthalmology 2024; CDC 2024)</mark></em></p>
+<p align="center"><strong>눈 충혈 초기 분류 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ann Eye Sci 2025; Ophthalmology 2024; CDC 2024)</mark></em></p>
 
 ```mermaid
 flowchart TD
-    A["눈 충혈 + 눈꺼풀·안와주위 부종"] --> T["외상·수술 후 안와구획증후군 징후?"]
+    A["눈 충혈 + 눈꺼풀·안와주위 부종"] --> T["급격한 안구돌출·팽팽한 안와 등 안와구획증후군 징후?"]
     T -- "예" --> OC["즉각 조치 - 안와구획증후군 의심, 영상검사 전 즉시 감압 평가"]
     T -- "아니요" --> B["안구돌출·운동통·운동 제한·복시·시력 이상?"]
     B -- "예" --> C["즉각 조치 - 안와연조직염 의심, 영상검사·입원 치료 평가"]
@@ -171,11 +171,10 @@ flowchart TD
     style F fill:#e1f5fe,stroke:#01579b
 ```
 
-<p align="center"><strong>부종을 동반한 눈 충혈의 감별 알고리듬</strong></p>
+> <mark style="background-color:red;">_안와구획증후군 징후 : 급격한 안구돌출, 팽팽한 안와, 현저한 안압 상승(외상·수술 후 또는 자발성 안와출혈); 시력 저하·RAPD가 아직 없어도 해당_</mark>\
+> <mark style="background-color:red;">_안와격막앞연조직염 : 안와 침범을 배제한 경증은 경구 항생제 치료 후 24\~48시간 내 재평가; 소아·중증은 입원 필요성 평가_</mark>
 
-✽안와구획증후군 징후: 외상·수술 후 급격한 안구돌출, 팽팽한 안와, 현저한 안압 상승; 시력 저하·RAPD가 아직 없어도 해당. 안와격막앞연조직염은 안와 침범을 배제한 경증에서 경구 항생제 치료 후 24\~48시간 내 재평가; 소아·중증은 입원 필요성 평가.
-
-<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ann Eye Sci 2025)</mark></em></p>
+<p align="center"><strong>부종을 동반한 눈 충혈의 감별 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ann Eye Sci 2025)</mark></em></p>
 
 ***
 
@@ -186,28 +185,32 @@ flowchart TD
 * 원인 질환에 따라 치료
 * [바이러스성 결막염](038_-conjunctivitis.md#viral-conjunctivitis)은 항균제에 반응하지 않으며, 경증 세균성 결막염은 자연 호전될 수 있으므로 항균제 점안액을 일률적으로 사용하지 않음
 * 진단되지 않은 눈 충혈에 스테로이드 점안액을 경험적으로 처방하지 않음
-* 통증·눈부심·시력 변화 또는 각막 이상이 있는 콘택트렌즈 착용자는 렌즈를 즉시 제거하고 당일 안과 평가를 시행
+* 통증·눈부심·시력 변화·분비물 또는 각막 이상이 있는 콘택트렌즈 착용자는 렌즈를 즉시 제거하고 당일 안과 평가를 시행
 * 감염이 의심되면 증상이 사라지고 의료진이 허용할 때까지 렌즈를 다시 착용하지 않음
 
 ### <mark style="color:orange;">의뢰 전 1차 처치</mark>
 
-* 화학적 손상 : 즉시 세척을 시작하고, 필요하면 세척 중 국소 마취 점안; 마취제 준비 때문에 세척을 지연하지 않음; 세척 종료 5\~10분 후 결막낭 pH를 재확인하여 중성(7.0\~7.4)이 유지될 때까지 반복 (☞ [환자 안내서](037_-red-eye.md#patient-guide))
+* 화학적 손상 : <mark style="background-color:red;">즉시 세척을 시작하고, 필요하면 세척 중 국소 마취 점안(마취제 준비 때문에 세척을 지연하지 않음)</mark> (☞ [환자 안내서](037_-red-eye.md#patient-guide))
+  * <mark style="background-color:red;">세척 종료 5\~10분 후 결막낭 pH를 재확인하여 중성(7.0\~7.4)이 유지될 때까지 반복</mark>
   * 원개부의 잔류 입자는 눈꺼풀을 뒤집어 제거
 * 안구 개방손상 : 눈을 누르거나 박힌 물체를 제거하지 않고, 점안·안압 측정·안구 초음파를 피함
   * 압력이 가해지지 않는 단단한 안구보호대(rigid eye shield), 금식, 진토제·진통제로 구토·안압 상승 예방, 파상풍 예방접종 상태 확인
   * 금속 이물 의심 시 MRI 금기(CT 시행)
-* 동공차단형이 의심되는 급성 폐쇄각발작 : 산동제·항콜린제 금지; 즉시 이송을 준비하며, 도착 지연이 예상되면 금기 확인 후 아래 보조 처치를 병행; 투여 때문에 이송을 지연하지 않음
+  * 수용 병원과 연락하여 전신 항균제가 조기에 투여되도록 하되, 이를 위해 이송을 지연하지 않음
+* 동공차단형이 의심되는 급성 폐쇄각발작 : <mark style="background-color:red;">산동제·항콜린제 금지, 즉시 이송 준비</mark>
+  * <mark style="background-color:red;">안과 도착 지연이 예상되면 금기 확인 후 아래 보조 처치를 병행하되, 투여 때문에 이송을 지연하지 않음</mark>
   * acetazolamide 500 ㎎(250 ㎎ 2정) 경구 1회 <mark style="color:blue;">[아세타졸정](https://www.health.kr/drug/2014072800052)</mark>
-    * sulfonamide 과민, 중증 신·간 기능 장애, 저나트륨혈증·저칼륨혈증, 고염소혈증성 산증, 부신기능부전에서는 금기
-  * timolol 0.5% 일반 점안액 1방울 점안 (허가 외 사용) <mark style="color:blue;">[티모프틱0.5%점안액](https://www.health.kr/drug/A11ABBBBB1637)</mark>
-    * 기관지천식(병력 포함)·중증 COPD, 굴느린맥·굴기능부전·2\~3도 방실차단, 명백한 심부전·심인성 쇼크에서는 금기; 경·중등도 COPD에서는 가능한 한 피함
-  * ✽ topiramate 등 약물의 시작·증량 후 양측성 충혈·급성 근시·통증이 나타나면 '약물 유발 비동공차단형'을 의심하여 원인 약물을 가능한 한 빨리 중단하도록 즉시 안과 및 해당 약물 처방의와 상의; 동공차단형의 처치를 그대로 적용하지 않음
+    * sulfonamide 과민, 무뇨, 중증 신·간 기능 장애, 저나트륨혈증·저칼륨혈증, 고염소혈증성 산증, 부신기능부전에서는 금기; topiramate와 병용금기
+  * timolol 0.5% 일반 점안액 1방울 점안 <mark style="color:blue;">[티모프틱0.5%점안액](https://www.health.kr/drug/A11ABBBBB1637)</mark>
+    * 기관지천식(병력 포함)·중증 COPD, 굴느린맥·굴기능부전·굴심방차단·2\~3도 방실차단, 명백한 심부전·심인성 쇼크, 레이노증후군·말초혈관 순환장애, 치료되지 않은 크롬친화세포종에서는 금기; 경·중등도 COPD에서는 가능한 한 피함
+    * <mark style="background-color:red;">동공에 거의 작용하지 않아 닫힌 전방각을 열지 못하므로 안과의 근본 치료를 대신하지 않음</mark>
+  * ✽ topiramate 등 약물의 시작·증량 후 양측성 충혈·급성 근시·통증이 나타나면 '약물 유발 비동공차단형'을 의심하고 <mark style="background-color:red;">동공차단형의 처치를 그대로 적용하지 않음; 원인 약물을 가능한 한 빨리 중단하도록 즉시 안과 및 해당 약물 처방의와 상의</mark>
 * 대상포진 눈병증 : 가능하면 발진 후 72시간 이내에 경구 항바이러스제를 즉시 시작
-  * 72시간이 지났더라도 눈 침범이나 새 수포가 있으면 치료 필요성을 평가하며, 어느 경우든 안과 의뢰를 지연하지 않음; 신기능에 따라 감량
-  * valacyclovir 1,000 ㎎ tid 7일 <mark style="color:blue;">[발트렉스](https://www.health.kr/drug/A11ACCCCC0036)</mark>
+  * 72시간이 지났더라도 눈 침범이나 새 수포가 있으면 치료 필요성을 평가<mark style="background-color:red;">; 어느 경우든 안과 의뢰를 지연하지 않음</mark>
+  * valacyclovir 1,000 ㎎ tid 7일<mark style="background-color:red;">(신기능에 따라 감량)</mark> <mark style="color:blue;">[발트렉스](https://www.health.kr/drug/A11ACCCCC0036)</mark>
   * famciclovir : 대상포진 눈병증 연구에서는 500 ㎎ tid 7일을 사용(허가 용량 초과); 안과와 상의하여 선택 <mark style="color:blue;">[팜비어 250 ㎎](https://www.health.kr/drug/A11AOOOOO8275)</mark>
     * ✽ 피부 대상포진 용법인 750 ㎎ qd 또는 250 ㎎ tid를 눈병증의 동등한 대체 용법으로 제시하지 않음; 이 장의 의뢰 전 처방례는 valacyclovir로 제시
-  * ✽ 최근 1년 내 대상포진 눈병증 관련 각막염·홍채염이 있었던 면역정상 성인에서 안과 전문의가 valacyclovir 1,000 ㎎ qd 1년 억제요법을 고려할 수 있음(연구 대상 eGFR ≥45 ㎖/min/1.73 ㎡; 허가 외 사용). 12개월 1차 평가변수의 유의한 이득은 입증되지 않았으나, 18개월 평가와 반복 재발 감소가 선택적 사용을 뒷받침하며, 모든 대상포진 환자의 표준 예방요법은 아님 <mark style="color:$info;">\[JAMA Ophthalmol 2025]</mark>
+  * ✽ 최근 1년 이내 대상포진 눈병증 관련 활동성 각막염 또는 홍채염이 확인된 면역정상 성인에서 안과 전문의가 valacyclovir 1,000 ㎎ qd 1년 억제요법을 고려할 수 있음(연구 대상 eGFR ≥45 ㎖/min/1.73 ㎡; 허가 외 사용). 12개월 1차 평가변수의 유의한 이득은 입증되지 않았으나, 18개월 평가와 반복 재발 감소가 선택적 사용을 뒷받침하며, 모든 대상포진 환자의 표준 예방요법은 아님 <mark style="color:$info;">\[JAMA Ophthalmol 2025]</mark>
 * 콘택트렌즈 관련 각막염 의심 : 안대 금지, 스테로이드 금지
   * 렌즈·케이스를 배양용으로 지참하도록 안내
 * 각막찰과상 : 압박 안대는 권장하지 않음; 국소 마취 점안액은 진찰용으로 사용하고 자가 사용용으로 일률적으로 처방하지 않음 (☞ [눈 이물](045_-foreign-body-in-the-eye.md))
@@ -216,7 +219,7 @@ flowchart TD
 ### <mark style="color:orange;">충혈제거 점안액</mark>
 
 * naphazoline, tetrahydrozoline 등 혈관수축제 : 반동성 충혈과 원인 질환 진단 지연 위험
-  * 증상 완화용 단기 사용에 한정하고 72시간 이상 연속 사용하지 않음 (☞ [안과계 약제](037_1-ophthalmic-med.md))
+  * <mark style="background-color:yellow;">증상 완화용으로 필요한 경우에만 단기간 사용하고, 3일(72시간)을 넘겨 연속 사용하지 않음. 무호전·악화 시에는 그 전에 재평가</mark> (☞ [안과계 약제](037_1-ophthalmic-med.md))
 
 ### <mark style="color:orange;">콘택트렌즈</mark>
 
@@ -234,7 +237,7 @@ flowchart TD
 > ```
 > 발트렉스정 500 ㎎　　2T　tid　7일
 > ```
-> 약제 정보: [발트렉스·500 ㎎](https://www.health.kr/drug/A11ACCCCC0036)
+> <mark style="background-color:red;">약제 정보: [<mark style="color:blue;">발트렉스정 500 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0036)</mark>
 >
 > _✽가능하면 발진 후 72시간 이내에 시작하되, 72시간이 지났어도 눈 침범이나 새 수포가 있으면 치료를 고려. 눈 충혈·통증·눈부심·시력 변화가 있으면 당일 안과 평가. 신기능 저하 시 감량하고 탈수를 피함. 피부 대상포진용 famciclovir 용법을 눈병증의 동등한 대체 처방으로 적용하지 않음_
 
@@ -244,13 +247,19 @@ flowchart TD
 > 아세타졸정 250 ㎎　　　　2T　1회
 > 티모프틱0.5%점안액　　　환측 1방울　1회
 > ```
-> 약제 정보: [아세타졸·250 ㎎](https://www.health.kr/drug/2014072800052) · [티모프틱·0.5%](https://www.health.kr/drug/A11ABBBBB1637)
+> <mark style="background-color:red;">약제 정보: [<mark style="color:blue;">아세타졸정 250 ㎎</mark>](https://www.health.kr/drug/2014072800052) · [<mark style="color:blue;">티모프틱0.5%점안액</mark>](https://www.health.kr/drug/A11ABBBBB1637)</mark>
 >
-> _✽안과 이송 전 보조 처치이며 투여를 위해 이송을 지연하지 않음. 산동제·항콜린제는 금지. 최근 topiramate 등을 시작·증량한 환자의 양측성 발작은 약물 유발 비동공차단형을 의심하여 이 처방을 그대로 적용하지 말고 즉시 안과와 상의. acetazolamide는 sulfonamide 과민, 중증 신·간 기능 장애, 저나트륨혈증·저칼륨혈증, 고염소혈증성 산증, 부신기능부전에서, timolol은 기관지천식·중증 COPD, 굴느린맥·2\~3도 방실차단, 명백한 심부전·심인성 쇼크에서 금기_
+> _✽안과 이송 전 보조 처치이며 투여를 위해 이송을 지연하지 않음. 산동제·항콜린제는 금지._
+>
+> <mark style="background-color:red;">_✽최근 topiramate 등을 시작·증량한 환자의 양측성 발작은 약물 유발 비동공차단형을 의심하여 이 처방을 그대로 적용하지 말고 즉시 안과와 상의._</mark>
+>
+> <mark style="background-color:red;">_✽acetazolamide는 sulfonamide 과민, 무뇨, 중증 신·간 기능 장애, 저나트륨혈증·저칼륨혈증, 고염소혈증성 산증, 부신기능부전에서 금기이고 topiramate와 병용금기._</mark>
+>
+> <mark style="background-color:red;">_✽timolol은 기관지천식(병력 포함)·중증 COPD, 굴느린맥·굴기능부전·굴심방차단·2\~3도 방실차단, 명백한 심부전·심인성 쇼크, 레이노증후군·말초혈관 순환장애, 치료되지 않은 크롬친화세포종에서 금기._</mark>
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
 * H11.42 결막충혈 Conjunctival hyperemia
 * H57.9 눈 및 눈부속기의 상세불명 장애 Disorder of eye and adnexa, unspecified
@@ -265,22 +274,22 @@ flowchart TD
 >
 > * 손을 씻고 아래 눈꺼풀을 살짝 당긴 후, 용기 끝이 눈·속눈썹·피부에 닿지 않도록 결막낭에 1방울 점안하십시오.
 > * 점안 후 1\~2분간 눈을 살며시 감고 눈 안쪽 코 옆 부분(눈물점)을 가볍게 누르십시오. 약물이 코점막으로 흡수되어 생길 수 있는 쓴맛과 일부 전신 부작용을 줄일 수 있습니다.
-> * 여러 점안액은 약 5분 간격을 두고 사용하며, 겔 형성형 점안액은 제품 설명서의 간격(예: 10분 이상)을 따르십시오. 안연고를 함께 쓰면 연고를 마지막에 사용하십시오.
+> * 여러 점안액은 적어도 5분 간격을 두고 사용하며, 겔 형성형 점안액은 제품 설명서의 간격(예: 10분 이상)을 따르십시오. 안연고를 함께 쓰면 연고를 마지막에 사용하십시오.
 > * 점안액의 개봉 후 사용기간은 제품 설명서에 따르십시오. 1회용 무방부제 점안액은 사용 직후 폐기하며, 용액이 변색·혼탁해졌거나 용기 끝이 오염되었으면 사용하지 마십시오.
 > * 충혈·감염·각막 손상이 있는 동안에는 콘택트렌즈를 착용하지 마십시오. 증상이 없는 상태에서 렌즈 재착용이 가능한 점안제는 제품별 허가사항에 따른 대기시간을 지키십시오.
-> * 충혈을 없애 주는 일반의약품 안약은 3일 이상 연속으로 쓰지 마십시오. 오래 쓰면 안약을 끊었을 때 충혈이 더 심해질 수 있습니다.
+> * <mark style="background-color:yellow;">충혈을 없애 주는 일반의약품 안약은 필요한 경우에만 잠깐 사용하고, 3일을 넘겨 연속으로 쓰지 마십시오. 좋아지지 않거나 악화되면 그 전에 다시 진료받으십시오.</mark> 오래 쓰면 안약을 끊었을 때 충혈이 더 심해질 수 있습니다.
 > * 남아 있는 스테로이드 안약이나 다른 사람의 안약을 임의로 사용하지 마십시오. 헤르페스성 각막염 등은 스테로이드로 악화될 수 있습니다.
 
 > **처방받은 약의 주의사항**
 >
 > * 발트렉스는 처방한 횟수와 기간을 지키고, 신장질환이 있으면 반드시 알리십시오. 평소 수분 섭취를 유지하되 수분 제한 지시가 있으면 따르십시오. 소변량 감소·새로운 혼동·환각이 생기면 즉시 의료진에게 연락하십시오.
-> * 급성 폐쇄각발작의 아세타졸·티모프틱 처치는 응급 이송 전 의료진이 시행하는 처치입니다. 집에서 반복 사용하거나 증상 호전을 기다리지 마십시오. 천식·느린 맥박·심장 전도장애·신장질환·약물 알레르기는 투여 전에 알리십시오.
+> * 급성 폐쇄각발작의 아세타졸·티모프틱 처치는 응급 이송 전 의료진이 시행하는 처치입니다. 집에서 반복 사용하거나 증상 호전을 기다리지 마십시오. 천식·느린 맥박·심장 전도장애·신장질환·약물 알레르기<mark style="background-color:red;">와 복용 중인 약(특히 토피라메이트)</mark>은 투여 전에 알리십시오.
 
 > **언제 다시 병원을 방문해야 하나요?**
 >
 > * 분비물을 닦고 깜박인 뒤에도 시력이 흐리거나 떨어지는 경우 - 당일; 갑작스럽고 뚜렷한 시력 상실은 즉시 응급실
 > * 중등도 이상의 눈 통증·심한 눈부심은 당일; 심한 안구통과 두통·구역·구토가 동반되면 즉시 응급실
-> * 콘택트렌즈 착용 중 충혈과 통증·눈부심·시력 변화가 생긴 경우 - 렌즈를 제거하고 당일
+> * 콘택트렌즈 착용 중 충혈과 함께 통증·눈부심·시력 변화 또는 눈곱·분비물이 생긴 경우 - 렌즈를 제거하고 당일
 > * 눈에 화학물질이 들어갔거나 날카로운 물체에 찔린 경우 - 응급처치와 동시에 즉시 이송
 > * 항균제 안약을 24\~48시간 사용해도 좋아지지 않거나, 결막염 증상이 3주 이상 지속되는 경우; 악화되면 기다리지 말고 재진
 
@@ -294,7 +303,7 @@ flowchart TD
 * \[Ann Emerg Med 2024] [Green SM, et al. Use of Topical Anesthetics in the Management of Patients With Simple Corneal Abrasions: Consensus Guidelines From the American College of Emergency Physicians. Ann Emerg Med. 2024;83(5):477-489.](https://doi.org/10.1016/j.annemergmed.2024.01.004) - 엄격히 선별된 단순 각막 찰과상에 대한 제한적 권고
 * \[Commun Med 2025] [Leslie L, Liu SH, Kuo IC. Topical ophthalmic anesthetics for corneal abrasions: findings from a Cochrane systematic review and meta-analysis. Commun Med. 2025;5:393.](https://doi.org/10.1038/s43856-025-00979-4) - 국소 마취제 외래 자가사용의 유효성·안전성 근거 한계
 * \[MMWR 2018] [Cope JR, et al. Corneal Infections Associated with Sleeping in Contact Lenses - Six Cases, United States, 2016-2018. MMWR Morb Mortal Wkly Rep. 2018;67(32):877-881.](https://www.cdc.gov/mmwr/volumes/67/wr/mm6732a2.htm) - 렌즈 착용 중 수면과 각막 감염 위험
-* [Sargolzaeimoghaddam M, et al. Review of ophthalmic emergencies in primary care: a comprehensive approach to red eye. Ann Eye Sci. 2025;10:20.](https://aes.amegroups.org/article/view/8528/html) - 충혈안 감별·응급 평가와 의뢰 전 처치
+* \[Ann Eye Sci 2025] [Sargolzaeimoghaddam M, et al. Review of ophthalmic emergencies in primary care: a comprehensive approach to red eye. Ann Eye Sci. 2025;10:20.](https://aes.amegroups.org/article/view/8528/html) - 충혈안 감별·응급 평가와 의뢰 전 처치
 * \[Ophthalmology 2024] [Cheung AY, et al. Conjunctivitis Preferred Practice Pattern. Ophthalmology. 2024;131(4):P134-P204.](https://www.aaojournal.org/article/S0161-6420%2824%2900009-5/fulltext) - 결막염의 진단·항생제 및 스테로이드 사용 원칙
 * \[CDC 2024] [Centers for Disease Control and Prevention. Clinical Overview of Pink Eye (Conjunctivitis). 2024.](https://www.cdc.gov/conjunctivitis/hcp/clinical-overview/index.html) - 결막염의 임상 평가와 의뢰 기준
 
@@ -304,7 +313,7 @@ flowchart TD
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - <mark style="background-color:red;">제품별</mark> 적응증·용법·금기 및 허가 상태 확인
 
 
 ***
@@ -317,32 +326,32 @@ flowchart TD
 눈 충혈은 대부분 결막염·안구건조증 등 비교적 가벼운 원인으로 생기지만, 일부는 즉각적인 치료가 필요한 심각한 질환의 신호일 수 있습니다.
 {% endhint %}
 
-### <mark style="color:$primary;">눈이 충혈되는 이유는 무엇인가요?</mark>
+#### <mark style="color:$primary;">눈이 충혈되는 이유는 무엇인가요?</mark>
 
-* 눈의 흰자위에 있는 결막·상공막·공막 혈관이 염증, 자극, 감염, 외상 또는 안압 상승 등으로 확장되어 붉게 보이는 상태입니다.
+* 눈의 흰자위에 있는 결막·상공막·공막 혈관이 염증, 자극, 감염, 외상 또는 안압 상승 등으로 확장되거나, 결막 아래에 출혈이 생겨 붉게 보이는 상태입니다.
 * 흔한 원인은 결막염, 안구건조증, 안검염, 이물·외상입니다. 원인에 따라 수일에서 2\~3주까지 지속될 수 있습니다.
-* 시력 저하, 중등도 이상의 통증, 심한 눈부심이 있으면 각막염·포도막염·공막염·급성 폐쇄각발작 등 시력을 위협하는 질환일 수 있습니다.
+* 시력 저하, <mark style="background-color:red;">뚜렷한 통증</mark>, 심한 눈부심이 있으면 각막염·포도막염·공막염·급성 폐쇄각발작 등 시력을 위협하는 질환일 수 있습니다.
 
-### <mark style="color:$primary;">점안액, 어떻게 사용하나요?</mark>
+#### <mark style="color:$primary;">점안액, 어떻게 사용하나요?</mark>
 
 * 사용 전 손을 깨끗이 씻으십시오.
 * 아래 눈꺼풀을 살짝 당겨 용기 끝이 눈이나 속눈썹에 닿지 않도록 결막낭에 1방울 떨어뜨리십시오.
 * 점안 후 눈을 1\~2분간 살며시 감고 눈 안쪽 코 옆의 눈물점을 눌러 주십시오.
-* 두 종류 이상의 점안액은 약 5분 간격을 두되, 겔 형성형 점안액은 제품 설명서의 간격(예: 10분 이상)을 따르십시오. 안연고는 마지막에 사용하십시오.
+* 두 종류 이상의 점안액은 적어도 5분 간격을 두되, 겔 형성형 점안액은 제품 설명서의 간격(예: 10분 이상)을 따르십시오. 안연고는 마지막에 사용하십시오.
 * 개봉 후 사용기간은 제품마다 다르므로 설명서를 확인하십시오. 1회용 무방부제 점안액은 사용 직후 버리십시오.
-* 약국에서 사는 충혈 제거 안약은 잠깐 충혈을 줄여 줄 뿐 원인을 치료하지 않습니다. 3일 이상 계속 쓰지 말고, 충혈이 계속되면 진료를 받으십시오.
+* 약국에서 사는 충혈 제거 안약은 잠깐 충혈을 줄여 줄 뿐 원인을 치료하지 않습니다. <mark style="background-color:yellow;">3일을 넘겨 연속으로 쓰지 말고, 좋아지지 않거나 악화되면 그 전에 진료를 받으십시오.</mark>
 * 다른 사람이 사용하던 점안액이나 남은 스테로이드 점안액을 임의로 사용하지 마십시오. 헤르페스성 각막염을 포함한 일부 감염은 스테로이드로 악화될 수 있습니다.
 * 눈이 충혈되었거나 감염·각막 손상이 의심되는 동안에는 콘택트렌즈를 다시 착용하지 마십시오.
 
-### <mark style="color:$primary;">콘택트렌즈 사용 시 주의사항</mark>
+#### <mark style="color:$primary;">콘택트렌즈 사용 시 주의사항</mark>
 
-* 눈이 충혈되거나 불편하면 즉시 렌즈를 제거하고 안경으로 교체하십시오. 통증·눈부심·시력 변화가 있으면 당일 안과 진료를 받으십시오.
+* 눈이 충혈되거나 불편하면 즉시 렌즈를 제거하고 안경으로 교체하십시오. 통증·눈부심·시력 변화나 눈곱·분비물이 있으면 당일 안과 진료를 받으십시오.
 * 렌즈를 끼고 자거나 낮잠을 자면 심각한 각막 감염 위험이 약 **6\~8배** 높아질 수 있습니다. **수면 착용이 허가된 렌즈도 감염 위험이 증가**하므로 의료진의 지시 없이 착용한 채 자지 마십시오.
-* 렌즈를 낀 채 수영·샤워하거나 렌즈와 케이스를 수돗물로 씻지 마십시오. Acanthamoeba 각막염을 포함한 심각한 감염이 발생할 수 있습니다.
+* 렌즈를 낀 채 수영·샤워하거나 렌즈와 케이스를 수돗물로 씻지 마십시오. 가시아메바 각막염을 포함한 심각한 감염이 발생할 수 있습니다.
 * 렌즈를 만지기 전 손을 씻고 완전히 말리십시오. 보존액은 매번 완전히 교체하고 남은 액에 새 액을 보충하지 마십시오.
-* 렌즈와 케이스는 권장 교체 주기를 지키고, 장식·미용 렌즈도 정식 처방과 동일한 위생 원칙을 따르십시오.
+* 렌즈와 케이스는 권장 교체 주기를 지키고, 장식·미용 렌즈도 시력 교정용 렌즈와 같은 위생 원칙을 지키십시오.
 
-### <mark style="color:$primary;">가정에서의 응급 처치</mark>
+#### <mark style="color:$primary;">가정에서의 응급 처치</mark>
 
 * ⚠️ **눈에 화학물질이 들어갔을 때**
   * 병원에 연락하거나 제품명을 확인하느라 지체하지 말고 즉시 흐르는 물로 눈을 씻으십시오. 눈꺼풀을 벌리고 눈동자를 여러 방향으로 움직이며 **최소 20\~30분**, 가능하면 이동 중에도 계속 세척하십시오. 식염수를 찾느라 세척을 늦추지 마십시오. 시간이 지났다는 이유만으로 세척을 끝내지 마십시오. 의료기관에서 눈의 산도(pH)와 남은 물질을 확인한 뒤 세척 종료를 결정합니다.
@@ -355,28 +364,28 @@ flowchart TD
   * 눈을 누르거나 비비지 말고 박힌 물체를 제거하지 마십시오. 거즈나 안대로 눌러 덮지 마십시오.
   * 가능하면 압력이 가해지지 않는 단단한 안구보호대를 대고, 없으면 눈을 건드리지 않은 상태로 즉시 응급실로 이동하십시오. 음식이나 물은 먹지 마십시오.
 
-### <mark style="color:$primary;">생활 속 눈 건강 관리</mark>
+#### <mark style="color:$primary;">생활 속 눈 건강 관리</mark>
 
 * 유행성 결막염은 손과 오염된 물건을 통해 전파됩니다. 눈을 만지기 전후에 손을 씻고 수건·베개·화장품·점안액을 다른 사람과 공유하지 마십시오.
 * 분비물이 묻은 수건과 침구는 세탁하고, 눈을 비비지 마십시오.
 * 장시간 화면을 볼 때는 규칙적으로 먼 곳을 보고 의식적으로 자주 깜박이면 눈의 피로와 건조감을 줄이는 데 도움이 될 수 있습니다.
 * 흡연은 안구표면을 자극하고 안구건조 증상을 악화시킬 수 있으므로 금연하십시오. 야외에서는 자외선 차단 기능이 있는 선글라스를 착용하십시오.
 
-### <mark style="color:$primary;">이럴 때는 즉시 응급실 또는 안과를 방문하세요</mark>
+#### <mark style="color:$primary;">이럴 때는 즉시 응급실 또는 안과를 방문하세요</mark>
 
 * 분비물을 닦고 깜박인 뒤에도 시력이 갑자기 떨어지거나 계속 흐린 경우
-* 중등도 이상의 눈 통증, 심한 눈부심 또는 심한 두통·구역·구토가 동반되는 경우
-* 콘택트렌즈 착용 중 충혈과 함께 통증·눈부심·시력 변화가 생긴 경우
+* <mark style="background-color:red;">눈 통증이 뚜렷하거나 심하게 눈부신 경우, 또는 눈 통증과 함께 심한 두통·구역·구토가 있는 경우</mark>
+* 콘택트렌즈 착용 중 충혈과 함께 통증·눈부심·시력 변화 또는 눈곱·분비물이 생긴 경우
 * 화학물질이 눈에 들어간 경우 - 즉시 세척하면서 이송
 * 날카로운 물체가 박혔거나 심한 외상을 입은 경우 - 눈을 누르거나 거즈로 덮지 말고 즉시 이송
-* 최근 안과수술이나 눈 속 주사를 받은 뒤 통증·충혈·시력 저하가 생긴 경우
-* 눈이나 눈 주위에 외상을 입거나 수술을 받은 뒤 눈이 갑자기 돌출되거나 눈 주위가 팽팽해지는 경우(시력이 아직 정상이더라도 해당)
-* 발열과 함께 눈꺼풀이 심하게 붓고 눈을 움직일 때 아프거나 눈이 돌출되는 경우
+* 최근 안과수술이나 눈 속 주사를 받은 뒤 충혈이나 시력 저하가 새로 생기거나 심해지는 경우(통증이 없어도 해당)
+* 눈이나 눈 주위를 다치거나 수술을 받은 뒤, 또는 뚜렷한 이유 없이 눈이 갑자기 돌출되고 눈 주위가 팽팽해지는 경우(시력이 아직 정상이더라도 해당)
+* 눈꺼풀이 심하게 붓고 눈을 움직일 때 아프거나, 물체가 둘로 보이거나, 눈이 돌출되는 경우(열이 없어도 해당)
 * 눈 충혈과 함께 얼굴·코끝·이마에 수포성 발진이 생기는 경우
 * 다량의 고름 같은 분비물이 계속 나오고 눈꺼풀이 심하게 붓거나 시력이 떨어지는 경우
 * 생후 28일 이내 아기에게 눈곱·분비물과 눈의 붉어짐이 생긴 경우
 
-### <mark style="color:$primary;">이럴 때는 다시 진료를 받으세요</mark>
+#### <mark style="color:$primary;">이럴 때는 다시 진료를 받으세요</mark>
 
 * 항균제 안약을 24\~48시간 사용해도 좋아지지 않는 경우
 * 결막염 증상이 3주 이상 계속되는 경우; 점점 심해지면 기간과 관계없이 바로 진료받으십시오.
