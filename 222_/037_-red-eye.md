@@ -22,7 +22,7 @@
 
 <table data-search="false"><thead><tr><th width="150">질환</th><th>주요 증상 및 징후</th><th>원인·관련 요인</th></tr></thead><tbody><tr><td><a href="042_-dry-eye.md"><mark style="background-color:red;"><strong>눈마름증</strong></mark></a></td><td>대개 양측성, 작열감·따가움·모래알 같은 이물감, 변동성 흐림, 반사성 눈물흘림; 심한 통증이나 지속적 시력 저하는 드묾</td><td>눈물 생성 감소 또는 증발 증가; 항콜린제·항히스타민제 등 약물, Sjögren 증후군</td></tr><tr><td><a href="039_-blepharitis.md"><mark style="background-color:red;"><strong>눈꺼풀염</strong></mark></a></td><td>속눈썹 기저부의 비늘·딱지, 눈꺼풀 가장자리 충혈·부종, 작열감·이물감; 만성·재발성</td><td><mark style="background-color:red;">앞눈꺼풀염 또는 뒤눈꺼풀염</mark>, 마이봄샘 기능장애</td></tr><tr><td><strong>각막찰과상·</strong><a href="045_-foreign-body-in-the-eye.md"><strong>이물</strong></a></td><td>대개 일측성, 갑작스러운 통증·이물감·눈물·눈부심·<mark style="background-color:red;">눈꺼풀연축</mark>; fluorescein 염색 결손, 손상 위치에 따라 시력 저하</td><td>직접 손상, 고속 금속·목재 작업, 콘택트렌즈, 손톱·화장도구</td></tr><tr><td><a href="044_-subconjunctival-hemorrhage.md"><strong>결막하출혈</strong></a></td><td>경계가 뚜렷한 선홍색 또는 암적색 반점, 정상 시력, 대개 무통, 분비물 없음</td><td>자발성, 기침·구토·운동, 고혈압, 항혈전제·출혈질환, 외상</td></tr><tr><td><strong>상공막염</strong></td><td>부분적 또는 미만성 표층 충혈, 경미한 불편감·압통·눈물; 시력 유지, 심한 눈부심 없음</td><td>대부분 특발성; 반복되면 전신 염증질환과의 연관성 평가</td></tr><tr><td><strong>감염성 각막염</strong></td><td>통증·눈부심·시력 저하, 각막 상피 결손·백색 침윤 또는 혼탁, 섬모체충혈, 분비물; 중증이면 전방축농</td><td>콘택트렌즈, 외상, 수술, <mark style="background-color:red;">안구 표면 질환</mark>; 세균·HSV·VZV·진균·Acanthamoeba 등</td></tr><tr><td><strong>대상포진 눈병증</strong></td><td>삼차신경 제1분지 분포(이마·윗눈꺼풀·코)의 수포와 함께 충혈·통증·눈부심; 결막염·각막염·포도막염·공막염 등 다양한 형태</td><td>VZV 재활성화; 고령, 면역저하; 코끝·코 측면 수포(Hutchinson sign)는 안구 침범 위험 증가</td></tr><tr><td><strong>급성 전방포도막염</strong></td><td>심부 통증, 직접 및 교감성 눈부심, 눈물, 시력 저하, 섬모체충혈; 축소되거나 불규칙한 동공, 전방 cell/flare</td><td>특발성, HLA-B27 관련 질환, 염증성·자가면역 질환, 감염 등</td></tr><tr><td><strong>급성 폐쇄각발작</strong></td><td>급격한 안구통·두통, 시력 저하·달무리(halo), 구역·구토, 각막부종, 중간 정도 산대된 고정 또는 반응 저하 동공, 안압 상승</td><td>방수 유출로의 급성 폐쇄; 원시·고령·여성·동아시아인 등 해부학적 위험 요인; 항콜린제·교감신경작용제(감기약, 흡입 항콜린제), 산동 점안제; topiramate 등 약물은 양측성 이차성 폐쇄각 유발 가능(비동공차단형으로 pilocarpine 무효, 원인 약물 중단 및 즉시 안과 평가)</td></tr><tr><td><strong>공막염</strong></td><td>청자색을 띠는 깊은 충혈, 안구 압통·부종, 수면을 방해하는 심한 심부통과 방사통, 눈부심·시력 저하; 안구운동 시 악화 가능</td><td>류마티스관절염, 다발혈관염 동반 육아종증(GPA), 재발성 다발연골염, 염증성 장질환, sarcoidosis, 대상포진, 매독, 결핵 등</td></tr><tr><td><strong>안와연조직염</strong></td><td>발열, <mark style="background-color:red;">눈꺼풀</mark>·안와주위 부종, 안구돌출, 안구운동 제한·복시·운동 시 통증, 시력 저하</td><td>부비동염, 외상·수술, 치성 감염 등</td></tr><tr><td><strong>안내염</strong></td><td>최근 안과수술·유리체강내 주사·관통상 후 빠르게 진행하는 통증·충혈·시력 저하, 눈부심, 전방축농</td><td>수술·주사·외상 후 외인성 감염 또는 드문 혈행성 감염</td></tr><tr><td><strong>화학적 손상</strong></td><td>갑작스러운 심한 통증·충혈·눈부심·시력 저하, 각막 상피 결손·혼탁, 결막 또는 윤부 허혈</td><td>산·알칼리·세제·용제 등; 알칼리가 일반적으로 더 깊게 침투</td></tr></tbody></table>
 
-> _참고 문헌 : Ophthalmology 2024, CDC 2024, Ann Eye Sci 2025_
+> _참고 문헌 : Ophthalmology 2024b, CDC 2024, Ann Eye Sci 2025_
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
@@ -112,9 +112,9 @@
 * 안과에서는 phenylephrine 점안 후 표층 혈관의 소실 여부를 보조적으로 확인하기도 하나, 산동을 일으키므로 안압·폐쇄각 위험을 평가한 뒤 시행하며 이 검사만으로 공막염을 배제하지 않음
 * 통증·시력 저하가 있거나 감별이 불확실하면 반드시 당일 안과에 의뢰
 
-#### 눈꺼풀앞 연조직염<mark style="color:$primary;">과 안와연조직염의 감별</mark>
+#### <mark style="color:$primary;">눈꺼풀앞연조직염과 안와연조직염의 감별</mark>
 
-* 눈꺼풀앞 연조직염은 눈꺼풀·안와주위 발적과 부종이 있으나 시력·동공·안구운동이 정상이고 안구돌출이나 운동 시 통증이 없음
+* 눈꺼풀앞연조직염은 눈꺼풀·안와주위 발적과 부종이 있으나 시력·동공·안구운동이 정상이고 안구돌출이나 운동 시 통증이 없음
 * 안구돌출, 안구운동 제한·통증, 복시, 시력 저하 또는 RAPD는 안와연조직염을 시사하므로 즉각 영상검사와 입원 치료를 평가
 * 발열이 없다는 이유만으로 안와연조직염을 배제하지 않음
 
@@ -132,19 +132,19 @@
 ```mermaid
 ```
 
-<p align="center"><strong>눈 충혈 초기 분류 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ann Eye Sci 2025; Ophthalmology 2024; CDC 2024)</mark></em></p>
+<p align="center"><strong>눈 충혈 초기 분류 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ann Eye Sci 2025; Ophthalmology 2024b; CDC 2024)</mark></em></p>
 
 ```mermaid
 ```
 
 > _안와구획증후군 징후 : 급격한 안구돌출, 팽팽한 안와, 현저한 안압 상승(외상·수술 후 또는 자발성 안와출혈); 시력 저하·RAPD가 아직 없어도 해당_\
-> _&#xB208;꺼풀앞 연조직염 : 안와 침범을 배제한 경증은 경구 항생제 치료 후 24\~48시간 내 재평가; 소아·중증은 입원 필요성 평가_
+> _눈꺼풀앞연조직염 : 안와 침범을 배제한 경증은 경구 항생제 치료 후 24\~48시간 내 재평가; 소아·중증은 입원 필요성 평가_
 
 <p align="center"><strong>부종을 동반한 눈 충혈의 감별 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ann Eye Sci 2025)</mark></em></p>
 
 ***
 
-## Management
+## <mark style="background-color:$warning;">Management</mark>
 
 ### <mark style="color:orange;">치료 방침</mark>
 
@@ -185,7 +185,7 @@
 ### <mark style="color:orange;">충혈제거 점안액</mark>
 
 * naphazoline, tetrahydrozoline 등 혈관수축제 : 반동성 충혈과 원인 질환 진단 지연 위험
-  * 증상 완화용으로 필요한 경우에만 단기간 사용하고, 3일(72시간)을 넘겨 연속 사용하지 않음. 무호전·악화 시에는 그 전에 재평가 (☞ [안과계 약제](037_1-ophthalmic-med.md))
+  * 증상 완화용으로 필요한 경우에만 단기간 사용하고, 3일(72시간)을 넘겨 연속 사용하지 않음. 3일 이내라도 호전이 없거나 악화되면 재평가 (☞ [안과계 약제](037_1-ophthalmic-med.md))
 
 ### <mark style="color:orange;">콘택트렌즈</mark>
 
@@ -240,12 +240,12 @@
 
 > **점안액 사용 안내**
 >
-> * 손을 씻고 아래 눈꺼풀을 살짝 당긴 후, 용기 끝이 눈·속눈썹·피부에 닿지 않도록 결막낭에 1방울 점안하십시오.
+> * 손을 씻고 아래 눈꺼풀을 살짝 당긴 후, 용기 끝이 눈·속눈썹·피부에 닿지 않도록 결막낭에 처방된 양(일반적으로 1방울)을 점안하십시오.
 > * 점안 후 1\~2분간 눈을 살며시 감고 눈 안쪽 코 옆 부분(눈물점)을 가볍게 누르십시오. 약물이 코점막으로 흡수되어 생길 수 있는 쓴맛과 일부 전신 부작용을 줄일 수 있습니다.
-> * 여러 점안액은 적어도 5분 간격을 두고 사용하며, 겔 형성형 점안액은 제품 설명서의 간격(예: 10분 이상)을 따르십시오. 안연고를 함께 쓰면 연고를 마지막에 사용하십시오.
+> * 여러 점안액은 적어도 5분 간격을 두고 사용하며, 겔 형성형 점안액은 제품 설명서에 따라 더 긴 간격(예: 15분 이상)을 두고 마지막에 넣으십시오. 안연고를 함께 쓰면 연고를 마지막에 사용하십시오.
 > * 점안액의 개봉 후 사용기간은 제품 설명서에 따르십시오. 1회용 무보존제 점안액은 사용 직후 폐기하며, 용액이 변색·혼탁해졌거나 용기 끝이 오염되었으면 사용하지 마십시오.
 > * 충혈·감염·각막 손상이 있는 동안에는 콘택트렌즈를 착용하지 마십시오. 증상이 없는 상태에서 렌즈 재착용이 가능한 점안제는 제품별 허가사항에 따른 대기시간을 지키십시오.
-> * 충혈을 없애 주는 일반의약품 안약은 필요한 경우에만 잠깐 사용하고, 3일을 넘겨 연속으로 쓰지 마십시오. 좋아지지 않거나 악화되면 그 전에 다시 진료받으십시오. 오래 쓰면 안약을 끊었을 때 충혈이 더 심해질 수 있습니다.
+> * 충혈을 없애 주는 일반의약품 안약은 필요한 경우에만 잠깐 사용하고, 3일을 넘겨 연속으로 쓰지 마십시오. 오래 쓰면 안약을 끊었을 때 충혈이 더 심해질 수 있습니다. 3일이 지나지 않았더라도 좋아지지 않거나 악화되면 다시 진료받으십시오.
 > * 남아 있는 스테로이드 안약이나 다른 사람의 안약을 임의로 사용하지 마십시오. 헤르페스성 각막염 등은 스테로이드로 악화될 수 있습니다.
 
 > **처방받은 약의 주의사항**
@@ -256,7 +256,7 @@
 > **언제 다시 병원을 방문해야 하나요?**
 >
 > * 분비물을 닦고 깜박인 뒤에도 시력이 흐리거나 떨어지는 경우 - 당일; 갑작스럽고 뚜렷한 시력 상실은 즉시 응급실
-> * 중등도 이상의 눈 통증·심한 눈부심은 당일; 심한 안구통과 두통·구역·구토가 동반되면 즉시 응급실
+> * 눈 통증이 뚜렷하거나 심하게 눈부시면 당일; 심한 안구통과 두통·구역·구토가 함께 있으면 즉시 응급실
 > * 콘택트렌즈 착용 중 충혈과 함께 통증·눈부심·시력 변화 또는 눈곱·분비물이 생긴 경우 - 렌즈를 제거하고 당일
 > * 눈에 화학물질이 들어갔거나 날카로운 물체에 찔린 경우 - 응급처치와 동시에 즉시 이송
 > * 항균제 안약을 24\~48시간 사용해도 좋아지지 않거나, 결막염 증상이 3주 이상 지속되는 경우; 악화되면 기다리지 말고 재진
@@ -272,7 +272,7 @@
 * \[Commun Med 2025] [Leslie L, Liu SH, Kuo IC. Topical ophthalmic anesthetics for corneal abrasions: findings from a Cochrane systematic review and meta-analysis. Commun Med. 2025;5:393.](https://doi.org/10.1038/s43856-025-00979-4) - 국소 마취제 외래 자가사용의 유효성·안전성 근거 한계
 * \[MMWR 2018] [Cope JR, et al. Corneal Infections Associated with Sleeping in Contact Lenses - Six Cases, United States, 2016-2018. MMWR Morb Mortal Wkly Rep. 2018;67(32):877-881.](https://www.cdc.gov/mmwr/volumes/67/wr/mm6732a2.htm) - 렌즈 착용 중 수면과 각막 감염 위험
 * \[Ann Eye Sci 2025] [Sargolzaeimoghaddam M, et al. Review of ophthalmic emergencies in primary care: a comprehensive approach to red eye. Ann Eye Sci. 2025;10:20.](https://aes.amegroups.org/article/view/8528/html) - 충혈안 감별·응급 평가와 의뢰 전 처치
-* \[Ophthalmology 2024] [Cheung AY, et al. Conjunctivitis Preferred Practice Pattern. Ophthalmology. 2024;131(4):P134-P204.](https://www.aaojournal.org/article/S0161-6420\(24\)00009-5/fulltext) - 결막염의 진단·항생제 및 스테로이드 사용 원칙
+* \[Ophthalmology 2024b] [Cheung AY, et al. Conjunctivitis Preferred Practice Pattern. Ophthalmology. 2024;131(4):P134-P204.](https://www.aaojournal.org/article/S0161-6420\(24\)00009-5/fulltext) - 결막염의 진단·항생제 및 스테로이드 사용 원칙
 * \[CDC 2024] [Centers for Disease Control and Prevention. Clinical Overview of Pink Eye (Conjunctivitis). 2024.](https://www.cdc.gov/conjunctivitis/hcp/clinical-overview/index.html) - 결막염의 임상 평가와 의뢰 기준
 * [Tyring S, et al. Famciclovir for ophthalmic zoster: a randomised aciclovir controlled study. Br J Ophthalmol. 2001;85:576-581.](https://doi.org/10.1136/bjo.85.5.576) - 대상포진 눈병증의 famciclovir 500 ㎎ tid 7일 연구
 * [American Academy of Ophthalmology. YO Need to Know: Acute Angle Closure.](https://www.aao.org/young-ophthalmologists/yo-info/article/yo-need-to-know-acute-angle-closure) - 급성 폐쇄각발작의 안압하강 및 신속한 레이저홍채절개술 원칙
@@ -301,11 +301,11 @@
 #### <mark style="color:$primary;">점안액, 어떻게 사용하나요?</mark>
 
 * 사용 전 손을 깨끗이 씻으십시오.
-* 아래 눈꺼풀을 살짝 당겨 용기 끝이 눈이나 속눈썹에 닿지 않도록 결막낭에 1방울 떨어뜨리십시오.
+* 아래 눈꺼풀을 살짝 당겨 용기 끝이 눈이나 속눈썹에 닿지 않도록 결막낭에 처방된 양(일반적으로 1방울)을 떨어뜨리십시오.
 * 점안 후 눈을 1\~2분간 살며시 감고 눈 안쪽 코 옆의 눈물점을 눌러 주십시오.
-* 두 종류 이상의 점안액은 적어도 5분 간격을 두되, 겔 형성형 점안액은 제품 설명서의 간격(예: 10분 이상)을 따르십시오. 안연고는 마지막에 사용하십시오.
+* 두 종류 이상의 점안액은 적어도 5분 간격을 두되, 겔 형성형 점안액은 제품 설명서에 따라 더 긴 간격(예: 15분 이상)을 두고 마지막에 넣으십시오. 안연고는 마지막에 사용하십시오.
 * 개봉 후 사용기간은 제품마다 다르므로 설명서를 확인하십시오. 1회용 무보존제 점안액은 사용 직후 버리십시오.
-* 약국에서 사는 충혈 제거 안약은 잠깐 충혈을 줄여 줄 뿐 원인을 치료하지 않습니다. 3일을 넘겨 연속으로 쓰지 말고, 좋아지지 않거나 악화되면 그 전에 진료를 받으십시오.
+* 약국에서 사는 충혈 제거 안약은 잠깐 충혈을 줄여 줄 뿐 원인을 치료하지 않습니다. 3일을 넘겨 연속으로 쓰지 말고, 3일이 지나지 않았더라도 좋아지지 않거나 악화되면 진료를 받으십시오.
 * 다른 사람이 사용하던 점안액이나 남은 스테로이드 점안액을 임의로 사용하지 마십시오. 헤르페스성 각막염을 포함한 일부 감염은 스테로이드로 악화될 수 있습니다.
 * 눈이 충혈되었거나 감염·각막 손상이 의심되는 동안에는 콘택트렌즈를 다시 착용하지 마십시오.
 
