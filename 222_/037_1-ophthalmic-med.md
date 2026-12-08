@@ -76,7 +76,7 @@
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 항균제 점안 후 24\~48시간에도 호전이 없거나 반복되는 충혈
+* 세균성 결막염에서 항균제 점안 후 24\~48시간이 지나도 호전이 없거나 반복되는 충혈
 * 반복되는 단안 충혈, 재발성 다래끼·같은 위치에 재발하는 콩다래끼, 장기간 지속되는 눈꺼풀 병변 `피지선암`
 * 안압 검사 없이 수 주 이상 corticosteroid 점안을 지속하는 경우 `스테로이드 유발 안압 상승·녹내장`
 
@@ -145,7 +145,7 @@
 
 <table><thead><tr><th width="153">계열</th><th width="248">성분 [상품명]</th><th>특징</th></tr></thead><tbody><tr><td><strong>Fluoroquinolone</strong></td><td>levofloxacin 0.5% <a href="https://health.kr/drug/33yc4srelnsu1"><mark style="color:blue;">오큐레보</mark></a><br>moxifloxacin 0.5% <a href="https://health.kr/drug/2013090200015"><mark style="color:blue;">모록사신</mark></a><br>gatifloxacin 0.3% <a href="https://health.kr/drug/A11AOOOOO9864"><mark style="color:blue;">가티플로</mark></a><br>ofloxacin 0.3% <a href="https://health.kr/drug/A11A0030A0412"><mark style="color:blue;">푸가신</mark></a></td><td>성분별 허가 균종과 녹농균 감수성이 다름. 콘택트렌즈 관련 세균각막염이 의심되면 당일 안과 평가 후 녹농균을 포함한 원인균·지역 감수성·병변 중증도에 따라 약제와 점안 빈도를 결정</td></tr><tr><td><strong>Aminoglycoside</strong></td><td>tobramycin 0.3% <a href="https://health.kr/drug/A11A0430A0270"><mark style="color:blue;">토브라</mark></a></td><td>그람음성균에 강함. 장기·고빈도 사용 시 각막 상피 독성</td></tr></tbody></table>
 
-* 용법 : 제품별 허가 용법(예: tobramycin 경증\~중등도 4시간마다 1\~2방울, moxifloxacin 1일 3회)으로 5\~7일; 24\~48시간 내 무호전 시 재평가; 악화 시 즉시 재평가
+* 세균성 결막염의 용법 : 제품별 허가 용법(예: tobramycin 경증\~중등도 4시간마다 1\~2방울, moxifloxacin 1일 3회)으로 5\~7일; 항균제 점안 후 24\~48시간이 지나도 호전이 없으면 재평가; 악화 시 즉시 재평가
 
 ### <mark style="color:orange;">항생제 안연고</mark>
 
@@ -172,7 +172,7 @@
 * 사용 방법 : 아래 눈꺼풀을 당겨 결막낭에 제품별 지시량을 넣음. 눈꺼풀염의 눈꺼풀 가장자리 도포는 처방 지시에 따르며 눈곱·딱지를 제거한 뒤 얇게 바름. 용기 끝이 눈·속눈썹·피부에 닿지 않게 함
 * 점안액과 병용할 때는 점안액을 먼저 사용하고 5분 이상 간격을 둔 뒤 안연고를 마지막에 사용함
 * 투여 직후 일시적 시야 흐림이 생길 수 있으므로 시야가 회복될 때까지 운전·기계 조작을 피함
-* 치료상 필요한 최소기간 사용하며, 24\~48시간 내 무호전 시 재평가; 악화 시에는 기다리지 않음
+* 치료상 필요한 최소기간 사용하며, 세균성 결막염에서 항균제 사용 후 24\~48시간이 지나도 호전이 없으면 재평가; 악화 시에는 기다리지 않음
 * 세균각막염 의심 시 안연고 처방으로 당일 안과 평가를 지연하지 않음
 * 급성 누낭염에서는 전신 항생제를 대체하지 않음
 * 성분·용법 확인 : [퀴노비드 식약처 허가정보](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199402221), [오큐라신 식약처 허가정보](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199504341)
@@ -188,7 +188,7 @@
 
 ### <mark style="color:orange;">질환별 적용 원칙</mark>
 
-<table><thead><tr><th width="143">질환</th><th>약제 선택</th><th>핵심 사항</th></tr></thead><tbody><tr><td><strong>경증 세균 결막염</strong></td><td>대증 치료 또는 지연 처방 고려; 항생제가 필요하면 tobramycin 등 국소 항생제. fluoroquinolone은 콘택트렌즈 착용·각막 소견 등 위험인자에 따라 선별</td><td>대개 5~7일 범위에서 제품별 허가 용법 적용. 24~48시간 내 무호전 시 재평가; 악화 시에는 기다리지 않음</td></tr><tr><td><strong>눈꺼풀염</strong></td><td>눈꺼풀 위생·온찜질 우선; 필요한 경우 안연고</td><td>만성 MGD·주사 관련 질환과 급성 감염을 구분</td></tr><tr><td><strong>겉다래끼</strong></td><td>온찜질 10~15분, 1일 3~5회 우선; 세균성 앞눈꺼풀염(전안검염)·눈꺼풀결막염이 동반된 경우 국소 항생제 선택적 고려</td><td>자연 배농 자체만으로 항생제를 쓰지 않음. 국소 항생제가 자연경과를 뚜렷하게 단축한다는 근거는 제한적</td></tr><tr><td><strong>세균각막염 의심</strong></td><td>Pseudomonas를 포함하는 fluoroquinolone 등</td><td>콘택트렌즈 착용자는 특히 고위험. 당일 안과 의뢰 후 병변에 따라 배양·고빈도 점안</td></tr><tr><td><strong>급성 누낭염</strong></td><td>전신 항생제가 기본; 점안 항생제는 분비물 조절 보조</td><td>당일 안과 평가, 농양·안와 침범·전신 증상 시 응급 치료</td></tr></tbody></table>
+<table><thead><tr><th width="143">질환</th><th>약제 선택</th><th>핵심 사항</th></tr></thead><tbody><tr><td><strong>경증 세균 결막염</strong></td><td>대증 치료 또는 지연 처방 고려; 항생제가 필요하면 tobramycin 등 국소 항생제. fluoroquinolone은 콘택트렌즈 착용·각막 소견 등 위험인자에 따라 선별</td><td>대개 5~7일 범위에서 제품별 허가 용법 적용. 항균제 점안 후 24~48시간이 지나도 호전이 없으면 재평가; 악화 시에는 기다리지 않음</td></tr><tr><td><strong>눈꺼풀염</strong></td><td>눈꺼풀 위생·온찜질 우선; 필요한 경우 안연고</td><td>만성 MGD·주사 관련 질환과 급성 감염을 구분</td></tr><tr><td><strong>겉다래끼</strong></td><td>온찜질 10~15분, 1일 3~5회 우선; 세균성 앞눈꺼풀염(전안검염)·눈꺼풀결막염이 동반된 경우 국소 항생제 선택적 고려</td><td>자연 배농 자체만으로 항생제를 쓰지 않음. 국소 항생제가 자연경과를 뚜렷하게 단축한다는 근거는 제한적</td></tr><tr><td><strong>세균각막염 의심</strong></td><td>Pseudomonas를 포함하는 fluoroquinolone 등</td><td>콘택트렌즈 착용자는 특히 고위험. 당일 안과 의뢰 후 병변에 따라 배양·고빈도 점안</td></tr><tr><td><strong>급성 누낭염</strong></td><td>전신 항생제가 기본; 점안 항생제는 분비물 조절 보조</td><td>당일 안과 평가, 농양·안와 침범·전신 증상 시 응급 치료</td></tr></tbody></table>
 
 ## <mark style="color:green;">Corticosteroid 및 항생제/Corticosteroid 복합 점안제·안연고</mark>
 
@@ -334,6 +334,7 @@ MGD·안구주사·만성 눈꺼풀염에 대한 경구 tetracycline계·azithro
   * 금기 : 저나트륨혈증·저칼륨혈증, 고염소혈증성 산증, 무뇨, 중증 신장애, 간경변 등 중증 간장애, 부신기능부전
   * 만성 폐쇄각녹내장에는 장기 투여하지 않음
   * topiramate와 병용 금기
+  * 이전 acetazolamide 투여 후 비심인성 폐부종 병력이 있으면 투여하지 않음
   * 이상감각·신결석에 주의
 * 공통 : 설폰아마이드 과민 병력과 제품별 금기 확인
 
@@ -438,6 +439,7 @@ MGD·안구주사·만성 눈꺼풀염에 대한 경구 tetracycline계·azithro
 > **스테로이드·항생제 안약**
 >
 > * 처방받은 기간과 횟수를 임의로 늘리거나 남은 약을 다른 충혈에 재사용하지 마십시오.
+> * 항생제 안약 사용 후 24\~48시간이 지나도 좋아지지 않으면 다시 진료받으십시오.
 > * 사용 중 통증·눈부심·시력 저하·심한 충혈이 생기거나 증상이 악화되면 즉시 진료받으십시오.
 > * 녹내장·헤르페스 각막염 병력이 있으면 반드시 미리 알리십시오.
 
