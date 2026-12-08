@@ -8,7 +8,7 @@
 
 ##### <mark style="color:cyan;">안구의 구조</mark>
 
-<figure><img src="../.gitbook/assets/눈구조.png" alt="" width="563"><figcaption><p align="center"><strong>안구의 단면 구조</strong><br><em><mark style="color:$info;">원도: Sathiyam2k; 벡터화·수정: ZStardust, Wikimedia Commons. Public domain.</mark></em> <br><em><mark style="color:$info;">한글 표기·편집: 저자</mark></em></p></figcaption></figure>
+<figure><img src="../.gitbook/assets/눈구조.png" alt="" width="563"><figcaption><p align="center"><strong>안구의 단면 구조</strong><br><em><mark style="color:$info;">원도: Sathiyam2k; 벡터화·수정: ZStardust, Wikimedia Commons. Public domain.</mark></em><br><em><mark style="color:$info;">한글 표기·편집: 저자</mark></em></p></figcaption></figure>
 
 ## <mark style="color:green;">원인</mark>
 
@@ -87,14 +87,20 @@
 
 ### <mark style="color:orange;">진찰 순서</mark>
 
-1. 화학적 손상이면 다른 검사보다 세척을 먼저 시작. 안구 개방손상이 의심되면 추가 조작을 중단하고 보호대를 적용
-2. 안경을 착용한 상태에서 양안 시력을 각각 측정. 시력이 저하되어 있으면 핀홀로 굴절 이상과 구분. 측정이 불가능하면 손가락세기·손 움직임·광각 순으로 기록
+1. 화학적 손상이면 다른 검사보다 세척을 먼저 시작
+   * 안구 개방손상이 의심되면 추가 조작을 중단하고 보호대를 적용
+2. 안경을 착용한 상태에서 양안 시력을 각각 측정
+   * 시력이 저하되어 있으면 핀홀로 굴절 이상과 구분
+   * 측정이 불가능하면 손가락세기·손 움직임·광각 순으로 기록
 3. 눈꺼풀과 안와주위 피부, 수포, 안구돌출을 보고 안구운동·복시·운동 시 통증을 확인
 4. 동공 크기·모양과 직접·간접 대광반사, swinging flashlight test로 상대구심동공운동장애(RAPD)를 확인
-5. 충혈의 위치와 양상, 분비물, 각막 투명도·백색 침윤, 전방출혈·전방축농을 관찰. 반대쪽 눈에 빛을 비출 때 환측 통증이 유발되는 교감성 눈부심은 전방포도막염을 시사
-6. fluorescein 염색과 청색광 검사로 각막 상피 결손·수지상 병변·Seidel sign(각막·공막 상처를 통한 방수 누출 여부)을 확인하고, 선상 찰과상이나 이물이 의심되면 위눈꺼풀을 뒤집어 검사. 명백한 안구 개방손상에서는 검사를 위해 불필요하게 조작하지 않음
+5. 충혈의 위치와 양상, 분비물, 각막 투명도·백색 침윤, 전방출혈·전방축농을 관찰
+   * 반대쪽 눈에 빛을 비출 때 환측 통증이 유발되는 교감성 눈부심은 전방포도막염을 시사
+6. fluorescein 염색과 청색광 검사로 각막 상피 결손·수지상 병변·Seidel sign(각막·공막 상처를 통한 방수 누출 여부)을 확인하고, 선상 찰과상이나 이물이 의심되면 위눈꺼풀을 뒤집어 검사
+   * 명백한 안구 개방손상에서는 검사를 위해 불필요하게 조작하지 않음
 7. 가능하면 세극등으로 각막과 전방의 cell/flare를 평가
-8. 안구 개방손상이 배제된 경우에만 안압을 측정. 급성 폐쇄각발작이 의심되면 검사보다 안과 의뢰가 우선
+8. 안구 개방손상이 배제된 경우에만 안압을 측정
+   * 급성 폐쇄각발작이 의심되면 검사보다 안과 의뢰가 우선
 
 {% hint style="warning" %}
 ※**안압계를 사용할 수 없는 경우의 안구 촉진** : 외상·안구 개방손상이 배제된 경우에 한해, 감은 눈꺼풀 위에서 환측 안구가 반대편보다 현저히 단단하게 느껴지는 소견은 안압 상승의 보조적 단서가 될 수 있음. 안구 촉진은 확진·배제 검사가 아니며, 급성 폐쇄각발작이 의심되면 즉시 안과에 의뢰. 외상 또는 안구 개방손상이 의심되면 안구 촉진과 안압 측정을 시행하지 않음
@@ -138,15 +144,50 @@
 ***
 
 ```mermaid
+flowchart TD
+    A["눈 충혈"] --> B["화학물질 노출 또는 <br/>안구 개방손상 의심?"]
+    B -- "예" --> C["즉각 조치"]
+    B -- "아니요" --> D["Red Flags의 즉각 조치 <br/>항목에 해당?"]
+    D -- "예" --> C
+    D -- "아니요" --> E["Red Flags의 당일 안과 평가 <br/>항목에 해당?"]
+    E -- "예" --> F["당일 안과 평가"]
+    E -- "아니요" --> G["흔한 원인 감별·<br/>원인별 1차 치료"]
+    G --> H["호전 없음·재발·<br/>만성 일측성?"]
+    H -- "예" --> I["조기 평가 및 추적"]
+    H -- "아니요" --> J["호전 시 <br/>원인별 치료 종료·관리"]
+    style J fill:#e1f5fe,stroke:#01579b
+    style A fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef yellow fill:#fff9c4,stroke:#ffe082
+    class B,D,E,H yellow
+    style C fill:#ffcdd2,stroke:#c62828,stroke-width:2px
+    style F fill:#fff3e0,stroke:#e65100
+    style I fill:#e1f5fe,stroke:#01579b
+    style G fill:#e1f5fe,stroke:#01579b
 ```
 
 <p align="center"><strong>눈 충혈 초기 분류 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ann Eye Sci 2025; Ophthalmology 2024b; CDC 2024)</mark></em></p>
 
 ```mermaid
+flowchart TD
+    A["눈 충혈 + <br/>눈꺼풀·안와주위 부종"] --> T["급격한 안구돌출·팽팽한 안와 <br/>등 안와구획증후군 징후?"]
+    T -- "예" --> OC["즉각 조치 - <br/>안와구획증후군 의심, <br/>영상검사 전 즉시 감압 평가"]
+    T -- "아니요" --> B["안구돌출·운동통·운동 제한·<br/>복시·시력 이상?"]
+    B -- "예" --> C["즉각 조치 - <br/>안와연조직염 의심, <br/>영상검사·입원 치료 평가"]
+    B -- "아니요" --> D["일측성 압통·발열 또는 <br/>피부감염 소견?"]
+    D -- "예" --> E["눈꺼풀앞 연조직염 <br/>평가·치료"]
+    D -- "아니요" --> F["알레르기·눈꺼풀염·다래끼 <br/>감별, <br/>안와 징후 발생 시 재평가"]
+    style A fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef yellow fill:#fff9c4,stroke:#ffe082
+    class T,B,D yellow
+    style OC fill:#ffcdd2,stroke:#c62828,stroke-width:2px
+    style C fill:#ffcdd2,stroke:#c62828,stroke-width:2px
+    style E fill:#fff3e0,stroke:#e65100
+    style F fill:#e1f5fe,stroke:#01579b
 ```
 
-> _안와구획증후군 징후 : 급격한 안구돌출, 팽팽한 안와, 현저한 안압 상승(외상·수술 후 또는 자발성 안와출혈); 시력 저하·RAPD가 아직 없어도 해당_\
-> _눈꺼풀앞연조직염 : 안와 침범을 배제한 경증은 경구 항생제 치료 후 24\~48시간 내 재평가; 소아·중증은 입원 필요성 평가_
+> _안와구획증후군 징후 : 급격한 안구돌출, 팽팽한 안와, 현저한 안압 상승(외상·수술 후 또는 자발성 안와출혈); 시력 저하·RAPD가 아직 없어도 해당._
+>
+> _눈꺼풀앞연조직염 : 안와 침범을 배제한 경증은 경구 항생제 치료 후 24\~48시간 내 재평가; 소아·중증은 입원 필요성 평가._
 
 <p align="center"><strong>부종을 동반한 눈 충혈의 감별 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ann Eye Sci 2025)</mark></em></p>
 
@@ -178,17 +219,18 @@
   * timolol 0.5% 일반 점안액 1방울 점안 [<mark style="color:blue;">티모프틱0.5%점안액</mark>](https://www.health.kr/drug/A11ABBBBB1637)
     * 기관지천식(병력 포함)·중증 COPD, 굴느린맥·굴기능부전·굴심방차단·2\~3도 방실차단, 명백한 심부전·심인성 쇼크, 레이노증후군·말초혈관 순환장애, 치료되지 않은 크롬친화세포종에서는 금기; 경·중등도 COPD에서는 가능한 한 피함
     * 동공에 거의 작용하지 않아 닫힌 전방각을 열지 못하므로 안과의 근본 치료를 대신하지 않음
-  * ✽ topiramate 등 약물의 시작·증량 후 양측성 충혈·급성 근시·통증이 나타나면 '약물 유발 비동공차단형'을 의심하고 동공차단형의 처치를 그대로 적용하지 않음; 원인 약물을 가능한 한 빨리 중단하도록 즉시 안과 및 해당 약물 처방의와 상의
+  * topiramate 등 약물의 시작·증량 후 양측성 충혈·급성 근시·통증이 나타나면 '약물 유발 비동공차단형'을 의심하고 동공차단형의 처치를 그대로 적용하지 않음
+    * 원인 약물을 가능한 한 빨리 중단하도록 즉시 안과 및 해당 약물 처방의와 상의
 * 대상포진 눈병증 : 가능하면 발진 후 72시간 이내에 경구 항바이러스제를 즉시 시작
   * 72시간이 지났더라도 눈 침범이나 새 수포가 있으면 치료 필요성을 평가; 어느 경우든 안과 의뢰를 지연하지 않음
   * valacyclovir 1,000 ㎎ tid 7일(신기능에 따라 감량) [<mark style="color:blue;">발트렉스</mark>](https://www.health.kr/drug/A11ACCCCC0036)
   * famciclovir : 대상포진 눈병증 연구에서는 500 ㎎ tid 7일을 사용(허가 용량 초과); 안과와 상의하여 선택 [<mark style="color:blue;">팜비어 250 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO8275)
-    * ✽ 피부 대상포진 용법인 750 ㎎ qd 또는 250 ㎎ tid를 눈병증의 동등한 대체 용법으로 제시하지 않음; 이 장의 의뢰 전 처방례는 valacyclovir로 제시
-  * ✽ 최근 1년 이내 대상포진 눈병증 관련 활동성 각막염 또는 홍채염이 확인된 면역정상 성인에서 안과 전문의가 valacyclovir 1,000 ㎎ qd 1년 억제요법을 고려할 수 있음(연구 대상 eGFR ≥45 ㎖/min/1.73 ㎡; 허가 외 사용). 12개월 1차 평가변수의 유의한 이득은 입증되지 않았으나, 18개월 평가와 반복 재발 감소가 선택적 사용을 뒷받침하며, 모든 대상포진 환자의 표준 예방요법은 아님 <mark style="color:$info;">\[JAMA Ophthalmol 2025]</mark>
+    * 피부 대상포진 용법인 750 ㎎ qd 또는 250 ㎎ tid를 눈병증의 동등한 대체 용법으로 제시하지 않음; 이 장의 의뢰 전 처방례는 valacyclovir로 제시
+  * 최근 1년 이내 대상포진 눈병증 관련 활동성 각막염·홍채염이 있었던 면역정상 성인에서는 안과 전문의가 valacyclovir 1,000 ㎎ qd 1년 억제요법을 고려할 수 있음(허가 외 사용). 모든 대상포진 환자에게 쓰는 표준 예방요법은 아님 <mark style="color:$info;">\[JAMA Ophthalmol 2025]</mark>
 * 콘택트렌즈 관련 각막염 의심 : 안대 금지, 스테로이드 금지
   * 렌즈·케이스를 배양용으로 지참하도록 안내
 * 각막찰과상 : 압박 안대는 권장하지 않음; 국소 마취 점안액은 진찰용으로 사용하고 자가 사용용으로 일률적으로 처방하지 않음 (☞ [눈 이물](045_-foreign-body-in-the-eye.md))
-  * ✽ ACEP는 엄격히 선별된 성인의 단순 찰과상에 한해 24시간분 제한 공급을 허용했으나, AAO는 해당 권고를 지지하지 않았고 외래 사용 근거도 불충분함 <mark style="color:$info;">\[Ann Emerg Med 2024]</mark>, <mark style="color:$info;">\[Commun Med 2025]</mark>
+  * ACEP는 엄격히 선별된 성인의 단순 찰과상에 한해 24시간분 제한 공급을 허용했으나, AAO는 해당 권고를 지지하지 않았고 외래 사용 근거도 불충분함 <mark style="color:$info;">\[Ann Emerg Med 2024]</mark>, <mark style="color:$info;">\[Commun Med 2025]</mark>
 
 ### <mark style="color:orange;">충혈제거 점안액</mark>
 
