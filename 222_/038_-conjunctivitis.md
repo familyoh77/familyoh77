@@ -324,7 +324,7 @@ flowchart TD
     class Allergy,Bact,Viral,Reeval,Cont care
 ```
 
-<p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ophthalmology 2024; MMWR Recomm Rep 2021; CDC)</mark></em></p>
+<p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ophthalmology 2024b; MMWR Recomm Rep 2021; CDC)</mark></em></p>
 
 ※ 경과 관찰 중 악화하거나 통증·시력저하·눈부심 등 경고 소견이 새로 생기면 위 기간을 기다리지 않고 즉시 재평가
 
@@ -360,7 +360,7 @@ flowchart TD
 >
 > _<mark style="color:$info;">NAAG=N-acetyl-aspartyl-glutamic acid, VKC=vernal keratoconjunctivitis, AKC=atopic keratoconjunctivitis.</mark>_
 >
-> _<mark style="color:$info;">저자 재구성 (참고 문헌 : EAACI. Management of ocular allergy. Allergy 2019;74; Ophthalmology 2024)</mark>_
+> _<mark style="color:$info;">저자 재구성 (참고 문헌 : EAACI. Management of ocular allergy. Allergy 2019;74; Ophthalmology 2024b)</mark>_
 
 ## <mark style="color:green;">알레르기 결막염 치료</mark>
 
@@ -498,7 +498,7 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 
 ### <mark style="color:orange;">국소 항생제 대용</mark>
 
-* 저농도 povidone-iodine 점안액은 일부 연구에서 검토되었으나 <mark style="color:$info;">\[Ophthalmology 2024]</mark>, <mark style="background-color:red;">일반 유통 중인</mark> povidone 인공눈물(예: [<mark style="color:blue;">티어드롭</mark>](https://health.kr/drug/A11AOOOOO0760))과는 전혀 다른 제제이며 일상적인 1차 치료로 권고하지 않음
+* 저농도 povidone-iodine 점안액은 일부 연구에서 검토되었으나 <mark style="color:$info;">\[Ophthalmology 2024b]</mark>, <mark style="background-color:red;">일반 유통 중인</mark> povidone 인공눈물(예: [<mark style="color:blue;">티어드롭</mark>](https://health.kr/drug/A11AOOOOO0760))과는 전혀 다른 제제이며 일상적인 1차 치료로 권고하지 않음
 
 ### <mark style="color:orange;">국소 항생제/스테로이드 복합제</mark>
 
@@ -674,7 +674,7 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* \[Ophthalmology 2024] [Cheung AY, et al. Conjunctivitis Preferred Practice Pattern. Ophthalmology. 2024;131(4):P134-P204.](https://www.aaojournal.org/article/S0161-6420\(24\)00009-5/fulltext) - 결막염의 진단·항생제 및 스테로이드 사용 원칙
+* \[Ophthalmology 2024b] [Cheung AY, et al. Conjunctivitis Preferred Practice Pattern. Ophthalmology. 2024;131(4):P134-P204.](https://www.aaojournal.org/article/S0161-6420\(24\)00009-5/fulltext) - 결막염의 진단·항생제 및 스테로이드 사용 원칙
 * \[ARIA-EAACI 2026] [Vieira RJ, et al. Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines - 2024-2025 Revision: Part II - Guidelines on Oral and Ocular Treatments. Allergy. 2026;81(6):1947-1970.](https://doi.org/10.1111/all.70305) - 경구·점안 항히스타민제 비교 등 알레르기 치료 권고
 * \[Cochrane 2023] [Chen YY, et al. Antibiotics versus placebo for acute bacterial conjunctivitis. Cochrane Database Syst Rev. 2023;3:CD001211.](https://doi.org/10.1002/14651858.CD001211.pub4) - 항생제의 회복률 개선과 자연 회복
 * \[CDC 2021] [Workowski KA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep. 2021;70(4):1-187.](https://www.cdc.gov/mmwr/volumes/70/rr/rr7004a1.htm) - 임균·클라미디아 결막염과 신생아 감염의 전신 치료

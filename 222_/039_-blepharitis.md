@@ -6,8 +6,8 @@
 * 급성으로 발생할 수도 있으나 만성·재발성 경과가 흔함
 * 완치보다 지속적인 조절이 목표
 * 흔히 양측성이지만 편측성도 가능하며, 한쪽에만 지속되거나 치료에 반응하지 않으면 종양 등 다른 질환을 배제
-* <mark style="background-color:red;">앞눈꺼풀염(전-안검염)</mark> : 눈꺼풀 피부, 속눈썹 base 및 모낭 이환; 종종 포도알균, 지루피부염(비듬) 관련
-* <mark style="background-color:red;">뒤눈꺼풀염(후-안검염)</mark> : 주로 meibomian gland 기능 이상과 관련
+* <mark style="background-color:red;">앞눈꺼풀염(전안검염)</mark> : 눈꺼풀 피부, 속눈썹 base 및 모낭 이환; 종종 포도알균, 지루피부염(비듬) 관련
+* <mark style="background-color:red;">뒤눈꺼풀염(후안검염)</mark> : 주로 meibomian gland 기능 이상과 관련
 
 ## <mark style="color:green;">원인</mark>
 
@@ -77,10 +77,10 @@
 * 빠르게 진행하는 각막 침윤·혼탁, 각막궤양·융해·천공 의심 또는 전방축농  `세균성 각막염`  `각막궤양`
 * 안구돌출, 안구운동 통증·제한, 복시 또는 시력 저하(발열이나 눈꺼풀 발적·부종의 진행 속도와 무관)  `안와연조직염`
 
-<mark style="background-color:red;color:$warning;">**당일 평가**</mark>
+<mark style="color:$warning;">**당일 평가**</mark>
 
 * 눈꺼풀·이마 피부 수포와 안구 충혈 동반(코끝 수포 포함)  `대상포진 눈병증`  `단순포진 눈꺼풀결막염`
-* 빠르게 번지는 눈꺼풀 발적·부종·압통(안구운동·시력 정상)  `눈꺼풀앞 연조직염`
+* 빠르게 번지는 눈꺼풀 발적·부종·압통(안구운동·시력 정상)  `눈꺼풀앞연조직염`
 * 깜빡여도 회복되지 않는 시력 저하, 안구통·<mark style="background-color:red;">눈부심</mark>  `각막염`  `포도막염`
 * 국소 각막 침윤 또는 fluorescein 염색상 뚜렷한 상피 결손  `세균성 각막염`
 * 콘택트렌즈 착용자의 눈 통증·충혈·<mark style="background-color:red;">눈부심</mark>  `콘택트렌즈 관련 각막염`
@@ -97,7 +97,7 @@
 
 * 병력, 증상/징후, 증상 기간, 동반 전신 질환
 * 다음 상황에서 증상 악화 : 흡연, 바람, 콘택트렌즈, 건조, 음주, 눈 화장
-* 일중 변동 : 아침에 증상이 심하면 <mark style="background-color:red;">눈꺼풀염</mark>, 오후\~저녁에 악화되면 수성 눈물 결핍형 눈마름증을 시사 <mark style="color:$info;">\[Ophthalmology 2024]</mark>
+* 일중 변동 : 아침에 증상이 심하면 <mark style="background-color:red;">눈꺼풀염</mark>, 오후\~저녁에 악화되면 수성 눈물 결핍형 눈마름증을 시사 <mark style="color:$info;">\[Ophthalmology 2024a]</mark>
 
 ### <mark style="color:orange;">검사</mark>
 
@@ -154,7 +154,7 @@ flowchart TD
 
 > _위생 관리는 2\~4주 후 평가하며, 약물 치료의 재평가 시점과 투여기간은 해당 약제 항목을 따름_
 
-<p align="center"><strong><mark style="background-color:red;">눈꺼풀염</mark> 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ophthalmology 2024)</mark></em></p>
+<p align="center"><strong><mark style="background-color:red;">눈꺼풀염</mark> 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ophthalmology 2024a)</mark></em></p>
 
 ***
 
@@ -220,7 +220,7 @@ flowchart TD
 * minocycline <mark style="color:blue;">[미노씬](https://www.health.kr/drug/A11AOOOOO7422)</mark> : 대체제로 고려할 수 있으나 어지럼증·색소침착 및 드문 자가면역 이상에 유의
 * azithromycin 1 g(250 ㎎ 4정) 주 1회 ×3주 <mark style="color:blue;">[지스로맥스](https://www.health.kr/drug/A11AGGGGA5794)</mark> : 중등도\~중증 MGD에서 doxycycline 200 ㎎/d ×6주와 동등한 효과를 보였고 위장관 부작용은 더 적었음(4.4% vs 15.9%) <mark style="color:$info;">\[JAMA Ophthalmol 2023]</mark>
   * 위약군이 없는 동등성 시험으로, 이 시험만으로는 두 치료 각각의 보존적 치료 대비 우월성을 판단할 수 없음
-  * 심혈관 질환자에서 부정맥 위험이 있으므로 QT 연장·병용약물 확인 <mark style="color:$info;">\[Ophthalmology 2024]</mark>
+  * 심혈관 질환자에서 부정맥 위험이 있으므로 QT 연장·병용약물 확인 <mark style="color:$info;">\[Ophthalmology 2024a]</mark>
 * 경구 항생제 공통 주의
   * 간·신기능, 병용약물 및 tetracycline의 철분·칼슘·제산제 상호작용을 확인
   * 모노신·미노씬의 신부전·중증 간기능장애 금기를 확인하고, isotretinoin 등 전신 retinoid와 병용하지 않음(두개내압 상승 위험)
@@ -385,7 +385,7 @@ flowchart TD
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* \[Ophthalmology 2024] [American Academy of Ophthalmology. Blepharitis Preferred Practice Pattern. Ophthalmology. 2024;131(4):P50-P86.](https://www.aaojournal.org/article/S0161-6420%2824%2900008-3/fulltext) - <mark style="background-color:red;">눈꺼풀염</mark>·MGD 치료 및 전신 약제의 선택적 사용
+* \[Ophthalmology 2024a] [Lin A, et al. Blepharitis Preferred Practice Pattern®. Ophthalmology. 2024;131(4):P50-P86.](https://www.aaojournal.org/article/S0161-6420%2824%2900008-3/fulltext) - <mark style="background-color:red;">눈꺼풀염</mark>·MGD 치료 및 전신 약제의 선택적 사용
 * \[Am J Ophthalmol 2025] [Jones L, et al. TFOS DEWS III: Management and Therapy. Am J Ophthalmol. 2025;279:289-386.](https://doi.org/10.1016/j.ajo.2025.05.039) - 원인 기전에 따른 눈마름증·MGD 치료
 * \[JAMA Ophthalmol 2023] [Upaphong P, et al. Pulsed Oral Azithromycin vs 6-Week Oral Doxycycline for Moderate to Severe Meibomian Gland Dysfunction: A Randomized Clinical Trial. JAMA Ophthalmol. 2023;141(5):423-429.](https://doi.org/10.1001/jamaophthalmol.2023.0302) - <mark style="background-color:red;">중등도\~중증</mark> MGD에서 두 경구 항생제의 효과·내약성 비교
 * \[NEJM 2018] [Dry Eye Assessment and Management Study Research Group. n-3 Fatty Acid Supplementation for the Treatment of Dry Eye Disease. N Engl J Med. 2018;378:1681-1690.](https://doi.org/10.1056/NEJMoa1709691) - DREAM trial; 오메가-3 보충의 효과 평가

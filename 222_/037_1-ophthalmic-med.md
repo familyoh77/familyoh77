@@ -7,7 +7,7 @@
 * 질환별 진단·치료는 각 질환 챕터 참고
 
 {% hint style="info" %}
-이하의 용법은 대표적인 제품별 허가 용법임. 동일 성분이라도 농도·제형·연령에 따라 달라질 수 있으며, 처방 전 해당 제품의 최신 허가사항 확인이 필요할 수 있음
+이하의 용법은 대표적인 제품별 허가 용법임. 동일 성분이라도 농도·제형·연령에 따라 달라질 수 있으며, 처방 전 해당 제품의 최신 허가사항 확인이 필요할 수 있음&#x20;
 {% endhint %}
 
 ### <mark style="color:orange;">일반적인 안약 사용법</mark>
@@ -44,7 +44,7 @@
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 {% hint style="info" %}
-아래 소견이 있으면 점안제 처방으로 의뢰를 지연하지 않음. 특히 corticosteroid·국소 NSAID·국소 마취제를 경험적으로 처방하기 전에 각막 병변 유무와 감염 가능성을 먼저 평가해야 함.\
+아래 소견이 있으면 점안제 처방으로 의뢰를 지연하지 않음. 특히 corticosteroid·국소 NSAID·국소 마취제를 경험적으로 처방하기 전에 각막 병변 유무와 감염 가능성을 먼저 평가해야 함. \
 약물 사용 중 나타나는 위험 신호도 함께 확인하고, 항균제 점안 중 악화하면 기간에 관계없이 신속히 재평가함.
 {% endhint %}
 
@@ -91,11 +91,19 @@
 
 ### <mark style="color:orange;">성분·제형별 분류</mark>
 
-<table><thead><tr><th width="115">분류</th><th>성분·대표 제품</th><th>특징과 사용</th></tr></thead><tbody><tr><td><strong>수분 보유·</strong><br><strong>점탄성</strong></td><td>sodium hyaluronate<br><a href="https://health.kr/drug/A11A0500A0259"><mark style="color:blue;">라큐아</mark></a>, <a href="https://health.kr/drug/2017080100075"><mark style="color:blue;">히아레인 미니</mark></a></td><td>농도·보존제 유무에 따라 용법이 다르므로 제품별 허가사항 확인</td></tr><tr><td><strong>점성 유지</strong></td><td>carboxymethylcellulose 1.5% <a href="https://health.kr/drug/2024012500011"><mark style="color:blue;">인프레쉬에프</mark></a><br>hypromellose<br>povidone <a href="https://health.kr/drug/A11A0500A0215"><mark style="color:blue;">옵타젠트</mark></a>, <a href="https://health.kr/drug/A11AOOOOO0760"><mark style="color:blue;">티어드롭</mark></a></td><td>povidone은 누액대용 성분(povidone-iodine 소독제와 다름). 제품별 허가사항 확인</td></tr><tr><td><strong>겔·연고</strong></td><td>carbomer gel <a href="https://health.kr/drug/A11AOOOOO3874"><mark style="color:blue;">리포직</mark></a><br>white petrolatum·mineral oil·lanolin 기반 연고 <a href="https://health.kr/drug/A11ABBBBB0582"><mark style="color:blue;">듀라티얼즈안연고</mark></a></td><td>작용시간이 길지만 일시적 시야 흐림 가능. 연고는 주로 취침 전 사용하며 제품별 허가사항 확인</td></tr><tr><td><strong>지질 함유·</strong><br><strong>증발 억제</strong></td><td>propylene glycol+mineral oil+phospholipid 등 지질 함유 제제</td><td>증발과다형 눈마름증·MGD에서 고려. 제품에 따라 보존제 함유; 허가사항 확인</td></tr><tr><td><strong>뮤신·수분</strong><br><strong>분비촉진제</strong></td><td>rebamipide <mark style="color:blue;">레바아이</mark>, <mark style="color:blue;">레바케이</mark> qid.<br>diquafosol 3% <a href="https://health.kr/drug/2012010200001"><mark style="color:blue;">디쿠아스</mark></a>, <a href="https://health.kr/drug/2016111100014"><mark style="color:blue;">디쿠아스에스</mark></a>, <a href="https://health.kr/drug/2020022400010"><mark style="color:blue;">디쿠아이</mark></a> 1일 6회.</td><td>표에 제시한 레바아이·레바케이는 투명한 용액 제제(현탁액 아님)이며, 심근경색 및 그 병력에 금기. 제형별 설명서 확인</td></tr><tr><td><strong>국소 면역</strong><br><strong>조절제</strong></td><td>cyclosporine 0.05% <mark style="color:blue;">레스타시스</mark> bid.<br>cyclosporine 0.1% <mark style="color:blue;">아이커비스</mark> : 성인 눈마름증 관련 중증 각막염은 qd 취침 전; 만 4세~18세 중증 봄철각결막염은 질환이 있는 눈에 qid.</td><td>효과 발현에 수 주 이상 걸릴 수 있음. 아이커비스의 성인 눈마름증 관련 중증 각막염 적응증은 인공눈물 치료에도 개선되지 않는 경우에 해당함. 적응증별 연령·용법을 구분하고 안과 진단 후 사용 (☞ <a href="https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20170701&#x26;sno=1&#x26;mtgMtrRegSno=0009">급여기준</a>)<br>금기 : 활동성 안감염(아이커비스는 의심되는 안감염·안감염 병력, 안구·안구 주변 암 또는 전암 상태 포함)</td></tr></tbody></table>
+<table><thead><tr><th width="115">분류</th><th>성분·대표 제품</th><th>특징과 사용</th></tr></thead><tbody><tr><td><strong>수분 보유·</strong><br><strong>점탄성</strong></td><td>sodium hyaluronate<br><a href="https://health.kr/drug/A11A0500A0259"><mark style="color:blue;">라큐아</mark></a>, <a href="https://health.kr/drug/2017080100075"><mark style="color:blue;">히아레인 미니</mark></a></td><td>농도·보존제 유무에 따라 용법이 다르므로 제품별 허가사항 확인</td></tr><tr><td><strong>점성 유지</strong></td><td>carboxymethylcellulose 1.5% <a href="https://health.kr/drug/2024012500011"><mark style="color:blue;">인프레쉬에프</mark></a><br>hypromellose<br>povidone <a href="https://health.kr/drug/A11A0500A0215"><mark style="color:blue;">옵타젠트</mark></a>, <a href="https://health.kr/drug/A11AOOOOO0760"><mark style="color:blue;">티어드롭</mark></a></td><td>povidone은 누액대용 성분(povidone-iodine 소독제와 다름). 제품별 허가사항 확인</td></tr><tr><td><strong>겔·연고</strong></td><td>carbomer gel <a href="https://health.kr/drug/A11AOOOOO3874"><mark style="color:blue;">리포직</mark></a><br>white petrolatum·mineral oil·lanolin 기반 연고 <a href="https://health.kr/drug/A11ABBBBB0582"><mark style="color:blue;">듀라티얼즈안연고</mark></a></td><td>작용시간이 길지만 일시적 시야 흐림 가능. 연고는 주로 취침 전 사용하며 제품별 허가사항 확인</td></tr><tr><td><strong>지질 함유·</strong><br><strong>증발 억제</strong></td><td>propylene glycol+mineral oil+phospholipid 등 지질 함유 제제</td><td>증발과다형 눈마름증·MGD에서 고려. 제품에 따라 보존제 함유; 허가사항 확인</td></tr><tr><td><strong>뮤신·수분</strong><br><strong>분비촉진제</strong></td><td>rebamipide <mark style="color:blue;">레바아이</mark>, <mark style="color:blue;">레바케이</mark> qid.<br>diquafosol 3% <a href="https://health.kr/drug/2012010200001"><mark style="color:blue;">디쿠아스</mark></a>, <a href="https://health.kr/drug/2016111100014"><mark style="color:blue;">디쿠아스에스</mark></a>, <a href="https://health.kr/drug/2020022400010"><mark style="color:blue;">디쿠아이</mark></a> 1일 6회.</td><td>표에 제시한 레바아이·레바케이는 투명한 용액 제제(현탁액 아님)이며, 심근경색 및 그 병력에 금기. 제형별 설명서 확인</td></tr></tbody></table>
 
-{% hint style="info" %}
-<mark style="color:blue;">레스타시스</mark>는 유탁액(emulsion)으로, 단회용 용기를 균일한 백색 불투명 유탁액이 되도록 몇 차례 뒤집은 뒤 1방울을 점안하고 남은 액은 버림. 인공눈물과 최소 15분 간격을 두며, 아이커비스도 다른 점안제와 최소 15분 간격을 두고 마지막에 사용.
-{% endhint %}
+#### <mark style="color:$primary;">Cyclosporine 점안제</mark>
+
+* cyclosporine 0.05% <mark style="color:blue;">레스타시스</mark> : bid
+  * 유탁액(emulsion)이므로 단회용 용기를 균일한 백색 불투명 유탁액이 되도록 몇 차례 뒤집은 뒤 1방울을 점안하고 남은 액은 버림
+  * 인공눈물과 최소 15분 간격
+* cyclosporine 0.1% <mark style="color:blue;">아이커비스</mark>
+  * 성인 눈마름증 관련 중증 각막염(인공눈물 치료에도 개선되지 않는 경우) : qd 취침 전
+  * 만 4세\~18세 중증 봄철각결막염 : 질환이 있는 눈에 qid
+  * 다른 점안제와 최소 15분 간격을 두고 마지막에 사용
+* 효과 발현에 수 주 이상 걸릴 수 있음. 적응증별 연령·용법을 구분하고 안과 진단 후 사용 (☞ [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20170701\&sno=1\&mtgMtrRegSno=0009))
+* 금기 : 활동성 안감염(아이커비스는 의심되는 안감염·안감염 병력, 안구·안구 주변 암 또는 전암 상태 포함)
 
 #### <mark style="color:$primary;">국외 허가 신약</mark>
 
@@ -125,7 +133,7 @@
 ## <mark style="color:green;">항생제 점안제·안연고</mark>
 
 {% hint style="info" %}
-**항생제 선택 원칙** <mark style="color:$info;">\[Ophthalmology 2024]</mark>\
+**항생제 선택 원칙** <mark style="color:$info;">\[Ophthalmology 2024b]</mark>\
 • 경증 급성 세균 결막염은 자연 호전될 수 있으며 모든 충혈에 항생제를 처방하지 않음\
 • 바이러스 결막염에는 항생제가 효과가 없고, 광범위 항생제나 corticosteroid를 무분별하게 사용하지 않음\
 • 세균 결막염에서 특정 점안 항생제의 우월성 근거는 없음. fluoroquinolone은 각막염 의심·콘택트렌즈 착용자에 우선 배정하여 내성을 줄임\
@@ -144,7 +152,22 @@
 * 아래 제제는 corticosteroid를 함유하지 않는 항생제 안연고임. 항생제/corticosteroid 복합제인 [<mark style="color:blue;">포러스안연고</mark>](https://health.kr/drug/2016110200014)와 구분
 * 감수성균에 의한 눈꺼풀염(안검염)·표재성 안감염 등에 사용하며, 눈꺼풀염에서는 눈꺼풀 위생·온찜질을 병행함. 겉다래끼의 모든 환자에게 일률적으로 처방하지 않음
 
-<table><thead><tr><th width="145">계열</th><th width="260">성분·함량 [상품명]</th><th>대표 용법·특징</th></tr></thead><tbody><tr><td><strong>Fluoroquinolone</strong></td><td>ofloxacin 0.3% (3 ㎎/g)<br><a href="https://health.kr/drug/A11A3780A0257"><mark style="color:blue;">퀴노비드안연고</mark></a> 5 g<br><a href="https://health.kr/drug/A11A0341A0029"><mark style="color:blue;">에펙신안연고</mark></a> 등</td><td>1일 3회 점안(도포); 증상에 따라 증감. 퀴놀론계 과민증 병력이 있으면 사용하지 않음. 제품별 포장 단위·공급 여부 확인</td></tr><tr><td><strong>Aminoglycoside</strong></td><td>tobramycin 0.3% (3 ㎎/g)<br><a href="https://health.kr/drug/2019102100038"><mark style="color:blue;">오큐라신안연고</mark></a></td><td>경증~중등도 감염은 약 1 ㎝를 1일 2~3회 적용. 중증 감염의 허가 용법은 3~4시간마다 약 1 ㎝를 적용한 뒤 호전 시 감량·중단; 중증 안감염은 안과 평가 후 치료. 각막 상피 독성 가능성을 고려하여 대안으로 사용. 국소 자극·과민반응과 장기 사용에 따른 비감수성균 증식에 주의; 현재 공급 여부 확인</td></tr></tbody></table>
+#### <mark style="color:$primary;">Ofloxacin 안연고 (fluoroquinolone)</mark>
+
+* 제품 : ofloxacin 0.3% (3 ㎎/g) [<mark style="color:blue;">퀴노비드안연고</mark>](https://health.kr/drug/A11A3780A0257) 5 g, [<mark style="color:blue;">에펙신안연고</mark>](https://health.kr/drug/A11A0341A0029) 등
+* 1일 3회 점안(도포); 증상에 따라 증감
+* 퀴놀론계 과민증 병력이 있으면 사용하지 않음
+* 제품별 포장 단위·공급 여부 확인
+
+#### <mark style="color:$primary;">Tobramycin 안연고 (aminoglycoside)</mark>
+
+* 제품 : tobramycin 0.3% (3 ㎎/g) [<mark style="color:blue;">오큐라신안연고</mark>](https://health.kr/drug/2019102100038)
+* 경증\~중등도 감염 : 약 1 ㎝를 1일 2\~3회 적용
+* 중증 감염 : 허가 용법은 3\~4시간마다 약 1 ㎝를 적용한 뒤 호전 시 감량·중단. 중증 안감염은 안과 평가 후 치료
+* 각막 상피 독성 가능성을 고려하여 대안으로 사용
+* 국소 자극·과민반응과 장기 사용에 따른 비감수성균 증식에 주의; 현재 공급 여부 확인
+
+#### <mark style="color:$primary;">사용 방법과 주의</mark>
 
 * 사용 방법 : 아래 눈꺼풀을 당겨 결막낭에 제품별 지시량을 넣음. 눈꺼풀염의 눈꺼풀 가장자리 도포는 처방 지시에 따르며 눈곱·딱지를 제거한 뒤 얇게 바름. 용기 끝이 눈·속눈썹·피부에 닿지 않게 함
 * 점안액과 병용할 때는 점안액을 먼저 사용하고 5분 이상 간격을 둔 뒤 안연고를 마지막에 사용함
@@ -182,7 +205,7 @@
   * 녹내장 과거력·가족력, 고도근시, 당뇨병, 소아는 안압 상승 위험에 특히 주의
 * loteprednol과 fluorometholone도 dexamethasone, prednisolone acetate보다 안압 상승 위험이 상대적으로 낮을 뿐 위험이 없는 것은 아님
 
-<table><thead><tr><th width="329">분류·대표 성분</th><th>안전한 사용 원칙</th></tr></thead><tbody><tr><td>fluorometholone 0.1% <a href="https://health.kr/drug/A11ABBBBB0296"><mark style="color:blue;">오큐메토론</mark></a><br>loteprednol etabonate <a href="https://health.kr/drug/2016072500005"><mark style="color:blue;">로테프로</mark></a></td><td>안과 진단 후 제품별 적응증·금기에 맞추어 제한적으로 사용. 오큐메토론은 만성 눈꺼풀염에 금기; 눈꺼풀염에 일률적으로 적용하지 않음</td></tr><tr><td>prednisolone acetate 1% <a href="https://health.kr/drug/A11ABBBBB0520"><mark style="color:blue;">프레드포르테</mark></a><br>dexamethasone 0.1% <a href="https://health.kr/drug/A11ABBBBB0575"><mark style="color:blue;">맥시덱스</mark></a></td><td>강한 항염 효과가 필요한 전안부 염증에 사용. 안압·감염 모니터링 필수</td></tr><tr><td>tobramycin/dexamethasone <a href="https://health.kr/drug/A11ABBBBB0731"><mark style="color:blue;">토브라덱스</mark></a><br>polymyxin-B/neomycin/dexamethasone <a href="https://health.kr/drug/A11A0500A0178"><mark style="color:blue;">포러스</mark></a></td><td>감염 위험이 있는 corticosteroid 반응성 염증에서 전문의 판단으로 사용. 단순 결막염의 1차 약제로 쓰지 않음</td></tr></tbody></table>
+<table><thead><tr><th width="300">분류·대표 성분</th><th>안전한 사용 원칙</th></tr></thead><tbody><tr><td>fluorometholone 0.1% <a href="https://health.kr/drug/A11ABBBBB0296"><mark style="color:blue;">오큐메토론</mark></a><br>loteprednol etabonate <a href="https://health.kr/drug/2016072500005"><mark style="color:blue;">로테프로</mark></a></td><td>안과 진단 후 제품별 적응증·금기에 맞추어 제한적으로 사용. 오큐메토론은 만성 눈꺼풀염에 금기; 눈꺼풀염에 일률적으로 적용하지 않음</td></tr><tr><td>prednisolone acetate 1% <a href="https://health.kr/drug/A11ABBBBB0520"><mark style="color:blue;">프레드포르테</mark></a><br>dexamethasone 0.1% <a href="https://health.kr/drug/A11ABBBBB0575"><mark style="color:blue;">맥시덱스</mark></a></td><td>강한 항염 효과가 필요한 전안부 염증에 사용. 안압·감염 모니터링 필수</td></tr><tr><td>tobramycin/dexamethasone <a href="https://health.kr/drug/A11ABBBBB0731"><mark style="color:blue;">토브라덱스</mark></a><br>polymyxin-B/neomycin/dexamethasone <a href="https://health.kr/drug/A11A0500A0178"><mark style="color:blue;">포러스</mark></a></td><td>감염 위험이 있는 corticosteroid 반응성 염증에서 전문의 판단으로 사용. 단순 결막염의 1차 약제로 쓰지 않음</td></tr></tbody></table>
 
 ## <mark style="color:green;">항바이러스 안과 약제</mark>
 
@@ -213,7 +236,7 @@
 MGD·안구주사·만성 눈꺼풀염에 대한 경구 tetracycline계·azithromycin 치료는 해당 적응증이 허가되지 않은 허가 외 사용임. 안과 전문의 판단 또는 협진하에 시행하며, 반복·장기 처방 전 적응증과 부작용을 재평가
 {% endhint %}
 
-* 눈꺼풀 위생·온찜질·환경 교정에 반응하지 않는 중등도 이상 뒤눈꺼풀염(후안검염)·MGD·안구주사에서 doxycycline 또는 azithromycin을 안과 판단으로 고려 <mark style="color:$info;">\[Blepharitis PPP 2024]</mark>
+* 눈꺼풀 위생·온찜질·환경 교정에 반응하지 않는 중등도 이상 뒤눈꺼풀염(후안검염)·MGD·안구주사에서 doxycycline 또는 azithromycin을 안과 판단으로 고려 <mark style="color:$info;">\[Ophthalmology 2024a]</mark>
 * doxycycline의 저용량 장기 사용은 항균보다 항염·지질분해효소 억제 목적임
 * 용량·기간은 질환 중증도와 제형에 따라 개별화함
 * 격일 100 ㎎ 복용이 매일 저용량 복용과 동등하다는 근거는 충분하지 않음
@@ -228,7 +251,9 @@ MGD·안구주사·만성 눈꺼풀염에 대한 경구 tetracycline계·azithro
 
 ### <mark style="color:orange;">특정 감염의 전신 항생제</mark>
 
-<table><thead><tr><th width="160">질환</th><th>성인 치료 예</th><th>추가 조치</th></tr></thead><tbody><tr><td><strong>성인 클라미디아 결막염</strong></td><td>doxycycline 100 ㎎ bid ×7일<br>대체 : azithromycin 1 g PO 1회<br>임신부 : azithromycin 1 g PO 1회<br>✽azithromycin 1 g = 250 ㎎ 4정 또는 500 ㎎ 2정</td><td>생식기 감염 검사, 성 파트너 평가·치료 및 재감염 예방. 소아는 연령·체중별 지침 적용</td></tr><tr><td><strong>성인 임균 결막염</strong></td><td>ceftriaxone 1 g IM 1회<br>✽근주 시 제품 설명서의 조제법에 따라 1% lidocaine으로 용해할 수 있음. lidocaine 과민·금기를 확인하고, lidocaine으로 용해한 주사액은 정맥투여 금지</td><td>즉시 안과·감염 전문 평가, 검체 채취와 생리식염수 1회 세척 고려. 클라미디아가 배제되지 않으면 doxycycline 100 ㎎ bid ×7일 추가(임신부는 azithromycin 1 g 경구 1회)</td></tr><tr><td><strong>급성 누낭염</strong></td><td>경증 성인은 amoxicillin/clavulanate <a href="https://health.kr/drug/A11A1130A0289"><mark style="color:blue;">오구멘틴</mark></a> 등 지역 감수성에 맞는 전신 항생제; 용량과 대체약은 누낭염 챕터 참고 (☞ <a href="043_-dacryocystitis.md">누낭염</a>)</td><td>당일 안과 평가. 농양·전신 증상·안와 침범·면역저하 시 영상·배농·정주 항생제 판단</td></tr><tr><td><strong>눈꺼풀앞연조직염</strong></td><td>안와 침범을 배제한 경증 성인에서 amoxicillin/clavulanate 500/125 ㎎ tid <mark style="color:blue;">오구멘틴</mark> 등 경구요법</td><td>안구운동통·운동제한·안구돌출·복시·시력저하가 있으면 안와연조직염으로 응급 이송. 소아·중증은 별도 지침 적용</td></tr></tbody></table>
+<table><thead><tr><th width="160">질환</th><th>성인 치료 예</th><th>추가 조치</th></tr></thead><tbody><tr><td><strong>성인 클라미디아 결막염</strong></td><td>doxycycline 100 ㎎ bid ×7일<br>대체 : azithromycin 1 g PO 1회<br>임신부 : azithromycin 1 g PO 1회<br>✽azithromycin 1 g = 250 ㎎ 4정 또는 500 ㎎ 2정</td><td>생식기 감염 검사, 성 파트너 평가·치료 및 재감염 예방. 소아는 연령·체중별 지침 적용</td></tr><tr><td><strong>성인 임균 결막염</strong></td><td>ceftriaxone 1 g IM 1회¹⁾</td><td>즉시 안과·감염 전문 평가, 검체 채취와 생리식염수 1회 세척 고려. 클라미디아가 배제되지 않으면 doxycycline 100 ㎎ bid ×7일 추가(임신부는 azithromycin 1 g 경구 1회)</td></tr><tr><td><strong>급성 누낭염</strong></td><td>경증 성인은 amoxicillin/clavulanate <a href="https://health.kr/drug/A11A1130A0289"><mark style="color:blue;">오구멘틴</mark></a> 등 지역 감수성에 맞는 전신 항생제; 용량과 대체약은 누낭염 챕터 참고 (☞ <a href="043_-dacryocystitis.md">누낭염</a>)</td><td>당일 안과 평가. 농양·전신 증상·안와 침범·면역저하 시 영상·배농·정주 항생제 판단</td></tr><tr><td><strong>눈꺼풀앞연조직염</strong></td><td>안와 침범을 배제한 경증 성인에서 amoxicillin/clavulanate 500/125 ㎎ tid <mark style="color:blue;">오구멘틴</mark> 등 경구요법</td><td>안구운동통·운동제한·안구돌출·복시·시력저하가 있으면 안와연조직염으로 응급 이송. 소아·중증은 별도 지침 적용</td></tr></tbody></table>
+
+> ¹⁾_근주 시 제품 설명서의 조제법에 따라 1% lidocaine으로 용해할 수 있음. lidocaine 과민·금기를 확인하고, lidocaine으로 용해한 주사액은 정맥투여 금지_
 
 * 클라미디아·임균 결막염의 성인 전신 항생제 예는 해당 감염 지침을 참고 <mark style="color:$info;">\[CDC 2021]</mark>. 급성 누낭염·눈꺼풀앞연조직염은 별도 진료 지침과 지역 감수성에 따라 치료를 조정함
 
@@ -268,14 +293,121 @@ MGD·안구주사·만성 눈꺼풀염에 대한 경구 tetracycline계·azithro
 
 ### <mark style="color:orange;">녹내장 점안제: 다른 진료과에서 알아둘 사항</mark>
 
-<table><thead><tr><th width="129">계열</th><th width="222">대표 성분</th><th>주요 전신·국소 주의사항</th></tr></thead><tbody><tr><td><strong>Prostaglandin analogue</strong></td><td>latanoprost, travoprost, tafluprost, bimatoprost</td><td>결막충혈, 홍채·눈꺼풀 색소 증가, 속눈썹 변화. Prostaglandin-associated periorbitopathy(PAP : 위눈꺼풀고랑 깊어짐, 눈꺼풀처짐, 눈주위 지방 위축·안구함몰 등)가 생길 수 있으며 단안 치료 시 비대칭 가능</td></tr><tr><td><strong>EP2 작용제</strong></td><td>omidenepag isopropyl 0.002% <a href="https://health.kr/drug/2019120400005"><mark style="color:blue;">에이베리스</mark></a></td><td>결막충혈, 황반부종, 각막 두께 증가. 무수정체·인공수정체안 및 tafluprost(티몰롤 복합제 포함) 투여 중인 환자는 금기; 백내장 수술력이 있으면 처방 전 확인</td></tr><tr><td><strong>β차단제</strong></td><td>timolol <a href="https://health.kr/drug/A11AKKKKK0479"><mark style="color:blue;">리스몬티지</mark></a>, <a href="https://health.kr/drug/A11ABBBBB1637"><mark style="color:blue;">티모프틱</mark></a>, carteolol<br>betaxolol (β1 선택적)</td><td>서맥, 방실차단, 저혈압, 기관지경련, 저혈당 증상 은폐<br>금기(티모프틱 허가사항 기준; 제품별 확인) : 천식(병력 포함)·중증 COPD, 굴느린맥·굴기능부전·굴심방차단·2~3도 방실차단, 명백한 심부전·심인성 쇼크, 레이노증후군·말초혈관 순환장애, 치료되지 않은 크롬친화세포종<br>병용 확인 : 경구 β차단제 중복, 심박수를 낮추는 칼슘통로차단제·digoxin·항부정맥제, CYP2D6 억제제 - 서맥·방실전도장애·저혈압에 주의<br>복합제 : timolol은 prostaglandin 유사체·dorzolamide·brimonidine 등과의 복합 점안제에도 포함되므로 복합제 성분까지 확인<br>betaxolol은 기관지 영향이 적으나 천식에서 여전히 주의</td></tr><tr><td><strong>α2 작용제</strong></td><td>brimonidine</td><td>피로·졸림·저혈압, 알레르기 결막염. 2세 미만 금기(중추신경 억제·무호흡), MAO 억제제 병용 금기. 제품에 따라 노르아드레날린 전달에 영향을 주는 항우울제(삼환계·mianserin 등) 복용 환자도 금기이므로 제품별 허가사항 확인</td></tr><tr><td><strong>탄산탈수효소억제제</strong></td><td>dorzolamide, brinzolamide<br>경구 acetazolamide</td><td>점안제(dorzolamide·brinzolamide) : 국소 자극·쓴맛. 중증 신장애(CrCl ＜30 ㎖/min)·고염소혈증성 산증에 금기<br>경구 acetazolamide : 저나트륨혈증·저칼륨혈증, 고염소혈증성 산증, 무뇨, 중증 신장애, 간경변 등 중증 간장애, 부신기능부전에 금기. 만성 폐쇄각녹내장에는 장기 투여하지 않음. topiramate와 병용 금기. 이상감각·신결석에 주의<br>공통 : 설폰아마이드 과민 병력과 제품별 금기 확인</td></tr><tr><td><strong>Rho kinase 억제제</strong></td><td>netarsudil, ripasudil</td><td>결막충혈·각막 침착 등. 국내 허가·유통은 제품별 확인</td></tr></tbody></table>
+#### <mark style="color:$primary;">Prostaglandin analogue</mark>
+
+* 성분 : latanoprost, travoprost, tafluprost, bimatoprost
+* 결막충혈, 홍채·눈꺼풀 색소 증가, 속눈썹 변화
+* prostaglandin-associated periorbitopathy(PAP) : 위눈꺼풀고랑 깊어짐, 눈꺼풀처짐, 눈주위 지방 위축·안구함몰 등. 단안 치료 시 비대칭 가능
+
+#### <mark style="color:$primary;">EP2 작용제</mark>
+
+* 성분 : omidenepag isopropyl 0.002% [<mark style="color:blue;">에이베리스</mark>](https://health.kr/drug/2019120400005)
+* 결막충혈, 황반부종, 각막 두께 증가
+* 금기 : 무수정체·인공수정체안, tafluprost(티몰롤 복합제 포함) 투여 중인 환자
+  * 백내장 수술력이 있으면 처방 전 확인
+
+#### <mark style="color:$primary;">β차단제</mark>
+
+* 성분 : timolol [<mark style="color:blue;">리스몬티지</mark>](https://health.kr/drug/A11AKKKKK0479)·[<mark style="color:blue;">티모프틱</mark>](https://health.kr/drug/A11ABBBBB1637), carteolol, betaxolol(β1 선택적)
+* 전신 부작용 : 서맥, 방실차단, 저혈압, 기관지경련, 저혈당 증상 은폐
+* 금기(티모프틱 허가사항 기준; 제품별 확인)
+  * 천식(병력 포함)·중증 COPD
+  * 굴느린맥·굴기능부전·굴심방차단·2\~3도 방실차단, 명백한 심부전·심인성 쇼크
+  * 레이노증후군·말초혈관 순환장애, 치료되지 않은 크롬친화세포종
+* 병용 확인 : 경구 β차단제 중복, 심박수를 낮추는 칼슘통로차단제·digoxin·항부정맥제, CYP2D6 억제제 - 서맥·방실전도장애·저혈압에 주의
+* 복합제 : prostaglandin 유사체·dorzolamide·brimonidine 등과의 복합 점안제에도 timolol이 들어 있으므로 복합제 성분까지 확인
+* betaxolol은 기관지 영향이 적으나 천식에서 여전히 주의
+
+#### <mark style="color:$primary;">α2 작용제</mark>
+
+* 성분 : brimonidine
+* 피로·졸림·저혈압, 알레르기 결막염
+* 금기 : 2세 미만(중추신경 억제·무호흡), MAO 억제제 병용
+  * 제품에 따라 노르아드레날린 전달에 영향을 주는 항우울제(삼환계·mianserin 등) 복용 환자도 금기이므로 제품별 허가사항 확인
+
+#### <mark style="color:$primary;">탄산탈수효소억제제</mark>
+
+* 점안제(dorzolamide·brinzolamide)
+  * 국소 자극·쓴맛
+  * 금기 : 중증 신장애(CrCl ＜30 ㎖/min), 고염소혈증성 산증
+* 경구 acetazolamide
+  * 금기 : 저나트륨혈증·저칼륨혈증, 고염소혈증성 산증, 무뇨, 중증 신장애, 간경변 등 중증 간장애, 부신기능부전
+  * 만성 폐쇄각녹내장에는 장기 투여하지 않음
+  * topiramate와 병용 금기
+  * 이상감각·신결석에 주의
+* 공통 : 설폰아마이드 과민 병력과 제품별 금기 확인
+
+#### <mark style="color:$primary;">Rho kinase 억제제</mark>
+
+* 성분 : netarsudil, ripasudil
+* 결막충혈·각막 침착 등. 국내 허가·유통은 제품별 확인
 
 ## <mark style="color:green;">전신 약물의 안과 부작용</mark>
 
 * 다른 진료과에서 처방하는 전신 약물 중 시력 손실이나 급성 안과 응급을 일으킬 수 있는 약물은 처방 시점에 안과 선별검사·증상 교육 계획을 함께 세움
 * 새로 생긴 시력 저하·색각 이상·시야 결손이 있으면 원인 약물을 확인하고 당일 안과 평가
 
-<table data-search="false"><thead><tr><th width="140">약물</th><th width="237">안과 부작용</th><th>일차진료 조치</th></tr></thead><tbody><tr><td><strong>hydroxychloroquine</strong></td><td>망막병증(중심와주위·주변중심부)</td><td>실체중 기준 ≤5 ㎎/㎏/일(중증 비만에서는 400 ㎎/일 미만). 시작 후 이른 시기에 안저·OCT·광범위 안저자가형광(FAF) 기저검사. OCT·FAF 연례 선별은 위험인자가 없으면 첫 5년간 연기 가능; 신질환·tamoxifen 병용·고령 시작·고용량 등 위험인자는 조기 선별. 동아시아 환자에서는 주변중심부까지 확인 <mark style="color:$info;">[AAO 2025]</mark>. chloroquine은 용량 기준이 다르므로 별도 평가</td></tr><tr><td><strong>ethambutol</strong></td><td>시신경병증(중심암점, 적록색각 이상)</td><td>기저 시력·색각 확인, 복용 중 정기 확인. 신기능 저하 시 위험 증가. 이상 시 즉시 중단 후 안과 의뢰</td></tr><tr><td><strong>semaglutide 등</strong><br><strong>GLP-1 RA</strong></td><td>비동맥염성 전방 허혈성 시신경병증(NAION) 위험 증가 가능성(semaglutide는 EMA가 매우 드문 부작용으로 판단, 허가사항에 반영). semaglutide는 기존 당뇨망막병증의 일시적 악화 가능</td><td>공통 : 갑작스러운 시력 저하·급속한 악화 등 NAION 의심 시 즉시 안과 평가. 평가 중 투약 지속 여부는 처방의와 협의<br>semaglutide : NAION 확진 시 중단. 빠른 혈당 개선 시 망막병증이 일시적으로 악화될 수 있어 기존 당뇨망막병증은 추적 관찰<br>다른 GLP-1 RA : NAION 발생 시 유익성이 위해성보다 명확히 크지 않으면 투여 중단 고려</td></tr><tr><td><strong>topiramate</strong><br>(sulfamate 치환 단당류)</td><td>양안 급성 폐쇄각녹내장, 급성 근시(근시성 굴절 변화)</td><td>대개 투여 시작 후 1개월 내 발생. 안통·시력 저하 시 즉시 중단하고 응급 안과 의뢰</td></tr><tr><td><strong>항콜린제·TCA·</strong><br><strong>항히스타민제·</strong><br><strong>교감신경 작용제</strong></td><td>좁은 전방각 환자에서 폐쇄각녹내장 유발</td><td>좁은 전방각·폐쇄각녹내장 병력 확인. 개방각 녹내장을 이 약물군 전체의 공통 금기로 보지는 않지만, 제품별 허가 금기를 우선 적용. amitriptyline <a href="https://health.kr/drug/A11A0570A0148"><mark style="color:blue;">에트라빌</mark></a>은 녹내장 환자에 금기이며 폐쇄각으로 한정하지 않음(☞ <a href="../220_/001_-pain.md">통증</a>, <a href="../221_/027_-depression.md">우울증</a>). 다른 TCA·항콜린제도 각 제품의 허가사항 확인</td></tr><tr><td><strong>전신·흡입·비강 corticosteroid</strong></td><td>후낭하 백내장, 안압 상승, 중심장액맥락망막병증</td><td>장기 사용자는 정기 안압·수정체 검사. 새 시야 흐림·변시증 시 안과 의뢰</td></tr><tr><td><strong>tamsulosin 등 α1 차단제</strong></td><td>백내장 수술 중 홍채이완증후군(IFIS)</td><td>백내장 수술 전 안과에 복용 사실을 알리도록 교육. 중단해도 위험이 남으므로 수술 전 임의 중단은 권하지 않음</td></tr><tr><td><strong>amiodarone</strong></td><td>각막 소용돌이 침착(흔함, 대개 무증상), 드물게 시신경병증</td><td>시력 저하·시야 결손 시 안과 의뢰</td></tr><tr><td><strong>isotretinoin</strong></td><td>눈마름증·MGD, 야간 시력 저하</td><td>인공눈물 병용, 콘택트렌즈 불내성 설명. 야간 운전 주의</td></tr><tr><td><strong>bisphosphonate</strong></td><td>드물게 포도막염·공막염</td><td>투여 후 통증성 충혈·눈부심 시 당일 안과 평가</td></tr><tr><td><strong>PDE5 억제제</strong></td><td>일시적 색각 변화(청색시), 눈부심; NAION 연관성 보고</td><td>갑작스러운 시력 저하 시 중단하고 안과 평가</td></tr></tbody></table>
+#### <mark style="color:$primary;">Hydroxychloroquine</mark>
+
+* 안과 부작용 : 망막병증(중심와주위·주변중심부)
+* 용량 : 실체중 기준 ≤5 ㎎/㎏/일(중증 비만에서는 400 ㎎/일 미만) <mark style="color:$info;">\[AAO 2025]</mark>
+* 선별검사
+  * 시작 후 이른 시기에 안저·OCT·광범위 안저자가형광(FAF) 기저검사
+  * OCT·FAF 연례 선별은 위험인자가 없으면 첫 5년간 연기 가능
+  * 신질환·tamoxifen 병용·고령 시작·고용량 등 위험인자가 있으면 조기 선별
+  * 동아시아 환자에서는 주변중심부까지 확인
+* chloroquine은 용량 기준이 다르므로 별도 평가
+
+#### <mark style="color:$primary;">Ethambutol</mark>
+
+* 안과 부작용 : 시신경병증(중심암점, 적록색각 이상)
+* 일차진료 조치 : 기저 시력·색각 확인, 복용 중 정기 확인
+  * 신기능 저하 시 위험 증가
+  * 이상 시 즉시 중단 후 안과 의뢰
+
+#### <mark style="color:$primary;">Semaglutide 등 GLP-1 RA</mark>
+
+* 안과 부작용
+  * 비동맥염성 전방 허혈성 시신경병증(NAION) 위험 증가 가능성(semaglutide는 EMA가 매우 드문 부작용으로 판단, 허가사항에 반영)
+  * semaglutide는 기존 당뇨망막병증의 일시적 악화 가능
+* 일차진료 조치
+  * 공통 : 갑작스러운 시력 저하·급속한 악화 등 NAION 의심 시 즉시 안과 평가. 평가 중 투약 지속 여부는 처방의와 협의
+  * semaglutide : NAION 확진 시 중단. 빠른 혈당 개선 시 망막병증이 일시적으로 악화될 수 있어 기존 당뇨망막병증은 추적 관찰
+  * 다른 GLP-1 RA : NAION 발생 시 유익성이 위해성보다 명확히 크지 않으면 투여 중단 고려
+
+#### <mark style="color:$primary;">Topiramate (sulfamate 치환 단당류)</mark>
+
+* 안과 부작용 : 양안 급성 폐쇄각녹내장, 급성 근시(근시성 굴절 변화). 대개 투여 시작 후 1개월 내 발생
+* 일차진료 조치 : 안통·시력 저하 시 즉시 중단하고 응급 안과 의뢰
+
+#### <mark style="color:$primary;">항콜린제·TCA·항히스타민제·교감신경 작용제</mark>
+
+* 안과 부작용 : 좁은 전방각 환자에서 폐쇄각녹내장 유발
+* 일차진료 조치 : 좁은 전방각·폐쇄각녹내장 병력 확인
+  * 개방각 녹내장을 이 약물군 전체의 공통 금기로 보지는 않지만, 제품별 허가 금기를 우선 적용
+  * amitriptyline [<mark style="color:blue;">에트라빌</mark>](https://health.kr/drug/A11A0570A0148)은 녹내장 환자에 금기이며 폐쇄각으로 한정하지 않음 (☞ [통증](../220_/001_-pain.md), [우울증](../221_/027_-depression.md))
+  * 다른 TCA·항콜린제도 각 제품의 허가사항 확인
+
+#### <mark style="color:$primary;">전신·흡입·비강 corticosteroid</mark>
+
+* 안과 부작용 : 후낭하 백내장, 안압 상승, 중심장액맥락망막병증
+* 일차진료 조치 : 장기 사용자는 정기 안압·수정체 검사. 새 시야 흐림·변시증 시 안과 의뢰
+
+#### <mark style="color:$primary;">Tamsulosin 등 α1 차단제</mark>
+
+* 안과 부작용 : 백내장 수술 중 홍채이완증후군(IFIS)
+* 일차진료 조치 : 백내장 수술 전 안과에 복용 사실을 알리도록 교육. 중단해도 위험이 남으므로 수술 전 임의 중단은 권하지 않음
+
+#### <mark style="color:$primary;">그 밖의 약물</mark>
+
+* amiodarone : 각막 소용돌이 침착(흔함, 대개 무증상), 드물게 시신경병증
+  * 시력 저하·시야 결손 시 안과 의뢰
+* isotretinoin : 눈마름증·MGD, 야간 시력 저하
+  * 인공눈물 병용, 콘택트렌즈 불내성 설명, 야간 운전 주의
+* bisphosphonate : 드물게 포도막염·공막염
+  * 투여 후 통증성 충혈·눈부심 시 당일 안과 평가
+* PDE5 억제제 : 일시적 색각 변화(청색시), 눈부심; NAION 연관성 보고
+  * 갑작스러운 시력 저하 시 중단하고 안과 평가
 
 ***
 
@@ -335,14 +467,14 @@ MGD·안구주사·만성 눈꺼풀염에 대한 경구 tetracycline계·azithro
 ### <mark style="color:orange;">임상 근거</mark>
 
 * \[Ann Emerg Med 2024] [Green SM, et al. Use of Topical Anesthetics in the Management of Patients With Simple Corneal Abrasions: Consensus Guidelines From the American College of Emergency Physicians. Ann Emerg Med. 2024;83(5):477-489.](https://doi.org/10.1016/j.annemergmed.2024.01.004) - 엄격히 선별된 성인의 단순 각막찰과상에서 국소 마취제의 24시간 제한 공급에 관한 ACEP 합의 권고
-* \[Ophthalmology 2024] [Cheung AY, et al. Conjunctivitis Preferred Practice Pattern. Ophthalmology. 2024;131(4):P134-P204.](https://www.aaojournal.org/article/S0161-6420\(24\)00009-5/fulltext) - 결막염의 진단·항생제 및 스테로이드 사용 원칙
+* \[Ophthalmology 2024a] [Lin A, et al. Blepharitis Preferred Practice Pattern®. Ophthalmology. 2024;131(4):P50-P86.](https://www.aaojournal.org/article/S0161-6420\(24\)00008-3/fulltext) - 눈꺼풀염·MGD 치료 및 전신 약제의 선택적 사용 (AAO 2023년 발표, 2024년 게재)
+* \[Ophthalmology 2024b] [Cheung AY, et al. Conjunctivitis Preferred Practice Pattern. Ophthalmology. 2024;131(4):P134-P204.](https://www.aaojournal.org/article/S0161-6420\(24\)00009-5/fulltext) - 결막염의 진단·항생제 및 스테로이드 사용 원칙
 * \[Am J Ophthalmol 2025] [Jones L, et al. TFOS DEWS III: Management and Therapy. Am J Ophthalmol. 2025;279:289-386.](https://doi.org/10.1016/j.ajo.2025.05.039) - 원인 기전에 따른 눈마름증·MGD 치료
 * \[AAO 2014] [White ML, Chodosh J. Herpes Simplex Virus Keratitis: A Treatment Guideline. American Academy of Ophthalmology. 2014.](https://www.aao.org/education/clinical-statement/herpes-simplex-virus-keratitis-treatment-guideline) - HSV 각막염의 치료·재발 예방; 용량은 [Appendix VI](https://www.aao.org/asset.axd?id=36d44a57-18f4-4017-8ca9-f5fa6e3369fb) 참조; 국내 경구제 허가와 구분
 * \[CDC 2021] [Workowski KA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep. 2021;70(4):1-187.](https://www.cdc.gov/mmwr/volumes/70/rr/rr7004a1.htm) - 임균·클라미디아 결막염과 신생아 감염의 전신 치료
 * \[AAO 2025] [Marmor MF, et al. Special AAO Report: Recommendations on Screening for Hydroxychloroquine Retinopathy (2025 Revision). Ophthalmology. 2026;133:439-450.](https://doi.org/10.1016/j.ophtha.2025.11.001) - hydroxychloroquine 용량과 망막병증 선별검사
 * \[NEJM 2018] [Dry Eye Assessment and Management Study Research Group. n-3 Fatty Acid Supplementation for the Treatment of Dry Eye Disease. N Engl J Med. 2018;378:1681-1690.](https://doi.org/10.1056/NEJMoa1709691) - DREAM trial; 오메가-3 보충의 효과 평가
 * \[JAMA Ophthalmol 2024] [Eom Y, et al. Re-Esterified Triglyceride ω-3 Fatty Acids in Dry Eye Disease With Meibomian Gland Dysfunction: A Randomized Clinical Trial. JAMA Ophthalmol. 2024;142(7):617-624.](https://doi.org/10.1001/jamaophthalmol.2024.1482) - 국내 다기관 무작위시험; 오메가-3 보충의 효과 평가
-* \[Blepharitis PPP 2024] [Lin A, et al. Blepharitis Preferred Practice Pattern®. Ophthalmology. 2024;131(4):P50-P86.](https://www.aaojournal.org/article/S0161-6420\(24\)00008-3/fulltext) - 눈꺼풀염·MGD 치료 및 전신 약제의 선택적 사용 (AAO 2023년 발표, 2024년 게재)
 
 ### <mark style="color:orange;">허가·급여 및 안전성 확인 자료</mark>
 
