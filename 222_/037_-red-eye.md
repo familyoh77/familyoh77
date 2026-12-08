@@ -6,6 +6,12 @@
 * 결막염·눈마름증(안구건조증)처럼 흔하고 양성인 원인이 많지만, 각막염·급성 전방포도막염·공막염·급성 폐쇄각발작·안내염·안와연조직염처럼 시력 또는 생명을 위협하는 질환의 초기 소견일 수 있음
 * 질병명 결정에 앞서 시력 저하, 중등도 이상의 통증, 눈부심, 각막 침범, 동공 이상, 외상·화학물질 노출, 콘택트렌즈 착용, 최근 안과수술·유리체강내 주사 여부를 우선 확인
 
+#### <mark style="color:$primary;">안구의 구조</mark>
+
+<figure><img src="../.gitbook/assets/눈구조.png" alt="" width="563"><figcaption></figcaption></figure>
+
+<p align="center"><strong>안구의 단면 구조</strong><br><em><mark style="color:$info;">원도: Sathiyam2k; 벡터화·수정: ZStardust, Wikimedia Commons. Public domain.</mark></em> <br><em><mark style="color:$info;">한글 표기·편집: 저자</mark></em></p>
+
 ## <mark style="color:green;">원인</mark>
 
 * 흔한 원인 : 결막염, 눈마름증, 눈꺼풀염(안검염), 각막찰과상, 결막하출혈, 이물

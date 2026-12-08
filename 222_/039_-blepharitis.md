@@ -1,4 +1,4 @@
-# 눈꺼풀염 (안검염) Blepharitis
+# 안검염 Blepharitis
 
 ## <mark style="color:green;">일반 사항</mark>
 
@@ -24,17 +24,17 @@
 
 ## <mark style="color:green;">종류</mark>
 
-#### <mark style="color:$primary;">지루성 <mark style="background-color:red;">눈꺼풀염</mark> (Seborrheic blepharitis)</mark>
+#### <mark style="color:$primary;">지루성</mark> <mark style="color:$primary;"></mark><mark style="background-color:red;"><mark style="color:$primary;">눈꺼풀염<mark style="color:$primary;"></mark> <mark style="color:$primary;"></mark><mark style="color:$primary;">(Seborrheic blepharitis)</mark>
 
 * 속눈썹 모낭에 개구하는 피지샘(Zeis샘)의 과다 분비 및 지루피부염과 연관된 앞쪽 눈꺼풀 염증
 * 증상 : 눈꺼풀 홍반, 기름진 딱지, 기름진 모습; 속눈썹 뿌리에 oily scales
 
-#### <mark style="color:$primary;">접촉피부염성 <mark style="background-color:red;">눈꺼풀염</mark> (Contact dermatitis/Eczematoid blepharitis)</mark>
+#### <mark style="color:$primary;">접촉피부염성</mark> <mark style="color:$primary;"></mark><mark style="background-color:red;"><mark style="color:$primary;">눈꺼풀염<mark style="color:$primary;"></mark> <mark style="color:$primary;"></mark><mark style="color:$primary;">(Contact dermatitis/Eczematoid blepharitis)</mark>
 
 * 원인 : 안약(보존제 포함), 화장품, 세안제, 속눈썹 접착제 등에 대한 자극 또는 알레르기 반응
 * 심한 가려움과 눈꺼풀 피부의 홍반·부종·인설이 특징적이며, 2차 감염은 일부에서 동반
 
-#### <mark style="color:$primary;">포도알균성 <mark style="background-color:red;">눈꺼풀염</mark> (Staphylococcal blepharitis)</mark>
+#### <mark style="color:$primary;">포도알균성</mark> <mark style="color:$primary;"></mark><mark style="background-color:red;"><mark style="color:$primary;">눈꺼풀염<mark style="color:$primary;"></mark> <mark style="color:$primary;"></mark><mark style="color:$primary;">(Staphylococcal blepharitis)</mark>
 
 * 눈꺼풀 가장자리의 포도알균 집락 증가와 그 독소·항원에 대한 과민반응이 관여
 * 증상 : 아침에 심한 속눈썹 주위 딱지, 홍반, 궤양
@@ -51,9 +51,9 @@
     * 압출되지 않거나 강한 압력이 필요할수록 기능 저하가 심함
 * MGD는 증발성 눈마름증의 주요 원인 (☞ [눈마름증](042_-dry-eye.md))
 
-#### <mark style="color:$primary;">모낭충 <mark style="background-color:red;">눈꺼풀염</mark> (Demodex blepharitis)</mark>
+#### <mark style="color:$primary;">모낭충</mark> <mark style="color:$primary;"></mark><mark style="background-color:red;"><mark style="color:$primary;">눈꺼풀염<mark style="color:$primary;"></mark> <mark style="color:$primary;"></mark><mark style="color:$primary;">(Demodex blepharitis)</mark>
 
-* _D. folliculorum_은 주로 속눈썹 모낭, _D. brevis_는 피지샘·meibomian gland와 관련
+* \_D. folliculorum\_은 주로 속눈썹 모낭, \_D. brevis\_는 피지샘·meibomian gland와 관련
 * 속눈썹 뿌리의 collarette(cylindrical dandruff)는 Demodex <mark style="background-color:red;">눈꺼풀염</mark>의 pathognomonic 임상 소견; 일반적인 scurf·crust와 구분
 * 만성 <mark style="background-color:red;">눈꺼풀염</mark> 환자에서 높은 빈도로 발견되며, 고령에서 유병률 증가
 
@@ -73,25 +73,25 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 갑작스러운 뚜렷한 시력상실  `각막궤양`  `포도막염`
-* 빠르게 진행하는 각막 침윤·혼탁, 각막궤양·융해·천공 의심 또는 전방축농  `세균성 각막염`  `각막궤양`
-* 안구돌출, 안구운동 통증·제한, 복시 또는 시력 저하(발열이나 눈꺼풀 발적·부종의 진행 속도와 무관)  `안와연조직염`
+* 갑작스러운 뚜렷한 시력상실 `각막궤양` `포도막염`
+* 빠르게 진행하는 각막 침윤·혼탁, 각막궤양·융해·천공 의심 또는 전방축농 `세균성 각막염` `각막궤양`
+* 안구돌출, 안구운동 통증·제한, 복시 또는 시력 저하(발열이나 눈꺼풀 발적·부종의 진행 속도와 무관) `안와연조직염`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* 눈꺼풀·이마 피부 수포와 안구 충혈 동반(코끝 수포 포함)  `대상포진 눈병증`  `단순포진 눈꺼풀결막염`
-* 빠르게 번지는 눈꺼풀 발적·부종·압통(안구운동·시력 정상)  `눈꺼풀앞연조직염`
-* 깜빡여도 회복되지 않는 시력 저하, 안구통·<mark style="background-color:red;">눈부심</mark>  `각막염`  `포도막염`
-* 국소 각막 침윤 또는 fluorescein 염색상 뚜렷한 상피 결손  `세균성 각막염`
-* 콘택트렌즈 착용자의 눈 통증·충혈·<mark style="background-color:red;">눈부심</mark>  `콘택트렌즈 관련 각막염`
-* 소아에서 <mark style="background-color:red;">눈부심</mark>·충혈·각막 이상이 동반된 <mark style="background-color:red;">눈꺼풀염</mark>  `눈꺼풀각결막염`
+* 눈꺼풀·이마 피부 수포와 안구 충혈 동반(코끝 수포 포함) `대상포진 눈병증` `단순포진 눈꺼풀결막염`
+* 빠르게 번지는 눈꺼풀 발적·부종·압통(안구운동·시력 정상) `눈꺼풀앞연조직염`
+* 깜빡여도 회복되지 않는 시력 저하, 안구통·<mark style="background-color:red;">눈부심</mark> `각막염` `포도막염`
+* 국소 각막 침윤 또는 fluorescein 염색상 뚜렷한 상피 결손 `세균성 각막염`
+* 콘택트렌즈 착용자의 눈 통증·충혈·<mark style="background-color:red;">눈부심</mark> `콘택트렌즈 관련 각막염`
+* 소아에서 <mark style="background-color:red;">눈부심</mark>·충혈·각막 이상이 동반된 <mark style="background-color:red;">눈꺼풀염</mark> `눈꺼풀각결막염`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 편측·비대칭 병변의 궤양·출혈, 국소 속눈썹 탈락, 같은 부위 반복 콩다래끼(산립종)  `피지선암`  `기저세포암`
-* 결막 유착·결막원개 단축 등 진행성 결막 반흔  `안구 점막유사천포창`
-* 2\~4주간 적절한 위생 관리에도 호전 없거나 반복 재발  `Demodex 눈꺼풀염`  `접촉피부염성 눈꺼풀염`
-* 아침 자극·분비물 + 쉽게 뒤집히는 위눈꺼풀 + 코골이·주간졸림  `Floppy eyelid syndrome`  `OSA`
+* 편측·비대칭 병변의 궤양·출혈, 국소 속눈썹 탈락, 같은 부위 반복 콩다래끼(산립종) `피지선암` `기저세포암`
+* 결막 유착·결막원개 단축 등 진행성 결막 반흔 `안구 점막유사천포창`
+* 2\~4주간 적절한 위생 관리에도 호전 없거나 반복 재발 `Demodex 눈꺼풀염` `접촉피부염성 눈꺼풀염`
+* 아침 자극·분비물 + 쉽게 뒤집히는 위눈꺼풀 + 코골이·주간졸림 `Floppy eyelid syndrome` `OSA`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -115,7 +115,7 @@
 
 ### <mark style="color:orange;">Quick Decision Tips</mark>
 
-<table data-search="false"><thead><tr><th width="307">핵심 질문</th><th>YES →</th></tr></thead><tbody><tr><td>양측성 + 만성 경과 + 아침 악화?</td><td><strong><mark style="background-color:red;">눈꺼풀염</mark> 시사</strong> → 눈꺼풀 가장자리와 meibomian gland 평가</td></tr><tr><td>눈꺼풀 가장자리에 딱지·비늘이 있는가?</td><td><strong><mark style="background-color:red;">앞눈꺼풀염</mark> 시사</strong> → scurf·crust·collarette 형태로 원인 감별</td></tr><tr><td>기름진 딱지 + 지루피부염(비듬) 동반?</td><td><strong>Seborrheic blepharitis</strong> → 눈꺼풀 및 동반 피부질환 관리</td></tr><tr><td>아침 딱지 심함 + 눈꺼풀 가장자리 궤양·속눈썹 탈락?</td><td><strong>Staphylococcal blepharitis</strong> → 눈꺼풀 세척 ± 국소 항생제 고려</td></tr><tr><td>반복 콩다래끼 또는 다래끼 + Rosacea·여드름 동반?</td><td><strong>MGD/ocular rosacea</strong> 우선 의심 → 온찜질·마사지; 지속·중증이면 추가 치료</td></tr><tr><td>속눈썹 뿌리에 collarette?</td><td><strong>Demodex blepharitis</strong> → 안과 의뢰하여 구충 치료 검토</td></tr><tr><td>한쪽 병변이 지속·재발하거나 속눈썹 탈락·궤양·출혈?</td><td><strong>종양성 병변 배제</strong> → 조기 안과 의뢰</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="307">핵심 질문</th><th>YES →</th></tr></thead><tbody><tr><td>양측성 + 만성 경과 + 아침 악화?</td><td><mark style="background-color:red;"><strong>눈꺼풀염</strong></mark><strong> 시사</strong> → 눈꺼풀 가장자리와 meibomian gland 평가</td></tr><tr><td>눈꺼풀 가장자리에 딱지·비늘이 있는가?</td><td><mark style="background-color:red;"><strong>앞눈꺼풀염</strong></mark><strong> 시사</strong> → scurf·crust·collarette 형태로 원인 감별</td></tr><tr><td>기름진 딱지 + 지루피부염(비듬) 동반?</td><td><strong>Seborrheic blepharitis</strong> → 눈꺼풀 및 동반 피부질환 관리</td></tr><tr><td>아침 딱지 심함 + 눈꺼풀 가장자리 궤양·속눈썹 탈락?</td><td><strong>Staphylococcal blepharitis</strong> → 눈꺼풀 세척 ± 국소 항생제 고려</td></tr><tr><td>반복 콩다래끼 또는 다래끼 + Rosacea·여드름 동반?</td><td><strong>MGD/ocular rosacea</strong> 우선 의심 → 온찜질·마사지; 지속·중증이면 추가 치료</td></tr><tr><td>속눈썹 뿌리에 collarette?</td><td><strong>Demodex blepharitis</strong> → 안과 의뢰하여 구충 치료 검토</td></tr><tr><td>한쪽 병변이 지속·재발하거나 속눈썹 탈락·궤양·출혈?</td><td><strong>종양성 병변 배제</strong> → 조기 안과 의뢰</td></tr></tbody></table>
 
 ***
 
@@ -154,7 +154,7 @@ flowchart TD
 
 > _위생 관리는 2\~4주 후 평가하며, 약물 치료의 재평가 시점과 투여기간은 해당 약제 항목을 따름_
 
-<p align="center"><strong><mark style="background-color:red;">눈꺼풀염</mark> 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ophthalmology 2024a)</mark></em></p>
+<p align="center"><mark style="background-color:red;"><strong>눈꺼풀염</strong></mark><strong> 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ophthalmology 2024a)</mark></em></p>
 
 ***
 
@@ -168,7 +168,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">원인별 치료</mark>
 
-<table><thead><tr><th width="180">유형</th><th>초기 치료 및 추가 조치</th></tr></thead><tbody><tr><td><strong>포도알균성 <mark style="background-color:red;">앞눈꺼풀염</mark></strong></td><td>눈꺼풀 세척; 중등도 이상 또는 위생 관리에 반응하지 않으면 국소 항생제 고려. 각막 침범 의심 시 당일 안과 의뢰</td></tr><tr><td><strong>지루성 <mark style="background-color:red;">눈꺼풀염</mark></strong></td><td>눈꺼풀 세척과 함께 두피·눈썹·안면의 지루피부염 치료</td></tr><tr><td><strong>접촉피부염성 <mark style="background-color:red;">눈꺼풀염</mark></strong></td><td>의심되는 안약·보존제·화장품·세안제·속눈썹 접착제 중단; 지속·중증이면 피부과 patch test 또는 안과·피부과 의뢰</td></tr><tr><td><strong>MGD/ocular rosacea</strong></td><td>온찜질·마사지, 동반 눈마름증 치료; 지속되는 중등도~중증에서는 경구 doxycycline 또는 azithromycin 고려. 난치성은 안과에서 IPL·thermal pulsation 등 선택</td></tr><tr><td><strong>Demodex <mark style="background-color:red;">눈꺼풀염</mark></strong></td><td>collarette 확인 후 구충 표적치료가 원칙이나, lotilaner 0.25% 점안액의 국내 허가·유통은 확인되지 않아 안과 의뢰 후 대체치료를 검토</td></tr><tr><td><strong>염증이 심한 불응형</strong></td><td>진단을 재평가하고 안과 의뢰; 각막 침범·헤르페스 등 금기 질환을 배제한 뒤 필요한 경우 국소 스테로이드·항생제/스테로이드 복합제는 최단기간 사용하고, 동반 건성각결막염 등에는 면역조절 점안제를 개별적으로 고려</td></tr></tbody></table>
+<table><thead><tr><th width="180">유형</th><th>초기 치료 및 추가 조치</th></tr></thead><tbody><tr><td><strong>포도알균성 </strong><mark style="background-color:red;"><strong>앞눈꺼풀염</strong></mark></td><td>눈꺼풀 세척; 중등도 이상 또는 위생 관리에 반응하지 않으면 국소 항생제 고려. 각막 침범 의심 시 당일 안과 의뢰</td></tr><tr><td><strong>지루성 </strong><mark style="background-color:red;"><strong>눈꺼풀염</strong></mark></td><td>눈꺼풀 세척과 함께 두피·눈썹·안면의 지루피부염 치료</td></tr><tr><td><strong>접촉피부염성 </strong><mark style="background-color:red;"><strong>눈꺼풀염</strong></mark></td><td>의심되는 안약·보존제·화장품·세안제·속눈썹 접착제 중단; 지속·중증이면 피부과 patch test 또는 안과·피부과 의뢰</td></tr><tr><td><strong>MGD/ocular rosacea</strong></td><td>온찜질·마사지, 동반 눈마름증 치료; 지속되는 중등도~중증에서는 경구 doxycycline 또는 azithromycin 고려. 난치성은 안과에서 IPL·thermal pulsation 등 선택</td></tr><tr><td><strong>Demodex </strong><mark style="background-color:red;"><strong>눈꺼풀염</strong></mark></td><td>collarette 확인 후 구충 표적치료가 원칙이나, lotilaner 0.25% 점안액의 국내 허가·유통은 확인되지 않아 안과 의뢰 후 대체치료를 검토</td></tr><tr><td><strong>염증이 심한 불응형</strong></td><td>진단을 재평가하고 안과 의뢰; 각막 침범·헤르페스 등 금기 질환을 배제한 뒤 필요한 경우 국소 스테로이드·항생제/스테로이드 복합제는 최단기간 사용하고, 동반 건성각결막염 등에는 면역조절 점안제를 개별적으로 고려</td></tr></tbody></table>
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
@@ -194,15 +194,15 @@ flowchart TD
 
 * 대상 : 위생 관리에 반응하지 않거나 중등도 이상의 포도알균성 <mark style="background-color:red;">앞눈꺼풀염</mark>; 약제별 허가 용법을 확인하고 1\~2주 후 재평가 (☞ [안과계 약제](037_1-ophthalmic-med.md))
   * 해외 지침에서의 erythromycin·bacitracin 안연고, topical azithromycin은 국내 유통 제품이 없거나 제한적 (✽ 피부용 bacitracin 연고를 눈에 사용하지 않음)
-* ofloxacin 0.3% 점안액 : 1회 1방울 1일 3회 점안 <mark style="color:blue;">[푸가신](https://health.kr/drug/A11A0030A0412)</mark>; 허가 적응증에 <mark style="background-color:red;">눈꺼풀염</mark> 포함
-* ofloxacin 0.3% 안연고 <mark style="color:blue;">[퀴노비드안연고](https://www.health.kr/drug/A11A3780A0257)</mark> : 허가 적응증에 <mark style="background-color:red;">눈꺼풀염</mark> 포함; 허가 용법은 1일 3회 점안(도포)
+* ofloxacin 0.3% 점안액 : 1회 1방울 1일 3회 점안 [<mark style="color:blue;">푸가신</mark>](https://health.kr/drug/A11A0030A0412); 허가 적응증에 <mark style="background-color:red;">눈꺼풀염</mark> 포함
+* ofloxacin 0.3% 안연고 [<mark style="color:blue;">퀴노비드안연고</mark>](https://www.health.kr/drug/A11A3780A0257) : 허가 적응증에 <mark style="background-color:red;">눈꺼풀염</mark> 포함; 허가 용법은 1일 3회 점안(도포)
   * <mark style="background-color:red;">앞눈꺼풀염</mark>에서는 눈꺼풀을 세척한 뒤 눈꺼풀 가장자리에 소량 도포하는 방법을 고려<mark style="background-color:red;">(임상 사용 부위를 설명한 것으로, 허가 용법 문구와 구분함)</mark>
 * <mark style="background-color:red;">두 제형 공통</mark>
-  * <mark style="background-color:red;">환자가 사용하기 편한 제형 하나를 선택하고, 단순 <mark style="background-color:red;">눈꺼풀염</mark>에서 동일 성분의 두 제형을 일상적으로 병용하지 않음</mark>
+  * <mark style="background-color:red;">환자가 사용하기 편한 제형 하나를 선택하고, 단순 눈꺼풀염에서 동일 성분의 두 제형을 일상적으로 병용하지 않음</mark>
   * <mark style="background-color:red;">fluoroquinolone 내성 증가를 고려해 단기간 사용하고 반복·장기 사용을 피함</mark>
   * <mark style="background-color:red;">1세 미만 영아에 대한 안전성·유효성은 확립되어 있지 않음</mark>
 * 국소 각막 침윤·상피 결손은 당일 안과 의뢰, 빠르게 진행하는 침윤·궤양·전방축농은 즉시 의뢰 (✽ 단순 <mark style="background-color:red;">눈꺼풀염</mark> 처방으로 경험적 치료를 하지 않음)
-* 복합제 : polymyxin-B/neomycin + dexamethasone 안연고 <mark style="color:blue;">[포러스안연고](https://www.health.kr/drug/2016110200015)</mark>
+* 복합제 : polymyxin-B/neomycin + dexamethasone 안연고 [<mark style="color:blue;">포러스안연고</mark>](https://www.health.kr/drug/2016110200015)
   * 허가 용법 : 결막낭 내 소량을 1일 3\~4회 도포. <mark style="background-color:red;">앞눈꺼풀염</mark>의 눈꺼풀 가장자리 직접 도포는 이 제품의 허가 용법과 구분함
   * 스테로이드 복합제이므로 1차 선택으로 사용하지 않음. 위생 관리·항생제 치료에도 염증이 지속되면 진단을 재평가하고 안과 평가 후 필요한 경우 사용
   * 단순포진성 각막염, 진균·마이코박테리아 안감염, 각막 손상·궤양, 본인 또는 가족의 녹내장 병력, 신생아 및 성분 과민증은 포러스안연고의 금기
@@ -215,10 +215,10 @@ flowchart TD
 * 대상 : 온찜질·눈꺼풀 위생 등 보존적 치료에도 지속되는 중등도\~중증 MGD 또는 ocular rosacea
   * 단순 포도알균성 <mark style="background-color:red;">앞눈꺼풀염</mark>에는 일상적으로 사용하지 않음
 * 다음 경구 항생제(doxycycline·minocycline·azithromycin)의 <mark style="background-color:red;">눈꺼풀염</mark>/MGD 치료는 허가 외 사용임
-* doxycycline 50\~100 ㎎/d <mark style="color:blue;">[모노신](https://www.health.kr/drug/A11A1590B0042)</mark> : 용량·기간의 표준화가 부족함
+* doxycycline 50\~100 ㎎/d [<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042) : 용량·기간의 표준화가 부족함
   * 환자별로 용량을 선택하고 4\~6주 후 반응을 평가하여 감량·중단 여부 결정; 50 ㎎/일을 선택할 때에는 100 ㎎ 정제의 분할 적합성 또는 적절한 대체 제형을 확인
-* minocycline <mark style="color:blue;">[미노씬](https://www.health.kr/drug/A11AOOOOO7422)</mark> : 대체제로 고려할 수 있으나 어지럼증·색소침착 및 드문 자가면역 이상에 유의
-* azithromycin 1 g(250 ㎎ 4정) 주 1회 ×3주 <mark style="color:blue;">[지스로맥스](https://www.health.kr/drug/A11AGGGGA5794)</mark> : 중등도\~중증 MGD에서 doxycycline 200 ㎎/d ×6주와 동등한 효과를 보였고 위장관 부작용은 더 적었음(4.4% vs 15.9%) <mark style="color:$info;">\[JAMA Ophthalmol 2023]</mark>
+* minocycline [<mark style="color:blue;">미노씬</mark>](https://www.health.kr/drug/A11AOOOOO7422) : 대체제로 고려할 수 있으나 어지럼증·색소침착 및 드문 자가면역 이상에 유의
+* azithromycin 1 g(250 ㎎ 4정) 주 1회 ×3주 [<mark style="color:blue;">지스로맥스</mark>](https://www.health.kr/drug/A11AGGGGA5794) : 중등도\~중증 MGD에서 doxycycline 200 ㎎/d ×6주와 동등한 효과를 보였고 위장관 부작용은 더 적었음(4.4% vs 15.9%) <mark style="color:$info;">\[JAMA Ophthalmol 2023]</mark>
   * 위약군이 없는 동등성 시험으로, 이 시험만으로는 두 치료 각각의 보존적 치료 대비 우월성을 판단할 수 없음
   * 심혈관 질환자에서 부정맥 위험이 있으므로 QT 연장·병용약물 확인 <mark style="color:$info;">\[Ophthalmology 2024a]</mark>
 * 경구 항생제 공통 주의
@@ -230,19 +230,19 @@ flowchart TD
 ### <mark style="color:orange;">국소 항염증제</mark>
 
 * 대상 : 위생 관리와 원인별 치료에도 호전되지 않는 중증 염증 또는 동반 안구 표면 염증; 안과 평가 후 사용
-* 스테로이드 : loteprednol <mark style="color:blue;">[로테프로](https://www.health.kr/drug/2020032300023)</mark>(<mark style="background-color:red;">눈꺼풀염</mark>에 대한 허가 외 사용); HSV·진균·세균성 각막염 등을 배제하고 최저 유효역가·최단기간 사용 (☞ [안과계 약제](037_1-ophthalmic-med.md))
+* 스테로이드 : loteprednol [<mark style="color:blue;">로테프로</mark>](https://www.health.kr/drug/2020032300023)(<mark style="background-color:red;">눈꺼풀염</mark>에 대한 허가 외 사용); HSV·진균·세균성 각막염 등을 배제하고 최저 유효역가·최단기간 사용 (☞ [안과계 약제](037_1-ophthalmic-med.md))
   * 10일 이상 사용 시 안압을 확인하고, 반복 처방 시 수정체·각막 상태도 재평가
-  * fluorometholone(<mark style="color:blue;">[오큐메토론](https://www.health.kr/drug/A11ABBBBB0296)</mark>)은 품목허가사항에 만성 <mark style="background-color:red;">눈꺼풀염</mark>이 금기로 명시되어 있어 이 챕터의 치료 선택지에서 제외
-* calcineurin inhibitor : cyclosporine <mark style="color:blue;">[레스타시스](https://www.health.kr/drug/A11AOOOOO9647)</mark>; 동반 건성각결막염·안구 표면 염증에서 고려하며, <mark style="background-color:red;">눈꺼풀염</mark>/MGD 자체에 대한 적응증은 아님
+  * fluorometholone([<mark style="color:blue;">오큐메토론</mark>](https://www.health.kr/drug/A11ABBBBB0296))은 품목허가사항에 만성 <mark style="background-color:red;">눈꺼풀염</mark>이 금기로 명시되어 있어 이 챕터의 치료 선택지에서 제외
+* calcineurin inhibitor : cyclosporine [<mark style="color:blue;">레스타시스</mark>](https://www.health.kr/drug/A11AOOOOO9647); 동반 건성각결막염·안구 표면 염증에서 고려하며, <mark style="background-color:red;">눈꺼풀염</mark>/MGD 자체에 대한 적응증은 아님
   * [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20170701\&sno=1\&mtgMtrRegSno=0009)은 건성각결막염 관련하여 인정
 * 항생제/스테로이드 복합제는 진단을 재평가하고 각막 침범·헤르페스 등 금기 질환을 배제한 뒤, 감염과 염증을 함께 치료할 필요가 있는 선별 환자에게 안과 평가 후 단기간 사용
 
 ### <mark style="color:orange;">인공 눈물</mark>
 
-* 대상 : 눈마름증 동반 시; 증발성 눈마름증에서는 지질 성분을 포함한 제제를 고려할 수 있으나 국내 유통 제품은 제한적임 <mark style="background-color:red;">(☞ [안과계 약제](037_1-ophthalmic-med.md), [눈마름증](042_-dry-eye.md))</mark>
-* carbomer 제제 <mark style="color:blue;">[리포직](https://www.health.kr/drug/A11AOOOOO3874)</mark> : carbomer 기반 점안겔로 안구 표면 체류시간을 연장하며, 첨가제로 중쇄트리글리세라이드를 함유한 지질 함유 인공눈물
+* 대상 : 눈마름증 동반 시; 증발성 눈마름증에서는 지질 성분을 포함한 제제를 고려할 수 있으나 국내 유통 제품은 제한적임 <mark style="background-color:red;">(☞</mark> [<mark style="background-color:red;">안과계 약제</mark>](037_1-ophthalmic-med.md)<mark style="background-color:red;">,</mark> [<mark style="background-color:red;">눈마름증</mark>](042_-dry-eye.md)<mark style="background-color:red;">)</mark>
+* carbomer 제제 [<mark style="color:blue;">리포직</mark>](https://www.health.kr/drug/A11AOOOOO3874) : carbomer 기반 점안겔로 안구 표면 체류시간을 연장하며, 첨가제로 중쇄트리글리세라이드를 함유한 지질 함유 인공눈물
   * <mark style="background-color:red;">보존제(세트리미드)가 들어 있는 다회용 제형이므로, 콘택트렌즈 착용자나 점안 횟수가 많은 환자에서는 무보존제 제형을 우선 고려</mark>
-* hyaluronate <mark style="color:blue;">[히알루드롭](https://www.health.kr/drug/2019102400045)</mark>, CMC 등 수성 보충형은 환자의 눈물막 이상과 증상에 따라 선택·병용
+* hyaluronate [<mark style="color:blue;">히알루드롭</mark>](https://www.health.kr/drug/2019102400045), CMC 등 수성 보충형은 환자의 눈물막 이상과 증상에 따라 선택·병용
 * 콘택트렌즈 착용자 : 무보존제 제형 선택; 증상 악화 시 착용 중단하고 회복 후 재착용
 
 ### <mark style="color:orange;">Demodex 구제</mark>
@@ -277,19 +277,19 @@ flowchart TD
 
 ## <mark style="color:purple;">처방례</mark>
 
-> **처방례 1. <mark style="background-color:red;">눈꺼풀염</mark>에 내인성 건성안 관련 각결막상피장애가 동반된 경우**
+> **처방례 1.&#x20;**<mark style="background-color:red;">**눈꺼풀염**</mark>**에 내인성 건성안 관련 각결막상피장애가 동반된 경우**
 >
 > ```
 > 히알루드롭점안액 0.1% 10 ㎖/병  1방울 1일 5~6회 (증상에 따라 증감)
 > ```
 >
-> 약제 정보: <mark style="background-color:red;">[<mark style="color:blue;">히알루드롭점안액 0.1% 10 ㎖</mark>](https://www.health.kr/drug/2019102400045)</mark>
+> 약제 정보: [<mark style="color:blue;"><mark style="background-color:red;">히알루드롭점안액 0.1% 10 ㎖<mark style="background-color:red;"></mark>](https://www.health.kr/drug/2019102400045)
 >
 > _✽ 원인에 맞는 눈꺼풀 관리와 병행. 인공눈물은 증상 완화 목적이며 <mark style="background-color:red;">눈꺼풀염</mark> 원인 치료를 대체하지 않음_\
 > _✽ 보존제(벤잘코늄) 함유 다회용 제형이므로 콘택트렌즈 착용자나 하루 점안 횟수가 많은 환자는 무보존제 1회용 제형을 선택_\
 > _✽ 히알루론산 점안제는 내인성 각결막상피장애 등 고시 인정기준을 충족할 때 급여되며, 그 외에는 약값 전액 본인부담_
 
-> **처방례 2. 위생 관리에 반응하지 않는 포도알균성 <mark style="background-color:red;">앞눈꺼풀염</mark>**
+> **처방례 2. 위생 관리에 반응하지 않는 포도알균성&#x20;**<mark style="background-color:red;">**앞눈꺼풀염**</mark>
 >
 > 점안액 또는 안연고 중 하나 선택
 >
@@ -297,7 +297,7 @@ flowchart TD
 > 푸가신점안액 0.3% 5 ㎖/병  1방울 tid (7일 후 재평가)
 > ```
 >
-> 약제 정보: <mark style="background-color:red;">[<mark style="color:blue;">푸가신점안액 0.3% 5 ㎖</mark>](https://health.kr/drug/A11A0030A0412)</mark>
+> 약제 정보: [<mark style="color:blue;"><mark style="background-color:red;">푸가신점안액 0.3% 5 ㎖<mark style="background-color:red;"></mark>](https://health.kr/drug/A11A0030A0412)
 >
 > 또는
 >
@@ -305,18 +305,18 @@ flowchart TD
 > 퀴노비드안연고 0.3% 5 g/튜브  눈꺼풀 가장자리에 소량 tid (7일 후 재평가)
 > ```
 >
-> 약제 정보: <mark style="background-color:red;">[<mark style="color:blue;">퀴노비드안연고 0.3% 5 g</mark>](https://www.health.kr/drug/A11A3780A0257)</mark>
+> 약제 정보: [<mark style="color:blue;"><mark style="background-color:red;">퀴노비드안연고 0.3% 5 g<mark style="background-color:red;"></mark>](https://www.health.kr/drug/A11A3780A0257)
 >
-> _✽ <mark style="background-color:red;">퀴노비드안연고의 허가 용법은 1일 3회 점안(도포)이며, 처방례의 "눈꺼풀 가장자리 도포"는 세척 후 <mark style="background-color:red;">앞눈꺼풀염</mark> 부위에 바르는 임상 사용 위치를 밝힌 것임</mark>_\
+> _✽ <mark style="background-color:red;">퀴노비드안연고의 허가 용법은 1일 3회 점안(도포)이며, 처방례의 "눈꺼풀 가장자리 도포"는 세척 후 앞눈꺼풀염 부위에 바르는 임상 사용 위치를 밝힌 것임</mark>_\
 > _✽ 스테로이드 비함유 선택지로, 허가 적응증에 <mark style="background-color:red;">눈꺼풀염</mark> 포함. 눈꺼풀 세척을 계속 병행하고, fluoroquinolone 내성을 고려해 1\~2주 이내 단기 사용하며 반복 처방을 피함. 각막 침범이 의심되면 처방례를 적용하지 말고 당일 안과 의뢰_
 
-> **처방례 3. 위생 관리·국소 항생제에도 염증이 지속되는 포도알균성 <mark style="background-color:red;">앞눈꺼풀염</mark> (안과 평가·금기 질환 배제 후)**
+> **처방례 3. 위생 관리·국소 항생제에도 염증이 지속되는 포도알균성&#x20;**<mark style="background-color:red;">**앞눈꺼풀염**</mark>**&#x20;(안과 평가·금기 질환 배제 후)**
 >
 > ```
 > 포러스안연고 5 g/튜브  결막낭 내 소량 tid (7일 후 재평가)
 > ```
 >
-> 약제 정보: <mark style="background-color:red;">[<mark style="color:blue;">포러스안연고 5 g</mark>](https://www.health.kr/drug/2016110200015)</mark>
+> 약제 정보: [<mark style="color:blue;"><mark style="background-color:red;">포러스안연고 5 g<mark style="background-color:red;"></mark>](https://www.health.kr/drug/2016110200015)
 >
 > _✽ 항생제·스테로이드 복합제이므로 국소 항생제의 효과가 부족하다는 이유만으로 자동 추가하지 않음. 안과 평가로 진단과 각막 상태를 확인하고 단순포진성 각막염, 진균·마이코박테리아 안감염 등을 배제한 뒤 사용. 각막 손상·궤양, 본인 또는 가족의 녹내장 병력, 신생아 및 성분 과민증은 금기. 눈꺼풀 가장자리 직접 도포는 이 제품의 허가 용법(결막낭 내 도포)과 구분함. 7\~8일이 지나도 호전이 없으면 중지하고 총 투여기간은 14일 이내로 하며, 10일 이상 사용 시 안압 검사_
 
@@ -326,7 +326,7 @@ flowchart TD
 > 모노신정 100 ㎎/T  1T qd (4~6주 후 반응 재평가)
 > ```
 >
-> 약제 정보: <mark style="background-color:red;">[<mark style="color:blue;">모노신정 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042) · [<mark style="color:blue;">지스로맥스정 250 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5794)</mark>
+> 약제 정보: [<mark style="color:blue;"><mark style="background-color:red;">모노신정 100 ㎎<mark style="background-color:red;"></mark>](https://www.health.kr/drug/A11A1590B0042) <mark style="background-color:red;">·</mark> [<mark style="color:blue;"><mark style="background-color:red;">지스로맥스정 250 ㎎<mark style="background-color:red;"></mark>](https://www.health.kr/drug/A11AGGGGA5794)
 >
 > _✽ MGD에서 경구 doxycycline은 주로 항염 효과를 목적으로 하는 허가 외 사용. 12세 미만·임부·수유부 금기. 약물상호작용을 확인하고 위장관·식도 자극과 광과민에 주의_\
 > _✽ 대안: azithromycin 1 g(250 ㎎ 4정) 주 1회 ×3주. 심혈관 질환자의 부정맥(QT 연장) 위험과 병용약물을 확인_
@@ -385,7 +385,7 @@ flowchart TD
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* \[Ophthalmology 2024a] [Lin A, et al. Blepharitis Preferred Practice Pattern®. Ophthalmology. 2024;131(4):P50-P86.](https://www.aaojournal.org/article/S0161-6420%2824%2900008-3/fulltext) - <mark style="background-color:red;">눈꺼풀염</mark>·MGD 치료 및 전신 약제의 선택적 사용
+* \[Ophthalmology 2024a] [Lin A, et al. Blepharitis Preferred Practice Pattern®. Ophthalmology. 2024;131(4):P50-P86.](https://www.aaojournal.org/article/S0161-6420\(24\)00008-3/fulltext) - <mark style="background-color:red;">눈꺼풀염</mark>·MGD 치료 및 전신 약제의 선택적 사용
 * \[Am J Ophthalmol 2025] [Jones L, et al. TFOS DEWS III: Management and Therapy. Am J Ophthalmol. 2025;279:289-386.](https://doi.org/10.1016/j.ajo.2025.05.039) - 원인 기전에 따른 눈마름증·MGD 치료
 * \[JAMA Ophthalmol 2023] [Upaphong P, et al. Pulsed Oral Azithromycin vs 6-Week Oral Doxycycline for Moderate to Severe Meibomian Gland Dysfunction: A Randomized Clinical Trial. JAMA Ophthalmol. 2023;141(5):423-429.](https://doi.org/10.1001/jamaophthalmol.2023.0302) - <mark style="background-color:red;">중등도\~중증</mark> MGD에서 두 경구 항생제의 효과·내약성 비교
 * \[NEJM 2018] [Dry Eye Assessment and Management Study Research Group. n-3 Fatty Acid Supplementation for the Treatment of Dry Eye Disease. N Engl J Med. 2018;378:1681-1690.](https://doi.org/10.1056/NEJMoa1709691) - DREAM trial; 오메가-3 보충의 효과 평가
@@ -396,21 +396,21 @@ flowchart TD
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [건강보험심사평가원. Sodium hyaluronate 외용제 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20241201&mtgMtrRegSno=0005&sno=3) - 내인성 각결막상피장애 인정 범위
+* [건강보험심사평가원. Sodium hyaluronate 외용제 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20241201\&mtgMtrRegSno=0005\&sno=3) - 내인성 각결막상피장애 인정 범위
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
-* <mark style="background-color:red;">통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)</mark>
+* <mark style="background-color:red;">통계청.</mark> [<mark style="background-color:red;">한국표준질병·사인분류(KCD-9)</mark>](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
 ## <mark style="color:blue;">환자 안내서</mark>
 
 {% hint style="info" %}
-**<mark style="background-color:red;">눈꺼풀염</mark>(눈꺼풀 염증)은 꾸준한 관리가 핵심입니다**
+<mark style="background-color:red;">**눈꺼풀염**</mark>**(눈꺼풀 염증)은 꾸준한 관리가 핵심입니다**
 
 <mark style="background-color:red;">눈꺼풀염</mark>은 눈꺼풀 가장자리에 생기는 만성 염증입니다. 완치보다는 증상 조절이 목표이며, 원인에 맞는 치료와 꾸준한 관리가 중요합니다.
 {% endhint %}
 
-#### <mark style="color:$primary;"><mark style="background-color:red;">눈꺼풀염</mark>이란 무엇인가요?</mark>
+#### <mark style="background-color:red;"><mark style="color:$primary;">눈꺼풀염<mark style="color:$primary;"></mark><mark style="color:$primary;">이란 무엇인가요?</mark>
 
 * 눈꺼풀 가장자리에 세균, 피부 질환(지루피부염, 여드름 피부), 또는 기름샘(마이봄샘) 이상으로 인해 만성 염증이 생기는 상태입니다.
 * 양쪽 눈에 함께 나타나는 경우가 많고, 재발이 흔합니다.

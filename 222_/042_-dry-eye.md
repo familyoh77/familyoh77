@@ -233,21 +233,21 @@ flowchart TD
 
 #### <mark style="color:$primary;">수분 보유 (Humectant)</mark>
 
-* hyaluronate : 점탄성·수분 보유 기전. <mark style="background-color:red;">보존제</mark> 함유 병 제품과 <mark style="background-color:red;">무보존제</mark> 단회용 제품으로 구분; <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A0500A0259">라큐아</a>]</mark>, <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11APPPPP1390">히알루미니</a>]</mark>, <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2017080100075">히아레인 미니</a>]</mark>
+* hyaluronate : 점탄성·수분 보유 기전. <mark style="background-color:red;">보존제</mark> 함유 병 제품과 <mark style="background-color:red;">무보존제</mark> 단회용 제품으로 구분; <mark style="color:blue;">\[</mark>[<mark style="color:blue;">라큐아</mark>](https://www.health.kr/drug/A11A0500A0259)<mark style="color:blue;">]</mark>, <mark style="color:blue;">\[</mark>[<mark style="color:blue;">히알루미니</mark>](https://www.health.kr/drug/A11APPPPP1390)<mark style="color:blue;">]</mark>, <mark style="color:blue;">\[</mark>[<mark style="color:blue;">히아레인 미니</mark>](https://www.health.kr/drug/2017080100075)<mark style="color:blue;">]</mark>
   * 다른 점안제와 병용 시 다른 점안제를 먼저 사용하고 약 30분 후 점안(제품별 허가사항 준수)
 
 #### <mark style="color:$primary;">점성 유지</mark>
 
-* carboxymethylcellulose <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11APPPPP0036">리프레쉬 티어즈</a>]</mark>, 1회용 1.5% <mark style="color:blue;">\[<a href="https://health.kr/searchDrug/result_drug.asp?drug_cd=2024012500011">인프레쉬에프</a>]</mark>
-* polyvinylpyrrolidone <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A0500A0215">옵타젠트</a>]</mark>
+* carboxymethylcellulose <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리프레쉬 티어즈</mark>](https://www.health.kr/drug/A11APPPPP0036)<mark style="color:blue;">]</mark>, 1회용 1.5% <mark style="color:blue;">\[</mark>[<mark style="color:blue;">인프레쉬에프</mark>](https://health.kr/searchDrug/result_drug.asp?drug_cd=2024012500011)<mark style="color:blue;">]</mark>
+* polyvinylpyrrolidone <mark style="color:blue;">\[</mark>[<mark style="color:blue;">옵타젠트</mark>](https://www.health.kr/drug/A11A0500A0215)<mark style="color:blue;">]</mark>
 
 #### <mark style="color:$primary;">표면 장력 완화</mark>
 
-* polyethylene glycol 400 + propylene glycol (1회용) <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2025043000005">시스폴</a>]</mark> : 2026.7.1. 급여기준에서 눈물대치제 계열에 추가
+* polyethylene glycol 400 + propylene glycol (1회용) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">시스폴</mark>](https://www.health.kr/drug/2025043000005)<mark style="color:blue;">]</mark> : 2026.7.1. 급여기준에서 눈물대치제 계열에 추가
 
 #### <mark style="color:$primary;">지질층 보충 / 증발 방지 (EDE/MGD에 특히 적합)</mark>
 
-* anhydrous liquid lanolin (취침 전 연고) <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11ABBBBB0582"><mark style="background-color:red;">듀라티얼즈안연고</mark></a>]</mark>
+* anhydrous liquid lanolin (취침 전 연고) <mark style="color:blue;">\[</mark>[<mark style="background-color:red;"><mark style="color:blue;">듀라티얼즈안연고<mark style="color:blue;"></mark>](https://www.health.kr/drug/A11ABBBBB0582)<mark style="color:blue;">]</mark>
 * perfluorohexyloctane : 눈물막 표면에 증발 억제층을 형성하는 무수·<mark style="background-color:red;">무보존제</mark> 제제; 제품명 Miebo (국내 미허가)
 
 ### <mark style="color:orange;">분비 촉진제</mark>
@@ -255,9 +255,9 @@ flowchart TD
 #### <mark style="color:$primary;">점안 분비촉진제</mark>
 
 * diquafosol : P2Y2 수용체 작용제로 결막의 수분·mucin 분비를 촉진
-  * 1회 1방울, 1일 6회 점안 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2012010200001">디쿠아스</a>]</mark>, 1회용 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2016111100014">디쿠아스에스</a>]</mark>, <mark style="color:blue;">\[<a href="https://health.kr/searchDrug/result_drug.asp?drug_cd=2020022400010">디쿠아이</a>]</mark>
+  * 1회 1방울, 1일 6회 점안 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">디쿠아스</mark>](https://www.health.kr/drug/2012010200001)<mark style="color:blue;">]</mark>, 1회용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">디쿠아스에스</mark>](https://www.health.kr/drug/2016111100014)<mark style="color:blue;">]</mark>, <mark style="color:blue;">\[</mark>[<mark style="color:blue;">디쿠아이</mark>](https://health.kr/searchDrug/result_drug.asp?drug_cd=2020022400010)<mark style="color:blue;">]</mark>
   * 다른 점안제와 병용 시 최소 5분 이상 간격
-* rebamipide : mucin 분비 촉진 및 항염 작용; 1회 1방울, 1일 4회 점안 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2022061700003">레바아이</a>]</mark>, <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2023102600007">레바케이</a>]</mark>
+* rebamipide : mucin 분비 촉진 및 항염 작용; 1회 1방울, 1일 4회 점안 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레바아이</mark>](https://www.health.kr/drug/2022061700003)<mark style="color:blue;">]</mark>, <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레바케이</mark>](https://www.health.kr/drug/2023102600007)<mark style="color:blue;">]</mark>
   * 레바아이·레바케이는 투명 용액 제형
 * recoflavone 5% (허가 후 출시 준비 단계) : 안구 표면의 점액 분비를 촉진해 성인 <mark style="background-color:red;">눈마름증</mark> 환자의 각결막 상피 장애를 개선(2026년 9월 8일 허가)
   * 1회 1방울, 1일 4회 점안 <mark style="color:blue;">\[라티카점안액5%]</mark>, <mark style="color:blue;">\[레코듀점안액5%]</mark>
@@ -274,7 +274,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">경구 콜린성 작용제</mark>
 
-* pilocarpine : 일반 DED의 routine 치료가 아니라 Sjögren syndrome의 구강건조증·<mark style="background-color:red;">눈마름증</mark>에서 전문의 판단으로 고려; 허가 용법은 1회 5 ㎎, 1일 4회, 6주간 투여 <mark style="color:blue;">\[<a href="https://health.kr/drug/A11ABBBBB2588">살라겐</a>]</mark>
+* pilocarpine : 일반 DED의 routine 치료가 아니라 Sjögren syndrome의 구강건조증·<mark style="background-color:red;">눈마름증</mark>에서 전문의 판단으로 고려; 허가 용법은 1회 5 ㎎, 1일 4회, 6주간 투여 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">살라겐</mark>](https://health.kr/drug/A11ABBBBB2588)<mark style="color:blue;">]</mark>
   * 이후 효과·내약성을 평가하여 지속 여부 결정
 * cevimeline은 미허가
 * 부작용 : 발한, 구역·설사, 빈뇨, 서맥·저혈압, 기관지수축 등의 콜린성 이상반응
@@ -285,8 +285,8 @@ flowchart TD
 
 * 단순 자극감만으로 사용하지 않으며, 감염성 각막염·헤르페스각막염 등을 배제하고 임상적으로 안구 표면 염증이 확인된 경우에 안과 감독 아래 단기간 사용
 * 염증의 정도에 맞는 점안 스테로이드를 선택하고 치료 전후 각막 상태와 안압을 평가; 임의 연장 또는 간헐적 장기 사용을 피함 (☞ [안과계 약제](037_1-ophthalmic-med.md#undefined-14))
-* fluorometholone <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11ABBBBB0296">오큐메토론</a>]</mark>
-* loteprednol <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2016072500005">로테프로점안현탁액</a>]</mark>
+* fluorometholone <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오큐메토론</mark>](https://www.health.kr/drug/A11ABBBBB0296)<mark style="color:blue;">]</mark>
+* loteprednol <mark style="color:blue;">\[</mark>[<mark style="color:blue;">로테프로점안현탁액</mark>](https://www.health.kr/drug/2016072500005)<mark style="color:blue;">]</mark>
 
 #### <mark style="color:$primary;">국소 면역억제제</mark>
 
@@ -295,8 +295,8 @@ flowchart TD
 * 한계 : 효과 발현까지 보통 1\~3개월 소요; 점안 시 작열감이 흔함
 * 장기 사용 시 전신 흡수가 낮아 안전성 양호
 * 이 제제의 사용이 필요한 경우 의뢰 고려
-* cyclosporine 0.05% <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11AOOOOO9647">레스타시스</a>]</mark> : 1회 1방울 bid, 약 12시간 간격; 사용 전 용기를 상하로 뒤집어 균일하게 섞음
-* cyclosporine 0.1% <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2017032000007">아이커비스</a>]</mark> : 인공눈물 치료에도 개선되지 않는 <mark style="background-color:red;">눈마름증</mark> 성인 환자의 중증 각막염에서 1회 1방울 qd, 취침 전 점안 권장
+* cyclosporine 0.05% <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레스타시스</mark>](https://www.health.kr/drug/A11AOOOOO9647)<mark style="color:blue;">]</mark> : 1회 1방울 bid, 약 12시간 간격; 사용 전 용기를 상하로 뒤집어 균일하게 섞음
+* cyclosporine 0.1% <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아이커비스</mark>](https://www.health.kr/drug/2017032000007)<mark style="color:blue;">]</mark> : 인공눈물 치료에도 개선되지 않는 <mark style="background-color:red;">눈마름증</mark> 성인 환자의 중증 각막염에서 1회 1방울 qd, 취침 전 점안 권장
   * [급여기준](https://www.hira.or.kr/bbsDummy.do?brdBltNo=12124\&brdScnBltNo=4\&pgmid=HIRAA020002000100) : cyclosporine 0.05%와 0.1% 모두 일회용 인공누액제 일반원칙에 포함되며, 허가사항과 약제별 세부 인정기준 범위에서 동일 기전 내 1종만 급여 인정
 * lifitegrast 5% : LFA-1 길항제(integrin antagonist); 국내 유통 중단
 
@@ -359,6 +359,7 @@ flowchart TD
 > ```
 > 라큐아 점안액 0.1% 5 ㎖/병  1회 1방울, 1일 5~6회 기준으로 증상에 따라 증감
 > ```
+>
 > 약제 정보: [라큐아 점안액·0.1%](https://www.health.kr/drug/A11A0500A0259)
 >
 > _✽경증에서는 히알루론산 함유 인공 눈물을 필요시 점안. 빈번하게 사용하거나 안구 표면 손상이 있는 경우에는 <mark style="background-color:red;">무보존제</mark> 제품을 우선 선택_
@@ -369,6 +370,7 @@ flowchart TD
 > 히알루미니 점안액 0.1% (1회용)  1회 1방울, 1일 5~6회 기준으로 증상에 따라 증감
 > 듀라티얼즈안연고  1회 약 0.5 ㎝, 취침 전 결막낭에 도포
 > ```
+>
 > 약제 정보: [히알루미니 점안액·0.1%](https://www.health.kr/drug/A11APPPPP1390) · [<mark style="background-color:red;">듀라티얼즈안연고</mark>·30 ㎎/g](https://www.health.kr/drug/A11ABBBBB0582)
 >
 > _✽중등도 이상에서는 인공 눈물을 규칙적으로 사용하며 제품별 용법에 따라 조절. 히아레인 미니 등 동등한 <mark style="background-color:red;">무보존제</mark> 제품으로 대체 가능하나 동일 목적 제품을 중복 처방하지 않음. 중증 ADDE에서는 취침 전 윤활 연고(lanolin계)를 병용_
@@ -379,6 +381,7 @@ flowchart TD
 > 로테프로점안현탁액 0.5% 5 ㎖/병  1회 1방울 qid ×1주
 > 히아레인 미니 점안액 0.1% (1회용)  1회 1방울, 1일 5~6회 기준으로 증상에 따라 증감
 > ```
+>
 > 약제 정보: [로테프로점안현탁액·0.5%](https://www.health.kr/drug/2016072500005) · [히아레인 미니 점안액·0.1%](https://www.health.kr/drug/2017080100075)
 >
 > _✽허가 외 사용. 감염을 배제하고 안구 표면 염증이 확인된 경우에만 안과 감독 아래 loteprednol 0.5% 점안 스테로이드를 단기 사용 후 재평가. 현탁액이므로 흔들어 사용. 임의 연장하지 않으며 각막 상태와 안압을 확인_
@@ -389,6 +392,7 @@ flowchart TD
 > 모노신정 100 ㎎/T  1T qd  6~8주
 > 히알루미니 점안액 0.1% (1회용)  1회 1방울, 1일 5~6회 기준으로 증상에 따라 증감
 > ```
+>
 > 약제 정보: [모노신정·100 ㎎](https://www.health.kr/drug/A11A1590B0042) · [히알루미니 점안액·0.1%](https://www.health.kr/drug/A11APPPPP1390)
 >
 > _✽허가 외 사용. 보존치료에 반응하지 않는 중등도\~중증 MGD 또는 ocular rosacea에서 안과 판단으로 고려하며 6\~8주 후 반응과 부작용을 재평가. 충분한 물과 함께 복용하고 복용 후 최소 30분간 눕지 않도록 안내. 12세 미만 금기(허가사항). 식도염·광과민 및 약물상호작용에 주의. 온찜질과 눈꺼풀 위생을 병행_
@@ -399,6 +403,7 @@ flowchart TD
 > 히알루미니 점안액 0.1% (1회용)  1회 1방울, 1일 5~6회 기준으로 증상에 따라 증감
 > 디쿠아스에스 점안액 3% (1회용)  1회 1방울, 1일 6회
 > ```
+>
 > 약제 정보: [히알루미니 점안액·0.1%](https://www.health.kr/drug/A11APPPPP1390) · [디쿠아스에스 점안액·3%](https://www.health.kr/drug/2016111100014)
 >
 > _✽눈물대치제와 분비촉진제는 기전이 달라 각 제품의 허가사항과 세부인정기준을 충족하면 병용 급여 가능(동일 기전 내 1종 원칙). 히알루론산 제품은 다른 점안제 사용 후 약 30분 뒤 점안(디쿠아스에스 점안 → 약 30분 후 히알루미니)_
@@ -412,8 +417,8 @@ flowchart TD
 > * 점안액은 아래 눈꺼풀을 살짝 당긴 후 결막낭(아랫 눈꺼풀 안쪽)에 1방울 떨어뜨리십시오. 한 방울이면 충분하며, 약병 끝이 눈에 닿지 않도록 주의하십시오.
 > * 점안 후 눈을 살며시 감고, 눈 안쪽(코 옆 눈물점)을 손가락으로 1\~2분간 가볍게 눌러 주십시오. 약 성분이 목으로 넘어가 나타날 수 있는 쓴맛을 줄여 줍니다.
 > * 여러 점안제를 함께 쓸 때는 5분 이상 간격을 두고 제품별 지시를 따르며(히알루론산 안약은 다른 안약 사용 약 30분 후), 안연고는 마지막에 사용하십시오. 현탁액(로테프로 등)은 사용 전 잘 흔들어 주십시오.
-> * 점안액을 자주 사용하거나 안구 표면 손상이 있는 경우에는 **<mark style="background-color:red;">무보존제</mark> 제품**을 우선 사용하십시오. <mark style="background-color:red;">보존제</mark>가 포함된 제품을 빈번하게 장기간 사용하면 오히려 안구 표면을 자극할 수 있습니다.
-> * 단회용 제품은 개봉 후 처음 1~2방울은 버리라는 지시가 있는지 설명서를 확인하고, 즉시 사용한 뒤 남은 액과 용기는 버리십시오. 다회용 제품은 제품별 허가사항에 표시된 개봉 후 사용기간을 따르십시오.
+> * 점안액을 자주 사용하거나 안구 표면 손상이 있는 경우에는 <mark style="background-color:red;">**무보존제**</mark>**&#x20;제품**을 우선 사용하십시오. <mark style="background-color:red;">보존제</mark>가 포함된 제품을 빈번하게 장기간 사용하면 오히려 안구 표면을 자극할 수 있습니다.
+> * 단회용 제품은 개봉 후 처음 1\~2방울은 버리라는 지시가 있는지 설명서를 확인하고, 즉시 사용한 뒤 남은 액과 용기는 버리십시오. 다회용 제품은 제품별 허가사항에 표시된 개봉 후 사용기간을 따르십시오.
 > * 콘택트렌즈 착용 중에는 해당 점안액을 렌즈를 낀 채 사용할 수 있는지 제품별로 확인하십시오.
 > * 취침 전 안연고를 사용하는 경우, 소량(약 0.5 ㎝)을 아래 결막낭에 도포하십시오. 도포 후 일시적으로 시야가 흐릴 수 있으므로 선명해질 때까지 운전하지 마십시오. 흐림이 지속되거나 통증·충혈이 동반되면 진료를 받으십시오.
 
@@ -464,20 +469,19 @@ flowchart TD
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [지엘팜텍. 레코듀·라티카 허가 및 출시 계획(2026-09-08).](https://glpt.imweb.me/news/?bmode=view&idx=173924362) - 허가와 공급 구분(확인일 2026-11-13)
+* [지엘팜텍. 레코듀·라티카 허가 및 출시 계획(2026-09-08).](https://glpt.imweb.me/news/?bmode=view\&idx=173924362) - 허가와 공급 구분(확인일 2026-11-13)
 * [약학정보원. 레스타시스점안액0.05% 허가정보.](https://www.health.kr/drug/A11AOOOOO9647) - 용기 혼합, 12시간 간격
 * [약학정보원. 아이커비스점안액0.1% 허가정보.](https://www.health.kr/drug/2017032000007) - 용법·점안 간격
 * [약학정보원. 듀라티얼즈안연고 허가정보.](https://www.health.kr/drug/A11ABBBBB0582) - 도포량·시야 흐림
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인
-* [건강보험심사평가원. 「일반원칙」 일회용 인공누액제. 고시 제2026-133호 (2026-07-01 시행).](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701&sno=1&mtgMtrRegSno=0003) - 기전별 약제 분류와 동일 기전 내 급여 인정 범위 (확인일 2026-10-11)
-
+* [건강보험심사평가원. 「일반원칙」 일회용 인공누액제. 고시 제2026-133호 (2026-07-01 시행).](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701\&sno=1\&mtgMtrRegSno=0003) - 기전별 약제 분류와 동일 기전 내 급여 인정 범위 (확인일 2026-10-11)
 
 ***
 
 ## <mark style="color:blue;">환자 안내서</mark>
 
 {% hint style="info" %}
-**<mark style="background-color:red;">눈마름증</mark>, 꾸준한 관리가 중요합니다**
+<mark style="background-color:red;">**눈마름증**</mark>**, 꾸준한 관리가 중요합니다**
 
 <mark style="background-color:red;">눈마름증</mark>은 눈물이 부족하거나 빨리 증발하여 눈 표면이 건조해지는 만성 상태입니다. 원인을 치료하면서 증상을 조절하고 눈 표면의 손상과 악화를 예방하는 것이 치료의 목표입니다.
 {% endhint %}
@@ -500,7 +504,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">인공 눈물, 어떻게 써야 하나요?</mark>
 
-* 처방·설명서에 정해진 점안 횟수를 기준으로 증상에 따라 조절하십시오. 자주 사용하거나 안구 표면 손상이 있다면 **<mark style="background-color:red;">무보존제</mark> 제품**을 우선 선택하십시오. 콘택트렌즈 착용 중 사용 가능 여부는 제품마다 다르므로 반드시 확인하십시오.
+* 처방·설명서에 정해진 점안 횟수를 기준으로 증상에 따라 조절하십시오. 자주 사용하거나 안구 표면 손상이 있다면 <mark style="background-color:red;">**무보존제**</mark>**&#x20;제품**을 우선 선택하십시오. 콘택트렌즈 착용 중 사용 가능 여부는 제품마다 다르므로 반드시 확인하십시오.
 * 건조해진 눈 표면의 자극 때문에 반사적으로 눈물이 많이 날 수 있습니다. 다만 눈물 흘림이 지속되거나 한쪽만 심하면 눈물길 질환 등 다른 원인을 확인해야 합니다.
 * 취침 전 윤활 **안연고**는 잠자는 동안 눈 표면을 오래 보호해 줍니다. 사용 후 일시적으로 눈이 뿌옇게 보일 수 있습니다. 선명해질 때까지 운전하지 마십시오. 흐림이 지속되거나 통증·충혈이 동반되면 진료를 받으십시오.
 

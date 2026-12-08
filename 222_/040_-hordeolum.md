@@ -56,14 +56,14 @@
 * 발열 유무와 관계없이 눈꺼풀 발적·열감·압통이 병변 주변으로 퍼지는 경우 `눈꺼풀앞 연조직염`
 * 발열을 동반하여 빠르게 진행하는 눈꺼풀 부종(전신 상태는 유지) `눈꺼풀앞 연조직염` `초기 안와연조직염`
 * 큰 속다래끼가 시축을 가리거나 각막을 압박하는 경우, 뚜렷한 파동·농양 또는 심한 통증 `눈꺼풀 농양`\
-  \- 시력 저하가 병변에 의한 가림·각막 압박으로 설명되지 않거나 원인 확인이 어려우면 즉각 조치&#x20;
+  \- 시력 저하가 병변에 의한 가림·각막 압박으로 설명되지 않거나 원인 확인이 어려우면 즉각 조치
 * 영아, 예방접종(Hib·폐렴구균) 미완료 소아, 면역저하 환자 또는 조절되지 않는 당뇨병 환자의 진행성 감염 `눈꺼풀앞 연조직염`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 적절한 자가 관리에도 수일간 완화 기미가 없거나 계속 커지는 경우 `눈꺼풀 농양`&#x20;
+* 적절한 자가 관리에도 수일간 완화 기미가 없거나 계속 커지는 경우 `눈꺼풀 농양`
 * 급성 통증·발적이 가라앉았으나 2주 이상 종괴가 남는 경우 `콩다래끼`
-* 재발성 다래끼 `눈꺼풀염` `MGD` `Demodex 눈꺼풀염`&#x20;
+* 재발성 다래끼 `눈꺼풀염` `MGD` `Demodex 눈꺼풀염`
 * 동일 부위 반복, 속눈썹 소실, 궤양, 황색 종괴, 눈꺼풀 가장자리 구조 파괴 또는 치료에 반응하지 않는 일측성 <mark style="background-color:red;">눈꺼풀염</mark>이 있는 경우(특히 고령) `피지선암`
 
 ## <mark style="color:green;">진단</mark>
@@ -76,9 +76,16 @@
 * 눈물길 안쪽의 종창은 눈물소관염·<mark style="background-color:red;">누낭염</mark>, 수포성 병변은 HSV <mark style="background-color:red;">눈꺼풀염</mark>, 심한 안구 통증·<mark style="background-color:red;">눈부심</mark>·시력 저하는 각막염·포도막염 등을 감별 (☞ [눈 충혈](037_-red-eye.md))
 * 양측성·비압통성 부종은 알레르기·접촉피부염, 피부절을 따라 분포하는 수포는 대상포진, 치료에 반응하지 않는 일측성 <mark style="background-color:red;">눈꺼풀염</mark>이나 눈꺼풀 비후는 악성 병변을 감별
 
-### <mark style="color:orange;">다래끼 vs <mark style="background-color:red;">콩다래끼(산립종)</mark> 감별</mark>
+### <mark style="color:orange;">다래끼 vs</mark> <mark style="color:orange;"></mark><mark style="background-color:red;"><mark style="color:orange;">콩다래끼(산립종)<mark style="color:orange;"></mark> <mark style="color:orange;"></mark><mark style="color:orange;">감별</mark>
 
-<table><thead><tr><th width="99">항목</th><th>다래끼 (Hordeolum)</th><th><mark style="background-color:red;">콩다래끼</mark> (Chalazion)</th></tr></thead><tbody><tr><td><strong>병태</strong></td><td>주로 포도알균에 의한 급성 국소 감염·화농성 염증</td><td>meibomian gland 폐쇄 후 발생하는 비감염성 만성 육아종성 염증</td></tr><tr><td><strong>발생 위치</strong></td><td>겉다래끼: 눈꺼풀 가장자리의 속눈썹 모낭·Zeis/Moll샘<br>속다래끼: 눈꺼풀판 내 meibomian gland, 결막 면으로 돌출 가능</td><td>주로 눈꺼풀판 내 meibomian gland를 따라 위치</td></tr><tr><td><strong>통증·압통</strong></td><td>뚜렷함</td><td>초기에는 압통이 있을 수 있으나 성숙하면 대개 통증이 없거나 경미함</td></tr><tr><td><strong>발적·화농</strong></td><td>발적과 농포·배농 가능</td><td>성숙 병변에는 대개 뚜렷한 화농이 없음</td></tr><tr><td><strong>경과</strong></td><td>급성; <mark style="background-color:red;">겉다래끼는</mark> 수일 내 자연 배농·호전 가능<br><mark style="background-color:red;">속다래끼는</mark> 자연 배농되지 않고 농양으로 지속될 수 있음</td><td>아급성·만성; 수 주\~수개월 지속 가능</td></tr><tr><td><strong>치료</strong></td><td>온찜질이 기본; 항생제는 동반 감염 범위에 따라 선택적 사용; 지속성 농양은 절개·배농 고려</td><td>온찜질; 지속 병변은 안과에서 병변 내 스테로이드 주사 또는 절개·소파술 고려</td></tr></tbody></table>
+| 항목        | 다래끼 (Hordeolum)                                                                                                                                           | <mark style="background-color:red;">콩다래끼</mark> (Chalazion) |
+| --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
+| **병태**    | 주로 포도알균에 의한 급성 국소 감염·화농성 염증                                                                                                                               | meibomian gland 폐쇄 후 발생하는 비감염성 만성 육아종성 염증                   |
+| **발생 위치** | <p>겉다래끼: 눈꺼풀 가장자리의 속눈썹 모낭·Zeis/Moll샘<br>속다래끼: 눈꺼풀판 내 meibomian gland, 결막 면으로 돌출 가능</p>                                                                    | 주로 눈꺼풀판 내 meibomian gland를 따라 위치                            |
+| **통증·압통** | 뚜렷함                                                                                                                                                       | 초기에는 압통이 있을 수 있으나 성숙하면 대개 통증이 없거나 경미함                       |
+| **발적·화농** | 발적과 농포·배농 가능                                                                                                                                              | 성숙 병변에는 대개 뚜렷한 화농이 없음                                       |
+| **경과**    | <p>급성; <mark style="background-color:red;">겉다래끼는</mark> 수일 내 자연 배농·호전 가능<br><mark style="background-color:red;">속다래끼는</mark> 자연 배농되지 않고 농양으로 지속될 수 있음</p> | 아급성·만성; 수 주\\\~수개월 지속 가능                                    |
+| **치료**    | 온찜질이 기본; 항생제는 동반 감염 범위에 따라 선택적 사용; 지속성 농양은 절개·배농 고려                                                                                                       | 온찜질; 지속 병변은 안과에서 병변 내 스테로이드 주사 또는 절개·소파술 고려                 |
 
 > 초기 염증성 <mark style="background-color:red;">콩다래끼와</mark> 속다래끼는 임상적으로 구별하기 어려울 수 있음. 급성 통증·압통과 화농은 다래끼를 더 시사함
 >
@@ -169,10 +176,10 @@ flowchart TD
   * 불필요한 병용·장기 사용을 피하고 치료에 필요한 최소 기간 사용함
   * 안연고는 체류 시간 면에서 유리할 수 있으나 품목별 수급이 불안정하므로, 이 챕터에서는 점안액 처방례를 제시함 (☞ [안과계 약제](037_1-ophthalmic-med.md))
   * 아래 점안 용법은 기재된 국내 제품의 허가 용법이며, 다래끼 자체에 일률적으로 항생제가 필요하다는 의미는 아님
-* ofloxacin 0.3% 점안액 : 1회 1방울, 1일 3회; 증상에 따라 적절히 증감함 <mark style="color:blue;">[푸가신](https://health.kr/drug/A11A0030A0412)</mark>
-* tobramycin 0.3% 점안액 : 경증\~중등도 감염 시 4시간마다 1\~2방울 <mark style="color:blue;">[토브라](https://www.health.kr/drug/A11A0430A0270)</mark>
-* levofloxacin 0.5% 점안액 : 1회 1방울, 1일 3회 <mark style="color:blue;">[오큐레보](https://health.kr/searchDrug/result_drug.asp?drug_cd=33yc4srelnsu1)</mark>
-* chloramphenicol 점안액 : 독성이 적은 다른 항생제가 효과가 없거나 금기일 때만 사용하도록 경고되어 있어 routine 1차 선택으로 권고하지 않음. 10일 이상 사용 금지 <mark style="color:blue;">[참클로람페니콜](https://www.health.kr/drug/A11ABBBBB2458)</mark>
+* ofloxacin 0.3% 점안액 : 1회 1방울, 1일 3회; 증상에 따라 적절히 증감함 [<mark style="color:blue;">푸가신</mark>](https://health.kr/drug/A11A0030A0412)
+* tobramycin 0.3% 점안액 : 경증\~중등도 감염 시 4시간마다 1\~2방울 [<mark style="color:blue;">토브라</mark>](https://www.health.kr/drug/A11A0430A0270)
+* levofloxacin 0.5% 점안액 : 1회 1방울, 1일 3회 [<mark style="color:blue;">오큐레보</mark>](https://health.kr/searchDrug/result_drug.asp?drug_cd=33yc4srelnsu1)
+* chloramphenicol 점안액 : 독성이 적은 다른 항생제가 효과가 없거나 금기일 때만 사용하도록 경고되어 있어 routine 1차 선택으로 권고하지 않음. 10일 이상 사용 금지 [<mark style="color:blue;">참클로람페니콜</mark>](https://www.health.kr/drug/A11ABBBBB2458)
   * 주요 금기 : 본인·가족의 혈액질환 병력, 임부·수유부, 2세 미만 소아, 중증 간기능부전 등
 * 인공눈물 : 이물감 완화를 위해 필요시 사용
 
@@ -180,12 +187,12 @@ flowchart TD
 
 * 대상 : 눈꺼풀 발적·열감·압통이 국소 병변 주변으로 퍼지지만 안구 돌출·시력 저하·안구 운동 장애 등 안와 침범 소견은 없는 경우 (☞ [연조직염](../229_/169_-soft-tissue-infection-cellulitis.md))
 * 성인 경증 환자는 전신 상태, 감염원, 면역 상태, 페니실린 알레르기, MRSA 위험 및 지역 항생제 감수성을 고려하여 경구 항생제를 선택하고 24\~48시간 내 재평가
-* 다래끼·피부 병변에서 직접 확산된 경증 감염&#x20;
-  * cephalexin 500 ㎎ qid; 일반적으로 5\~7일 사용하되 임상 반응에 따라 조정 <mark style="color:blue;">[팔렉신](https://www.health.kr/drug/A11A0570A0301)</mark>
+* 다래끼·피부 병변에서 직접 확산된 경증 감염
+  * cephalexin 500 ㎎ qid; 일반적으로 5\~7일 사용하되 임상 반응에 따라 조정 [<mark style="color:blue;">팔렉신</mark>](https://www.health.kr/drug/A11A0570A0301)
 * 부비동염 증상이 있거나 부비동 기원, 교상·치성 감염 또는 혐기성균 관여가 의심되는 경우
-  * amoxicillin/clavulanate 500/125 ㎎ tid ×7일을 예시로 고려; 반응과 동반 감염에 따라 기간 조정 <mark style="color:blue;">[오구멘틴](https://www.health.kr/drug/A11A1130A0289)</mark>
+  * amoxicillin/clavulanate 500/125 ㎎ tid ×7일을 예시로 고려; 반응과 동반 감염에 따라 기간 조정 [<mark style="color:blue;">오구멘틴</mark>](https://www.health.kr/drug/A11A1130A0289)
 * 중증 베타락탐 과민
-  * clindamycin : 전신 항생제가 필요하고 다른 약제로 치료하기 어려운 경우, 감염원·중증도·감수성을 평가하여 전문의와 상의 후 선택 <mark style="color:blue;">[훌그램](https://www.health.kr/drug/A11A1270A0184?view=leaflet)</mark>
+  * clindamycin : 전신 항생제가 필요하고 다른 약제로 치료하기 어려운 경우, 감염원·중증도·감수성을 평가하여 전문의와 상의 후 선택 [<mark style="color:blue;">훌그램</mark>](https://www.health.kr/drug/A11A1270A0184?view=leaflet)
     * 훌그램은 경미한 세균감염증에는 투여하지 않도록 허가 경고가 있어 경증 외래의 정형 처방례에서는 제외함; 중증 과민반응의 유형과 대체약 선택은 개별 판단
     * 지역 감수성과 환자별 위험에 따라 선택
     * 교상 감염에는 _Pasteurella·Eikenella_ 등을 포괄하는 별도 요법이 필요함
@@ -211,7 +218,7 @@ flowchart TD
 
 <table><thead><tr><th width="96">항목</th><th>일반적 접근</th><th>절개 방향</th><th>목적</th></tr></thead><tbody><tr><td><strong>겉다래끼</strong></td><td>피부 면</td><td>피부 주름선과 평행한 수평 절개</td><td>흉터 최소화</td></tr><tr><td><strong>속다래끼</strong></td><td>눈꺼풀 외번 후 결막 면</td><td>meibomian gland 주행과 평행한 수직 절개</td><td>주변 기름샘 손상 최소화</td></tr></tbody></table>
 
-> <mark style="background-color:red;">겉/속다래끼</mark> 명칭만으로 접근 경로를 고정하지 않음. \
+> <mark style="background-color:red;">겉/속다래끼</mark> 명칭만으로 접근 경로를 고정하지 않음.\
 > <mark style="background-color:red;">속다래끼</mark>도 피부 쪽으로 농양이 형성되면 피부를 통한 수평 절개로 배농할 수 있음.
 
 * 조직병리검사 : 연령과 관계없이 동일 부위 반복, 비전형적·치료 불응성 병변, 속눈썹 소실·궤양·황색 비후·눈꺼풀 가장자리 파괴 또는 난치성 일측 <mark style="background-color:red;">눈꺼풀염</mark>이 있으면 안과에서 필요성을 평가함(고령에서 특히 주의). 단순히 2주 이상 남았다는 이유만으로 시행하지 않음
@@ -230,9 +237,9 @@ flowchart TD
 * 성인 처방례를 소아·영아에게 그대로 적용하지 않으며, 약제별 연령 제한·체중·신기능·허가사항을 확인함
 * 푸가신점안액은 1세 미만 영아의 안전성·유효성이 확립되지 않았으므로 영아에게 성인 점안 처방례를 그대로 적용하지 않음
 * 경증 눈꺼풀앞 연조직염에서 외래 경구 치료가 적절한 소아의 용량 예시 :
-  * 피부 기원 : cefadroxil 15 ㎎/㎏/회 bid (총 30 ㎎/㎏/일; 피부·피부조직 감염증 허가 용량) <mark style="color:blue;">[보령듀리세프건조시럽 250 ㎎/5 ㎖](https://www.health.kr/drug/A11A0930A0185)</mark> (0.3 ㎖/㎏/회 bid; 성인 피부감염 용량 1 g/일을 넘지 않도록 함)
+  * 피부 기원 : cefadroxil 15 ㎎/㎏/회 bid (총 30 ㎎/㎏/일; 피부·피부조직 감염증 허가 용량) [<mark style="color:blue;">보령듀리세프건조시럽 250 ㎎/5 ㎖</mark>](https://www.health.kr/drug/A11A0930A0185) (0.3 ㎖/㎏/회 bid; 성인 피부감염 용량 1 g/일을 넘지 않도록 함)
     * cefadroxil은 소아 눈꺼풀앞 연조직염에서의 직접 근거가 제한적인 대안임. UCSF의 피부 기원 1차 경구제는 cephalexin이며, 고형제를 복용할 수 있으면 25 ㎎/㎏/회 tid (1회 최대 500 ㎎) <mark style="color:$info;">\[UCSF IDMP]</mark>
-  * 부비동 기원 : amoxicillin/clavulanate를 amoxicillin 기준 45 ㎎/㎏/회 bid (1회 최대 1,000 ㎎) <mark style="color:$info;">\[UCSF IDMP]</mark> <mark style="color:blue;">[아모크라네오시럽(14:1)](https://www.health.kr/drug/2019020700039)</mark> (amoxicillin 600 ㎎·clavulanate 42.9 ㎎/5 ㎖; 0.375 ㎖/㎏/회 bid, 1회 최대 약 8.33 ㎖; 눈꺼풀앞 연조직염에 대한 사용은 허가 외)
+  * 부비동 기원 : amoxicillin/clavulanate를 amoxicillin 기준 45 ㎎/㎏/회 bid (1회 최대 1,000 ㎎) <mark style="color:$info;">\[UCSF IDMP]</mark> [<mark style="color:blue;">아모크라네오시럽(14:1)</mark>](https://www.health.kr/drug/2019020700039) (amoxicillin 600 ㎎·clavulanate 42.9 ㎎/5 ㎖; 0.375 ㎖/㎏/회 bid, 1회 최대 약 8.33 ㎖; 눈꺼풀앞 연조직염에 대한 사용은 허가 외)
 
 > 아모크라네오시럽(14:1)의 국내 허가 적응증은 위험인자가 있는 소아의 재발성 또는 지속성 급성중이염과 재발성 급성부비동염이며, 눈꺼풀앞 연조직염에 대한 위 용량은 UCSF 지침에 근거한 허가 외 사용임. 위 제형 예시는 3개월 이상·40 ㎏ 미만 소아에 적용함. 3개월 미만은 이 제품의 허가 용량 대상이 아니며, 40 ㎏ 이상 소아는 사용 경험이 없다고 명시되어 있으므로 연령·체중에 적합한 제형·요법과 전문 평가 필요성을 함께 판단함. 1회 최대량 적용 전 amoxicillin/clavulanate는 총 90/약 6.4 ㎎/㎏/일임. [오구멘틴듀오시럽](https://www.health.kr/drug/A11AGGGGA4007) 등 7:1 제형으로 amoxicillin 90 ㎎/㎏/일을 투여하면 clavulanate가 약 12.8 ㎎/㎏/일이 되므로 그대로 적용하지 않으며, 함량비가 다른 제형을 같은 부피로 대체하지 않음. 식사 시작 시 복용함. cefadroxil은 신기능에 따라 투여 간격을 조절함.
 
@@ -241,10 +248,9 @@ flowchart TD
   * 빠른 진행과 전신 상태 저하가 함께 있으면 즉시 응급 평가함
 * 영아는 안와 침범 여부를 평가하기 어렵거나 발열·광범위 부종이 있으면 당일 평가 문턱을 낮춤
 * 1세 미만 또는 예방접종(Hib·폐렴구균) 미완료 소아의 눈꺼풀앞 연조직염은 입원 치료 문턱을 낮춤
-  * 특히 Hib 예방접종 미완료 소아의 눈꺼풀앞 연조직염은 중증 감염에 준하여 당일 전문 평가·입원 치료 여부를 판단함 [RCH 2026]
+  * 특히 Hib 예방접종 미완료 소아의 눈꺼풀앞 연조직염은 중증 감염에 준하여 당일 전문 평가·입원 치료 여부를 판단함 \[RCH 2026]
 * 반복성·다발성 병변에서는 <mark style="background-color:red;">눈꺼풀염</mark>, 소아 blepharokeratoconjunctivitis, MGD 및 Demodex 관련 <mark style="background-color:red;">눈꺼풀염</mark>을 평가
 * 큰 <mark style="background-color:red;">위눈꺼풀</mark> 병변이나 <mark style="background-color:red;">콩다래끼</mark>성 결절이 지속되어 시축을 가리거나 각막난시·약시 위험이 있으면 소아안과 의뢰
-
 * [UCSF IDMP - 소아 눈꺼풀앞 연조직염](https://idmp.ucsf.edu/content/periorbital-preseptal-cellulitis)
 
 ## <mark style="color:green;">재발성 다래끼 관리</mark>
@@ -256,7 +262,7 @@ flowchart TD
 * [<mark style="background-color:red;">눈꺼풀염</mark>](039_-blepharitis.md), MGD, 지루피부염, ocular rosacea 동반 여부 확인
 * 당뇨병과 면역저하 상태 확인; 임상적으로 필요하면 혈당 조절 상태 점검
 
-**Step 2. Demodex 관련 <mark style="background-color:red;">눈꺼풀염</mark> 감별**
+**Step 2. Demodex 관련&#x20;**<mark style="background-color:red;">**눈꺼풀염**</mark>**&#x20;감별**
 
 * 짧은 간격으로 재발하는 겉다래끼, 다발성 병변, <mark style="background-color:red;">앞눈꺼풀염</mark> 또는 속눈썹 기저부의 원통형 비듬(collarette)이 있으면 감별 고려
 * 국내 관찰연구에서 재발성 다래끼군의 Demodex 검출률이 대조군보다 높았지만(59.5% vs 17.5%), 인과관계가 확립된 것은 아님 <mark style="color:$info;">\[Sci Rep 2021]</mark>
@@ -266,7 +272,7 @@ flowchart TD
 * lotilaner 0.25% 점안액 : Demodex <mark style="background-color:red;">눈꺼풀염</mark> 치료제(국내 허가·유통 확인 안 됨)
   * 다래끼 재발 예방 효과는 확립되지 않음
 
-**Step 3. MGD·<mark style="background-color:red;">눈꺼풀염</mark>·ocular rosacea 병행 치료**
+**Step 3. MGD·**<mark style="background-color:red;">**눈꺼풀염**</mark>**·ocular rosacea 병행 치료**
 
 * 온찜질과 눈꺼풀 위생을 장기적으로 유지
 * doxycycline은 재발성 다래끼 자체의 예방약이 아니라, 동반된 MGD·<mark style="background-color:red;">뒤눈꺼풀염(후-안검염)</mark>·ocular rosacea의 치료가 필요한 성인에서 선택적으로 고려하는 허가 외 사용임. 용량과 기간은 [<mark style="background-color:red;">눈꺼풀염</mark>](039_-blepharitis.md) 챕터에 따름; 12세 미만 소아·임부·수유부 금기(국내 허가사항)
@@ -286,7 +292,7 @@ flowchart TD
 >
 > 약물 처방 없이 온찜질·부드러운 마사지와 경과 관찰이 기본임. 항생제가 회복률을 높인다는 근거는 부족함.
 
-> **처방례 1. 세균성 <mark style="background-color:red;">앞눈꺼풀염</mark>·<mark style="background-color:red;">눈꺼풀결막염</mark>이 동반된 겉다래끼**
+> **처방례 1. 세균성&#x20;**<mark style="background-color:red;">**앞눈꺼풀염**</mark>**·**<mark style="background-color:red;">**눈꺼풀결막염**</mark>**이 동반된 겉다래끼**
 >
 > ```
 > 푸가신점안액 0.3% 5 ㎖/병  1방울 tid  ×5~7d
@@ -329,7 +335,7 @@ flowchart TD
 * H00.08 눈꺼풀의 기타 심부염증 Other deep inflammation of eyelid - 눈꺼풀 연조직염·농양 등
 * H00.1 콩다래끼 Chalazion - 산립종으로 진단되는 경우
 
-> 외맥립종과 내맥립종의 구분이 불명확하다는 이유만으로 H00.08을 사용하지 않음. \
+> 외맥립종과 내맥립종의 구분이 불명확하다는 이유만으로 H00.08을 사용하지 않음.\
 > 눈꺼풀을 제외한 안와주위 연조직염은 L03.2, 안와 연조직염은 H05.0을 사용
 
 ***
@@ -377,7 +383,6 @@ flowchart TD
 ### <mark style="color:orange;">임상 근거</mark>
 
 * [NICE NG141. Cellulitis and erysipelas: antimicrobial prescribing](https://www.nice.org.uk/guidance/ng141/chapter/Recommendations) - 눈·코 주위 감염의 성인 amoxicillin/clavulanate 500/125 ㎎ tid ×7일
-
 * \[Eye Contact Lens 2022] [Alsoudi AF, et al. Efficacy of Care and Antibiotic Use for Chalazia and Hordeola. Eye Contact Lens. 2022;48(4):162-168.](https://doi.org/10.1097/ICL.0000000000000859) - 항생제 추가와 치료 성공률에 관한 후향 관찰연구
 * \[Korean J Ophthalmol 2025] [Management Practice for Hordeolum and Chalazion: A Survey of the Korean Society of Ophthalmic Plastic and Reconstructive Surgery (KSOPRS) Members. Korean J Ophthalmol. 2025;39(3):222-240.](https://doi.org/10.3341/kjo.2025.0024) - 국내 진료 관행 설문; 치료 효과를 검증한 비교시험과 구분
 * \[UCSF IDMP] [UCSF Infectious Diseases Management Program. Periorbital/Preseptal Cellulitis.](https://idmp.ucsf.edu/content/periorbital-preseptal-cellulitis) - 소아 눈꺼풀앞 연조직염의 항생제 선택; 국내 제품별 허가 용량은 별도 적용 (확인일 2026-11-13)
@@ -389,7 +394,6 @@ flowchart TD
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인
-
 
 ***
 
