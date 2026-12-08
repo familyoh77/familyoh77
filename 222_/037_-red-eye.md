@@ -6,11 +6,9 @@
 * 결막염·눈마름증(안구건조증)처럼 흔하고 양성인 원인이 많지만, 각막염·급성 전방포도막염·공막염·급성 폐쇄각발작·안내염·안와연조직염처럼 시력 또는 생명을 위협하는 질환의 초기 소견일 수 있음
 * 질병명 결정에 앞서 시력 저하, 중등도 이상의 통증, 눈부심, 각막 침범, 동공 이상, 외상·화학물질 노출, 콘택트렌즈 착용, 최근 안과수술·유리체강내 주사 여부를 우선 확인
 
-#### <mark style="color:$primary;">안구의 구조</mark>
+##### <mark style="color:cyan;">안구의 구조</mark>
 
-<figure><img src="../.gitbook/assets/눈구조.png" alt="" width="563"><figcaption></figcaption></figure>
-
-<p align="center"><strong>안구의 단면 구조</strong><br><em><mark style="color:$info;">원도: Sathiyam2k; 벡터화·수정: ZStardust, Wikimedia Commons. Public domain.</mark></em> <br><em><mark style="color:$info;">한글 표기·편집: 저자</mark></em></p>
+<figure><img src="../.gitbook/assets/눈구조.png" alt="" width="563"><figcaption><p align="center"><strong>안구의 단면 구조</strong><br><em><mark style="color:$info;">원도: Sathiyam2k; 벡터화·수정: ZStardust, Wikimedia Commons. Public domain.</mark></em> <br><em><mark style="color:$info;">한글 표기·편집: 저자</mark></em></p></figcaption></figure>
 
 ## <mark style="color:green;">원인</mark>
 
@@ -70,6 +68,10 @@
 * 외상 없이 반복되거나 양측성·광범위한 결막하출혈 `조절되지 않는 고혈압` `출혈 경향`
 * 세균성 결막염에서 항균제 사용 24\~48시간 후에도 호전이 없거나, 바이러스성으로 판단한 결막염이 3주 이상 지속 `클라미디아 결막염` `HSV 결막염` `각막 침범`
 * 1차 치료에 반응하지 않는 만성 일측성 충혈 `안구 표면 종양` `약물 유발 충혈`
+
+##### <mark style="color:cyan;">결막충혈과 섬모체충혈의 비교</mark> <a href="#ciliary-flush" id="ciliary-flush"></a>
+
+<figure><img src="../.gitbook/assets/눈충혈.png" alt="" width="563"><figcaption><p><strong>전형적인 충혈 분포를 비교한 모식도</strong> (AI 생성)</p></figcaption></figure>
 
 ## <mark style="color:green;">진단</mark>
 
