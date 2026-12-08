@@ -46,7 +46,7 @@
 * 외안부 검진 : 결막·각막 이물 위치 확인
   * 눈꺼풀 뒤집기(lid eversion)로 <mark style="background-color:red;">위눈꺼풀</mark> 결막 확인 (개방 안구 손상이 배제된 경우에 한함) - <mark style="background-color:red;">위눈꺼풀</mark> 결막에 숨은 이물은 육안검사에서 놓치기 쉬움
 * Fluorescein 염색 후 세극등(또는 코발트블루 라이트)으로 각막 상피 결손 범위 확인
-* Seidel test&#x20;
+* Seidel test
   * 검사 '양성' : fluorescein 염색 부위에서 방수(aqueous humor)가 흘러나와 형광 색소가 옅어지며 흘러내리는 소견
   * '양성'이면 개방 안구 손상(open globe injury)을 강력히 시사 → 즉시 의뢰
   * '음성' 결과가 안구 관통을 완전히 배제하지는 않음 - 작은 상처는 저절로 밀폐(self-sealing)되거나 홍채·수정체낭 등 조직에 의해 일시적으로 막혀 위음성이 나올 수 있음
@@ -124,7 +124,7 @@ _※ 어느 단계에서든 Seidel 양성·개방 안구 손상 의심이 확인
 
 <p align="center"><strong>진단 및 치료 알고리듬</strong></p>
 
-<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AAO EyeWiki - Corneal Foreign Body;</mark></em> <br><em><mark style="color:$info;">MSD Manual Professional - Foreign Body Removal)</mark></em></p>
+<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AAO EyeWiki - Corneal Foreign Body;</mark></em><br><em><mark style="color:$info;">MSD Manual Professional - Foreign Body Removal)</mark></em></p>
 
 ***
 
@@ -138,14 +138,14 @@ _※ 어느 단계에서든 Seidel 양성·개방 안구 손상 의심이 확인
 
 * 즉시 세척을 시작 - 세척액을 고르느라 지연하지 않음
   * 세척액 : 생리식염수 또는 링거 젖산액; 바로 준비되지 않으면 깨끗한 수돗물로 먼저 시작
-  * 세척량은 고정되어 있지 않으며 통상 1\~2 L 이상 필요할 수 있음&#x20;
+  * 세척량은 고정되어 있지 않으며 통상 1\~2 L 이상 필요할 수 있음
   * 안과/응급의료기관 이송 중에도 세척을 중단하지 않음
   * 산·알칼리를 반대 성질의 용액으로 중화하려 하지 않음
 * 부식성 물질 노출 또는 화학손상 의심 시 증상 소실 여부와 관계없이 세척하면서 응급 안과 평가로 연결
 * 국소 마취 점안 후 세척하면 협조가 좋아짐 (마취를 위해 세척 시작을 늦추지 않음)
 * 콘택트렌즈 착용 중이면 세척을 시작한 뒤 세척 도중에 가능한 빨리 렌즈를 제거하고 세척을 계속함 (렌즈와 각막 사이에 화학물질이 남을 수 있음)
-* 세척 중 <mark style="background-color:red;">위눈꺼풀</mark>을 뒤집어 결막낭·결막원개에 남은 고형 입자(석회, 시멘트 가루 등)를 젖은 무균 면봉 등으로 제거&#x20;
-  * 남은 입자는 지속적인 손상을 일으킴&#x20;
+* 세척 중 <mark style="background-color:red;">위눈꺼풀</mark>을 뒤집어 결막낭·결막원개에 남은 고형 입자(석회, 시멘트 가루 등)를 젖은 무균 면봉 등으로 제거
+  * 남은 입자는 지속적인 손상을 일으킴
   * 개방 안구 손상이 의심되면 눈꺼풀 조작을 피하고 즉시 안과와 협의
 * 산성 손상은 응고 괴사로 손상이 국한되는 경향이 있음
 * 알칼리 손상(석회, 암모니아, 배수관 세정제 등)은 액화 괴사로 진행되어 더 깊고 광범위한 손상을 남길 수 있음 - 알칼리 노출은 특히 적극적 세척과 응급 안과 평가가 중요
@@ -160,13 +160,13 @@ _※ 어느 단계에서든 Seidel 양성·개방 안구 손상 의심이 확인
 ### <mark style="color:orange;">눈 표면 이물 제거</mark>
 
 * 아래 처치는 개방 안구 손상이 배제된 표면 이물에 적용함
-* 필요시 마취 안약(proparacaine 0.5% <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11ABBBBB0579">알카인</a>]</mark>) 사용 후 조작 (처치용; 처방 교부 금지 ☞ 아래 참조)
-* 생리식염수로 세척이 원칙; 즉시 세척이 필요한 상황에서는 깨끗한 수돗물 사용 가능&#x20;
+* 필요시 마취 안약(proparacaine 0.5% <mark style="color:blue;">\[</mark>[<mark style="color:blue;">알카인</mark>](https://www.health.kr/drug/A11ABBBBB0579)<mark style="color:blue;">]</mark>) 사용 후 조작 (처치용; 처방 교부 금지 ☞ 아래 참조)
+* 생리식염수로 세척이 원칙; 즉시 세척이 필요한 상황에서는 깨끗한 수돗물 사용 가능
   * 화학물질 노출 시에는 위 '화학 물질 노출 시 처치' 원칙에 따라 세척
 * 표면에 느슨하게 붙은 이물은 생리식염수로 적신 무균 면봉으로 부드럽게 들어 올려 제거함
 * 각막에 박힌 이물은 면봉으로 제거하려 하지 않고 의뢰 (면봉은 각막 상피를 넓게 벗겨낼 수 있음; 세극등 하 바늘 제거는 숙련자 시술)
 * 다발성 이물(폭발·분사 등)은 의뢰
-* 이물 제거 후 fluorescein staining으로 각막 상피 결손 및 Seidel sign 확인&#x20;
+* 이물 제거 후 fluorescein staining으로 각막 상피 결손 및 Seidel sign 확인
   * Seidel sign 양성 시 즉시 의뢰
 * 이물 제거 후 시력을 다시 측정하여 처치 전과 비교하고, 설명되지 않는 시력 저하가 지속되면 안과 평가로 연결함
 * 이물감 지속 시 반드시 위 눈꺼풀을 뒤집어 확인 (개방 안구 손상이 배제된 경우) - missed foreign body의 흔한 원인 중 하나; <mark style="background-color:red;">위눈꺼풀</mark> 결막에 숨어 있는 이물은 육안으로 놓치기 쉬움
@@ -175,19 +175,19 @@ _※ 어느 단계에서든 Seidel 양성·개방 안구 손상 의심이 확인
 
 * 항생제 사용의 구분
   * 불필요 : 이물이 완전히 제거되고 각막·결막 손상과 감염 소견이 없는 경우
-  * 예방적 사용 : 이물 제거 후 상피 결손이 있으나 침윤·궤양이 없는 경우&#x20;
+  * 예방적 사용 : 이물 제거 후 상피 결손이 있으나 침윤·궤양이 없는 경우
   * 감염 치료 : 침윤·궤양 등 감염성 각막염이 의심되는 경우에는 당일 안과 의뢰 (훨씬 빈번한 점안 등 별도 치료 판단 필요; 전방축농·천공 의심 또는 급격하고 심한 시력 저하 시 즉각 조치)
 * 감염 소견 없는 상피 결손에서는 현재 공급 가능한 스테로이드 비함유 항생제 안연고 또는 점안액을 선택함. 안연고는 윤활 효과를 겸하므로 고려할 수 있으나, 공급 여부·감염 위험·각막 상피 독성을 함께 판단함 (☞ [안과계 약제](037_1-ophthalmic-med.md))
-  * ofloxacin 0.3% 안연고 tid ×3\~5d <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A3780A0257"><mark style="background-color:red;">퀴노비드안연고</mark></a>]</mark> 등 - 제품별 공급 여부 확인
-  * tobramycin 안연고 tid ×3\~5d <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2019102100038"><mark style="background-color:red;">오큐라신안연고</mark></a>]</mark> - 각막 상피 독성 가능성을 고려하여 대안으로 사용; 공급 여부 확인
+  * ofloxacin 0.3% 안연고 tid ×3\~5d <mark style="color:blue;">\[</mark>[<mark style="background-color:red;"><mark style="color:blue;">퀴노비드안연고<mark style="color:blue;"></mark>](https://www.health.kr/drug/A11A3780A0257)<mark style="color:blue;">]</mark> 등 - 제품별 공급 여부 확인
+  * tobramycin 안연고 tid ×3\~5d <mark style="color:blue;">\[</mark>[<mark style="background-color:red;"><mark style="color:blue;">오큐라신안연고<mark style="color:blue;"></mark>](https://www.health.kr/drug/2019102100038)<mark style="color:blue;">]</mark> - 각막 상피 독성 가능성을 고려하여 대안으로 사용; 공급 여부 확인
   * 상피 손상이 있는 각막은 감염되기 쉬움을 유의
   * 각막 찰과상에서 예방적 항생제의 감염 예방·치유 촉진 효과에 관한 근거 확실성은 매우 낮음 <mark style="color:$info;">\[Cochrane 2025]</mark>. 이물 제거 후 상피 결손, 콘택트렌즈 관련 손상, 오염된 이물 등에서는 감염 위험을 고려하여 단기간 사용함
   * 광범위 quinolone 점안액은 콘택트렌즈 관련 손상, 오염된 유기물 이물 등 감염 고위험 상황에서 우선 고려 (불필요한 내성 선택압 방지)
 * 스테로이드 함유 점안제·안연고(항생제-스테로이드 복합제 포함)는 사용하지 않음 - 상피 치유 지연, 진균·HSV 각막염 악화 위험
 * 콘택트렌즈 착용자의 상피 결손 : _P. aeruginosa_ 위험을 고려하여 항녹농균 범위의 점안액 우선 선택
-  * levofloxacin 0.5% tid <mark style="color:blue;">\[<a href="https://health.kr/searchDrug/result_drug.asp?drug_cd=33yc4srelnsu1">오큐레보</a>]</mark>, ofloxacin 0.3% tid <mark style="color:blue;">\[<a href="https://health.kr/drug/A11A0030A0412">푸가신</a>]</mark>
+  * levofloxacin 0.5% tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오큐레보</mark>](https://health.kr/searchDrug/result_drug.asp?drug_cd=33yc4srelnsu1)<mark style="color:blue;">]</mark>, ofloxacin 0.3% tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">푸가신</mark>](https://health.kr/drug/A11A0030A0412)<mark style="color:blue;">]</mark>
   * moxifloxacin은 녹농균에 대한 감수성이 균주·지역별로 다르므로, 콘택트렌즈 관련 손상의 경험적 예방 처방례에서는 위 약제를 우선 예시함; 어떤 약제도 녹농균 효과를 일률적으로 보장하지 않음
-  * 또는 tobramycin 점안액 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A0430A0270">토브라</a>]</mark>; 연고 제형이 필요하면 ofloxacin 0.3% 안연고 <mark style="color:blue;">\[<mark style="background-color:red;">퀴노비드안연고</mark>]</mark> 등 (공급 여부 확인)
+  * 또는 tobramycin 점안액 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">토브라</mark>](https://www.health.kr/drug/A11A0430A0270)<mark style="color:blue;">]</mark>; 연고 제형이 필요하면 ofloxacin 0.3% 안연고 <mark style="color:blue;">\[</mark><mark style="background-color:red;"><mark style="color:blue;">퀴노비드안연고<mark style="color:blue;"></mark><mark style="color:blue;">]</mark> 등 (공급 여부 확인)
   * 눈 패치 금지, 렌즈 착용 중단
   * 상피 치유가 확인될 때까지 매일 추적
 * 예방적 항생제는 상피 치유와 증상 경과를 확인하여 필요한 최단 기간 사용함
@@ -195,10 +195,10 @@ _※ 어느 단계에서든 Seidel 양성·개방 안구 손상 의심이 확인
 * 눈 패치는 권장하지 않음 : 단순 각막 미란에서 치유를 촉진하지 않으며 통증 감소에도 유의한 이점이 없음 <mark style="color:$info;">\[Cochrane 2016]</mark>
 * 통증 조절 : 마취 안약의 가정용 처방·교부 금지
   * 경구 진통제(acetaminophen, ibuprofen)를 우선 고려
-    * <a href="https://www.health.kr/drug/2021082400002">타이레놀정500㎎</a>은 소화성궤양, 심한 간·신장애, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 복용 등 국내 제품 금기를 먼저 확인. Ibuprofen도 위장관 궤양·출혈 또는 그 병력, 심한 신장애·기관지천식 병력 등 제품별 금기 확인. NSAID 사용이 어렵다는 이유로 acetaminophen을 자동 대체하지 않음(001 참조)
+    * [타이레놀정500㎎](https://www.health.kr/drug/2021082400002)은 소화성궤양, 심한 간·신장애, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 복용 등 국내 제품 금기를 먼저 확인. Ibuprofen도 위장관 궤양·출혈 또는 그 병력, 심한 신장애·기관지천식 병력 등 제품별 금기 확인. NSAID 사용이 어렵다는 이유로 acetaminophen을 자동 대체하지 않음(001 참조)
     * Acetaminophen 함유 감기약·복합진통제와 중복 복용하지 않으며, 모든 제품을 합산한 1일 총량과 환자별 상한을 확인
   * 국소 NSAID 점안액 : 일부 제제는 단순 각막 찰과상의 48시간 이내 통증·경구 진통제 사용 감소 효과가 있으나 <mark style="color:$info;">\[Acad Emerg Med 2021]</mark>, 이 결과를 모든 성분에 일괄 적용하지 않음
-    * bromfenac 0.1% <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2015102100001">브로낙</a>]</mark>은 각막 찰과상 진통의 직접 근거가 제한적이고 허가 외 사용에 해당하므로 일반 처방례에는 포함하지 않음; 필요 시 안과에서 각막 상태를 확인하고 단기 사용 여부를 개별 판단
+    * bromfenac 0.1% <mark style="color:blue;">\[</mark>[<mark style="color:blue;">브로낙</mark>](https://www.health.kr/drug/2015102100001)<mark style="color:blue;">]</mark>은 각막 찰과상 진통의 직접 근거가 제한적이고 허가 외 사용에 해당하므로 일반 처방례에는 포함하지 않음; 필요 시 안과에서 각막 상태를 확인하고 단기 사용 여부를 개별 판단
     * 경구 진통제를 우선하고 필요한 경우 짧게 보조적으로 사용
     * 각막 상피 결손이 크거나 지속되는 경우, 스테로이드 병용, 안과 수술 후 등 고위험군에서는 각막 융해(corneal melt) 등 각막 합병증 위험이 증가하므로 사용을 자제하거나 안과와 상의 후 사용
     * 투여 중 상피 결손이 확대되거나 치유 지연·침윤이 나타나면 중단하고 안과 평가
@@ -249,6 +249,7 @@ _※ 2024년 ACEP는 엄격하게 선별한 성인 단순 각막 미란(simple c
 > 타이레놀 500 ㎎  1T tid prn  (통증 시)
 > ※ 소화성궤양·심한 간/신장애·aspirin 천식 병력·TCA 복용 등 제품별 금기 확인(001 참조); 다른 acetaminophen 함유 제품과 중복 복용하지 않음
 > ```
+>
 > 약제 정보: [<mark style="background-color:red;">퀴노비드안연고</mark>·0.3%](https://www.health.kr/drug/A11A3780A0257) · [<mark style="background-color:red;">오큐라신안연고</mark>·0.3%](https://www.health.kr/drug/2019102100038) · [타이레놀·500 ㎎](https://www.health.kr/drug/2021082400002)
 >
 > _✽이 처방례는 감염 소견이 없는 이물 제거 후 상피 결손에 적용함. 감염성 각막염 의심 시 당일 의뢰; 전방축농·천공 의심 또는 급격하고 심한 시력 저하 시 즉각 조치. 현재 공급 가능한 스테로이드 비함유 항생제 안연고 또는 점안액을 감염 위험에 따라 수일간 사용하며, 재진 시 상피 치유와 증상 경과에 따라 중단·변경함. 처방 전 공급 여부를 확인하며, 안연고의 윤활 효과와 각막 상피 독성을 함께 고려함. 오큐라신은 각막 상피 독성 가능성을 고려하여 대안으로 사용. 이물 완전 제거 후 각막·결막 손상과 감염 소견이 없으면 항생제 불필요. 통증은 경구 진통제를 우선하고, 통증이 지속되면 재평가함. 브로낙은 해당 적응증의 직접 근거가 제한되고 각막 치유 지연 위험이 있어 일반 처방례에서 제외하며, 필요한 경우 안과에서 개별 판단함. 스테로이드 복합 안연고와 마취 안약은 처방하지 않음_
@@ -261,6 +262,7 @@ _※ 2024년 ACEP는 엄격하게 선별한 성인 단순 각막 미란(simple c
 > 타이레놀 500 ㎎  1T tid prn  (통증 시)
 > ※ 소화성궤양·심한 간/신장애·aspirin 천식 병력·TCA 복용 등 제품별 금기 확인(001 참조); 다른 acetaminophen 함유 제품과 중복 복용하지 않음
 > ```
+>
 > 약제 정보: [오큐레보점안액·0.5%](https://health.kr/searchDrug/result_drug.asp?drug_cd=33yc4srelnsu1) · [푸가신 점안액·0.3%](https://health.kr/drug/A11A0030A0412) · [타이레놀·500 ㎎](https://www.health.kr/drug/2021082400002)
 >
 > _✽이 처방례는 감염 소견이 없는 이물 제거 후 상피 결손에 적용함. 감염성 각막염 의심 시 당일 의뢰; 전방축농·천공 의심 또는 급격하고 심한 시력 저하 시 즉각 조치. 콘택트렌즈 착용자는 P. aeruginosa 각막 궤양 위험이 높으므로 항녹농균 범위의 점안액 우선 선택(대안 : 토브라점안액). 눈 패치 금지, 렌즈 착용 중단, 상피 치유 확인까지 매일 추적. 각막 침윤 여부를 반드시 확인. quinolone은 필요 최단 기간 사용_
@@ -280,7 +282,7 @@ _※ 2024년 ACEP는 엄격하게 선별한 성인 단순 각막 미란(simple c
 > **먹는 진통제 사용 안내**
 >
 > * 타이레놀은 통증이 있을 때 처방받은 용량만 복용하십시오. 감기약·다른 진통제에도 같은 성분이 들어 있을 수 있으므로 임의로 추가하지 마십시오.
-> * <a href="https://www.health.kr/drug/A11A0570B0082">에트라빌</a>·<a href="https://www.health.kr/drug/A11A1130A0032">센시발</a> 등 삼환계 항우울제 복용, 위궤양, 심한 간·콩팥 질환, 진통제로 유발된 천식 병력이 있으면 복용 전에 의료진에게 알리십시오. 해당 제품의 투여 금기를 확인해야 합니다.
+> * [에트라빌](https://www.health.kr/drug/A11A0570B0082)·[센시발](https://www.health.kr/drug/A11A1130A0032) 등 삼환계 항우울제 복용, 위궤양, 심한 간·콩팥 질환, 진통제로 유발된 천식 병력이 있으면 복용 전에 의료진에게 알리십시오. 해당 제품의 투여 금기를 확인해야 합니다.
 
 > **항생제 점안액 사용 안내**
 >
@@ -330,7 +332,6 @@ _※ 2024년 ACEP는 엄격하게 선별한 성인 단순 각막 미란(simple c
 * [약학정보원. 오큐라신안연고 허가정보.](https://www.health.kr/drug/2019102100038) - 농도·도포량·용법
 * [약학정보원. 브로낙점안액 허가정보.](https://www.health.kr/drug/2015102100001) - 각막 치유 지연·각막 합병증
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인; acetaminophen·ibuprofen의 제품별 금기와 복합제 중복 투여 여부 확인
-
 
 ***
 
