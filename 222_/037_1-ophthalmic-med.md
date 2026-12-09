@@ -251,11 +251,11 @@ MGD·안구주사·만성 눈꺼풀염에 대한 경구 tetracycline계·azithro
 
 ### <mark style="color:orange;">특정 감염의 전신 항생제</mark>
 
-<table><thead><tr><th width="160">질환</th><th>성인 치료 예</th><th>추가 조치</th></tr></thead><tbody><tr><td><strong>성인 클라미디아 결막염</strong></td><td>doxycycline 100 ㎎ bid ×7일<br>대체 : azithromycin 1 g PO 1회<br>임신부 : azithromycin 1 g PO 1회<br>✽azithromycin 1 g = 250 ㎎ 4정 또는 500 ㎎ 2정</td><td>생식기 감염 검사, 성 파트너 평가·치료 및 재감염 예방. 소아는 연령·체중별 지침 적용</td></tr><tr><td><strong>성인 임균 결막염</strong></td><td>ceftriaxone 1 g IM 1회¹⁾</td><td>즉시 안과·감염 전문 평가, 검체 채취와 생리식염수 1회 세척 고려. 클라미디아가 배제되지 않으면 doxycycline 100 ㎎ bid ×7일 추가(임신부는 azithromycin 1 g 경구 1회)</td></tr><tr><td><strong>급성 누낭염</strong></td><td>경증 성인은 amoxicillin/clavulanate <a href="https://health.kr/drug/A11A1130A0289"><mark style="color:blue;">오구멘틴</mark></a> 등 지역 감수성에 맞는 전신 항생제; 용량과 대체약은 누낭염 챕터 참고 (☞ <a href="043_-dacryocystitis.md">누낭염</a>)</td><td>당일 안과 평가. 농양·전신 증상·안와 침범·면역저하 시 영상·배농·정주 항생제 판단</td></tr><tr><td><strong>눈꺼풀앞연조직염</strong></td><td>안와 침범을 배제한 경증 성인에서 amoxicillin/clavulanate 500/125 ㎎ tid <mark style="color:blue;">오구멘틴</mark> 등 경구요법</td><td>안구운동통·운동제한·안구돌출·복시·시력저하가 있으면 안와연조직염으로 응급 이송. 소아·중증은 별도 지침 적용</td></tr></tbody></table>
+<table><thead><tr><th width="160">질환</th><th>성인 치료 예</th><th>추가 조치</th></tr></thead><tbody><tr><td><strong>성인 클라미디아 결막염</strong></td><td>doxycycline 100 ㎎ bid ×7일<br>대체 : azithromycin 1 g PO 1회<br>임신부 : azithromycin 1 g PO 1회<br>✽azithromycin 1 g = 250 ㎎ 4정 또는 500 ㎎ 2정</td><td>생식기 감염 검사, 성 파트너 평가·치료 및 재감염 예방. 소아는 연령·체중별 지침 적용</td></tr><tr><td><strong>성인 임균 결막염</strong></td><td>ceftriaxone 1 g IM 1회¹⁾</td><td>즉시 안과·감염 전문 평가, 검체 채취와 생리식염수 1회 세척 고려. 클라미디아가 배제되지 않으면 doxycycline 100 ㎎ bid ×7일 추가(임신부는 azithromycin 1 g 경구 1회)</td></tr><tr><td><strong>급성 누낭염</strong></td><td>경증 성인은 amoxicillin/clavulanate <a href="https://health.kr/drug/A11A1130A0289"><mark style="color:blue;">오구멘틴</mark></a> 등 지역 감수성에 맞는 전신 항생제; 용량과 대체약은 누낭염 챕터 참고 (☞ <a href="043_-dacryocystitis.md">누낭염</a>)</td><td>당일 안과 평가. 농양·전신 증상·안와 침범·면역저하 시 영상·배농·정주 항생제 판단</td></tr><tr><td><strong>안와사이막앞연조직염</strong></td><td>안와 침범을 배제한 경증 성인에서 amoxicillin/clavulanate 500/125 ㎎ tid <mark style="color:blue;">오구멘틴</mark> 등 경구요법</td><td>안구운동통·운동제한·안구돌출·복시·시력저하가 있으면 안와연조직염으로 응급 이송. 소아·중증은 별도 지침 적용</td></tr></tbody></table>
 
 > ¹⁾_근주 시 제품 설명서의 조제법에 따라 1% lidocaine으로 용해할 수 있음. lidocaine 과민·금기를 확인하고, lidocaine으로 용해한 주사액은 정맥투여 금지_
 
-* 클라미디아·임균 결막염의 성인 전신 항생제 예는 해당 감염 지침을 참고 <mark style="color:$info;">\[CDC 2021]</mark>. 급성 누낭염·눈꺼풀앞연조직염은 별도 진료 지침과 지역 감수성에 따라 치료를 조정함
+* 클라미디아·임균 결막염의 성인 전신 항생제 예는 해당 감염 지침을 참고 <mark style="color:$info;">\[CDC 2021]</mark>. 급성 누낭염·안와사이막앞연조직염은 별도 진료 지침과 지역 감수성에 따라 치료를 조정함
 
 ## <mark style="color:green;">기타 안과 약제</mark>
 

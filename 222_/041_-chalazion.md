@@ -37,14 +37,14 @@
 
 * 안구 돌출, 안구 운동 제한 또는 안구 운동 시 통증, 복시, 원인이 확인되지 않은 시력 저하 또는 상대구심동공운동장애(RAPD) `안와연조직염` `골막하·안와 농양`
 * 눈꺼풀의 국소 압통과 구별되는 심한 안구 통증 또는 뚜렷한 눈부심 `각막염` `포도막염` `급성 폐쇄각녹내장`
-* 전신 독성·의식 변화·패혈증 의심 소견, 또는 빠르게 악화하는 중증 눈꺼풀 감염 `중증 눈꺼풀앞연조직염` `안와연조직염`
+* 전신 독성·의식 변화·패혈증 의심 소견, 또는 빠르게 악화하는 중증 눈꺼풀 감염 `중증 안와사이막앞연조직염` `안와연조직염`
 * 눈꺼풀 부종으로 안구 운동·시력·동공 진찰이 불가능한 경우 `안와연조직염`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* **(당일)** 통증 없던 결절에 통증·압통·발적·열감이 새로 생기며 눈꺼풀 전체로 퍼지는 경우 `눈꺼풀앞연조직염`
-* **(당일)** 영유아 또는 면역저하자의 눈꺼풀 연조직염 `눈꺼풀앞연조직염`
-* **(당일)** Hib 예방접종 미완료 소아의 눈꺼풀 연조직염 `중증 눈꺼풀앞연조직염`
+* **(당일)** 통증 없던 결절에 통증·압통·발적·열감이 새로 생기며 눈꺼풀 전체로 퍼지는 경우 `안와사이막앞연조직염`
+* **(당일)** 영유아 또는 면역저하자의 눈꺼풀 연조직염 `안와사이막앞연조직염`
+* **(당일)** Hib 예방접종 미완료 소아의 눈꺼풀 연조직염 `중증 안와사이막앞연조직염`
 * 각막 압박·시력 저하를 동반한 큰 병변 `유발 난시`
 * 어린 소아에서 동공을 가리거나 각막을 누르는 큰 위눈꺼풀 병변, 지속되는 기계적 눈꺼풀처짐 `가림약시` `유발 난시`
 * **(당일)** 소아의 재발성·다발성 병변에 만성 충혈, 눈부심, 각막 혼탁이 동반되지만 위의 즉각 조치 소견은 없는 경우 `눈꺼풀각결막염`
@@ -56,9 +56,9 @@
 * 보존 치료 2\~4주 후에도 호전이 없는 경우 `치료 저항성 콩다래끼`
 
 {% hint style="danger" %}
-**안와연조직염**(Orbital cellulitis) **vs <mark style="background-color:red;">눈꺼풀앞연조직염</mark>**(Preseptal cellulitis) **임상 감별**
+**안와연조직염**(Orbital cellulitis) **vs <mark style="background-color:red;">안와사이막앞연조직염</mark>**(Preseptal cellulitis) **임상 감별**
 
-| 항목               | 안와연조직염 | <mark style="background-color:red;">눈꺼풀앞연조직염</mark>                          |
+| 항목               | 안와연조직염 | <mark style="background-color:red;">안와사이막앞연조직염</mark>                          |
 | ---------------- | ------------------------------------------------- | ---------------------------------- |
 | 안구 운동 시 통증       | 있음                                                | 없음                                 |
 | 안구 운동 제한·복시      | 있음                                                | 없음                                 |
@@ -138,7 +138,7 @@ flowchart TD
     class HD,CH,REF1,CONS,F,REF2 care
 ```
 
-> ¹⁾_<mark style="background-color:red;">눈꺼풀앞연조직염</mark>이 의심되면 당일 평가와 적절한 항생제 치료를 먼저 시행하며, 악성 의심 단서가 함께 있어도 생검 검토 때문에 감염 치료를 미루지 않음_
+> ¹⁾_<mark style="background-color:red;">안와사이막앞연조직염</mark>이 의심되면 당일 평가와 적절한 항생제 치료를 먼저 시행하며, 악성 의심 단서가 함께 있어도 생검 검토 때문에 감염 치료를 미루지 않음_
 
 <p align="center"><strong>콩다래끼 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ophthalmic Plast Reconstr Surg 2025; Korean J Ophthalmol 2025)</mark></em></p>
 
@@ -156,7 +156,7 @@ flowchart TD
 * 처음 진료 시 이미 약 2개월 이상 경과한 병변은 보존 치료 효과가 낮으므로 처음부터 안과 의뢰하여 침습적 치료를 고려할 수 있음
   * 2개월은 확립된 절단값이 아니라 침습적 치료를 일찍 고려할 시점으로 제안된 기준임 <mark style="color:$info;">\[Acta Ophthalmol 2018]</mark>
 * 항생제는 단순 콩다래끼나 재발만을 이유로 일률적으로 사용하지 않음
-  * <mark style="background-color:red;">눈꺼풀앞연조직염</mark>·안와연조직염 등 명확한 감염 또는 동반된 MGD·ocular rosacea·만성 눈꺼풀염의 선택적 치료에만 고려
+  * <mark style="background-color:red;">안와사이막앞연조직염</mark>·안와연조직염 등 명확한 감염 또는 동반된 MGD·ocular rosacea·만성 눈꺼풀염의 선택적 치료에만 고려
 
 {% hint style="info" %}
 <mark style="background-color:red;">대한안과성형외과학회(KSOPRS) 회원 설문에서도 콩다래끼 치료 전략(보존 치료 기간, 병변 내 주사와 절개·소파술 중 선호 등)은 시술자마다 차이가 있었음</mark> <mark style="color:$info;">\[Korean J Ophthalmol 2025]</mark>
@@ -228,7 +228,7 @@ flowchart TD
   * <mark style="background-color:red;">같은 연구에서 항염 목적의 용량·기간(azithromycin 1주 초과, doxycycline 2주 초과 등)으로 사용한 항생제는</mark> 콩다래끼 재발 감소와 연관되었으나(보정 RR 0.16, 95% CI 0.05\~0.58), 교란 가능성과 하위분석의 한계가 있어 재발만을 이유로 일률적으로 처방하는 근거는 아님 <mark style="color:$info;">\[Eye Contact Lens 2022]</mark>
 * 통증·압통·농성 분비물이 새로 생기면 다래끼 또는 이차 감염 여부를 다시 평가
   * 국소 염증만으로 경구 항생제를 일률적으로 사용하지 않음
-* <mark style="background-color:red;">눈꺼풀앞연조직염</mark>(preseptal cellulitis)이 동반되면 당일 평가 후 원인과 중증도에 맞는 전신 항생제를 사용 (☞ 항생제 선택은 [다래끼](040_-hordeolum.md#drug-treatment) 참고)
+* <mark style="background-color:red;">안와사이막앞연조직염</mark>(preseptal cellulitis)이 동반되면 당일 평가 후 원인과 중증도에 맞는 전신 항생제를 사용 (☞ 항생제 선택은 [다래끼](040_-hordeolum.md#drug-treatment) 참고)
 * 안와연조직염이 의심되면 <mark style="background-color:red;">즉시 응급실로 의뢰하여 입원·정주 치료</mark>
 
 ### <mark style="color:orange;">동반 MGD·ocular rosacea·뒤눈꺼풀염의 선택적 항염 치료</mark>
