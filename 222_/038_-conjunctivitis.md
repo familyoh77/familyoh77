@@ -34,7 +34,7 @@
 * 축동(miosis)과 눈부심 `홍채염`
 * 이마·코끝(Hutchinson 징후) 대상포진 또는 눈꺼풀 헤르페스 수포 동반 충혈 `대상포진 눈병증` `HSV 각결막염`
 * <mark style="background-color:yellow;">콘택트렌즈 착용자의 충혈에 통증·눈부심·시력 변화·분비물·각막 이상 중 하나 이상 동반, 또는 감염성 각막염을 배제하기 어려운 경우</mark> `콘택트렌즈 관련 각막염`
-* 생후 4주(28일) 이내 신생아의 충혈 또는 결막 분비물 `신생아 결막염`
+* 생후 4주(28일) 이내 신생아의 <mark style="background-color:red;">결막 충혈과 분비물</mark> `신생아 결막염`
 * 거짓막 또는 시력에 영향을 주는 각막상피밑침윤 `유행각결막염 합병증`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
@@ -85,7 +85,7 @@
 
 **Atopic keratoconjunctivitis(AKC, 아토피각결막염)**
 
-* 위/아래 눈꺼풀(특히 아래 눈꺼풀)의 papillary 변화
+* 위/아래 눈꺼풀(특히 아래 눈꺼풀)의 <mark style="background-color:red;">유두반응</mark>
 * 주로 아토피피부염이 동반된 청장년
 * 만성 경과
 * 각막 합병증·원추각막 위험이 있어 안과 추적 필요
@@ -122,10 +122,10 @@
 
 ### <mark style="color:orange;">임상 양상</mark>
 
-* 수양성 분비물
+* <mark style="background-color:red;">수양성 분비물이 주로 나타남</mark>
   * 점액성 분비물이 섞이거나 아침에 눈가·속눈썹에 소량의 눈곱이 말라붙을 수 있음
 * 모래 느낌, 눈부심, 눈물 증가
-* 결막 충혈 및 부종, 눈꺼풀 결막의 여포성(<mark style="background-color:red;">follicular</mark>) 변화
+* 결막 충혈 및 부종, 눈꺼풀 결막의 <mark style="background-color:red;">여포반응(follicular reaction)</mark>
 * 눈 이외 증상 : 귀앞 림프절 압통, 발열, 인두염
 * 치료 여부와 관계없이 발병 초기 수일간 증상이 더 심해질 수 있음
 
@@ -140,7 +140,7 @@
 ##### <mark style="color:cyan;">인두결막열 (Pharyngoconjunctival fever)</mark>
 
 * 원인 바이러스 : adenovirus(주로 3, 4, 7형)가 눈과 인두에 이환
-* 증상 : 인두염, 양측 결막염(눈꺼풀 결막의 충혈 및 follicular reaction), 고열, 귀앞 림프절병증
+* 증상 : 인두염, 양측 결막염(눈꺼풀 결막의 충혈 및 <mark style="background-color:red;">여포반응</mark>), 고열, 귀앞 림프절병증
 
 ##### <mark style="color:cyan;">유행각결막염 (Epidemic keratoconjunctivitis)</mark>
 
@@ -177,7 +177,8 @@
 ### <mark style="color:orange;">임상 양상</mark>
 
 * 점액농성 분비물이 지속적으로 나옴. 닦아내도 계속 다시 고임
-* 결막 충혈 및 부종, 눈꺼풀 결막의 papillary change
+* 결막 충혈 및 부종
+* <mark style="background-color:red;">눈꺼풀 결막의 유두반응(papillary reaction)이 나타날 수 있음</mark>
 * 가려움이 주증상인 경우는 드물고 국소 림프절 비대도 적음
   * 단, 가려움의 유무만으로 원인을 확정하지 않음
 
@@ -266,7 +267,7 @@
   * 속눈썹 찔림(첩모난생·눈꺼풀속말림), 잔류 이물, 콘택트렌즈, 습관적으로 눈 비비기
 * 증상 : 이물감, 눈물, 국소 또는 광범위 결막 충혈
   * 원인 부위와 맞닿은 곳에 국한된 충혈·점상 병변이 단서
-* 진단 : 눈꺼풀을 뒤집어 잔류 이물을 확인하고 fluorescein 염색으로 각막 손상 평가 (☞ 눈 이물)
+* 진단 : 눈꺼풀을 뒤집어 잔류 이물을 확인하고 fluorescein 염색으로 각막 손상 평가 (☞ [<mark style="background-color:red;">눈 이물</mark>](045_-foreign-body-eye.md))
 * 치료 : 원인 제거(이물·찔리는 속눈썹 제거, 렌즈 착용 중단)
   * 자극 증상에는 필요시 무보존제(일회용) 인공눈물 사용
   * 각막상피 결손이 있으면 국소 항생제를 고려하고, 단순 결막 자극에는 일률적으로 사용하지 않음
@@ -275,9 +276,9 @@
 ### <mark style="color:orange;">외상성 결막염</mark>
 
 * 원인 : 둔상·찰과상·열상 등 급성 손상
-* 증상 : 결막 충혈, 눈물, 이물감; 결막밑출혈이 동반될 수 있음 (☞ 결막하출혈)
+* 증상 : 결막 충혈, 눈물, 이물감; <mark style="background-color:red;">결막하출혈</mark>이 동반될 수 있음 (☞ [<mark style="background-color:red;">결막하출혈</mark>](044_-subconj-hemorrhage.md))
 * 평가 : 개방손상·잔류 이물·각막찰과상 여부를 먼저 확인
-  * 개방손상 의심 소견 : 시력저하, 동공 변형(물방울 모양), 앞방출혈, 광범위 결막밑출혈·결막 열상, 금속 망치질·연마 등 고속 비산물에 의한 손상
+  * 개방손상 의심 소견 : 시력저하, 동공 변형(물방울 모양), 앞방출혈, 광범위 <mark style="background-color:red;">결막하출혈</mark>·결막 열상, 금속 망치질·연마 등 고속 비산물에 의한 손상
 * 치료
   * 개방손상이 의심되면 눈을 누르거나 세척·점안하지 말고 단단한 보호대를 댄 뒤 응급 이송
   * 각막찰과상이 있으면 국소 항생제를 사용하고, 단순 결막 자극에는 일률적으로 사용하지 않음
@@ -285,7 +286,9 @@
 
 ### <mark style="color:orange;">신생아 결막염</mark>
 
-* 생후 4주(28일) 이내의 충혈·분비물은 임균, 클라미디아, HSV, 기타 세균 및 화학성 원인을 감별하기 위해 당일 평가
+* <mark style="background-color:red;">생후 4주(28일) 이내에 결막 충혈과 함께 분비물·눈꺼풀 부종이 있으면</mark> 임균, 클라미디아, HSV, 기타 세균 및 화학성 원인을 감별하기 위해 당일 평가
+  * <mark style="background-color:red;">결막 충혈 없이 눈물 고임과 눈곱만 반복되면 선천 코눈물관 폐쇄가 흔한 원인</mark> (☞ [<mark style="background-color:red;">누낭염</mark>](043_-dacryocystitis.md))
+  * <mark style="background-color:red;">눈 안쪽 구석(내안각)의 부기·발적이 있으면 누낭염 또는 누낭류를 고려하여 당일 평가</mark>
   * 수포·각막 병변 또는 전신증상이 있으면 신생아 HSV 감염 고려
 * 임균성은 출생 후 2\~5일경 심한 화농성 분비물로 나타날 수 있으며 각막 천공 위험이 있어 응급
   * 치료 : 파종감염이 없는 임균성 안염에서는 ceftriaxone 25\~50 ㎎/㎏ IV 또는 IM 1회(최대 250 ㎎)
@@ -529,8 +532,8 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 
 | 상황                         | <mark style="background-color:red;">사용 가능한 예</mark>                                                                                                                                          | 비고                                 |
 | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
-| 일반 세균 결막염                  | tobramycin 점안액 [<mark style="color:blue;">토브라</mark>](https://health.kr/drug/A11A0430A0270)                                                                                                  | 성인 4시간마다 1\~2방울; 제품별 허가 용법·기간 확인   |
-| 콘택트렌즈 관련 세균성 결막염 또는 녹농균 위험 | levofloxacin 0.5% [<mark style="color:blue;">오큐레보</mark>](https://health.kr/drug/33yc4srelnsu1), ofloxacin 0.3% [<mark style="color:blue;">푸가신</mark>](https://health.kr/drug/A11A0030A0412) | 각막염 의심 시 즉시 안과 평가; 제품별 허가 용법·기간 확인 |
+| **일반 세균 결막염**              | tobramycin 점안액 [<mark style="color:blue;">토브라</mark>](https://health.kr/drug/A11A0430A0270)                                                                                                  | 성인 4시간마다 1\~2방울; 제품별 허가 용법·기간 확인   |
+| **콘택트렌즈 관련 세균성 결막염 또는 녹농균 위험** | levofloxacin 0.5% [<mark style="color:blue;">오큐레보</mark>](https://health.kr/drug/33yc4srelnsu1), ofloxacin 0.3% [<mark style="color:blue;">푸가신</mark>](https://health.kr/drug/A11A0030A0412) | 각막염 의심 시 즉시 안과 평가; 제품별 허가 용법·기간 확인 |
 
 > _<mark style="color:$info;">Ref. Chen YY, et al. Antibiotics versus placebo for acute bacterial conjunctivitis. Cochrane Database Syst Rev 2023;3:CD001211</mark>_
 
@@ -708,7 +711,7 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 > * 눈이 충혈되면서 **시력이 흐려지거나 떨어지는** 경우 - 즉시 내원
 > * **심한 눈의 통증** 또는 두통이 동반되는 경우 - 즉시 내원
 > * 강한 빛을 보기 힘들 정도로 **눈부심이 심해지는** 경우 - 즉시 내원
-> * 생후 28일 이내 신생아에게 눈 충혈이나 분비물이 나타나면 당일 진료; 고름이 많거나 눈꺼풀이 심하게 붓거나 눈동자 앞이 흐리면 즉시 응급실
+> * 생후 28일 이내 신생아의 <mark style="background-color:red;">흰자위가 붉어지면서 눈곱이 나오면</mark> 당일 진료; 고름이 많거나 눈꺼풀이 심하게 붓거나 눈동자 앞이 흐리면 즉시 응급실
 > * 화학물질이 눈에 들어간 경우 - 즉시 충분히 씻어내면서 응급 진료
 
 ***
@@ -783,5 +786,6 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 * 항생제 안약 사용 후 24\~48시간이 지나도 좋아지지 않거나, 그 외 대증 치료 후 **5\~7일이 지나도 호전이 없는** 경우. 악화되거나 통증·눈부심·시력 저하가 생기면 기다리지 말고 진료받으십시오.
 * 콘택트렌즈 관련 결막염이 렌즈 중단 및 치료 후에도 호전되지 않고 **지속되는** 경우
 * <mark style="background-color:yellow;">콘택트렌즈 착용 중 충혈과 함께</mark> <mark style="background-color:yellow;">**통증·눈부심·시력 변화·눈곱이나 분비물**</mark><mark style="background-color:yellow;">이 생기거나 눈동자 앞에 흰 점·혼탁이 보이면 렌즈를 제거하고</mark> <mark style="background-color:yellow;">**당일 안과 진료**</mark><mark style="background-color:yellow;">를 받으십시오.</mark>
-* 생후 28일 이내 신생아에게 눈 충혈이나 분비물이 나타나는 경우. 고름이 많거나 눈꺼풀이 심하게 붓거나 눈동자 앞이 흐리면 즉시 응급실로 가십시오.
+* 생후 28일 이내 신생아의 <mark style="background-color:red;">흰자위가 붉어지면서 눈곱이 나오는</mark> 경우. 고름이 많거나 눈꺼풀이 심하게 붓거나 눈동자 앞이 흐리면 즉시 응급실로 가십시오.
+  * <mark style="background-color:red;">흰자위가 붉지 않고 눈물이 고이거나 눈곱만 자주 끼는 것은 신생아에게 흔한 눈물길 막힘인 경우가 많으며, 대개 자라면서 좋아집니다. 진료 때 확인하십시오.</mark>
 * 화학물질이 눈에 들어간 경우 - 즉시 충분히 씻어내면서 응급 진료
