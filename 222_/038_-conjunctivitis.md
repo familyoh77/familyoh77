@@ -22,7 +22,7 @@
 * 생후 28일 이내 신생아의 다량 농성 분비물·현저한 <mark style="background-color:red;">눈꺼풀부종</mark>·각막 이상 `임균성 신생아 결막염`
 * <mark style="background-color:yellow;">빠르게 진행하는 각막 침윤·혼탁, 각막궤양·융해·천공 의심, 광범위 상피결손 또는 전방축농</mark> `세균각막염` `가시아메바각막염`
 * 동공 산대·대광반사 소실, 심한 안구통·두통·구역, 불빛 주위 달무리 `급성 폐쇄각발작`
-* 눈꺼풀 부종·홍반과 함께 안구돌출, 안구운동 시 통증·운동 제한, 복시 또는 시력저하(발열 유무와 무관) `안와연조직염`&#x20;
+* 눈꺼풀 부종·홍반과 함께 안구돌출, 안구운동 시 통증·운동 제한, 복시 또는 시력저하(발열 유무와 무관) `안와연조직염`
 * 화학물질의 안구 노출
 * 안구 개방손상 의심 소견(시력저하, 동공 변형, 앞방출혈, 고속 비산물 손상)
 
@@ -98,7 +98,7 @@
   * 양안의 증상 정도가 다르거나 국소 노출에 따라 편측 증상이 나타날 수 있음
   * 지속적인 편측 결막염은 이물·감염·독성 결막염 등 다른 원인을 우선 감별
 * 결막 충혈 및 부종, 눈꺼풀 부종
-* 눈꺼풀 결막의 유두반응(papillary reaction)이 나타날 수 있음  (☞ [follicles vs papillae 이미지](https://kyeyes.org/wp-content/uploads/2025/04/Tab-12.-Whats-Behind-the-Pink-Eye.pdf))
+* 눈꺼풀 결막의 유두반응(papillary reaction)이 나타날 수 있음 (☞ [follicles vs papillae 이미지](https://kyeyes.org/wp-content/uploads/2025/04/Tab-12.-Whats-Behind-the-Pink-Eye.pdf))
   * 크고 뚜렷한 유두(papillae)는 VKC·AKC·GPC를 시사
   * 단순 알레르기 결막염에서는 없거나 미세한 경우가 많음
 * 통년성 알레르겐과 계절성 알레르겐이 중복되면 증상이 보다 심하게 발생
@@ -119,15 +119,6 @@
   * 유행각결막염은 대개 2\~3주 내 호전되나 심하면 3\~4주 이상 지속될 수 있으며, 각막상피밑침윤에 의한 흐림·눈부심은 더 오래 남을 수 있음
 * 전염 기간 : 일률적으로 정하기는 어려우나 아데노바이러스 결막염은 증상 발현 후 약 10\~14일(눈물·분비물·충혈이 있는 동안) 전파 가능
   * 유행각결막염은 특히 발병 후 약 2주간 전염력이 강함
-
-### <mark style="color:orange;">임상 양상</mark>
-
-* <mark style="background-color:red;">수양성 분비물이 주로 나타남</mark>
-  * 점액성 분비물이 섞이거나 아침에 눈가·속눈썹에 소량의 눈곱이 말라붙을 수 있음
-* 모래 느낌, 눈부심, 눈물 증가
-* 결막 충혈 및 부종, 눈꺼풀 결막의 <mark style="background-color:red;">여포반응(follicular reaction)</mark>
-* 눈 이외 증상 : 귀앞 림프절 압통, 발열, 인두염
-* 치료 여부와 관계없이 발병 초기 수일간 증상이 더 심해질 수 있음
 
 ### <mark style="color:orange;">종류</mark>
 
@@ -163,6 +154,15 @@
 * HSV 상피각막염이 의심되거나 수지상 상피결손이 있으면 안과 전문의 지시 없는 스테로이드 점안은 금기이며 당일 안과 의뢰. Red Flags의 즉각 조치 항목에 해당하면 즉시 이송
 * HSV 기질각막염 등에서는 항바이러스제와 함께 전문의가 스테로이드를 사용할 수 있음
 
+### <mark style="color:orange;">임상 양상</mark>
+
+* <mark style="background-color:red;">수양성 분비물이 주로 나타남</mark>
+  * 점액성 분비물이 섞이거나 아침에 눈가·속눈썹에 소량의 눈곱이 말라붙을 수 있음
+* 모래 느낌, 눈부심, 눈물 증가
+* 결막 충혈 및 부종, 눈꺼풀 결막의 <mark style="background-color:red;">여포반응(follicular reaction)</mark>
+* 눈 이외 증상 : 귀앞 림프절 압통, 발열, 인두염
+* 치료 여부와 관계없이 발병 초기 수일간 증상이 더 심해질 수 있음
+
 ## <mark style="color:green;">세균 결막염 (Bacterial Conjunctivitis)</mark> <a href="#bacterial-conjunctivitis" id="bacterial-conjunctivitis"></a>
 
 * 원인균 : 성인은 _S. aureu&#x73;_&#xAC00; 흔하고, 소아에서는 _H. influenzae_, _S. pneumoniae_, _M. catarrhalis_ 등이 흔함
@@ -173,14 +173,6 @@
   * 세균 감염이 의심되면 녹농균을 고려하며 각막염 위험 때문에 신속한 안과 평가 필요
 * 소아에서 급성 중이염이 동반된 결막염(결막염-중이염 증후군, 주로 _H. influenzae_)은 국소 항생제만으로 불충분하므로 경구 항생제로 치료
 * 균 동정 검사 적용대상 : 신생아, 면역 저하자, _N. gonorrhoeae_ 또는 _C. trachomatis_ 의심
-
-### <mark style="color:orange;">임상 양상</mark>
-
-* 점액농성 분비물이 지속적으로 나옴. 닦아내도 계속 다시 고임
-* 결막 충혈 및 부종
-* <mark style="background-color:red;">눈꺼풀 결막의 유두반응(papillary reaction)이 나타날 수 있음</mark>
-* 가려움이 주증상인 경우는 드물고 국소 림프절 비대도 적음
-  * 단, 가려움의 유무만으로 원인을 확정하지 않음
 
 ### <mark style="color:orange;">종류</mark>
 
@@ -203,6 +195,14 @@
 * 증상 : 보통 편측으로 시작하는 만성 여포결막염, 점액농성 분비물, 귀앞 림프절 압통
 * 관련 인자 : 직간접 생식기 접촉
 * 일반 국소 항생제에 반응하지 않는 경우 의심
+
+### <mark style="color:orange;">임상 양상</mark>
+
+* 점액농성 분비물이 지속적으로 나옴. 닦아내도 계속 다시 고임
+* 결막 충혈 및 부종
+* <mark style="background-color:red;">눈꺼풀 결막의 유두반응(papillary reaction)이 나타날 수 있음</mark>
+* 가려움이 주증상인 경우는 드물고 국소 림프절 비대도 적음
+  * 단, 가려움의 유무만으로 원인을 확정하지 않음
 
 ## <mark style="color:green;">기타</mark>
 
@@ -293,7 +293,7 @@
 * 임균성은 출생 후 2\~5일경 심한 화농성 분비물로 나타날 수 있으며 각막 천공 위험이 있어 응급
   * 치료 : 파종감염이 없는 임균성 안염에서는 ceftriaxone 25\~50 ㎎/㎏ IV 또는 IM 1회(최대 250 ㎎)
   * ceftriaxone 금기 : 월경 후 연령 41주 미만인 미숙아(재태연령+출생 후 연령), 황달·고빌리루빈혈증·저알부민혈증·산증 등 빌리루빈 결합 장애가 예상되는 신생아, 칼슘 함유 정맥수액이 필요하거나 예상되는 생후 28일 이내 신생아에는 사용하지 않음(IM 투여도 동일)
-  * 대안 : cefotaxime 100 ㎎/㎏ IV 또는 IM 1회 (cefotaxime 주사제). CDC는 정맥 칼슘 투여로 ceftriaxone을 사용할 수 없는 경우의 대안으로 제시하며, 다른 금기 상황에서는 소아청소년과·감염 전문가 협의하에 적용
+  * 대안 : cefotaxime 100 ㎎/㎏ IV 또는 IM 1회 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">세포탁심나트륨주</mark>](https://health.kr/drug/A11A2140A0128)<mark style="color:blue;">]</mark>. CDC는 정맥 칼슘 투여로 ceftriaxone을 사용할 수 없는 경우의 대안으로 제시하며, 다른 금기 상황에서는 소아청소년과·감염 전문가 협의하에 적용
   * 패혈증·관절염·수막염 등 파종감염을 평가하고, 파종감염이 있으면 위 단회 요법이 아닌 별도의 전신 치료 적용
 * 클라미디아성은 흔히 출생 후 5\~12일경 발생. 결막 검체와 함께 임균도 검사하고, 국소 항생제만으로는 불충분하므로 전신 치료 필요
   * 표준 치료 : erythromycin base 또는 ethylsuccinate 50 ㎎/㎏/d PO, 4회 분할 ×14d. 치료 성공률이 완전하지 않아 임상 추적 및 <mark style="background-color:red;">필요시</mark> 재치료
@@ -339,19 +339,15 @@ flowchart TD
     R1 -- "아니요" --> R2["Red Flags의 당일 안과 평가 <br/>항목에 해당?"]
     R2 -- "예" --> Refer["당일 안과 평가"]
     R2 -- "아니요" --> Q1["심한 가려움이 주증상?"]
-    Q1 -- "예" --> Allergy["알레르기 가능성 평가·<br/>원인별 치료"]
+    Q1 -- "예" --> Allergy["알레르기 가능성 평가·<br/>원인별 치료<br/>•재평가: 1차 치료 5~7일"]
     Q1 -- "아니요" --> Q2["닦아내도 점액농성 분비물이<br/>계속 다시 고임?"]
-    Q2 -- "예" --> Bact["세균성 가능성 평가·<br/>선택적 항생제"]
-    Q2 -- "아니요" --> Viral["바이러스·건성안·<br/>독성·자극 감별"]
-    Allergy --> F0["1차 치료 5~7일에도 <br/>무호전?"]
-    Bact --> F1["항생제 점안 24~48시간 또는<br/>대증 치료 5~7일 후에도 <br/>무호전?"]
-    Viral --> F2["5~7일 내 무호전 또는<br/>3주 이상 지속?"]
-    F0 -- "예" --> Reeval["진단·치료 재평가 및 의뢰"]
-    F1 -- "예" --> Reeval
-    F2 -- "예" --> Reeval
-    F0 -- "아니요" --> Cont["원인별 치료·경과 관찰"]
-    F1 -- "아니요" --> Cont
-    F2 -- "아니요" --> Cont
+    Q2 -- "예" --> Bact["세균성 가능성 평가·<br/>선택적 항생제<br/>•재평가: 항생제 점안 24~48시간,<br/>•대증 치료 5~7일"]
+    Q2 -- "아니요" --> Viral["바이러스·건성안·<br/>독성·자극 감별<br/>•재평가: 5~7일 무호전,<br/>3주 이상 지속"]
+    Allergy --> F["재평가 기준에 해당?"]
+    Bact --> F
+    Viral --> F
+    F -- "예" --> Reeval["진단·치료 재평가 및 의뢰"]
+    F -- "아니요" --> Cont["원인별 치료·경과 관찰"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef question fill:#fff9c4,stroke:#ffe082
     classDef emergency fill:#f8d7da,stroke:#dc3545
@@ -360,7 +356,7 @@ flowchart TD
     classDef plain fill:#ECECFF,stroke:#9370DB
     classDef care fill:#e3f2ff,stroke:#2196f3
     class Start start
-    class R1,R2,Q1,Q2,F0,F1,F2 question
+    class R1,R2,Q1,Q2,F question
     class Emerg emergency
     class Refer caution
     class Allergy,Bact,Viral diagnosis
@@ -374,39 +370,41 @@ flowchart TD
 
 <p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ophthalmology 2024b; MMWR Recomm Rep 2021; CDC)</mark></em></p>
 
-
-
 ***
 
 ## <mark style="background-color:$warning;">Management</mark>
 
 ### <mark style="color:orange;">치료 방침</mark>
 
-* 콘택트렌즈 사용 중단 : 감염 증상이 완전히 소실되고 치료가 끝난 뒤, 필요하면 안과 확인 후 재개
-* 접촉 제한
+* **접촉** 제한
   * 감염성 결막염이 의심되면 손 위생과 분비물 관리를 철저히 하고 수건 등을 공유하지 않음
-  * 아데노바이러스 결막염의 전염 기간은 바이러스 결막염 항목 참조
-  * 유행각결막염 : 전염력이 강한 발병 후 약 2주 동안 손 위생을 철저히 하고 수영장·목욕탕·다중이용시설 및 <mark style="background-color:red;">밀접접촉</mark>을 제한
-  * 일반 감염성 결막염 : 발열·전신증상이 있거나 분비물이 많아 위생 관리 및 밀접접촉 회피가 어려우면 등교·출근을 제한
-    * 복귀 시점은 임상 상태, 업무·시설 특성 및 해당 기관 규정에 따라 판단
-* 알레르기성인 경우 알레르겐 회피
-* 감염성인 경우 최근 사용한 일회용 렌즈·케이스와 눈 화장품(특히 마스카라)을 폐기하고 재사용 렌즈는 제조사 지침에 따라 세척·소독. 각막염 의심 시 렌즈·케이스를 배양용으로 먼저 지참하도록 안내
-* 항생제 안약 : 세균성 결막염도 대부분 자연 치유되므로 경증에서는 대증 치료 또는 지연 처방을 고려
+    * 발열·전신증상이 있거나, 위생 관리 및 밀접접촉 회피가 어려우면 등교·출근을 제한
+    * 특히 유행각결막염은 전염력이 강한 발병 후 약 2주 동안 손 위생을 철저히 하고 수영장·목욕탕·다중이용시설 및 <mark style="background-color:red;">밀접접촉</mark>을 제한
+* **콘택트렌즈** 사용 중단 : 감염 증상이 완전히 소실되고 치료가 끝난 뒤, 필요하면 안과 확인 후 재개
+* **알레르기**성인 경우 알레르겐 회피
+* **감염**성인 경우 최근 사용한 일회용 렌즈·케이스와 눈 화장품(특히 마스카라)을 폐기하고 재사용 렌즈는 제조사 지침에 따라 세척·소독. 각막염 의심 시 렌즈·케이스를 배양용으로 먼저 지참하도록 안내
+* **항생제** 안약 : 세균 결막염도 대부분 자연 치유되므로 경증에서는 대증 치료 또는 지연 처방을 고려
   * 분비물이 많거나 증상이 지속되는 경우, 면역저하자 등 합병증 위험이 높은 경우에 치료 고려
+  * 등교·출근만을 목적으로 처방하지 않음
   * 콘택트렌즈 관련 충혈은 감염·비감염을 감별하고 세균성으로 판단되면 녹농균을 고려한 항생제와 신속한 안과 평가를 함께 시행(☞ [콘택트렌즈 관련 각결막염](038_-conjunctivitis.md#contact-lens-conjunctivitis))
-  * 불필요한 항생제 사용을 억제하고 임상적 적응증에 따라 결정. 등교·출근만을 목적으로 항생제를 처방하지 않음
-* <mark style="background-color:yellow;">스테로이드 점안액 주의 : 단순 결막염에 일상적으로 사용하지 않음. 안과 진단·추적하에 제한적으로 사용하며, 세극등·fluorescein 검사로 각막상피 결손·활동성 HSV 상피각막염을 배제하고 안압 및 추적 계획을 확인함. 이를 확인하기 어렵거나 각막 침범이 의심되면 처방보다 안과 의뢰를 우선</mark>
-* 안약 사용법 ☞ [안과계 약제](037_1-ophthalmic-med.md)
+* <mark style="background-color:yellow;">**스테로이드**</mark> <mark style="background-color:yellow;"></mark><mark style="background-color:yellow;">점안액 주의 : 단순 결막염에 일상적으로 사용하지 않음</mark>
+  * <mark style="background-color:yellow;">안과 진단·추적하에 제한적으로 사용하며, 세극등·fluorescein 검사로 각막상피 결손·활동성 HSV 상피각막염을 배제하고 안압 및 추적 계획을 확인함. 이를 확인하기 어렵거나 각막 침범이 의심되면 처방보다 안과 의뢰를 우선</mark>
+* **복귀** 시점 : 임상 상태, 업무·시설 특성 및 해당 기관 규정을 우선 적용
+  * 일반적인 복귀 기준
+    * 세균 결막염 : 분비물이 뚜렷이 줄면 복귀 가능. 항생제를 사용한 경우 흔히 치료 시작 24시간 후를 기준으로 함
+    * 바이러스 결막염 : 눈물·분비물이 뚜렷이 줄고 손 위생을 지킬 수 있으면 복귀 가능
+    * 유행각결막염 : 전염력이 강한 발병 후 약 2주를 기준으로 권고하는 경우가 많음
+    * 알레르기 결막염 : 전염되지 않으므로 제한 없음
 
 ### <mark style="color:orange;">안약제 종류</mark>
 
-<table data-search="false"><thead><tr><th width="175">계열</th><th>성분 (예)</th><th>특징</th></tr></thead><tbody><tr><td>이중작용<br>(항히스타민 + 비만세포 안정)</td><td>olopatadine <a href="https://health.kr/drug/A11ADDDDD0694"><mark style="color:blue;">파타놀</mark></a>, ketotifen, azelastine, epinastine, alcaftadine, bepotastine</td><td>주요 초기 치료. 수 분 내 가려움 완화와 예방 효과를 함께 가짐</td></tr><tr><td>항히스타민제</td><td>levocabastine, emedastine</td><td>빠른 증상 완화. 예방 효과는 제한적</td></tr><tr><td>비만세포 안정제</td><td>sodium cromoglicate, nedocromil, lodoxamide, NAAG, pemirolast</td><td>충분한 효과까지 1~2주. 계절 시작 전 또는 지속성·재발성에서 예방 목적</td></tr><tr><td>국소 NSAID</td><td>ketorolac, diclofenac</td><td>보조 치료. 국소 항히스타민제보다 효과 적음</td></tr><tr><td>국소 스테로이드</td><td>fluorometholone <a href="https://health.kr/drug/A11ABBBBB0296"><mark style="color:blue;">오큐메토론</mark></a>, loteprednol <a href="https://health.kr/drug/2016072500005"><mark style="color:blue;">로테프로</mark></a></td><td>1차 치료 불응 시 안과 진단 후 최단 기간 사용. 각막상피 결손·HSV 배제 및 안압·추적 계획 필수; 2주 미만도 안전이 보장되는 것은 아님</td></tr><tr><td>면역조절제</td><td>cyclosporine, tacrolimus</td><td>중증·스테로이드 의존성 VKC·AKC. 전문의 처방</td></tr><tr><td>혈관수축제</td><td>naphazoline, tetrahydrozoline</td><td>충혈만 일시 완화. 기본 치료가 아니며 3일(72시간) 이내</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="140">계열</th><th>성분 (예)</th><th>특징</th></tr></thead><tbody><tr><td>이중작용<br>(<strong>항히스타민 +</strong> <br><strong>비만세포 안정</strong>)</td><td>olopatadine <a href="https://health.kr/drug/A11ADDDDD0694"><mark style="color:blue;">파타놀</mark></a>, ketotifen, azelastine, epinastine, alcaftadine, bepotastine</td><td>주요 초기 치료. 수 분 내 가려움 완화와 예방 효과를 함께 가짐</td></tr><tr><td><strong>항히스타민제</strong></td><td>levocabastine, emedastine</td><td>빠른 증상 완화. 예방 효과는 제한적</td></tr><tr><td><strong>비만세포 안정제</strong></td><td>sodium cromoglicate, nedocromil, lodoxamide, NAAG, pemirolast</td><td>충분한 효과까지 1~2주. 계절 시작 전 또는 지속성·재발성에서 예방 목적</td></tr><tr><td><strong>국소 NSAID</strong></td><td>ketorolac, diclofenac</td><td>보조 치료. 국소 항히스타민제보다 효과 적음</td></tr><tr><td><strong>국소 스테로이드</strong></td><td>fluorometholone <a href="https://health.kr/drug/A11ABBBBB0296"><mark style="color:blue;">오큐메토론</mark></a>, loteprednol <a href="https://health.kr/drug/2016072500005"><mark style="color:blue;">로테프로</mark></a></td><td>1차 치료 불응 시 안과 진단 후 최단 기간 사용. 각막상피 결손·HSV 배제 및 안압·추적 계획 필수</td></tr><tr><td><strong>면역조절제</strong></td><td>cyclosporine, tacrolimus</td><td>중증·스테로이드 의존성 VKC·AKC. 전문의 처방</td></tr><tr><td><strong>혈관수축제</strong></td><td>naphazoline, tetrahydrozoline</td><td>충혈만 일시 완화. 기본 치료가 아니며 3일(72시간) 이내</td></tr></tbody></table>
 
-> 국내 유통 제품은 성분별로 확인.
+> _안약 사용법 ☞_ [_안과계 약제_](037_1-ophthalmic-med.md)
 >
 > _<mark style="color:$info;">NAAG=N-acetyl-aspartyl-glutamic acid, VKC=vernal keratoconjunctivitis, AKC=atopic keratoconjunctivitis.</mark>_
->
-> _<mark style="color:$info;">저자 재구성 (참고 문헌 : EAACI. Management of ocular allergy. Allergy 2019;74; Ophthalmology 2024b)</mark>_
+
+<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : EAACI. Management of ocular allergy. Allergy 2019;74; Ophthalmology 2024b)</mark></em></p>
 
 ## <mark style="color:green;">알레르기 결막염 치료</mark>
 
@@ -422,15 +420,16 @@ flowchart TD
 
 ### <mark style="color:orange;">경구 항히스타민제</mark>
 
-* 단순 알레르기 결막염에서는 국소 이중작용 점안제를 주요 초기 치료로 고려함. 다만 ARIA-EAACI 2024\~2025는 경구 2세대 항히스타민제를 점안 항히스타민제보다 조건부로 우선 제안하며, 빠른 안구 증상 완화가 필요하면 점안제를 선택할 수 있음. 동반 비염·건성안·환자 선호를 고려하여 결정함
+* 단순 알레르기 결막염에서는 국소 이중작용 점안제를 주요 초기 치료로 고려함
+* ARIA-EAACI 2024\~2025는 아주 빠른 안구 증상 완화가 필요한 경우를 제외하고 경구 2세대 항히스타민제를 점안 항히스타민제보다 우선 제안함(조건부 권고); 동반 비염·건성안·환자 선호를 고려하여 결정함
 * 경구제는 안구 건조를 유발할 수 있음 (☞ [항히스타민제](../231_/212_-antihistamines.md))
-* cetirizine : 10 ㎎ qd [<mark style="color:blue;">지르텍</mark>](https://health.kr/drug/A11ABBBBB2527)
+* cetirizine : 10 ㎎ qd \[[<mark style="color:blue;">지르텍</mark>](https://health.kr/drug/A11ABBBBB2527)<mark style="color:blue;">]</mark>
   * 알레르기성 결막염에 허가
   * 신기능 저하 : CrCl 30\~49 ㎖/min 5 ㎎ qd, 10\~29 ㎖/min 5 ㎎ 격일, ＜10 ㎖/min 금기
-* fexofenadine : 120 ㎎ qd [<mark style="color:blue;">알레그라</mark>](https://health.kr/drug/A11ABBBBB1393)
-  * 허가 적응증은 알레르기비염이므로 동반 비염이 있을 때 고려. 비염 없는 단독 결막염 치료는 허가 외 사용
+* fexofenadine : 120 ㎎ qd \[[<mark style="color:blue;">알레그라</mark>](https://health.kr/drug/A11ABBBBB1393)<mark style="color:blue;">]</mark>
+  * 허가 적응증은 알레르기비염이며, 비염 없는 단독 결막염 치료는 허가 외 사용
   * 신부전 환자는 60 ㎎ qd로 시작
-* loratadine : 10 ㎎ qd [<mark style="color:blue;">클라리틴</mark>](https://health.kr/drug/2009091800015)
+* loratadine : 10 ㎎ qd \[[<mark style="color:blue;">클라리틴</mark>](https://health.kr/drug/2009091800015)<mark style="color:blue;">]</mark>
   * 알레르기비염 관련 눈 증상에 허가. 비염 없는 단독 결막염 치료는 허가 외 사용
 
 {% hint style="info" %}
@@ -461,8 +460,11 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 * 사용 전 확인 : 세극등·fluorescein 검사로 각막상피 결손·HSV 각막염을 배제하고 안압 평가
 * 사용 2일 내 호전되지 않거나 악화되는 경우 사용을 재평가하고 안과 의뢰
 * 부작용 : 안압 상승(일부는 단기 사용 중에도 발생), HSV 등 감염 악화, 백내장(장기 사용)
-* 주의 : HSV 각막염, 진균 각막염 등 감염성 각막염에서 사용하면 각막 손상이 악화될 수 있음. 중증 VKC·AKC 또는 각막 침범 시 안과 의뢰
-* 가능한 짧은 기간 사용하고 조기 재평가. 10일 이상 사용하거나 반복 사용 시 안압 추적을 계획하며, 녹내장·스테로이드 반응 병력 등 위험인자가 있으면 더 일찍 확인. 반복·장기 사용 시 수정체 상태도 추적
+* 주의 : HSV 각막염, 진균 각막염 등 감염성 각막염에서 사용하면 각막 손상이 악화될 수 있음
+  * 중증 VKC·AKC 또는 각막 침범 시 안과 의뢰
+* 가능한 짧은 기간 사용하고 조기 재평가
+  * 10일 이상 사용하거나 반복 사용 시 안압 추적을 계획하며, 녹내장·스테로이드 반응 병력 등 위험인자가 있으면 더 일찍 확인
+  * 반복·장기 사용 시 수정체 상태도 추적
 * loteprednol 0.5% <mark style="color:blue;">\[로테프로]</mark>, fluorometholone 0.1% <mark style="color:blue;">\[오큐메토론]</mark>은 일부 강력한 스테로이드보다 안압 상승 위험이 상대적으로 낮을 수 있으나, 안압 상승·백내장·감염 악화 위험은 여전히 있음
 
 ### <mark style="color:orange;">비내 스테로이드</mark>
@@ -475,8 +477,8 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 * 적용 : <mark style="background-color:red;">VKC·AKC</mark>의 스테로이드 의존 환자에서 스테로이드 대체 고려
 * 이 약제의 사용을 고려할 정도의 심한 환자는 의뢰를 고려
 * 종류
-  * cyclosporine 0.1% [<mark style="color:blue;">아이커비스</mark>](https://health.kr/drug/2017032000007) : 만 4세\~18세 중증 봄철각결막염에 허가(질환이 있는 눈에 <mark style="background-color:red;">1방울</mark> qid). 허가와 급여 인정은 별개이므로 급여기준 확인
-  * 국소 cyclosporine 0.05% [<mark style="color:blue;">레스타시스</mark>](https://health.kr/drug/A11AOOOOO9647) : VKC·AKC는 허가 외 사용으로 건성안 급여기준에 해당하지 않아 비급여 가능
+  * cyclosporine 0.1% \[[<mark style="color:blue;">아이커비스</mark>](https://health.kr/drug/2017032000007)<mark style="color:blue;">]</mark> : 만 4세\~18세 중증 봄철각결막염에 허가(질환이 있는 눈에 <mark style="background-color:red;">1방울</mark> qid). 허가와 급여 인정은 별개이므로 급여기준 확인
+  * 국소 cyclosporine 0.05% \[[<mark style="color:blue;">레스타시스</mark>](https://health.kr/drug/A11AOOOOO9647)<mark style="color:blue;">]</mark> : VKC·AKC는 허가 외 사용으로 건성안 급여기준에 해당하지 않아 비급여 가능
   * tacrolimus : <mark style="background-color:red;">cyclosporine</mark>에 난치성인 경우; 점안제는 미허가, tacrolimus 연고의 눈꺼풀 도포도 허가 외
 * 활동성 또는 의심되는 안감염이 있으면 사용하지 않음. <mark style="background-color:yellow;">아이커비스는 안감염 병력, 안구·안구주변 악성 종양 또는 전암 병변에도 금기</mark>
 
@@ -492,14 +494,15 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 
 ## <mark style="color:green;">바이러스 결막염 치료</mark>
 
-* 아데노바이러스 등 흔한 바이러스 결막염은 대증 치료가 기본. <mark style="background-color:yellow;">HSV 각결막염 의심 시 당일 안과 의뢰하고 안과와 협의하여 항바이러스 치료를 시작함. 대상포진 눈병증이 의심되면 경구 항바이러스제를 신속히 시작하면서 당일 안과 의뢰하며, 안과 평가를 기다리느라 투약을 지연하지 않음</mark>
+* 아데노바이러스 등 흔한 바이러스 결막염은 대증 치료가 기본
+* <mark style="background-color:yellow;">HSV 각결막염 의심 시 당일 안과 의뢰하고 안과와 협의하여 항바이러스 치료를 시작함</mark>
+* <mark style="background-color:yellow;">대상포진 눈병증이 의심되면 경구 항바이러스제를 신속히 시작하면서 당일 안과 의뢰하며, 안과 평가를 기다리느라 투약을 지연하지 않음</mark>
 * 분비물 관리 : 소금물·비눗물 세척은 금기(각결막 손상·염증 악화 위험, 질병관리청). 깨끗한 물 또는 생리식염수에 적신 거즈로 눈꺼풀 바깥쪽 분비물만 부드럽게 닦아냄
-* 냉찜질, 인공 눈물 : 증상 완화에 도움 (☞ [인공눈물](042_-dry-eye.md); [보험주의](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20241201\&sno=3\&mtgMtrRegSno=0005))
+* 냉찜질, 인공 눈물 : 증상 완화에 도움 (인공눈물은 허가 외 사용)
 * 국소 스테로이드 : 단순 바이러스 결막염에는 사용하지 않음
-  * 시축을 침범하거나 시력에 영향을 주는 각막상피밑침윤, 심한 거짓막 형성 또는 전방포도막염 등에서 안과 전문의가 제한적으로 사용하고 서서히 감량할 수 있으며 바이러스 배출 연장, 안압 상승·백내장 위험에 주의
-  * 재발성·스테로이드 의존성 각막상피밑침윤에서는 cyclosporine 등 면역조절 점안제를 전문의가 고려
-* 국소 항히스타민제는 증상 완화에 도움
-* 혈관수축제는 기본 치료로 사용하지 않고 충혈이 심해 불가피한 경우에만 3일(72시간) 이내로 제한
+  * 시축을 침범하거나 시력에 영향을 주는 각막상피밑침윤, 심한 거짓막 형성 또는 전방포도막염 등에서 안과 전문의가 제한적으로 사용
+* 국소 항히스타민제 : 증상 완화에 도움
+* 혈관수축제 : 기본 치료로 사용하지 않고 충혈이 심해 불가피한 경우에만 3일(72시간) 이내로 제한
 * 경구 항히스타민제 : 코 증상 및 가려움을 줄일 수 있으나 안구 건조를 유발할 수 있음
 
 {% hint style="info" %}
@@ -510,7 +513,7 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 
 * adenovirus 등 일반적으로는 효과 없음
 * herpes 감염에 적용 (헤르페스 의심 시 의뢰)
-* 국소 : HSV 상피각막염 등 각막 병변에 대해 안과에서 선택 - ganciclovir [<mark style="color:blue;">버간점안겔</mark>](https://health.kr/drug/A11ABBBBB1222), trifluridine [<mark style="color:blue;">오큐플리딘</mark>](https://health.kr/drug/A11ABBBBB2339)
+* 국소 : HSV 상피각막염 등 각막 병변에 대해 안과에서 선택 - ganciclovir \[[<mark style="color:blue;">버간점안겔</mark>](https://health.kr/drug/A11ABBBBB1222)<mark style="color:blue;">]</mark>, trifluridine \[[<mark style="color:blue;">오큐플리딘</mark>](https://health.kr/drug/A11ABBBBB2339)<mark style="color:blue;">]</mark>
 * 경구 : acyclovir, valacyclovir (☞ [단순포진](../229_/181_-herpes-simplex.md))
 
 ## <mark style="color:green;">세균 결막염 치료</mark>
@@ -526,39 +529,37 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 * 항생제는 임상 회복을 다소 높이지만(4\~9일째 회복 68.2% vs 위약 55.5%) 자연 회복도 흔함 <mark style="color:$info;">\[Cochrane 2023]</mark>
 * 용법·기간은 <mark style="background-color:red;">제제별 허가사항</mark>에 따르며, 임의로 투여 횟수를 감량하지 않음
 * 보통 경험적 선택
-* 항생제 점안 후 24\~48시간이 지나도 호전이 없으면 진단과 치료를 재평가하고 안과 의뢰 고려; 악화되거나 통증·눈부심·시력 저하가 생기면 기다리지 않고 재평가
+* 항생제 점안 후 24\~48시간이 지나도 호전이 없으면 진단과 치료를 재평가하고 안과 의뢰 고려
+  * 악화되거나 통증·눈부심·시력 저하가 생기면 기다리지 않고 재평가
 * fluoroquinolone제의 일반 경증 결막염에 대한 일상적인 1차 사용은 제한
   * 콘택트렌즈 관련 세균성 결막염에서는 녹농균을 고려하여 선택하되, 각막염이 의심되면 단순 qid 처방으로 관찰하지 말고 즉시 안과 평가
-
-| 상황                         | <mark style="background-color:red;">사용 가능한 예</mark>                                                                                                                                          | 비고                                 |
-| -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
-| **일반 세균 결막염**              | tobramycin 점안액 [<mark style="color:blue;">토브라</mark>](https://health.kr/drug/A11A0430A0270)                                                                                                  | 성인 4시간마다 1\~2방울; 제품별 허가 용법·기간 확인   |
-| **콘택트렌즈 관련 세균성 결막염 또는 녹농균 위험** | levofloxacin 0.5% [<mark style="color:blue;">오큐레보</mark>](https://health.kr/drug/33yc4srelnsu1), ofloxacin 0.3% [<mark style="color:blue;">푸가신</mark>](https://health.kr/drug/A11A0030A0412) | 각막염 의심 시 즉시 안과 평가; 제품별 허가 용법·기간 확인 |
-
-> _<mark style="color:$info;">Ref. Chen YY, et al. Antibiotics versus placebo for acute bacterial conjunctivitis. Cochrane Database Syst Rev 2023;3:CD001211</mark>_
-
 * 특정 항생제가 모든 원인균에 우월하다는 근거는 부족함
 * <mark style="background-color:red;">신세대 fluoroquinolone이 녹농균에 더 우수하다고 가정하지 않음. 지역 감수성과 각막 소견에 따라 선택</mark>
   * <mark style="background-color:red;">moxifloxacin의 녹농균 활성은 ciprofloxacin·levofloxacin보다 낮을 수 있음</mark>
 * <mark style="background-color:red;">tobramycin 0.3% 점안액의 허가 용법상</mark> 중증 감염에서는 증상이 개선될 때까지 매시간 2방울 투여 후 점차 감량할 수 있음. 다만 급속히 진행하는 심한 화농성 분비물이나 각막 이상이 있으면 단순히 투여 간격만 단축하지 말고 임균성 결막염·세균각막염을 우선 배제하며 즉시 안과 의뢰
 
-### <mark style="color:orange;">국소 항생제 대용</mark>
+| 상황                             | <mark style="background-color:red;">사용 가능한 예</mark>                                                                                                                                          | 비고                                 |
+| ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
+| **일반 세균 결막염**                  | tobramycin 점안액 [<mark style="color:blue;">토브라</mark>](https://health.kr/drug/A11A0430A0270)                                                                                                  | 성인 4시간마다 1\~2방울; 제품별 허가 용법·기간 확인   |
+| **콘택트렌즈 관련 세균성 결막염 또는 녹농균 위험** | levofloxacin 0.5% [<mark style="color:blue;">오큐레보</mark>](https://health.kr/drug/33yc4srelnsu1), ofloxacin 0.3% [<mark style="color:blue;">푸가신</mark>](https://health.kr/drug/A11A0030A0412) | 각막염 의심 시 즉시 안과 평가; 제품별 허가 용법·기간 확인 |
 
-* 저농도 povidone-iodine 점안액은 일부 연구에서 검토되었으나 <mark style="color:$info;">\[Ophthalmology 2024b]</mark>, <mark style="background-color:red;">일반 유통 중인</mark> povidone 인공눈물(예: [<mark style="color:blue;">티어드롭</mark>](https://health.kr/drug/A11AOOOOO0760))과는 전혀 다른 제제이며 일상적인 1차 치료로 권고하지 않음
+<p align="center"><em><mark style="color:$info;">저자 재작성 (참고 문헌 : Chen YY, et al. Antibiotics versus placebo for acute bacterial conjunctivitis. Cochrane Database Syst Rev 2023;3:CD001211)</mark></em></p>
+
+* 국소 항생제 대용으로 저농도 povidone-iodine 점안액이 일부 연구에서 검토되었으나, <mark style="background-color:red;">일반 유통 중인</mark> povidone 인공눈물(예: [<mark style="color:blue;">티어드롭</mark>](https://health.kr/drug/A11AOOOOO0760))과는 전혀 다른 제제이며 일상적인 1차 치료로 권고하지 않음<mark style="color:$info;">\[Ophthalmology 2024b]</mark>
 
 ### <mark style="color:orange;">국소 항생제/스테로이드 복합제</mark>
 
 * 단순 세균 결막염의 일상적 치료로 사용하지 않으며, 각막염·HSV 등을 배제한 후 안과적 판단하에 제한적으로 사용
-* tobramycin + dexamethasone [<mark style="color:blue;">토브라덱스</mark>](https://health.kr/drug/A11ABBBBB0731)
-* polymyxin-B/neomycin + dexamethasone [<mark style="color:blue;">포러스</mark>](https://www.health.kr/drug/A11A0500A0178)
+* tobramycin + dexamethasone \[[<mark style="color:blue;">토브라덱스</mark>](https://health.kr/drug/A11ABBBBB0731)<mark style="color:blue;">]</mark>
+* polymyxin-B/neomycin + dexamethasone \[[<mark style="color:blue;">포러스</mark>](https://www.health.kr/drug/A11A0500A0178)<mark style="color:blue;">]</mark>
 
 ### <mark style="color:orange;">경구 항생제</mark>
 
 **Chlamydial conjunctivitis**
 
-* doxycycline : 100 ㎎ bid ×7d [<mark style="color:blue;">독시사이클린</mark>](https://health.kr/drug/A11A2500A0389) (1차)
+* doxycycline (1차 선택) : 100 ㎎ bid ×7d \[[<mark style="color:blue;">독시사이클린</mark>](https://health.kr/drug/A11A2500A0389) ]
   * 금기 : 임부·수유부, 12세 미만 소아, 신부전, 중증 간기능 이상, 중증 근육무력증, 레티노이드 제제(isotretinoin 등) 병용
-* azithromycin : 1 g 1회 [<mark style="color:blue;">지스로맥스</mark>](https://health.kr/drug/A11AGGGGA5794) (대안; 임신부 1차)
+* azithromycin : 1 g 1회 \[[<mark style="color:blue;">지스로맥스</mark>](https://health.kr/drug/A11AGGGGA5794)<mark style="color:blue;">]</mark> (대안; 임신부 1차)
 * levofloxacin : 500 ㎎ qd ×7d (대안)
 * erythromycin은 위장관 부작용·순응도 문제로 더 이상 권장 대안이 아님 <mark style="color:$info;">\[CDC 2021]</mark>
 * 치료 후 약 3개월에 재감염 확인을 위한 STI 재검사(생식기 등 NAAT) 권고
@@ -568,7 +569,7 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 
 **Gonococcal conjunctivitis**
 
-* ceftriaxone : 1 g IM × 1회 [<mark style="color:blue;">트리악손</mark>](https://health.kr/drug/2019102200040) (근육주사용 바이알 제형)
+* ceftriaxone : 1 g IM × 1회 \[[<mark style="color:blue;">트리악손</mark>](https://health.kr/drug/2019102200040)<mark style="color:blue;">]</mark> (근육주사용 바이알 제형)
 
 ***
 
@@ -667,11 +668,11 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 * H13.1\* 달리 분류된 감염성 및 기생충성 질환에서의 결막염 Conjunctivitis in infectious and parasitic diseases classified elsewhere
 * P39.1 신생아 결막염 및 누낭염 Neonatal conjunctivitis and dacryocystitis
 
-> ※ 신생아 임균성 결막염은 A54.3, 신생아 클라미디아 결막염은 P39.1로 분류. H13.1\*은 병발(\*) 코드로 해당 원인 코드와 함께 사용
+> _※ 신생아 임균성 결막염은 A54.3, 신생아 클라미디아 결막염은 P39.1로 분류. H13.1\*은 병발(\*) 코드로 해당 원인 코드와 함께 사용_
 >
-> ※ 원인이 확인된 바이러스·클라미디아·임균 감염은 해당 원인 코드를 우선 사용. 유행각결막염의 거짓막을 H10.21만으로 대체하지 않음
+> _※ 원인이 확인된 바이러스·클라미디아·임균 감염은 해당 원인 코드를 우선 사용. 유행각결막염의 거짓막을 H10.21만으로 대체하지 않음_
 >
-> ※ H11(결막의 기타 장애), H16(각막염)은 결막염 자체의 기본 코드가 아니며 감별진단이 확정된 경우 해당 질환에 맞게 사용
+> _※ H11(결막의 기타 장애), H16(각막염)은 결막염 자체의 기본 코드가 아니며 감별진단이 확정된 경우 해당 질환에 맞게 사용_
 
 ***
 
