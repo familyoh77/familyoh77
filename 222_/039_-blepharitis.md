@@ -1,4 +1,4 @@
-# 안검염 Blepharitis
+# 눈꺼풀염 Blepharitis
 
 ## <mark style="color:green;">일반 사항</mark>
 
@@ -30,17 +30,17 @@
 
 ## <mark style="color:green;">종류</mark>
 
-#### <mark style="color:$primary;">지루성</mark> 눈꺼풀염 <mark style="color:$primary;">(Seborrheic blepharitis)</mark>
+#### <mark style="color:$primary;">지루성 눈꺼풀염 (Seborrheic blepharitis)</mark>
 
 * 속눈썹 모낭에 개구하는 피지샘(Zeis샘)의 과다 분비 및 지루피부염과 연관된 앞쪽 눈꺼풀 염증
 * 증상 : 눈꺼풀 홍반, 기름진 딱지, 기름진 모습; 속눈썹 뿌리에 oily scales
 
-#### <mark style="color:$primary;">접촉피부염성</mark> 눈꺼풀염 <mark style="color:$primary;">(Contact dermatitis/Eczematoid blepharitis)</mark>
+#### <mark style="color:$primary;">접촉피부염성 눈꺼풀염 (Contact dermatitis/Eczematoid blepharitis)</mark>
 
 * 원인 : 안약(보존제 포함), 화장품, 세안제, 속눈썹 접착제 등에 대한 자극 또는 알레르기 반응
 * 심한 가려움과 눈꺼풀 피부의 홍반·부종·인설이 특징적이며, 2차 감염은 일부에서 동반
 
-#### <mark style="color:$primary;">포도알균성</mark> 눈꺼풀염 <mark style="color:$primary;">(Staphylococcal blepharitis)</mark>
+#### <mark style="color:$primary;">포도알균성 눈꺼풀염 (Staphylococcal blepharitis)</mark>
 
 * 눈꺼풀 가장자리의 포도알균 집락 증가와 그 독소·항원에 대한 과민반응이 관여
 * 증상 : 아침에 심한 속눈썹 주위 딱지, 홍반, 궤양
@@ -55,7 +55,7 @@
 * 진단 소견 : 눈꺼풀 가장자리 혈관 확장, lid margin irregularity, meibomian gland 개구부 막힘, meibum 성상 및 압출성 변화
 * MGD는 증발성 눈마름증의 주요 원인 (☞ [눈마름증](042_-dry-eye.md))
 
-#### <mark style="color:$primary;">모낭충</mark> 눈꺼풀염 <mark style="color:$primary;">(Demodex blepharitis)</mark>
+#### <mark style="color:$primary;">모낭충 눈꺼풀염 (Demodex blepharitis)</mark>
 
 * _D. folliculoru&#x6D;_&#xC740; 주로 속눈썹 모낭, _D. brevi&#x73;_&#xB294; 피지샘·meibomian gland와 관련
 * 속눈썹 뿌리의 collarette(cylindrical dandruff)는 Demodex 눈꺼풀염의 pathognomonic 임상 소견; 일반적인 scurf·crust와 구분
@@ -70,7 +70,7 @@
 
 <table data-search="false"><thead><tr><th width="138">특징</th><th>Anterior Eyelid - Staphylococcal</th><th>Anterior Eyelid - Seborrheic</th><th>Posterior Eyelid - MGD</th></tr></thead><tbody><tr><td><strong>속눈썹 소실</strong></td><td>흔함</td><td>드묾</td><td>-</td></tr><tr><td><strong>Trichiasis</strong></td><td>흔함</td><td>드묾</td><td>만성 시 발생 가능</td></tr><tr><td><strong>Eyelid deposit</strong></td><td>엉킨, 단단한 비늘/잔여물</td><td>oily 또는 greasy</td><td>심한 지질, 거품 분비물</td></tr><tr><td><strong>눈꺼풀 궤양</strong></td><td>중증 악화</td><td>-</td><td>-</td></tr><tr><td><strong>Eyelid scarring</strong></td><td>발생 가능</td><td>-</td><td>만성 시 발생 가능</td></tr><tr><td><strong>Chalazion</strong></td><td>드묾</td><td>드묾</td><td>가끔~빈번; 때때로 여러 개</td></tr><tr><td><strong>Hordeolum</strong></td><td>발생 가능</td><td>-</td><td>-</td></tr><tr><td><strong>결막</strong></td><td>경증~중등증 충혈</td><td>경증 충혈</td><td>경증~중등증 충혈; 눈꺼풀 결막의 papillary 반응</td></tr><tr><td><strong>수성 눈물 결핍 동반</strong></td><td>흔함</td><td>흔함</td><td>흔함</td></tr><tr><td><strong>Cornea</strong></td><td>아래쪽 punctate epithelial erosion, 주변부 infiltrate, 흉터, 신혈관 형성, pannus, thinning, (드물게) phlyctenule</td><td>아래쪽 punctate epithelial erosion</td><td>아래쪽 punctate epithelial erosion, 상하 fine infiltrate, 흉터, 신혈관 형성, pannus, 궤양</td></tr><tr><td><strong>동반 피부 질환</strong></td><td>드물게 아토피</td><td>지루피부염</td><td>Rosacea</td></tr></tbody></table>
 
-<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ophthalmology 2024;131(4):P50-P86)</mark></em></p>
+<p align="center"><em><mark style="color:$info;">Ref. [Ophthalmology 2024a]</mark></em></p>
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
@@ -91,7 +91,7 @@
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 편측·비대칭 병변의 궤양·출혈, 국소 속눈썹 탈락, 같은 부위 반복 콩다래끼(산립종) `피지선암` `기저세포암`
+* 편측·비대칭 병변의 궤양·출혈, 국소 속눈썹 탈락, 같은 부위 반복 콩다래끼 `피지선암` `기저세포암`
 * 결막 유착·결막원개 단축 등 진행성 결막 반흔 `안구 점막유사천포창`
 * 2\~4주간 적절한 위생 관리에도 호전 없거나 반복 재발 `Demodex 눈꺼풀염` `접촉피부염성 눈꺼풀염`
 * 아침 자극·분비물 + 쉽게 뒤집히는 위눈꺼풀 + 코골이·주간졸림 `Floppy eyelid syndrome` `OSA`
@@ -112,18 +112,18 @@
   * collarette가 있으면 속눈썹을 뽑아 현미경으로 확인하지 않고도 Demodex 눈꺼풀염을 임상적으로 진단 가능
 * meibomian gland 평가 : 아래눈꺼풀 중앙부를 일정한 압력으로 눌러 meibum 성상과 압출성을 확인
   * 성상(quality) : 0 = 투명한 액상 → 1 = 혼탁한 액상 → 2 = 혼탁하고 과립이 섞인 액상 → 3 = 농축된 불투명·치약 양상
-  * 압출성(expressibility) : 아래눈꺼풀 중앙부 5개 샘 중 압출되는 샘의 수로 평가 - 0 = 5개 모두 → 1  = 3\~4개 → 2 = 1\~2개 → 3 = 압출되지 않음
+  * 압출성(expressibility) : 중앙부 5개 샘 중 압출되는 샘의 수로 평가 - 0 = 5개 모두 → 1 = 3\~4개 → 2 = 1\~2개 → 3 = 압출되지 않음
     * 압출에 강한 압력이 필요할수록 기능 저하가 심함
 * 눈꺼풀 배양·scraping : 반복되는 중증 앞눈꺼풀염, 비전형적 분비물, 면역저하 또는 통상 치료에 반응하지 않는 경우에 선택적으로 시행
 * 현저한 비대칭, 치료 저항성 또는 한 부위에 반복되는 콩다래끼는 피지선암 등 배제를 위해 안과 의뢰 및 생검 고려
 
 ### <mark style="color:orange;">감별</mark>
 
-<table data-search="false"><thead><tr><th width="220">질환</th><th width="245">주요 특징</th><th>감별 포인트</th></tr></thead><tbody><tr><td><mark style="background-color:red;"><strong>눈꺼풀염</strong></mark></td><td>양측성, 만성 경과, 가려움·작열감</td><td>눈꺼풀 가장자리 비늘·딱지; 아침 악화</td></tr><tr><td><strong>결막염</strong></td><td>안구 충혈, 눈곱(분비물)</td><td>눈꺼풀보다 결막 자체의 증상이 주; 분비물 성상은 참고 소견이며 단독으로 바이러스성·세균성 구분은 어려움 (☞ <a href="038_-conjunctivitis.md">결막염</a>)</td></tr><tr><td><strong>아토피 각결막염</strong></td><td>아토피피부염 동반, 심한 가려움, 눈꺼풀 습진</td><td>만성 결막 유두·각막 침범 가능; 안과 의뢰</td></tr><tr><td><strong>Hordeolum (다래끼)</strong></td><td>급성, 눈꺼풀 국소 발적·압통</td><td>압통이 있는 종창; 보통 편측·단발</td></tr><tr><td><strong>Chalazion (콩다래끼)</strong></td><td>만성, 무통성 눈꺼풀 종창</td><td>압통 없는 단단한 결절; MGD 반복 시 동반</td></tr><tr><td><strong>사면발니 눈꺼풀 감염 (Phthiriasis palpebrarum)</strong></td><td>가려움, 속눈썹의 이·서캐</td><td>속눈썹에 붙은 서캐 확인; 성매개감염 평가, 소아에서는 학대 가능성 고려</td></tr><tr><td><strong>Floppy eyelid syndrome</strong></td><td>쉽게 외번되는 이완된 위눈꺼풀, 아침에 심한 자극·분비물</td><td>비만·옆으로 자는 습관과 연관; 코골이·목격된 무호흡·주간졸림이 있으면 OSA 평가</td></tr><tr><td><strong>피지선암</strong></td><td>편측성, 반복 재발하는 콩다래끼·<mark style="background-color:red;">눈꺼풀염</mark> 양상</td><td><strong>Red Flag</strong> : 고령자에서 같은 부위에 반복, 국소 속눈썹 탈락·결막 병변 동반 → 조기 안과 의뢰 및 생검 고려</td></tr><tr><td><strong>기타 눈꺼풀 종양</strong></td><td>actinic keratosis, 기저세포암, 편평세포암, 흑색종 등</td><td>편측·국소적으로 지속되는 병변, 궤양·출혈·색소 변화, 국소 속눈썹 탈락, 통상 치료에 반응 없음 → 조기 안과 의뢰 및 생검 고려</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="220">질환</th><th width="245">주요 특징</th><th>감별 포인트</th></tr></thead><tbody><tr><td><strong>눈꺼풀염</strong></td><td>양측성, 만성 경과, 가려움·작열감</td><td>눈꺼풀 가장자리 비늘·딱지; 아침 악화</td></tr><tr><td><strong>결막염</strong></td><td>안구 충혈, 눈곱(분비물)</td><td>눈꺼풀보다 결막 자체의 증상이 주; 분비물 성상은 참고 소견이며 단독으로 바이러스성·세균성 구분은 어려움 (☞ <a href="038_-conjunctivitis.md">결막염</a>)</td></tr><tr><td><strong>아토피 각결막염</strong></td><td>아토피피부염 동반, 심한 가려움, 눈꺼풀 습진</td><td>만성 결막 유두·각막 침범 가능; 안과 의뢰</td></tr><tr><td><strong>Hordeolum (다래끼)</strong></td><td>급성, 눈꺼풀 국소 발적·압통</td><td>압통이 있는 종창; 보통 편측·단발</td></tr><tr><td><strong>Chalazion (콩다래끼)</strong></td><td>만성, 무통성 눈꺼풀 종창</td><td>압통 없는 단단한 결절; MGD 반복 시 동반</td></tr><tr><td><strong>사면발니 눈꺼풀 감염 (Phthiriasis palpebrarum)</strong></td><td>가려움, 속눈썹의 이·서캐</td><td>속눈썹에 붙은 서캐 확인; 성매개감염 평가, 소아에서는 학대 가능성 고려</td></tr><tr><td><strong>Floppy eyelid syndrome</strong></td><td>쉽게 외번되는 이완된 위눈꺼풀, 아침에 심한 자극·분비물</td><td>비만·옆으로 자는 습관과 연관; 코골이·목격된 무호흡·주간졸림이 있으면 OSA 평가</td></tr><tr><td><strong>피지선암</strong></td><td>편측성, 반복 재발하는 콩다래끼·눈꺼풀염 양상</td><td><strong>Red Flag</strong> : 고령자에서 같은 부위에 반복, 국소 속눈썹 탈락·결막 병변 동반 → 조기 안과 의뢰 및 생검 고려</td></tr><tr><td><strong>기타 눈꺼풀 종양</strong></td><td>actinic keratosis, 기저세포암, 편평세포암, 흑색종 등</td><td>편측·국소적으로 지속되는 병변, 궤양·출혈·색소 변화, 국소 속눈썹 탈락, 통상 치료에 반응 없음 → 조기 안과 의뢰 및 생검 고려</td></tr></tbody></table>
 
 ### <mark style="color:orange;">Quick Decision Tips</mark>
 
-<table data-search="false"><thead><tr><th width="307">핵심 질문</th><th>YES →</th></tr></thead><tbody><tr><td>양측성 + 만성 경과 + 아침 악화?</td><td><mark style="background-color:red;"><strong>눈꺼풀염</strong></mark><strong> 시사</strong> → 눈꺼풀 가장자리와 meibomian gland 평가</td></tr><tr><td>눈꺼풀 가장자리에 딱지·비늘이 있는가?</td><td><mark style="background-color:red;"><strong>앞눈꺼풀염</strong></mark><strong> 시사</strong> → scurf·crust·collarette 형태로 원인 감별</td></tr><tr><td>기름진 딱지 + 지루피부염(비듬) 동반?</td><td><strong>Seborrheic blepharitis</strong> → 눈꺼풀 및 동반 피부질환 관리</td></tr><tr><td>아침 딱지 심함 + 눈꺼풀 가장자리 궤양·속눈썹 탈락?</td><td><strong>Staphylococcal blepharitis</strong> → 눈꺼풀 세척 ± 국소 항생제 고려</td></tr><tr><td>반복 콩다래끼 또는 다래끼 + Rosacea·여드름 동반?</td><td><strong>MGD/ocular rosacea</strong> 우선 의심 → 온찜질·마사지; 지속·중증이면 추가 치료</td></tr><tr><td>속눈썹 뿌리에 collarette?</td><td><strong>Demodex blepharitis</strong> → 안과 의뢰하여 구충 치료 검토</td></tr><tr><td>한쪽 병변이 지속·재발하거나 속눈썹 탈락·궤양·출혈?</td><td><strong>종양성 병변 배제</strong> → 조기 안과 의뢰</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="307">핵심 질문</th><th>YES →</th></tr></thead><tbody><tr><td><strong>양측성 + 만성 경과 + 아침 악화?</strong></td><td><strong>눈꺼풀염 시사</strong> → 눈꺼풀 가장자리와 meibomian gland 평가</td></tr><tr><td><strong>눈꺼풀 가장자리에 딱지·비늘이 있는가?</strong></td><td><strong>앞눈꺼풀염 시사</strong> → scurf·crust·collarette 형태로 원인 감별</td></tr><tr><td><strong>기름진 딱지 + 지루피부염(비듬) 동반?</strong></td><td><strong>Seborrheic blepharitis</strong> → 눈꺼풀 및 동반 피부질환 관리</td></tr><tr><td><strong>아침 딱지 심함 + 눈꺼풀 가장자리 궤양·속눈썹 탈락?</strong></td><td><strong>Staphylococcal blepharitis</strong> → 눈꺼풀 세척 ± 국소 항생제 고려</td></tr><tr><td><strong>반복 콩다래끼 또는 다래끼 + Rosacea·여드름 동반?</strong></td><td><strong>MGD/ocular rosacea</strong> 우선 의심 → 온찜질·마사지; 지속·중증이면 추가 치료</td></tr><tr><td><strong>속눈썹 뿌리에 collarette?</strong></td><td><strong>Demodex blepharitis</strong> → 안과 의뢰하여 구충 치료 검토</td></tr><tr><td><strong>한쪽 병변이 지속·재발하거나 속눈썹 탈락·궤양·출혈?</strong></td><td><strong>종양성 병변 배제</strong> → 조기 안과 의뢰</td></tr></tbody></table>
 
 ***
 
@@ -132,8 +132,8 @@ flowchart TD
     Start["눈꺼풀 가장자리 증상<br/>(작열감·딱지·충혈)"] --> RF["Red Flags의 즉각 조치 <br/>항목에 해당?"]
 
     RF -- "아니요" --> Urgent["Red Flags의 당일 평가 <br/>항목에 해당?"]
-        RF -- "예" --> Emergency["즉시 평가·응급 안과 의뢰"]
-Urgent -- "예" --> SameDay["당일 안과 평가"]
+    RF -- "예" --> Emergency["즉시 평가·응급 안과 의뢰"]
+    Urgent -- "예" --> SameDay["당일 안과 평가"]
     Urgent -- "아니요" --> Uni["편측 지속·궤양·출혈·<br/>속눈썹 탈락?"]
     Uni -- "예" --> Tumor["조기 안과 의뢰·<br/>종양 배제"]
     Uni -- "아니요" ---> Type["주된 원인·표현형은?"]
@@ -421,7 +421,7 @@ Urgent -- "예" --> SameDay["당일 안과 평가"]
 눈꺼풀염은 눈꺼풀 가장자리에 생기는 만성 염증입니다. 완치보다는 증상 조절이 목표이며, 원인에 맞는 치료와 꾸준한 관리가 중요합니다.
 {% endhint %}
 
-#### 눈꺼풀염<mark style="color:$primary;">이란 무엇인가요?</mark>
+#### <mark style="color:$primary;">눈꺼풀염이란 무엇인가요?</mark>
 
 * 눈꺼풀 가장자리에 세균, 모낭충(아주 작은 진드기), 피부 질환(지루피부염, 주사 등) 또는 기름샘(마이봄샘) 이상으로 인해 만성 염증이 생기는 상태입니다.
 * 양쪽 눈에 함께 나타나는 경우가 많고, 재발이 흔합니다.
