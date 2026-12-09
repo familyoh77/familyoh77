@@ -3,9 +3,10 @@
 ## <mark style="color:green;">일반 사항</mark>
 
 * 눈꺼풀 분비샘에 발생하는 급성 국소 화농성 염증 또는 감염
-* 겉다래끼(외맥립종)는 속눈썹 모낭과 연관된 Zeis샘 또는 Moll샘에 발생 ([겉다래끼 이미지](https://my.clevelandclinic.org/health/diseases/17658-stye))
-* 속다래끼(내맥립종)는 눈꺼풀판 내 meibomian gland에 발생 ([속다래끼 이미지](https://my.clevelandclinic.org/health/diseases/24478-internal-stye))
+* 겉다래끼(외맥립종)는 속눈썹 모낭과 연관된 Zeis샘 또는 Moll샘에 발생
+* 속다래끼(내맥립종)는 눈꺼풀판 내 meibomian gland에 발생
 * 단순하고 국한된 병변은 항생제 없이 회복되는 경우가 많음
+* **다래끼 참고 사진** ☞ [겉다래끼](https://my.clevelandclinic.org/health/diseases/17658-stye),  [속다래끼](https://my.clevelandclinic.org/health/diseases/24478-internal-stye)
 
 ### <mark style="color:orange;">겉다래끼 (외맥립종, External hordeolum, Stye)</mark>
 
@@ -92,38 +93,6 @@
 ***
 
 ```mermaid
-flowchart TD
-    Start["눈꺼풀 국소 통증·발적·종창"] --> Q1["Red Flags의 즉각 조치 항목에 해당?"]
-    Q1 -- "예" --> ER["즉시 응급실 의뢰"]
-    Q1 -- "아니요" --> Q2["Red Flags의 당일 평가 항목에 해당?"]
-    Q2 -- "예" --> Q2a["연조직염 소견<br/>(주변 확산 또는 발열 동반 진행성 부종)?"]
-    Q2a -- "예" --> Q2b["고위험 환자가 아니며<br/>외래 치료 요건 충족?"]
-    Q2b -- "예" --> PS["경구 항생제·24~48시간 내 재평가"]
-    Q2b -- "아니요" --> ADM["당일 의뢰·입원 및 정맥 치료 평가"]
-    Q2a -- "아니요" --> ID["당일 안과 평가·배농 검토"]
-    Q2 -- "아니요" --> HC["온찜질·눈꺼풀 위생"]
-    HC --> Q4["세균성 눈꺼풀염·눈꺼풀결막염 동반?"]
-    Q4 -- "예" --> TA["국소 항생제 선택적 사용"]
-    Q4 -- "아니요" --> OBS["항생제 없이 관찰"]
-    TA --> Q5["추적 경과는?"]
-    OBS --> Q5
-    PS --> Q5
-    Q5 -- "수일간 호전 없음·악화" --> RE["조기 재평가·확산 시 당일 평가"]
-    Q5 -- "2주 이상 잔여 종괴" --> CH["콩다래끼 평가"]
-    Q5 -- "재발" --> RC["눈꺼풀염·MGD·Demodex 평가"]
-    Q5 -- "동일 부위 반복·속눈썹 소실·궤양" --> MAL["조기 안과 의뢰·생검 검토"]
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef question fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef caution fill:#fdebd0,stroke:#e67e22
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    classDef plain fill:#ECECFF,stroke:#9370DB
-    class Start start
-    class Q1,Q2,Q2a,Q2b,Q4,Q5 question
-    class ER emergency
-    class ADM,ID,MAL caution
-    class PS,HC,TA,OBS,RE care
-    class CH,RC plain
 ```
 
 <p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AAO 환자 교육 자료; Cochrane Database Syst Rev 2017; Eye Contact Lens 2022; UCSF IDMP; RCH Clinical Practice Guidelines)</mark></em></p>
@@ -196,7 +165,7 @@ flowchart TD
 * 중증 베타락탐 과민
   * clindamycin : 전신 항생제가 필요하고 다른 약제로 치료하기 어려운 경우, 감염원·중증도·감수성을 평가하여 전문의와 상의 후 선택 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">훌그램</mark>](https://www.health.kr/drug/A11A1270A0184?view=leaflet)<mark style="color:blue;">]</mark>
     * 훌그램은 경미한 세균감염증에는 투여하지 않도록 허가 경고가 있어 경증 외래의 정형 처방례에서는 제외함; 중증 과민반응의 유형과 대체약 선택은 개별 판단
-    * clindamycin은 _Pasteurella_·_Eikenella_를 포괄하지 못하므로 교상 감염에는 별도 요법이 필요함
+    * clindamycin은 _Pasteurella_·\_Eikenella\_를 포괄하지 못하므로 교상 감염에는 별도 요법이 필요함
 * MRSA 위험이 있으면 지역 감수성과 감염 중증도를 확인하여 대체 또는 추가 요법을 결정함
   * clindamycin : 위 허가 경고와 _C. difficile_ 감염 위험을 고려함
   * TMP-SMX 또는 doxycycline : 연쇄알균 치료가 불충분하므로, 베타락탐 사용이 가능하면 cephalexin 또는 amoxicillin/clavulanate와 병용을 고려함
@@ -221,8 +190,8 @@ flowchart TD
 
 <table><thead><tr><th width="96">항목</th><th>일반적 접근</th><th>절개 방향</th><th>목적</th></tr></thead><tbody><tr><td><strong>겉다래끼</strong></td><td>피부 면</td><td>피부 주름선과 평행한 수평 절개</td><td>흉터 최소화</td></tr><tr><td><strong>속다래끼</strong></td><td>눈꺼풀 외번 후 결막 면</td><td>meibomian gland 주행과 평행한 수직 절개</td><td>주변 기름샘 손상 최소화</td></tr></tbody></table>
 
-> _겉/속다래끼 명칭만으로 접근 경로를 고정하지 않음._ \
-> _속다래끼도 피부 쪽으로 농양이 형성되면 피부를 통한 수평 절개로 배농할 수 있음._
+> _겉/속다래끼 명칭만으로 접근 경로를 고정하지 않음._\
+> _&#xC18D;다래끼도 피부 쪽으로 농양이 형성되면 피부를 통한 수평 절개로 배농할 수 있음._
 
 * 조직병리검사 : 다음의 경우 연령과 관계없이 안과에서 필요성을 평가함(고령에서 특히 주의)
   * 동일 부위 반복, 비전형적·치료 불응성 병변
@@ -253,7 +222,7 @@ flowchart TD
 >
 > _위 제형 예시는 3개월 이상·40 ㎏ 미만 소아에 적용함. 3개월 미만은 이 제품의 허가 용량 대상이 아니며, 40 ㎏ 이상 소아는 사용 경험이 없다고 명시되어 있으므로 연령·체중에 적합한 제형·요법과 전문 평가 필요성을 함께 판단함._
 >
-> _1회 최대량 적용 전 amoxicillin/clavulanate는 총 90/약 6.4 ㎎/㎏/일임. [<mark style="color:blue;">오구멘틴듀오시럽</mark>](https://www.health.kr/drug/A11AGGGGA4007) 등 7:1 제형으로 amoxicillin 90 ㎎/㎏/일을 투여하면 clavulanate가 약 12.8 ㎎/㎏/일이 되므로 그대로 적용하지 않으며, 함량비가 다른 제형을 같은 부피로 대체하지 않음. amoxicillin/clavulanate는 식사 시작 시 복용함._
+> _1회 최대량 적용 전 amoxicillin/clavulanate는 총 90/약 6.4 ㎎/㎏/일임._ [_<mark style="color:blue;">오구멘틴듀오시럽</mark>_](https://www.health.kr/drug/A11AGGGGA4007) _등 7:1 제형으로 amoxicillin 90 ㎎/㎏/일을 투여하면 clavulanate가 약 12.8 ㎎/㎏/일이 되므로 그대로 적용하지 않으며, 함량비가 다른 제형을 같은 부피로 대체하지 않음. amoxicillin/clavulanate는 식사 시작 시 복용함._
 >
 > _cefadroxil은 신기능에 따라 투여 간격을 조절함._
 
@@ -348,9 +317,9 @@ flowchart TD
 * H00.08 눈꺼풀의 기타 심부염증 Other deep inflammation of eyelid
 * H00.1 콩다래끼 Chalazion
 
-> _H00.08은 눈꺼풀 연조직염·농양 등에, H00.1은 콩다래끼로 진단되는 경우에 적용함._ \
-> _외맥립종과 내맥립종의 구분이 불명확하다는 이유만으로 H00.08을 사용하지 않음._ \
-> _눈꺼풀을 제외한 안와주위 연조직염은 L03.2(얼굴의 연조직염), 안와연조직염은 H05.0(안와의 급성 염증)을 사용_
+> _H00.08은 눈꺼풀 연조직염·농양 등에, H00.1은 콩다래끼로 진단되는 경우에 적용함._\
+> _&#xC678;맥립종과 내맥립종의 구분이 불명확하다는 이유만으로 H00.08을 사용하지 않음._\
+> _&#xB208;꺼풀을 제외한 안와주위 연조직염은 L03.2(얼굴의 연조직염), 안와연조직염은 H05.0(안와의 급성 염증)을 사용_
 
 ***
 
@@ -409,7 +378,6 @@ flowchart TD
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
-
 
 ***
 
