@@ -45,7 +45,7 @@
   * [안과계 약제 Ophthalmic Medications](222_/037_1-ophthalmic-med.md)
   * [눈 충혈 Red Eye](222_/037_-red-eye.md)
   * [결막염 Conjunctivitis](222_/038_-conjunctivitis.md)
-  * [안검염 Blepharitis](222_/039_-blepharitis.md)
+  * [눈꺼풀염 Blepharitis](222_/039_-blepharitis.md)
   * [다래끼 (맥립종) Hordeolum](222_/040_-hordeolum.md)
   * [콩다래끼 (산립종) Chalazion](222_/041_-chalazion.md)
   * [눈마름증 (안구건조증) Dry Eye Disease](222_/042_-dry-eye.md)
