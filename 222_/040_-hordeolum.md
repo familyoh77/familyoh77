@@ -6,6 +6,7 @@
 * 겉다래끼(외맥립종)는 속눈썹 모낭과 연관된 Zeis샘 또는 Moll샘에 발생 ([겉다래끼 이미지](https://my.clevelandclinic.org/health/diseases/17658-stye))
 * 속다래끼(내맥립종)는 눈꺼풀판 내 meibomian gland에 발생 ([속다래끼 이미지](https://my.clevelandclinic.org/health/diseases/24478-internal-stye))
 * 단순하고 국한된 병변은 항생제 없이 회복되는 경우가 많음
+* [https://www.mayoclinic.org/diseases-conditions/blepharitis/symptoms-causes/syc-20370141](https://www.mayoclinic.org/diseases-conditions/blepharitis/symptoms-causes/syc-20370141)
 
 ### <mark style="color:orange;">겉다래끼 (외맥립종, External hordeolum, Stye)</mark>
 
@@ -76,7 +77,7 @@
 * 눈물길 안쪽의 종창은 눈물소관염·<mark style="background-color:red;">누낭염</mark>, 수포성 병변은 HSV <mark style="background-color:red;">눈꺼풀염</mark>, 심한 안구 통증·<mark style="background-color:red;">눈부심</mark>·시력 저하는 각막염·포도막염 등을 감별 (☞ [눈 충혈](037_-red-eye.md))
 * 양측성·비압통성 부종은 알레르기·접촉피부염, 피부절을 따라 분포하는 수포는 대상포진, 치료에 반응하지 않는 일측성 <mark style="background-color:red;">눈꺼풀염</mark>이나 눈꺼풀 비후는 악성 병변을 감별
 
-### <mark style="color:orange;">다래끼 vs</mark> <mark style="color:orange;"></mark><mark style="background-color:red;"><mark style="color:orange;">콩다래끼(산립종)<mark style="color:orange;"></mark> <mark style="color:orange;"></mark><mark style="color:orange;">감별</mark>
+### <mark style="color:orange;">다래끼 vs</mark> <mark style="background-color:red;">콩다래끼(산립종)</mark> <mark style="color:orange;">감별</mark>
 
 | 항목        | 다래끼 (Hordeolum)                                                                                                                                           | <mark style="background-color:red;">콩다래끼</mark> (Chalazion) |
 | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
