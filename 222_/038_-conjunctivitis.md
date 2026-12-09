@@ -164,7 +164,7 @@
 
 ## <mark style="color:green;">세균 결막염 (Bacterial Conjunctivitis)</mark> <a href="#bacterial-conjunctivitis" id="bacterial-conjunctivitis"></a>
 
-* 원인균 : 성인은 *S. aureus*가 흔하고, 소아에서는 _H. influenzae_, _S. pneumoniae_, _M. catarrhalis_ 등이 흔함
+* 원인균 : 성인은 _S. aureu&#x73;_&#xAC00; 흔하고, 소아에서는 _H. influenzae_, _S. pneumoniae_, _M. catarrhalis_ 등이 흔함
 * 경과 : 한쪽에서 시작 → 1\~2일 내 반대쪽 전이 → 보통 1\~2주 내 자연 회복
 * 전염 기간 : 일률적으로 7일로 정하지 않으며, 화농성 분비물이 지속되는 동안 전파 가능
   * 적절한 항생제 치료 후 전염 위험은 감소하지만 복귀 여부는 임상 상태와 기관 규정에 따라 판단
@@ -209,7 +209,7 @@
 
 * 렌즈 종류와 관계없이 수면 중 착용은 미생물각막염 위험을 약 6\~8배 높임 <mark style="color:$info;">\[MMWR 2018]</mark>
 * 기계적·독성·알레르기성 염증과 감염을 감별하며, 원인과 관계없이 먼저 렌즈를 제거하고 각막 병변을 확인
-* 각막 침윤(corneal infiltrate) 확인 필수 : 콘택트렌즈 사용자는 *Pseudomonas*에 의한 세균각막염·각막궤양으로 신속히 진행할 수 있으므로 충혈에 통증·눈부심·시력저하·분비물·각막 이상 중 하나 이상이 동반되면 단순 결막염으로 간주하지 말고 렌즈를 제거한 뒤 당일 안과 평가. 빠르게 진행하는 각막 병변·광범위 상피결손·전방축농 등 Red Flags의 즉각 조치 항목에 해당하면 즉시 이송
+* 각막 침윤(corneal infiltrate) 확인 필수 : 콘택트렌즈 사용자는 _Pseudomona&#x73;_&#xC5D0; 의한 세균각막염·각막궤양으로 신속히 진행할 수 있으므로 충혈에 통증·눈부심·시력저하·분비물·각막 이상 중 하나 이상이 동반되면 단순 결막염으로 간주하지 말고 렌즈를 제거한 뒤 당일 안과 평가. 빠르게 진행하는 각막 병변·광범위 상피결손·전방축농 등 Red Flags의 즉각 조치 항목에 해당하면 즉시 이송
 * 예방 : 수면·낮잠·수영·샤워 중 착용하지 않고, 렌즈와 케이스를 수돗물에 접촉시키지 않음
   * 손을 씻고 완전히 말린 뒤 렌즈를 다루며, 보존액은 매번 새로 교체하고 보충해서 사용하지 않음
   * 렌즈와 케이스의 권장 교체 주기를 지킴
@@ -346,7 +346,7 @@ flowchart TD
     Bact --> F
     Viral --> F
     F -- "예" --> Reeval["진단·치료 재평가 및<br/>필요시 의뢰"]
-    F -- "아니요" --> Cont["원인별 치료·경과 관찰"]
+    F -- "아니요" --> Cont["원인별 치료·<br/>경과 관찰"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef question fill:#fff9c4,stroke:#ffe082
     classDef emergency fill:#f8d7da,stroke:#dc3545
@@ -397,7 +397,7 @@ flowchart TD
 
 ### <mark style="color:orange;">안약제 종류</mark>
 
-<table data-search="false"><thead><tr><th width="140">계열</th><th>성분 (예)</th><th>특징</th></tr></thead><tbody><tr><td>이중작용<br>(<strong>항히스타민 +</strong> <br><strong>비만세포 안정</strong>)</td><td>olopatadine <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ADDDDD0694"><mark style="color:blue;">파타놀</mark></a><mark style="color:blue;">]</mark>, ketotifen, azelastine, epinastine, alcaftadine, bepotastine</td><td>주요 초기 치료. 수 분 내 가려움 완화와 예방 효과를 함께 가짐</td></tr><tr><td><strong>항히스타민제</strong></td><td>levocabastine, emedastine</td><td>빠른 증상 완화. 예방 효과는 제한적</td></tr><tr><td><strong>비만세포 안정제</strong></td><td>sodium cromoglicate, nedocromil, lodoxamide, NAAG, pemirolast</td><td>충분한 효과까지 1~2주. 계절 시작 전 또는 지속성·재발성에서 예방 목적</td></tr><tr><td><strong>국소 NSAID</strong></td><td>ketorolac, diclofenac</td><td>보조 치료. 국소 항히스타민제보다 효과 적음</td></tr><tr><td><strong>국소 스테로이드</strong></td><td>fluorometholone <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB0296"><mark style="color:blue;">오큐메토론</mark></a><mark style="color:blue;">]</mark>, loteprednol <mark style="color:blue;">[</mark><a href="https://health.kr/drug/2016072500005"><mark style="color:blue;">로테프로</mark></a><mark style="color:blue;">]</mark></td><td>1차 치료 불응 시 안과 진단 후 최단 기간 사용. 각막상피 결손·HSV 배제 및 안압·추적 계획 필수</td></tr><tr><td><strong>면역조절제</strong></td><td>cyclosporine, tacrolimus</td><td>중증·스테로이드 의존성 VKC·AKC. 전문의 처방</td></tr><tr><td><strong>혈관수축제</strong></td><td>naphazoline, tetrahydrozoline</td><td>충혈만 일시 완화. 기본 치료가 아니며 3일(72시간) 이내</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="140">계열</th><th>성분 (예)</th><th>특징</th></tr></thead><tbody><tr><td>이중작용<br>(<strong>항히스타민 +</strong><br><strong>비만세포 안정</strong>)</td><td>olopatadine <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ADDDDD0694"><mark style="color:blue;">파타놀</mark></a><mark style="color:blue;">]</mark>, ketotifen, azelastine, epinastine, alcaftadine, bepotastine</td><td>주요 초기 치료. 수 분 내 가려움 완화와 예방 효과를 함께 가짐</td></tr><tr><td><strong>항히스타민제</strong></td><td>levocabastine, emedastine</td><td>빠른 증상 완화. 예방 효과는 제한적</td></tr><tr><td><strong>비만세포 안정제</strong></td><td>sodium cromoglicate, nedocromil, lodoxamide, NAAG, pemirolast</td><td>충분한 효과까지 1~2주. 계절 시작 전 또는 지속성·재발성에서 예방 목적</td></tr><tr><td><strong>국소 NSAID</strong></td><td>ketorolac, diclofenac</td><td>보조 치료. 국소 항히스타민제보다 효과 적음</td></tr><tr><td><strong>국소 스테로이드</strong></td><td>fluorometholone <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11ABBBBB0296"><mark style="color:blue;">오큐메토론</mark></a><mark style="color:blue;">]</mark>, loteprednol <mark style="color:blue;">[</mark><a href="https://health.kr/drug/2016072500005"><mark style="color:blue;">로테프로</mark></a><mark style="color:blue;">]</mark></td><td>1차 치료 불응 시 안과 진단 후 최단 기간 사용. 각막상피 결손·HSV 배제 및 안압·추적 계획 필수</td></tr><tr><td><strong>면역조절제</strong></td><td>cyclosporine, tacrolimus</td><td>중증·스테로이드 의존성 VKC·AKC. 전문의 처방</td></tr><tr><td><strong>혈관수축제</strong></td><td>naphazoline, tetrahydrozoline</td><td>충혈만 일시 완화. 기본 치료가 아니며 3일(72시간) 이내</td></tr></tbody></table>
 
 > _안약 사용법 ☞_ [_안과계 약제_](037_1-ophthalmic-med.md)
 >
@@ -537,9 +537,9 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
   * moxifloxacin의 녹농균 활성은 ciprofloxacin·levofloxacin보다 낮을 수 있음
 * tobramycin 0.3% 점안액의 허가 용법상 중증 감염에서는 증상이 개선될 때까지 매시간 2방울 투여 후 점차 감량할 수 있음. 다만 급속히 진행하는 심한 화농성 분비물이나 각막 이상이 있으면 단순히 투여 간격만 단축하지 말고 임균성 결막염·세균각막염을 우선 배제하며 즉시 안과 의뢰
 
-| 상황                             | 사용 가능한 예                                                                                                                                          | 비고                                 |
-| ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
-| **일반 세균 결막염**                  | tobramycin 점안액 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">토브라</mark>](https://health.kr/drug/A11A0430A0270)<mark style="color:blue;">]</mark>                                                                                                  | 성인 4시간마다 1\~2방울; 제품별 허가 용법·기간 확인   |
+| 상황                             | 사용 가능한 예                                                                                                                                                                                                                                                                                                                               | 비고                                 |
+| ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
+| **일반 세균 결막염**                  | tobramycin 점안액 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">토브라</mark>](https://health.kr/drug/A11A0430A0270)<mark style="color:blue;">]</mark>                                                                                                                                                                       | 성인 4시간마다 1\~2방울; 제품별 허가 용법·기간 확인   |
 | **콘택트렌즈 관련 세균성 결막염 또는 녹농균 위험** | levofloxacin 0.5% <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오큐레보</mark>](https://health.kr/drug/33yc4srelnsu1)<mark style="color:blue;">]</mark>, ofloxacin 0.3% <mark style="color:blue;">\[</mark>[<mark style="color:blue;">푸가신</mark>](https://health.kr/drug/A11A0030A0412)<mark style="color:blue;">]</mark> | 각막염 의심 시 즉시 안과 평가; 제품별 허가 용법·기간 확인 |
 
 * 국소 항생제 대용으로 저농도 povidone-iodine 점안액이 일부 연구에서 검토되었으나, 일반 유통 중인 povidone 인공눈물(예: [<mark style="color:blue;">티어드롭</mark>](https://health.kr/drug/A11AOOOOO0760))과는 전혀 다른 제제이며 일상적인 1차 치료로 권고하지 않음 <mark style="color:$info;">\[Ophthalmology 2024b]</mark>
