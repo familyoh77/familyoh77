@@ -2,10 +2,11 @@
 
 ## <mark style="color:green;">일반 사항</mark>
 
-* 눈꺼풀 피지선(주로 meibomian gland, 드물게 Zeis gland)의 폐쇄로 생기는 비감염성 만성 육아종성 염증(lipogranuloma) ([콩다래끼 이미지](https://my.clevelandclinic.org/health/diseases/17657-chalazion))
+* 눈꺼풀 피지선(주로 meibomian gland, 드물게 Zeis gland)의 폐쇄로 생기는 비감염성 만성 육아종성 염증(lipogranuloma)
 * 다른 이름 : meibomian cyst, 산립종
 * 발생 연령 : 모든 연령에서 발생하며 성인 30\~50세에 흔하지만 소아에서도 흔함
 * 경과 : 작은 병변은 자연 흡수될 수 있으나 수 주\~수개월이 걸릴 수 있음; 드물게 이차 감염 또는 급성 염증이 동반될 수 있으며 재발·만성 경과를 보이기도 함
+* **콩다래끼 참고 사진** ☞ [콩다래끼 이미지](https://my.clevelandclinic.org/health/diseases/17657-chalazion), [chalazion vs stye](https://www.allaboutvision.com/conditions/infections-allergies/stye/chalazion/)
 
 ## <mark style="color:green;background-color:red;">원인</mark>
 
@@ -56,15 +57,15 @@
 * 보존 치료 2\~4주 후에도 호전이 없는 경우 `치료 저항성 콩다래끼`
 
 {% hint style="danger" %}
-**안와연조직염**(Orbital cellulitis) **vs <mark style="background-color:red;">눈꺼풀앞연조직염</mark>**(Preseptal cellulitis) **임상 감별**
+**안와연조직염**(Orbital cellulitis) **vs&#x20;**<mark style="background-color:red;">**눈꺼풀앞연조직염**</mark>(Preseptal cellulitis) **임상 감별**
 
-| 항목               | 안와연조직염 | <mark style="background-color:red;">눈꺼풀앞연조직염</mark>                          |
-| ---------------- | ------------------------------------------------- | ---------------------------------- |
-| 안구 운동 시 통증       | 있음                                                | 없음                                 |
-| 안구 운동 제한·복시      | 있음                                                | 없음                                 |
-| 시력 저하·RAPD       | 있을 수 있음                                           | 정상                                 |
-| 안구 돌출(Proptosis) | 있을 수 있음                                           | 없음                                 |
-| 대응               | 응급실 이송, 영상 검사 및 정주 항생제·입원 평가                      | 당일 평가 후 중증도에 따라 경구 또는 정주 항생제·입원 결정 |
+| 항목               | 안와연조직염                       | <mark style="background-color:red;">눈꺼풀앞연조직염</mark> |
+| ---------------- | ---------------------------- | --------------------------------------------------- |
+| 안구 운동 시 통증       | 있음                           | 없음                                                  |
+| 안구 운동 제한·복시      | 있음                           | 없음                                                  |
+| 시력 저하·RAPD       | 있을 수 있음                      | 정상                                                  |
+| 안구 돌출(Proptosis) | 있을 수 있음                      | 없음                                                  |
+| 대응               | 응급실 이송, 영상 검사 및 정주 항생제·입원 평가 | 당일 평가 후 중증도에 따라 경구 또는 정주 항생제·입원 결정                  |
 
 ✽ 눈꺼풀 부종이 심해 안구 진찰이 어렵거나 영유아에서 안구 운동·시력을 확인할 수 없으면 안와 소견이 관찰되지 않는다는 것만으로 안와연조직염을 배제하지 않음
 {% endhint %}
@@ -179,7 +180,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">눈꺼풀 세정제 종류 (동반 눈꺼풀염·MGD 위생 관리)</mark>
 
-<table><thead><tr><th width="158">종류</th><th width="252">주요 적응</th><th>비고</th></tr></thead><tbody><tr><td><strong>유아용 샴푸 희석액</strong></td><td>일반 눈꺼풀 위생</td><td>접근성이 높으나 계면활성제 자극에 주의</td></tr><tr><td><strong>차아염소산(HOCl)<br>스프레이</strong></td><td>세균성 눈꺼풀염, 일반 눈꺼풀 위생</td><td>상대적으로 자극이 적을 수 있으나 제품별 용법을 따름</td></tr><tr><td><strong>Tea tree oil 계열</strong></td><td>Demodex 눈꺼풀염이 확인되거나 강하게 의심될 때</td><td>표준화된 눈꺼풀용 희석 제품만 사용; 원액은 각막·결막 자극 위험으로 사용하지 않음</td></tr></tbody></table>
+<table><thead><tr><th width="158">종류</th><th width="252">주요 적응</th><th>비고</th></tr></thead><tbody><tr><td><strong>유아용 샴푸 희석액</strong></td><td>일반 눈꺼풀 위생</td><td>접근성이 높으나 계면활성제 자극에 주의</td></tr><tr><td><strong>차아염소산(HOCl)</strong><br><strong>스프레이</strong></td><td>세균성 눈꺼풀염, 일반 눈꺼풀 위생</td><td>상대적으로 자극이 적을 수 있으나 제품별 용법을 따름</td></tr><tr><td><strong>Tea tree oil 계열</strong></td><td>Demodex 눈꺼풀염이 확인되거나 강하게 의심될 때</td><td>표준화된 눈꺼풀용 희석 제품만 사용; 원액은 각막·결막 자극 위험으로 사용하지 않음</td></tr></tbody></table>
 
 * 세정제는 동반 눈꺼풀염·MGD의 위생 관리 수단이며 콩다래끼 결절 자체를 없애는 치료가 아님
 * 오메가-3 보충제가 콩다래끼 재발을 예방한다는 직접 근거는 없고 MGD 연구도 결과가 일관되지 않음
@@ -366,7 +367,7 @@ flowchart TD
 * [Wong MYY, et al. Intralesional triamcinolone acetonide injection for the treatment of primary chalazions. Int Ophthalmol. 2014;34:1049-1053.](https://pubmed.ncbi.nlm.nih.gov/24442761/) - 2\~6 ㎎ 연구 용량
 * <mark style="background-color:red;">\[Indian J Ophthalmol 2021]</mark> [Jaiswal H, et al. Topical timolol 0.5% as the primary treatment of ophthalmic pyogenic granuloma: A prospective, single-arm study. Indian J Ophthalmol. 2021;69(5):1155-1160.](https://pubmed.ncbi.nlm.nih.gov/33913850/) - 일반 점안액 bid의 제한적 근거
 * [Rosignoli L, et al. Development of Central Serous Chorioretinopathy following Chalazion Removal with Intralesional Triamcinolone Injection: A Case Report. Case Rep Ophthalmol. 2018;9(3):416-420.](https://pubmed.ncbi.nlm.nih.gov/30323759/) - 주사 후 CSCR 증례
-* [AAO. Blepharitis Preferred Practice Pattern. Ophthalmology. 2024;131:P50-P86.](https://www.aaojournal.org/article/S0161-6420%2824%2900008-3/fulltext) - 동반 MGD·눈꺼풀염의 선택적 전신 치료
+* [AAO. Blepharitis Preferred Practice Pattern. Ophthalmology. 2024;131:P50-P86.](https://www.aaojournal.org/article/S0161-6420\(24\)00008-3/fulltext) - 동반 MGD·눈꺼풀염의 선택적 전신 치료
 * \[Br J Ophthalmol 2019] [Sa HS, et al. Prognostic factors for local recurrence, metastasis and survival for sebaceous carcinoma of the eyelid: observations in 100 patients. Br J Ophthalmol. 2019;103(7):980-984.](https://doi.org/10.1136/bjophthalmol-2018-312635) - 피지선암의 림프절 전이율과 5년 질환특이생존율
 * \[Korean J Ophthalmol 2025] [Shin HJ, et al. Management Practice for Hordeolum and Chalazion: A Survey of the Korean Society of Ophthalmic Plastic and Reconstructive Surgery (KSOPRS) Members. Korean J Ophthalmol. 2025;39(3):222-240.](https://doi.org/10.3341/kjo.2025.0024) - 국내 진료 관행 설문; 치료 효과를 검증한 비교시험과 구분
 * \[JAMA Ophthalmol 2024] [Eom Y, et al. Re-Esterified Triglyceride ω-3 Fatty Acids in Dry Eye Disease With Meibomian Gland Dysfunction: A Randomized Clinical Trial. JAMA Ophthalmol. 2024;142(7):617-624.](https://doi.org/10.1001/jamaophthalmol.2024.1482) - 국내 다기관 무작위시험; 오메가-3 보충의 효과 평가
