@@ -51,14 +51,14 @@
 * 눈꺼풀의 국소 압통과 구별되는 심한 안구 통증 또는 뚜렷한 눈부심 `각막염` `포도막염` `급성 폐쇄각녹내장`
 * 눈꺼풀 부종으로 안구 운동·시력·동공 진찰이 불가능한 경우 `안와연조직염`
 * 감염이 반대측 안와로 진행하면서 안구 운동 장애·뇌신경 이상이 생기거나, 심한 두통·구토·의식 변화가 동반되는 경우 `해면정맥동 혈전증` `두개강 내 합병증`
-* 빠르게 진행하는 부종과 함께 전신 독성·의식 변화 또는 패혈증이 의심되는 경우 `중증 안와사이막앞 연조직염` `안와연조직염`
+* 빠르게 진행하는 부종과 함께 전신 독성·의식 변화 또는 패혈증이 의심되는 경우 `중증 안와사이막앞연조직염` `안와연조직염`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* 발열 유무와 관계없이 눈꺼풀 발적·열감·압통이 병변 주변으로 퍼지는 경우 `안와사이막앞 연조직염`
-* 발열을 동반하여 빠르게 진행하는 눈꺼풀 부종(전신 상태는 유지) `안와사이막앞 연조직염` `초기 안와연조직염`
+* 발열 유무와 관계없이 눈꺼풀 발적·열감·압통이 병변 주변으로 퍼지는 경우 `안와사이막앞연조직염`
+* 발열을 동반하여 빠르게 진행하는 눈꺼풀 부종(전신 상태는 유지) `안와사이막앞연조직염` `초기 안와연조직염`
 * 큰 속다래끼가 시축을 가리거나 각막을 압박하는 경우, 또는 뚜렷한 파동·농양이나 심한 통증이 있는 경우 `눈꺼풀 농양`
-* 영아, 예방접종(Hib·폐렴구균) 미완료 소아, 면역저하 환자 또는 조절되지 않는 당뇨병 환자의 진행성 감염 `안와사이막앞 연조직염`
+* 영아, 예방접종(Hib·폐렴구균) 미완료 소아, 면역저하 환자 또는 조절되지 않는 당뇨병 환자의 진행성 감염 `안와사이막앞연조직염`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
@@ -115,7 +115,7 @@
 * 속다래끼는 국소 항생제의 도달과 효과가 제한적임
   * 국한된 농양이 지속되면 국소 항생제 확대보다 안과 절개·배농 여부를 평가
 * 단순하고 국한된 다래끼에는 전신 항생제를 일률적으로 사용하지 않음
-  * 안와사이막앞 연조직염(preseptal cellulitis) 등 주변 조직으로 감염이 확산된 경우 사용
+  * 안와사이막앞연조직염(preseptal cellulitis) 등 주변 조직으로 감염이 확산된 경우 사용
   * 중증 속다래끼나 깊은 농양에서는 안과 평가에 따라 전신 항생제 및 배농을 고려함
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
@@ -154,7 +154,7 @@
   * 주요 금기 : 골수기능 억제로 인한 중증 혈액장애, 골수기능 억제의 병력 또는 가족력, 2세 미만 소아, 중증 간기능부전, 급성간헐포르피린증
 * 인공눈물 : 이물감 완화를 위해 필요시 사용
 
-### <mark style="color:orange;">안와사이막앞 연조직염 동반 - 전신 항생제</mark>
+### <mark style="color:orange;">안와사이막앞연조직염 동반 - 전신 항생제</mark>
 
 * 대상 : 눈꺼풀 발적·열감·압통이 국소 병변 주변으로 퍼지지만 안구 돌출·시력 저하·안구 운동 장애 등 안와 침범 소견은 없는 경우 (☞ [연조직염](../229_/169_-cellulitis.md))
 * 성인 경증 환자는 전신 상태, 감염원, 면역 상태, 페니실린 알레르기, MRSA 위험 및 지역 항생제 감수성을 고려하여 경구 항생제를 선택하고 24\~48시간 내 재평가
@@ -212,13 +212,13 @@
 * 보호자가 찜질 팩·물수건의 온도를 먼저 확인하고 찜질하는 동안 곁에서 관찰하여 화상을 예방
 * 성인 처방례를 소아·영아에게 그대로 적용하지 않으며, 약제별 연령 제한·체중·신기능·허가사항을 확인함
 * 푸가신점안액은 1세 미만 영아의 안전성·유효성이 확립되지 않았으므로 영아에게 성인 점안 처방례를 그대로 적용하지 않음
-* 경증 안와사이막앞 연조직염에서 외래 경구 치료가 적절한 소아의 용량 예시 :
+* 경증 안와사이막앞연조직염에서 외래 경구 치료가 적절한 소아의 용량 예시 :
   * 피부 기원 : cefadroxil 15 ㎎/㎏/회 bid (총 30 ㎎/㎏/일; 피부·피부조직 감염증 허가 용량) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">듀리세프건조시럽</mark>](https://www.health.kr/drug/A11A0930A0185)<mark style="color:blue;">]</mark> 250 ㎎/5 ㎖ (0.3 ㎖/㎏/회 bid; 1회 최대 500 ㎎(10 ㎖), 1일 최대 1 g)
-    * cefadroxil은 소아 안와사이막앞 연조직염에서의 직접 근거가 제한적인 대안임. UCSF의 피부 기원 1차 경구제는 cephalexin이며, 고형제를 복용할 수 있으면 25 ㎎/㎏/회 tid (1회 최대 500 ㎎) <mark style="color:$info;">\[UCSF IDMP]</mark>
-  * 부비동 기원 : amoxicillin/clavulanate를 amoxicillin 기준 45 ㎎/㎏/회 bid (1회 최대 1,000 ㎎) <mark style="color:$info;">\[UCSF IDMP]</mark> <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아모크라네오시럽(14:1)</mark>](https://www.health.kr/drug/2019020700039)<mark style="color:blue;">]</mark> (amoxicillin 600 ㎎·clavulanate 42.9 ㎎/5 ㎖; 0.375 ㎖/㎏/회 bid, 1회 최대 약 8.33 ㎖; 안와사이막앞 연조직염에 대한 사용은 허가 외)
+    * cefadroxil은 소아 안와사이막앞연조직염에서의 직접 근거가 제한적인 대안임. UCSF의 피부 기원 1차 경구제는 cephalexin이며, 고형제를 복용할 수 있으면 25 ㎎/㎏/회 tid (1회 최대 500 ㎎) <mark style="color:$info;">\[UCSF IDMP]</mark>
+  * 부비동 기원 : amoxicillin/clavulanate를 amoxicillin 기준 45 ㎎/㎏/회 bid (1회 최대 1,000 ㎎) <mark style="color:$info;">\[UCSF IDMP]</mark> <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아모크라네오시럽(14:1)</mark>](https://www.health.kr/drug/2019020700039)<mark style="color:blue;">]</mark> (amoxicillin 600 ㎎·clavulanate 42.9 ㎎/5 ㎖; 0.375 ㎖/㎏/회 bid, 1회 최대 약 8.33 ㎖; 안와사이막앞연조직염에 대한 사용은 허가 외)
 * 치료기간은 일반적으로 5\~7일 또는 염증 소실까지로 하고 임상 반응에 따라 조정함. 동반 부비동염이 있으면 연장이 필요할 수 있으며, 24\~48시간 내 재평가함 <mark style="color:$info;">\[UCSF IDMP]</mark>
 
-> _아모크라네오시럽(14:1)의 허가 적응증은 위험인자가 있는 소아의 재발성 또는 지속성 급성중이염과 재발성 급성부비동염이며, 안와사이막앞 연조직염에 대한 위 용량은 UCSF 지침에 근거한 허가 외 사용임._
+> _아모크라네오시럽(14:1)의 허가 적응증은 위험인자가 있는 소아의 재발성 또는 지속성 급성중이염과 재발성 급성부비동염이며, 안와사이막앞연조직염에 대한 위 용량은 UCSF 지침에 근거한 허가 외 사용임._
 >
 > _위 제형 예시는 3개월 이상·40 ㎏ 미만 소아에 적용함. 3개월 미만은 이 제품의 허가 용량 대상이 아니며, 40 ㎏ 이상 소아는 사용 경험이 없다고 명시되어 있으므로 연령·체중에 적합한 제형·요법과 전문 평가 필요성을 함께 판단함._
 >
@@ -230,8 +230,8 @@
 * 발열 유무와 관계없이 부종·발적이 주변으로 빠르게 퍼지거나 발열이 동반되면 당일 평가함
   * 빠른 진행과 전신 상태 저하가 함께 있으면 즉시 응급 평가함
 * 영아는 안와 침범 여부를 평가하기 어렵거나 발열·광범위 부종이 있으면 당일 평가 문턱을 낮춤
-* 1세 미만 또는 예방접종(Hib·폐렴구균) 미완료 소아의 안와사이막앞 연조직염은 입원 치료 문턱을 낮춤
-  * 특히 Hib 예방접종 미완료 소아의 안와사이막앞 연조직염은 중증 감염에 준하여 당일 전문 평가·입원 치료 여부를 판단함 <mark style="color:$info;">\[RCH 2026]</mark>
+* 1세 미만 또는 예방접종(Hib·폐렴구균) 미완료 소아의 안와사이막앞연조직염은 입원 치료 문턱을 낮춤
+  * 특히 Hib 예방접종 미완료 소아의 안와사이막앞연조직염은 중증 감염에 준하여 당일 전문 평가·입원 치료 여부를 판단함 <mark style="color:$info;">\[RCH 2026]</mark>
 * 반복성·다발성 병변에서는 눈꺼풀염, 소아 blepharokeratoconjunctivitis, MGD 및 Demodex 관련 눈꺼풀염을 평가
 * 큰 위눈꺼풀 병변이나 콩다래끼성 결절이 지속되어 시축을 가리거나 각막난시·약시 위험이 있으면 소아안과 의뢰
 
@@ -284,7 +284,7 @@
 >
 > _✽자연 배농 자체나 단순 경증 병변에 일률적으로 처방하지 않음. 허가 용법은 1회 1방울, 1일 3회이며, 증상에 따라 적절히 증감함. tobramycin 0.3% 점안액(토브라점안액) 4시간마다 1\~2방울도 선택 가능한 예시임. 5\~7일은 실무적 처방 예시이며 확립된 표준 치료기간은 아님. 온찜질을 병행하고 치료에 필요한 최소 기간 사용함. 소아·영아는 약제별 연령 제한을 확인함._
 
-> **처방례 2. 성인의 경증 안와사이막앞 연조직염 동반**
+> **처방례 2. 성인의 경증 안와사이막앞연조직염 동반**
 >
 > ```
 > 팔렉신 500 ㎎/C  1C qid  ×5~7d
@@ -294,7 +294,7 @@
 >
 > _✽안구 돌출·시력 저하·안구 운동 제한 또는 운동 시 통증이 없는지 먼저 확인함. 안구 진찰이 충분히 가능하고 전신 상태가 양호하며 경구 복용·추적이 가능한 성인 경증 환자에 적용함. 24\~48시간 내 반드시 재평가하고, 호전이 없거나 악화하면 안와연조직염 및 농양을 재평가하여 의뢰함. 중증 감염, 영아, 면역저하 또는 추적이 어려운 환자에게 이 외래 처방례를 적용하지 않음. 신기능에 따라 용량 조절이 필요할 수 있음._
 
-> **처방례 3. 부비동염 동반 또는 부비동 기원이 의심되는 성인의 경증 안와사이막앞 연조직염**
+> **처방례 3. 부비동염 동반 또는 부비동 기원이 의심되는 성인의 경증 안와사이막앞연조직염**
 >
 > ```
 > 오구멘틴 625 ㎎/T  1T tid  ×7d
@@ -368,12 +368,12 @@
 * [NICE NG141. Cellulitis and erysipelas: antimicrobial prescribing](https://www.nice.org.uk/guidance/ng141/chapter/Recommendations) - 눈·코 주위 감염의 성인 amoxicillin/clavulanate 500/125 ㎎ tid ×7일
 * \[Eye Contact Lens 2022] [Alsoudi AF, et al. Efficacy of Care and Antibiotic Use for Chalazia and Hordeola. Eye Contact Lens. 2022;48(4):162-168.](https://doi.org/10.1097/ICL.0000000000000859) - 항생제 추가와 치료 성공률에 관한 후향 관찰연구
 * \[Korean J Ophthalmol 2025] [Shin HJ, et al. Management Practice for Hordeolum and Chalazion: A Survey of the Korean Society of Ophthalmic Plastic and Reconstructive Surgery (KSOPRS) Members. Korean J Ophthalmol. 2025;39(3):222-240.](https://doi.org/10.3341/kjo.2025.0024) - 국내 진료 관행 설문; 치료 효과를 검증한 비교시험과 구분
-* \[UCSF IDMP] [UCSF Infectious Diseases Management Program. Periorbital/Preseptal Cellulitis.](https://idmp.ucsf.edu/content/periorbital-preseptal-cellulitis) - 소아 안와사이막앞 연조직염의 항생제 선택; 제품별 허가 용량은 별도 적용 (확인일 2026-11-13)
+* \[UCSF IDMP] [UCSF Infectious Diseases Management Program. Periorbital/Preseptal Cellulitis.](https://idmp.ucsf.edu/content/periorbital-preseptal-cellulitis) - 소아 안와사이막앞연조직염의 항생제 선택; 제품별 허가 용량은 별도 적용 (확인일 2026-11-13)
 * \[Sci Rep 2021] [Jun SY, et al. Clinical characteristics of Demodex-associated recurrent hordeola: an observational, comparative study. Sci Rep. 2021;11(1):21398.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8560857/) - 재발성 다래끼군의 Demodex 검출률(59.5% vs 17.5%)
 * \[Indian J Ophthalmol 2021] [Jaiswal H, et al. Topical timolol 0.5% as the primary treatment of ophthalmic pyogenic granuloma: A prospective, single-arm study. Indian J Ophthalmol. 2021;69(5):1155-1160.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8186631/) - 화농성 육아종 timolol 치료의 단일군 연구(40명)
 * [Lindsley K, Nichols JJ, Dickersin K. Non-surgical interventions for acute internal hordeolum. Cochrane Database Syst Rev. 2017;1:CD007742.](https://doi.org/10.1002/14651858.CD007742.pub4) - 속다래끼 보존 치료의 무작위시험 근거 부족
 * [American Academy of Ophthalmology. What Are Chalazia and Styes?](https://www.aao.org/eye-health/diseases/what-are-chalazia-styes) - 환자 교육 자료; 알고리듬 참고 문헌 (확인일 2026-11-13)
-* [The Royal Children's Hospital Melbourne. Clinical Practice Guidelines: Periorbital and orbital cellulitis.](https://www.rch.org.au/clinicalguide/guideline_index/Periorbital_and_orbital_cellulitis/) - 소아 안와사이막앞 연조직염·안와연조직염의 평가와 입원 기준; 알고리듬 참고 문헌 (확인일 2026-11-13)
+* [The Royal Children's Hospital Melbourne. Clinical Practice Guidelines: Periorbital and orbital cellulitis.](https://www.rch.org.au/clinicalguide/guideline_index/Periorbital_and_orbital_cellulitis/) - 소아 안와사이막앞연조직염·안와연조직염의 평가와 입원 기준; 알고리듬 참고 문헌 (확인일 2026-11-13)
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
