@@ -2,14 +2,16 @@
 
 ## <mark style="color:green;">일반 사항</mark>
 
-* 안구의 흰자위와 눈꺼풀 내측 표면을 덮고 있는 점막인 결막의 염증 ([결막염 이미지](https://my.clevelandclinic.org/health/diseases/pink-eye-conjunctivitis))
+* 안구의 흰자위와 눈꺼풀 내측 표면을 덮고 있는 점막인 결막의 염증
 * 분류
   * 감염성 : 바이러스(가장 흔함), 세균
   * 비감염성 : 알레르기, 비-알레르기(예: 건조, 바람, 연기, 외상)
 * 증상 : 충혈, 분비물, 가려움, 자극감, 이물감
-* 알레르기 결막염은 보통 양측에 발생하지만, 자극·이물·외상에 의한 비감염성 결막염은 편측일 수 있음
+* 알레르기 결막염은 보통 양측에 발생
+* 자극·이물·외상에 의한 비감염성 결막염은 양측 또는 편측 발생
 * 감염성 결막염의 전염 경로 : 환자의 분비물에 오염된 손이나 물체의 눈 접촉
 * 안구 통증, 시력 저하, 눈부심, 각막 병변이 동반된 충혈은 단순 결막염으로 간주하지 않음
+* **결막염 참고 사진** ☞ [Cleveland Clinic](https://my.clevelandclinic.org/health/diseases/pink-eye-conjunctivitis), [J Ophthalmic Vis Res 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7431717/)
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
@@ -20,12 +22,9 @@
 * 생후 28일 이내 신생아의 다량 농성 분비물·현저한 <mark style="background-color:red;">눈꺼풀부종</mark>·각막 이상 `임균성 신생아 결막염`
 * <mark style="background-color:yellow;">빠르게 진행하는 각막 침윤·혼탁, 각막궤양·융해·천공 의심, 광범위 상피결손 또는 전방축농</mark> `세균각막염` `가시아메바각막염`
 * 동공 산대·대광반사 소실, 심한 안구통·두통·구역, 불빛 주위 달무리 `급성 폐쇄각발작`
-* 눈꺼풀 부종·홍반과 함께 안구돌출, 안구운동 시 통증·운동 제한, 복시 또는 시력저하(발열 유무와 무관) `안와연조직염`
+* 눈꺼풀 부종·홍반과 함께 안구돌출, 안구운동 시 통증·운동 제한, 복시 또는 시력저하(발열 유무와 무관) `안와연조직염`&#x20;
 * 화학물질의 안구 노출
-
-{% hint style="danger" %}
-pH 확인·병력 청취·의뢰 때문에 지체하지 말고 즉시 다량 세척을 시작한 뒤 응급 안과 평가 (☞ [화학성 결막염·화학 화상](038_-conjunctivitis.md#chemical-conjunctivitis))
-{% endhint %}
+* 안구 개방손상 의심 소견(시력저하, 동공 변형, 앞방출혈, 고속 비산물 손상)
 
 <mark style="color:$warning;">**당일 안과 평가**</mark>
 
@@ -49,40 +48,28 @@ pH 확인·병력 청취·의뢰 때문에 지체하지 말고 즉시 다량 세
 * 기전 : 계절성·통년성 알레르기 결막염은 알레르겐 → IgE 매개 type I 과민반응 → 비만세포 탈과립
   * VKC·AKC에는 비IgE(T세포 매개) 기전이 함께 관여
 
-### <mark style="color:orange;">임상 양상</mark>
-
-* 보통 처음부터 양측 발생
-  * 양안의 증상 정도가 다르거나 국소 노출에 따라 편측 증상이 나타날 수 있음
-  * 지속적인 편측 결막염은 이물·감염·독성 결막염 등 다른 원인을 우선 감별
-* 결막 충혈 및 부종, 눈꺼풀 부종, 눈꺼풀 결막의 유두성 변화(papillary reaction)
-  * 여포반응(follicular reaction)은 바이러스·클라미디아·독성/약물 결막염을 시사하므로 감별 필요
-* 심한 가려움, 작열감
-* 수양성/점액성 분비물, 눈물 증가
-* 통년성 알레르겐과 계절성 알레르겐이 중복되면 증상이 보다 심하게 발생
-* 흔히 다른 알레르기 증상이 있음 (예: 알레르기 비염, 아토피)
-
-{% hint style="info" %}
-• 가려움이 없거나 안구통이 있으면 다른 질환 의심\
-• 진성 시력 저하나 뚜렷한 눈부심은 단순 알레르기 결막염에서 전형적이지 않음 → VKC·AKC의 각막 침범 등 다른 질환 의심\
-• 콘택트렌즈 착용자에서 가려움·점액성 분비물과 위 눈꺼풀 유두가 보이면 거대유두결막염(GPC)을 감별 (☞ [콘택트렌즈 관련 각결막염](038_-conjunctivitis.md#contact-lens-conjunctivitis))
-{% endhint %}
-
 ### <mark style="color:orange;">종류</mark>
 
 #### <mark style="color:$primary;">단순 알레르기 결막염</mark>
 
 * IgE 매개, 각막 침범 드묾. <mark style="background-color:red;">일차진료</mark>에서 진단·치료
-* **급성 알레르기 결막염**
-  * 심한 증상, 극적인 경과를 보임
-  * 알레르겐 노출 후 빠르게(수 시간 내) 발생, 노출 중단 24시간 내 호전
-* **계절성(seasonal) 알레르기 결막염**
-  * 급성 알레르기 결막염에 비하여 덜 극적인 경과를 보임
-  * 발생부터 호전까지 수일\~수 주 경과
-  * 실외 인자와 관련 : 꽃가루, 곰팡이 포자
-* **통년성(perennial) 알레르기 결막염**
-  * 계절성보다 증상이 덜하며 만성 경과를 보임
-  * 보통 악화-완화 반복
-  * 실내 인자와 관련 : 집먼지진드기, 실내 곰팡이, 애완동물 비듬
+
+**급성 알레르기 결막염**
+
+* 심한 증상, 극적인 경과를 보임
+* 알레르겐 노출 후 빠르게(수 시간 내) 발생, 노출 중단 24시간 내 호전
+
+**계절성(seasonal) 알레르기 결막염**
+
+* 급성 알레르기 결막염에 비하여 덜 극적인 경과를 보임
+* 발생부터 호전까지 수일\~수 주 경과
+* 실외 인자와 관련 : 꽃가루, 곰팡이 포자
+
+**통년성(perennial) 알레르기 결막염**
+
+* 계절성보다 증상이 덜하며 만성 경과를 보임
+* 보통 악화-완화 반복
+* 실내 인자와 관련 : 집먼지진드기, 실내 곰팡이, 애완동물 비듬
 
 #### <mark style="color:$primary;">중증 만성 알레르기 각결막염</mark>
 
@@ -103,6 +90,27 @@ pH 확인·병력 청취·의뢰 때문에 지체하지 말고 즉시 다량 세
 * 만성 경과
 * 각막 합병증·원추각막 위험이 있어 안과 추적 필요
 
+### <mark style="color:orange;">임상 양상</mark>
+
+* 심한 가려움, 작열감
+* 수양성/점액성 분비물, 눈물 증가
+* 보통 처음부터 양측 발생
+  * 양안의 증상 정도가 다르거나 국소 노출에 따라 편측 증상이 나타날 수 있음
+  * 지속적인 편측 결막염은 이물·감염·독성 결막염 등 다른 원인을 우선 감별
+* 결막 충혈 및 부종, 눈꺼풀 부종
+* 눈꺼풀 결막의 유두반응(papillary reaction)이 나타날 수 있음  (☞ [follicles vs papillae 이미지](https://kyeyes.org/wp-content/uploads/2025/04/Tab-12.-Whats-Behind-the-Pink-Eye.pdf))
+  * 크고 뚜렷한 유두(papillae)는 VKC·AKC·GPC를 시사
+  * 단순 알레르기 결막염에서는 없거나 미세한 경우가 많음
+* 통년성 알레르겐과 계절성 알레르겐이 중복되면 증상이 보다 심하게 발생
+* 흔히 다른 알레르기 질환이 동반됨 (예: 알레르기비염, 아토피피부염)
+
+{% hint style="info" %}
+• 가려움이 없거나 안구통이 있으면 다른 질환 의심\
+• 여포반응(follicular reaction)이 뚜렷하면 바이러스·클라미디아·독성/약물 결막염을 감별\
+• 진성 시력 저하나 뚜렷한 눈부심은 단순 알레르기 결막염에서 전형적이지 않음 → VKC·AKC의 각막 침범 등 다른 질환 의심\
+• 콘택트렌즈 착용자에서 가려움·점액성 분비물과 위 눈꺼풀 유두가 보이면 거대유두결막염(GPC)을 감별 (☞ [콘택트렌즈 관련 각결막염](038_-conjunctivitis.md#contact-lens-conjunctivitis))
+{% endhint %}
+
 ## <mark style="color:green;">바이러스 결막염 (Viral Conjunctivitis)</mark> <a href="#viral-conjunctivitis" id="viral-conjunctivitis"></a>
 
 * 원인 바이러스 : adenovirus(가장 흔함), coxsackievirus, enterovirus, herpes simplex virus, varicella-zoster virus
@@ -115,7 +123,7 @@ pH 확인·병력 청취·의뢰 때문에 지체하지 말고 즉시 다량 세
 ### <mark style="color:orange;">임상 양상</mark>
 
 * 수양성 분비물
-  * 점액성 분비물이 나타나거나 아침에 화농 양상의 분비물을 호소할 수도 있음
+  * 점액성 분비물이 섞이거나 아침에 눈가·속눈썹에 소량의 눈곱이 말라붙을 수 있음
 * 모래 느낌, 눈부심, 눈물 증가
 * 결막 충혈 및 부종, 눈꺼풀 결막의 여포성(<mark style="background-color:red;">follicular</mark>) 변화
 * 눈 이외 증상 : 귀앞 림프절 압통, 발열, 인두염
@@ -123,18 +131,18 @@ pH 확인·병력 청취·의뢰 때문에 지체하지 말고 즉시 다량 세
 
 ### <mark style="color:orange;">종류</mark>
 
-**급성 출혈 결막염 (Acute hemorrhagic conjunctivitis)**
+##### <mark style="color:cyan;">급성 출혈 결막염 (Acute hemorrhagic conjunctivitis)</mark>
 
 * 원인 바이러스 : enterovirus 70, coxsackievirus A24 variant(CA24v)
 * 증상 : 급격한 충혈, 이물감·통증, 눈꺼풀부종, 수양성 또는 점액성 분비물과 함께 점상 또는 광범위 <mark style="background-color:red;">결막하출혈</mark>(subconjunctival hemorrhage) 발생
 * 통증·이물감 없이 국소 출혈만 있는 경우 단순(외상성 등) <mark style="background-color:red;">결막하출혈</mark>과 감별
 
-**인두결막열 (Pharyngoconjunctival fever)**
+##### <mark style="color:cyan;">인두결막열 (Pharyngoconjunctival fever)</mark>
 
 * 원인 바이러스 : adenovirus(주로 3, 4, 7형)가 눈과 인두에 이환
 * 증상 : 인두염, 양측 결막염(눈꺼풀 결막의 충혈 및 follicular reaction), 고열, 귀앞 림프절병증
 
-**유행각결막염 (Epidemic keratoconjunctivitis)**
+##### <mark style="color:cyan;">유행각결막염 (Epidemic keratoconjunctivitis)</mark>
 
 * 원인 바이러스 : adenovirus 8, 37, 53, 54, 56, 64(구 19a)형 등
 * 증상 : 심한 이물감, 가려움, 작열감, 눈부심, 안구 결막 부종(chemosis), 결막 여포 비대, 결막 거짓막, 시야 혼탁(각막 이환 시)
@@ -144,11 +152,11 @@ pH 확인·병력 청취·의뢰 때문에 지체하지 말고 즉시 다량 세
   * 눈부심·난반사·시력저하를 유발하고 수개월 이상 지속될 수 있음
   * 시축을 침범하거나 시력에 영향을 주면 안과 전문의가 저역가 국소 스테로이드를 제한적으로 사용하고 서서히 감량할 수 있으며, 재발성·스테로이드 의존성인 경우 cyclosporine 등 면역조절 점안제를 고려
 * 거짓막(pseudomembrane)
-  * 심한 결막 염증으로 섬유소(fibrin)가 풍부한 삼출물이 결막 표면에 형성한 막
+  * 심한 결막 염증으로 섬유소(fibrin)가 풍부한 삼출물이 결막 표면에 형성한 막 (☞ [J Ophthalmic Vis Res 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7431717/) Fig 2.)
   * 안과에서 세극등하 박리가 필요할 수 있음
   * 심한 경우 결막 유착(symblepharon)을 유발할 수 있으므로 조기 의뢰
 
-**단순포진 결막염**
+##### <mark style="color:cyan;">단순포진 결막염</mark>
 
 * 원인 바이러스 : herpes simplex (☞ [단순포진](../229_/181_-herpes-simplex.md))
 * 증상 : 작열감, 편측 이환, 피부 수포 동반; 가려움은 적음
@@ -157,7 +165,7 @@ pH 확인·병력 청취·의뢰 때문에 지체하지 말고 즉시 다량 세
 
 ## <mark style="color:green;">세균 결막염 (Bacterial Conjunctivitis)</mark> <a href="#bacterial-conjunctivitis" id="bacterial-conjunctivitis"></a>
 
-* 원인균 : 성인은 \_S. aureus\_가 흔하고, 소아에서는 _H. influenzae_, _S. pneumoniae_, _M. catarrhalis_ 등이 흔함
+* 원인균 : 성인은 _S. aureu&#x73;_&#xAC00; 흔하고, 소아에서는 _H. influenzae_, _S. pneumoniae_, _M. catarrhalis_ 등이 흔함
 * 경과 : 한쪽에서 시작 → 1\~2일 내 반대쪽 전이 → 보통 1\~2주 내 자연 회복
 * 전염 기간 : 일률적으로 7일로 정하지 않으며, 화농성 분비물이 지속되는 동안 전파 가능
   * 적절한 항생제 치료 후 전염 위험은 감소하지만 복귀 여부는 임상 상태와 기관 규정에 따라 판단
@@ -168,13 +176,14 @@ pH 확인·병력 청취·의뢰 때문에 지체하지 말고 즉시 다량 세
 
 ### <mark style="color:orange;">임상 양상</mark>
 
-* 지속적인 점액농성 분비물; 닦아낸 뒤에도 분비물이 계속 나와 눈꺼풀·속눈썹에 다시 고이고 들러붙음
+* 점액농성 분비물이 지속적으로 나옴. 닦아내도 계속 다시 고임
 * 결막 충혈 및 부종, 눈꺼풀 결막의 papillary change
-* 가려움이 주증상인 경우는 드물고 국소 림프절 비대도 적으나, 가려움의 유무만으로 원인을 확정하지 않음
+* 가려움이 주증상인 경우는 드물고 국소 림프절 비대도 적음
+  * 단, 가려움의 유무만으로 원인을 확정하지 않음
 
 ### <mark style="color:orange;">종류</mark>
 
-**Gonococcal conjunctivitis**
+##### <mark style="color:cyan;">Gonococcal conjunctivitis</mark>
 
 * 증상 : 매우 많은 화농성 분비물(profuse purulent discharge), 심한 결막 부종
 * 경과 : Hyperacute - 수 시간\~1일 내 급속히 악화하며, 치료가 늦으면 각막궤양·천공으로 빠르게 진행할 수 있음(응급)
@@ -188,13 +197,91 @@ pH 확인·병력 청취·의뢰 때문에 지체하지 말고 즉시 다량 세
   * 감염된 눈의 생리식염수 1회 세척을 고려하며, 이후 분비물 관리와 추가 세척은 안과 판단에 따름
   * 클라미디아 동시 감염이 배제되지 않으면 doxycycline 병용. 임신부는 doxycycline 대신 azithromycin 1 g 경구 1회 투여
 
-**Chlamydial conjunctivitis**
+##### <mark style="color:cyan;">Chlamydial conjunctivitis</mark>
 
 * 증상 : 보통 편측으로 시작하는 만성 여포결막염, 점액농성 분비물, 귀앞 림프절 압통
 * 관련 인자 : 직간접 생식기 접촉
 * 일반 국소 항생제에 반응하지 않는 경우 의심
 
 ## <mark style="color:green;">기타</mark>
+
+### <mark style="color:orange;">콘택트렌즈 관련 각결막염</mark> <a href="#contact-lens-conjunctivitis" id="contact-lens-conjunctivitis"></a>
+
+* 렌즈 종류와 관계없이 수면 중 착용은 미생물각막염 위험을 약 6\~8배 높임 <mark style="color:$info;">\[MMWR 2018]</mark>
+* 기계적·독성·알레르기성 염증과 감염을 감별하며, 원인과 관계없이 먼저 렌즈를 제거하고 각막 병변을 확인
+* 각막 침윤(corneal infiltrate) 확인 필수 : 콘택트렌즈 사용자는 _Pseudomona&#x73;_&#xC5D0; 의한 세균각막염·각막궤양으로 신속히 진행할 수 있으므로 <mark style="background-color:yellow;">충혈에 통증·눈부심·시력저하·분비물·각막 이상 중 하나 이상이 동반되면 단순 결막염으로 간주하지 말고 렌즈를 제거한 뒤 당일 안과 평가. 빠르게 진행하는 각막 병변·광범위 상피결손·전방축농 등 Red Flags의 즉각 조치 항목에 해당하면 즉시 이송</mark>
+* 예방 : 수면·낮잠·수영·샤워 중 착용하지 않고, 렌즈와 케이스를 수돗물에 접촉시키지 않음
+  * 손을 씻고 완전히 말린 뒤 렌즈를 다루며, 보존액은 매번 새로 교체하고 보충해서 사용하지 않음
+  * 렌즈와 케이스의 권장 교체 주기를 지킴
+
+##### <mark style="color:cyan;">Giant papillary conjunctivitis(GPC, 거대유두결막염)</mark>
+
+* 원인 : 렌즈 표면 침착물(단백질 등)과 렌즈 가장자리의 반복적 기계적 자극. 소프트렌즈·장기 착용·렌즈 관리 불량에서 흔하며 의안, 노출 봉합사에서도 발생
+* 증상 : 가려움(특히 렌즈 제거 후), 아침 점액성 분비물, 렌즈 불편감·착용 시간 감소, 렌즈 혼탁·위로 밀려 올라감
+* 소견 : 위 눈꺼풀을 뒤집으면 눈꺼풀판결막에 큰 유두(진행 시 1 ㎜ 이상). 각막은 대개 정상
+* 치료 : 증상이 소실될 때까지 렌즈 착용 중단(보통 수 주). 재착용 시 1일 착용 일회용 렌즈로 바꾸거나 렌즈 재질·디자인 변경, 착용 시간 단축, 세척·단백 제거 강화
+  * 이중작용 점안제 또는 비만세포 안정제 사용. 중증이면 안과에서 단기 스테로이드 고려
+
+##### <mark style="color:cyan;">렌즈 용액 독성·과민 반응</mark>
+
+* 증상 : 보존제 함유 용액 사용 후 양측 충혈·작열감, 점상 각막염
+* 치료 : 렌즈 착용을 중단하고 안과와 상의하여 무보존제 렌즈 관리 시스템으로 변경
+  * 과산화수소 방식은 전용 중화 용기·정제를 사용하여 제품이 정한 시간 동안 완전히 중화한 뒤 재착용하며, 원액을 눈에 넣거나 착용 직전 렌즈를 원액으로 헹구지 않음
+  * 자극 증상에는 필요시 무보존제(일회용) 인공눈물 사용
+
+##### <mark style="color:cyan;">감염성</mark>
+
+* 감염성인 경우 최근 사용한 일회용 렌즈와 케이스는 폐기하고 재사용 렌즈는 제조사 지침에 따라 세척·소독. 다만 각막염이 의심되면 배양검사용으로 렌즈·케이스를 지참하도록 먼저 안내하고, 검체 확보 후 폐기 여부 결정
+* 세균성으로 판단되면 녹농균을 고려한 국소 항생제(fluoroquinolone계)와 신속한 안과 평가를 함께 시행
+
+### <mark style="color:orange;">독성 결막염 (Toxic conjunctivitis)</mark>
+
+* 원인 : 점안제의 반복·장기 사용에 의한 결막 자극 반응
+  * 보존제(특히 benzalkonium chloride)가 흔한 원인이며, 보존제가 든 인공눈물·콘택트렌즈 용액도 포함
+  * 약물 성분 자체도 원인 : aminoglycoside, 항바이러스 점안제(trifluridine 등), 녹내장 점안제(brimonidine 등), atropine
+* 증상 : 작열감·자극감, 결막 충혈, 결막부종(chemosis), 점액성 분비물
+  * 가려움이 뚜렷하면 접촉 알레르기(neomycin 등)를 감별
+* 소견 : 아래 눈꺼풀결막에 두드러진 여포반응(때로 유두반응), 아래쪽 각막의 점상 상피 병변
+* 치료 : 원인 점안제·보존제 함유 제품·렌즈 용액을 중단하거나 무보존제 제품으로 변경
+  * 자극 증상에는 필요시 무보존제(일회용) 인공눈물 사용
+  * 점안제를 추가할수록 악화될 수 있으므로 다른 점안제를 더하지 않음
+  * 녹내장 점안제 등 중단하기 어려운 약제는 임의로 끊지 말고 안과와 상의하여 무보존제 제형 등으로 대체
+  * 중단 후 수 주에 걸쳐 호전
+
+### <mark style="color:orange;">화학성 결막염·화학 화상</mark> <a href="#chemical-conjunctivitis" id="chemical-conjunctivitis"></a>
+
+* 응급 원칙 : 노출 즉시 다량의 깨끗한 물 또는 생리식염수로 세척 시작 - pH 확인, 병력 청취, 의뢰 때문에 지연하지 않음
+  * 콘택트렌즈는 쉽게 빠지면 세척하면서 제거하되, 렌즈 제거 때문에 세척을 늦추지 않음
+* 세척 방법
+  * 점안 마취제를 넣고 눈꺼풀을 벌려 결막구석까지 충분히 세척(보통 30분 이상 또는 1\~2 L)
+  * 눈꺼풀을 뒤집어 잔류 입자(석회·시멘트 등)를 젖은 면봉으로 제거
+  * 세척을 멈추고 5\~10분 뒤 결막낭 pH를 확인하여 중성(약 7.0\~7.5)이 될 때까지 반복
+* 알칼리(석회·시멘트·배수구 세정제 등)는 산보다 깊이 침투하여 손상이 심함
+* 세척 후 응급 안과 평가
+  * 비누·샴푸 등 약한 자극물 노출로 세척 후 증상이 사라지고 시력·각막 소견이 정상이면 경과 관찰 가능
+
+### <mark style="color:orange;">기계적 결막염</mark>
+
+* 원인 : 결막에 반복되는 기계적 마찰
+  * 속눈썹 찔림(첩모난생·눈꺼풀속말림), 잔류 이물, 콘택트렌즈, 습관적으로 눈 비비기
+* 증상 : 이물감, 눈물, 국소 또는 광범위 결막 충혈
+  * 원인 부위와 맞닿은 곳에 국한된 충혈·점상 병변이 단서
+* 진단 : 눈꺼풀을 뒤집어 잔류 이물을 확인하고 fluorescein 염색으로 각막 손상 평가 (☞ 눈 이물)
+* 치료 : 원인 제거(이물·찔리는 속눈썹 제거, 렌즈 착용 중단)
+  * 자극 증상에는 필요시 무보존제(일회용) 인공눈물 사용
+  * 각막상피 결손이 있으면 국소 항생제를 고려하고, 단순 결막 자극에는 일률적으로 사용하지 않음
+  * 눈꺼풀속말림 등 구조적 원인은 안과 의뢰
+
+### <mark style="color:orange;">외상성 결막염</mark>
+
+* 원인 : 둔상·찰과상·열상 등 급성 손상
+* 증상 : 결막 충혈, 눈물, 이물감; 결막밑출혈이 동반될 수 있음 (☞ 결막하출혈)
+* 평가 : 개방손상·잔류 이물·각막찰과상 여부를 먼저 확인
+  * 개방손상 의심 소견 : 시력저하, 동공 변형(물방울 모양), 앞방출혈, 광범위 결막밑출혈·결막 열상, 금속 망치질·연마 등 고속 비산물에 의한 손상
+* 치료
+  * 개방손상이 의심되면 눈을 누르거나 세척·점안하지 말고 단단한 보호대를 댄 뒤 응급 이송
+  * 각막찰과상이 있으면 국소 항생제를 사용하고, 단순 결막 자극에는 일률적으로 사용하지 않음
+  * 결막 열상은 크기·깊이에 따라 안과 평가
 
 ### <mark style="color:orange;">신생아 결막염</mark>
 
@@ -210,56 +297,6 @@ pH 확인·병력 청취·의뢰 때문에 지체하지 말고 즉시 다량 세
   * 대안 : azithromycin 현탁액 20 ㎎/㎏ qd ×3d. 근거는 제한적
   * 생후 6주 미만에서 erythromycin 또는 azithromycin 투여 시 비후성 유문협착증(IHPS) 위험을 설명하고 분출성 구토, 수유불량, 체중 증가 부진을 추적
 * 산모와 성 파트너도 평가·치료하며, 클라미디아 감염에서는 동반 폐렴 가능성을 추적
-
-### <mark style="color:orange;">화학성 결막염·화학 화상</mark> <a href="#chemical-conjunctivitis" id="chemical-conjunctivitis"></a>
-
-* 화학물질 노출 시 즉시 다량의 깨끗한 물 또는 생리식염수로 세척을 시작하고, 콘택트렌즈가 쉽게 빠지면 세척하면서 제거; 렌즈 제거 때문에 세척을 지연하지 않음
-* 세척을 먼저 시작하고, 가능하면 세척 중·후 결막낭 pH가 중성으로 회복될 때까지 반복 확인
-* pH 확인, 병력 청취 또는 안과 의뢰를 위해 세척 시작을 지연하지 않으며, 세척 후 즉시 응급 안과 평가
-
-### <mark style="color:orange;">콘택트렌즈 관련 각결막염</mark> <a href="#contact-lens-conjunctivitis" id="contact-lens-conjunctivitis"></a>
-
-* 렌즈 종류와 관계없이 수면 중 착용은 미생물각막염 위험을 약 6\~8배 높임 <mark style="color:$info;">\[MMWR 2018]</mark>
-* 기계적·독성·알레르기성 염증과 감염을 감별하며, 원인과 관계없이 먼저 렌즈를 제거하고 각막 병변을 확인
-* 각막 침윤(corneal infiltrate) 확인 필수 : 콘택트렌즈 사용자는 \_Pseudomonas\_에 의한 세균각막염·각막궤양으로 신속히 진행할 수 있으므로 <mark style="background-color:yellow;">충혈에 통증·눈부심·시력저하·분비물·각막 이상 중 하나 이상이 동반되면 단순 결막염으로 간주하지 말고 렌즈를 제거한 뒤 당일 안과 평가. 빠르게 진행하는 각막 병변·광범위 상피결손·전방축농 등 Red Flags의 즉각 조치 항목에 해당하면 즉시 이송</mark>
-* 예방 : 수면·낮잠·수영·샤워 중 착용하지 않고, 렌즈와 케이스를 수돗물에 접촉시키지 않음
-  * 손을 씻고 완전히 말린 뒤 렌즈를 다루며, 보존액은 매번 새로 교체하고 보충해서 사용하지 않음
-  * 렌즈와 케이스의 권장 교체 주기를 지킴
-
-**Giant papillary conjunctivitis(GPC, 거대유두결막염)**
-
-* 원인 : 렌즈 표면 침착물(단백질 등)과 렌즈 가장자리의 반복적 기계적 자극. 소프트렌즈·장기 착용·렌즈 관리 불량에서 흔하며 의안, 노출 봉합사에서도 발생
-* 증상 : 가려움(특히 렌즈 제거 후), 아침 점액성 분비물, 렌즈 불편감·착용 시간 감소, 렌즈 혼탁·위로 밀려 올라감
-* 소견 : 위 눈꺼풀을 뒤집으면 눈꺼풀판결막에 큰 유두(진행 시 1 ㎜ 이상). 각막은 대개 정상
-* 치료 : 증상이 소실될 때까지 렌즈 착용 중단(보통 수 주). 재착용 시 1일 착용 일회용 렌즈로 바꾸거나 렌즈 재질·디자인 변경, 착용 시간 단축, 세척·단백 제거 강화
-  * 이중작용 점안제 또는 비만세포 안정제 사용. 중증이면 안과에서 단기 스테로이드 고려
-
-**렌즈 용액 독성·과민 반응**
-
-* 증상 : 보존제 함유 용액 사용 후 양측 충혈·작열감, 점상 각막염
-* 치료 : 렌즈 착용을 중단하고 안과와 상의하여 <mark style="background-color:red;">무보존제</mark> 렌즈 관리 시스템으로 변경. 과산화수소 방식은 전용 중화 용기·정제를 사용하여 제품이 정한 시간 동안 완전히 중화한 뒤 재착용하며, 원액을 눈에 넣거나 착용 직전 렌즈를 원액으로 헹구지 않음. <mark style="background-color:red;">필요시</mark> <mark style="background-color:red;">무보존제</mark> 윤활제 사용
-
-**감염성**
-
-* 감염성인 경우 최근 사용한 일회용 렌즈와 케이스는 폐기하고 재사용 렌즈는 제조사 지침에 따라 세척·소독. 다만 각막염이 의심되면 배양용으로 렌즈·케이스를 지참하도록 먼저 안내하고, 검체 확보 후 폐기 여부 결정
-* 세균성으로 판단되면 녹농균을 고려한 국소 항생제(fluoroquinolone계)와 신속한 안과 평가를 함께 시행
-
-### <mark style="color:orange;">기계적 결막염</mark>
-
-* 증상 : 국소 또는 광범위 결막 충혈, 이물감, 눈물
-* 치료 : 각막 손상·개방손상 여부를 먼저 평가하고 이물 제거·윤활제 사용; 감염 여부와 각막 손상에 따라 항생제 필요성 판단
-
-### <mark style="color:orange;">외상성 결막염</mark>
-
-* 증상 : 결막 충혈, 눈물, 이물감
-* 치료 : 개방손상·잔류 이물·각막찰과상 여부에 따라 처치. 단순 결막 자극에 항생제를 일률적으로 사용하지 않음. 개방손상 의심 시 세척·점안을 피하고 보호대 적용 후 응급 이송
-
-### <mark style="color:orange;">독성 결막염 (Toxic conjunctivitis)</mark>
-
-* 원인 : 안약제(인공 눈물, 콘택트렌즈 액 포함)의 1일 다회, 장기 사용에 의한 자극 반응
-  * 흔히 안약에 포함되어 있는 <mark style="background-color:red;">보존제</mark>와 관련
-* 증상 : 가려움, 결막 충혈, chemosis, 점액성 분비물, 눈꺼풀 결막의 follicular/papillary 변화
-* 치료 : 원인 점안제·보존제 함유 제품·렌즈 용액을 중단하거나 <mark style="background-color:red;">무보존제</mark> 제품으로 변경. <mark style="background-color:red;">필요시</mark> <mark style="background-color:red;">무보존제</mark> 윤활제
 
 ## <mark style="color:green;">진단</mark>
 
@@ -282,53 +319,59 @@ pH 확인·병력 청취·의뢰 때문에 지체하지 말고 즉시 다량 세
 
 <table data-search="false"><thead><tr><th width="158">항목</th><th width="195">알레르기</th><th width="195">바이러스</th><th>세균</th></tr></thead><tbody><tr><td><strong>분비물</strong> 수양성</td><td>+</td><td>+</td><td>비전형적</td></tr><tr><td><strong>분비물</strong> 점액성</td><td>+</td><td>±</td><td>비전형적</td></tr><tr><td><strong>분비물</strong> 점액고름성</td><td>-</td><td>드묾</td><td>+</td></tr><tr><td><strong>분비물</strong> 고름성</td><td>-</td><td>비전형적</td><td>+</td></tr><tr><td><strong>눈부심</strong></td><td>-</td><td>±</td><td>-</td></tr><tr><td><strong>통증 특징</strong></td><td>가려움</td><td>모래 느낌, 작열감</td><td>이물감, 분비물 (통증 경미)</td></tr><tr><td><strong>기타</strong></td><td>다른 알레르기 질환 동반</td><td>한쪽 눈에서 시작</td><td>한쪽 눈에서 시작</td></tr></tbody></table>
 
-> _Ref. Jackson WB. Differentiating conjunctivitis of diverse origins. Surv Ophthalmol 1993;38 Suppl:91-104 (저자 수정)_
+> _저자 재작성 (참고 문헌 : Jackson WB. Differentiating conjunctivitis of diverse origins. Surv Ophthalmol 1993;38 Suppl:91-104)_
 
 ### <mark style="color:orange;">Quick Decision Tips</mark>
 
-<table><thead><tr><th width="293">핵심 질문</th><th>YES →</th></tr></thead><tbody><tr><td>통증이 심하거나 시력이 떨어졌는가?</td><td><strong>즉시 의뢰</strong> (각막염·전방포도막염·<mark style="background-color:red;">급성 폐쇄각발작</mark> 배제)</td></tr><tr><td>눈이 심하게 가려운가?</td><td><strong>알레르기성 가능성 높음</strong> → 냉찜질, 이중작용 점안제 또는 경구 2세대 항히스타민제</td></tr><tr><td>지속적인 점액농성 분비물로 눈꺼풀이 붙는가?</td><td><strong>세균성 가능성 높음</strong> → 중증도·위험인자에 따라 경험적 항생제 고려</td></tr><tr><td>감기 증상과 귀앞 림프절병증이 동반되는가?</td><td><strong>바이러스성 가능성 높음</strong> → 대증 치료, 전파 예방 강조</td></tr><tr><td>콘택트렌즈 착용자인가?</td><td><strong>각막 침윤·상피결손 확인</strong> 필수 → 배제하기 어렵거나 의심되면 당일 또는 즉시 의뢰</td></tr></tbody></table>
+<table><thead><tr><th width="293">핵심 질문</th><th>YES →</th></tr></thead><tbody><tr><td>통증이 심하거나 시력이 떨어졌는가?</td><td><strong>즉시 의뢰</strong> (각막염·전방포도막염·<mark style="background-color:red;">급성 폐쇄각발작</mark> 배제)</td></tr><tr><td>눈이 심하게 가려운가?</td><td><strong>알레르기성 가능성 높음</strong> → 냉찜질, 이중작용 점안제 또는 경구 2세대 항히스타민제</td></tr><tr><td>닦아내도 점액농성 분비물이 계속 다시 고이는가?</td><td><strong>세균성 가능성 높음</strong> → 중증도·위험인자에 따라 경험적 항생제 고려</td></tr><tr><td>감기 증상과 귀앞 림프절병증이 동반되는가?</td><td><strong>바이러스성 가능성 높음</strong> → 대증 치료, 전파 예방 강조</td></tr><tr><td>콘택트렌즈 착용자인가?</td><td><strong>각막 침윤·상피결손 확인</strong> 필수 → 배제하기 어렵거나 의심되면 당일 또는 즉시 의뢰</td></tr></tbody></table>
 
-> 위 소견은 진단 확정 기준이 아니며 서로 중복될 수 있음
+> _위 소견은 진단 확정 기준이 아니며 서로 중복될 수 있음_
 
 ***
 
 ```mermaid
 flowchart TD
-    Start["급성 결막 충혈·분비물"] --> R1["Red Flags의 즉각 조치 항목에 해당?"]
-    R1 -- "예" --> Emerg["응급 처치·즉시 안과 이송"]
-    R1 -- "아니요" --> R2["Red Flags의 당일 안과 평가 항목에 해당?"]
+    Start["급성 결막 충혈·분비물"] --> R1["Red Flags의 즉각 조치 <br/>항목에 해당?"]
+    R1 -- "예" --> Emerg["응급 처치·<br/>즉시 안과 이송"]
+    R1 -- "아니요" --> R2["Red Flags의 당일 안과 평가 <br/>항목에 해당?"]
     R2 -- "예" --> Refer["당일 안과 평가"]
     R2 -- "아니요" --> Q1["심한 가려움이 주증상?"]
-    Q1 -- "예" --> Allergy["알레르기 가능성 평가·원인별 치료"]
-    Q1 -- "아니요" --> Q2["지속적 점액농성 분비물?"]
-    Q2 -- "예" --> Bact["세균성 가능성 평가·선택적 항생제"]
-    Q2 -- "아니요" --> Viral["바이러스·건성안·독성·자극 감별"]
-    Allergy --> F0["1차 치료 5~7일에도 무호전 또는 악화?"]
+    Q1 -- "예" --> Allergy["알레르기 가능성 평가·<br/>원인별 치료"]
+    Q1 -- "아니요" --> Q2["닦아내도 점액농성 분비물이<br/>계속 다시 고임?"]
+    Q2 -- "예" --> Bact["세균성 가능성 평가·<br/>선택적 항생제"]
+    Q2 -- "아니요" --> Viral["바이러스·건성안·<br/>독성·자극 감별"]
+    Allergy --> F0["1차 치료 5~7일에도 <br/>무호전?"]
+    Bact --> F1["항생제 점안 24~48시간 또는<br/>대증 치료 5~7일 후에도 <br/>무호전?"]
+    Viral --> F2["5~7일 내 무호전 또는<br/>3주 이상 지속?"]
     F0 -- "예" --> Reeval["진단·치료 재평가 및 의뢰"]
-    F0 -- "아니요" --> Cont["원인별 치료·경과 관찰"]
-    Bact --> F1["항생제 점안 24~48시간 또는<br/>대증 치료 5~7일 후에도 무호전?"]
-    Viral --> F2["5~7일 내 무호전 또는 3주 이상 지속?"]
     F1 -- "예" --> Reeval
     F2 -- "예" --> Reeval
+    F0 -- "아니요" --> Cont["원인별 치료·경과 관찰"]
     F1 -- "아니요" --> Cont
     F2 -- "아니요" --> Cont
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef question fill:#fff9c4,stroke:#ffe082
     classDef emergency fill:#f8d7da,stroke:#dc3545
     classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+    classDef plain fill:#ECECFF,stroke:#9370DB
     classDef care fill:#e3f2ff,stroke:#2196f3
     class Start start
     class R1,R2,Q1,Q2,F0,F1,F2 question
     class Emerg emergency
     class Refer caution
-    class Allergy,Bact,Viral,Reeval,Cont care
+    class Allergy,Bact,Viral diagnosis
+    class Reeval plain
+    class Cont care
 ```
+
+> _경과 관찰 중 악화하거나 통증·시력저하·눈부심 등 경고 소견이 새로 생기면 위 기간을 기다리지 않고 즉시 재평가._
+>
+> _알레르기 치료의 초기 반응은 5\~7일에 재평가하되, 비만세포 안정제의 충분한 효과에는 1\~2주가 필요할 수 있으므로 약제·순응도·알레르겐 노출을 함께 검토._
 
 <p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ophthalmology 2024b; MMWR Recomm Rep 2021; CDC)</mark></em></p>
 
-※ 경과 관찰 중 악화하거나 통증·시력저하·눈부심 등 경고 소견이 새로 생기면 위 기간을 기다리지 않고 즉시 재평가
 
-※ 알레르기 치료의 초기 반응은 5\~7일에 재평가하되, 비만세포 안정제의 충분한 효과에는 1\~2주가 필요할 수 있으므로 약제·순응도·알레르겐 노출을 함께 검토
 
 ***
 
@@ -739,6 +782,6 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 * 강한 빛을 보기 힘들 정도로 **눈부심이 심한** 경우
 * 항생제 안약 사용 후 24\~48시간이 지나도 좋아지지 않거나, 그 외 대증 치료 후 **5\~7일이 지나도 호전이 없는** 경우. 악화되거나 통증·눈부심·시력 저하가 생기면 기다리지 말고 진료받으십시오.
 * 콘택트렌즈 관련 결막염이 렌즈 중단 및 치료 후에도 호전되지 않고 **지속되는** 경우
-* <mark style="background-color:yellow;">콘택트렌즈 착용 중 충혈과 함께</mark> <mark style="background-color:yellow;"></mark><mark style="background-color:yellow;">**통증·눈부심·시력 변화·눈곱이나 분비물**</mark><mark style="background-color:yellow;">이 생기거나 눈동자 앞에 흰 점·혼탁이 보이면 렌즈를 제거하고</mark> <mark style="background-color:yellow;"></mark><mark style="background-color:yellow;">**당일 안과 진료**</mark><mark style="background-color:yellow;">를 받으십시오.</mark>
+* <mark style="background-color:yellow;">콘택트렌즈 착용 중 충혈과 함께</mark> <mark style="background-color:yellow;">**통증·눈부심·시력 변화·눈곱이나 분비물**</mark><mark style="background-color:yellow;">이 생기거나 눈동자 앞에 흰 점·혼탁이 보이면 렌즈를 제거하고</mark> <mark style="background-color:yellow;">**당일 안과 진료**</mark><mark style="background-color:yellow;">를 받으십시오.</mark>
 * 생후 28일 이내 신생아에게 눈 충혈이나 분비물이 나타나는 경우. 고름이 많거나 눈꺼풀이 심하게 붓거나 눈동자 앞이 흐리면 즉시 응급실로 가십시오.
 * 화학물질이 눈에 들어간 경우 - 즉시 충분히 씻어내면서 응급 진료
