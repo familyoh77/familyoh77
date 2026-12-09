@@ -6,7 +6,7 @@
 * 겉다래끼(외맥립종)는 속눈썹 모낭과 연관된 Zeis샘 또는 Moll샘에 발생
 * 속다래끼(내맥립종)는 눈꺼풀판 내 meibomian gland에 발생
 * 단순하고 국한된 병변은 항생제 없이 회복되는 경우가 많음
-* **다래끼 참고 사진** ☞ [겉다래끼](https://my.clevelandclinic.org/health/diseases/17658-stye),  [속다래끼](https://my.clevelandclinic.org/health/diseases/24478-internal-stye)
+* **다래끼 참고 사진** ☞ [겉다래끼](https://my.clevelandclinic.org/health/diseases/17658-stye), [속다래끼](https://my.clevelandclinic.org/health/diseases/24478-internal-stye)
 
 ### <mark style="color:orange;">겉다래끼 (외맥립종, External hordeolum, Stye)</mark>
 
@@ -93,13 +93,45 @@
 ***
 
 ```mermaid
+flowchart TD
+    Start["눈꺼풀 국소 통증·발적·종창"] --> Q1["Red Flags의 즉각 조치 <br/>항목에 해당?"]
+    Q1 -- "예" --> ER["즉시 <br/>응급실 의뢰"]
+    Q1 -- "아니요" --> Q2["Red Flags의 당일 평가 <br/>항목에 해당?"]
+    Q2 -- "예" --> Q2a["연조직염 소견<br/>(주변 확산 또는 발열 동반 <br/>진행성 부종)?"]
+    Q2a -- "예" --> Q2b["고위험 환자가 아니며<br/>외래 치료 요건 충족?"]
+    Q2a -- "아니요" --> ID["당일 안과 평가·<br/>배농 검토"]
+    Q2b -- "아니요" --> ADM["당일 의뢰·입원 및 <br/>정맥 치료 평가"]
+    Q2b -- "예" --> PS["경구 항생제·<br/>24~48시간 내 재평가"]
+    Q2 -- "아니요" --> HC["온찜질·눈꺼풀 위생"]
+    HC --> Q4["세균성 눈꺼풀염·<br/>눈꺼풀결막염 동반?"]
+    Q4 -- "예" --> TA["국소 항생제 <br/>선택적 사용"]
+    Q4 -- "아니요" --> OBS["항생제 없이 <br/>관찰"]
+    TA --> Q5["추적 경과는?"]
+    OBS --> Q5
+    PS --> Q5
+    Q5 -- "수일간 호전 없음·<br/>악화" --> RE["조기 재평가·확산 시 <br/>당일 평가"]
+    Q5 -- "2주 이상 <br/>잔여 종괴" --> CH["콩다래끼 <br/>평가"]
+    Q5 -- "재발" --> RC["눈꺼풀염·MGD·<br/>Demodex 평가"]
+    Q5 -- "동일 부위 반복·<br/>속눈썹 소실·궤양" --> MAL["조기 안과 의뢰·<br/>생검 검토"]
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef question fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    class Start start
+    class Q1,Q2,Q2a,Q2b,Q4,Q5 question
+    class ER emergency
+    class ADM,ID,MAL caution
+    class PS,HC,TA,OBS,RE care
+    class CH,RC plain
 ```
-
-<p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AAO 환자 교육 자료; Cochrane Database Syst Rev 2017; Eye Contact Lens 2022; UCSF IDMP; RCH Clinical Practice Guidelines)</mark></em></p>
 
 > _외래 치료는 전신 상태가 양호한 경증 감염으로 안와 침범을 충분히 배제했고, 경구 복용과 24\~48시간 내 추적이 가능한 경우에 적용함. 영아·면역저하·조절되지 않는 당뇨병·빠른 진행 또는 Hib 예방접종 미완료 소아 등 고위험 환자는 당일 전문 평가와 입원 필요성을 우선 판단함_
 >
 > _Q1·Q2의 즉각 조치·당일 평가 항목은 위 Red Flags를 기준으로 함. 응급실에서 안와·두개강 합병증 의심에 따라 조영증강 안와·부비동 CT 등 영상검사와 안과·이비인후과 평가를 시행함. 경과 중 새 위험 소견이 발생하면 2주까지 기다리지 않고 해당 응급도에 따라 재평가함_
+
+<p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AAO 환자 교육 자료; Cochrane Database Syst Rev 2017;</mark></em> <br><em><mark style="color:$info;">Eye Contact Lens 2022; UCSF IDMP; RCH Clinical Practice Guidelines)</mark></em></p>
 
 ***
 
@@ -120,7 +152,7 @@
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
-* 온찜질 : 화상을 일으키지 않을 정도로 따뜻한 물수건 또는 눈꺼풀용 온찜질 팩을 1회 10\~15분, 1일 3\~4회 적용 (✽최적 시간·빈도에 대한 고품질 비교 근거는 제한적)
+* 온찜질 : 화상을 일으키지 않을 정도로 따뜻한 물수건 또는 눈꺼풀용 온찜질 팩을 1회 10\~15분, 1일 3\~4회 적용 (최적 시간·빈도에 대한 고품질 비교 근거는 제한적)
   * 전자레인지용 찜질 팩은 제품의 가열·사용 지침을 따르고 사용 전 온도를 확인함
   * 젖은 수건을 전자레인지에 직접 가열하면 국소 과열로 화상을 입을 수 있으므로 피함
 * 온찜질 직후 깨끗한 손으로 눈꺼풀을 가장자리 방향으로 부드럽게 마사지하면 배출에 도움이 될 수 있음
@@ -202,7 +234,8 @@
 ### <mark style="color:orange;">치료 후 화농성 육아종 감별</mark>
 
 * 자연 파열이나 배농 후 배농 부위에 통증 없이 빠르게 자라고 쉽게 출혈하는 붉은 조직(pyogenic granuloma)이 생길 수 있음
-* 화농성 육아종은 명칭과 달리 고름을 만드는 감염성 병변이 아니라 혈관 증식성 병변임. 동반 감염이 없다면 해당 병변 치료를 위해 항생제를 반복하지 않음
+* 화농성 육아종은 명칭과 달리 고름을 만드는 감염성 병변이 아니라 혈관 증식성 병변임
+  * 동반 감염이 없다면 해당 병변 치료를 위해 항생제를 반복하지 않음
 * 안과 의뢰 후 병변 위치와 진단 확실성에 따라 국소 스테로이드, 절제·병리검사 또는 topical timolol을 고려할 수 있음
 * topical timolol은 소규모 연구에서 효과가 보고된 허가 외 치료이므로 천식·서맥·전도장애 등 금기와 전신 흡수 위험을 고려하여 안과 전문의가 결정함 <mark style="color:$info;">\[Indian J Ophthalmol 2021]</mark>
 
