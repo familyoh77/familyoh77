@@ -86,11 +86,9 @@
 
 #### <mark style="color:$primary;">다래끼 vs 콩다래끼(산립종)</mark>
 
-<table><thead><tr><th width="99">항목</th><th>다래끼 (Hordeolum)</th><th>콩다래끼 (Chalazion)</th></tr></thead><tbody><tr><td><strong>병태</strong></td><td>주로 포도알균에 의한 급성 국소 감염·화농성 염증</td><td>meibomian gland 폐쇄 후 발생하는 비감염성 만성 육아종성 염증</td></tr><tr><td><strong>발생 위치</strong></td><td>겉다래끼: 눈꺼풀 가장자리의 속눈썹 모낭·Zeis/Moll샘<br>속다래끼: 눈꺼풀판 내 meibomian gland, 결막 면으로 돌출 가능</td><td>주로 눈꺼풀판 내 meibomian gland를 따라 위치</td></tr><tr><td><strong>통증·압통</strong></td><td>뚜렷함</td><td>초기에는 압통이 있을 수 있으나 성숙하면 대개 통증이 없거나 경미함</td></tr><tr><td><strong>발적·화농</strong></td><td>발적과 농포·배농 가능</td><td>성숙 병변에는 대개 뚜렷한 화농이 없음</td></tr><tr><td><strong>경과</strong></td><td>급성; 겉다래끼는 수일 내 자연 배농·호전 가능<br>속다래끼는 자연 배농되지 않고 농양으로 지속될 수 있음</td><td>아급성·만성; 수 주~수개월 지속 가능</td></tr><tr><td><strong>치료</strong></td><td>온찜질이 기본; 항생제는 동반 감염 범위에 따라 선택적 사용; 지속성 농양은 절개·배농 고려</td><td>온찜질; 지속 병변은 안과에서 병변 내 스테로이드 주사 또는 절개·소파술 고려</td></tr></tbody></table>
-
-> _초기 염증성 콩다래끼와 속다래끼는 임상적으로 구별하기 어려울 수 있음. 급성 통증·압통과 화농은 다래끼를 더 시사함_
->
-> _속다래끼의 급성 통증과 발적이 사라진 뒤 무통성 결절이 남는 경우, meibomian gland 폐쇄와 잔여 지질에 의한 만성 육아종성 염증, 즉 콩다래끼로 이행했을 가능성을 시사함_
+* 콩다래끼는 meibomian gland 폐쇄로 생기는 비감염성 만성 육아종성 염증으로, 성숙하면 대개 통증 없는 단단한 결절로 남음
+* 급성 발병, 뚜렷한 통증·압통, 화농은 다래끼를 시사함. 다만 초기 염증성 콩다래끼와 속다래끼는 구별하기 어려울 수 있음
+* 속다래끼의 급성 염증이 가라앉은 뒤 무통성 결절이 남으면 콩다래끼로 이행했을 가능성을 고려 (☞ 콩다래끼 감별 표)
 
 #### <mark style="color:$primary;">**안와사이막앞연조직염**</mark><mark style="color:$primary;">(Preseptal cellulitis)</mark>
 

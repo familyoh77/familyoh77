@@ -81,22 +81,19 @@
 
 ### <mark style="color:orange;">감별</mark>
 
-<table data-search="false"><thead><tr><th width="119">항목</th><th>콩다래끼 (Chalazion)</th><th>겉다래끼</th><th>속다래끼</th></tr></thead><tbody><tr><td><strong>기전</strong></td><td>피지선 폐쇄 후 비감염성 육아종성 염증</td><td>Zeis/Moll gland의 급성 화농성 감염</td><td>Meibomian gland의 급성 화농성 감염</td></tr><tr><td><strong>주요 위치</strong></td><td>주로 눈꺼풀판(tarsus) 내부</td><td>속눈썹 인접 눈꺼풀 가장자리</td><td>눈꺼풀판 내부·결막면</td></tr><tr><td><strong>통증·압통</strong></td><td>없거나 경미함</td><td>뚜렷함</td><td>뚜렷함</td></tr><tr><td><strong>발적·부종</strong></td><td>초기에 경미할 수 있으나 만성기에는 감소</td><td>국소적으로 뚜렷함</td><td>깊고 넓게 나타날 수 있음</td></tr><tr><td><strong>경과</strong></td><td>만성; 수 주~수개월</td><td>급성; 농포가 피부 쪽으로 배출될 수 있음</td><td>급성; 결막면으로 배출되거나 콩다래끼로 이행 가능</td></tr><tr><td><strong>치료 원칙</strong></td><td>온찜질·눈꺼풀 위생; 지속 시 병변 내 스테로이드 주사 또는 절개·소파술(Incision &#x26; Curettage, I&#x26;C)</td><td colspan="2">온찜질 우선; 항생제는 감염 범위·눈꺼풀염·연조직염 동반 여부에 따라 선택</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="119">항목</th><th>콩다래끼 (Chalazion)</th><th>겉다래끼</th><th>속다래끼</th></tr></thead><tbody><tr><td><strong>병태</strong></td><td>meibomian gland(드물게 Zeis gland) 폐쇄 후 비감염성 만성 육아종성 염증</td><td>Zeis/Moll샘의 급성 화농성 감염(주로 포도알균)</td><td>meibomian gland의 급성 화농성 감염(주로 포도알균)</td></tr><tr><td><strong>위치</strong></td><td>눈꺼풀판(tarsus) 내부; 눈꺼풀 가장자리에서 떨어져 있음</td><td>속눈썹 인접 눈꺼풀 가장자리 피부 면</td><td>눈꺼풀판 내부; 외번 시 결막 면에서 관찰</td></tr><tr><td><strong>통증·압통</strong></td><td>초기에는 있을 수 있으나 성숙하면 없거나 경미함</td><td>뚜렷함</td><td>뚜렷함</td></tr><tr><td><strong>발적·화농</strong></td><td>초기 발적은 경미하고 성숙 병변에는 대개 화농이 없음</td><td>국소 발적과 농포</td><td>깊고 넓은 발적·부종; 결막 면 농포 가능</td></tr><tr><td><strong>경과</strong></td><td>아급성·만성; 수 주~수개월</td><td>급성; 수일 내 피부 쪽으로 자연 배농·호전 가능</td><td>급성; 결막 면으로 배농되거나 농양으로 지속; 콩다래끼로 이행 가능</td></tr><tr><td><strong>치료</strong></td><td>온찜질·눈꺼풀 위생; 지속 시 병변 내 스테로이드 주사 또는 절개·소파술(Incision &#x26; Curettage, I&#x26;C)</td><td colspan="2">온찜질이 기본; 항생제는 동반 감염 범위에 따라 선택; 지속되는 농양은 절개·배농</td></tr></tbody></table>
 
-* 속다래끼와 콩다래끼는 모두 meibomian gland·눈꺼풀판 내부에서 발생할 수 있으므로 위치만으로 구분하지 않음
-* 급성 발병, 뚜렷한 통증·압통, 발적과 화농성 염증은 속다래끼를 지지
-* 통증 없이 만성 경과를 보이면 콩다래끼를 우선 고려
-* 급성 다래끼(주로 속다래끼)가 치유된 뒤 콩다래끼로 이행하기도 함
+* 속다래끼와 콩다래끼는 모두 눈꺼풀판 내부 meibomian gland에서 생기므로 위치만으로 구분하지 않음
+* 초기 염증성 콩다래끼와 속다래끼는 구별하기 어려울 수 있음
+  * 급성 발병, 뚜렷한 통증·압통, 화농은 속다래끼를 시사
+  * 통증 없는 만성 경과는 콩다래끼를 시사
+* 속다래끼의 급성 통증·발적이 가라앉은 뒤 무통성 결절이 남으면 콩다래끼로 이행했을 가능성을 고려
 * 소아의 재발성·다발성 콩다래끼는 소아 눈꺼풀각결막염(pediatric blepharokeratoconjunctivitis, PBKC) 동반 가능성을 평가하며, ocular rosacea도 고려
 
 **콩다래끼 유사 육아종성 병변 유발 원인** (드묾)
 
 * <mark style="background-color:red;">면역저하</mark>, 결핵, 바이러스 감염, trachoma, leishmaniasis 등 - 일반적인 콩다래끼의 흔한 위험인자는 아님
 * 악성 종양(피지선암 등) - 콩다래끼로 오인될 수 있는 감별진단 대상
-
-
-
-
 
 ***
 
