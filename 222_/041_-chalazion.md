@@ -8,17 +8,17 @@
 * 경과 : 작은 병변은 자연 흡수될 수 있으나 수 주\~수개월이 걸릴 수 있음; 드물게 이차 감염 또는 급성 염증이 동반될 수 있으며 재발·만성 경과를 보이기도 함
 * **콩다래끼 참고 사진/영상** ☞ [콩다래끼](https://my.clevelandclinic.org/health/diseases/17657-chalazion), [chalazion vs stye](https://www.allaboutvision.com/conditions/infections-allergies/stye/chalazion/)
 
-## <mark style="color:green;background-color:red;">원인</mark>
+## <mark style="color:green;">원인</mark>
 
-### <mark style="color:orange;background-color:red;">병태생리</mark>
+### <mark style="color:orange;">병태생리</mark>
 
-* <mark style="background-color:red;">주로 meibomian gland 폐쇄 → meibum(지질 성분) 정체와 주변 조직으로의 유출 → 국소 lipogranulomatous inflammation(눈꺼풀 부종·홍반) → 섬유화</mark>
-  * <mark style="background-color:red;">수 주\~수개월에 걸쳐 커짐</mark>
-* <mark style="background-color:red;">다래끼와 임상적으로 연속선상에 있는 경우가 있음 - 급성 감염성 병변(주로 속다래끼)이 치유되며 만성 육아종(콩다래끼)으로 전환되기도 함</mark>
+* 주로 meibomian gland 폐쇄 → meibum(지질 성분) 정체와 주변 조직으로의 유출 → 국소 lipogranulomatous inflammation(눈꺼풀 부종·홍반) → 섬유화
+  * 수 주\~수개월에 걸쳐 커짐
+* 다래끼와 임상적으로 연속선상에 있는 경우가 있음 - 급성 감염성 병변(주로 속다래끼)이 치유되며 만성 육아종(콩다래끼)으로 전환되기도 함
 
-### <mark style="color:orange;background-color:red;">위험인자</mark>
+### <mark style="color:orange;">위험인자</mark>
 
-* <mark style="background-color:red;">콩다래끼·다래끼 병력, meibomian gland dysfunction(MGD), 만성 눈꺼풀염(안검염)</mark>
+* 콩다래끼·다래끼 병력, meibomian gland dysfunction(MGD), 만성 눈꺼풀염(안검염)
   * Demodex [눈꺼풀염](039_-blepharitis.md) : 다발성·재발성 병변, 속눈썹 뿌리의 원통형 비듬(collarettes) 또는 만성 눈꺼풀염 동반 시 고려 - 성인뿐 아니라 소아에서도 재발·다발성 콩다래끼와의 연관성이 보고됨
 * 지루피부염, rosacea
 * 불량한 눈꺼풀 위생
@@ -79,7 +79,7 @@
 • 국소 림프절 비대 동반
 {% endhint %}
 
-### <mark style="color:orange;">감별</mark><a href="#chalazion-hordeolum" id="chalazion-hordeolum"></a>
+### <mark style="color:orange;">감별</mark> <a href="#chalazion-hordeolum" id="chalazion-hordeolum"></a>
 
 <table data-search="false"><thead><tr><th width="119">항목</th><th>콩다래끼 (Chalazion)</th><th>겉다래끼</th><th>속다래끼</th></tr></thead><tbody><tr><td><strong>병태</strong></td><td>meibomian gland(드물게 Zeis gland) 폐쇄 후 비감염성 만성 육아종성 염증</td><td>Zeis/Moll샘의 급성 화농성 감염(주로 포도알균)</td><td>meibomian gland의 급성 화농성 감염(주로 포도알균)</td></tr><tr><td><strong>위치</strong></td><td>눈꺼풀판(tarsus) 내부; 눈꺼풀 가장자리에서 떨어져 있음</td><td>속눈썹 인접 눈꺼풀 가장자리 피부 면</td><td>눈꺼풀판 내부; 외번 시 결막 면에서 관찰</td></tr><tr><td><strong>통증·압통</strong></td><td>초기에는 있을 수 있으나 성숙하면 없거나 경미함</td><td>뚜렷함</td><td>뚜렷함</td></tr><tr><td><strong>발적·화농</strong></td><td>초기 발적은 경미하고 성숙 병변에는 대개 화농이 없음</td><td>국소 발적과 농포</td><td>깊고 넓은 발적·부종; 결막 면 농포 가능</td></tr><tr><td><strong>경과</strong></td><td>아급성·만성; 수 주~수개월</td><td>급성; 수일 내 피부 쪽으로 자연 배농·호전 가능</td><td>급성; 결막 면으로 배농되거나 농양으로 지속; 콩다래끼로 이행 가능</td></tr><tr><td><strong>치료</strong></td><td>온찜질·눈꺼풀 위생; 지속 시 병변 내 스테로이드 주사 또는 절개·소파술(Incision &#x26; Curettage, I&#x26;C)</td><td colspan="2">온찜질이 기본; 항생제는 동반 감염 범위에 따라 선택; 지속되는 농양은 절개·배농</td></tr></tbody></table>
 
@@ -92,15 +92,45 @@
 
 **콩다래끼 유사 육아종성 병변 유발 원인** (드묾)
 
-* <mark style="background-color:red;">면역저하</mark>, 결핵, 바이러스 감염, trachoma, leishmaniasis 등 - 일반적인 콩다래끼의 흔한 위험인자는 아님
+* 면역저하, 결핵, 바이러스 감염, trachoma, leishmaniasis 등 - 일반적인 콩다래끼의 흔한 위험인자는 아님
 * 악성 종양(피지선암 등) - 콩다래끼로 오인될 수 있는 감별진단 대상
 
 ***
 
 ```mermaid
+flowchart TD
+    Start["눈꺼풀 결절"] --> Q1["Red Flags의 즉각 조치 <br/>항목에 해당?"]
+    Q1 -- "예" --> ER["즉시 응급실 의뢰·<br/>원인별 평가"]
+    Q1 -- "아니요" --> Q2["Red Flags의 당일~수일 내 <br/>평가 항목에 해당?"]
+    Q2 -- "예" --> T2["의심 질환별 평가¹⁾<br/>(당일) 항목은 당일 평가"]
+    Q2 -- "아니요" --> QM["Red Flags의 악성 <br/>의심 단서에 해당?"]
+    QM -- "예" --> BX["신속 안과 의뢰·<br/>진단 생검 검토"]
+    QM -- "아니요" --> Q3["급성 통증·<br/>압통·발적?"]
+    Q3 -- "예" --> HD["다래끼·급성 염증·<br/>이차 감염 평가 및 치료"]
+    Q3 -- "아니요" --> CH["전형적 콩다래끼"]
+    CH --> Q4["발생 후 약 2개월 이상 경과<br/>또는 <br/>충분한 보존 치료에도 지속?"]
+    Q4 -- "예" --> REF1["안과 의뢰·주사 또는 <br/>절개·소파술 검토"]
+    Q4 -- "아니요" --> CONS["온찜질·마사지·세척 후 <br/>2~4주 재평가"]
+    CONS --> Q5["호전?"]
+    Q5 -- "예" --> F["보존 치료 유지·<br/>재발 원인 평가"]
+    Q5 -- "아니요" --> REF2["안과 의뢰·주사 또는 <br/>절개·소파술 검토"]
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef care fill:#e3f2ff,stroke:#2196f3
+classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+class CH diagnosis
+    class Start start
+    class Q1,Q2,QM,Q3,Q4,Q5 decision
+    class ER emergency
+    class T2,BX caution
+    class HD,CONS,F care
+classDef plain fill:#ECECFF,stroke:#9370DB
+class REF1,REF2 plain
 ```
 
-> ¹⁾[_<mark style="background-color:red;">안와사이막앞연조직염</mark>_](040_-hordeolum.md#preseptal-cellulitis)_이 의심되면 당일 평가와 적절한 항생제 치료를 먼저 시행하며, 악성 의심 단서가 함께 있어도 생검 검토 때문에 감염 치료를 미루지 않음_
+> ¹⁾[_안와사이막앞연조직염_](040_-hordeolum.md#preseptal-cellulitis)_이 의심되면 당일 평가와 적절한 항생제 치료를 먼저 시행하며, 악성 의심 단서가 함께 있어도 생검 검토 때문에 감염 치료를 미루지 않음_
 
 <p align="center"><strong>콩다래끼 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ophthalmic Plast Reconstr Surg 2025; Korean J Ophthalmol 2025)</mark></em></p>
 
@@ -118,36 +148,37 @@
 * 처음 진료 시 이미 약 2개월 이상 경과한 병변은 보존 치료 효과가 낮으므로 처음부터 안과 의뢰하여 침습적 치료를 고려할 수 있음
   * 2개월은 확립된 절단값이 아니라 침습적 치료를 일찍 고려할 시점으로 제안된 기준임 <mark style="color:$info;">\[Acta Ophthalmol 2018]</mark>
 * 항생제는 단순 콩다래끼나 재발만을 이유로 일률적으로 사용하지 않음
-  * <mark style="background-color:red;">안와사이막앞연조직염</mark>·안와연조직염 등 명확한 감염 또는 동반된 MGD·ocular rosacea·만성 눈꺼풀염의 선택적 치료에만 고려
+  * 안와사이막앞연조직염·안와연조직염 등 명확한 감염 또는 동반된 MGD·ocular rosacea·만성 눈꺼풀염의 선택적 치료에만 고려
 
 {% hint style="info" %}
-<mark style="background-color:red;">대한안과성형외과학회(KSOPRS) 회원 설문에서도 콩다래끼 치료 전략(보존 치료 기간, 병변 내 주사와 절개·소파술 중 선호 등)은 시술자마다 차이가 있었음</mark> <mark style="color:$info;">\[Korean J Ophthalmol 2025]</mark>
+대한안과성형외과학회(KSOPRS) 회원 설문에서도 콩다래끼 치료 전략(보존 치료 기간, 병변 내 주사와 절개·소파술 중 선호 등)은 시술자마다 차이가 있었음 <mark style="color:$info;">\[Korean J Ophthalmol 2025]</mark>
 {% endhint %}
 
 #### <mark style="color:$primary;">병변 특성에 따른 의사결정</mark>
 
-<table data-search="false"><thead><tr><th width="260">임상 상황</th><th>치료 방향</th></tr></thead><tbody><tr><td><strong>발생 수 주 이내, 작고 시기능 영향 없음</strong></td><td>온찜질·눈꺼풀 위생 2~4주 후 재평가</td></tr><tr><td><strong>처음 진료 시 이미 약 2개월 이상 경과</strong></td><td>보존 치료 효과가 낮으므로 처음부터 안과 의뢰를 고려</td></tr><tr><td><strong>보존 치료 실패 또는 지속 병변</strong></td><td>안과 의뢰; 병변 내 triamcinolone 주사 또는 절개·소파술을 병변 특성과 환자 선호에 따라 선택</td></tr><tr><td><strong>큰 병변, 각막 압박·시력 저하·기계적 눈꺼풀처짐</strong></td><td>조기 안과 의뢰; 빠른 감압이 필요하면 절개·소파술 선호</td></tr><tr><td><strong>눈물점 인접·다발성, 진단이 명확함</strong></td><td>눈물점 손상·흉터를 고려하여 병변 내 스테로이드 주사를 선택할 수 있음</td></tr><tr><td><strong>반복·비전형·악성 의심</strong></td><td>통상의 콩다래끼 소파술이 아니라 충분한 깊이의 진단 생검과 종양 평가를 위해 신속 안과 의뢰</td></tr><tr><td><strong>재발성 + MGD·rosacea·Demodex 눈꺼풀염</strong></td><td>기저 눈꺼풀 질환을 평가·치료; 약물·IPL은 적응 환자에서 선택적으로 고려</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="356">임상 상황</th><th>치료 방향</th></tr></thead><tbody><tr><td><strong>발생 수 주 이내, 작고 시기능 영향 없음</strong></td><td>온찜질·눈꺼풀 위생 2~4주 후 재평가</td></tr><tr><td><strong>처음 진료 시 이미 약 2개월 이상 경과</strong></td><td>보존 치료 효과가 낮으므로 처음부터 안과 의뢰를 고려</td></tr><tr><td><strong>보존 치료 실패 또는 지속 병변</strong></td><td>안과 의뢰; 병변 내 triamcinolone 주사 또는 절개·소파술을 병변 특성과 환자 선호에 따라 선택</td></tr><tr><td><strong>큰 병변, 각막 압박·시력 저하·기계적 눈꺼풀처짐</strong></td><td>조기 안과 의뢰; 빠른 감압이 필요하면 절개·소파술 선호</td></tr><tr><td><strong>눈물점 인접·다발성, 진단이 명확함</strong></td><td>눈물점 손상·흉터를 고려하여 병변 내 스테로이드 주사를 선택할 수 있음</td></tr><tr><td><strong>반복·비전형·악성 의심</strong></td><td>통상의 콩다래끼 소파술이 아니라 충분한 깊이의 진단 생검과 종양 평가를 위해 신속 안과 의뢰</td></tr><tr><td><strong>재발성 + MGD·rosacea·Demodex 눈꺼풀염</strong></td><td>기저 눈꺼풀 질환을 평가·치료; 약물·IPL은 적응 환자에서 선택적으로 고려</td></tr></tbody></table>
 
 * 병변 크기별 단일 검증 절단값은 없으므로 3·5·7 ㎜ 등의 수치만으로 치료법이나 triamcinolone 농도를 결정하지 않음
-* <mark style="background-color:red;">진단이 불명확하거나 악성 의심 소견이 있으면 크기·기간과 관계없이</mark> 신속히 안과 의뢰하고 생검을 적극 고려
+* 진단이 불명확하거나 악성 의심 소견이 있으면 크기·기간과 관계없이 신속히 안과 의뢰하고 생검을 적극 고려
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
-* 온찜질 : ductal blockage 완화 및 meibum 배출 촉진
-  * 화상을 일으키지 않을 정도의 따뜻한 온도(약 40°C), 10\~15분씩 1일 3\~4회
-  * 온도 유지에는 제조사가 눈꺼풀용·전자레인지 가열용으로 허용한 아이마스크형 온찜질 팩을 사용할 수 있음
-* 눈꺼풀 세척(lid scrub) : 매일 눈꺼풀 가장자리를 세척하며 온찜질과 함께 시행
-* 눈꺼풀 마사지 : 찜질 후 가볍게 마사지<mark style="background-color:red;">(짜지 않음)</mark>
-
-#### <mark style="color:$primary;">눈꺼풀 세정제 종류 (동반 눈꺼풀염·MGD 위생 관리)</mark>
-
-<table><thead><tr><th width="158">종류</th><th width="252">주요 적응</th><th>비고</th></tr></thead><tbody><tr><td><strong>유아용 샴푸 희석액</strong></td><td>일반 눈꺼풀 위생</td><td>접근성이 높으나 계면활성제 자극에 주의</td></tr><tr><td><strong>차아염소산(HOCl)</strong><br><strong>스프레이</strong></td><td>세균성 눈꺼풀염, 일반 눈꺼풀 위생</td><td>상대적으로 자극이 적을 수 있으나 제품별 용법을 따름</td></tr><tr><td><strong>Tea tree oil 계열</strong></td><td>Demodex 눈꺼풀염이 확인되거나 강하게 의심될 때</td><td>표준화된 눈꺼풀용 희석 제품만 사용; 원액은 각막·결막 자극 위험으로 사용하지 않음</td></tr></tbody></table>
-
-* 세정제는 동반 눈꺼풀염·MGD의 위생 관리 수단이며 콩다래끼 결절 자체를 없애는 치료가 아님
+* 온찜질 : meibomian gland 개구부 폐쇄를 완화하고 meibum 배출을 촉진
+  * 화상을 일으키지 않을 정도의 따뜻한 온도(40\~43°C)로 1회 10\~15분, 1일 3\~4회 적용
+  * 병변이 줄어든 뒤에는 동반 눈꺼풀염·MGD 관리를 위해 1일 1\~2회로 줄여 유지할 수 있음
+  * 온도 유지에는 눈꺼풀용 온찜질 팩을 활용하면 편리함
+    * 전자레인지용 찜질 팩은 제품의 가열 지침을 따르고 피부에 대기 전 온도를 확인함. 젖은 수건을 전자레인지에 직접 가열하면 부위별 온도가 고르지 않아 화상 위험이 있으므로 피함
+* 눈꺼풀 마사지 : 온찜질 직후 손끝으로 눈꺼풀을 가장자리 방향으로 부드럽게 마사지
+  * 결절을 손으로 짜거나 세게 누르지 않음
+* 눈꺼풀 세척(lid scrub) : 전용 눈꺼풀 세정제 또는 hypochlorous acid 제제 등으로 1일 1\~2회 눈꺼풀 가장자리를 부드럽게 세척 (☞ [눈꺼풀염](039_-blepharitis.md#non-drug-treatment))
+  * 희석한 유아용 무자극 샴푸도 사용할 수 있으나 자극·건조가 생기면 중단
+  * 세척은 동반 눈꺼풀염·MGD의 위생 관리 수단이며 콩다래끼 결절 자체를 없애는 치료가 아님
+* 온찜질 → 마사지 → 세척 순서로 시행하면 연화된 분비물을 제거하기 편리함
+* 재발 예방 : 동반 눈꺼풀염·MGD·지루피부염·rosacea를 관리하고, 눈 화장을 매일 제거하며 속눈썹 안쪽 점막(waterline)에 바르는 아이라이너는 피함
 * 오메가-3 보충제가 콩다래끼 재발을 예방한다는 직접 근거는 없고 MGD 연구도 결과가 일관되지 않음
-  * <mark style="background-color:red;">국내 7개 기관 RCT에서 rTG omega-3는 포도씨유 대조군보다 MGD 동반 눈마름 증상을 유의하게 개선하지 못함</mark> <mark style="color:$info;">\[JAMA Ophthalmol 2024]</mark>
-    * <mark style="background-color:red;">12주 추적 완료자가 군당 60명 미만이라 검정력은 제한적임</mark>
-  * <mark style="background-color:red;">일률적인 보충제로 권고하지 않으며 식품을 통한 섭취를 우선</mark>
+  * 국내 7개 기관 RCT에서 rTG omega-3는 포도씨유 대조군보다 MGD 동반 눈마름 증상을 유의하게 개선하지 못함 <mark style="color:$info;">\[JAMA Ophthalmol 2024]</mark>
+    * 12주 추적 완료자가 군당 60명 미만이라 검정력은 제한적임
+  * 일률적인 보충제로 권고하지 않으며 식품을 통한 섭취를 우선
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
@@ -155,48 +186,37 @@
 
 * 단순 콩다래끼에 일률적으로 사용하지 않음 : 온찜질 단독과 온찜질 + 항생제 또는 항생제/스테로이드 복합제의 완전 소실률에 유의한 차이가 없음 <mark style="color:$info;">\[Acta Ophthalmol 2018]</mark>
 * 주변 결막·눈꺼풀 염증이 뚜렷하고 감염·각막상피결손·각막염(특히 HSV)을 배제한 선택적 상황에서만 안과 전문의 판단으로 짧은 기간 고려
-* loteprednol etabonate <mark style="color:blue;background-color:red;">\[</mark>[<mark style="color:blue;background-color:red;">로테프로점안현탁액</mark>](https://www.health.kr/drug/2020032300023)<mark style="color:blue;background-color:red;">]</mark> 등을 동반 안구 표면 염증에 개별적으로 고려
+* loteprednol etabonate <mark style="color:blue;">\[</mark>[<mark style="color:blue;">로테프로점안현탁액</mark>](https://www.health.kr/drug/2020032300023)<mark style="color:blue;">]</mark> 등을 동반 안구 표면 염증에 개별적으로 고려
   * 허가 적응증은 계절성 알레르기 결막염·거대유두결막염의 스테로이드 반응성 염증과 안과 수술 후 염증이므로, 콩다래끼에 동반된 염증에 사용하는 경우도 허가 외 사용임
   * 2일 후에도 증상·징후가 개선되지 않으면 재평가하고, 10일 이상 사용하면 안압을 추적
   * 안압 상승·백내장·감염 악화 위험 때문에 임의로 장기 사용하지 않음 (☞ [안과계 약제](037_1-ophthalmic-med.md))
-* fluorometholone([<mark style="color:blue;">오큐메토론</mark>](https://www.health.kr/drug/A11ABBBBB0296))은 <mark style="background-color:red;">만성 눈꺼풀염에 금기이므로 동반된 만성 눈꺼풀염의 치료 목적으로 선택하지 않음</mark>
+* fluorometholone([<mark style="color:blue;">오큐메토론</mark>](https://www.health.kr/drug/A11ABBBBB0296))은 만성 눈꺼풀염에 금기이므로 동반된 만성 눈꺼풀염의 치료 목적으로 선택하지 않음
 
 ### <mark style="color:orange;">병변 내 스테로이드 주사</mark>
 
-* 적용 : 앞서 기술한 보존 치료 실패 기준에 해당하고, 감염 소견이 없으며 임상 진단이 명확하고 조직 진단이 필요하지 않을 때
-* 방법 : triamcinolone acetonide 병변 내 직접 주입(가는 바늘, 예: 27\~30G); 허가 외 안과 처치이며 제품별 투여경로·첨가제·멸균 조건을 확인
-  * 접근 경로 : 결막 면(conjunctival approach) 선호 - 피부 면(skin approach) 대비 탈색소 위험 낮음
-  * 안구 천공 예방 : <mark style="background-color:red;">chalazion clamp 등으로</mark> 안구를 보호하고, 바늘 끝이 안구를 향하지 않도록 눈꺼풀 면과 평행한 접선 방향으로 병변 내부에 진입
-  * 연구에서는 병변 크기에 따라 총 2\~6 ㎎(예: 40 ㎎/㎖ 제제 0.05\~0.15 ㎖) 등이 사용되었으나 표준화된 단일 용량은 없음; 시술자의 프로토콜과 병변 특성에 따라 결정
-  * 과다 주입 시 결막하 백색 침착물 장기 잔존 및 안압 상승 위험 증가
-  * 첫 주사 후 호전이 불충분하면 시술자 프로토콜에 따라 재평가하여(연구에서는 대개 2주 전후) 추가 주사를 고려할 수 있음
-* 농도는 10 또는 40 ㎎/㎖ 등이 연구되었으나 병변 크기만으로 농도를 결정하는 검증된 기준은 없음; 피부색이 어두운 환자·표재성 병변에서는 저농도 및 결막면 접근을 고려
-* 효과 : 소실의 정의와 대상에 따라 연구별 성공률 차이가 큼
-  * 무작위시험 메타분석에서 1회 시술 성공률은 주사 60.4%, 절개·소파술 78.0%였고 1\~2회까지 허용하면 각각 72.5%, 86.7%로, 1회 치료 성공률은 절개·소파술이 높았음 <mark style="color:$info;">\[Ophthalmic Plast Reconstr Surg 2016]</mark>
-  * 중소형 병변에서는 주사 1\~2회도 선택지가 되며, 반복 치료 의향과 병변 특성(크기·만성도·위치·조직 진단 필요성)에 따라 선택
-  * 한 무작위시험에서는 완전 소실을 병변 크기 95\~100% 감소로 정의하였고 <mark style="background-color:red;">triamcinolone 4 ㎎ 주사군</mark> 52명 중 42명(81%), 절개·소파술군 42명 중 33명(79%)에서 완전 소실되어 차이가 없었음(p=0.8). 단일 연구 수치를 일반화하지 않음 <mark style="color:$info;">\[Am J Ophthalmol 2011]</mark>
-* 부작용
-  * 피부 탈색소(depigmentation) : 특히 피부색이 어두운 환자에서 주의; 10 ㎎/㎖ 희석 사용 고려
-  * 피하 지방 위축(subcutaneous fat atrophy)
-  * 안압 상승
-  * 중심성 장액성 맥락막망막병증(CSCR) : 드물지만 스테로이드 주사 후 발생 보고 있음
-    * 주사 후 시력 변화·중심 암점 발생 시 즉시 안과 내원 필요
-  * 드문 부작용 : 망막·맥락막 혈관 폐쇄, 안구 천공, 시력 손실
+* 안과에서 시행하는 허가 외 처치로, 보존 치료에 반응하지 않고 감염 소견이 없으며 임상 진단이 명확하여 조직 진단이 필요하지 않을 때 선택
+  * 진단 확인(피지선암 배제), 결막 면 접근과 안압 추적이 필요하므로 일차진료에서 일상적으로 시도하지 않음
+* triamcinolone acetonide를 병변 내에 소량 주입하며, 용량·농도는 병변 특성에 따라 시술자가 결정
+* 효과 : 무작위시험 메타분석에서 1회 시술 성공률은 주사 60.4%, 절개·소파술 78.0%였고 1\~2회까지 허용하면 각각 72.5%, 86.7%로, 1회 치료 성공률은 절개·소파술이 높았음 <mark style="color:$info;">\[Ophthalmic Plast Reconstr Surg 2016]</mark>
+  * 중소형·다발성·눈물점 인접 병변에서 선택지가 됨 (☞ 아래 「스테로이드 주사 vs 절개·소파술 비교」)
+* 부작용 : 피부 탈색소(특히 피부색이 어두운 환자), 피하 지방 위축, 안압 상승
+  * 드물게 중심성 장액성 맥락막망막병증(CSCR), 망막·맥락막 혈관 폐쇄, 안구 천공
+  * 주사 후 시력 변화·중심 암점이 생기면 즉시 안과 진료가 필요함
 
 ### <mark style="color:orange;">항생제</mark>
 
 * 단순 콩다래끼 자체에는 항생제가 필요하지 않음
-  * 2,712명 후향 관찰 연구에서 보존 치료에 국소·경구 항생제를 추가해도 치료 성공률이 높아지지 않았으며(<mark style="background-color:red;">보정 RR</mark> 0.97, 95% CI 0.89\~1.04), tetracycline·macrolide계도 다른 경구 항생제와 차이가 없었음 <mark style="color:$info;">\[Eye Contact Lens 2022]</mark>
-  * <mark style="background-color:red;">같은 연구에서 항염 목적의 용량·기간(azithromycin 1주 초과, doxycycline 2주 초과 등)으로 사용한 항생제는</mark> 콩다래끼 재발 감소와 연관되었으나(보정 RR 0.16, 95% CI 0.05\~0.58), 교란 가능성과 하위분석의 한계가 있어 재발만을 이유로 일률적으로 처방하는 근거는 아님 <mark style="color:$info;">\[Eye Contact Lens 2022]</mark>
+  * 후향 관찰연구(2,712명)에서 보존 치료에 국소·경구 항생제를 추가해도 치료 성공률이 높아지지 않았음
+  * 항염 목적의 장기·저용량 항생제는 재발 감소와 연관되었으나 하위분석 결과로 교란 가능성이 있어, 재발만을 이유로 일률적으로 처방하지 않음 <mark style="color:$info;">\[Eye Contact Lens 2022]</mark>
 * 통증·압통·농성 분비물이 새로 생기면 다래끼 또는 이차 감염 여부를 다시 평가
   * 국소 염증만으로 경구 항생제를 일률적으로 사용하지 않음
-* <mark style="background-color:red;">안와사이막앞연조직염</mark>(preseptal cellulitis)이 동반되면 당일 평가 후 원인과 중증도에 맞는 전신 항생제를 사용 (☞ 항생제 선택은 [다래끼](040_-hordeolum.md#drug-treatment) 참고)
-* 안와연조직염이 의심되면 <mark style="background-color:red;">즉시 응급실로 의뢰하여 입원·정주 치료</mark>
+* 안와사이막앞연조직염(preseptal cellulitis)이 동반되면 당일 평가 후 원인과 중증도에 맞는 전신 항생제를 사용 (☞ 항생제 선택은 [다래끼](040_-hordeolum.md#drug-treatment) 참고)
+* 안와연조직염이 의심되면 즉시 응급실로 의뢰하여 입원·정주 치료
 
 ### <mark style="color:orange;">동반 MGD·ocular rosacea·뒤눈꺼풀염의 선택적 항염 치료</mark>
 
 * 국소 azithromycin은 뒤눈꺼풀염 또는 ocular rosacea 치료 연구가 있으나 콩다래끼 자체의 재발 예방 효과는 확립되지 않음. 제제 이용 가능성과 허가사항을 확인
-* 충분한 눈꺼풀 위생 관리에도 증상이 지속되는 MGD·뒤눈꺼풀염 또는 ocular rosacea가 동반된 성인에서 doxycycline 50\~100 ㎎/일을 선택적으로 고려하며 4\~6주 후 반응을 재평가 <mark style="color:blue;background-color:red;">\[</mark>[<mark style="color:blue;background-color:red;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;background-color:red;">]</mark>; 용량·기간은 [눈꺼풀염](039_-blepharitis.md) 챕터와 동일하게 개별화
+* 충분한 눈꺼풀 위생 관리에도 증상이 지속되는 MGD·뒤눈꺼풀염 또는 ocular rosacea가 동반된 성인에서 doxycycline 50\~100 ㎎/일을 선택적으로 고려하며 4\~6주 후 반응을 재평가 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark>; 용량·기간은 [눈꺼풀염](039_-blepharitis.md) 챕터와 동일하게 개별화
   * 콩다래끼 자체 또는 단순 재발에 대한 일률적인 치료가 아니라 기저 눈꺼풀 질환을 대상으로 한 허가 외 사용임. 모노신정은 100 ㎎ 제품으로, 50 ㎎/일을 선택할 때에는 해당 제형의 분할 적합성 또는 적절한 대체 제형을 먼저 확인
   * 근거 연구의 40 ㎎ 서방형 제제는 일반 정제와 약동학이 달라 그 결과를 그대로 적용하지 않음
   * 임부·수유부·12세 미만 소아는 이 선택적 장기 항염 치료의 대상에서 제외
@@ -205,40 +225,32 @@
 
 ## <mark style="color:green;">시술 및 기타 처치</mark>
 
-#### <mark style="color:$primary;">스테로이드 주사 vs 절개·소파술 비교</mark>
+* 보존 치료에 반응하지 않는 콩다래끼는 안과에서 병변 내 스테로이드 주사 또는 절개·소파술을 시행함
+* 일차진료에서는 시술 선택지를 설명하고 적절한 시점에 의뢰함
+
+##### <mark style="color:$primary;">스테로이드 주사 vs 절개·소파술 비교</mark>
 
 <table><thead><tr><th width="96">구분</th><th>병변 내 스테로이드 주사</th><th>절개·소파술</th></tr></thead><tbody><tr><td><strong>장점</strong></td><td>최소 침습적; 다발성·눈물점 인접 병변에 유리; 흉터 위험이 낮음</td><td>즉각적인 부피 감소; 조직 병리 검사 가능; 오래된 큰 병변에 유리</td></tr><tr><td><strong>단점</strong></td><td>피부 탈색소·지방 위축 위험; 큰 섬유화 병변에서 효과 제한적; 조직 진단 불가</td><td>통증·출혈·흉터 가능성; 눈물점 인근 시 손상 위험</td></tr><tr><td><strong>선호 상황</strong></td><td>소~중형 병변; 흉터 우려; 눈물점 인근; 다발성; 진단이 명확할 때</td><td>큰 병변; 보존 치료 실패; 빠른 해소 필요시</td></tr></tbody></table>
 
-* 임상 진단의 확실성, 조직 검사의 필요성, 병변 크기·위치·만성도뿐 아니라 통증·흉터·회복 속도에 대한 환자 선호를 함께 고려하여 공동 의사결정
-* 악성이 의심되면 치료 목적의 절개·소파술이 아닌 진단 생검 경로로 별도 접근
+* 진단의 확실성, 조직 검사 필요성, 병변 크기·위치·만성도와 환자 선호(통증·흉터·회복 속도)를 함께 고려하여 안과에서 결정
+* 악성이 의심되면 치료 목적의 절개·소파술이 아닌 진단 생검으로 별도 접근
 
-#### <mark style="color:$primary;">절개·소파술</mark>
+##### <mark style="color:$primary;">절개·소파술</mark>
 
-* 적용 : 큰 병변(각막 압박·시력 저하·기계적 눈꺼풀처짐), 보존 치료 실패 또는 2개월 이상 지속된 섬유화 병변, 빠른 제거가 필요한 병변. 악성 의심 병변은 별도의 진단 생검 경로로 의뢰
-* 절개 방향 : 접근 면에 따라 다름
+* 적용 : 큰 병변(각막 압박·시력 저하·기계적 눈꺼풀처짐), 보존 치료 실패 또는 약 2개월 이상 지속된 섬유화 병변
+* 대개 눈꺼풀을 뒤집어 결막 면에서 절개하므로 피부 흉터가 거의 남지 않음
+* 반복 재발·비전형 소견 등으로 악성이 의심되면 충분한 조직을 확보하는 진단 생검을 시행
+* 드문 합병증 : 출혈·감염·흉터, 눈꺼풀 윤곽 변형, 눈물점·눈물길 손상
 
-<table><thead><tr><th width="82">접근 면</th><th width="109">절개 방향</th><th width="254">적용 상황</th><th>근거</th></tr></thead><tbody><tr><td><strong>결막 면</strong></td><td>수직</td><td>대부분의 콩다래끼 - 표준 접근</td><td>meibomian gland 주행 방향 평행; 주변 기름샘 손상 최소화</td></tr><tr><td><strong>피부 면</strong></td><td>수평</td><td>병변이 피부 쪽에 매우 근접한 경우</td><td>피부 주름선(relaxed skin tension line) 방향; 흉터 최소화</td></tr></tbody></table>
+##### <mark style="color:$primary;">시술 후 합병증 - 화농성 육아종(Pyogenic Granuloma)</mark>
 
-* 조직 병리 검사 : 통상의 절개·소파술 검체는 원칙적으로 병리 의뢰하는 안전 중심 방침을 고려
-* 반복 재발·비전형 소견 등으로 악성이 의심되면, 통상 소파술과 별개로 충분한 조직을 확보하는 진단 생검을 시행 - 피지선암 등 악성 병변 배제
-* 기타 드문 합병증 : 출혈·감염·흉터, 눈꺼풀 윤곽 변형 또는 notch, 눈물점·눈물길 손상, 안구 천공
+* 절개·소파술 후 또는 자연 파열 후, 절개 부위에 붉고 말랑한 조직이 빠르게 자라며 쉽게 출혈할 수 있음
+* 자연 회복을 기대하지 말고 안과로 의뢰함. 국소 스테로이드·timolol 등 비수술 치료 또는 절제·병리검사는 안과에서 결정 (☞ [다래끼](040_-hordeolum.md#drug-treatment))
+  * 환자가 스테로이드 점안액을 임의로 사용하거나 증량하지 않도록 안내
 
-#### <mark style="color:$primary;">시술 후 합병증 - 화농성 육아종(Pyogenic Granuloma)</mark>
+##### <mark style="color:$primary;">IPL (Intense Pulsed Light) 치료</mark>
 
-* 절개·소파술 후 또는 드물게 자연 파열 후, 절개 부위에 붉고 말랑말랑한 육아 조직이 돌출되어 성장할 수 있음
-* 처치 : 안과에서 병변 크기와 위치를 확인한 후 단기간의 국소 스테로이드 또는 국소 timolol 0.5% 일반 점안액 등 비수술적 허가 외 치료를 고려할 수 있으며, 반응이 없거나 진단이 불확실하면 소작·절제 및 병리검사 시행
-  * 환자가 스테로이드 점안액을 임의로 증량하지 않도록 안내
-  * 국소 timolol은 콩다래끼 자체가 아니라 진단이 확인된 시술 후 병변에 대한 선택지로, 사용 전 천식·서맥 등 금기와 전신 흡수 가능성을 확인
-  * 연구에서는 timolol 0.5% 일반 점안액을 1일 2회 사용함 <mark style="color:$info;">\[Indian J Ophthalmol 2021]</mark>. 일반 용액 제형의 예는 [<mark style="color:blue;">티모프틱0.5%점안액</mark>](https://www.health.kr/drug/A11ABBBBB1637)이며, 화농성 육아종에 대한 사용은 허가 외임. 사용 횟수·기간은 안과에서 개별 결정
-* 감별 포인트 : 통증 없이 빠르게 커지는 붉은 조직 → 자연 회복 기대하지 말고 조기 의뢰
-
-#### <mark style="color:$primary;">IPL (Intense Pulsed Light) 치료</mark>
-
-* 적용 : 재발성 콩다래끼 + MGD(마이봄샘 기능 장애) 동반 환자에서 선택적으로 고려하는 보조 치료
-* 기전 : 광열 작용에 의한 meibum 유동성 개선, 염증 조절 등이 제안되나 확립된 단일 기전은 없음
-* 효과 : 병변 호전·재발 감소 및 기름샘 기능 개선 가능성이 보고되었으나 연구 규모가 작고 비맹검·단일군 연구가 포함되어 장기 효과는 불확실함
-* 표준 1차 치료가 아님; 재발성·MGD 동반 환자에서 안과 전문의가 적응증·금기와 피부 유형을 평가한 후 선택
-* 국내 안과성형 전문의 설문의 자유응답에서 일부 전문의는 재발성 콩다래끼의 재발 예방을 위해 IPL을 사용한다고 응답함. 치료 효과를 검증한 결과는 아님 <mark style="color:$info;">\[Korean J Ophthalmol 2025]</mark>
+* 재발성 콩다래끼에 MGD가 동반된 경우 안과에서 보조적으로 고려할 수 있으나, 연구 규모가 작아 효과는 불확실하며 표준 치료가 아님 (☞ [눈꺼풀염](039_-blepharitis.md#drug-treatment))
 
 ***
 
@@ -258,9 +270,9 @@
 > 모노신정 100 ㎎/T  1T qd  (4~6주 후 반응 재평가)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;background-color:red;">모노신정 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042)
+> 약제 정보: [<mark style="color:blue;">모노신정 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042)
 >
-> _✽단순 콩다래끼 또는 재발 자체의 치료가 아니라 <mark style="background-color:red;">눈꺼풀 위생에도 지속되는 동반 MGD·뒤눈꺼풀염·ocular rosacea의 항염 치료</mark>. 해당 안과 적응증은 허가 외 사용이며 제품별 허가사항과 급여 기준 확인. 이 예시는 분할하지 않는 100 ㎎ 정제를 사용하며, 4\~6주 후 효과·부작용에 따라 감량·중단 또는 지속 여부를 결정함. 분할 적합성 확인 없이 0.5T를 지시하거나 100 ㎎ qod로 임의 환산하지 않음. 근거 연구의 40 ㎎ 서방형 제제와 동일시하지 않음. 신부전·중증 간기능장애 등 제품별 금기 확인. isotretinoin 등 레티노이드 병용 금지. 임부·수유부·12세 미만 소아는 대상에서 제외_
+> _✽단순 콩다래끼 또는 재발 자체의 치료가 아니라 눈꺼풀 위생에도 지속되는 동반 MGD·뒤눈꺼풀염·ocular rosacea의 항염 치료. 해당 안과 적응증은 허가 외 사용이며 제품별 허가사항과 급여 기준 확인. 이 예시는 분할하지 않는 100 ㎎ 정제를 사용하며, 4\~6주 후 효과·부작용에 따라 감량·중단 또는 지속 여부를 결정함. 분할 적합성 확인 없이 0.5T를 지시하거나 100 ㎎ qod로 임의 환산하지 않음. 근거 연구의 40 ㎎ 서방형 제제와 동일시하지 않음. 신부전·중증 간기능장애 등 제품별 금기 확인. isotretinoin 등 레티노이드 병용 금지. 임부·수유부·12세 미만 소아는 대상에서 제외_
 
 ***
 
@@ -324,9 +336,9 @@
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* <mark style="background-color:red;">\[Acta Ophthalmol 2018]</mark> [Wu AY, et al. Conservative therapy for chalazia: is it really effective? Acta Ophthalmol. 2018;96(4):e503-e509.](https://doi.org/10.1111/aos.13675) - 온찜질 단독·항생제·항생제/스테로이드 병용 비교 및 오래된 병변의 반응
+* \[Acta Ophthalmol 2018] [Wu AY, et al. Conservative therapy for chalazia: is it really effective? Acta Ophthalmol. 2018;96(4):e503-e509.](https://doi.org/10.1111/aos.13675) - 온찜질 단독·항생제·항생제/스테로이드 병용 비교 및 오래된 병변의 반응
 * [Wong MYY, et al. Intralesional triamcinolone acetonide injection for the treatment of primary chalazions. Int Ophthalmol. 2014;34:1049-1053.](https://pubmed.ncbi.nlm.nih.gov/24442761/) - 2\~6 ㎎ 연구 용량
-* <mark style="background-color:red;">\[Indian J Ophthalmol 2021]</mark> [Jaiswal H, et al. Topical timolol 0.5% as the primary treatment of ophthalmic pyogenic granuloma: A prospective, single-arm study. Indian J Ophthalmol. 2021;69(5):1155-1160.](https://pubmed.ncbi.nlm.nih.gov/33913850/) - 일반 점안액 bid의 제한적 근거
+* \[Indian J Ophthalmol 2021] [Jaiswal H, et al. Topical timolol 0.5% as the primary treatment of ophthalmic pyogenic granuloma: A prospective, single-arm study. Indian J Ophthalmol. 2021;69(5):1155-1160.](https://pubmed.ncbi.nlm.nih.gov/33913850/) - 일반 점안액 bid의 제한적 근거
 * [Rosignoli L, et al. Development of Central Serous Chorioretinopathy following Chalazion Removal with Intralesional Triamcinolone Injection: A Case Report. Case Rep Ophthalmol. 2018;9(3):416-420.](https://pubmed.ncbi.nlm.nih.gov/30323759/) - 주사 후 CSCR 증례
 * [AAO. Blepharitis Preferred Practice Pattern. Ophthalmology. 2024;131:P50-P86.](https://www.aaojournal.org/article/S0161-6420\(24\)00008-3/fulltext) - 동반 MGD·눈꺼풀염의 선택적 전신 치료
 * \[Br J Ophthalmol 2019] [Sa HS, et al. Prognostic factors for local recurrence, metastasis and survival for sebaceous carcinoma of the eyelid: observations in 100 patients. Br J Ophthalmol. 2019;103(7):980-984.](https://doi.org/10.1136/bjophthalmol-2018-312635) - 피지선암의 림프절 전이율과 5년 질환특이생존율
