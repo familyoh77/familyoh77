@@ -79,7 +79,7 @@
 • 국소 림프절 비대 동반
 {% endhint %}
 
-### <mark style="color:orange;">감별</mark>
+### <mark style="color:orange;">감별</mark><a href="#chalazion-hordeolum" id="chalazion-hordeolum"></a>
 
 <table data-search="false"><thead><tr><th width="119">항목</th><th>콩다래끼 (Chalazion)</th><th>겉다래끼</th><th>속다래끼</th></tr></thead><tbody><tr><td><strong>병태</strong></td><td>meibomian gland(드물게 Zeis gland) 폐쇄 후 비감염성 만성 육아종성 염증</td><td>Zeis/Moll샘의 급성 화농성 감염(주로 포도알균)</td><td>meibomian gland의 급성 화농성 감염(주로 포도알균)</td></tr><tr><td><strong>위치</strong></td><td>눈꺼풀판(tarsus) 내부; 눈꺼풀 가장자리에서 떨어져 있음</td><td>속눈썹 인접 눈꺼풀 가장자리 피부 면</td><td>눈꺼풀판 내부; 외번 시 결막 면에서 관찰</td></tr><tr><td><strong>통증·압통</strong></td><td>초기에는 있을 수 있으나 성숙하면 없거나 경미함</td><td>뚜렷함</td><td>뚜렷함</td></tr><tr><td><strong>발적·화농</strong></td><td>초기 발적은 경미하고 성숙 병변에는 대개 화농이 없음</td><td>국소 발적과 농포</td><td>깊고 넓은 발적·부종; 결막 면 농포 가능</td></tr><tr><td><strong>경과</strong></td><td>아급성·만성; 수 주~수개월</td><td>급성; 수일 내 피부 쪽으로 자연 배농·호전 가능</td><td>급성; 결막 면으로 배농되거나 농양으로 지속; 콩다래끼로 이행 가능</td></tr><tr><td><strong>치료</strong></td><td>온찜질·눈꺼풀 위생; 지속 시 병변 내 스테로이드 주사 또는 절개·소파술(Incision &#x26; Curettage, I&#x26;C)</td><td colspan="2">온찜질이 기본; 항생제는 동반 감염 범위에 따라 선택; 지속되는 농양은 절개·배농</td></tr></tbody></table>
 
