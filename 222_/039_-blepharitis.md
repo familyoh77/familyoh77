@@ -77,6 +77,7 @@
 <mark style="color:$danger;">**즉각 조치**</mark>
 
 * 갑작스러운 뚜렷한 시력상실 `각막궤양` `포도막염`
+* <mark style="background-color:red;">눈꺼풀의 불편감과 구별되는 심한 안구 통증 또는 뚜렷한 눈부심</mark> `각막염` `포도막염` `급성 폐쇄각녹내장`
 * 빠르게 진행하는 각막 침윤·혼탁, 각막궤양·융해·천공 의심 또는 전방축농 `세균성 각막염` `각막궤양`
 * 안구돌출, 안구운동 통증·제한, 복시 또는 시력 저하(발열이나 눈꺼풀 발적·부종의 진행 속도와 무관) `안와연조직염`
 
@@ -84,7 +85,7 @@
 
 * 눈꺼풀·이마 피부 수포와 안구 충혈 동반(코끝 수포 포함) `대상포진 눈병증` `단순포진 눈꺼풀결막염`
 * 빠르게 번지는 눈꺼풀 발적·부종·압통(안구운동·시력 정상) `안와사이막앞연조직염`
-* 깜빡여도 회복되지 않는 시력 저하, 안구통·눈부심 `각막염` `포도막염`
+* 깜빡여도 회복되지 않는 시력 저하<mark style="background-color:red;"> 또는 경도의 안구통·눈부심</mark> `각막염` `포도막염`
 * 국소 각막 침윤 또는 fluorescein 염색상 뚜렷한 상피 결손 `세균성 각막염`
 * 콘택트렌즈 착용자의 눈 통증·충혈·눈부심 `콘택트렌즈 관련 각막염`
 * 소아에서 눈부심·충혈·각막 이상이 동반된 눈꺼풀염 `눈꺼풀각결막염`
@@ -253,7 +254,7 @@ flowchart TD
 ### <mark style="color:orange;">국소 항염증제</mark>
 
 * 대상 : 위생 관리와 원인별 치료에도 호전되지 않는 중증 염증 또는 동반 안구 표면 염증; 안과 평가 후 사용
-* 스테로이드 : loteprednol <mark style="color:blue;">\[</mark>[<mark style="color:blue;">로테프로</mark>](https://www.health.kr/drug/2020032300023)<mark style="color:blue;">]</mark>(허가 외 사용)
+* 스테로이드 : loteprednol <mark style="color:blue;">\[</mark>[<mark style="color:blue;background-color:red;">로테프로점안현탁액</mark>](https://www.health.kr/drug/2020032300023)<mark style="color:blue;">]</mark>(허가 외 사용)
   * HSV·진균·세균성 각막염 등을 배제하고 최저 유효역가·최단기간 사용 (☞ [안과계 약제](037_1-ophthalmic-med.md))
   * 10일 이상 사용 시 안압을 확인하고, 반복 처방 시 수정체·각막 상태도 재평가
   * cf. fluorometholone <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오큐메토론</mark>](https://www.health.kr/drug/A11ABBBBB0296)<mark style="color:blue;">]</mark>은 만성 눈꺼풀염에서 금기
@@ -288,7 +289,7 @@ flowchart TD
 * 백내장 수술 후 MGD 환자 대상 국내 다기관시험에서는 일부 눈물막·증상 지표가 개선되었고, MGD 4단계 하위군에서는 meibum 성상·압출성도 개선되어 <mark style="color:$info;">\[J Ocul Pharmacol Ther 2025]</mark>, 대상과 평가 지표에 따라 결과가 다름
 * 생선·견과류 등 식품을 통한 섭취를 우선으로 함
 
-## <mark style="color:green;">시술 및 기타 처치</mark>
+## <mark style="color:green;">시술 및 기타 처치</mark> <a href="#procedures" id="procedures"></a>
 
 * IPL(Intense Pulsed Light) : meibomian gland 기능 개선 및 염증 완화 목적으로 난치성 MGD에서 고려; 횟수·간격은 장비와 프로토콜에 따름
 * Thermal pulsation(예: LipiFlow 등 기기) : meibomian gland 가온·압출을 통한 개방
@@ -449,7 +450,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">가정에서 어떻게 관리하나요?</mark>
 
-* **온찜질** : 따뜻한 물수건을 눈 위에 5\~10분 올려 두십시오(1일 1\~2회). 굳어 있는 기름샘 분비물을 녹여 배출을 도와줍니다. 전자레인지로 데운 수건이나 찜질팩은 부분적으로 뜨거울 수 있으니 손목 안쪽에 먼저 대어 온도를 확인하십시오.
+* **온찜질** : 따뜻한 물수건을 눈 위에 5\~10분 올려 두십시오(1일 1\~2회). 굳어 있는 기름샘 분비물을 녹여 배출을 도와줍니다. <mark style="background-color:red;">눈꺼풀용 온찜질 팩은 설명서대로 데우고 손목 안쪽에 먼저 대어 온도를 확인하십시오.</mark> **<mark style="background-color:red;">젖은 수건을 전자레인지에 직접 가열하지 마십시오.</mark>**
 * **눈꺼풀 마사지** : 온찜질 후 눈을 감고 위눈꺼풀은 아래로, 아래눈꺼풀은 위로, 눈꺼풀 가장자리 쪽으로 손끝으로 부드럽게 밀어 주십시오.
 * **눈꺼풀 세척(lid scrub)** : 마사지 직후 전용 세정제 또는 유아용 무자극 샴푸를 희석한 물로 속눈썹 뿌리를 부드럽게 닦아 주십시오. 자극이나 건조가 생기면 샴푸 사용을 중단하십시오.
 * 다만 화장품·안약·세정제 등에 의한 접촉피부염이 의심되면 원인 제품을 피하는 것이 우선입니다. 온찜질·마사지·세척으로 더 따갑거나 붉어지면 중단하고 주치의와 상의하십시오.

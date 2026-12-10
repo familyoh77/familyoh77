@@ -91,19 +91,17 @@
   * 초기 염증성 콩다래끼와 속다래끼는 구별하기 어려울 수 있음 (☞ [콩다래끼 감별 표](041_-chalazion.md#chalazion-hordeolum))
 * 속다래끼의 급성 염증이 가라앉은 뒤 무통성 결절이 남으면 콩다래끼로 이행했을 가능성을 고려
 
-#### <mark style="color:$primary;">**안와사이막앞연조직염**</mark><mark style="color:$primary;">(Preseptal cellulitis)</mark>
+#### <mark style="color:$primary;background-color:red;">안와사이막앞연조직염 (Preseptal cellulitis)</mark> <a href="#preseptal-cellulitis" id="preseptal-cellulitis"></a>
 
 * 정의 : 안와사이막(orbital septum) 앞쪽의 눈꺼풀·눈 주위 연부조직에 국한된 감염으로, 안와 내부는 침범하지 않음
 * 원인 : 다래끼·콩다래끼의 이차 감염이 흔하며, 눈꺼풀 외상·벌레 물림·피부 감염, 누낭염, 부비동염(특히 소아)에서도 생김
-* 원인균 : 주로 S. aureus와 연쇄알균이며, Hib 예방접종을 마치지 않은 어린 소아에서는 Hib도 고려
+* 원인균 : 주로 <mark style="background-color:red;">_S. aureus_</mark>와 연쇄알균이며, Hib 예방접종을 마치지 않은 어린 소아에서는 Hib도 고려
 * 임상 양상 : 대개 한쪽 눈꺼풀의 부종·발적·열감·압통이 있음. 안구 운동·시력·동공 반응은 정상이고 안구 돌출이 없음
 * 눈꺼풀 부종이 심해 안구 진찰이 어렵거나 영유아에서 안구 운동·시력을 확인할 수 없으면 안와 소견이 관찰되지 않는다는 것만으로 안와연조직염을 배제하지 않음
 * 영상 검사 : 안와 소견이 있거나, 부종 때문에 안구 진찰이 불가능하거나, 24\~48시간 치료에도 호전이 없거나 악화하면 조영증강 안와 CT를 고려
 * 치료 : 경증은 경구 항생제로 외래 치료하고 24\~48시간 내 재평가함. 영유아, 면역저하자, Hib 예방접종 미완료 소아, 전신 독성 소견이 있으면 입원과 정주 치료를 평가
 
 <table><thead><tr><th width="165">항목</th><th>안와연조직염</th><th>안와사이막앞연조직염</th></tr></thead><tbody><tr><td><strong>안구 운동 시 통증</strong></td><td>있음</td><td>없음</td></tr><tr><td><strong>안구 운동 제한·복시</strong></td><td>있음</td><td>없음</td></tr><tr><td><strong>시력 저하·RAPD</strong></td><td>있을 수 있음</td><td>정상</td></tr><tr><td><strong>안구 돌출(Proptosis)</strong></td><td>있을 수 있음</td><td>없음</td></tr><tr><td><strong>대응</strong></td><td>응급실 이송, 영상 검사 및 정주 항생제·입원 평가</td><td>당일 평가 후 중증도에 따라 경구 또는 정주 항생제·입원 결정</td></tr></tbody></table>
-
-* 눈꺼풀 부종이 심해 안구 진찰이 어렵거나 영유아에서 안구 운동·시력을 확인할 수 없으면 안와 소견이 관찰되지 않는다는 것만으로 안와연조직염을 배제하지 않음
 
 ***
 
@@ -250,7 +248,7 @@ flowchart TD
   * 난치성 일측성 눈꺼풀염
 * 급성 염증 후 종괴가 2주 이상 남았다는 이유만으로 조직검사를 시행하지 않음
 
-### <mark style="color:orange;">치료 후 화농성 육아종 감별</mark>
+### <mark style="color:orange;">치료 후 화농성 육아종 감별</mark> <a href="#pyogenic-granuloma" id="pyogenic-granuloma"></a>
 
 * 자연 파열이나 배농 후 배농 부위에 통증 없이 빠르게 자라고 쉽게 출혈하는 붉은 조직(pyogenic granuloma)이 생길 수 있음
 * 화농성 육아종은 명칭과 달리 고름을 만드는 감염성 병변이 아니라 혈관 증식성 병변임
@@ -309,8 +307,8 @@ flowchart TD
 **Step 3. MGD·눈꺼풀염·ocular rosacea 병행 치료**
 
 * 온찜질과 눈꺼풀 위생을 장기적으로 유지
-* doxycycline은 재발성 다래끼 자체의 예방약이 아니라, 동반된 MGD·뒤눈꺼풀염(후안검염)·ocular rosacea의 치료가 필요한 성인에서 선택적으로 고려하는 허가 외 사용임. 용량과 기간은 [눈꺼풀염](039_-blepharitis.md) 챕터에 따름; 12세 미만 소아·임부·수유부 금기
-* 후향 관찰연구에서 항염 목적 장기·저용량 항생제 요법은 다래끼 재발 증가와 연관되었으나(보정 상대위험비, adjusted RR 6.55; 95% CI 1.82\~23.56), 적응증에 따른 교란 가능성이 있어 약제가 재발을 유발한다고 단정할 수 없음 <mark style="color:$info;">\[Eye Contact Lens 2022]</mark>
+* doxycycline은 재발성 다래끼 자체의 예방약이 아니라, 동반된 MGD·뒤눈꺼풀염(후안검염)·ocular rosacea의 치료가 필요한 성인에서 선택적으로 고려하는 허가 외 사용임. 용량과 기간은 [눈꺼풀염](039_-blepharitis.md) 챕터에 따름; <mark style="background-color:red;">12세 미만 소아·임부·수유부에게는 사용하지 않음</mark>
+* 후향 관찰연구에서 항염 목적 장기·저용량 항생제 요법은 다래끼 재발 증가와 연관되었으나(보정 상대위험비, adjusted RR 6.55; 95% CI 1.82\~23.56), 적응증에 따른 교란 가능성이 있어 약제가 재발을 유발한다고 단정할 수 없음<mark style="background-color:red;">. 같은 연구에서 콩다래끼 재발은 감소와 연관되었음</mark> (☞ [<mark style="background-color:red;">콩다래끼</mark>](041_-chalazion.md#drug-treatment)) <mark style="color:$info;">\[Eye Contact Lens 2022]</mark>
 * 재발성 다래끼 예방만을 목적으로 항생제를 장기간 사용하지 않음
 
 **Step 4. 반복 재발·비전형적 병변의 안과 의뢰**
