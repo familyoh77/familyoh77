@@ -211,14 +211,14 @@ flowchart TD
 * 수두 감수성(VZV 면역 없음)이 확인되면 수두 예방을 별도로 평가함; **RZV는 수두 백신을 대체하지 못함**
 * 젊은 면역저하자에서 수두·수두 백신·대상포진의 기록이 없으면 병력·접종 기록과 필요시 혈청검사로 VZV 면역 여부를 평가
 * 대한감염학회 2023 대상포진 권고
-  * **RZV** <mark style="color:blue;">\[싱그릭스]</mark> : 50세 이상 성인에게 권고
+  * **RZV** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">싱그릭스</mark>](https://www.health.kr/drug/2021090700008)<mark style="color:blue;">]</mark> : 50세 이상 성인에게 권고
   * **RZV** <mark style="color:blue;">\[싱그릭스]</mark> : 대상포진 위험이 증가한 18세 이상 중증 면역저하자에게 권고
   * 허가 용법 : 0.5 ㎖ IM 2회, 기본 간격 2개월(일정 조정 시 2\~6개월); 대한감염학회 권고 최소 간격 4주
   * 허가 대상은 질병·치료에 따른 면역저하/억제로 위험이 높거나 높을 것으로 예상되는 18세 이상을 포함함; 학회 권고의 ‘중증 면역저하자’ 표현과 구분하며, 미국 CDC의 19세 기준을 그대로 옮기지 않음
   * 면역억제 치료 일정 등으로 접종을 빨리 완료해야 하는 경우 1\~2개월 간격을 고려하되 최소 4주를 유지
   * 2차 접종이 6개월을 넘겨 지연되면 가능한 한 빨리 접종하며 처음부터 다시 시작하지 않음
   * RZV는 생백신이 아니므로 acyclovir·valacyclovir·famciclovir 복용 중에도 접종 가능
-* **ZVL** <mark style="color:blue;">\[스카이조스터]</mark> : 50세 이상 성인에게 1회 SC 접종할 수 있으나 예방효과와 지속성, 면역저하자 사용 가능성을 고려하면 RZV가 우선 선호됨
+* **ZVL** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">스카이조스터</mark>](https://www.health.kr/drug/2017101100098)<mark style="color:blue;">]</mark> : 50세 이상 성인에게 1회 SC 접종할 수 있으나 예방효과와 지속성, 면역저하자 사용 가능성을 고려하면 RZV가 우선 선호됨
   * 생백신이므로 임신부 및 중증 면역저하자에게 금기
   * Acyclovir·valacyclovir·famciclovir는 생백신의 효과를 낮출 수 있으므로 가능하면 접종 24시간 전부터 접종 후 14일까지 피함; 치료상 필수이면 접종 시기를 조정함(☞ [수두](179_-varicella.md))
   * 조스타박스는 공급이 중단됨
@@ -267,7 +267,7 @@ flowchart TD
 * 합병증이 없고 모든 병변이 가피화된 젊은 정상 면역자가 발진 7일 이후 내원한 경우 기대 이득은 제한적
 * 항바이러스제는 급성 통증과 새 병변 발생·치유 기간을 줄이지만 PHN 발생을 확실히 예방하지는 못함
 
-<table><thead><tr><th width="170">성분명 [상품명]</th><th width="200">성인 예시 용법</th><th>주요 주의사항</th></tr></thead><tbody><tr><td><strong>acyclovir</strong><br><mark style="color:blue;">[메노바 등]</mark></td><td>800 ㎎ 1일 5회 × 7일<br>(메노바 허가 용법; 취침시간 제외 약 4시간 간격)</td><td>신기능에 따라 감량, 충분한 수분섭취<br>두통, 구역, 신독성·신경독성</td></tr><tr><td><strong>valacyclovir</strong><br><mark style="color:blue;">[발트렉스 등]</mark></td><td>1 g tid × 7일</td><td>신기능에 따라 감량<br>두통, 구역, 복통, 드물게 신경독성</td></tr><tr><td><strong>famciclovir</strong><br><mark style="color:blue;">[팜비어 등]</mark></td><td><strong>허가 용법 : 250 ㎎ tid × 7일</strong></td><td>신기능에 따라 감량<br>해외 문헌의 500 ㎎ tid는 일반 성인 허가 용량과 다름</td></tr><tr><td><strong>IV acyclovir</strong><br><mark style="color:blue;">[에크로바주 등]</mark></td><td>중증·파종성·내장/CNS 감염의 지침 용법 예시 : 10 ㎎/㎏ IV q8h<br>에크로바 허가 용법(VZV 감염) : 정상 면역 5 ㎎/㎏ q8h, 면역저하 10 ㎎/㎏ q8h<br>침범 장기·면역상태에 따라 전문의 결정</td><td>중증 면역저하, 파종성·내장 또는 중증 신경계 합병증<br>신기능에 따라 용량·간격 조절, bolus 투여 금지<br>적절한 수분상태를 유지하고 최소 1시간 이상 점적</td></tr></tbody></table>
+<table><thead><tr><th width="170">성분명 [상품명]</th><th width="200">성인 예시 용법</th><th>주요 주의사항</th></tr></thead><tbody><tr><td><strong>acyclovir</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">메노바</mark>](https://www.health.kr/drug/A11ABBBBB1184)<mark style="color:blue;"> 등]</mark></td><td>800 ㎎ 1일 5회 × 7일<br>(메노바 허가 용법; 취침시간 제외 약 4시간 간격)</td><td>신기능에 따라 감량, 충분한 수분섭취<br>두통, 구역, 신독성·신경독성</td></tr><tr><td><strong>valacyclovir</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">발트렉스</mark>](https://www.health.kr/drug/A11ACCCCC0036)<mark style="color:blue;"> 등]</mark></td><td>1 g tid × 7일</td><td>신기능에 따라 감량<br>두통, 구역, 복통, 드물게 신경독성</td></tr><tr><td><strong>famciclovir</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">팜비어</mark>](https://www.health.kr/drug/A11AOOOOO8275)<mark style="color:blue;"> 등]</mark></td><td><strong>허가 용법 : 250 ㎎ tid × 7일</strong></td><td>신기능에 따라 감량<br>해외 문헌의 500 ㎎ tid는 일반 성인 허가 용량과 다름</td></tr><tr><td><strong>IV acyclovir</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">에크로바주</mark>](https://www.health.kr/drug/A11A1760A0080)<mark style="color:blue;"> 등]</mark></td><td>중증·파종성·내장/CNS 감염의 지침 용법 예시 : 10 ㎎/㎏ IV q8h<br>에크로바 허가 용법(VZV 감염) : 정상 면역 5 ㎎/㎏ q8h, 면역저하 10 ㎎/㎏ q8h<br>침범 장기·면역상태에 따라 전문의 결정</td><td>중증 면역저하, 파종성·내장 또는 중증 신경계 합병증<br>신기능에 따라 용량·간격 조절, bolus 투여 금지<br>적절한 수분상태를 유지하고 최소 1시간 이상 점적</td></tr></tbody></table>
 
 * 정상 면역자의 중증·파종성·CNS 감염에 대한 10 ㎎/㎏ q8h는 지침에 근거한 전문진료 용법이며 정상 면역 VZV 허가 용량과 구분함. 비만에서는 실제체중을 일률 적용하지 않고 투여체중·신기능을 고려해서 결
 * 파종성·내장 침범에서는 IV acyclovir로 시작하고 새 수포 발생이 멎고 임상적으로 호전되면 경구제로 전환할 수 있음; 총 10\~14일을 예로 들 수 있으나 CNS·망막 침범이나 지속성 면역저하에서는 더 긴 치료 등 전문의 결정이 필요함
@@ -326,11 +326,11 @@ brivudine 종료 후 최소 4주가 지난 뒤 fluoropyrimidine 또는 flucytosi
 ### <mark style="color:orange;">급성 통증 및 피부 관리</mark>
 
 * 경증 통증
-  * acetaminophen 500\~1,000 ㎎ q6\~8h 필요시 <mark style="color:blue;">\[타이레놀]</mark>
+  * acetaminophen 500\~1,000 ㎎ q6\~8h 필요시 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>
   * 일반적으로 최대 3,000 ㎎/day를 사용하고, 정상 성인 최대 4,000 ㎎/day를 넘지 않음. 다른 복합제의 함량도 합산함; 서방제는 해당 제품의 최대용량·투여 간격을 따름. 고령·쇠약·저체중·간질환·과음 위험에서는 더 낮은 한도를 개별 결정
   * 타이레놀은 TCA(amitriptyline·nortriptyline 등)·바르비탈계 약물 복용자에서 금기; 급성 통증 치료 중 PHN 약제로 전환할 때도 확인함. <mark style="color:$info;">\[타이레놀 허가사항]</mark>
 * NSAID가 적합한 환자
-  * ibuprofen 200\~400 ㎎ tid 필요시 <mark style="color:blue;">\[부루펜]</mark> - 가능한 최저 유효용량으로 단기간 사용
+  * ibuprofen [<mark style="color:blue;">200</mark>](https://www.health.kr/drug/A11A0500A0097)\~[<mark style="color:blue;">400 ㎎</mark>](https://www.health.kr/drug/A11A0500A0131) tid 필요시 <mark style="color:blue;">\[부루펜]</mark> - 가능한 최저 유효용량으로 단기간 사용
   * 부루펜 금기 : 위장관궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, aspirin/NSAID 과민반응 병력, 심한 신장·간·심장기능장애·고혈압, 임신 말기 3개월, CABG 전후 통증, 고용량 methotrexate 항암요법 병용 등
   * 임신 20주 이후에는 태아 신기능장애·양수과소증 위험으로 가급적 피함. 탈수·신장질환, 심혈관질환, 항응고제 복용 또는 고령자에서는 대체 약제를 우선 고려하고 NSAID 2종을 병용하지 않음. <mark style="color:$info;">\[부루펜 허가사항]</mark>
 * 중등도\~중증의 신경병성 통증은 gabapentinoid 또는 저용량 TCA를 조기에 고려할 수 있으나 PHN 예방 효과가 입증된 것은 아님
@@ -352,21 +352,21 @@ brivudine 종료 후 최소 4주가 지난 뒤 fluoropyrimidine 또는 flucytosi
 * acetaminophen과 NSAID는 동반된 체성통증의 보조요법일 수 있으나 PHN의 주된 치료제가 아님
 * 여러 진정성 약제를 동시에 시작하지 않음
 * Gabapentin과 pregabalin을 일상적으로 병용하지 않음
-* 중단 시 점진적으로 감량함. 뉴론틴 2026-10-07 개정 설명서 예시 : 900\~1,800 ㎎/day는 최소 1주, 3,600 ㎎/day는 최소 3주에 걸쳐 중단. Pregabalin은 최소 1주에 걸쳐 감량하며 장기 투여·금단 증상 등에 따라 더 천천히 조정
+* 중단 시 점진적으로 감량함. [뉴론틴](https://www.health.kr/drug/A11ABBBBB1034) 2026-10-07 개정 설명서 예시 : 900\~1,800 ㎎/day는 최소 1주, 3,600 ㎎/day는 최소 3주에 걸쳐 중단. Pregabalin은 최소 1주에 걸쳐 감량하며 장기 투여·금단 증상 등에 따라 더 천천히 조정
 * Gabapentinoid와 opioid·benzodiazepine 등 중추신경억제제를 병용하면 호흡억제 위험이 증가하므로 고령·호흡기질환 환자는 특히 주의
 * Gabapentin은 마그네슘·알루미늄 제산제 투여 최소 2시간 후 복용함. Pregabalin은 부종·체중증가와 심부전 악화 가능성을 확인하며, 가임 여성은 임신 가능성·효과적인 피임을 상담함
-* amitriptyline <mark style="color:blue;">\[에트라빌]</mark>은 심근경색 회복 초기·녹내장·전립선비대 등 배뇨장애·부정맥·급성 섬망·MAOI 투여 중 등에서 금기임. 저용량 허가 외 사용에도 해당 금기를 적용하며 단순 부작용 관찰로 대체하지 않음; 다른 TCA에는 해당 제품의 허가사항을 별도 적용(☞ [통증](001_-pain.md))
+* amitriptyline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에트라빌</mark>](https://www.health.kr/drug/A11A0570B0082)<mark style="color:blue;">]</mark>은 심근경색 회복 초기·녹내장·전립선비대 등 배뇨장애·부정맥·급성 섬망·MAOI 투여 중 등에서 금기임. 저용량 허가 외 사용에도 해당 금기를 적용하며 단순 부작용 관찰로 대체하지 않음; 다른 TCA에는 해당 제품의 허가사항을 별도 적용(☞ [통증](001_-pain.md))
 * TCA의 신경병성 통증 치료는 허가 외 사용임; 부정맥·QT 연장 위험, 녹내장·요폐 및 항콜린 부작용을 확인. acetaminophen 제품의 TCA 병용 금기에도 유의하며 tramadol 병용 시 세로토닌증후군·경련 위험이 증가함
 
-<table><thead><tr><th width="150">약제</th><th width="230">시작 및 증량 예시</th><th>주요 주의사항</th></tr></thead><tbody><tr><td><strong>lidocaine patch</strong><br><mark style="color:blue;">[리도탑 카타플라스마]</mark></td><td>통증 부위의 손상되지 않은 피부에 1\~3매<br>최대 12시간 부착 후 12시간 휴약</td><td>열린 상처·활성 수포 위에 부착하지 않음<br>찜질팩·전기장판 등 외부 열원 회피<br>국소 피부반응</td></tr><tr><td><strong>gabapentin</strong><br><mark style="color:blue;">[뉴론틴 등]</mark></td><td>300 ㎎ hs → 300 ㎎ bid → 300 ㎎ tid<br>고령자는 100\~300 ㎎ hs부터 더 천천히 증량<br>통상 900\~1,800 ㎎/day, 필요시 최대 3,600 ㎎/day</td><td>신기능에 따른 감량 필수<br>졸림, 어지럼, 부종, 낙상</td></tr><tr><td><strong>pregabalin</strong><br><mark style="color:blue;">[리리카 등]</mark></td><td>75 ㎎ bid로 시작<br>3\~7일 후 150 ㎎ bid까지 증량 가능<br>필요시 이후 7일 간격으로 최대 300 ㎎ bid<br>고령·쇠약자는 더 낮게 시작</td><td>신기능에 따른 감량 필수<br>졸림, 어지럼, 부종, 체중증가</td></tr><tr><td><strong>amitriptyline</strong><br><mark style="color:blue;">[에트라빌]</mark></td><td>10\~25 ㎎ hs로 시작<br>1\~2주 간격으로 서서히 증량</td><td>항콜린작용, 기립저혈압, 진정, QT 연장<br>고령자는 가능한 한 회피하거나 매우 저용량 사용</td></tr><tr><td><strong>nortriptyline</strong><br><mark style="color:blue;">[센시발]</mark></td><td>10\~25 ㎎ hs로 시작<br>1\~2주 간격으로 서서히 증량</td><td>amitriptyline보다 항콜린·진정 작용이 상대적으로 적지만 고령자 주의<br>센시발 금기 : 녹내장·요폐, 최근 심근경색, 중증 전도장애, MAOI/다른 TCA 병용 등</td></tr><tr><td><strong>capsaicin 0.075% cream</strong><br><mark style="color:blue;">[다이악센]</mark></td><td>소량 1일 3\~4회(4시간 이상 간격)<br>수 주간 규칙적으로 사용</td><td>초기 작열감·발적, 점막·손상 피부 회피<br>피부 상처가 치유된 뒤 사용<br>도포 후 손 씻기, 가열·온수욕·붕대 밀폐 회피</td></tr><tr><td><strong>tramadol ± acetaminophen</strong><br><mark style="color:blue;">[울트라셋 등]</mark></td><td>다른 치료가 불충분한 중증 통증의 단기 구조요법</td><td>진정, 낙상, 변비, 의존성, 경련, 세로토닌증후군<br>신·간기능 및 병용약물 확인</td></tr></tbody></table>
+<table><thead><tr><th width="150">약제</th><th width="230">시작 및 증량 예시</th><th>주요 주의사항</th></tr></thead><tbody><tr><td><strong>lidocaine patch</strong><br><mark style="color:blue;">[리도탑 카타플라스마]</mark></td><td>통증 부위의 손상되지 않은 피부에 1\~3매<br>최대 12시간 부착 후 12시간 휴약</td><td>열린 상처·활성 수포 위에 부착하지 않음<br>찜질팩·전기장판 등 외부 열원 회피<br>국소 피부반응</td></tr><tr><td><strong>gabapentin</strong><br><mark style="color:blue;">[뉴론틴 등]</mark></td><td>300 ㎎ hs → 300 ㎎ bid → 300 ㎎ tid<br>고령자는 [<mark style="color:blue;">100</mark>](https://www.health.kr/drug/A11ABBBBB1033)\~300 ㎎ hs부터 더 천천히 증량<br>통상 900\~1,800 ㎎/day, 필요시 최대 3,600 ㎎/day</td><td>신기능에 따른 감량 필수<br>졸림, 어지럼, 부종, 낙상</td></tr><tr><td><strong>pregabalin</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">리리카</mark>](https://www.health.kr/drug/A11AOOOOO8537)<mark style="color:blue;"> 등]</mark></td><td>75 ㎎ bid로 시작<br>3\~7일 후 [<mark style="color:blue;">150 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO8538) bid까지 증량 가능<br>필요시 이후 7일 간격으로 최대 [<mark style="color:blue;">300 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO9637) bid<br>고령·쇠약자는 더 낮게 시작</td><td>신기능에 따른 감량 필수<br>졸림, 어지럼, 부종, 체중증가</td></tr><tr><td><strong>amitriptyline</strong><br><mark style="color:blue;">[에트라빌]</mark></td><td>10\~[<mark style="color:blue;">25 ㎎</mark>](https://www.health.kr/drug/A11A0570A0148) hs로 시작<br>1\~2주 간격으로 서서히 증량</td><td>항콜린작용, 기립저혈압, 진정, QT 연장<br>고령자는 가능한 한 회피하거나 매우 저용량 사용</td></tr><tr><td><strong>nortriptyline</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">센시발</mark>](https://www.health.kr/drug/A11A1130A0032)<mark style="color:blue;">]</mark></td><td>10\~[<mark style="color:blue;">25 ㎎</mark>](https://www.health.kr/drug/A11A1130A0033) hs로 시작<br>1\~2주 간격으로 서서히 증량</td><td>amitriptyline보다 항콜린·진정 작용이 상대적으로 적지만 고령자 주의<br>센시발 금기 : 녹내장·요폐, 최근 심근경색, 중증 전도장애, MAOI/다른 TCA 병용 등</td></tr><tr><td><strong>capsaicin 0.075% cream</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">다이악센</mark>](https://www.health.kr/drug/A11AMMMMM0570)<mark style="color:blue;">]</mark></td><td>소량 1일 3\~4회(4시간 이상 간격)<br>수 주간 규칙적으로 사용</td><td>초기 작열감·발적, 점막·손상 피부 회피<br>피부 상처가 치유된 뒤 사용<br>도포 후 손 씻기, 가열·온수욕·붕대 밀폐 회피</td></tr><tr><td><strong>tramadol ± acetaminophen</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">울트라셋</mark>](https://www.health.kr/drug/2020052200012)<mark style="color:blue;"> 등]</mark></td><td>다른 치료가 불충분한 중증 통증의 단기 구조요법</td><td>진정, 낙상, 변비, 의존성, 경련, 세로토닌증후군<br>신·간기능 및 병용약물 확인</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">Gabapentinoid 신기능 조절</mark>
 
-<table><thead><tr><th width="140">약제</th><th width="125">CrCl (㎖/min)</th><th>성인 용량 요약</th></tr></thead><tbody><tr><td rowspan="5"><strong>gabapentin</strong><br>(뉴론틴 허가사항의 신장애 표)</td><td>≥80</td><td>900\~2,400 ㎎/day, tid</td></tr><tr><td>50 이상 80 미만</td><td>600\~1,800 ㎎/day, tid</td></tr><tr><td>30 이상 50 미만</td><td>300\~900 ㎎/day, tid</td></tr><tr><td>15 이상 30 미만</td><td>평균 150\~600 ㎎/day; 150 ㎎/day는 100 ㎎ tid를 격일 투여하는 방식</td></tr><tr><td>15 미만</td><td>평균 150\~300 ㎎/day에서 CrCl에 비례해 추가 감량; 투여일·횟수 개별 조정</td></tr><tr><td rowspan="4"><strong>pregabalin</strong></td><td>≥60</td><td>시작 150 ㎎/day, 최대 600 ㎎/day; bid 또는 tid</td></tr><tr><td>30 이상 60 미만</td><td>시작 75 ㎎/day, 최대 300 ㎎/day; bid 또는 tid</td></tr><tr><td>15 이상 30 미만</td><td>시작 25\~50 ㎎/day, 최대 150 ㎎/day; qd 또는 bid</td></tr><tr><td>15 미만</td><td>시작 25 ㎎ qd, 최대 75 ㎎/day</td></tr></tbody></table>
+<table><thead><tr><th width="140">약제</th><th width="125">CrCl (㎖/min)</th><th>성인 용량 요약</th></tr></thead><tbody><tr><td rowspan="5"><strong>gabapentin</strong><br>(뉴론틴 허가사항의 신장애 표)</td><td>≥80</td><td>900\~2,400 ㎎/day, tid</td></tr><tr><td>50 이상 80 미만</td><td>600\~1,800 ㎎/day, tid</td></tr><tr><td>30 이상 50 미만</td><td>300\~900 ㎎/day, tid</td></tr><tr><td>15 이상 30 미만</td><td>평균 150\~600 ㎎/day; 150 ㎎/day는 100 ㎎ tid를 격일 투여하는 방식</td></tr><tr><td>15 미만</td><td>평균 150\~300 ㎎/day에서 CrCl에 비례해 추가 감량; 투여일·횟수 개별 조정</td></tr><tr><td rowspan="4"><strong>pregabalin</strong></td><td>≥60</td><td>시작 150 ㎎/day, 최대 600 ㎎/day; bid 또는 tid</td></tr><tr><td>30 이상 60 미만</td><td>시작 75 ㎎/day, 최대 300 ㎎/day; bid 또는 tid</td></tr><tr><td>15 이상 30 미만</td><td>시작 [<mark style="color:blue;">25</mark>](https://www.health.kr/drug/2018022700007)\~[<mark style="color:blue;">50 ㎎</mark>](https://www.health.kr/drug/2018022700008)/day, 최대 150 ㎎/day; qd 또는 bid</td></tr><tr><td>15 미만</td><td>시작 25 ㎎ qd, 최대 75 ㎎/day</td></tr></tbody></table>
 
 * Gabapentin 표는 허가사항의 일반 신장애 용량표이며, 시작용량을 뜻하지 않음. 같은 허가사항의 신경병증성 통증 항목은 정상 신기능 성인에서 최대 3,600 ㎎/day를 별도로 명시함; 통상 900\~1,800 ㎎/day부터 반응·내약성을 평가함. 고령·쇠약 환자는 더 낮게 시작하고 서서히 증량함
 * 뉴론틴 표는 1일 총량의 tid 분할을 기본으로 하며, 평균 150 ㎎/day는 100 ㎎ tid 격일 투여를 뜻함. 150 ㎎을 매일 한 번 복용하는 용법으로 바꾸어 읽지 않음
-* Gabapentin 혈액투석 : 뉴론틴 허가 예시는 초회 300\~400 ㎎, 이후 4시간 투석 직후 200\~300 ㎎이며 비투석일에는 투여하지 않음. Pregabalin은 신기능별 유지용량 외에 투석 후 보충용량을 적용함. 잔여 신기능·투석 조건에 따른 최종 용량은 해당전문의와 결정함
+* Gabapentin 혈액투석 : 뉴론틴 허가 예시는 초회 300\~[<mark style="color:blue;">400 ㎎</mark>](https://health.kr/drug/A11ABBBBB1035), 이후 4시간 투석 직후 200\~300 ㎎이며 비투석일에는 투여하지 않음. Pregabalin은 신기능별 유지용량 외에 투석 후 보충용량을 적용함. 잔여 신기능·투석 조건에 따른 최종 용량은 해당전문의와 결정함
 * Pregabalin 행은 신장애 표의 시작·최대용량과 분할횟수를 표시함. 본문의 일반 성인 말초 신경병증성 통증 예시는 기본 용법인 bid로 통일함; 혈액투석 후에는 신장애 표의 단회 보충용량 25\~100 ㎎ 범위에서 유지용량·투석 조건에 맞추어 결정함. <mark style="color:$info;">\[뉴론틴·리리카 허가사항]</mark>
 
 {% hint style="info" %}
@@ -422,7 +422,9 @@ brivudine 종료 후 최소 4주가 지난 뒤 fluoropyrimidine 또는 flucytosi
 > ※ 일반적으로 최대 3,000 ㎎/day; 복합제 함량 합산
 > ```
 >
-> _✽ Famciclovir 250 ㎎ tid는 허가 용법입니다. 발진 발생 72시간 이내 시작을 원칙으로 하며, 신기능에 따라 감량합니다. 진통제는 속방형 예시이며, 타이레놀8시간이알서방정 650 ㎎을 사용할 때의 허가 용법은 1회 2정, 최소 8시간 간격, 24시간 최대 6정입니다._
+> 약제 정보: [<mark style="color:blue;">팜비어 250 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO8275) · [<mark style="color:blue;">타이레놀 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
+>
+> _✽ Famciclovir 250 ㎎ tid는 허가 용법입니다. 발진 발생 72시간 이내 시작을 원칙으로 하며, 신기능에 따라 감량합니다. 진통제는 속방형 예시이며, [타이레놀8시간이알서방정 650 ㎎](https://www.health.kr/drug/2022020300026)을 사용할 때의 허가 용법은 1회 2정, 최소 8시간 간격, 24시간 최대 6정입니다._
 
 > **처방례 2.** Valacyclovir를 선택한 급성 대상포진
 >
@@ -431,7 +433,9 @@ brivudine 종료 후 최소 4주가 지난 뒤 fluoropyrimidine 또는 flucytosi
 > 부루펜 200 ㎎/T　3T　#3　필요시, 단기간
 > ```
 >
-> _✽ 발트렉스 500 ㎎은 1회 2정씩 1일 3회 복용합니다. 부루펜은 위장관궤양·출혈 병력, 기관지천식 병력 등 금기가 없고 신장·심혈관·위장관 위험이 낮은 환자에서 최저 유효용량으로 단기간 사용합니다. 덱시부프로펜 서방제(맥시부펜이알)는 일반정의 tid 용법과 혼용하지 않습니다._
+> 약제 정보: [<mark style="color:blue;">발트렉스 500 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0036) · [<mark style="color:blue;">부루펜 200 ㎎</mark>](https://www.health.kr/drug/A11A0500A0097)
+>
+> _✽ 발트렉스 500 ㎎은 1회 2정씩 1일 3회 복용합니다. 부루펜은 위장관궤양·출혈 병력, 기관지천식 병력 등 금기가 없고 신장·심혈관·위장관 위험이 낮은 환자에서 최저 유효용량으로 단기간 사용합니다. 덱시부프로펜 서방제([맥시부펜이알](https://www.health.kr/drug/A11AKP07K0077))는 일반정의 tid 용법과 혼용하지 않습니다._
 
 > **처방례 3.** 국소 이질통이 동반된 PHN
 >
@@ -440,6 +444,8 @@ brivudine 종료 후 최소 4주가 지난 뒤 fluoropyrimidine 또는 flucytosi
 > 리도탑 카타플라스마 5매/P　통증 부위에 1일 최대 3매, 12시간 부착 후 12시간 휴약
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">에트라빌 10 ㎎</mark>](https://www.health.kr/drug/A11A0570B0082)
+>
 > _✽ Amitriptyline의 PHN 치료는 허가 외 사용입니다. 고령·쇠약 환자에서는 lidocaine 단독 또는 신기능에 맞춘 저용량 gabapentinoid를 우선 고려하며, TCA 사용 시 항콜린·기립저혈압·부정맥 위험을 평가합니다. 타이레놀은 TCA 병용 금기이므로 처방례 1의 acetaminophen을 그대로 추가하지 않습니다._
 
 > **처방례 4.** 정상 신기능 성인의 PHN
@@ -447,6 +453,8 @@ brivudine 종료 후 최소 4주가 지난 뒤 fluoropyrimidine 또는 flucytosi
 > ```
 > 리리카 75 ㎎/C　2C　#2
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">리리카 75 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO8537)
 >
 > _✽ 3\~7일 후 효과·졸림·어지럼·부종을 평가하여 필요시 서서히 증량하고, 신기능에 따라 초기 용량을 조정합니다. 본문 신기능별 최대용량을 적용하며 갑자기 중단하지 않습니다._
 

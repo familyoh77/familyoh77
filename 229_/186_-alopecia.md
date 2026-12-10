@@ -225,19 +225,19 @@ graph TD
 * 액제의 대표적 허가 용법
   * 2%·5% 액: 통상 0.5\~1 ㎖ bid, 총 2 ㎖/day를 초과하지 않음. 성별 적응증은 제품별 확인
   * 3% 액 여성: 0.5 ㎖ bid, 총 1.3 ㎖/day를 초과하지 않음
-  * **로게인5%폼에어로졸**: 남녀 패턴 탈모에 허가된 제품. 남성 1 g(뚜껑 약 1/2) bid, 최대 2 g/day; 여성 1 g qd, 최대 1 g/day. 여성 5% 액제의 사용 제한과 5% foam의 허가 용법을 혼동하지 않음. <mark style="color:blue;">\[로게인폼]</mark>
+  * **[로게인5%폼에어로졸](https://www.health.kr/drug/2016101400005)**: 남녀 패턴 탈모에 허가된 제품. 남성 1 g(뚜껑 약 1/2) bid, 최대 2 g/day; 여성 1 g qd, 최대 1 g/day. 여성 5% 액제의 사용 제한과 5% foam의 허가 용법을 혼동하지 않음. <mark style="color:blue;">\[로게인폼]</mark>
 * 초기 2\~8주 사이에 일시적으로 탈락이 증가할 수 있음. 허가사항에 따라 액제는 최소 4개월, 로게인폼은 남성 2\~4개월·여성 3\~6개월 사용 후 평가하며, 로게인폼은 남성 4개월·여성 6개월에도 효과가 없으면 중단·상담함. 탈락 증가가 심하거나 2주 넘게 지속되면 제품설명서에 따라 상담·재평가하며, 장기간의 악화를 모두 정상 shedding으로 설명하지 않음.
 * 이상반응: 자극·접촉피부염, 인설, 얼굴의 원치 않는 다모증. propylene glycol 등 첨가제에 자극·알레르기가 있으면 해당 첨가제가 없는 용액 또는 foam을 고려함. 모든 액제에 propylene glycol이 들어 있는 것은 아니므로 제품별 첨가제를 확인함. 미녹시딜 자체에 알레르기가 있으면 제형 변경만으로 해결되지 않음.
-* 마이녹실 액제는 18세 미만, 임부·임신 가능 여성·수유부, 심혈관계 질환(고혈압·저혈압 포함), 원인불명·갑작스러운 부분 탈모, 염증성 두피 및 다른 두피용 약물 사용 중인 경우 등이 사용 제외 대상임. 5% 액제는 여성에게 사용하지 않으며, 여성에게 허가된 5% foam과 구분함. 제형별 허가 제한이 다르므로 액제와 foam을 동일하게 일반화하지 않음.
+* 마이녹실 액제는 18세 미만, 임부·임신 가능 여성·수유부, 심혈관계 질환(고혈압·저혈압 포함), 원인불명·갑작스러운 부분 탈모, 염증성 두피 및 다른 두피용 약물 사용 중인 경우 등이 사용 제외 대상임. [5% 액제](https://www.health.kr/drug/A11A3060A0346)는 여성에게 사용하지 않으며, 여성에게 허가된 5% foam과 구분함. 제형별 허가 제한이 다르므로 액제와 foam을 동일하게 일반화하지 않음.
 * 흉통·심계항진·어지럼·부종이 발생하면 중단하고 평가함. 염증·상처가 있는 두피에 도포하지 않으며, 특히 영유아가 도포 부위에 접촉하지 않도록 함. 도포 후 손을 씻고 완전히 마르기 전 베개·모자 등에 묻지 않게 함. 알코올 함유 액제·foam은 완전히 마를 때까지 화기·흡연을 피함.
 
 ### <mark style="color:orange;">경구 5α-reductase inhibitor - 성인 남성</mark>
 
 * DHT 생성을 억제하며 androgen receptor를 직접 차단하지 않음.
-* **finasteride**: 1 ㎎ qd, 식사 무관 <mark style="color:blue;">\[프로페시아]</mark>
+* **finasteride**: 1 ㎎ qd, 식사 무관 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">프로페시아</mark>](https://www.health.kr/drug/A11ACCCCC0386)<mark style="color:blue;">]</mark>
   * 허가: 만 18\~41세 성인 남성의 남성형 탈모증
   * 5α-reductase type 2 억제, 반감기 약 5\~6시간
-* **dutasteride**: 0.5 ㎎ qd, 식사 무관 <mark style="color:blue;">\[아보다트]</mark>
+* **dutasteride**: 0.5 ㎎ qd, 식사 무관 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아보다트</mark>](https://www.health.kr/drug/A11AOOOOO4032)<mark style="color:blue;">]</mark>
   * 허가: 만 18\~50세 성인 남성의 남성형 탈모증
   * 5α-reductase type 1·2 억제, 반감기 약 5주. 여러 비교 연구에서 finasteride 1 ㎎보다 높은 효과가 보고되었으나 긴 반감기와 허가 범위를 함께 고려함.
 * 프로페시아는 유당을 함유하므로 갈락토오스 불내성, Lapp 유당분해효소 결핍증, 포도당-갈락토오스 흡수장애 등 허가사항에 명시된 유전적 질환에서는 투여하지 않음.
@@ -251,7 +251,7 @@ graph TD
 
 ### <mark style="color:orange;">국소 finasteride - 성인 남성의 허가 치료</mark>
 
-* **finasteride 2.275 ㎎/㎖ 스프레이** <mark style="color:blue;">\[핀쥬베스프레이]</mark>: 만 18\~41세 성인 남성의 경증 내지 중등도 남성형 탈모증에 허가됨.
+* **finasteride 2.275 ㎎/㎖ 스프레이** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">핀쥬베스프레이</mark>](https://www.health.kr/drug/2022090700004)<mark style="color:blue;">]</mark>: 만 18\~41세 성인 남성의 경증 내지 중등도 남성형 탈모증에 허가됨.
 * 마른 두피에 qd, 탈모 면적에 따라 **1\~4회 분사(50\~200 ㎕)**; 하루 최대 4회 분사. 1회 분사량은 50 ㎕(약 114 ㎍)이며, 일반적인 minoxidil 액제의 1 ㎖ 도포량을 적용하지 않음.
 * 전용 콘을 두피에 밀착하여 서로 겹치지 않게 분사하고 최소 6시간 씻어내지 않음. 초기 반응은 3\~6개월에 평가함. 허가사항은 6개월 이상 투여에 대한 임상 경험이 없다고 명시하므로, 지속 치료 시 유효성·안전성과 치료 필요성을 재평가함.
 * 처음 사용하기 전 세면대를 향해 4회 사전 분사하고 세면대를 즉시 세척함. 2주간 사용하지 않았으면 1회 사전 분사함. 한 병은 최대 180회 분사까지 사용하며, 약액이 남아도 정량 분사가 보장되지 않는 180회 초과 사용은 피함. 화기 근처에서 분무하지 않음.
@@ -278,7 +278,7 @@ graph TD
 ### <mark style="color:orange;">spironolactone - 여성의 허가 외 치료</mark>
 
 * Androgen receptor 길항 및 항안드로겐 작용이 있으며 여성형 탈모, 특히 고안드로겐 소견이 동반된 경우 고려할 수 있음.
-* 예: 25\~50 ㎎ qd로 시작하여 혈압·내약성을 보며 50\~100 ㎎/day 전후로 증량함. 선별 환자에서 최대 200 ㎎/day까지 연구되었으나 처음부터 100 ㎎ bid로 처방하지 않음. <mark style="color:blue;">\[알닥톤]</mark>
+* 예: 25\~50 ㎎ qd로 시작하여 혈압·내약성을 보며 50\~100 ㎎/day 전후로 증량함. 선별 환자에서 최대 200 ㎎/day까지 연구되었으나 처음부터 100 ㎎ bid로 처방하지 않음. <mark style="color:blue;">\[</mark>[<mark style="color:blue;">알닥톤</mark>](https://www.health.kr/drug/A11AOOOOO3515)<mark style="color:blue;">]</mark>
 * 이상반응: 어지럼·저혈압, 피로, 유방 압통, 불규칙 월경, 고칼륨혈증
 * 금기에는 무뇨, 급성 신부전·중증 신기능장애, 중증 간부전, 고칼륨혈증, Addison병, 칼륨보급성 약물·다른 칼륨보존성이뇨제 또는 tacrolimus 병용 등이 포함됨. 금기에 해당하면 단순히 K·신기능을 추적하면서 투여하는 것으로 대체하지 않음.
 * 치료 전 혈압·K·신기능을 평가하고, ACE inhibitor/ARB, NSAID, TMP-SMX, 칼륨 함유 소금 대용제 등 고칼륨혈증 위험 요인을 확인함. 경도 신기능 저하·고령·관련 약물 병용 시 시작·증량 후 K·신기능을 추적함. 건강한 젊은 여성의 반복 K 검사는 개별화함. Lithium·mitotane도 DUR 병용금기 대상이므로 병용을 피함.
@@ -292,7 +292,7 @@ graph TD
 
 ### <mark style="color:orange;">국소 17α-estradiol(alfatradiol)</mark>
 
-* **0.025% 액 3 ㎖ qd**, 도포 후 약 1분 마사지; 호전되면 2\~3일에 1회로 감량 가능 <mark style="color:blue;">\[엘크라넬알파액]</mark>
+* **0.025% 액 3 ㎖ qd**, 도포 후 약 1분 마사지; 호전되면 2\~3일에 1회로 감량 가능 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">엘크라넬알파액</mark>](https://www.health.kr/drug/A11AKP08G3600)<mark style="color:blue;">]</mark>
 * 18세 미만, 임신·임신 가능 여성 및 수유부에는 사용하지 않음. 1년 이상 사용의 안전성·유효성은 확립되지 않아 지속 시 재평가함.
 * 이상반응: 피부불편감, 작열감·홍반·가려움·발진. **폐경 후 출혈과 두통**도 시판 후 보고되었으며 빈도는 알려져 있지 않음. 이러한 증상이 나타나면 사용을 중단하고 진료받도록 함. 폐경 후 출혈을 단순한 약물이상반응으로 단정하지 않고 원인을 평가함.
 * 남녀의 경증 안드로겐탈모증에서 진행 억제를 목적으로 사용할 수 있으나 발모 효과에 대한 근거는 국소 minoxidil보다 제한적임. "minoxidil의 절반 정도 효과"처럼 직접 정량 비교하지 않음.
@@ -312,7 +312,7 @@ graph TD
 
 ### <mark style="color:orange;">약용효모(medicinal yeast) 복합제와 맥주효모(brewer's yeast) 보충제</mark>
 
-* **약용효모 복합 일반의약품**: 약용효모(medicinal yeast) 100 ㎎, thiamine nitrate 60 ㎎, calcium pantothenate 60 ㎎, L-cystine 20 ㎎, keratin 20 ㎎, p-aminobenzoic acid(PABA) 20 ㎎ 등을 함유한 제품이 있음. <mark style="color:blue;">\[판시딜]</mark>
+* **약용효모 복합 일반의약품**: 약용효모(medicinal yeast) 100 ㎎, thiamine nitrate 60 ㎎, calcium pantothenate 60 ㎎, L-cystine 20 ㎎, keratin 20 ㎎, p-aminobenzoic acid(PABA) 20 ㎎ 등을 함유한 제품이 있음. <mark style="color:blue;">\[</mark>[<mark style="color:blue;">판시딜</mark>](https://www.health.kr/drug/2010101100004)<mark style="color:blue;">]</mark>
   * 허가 효능은 손상된 모발, 감염성이 아닌 손톱 발육부진 및 **탈모의 보조치료**임.
   * 판시딜 허가 용법: 성인 1회 1캡슐 tid 식후; 12세 이상 소아 1회 1캡슐, 1일 1\~2회 식후. 평균 치료기간은 3\~6개월이나 3\~4개월 사용해도 호전이 없으면 중단·상담함.
   * 허가사항상 흉터로 인한 탈모, 안드로겐 유전성 탈모증 및 남성형 대머리의 치료 목적으로 사용하지 않음.
@@ -406,6 +406,8 @@ graph TD
 > 프로페시아 1 ㎎/T  1T  qd
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">프로페시아 1 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0386)
+>
 > _✽허가 범위: 만 18\~41세 성인 남성. 성기능·기분 변화, 임신부의 분쇄정 접촉 금지, PSA 해석 주의를 설명함._
 
 > **처방례 2.** 남성형 탈모 - dutasteride
@@ -413,6 +415,8 @@ graph TD
 > ```
 > 아보다트 0.5 ㎎/C  1C  qd
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">아보다트 0.5 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO4032)
 >
 > _✽허가 범위: 만 18\~50세 성인 남성. 캡슐을 씹거나 열지 않고 그대로 복용함._
 
@@ -422,6 +426,8 @@ graph TD
 > 마이녹실 5% 액  0.5~1 ㎖  bid, 최대 2 ㎖/day
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">마이녹실 5% 액</mark>](https://www.health.kr/drug/A11A3060A0346)
+>
 > _✽완전히 마른 두피의 탈모 부위에 도포함. 성별 적응증과 정확한 용량은 선택 제품의 허가사항을 확인함._
 
 > **처방례 4.** 여성형 탈모 - 국내 3% 액제 예
@@ -430,6 +436,8 @@ graph TD
 > 마이녹실 3% 액  0.5 ㎖  bid, 최대 1.3 ㎖/day
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">마이녹실 3% 액</mark>](https://www.health.kr/drug/A11A3060A0247) · [<mark style="color:blue;">로게인5%폼에어로졸</mark>](https://www.health.kr/drug/2016101400005)
+>
 > _✽임신·수유 중 사용을 피함. 로게인5%폼에어로졸은 여성 1 g qd(최대 1 g/day)로 선택할 수 있음. 여성용 5% foam과 남성용 5% 액제의 용법을 혼동하지 않음._
 
 > **처방례 5.** 여성형 탈모 - spironolactone 선택 예
@@ -437,6 +445,8 @@ graph TD
 > ```
 > 알닥톤 25 ㎎/T  1T  qd
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">알닥톤 25 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO3515)
 >
 > _✽허가 외 사용. 혈압·K·신기능·병용약물과 임신 가능성·수유 여부를 확인함. 고칼륨혈증·중증 신기능장애 등 금기에서는 사용하지 않으며, 선별 환자에서 필요시 50\~100 ㎎/day 전후로 단계적으로 적정함._
 

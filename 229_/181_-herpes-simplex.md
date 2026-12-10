@@ -255,8 +255,8 @@ flowchart TD
 ### <mark style="color:orange;">구강·안면 감염 - 국소 항바이러스제 (재발성 구순포진)</mark>
 
 * 임상적 이득은 제한적이며 전구기 또는 병변 초기부터 사용해야 함
-* acyclovir 5% cream : 5회/d ×5일, 미치유 시 5일 추가 가능 <mark style="color:blue;">\[바이버]</mark>; 소아의 안전성·유효성은 확립되지 않음
-* penciclovir 1% cream <mark style="color:blue;">\[펜시비어]</mark> : 2026년 2월 생산 중지·코드 불용 공지가 있어 기본 처방 선택지에서 제외함. 기존 허가 용법은 16세 이상, 깨어 있는 동안 q2h ×4일임
+* acyclovir 5% cream : 5회/d ×5일, 미치유 시 5일 추가 가능 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">바이버</mark>](https://www.health.kr/drug/A11A2140B0037)<mark style="color:blue;">]</mark>; 소아의 안전성·유효성은 확립되지 않음
+* penciclovir 1% cream <mark style="color:blue;">\[</mark>[<mark style="color:blue;">펜시비어</mark>](https://www.health.kr/drug/2019123100011)<mark style="color:blue;">]</mark> : 2026년 2월 생산 중지·코드 불용 공지가 있어 기본 처방 선택지에서 제외함. 기존 허가 용법은 16세 이상, 깨어 있는 동안 q2h ×4일임
 * docosanol 10% cream : 성인 및 12세 이상에서 5회/d(미국 일반의약품 허가 기준, 국내 유통 확인 안 됨)
 * 피부용 cream은 눈·구강 안쪽 등 점막에 바르지 않음; 치은구내염에는 국소 acyclovir의 효과가 입증되지 않음
 
@@ -267,11 +267,11 @@ flowchart TD
 <table><thead><tr><th width="200">임상 상황</th><th width="230">예시 요법</th><th>비고</th></tr></thead><tbody><tr><td>성인 중증 원발성 치은구내염</td><td>acyclovir 200 ㎎ 5회/d ×5일<br>중증 초발 감염은 치유 반응에 따라 연장 가능(피부·점막 HSV 허가 용법)</td><td>조기 치료 고려; 탈수·섭취 불가 시 입원 평가. 아래 소아 지침 용량과 구분</td></tr><tr><td rowspan="3">재발성 구순포진 episodic therapy</td><td>valacyclovir 2 g bid ×1일<br>(성인·12세 이상 허가 용법; 정상 신기능)</td><td rowspan="3">전구 증상부터 즉시 시작; valacyclovir는 구진·수포·궤양 발생 후 시작했을 때의 유효성이 확립되지 않음. Famciclovir 단회 요법은 성인 국외 근거 기반의 허가 외 사용임. Acyclovir는 피부·점막 HSV 허가 용법을 제시함</td></tr><tr><td>famciclovir 1,500 ㎎ 1회</td></tr><tr><td>acyclovir 200 ㎎ 5회/d ×5일<br>(피부·점막 HSV 허가 용법)</td></tr><tr><td>빈번하거나 중증인 재발의 억제치료</td><td>acyclovir 400 ㎎ bid 또는 valacyclovir 500 ㎎\~1 g qd</td><td>Acyclovir 400 ㎎ bid는 정상 면역자의 피부·점막 HSV 예방 허가 용량과 일치함. Valacyclovir의 구순포진 억제는 허가 외 사용임. 재발 빈도·중증도와 환자 선호에 따라 필요성 재평가</td></tr></tbody></table>
 
 {% hint style="info" %}
-valacyclovir 2 g bid ×1일과 famciclovir 1,500 ㎎ 1회 요법은 **재발성 구순포진**의 episodic therapy이며, 원발성 헤르페스 치은구내염 용법이 아님. Famciclovir 1,500 ㎎ 1회는 팜비어의 허가 용법에 포함되지 않음.
+valacyclovir 2 g bid ×1일과 famciclovir 1,500 ㎎ 1회 요법은 **재발성 구순포진**의 episodic therapy이며, 원발성 헤르페스 치은구내염 용법이 아님. Famciclovir 1,500 ㎎ 1회는 [팜비어](https://www.health.kr/drug/A11AOOOOO8275)의 허가 용법에 포함되지 않음.
 {% endhint %}
 
 * 소아 원발성 치은구내염 : 정상 면역자는 대개 수분·진통 치료만으로 호전. 증상 발생 72시간 이내이며 심한 통증 또는 탈수가 있으면 경구 acyclovir 10 ㎎/㎏/회(최대 400 ㎎/회), 1일 5회 고려; 새 병변이 더 이상 생기지 않을 때까지 치료하고 경과에 따라 기간 결정. <mark style="color:$info;">\[RCH 2025]</mark>
-  * 메노바의 소아 피부·점막 HSV 허가 용량(2세 이상 200 ㎎ 5회/d, 2세 미만 성인량의 1/2)과 다른 지침 용량으로 구분; 면역저하·섭취 불가·중증이면 소아과 협진 및 IV 치료 평가
+  * [메노바](https://www.health.kr/drug/A11ABBBBB1184)의 소아 피부·점막 HSV 허가 용량(2세 이상 200 ㎎ 5회/d, 2세 미만 성인량의 1/2)과 다른 지침 용량으로 구분; 면역저하·섭취 불가·중증이면 소아과 협진 및 IV 치료 평가
 
 {% hint style="info" %}
 아래 생식기 헤르페스 기본 요법은 **신기능이 정상인 정상 면역 성인**의 지침 용량임. 첫 임상 발현·억제치료는 국내 성매개감염 진료지침 2023과 CDC 2021이 일치하며, 재발 단기치료에는 CDC의 추가 선택 요법을 함께 제시함. 소아·HIV 감염자·기타 면역저하자·신장애 환자에게 동일 요법을 일률적으로 적용하지 않음.
@@ -291,7 +291,7 @@ valacyclovir 2 g bid ×1일과 famciclovir 1,500 ㎎ 1회 요법은 **재발성 
 * 발병 5일 이내에 내원했거나 계속 새 병변이 생기면 특히 적극적으로 치료
 * 10일 후에도 치유가 불완전하면 치료 기간 연장 가능
 
-<table><thead><tr><th width="170">성분명 [상품명]</th><th>CDC 2021 권장 요법</th></tr></thead><tbody><tr><td>acyclovir <mark style="color:blue;">[메노바]</mark></td><td>400 ㎎ tid ×7\~10일<br>200 ㎎ 5회/d ×7\~10일도 효과적이나 잦은 복용으로 비선호</td></tr><tr><td>famciclovir <mark style="color:blue;">[팜비어]</mark></td><td>250 ㎎ tid ×7\~10일</td></tr><tr><td>valaciclovir <mark style="color:blue;">[발트렉스]</mark></td><td>1 g bid ×7\~10일</td></tr></tbody></table>
+<table><thead><tr><th width="170">성분명 [상품명]</th><th>CDC 2021 권장 요법</th></tr></thead><tbody><tr><td>acyclovir <mark style="color:blue;">[메노바]</mark></td><td>400 ㎎ tid ×7\~10일<br>200 ㎎ 5회/d ×7\~10일도 효과적이나 잦은 복용으로 비선호</td></tr><tr><td>famciclovir <mark style="color:blue;">[팜비어]</mark></td><td>250 ㎎ tid ×7\~10일</td></tr><tr><td>valaciclovir <mark style="color:blue;">[</mark>[<mark style="color:blue;">발트렉스</mark>](https://www.health.kr/drug/A11ACCCCC0036)<mark style="color:blue;">]</mark></td><td>1 g bid ×7\~10일</td></tr></tbody></table>
 
 ### <mark style="color:orange;">생식기 헤르페스 - 재발성 HSV-2 episodic therapy</mark>
 
@@ -425,6 +425,8 @@ Amenamevir는 일본에서 2017년 대상포진, 2023년 재발성 단순포진�
 > ※ 전구 증상(따끔거림·가려움) 인지 즉시 복용해야 효과적
 > ※ 성인 CrCl ≥50 ㎖/min 기준; 신장애에서는 위 감량표 적용, 1일 요법을 반복 연장하지 않음
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">발트렉스정 500 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0036)
 
 > **처방례 2. 첫 임상 발현 생식기 헤르페스**
 >
@@ -433,6 +435,8 @@ Amenamevir는 일본에서 2017년 대상포진, 2023년 재발성 단순포진�
 > ※ 1회 1정, 1일 3회 복용
 > ※ 검사 결과를 기다리지 않고 임상 의심 시 즉시 시작
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">팜비어정 250 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO8275)
 >
 > _✽국내 성매개감염 진료지침 2023·CDC 2021 기준 예시. 팜비어 초발 허가 기간은 5일이므로 허가 외 기간임을 구분_
 
@@ -443,6 +447,8 @@ Amenamevir는 일본에서 2017년 대상포진, 2023년 재발성 단순포진�
 > ※ 1회 1정, 1일 2회 복용
 > ※ 전구기 또는 병변 발생 24시간 이내 자가 복용 시작이 가장 효과적
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">발트렉스정 500 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0036)
 
 > **처방례 4. 재발성 생식기 HSV-2 억제치료**
 >
@@ -451,6 +457,8 @@ Amenamevir는 일본에서 2017년 대상포진, 2023년 재발성 단순포진�
 > ※ 1회 2정, 1일 2회 복용
 > ※ 처방 지속 여부는 매년 재평가
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">메노바정 200 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1184)
 
 {% hint style="info" %}
 처방례 2의 팜비어 7일, 처방례 3의 발트렉스 3일은 진료지침에 따른 **허가 외 기간**임(각 제품의 허가 기간은 5일). 처방례 4의 acyclovir 400 ㎎ bid는 허가 용량과 일치함. 허가사항과 건강보험 인정기준은 별도로 확인함.

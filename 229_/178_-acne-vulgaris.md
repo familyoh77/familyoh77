@@ -199,7 +199,7 @@ flowchart TD
 #### <mark style="color:$primary;">세척</mark>
 
 * 청결한 피부 관리 : 중성 또는 약산성의 순한 비알칼리성 세정제로 하루 2회 이하 세안하고 세게 문지르지 않음. 여드름을 불결함의 결과로 설명하거나 과도한 세안을 권하지 않음
-* 스크럽·과도한 각질 제거는 자극을 유발하므로 피함. Salicylic acid 외용액(클리어틴)은 세정제가 아닌 치료제로 아래 약물 항목을 참조
+* 스크럽·과도한 각질 제거는 자극을 유발하므로 피함. Salicylic acid 외용액([클리어틴](https://www.health.kr/drug/2013041100003))은 세정제가 아닌 치료제로 아래 약물 항목을 참조
 * 알코올 함유 세정제는 자극·건조를 유발할 수 있어 일상적인 사용을 권하지 않음
 
 #### <mark style="color:$primary;">음식</mark>
@@ -233,7 +233,7 @@ flowchart TD
 
 {% hint style="info" %}
 **임신·수유 중 국소 치료: 임상 권고와 품목 허가를 구분**\
-국외 지침에서는 azelaic acid·BPO를 우선 대안으로 고려하며 필요 시 국소 clindamycin·erythromycin 병용을 허용함. 그러나 **크레오신티외용액은 임부·임신 가능 여성 및 수유부 금기**이므로 임신 중 사용할 수 있는 국소 항생제로 일괄 안내하지 않음. Azelaic acid도 임부에서는 유익성이 위험성을 상회할 때만 사용하고 수유 시 주의함. Salicylic acid는 필요 시 작은 부위에 단기간 사용을 고려하되 제품의 금기·상담 사항을 확인하고 넓은 부위·밀폐 도포는 피함. Clascoterone은 임부 금기. 국소 retinoid는 임신 중·임신 계획 중 사용하지 않으며, tretinoin은 수유부도 금기임. Dapsone·국소 minocycline은 임신·수유 안전성 자료와 허가사항을 확인한 후 판단함. 수유 중 허용되는 외용제라도 유방·유두나 영아가 접촉하는 부위에는 도포하지 않음.
+국외 지침에서는 azelaic acid·BPO를 우선 대안으로 고려하며 필요 시 국소 clindamycin·erythromycin 병용을 허용함. 그러나 **[크레오신티외용액](https://www.health.kr/drug/A11AKP08G0894)은 임부·임신 가능 여성 및 수유부 금기**이므로 임신 중 사용할 수 있는 국소 항생제로 일괄 안내하지 않음. Azelaic acid도 임부에서는 유익성이 위험성을 상회할 때만 사용하고 수유 시 주의함. Salicylic acid는 필요 시 작은 부위에 단기간 사용을 고려하되 제품의 금기·상담 사항을 확인하고 넓은 부위·밀폐 도포는 피함. Clascoterone은 임부 금기. 국소 retinoid는 임신 중·임신 계획 중 사용하지 않으며, tretinoin은 수유부도 금기임. Dapsone·국소 minocycline은 임신·수유 안전성 자료와 허가사항을 확인한 후 판단함. 수유 중 허용되는 외용제라도 유방·유두나 영아가 접촉하는 부위에는 도포하지 않음.
 {% endhint %}
 
 #### <mark style="color:$primary;">Retinoid</mark>
@@ -246,16 +246,16 @@ flowchart TD
   * Adapalene은 광안정성이 높고 BPO와 화학적으로 안정하여 동시 도포 또는 adapalene/BPO 고정복합제로 사용할 수 있음. 고정복합제는 1일 1회 저녁 도포
   * Trifarotene은 BPO에 의한 비활성화가 확립되지는 않았으나 병용 시 피부 자극이 증가할 수 있으므로, 함께 사용해야 하면 BPO는 아침, trifarotene은 저녁으로 나누어 도포하는 것을 고려
 * 염증성 여드름에 대하여 항생제와 병용할 때에는 BPO도 포함하여 내성 위험을 줄임
-* tretinoin : 국외 제형은 0.025\~0.1%; 허가 품목 예는 0.025% 크림 <mark style="color:blue;">\[투앤티크림]</mark>. 1일 1회 취침 전 사용을 기본으로 하고 민감하면 격일 등으로 조정; 해당 품목 허가용법은 1일 1\~2회, 증상에 따라 조절. 실제 공급 여부는 처방 시 확인
+* tretinoin : 국외 제형은 0.025\~0.1%; 허가 품목 예는 0.025% 크림 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">투앤티크림</mark>](https://www.health.kr/drug/2016072700007)<mark style="color:blue;">]</mark>. 1일 1회 취침 전 사용을 기본으로 하고 민감하면 격일 등으로 조정; 해당 품목 허가용법은 1일 1\~2회, 증상에 따라 조절. 실제 공급 여부는 처방 시 확인
   * 임부·임신 가능 여성·수유부, 습진·상처·일광화상·급성 피부염·주사, 피부 상피종 병력·가족력 등 금기 확인
   * 0.025% 크림을 2\~3일마다 야간에 1회 도포로 시작하여 점차 빈도를 늘려 (2\~4주 후) 매일 밤 세안 20\~30분 후(피부가 건조된 후) 도포; 도포 일수를 늘리지 못하는 경우에도 효과 있음\
     ✽일반 tretinoin 제형은 빛과 BPO에 의해 분해될 수 있어 BPO는 아침, tretinoin은 저녁으로 분리함. 안정성이 제형별로 다르므로 모든 retinoid에 같은 제한을 적용하지 않음
 * adapalene : tretinoin보다 일반적으로 자극이 적으며, 효과는 비교 제형·농도에 따라 다름 (비급여)
   * 디페린 단일제는 중증 여드름·이차 여드름, 손상·습진·지루피부염 부위 등에 금기; 중등증\~중증 적응증이 있는 adapalene/BPO 복합제와 구분
-  * 디페린 겔·크림은 0.1%, 12세 이상에서 1일 1회 취침 전 도포 <mark style="color:blue;">\[디페린겔]</mark>·<mark style="color:blue;">\[디페린크림]</mark>
-  * BPO 고정복합제 : adapalene 0.1%/BPO 2.5% <mark style="color:blue;">\[에피듀오겔]</mark>은 9세 이상; adapalene 0.3%/BPO 2.5% <mark style="color:blue;">\[에피듀오포르테겔]</mark>은 12세 이상 중등증\~중증 여드름; 1일 1회 저녁 도포
+  * 디페린 [겔](https://www.health.kr/drug/A11ABBBBB2172)·[크림](https://www.health.kr/drug/A11AKP08F0752)은 0.1%, 12세 이상에서 1일 1회 취침 전 도포 <mark style="color:blue;">\[디페린겔]</mark>·<mark style="color:blue;">\[디페린크림]</mark>
+  * BPO 고정복합제 : adapalene 0.1%/BPO 2.5% <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에피듀오겔</mark>](https://www.health.kr/drug/2009100800001)<mark style="color:blue;">]</mark>은 9세 이상; adapalene 0.3%/BPO 2.5% <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에피듀오포르테겔</mark>](https://www.health.kr/drug/2018022800015)<mark style="color:blue;">]</mark>은 12세 이상 중등증\~중증 여드름; 1일 1회 저녁 도포
 * tazarotene : 국외 여드름 제형으로 0.1% 크림/겔 등 사용; 국내 제품·여드름 적응증 확인 필요. 임부 금기이며 자극에 주의
-* trifarotene : 선택적 retinoic acid receptor(RAR)-γ 작용제; 0.005% 크림, 만 9세 이상 중등도 얼굴·몸통 여드름에 1일 1회 저녁 도포 <mark style="color:blue;">\[아크리프크림]</mark>
+* trifarotene : 선택적 retinoic acid receptor(RAR)-γ 작용제; 0.005% 크림, 만 9세 이상 중등도 얼굴·몸통 여드름에 1일 1회 저녁 도포 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아크리프크림</mark>](https://www.health.kr/drug/2021042800005)<mark style="color:blue;">]</mark>
 
 #### <mark style="color:$primary;">Benzoyl peroxide (BPO)</mark>
 
@@ -264,7 +264,7 @@ flowchart TD
 * 약제 농도와 치료 효과가 비례하지는 않음
 * 주의 : 눈/코/입 주위 도포는 피함. 자외선 차단을 요함(SPF ≥30의 자외선 차단제 권고)
 * 부작용 : 자극감, 건조, 홍반, 광과민; 농도가 진할수록 부작용 증가; 의복을 탈색시킬 수 있음
-* 용법 : 국외 제형 농도는 2.5\~10%이며 높은 농도가 반드시 더 효과적인 것은 아님. 허가 품목 예로 2.5% 겔 <mark style="color:blue;">\[파티마겔]</mark>은 처음 1일 1회 취침 전, 내약성에 따라 1일 2회로 증가. 자극·손상된 피부는 피하고 개별 품목의 병용·금기 문구 확인
+* 용법 : 국외 제형 농도는 2.5\~10%이며 높은 농도가 반드시 더 효과적인 것은 아님. 허가 품목 예로 2.5% 겔 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">파티마겔</mark>](https://www.health.kr/drug/v1hu9d3ad1elx)<mark style="color:blue;">]</mark>은 처음 1일 1회 취침 전, 내약성에 따라 1일 2회로 증가. 자극·손상된 피부는 피하고 개별 품목의 병용·금기 문구 확인
 
 {% hint style="info" %}
 **BPO 제품과 벤젠(benzene) 이슈 (2024\~2025)**\
@@ -284,7 +284,7 @@ flowchart TD
 * erythromycin : C. acnes 내성이 많음
 * sulfacetamide : 국내 유통 여부 확인
 * minocycline 국소 foam(4%) : 미국 승인 제형. 여드름용 허가·공급이 확인되지 않아 처방례에는 포함하지 않음
-* 복합제 : clindamycin/BPO <mark style="color:blue;">\[듀악겔]</mark>은 clindamycin 1%/BPO 5%; 만 12세 이상에서 1일 1회 저녁, 여드름 부위 전체에 얇게 도포. 12주 초과 사용의 안전성·유효성은 평가되지 않았으므로 장기 유지제로 사용하지 않음. Clindamycin/tretinoin 복합제는 품목 허가·공급을 별도 확인
+* 복합제 : clindamycin/BPO <mark style="color:blue;">\[</mark>[<mark style="color:blue;">듀악겔</mark>](https://www.health.kr/drug/A11AKP08G0619)<mark style="color:blue;">]</mark>은 clindamycin 1%/BPO 5%; 만 12세 이상에서 1일 1회 저녁, 여드름 부위 전체에 얇게 도포. 12주 초과 사용의 안전성·유효성은 평가되지 않았으므로 장기 유지제로 사용하지 않음. Clindamycin/tretinoin 복합제는 품목 허가·공급을 별도 확인
 
 #### <mark style="color:$primary;">Dapsone (국소)</mark>
 
@@ -295,7 +295,7 @@ flowchart TD
 * 국소 antiandrogen(안드로겐 수용체에 직접 결합)
 * 작용 : 피지 세포의 androgen-mediated lipid 및 inflammatory cytokine 합성 억제; 전신 흡수가 제한적이어서 남녀 모두 사용 가능
 * AAD 2024의 조건부 권고 약제; 효과·내약성·비용 및 기존 치료 반응을 함께 고려
-* 12세 이상 중등도\~중증 심상성 여드름 : 1% 크림을 환부 전체에 1일 2회(아침·저녁) 얇게 도포; **1회 최대 약 1 g** <mark style="color:blue;">\[윈레비크림]</mark>
+* 12세 이상 중등도\~중증 심상성 여드름 : 1% 크림을 환부 전체에 1일 2회(아침·저녁) 얇게 도포; **1회 최대 약 1 g** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">윈레비크림</mark>](https://www.health.kr/drug/2025102400012)<mark style="color:blue;">]</mark>
 * **임부 금기**; 상처·습진·화상 부위 및 점막에 사용하지 않음. 수유 중 안전성 자료가 없어 개별 판단
 * 보관 : 조제 전 차광밀폐용기, 냉장(2\~8℃). 조제 후 25℃ 이하, 얼리지 않음. **조제 후 180일 또는 최초 개봉 후 1개월 중 먼저 도래하는 날짜에 폐기**
 * 부작용·주의 : 홍반, 건조, 박피, 작열감 등 국소 자극. 광범위한 부위, 손상된 피부 또는 밀폐 상태에서의 사용은 전신 흡수를 증가시킬 수 있으며, HPA axis suppression 및 혈청 K 상승 가능성에 유의함. 국소·흡입 스테로이드 등 HPA축 억제 약물 병용에도 주의
@@ -316,7 +316,7 @@ flowchart TD
 * 효과 : 면포·염증성 병변 개선; AAD 2024 조건부 권고
 * 의미 있는 호전까지 4주 이상이 소요되며 호전 후 수개월간 추가 적용을 권고함
 * 부작용 : 작열감, 홍반, 건조, 박피; 드물게 저색소증
-* 용법 : 20% 크림 <mark style="color:blue;">\[아젤리아크림]</mark>을 원칙적으로 1일 2회 아침·저녁 도포. 심한 자극 시 1일 1회로 줄이거나 일시 중단; 12세 미만의 안전성·유효성은 미확립. 개봉 후 6개월 이내 사용
+* 용법 : 20% 크림 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아젤리아크림</mark>](https://www.health.kr/drug/A11AKP08G1057)<mark style="color:blue;">]</mark>을 원칙적으로 1일 2회 아침·저녁 도포. 심한 자극 시 1일 1회로 줄이거나 일시 중단; 12세 미만의 안전성·유효성은 미확립. 개봉 후 6개월 이내 사용
 
 ### <mark style="color:orange;">경구 약물 치료</mark>
 
@@ -332,7 +332,7 @@ flowchart TD
 * 투여 기간 : 원칙적으로 약 12주(3개월) 이내로 제한하고 12주에 평가함. 완전히 호전되면 중단하고 비항생제 국소 유지요법으로 전환. EuroGuiDerm 2025 개정 지침은 3개월 초과 사용을 예외로 제한함. NICE의 최대 12주 추가 권고는 부분 호전이 지속되고 연장이 필요한 경우에 선택적으로 적용하며, 반복 연장으로 isotretinoin·적절한 여성의 호르몬 치료·전문 진료를 지연하지 않음. 6개월 초과는 더욱 예외적으로 제한하며 최소 3개월마다 재평가함. <mark style="color:$info;">[EuroGuiDerm 2025](https://doi.org/10.1111/jdv.70331); [NICE NG198](https://www.nice.org.uk/guidance/ng198/chapter/recommendations)</mark>
 * 정해진 비율로 tapering하지 않으며, 호전 후 국소 항생제를 유지요법으로 사용하지 않음
 * tetracycline계 부작용 : 위장 장애(오심, 구토, 설사, 식도염), 칸디다 감염 등 균교대증, 광과민(특히 doxycycline), 치아 착색. Doxycycline은 충분한 물과 복용하고 30분 이상 눕지 않으며, 위장장애가 있으면 음식과 함께 복용할 수 있으나 철분·칼슘·마그네슘·제산제와는 시간차를 둠
-* 임신 중·임신 계획 중·수유 중에는 tetracycline계를 피함. doxycycline 경구제와 미노씬은 **12세 미만 금기**; 일반 tetracycline의 8세 기준을 이들 제품에 적용하지 않음. Isotretinoin 등 전신 retinoid와 병용 금기
+* 임신 중·임신 계획 중·수유 중에는 tetracycline계를 피함. doxycycline 경구제와 [미노씬](https://www.health.kr/drug/A11AOOOOO7422)은 **12세 미만 금기**; 일반 tetracycline의 8세 기준을 이들 제품에 적용하지 않음. Isotretinoin 등 전신 retinoid와 병용 금기
 * Azithromycin은 내성 우려와 불확실한 유효성 때문에 여드름의 통상적인 대체 항생제로 선택하지 않음. EMA는 2025년 중등도 여드름 적응증 삭제를 권고하였고, EuroGuiDerm 개정 지침도 이를 반영함. Tetracycline 사용이 불가능하면 비항생제 치료·적절한 여성의 호르몬 치료 또는 전문 진료를 우선 검토하고, 다른 경구 항생제는 임신 여부·허가사항·내성 위험에 따라 개별 판단함. <mark style="color:$info;">[EMA 2025](https://www.ema.europa.eu/en/medicines/human/referrals/azithromycin-containing-medicinal-products-systemic-use)</mark>
 * TMP-SMX는 Stevens-Johnson 증후군, 독성 표피 괴사, 급성 호흡부전 등 중증 이상반응 위험이 있어 1차 선택으로 사용하지 않음(AAD 2024). Tetracycline 사용이 불가능하거나 난치성인 경우에 한해 위험·편익을 평가하여 제한적으로 고려
 
@@ -351,8 +351,8 @@ flowchart TD
 * 대상 : 하악부 분포, 월경 전 악화 등 호르몬 연관성이 있거나 피임도 원하는 적절한 여성; 다른 치료와 병용 가능
 * 3\~6개월 치료 후 효과 평가
 * 선택 : estrogen/progestin 복합제(비급여). 여드름 개선 효과뿐 아니라 피임 필요성, 흡연, 연령, 편두통 조짐, VTE 위험, 심혈관 위험 및 환자 선호를 종합하여 선택하며 drospirenone을 일률적으로 우선하지 않음 (☞ [피임제](../227_/131_-contraception.md))
-  * <mark style="color:blue;">\[야스민]</mark> : ethinyl estradiol(EE) 30 ㎍, drospirenone 3 ㎎; 21일간 복용 → 7일간 휴약; 피임 적응증 제품으로 여드름 목적 사용 시 허가 외 여부를 구분
-  * <mark style="color:blue;">\[야즈]</mark> : EE 20 ㎍, drospirenone 3 ㎎; 24일간 연분홍색 → 4일간 흰색(위약) 복용. 여드름 적응증은 피임을 원하는, 피임제 금기가 없는 14세 이상 초경 후 여성의 중등도 여드름
+  * <mark style="color:blue;">\[</mark>[<mark style="color:blue;">야스민</mark>](https://www.health.kr/drug/A11AKP08F0334)<mark style="color:blue;">]</mark> : ethinyl estradiol(EE) 30 ㎍, drospirenone 3 ㎎; 21일간 복용 → 7일간 휴약; 피임 적응증 제품으로 여드름 목적 사용 시 허가 외 여부를 구분
+  * <mark style="color:blue;">\[</mark>[<mark style="color:blue;">야즈</mark>](https://www.health.kr/drug/A11AKP08G3788)<mark style="color:blue;">]</mark> : EE 20 ㎍, drospirenone 3 ㎎; 24일간 연분홍색 → 4일간 흰색(위약) 복용. 여드름 적응증은 피임을 원하는, 피임제 금기가 없는 14세 이상 초경 후 여성의 중등도 여드름
 * 주요 금기 : 조짐편두통, VTE 병력·혈전성향, 35세 이상 흡연, 중증/조절되지 않는 고혈압 등; 처방 전 혈압과 개인별 위험 확인
 
 #### <mark style="color:$primary;">Mineralocorticoid receptor antagonist/Antiandrogen</mark>
@@ -367,7 +367,7 @@ flowchart TD
 * 금기 : 무뇨, 급성 신부전·중증 신기능장애, 중증 간부전, 고칼륨혈증, Addison병, 칼륨보급성 약물 또는 다른 칼륨보존성이뇨제 병용 등. 이러한 경우 단순히 K/Cr를 모니터링하면서 투여하는 것으로 대체하지 않음
 * ACEI/ARB, NSAID, TMP-SMX, 칼륨 함유 소금 대용제 등은 고칼륨혈증 위험을 높임. DUR 병용금기 약물(예: 경구·주사 tacrolimus, lithium, mitotane 등)도 확인함
 * 치료 전 혈압·신기능·혈청 K와 병용약물을 평가함. 경도 신기능 저하·고칼륨혈증 위험 약물 병용 등 허용 가능한 위험군은 추적 K/Cr 검사. 국외 여드름 지침에서는 건강한 젊은 여성의 반복 K 검사의 유용성이 낮다고 보나, 허가사항은 연용 시 정기적인 전해질 검사를 명시함. 허가 외 여드름 치료에서는 이 차이와 개인 위험도를 고려하여 검사 계획을 정함(위험군: 연령 증가, 동반질환, 신기능에 영향 주는 약물)
-* spironolactone : 25\~50 ㎎ qd로 시작하여 반응·내약성에 따라 50\~100 ㎎/d(필요 시 최대 200 ㎎/d)로 점증 <mark style="color:blue;">\[알닥톤]</mark>; **여드름 허가 외**
+* spironolactone : 25\~50 ㎎ qd로 시작하여 반응·내약성에 따라 50\~100 ㎎/d(필요 시 최대 200 ㎎/d)로 점증 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">알닥톤</mark>](https://www.health.kr/drug/A11AOOOOO3515)<mark style="color:blue;">]</mark>; **여드름 허가 외**
   * 치료 전 혈압·신기능·혈청 K와 병용약물을 확인; 추적 검사는 허가 문구와 국외 여드름 지침의 차이 및 개인 위험도에 따라 계획함. 반응은 3\~6개월에 걸쳐 나타날 수 있으며 효과적인 피임을 안내
 
 #### <mark style="color:$primary;">Isotretinoin</mark>
@@ -384,7 +384,7 @@ flowchart TD
   * 임산부 복용 금지(기형 출산 위험). 임신 가능성이 있는 환자는 복용 최소 1개월 전부터 복용 중 및 종료 후 최소 1개월까지 상보적인 2가지 피임법을 시행
   * 첫 처방 전 임신검사 음성 2회(확인검사는 치료 직전), 치료 중 매월 처방 전 검사, 치료 종료 후 5주까지 임신검사·피임 상담을 확인함. 1회 처방은 최대 30일분, 처방 후 7일 이내 조제; 임신예방 프로그램 설명·동의 절차 준수
   * 복용 중 및 종료 후 최소 1개월간 헌혈 금지. 다른 사람에게 약을 나누어 주지 않음
-  * 임부·수유부 금기; 간·신장 장애, 과도한 고지질혈증 및 제품별 첨가제 알레르기 등 금기 확인. 이소티논은 콩·땅콩·대두유 알레르기도 확인
+  * 임부·수유부 금기; 간·신장 장애, 과도한 고지질혈증 및 제품별 첨가제 알레르기 등 금기 확인. [이소티논](https://www.health.kr/drug/A11AOOOOO2288)은 콩·땅콩·대두유 알레르기도 확인
   * 이소티논 허가문에는 신부전의 저용량 용법과 신장애 금기가 함께 있어, 신부전 환자에게 저용량을 일률적으로 처방하지 않고 피부과·신장 전문의와 상의
   * 병용 금지·회피 약물 : tetracycline계, Vit A. 저용량 progestin 단일 경구피임제는 피임 효과가 감소할 수 있어 병용하지 않으며 St. John’s wort도 피함; 복합 경구피임제와 구분
   * 각질 치료제 병용을 피함(건조 부작용을 증가시킴)
@@ -454,6 +454,8 @@ flowchart TD
 > 디페린 겔 0.1% 15 g/tb   세안 후 건조된 피부에 얇게  qhs
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">디페린 겔 0.1% (15 g)</mark>](https://www.health.kr/drug/A11ABBBBB2172)
+>
 > _✽자극이 있으면 주 2\~3회 또는 격일로 시작하여 점차 매일 도포로 늘림_
 
 > **처방례 2. 경증\~중등증 염증성 여드름**
@@ -461,6 +463,8 @@ flowchart TD
 > ```
 > 에피듀오 겔 0.1%/2.5% 15 g/tb   환부 전체에 얇게  qhs
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">에피듀오 겔 0.1%/2.5% (15 g)</mark>](https://www.health.kr/drug/2009100800001)
 >
 > _✽또는 clindamycin/BPO 복합제(듀악겔)로 대체 가능; 국소 clindamycin(항생제) 단독 처방은 하지 않음_
 
@@ -471,6 +475,8 @@ flowchart TD
 > 에피듀오 겔 0.1%/2.5% 15 g/tb   환부 전체에 얇게  qhs
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">에피듀오 겔 0.1%/2.5% (15 g)</mark>](https://www.health.kr/drug/2009100800001)
+>
 > _✽중증도·병변 범위 및 내약성에 따라 100 ㎎ bid를 고려할 수 있음. 12주 후 완전 호전 시 doxycycline을 중단하고 비항생제 국소제(retinoid±BPO)를 유지; 부분 호전 시 3개월 초과 사용의 필요성·지속적인 호전 여부·대안 치료를 평가한 뒤 예외적으로 연장하며, NICE 기준 추가 기간도 최대 12주 이내로 제한. Doxycycline은 충분한 물과 함께 복용하고 복용 후 30분 이상 눕지 않으며, 철분·칼슘·마그네슘·제산제와 시간차를 두고 광과민에 주의_
 
 > **처방례 4. 성인 여성의 하악부·호르몬 연관 여드름**
@@ -479,6 +485,8 @@ flowchart TD
 > 알닥톤 25 ㎎/T 1T   qd
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">알닥톤 25 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO3515)
+>
 > _✽여드름 치료는 허가 외 사용. 25\~50 ㎎/d로 시작하여 반응·내약성에 따라 50\~100 ㎎/d로 점증. 남성 여드름에는 통상 사용하지 않음. 임신 중 사용하지 않으며 임신 계획·수유 여부도 확인. 무뇨·급성 신부전·중증 신기능장애·고칼륨혈증 등 금기에 해당하면 사용하지 않음. 치료 전 K/Cr 확인 및 위험도에 따른 추적 검사. 피임이 필요하면 복합 경구피임제 병용을 고려하되 VTE 위험·흡연·편두통 조짐을 평가 후 선택_
 
 > **처방례 5. Isotretinoin - 피부과 전문 진료 권장**
@@ -486,6 +494,8 @@ flowchart TD
 > ```
 > 이소티논 연질캡슐 10 ㎎   1일 총 3C (30 ㎎), 식사와 함께 (60 ㎏ 성인 시작 예)
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">이소티논 연질캡슐 10 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO2288)
 >
 > _✽내약성과 반응에 따라 40\~60 ㎎/d로 증량. 임신 가능 환자는 복용 1개월 전부터 복용 중 및 종료 후 최소 1개월까지 상보적인 두 가지 피임법, 치료 전 음성 임신검사 2회, 매월 검사 및 종료 후 5주까지 검사·상담을 확인하며, tetracycline·Vit A 병용 및 헌혈을 금함. 허가사항에 따라 치료 전·시작 1개월 후·이후 3개월 간격 TG/LFT 검사(위험도에 따라 조정). 30일분 이내 처방·7일 이내 조제와 임신예방 프로그램 준수_
 

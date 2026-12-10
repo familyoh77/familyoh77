@@ -210,7 +210,7 @@ graph TD
   * 입원 중인 재태주수 ≥28주 미숙아 : 산모에게 수두 면역의 증거가 없는 경우
   * 입원 중인 재태주수 ＜28주 또는 출생체중 ≤1,000 g 미숙아 : 산모 면역 여부와 관계없이
 * 시기 : 가능한 한 빨리 투여함. CDC의 **미국 VariZIG** 권고는 이상적으로 96시간 이내, 늦어도 노출 후 10일 이내임
-* **국내 제제와 구분** : <mark style="color:blue;">\[녹십자수두사람면역글로불린주]</mark>의 허가사항은 감수성이 높은 면역결핍 소아·해당 신생아의 수동면역을 대상으로 하며, 72시간 이내 근육주사와 산모에게 직접 투여하지 말 것을 명시함. 따라서 임신부·성인 사용이나 72시간 이후 투여를 국내 허가 용법으로 표기하지 않으며, 사용 가능한 제제·허가범위와 전문의 판단을 확인함. <mark style="color:$info;">[CDC VariZIG 권고; 국내 제품 허가사항·GC녹십자 제품설명서]</mark>
+* **국내 제제와 구분** : <mark style="color:blue;">\[</mark>[<mark style="color:blue;">녹십자수두사람면역글로불린주</mark>](https://www.health.kr/drug/A11A1020A0259)<mark style="color:blue;">]</mark>의 허가사항은 감수성이 높은 면역결핍 소아·해당 신생아의 수동면역을 대상으로 하며, 72시간 이내 근육주사와 산모에게 직접 투여하지 말 것을 명시함. 따라서 임신부·성인 사용이나 72시간 이후 투여를 국내 허가 용법으로 표기하지 않으며, 사용 가능한 제제·허가범위와 전문의 판단을 확인함. <mark style="color:$info;">[CDC VariZIG 권고; 국내 제품 허가사항·GC녹십자 제품설명서]</mark>
 * 국내 제제 투여 전 중증 혈소판감소증, 근육주사가 금지된 혈액응고장애, IgA 결핍증, 사람면역글로불린·구성성분 과민반응 및 이미 알려진 VZV 면역 여부를 확인함. 해당 항목은 국내 허가상 금기이며, 혈전증·아나필락시스 위험도 평가
 * 국내 제제의 체중별 IU 용량표와 ㎖ 용법 문구를 함께 확인하고, 총량·분할량 해석에 의문이 있으면 제조사·투여기관에 확인함
 * 건강한 만삭아의 생후 12개월 미만 지역사회 노출만으로 VZIG를 일률적으로 투여하지 않음. 주산기 노출·입원 미숙아·면역저하 등 위 적응증을 별도로 확인
@@ -256,15 +256,15 @@ graph TD
 
 * 외용제 : calamine/zinc oxide 필요시 또는 1일 수회 도포(눈·구강 등 점막에는 도포하지 않음) <mark style="color:blue;">[칼라민](../%EB%B9%84%EB%B3%B4%ED%97%98/)</mark>
 * 경구 H1-항히스타민제 : 야간 소양증에는 진정성 1세대 제제가 도움이 될 수 있으나 연령·체중에 맞춰 투여 (☞ [항히스타민제](../231_/212_-antihistamines.md))
-  * hydroxyzine <mark style="color:blue;">\[유시락스시럽]</mark> : 최소 유효용량을 최단 기간 사용. 졸림·항콜린성 이상반응에 주의하며, QT 연장·유의한 서맥·저칼륨/저마그네슘혈증 또는 QT 연장 약물 병용 시 금기. 급성 폐쇄각 녹내장, 포르피린증, 심혈관계 질환·급성 심장사 가족력 및 백당 함유 시럽의 관련 유전성 당 대사 이상도 금기 여부 확인
+  * hydroxyzine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">유시락스시럽</mark>](https://www.health.kr/drug/A11ABBBBB2522)<mark style="color:blue;">]</mark> : 최소 유효용량을 최단 기간 사용. 졸림·항콜린성 이상반응에 주의하며, QT 연장·유의한 서맥·저칼륨/저마그네슘혈증 또는 QT 연장 약물 병용 시 금기. 급성 폐쇄각 녹내장, 포르피린증, 심혈관계 질환·급성 심장사 가족력 및 백당 함유 시럽의 관련 유전성 당 대사 이상도 금기 여부 확인
     * 고령자에서는 권장하지 않으며 불가피한 경우 감량하고 1일 50 ㎎을 넘지 않음. 간장애·중등도 이상 신장애에서도 감량 필요
     * 유시락스시럽 허가사항에는 성인 용법만 명시되어 있어 소아 용법은 허가 외 사용임. 소아 투여 시 체중·신기능·병용약을 확인하며, EMA 안전성 기준상 체중 ≤40 ㎏에서는 최대 2 ㎎/㎏/d를 넘지 않음
-  * chlorpheniramine <mark style="color:blue;">\[페니라민]</mark> : 졸림과 항콜린성 이상반응에 주의
+  * chlorpheniramine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">페니라민</mark>](https://www.health.kr/drug/A11A0450A0085)<mark style="color:blue;">]</mark> : 졸림과 항콜린성 이상반응에 주의
 * 국소 항히스타민제나 국소 마취제는 감작 위험 때문에 일상적으로 권고하지 않음
 
 ### <mark style="color:orange;">해열·진통제</mark>
 
-* acetaminophen <mark style="color:blue;">\[타이레놀, 세토펜]</mark>
+* acetaminophen <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">, </mark>[<mark style="color:blue;">세토펜</mark>](https://www.health.kr/drug/A11A0610B0025)<mark style="color:blue;">]</mark>
   * 성인 속방형 : 500\~1,000 ㎎ q6\~8hr PRN; 일반적으로 최대 3,000 ㎎/d, 정상 성인 최대 4,000 ㎎/d를 넘지 않음. 고령·쇠약·저체중 또는 경증 간질환 등에서는 금기 여부를 먼저 확인하고 더 낮은 한도를 개별 결정하며 복합제 함량도 합산
   * 타이레놀은 심한 간장애·신장애·심장기능저하, 소화성궤양, aspirin 천식/병력, TCA·바르비탈계 약물 복용 등에서 금기; 음주 및 병용약 확인
   * 소아(소아용 액제의 용량표는 4개월 이상) : 10\~15 ㎎/㎏/dose q4\~6hr PRN, 최대 5회/d 및 75 ㎎/㎏/d(단, 성인 최대용량을 넘지 않음)
@@ -273,10 +273,10 @@ graph TD
 
 ### <mark style="color:orange;">경구 항바이러스제</mark>
 
-* **acyclovir** <mark style="color:blue;">\[메노바]</mark>
+* **acyclovir** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">메노바</mark>](https://www.health.kr/drug/A11ABBBBB1184)<mark style="color:blue;">]</mark>
   * 허가 용법 : 2세 이상 소아 수두에서 20 ㎎/㎏/dose(최대 800 ㎎/dose) qid ×5d
   * 성인 수두 참고 용법 : 800 ㎎ 1일 5회 ×7d - 허가 외 사용(acyclovir의 수두 허가는 2세 이상 소아)이며 급여 인정 여부 확인
-* **valaciclovir** <mark style="color:blue;">\[발트렉스]</mark>
+* **valaciclovir** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">발트렉스</mark>](https://www.health.kr/drug/A11ACCCCC0036)<mark style="color:blue;">]</mark>
   * 허가 용법 : 면역기능이 정상인 2세 이상 18세 미만 소아 수두에서 20 ㎎/㎏/dose(최대 1 g/dose) tid ×5d
   * 성인 수두 1 g tid ×5\~7d는 허가 외 사용이므로 근거·허가·급여를 확인하고 환자에게 설명
 * **famciclovir** : 수두 적응증이 없고(대상포진·생식기포진에 한정) 근거가 제한적이므로 일상적인 수두 치료 선택지로 권고하지 않음
@@ -320,6 +320,8 @@ graph TD
 > 칼라민 로션 30 ㎖  병변에 필요시 1일 수회 도포 (비보험)
 > ※ 눈·구강 등 점막에는 도포하지 않음
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">메노바 200 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1184) · [<mark style="color:blue;">세토펜 현탁액 32 ㎎/㎖</mark>](https://www.health.kr/drug/A11A0610B0025) · [<mark style="color:blue;">유시락스시럽 2 ㎎/㎖</mark>](https://www.health.kr/drug/A11ABBBBB2522)
 
 > **처방례 2.** 정상 면역 성인 비합병 수두(신기능 정상) - valaciclovir 허가 외 사용
 >
@@ -334,6 +336,8 @@ graph TD
 > 페니라민 2 ㎎/T  2T hs PRN ×3d
 > ※ 졸림·항콜린성 이상반응에 주의
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">발트렉스 500 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0036) · [<mark style="color:blue;">타이레놀 500 ㎎</mark>](https://www.health.kr/drug/2021082400002) · [<mark style="color:blue;">페니라민 2 ㎎</mark>](https://www.health.kr/drug/A11A0450A0085)
 >
 > _✽성인 수두에서 valaciclovir 1 g tid는 허가 외 사용이다(허가는 정상 면역 2세 이상 18세 미만 소아 수두로 한정). 발진 후 24시간 이내 시작할 때 효과가 가장 크며, 처방 전 환자에게 허가 외 사용임을 설명하고 급여 인정 여부를 확인한다._
 

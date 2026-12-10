@@ -155,11 +155,11 @@ graph TD
 * 필요시 의료진이 농도·방법을 정한 1% acetic acid 또는 Burow solution을 선택적으로 사용할 수 있으나, 손발톱주위염 자체에 대한 비교시험 근거는 제한적임. 여러 소독제·침수법을 중복하지 않으며, 자극·침연이 생기면 중단
 * 침수 후 충분히 건조하고 자극과 손발톱 조작을 피함
 * 호전이 불충분하면 국소 항생제 추가
-  * mupirocin 2% 연고 : 얇게 bid\~tid, 단기간 사용 <mark style="color:blue;">\[에스로반]</mark>
+  * mupirocin 2% 연고 : 얇게 bid\~tid, 단기간 사용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에스로반</mark>](https://www.health.kr/drug/A11A2190A0223)<mark style="color:blue;">]</mark>
     * 허가 용법은 1일 2\~3회, 10일간 도포임. 임상적으로 필요한 최소기간만 사용하고, 3\~5일간 사용해도 호전되지 않으면 재평가함
     * **에스로반은 신질환, 무피로신 또는 polyethylene glycol 기제 과민증 환자에게 금기**임. 손상된 피부에 광범위·장기간 바르지 않으며 다른 연고와 임의로 혼합하지 않음
   * 녹색 변색·조갑박리가 있으면 아래 녹색조갑증후군 치료 원칙을 따름
-* 비농양성 급성 병변에서 국소 항생제와 단기 국소 스테로이드 병용이 증상 소실을 앞당겼다는 제한적 근거가 있음. 다만 **일부 국소 스테로이드는 감염성 피부질환에 금기**이므로 자동으로 병용하지 않으며, 감염 여부·치료 상태와 선택 품목의 허가사항을 확인함; 더마톱을 급성 세균성 병변에 그대로 적용하지 않음
+* 비농양성 급성 병변에서 국소 항생제와 단기 국소 스테로이드 병용이 증상 소실을 앞당겼다는 제한적 근거가 있음. 다만 **일부 국소 스테로이드는 감염성 피부질환에 금기**이므로 자동으로 병용하지 않으며, 감염 여부·치료 상태와 선택 품목의 허가사항을 확인함; [더마톱](https://www.health.kr/drug/A11A0740A0337)을 급성 세균성 병변에 그대로 적용하지 않음
 * 통증에는 acetaminophen 또는 NSAID를 사용하며, 통증이 심하거나 증가하면 진통제 강화보다 농양·felon·굴곡건초염 등 심부감염을 우선 재평가
 
 #### <mark style="color:$primary;">녹색조갑증후군(green nail syndrome)</mark>
@@ -191,12 +191,12 @@ graph TD
 
 **구강 상재균 노출이 없는 경우**
 
-* cephalexin : 500 ㎎ qid ×5\~7d <mark style="color:blue;">\[팔렉신]</mark>
+* cephalexin : 500 ㎎ qid ×5\~7d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">팔렉신</mark>](https://www.health.kr/drug/A11A0570A0301)<mark style="color:blue;">]</mark>
   * 위 분할용법은 피부·연조직감염 지침의 성인 용법임. 팔렉신 허가 용법은 성인 1일 1\~4 g, 보통 500 ㎎씩 1일 2\~3회이며 중증도에 따라 증량함. 임상 중증도·신기능에 맞춰 투여 간격을 정함 <mark style="color:$info;">[IDSA 2014; cephalexin 허가사항]</mark>
 
 **손톱 물어뜯기·손가락 빨기 등 구강 상재균 노출이 있는 경우**
 
-* amoxicillin/clavulanate : 500/125 ㎎ tid ×5\~7d <mark style="color:blue;">\[오구멘틴정 625 ㎎]</mark>
+* amoxicillin/clavulanate : 500/125 ㎎ tid ×5\~7d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오구멘틴정 625 ㎎</mark>](https://www.health.kr/drug/A11A1130A0289)<mark style="color:blue;">]</mark>
   * 식사 초기에 복용. 허가 용법의 성인 기본용량은 250/125 ㎎ tid이며 중증 감염 등에서 500/125 ㎎ tid로 증량함; 위 용법은 구강균 노출 관련 감염의 지침 예시로, 중증도에 따라 선택함
   * CrCl ＜30 ㎖/min이면 감량·투여간격 조정. β-lactam 중증 과민반응 또는 이 약·페니실린에 의한 황달·간기능장애 병력이 있으면 금기사항을 확인하고 대체약을 선택함
 * clindamycin 단독은 *Eikenella*를 포괄하지 못하므로 amoxicillin/clavulanate와 동등한 1차 대체약으로 사용하지 않음
@@ -205,10 +205,10 @@ graph TD
 
 * MRSA 감염·집락화 병력, 관련 노출, 치료 실패, 지역 감수성 및 배양 결과에 따라 판단. 고름이 있다는 사실만으로 경구항생제나 MRSA 약제가 반드시 필요한 것은 아님
 
-* TMP/SMX : 160/800 ㎎(80/400 ㎎ 정 2정) bid ×5\~7d <mark style="color:blue;">\[셉트린]</mark> - 피부·연조직감염 적응증 외 사용
-* doxycycline : 100 ㎎ bid ×5\~7d <mark style="color:blue;">\[독시메디]</mark> - 해당 품목의 MRSA 피부·연조직감염 치료는 적응증 외 사용
+* TMP/SMX : 160/800 ㎎(80/400 ㎎ 정 2정) bid ×5\~7d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">셉트린</mark>](https://health.kr/drug/A11A0500A0065)<mark style="color:blue;">]</mark> - 피부·연조직감염 적응증 외 사용
+* doxycycline : 100 ㎎ bid ×5\~7d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">독시메디</mark>](https://www.health.kr/drug/2019112200002)<mark style="color:blue;">]</mark> - 해당 품목의 MRSA 피부·연조직감염 치료는 적응증 외 사용
   * 100 ㎎ bid는 MRSA 감염의 지침 용법임. 해당 품목의 일반 유지용량은 100 ㎎/d이며, 중증 감염 시 100 ㎎을 12시간마다 투여함
-* clindamycin : 300\~450 ㎎(150 ㎎ 캡슐 2\~3개) qid(6시간마다) ×5\~7d <mark style="color:blue;">\[훌그램]</mark> - 지역 내 감수성 자료와 *C. difficile* 감염 위험 확인; 허가 적응증이 다른 항균제로 치료가 적절하지 않은 중증 감염으로 제한되어 있으며, 경미한 병변의 통상 대체약으로 사용하지 않음
+* clindamycin : 300\~450 ㎎(150 ㎎ 캡슐 2\~3개) qid(6시간마다) ×5\~7d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">훌그램</mark>](https://health.kr/drug/A11A1270A0184)<mark style="color:blue;">]</mark> - 지역 내 감수성 자료와 *C. difficile* 감염 위험 확인; 허가 적응증이 다른 항균제로 치료가 적절하지 않은 중증 감염으로 제한되어 있으며, 경미한 병변의 통상 대체약으로 사용하지 않음
   * erythromycin 내성·clindamycin 감수성 균주는 유도성 clindamycin 내성(D-test)을 확인하고 양성이면 사용하지 않음
 * TMP/SMX와 doxycycline은 연쇄알균에 대한 활성이 불확실하므로 비농성 연조직염이 동반되면 cephalexin 등 β-lactam 병용을 고려
 
@@ -225,7 +225,7 @@ graph TD
 * 손 씻기 후 보습제를 바르고, 습한 작업 시 면장갑 위에 방수장갑을 착용
 * 성인의 자극성 만성 병변에 부위·중증도에 맞는 국소 스테로이드 연고를 얇게 qd\~bid로 단기간 사용하고 2\~4주 내 반응을 재평가; 호전 시 감량·중단하며, 급성 감염이 동반되면 먼저 해당 감염을 평가·치료
   * prednicarbate 0.25% <mark style="color:blue;">\[더마톱 연고]</mark> - 성인 4주 이상(소아 3주 이상) 연속 투여하지 않음; 1세 이하 영아 금기
-* 국소 스테로이드에 반응하지 않거나 반복 재발하면 진단·자극 노출 및 이차감염을 재평가한 뒤 성인에서 tacrolimus 0.1% 연고 bid ×3주를 2차 선택으로 제한적으로 고려(적응증 외 사용). 단일 손발톱의 지속성·비전형적 병변은 약제를 바꾸기 전에 종양·retronychia 등 국소 원인 평가를 우선 <mark style="color:blue;">\[프로토픽]</mark>
+* 국소 스테로이드에 반응하지 않거나 반복 재발하면 진단·자극 노출 및 이차감염을 재평가한 뒤 성인에서 tacrolimus 0.1% 연고 bid ×3주를 2차 선택으로 제한적으로 고려(적응증 외 사용). 단일 손발톱의 지속성·비전형적 병변은 약제를 바꾸기 전에 종양·retronychia 등 국소 원인 평가를 우선 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">프로토픽</mark>](https://www.health.kr/drug/A11AJJJJJ0725)<mark style="color:blue;">]</mark>
   * 적용 부위 감염을 먼저 조절하고, 면역저하 환자는 전문과와 상의함. 밀봉요법·불필요한 자외선 노출과 장기간 연속 사용을 피함; 일시적 화끈거림이 생길 수 있음. 아토피피부염의 허가 유지요법을 만성 손발톱주위염에 그대로 적용하지 않음
   * 45명 대상 무작위 비맹검 비교연구에서 tacrolimus 0.1% 연고가 betamethasone 17-valerate 0.1%보다 높은 호전율을 보였으나, 소규모 단일 연구라는 한계가 있음 <mark style="color:$info;">[Br J Dermatol 2009]</mark>
 * 일반적인 자극성 만성 손발톱주위염에서는 clobetasol 0.05%, diflucortolone valerate 0.3% 같은 고역가\~초고역가 제제를 routine 1차 치료로 사용하지 않음
@@ -267,6 +267,8 @@ graph TD
 > 부루펜 200 ㎎/T　통증 시 1회 2T, 1일 최대 3회, 단기간
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">에스로반 연고 2% (10 g)</mark>](https://www.health.kr/drug/A11A2190A0223) · [<mark style="color:blue;">부루펜 200 ㎎</mark>](https://www.health.kr/drug/A11A0500A0097)
+>
 > _✽신질환·임신·수유·기제 과민증이 없는 성인 예시. 에스로반 허가 용법은 10일이며 3\~5일 무반응 시 재평가. 온수 침수 10\~15분씩 하루 3\~4회, 2\~3일간 시행 후 충분히 건조. 48\~72시간 내 호전 없으면 재진. Ibuprofen은 소화성 궤양 또는 그 병력, 아스피린 천식 또는 그 병력, 중증 신장애 및 NSAID 과민반응 등 금기를 확인하고, 탈수·항응고제 복용을 평가함. 임신 20주 이후에는 피하며, 부적합하면 acetaminophen 대체를 고려함._
 
 > **처방례 2. 손톱 물어뜯기 후 주변 연조직염이 동반된 경우**
@@ -275,6 +277,8 @@ graph TD
 > 오구멘틴정 625 ㎎/T　1회 1T, tid(8시간마다), 식사 초기　×5~7d
 > 부루펜 200 ㎎/T　통증 시 1회 2T, 1일 최대 3회, 단기간
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">오구멘틴정 625 ㎎</mark>](https://www.health.kr/drug/A11A1130A0289) · [<mark style="color:blue;">부루펜 200 ㎎</mark>](https://www.health.kr/drug/A11A0500A0097)
 >
 > _✽신기능 정상 성인의 지침 용법 예시. 허가 용법의 기본용량과 증량 조건은 본문 참조. 농양이 있으면 배농이 우선임. 손톱을 물어뜯었다는 사실만으로 경구항생제를 투여하지 않으며, 주변 연조직염·전신 증상·고위험군 여부를 확인함. NSAID 주의사항은 처방례 1 참조._
 
@@ -291,6 +295,8 @@ graph TD
 > ```
 > 더마톱 연고 0.25%　손발톱주름에 얇게 qd~bid, 2~4주 내 재평가
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">더마톱 연고 0.25%</mark>](https://www.health.kr/drug/A11A0740A0337)
 >
 > _✽성인 자극성 만성 병변의 예시. 자극 회피·보습·방수장갑 착용을 함께 지도함. 더마톱은 4주 이상 연속 사용하지 않으며, 호전이 불충분하면 진단·노출·이차감염을 재평가함. Candida 배양 양성만으로 항진균제를 병용하지 않음. 단일 손발톱의 지속성·비전형적 병변에서는 종양·국소 원인 평가를 우선함._
 

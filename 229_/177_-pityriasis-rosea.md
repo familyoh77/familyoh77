@@ -129,7 +129,7 @@ flowchart TD
 * 보습제 : 목욕 후와 건조하거나 가려운 부위에 수시로 도포
 * 국소 스테로이드 : 가려움·염증 완화 목적으로 병변 부위·연령에 맞는 역가를 선택하고, 보통 1\~2주 이내 사용. 증상이 좋아지면 조기에 중단하며 바르는 횟수는 제품별 허가사항을 따름 (☞ p.1139)
   * clobetasone butyrate 0.05% 크림 : 체간·사지에 얇게 1일 1\~2회 사용하는 예. 중간 역가(moderately potent)의 예이며, 품목의 허가·공급 상태를 확인하여 선택
-  * mometasone furoate 0.1% 크림 <mark style="color:blue;">\[모리코트]</mark> : 1일 1회 얇게 도포. 역가 분류는 체계·제형에 따라 다름(미국 분류상 중간 역가, 영국 4단계 분류상 potent)이므로 clobetasone과 같은 강도로 단정하지 않음. 성인의 체간·사지에서 필요시 단기간 사용하며, 2세 이하 금기; 밀봉붕대법을 피함
+  * mometasone furoate 0.1% 크림 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모리코트</mark>](https://health.kr/drug/A11AOOOOO0860)<mark style="color:blue;">]</mark> : 1일 1회 얇게 도포. 역가 분류는 체계·제형에 따라 다름(미국 분류상 중간 역가, 영국 4단계 분류상 potent)이므로 clobetasone과 같은 강도로 단정하지 않음. 성인의 체간·사지에서 필요시 단기간 사용하며, 2세 이하 금기; 밀봉붕대법을 피함
   * 얼굴·목·액와·서혜부 등 피부가 얇거나 접히는 부위에는 hydrocortisone 1% 등 저역가 제제를 우선 선택하고 단기간 사용; 위 제제를 일률적으로 적용하지 않음
 
 * 체부백선·매독 등 감염성 발진이 의심되면 감별 없이 스테로이드를 먼저 도포하지 않음. 임부·소아에서는 낮은 역가·최소량·짧은 기간을 우선하며, 광범위 도포를 피함
@@ -137,12 +137,12 @@ flowchart TD
 ### <mark style="color:orange;">경구 항히스타민제</mark>
 
 * 낮 시간에는 진정과 항콜린성 부작용이 적은 2세대 항히스타민제를 우선 고려 (☞ p.1144)
-  * cetirizine 10 ㎎ qd(지르텍정 허가 용법은 취침 전 복용) <mark style="color:blue;">\[지르텍]</mark>
-  * levocetirizine 5 ㎎ qd <mark style="color:blue;">\[씨잘]</mark> - 장미색잔비늘증의 가려움에는 허가 외 사용
+  * cetirizine 10 ㎎ qd([지르텍정](https://www.health.kr/drug/A11ABBBBB2527) 허가 용법은 취침 전 복용) <mark style="color:blue;">\[지르텍]</mark>
+  * levocetirizine 5 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">씨잘</mark>](https://www.health.kr/drug/A11AOOOOO3892)<mark style="color:blue;">]</mark> - 장미색잔비늘증의 가려움에는 허가 외 사용
     * 씨잘정의 습진·피부염 허가는 “가려움증을 동반한 피부염 및 습진(하이드로코티손 외용제와 병용)”임. 이를 장미색잔비늘증의 적응증이나 다른 국소 steroid와의 동일한 허가 조건으로 확대하지 않음. 지르텍정은 별도로 피부가려움증에 국내 허가가 있음 <mark style="color:$info;">[지르텍정·씨잘정 허가사항]</mark>
 * 야간 가려움에는 진정성 1세대 항히스타민제를 제한적으로 고려
-  * hydroxyzine 10\~20 ㎎ hs <mark style="color:blue;">\[아디팜]</mark> : 야간 증상에 대한 저용량 사용 예시; 피부과 허가 용법은 1일 30\~60 ㎎을 2\~3회 분할하며 연령·증상에 따라 증감
-  * chlorpheniramine 2\~4 ㎎ hs <mark style="color:blue;">\[페니라민]</mark> : 야간 증상에 대한 저용량 사용 예시; 성인 허가 용법은 1회 2\~6 ㎎, 1일 2\~4회, 최대 24 ㎎/d
+  * hydroxyzine 10\~20 ㎎ hs <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아디팜</mark>](https://www.health.kr/drug/A11AFFFFF0070)<mark style="color:blue;">]</mark> : 야간 증상에 대한 저용량 사용 예시; 피부과 허가 용법은 1일 30\~60 ㎎을 2\~3회 분할하며 연령·증상에 따라 증감
+  * chlorpheniramine 2\~4 ㎎ hs <mark style="color:blue;">\[</mark>[<mark style="color:blue;">페니라민</mark>](https://www.health.kr/drug/A11A0450A0085)<mark style="color:blue;">]</mark> : 야간 증상에 대한 저용량 사용 예시; 성인 허가 용법은 1회 2\~6 ㎎, 1일 2\~4회, 최대 24 ㎎/d
 * chlorpheniramine은 녹내장·전립선비대 등 하부요로폐색성 질환 및 미숙아·신생아에 금기임
 * 1세대 항히스타민제는 졸음·인지저하·구강건조·변비·요폐·낙상 위험이 있으므로 고령자에서는 가급적 피하고, 복용 후 운전·위험 작업과 음주를 금함
   * hydroxyzine은 임부·임신 가능 여성·수유부, QT 연장 또는 관련 위험요인(심혈관질환·급성 심장사 가족력·유의한 서맥·저칼륨혈증·저마그네슘혈증 등)이 있는 환자, QT 연장 약물 병용 시 금기. 급성 폐쇄각녹내장·포르피린증도 금기이며, 간장애·신장애에서는 감량이 필요함; 최저 유효 용량을 최단기간 사용. **성인 최대 100 ㎎/d**이며 고령자에게 권장하지 않음. 불가피하면 성인 권장량의 절반으로 시작하고 **고령자 최대 50 ㎎/d**로 제한함
@@ -155,7 +155,7 @@ flowchart TD
 
 * 대부분의 환자에게 일률적으로 권고하지 않음
 * 광범위한 병변, 심한 가려움 또는 전신 증상으로 불편이 큰 환자에서 제한적으로 고려; 특히 발병 초기에는 발진 호전을 기대할 수 있으나 최적 시작 시점과 용량은 확립되지 않음. 고열·전신상태 불량·지속적인 전신 증상은 다른 질환을 먼저 감별함
-  * acyclovir 800 ㎎ PO 1일 5회 ×7일(취침시간 제외 약 4시간 간격; 연구에 사용된 요법 중 하나). 200 ㎎/T 제형은 1회 4T <mark style="color:blue;">\[대화아시클로버]</mark>; 장미색 잔비늘증 치료는 허가 외 사용임
+  * acyclovir 800 ㎎ PO 1일 5회 ×7일(취침시간 제외 약 4시간 간격; 연구에 사용된 요법 중 하나). 200 ㎎/T 제형은 1회 4T <mark style="color:blue;">\[</mark>[<mark style="color:blue;">대화아시클로버</mark>](https://www.health.kr/drug/2013070100030)<mark style="color:blue;">]</mark>; 장미색 잔비늘증 치료는 허가 외 사용임
 * 2019년 Cochrane review에서 의사 평가상 발진 호전에는 중등도 근거가 있었으나 가려움 개선 효과는 불확실하였음 <mark style="color:$info;">[Cochrane 2019](https://www.cochrane.org/evidence/CD005068_treatments-pityriasis-rosea)</mark>. 2024년 네트워크 메타분석에서도 발진 호전 효과가 관찰되었지만 연구 규모·비교군·용량의 차이와 간접 비교의 한계가 있어 일률적 투여로 확대하지 않음 <mark style="color:$info;">[J Clin Med 2024](https://doi.org/10.3390/jcm13226666)</mark>
 * 투여 전 신기능·탈수·신독성 약물 병용 여부를 확인하고, 신기능 저하 시 용량·투여간격을 조정함; 탈수를 피하도록 수분 섭취를 안내(심부전·신부전으로 수분 제한 중이면 개별화)
   * 위 800 ㎎ 요법을 선택한 경우, 대상포진 허가 용법의 신장애 조정 원칙을 참고하면 CrCl 10\~25 ㎖/min은 800 ㎎ q8h, CrCl ＜10 ㎖/min은 800 ㎎ q12h임. 이는 장미색잔비늘증에서 검증된 별도 용량표가 아니며, 급성 신손상·투석 환자에서는 전문의·약사와 개별 조정함
@@ -186,6 +186,8 @@ flowchart TD
 > 지르텍정 10 ㎎/T  1T 취침 전 qd, 필요시 최대 7일
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">모리코트 크림 0.1% (10 g)</mark>](https://health.kr/drug/A11AOOOOO0860) · [<mark style="color:blue;">지르텍정 10 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB2527)
+>
 > _✽신기능이 정상인 성인 예시임. Cetirizine도 졸음을 유발할 수 있으므로 첫 복용 후 개인 반응을 확인함. 국소 스테로이드는 얼굴·액와·서혜부는 피하고 체간·사지 병변에 한정._
 
 > **처방례 2. 야간 가려움이 심한 경우**
@@ -194,6 +196,8 @@ flowchart TD
 > 모리코트 크림 0.1%, 10 g/tube  체간·사지 병변에 얇게 qd, 최대 7~14일
 > 아디팜정 10 ㎎/T  1~2T 취침 시, 필요시 최대 7일
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">모리코트 크림 0.1% (10 g)</mark>](https://health.kr/drug/A11AOOOOO0860) · [<mark style="color:blue;">아디팜정 10 ㎎</mark>](https://www.health.kr/drug/A11AFFFFF0070)
 >
 > _✽야간 가려움에 대한 저용량 사용 예시. hydroxyzine은 임부·임신 가능 여성·수유부 및 QT 연장 위험요인·관련 병용약물이 있는 경우 사용하지 않음. 졸음·운전·음주 주의; 고령자에서는 가급적 피하고 2세대 항히스타민제로 대체 고려._
 
@@ -204,6 +208,8 @@ flowchart TD
 > 모리코트 크림 0.1%, 10 g/tube  체간·사지 병변에 얇게 qd, 최대 7~14일
 > 씨잘정 5 ㎎/T  1T qd, 가려움이 있을 때 최대 7일
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">대화아시클로버정 200 ㎎</mark>](https://www.health.kr/drug/2013070100030) · [<mark style="color:blue;">모리코트 크림 0.1% (10 g)</mark>](https://health.kr/drug/A11AOOOOO0860) · [<mark style="color:blue;">씨잘정 5 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO3892)
 >
 > _✽Acyclovir의 장미색잔비늘증 치료와 씨잘정의 이 질환 가려움 완화는 각각 허가 외 사용임. Acyclovir는 발진 호전에 중등도 근거가 있으나 가려움 개선 및 최적 요법은 불확실하므로 설명 후 선택적으로 사용. 신기능이 정상인 성인 예시이며, 처방 전 신기능·탈수·병용약물·제품 함량을 확인함. 신장애 시 각 성분의 용량·투여간격을 별도로 조절하며, 씨잘정의 eGFR 기준을 acyclovir 용량표에 그대로 적용하지 않음. 임신 중에는 산부인과·피부과 상의 후 결정함._
 

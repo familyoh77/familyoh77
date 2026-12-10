@@ -156,18 +156,18 @@ graph TD
 
 ### <mark style="color:orange;">넓고 건조한 굳은살</mark>
 
-* urea 200 ㎎/g(20%) : 환부를 씻고 건조한 뒤 1일 1\~수회 바른 뒤 충분히 문지름 <mark style="color:blue;">\[한미유리아크림200㎎]</mark>
-* ammonium lactate 12%는 건조증의 보습·연화 보조제이나 티눈 핵 제거제가 아님. <mark style="color:blue;">\[타로암모늄락테이트로션12%]</mark>는 식약처상 **2026-07-01 허가 유효기간 만료**로 확인되어 현재 처방 선택지에서 제외; 보습제 또는 urea 제제를 우선 고려
+* urea 200 ㎎/g(20%) : 환부를 씻고 건조한 뒤 1일 1\~수회 바른 뒤 충분히 문지름 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">한미유리아크림200㎎</mark>](https://www.health.kr/drug/A11A2140A0132)<mark style="color:blue;">]</mark>
+* ammonium lactate 12%는 건조증의 보습·연화 보조제이나 티눈 핵 제거제가 아님. <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타로암모늄락테이트로션12%</mark>](https://health.kr/drug/A11AKP08G3642)<mark style="color:blue;">]</mark>는 식약처상 **2026-07-01 허가 유효기간 만료**로 확인되어 현재 처방 선택지에서 제외; 보습제 또는 urea 제제를 우선 고려
 * **urea 제제 주의** : 궤양·미란·상처에는 직접 도포하지 않음. 점막·성분 과민증·급성 습진 또는 염증성 피부질환, 신부전 환자의 광범위 적용은 금기; 균열·자극에 민감한 피부는 신중히 사용. 국소 corticosteroid, dithranol, 5-fluorouracil의 피부 흡수를 높일 수 있으므로 같은 부위 병용 여부를 확인함
 
 ### <mark style="color:orange;">국소 티눈</mark>
 
 * 저위험 성인 티눈에서는 40% salicylic acid plaster가 scalpel debridement보다 병변 소실·재발 지연에 유리했던 무작위시험이 있음. 당뇨병·말초신경병증·순환장애·궤양력 환자는 제외되었으며, 이 결과를 국내 50% 제품이나 고위험 발에 그대로 적용하지 않음 <mark style="color:$info;">[Farndon 2013]</mark>
-* salicylic acid 50% 경고제 <mark style="color:blue;">\[신신티눈고]</mark> : 약고를 병변 크기에 맞추어 잘라 보호 펠트의 구멍에 맞추고 약제면을 병변에 대어 고정, 2\~5일마다 교체
+* salicylic acid 50% 경고제 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">신신티눈고</mark>](https://www.health.kr/drug/A11A1090A0006)<mark style="color:blue;">]</mark> : 약고를 병변 크기에 맞추어 잘라 보호 펠트의 구멍에 맞추고 약제면을 병변에 대어 고정, 2\~5일마다 교체
   * 허가 함량의 725 ㎎은 **전체 약고 시트 25.42㎠(약고 1.45 g)에 포함된 양**임; 티눈 한 개에 붙이는 작은 조각의 투여량이 아님
   * 모든 당뇨병·혈액순환장애 환자에서 금기; 영아·유아·신부전은 사용 전 상담. 신부전 환자에게 넓은 부위·장기간 적용하지 않음
   * 수회 사용해도 개선이 없으면 중단·재평가; 교체 간격과 관계없이 통증·발적·미란 발생 시 즉시 제거
-* salicylic acid 16.7%/lactic acid 16.7%(각 167 ㎎/g) 외용액 : 1일 1회 병변에만 소량 도포 <mark style="color:blue;">\[듀오케어액]</mark>
+* salicylic acid 16.7%/lactic acid 16.7%(각 167 ㎎/g) 외용액 : 1일 1회 병변에만 소량 도포 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">듀오케어액</mark>](https://www.health.kr/drug/2020022700001)<mark style="color:blue;">]</mark>
 * **듀오케어액 금기** : 당뇨병 환자, 말초혈액순환장애 환자, 2세 미만 소아, 성분 과민증; 얼굴·간찰부위·항문생식기·눈 주위·점막 및 점·모반·털이 많은 사마귀·기타 피부병변에는 사용하지 않음.
 * **Soft corn 주의** : 제4\~5족지 사이는 간찰부위이므로 듀오케어액을 사용하지 않음. 침연·미란이 있는 연성 티눈에는 신신티눈고 등 고농도 살리실산도 피함. 건조 유지, toe spacer 및 압력 교정을 우선하고 족부백선·세균성 intertrigo·erythrasma를 평가함.
 * 신신티눈고의 상호작용 : methotrexate 독성 증가, sulfonylurea 혈당강하작용 증가, 다른 국소약물 흡수 증가 가능; 특히 넓은 면적·장기간 사용과 병용약물을 확인함
@@ -221,6 +221,8 @@ graph TD
 > 신신티눈고(salicylic acid 50% 경고제) 1포  약고를 병변 크기에 맞춰 잘라 부착, 2~5일마다 교체
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">신신티눈고 50%</mark>](https://www.health.kr/drug/A11A1090A0006)
+>
 > _✽ 보호 펠트 구멍을 병변에 맞추어 정상 피부를 보호함. 상처·감염·출혈 부위에는 사용하지 않으며, **모든 당뇨병·혈액순환장애 환자에서 금기**임. 영아·유아·신부전은 먼저 상담하며, 수회 사용해도 개선이 없으면 중단·재평가함._
 
 > **처방례 2. 국소 티눈 - Salicylic acid/lactic acid 외용액**
@@ -229,6 +231,8 @@ graph TD
 > 듀오케어액 15 ㎖/병  1일 1회, 병변에만 소량 도포
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">듀오케어액 16.7%/16.7% (15 ㎖)</mark>](https://www.health.kr/drug/2020022700001)
+>
 > _✽ 온수에 담가 완전히 말린 뒤 도포하고 각 방울을 충분히 건조시킴. 정상 피부는 petrolatum 등으로 보호하며, 심한 작열감·미란·출혈 발생 시 중단함. 당뇨병·말초혈액순환장애 환자·2세 미만 소아와 발가락 사이 Soft corn에는 사용하지 않음._
 
 > **처방례 3. 넓고 건조한 굳은살**
@@ -236,6 +240,8 @@ graph TD
 > ```
 > 한미유리아크림200㎎(urea 200 ㎎/g, 20%) 50 g/튜브  1일 1~수회 바른 뒤 충분히 문지름
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">한미유리아크림200㎎ (200 ㎎/g, 50 g)</mark>](https://www.health.kr/drug/A11A2140A0132)
 >
 > _✽ 궤양·미란·상처에는 직접 도포하지 않음. 급성 습진·염증성 피부질환과 신부전 환자의 광범위 적용은 금기이며 균열은 신중히 사용함. 압력 재분배와 신발 교정을 병행하지 않으면 재발함._
 

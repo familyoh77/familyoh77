@@ -180,7 +180,7 @@ graph TD
 
 **Permethrin 5% 크림**
 
-* 1차 선택제 <mark style="color:blue;">\[오메크린크림]</mark>(50 ㎎/g, 5%)
+* 1차 선택제 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오메크린크림</mark>](https://www.health.kr/drug/2015111700025)<mark style="color:blue;">]</mark>(50 ㎎/g, 5%)
 * 허가 용법 : 머리·얼굴을 제외한 전신에 도포 → **12\~14시간 후 세척**
   * 손발가락 사이, 손목, 겨드랑이, 외부 생식기, 엉덩이 사이 및 손발톱 주위를 빠뜨리지 않음
   * 적용 후 8시간 이내에 손을 씻었으면 손에 다시 도포
@@ -196,7 +196,7 @@ graph TD
 
 **Crotamiton 10%**
 
-* 대체제; permethrin보다 치료 실패가 흔함 <mark style="color:blue;">\[유락신연고]</mark>(100 ㎎/g, 10%)
+* 대체제; permethrin보다 치료 실패가 흔함 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">유락신연고</mark>](https://www.health.kr/drug/A11A3550A0030)<mark style="color:blue;">]</mark>(100 ㎎/g, 10%)
 * 유락신의 허가 적응증은 피부가려움이며 **옴 구제 목적은 허가 외 사용**
 * 옴 치료는 국내 지침에 따라 전신에 1일 1회, 3\~5일 도포하는 요법 등을 고려; 구체적 세척·반복 일정은 처방 시 지정
 * 가려움 허가 용법 : 잘 건조된 피부에 1일 1회 도포, 필요시 24시간 후 반복
@@ -222,7 +222,7 @@ graph TD
 **기타 제제**
 
 * benzyl benzoate 10\~25%, malathion 0.5%, spinosad 0.9% 등은 국외 치료 선택지; 허가·공급 및 적용 연령을 확인한 경우에 사용
-* ivermectin 외용제 : <mark style="color:blue;">\[수란트라크림1%]</mark>은 **1% 크림으로 성인의 구진·농포성 주사 치료제**; 옴 치료는 허가 외이며 표준 대체 처방으로 권하지 않음
+* ivermectin 외용제 : <mark style="color:blue;">\[</mark>[<mark style="color:blue;">수란트라크림1%</mark>](https://www.health.kr/drug/2016090100022)<mark style="color:blue;">]</mark>은 **1% 크림으로 성인의 구진·농포성 주사 치료제**; 옴 치료는 허가 외이며 표준 대체 처방으로 권하지 않음
 * pyrethrin/piperonyl butoxide 이증 치료제를 옴의 통상적 2차 선택제로 제시하지 않음
 * lindane : 신경독성 때문에 통상 처방에서 제외; 반복 도포 요법을 제시하지 않음
 
@@ -234,11 +234,11 @@ graph TD
 
 * 증상 완화용이며 진드기 구제 효과는 없음; 진정 효과만으로 1세대 제제가 더 효과적이라고 단정하지 않음
 * 낮 시간·고령자에서는 진정·항콜린 부담이 적은 제제를 우선 고려
-* hydroxyzine : 성인 피부과 허가 용량 30\~60 ㎎/d, 1일 2\~3회 분할 복용 <mark style="color:blue;">\[아디팜정 10㎎]</mark>; 최소 유효 용량으로 단기간 사용
+* hydroxyzine : 성인 피부과 허가 용량 30\~60 ㎎/d, 1일 2\~3회 분할 복용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아디팜정 10㎎</mark>](https://www.health.kr/drug/A11AFFFFF0070)<mark style="color:blue;">]</mark>; 최소 유효 용량으로 단기간 사용
   * 고령자는 권장되지 않으며 부득이한 경우 성인 권장 용량의 절반으로 시작(최대 50 ㎎/d)
   * 간장애는 1일 용량을 통상 용량의 2/3로 감량 권고; 신장애에서는 대사체 배설 감소를 고려하여 감량(허가사항 예: 중등증 1/2, 중증 1/4). 간·신장애가 겹치면 개별 평가
   * 금기 : QT 연장 또는 QT 연장 위험인자(심혈관계 질환·유의한 저칼륨혈증/저마그네슘혈증·유의한 서맥·급성 심장사 가족력), QT 연장 유발 약물 병용, 급성 폐쇄각 녹내장, 포르피린증
-* chlorpheniramine : **성인 1회 2\~6 ㎎, 1일 2\~4회; 최대 24 ㎎/d** <mark style="color:blue;">\[페니라민정 2㎎]</mark>; 졸음·요폐·구갈 등 주의
+* chlorpheniramine : **성인 1회 2\~6 ㎎, 1일 2\~4회; 최대 24 ㎎/d** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">페니라민정 2㎎</mark>](https://www.health.kr/drug/A11A0450A0085)<mark style="color:blue;">]</mark>; 졸음·요폐·구갈 등 주의
   * 녹내장, 전립선비대 등 하부요로폐색성 질환, 신생아·미숙아, MAO 억제제 투여 중에는 금기
 * 1세대 항히스타민제끼리 중복 처방하지 않으며 음주·운전 주의
 
@@ -297,6 +297,8 @@ graph TD
 > 국내 지침에 따라 약 1주 후 1회 반복
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">오메크린크림 5% (30 g)</mark>](https://www.health.kr/drug/2015111700025)
+>
 > _✽ 성인 1회 약 30 g(체표면적에 따라 조절); 두 번의 전신 도포에 통상 30 g 튜브 2개가 필요함. 손발가락 사이·외부 생식기·엉덩이 사이·손발톱 주위를 포함함. 허가사항은 생존 진드기·새 병변이 있으면 7\~10일 후 1회 반복하도록 하며, 위의 계획된 2회 치료는 국내 지침에 따른 요법임. 2세 미만·임부·수유부 및 성분·관련 피레트로이드/피레트린·국화과 알레르기에서는 사용하지 않음. 접촉자 동시 치료·침구 처리와 치료 완료 후 2·4주 평가를 계획함._
 
 > **처방례 2. 성인 일반 옴 - 국소 치료 실패·적용 곤란 시**
@@ -314,6 +316,8 @@ graph TD
 > 보습제, 필요시 칼라민 로션 도포
 > 필요시 아디팜정 10 ㎎ 1T tid, 단기간 사용 후 재평가
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">아디팜정 10 ㎎</mark>](https://www.health.kr/drug/A11AFFFFF0070)
 >
 > _✽ 보습과 습진성 염증 관리가 우선이며 항히스타민제는 증상·환자 상태에 따라 선택함. 아디팜정은 고령자·QT 연장 위험·관련 약물 병용에서는 피하고 간·신장애에서는 감량 여부를 확인하며 음주·운전을 제한함. 구제 완료 후 몸통·사지에 남은 국소 습진은 적절한 국소 steroid를 단기간 고려함. 가려움만으로 구제제를 임의 추가 도포하지 않음._
 
