@@ -105,7 +105,7 @@
     * 절단값은 TearLab 장비에서 확립된 값
   * 안구 표면 염색 : 각막 fluorescein punctate spot ＞5개, 결막 lissamine green spot ＞9개 또는 <mark style="background-color:red;">눈꺼풀 가장자리</mark> 염색 길이 ≥2 ㎜이면서 폭 ≥25%
   * 검사는 덜 침습적인 검사부터 시행. 검사 1가지만 음성인 경우 DED를 배제하지 않으며, 배제를 위해서는 최소 2가지 항상성 지표를 평가함(염색은 각막뿐 아니라 결막·<mark style="background-color:red;">눈꺼풀 가장자리</mark>도 함께 평가)
-* Schirmer's test : 5분 후 ≤5 ㎜ wetting → 수성 눈물 결핍 기전 시사(DED 자체의 필수 확진 검사는 아님)
+* Schirmer I 검사(점안마취 없이) : 5분 후 젖은 길이 ≤5 ㎜이면 수성 눈물 결핍 기전을 시사함(DED 자체의 필수 확진 검사는 아님)
 * MGD 평가 : meibomian gland expressibility, 눈꺼풀 가장자리 관찰
   * Meibography(마이봄샘 촬영)로 마이봄샘 위축·소실 및 구조적 손상 평가 가능
 * 임상적으로 Sjögren syndrome이 의심될 때 자가항체(우선 anti-SSA/Ro; 필요 시 ANA·ENA 등) 및 관련 검사를 시행하고 류마티스내과 협진 고려
@@ -113,6 +113,7 @@
   * Schirmer ≤5 ㎜/5분과 안구 염색은 2016 ACR/EULAR 분류기준의 일부일 뿐 단독 진단기준이 아니며, anti-SSB/La 단독 양성은 해당 분류 기준 항목이 아님
 * 갑상선기능검사는 갑상선질환을 시사하는 병력·진찰 소견이 있거나 관련 자가면역질환이 의심될 때 고려
 * 알레르기 질환과의 감별을 요함 (☞ [결막염](038_-conjunctivitis.md#allergic-conjunctivitis))
+* 각막감각저하·신경영양각막염이 의심되면 국소마취제 점안 전에 각막감각을 평가함
 * 필요 시 각막 손상 여부 검사(slit-lamp exam)
 
 **OSDI-6** ([Ocular Surface Disease Index 6](https://www.heiko-pult.de/media/files/OSDI-6-EN-2024-final-02.pdf))

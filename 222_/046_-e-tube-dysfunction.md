@@ -183,7 +183,7 @@ flowchart TD
 
 * 지난 1개월간 7개 항목에 대해 없음(1점)\~극심함(7점)으로 설문
 * 항목 : ① 귀 압박감, ② 귀 통증, ③ 귀가 막히거나 물속에 있는 느낌, ④ 감기 또는 부비동염이 있을 때 귀의 문제, ⑤ 귀에서 “딱딱” 또는 “펑” 소리, ⑥ 귀 울림, ⑦ 잘 들리지 않음
-* 총점 ≥14.5점이면 폐쇄성 ETD 가능성 높음 <mark style="color:$info;">\[Laryngoscope 2012]</mark>
+* 원 개발연구의 총점 절단점은 ≥14.5점이며, 실제 정수 합계에서는 15점 이상에 해당함. 증상 부담을 평가하는 보조 척도로 사용하며 단독으로 폐쇄성 ETD를 진단하지 않음 <mark style="color:$info;">\[Laryngoscope 2012]</mark>
 * 객관적 이관기능 검사와의 일치도는 낮아(민감도 54%, 특이도 78%) <mark style="color:$info;">\[Otolaryngol Head Neck Surg 2018]</mark> 단독 진단 도구로 쓰지 않으며, 개방성 ETD 평가에는 사용하지 않음
 
 #### <mark style="color:$primary;">증상에 따른 감별</mark>
@@ -283,7 +283,7 @@ flowchart TD
 * Tympanostomy tube : 중이 환기관 삽입; 삼출성 중이염·재발성 급성 중이염 시
 * Balloon Eustachian Tuboplasty (BET) : 이관 연골부를 풍선 카테터로 확장; 만성 폐쇄성 ETD에서 선택적으로 고려하는 치료(기관별 시행 현황 차이가 있으며 모든 환자에 대한 표준 치료로 확립된 것은 아님)
   * BET 적응증 <mark style="color:$info;">\[Otolaryngol Head Neck Surg 2019]</mark> : 18세 이상 성인에서 ① 폐쇄성 ETD 증상 ≥3개월 지속, ② 삶의 질에 영향, ③ 확인된 치료 가능한 동반 질환(비염·부비동염 등)을 적절히 치료했음에도 증상 지속, ④ 고막 후퇴·중이 음압(type C) 또는 삼출 소견(type B) 등 객관적 소견을 종합
-  * 기압 유발형은 평상시 tympanometry가 정상일 수 있음; ETDQ-7 ≥14.5점은 ETD 가능성을 높이는 증상 척도로 참고하되, 단독으로 BET 적응증을 결정하는 필수조건으로 사용하지 않음 (객관적 검사와의 일치도 낮음 - 민감도 54%, 특이도 78% <mark style="color:$info;">\[Otolaryngol Head Neck Surg 2018]</mark>)
+  * 기압 유발형은 평상시 tympanometry가 정상일 수 있음; ETDQ-7은 증상 부담을 평가하는 보조 척도이며, 원 개발연구의 절단점 ≥14.5점(실제 정수 합계 15점 이상)을 단독으로 BET 적응증을 결정하는 필수조건으로 사용하지 않음 (객관적 검사와의 일치도 낮음 - 민감도 54%, 특이도 78% <mark style="color:$info;">\[Otolaryngol Head Neck Surg 2018]</mark>)
   * BET 금기 : 개방성 ETD(확장 시 증상 악화), 내경동맥관 결손(깊이 표지 없는 기구 사용 시)
   * 2025년 Cochrane 검토에서는 비수술 치료 대비 3개월 이내 증상 개선 가능성이 있었으나 근거 확실성은 낮았고, 3개월 이후 효과와 드문 중대한 이상반응은 불확실함 <mark style="color:$info;">\[Cochrane 2025]</mark>
   * BET 한계 : 이관 연골부 자체의 dilatory dysfunction을 대상으로 하는 시술로, 아데노이드 비대·비인두 종양·점막하 종괴 등 기계적 원인에 대한 평가와 치료가 우선임
