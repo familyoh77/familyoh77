@@ -4,7 +4,7 @@
 
 * 눈꺼풀 피지선(주로 meibomian gland, 드물게 Zeis gland)의 폐쇄로 생기는 비감염성 만성 육아종성 염증(lipogranuloma)
 * 다른 이름 : meibomian cyst, 산립종
-* 발생 연령 : 모든 연령에서 발생하며 성인 30\~50세에 흔하지만 소아에서도 흔함
+* 발생 연령 : 모든 연령에서 발생하며 성인 30\~50세에 흔하며 소아에서도 흔함
 * 경과 : 작은 병변은 자연 흡수될 수 있으나 수 주\~수개월이 걸릴 수 있음; 드물게 이차 감염 또는 급성 염증이 동반될 수 있으며 재발·만성 경과를 보이기도 함
 * **콩다래끼 참고 사진/영상** ☞ [콩다래끼](https://my.clevelandclinic.org/health/diseases/17657-chalazion), [chalazion vs stye](https://www.allaboutvision.com/conditions/infections-allergies/stye/chalazion/)
 
@@ -13,13 +13,13 @@
 ### <mark style="color:orange;">병태생리</mark>
 
 * 주로 meibomian gland 폐쇄 → meibum(지질 성분) 정체와 주변 조직으로의 유출 → 국소 lipogranulomatous inflammation(눈꺼풀 부종·홍반) → 섬유화
-  * 수 주\~수개월 지속할 수 있으며 일부는 커짐
+  * 수 주\~수개월 지속될 수 있으며 일부는 커짐
 * 다래끼와 임상적으로 연속선상에 있는 경우가 있음 - 급성 감염성 병변(주로 속다래끼)이 치유되며 만성 육아종(콩다래끼)으로 전환되기도 함
 
 ### <mark style="color:orange;">위험인자</mark>
 
 * 콩다래끼·다래끼 병력, meibomian gland dysfunction(MGD), 만성 눈꺼풀염(안검염)
-  * Demodex [눈꺼풀염](039_-blepharitis.md) : 다발성·재발성 병변, 속눈썹 뿌리의 원통형 비듬(collarettes) 또는 만성 눈꺼풀염 동반 시 고려 - 성인뿐 아니라 소아에서도 재발·다발성 콩다래끼와의 연관성이 보고됨
+  * Demodex [눈꺼풀염](039_-blepharitis.md) : 다발성·재발성 병변, 속눈썹 뿌리의 원통형 비듬(collarette) 또는 만성 눈꺼풀염 동반 시 고려 - 성인뿐 아니라 소아에서도 재발·다발성 콩다래끼와의 연관성이 보고됨
 * 지루피부염, rosacea
 * 불량한 눈꺼풀 위생
 * 고지혈증, 비타민 A 결핍, 흡연, 눈꺼풀 외상 등도 연관성이 보고되었으나 일관된 인과 근거는 제한적
@@ -61,19 +61,19 @@
 * 임상 진단
   * 전형적인 콩다래끼에는 실험실·영상 검사가 필요하지 않음
   * 안와 침범·안와연조직염(☞ [안와사이막앞연조직염과의 감별](040_-hordeolum.md#preseptal-cellulitis)) 또는 비전형적인 깊은 종괴가 의심되면 영상 검사 고려
-* 진찰 : 양안 시력, 동공 반응, 안구운동·안구돌출 및 각막 상태 확인
+* 진찰 : 양안 시력, 동공 반응, 안구 운동·안구 돌출 및 각막 상태 확인
   * 눈꺼풀을 뒤집어 결막면 병변 확인, 눈꺼풀 가장자리(MGD·속눈썹 소실) 관찰, 귀앞·턱밑 림프절 촉진
   * 큰 위눈꺼풀 병변이나 소아에서는 시축 가림·유발 난시·약시 가능성을 평가하고, 필요시 안과에서 굴절검사를 시행함
 * 보존 치료 2\~4주에도 호전이 없거나 1개월 이상 지속·재발하면 진단 재평가와 안과 의뢰가 필요
   * 단, 지속 기간만으로 생검을 하지는 않음
-* 생검을 적극 고려할 상황 : 동일 위치 반복 재발, 치료 저항성 편측 눈꺼풀결막염, 고령 초발, 속눈썹 소실·황색 또는 불규칙한 비후·경계 불분명·고정된 단단한 종괴 등 비전형적 소견
+* 생검을 적극 고려할 상황 : 동일 부위 반복 재발, 치료 저항성 편측 눈꺼풀결막염, 고령 초발, 속눈썹 소실·황색 또는 불규칙한 비후·경계 불분명·고정된 단단한 종괴 등 비전형적 소견
   * 위눈꺼풀 병변에서 피지선암 빈도가 상대적으로 높음
 
 {% hint style="warning" %}
 **피지선암 의심 임상 단서** - 피지선암은 콩다래끼로 위장하는 대표적 악성 종양임. 100명 단일기관 후향 연구에서 5년 질환특이생존율은 92.0%였으나 21%에서 림프절 전이가 발생하여, 조기 진단과 림프절 촉진이 중요함 <mark style="color:$info;">\[Br J Ophthalmol 2019]</mark>. 아래 소견이 있으면 신속히 안과 의뢰하고 생검 역치를 낮게 유지\
 • 이전 병력 없이 고령에 처음 발생한 눈꺼풀 종괴\
 • 동일 부위 반복 재발 또는 적절한 치료에도 호전되지 않아 진단이 불확실하거나 계속 커지는 병변, 특히 위눈꺼풀 병변\
-• 종괴 질감이 rubbery가 아닌 딱딱하고(rock-hard) 불분명한 경계\
+• 딱딱하고(rock-hard, rubbery가 아님) 경계가 불분명한 종괴\
 • 속눈썹 소실(madarosis) 또는 눈꺼풀 가장자리 불규칙\
 • 치료에 반응하지 않는 편측 만성 눈꺼풀결막염 - 결막 상피 내 확산(pagetoid spread)이 염증처럼 보일 수 있음\
 • 국소 림프절 비대 동반
@@ -119,15 +119,15 @@ flowchart TD
     classDef emergency fill:#f8d7da,stroke:#dc3545
     classDef caution fill:#fdebd0,stroke:#e67e22
     classDef care fill:#e3f2ff,stroke:#2196f3
-classDef diagnosis fill:#fde8f0,stroke:#e91e8c
-class CH diagnosis
+    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+    classDef plain fill:#ECECFF,stroke:#9370DB
     class Start start
     class Q1,Q2,QM,Q3,Q4,Q5 decision
     class ER emergency
     class T2,BX caution
     class HD,CONS,F care
-classDef plain fill:#ECECFF,stroke:#9370DB
-class REF1,REF2 plain
+    class CH diagnosis
+    class REF1,REF2 plain
 ```
 
 > ¹⁾[_안와사이막앞연조직염_](040_-hordeolum.md#preseptal-cellulitis)_이 의심되면 당일 평가와 적절한 항생제 치료를 먼저 시행하며, 악성 의심 단서가 함께 있어도 생검 검토 때문에 감염 치료를 미루지 않음_
@@ -158,7 +158,7 @@ class REF1,REF2 plain
 
 <table data-search="false"><thead><tr><th width="356">임상 상황</th><th>치료 방향</th></tr></thead><tbody><tr><td><strong>발생 수 주 이내, 작고 시기능 영향 없음</strong></td><td>온찜질·눈꺼풀 위생 2~4주 후 재평가</td></tr><tr><td><strong>처음 진료 시 이미 약 2개월 이상 경과</strong></td><td>보존 치료 효과가 낮으므로 처음부터 안과 의뢰를 고려</td></tr><tr><td><strong>보존 치료 실패 또는 지속 병변</strong></td><td>안과 의뢰; 병변 내 triamcinolone 주사 또는 절개·소파술을 병변 특성과 환자 선호에 따라 선택</td></tr><tr><td><strong>큰 병변, 각막 압박·시력 저하·기계적 눈꺼풀처짐</strong></td><td>조기 안과 의뢰; 빠른 감압이 필요하면 절개·소파술 선호</td></tr><tr><td><strong>눈물점 인접·다발성, 진단이 명확함</strong></td><td>눈물점 손상·흉터를 고려하여 병변 내 스테로이드 주사를 선택할 수 있음</td></tr><tr><td><strong>반복·비전형·악성 의심</strong></td><td>통상의 콩다래끼 소파술이 아니라 충분한 깊이의 진단 생검과 종양 평가를 위해 신속 안과 의뢰</td></tr><tr><td><strong>재발성 + MGD·rosacea·Demodex 눈꺼풀염</strong></td><td>기저 눈꺼풀 질환을 평가·치료; 약물·IPL은 적응 환자에서 선택적으로 고려</td></tr></tbody></table>
 
-* 병변 크기별 단일 검증 절단값은 없으므로 3·5·7 ㎜ 등의 수치만으로 치료법이나 triamcinolone 농도를 결정하지 않음
+* 병변 크기별 단일 검증 절단값은 없으므로 3·5·7 ㎜ 등의 수치만으로 치료법을 결정하지 않음
 * 진단이 불명확하거나 악성 의심 소견이 있으면 크기·기간과 관계없이 신속히 안과 의뢰하고 생검을 적극 고려
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
@@ -298,6 +298,7 @@ class REF1,REF2 plain
 > * 철분·칼슘·마그네슘·아연 보충제, 제산제와는 최소 2시간 간격을 두십시오.
 > * 여드름 치료제(이소트레티노인 등 비타민 A 유도체)를 복용 중이면 반드시 미리 알리십시오. 함께 복용하면 뇌압이 올라 심한 두통·시야 이상이 생길 수 있습니다.
 > * 임신 중·수유 중이거나 만 12세 미만이면 이 약을 복용하지 마십시오. 임신 가능성이 있으면 미리 알리십시오.
+> * 신장·간 질환이나 중증근무력증이 있으면 미리 알리십시오.
 > * 처방 기간과 재평가 일정을 지키고 임의로 연장하지 마십시오. 전신 발진·호흡곤란 또는 심한 두통·시력 변화가 생기면 복용을 중단하고 즉시 진료받으십시오.
 
 > **병변 내 스테로이드 주사를 받은 후**
@@ -335,17 +336,18 @@ class REF1,REF2 plain
 
 * \[Acta Ophthalmol 2018] [Wu AY, et al. Conservative therapy for chalazia: is it really effective? Acta Ophthalmol. 2018;96(4):e503-e509.](https://doi.org/10.1111/aos.13675) - 온찜질 단독·항생제·항생제/스테로이드 병용 비교 및 오래된 병변의 반응
 * \[Case Rep Ophthalmol 2018] [Rosignoli L, et al. Development of Central Serous Chorioretinopathy following Chalazion Removal with Intralesional Triamcinolone Injection: A Case Report. Case Rep Ophthalmol. 2018;9(3):416-420.](https://pubmed.ncbi.nlm.nih.gov/30323759/) - 주사 후 CSCR 증례
-* [AAO. Blepharitis Preferred Practice Pattern. Ophthalmology. 2024;131:P50-P86.](https://www.aaojournal.org/article/S0161-6420\(24\)00008-3/fulltext) - 동반 MGD·눈꺼풀염의 선택적 전신 치료
+* [Lin A, et al. Blepharitis Preferred Practice Pattern®. Ophthalmology. 2024;131(4):P50-P86.](https://www.aaojournal.org/article/S0161-6420\(24\)00008-3/fulltext) - 동반 MGD·눈꺼풀염의 선택적 전신 치료
 * \[Br J Ophthalmol 2019] [Sa HS, et al. Prognostic factors for local recurrence, metastasis and survival for sebaceous carcinoma of the eyelid: observations in 100 patients. Br J Ophthalmol. 2019;103(7):980-984.](https://doi.org/10.1136/bjophthalmol-2018-312635) - 피지선암의 림프절 전이율과 5년 질환특이생존율
 * \[Korean J Ophthalmol 2025] [Shin HJ, et al. Management Practice for Hordeolum and Chalazion: A Survey of the Korean Society of Ophthalmic Plastic and Reconstructive Surgery (KSOPRS) Members. Korean J Ophthalmol. 2025;39(3):222-240.](https://doi.org/10.3341/kjo.2025.0024) - 국내 진료 관행 설문; 치료 효과를 검증한 비교시험과 구분
 * \[JAMA Ophthalmol 2024] [Eom Y, et al. Re-Esterified Triglyceride ω-3 Fatty Acids in Dry Eye Disease With Meibomian Gland Dysfunction: A Randomized Clinical Trial. JAMA Ophthalmol. 2024;142(7):617-624.](https://doi.org/10.1001/jamaophthalmol.2024.1482) - 국내 다기관 무작위시험; 오메가-3 보충의 효과 평가
 * \[Ophthalmic Plast Reconstr Surg 2016] [Aycinena ARP, et al. Incision and Curettage Versus Steroid Injection for the Treatment of Chalazia: A Meta-Analysis. Ophthalmic Plast Reconstr Surg. 2016;32(3):220-224.](https://doi.org/10.1097/IOP.0000000000000483) - 병변 내 주사와 절개·소파술의 성공률 비교
 * \[Eye Contact Lens 2022] [Alsoudi AF, et al. Efficacy of Care and Antibiotic Use for Chalazia and Hordeola. Eye Contact Lens. 2022;48(4):162-168.](https://doi.org/10.1097/ICL.0000000000000859) - 항생제 추가와 치료 성공률에 관한 후향 관찰연구
-* [Park JK, et al. Chalazia: A Scoping Review to Identify the Evidence Behind Treatments. Ophthalmic Plast Reconstr Surg. 2025;41(2):134-142.](https://doi.org/10.1097/IOP.0000000000002840) - 치료법별 근거 정리; 알고리듬 참고 문헌
+* \[Ophthalmic Plast Reconstr Surg 2025] [Park JK, et al. Chalazia: A Scoping Review to Identify the Evidence Behind Treatments. Ophthalmic Plast Reconstr Surg. 2025;41(2):134-142.](https://doi.org/10.1097/IOP.0000000000002840) - 치료법별 근거 정리; 알고리듬 참고 문헌
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
@@ -362,7 +364,7 @@ class REF1,REF2 plain
 #### <mark style="color:$primary;">콩다래끼와 다래끼는 어떻게 다른가요?</mark>
 
 * **콩다래끼(산립종)** : 감염 없이 기름샘이 막혀 생기는 만성 염증. 눈꺼풀 속에 **통증이 없는** 단단한 종괴로 나타나며 수 주\~수개월 지속됩니다.
-* **다래끼** : 세균 감염으로 생기는 급성 염증. 눈꺼풀 가장자리가 빨갛게 부어오르며 **통증**이 있으며, 대개 1\~2주 안에 좋아지고 저절로 터지기도 합니다.
+* **다래끼** : 세균 감염으로 생기는 급성 염증. 눈꺼풀이 빨갛게 부어오르며 **통증**이 있으며, 대개 1\~2주 안에 좋아지고 저절로 터지기도 합니다.
 * 눈꺼풀 안쪽에 생긴 다래끼가 치유된 후 콩다래끼로 전환되는 경우도 있습니다.
 
 #### <mark style="color:$primary;">어떤 증상이 생기나요?</mark>
