@@ -117,12 +117,12 @@
 * 당뇨병 위험 또는 조절 불량이 의심되면 혈당·HbA1c 평가
 * HIV 검사 : 노출 위험, 다른 임상 단서 및 환자 동의를 고려하여 시행
 * 약물 검토 (항생제, 스테로이드)
-* CBC → 호중구감소증 (악성 종양, 항암 치료)
+* CBC with differential·ANC : 항암치료, 반복 감염 또는 혈액질환 등 호중구감소증 의심 단서가 있을 때 선택적으로 확인
 * 드문 원인 : 만성 점막피부 칸디다증(Chronic Mucocutaneous Candidiasis, CMC) - STAT1 gain-of-function, AIRE/APECED, IL-17 경로 이상, CARD9 결함 등과 연관; 소아기부터 피부·구강·손발톱 칸디다증이 지속·반복되면 면역결핍 전문의 의뢰
 
-**Step 4. 균종 확인** (위 단계로 해결 안 될 때)
+**Step 4. 균종 및 감수성 확인** (치료 실패·재발성·내성 의심 시 위 평가와 병행)
 
-* 배양·감수성 검사
+* 임상 병변이 있는 부위에서 검체를 채취하여 배양·감수성 검사; 모든 선행 평가가 끝날 때까지 채취를 미루지 않음
 * 균종명만으로 경험적 고용량 fluconazole을 투여하지 않으며, 감수성 결과와 병용약물·간신기능을 바탕으로 치료 선택
 * fluconazole 불응 시 감염내과 협진하에 posaconazole 현탁액 <mark style="color:blue;">\[[녹사필](https://www.health.kr/drug/A11AKP08G0748)]</mark>(전액본인부담) 또는 voriconazole <mark style="color:blue;">\[[브이펜드](https://www.health.kr/drug/A11AOOOOO5528)]</mark>(식도 칸디다증은 허가 적응증으로 타 항진균제 실패 시 급여 인정; 구강인두 칸디다증은 허가 외로 급여 인정 대상 아님) 등을 고려&#x20;
 * 재발 억제요법 : 장기 억제요법은 통상 필요하지 않음

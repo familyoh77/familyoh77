@@ -149,7 +149,7 @@
 * 전신 감작 검사 - 음성
 * NAR은 온도·냄새 등 비특이적 자극에 주로 반응
 * 비강 알레르겐 유발검사(NAPT, Nasal Allergen Provocation Test) 양성으로 확진
-  * 비강 분비물 특이 IgE 측정은 연구 단계
+  * 비강 분비물 특이 IgE는 전문기관에서 보조적으로 활용할 수 있으나 민감도와 표준화가 제한되어 단독으로 확진·배제하지 않음
 
 ### <mark style="color:orange;">AR vs 부비동염 vs 비용종 감별</mark>
 
@@ -191,8 +191,9 @@
 
 <mark style="color:cyan;">**VAS(Visual Analogue Scale)**</mark>
 
-* 0\~10 ㎝ VAS(☞ [통증](../220_/001_-pain.md#undefined-3))를 증상 조절 평가에 활용 <mark style="color:$info;">\[ARIA 2020]</mark>
-  * ＜2 조절됨, 2 이상 5 미만 부분 조절, ≥5 조절되지 않음
+* 비염 증상으로 인한 전반적인 불편감을 0\~10 ㎝ VAS로 평가(0=전혀 불편하지 않음, 10=견디기 어려울 정도로 심함) <mark style="color:$info;">\[ARIA 2020]</mark>
+  * ARIA/MASK에서 사용하는 조절 구분 : ＜2 조절됨, 2 이상 5 미만 부분 조절, ≥5 조절되지 않음
+  * 비염 진단의 절단값이나 치료 단계 조정의 단독 기준으로 사용하지 않음
 
 ✽ **스마트폰 앱**(예: MASK-air) 같은 디지털 도구도 일상 자가 모니터링에 활용 가능
 

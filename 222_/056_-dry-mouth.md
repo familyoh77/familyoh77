@@ -146,7 +146,7 @@
 **Sjögren disease 분류 기준** (2016 ACR/EULAR, 간략 요약)\
 ① anti-SSA(Ro) 양성 (3점), ② 입술 소타액선 생검에서 focal lymphocytic sialadenitis 및 focus score ≥ 1 foci/4 ㎟ (3점), ③ 적어도 한쪽 눈에서 Ocular Staining Score ≥ 5 또는 van Bijsterveld score ≥ 4 (1점), ④ 적어도 한쪽 눈에서 Schirmer test ≤ 5 ㎜/5분 (1점), ⑤ unstimulated whole salivary flow ≤ 0.1 ㎖/분 (1점)\
 → 3개월 넘는 지속적 구강 또는 안구 건조, 반복되는 눈의 모래알 이물감, 하루 3회를 초과하는 인공눈물 사용, 마른 음식을 삼키기 위해 자주 음수하는 등의 원문 선별 문항 중 1개 이상에 해당하거나 ESSDAI상 Sjögren disease가 의심되는 환자에게 적용함. 모든 환자에서 증상 지속 3개월이 필수인 것은 아님. 제외조건을 확인한 뒤 총 4점 이상이면 **분류 기준**을 충족함. 항콜린성 약물 복용자는 충분한 휴약 후 Schirmer test·타액 분비량을 평가함. 이는 임상 진단을 대체하지 않으며, 두경부 방사선 치료력, HCV RNA PCR로 확인된 활동성 C형간염, AIDS(후천성면역결핍증), sarcoidosis, amyloidosis, GVHD, IgG4 연관 질환 등에서는 기준을 그대로 적용하지 않음. 구강 건조와 함께 안구 건조, 피로, 관절통 또는 반복 침샘 종창이 동반되면 류마티스내과 의뢰.\
-**Schirmer test 주의** : 비특이적이며 위양성/위음성이 있어 단독으로 진단 근거로 삼기 어려움. 안과 협진 시 안구 표면 염색 점수(Ocular Staining Score, OSS)가 더 정밀한 안구 건조 평가 지표임 (☞ [눈마름증](042_-dry-eye.md))
+**Schirmer test 주의** : Schirmer I 검사(점안마취 없이)는 눈물 분비량을, 안구 표면 염색 점수(Ocular Staining Score, OSS)는 표면 손상을 평가하여 서로 보완함. 어느 한 검사만으로 Sjögren disease를 확진·배제하지 않음 (☞ [눈마름증](042_-dry-eye.md))
 {% endhint %}
 
 ### <mark style="color:orange;">감별</mark>
