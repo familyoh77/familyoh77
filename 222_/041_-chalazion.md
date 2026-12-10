@@ -6,7 +6,7 @@
 * 다른 이름 : meibomian cyst, 산립종
 * 발생 연령 : 모든 연령에서 발생하며 성인 30\~50세에 흔하지만 소아에서도 흔함
 * 경과 : 작은 병변은 자연 흡수될 수 있으나 수 주\~수개월이 걸릴 수 있음; 드물게 이차 감염 또는 급성 염증이 동반될 수 있으며 재발·만성 경과를 보이기도 함
-* **콩다래끼 참고 사진** ☞ [콩다래끼 이미지](https://my.clevelandclinic.org/health/diseases/17657-chalazion), [chalazion vs stye](https://www.allaboutvision.com/conditions/infections-allergies/stye/chalazion/)
+* **콩다래끼 참고 사진/영상** ☞ [콩다래끼](https://my.clevelandclinic.org/health/diseases/17657-chalazion), [chalazion vs stye](https://www.allaboutvision.com/conditions/infections-allergies/stye/chalazion/)
 
 ## <mark style="color:green;background-color:red;">원인</mark>
 
@@ -14,7 +14,7 @@
 
 * <mark style="background-color:red;">주로 meibomian gland 폐쇄 → meibum(지질 성분) 정체와 주변 조직으로의 유출 → 국소 lipogranulomatous inflammation(눈꺼풀 부종·홍반) → 섬유화</mark>
   * <mark style="background-color:red;">수 주\~수개월에 걸쳐 커짐</mark>
-* <mark style="background-color:red;">다래끼와 임상적으로 연속선상에 있는 경우가 있음 - 급성 감염성 병변(다래끼)이 치유되며 만성 육아종(콩다래끼)으로 전환되기도 함</mark>
+* <mark style="background-color:red;">다래끼와 임상적으로 연속선상에 있는 경우가 있음 - 급성 감염성 병변(주로 속다래끼)이 치유되며 만성 육아종(콩다래끼)으로 전환되기도 함</mark>
 
 ### <mark style="color:orange;background-color:red;">위험인자</mark>
 
@@ -56,25 +56,11 @@
 * 치료에 반응하지 않는 편측 만성 눈꺼풀결막염 `피지선암`
 * 보존 치료 2\~4주 후에도 호전이 없는 경우 `치료 저항성 콩다래끼`
 
-{% hint style="danger" %}
-**안와연조직염**(Orbital cellulitis) **vs 안와사이막앞연조직염**(Preseptal cellulitis) **임상 감별**
-
-| 항목               | 안와연조직염 | 안와사이막앞연조직염                          |
-| ---------------- | ------------------------------------------------- | ---------------------------------- |
-| 안구 운동 시 통증       | 있음                                                | 없음                                 |
-| 안구 운동 제한·복시      | 있음                                                | 없음                                 |
-| 시력 저하·RAPD       | 있을 수 있음                                           | 정상                                 |
-| 안구 돌출(Proptosis) | 있을 수 있음                                           | 없음                                 |
-| 대응               | 응급실 이송, 영상 검사 및 정주 항생제·입원 평가                      | 당일 평가 후 중증도에 따라 경구 또는 정주 항생제·입원 결정 |
-
-✽ 눈꺼풀 부종이 심해 안구 진찰이 어렵거나 영유아에서 안구 운동·시력을 확인할 수 없으면 안와 소견이 관찰되지 않는다는 것만으로 안와연조직염을 배제하지 않음
-{% endhint %}
-
 ## <mark style="color:green;">진단</mark>
 
 * 임상 진단
   * 전형적인 콩다래끼에는 실험실·영상 검사가 필요하지 않음
-  * 안와 침범·안와연조직염 또는 비전형적인 깊은 종괴가 의심되면 영상 검사 고려
+  * 안와 침범·[안와연조직염](040_-hordeolum.md#preseptal-cellulitis) 또는 비전형적인 깊은 종괴가 의심되면 영상 검사 고려
 * 진찰 : 양안 시력, 동공 반응, 안구운동·안구돌출 및 각막 상태 확인
   * 눈꺼풀을 뒤집어 결막면 병변 확인, 눈꺼풀 가장자리(MGD·속눈썹 소실) 관찰, 귀앞·턱밑 림프절 촉진
   * 큰 위눈꺼풀 병변이나 소아에서는 시축 가림·유발 난시·약시 가능성을 평가하고, 필요시 안과에서 굴절검사를 시행함
@@ -84,15 +70,13 @@
   * 위눈꺼풀 병변에서 피지선암 빈도가 상대적으로 높음
 
 {% hint style="warning" %}
-**피지선암 의심 임상 단서** - 아래 소견이 있으면 신속히 안과 의뢰하고 생검 역치를 낮게 유지\
+**피지선암 의심 임상 단서** - 피지선암은 콩다래끼로 위장하는 대표적 악성 종양임. 100명 단일기관 후향 연구에서 5년 질환특이생존율은 92.0%였으나 21%에서 림프절 전이가 발생하여, 조기 진단과 림프절 촉진이 중요함 <mark style="color:$info;">\[Br J Ophthalmol 2019].</mark> 아래 소견이 있으면 신속히 안과 의뢰하고 생검 역치를 낮게 유지\
 • 이전 병력 없이 고령에 처음 발생한 눈꺼풀 종괴\
 • 동일 부위 반복 재발 또는 적절한 치료에도 지속·진행, 특히 위눈꺼풀에서 반복 재발\
 • 종괴 질감이 rubbery가 아닌 딱딱하고(rock-hard) 불분명한 경계\
 • 속눈썹 소실(madarosis) 또는 눈꺼풀 가장자리 불규칙\
 • 치료에 반응하지 않는 편측 만성 눈꺼풀결막염 - 결막 상피 내 확산(pagetoid spread)이 염증처럼 보일 수 있음\
 • 국소 림프절 비대 동반
-
-피지선암은 콩다래끼로 위장하는 대표적 악성 종양임. 100명 단일기관 후향 연구에서 5년 질환특이생존율은 92.0%였으나 21%에서 림프절 전이가 발생하여, 조기 진단과 림프절 촉진이 중요함 <mark style="color:$info;">\[Br J Ophthalmol 2019]</mark>
 {% endhint %}
 
 ### <mark style="color:orange;">감별</mark>
@@ -102,7 +86,7 @@
 * 속다래끼와 콩다래끼는 모두 meibomian gland·눈꺼풀판 내부에서 발생할 수 있으므로 위치만으로 구분하지 않음
 * 급성 발병, 뚜렷한 통증·압통, 발적과 화농성 염증은 속다래끼를 지지
 * 통증 없이 만성 경과를 보이면 콩다래끼를 우선 고려
-* 급성 다래끼가 치유된 뒤 콩다래끼로 이행하기도 함
+* 급성 다래끼(주로 속다래끼)가 치유된 뒤 콩다래끼로 이행하기도 함
 * 소아의 재발성·다발성 콩다래끼는 소아 눈꺼풀각결막염(pediatric blepharokeratoconjunctivitis, PBKC) 동반 가능성을 평가하며, ocular rosacea도 고려
 
 **콩다래끼 유사 육아종성 병변 유발 원인** (드묾)
@@ -110,38 +94,16 @@
 * <mark style="background-color:red;">면역저하</mark>, 결핵, 바이러스 감염, trachoma, leishmaniasis 등 - 일반적인 콩다래끼의 흔한 위험인자는 아님
 * 악성 종양(피지선암 등) - 콩다래끼로 오인될 수 있는 감별진단 대상
 
+
+
+
+
 ***
 
 ```mermaid
-flowchart TD
-    Start["눈꺼풀 결절"] --> Q1["Red Flags의 즉각 조치 항목에 해당?"]
-    Q1 -- "예" --> ER["즉시 응급실 의뢰·원인별 평가"]
-    Q1 -- "아니요" --> Q2["Red Flags의 당일~수일 내 평가 항목에 해당?"]
-    Q2 -- "예" --> T2["의심 질환별 평가¹⁾<br/>(당일) 항목은 당일 평가"]
-    Q2 -- "아니요" --> QM["Red Flags의 악성 의심 단서에 해당?"]
-    QM -- "예" --> BX["신속 안과 의뢰·진단 생검 검토"]
-    QM -- "아니요" --> Q3["급성 통증·압통·발적?"]
-    Q3 -- "예" --> HD["다래끼·급성 염증·이차 감염 평가 및 치료"]
-    Q3 -- "아니요" --> CH["전형적 콩다래끼"]
-    CH --> Q4["발생 후 약 2개월 이상 경과<br/>또는 충분한 보존 치료에도 지속?"]
-    Q4 -- "예" --> REF1["안과 의뢰·주사 또는 절개·소파술 검토"]
-    Q4 -- "아니요" --> CONS["온찜질·마사지·세척 후 2~4주 재평가"]
-    CONS --> Q5["호전?"]
-    Q5 -- "예" --> F["보존 치료 유지·재발 원인 평가"]
-    Q5 -- "아니요" --> REF2["안과 의뢰·주사 또는 절개·소파술 검토"]
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef decision fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef caution fill:#fdebd0,stroke:#e67e22
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    class Start start
-    class Q1,Q2,QM,Q3,Q4,Q5 decision
-    class ER emergency
-    class T2,BX caution
-    class HD,CH,REF1,CONS,F,REF2 care
 ```
 
-> ¹⁾_<mark style="background-color:red;">안와사이막앞연조직염</mark>이 의심되면 당일 평가와 적절한 항생제 치료를 먼저 시행하며, 악성 의심 단서가 함께 있어도 생검 검토 때문에 감염 치료를 미루지 않음_
+> ¹⁾[_<mark style="background-color:red;">안와사이막앞연조직염</mark>_](040_-hordeolum.md#preseptal-cellulitis)_이 의심되면 당일 평가와 적절한 항생제 치료를 먼저 시행하며, 악성 의심 단서가 함께 있어도 생검 검토 때문에 감염 치료를 미루지 않음_
 
 <p align="center"><strong>콩다래끼 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ophthalmic Plast Reconstr Surg 2025; Korean J Ophthalmol 2025)</mark></em></p>
 
@@ -398,7 +360,7 @@ flowchart TD
 
 * **콩다래끼(산립종)** : 감염 없이 기름샘이 막혀 생기는 만성 염증. 눈꺼풀 속에 **통증이 없는** 단단한 종괴로 나타나며 수 주\~수개월 지속됩니다.
 * **다래끼** : 세균 감염으로 생기는 급성 염증. 눈꺼풀 가장자리가 빨갛게 부어오르며 **통증**이 있으며, 대개 1\~2주 안에 좋아지고 저절로 터지기도 합니다.
-* 다래끼가 치유된 후 콩다래끼로 전환되는 경우도 있습니다.
+* 눈꺼풀 안쪽에 생긴 다래끼가 치유된 후 콩다래끼로 전환되는 경우도 있습니다.
 
 #### <mark style="color:$primary;">어떤 증상이 생기나요?</mark>
 

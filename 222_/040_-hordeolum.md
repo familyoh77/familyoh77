@@ -82,13 +82,29 @@
   * 피부절을 따라 분포하는 수포 : 대상포진
   * 치료에 반응하지 않는 일측성 눈꺼풀염이나 눈꺼풀 비후 : 피지선암 등 악성 병변
 
-### <mark style="color:orange;">다래끼 vs 콩다래끼(산립종) 감별</mark>
+### <mark style="color:orange;">감별</mark>&#x20;
+
+#### <mark style="color:$primary;">다래끼 vs 콩다래끼(산립종)</mark>
 
 <table><thead><tr><th width="99">항목</th><th>다래끼 (Hordeolum)</th><th>콩다래끼 (Chalazion)</th></tr></thead><tbody><tr><td><strong>병태</strong></td><td>주로 포도알균에 의한 급성 국소 감염·화농성 염증</td><td>meibomian gland 폐쇄 후 발생하는 비감염성 만성 육아종성 염증</td></tr><tr><td><strong>발생 위치</strong></td><td>겉다래끼: 눈꺼풀 가장자리의 속눈썹 모낭·Zeis/Moll샘<br>속다래끼: 눈꺼풀판 내 meibomian gland, 결막 면으로 돌출 가능</td><td>주로 눈꺼풀판 내 meibomian gland를 따라 위치</td></tr><tr><td><strong>통증·압통</strong></td><td>뚜렷함</td><td>초기에는 압통이 있을 수 있으나 성숙하면 대개 통증이 없거나 경미함</td></tr><tr><td><strong>발적·화농</strong></td><td>발적과 농포·배농 가능</td><td>성숙 병변에는 대개 뚜렷한 화농이 없음</td></tr><tr><td><strong>경과</strong></td><td>급성; 겉다래끼는 수일 내 자연 배농·호전 가능<br>속다래끼는 자연 배농되지 않고 농양으로 지속될 수 있음</td><td>아급성·만성; 수 주~수개월 지속 가능</td></tr><tr><td><strong>치료</strong></td><td>온찜질이 기본; 항생제는 동반 감염 범위에 따라 선택적 사용; 지속성 농양은 절개·배농 고려</td><td>온찜질; 지속 병변은 안과에서 병변 내 스테로이드 주사 또는 절개·소파술 고려</td></tr></tbody></table>
 
 > _초기 염증성 콩다래끼와 속다래끼는 임상적으로 구별하기 어려울 수 있음. 급성 통증·압통과 화농은 다래끼를 더 시사함_
 >
 > _속다래끼의 급성 통증과 발적이 사라진 뒤 무통성 결절이 남는 경우, meibomian gland 폐쇄와 잔여 지질에 의한 만성 육아종성 염증, 즉 콩다래끼로 이행했을 가능성을 시사함_
+
+#### <mark style="color:$primary;">**안와사이막앞연조직염**</mark><mark style="color:$primary;">(Preseptal cellulitis)</mark>
+
+* 정의 : 안와사이막(orbital septum) 앞쪽의 눈꺼풀·눈 주위 연부조직에 국한된 감염으로, 안와 내부는 침범하지 않음
+* 원인 : 다래끼·콩다래끼의 이차 감염이 흔하며, 눈꺼풀 외상·벌레 물림·피부 감염, 누낭염, 부비동염(특히 소아)에서도 생김
+* 원인균 : 주로 S. aureus와 연쇄알균이며, Hib 예방접종을 마치지 않은 어린 소아에서는 Hib도 고려
+* 임상 양상 : 대개 한쪽 눈꺼풀의 부종·발적·열감·압통이 있음. 안구 운동·시력·동공 반응은 정상이고 안구 돌출이 없음
+* 눈꺼풀 부종이 심해 안구 진찰이 어렵거나 영유아에서 안구 운동·시력을 확인할 수 없으면 안와 소견이 관찰되지 않는다는 것만으로 안와연조직염을 배제하지 않음
+* 영상 검사 : 안와 소견이 있거나, 부종 때문에 안구 진찰이 불가능하거나, 24\~48시간 치료에도 호전이 없거나 악화하면 조영증강 안와 CT를 고려
+* 치료 : 경증은 경구 항생제로 외래 치료하고 24\~48시간 내 재평가함. 영유아, 면역저하자, Hib 예방접종 미완료 소아, 전신 독성 소견이 있으면 입원과 정주 치료를 평가
+
+<table><thead><tr><th width="165">항목</th><th>안와연조직염</th><th>안와사이막앞연조직염</th></tr></thead><tbody><tr><td><strong>안구 운동 시 통증</strong></td><td>있음</td><td>없음</td></tr><tr><td><strong>안구 운동 제한·복시</strong></td><td>있음</td><td>없음</td></tr><tr><td><strong>시력 저하·RAPD</strong></td><td>있을 수 있음</td><td>정상</td></tr><tr><td><strong>안구 돌출(Proptosis)</strong></td><td>있을 수 있음</td><td>없음</td></tr><tr><td><strong>대응</strong></td><td>응급실 이송, 영상 검사 및 정주 항생제·입원 평가</td><td>당일 평가 후 중증도에 따라 경구 또는 정주 항생제·입원 결정</td></tr></tbody></table>
+
+* 눈꺼풀 부종이 심해 안구 진찰이 어렵거나 영유아에서 안구 운동·시력을 확인할 수 없으면 안와 소견이 관찰되지 않는다는 것만으로 안와연조직염을 배제하지 않음
 
 ***
 
@@ -131,7 +147,7 @@ flowchart TD
 >
 > _Q1·Q2의 즉각 조치·당일 평가 항목은 위 Red Flags를 기준으로 함. 응급실에서 안와·두개강 합병증 의심에 따라 조영증강 안와·부비동 CT 등 영상검사와 안과·이비인후과 평가를 시행함. 경과 중 새 위험 소견이 발생하면 2주까지 기다리지 않고 해당 응급도에 따라 재평가함_
 
-<p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AAO 환자 교육 자료; Cochrane Database Syst Rev 2017;</mark></em> <br><em><mark style="color:$info;">Eye Contact Lens 2022; UCSF IDMP; RCH Clinical Practice Guidelines)</mark></em></p>
+<p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AAO 환자 교육 자료; Cochrane Database Syst Rev 2017;</mark></em><br><em><mark style="color:$info;">Eye Contact Lens 2022; UCSF IDMP; RCH Clinical Practice Guidelines)</mark></em></p>
 
 ***
 
