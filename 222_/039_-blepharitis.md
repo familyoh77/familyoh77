@@ -8,6 +8,9 @@
 * 흔히 양측성이지만 편측성도 가능하며, 한쪽에만 지속되거나 치료에 반응하지 않으면 종양 등 다른 질환을 배제
 * 앞눈꺼풀염(전안검염) : 눈꺼풀 피부, 속눈썹 뿌리 및 모낭 이환; 종종 포도알균, 지루피부염(비듬) 관련
 * 뒤눈꺼풀염(후안검염) : 주로 meibomian gland 기능 이상과 관련
+
+<figure><img src="../.gitbook/assets/눈꺼풀염.png" alt=""><figcaption><p align="center"><mark style="color:$info;">(AI 생성, 저자 편집)</mark></p></figcaption></figure>
+
 * **눈꺼풀염 참고 사진** ☞ [Cleveland Clinic](https://my.clevelandclinic.org/health/diseases/10032-blepharitis), [NHS](https://www.nhs.uk/conditions/blepharitis/), [Mayo Clinic](https://www.mayoclinic.org/diseases-conditions/blepharitis/symptoms-causes/syc-20370141)
 
 ## <mark style="color:green;">원인</mark>

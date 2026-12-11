@@ -11,6 +11,9 @@
 * 자극·이물·외상에 의한 비감염성 결막염은 양측 또는 편측 발생
 * 감염성 결막염의 전염 경로 : 환자의 분비물에 오염된 손이나 물체의 눈 접촉
 * 안구 통증, 시력 저하, 눈부심, 각막 병변이 동반된 충혈은 단순 결막염으로 간주하지 않음
+
+<figure><img src="../.gitbook/assets/결막염.webp" alt=""><figcaption><p align="center"><mark style="color:$info;">(AI 생성, 저자 편집)</mark></p></figcaption></figure>
+
 * **결막염 참고 사진** ☞ [Cleveland Clinic](https://my.clevelandclinic.org/health/diseases/pink-eye-conjunctivitis), [J Ophthalmic Vis Res 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7431717/)
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>

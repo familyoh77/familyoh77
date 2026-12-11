@@ -6,6 +6,9 @@
 * 겉다래끼(외맥립종)는 속눈썹 모낭과 연관된 Zeis샘 또는 Moll샘에 발생
 * 속다래끼(내맥립종)는 눈꺼풀판 내 meibomian gland에 발생
 * 단순하고 국한된 병변은 항생제 없이 회복되는 경우가 많음
+
+<figure><img src="../.gitbook/assets/다래끼 비교.png" alt=""><figcaption><p align="center"><mark style="color:$info;">(AI 생성, 저자 편집)</mark></p></figcaption></figure>
+
 * **다래끼 참고 사진** ☞ [겉다래끼](https://my.clevelandclinic.org/health/diseases/17658-stye), [속다래끼](https://my.clevelandclinic.org/health/diseases/24478-internal-stye)
 
 ### <mark style="color:orange;">겉다래끼 (외맥립종, External hordeolum, Stye)</mark>
@@ -82,7 +85,7 @@
   * 피부절을 따라 분포하는 수포 : 대상포진
   * 치료에 반응하지 않는 일측성 눈꺼풀염이나 눈꺼풀 비후 : 피지선암 등 악성 병변
 
-### <mark style="color:orange;">감별</mark>&#x20;
+### <mark style="color:orange;">감별</mark>
 
 #### <mark style="color:$primary;">다래끼 vs 콩다래끼(산립종)</mark>
 
@@ -95,7 +98,7 @@
 
 * 정의 : 안와사이막(orbital septum) 앞쪽의 눈꺼풀·눈 주위 연부조직에 국한된 감염으로, 안와 내부는 침범하지 않음
 * 원인 : 다래끼·콩다래끼의 이차 감염이 흔하며, 눈꺼풀 외상·벌레 물림·피부 감염, 누낭염, 부비동염(특히 소아)에서도 생김
-* 원인균 : 주로 _S. aureus_와 연쇄알균이며, Hib 예방접종을 마치지 않은 어린 소아에서는 Hib도 고려
+* 원인균 : 주로 \_S. aureus\_와 연쇄알균이며, Hib 예방접종을 마치지 않은 어린 소아에서는 Hib도 고려
 * 임상 양상 : 대개 한쪽 눈꺼풀의 부종·발적·열감·압통이 있음. 안구 운동·시력·동공 반응은 정상이고 안구 돌출이 없음
 * 눈꺼풀 부종이 심해 안구 진찰이 어렵거나 영유아에서 안구 운동·시력을 확인할 수 없으면 안와 소견이 관찰되지 않는다는 것만으로 안와연조직염을 배제하지 않음
 * 영상 검사 : 안와 소견이 있거나, 부종 때문에 안구 진찰이 불가능하거나, 24\~48시간 치료에도 호전이 없거나 악화하면 조영증강 안와 CT를 고려
