@@ -98,7 +98,7 @@
 
 * 정의 : 안와사이막(orbital septum) 앞쪽의 눈꺼풀·눈 주위 연부조직에 국한된 감염으로, 안와 내부는 침범하지 않음
 * 원인 : 다래끼·콩다래끼의 이차 감염이 흔하며, 눈꺼풀 외상·벌레 물림·피부 감염, 누낭염, 부비동염(특히 소아)에서도 생김
-* 원인균 : 주로 \_S. aureus\_와 연쇄알균이며, Hib 예방접종을 마치지 않은 어린 소아에서는 Hib도 고려
+* 원인균 : 주로 <mark style="background-color:red;">_S. aureus_</mark>와 연쇄알균이며, Hib 예방접종을 마치지 않은 어린 소아에서는 Hib도 고려
 * 임상 양상 : 대개 한쪽 눈꺼풀의 부종·발적·열감·압통이 있음. 안구 운동·시력·동공 반응은 정상이고 안구 돌출이 없음
 * 눈꺼풀 부종이 심해 안구 진찰이 어렵거나 영유아에서 안구 운동·시력을 확인할 수 없으면 안와 소견이 관찰되지 않는다는 것만으로 안와연조직염을 배제하지 않음
 * 영상 검사 : 안와 소견이 있거나, 부종 때문에 안구 진찰이 불가능하거나, 24\~48시간 치료에도 호전이 없거나 악화하면 조영증강 안와 CT를 고려
@@ -218,8 +218,8 @@ flowchart TD
     * clindamycin은 _Pasteurella_·_Eikenella_ 등을 포괄하지 못하므로 교상 감염에는 별도 요법이 필요함
 * MRSA 위험이 있으면 지역 감수성과 감염 중증도를 확인하여 대체 또는 추가 요법을 결정함
   * clindamycin : 위 허가 경고와 _C. difficile_ 감염 위험을 고려함
-  * TMP-SMX 또는 doxycycline : 연쇄알균에 대한 효과가 불확실하므로 연쇄알균 치료를 함께 확보함
-    * TMP-SMX는 베타락탐 사용이 가능하면 cephalexin 또는 amoxicillin/clavulanate와 병용을 고려함
+  * <mark style="background-color:red;">TMP/SMX</mark> 또는 doxycycline : 연쇄알균에 대한 효과가 불확실하므로 연쇄알균 치료를 함께 확보함
+    * <mark style="background-color:red;">TMP/SMX</mark>는 베타락탐 사용이 가능하면 cephalexin 또는 amoxicillin/clavulanate와 병용을 고려함
     * doxycycline은 제품설명서에서 페니실린계와의 병용을 피하도록 권고하므로 이를 고려하여 요법을 선택함
   * 중증 베타락탐 과민 환자에게는 베타락탐 병용을 적용하지 않고 적절한 대체 요법을 선택함
 * cephalexin과 amoxicillin/clavulanate는 신기능에 따라 용량 조절이 필요할 수 있음
