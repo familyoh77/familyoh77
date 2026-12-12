@@ -122,12 +122,7 @@
 * 누낭 부위 마사지는 연령과 관계없이 권고하지 않음
   * 성인 후천성 코눈물관 폐쇄는 퇴행성 섬유화 협착이 대부분이므로 마사지로 개방을 기대할 수 없음
   * 급성 누낭염에서는 압박으로 염증이 주변 조직으로 퍼질 수 있음
-
-### <mark style="color:orange;">안과 질환별 온찜질 비교</mark>
-
-* 온찜질의 목적과 시행 방법은 질환에 따라 다름. 아래 빈도·시간은 실용적인 안내이며, 누낭염에서 특정 온도·시간이 확립된 치료 기준은 아님; 상용 제품은 제조사 지침을 따르고 피부를 데일 정도의 열과 강한 압박을 피함
-
-<table><thead><tr><th width="100">질환</th><th>목적</th><th>권장 빈도·시간</th><th>찜질 후 처치</th></tr></thead><tbody><tr><td><strong>누낭염</strong></td><td>보조적 증상 완화</td><td>편안한 온도,<br>하루 수 회, 5~10분</td><td>분비물 닦기</td></tr><tr><td><strong>다래끼·</strong><br><strong>콩다래끼</strong></td><td><mark style="background-color:red;">분비물 연화·배출 및 자연 배농 유도</mark></td><td><mark style="background-color:red;">40~43°C, 10~15분,</mark><br><mark style="background-color:red;">1일 3~4회</mark><br><mark style="background-color:red;">(콩다래끼는 병변이 줄면 1~2회 유지)</mark></td><td><mark style="background-color:red;">부드러운 마사지 → 눈꺼풀 세척(다래끼는 딱지·분비물이 있을 때)</mark></td></tr><tr><td><mark style="background-color:red;"><strong>눈꺼풀염(안검염)</strong></mark></td><td>눈꺼풀 테두리 세정 보조, MGD 지질층 개선</td><td><mark style="background-color:red;">40~43°C,</mark> 5~10분,<br>1일 1~2회(필요시 증가)</td><td><mark style="background-color:red;">마사지 →</mark> 눈꺼풀 세척(lid scrub)</td></tr><tr><td><strong>눈마름증</strong><br><strong>(MGD)</strong></td><td>meibomian gland 기능 개선, 증상 예방</td><td><mark style="background-color:red;">40~43°C,</mark> 5~10분,<br>1일 1~2회</td><td><mark style="background-color:red;">마사지 →</mark> 눈꺼풀 세척(lid scrub)</td></tr></tbody></table>
+* 온찜질 방법 비교 : ☞ [눈꺼풀염 — 안과 질환별 온찜질 비교](039_-blepharitis.md#warm-compress-comparison)
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 

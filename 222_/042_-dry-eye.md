@@ -225,6 +225,7 @@ flowchart TD
   * <mark style="background-color:red;">눈꺼풀 마사지 : 온찜질 직후 손끝으로 눈꺼풀을 가장자리 방향으로 부드럽게 마사지 (☞ [눈꺼풀염](039_-blepharitis.md#non-drug-treatment))</mark>
   * 눈꺼풀 세척(lid scrub) : <mark style="background-color:red;">마사지</mark> 후 면봉 또는 눈꺼풀 세정제로 가장자리를 부드럽게 닦아냄
   * 화상 예방 : 지나치게 뜨거운 찜질을 피하고 젖은 수건을 전자레인지에 직접 가열하지 않음
+  * 온찜질 방법 비교 : ☞ [눈꺼풀염 — 안과 질환별 온찜질 비교](039_-blepharitis.md#warm-compress-comparison)
 * 유발 약물 회피
 * 굴절교정술(라식·라섹 등) : 각막 신경 손상으로 눈마름증 악화 가능성이 있으므로 수술 전 눈마름증 평가 및 환자 교육 필요
 * 화면 사용 시 20-20-6 규칙 : 20분 사용 후 20초간 6미터 이상 먼 곳을 바라봄

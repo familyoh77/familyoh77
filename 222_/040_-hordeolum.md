@@ -174,6 +174,7 @@ flowchart TD
 * 눈꺼풀 마사지 : 온찜질 직후 깨끗한 손끝으로 눈꺼풀을 가장자리 방향으로 부드럽게 마사지하면 배출에 도움이 될 수 있음
 * 눈꺼풀 세척(lid scrub) : 딱지·분비물 또는 동반 눈꺼풀염이 있을 때 눈꺼풀 전용 세정제나 미지근한 물로 부드럽게 세척 (☞ [눈꺼풀염](039_-blepharitis.md#non-drug-treatment))
 * 농포를 손으로 짜거나 바늘로 터뜨리지 않음
+* 온찜질 방법 비교 : ☞ [눈꺼풀염 — 안과 질환별 온찜질 비교](039_-blepharitis.md#warm-compress-comparison)
 
 ### <mark style="color:orange;">예방</mark>
 
