@@ -50,7 +50,7 @@ flowchart LR
 **OLGIM(장상피화생 기반) vs OLGA(위축 기반)** : OLGIM은 관찰자 간 일치도가 높아 MAPS·APAGE가 선호하지만, 위축만 있고 장상피화생이 적은 고위험 환자를 과소평가할 수 있음. 공식 병기가 없으면 여러 생검에서의 뚜렷하고 광범위한 위축·장상피화생 또는 불완전형 장상피화생을 진행성 병변의 지표로 봄. <mark style="color:$info;">\[Gut 2026]</mark>
 {% endhint %}
 
-## <mark style="color:green;">원인 및 위험 인자</mark>
+## <mark style="color:green;">원인 및 위험인자</mark>
 
 #### <mark style="color:$primary;">감염성</mark>
 
@@ -120,9 +120,10 @@ flowchart LR
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
+* **(당일)** 혈역학적으로 안정적이나 새로 발생한 토혈·흑색변  `상부위장관 출혈`
 * **(당일)** 새 황달 또는 발열·오한을 동반한 지속적 우상복부·상복부 통증 `급성 담관염` `급성 담낭염`
 * **(당일)** 지속 구토로 수분 섭취가 어렵거나 탈수 동반 `위출구 폐색` `탈수`
-* 진행성 연하곤란·연하통 `식도암` `식도 협착`
+* 진행성 삼킴곤란·삼킴통증 `식도암` `식도 협착`
 * 비의도적 체중 감소, 원인 불명의 철결핍빈혈, 복부 종괴 `위암` `위장관 악성종양`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
@@ -142,7 +143,7 @@ flowchart LR
 
 * Red Flags 존재
 * 적절한 경험적 치료 후에도 증상이 지속·악화되거나 진단이 불확실한 경우
-* 국가 위암검진 대상(만 40세 이상)이면서 검진 시기가 된 경우에는 검진을 안내함; 의학적 검진 권고 연령은 40\~74세이며 75세 이상은 개별 판단 <mark style="color:$info;">\[국가 위암 검진 권고안 2025]</mark>
+* 국가 위암검진 대상(만 40세 이상)이면서 검진 시기가 된 경우에는 검진을 안내함; 의학적 검진 권고 연령은 40\~74세이며 75세 이상은 개별 판단 <mark style="color:$info;">\[국립암센터 2026]</mark>
   * 새 증상이 있으면 검진 주기와 별개로 진단 목적 내시경검사의 필요성을 평가
 * 위암 가족력 등 위암 고위험군
   * 연령만으로 모든 환자에게 즉시 재검을 요구하지 않고 최근 내시경 결과와 위험도를 함께 고려
@@ -387,9 +388,9 @@ flowchart TD
 
 * 위배출 지연·팽만감·구역이 동반되고 FD-PDS overlap이 의심되는 경우 단기간 선택적으로 고려
   * 조직학적 위염 자체를 치료하는 약제는 아님
-* 고령자 prokinetic 주의 : metoclopramide 등 중추 D2 수용체 길항제는 추체외로 증상(EPS: 손 떨림, 근경직, 지연성 운동이상증)을 유발할 수 있음. metoclopramide는 최대 5일, domperidone은 일반적으로 1주 이내로 사용함. domperidone은 QT 연장·심부전·중등도\~중증 간장애 등 금기를 확인하고, clarithromycin 등 강력한 CYP3A4 억제제 또는 ondansetron 등 QT 연장 약제와 병용하지 않음. mosapride도 환자별 금기·상호작용을 확인하고 이상반응 발생 시 중단
+* 고령자 prokinetic 주의 : metoclopramide 등 중추 D2 수용체 길항제는 추체외로 증상(손 떨림, 근경직, 지연성 운동이상증)을 유발할 수 있음. metoclopramide는 최대 5일, domperidone은 일반적으로 1주 이내로 사용함. domperidone은 QT 연장·심부전·중등도\~중증 간장애 등 금기를 확인하고, clarithromycin 등 강력한 CYP3A4 억제제 또는 ondansetron 등 QT 연장 약제와 병용하지 않음. mosapride도 환자별 금기·상호작용을 확인하고 이상반응 발생 시 중단
 * mosapride : 5-HT4 작용제; 위배출 촉진 (일반정 5 ㎎ tid, 식전 또는 식후; 서방형은 별도 용법) <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11AIIIII0006">가스모틴</a>]</mark>
-* corydalis + Pharbitis nil 복합 추출물 (30 ㎎ tid, 식전) <mark style="color:blue;">\[모티리톤]</mark>
+* 현호색·견우자 추출물(DA-9701) : 30 ㎎ tid, 식전 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2011051800003">모티리톤</a>]</mark>
 
 ### <mark style="color:orange;">증상 Phenotype별 처방 방향</mark>
 
@@ -397,11 +398,11 @@ flowchart TD
 * 감별이 애매한 경우 우선 phenotype에 맞는 1차 약제를 선택하고 약제별 허가 기간에 맞춰 2\~4주 이내 반응을 재평가. <mark style="color:blue;">펙수클루</mark> 10 ㎎은 2주 투여 후 재평가
   * 지속 증상은 FD·GERD 등 해당 질환의 치료 기간에 맞춰 평가
 
-<table data-search="false"><thead><tr><th>중심 증상</th><th>가능성 높은 진단</th><th>우선 접근</th><th>핵심 생활 교정</th></tr></thead><tbody><tr><td><strong>타는 듯 쓰림·공복·야간 악화</strong></td><td>Acid-related dyspepsia / 미란성 위염 / GERD</td><td>적응증에 따라 PPI 또는 P-CAB 단기간</td><td>개인 유발 음식·음주 제한; GERD 동반 시 야식 금지</td></tr><tr><td><strong>조기 포만감</strong></td><td>FD-PDS / 위배출 지연</td><td>운동 촉진제 단기간 고려(mosapride, 모티리톤)</td><td>과식을 피하고 필요시 소량 식사·저지방 식사</td></tr><tr><td><strong>식후 팽만감·더부룩함</strong></td><td>FD / IBS overlap</td><td>FD 치료 원칙에 따라 교육 ± 운동 촉진제</td><td>과식·탄산음료를 피하고 천천히 먹기</td></tr><tr><td><strong>구역·메스꺼움</strong></td><td>위배출 지연 / FD / 약물 유발</td><td>유발 원인 교정 ± 운동 촉진제·제토제</td><td>Metformin·GLP-1 수용체작용제·철분제 등 유발 약물 확인</td></tr><tr><td><strong>NSAID 복용 후 시작</strong></td><td>Reactive gastropathy / 미란성 위염</td><td>NSAID 중단·감량 우선; 산 억제제 선택. 재투여 필요시 활동성 궤양·출혈을 배제하고 위험도에 맞는 예방 전략 적용</td><td>자가 증량·중복 NSAID 복용 금지</td></tr><tr><td><strong>신물·흉부 작열감·눕거나 야간 악화</strong></td><td>GERD</td><td>PPI 또는 P-CAB(표준 용량)</td><td>야식 금지, 식후 눕지 않기, 과체중이면 체중 조절</td></tr><tr><td><strong>스트레스 연관·증상 변동성·검사 정상</strong></td><td>FD / Gut-brain interaction disorder</td><td>환자 교육 ± 증상 아형별 약제; 필요시 neuromodulator</td><td>스트레스 관리, CBT, 수면·운동 습관 교정</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th>중심 증상</th><th>가능성 높은 진단</th><th>우선 접근</th><th>핵심 생활 교정</th></tr></thead><tbody><tr><td><strong>타는 듯 쓰림·공복·야간 악화</strong></td><td>Acid-related dyspepsia / 미란성 위염 / GERD</td><td>적응증에 따라 PPI 또는 P-CAB 단기간</td><td>개인 유발 음식·음주 제한; GERD 동반 시 야식 금지</td></tr><tr><td><strong>조기 포만감</strong></td><td>FD-PDS / 위배출 지연</td><td>운동 촉진제 단기간 고려(mosapride, 모티리톤)</td><td>과식을 피하고 필요시 소량 식사·저지방 식사</td></tr><tr><td><strong>식후 팽만감·더부룩함</strong></td><td>FD / IBS overlap</td><td>FD 치료 원칙에 따라 교육 ± 운동 촉진제</td><td>과식·탄산음료를 피하고 천천히 먹기</td></tr><tr><td><strong>구역·메스꺼움</strong></td><td>위배출 지연 / FD / 약물 유발</td><td>유발 원인 교정 ± 운동 촉진제·제토제</td><td>Metformin·GLP-1 계열 약제·철분제 등 유발 약물 확인</td></tr><tr><td><strong>NSAID 복용 후 시작</strong></td><td>Reactive gastropathy / 미란성 위염</td><td>NSAID 중단·감량 우선; 산 억제제 선택. 재투여 필요시 활동성 궤양·출혈을 배제하고 위험도에 맞는 예방 전략 적용</td><td>자가 증량·중복 NSAID 복용 금지</td></tr><tr><td><strong>신물·흉부 작열감·눕거나 야간 악화</strong></td><td>GERD</td><td>PPI 또는 P-CAB(표준 용량)</td><td>야식 금지, 식후 눕지 않기, 과체중이면 체중 조절</td></tr><tr><td><strong>스트레스 연관·증상 변동성·검사 정상</strong></td><td>FD / Gut-brain interaction disorder</td><td>환자 교육 ± 증상 아형별 약제; 필요시 neuromodulator</td><td>스트레스 관리, CBT, 수면·운동 습관 교정</td></tr></tbody></table>
 
 {% hint style="info" %}
 **임신 중 약물 선택**\
-임신 중 위장 증상은 생활요법·제산제 등으로 시작하고, 산 억제제가 필요하면 임신 주수·중증도·개별 제제의 인체 자료를 검토하여 H2RA 또는 PPI를 선택함 (☞ [소화기계 약제](073_-gidrugs.md))
+임신 중 위장 증상은 생활요법·제산제 등으로 시작하고, 산 억제제가 필요하면 증상 중증도와 치료 필요성에 따라 omeprazole 또는 famotidine을 고려함 (☞ [소화기계 약제](073_-gidrugs.md))
 {% endhint %}
 
 {% hint style="info" %}
@@ -425,7 +426,8 @@ flowchart TD
 * K29.3 만성 표재성 위염 Chronic superficial gastritis
 * K29.4 만성 위축성 위염 Chronic atrophic gastritis
 * K29.5 상세불명의 만성 위염 Chronic gastritis, unspecified
-* K29.6 기타 위염 Other gastritis
+* K29.60 위의 장상피화생 Gastric intestinal metaplasia
+* K29.68 기타 명시된 위염 Other specified gastritis
 * K29.7 상세불명의 위염 Gastritis, unspecified
 
 ***
@@ -438,7 +440,7 @@ flowchart TD
 > 알마겔에프현탁액 15 ㎖/P (almagate 1.5 g)
 > 1P  tid  (식후 30분~1시간), 필요시 취침 전 1회 추가
 > ```
-> 약제 정보: [알마겔에프현탁액 1.5g/15㎖](https://www.health.kr/drug/A11A0450A0468)
+> 약제 정보: [<mark style="color:blue;">알마겔에프현탁액 1.5 g/15 ㎖</mark>](https://www.health.kr/drug/A11A0450A0468)
 >
 > _✽산 관련 속쓰림에 단기간 사용 후 반응을 재평가함. 2주 정도 복용해도 호전이 없으면 중단하고 재평가. 신장애에서는 축적에 주의하며 tetracycline계 항생제와 병용하지 않음. 팽만감이 주증상이면 FD 등 다른 원인을 평가함._
 
@@ -447,7 +449,7 @@ flowchart TD
 > ```
 > 가스터정 20 ㎎/T    1T  qd  (취침 전)   ×2주 후 평가
 > ```
-> 약제 정보: [동아가스터정 20㎎](https://www.health.kr/drug/A11A0150B0001)
+> 약제 정보: [<mark style="color:blue;">가스터정 20 ㎎</mark>](https://www.health.kr/drug/A11A0150B0001)
 >
 > _✽단기간 사용 후 반응을 재평가함. 신기능 저하자는 용량 조정이 필요함. 조기 포만감·식후 충만감이 주증상이면 위염 약제를 중첩하기보다 FD-PDS 치료 원칙에 따라 운동 촉진제를 선택적으로 사용함._
 
@@ -456,7 +458,7 @@ flowchart TD
 > ```
 > 에스코텐정 10 ㎎/T    1T  qd  (아침 식전 30~60분)   ×2주 후 평가
 > ```
-> 약제 정보: [에스코텐정 10㎎](https://www.health.kr/drug/2021120100018)
+> 약제 정보: [<mark style="color:blue;">에스코텐정 10 ㎎</mark>](https://www.health.kr/drug/2021120100018)
 >
 > _✽가능하면 원인 NSAID를 중단·감량함. 국내 위염 지침은 NSAID 관련 미란성 위염에서 PPI를 선택적으로 고려하도록 했으며 근거 수준은 매우 낮음. 증상·병변이 호전되면 명확한 장기 적응증이 없는 한 중단을 계획함._
 
@@ -465,7 +467,7 @@ flowchart TD
 > ```
 > 넥시움정 20 ㎎/T    1T  qd  (아침 식전 30~60분) 
 > ```
-> 약제 정보: [넥시움정 20㎎](https://www.health.kr/drug/A11AGGGGA5271)
+> 약제 정보: [<mark style="color:blue;">넥시움정 20 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5271)
 >
 > _✽활동성 궤양·출혈이 없는 환자의 예방 처방. NSAID 필요성과 심혈관·신장 위험을 재평가하고, 궤양 출혈 기왕력 등 위험이 매우 높으면 NSAID 회피를 우선함. 궤양 치유 후에도 재투여가 불가피하고 금기가 없다면 COX-2 억제제 + PPI를 고려함. 활동성 궤양·위장관 출혈에서는 celecoxib를 사용하지 않음. 점막보호제를 예방 목적으로 일률적으로 추가하지 않음. Esomeprazole 20 ㎎은 NSAID 관련 궤양 예방 용량으로, 위염용 10 ㎎ 제품과 적응증·용량이 다름._
 
@@ -480,7 +482,7 @@ flowchart TD
 > * 신장 기능이 나쁘면 복용 전에 알리십시오. 마그밀·마그밀에스는 신장애 환자가 복용해서는 안 되며, 알마겔도 주의가 필요합니다.
 > * 알마겔은 테트라사이클린계 항생제와 함께 복용하지 마십시오. 2주 정도 복용해도 호전이 없으면 진료를 받으십시오.
 
-> **H2 차단제(가스터 등) 복약 안내**
+> **H2RA(가스터 등) 복약 안내**
 >
 > * 보통 하루 1\~2회 규칙적으로 복용합니다. 취침 전 복용이 야간 산 분비 억제에 효과적입니다.
 > * 증상이 나아져도 처방 기간 동안 임의로 중단하지 마십시오.
@@ -502,7 +504,7 @@ flowchart TD
 >
 > * **타르처럼 끈적한 까만 변(흑색변)이 나오거나 피를 토하는** 경우 → 즉시 응급실
 > * 음식이 완전히 걸려 침도 삼키기 어렵거나 호흡이 불편한 경우 → 즉시 응급실
-> * 새로 발생하거나 진행하는 연하곤란·연하통, 지속적인 비의도적 체중 감소 → 신속한 진료 및 내시경 평가
+> * 새로 발생하거나 진행하는 삼킴곤란·삼킴통증, 지속적인 비의도적 체중 감소 → 신속한 진료 및 내시경 평가
 > * **예정된 재평가 시점에도 증상이 나아지지 않는** 경우 → 재방문. 가스모틴은 보통 2주, 모티리톤은 약 4주, 위염용 펙수클루 10 ㎎은 2주에 재평가; 그 전이라도 악화되면 진료
 > * 약 복용 후 호흡곤란·입술 또는 혀의 부종·실신 → 복용 중단 후 **즉시 119 또는 응급실**; 새 황달·진한 소변·심한 전신 발진 → 복용 중단 후 **당일 진료**
 
@@ -526,7 +528,8 @@ flowchart TD
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 * [건강보험심사평가원. 약제급여기준 및 의약품안전사용서비스(DUR).](https://www.hira.or.kr) - 약제별 급여기준과 병용·연령·용량·투여기간 주의 정보
 
 확인 기준일 : 2026. 11. 2.
@@ -570,12 +573,12 @@ flowchart TD
 
 * **타르처럼 끈적한 까만 변이 나오거나 피를 토하는** 경우 → 즉시 응급실
 * **음식이 완전히 걸려 침도 삼키기 어렵거나 호흡이 불편한** 경우 → 즉시 응급실
-* **새로 발생하거나 진행하는 연하곤란·연하통, 원인 모를 체중 감소** → 신속히 진료
+* **새로 발생하거나 진행하는 삼킴곤란·삼킴통증, 원인 모를 체중 감소** → 신속히 진료
 * 계속 토해 물도 마시기 어렵거나 탈수 증상이 있으면 → **당일 진료**
 * 새 황달 또는 복통과 발열·오한이 있으면 → **당일 진료**; 의식이 흐려지거나 실신하면 **즉시 응급실**
 * 약 복용 후 호흡곤란·입술 또는 혀의 부종·실신이 생기면 → 복용을 중단하고 **즉시 119 또는 응급실**
 * **처방된 치료 기간이 끝나도 증상이 지속되는** 경우 → 외래 재방문; 증상이 악화되거나 경고 증상이 생기면 더 일찍 진료
-* 새로 생긴 증상과 함께 빈혈·출혈·반복 구토·연하곤란·체중 감소가 있거나 위암 가족력이 있으면 내시경 필요성을 신속히 평가해야 합니다.
+* 새로 생긴 증상과 함께 빈혈·출혈·반복 구토·삼킴곤란·체중 감소가 있거나 위암 가족력이 있으면 내시경 필요성을 신속히 평가해야 합니다.
 
 {% hint style="info" %}
 **위 내시경 검진 안내**: 만 40세 이상은 국가암검진에서 2년마다 위암 검진을 받을 수 있으며, 위내시경 검사를 받는 것이 권장됩니다. 75세 이상은 건강 상태에 따라 의사와 상의해 검진 여부를 정합니다. 검진은 위축성 위염·장상피화생 같은 위암 위험 병변과 조기 위암을 발견하는 데 도움이 됩니다.

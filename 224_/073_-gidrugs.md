@@ -280,7 +280,7 @@
 ### <mark style="color:orange;">비흡수성 항생제 (Non-absorbable antibiotic)</mark>
 
 * 작용 : 장내 세균 활동을 억제하여 탄수화물 발효 감소
-* 대상 : 임상 소견과 위험 인자 또는 검사로 SIBO가 뒷받침되는 환자
+* 대상 : 임상 소견과 위험인자 또는 검사로 SIBO가 뒷받침되는 환자
   * 단순 복부 팽만만으로 반복 경험적 투여하지 않음
 * 부작용 : 부종, 구역, 어지럼, 가스
 * **rifaximin** : SIBO에 400 ㎎ tid × 7\~14일(허가 외 요법); 최적 용량·기간은 확립되지 않음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">노르믹스</mark>](https://www.health.kr/drug/A11AOOOOO0736)<mark style="color:blue;">]</mark>
@@ -604,7 +604,7 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">ACG GERD �
 * 대사 : 간 CYP2C19·3A4. CYP2C19 유전형에 따라 약물 노출과 산 억제 효과가 달라짐(급속 대사형에서 효과 감소 가능). 영향의 크기는 성분별로 다르며 rabeprazole·esomeprazole에서 상대적으로 작음
 * 약물 상호작용 : CYP2C19 억제에 의한 clopidogrel 활성화 저해, 위산 의존 흡수 약제 흡수 감소; 일부 PPI는 diazepam·warfarin·phenytoin 등의 대사에도 영향
   * clopidogrel 병용 : 위장관 출혈 위험이 높아 예방이 필요한 환자(출혈 기왕력, 이중 항혈소판요법, 항응고제·스테로이드 병용, 고령 등)에서는 PPI를 과도하게 회피하지 않되, omeprazole과 esomeprazole 병용은 피하고 pantoprazole 등 대안을 우선 고려. 약력학적 항혈소판 효과 감소와 실제 심혈관 사건 증가 여부는 구분함. P-CAB도 성분별 상호작용이 있으며 vonoprazan은 CYP2C19 억제로 clopidogrel의 항혈소판 효과를 감소시킬 수 있음 <mark style="color:$info;">\[Eur J Clin Pharmacol 2022]</mark>
-* 안전성 : 장 감염 위험이 소폭 증가할 수 있음. 폐렴·골절·CKD·치매·당뇨병 등은 주로 관찰 연구의 연관성이며 인과관계는 확립되지 않음. 급성 세뇨관간질성 신염은 드물지만 인정되는 약물이상반응으로, 치료 중 어느 시점에도 발생할 수 있으므로, 의심이 되는 경우 중단·평가. 확실한 적응증에서는 이득이 위험보다 크며, 저마그네슘혈증·비타민 B12 결핍 등은 위험 인자와 증상에 따라 평가
+* 안전성 : 장 감염 위험이 소폭 증가할 수 있음. 폐렴·골절·CKD·치매·당뇨병 등은 주로 관찰 연구의 연관성이며 인과관계는 확립되지 않음. 급성 세뇨관간질성 신염은 드물지만 인정되는 약물이상반응으로, 치료 중 어느 시점에도 발생할 수 있으므로, 의심이 되는 경우 중단·평가. 확실한 적응증에서는 이득이 위험보다 크며, 저마그네슘혈증·비타민 B12 결핍 등은 위험인자와 증상에 따라 평가
 
 {% hint style="info" %}
 **PPI 감량·중단 원칙** (AGA 2022 및 IPF 지침 반영)\

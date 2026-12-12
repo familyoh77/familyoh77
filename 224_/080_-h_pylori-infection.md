@@ -53,6 +53,7 @@
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
+* **(당일)** 혈역학적으로 안정적이나 새로 발생한 토혈·흑색변  `상부위장관 출혈`
 * **(당일)** 반복 구토, 경구 섭취 불가·탈수 `위출구 폐쇄`
 * **(당일)** 제균 치료 중·후 심한 설사 또는 혈변 `C. difficile 감염` `항생제 관련 출혈성 대장염`
 * 진행성 삼킴곤란, 의도하지 않은 체중 감소, 철결핍빈혈 `위암` `식도암`
@@ -75,7 +76,7 @@
 * 위 MALT 림프종
 * 조기 위암 내시경 절제 후(이시성 재발 예방)
 * 경고 증상이 없고 내시경을 우선 시행할 필요가 낮은 소화불량 환자에서 비침습 검사-치료 전략 고려
-  * 국제 지침의 만 ＜60세 기준을 그대로 적용하지 않음. 국내에서는 주로 ＜40세이고 경고 증상·주요 위암 위험 인자가 없는 경우 고려하며, ≥40세에서 새로운 증상 출현·위암 가족력·최근 내시경 결과와 임상 경과에 따라 내시경을 우선 검토
+  * 국제 지침의 만 ＜60세 기준을 그대로 적용하지 않음. 국내에서는 주로 ＜40세이고 경고 증상·주요 위암 위험인자가 없는 경우 고려하며, ≥40세에서 새로운 증상 출현·위암 가족력·최근 내시경 결과와 임상 경과에 따라 내시경을 우선 검토
 * 소화성 궤양 병력이 있으면서 저용량 aspirin을 장기 투여하는 환자
 * NSAID 장기 투여를 새로 시작하는 환자
 * 원인 불명 철결핍빈혈(출혈·흡수장애 등 원인 평가와 병행), 면역혈소판감소증(ITP; 종전 명칭 특발성 혈소판감소성 자반증)
@@ -111,7 +112,7 @@
 * 내시경 우선 여부 : 경고 증상·위암 고위험 소견이 있으면 비침습 검사-치료 전략만으로 내시경을 지연하지 않음
 * 감수성 결과 해석 : DPO-PCR의 흔한 23S rRNA 변이 미검출은 검사에 포함되지 않은 내성까지 배제하지 않음. 이전 제균 실패·macrolide 투여 이력과 함께 해석
 * PCR 검사가 불가할 때 : 문진·이전 처방전·확인 가능한 투약 이력 조회로 과거 macrolide 투여를 확인. 투여 기록이 없다는 것만으로 과거 투여를 배제하지 않음. 과거 투여는 clarithromycin 내성 위험을 높이므로 비clarithromycin 요법을 우선 고려 <mark style="color:$info;">\[Korean J Gastroenterol 2026]</mark>
-* 검사 전 휴약 : 위음성 방지를 위해 UBT·대변항원검사는 항생제·bismuth 종료 후 최소 4주, PPI·P-CAB 종료 후 최소 2주 뒤 시행. 중단 기간에는 필요시 H2 차단제 또는 제산제로 대체할 수 있음. H2 차단제는 UBT 민감도를 낮출 수 있으므로 가능하면 검사 전 24\~48시간 중단하되, 검사기관 안내를 우선함
+* 검사 전 휴약 : 위음성 방지를 위해 UBT·대변항원검사는 항생제·bismuth 종료 후 최소 4주, PPI·P-CAB 종료 후 최소 2주 뒤 시행. 중단 기간에는 필요시 H2RA 또는 제산제로 대체할 수 있음. H2RA는 UBT 민감도를 낮출 수 있으므로 가능하면 검사 전 24\~48시간 중단하되, 검사기관 안내를 우선함
 * 혈청 항체 검사는 항체가 치료 후 수개월\~수년간 유지될 수 있으므로 추적 검사로 사용하지 않음
 * 상부위장관 출혈(UGIB) 급성기 검사 주의 : 활동성 출혈 시 위 내 혈액이 RUT·조직 검사의 민감도를 현저히 낮춰 위음성을 초래할 수 있음; 급성기에 음성이더라도 감염을 배제하지 않으며, 출혈 호전 및 적절한 휴약 후 UBT 등으로 재검
 
@@ -152,7 +153,7 @@ flowchart TD
     C -- "음성" --> D["<u>위음성 요인 평가</u><br/>•PPI·항생제·출혈 등 확인<br/>•임상적 의심도 평가"]
     D --> D2["적절한 조건에서 재검 필요?"]
     D2 -- "예" --> B
-    D2 -- "아니오" --> T["<u>다른 원인 평가</u><br/>•증상·위험 인자에 따라 검사·추적"]
+    D2 -- "아니오" --> T["<u>다른 원인 평가</u><br/>•증상·위험인자에 따라 검사·추적"]
 
     classDef neutral fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef question fill:#fff9c4,stroke:#ffe082
@@ -353,7 +354,7 @@ P-CAB 기반 3제의 허가 기간은 성분별로 다름. tegoprazan은 bid × 
 * 대상 : 증상 호전 여부와 무관하게 제균 치료를 받은 모든 환자
 * 방법 : UBT 선호 (정확도가 높고 비침습); 내시경 추적이 필요한 경우 조직 검사
   * UBT와 검증된 monoclonal 대변항원검사 모두 제균 확인에 사용 가능. 국내에서는 UBT가 널리 사용되며 검사 가용성·정확도를 고려하여 선택
-* 시기 : 항생제·bismuth 종료 후 최소 4주, PPI·P-CAB 종료 후 최소 2주 뒤 시행. 중단 기간에는 필요시 H2 차단제 또는 제산제 사용
+* 시기 : 항생제·bismuth 종료 후 최소 4주, PPI·P-CAB 종료 후 최소 2주 뒤 시행. 중단 기간에는 필요시 H2RA 또는 제산제 사용
 * 위궤양 : 치유 확인 및 악성 병변 배제를 위해 일반적으로 진단·치료 시작 후 6\~8주경 추적 내시경 고려
 * 합병증 없는 십이지장궤양 : 증상이 호전되고 제균 성공이 확인되면 routine 추적 내시경은 일반적으로 불필요
 * 위축성 위염·장상피화생, 위선종·조기 위암 절제 후 등 위암 고위험군은 제균 성공 후에도 기존 기준에 따른 내시경 추적을 지속
@@ -383,7 +384,7 @@ P-CAB 기반 3제의 허가 기간은 성분별로 다름. tegoprazan은 bid × 
 > 후라시닐 250 ㎎/T   2T   bid   (아침·저녁 식후)
 > ※ 총 10일; metronidazole 복용 중 및 종료 후 최소 3일까지 금주
 > ```
-> 약제 정보: [판토록정 40㎎](https://www.health.kr/drug/2010102700001) · [클래리시드필름코팅정 250㎎](https://www.health.kr/drug/A11AOOOOO0791) · [파목신캡슐 500㎎](https://www.health.kr/drug/A11A0570A0284) · [후라시닐정 250㎎](https://www.health.kr/drug/A11A0100A0080)
+> 약제 정보: [<mark style="color:blue;">판토록정 40 ㎎</mark>](https://www.health.kr/drug/2010102700001) · [<mark style="color:blue;">클래리시드필름코팅정 250 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO0791) · [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284) · [<mark style="color:blue;">후라시닐정 250 ㎎</mark>](https://www.health.kr/drug/A11A0100A0080)
 >
 > _✽2025년 국내 개정 지침의 주요 경험적 요법. 과거 macrolide 투여 및 clarithromycin·metronidazole 이중내성 위험을 평가. 실패 후 고전적 bismuth 4제 구제요법 고려. 클래리시드 필름코팅정 250 ㎎ 2정이 1회 500 ㎎이며, 서방형(엑스엘)으로 대체하지 않음_
 
@@ -395,7 +396,7 @@ P-CAB 기반 3제의 허가 기간은 성분별로 다름. tegoprazan은 bid × 
 > 파목신 500 ㎎/C   2C   bid   (아침·저녁 식후)
 > ※ 총 7일; clarithromycin 감수성 확인이 전제
 > ```
-> 약제 정보: [판토록정 40㎎](https://www.health.kr/drug/2010102700001) · [클래리시드필름코팅정 250㎎](https://www.health.kr/drug/A11AOOOOO0791) · [파목신캡슐 500㎎](https://www.health.kr/drug/A11A0570A0284)
+> 약제 정보: [<mark style="color:blue;">판토록정 40 ㎎</mark>](https://www.health.kr/drug/2010102700001) · [<mark style="color:blue;">클래리시드필름코팅정 250 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO0791) · [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284)
 >
 > _✽국내 맞춤 치료 권고 기간은 7일. 감수성 미확인 환자에게 이 7일 처방을 경험적으로 적용하지 않음. 이하 amoxicillin 1 g/회는 파목신 500 ㎎ 2캡슐이며, 250 ㎎ 제형이면 4캡슐이므로 함량 확인_
 
@@ -410,7 +411,7 @@ P-CAB 기반 3제의 허가 기간은 성분별로 다름. tegoprazan은 bid × 
 > ※ 약제별 공복 복용 조건이 달라 개별 복약 시간표 안내. Tetracycline 마지막 복용은 취침 직전을 피하고, 충분한 물과 복용 후 30분 이상 눕지 않기
 > ※ 유제품·제산제·철분제와 2시간 이상 간격
 > ```
-> 약제 정보: [판토록정 40㎎](https://www.health.kr/drug/2010102700001) · [데놀정 300㎎](https://www.health.kr/drug/A11AOOOOO0795) · [후라시닐정 250㎎](https://www.health.kr/drug/A11A0100A0080) · [테라싸이클린캡슐 250㎎](https://www.health.kr/drug/A11A0120A0035)
+> 약제 정보: [<mark style="color:blue;">판토록정 40 ㎎</mark>](https://www.health.kr/drug/2010102700001) · [<mark style="color:blue;">데놀정 300 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO0795) · [<mark style="color:blue;">후라시닐정 250 ㎎</mark>](https://www.health.kr/drug/A11A0100A0080) · [<mark style="color:blue;">테라싸이클린캡슐 250 ㎎</mark>](https://www.health.kr/drug/A11A0120A0035)
 >
 > _✽후라시닐은 250 ㎎ 2정이 1회 500 ㎎, 테라싸이클린은 250 ㎎ 2캡슐이 1회 500 ㎎. Clarithromycin 내성 맞춤 초치료는 10일, 국내 구제요법은 10\~14일 권고. 이 예는 14일 처방이며 데놀·tetracycline의 지침 기반 병용과 품목 허가 차이는 본문 참조_
 
@@ -423,7 +424,7 @@ P-CAB 기반 3제의 허가 기간은 성분별로 다름. tegoprazan은 bid × 
 > ※ 총 14일; 이전 fluoroquinolone 투여력이 없거나 감수성 확인 시, 신기능·금기 점검 후 사용
 > ※ 철·아연·칼슘 제제, Al/Mg 제산제와 전후 2시간 간격
 > ```
-> 약제 정보: [판토록정 40㎎](https://www.health.kr/drug/2010102700001) · [크라비트정 500㎎](https://www.health.kr/drug/A11AOOOOO7621) · [파목신캡슐 500㎎](https://www.health.kr/drug/A11A0570A0284)
+> 약제 정보: [<mark style="color:blue;">판토록정 40 ㎎</mark>](https://www.health.kr/drug/2010102700001) · [<mark style="color:blue;">크라비트정 500 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO7621) · [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284)
 >
 > _✽H. pylori 제균 목적의 levofloxacin 사용은 허가 외 사용. Bismuth 4제 실패 후 전문의 평가하에 선택. 건염·건파열, 신경계 이상 및 QT 연장 위험과 신기능에 따른 용량 조정 고려_
 
@@ -435,7 +436,7 @@ P-CAB 기반 3제의 허가 기간은 성분별로 다름. tegoprazan은 bid × 
 > 파목신 500 ㎎/C   2C   bid   (아침·저녁 식후)
 > ※ 총 7일; clarithromycin 감수성 확인
 > ```
-> 약제 정보: [케이캡정 50㎎](https://www.health.kr/drug/2018070600004) · [클래리시드필름코팅정 250㎎](https://www.health.kr/drug/A11AOOOOO0791) · [파목신캡슐 500㎎](https://www.health.kr/drug/A11A0570A0284)
+> 약제 정보: [<mark style="color:blue;">케이캡정 50 ㎎</mark>](https://www.health.kr/drug/2018070600004) · [<mark style="color:blue;">클래리시드필름코팅정 250 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO0791) · [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284)
 >
 > _✽제균 허가 적응증은 소화성 궤양 및/또는 만성 위축성 위염, 기간은 7일. 급여는 소화성 궤양 환자의 허가 병용요법에 인정되며, 14일 연장 처방은 허가 외 사용으로 구분_
 
@@ -447,7 +448,7 @@ P-CAB 기반 3제의 허가 기간은 성분별로 다름. tegoprazan은 bid × 
 > 파목신 500 ㎎/C   2C   bid   (아침·저녁 식후)
 > ※ 총 14일; clarithromycin 감수성 확인
 > ```
-> 약제 정보: [펙수클루정 40㎎](https://www.health.kr/drug/2022010300016) · [클래리시드필름코팅정 250㎎](https://www.health.kr/drug/A11AOOOOO0791) · [파목신캡슐 500㎎](https://www.health.kr/drug/A11A0570A0284)
+> 약제 정보: [<mark style="color:blue;">펙수클루정 40 ㎎</mark>](https://www.health.kr/drug/2022010300016) · [<mark style="color:blue;">클래리시드필름코팅정 250 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO0791) · [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284)
 >
 > _✽허가 병용요법은 fexuprazan 40 ㎎·amoxicillin 1 g·clarithromycin 500 ㎎ 각각 1일 2회 14일. Tegoprazan 7일 요법과 혼동하지 않으며, 제균 목적 fexuprazan은 현행 급여 인정 대상에 포함되지 않아 해당 약값 전액 본인부담 <mark style="color:$info;">\[품목 허가사항]</mark>_
 
@@ -511,7 +512,8 @@ P-CAB 기반 3제의 허가 기간은 성분별로 다름. tegoprazan은 bid × 
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 * [건강보험심사평가원 보험인정기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrList.do?pgmid=HIRAA030069000410) : PPI(2022-268호), bismuth(2022-111호), tegoprazan(2023-120호), fexuprazan(2025-189호)의 제균 관련 기준 및 이후 변경 고시 확인. 임상 적응증 확대와 급여 인정은 구분
 
 ✽ 임상 근거·허가·공개 급여자료 검토일 : 2026-11-08 (파목신·데놀·크라비트·테라싸이클린은 식약처, 클래리시드·후라시닐은 약학정보원 허가정보로 대조)

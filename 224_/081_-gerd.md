@@ -28,7 +28,7 @@
 국가·학회별 바렛 식도 진단 기준은 다름. ACG의 ≥1 ㎝ + IM 기준을 명시해 적용하며 아시아 전체에 같은 기준을 일반화하지 않음. 1 ㎝ 미만 불규칙 Z선·원주상피는 이형성이나 가시 병변이 없으면 IM이 있어도 정기 감시를 권고하지 않음 <mark style="color:$info;">\[ACG Barrett 2022; AGA Barrett 감시 2025]</mark>
 {% endhint %}
 
-## <mark style="color:green;">원인 및 위험 인자</mark>
+## <mark style="color:green;">원인</mark>
 
 ### <mark style="color:orange;">병태생리</mark>
 
@@ -46,7 +46,7 @@ _H. pylori_ 제균 후 일부 환자에서 역류성 식도염 증가가 보고�
 **GERD ≠ 산 과다 질환** : GERD는 항역류 장벽 이상, 산성·약산성 역류, 식도 청소 장애 등이 복합적으로 작용하는 질환임
 {% endhint %}
 
-### <mark style="color:orange;">위험 인자</mark>
+### <mark style="color:orange;">위험인자</mark>
 
 * 비만, 과식, 폭식, 음주, 흡연
 * 음식 : 매운 음식, 신 음식, 고지방식, 카페인 (개인차 있음)
@@ -56,7 +56,7 @@ _H. pylori_ 제균 후 일부 환자에서 역류성 식도염 증가가 보고�
 **LES 압력 감소 또는 위배출 지연 약물**
 
 * LES 압력 감소 : nitrate, 일부 CCB, 항콜린제(일부 TCA 포함), theophylline, benzodiazepine
-* 위배출 지연 : opioid, GLP-1 수용체 작용제; opioid는 식도운동장애도 일으킬 수 있음
+* 위배출 지연 : opioid, GLP-1 계열 약제; opioid는 식도운동장애도 일으킬 수 있음
 
 ## <mark style="color:green;">임상 양상</mark>
 
@@ -66,7 +66,7 @@ _H. pylori_ 제균 후 일부 환자에서 역류성 식도염 증가가 보고�
 
 {% hint style="info" %}
 인후 증상, 만성 기침, 쉰 목소리 등은 GERD와 연관될 수 있으나, GERD가 단독 원인인 경우는 제한적이며 과진단에 주의.\
-연하곤란·연하통은 GERD에서 동반될 수 있으나 경고 증상으로 간주하여 구조적·염증성·운동성 식도질환을 평가.\
+삼킴곤란·삼킴통증은 GERD에서 동반될 수 있으나 경고 증상으로 간주하여 구조적·염증성·운동성 식도질환을 평가.\
 전형적 GERD 증상이 없는 경우 식도 외 증상을 GERD만으로 귀인하기 전에 이비인후과·호흡기 질환을 먼저 평가하는 것이 중요
 {% endhint %}
 
@@ -76,19 +76,20 @@ _H. pylori_ 제균 후 일부 환자에서 역류성 식도염 증가가 보고�
 
 * 토혈 또는 흑색변  `상부 위장관 출혈`
 * 음식물이 걸려 침·물도 삼키지 못함  `음식물 매복` `식도 폐쇄`
-* 새로 발생한 심한 흉통, 호흡곤란·식은땀·실신 동반  `급성 관동맥 증후군` `대동맥 박리`
+* 새로 발생한 심한 흉통, 호흡곤란·식은땀·실신 동반  `급성 관상동맥증후군` `대동맥 박리`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* **(당일)** 연하곤란·반복 구토로 경구 섭취가 어렵거나 탈수 동반  `식도 폐쇄` `위출구 폐쇄`
-* 진행성 연하곤란(고형식에서 액체까지 진행), 새로 생긴 연하통  `식도암` `식도 협착` `식도염`
+* **(당일)** 혈역학적으로 안정적이나 새로 발생한 토혈·흑색변  `상부 위장관 출혈`
+* **(당일)** 삼킴곤란·반복 구토로 경구 섭취가 어렵거나 탈수 동반  `식도 폐쇄` `위출구 폐쇄`
+* 진행성 삼킴곤란(고형식에서 액체까지 진행), 새로 생긴 삼킴통증  `식도암` `식도 협착` `식도염`
 * 설명되지 않는 체중 감소(예: 3\~6개월에 ＞5%)  `악성 질환`
 * 설명되지 않는 철결핍빈혈  `잠재성 위장관 출혈`
 * 반복적 구토, 미소화 음식 역류  `위출구 폐쇄` `이완불능증`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 만성 GERD와 추가 위험 인자 3개 이상(50세 초과, 남성, 중심성 비만, 흡연, 바렛 식도·식도선암 직계가족력 등)을 동반한 경우  `바렛 식도`
+* 만성 GERD와 추가 위험인자 3개 이상(50세 초과, 남성, 중심성 비만, 흡연, 바렛 식도·식도선암 직계가족력 등)을 동반한 경우  `바렛 식도`
 * 적절한 복약에도 8주 이상 지속되는 증상  `PPI 불응 증상` `역류 과민` `기능성 가슴쓰림`
 * 심장·폐 평가 후에도 지속되는 흉통·만성 기침  `비심장성 흉통` `식도 외 GERD`
 
@@ -128,8 +129,8 @@ _H. pylori_ 제균 후 일부 환자에서 역류성 식도염 증가가 보고�
 
 <mark style="color:cyan;">**선별 및 추적 내시경**</mark>
 
-* 바렛 식도 선별 : 만성 GERD와 추가 위험 인자 3개 이상을 동반한 경우 고려 <mark style="color:$info;">\[ACG Barrett 2022]</mark>
-  * 추가 위험 인자가 3개 미만이어도 직계가족력 등 뚜렷한 위험이 있으면 개별 판단 <mark style="color:$info;">\[ASGE GERD 2025]</mark>
+* 바렛 식도 선별 : 만성 GERD와 추가 위험인자 3개 이상을 동반한 경우 고려 <mark style="color:$info;">\[ACG Barrett 2022]</mark>
+  * 추가 위험인자가 3개 미만이어도 직계가족력 등 뚜렷한 위험이 있으면 개별 판단 <mark style="color:$info;">\[ASGE GERD 2025]</mark>
 * 소매 위절제술 후 : 증상이 없어도 수술 3년 후, 이후 5년 간격의 선별 내시경을 제안. 근거 수준이 매우 낮은 조건부 권고이므로 기존 검진 일정·위험도에 따라 개별화 <mark style="color:$info;">\[ASGE GERD 2025]</mark>
 * LA grade C/D 식도염 : 치료 약 8\~12주 후 치유 및 가려진 바렛 식도 확인을 위한 재검. LA B에서도 바렛 식도가 염증에 가려질 수 있으므로 치료 후 재평가 고려 <mark style="color:$info;">\[ACG GERD 2022; ACG Barrett 2022]</mark>
 * 증상 조절만을 목적으로 한 routine 반복 검사는 불필요. 새로운 경고 증상·협착·바렛 식도 감시는 별도 적응증
@@ -145,7 +146,7 @@ _H. pylori_ 제균 후 일부 환자에서 역류성 식도염 증가가 보고�
 <table><thead><tr><th width="126.52630615234375">등급</th><th>내시경 소견</th><th>임상적 의의</th></tr></thead><tbody><tr><td><strong>LA Grade A</strong></td><td>하나 이상의 점막 결손이 각각 ≤5 ㎜이고 두 점막 주름의 정상부 사이로 이어지지 않음</td><td>무증상인에서도 관찰 가능; 단독으로는 확정적 GERD 근거가 아님</td></tr><tr><td><strong>LA Grade B</strong></td><td>하나 이상의 점막 결손이 ＞5 ㎜이지만 두 점막 주름의 정상부 사이로 이어지지 않음</td><td>Lyon Consensus 2.0에서 확정적 GERD 근거</td></tr><tr><td><strong>LA Grade C</strong></td><td>둘 이상의 점막 주름 사이로 이어지지만 전체 식도 둘레의 ＜75%</td><td>중증 EE; 장기 유지 치료 또는 항역류 중재 고려</td></tr><tr><td><strong>LA Grade D</strong></td><td>전체 식도 둘레의 ≥75%에 걸친 점막 결손</td><td>중증 EE; 적극적 치료 및 치료 후 내시경 재평가</td></tr></tbody></table>
 
 * 일반 식도 점막 조직검사만으로 GERD를 확진하지 않음. 호산구성 식도염 감별 및 바렛 식도 확인 등 명확한 목적에 따라 시행
-* PPI 불응 증상·연하곤란·음식물 매복에서 호산구성 식도염을 평가할 때는 정상처럼 보이는 점막도 생검. 적어도 2개 식도 높이에서 총 6개 이상 생검을 시행하며, 진단 내시경 전 PPI 중단 가능 여부를 검토 <mark style="color:$info;">\[ACG EoE 2025]</mark>
+* PPI 불응 증상·삼킴곤란·음식물 매복에서 호산구성 식도염을 평가할 때는 정상처럼 보이는 점막도 생검. 적어도 2개 식도 높이에서 총 6개 이상 생검을 시행하며, 진단 내시경 전 PPI 중단 가능 여부를 검토 <mark style="color:$info;">\[ACG EoE 2025]</mark>
 
 #### <mark style="color:$primary;">보행 식도 역류 모니터링</mark>
 
@@ -177,13 +178,13 @@ _H. pylori_ 제균 후 일부 환자에서 역류성 식도염 증가가 보고�
 
 * GERD 진단을 위한 routine 실험실 검사는 없음
 * 출혈·철결핍빈혈이 의심되면 CBC 및 ferritin 등 철대사 검사와 내시경 평가
-* 장기 PPI 사용만을 이유로 Vit B12·Mg·신기능을 일률적으로 검사하지 않으며, 위험 인자 또는 임상적 의심이 있을 때 선택적으로 시행
+* 장기 PPI 사용만을 이유로 Vit B12·Mg·신기능을 일률적으로 검사하지 않으며, 위험인자 또는 임상적 의심이 있을 때 선택적으로 시행
 
 ### <mark style="color:orange;">감별</mark>
 
 #### <mark style="color:$primary;">질환별 감별 포인트</mark>
 
-<table><thead><tr><th width="210">질환</th><th>감별 포인트</th></tr></thead><tbody><tr><td><strong>급성 관동맥 증후군</strong></td><td>흉통 시 먼저 배제 필수; 임상 위험도에 따라 ECG, 심근 troponin</td></tr><tr><td><strong>기능성 소화불량 (FD)</strong></td><td>식후 포만감·조기 포만감·명치 통증/작열감이 주증상; FD-GERD overlap도 흔함</td></tr><tr><td><strong>소화성 궤양</strong></td><td>상복부 통증 양상만으로 구분하기 어려움; 위험 인자·경고 증상에 따라 <em>H. pylori</em> 검사 또는 내시경</td></tr><tr><td><strong>호산구성 식도염</strong></td><td>연하곤란·음식물 매복·아토피 병력; 여러 식도 부위 조직검사에서 eosinophil ≥15/HPF 및 다른 원인 배제</td></tr><tr><td><strong>이완불능증 (achalasia)</strong></td><td>고형식·액체 모두 연하곤란, 체중 감소·미소화 음식 역류; 고해상도 식도압력검사로 확진</td></tr></tbody></table>
+<table><thead><tr><th width="210">질환</th><th>감별 포인트</th></tr></thead><tbody><tr><td><strong>급성 관상동맥증후군</strong></td><td>흉통 시 먼저 배제 필수; 임상 위험도에 따라 ECG, 심근 troponin</td></tr><tr><td><strong>기능성 소화불량 (FD)</strong></td><td>식후 포만감·조기 포만감·명치 통증/작열감이 주증상; FD-GERD overlap도 흔함</td></tr><tr><td><strong>소화성 궤양</strong></td><td>상복부 통증 양상만으로 구분하기 어려움; 위험인자·경고 증상에 따라 <em>H. pylori</em> 검사 또는 내시경</td></tr><tr><td><strong>호산구성 식도염</strong></td><td>삼킴곤란·음식물 매복·아토피 병력; 여러 식도 부위 조직검사에서 eosinophil ≥15/HPF 및 다른 원인 배제</td></tr><tr><td><strong>이완불능증 (achalasia)</strong></td><td>고형식·액체 모두 삼킴곤란, 체중 감소·미소화 음식 역류; 고해상도 식도압력검사로 확진</td></tr></tbody></table>
 
 ☞ [위염, 기능성 소화불량, GERD 감별](078_-gastritis.md#gerd)
 
@@ -422,7 +423,7 @@ flowchart TD
 * GERD가 객관적으로 입증되지 않은 채 PPI를 계속 투여하는 경우 시작 후 12개월 이내에 지속 필요성과 용량을 재평가하고, 장기 투여가 필요하면 내시경·역류 검사로 GERD 입증을 고려(진단 참조) <mark style="color:$info;">\[AGA GERD 2022]</mark>
 
 {% hint style="danger" %}
-**PPI 장기 사용 관련 부작용** : 골절·폐렴·CKD 등은 주로 관찰연구의 연관성이며 인과관계가 확립되지 않음. 장감염 위험은 소폭 증가할 수 있고 저마그네슘혈증·Vit B12 결핍은 위험도에 따라 평가. 드문 급성 세뇨관간질성 신염은 인정되는 약물이상반응으로 의심 시 중단·평가. 명확한 적응증이 있다면 이득이 위험을 상회하는 경우가 많음. 장기 사용 시 적응증과 최소 유효 용량을 정기적으로 재평가하고, 검사실 모니터링은 위험 인자·임상적 의심이 있을 때 선택적으로 시행
+**PPI 장기 사용 관련 부작용** : 골절·폐렴·CKD 등은 주로 관찰연구의 연관성이며 인과관계가 확립되지 않음. 장감염 위험은 소폭 증가할 수 있고 저마그네슘혈증·Vit B12 결핍은 위험도에 따라 평가. 드문 급성 세뇨관간질성 신염은 인정되는 약물이상반응으로 의심 시 중단·평가. 명확한 적응증이 있다면 이득이 위험을 상회하는 경우가 많음. 장기 사용 시 적응증과 최소 유효 용량을 정기적으로 재평가하고, 검사실 모니터링은 위험인자·임상적 의심이 있을 때 선택적으로 시행
 
 **CYP450 약물 상호작용** : omeprazole·esomeprazole + 클로피도그렐 병용 시 CYP2C19 억제로 활성 대사체가 감소할 수 있음; omeprazole·esomeprazole 병용은 피하고 pantoprazole 등 대안을 우선 고려. 약력학적 영향과 실제 심혈관 사건 증가 여부는 구분. 장기 사용 중단 후 일시적 반동성 증상이 생길 수 있으며 즉시 중단 또는 단계적 감량을 환자별로 선택
 {% endhint %}
@@ -539,8 +540,7 @@ flowchart TD
 * 생활요법(소식, 취침 전 음식 회피, 침상 상체 거상)이 우선
 * 경증 : 알루미늄·마그네슘 또는 칼슘 함유 제산제, alginate를 단기·필요시 사용
   * 칼슘 제산제는 고용량 반복 복용 시 반동성 위산 분비가 있을 수 있음
-* 효과 불충분 시 : famotidine 등 H2RA
-* 증상이 심하거나 지속되면 PPI를 고려하되, 치료 필요성과 성분·제품별 주의사항을 함께 평가
+* 효과 불충분 시 : 산 억제가 필요하면 omeprazole 또는 famotidine을 증상 중증도와 치료 필요성에 따라 선택하며, 두 약제 사이에 고정된 선택 순서는 없음 (☞ [소화기계 약제](073_-gidrugs.md))
 * 대규모 관찰연구는 PPI가 주요 기형 유발 약물일 가능성이 낮음을 지지함
   * 한국의 약 270만 임신 코호트에서는 주분석상 주요 기형·심장 기형의 작은 위험 증가가 관찰되었으나 형제자매 비교에서는 연관성이 확인되지 않음 <mark style="color:$info;">\[N Engl J Med 2010; JAMA Netw Open 2023]</mark>
 
@@ -575,8 +575,8 @@ flowchart TD
 
 * 적응증 : 객관적으로 확인된 GERD에서 최적 약물치료에도 troublesome regurgitation이 지속되거나, LA grade C/D 식도염·큰 hiatal hernia가 있거나, 충분한 설명 후 장기 약물치료 대신 중재를 선호하는 경우. 전문 기관에 의뢰하여 고려
 * 시술 전 이완불능증 배제와 식도운동 평가가 필요
-* 복강경 Nissen fundoplication : 표준 수술 치료. 증상 조절 효과는 최적 PPI 치료와 비슷하나 연하곤란·gas bloat syndrome 등 부작용이 있음
-* 자기 괄약근 보조 장치(MSA, LINX®) : regurgitation 우세 GERD에서 선택 가능. 시술 후 연하곤란이 흔함
+* 복강경 Nissen fundoplication : 표준 수술 치료. 증상 조절 효과는 최적 PPI 치료와 비슷하나 삼킴곤란·gas bloat syndrome 등 부작용이 있음
+* 자기 괄약근 보조 장치(MSA, LINX®) : regurgitation 우세 GERD에서 선택 가능. 시술 후 삼킴곤란이 흔함
 * 경구 내시경 무절개 위저 성형술(TIF) : hiatal hernia가 작고(≤2 ㎝) 중증 식도염이 없는 선택 환자에서 고려 <mark style="color:$info;">\[ASGE GERD 2025]</mark>
 * 비만 환자에서 수술이 필요하면 Roux-en-Y gastric bypass를 항역류 선택지로 고려. sleeve gastrectomy는 GERD를 악화시킬 수 있음
 
@@ -594,10 +594,10 @@ flowchart TD
 > **처방례 1. NERD / 경증·간헐적 증상**
 >
 > ```
-> 동아가스터정 20 ㎎/T   1T   bid   × 2주
+> 가스터정 20 ㎎/T   1T   bid   × 2주
 > 알마겔현탁액 15 ㎖/P(almagate 1 g)   1P   식후 30분~1시간 필요시
 > ```
-> 약제 정보: [동아가스터정 20㎎](https://www.health.kr/drug/A11A0150B0001) · [알마겔현탁액 1g/15㎖](https://www.health.kr/drug/A11A0450A0370)
+> 약제 정보: [<mark style="color:blue;">가스터정 20 ㎎</mark>](https://www.health.kr/drug/A11A0150B0001) · [<mark style="color:blue;">알마겔현탁액 1 g/15 ㎖</mark>](https://www.health.kr/drug/A11A0450A0370)
 >
 > _✽경증 또는 NERD에서 H2RA를 1\~2주 단기 투여. 증상 호전 후 필요시(prn) 투여로 전환 가능. 제산제는 필요한 경우에만 단기 보조 사용하며 최대 1일 3회 및 필요시 취침 전 1회를 넘지 않음. 신기능·다른 경구약과의 간격을 확인. 불편한 증상이 지속되는 NERD는 PPI 또는 NERD 적응증이 있는 P-CAB 초기 치료를 우선 검토._
 
@@ -607,7 +607,7 @@ flowchart TD
 > 덱실란트디알캡슐 60 ㎎/C   1C   qd (식사 무관)   × 8주
 > 거드액 1.25 g/25 ㎖   1P   tid (공복, 잔여 증상 시 선택적 추가)
 > ```
-> 약제 정보: [덱실란트디알캡슐 60㎎](https://www.health.kr/drug/2012102300008) · [거드액 1.25g/25㎖](https://www.health.kr/drug/2018120300069)
+> 약제 정보: [<mark style="color:blue;">덱실란트디알캡슐 60 ㎎</mark>](https://www.health.kr/drug/2012102300008) · [<mark style="color:blue;">거드액 1.25 g/25 ㎖</mark>](https://www.health.kr/drug/2018120300069)
 >
 > _✽ERD에 대한 dexlansoprazole 치유 용량 8주. dexlansoprazole은 이중 지연 방출로 복용 시간 제약이 적음. 거드액 25 ㎖ 1포는 알긴산나트륨 1.25 g. 잔여 역류 증상에 선택적으로 추가하며 필수 초기 병용은 아님. 알긴산나트륨 단일제는 공복 투여._
 
@@ -617,7 +617,7 @@ flowchart TD
 > 케이캡정 50 ㎎/T   1T   qd (식사 무관)   ×4주 후 평가(필요시 4주 추가)
 > 알마겔현탁액 15 ㎖/P(almagate 1 g)   1P   식후 30분~1시간 필요시
 > ```
-> 약제 정보: [케이캡정 50㎎](https://www.health.kr/drug/2018070600004) · [알마겔현탁액 1g/15㎖](https://www.health.kr/drug/A11A0450A0370)
+> 약제 정보: [<mark style="color:blue;">케이캡정 50 ㎎</mark>](https://www.health.kr/drug/2018070600004) · [<mark style="color:blue;">알마겔현탁액 1 g/15 ㎖</mark>](https://www.health.kr/drug/A11A0450A0370)
 >
 > _✽LA grade C/D의 중증 EE, PPI 불충분 반응, CYP2C19 rapid/ultrarapid metabolizer(급속·초고속 대사형) 의심 또는 신속·지속적 산 억제가 필요한 경우 P-CAB을 선택할 수 있음. 4주 평가 후 미치유·증상 지속 시 4주 추가하는 허가 용법을 적용. 지침상 LA C/D 초치료는 8주이며, 증상 호전만으로 치료를 종료하지 않고 치료 약 8\~12주 후 치유 확인 및 지속 유지 전략을 평가. 치유 후 tegoprazan 유지가 필요하면 25 ㎎ qd로 조정할 수 있으며, 중증 식도염 재발·조절 불충분 시에는 유지 용량과 치료 전략을 재평가하되 허가 용량 초과 여부를 구분함. 제산제는 최대 1일 3회 및 필요시 취침 전 1회까지 단기 보조 사용하며 다른 약과의 간격·신기능을 확인._
 
@@ -625,9 +625,9 @@ flowchart TD
 >
 > ```
 > 넥시움정 40 ㎎/T   1T   qd   아침 식전 30~60분
-> 동아가스터정 20 ㎎/T   1T   취침 시   (단기 또는 필요시)
+> 가스터정 20 ㎎/T   1T   취침 시   (단기 또는 필요시)
 > ```
-> 약제 정보: [넥시움정 40㎎](https://www.health.kr/drug/A11AGGGGA5272) · [동아가스터정 20㎎](https://www.health.kr/drug/A11A0150B0001)
+> 약제 정보: [<mark style="color:blue;">넥시움정 40 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5272) · [<mark style="color:blue;">가스터정 20 ㎎</mark>](https://www.health.kr/drug/A11A0150B0001)
 >
 > _✽복용 시간·순응도와 취침 전 식사를 먼저 확인. 최적 PPI에도 야간 가슴쓰림이 지속될 때 취침 전 H2RA를 단기 또는 필요시 추가할 수 있음. 장기 연속 병용 시 tachyphylaxis가 발생. 이 예시는 famotidine의 야간 증상 단기 보조 처방이며, 병용에 대한 급여 인정과 신기능에 따른 용량 조정은 별도로 적용함._
 
@@ -654,7 +654,7 @@ flowchart TD
 
 **장기 복용 모니터링**
 
-* PPI 장기 복용 시 적응증과 최소 유효 용량을 정기적으로 재평가. 혈청 Mg·Vit B12·신기능 검사는 위험 인자 또는 임상적 의심이 있을 때 선택적으로 시행
+* PPI 장기 복용 시 적응증과 최소 유효 용량을 정기적으로 재평가. 혈청 Mg·Vit B12·신기능 검사는 위험인자 또는 임상적 의심이 있을 때 선택적으로 시행
 * 신장 기능 저하 환자는 제산제 복용 전에 알림. MgO·Mg(OH)₂는 신장애 금기이며 almagate는 심한 신장애에서 권고되지 않음; 제산제 성분을 구분
 
 **제산제·alginate와 이상반응 안내**
@@ -662,7 +662,7 @@ flowchart TD
 * 알마겔현탁액은 보통 식후 30분\~1시간, 거드액(알긴산나트륨 단일제)은 공복에 복용하며 서로 복용 시간을 혼동하지 않음
 * almagate는 tetracycline계 항생제와 병용하지 않음. 다른 경구약도 흡수 저하 가능성이 있어 약제별 간격을 적용; levothyroxine은 최소 4시간 분리
 * 호흡곤란·입술/혀 부종·실신은 복용 중단 후 즉시 119 또는 응급실. 새 황달·심한 전신 발진은 중단 후 당일 진료
-* 증상이 악화되거나 새 연하곤란·출혈 등이 생기면 예정된 4\~8주 평가까지 기다리지 않고 진료
+* 증상이 악화되거나 새 삼킴곤란·출혈 등이 생기면 예정된 4\~8주 평가까지 기다리지 않고 진료
 
 ***
 
@@ -696,7 +696,8 @@ flowchart TD
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 * [건강보험심사평가원](https://www.hira.or.kr/) : sodium alginate 경구제(고시 제2022-268호), fexuprazan 경구제(제2025-189호) 등 약제별 급여기준
 
 ***
