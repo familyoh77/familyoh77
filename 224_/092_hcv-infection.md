@@ -18,7 +18,7 @@
 * 감염자의 54\~86% : 만성 간염으로 이행 (B형간염보다 만성화 경향이 높음)
   * 만성 감염자의 15\~56% : 20\~50년 경과 후 간경변증으로 진행
   * 간경변증 환자의 매년 1\~3% : 간세포암종(HCC)으로 진행
-  * 간경변증·HCC 진행 위험 인자 : 고령, 알코올, HBV 또는 HIV 동반 감염, 면역 결핍, 미치료
+  * 간경변증·HCC 진행 위험인자 : 고령, 알코올, HBV 또는 HIV 동반 감염, 면역 결핍, 미치료
 * DAA 치료 시 SVR(지속적 바이러스 반응) 달성률 : 유전자형 무관 95% 이상
   * 과거 인터페론 기반 요법보다 효과와 내약성이 우수함; 과거 치료 성공률은 유전자형·요법에 따라 차이가 큼
 * HCV Ab : 감염 후 평균 8\~9주에 양전하며, 감염자의 97% 이상에서 6개월 내 양전; 회복 여부를 의미하지 않음
@@ -63,31 +63,32 @@
 * 증상 : 복부 불편감, 피로, 구역, 근육통, 관절통, 체중 감소
 * 간외 증상 : 우울, 당뇨병, 만성 신질환, 한랭글로불린혈증, 갑상선질환, 편평태선 등과 연관
   * 원인 미상의 신질환, 피부 혈관염, 관절통, 한랭글로불린혈증 환자에서 C형간염 선별 검사를 적극 고려
-* 간경변 시 : 만성 피로, 황달, 복수, 간성 뇌증, 식도정맥류(문맥압 항진증)
+* 간경변 시 : 만성 피로, 황달, 복수, 간성뇌증, 식도정맥류(문맥압 항진증)
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 혼돈·지남력 장애·의식 저하 → 응급 평가  [간성 뇌증·간부전]
-* 토혈 또는 흑색변 → 응급 평가  [정맥류 출혈 등 상부위장관 출혈]
-* 급성 간손상과 응고장애(INR ≥1.5)에 뇌증 동반 → 응급 평가 및 간이식 가능 기관 연계  [급성 간부전]
-* 복수와 발열·복통 동반 → 응급 평가 및 복수천자  [자발성 세균성 복막염]
-* 발진과 호흡곤란·점막 병변·순환장애 동반 → 약제 중단 및 응급 평가  [중증 약물이상반응]
+* 혼돈·지남력 장애·의식 저하  `간성뇌증` `간부전`
+* 혈역학적 불안정을 동반하거나 대량인 토혈·흑색변  `정맥류 출혈` `상부위장관 출혈`
+* 급성 간손상과 응고장애(INR ≥1.5)에 뇌증 동반  `급성 간부전`
+* 복수와 발열·복통 동반  `자발성 세균성 복막염`
+* 발진과 호흡곤란·점막 병변·순환장애 동반  `중증 약물이상반응`
 
-<mark style="color:$warning;">**당일~수일 내 평가**</mark>
+<mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* 새로 발생하거나 급증하는 복수 → 당일 평가  [간경변증 비대상화]
-* 간경변증 환자의 급격한 신기능 저하 → 당일 평가  [급성 신손상·간신증후군]
-* DAA 치료 중 새 황달·심한 피로·짙은 소변 → 당일 간기능·INR 및 HBV 재활성화 평가  [약물성 간손상·HBV 재활성화·간기능 악화]
-* 간초음파 새 결절 또는 AFP의 유의한 상승 → 수일 내 추가 영상검사 계획  [간세포암종 의심]
+* **(당일)** 혈역학적으로 안정적이나 새로 발생한 토혈·흑색변  `상부위장관 출혈` `정맥류 출혈`
+* **(당일)** 새로 발생하거나 급증하는 복수  `간경변증 비대상화`
+* **(당일)** 간경변증 환자의 급격한 신기능 저하  `급성 신손상` `간신증후군`
+* **(당일)** DAA 치료 중 새로 생긴 황달·심한 피로·짙은 소변  `약물유발 간손상` `HBV 재활성화`
+* 간초음파의 새 결절 또는 AFP의 유의한 상승  `간세포암종`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 혈소판 ＜100,000/㎕와 비장비대 → 간질환 병기 및 문맥압항진증 평가  [진행된 간질환]
-* 치료 종료 후 12주 이상에 HCV RNA 검출 → 재발·재감염 평가 및 재치료 계획  [SVR 미달성]
-* SVR 후 간효소 지속 상승 → 다른 간질환 평가  [대사이상지방간질환·음주·약물성 간손상 등]
-* 지속적 음주 → 금주 지원 및 간질환 추적  [간질환 진행 위험]
+* 혈소판 ＜100,000/㎕와 비장비대  `진행된 간질환` `문맥압항진증`
+* 치료 종료 후 12주 이상에 HCV RNA 검출  `SVR 미달성`
+* SVR 후 간효소 지속 상승  `대사이상지방간질환` `알코올간질환` `약물유발 간손상`
+* 지속적 음주  `간질환 진행`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -143,7 +144,7 @@ flowchart TD
     B -- 양성 ---> D
     B -- 음성 ---> F["대개 현재 감염 없음; 최근 노출·급성 감염 의심 시 RNA 재검"]
     D ---> G["간섬유화·비대상성 병력·기본검사·HBV/HIV·임신·상호작용 평가"]
-    G ---> H{"단순화 치료 적합 여부"}
+    G ---> H["단순화 치료 적합 여부"]
     H -- "초치료이며 제외 조건 없음" ---> I["G/P 8주 또는 SOF/VEL 12주; GT3 간경변증 예외 평가"]
     H -- "이전 치료·HBsAg 양성·임신·HCC·이식
 대상성 간경변증 + (eGFR ＜30 또는 투석) 등" ---> J["개별 치료 전략 및 전문의 평가"]
@@ -151,26 +152,24 @@ flowchart TD
     I ---> L["치료 종료 후 12주 이상에 HCV RNA로 SVR 확인"]
     J ---> L
     K ---> L
-    L ---> M{"SVR 달성?"}
+    L ---> M["SVR 달성?"]
     M -- 아니오 ---> N["재발·재감염 평가 및 재치료"]
-    M -- 예 ---> O{"치료 전 진행된 간섬유화 또는 간경변증?"}
+    M -- 예 ---> O["치료 전 진행된 간섬유화 또는 간경변증?"]
     O -- 예 ---> P["HCC 감시 6개월마다 및 간질환 관리 지속"]
     O -- 아니오 ---> Q["다른 간질환에 따른 추적; 재감염 위험 지속 시 RNA 검사"]
     classDef question fill:#fff9c4,stroke:#ffe082
-    classDef treatment fill:#e3f2fd,stroke:#1976d2
-    classDef emergency fill:#ffdddd,stroke:#d32f2f,stroke-width:2px
+    classDef treatment fill:#e3f2ff,stroke:#2196f3
+    classDef emergency fill:#f8d7da,stroke:#dc3545
     class H,M,O question
     class B,C,D,E,F,G,I,J,K,L,N,P,Q treatment
     style A fill:#eeeeee,stroke:#888888,stroke-width:2px
 ```
 
-<p align="center"><strong>C형간염 진단·치료·모니터링 알고리듬</strong></p>
-
-<mark style="color:$info;">대한간학회 2025·AASLD/IDSA HCV Guidance를 바탕으로 저자 재구성.</mark>
+<p align="center"><strong>C형간염 진단·치료·모니터링 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : 대한간학회 2025; AASLD/IDSA HCV Guidance)</mark></em></p>
 
 ***
 
-## <mark style="color:$warning;">Management</mark>
+## <mark style="background-color:$warning;">Management</mark>
 
 ### <mark style="color:orange;">치료 방침</mark>
 
@@ -189,7 +188,7 @@ flowchart TD
 
 ☐ HCV RNA 정량 (현재 감염 확인)\
 ☐ 간섬유화 단계 평가 (APRI / FIB-4 / 간탄성도)\
-☐ 비대상성 간경변증 여부 (복수·정맥류 출혈·간성 뇌증·CTP class B/C) → 해당 시 전문의/간이식 기관 의뢰\
+☐ 비대상성 간경변증 여부 (복수·정맥류 출혈·간성뇌증·CTP class B/C) → 해당 시 전문의/간이식 기관 의뢰\
 ☐ HBsAg / anti-HBc / anti-HBs (HBV 동반 또는 과거 감염 평가)\
 ☐ HIV 감염 여부 및 재감염 위험 행동\
 ☐ 임신 여부 및 임신 계획\
@@ -215,7 +214,7 @@ flowchart TD
 {% hint style="danger" %}
 **국내 허가·급여와 진료지침의 구분 (2026.10 확인)**
 
-* G/P 초치료 : 유전자형 1~6형, 비경변성·대상성 간경변증 모두 8주 급여 인정함
+* G/P 초치료 : 유전자형 1\~6형, 비경변성·대상성 간경변증 모두 8주 급여 인정함
 * SOF/VEL : 초치료 또는 인터페론 기반 치료 실패에서 비경변성·대상성은 12주 단독, 비대상성은 ribavirin 병용 12주가 기본임
 * 비대상성에서 ribavirin 투여 불가 시 SOF/VEL 단독 24주는 **허가범위 초과 급여**로 인정됨. 초치료 또는 인터페론±ribavirin 기반 치료 실패 조건이며, 모든 DAA 실패 환자에게 확장 적용하지 않음
 * 12세 미만 소아의 허가범위 초과 급여는 아래 소아 항목 참조. 급성 감염의 조기 치료 권고와 만성 C형간염을 대상으로 하는 국내 허가·급여는 구분함
@@ -227,7 +226,7 @@ flowchart TD
 
 대한간학회 2025 지침에서 사용하는 주요 범유전자형 DAA는 다음과 같음. 아래는 성인 용량이며, SOF/VEL/VOX는 주로 DAA 치료 실패 후 재치료에 사용함. 과거의 유전자형별 요법은 현재 1차 표준 치료에서 우선하지 않음
 
-<table data-header-hidden><thead><tr><th width="391">성분명 [상품명]</th><th>용법</th></tr></thead><tbody><tr><td>Sofosbuvir/velpatasvir (SOF/VEL) <mark style="color:blue;">[<a href="https://www.health.kr/drug/2022022300012" title="약학정보원: 엡클루사정" data-kpic-body="1">엡클루사</a>]</mark></td><td>400/100 ㎎ 1정 qd, 식사 무관</td></tr><tr><td>Glecaprevir/pibrentasvir (G/P) <mark style="color:blue;">[<a href="https://www.health.kr/drug/2018012200011" title="약학정보원: 마비렛정" data-kpic-body="1">마비렛</a>]</mark></td><td>100/40 ㎎ 3정 qd, 반드시 식사와 함께</td></tr><tr><td>Sofosbuvir/velpatasvir/voxilaprevir (SOF/VEL/VOX) <mark style="color:blue;">[<a href="https://www.health.kr/drug/2022032400004" title="약학정보원: 보세비정" data-kpic-body="1">보세비</a>]</mark></td><td>400/100/100 ㎎ 1정 qd, 식사와 함께</td></tr></tbody></table>
+<table data-header-hidden><thead><tr><th width="391">성분명 [상품명]</th><th>용법</th></tr></thead><tbody><tr><td>Sofosbuvir/velpatasvir (SOF/VEL) <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2022022300012"><mark style="color:blue;">엡클루사</mark></a><mark style="color:blue;">]</mark></td><td>400/100 ㎎ 1정 qd, 식사 무관</td></tr><tr><td>Glecaprevir/pibrentasvir (G/P) <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2018012200011"><mark style="color:blue;">마비렛</mark></a><mark style="color:blue;">]</mark></td><td>100/40 ㎎ 3정 qd, 반드시 식사와 함께</td></tr><tr><td>Sofosbuvir/velpatasvir/voxilaprevir (SOF/VEL/VOX) <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2022032400004"><mark style="color:blue;">보세비</mark></a><mark style="color:blue;">]</mark></td><td>400/100/100 ㎎ 1정 qd, 식사와 함께</td></tr></tbody></table>
 
 * SOF/VEL : NS5B 중합효소 억제제 sofosbuvir + NS5A 억제제 velpatasvir
 * G/P : NS3/4A protease inhibitor glecaprevir + NS5A inhibitor pibrentasvir
@@ -284,7 +283,7 @@ flowchart TD
 
 * Velpatasvir는 위산 억제제와 병용 시 흡수가 감소할 수 있다.
 * 제산제 : SOF/VEL과 **4시간 이상 간격**을 둔다.
-* H₂ 수용체 길항제 : famotidine 40 ㎎ bid 상당량 이하에서 SOF/VEL과 동시에 또는 12시간 간격으로 투여 가능함
+* H2RA : famotidine 40 ㎎ bid 상당량 이하에서 SOF/VEL과 동시에 또는 12시간 간격으로 투여 가능함
 * PPI : 병용은 권장하지 않음. 의학적으로 불가피하면 SOF/VEL을 음식과 함께 복용하고 **4시간 후 omeprazole 20 ㎎**을 투여함. 다른 PPI를 임의의 등가용량으로 대체 적용하지 않음
 
 **중증 신기능 저하(eGFR ＜30 ㎖/min/1.73㎡) 및 투석 환자**
@@ -308,21 +307,21 @@ flowchart TD
 * 3세 이상 HCV 감염 소아는 DAA 치료 대상이며, 2025 대한간학회는 SOF/VEL 12주 또는 G/P 8주를 권고함
 * 소아에서는 체중에 따라 용량을 조절한다.
 
-**SOF/VEL — 3세 이상, 1일 1회 12주(국제 소아 권고 용량)**
+**SOF/VEL - 3세 이상, 1일 1회 12주(국제 소아 권고 용량)**
 
 <table><thead><tr><th>체중</th><th>1일 용량</th></tr></thead><tbody><tr><td>＜17 kg</td><td>150/37.5 ㎎</td></tr><tr><td>≥17~＜30 kg</td><td>200/50 ㎎</td></tr><tr><td>≥30 kg</td><td>400/100 ㎎</td></tr></tbody></table>
 
-**G/P — 3세 이상, 1일 1회 8주(초치료·비경변성 또는 대상성 간경변증)**
+**G/P - 3세 이상, 1일 1회 8주(초치료·비경변성 또는 대상성 간경변증)**
 
 <table><thead><tr><th>체중·연령</th><th>1일 용량</th></tr></thead><tbody><tr><td>12~＜20 kg</td><td>150/60 ㎎</td></tr><tr><td>≥20~＜30 kg</td><td>200/80 ㎎</td></tr><tr><td>≥30~＜45 kg</td><td>250/100 ㎎</td></tr><tr><td>≥45 kg 또는 ≥12세</td><td>300/120 ㎎(성인 용량)</td></tr></tbody></table>
 
 <p align="center"><em><mark style="color:$info;">Ref. AASLD/IDSA. HCV in Children; 건강보험심사평가원. 고시 제2026-117호.</mark></em></p>
 
-* 국내 G/P 급여 : 2026년 6월부터 만 3세 이상~12세 미만 소아의 유전자형 1~6형 만성 C형간염에 **허가범위 초과 급여**로 체중별 8주 요법을 인정한다(12~＜20 kg 150/60 ㎎, 20~＜30 kg 200/80 ㎎, 30~＜45 kg 250/100 ㎎, ≥45 kg 300/120 ㎎).
+* 국내 G/P 급여 : 2026년 6월부터 만 3세 이상\~12세 미만 소아의 유전자형 1\~6형 만성 C형간염에 **허가범위 초과 급여**로 체중별 8주 요법을 인정한다(12\~＜20 kg 150/60 ㎎, 20\~＜30 kg 200/80 ㎎, 30\~＜45 kg 250/100 ㎎, ≥45 kg 300/120 ㎎).
 * SOF/VEL의 3세 이상 국제 권고와 국내 허가 연령·제형은 구분한다. 국내 엡클루사정 제품정보의 소아 대상은 만 12세 이상이면서 체중 ≥30 kg이다. 위 체중별 용량을 성인 정제의 임의 분할로 구현하지 않는다.
 * G/P의 ≥45 kg **또는** ≥12세 성인 용량 조건은 국제 권고에 따른다. 12세 미만 국내 급여는 위 체중 구간을 적용하고, 제형·조제 방법은 소아 간질환 전문의·약사와 결정함
 
-* **SOF/VEL 국내 허가범위 초과 급여 추가** : 2026.6.1부터 만 6세 이상~12세 미만이면서 체중 ≥30 kg인 만성 C형간염 소아에 엡클루사정 1일 1정, 단독 12주를 인정함(고시 제2026-117호). 국제 권고의 3세 이상 전체가 국내 허가·급여 대상이라는 뜻은 아님
+* **SOF/VEL 국내 허가범위 초과 급여 추가** : 2026.6.1부터 만 6세 이상\~12세 미만이면서 체중 ≥30 kg인 만성 C형간염 소아에 엡클루사정 1일 1정, 단독 12주를 인정함(고시 제2026-117호). 국제 권고의 3세 이상 전체가 국내 허가·급여 대상이라는 뜻은 아님
 * 국제 소아 저용량은 소아용 제형을 전제로 하며, 마비렛 성인 정제의 분쇄·분할로 체중별 용량을 임의 구현하지 않음. 국내 소아 급여 인정과 실제 제형 확보·조제 가능성은 별도로 검토함
 * 소아의 진단 및 치료는 소아청소년과 또는 소아 간질환 진료 경험이 있는 전문의와 협진을 고려함
 
@@ -375,15 +374,14 @@ flowchart TD
 
 * 국내 2025 대한간학회 지침 : HCV Ab는 생후 18개월 이후 시행
 * HCV RNA를 생후 6개월부터만 시행해야 한다는 제한은 두지 않음. 조기 검사는 아래 CDC 권고에 따라 선택하고, 양성 영아는 소아 전문의 추적 및 치료 전 RNA 재확인이 필요함
-* **최신 미국 CDC 2023 권고**는 주산기 노출 영아에서 생후 2~6개월 HCV RNA NAT를 권고하며, 이 시기 음성이면 임상적 이유가 없는 한 추가 추적이 필요하지 않다는 차이가 있다. 국내 진료에서는 대한간학회 지침과 검사 접근성을 고려하여 적용한다.
+* **최신 미국 CDC 2023 권고**는 주산기 노출 영아에서 생후 2\~6개월 HCV RNA NAT를 권고하며, 이 시기 음성이면 임상적 이유가 없는 한 추가 추적이 필요하지 않다는 차이가 있다. 국내 진료에서는 대한간학회 지침과 검사 접근성을 고려하여 적용한다.
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
-B17.1 급성 C형간염 Acute hepatitis C
-
-B18.2 만성 바이러스C형간염 Chronic viral hepatitis C
+* B17.1 급성 C형간염 Acute hepatitis C
+* B18.2 만성 바이러스C형간염 Chronic viral hepatitis C
 
 ***
 
@@ -393,7 +391,7 @@ B18.2 만성 바이러스C형간염 Chronic viral hepatitis C
 [**DAA 급여**](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrList.do?pgmid=HIRAA030069000400) **적용 원칙** : DAA 급여는 HCV RNA 양성이 확인된 현재 감염 환자를 대상으로 하며, 세부 급여 기준(대상 질환코드, 투여 기간, 간경변증 중증도 등)은 고시에 따라 달라질 수 있다. 학회 권고와 허가·급여 인정 범위를 구분함
 {% endhint %}
 
-> **처방례 1.** 비경변성·초치료·1차 표준 요법 (Pangenotypic)
+> **처방례 1. 비경변성·초치료·1차 표준 요법 (Pangenotypic)**
 >
 > ```
 > 마비렛정 (글레카프레비르 100㎎/피브렌타스비르 40㎎)   3정   qd   식사와 함께   8주
@@ -402,11 +400,11 @@ B18.2 만성 바이러스C형간염 Chronic viral hepatitis C
 > ※ 이전 HCV 치료력, HBsAg 양성 HBV 동반감염, 임신, HCC, 간이식 후 등은 단순화 치료 대상이 아니므로 개별 평가
 > ```
 >
-> 약제 정보: [마비렛정 100/40㎎](https://www.health.kr/drug/2018012200011)
+> 약제 정보: [<mark style="color:blue;">마비렛정 100/40 ㎎</mark>](https://www.health.kr/drug/2018012200011)
 >
 > _✽비경변성 및 대상성 간경변증의 초치료에서 유전자형에 관계없이 사용할 수 있는 표준 pangenotypic 요법. SVR 달성률은 대부분 95% 이상._
 
-> **처방례 2.** 비경변성·초치료·대안 요법 (SOF/VEL)
+> **처방례 2. 비경변성·초치료·대안 요법 (SOF/VEL)**
 >
 > ```
 > 엡클루사정 (소포스부비르 400㎎/벨파타스비르 100㎎)   1정   qd   식사 무관   12주
@@ -414,11 +412,11 @@ B18.2 만성 바이러스C형간염 Chronic viral hepatitis C
 > ※ 대상성 간경변증에서 SOF/VEL 선택 시 유전자형 확인; GT3은 Y93H 평가 후 요법 결정(AASLD/IDSA 단순화 전략)
 > ```
 >
-> 약제 정보: [엡클루사정 400/100㎎](https://www.health.kr/drug/2022022300012)
+> 약제 정보: [<mark style="color:blue;">엡클루사정 400/100 ㎎</mark>](https://www.health.kr/drug/2022022300012)
 >
 > _✽비경변성 및 대상성 간경변증의 초치료에서 사용할 수 있는 pangenotypic 요법._
 
-> **처방례 3.** 비대상성 간경변증
+> **처방례 3. 비대상성 간경변증**
 >
 > ```
 > 엡클루사정 (소포스부비르 400㎎/벨파타스비르 100㎎)   1정   qd   12주
@@ -430,11 +428,11 @@ B18.2 만성 바이러스C형간염 Chronic viral hepatitis C
 > ※ 반드시 소화기내과 전문의/간이식 기관과 협진
 > ```
 >
-> 약제 정보: [엡클루사정 400/100㎎](https://www.health.kr/drug/2022022300012) · [바이라미드캡슐 200㎎](https://www.health.kr/drug/A11APPPPP0888)
+> 약제 정보: [<mark style="color:blue;">엡클루사정 400/100 ㎎</mark>](https://www.health.kr/drug/2022022300012) · [<mark style="color:blue;">바이라미드캡슐 200 ㎎</mark>](https://www.health.kr/drug/A11APPPPP0888)
 >
 > _✽HCV RNA 양성 비대상성 간경변증(Child-Pugh B/C)은 전문의 또는 간이식 기관에 의뢰한다. MELD 점수와 간이식 가능성을 함께 평가함_
 
-> **처방례 4.** SVR 달성 후 진행된 간섬유화·간경변증 환자
+> **처방례 4. SVR 달성 후 진행된 간섬유화·간경변증 환자**
 >
 > ```
 > 복부 초음파 검사                6개월마다
@@ -497,43 +495,57 @@ B18.2 만성 바이러스C형간염 Chronic viral hepatitis C
 
 ***
 
-## <mark style="color:green;">참고문헌</mark>
+## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
 검토 기준일 : 2026.11.09
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* 대한간학회. **2025 C형간염 진료 가이드라인**. 국내 진단·치료·SVR 후 추적의 기본 지침.
-  * https://www.kasl.org/bbs/skin/guide/pdf_inline.php?code=guide&number=17788
-  * 영문판: Jang ES, et al. Clin Mol Hepatol. 2026;32(1):1–52. https://doi.org/10.3350/cmh.2025.0777 (온라인 2025.10.23)
-* AASLD/IDSA. **HCV Guidance**. 급성 감염 치료, 단순화 치료의 GT3 예외, HBV 재활성화 모니터링 및 소아 체중별 용량 보완.
-  * https://www.hcvguidelines.org/guidance/management-of-acute-hcv-infection/
-  * https://www.hcvguidelines.org/guidance/simplified-hcv-treatment-algorithm-for-treatment-naive-adults-with-compensated-cirrhosis/
-  * https://www.hcvguidelines.org/guidance/monitoring-patients-who-are-starting-hcv-treatment-are-on-treatment-or-have-completed-therapy/
-  * https://www.hcvguidelines.org/guidance/hcv-in-children/
-* CDC. **Clinical Screening and Diagnosis for Hepatitis C**; **Recommendations for Hepatitis C Testing Among Perinatally Exposed Infants and Children — United States, 2023**. 미국 성인·임신부 선별검사와 노출 영아의 2~6개월 RNA 검사.
-  * https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html
-  * https://www.cdc.gov/mmwr/volumes/72/rr/rr7204a1.htm
-* CDC. **Guidelines for Health Care Personnel Exposed to Hepatitis C Virus**. 감염원·노출자 검사 및 노출 후 추적 일정.
-  * https://www.cdc.gov/hepatitis-c/hcp/infection-control/index.html
-* USPSTF. **Hepatitis C Virus Infection in Adolescents and Adults: Screening**. 미국 18~79세 성인 선별검사 권고.
-  * https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hepatitis-c-screening
-* 질병관리청. **2026년도 바이러스 간염 관리지침** 및 **C형간염 국가건강검진 확진검사비 지원사업 안내**. 국내 감염병 관리·검진 후 연계.
-  * https://www.kdca.go.kr
-* University of Liverpool. **HEP Drug Interactions**. DAA와 병용약의 상호작용 확인.
-  * https://www.hep-druginteractions.org
+*   <mark style="color:$info;">대한간학회. 2025 C형간염 진료 가이드라인. 국내 진단·치료·SVR 후 추적의 기본 지침.</mark>
+
+    [https://www.kasl.org/bbs/skin/guide/pdf_inline.php?code=guide&number=17788](https://www.kasl.org/bbs/skin/guide/pdf_inline.php?code=guide&number=17788)
+
+    영문판: Jang ES, et al. Clin Mol Hepatol. 2026;32(1):1–52. [https://doi.org/10.3350/cmh.2025.0777](https://doi.org/10.3350/cmh.2025.0777) (온라인 2025.10.23)
+*   <mark style="color:$info;">AASLD/IDSA. HCV Guidance. 급성 감염 치료, 단순화 치료의 GT3 예외, HBV 재활성화 모니터링 및 소아 체중별 용량 보완.</mark>
+
+    [https://www.hcvguidelines.org/guidance/management-of-acute-hcv-infection/](https://www.hcvguidelines.org/guidance/management-of-acute-hcv-infection/)
+
+    [https://www.hcvguidelines.org/guidance/simplified-hcv-treatment-algorithm-for-treatment-naive-adults-with-compensated-cirrhosis/](https://www.hcvguidelines.org/guidance/simplified-hcv-treatment-algorithm-for-treatment-naive-adults-with-compensated-cirrhosis/)
+
+    [https://www.hcvguidelines.org/guidance/monitoring-patients-who-are-starting-hcv-treatment-are-on-treatment-or-have-completed-therapy/](https://www.hcvguidelines.org/guidance/monitoring-patients-who-are-starting-hcv-treatment-are-on-treatment-or-have-completed-therapy/)
+
+    [https://www.hcvguidelines.org/guidance/hcv-in-children/](https://www.hcvguidelines.org/guidance/hcv-in-children/)
+*   <mark style="color:$info;">CDC. Clinical Screening and Diagnosis for Hepatitis C; Recommendations for Hepatitis C Testing Among Perinatally Exposed Infants and Children - United States, 2023. 미국 성인·임신부 선별검사와 노출 영아의 2\~6개월 RNA 검사.</mark>
+
+    [https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html](https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html)
+
+    [https://www.cdc.gov/mmwr/volumes/72/rr/rr7204a1.htm](https://www.cdc.gov/mmwr/volumes/72/rr/rr7204a1.htm)
+*   <mark style="color:$info;">CDC. Guidelines for Health Care Personnel Exposed to Hepatitis C Virus. 감염원·노출자 검사 및 노출 후 추적 일정.</mark>
+
+    [https://www.cdc.gov/hepatitis-c/hcp/infection-control/index.html](https://www.cdc.gov/hepatitis-c/hcp/infection-control/index.html)
+*   <mark style="color:$info;">USPSTF. Hepatitis C Virus Infection in Adolescents and Adults: Screening. 미국 18\~79세 성인 선별검사 권고.</mark>
+
+    [https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hepatitis-c-screening](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hepatitis-c-screening)
+*   <mark style="color:$info;">질병관리청. 2026년도 바이러스 간염 관리지침 및 C형간염 국가건강검진 확진검사비 지원사업 안내. 국내 감염병 관리·검진 후 연계.</mark>
+
+    [https://www.kdca.go.kr](https://www.kdca.go.kr)
+*   <mark style="color:$info;">University of Liverpool. HEP Drug Interactions. DAA와 병용약의 상호작용 확인.</mark>
+
+    [https://www.hep-druginteractions.org](https://www.hep-druginteractions.org)
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* 식품의약품안전처. **의약품안전나라 — 의약품 품목허가정보**. 제품별 적응증·용법·금기 확인. 바이라미드캡슐(200703103)의 여성 9개월·남성 6개월 피임 기간을 대조함.
-  * https://nedrug.mfds.go.kr/index
-* 건강보험심사평가원. **약제 급여기준 — C형간염 DAA**. 약제·치료 이력·간경변증·연령에 따른 투여 기간과 급여 조건 확인. G/P 소아 허가범위 초과 급여는 고시 제2026-117호(2026.6.1 시행) 참조.
-  * https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrList.do?pgmid=HIRAA030069000400
-  * 2026년 10월 약제 급여기준집(마비렛 670~673쪽, 엡클루사 689~690쪽): https://www.hira.or.kr/ebooksc/2026/10/BZ202610074155599.pdf
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+*   <mark style="color:$info;">건강보험심사평가원. 약제 급여기준 - C형간염 DAA. 약제·치료 이력·간경변증·연령에 따른 투여 기간과 급여 조건 확인. G/P 소아 허가범위 초과 급여는 고시 제2026-117호(2026.6.1 시행) 참조.</mark>
+
+    [https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrList.do?pgmid=HIRAA030069000400](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrList.do?pgmid=HIRAA030069000400)
+
+    2026년 10월 약제 급여기준집(마비렛 670\~673쪽, 엡클루사 689\~690쪽): [https://www.hira.or.kr/ebooksc/2026/10/BZ202610074155599.pdf](https://www.hira.or.kr/ebooksc/2026/10/BZ202610074155599.pdf)
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
-### <mark style="color:blue;">환자 안내서</mark>
+## <mark style="color:blue;">환자 안내서</mark>
 
 {% hint style="info" %}
 **C형간염, 이제는 완치할 수 있는 질환입니다**
@@ -555,7 +567,7 @@ C형간염은 C형간염 바이러스(HCV)가 혈액을 통해 전파되는 간�
 * 치료 중 가장 중요한 것은 **매일 빠짐없이 약을 복용**하는 것입니다.
 * **마비렛은 성인 표준 처방에서 3정을 하루 1번 음식과 함께 드십시오.** 1정씩 하루 3번으로 나누지 마십시오. 엡클루사는 보통 1정을 하루 1번 복용합니다.
 
-* 위장약·제산제·감기약·한약·건강기능식품을 포함하여 새 약을 시작하기 전 의사·약사에게 확인하십시오. 기존 약을 임의로 끊지는 마십시오.
+* 위장약·제산제·감기약·한약·건강기능식품을 포함하여 새 약을 시작하기 전 주치의·약사에게 확인하십시오. 기존 약을 임의로 끊지는 마십시오.
 * 리바비린을 함께 처방받았다면 여성 환자는 종료 후 9개월, 남성 환자와 여성 파트너는 종료 후 6개월까지 피임이 필요합니다. 임신 가능성·계획이 있으면 치료 전에 알리십시오.
 
 #### <mark style="color:$primary;">일상생활에서 어떻게 관리하나요?</mark>

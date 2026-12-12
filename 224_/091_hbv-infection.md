@@ -12,7 +12,7 @@
 * 급성 B형간염의 증상은 노출 후 대개 60\~150일(평균 약 90일)에 나타나며, 성인 감염의 95% 이상은 자연 회복하고 소수에서 만성화
 * 감염 연령이 낮을수록 만성화 위험이 크게 증가하며, 주산기에 HBV에 감염된 영아는 약 90%에서 만성 감염으로 진행할 수 있음; 산모 HBeAg 양성은 전파 위험을 높이지만 출생 직후 면역예방으로 위험을 크게 줄일 수 있음
 * 만성 B형간염의 간경변증·간세포암종 진행 위험은 HBV DNA, ALT, 연령, 성별, 간섬유화, 가족력, 음주·대사질환 등 여러 요인의 영향을 받으므로 단일 연간 발생률로 일반화하지 않음
-* 악화 경과 위험 인자 : 가족력, 알코올 섭취, 흡연, 남성, ≥40세, aflatoxin, HBV DNA ≥2,000 IU/㎖, HBeAg(+), basal core promoter 바이러스 유전자 변이
+* 악화 경과 위험인자 : 가족력, 알코올 섭취, 흡연, 남성, ≥40세, aflatoxin, HBV DNA ≥2,000 IU/㎖, HBeAg(+), basal core promoter 바이러스 유전자 변이
 
 **우리나라 특징**
 
@@ -68,23 +68,24 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 의식 변화·지남력 장애·뚜렷한 행동 변화 또는 asterixis → 응급 평가  [간성뇌증]
-* 급성 간 손상에서 INR ≥1.5와 의식 변화 동반 → 간이식 가능 기관으로 즉각 이송  [급성 간부전]
-* 대량 토혈·흑색변 또는 실신·저혈압 동반 → 응급 이송  [위장관 출혈]
-* 간경변증에서 고열·복통·복수 악화 → 응급 평가  [자발성 세균성 복막염 등]
+* 의식 변화·지남력 장애·뚜렷한 행동 변화 또는 asterixis  `간성뇌증`
+* 급성 간 손상에서 INR ≥1.5와 의식 변화 동반  `급성 간부전`
+* 혈역학적 불안정을 동반하거나 대량인 토혈·흑색변, 실신  `정맥류 출혈` `상부위장관 출혈`
+* 간경변증 환자의 고열·복통·복수 악화  `자발성 세균성 복막염`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* 신규 복수 또는 복수의 급격한 증가 → 당일 평가  [비대상성 간질환]
-* 황달의 현저한 악화, 새로 발생한 PT/INR 연장 → 당일 평가  [중증 간염]
-* ALT가 급격히 ≥5배 ULN으로 상승하거나 지속 상승 → 당일 평가; ALT 수치만으로 간부전을 진단하지 않음  [간염 급성 악화]
-* 심한 구역·구토로 경구 섭취 불가 → 당일 평가  [탈수·저혈당 위험]
+* 혈역학적으로 안정적이나 새로 발생한 토혈·흑색변  `상부위장관 출혈` `정맥류 출혈`
+* 새로 발생하거나 급격히 증가한 복수  `비대상성 간질환`
+* 현저히 악화하는 황달, 새로 발생한 PT/INR 연장  `중증 간염`
+* 급격한 ALT 상승(≥5×ULN) 또는 지속 상승  `B형간염 급성 악화`
+* 심한 구역·구토로 경구 섭취 불가  `탈수` `저혈당`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 치료 중 HBV DNA 재상승 → 복약순응도·재검·약제 내성 평가  [바이러스 돌파]
-* 피로 지속 또는 설명되지 않는 체중 감소 → 조기 평가  [간질환 진행·간암 등]
-* 새로 발생한 하지 부종 또는 경미한 황달 → 조기 평가  [간기능 악화]
+* 치료 중 HBV DNA 재상승  `바이러스 돌파`
+* 지속되는 피로 또는 설명되지 않는 체중 감소  `간질환 진행` `간세포암종`
+* 새로 발생한 하지 부종 또는 경미한 황달  `간기능 악화`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -146,7 +147,7 @@ AASLD는 남성 ＞35 U/L, 여성 ＞25 U/L을 제시하며, 실제 검사실 UL
 
 ***
 
-## <mark style="color:$warning;">Management</mark>
+## <mark style="background-color:$warning;">Management</mark>
 
 {% hint style="info" %}
 **최신 지침 반영** : 본 장은 2026년 6월 발표된 대한간학회 만성 B형간염 진료 가이드라인을 기준으로 치료 대상, 약제 선택, 치료 종료 및 면역억제 관련 내용을 개정하였음. 임상 치료 권고와 국내 허가·급여는 구분하며, 본문 보험 항목에 확인한 급여 조건을 별도로 제시함.
@@ -173,7 +174,7 @@ AASLD는 남성 ＞35 U/L, 여성 ＞25 U/L을 제시하며, 실제 검사실 UL
 
 ### <mark style="color:orange;">생활 지도</mark>
 
-* 만성 HBV 감염자 : 금주, 금연 (간경변·간암 진행 위험 인자)
+* 만성 HBV 감염자 : 금주, 금연 (간경변·간암 진행 위험인자)
 * B형간염 감염자는 일상 활동·운동에 참여할 수 있음. 상처는 덮고 출혈 시 활동을 멈춰 처치하며 타인의 혈액·손상 피부와 접촉하지 않도록 함
 * 직장, 학교, 보육 시설에서 배제되어서는 안 됨
 * 음식·도구 공동 사용 가능, 키스 가능 (단, 칫솔·면도기·주사기·혈당 검사 기구 공동 사용 금지)
@@ -216,7 +217,7 @@ AASLD는 남성 ＞35 U/L, 여성 ＞25 U/L을 제시하며, 실제 검사실 UL
 **중요한 변경점** : 2026 대한간학회는 기존 면역관용기·면역활동기 중심의 치료 기준을 전면 개정하여, 특히 HBV DNA 2,000\~10⁸ IU/㎖의 **중등도바이러스혈증을 ALT와 무관하게 치료 대상**으로 확대하였음. 또한 현재 권고되는 표준 1차 치료는 유전자 장벽이 높은 경구용 항바이러스제이다. 다만 이 확대된 치료 기준은 현재 건강보험 급여 기준보다 넓을 수 있으므로 실제 처방에서는 최신 급여기준을 별도로 확인함.
 {% endhint %}
 
-### <mark style="color:orange;">약물 치료 — 항바이러스제</mark>
+### <mark style="color:orange;">약물 치료 - 항바이러스제</mark>
 
 #### <mark style="color:$primary;">주사제</mark>
 
@@ -228,10 +229,10 @@ AASLD는 남성 ＞35 U/L, 여성 ＞25 U/L을 제시하며, 실제 검사실 UL
 
 **High genetic barrier (1차 치료제)**
 
-* 아래 용량은 성인 기준이며 소아에게 일률적으로 적용하지 않음. <a href="https://www.health.kr/drug/2017051700029" title="약학정보원: 베믈리디정" data-kpic-body="1">베믈리디</a> 국내 허가는 성인 및 6세 이상·체중 ≥25 kg 소아이며, 소아 급여 범위는 허가와 별개임
+* 아래 용량은 성인 기준이며 소아에게 일률적으로 적용하지 않음. 베믈리디 허가는 성인 및 6세 이상·체중 ≥25 kg 소아이며, 소아 급여 범위는 허가와 별개임
 * Tenofovir AF (TAF), Tenofovir DF (TDF), Entecavir (ETV), Besifovir (BSV)는 높은 유전자 장벽을 가지며 2026 대한간학회에서 만성 B형간염 초치료 약제로 권고함.
 
-<table><thead><tr><th width="120">성분명</th><th width="130">용량</th><th width="170">주요 특징</th><th>복용·모니터링</th></tr></thead><tbody><tr><td>Tenofovir AF (TAF)<br><mark style="color:blue;">[베믈리디]</mark></td><td>25 ㎎ qd</td><td>신장·골 안전성이 TDF보다 우수</td><td>식사와 관계없이 복용 가능; 정기적 신기능 모니터링</td></tr><tr><td>Tenofovir DF (TDF)<br><mark style="color:blue;">[<a href="https://www.health.kr/drug/2010062500026" title="약학정보원: 비리어드정" data-kpic-body="1">비리어드</a>]</mark></td><td>300 ㎎ qd</td><td>강력한 바이러스 억제; 임신 관련 자료 풍부</td><td>식사와 관계없이 복용 가능; 신기능·혈중 P 모니터링; 골밀도는 위험에 따라 평가</td></tr><tr><td>Entecavir (ETV)<br><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11APPPPP0403" title="약학정보원: 바라크루드정0.5mg" data-kpic-body="1">바라크루드</a>]</mark></td><td>0.5 ㎎ qd¹⁾</td><td>신장·골 안전성 우수</td><td>공복 복용; 신기능에 따라 용량 조절</td></tr><tr><td>Besifovir (BSV)<br><mark style="color:blue;">[<a href="https://www.health.kr/drug/2017051600001" title="약학정보원: 베시보정" data-kpic-body="1">베시보</a>]</mark></td><td>150 ㎎ qd</td><td>신장·골 안전성 유리</td><td>L-carnitine 660 ㎎ qd 병용; 식사와 관계없이 복용 가능</td></tr></tbody></table>
+<table><thead><tr><th width="120">성분명</th><th width="130">용량</th><th width="170">주요 특징</th><th>복용·모니터링</th></tr></thead><tbody><tr><td>Tenofovir AF (TAF)<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2017051700029"><mark style="color:blue;">베믈리디</mark></a><mark style="color:blue;">]</mark></td><td>25 ㎎ qd</td><td>신장·골 안전성이 TDF보다 우수</td><td>식사와 관계없이 복용 가능; 정기적 신기능 모니터링</td></tr><tr><td>Tenofovir DF (TDF)<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2010062500026"><mark style="color:blue;">비리어드</mark></a><mark style="color:blue;">]</mark></td><td>300 ㎎ qd</td><td>강력한 바이러스 억제; 임신 관련 자료 풍부</td><td>식사와 관계없이 복용 가능; 신기능·혈중 P 모니터링; 골밀도는 위험에 따라 평가</td></tr><tr><td>Entecavir (ETV)<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11APPPPP0403"><mark style="color:blue;">바라크루드</mark></a><mark style="color:blue;">]</mark></td><td>0.5 ㎎ qd¹⁾</td><td>신장·골 안전성 우수</td><td>공복 복용; 신기능에 따라 용량 조절</td></tr><tr><td>Besifovir (BSV)<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2017051600001"><mark style="color:blue;">베시보</mark></a><mark style="color:blue;">]</mark></td><td>150 ㎎ qd</td><td>신장·골 안전성 유리</td><td>L-carnitine 660 ㎎ qd 병용; 식사와 관계없이 복용 가능</td></tr></tbody></table>
 
 _¹⁾ 비대상성 간질환의 ETV 성인 권장 용량은 신기능 정상 시 1 ㎎ qd. 과거 LAM·ADV·TBV 노출 환자는 ETV보다 TAF/TDF를 우선 선택하며, 신장애에서는 투여량 또는 간격을 조절_
 
@@ -256,19 +257,15 @@ _¹⁾ 비대상성 간질환의 ETV 성인 권장 용량은 신기능 정상 �
 **Emerging therapies** : siRNA(HBV RNA 간섭), capsid assembly modulator(CAM), 치료 백신 등 functional cure를 목표로 한 새로운 치료제들이 임상시험 단계에 있음. 기존 뉴클레오시드·뉴클레오티드 유사체와의 병용 전략이 활발히 연구 중이다.
 {% endhint %}
 
-**경구 항바이러스제 선택**
-
-<mark style="color:$info;">대한간학회 2026을 바탕으로 저자 재구성.</mark>
-
 ***
 
 ```mermaid
 flowchart TD
-    A["만성 B형간염 항바이러스 치료 시작"] ---> B{"임신 중 또는 임신 준비?"}
+    A["만성 B형간염 항바이러스 치료 시작"] ---> B["임신 중 또는 임신 준비?"]
     B -- 예 ---> C["TAF 또는 TDF 우선"]
-    B -- 아니오 ---> D{"과거 LAM·ADV·TBV 노출 또는 ETV 내성?"}
+    B -- 아니오 ---> D["과거 LAM·ADV·TBV 노출 또는 ETV 내성?"]
     D -- 예 ---> C
-    D -- 아니오 ---> E{"신장·골질환 또는 발생 위험?"}
+    D -- 아니오 ---> E["신장·골질환 또는 발생 위험?"]
     E -- 예 ---> F["TAF / ETV / BSV 우선"]
     E -- 아니오 ---> G["TAF / TDF / ETV / BSV 중 선택"]
     C ---> H["신기능·골질환·간기능·내성을 함께 고려하여 최종 선택"]
@@ -276,25 +273,27 @@ flowchart TD
     G ---> H
     H ---> I["HIV 동반감염이면 완전한 항레트로바이러스요법 구성"]
     classDef question fill:#fff9c4,stroke:#ffe082
-    classDef treatment fill:#e3f2fd,stroke:#1976d2
-    classDef emergency fill:#ffdddd,stroke:#d32f2f,stroke-width:2px
+    classDef treatment fill:#e3f2ff,stroke:#2196f3
+    classDef emergency fill:#f8d7da,stroke:#dc3545
     class B,D,E question
     class C,F,G,H,I treatment
     style A fill:#eeeeee,stroke:#888888,stroke-width:2px
 ```
 
+<p align="center"><strong>경구 항바이러스제 선택</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : 대한간학회 2026)</mark></em></p>
+
 ***
 
 ```mermaid
 flowchart TD
-    A["HBsAg 양성 만성 HBV 감염"] ---> B{"면역억제·간암·이식·임신 등 특수 상황?"}
+    A["HBsAg 양성 만성 HBV 감염"] ---> B["면역억제·간암·이식·임신 등 특수 상황?"]
     B -- 예 ---> S["해당 특수 상황의 치료 지침 적용"]
-    B -- 아니오 ---> C{"간경변증?"}
-    C -- 예 ---> D{"HBV DNA 검출?"}
+    B -- 아니오 ---> C["간경변증?"]
+    C -- 예 ---> D["HBV DNA 검출?"]
     D -- 예 ---> T["항바이러스 치료 시작"]
     D -- 아니오 ---> R["간경변증 관리 및 HBV DNA·간기능 추적"]
-    C -- 아니오 ---> E{"HBV DNA"}
-    E -- "＞10⁸ IU/㎖" ---> F{"30세 초과 또는 ALT 상승 또는 유의한 섬유화?"}
+    C -- 아니오 ---> E["HBV DNA"]
+    E -- "＞10⁸ IU/㎖" ---> F["30세 초과 또는 ALT 상승 또는 유의한 섬유화?"]
     F -- 예 ---> G["항바이러스 치료 고려"]
     F -- 아니오 ---> M["경과 관찰"]
     E -- "2,000~10⁸ IU/㎖" ---> T
@@ -305,18 +304,16 @@ flowchart TD
     T ---> P
     G ---> P
     classDef question fill:#fff9c4,stroke:#ffe082
-    classDef treatment fill:#e3f2fd,stroke:#1976d2
-    classDef emergency fill:#ffdddd,stroke:#d32f2f,stroke-width:2px
+    classDef treatment fill:#e3f2ff,stroke:#2196f3
+    classDef emergency fill:#f8d7da,stroke:#dc3545
     class B,C,D,E,F question
     class S,T,R,G,M,N,P treatment
     style A fill:#eeeeee,stroke:#888888,stroke-width:2px
 ```
 
+<p align="center"><strong>만성 B형간염 치료 결정 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : 대한간학회 2026 Figure 2)</mark></em></p>
+
 ***
-
-<p align="center"><strong>만성 B형간염 치료 결정 알고리듬</strong></p>
-
-<p align="center"><em><mark style="color:$info;">Ref. 대한간학회. 2026 만성 B형간염 진료 가이드라인. Figure 2를 바탕으로 저자 재구성.</mark></em></p>
 
 ### <mark style="color:orange;">간장질환용제 (보조 치료)</mark>
 
@@ -375,31 +372,27 @@ flowchart TD
 ```mermaid
 flowchart TD
     A["경구 항바이러스제 투여 중"] ---> B["복약순응도 확인"]
-    B ---> C{"바이러스반응 평가"}
+    B ---> C["바이러스반응 평가"]
     C -- 반응 ---> D["HBV DNA 3~6개월마다 추적"]
     C -- 부분반응 ---> E["기존 고장벽 약제 유지 또는 tenofovir 전환 평가"]
     C -- 돌파 ---> F["내성검사 및 약제 재평가; 악화 우려 시 구제치료 지연 금지"]
-    D ---> G{"비대상성 간경변증?"}
+    D ---> G["비대상성 간경변증?"]
     G -- 예 ---> I["치료 지속; 중단하지 않음"]
-    G -- 아니오 ---> H{"HBsAg 소실 확정?"}
+    G -- 아니오 ---> H["HBsAg 소실 확정?"]
     H -- 아니오 ---> I
     H -- 예 ---> J["간경변증 등 위험을 평가하여 종료 결정"]
     J ---> K["종료 후 초기 6개월은 간기능·HBV DNA 1~3개월마다"]
     classDef question fill:#fff9c4,stroke:#ffe082
-    classDef treatment fill:#e3f2fd,stroke:#1976d2
-    classDef emergency fill:#ffdddd,stroke:#d32f2f,stroke-width:2px
+    classDef treatment fill:#e3f2ff,stroke:#2196f3
+    classDef emergency fill:#f8d7da,stroke:#dc3545
     class C,G,H question
     class B,D,E,F,I,J,K treatment
     style A fill:#eeeeee,stroke:#888888,stroke-width:2px
 ```
 
-***
+<p align="center"><strong>경구 항바이러스제 투여 중 관리</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : 대한간학회 2026)</mark></em></p>
 
-<p align="center"><strong>경구 항바이러스제 투여 중 관리</strong></p>
-
-<mark style="color:$info;">대한간학회 2026을 바탕으로 저자 재구성.</mark>
-
-_\*효능 - HBV DNA, LFT, HBeAg/Ab, 정량 HBsAg; 안전성 - Cr, Ca, P, CK, U/A, 골밀도; 간세포암종 감시_
+> _\*효능 - HBV DNA, LFT, HBeAg/Ab, 정량 HBsAg; 안전성 - Cr, Ca, P, CK, U/A, 골밀도; 간세포암종 감시_
 
 ***
 
@@ -454,7 +447,7 @@ _\*효능 - HBV DNA, LFT, HBeAg/Ab, 정량 HBsAg; 안전성 - Cr, Ca, P, CK, U/A
 
 #### <mark style="color:$primary;">치료</mark>
 
-<table><thead><tr><th width="153.75">약제</th><th>비고</th></tr></thead><tbody><tr><td>Peg-IFN-α</td><td>대상성 간질환에서 제한적으로 고려할 수 있으나 치료반응이 제한적이며 비대상성 간경변증에는 금기. 국내에서는 현재 시판되지 않아 실제 접근성이 낮음</td></tr><tr><td>Bulevirtide<br>[Hepcludex; 해외 제품명]</td><td>NTCP 진입억제제. 미국에서는 2026-05-22 간경변증이 없거나 대상성 간경변증이 있는 성인 만성 HDV 감염에 가속승인됨; 임상적 사건 감소는 아직 확립되지 않음. 유럽과 미국의 허가 용량이 다름. 국내 허가·유통은 이번 확인에서 확정하지 못하여 국내 처방례에는 수록하지 않음</td></tr></tbody></table>
+<table><thead><tr><th width="153.75">약제</th><th>비고</th></tr></thead><tbody><tr><td>Peg-IFN-α</td><td>대상성 간질환에서 제한적으로 고려할 수 있으나 치료반응이 제한적이며 비대상성 간경변증에는 금기. 국내에서는 현재 시판되지 않아 실제 접근성이 낮음</td></tr><tr><td>Bulevirtide<br>[Hepcludex; 해외 제품명]</td><td>NTCP 진입억제제. 미국에서는 2026-05-22 간경변증이 없거나 대상성 간경변증이 있는 성인 만성 HDV 감염에 가속승인됨; 임상적 사건 감소는 아직 확립되지 않음. 유럽과 미국의 허가 용량이 다름. 국내 허가·유통이 확인되지 않아 처방례에 수록하지 않음</td></tr></tbody></table>
 
 {% hint style="danger" %}
 **Bulevirtide** : 국내 허가·유통 여부는 최신 식약처 허가사항을 확인하고, 실제 사용 시 간질환 전문의의 치료 계획에 따라야 함. HBV 단독 항바이러스제(ETV/TDF/TAF)는 HDV 복제를 직접 억제하지 못하므로 HDV RNA 감소 목적으로는 권장되지 않음. 단, HBV DNA 억제를 위해 병용할 수 있음
@@ -484,14 +477,14 @@ _\*효능 - HBV DNA, LFT, HBeAg/Ab, 정량 HBsAg; 안전성 - Cr, Ca, P, CK, U/A
 ```mermaid
 flowchart TD
     A["면역억제제 또는 항암치료 예정"] ---> B["HBsAg + total anti-HBc 검사"]
-    B ---> C{"둘 중 하나 양성?"}
+    B ---> C["둘 중 하나 양성?"]
     C -- 아니오 ---> V["접종력·면역상태 확인 및 필요 시 예방접종"]
     C -- 예 ---> D["HBV DNA 측정"]
-    D ---> E{"HBsAg 양성 또는 HBV DNA 검출?"}
-    E -- 예 ---> F{"약제·환자별 재활성화 위험도"}
+    D ---> E["HBsAg 양성 또는 HBV DNA 검출?"]
+    E -- 예 ---> F["약제·환자별 재활성화 위험도"]
     F -- "중등도 또는 고위험" ---> P["TAF / TDF / ETV 예방투여"]
     F -- 저위험 ---> M["HBsAg·HBV DNA 1~3개월마다 추적"]
-    E -- "아니오: anti-HBc 양성만 남음" ---> G{"약제·환자별 재활성화 위험도"}
+    E -- "아니오: anti-HBc 양성만 남음" ---> G["약제·환자별 재활성화 위험도"]
     G -- 고위험 ---> P
     G -- 중등도 ---> Q["예방투여 또는 면밀한 모니터링 선택"]
     G -- 저위험 ---> M
@@ -501,39 +494,22 @@ flowchart TD
     N ---> O["예방약 종료 후에도 최소 12개월 추적"]
     M ---> R["재활성화 확인 시 즉시 항바이러스 치료"]
     classDef question fill:#fff9c4,stroke:#ffe082
-    classDef treatment fill:#e3f2fd,stroke:#1976d2
-    classDef emergency fill:#ffdddd,stroke:#d32f2f,stroke-width:2px
+    classDef treatment fill:#e3f2ff,stroke:#2196f3
+    classDef emergency fill:#f8d7da,stroke:#dc3545
     class C,E,F,G question
     class B,V,D,P,M,Q,N,O,R treatment
     style A fill:#eeeeee,stroke:#888888,stroke-width:2px
 ```
 
+<p align="center"><strong>HBV 재활성화 예방 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : 대한간학회 2026)</mark></em></p>
+
 ***
-
-<p align="center"><strong>HBV 재활성화 예방 알고리듬</strong></p>
-
-<mark style="color:$info;">대한간학회 2026을 바탕으로 저자 재구성.</mark>
 
 #### <mark style="color:$primary;">간암 치료 중 HBV 재활성화</mark>
 
 * HBV 관련 간세포암종에서 혈청 HBV DNA가 검출되면 간암 치료와 관계없이 항바이러스제를 투여
 * HBsAg 양성이면서 HBV DNA가 미검출이어도 간암 치료 과정의 재활성화 위험을 고려하여 예방적 항바이러스제를 고려
 * HBsAg 음성·anti-HBc 양성·HBV DNA 미검출 환자에서 TACE 등을 시행하는 경우에는 HBsAg/HBV DNA를 면밀히 추적하고 재활성화 시 즉시 치료
-
-### <mark style="color:red;">질병코드</mark>
-
-제공된 KCD-9 자료 기준. B18.0·B18.1은 상위 분류이며 실제 기록·청구 시 해당 세부코드를 선택함. 2026 지침의 바이러스혈증 분류와 KCD의 기존 면역관용기 코드명은 동일한 분류가 아님.
-
-| 코드 | 한글명 | 영문명 |
-|---|---|---|
-| B16.0 | 간성 혼수가 있는 델타-병원체(동시감염)를 가진 급성 B형간염 | Acute hepatitis B with delta-agent(coinfection) with hepatic coma |
-| B16.1 | 간성 혼수가 없는 델타-병원체(동시감염)를 가진 급성 B형간염 | Acute hepatitis B with delta-agent(coinfection) without hepatic coma |
-| B16.2 | 간성 혼수가 있고 델타-병원체가 없는 급성 B형간염 | Acute hepatitis B without delta-agent with hepatic coma |
-| B16.9 | 간성 혼수가 없고 델타-병원체도 없는 급성 B형간염 | Acute hepatitis B without delta-agent and without hepatic coma |
-| B18.00 | 델타-병원체가 있는 만성 바이러스B형간염, 면역관용기 | Chronic viral hepatitis B with delta-agent, immune-tolerant phase |
-| B18.09 | 델타-병원체가 있는 만성 바이러스B형간염, 기타 및 상세불명의 기간 | Chronic viral hepatitis B with delta-agent, other and unspecified phase |
-| B18.10 | 델타-병원체가 없는 만성 바이러스B형간염, 면역관용기 | Chronic viral hepatitis B without delta-agent, immune-tolerant phase |
-| B18.19 | 델타-병원체가 없는 만성 바이러스B형간염, 기타 및 상세불명의 기간 | Chronic viral hepatitis B without delta-agent, other and unspecified phase |
 
 ### <mark style="color:orange;">보험 적용</mark>
 
@@ -545,6 +521,20 @@ flowchart TD
 * TAF의 소아 허가 확대와 해당 일반원칙의 급여 연령(만 18세 이상)은 구별해야 함. BSV의 고시상 투여연령은 만 20세 이상임
 * 간장질환용제 병용 시 항바이러스제 급여 여부에 따른 약값 부담 규정을 별도로 적용함
 
+***
+
+## <mark style="color:red;">질병코드</mark>
+
+* B16.0 간성 혼수가 있는 델타-병원체(동시감염)를 가진 급성 B형간염 Acute hepatitis B with delta-agent(coinfection) with hepatic coma
+* B16.1 간성 혼수가 없는 델타-병원체(동시감염)를 가진 급성 B형간염 Acute hepatitis B with delta-agent(coinfection) without hepatic coma
+* B16.2 간성 혼수가 있고 델타-병원체가 없는 급성 B형간염 Acute hepatitis B without delta-agent with hepatic coma
+* B16.9 간성 혼수가 없고 델타-병원체도 없는 급성 B형간염 Acute hepatitis B without delta-agent and without hepatic coma
+* B18.00 델타-병원체가 있는 만성 바이러스B형간염, 면역관용기 Chronic viral hepatitis B with delta-agent, immune-tolerant phase
+* B18.09 델타-병원체가 있는 만성 바이러스B형간염, 기타 및 상세불명의 기간 Chronic viral hepatitis B with delta-agent, other and unspecified phase
+* B18.10 델타-병원체가 없는 만성 바이러스B형간염, 면역관용기 Chronic viral hepatitis B without delta-agent, immune-tolerant phase
+* B18.19 델타-병원체가 없는 만성 바이러스B형간염, 기타 및 상세불명의 기간 Chronic viral hepatitis B without delta-agent, other and unspecified phase
+
+✽B18.0·B18.1은 불완전코드이므로 하위 완전코드를 선택. 2026 대한간학회 지침의 바이러스혈증 분류와 KCD의 면역관용기 코드명은 같은 분류가 아님.
 
 ***
 
@@ -567,7 +557,7 @@ flowchart TD
 > 바라크루드정0.5밀리그램 0.5 ㎎/정  1정  qd  (공복 복용)
 > ```
 >
-> 약제 정보: [바라크루드정 0.5㎎](https://www.health.kr/drug/A11APPPPP0403)
+> 약제 정보: [<mark style="color:blue;">바라크루드정 0.5 ㎎</mark>](https://www.health.kr/drug/A11APPPPP0403)
 >
 > _✽ 신기능 정상이고 과거 lamivudine·adefovir·telbivudine 노출이 없는 초치료 환자에서 선택할 수 있음. 식사와 관계없이 복용할 수 있는 TAF/TDF/BSV와 달리 ETV는 공복 복용이 필요하다._
 
@@ -577,7 +567,7 @@ flowchart TD
 > 베믈리디정 25 ㎎/정  1정  qd  (식사와 관계없이)
 > ```
 >
-> 약제 정보: [베믈리디정 25㎎](https://www.health.kr/drug/2017051700029)
+> 약제 정보: [<mark style="color:blue;">베믈리디정 25 ㎎</mark>](https://www.health.kr/drug/2017051700029)
 >
 > _✽ 신장애 또는 골대사질환이 있거나 발생 위험이 높은 경우 TAF를 우선 선택할 수 있음. TDF에 비해 신장·골 안전성이 우수하다._
 
@@ -591,7 +581,7 @@ flowchart TD
 > 비리어드정 300 ㎎/정  1정  qd  (임신 24~32주부터 출산 후 2~12주까지)
 > ```
 >
-> 약제 정보: [비리어드정 300㎎](https://www.health.kr/drug/2010062500026)
+> 약제 정보: [<mark style="color:blue;">비리어드정 300 ㎎</mark>](https://www.health.kr/drug/2010062500026)
 >
 > _✽ TDF 또는 TAF를 1차 약제로 권고함. 수직감염 예방 목적으로만 투여한 경우 출산 후 중단할 수 있으나, 중단 후 간기능과 HBV DNA를 면밀히 추적함. 신생아는 출생 후 12시간 이내 HBIG와 백신을 서로 다른 부위에 투여함. 산모의 약 복용이 신생아 예방처치를 대체하지 않음._
 
@@ -601,7 +591,7 @@ flowchart TD
 > 바라크루드정0.5밀리그램 0.5 ㎎/정  1정  qd  (공복 복용)
 > ```
 >
-> 약제 정보: [바라크루드정 0.5㎎](https://www.health.kr/drug/A11APPPPP0403)
+> 약제 정보: [<mark style="color:blue;">바라크루드정 0.5 ㎎</mark>](https://www.health.kr/drug/A11APPPPP0403)
 >
 > _✽ Rituximab 등 고위험 치료 예정인 HBsAg 양성 또는 HBsAg 음성/anti-HBc 양성 환자의 예방투여 예임. 정상 신기능·이전 LAM/ADV/TBV 노출이 없는 경우의 ETV 용량이며, 비대상성 간질환·기존 내성은 별도 평가함. 면역억제 치료 전 또는 동시에 시작함. TAF, TDF, ETV 중 환자의 HBV DNA, 신기능 및 골대사 위험을 고려하여 선택함. Rituximab 등 B-cell depleting agents 사용 시 면역억제 종료 후 최소 12개월까지 유지하고, 종료 후에도 최소 12개월간 HBV DNA를 추적함._
 
@@ -609,81 +599,89 @@ flowchart TD
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-**항바이러스제 공통**
+> **항바이러스제 공통**
+>
+> * **임의로 복용을 중단하지 마십시오.** 갑작스러운 중단은 간염의 급격한 악화를 일으킬 수 있습니다. 불규칙한 복용은 치료 실패·내성 위험을 높일 수 있습니다.
+> * 약을 잊었을 경우 : 생각난 즉시 복용하되, 다음 복용 시간이 가까우면 건너뛰고 다음 일정에 맞게 복용합니다. 두 번치를 한꺼번에 복용하지 마십시오.
+> * 정기 혈액 검사(HBV DNA, 간기능, 신기능 등)를 반드시 받아야 합니다.
 
-* **임의로 복용을 중단하지 마십시오.** 갑작스러운 중단은 간염의 급격한 악화를 일으킬 수 있습니다. 불규칙한 복용은 치료 실패·내성 위험을 높일 수 있습니다.
-* 약을 잊었을 경우 : 생각난 즉시 복용하되, 다음 복용 시간이 가까우면 건너뛰고 다음 일정에 맞게 복용합니다. 두 번치를 한꺼번에 복용하지 마십시오.
-* 정기 혈액 검사(HBV DNA, 간기능, 신기능 등)를 반드시 받아야 합니다.
+> **Entecavir (바라크루드)**
+>
+> * **공복**에 복용하십시오. 이전 식사 후 최소 2시간이 지난 뒤 복용하고, 복용 후에도 다음 식사까지 최소 2시간을 확보하십시오.
 
-**Entecavir (바라크루드)**
+> **Tenofovir DF/AF (비리어드, 베믈리디)**
+>
+> * 비리어드와 베믈리디는 **식사와 관계없이** 복용할 수 있습니다.
+> * 신장 기능과 뼈 건강에 영향을 줄 수 있으므로 정기 검사가 필요합니다.
 
-* **공복**에 복용하십시오. 이전 식사 후 최소 2시간이 지난 뒤 복용하고, 복용 후에도 다음 식사까지 최소 2시간을 확보하십시오.
+> **Besifovir (베시보)**
+>
+> * 반드시 **처방된 L-carnitine 660 ㎎을 함께** 복용하십시오. 일반 보충제로 임의 대체하지 마십시오. 신장애로 베시보의 투여간격을 조정한 경우 카르니틴 복용 일정도 의료진에게 확인하십시오.
 
-**Tenofovir DF/AF (비리어드, 베믈리디)**
+> **생활 지도**
+>
+> * **음주를 금하십시오.** 알코올은 B형간염 악화와 간암 위험을 크게 높입니다.
+> * **가족과 성 접촉자에게 B형간염 백신 접종**을 권장하십시오.
+> * 칫솔, 면도기, 혈당 측정기, 주사 기구는 절대 공유하지 마십시오.
+> * B형간염은 일상 접촉(식사, 포옹, 대화)으로는 전파되지 않습니다.
 
-* 비리어드와 베믈리디는 **식사와 관계없이** 복용할 수 있습니다.
-* 신장 기능과 뼈 건강에 영향을 줄 수 있으므로 정기 검사가 필요합니다.
-
-**Besifovir (베시보)**
-
-* 반드시 **처방된 L-carnitine 660 ㎎을 함께** 복용하십시오. 일반 보충제로 임의 대체하지 마십시오. 신장애로 베시보의 투여간격을 조정한 경우 카르니틴 복용 일정도 의료진에게 확인하십시오.
-
-**생활 지도**
-
-* **음주를 금하십시오.** 알코올은 B형간염 악화와 간암 위험을 크게 높입니다.
-* **가족과 성 접촉자에게 B형간염 백신 접종**을 권장하십시오.
-* 칫솔, 면도기, 혈당 측정기, 주사 기구는 절대 공유하지 마십시오.
-* B형간염은 일상 접촉(식사, 포옹, 대화)으로는 전파되지 않습니다.
-
-**면역억제제를 복용하는 환자**
-
-* 류마티스약, 항암제, 스테로이드 등을 새로 처방받는 경우 반드시 담당의에게 **B형간염 보유 여부를 알려**야 합니다.
-* 의사의 판단에 따라 예방적 항바이러스제를 처방받게 되면 **면역억제 치료 중 및 종료 후에도 지속 복용**해야 하며, 임의로 중단하지 마십시오.
+> **면역억제제를 복용하는 환자**
+>
+> * 류마티스약, 항암제, 스테로이드 등을 새로 처방받는 경우 반드시 담당의에게 **B형간염 보유 여부를 알려**야 합니다.
+> * 의사의 판단에 따라 예방적 항바이러스제를 처방받게 되면 **면역억제 치료 중 및 종료 후에도 지속 복용**해야 하며, 임의로 중단하지 마십시오.
 
 ***
 
-## <mark style="color:green;">참고문헌</mark>
+## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* EASL. Clinical Practice Guidelines on hepatitis delta virus. J Hepatol. 2023. 모든 HBsAg 양성 환자의 1회 이상 anti-HDV 선별. [원문](https://doi.org/10.1016/j.jhep.2023.05.001)
+*   <mark style="color:$info;">EASL. Clinical Practice Guidelines on hepatitis delta virus. J Hepatol. 2023. 모든 HBsAg 양성 환자의 1회 이상 anti-HDV 선별. [원문](https://doi.org/10.1016/j.jhep.2023.05.001)</mark>
+*   <mark style="color:$info;">대한간학회. 2026 만성 B형간염 진료 가이드라인. 자연경과·치료 대상·약제 선택·종료·특수 상황의 국내 기본 지침.</mark>
 
-* 대한간학회. **2026 만성 B형간염 진료 가이드라인**. 자연경과·치료 대상·약제 선택·종료·특수 상황의 국내 기본 지침.
-  * https://kasl.org/bbs/?code=guide&mode=view&number=6713
-* CDC. **Screening and Testing for Hepatitis B Virus Infection: CDC Recommendations — United States, 2023**. 혈청표지자 및 면역상태 해석.
-  * https://www.cdc.gov/mmwr/volumes/72/rr/rr7201a1.htm
-* CDC. **Clinical Signs and Symptoms of Hepatitis B**; **Hepatitis B Perinatal Vaccine Information**. 잠복기 및 산모 상태·출생체중에 따른 신생아 예방처치.
-  * https://www.cdc.gov/hepatitis-b/hcp/clinical-signs/index.html
-  * https://www.cdc.gov/hepatitis-b/hcp/perinatal-provider-overview/vaccine-administration.html
-* 질병관리청. **B형간염 주산기감염 예방사업**. 국내 출생아 접종 후 항원·항체 검사 및 재접종 관리.
-  * https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=133&menuLv=1
-* FDA. **FDA Approves First Treatment for Chronic Hepatitis Delta Virus (HDV) Infection**. Bulevirtide의 미국 승인 및 대상 환자.
-  * https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-chronic-hepatitis-delta-virus-hdv-infection
+    [https://kasl.org/bbs/?code=guide&mode=view&number=6713](https://kasl.org/bbs/?code=guide&mode=view&number=6713)
+*   <mark style="color:$info;">CDC. Screening and Testing for Hepatitis B Virus Infection: CDC Recommendations - United States, 2023. 혈청표지자 및 면역상태 해석.</mark>
+
+    [https://www.cdc.gov/mmwr/volumes/72/rr/rr7201a1.htm](https://www.cdc.gov/mmwr/volumes/72/rr/rr7201a1.htm)
+*   <mark style="color:$info;">CDC. Clinical Signs and Symptoms of Hepatitis B; Hepatitis B Perinatal Vaccine Information. 잠복기 및 산모 상태·출생체중에 따른 신생아 예방처치.</mark>
+
+    [https://www.cdc.gov/hepatitis-b/hcp/clinical-signs/index.html](https://www.cdc.gov/hepatitis-b/hcp/clinical-signs/index.html)
+
+    [https://www.cdc.gov/hepatitis-b/hcp/perinatal-provider-overview/vaccine-administration.html](https://www.cdc.gov/hepatitis-b/hcp/perinatal-provider-overview/vaccine-administration.html)
+*   <mark style="color:$info;">질병관리청. B형간염 주산기감염 예방사업. 국내 출생아 접종 후 항원·항체 검사 및 재접종 관리.</mark>
+
+    [https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=133&menuLv=1](https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=133&menuLv=1)
+*   <mark style="color:$info;">FDA. FDA Approves First Treatment for Chronic Hepatitis Delta Virus (HDV) Infection. Bulevirtide의 미국 승인 및 대상 환자.</mark>
+
+    [https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-chronic-hepatitis-delta-virus-hdv-infection](https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-chronic-hepatitis-delta-virus-hdv-infection)
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* 식품의약품안전처. **의약품안전나라 — 의약품 품목허가정보**. 제품별 적응증·용법·금기 확인. 이번 검토에서 베믈리디정(201702418)의 식사 무관 용법과 베시보의 신장애 투여간격을 대조함.
-  * https://nedrug.mfds.go.kr/index
-* 건강보험심사평가원. **약제 급여기준 — 경구용 만성 B형간염치료제 등**. 학회 권고와 구분하여 급여 대상·투여 조건 확인.
-  * https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20251101&sno=1&mtgMtrRegSno=1
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+*   <mark style="color:$info;">건강보험심사평가원. 약제 급여기준 - 경구용 만성 B형간염치료제 등. 학회 권고와 구분하여 급여 대상·투여 조건 확인.</mark>
+
+    [https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20251101&sno=1&mtgMtrRegSno=1](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20251101&sno=1&mtgMtrRegSno=1)
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
-### <mark style="color:blue;">환자 안내서</mark>
+## <mark style="color:blue;">환자 안내서</mark>
 
-**B형간염이란?**\
+#### <mark style="color:$primary;">B형간염이란?</mark>
+
 B형간염 바이러스(HBV)가 간에 감염되어 생기는 질환입니다. 혈액, 정액, 질 분비물 등을 통해 전파되며, 성인에서 감염되면 95%는 자연 회복되지만, 5% 정도는 만성 B형간염으로 진행합니다. 신생아·소아에서는 만성화 위험이 훨씬 높습니다.
 
-**만성 B형간염의 위험성**\
+#### <mark style="color:$primary;">만성 B형간염의 위험성</mark>
+
 만성 B형간염이 계속되면 간경변증(간이 딱딱해지는 병)이나 간암(간세포암종)으로 진행할 수 있습니다. 정기 검진과 치료를 통해 이러한 합병증을 예방하는 것이 가장 중요합니다.
 
-**치료와 관리**
+#### <mark style="color:$primary;">치료와 관리</mark>
 
 * 항바이러스제를 복용하면 바이러스 증식을 억제하여 간 손상을 줄일 수 있습니다.
-* 약은 **의사의 지시 없이 중단하면 안 됩니다.** 간염이 갑자기 나빠질 수 있습니다.
+* 약은 **주치의의 지시 없이 중단하면 안 됩니다.** 간염이 갑자기 나빠질 수 있습니다.
 * 치료 중에는 간기능과 HBV DNA를 정기적으로 검사하고, 간암 고위험군에서는 간 초음파와 AFP를 6개월마다 받으십시오.
 
-**일상생활에서 주의할 점**
+#### <mark style="color:$primary;">일상생활에서 주의할 점</mark>
 
 * 술은 절대로 마시지 마십시오.
 * 담배도 끊으시기 바랍니다.
@@ -691,17 +689,19 @@ B형간염 바이러스(HBV)가 간에 감염되어 생기는 질환입니다. �
 * 칫솔, 면도기, 혈당 측정기, 주사기는 혼자만 사용하십시오.
 * 성 파트너의 감염·면역 상태가 확인되지 않았다면 콘돔을 사용하십시오. 접종 후에도 면역 형성이 확인되기 전까지 주의하십시오.
 
-**가족 보호**\
+#### <mark style="color:$primary;">가족 보호</mark>
+
 함께 사는 가족과 성 파트너는 HBsAg, anti-HBs, anti-HBc 검사를 고려하고, 감염도 면역도 없으면 예방접종을 받으십시오.
 
-**아래의 증상이 나타나면 즉시 병원을 찾아오십시오**
+#### <mark style="color:$primary;">아래의 증상이 나타나면 즉시 병원을 찾아오십시오</mark>
 
 * 황달(눈·피부가 노랗게 됨)이나 배의 부종이 새로 생기거나 빠르게 심해지면 당일 진료받으십시오. 심한 피로만 지속되어도 조기에 상담하십시오.
 * 정신이 혼미하거나 말이 이상해지는 경우
 * 피를 토하거나 검은 변이 나오는 경우
 
-**면역억제제를 처방받게 된다면**\
-류마티스 질환, 암, 장기이식 등으로 면역억제제(rituximab, 스테로이드, 항암제 등)를 사용하게 될 경우, 몸속에 잠복해 있던 B형간염이 갑자기 악화될 수 있습니다. 반드시 처방 전에 의사에게 **B형간염 감염 이력**을 알리고, 필요하면 예방약을 함께 복용해야 합니다.
+#### <mark style="color:$primary;">면역억제제를 처방받게 된다면</mark>
+
+류마티스 질환, 암, 장기이식 등으로 면역억제제(rituximab, 스테로이드, 항암제 등)를 사용하게 될 경우, 몸속에 잠복해 있던 B형간염이 갑자기 악화될 수 있습니다. 반드시 처방 전에 주치의에게 **B형간염 감염 이력**을 알리고, 필요하면 예방약을 함께 복용해야 합니다.
 
 
 ***
