@@ -7,11 +7,6 @@
 * 사망 위험은 비복잡성 충수염에서 낮으나 천공·패혈증, 고령·쇠약 동반 시 증가하며 환자군과 치료 환경에 따라 달라짐
 * 음성 충수절제율은 임상 양상, 성별·연령 및 영상검사 전략에 따라 달라지며, CT 등 영상검사의 보편화로 과거보다 감소
 
-#### <mark style="color:$primary;">원인</mark>
-
-* 정확한 발병 기전은 완전히 밝혀지지 않았으며, 충수강 폐쇄는 주요 병태생리 가설 중 하나
-* 폐쇄 원인 : appendicolith, 림프조직 과증식(소아에서 흔함), 드물게 이물·기생충·협착·종양. 폐쇄 시 내압 상승 → 정맥·림프 배액 장애 → 허혈·세균 증식·염증 진행
-
 #### <mark style="color:$primary;">분류</mark>
 
 * 비복잡성 (uncomplicated) : 천공·농양·괴저 없는 단순 충수 염증
@@ -22,6 +17,13 @@
 * 주요 합병증 : 천공, 국소 또는 범발성 복막염, 충수 주위 농양·염증성 종괴(phlegmon), 패혈증, 드물게 누관·장폐색
 * 증상 지속시간이 길수록 천공·복잡성 충수염 가능성이 증가하지만, 모든 비복잡성 충수염이 시간 경과에 따라 필연적으로 천공되는 것은 아니며 36\~48시간을 절대적 분기점으로 사용하지 않음
   * 복잡성 충수염 의심 징후 : 고열, 현저한 백혈구증가·CRP 상승, 장기간 지속되는 통증, 복부 종괴, 복막 자극 징후, 패혈증 소견. 단독 소견이나 특정 조합만으로 천공을 확진할 수 없음
+
+## <mark style="color:green;">원인</mark>
+
+### <mark style="color:orange;">병태생리</mark>
+
+* 정확한 발병 기전은 완전히 밝혀지지 않았으며, 충수강 폐쇄는 주요 병태생리 가설 중 하나
+* 폐쇄 원인 : appendicolith, 림프조직 과증식(소아에서 흔함), 드물게 이물·기생충·협착·종양. 폐쇄 시 내압 상승 → 정맥·림프 배액 장애 → 허혈·세균 증식·염증 진행
 
 ## <mark style="color:green;">임상 양상</mark>
 
@@ -61,23 +63,22 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 복부 전반의 비자발적 경직·반동 압통 → 즉각 응급 이송 및 외과 평가  `범발성 복막염`
-* 저혈압, 빈맥, 의식 변화·말초 관류 저하 → 즉각 응급 이송, 소생술·항생제 및 감염원 조절 평가  `패혈증·쇼크`
-
-* 갑작스러운 심한 하복부 통증·구토 또는 고환 통증·종창 → 즉각 응급 평가·해당 전문과 협진  `난소·고환 염전 의심`
+* 복부 전반의 비자발적 경직·반동 압통  `범발성 복막염`
+* 저혈압, 빈맥, 의식 변화·말초 관류 저하  `패혈증` `쇼크`
+* 갑작스러운 심한 하복부 통증·구토, 또는 고환 통증·종창  `난소 염전` `고환 염전`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* 진행·지속되는 우하복부 통증, 국소 복막 자극 또는 충수염을 배제하기 어려운 경우 → 당일 응급 평가·외과 의뢰  `급성 충수염 의심`
-* 고열·현저한 염증수치 상승·악화되는 통증 또는 복부 종괴 → 당일 응급 평가·외과 의뢰; 전신 불안정·범발성 복막 징후가 있으면 즉각 이송  `복잡성 충수염·농양 의심`
-* 고령·임신부·어린 소아(특히 ＜5세)에서 경미하거나 비전형적이어도 충수염이 의심되는 경우 → 당일 응급 평가  `비전형적 충수염`
-* 임신 중 원인 불명의 우측 복통 → 당일 응급·산과 평가  `충수염·산과 응급질환 감별`
-* AIR ≥9, Alvarado ≥7 등 고위험 점수 → 당일 영상·외과 평가; 점수만으로 확진하지 않음  `충수염 고위험`
+* 진행·지속되는 우하복부 통증, 국소 복막 자극 또는 충수염을 배제하기 어려운 복통  `급성 충수염`
+* 고열·현저한 염증수치 상승·악화되는 통증 또는 복부 종괴  `복잡성 충수염` `충수 주위 농양`
+* 고령·임신부·어린 소아(특히 ＜5세)에서 경미하거나 비전형적인 충수염 의심 소견  `비전형적 충수염`
+* 임신 중 원인 불명의 우측 복통  `충수염` `산과 응급질환`
+* AIR ≥9, Alvarado ≥7 등 고위험 점수  `급성 충수염`
+* 저위험으로 추적 중 새로 나타난 통증 악화·우하복부 국소화·발열·지속 구토  `진행성 충수염`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 저위험 점수, 안정된 활력징후, 다른 양성 진단이 더 타당하고 신뢰할 수 있는 추적이 가능한 경우 → 12\~24시간 내 재평가  `저위험 복통`
-* 추적 중 통증 악화·우하복부 국소화·발열·지속 구토 → 즉시 응급실 방문; 충수염을 배제하기 어려우면 최초 점수와 관계없이 당일 의뢰  `진행성 복통`
+* 저위험 점수와 안정된 활력징후를 보이며 다른 양성 진단이 더 타당한 복통  `저위험 복통`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -101,7 +102,7 @@
 
 <table><thead><tr><th width="319">Clinical Variable</th><th width="111" align="center">Alvarado</th><th width="112" align="center">PAS (소아)</th></tr></thead><tbody><tr><td>우하복부로의 통증 부위 이동</td><td align="center">1</td><td align="center">1</td></tr><tr><td>식욕 부진</td><td align="center">1</td><td align="center">1</td></tr><tr><td>구역·구토</td><td align="center">1</td><td align="center">1</td></tr><tr><td>우하복부 압통</td><td align="center">2</td><td align="center">2</td></tr><tr><td>우하복부 반동 압통</td><td align="center">1</td><td align="center">-</td></tr><tr><td>체온 상승</td><td align="center">＞37.3℃: 1</td><td align="center">＞38.0℃: 1</td></tr><tr><td>백혈구증가증 (＞10,000/㎕)</td><td align="center">2</td><td align="center">1</td></tr><tr><td>호중구 증가</td><td align="center">호중구 좌방 이동: 1<br>(일부 수정 점수는 호중구 비율 ＞75% 사용)</td><td align="center">절대호중구수 ＞7,500/㎕: 1</td></tr><tr><td>기침·타진 또는 뜀뛰기 시 우하복부 통증</td><td align="center">-</td><td align="center">2</td></tr><tr><td><strong>합계</strong></td><td align="center"><strong>10</strong></td><td align="center"><strong>10</strong></td></tr></tbody></table>
 
-<mark style="color:$info;">PAS 항목의 호중구 기준은 비율이 아닌 절대호중구수이며, 체온 기준은 연령 구분이 아니라 각 점수의 정의임 [Goldman et al. 2008].</mark>
+<mark style="color:$info;">PAS 항목의 호중구 기준은 비율이 아닌 절대호중구수이며, 체온 기준은 연령 구분이 아니라 각 점수의 정의임 [J Pediatr 2008].</mark>
 
 **AIR score (Appendicitis Inflammatory Response score)**&#x20;
 
@@ -136,37 +137,35 @@
 
 ```mermaid
 flowchart TD
-    A["<u>급성 충수염 의심 성인</u>"] --> B{"불안정·패혈증·범발성 복막염?"}
+    A["<u>급성 충수염 의심 성인</u>"] --> B["불안정·패혈증·범발성 복막염?"]
     B -- "예" --> C["<u>즉각 응급 이송; 수액·항생제·외과 평가</u>"]
     B -- "아니오" --> D["<u>병력·진찰·검사실검사; AIR·AAS 위험층화</u>"]
-    D --> E{"저위험이고 다른 양성 진단이 타당?"}
-    E -- "예" --> F["<u>안전망 교육; 12–24시간 내 재평가</u>"]
+    D --> E["저위험이고 다른 양성 진단이 타당?"]
+    E -- "예" --> F["<u>안전망 교육; 12~24시간 내 재평가</u>"]
     E -- "아니오·배제 곤란" --> G["<u>당일 응급 평가; 복부·골반 CT</u>"]
-    G --> H{"영상 결과"}
+    G --> H["영상 결과"]
     H -- "비복잡성" --> I["<u>외과 협진; 수술 또는 선택적 항생제 치료</u>"]
     H -- "복잡성" --> J["<u>신속한 외과 평가; 수술·배액·항생제 선택</u>"]
     H -- "음성·불확정이나 의심 지속" --> K["<u>외과 협진·관찰·반복 진찰; 추가 영상 고려</u>"]
     J --> L["<u>농양의 초기 비수술 치료 후 추적 계획 확인</u>"]
-    classDef red fill:#fde8e8,stroke:#c62828
+    classDef red fill:#f8d7da,stroke:#dc3545
     class C,J red
-    classDef treatment fill:#e3f2fd,stroke:#1976d2
+    classDef treatment fill:#e3f2ff,stroke:#2196f3
     class D,G,I treatment
     classDef question fill:#fff9c4,stroke:#ffe082
     class B,E,H question
-    classDef blue fill:#d0e8ff,stroke:#1a6abf
+    classDef blue fill:#ECECFF,stroke:#9370DB
     class F,K,L blue
     style A fill:#eeeeee,stroke:#888888,stroke-width:2px
 ```
 
-<p align="center"><strong>성인 급성 충수염 진단·초기 치료 알고리듬</strong></p>
+<p align="center"><strong>성인 급성 충수염 진단·초기 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : WSES 2025; IDSA 2024)</mark></em></p>
 
-소아는 초음파 우선 후 MRI 또는 CT, 임신부는 초음파 후 MRI를 우선 고려. 임상 점수만으로 충수염을 확진하거나 배제하지 않음. 저위험 추적 중에도 통증 악화·국소화·발열·구토 시 즉시 응급 평가. 35세 이상 성인의 충수주위 농양을 비수술적으로 먼저 치료한 경우 6\~12주 후 interval appendectomy 권고 및 종양 평가 계획을 확인.
-
-<p align="center"><em><mark style="color:$info;">WSES Jerusalem Guidelines 2025 (published 2026); IDSA Guideline Update 2024를 바탕으로 저자 재구성.</mark></em></p>
+> _소아는 초음파 우선 후 MRI 또는 CT, 임신부는 초음파 후 MRI를 우선 고려. 임상 점수만으로 충수염을 확진하거나 배제하지 않음. 저위험 추적 중에도 통증 악화·국소화·발열·구토 시 즉시 응급 평가. 35세 이상 성인의 충수주위 농양을 비수술적으로 먼저 치료한 경우 6\~12주 후 interval appendectomy 권고 및 종양 평가 계획을 확인._
 
 ***
 
-## <mark style="color:$warning;">Management</mark>
+## <mark style="background-color:$warning;">Management</mark>
 
 ### <mark style="color:orange;">치료 원칙</mark>
 
@@ -175,7 +174,7 @@ flowchart TD
 * 비수술적 치료(항생제)는 영상으로 확인된 비복잡성 충수염에서 실패·재발 가능성을 충분히 설명한 후 선택적으로 고려
 
 {% hint style="info" %}
-**급성 충수염 - 외과적 응급 질환** : 충수염 가능성이 중등도 이상이거나 배제가 어려운 경우 당일 응급 평가·외과 협진. 1차 진료에서는 조기 인지, 금식, 적절한 진통·필요 시 수액 및 신속한 의뢰가 핵심. 항생제 단독 치료는 영상으로 비복잡성을 확인한 후 외과·응급의학과와 협의하여 병원 기반 프로토콜로 시행
+**급성 충수염 - 외과적 응급 질환** : 충수염 가능성이 중등도 이상이거나 배제가 어려운 경우 당일 응급 평가·외과 협진. 일차진료에서는 조기 인지, 금식, 적절한 진통·필요 시 수액 및 신속한 의뢰가 핵심. 항생제 단독 치료는 영상으로 비복잡성을 확인한 후 외과·응급의학과와 협의하여 병원 기반 프로토콜로 시행
 {% endhint %}
 
 ### <mark style="color:orange;">비-약물 치료 및 초기 처치</mark>
@@ -207,11 +206,11 @@ flowchart TD
 
 ### <mark style="color:orange;">비수술적 치료 (항생제 치료)</mark>
 
-* 비수술적 치료 근거 : 선택된 비복잡성 성인 충수염에서 항생제 치료는 수술의 대안이 될 수 있음. CODA trial에서 항생제군의 90일 충수절제율은 29%(appendicolith 동반 41%, 미동반 25%), APPAC trial의 5년 누적 재발률은 39.1%였음. 10년 추적에서는 조직학적으로 확인한 재발률 37.8%, 누적 충수절제율 44.3%가 보고됨. 5년·10년 수치는 재발 정의·분모가 달라 단순 시계열로 비교하지 않으며, 연구 간에도 대상자·결과 정의를 구분하여 실패·재발 및 추후 수술 가능성을 설명 <mark style="color:$info;">[APPAC 2018; APPAC 10-year follow-up 2026]</mark>
+* 비수술적 치료 근거 : 선택된 비복잡성 성인 충수염에서 항생제 치료는 수술의 대안이 될 수 있음. CODA trial에서 항생제군의 90일 충수절제율은 29%(appendicolith 동반 41%, 미동반 25%), APPAC trial의 5년 누적 재발률은 39.1%였음. 10년 추적에서는 조직학적으로 확인한 재발률 37.8%, 누적 충수절제율 44.3%가 보고됨. 5년·10년 수치는 재발 정의·분모가 달라 단순 시계열로 비교하지 않으며, 연구 간에도 대상자·결과 정의를 구분하여 실패·재발 및 추후 수술 가능성을 설명 <mark style="color:$info;">[JAMA 2018, 2026]</mark>
 
-* 소아 : 성인 비수술 치료 결과를 그대로 일반화하지 않음. 5\~16세 대상 2025년 RCT에서 1년 치료 실패는 항생제군 34%, 수술군 7%로 항생제의 비열등성이 입증되지 않음. 항생제군은 주로 추후 충수절제, 수술군은 주로 음성 충수절제가 실패로 집계되어 합병증률과 동일한 지표가 아님. 소아외과에서 선별·상담하여 결정 <mark style="color:$info;">[St Peter et al. Lancet 2025]</mark>
+* 소아 : 성인 비수술 치료 결과를 그대로 일반화하지 않음. 5\~16세 대상 2025년 RCT에서 1년 치료 실패는 항생제군 34%, 수술군 7%로 항생제의 비열등성이 입증되지 않음. 항생제군은 주로 추후 충수절제, 수술군은 주로 음성 충수절제가 실패로 집계되어 합병증률과 동일한 지표가 아님. 소아외과에서 선별·상담하여 결정 <mark style="color:$info;">[Lancet 2025]</mark>
 
-* 2026년 APAC RCT(7\~17세, 영상 확진·충수결석 없는 단순 충수염)에서는 1년 합병증이 비수술군 9.3%, 수술군 8.6%였고 비수술군 약 70%가 수술을 피함. 그러나 사전 비열등성 한계(5%p)를 충족하지 못했으므로 두 치료의 동등성을 입증한 결과로 해석하지 않음. 2025년 시험의 ‘치료 실패’와 이 시험의 ‘합병증’은 서로 다른 결과 지표임  <mark style="color:$info;">[van Amstel et al. BMJ Med 2026]</mark>
+* 2026년 APAC RCT(7\~17세, 영상 확진·충수결석 없는 단순 충수염)에서는 1년 합병증이 비수술군 9.3%, 수술군 8.6%였고 비수술군 약 70%가 수술을 피함. 그러나 사전 비열등성 한계(5%p)를 충족하지 못했으므로 두 치료의 동등성을 입증한 결과로 해석하지 않음. 2025년 시험의 ‘치료 실패’와 이 시험의 ‘합병증’은 서로 다른 결과 지표임  <mark style="color:$info;">[BMJ Med 2026]</mark>
 
 **수술 vs. 항생제 치료 비교 (Shared Decision Making)**
 
@@ -236,13 +235,13 @@ flowchart TD
 * 임신 중 비수술 치료는 근거가 부족하여 일반적으로 권하지 않음
 * 농양·phlegmon은 비복잡성 충수염의 항생제 단독 근치 치료 대상에서는 제외되지만, 안정적인 복잡성 충수염의 별도 비수술 초기 관리 대상이 될 수 있음
 
-### <mark style="color:orange;">약물 치료 — 항생제 프로토콜</mark>
+### <mark style="color:orange;">약물 치료 - 항생제 프로토콜</mark>
 
 * 영상 확진 후 외과·응급의학과에서 시행하는 병원 기반 치료. 경험적 항생제는 지역 내성률, 중증도, 최근 항생제·의료기관 노출, 알레르기 및 신기능에 따라 선택
 * 아래 용량은 정상 신기능 성인 기준의 임상 프로토콜 예이며 소아·임신부에 그대로 적용하지 않음. 신기능·체중·간기능과 제품별 허가사항에 따라 조정
 * 기존 주요 임상시험은 초기 IV 후 경구 전환하여 총 7\~10일을 주로 사용했으나 최적 약제·기간에 단일 표준은 없음. 퇴원 처방은 입원 중 투여일을 포함한 총 치료기간으로 계산
 
-<table><thead><tr><th width="150">상황</th><th width="272.6314697265625">예시 약제</th><th>용량·용법</th></tr></thead><tbody><tr><td>비복잡성<br>초기 IV</td><td>ceftriaxone + metronidazole</td><td>ceftriaxone 2 g qd IV +<br>metronidazole 500 ㎎ q8h IV</td></tr><tr><td>대안</td><td>ampicillin-sulbactam <mark style="color:blue;">[유나신]</mark></td><td>3 g q6h IV<br>단, 지역 <em>E. coli</em> 감수성이 뒷받침될 때 사용</td></tr><tr><td>복잡성·중증</td><td>piperacillin-tazobactam 등</td><td>4.5 g q6h IV 등 병원 프로토콜<br>q8h 연장주입 요법은 주입시간·신기능을 포함한 기관 프로토콜에 따름<br>ESBL 감염이 의심·확인된 중환자에서는 meropenem 또는 imipenem-cilastatin 우선 고려</td></tr><tr><td>안정적이며 ESBL 위험이 있는 경우</td><td>ertapenem <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11AOOOOO0568" title="약학정보원: 인반즈주1g" data-kpic-body="1">인반즈</a>]</mark></td><td>1 g qd IV, 선택적 사용<br>중환자·저알부민혈증에서는 다른 carbapenem 우선 고려</td></tr><tr><td>경구 전환</td><td>amoxicillin-clavulanate <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A1130A0289" title="약학정보원: 오구멘틴정625mg" data-kpic-body="1">오구멘틴</a>]</mark></td><td>500/125 ㎎(총 625 ㎎) tid, 식사 시작 때<br>임상 호전·경구 섭취 가능 및 감수성 자료가 뒷받침될 때 선택; 입원 중 투여기간 포함</td></tr><tr><td>중증 β-lactam 알레르기</td><td>ciprofloxacin + metronidazole</td><td>ciprofloxacin 500 ㎎ bid + metronidazole 500 ㎎ tid<br>지역 fluoroquinolone 내성률·금기·이상반응 확인</td></tr></tbody></table>
+<table><thead><tr><th width="150">상황</th><th width="272.6314697265625">예시 약제</th><th>용량·용법</th></tr></thead><tbody><tr><td>비복잡성<br>초기 IV</td><td>ceftriaxone + metronidazole</td><td>ceftriaxone 2 g qd IV +<br>metronidazole 500 ㎎ q8h IV</td></tr><tr><td>대안</td><td>ampicillin-sulbactam <mark style="color:blue;">[유나신]</mark></td><td>3 g q6h IV<br>단, 지역 <em>E. coli</em> 감수성이 뒷받침될 때 사용</td></tr><tr><td>복잡성·중증</td><td>piperacillin-tazobactam 등</td><td>4.5 g q6h IV 등 병원 프로토콜<br>q8h 연장주입 요법은 주입시간·신기능을 포함한 기관 프로토콜에 따름<br>ESBL 감염이 의심·확인된 중환자에서는 meropenem 또는 imipenem-cilastatin 우선 고려</td></tr><tr><td>안정적이며 ESBL 위험이 있는 경우</td><td>ertapenem <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AOOOOO0568"><mark style="color:blue;">인반즈</mark></a><mark style="color:blue;">]</mark></td><td>1 g qd IV, 선택적 사용<br>중환자·저알부민혈증에서는 다른 carbapenem 우선 고려</td></tr><tr><td>경구 전환</td><td>amoxicillin-clavulanate <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1130A0289"><mark style="color:blue;">오구멘틴</mark></a><mark style="color:blue;">]</mark></td><td>500/125 ㎎(총 625 ㎎) tid, 식사 시작 때<br>임상 호전·경구 섭취 가능 및 감수성 자료가 뒷받침될 때 선택; 입원 중 투여기간 포함</td></tr><tr><td>중증 β-lactam 알레르기</td><td>ciprofloxacin + metronidazole</td><td>ciprofloxacin 500 ㎎ bid + metronidazole 500 ㎎ tid<br>지역 fluoroquinolone 내성률·금기·이상반응 확인</td></tr></tbody></table>
 
 * amoxicillin/clavulanate는 지역 장내세균 감수성 또는 배양 결과가 뒷받침되어야 하며 모든 비수술 환자의 기본 경구약으로 간주하지 않음. β-lactam 중증 과민반응 또는 이 약에 의한 황달·간장애 병력이 있으면 사용하지 않음
 * ciprofloxacin은 국내 장내세균의 fluoroquinolone 내성을 고려하여 감수성이 뒷받침될 때 제한적으로 사용. 중증 지연형 β-lactam 반응은 별도 전문 평가가 필요하며, 단순 경증 발진 병력을 일괄 ‘중증 알레르기’로 분류하지 않음
@@ -258,17 +257,15 @@ flowchart TD
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
-K35.2 범복막염을 동반한 급성 충수염
+* K35.2 범복막염을 동반한 급성 충수염 Acute appendicitis with generalized peritonitis
+* K35.3 국소복막염을 동반한 급성 충수염 Acute appendicitis with localized peritonitis
+* K35.8 기타 및 상세불명의 급성 충수염 Acute appendicitis, other and unspecified
+* K36 기타 충수염 Other appendicitis
+* K37 상세불명의 충수염 Unspecified appendicitis
 
-K35.3 국소복막염을 동반한 급성 충수염
-
-K35.8 기타 및 상세불명의 급성 충수염
-
-K36 기타 충수염 - 만성·재발성 충수염 등
-
-K37 상세불명의 충수염 - 급성·만성 여부가 명시되지 않은 경우
+✽K36은 만성·재발성 충수염 등에, K37은 급성·만성 여부가 명시되지 않은 경우에 적용.
 
 ***
 
@@ -280,7 +277,7 @@ K37 상세불명의 충수염 - 급성·만성 여부가 명시되지 않은 경
 > 오구멘틴정625㎎ (amoxicillin/clavulanate 500/125 ㎎)  1정  tid  식사 시작 때  × 퇴원 계획에 따른 잔여 치료기간
 > ```
 >
-> 약제 정보: [오구멘틴정 625㎎](https://www.health.kr/drug/A11A1130A0289) · [후라시닐정 250㎎](https://www.health.kr/drug/A11A0100A0080)
+> 약제 정보: [<mark style="color:blue;">오구멘틴정 625 ㎎</mark>](https://www.health.kr/drug/A11A1130A0289) · [<mark style="color:blue;">후라시닐정 250 ㎎</mark>](https://www.health.kr/drug/A11A0100A0080)
 >
 > _✽영상으로 비복잡성 충수염을 확인하고 외과·응급의학과에서 비수술 치료를 결정한 환자의 연속 처방 예. 입원 중 항생제 투여기간을 포함하여 총 치료기간을 계산하고, 퇴원 시 지정한 약제·기간을 따름. 오구멘틴은 감수성 자료가 뒷받침될 때 사용하며, β-lactam 중증 과민반응 또는 해당 약에 의한 황달·간장애 병력이 있으면 사용하지 않음. 중증 β-lactam 알레르기 시 ciprofloxacin 500 ㎎ bid + metronidazole [후라시닐정 250 ㎎/정, 1회 2정] 500 ㎎ tid는 감수성이 뒷받침될 때 병원에서 결정하는 대안이며 임의로 전환하지 않음. 증상 악화 시 즉시 재내원_
 
@@ -291,9 +288,9 @@ K37 상세불명의 충수염 - 급성·만성 여부가 명시되지 않은 경
 > 타이레놀정500밀리그람 500 ㎎/정  1~2정  필요시, 최소 6시간 간격 (하루 최대 6정)
 > ```
 >
-> 약제 정보: [부루펜정 400㎎](https://www.health.kr/drug/A11A0500A0131) · [타이레놀정 500㎎](https://www.health.kr/drug/2021082400002)
+> 약제 정보: [<mark style="color:blue;">부루펜정 400 ㎎</mark>](https://www.health.kr/drug/A11A0500A0131) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
-> _✽Acetaminophen은 허가상 최소 4~6시간 간격·1일 최대 4 g이나, 위 예시는 최소 6시간 간격·1일 최대 3 g의 보수적 사용 예임. NSAID와 acetaminophen은 필요 시 함께 또는 시간차를 두고 사용 가능. 고령·저체중·영양불량·간질환·과음 환자는 acetaminophen 최대용량을 더 낮추며, 다른 복합제에 포함된 동일 성분의 중복을 확인. 부루펜은 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, NSAID 과민반응, 심한 간·신장·심장기능부전·고혈압, 임신 말기 3개월 등 국내 허가 금기를 확인. 탈수·급성 신손상이 있으면 피하며, 임신 20주 이후에는 태아 신기능 저하·양수과소증 위험으로 원칙적으로 피함. 최저 유효용량을 최단기간 사용_
+> _✽Acetaminophen은 허가상 최소 4\~6시간 간격·1일 최대 4 g이나, 위 예시는 최소 6시간 간격·1일 최대 3 g의 보수적 사용 예임. NSAID와 acetaminophen은 필요 시 함께 또는 시간차를 두고 사용 가능. 고령·저체중·영양불량·간질환·과음 환자는 acetaminophen 최대용량을 더 낮추며, 다른 복합제에 포함된 동일 성분의 중복을 확인. 부루펜은 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, NSAID 과민반응, 심한 간·신장·심장기능부전·고혈압, 임신 말기 3개월 등 국내 허가 금기를 확인. 탈수·급성 신손상이 있으면 피하며, 임신 20주 이후에는 태아 신기능 저하·양수과소증 위험으로 원칙적으로 피함. 최저 유효용량을 최단기간 사용_
 >
 > _✽예상보다 심하거나 증가하는 수술 후 통증은 진통제 추가보다 출혈·농양·상처 합병증 등을 먼저 평가. Opioid가 필요하면 수술기관의 퇴원 계획에 따르고 변비·오심·졸림·낙상 위험과 acetaminophen 중복을 확인_
 
@@ -303,7 +300,7 @@ K37 상세불명의 충수염 - 급성·만성 여부가 명시되지 않은 경
 > 타이레놀정500밀리그람 500 ㎎/정  1~2정  1회 (필요시 의뢰 전 투여)
 > ```
 >
-> 약제 정보: [타이레놀정 500㎎](https://www.health.kr/drug/2021082400002)
+> 약제 정보: [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
 > _✽충수염 의심 시 금식하고 신속히 의뢰함. 경구약은 구토·흡인 위험 및 수술 가능성을 고려하여 필요한 경우에만 소량의 물과 투여하며, 경구 투여가 부적절하면 비경구 진통을 고려함. 진통제 투여 때문에 평가·이송을 지연하지 않으며, 구토·탈수 시 필요하면 정맥 수액을 시작_
 
@@ -333,67 +330,55 @@ K37 상세불명의 충수염 - 급성·만성 여부가 명시되지 않은 경
 
 ***
 
-## <mark style="color:green;">참고문헌</mark>
+## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
-### 임상 근거
+### <mark style="color:orange;">임상 근거</mark>
 
-* Podda M, et al. Diagnosis and Treatment of Acute Appendicitis: 2025 Edition of the WSES Jerusalem Guidelines. JAMA Surg. 2026;161:283–295. - 농양 동반 환자의 연령별 치료·추적 및 수술 전후 항생제 권고
+*   <mark style="color:$info;">Podda M, et al. Diagnosis and Treatment of Acute Appendicitis: 2025 Edition of the WSES Jerusalem Guidelines. JAMA Surg. 2026;161:283–295. - 농양 동반 환자의 연령별 치료·추적 및 수술 전후 항생제 권고</mark>
 
-  [https://doi.org/10.1001/jamasurg.2025.6218](https://doi.org/10.1001/jamasurg.2025.6218)
+    [https://doi.org/10.1001/jamasurg.2025.6218](https://doi.org/10.1001/jamasurg.2025.6218)
+*   <mark style="color:$info;">SAGES. Guideline for the Diagnosis and Treatment of Appendicitis. 2024. - 수술·비수술 치료 선택 및 공유의사결정</mark>
 
-* SAGES. Guideline for the Diagnosis and Treatment of Appendicitis. 2024. - 수술·비수술 치료 선택 및 공유의사결정
+    [https://www.sages.org/publications/guidelines/guideline-for-the-diagnosis-and-treatment-of-appendicitis/](https://www.sages.org/publications/guidelines/guideline-for-the-diagnosis-and-treatment-of-appendicitis/)
+*   <mark style="color:$info;">IDSA. Diagnostic Imaging of Suspected Acute Appendicitis. 2024. - 성인·소아·임신부 영상검사 선택</mark>
 
-  [https://www.sages.org/publications/guidelines/guideline-for-the-diagnosis-and-treatment-of-appendicitis/](https://www.sages.org/publications/guidelines/guideline-for-the-diagnosis-and-treatment-of-appendicitis/)
+    [https://doi.org/10.1093/cid/ciae348](https://doi.org/10.1093/cid/ciae348)
+*   <mark style="color:$info;">Goldman RD, et al. Prospective validation of the pediatric appendicitis score. J Pediatr. 2008. - PAS 구성 항목·절대호중구수 기준 및 위험도 해석</mark>
 
-* IDSA. Diagnostic Imaging of Suspected Acute Appendicitis. 2024. - 성인·소아·임신부 영상검사 선택
+    [https://pubmed.ncbi.nlm.nih.gov/18534219/](https://pubmed.ncbi.nlm.nih.gov/18534219/)
+*   <mark style="color:$info;">CODA Collaborative. A Randomized Trial Comparing Antibiotics with Appendectomy for Appendicitis. N Engl J Med. 2020. - 90일 충수절제율 및 appendicolith에 따른 결과 차이</mark>
 
-  [https://doi.org/10.1093/cid/ciae348](https://doi.org/10.1093/cid/ciae348)
+    [https://doi.org/10.1056/NEJMoa2014320](https://doi.org/10.1056/NEJMoa2014320)
+*   <mark style="color:$info;">Salminen P, et al. Five-Year Follow-up of Antibiotic Therapy for Uncomplicated Acute Appendicitis in the APPAC Randomized Clinical Trial. JAMA. 2018. - 5년 재발 결과</mark>
 
-* Goldman RD, et al. Prospective validation of the pediatric appendicitis score. J Pediatr. 2008. - PAS 구성 항목·절대호중구수 기준 및 위험도 해석
+    [https://doi.org/10.1001/jama.2018.13201](https://doi.org/10.1001/jama.2018.13201)
+*   <mark style="color:$info;">Salminen P, et al. Antibiotic Therapy for Uncomplicated Acute Appendicitis: Ten-Year Follow-Up of the APPAC Randomized Clinical Trial. JAMA. 2026;335:1041–1049. - 10년 조직학적 재발률과 누적 충수절제율의 구분</mark>
 
-  [https://pubmed.ncbi.nlm.nih.gov/18534219/](https://pubmed.ncbi.nlm.nih.gov/18534219/)
+    [https://doi.org/10.1001/jama.2025.25921](https://doi.org/10.1001/jama.2025.25921)
+*   <mark style="color:$info;">St Peter SD, et al. Appendicectomy versus antibiotics for acute uncomplicated appendicitis in children. Lancet. 2025;405:233–240. - 소아 비열등성 시험 및 치료 실패 정의</mark>
 
-* CODA Collaborative. A Randomized Trial Comparing Antibiotics with Appendectomy for Appendicitis. N Engl J Med. 2020. - 90일 충수절제율 및 appendicolith에 따른 결과 차이
+    [https://doi.org/10.1016/S0140-6736(24)02420-6](https://doi.org/10.1016/S0140-6736(24)02420-6)
+*   <mark style="color:$info;">IDSA. Guidance on the Treatment of Antimicrobial-Resistant Gram-Negative Infections. - ESBL 감염에서 중증도·저알부민혈증에 따른 carbapenem 선택</mark>
 
-  [https://doi.org/10.1056/NEJMoa2014320](https://doi.org/10.1056/NEJMoa2014320)
+    [https://www.idsociety.org/practice-guideline/amr-guidance/](https://www.idsociety.org/practice-guideline/amr-guidance/)
+*   <mark style="color:$info;">van Amstel P, et al. Non-operative treatment strategy versus surgery for children with simple appendicitis: non-inferiority randomised controlled trial. BMJ Med. 2026;5:e002466. - APAC 소아 시험; 합병증 비열등성 미입증 및 수술 회피 결과</mark>
 
-* Salminen P, et al. Five-Year Follow-up of Antibiotic Therapy for Uncomplicated Acute Appendicitis in the APPAC Randomized Clinical Trial. JAMA. 2018. - 5년 재발 결과
+    [https://doi.org/10.1136/bmjmed-2025-002466](https://doi.org/10.1136/bmjmed-2025-002466)
+*   <mark style="color:$info;">ACOG Committee Opinion No. 783. Adnexal Torsion in Adolescents. 2019. - 도플러 혈류가 보이더라도 난소염전 배제 불가</mark>
 
-  [https://doi.org/10.1001/jama.2018.13201](https://doi.org/10.1001/jama.2018.13201)
+    [https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents](https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents)
 
-* Salminen P, et al. Antibiotic Therapy for Uncomplicated Acute Appendicitis: Ten-Year Follow-Up of the APPAC Randomized Clinical Trial. JAMA. 2026;335:1041–1049. - 10년 조직학적 재발률과 누적 충수절제율의 구분
+### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-  [https://doi.org/10.1001/jama.2025.25921](https://doi.org/10.1001/jama.2025.25921)
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+*   <mark style="color:$info;">건강보험심사평가원. 의약품정보 및 약제 급여기준. - 제품별 급여 여부·인정기준 확인</mark>
 
-* St Peter SD, et al. Appendicectomy versus antibiotics for acute uncomplicated appendicitis in children. Lancet. 2025;405:233–240. - 소아 비열등성 시험 및 치료 실패 정의
-
-  [https://doi.org/10.1016/S0140-6736(24)02420-6](https://doi.org/10.1016/S0140-6736(24)02420-6)
-
-* IDSA. Guidance on the Treatment of Antimicrobial-Resistant Gram-Negative Infections. - ESBL 감염에서 중증도·저알부민혈증에 따른 carbapenem 선택
-
-  [https://www.idsociety.org/practice-guideline/amr-guidance/](https://www.idsociety.org/practice-guideline/amr-guidance/)
-
-* van Amstel P, et al. Non-operative treatment strategy versus surgery for children with simple appendicitis: non-inferiority randomised controlled trial. BMJ Med. 2026;5:e002466. - APAC 소아 시험; 합병증 비열등성 미입증 및 수술 회피 결과
-
-  [https://doi.org/10.1136/bmjmed-2025-002466](https://doi.org/10.1136/bmjmed-2025-002466)
-
-* ACOG Committee Opinion No. 783. Adnexal Torsion in Adolescents. 2019. - 도플러 혈류가 보이더라도 난소염전 배제 불가
-
-  [https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents](https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents)
-
-### 허가·급여 확인 자료
-
-* 식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보. - 국내 제품별 적응증·용법·금기 및 허가 상태 확인
-
-  [https://nedrug.mfds.go.kr/index](https://nedrug.mfds.go.kr/index)
-
-* 건강보험심사평가원. 의약품정보 및 약제 급여기준. - 제품별 급여 여부·인정기준 확인
-
-  [https://www.hira.or.kr](https://www.hira.or.kr)
+    [https://www.hira.or.kr](https://www.hira.or.kr)
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
-### <mark style="color:blue;">환자 안내서</mark>
+## <mark style="color:blue;">환자 안내서</mark>
 
 {% hint style="info" %}
 **급성 충수염 - 빠른 진단과 적절한 치료가 가장 중요합니다**
@@ -418,7 +403,7 @@ K37 상세불명의 충수염 - 급성·만성 여부가 명시되지 않은 경
 * **수술 치료 (표준)** : 대부분 복강경(복부에 작은 절개를 내는 방법)으로 충수를 제거합니다. 회복이 빠르고 합병증이 적습니다.
 * **항생제 치료 (선택적)** : CT 등으로 단순 충수염을 확인한 일부 환자는 항생제만으로 치료할 수 있습니다. 초기 치료가 실패하거나 나중에 재발하여 수술이 필요할 수 있으며, 충수결석(appendicolith)이 있으면 실패·합병증 위험이 더 높습니다.
 * 충수 주변에 농양이 생겨 항생제·배액으로 먼저 치료한 경우에는 추후 영상검사·대장검사 또는 충수절제술이 필요할 수 있으므로 외과의 추적 계획을 따르십시오.
-* 어떤 치료를 선택하든 의사와 충분히 상의하십시오.
+* 어떤 치료를 선택하든 주치의와 충분히 상의하십시오.
 
 #### <mark style="color:$primary;">수술 후 생활 안내</mark>
 

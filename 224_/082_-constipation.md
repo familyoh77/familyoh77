@@ -5,7 +5,7 @@
 * 정의 : 희발 배변(주 ＜3회), 단단한 대변, 불완전한 배변감, 배변 시 과도한 힘주기, 항문 폐쇄감, 배변 유도를 위한 수지 조작이 필요한 경우; 대변의 굳기, 배변 빈도와 어려움 등을 종합적으로 평가
 * 유병률 : Rome IV 기준 기능성 변비의 전 세계 성인 유병률은 약 10.1%; 진단 기준·지역·연령에 따라 차이가 크며 고령에서는 동반 질환, 활동·식사량 감소, 복용 약물 등의 요인이 관여 <mark style="color:$info;">\[Lancet Gastroenterol Hepatol 2021]</mark>
 
-## <mark style="color:green;">원인 및 위험 인자</mark>
+## <mark style="color:green;">원인</mark>
 
 ### <mark style="color:orange;">1차성 (기능성)</mark>
 
@@ -24,7 +24,7 @@
 #### <mark style="color:$primary;">서행성 변비 Slow-transit constipation</mark>
 
 * 기전 : 대장의 추진성 운동 저하 등 여러 신경근육 기능 이상이 관여하는 것으로 추정
-* 특징 : 여성, 정신 질환(우울, 불안, 섭식 장애) 동반 시 더 흔함; 배변 횟수 감소와 변의 감소가 두드러짐
+* 특징 : 여성, 정신 질환(우울, 불안, 섭식장애) 동반 시 더 흔함; 배변 횟수 감소와 변의 감소가 두드러짐
 * 진단 : 검사법별 정상 범위를 벗어난 대장 통과 지연
 * 치료 : 식이 섬유 효과는 제한적이며 PEG ± prucalopride 등 하제 최적화
 
@@ -37,12 +37,12 @@
 
 ### <mark style="color:orange;">2차성</mark>
 
-<table data-search="false"><thead><tr><th width="121">범주</th><th>원인 질환 및 약물</th></tr></thead><tbody><tr><td><strong>내분비/대사</strong></td><td>당뇨병, 고칼슘혈증, 저칼륨혈증, 갑상선저하증, 부갑상선항진증, 요독증</td></tr><tr><td><strong>근병증</strong></td><td>amyloidosis, scleroderma, 근긴장성 근디스트로피</td></tr><tr><td><strong>신경 질환</strong></td><td>자율신경병증, 뇌혈관질환, 파킨슨병, 척수 질환</td></tr><tr><td><strong>정신 질환</strong></td><td>불안증, 우울증, 섭식장애, 신체화장애, 치매</td></tr><tr><td><strong>구조 이상</strong></td><td>항문열상, 협착, 결장협착증, IBD, 결장 종괴, 직장탈출증, 직장류, 자궁내막증</td></tr><tr><td><strong>약물</strong></td><td><strong>신경·정신</strong> : opioid, 항우울제(TCA ＞ SSRI), 항정신병제(특히 clozapine), 일부 항경련제, levodopa, 항콜린제(방광 항무스카린제 등), 1세대 항히스타민제<br><strong>심혈관</strong> : CCB(특히 verapamil), clonidine, 이뇨제<br><strong>대사</strong> : GLP-1 수용체 작용제(semaglutide 등), GIP/GLP-1 이중 수용체 작용제(tirzepatide)<br><strong>소화기</strong> : Al 또는 Ca 함유 제산제, 5-HT3 길항제(ondansetron 등), cholestyramine<br><strong>무기질 보충제</strong> : 철분제, 칼슘 보충제<br><strong>기타</strong> : 교감신경 작용제(pseudoephedrine 등)</td></tr><tr><td><strong>생리적 요인</strong></td><td>임신</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="121">범주</th><th>원인 질환 및 약물</th></tr></thead><tbody><tr><td><strong>내분비/대사</strong></td><td>당뇨병, 고칼슘혈증, 저칼륨혈증, 갑상선저하증, 부갑상선항진증, 요독증</td></tr><tr><td><strong>근병증</strong></td><td>amyloidosis, scleroderma, 근긴장성 근디스트로피</td></tr><tr><td><strong>신경 질환</strong></td><td>자율신경병증, 뇌혈관질환, 파킨슨병, 척수 질환</td></tr><tr><td><strong>정신 질환</strong></td><td>불안증, 우울증, 섭식장애, 신체화장애, 치매</td></tr><tr><td><strong>구조 이상</strong></td><td>항문열상, 협착, 결장협착증, IBD, 결장 종괴, 직장탈출증, 직장류, 자궁내막증</td></tr><tr><td><strong>약물</strong></td><td><strong>신경·정신</strong> : opioid, 항우울제(TCA ＞ SSRI), 항정신병제(특히 clozapine), 일부 항경련제, levodopa, 항콜린제(방광 항무스카린제 등), 1세대 항히스타민제<br><strong>심혈관</strong> : CCB(특히 verapamil), clonidine, 이뇨제<br><strong>대사</strong> : GLP-1 계열 약제(GLP-1 수용체 작용제·GLP-1/GIP 이중 작용제; semaglutide, tirzepatide 등)<br><strong>소화기</strong> : Al 또는 Ca 함유 제산제, 5-HT3 길항제(ondansetron 등), cholestyramine<br><strong>무기질 보충제</strong> : 철분제, 칼슘 보충제<br><strong>기타</strong> : 교감신경 작용제(pseudoephedrine 등)</td></tr><tr><td><strong>생리적 요인</strong></td><td>임신</td></tr></tbody></table>
 
 * IBS-C는 2차성 변비가 아니라 별개의 장-뇌 상호작용 장애이며 만성 변비와 증상이 중복될 수 있음
 * clozapine 복용자의 새 변비는 장운동 저하·분변매복·장폐색으로 진행할 수 있으므로 조기에 확인하고 적극적으로 치료
 
-### <mark style="color:orange;">위험 인자</mark>
+### <mark style="color:orange;">위험인자</mark>
 
 * 고령, 여성, 스트레스, 신체 활동 부족, 낮은 사회경제적 상태, 다제약물 복용
 
@@ -65,7 +65,7 @@
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* **(당일)** 흑색변 `상부 위장관 출혈`
+* **(당일)** 혈역학적으로 안정적이나 새로 발생한 토혈·흑색변  `상부 위장관 출혈`
 * **(당일)** 고령자에서 overflow diarrhea·요폐·급성 섬망을 동반한 변비 `분변매복`
 * 혈변 또는 철결핍빈혈 `대장암` `하부 위장관 출혈`
 * 설명되지 않는 체중 감소 또는 지속적·진행성 배변 습관 변화, 특히 중·고령에서 새로 발생한 경우 `대장암`
@@ -81,7 +81,7 @@
 
 ### <mark style="color:orange;">만성 변비 진단 기준</mark>
 
-* 증상 시작이 진단 최소 6개월 전이고, 최근 3개월 동안 다음 기준 충족 <mark style="color:$info;">\[Rome V 2026]</mark>
+* 증상 시작이 진단 최소 6개월 전이고, 최근 3개월 동안 다음 기준 충족 <mark style="color:$info;">\[Rome V]</mark>
 
 1. 다음 항목 중 ≥2개 해당
    1. 배변 횟수의 ＞¼에서 힘을 주어야 함
@@ -95,7 +95,7 @@
 
 ### <mark style="color:orange;">배변협동장애 진단 기준</mark> <a href="#dyssynergic-defecation-criteria" id="dyssynergic-defecation-criteria"></a>
 
-* 증상 시작이 진단 최소 6개월 전이고, 최근 3개월 동안 다음 기준 모두 충족 <mark style="color:$info;">\[Rome V 2026]</mark>
+* 증상 시작이 진단 최소 6개월 전이고, 최근 3개월 동안 다음 기준 모두 충족 <mark style="color:$info;">\[Rome V]</mark>
 
 1. 배변의 ≥¼에서 과도한 힘주기, 수기 배변, 항문 폐쇄감, 불완전 배출감 중 ≥1개
 2. ARM, BET, 배변조영술 중 ≥1개에서 배출 장애 확인
@@ -106,7 +106,7 @@
 ### <mark style="color:orange;">변비 아형 감별</mark>
 
 * 임상 양상만으로 아형을 구분하는 것은 어려우나, 다음 특징이 있으면 생리 검사로 확인하고 치료 전략 수립
-* IBS-C 감별 시 Rome V의 복통 또는 복부 불편감과 배변의 연관성을 확인; IBS 진단은 해당 증상이 평균 월 3일 이상이면서 배변·대변 빈도·형태 변화 중 ≥2개와 관련되는 등 전체 기준으로 판단 <mark style="color:$info;">\[Rome V 2026]</mark>
+* IBS-C 감별 시 Rome V의 복통 또는 복부 불편감과 배변의 연관성을 확인; IBS 진단은 해당 증상이 평균 월 3일 이상이면서 배변·대변 빈도·형태 변화 중 ≥2개와 관련되는 등 전체 기준으로 판단 <mark style="color:$info;">\[Rome V]</mark>
 
 <table data-search="false"><thead><tr><th width="170">항목</th><th width="130">정상 통과형</th><th width="140">서행성</th><th width="155">배변협동장애</th><th>IBS-C overlap</th></tr></thead><tbody><tr><td><strong>핵심 병태생리</strong></td><td>대장 통과 시간 정상</td><td>대장 추진성 운동 저하</td><td>골반저·항문괄약근 협응 장애</td><td>Visceral hypersensitivity + 장-뇌 축 이상</td></tr><tr><td><strong>항문 폐쇄감·수기 배변</strong></td><td>가능</td><td>가능</td><td><strong>강력 시사</strong></td><td>가능</td></tr><tr><td><strong>부드러운 대변인데 배변 곤란</strong></td><td>가능</td><td>가능</td><td><strong>강력 시사</strong></td><td>가능</td></tr><tr><td><strong>복부 팽만</strong></td><td>흔함</td><td>흔함</td><td>가능</td><td>흔함</td></tr><tr><td><strong>반복되는 복통·복부 불편감과 배변의 연관성</strong></td><td>두드러지지 않음</td><td>두드러지지 않음</td><td>두드러지지 않음</td><td><strong>진단에 중요</strong></td></tr><tr><td><strong>Colonic transit time</strong></td><td>정상</td><td>검사법별 정상범위를 벗어나 지연</td><td>정상 또는 지연</td><td>다양</td></tr><tr><td><strong>항문직장 기능 검사</strong></td><td>대개 정상</td><td>정상 또는 배변장애 병존</td><td>ARM·BET 등에서 비정상</td><td>다양</td></tr><tr><td><strong>핵심 치료</strong></td><td>Fiber + PEG</td><td>PEG ± prucalopride</td><td><strong>Biofeedback 우선</strong></td><td>복통·복부 불편감을 포함한 통합 접근</td></tr><tr><td><strong>흔한 함정</strong></td><td>증상 중증도를 과소평가</td><td>배변장애 병존을 놓침</td><td>하제만 계속 증량</td><td>단순 변비로 간과</td></tr></tbody></table>
 
@@ -140,9 +140,9 @@ flowchart TD
     D -- "아니오" --> H["2차 원인·복용약 검토 후<br/>단계적 치료 알고리듬 적용"]
     classDef neutral fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef question fill:#fff9c4,stroke:#ffe082
-    classDef test fill:#e8f5e9,stroke:#81c784
+    classDef test fill:#e8f8e8,stroke:#4caf50
     classDef treatment fill:#e3f2ff,stroke:#2196f3
-    classDef danger fill:#ffdddd,stroke:#d32f2f,stroke-width:2px
+    classDef danger fill:#f8d7da,stroke:#dc3545
     class A neutral
     class B,C,D question
     class F test
@@ -177,9 +177,9 @@ flowchart TD
     N -- "예" --> O["<u>전문의 평가</u><br/>•필요시 대장 통과 검사·<br/>배변조영<br/>•난치성 원인 및 치료 재평가"]
     classDef neutral fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef question fill:#fff9c4,stroke:#ffe082
-    classDef test fill:#e8f5e9,stroke:#81c784
+    classDef test fill:#e8f8e8,stroke:#4caf50
     classDef treatment fill:#e3f2ff,stroke:#2196f3
-    classDef next fill:#e8eaf6,stroke:#9fa8da
+    classDef next fill:#ECECFF,stroke:#9370DB
     class A neutral
     class B,D,F,I,K,N question
     class G,J test
@@ -355,7 +355,7 @@ flowchart TD
 
 <mark style="color:cyan;">**Sodium picosulfate**</mark>
 
-* 경구 투여 후 결장에서 활성형으로 전환; bisacodyl과 유사한 기전 및 효과 (변비 치료용 단일제는 국내 유통 제품 없음)
+* 경구 투여 후 결장에서 활성형으로 전환; bisacodyl과 유사한 기전 및 효과 (변비 치료용 단일제 유통 확인 안 됨)
 * 부작용 : 복통(경련), 설사
 
 <mark style="color:cyan;">**Senna (sennosides)**</mark>
@@ -420,13 +420,13 @@ flowchart TD
 
 * 기전 : 회장 담즙산 운반체(ASBT/IBAT) 억제 → 회장 담즙산 재흡수 감소 → 결장 내 담즙산 증가 → 수분 분비 및 대장 운동 촉진
 * 용법 : 10 ㎎ qd 식전; 아침 식전으로 제한하지 않음
-* 특징 : 전신 흡수 최소; 일본 등 일부 국가에서 사용하는 해외 약제 (국내 유통 제품 없음)
+* 특징 : 전신 흡수 최소; 일본 등 일부 국가에서 사용하는 해외 약제
 * 부작용 : 복통, 설사, 복부 팽만 (대부분 경증)
 
 ### <mark style="color:orange;">PAMORA - Opioid 유발 변비 (OIC)</mark>
 
 * 기전 : 말초 μ-opioid receptor antagonist(PAMORA)는 중추 진통 효과를 대체로 보존하면서 장관의 opioid 작용을 차단; opioid 금단 증상이 발생할 수 있어 주의
-* naloxegol, naldemedine, methylnaltrexone (국내 유통 제품 없음)
+* naloxegol, naldemedine, methylnaltrexone : 해외 약제
 
 ### <mark style="color:orange;">관장 (Enema)</mark>
 
@@ -465,9 +465,9 @@ flowchart TD
 > 아기오과립 6 g/P  1P  qd 저녁 식후  (반응에 따라 2P까지 조절)
 > ```
 >
-> 약제 정보: [아기오과립 6g/포](https://www.health.kr/drug/A11A1310A0185)
+> 약제 정보: [<mark style="color:blue;">아기오과립 6 g/포</mark>](https://www.health.kr/drug/A11A1310A0185)
 >
-> _✽씹지 말고 물 1\~2컵과 함께 복용; 취침 직전·누운 자세 복용 금지. 장폐색·협착·연하곤란·심한 당뇨병에서는 사용하지 않음._
+> _✽씹지 말고 물 1\~2컵과 함께 복용; 취침 직전·누운 자세 복용 금지. 장폐색·협착·삼킴곤란·심한 당뇨병에서는 사용하지 않음._
 >
 > _✽장운동 억제 지사제 및 다른 하제와 병용하지 않음. 약 1주 사용해도 호전이 없으면 중단하고 재평가._
 
@@ -477,7 +477,7 @@ flowchart TD
 > 마이락스산 17 g/P  1P  qd  (비급여)
 > ```
 >
-> 약제 정보: [마이락스산 17g/포](https://www.health.kr/drug/A11AOOOOO8335)
+> 약제 정보: [<mark style="color:blue;">마이락스산 17 g/포</mark>](https://www.health.kr/drug/A11AOOOOO8335)
 >
 > _✽약 240 ㎖의 물 또는 음료에 녹여 가능하면 아침에 복용; 식사와 무관. 보통 1\~4일 내 반응. 다른 경구약과 2시간 이상 간격을 두고 첫 사용 후 약 1주에도 호전이 없으면 중단·재평가._
 >
@@ -490,7 +490,7 @@ flowchart TD
 > 둘코락스좌약 10 ㎎/개  1개  1일 1회 필요시 직장 투여
 > ```
 >
-> 약제 정보: [마그밀정 500㎎](https://www.health.kr/drug/A11ABBBBB1168) · [둘코락스좌약 10㎎](https://www.health.kr/drug/A11A0760A0010)
+> 약제 정보: [<mark style="color:blue;">마그밀정 500 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1168) · [<mark style="color:blue;">둘코락스좌약 10 ㎎</mark>](https://www.health.kr/drug/A11A0760A0010)
 >
 > _✽마그밀은 신장애 금기; PEG 등 대체제 선택. Tetracycline계 항생제와 병용하지 않음._
 >
@@ -503,11 +503,11 @@ flowchart TD
 > 레졸로정 2 ㎎/T  1T  qd  (비급여; 식사와 무관)
 > ```
 >
-> 약제 정보: [마이락스산 17g/포](https://www.health.kr/drug/A11AOOOOO8335) · [레졸로정 2㎎](https://www.health.kr/drug/2012103000010)
+> 약제 정보: [<mark style="color:blue;">마이락스산 17 g/포</mark>](https://www.health.kr/drug/A11AOOOOO8335) · [<mark style="color:blue;">레졸로정 2 ㎎</mark>](https://www.health.kr/drug/2012103000010)
 >
 > _✽PEG는 약 240 ㎖에 녹여 다른 경구약(레졸로 포함)과 2시간 이상 간격을 두고 복용. 고령(≥65세)은 레졸로정 1 ㎎ 제형으로 1 ㎎/d부터 시작하여 필요시 2 ㎎/d로 증량._
 >
-> _✽중증 신장애(GFR ＜30 ㎖/min/1.73㎡) 또는 중증 간장애(Child-Pugh C)에서는 1 ㎎/d. 투석이 필요한 신장애, 장폐쇄·천공, 장관의 중증 염증 상태·독성 거대결장/거대직장에서는 금기. Domperidone과 병용하지 않음._
+> _✽중증 신장애(GFR ＜30 ㎖/min/1.73㎡) 또는 중증 간장애(Child-Pugh C)에서는 1 ㎎/d. 투석이 필요한 신장애, 장폐쇄·천공, 장관의 중증 염증 상태·독성 거대결장/거대직장에서는 금기. domperidone과 병용하지 않음._
 >
 > _✽4주 후 반응을 평가하여 충분한 효과가 없으면 지속 필요성을 재검토. 초기 두통·구역·설사는 심하거나 지속되면 재평가하고, 새로 생기거나 악화되는 우울감·자살사고는 중단 후 즉시 평가._
 >
@@ -520,7 +520,7 @@ flowchart TD
 > 둘코락스좌약 10 ㎎/개  1개  1일 1회 필요시 직장 투여
 > ```
 >
-> 약제 정보: [마이락스산 17g/포](https://www.health.kr/drug/A11AOOOOO8335) · [둘코락스좌약 10㎎](https://www.health.kr/drug/A11A0760A0010)
+> 약제 정보: [<mark style="color:blue;">마이락스산 17 g/포</mark>](https://www.health.kr/drug/A11AOOOOO8335) · [<mark style="color:blue;">둘코락스좌약 10 ㎎</mark>](https://www.health.kr/drug/A11A0760A0010)
 >
 > _✽장폐쇄·분변매복 여부를 먼저 평가하고 증상·섭취 상태에 따라 조절. PEG는 다른 경구약과 2시간 이상 간격을 둠. 지속적인 OIC에서는 제품별 사용 기간을 고려하여 경구 자극성 하제 병용도 평가._
 >
@@ -551,7 +551,7 @@ flowchart TD
 > * 복부 경련이 심하게 생기면 용량을 줄이거나 사용을 중단하고 알려주십시오.
 > * ✽장기 사용이 장 신경을 손상시킨다는 명확한 근거는 없지만, 장기 안전성 자료는 제한적이므로 의사의 평가 없이 계속 증량하지 마십시오.
 
-> **prucalopride (모비졸로·레졸로) - 특별 안내**
+> **Prucalopride (모비졸로·레졸로) - 특별 안내**
 >
 > * 하루 한 번 일정한 시간에 복용하며 음식과 관계없이 복용할 수 있습니다.
 > * 구역·구토에 쓰는 돔페리돈과 함께 복용하지 마십시오.
@@ -609,9 +609,7 @@ flowchart TD
 *   <mark style="color:$info;">건강보험심사평가원. 약제급여기준 및 약제급여목록. - Prucalopride 성분 급여기준과 품목별 등재 구분</mark>
 
     [https://www.hira.or.kr](https://www.hira.or.kr)
-*   <mark style="color:$info;">통계청. 한국표준질병·사인분류(KCD) 제9차 개정. - K59.0 하위코드, K56.4 및 K58.2 확인</mark>
-
-    [https://kssc.kostat.go.kr](https://kssc.kostat.go.kr)
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 *   <mark style="color:$info;">일본 PMDA. Elobixibat review report. - 성인 1일 1회 식전 용법</mark>
 
     [https://www.pmda.go.jp/files/000232054.pdf](https://www.pmda.go.jp/files/000232054.pdf)
@@ -628,11 +626,11 @@ flowchart TD
 
 #### <mark style="color:$primary;">왜 변비가 생기나요?</mark>
 
-변비는 대변이 딱딱해지거나, 대장이 느리게 움직이거나, 배변을 담당하는 골반 근육이 제대로 협조하지 못할 때 생길 수 있습니다. 갑상선 기능 저하증, 당뇨병 같은 기저 질환이 원인이 되기도 하고, 마약성 진통제(opioid), 철분제, 혈압약, 항우울제 등 복용 중인 약물 때문에 생기기도 합니다. 현재 복용 중인 모든 약을 의사에게 알려주십시오.
+변비는 대변이 딱딱해지거나, 대장이 느리게 움직이거나, 배변을 담당하는 골반 근육이 제대로 협조하지 못할 때 생길 수 있습니다. 갑상선 기능 저하증, 당뇨병 같은 기저 질환이 원인이 되기도 하고, 마약성 진통제(opioid), 철분제, 혈압약, 항우울제 등 복용 중인 약물 때문에 생기기도 합니다. 현재 복용 중인 모든 약을 주치의에게 알려주십시오.
 
 #### <mark style="color:$primary;">일상에서 어떻게 관리하나요? 🥤</mark>
 
-* **물 마시기** : 평소 물을 적게 마신다면 조금씩 늘리십시오. 심장·신장질환 등으로 수분 제한이 필요하면 담당 의사의 지시를 따르십시오.
+* **물 마시기** : 평소 물을 적게 마신다면 조금씩 늘리십시오. 심장·신장질환 등으로 수분 제한이 필요하면 주치의의 지시를 따르십시오.
 * **식이 섬유** : 채소, 과일, 잡곡, 콩류를 소량부터 서서히 늘리고, 필요하면 차전자피 같은 섬유 보충제를 이용하십시오. 복부 팽만이 심해지면 양을 줄이고 상담하십시오.
 * **도움이 되는 음식** : 키위를 하루 2\~3개씩 4주 정도 시도해 볼 수 있습니다. 알레르기가 있거나 식사 제한이 있으면 먼저 상담하십시오.
 * **음식 기록** : 특정 음식을 일률적으로 피하기보다 본인의 증상을 악화시키는 음식과 전체 식사량을 확인하십시오.
@@ -644,7 +642,7 @@ flowchart TD
 
 * 생활 습관 교정만으로 충분하지 않을 때 약물 치료를 시작합니다.
 * **하제를 장기 복용해도 되나요?** 약제에 따라 장기 복용이 가능하지만, 최소 유효용량을 사용하면서 효과와 부작용을 정기적으로 평가해야 합니다.
-* 편안한 배변과 적절한 대변 굳기가 일정 기간 유지되면 의사와 상의하여 서서히 줄일 수 있습니다.
+* 편안한 배변과 적절한 대변 굳기가 일정 기간 유지되면 주치의와 상의하여 서서히 줄일 수 있습니다.
 * 부피 형성 하제(아기오 등)는 반드시 **충분한 물과 함께** 복용하십시오. 삼키기 어렵다면 복용하지 말고 상담하십시오. 취침 직전이나 누운 상태에서 먹지 마십시오. 아기오와 다른 하제·지사제를 임의로 함께 복용하지 마십시오.
 * **마그밀·마그밀에스는 신장 기능이 나쁜 분에게 금기**입니다. 처방 전 신장질환을 알리십시오.
 * 배가 심하게 붓고 아프면서 토하거나 대변·방귀가 끊기면 하제·관장을 추가하지 말고 즉시 응급실로 가십시오.

@@ -123,7 +123,7 @@ GLP-1 계열 약제, 즉 GLP-1 수용체 작용제(예: semaglutide, liraglutide
 * 위십이지장 기능성 질환 : 기능성 소화불량(FD: PDS, EPS), 과다 트림 질환(위상부·위 트림), 트림불능증후군(inability to belch syndrome; Rome V 신설), 구역·구토 질환(만성 구역·구토 증후군, 주기성 구토 증후군, 칸나비노이드 과다구토증후군), 반추증후군
 * 장 질환 : 과민성 장 증후군(IBS), 만성 변비(chronic constipation; 기존 기능성 변비), 기능성 설사, 기능성 복부 팽만(functional abdominal bloating)¹⁾
 * 중추매개 위장관 통증 장애 : 중추매개 복통증후군(CAPS), 성인 복부 편두통(abdominal migraine)²⁾, 마약성 장증후군/오피오이드 유발 위장관 통각과민
-* 항문직장 질환 : 배변협응장애(dyssynergic defecation)
+* 항문직장 질환 : 배변협동장애(dyssynergic defecation)
 
 > ¹⁾_진단명에서 distension을 생략하였으나 진단기준에는 주관적 팽만 및/또는 눈에 보이는 복부 팽창을 포함_
 >
@@ -255,7 +255,7 @@ flowchart TD
 ### <mark style="color:orange;">트림 및 복부 팽만의 평가 및 관리</mark>
 
 {% hint style="info" %}
-**bloating**은 주관적 팽만감, **distention**은 객관적 복부 팽창을 의미. 두 증상이 반드시 함께 존재하지는 않음. 난치성 복부 팽창에서는 횡격막-복벽 불협응(abdominophrenic dyssynergia, APD)을 고려. 횡격막 호흡 훈련과 함께 전문기관의 복흉부 근육 재교육 biofeedback을 고려할 수 있으며, 변비·배변협응장애에 대한 골반저 biofeedback과 구분함. 새로 생겨 지속·진행하는 팽만은 복수·복부/골반 종괴·난소 질환 등 비위장관 원인도 평가
+**bloating**은 주관적 팽만감, **distention**은 객관적 복부 팽창을 의미. 두 증상이 반드시 함께 존재하지는 않음. 난치성 복부 팽창에서는 횡격막-복벽 불협응(abdominophrenic dyssynergia, APD)을 고려. 횡격막 호흡 훈련과 함께 전문기관의 복흉부 근육 재교육 biofeedback을 고려할 수 있으며, 변비·배변협동장애에 대한 골반저 biofeedback과 구분함. 새로 생겨 지속·진행하는 팽만은 복수·복부/골반 종괴·난소 질환 등 비위장관 원인도 평가
 {% endhint %}
 
 #### <mark style="color:$primary;">트림</mark>

@@ -26,7 +26,7 @@
 {% endhint %}
 
 
-## <mark style="color:green;">원인 및 위험 인자</mark>
+## <mark style="color:green;">원인 및 위험인자</mark>
 
 * 대변 이상 : 변비, 굵고 단단한 대변; 폭발적인 설사
 * 생활·배변 습관 : 배변 시 과도한 힘주기, 배변 이상; 장시간 앉아 있는 습관은 증상을 악화시킬 수 있음
@@ -48,23 +48,23 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 항문 주위 감염과 함께 저혈압·의식 변화 등 패혈증 징후, 급속히 진행하는 부종·발적 또는 괴사 → 즉각 응급 평가
-* 면역저하 환자에서 발열·심한 통증·괴사성 또는 비전형 항문 병변 → 중증 감염 또는 악성 질환 평가
-* 대량 직장 출혈, 혈역학적 불안정, 실신 또는 급격한 빈혈 증상
+* 항문 주위 감염과 저혈압·의식 변화 등 패혈증 징후, 또는 급속히 진행하는 부종·발적·괴사  `회음부 괴사성 감염` `패혈증`
+* 면역저하 환자의 발열·심한 통증, 또는 괴사성·비전형 항문 병변  `중증 항문 주위 감염` `악성 질환`
+* 대량 직장 출혈, 혈역학적 불안정, 실신 또는 급격한 빈혈 증상  `중증 하부 위장관 출혈`
 
-<mark style="color:$warning;">**당일~수일 내 평가**</mark>
+<mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* 배변과 무관하게 지속되는 심부 박동성 통증·국소 압통·부종 → **당일 신속한 외과 평가**; 발열이 없어도 배제하지 않음  [항문주위 농양]
-* 측부(lateral) 또는 다발성 열상 → 이차 원인 평가  [IBD·감염·악성 종양]
-* 항문 주위 누공 또는 농성 분비물 → 원인 평가; 통증·부종이 동반되면 당일 평가  [항문루·농양]
-* 임상 진단이 불확실하거나 압통 종괴, 불규칙한 병변 등 비전형 소견이 있는 경우
-* 지속·반복되는 혈변 또는 빈혈, 체중 감소, 배변 습관 변화 등 대장질환을 시사하는 소견
+* **(당일)** 배변과 무관하게 지속되는 심부 박동성 통증·국소 압통·부종(발열이 없어도 해당)  `항문 주위 농양`
+* 측부(lateral) 또는 다발성 열상  `IBD` `감염` `악성 종양`
+* 항문 주위 누공 또는 농성 분비물  `항문루`
+* 압통성 종괴, 불규칙한 병변 등 비전형 소견 또는 불확실한 임상 진단  `항문암` `기타 항문 질환`
+* 지속·반복되는 혈변 또는 빈혈, 체중 감소, 배변 습관 변화  `대장암` `IBD`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 4주간 적절한 보존적 치료 후 호전 없음
-* 6~8주간 적절한 국소 약물 치료 후에도 미치유
-* 반복 재발하거나 적절한 치료에도 치유되지 않는 항문열창
+* 적절한 보존적 치료 4주 후에도 호전 없음  `만성 항문열창`
+* 적절한 국소 약물 치료 6\~8주 후에도 미치유  `난치성 항문열창`
+* 적절한 치료에도 반복 재발하는 열창  `재발성 항문열창`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -91,27 +91,27 @@
 
 ```mermaid
 flowchart TD
-    A["<u>항문열창 의심: 통증·선홍색 출혈</u>"] --> B{"불안정·패혈증·괴사?"}
+    A["<u>항문열창 의심: 통증·선홍색 출혈</u>"] --> B["불안정·패혈증·괴사?"]
     B -- "예" --> U["<u>즉각 응급 평가</u>"]
-    B -- "아니오" --> V{"농양 의심?"}
+    B -- "아니오" --> V["농양 의심?"]
     V -- "예" --> W["<u>당일 신속한 외과 평가</u>"]
-    V -- "아니오" --> C{"비전형 병변·설명되지 않는 혈변?"}
+    V -- "아니오" --> C["비전형 병변·설명되지 않는 혈변?"]
     C -- "예" --> N["<u>조기 원인 평가; 필요 시 조직검사·내시경</u>"]
-    C -- "아니오" --> D{"급성 또는 만성?"}
+    C -- "아니오" --> D["급성 또는 만성?"]
     D -- "급성; 만성 형태 없음" --> E["<u>식이·배변 조절; 단기간 통증 치료</u>"]
     D -- "6주 이상 또는 만성 형태·재발" --> G["<u>국소 CCB 또는 NTG; 괄약근 위험도 평가</u>"]
-    E --> F{"약 4주 후 호전?"}
+    E --> F["약 4주 후 호전?"]
     F -- "예" --> Z["<u>배변 습관 유지</u>"]
     F -- "아니오" --> G
-    G --> H{"6–8주 치료 후 치유?"}
+    G --> H["6~8주 치료 후 치유?"]
     H -- "예" --> Z
     H -- "미치유·불내성" --> I["<u>대장항문외과 평가</u>"]
-    I --> K{"변실금·괄약근 손상·저압 위험?"}
+    I --> K["변실금·괄약근 손상·저압 위험?"]
     K -- "낮음" --> L["<u>보툴리눔 독소 또는 tailored LIS 고려</u>"]
     K -- "높음" --> J["<u>괄약근 보존 치료를 개별 선택</u>"]
-    classDef red fill:#ffcdd2,stroke:#c62828
+    classDef red fill:#f8d7da,stroke:#dc3545
     class U red
-    style W fill:#fff3cd,stroke:#e0a800
+    style W fill:#fdebd0,stroke:#e67e22
     classDef question fill:#fff9c4,stroke:#ffe082
     class B,V,C,D,F,H,K question
     classDef blue fill:#e3f2ff,stroke:#2196f3
@@ -119,15 +119,13 @@ flowchart TD
     style A fill:#eeeeee,stroke:#888888,stroke-width:2px
 ```
 
-<p align="center"><strong>항문열창 진단 및 단계적 치료 알고리듬</strong></p>
+<p align="center"><strong>항문열창 진단 및 단계적 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : ASCRS 2023; ACPGBI 2023)</mark></em></p>
 
-통증·출혈이 악화되거나 약물 이상반응이 있으면 위 평가 시점까지 기다리지 않음. 국소 증상완화제는 약 7일 사용해도 호전이 없으면 재평가.
-
-<mark style="color:$info;">ASCRS 2023; ACPGBI 2023을 바탕으로 저자 재구성.</mark>
+> _통증·출혈이 악화되거나 약물 이상반응이 있으면 위 평가 시점까지 기다리지 않음. 국소 증상완화제는 약 7일 사용해도 호전이 없으면 재평가._
 
 ***
 
-## <mark style="color:$warning;">Management</mark>
+## <mark style="background-color:$warning;">Management</mark>
 
 **단계적 치료 (Step-wise Approach)**
 
@@ -148,13 +146,13 @@ flowchart TD
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
-* 좌욕(Sitz bath) : 증상 완화에 도움이 될 수 있으며, 필요에 따라 배변 후 또는 하루 1~3회, 10~15분 시행
+* 좌욕(Sitz bath) : 증상 완화에 도움이 될 수 있으며, 필요에 따라 배변 후 또는 하루 1\~3회, 10\~15분 시행
   * 미지근한 물을 사용하고 비누·거품 용제는 추가하지 않음
   * 강한 수압의 비데 사용은 열창을 자극할 수 있으므로 피하고, 부드럽게 세정 후 충분히 건조
   * 좌욕·세정 후에는 수건으로 문지르지 말고 가볍게 두드려 건조
-* 식이섬유 : 25~30 g/일을 목표로 하되 환자의 평소 섭취량과 배변 상태에 따라 점진적으로 증량 [(☞ 영양)](../231_/217_-nutritiondiet-guideline.md)
+* 식이섬유 : 25\~30 g/일을 목표로 하되 환자의 평소 섭취량과 배변 상태에 따라 점진적으로 증량 (☞ [영양/식이 지침](../231_/217_-nutritiondiet-guideline.md))
 * 수분 섭취 : 특별한 수분 제한이 없는 경우 충분히 섭취; 일률적인 목표량을 강제하지 않음
-* 완하제 및 변비 관리 [(☞ 변비)](082_-constipation.md)
+* 완하제 및 변비 관리 (☞ [변비](082_-constipation.md))
   * 목표는 힘주지 않고 배출되는 부드러운 성형변. 정상변·설사 환자에게 완하제를 일률적으로 처방하지 않음
   * 변비 동반 시 식이섬유 보충과 필요 시 PEG 등 삼투성 완하제를 고려. 산화마그네슘은 신장애·설사 환자에게 사용하지 않음. 고령자·장기 복용 시 고마그네슘혈증 위험을 평가
   * 설사 또는 묽은 변이 생기면 완하제 용량을 줄이거나 중단
@@ -162,7 +160,7 @@ flowchart TD
 * 배변 습관 : 장시간 힘주며 배변하지 않도록 하고, 변의를 지나치게 참지 않도록 교육
 
 {% hint style="info" %}
-**골반저 기능장애 동반 시 보완 치료** : 만성 열창에 과도한 힘주기·잔변감·배출 곤란이 지속되면 배변 협응장애를 평가함. 골반저 과긴장 또는 협응장애가 확인된 환자에서는 바이오피드백을 포함한 골반저 물리치료를 보조적으로 고려할 수 있음. 단일기관 무작위시험 및 추적 연구 근거이며 모든 열창의 표준 1차 치료로 일반화하지 않음. 단순 근력 강화보다 이완과 배변 협응 훈련이 핵심임. <mark style="color:$info;">[PAF trial 2022; 2023 추적 연구]</mark>
+**골반저 기능장애 동반 시 보완 치료** : 만성 열창에 과도한 힘주기·잔변감·배출 곤란이 지속되면 배변협동장애를 평가함. 골반저 과긴장 또는 배변협동장애가 확인된 환자에서는 바이오피드백을 포함한 골반저 물리치료를 보조적으로 고려할 수 있음. 단일기관 무작위시험 및 추적 연구 근거이며 모든 열창의 표준 1차 치료로 일반화하지 않음. 단순 근력 강화보다 이완과 배변 협동 훈련이 핵심임. <mark style="color:$info;">[Tech Coloproctol 2022; Int J Colorectal Dis 2023]</mark>
 {% endhint %}
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
@@ -173,13 +171,13 @@ flowchart TD
 * 효과 : 만성 항문열창에서 NTG와 치유 효과가 대체로 유사하며, 두통 등 부작용이 적어 1차 국소 치료제로 선호
 * 부작용 : 국소 자극, 두통·어지럼 등이 나타날 수 있으나 NTG보다 전신 부작용이 적음
 * 주의 : 저혈압 또는 다른 혈압강하제 사용 환자에서는 어지럼·저혈압 증상을 확인
-* 국내에서 항문열창용 CCB 조제연고 사용은 허가 외 사용에 해당하며, 조제 가능 여부·농도·보관·사용기간을 확인
+* 항문열창용 CCB 조제연고 사용은 허가 외 사용에 해당하며, 조제 가능 여부·농도·보관·사용기간을 확인
 
 **용법**
 
-* nifedipine : 0.2~0.3% 연고 bid~tid, 항문 주위 또는 항문관 내 소량 도포 (조제)
+* nifedipine : 0.2\~0.3% 연고 bid\~tid, 항문 주위 또는 항문관 내 소량 도포 (조제)
 * diltiazem : 2% 연고 bid(연구·처방에 따라 tid), 항문 주위 또는 항문관 내 소량 도포 (조제)
-* 보통 6~8주 사용 후 치유 여부 평가. 경구 CCB는 국소제보다 전신 이상반응이 많아 열창 치료 목적으로 일률적으로 사용하지 않음
+* 보통 6\~8주 사용 후 치유 여부 평가. 경구 CCB는 국소제보다 전신 이상반응이 많아 열창 치료 목적으로 일률적으로 사용하지 않음
 
 #### <mark style="color:$primary;">국소 Nitric Oxide Donor (NTG)</mark>
 
@@ -187,16 +185,16 @@ flowchart TD
 * 효과 : CCB와 대체로 유사한 치유 효과
 * 부작용 : 두통이 흔하며, 이로 인해 치료 중단이 증가할 수 있음
 * 주의 : 저혈압·어지럼이 나타날 수 있으므로 고령자나 혈압강하제 병용 환자에서 주의. 소량을 자주 사용하는 것이 더 효과적이라는 근거는 부족하므로 허가된 용법을 따름.
-* **중요 상호작용/금기** : sildenafil, tadalafil, vardenafil, avanafil, udenafil, mirodenafil 등 PDE5 억제제와 병용 금기. 다른 질산염 제제와 병용하지 않으며, riociguat 등 soluble guanylate cyclase stimulator, ergotamine(카페인 복합제 포함)·dihydroergotamine과도 병용하지 않음. 국내 <a href="https://www.health.kr/drug/2009092300117" title="약학정보원: 파사렉트연고" data-kpic-body="1">파사렉트연고</a> 허가사항상 심한 빈혈, 저혈압, 높은 뇌압, 녹내장, 임부·수유부·소아 등은 사용하지 않음. 니트로글리세린 또는 첨가제 과민반응 병력도 금기임. 음주는 저혈압·실신 위험을 높이므로 피함.
+* **중요 상호작용/금기** : sildenafil, tadalafil, vardenafil, avanafil, udenafil, mirodenafil 등 PDE5 억제제와 병용 금기. 다른 질산염 제제와 병용하지 않으며, riociguat 등 soluble guanylate cyclase stimulator, ergotamine(카페인 복합제 포함)·dihydroergotamine과도 병용하지 않음. <mark style="color:blue;">\[</mark>[<mark style="color:blue;">파사렉트연고</mark>](https://www.health.kr/drug/2009092300117)<mark style="color:blue;">]</mark>는 심한 빈혈, 저혈압, 높은 뇌압, 녹내장, 임부·수유부·소아 등에 사용하지 않음. 니트로글리세린 또는 첨가제 과민반응 병력도 금기임. 음주는 저혈압·실신 위험을 높이므로 피함.
 
 **용법**
 
-* glyceryl trinitrate(nitroglycerin) : 문헌상 0.2~0.4% 연고가 사용되지만, 국내 <mark style="color:blue;">[파사렉트연고]</mark>는 희석니트로글리세린 40 ㎎/g(니트로글리세린으로서 2 ㎎/g, 0.2%) 제제로, 성인 1일 3회 1~1.5 cm를 항문 내 최소 1 cm 깊이로 도포(허가사항)
+* glyceryl trinitrate(nitroglycerin) : 문헌상 0.2\~0.4% 연고가 사용되지만, 파사렉트연고는 희석니트로글리세린 40 ㎎/g(니트로글리세린으로서 2 ㎎/g, 0.2%) 제제로, 성인 1일 3회 1\~1.5 cm를 항문 내 최소 1 cm 깊이로 도포(허가사항)
 
 #### <mark style="color:$primary;">국소 마취제</mark>
 
 * lidocaine 함유 연고 : 통증 완화를 위한 단기간의 증상 치료로 사용; 열창 자체의 치유를 촉진하는 치료는 아님
-* <mark style="color:blue;">[<a href="https://www.health.kr/drug/2020041000013" title="약학정보원: 푸레파인마일드연고" data-kpic-body="1">푸레파인마일드연고</a>]</mark> : lidocaine 30 ㎎/g + allantoin 10 ㎎/g + chlorhexidine hydrochloride 5 ㎎/g + tetrahydrozoline hydrochloride 0.5 ㎎/g의 복합제. 치열·치핵 증상의 일시적 완화 및 소독에 사용하며 **혈관수축제 tetrahydrozoline을 포함**하므로 lidocaine 단일제와 구분
+* <mark style="color:blue;">\[</mark>[<mark style="color:blue;">푸레파인마일드연고</mark>](https://www.health.kr/drug/2020041000013)<mark style="color:blue;">]</mark> : lidocaine 30 ㎎/g + allantoin 10 ㎎/g + chlorhexidine hydrochloride 5 ㎎/g + tetrahydrozoline hydrochloride 0.5 ㎎/g의 복합제. 치열·치핵 증상의 일시적 완화 및 소독에 사용하며 **혈관수축제 tetrahydrozoline을 포함**하므로 lidocaine 단일제와 구분
   * 만 15세 이상 : 환부 도포는 1일 3회 이내; 직장 내 주입은 1회 2 g, 1일 3회 이내. 통증이 심하면 억지로 주입하지 않음
   * 심장질환·고혈압·갑상선질환·당뇨병·전립샘비대증에 의한 배뇨곤란 환자는 사용하지 않음
   * 허가사항상 혈압강하제·항우울약 및 특정 다른 치질 국소제와 병용하지 않음. CCB 등 다른 약을 함께 처방할 때도 성분·용도·상호작용을 확인하며 일률적으로 병용하지 않음
@@ -205,8 +203,8 @@ flowchart TD
 
 #### <mark style="color:$primary;">전신 진통제</mark>
 
-* acetaminophen 또는 NSAIDs 경구 : 급성 통증 시 단기 사용 [(☞ 통증)](../220_/001_-pain.md)
-  * 활동성 항문 출혈이 있으면 acetaminophen을 우선 고려. NSAID는 출혈·위궤양·신기능 저하 등 금기·위험을 확인하며, 출혈 환자 투여가 금기인 제품(예: dexibuprofen [<a href="https://www.health.kr/drug/2018062100013" title="약학정보원: 애니펜정400mg" data-kpic-body="1">애니펜</a>])은 사용하지 않음
+* acetaminophen 또는 NSAIDs 경구 : 급성 통증 시 단기 사용 (☞ [통증](../220_/001_-pain.md))
+  * 활동성 항문 출혈이 있으면 acetaminophen을 우선 고려. NSAID는 출혈·위궤양·신기능 저하 등 금기·위험을 확인하며, 출혈 환자 투여가 금기인 제품(예: dexibuprofen <mark style="color:blue;">\[</mark>[<mark style="color:blue;">애니펜</mark>](https://www.health.kr/drug/2018062100013)<mark style="color:blue;">]</mark>)은 사용하지 않음
 
 ## <mark style="color:green;">시술 및 기타 처치</mark>
 
@@ -214,7 +212,7 @@ flowchart TD
 
 * 기전 : 내항문괄약근 또는 관련 부위에서 acetylcholine 방출을 차단하여 일시적으로 괄약근을 이완
 * 시술 : 주사 위치와 용량은 술자와 병변 특성에 따라 달라지며, 표준화된 단일 용량은 없음. 제제별 역가 단위는 서로 교환하지 않음
-* 허가·급여 : 항문열창 치료는 국내 보툴리눔 독소 제제의 통상 허가 적응증에 포함되지 않는 허가 외 사용으로, 제품별 허가사항·기관 절차 및 비용을 설명하고 시행 여부를 결정함. 임상 권고만으로 보험급여를 인정하는 것은 아님
+* 허가·급여 : 항문열창 치료는 보툴리눔 독소 제제의 허가 적응증에 포함되지 않는 허가 외 사용으로, 제품별 허가사항·기관 절차 및 비용을 설명하고 시행 여부를 결정함. 임상 권고만으로 보험급여를 인정하는 것은 아님
 * 효과 : 국소 치료와 대체로 유사한 결과를 보이며, 국소 치료 실패 후 2차 치료로 사용할 때 치유율을 다소 높일 수 있음
 * 적응 : 국소 치료 실패·불내성, 또는 LIS의 변실금 위험이 높은 환자에서 괄약근 보존 치료로 고려
 * 부작용 : 일시적인 가스 또는 변실금이 발생할 수 있으나 대개 일시적
@@ -237,13 +235,11 @@ flowchart TD
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
-K60.0 급성 항문열창 — Acute anal fissure
-
-K60.1 만성 항문열창 — Chronic anal fissure
-
-K60.2 상세불명의 항문열창 — Anal fissure, unspecified
+* K60.0 급성 항문열창 Acute anal fissure
+* K60.1 만성 항문열창 Chronic anal fissure
+* K60.2 상세불명의 항문열창 Anal fissure, unspecified
 
 ***
 
@@ -258,12 +254,12 @@ K60.2 상세불명의 항문열창 — Anal fissure, unspecified
 > 푸레파인마일드연고   적량   통증 시 환부 도포, 1일 3회 이내·단기간 (비급여)
 > ```
 >
-> 약제 정보: [마그밀에스정 250㎎](https://www.health.kr/drug/2014072100012) · [푸레파인마일드연고](https://www.health.kr/drug/2020041000013)
+> 약제 정보: [<mark style="color:blue;">마그밀에스정 250 ㎎</mark>](https://www.health.kr/drug/2014072100012) · [<mark style="color:blue;">푸레파인마일드연고</mark>](https://www.health.kr/drug/2020041000013)
 >
-> _✽ 대변이 단단한 경우 식이섬유를 점진적으로 늘리고, 수분 제한이 없다면 충분히 섭취하도록 지도함. 좌욕은 증상 완화를 위해 필요에 따라 시행함. 마그밀에스는 산화마그네슘 250 ㎎/정이며 수산화마그네슘 500 ㎎/정인 마그밀과 구분함. 변비 허가 용법은 1일 2 g을 1~2회 분복하되 초회 최소량부터 적정함; 위 예시는 1일 1 g으로 시작한 예임. 대변 상태에 따라 용량을 조절하며 묽은 변이 생기면 감량 또는 중단함. 증상완화제를 약 7일 사용해도 호전이 없으면 재평가하고, 보존적 치료 약 4주 후에도 미호전이면 국소 CCB 등 치료를 고려함._
+> _✽ 대변이 단단한 경우 식이섬유를 점진적으로 늘리고, 수분 제한이 없다면 충분히 섭취하도록 지도함. 좌욕은 증상 완화를 위해 필요에 따라 시행함. 마그밀에스는 산화마그네슘 250 ㎎/정이며 수산화마그네슘 500 ㎎/정인 마그밀과 구분함. 변비 허가 용법은 1일 2 g을 1\~2회 분복하되 초회 최소량부터 적정함; 위 예시는 1일 1 g으로 시작한 예임. 대변 상태에 따라 용량을 조절하며 묽은 변이 생기면 감량 또는 중단함. 증상완화제를 약 7일 사용해도 호전이 없으면 재평가하고, 보존적 치료 약 4주 후에도 미호전이면 국소 CCB 등 치료를 고려함._
 >
 > _⚠️ 산화마그네슘 : 신장애·설사 환자에게 사용하지 않음. 고령자·장기 복용 시 고마그네슘혈증 위험에 주의_
-
+>
 > _✽ 푸레파인마일드는 혈관수축제를 포함한다. 만 15세 이상에서만 사용하며 심장질환·고혈압·갑상선질환·당뇨병·배뇨곤란 환자 및 혈압강하제·항우울약 복용 환자 등 제품 금기·병용약을 확인함._
 
 > **처방례 2. 4주 이상 미호전 또는 만성·재발성 - 국소 CCB**
@@ -273,9 +269,9 @@ K60.2 상세불명의 항문열창 — Anal fissure, unspecified
 > Nifedipine 0.2% ointment (조제·허가 외 사용)   소량   tid, 항문 주위 또는 항문관 내 도포
 > ```
 >
-> 약제 정보: [마그밀에스정 250㎎](https://www.health.kr/drug/2014072100012)
+> 약제 정보: [<mark style="color:blue;">마그밀에스정 250 ㎎</mark>](https://www.health.kr/drug/2014072100012)
 >
-> _✽ CCB는 NTG와 치유 효과가 대체로 유사하면서 두통 등 부작용이 적어 1차 국소 치료제로 선호됨. 도포 위치와 횟수는 조제 약사의 지시와 처방에 따름. 통증 때문에 삽입이 어렵다면 억지로 깊게 넣지 않음. 6~8주 후 치유 여부를 평가하되 이상반응·통증 악화 시 조기 재평가함. 통증 완화를 위한 국소제를 추가할 때는 복합제의 혈관수축제·금기·병용약을 확인하며 푸레파인마일드를 일률적으로 병용하지 않음._
+> _✽ CCB는 NTG와 치유 효과가 대체로 유사하면서 두통 등 부작용이 적어 1차 국소 치료제로 선호됨. 도포 위치와 횟수는 조제 약사의 지시와 처방에 따름. 통증 때문에 삽입이 어렵다면 억지로 깊게 넣지 않음. 6\~8주 후 치유 여부를 평가하되 이상반응·통증 악화 시 조기 재평가함. 통증 완화를 위한 국소제를 추가할 때는 복합제의 혈관수축제·금기·병용약을 확인하며 푸레파인마일드를 일률적으로 병용하지 않음._
 >
 > _⚠️ 산화마그네슘 : 묽은 변이 생기면 용량을 감량하거나 중단함. 신장애·설사 환자에게 사용하지 않음. 고령자는 고마그네슘혈증 위험에 주의_
 
@@ -286,17 +282,19 @@ K60.2 상세불명의 항문열창 — Anal fissure, unspecified
 > 파사렉트연고 0.2% (니트로글리세린 2 ㎎/g), 30 g/튜브   1~1.5 cm   tid, 항문 내 최소 1 cm 깊이 도포 (비급여)
 > ```
 >
-> 약제 정보: [마그밀에스정 250㎎](https://www.health.kr/drug/2014072100012) · [파사렉트연고 0.2%](https://www.health.kr/drug/2009092300117)
+> 약제 정보: [<mark style="color:blue;">마그밀에스정 250 ㎎</mark>](https://www.health.kr/drug/2014072100012) · [<mark style="color:blue;">파사렉트연고 0.2%</mark>](https://www.health.kr/drug/2009092300117)
 >
-> _✽ 파사렉트는 성인 1일 3회, 1~1.5 cm를 항문 내 최소 1 cm 깊이로 사용하는 국내 허가사항에 따름. PDE5 억제제(sildenafil, tadalafil 등), 다른 질산염 제제, riociguat 또는 ergotamine·dihydroergotamine을 사용하는 환자에게는 사용하지 않음. 저혈압·심한 빈혈·높은 뇌압·녹내장 환자 및 임부·수유부·소아도 국내 허가사항상 사용하지 않음. 두통·무력감·현기증이 나타날 수 있으며, 증상이 심하면 중단하고 상담함. CCB 또는 NTG를 적절히 사용한 뒤에도 치유되지 않으면 보툴리눔 독소 또는 수술 치료를 위해 대장항문외과에 의뢰함._
+> _✽ 파사렉트는 성인 1일 3회, 1\~1.5 cm를 항문 내 최소 1 cm 깊이로 사용하는 허가사항에 따름. PDE5 억제제(sildenafil, tadalafil 등), 다른 질산염 제제, riociguat 또는 ergotamine·dihydroergotamine을 사용하는 환자에게는 사용하지 않음. 저혈압·심한 빈혈·높은 뇌압·녹내장 환자 및 임부·수유부·소아도 국내 허가사항상 사용하지 않음. 두통·무력감·현기증이 나타날 수 있으며, 증상이 심하면 중단하고 상담함. CCB 또는 NTG를 적절히 사용한 뒤에도 치유되지 않으면 보툴리눔 독소 또는 수술 치료를 위해 대장항문외과에 의뢰함._
 >
 > _⚠️ 산화마그네슘 : 묽은 변이 생기면 용량을 감량하거나 중단함. 신장애·설사 환자에게 사용하지 않음. 고령자는 고마그네슘혈증 위험에 주의_
+
+***
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
 > **좌욕은 어떻게 하나요?**
 >
-> * 좌욕은 통증과 불편감을 줄이기 위해 필요에 따라 시행할 수 있습니다. 배변 후 또는 하루 1~3회, 10~15분 정도가 일반적입니다.
+> * 좌욕은 통증과 불편감을 줄이기 위해 필요에 따라 시행할 수 있습니다. 배변 후 또는 하루 1\~3회, 10\~15분 정도가 일반적입니다.
 > * 미지근한 물을 사용하고 비누나 거품제는 넣지 마십시오.
 > * 강한 수압의 비데는 항문을 자극할 수 있으므로 피하십시오.
 > * 좌욕·세정 후에는 수건으로 문지르지 말고 가볍게 두드려 건조하십시오.
@@ -304,7 +302,7 @@ K60.2 상세불명의 항문열창 — Anal fissure, unspecified
 > **연고는 어떻게 사용하나요?**
 >
 > * CCB 조제연고는 처방받은 도포 위치와 횟수를 따르십시오. 통증 때문에 삽입이 어렵다면 억지로 깊게 넣지 마십시오.
-> * 파사렉트는 제품 허가사항에 따라 성인에서 1일 3회 1~1.5 cm를 항문 내 최소 1 cm 깊이로 도포합니다.
+> * 파사렉트는 제품 허가사항에 따라 성인에서 1일 3회 1\~1.5 cm를 항문 내 최소 1 cm 깊이로 도포합니다.
 > * 파사렉트는 두통·어지럼·무력감이 나타날 수 있습니다. 사용 후 어지럽다면 갑자기 일어나지 마십시오. 음주·운전·위험한 기계 조작을 피하고, 심한 두통·어지럼·실신이 생기면 중단하고 진료받으십시오.
 > * **sildenafil, tadalafil 등 발기부전 치료제(PDE5 억제제)를 복용 중이면 파사렉트를 사용하면 안 됩니다.** 다른 질산염 제제, riociguat, ergotamine·dihydroergotamine과도 병용하지 마십시오. PDE5 억제제는 폐고혈압 등 다른 목적으로 복용하는 경우도 포함합니다.
 > * 푸레파인마일드연고는 혈관수축제를 포함한 복합제로 통증 등을 일시적으로 줄이는 약입니다. **만 15세 이상에서 하루 3회 이내로 단기간** 사용합니다. 고혈압·심장질환·갑상선질환·당뇨병·전립샘비대증에 의한 배뇨곤란이 있거나 혈압약·항우울약을 복용 중이면 사용하지 말고 대체약을 상담하십시오. 약 7일 사용해도 좋아지지 않으면 진료를 받으십시오.
@@ -318,7 +316,7 @@ K60.2 상세불명의 항문열창 — Anal fissure, unspecified
 
 > **언제 다시 병원을 방문해야 하나요?**
 >
-> * 증상완화제를 약 7일 사용해도 좋아지지 않거나, 4주 보존적 치료에도 미호전이거나, 6~8주 국소 치료 후에도 미치유인 경우
+> * 증상완화제를 약 7일 사용해도 좋아지지 않거나, 4주 보존적 치료에도 미호전이거나, 6\~8주 국소 치료 후에도 미치유인 경우
 > * 항문 주위가 붓고 통증이 계속되는 경우 → **당일 진료**; 발열이 없어도 농양일 수 있습니다. 고열·급속히 진행하는 부종·심한 전신 증상이 있으면 **즉시 응급 평가**
 > * 배변과 무관하게 **박동성 통증이 지속**되는 경우 → **당일 진료** (농양 의심)
 > * 혈변이 갑자기 많아지거나 어지럼·실신 등 출혈 증상이 나타나는 경우 → **즉시 내원**
@@ -326,39 +324,34 @@ K60.2 상세불명의 항문열창 — Anal fissure, unspecified
 
 ***
 
-## <mark style="color:green;">참고문헌</mark>
+## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
-### 임상 근거
+### <mark style="color:orange;">임상 근거</mark>
 
-* Davids JS, et al. The ASCRS Clinical Practice Guidelines for the Management of Anal Fissures. Dis Colon Rectum. 2023;66:190–199. - 급성·만성 열창, 국소 CCB·NTG, 보툴리눔 독소 및 tailored LIS
+*   <mark style="color:$info;">Davids JS, et al. The ASCRS Clinical Practice Guidelines for the Management of Anal Fissures. Dis Colon Rectum. 2023;66:190–199. - 급성·만성 열창, 국소 CCB·NTG, 보툴리눔 독소 및 tailored LIS</mark>
 
-  [https://doi.org/10.1097/DCR.0000000000002664](https://doi.org/10.1097/DCR.0000000000002664)
+    [https://doi.org/10.1097/DCR.0000000000002664](https://doi.org/10.1097/DCR.0000000000002664)
+*   <mark style="color:$info;">Cross KLR, et al. The ACPGBI guideline on the management of anal fissure. Colorectal Dis. 2023;25:2423–2457. - 일차·이차 진료, 정상·저압 열창과 괄약근 손상 위험군의 개별 치료</mark>
 
-* Cross KLR, et al. The ACPGBI guideline on the management of anal fissure. Colorectal Dis. 2023;25:2423–2457. - 일차·이차 진료, 정상·저압 열창과 괄약근 손상 위험군의 개별 치료
+    [https://doi.org/10.1111/codi.16762](https://doi.org/10.1111/codi.16762)
+*   <mark style="color:$info;">van Reijn-Baggen DA, et al. Pelvic floor physical therapy in patients with chronic anal fissure: a randomized controlled trial. Tech Coloproctol. 2022.</mark>
 
-  [https://doi.org/10.1111/codi.16762](https://doi.org/10.1111/codi.16762)
+    [https://pubmed.ncbi.nlm.nih.gov/35511322/](https://pubmed.ncbi.nlm.nih.gov/35511322/)
+*   <mark style="color:$info;">van Reijn-Baggen DA, et al. Pelvic floor physical therapy in patients with chronic anal fissure: long-term follow-up of a randomized controlled trial. Int J Colorectal Dis. 2023;38:3.</mark>
 
-* van Reijn-Baggen DA, et al. Pelvic floor physical therapy in patients with chronic anal fissure: a randomized controlled trial. Tech Coloproctol. 2022.
+    [https://doi.org/10.1007/s00384-022-04292-7](https://doi.org/10.1007/s00384-022-04292-7)
 
-  [https://pubmed.ncbi.nlm.nih.gov/35511322/](https://pubmed.ncbi.nlm.nih.gov/35511322/)
+### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* van Reijn-Baggen DA, et al. Pelvic floor physical therapy in patients with chronic anal fissure: long-term follow-up of a randomized controlled trial. Int J Colorectal Dis. 2023;38:3.
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+*   <mark style="color:$info;">건강보험심사평가원. 의약품정보 및 약제 급여기준. - 제품별 급여 여부·인정기준 확인</mark>
 
-  [https://doi.org/10.1007/s00384-022-04292-7](https://doi.org/10.1007/s00384-022-04292-7)
-
-### 허가·급여 확인 자료
-
-* 식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보. - 국내 제품별 적응증·용법·금기 및 허가 상태 확인
-
-  [https://nedrug.mfds.go.kr/index](https://nedrug.mfds.go.kr/index)
-
-* 건강보험심사평가원. 의약품정보 및 약제 급여기준. - 제품별 급여 여부·인정기준 확인
-
-  [https://www.hira.or.kr](https://www.hira.or.kr)
+    [https://www.hira.or.kr](https://www.hira.or.kr)
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
-### <mark style="color:blue;">환자 안내서</mark>
+## <mark style="color:blue;">환자 안내서</mark>
 
 {% hint style="info" %}
 **항문열창, 이렇게 관리하세요**
@@ -373,17 +366,17 @@ K60.2 상세불명의 항문열창 — Anal fissure, unspecified
 
 #### <mark style="color:$primary;">일상생활에서 어떻게 관리하나요?</mark>
 
-* **좌욕은 필요에 따라 시행하십시오.** 배변 후 또는 하루 1~3회, 10~15분 정도 미지근한 물에 항문 부위를 담그면 통증과 불편감 완화에 도움이 될 수 있습니다.
+* **좌욕은 필요에 따라 시행하십시오.** 배변 후 또는 하루 1\~3회, 10\~15분 정도 미지근한 물에 항문 부위를 담그면 통증과 불편감 완화에 도움이 될 수 있습니다.
 * **좌욕 후에는 문지르지 말고** 가볍게 두드려 건조하십시오. 강한 수압의 비데는 피하십시오.
-* **식이섬유를 충분히 드십시오.** 하루 25~30 g을 목표로 하되 갑자기 늘리지 말고 천천히 증량하십시오.
-* **수분 제한이 없다면 충분히 드십시오.** 심부전·신장질환 등으로 수분 제한을 받고 있다면 담당 의사의 지시를 따르십시오.
+* **식이섬유를 충분히 드십시오.** 하루 25\~30 g을 목표로 하되 갑자기 늘리지 말고 천천히 증량하십시오.
+* **수분 제한이 없다면 충분히 드십시오.** 심부전·신장질환 등으로 수분 제한을 받고 있다면 주치의의 지시를 따르십시오.
 * **규칙적으로 움직이고**, 오래 앉아 힘을 주며 배변하는 습관을 피하십시오.
 * 변의를 지나치게 참지 말고, 배변 시 과도하게 힘주지 마십시오.
 
 #### <mark style="color:$primary;">약은 어떻게 써야 하나요?</mark>
 
 * CCB 조제연고는 처방받은 방법대로 사용하십시오. 통증 때문에 삽입이 어렵다면 억지로 깊게 넣지 마십시오.
-* **파사렉트**는 성인에서 1일 3회 1~1.5 cm를 항문 내 최소 1 cm 깊이로 사용합니다.
+* **파사렉트**는 성인에서 1일 3회 1\~1.5 cm를 항문 내 최소 1 cm 깊이로 사용합니다.
 * 파사렉트 사용 중 두통·어지럼·무력감이 생길 수 있습니다. 사용 중에는 음주와 운전·위험한 기계 조작을 피하십시오. **sildenafil, tadalafil 등 PDE5 억제제나 다른 질산염 제제, riociguat를 복용 중이면 사용하면 안 됩니다.** 편두통약을 포함하여 현재 복용 중인 약을 의료진에게 알리십시오.
 * 완하제는 단단한 변·변비가 있을 때 사용하며, 정상변·설사라면 일률적으로 복용하지 않습니다. 설사가 생기면 감량·중단하고 상담하십시오. 마그네슘 완하제는 신장 기능이 저하된 경우 복용하지 마십시오.
 * 국소마취제는 통증을 일시적으로 줄이는 약입니다. 푸레파인마일드연고는 혈관수축제가 포함된 복합제로, 만 15세 이상에서 하루 3회 이내로 단기간 사용합니다. 고혈압·심장질환·당뇨병·갑상선질환·전립샘비대증에 의한 배뇨곤란이 있거나 혈압약·항우울약을 복용 중이면 사용하지 말고 대체약을 상담하십시오. 약 7일 사용해도 호전이 없으면 진료를 받으십시오.

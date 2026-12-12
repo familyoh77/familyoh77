@@ -14,7 +14,7 @@
 
 <table><thead><tr><th width="110">Grade</th><th width="280">정의</th><th>1차 치료</th></tr></thead><tbody><tr><td>Grade I</td><td>탈출 없음 (출혈·가려움 등 증상은 있을 수 있음)</td><td>보존적 치료</td></tr><tr><td>Grade II</td><td>배변 시 탈출 → 자연 환원</td><td>보존적 치료 (호전 없으면 최소 침습 시술)</td></tr><tr><td>Grade III</td><td>배변 시 탈출 → 손으로 환원 필요</td><td>최소 침습 시술 또는 수술 의뢰</td></tr><tr><td>Grade IV</td><td>탈출 지속 → 환원 불가</td><td>수술 의뢰</td></tr></tbody></table>
 
-## <mark style="color:green;">원인 및 위험 인자</mark>
+## <mark style="color:green;">원인 및 위험인자</mark>
 
 #### <mark style="color:$primary;">항문·직장 내압 증가</mark>
 
@@ -42,25 +42,24 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 빈맥, 저혈압, 실신, 창백 - 대량 직장 출혈 + 혈역학적 불안정  [중증 출혈]
-* 환원 불가한 탈출 + 극심한 통증 + 허혈·괴사 의심 소견 (진행하는 변색, 악취 등)   [감돈·교액 치핵]
-* 항문 주위 감염과 함께 저혈압·의식 변화 등 패혈증 징후, 급속히 진행하는 발적·부종 또는 괴사 → 즉각 응급 평가  [회음부 중증 감염·패혈증]
+* 대량 직장 출혈과 빈맥·저혈압·실신·창백 등 혈역학적 불안정  `중증 하부 위장관 출혈`
+* 환원되지 않는 탈출과 극심한 통증, 진행하는 변색·악취 등 허혈·괴사 의심 소견  `감돈 치핵` `교액 치핵`
+* 항문 주위 감염과 저혈압·의식 변화 등 패혈증 징후, 또는 급속히 진행하는 발적·부종·괴사  `회음부 괴사성 감염` `패혈증`
+* 치핵 시술 후 심한 항문 통증·발열·요폐 또는 다량 출혈  `골반·회음부 패혈증` `시술 후 출혈`
 
-* 시술 후 심한 항문통증·발열·요폐 또는 다량 출혈 → 즉각 응급 평가  [골반·회음부 패혈증·시술 후 출혈]
+<mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-<mark style="color:$warning;">**당일~수일 내 평가**</mark>
-
-* 발병 초기의 심한 통증을 동반한 혈전성 외치핵 → 당일 외과 평가  [혈전성 외치핵]
-* Grade IV 내치핵 급성 탈출 (환원 시도 실패) → 당일 외과 평가  [감돈 치핵]
-* 배변과 무관하게 지속되는 박동성 항문 통증·국소 압통·부종 → 항문 주위 농양 의심, **당일 신속한 외과 평가**; 발열이 없어도 배제하지 않음  [항문 주위 농양]
-* 직장 출혈 + 빈혈 소견 (어지러움, 피로, Hb 저하) → 당일 평가; 불안정하면 즉각 조치  [출혈·빈혈]
-* 직장 출혈 + 체중 감소, 배변 습관 변화, 대장암 가족력 → 수일 내 원인 평가 시작  [대장암 등 기질적 질환]
+* **(당일)** 발병 초기의 심한 통증을 동반한 혈전성 외치핵
+* **(당일)** 손으로 환원되지 않는 급성 내치핵 탈출  `감돈 치핵`
+* **(당일)** 배변과 무관하게 지속되는 박동성 항문 통증·국소 압통·부종(발열이 없어도 해당)  `항문 주위 농양`
+* **(당일)** 어지러움·피로·Hb 저하 등 빈혈 소견을 동반한 직장 출혈  `출혈성 빈혈`
+* 체중 감소, 배변 습관 변화 또는 대장암 가족력을 동반한 직장 출혈  `대장암` `기질적 대장 질환`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 4\~6주 보존적 치료 후에도 Grade I\~II 증상 지속  [치료 불응 치핵]
-* Grade III 치핵 진단  [탈출 치핵]
-* 대장암 선별검사가 필요한 경우 검사 계획 수립; 출혈 원인이 불명확하거나 경고 증상이 동반되면 보존적 치료 반응을 기다리지 않고 진단적 평가
+* 4\~6주 보존적 치료 후에도 지속되는 Grade I\~II 증상  `치료 불응 치핵`
+* Grade III 내치핵
+* 대장암 선별검사 대상이나 검진 이력이 확인되지 않는 경우  `대장암`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -71,7 +70,7 @@
 * 대장내시경 등 내시경 평가 : 다음 경우에 고려하며, 전체 대장 평가가 필요한 고위험군에서는 S상결장경만으로 대체하지 않음
   * 출혈의 원인이 명확하지 않거나 치핵 치료 후에도 출혈이 지속되는 경우
   * 복통, 새로 발생하거나 진행하는 변비, 배변 습관 변화 등이 동반되는 경우
-  * 대장암 가족력·IBD 등 위험 인자가 있거나 대장암 선별검사가 필요한 경우
+  * 대장암 가족력·IBD 등 위험인자가 있거나 대장암 선별검사가 필요한 경우
 * 위 적응증은 초기 진료에서 확인하고, 4\~6주 보존적 치료가 끝날 때까지 평가를 미루지 않음
 * 혈액 검사 : 반복·지속 출혈 또는 빈혈 의심 시 CBC, 필요 시 ferritin 등 철결핍 평가; 상당한 출혈·항응고제 복용·간질환이 있으면 응고검사 등 추가
 * 초진에서 치핵이 의심되면 통증이 허용하는 범위에서 치료 전 항문경검사를 가능하면 시행함. DRE만으로 내치핵을 확진하거나 배제하지 않음  <mark style="color:$info;">[AGA 2026]</mark>
@@ -84,32 +83,32 @@
 
 ```mermaid
 flowchart TD
-    A["<u>항문 출혈·종괴·불편감</u>"] --> B{"응급 징후?"}
+    A["<u>항문 출혈·종괴·불편감</u>"] --> B["응급 징후?"]
     B -- "불안정·괴사·패혈증" --> C["<u>즉각 응급 평가</u>"]
-    B -- "없음" --> D{"농양 또는 심한 혈전 통증?"}
+    B -- "없음" --> D["농양 또는 심한 혈전 통증?"]
     D -- "있음" --> X["<u>당일 외과 평가</u>"]
     D -- "없음" --> E["<u>시진·병력; 통증이 허용되면 DRE·항문경</u>"]
-    E --> M{"초기 내시경 평가 적응증?"}
+    E --> M["초기 내시경 평가 적응증?"]
     M -- "원인 불명·빈혈·경고 증상" --> N["<u>조기 원인 평가·대장내시경 등</u>"]
     M -- "선별검사 필요" --> O["<u>검사 계획 수립</u>"]
-    M -- "없음" --> P{"주요 진단·증상"}
+    M -- "없음" --> P["주요 진단·증상"]
     N --> P
     O --> P
     P -- "전형적 항문열창" --> S["<u>항문열창 챕터의 보존·국소 치료</u>"]
     P -- "혈전성 외치핵; 보존치료 선택" --> G["<u>진통·배변 조절; 수일 내 통증 경과 확인</u>"]
     P -- "내치핵 I–II·선별 III" --> H["<u>식이·배변 습관 교정; 보조약은 선택</u>"]
     P -- "뚜렷한 외치핵·탈출 III–IV" --> J["<u>외래 시술 또는 수술 평가</u>"]
-    G --> T{"악화·통증 지속?"}
+    G --> T["악화·통증 지속?"]
     T -- "예" --> X
     T -- "호전" --> L["<u>재발 예방·배변 습관 유지</u>"]
-    H --> K{"4–6주 후 반응"}
+    H --> K["4~6주 후 반응"]
     K -- "호전" --> L
     K -- "미호전" --> I["<u>진단·출혈 원인 재평가; 시술 고려</u>"]
     I -- "지속·원인 불명 혈변" --> N
     I --> J
-    classDef red fill:#ffcdd2,stroke:#c62828
+    classDef red fill:#f8d7da,stroke:#dc3545
     class C red
-    style X fill:#fff3cd,stroke:#e0a800
+    style X fill:#fdebd0,stroke:#e67e22
     classDef question fill:#fff9c4,stroke:#ffe082
     class B,D,M,P,T,K question
     classDef blue fill:#e3f2ff,stroke:#2196f3
@@ -117,15 +116,13 @@ flowchart TD
     style A fill:#eeeeee,stroke:#888888,stroke-width:2px
 ```
 
-<p align="center"><strong>치핵 진단 및 치료 알고리듬</strong></p>
+<p align="center"><strong>치핵 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : ASCRS 2024; AGA 2026)</mark></em></p>
 
-출혈 증가·어지럼·통증 악화·발열 등은 위 평가 시점까지 기다리지 않고 조기 재평가.
-
-<mark style="color:$info;">ASCRS 2024·AGA 2026을 바탕으로 저자 재구성.</mark>
+> _출혈 증가·어지럼·통증 악화·발열 등은 위 평가 시점까지 기다리지 않고 조기 재평가._
 
 ***
 
-## <mark style="color:$warning;">Management</mark>
+## <mark style="background-color:$warning;">Management</mark>
 
 > **최신 지침:** 2024 ASCRS 지침은 식이·배변 습관 교정을 1차 치료로 권고하고, Grade I–II 및 일부 Grade III에서는 office-based procedure, 특히 rubber band ligation을 효과적인 치료로 제시함. 혈전성 외치핵은 일부 환자에서 조기 절제를 고려할 수 있으나 특정 시간(예: 72시간)을 절대적인 수술 기준으로 제시하지 않음. 2026 AGA Clinical Practice Update의 항문경검사·국소 스테로이드 사용 기간·특수 환자군 권고를 함께 반영함. AGA 문서는 정식 근거등급을 부여한 지침이 아닌 전문가 검토임.
 
@@ -136,7 +133,7 @@ flowchart TD
 * 보존적 치료 실패 또는 증상이 지속되는 Grade I–II, 그리고 일부 Grade III : office-based procedure(특히 rubber band ligation) 고려
 * Grade III–IV의 증상이 있는 혼합치핵/외치핵이 뚜렷한 경우 : 절제 치핵절제술(excisional hemorrhoidectomy) 고려
 * Grade IV 내치핵 : 수술 의뢰
-* 모든 치료 단계 및 예방에서 배변 환경 교정 : 변비 또는 설사 교정 [(☞ 변비)](082_-constipation.md); 항문 긴장 감소가 핵심
+* 모든 치료 단계 및 예방에서 배변 환경 교정 : 변비 또는 설사 교정 (☞ [변비](082_-constipation.md)); 항문 긴장 감소가 핵심
 * 혈전성 외치핵은 발병 초기의 심한 통증 등 일부 환자에서 조기 절제가 증상 호전을 빠르게 할 수 있음. 72시간은 실용적인 참고점일 뿐 절대적인 수술 기준은 아님.
 
 {% hint style="info" %}
@@ -153,7 +150,7 @@ flowchart TD
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
 * 배변 시 힘 줄이기, 식이 섬유 섭취 늘림
-* 배변 환경 교정 : 변비 또는 설사 교정 [(☞ 변비)](082_-constipation.md); 항문 긴장 감소가 핵심
+* 배변 환경 교정 : 변비 또는 설사 교정 (☞ [변비](082_-constipation.md)); 항문 긴장 감소가 핵심
 
 ### <mark style="color:orange;">좌욕 (Sitz Bath)</mark>
 
@@ -176,7 +173,7 @@ flowchart TD
 #### <mark style="color:$primary;">식이 및 수분</mark>
 
 * 식이 섬유 충분히 섭취 : 25\~30 g/일; 복부 가스 등 불편하면 서서히 증량 또는 감량 조절
-  * 필요시 보충제 사용 (예: 차전자 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A1310A0185" title="약학정보원: 아기오과립" data-kpic-body="1">아기오과립</a>]</mark>)
+  * 필요시 보충제 사용 (예: 차전자 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아기오과립</mark>](https://www.health.kr/drug/A11A1310A0185)<mark style="color:blue;">]</mark>)
 * 수분 : 갈증과 건강 상태를 고려하여 충분히 섭취; 심부전·신장질환 등으로 수분 제한이 필요한 경우 개별화
 * 가스·복부팽만이 심하면 유발 식품의 양을 개별 조절하되, 콩류 등 식이섬유 식품을 일률적으로 제한하지 않음
 
@@ -203,13 +200,13 @@ flowchart TD
 
 * Steroid 함유 외용제 : 장기 사용 시 피부 위축성 변화 위험
 * Anesthetics(lidocaine 등) : 장기 사용 시 알레르기성 접촉성 피부염 유발 가능 → 오히려 가려움·발적 악화
-* 국소제는 일반적으로 단기간 사용하며, 스테로이드 함유 제품은 한 번에 2주를 초과하지 않으며, 국내 제품 허가사항에 더 짧은 사용·재평가 기간이 있으면 이를 따름  <mark style="color:$info;">[AGA 2026]</mark>
+* 국소제는 일반적으로 단기간 사용하며, 스테로이드 함유 제품은 한 번에 2주를 초과하지 않으며, 제품 허가사항에 더 짧은 사용·재평가 기간이 있으면 이를 따름  <mark style="color:$info;">[AGA 2026]</mark>
 
 **용법**
 
 * 제품별 허가 용법·용량에 따라 사용; 증상 완화 목적의 단기간 사용을 원칙으로 함
-  * <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2020041700008" title="약학정보원: 푸레파인마일드좌제" data-kpic-body="1">푸레파인 마일드 좌제</a>]</mark> : 1개 중 lidocaine 60 ㎎, tetrahydrozoline hydrochloride 1 ㎎, chlorhexidine hydrochloride 5 ㎎; 만 15세 이상·성인 1회 1개, 1일 3회 이내 직장 내 삽입
-  * <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2017071800005" title="약학정보원: 푸레파인연고" data-kpic-body="1">푸레파인 연고</a>]</mark> : 1 g 중 lidocaine 30 ㎎, allantoin 10 ㎎, tetrahydrozoline hydrochloride 0.5 ㎎, chlorhexidine hydrochloride 5 ㎎, L-menthol 5 ㎎; 만 15세 이상·성인 1일 3회 이내 환부 도포. 직장 내 주입은 1회 2 g, 1일 3회 이내
+  * <mark style="color:blue;">\[</mark>[<mark style="color:blue;">푸레파인마일드좌제</mark>](https://www.health.kr/drug/2020041700008)<mark style="color:blue;">]</mark> : 1개 중 lidocaine 60 ㎎, tetrahydrozoline hydrochloride 1 ㎎, chlorhexidine hydrochloride 5 ㎎; 만 15세 이상·성인 1회 1개, 1일 3회 이내 직장 내 삽입
+  * <mark style="color:blue;">\[</mark>[<mark style="color:blue;">푸레파인연고</mark>](https://www.health.kr/drug/2017071800005)<mark style="color:blue;">]</mark> : 1 g 중 lidocaine 30 ㎎, allantoin 10 ㎎, tetrahydrozoline hydrochloride 0.5 ㎎, chlorhexidine hydrochloride 5 ㎎, L-menthol 5 ㎎; 만 15세 이상·성인 1일 3회 이내 환부 도포. 직장 내 주입은 1회 2 g, 1일 3회 이내
   * 두 제품 모두 스테로이드가 없는 제제임. 심장질환·고혈압·갑상선질환·당뇨병·전립샘비대증으로 인한 배뇨곤란 환자는 사용하지 않음
   * 허가사항상 혈압강하제·항우울약 및 dl-메틸에페드린염산염·스코폴리아엑스·글리시리진산 함유 좌제·연고·크림과 병용하지 않음. 기존 처방약을 임의로 중단하지 말고 다른 증상 조절 방법을 선택함
   * 임부·임신 가능 여성은 사용 전 상담. 자극·알레르기, 출혈 또는 약 7일 사용 후에도 호전이 없으면 중단하고 평가함
@@ -219,22 +216,22 @@ flowchart TD
 * 제안된 기전 : 정맥 긴장도·림프 배액 개선, 모세혈관 투과성 감소 등; 기전이 완전히 확립된 것은 아니며 급성 또는 만성 치핵의 증상 완화에 사용
 * 출혈·가려움·분비물 등 일부 증상의 단기 완화에 도움이 될 수 있으나 제제별 근거가 이질적이며, 통증 개선과 장기 재발 예방 효과는 확실하지 않음 <mark style="color:$info;">[ASCRS 2024]</mark>
 * diosmin : flavonoid 계열의 정맥순환개선제; 치핵 증상의 단기 완화를 위한 보조제로 선택할 수 있으며 구조적 탈출을 교정하지는 않음
-  * diosmin 300 ㎎ : <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2017032200005" title="약학정보원: 치센캡슐" data-kpic-body="1">치센</a>]</mark> 1C bid(점심·저녁 식사 시); 치질의 재발·악화 시 1일 4C\~6C까지 증량 가능
-  * MPFF 500 ㎎ (diosmin 450 ㎎ + hesperidin 50 ㎎) : <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A2261A0497" title="약학정보원: 베니톨정" data-kpic-body="1">베니톨</a>]</mark> 급성치질에는 1회 3T bid × 4일 → 1회 2T bid × 3일
+  * diosmin 300 ㎎ : <mark style="color:blue;">\[</mark>[<mark style="color:blue;">치센</mark>](https://www.health.kr/drug/2017032200005)<mark style="color:blue;">]</mark> 1C bid(점심·저녁 식사 시); 치질의 재발·악화 시 1일 4C\~6C까지 증량 가능
+  * MPFF 500 ㎎ (diosmin 450 ㎎ + hesperidin 50 ㎎) : <mark style="color:blue;">\[</mark>[<mark style="color:blue;">베니톨</mark>](https://www.health.kr/drug/A11A2261A0497)<mark style="color:blue;">]</mark> 급성치질에는 1회 3T bid × 4일 → 1회 2T bid × 3일
 * 치센은 수유부에게 투여하지 않으며, 임부는 필요한 경우에만 개별적으로 투여를 고려함. 베니톨은 예방적으로 임신 중 사용을 피하는 것이 바람직하며, 치료가 필요하면 수유 지속 여부와 투약 여부를 이득·위험에 따라 결정함
 
 ### <mark style="color:orange;">진통제</mark>
 
-* acetaminophen <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2021082400002" title="약학정보원: 타이레놀정500mg" data-kpic-body="1">타이레놀</a>]</mark> : 통증 완화의 1차 선택; 복합제 성분 중복·간질환·과음 등 위험을 확인. 발열이 동반되면 농양 등 다른 원인을 평가
+* acetaminophen <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark> : 통증 완화의 1차 선택; 복합제 성분 중복·간질환·과음 등 위험을 확인. 발열이 동반되면 농양 등 다른 원인을 평가
   * 출혈 경향이 있는 치핵에서는 NSAIDs보다 acetaminophen이 우선
-* ibuprofen <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A0500A0131" title="약학정보원: 부루펜정400mg" data-kpic-body="1">부루펜</a>]</mark>, dexibuprofen <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2018062100013" title="약학정보원: 애니펜정400mg" data-kpic-body="1">애니펜</a>]</mark> : 출혈이 없고 금기가 없는 환자에서 필요 시 단기 사용. 활동성 출혈 시 acetaminophen을 우선하며, 애니펜 허가사항상 출혈이 있는 환자는 투여 금기
-  * 애니펜 400 ㎎ : 성인 1회 400 ㎎, 1일 2\~3회; 최대 1,200 ㎎/일. Ibuprofen과 동시 사용하지 않음
+* ibuprofen <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0131)<mark style="color:blue;">]</mark>, dexibuprofen <mark style="color:blue;">\[</mark>[<mark style="color:blue;">애니펜</mark>](https://www.health.kr/drug/2018062100013)<mark style="color:blue;">]</mark> : 출혈이 없고 금기가 없는 환자에서 필요 시 단기 사용. 활동성 출혈 시 acetaminophen을 우선하며, 애니펜 허가사항상 출혈이 있는 환자는 투여 금기
+  * 애니펜 400 ㎎ : 성인 1회 400 ㎎, 1일 2\~3회; 최대 1,200 ㎎/일. ibuprofen과 동시 사용하지 않음
 
 ### <mark style="color:orange;">변비 치료 (동반 시)</mark>
 
-* 1차 선택 : 식이 섬유 보충제 (Bulk-forming laxative) - 변의 부피와 수분을 늘려 배변 시 힘주기를 줄이며 치핵 출혈 감소에 근거가 있음 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A0950A0418" title="약학정보원: 무타실산" data-kpic-body="1">무타실</a>], \[아기오]</mark> [(☞ 변비)](082_-constipation.md)
+* 1차 선택 : 식이 섬유 보충제 (Bulk-forming laxative) - 변의 부피와 수분을 늘려 배변 시 힘주기를 줄이며 치핵 출혈 감소에 근거가 있음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아기오과립</mark>](https://www.health.kr/drug/A11A1310A0185)<mark style="color:blue;">]</mark> (☞ [변비](082_-constipation.md))
   * 아기오과립 : 만 15세 이상·성인에서 사용. 차전자 3.9 g + 차전자피 0.13 g/6 g; 성인 1회 1\~2포, 1일 1회 저녁 식후, 물 1\~2컵과 함께 복용
-* Osmotic laxative : magnesium hydroxide <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11ABBBBB1168" title="약학정보원: 마그밀정" data-kpic-body="1">마그밀</a>]</mark> - 변비 동반 시 사용 가능; 성인 1일 1\~2 g을 1\~2회 분할 투여
+* Osmotic laxative : magnesium hydroxide <mark style="color:blue;">\[</mark>[<mark style="color:blue;">마그밀</mark>](https://www.health.kr/drug/A11ABBBBB1168)<mark style="color:blue;">]</mark> - 변비 동반 시 사용 가능; 성인 1일 1\~2 g을 1\~2회 분할 투여
   * 신장애 환자에서는 고마그네슘혈증 위험 때문에 사용하지 않으며, 다른 경구약의 흡수에 영향을 줄 수 있으므로 제품 허가사항에 따라 복용 간격을 조정
 
 ## <mark style="color:green;">시술 및 기타 처치</mark>
@@ -243,7 +240,7 @@ flowchart TD
 
 * 적응증 : 증상이 지속되는 Grade I–II 및 보존적 치료에 반응하지 않는 일부 Grade III
 * Rubber band ligation : 내치핵에 적용하며 치상선 위의 치핵 기저를 결찰하여 허혈성 괴사 후 탈락시키는 방법; office-based procedure 중 가장 효과적인 방법으로 평가됨
-  * 시술 후 통증·불편감이 있을 수 있으며, 지연성 출혈은 대개 결찰 조직이 탈락하는 10~14일경 발생 가능. 외치핵에 적용하지 않음
+  * 시술 후 통증·불편감이 있을 수 있으며, 지연성 출혈은 대개 결찰 조직이 탈락하는 10\~14일경 발생 가능. 외치핵에 적용하지 않음
   * 항응고제·항혈소판제 복용 환자는 혈전 위험과 출혈 위험을 함께 고려하여 약제 조정 여부를 결정
   * 시술 전 드물지만 중증인 골반·회음부 패혈증과 지연 출혈 가능성을 설명함. 시술 후 심한 통증·발열·요폐·다량 출혈은 Red Flags에 따라 평가함
 * 주사 요법 (sclerotherapy) : 경화제를 주사하여 치핵 조직의 섬유화·고정 유도; 통증이 적어 출혈 중심의 Grade I–II에서 사용 가능
@@ -265,29 +262,18 @@ flowchart TD
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
-K64 치핵 및 항문주위정맥혈전증
+* K64.0 1도 치핵 First degree haemorrhoids
+* K64.1 2도 치핵 Second degree haemorrhoids
+* K64.2 3도 치핵 Third degree haemorrhoids
+* K64.3 4도 치핵 Fourth degree haemorrhoids
+* K64.4 잔류치핵성 쥐젖 Residual haemorrhoidal skin tags
+* K64.5 항문주위정맥혈전증 Perianal venous thrombosis
+* K64.8 기타 명시된 치핵 Other specified haemorrhoids
+* K64.9 상세불명의 치핵 Haemorrhoids, unspecified
 
-K64.0 1도 치핵
-
-K64.1 2도 치핵
-
-K64.2 3도 치핵
-
-K64.3 4도 치핵
-
-K64.4 항문의 피부꼬리
-
-K64.5 항문주위정맥혈전증
-
-{% hint style="info" %}
-✽ 질병코드 기록: K64.5는 항문주위정맥혈전증에 해당하므로 임상 진단에 맞는 코드를 선택함. 내치핵은 Grade에 따라 K64.0\~K64.3으로 구분할 수 있으며, 진료기록에 위치와 Grade를 명확히 기재함.
-{% endhint %}
-
-K64.8 기타 명시된 치핵
-
-K64.9 상세불명의 치핵
+✽K64는 불완전코드이므로 하위 완전코드를 선택. 내치핵은 Grade에 따라 K64.0\~K64.3, 혈전성 외치핵은 K64.5로 기록하며 진료기록에 위치와 Grade를 기재.
 
 ***
 
@@ -304,10 +290,10 @@ K64.9 상세불명의 치핵
 > 아기오과립 6 g/포   1포   qd   저녁 식후   (변비 동반 시)
 > ```
 >
-> 약제 정보: [베니톨정 500㎎](https://www.health.kr/drug/A11A2261A0497) · [타이레놀정 500㎎](https://www.health.kr/drug/2021082400002) · [아기오과립 6g](https://www.health.kr/drug/A11A1310A0185)
+> 약제 정보: [<mark style="color:blue;">베니톨정 500 ㎎</mark>](https://www.health.kr/drug/A11A2261A0497) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002) · [<mark style="color:blue;">아기오과립 6 g</mark>](https://www.health.kr/drug/A11A1310A0185)
 >
 > _✽베니톨은 급성 치핵의 증상 완화를 위한 경구 flavonoid 제제이며, 급성치질 허가 용법은 처음 4일간 1회 3정 bid, 이후 3일간 1회 2정 bid이다._\
-> _✽아기오과립은 차전자·차전자피 제제로 1회 1~2포, 1일 1회 저녁 식후에 물 1~2컵과 함께 복용한다._
+> _✽아기오과립은 차전자·차전자피 제제로 1회 1\~2포, 1일 1회 저녁 식후에 물 1\~2컵과 함께 복용한다._
 
 > **처방례 2.** 급성 내치핵 (변비 동반)
 >
@@ -318,11 +304,11 @@ K64.9 상세불명의 치핵
 > 마그밀정 500 ㎎/정   1정   bid   (변비 조절; 대변 상태에 따라 조절)
 > ```
 >
-> 약제 정보: [치센캡슐 300㎎](https://www.health.kr/drug/2017032200005) · [푸레파인연고](https://www.health.kr/drug/2017071800005) · [타이레놀정 500㎎](https://www.health.kr/drug/2021082400002) · [마그밀정 500㎎](https://www.health.kr/drug/A11ABBBBB1168)
+> 약제 정보: [<mark style="color:blue;">치센캡슐 300 ㎎</mark>](https://www.health.kr/drug/2017032200005) · [<mark style="color:blue;">푸레파인연고</mark>](https://www.health.kr/drug/2017071800005) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002) · [<mark style="color:blue;">마그밀정 500 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1168)
 >
 > _✽푸레파인연고는 만 15세 이상에서 사용하며 고혈압·심장질환·갑상선질환·당뇨병·전립샘비대증에 의한 배뇨곤란이 있으면 제외함. 혈압강하제·항우울약 등 허가상 병용 제한을 확인함._\
 > _✽변비가 주된 악화 인자인 경우 변비 치료 (☞_ [_변비_](082_-constipation.md)_)가 핵심이다. 식이섬유 보충제 또는 필요시 삼투성 하제를 병행한다._\
-> _✽마그밀은 수산화마그네슘 500 ㎎ 정제로, 변비에는 성인 1일 1~2 g을 1~2회 분할 투여한다. 신장애 환자에서는 사용하지 않는다._\
+> _✽마그밀은 수산화마그네슘 500 ㎎ 정제로, 변비에는 성인 1일 1\~2 g을 1\~2회 분할 투여한다. 신장애 환자에서는 사용하지 않는다._\
 > _✽다른 경구약과 병용하는 경우 마그밀이 약물 흡수에 영향을 줄 수 있으므로 필요한 경우 복용 간격을 둔다._
 
 > **처방례 3.** 혈전성 외치핵 (보존적 관리)
@@ -333,7 +319,7 @@ K64.9 상세불명의 치핵
 > 치센캡슐 300 ㎎/캡슐   2캡슐   bid   점심·저녁 식사 시   × 7일   (필요 시 보조적 증상 완화 목적)
 > ```
 >
-> 약제 정보: [타이레놀정 500㎎](https://www.health.kr/drug/2021082400002) · [애니펜정 400㎎](https://www.health.kr/drug/2018062100013) · [치센캡슐 300㎎](https://www.health.kr/drug/2017032200005)
+> 약제 정보: [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002) · [<mark style="color:blue;">애니펜정 400 ㎎</mark>](https://www.health.kr/drug/2018062100013) · [<mark style="color:blue;">치센캡슐 300 ㎎</mark>](https://www.health.kr/drug/2017032200005)
 >
 > _✽타이레놀과 애니펜은 이 처방례에서 대안으로 제시한 것이며, 처음부터 두 약을 일률적으로 병용하지 않음._\
 > _✽혈전성 외치핵은 발병 초기이고 통증이 심한 경우 조기 절제를 고려할 수 있다. 72시간은 절대적인 수술 기준이 아니다._\
@@ -347,11 +333,11 @@ K64.9 상세불명의 치핵
 >    ※ 물 1~2컵과 함께 복용
 > ```
 >
-> 약제 정보: [타이레놀정 500㎎](https://www.health.kr/drug/2021082400002) · [아기오과립 6g](https://www.health.kr/drug/A11A1310A0185)
+> 약제 정보: [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002) · [<mark style="color:blue;">아기오과립 6 g</mark>](https://www.health.kr/drug/A11A1310A0185)
 >
 > _✽임신 중 치핵은 우선 식이섬유·수분·배변 습관 교정과 증상 조절을 시행하며, 분만 후 호전되는 경우가 많다._\
 > _✽임신 중 경구 venotonic은 일률적으로 처방하지 않는다. 치센은 임부에서 필요한 경우에만 개별적으로 고려하며 수유부는 금기이다. 베니톨은 예방적으로 임신 중 사용을 피하는 것이 바람직하다._\
-> _✽NSAIDs는 임신 20주 이후 양수감소 및 태아 신기능 이상 위험 때문에 가급적 피하고, 국내 ibuprofen·dexibuprofen 허가사항상 임신 말기 3개월은 금기임. 임신 30주 이후 동맥관 조기 폐쇄 위험도 유의함._\
+> _✽NSAIDs는 임신 20주 이후 양수감소 및 태아 신기능 이상 위험 때문에 가급적 피하고, ibuprofen·dexibuprofen은 임신 말기 3개월 금기임. 임신 30주 이후 동맥관 조기 폐쇄 위험도 유의함._\
 > _✽증상이 심하거나 Grade III 이상이면 산부인과·대장항문외과 협진 후 처치 방향을 결정한다._
 
 ***
@@ -362,19 +348,19 @@ K64.9 상세불명의 치핵
 >
 > * 경구 flavonoid는 치핵의 출혈·가려움 등 일부 증상을 줄이는 보조치료제입니다. 통증 개선과 장기 재발 예방 효과는 확실하지 않습니다.
 > * **베니톨의 급성치질 허가 용법:** 처음 4일은 하루 6정(아침 3정 + 저녁 3정), 이후 3일은 하루 4정(아침 2정 + 저녁 2정)입니다.
-> * **치센캡슐은 diosmin 300 ㎎ 제제로**, 기본 용법은 1회 1캡슐, 점심·저녁 식사 시 1일 2회이며 치질의 재발·악화 시 1일 4~6캡슐까지 증량할 수 있습니다.
+> * **치센캡슐은 diosmin 300 ㎎ 제제로**, 기본 용법은 1회 1캡슐, 점심·저녁 식사 시 1일 2회이며 치질의 재발·악화 시 1일 4\~6캡슐까지 증량할 수 있습니다.
 > * 증상이 좋아져도 임의로 용량을 늘리거나 장기간 복용하지 말고 제품별 허가 용법을 따르십시오. 치센은 수유 중 복용하지 않습니다. 베니톨은 임신 중 사용을 피하는 것이 바람직하며, 수유 중 치료가 필요하면 의료진과 수유·투약 계획을 먼저 정합니다.
 
 > **변비 치료제 (아기오과립·마그밀)**
 >
 > * 식이섬유 제제는 변을 부드럽게 하고 배변 시 힘주기를 줄여 치핵 증상과 출혈을 감소시키는 데 도움이 됩니다.
-> * **아기오과립은 물 1~2컵과 함께 복용하십시오.** 씹지 말고 복용하며 취침 직전이나 누워 있는 동안 복용하지 않습니다.
+> * **아기오과립은 물 1\~2컵과 함께 복용하십시오.** 씹지 말고 복용하며 취침 직전이나 누워 있는 동안 복용하지 않습니다.
 > * 마그밀은 수산화마그네슘 제제이며, 신장애 환자에서는 사용하지 않습니다. 다른 경구약의 흡수에 영향을 줄 수 있으므로 필요하면 복용 간격을 둡니다.
 
-> **항문 좌제 및 연고 (푸레파인 마일드 좌제, 푸레파인 연고)**
+> **항문 좌제 및 연고 (푸레파인마일드좌제, 푸레파인연고)**
 >
 > * 국소제는 통증·가려움·부종 등의 증상을 일시적으로 완화하며 치핵 자체를 없애지는 않습니다.
-> * **푸레파인 마일드 좌제:** 성인·15세 이상에서 1회 1개, 1일 3회 이내로 직장 내 삽입합니다. 약 7일 사용해도 호전되지 않거나 출혈이 있으면 재평가합니다.
+> * **푸레파인마일드좌제:** 성인·15세 이상에서 1회 1개, 1일 3회 이내로 직장 내 삽입합니다. 약 7일 사용해도 호전되지 않거나 출혈이 있으면 재평가합니다.
 > * **푸레파인연고:** 만 15세 이상·성인에서 하루 3회 이내 도포하며, 직장 내 주입은 1회 2 g, 하루 3회 이내입니다.
 > * 제품마다 성분이 다릅니다. 수록한 마일드 좌제와 연고에는 lidocaine·tetrahydrozoline 등이 들어 있고 스테로이드는 없습니다. 심장질환·고혈압·갑상선질환·당뇨병·전립샘비대증에 의한 배뇨곤란이 있으면 사용하지 않습니다. 혈압약·항우울약 등과 병용 제한이 있으므로 복용 약을 의료진에게 알리십시오.
 
@@ -395,43 +381,31 @@ K64.9 상세불명의 치핵
 
 ***
 
-## <mark style="color:green;">참고문헌</mark>
+## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
-### 임상 근거
+### <mark style="color:orange;">임상 근거</mark>
 
-* Qureshi W, Hoang S, Frye J, Rao SSC. AGA Clinical Practice Update on Diagnosis and Treatment of Hemorrhoids: Expert Review. Clin Gastroenterol Hepatol. 2026;24(7):1773–1781.
+*   <mark style="color:$info;">Qureshi W, Hoang S, Frye J, Rao SSC. AGA Clinical Practice Update on Diagnosis and Treatment of Hemorrhoids: Expert Review. Clin Gastroenterol Hepatol. 2026;24(7):1773–1781.</mark>
 
-  [https://doi.org/10.1016/j.cgh.2026.04.008](https://doi.org/10.1016/j.cgh.2026.04.008)
+    [https://doi.org/10.1016/j.cgh.2026.04.008](https://doi.org/10.1016/j.cgh.2026.04.008)
+*   <mark style="color:$info;">Hawkins AT, et al. The ASCRS Clinical Practice Guidelines for the Management of Hemorrhoids. Dis Colon Rectum. 2024;67:614–623. - 초기 출혈 원인 평가, 보존적 치료, phlebotonic 근거 및 시술·수술 선택</mark>
 
-* Hawkins AT, et al. The ASCRS Clinical Practice Guidelines for the Management of Hemorrhoids. Dis Colon Rectum. 2024;67:614–623. - 초기 출혈 원인 평가, 보존적 치료, phlebotonic 근거 및 시술·수술 선택
+    [https://doi.org/10.1097/DCR.0000000000003276](https://doi.org/10.1097/DCR.0000000000003276)
+*   <mark style="color:$info;">국가암정보센터. 국가암검진 사업. - 국가사업의 대장암 검진 대상·주기 확인; 증상 환자의 진단적 평가와 구분</mark>
 
-  [https://doi.org/10.1097/DCR.0000000000003276](https://doi.org/10.1097/DCR.0000000000003276)
+    [https://www.cancer.go.kr/lay1/S1T261C262/contents.do](https://www.cancer.go.kr/lay1/S1T261C262/contents.do)
 
-* 국가암정보센터. 국가암검진 사업. - 국가사업의 대장암 검진 대상·주기 확인; 증상 환자의 진단적 평가와 구분
+### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-  [https://www.cancer.go.kr/lay1/S1T261C262/contents.do](https://www.cancer.go.kr/lay1/S1T261C262/contents.do)
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+*   <mark style="color:$info;">건강보험심사평가원. 의약품정보 및 약제 급여기준. - 제품별 급여 여부·인정기준 확인</mark>
 
-### 허가·급여 확인 자료
-
-* 일동제약. 푸레파인 연고·푸레파인 마일드 좌제 제품정보(성분·만 15세 이상 용법·금기·병용 제한).
-
-  [푸레파인 연고](https://www.ildong.com/kor/product/view.id?prdSeq=511) / [푸레파인 마일드 좌제](https://www.ildong.com/kor/product/view.id?prdSeq=3160)
-
-* 부광약품. 아기오과립 제품정보(1포 6 g, 만 15세 이상·성인 용법).
-
-  [아기오과립](https://www.bukwang.co.kr/product_view.php?idx=60&pg=11&search=1)
-
-* 식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보. - 국내 제품별 적응증·용법·금기 및 허가 상태 확인
-
-  [https://nedrug.mfds.go.kr/index](https://nedrug.mfds.go.kr/index)
-
-* 건강보험심사평가원. 의약품정보 및 약제 급여기준. - 제품별 급여 여부·인정기준 확인
-
-  [https://www.hira.or.kr](https://www.hira.or.kr)
+    [https://www.hira.or.kr](https://www.hira.or.kr)
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
-### <mark style="color:blue;">환자 안내서</mark>
+## <mark style="color:blue;">환자 안내서</mark>
 
 {% hint style="info" %}
 **치핵, 생활 습관 교정이 치료의 핵심입니다**
@@ -472,7 +446,7 @@ K64.9 상세불명의 치핵
 
 * 출혈량이 갑자기 늘거나, 어지럽거나 창백해지는 경우 - 즉시 진료; 실신·심한 어지럼이나 계속되는 다량 출혈은 응급실로 갑니다.
 * **대변에 혈액이 섞이거나 검붉은색·흑색변, 반복 또는 지속되는 출혈**이 있는 경우 - 치핵으로 단정하지 말고 출혈 원인을 평가합니다.
-* 항문 주변이 붓고 배변과 무관하게 박동하듯 계속 아픈 경우 — 발열이 없어도 당일 진료를 받으십시오. 고열·심한 전신 증상이 동반되면 즉시 응급 평가가 필요합니다.
+* 항문 주변이 붓고 배변과 무관하게 박동하듯 계속 아픈 경우 - 발열이 없어도 당일 진료를 받으십시오. 고열·심한 전신 증상이 동반되면 즉시 응급 평가가 필요합니다.
 * 탈출된 치핵이 들어가지 않으면 억지로 밀지 말고 당일 진료받으십시오. 극심한 통증·검게 변하는 조직이 있으면 즉시 응급실로 가십시오.
 * 혈변과 함께 체중 감소, 배변 습관 변화, 복통이 동반되는 경우
 * 4\~6주 보존적 치료 후에도 증상이 호전되지 않는 경우에는 외래 재평가를 받습니다. 국소제는 약 7일 사용 후에도 호전되지 않으면 먼저 상담합니다.
