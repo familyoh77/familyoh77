@@ -94,6 +94,36 @@
 ***
 
 ```mermaid
+flowchart TD
+    A["내안각 하방 압통성 종창"] --> B["Red Flags의 즉각 조치 <br/>항목에 해당?"]
+    B -- "예" --> C["<u>응급 안과 의뢰·입원 평가</u><br/>• 전신 항생제<br/>• 안와 확산 의심 시 <br/>조영증강 CT"]
+    B -- "아니요" --> D["Red Flags의 당일 평가 <br/>항목에 해당?"]
+    D -- "예" --> E["•당일 안과 평가 및 <br/>전신 항생제<br/>•농양이면 배농 필요성 평가"]
+    D -- "아니요" --> F["•경구 항생제·온찜질<br/>•위험군·재발·실패 시 <br/>배양 고려"]
+    F --> G["24~48시간 내 호전?"]
+    G -- "예" --> H["항생제 지속·임상 반응에 <br/>따라 치료 완료"]
+    G -- "아니요 또는 <br/>중간에 악화" --> N["즉각 조치 항목 새로 발생?"]
+    N -- "예" --> C2["<u>응급 안과 의뢰·<br/>입원 평가</u>"]
+    N -- "아니요" --> I["당일 재평가·안과 의뢰<br/>농양·안와 확산·내성균 확인"]
+    I --> M["•배농·입원·정주 항생제 <br/>필요성 판단<br/>•배양 결과에 따라 치료 조정"]
+    H --> Assess["안과에서 <br/>잔여 눈물길 폐쇄 평가"]
+    M -- "급성기 치료 후" --> Assess
+    Assess --> J["폐쇄·눈물흘림·역류 <br/>지속 또는 재발?"]
+    J -- "예" --> K["DCR 등 근본 치료 평가"]
+    J -- "아니요" --> L["재발 시 재평가 안내"]
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    class A start
+    class B,D,G,J,N decision
+    class C,C2 emergency
+    class E,I,M caution
+    class F,H care
+classDef plain fill:#ECECFF,stroke:#9370DB
+class Assess,K,L plain
+
 ```
 
 > _대체 항생제는 사용 불가 사유·알레르기 유형·배양 결과에 따라 선택._\
@@ -122,7 +152,7 @@
 * 누낭 부위 마사지는 연령과 관계없이 권고하지 않음
   * 성인 후천성 코눈물관 폐쇄는 퇴행성 섬유화 협착이 대부분이므로 마사지로 개방을 기대할 수 없음
   * 급성 누낭염에서는 압박으로 염증이 주변 조직으로 퍼질 수 있음
-* 온찜질 방법 비교 : ☞ [눈꺼풀염 — 안과 질환별 온찜질 비교](039_-blepharitis.md#warm-compress-comparison)
+* 온찜질 방법 비교 : ☞ [눈꺼풀염 - 안과 질환별 온찜질 비교](039_-blepharitis.md#warm-compress-comparison)
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
@@ -130,7 +160,7 @@
 
 * 급성 감염의 기본 치료 : 전신 항생제
 * 1차 : amoxicillin/clavulanate <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오구멘틴</mark>](https://www.health.kr/drug/A11A1130A0183)<mark style="color:blue;">]</mark>
-* 페니실린 비중증 알레르기·부작용 시 대안 : cefpodoxime <mark style="color:blue;">\[</mark>[<mark style="color:blue;">바난</mark>](https://www.health.kr/drug/A11A0100A0334)<mark style="color:blue;">]</mark> 등 3세대 세팔로스포린 - amoxicillin과 측쇄 구조가 달라 교차반응 낮음
+* 페니실린 비중증 알레르기·부작용 시 대안 : cefpodoxime <mark style="color:blue;">\[</mark>[<mark style="color:blue;">바난</mark>](https://www.health.kr/drug/A11A0100A0334)<mark style="color:blue;">]</mark> 등 3세대 세팔로스포린 - amoxicillin과 측쇄 구조가 달라 교차반응이 낮음
   * 아나필락시스 등 중증 즉시형 과민반응 병력이면 clindamycin 고려
   * SJS/TEN·DRESS 등 중증 지연형 반응 또는 약물성 장기 손상 병력이면 측쇄 구조와 관계없이 β-lactam 사용 전 전문 평가 필요
 * 다른 대안이 없고 사용 불가 사유·배양 결과 등을 검토한 경우 : levofloxacin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">크라비트</mark>](https://www.health.kr/drug/A11AOOOOO7621)<mark style="color:blue;">]</mark>
@@ -141,11 +171,11 @@
 
 <table><thead><tr><th width="144">성분명 [상품명]</th><th width="419">특징</th><th>용법</th></tr></thead><tbody><tr><td>amoxicillin/clavulanate<br><mark style="color:blue;">[오구멘틴]</mark>*</td><td>1차 선택; 광범위 그람양성균 + 일부 그람음성균 커버; 금기 : 이 약 또는 페니실린에 의한 황달·간기능 장애 병력</td><td>375 ㎎ tid<br>중증 감염 시 <a href="https://www.health.kr/drug/A11A1130A0289">625 ㎎</a> tid</td></tr><tr><td>cefpodoxime<br><mark style="color:blue;">[바난]</mark></td><td>페니실린 비중증 알레르기·부작용 시 대안; 그람양성균 + 일부 그람음성균 커버; 단순 누낭염에서 FQ보다 우선; 100 ㎎ 정만 유통</td><td><mark style="background-color:red;">100 ㎎ bid 식후</mark><br><mark style="background-color:red;">(중증·효과 불충분 시 200 ㎎ bid)</mark></td></tr><tr><td>levofloxacin<br><mark style="color:blue;">[크라비트]</mark></td><td>다른 대안이 없을 때 사용; 배양·감수성과 사용 불가 사유에 따라 선택; 금기 : 뇌전증, 퀴놀론 관련 건염·건 파열 병력; 중증근무력증 병력에는 투여하지 않음; 병용금기 : domperidone·haloperidol·hydroxyzine; 중대한 이상반응(건 손상, 대동맥류·박리, 혈당 이상, 말초신경병증, QT 연장 등) 주의; MRSA 부적합; 누낭염은 허가 외 사용</td><td>500 ㎎ qd</td></tr><tr><td>TMP/SMX<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0500A0065"><mark style="color:blue;">셉트린</mark></a><mark style="color:blue;">]</mark></td><td>MRSA 의심 경구 옵션; <mark style="background-color:red;">연쇄알균</mark> 커버 불확실; 피부·연조직 감염은 허가 외 사용; 병용금기 : methotrexate(유리 농도 증가로 범혈구감소 등 중대한 독성); 2개월 미만 영아·G6PD 결핍 금기; 고칼륨혈증·warfarin 상호작용 주의</td><td>160/800 ㎎ bid<br>(80/400 ㎎ 정 2정)</td></tr><tr><td>doxycycline<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1590B0042"><mark style="color:blue;">모노신</mark></a><mark style="color:blue;">]</mark></td><td>MRSA 의심 경구 옵션; <mark style="background-color:red;">연쇄알균</mark> 커버 불확실; 허가 적응증에 급성 <mark style="background-color:red;">누낭염</mark> 포함; 금기 : 12세 미만·임부·수유부·신부전·중증 간기능 이상·중증근무력증, 레티노이드(isotretinoin 등) 병용; 페니실린 병용을 피함(허가사항)</td><td>100 ㎎ bid<br>(MRSA 치료 용량; 중증 감염 용법)</td></tr><tr><td>clindamycin<br><mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A1270A0184"><mark style="color:blue;">훌그램</mark></a><mark style="color:blue;">]</mark></td><td>페니실린 중증 알레르기 또는 MRSA·<mark style="background-color:red;">연쇄알균</mark> 동시 치료가 필요할 때 고려; 지역 내성·감수성 확인; <em>C. difficile</em> 위험 주의; erythromycin 내성·clindamycin 감수성 균주는 유도성 clindamycin 내성(D-test) 확인; 병용금기 : erythromycin(길항작용)</td><td>300 ㎎ qid<br>(150 ㎎ 캡슐 2개)</td></tr></tbody></table>
 
-> \*_amoxicillin/clavulanate 용량 참고 : 375 ㎎ 정은 amoxicillin 250 ㎎ + clavulanate 125 ㎎, 625 ㎎ 정은 amoxicillin 500 ㎎ + clavulanate 125 ㎎ 제형임. 성인 허가 용량은 250/125 ㎎ tid이며, 중증 감염 시 500/125 ㎎ tid로 증량 가능. 375 ㎎ 정 2정은 500/250 ㎎으로 두 성분 모두 2배가 되고 clavulanate 과량으로 위장관 부작용이 증가할 수 있으므로 625 ㎎ 정 1정을 대신할 수 없음. 반응이 느리면 amoxicillin 단일제를 임의로 추가하지 말고 농양·배농 필요성, 내성균 및 복약 상태를 재평가_
+> \*_amoxicillin/clavulanate 용량 참고 : 375 ㎎ 정은 amoxicillin 250 ㎎ + clavulanate 125 ㎎, 625 ㎎ 정은 amoxicillin 500 ㎎ + clavulanate 125 ㎎ 제형임. 성인 허가 용량은 250/125 ㎎ tid이며, 중증 감염 시 500/125 ㎎ tid로 증량 가능. 375 ㎎ 정 2정은 500/250 ㎎으로 두 성분 모두 2배가 되고 clavulanate 과량으로 위장관 부작용이 증가할 수 있으므로 625 ㎎ 정 1정을 대신할 수 없음. 반응이 느리면 amoxicillin 단일제를 임의로 추가하지 말고 농양·배농 필요성, 내성균 및 복약 상태를 재평가._
 >
-> _농양·안와 침범·전신 증상이 있으면 경구 용량 증량보다 배농·정주 항생제·입원 필요성을 우선 평가_
+> _농양·안와 침범·전신 증상이 있으면 경구 용량 증량보다 배농·정주 항생제·입원 필요성을 우선 평가._
 >
-> _위 표와 처방례는 성인 기준이며, amoxicillin/clavulanate·cefpodoxime·levofloxacin·TMP/SMX는 신기능에 따라 용량·간격 조정 필요. TMP/SMX는 CrCl 15\~30 ㎖/분에서 상용량의 1/2로 감량하며, 15 ㎖/분 이하에서는 투여가 권장되지 않음. 혈중 농도 모니터링이 불가능한 중증 신부전에서는 금기; CKD 또는 ACEi/ARB·칼륨보존 이뇨제·NSAID 병용 시 투여 중 혈청 칼륨 확인_
+> _위 표와 처방례는 성인 기준이며, amoxicillin/clavulanate, cefpodoxime, levofloxacin, TMP/SMX는 신기능에 따라 용량·간격 조정 필요. TMP/SMX는 CrCl 15\~30 ㎖/분에서 상용량의 1/2로 감량하며, 15 ㎖/분 이하에서는 투여가 권장되지 않음. 혈중 농도 모니터링이 불가능한 중증 신부전에서는 금기; CKD 또는 ACEi/ARB·칼륨보존 이뇨제·NSAID 병용 시 투여 중 혈청 칼륨 확인._
 
 * 입원·정주 항생제 적응증(안와연조직염·패혈증·경구 치료 실패) 시 ampicillin/sulbactam 또는 ceftriaxone
   * MRSA 위험인자·지역 내성·중증도와 입원 기관 지침에 따라 vancomycin 병용
@@ -175,8 +205,7 @@
 * 수술(누낭비강문합술, dacryocystorhinostomy; DCR) : 누낭과 비강 사이에 새로운 눈물 배출 통로를 만들어 코눈물관 폐쇄 부위를 우회
   * 만성 누낭염 또는 반복 재발에서 고려
   * 기계식 내시경 DCR(EN-DCR)은 외부 DCR(EX-DCR)과 유사한 성공률이 보고되었고 안면 흉터가 없음. 레이저 내시경 DCR은 성공률이 더 낮게 보고되었으며, 수술 방법·술자 경험·해부학적 조건에 따라 차이가 있음 <mark style="color:$info;">\[Orbit 2014]</mark>
-  * 선택된 급성 누낭염 환자에서는 전신 항생제 치료와 함께 조기 내시경 DCR을 고려할 수 있음
-  * 메타분석(6개 연구, 288명)에서 조기 내시경 DCR은 지연 수술과 성공률의 유의한 차이가 없었으며, 내안각 부종과 전체 증상이 해소되는 시간은 더 짧았음 <mark style="color:$info;">\[Am J Rhinol Allergy 2024]</mark>. 연구 규모가 작고 대상·수술 시점이 달라 모든 환자에게 일률적으로 적용하지 않으며, 시행 시점은 안과·이비인후과에서 판단
+  * 선택된 급성 누낭염 환자에서는 전신 항생제 치료와 함께 조기 내시경 DCR을 고려할 수 있으며, 시행 여부와 시점은 안과·이비인후과에서 판단 <mark style="color:$info;">\[Am J Rhinol Allergy 2024]</mark>
 * 백내장 등 안구 내 수술이 예정되어 있으면 만성 누낭염·눈물길 감염 여부를 먼저 안과에 알리고 평가받도록 안내
 
 ***
