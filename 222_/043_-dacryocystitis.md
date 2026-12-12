@@ -20,7 +20,7 @@
   * 누낭은 안와사이막 앞에 위치하므로 대부분 안와사이막앞연조직염 양상이며, 안와 내 확산은 드묾
   * 당뇨·면역 저하에서는 중증화·합병증 진행에 특히 주의
 
-<div align="left"><figure><img src="../.gitbook/assets/누낭염.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../.gitbook/assets/누낭염.png" alt="" width="375"><figcaption><p align="center"><mark style="color:$info;">(AI 생성, 저자 편집)</mark></p></figcaption></figure></div>
 
 * **누낭염 참고 사진** ☞ [Review of Optometry](https://www.reviewofoptometry.com/article/one-last-time)
 
@@ -47,7 +47,7 @@
 * 종창은 내안각 인대 아래에 위치함(인대 위로 확장되면 종양 감별)
 * 전신 증상 : 발열, 전신 피로감
 * 만성 누낭염 : 눈물흘림(epiphora), 분비물, 점액 또는 농의 간헐적 역류
-* 영아 : 생후 수 주 내 눈물흘림·눈곱이 지속되다가 누낭 부위 발적·종창으로 나타남
+* 영아 : 생후 수 주 내 눈물흘림·눈곱이 지속되다가 누낭 부위 발적·종창이 나타날 수 있음
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
@@ -89,7 +89,7 @@
 
 ### <mark style="color:orange;">감별</mark>
 
-<table data-search="false"><thead><tr><th width="142">질환</th><th width="162">역류 성상</th><th width="162">통증</th><th>기타 특징</th></tr></thead><tbody><tr><td><strong>급성 누낭염</strong></td><td>농성 역류</td><td>심한 통증·압통</td><td>발적·발열 동반; 항생제 반응</td></tr><tr><td><strong>누낭 점액류(mucocele)</strong></td><td>점액성 역류</td><td>무통성</td><td>비감염성·낭성 종괴; 서서히 커짐</td></tr><tr><td><strong>눈물소관염</strong></td><td><mark style="background-color:red;">눈물점</mark>에서 고름·황색 결석(sulfur granule) 배출</td><td>경미</td><td><mark style="background-color:red;">눈물점</mark> 부종·돌출(pouting punctum), 누낭 종창 없음; <em>Actinomyces</em> 흔함; 점안 항생제에 잘 낫지 않음 → 안과 의뢰</td></tr><tr><td><strong>선천성 누낭류</strong></td><td>-</td><td>무통성(감염 전)</td><td>신생아 내안각 하방의 청색 낭성 종괴; 비강 내 낭종으로 호흡곤란 시 → 즉시 응급 평가</td></tr><tr><td><strong>누낭 종양</strong></td><td>혈성 역류 가능</td><td>무통성(초기)</td><td>딱딱한 고형 종괴; 내안각 인대 상방 확장; 항생제 무반응<br>→ 조기 안과 의뢰</td></tr><tr><td><mark style="background-color:red;"><strong>안와연조직염</strong></mark></td><td>누낭염에 합병되면 역류 동반 가능</td><td>안구 운동 시 통증</td><td>안구 돌출·안구 운동 제한 동반; 누낭염의 합병증으로 함께 발생할 수 있음</td></tr><tr><td><strong>사골동염</strong></td><td>역류 없음</td><td>비부비동 압통</td><td>코 증상·비루 동반</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="142">질환</th><th width="162">역류 성상</th><th width="162">통증</th><th>기타 특징</th></tr></thead><tbody><tr><td><strong>급성 누낭염</strong></td><td>농성 역류</td><td>심한 통증·압통</td><td>발적·발열 동반; 항생제 반응</td></tr><tr><td><strong>누낭 점액류(mucocele)</strong></td><td>점액성 역류</td><td>무통성</td><td>비감염성·낭성 종괴; 서서히 커짐</td></tr><tr><td><strong>눈물소관염</strong></td><td>눈물점에서 고름·황색 결석(sulfur granule) 배출</td><td>경미</td><td>눈물점 부종·돌출(pouting punctum), 누낭 종창 없음; <em>Actinomyces</em> 흔함; 점안 항생제에 잘 낫지 않음 → 안과 의뢰</td></tr><tr><td><strong>선천성 누낭류</strong></td><td>-</td><td>무통성(감염 전)</td><td>신생아 내안각 하방의 청색 낭성 종괴; 비강 내 낭종으로 호흡곤란 시 → 즉시 응급 평가</td></tr><tr><td><strong>누낭 종양</strong></td><td>혈성 역류 가능</td><td>무통성(초기)</td><td>딱딱한 고형 종괴; 내안각 인대 상방 확장; 항생제 무반응<br>→ 조기 안과 의뢰</td></tr><tr><td><strong>안와연조직염</strong></td><td>누낭염에 합병되면 역류 동반 가능</td><td>안구 운동 시 통증</td><td>안구 돌출·안구 운동 제한 동반; 누낭염의 합병증으로 함께 발생할 수 있음</td></tr><tr><td><strong>사골동염</strong></td><td>역류 없음</td><td>비부비동 압통</td><td>코 증상·비루 동반</td></tr></tbody></table>
 
 ***
 
@@ -98,14 +98,14 @@ flowchart TD
     A["내안각 하방 압통성 종창"] --> B["Red Flags의 즉각 조치 <br/>항목에 해당?"]
     B -- "예" --> C["<u>응급 안과 의뢰·입원 평가</u><br/>• 전신 항생제<br/>• 안와 확산 의심 시 <br/>조영증강 CT"]
     B -- "아니요" --> D["Red Flags의 당일 평가 <br/>항목에 해당?"]
-    D -- "예" --> E["•당일 안과 평가 및 <br/>전신 항생제<br/>•농양이면 배농 필요성 평가"]
-    D -- "아니요" --> F["•경구 항생제·온찜질<br/>•위험군·재발·실패 시 <br/>배양 고려"]
+    D -- "예" --> E["• 당일 안과 평가 및 <br/>전신 항생제<br/>• 농양이면 배농 필요성 평가"]
+    D -- "아니요" --> F["• 경구 항생제·온찜질<br/>• 위험군·재발·실패 시 <br/>배양 고려"]
     F --> G["24~48시간 내 호전?"]
     G -- "예" --> H["항생제 지속·임상 반응에 <br/>따라 치료 완료"]
-    G -- "아니요 또는 <br/>중간에 악화" --> N["즉각 조치 항목 새로 발생?"]
+    G -- "아니요 또는 <br/>중간에 악화" --> N["즉시 재평가:<br/>즉각 조치 항목 새로 발생?"]
     N -- "예" --> C2["<u>응급 안과 의뢰·<br/>입원 평가</u>"]
     N -- "아니요" --> I["당일 재평가·안과 의뢰<br/>농양·안와 확산·내성균 확인"]
-    I --> M["•배농·입원·정주 항생제 <br/>필요성 판단<br/>•배양 결과에 따라 치료 조정"]
+    I --> M["• 배농·입원·정주 항생제 <br/>필요성 판단<br/>• 배양 결과에 따라 치료 조정"]
     H --> Assess["안과에서 <br/>잔여 눈물길 폐쇄 평가"]
     M -- "급성기 치료 후" --> Assess
     Assess --> J["폐쇄·눈물흘림·역류 <br/>지속 또는 재발?"]
@@ -116,14 +116,13 @@ flowchart TD
     classDef emergency fill:#f8d7da,stroke:#dc3545
     classDef caution fill:#fdebd0,stroke:#e67e22
     classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef plain fill:#ECECFF,stroke:#9370DB
     class A start
     class B,D,G,J,N decision
     class C,C2 emergency
     class E,I,M caution
     class F,H care
-classDef plain fill:#ECECFF,stroke:#9370DB
-class Assess,K,L plain
-
+    class Assess,K,L plain
 ```
 
 > _대체 항생제는 사용 불가 사유·알레르기 유형·배양 결과에 따라 선택._\
@@ -169,7 +168,7 @@ class Assess,K,L plain
 * 경구 항생제에 반응 없거나 악화 시 당일 재평가·안과 의뢰
   * 농양·안와 확산, 복약 상태, 용량 및 내성균·다른 원인을 확인하고 배농·입원·정주 항생제 필요성을 판단
 
-<table><thead><tr><th width="144">성분명 [상품명]</th><th width="419">특징</th><th>용법</th></tr></thead><tbody><tr><td>amoxicillin/clavulanate<br><mark style="color:blue;">[오구멘틴]</mark>*</td><td>1차 선택; 광범위 그람양성균 + 일부 그람음성균 커버; 금기 : 이 약 또는 페니실린에 의한 황달·간기능 장애 병력</td><td>375 ㎎ tid<br>중증 감염 시 <a href="https://www.health.kr/drug/A11A1130A0289">625 ㎎</a> tid</td></tr><tr><td>cefpodoxime<br><mark style="color:blue;">[바난]</mark></td><td>페니실린 비중증 알레르기·부작용 시 대안; 그람양성균 + 일부 그람음성균 커버; 단순 누낭염에서 FQ보다 우선; 100 ㎎ 정만 유통</td><td><mark style="background-color:red;">100 ㎎ bid 식후</mark><br><mark style="background-color:red;">(중증·효과 불충분 시 200 ㎎ bid)</mark></td></tr><tr><td>levofloxacin<br><mark style="color:blue;">[크라비트]</mark></td><td>다른 대안이 없을 때 사용; 배양·감수성과 사용 불가 사유에 따라 선택; 금기 : 뇌전증, 퀴놀론 관련 건염·건 파열 병력; 중증근무력증 병력에는 투여하지 않음; 병용금기 : domperidone·haloperidol·hydroxyzine; 중대한 이상반응(건 손상, 대동맥류·박리, 혈당 이상, 말초신경병증, QT 연장 등) 주의; MRSA 부적합; 누낭염은 허가 외 사용</td><td>500 ㎎ qd</td></tr><tr><td>TMP/SMX<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0500A0065"><mark style="color:blue;">셉트린</mark></a><mark style="color:blue;">]</mark></td><td>MRSA 의심 경구 옵션; <mark style="background-color:red;">연쇄알균</mark> 커버 불확실; 피부·연조직 감염은 허가 외 사용; 병용금기 : methotrexate(유리 농도 증가로 범혈구감소 등 중대한 독성); 2개월 미만 영아·G6PD 결핍 금기; 고칼륨혈증·warfarin 상호작용 주의</td><td>160/800 ㎎ bid<br>(80/400 ㎎ 정 2정)</td></tr><tr><td>doxycycline<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1590B0042"><mark style="color:blue;">모노신</mark></a><mark style="color:blue;">]</mark></td><td>MRSA 의심 경구 옵션; <mark style="background-color:red;">연쇄알균</mark> 커버 불확실; 허가 적응증에 급성 <mark style="background-color:red;">누낭염</mark> 포함; 금기 : 12세 미만·임부·수유부·신부전·중증 간기능 이상·중증근무력증, 레티노이드(isotretinoin 등) 병용; 페니실린 병용을 피함(허가사항)</td><td>100 ㎎ bid<br>(MRSA 치료 용량; 중증 감염 용법)</td></tr><tr><td>clindamycin<br><mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A1270A0184"><mark style="color:blue;">훌그램</mark></a><mark style="color:blue;">]</mark></td><td>페니실린 중증 알레르기 또는 MRSA·<mark style="background-color:red;">연쇄알균</mark> 동시 치료가 필요할 때 고려; 지역 내성·감수성 확인; <em>C. difficile</em> 위험 주의; erythromycin 내성·clindamycin 감수성 균주는 유도성 clindamycin 내성(D-test) 확인; 병용금기 : erythromycin(길항작용)</td><td>300 ㎎ qid<br>(150 ㎎ 캡슐 2개)</td></tr></tbody></table>
+<table><thead><tr><th width="144">성분명 [상품명]</th><th width="419">특징</th><th>용법</th></tr></thead><tbody><tr><td>amoxicillin/clavulanate<br><mark style="color:blue;">[오구멘틴]</mark>*</td><td>1차 선택; 광범위 그람양성균 + 일부 그람음성균 커버; 금기 : 이 약 또는 페니실린에 의한 황달·간기능 장애 병력</td><td>375 ㎎(250/125 ㎎) tid<br>중증 감염 시 <a href="https://www.health.kr/drug/A11A1130A0289">625 ㎎</a>(500/125 ㎎) tid</td></tr><tr><td>cefpodoxime<br><mark style="color:blue;">[바난]</mark></td><td>페니실린 비중증 알레르기·부작용 시 대안; 그람양성균 + 일부 그람음성균 커버; 단순 누낭염에서 FQ보다 우선; 100 ㎎ 정만 유통</td><td>100 ㎎ bid 식후<br>(중증·효과 불충분 시 200 ㎎ bid)</td></tr><tr><td>levofloxacin<br><mark style="color:blue;">[크라비트]</mark></td><td>다른 대안이 없을 때 사용; 배양·감수성과 사용 불가 사유에 따라 선택; 금기 : 뇌전증, 퀴놀론 관련 건염·건 파열 병력; 중증근무력증 병력에는 투여하지 않음; DUR 병용금기 : domperidone·haloperidol·hydroxyzine; 중대한 이상반응(건 손상, 대동맥류·박리, 혈당 이상, 말초신경병증, QT 연장 등) 주의; MRSA 부적합; 누낭염은 허가 외 사용</td><td>500 ㎎ qd</td></tr><tr><td>TMP/SMX<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0500A0065"><mark style="color:blue;">셉트린</mark></a><mark style="color:blue;">]</mark></td><td>MRSA 의심 경구 옵션; 연쇄알균 커버 불확실; 피부·연조직 감염은 허가 외 사용; 병용금기 : methotrexate(유리 농도 증가로 범혈구감소 등 중대한 독성); 2개월 미만 영아·G6PD 결핍 금기; 고칼륨혈증·warfarin 상호작용 주의</td><td>160/800 ㎎ bid<br>(80/400 ㎎ 정 2정)</td></tr><tr><td>doxycycline<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1590B0042"><mark style="color:blue;">모노신</mark></a><mark style="color:blue;">]</mark></td><td>MRSA 의심 경구 옵션; 연쇄알균 커버 불확실; 허가 적응증에 급성 누낭염 포함; 금기 : 12세 미만·임부·수유부·신부전·중증 간기능 이상·중증근무력증, 레티노이드(isotretinoin 등) 병용; 페니실린 병용을 피함(허가사항)</td><td>100 ㎎ bid<br>(MRSA 치료 용량; 중증 감염 용법)</td></tr><tr><td>clindamycin<br><mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A1270A0184"><mark style="color:blue;">훌그램</mark></a><mark style="color:blue;">]</mark></td><td>페니실린 중증 알레르기 또는 MRSA·연쇄알균 동시 치료가 필요할 때 고려; 지역 내성·감수성 확인; <em>C. difficile</em> 위험 주의; erythromycin 내성·clindamycin 감수성 균주는 유도성 clindamycin 내성(D-test) 확인; 병용금기 : erythromycin(길항작용)</td><td>300 ㎎ qid<br>(150 ㎎ 캡슐 2개)</td></tr></tbody></table>
 
 > \*_amoxicillin/clavulanate 용량 참고 : 375 ㎎ 정은 amoxicillin 250 ㎎ + clavulanate 125 ㎎, 625 ㎎ 정은 amoxicillin 500 ㎎ + clavulanate 125 ㎎ 제형임. 성인 허가 용량은 250/125 ㎎ tid이며, 중증 감염 시 500/125 ㎎ tid로 증량 가능. 375 ㎎ 정 2정은 500/250 ㎎으로 두 성분 모두 2배가 되고 clavulanate 과량으로 위장관 부작용이 증가할 수 있으므로 625 ㎎ 정 1정을 대신할 수 없음. 반응이 느리면 amoxicillin 단일제를 임의로 추가하지 말고 농양·배농 필요성, 내성균 및 복약 상태를 재평가._
 >
@@ -178,7 +177,7 @@ class Assess,K,L plain
 > _위 표와 처방례는 성인 기준이며, amoxicillin/clavulanate, cefpodoxime, levofloxacin, TMP/SMX는 신기능에 따라 용량·간격 조정 필요. TMP/SMX는 CrCl 15\~30 ㎖/분에서 상용량의 1/2로 감량하며, 15 ㎖/분 이하에서는 투여가 권장되지 않음. 혈중 농도 모니터링이 불가능한 중증 신부전에서는 금기; CKD 또는 ACEi/ARB·칼륨보존 이뇨제·NSAID 병용 시 투여 중 혈청 칼륨 확인._
 
 * 입원·정주 항생제 적응증(안와연조직염·패혈증·경구 치료 실패) 시 ampicillin/sulbactam 또는 ceftriaxone
-  * MRSA 위험인자·지역 내성·중증도와 입원 기관 지침에 따라 vancomycin 병용
+  * MRSA 위험인자·지역 내성·중증도와 입원 기관 지침에 따라 정주 vancomycin 병용
   * 두개 내 확장이 의심되면 즉시 응급 입원·전문과 협진하여 중추신경계 감염에 적합한 항생제와 용량, 배농 필요성을 결정
 * 치료 기간 : 단순 누낭염의 경구 치료는 보통 7\~10일, 임상 반응에 따라 조정
   * 안와연조직염·농양·두개 내 확장이 동반되면 합병증별 치료 원칙에 따라 안과·감염내과에서 기간을 결정
@@ -192,9 +191,9 @@ class Assess,K,L plain
 
 #### <mark style="color:$primary;">국소 항생제 점안액</mark>
 
-* tobramycin : 경증\~중등도에서 4시간마다 1\~2방울, 증상에 따라 증감 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">토브라</mark>](https://www.health.kr/drug/A11A0430A0270)<mark style="color:blue;">]</mark>
-* ofloxacin : 1회 1방울 1일 3회 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">푸가신</mark>](https://health.kr/drug/A11A0030A0412)<mark style="color:blue;">]</mark>
-* levofloxacin : 1회 1방울 1일 3회 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오큐레보</mark>](https://health.kr/searchDrug/result_drug.asp?drug_cd=33yc4srelnsu1)<mark style="color:blue;">]</mark>
+* tobramycin 0.3% : 경증\~중등도에서 4시간마다 1\~2방울, 증상에 따라 증감 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">토브라</mark>](https://www.health.kr/drug/A11A0430A0270)<mark style="color:blue;">]</mark>
+* ofloxacin 0.3% : 1회 1방울 1일 3회 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">푸가신</mark>](https://health.kr/drug/A11A0030A0412)<mark style="color:blue;">]</mark>
+* levofloxacin 0.5% : 1회 1방울 1일 3회 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오큐레보</mark>](https://health.kr/searchDrug/result_drug.asp?drug_cd=33yc4srelnsu1)<mark style="color:blue;">]</mark>
 
 ## <mark style="color:green;">시술 및 기타 처치</mark>
 
@@ -224,8 +223,8 @@ class Assess,K,L plain
 > **처방례 1. 합병증 없는 급성 누낭염 (1차 선택)**
 >
 > ```
-> 오구멘틴 375 ㎎/T  1T tid, 약 8시간 간격, 식사 시작 시  (7~10일)
->     또는 중증 감염 시 오구멘틴 625 ㎎/T  1T tid, 약 8시간 간격, 식사 시작 시  (7~10일)
+> 오구멘틴 375 ㎎/T (250/125 ㎎)  1T tid, 약 8시간 간격, 식사 시작 시  (7~10일)
+>     또는 중증 감염 시 오구멘틴 625 ㎎/T (500/125 ㎎)  1T tid, 약 8시간 간격, 식사 시작 시  (7~10일)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">오구멘틴정 375 ㎎</mark>](https://www.health.kr/drug/A11A1130A0183) · [<mark style="color:blue;">오구멘틴정 625 ㎎</mark>](https://www.health.kr/drug/A11A1130A0289)
@@ -255,7 +254,7 @@ class Assess,K,L plain
 > 약제 정보: [<mark style="color:blue;">크라비트정 500 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO7621)
 >
 > _✽500 ㎎ qd, 7\~10일은 비복잡성 피부·연조직 감염에 대한 FDA 허가 용법을 참고한 예시임 <mark style="color:$info;">\[FDA 2020]</mark>. 누낭염 자체의 허가 용법은 아니며, 크라비트정에서 누낭염 치료는 허가 외 사용에 해당함. 크라비트정의 복잡성 피부·연조직 감염 허가 용법은 750 ㎎ qd, 10\~14일임_\
-> _✽levofloxacin은 감수성 균주에 유효하나 주요 원인균에 대한 효과를 일률적으로 보장할 수 없으며 MRSA에는 부적합함. 건염·건 파열, 대동맥류·박리, 혈당 이상, 말초신경병증, QT 연장 등 중대한 이상반응이 있어 다른 대안이 없을 때 사용; 고령자에서 특히 주의. 뇌전증, 퀴놀론 관련 건염·건 파열 병력은 금기; 중증근무력증 병력에는 투여하지 않음; domperidone·haloperidol·hydroxyzine 병용금기_\
+> _✽levofloxacin은 감수성 균주에 유효하나 주요 원인균에 대한 효과를 일률적으로 보장할 수 없으며 MRSA에는 부적합함. 건염·건 파열, 대동맥류·박리, 혈당 이상, 말초신경병증, QT 연장 등 중대한 이상반응이 있어 다른 대안이 없을 때 사용; 고령자에서 특히 주의. 뇌전증, 퀴놀론 관련 건염·건 파열 병력은 금기; 중증근무력증 병력에는 투여하지 않음; domperidone·haloperidol·hydroxyzine은 DUR 기준 병용금기_\
 > _✽분비물·결막염 동반 시 국소 항생제 점안 추가. 치료 실패 시 단순히 다음 항생제로 교체하지 말고 농양·안와 확산, 배양·감수성 및 배농·입원 필요성을 재평가_
 
 > **처방례 4. MRSA 의심 (MRSA 위험인자가 있거나 배양에서 확인된 경우)**
@@ -270,7 +269,7 @@ class Assess,K,L plain
 >
 > _✽MRSA 위험인자만 있는 경험적 치료에서는 다른 주요 원인균(연쇄알균 등)의 치료 범위도 함께 검토하며, 배양에서 MRSA가 확인되면 감수성 결과에 따라 표적 치료로 조정_\
 > _✽TMP/SMX와 doxycycline은 모두 연쇄알균 커버가 불확실함. 주변 안와사이막앞연조직염이 동반되어 MRSA와 연쇄알균을 함께 치료해야 하면 clindamycin 단독 또는 TMP/SMX + β-lactam 병용을 고려(doxycycline은 허가사항상 페니실린과 병용을 피함). clindamycin은 지역 내성과 감수성 결과를 고려. TMP/SMX는 허가 적응증에 피부·연조직 감염이 없어 허가 외 사용_\
-> _✽경구 치료에도 악화되거나 전신 증상 동반 시 입원; 안와 확산 등 중증 감염에서는 그람음성균·혐기성균 범위를 유지하면서 vancomycin 등 MRSA 치료제를 병용. 배농 분비물 배양 결과에 따라 약제를 조정하며, 치료 기간과 경구 전환은 합병증 및 임상 반응에 따라 판단_\
+> _✽경구 치료에도 악화되거나 전신 증상 동반 시 입원; 안와 확산 등 중증 감염에서는 그람음성균·혐기성균 범위를 유지하면서 MRSA 위험인자·지역 내성·중증도와 입원 기관 지침에 따라 정주 vancomycin 등 MRSA 치료제를 병용. 배농 분비물 배양 결과에 따라 약제를 조정하며, 치료 기간과 경구 전환은 합병증 및 임상 반응에 따라 판단_\
 > _✽doxycycline은 허가 적응증에 급성 누낭염이 포함되나 12세 미만·임부·수유부·신부전·중증 간기능 이상·중증근무력증·레티노이드(isotretinoin 등) 병용은 금기(허가사항). TMP/SMX는 methotrexate 병용금기; clindamycin은 erythromycin 병용금기_\
 > _✽분비물·결막염 동반 시 국소 항생제 점안 추가. 24\~48시간 내 경과 확인; 악화 시 즉시 재내원하고 호전 없으면 당일 안과 재평가_
 
@@ -299,7 +298,7 @@ class Assess,K,L plain
 >
 > * 편안하게 따뜻한 찜질 팩을 눈 아래 코 옆(누낭 부위)에 하루 수 회, 1회 5\~10분 대십시오. 피부를 데일 정도의 열은 피하고, 상용 제품은 제조사 지침을 따르십시오.
 > * 사용 전 손목 안쪽에 대어 뜨겁지 않은지 확인하십시오. 고령자·당뇨 환자는 화상에 특히 주의하십시오.
-> * 아픈 누낭 부위를 직접 짜거나 반복해서 누르지 마십시오. 밖으로 나온 분비물은 깨끗한 거즈로 닦으십시오. <mark style="background-color:red;">누낭 부위를 마사지하지 마십시오. 아기도 마찬가지입니다.</mark>
+> * 아픈 누낭 부위를 직접 짜거나 반복해서 누르지 마십시오. 밖으로 나온 분비물은 깨끗한 거즈로 닦으십시오. 누낭 부위를 마사지하지 마십시오. 아기도 마찬가지입니다.
 
 > **언제 다시 병원을 방문해야 하나요?**
 >
@@ -308,7 +307,12 @@ class Assess,K,L plain
 > * **새로운 발열이나 오한, 전신 상태 악화**가 있는 경우 - 체온 수치와 관계없이 즉시 내원
 > * **심한 두통**이 동반되는 경우 - 즉시 내원
 > * 종괴에 **파동감**(말랑말랑하게 고름이 잡히는 느낌)이 생기는 경우 - 즉시 내원
-> * **시력 저하, 눈 움직임 시 통증 또는 불편함**이 생기는 경우 - 즉시 응급실 방문
+> * **시력이 흐려지거나, 눈을 움직일 때 아프거나 잘 움직여지지 않거나, 눈이 튀어나오는 느낌**이 드는 경우 - 즉시 응급실 방문
+> * **양쪽 눈이 붓거나 물체가 두 개로 보이는** 경우 - 즉시 응급실 방문
+> * **평소와 달리 의식이 흐려지거나, 말이 어눌해지거나, 깨우기 어려운** 경우 - 다른 증상이나 발열 유무와 관계없이 즉시 응급실 방문
+> * **아기가 숨쉬기 힘들어하거나 수유 중 입술이 파래지는** 경우 - 즉시 응급실 방문
+> * **생후 1개월 이내 아기의 눈 안쪽 아래가 빨갛게 붓는** 경우 - 누르거나 마사지하지 말고 즉시 응급실 방문
+> * **생후 1개월이 지난 아기의 눈 안쪽 아래가 빨갛게 붓는** 경우 - 누르거나 마사지하지 말고 당일 진료
 
 ***
 
@@ -319,7 +323,7 @@ class Assess,K,L plain
 * \[Am J Rhinol Allergy 2024] [Li J, Wang J, Sun C. Early Endonasal Dacryocystorhinostomy for Acute Dacryocystitis: A Systematic Review and Meta-Analysis. Am J Rhinol Allergy. 2024;38(3):185-191.](https://doi.org/10.1177/19458924241237009) - 급성기 조기 수술과 지연 수술의 비교
 * [American Academy of Ophthalmology, EyeWiki. Dacryocystitis.](https://eyewiki.org/Dacryocystitis) - 누낭염의 감별·전신 항생제·배농 및 수술 판단 (확인일 2026-10-11)
 * \[Orbit 2014] [Huang J, et al. Systematic review and meta-analysis on outcomes for endoscopic versus external dacryocystorhinostomy. Orbit. 2014;33(2):81-90.](https://doi.org/10.3109/01676830.2013.842253) - 내시경 DCR과 외부 DCR의 성공률 비교
-* [AAPOS. Nasolacrimal Duct Obstruction.](https://www.aapos.org/glossary/nasolacrimal-duct-obstruction) - <mark style="background-color:red;">선천성 코눈물관 폐쇄의 자연 경과와 영아 누낭염의 응급성</mark>(확인일 2026-11-13)
+* [AAPOS. Nasolacrimal Duct Obstruction.](https://www.aapos.org/glossary/nasolacrimal-duct-obstruction) - 선천성 코눈물관 폐쇄의 자연 경과와 영아 누낭염·누낭류의 응급성(확인일 2026-12-12)
 * \[FDA 2020] [U.S. Food and Drug Administration. LEVAQUIN (levofloxacin) tablets: Prescribing Information. 2020.](https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/020634s073lbl.pdf) - 비복잡성 피부·연조직 감염의 500 ㎎ qd, 7\~10일 용법; 누낭염 용법을 직접 뒷받침하는 자료는 아님
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
@@ -346,12 +350,12 @@ class Assess,K,L plain
 #### <mark style="color:$primary;">집에서 어떻게 관리하나요?</mark>
 
 * **온찜질** : 편안하게 따뜻한 찜질 팩을 누낭 부위(눈과 코 사이 아래)에 하루 수 회, 1회 5\~10분 대십시오. 증상을 줄이는 보조적인 방법입니다. 피부를 데일 정도의 열은 피하고, 상용 제품은 제조사 지침을 따르십시오. 사용 전 손목 안쪽에 대어 너무 뜨겁지 않은지 확인하십시오.
-* **분비물 관리** : 아픈 누낭 부위를 직접 짜거나 반복해서 누르지 마십시오. 밖으로 나온 분비물은 깨끗한 거즈로 닦으십시오. <mark style="background-color:red;">누낭 부위를 마사지하지 마십시오. 아기도 마찬가지입니다.</mark>
+* **분비물 관리** : 아픈 누낭 부위를 직접 짜거나 반복해서 누르지 마십시오. 밖으로 나온 분비물은 깨끗한 거즈로 닦으십시오. 누낭 부위를 마사지하지 마십시오. 아기도 마찬가지입니다.
 * **손 위생** : 눈 주위를 만지기 전후로 반드시 손을 씻으십시오. 감염 확산을 막을 수 있습니다.
 * **눈 비비거나 강하게 누르지 않기** : 무리하게 짜거나 누르면 감염이 주변 조직으로 퍼질 수 있습니다.
 * **항생제 복용** : 정해진 용법과 기간에 따라 복용하십시오. 증상이 좋아져도 임의로 중단하지 말고, 발진·호흡곤란·심한 설사 등 이상반응이 생기면 복용을 멈추고 즉시 진료를 받으십시오.
 * **치료 후에도 눈물이 계속 흐르면** : 눈물길이 여전히 막혀 있어 재발할 수 있으므로 안과 진료를 받으십시오.
-* **아기 눈물 고임·눈곱** : 아기 눈에 눈물이 고이거나 눈곱이 낀다고 해서 집에서 눈물길 마사지를 하지 마십시오. 감염이 없는 선천성 눈물길 막힘은 생후 첫 1년 안에 자연 호전되는 경우가 많습니다. <mark style="background-color:red;">진료로 원인을 확인하십시오.</mark>
+* **아기 눈물 고임·눈곱** : 아기 눈에 눈물이 고이거나 눈곱이 낀다고 해서 집에서 눈물길 마사지를 하지 마십시오. 감염이 없는 선천성 눈물길 막힘은 생후 첫 1년 안에 자연 호전되는 경우가 많습니다. 진료로 원인을 확인하십시오.
 
 #### <mark style="color:$primary;">이럴 때는 즉시 병원을 방문하세요</mark>
 
@@ -361,5 +365,8 @@ class Assess,K,L plain
 * **심한 두통**이 동반되는 경우 - 즉시 내원
 * 종괴가 **말랑말랑해지며 고름이 잡히는 느낌**이 드는 경우 - 즉시 내원
 * **시력이 흐려지거나, 눈을 움직일 때 아프거나 잘 움직여지지 않거나, 눈이 튀어나오는 느낌**이 드는 경우 - 즉시 응급실 방문
-* **양쪽 눈이 붓거나 물체가 두 개로 보이면서 심한 두통 또는 졸림·의식 변화**가 동반되는 경우 - 발열 유무와 관계없이 즉시 응급실 방문
-* 아기의 눈 안쪽 아래가 빨갛게 부으면 집에서 누르거나 마사지하지 말고 당일 진료를 받으십시오. 생후 1개월 이내 아기라면 즉시 응급실로 가십시오.
+* **양쪽 눈이 붓거나 물체가 두 개로 보이는** 경우 - 즉시 응급실 방문
+* **평소와 달리 의식이 흐려지거나, 말이 어눌해지거나, 깨우기 어려운** 경우 - 다른 증상이나 발열 유무와 관계없이 즉시 응급실 방문
+* **아기가 숨쉬기 힘들어하거나 수유 중 입술이 파래지는** 경우 - 즉시 응급실 방문
+* **생후 1개월 이내 아기의 눈 안쪽 아래가 빨갛게 붓는** 경우 - 누르거나 마사지하지 말고 즉시 응급실 방문
+* **생후 1개월이 지난 아기의 눈 안쪽 아래가 빨갛게 붓는** 경우 - 누르거나 마사지하지 말고 당일 진료
