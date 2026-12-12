@@ -135,7 +135,7 @@ flowchart TD
 
 > _초기 확인은 명백한 관통·파열 등 즉각 조치 대상에서 응급 의뢰를 지연시키지 않는 범위에서 시행_
 
-<p align="center"><strong>결막하출혈 감별 및 관리 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : EyeWiki(AAO) Subconjunctival Hemorrhage; StatPearls)</mark></em></p>
+<p align="center"><strong>결막하출혈 감별 및 관리 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AAO EyeWiki - Subconjunctival Hemorrhage; StatPearls)</mark></em></p>
 
 ***
 

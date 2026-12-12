@@ -14,27 +14,27 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 망치질·연삭·드릴·예초 작업 등 고속 파편에 의한 손상 (Seidel test 음성이어도 해당)  `개방성 안구 손상`  `안구내 이물`
+* 망치질·연삭·드릴·예초 작업 등 고속 파편에 의한 손상 (Seidel test 음성이어도 해당) `개방성 안구 손상` `안구내 이물`
 * 날카로운 물체에 찔림, 동공 변형(천공 부위 쪽으로 뾰족해짐), 전방 출혈, 얕아진 전방, Seidel test 양성 또는 각막 천공 의심
 * 외상 후 급격하고 심한 시력 저하
-* 각막 혼탁과 함께 전방축농(hypopyon)  `중증 감염성 각막염`
+* 각막 혼탁과 함께 전방축농(hypopyon) `중증 감염성 각막염`
 * 화학물질 노출 (특히 알칼리 - 석회·시멘트·배수관 세정제)
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* 각막 실질에 깊이 박힌 이물 또는 시축(각막 중앙)의 이물  `각막 천공 위험`  `중심부 각막 반흔`
-* <mark style="background-color:red;">위눈꺼풀을 뒤집어도 이물을 찾지 못하거나 완전히 제거되었는지 불확실함</mark> (개방성 안구 손상이 배제된 경우)  `잔류 이물`
-* 이물 제거 후에도 지속되는 시력 저하  `중심부 각막 손상`
-* 각막의 흰 침윤·궤양, 또는 악화되는 통증·충혈·분비물  `감염성 각막염`
-* <mark style="background-color:red;">콘택트렌즈 착용자에서 각막 침윤이 있거나 24시간 내 호전이 없음</mark>  `녹농균 각막염`
-* 잔류 rust ring이 중심부에 있거나 통증 악화·시력 저하·침윤을 동반함  `중심부 각막 손상`  `감염성 각막염 위험`
+* 각막 실질에 깊이 박힌 이물 또는 시축(각막 중앙)의 이물 `각막 천공 위험` `중심부 각막 반흔`
+* <mark style="background-color:red;">위눈꺼풀을 뒤집어도 이물을 찾지 못하거나 완전히 제거되었는지 불확실함</mark> (개방성 안구 손상이 배제된 경우) `잔류 이물`
+* 이물 제거 후에도 지속되는 시력 저하 `중심부 각막 손상`
+* 각막의 흰 침윤·궤양, 또는 악화되는 통증·충혈·분비물 `감염성 각막염`
+* <mark style="background-color:red;">콘택트렌즈 착용자에서 각막 침윤이 있거나 24시간 내 호전이 없음</mark> `녹농균 각막염`
+* 잔류 rust ring이 중심부에 있거나 통증 악화·시력 저하·침윤을 동반함 `중심부 각막 손상` `감염성 각막염 위험`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 금속 이물 제거 후 남은 rust ring  `잔류 녹 고리`
-* 유기물(나뭇가지·식물·흙) 이물 제거 후 상피 결손  `진균 각막염 위험`
-* 호전 중이지만 2\~3일이 지나도 상피 결손이나 증상이 남음  `지연성 상피 치유`
-* 수 주\~수개월 후 기상 직후 반복되는 안통·이물감  `재발성 각막 미란`
+* 금속 이물 제거 후 남은 rust ring `잔류 녹 고리`
+* 유기물(나뭇가지·식물·흙) 이물 제거 후 상피 결손 `진균 각막염 위험`
+* 호전 중이지만 2\~3일이 지나도 상피 결손이나 증상이 남음 `지연성 상피 치유`
+* 수 주\~수개월 후 기상 직후 반복되는 안통·이물감 `재발성 각막 미란`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -61,7 +61,7 @@
   * 단순 X-ray는 민감도가 낮아 이물 배제 목적으로는 권장하지 않음
 
 {% hint style="danger" %}
-**안구 관통<mark style="background-color:red;">·</mark>안구내 이물이 의심되는 경우**
+**안구 관통**<mark style="background-color:red;">**·**</mark>**안구내 이물이 의심되는 경우의 조치**
 
 • 이물을 무리하게 제거하려 하지 않음\
 • 안구에 압박을 가하지 않음 (안압 측정 포함)\
@@ -82,29 +82,23 @@ flowchart TD
     A["눈 이물 내원"] --> B["화학물질 노출?"]
     B -- "예" --> C["즉시 세척·pH 정상화<br/>응급 안과 평가"]
     B -- "아니요" --> D["고속 파편·찔림·동공 변형<br/>·전방 이상?"]
-    D -- "예" --> E["개방성 안구 손상 의심<br/>eye shield 적용<br/>압박·제거 금지·즉시 의뢰"]
     D -- "아니요" --> T["초기 문진·관찰상<br/>급격하고 심한 시력 저하 의심<br/>또는 전방축농?"]
+    D -- "예" --> E["<u>개방성 안구 손상 의심</u><br/>eye shield 적용<br/>압박·제거 금지·즉시 의뢰"]
     T -- "예" --> V["즉각 조치<br/>응급 안과 평가"]
     T -- "아니요" --> F["시력 측정·형광 염색<br/>·Seidel 검사"]
     F --> F1["Seidel 양성 또는<br/>개방성 안구 손상 의심?"]
-    F1 -- "예" --> E
     F1 -- "아니요" --> F2["위눈꺼풀 뒤집기<br/>잔류 이물 확인"]
+    F1 -- "예" --> E1["<u>개방성 안구 손상 의심</u><br/>eye shield 적용<br/>압박·제거 금지·즉시 의뢰"]
     F2 --> G["깊이 박힘·시축 이물<br/>·다발성 이물<br/>·각막 침윤·궤양?"]
     G -- "예" --> H["당일 안과 평가"]
-    G -- "아니요" --> I["세척 또는 젖은 무균 면봉으로 제거<br/>느슨한 표면 이물만<br/>박힌 이물은 의뢰"]
+    G -- "아니요" --> I["세척 또는 <br/>젖은 무균 면봉으로 제거<br/>느슨한 표면 이물만<br/>박힌 이물은 의뢰"]
     I --> W["이물 완전 제거?"]
     W -- "아니요" --> H
     W -- "예" --> Y["제거 후 시력 재측정<br/>·형광 염색·Seidel 재확인"]
-    Y -- "Seidel 양성·개방성 안구 손상 의심" --> E
-    Y -- "급격하고 심한 시력 저하" --> V
-    Y -- "그 외 설명되지 않는 시력 저하 지속" --> H
-    Y -- "위 위험 소견 없음" --> S["잔류 녹 고리?"]
-    S -- "예" --> U["중심부·시력 저하·악화 시 당일<br/>그 외 24~48시간 내<br/>안과 평가"]
-    S -- "아니요" --> J["각막·결막 손상<br/>또는 감염 소견?"]
-    U --> J
-    J -- "없음" --> K["처방 불필요<br/>증상 경과 확인"]
-    J -- "있음" --> Z["이물 제거 후 처치·추적<br/>(알고리듬 2)"]
-
+    Y -- "Seidel 양성·<br/>개방성 안구 손상 의심" --> E2["<u>개방성 안구 손상 의심</u><br/>eye shield 적용<br/>압박·제거 금지·즉시 의뢰"]
+    Y -- "급격하고 심한 <br/>시력 저하" --> V1["즉각 조치<br/>응급 안과 평가"]
+    Y -- "그 외 설명되지 않는 <br/>시력 저하 지속" --> H
+    Y -- "위 위험 소견 <br/>없음" --> Z["제거 후 처치·추적<br/>(알고리듬 2)"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
     classDef emergency fill:#f8d7da,stroke:#dc3545
@@ -112,20 +106,27 @@ flowchart TD
     classDef care fill:#e3f2ff,stroke:#2196f3
     classDef plain fill:#ECECFF,stroke:#9370DB
     class A start
-    class B,D,T,F1,G,W,S,J decision
-    class C,E,V emergency
-    class H,U caution
-    class I care
-    class F,F2,Y,K,Z plain
+    class B,D,T,F1,G,W decision
+    class C,E,E1,E2,V,V1 emergency
+    class H caution
+    class I,Z care
+    class F2 plain
+    classDef lab fill:#e8f8e8,stroke:#4caf50
+    class F,Y lab
 ```
 
-_※ 어느 단계에서든 Seidel 양성·개방성 안구 손상 의심이 확인되면 조작을 중단하고 즉시 의뢰함. 전방축농·급격하고 심한 시력 저하가 새로 나타나면 즉각 조치함._
+> _어느 단계에서든 Seidel 양성·개방성 안구 손상 의심이 확인되면 조작을 중단하고 즉시 의뢰함. 전방축농·급격하고 심한 시력 저하가 새로 나타나면 즉각 조치함._
 
-<p align="center"><strong><mark style="background-color:red;">알고리듬 1. 진단 및 이물 제거</mark></strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AAO EyeWiki - Removal of Corneal Foreign Bodies; MSD Manual Professional - How To Remove a Foreign Body From the Eye)</mark></em></p>
+<p align="center"><mark style="background-color:red;"><strong>알고리듬 1. 진단 및 이물 제거</strong></mark><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AAO EyeWiki - Removal of Corneal Foreign Bodies;</mark></em> <br><em><mark style="color:$info;">MSD Manual Professional - How To Remove a Foreign Body From the Eye)</mark></em></p>
 
 ```mermaid
 flowchart TD
-    A2["이물 제거 후<br/>각막·결막 손상 또는<br/>감염 소견 있음"] --> X["침윤·궤양·악화 등<br/>감염 의심?"]
+    A2["이물 완전 제거<br/>제거 후 위험 소견 없음"] --> S["잔류 녹 고리?"]
+    S -- "예" --> U["중심부·시력 저하·악화 시 <br/>당일, 그 외 24~48시간 내<br/>안과 평가"]
+    S -- "아니요" --> J["각막·결막 손상<br/>또는 감염 소견?"]
+    U --> J
+    J -- "있음" --> X["침윤·궤양·악화 등<br/>감염 의심?"]
+    J -- "없음" --> K["처방 불필요<br/>증상 경과 확인"]
     X -- "예" --> H1["당일 안과 평가"]
     X -- "아니요" --> L["콘택트렌즈 관련 손상?"]
     L -- "예" --> M["항녹농균 점안액<br/>levofloxacin·ofloxacin<br/>또는 tobramycin"]
@@ -134,11 +135,10 @@ flowchart TD
     N --> O
     O --> P["재진 소견?"]
     P -- "전방축농·천공 의심<br/>·급격하고 심한 시력 저하" --> V2["즉각 조치<br/>응급 안과 평가"]
-    P -- "결손 감소·증상 호전" --> R["치유될 때까지<br/>치료·추적 지속"]
+    P -- "결손 감소·<br/>증상 호전" --> R["치유될 때까지<br/>치료·추적 지속"]
     R --> O
-    P -- "상피 치유·증상 소실" --> Q["잔류 이물·녹 없으면<br/>치료 종료"]
+    P -- "상피 치유·<br/>증상 소실" --> Q["잔류 이물·녹 없으면<br/>치료 종료"]
     P -- "결손 확대·침윤·악화<br/>또는 호전 없음" --> H1
-
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
     classDef emergency fill:#f8d7da,stroke:#dc3545
@@ -146,16 +146,18 @@ flowchart TD
     classDef care fill:#e3f2ff,stroke:#2196f3
     classDef plain fill:#ECECFF,stroke:#9370DB
     class A2 start
-    class X,L,P decision
+    class S,J,X,L,P decision
     class V2 emergency
-    class H1 caution
+    class U,H1 caution
     class M,N,R care
-    class O,Q plain
+    class O plain
+    classDef blue fill:#d0e8ff,stroke:#1a6abf
+    class K,Q blue
 ```
 
-<mark style="background-color:red;">¹⁾_재진 생략은 작은 비중심부 결손(≤4 ㎜), 이물 완전 제거, 잔류 녹·감염 소견 없음, 정상 시력, 증상 호전을 모두 충족하는 경우에 한함. 콘택트렌즈 관련 손상과 유기물 등 감염 고위험 손상은 제외._</mark>
+> <mark style="background-color:red;">¹⁾</mark>_<mark style="background-color:red;">재진 생략은 작은 비중심부 결손(≤4 ㎜), 이물 완전 제거, 잔류 녹·감염 소견 없음, 정상 시력, 증상 호전을 모두 충족하는 경우에 한함. 콘택트렌즈 관련 손상과 유기물 등 감염 고위험 손상은 제외.</mark>_
 
-<p align="center"><strong><mark style="background-color:red;">알고리듬 2. 이물 제거 후 처치·추적</mark></strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : <mark style="background-color:red;">Am Fam Physician 2013;</mark> AAO EyeWiki - Removal of Corneal Foreign Bodies)</mark></em></p>
+<p align="center"><mark style="background-color:red;"><strong>알고리듬 2. 이물 제거 후 처치·추적</strong></mark><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 :</mark> <mark style="background-color:red;">Am Fam Physician 2013;</mark></em> <br><em><mark style="color:$info;">AAO EyeWiki - Removal of Corneal Foreign Bodies)</mark></em></p>
 
 ***
 
@@ -163,7 +165,7 @@ flowchart TD
 
 ### <mark style="color:orange;">Quick Decision Tips</mark>
 
-<table><thead><tr><th width="273">핵심 질문</th><th>YES →</th></tr></thead><tbody><tr><td>빠른 속도의 파편이 튀었는가?</td><td>즉시 의뢰 (안구 관통 평가 목적; Seidel test 음성이어도 관통은 배제되지 않음)</td></tr><tr><td>화학물질이 눈에 들어갔는가?</td><td>즉시 다량 세척하며 응급 안과 평가로 연결; pH 정상화 및 재확인으로 세척 종료 판단</td></tr><tr><td>이물 제거 후에도 이물감이 남는가?</td><td>반드시 위눈꺼풀을 뒤집어 확인 (개방성 안구 손상이 배제된 경우; missed FB의 흔한 원인); 호전 없으면 의뢰</td></tr><tr><td>콘택트렌즈 착용자인가?</td><td>상피 결손이 있으면 항녹농균 점안액(quinolone 또는 tobramycin); 렌즈 착용 중단; 각막 침윤 여부 확인</td></tr><tr><td>이물이 철 성분인가?</td><td>rust ring 잔존 여부 확인; 남아 있으면 24~48시간 내 안과 평가 (중심부·시력 저하·통증 악화·침윤 시 당일 안과 평가)</td></tr></tbody></table>
+<table><thead><tr><th width="273">핵심 질문</th><th>YES →</th></tr></thead><tbody><tr><td>빠른 속도의 파편이 튀었는가?</td><td><strong>즉시 의뢰</strong> (안구 관통 평가 목적; Seidel test 음성이어도 관통은 배제되지 않음)</td></tr><tr><td>화학물질이 눈에 들어갔는가?</td><td>즉시 다량 세척하며 <strong>응급 안과 평가</strong>로 연결; pH 정상화 및 재확인으로 세척 종료 판단</td></tr><tr><td>이물 제거 후에도 이물감이 남는가?</td><td>반드시 <strong>위눈꺼풀을 뒤집어</strong> 확인 (개방성 안구 손상이 배제된 경우; missed FB의 흔한 원인); 호전 없으면 의뢰</td></tr><tr><td>콘택트렌즈 착용자인가?</td><td><strong>상피 결손</strong>이 있으면 항녹농균 점안액(quinolone 또는 tobramycin); 렌즈 착용 중단; 각막 침윤 여부 확인</td></tr><tr><td>이물이 철 성분인가?</td><td><strong>rust ring 잔존</strong> 여부 확인; 남아 있으면 24~48시간 내 안과 평가 (중심부·시력 저하·통증 악화·침윤 시 당일 안과 평가)</td></tr></tbody></table>
 
 ### <mark style="color:orange;">화학물질 노출 시 처치</mark>
 
@@ -218,8 +220,8 @@ flowchart TD
 * 스테로이드 함유 점안제·안연고(항생제-스테로이드 복합제 포함)는 사용하지 않음 - 상피 치유 지연, 진균·HSV 각막염 악화 위험
 * 콘택트렌즈 착용자의 상피 결손 : _P. aeruginosa_ 위험을 고려하여 항녹농균 범위의 점안액 우선 선택
   * levofloxacin 0.5% tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오큐레보</mark>](https://health.kr/searchDrug/result_drug.asp?drug_cd=33yc4srelnsu1)<mark style="color:blue;">]</mark>, ofloxacin 0.3% tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">푸가신</mark>](https://health.kr/drug/A11A0030A0412)<mark style="color:blue;">]</mark>
-  * moxifloxacin은 녹농균에 대한 감수성이 균주·지역별로 다르므로<mark style="background-color:red;"> <mark style="color:$info;">\[Cornea 2026]</mark></mark>, 콘택트렌즈 관련 손상의 경험적 예방 처방례에서는 위 약제를 우선 예시함; 어떤 약제도 녹농균 효과를 일률적으로 보장하지 않음
-  * 또는 tobramycin 0.3% 점안액 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">토브라</mark>](https://www.health.kr/drug/A11A0430A0270)<mark style="color:blue;">]</mark>; 연고 제형이 필요하면 ofloxacin 0.3% 안연고 <mark style="background-color:red;"><mark style="color:blue;">\[</mark>[<mark style="color:blue;">퀴노비드안연고</mark>](https://www.health.kr/drug/A11A3780A0257)<mark style="color:blue;">]</mark></mark> 등
+  * moxifloxacin은 녹농균에 대한 감수성이 균주·지역별로 다르므로 <mark style="color:$info;">\[Cornea 2026]</mark>, 콘택트렌즈 관련 손상의 경험적 예방 처방례에서는 위 약제를 우선 예시함; 어떤 약제도 녹농균 효과를 일률적으로 보장하지 않음
+  * 또는 tobramycin 0.3% 점안액 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">토브라</mark>](https://www.health.kr/drug/A11A0430A0270)<mark style="color:blue;">]</mark>; 연고 제형이 필요하면 ofloxacin 0.3% 안연고 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">퀴노비드안연고</mark>](https://www.health.kr/drug/A11A3780A0257)<mark style="color:blue;">]</mark> 등
   * 눈 패치 금지, 렌즈 착용 중단
   * 상피 치유가 확인될 때까지 매일 추적
 * 예방적 항생제는 상피 치유와 증상 경과를 확인하여 필요한 최단 기간 사용함
@@ -285,9 +287,9 @@ _※ 2024년 ACEP는 엄격하게 선별한 성인 단순 각막 찰과상(simpl
 > 타이레놀 500 ㎎/T  1T tid prn  (통증 시)
 > ```
 >
-> 약제 정보: <mark style="background-color:red;">[<mark style="color:blue;">퀴노비드안연고 0.3%</mark>](https://www.health.kr/drug/A11A3780A0257) · [<mark style="color:blue;">오큐라신안연고 0.3%</mark>](https://www.health.kr/drug/2019102100038) · [<mark style="color:blue;">타이레놀 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)</mark>
+> 약제 정보: [<mark style="color:blue;">퀴노비드안연고 0.3%</mark>](https://www.health.kr/drug/A11A3780A0257) <mark style="background-color:red;">·</mark> [<mark style="color:blue;">오큐라신안연고 0.3%</mark>](https://www.health.kr/drug/2019102100038) <mark style="background-color:red;">·</mark> [<mark style="color:blue;">타이레놀 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
-> _✽<mark style="background-color:red;">타이레놀 : 소화성궤양·심한 간/신장애·aspirin 천식 병력·TCA 복용 등 금기 확인</mark> (☞ [통증](../220_/001_-pain.md)); 다른 acetaminophen 함유 제품과 중복 복용하지 않음._
+> _✽<mark style="background-color:red;">타이레놀 : 소화성궤양·심한 간/신장애·aspirin 천식 병력·TCA 복용 등 금기 확인</mark> (☞_ [_통증_](../220_/001_-pain.md)_); 다른 acetaminophen 함유 제품과 중복 복용하지 않음._
 >
 > _✽이 처방례는 감염 소견이 없는 이물 제거 후 상피 결손에 적용함. 감염성 각막염 의심 시 당일 의뢰; 전방축농·천공 의심 또는 급격하고 심한 시력 저하 시 즉각 조치. 스테로이드 비함유 항생제 안연고 또는 점안액을 감염 위험에 따라 수일간 사용하며, 재진 시 상피 치유와 증상 경과에 따라 중단·변경함. 안연고의 윤활 효과와 각막 상피 독성을 함께 고려함. 오큐라신은 각막 상피 독성 가능성을 고려하여 대안으로 사용. 이물 완전 제거 후 각막·결막 손상과 감염 소견이 없으면 항생제 불필요. 통증은 경구 진통제를 우선하고, 통증이 지속되면 재평가함. 브로낙은 해당 적응증의 직접 근거가 제한되고 각막 치유 지연 위험이 있어 일반 처방례에서 제외하며, 필요한 경우 안과에서 개별 판단함. 스테로이드 복합 안연고와 마취 안약은 처방하지 않음_
 
@@ -299,9 +301,9 @@ _※ 2024년 ACEP는 엄격하게 선별한 성인 단순 각막 찰과상(simpl
 > 타이레놀 500 ㎎/T  1T tid prn  (통증 시)
 > ```
 >
-> 약제 정보: <mark style="background-color:red;">[<mark style="color:blue;">오큐레보점안액 0.5%</mark>](https://health.kr/searchDrug/result_drug.asp?drug_cd=33yc4srelnsu1) · [<mark style="color:blue;">푸가신점안액 0.3%</mark>](https://health.kr/drug/A11A0030A0412) · [<mark style="color:blue;">타이레놀 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)</mark>
+> 약제 정보: [<mark style="color:blue;">오큐레보점안액 0.5%</mark>](https://health.kr/searchDrug/result_drug.asp?drug_cd=33yc4srelnsu1) <mark style="background-color:red;">·</mark> [<mark style="color:blue;">푸가신점안액 0.3%</mark>](https://health.kr/drug/A11A0030A0412) <mark style="background-color:red;">·</mark> [<mark style="color:blue;">타이레놀 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
-> _✽<mark style="background-color:red;">타이레놀 : 소화성궤양·심한 간/신장애·aspirin 천식 병력·TCA 복용 등 금기 확인</mark> (☞ [통증](../220_/001_-pain.md)); 다른 acetaminophen 함유 제품과 중복 복용하지 않음._
+> _✽<mark style="background-color:red;">타이레놀 : 소화성궤양·심한 간/신장애·aspirin 천식 병력·TCA 복용 등 금기 확인</mark> (☞_ [_통증_](../220_/001_-pain.md)_); 다른 acetaminophen 함유 제품과 중복 복용하지 않음._
 >
 > _✽이 처방례는 감염 소견이 없는 이물 제거 후 상피 결손에 적용함. 감염성 각막염 의심 시 당일 의뢰; 전방축농·천공 의심 또는 급격하고 심한 시력 저하 시 즉각 조치. 콘택트렌즈 착용자는 P. aeruginosa 각막 궤양 위험이 높으므로 항녹농균 범위의 점안액 우선 선택(대안 : 토브라점안액). 눈 패치 금지, 렌즈 착용 중단, 상피 치유 확인까지 매일 추적. 각막 침윤 여부를 반드시 확인. quinolone은 필요 최단 기간 사용_
 
