@@ -4,14 +4,14 @@
 
 * **한포진(dyshidrotic eczema, vesicular hand/foot eczema)**은 손가락 측면, 손바닥 및 발바닥에 깊은 소수포가 반복적으로 발생하는 습진성 피부질환임.
 * 다른 이름 : pompholyx, cheiropompholyx(수부형), podopompholyx(족부형), acute/recurrent vesicular hand eczema
-  * ✽용어와 정의에 대해 국제적으로 통일된 기준은 없으며(DermNet, 2023), 만성 수부습진(chronic hand eczema, CHE)의 vesicular phenotype으로 분류되기도 함.
-* 정의 (Weisshaar, *Am J Clin Dermatol* 2024) : CHE는 수부습진이 **3개월을 초과하여 지속**되거나 **1년 내 2회 이상 재발**하는 경우로 정의함.
+  * ✽용어와 정의에 대해 국제적으로 통일된 기준은 없으며, 만성 손습진(chronic hand eczema, CHE)의 vesicular phenotype으로 분류되기도 함. <mark style="color:$info;">\[DermNet]</mark>
+* 정의 : CHE는 손습진이 **3개월을 초과하여 지속**되거나 **1년 내 2회 이상 재발**하는 경우로 정의함. <mark style="color:$info;">\[Am J Clin Dermatol 2024]</mark>
   * [앤줍고](https://www.health.kr/drug/2025090900005) 허가자료의 임상시험 설명은 지속기간을 **3개월 이상**으로 기술함. 약제 적용 시 허가자료의 기준을 참고하며, 문헌의 기간 경계 차이 때문에 필요한 평가·치료를 늦추지 않음.
-* 한포진은 **급성·재발성 수포성 수부습진**으로 나타날 수 있으며, 이러한 경과가 반복되거나 지속되어 CHE의 정의를 충족하면 **CHE의 vesicular phenotype**으로 분류할 수 있음. 즉, 모든 한포진이 곧 CHE를 의미하는 것은 아님.
+* 한포진은 **급성·재발성 수포성 손습진**으로 나타날 수 있으며, 이러한 경과가 반복되거나 지속되어 CHE의 정의를 충족하면 **CHE의 vesicular phenotype**으로 분류할 수 있음. 즉, 모든 한포진이 곧 CHE를 의미하는 것은 아님.
 * 과거 땀샘 이상과 관련된 것으로 생각하여 *dyshidrosis*라 명명되었으나, **현재는 땀샘 자체의 질환으로 보지 않음.**
-* 유병률 : 수부습진의 성인 1년 유병률은 약 10%(Weisshaar, 2024)이나, **한포진 자체의 정확한 유병률은 알려져 있지 않음.** DermNet(2023)의 약 20%는 수부피부염으로 첩포검사 클리닉에서 평가받은 환자 중 한포진의 비율이며, 일반 인구의 유병률을 의미하지 않음.
+* 유병률 : 손습진의 성인 1년 유병률은 약 10%<mark style="color:$info;">\[Am J Clin Dermatol 2024]</mark>이나, **한포진 자체의 정확한 유병률은 알려져 있지 않음.** DermNet의 약 20%는 손 피부염으로 첩포검사 클리닉에서 평가받은 환자 중 한포진의 비율이며, 일반 인구의 유병률을 의미하지 않음.
 * 개별 episode는 보통 2\~3주에 걸쳐 호전될 수 있으나 재발이 흔하며, 삶의 질에 미치는 부정적 영향이 크다고 보고됨.
-* 합병증 : 긁거나 피부장벽이 손상되면 이차 세균감염이 합병될 수 있으며, 반복되는 경과는 만성 수부습진·태선화로 이행할 수 있음.
+* 합병증 : 긁거나 피부장벽이 손상되면 이차 세균감염이 합병될 수 있으며, 반복되는 경과는 만성 손습진·태선화로 이행할 수 있음.
 
 #### <mark style="color:$primary;">Keratolysis exfoliativa와의 구분</mark>
 
@@ -21,7 +21,7 @@
 ## <mark style="color:green;">원인</mark>
 
 * 정확한 원인은 불명이며, 땀샘 또는 땀관 폐쇄가 직접적인 원인으로 입증되지는 않았음.
-* 수포성 형태만으로 원인을 확정할 수 없으며, 아토피성·자극성·알레르기성 요인이 함께 작용할 수 있음. 접촉피부염이 확인되어도 수포성 수부습진과 배타적인 진단은 아님.
+* 수포성 형태만으로 원인을 확정할 수 없으며, 아토피성·자극성·알레르기성 요인이 함께 작용할 수 있음. 접촉피부염이 확인되어도 수포성 손습진과 배타적인 진단은 아님.
 
 ### <mark style="color:orange;">위험 인자 및 연관 요인</mark>
 
@@ -62,7 +62,7 @@
 * 적절한 국소치료·피부보호에도 2\~4주 내 호전 불충분 또는 잦은 재발  `치료 반응 불충분·진단 재평가`
 * 직업·장갑·외용제 등 노출과 관련된 반복성 병변  `직업성·접촉알레르기 의심`
 * 고령자에서 반복되는 긴장성 대수포 또는 진단이 불확실한 국한성·비전형적 병변  `수포성 유천포창 등 감별`
-* 중등도\~중증 CHE 또는 반복적인 경구 스테로이드가 필요한 경과  `장기 치료전략 재평가`
+* 중등증\~중증 CHE 또는 반복적인 경구 스테로이드가 필요한 경과  `장기 치료전략 재평가`
 
 {% hint style="warning" %}
 패혈증·괴사성 감염 의심 시 즉시 응급 평가·치료를 시행함. 헤르페스성 습진 의심 시 전신 항바이러스 치료를 지체하지 않고 당일 피부과 평가를 연결하며, 눈 주위 병변·안통·시력저하가 있으면 당일 안과 평가를 병행함. **국한된 herpetic whitlow는 절개·배액하지 않으며**, 병력·발병 시점·면역상태에 따라 항바이러스 치료를 검토함. 기능장애가 크거나 악화되면 예정된 외래 재평가 시점까지 기다리지 않음.
@@ -73,7 +73,7 @@
 ## <mark style="color:green;">진단</mark>
 
 * 대부분 임상적으로 진단하되, 다른 수포성·감염성·접촉성 피부질환을 배제함.
-* 병력·진찰 : 직업·취미의 물 작업/자극물·장갑·금속 노출, 사용 중인 외용제, 아토피 병력, 재발 양상과 일상생활·수면·업무 장애를 평가하고 양손·양발 및 다른 부위도 확인함. CHE는 필요시 PGA/IGA-CHE·HECSI 등으로 중증도를 기록함. 가려움·통증 NRS(0~10), 수면·손 기능·업무 영향도 함께 기록하고 같은 지표로 추적함. 병변의 넓이만으로 중증도를 판단하지 않음. <mark style="color:$info;">\[Am J Clin Dermatol 2026]</mark>
+* 병력·진찰 : 직업·취미의 물 작업/자극물·장갑·금속 노출, 사용 중인 외용제, 아토피 병력, 재발 양상과 일상생활·수면·업무 장애를 평가하고 양손·양발 및 다른 부위도 확인함. CHE는 필요시 PGA/IGA-CHE·HECSI 등으로 중증도를 기록함. 가려움·통증 NRS(0\~10), 수면·손 기능·업무 영향도 함께 기록하고 같은 지표로 추적함. 병변의 넓이만으로 중증도를 판단하지 않음. <mark style="color:$info;">\[Am J Clin Dermatol 2026]</mark>
 * **KOH 직접검사/진균검사** : 편측성 병변, 발백선 동반, 항염증 치료에 반응하지 않는 경우 등에서 시행. 음성이어도 진균감염 의심이 높으면 재검·배양 등을 고려함
   * 발백선 관련 dermatophytid에서는 손 수포의 진균검사가 음성일 수 있으므로 원발 감염 부위인 발도 검사함
 * **Patch test(첩포검사)** : 3개월 이상 지속, 적절한 치료에도 반응이 불충분, 또는 allergic contact dermatitis가 의심되는 경우 고려. 초기부터 노출력·분포상 알레르기성이 의심되면 3개월을 기다리지 않음. 기본 항원 외에 직업·장갑·개인 사용제품 관련 항원을 포함하며, 양성 반응의 실제 노출 관련성을 확인함. 음성 결과도 접촉알레르기를 완전히 배제하지 못하며, 표준 항원 패널에 없는 직업성 항원·외용제 성분을 검토함. 첩포검사 대기만을 이유로 적절한 피부보호·항염증 치료 시작을 미루지 않음. 판독 시점과 면역조절 약물의 영향은 [접촉피부염](161_-contact-dermatitis.md)의 첩포검사 항목을 참고함
@@ -110,13 +110,11 @@ flowchart TD
     classDef question fill:#fff9c4,stroke:#ffe082
     class B,C,E,G,I question
     style A fill:#eeeeee,stroke:#888888,stroke-width:2px
-    style R fill:#f96,stroke:#e65100,stroke-width:2px
-    style L fill:#f3e5f5,stroke:#4a148c,stroke-width:2px
+    style R fill:#f8d7da,stroke:#dc3545
+    style L fill:#e3f2ff,stroke:#2196f3
 ```
 
-<p align="center"><strong>한포진 진단 및 치료 알고리듬</strong></p>
-
-<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Weisshaar E. Am J Clin Dermatol 2024; DermNet. Dyshidrotic eczema 2023; Kim HJ, et al. Ann Dermatol 2021)</mark></em></p>
+<p align="center"><strong>한포진 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Weisshaar E. Am J Clin Dermatol 2024; DermNet. Dyshidrotic eczema 2023; Kim HJ, et al. Ann Dermatol 2021)</mark></em></p>
 
 ***
 
@@ -125,13 +123,13 @@ flowchart TD
 {% hint style="info" %}
 **단계별 치료 전략 (Step-wise Approach)**
 
-유발·악화 인자 회피와 보습이 모든 단계의 기본임. 급성기에는 병변 부위·중증도에 맞는 국소 스테로이드를 단기간 사용하며, 손·발바닥의 두꺼운 피부에는 potent\~very potent 제제가 필요할 수 있음. 국소치료에 불응하는 **성인 중등도\~중증 CHE**는 delgocitinib, **성인 중증 CHE**는 alitretinoin 등을 검토함. **발바닥에만 생긴 한포진은 두 약제의 CHE 허가 적응증에 포함되지 않음.**
+유발·악화 인자 회피와 보습이 모든 단계의 기본임. 급성기에는 병변 부위·중증도에 맞는 국소 스테로이드를 단기간 사용하며, 손·발바닥의 두꺼운 피부에는 고·초고역가 제제가 필요할 수 있음. 국소치료에 불응하는 **성인 중등증\~중증 CHE**는 delgocitinib, **성인 중증 CHE**는 alitretinoin 등을 검토함. **발바닥에만 생긴 한포진은 두 약제의 CHE 허가 적응증에 포함되지 않음.**
 {% endhint %}
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark>
 
 * 유발·악화 인자 회피 : 물 작업, 세정제·용제, 확인된 allergen/irritant, 과도한 발한 등
-* [보습제](158_-atopic-dermatitis.md) : glycerine, petrolatum <mark style="color:blue;">\[바셀린]</mark> 등 fragrance-free emollient를 충분히 자주 사용
+* [보습제](158_-atopic-dermatitis.md#non-drug-treatment) : glycerine, petrolatum <mark style="color:blue;">\[바셀린]</mark> 등 fragrance-free emollient를 충분히 자주 사용
 * 물 작업 시 작업에 적합한 보호장갑을 사용하되 장시간 밀폐는 피하고, 필요하면 면장갑을 안쪽에 착용함. 젖은 장갑은 교체하며, 장갑 자체의 고무 첨가제 등에 알레르기가 있으면 해당 항원을 피하는 제품을 선택함
 * 물 작업 시 반지나 팔찌 등을 제거하고, 물 접촉 후 피부를 잘 건조시킨 뒤 보습제를 도포함.
 * 마찰과 잦은 세척을 줄이고, 직업성 노출이 의심되면 작업 환경과 보호구 사용법을 재평가함.
@@ -145,16 +143,16 @@ flowchart TD
 * 짧은 냉습포 : 진물이 많거나 수포가 활발할 때 사용하고, 마른 병변에 반복적인 장시간 침수는 피함
   * 진물이 많은 병변 : **0.9% 생리식염수 냉습포** 10\~15분/회, qd\~bid를 수일간 우선 고려함. 필요시 1:10,000(0.01%) KMnO4 또는 Burow solution을 단기간 사용할 수 있으나, 제품·조제 가능 여부와 희석법을 확인함. **KMnO4 원액·결정을 직접 사용하지 않으며, 불완전한 희석은 화학화상을, 삼킴은 중독을 유발할 수 있음.** 가정에서 임의 조제하지 않도록 지도함
   * 장력이 심하고 통증을 유발하는 **대수포(tense bulla)**는 수포 지붕을 제거하지 않은 채 진균·HSV 감염 등을 배제한 뒤 의료진이 무균적으로 천자·배액하여 증상 완화를 고려할 수 있음. **Herpetic whitlow가 의심되면 절개·배액하지 않음.**
-* [국소 스테로이드](../231_/211_-topical-corticosteroids.md) : 부위·염증 정도에 맞는 역가를 선택함. 손바닥·발바닥의 두껍고 심한 병변은 **고역가\~초고역가 제제**가 필요할 수 있으며, 단기간 qd\~bid 사용 후 호전되면 중단하거나 더 낮은 역가·간헐요법으로 조정함. 모든 경증 한포진에 초고역가 제제를 일률적으로 사용하지 않음
-  * fluocinonide 0.05% 크림 <mark style="color:blue;">\[[나이드크림](https://www.health.kr/drug/A11AGGGGA4737)]</mark>는 고역가, clobetasol propionate 0.05% 연고 <mark style="color:blue;">\[[베타베이트연고](https://www.health.kr/drug/A11A1590A0045)]</mark>는 초고역가(Class I)로 구분함
+* [국소 스테로이드](../231_/211_-topical-corticosteroids.md) : 부위·염증 정도에 맞는 역가를 선택함. 손바닥·발바닥의 두껍고 심한 병변은 **고·초고역가 제제**가 필요할 수 있으며, 단기간 qd\~bid 사용 후 호전되면 중단하거나 더 낮은 역가·간헐요법으로 조정함. 모든 경증 한포진에 초고역가 제제를 일률적으로 사용하지 않음
+  * fluocinonide 0.05% 크림 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">나이드크림</mark>](https://www.health.kr/drug/A11AGGGGA4737)<mark style="color:blue;">]</mark>는 고역가, clobetasol propionate 0.05% 연고 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">베타베이트연고</mark>](https://www.health.kr/drug/A11A1590A0045)<mark style="color:blue;">]</mark>는 초고역가(Class I)로 구분함
   * 베타베이트연고는 **2주 이상 연속 치료 및 주 50 g 이상 사용을 피하며, 치료면적은 BSA 20% 이내로 제한함. 24개월 미만은 금기이며, 24개월 이상\~18세 미만도 사용이 권장되지 않음**. 통상 1\~2주 이내 재평가하며, 4\~8주간 같은 초고역가 제제를 계속 바르는 방식으로 치료하지 않음. 이 수치를 모든 국소 스테로이드·제형의 공통 제한으로 일반화하지 않음. <mark style="color:$info;">\[베타베이트연고 허가사항]</mark>
   * 손등·손가락의 얇은 피부와 소아는 역가·기간을 더 신중히 선택함. 진균·HSV 감염이 의심되면 스테로이드 단독치료를 피함
 * [국소 calcineurin 억제제](../231_/211_-topical-corticosteroids.md#calcineurin-inhibitor) : steroid-sparing therapy가 필요한 경우 고려
-  * tacrolimus 0.1% bid <mark style="color:blue;">\[[프로토픽](https://www.health.kr/drug/A11AJJJJJ0725)]</mark>; pimecrolimus <mark style="color:blue;">\[[엘리델](https://www.health.kr/drug/2018040900040)]</mark>
+  * tacrolimus 0.1% bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">프로토픽</mark>](https://www.health.kr/drug/A11AJJJJJ0725)<mark style="color:blue;">]</mark>; pimecrolimus <mark style="color:blue;">\[</mark>[<mark style="color:blue;">엘리델</mark>](https://www.health.kr/drug/2018040900040)<mark style="color:blue;">]</mark>
   * Tacrolimus·pimecrolimus는 아토피피부염 허가 약제이며, **한포진 자체에 대한 사용은 허가 외**임. Tacrolimus 0.1%는 만 16세 이상에서 사용하며, 두꺼운 손·발바닥에서는 효과가 제한될 수 있음. 초기 작열감·자극감에 주의하고 감염 부위에는 사용하지 않음
 * TCI와 보습제의 병용은 성분별로 구분함. Tacrolimus와 같은 부위 보습제는 적어도 2시간 간격을 두는 EMA 제품 지침을 참고하고, pimecrolimus는 도포 후 보습제 사용이 가능함(☞ [국소 칼시뉴린 억제제](../231_/211_-topical-corticosteroids.md#calcineurin-inhibitor)).
 * [항히스타민제](../231_/212_-antihistamines.md) : 한포진 자체의 항염증 치료가 아니라 **심한 가려움, 특히 야간 가려움·수면장애의 보조적 증상조절** 목적으로 단기간 고려
-  * hydroxyzine <mark style="color:blue;">\[[아디팜](https://www.health.kr/drug/A11AFFFFF0070)]</mark>, chlorpheniramine <mark style="color:blue;">\[[페니라민](https://www.health.kr/drug/A11A0450A0085)]</mark> 등; 졸음·항콜린성 이상반응에 주의하며 고령자에서는 가급적 피함
+  * hydroxyzine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아디팜</mark>](https://www.health.kr/drug/A11AFFFFF0070)<mark style="color:blue;">]</mark>, chlorpheniramine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">페니라민</mark>](https://www.health.kr/drug/A11A0450A0085)<mark style="color:blue;">]</mark> 등; 졸음·항콜린성 이상반응에 주의하며 고령자에서는 가급적 피함
   * Hydroxyzine은 QT 연장·torsades de pointes 위험이 있으므로 QT 연장, 유의한 서맥·저칼륨혈증, QT 연장 약물 병용 등에서는 사용하지 않음. 항히스타민제의 습진성 가려움 개선 근거는 제한적이며 일률적으로 처방하지 않음
 
 #### <mark style="color:$primary;">급성 중증</mark>
@@ -170,50 +168,31 @@ flowchart TD
 
 * 보습제와 피부 보호를 기본으로 하며 고역가 국소 스테로이드를 단기간 사용한 뒤 필요시 **간헐적 maintenance therapy**를 고려함.
 * 과각화가 동반된 경우 각질용해제(예: urea 5\~10%, salicylic acid)를 선택적으로 병용할 수 있으나 균열·미란이 심하면 자극에 주의함.
-* **이차 세균감염의 범위·중증도와 전신 증상에 따라** 항생제 필요성을 판단함(S. aureus, S. pyogenes 등). 진물·딱지만으로 일률적으로 항생제를 쓰지 않으며, cellulitis·전신 증상에는 전신 항생제와 감염 평가가 필요함 (☞ 세균성 피부감염 관련 챕터)
-* **tinea manuum/pedis 등 진균감염이 확인된 경우** 항진균제로 치료함. Dermatophytid는 원발 백선 치료와 함께 손의 습진성 반응을 국소 항염증제로 조절하며, 진균이 없는 손 수포 자체에 항진균제를 바르지는 않음 (☞ 피부진균증 관련 챕터)
+* **이차 세균감염의 범위·중증도와 전신 증상에 따라** 항생제 필요성을 판단함(S. aureus, S. pyogenes 등). 진물·딱지만으로 일률적으로 항생제를 쓰지 않으며, cellulitis·전신 증상에는 전신 항생제와 감염 평가가 필요함 (☞ [피부 및 연조직 감염](165_-skin-soft-tissue-infection.md))
+* **tinea manuum/pedis 등 진균감염이 확인된 경우** 항진균제로 치료함. Dermatophytid는 원발 백선 치료와 함께 손의 습진성 반응을 국소 항염증제로 조절하며, 진균이 없는 손 수포 자체에 항진균제를 바르지는 않음 (☞ [피부 백선증](172_-dermatophytosis-tinea.md))
 * 다한증이 중요한 악화 요인인 경우 피부과에서 iontophoresis 또는 botulinum toxin type A를 선택적으로 고려할 수 있음.
 
-#### <mark style="color:$primary;">국소치료 불응 중등도\~중증 만성 수부습진</mark>
+#### <mark style="color:$primary;">국소치료 불응 중등증\~중증 만성 손습진</mark>
 
 {% hint style="info" %}
 **치료 옵션 업데이트 (2025\~2026)**
 
-바르는 pan-JAK 억제제 **delgocitinib**\[앤줍고]는 2025년 허가되어 2026년 출시됨. 국소 스테로이드에 반응이 불충분하거나 적절하지 않은 성인 중등도\~중증 만성 수부습진에서 고려할 수 있는 **국소 비스테로이드 치료 옵션**임.
+바르는 pan-JAK 억제제 **delgocitinib** <mark style="color:blue;">\[앤줍고]</mark>는 2025년 허가되어 2026년 출시됨. 국소 스테로이드에 반응이 불충분하거나 적절하지 않은 성인 중등증\~중증 만성 손습진에서 고려할 수 있는 **국소 비스테로이드 치료 옵션**임.
 {% endhint %}
 
-* **Delgocitinib 2%(20 ㎎/g) cream** <mark style="color:blue;">\[앤줍고]</mark> : 국소 스테로이드에 반응이 불충분하거나 적절하지 않은 성인 중등도\~중증 만성 수부습진에서 고려할 수 있는 비스테로이드 국소 pan-JAK 억제제(JAK1/2/3, TYK2 억제)
+* **Delgocitinib 2%(20 ㎎/g) cream** <mark style="color:blue;">\[앤줍고]</mark> : 국소 스테로이드에 반응이 불충분하거나 적절하지 않은 성인 중등증\~중증 만성 손습진에서 고려할 수 있는 비스테로이드 국소 pan-JAK 억제제
   * 용법 : **손·손목의 환부**에 약 12시간 간격으로 1일 2회 얇게 도포함. 깨끗해지거나 거의 깨끗해지면 중단하고, 재발 시 필요에 따라 재개함. **12주 치료에도 개선이 없으면 중단을 고려함**
-  * **허가 대상은 성인**이며 발바닥·다른 신체 부위 및 만 18세 미만으로 일반화하지 않음. 눈·입·점막 접촉을 피하고 같은 부위에 다른 치료용 외용제를 병용하는 것은 평가되지 않아 권장되지 않음. 도포 직전·직후 보습제 사용을 피함(허가사항: 도포 전후 2시간 이내 보습제 병용은 연구되지 않음)
-  * DELTA 1/2(Lancet 2024)에서 vehicle 대비 효과가 확인됨. DELTA FORCE 3상 직접 비교시험(성인 중증 CHE, 513명)에서 12주 HECSI의 보정 평균 감소는 delgocitinib 67.6점, alitretinoin 51.5점이었음(군 간 차이 −16.1점, 95% CI −23.3\~−8.9). 24주까지 보고된 이상반응 비율도 delgocitinib군에서 낮았으나, **한포진 단독·발바닥 병변의 비교 효과나 장기 안전성 우월성으로 확대 해석하지 않음**. Delgocitinib 실패가 alitretinoin·광선치료의 필수 선행조건은 아님. <mark style="color:$info;">\[Lancet 2025]</mark>
-  * 국소 도포 후 전신 노출이 미미하여 신·간장애에 따른 용량 조절은 권장되지 않으나, 간장애·신장애 환자 대상 단독 임상시험은 수행되지 않았음
-  * 이상반응 : 적용 부위 통증·따가움·가려움·홍반 등 적용 부위 반응이 보고됨(허가자료: 1.0%, 대부분 경증); 지속적인 자극·악화 시 재평가함
-  * 비흑색종 피부암이 국소 JAK 억제제 투여 환자에서 보고되어, 모든 환자에서 특히 피부암 위험인자가 있으면 도포 부위를 정기적으로 검진함; 새로운 결절·치유되지 않는 병변 등을 확인함
-  * 임신 중에는 가급적 사용을 피함. 수유 중에는 치료의 이익이 영아의 잠재적 위험을 상회할 때 사용하며, 도포한 손·손목이 유두·주변부 또는 영아 피부에 직접 닿지 않도록 함
-  * 기밀용기에서 동결을 피하여 실온(1\~30℃) 보관하며, **개봉 후 12개월 이내 사용**함. 도포를 누락하면 가능한 한 빠르게 도포한 뒤 정규 일정으로 복귀함. 눈·입·점막에 닿으면 물로 충분히 씻어 냄. <mark style="color:$info;">\[앤줍고 품목허가 보고서]</mark>
-  * 급여 관련: 2026-09-03 제9차 약제급여평가위원회에서 급여 적정성을 인정함. **심의 통과와 실제 급여 등재·시행은 별개**이며, **최종 급여 시행 고시는 미확인** 상태임(2026-10-30 확인 범위). 품목허가 보고서만으로 급여 시행 여부를 판단하지 않음. <mark style="color:$info;">\[HIRA 2026년 제9차 약제급여평가위원회 심의결과]</mark>
-* **Alitretinoin** <mark style="color:blue;">\[[알리톡](https://www.health.kr/drug/2013041600003)]</mark> : 최소 4주간의 강력한 국소 스테로이드 치료에도 반응하지 않는 **성인의 만성 중증 손 습진**에서 고려하는 경구 retinoid
-  * 초기 30 ㎎ qd로 시작; 이상반응으로 견디기 어려우면 [10 ㎎](https://www.health.kr/drug/2013041600004) qd로 감량
-  * 당뇨, 비만, 심혈관 위험요인, 이상지질혈증이 있는 환자는 **10 ㎎ qd로 시작**하여 내약성·효과에 따라 필요시 30 ㎎으로 증량; 투여 금기에 해당하는 지질 이상 여부는 별도 확인함
+  * **허가 대상은 성인의 손·손목**이며 발바닥 단독 한포진이나 만 18세 미만으로 일반화하지 않음. DELTA FORCE에서 확인된 alitretinoin 대비 우월성은 성인 중증 CHE의 결과로, 한포진 단독·발바닥 병변의 비교 효과로 확대 해석하지 않음 <mark style="color:$info;">\[Lancet 2025]</mark>
+  * 같은 부위 외용제·보습제 병용, 피부암 검진, 임신·수유, 보관, 급여 현황 등 세부 사항은 습진 챕터를 따름 (☞ [습진](159_-eczema.md#delgocitinib))
+* **Alitretinoin** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">알리톡</mark>](https://www.health.kr/drug/2013041600003)<mark style="color:blue;">]</mark> : 최소 4주간의 강력한 국소 스테로이드 치료에도 반응하지 않는 **성인의 만성 중증 손습진**에서 고려하는 경구 retinoid
+  * 30 ㎎ qd, 식사와 함께 또는 식사 직후 복용; 당뇨·비만·심혈관 위험요인·이상지질혈증이 있으면 [10 ㎎](https://www.health.kr/drug/2013041600004) qd로 시작함
   * 수포성 CHE에도 사용할 수 있으나, 임상시험에서는 과각화형의 반응이 수포형보다 좋았음. 발바닥 단독 한포진에 대한 사용은 허가 외임
-  * **식사와 함께 또는 식사 직후**, 가능하면 매일 같은 시간에 복용함. 캡슐을 씹지 않고 물과 함께 삼킴
-  * 치료 목표(손이 깨끗해지거나 거의 깨끗해짐, PGA 기준)에 도달하면 즉시 중단; **12주 치료 후에도 중증이면 중단**, **24주까지 목표 미도달 시에도 중단**함. 국외 SmPC의 “중단 고려”와 구분하여 국내 허가사항을 적용함. <mark style="color:$info;">\[알리톡 허가사항]</mark>
-  * 주요 이상반응 : 두통, 점막·피부 건조, hyperlipidemia, 간기능 이상, 갑상선기능 변화 등; 혈중 triglyceride ＞800 ㎎/㎗은 급성 췌장염과 연관될 수 있음. 조절되지 않는 고중성지방혈증 또는 췌장염 증상 발생 시 중단함
-  * 치료 전 및 치료 중 공복 lipid profile, liver function을 정기적으로 확인하고 갑상선기능도 평가함. 당뇨·비만·심혈관 위험요인·지질대사 이상에서는 혈중 지질·혈당을 더 자주 확인함
-  * **강한 기형유발성 - 임신·수유 중 금기.** 임신 가능 여성은 임신예방프로그램 조건을 모두 충족하는 경우에만 처방함
-    * **피임 기간** : 임신 가능 여성은 치료 시작 1개월 전부터 치료 중 및 **치료 종료 후 1개월까지 상호보완적인 2가지 피임법**을 지속함.
-    * **임신검사 일정** : 치료 시작 전에는 허가사항에 따라 임신검사 음성을 확인함(정상 생리주기의 첫 3일 이내 검사; 피임 없이 성관계가 있었다면 그로부터 적어도 3주 이후 검사). 치료 중에는 매 처방 전 매월 임신검사를 시행하고, **치료 종료 후 5주 시점의 임신검사도 확인함.**
-    * **처방 관리** : 임신 가능 여성의 1회 처방량은 **30일분을 초과하지 않도록** 함. 임신검사·처방·조제는 같은 날 이루어지는 것이 이상적이며, 처방전은 **최장 7일 이내 조제**함. 국내 임신예방프로그램(RetiCheck)을 준수함
-  * **Tetracycline계(doxycycline 등) 병용 금기**(두개내압 상승 위험); 비타민 A 보충제·다른 전신 retinoid 병용을 피함
-  * CYP3A4 억제제(ketoconazole 등), 강력한 CYP2C9/CYP2C8 억제제 병용 시 10 ㎎으로 감량을 고려함. **Amiodarone 병용은 권장되지 않으며**, 다른 CYP2C8 기질도 노출 증가에 주의함. 호르몬 피임제 사용 중에는 St. John’s wort 등 강력한 대사 유도제 병용으로 피임 효과가 저하되지 않는지 확인함. <mark style="color:$info;">\[알리톡 허가사항]</mark>
-  * **간장애, 중증 신장애·말기 신질환, 조절되지 않는 갑상선기능저하증, 조절되지 않는 고콜레스테롤혈증·고중성지방혈증, 비타민 A 과다증, 콩/땅콩·구성성분 과민증** 등은 금기임. 조절 중인 갑상선질환 병력을 일률적으로 금기로 확대하지 않음. <mark style="color:$info;">\[알리톡 허가사항]</mark>
-  * 치료 전·중 우울증·기분변화·자살사고를 평가함. 심한 두통·구토·시각 이상(두개내압 상승), 췌장염 의심 증상 또는 심한 기분변화가 발생하면 중단하고 평가함
-  * 남녀 모두 치료 중 및 종료 후 1개월간 헌혈하지 않으며 약을 타인에게 주지 않도록 지도함
-  * 전신 retinoid와 중증 CHE 치료 경험이 있는 의사가 처방·모니터링함.
-* **면역억제제** : cyclosporine, methotrexate, azathioprine 등은 표준치료 불응 또는 금기·내약성 문제에 따라 피부과에서 선택적으로 검토함. 한포진/CHE 자체에 대한 사용은 허가 외이며, 약제별 혈압·신기능·혈구·간기능 등 감시가 필요함. 모든 치료를 순서대로 실패한 뒤에만 사용해야 하는 것은 아님 (☞ 아토피피부염·전신 면역조절치료 항목)
-* **Dupilumab** <mark style="color:blue;">\[[듀피젠트](https://www.health.kr/drug/2018040200003)]</mark> : 난치성 CHE에서 무작위시험 근거가 있으나 **한포진/CHE 자체에 대한 사용은 허가 외**임. 동반 아토피피부염이 허가 적응증에 해당하면 해당 기준으로 고려함
+  * **강한 기형유발성 - 임신·수유 중 금기.** 임신 가능 여성은 임신예방프로그램(RetiCheck) 조건을 모두 충족하는 경우에만 처방함
+  * 중단 기준, 피임·임신검사 일정, 지질·간기능 감시, 금기·상호작용 등 세부 사항은 습진 챕터를 따름 (☞ [습진](159_-eczema.md#refractory-che))
+* **면역억제제** : cyclosporine, methotrexate, azathioprine 등은 표준치료 불응 또는 금기·내약성 문제에 따라 피부과에서 선택적으로 검토함. 한포진/CHE 자체에 대한 사용은 허가 외이며, 약제별 혈압·신기능·혈구·간기능 등 감시가 필요함. 모든 치료를 순서대로 실패한 뒤에만 사용해야 하는 것은 아님 (☞ [아토피피부염](158_-atopic-dermatitis.md))
+* **Dupilumab** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">듀피젠트</mark>](https://www.health.kr/drug/2018040200003)<mark style="color:blue;">]</mark> : 난치성 CHE에서 무작위시험 근거가 있으나 **한포진/CHE 자체에 대한 사용은 허가 외**임. 동반 아토피피부염이 허가 적응증에 해당하면 해당 기준으로 고려함
   * 2023년 2b상 소규모 시험(치료받은 29명)은 alitretinoin 불응·불내약 또는 사용 부적절한 중증 재발성 수포형/만성 균열형 CHE를 대상으로 함. 한포진 단독 환자 전체에 적용하는 표준치료 근거로 보지 않음. <mark style="color:$info;">\[Br J Dermatol 2023]</mark>
-  * **2026년 추가 근거**: 국소 스테로이드 불응 중등도\~중증 CHE 94명을 분석한 다기관 2b상 시험에서 16주 mTLSS 보정 평균 개선율은 dupilumab 59.8%, placebo 15.2%였음. 아토피피부염 병력 유무에 따른 효과 차이는 유의하지 않았으나, 병력 보유자가 다수였고 한포진 단독 시험이 아니며 추적은 16주임. 안구 이상반응을 포함한 안전성 감시가 필요하며, **이 결과를 적응증 확대나 장기 안전성 확정으로 해석하지 않음**. <mark style="color:$info;">\[Allergy 2026]</mark>
+  * **2026년 추가 근거**: 국소 스테로이드 불응 중등증\~중증 CHE 94명을 분석한 다기관 2b상 시험에서 16주 mTLSS 보정 평균 개선율은 dupilumab 59.8%, placebo 15.2%였음. 아토피피부염 병력 유무에 따른 효과 차이는 유의하지 않았으나, 병력 보유자가 다수였고 한포진 단독 시험이 아니며 추적은 16주임. 안구 이상반응을 포함한 안전성 감시가 필요하며, **이 결과를 적응증 확대나 장기 안전성 확정으로 해석하지 않음**. <mark style="color:$info;">\[Allergy 2026]</mark>
 
 ### <mark style="color:orange;">재발 시</mark>
 
@@ -243,7 +222,7 @@ flowchart TD
 > 아디팜 10 ㎎/T  1T  hs  필요시 단기간
 > ```
 >
-> 약제 정보: [베타베이트연고·0.05%](https://www.health.kr/drug/A11A1590A0045) · [아디팜·10 ㎎](https://www.health.kr/drug/A11AFFFFF0070)
+> 약제 정보: [<mark style="color:blue;">베타베이트연고 0.05%</mark>](https://www.health.kr/drug/A11A1590A0045) · [<mark style="color:blue;">아디팜 10 ㎎</mark>](https://www.health.kr/drug/A11AFFFFF0070)
 >
 > _✽성인의 중등증 이상 또는 두껍고 심한 손·발바닥 병변에서 선택하는 예시이며 경증 한포진의 일률적인 기본 처방은 아님. Clobetasol은 2주 이상 연속 치료·주 50 g 이상 사용을 피함. 손등은 역가를 별도 선택하며, 이 성인 처방례를 소아에게 적용하지 않음. 아디팜 10 ㎎ hs는 필요한 경우 선택하는 저용량 보조 예시이며, 단기간 처방하고 고령자·QT 연장 위험군에서는 피함._
 
@@ -254,7 +233,7 @@ flowchart TD
 > 지르텍 10 ㎎/T  1T  저녁 (가려움 증상조절 필요시)
 > ```
 >
-> 약제 정보: [프로토픽연고·0.1%](https://www.health.kr/drug/A11AJJJJJ0725) · [지르텍·10 ㎎](https://www.health.kr/drug/A11ABBBBB2527)
+> 약제 정보: [<mark style="color:blue;">프로토픽연고 0.1%</mark>](https://www.health.kr/drug/A11AJJJJJ0725) · [<mark style="color:blue;">지르텍 10 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB2527)
 >
 > _✽만 16세 이상에서 국소 스테로이드 사용을 줄이기 위해 선택적으로 고려하는 예시. Tacrolimus와 같은 부위 보습제는 2시간 간격을 두는 EMA 지침을 참고함. 한포진 자체에 대한 tacrolimus 사용은 허가 외이며, 두꺼운 손·발바닥에서 효과가 제한될 수 있음. 항히스타민제는 필요시 보조적으로 사용함._
 
@@ -265,27 +244,27 @@ flowchart TD
 > 베타베이트연고 0.05%  15 g/tube  환부에 얇게 qd  습포 후 도포
 > ```
 >
-> 약제 정보: [베타베이트연고·0.05%](https://www.health.kr/drug/A11A1590A0045)
+> 약제 정보: [<mark style="color:blue;">베타베이트연고 0.05%</mark>](https://www.health.kr/drug/A11A1590A0045)
 >
 > _✽성인 손·발바닥의 예시이며 clobetasol은 1\~2주 내 반응을 평가하고 주 50 g 이상 사용을 피함. 습포 후 가볍게 물기를 제거하고 도포함. 지속적인 침수·밀봉은 피함. KMnO4는 정확한 희석과 삼킴 예방 교육이 가능한 경우에만 대안으로 고려함._
 
-> **처방례 4. 국소치료 불응 중증 만성 수부습진 (피부과 협진 하)**
+> **처방례 4. 국소치료 불응 중증 만성 손습진 (피부과 협진 하)**
 >
 > ```
 > 알리톡 연질캡슐 30 ㎎  1cap  qd  식사와 함께 또는 직후
 > ```
 >
-> 약제 정보: [알리톡 연질캡슐·30 ㎎](https://www.health.kr/drug/2013041600003)
+> 약제 정보: [<mark style="color:blue;">알리톡 연질캡슐 30 ㎎</mark>](https://www.health.kr/drug/2013041600003)
 >
 > _✽최소 4주간 강력한 국소 스테로이드에 반응하지 않는 성인 중증 예에서 고려. 이는 clobetasol을 4주 연속 사용하라는 뜻이 아니며, 제품별 허용 기간에 맞춰 역가·제제를 조정함. 당뇨·비만·심혈관 위험요인·이상지질혈증이 있으면 10 ㎎ qd로 시작함. 임신 가능 여성은 임신예방프로그램 준수 필수. 국소 delgocitinib\[앤줍고]도 적응증과 환자 특성에 따라 선택할 수 있음._
 
-> **처방례 5. 국소 스테로이드가 불충분하거나 부적절한 성인 중등도\~중증 CHE**
+> **처방례 5. 국소 스테로이드가 불충분하거나 부적절한 성인 중등증\~중증 CHE**
 >
 > ```
 > 앤줍고크림 20 ㎎/g  손·손목 환부에 얇게 bid  약 12시간 간격
 > ```
 >
-> 약제 정보: [앤줍고크림·20 ㎎/g](https://www.health.kr/drug/2025090900005)
+> 약제 정보: [<mark style="color:blue;">앤줍고크림 20 ㎎/g</mark>](https://www.health.kr/drug/2025090900005)
 >
 > _✽깨끗해지거나 거의 깨끗해지면 중단하고 재발 시 재개함. 12주 후 개선이 없으면 중단을 고려함. 발바닥 단독 한포진에는 적용하지 않으며, 같은 부위에 다른 치료용 외용제를 병용하는 것은 권장되지 않음. 보습제는 도포 직전·직후를 피하고 전후 2시간 이내 병용 자료가 없음을 설명함._
 
@@ -295,7 +274,7 @@ flowchart TD
 
 > **국소 스테로이드는 부위에 맞는 강도로 짧게 사용합니다**
 >
-> * 손바닥·발바닥의 두껍고 심한 병변에는 고역가\~초고역가 제제가 필요할 수 있습니다. 다만 **의사가 안내한 기간(대개 단기간) 이상 임의로 연장하지 마십시오.** 장기 사용 시 피부 위축·모세혈관 확장 등이 생길 수 있습니다.
+> * 손바닥·발바닥의 두껍고 심한 병변에는 고·초고역가 제제가 필요할 수 있습니다. 다만 **의사가 안내한 기간(대개 단기간) 이상 임의로 연장하지 마십시오.** 장기 사용 시 피부 위축·모세혈관 확장 등이 생길 수 있습니다.
 > * Clobetasol(베타베이트 등)은 2주 이상 연속 사용하지 마십시오. 베타베이트는 24개월 미만 금기이고 24개월 이상\~18세 미만도 권장되지 않으므로 성인 처방을 소아에게 적용하지 마십시오. 호전되면 clobetasol을 중단하고, 필요시 의사가 더 낮은 역가 제제 또는 간헐요법으로 조정합니다. 1\~2주 내 호전이 없으면 다시 평가받으십시오. 약을 바른 뒤 비닐·밀폐 장갑으로 임의로 덮지 마십시오.
 
 > **항히스타민제는 보조약입니다**
@@ -344,10 +323,7 @@ flowchart TD
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
-* [건강보험심사평가원. 2026년 제9차 약제급여평가위원회 심의결과](https://www.hira.or.kr/bbsDummy.do?brdBltNo=11898&brdScnBltNo=4&pgmid=HIRAA020041000100) - 약평위 공시 자료; 최종 등재·시행 고시와 구분함
 * [EMA. Protopic product information](https://www.ema.europa.eu/en/medicines/human/EPAR/protopic) - tacrolimus와 같은 부위 보습제의 2시간 간격 등 국외 복약지도 참고자료
-* [Toctino SmPC](https://www.medicines.org.uk/emc/product/7543/smpc) - 국외 alitretinoin 안전성·상호작용 보완 자료; 국내 용법·중단 기준을 대체하지 않음
-* [Anzupgo SmPC](https://www.medicines.org.uk/emc/product/100443/smpc) - 국외 도포법·임신·수유·피부검사 주의사항 보완 자료
 
 ***
 

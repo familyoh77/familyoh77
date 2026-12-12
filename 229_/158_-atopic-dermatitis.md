@@ -172,12 +172,10 @@ flowchart TD
     classDef question fill:#fff9c4,stroke:#ffe082
     class R,D,G,N question
     style A fill:#eeeeee,stroke:#888888,stroke-width:2px
-    style S fill:#f96,stroke:#e65100,stroke-width:2px
+    style S fill:#f8d7da,stroke:#dc3545
 ```
 
-<p align="center"><strong>아토피피부염 진단 및 치료 알고리듬</strong></p>
-
-<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : KADA 2025 Consensus Guideline Part I·II; AAD 2026 소아 치료·성인 난치성 AD 진단검사 지침)</mark></em></p>
+<p align="center"><strong>아토피피부염 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : KADA 2025 Consensus Guideline Part I·II; AAD 2026 소아 치료·성인 난치성 AD 진단검사 지침)</mark></em></p>
 
 ***
 
@@ -237,13 +235,13 @@ flowchart TD
 
 * 활동성 AD의 **1차 항염증 치료**임.
 * 병변의 중증도, 부위, 환자 연령과 피부 두께에 맞추어 적절한 역가와 제형을 선택함.
-* 대부분 **1일 1\~2회** 도포로 충분하나 제품별 허가 횟수를 따름([에로콤크림](https://www.health.kr/drug/A11ADDDDD0446)은 **1일 1회**). 충분한 양을 바르도록 FTU(fingertip unit)를 교육함.
+* 대부분 **1일 1\~2회** 도포로 충분하나 제품별 허가 횟수를 따름([모리코트크림](https://www.health.kr/drug/A11AOOOOO0860)은 **1일 1회**). 충분한 양을 바르도록 FTU(fingertip unit)를 교육함.
 * **1 FTU ≈0.5 g** : 지름 5 ㎜ 노즐에서 성인 검지 끝마디 길이만큼 짠 양으로, 손가락을 포함한 성인 손의 손바닥 쪽 면적 약 2개에 바를 수 있음. 소아는 연령·부위별 필요량을 조정함.
 * 얼굴·눈꺼풀·목·굴곡부·서혜부 등 피부가 얇은 부위는 저역가를 짧게 사용하거나 TCI로 전환함.
-* 두껍고 태선화된 병변에는 중등도\~고역가 제제를 제한된 기간 사용할 수 있음.
+* 두껍고 태선화된 병변에는 중·고역가 제제를 제한된 기간 사용할 수 있음.
 * 급성 악화가 호전되면 도포 빈도를 줄이거나 낮은 역가로 전환할 수 있음. 재발이 잦은 부위는 proactive therapy를 고려함.
-* 대표 제제 : 중간 역가 hydrocortisone butyrate 0.1% <mark style="color:blue;">\[로코이드연고]</mark>·mometasone furoate 0.1% <mark style="color:blue;">\[에로콤크림]</mark>, 초고역가 clobetasol propionate 0.05% <mark style="color:blue;">\[[베타베이트크림](https://www.health.kr/drug/A11A1590B0021)]</mark>. **KADA 2025 기준 mometasone 0.1% 연고는 Class II(고역가), 크림은 Class III\~IV(중간 역가)**로 구분함. AAFP 등 다른 표와의 분류 차이는 국소 스테로이드 챕터 참조(☞ p.1139). 단순 hydrocortisone과 hydrocortisone butyrate의 역가를 동일하게 간주하지 않음. <mark style="color:$info;">\[KADA 2025 Table 2]</mark>
-* 베타베이트크림은 1일 1\~2회 사용하되 **2주 이상 연속 치료·주 50 g 초과 사용을 피하며 24개월 미만은 금기**임. 초고역가 제제를 얼굴·눈꺼풀·간찰부의 기본 치료나 유지요법으로 사용하지 않으며, 소아의 일상적 기본 치료제로 선택하지 않음.
+* 대표 제제 : 중간 역가 hydrocortisone butyrate 0.1% <mark style="color:blue;">\[로코이드연고]</mark>·mometasone furoate 0.1% <mark style="color:blue;">\[모리코트크림]</mark>, 초고역가 clobetasol propionate 0.05% <mark style="color:blue;">\[</mark>[<mark style="color:blue;">베타베이트크림</mark>](https://www.health.kr/drug/A11A1590B0021)<mark style="color:blue;">]</mark>. **KADA 2025 기준 mometasone 0.1% 연고는 Class II(고역가), 크림은 Class III\~IV(중간 역가)**로 구분함. AAFP 등 다른 표와의 분류 차이는 [국소 스테로이드](../231_/211_-topical-corticosteroids.md) 챕터 참조. 단순 hydrocortisone과 hydrocortisone butyrate의 역가를 동일하게 간주하지 않음. <mark style="color:$info;">\[KADA 2025 Table 2]</mark>
+* 베타베이트크림은 1일 1\~2회 사용하되 **2주 이상 연속 치료·주 50 g 이상 사용을 피하고 치료면적은 체표면적의 20% 이내로 제한함. 24개월 미만은 금기이며, 24개월 이상\~18세 미만도 사용이 권장되지 않음**. 초고역가 제제를 얼굴·눈꺼풀·간찰부의 기본 치료나 유지요법으로 사용하지 않음. <mark style="color:$info;">\[베타베이트크림 허가사항]</mark>
 
 {% hint style="warning" %}
 **TCS 부작용은 '역가 × 부위 × 사용량 × 기간'에 좌우됨.** 피부 위축, 모세혈관확장, striae, 여드름양 병변 등이 문제이며, 강한 제제를 눈꺼풀/안구 주위에 장기간 사용하는 것은 피함. 반대로 과도한 steroid phobia로 필요한 치료를 지나치게 줄이면 질환 조절 실패가 흔함.
@@ -251,20 +249,20 @@ flowchart TD
 
 ### <mark style="color:orange;">국소 칼시뉴린 억제제 (TCI)</mark>
 
-* tacrolimus ointment <mark style="color:blue;">\[[프로토픽](https://www.health.kr/drug/A11AJJJJJ0724)]</mark>, pimecrolimus cream <mark style="color:blue;">\[[엘리델](https://www.health.kr/drug/2018040900040)]</mark>
+* tacrolimus ointment <mark style="color:blue;">\[</mark>[<mark style="color:blue;">프로토픽</mark>](https://www.health.kr/drug/A11AJJJJJ0724)<mark style="color:blue;">]</mark>, pimecrolimus cream <mark style="color:blue;">\[</mark>[<mark style="color:blue;">엘리델</mark>](https://www.health.kr/drug/2018040900040)<mark style="color:blue;">]</mark>
 * 얼굴·눈꺼풀·목·굴곡부·서혜부 등 **민감 부위**, TCS 부작용이 우려되는 경우, 장기 steroid-sparing 치료에 유용함. TCS 등 기존 치료가 부적절하거나 반응·내약성이 불충분한 환자의 **2차 치료**로 허가되어 있으며, tacrolimus는 중등증\~중증, pimecrolimus는 경증\~중등증 AD를 대상으로 함.
 * 급성 염증이 심해 작열감이 큰 경우 먼저 TCS로 염증을 가라앉힌 뒤 TCI로 전환할 수 있음. 제품별 보관조건을 준수함.
 * **Tacrolimus 급성기** : 16세 이상은 [0.1%](https://www.health.kr/drug/A11AJJJJJ0725)를 1일 2회로 시작하고 호전 시 0.03% 또는 도포 횟수 감소를 고려함. 2\~15세는 0.03%를 1일 2회 **최대 3주**, 이후 병변 소실 시까지 1일 1회로 줄임. 2주 후 개선이 없으면 진단·치료를 재평가함.
 * **Tacrolimus 유지요법** : 초기 치료에 반응한 환자에서 재발 부위에 **주 2회, 도포일마다 1회(도포일 사이 2\~3일 간격)** 사용함. 2\~15세는 0.03%, 16세 이상은 0.1%의 유지요법을 기준으로 하며, 12개월 후 지속 필요성을 재평가함.
 * **Pimecrolimus** : 활동성 병변에 1일 2회 도포하고 증상 소실 시 중단함. 재발 첫 징후에 다시 시작하며, 6주 내 호전이 없거나 악화되면 진단을 재평가함. 모든 TCI에 동일한 주 2\~3회 유지 용법을 일률적으로 적용하지 않음. <mark style="color:$info;">\[프로토픽·엘리델 허가사항]</mark>
-* 보습제 병용 : tacrolimus와 같은 부위에 바를 때에는 **적어도 2시간 간격**을 두는 EMA 제품 지침을 참고함. Pimecrolimus는 도포 후 보습제 사용이 가능하므로 복약지도를 구분함(☞ p.1143).
+* 보습제 병용 : tacrolimus와 같은 부위에 바를 때에는 **적어도 2시간 간격**을 두는 EMA 제품 지침을 참고함. Pimecrolimus는 도포 후 보습제 사용이 가능하므로 복약지도를 구분함(☞ [국소 칼시뉴린 억제제](../231_/211_-topical-corticosteroids.md#calcineurin-inhibitor)).
 * 감염이 있는 부위는 먼저 평가·치료하고, 점막·안구 내 도포 및 TCI의 밀폐·wet wrap 병용은 피함. 자외선 노출을 줄이고 필요시 자외선 차단제를 사용함.
 * tacrolimus 0.03% 및 pimecrolimus 1%는 2세 이상에 사용하며, tacrolimus 0.1%는 16세 이상 허가를 기준으로 함.
 
 ### <mark style="color:orange;">기타 국소 항염증제</mark>
 
 * **crisaborole 2% ointment (PDE-4 inhibitor)** : 미허가 약제임(KADA 2025). 해외 허가 내용을 처방에 직접 적용하지 않음.
-* **Delgocitinib 20 ㎎/g cream** <mark style="color:blue;">\[[앤줍고](https://www.health.kr/drug/2025090900005)]</mark> : 허가 적응증은 국소 TCS에 반응하지 않거나 TCS가 적절하지 않은 **성인의 중등증\~중증 만성 손습진**임. 전신 AD 또는 다른 부위 AD의 표준 국소제로 일반화하지 않음(습진 챕터 참조). 일본 등의 AD용 delgocitinib 제형·농도와도 구분함.
+* **Delgocitinib 20 ㎎/g cream** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">앤줍고</mark>](https://www.health.kr/drug/2025090900005)<mark style="color:blue;">]</mark> : 허가 적응증은 국소 TCS에 반응하지 않거나 TCS가 적절하지 않은 **성인의 중등증\~중증 만성 손습진**임. 전신 AD 또는 다른 부위 AD의 표준 국소제로 일반화하지 않음(☞ [습진](159_-eczema.md)). 일본 등의 AD용 delgocitinib 제형·농도와도 구분함.
 * **해외 치료 동향** : AAD 2025 성인 집중 개정과 2026 소아 지침은 tapinarof(AhR agonist)·roflumilast(PDE-4 inhibitor) 크림을 권고 목록에 포함함. 국소 ruxolitinib도 해외 AD 치료 옵션임. 해외 권고를 소개하는 내용으로, 이 챕터에서는 이들을 국내 표준 처방제로 제시하지 않음. <mark style="color:$info;">\[AAD AD 지침 2025·2026]</mark>
 
 ### <mark style="color:orange;">전신 스테로이드</mark>
@@ -359,7 +357,7 @@ flowchart TD
 * AD 가려움의 주된 기전은 histamine만으로 설명되지 않으므로 **항히스타민제는 항염증 치료를 대체하지 못함.**
 * 경구 H1 항히스타민제를 국소치료의 **추가요법으로 선택적으로** 고려할 수 있음.
 * 심한 야간 가려움 때문에 단기간 수면 보조가 필요한 경우 진정성 1세대를 제한적으로 사용할 수 있으나, 주간 졸림·인지저하·낙상·항콜린성 부작용을 고려함.
-* 두드러기·알레르기비염 등 histamine-mediated 동반질환이 있으면 2세대 항히스타민제(예: cetirizine <mark style="color:blue;">\[[지르텍](https://www.health.kr/drug/A11ABBBBB2527)]</mark>)가 더 적절함.
+* 두드러기·알레르기비염 등 histamine-mediated 동반질환이 있으면 2세대 항히스타민제(예: cetirizine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지르텍</mark>](https://www.health.kr/drug/A11ABBBBB2527)<mark style="color:blue;">]</mark>)가 더 적절함.
 * **국소 항히스타민제는 접촉감작 위험 때문에 권장하지 않음.**
 
 ### <mark style="color:orange;">감염 관리</mark>
@@ -404,9 +402,9 @@ flowchart TD
 
 * **적응증** : 급성으로 심한 flare, 광범위한 악화, 충분한 국소치료에도 반응이 불충분한 난치성 병변에서 **단기간** 고려함.
 * **효과** : 피부를 재수화·냉각하고, 보습제/TCS의 피부 침투를 증가시키며, 긁기에 대한 물리적 장벽을 제공하여 itch-scratch cycle을 줄이는 데 도움이 됨.
-* **방법** : 목욕 후 보습제 또는 의료진이 선택한 저\~중등도 역가 TCS를 도포한 뒤, 미지근한 물에 적신 면·거즈·tubular bandage를 안쪽 층으로 적용하고 그 위를 마른 층으로 덮음. 넓은 부위에는 wet pajamas 또는 면 의복을 이용할 수 있음.
+* **방법** : 목욕 후 보습제 또는 의료진이 선택한 저·중간 역가 TCS를 도포한 뒤, 미지근한 물에 적신 면·거즈·tubular bandage를 안쪽 층으로 적용하고 그 위를 마른 층으로 덮음. 넓은 부위에는 wet pajamas 또는 면 의복을 이용할 수 있음.
 * **적용 시간** : 한 번의 wet wrap은 수시간에서 최대 약 24시간까지 시행할 수 있음. 필요하면 급성기 동안 며칠간 반복할 수 있으나, **TCS를 병용하는 습포요법은 처음부터 의료진이 역가·양·부위·적용 시간을 정하여 단기간 시행하며, 특히 소아의 광범위·반복 적용은 피부과 전문의 감독하에 시행함.**
-* **주의** : TCS 종류·도포량·희석 여부는 의료진이 정하며 환자가 임의로 희석하지 않음. 제품이 밀봉붕대법을 제한하는 경우 해당 제한을 따름(에로콤크림 등). 감염이 의심되면 먼저 평가·치료함. TCS를 wet wrap 또는 밀폐 상태로 사용할 경우 경피 흡수가 증가하므로 넓은 면적에 중·고역가 TCS를 장기간 사용하지 않음.
+* **주의** : TCS 종류·도포량·희석 여부는 의료진이 정하며 환자가 임의로 희석하지 않음. 제품이 밀봉붕대법을 제한하는 경우 해당 제한을 따름(모리코트크림 등). 감염이 의심되면 먼저 평가·치료함. TCS를 wet wrap 또는 밀폐 상태로 사용할 경우 경피 흡수가 증가하므로 넓은 면적에 중·고역가 TCS를 장기간 사용하지 않음.
 
 {% hint style="warning" %}
 **밀폐 요법(occlusive therapy)**은 plastic wrap 등으로 국소제를 밀폐하여 침투를 증가시키는 방법이지만, 스테로이드 흡수 증가, 피부 자극·모낭염 및 감염 위험 때문에 일상적 자가요법으로 권하지 않음. 필요한 경우 피부과 전문의의 지시에 따라 제한적으로 시행함.
@@ -441,7 +439,7 @@ flowchart TD
 
 ### <mark style="color:orange;">임신/수유부</mark>
 
-* **1차** : 보습제 + 필요한 경우 저\~중등도 역가 TCS. 민감 부위에서는 TCI를 선택적으로 고려할 수 있음.
+* **1차** : 보습제 + 필요한 경우 저·중간 역가 TCS. 민감 부위에서는 TCI를 선택적으로 고려할 수 있음.
 * 광선치료가 필요하면 **NB-UVB**를 우선 고려할 수 있으며 PUVA는 피함.
 * 조절되지 않는 중증 AD에서는 benefit-risk를 평가하여 cyclosporine을 제한적으로 고려할 수 있음.
 * 전신 스테로이드는 필요한 경우에만 단기간 사용함.
@@ -454,13 +452,11 @@ flowchart TD
 
 ## <mark style="color:red;">질병코드</mark>
 
-<table><thead><tr><th>코드</th><th>KCD-9 명칭</th><th>사용 시 참고</th></tr></thead><tbody>
-<tr><td>L20.0</td><td>베스니에가려움발진</td><td>해당 임상 진단이 명시된 경우</td></tr>
-<tr><td>L20.84</td><td>중등증 아토피성 피부염</td><td>중등증으로 진단·기록된 경우</td></tr>
-<tr><td>L20.85</td><td>중증 아토피성 피부염</td><td>중증으로 진단·기록된 경우</td></tr>
-<tr><td>L20.88</td><td>기타 아토피성 피부염</td><td>그 밖에 구체적으로 진단된 아토피성 피부염</td></tr>
-<tr><td>L20.9</td><td>상세불명의 아토피성 피부염</td><td>상세 유형이 확정·기록되지 않은 경우</td></tr>
-</tbody></table>
+* L20.0 베스니에가려움발진 Besnier prurigo
+* L20.84 중등증 아토피성 피부염 Moderate atopic dermatitis
+* L20.85 중증 아토피성 피부염 Severe atopic dermatitis
+* L20.88 기타 아토피성 피부염 Other atopic dermatitis
+* L20.9 상세불명의 아토피성 피부염 Atopic dermatitis, unspecified
 
 * **L20(아토피성 피부염), L20.8(기타 아토피성 피부염)은 상위 분류**로, 저장된 KCD-9 엑셀의 ‘상병분류기호(완전코드)’ 시트에는 포함되지 않음. 실제 입력에는 진단에 맞는 위 완전코드를 사용함.
 * 중등증·중증 코드 선택은 임상 평가와 진료기록에 따르며, 코드만으로 약제 급여·산정특례 요건이 충족되는 것은 아님.
@@ -477,17 +473,17 @@ flowchart TD
 > 로코이드연고 0.1%(hydrocortisone butyrate)　병변부　1일 2회
 > ```
 >
-> _✽로코이드는 단순 hydrocortisone보다 역가가 높은 중등도 제제임; 활동성 병변이 조절되면 감량·중단 또는 재발 부위 유지 치료로 전환; 보습제는 지속_\
+> _✽로코이드는 단순 hydrocortisone보다 역가가 높은 중간 역가 제제임; 활동성 병변이 조절되면 감량·중단 또는 재발 부위 유지 치료로 전환; 보습제는 지속_\
 > _✽1\~2주 후 반응·도포법 재평가; 충분한 치료에도 2\~4주 내 조절되지 않으면 진단·감염·접촉피부염 재검토 및 의뢰 고려_
 
 > **처방례 2. 성인 중등증 급성 악화 (몸통·사지)**
 >
 > ```
-> 에로콤크림 0.1%(mometasone furoate)　병변부　1일 1회, 1~2주 후 재평가
+> 모리코트크림 0.1%(mometasone furoate)　병변부　1일 1회, 1~2주 후 재평가
 > 프로토픽연고 0.1%(tacrolimus)　호전 후 재발 부위　주 2회 (proactive; 16세 이상)
 > ```
 >
-> 약제 정보: [에로콤크림·0.1%](https://www.health.kr/drug/A11ADDDDD0446) · [프로토픽연고·0.1%](https://www.health.kr/drug/A11AJJJJJ0725)
+> 약제 정보: [<mark style="color:blue;">모리코트크림 0.1%</mark>](https://www.health.kr/drug/A11AOOOOO0860) · [<mark style="color:blue;">프로토픽연고 0.1%</mark>](https://www.health.kr/drug/A11AJJJJJ0725)
 >
 > _✽급성기 TCS로 조절 후 TCI로 전환하여 유지; TCI 초기 며칠 작열감 가능함을 미리 설명_\
 > _✽프로토픽 주 2회 유지요법의 허가 대상은 tacrolimus 1일 2회 초기 치료에 반응한 환자임. TCS만으로 조절한 경우에는 재발 부위 TCS 주 2회 간헐 도포를 대안으로 고려_\
@@ -499,7 +495,7 @@ flowchart TD
 > 프로토픽연고 0.03%(tacrolimus)　안면·눈꺼풀 피부 병변　급성기 1일 2회
 > ```
 >
-> 약제 정보: [프로토픽연고·0.03%](https://www.health.kr/drug/A11AJJJJJ0724)
+> 약제 정보: [<mark style="color:blue;">프로토픽연고 0.03%</mark>](https://www.health.kr/drug/A11AJJJJJ0724)
 >
 > _✽TCS가 부적절하거나 효과·내약성이 불충분한 중등증\~중증 소아 AD의 처방 예; 경증 안면 습진은 저역가 TCS 단기 치료 등을 먼저 고려_\
 > _✽0.03%를 1일 2회 최대 3주 사용한 뒤 병변 소실 시까지 1일 1회로 줄임; 2주 내 호전이 없으면 재평가; 안구·결막·점막에 들어가지 않게 도포_
@@ -508,11 +504,11 @@ flowchart TD
 >
 > ```
 > 에스로반연고 2%(mupirocin)　감염부　1일 3회, 5~7일 (국소 소수 농가진)
-> 또는 세팔렉신 500 ㎎　1일 4회, 5~7일 (광범위 감염/전신증상 시)
+> 또는 케파신캡슐 500 ㎎　1일 4회, 5~7일 (광범위 감염/전신증상 시)
 > 보습제 및 부위에 맞는 항염증 국소제　기저 습진에 병행
 > ```
 >
-> 약제 정보: [에스로반연고·2%](https://www.health.kr/drug/A11A2190A0223)
+> 약제 정보: [<mark style="color:blue;">에스로반연고 2%</mark>](https://www.health.kr/drug/A11A2190A0223) · [<mark style="color:blue;">케파신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0450A0408)
 >
 > _✽감염 조절과 항염증 치료를 동시에 진행; 장기·반복 항생제 사용은 내성 위험으로 피함_\
 > _✽48\~72시간 내 호전 없거나 악화 시 재평가; 반복 감염·치료 실패 시 배양검사 및 MRSA 위험 평가; 약물알레르기·신기능 확인_
@@ -523,7 +519,7 @@ flowchart TD
 > 듀피젠트프리필드주 300 ㎎　SC　q2wk (초회 600 ㎎ loading)
 > ```
 >
-> 약제 정보: [듀피젠트프리필드주·300 ㎎](https://www.health.kr/drug/2018040200003)
+> 약제 정보: [<mark style="color:blue;">듀피젠트프리필드주 300 ㎎</mark>](https://www.health.kr/drug/2018040200003)
 >
 > _✽충분한 국소치료(TCS/TCI)로 조절되지 않거나 국소치료가 적절하지 않은 중등증 이상 AD에서 피부과 의뢰 후 표적 전신치료를 고려_\
 > _✽약 3개월에 EASI 50 미달, itch NRS ≥4 또는 DLQI ≥6이면 치료전략 재평가; 약제별 허가 평가 시점·부분 반응을 함께 고려하며 자동 교체하지 않음_\

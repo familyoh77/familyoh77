@@ -2,8 +2,6 @@
 
 ## <mark style="color:green;">일반 사항</mark>
 
-_임상 근거 및 제품 정보 확인: 2026-11-11. 국제 지침의 권고 요법과 국내 제품별 허가사항이 다른 경우를 구분하여 기술함._
-
 * 비정상적인 질 분비물, 악취, 가려움, 작열감 등의 증상을 일으키는 감염, 염증, 또는 normal flora 변화와 관련된 외음질의 질환군
 * vaginosis - 질내균총 불균형이 중심이며 뚜렷한 염증은 대개 적음; vaginitis - 질 염증 소견 동반
 * 원인 질환에 따라 재발할 수 있음. 트리코모나스 질염은 첫 진단부터 성 파트너의 동시 치료가 필요하며, 반복성 세균성 질증은 파트너 치료를 개별적으로 고려
@@ -26,9 +24,7 @@ _임상 근거 및 제품 정보 확인: 2026-11-11. 국제 지침의 권고 요
 
 ### <mark style="color:orange;">아형별 비교</mark>
 
-<table><thead><tr><th width="140">질환</th><th width="110">무증상 감염·집락</th><th width="220">분비물 특징</th><th width="90">악취</th><th>기타 소견</th></tr></thead><tbody><tr><td>세균성 질증(BV)</td><td>무증상이 흔함</td><td>흰색, 낮은 점도, 균질, 질 벽을 coating</td><td>+(fishy)</td><td>뚜렷한 염증은 대개 적음</td></tr><tr><td>Aerobic vaginitis</td><td>증상·현미경 소견으로 평가</td><td>농성 분비물</td><td>-/±</td><td>질 작열감·따가움, 성교통, 질 홍반/점상출혈; 궤양은 HSV·피부질환 등 감별</td></tr><tr><td>칸디다증(VVC)</td><td>무증상 집락과 구분</td><td>덩어리(치즈 모양)</td><td>-</td><td>질 통증/가려움, 성교통, 질 홍반/부종, vulval fissuring, 위성 피부 병변</td></tr><tr><td>트리코모나스 질염</td><td>무증상이 흔함</td><td>거품/노란색~초록색</td><td>+</td><td>질 가려움/자극, 배뇨통, strawberry cervix(딸기 모양 자궁경부, 드묾)</td></tr></tbody></table>
-
-_✽건강한 여성의 약 10\~20%에서 Candida가 무증상으로 집락되어 있으며, 이를 증상성 외음질 칸디다증과 구분함 <mark style="color:$info;">\[CDC 2021]</mark>_
+<table><thead><tr><th width="140">질환</th><th width="110">무증상 감염·집락</th><th width="220">분비물 특징</th><th width="90">악취</th><th>기타 소견</th></tr></thead><tbody><tr><td><strong>세균성 질증(BV)</strong></td><td>무증상이 흔함</td><td>흰색, 낮은 점도, 균질, 질 벽을 coating</td><td>+(fishy)</td><td>뚜렷한 염증은 대개 적음</td></tr><tr><td><strong>Aerobic vaginitis</strong></td><td>증상·현미경 소견으로 평가</td><td>농성 분비물</td><td>-/±</td><td>질 작열감·따가움, 성교통, 질 홍반/점상출혈; 궤양은 HSV·피부질환 등 감별</td></tr><tr><td><strong>칸디다증(VVC)</strong></td><td>무증상 집락과 구분</td><td>덩어리(치즈 모양)</td><td>-</td><td>질 통증/가려움, 성교통, 질 홍반/부종, vulval fissuring, 위성 피부 병변</td></tr><tr><td><strong>트리코모나스 질염</strong></td><td>무증상이 흔함</td><td>거품/노란색~초록색</td><td>+</td><td>질 가려움/자극, 배뇨통, strawberry cervix(딸기 모양 자궁경부, 드묾)</td></tr></tbody></table>
 
 ### <mark style="color:orange;">세균성 질증 (Bacterial vaginosis, BV)</mark>
 
@@ -85,27 +81,29 @@ _✽건강한 여성의 약 10\~20%에서 Candida가 무증상으로 집락되�
 * 원인 : estrogen 결핍(폐경, 난소 제거술, 수유기, 항에스트로겐 치료)
 * 증상 : 질 건조, 자극감, 화끈거림, 성교통, 마찰·자극 시 출혈, 질 분비물, 방광 자극 증상(빈뇨, 배뇨통)
 
-### 🚩Red Flags
+### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 심한 하복부 통증, 복막 자극 징후, 전신 상태 불량을 동반한 고열·구토 또는 골반농양 의심 <mark style="color:$danger;">\[응급 평가]</mark>
-* 임신 중 복통·질 출혈, 특히 편측통·어지럼·실신·혈역학적 불안정 동반 <mark style="color:$danger;">\[자궁외임신 등 긴급 감별]</mark>
-* 심한 외음부·회음부 통증, 급속한 부종·괴사 또는 저혈압; SGLT2 억제제 사용 시 괴사성 감염이 의심되면 중단하고 긴급 처치 <mark style="color:$danger;">\[괴사성 감염·패혈증]</mark>
-* 성적 학대 의심 정황과 함께 즉각적인 안전 위협 또는 급성 외상이 있음 <mark style="color:$danger;">\[안전 확보·전문기관 연계]</mark>
+* 심한 하복부 통증, 복막 자극 징후 또는 전신 상태 불량을 동반한 고열·구토  `중증 PID` `난관난소농양` `복막염`
+* 임신 가능성이 있는 여성의 복통·질 출혈, 특히 편측통·어지럼·실신·혈역학적 불안정 동반  `자궁외임신` `유산`
+* 심한 외음부·회음부 통증, 급속한 부종·괴사 또는 저혈압(SGLT2 억제제 사용 중 포함)  `괴사성 근막염` `Fournier gangrene` `패혈증`
+* 잔류 탐폰 등 질 내 이물과 함께 고열·저혈압·전신 발진  `독성쇼크증후군`
+* 성적 학대 의심 정황과 함께 즉각적인 안전 위협 또는 급성 외상
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* 골반통·하복통과 자궁경부 운동통·자궁 압통·부속기 압통 중 하나 이상; 발열은 필수 조건이 아님 <mark style="color:$warning;">\[당일 PID 평가·치료]</mark>
-* 폐경 후 새로운 질 출혈; 다량 출혈·실신·혈역학적 불안정 시에는 즉각 조치 <mark style="color:$warning;">\[수일 내 출혈 원인 평가]</mark>
-* 새로운 질·외음부 궤양·수포, 지속성 미란, 비정형 병변 또는 종괴 <mark style="color:$warning;">\[조기 STI 검사·종양 감별]</mark>
-* 면역저하 상태에서 심하거나 비정형적인 감염, 또는 소아에서 성매개감염·학대 가능성이 의심됨 <mark style="color:$warning;">\[당일 전문 평가]</mark>
+* 골반통·하복통과 자궁경부 운동통·자궁 압통·부속기 압통 중 하나 이상(발열은 필수 조건이 아님)  `PID`
+* 폐경 후 새로운 질 출혈  `자궁내막암` `자궁경부암` `위축성 질염`
+* 새로운 질·외음부 궤양·수포, 지속성 미란, 비정형 병변 또는 종괴  `HSV 감염` `매독` `외음부암`
+* 면역저하 상태에서 심하거나 비정형적인 감염  `HIV 감염` `복잡성 VVC`
+* 소아의 성매개감염 소견 또는 성적 학대 의심 정황
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 표준 치료 후 증상 지속·조기 재발 또는 원인 불명확 <mark style="color:$info;">\[진단·균종·비감염성 원인 재평가]</mark>
-* 1년 이내 증상성 칸디다증 ≥3회 <mark style="color:$info;">\[배양·재발성 VVC 평가]</mark>
-* 세균성 질증의 잦은 재발 <mark style="color:$info;">\[확진·억제 요법·파트너 치료 검토]</mark>
+* 표준 치료 후 증상 지속·조기 재발 또는 원인 불명확  `혼합 질염` `non-albicans 칸디다증` `비감염성 질염`
+* 1년 이내 증상성 칸디다증 3회 이상  `재발성 VVC`
+* 세균성 질증의 잦은 재발  `재발성 BV`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -138,19 +136,19 @@ _✽건강한 여성의 약 10\~20%에서 Candida가 무증상으로 집락되�
 ③ 질 분비물 pH ＞4.5\
 ④ 질 분비물의 생선 비린내(특히 KOH 도포 시, whiff test 양성)
 
-### <mark style="color:orange;">감별 진단</mark>
+### <mark style="color:orange;">감별</mark>
 
 * 유사한 증상(비정상 분비물, 가려움, 자극감)으로 나타날 수 있는 다른 외음질 질환들의 감별이 필요
 
-<table><thead><tr><th width="150">질환</th><th width="260">주요 특징</th><th>핵심 감별 포인트</th></tr></thead><tbody><tr><td>자궁경부염(Cervicitis)</td><td>점액농성 경부 분비물, 접촉 출혈</td><td>경부 시진·클라미디아/임질 NAAT로 확인</td></tr><tr><td>골반염증성 질환(PID)</td><td>하복부 통증, 발열, 부속기 압통</td><td>골반통·하복통과 자궁경부 운동통·자궁 압통·부속기 압통 중 하나 이상이면 의심; 발열·양측성 압통은 필수 조건이 아님</td></tr><tr><td>단순포진 바이러스(HSV) 감염</td><td>통증성 수포·궤양</td><td>병변 형태로 감별; NAAT/배양으로 확진</td></tr><tr><td>접촉성/자극성 피부염</td><td>국소 자극 물질 사용력, 가려움 위주</td><td>분비물 특징적 소견 없음, 유발 물질 병력</td></tr><tr><td>외음부 경화태선</td><td>백색 위축성 판, 균열, 외음부 구조 변화·심한 가려움</td><td>질 내부는 보통 침범하지 않음. 비정형·지속 병변은 조직검사 고려</td></tr><tr><td>미란성 편평태선</td><td>통증성 미란·홍반, 성교통, 질 침범·유착 가능</td><td>경화태선과 병변 형태·질 침범을 구분. 구강 병변 확인 및 전문 평가</td></tr><tr><td>AV/DIV</td><td>농성 분비물, 질 홍반·점상출혈, pH 상승</td><td>백혈구·방기저세포 증가 등 현미경 소견과 감염·위축·피부질환 감별</td></tr><tr><td>저에스트로겐 상태/GSM</td><td>건조, 성교통, 위축, pH 상승</td><td>폐경·수유 등 병력과 진찰로 평가. 출혈을 위축만으로 설명하지 않음</td></tr><tr><td>생리적 분비물</td><td>주기에 따라 변하는 맑거나 흰 분비물</td><td>악취·가려움·염증이 없으면 치료 대상 질염과 구분</td></tr><tr><td>이물질(잔류 탐폰 등)</td><td>악취가 심한 지속성 분비물</td><td>질경 검사로 확인 및 제거</td></tr></tbody></table>
+<table><thead><tr><th width="150">질환</th><th width="260">주요 특징</th><th>핵심 감별 포인트</th></tr></thead><tbody><tr><td><strong>자궁경부염(Cervicitis)</strong></td><td>점액농성 경부 분비물, 접촉 출혈</td><td>경부 시진·클라미디아/임질 NAAT로 확인</td></tr><tr><td><strong>골반염증성 질환(PID)</strong></td><td>하복부 통증, 발열, 부속기 압통</td><td>골반통·하복통과 자궁경부 운동통·자궁 압통·부속기 압통 중 하나 이상이면 의심; 발열·양측성 압통은 필수 조건이 아님</td></tr><tr><td><strong>단순포진 바이러스(HSV) 감염</strong></td><td>통증성 수포·궤양</td><td>병변 형태로 감별; NAAT/배양으로 확진</td></tr><tr><td><strong>접촉성/자극성 피부염</strong></td><td>국소 자극 물질 사용력, 가려움 위주</td><td>분비물 특징적 소견 없음, 유발 물질 병력</td></tr><tr><td><strong>외음부 경화태선</strong></td><td>백색 위축성 판, 균열, 외음부 구조 변화·심한 가려움</td><td>질 내부는 보통 침범하지 않음. 비정형·지속 병변은 조직검사 고려</td></tr><tr><td><strong>미란성 편평태선</strong></td><td>통증성 미란·홍반, 성교통, 질 침범·유착 가능</td><td>경화태선과 병변 형태·질 침범을 구분. 구강 병변 확인 및 전문 평가</td></tr><tr><td><strong>AV/DIV</strong></td><td>농성 분비물, 질 홍반·점상출혈, pH 상승</td><td>백혈구·방기저세포 증가 등 현미경 소견과 감염·위축·피부질환 감별</td></tr><tr><td><strong>저에스트로겐 상태/GSM</strong></td><td>건조, 성교통, 위축, pH 상승</td><td>폐경·수유 등 병력과 진찰로 평가. 출혈을 위축만으로 설명하지 않음</td></tr><tr><td><strong>생리적 분비물</strong></td><td>주기에 따라 변하는 맑거나 흰 분비물</td><td>악취·가려움·염증이 없으면 치료 대상 질염과 구분</td></tr><tr><td><strong>이물질(잔류 탐폰 등)</strong></td><td>악취가 심한 지속성 분비물</td><td>질경 검사로 확인 및 제거</td></tr></tbody></table>
 
 ***
 
 ```mermaid
 flowchart TD
-    Start["질 분비물·가려움·악취"] --> RF{"응급 Red Flags?"}
-    RF -- "예" --> Urgent["즉각 평가·응급 의뢰"]
-    RF -- "아니오" --> Soon{"당일·수일 내 평가 항목?"}
+    Start["질 분비물·가려움·악취"] --> RF["Red Flags의 즉각 조치 항목에 해당?"]
+    RF -- "예" --> Urgent["즉각 조치"]
+    RF -- "아니오" --> Soon["Red Flags의 당일~수일 내 평가 항목에 해당?"]
     Soon -- "예" --> Early["PID·출혈·병변 등 원인 평가 및 치료"]
     Soon -- "아니오" --> Exam["진찰·pH·현미경 및 필요한 NAAT·배양"]
     Exam --> BV["BV: Amsel·Nugent·검증된 분자검사"]
@@ -163,23 +161,21 @@ flowchart TD
     Other --> Reassess["원인 치료 또는 전문의 의뢰"]
     Exam -. "검사 음성·불일치·치료 실패" .-> Reassess
     classDef question fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#ffdddd,stroke:#d32f2f
-    classDef treatment fill:#e3f2fd,stroke:#2196f3
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef treatment fill:#e3f2ff,stroke:#2196f3
     class RF,Soon question
     class Urgent emergency
     class Early,BVtx,VVCtx,TVtx,Reassess treatment
     style Start fill:#eeeeee,stroke:#888888,stroke-width:2px
 ```
 
-<p align="center"><strong>질 분비물/외음질 증상 진단 알고리듬</strong></p>
-
-<p align="center"><em><mark style="color:$info;">저자 재구성(참고 문헌: CDC 2021; IUSTI 2023; ACOG 2025; NYSDOH 2026). pH·분비물 외양은 보조 소견이며 정상 pH도 트리코모나스를 배제하지 못함. BV·VVC는 증상과 검사 결과를 함께 해석하고, 현미경 음성이라도 의심이 지속되면 NAAT·배양 등 추가 검사.</mark></em></p>
+<p align="center"><strong>질 분비물/외음질 증상 진단 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성(참고 문헌: CDC 2021; IUSTI 2023; ACOG 2025; NYSDOH 2026). pH·분비물 외양은 보조 소견이며 정상 pH도 트리코모나스를 배제하지 못함. BV·VVC는 증상과 검사 결과를 함께 해석하고, 현미경 음성이라도 의심이 지속되면 NAAT·배양 등 추가 검사.</mark></em></p>
 
 ***
 
 ## <mark style="background-color:$warning;">Management</mark>
 
-## <mark style="color:green;">비약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
+## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
 * 위험 요인 회피 : 잦은 질 세척 중단, 금연, 성관계 시 콘돔 사용(질 내 제제 사용 중·후에는 제품별 라텍스 주의사항 확인)
 * 물리적/화학적 자극 회피 : 질 세정제, 향수 비누, 조이는 옷, 불필요한 질 내 제품 사용
@@ -206,15 +202,15 @@ CDC 2021 지침은 metronidazole의 disulfiram 유사 반응 근거가 부족하
 
 #### <mark style="color:$primary;">1차 선택제</mark>
 
-* metronidazole : 500 ㎎ bid ×7d <mark style="color:blue;">후라시닐</mark>
-* metronidazole 겔 : 0.75%, 5 g 질 내 도포 qd ×5d <mark style="color:blue;">[메로겔](https://www.health.kr/drug/2019020100013)</mark> - 국내 허가 용법은 5 g 1일 1\~2회 ×5일이며, 여기서는 지침의 1일 1회 요법을 제시
-* clindamycin 크림 : 2%, 5 g 질 내 도포 qd ×7d <mark style="color:blue;">[크레오신 질크림](https://www.health.kr/drug/A11ABBBBB1581)</mark>
+* metronidazole : 500 ㎎ bid ×7d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">후라시닐</mark>](https://www.health.kr/drug/A11A0100A0080)<mark style="color:blue;">]</mark>
+* metronidazole 겔 : 0.75%, 5 g 질 내 도포 qd ×5d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">메로겔</mark>](https://www.health.kr/drug/2019020100013)<mark style="color:blue;">]</mark> - 국내 허가 용법은 5 g 1일 1\~2회 ×5일이며, 여기서는 지침의 1일 1회 요법을 제시
+* clindamycin 크림 : 2%, 5 g 질 내 도포 qd ×7d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">크레오신 질크림</mark>](https://www.health.kr/drug/A11ABBBBB1581)<mark style="color:blue;">]</mark>
 
 #### <mark style="color:$primary;">대체제</mark>
 
-* clindamycin : 300 ㎎ bid ×7d <mark style="color:blue;">[훌그램](https://www.health.kr/drug/A11A1270A0184?view=leaflet)</mark>
+* clindamycin : 300 ㎎ bid ×7d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">훌그램</mark>](https://www.health.kr/drug/A11A1270A0184?view=leaflet)<mark style="color:blue;">]</mark>
 * ✽CDC의 clindamycin 질좌제 100 ㎎ qd ×3d는 국외 regimen임. 국내에서 사용 가능한 해당 함량의 질 내 제제가 확인되지 않아 상품명·처방례로 제시하지 않음
-* tinidazole : 2 g qd ×2d, 또는 1 g qd ×5d <mark style="color:blue;">[티니다진](https://www.health.kr/drug/A11A2070A0134)</mark> - 지침 요법이며 국내 처방 제품의 허가 용법·금주·임신·수유 제한을 별도로 확인
+* tinidazole : 2 g qd ×2d, 또는 1 g qd ×5d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">티니다진</mark>](https://www.health.kr/drug/A11A2070A0134)<mark style="color:blue;">]</mark> - 지침 요법이며 국내 처방 제품의 허가 용법·금주·임신·수유 제한을 별도로 확인
 * secnidazole 2 g 경구 과립 1회 요법(국외 요법) - 비용이 높고 장기 성적 자료가 제한적이어서 대체제로 분류 <mark style="color:$info;">\[CDC 2021]</mark>
 * ✽국외 비항생제 옵션 : dequalinium chloride 10 ㎎ 질정 qd ×6d는 2024년 무작위시험에서 초기 임상적 치유율에서 metronidazole 대비 비열등성을 보였음. 소규모·단기 결과를 장기 재발 예방 효과로 해석하지 않으며, 국내 처방례에는 포함하지 않음 <mark style="color:$info;">\[Raba 2024]</mark>
 
@@ -243,13 +239,14 @@ CDC 2021 지침은 metronidazole의 disulfiram 유사 반응 근거가 부족하
 ### <mark style="color:orange;">외음질 칸디다증(Vulvovaginal Candidiasis)</mark>
 
 * 무증상 질 집락 및 무증상 성 파트너에 대한 치료는 권고하지 않음; 증상이 있는 남성 파트너는 칸디다 귀두포피염 여부를 평가·치료
+* 집락과 감염의 구분, 균종별 감수성, 경구 azole계의 상호작용·안전성은 칸디다 감염 총론 참조 (☞ [칸디다 감염](../229_/174_-candida-infection.md))
 * 자가 항진균제 사용 후 증상이 지속되거나 치료 후 2개월 이내 재발하면 진찰·검사. 증상 호전 후 일상적인 배양·치료 확인 검사는 불필요. 프로바이오틱스·동종요법을 VVC 치료 대안으로 권고할 근거는 부족
 
 #### <mark style="color:$primary;">Uncomplicated</mark>
 
-* 경구제 : fluconazole 150 ㎎ 1회 <mark style="color:blue;">[대웅푸루나졸](https://www.health.kr/drug/A11AOOOOO9950)</mark> 또는 itraconazole 200 ㎎ bid ×1d <mark style="color:blue;">[스포라녹스](https://www.health.kr/drug/2021071200003)</mark>(캡슐은 식사 직후 복용)
+* 경구제 : fluconazole 150 ㎎ 1회 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">대웅푸루나졸</mark>](https://www.health.kr/drug/A11AOOOOO9950)<mark style="color:blue;">]</mark> 또는 itraconazole 200 ㎎ bid ×1d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">스포라녹스</mark>](https://www.health.kr/drug/2021071200003)<mark style="color:blue;">]</mark>(캡슐은 식사 직후 복용)
 * 국소제(질 내) - 아래 clotrimazole 제품과 국외 제형·요법을 구분
-  * clotrimazole 질정 : 500 ㎎ 1정 1회 <mark style="color:blue;">[카네스텐1 질정](https://www.health.kr/drug/A11A1380A0054)</mark>; 100 ㎎ 1정 qd ×6d 또는 100 ㎎ 2정 qd ×3d <mark style="color:blue;">[카네스텐 100 ㎎](https://www.health.kr/drug/A11A1380A0032)</mark>
+  * clotrimazole 질정 : 500 ㎎ 1정 1회 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">카네스텐1 질정</mark>](https://www.health.kr/drug/A11A1380A0054)<mark style="color:blue;">]</mark>; 100 ㎎ 1정 qd ×6d 또는 100 ㎎ 2정 qd ×3d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">카네스텐 100 ㎎</mark>](https://www.health.kr/drug/A11A1380A0032)<mark style="color:blue;">]</mark>
   * 국외 제형·요법(IUSTI 2023) - miconazole 질정 : 1200 ㎎ 1회 또는 400 ㎎ qd ×3d
   * 국외 제형·요법(IUSTI 2023) - econazole pessary : 150 ㎎ 1회
   * 국외 질용 크림 요법(CDC 2021) - clotrimazole 크림 : 1% 5 g 질 내 qd ×7\~14d 또는 2% 5 g 질 내 qd ×3d
@@ -294,7 +291,7 @@ CDC 2021 지침은 metronidazole의 disulfiram 유사 반응 근거가 부족하
 #### <mark style="color:$primary;">임신</mark>
 
 * 임신 중 VVC는 국소 azole계만 7일 사용. 비임신용 1회·3일 질정 요법을 그대로 적용하지 말고 임신부에게 적절한 질용 제형·기간을 선택하며, 국내 제품 첨부문서의 임부 사용 지침도 확인. clotrimazole 질정은 임신 중 삽입기구 사용을 피함. 경구 fluconazole 150 ㎎ 단회도 자연유산·선천기형 관련성 때문에 사용하지 않음 <mark style="color:$info;">\[CDC 2021]</mark>
-* ✽푸루나졸정의 임부·임신하고 있을 가능성이 있는 여성 및 수유부는 금기임. 이는 가임 여성 전체를 금기로 의미하지는 않음. 국내 질칸디다증 허가 용법은 150 ㎎ 1회로, 위 중증·재발성의 다회·장기 요법은 해당 허가 용법과 다름. 다회 투여는 신기능·상호작용도 평가하며, 단회 요법과 신기능에 따른 용량 조절 원칙이 다름 <mark style="color:$info;">\[국내 제품 허가사항]</mark>
+* ✽대웅푸루나졸정 150 ㎎은 임부·임신하고 있을 가능성이 있는 여성 및 수유부에게 금기임. 이는 가임 여성 전체를 금기로 의미하지는 않음. 국내 질칸디다증 허가 용법은 150 ㎎ 1회로, 위 중증·재발성의 다회·장기 요법은 해당 허가 용법과 다름. 다회 투여는 신기능·상호작용도 평가하며, 단회 요법과 신기능에 따른 용량 조절 원칙이 다름 <mark style="color:$info;">\[국내 제품 허가사항]</mark>
 
 ### <mark style="color:orange;">편모충 질염(Trichomonal vaginitis)</mark>
 
@@ -304,7 +301,7 @@ CDC 2021 지침은 metronidazole의 disulfiram 유사 반응 근거가 부족하
 
 #### <mark style="color:$primary;">1차 선택제</mark>
 
-* 여성 : metronidazole 500 ㎎ bid ×7d <mark style="color:blue;">\[후라시닐정 250 ㎎, 1회 2정]</mark> - 국내 STI 2023·CDC 2021 권고 요법. 후라시닐정의 국내 트리코모나스증 허가 용법인 250 ㎎ bid ×10d와 다름 <mark style="color:$info;">\[국내 STI 2023; CDC 2021; 국내 제품 허가사항]</mark>
+* 여성 : metronidazole 500 ㎎ bid ×7d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">후라시닐</mark>](https://www.health.kr/drug/A11A0100A0080)<mark style="color:blue;">]</mark>(250 ㎎ 1회 2정) - 국내 STI 2023·CDC 2021 권고 요법. 후라시닐정의 국내 트리코모나스증 허가 용법인 250 ㎎ bid ×10d와 다름 <mark style="color:$info;">\[국내 STI 2023; CDC 2021; 국내 제품 허가사항]</mark>
 * 남성 : 국내 STI 2023·CDC 2021은 metronidazole 2 g 1회 권고
 * ✽WHO 2024는 남녀 성인·청소년에게 metronidazole 400 또는 500 ㎎ bid ×7d를 제안하고, 다회 복용 순응도가 심각하게 우려될 때 2 g 단회 등을 제안. 따라서 남성 2 g 단회가 모든 최신 지침의 유일한 표준은 아니며 적용 지침·순응도를 함께 판단 <mark style="color:$info;">\[WHO 2024]</mark>
 * 대체(남, 여) : tinidazole 2 g 1회(임신 중 사용 회피; 금주 기간은 국내 제품 첨부문서 확인) <mark style="color:blue;">\[티니다진]</mark>
@@ -324,9 +321,9 @@ CDC 2021 지침은 metronidazole의 disulfiram 유사 반응 근거가 부족하
 
 * ✽Genitourinary Syndrome of Menopause(GSM)는 폐경 관련 외음질·하부요로 증상 전반을 포괄. 수유기의 저에스트로겐성 위축을 모두 GSM이라고 부르지는 않음
 * 국소(질 내) estrogen - 위축성 질염/GSM의 표준 치료. 전신 노출은 일반적으로 전신요법보다 낮지만 제형·용량·초기 위축 정도에 따라 차이가 있으며, 개별 제품의 국내 금기를 면제하는 의미는 아님
-  * estriol 0.5 ㎎ 질좌제 : 1일 1회 취침 시 질 내 삽입, 증상 호전까지 보통 3주 → 이후 유지 요법(주 2회) <mark style="color:blue;">[오베스틴 질좌제](https://www.health.kr/drug/A11ABBBBB2502)</mark>\
+  * estriol 0.5 ㎎ 질좌제 : 1일 1회 취침 시 질 내 삽입, 증상 호전까지 보통 3주 → 이후 유지 요법(주 2회) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오베스틴 질좌제</mark>](https://www.health.kr/drug/A11ABBBBB2502)<mark style="color:blue;">]</mark>\
     ✽가능한 최소 기간·최소 용량으로 투여; 유지 요법 지속 여부 판단을 위해 2\~3개월마다 4주간 휴약 후 재평가 - 오베스틴 질좌제 제품 첨부문서 상 용법(다른 vaginal estrogen 제제는 첨부문서 별도 확인)
-  * estriol 0.03 ㎎ + Lactobacillus acidophilus 동결건조물(현행 품목정보의 역가 표기 10,000 kIU) 복합 질정 <mark style="color:blue;">[지노프로 질정](https://www.health.kr/drug/A11ABBBBB2593)</mark>, estriol 1 ㎎/g 질크림 <mark style="color:blue;">[유센스 질크림](https://www.health.kr/drug/2023011800013)</mark> 등의 국내 제형이 있음. 함량·적응증·용법이 다르므로 오베스틴 용법을 그대로 적용하지 않으며, estrogen 함유 복합 질정을 일반 프로바이오틱스와 구분
+  * estriol 0.03 ㎎ + Lactobacillus acidophilus 동결건조물(현행 품목정보의 역가 표기 10,000 kIU) 복합 질정 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지노프로 질정</mark>](https://www.health.kr/drug/A11ABBBBB2593)<mark style="color:blue;">]</mark>, estriol 1 ㎎/g 질크림 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">유센스 질크림</mark>](https://www.health.kr/drug/2023011800013)<mark style="color:blue;">]</mark> 등의 국내 제형이 있음. 함량·적응증·용법이 다르므로 오베스틴 용법을 그대로 적용하지 않으며, estrogen 함유 복합 질정을 일반 프로바이오틱스와 구분
 * 저용량 질 estrogen만으로 GSM을 치료하는 경우 통상 progestogen을 일률적으로 병용하지 않음. 불규칙 출혈·폐경 후 출혈은 별도로 평가하며, 이를 전신 estrogen 단독요법에 적용하지 않음 <mark style="color:$info;">\[대한폐경학회 2025]</mark>
 * ospemifene(경구 SERM), prasterone(DHEA) 질 내 제제 : 국외 GSM 치료 옵션. 대한폐경학회 2025 지침에서는 국내 미허가로 기술함 <mark style="color:$info;">\[대한폐경학회 2025]</mark>
 * ✽국내 오베스틴질좌제는 유방암 및 estrogen 의존성 종양의 현재·의심·병력, 정맥 혈전색전증 현재·병력, 원인 미상 생식기 출혈, 임부·수유부 등이 금기임. 유방암 생존자의 저용량 질 estrogen에 관한 국외 지침의 개별화 권고를 오베스틴의 허가 내 사용으로 해석하지 않으며, 비호르몬 치료 우선 후 전문기관에서 판단함 <mark style="color:$info;">\[국내 제품 허가사항; AUA/SUFU/AUGS 2025]</mark>
@@ -345,19 +342,14 @@ CDC 2021 지침은 metronidazole의 disulfiram 유사 반응 근거가 부족하
 
 ## <mark style="color:red;">질병코드</mark>
 
-A59.00 편모충성 외음질염
+* A59.00 편모충성 외음질염 Trichomonal vulvovaginitis
+* B37.3† 외음 및 질의 칸디다증 Candidiasis of vulva and vagina (발현 부위 추가 분류: N77.1\*)
+* N76.0 급성 질염 Acute vaginitis
+* N76.1 아급성 및 만성 질염 Subacute and chronic vaginitis
+* N77.1\* 달리 분류된 감염성 및 기생충성 질환에서의 질염, 외음염 또는 외음질염 Vaginitis, vulvitis and vulvovaginitis in infectious and parasitic diseases classified elsewhere (원인질환 코드 없이 단독 사용하지 않음)
+* N95.2 폐경후 위축성 질염 Postmenopausal atrophic vaginitis
 
-B37.3† 외음 및 질의 칸디다증 (발현 부위 추가 분류: N77.1\*)
-
-N76.0 급성 질염
-
-N76.1 아급성 및 만성 질염
-
-N77.1\* 달리 분류된 감염성 및 기생충성 질환에서의 질염, 외음염 또는 외음질염 (원인질환 코드 없이 단독 사용하지 않음)
-
-N95.2 폐경후 위축성 질염
-
-✽KCD9_251216(7).xlsx의 전체·완전코드 시트와 대조(2026-11-11). BV는 임상 경과에 따라 N76.0 또는 N76.1 등을 선택. †는 원인질환, \*는 발현 부위의 추가 분류를 뜻하며 두 코드를 모든 상황에서 의무적으로 병기한다는 의미는 아님. 2026년 적용 분류는 KCD-9이며, 최종 청구 시 현행 분류표·색인과 기관의 청구 기준을 확인
+_✽BV는 임상 경과에 따라 N76.0 또는 N76.1 등을 선택. †는 원인질환, \*는 발현 부위의 추가 분류를 뜻하며 두 코드를 모든 상황에서 의무적으로 병기한다는 의미는 아님. 2026년 적용 분류는 KCD-9이며, 최종 청구 시 현행 분류표·색인과 기관의 청구 기준을 확인_
 
 ***
 
@@ -369,7 +361,7 @@ N95.2 폐경후 위축성 질염
 > 후라시닐정 250 ㎎/T  1회 2T(500 ㎎)  bid  ×7일 (총 28T)
 > ```
 >
-> 약제 정보: [후라시닐정 250 ㎎](https://www.health.kr/drug/A11A0100A0080)
+> 약제 정보: [<mark style="color:blue;">후라시닐정 250 ㎎</mark>](https://www.health.kr/drug/A11A0100A0080)
 >
 > _✽1차 선택 regimen 중 하나를 단독으로 선택하는 것이 원칙(경구·국소 병용이 표준 regimen은 아님); 금주는 국내 후라시닐정 첨부문서의 투여 중·종료 후 기간을 안내_
 
@@ -379,7 +371,7 @@ N95.2 폐경후 위축성 질염
 > 크레오신질크림 2% 40 g/tube  5 g  취침 시 질 내 도포  ×7d
 > ```
 >
-> 약제 정보: [크레오신질크림 2%](https://www.health.kr/drug/A11ABBBBB1581)
+> 약제 정보: [<mark style="color:blue;">크레오신질크림 2%</mark>](https://www.health.kr/drug/A11ABBBBB1581)
 >
 > _✽오일 기반 제제로 사용 중 및 종료 후 5일간 라텍스 콘돔/다이아프램 약화 가능 <mark style="color:$info;">\[CDC 2021]</mark>_
 
@@ -389,9 +381,9 @@ N95.2 폐경후 위축성 질염
 > 대웅푸루나졸정 150 ㎎/T  1T  1회
 > ```
 >
-> 약제 정보: [대웅푸루나졸정 150 ㎎](https://www.health.kr/drug/A11AOOOOO9950)
+> 약제 정보: [<mark style="color:blue;">대웅푸루나졸정 150 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO9950)
 >
-> _✽비임신 성인 예시. 푸루나졸정은 임부·임신하고 있을 가능성이 있는 여성·수유부에게 금기. 경구·국소 중 하나를 선택하며, 국소 증상이 뚜렷하면 국소제 단독 처방도 가능_
+> _✽비임신 성인 예시. 대웅푸루나졸정 150 ㎎은 임부·임신하고 있을 가능성이 있는 여성·수유부에게 금기. 경구·국소 중 하나를 선택하며, 국소 증상이 뚜렷하면 국소제 단독 처방도 가능_
 
 > **처방례 2-1. 외음질 칸디다증, Uncomplicated(국소)**
 >
@@ -399,7 +391,7 @@ N95.2 폐경후 위축성 질염
 > 카네스텐1질정 500 ㎎/T  1T  취침 시 질 내 삽입, 1회
 > ```
 >
-> 약제 정보: [카네스텐1질정 500 ㎎](https://www.health.kr/drug/A11A1380A0054)
+> 약제 정보: [<mark style="color:blue;">카네스텐1질정 500 ㎎</mark>](https://www.health.kr/drug/A11A1380A0054)
 
 > **처방례 3. 트리코모나스 질염**
 >
@@ -407,7 +399,7 @@ N95.2 폐경후 위축성 질염
 > 후라시닐정 250 ㎎/T  1회 2T(500 ㎎)  bid  ×7일 (총 28T)
 > ```
 >
-> 약제 정보: [후라시닐정 250 ㎎](https://www.health.kr/drug/A11A0100A0080)
+> 약제 정보: [<mark style="color:blue;">후라시닐정 250 ㎎</mark>](https://www.health.kr/drug/A11A0100A0080)
 >
 > _✽국내 트리코모나스증 허가 용법(250 ㎎ bid ×10d)과 다른 국내 STI 2023·CDC 권고 요법임. 임신 첫 3개월 이내는 후라시닐정 금기. 1회 2T ×하루 2회 ×7일 = 1회 500 ㎎ bid, 1일 1,000 ㎎(여성 표준 용량); 여성에서는 2 g 단회 요법보다 7일 요법이 권고됨 <mark style="color:$info;">\[CDC 2021]</mark>; T. vaginalis는 요도·Skene선까지 침범하므로 국소 질정/좌제만으로는 치료 농도에 도달하지 못함 - 경구 전신 치료가 핵심이며 국소 항균제 병용은 권고되지 않음 <mark style="color:$info;">\[CDC 2021]</mark>; 본인과 성 파트너가 모두 치료를 완료하고 증상이 소실될 때까지 성관계를 피함_
 
@@ -417,7 +409,7 @@ N95.2 폐경후 위축성 질염
 > 오베스틴질좌제 0.5 ㎎/개  1개  취침 시 질 내 삽입  매일 ×3주 → 이후 주 2회
 > ```
 >
-> 약제 정보: [오베스틴질좌제 0.5 ㎎](https://www.health.kr/drug/A11ABBBBB2502)
+> 약제 정보: [<mark style="color:blue;">오베스틴질좌제 0.5 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB2502)
 >
 > _✽가능한 최소 기간·최소 용량으로 투여; 유지요법 지속 중에도 2\~3개월마다 4주간 휴약 후 계속 투여 필요성을 재평가 - 오베스틴 질좌제 제품 첨부문서 상 용법; 오베스틴은 유방암·혈전색전증 병력, 원인 미상 출혈, 임부·수유부 등 국내 허가 금기가 있음. 유방암 병력의 난치성 GSM은 비호르몬 치료 우선 후 전문기관에서 개별 판단; 4\~6주 내 호전 없으면 부인과 의뢰_
 
@@ -427,7 +419,7 @@ N95.2 폐경후 위축성 질염
 > 크레오신질크림 2%  5 g  취침 시 질 내 도포  ×7d
 > ```
 >
-> 약제 정보: [크레오신질크림 2%](https://www.health.kr/drug/A11ABBBBB1581)
+> 약제 정보: [<mark style="color:blue;">크레오신질크림 2%</mark>](https://www.health.kr/drug/A11ABBBBB1581)
 >
 > _✽IUSTI 2023의 7\~21일 국소 clindamycin 요법 중 초기 7일 예시. AV 치료는 국내 허가 외 사용임. 현미경 소견과 염증·위축 정도로 치료를 개별화하며, 무반응 시 재평가·부인과 의뢰; steroid 병용은 진단 후 전문의가 판단_
 
@@ -455,7 +447,8 @@ N95.2 폐경후 위축성 질염
 > **Fluconazole의 투여 일정 확인**
 >
 > * 단순 VVC의 150 ㎎ 1회, 중증의 72시간 간격 2회, 재발성 유도요법의 1·4·7일 투여와 주 1회 유지요법을 구분. 임의로 매일 반복 복용하지 않도록 실제 처방일을 지정
->
+> * 가임 여성은 투여 기간 및 마지막 투여 후 약 1개월간 피임(대웅푸루나졸정 150 ㎎ 허가사항)
+
 > **붕산(Boric acid) 처방 시 필수 안내**
 >
 > * 질 내 삽입 전용, 절대 경구 복용 금지(치명적 독성 가능) - 소아 접근 금지 보관
@@ -507,18 +500,10 @@ N95.2 폐경후 위축성 질염
 * FDA. BREXAFEMME (ibrexafungerp) prescribing information. Revised 7/2026. [허가정보](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/214900s004lbl.pdf)
 * DailyMed. JARDIANCE (empagliflozin) prescribing information. Updated 2026-01-30. 생식기 진균감염 및 회음부 괴사성 근막염 관련 주의. [허가정보](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565)
 
-### <mark style="color:orange;">국내 제품·질병분류 확인 자료</mark>
+### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* 식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보. 국내 제품별 적응증·제형·용법·금기 및 허가 상태 확인. [의약품안전나라](https://nedrug.mfds.go.kr/index)
-* 메로겔(품목기준코드 199902024): [식약처 품목정보](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199902024), [제조사](https://www.bcwp.co.kr/product/82?it_id=653103391\&page=7\&viewType=view).
-* 오베스틴질좌제(품목기준코드 200009114): [식약처 품목정보](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200009114), [제조사](https://www.handok.co.kr/product/detail?idx=61).
-* 후라시닐정: [HK이노엔 제품정보](https://www.inno-n.com/business/medicine/view?bpc_cd=P10517\&no=167). 연결된 현행 제품설명서에서 임신·수유·금주 및 용법 확인.
-* 카네스텐 질정: [제품 정보](https://www.canesten.co.kr/ko/canesten-products/canesten-thrush-pessary-6-day), [국내 제품설명서](https://www.yuhan.co.kr/__DATA/YH_PRODUCTS/2025/2/%EC%B9%B4%EB%84%A4%EC%8A%A4%ED%85%90_6%EC%A7%88%EC%A0%95_Leaflet.pdf). 임신 중 삽입기구 회피 등 확인.
-* 스포라녹스캡슐(품목기준코드 202105228): [식약처 품목정보](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202105228). 칸디다성 질염 용량·식후 복용·심부전 금기 확인.
-* 지노프로질정(품목기준코드 199604597): [식약처 품목정보](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199604597). estrogen 함유 복합 제형의 성분·적응증 확인.
-* 대웅푸루나졸정150 ㎎: [제조사 제품정보](https://www.daewoongholdings.com/daewoongkr/product/product_goods_view.web?sCate=3\&srno=279). 질칸디다증 단회 요법과 중증·재발성 지침 요법을 구분.
-* WHO. ICD-10 Volume 2. 검표·별표 이중 분류의 기본 원칙. [지침서](https://iris.who.int/bitstream/handle/10665/42980/9241546530_eng.pdf?sequence=1)
-* 국가데이터처. 제9차 한국표준질병·사인분류 개정 고시(통계청고시 제2025-299호; 2026-01-01 시행). [고시](https://mods.go.kr/board.es?act=view\&bid=107\&list_no=437419\&mid=a10403040000\&nPage=1), [질병분류정보센터](https://www.koicd.kr/kcd/kcd.do).
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ✽제품의 허가 상태·실제 공급·급여 인정은 서로 다른 사항임. 위 국외 약제·허가 외 요법을 국내 급여가 보장되는 처방으로 해석하지 않으며 실제 처방 시 현행 제품설명서·급여 기준을 확인.
 
@@ -532,12 +517,12 @@ N95.2 폐경후 위축성 질염
 질 분비물이나 가려움의 원인은 세균, 칸디다(곰팡이), 트리코모나스(기생충) 등 다양하며, 원인에 맞는 치료가 필요합니다. 임의로 시중 항진균제를 반복 사용하기보다는 정확한 진단을 받는 것이 중요합니다.
 {% endhint %}
 
-### <mark style="color:orange;">왜 질염이 생기나요?</mark>
+#### <mark style="color:$primary;">왜 질염이 생기나요?</mark>
 
 * 질에는 원래 유익균(Lactobacillus)이 있어 산도를 유지하며 다른 균의 증식을 막아줍니다.
 * 잦은 질 세척, 항생제 사용, 면역력 저하, 당뇨병, 임신, 폐경 등으로 이 균형이 깨지면 증상이 나타날 수 있습니다.
 
-### <mark style="color:orange;">일상생활에서 어떻게 관리하나요?</mark>
+#### <mark style="color:$primary;">일상생활에서 어떻게 관리하나요?</mark>
 
 * **질 세척(douching)을 하지 마십시오.** 오히려 유익균을 씻어내어 재발을 부추길 수 있습니다.
 * **향이 있는 비누, 질 세정제 사용을 피하십시오.** 미지근한 물로 외음부를 부드럽게 씻고 문지르지 마십시오.
@@ -545,7 +530,7 @@ N95.2 폐경후 위축성 질염
 * **금연하십시오.** 흡연은 세균성 질증과 연관됩니다.
 * 성관계 시 콘돔을 사용하면 일부 질염의 재발을 줄이는 데 도움이 됩니다.
 
-### <mark style="color:orange;">약은 어떻게 써야 하나요?</mark>
+#### <mark style="color:$primary;">약은 어떻게 써야 하나요?</mark>
 
 * 심한 발진·호흡곤란 또는 지속적·혈성 설사가 생기면 약 사용을 중단하고 즉시 진료받으십시오. 그 외에는 처방된 기간과 일정대로 복용/사용하십시오. 증상이 먼저 좋아져도 중간에 중단하면 재발하기 쉽습니다.
 * 하루 1회 사용하는 질정·질크림은 보통 취침 전 삽입합니다. 피부용 크림을 임의로 질 안에 넣지 마십시오. 임신 중 질정 사용 방법은 의료진의 안내를 받으십시오.
@@ -557,13 +542,13 @@ N95.2 폐경후 위축성 질염
 * 붕산 질캡슐을 처방받았다면 질 안에만 사용하고 절대 삼키지 마십시오. 어린이 손이 닿지 않게 보관하고 임신 가능성이 있으면 사용 전에 알리십시오.
 * 유방암 병력이 있는 분은 위축성 질염(질 건조증) 치료 전 담당 의료진과 상의해 주세요.
 
-### <mark style="color:orange;">이럴 때는 즉시 진료를 받으세요</mark>
+#### <mark style="color:$primary;">이럴 때는 즉시 진료를 받으세요</mark>
 
 * 열이 나거나 아랫배가 아픈 경우
 * 폐경 이후 질 출혈이 새로 생긴 경우
 * 심한 통증이나 궤양·물집 같은 병변이 생긴 경우
 
-### <mark style="color:orange;">추적 검사와 재평가</mark>
+#### <mark style="color:$primary;">추적 검사와 재평가</mark>
 
 * 치료해도 증상이 좋아지지 않거나 금방 재발하면 다시 진료받으세요.
 * 트리코모나스 질염 치료 후에는 증상이 없어도 약 3개월에 재검사를 받으세요.

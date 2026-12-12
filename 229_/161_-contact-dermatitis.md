@@ -34,7 +34,7 @@
   * **chronic cumulative ICD** : 약한 자극의 반복 노출로 수주\~수개월에 걸쳐 발생할 수 있음
   * 일반적으로 접촉 부위에 우세하지만, 반복 노출과 피부장벽 손상 정도에 따라 범위가 넓어질 수 있음
 
-<table><thead><tr><th width="125">종류</th><th width="230">병력</th><th width="230">임상 양상</th><th>예후</th></tr></thead><tbody><tr><td>Acute</td><td>강산·강알칼리 등 강한 자극에 급성 노출</td><td>홍반, 부종, 수포, 미란/괴사; 따가움·통증</td><td>원인 제거 후 호전 가능</td></tr><tr><td>Delayed acute</td><td>노출 수시간\~24시간 후 발생 가능</td><td>Acute ICD와 유사</td><td>대체로 양호</td></tr><tr><td>Chronic cumulative</td><td>물·세정제·기름 등 약한 자극에 반복 노출; 미용, 의료, 요식·청소, 금속 작업 등</td><td>홍반, 건조, 과각화, 균열, 태선화</td><td>노출 지속 여부에 따라 다양</td></tr><tr><td>Frictional</td><td>반복되는 마찰·미세 손상</td><td>과각화, 태선화, 균열</td><td>다양</td></tr><tr><td>Subjective/sensory irritation</td><td>화장품·세정제 등에 노출</td><td>외부 소견이 미약하거나 없어도 따가움·작열감·가려움</td><td>대체로 양호</td></tr></tbody></table>
+<table><thead><tr><th width="125">종류</th><th width="230">병력</th><th width="230">임상 양상</th><th>예후</th></tr></thead><tbody><tr><td>Acute</td><td>강산·강알칼리 등 강한 자극에 급성 노출</td><td>홍반, 부종, 수포, 미란/괴사; 따가움·통증</td><td>원인 제거 후 호전 가능</td></tr><tr><td>Delayed acute</td><td>노출 수시간~24시간 후 발생 가능</td><td>Acute ICD와 유사</td><td>대체로 양호</td></tr><tr><td>Chronic cumulative</td><td>물·세정제·기름 등 약한 자극에 반복 노출; 미용, 의료, 요식·청소, 금속 작업 등</td><td>홍반, 건조, 과각화, 균열, 태선화</td><td>노출 지속 여부에 따라 다양</td></tr><tr><td>Frictional</td><td>반복되는 마찰·미세 손상</td><td>과각화, 태선화, 균열</td><td>다양</td></tr><tr><td>Subjective/sensory irritation</td><td>화장품·세정제 등에 노출</td><td>외부 소견이 미약하거나 없어도 따가움·작열감·가려움</td><td>대체로 양호</td></tr></tbody></table>
 
 * 건성 습진(asteatotic eczema)은 피부 건조와 관련된 별도 습진 형태로 감별하며, 자극에 의한 악화가 동반될 수 있음
 
@@ -134,7 +134,7 @@
   * 판독은 홍반만 있는 반응을 곧바로 양성으로 판단하지 않으며, infiltration·papule·vesicle 여부와 시간 경과를 함께 보아 **doubtful/irritant reaction과 allergic reaction을 구분**
   * 양성은 해당 항원에 대한 감작을 의미하며 **실제 노출·병변과의 관련성이 있어야 현재 ACD의 원인으로 판단**. 음성도 미검사 항원·농도·면역억제 등의 영향으로 ACD를 완전히 배제하지 못함
   * **검사 전 약물 확인** : 검사 부위에 사용하는 TCS·TCI·국소 JAK 억제제와 경구 스테로이드·면역억제제·생물의약품 등은 결과 해석에 영향을 줄 수 있음. 치료 중 양성 반응이 가능하더라도 **음성만으로 ACD를 배제하지 않으며**, 필요시 검사 조건을 조정한 재검을 검토함.
-    * ESCD 2026은 검사 부위의 저\~중역가 TCS는 7일, 고역가 TCS는 14일 전 중단을 제시함. 실제 중단 여부·기간은 질환 상태와 검사 기관 지시에 따라 정하며, 전신치료제를 환자가 임의로 끊지 않도록 함.
+    * ESCD 2026은 검사 부위의 저·중간 역가 TCS는 7일, 고역가 TCS는 14일 전 중단을 제시함. 실제 중단 여부·기간은 질환 상태와 검사 기관 지시에 따라 정하며, 전신치료제를 환자가 임의로 끊지 않도록 함.
     * 항히스타민제도 복용 내역을 알림. 첩포검사에서의 영향은 연구·전문가 의견이 일치하지 않아, 즉시형 피부단자검사의 중단 규칙을 그대로 적용하거나 일률적으로 계속 복용하도록 지시하지 않음. <mark style="color:$info;">\[ESCD diagnostic patch testing guideline 2026, §8.1]</mark>
   * **검사 시기** : 검사 부위에 활동성 습진이 있거나 전신 피부염이 심하면 우선 조절한 뒤 시행을 고려. 검사 부위의 최근 일광·자외선치료도 반응을 약화시킬 수 있어 예약 시 알림. 가능하면 전신 면역조절 치료 시작 전에 검사하되, ACD가 강하게 의심되면 치료 중에도 시행할 수 있으며 위음성을 고려함
   * patch 부착 중에는 검사 부위를 젖게 하거나 땀이 많이 나는 격렬한 운동·심한 마찰을 피함
@@ -143,7 +143,7 @@
 
 ### <mark style="color:orange;">자극성 접촉피부염 vs 알레르기성 접촉피부염</mark>
 
-<table><thead><tr><th width="110">구분</th><th width="250">ICD</th><th>ACD</th></tr></thead><tbody><tr><td>기전</td><td>비면역성 피부장벽 손상·염증</td><td>Type IV 지연 과민반응</td></tr><tr><td>감작</td><td>불필요</td><td>필요</td></tr><tr><td>위치</td><td>대체로 접촉 부위에 우세</td><td>접촉 부위에서 시작하며 주변으로 확산 가능</td></tr><tr><td>주증상</td><td>따가움·작열감·통증이 비교적 두드러짐; 가려움 가능</td><td>가려움이 두드러짐</td></tr><tr><td>발생 시점</td><td>수분\~수개월까지 노출 형태에 따라 다양</td><td>재노출 후 수시간\~수일</td></tr><tr><td>Patch test</td><td>ICD 자체를 확진하지 못하나 동반 ACD 감별에 사용</td><td>원인 항원 확인에 유용</td></tr><tr><td>경과</td><td>자극 제거와 피부장벽 회복에 따라 호전</td><td>항원 제거 후에도 수주간 지속 가능</td></tr></tbody></table>
+<table><thead><tr><th width="110">구분</th><th width="250">ICD</th><th>ACD</th></tr></thead><tbody><tr><td>기전</td><td>비면역성 피부장벽 손상·염증</td><td>Type IV 지연 과민반응</td></tr><tr><td>감작</td><td>불필요</td><td>필요</td></tr><tr><td>위치</td><td>대체로 접촉 부위에 우세</td><td>접촉 부위에서 시작하며 주변으로 확산 가능</td></tr><tr><td>주증상</td><td>따가움·작열감·통증이 비교적 두드러짐; 가려움 가능</td><td>가려움이 두드러짐</td></tr><tr><td>발생 시점</td><td>수분~수개월까지 노출 형태에 따라 다양</td><td>재노출 후 수시간~수일</td></tr><tr><td>Patch test</td><td>ICD 자체를 확진하지 못하나 동반 ACD 감별에 사용</td><td>원인 항원 확인에 유용</td></tr><tr><td>경과</td><td>자극 제거와 피부장벽 회복에 따라 호전</td><td>항원 제거 후에도 수주간 지속 가능</td></tr></tbody></table>
 
 ### <mark style="color:orange;">감별 진단</mark>
 
@@ -168,15 +168,13 @@ flowchart TD
     classDef question fill:#fff9c4,stroke:#ffe082
     class B,F,I question
     style A fill:#eeeeee,stroke:#888888,stroke-width:2px
-    style C fill:#f96,stroke:#e65100,stroke-width:2px
-    style G fill:#e1f5fe,stroke:#01579b,stroke-width:2px
+    style C fill:#f8d7da,stroke:#dc3545
+    style G fill:#e3f2ff,stroke:#2196f3
 ```
 
 > _적절한 회피·치료에도 지속·재발하면 피부과 재평가 및 전문 치료를 고려하고, 호전되면 유지 관리와 재발 방지 교육을 지속함._
 
-<p align="center"><strong>접촉피부염 진단 및 치료 알고리듬</strong></p>
-
-<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : ESCD Guideline for diagnostic patch testing 2026; Usatine RP, et al. Am Fam Physician 2010)</mark></em></p>
+<p align="center"><strong>접촉피부염 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : ESCD Guideline for diagnostic patch testing 2026; Usatine RP, et al. Am Fam Physician 2010)</mark></em></p>
 
 ***
 
@@ -233,9 +231,9 @@ flowchart TD
   * hydrocortisone 1\~[2.5%](https://www.health.kr/drug/A11AOOOOO4638) lotion <mark style="color:blue;">\[하티손로션]</mark>
 * 몸통·사지 : 중간 역가
   * mometasone furoate 0.1% cream <mark style="color:blue;">\[모리코트크림]</mark> - 크림과 연고의 역가를 동일하게 간주하지 않음. **KADA 2025 기준 0.1% 크림은 Class III\~IV, 연고는 Class II**로 구분함. 모리코트크림은 **2세 이하 영아 금기**, 소아 3주 이상 연용하지 않으며 밀봉붕대법을 삼감
-* 손바닥·발바닥 또는 심한 태선화 병소 : 중\~고역가를 고려하고, 필요하면 초고역가를 **단기간만** 선택
-  * clobetasol propionate 0.05% 크림 <mark style="color:blue;">\[[베타베이트크림](https://www.health.kr/drug/A11A1590B0021)]</mark>
-  * **초고역가** 제제임을 구분하며 1일 1\~2회 단기 사용. 2주 이상 연속 치료·주 50 g 초과 사용을 피하며 24개월 미만은 금기임; 얼굴·간찰부에는 사용하지 않음
+* 손바닥·발바닥 또는 심한 태선화 병소 : 중·고역가를 고려하고, 필요하면 초고역가를 **단기간만** 선택
+  * clobetasol propionate 0.05% 크림 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">베타베이트크림</mark>](https://www.health.kr/drug/A11A1590B0021)<mark style="color:blue;">]</mark>
+  * **초고역가** 제제임을 구분하며 1일 1\~2회 단기 사용. 2주 이상 연속 치료·주 50 g 이상 사용을 피하고 치료면적은 체표면적의 20% 이내로 제한함. 24개월 미만은 금기, 24개월 이상\~18세 미만은 사용이 권장되지 않음; 얼굴·간찰부에는 사용하지 않음
 * 급성기 호전 후에는 도포 횟수·역가를 줄이거나 중단
 * 백선·단순포진·옴 등 감염성 질환을 스테로이드로만 치료하지 않음. 치료 후 오히려 악화되면 감염·오진과 함께 스테로이드 또는 첨가제에 대한 ACD를 검토
 * 밀폐 요법은 약물 흡수를 크게 증가시키므로 제한적으로 사용하며 모낭염, 위축 등 부작용에 주의함. **모리코트크림 등 제품의 밀봉붕대법 제한을 우선**함
@@ -251,14 +249,14 @@ flowchart TD
 * 접촉피부염에서의 사용은 off-label이며, 특히 소아 접촉피부염에 대한 유효성 근거는 제한적
 * 감염이 있는 부위는 먼저 평가·치료하고, 눈·점막에는 도포하지 않으며 밀폐 사용과 과도한 자외선 노출을 피함
 * 보습제 병용은 성분별로 구분함: tacrolimus는 같은 부위 보습제와 적어도 2시간 간격을 두는 EMA 제품 지침을 참고하고, pimecrolimus는 도포 후 보습제 사용이 가능함.
-* tacrolimus 0.1% ointment <mark style="color:blue;">\[[프로토픽](https://www.health.kr/drug/A11AJJJJJ0725)]</mark> : 아래 처방례는 성인용. 0.1%는 아토피피부염에서 만 16세 이상에 허가된 농도이며 소아에 그대로 적용하지 않음
-* pimecrolimus 1% <mark style="color:blue;">\[[엘리델](https://www.health.kr/drug/2018040900040)]</mark>
+* tacrolimus 0.1% ointment <mark style="color:blue;">\[</mark>[<mark style="color:blue;">프로토픽</mark>](https://www.health.kr/drug/A11AJJJJJ0725)<mark style="color:blue;">]</mark> : 아래 처방례는 성인용. 0.1%는 아토피피부염에서 만 16세 이상에 허가된 농도이며 소아에 그대로 적용하지 않음
+* pimecrolimus 1% <mark style="color:blue;">\[</mark>[<mark style="color:blue;">엘리델</mark>](https://www.health.kr/drug/2018040900040)<mark style="color:blue;">]</mark>
 
 #### <mark style="color:$primary;">항생제</mark>
 
 * **routine prophylactic topical antibiotics는 권고하지 않음**
 * 국소 농가진성 병변 등 제한적인 이차 세균감염이 명확한 경우에만 고려
-  * mupirocin 2% bid\~tid <mark style="color:blue;">\[[에스로반](https://www.health.kr/drug/A11A2190A0223)]</mark>
+  * mupirocin 2% bid\~tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에스로반</mark>](https://www.health.kr/drug/A11A2190A0223)<mark style="color:blue;">]</mark>
 * bacitracin, neomycin 등은 자체적으로 ACD를 유발할 수 있어 반복·경험적 사용을 피함
 * 스테로이드/항생제 복합제도 명확한 감염이 없는 단순 접촉피부염에 routine으로 사용하지 않음
 
@@ -269,19 +267,19 @@ flowchart TD
 * 대상 : 소양증에 대한 **보조요법**
 * 피부염 자체의 염증을 치료하는 약은 아님
 * 야간 소양증과 수면장애가 심하면 진정성 1세대 항히스타민제를 단기간 고려
-  * hydroxyzine : 야간 보조요법으로 10\~20 ㎎ hs부터 단기간 고려 <mark style="color:blue;">\[[아디팜](https://www.health.kr/drug/A11AFFFFF0070)]</mark>
+  * hydroxyzine : 야간 보조요법으로 10\~20 ㎎ hs부터 단기간 고려 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아디팜</mark>](https://www.health.kr/drug/A11AFFFFF0070)<mark style="color:blue;">]</mark>
     * 피부과 영역 허가 용법은 1일 30\~60 ㎎을 2\~3회 분할, 연령·증상에 따라 증감; 야간 단회 저용량은 증상에 따른 조절 용법
     * **금기** : 임신 또는 임신 가능성이 있는 여성·수유부, 급성 폐쇄각 녹내장, 포르피린증, 해당 성분·관련 유도체 과민증 등
     * **QT 연장·torsades de pointes 위험** : 선천성/후천성 QT 연장, 심혈관계 질환·유의한 서맥·저칼륨/저마그네슘혈증·급성 심장사 가족력 또는 QT 연장 약물 병용은 금기. 예를 들어 escitalopram 등과 병용하지 않음. 고령자는 원칙적으로 비권장하며 부득이한 경우 최대 50 ㎎/d; 성인 최대 100 ㎎/d
-  * chlorpheniramine : 허가 용법 **1회 2\~6 ㎎, 1일 2\~4회**, 최대 24 ㎎/d <mark style="color:blue;">\[[페니라민](https://www.health.kr/drug/A11A0450A0085)]</mark>
+  * chlorpheniramine : 허가 용법 **1회 2\~6 ㎎, 1일 2\~4회**, 최대 24 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">페니라민</mark>](https://www.health.kr/drug/A11A0450A0085)<mark style="color:blue;">]</mark>
   * 고령자, 낙상 위험, 항콜린성 부작용에 주의; 다른 진정제·음주를 피하고 항히스타민제를 관행적으로 중복 처방하지 않음
 * 주간 소양증에는 비진정성/저진정성 2세대 항히스타민제를 고려할 수 있으나, 접촉피부염의 소양증은 주로 histamine-mediated가 아니므로 **효과가 제한적일 수 있음**
-  * cetirizine : 성인 10 ㎎ qd(취침 전) <mark style="color:blue;">\[[지르텍](https://www.health.kr/drug/A11ABBBBB2527)]</mark>
+  * cetirizine : 성인 10 ㎎ qd(취침 전) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지르텍</mark>](https://www.health.kr/drug/A11ABBBBB2527)<mark style="color:blue;">]</mark>
     * 신장애에서는 감량/간격 조절 필요: 성인 CLcr 30\~49 ㎖/min은 5 ㎎ qd, 10\~29 ㎖/min은 5 ㎎ 격일; **CLcr ＜10 ㎖/min은 금기**
     * 지르텍정의 허가 적응증에는 피부가려움증이 포함되며, 별도의 **습진·피부염 허가 문구는 하이드로코티손 외용제와 병용**하는 조건을 명시함. 이를 모든 국소 스테로이드와의 병용에 대한 동일한 허가 근거로 확대하지 않음. 허가와 접촉피부염 가려움에서의 제한적인 효과를 구분함 <mark style="color:$info;">\[지르텍정 허가사항]</mark>
-  * loratadine : 10 ㎎ qd <mark style="color:blue;">\[[클라리틴](https://www.health.kr/drug/2009091800015)]</mark> - 접촉피부염 소양증에는 허가 외 사용
-  * fexofenadine : 180 ㎎ qd <mark style="color:blue;">\[[알레그라](https://www.health.kr/drug/A11ABBBBB1394)]</mark> - 접촉피부염 소양증에는 허가 외 사용
-* **doxepin 3\~6 ㎎ \[사일레노]은 불면증 용량의 제제로 접촉피부염 소양증 치료제로 사용하지 않음**
+  * loratadine : 10 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">클라리틴</mark>](https://www.health.kr/drug/2009091800015)<mark style="color:blue;">]</mark> - 접촉피부염 소양증에는 허가 외 사용
+  * fexofenadine : 180 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">알레그라</mark>](https://www.health.kr/drug/A11ABBBBB1394)<mark style="color:blue;">]</mark> - 접촉피부염 소양증에는 허가 외 사용
+* **doxepin 3\~6 ㎎** <mark style="color:blue;">\[사일레노]</mark>**은 불면증 용량의 제제로 접촉피부염 소양증 치료제로 사용하지 않음**
 * 신·간기능에 따른 감량·금기, 임신·수유 제한 및 장기 복용 중단 후 가려움 등 제품별 안전성은 212 항히스타민제를 참조함. Cetirizine을 두드러기에서처럼 4배 증량하는 원칙을 접촉피부염에 적용하지 않음
 
 #### <mark style="color:$primary;">스테로이드</mark>
@@ -296,25 +294,21 @@ flowchart TD
 * 다른 급성 중증 ACD의 치료 기간은 범위·반응·노출 제거 여부에 따라 개별화하며, 모든 접촉피부염에 2\~3주 전신 투여를 적용하지 않음. 만성 ICD/손습진의 유지 치료로 전신 스테로이드를 반복하지 않음
 * 당뇨병, 고혈압, 감염 위험, 소화성 궤양, 정신과적 부작용 등을 고려. 반복 단기 처방·장기 지속형 근육주사를 관행적으로 사용하지 않음
 
-#### <mark style="color:$primary;">[항생제](165_-skin-and-soft-tissue-infection.md)</mark>
+#### <mark style="color:$primary;">[항생제](165_-skin-soft-tissue-infection.md)</mark>
 
 * 접촉피부염 자체가 아니라 **cellulitis, 광범위 impetiginization 등 임상적으로 명확한 이차 세균감염**이 있을 때 치료
-* 국소/전신 항생제 선택은 병변 범위, 화농 여부, MRSA 위험, 환자 상태에 따라 [피부·연조직 감염](165_-skin-and-soft-tissue-infection.md) 치료 원칙을 따름
+* 국소/전신 항생제 선택은 병변 범위, 화농 여부, MRSA 위험, 환자 상태에 따라 [피부·연조직 감염](165_-skin-soft-tissue-infection.md) 치료 원칙을 따름
 * 단순 홍반·진물만으로 세균감염으로 간주하여 경험적 전신 항생제를 사용하지 않음
 
 ### <mark style="color:orange;">난치성·만성 피부염</mark>
 
 * 원인 회피와 적절한 국소 치료에도 지속되는 중증 만성 손습진/광범위 피부염은 피부과 의뢰
   * 만성 손습진은 손습진이 3개월 이상 지속되거나 12개월 이내 2회 이상 재발하는 경우를 말함
-* delgocitinib 2% cream(topical pan-JAK inhibitor) <mark style="color:blue;">\[[앤줍고크림](https://www.health.kr/drug/2025090900005)]</mark>
-  * **허가(2025-09-08)** : 국소 스테로이드 치료에 반응하지 않거나 해당 치료가 적절하지 않은 성인의 중등증\~중증 만성 손습진. ICD·ACD·아토피성 등 여러 원인이 포함될 수 있으나 일반 접촉피부염 전체의 적응증은 아님
-  * **용법** : 손·손목 환부에 1일 2회(약 12시간 간격) 얇게 도포하고 깨끗해지거나 거의 깨끗해질 때까지 치료; 재발 시 재시작 가능. 12주 후 개선이 없으면 중단 고려
-  * 동일 부위에 다른 국소 제제를 함께 적용하는 것은 권장되지 않음. 도포 직전·직후 다른 국소 제품을 피하고, **도포 전후 2시간 이내 보습제 병용은 연구되지 않았음**을 구분하여 안내
-  * 임신 중 가급적 피함. 수유 중에는 이익·위험을 평가하며 도포한 손·손목이 유두·주변부에 직접 닿지 않도록 함. **도포 부위 정기 피부 검진**이 권장되며, 특히 피부암 위험 인자를 확인
-  * 2025년 DELTA FORCE 연구에서 성인의 중증 만성 손습진에 대한 경구 alitretinoin 대비 유효성을 확인했으나, 일반 급성 접촉피부염으로 확대하지 않음
-  * **허가 대상은 성인**. EMA는 2026년 10월 갱신 정보에 12세 이상 청소년을 포함하지만 국내 허가로 해석하지 않음. 2026년 9월 약제급여평가위원회의 급여 적정성 인정은 **최종 급여 등재·시행과 구분**함. <mark style="color:$info;">\[HIRA 2026년 제9차 심의결과; 습진 챕터 참조]</mark>
+* delgocitinib 2% cream(topical pan-JAK inhibitor) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">앤줍고크림</mark>](https://www.health.kr/drug/2025090900005)<mark style="color:blue;">]</mark> : 국소 스테로이드 치료에 반응하지 않거나 해당 치료가 적절하지 않은 성인의 중등증\~중증 만성 손습진에 허가됨. ICD·ACD·아토피성 등 여러 원인이 포함될 수 있으나 일반 접촉피부염 전체의 적응증은 아님
+  * 손·손목 환부에 1일 2회(약 12시간 간격) 얇게 도포하고 깨끗해지거나 거의 깨끗해질 때까지 치료; 재발 시 재시작 가능. 12주 후 개선이 없으면 중단 고려
+  * 같은 부위 외용제·보습제 병용, 피부암 검진, 임신·수유, 급여 현황 등 세부 사항은 습진 챕터를 따름 (☞ [습진](159_-eczema.md#delgocitinib))
 * dupilumab 등 생물학적제제는 **일반 ACD/ICD의 표준 치료가 아님**. 아토피피부염 적응증에 해당하는 손 병변과 비아토피성 ACD를 구분하며, 후자의 사용은 전문의가 제한된 근거를 검토하여 판단하는 허가 외 사용임. 만성 손습진 연구 결과를 모든 접촉피부염으로 일반화하지 않음
-* 중증 만성 손습진에서 강력한 국소 스테로이드에 반응하지 않으면 **alitretinoin** <mark style="color:blue;">\[[알리톡연질캡슐](https://www.health.kr/drug/2013041600004)]</mark> 등 전문 치료를 고려할 수 있음. 임신·수유 금기와 임신예방프로그램, 지질·간기능 등 감시가 필요하며 일반 급성 접촉피부염에 사용하지 않음
+* 중증 만성 손습진에서 강력한 국소 스테로이드에 반응하지 않으면 **alitretinoin** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">알리톡연질캡슐</mark>](https://www.health.kr/drug/2013041600004)<mark style="color:blue;">]</mark> 등 전문 치료를 고려할 수 있음. 임신·수유 금기와 임신예방프로그램, 지질·간기능 등 감시가 필요하며 일반 급성 접촉피부염에 사용하지 않음 (☞ [습진](159_-eczema.md#refractory-che))
 * cyclosporine·methotrexate 등은 단순 ACD/ICD에 관행적으로 사용하지 않으나, 난치성 중증 만성 손습진에서는 피부과에서 선택적으로 고려(허가 외 사용 및 감시 필요)
 
 ## <mark style="color:green;">시술 및 기타 처치</mark>
@@ -334,7 +328,26 @@ flowchart TD
 * 원인은 불명확하지만 기전이 알레르기성이면 L23.9, 자극물이면 L24.9. **기전과 원인 모두 불명확하면 L25.9**를 고려하며 첩포검사 미시행만으로 L25.9를 선택하지 않음
 * 원인 물질은 알려져 있으나 알레르기성/자극물 여부가 불명확하면 L25의 해당 원인별 세부코드를 선택. **L23·L24·L25의 소수점 번호는 서로 일치하지 않음**
 
-<table><thead><tr><th width="100">코드</th><th>KCD-9 정식 명칭 - 주요 선택 예</th></tr></thead><tbody><tr><td>L23.0</td><td>금속에 의한 알레르기성 접촉피부염</td></tr><tr><td>L23.1</td><td>접착제에 의한 알레르기성 접촉피부염</td></tr><tr><td>L23.2</td><td>화장품에 의한 알레르기성 접촉피부염</td></tr><tr><td>L23.3</td><td>피부에 묻은 약물에 의한 알레르기성 접촉피부염</td></tr><tr><td>L23.4</td><td>색소에 의한 알레르기성 접촉피부염</td></tr><tr><td>L23.5</td><td>기타 화학물질에 의한 알레르기성 접촉피부염</td></tr><tr><td>L23.7</td><td>음식물을 제외한 식물에 의한 알레르기성 접촉피부염</td></tr><tr><td>L23.9</td><td>상세불명 원인의 알레르기성 접촉피부염</td></tr><tr><td>L24.0</td><td>세제에 의한 자극물접촉피부염</td></tr><tr><td>L24.2</td><td>용제에 의한 자극물접촉피부염</td></tr><tr><td>L24.3</td><td>화장품에 의한 자극물접촉피부염</td></tr><tr><td>L24.4</td><td>피부에 묻은 약물에 의한 자극물접촉피부염</td></tr><tr><td>L24.5</td><td>기타 화학물질에 의한 자극물접촉피부염</td></tr><tr><td>L24.9</td><td>상세불명 원인의 자극물접촉피부염</td></tr><tr><td>L25.0</td><td>화장품에 의한 상세불명의 접촉피부염</td></tr><tr><td>L25.5</td><td>음식물을 제외한 식물에 의한 상세불명의 접촉피부염</td></tr><tr><td>L25.9</td><td>상세불명 원인의 상세불명의 접촉피부염</td></tr><tr><td>L56.0</td><td>약물광독성반응</td></tr><tr><td>L56.1</td><td>약물광알레르기반응</td></tr><tr><td>L56.2</td><td>광접촉피부염[향수피부염]</td></tr></tbody></table>
+* L23.0 금속에 의한 알레르기성 접촉피부염 Allergic contact dermatitis due to metals
+* L23.1 접착제에 의한 알레르기성 접촉피부염 Allergic contact dermatitis due to adhesives
+* L23.2 화장품에 의한 알레르기성 접촉피부염 Allergic contact dermatitis due to cosmetics
+* L23.3 피부에 묻은 약물에 의한 알레르기성 접촉피부염 Allergic contact dermatitis due to drugs in contact with skin
+* L23.4 색소에 의한 알레르기성 접촉피부염 Allergic contact dermatitis due to dyes
+* L23.5 기타 화학물질에 의한 알레르기성 접촉피부염 Allergic contact dermatitis due to other chemical products
+* L23.7 음식물을 제외한 식물에 의한 알레르기성 접촉피부염 Allergic contact dermatitis due to plants, except food
+* L23.9 상세불명 원인의 알레르기성 접촉피부염 Allergic contact dermatitis, unspecified cause
+* L24.0 세제에 의한 자극물접촉피부염 Irritant contact dermatitis due to detergents
+* L24.2 용제에 의한 자극물접촉피부염 Irritant contact dermatitis due to solvents
+* L24.3 화장품에 의한 자극물접촉피부염 Irritant contact dermatitis due to cosmetics
+* L24.4 피부에 묻은 약물에 의한 자극물접촉피부염 Irritant contact dermatitis due to drugs in contact with skin
+* L24.5 기타 화학물질에 의한 자극물접촉피부염 Irritant contact dermatitis due to other chemical products
+* L24.9 상세불명 원인의 자극물접촉피부염 Irritant contact dermatitis, unspecified cause
+* L25.0 화장품에 의한 상세불명의 접촉피부염 Unspecified contact dermatitis due to cosmetics
+* L25.5 음식물을 제외한 식물에 의한 상세불명의 접촉피부염 Unspecified contact dermatitis due to plants, except food
+* L25.9 상세불명 원인의 상세불명의 접촉피부염 Unspecified contact dermatitis, unspecified cause
+* L56.0 약물광독성반응 Drug phototoxic response
+* L56.1 약물광알레르기반응 Drug photoallergic response
+* L56.2 광접촉피부염[향수피부염] Photocontact dermatitis [berloque dermatitis]
 
 * L23.5에는 고무·플라스틱·시멘트 등에 의한 알레르기성 접촉피부염이 포함됨. 고무 첨가제 ACD와 latex 즉시형 접촉두드러기는 별개로 판단
 * 광독성/광알레르기·광접촉피부염은 원인과 임상형에 맞게 L56.0·L56.1·L56.2 등을 검토하며 일괄 L23.9로 분류하지 않음
@@ -354,7 +367,7 @@ flowchart TD
 > 지르텍 10 ㎎/T　1T  qd(취침 전)  prn - 의미 있는 가려움이 있는 경우
 > ```
 >
-> 약제 정보: [하티손로션·2.5%](https://www.health.kr/drug/A11AOOOOO4638) · [지르텍·10 ㎎](https://www.health.kr/drug/A11ABBBBB2527)
+> 약제 정보: [<mark style="color:blue;">하티손로션 2.5%</mark>](https://www.health.kr/drug/A11AOOOOO4638) · [<mark style="color:blue;">지르텍 10 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB2527)
 >
 > _✽경증 자극 접촉피부염은 원인 회피 및 보습만으로도 호전되는 경우가 많으며, 저역가 국소 스테로이드는 단기간만 사용_
 
@@ -367,7 +380,7 @@ flowchart TD
 > 아디팜 10 ㎎/T　1~2T  hs  prn  단기간
 > ```
 >
-> 약제 정보: [모리코트크림·0.1%](https://www.health.kr/drug/A11AOOOOO0860) · [지르텍·10 ㎎](https://www.health.kr/drug/A11ABBBBB2527) · [아디팜·10 ㎎](https://www.health.kr/drug/A11AFFFFF0070)
+> 약제 정보: [<mark style="color:blue;">모리코트크림 0.1%</mark>](https://www.health.kr/drug/A11AOOOOO0860) · [<mark style="color:blue;">지르텍 10 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB2527) · [<mark style="color:blue;">아디팜 10 ㎎</mark>](https://www.health.kr/drug/A11AFFFFF0070)
 >
 > _✽성인의 손·몸통 병변 예이며 얼굴·눈꺼풀 처방으로 적용하지 않음. 모리코트크림은 하루 1회이며 밀봉붕대법을 삼감. Cetirizine은 의미 있는 가려움에 선택적으로 추가하는 예시이며, 지르텍정의 “습진·피부염에서 하이드로코티손 외용제 병용” 허가 조건과 모메타손 병용을 동일하게 기술하지 않음. 습윤 작업 관련이면 보호장갑·보습 등 비약물 조치를 함께 교육; 반응이 불충분하거나 초기부터 ACD·직업성 피부염이 강하게 의심되면 patch test 의뢰를 고려_
 
@@ -379,7 +392,7 @@ flowchart TD
 > 환부에 얇게 도포  bid  (성인 steroid-sparing 요법, 접촉피부염에는 허가 외)
 > ```
 >
-> 약제 정보: [하티손로션·1%](https://www.health.kr/drug/A11AOOOOO4636) · [프로토픽연고·0.1%](https://www.health.kr/drug/A11AJJJJJ0725)
+> 약제 정보: [<mark style="color:blue;">하티손로션 1%</mark>](https://www.health.kr/drug/A11AOOOOO4636) · [<mark style="color:blue;">프로토픽연고 0.1%</mark>](https://www.health.kr/drug/A11AJJJJJ0725)
 >
 > _✽눈꺼풀·안면은 피부가 얇아 위축·모세혈관확장 위험이 높으므로 고역가 스테로이드의 장기 사용을 피함. 눈 안·점막에는 도포하지 않음. Tacrolimus는 초기에 작열감·따가움이 있을 수 있으며, 국소 치료에 반응이 없으면 항원 노출·감염·다른 진단을 재평가_
 
@@ -390,7 +403,7 @@ flowchart TD
 > 기저 피부염의 항염 치료는 감염 범위·중증도를 평가하여 국소 스테로이드 병행 고려
 > ```
 >
-> 약제 정보: [에스로반연고·2%](https://www.health.kr/drug/A11A2190A0223)
+> 약제 정보: [<mark style="color:blue;">에스로반연고 2%</mark>](https://www.health.kr/drug/A11A2190A0223)
 >
 > _✽국소적인 농가진화 등 임상적으로 명확한 감염이 있을 때만 항생제를 사용하고, 기저 피부염의 항염 치료를 병행할 수 있음. cellulitis·광범위 impetiginization은 피부·연조직 감염 챕터 원칙에 따라 평가·치료_
 
@@ -404,7 +417,7 @@ flowchart TD
 > 야간 소양증 심하면 아디팜 10 ㎎/T　1~2T  hs  prn  단기간 고려
 > ```
 >
-> 약제 정보: [아디팜·10 ㎎](https://www.health.kr/drug/A11AFFFFF0070)
+> 약제 정보: [<mark style="color:blue;">아디팜 10 ㎎</mark>](https://www.health.kr/drug/A11AFFFFF0070)
 >
 > _✽중증 Toxicodendron 피부염에서 짧은 투여 후 재악화를 줄이기 위한 처방 예. 모든 ACD에 14\~21일 투여를 적용하지 않으며, 최적 기간에 대한 고품질 비교근거는 제한적임_
 
@@ -455,7 +468,6 @@ flowchart TD
 * Ko HC, et al. [KADA 치료 합의지침 Part I](https://doi.org/10.5021/ad.24.153). Ann Dermatol. 2025;37(4):201–215. 제형별 국소 스테로이드 역가(Table 2).
 
 * Curtis G, Lewis AC. [Treatment of Severe Poison Ivy: A Randomized, Controlled Trial of Long Versus Short Course Oral Prednisone](https://doi.org/10.14740/jocmr1855w). J Clin Med Res. 2014;6:429–434. 5일 대 15일 소규모 RCT.
-* Giménez-Arnau AM, et al. [DELTA FORCE: delgocitinib cream versus oral alitretinoin in severe chronic hand eczema](https://doi.org/10.1016/S0140-6736(25)00001-7). Lancet. 2025;405:1676–1688.
 * [FDA. Outsmarting Poison Ivy and Other Poisonous Plants](https://www.fda.gov/consumers/consumer-updates/outsmarting-poison-ivy-and-other-poisonous-plants). 식물 수지 제거·비전염성에 대한 환자 교육.
 * Uter W, et al. [European Society of Contact Dermatitis Guideline for Diagnostic Patch Testing-Recommendations on Best Practice (Update 2026)](https://doi.org/10.1111/cod.70195). Contact Dermatitis. 2026;95(3):237–275.
 * Thyssen JP, et al. [Guidelines for diagnosis, prevention, and treatment of hand eczema](https://doi.org/10.1111/cod.14035). Contact Dermatitis. 2022;86:357–378.
@@ -468,8 +480,6 @@ flowchart TD
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
 * [EMA. Protopic product information](https://www.ema.europa.eu/en/medicines/human/EPAR/protopic). 보습제 도포 간격 등 국외 복약지도 참고자료.
-* [EMA. Anzupgo](https://www.ema.europa.eu/en/medicines/human/EPAR/anzupgo). 2026-10-21 갱신, 유럽의 12세 이상 허가 정보; 국내 성인 적응증과 구분.
-* [HIRA. 2026년 제9차 약제급여평가위원회 심의결과](https://www.hira.or.kr/bbsDummy.do?brdBltNo=11898&brdScnBltNo=4&pgmid=HIRAA020041000100). 앤줍고의 급여 적정성 인정 자료; 최종 등재·시행과 구분함.
 * [EMA. Ketoprofen topical - referral](https://www.ema.europa.eu/en/medicines/human/referrals/ketoprofen-topical). 사용 중·중단 후 2주 광보호 등 국외 안전성 자료.
 
 ***
