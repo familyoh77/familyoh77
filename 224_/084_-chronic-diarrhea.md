@@ -13,7 +13,7 @@
 #### <mark style="color:$primary;">과운동성 설사 (Hypermotility)</mark>
 
 * 기능성 설사 (functional diarrhea) : 반복적인 묽은 변이 주된 표현형이며, 복통·복부 불편감이 있더라도 IBS 기준을 충족하지 않음
-  * IBS-D와 구분 : [IBS-D](087_-ibs.md#rome-v)는 배변 또는 변 형태·횟수 변화와 연관된 반복적 복통 또는 복부 불편감이 있음 <mark style="color:$info;">\[Rome V]</mark>
+  * IBS-D와 구분 : [IBS-D](087_-ibs.md#rome-v-2026)는 배변 또는 변 형태·횟수 변화와 연관된 반복적 복통 또는 복부 불편감이 있음 <mark style="color:$info;">\[Rome V]</mark>
 * Post-infectious IBS : 급성 장염 이후 장 투과성 변화·미세 염증 지속으로 수개월 이상 설사·팽만·urgency 지속; 외래에서 흔히 간과됨
 * 갑상선 기능 항진증, 당뇨병신경병증, 수술 후 (미주신경 절단술·위 절제술 후)
   * 당뇨병성 설사 : 오래된 당뇨병에서 기립성 저혈압·위마비 등 다른 자율신경병증과 함께 나타나는 경우가 많고, 야간 설사·변실금이 흔함; metformin·감미료(sorbitol) 등 약물·식이 원인과 SIBO·EPI·셀리악병 동반을 먼저 감별
@@ -30,7 +30,7 @@
 * Whipple disease, giardiasis, 셀리악병(celiac disease), short bowel syndrome
   * 셀리악병은 한국에서 유병률이 낮으나 원인 불명 흡수 장애·철 결핍 빈혈·만성 설사에서는 anti-tTG IgA와 total IgA 선별 고려
 * 소장 세균 과증식 (SIBO)
-  * 위험 인자 : 위·소장 수술(맹관 고리 등), 협착·게실, 소장 운동 장애(당뇨병성 신경병증·경피증 등), 고령; 장기 PPI 사용과의 연관성은 논란이 있음
+  * 위험인자 : 위·소장 수술(맹관 고리 등), 협착·게실, 소장 운동 장애(당뇨병성 신경병증·경피증 등), 고령; 장기 PPI 사용과의 연관성은 논란이 있음
 * 췌장 외분비 기능 부전 (EPI) : 만성 췌장염(특히 알코올성), 췌장암, 췌장·위 절제술 후, cystic fibrosis 등
   * 고령·당뇨병·흡연자에서도 fecal elastase 저하가 드물지 않으며, IBS-D로 진단된 환자 일부(약 5%)에서도 확인됨 <mark style="color:$info;">\[Dig Dis Sci 2022]</mark>
 
@@ -50,9 +50,9 @@
 
 #### <mark style="color:$primary;">약물 유발 설사</mark>
 
-* 마그네슘 함유 보충제·제산제, cholinesterase inhibitors, SSRI, ARB (특히 olmesartan), PPI, NSAID, metformin, GLP-1RA, colchicine, mycophenolate, 면역관문억제제, allopurinol, orlistat
+* 마그네슘 함유 보충제·제산제, cholinesterase inhibitors, SSRI, ARB (특히 olmesartan), PPI, NSAID, metformin, GLP-1 계열 약제, colchicine, mycophenolate, 면역관문억제제, allopurinol, orlistat
   * olmesartan-associated enteropathy : olmesartan 복용 수개월\~수년 후 셀리악병과 유사한 중증 장병증 발생 가능; 심한 만성 설사·체중 감소·흡수 장애 → olmesartan 중단 후 호전
-  * GLP-1 수용체 작용제 / GIP·GLP-1 이중 작용제 (semaglutide, liraglutide, tirzepatide 등) : 장 운동 변화 및 장 내 분비 변화로 오심·복부 팽만·설사 또는 변비 유발 가능
+  * GLP-1 계열 약제(GLP-1 수용체 작용제·GLP-1/GIP 이중 작용제; semaglutide, liraglutide, tirzepatide 등) : 장 운동 변화 및 장 내 분비 변화로 오심·복부 팽만·설사 또는 변비 유발 가능
     * 설사와 변비의 빈도는 제제·용량에 따라 다르며, 주로 치료 시작 또는 용량 증량기에 발생
 * 항생제 관련 장염 : _C. difficile_ 포함; 장내 dysbiosis로 인한 비특이적 설사 포함
 * 알코올 : 과다 섭취 시 장 운동 항진, 점막 손상, 흡수 장애로 만성 설사 유발
@@ -86,7 +86,7 @@
 * 지방변(기름지고 악취가 나며 변기에 뜨거나 씻겨 내려가지 않는 변), 식후 복부 팽만·가스, 의도하지 않은 체중 감소
 * 지용성 비타민(A·D·E·K) 결핍, 골감소증·골다공증
 * 음주력·만성 췌장염 병력, 췌장·위 수술력, 새로 발생하거나 조절이 악화된 당뇨병
-* 췌장 기능이 크게 줄어든 뒤에야 지방변이 뚜렷해지므로, 지방변이 없어도 위험 인자와 영양 결핍이 있으면 EPI를 배제하지 않음
+* 췌장 기능이 크게 줄어든 뒤에야 지방변이 뚜렷해지므로, 지방변이 없어도 위험인자와 영양 결핍이 있으면 EPI를 배제하지 않음
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
@@ -182,7 +182,7 @@
 
 <mark style="color:cyan;">**기타 대변 검사**</mark>
 
-* Fecal elastase-1 : 췌장 외분비 기능 부전(EPI)의 초기 평가. 지방변·체중 감소·영양 결핍이 있거나 EPI 위험 인자를 가진 만성 설사에서 검사; ＜100 ㎍/g은 EPI를 강하게 지지, 100\~200 ㎍/g은 판정 유보. 수양변에서는 희석으로 거짓 저하가 생기므로 반고형변 이상에서 검사
+* Fecal elastase-1 : 췌장 외분비 기능 부전(EPI)의 초기 평가. 지방변·체중 감소·영양 결핍이 있거나 EPI 위험인자를 가진 만성 설사에서 검사; ＜100 ㎍/g은 EPI를 강하게 지지, 100\~200 ㎍/g은 판정 유보. 수양변에서는 희석으로 거짓 저하가 생기므로 반고형변 이상에서 검사
 * _C. difficile_ 검사 : 최근 항생제·의료기관 노출, 면역저하 또는 설명되지 않는 설사에서 설사변으로 검사(GDH + toxin EIA 다단계 알고리듬 등); NAAT 단독 양성은 임상상과 함께 해석
 
 #### <mark style="color:$primary;">호기 검사 (Hydrogen breath test)</mark>
@@ -207,7 +207,7 @@
 
 * SeHCAT scan, 혈청 C4 (7α-hydroxy-4-cholesten-3-one) : 담즙산 설사(BAD) 진단에 사용
   * 혈청 FGF-19는 표준화·접근성이 제한적인 보조 검사
-  * 가능하면 객관적 검사(SeHCAT·혈청 C4)로 진단. 검사가 어려우면 위험 인자·감별진단을 검토한 뒤 소화기내과에서 cholestyramine 치료 시험을 고려할 수 있음; 치료 반응만으로 확진하거나 무반응만으로 배제하지 않음
+  * 가능하면 객관적 검사(SeHCAT·혈청 C4)로 진단. 검사가 어려우면 위험인자·감별진단을 검토한 뒤 소화기내과에서 cholestyramine 치료 시험을 고려할 수 있음; 치료 반응만으로 확진하거나 무반응만으로 배제하지 않음
 * 소장 흡인액 배양 : 선택적으로 SIBO 평가에 사용하나 채취·오염·배양 기준의 한계가 있으며 단독으로 완전한 확진 검사로 간주하지 않음
 * 조직검사 : 셀리악병(십이지장), Whipple disease(소장) 의심 시
 * 신경내분비종양 의심 : 24시간 소변 5-HIAA(carcinoid), 혈청 VIP·gastrin 등은 사전확률이 높을 때 전문 평가로 시행하며 원인 불명 설사의 일률적 선별 검사로 쓰지 않음
@@ -313,7 +313,7 @@ class B,F treatment
   * 유당 불내성 → lactose-free 식이; lactase 보충제 고려
   * 식이 제한 : low-FODMAP 식이(IBS-D), gluten 제거(확진된 셀리악병), sorbitol·fructose 제한
   * 셀리악병 검사를 계획한 환자에서는 혈청검사·조직검사 전에 gluten-free 식이를 시작하지 않음
-* 약물 재검토 : PPI, NSAID, SSRI, GLP-1 RA, olmesartan 등 설사 유발 약물 확인 후 중단 또는 교체
+* 약물 재검토 : PPI, NSAID, SSRI, GLP-1 계열 약제, olmesartan 등 설사 유발 약물 확인 후 중단 또는 교체
 * 항문 주위 피부 보호 : zinc oxide 연고 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">보소미연고</mark>](https://www.druginfo.co.kr/detail/product_cp_cancer.aspx?pid=34971)<mark style="color:blue;">]</mark>, 피부 방수제 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">카빌론</mark>](https://www.solventum.com/ko-kr/home/medical/advanced-wound-care/advanced-skin-care/cavilon/)<mark style="color:blue;">]</mark> 고려
 * 위생 관리 : 특히 감염성 원인 배제 전까지 손 위생 철저
 * 기본 평가 후 식이·기능성 질환 치료에 4\~6주간 반응이 없으면 추가 검사 또는 의뢰
@@ -423,7 +423,7 @@ Loperamide 단독은 urgency·묽은 변에 효과적이지만, 복통 dominant 
 ### <mark style="color:orange;">항생제</mark>
 
 * 대상 : 소장 세균 과증식(SIBO); IBS-D에서의 적응증 판단은 (☞ IBS-D 표적 치료제)
-* rifaximin : 흡수가 적어 흔히 우선 고려하지만 근거의 질이 높지 않고 연구마다 용량·기간이 다양함. 위험 인자와 진단 근거 없이 경험적으로 반복하지 않음
+* rifaximin : 흡수가 적어 흔히 우선 고려하지만 근거의 질이 높지 않고 연구마다 용량·기간이 다양함. 위험인자와 진단 근거 없이 경험적으로 반복하지 않음
   * SIBO 치료 예시 : 200 ㎎ 2T tid (1,200 ㎎/d) × 7\~14일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">노르믹스</mark>](https://www.health.kr/drug/A11AOOOOO0736)<mark style="color:blue;">]</mark>; SIBO의 최적 용량·기간은 확립되지 않음. SIBO·IBS-D 모두 허가 외 사용
   * IBS-D의 대표 임상시험 용법은 550 ㎎ tid × 14일. 550 ㎎ 정제 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">틱스타</mark>](https://www.health.kr/drug/2023080800002)<mark style="color:blue;">]</mark>는 현성 간성뇌증 재발 감소에 허가된 제품이며, 200 ㎎ 정제를 이용한 용법과 근거·허가·급여가 동일하지 않음
   * [보험주의](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901\&sno=1\&mtgMtrRegSno=418\&brdScnBltNo=4\&brdBltNo=\&isPopupYn=Y) : 급여는 급성 장염 또는 장내 세균총 이상으로 인한 설사(여름철 설사·여행자 설사·소장결장염)에서 동일 효능의 다른 약제로 호전되지 않는 경우와 고암모니아혈증 보조요법·위장관 수술 전후 투여에 인정되며, 그 밖의 사용은 약값 전액 본인부담. SIBO·IBS-D의 14일 치료가 이 기준에 그대로 해당하는 것은 아님
@@ -500,7 +500,7 @@ Loperamide 단독은 urgency·묽은 변에 효과적이지만, 복통 dominant 
 > ※ 고령·다제 병용 시 QT 연장 위험 모니터링
 > ```
 >
-> 약제 정보: [로프민캡슐 2㎎](https://www.health.kr/drug/A11A1660A0057)
+> 약제 정보: [<mark style="color:blue;">로프민캡슐 2 ㎎</mark>](https://www.health.kr/drug/A11A1660A0057)
 >
 > _✽반복적 복통·복부 불편감과 배변 이상이 연관되면 Rome V에 따라 IBS-D를 평가; gut-brain modulation 병행 설명. 복통이 주된 문제이면 저용량 amitriptyline 또는 진경제를 증상에 따라 선택._
 
@@ -519,7 +519,7 @@ Loperamide 단독은 urgency·묽은 변에 효과적이지만, 복통 dominant 
 > ※ QT 연장 관련 약물은 본문의 공통 주의사항과 약물별 병용금기·상호작용을 확인
 > ```
 >
-> 약제 정보: [포리부틴정 100㎎](https://www.health.kr/drug/A11A0500A0119) · [에트라빌정 10㎎](https://www.health.kr/drug/A11A0570B0082)
+> 약제 정보: [<mark style="color:blue;">포리부틴정 100 ㎎</mark>](https://www.health.kr/drug/A11A0500A0119) · [<mark style="color:blue;">에트라빌정 10 ㎎</mark>](https://www.health.kr/drug/A11A0570B0082)
 >
 > _✽low-FODMAP 식이와 병행; 스트레스-증상 연관성 설명. 4\~6주 후 반응 평가._
 
@@ -532,7 +532,7 @@ Loperamide 단독은 urgency·묽은 변에 효과적이지만, 복통 dominant 
 > ※ 복통 악화·혈변 시 중단 후 허혈성 대장염 평가
 > ```
 >
-> 약제 정보: [이리퀵정 5㎍](https://www.health.kr/drug/2025050200021) · [이리퀵정 2.5㎍](https://www.health.kr/drug/2025050200017)
+> 약제 정보: [<mark style="color:blue;">이리퀵정 5 ㎍</mark>](https://www.health.kr/drug/2025050200021) · [<mark style="color:blue;">이리퀵정 2.5 ㎍</mark>](https://www.health.kr/drug/2025050200017)
 >
 > _✽ramosetron은 허가된 IBS-D 치료 약제로, loperamide에 반응이 불충분하거나 urgency·묽은 변이 주 증상일 때 선택._
 
@@ -548,7 +548,7 @@ Loperamide 단독은 urgency·묽은 변에 효과적이지만, 복통 dominant 
 > ※ 광범위 회장 절제·질환에 따른 지방변에서는 악화 가능성에 주의
 > ```
 >
-> 약제 정보: [에픽콜레스티라민현탁용산(라이트) 4g/포](https://www.kodc.or.kr/KDCB101)
+> 약제 정보: [<mark style="color:blue;">에픽콜레스티라민현탁용산(라이트) 4 g/포</mark>](https://www.kodc.or.kr/KDCB101)
 >
 > _✽담낭절제술 병력만으로 BAD를 확진하지 않으며, 가능하면 객관적 검사를 시행. 검사가 어려울 때는 감별진단을 검토한 뒤 치료 시험을 고려. 결합제 사용이 어려울 때의 대증 치료 예: 로프민캡슐 2 ㎎/C 1C 필요시(이 예시에서는 1일 최대 4C). Loperamide 복용 후 10일 이내 호전이 없으면 중단·재평가._
 
@@ -562,7 +562,7 @@ Loperamide 단독은 urgency·묽은 변에 효과적이지만, 복통 dominant 
 > ※ 이 처방례는 노르믹스정 200 ㎎을 이용한 SIBO 허가 외 요법의 예시임
 > ```
 >
-> 약제 정보: [노르믹스정 200㎎](https://www.health.kr/drug/A11AOOOOO0736)
+> 약제 정보: [<mark style="color:blue;">노르믹스정 200 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO0736)
 >
 > _✽rifaximin은 비흡수성 항생제로 전신 부작용 적음. 원인(장 운동 장애, 해부학적 이상) 교정 없이는 재발률 높음._
 
@@ -574,7 +574,7 @@ Loperamide 단독은 urgency·묽은 변에 효과적이지만, 복통 dominant 
 > ※ 증상·체중에 따라 조절; 1일 체중 ㎏당 15,000~20,000 단위 이내
 > ```
 >
-> 약제 정보: [크레온캡슐40000](https://health.kr/drug/2012060500008) · [크레온캡슐10000](https://health.kr/drug/2012060500005)
+> 약제 정보: [<mark style="color:blue;">크레온캡슐40000</mark>](https://health.kr/drug/2012060500008) · [<mark style="color:blue;">크레온캡슐10000</mark>](https://health.kr/drug/2012060500005)
 >
 > _✽fecal elastase와 원인 평가로 EPI를 확인한 뒤 시작; 고령에서 새로 발생한 EPI는 췌장암을 먼저 배제. 판크레아틴 제제는 비급여 일반의약품. 반응이 불충분하면 복용 시점·용량을 확인한 뒤 위산 억제제 병용을 고려._
 
@@ -695,6 +695,7 @@ Loperamide 단독은 urgency·묽은 변에 효과적이지만, 복통 dominant 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 * <mark style="color:$info;">건강보험심사평가원. 약제·검사 급여기준 및 의약품 정보</mark>
 
 [https://www.hira.or.kr](https://www.hira.or.kr)
