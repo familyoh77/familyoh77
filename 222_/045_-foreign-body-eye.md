@@ -24,7 +24,7 @@
 
 * 각막 실질에 깊이 박힌 이물 또는 시축(각막 중앙)의 이물 `각막 천공 위험` `중심부 각막 반흔`
 * 위눈꺼풀을 뒤집어도 이물을 찾지 못하거나 완전히 제거되었는지 불확실함 (개방성 안구 손상이 배제된 경우) `잔류 이물`
-* 폭발·분사 등에 의한 다발성 이물  `잔류 이물`
+* 폭발·분사 등에 의한 다발성 이물 `잔류 이물`
 * 이물 제거 후에도 지속되는 시력 저하 `중심부 각막 손상`
 * 각막의 흰 침윤·궤양, 또는 악화되는 통증·충혈·분비물 `감염성 각막염`
 * 콘택트렌즈 착용자에서 각막 침윤이 있거나 24시간 내 호전이 없음 `녹농균 각막염`
@@ -90,9 +90,9 @@ flowchart TD
     F --> F1["Seidel 양성 또는<br/>개방성 안구 손상 의심?"]
     F1 -- "아니요" --> F2["위눈꺼풀 뒤집기<br/>잔류 이물 확인"]
     F1 -- "예" --> E1["<u>개방성 안구 손상 의심</u><br/>eye shield 적용<br/>압박·제거 금지·즉시 의뢰"]
-    F2 --> G["깊이 박힘·시축 이물<br/>·다발성 이물<br/>·각막 침윤·궤양?"]
+    F2 --> G["깊이 박힘·시축 이물·다발성 이물·각막 침윤·궤양?"]
     G -- "예" --> H["당일 안과 평가"]
-    G -- "아니요" --> I["세척 또는 <br/>젖은 무균 면봉으로 제거<br/>느슨한 표면 이물만<br/>박힌 이물은 의뢰"]
+    G -- "아니요" --> I["•세척 또는 젖은 무균 면봉으로 제거 •느슨한 표면 이물만 박힌 이물은 의뢰"]
     I --> W["이물 완전 제거?"]
     W -- "아니요" --> H
     W -- "예" --> Y["제거 후 시력 재측정<br/>·형광 염색·Seidel 재확인"]
@@ -118,7 +118,7 @@ flowchart TD
 
 > _어느 단계에서든 Seidel 양성·개방성 안구 손상 의심이 확인되면 조작을 중단하고 즉시 의뢰함. 전방축농·급격하고 심한 시력 저하가 새로 나타나면 즉각 조치함._
 
-<p align="center"><strong>알고리듬 1. 진단 및 이물 제거</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AAO EyeWiki - Removal of Corneal Foreign Bodies;</mark></em> <br><em><mark style="color:$info;">MSD Manual Professional - How To Remove a Foreign Body From the Eye)</mark></em></p>
+<p align="center"><strong>알고리듬 1. 진단 및 이물 제거</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AAO EyeWiki - Removal of Corneal Foreign Bodies;</mark></em><br><em><mark style="color:$info;">MSD Manual Professional - How To Remove a Foreign Body From the Eye)</mark></em></p>
 
 ```mermaid
 flowchart TD
@@ -130,9 +130,9 @@ flowchart TD
     J -- "없음" --> K["처방 불필요<br/>증상 경과 확인"]
     X -- "예" --> H1["당일 안과 평가"]
     X -- "아니요" --> L["콘택트렌즈 관련 손상?"]
-    L -- "예" --> M["항녹농균 점안액<br/>levofloxacin·ofloxacin<br/>또는 tobramycin"]
-    L -- "아니요" --> N["항생제 안연고 또는 점안액<br/>필요시 경구 진통제"]
-    M --> O["24시간 이내 재진¹⁾<br/>콘택트렌즈 관련 손상은<br/>치유 확인까지 매일"]
+    L -- "예" --> M["<u>항녹농균 점안액</u><br/>levofloxacin, ofloxacin<br/>또는 tobramycin"]
+    L -- "아니요" --> N["•항생제 안연고 또는 점안액<br/>•필요시 경구 진통제"]
+    M --> O["24시간 이내 재진¹⁾<br/>•콘택트렌즈 관련 손상은<br/>치유 확인까지 매일"]
     N --> O
     O --> P["재진 소견?"]
     P -- "전방축농·천공 의심<br/>·급격하고 심한 시력 저하" --> V2["즉각 조치<br/>응급 안과 평가"]
@@ -158,7 +158,7 @@ flowchart TD
 
 > ¹⁾_재진 생략은 작은 비중심부 결손(≤4 ㎜), 이물 완전 제거, 잔류 녹·감염 소견 없음, 정상 시력, 증상 호전을 모두 충족하는 경우에 한함. 콘택트렌즈 관련 손상과 유기물 등 감염 고위험 손상은 제외._
 
-<p align="center"><strong>알고리듬 2. 이물 제거 후 처치·추적</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Am Fam Physician 2013;</mark></em> <br><em><mark style="color:$info;">AAO EyeWiki - Removal of Corneal Foreign Bodies)</mark></em></p>
+<p align="center"><strong>알고리듬 2. 이물 제거 후 처치·추적</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Am Fam Physician 2013;</mark></em><br><em><mark style="color:$info;">AAO EyeWiki - Removal of Corneal Foreign Bodies)</mark></em></p>
 
 ***
 
@@ -292,7 +292,7 @@ _※ 2024년 ACEP는 엄격하게 선별한 성인 단순 각막 찰과상(simpl
 >
 > 약제 정보: [<mark style="color:blue;">퀴노비드안연고 0.3%</mark>](https://www.health.kr/drug/A11A3780A0257) · [<mark style="color:blue;">오큐라신안연고 0.3%</mark>](https://www.health.kr/drug/2019102100038) · [<mark style="color:blue;">타이레놀 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
-> _✽타이레놀 : 소화성궤양·심한 간/신장애·aspirin 천식 병력·TCA 복용 등 금기 확인 (☞ [통증](../220_/001_-pain.md)); 다른 acetaminophen 함유 제품과 중복 복용하지 않음._
+> _✽타이레놀 : 소화성궤양·심한 간/신장애·aspirin 천식 병력·TCA 복용 등 금기 확인 (☞_ [_통증_](../220_/001_-pain.md)_); 다른 acetaminophen 함유 제품과 중복 복용하지 않음._
 >
 > _✽이 처방례는 감염 소견이 없는 이물 제거 후 상피 결손에 적용함. 감염성 각막염 의심 시 당일 의뢰; 전방축농·천공 의심 또는 급격하고 심한 시력 저하 시 즉각 조치. 스테로이드 비함유 항생제 안연고 또는 점안액을 감염 위험에 따라 수일간 사용하며, 재진 시 상피 치유와 증상 경과에 따라 중단·변경함. 안연고의 윤활 효과와 각막 상피 독성을 함께 고려함. 오큐라신은 각막 상피 독성 가능성을 고려하여 대안으로 사용. 이물 완전 제거 후 각막·결막 손상과 감염 소견이 없으면 항생제 불필요. 통증은 경구 진통제를 우선하고, 통증이 지속되면 재평가함. 브로낙은 해당 적응증의 직접 근거가 제한되고 각막 치유 지연 위험이 있어 일반 처방례에서 제외하며, 필요한 경우 안과에서 개별 판단함. 스테로이드 복합 안연고와 마취 안약은 처방하지 않음_
 
@@ -306,7 +306,7 @@ _※ 2024년 ACEP는 엄격하게 선별한 성인 단순 각막 찰과상(simpl
 >
 > 약제 정보: [<mark style="color:blue;">오큐레보점안액 0.5%</mark>](https://health.kr/searchDrug/result_drug.asp?drug_cd=33yc4srelnsu1) · [<mark style="color:blue;">푸가신점안액 0.3%</mark>](https://health.kr/drug/A11A0030A0412) · [<mark style="color:blue;">타이레놀 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
-> _✽타이레놀 : 소화성궤양·심한 간/신장애·aspirin 천식 병력·TCA 복용 등 금기 확인 (☞ [통증](../220_/001_-pain.md)); 다른 acetaminophen 함유 제품과 중복 복용하지 않음._
+> _✽타이레놀 : 소화성궤양·심한 간/신장애·aspirin 천식 병력·TCA 복용 등 금기 확인 (☞_ [_통증_](../220_/001_-pain.md)_); 다른 acetaminophen 함유 제품과 중복 복용하지 않음._
 >
 > _✽이 처방례는 감염 소견이 없는 이물 제거 후 상피 결손에 적용함. 감염성 각막염 의심 시 당일 의뢰; 전방축농·천공 의심 또는 급격하고 심한 시력 저하 시 즉각 조치. 콘택트렌즈 착용자는 P. aeruginosa 각막 궤양 위험이 높으므로 항녹농균 범위의 점안액 우선 선택(대안 : 토브라점안액). 눈 패치 금지, 렌즈 착용 중단, 상피 치유 확인까지 매일 추적. 각막 침윤 여부를 반드시 확인. quinolone은 필요 최단 기간 사용._
 
@@ -365,7 +365,7 @@ _※ 2024년 ACEP는 엄격하게 선별한 성인 단순 각막 찰과상(simpl
 * \[Cochrane 2023] [Sulewski M, et al. Topical ophthalmic anesthetics for corneal abrasions. Cochrane Database Syst Rev. 2023;8:CD015091.](https://doi.org/10.1002/14651858.CD015091.pub2) - 국소 마취제의 통증·상피 치유·합병증 근거 확실성 평가 (본문 "Cochrane(2023)")
 * [Leslie L, et al. Topical ophthalmic anesthetics for corneal abrasions: findings from a Cochrane systematic review and meta-analysis. Commun Med. 2025;5:393.](https://doi.org/10.1038/s43856-025-00979-4) - 국소 마취제 외래 자가사용의 유효성·안전성 근거 한계
 * [American Academy of Ophthalmology, EyeWiki. Removal of Corneal Foreign Bodies.](https://eyewiki.org/Removal_of_Corneal_Foreign_Bodies) - 각막 이물 제거·관통 손상 감별 및 추적 (확인일 2026-10-11)
-* [American Academy of Ophthalmology, EyeWiki. Chemical (Alkali and Acid) Injury of the Conjunctiva and Cornea.](https://eyewiki.org/Chemical_(Alkali_and_Acid)_Injury_of_the_Conjunctiva_and_Cornea) - 화학물질 노출 후 세척·pH 재확인 및 잔류 입자 제거 (확인일 2026-12-12)
+* [American Academy of Ophthalmology, EyeWiki. Chemical (Alkali and Acid) Injury of the Conjunctiva and Cornea.](https://eyewiki.org/Chemical_\(Alkali_and_Acid\)_Injury_of_the_Conjunctiva_and_Cornea) - 화학물질 노출 후 세척·pH 재확인 및 잔류 입자 제거 (확인일 2026-12-12)
 * [MSD Manual Professional Version. How To Remove a Foreign Body From the Eye.](https://www.msdmanuals.com/professional/eye-disorders/how-to-do-eye-procedures/how-to-remove-a-foreign-body-from-the-eye) - 표면·박힌 이물 제거 방법과 주의사항 (확인일 2026-10-11)
 * \[Cornea 2026] [Lakshmipathy M, et al. Nine-Year Trends in Antibiotic Resistance of Culture-Proven Pseudomonas aeruginosa Keratitis at a Tertiary Eye Center. Cornea. 2026 Jan 29. Online ahead of print. doi:10.1097/ICO.0000000000004112.](https://pubmed.ncbi.nlm.nih.gov/41649840/) - 녹농균 감수성의 변동; 해외 단일기관 연구로 국내 내성률에 직접 적용하지 않음
 * \[CDC] [CDC. Clinical Guidance for Wound Management to Prevent Tetanus.](https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html) - 상처별 백신·TIG 기준(확인일 2026-11-13)
