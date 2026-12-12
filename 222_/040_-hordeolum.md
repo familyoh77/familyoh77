@@ -9,7 +9,7 @@
 
 <div align="left"><figure><img src="../.gitbook/assets/다래끼 비교.png" alt="" width="563"><figcaption><p align="center"><mark style="color:$info;">(AI 생성, 저자 편집)</mark></p></figcaption></figure></div>
 
-* **다래끼 참고 사진** ☞ [겉다래끼](https://my.clevelandclinic.org/health/diseases/17658-stye), [속다래끼](https://my.clevelandclinic.org/health/diseases/24478-internal-stye)
+* 다래끼 참고 사진 ☞ [겉다래끼](https://my.clevelandclinic.org/health/diseases/17658-stye), [속다래끼](https://my.clevelandclinic.org/health/diseases/24478-internal-stye)
 
 ### <mark style="color:orange;">겉다래끼 (외맥립종, External hordeolum, Stye)</mark>
 

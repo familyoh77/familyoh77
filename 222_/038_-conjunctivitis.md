@@ -14,7 +14,7 @@
 
 <figure><img src="../.gitbook/assets/결막염.webp" alt=""><figcaption><p align="center"><mark style="color:$info;">(AI 생성, 저자 편집)</mark></p></figcaption></figure>
 
-* **결막염 참고 사진** ☞ [Cleveland Clinic](https://my.clevelandclinic.org/health/diseases/pink-eye-conjunctivitis), [J Ophthalmic Vis Res 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7431717/)
+* 결막염 참고 사진 ☞ [Cleveland Clinic](https://my.clevelandclinic.org/health/diseases/pink-eye-conjunctivitis), [J Ophthalmic Vis Res 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7431717/)
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 

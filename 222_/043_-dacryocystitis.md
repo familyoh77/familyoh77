@@ -22,7 +22,7 @@
 
 <div align="left"><figure><img src="../.gitbook/assets/누낭염.png" alt="" width="563"><figcaption><p align="center"><mark style="color:$info;">(AI 생성, 저자 편집)</mark></p></figcaption></figure></div>
 
-* **누낭염 참고 사진** ☞ [Review of Optometry](https://www.reviewofoptometry.com/article/one-last-time)
+* 누낭염 참고 사진 ☞ [Review of Optometry](https://www.reviewofoptometry.com/article/one-last-time)
 
 ## <mark style="color:green;">원인</mark>
 

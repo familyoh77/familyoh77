@@ -6,7 +6,7 @@
 * 다른 이름 : meibomian cyst, 산립종
 * 발생 연령 : 모든 연령에서 발생하며 성인 30\~50세에 흔하며 소아에서도 흔함
 * 경과 : 작은 병변은 자연 흡수될 수 있으나 수 주\~수개월이 걸릴 수 있음; 드물게 이차 감염 또는 급성 염증이 동반될 수 있으며 재발·만성 경과를 보이기도 함
-* **콩다래끼 참고 사진/영상** ☞ [다래끼 비교 도해](040_-hordeolum.md), [All About Vision](https://www.allaboutvision.com/conditions/infections-allergies/stye/chalazion/), [Cleveland Clinic](https://my.clevelandclinic.org/health/diseases/17657-chalazion)
+* 콩다래끼 참고 사진/영상 ☞ [다래끼 비교 도해](040_-hordeolum.md), [All About Vision](https://www.allaboutvision.com/conditions/infections-allergies/stye/chalazion/), [Cleveland Clinic](https://my.clevelandclinic.org/health/diseases/17657-chalazion)
 
 ## <mark style="color:green;">원인</mark>
 

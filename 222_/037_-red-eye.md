@@ -32,7 +32,7 @@
 
 <figure><img src="../.gitbook/assets/눈충혈.png" alt=""><figcaption><p align="center"><strong>전형적인 충혈 분포를 비교한 모식도</strong> <mark style="color:$info;">(AI 생성, 저자 편집)</mark></p></figcaption></figure>
 
-* **Red eye 참고 사진** ☞ [West J Emerg Med 2017](https://escholarship.org/content/qt818221g2/qt818221g2_noSplash_ad1807310170ee01a2f41676a52b1424.pdf#page=5)
+* Red eye 참고 사진 ☞ [West J Emerg Med 2017](https://escholarship.org/content/qt818221g2/qt818221g2_noSplash_ad1807310170ee01a2f41676a52b1424.pdf#page=5)
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 

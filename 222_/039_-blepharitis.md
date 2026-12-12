@@ -11,7 +11,7 @@
 
 <figure><img src="../.gitbook/assets/눈꺼풀염.png" alt=""><figcaption><p align="center"><mark style="color:$info;">(AI 생성, 저자 편집)</mark></p></figcaption></figure>
 
-* **눈꺼풀염 참고 사진** ☞ [Cleveland Clinic](https://my.clevelandclinic.org/health/diseases/10032-blepharitis), [NHS](https://www.nhs.uk/conditions/blepharitis/), [Mayo Clinic](https://www.mayoclinic.org/diseases-conditions/blepharitis/symptoms-causes/syc-20370141)
+* 눈꺼풀염 참고 사진 ☞ [Cleveland Clinic](https://my.clevelandclinic.org/health/diseases/10032-blepharitis), [NHS](https://www.nhs.uk/conditions/blepharitis/), [Mayo Clinic](https://www.mayoclinic.org/diseases-conditions/blepharitis/symptoms-causes/syc-20370141)
 
 ## <mark style="color:green;">원인</mark>
 
@@ -208,8 +208,8 @@ flowchart TD
 
 <table><thead><tr><th width="120">질환</th><th>목적</th><th>온도·시간·횟수의 예</th><th>찜질 후 처치</th></tr></thead><tbody><tr><td><strong>누낭염</strong></td><td>보조적 증상 완화</td><td>편안하게 따뜻한 정도,<br>5~10분, 하루 수 회</td><td>밖으로 나온 분비물을 부드럽게 닦음;<br>누낭 부위 마사지·압박은 피함</td></tr><tr><td><strong>다래끼</strong></td><td>분비물 연화·배출 및 자연 배농 도움</td><td>40~43°C,<br>10~15분, 1일 3~4회</td><td>부드러운 눈꺼풀 마사지;<br>딱지·분비물 또는 동반 눈꺼풀염이 있으면 가장자리 세척</td></tr><tr><td><strong>콩다래끼</strong></td><td>meibum 연화·배출 촉진</td><td>40~43°C,<br>10~15분, 1일 3~4회</td><td>부드러운 마사지;<br>동반 눈꺼풀염·MGD 관리를 위한 가장자리 세척</td></tr><tr><td><strong>눈꺼풀염(안검염)</strong></td><td>딱지·분비물 연화, 가장자리 세정 보조;<br>MGD 동반 시 지질층 개선</td><td>40~43°C,<br>5~10분, 1일 1~2회(필요시 증가)</td><td>눈꺼풀 가장자리 세척;<br>MGD 동반 시 세척 전 부드러운 마사지</td></tr><tr><td><strong>MGD 동반 눈마름증</strong></td><td>meibum 연화·배출 촉진,<br>눈물막 안정화·증상 완화</td><td>40~43°C,<br>5~10분, 1일 1~2회</td><td>부드러운 마사지 → 눈꺼풀 가장자리 세척</td></tr></tbody></table>
 
-*위 수치는 실용적인 시행 예이며, 증상·피부 상태·사용 제품에 따라 조정함. 상용 제품은 제조사 지침을 따르고, 화상을 일으킬 정도의 열과 강한 압박을 피함.*\
-*콩다래끼가 줄어든 뒤에도 동반 눈꺼풀염·MGD 관리가 필요하면 온찜질을 1일 1\~2회로 줄여 유지할 수 있음.*
+_위 수치는 실용적인 시행 예이며, 증상·피부 상태·사용 제품에 따라 조정함. 상용 제품은 제조사 지침을 따르고, 화상을 일으킬 정도의 열과 강한 압박을 피함._\
+_&#xCF69;다래끼가 줄어든 뒤에도 동반 눈꺼풀염·MGD 관리가 필요하면 온찜질을 1일 1\~2회로 줄여 유지할 수 있음._
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
