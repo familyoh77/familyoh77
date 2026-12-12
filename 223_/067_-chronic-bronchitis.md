@@ -12,46 +12,46 @@
 * 유병률은 정의, 연령, 흡연 및 환경 노출에 따라 크게 다름. 흡연자에서 흔하지만 비흡연자에서도 발생 가능
 * 만성 객담 과분비는 폐 기능 저하, 호흡기 감염·악화 및 삶의 질 저하와 연관되지만, 폐기종·폐암·폐성심 등을 만성 기관지염 자체의 직접 합병증으로 단정하지 않음
 
-## <mark style="color:green;">원인 및 위험 인자</mark>
+## <mark style="color:green;">원인 및 위험인자</mark>
 
-* 흡연 : 가장 중요한 교정 가능 위험 인자. 궐련 외 전자담배·가열담배 등 흡입 노출도 확인
+* 흡연 : 가장 중요한 교정 가능 위험인자. 궐련 외 전자담배·가열담배 등 흡입 노출도 확인
 * 대기 오염 : 실내 조리·난방 연기, 실외 미세먼지·대기오염
 * 직업성 분진·흄(fume)·화학물질 : 광업, 용접, 목공, 섬유·건설업 등
 * 소아기 중증 호흡기 감염 및 폐 성장 저하 병력
-* 폐결핵 병력(결핵 후 폐손상) : 기류 제한·기관지확장증의 위험 인자이며 국내에서 특히 중요함
+* 폐결핵 병력(결핵 후 폐손상) : 기류 제한·기관지확장증의 위험인자이며 국내에서 특히 중요함
 * 천식, 기관지확장증, 위식도 역류 등은 만성 기침·객담의 감별 질환 또는 동반 악화 인자임
-* α₁-antitrypsin 결핍은 폐기종·COPD의 위험 인자
+* α₁-antitrypsin 결핍은 폐기종·COPD의 위험인자
   * 국내에서는 드물지만, COPD가 확인되면 연령·흡연력과 무관하게 일회 선별검사가 권고되며, 젊은 발병·비흡연·기저부 우세 폐기종·가족력이 있으면 특히 적극 평가. 순수 비폐쇄성 만성 기관지염 모두에 일률 적용하는 검사는 아님 <mark style="color:$info;">\[Alpha-1 Foundation 2016]</mark>
 
 ## <mark style="color:green;">임상 양상</mark>
 
 * 주 증상 : 만성 기침, 점액성 또는 점액농성 객담
-* 호흡 곤란·천명·운동능력 저하는 COPD, 천식, 기관지확장증 또는 심폐질환 동반 가능성을 시사
+* 호흡곤란·천명·운동능력 저하는 COPD, 천식, 기관지확장증 또는 심폐질환 동반 가능성을 시사
 * 청진은 정상일 수 있으며 호기 연장, 천명음, 거친 호흡음 또는 수포음이 들릴 수 있음
 
 #### <mark style="color:$primary;">증상의 급성 악화</mark>
 
-* COPD 급성 악화(exacerbation of COPD, ECOPD) : 수일에 걸쳐(통상 ≤14일) 호흡 곤란 및/또는 기침·객담이 평소보다 악화되는 사건; 빈호흡·빈맥이 동반될 수 있음
+* COPD 급성 악화(exacerbation of COPD, ECOPD) : 수일에 걸쳐(통상 ≤14일) 호흡곤란 및/또는 기침·객담이 평소보다 악화되는 사건; 빈호흡·빈맥이 동반될 수 있음
 * 기류 제한이 확인되지 않은 환자 : 증상이 급격히 악화되어도 곧바로 ECOPD로 진단하지 않고 급성 기관지염, 폐렴, 천식, 기관지확장증 악화, 폐색전증, 심부전, 기흉 등을 평가
-* 고전적 Anthonisen 3가지 증상 - 호흡 곤란 증가, 객담량 증가, 객담 농성 증가; 원래 악화의 유형 분류 기준이며, 현재는 확진 기준이 아니라 항생제 필요성 판단에 참고함
-* ECOPD 중증도는 투여한 약제나 입원 여부만으로 분류하지 않고 호흡 곤란 정도, 호흡수, 심박수, SaO₂, 의식상태와 필요시 CRP·동맥혈 가스 분석을 종합하여 평가
+* 고전적 Anthonisen 3가지 증상 - 호흡곤란 증가, 객담량 증가, 객담 농성 증가; 원래 악화의 유형 분류 기준이며, 현재는 확진 기준이 아니라 항생제 필요성 판단에 참고함
+* ECOPD 중증도는 투여한 약제나 입원 여부만으로 분류하지 않고 호흡곤란 정도, 호흡수, 심박수, SaO₂, 의식상태와 필요시 CRP·동맥혈 가스 분석을 종합하여 평가
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 새로 발생한 안정 시 심한 호흡 곤란, 문장 단위 대화 불가, 청색증  `중증 ECOPD` `급성 호흡부전`
+* 새로 발생한 안정 시 심한 호흡곤란, 문장 단위 대화 불가, 청색증  `중증 ECOPD` `급성 호흡부전`
 * SpO₂의 급격한 저하 또는 안정 시 ＜88%(재택 산소치료 환자는 평소 수치와 비교)  `급성 호흡부전`
 * 의식 변화, 심한 혼동, 졸림  `고탄산혈증`&#x20;
 * 호흡 보조근 사용, 역설적 흉복벽 운동, 호흡 피로  `환기부전`
-* 혈역학적 불안정, 새로 발생한 중증 부정맥, 지속되는 압박성 흉통 또는 갑작스러운 흉통과 심한 호흡 곤란  `폐색전증` `급성 관상동맥증후군` `기흉`&#x20;
-* 다량 객혈 또는 객혈과 호흡 곤란·저산소증·혈역학적 이상 동반
+* 혈역학적 불안정, 새로 발생한 중증 부정맥, 지속되는 압박성 흉통 또는 갑작스러운 흉통과 심한 호흡곤란  `폐색전증` `급성 관상동맥증후군` `기흉`&#x20;
+* 다량 객혈 또는 객혈과 호흡곤란·저산소증·혈역학적 이상 동반  `대량 객혈`
 * 동맥혈 가스 분석상 급성 호흡성 산증  `급성 고탄산성 호흡부전`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* 새로 발생하거나 평소보다 악화된 안정 시 호흡 곤란, 호흡수·심박수의 뚜렷한 증가, 지속되는 고열  `ECOPD` `폐렴`
-* 평소보다 새로 감소한 SpO₂(88% 이상 포함)와 호흡 곤란 악화  `ECOPD` `폐렴`
+* 새로 발생하거나 평소보다 악화된 안정 시 호흡곤란, 호흡수·심박수의 뚜렷한 증가, 지속되는 고열  `ECOPD` `폐렴`
+* 평소보다 새로 감소한 SpO₂(88% 이상 포함)와 호흡곤란 악화  `ECOPD` `폐렴`
 * 위 즉각 조치 항목에 해당하지 않는 새 흉통 또는 편측 호흡음 감소  `폐렴` `기흉` `폐색전증` `급성 심장질환`
 * 새로 발생한 소량 객혈  `폐암` `폐결핵` `기관지확장증`&#x20;
 * 중증 COPD 또는 재택 산소치료 환자의 평소보다 뚜렷한 증상 악화  `중등도~중증 ECOPD`&#x20;
@@ -62,14 +62,14 @@
 * 원인 불명의 체중 감소·야간 발한  `폐암` `폐결핵`
 * COPD 환자에서 최근 1년 내 중등도 이상 악화 ≥1회  `악화 재발 위험`
 * COPD가 확인되지 않은 상태에서 반복되는 호흡기 증상 악화  `천식` `기관지확장증`
-* 진행하는 운동 시 호흡 곤란, 활동 시 산소포화도 저하  `COPD` `간질성 폐질환`
+* 진행하는 운동 시 호흡곤란, 활동 시 산소포화도 저하  `COPD` `간질성 폐질환`
 * 금연 실패 또는 직업·환경 노출 지속  `COPD 진행 위험` `폐암 위험`
 * 만성 다량 농성 객담 또는 반복 폐렴  `기관지확장증` `비결핵항산균 폐질환`
 
 ## <mark style="color:green;">진단</mark>
 
 * 임상 진단 : 다른 원인을 배제한 후 2년 연속으로 각각 연간 ≥3개월 동안 지속되는 기침·객담
-  * 위 정의는 만성 기관지염의 고전적 분류 기준임. 성인에서 기침이 ≥8주 지속되면 만성 기침 평가를 시작하며, 진단·치료를 위해 2년을 기다리지 않음 (☞ [기침](../220_/006_-cough.md))
+  * 위 정의는 만성 기관지염의 고전적 분류 기준임. 성인에서 기침이 8주를 넘어 지속되면 만성 기침 평가를 시작하며, 진단·치료를 위해 2년을 기다리지 않음 (☞ [기침](../220_/006_-cough.md))
 * 병력 : 흡연력(pack-year), 전자담배·가열담배, 직업·환경 노출, 복용약(ACE 억제제 등), 천식·알레르기, 역류, 반복 감염·결핵 병력 확인
 * 폐기능 검사(spirometry) : COPD·천식 등 기류 제한 유무를 확인하기 위해 시행
   * COPD는 임상적으로 의심되는 환자에서 기관지확장제 투여 후 FEV₁/FVC ＜0.70으로 확인
@@ -90,7 +90,7 @@
 
 ### <mark style="color:orange;">감별</mark>
 
-<table data-search="false"><thead><tr><th width="159">질환</th><th>주요 감별점</th><th>확인 방법</th></tr></thead><tbody><tr><td><strong>급성 기관지염</strong></td><td>급성 경과, 상기도 감염 후 발생, 대부분 자연 호전</td><td>임상 경과, 필요시 폐렴 배제</td></tr><tr><td><strong>COPD</strong></td><td>노출력, 지속 호흡 곤란·기침·객담, 지속성 기류 제한</td><td>기관지확장제 투여 후 spirometry</td></tr><tr><td><strong>천식</strong></td><td>증상과 기류 제한의 변동성, 야간·새벽 악화, 유발인자</td><td>Spirometry 가역성, PEF 변동성 등</td></tr><tr><td><strong>천식과 COPD 동반</strong></td><td>천식의 임상적 특징과 COPD의 지속성 기류 제한이 함께 존재</td><td>각 질환의 진단기준으로 평가; 호산구만으로 진단하지 않음</td></tr><tr><td><strong>비천식성 호산구성 기관지염</strong></td><td>기류 폐쇄·기도과민성 없이 지속되는 기침과 기도 호산구성 염증</td><td>필요시 유도객담 호산구, 기도과민성 검사; 혈중 호산구만으로 확진하지 않음</td></tr><tr><td><strong>상기도 기침 증후군(UACS)</strong></td><td>비강 증상, 후비루감, 목 이물감·헛기침</td><td>비강·인후두 평가, 원인별 치료 반응</td></tr><tr><td><strong>위식도 역류 질환(GERD)</strong></td><td>속쓰림·산 역류, 식후 또는 누울 때 악화</td><td>전형적 역류증상 평가; 필요시 추가검사</td></tr><tr><td><strong>기관지확장증</strong></td><td>만성 다량 농성 객담, 반복 폐렴, 객혈</td><td>흉부 HRCT, 객담 배양</td></tr><tr><td><strong>폐결핵</strong><br><strong>·비결핵항산균증</strong></td><td>체중 감소, 야간 발한, 혈담, 노출력 또는 구조적 폐질환</td><td>흉부 영상, 객담 도말·배양·분자검사</td></tr><tr><td><strong>폐암</strong></td><td>새로운 기침 변화, 혈담, 체중 감소, 쉰 목소리, 흡연력</td><td>흉부 CT, 필요시 기관지경·조직검사</td></tr><tr><td><strong>심부전</strong></td><td>기좌호흡, 야간 호흡 곤란, 부종, 수포음</td><td>BNP/NT-proBNP, 심전도, 심초음파 등</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="159">질환</th><th>주요 감별점</th><th>확인 방법</th></tr></thead><tbody><tr><td><strong>급성 기관지염</strong></td><td>급성 경과, 상기도 감염 후 발생, 대부분 자연 호전</td><td>임상 경과, 필요시 폐렴 배제</td></tr><tr><td><strong>COPD</strong></td><td>노출력, 지속 호흡곤란·기침·객담, 지속성 기류 제한</td><td>기관지확장제 투여 후 spirometry</td></tr><tr><td><strong>천식</strong></td><td>증상과 기류 제한의 변동성, 야간·새벽 악화, 유발인자</td><td>Spirometry 가역성, PEF 변동성 등</td></tr><tr><td><strong>천식과 COPD 동반</strong></td><td>천식의 임상적 특징과 COPD의 지속성 기류 제한이 함께 존재</td><td>각 질환의 진단기준으로 평가; 호산구만으로 진단하지 않음</td></tr><tr><td><strong>비천식성 호산구성 기관지염</strong></td><td>기류 폐쇄·기도과민성 없이 지속되는 기침과 기도 호산구성 염증</td><td>필요시 유도객담 호산구, 기도과민성 검사; 혈중 호산구만으로 확진하지 않음</td></tr><tr><td><strong>상기도 기침 증후군(UACS)</strong></td><td>비강 증상, 후비루감, 목 이물감·헛기침</td><td>비강·인후두 평가, 원인별 치료 반응</td></tr><tr><td><strong>위식도 역류 질환(GERD)</strong></td><td>속쓰림·산 역류, 식후 또는 누울 때 악화</td><td>전형적 역류증상 평가; 필요시 추가검사</td></tr><tr><td><strong>기관지확장증</strong></td><td>만성 다량 농성 객담, 반복 폐렴, 객혈</td><td>흉부 HRCT, 객담 배양</td></tr><tr><td><strong>폐결핵</strong><br><strong>·비결핵항산균증</strong></td><td>체중 감소, 야간 발한, 혈담, 노출력 또는 구조적 폐질환</td><td>흉부 영상, 객담 도말·배양·분자검사</td></tr><tr><td><strong>폐암</strong></td><td>새로운 기침 변화, 혈담, 체중 감소, 쉰 목소리, 흡연력</td><td>흉부 CT, 필요시 기관지경·조직검사</td></tr><tr><td><strong>심부전</strong></td><td>기좌호흡, 야간 호흡곤란, 부종, 수포음</td><td>BNP/NT-proBNP, 심전도, 심초음파 등</td></tr></tbody></table>
 
 ***
 
@@ -112,11 +112,11 @@ flowchart TD
 style A fill:#eeeeee,stroke:#888888,stroke-width:2px
 classDef yellow fill:#fff9c4,stroke:#ffe082
 class B,E,K yellow
-classDef L_red fill:#ffcdd2,stroke:#c62828,stroke-width:2px
+classDef L_red fill:#f8d7da,stroke:#dc3545
 class C L_red
 classDef sky fill:#e3f2ff,stroke:#2196f3
 class F,H,I,L,M,N sky
-style J fill:#fde8f0,stroke:#e91e8c
+style J fill:#fdebd0,stroke:#e67e22
 ```
 
 <p align="center"><strong>만성 기관지염 진단·치료 알고리듬</strong></p>
@@ -138,7 +138,7 @@ style J fill:#fde8f0,stroke:#e91e8c
 * 기류 제한이 없으면 COPD 흡입제·전신 스테로이드·항생제의 경험적 장기 투여를 하지 않고 다른 원인과 동반 질환을 치료
 * [예방접종](../231_/210_-vaccination.md) : 연령·기저질환·국내 권고에 따라 인플루엔자, 코로나19, 폐렴구균, RSV 등 접종 여부 확인
 
-## ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
+## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
 * [금연 치료](../230_/190_-smoking.md) : 행동 상담과 함께 니코틴 대체요법, varenicline 또는 bupropion 중 환자에게 적절한 약제를 선택; 필요한 경우 근거가 있는 병합요법 고려
 * 직업·환경 노출 감소 : 작업장 환기·보호구, 간접흡연 회피, 미세먼지 고농도 노출 최소화
@@ -183,16 +183,11 @@ style J fill:#fde8f0,stroke:#e91e8c
 * theophylline 등 methylxanthine은 치료역이 좁고 약물상호작용이 많아 COPD 유지치료에 일상적으로 권하지 않음
 
 {% hint style="info" %}
-**COPD 만성 기관지염 표현형의 추가 치료** : 적절한 유지 흡입치료에도 악화가 반복되는 COPD에서 고려하며 호흡기내과와 협의함 (☞ [COPD](072_-copd.md))
+**COPD 만성 기관지염 표현형의 추가 치료** : 적절한 유지 흡입치료에도 악화가 반복되는 COPD에서 호흡기내과와 협의하여 고려함. 적응·허가·급여 기준과 용법은 COPD 챕터를 따름 (☞ [COPD](072_-copd.md#biologic-therapy))
 
-* roflumilast : 500 ㎍ qd <mark style="color:blue;">\[닥사스]</mark> - GOLD 2026 추적 치료에서는 LABA/LAMA 또는 ICS/LABA/LAMA 유지치료에도 악화가 지속되는 COPD 중 만성 기관지염 증상과 FEV₁ ＜50% 예측치를 동반한 환자에서 추가를 고려함. 특히 이전 입원을 요한 급성 악화 병력이 있는 경우 고려 가치가 높으나, 입원 병력을 모든 환자의 필수조건으로 해석하지 않음 <mark style="color:$info;">\[GOLD 2026]</mark>
-  * 국내 허가 : 증상 악화 병력이 있고 만성 기관지염을 수반한 중증 COPD에서 기관지확장제의 부가 유지요법
-  * 국내 급여 : 위 허가 범위에서 ① FEV₁ ＜50% 예측치 또는 ② β₂ 작용제·항콜린제 등의 지속 투여에도 연 ≥2회 악화 시 투여소견서로 인정하며, LABA 또는 LAMA 1종과 병용하는 기준임. 임상 지침의 선택 기준과 급여 조건을 구분함 <mark style="color:$info;">\[심평원 고시 제2021-270호]</mark>
-  * 체중 감소·설사·불면·우울 증상을 관찰함. 성분 과민증, Child-Pugh B·C, 자살 관념·행동 관련 우울증 병력, 중증 면역학적 질환·급성 감염, 암(기저세포암종 제외), 면역억제제 투여(단기 전신 스테로이드 제외), 잠복 감염, NYHA III·IV 심부전 등은 국내 허가상 금기임
-* dupilumab : 300 ㎎ 2주 간격 피하주사 <mark style="color:blue;">\[듀피젠트]</mark> - 국내 허가는 ICS/LABA/LAMA 삼제요법(ICS가 적절하지 않으면 LABA/LAMA)으로 조절되지 않는 혈중 호산구 증가 COPD의 추가 유지치료. 만성 기관지염 증상이 있고 호산구 ≥300/μL인 COPD에서 악화 감소와 폐기능·삶의 질 개선이 확인됨 <mark style="color:$info;">\[N Engl J Med 2023, 2024]</mark>
-* mepolizumab : 100 ㎎ 4주 간격 피하주사(오토인젝터) <mark style="color:blue;">\[누칼라오토인젝터주]</mark> - 2026-10-22 변경된 국내 허가에 성인에서 ICS/LABA/LAMA로 적절히 조절되지 않는 혈중 호산구 증가 COPD의 추가 유지요법이 포함됨. GOLD 2026은 삼제요법 중 악화가 지속되고 호산구 ≥300/μL인 환자에서 만성 기관지염 유무와 관계없이 고려함 <mark style="color:$info;">\[N Engl J Med 2025; GOLD 2026]</mark>
-* 주요 생물학제제 임상시험은 최적 삼제요법에도 지난 1년 **중등도 악화 ≥2회 또는 중증 악화 ≥1회**가 있었고 혈중 호산구 ≥300/μL인 환자를 주로 대상으로 함. 이는 근거가 확보된 시험 대상의 조건이며, 국내 허가 문구나 Group E 분류 기준과 동일한 뜻은 아님 <mark style="color:$info;">\[GOLD 2026, Fig 3.11]</mark>
-* 두 생물학제제 모두 비폐쇄성 만성 기관지염이나 급성 악화의 구제치료에는 사용하지 않음. 국내 허가 문구와 임상시험의 호산구 수치·악화력 기준을 구분하고, 확인한 mepolizumab 급여 고시(제2026-133호)는 중증 호산구성 천식 대상이며 COPD 급여를 명시하지 않음. COPD 허가가 곧 급여 적용을 뜻하지 않으므로 처방 시점의 최신 고시를 확인함
+* roflumilast : 만성 기관지염 증상과 FEV₁ ＜50% 예측치를 동반하고 이전 중증 악화 병력이 있는 COPD에서 추가 고려
+* dupilumab·mepolizumab : 삼제요법에도 악화가 지속되는 혈중 호산구 증가 COPD에서 추가 고려
+* 두 생물학제제 모두 비폐쇄성 만성 기관지염이나 급성 악화의 구제치료에는 사용하지 않음
 {% endhint %}
 
 ### <mark style="color:orange;">기관지확장제 - COPD 급성 악화 시</mark>&#x20;
@@ -215,25 +210,17 @@ style J fill:#fde8f0,stroke:#e91e8c
 
 * 비폐쇄성 만성 기관지염의 단순 증상 악화나 객담 색 변화만으로 항생제를 routine 처방하지 않음
 * COPD 급성 악화에서 다음 중 하나에 해당하면 항생제 투여 <mark style="color:$info;">\[GOLD 2026]</mark>
-  * 객담 농성 증가와 함께 호흡 곤란 증가·발열·객담량 증가 중 ≥1개가 동반됨
+  * 객담 농성 증가와 함께 호흡곤란 증가·발열·객담량 증가 중 ≥1개가 동반됨
   * 이전 급성 악화 시 객담배양 양성 병력이 있음 - GOLD 2026의 항생제 고려 조건이지만, 과거 균종·감수성, 집락화 가능성 및 현재 감염 소견을 종합하여 처방 여부와 항생제를 결정함
   * 비침습 또는 침습 기계환기가 필요함
 * CRP, 최근 항생제 사용, 과거 배양 결과와 악화의 중증도는 항생제 필요성 판단과 약제 선택에 함께 참고함. procalcitonin 단독 기준으로 항생제 투여·보류를 결정하지 않음 <mark style="color:$info;">\[GOLD 2026; NICE NG114]</mark>
 * 지역 내성률, 최근 항생제 사용, 과거 배양 결과, 알레르기와 동반 질환을 고려하여 선택
 * 객담배양은 잦은 악화, 중증 기류 제한, 기계환기, 기관지확장증, 과거 _Pseudomonas_ 검출 또는 치료 실패 시 시행
 * 외래 치료 기간은 통상 5일 이내이며(약제별 요법을 따름), 48\~72시간 후 반응을 확인함
-* amoxicillin 단독은 일부 지침의 선택지이지만, 지역 감수성과 β-lactamase 생성균(_H. influenzae, M. catarrhalis_) 위험을 고려하여 선택함
-* amoxicillin/clavulanate : 500/125 ㎎(총 625 ㎎) tid × 5일 <mark style="color:blue;">\[오구멘틴]</mark>&#x20;
-  * 금기 : 페니실린 과민증·중증 β-lactam 과민반응 병력 및 이 약 관련 황달·간장애 병력
-  * 신기능 저하 시 용량·간격 조정
-* doxycycline : 첫날 100 ㎎ bid, 이후 100 ㎎ qd × 4일(총 5일) <mark style="color:blue;">\[모노신]</mark> <mark style="color:$info;">\[NICE NG114]</mark>&#x20;
-  * 중증 감염에서는 100 ㎎ bid 유지가 가능하나 외래 단순 악화에 일률 적용하지 않음
-  * 임부·수유부·12세 미만에서 금기&#x20;
-* azithromycin : 500 ㎎(250 ㎎ 2정) qd × 3일 <mark style="color:blue;">\[지스로맥스]</mark>&#x20;
-  * QT 연장·저칼륨혈증·약물상호작용과 국내 내성률을 고려하여 선택적으로 사용
-  * 예방 목적으로 macrolide를 복용 중이면 다른 계열을 선택
-* fluoroquinolone : 중대한 이상반응·내성 선택 및 결핵 진단 지연 위험을 고려하여 다른 적절한 대안이 없을 때만 선택
-* _Pseudomonas_ 위험이 높으면 표준 경구 요법을 그대로 적용하지 않고 배양 결과와 중증도에 맞춰 결정
+* 약제 선택·용량은 COPD 챕터의 기준을 따름 (☞ [COPD](072_-copd.md))
+  * 1차 : amoxicillin, doxycycline 또는 clarithromycin 경구 5일 <mark style="color:$info;">\[NICE NG114]</mark>
+  * 대체 : 치료 실패 위험이 높으면 amoxicillin/clavulanate 등을 고려하며, fluoroquinolone은 다른 적절한 대안이 없을 때만 선택
+  * 예방 목적으로 macrolide를 복용 중이면 다른 계열을 선택하고, _Pseudomonas_ 위험이 높으면 배양 결과와 중증도에 맞춰 결정
 
 ### <mark style="color:orange;">전신 스테로이드 - COPD 급성 악화</mark>
 
@@ -294,11 +281,11 @@ J44.1은 급성 악화를 동반한 COPD 코드임. 폐활량검사와 임상 �
 > **처방례 3. COPD 급성 악화 - 항생제 적응증 충족**
 >
 > ```
-> 오구멘틴 625 ㎎/T    3T  #3  × 5일
+> 파목신캡슐 500 ㎎/C   3C  #3  × 5일
 > 벤토린 에보할러      1~2 puffs  prn
 > ```
 >
-> _✽ 객담 농성 증가와 함께 호흡 곤란·발열·객담량 증가 중 하나 이상이 있을 때의 예임. 페니실린 과민증·이 약 관련 간장애 병력과 신기능을 확인하고, 중등도 이상 악화에서는 전신 스테로이드 필요성을 별도로 판단함. 최근 항생제, 과거 배양 결과와 지역 내성률을 고려함. 48\~72시간 후 호전이 없으면 폐렴·내성균·기관지확장증 등 다른 원인을 재평가함._
+> _✽ 객담 농성 증가와 함께 호흡곤란·발열·객담량 증가 중 하나 이상이 있을 때의 예임(1차 약제 선택은 COPD 챕터 기준). 페니실린 과민증을 확인하고, 중등도 이상 악화에서는 전신 스테로이드 필요성을 별도로 판단함. 최근 항생제, 과거 배양 결과와 지역 내성률을 고려함. 48\~72시간 후 호전이 없으면 폐렴·내성균·기관지확장증 등 다른 원인을 재평가함._
 
 > **처방례 4. COPD 중등도 급성 악화 - 전신 스테로이드 추가**
 >
@@ -313,13 +300,13 @@ J44.1은 급성 악화를 동반한 COPD 코드임. 폐활량검사와 임상 �
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-> **항생제(오구멘틴, 모노신, 지스로맥스)에 대하여**
+> **항생제(파목신, 모노신, 클래리시드)에 대하여**
 >
 > 1. 처방된 용량과 기간을 지켜 복용하고 남은 약을 보관하거나 다른 사람과 나누어 복용하지 마십시오.
-> 2. 오구멘틴은 식사 시작 시 복용하면 위장 불편을 줄일 수 있습니다.
-> 3. 심한 설사, 전신 발진·호흡 곤란 등 이상반응이 나타나면 복용을 중단하고 즉시 진료받으십시오.
+> 2. 파목신은 식사와 관계없이 복용할 수 있으며, 위장 불편이 있으면 식후에 복용하십시오.
+> 3. 심한 설사, 전신 발진·호흡곤란 등 이상반응이 나타나면 복용을 중단하고 즉시 진료받으십시오.
 > 4. 모노신(독시사이클린)은 충분한 물과 함께 복용하고 복용 직후 눕지 마십시오. 햇빛에 피부가 민감해질 수 있으며, 철분제·칼슘제·제산제와는 시간 간격을 두고 복용하십시오.
-> 5. 지스로맥스 복용 중 두근거림, 어지럼, 실신이 나타나면 즉시 진료받으십시오.
+> 5. 클래리시드 복용 중 두근거림, 어지럼, 실신이 나타나면 즉시 진료받으십시오. 고지혈증약 등 다른 약을 복용 중이면 처방 전에 알려 주십시오.
 > 6. 48\~72시간 후에도 호전되지 않거나 악화되면 다시 내원하십시오.
 
 > **스테로이드(소론도)에 대하여**
@@ -345,10 +332,10 @@ J44.1은 급성 악화를 동반한 COPD 코드임. 폐활량검사와 임상 �
 >
 > * 안정 시에도 숨이 차거나 입술·손발이 파래지는 경우 - **즉시 응급실**
 > * 의식이 흐려지거나 문장 단위로 말하기 어려운 경우 - **즉시 응급실**
-> * 많은 양의 피를 기침으로 뱉거나 혈담과 호흡 곤란·어지럼이 동반되는 경우 - **즉시 응급실**
+> * 많은 양의 피를 기침으로 뱉거나 혈담과 호흡곤란·어지럼이 동반되는 경우 - **즉시 응급실**
 > * 소량이라도 새로 혈담이 생기거나 산소포화도가 평소보다 낮아지고 숨참이 악화된 경우 - **당일 평가**
 > * 치료 48\~72시간 후에도 호전되지 않는 경우 - **당일 평가**
-> * 고열 또는 새로운 흉통이 발생하는 경우 - **당일 평가**(심한 흉통이나 심한 호흡 곤란 등 위험 소견은 즉시 응급실)
+> * 고열 또는 새로운 흉통이 발생하는 경우 - **당일 평가**(심한 흉통이나 심한 호흡곤란 등 위험 소견은 즉시 응급실)
 
 ***
 
@@ -366,19 +353,14 @@ J44.1은 급성 악화를 동반한 COPD 코드임. 폐활량검사와 임상 �
 * [Zheng JP, et al. Twice daily N-acetylcysteine 600 mg for exacerbations of COPD (PANTHEON). Lancet Respir Med. 2014.](https://doi.org/10.1016/S2213-2600%2814%2970019-0) - 고용량 NAC의 COPD 악화 감소 연구
 * [Zhou Y, et al. Effect of high-dose N-acetylcysteine on exacerbations and lung function in patients with mild-to-moderate COPD. Nat Commun. 2024.](https://doi.org/10.1038/s41467-024-51079-1) - 600 ㎎ bid 투여에서 전체 악화율·폐기능 개선 미입증
 * [Papadopoulou E, et al. Mucolytics for acute exacerbations of chronic obstructive pulmonary disease: a meta-analysis. Eur Respir Rev. 2023.](https://doi.org/10.1183/16000617.0141-2022) - 급성 악화 중 점액용해제 보조요법의 치료 성공·증상 개선과 한계
-* [Sciurba FC, et al. Mepolizumab to Prevent Exacerbations of COPD with an Eosinophilic Phenotype (MATINEE). N Engl J Med. 2025.](https://doi.org/10.1056/NEJMoa2413181) - 삼제요법 중 악화가 지속되는 호산구성 COPD의 추가 유지치료
-* [Bhatt SP, et al. Dupilumab for COPD with type 2 inflammation indicated by eosinophil counts (BOREAS). N Engl J Med. 2023.](https://doi.org/10.1056/NEJMoa2303951) - 만성 기관지염 증상·호산구 증가 COPD에서 dupilumab의 악화 감소
-* [Bhatt SP, et al. Dupilumab for COPD with blood eosinophil evidence of type 2 inflammation (NOTUS). N Engl J Med. 2024.](https://doi.org/10.1056/NEJMoa2401304) - BOREAS 결과의 재현
 * [Alpha-1 Foundation. The Diagnosis and Management of Alpha-1 Antitrypsin Deficiency in the Adult. 2016.](https://journal.copdfoundation.org/jcopdf/id/1115/The-Diagnosis-and-Management-of-Alpha-1-Antitrypsin-Deficiency-in-the-Adult) - 연령·인종과 관계없이 COPD 환자의 α₁-antitrypsin 결핍 검사 권고
 * [BTS. Guideline for oxygen use in adults in healthcare and emergency settings. 2017.](https://doi.org/10.1136/thoraxjnl-2016-209729) - 고탄산혈증 위험 환자의 조절 산소 투여와 혈액가스 평가
 * [국립암센터. 국가암검진사업.](https://www1.ncc.re.kr/main.ncc?uri=manage01_4) - 국가폐암검진의 연령·흡연력·검진 주기 및 기존 수검자의 금연 후 조건
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인
-* [건강보험심사평가원. Roflumilast 경구제 급여기준, 고시 제2021-270호(2021.11.1. 시행).](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20211101\&mtgMtrRegSno=0002\&sno=4) - FEV₁·악화력 및 LABA/LAMA 병용 조건
-* [건강보험심사평가원. Mepolizumab 주사제 급여기준, 고시 제2026-133호(2026.7.1. 시행).](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701\&mtgMtrRegSno=0004\&sno=1) - 중증 호산구성 천식의 급여기준이며, 해당 고시에는 COPD 급여가 명시되지 않음
-* 허가·급여 확인일 : 2026-10-25. 누칼라오토인젝터주 2026-10-22 변경 허가의 성인 COPD 적응증과 100 ㎎ 매 4주 용량을 확인함. 생물학제제의 COPD 급여 신설 여부는 처방 시점의 최신 고시를 다시 확인함
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
@@ -420,5 +402,5 @@ J44.1은 급성 악화를 동반한 COPD 코드임. 폐활량검사와 임상 �
 
 * 안정 상태에서도 숨이 차거나 입술·손발이 파래지는 경우
 * 의식이 흐려지거나 말하기 어려울 정도로 숨이 찬 경우
-* 많은 양의 피를 기침으로 뱉거나 혈담과 호흡 곤란·어지럼이 함께 나타나는 경우
-* 흉통, 한쪽 가슴의 갑작스러운 통증 또는 호흡 곤란이 새로 생기는 경우
+* 많은 양의 피를 기침으로 뱉거나 혈담과 호흡곤란·어지럼이 함께 나타나는 경우
+* 흉통, 한쪽 가슴의 갑작스러운 통증 또는 호흡곤란이 새로 생기는 경우

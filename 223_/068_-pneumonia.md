@@ -6,7 +6,7 @@
   * 소아, 중증 면역저하자 및 병원획득폐렴은 별도 지침에 따라 평가·치료
 * 폐렴 : 감염에 의해 terminal bronchiole 이하 폐 실질에 염증과 새로운 침윤이 발생하는 질환
   * 약물·방사선·과민반응 등에 의한 비감염성 폐장염(pneumonitis)과 구분
-* 경과 : 적절히 치료해도 증상별 회복 속도가 다름. 발열은 대개 1주 이내 호전하지만 기침·호흡 곤란은 수 주, 피로는 수개월 지속될 수 있으며, 영상학적 음영 소실은 임상 증상보다 늦음
+* 경과 : 적절히 치료해도 증상별 회복 속도가 다름. 발열은 대개 1주 이내 호전하지만 기침·호흡곤란은 수 주, 피로는 수개월 지속될 수 있으며, 영상학적 음영 소실은 임상 증상보다 늦음
 * 재발성 폐렴 : 각 발병 사이 임상적·영상학적 호전이 확인된 별개 폐렴의 반복
   * 동일 부위 반복 시 기관지 폐쇄·이물·종양, 서로 다른 부위 반복 시 흡인·면역 저하·기관지확장증 등을 평가
 
@@ -31,7 +31,7 @@
 **흡인 후 항생제 선택** : 위 내용물의 급성 흡인에 의한 화학적 흡인성 폐장염은 24\~48시간 내 지지 치료만으로 호전할 수 있어 일률적인 항생제가 필요하지 않음. 감염성 흡인성 폐렴에는 표준 CAP 항생제를 사용하고, 폐농양·농흉이 의심되는 경우에만 추가 혐기성균 치료를 고려
 {% endhint %}
 
-### <mark style="color:orange;">위험 인자</mark>
+### <mark style="color:orange;">위험인자</mark>
 
 * 흡연
 * 영양 결핍, 면역 저하
@@ -42,7 +42,7 @@
 
 ## <mark style="color:green;">임상 양상</mark>
 
-* 호흡기 : 기침, 가래, 호흡 곤란, (심호흡 시) 흉부 불편감 또는 통증; crackle, rhonchi, 비대칭 호흡음, egophony, 타진상 둔탁음
+* 호흡기 : 기침, 가래, 호흡곤란, (심호흡 시) 흉부 불편감 또는 통증; crackle, rhonchi, 비대칭 호흡음, egophony, 타진상 둔탁음
 * 소화기 : 구역, 구토, 설사, 복통
 * 전신 : 빈맥, 발열, 피로, 두통, 근육통
   * 고령에서는 발열 등의 임상 증상이 뚜렷하지 않을 수 있음
@@ -52,12 +52,12 @@
 * 급격한 고열·화농성 가래·국소 crackle은 세균성 폐렴을 시사
 * 마른기침·두통·근육통과 함께 초기에 청진 이상이 없거나 경미한 경우(영상 소견에 비해 청진 소견이 적음)는 바이러스 또는 비전형적 세균을 시사
 * 임상 양상만으로 전형적 세균·비전형적 세균·바이러스를 신뢰성 있게 구별할 수 없으며, 이를 단독으로 항생제 계열 선택의 기준으로 사용하지 않음
-* 경험적 항생제는 치료 장소와 중증도, 동반 질환, 최근 항생제 사용, 지역 내성, MRSA·녹농균 위험 인자, 바이러스 검사 결과와 약물 금기를 종합하여 선택
+* 경험적 항생제는 치료 장소와 중증도, 동반 질환, 최근 항생제 사용, 지역 내성, MRSA·녹농균 위험인자, 바이러스 검사 결과와 약물 금기를 종합하여 선택
 
 #### <mark style="color:$primary;">마이코플라스마 폐렴</mark>
 
 * 마른기침, 가벼운 인두염, 미열, 오한, 설사 등 가벼운 증상으로 시작
-* 호흡 곤란은 드묾, 초기에 청진 소견이 뚜렷하지 않음
+* 호흡곤란은 드묾, 초기에 청진 소견이 뚜렷하지 않음
 
 {% hint style="warning" %}
 **국내&#x20;**_**M. pneumoniae**_**&#x20;macrolide 내성 주의** : 국내 소아에서 높은 내성률이 보고되지만 이를 성인 내성률에 그대로 적용할 수는 없음. 성인에서는 지역 역학과 임상 반응을 함께 판단하고, macrolide 치료 후 48\~72시간에도 호전이 없으면 진단·중증도·합병증을 재평가한 뒤 doxycycline 또는 respiratory fluoroquinolone 전환을 고려
@@ -67,22 +67,23 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 호흡수 ≥30/분, 늑간 함몰, 청색증  `중증 폐렴` `호흡 부전`
-* SpO₂ ＜90% (＜92%도 주의)  `저산소혈증`
+* 호흡수 ≥30/분, 늑간 함몰, 청색증  `중증 폐렴` `호흡부전`
+* SpO₂ ＜90%  `저산소혈증`
 * 수축기혈압 ＜90 ㎜Hg 또는 심박수 ≥125/분  `패혈증` `패혈성 쇼크`
 * 의식 저하 또는 혼란  `중증 폐렴` `패혈증`
-* 치료 중 호흡 곤란·산소화·의식·혈압이 악화됨  `치료 실패` `중증 폐렴`
+* 치료 중 호흡곤란·산소화·의식·혈압이 악화됨  `치료 실패` `중증 폐렴`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
+* **(당일)** SpO₂ 90\~92% 또는 기저치보다 의미 있는 저하  `저산소혈증`
 * **(당일)** CRB-65 ≥2점 또는 PSI ≥91점  `입원 평가 필요`
 * **(당일)** 치료 48\~72시간 후에도 뚜렷한 호전이 없음  `치료 실패` `농흉` `진단 오류`
+* **(당일)** 흉막성 흉통과 빈맥이 있으나 CXR 소견이 경미함  `폐색전증`
 * CRB-65 1점 또는 PSI 71\~90점이면서 산소화·경구 섭취·돌봄 여건이 불확실함  `중등증 폐렴`
 * 흉부 X선상 다엽 침범 또는 흉막 삼출  `중증 폐렴` `농흉`
 * 심한 구토, 경구 섭취 곤란, 탈수  `경구 치료 실패`
 * 고령(≥65세) 또는 면역 저하 환자의 중등증 이상 증상  `중증 폐렴`
 * 2주 이상 기침, 체중 감소, 야간 발한, 상엽 공동  `폐결핵`
-* **(당일)** 흉막성 흉통과 빈맥이 있으나 CXR 소견이 경미함  `폐색전증`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
@@ -103,8 +104,7 @@
 
 * 주 기준 ≥1개 또는 부 기준 ≥3개 충족 시 중증 CAP
 
-| <p></p><p><strong>주 기준 (Major criteria)</strong></p><ul><li>Vasopressor가 필요한 septic shock</li><li>침습적 mechanical ventilation이 필요한 호흡 부전</li></ul><p></p> | <p></p><p><strong>부 기준 (Minor criteria)</strong></p><ul><li>호흡수 ≥30/분</li><li>PaO₂/FiO₂ ratio ≤250</li><li>Multilobar infiltrates</li><li>Confusion/disorientation</li><li>요독증 (BUN ≥20 ㎎/㎗)</li><li>Leukopenia (WBC ＜4,000/㎕, 항암 치료 등이 아닌 감염으로 인한 경우)</li><li>Thrombocytopenia (PLT ＜100,000/㎕)</li><li>Hypothermia (중심 체온 ＜36℃)</li><li>적극적인 수분 공급이 필요한 저혈압</li></ul> |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+<table><thead><tr><th width="300">주 기준 (Major criteria)</th><th>부 기준 (Minor criteria)</th></tr></thead><tbody><tr><td>• Vasopressor가 필요한 septic shock<br>• 침습적 mechanical ventilation이 필요한 호흡부전</td><td>• 호흡수 ≥30/분<br>• PaO₂/FiO₂ ratio ≤250<br>• Multilobar infiltrates<br>• Confusion/disorientation<br>• 요독증 (BUN ≥20 ㎎/㎗)<br>• Leukopenia (WBC ＜4,000/㎕, 항암 치료 등이 아닌 감염으로 인한 경우)<br>• Thrombocytopenia (PLT ＜100,000/㎕)<br>• Hypothermia (중심 체온 ＜36℃)<br>• 적극적인 수분 공급이 필요한 저혈압</td></tr></tbody></table>
 
 ### <mark style="color:orange;">영상 검사</mark>
 
@@ -123,13 +123,13 @@
 * WBC : 백혈구 증가·호중구 우세는 세균 감염을 지지할 수 있으나 바이러스와 세균을 확정적으로 구별하지 못함
   * 감염으로 인한 WBC ＜4,000/㎕는 중증 CAP 부 기준
 * CRP
-  * 진찰 후에도 하기도감염에서 항생제 필요성이 불확실할 때에 한해 ＜20 ㎎/L이면 항생제를 일률적으로 처방하지 않고, 20\~100 ㎎/L이면 지연(back-up) 처방을 고려하며, ＞100 ㎎/L이면 즉시 항생제를 처방 <mark style="color:$info;">\[NICE 2023]</mark>. 이미 세균성 CAP가 의심되는 환자에서 낮은 CRP만으로 항생제를 보류하는 기준으로 쓰지 않음
+  * 진찰 후에도 하기도감염에서 항생제 필요성이 불확실할 때에 한해 ＜20 ㎎/L이면 항생제를 일률적으로 처방하지 않고, 20\~100 ㎎/L이면 지연(back-up) 처방을 고려하며, ＞100 ㎎/L이면 즉시 항생제를 처방 <mark style="color:$info;">\[NICE NG237]</mark>. 이미 세균성 CAP가 의심되는 환자에서 낮은 CRP만으로 항생제를 보류하는 기준으로 쓰지 않음
   * 중증도·영상 소견과 함께 해석
 * Procalcitonin (PCT)
   * 세균 감염에서 상승하는 바이오마커로, 진단보다는 항생제 중단 판단과 치료 반응 평가에 보조적으로 사용
   * 항생제 시작 결정에는 권장되지 않음; PCT가 낮아도 세균성 폐렴을 배제할 수 없으므로 항생제 보류 판단에 단독으로 사용하지 않음
   * PCT 감소 추세는 항생제 중단 판단에 보조적으로 활용 가능
-  * 입원 환자에서 치료 실패가 우려되면 치료 3\~4일째 CRP 또는 PCT를 측정하여 높거나 충분히 감소하지 않으면 재평가 <mark style="color:$info;">\[NICE 2025]</mark>
+  * 입원 환자에서 치료 실패가 우려되면 치료 3\~4일째 CRP 또는 PCT를 측정하여 높거나 충분히 감소하지 않으면 재평가 <mark style="color:$info;">\[NICE NG250]</mark>
 * 가래 그람염색·배양 및 혈액배양 : 외래와 비중증 입원 CAP에서 일률적으로 시행하지 않음
   * 중증 CAP, MRSA·녹농균 경험적 치료, 과거 호흡기 분리력 또는 최근 90일 내 입원하면서 비경구 항생제를 투여받은 경우에는 항생제 투여 전에 시행
   * 공동(cavity)이 있으면 결핵균 핵산증폭검사·AFB 도말/배양을 우선 고려하고, 숙주·노출·영상에 따라 진균 검사를 선택
@@ -144,7 +144,7 @@
 
 * 항생제 치료에 반응하지 않을 때 반드시 고려
 
-<table><thead><tr><th width="121">감별 질환</th><th width="331">Key Clue</th><th>감별 검사</th></tr></thead><tbody><tr><td><strong>폐색전증 (PE)</strong></td><td>흉막성 통증 + 정상 또는 비특이적 CXR, 빈맥, 위험 인자</td><td>임상확률 평가, D-dimer, CT-PA</td></tr><tr><td><strong>울혈성 심부전</strong></td><td>양측성 침윤 + 발목 부종, 기좌호흡, BNP 상승</td><td>BNP/NT-proBNP, 심초음파</td></tr><tr><td><strong>결핵</strong></td><td>아급성 경과, 체중 감소, 야간 발한, 상엽 병변, 공동</td><td>CXR/CT, 객담 결핵균 핵산증폭검사·AFB 도말/배양. IGRA만으로 활동성 결핵을 진단·배제하지 않음</td></tr><tr><td><strong>악성 종양</strong></td><td>비해소성 폐렴, 흡연 병력, 체중 감소</td><td>흉부 CT, 기관지경</td></tr><tr><td><strong>호산구성 폐렴</strong></td><td>항생제 반응 없음, 혈액 호산구↑, 약물·기생충 노출</td><td>CBC differential, BAL</td></tr><tr><td><strong>과민성 폐렴</strong></td><td>항원(조류·곰팡이 등) 노출 병력, 재발성 경과</td><td>항원 회피 시 호전 여부, HRCT</td></tr></tbody></table>
+<table><thead><tr><th width="121">감별 질환</th><th width="331">Key Clue</th><th>감별 검사</th></tr></thead><tbody><tr><td><strong>폐색전증 (PE)</strong></td><td>흉막성 통증 + 정상 또는 비특이적 CXR, 빈맥, 위험인자</td><td>임상확률 평가, D-dimer, CT-PA</td></tr><tr><td><strong>울혈성 심부전</strong></td><td>양측성 침윤 + 발목 부종, 기좌호흡, BNP 상승</td><td>BNP/NT-proBNP, 심초음파</td></tr><tr><td><a href="070_-tuberculosis.md"><strong>결핵</strong></a></td><td>아급성 경과, 체중 감소, 야간 발한, 상엽 병변, 공동</td><td>CXR/CT, 객담 결핵균 핵산증폭검사·AFB 도말/배양. IGRA만으로 활동성 결핵을 진단·배제하지 않음</td></tr><tr><td><strong>악성 종양</strong></td><td>비해소성 폐렴, 흡연 병력, 체중 감소</td><td>흉부 CT, 기관지경</td></tr><tr><td><strong>호산구성 폐렴</strong></td><td>항생제 반응 없음, 혈액 호산구↑, 약물·기생충 노출</td><td>CBC differential, BAL</td></tr><tr><td><strong>과민성 폐렴</strong></td><td>항원(조류·곰팡이 등) 노출 병력, 재발성 경과</td><td>항원 회피 시 호전 여부, HRCT</td></tr></tbody></table>
 
 ***
 
@@ -166,10 +166,10 @@ flowchart TD
     style A fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef question fill:#fff9c4,stroke:#ffe082
     class B,S,T,D,F,H question
-    classDef danger fill:#ffcdd2,stroke:#c62828,stroke-width:2px
-    class C1,C2,C3,E danger
-    style G fill:#fff3e0,stroke:#e65100
-    classDef result fill:#d0e8ff,stroke:#1a6abf
+    style C1 fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    class C2,C3,E,G caution
+    classDef result fill:#e3f2ff,stroke:#2196f3
     class I,J result
 
 ```
@@ -215,7 +215,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">PSI (Pneumonia Severity Index)</mark>
 
-<table data-search="false"><thead><tr><th width="222">위험 인자</th><th width="130">배점</th><th width="222">위험 인자</th><th width="130">배점</th></tr></thead><tbody><tr><td colspan="2"><em><strong>상황 요인</strong></em></td><td colspan="2"><em><strong>진찰 소견</strong></em></td></tr><tr><td>연령 (남성)</td><td>나이(yr)</td><td>Altered mental status</td><td>+20</td></tr><tr><td>연령 (여성)</td><td>나이(yr)−10</td><td>호흡수 ≥30/분</td><td>+20</td></tr><tr><td>Nursing home 거주</td><td>+10</td><td>SBP ＜90 ㎜Hg</td><td>+20</td></tr><tr><td colspan="2"><em><strong>동반 질환</strong></em></td><td>체온 ≥40℃ 또는 ＜35℃</td><td>+15</td></tr><tr><td>암</td><td>+30</td><td>맥박 ≥125/분</td><td>+10</td></tr><tr><td>만성 간질환</td><td>+20</td><td colspan="2"><em><strong>검사 소견</strong></em></td></tr><tr><td>CHF</td><td>+10</td><td>동맥혈 pH ＜7.35</td><td>+30</td></tr><tr><td>만성 신장 질환</td><td>+10</td><td>BUN ≥30 ㎎/㎗</td><td>+20</td></tr><tr><td>뇌혈관 질환</td><td>+10</td><td>Na ＜130 m㏖/L</td><td>+20</td></tr><tr><td></td><td></td><td>Glucose ≥250 ㎎/㎗</td><td>+10</td></tr><tr><td></td><td></td><td>Hematocrit ＜30%</td><td>+10</td></tr><tr><td></td><td></td><td>PaO₂ ＜60 ㎜Hg 또는 SpO₂ ＜90%</td><td>+10</td></tr><tr><td></td><td></td><td>흉부 X선상 pleural effusion</td><td>+10</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="222">위험인자</th><th width="130">배점</th><th width="222">위험인자</th><th width="130">배점</th></tr></thead><tbody><tr><td colspan="2"><em><strong>상황 요인</strong></em></td><td colspan="2"><em><strong>진찰 소견</strong></em></td></tr><tr><td>연령 (남성)</td><td>나이(yr)</td><td>Altered mental status</td><td>+20</td></tr><tr><td>연령 (여성)</td><td>나이(yr)−10</td><td>호흡수 ≥30/분</td><td>+20</td></tr><tr><td>Nursing home 거주</td><td>+10</td><td>SBP ＜90 ㎜Hg</td><td>+20</td></tr><tr><td colspan="2"><em><strong>동반 질환</strong></em></td><td>체온 ≥40℃ 또는 ＜35℃</td><td>+15</td></tr><tr><td>암</td><td>+30</td><td>맥박 ≥125/분</td><td>+10</td></tr><tr><td>만성 간질환</td><td>+20</td><td colspan="2"><em><strong>검사 소견</strong></em></td></tr><tr><td>CHF</td><td>+10</td><td>동맥혈 pH ＜7.35</td><td>+30</td></tr><tr><td>만성 신장 질환</td><td>+10</td><td>BUN ≥30 ㎎/㎗</td><td>+20</td></tr><tr><td>뇌혈관 질환</td><td>+10</td><td>Na ＜130 m㏖/L</td><td>+20</td></tr><tr><td></td><td></td><td>Glucose ≥250 ㎎/㎗</td><td>+10</td></tr><tr><td></td><td></td><td>Hematocrit ＜30%</td><td>+10</td></tr><tr><td></td><td></td><td>PaO₂ ＜60 ㎜Hg 또는 SpO₂ ＜90%</td><td>+10</td></tr><tr><td></td><td></td><td>흉부 X선상 pleural effusion</td><td>+10</td></tr></tbody></table>
 
 * PSI는 먼저 50세 이하이면서 주요 동반 질환과 이상 활력징후·의식 변화가 없는 환자를 Class I(최저위험)로 분류하고, 나머지 환자에게 점수를 적용
 * 판정 및 조치
@@ -225,7 +225,7 @@ flowchart TD
   * ≥91점(Class IV\~V) = 입원 권장
 * PSI는 CURB-65와 사망 예측력은 비슷하지만 외래 치료가 가능한 저위험군을 더 많이 선별하고 검증 자료가 많아 ATS/IDSA에서 우선 권고됨. 다만 계산이 복잡하므로 외래에서는 CRB-65로 초기 선별 후 필요시 PSI를 적용하는 단계적 접근이 실용적
 
-_<mark style="color:$info;">Ref. PSI/PORT Score : https://www.mdcalc.com/psi-port-score-pneumonia-severity-index-cap</mark>_
+<p align="center"><em><mark style="color:$info;">Ref.</mark></em> <a href="https://www.mdcalc.com/psi-port-score-pneumonia-severity-index-cap"><em><mark style="color:$info;">MDCalc. PSI/PORT Score</mark></em></a></p>
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
@@ -259,12 +259,13 @@ _<mark style="color:$info;">Ref. PSI/PORT Score : https://www.mdcalc.com/psi-por
 * **Macrolide 단독 치료 비권장** : 국내 _S. pneumonia&#x65;_&#xC758; 높은 macrolide 내성을 고려하면 경험적 단독 요법으로 일반적으로 권장하지 않음. _M. pneumonia&#x65;_&#xC758; 소아 내성률을 성인에 그대로 적용하지 않음
 * **Fluoroquinolone(FQ) 사용 전 결핵 가능성 평가** : FQ는 결핵 증상을 일시 억제하여 진단을 지연시킬 수 있음. 아급성 경과, 체중 감소, 야간 발한, 상엽 병변 등이 있으면 객담 결핵균 검사를 시행하고 가능하면 평가가 끝날 때까지 FQ를 보류
 * **흡인성 폐렴** : 표준 CAP 치료에 별도의 혐기성균 약제를 routine으로 추가하지 않으며 폐농양·농흉 동반 시 고려. 급성 화학적 흡인성 폐장염은 항생제 없이 지지 치료 가능
-* **MRSA /&#x20;**_**P. aeruginosa**_**&#x20;위험 인자** : 과거 호흡기 검체 분리력이 가장 중요한 위험 인자; 최근 입원(90일 내) AND 비경구 항생제 투여력이 그 다음
+* **MRSA /&#x20;**_**P. aeruginosa**_**&#x20;위험인자** : 과거 호흡기 검체 분리력이 가장 중요한 위험인자; 최근 입원(90일 내) AND 비경구 항생제 투여력이 그 다음
 {% endhint %}
 
-#### <mark style="color:$primary;">동반 질환 없음 (MRSA /</mark> <mark style="color:$primary;"></mark>_<mark style="color:$primary;">P. aeruginosa</mark>_ <mark style="color:$primary;"></mark><mark style="color:$primary;">위험 인자 없음)</mark>
+#### <mark style="color:$primary;">동반 질환 없음 (MRSA /</mark> <mark style="color:$primary;"></mark>_<mark style="color:$primary;">P. aeruginosa</mark>_ <mark style="color:$primary;"></mark><mark style="color:$primary;">위험인자 없음)</mark>
 
 * amoxicillin : 1 g tid <mark style="color:blue;">\[파목신]</mark> <mark style="color:$info;">\[ATS/IDSA]</mark>
+  * NICE는 500 ㎎ tid ×5일을 권고하며 중증도에 따라 고용량을 고려 <mark style="color:$info;">\[NICE NG250]</mark>
   * 국내 허가 기본 용법은 250\~500 ㎎ tid이며 연령·증상에 따라 증감
   * 신기능 조정 : CrCl ＜30 ㎖/min이면 감량 또는 투여 간격 연장(임상 기준). 국내 파목신 허가사항은 중증 신장애에서 투여 간격 연장을 명시하며, 구체적인 CrCl 절단점은 제시하지 않음
 * doxycycline : 100 ㎎ bid <mark style="color:blue;">\[모노신]</mark> <mark style="color:$info;">\[ATS/IDSA]</mark>
@@ -357,17 +358,17 @@ flowchart TD
     K --> L["원인 재평가"]
     L -- "삼출·농흉·농양" --> M["입원 + 배액 등 <br/>추가 처치"]
     L -- "진단 오류 가능" --> N["PE / CHF / TB<br/>/ 악성 종양 감별"]
-    L -- "내성·흡수·용량 문제" --> O["검사 결과와 위험 인자에 따라<br/>표적 조정 또는 입원 치료"]
+    L -- "내성·흡수·용량 문제" --> O["검사 결과와 위험인자에 따라<br/>표적 조정 또는 입원 치료"]
 style A fill:#eeeeee,stroke:#888888,stroke-width:2px
 classDef question fill:#fff9c4,stroke:#ffe082
 class P,Q,B,D,L question
 classDef sky fill:#e3f2ff,stroke:#2196f3
 class C,F,G sky
-classDef orange50 fill:#fff3e0,stroke:#e65100
+classDef orange50 fill:#fdebd0,stroke:#e67e22
 class N,O orange50
-    style E fill:#d0e8ff,stroke:#1a6abf
-    style R fill:#d0e8ff,stroke:#1a6abf
-    style M fill:#ffcdd2,stroke:#c62828,stroke-width:2px
+    style E fill:#e3f2ff,stroke:#2196f3
+    style R fill:#e3f2ff,stroke:#2196f3
+    style M fill:#f8d7da,stroke:#dc3545
 ```
 
 <p align="center"><strong>48~72시간 재평가 및 항생제 조정 알고리듬</strong></p>
@@ -389,7 +390,7 @@ class N,O orange50
   * 사용 고려 조건 : 중증 기준 충족 24시간 이내 시작, CRP 상승, ICU 입원, PaO₂/FiO₂ ＜300
 * REMAP-CAP(ICU 중증 CAP, hydrocortisone 7일 고정 요법)에서는 사망률 감소가 확인되지 않고 <mark style="color:$info;">\[Intensive Care Med 2025]</mark> 연구별 결과가 일치하지 않음
 * 모든 중증 CAP에 일률적으로 적용하지 않고 조기 투여 가능성·호흡부전·염증 정도와 고혈당 등 위해를 고려하여 개별 결정
-* 입원한 고위험 CAP(쇼크, 심한 저산소증, 기계환기 필요 등)에서 항생제와 함께 정맥 hydrocortisone을 우선 고려하고, 부적합하면 dexamethasone 등 대체. 기간은 4\~7일 또는 퇴원 시까지 <mark style="color:$info;">\[NICE 2025]</mark>
+* 입원한 고위험 CAP(쇼크, 심한 저산소증, 기계환기 필요 등)에서 항생제와 함께 정맥 hydrocortisone을 우선 고려하고, 부적합하면 dexamethasone 등 대체. 기간은 4\~7일 또는 퇴원 시까지 <mark style="color:$info;">\[NICE NG250]</mark>
 * 인플루엔자 관련 폐렴에는 위 중증 CAP 권고를 적용하지 않음. 불응성 패혈성 쇼크는 패혈증 지침에 따라 별도로 판단
 
 ### <mark style="color:orange;">해열·진통제</mark>
@@ -464,41 +465,49 @@ class N,O orange50
 > **처방례 1. 경증 CAP - 동반 질환 없음 (amoxicillin 선택)**
 >
 > ```
-> 파목신 500 ㎎/C   6C #3   ×5d   (= amoxicillin 1 g tid)
-> 부루펜 400 ㎎/T   3T #3   prn
-> 코푸 시럽 20 ㎖/P 4P #4   필요시
+> 파목신캡슐 500 ㎎/C   2C   tid   ×5d   (= amoxicillin 1 g tid)
+> 부루펜정 400 ㎎/T      1T   tid 필요시
+> 코푸시럽 20 ㎖/P       1P   tid 필요시
 > ```
 >
-> _✽동반 질환 없는 경증 CAP의 1차 선택 중 하나. 파목신 500 ㎎ 2캡슐=amoxicillin 1 g. 치료 기간은 임상 안정성을 확인하여 결정하며 국내 외래에서는 5일 요법이 실용적._
+> 약제 정보: [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284) · [<mark style="color:blue;">부루펜정 400 ㎎</mark>](https://www.health.kr/drug/A11A0500A0131) · [<mark style="color:blue;">코푸시럽 20 ㎖/P</mark>](https://health.kr/drug/2019101600062)
+>
+> _✽동반 질환 없는 경증 CAP의 1차 선택 중 하나. 파목신 500 ㎎ 2캡슐=amoxicillin 1 g. 치료 기간은 임상 안정성을 확인하여 결정하며 국내 외래에서는 5일 요법이 실용적. NICE는 amoxicillin 500 ㎎ tid를 권고함._
 
 > **처방례 2. 경증 CAP - 동반 질환 없음, β-lactam·FQ 사용이 어려운 경우 (doxycycline 선택)**
 >
 > ```
-> 모노신 100 ㎎/T    1T bid   ×5d
-> 타이레놀 500 ㎎/T  3T #3   prn
-> 코데닝 6T #3   필요시
+> 모노신 100 ㎎/T        1T   bid   ×5d
+> 타이레놀정 500 ㎎/T    1T   tid 필요시
+> 코데닝정               2T   tid 필요시
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">모노신 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002) · [<mark style="color:blue;">코데닝정</mark>](https://health.kr/drug/A11ABBBBB1574)
 >
 > _✽국내 지침은 폐렴구균 내성 때문에 doxycycline 단독 요법을 권하지 않으므로, β-lactam과 FQ가 모두 부적합할 때 제한적으로 선택. penicillin 알레르기 병력만으로 자동 선택하지 않음. 식도 자극 예방을 위해 충분한 물(200 ㎖ 이상)과 함께 복용하고 복용 후 30분간 눕지 않도록 안내._
 
 > **처방례 3. 외래 CAP - 동반 질환 있음 (병용 요법)**
 >
 > ```
-> 오구멘틴 625 ㎎/T    3T #3   ×5d
-> 모노신 100 ㎎/T      1T bid  ×5d
-> 애니펜 300 ㎎/T      3T #3   prn
-> 코푸 시럽 20 ㎖/P    4P #4   필요시
+> 오구멘틴정 625 ㎎/T    1T   tid   ×5d
+> 모노신 100 ㎎/T        1T   bid   ×5d
+> 애니펜 300 ㎎/T        1T   tid 필요시
+> 코푸시럽 20 ㎖/P       1P   tid 필요시
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">오구멘틴정 625 ㎎</mark>](https://www.health.kr/drug/A11A1130A0289) · [<mark style="color:blue;">모노신 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042) · [<mark style="color:blue;">애니펜 300 ㎎</mark>](https://www.health.kr/drug/A11AEEEEE0492) · [<mark style="color:blue;">코푸시럽 20 ㎖/P</mark>](https://health.kr/drug/2019101600062)
 >
 > _✽외래 치료가 가능한 안정된 환자 중 동반 질환이 있는 CAP. amox/clav+doxycycline 병용의 5일 예시이며 doxycycline 대신 macrolide를 병용할 수 있음. 모노신은 신부전·중증 간기능장애 등이 허가상 금기이므로 만성 신질환 동반 시 확인. 임상 안정성과 원인균·합병증에 따라 기간 조정. 중등증·불안정 소견이 있으면 입원 평가를 우선._
 
 > **처방례 4. 외래 CAP - 동반 질환 있음 (Respiratory FQ 단독 요법)**
 >
 > ```
-> 아벨록스 400 ㎎/T   1T qd   ×5d
-> 타이레놀 500 ㎎/T   3T #3   prn
-> 코푸 시럽 20 ㎖/P   4P #4   필요시
+> 아벨록스정 400 ㎎/T    1T   qd    ×5d
+> 타이레놀정 500 ㎎/T    1T   tid 필요시
+> 코푸시럽 20 ㎖/P       1P   tid 필요시
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">아벨록스정 400 ㎎</mark>](https://health.kr/drug/A11AGGGGA2033) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002) · [<mark style="color:blue;">코푸시럽 20 ㎖/P</mark>](https://health.kr/drug/2019101600062)
 >
 > _✽임상 안정성에 따라 결정한 지침 기반 단기 치료 예시이며, 국내 아벨록스 허가사항의 CAP 권장 기간은 10일임. β-lactam+doxycycline 병용이 어렵거나 단독 요법이 적절한 경우. QT 연장·저칼륨혈증·박출률 감소 심부전 등 금기, 대동맥류·박리 위험, 힘줄·신경계 이상, 약물 상호 작용을 확인. **결핵 가능성이 있으면 객담 검사를 시행하고 가능하면 평가가 끝날 때까지 FQ를 보류.**_
 
@@ -510,7 +519,7 @@ class N,O orange50
 * **amoxicillin / amox-clav는 식후 복용**하면 위장 자극을 줄일 수 있습니다. 설사가 심하면 즉시 알려 주세요.
 * **doxycycline은 반드시 물 200 ㎖ 이상과 함께** 복용하고, 복용 후 30분은 눕지 마세요(식도 자극 방지). 햇빛 과민 반응이 생길 수 있으니 외출 시 자외선 차단을 권장합니다.
 * **Fluoroquinolone(아벨록스, 팩티브)은 제산제와 철분·아연·마그네슘·칼슘 함유 보충제에 의해 흡수가 감소할 수 있으므로 제품별 권장 간격을 확인하세요.** 힘줄 통증, 말초 감각 이상, 심한 신경계 증상이 생기면 복용을 중단하고 즉시 상담하세요.
-* 48\~72시간 후에도 뚜렷한 호전이 없거나 발열이 지속되면 재평가를 받으세요. 호흡 곤란·청색증·의식 변화가 발생하거나 악화하면 즉시 응급실을 방문하세요.
+* 48\~72시간 후에도 뚜렷한 호전이 없거나 발열이 지속되면 재평가를 받으세요. 호흡곤란·청색증·의식 변화가 발생하거나 악화하면 즉시 응급실을 방문하세요.
 * 심부전·신질환 등 수분 제한 사유가 없다면 탈수되지 않도록 수분을 섭취하고 충분히 쉬세요.
 
 ***
@@ -521,46 +530,41 @@ class N,O orange50
 
 *   Metlay JP et al. ATS/IDSA 성인 지역사회획득폐렴 지침. Am J Respir Crit Care Med. 2019;200(7):e45-e67 - 중증도 평가, 경험적 항생제, 미생물 검사 및 흡인성 폐렴 치료.
 
-    https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-cap-in-adults
+    [https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-cap-in-adults](https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-cap-in-adults)
 *   Jones BE et al. Diagnosis and Management of Community-acquired Pneumonia: An Official ATS Clinical Practice Guideline. Am J Respir Crit Care Med. 2026;212(1):24-44 (온라인 2025.7.18) - 폐초음파, 바이러스 양성 CAP의 항생제, 단기 요법 및 corticosteroid.
 
-    https://doi.org/10.1164/rccm.202507-1692ST
+    [https://doi.org/10.1164/rccm.202507-1692ST](https://doi.org/10.1164/rccm.202507-1692ST)
 *   NICE. NG250: Pneumonia: diagnosis and management. 2025 - CRB-65에 따른 치료 장소, 성인 항생제 및 중단 기준, 정맥→경구 전환, 고위험 CAP의 corticosteroid.
 
-    https://www.nice.org.uk/guidance/ng250
+    [https://www.nice.org.uk/guidance/ng250](https://www.nice.org.uk/guidance/ng250)
 *   NICE. NG237: Suspected acute respiratory infection in over 16s: assessment at first presentation and initial management. 2023(2025 갱신) - 일차진료 CRP 절단점.
 
-    https://www.nice.org.uk/guidance/ng237
+    [https://www.nice.org.uk/guidance/ng237](https://www.nice.org.uk/guidance/ng237)
 * REMAP-CAP Investigators. Effect of hydrocortisone on mortality in patients with severe community-acquired pneumonia. Intensive Care Med. 2025;51(4):665-680 - 중증 CAP의 hydrocortisone 고정 요법.
 
-    https://doi.org/10.1007/s00134-025-07861-w
+    [https://doi.org/10.1007/s00134-025-07861-w](https://doi.org/10.1007/s00134-025-07861-w)
 *   Lee MS et al. Guideline for Antibiotic Use in Adults with Community-acquired Pneumonia. Infect Chemother. 2018;50(2):160-198 - 국내 폐렴구균 내성을 고려한 외래 경험적 항생제 선택(macrolide·tetracycline 단독 요법 비권장).
 
-    https://doi.org/10.3947/ic.2018.50.2.160
+    [https://doi.org/10.3947/ic.2018.50.2.160](https://doi.org/10.3947/ic.2018.50.2.160)
 *   Diehr P et al. Prediction of pneumonia in outpatients with acute cough - a statistical approach. J Chronic Dis. 1984;37(3):215-225 - 외래 폐렴 예측 규칙.
 
-    https://pubmed.ncbi.nlm.nih.gov/6699126/
+    [https://pubmed.ncbi.nlm.nih.gov/6699126/](https://pubmed.ncbi.nlm.nih.gov/6699126/)
 *   CDC. Clinical Care of Mycoplasma pneumoniae Infection - 항생제 선택과 macrolide 치료 무반응 시 대안.
 
-    https://www.cdc.gov/mycoplasma/hcp/clinical-care/index.html
+    [https://www.cdc.gov/mycoplasma/hcp/clinical-care/index.html](https://www.cdc.gov/mycoplasma/hcp/clinical-care/index.html)
 *   CDC. Clinical Overview of Chlamydia pneumoniae Infection - 병원체별 치료 선택.
 
-    https://www.cdc.gov/cpneumoniae/hcp/clinical-overview/index.html
+    [https://www.cdc.gov/cpneumoniae/hcp/clinical-overview/index.html](https://www.cdc.gov/cpneumoniae/hcp/clinical-overview/index.html)
 *   미국 국립의학도서관. DailyMed. Amoxicillin 및 Cefpodoxime proxetil 정제 허가자료 - 국내 품목 허가사항에 구체적인 신기능 절단점이 제시되지 않은 경우 참고하는 해외 신기능별 용량 자료. 국내 허가사항과 구분하여 적용.
 
-    https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61a9829b-4792-4caa-b75a-b84812f28d4a
+    [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61a9829b-4792-4caa-b75a-b84812f28d4a](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61a9829b-4792-4caa-b75a-b84812f28d4a)
 
-    https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b42e396-942d-2637-e063-6294a90aca98
+    [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b42e396-942d-2637-e063-6294a90aca98](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b42e396-942d-2637-e063-6294a90aca98)
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인
-*   건강보험심사평가원. 약제 급여기준 및 보험인정기준 - 국내 약제의 급여 범위와 투여 조건 확인.
-
-    https://www.hira.or.kr/
-*   질병관리청. 감염병 지침·공지 및 예방접종도우미 - 국내 감염관리와 국가예방접종 기준 확인.
-
-    https://www.kdca.go.kr/
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
@@ -568,7 +572,7 @@ class N,O orange50
 
 #### <mark style="color:$primary;">폐렴이란?</mark>
 
-폐렴은 폐 안에 세균, 바이러스 등이 침입하여 생기는 염증입니다. 기침, 가래, 발열, 호흡 곤란이 주요 증상입니다.
+폐렴은 폐 안에 세균, 바이러스 등이 침입하여 생기는 염증입니다. 기침, 가래, 발열, 호흡곤란이 주요 증상입니다.
 
 #### <mark style="color:$primary;">치료 기간은?</mark>
 

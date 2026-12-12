@@ -2,7 +2,7 @@
 
 ## <mark style="color:green;">일반 사항</mark>
 
-* 기도의 만성 염증을 특징으로 임상적·병태생리학적으로 다양한 표현형을 보이고, 가변적인 호기 기류 제한과 함께 변동성이 있는 쌕쌕거림(wheezing), 호흡 곤란(shortness of breath), 가슴 답답함(chest tightness), 기침(cough) 증상이 나타나는 질환
+* 기도의 만성 염증을 특징으로 임상적·병태생리학적으로 다양한 표현형을 보이고, 가변적인 호기 기류 제한과 함께 변동성이 있는 쌕쌕거림(wheezing), 호흡곤란(shortness of breath), 가슴 답답함(chest tightness), 기침(cough) 증상이 나타나는 질환
 * 천식은 어느 연령에서나 시작할 수 있으며, 천식 환자의 최대 절반 정도에서 소아기에 증상이 시작됨
 * 밤이나 이른 아침에 주로 악화
 * 폐 기능 검사는 정상일 수도 있으며, 진단에는 증상과 호기 기류의 가변성을 객관적으로 입증하는 것이 중요
@@ -73,7 +73,7 @@
 * 약물 : aspirin, NSAID, β-차단제
 * 동반 질환 : 비염, 비부비동염, 아토피, GERD, 폐쇄수면무호흡증
 
-#### <mark style="color:$primary;">악화 위험 인자</mark>
+#### <mark style="color:$primary;">악화 위험인자</mark>
 
 * 조절되지 않는 천식 증상
 * 약물 : ICS 미처방, 불순응, 부적절한 흡입 기술, 과도한 SABA 사용
@@ -87,7 +87,7 @@
 * 최근 12개월에 ≥1회 중증 악화
 * 낮은 FEV₁(특히 ＜60%), 가래/혈액의 호산구증가증, FeNO↑
 
-**지속적 기류 제한 발생 위험 인자**
+**지속적 기류 제한 발생 위험인자**
 
 * 조산·저체중 출생, 영아기 과체중, 긴 유병 기간, 고령, 남성, ICS 미사용, 흡연·유해 화학물질·직업적 노출, 초기의 낮은 FEV₁, 만성 점액 과다 분비, 가래/혈액 호산구 증가, 높은 FeNO
 
@@ -100,7 +100,7 @@
 
 <mark style="color:cyan;">**특징적 임상 증상**</mark>
 
-* 때에 따라 달라지는 쌕쌕거림, 호흡 곤란, 가슴 답답함, 기침
+* 때에 따라 달라지는 쌕쌕거림, 호흡곤란, 가슴 답답함, 기침
 * 일반적으로 ≥2개의 호흡기 증상 출현 (성인에서 기침만 있는 경우는 드묾)
 * 때에 따라 다양한 증상 발생, 중증도 변화
 * 종종 밤 또는 기상 시 증상 악화
@@ -116,7 +116,7 @@
 
 <mark style="color:cyan;">**천식 가능성이 높은 특징**</mark>
 
-* 쌕쌕거림, 호흡 곤란, 가슴 답답함, 기침 중 하나 이상 존재
+* 쌕쌕거림, 호흡곤란, 가슴 답답함, 기침 중 하나 이상 존재
 * 증상이 이른 아침 또는 밤에 악화; 시간에 따라 변화
 * 환경에 따라 변화 : 감기, 운동, 항원 노출, 날씨 변화, 강한 냄새, 담배 연기 노출 후 발생
 * 기관지확장제 치료에 반응
@@ -126,14 +126,14 @@
 <mark style="color:cyan;">**천식 가능성이 낮은 특징**</mark>
 
 * 다른 호흡기 증상이 없는 기침 / 만성적인 가래 배출
-* 어지럼 또는 이상 감각을 동반한 호흡 곤란 / 흉통
-* 흡기 시 거친 호흡음(stridor)을 동반한 운동 유발 호흡 곤란
+* 어지럼 또는 이상 감각을 동반한 호흡곤란 / 흉통
+* 흡기 시 거친 호흡음(stridor)을 동반한 운동 유발 호흡곤란
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 청진상 호흡음 소실(silent chest)  `임박한 호흡 부전`
+* 청진상 호흡음 소실(silent chest)  `임박한 호흡부전`
 * 의식 혼탁, 반응 저하  `생명을 위협하는 천식 악화`
 * 청색증 또는 SpO₂ ＜92%(실내 공기)  `중증 천식 악화`
 * 단어로만 말함, 앞으로 기울여 앉음, 호흡수 ＞30회/분, 보조호흡근 사용  `중증 천식 악화`
@@ -142,18 +142,18 @@
 * 급작스러운 천식 증상과 함께 두드러기·혈관부종 또는 저혈압  `아나필락시스`
 
 {% hint style="danger" %}
-**Silent chest (청진상 호흡음 소실)** = 임박한 호흡 부전(impending respiratory failure) 징후. wheezing 감소가 호전처럼 보일 수 있으나, 폐포 환기가 극감한 상태임. 즉시 응급 이송.\
+**Silent chest (청진상 호흡음 소실)** = 임박한 호흡부전(impending respiratory failure) 징후. wheezing 감소가 호전처럼 보일 수 있으나, 폐포 환기가 극감한 상태임. 즉시 응급 이송.\
 **ABGA 소견** : 중증 천식에서는 과호흡으로 PaCO₂가 낮은 것이 일반적임.\
-**심한 호흡 곤란이 지속되는 환자에서 "정상" PaCO₂(35\~45 ㎜Hg) 또는 상승**은 환기 부전 진행을 의심하는 징후로, 즉각적인 재평가와 처치가 필요함.\
+**심한 호흡곤란이 지속되는 환자에서 "정상" PaCO₂(35\~45 ㎜Hg) 또는 상승**은 환기 부전 진행을 의심하는 징후로, 즉각적인 재평가와 처치가 필요함.\
 호흡수·맥박수의 고정 절단값은 주로 성인·청소년 참고치이며, 소아는 연령과 PRAM 등 임상 점수를 함께 평가
 {% endhint %}
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* **(당일)** 평소보다 심한 호흡 곤란·천명이 지속되거나 짧은 시간 내 반복됨  `급성 천식 악화`
+* **(당일)** 평소보다 심한 호흡곤란·천명이 지속되거나 짧은 시간 내 반복됨  `급성 천식 악화`
 * **(당일)** 완화제 필요량의 급격한 증가  `천식 악화`
 * 야간 각성 및 일상 활동 제한의 뚜렷한 증가  `천식 조절 악화`
-* 최근 악화 후 회복기에 다시 증가하는 호흡 곤란·천명  `재발성 천식 악화`
+* 최근 악화 후 회복기에 다시 증가하는 호흡곤란·천명  `재발성 천식 악화`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
@@ -164,7 +164,7 @@
 * 증상이 있을 때도 가변적 기류 제한이 입증되지 않음  `유발성 성문폐쇄` `COPD` `심부전`
 
 {% hint style="warning" %}
-과거 ICU 입원·기도 삽관, 최근 1년 내 입원·응급실 방문, 현재 사용 중이거나 최근 중단한 경구 스테로이드(OCS), SABA 과사용은 천식 관련 사망의 고위험 인자임.\
+과거 ICU 입원·기도 삽관, 최근 1년 내 입원·응급실 방문, 현재 사용 중이거나 최근 중단한 경구 스테로이드(OCS), SABA 과사용은 천식 관련 사망의 고위험인자임.\
 현재 중증 악화가 있으면 즉시 이송하고, 안정 상태에서도 조기에 치료를 재평가함
 {% endhint %}
 
@@ -264,7 +264,7 @@
 3. 호흡기 증상이 거의 없고 정상 폐 기능, 가변적 기류 제한 없음 : 기관지확장제를 권장 시간 동안 중단한 뒤 재검하고 대체 진단 검토. 필요시 감독하에 ICS 포함 치료를 단계 감량하여 2\~4주 후 재평가
    * 증상·가변적 기류 제한이 나타나면 천식을 확인하고 이전의 최소 유효 치료로 복귀
    * 최저 치료에서도 변화가 없으면 진단 재확인을 위한 유지 ICS 중단을 고려할 수 있으나, 일반적인 치료 감량과 구분하며 최소 12개월 면밀히 추적
-4. 지속적인 호흡 곤란 및 지속적 기류 제한(+) : 성인·청소년에서 1\~2개월간 ICS 포함 치료를 단계 증량한 후 증상과 폐 기능을 평가
+4. 지속적인 호흡곤란 및 지속적 기류 제한(+) : 성인·청소년에서 1\~2개월간 ICS 포함 치료를 단계 증량한 후 증상과 폐 기능을 평가
    * 반응이 없으면 이전 용량으로 복귀·의뢰하며 천식과 COPD 특징의 병존 등을 고려
 
 ***
@@ -311,9 +311,9 @@ flowchart TD
     Empirical --> Q8
     Q8 -- "예" --> ResultAsthma2
     Q8 -- "아니요" --> Refer2
-    classDef start fill:#eee,stroke:#888,stroke-width:2px
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#ffcdd2,stroke:#c62828,stroke-width:2px
+    classDef emergency fill:#f8d7da,stroke:#dc3545,stroke-width:2px
     classDef action fill:#e3f2ff,stroke:#2196f3
     class Start start
     class Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9 decision
@@ -338,7 +338,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">소아에서 상기도 감염 vs 천식</mark>
 
-<table><thead><tr><th width="147"></th><th width="244">반복되는 상기도 감염</th><th>천식</th></tr></thead><tbody><tr><td>1 episode의 기간</td><td>＜10일</td><td>＞10일</td></tr><tr><td>주증상</td><td>기침, 콧물, 코막힘</td><td>기침, 쌕쌕거림, 호흡 곤란</td></tr><tr><td>특징</td><td>• 쌕쌕거림은 경미<br>• episode들 사이에 무증상 기간</td><td>• episode가 ≥4회/년 또는 중증 및/또는 야간 악화<br>• 활동 또는 크게 웃을 때 증상 발생<br>• 알레르기 질환 동반, 부모형제 천식 병력</td></tr></tbody></table>
+<table><thead><tr><th width="147"></th><th width="244">반복되는 상기도 감염</th><th>천식</th></tr></thead><tbody><tr><td>1 episode의 기간</td><td>＜10일</td><td>＞10일</td></tr><tr><td>주증상</td><td>기침, 콧물, 코막힘</td><td>기침, 쌕쌕거림, 호흡곤란</td></tr><tr><td>특징</td><td>• 쌕쌕거림은 경미<br>• episode들 사이에 무증상 기간</td><td>• episode가 ≥4회/년 또는 중증 및/또는 야간 악화<br>• 활동 또는 크게 웃을 때 증상 발생<br>• 알레르기 질환 동반, 부모형제 천식 병력</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">연령별 감별 질환의 증상 및 상태</mark>
 
@@ -358,10 +358,10 @@ flowchart TD
 
 ### <mark style="color:orange;">천식 조절 상태 및 중증도 평가</mark>
 
-#### <mark style="color:$primary;">위험 인자 평가</mark>
+#### <mark style="color:$primary;">위험인자 평가</mark>
 
-* 진단 시 및 주기적으로 위험 인자를 평가하고, 악화·치료 변경 후에는 다시 평가
-  * 폐 기능 검사의 1\~2년 간격과 위험 인자 재평가 주기를 혼동하지 않음
+* 진단 시 및 주기적으로 위험인자를 평가하고, 악화·치료 변경 후에는 다시 평가
+  * 폐 기능 검사의 1\~2년 간격과 위험인자 재평가 주기를 혼동하지 않음
 * 치료 시작 및 조절제 치료 3\~6개월 후 FEV₁ 측정, 이후 주기적으로 평가
 
 #### <mark style="color:$primary;">천식 조절 검사 (Asthma Control Test, ACT)</mark>
@@ -400,12 +400,12 @@ flowchart TD
 ### <mark style="color:orange;">치료 목표 및 관리 원칙</mark>
 
 * 목표 : 증상 조절, 비가역적 기류 제한/악화/사망 등 천식 관련 위험 최소화
-* 위험 인자 관리, 약물 치료, 알레르겐 면역 요법, 환경 관리, 환자 교육
+* 위험인자 관리, 약물 치료, 알레르겐 면역 요법, 환경 관리, 환자 교육
 
 #### <mark style="color:$primary;">천식 관리 주기 (Assess → Adjust → Review)</mark>
 
 1. **평가(Assess)** : 필요시 진단을 재확인하고, 증상 조절과 향후 악화·폐 기능 저하·약물 부작용의 위험, 동반 질환, 흡입기 사용법·치료 순응도, 환자 및 부모·돌봄제공자의 선호와 목표를 평가
-2. **치료 조정(Adjust treatment)** : 평가 결과에 따라 교정 가능한 위험 인자와 동반 질환을 관리하고, 비-약물 전략과 ICS 포함 약물 치료를 조정
+2. **치료 조정(Adjust treatment)** : 평가 결과에 따라 교정 가능한 위험인자와 동반 질환을 관리하고, 비-약물 전략과 ICS 포함 약물 치료를 조정
    * 모든 환자에게 흡입기 사용법·자가 관리 교육과 기술 훈련을 제공하고, 처방된 완화제에 맞는 서면 천식 행동계획을 작성·갱신
 3. **치료 반응 검토(Review response)** : 증상, 악화, 부작용, 동반 질환, 폐 기능 및 환자·부모·돌봄제공자의 만족도를 재평가하여 다음 치료에 반영
    * 천식이 계속 조절되지 않으면 제2형 염증 바이오마커(혈중 호산구, FeNO 등) 평가를 고려하고, 필요시 추가 검사·의뢰. 모든 환자에게 매 방문마다 일률적으로 검사한다는 의미는 아님
@@ -416,14 +416,14 @@ flowchart TD
 ```mermaid
 flowchart LR
     Assess["`1. 평가·ASSESS; 진단·증상 조절·향후 위험; 동반 질환·흡입 기술·순응도; 환자·부모·돌봄제공자의 ; 선호와 목표`"]
-    Adjust["`2. 치료 조정·ADJUST; 위험 인자·동반 질환 관리; 비약물전략; ·ICS포함 약물치료; 교육·기술훈련; ·서면 행동계획`"]
+    Adjust["`2. 치료 조정·ADJUST; 위험인자·동반 질환 관리; 비약물전략; ·ICS포함 약물치료; 교육·기술훈련; ·서면 행동계획`"]
     Review["`3. 반응 검토·REVIEW; 증상·악화·부작용; ·동반질환·폐기능; 환자·부모·돌봄제공자의 ; 만족도; 조절 불량 지속 시 ; T2 바이오마커 평가 고려`"]
     Assess --> Adjust
     Adjust --> Review
     Review -- "반응과 목표에 따라 반복" --> Assess
-    classDef start fill:#eee,stroke:#888,stroke-width:2px
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#ffcdd2,stroke:#c62828,stroke-width:2px
+    classDef emergency fill:#f8d7da,stroke:#dc3545,stroke-width:2px
     classDef action fill:#e3f2ff,stroke:#2196f3
     class Assess start
     class Adjust,Review action
@@ -449,9 +449,9 @@ flowchart LR
 * 치료 선택은 환자 선호, 흡입기 조작 능력, 국내 사용 가능 여부, 비용을 고려해 공동 의사결정으로 정함
 * 서면 행동계획에는 현재 유지제·완화제와 용법, 조절 악화의 신호, 완화제·유지제 증량 기준, 경구 스테로이드 시작 기준, 응급 진료가 필요한 기준을 포함. AIR/MART 적용 환자는 SABA 대신 ICS-formoterol 사용 횟수를 늘리도록 별도로 작성
 
-## <mark style="color:green;">비-약물 치료, 위험 인자 관리 및 예방</mark>
+## <mark style="color:green;">비-약물 치료, 위험인자 관리 및 예방</mark>
 
-### <mark style="color:orange;">위험 인자 관리</mark>
+### <mark style="color:orange;">위험인자 관리</mark>
 
 * 일률적인 알레르겐 회피 조치는 권고하지 않음 - 시행이 어렵고 효과가 제한적
 * 증상이 있는 환자에서 피부 반응 검사 또는 특정 IgE Ab 검사로 입증된 알레르겐을 피함
@@ -476,7 +476,7 @@ flowchart LR
 #### <mark style="color:$primary;">약물 주의</mark>
 
 * 유발 약물 복용 후 보통 30\~120분 후 콧물, 코막힘, 기관지 연축 발생
-* NSAID, aspirin : GINA에서는 과거 이상 반응이 없는 천식 환자에게 일률적으로 금기시하지 않음. 다만 국내 [부루펜](https://www.health.kr/drug/A11A0500A0131) ([200 ㎎](https://www.health.kr/drug/A11A0500A0097))·[애니펜](https://www.health.kr/drug/A11AEEEEE0492) ([150 ㎎](https://www.health.kr/drug/A11AHHHHH0055)) 등 일부 제품은 기관지천식 또는 그 병력 자체가 허가상 투여 금기이므로 해당 제품의 허가사항을 우선 적용함. 과거 이상 반응·AERD/NERD 여부와 실제 사용할 제품의 금기를 각각 확인함(001 참조)
+* NSAID, aspirin : GINA에서는 과거 이상 반응이 없는 천식 환자에게 일률적으로 금기시하지 않음. 다만 국내 [부루펜](https://www.health.kr/drug/A11A0500A0131) ([200 ㎎](https://www.health.kr/drug/A11A0500A0097))·[애니펜](https://www.health.kr/drug/A11AEEEEE0492) ([150 ㎎](https://www.health.kr/drug/A11AHHHHH0055)) 등 일부 제품은 기관지천식 또는 그 병력 자체가 허가상 투여 금기이므로 해당 제품의 허가사항을 우선 적용함. 과거 이상 반응·AERD/NERD 여부와 실제 사용할 제품의 금기를 각각 확인함 (☞ [통증](../220_/001_-pain.md))
 * 점안액을 포함하여 β-차단제 주의
   * 심장선택적 β₁-차단제도 무조건 안전한 것은 아니지만, 명확한 심혈관 적응증이 있으면 천식이 절대 금기는 아니며 저용량부터 면밀히 관찰하며 사용
 
@@ -484,21 +484,21 @@ flowchart LR
 
 * GERD : 천식 환자에서 유병률 높음; β-작용제, 테오필린 등의 천식 치료 약제가 하부 식도 괄약근 이완 가능
   * GERD 증상 있으면 관리
-* 불안, 우울증 : 천식 환자에서 유병률이 높으며, 급성 악화의 위험 인자임
+* 불안, 우울증 : 천식 환자에서 유병률이 높으며, 급성 악화의 위험인자임
   * 정신 건강 평가 및 관리
 * 비염, 비부비동염 : [비강 스테로이드](../222_/051_-allergic-rhinitis.md) 등으로 함께 치료(비염 증상 개선); 천식 조절 개선 효과는 제한적
 * 비만 : 5\~10% 체중 감량으로도 천식 조절에 도움; 적정 체중 유지를 목표로 관리
 
-### <mark style="color:orange;">급성 악화를 줄이기 위한 위험 인자 관리 방법</mark>
+### <mark style="color:orange;">급성 악화를 줄이기 위한 위험인자 관리 방법</mark>
 
-**악화 위험 인자(증상 조절 불량 포함)가 하나 이상 있는 모든 환자**
+**악화 위험인자(증상 조절 불량 포함)가 하나 이상 있는 모든 환자**
 
 * ICS(흡입 스테로이드) 포함 치료를 처방
 * 가능하다면 항염증성 완화제(ICS-formoterol 또는 ICS-SABA) 요법으로 변경 - SABA 단독 완화제보다 중증 악화 위험을 줄임
 * 환자의 건강 문해력에 맞는 서면 행동계획(action plan)을 제공
 * 저위험 환자보다 더 자주 추적 관찰
 * 흡입기 사용법과 복약 순응도를 자주 점검하고 교정
-* 수정 가능한 위험 인자를 확인하고 관리
+* 수정 가능한 위험인자를 확인하고 관리
 
 **지난 1년간 중증 악화 ≥1회**
 
@@ -636,7 +636,7 @@ flowchart LR
 
 **부작용**
 
-* 국소 : 구강 칸디다증, 쉰 목소리, 기침(상기도 자극)
+* 국소 : 입안 칸디다증, 쉰 목소리, 기침(상기도 자극)
   * 예방 : spacer 사용(pMDI), 흡입 후 물로 입을 헹군 뒤 뱉기
 * 전신 (고용량 장기 사용 시) : 부신 기능 억제, 골다공증, 백내장, 녹내장, 성장 저하(소아)
 
@@ -853,7 +853,7 @@ flowchart LR
 * 천식 증상으로 ≥1회/주 깨어나거나 대부분의 날에 증상 → Step 3 이상 치료 선택
 
 {% hint style="info" %}
-**초기 치료 선택과 장기 치료 단계를 구분**: 초기에는 진단 근거, 증상 빈도·야간 각성, 폐 기능, 최근 악화와 위험 인자, 흡입기 사용 능력 및 유지치료 순응도를 기록하고 추적 일정을 정함. 처음 내원부터 심한 조절 불량·급성 악화가 있으면 먼저 악화에 준해 치료하고 적절한 ICS 포함 유지치료를 시작하며, 곧바로 난치성·중증 천식 또는 생물학적 제제 대상이라고 단정하지 않음. 국내 지침 표 4-4의 초기 증상 구분과 GINA 2026 Box 4-4의 증상 빈도 구분은 동일하지 않으며, 아래 「Step별 Track 1 / Track 2 약물 흐름」 표는 GINA 2026을 바탕으로 한 요약임
+**초기 치료 선택과 장기 치료 단계를 구분**: 초기에는 진단 근거, 증상 빈도·야간 각성, 폐 기능, 최근 악화와 위험인자, 흡입기 사용 능력 및 유지치료 순응도를 기록하고 추적 일정을 정함. 처음 내원부터 심한 조절 불량·급성 악화가 있으면 먼저 악화에 준해 치료하고 적절한 ICS 포함 유지치료를 시작하며, 곧바로 난치성·중증 천식 또는 생물학적 제제 대상이라고 단정하지 않음. 국내 지침 표 4-4의 초기 증상 구분과 GINA 2026 Box 4-4의 증상 빈도 구분은 동일하지 않으며, 아래 「Step별 Track 1 / Track 2 약물 흐름」 표는 GINA 2026을 바탕으로 한 요약임
 {% endhint %}
 
 #### <mark style="color:$primary;">MART (Maintenance And Reliever Therapy)</mark>
@@ -921,9 +921,9 @@ flowchart TD
     Step5["`Step 5 · 전문가 의뢰; 최적화된 Step 4에도 ; 조절 불충분; 진단·흡입기술·순응도 재확인; 표현형 평가·추가 치료 선택; LAMA·생물학적 제제 등 고려; 유지 OCS는 최후 수단`"]
     Assess -- "환자 상태에 맞는 단계에서 시작" --> Routes
     Routes -- "최적화된 Step 4에도 조절 불충분" --> Step5
-    classDef start fill:#eee,stroke:#888,stroke-width:2px
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#ffcdd2,stroke:#c62828,stroke-width:2px
+    classDef emergency fill:#f8d7da,stroke:#dc3545,stroke-width:2px
     classDef action fill:#e3f2ff,stroke:#2196f3
     class Assess start
     class T12,T13,T14,T21,T22,T23,T24,Step5 action
@@ -931,13 +931,13 @@ flowchart TD
 
 > _화살표는 조절 불충분 시 단계 상향을 검토한다는 의미임. 모든 환자가 Step 1부터 순서대로 시작하는 것은 아니며, 초기 증상·폐 기능·악화 위험에 맞는 단계에서 시작_
 >
-> _단계 상향 전 흡입 기술, 순응도, 위험 인자 및 동반 질환을 먼저 점검_
+> _단계 상향 전 흡입 기술, 순응도, 위험인자 및 동반 질환을 먼저 점검_
 >
 > _2안 도식은 국내에서 사용 가능한 SABA 기반 경로를 중심으로 제시함. GINA 2026의 Track 2에는 ICS-SABA 완화제도 포함되나 국내 미도입_
 >
 > _2안에서도 SABA 단독으로 천식을 치료하지 않으며, ICS 포함 치료를 반드시 병행_
 >
-> _3개월 이상 조절이 양호하고 폐 기능이 안정되면 위험 인자를 평가하여 단계 감량 고려_
+> _3개월 이상 조절이 양호하고 폐 기능이 안정되면 위험인자를 평가하여 단계 감량 고려_
 >
 > _MART 및 AIR-only는 해당 제품·함량·연령의 국내 허가용법을 적용. 고용량 제형이나 3제 복합 흡입제를 완화제로 임의 사용하지 않음_
 
@@ -1008,7 +1008,7 @@ flowchart TD
 
 * 2\~3개월간의 적절한 ICS 포함 치료에도 증상 및/또는 악화가 지속되면 장기 단계 올림을 고려
 * 증량은 치료적 시도로 시행하고 2\~3개월 후 반응이 없으면 이전 단계로 복귀하여 대체 진단·다른 치료 또는 전문가 의뢰를 검토 <mark style="color:$info;">\[천식 진료지침 2026]</mark>
-* 올림 전 확인 : 부정확한 흡입제 사용, 불순응, 위험 인자 노출(알레르겐, 흡연), 약물(NSAID, β-차단제), 동반 질환(알레르기비염), 잘못된 진단
+* 올림 전 확인 : 부정확한 흡입제 사용, 불순응, 위험인자 노출(알레르겐, 흡연), 약물(NSAID, β-차단제), 동반 질환(알레르기비염), 잘못된 진단
 * 일시적 단계 올림 : 바이러스 감염 또는 계절성 알레르겐 노출 시 1\~2주 동안 올림 후 복귀
 
 ## <mark style="color:green;">급성 악화 (Flare-up, Exacerbation, or Attack)</mark>
@@ -1026,17 +1026,17 @@ flowchart TD
 
 * 증상 발생 시 서면 행동계획에 정한 완화제를 사용
   * 저용량 ICS-formoterol은 1회 사용 후 수분 동안 호전되지 않으면 추가 흡입할 수 있고, SABA는 별도의 행동계획에 따른 용량·간격을 적용
-* 말하기 힘든 호흡 곤란, 의식 변화, 청색증 또는 빠른 악화가 있으면 즉시 119/응급 진료; 반복 흡입 횟수를 채우기 위해 이송을 지연하지 않음
+* 말하기 힘든 호흡곤란, 의식 변화, 청색증 또는 빠른 악화가 있으면 즉시 119/응급 진료; 반복 흡입 횟수를 채우기 위해 이송을 지연하지 않음
 * 반복적인 완화제 사용에도 호전이 없거나 당일 진료 기준에 도달하면 즉시 진료
 * 경미한 증상 증가라도 2\~3일 지속되면 치료를 재평가하되, 빠르게 악화하면 기다리지 않음
 
 #### <mark style="color:$primary;">평가</mark>
 
 * SABA(또는 경증 시 ICS-formoterol) 투여를 시작하면서 중증도를 평가
-* 호흡 곤란(말하기), 호흡수, 맥박수, 산소 포화도, 폐 기능(PEF), anaphylaxis 동반 여부 확인
+* 호흡곤란(말하기), 호흡수, 맥박수, 산소 포화도, 폐 기능(PEF), 아나필락시스 동반 여부 확인
   * 기흉·아나필락시스·ILO·폐렴·급성 심부전·폐색전증 등 천식 외 원인 고려
 * 중증도 구분(실내 공기 SpO₂ 기준) : 경증 ≥94%·PEF ＞70%, 중등증 ≥92%·PEF 50\~70%, 중증 ＜92% 또는 PEF ＜50% 등 (☞ 아래 알고리듬). 모든 소견이 일치할 필요는 없으며 가장 심한 소견을 기준으로 판단하고, 생명 위협 징후가 있으면 수치와 관계없이 즉시 이송
-* Anaphylaxis 동반 시 : 기관지확장제보다 에피네프린(아드레날린) 근육주사를 먼저 투여하고 응급 이송 <mark style="color:$info;">\[GINA 2026]</mark>
+* 아나필락시스 동반 시 : 기관지확장제보다 에피네프린(아드레날린) 근육주사를 먼저 투여하고 응급 이송 <mark style="color:$info;">\[GINA 2026]</mark>
 
 #### <mark style="color:$primary;">응급 이송</mark>
 
@@ -1106,9 +1106,9 @@ flowchart TD
     R1 -- "악화 또는 ; 호전 없음" --> F1
     R2 -- "악화 또는 ; 호전 없음" --> F1
     R2 -- "호전" --> K2
-    classDef start fill:#eee,stroke:#888,stroke-width:2px
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#ffcdd2,stroke:#c62828,stroke-width:2px
+    classDef emergency fill:#f8d7da,stroke:#dc3545,stroke-width:2px
     classDef action fill:#e3f2ff,stroke:#2196f3
     class Start start
     class B,C,D,R1,R2 decision
@@ -1158,14 +1158,14 @@ flowchart TD
 ## <mark style="color:green;">모니터링</mark>
 
 * 치료 시작 시에는 증상·폐 기능·악화 위험에 따라 초기 치료 단계를 결정하고, 장기 천식 중증도는 적절한 치료 후 조절 유지에 필요한 치료 강도로 후향적으로 평가
-* 증상이 있을 때는 물론, 없을 때도 규칙적으로 증상 조절 여부, 위험 인자, 약물 부작용 등을 평가
+* 증상이 있을 때는 물론, 없을 때도 규칙적으로 증상 조절 여부, 위험인자, 약물 부작용 등을 평가
 * 진료 주기 : 치료 시작 1\~3개월 후 및 이후 매 3\~12개월
   * 악화 후에는 성인 2\~7일(소아 2\~5일) 내, 조절제 투여를 중단한 경우에는 3\~6주 후 F/U
 * 건강보험심사평가원 천식 적정성 평가는 폐기능검사 시행, 흡입 스테로이드 처방, 경구 스테로이드만 처방하는 비율 등을 평가함. 10차 평가에서 폐기능검사 시행률 41.5%, 흡입 스테로이드 처방 비율 51.8%, 경구 스테로이드만 처방받는 비율 19.5%로, 일차의료에서 폐기능검사와 ICS 처방의 개선 여지가 큼 <mark style="color:$info;">\[천식 진료지침 2026]</mark>
 
 ### <mark style="color:orange;">추적 방문에서 확인할 항목</mark>
 
-<table><thead><tr><th width="180">평가 영역</th><th>확인할 내용</th></tr></thead><tbody><tr><td><strong>최근 4주 증상·생활</strong></td><td>주간 증상, 야간 각성, 활동 제한, 완화제 사용과 ACT. 수면, 학교·직장 결석, 운동·일상생활의 제한 및 환자·보호자의 치료 목표·만족도를 함께 확인</td></tr><tr><td><strong>지난 방문 이후 악화</strong></td><td>자가치료한 악화, 타 의료기관·응급실 방문, 입원, OCS 투여 횟수·누적 노출을 포함. 증상 조절이 양호해도 별도로 질문</td></tr><tr><td><strong>치료 과정·안전성</strong></td><td>흡입 과정을 직접 관찰하고 순응도·처방 이행·잔량·비용·부작용 확인. 새 약제, 흡연·직업 노출, 동반 질환 및 교정 가능한 위험 인자 재평가</td></tr><tr><td><strong>객관적 지표</strong></td><td>진단 시 및 치료 시작 3~6개월 후 폐활량검사, 이후 최소 1~2년 간격으로 평가하되 조절 불량·고위험이면 더 자주 시행. 조절 불량 지속 시 T2 바이오마커·추가 검사 고려</td></tr><tr><td><strong>다음 계획</strong></td><td>반응에 따라 치료 유지·상향·감량 또는 의뢰 결정. 서면 행동계획을 확인·갱신하고 다음 방문일을 예약</td></tr></tbody></table>
+<table><thead><tr><th width="180">평가 영역</th><th>확인할 내용</th></tr></thead><tbody><tr><td><strong>최근 4주 증상·생활</strong></td><td>주간 증상, 야간 각성, 활동 제한, 완화제 사용과 ACT. 수면, 학교·직장 결석, 운동·일상생활의 제한 및 환자·보호자의 치료 목표·만족도를 함께 확인</td></tr><tr><td><strong>지난 방문 이후 악화</strong></td><td>자가치료한 악화, 타 의료기관·응급실 방문, 입원, OCS 투여 횟수·누적 노출을 포함. 증상 조절이 양호해도 별도로 질문</td></tr><tr><td><strong>치료 과정·안전성</strong></td><td>흡입 과정을 직접 관찰하고 순응도·처방 이행·잔량·비용·부작용 확인. 새 약제, 흡연·직업 노출, 동반 질환 및 교정 가능한 위험인자 재평가</td></tr><tr><td><strong>객관적 지표</strong></td><td>진단 시 및 치료 시작 3~6개월 후 폐활량검사, 이후 최소 1~2년 간격으로 평가하되 조절 불량·고위험이면 더 자주 시행. 조절 불량 지속 시 T2 바이오마커·추가 검사 고려</td></tr><tr><td><strong>다음 계획</strong></td><td>반응에 따라 치료 유지·상향·감량 또는 의뢰 결정. 서면 행동계획을 확인·갱신하고 다음 방문일을 예약</td></tr></tbody></table>
 
 * PEF 일지는 모든 환자에게 일률적으로 요구하지 않음. 악화 회복·치료 변경 후에는 단기간, 기류 제한을 잘 인지하지 못하거나 갑작스러운 중증 악화 병력·중증 천식이 있으면 장기간 모니터링을 고려
 * PEF 행동계획은 **안정 시 개인 최고치**를 기준으로 작성하고 1\~2년마다 또는 임상적으로 필요할 때 재확인. 예측치를 기준으로 한 진료실 평가와 혼동하지 않음
@@ -1180,7 +1180,7 @@ flowchart TD
 
 1. 흡입제 사용 관찰, 사용상 어려운 문제 상담 : 흡입기 종류에 따른 사용법 비교, 수시로 사용법 재확인
 2. 천식 진단이 올바른지 재확인 : 증상이 있는 동안 폐 기능이 정상이라면 2\~3주 후 재검사
-3. 위험 인자 제거, 동반 질환 평가 및 관리 : 흡연, β-차단제, NSAID, 알레르겐; 비염, 비만, GERD, OSA, 우울/불안
+3. 위험인자 제거, 동반 질환 평가 및 관리 : 흡연, β-차단제, NSAID, 알레르겐; 비염, 비만, GERD, OSA, 우울/불안
 4. 치료 단계 올림 고려 : 잠재적 이득과 위험을 고려하며 치료 단계 상향
 5. 의뢰 : 4단계로 3\~6개월 치료 후에도 조절되지 않으면 의뢰
 
@@ -1189,7 +1189,7 @@ flowchart TD
 * 천식 진단 곤란
 * 직업적 천식 의심
 * 중증 또는 지속되는 '조절 안 됨', 또는 잦은 악화
-* 천식 관련 사망의 위험 인자 존재 : 죽음 직전의 천식 병력, 1년 내 입원 또는 응급실 방문, 경구 스테로이드 장기 사용, SABA 과사용, ICS-함유제 치료 미이행, 정신적 문제 병력, 음식 알레르기, 중증 동반 질환
+* 천식 관련 사망의 위험인자 존재 : 죽음 직전의 천식 병력, 1년 내 입원 또는 응급실 방문, 경구 스테로이드 장기 사용, SABA 과사용, ICS-함유제 치료 미이행, 정신적 문제 병력, 음식 알레르기, 중증 동반 질환
 * 경구 스테로이드 장기 또는 잦은 투여(지난 1년간 1회 초과) 부작용 위험
 * 천식 합병증 의심 : aspirin-exacerbated respiratory disease, allergic bronchopulmonary aspergillosis
 
@@ -1201,7 +1201,7 @@ flowchart TD
 
 ### <mark style="color:orange;">천식 및 COPD의 특징과 초기 치료 방법</mark>
 
-<table><thead><tr><th width="76.57894897460938">구분</th><th>천식 가능성이 매우 높음</th><th width="211.894775390625">천식과 COPD의 특징 모두 있음</th><th>COPD 가능성이 높음</th></tr></thead><tbody><tr><td><strong>증상</strong><br><strong>양상</strong></td><td>• 시간에 따라 증상 강도 변화<br>• Trigger: 기침, 운동, 항원, 계절<br>• ＜40세 시작<br>• BD/ICS로 증상 호전</td><td>• 간헐적 또는 지속적 증상<br>• 천식의 증상(trigger) 있음<br>• 흡연력 or BD/ICS로 호전<br>• 지속적 기류 제한 가능</td><td>• 대부분의 날 호흡 곤란<br>• ＞40세 시작, 신체 활동 제한<br>• 흡연력 또는 노출력<br>• BD에 대한 반응 제한</td></tr><tr><td><strong>폐 기능</strong></td><td>• 다양한 기류 제한 (가역적)</td><td>• 지속되는 호기 기류 제한 + BD 가역성</td><td>• 지속적인 호기 기류 제한; BD 가역성 낮음</td></tr><tr><td><strong>치료</strong><br><strong>방향</strong></td><td><strong>Tx as Asthma</strong><br>• ICS 포함<br>• ICS 없는 LABA/LAMA 금지<br>• OCS 유지 요법 회피</td><td><strong>Tx as Asthma</strong><br>• ICS 포함<br>• 필요시 LABA 및/또는 LAMA 추가<br>• ICS 없는 LABA/LAMA 금지</td><td><strong>Tx as COPD</strong><br>• LAMA 및/또는 LABA<br>• ICS 추가 [GOLD 2026]<br>• 고용량 ICS/OCS 유지 회피</td></tr></tbody></table>
+<table><thead><tr><th width="76.57894897460938">구분</th><th>천식 가능성이 매우 높음</th><th width="211.894775390625">천식과 COPD의 특징 모두 있음</th><th>COPD 가능성이 높음</th></tr></thead><tbody><tr><td><strong>증상</strong><br><strong>양상</strong></td><td>• 시간에 따라 증상 강도 변화<br>• Trigger: 기침, 운동, 항원, 계절<br>• ＜40세 시작<br>• BD/ICS로 증상 호전</td><td>• 간헐적 또는 지속적 증상<br>• 천식의 증상(trigger) 있음<br>• 흡연력 or BD/ICS로 호전<br>• 지속적 기류 제한 가능</td><td>• 대부분의 날 호흡곤란<br>• ＞40세 시작, 신체 활동 제한<br>• 흡연력 또는 노출력<br>• BD에 대한 반응 제한</td></tr><tr><td><strong>폐 기능</strong></td><td>• 다양한 기류 제한 (가역적)</td><td>• 지속되는 호기 기류 제한 + BD 가역성</td><td>• 지속적인 호기 기류 제한; BD 가역성 낮음</td></tr><tr><td><strong>치료</strong><br><strong>방향</strong></td><td><strong>Tx as Asthma</strong><br>• ICS 포함<br>• ICS 없는 LABA/LAMA 금지<br>• OCS 유지 요법 회피</td><td><strong>Tx as Asthma</strong><br>• ICS 포함<br>• 필요시 LABA 및/또는 LAMA 추가<br>• ICS 없는 LABA/LAMA 금지</td><td><strong>Tx as COPD</strong><br>• LAMA 및/또는 LABA<br>• ICS 추가 [GOLD 2026]<br>• 고용량 ICS/OCS 유지 회피</td></tr></tbody></table>
 
 > _BD = bronchodilator(기관지확장제). 2\~3개월 후 재검토; 반응 부적절하면 의뢰_
 
@@ -1291,83 +1291,13 @@ flowchart TD
   * 명확한 심혈관 적응증이 있으면 심장선택적 β₁-차단제를 저용량부터 면밀히 관찰하며 사용하는 방안을 관련 전문의와 개별 판단
   * 일률적으로 전환·중단하지 않음
 * β₂-작용제와 digoxin 병용 시 저칼륨혈증·부정맥 위험에 주의
-  * MAOI·삼환계 항우울제 등은 심혈관 작용을 증강할 수 있으므로 성분별 상호작용 확인
+  * MAO 억제제·삼환계 항우울제 등은 심혈관 작용을 증강할 수 있으므로 성분별 상호작용 확인
 
 ### <mark style="color:orange;">운동선수</mark>
 
 * 격한 운동선수는 천식, 알레르기성 및 비-알레르기성 비염, 만성 기침, 성대 기능 장애의 유병률이 높음
 * β-작용제 사용을 줄이고 ICS를 사용 (내성 발생 우려)
 * 예방 : 심한 추위, 대기 오염, 알레르겐, 높은 염소 농도 수영장 접촉을 피함
-
-***
-
-## <mark style="color:purple;">처방례</mark>
-
-> **처방례 1. Step 1\~2 - AIR 요법 (Track 1, 선호)**
->
-> ```
-> 심비코트 터부헬러 160/4.5 ㎍/puff  1 puff  prn
-> ```
->
-> 약제 정보: [심비코트 터부헬러·160/4.5 ㎍](https://www.health.kr/drug/A11APPPPP2291)
->
-> _✽12세 이상 경증 천식의 AIR-only 국내 허가용법. 증상 시 1 puff 사용하며, 처방에 따라 운동·알레르겐 노출 전 사용 가능. 필요시 흡입 후마다 반드시 입을 헹굴 필요는 없음. 1일 8회 이상 필요하면 재평가; 반응 부족·급속 악화 또는 12회 초과가 필요하면 즉시 진료._
-
-> **처방례 2. Step 2 - 매일 저용량 ICS + 필요시 SABA (Track 2, 대체)**
->
-> ```
-> 풀미코트 터부헬러 200 ㎍/puff  1 puff  bid
-> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  prn (24시간 총 8 puffs 이내)
-> ```
->
-> 약제 정보: [풀미코트 터부헬러·200 ㎍/dose](https://www.health.kr/drug/A11ABBBBB1675) · [벤토린 에보할러·100 ㎍/puff](https://www.health.kr/drug/A11ABBBBB1232)
->
-> _✽풀미코트 터부헬러의 제품 용법에 맞춘 저용량 budesonide 400 ㎍/d 예시. 유지제(풀미코트)는 증상 없어도 매일 흡입. 완화제(벤토린)는 증상 발생 시만 사용하며 매 흡입 직전마다 흔듦. 운동 전 예방적 사용을 제외하고 주 2회를 초과해 필요하면 재진 안내._
-
-> **처방례 3. Step 3 - MART 요법 (Track 1, 선호)**
->
-> ```
-> 심비코트 터부헬러 160/4.5 ㎍/puff  1 puff  bid  (유지)
-> 심비코트 터부헬러 160/4.5 ㎍/puff  1 puff  prn  (완화)
-> ```
->
-> 약제 정보: [심비코트 터부헬러·160/4.5 ㎍](https://www.health.kr/drug/A11APPPPP2291)
->
-> _✽유지 및 완화 모두 같은 심비코트 터부헬러 160/4.5를 사용(MART). 유지+완화 총 8회/일 이상 필요하면 재평가하고, 반응 부족·급속 악화 또는 12회 초과가 필요하면 즉시 진료. 정규 유지 흡입 후 입을 헹구고 뱉음. 3개월 이상 조절 달성 후 step-down 고려._
-
-> **처방례 4. Step 4 - 중간용량 ICS-FMT MART (Track 1, 선호)**
->
-> ```
-> 심비코트 터부헬러 160/4.5 ㎍/puff  2 puffs  bid  (유지)
-> 심비코트 터부헬러 160/4.5 ㎍/puff  1 puff  prn  (완화)
-> ```
->
-> 약제 정보: [심비코트 터부헬러·160/4.5 ㎍](https://www.health.kr/drug/A11APPPPP2291)
->
-> _✽유지·완화에 동일한 터부헬러 160/4.5 사용. 320/9와 라피헬러 160/4.5를 완화제로 대체하지 않음. 1일 총 흡입 횟수와 진료 기준은 처방례 3과 같음. 조절되지 않으면 진단·순응도·흡입 기술을 확인하고 LAMA 추가 또는 의뢰 고려._
-
-> **처방례 5. Step 3 - ICS-LABA + SABA (Track 2, 대체)**
->
-> ```
-> 렐바 엘립타 100/25 ㎍/puff  1 puff  qd
-> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  prn (24시간 총 8 puffs 이내)
-> ```
->
-> 약제 정보: [렐바 엘립타·100/25 ㎍](https://www.health.kr/drug/2014070200002) · [벤토린 에보할러·100 ㎍/puff](https://www.health.kr/drug/A11ABBBBB1232)
->
-> _✽저용량 ICS-LABA를 매일 규칙적으로 흡입. Track 1 요법이 불가능하거나 환자가 비선호 시 선택. Formoterol 이외 LABA를 포함한 유지제에는 별도의 ICS-formoterol 완화제를 병용하지 않음._
-
-> **처방례 6. 급성 악화 외래 단기 처치 (Track 2 예시)**
->
-> ```
-> 소론도정 5 ㎎  8T  qd pc  #5d
-> 심비코트 터부헬러 160/4.5 ㎍/puff  2 puffs  bid  (2~4주간 증량 후 재평가)
-> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  prn (24시간 총 8 puffs 이내)
-> ```
->
-> 약제 정보: [소론도·5 ㎎](https://www.health.kr/drug/a11a4290b0015) · [심비코트 터부헬러·160/4.5 ㎍](https://www.health.kr/drug/A11APPPPP2291) · [벤토린 에보할러·100 ㎍/puff](https://www.health.kr/drug/A11ABBBBB1232)
->
-> _✽중증 악화는 즉시 이송. 초기 처치 후 외래에서 관리할 수 있다고 판단된 성인의 단기 처방 예시이며, SABA 반응·SpO₂·PEF/FEV₁과 가정 내 관리 여건을 확인함. 벤토린은 증상 시만 사용하며, 의료기관에서 시행하는 초기 반복 투여 용량과 구분함. 3시간 이내 다시 필요하거나 허가 최대량 이상이 필요하면 당일 재평가하고, 반응 불충분·빠른 악화는 즉시 응급 진료. Prednisolone은 아침 식후 복용하며 5일 사용 시 tapering 불필요. 가능하면 Track 1 MART로 전환을 고려하고 성인 2\~7일 내 재진._
 
 ***
 
@@ -1394,13 +1324,83 @@ flowchart TD
 
 ***
 
+## <mark style="color:purple;">처방례</mark>
+
+> **처방례 1. Step 1\~2 - AIR 요법 (Track 1, 선호)**
+>
+> ```
+> 심비코트 터부헬러 160/4.5 ㎍/puff  1 puff  prn
+> ```
+>
+> 약제 정보: [<mark style="color:blue;">심비코트 터부헬러 160/4.5 ㎍</mark>](https://www.health.kr/drug/A11APPPPP2291)
+>
+> _✽12세 이상 경증 천식의 AIR-only 국내 허가용법. 증상 시 1 puff 사용하며, 처방에 따라 운동·알레르겐 노출 전 사용 가능. 필요시 흡입 후마다 반드시 입을 헹굴 필요는 없음. 1일 8회 이상 필요하면 재평가; 반응 부족·급속 악화 또는 12회 초과가 필요하면 즉시 진료._
+
+> **처방례 2. Step 2 - 매일 저용량 ICS + 필요시 SABA (Track 2, 대체)**
+>
+> ```
+> 풀미코트 터부헬러 200 ㎍/puff  1 puff  bid
+> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  prn (24시간 총 8 puffs 이내)
+> ```
+>
+> 약제 정보: [<mark style="color:blue;">풀미코트 터부헬러 200 ㎍/dose</mark>](https://www.health.kr/drug/A11ABBBBB1675) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
+>
+> _✽풀미코트 터부헬러의 제품 용법에 맞춘 저용량 budesonide 400 ㎍/d 예시. 유지제(풀미코트)는 증상 없어도 매일 흡입. 완화제(벤토린)는 증상 발생 시만 사용하며 매 흡입 직전마다 흔듦. 운동 전 예방적 사용을 제외하고 주 2회를 초과해 필요하면 재진 안내._
+
+> **처방례 3. Step 3 - MART 요법 (Track 1, 선호)**
+>
+> ```
+> 심비코트 터부헬러 160/4.5 ㎍/puff  1 puff  bid  (유지)
+> 심비코트 터부헬러 160/4.5 ㎍/puff  1 puff  prn  (완화)
+> ```
+>
+> 약제 정보: [<mark style="color:blue;">심비코트 터부헬러 160/4.5 ㎍</mark>](https://www.health.kr/drug/A11APPPPP2291)
+>
+> _✽유지 및 완화 모두 같은 심비코트 터부헬러 160/4.5를 사용(MART). 유지+완화 총 8회/일 이상 필요하면 재평가하고, 반응 부족·급속 악화 또는 12회 초과가 필요하면 즉시 진료. 정규 유지 흡입 후 입을 헹구고 뱉음. 3개월 이상 조절 달성 후 step-down 고려._
+
+> **처방례 4. Step 4 - 중간용량 ICS-FMT MART (Track 1, 선호)**
+>
+> ```
+> 심비코트 터부헬러 160/4.5 ㎍/puff  2 puffs  bid  (유지)
+> 심비코트 터부헬러 160/4.5 ㎍/puff  1 puff  prn  (완화)
+> ```
+>
+> 약제 정보: [<mark style="color:blue;">심비코트 터부헬러 160/4.5 ㎍</mark>](https://www.health.kr/drug/A11APPPPP2291)
+>
+> _✽유지·완화에 동일한 터부헬러 160/4.5 사용. 320/9와 라피헬러 160/4.5를 완화제로 대체하지 않음. 1일 총 흡입 횟수와 진료 기준은 처방례 3과 같음. 조절되지 않으면 진단·순응도·흡입 기술을 확인하고 LAMA 추가 또는 의뢰 고려._
+
+> **처방례 5. Step 3 - ICS-LABA + SABA (Track 2, 대체)**
+>
+> ```
+> 렐바 엘립타 100/25 ㎍/puff  1 puff  qd
+> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  prn (24시간 총 8 puffs 이내)
+> ```
+>
+> 약제 정보: [<mark style="color:blue;">렐바 엘립타 100/25 ㎍</mark>](https://www.health.kr/drug/2014070200002) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
+>
+> _✽저용량 ICS-LABA를 매일 규칙적으로 흡입. Track 1 요법이 불가능하거나 환자가 비선호 시 선택. Formoterol 이외 LABA를 포함한 유지제에는 별도의 ICS-formoterol 완화제를 병용하지 않음._
+
+> **처방례 6. 급성 악화 외래 단기 처치 (Track 2 예시)**
+>
+> ```
+> 소론도정 5 ㎎  8T  qd pc  #5d
+> 심비코트 터부헬러 160/4.5 ㎍/puff  2 puffs  bid  (2~4주간 증량 후 재평가)
+> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  prn (24시간 총 8 puffs 이내)
+> ```
+>
+> 약제 정보: [<mark style="color:blue;">소론도 5 ㎎</mark>](https://www.health.kr/drug/a11a4290b0015) · [<mark style="color:blue;">심비코트 터부헬러 160/4.5 ㎍</mark>](https://www.health.kr/drug/A11APPPPP2291) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
+>
+> _✽중증 악화는 즉시 이송. 초기 처치 후 외래에서 관리할 수 있다고 판단된 성인의 단기 처방 예시이며, SABA 반응·SpO₂·PEF/FEV₁과 가정 내 관리 여건을 확인함. 벤토린은 증상 시만 사용하며, 의료기관에서 시행하는 초기 반복 투여 용량과 구분함. 3시간 이내 다시 필요하거나 허가 최대량 이상이 필요하면 당일 재평가하고, 반응 불충분·빠른 악화는 즉시 응급 진료. Prednisolone은 아침 식후 복용하며 5일 사용 시 tapering 불필요. 가능하면 Track 1 MART로 전환을 고려하고 성인 2\~7일 내 재진._
+
+***
+
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
 * **유지 흡입기로 처방받은 ICS 또는 ICS-LABA는 증상이 없어도 매일 규칙적으로 흡입합니다.**
   * AIR-only로 처방받은 저용량 ICS-formoterol은 매일 유지하지 않고 증상 시 사용하므로, 처방된 요법을 정확히 구분합니다.
   * 유지 흡입기를 임의로 중단하면 기도 염증과 급성 악화 위험이 증가합니다.
 * **정규 유지용량의 ICS 또는 ICS-LABA 흡입 후에는 물로 입을 헹구고 뱉으십시오.**
-  * 구강 칸디다증(곰팡이 감염)과 쉰 목소리 예방에 도움이 됩니다.
+  * 입안 칸디다증(곰팡이 감염)과 쉰 목소리 예방에 도움이 됩니다.
   * 필요시 저용량 ICS-formoterol(AIR 또는 MART의 추가 완화 흡입) 후마다 반드시 헹굴 필요는 없습니다. 입을 헹굴 수 없다는 이유로 필요한 완화제 사용을 미루지 않습니다.
 * **완화제(SABA 또는 ICS-formoterol)는 증상 발생 시 사용합니다.**
   * SABA는 자가 사용 시 제품별 최대량을 지키며, 벤토린 에보할러는 24시간 총 8회 흡입을 넘기지 않습니다. 3시간 이내 다시 필요하거나 최대량 이상이 필요하면 당일 재평가하고, 호전이 없거나 빠르게 악화하면 즉시 응급 진료받습니다. SABA가 주 2회를 초과해 필요하거나 야간 각성이 생기면 치료를 재평가합니다. 운동 전 예방적 SABA 사용과 ICS-formoterol 사용 빈도는 별도로 해석합니다.
@@ -1435,8 +1435,8 @@ flowchart TD
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [FDA. Montelukast 신경정신계 이상반응 경고.](https://www.fda.gov/drugs/drug-safety-and-availability/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug) - 새 증상 발생 시 중단·연락 안내
-* [약학정보원. 풀미코트 터부헬러 200 ㎍.](https://www.health.kr/drug/A11ABBBBB1675) 및 [벤토린 에보할러.](https://www.health.kr/drug/A11ABBBBB1232) - 제품별 투여 횟수·자가 사용 최대량 확인
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인; 심비코트 터부헬러 160/4.5의 ≥12세 AIR/MART·1일 8회 이상 재평가, 라피헬러 80/2.25의 ≥12세 AIR/MART·증상 시 2회 흡입·1일 16회 이상 재평가, 라피헬러 160/4.5의 유지요법 전용 및 포스터 100/6 HFA의 국내 MART 용법을 구분
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인; 심비코트 터부헬러 160/4.5의 ≥12세 AIR/MART·1일 8회 이상 재평가, 라피헬러 80/2.25의 ≥12세 AIR/MART·증상 시 2회 흡입·1일 16회 이상 재평가, 라피헬러 160/4.5의 유지요법 전용 및 포스터 100/6 HFA의 국내 MART 용법을 구분
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 * 건강보험심사평가원. Dupilumab 주사제. 고시 제2026-159호(2026.8.1. 시행) - 중증 제2형 염증성 천식의 급여·반응평가·교체 및 장기처방 기준
 * [건강보험심사평가원. Omalizumab 주사제(품명: 졸레어주사 등). 고시 제2025-224호(2026.1.1. 게시).](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260101\&sno=1\&mtgMtrRegSno=0007) - omalizumab 투여대상·반응평가·병용 및 교체투여 급여기준
 
@@ -1444,16 +1444,16 @@ flowchart TD
 
 ## <mark style="color:blue;">환자 안내서</mark>
 
-### <mark style="color:$primary;">천식이란?</mark>
+#### <mark style="color:$primary;">천식이란?</mark>
 
 천식은 기도(숨길)에 생기는 만성 염증 질환입니다. 기도가 좁아지고 붓고 점액이 많이 생겨 숨쉬기가 어려워집니다. 적절히 치료하면 정상적인 생활은 물론 운동도 충분히 할 수 있습니다.
 
-### <mark style="color:$primary;">천식의 주요 증상</mark>
+#### <mark style="color:$primary;">천식의 주요 증상</mark>
 
 * 숨 쉴 때 쌕쌕거리는 소리; 숨이 가쁘고 답답한 느낌
 * 가슴이 조이는 느낌; 기침 (특히 밤이나 이른 아침에 심함)
 
-### <mark style="color:$primary;">두 가지 흡입기의 차이를 꼭 아세요</mark>
+#### <mark style="color:$primary;">두 가지 흡입기의 차이를 꼭 아세요</mark>
 
 <table><thead><tr><th width="110">항목</th><th width="230">매일 쓰는 유지 흡입기</th><th>증상 시 쓰는 완화 흡입기</th></tr></thead><tbody><tr><td>약품 예</td><td>풀미코트, 심비코트(MART 유지), 렐바</td><td>벤토린, 심비코트 터부헬러 160/4.5·라피헬러 80/2.25(AIR/MART 완화; ≥12세)</td></tr><tr><td>사용 방법</td><td><strong>증상이 없어도 매일</strong> 처방된 횟수만큼 흡입</td><td>증상 발생 시 처방된 방법으로 흡입</td></tr><tr><td>목적</td><td>기도 염증 억제, 증상 조절, 악화 예방</td><td>빠른 증상 완화; ICS-formoterol은 항염증 치료도 함께 제공</td></tr></tbody></table>
 
@@ -1465,7 +1465,7 @@ flowchart TD
 **기억하세요**: 유지치료로 처방받은 흡입제는 증상이 없어도 매일 사용합니다. AIR-only로 처방받은 저용량 ICS-formoterol은 증상 시 사용합니다. 처방된 요법을 구분하고, 완화제가 점점 자주 필요하면 진료를 받으세요. 벤토린 같은 분무형 흡입기는 **매번 뿌리기 직전에 흔들어야** 합니다.
 {% endhint %}
 
-### <mark style="color:$primary;">이럴 때는 즉시 병원(응급실)에 가세요</mark>
+#### <mark style="color:$primary;">이럴 때는 즉시 병원(응급실)에 가세요</mark>
 
 * 행동계획에 따라 완화제를 사용해도 좋아지지 않거나 계속 악화될 때. 말하기 힘든 호흡곤란·청색증·의식 변화가 있으면 반응을 기다리지 말고 즉시 119에 연락하세요
 * 말하기 힘들 정도로 숨이 찰 때 / 입술이나 손발이 파래질 때
@@ -1473,7 +1473,7 @@ flowchart TD
 * 천식 증상과 함께 두드러기, 입술·눈 주위 부기, 어지럼이 생길 때
 * 처방받은 흡입기의 행동계획에 정한 당일 진료 기준에 도달할 때(12세 이상 심비코트 터부헬러 160/4.5는 유지+완화 총 12회/24시간 초과가 필요할 때; 다른 제품·소아는 별도 기준 적용). 횟수를 채우거나 초과할 때까지 기다리지 마세요
 
-### <mark style="color:$primary;">의료진에게 연락하거나 재진이 필요한 경우</mark>
+#### <mark style="color:$primary;">의료진에게 연락하거나 재진이 필요한 경우</mark>
 
 * 심비코트 터부헬러 160/4.5를 유지+완화 합계 1일 8회 이상 사용해야 할 때: 의료진에게 연락해 재평가받으세요(12세 이상 기준)
 * 심비코트 라피헬러 80/2.25를 유지+완화 합계 1일 16회 이상 사용해야 할 때: 의료진에게 연락해 재평가받으세요(12세 이상 기준)
@@ -1482,7 +1482,7 @@ flowchart TD
 * 야간 증상, 활동 제한 또는 완화제 사용 증가가 반복될 때
 * 응급실 치료나 먹는 스테로이드 처방을 받은 뒤(성인 2\~7일 이내)
 
-### <mark style="color:$primary;">나의 서면 천식 행동계획</mark>
+#### <mark style="color:$primary;">나의 서면 천식 행동계획</mark>
 
 * 의료진과 함께 아래 항목을 작성하고, 병원 방문 시 가져오세요. 진단 시·약제 변경 시·응급실 또는 입원 치료 후에 다시 확인합니다
 * 작성일: \_\_\_\_\_\_\_\_\_\_ / 의료기관·담당자: \_\_\_\_\_\_\_\_\_\_ / 연락처: \_\_\_\_\_\_\_\_\_\_
@@ -1495,7 +1495,7 @@ flowchart TD
 * 완화제 종류·함량·연령에 따라 사용 횟수와 연락 기준이 다릅니다. 다른 환자의 기준을 그대로 적용하거나, 정해진 횟수를 채울 때까지 기다리지 마세요
 * PEF를 사용하는 경우 양호·주의·위험의 개인별 수치와 대처를 의료진이 추가합니다. 심한 증상이 있으면 PEF를 재느라 응급 진료를 늦추지 마세요
 
-### <mark style="color:$primary;">일상에서 기억할 것들</mark>
+#### <mark style="color:$primary;">일상에서 기억할 것들</mark>
 
 * 담배 연기, 미세먼지 심한 날 외출 시 마스크 착용
 * 집먼지진드기에 알레르기가 있고 증상과 관련이 있다면 침구를 매주 뜨거운 물(60℃)로 세탁하는 등 맞춤 환경 관리를 상담하세요

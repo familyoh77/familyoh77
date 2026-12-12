@@ -42,14 +42,14 @@
 ## <mark style="color:green;">임상 양상</mark>
 
 * 결핵 초기에는 무증상이 많음
-* 폐 증상 : 지속되는 기침, 수포음(rale), 호흡 곤란(진행 시·흉수 발생 시), 객혈(공동 형성 시)
+* 폐 증상 : 지속되는 기침, 수포음(rale), 호흡곤란(진행 시·흉수 발생 시), 객혈(공동 형성 시)
 * 전신 증상 : 발열, 야간 발한, 체중 감소, 무력감, 식욕 부진, 무통성 림프절 부종
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 대량 객혈 또는 급격히 진행하는 호흡 부전  `공동성 폐결핵` `결핵 후 기관지 확장증`
+* 대량 객혈 또는 급격히 진행하는 호흡부전  `공동성 폐결핵` `결핵 후 기관지 확장증`
 * 극심한 두통, 의식 변화, 경부 강직, 광선 공포증  `결핵성 수막염`
 * 고열·전신 소모와 흉부 X선의 미만성 좁쌀 음영  `속립성 결핵`
 * 심낭 삼출과 저혈압·경정맥 팽대 등 쇼크 전구 증상  `결핵성 심낭염` `심장눌림증`
@@ -69,7 +69,7 @@
 * 2주 이상 지속되는 원인 불명의 기침  `폐결핵`
 * 치료 2개월 시점의 객담 배양 양성 지속  `치료 반응 지연` `약제 내성`
 * 간염 증상 없는 ALT ＜5×ULN의 경도 상승 또는 경미한 위장 증상  `항결핵제 간독성`
-* 치료 종결 후 지속되는 호흡 곤란·객담·반복 감염  `결핵 후 폐 질환`
+* 치료 종결 후 지속되는 호흡곤란·객담·반복 감염  `결핵 후 폐 질환`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -122,7 +122,7 @@ graph TD
     Case2 --> Result2
     Case3 --> Result3
     Case4 --> Result4
-    classDef start fill:#eee,stroke:#888,stroke-width:2px
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
     classDef action fill:#e3f2ff,stroke:#2196f3
     class Start start
@@ -369,7 +369,7 @@ graph TD
 * 역설적 반응 : 치료 도중(흔히 치료 시작 후 수주\~3개월 사이) 치료 실패 없이 면역 반응 증가로 임상 증상 및 영상 소견이 일시적으로 악화되는 현상(고열, 림프절염 발생/악화, CNS 병변 악화, 폐결핵 병변 악화, 흉수 증가)
   * 항결핵제를 적절히 복용 중이며 객담 검사 음성이고 다른 질환의 가능성이 거의 없으면 기존 치료를 유지
 * 치료 종결 시점에 결핵 후 폐 질환에 대하여 평가
-  * 호흡 곤란이 있거나 영상 검사에서 유의미한 후유증이 관찰되면 치료 종결 시점 혹은 종결 후 6개월 이내에 폐기능 검사 권고
+  * 호흡곤란이 있거나 영상 검사에서 유의미한 후유증이 관찰되면 치료 종결 시점 혹은 종결 후 6개월 이내에 폐기능 검사 권고
 
 #### <mark style="color:$primary;">초치료 결과 분류</mark>
 
@@ -386,7 +386,7 @@ graph TD
 
 * 치료 종결 ≠ 폐 기능 회복 : 세균학적 치료 성공 후에도 상당수 환자에서 만성 폐 기능 손상이 남음
 * 주요 후유증 : 기관지 확장증, 만성 기류 제한(COPD 유사 패턴), 파괴폐(destroyed lung), 반복 세균 감염, 객혈, 제한성 환기 장애, 만성 저산소혈증
-* 위험 인자 : 치료 지연, 중증 병변, 공동 형성, 반복 결핵, 흡연, 당뇨병
+* 위험인자 : 치료 지연, 중증 병변, 공동 형성, 반복 결핵, 흡연, 당뇨병
 * 치료 종결 후에도 호흡기 증상·흉부 영상 이상·폐기능 저하가 지속되면 전문과 의뢰 및 장기 추적 관리
 
 ### <mark style="color:orange;">부작용 대처</mark>
@@ -636,7 +636,7 @@ graph TD
     Q2 -- "고위험군 아님" --> NotHigh
     NotHigh -- "LTBI ⊖" --> LTBINeg
     NotHigh -- "LTBI ⊕" --> LTBIPos
-    classDef start fill:#eee,stroke:#888,stroke-width:2px
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
     classDef action fill:#e3f2ff,stroke:#2196f3
     class Start start
@@ -698,7 +698,7 @@ graph TD
     IGA2 -- "⊖" --> NegIto 
     NegIto -- "10 ㎜ 이상; (HIV 감염인 5 ㎜ 이상)" --> PosI2
     NegIto -- "기준 미만" --> NegI2
-    classDef start fill:#eee,stroke:#888,stroke-width:2px
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
     classDef action fill:#e3f2ff,stroke:#2196f3
     class SN,SI start
@@ -730,7 +730,7 @@ graph TD
     E -- "예" --> G["기간/방법 선택"]
     G --> H["`4R; RIF 단독 4개월`"]
     G --> I["`3HR; INH+RIF 3개월`"]
-    classDef start fill:#eee,stroke:#888,stroke-width:2px
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
     classDef action fill:#e3f2ff,stroke:#2196f3
     class A start
@@ -771,6 +771,17 @@ graph TD
 
 ***
 
+## <mark style="color:red;">질병코드</mark>
+
+* A15 세균학적 및 조직학적으로 확인된 호흡기결핵 Respiratory tuberculosis, bacteriologically and histologically confirmed
+* A16 세균학적으로나 조직학적으로 확인되지 않은 호흡기결핵 Respiratory tuberculosis, not confirmed bacteriologically or histologically
+* A17 신경계통의 결핵 Tuberculosis of nervous system
+* A18 기타 기관의 결핵 Tuberculosis of other organs
+* A19 좁쌀결핵 Miliary tuberculosis
+* Z22.7 잠복결핵 Latent tuberculosis
+
+***
+
 ## <mark style="color:purple;">처방례</mark>
 
 > **처방례 1. 활동성 폐결핵 초치료 - 집중 치료기 (체중 60 ㎏ 성인의 예)**
@@ -783,7 +794,7 @@ graph TD
 > 피리독신 50 ㎎/T             1T qd
 > ```
 >
-> 약제 정보: [유한짓·100 ㎎](https://www.health.kr/drug/A11A0450A0093) · [리포덱스·600 ㎎](https://www.health.kr/drug/A11A0120A0400) · [마이암부톨 제피·400 ㎎](https://www.health.kr/drug/A11A0450A0151)
+> 약제 정보: [<mark style="color:blue;">유한짓 100 ㎎</mark>](https://www.health.kr/drug/A11A0450A0093) · [<mark style="color:blue;">리포덱스 600 ㎎</mark>](https://www.health.kr/drug/A11A0120A0400) · [<mark style="color:blue;">마이암부톨 제피 400 ㎎</mark>](https://www.health.kr/drug/A11A0450A0151)
 >
 > _✽ 2개월 집중 치료기(4제 요법). 체중 60 ㎏ 기준(EMB 20 ㎎/㎏, PZA 25 ㎎/㎏). 진단·치료 시 24시간 이내 관할 보건소에 신고하며, 신고를 기다리느라 치료를 지연하지 않음. 약제 감수성 검사 결과에 따라 처방 조정. PZA·EMB는 공복이 어려우면 식후로 변경 가능. Pyridoxine은 임신·영양실조·알코올 남용·고령·당뇨병·만성콩팥병 등 말초신경염 위험군에서 병용._
 
@@ -795,7 +806,7 @@ graph TD
 > 피리독신 50 ㎎/T             1T qd
 > ```
 >
-> 약제 정보: [유한짓·100 ㎎](https://www.health.kr/drug/A11A0450A0093) · [리포덱스·600 ㎎](https://www.health.kr/drug/A11A0120A0400)
+> 약제 정보: [<mark style="color:blue;">유한짓 100 ㎎</mark>](https://www.health.kr/drug/A11A0450A0093) · [<mark style="color:blue;">리포덱스 600 ㎎</mark>](https://www.health.kr/drug/A11A0120A0400)
 >
 > _✽ 체중 60 ㎏ 성인의 예시. INH·RIF 감수성이 확인되어 EMB를 제외한 4개월 HR 유지기 처방임. 감수성이 아직 확인되지 않았다면 EMB를 유지하며, 고정용량복합제는 체중별 목표 용량에 맞추어 선택함. Pyridoxine은 말초신경염 위험군에서 병용._
 
@@ -806,7 +817,7 @@ graph TD
 > (체중 ＜50 ㎏) 리포덱스 450 ㎎/T     1T qd 공복
 > ```
 >
-> 약제 정보: [리포덱스·600 ㎎](https://www.health.kr/drug/A11A0120A0400) · [리포덱스·450 ㎎](https://www.health.kr/drug/A11A0120A0399)
+> 약제 정보: [<mark style="color:blue;">리포덱스 600 ㎎</mark>](https://www.health.kr/drug/A11A0120A0400) · [<mark style="color:blue;">리포덱스 450 ㎎</mark>](https://www.health.kr/drug/A11A0120A0399)
 >
 > _✽ 총 4개월(120회)을 6개월 이내 완료. 기저 간기능 검사 후 시작하며 활동성 결핵 배제가 필수. 소변·땀의 오렌지색 변색을 미리 설명하고 경구 피임약 등 약물 상호작용을 확인._
 
@@ -817,7 +828,7 @@ graph TD
 > 리포덱스 600 ㎎/T            1T qd 공복   (체중 ≥50 ㎏)
 > ```
 >
-> 약제 정보: [유한짓·100 ㎎](https://www.health.kr/drug/A11A0450A0093) · [리포덱스·600 ㎎](https://www.health.kr/drug/A11A0120A0400)
+> 약제 정보: [<mark style="color:blue;">유한짓 100 ㎎</mark>](https://www.health.kr/drug/A11A0450A0093) · [<mark style="color:blue;">리포덱스 600 ㎎</mark>](https://www.health.kr/drug/A11A0120A0400)
 >
 > _✽ 총 3개월(90회)을 4개월 이내 완료. 활동성 결핵 배제와 기저 간기능 검사 후 시작. 체중이 다르면 INH 5 ㎎/㎏/d(최대 300 ㎎)와 RIF 체중별 용량을 확인하여 조정하고, RIF 약물 상호작용을 확인. INH 말초신경염 위험군에서는 pyridoxine 25~50 ㎎/d 병용._
 
@@ -828,20 +839,9 @@ graph TD
 > 피리독신 50 ㎎/T             1T qd
 > ```
 >
-> 약제 정보: [유한짓·100 ㎎](https://www.health.kr/drug/A11A0450A0093)
+> 약제 정보: [<mark style="color:blue;">유한짓 100 ㎎</mark>](https://www.health.kr/drug/A11A0450A0093)
 >
 > _✽ 총 9개월 투여 (12개월 내 완료). 체중이 다르면 INH 5 ㎎/㎏/d(최대 300 ㎎)를 확인하여 조정. RIF와 상호작용이 중요한 약제(일부 항레트로바이러스제, DOAC, 이식 면역억제제 등)를 복용하여 rifamycin 단기요법을 쓰기 어려운 환자에서 선택. 간독성 위험군(만성 간질환, 알코올 남용, 고령)에서는 매달 간기능 검사 시행. Pyridoxine은 말초신경염 위험군에서 병용._
-
-***
-
-## <mark style="color:red;">질병코드</mark>
-
-* A15 세균학적 및 조직학적으로 확인된 호흡기결핵 Respiratory tuberculosis, bacteriologically and histologically confirmed
-* A16 세균학적으로나 조직학적으로 확인되지 않은 호흡기결핵 Respiratory tuberculosis, not confirmed bacteriologically or histologically
-* A17 신경계통의 결핵 Tuberculosis of nervous system
-* A18 기타 기관의 결핵 Tuberculosis of other organs
-* A19 좁쌀결핵 Miliary tuberculosis
-* Z22.7 잠복결핵 Latent tuberculosis
 
 ***
 
@@ -874,29 +874,30 @@ graph TD
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
 ## <mark style="color:blue;">환자 안내서</mark>
 
-### <mark style="color:$primary;">결핵이란?</mark>
+#### <mark style="color:$primary;">결핵이란?</mark>
 
 결핵은 결핵균이 주로 폐에 감염되는 법정 감염병입니다. 전염성 폐결핵은 기침·말하기 등을 통해 공기로 전파됩니다. 효과적인 치료를 시작하면 전염력은 빠르게 감소하지만, 격리 해제와 일상생활 복귀 시점은 약제감수성, 복약 상태, 증상 호전과 객담검사 결과를 종합하여 담당 의료진이 결정합니다.
 
-### <mark style="color:$primary;">약을 규칙적으로 끝까지 복용하세요</mark>
+#### <mark style="color:$primary;">약을 규칙적으로 끝까지 복용하세요</mark>
 
 * 약제감수성 폐결핵은 보통 **6개월** 동안 여러 약을 함께 복용하며, 병변 부위·치료 반응·약제내성에 따라 더 길어질 수 있습니다
 * 증상이 좋아져도 임의로 약을 끊으면 안 됩니다. 치료 중 멈추면 내성 결핵이 생겨 치료가 훨씬 어려워집니다
 * 매일 같은 시간에 복용하는 습관을 들이세요. 빠뜨렸다고 다음에 두 배로 먹지 말고 치료기관에 재개 방법을 확인하세요
 
-### <mark style="color:$primary;">전파 예방 수칙</mark>
+#### <mark style="color:$primary;">전파 예방 수칙</mark>
 
 * 담당 의료진이 격리 해제를 안내할 때까지 타인과의 접촉을 최소화하고, 불가피하게 외출할 때는 수술용 마스크를 착용하세요
 * 기침·재채기 시 입과 코를 막고, 환기를 자주 하세요
 * 가래는 휴지에 받아 봉투에 밀봉하여 버리세요
 
-### <mark style="color:$primary;">약 복용 시 주의할 점</mark>
+#### <mark style="color:$primary;">약 복용 시 주의할 점</mark>
 
 * 이소니아지드와 리팜피신은 식사 1시간 전 또는 식후 2시간에 공복 복용이 원칙입니다. 위장 불편이 심하면 임의로 바꾸지 말고 의료진과 복용 시간을 상의하세요
 * 리팜피신 때문에 소변·눈물·땀이 주황색·붉은색으로 변하는 것은 정상입니다. 그러나 짙은 갈색(콜라색) 소변이나 눈 흰자위가 노래지는 것은 간 손상 신호일 수 있습니다
@@ -905,11 +906,11 @@ graph TD
 * 다른 병원에서 받은 약·피임약·건강기능식품을 모두 알려주세요. 리팜피신은 여러 약의 효과를 바꿀 수 있으므로 새 약을 시작하거나 중단하기 전에 확인하세요
 * 숨쉬기 어렵거나 입안·눈의 헐음, 물집·피부 벗겨짐이 동반된 발진은 응급실에서 즉시 평가받으세요
 
-### <mark style="color:$primary;">가족과 주변 분들께</mark>
+#### <mark style="color:$primary;">가족과 주변 분들께</mark>
 
 * 가족 등 접촉자는 담당 의사나 보건소에 알려 결핵 및 잠복결핵 검사를 받아야 합니다
 * 잠복결핵으로 진단되면 예방 치료를 통해 결핵 발병 위험을 크게 줄일 수 있습니다
 
-### <mark style="color:$primary;">잠복결핵감염(LTBI)이란?</mark>
+#### <mark style="color:$primary;">잠복결핵감염(LTBI)이란?</mark>
 
 몸 안에 결핵균이 잠자고 있는 상태로, 증상이 없고 전파도 되지 않습니다. 하지만 면역이 떨어지면 활동성 결핵으로 발병할 수 있습니다. 의료진이 발병 위험과 약 부작용을 함께 평가하여 예방 치료 여부를 결정하며, 처방대로 잠복결핵 치료약을 복용하면 결핵 발병 위험을 60\~90% 줄일 수 있습니다.

@@ -248,7 +248,7 @@ flowchart TD
   * 2026년 스웨덴 889명 후향적 관찰연구에서 30일 이내 인두편도염·PTA 재발이 β-lactam 단독군(96% penicillin)에서 clindamycin 또는 metronidazole 병용군보다 증가하지 않았음. 약제 간 동등성, 배농 생략 또는 중증 감염에서의 협범위 요법 안전성을 입증한 결과는 아님 <mark style="color:$info;">\[Clin Microbiol Infect 2026]</mark>
 * 투여 기간 : 통상 총 10일을 기준으로 하며 중증도·배농 적절성·임상 반응에 따라 조정
   * 중증 또는 반응이 느린 경우 10\~14일 고려. 최적 기간은 확립되지 않음
-* MRSA는 routine coverage 불필요. 배양 결과, 기존 MRSA 감염·보균, 피부 반복 감염·교정시설 등 위험 인자 또는 중증 치료 실패가 있을 때만 추가 고려
+* MRSA는 routine coverage 불필요. 배양 결과, 기존 MRSA 감염·보균, 피부 반복 감염·교정시설 등 위험인자 또는 중증 치료 실패가 있을 때만 추가 고려
   * 중증 입원 환자 : 기본 구강인두 감염 요법에 vancomycin 추가 고려
   * TMP/SMX 단독은 GAS 및 혐기성균 커버가 불충분하므로 PTA 단독 요법으로 사용하지 않음
 

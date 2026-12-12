@@ -10,10 +10,10 @@
 
 ### <mark style="color:orange;">기침 기간에 따른 분류 - 성인</mark>
 
-<table><thead><tr><th width="160">기간</th><th width="135">분류</th><th>핵심 의미</th></tr></thead><tbody><tr><td>＜3주</td><td><strong>급성 기침</strong></td><td>급성 기관지염이 흔하지만 감기·폐렴·인플루엔자·COVID-19·천식 악화 등 감별</td></tr><tr><td>3주 이상~8주 미만</td><td><strong>아급성 기침</strong></td><td>감염 후 기침(PIC)이 흔하나 백일해·천식·UACS·GERD 등 감별</td></tr><tr><td>≥8주</td><td><strong>만성 기침</strong></td><td>천식·UACS·GERD·결핵 등 체계적 평가 필요</td></tr></tbody></table>
+<table><thead><tr><th width="160">기간</th><th width="135">분류</th><th>핵심 의미</th></tr></thead><tbody><tr><td>＜3주</td><td><strong>급성 기침</strong></td><td>급성 기관지염이 흔하지만 감기·폐렴·인플루엔자·COVID-19·천식 악화 등 감별</td></tr><tr><td>3주 이상~8주 이하</td><td><strong>아급성 기침</strong></td><td>감염 후 기침(PIC)이 흔하나 백일해·천식·UACS·GERD 등 감별</td></tr><tr><td>＞8주</td><td><strong>만성 기침</strong></td><td>천식·UACS·GERD·결핵 등 체계적 평가 필요</td></tr></tbody></table>
 
 {% hint style="info" %}
-**Post-Infectious Cough (**[**PIC**](060_-common-cold.md#postinfectious-cough-pic)**)** : 성인에서 호흡기 감염 후 기침이 3주 이상\~8주 미만 지속되는 아급성 기침. 다른 원인을 배제한 뒤 진단하며 대부분 자연 호전함. 단순 PIC에는 항생제가 필요하지 않고, reassurance와 경과 관찰·safety-netting이 치료의 핵심임. 단순 PIC에 ICS·기관지확장제를 routine으로 사용할 근거는 부족하며, 천식/기침형 천식(CVA)·비천식성 호산구성 기관지염(NAEB) 등 별도 치료 적응증이 있으면 해당 질환을 치료함. 소아는 4주를 넘는 기침을 만성 기침으로 평가하며 성인의 8주 기준을 그대로 적용하지 않음. <mark style="color:$info;">\[CMAJ 2024; Eur Respir J 2020]</mark>
+**Post-Infectious Cough (**[**PIC**](060_-common-cold.md#postinfectious-cough-pic)**)** : 성인에서 호흡기 감염 후 기침이 3주 이상\~8주 이하 지속되는 아급성 기침. 다른 원인을 배제한 뒤 진단하며 대부분 자연 호전함. 단순 PIC에는 항생제가 필요하지 않고, reassurance와 경과 관찰·safety-netting이 치료의 핵심임. 단순 PIC에 ICS·기관지확장제를 routine으로 사용할 근거는 부족하며, 천식/기침형 천식(CVA)·비천식성 호산구성 기관지염(NAEB) 등 별도 치료 적응증이 있으면 해당 질환을 치료함. 소아는 4주를 넘는 기침을 만성 기침으로 평가하며 성인의 8주 기준을 그대로 적용하지 않음. <mark style="color:$info;">\[CMAJ 2024; ERS 2020]</mark>
 {% endhint %}
 
 ## <mark style="color:green;">원인</mark>
@@ -28,7 +28,7 @@
 
 * 화학적·물리적 기도 자극 - 오염 물질, 흡연, 유해가스
 
-### <mark style="color:orange;">위험 인자</mark>
+### <mark style="color:orange;">위험인자</mark>
 
 * 겨울·초봄의 호흡기 바이러스 유행, 환자와의 밀접 접촉
 * 흡연(능동·수동), 대기 오염·분진·유해가스 노출
@@ -49,26 +49,26 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 심한 호흡 곤란, 호흡 보조근 사용·흉벽 함몰, 청색증, 의식 변화, 혈역학적 불안정 `중증 폐렴` `호흡부전` `패혈증`
-* 빠르게 악화하거나 지속되는 심한 저산소증 `호흡부전` `중증 폐렴` `폐색전증`
-* 기도 유지 또는 가스교환을 위협하는 대량 객혈 `대량 객혈`
-* 새로 발생한 심한 흉통, 특히 호흡 곤란·실신·식은땀을 동반하는 경우 `급성 관상동맥증후군` `폐색전증` `기흉`
+* 심한 호흡곤란, 호흡 보조근 사용·흉벽 함몰, 청색증, 의식 변화, 혈역학적 불안정  `중증 폐렴` `호흡부전` `패혈증`
+* 빠르게 악화하거나 지속되는 심한 저산소증  `호흡부전` `중증 폐렴` `폐색전증`
+* 기도 유지 또는 가스교환을 위협하는 대량 객혈  `대량 객혈`
+* 새로 발생한 심한 흉통, 특히 호흡곤란·실신·식은땀을 동반하는 경우  `급성 관상동맥증후군` `폐색전증` `기흉`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* 반복 측정에서도 새로 확인되는 SpO₂ ＜94%(COPD 등 기저 저산소증 환자는 평소 기저치 대비 의미 있는 감소), 즉각적 호흡부전 소견은 없음 `폐렴` `COPD 악화` `폐색전증`
-* 성인에서 빈맥(≥100회/분)·빈호흡(≥24회/분)·체온 ≥38℃ 중 하나 이상, 또는 국소 crackle·기관지 호흡음·egophony `폐렴`
-* 고령·면역 저하·만성 심폐질환 환자의 전신 상태 또는 호흡기 증상 악화 `폐렴` `COPD 악화` `심부전 악화`
-* 발작성 기침, 흡기성 whoop, 기침 후 구토 또는 백일해 환자 접촉력(기침 2주 미만 포함) `백일해`
-* 반복·지속되는 혈담, 흡연·고령 등 위험 요인이 있는 환자의 혈담, 또는 체중 감소·야간 발한 동반 `결핵` `폐암`
+* **(당일)** 반복 측정에서도 새로 확인되는 SpO₂ ≤92%(COPD 등 기저 저산소증 환자는 평소 기저치 대비 의미 있는 감소), 즉각적 호흡부전 소견은 없음  `폐렴` `COPD 악화` `폐색전증`
+* **(당일)** 성인에서 빈맥(≥100회/분)·빈호흡(≥24회/분)·체온 ≥38℃ 중 하나 이상, 또는 국소 crackle·기관지 호흡음·egophony  `폐렴`
+* **(당일)** 고령·면역 저하·만성 심폐질환 환자의 전신 상태 또는 호흡기 증상 악화  `폐렴` `COPD 악화` `심부전 악화`
+* 발작성 기침, 흡기성 whoop, 기침 후 구토 또는 백일해 환자 접촉력(기침 2주 미만 포함)  `백일해`
+* 반복·지속되는 혈담, 흡연·고령 등 위험 요인이 있는 환자의 혈담, 또는 체중 감소·야간 발한 동반  `결핵` `폐암`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 성인에서 3주 이상 지속되는 기침(8주 이상은 만성 기침) `감염 후 기침` `백일해` `천식` `UACS` `GERD`
-* 소아에서 4주를 넘는 기침 `소아 만성 기침`
-* 뚜렷한 원인 없이 2주 이상 지속되거나 호전이 없는 기침 `결핵`
-* 반복적 기관지염 또는 적절한 치료에도 호전 없음 `천식` `COPD` `GERD` `UACS`
-* ACEI 복용 중 발생한 기침 `ACEI 유발 기침`
+* 성인에서 3주 이상 지속되는 기침(8주를 넘으면 만성 기침)  `감염 후 기침` `백일해` `천식` `UACS` `GERD`
+* 소아에서 4주를 넘는 기침  `소아 만성 기침`
+* 뚜렷한 원인 없이 2주 이상 지속되거나 호전이 없는 기침  `결핵`
+* 반복적 기관지염 또는 적절한 치료에도 호전 없음  `천식` `COPD` `GERD` `UACS`
+* ACEI 복용 중 발생한 기침  `ACEI 유발 기침`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -80,17 +80,17 @@
 * 실험실 검사 : 통상 불필요
   * 폐렴 등 감별이 불확실할 때 CBC·CRP를 선택적으로 시행
   * 결핵 의심 시 객담 항산균 도말·배양 및 핵산증폭검사
-* 흉부 X선 : 비정상 활력징후, 저산소증, 국소 폐 소견, 객혈, 호흡 곤란, 전신 상태 악화 또는 결핵·종양 위험이 있을 때 시행
+* 흉부 X선 : 비정상 활력징후, 저산소증, 국소 폐 소견, 객혈, 호흡곤란, 전신 상태 악화 또는 결핵·종양 위험이 있을 때 시행
   * 합병증 없는 급성 기관지염이 의심되는 급성 기침(＜3주)에서, 건강한 성인의 활력징후가 정상이고 국소 폐 소견·저산소증·위험 소견이 없으면 흉부 X선을 통상 시행하지 않음
-  * 성인에서 3주 이상\~8주 미만 지속되는 아급성 기침으로 재평가할 때에는 국내 지침에 따라 병력·신체진찰과 흉부 X선을 초기 평가에 포함함. 이미 시행한 적절한 흉부 영상이 있으면 결과와 이후 임상 경과를 확인하여 재촬영 필요성을 판단함 <mark style="color:$info;">\[Tuberc Respir Dis 2021]</mark>
+  * 성인에서 3주 이상\~8주 이하 지속되는 아급성 기침으로 재평가할 때에는 국내 지침에 따라 병력·신체진찰과 흉부 X선을 초기 평가에 포함함. 이미 시행한 적절한 흉부 영상이 있으면 결과와 이후 임상 경과를 확인하여 재촬영 필요성을 판단함 <mark style="color:$info;">\[Tuberc Respir Dis 2021]</mark>
   * 고령자·면역 저하자는 정상 체온 또는 비전형적 증상으로 폐렴이 나타날 수 있어 낮은 역치로 고려
 * 백일해 의심 시 : 비인두 검체 PCR(대체로 기침 시작 후 3\~4주 이내 시행; 3주 이후에는 민감도 감소) 또는 배양(첫 2주가 가장 적합); 가능하면 항생제 시작 전 채취하며 항생제 투여 5일 이후 PCR은 통상 권장하지 않음(검사 때문에 치료를 지연하지 않음)
 
 {% hint style="info" %}
-**급성 호흡기감염에서 CRP point-of-care** : 16세 이상에서 임상 평가 후 하기도감염의 항생제 필요성이 불확실할 때 보조적으로 활용함. 합병증 없는 급성 기관지염의 routine 검사나 소아용 기준은 아니며, 확진된 COVID-19에는 적용하지 않음. 초기 폐렴·고령자·면역 저하자에서는 낮은 CRP만으로 폐렴을 배제하지 않음 <mark style="color:$info;">\[NICE 2023]</mark>
+**급성 호흡기감염에서 CRP point-of-care** : 16세 이상에서 임상 평가 후 하기도감염의 항생제 필요성이 불확실할 때 보조적으로 활용함. 합병증 없는 급성 기관지염의 routine 검사나 소아용 기준은 아니며, 확진된 COVID-19에는 적용하지 않음. 초기 폐렴·고령자·면역 저하자에서는 낮은 CRP만으로 폐렴을 배제하지 않음 <mark style="color:$info;">\[NICE NG237]</mark>
 
 * CRP ＜20 ㎎/L → 항생제를 통상 처방하지 않음\
-  CRP 20\~100 ㎎/L → 임상 소견·위험 인자와 종합하여 back-up 항생제 여부 판단\
+  CRP 20\~100 ㎎/L → 임상 소견·위험인자와 종합하여 back-up 항생제 여부 판단\
   CRP ＞100 ㎎/L → 즉시 항생제 처방 권고; 폐렴·중증 세균 감염 가능성과 추가 검사·의뢰 필요성 평가
 {% endhint %}
 
@@ -98,11 +98,11 @@
 
 #### <mark style="color:$primary;">질환별 감별표</mark>
 
-<table data-search="false"><thead><tr><th width="130">질환</th><th>시사하는 소견</th><th>비고</th></tr></thead><tbody><tr><td><strong>폐렴</strong></td><td>빈맥(≥100/분), 빈호흡(≥24/분), 체온 ≥38℃ 중 하나 또는 국소 폐음 이상</td><td>흉부 X선 고려</td></tr><tr><td><strong>COVID-19</strong><br><strong>·인플루엔자</strong></td><td>급성 발열·근육통·인후통, 유행 또는 노출력</td><td>결과가 치료·감염 관리에 영향을 주면 항원검사 또는 PCR</td></tr><tr><td><strong>백일해</strong></td><td>발작성 기침, 흡기성 whoop, 기침 후 구토, 환자 접촉력</td><td>기침 2주 미만도 가능; 시기별 PCR·배양</td></tr><tr><td><strong>천식</strong></td><td>반복 기침·wheezing, 운동/알레르겐 유발, 기관지확장제 반응</td><td>안정 후 폐기능 검사 등으로 확인</td></tr><tr><td><strong>감기(URI)</strong></td><td>콧물·코막힘·재채기 등 코 증상 우세, 기침 경미</td><td>상기도 증상 우세</td></tr><tr><td><strong>COPD 악화</strong></td><td>기저 COPD, 호흡 곤란·기침·객담이 평소보다 악화</td><td>폐렴·심부전·폐색전증 등 감별</td></tr><tr><td><strong>GERD</strong></td><td>식후·야간 기침, 속쓰림, 목이물감</td><td>동반 증상과 전체 임상상에 따라 평가</td></tr><tr><td><strong>약제 유발 기침</strong></td><td>ACEI 복용력; 투여 시작 후 수시간~수개월 뒤 발생할 수 있음</td><td>대체 약제 검토; 중단 후 경과 관찰</td></tr><tr><td><strong>결핵</strong></td><td>원인 불명 또는 호전 없는 2주 이상 기침, 접촉력·발한·체중 감소·혈담; 고위험군은 기간과 무관하게 평가</td><td>객담 항산균 도말·배양·핵산증폭검사</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="130">질환</th><th>시사하는 소견</th><th>비고</th></tr></thead><tbody><tr><td><strong>폐렴</strong></td><td>빈맥(≥100/분), 빈호흡(≥24/분), 체온 ≥38℃ 중 하나 또는 국소 폐음 이상</td><td>흉부 X선 고려</td></tr><tr><td><strong>COVID-19</strong><br><strong>·인플루엔자</strong></td><td>급성 발열·근육통·인후통, 유행 또는 노출력</td><td>결과가 치료·감염 관리에 영향을 주면 항원검사 또는 PCR</td></tr><tr><td><strong>백일해</strong></td><td>발작성 기침, 흡기성 whoop, 기침 후 구토, 환자 접촉력</td><td>기침 2주 미만도 가능; 시기별 PCR·배양</td></tr><tr><td><strong>천식</strong></td><td>반복 기침·wheezing, 운동/알레르겐 유발, 기관지확장제 반응</td><td>안정 후 폐기능 검사 등으로 확인</td></tr><tr><td><strong>감기(URI)</strong></td><td>콧물·코막힘·재채기 등 코 증상 우세, 기침 경미</td><td>상기도 증상 우세</td></tr><tr><td><strong>COPD 악화</strong></td><td>기저 COPD, 호흡곤란·기침·객담이 평소보다 악화</td><td>폐렴·심부전·폐색전증 등 감별</td></tr><tr><td><strong>GERD</strong></td><td>식후·야간 기침, 속쓰림, 목이물감</td><td>동반 증상과 전체 임상상에 따라 평가</td></tr><tr><td><strong>약제 유발 기침</strong></td><td>ACEI 복용력; 투여 시작 후 수시간~수개월 뒤 발생할 수 있음</td><td>대체 약제 검토; 중단 후 경과 관찰</td></tr><tr><td><strong>결핵</strong></td><td>원인 불명 또는 호전 없는 2주 이상 기침, 접촉력·발한·체중 감소·혈담; 고위험군은 기간과 무관하게 평가</td><td>객담 항산균 도말·배양·핵산증폭검사</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">질환별 임상 소견</mark>
 
-<table data-search="false"><thead><tr><th width="105">소견</th><th>급성 기관지염</th><th>폐렴</th><th>천식 악화</th></tr></thead><tbody><tr><td><strong>핵심 병태</strong></td><td>대개 바이러스성 기도 염증</td><td>폐 실질 감염</td><td>가변적 기류 제한</td></tr><tr><td><strong>발병</strong></td><td>URI 후 점진적</td><td>급성·아급성; 전신 상태 악화 가능</td><td>반복적 / trigger 기반</td></tr><tr><td><strong>기침</strong></td><td>건성 또는 습성</td><td>건성 또는 습성</td><td>건성 ± 야간·운동 유발 기침</td></tr><tr><td><strong>가래 양상</strong>*</td><td>점액성·화농성 혼재</td><td>화농성·혈성 객담 가능</td><td>점액성·희고 끈적함</td></tr><tr><td><strong>발열</strong></td><td>없음 또는 미열</td><td>흔하지만 고령자·면역 저하자에서는 없을 수 있음</td><td>드묾</td></tr><tr><td><strong>호흡 곤란</strong></td><td>없거나 경미</td><td>가능</td><td>발작적</td></tr><tr><td><strong>청진</strong></td><td>diffuse rhonchi / wheeze (기침 후 변할 수 있음)</td><td>focal crackle·기관지 호흡음·egophony 등</td><td>diffuse wheeze; 심한 경우 호흡음 감소</td></tr><tr><td><strong>Vital sign</strong></td><td>대개 정상</td><td>빈호흡·빈맥·발열 가능</td><td>중증도에 따라 빈호흡·빈맥</td></tr><tr><td><strong>SpO₂</strong></td><td>대개 정상</td><td>감소 가능</td><td>중증 시 감소</td></tr><tr><td><strong>흉부 X선</strong></td><td>침윤 없음</td><td>새로운 침윤</td><td>대개 정상</td></tr><tr><td><strong>치료 방향</strong></td><td>설명·대증 치료</td><td>중증도 평가 및 원인에 따른 치료</td><td>기관지확장제 등 천식 지침에 따른 치료</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="105">소견</th><th>급성 기관지염</th><th>폐렴</th><th>천식 악화</th></tr></thead><tbody><tr><td><strong>핵심 병태</strong></td><td>대개 바이러스성 기도 염증</td><td>폐 실질 감염</td><td>가변적 기류 제한</td></tr><tr><td><strong>발병</strong></td><td>URI 후 점진적</td><td>급성·아급성; 전신 상태 악화 가능</td><td>반복적 / trigger 기반</td></tr><tr><td><strong>기침</strong></td><td>건성 또는 습성</td><td>건성 또는 습성</td><td>건성 ± 야간·운동 유발 기침</td></tr><tr><td><strong>가래 양상</strong>*</td><td>점액성·화농성 혼재</td><td>화농성·혈성 객담 가능</td><td>점액성·희고 끈적함</td></tr><tr><td><strong>발열</strong></td><td>없음 또는 미열</td><td>흔하지만 고령자·면역 저하자에서는 없을 수 있음</td><td>드묾</td></tr><tr><td><strong>호흡곤란</strong></td><td>없거나 경미</td><td>가능</td><td>발작적</td></tr><tr><td><strong>청진</strong></td><td>diffuse rhonchi / wheeze (기침 후 변할 수 있음)</td><td>focal crackle·기관지 호흡음·egophony 등</td><td>diffuse wheeze; 심한 경우 호흡음 감소</td></tr><tr><td><strong>Vital sign</strong></td><td>대개 정상</td><td>빈호흡·빈맥·발열 가능</td><td>중증도에 따라 빈호흡·빈맥</td></tr><tr><td><strong>SpO₂</strong></td><td>대개 정상</td><td>감소 가능</td><td>중증 시 감소</td></tr><tr><td><strong>흉부 X선</strong></td><td>침윤 없음</td><td>새로운 침윤</td><td>대개 정상</td></tr><tr><td><strong>치료 방향</strong></td><td>설명·대증 치료</td><td>중증도 평가 및 원인에 따른 치료</td><td>기관지확장제 등 천식 지침에 따른 치료</td></tr></tbody></table>
 
 > \*녹색 또는 노란 가래 색만으로 바이러스와 세균 감염을 감별하거나 병원체를 판별할 수 없음
 
@@ -110,13 +110,13 @@
 
 ```mermaid
 flowchart TD
-    A(["기침 환자"]) --> B["Red Flags의 즉각 조치<br/>항목에 해당?"]
+    A["기침 환자"] --> B["Red Flags의 즉각 조치<br/>항목에 해당?"]
     B -- "예" --> C["즉각 조치"]
     B -- "아니요" ---> D["비정상 활력징후·저산소증<br/>·국소 폐 소견 또는 <br/>기타 위험 소견(객혈<br/>·결핵 위험·면역 저하)?"]
     D -- "예" --> E["폐렴·결핵 등 평가<br/>흉부 X선 고려"]
     D -- "아니요" ---> F["기침 기간?"]
-    F -- "성인≥8주/소아＞4주" --> CC["만성 기침 평가"]
-    F -- "성인≥3주,＜8주" --> PIC["아급성 기침<br/>흉부 X선<br/>PIC·백일해·천식 등 감별"]
+    F -- "성인＞8주/소아＞4주" --> CC["만성 기침 평가"]
+    F -- "성인≥3주,≤8주" --> PIC["아급성 기침<br/>흉부 X선<br/>PIC·백일해·천식 등 감별"]
     F -- "성인＜3주/소아≤4주" --> G["급성 기침 원인 평가<br/>급성 기관지염 등 고려"]
     PIC --> PH["백일해 의심?"]
     PH -- "예" ---> P2["PCR·배양 <br/>± macrolide<br/>접촉자 관리"]
@@ -131,8 +131,7 @@ flowchart TD
     classDef question fill:#fff9c4,stroke:#ffe082
     class B,D,F,H,SX,PH question
     style A fill:#eeeeee,stroke:#888888,stroke-width:2px
-    style G fill:#f96,stroke:#e65100,stroke-width:2px
-    style C fill:#ffcdd2,stroke:#c62828,stroke-width:2px
+    style C fill:#f8d7da,stroke:#dc3545,stroke-width:2px
 ```
 
 <p align="center"><strong>급성 기관지염 진단 및 치료 알고리듬</strong></p>
@@ -146,7 +145,7 @@ flowchart TD
 ### <mark style="color:orange;">치료 원칙</mark>
 
 * 바이러스 감염이 대부분이므로 항생제는 통상 불필요. 지지 치료와 대증 치료를 중심으로 치료
-* 천식·COPD 악화 등 별도 적응증이 없는 급성 기관지염에는 경구·흡입 스테로이드를 routine으로 사용하지 않음 <mark style="color:$info;">\[NICE 2019]</mark>
+* 천식·COPD 악화 등 별도 적응증이 없는 급성 기관지염에는 경구·흡입 스테로이드를 routine으로 사용하지 않음 <mark style="color:$info;">\[NICE NG120]</mark>
 
 #### <mark style="color:$primary;">항생제 스튜어드십</mark>
 
@@ -163,7 +162,7 @@ flowchart TD
 **항생제를 처방하지 않을 때의 설명과 safety-netting** : "현재는 바이러스성 기관지염으로 판단되므로 항생제가 필요하지 않습니다. 기침은 평균 약 3주 지속되며 일부에서는 더 오래 이어질 수 있습니다. 숨이 차거나 전신 상태가 나빠지면 기다리지 말고 바로 진료받으십시오. 발열이 지속·재발하거나 기침이 예상 경과를 벗어나면 다시 내원하십시오." - safety-net instruction을 함께 제공하는 것이 환자 만족도를 유지하면서 항생제 처방을 줄이는 데 효과적임
 {% endhint %}
 
-## ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
+## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
 * 금연 및 호흡기 자극(간접흡연, 유해가스, 분진) 회피, 대기 오염 시 외출 자제
 * 탈수를 피할 정도의 적절한 수분 섭취. 단, 많은 수분 섭취가 기침 기간을 줄인다는 근거는 없음
@@ -184,11 +183,11 @@ flowchart TD
   * 주요 금기 : 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, aspirin·NSAID 과민반응 병력, 심한 간·신장장애·심장기능부전·고혈압, 임신 말기 3개월
   * 신중 투여 : 고령자·신기능 저하·심혈관질환; 임신 20주 이후 태아 신장기능장애·양수과소증 및 동맥관 수축에 주의 (☞ [통증](../220_/001_-pain.md))
 * acetaminophen: 500\~1,000 ㎎ q6\~8h prn; 일반 성인 일일 최대 4,000 ㎎. 간질환·고위험 음주자·쇠약한 고령자는 더 낮은 상한 적용; 타 감기약·복합 진통제와 중복 주의
-  * acetaminophen ER 650 ㎎: 1회 2정 q8h, 24시간 최대 6정(3,900 ㎎) <mark style="color:blue;">\[타이레놀 이알]</mark>
+  * acetaminophen ER 650 ㎎: 1회 2정 q8h, 24시간 최대 6정(3,900 ㎎) <mark style="color:blue;">\[타이레놀ER]</mark>
 
 ### <mark style="color:orange;">진해제</mark>
 
-* 근거 제한 : 진해제의 효과 근거는 제한적임. dextromethorphan은 성인 급성 기침에서 연구 결과가 일관되지 않고 근거의 질이 낮으며, codeine의 뚜렷한 효과는 확인되지 않음. 사용하더라도 수면·일상생활을 방해하는 심한 기침에 단기간 제한 <mark style="color:$info;">\[NICE 2019]</mark>
+* 근거 제한 : 진해제의 효과 근거는 제한적임. dextromethorphan은 성인 급성 기침에서 연구 결과가 일관되지 않고 근거의 질이 낮으며, codeine의 뚜렷한 효과는 확인되지 않음. 사용하더라도 수면·일상생활을 방해하는 심한 기침에 단기간 제한 <mark style="color:$info;">\[NICE NG120]</mark>
 * dextromethorphan : 15\~30 ㎎ q6\~8h prn; 일일 최대 120 ㎎(해외 단일제 기준, 단기 사용). 과량·남용, 졸림 주의
   * MAO 억제제 복용 중·중단 후 2주 이내에는 사용하지 않음. 다른 세로토닌성 약물 병용 시 serotonin syndrome 위험에 주의
   * 국내 유통 복합제는 제품별 허가 용법·용량과 향정신성의약품 해당 여부를 확인함. 해외 단일제의 최대 용량을 국내 복합제에 그대로 적용하지 않음
@@ -240,10 +239,10 @@ flowchart TD
   * 폐렴·COPD 급성 악화·기관지확장증 악화·급성 세균성 부비동염 등 다른 진단 : 해당 질환 지침에 따름
   * 백일해 확진·강력 의심 : 아래 참조
   * 전신 상태가 매우 나쁜 경우 : 즉시 항생제 처방
-  * 합병증 고위험군 : 즉시 또는 back-up 항생제 처방 고려 <mark style="color:$info;">\[NICE 2019]</mark>
+  * 합병증 고위험군 : 즉시 또는 back-up 항생제 처방 고려 <mark style="color:$info;">\[NICE NG120]</mark>
     * 중대한 심장·폐·신장·간·신경근육 질환, 면역 저하
     * 65세 초과이면서 최근 1년 내 입원·당뇨병·울혈성 심부전·경구 스테로이드 복용 중 2개 이상(80세 초과는 1개 이상)
-* 고위험군의 성인 항생제(5일) : doxycycline 200 ㎎ 1일차, 이후 100 ㎎ qd × 4일 <mark style="color:blue;">\[모노신]</mark>; 대안 amoxicillin 500 ㎎ tid <mark style="color:blue;">\[곰실린]</mark> 또는 clarithromycin 250\~500 ㎎ bid <mark style="color:blue;">\[클래리시드]</mark>. 임신부는 doxycycline을 쓰지 않고 amoxicillin 우선
+* 고위험군의 성인 항생제(5일) : doxycycline 200 ㎎ 1일차, 이후 100 ㎎ qd × 4일 <mark style="color:blue;">\[모노신]</mark>; 대안 amoxicillin 500 ㎎ tid <mark style="color:blue;">\[파목신]</mark> 또는 clarithromycin 250\~500 ㎎ bid <mark style="color:blue;">\[클래리시드]</mark>. 임신부는 doxycycline을 쓰지 않고 amoxicillin 우선
 
 #### <mark style="color:$primary;">백일해 (Pertussis)</mark>
 
@@ -256,7 +255,7 @@ flowchart TD
   * azithromycin : 500 ㎎ 1일차, 이후 250 ㎎ qd × 4일 (총 5일) <mark style="color:blue;">\[지스로맥스]</mark>
   * clarithromycin : 500 ㎎ bid × 7일 <mark style="color:blue;">\[클래리시드]</mark>
     * clarithromycin은 CYP3A4 억제로 statin(simvastatin·lovastatin)·일부 칼슘통로차단제 등과 상호작용; azithromycin·clarithromycin 모두 QT 연장 위험 환자 주의
-  * TMP-SMX : 160/800 ㎎ bid × 14일 (80/400 ㎎ 2T bid) <mark style="color:blue;">\[셉트린]</mark>
+  * TMP/SMX : 160/800 ㎎ bid × 14일 (80/400 ㎎ 2T bid) <mark style="color:blue;">\[셉트린]</mark>
     * macrolide 금기, 또는 내성이 의심되거나 확인된 경우(최근 21일 이내 내성 유행 지역 여행력, 치료 중 임상 악화, 내성검사 결과 등을 종합해 판단)
     * 임신부·수유부와 생후 2개월 미만에는 금기
 * 격리 : 유효 항생제 치료 시작 후 5일까지(치료하지 않으면 기침 시작 후 21일까지) 등교·등원·출근을 제한하고 마스크 착용·기침 예절을 지키며, 영아·임신부와의 접촉을 피함. 입원 시에는 비말주의(droplet precautions) 적용
@@ -290,7 +289,7 @@ _Mycoplasma pneumonia&#x65;_&#xC758; 국내 macrolide 내성은 주로 소아 �
 * 단순 PIC는 대부분 자연 호전하며, ICS·기관지확장제의 routine 사용을 뒷받침하는 일관된 근거는 부족함 <mark style="color:$info;">\[CMAJ 2024]</mark>
 * 우선 reassurance, 유발 자극 회피, 경과 관찰 및 재진 기준을 설명함. 대증약은 필요한 경우 단기간 선택하고 호전 시 중단을 검토함
 * 천명, 반복되는 야간·운동 유발 기침, 가역적 기류 제한 또는 호산구성 염증 등 천식/CVA·NAEB를 시사하는 소견이 있으면 폐기능검사·호산구성 염증 평가 등을 임상 소견에 따라 선택하고 해당 질환 지침에 따라 표적 치료함. 천명이나 가역적 기류 제한의 부재만으로 CVA·NAEB를 배제하지 않음
-* 성인 기침이 8주 이상이면 만성 기침으로 재평가; 소아는 4주를 넘으면 평가하며 새 red flag는 기간과 무관하게 재평가
+* 성인 기침이 8주를 넘으면 만성 기침으로 재평가; 소아는 4주를 넘으면 평가하며 새 red flag는 기간과 무관하게 재평가
 
 ***
 
@@ -371,7 +370,7 @@ _Mycoplasma pneumonia&#x65;_&#xC758; 국내 macrolide 내성은 주로 소아 �
 >
 > 1. 처방된 기간을 반드시 완료하십시오. 증상이 좋아져도 임의 중단하지 마십시오.
 > 2. 복용법은 처방 지시를 따르십시오. 위장 불편이 있으면 음식과 함께 복용할 수 있습니다.
-> 3. 심한 설사, 두드러기, 호흡 곤란 또는 빠르게 진행하는 발진이 생기면 복용을 중단하고 진료받으십시오.
+> 3. 심한 설사, 두드러기, 호흡곤란 또는 빠르게 진행하는 발진이 생기면 복용을 중단하고 진료받으십시오.
 > 4. **신장이 좋지 않은 경우**: 용량 조절이 필요할 수 있으므로 의사에게 반드시 알리십시오.
 
 > **항바이러스제 (타미플루) 복약 지도**
@@ -383,7 +382,7 @@ _Mycoplasma pneumonia&#x65;_&#xC758; 국내 macrolide 내성은 주로 소아 �
 
 > **언제 다시 병원을 방문해야 하나요?**
 >
-> * **즉시 응급실 또는 119**: 심한 호흡 곤란, 청색증, 의식 변화, 심한 흉통, 많은 객혈 또는 빠르게 악화하는 저산소증
+> * **즉시 응급실 또는 119**: 심한 호흡곤란, 청색증, 의식 변화, 심한 흉통, 많은 객혈 또는 빠르게 악화하는 저산소증
 > * **당일 평가**: 새로 확인된 산소포화도 저하, 발열 지속·재발 또는 전신 상태 악화
 > * **수일 내 진료**: 혈담이 반복되거나 며칠 이상 계속될 때, 또는 흡연자·고령자의 혈담
 > * **조기 재진**: 원인 불명·호전 없는 2주 이상 기침(결핵 접촉력·체중 감소·야간 발한이 있으면 더 서둘러 평가)
@@ -399,7 +398,7 @@ _Mycoplasma pneumonia&#x65;_&#xC758; 국내 macrolide 내성은 주로 소아 �
 * [NICE. Suspected acute respiratory infection in over 16s: assessment at first presentation and initial management. NG237. 2023.](https://www.nice.org.uk/guidance/ng237) - 16세 이상 초기 평가 및 항생제 필요성이 불확실할 때 CRP point-of-care 활용
 * [CDC. Treatment of Pertussis.](https://www.cdc.gov/pertussis/hcp/clinical-care/index.html) - 백일해 치료 시작 시점, 항생제 선택, 노출 후 예방요법
 * [CDC. Postexposure Antimicrobial Prophylaxis.](https://www.cdc.gov/pertussis/php/postexposure-prophylaxis/index.html) - 노출 후 예방요법 대상과 21일 기산점
-* [CDC. Antibiotic-resistant Bordetella pertussis. 2026.](https://www.cdc.gov/pertussis/hcp/antibiotic-resistance/index.html) - macrolide 내성 의심 시 평가, 배양·내성검사 및 TMP-SMX 대안
+* [CDC. Antibiotic-resistant Bordetella pertussis. 2026.](https://www.cdc.gov/pertussis/hcp/antibiotic-resistance/index.html) - macrolide 내성 의심 시 평가, 배양·내성검사 및 TMP/SMX 대안
 * [질병관리청. 2026년도 예방접종 대상 감염병 관리 지침. 제4장 백일해.](https://www.kdca.go.kr/bbs/kdca/55/311032/artclView.do?layout=unknown) - 국내 백일해 환자·접촉자 관리 및 노출 후 예방요법
 * [송영준 등. 2024년 충청권 백일해의 역학적 특성: 성별 및 유행사례 중심으로. 주간 건강과 질병. 2026;19(5):233-252.](https://doi.org/10.56786/PHWR.2026.19.5.1) - 2024년 국내 백일해 발생 규모와 충청권 역학 자료
 * [CDC. Best Practices for Use of Polymerase Chain Reaction for Diagnosing Pertussis.](https://www.cdc.gov/pertussis/php/pcr-bestpractices/index.html) - 백일해 PCR의 적절한 검체와 검사 시기
@@ -408,12 +407,13 @@ _Mycoplasma pneumonia&#x65;_&#xC758; 국내 macrolide 내성은 주로 소아 �
 * [Dicpinigaitis PV. Angiotensin-converting enzyme inhibitor-induced cough: ACCP evidence-based clinical practice guidelines. Chest. 2006;129(1 Suppl):169S-173S.](https://doi.org/10.1378/chest.129.1_suppl.169S) - ACEI 기침의 발생 시기와 평가
 * [Postinfectious cough in adults. CMAJ. 2024;196:E157.](https://doi.org/10.1503/cmaj.231523) - 성인 감염 후 기침의 자연 경과와 약물 근거의 한계
 * [ERS guidelines on the diagnosis and treatment of chronic cough in adults and children. Eur Respir J. 2020.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6942543/) - 성인·소아 만성 기침의 기간 기준과 초기 평가
-* [질병관리청. 국가결핵관리지침. 2026.](https://www.kdca.go.kr/bbs/kdca/55/304426/download.do) - 2주 이상 기침 등 결핵 의심 증상·위험 인자에 따른 평가
+* [질병관리청. 국가결핵관리지침. 2026.](https://www.kdca.go.kr/bbs/kdca/55/304426/download.do) - 2주 이상 기침 등 결핵 의심 증상·위험인자에 따른 평가
 * [BTS. Guideline for oxygen use in adults in healthcare and emergency settings. 2017.](https://doi.org/10.1136/thoraxjnl-2016-209729) - 산소포화도의 임상적 해석과 산소화·혈액가스 평가
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
@@ -462,6 +462,6 @@ _Mycoplasma pneumonia&#x65;_&#xC758; 국내 macrolide 내성은 주로 소아 �
 
 * 가래에 피가 반복해서 섞이거나 며칠 이상 계속될 때, 또는 흡연자·고령자의 혈담(피의 양이 많거나 숨이 차면 즉시 응급실)
 * 성인 기침이 3주 이상 지속되거나 점점 심해질 때; 아이는 기침이 4주를 넘으면 원인 평가가 필요합니다.
-* 성인 기침이 8주 이상 지속되면 감염 후 기침으로만 생각하지 말고 만성 기침 원인 평가를 받으십시오.
+* 성인 기침이 8주를 넘어 지속되면 감염 후 기침으로만 생각하지 말고 만성 기침 원인 평가를 받으십시오.
 * 뚜렷한 원인 없이 기침이 2주 이상 지속되거나 호전이 없을 때(결핵환자 접촉력·체중 감소·야간 발한이 있으면 더 서둘러 진료)
 * 진해제·기관지확장제가 계속 필요하거나 쌕쌕거림이 반복될 때
