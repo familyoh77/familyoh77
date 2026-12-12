@@ -176,8 +176,8 @@ flowchart TD
     class A start
     class B,B2,D,H question
     class C emergency
-    class C2,E,F,G,G2,J,K evaluation
-    class I followup
+    class E,F,G,G2,J evaluation
+    class C2,I,K followup
 ```
 
 <p align="center"><strong>발열의 초기 평가 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : NICE NG143·CG151, Canadian Paediatric Society 영아 발열 지침, SCCM/IDSA 2023, Surviving Sepsis Campaign 2026, Wright et al., Clin Infect Dis 2026 등)</mark></em></p>
