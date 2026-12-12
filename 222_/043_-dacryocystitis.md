@@ -20,7 +20,7 @@
   * 누낭은 안와사이막 앞에 위치하므로 대부분 안와사이막앞연조직염 양상이며, 안와 내 확산은 드묾
   * 당뇨·면역 저하에서는 중증화·합병증 진행에 특히 주의
 
-<div align="left"><figure><img src="../.gitbook/assets/누낭염.png" alt="" width="375"><figcaption><p align="center"><mark style="color:$info;">(AI 생성, 저자 편집)</mark></p></figcaption></figure></div>
+<div align="left"><figure><img src="../.gitbook/assets/누낭염.png" alt="" width="563"><figcaption><p align="center"><mark style="color:$info;">(AI 생성, 저자 편집)</mark></p></figcaption></figure></div>
 
 * **누낭염 참고 사진** ☞ [Review of Optometry](https://www.reviewofoptometry.com/article/one-last-time)
 

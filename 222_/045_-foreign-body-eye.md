@@ -178,8 +178,8 @@ _※ 어느 단계에서든 Seidel 양성·개방 안구 손상 의심이 확인
   * 예방적 사용 : 이물 제거 후 상피 결손이 있으나 침윤·궤양이 없는 경우
   * 감염 치료 : 침윤·궤양 등 감염성 각막염이 의심되는 경우에는 당일 안과 의뢰 (훨씬 빈번한 점안 등 별도 치료 판단 필요; 전방축농·천공 의심 또는 급격하고 심한 시력 저하 시 즉각 조치)
 * 감염 소견 없는 상피 결손에서는 현재 공급 가능한 스테로이드 비함유 항생제 안연고 또는 점안액을 선택함. 안연고는 윤활 효과를 겸하므로 고려할 수 있으나, 공급 여부·감염 위험·각막 상피 독성을 함께 판단함 (☞ [안과계 약제](037_1-ophthalmic-med.md))
-  * ofloxacin 0.3% 안연고 tid ×3\~5d <mark style="color:blue;">\[</mark>[<mark style="color:blue;"><mark style="background-color:red;">퀴노비드안연고<mark style="background-color:red;"></mark>](https://www.health.kr/drug/A11A3780A0257)<mark style="color:blue;">]</mark> 등 - 제품별 공급 여부 확인
-  * tobramycin 안연고 tid ×3\~5d <mark style="color:blue;">\[</mark>[<mark style="color:blue;"><mark style="background-color:red;">오큐라신안연고<mark style="background-color:red;"></mark>](https://www.health.kr/drug/2019102100038)<mark style="color:blue;">]</mark> - 각막 상피 독성 가능성을 고려하여 대안으로 사용; 공급 여부 확인
+  * ofloxacin 0.3% 안연고 tid ×3\~5d <mark style="color:blue;">\[</mark>[<mark style="background-color:red;"><mark style="color:blue;">퀴노비드안연고<mark style="color:blue;"></mark>](https://www.health.kr/drug/A11A3780A0257)<mark style="color:blue;">]</mark> 등 - 제품별 공급 여부 확인
+  * tobramycin 안연고 tid ×3\~5d <mark style="color:blue;">\[</mark>[<mark style="background-color:red;"><mark style="color:blue;">오큐라신안연고<mark style="color:blue;"></mark>](https://www.health.kr/drug/2019102100038)<mark style="color:blue;">]</mark> - 각막 상피 독성 가능성을 고려하여 대안으로 사용; 공급 여부 확인
   * 상피 손상이 있는 각막은 감염되기 쉬움을 유의
   * 각막 찰과상에서 예방적 항생제의 감염 예방·치유 촉진 효과에 관한 근거 확실성은 매우 낮음 <mark style="color:$info;">\[Cochrane 2025]</mark>. 이물 제거 후 상피 결손, 콘택트렌즈 관련 손상, 오염된 이물 등에서는 감염 위험을 고려하여 단기간 사용함
   * 광범위 quinolone 점안액은 콘택트렌즈 관련 손상, 오염된 유기물 이물 등 감염 고위험 상황에서 우선 고려 (불필요한 내성 선택압 방지)
@@ -187,7 +187,7 @@ _※ 어느 단계에서든 Seidel 양성·개방 안구 손상 의심이 확인
 * 콘택트렌즈 착용자의 상피 결손 : _P. aeruginosa_ 위험을 고려하여 항녹농균 범위의 점안액 우선 선택
   * levofloxacin 0.5% tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오큐레보</mark>](https://health.kr/searchDrug/result_drug.asp?drug_cd=33yc4srelnsu1)<mark style="color:blue;">]</mark>, ofloxacin 0.3% tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">푸가신</mark>](https://health.kr/drug/A11A0030A0412)<mark style="color:blue;">]</mark>
   * moxifloxacin은 녹농균에 대한 감수성이 균주·지역별로 다르므로, 콘택트렌즈 관련 손상의 경험적 예방 처방례에서는 위 약제를 우선 예시함; 어떤 약제도 녹농균 효과를 일률적으로 보장하지 않음
-  * 또는 tobramycin 점안액 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">토브라</mark>](https://www.health.kr/drug/A11A0430A0270)<mark style="color:blue;">]</mark>; 연고 제형이 필요하면 ofloxacin 0.3% 안연고 <mark style="color:blue;">\[</mark><mark style="color:blue;"><mark style="background-color:red;">퀴노비드안연고] 등 (공급 여부 확인)<mark style="background-color:red;"></mark>
+  * 또는 tobramycin 점안액 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">토브라</mark>](https://www.health.kr/drug/A11A0430A0270)<mark style="color:blue;">]</mark>; 연고 제형이 필요하면 ofloxacin 0.3% 안연고 <mark style="color:blue;">\[</mark><mark style="background-color:red;"><mark style="color:blue;">퀴노비드안연고] 등 (공급 여부 확인)<mark style="color:blue;"></mark>
   * 눈 패치 금지, 렌즈 착용 중단
   * 상피 치유가 확인될 때까지 매일 추적
 * 예방적 항생제는 상피 치유와 증상 경과를 확인하여 필요한 최단 기간 사용함
