@@ -22,11 +22,11 @@
 
 ## <mark style="color:green;">원인</mark>
 
-#### <mark style="color:$primary;">기전</mark>
+### <mark style="color:orange;">병태생리</mark>
 
 * Sinus mucosa 염증(neutrophil 유입, cytokine 방출) 및 부종 → sinus mucosa surface 손상, mucociliary clearance 장애, sinus ostia(ostiomeatal complex) 폐쇄
 
-#### <mark style="color:$primary;">원인균</mark>
+### <mark style="color:orange;">원인균</mark>
 
 * 바이러스 (대부분) : rhinovirus, adenovirus, influenza virus, parainfluenza virus
 * 세균 : _Streptococcus pneumoniae_, _Haemophilus influenzae_, _Moraxella catarrhalis_
@@ -38,7 +38,7 @@
   * 침습성은 주로 조절되지 않는 당뇨병·호중구감소·장기 이식 등 면역 저하자에서 발생
   * 비침습성 fungal ball 및 allergic fungal rhinosinusitis는 정상 면역자에서도 발생 가능
 
-#### <mark style="color:$primary;">위험 인자</mark>
+### <mark style="color:orange;">위험인자</mark>
 
 * 감기 : 비부비동염의 대부분은 감기 관련 바이러스에 의해 발생
 * 기타 비염
@@ -120,7 +120,7 @@
 
 #### <mark style="color:$primary;">부위별 부비동염 특징</mark>
 
-<table><thead><tr><th width="189">부위</th><th>특징적 증상</th></tr></thead><tbody><tr><td>Maxillary sinusitis</td><td>협부·치아 통증/압박감; 전두부 두통 동반 가능</td></tr><tr><td>Ethmoidal sinusitis</td><td>눈 사이 내안각 부위 통증/압박감, 안와로 방사; maxillary sinusitis에 동반 발생이 흔함</td></tr><tr><td>Frontal sinusitis</td><td>전두부 통증/압통; 눈썹 내측 끝 아래 orbital roof 촉지 시 통증 유발</td></tr><tr><td>Sphenoidal sinusitis</td><td>머리 중앙/vertex 두통; 단독 또는 pansinusitis의 일부로 발생; 진단 지연 시 두개내 합병증 위험</td></tr></tbody></table>
+<table><thead><tr><th width="189">부위</th><th>특징적 증상</th></tr></thead><tbody><tr><td><strong>Maxillary sinusitis</strong></td><td>협부·치아 통증/압박감; 전두부 두통 동반 가능</td></tr><tr><td><strong>Ethmoidal sinusitis</strong></td><td>눈 사이 내안각 부위 통증/압박감, 안와로 방사; maxillary sinusitis에 동반 발생이 흔함</td></tr><tr><td><strong>Frontal sinusitis</strong></td><td>전두부 통증/압통; 눈썹 내측 끝 아래 orbital roof 촉지 시 통증 유발</td></tr><tr><td><strong>Sphenoidal sinusitis</strong></td><td>머리 중앙/vertex 두통; 단독 또는 pansinusitis의 일부로 발생; 진단 지연 시 두개내 합병증 위험</td></tr></tbody></table>
 
 > _통증 위치만으로 침범 부비동을 정확히 판별할 수 없으며, 위 소견은 가능성을 시사할 뿐 진단 기준은 아님_
 
@@ -156,7 +156,7 @@
 
 * "이마·눈 주위 두통 = 부비동염"으로 착각하기 쉬움 - 외래에서 가장 흔히 오진되는 관계
 
-<table data-search="false"><thead><tr><th width="199">소견</th><th>ABRS</th><th>편두통</th></tr></thead><tbody><tr><td>앞으로 숙일 때 통증 악화</td><td>가능</td><td>매우 흔함</td></tr><tr><td>농성 분비물</td><td>흔함</td><td>드묾</td></tr><tr><td>후각 저하</td><td>흔함</td><td>드묾</td></tr><tr><td>광과민증(photophobia)</td><td>드묾</td><td>매우 흔함</td></tr><tr><td>오심·구토</td><td>드묾</td><td>흔함</td></tr><tr><td>박동성 두통</td><td>드묾</td><td>흔함</td></tr><tr><td>증상 경과</td><td>비부비동염 증상이 ≥10일 호전 없이 지속하거나 초기 호전 후 재악화; 중증 발병도 평가</td><td>반복 발작과 두통 특성을 중심으로 평가; 두통 지속기간만으로 감별하지 않음</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="199">소견</th><th>ABRS</th><th>편두통</th></tr></thead><tbody><tr><td><strong>앞으로 숙일 때 통증 악화</strong></td><td>가능</td><td>매우 흔함</td></tr><tr><td><strong>농성 분비물</strong></td><td>흔함</td><td>드묾</td></tr><tr><td><strong>후각 저하</strong></td><td>흔함</td><td>드묾</td></tr><tr><td><strong>광과민증(photophobia)</strong></td><td>드묾</td><td>매우 흔함</td></tr><tr><td><strong>오심·구토</strong></td><td>드묾</td><td>흔함</td></tr><tr><td><strong>박동성 두통</strong></td><td>드묾</td><td>흔함</td></tr><tr><td><strong>증상 경과</strong></td><td>비부비동염 증상이 ≥10일 호전 없이 지속하거나 초기 호전 후 재악화; 중증 발병도 평가</td><td>반복 발작과 두통 특성을 중심으로 평가; 두통 지속기간만으로 감별하지 않음</td></tr></tbody></table>
 
 * 코 증상(농성 비루·후각 저하) 없이 두통·안면 통증만 있는 경우 ABRS 가능성 낮음. 이때는 편두통·삼차신경통을 우선 고려
 
@@ -222,8 +222,8 @@ flowchart TD
     Control -- "아니요" --> Refer["이비인후과 의뢰 수술 / 선별적  생물학제 평가"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef question fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#ff6b6b,stroke:#c0392b,color:#ffffff
-    classDef action fill:#d0e8ff,stroke:#1a6abf
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef action fill:#e3f2ff,stroke:#2196f3
     class Start start
     class Red,Urgent,Duration,ARS,ABRS,Risk,Follow,Improve,Fail,CRScheck,Control question
     class ER emergency
@@ -266,7 +266,7 @@ flowchart TD
 * ABRS에서 경구·비내 울혈 제거제를 routine 보조요법으로 사용하지 않음; 심한 코막힘에 한해 단기간 선택적으로 고려
 * 경구 : 비충혈 완화 목적
   * pseudoephedrine : 30\~60 ㎎ 1일 3\~4회; 최대 240 ㎎/d, 최소 4시간 간격 <mark style="color:blue;">\[[슈다페드](https://www.health.kr/drug/A11A0500A0112)]</mark>
-  * 국내 주요 금기 : 고혈압 포함 심혈관질환, 갑상선기능항진증, 당뇨병, 중증 신장애, 폐쇄각녹내장, 크롬친화세포종, 수유부, MAO 억제제 투여 중/중단 후 2주 이내; 다른 교감신경흥분제·β차단제 병용도 금기
+  * 주요 금기 : 고혈압 포함 심혈관질환, 갑상선기능항진증, 당뇨병, 중증 신장애, 폐쇄각녹내장, 크롬친화세포종, 수유부, MAO 억제제 투여 중/중단 후 2주 이내; 다른 교감신경흥분제·β차단제 병용도 금기
     * 신중 투여 : 전립선비대증·방광 기능 이상, 고령자, 임부, 디기탈리스 투여 중, 안압 상승
 * 비내 : 강력한 혈관 수축 효과; 반동성 비충혈 예방을 위해 연속 사용 3일 이내를 원칙으로 하고 길어도 5일을 넘기지 않음 (비급여)
   * phenylephrine <mark style="color:blue;">\[[시네프린](https://www.health.kr/drug/2011040500003)]</mark>, naphazoline/chlorpheniramine 복합제 <mark style="color:blue;">\[[나리스타](https://www.health.kr/drug/A11A0840A0173)]</mark>, xylometazoline <mark style="color:blue;">\[[오트리빈](https://www.health.kr/drug/A11ALLLLL0153)]</mark>, oxymetazoline <mark style="color:blue;">\[[레스피비엔](https://www.health.kr/drug/A11ALLLLL0015)]</mark>
@@ -274,9 +274,9 @@ flowchart TD
 ### <mark style="color:orange;">스테로이드 (Steroids)</mark>
 
 * 비내 스테로이드 : 알레르기비염 동반 시 유효; ABRS에서도 증상 완화에 도움
-  * budesonide <mark style="color:blue;">\[[나리타점비액](https://www.health.kr/drug/A11A0840A0274)]</mark>, mometasone <mark style="color:blue;">\[[나조넥스나잘](https://www.health.kr/drug/A11AGGGGA3046)]</mark>, fluticasone furoate <mark style="color:blue;">\[[아바미스나잘](https://www.health.kr/drug/A11AKP08G2622)]</mark>
+  * budesonide <mark style="color:blue;">\[[나리타점비액](https://www.health.kr/drug/A11A0840A0274)]</mark>, mometasone <mark style="color:blue;">\[[나조넥스](https://www.health.kr/drug/A11AGGGGA3046)]</mark>, fluticasone furoate <mark style="color:blue;">\[[아바미스](https://www.health.kr/drug/A11AKP08G2622)]</mark>
   * 약 10일 이상 호전 없는 경우 ≥12세에서 고용량 비내 스테로이드 14일 고려(예 : mometasone 총 200 ㎍ bid) <mark style="color:$info;">\[NICE 2017]</mark>
-  * 나조넥스 허가 : 성인 및 ≥12세의 중증 세균 감염이 없는 급성 비부비동염에 대하여 각 비공 2번씩 bid. 이 적응증·용량은 국내 허가 사항이며, 14일은 NICE에서 제시한 치료기간임
+  * 나조넥스 허가 : 성인 및 ≥12세의 중증 세균 감염이 없는 급성 비부비동염에 대하여 각 비공 2번씩 bid. 이 적응증·용량은 허가 사항이며, 14일은 NICE에서 제시한 치료기간임
   * 아바미스 허가 : 알레르기비염 적응; 알레르기비염 없이 ARS·CRS 자체를 치료하는 사용은 허가 외임
 * 경구 스테로이드 : ABRS에서 routine 사용은 권장하지 않음
   * 단독요법은 효과가 없고 항생제 병용 시 단기 증상 완화 가능성이 보고되었으나 근거의 확실성이 낮음
@@ -292,8 +292,8 @@ flowchart TD
 
 * 통증·발열 시 필요에 따라 비마약성 진통제 선택 (☞ [통증](../220_/001_-pain.md#management))
   * ibuprofen : 200\~[400 ㎎](https://www.health.kr/drug/A11A0500A0131) q6\~8h prn; 위장관·신장·심혈관 위험과 항응고제 병용 여부 확인 <mark style="color:blue;">\[[부루펜](https://www.health.kr/drug/A11A0500A0097)]</mark>
-  * acetaminophen : 500\~1,000 ㎎ q6\~8h PRN; 이 장은 보수적으로 최대 3,000 ㎎/d 범위에서 사용 <mark style="color:blue;">\[[타이레놀](https://www.health.kr/drug/2021082400002)]</mark>. 고령·쇠약·저체중·과음 등 위험요인에 따라 추가 감량
-    * 소화성궤양, 심한 간장애·신장애·심장기능저하, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 복용 등 해당 제품의 국내 투여 금기를 먼저 확인. 금기 환자에게 단순 감량하거나 NSAID 대신 자동 대체하지 않음(001 참조)
+  * acetaminophen : 500\~1,000 ㎎ q6\~8h prn; 이 장은 보수적으로 최대 3,000 ㎎/d 범위에서 사용 <mark style="color:blue;">\[[타이레놀](https://www.health.kr/drug/2021082400002)]</mark>. 고령·쇠약·저체중·과음 등 위험요인에 따라 추가 감량
+    * 소화성궤양, 심한 간장애·신장애·심장기능저하, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 복용 등 해당 제품의 투여 금기를 먼저 확인. 금기 환자에게 단순 감량하거나 NSAID 대신 자동 대체하지 않음(☞ [통증](../220_/001_-pain.md))
 * Tramadol 등 opioid는 단순 비부비동염 통증에 routine으로 사용하지 않음
 
 ### <mark style="color:orange;">점액용해제 (Mucolytics)</mark>
@@ -317,7 +317,9 @@ flowchart TD
 
 <table><thead><tr><th width="149">구분</th><th width="204">약물</th><th>성인 용량·기간</th></tr></thead><tbody><tr><td><strong>저위험군 1차</strong></td><td>amoxicillin <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A0570A0284">파목신</a>]</mark></td><td>500 ㎎ tid ×5~7일</td></tr><tr><td><strong>β-lactamase 생성균 등 위험 시</strong></td><td>amoxicillin/clav. <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A1130A0289">오구멘틴</a>]</mark></td><td>표준 용량 500/125 ㎎ tid ×5~7일; 폐렴구균 내성 고위험군의 고용량 요법은 아래 주석 참조</td></tr><tr><td><strong>Type I Pc 알레르기</strong></td><td>doxycycline <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A1590B0042">모노신</a>]</mark></td><td>성인 100 ㎎ bid 또는 200 ㎎ qd ×5~7일</td></tr><tr><td><strong>Non-type I Pc 알레르기</strong></td><td>cefpodoxime <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A0100A0334">바난</a>]</mark> 또는 cefixime <mark style="color:blue;">[<a href="https://health.kr/drug/A11A0120A0658">포세프</a>]</mark></td><td>cefpodoxime 200 ㎎(100 ㎎ 2T) bid 또는 cefixime 400 ㎎/d ×5~7일; 필요시 clindamycin 450 ㎎ tid 병용을 전문적으로 고려 <mark style="color:$info;">[AAO-HNSF 2025]</mark></td></tr><tr><td><strong>다른 대안이 없는 경우</strong></td><td>levofloxacin <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11AOOOOO7621">크라비트</a>]</mark> 또는 moxifloxacin <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11AGGGGA2033">아벨록스</a>]</mark></td><td>levofloxacin 500 ㎎ qd ×10~14일; moxifloxacin 400 ㎎ qd ×7일. 다른 적절한 대안이 없는 경우에만 사용; levofloxacin은 신기능에 따른 용량 조절 필요</td></tr></tbody></table>
 
-> cefixime 용량 기준 : 국내 포세프 허가는 성인 일반 50\~100 ㎎ bid, 중증·효과 불충분 시 200 ㎎ bid이며, AAO-HNSF 2025의 ABRS 대체요법 용량은 400 ㎎ qd임. 1일 총량은 같으나 투여 간격이 다름
+> _Cefixime 용량 기준 : 포세프 허가는 성인 일반 50\~100 ㎎ bid, 중증·효과 불충분 시 200 ㎎ bid이며, AAO-HNSF 2025의 ABRS 대체요법 용량은 400 ㎎ qd임. 1일 총량은 같으나 투여 간격이 다름_
+
+> _Doxycycline은 S. pneumoniae 내성률이 높아 \[KDCA 2026]의 대안에서 제외됨. Type I Pc 알레르기에서 선택할 때는 지역 내성·중증도를 함께 고려함_
 
 > _Non-type I penicillin 알레르기의 cephalosporin 대체요법은 중증 지연형 과민반응이 없는 경우에 한함. SJS/TEN·DRESS 등 중증 피부반응 또는 약물 관련 장기 손상 병력에서는 단순한 non-type I로 분류하여 β-lactam을 대체 처방하지 않고 전문 평가 <mark style="color:$info;">\[JACI 2022]</mark>_
 
@@ -326,8 +328,12 @@ flowchart TD
 * **Amoxicillin 단독요법의 최신 근거 :** 미국 외래 급성 부비동염 환자 18\~64세를 대상으로 한 후향적 코호트 연구(전체 521,244명, 성향점수 매칭 후 234,608명)에서 amoxicillin/clav.와 amoxicillin의 치료 시작 후 14일 이내 치료 실패율은 각각 3.0%와 3.1%로 유의한 차이가 없었음(RR 0.96; 95% CI 0.92–1.01). 항생제가 필요한 합병증 없는 저위험 성인에서 amoxicillin 단독을 1차로 선택하는 근거를 보완함 <mark style="color:$info;">\[Savage 등, JAMA 2026]</mark>
   * 90일 이내 이차 감염은 복합제에서 더 흔했음 : 효모균 감염 1.1% vs 0.8%, C. difficile 감염 0.04% vs 0.02%. C. difficile 감염의 절대위험 차이는 작았음. 14일 이내 항생제 관련 이상반응 전체 및 위장관 증상에는 유의한 차이가 없었음
   * 무작위시험이 아니며 세균학적 확진 자료가 없고, 최근 항생제 사용·입원 환자는 제외됨. ≥65세·중증·내성 고위험군 또는 소아에 일괄 적용하지 않으며, 지역 내성 양상·치성 감염·치료 실패 등을 고려하여 clav. 포함 여부 결정
-  * 연구의 복합제 용량은 875/125 ㎎ bid였음. 국내 처방 시에는 위 표의 용량과 가용 제형·품목허가를 확인
-* <mark style="color:$info;">**\[대한감염학회 2017]**</mark> : amoxicillin 단독도 1차 선택에 포함
+  * 연구의 복합제 용량은 875/125 ㎎ bid였음. 처방 시에는 위 표의 용량과 가용 제형·품목허가를 확인
+* <mark style="color:$info;">**\[KDCA 2026]**</mark> : 성인 대상 국내 실무지침
+  * 항생제 고려 : 약 7일 관찰에도 호전 없음, 발병 초기부터 3\~4일 이상 ≥39℃ 고열·화농성 비루·안면 통증 지속, 또는 1주 이내 일시 호전 후 재악화
+  * 1차 : amoxicillin 500 ㎎ tid 또는 amoxicillin/clav. 500/125 ㎎ tid(875/125 ㎎ bid)
+  * Pc 알레르기 대안 : levofloxacin 500 ㎎ qd 또는 cefpodoxime 200 ㎎ bid(Pc 아나필락시스에서는 제외); doxycycline은 _S. pneumoniae_ 내성률이 높아 제외
+  * 치료 기간 : 증상 호전 후 4\~7일(총 5\~10일)
 * <mark style="color:$info;">**\[NICE 2017]**</mark> : ≤10일 증상에는 항생제 미사용 원칙. ＞10일 호전 없는 경우 세균 감염 가능성에 따라 처방
   * 1차 : phenoxymethylpenicillin (Pc VK) 500 ㎎ qid ×5d
   * 대체 : doxycycline 200 ㎎ 1일 후 100 ㎎ qd ×4d, clarithromycin 500 ㎎ bid ×5d
@@ -371,7 +377,7 @@ flowchart TD
 * CRSwNP에서는 type 2 염증(호산구, IL-4/IL-5/IL-13)이 흔하지만 모든 환자에게 동일하지 않고, CRSsNP도 type 2 염증을 보일 수 있으므로 비용종 유무만으로 endotype을 단정하지 않음
   * CRSwNP + 천식 + COX-1 억제제 과민반응이면 [AERD/NERD](051_-allergic-rhinitis.md#drug-induced-rhinitis) 고려; 전문 의뢰
 
-### <mark style="color:orange;">원인 및 위험 인자</mark>
+### <mark style="color:orange;">원인 및 위험인자</mark>
 
 * 고령, 면역 저하, 알레르기, 환경 자극/오염 지속 노출
 * 해부학적 이상, mucociliary 기능 저하(cystic fibrosis, primary ciliary dyskinesia)
@@ -461,7 +467,7 @@ flowchart TD
 #### <mark style="color:$primary;">비내 스테로이드</mark>
 
 * CRS의 핵심 장기 유지 치료
-* 허가 사항 : <mark style="color:blue;">\[나조넥스나잘]</mark>은 성인 비용종에 허가; CRSsNP 자체를 치료하거나 <mark style="color:blue;">\[아바미스나잘]</mark>을 알레르기비염 없이 CRS에 사용하는 경우는 허가 외 사용으로 구분
+* 허가 사항 : <mark style="color:blue;">\[나조넥스]</mark>은 성인 비용종에 허가; CRSsNP 자체를 치료하거나 <mark style="color:blue;">\[아바미스]</mark>을 알레르기비염 없이 CRS에 사용하는 경우는 허가 외 사용으로 구분
 * **스테로이드 비강 세척** (Off-label, 비급여)
   * 심한 CRS, 특히 FESS 후 일반 비내 스프레이로 조절되지 않는 환자에서 부비동 내 약물 전달을 높이기 위해 전문의가 선택적으로 고려
   * 방법 예 : budesonide 흡입용 현탁액 0.5 ㎎/2 ㎖ <mark style="color:blue;">\[[풀미코트 레스퓰](https://www.health.kr/drug/A11ABBBBB1672)]</mark>을 생리식염수 240 ㎖에 혼합하여 1일 1\~2회 비강 세척
@@ -507,7 +513,7 @@ flowchart TD
 
 * J01 급성 부비동염 Acute sinusitis
 * J32 만성 부비동염 Chronic sinusitis
-* J33 코폴립 Nasal polyp
+* J33 코용종 Nasal polyp
 
 ***
 
@@ -519,7 +525,7 @@ flowchart TD
 > [타이레놀] 500 ㎎/T   1회 1~2T   tid prn   (통증/발열 시; 최대 6T/d)
 > ※ 소화성궤양·심한 간/신장애·aspirin 천식 병력·TCA 복용 등 제품별 금기 및 다른 acetaminophen 제품 중복 확인(001 참조)
 > ```
-> 약제 정보: [타이레놀·500 ㎎](https://www.health.kr/drug/2021082400002)
+> 약제 정보: [<mark style="color:blue;">타이레놀 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
 > _✽ 항생제 불필요. 식염수 비강 세척 병행 가능. 비내 스테로이드는 필수 처방이 아니며 동반 알레르기비염·증상 지속 여부에 따라 선택. 10일 이상 호전되지 않거나 호전 후 다시 악화하면 재방문 안내_
 
@@ -529,9 +535,9 @@ flowchart TD
 > [파목신] 500 ㎎   1C   tid   × 5~7일
 > [타이레놀] 500 ㎎/T   1회 1~2T   tid prn   (통증/발열 시; 최대 6T/d)
 > ※ 소화성궤양·심한 간/신장애·aspirin 천식 병력·TCA 복용 등 제품별 금기 및 다른 acetaminophen 제품 중복 확인(001 참조)
-> [나조넥스나잘] 50 ㎍/분무   각 비공 2 puffs   bid   (증상에 따라 선택)
+> [나조넥스] 50 ㎍/puff   각 비공 2 puffs   bid   (증상에 따라 선택)
 > ```
-> 약제 정보: [파목신·500 ㎎](https://www.health.kr/drug/A11A0570A0284) · [타이레놀·500 ㎎](https://www.health.kr/drug/2021082400002) · [나조넥스나잘·50 ㎍/분무](https://www.health.kr/drug/A11AGGGGA3046)
+> 약제 정보: [<mark style="color:blue;">파목신 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284) · [<mark style="color:blue;">타이레놀 500 ㎎</mark>](https://www.health.kr/drug/2021082400002) · [<mark style="color:blue;">나조넥스 50 ㎍/분무</mark>](https://www.health.kr/drug/A11AGGGGA3046)
 >
 > _✽ 합병증 없는 저위험 성인 ABRS에서 보통 진단 후 3\~5일 주의 관찰에도 호전하지 않거나 악화하여 항생제를 시작하는 경우. Amoxicillin 단독은 내성 위험군이 아닌 경증\~중등도 ABRS에서 고려. 투여 3\~5일 내 호전 없거나 언제든 악화하면 재평가 후 항생제 변경_
 >
@@ -544,7 +550,7 @@ flowchart TD
 > [타이레놀] 500 ㎎/T   1회 1~2T   tid prn   (통증/발열 시; 최대 6T/d)
 > ※ 소화성궤양·심한 간/신장애·aspirin 천식 병력·TCA 복용 등 제품별 금기 및 다른 acetaminophen 제품 중복 확인(001 참조)
 > ```
-> 약제 정보: [오구멘틴·625 ㎎](https://www.health.kr/drug/A11A1130A0289) · [타이레놀·500 ㎎](https://www.health.kr/drug/2021082400002)
+> 약제 정보: [<mark style="color:blue;">오구멘틴 625 ㎎</mark>](https://www.health.kr/drug/A11A1130A0289) · [<mark style="color:blue;">타이레놀 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
 > _✽ 오구멘틴 625 ㎎ 1T는 amoxicillin 500 ㎎/clavulanate 125 ㎎. β-lactamase 생성균 위험·최근 항생제 사용·치료 실패 병력 등을 고려하여 선택. 이 처방은 고용량 요법이 아니며, 폐렴구균 내성 고위험·중증 감염에서는 고용량 필요성과 합병증·입원 여부를 별도로 평가(항생제 선택의 고용량 주석 참조). 중증도·반응에 따라 기간 개별화_
 
@@ -555,38 +561,38 @@ flowchart TD
 > [타이레놀] 500 ㎎/T   1회 1~2T   tid prn   (통증/발열 시; 최대 6T/d)
 > ※ 소화성궤양·심한 간/신장애·aspirin 천식 병력·TCA 복용 등 제품별 금기 및 다른 acetaminophen 제품 중복 확인(001 참조)
 > ```
-> 약제 정보: [모노신·100 ㎎](https://www.health.kr/drug/A11A1590B0042) · [타이레놀·500 ㎎](https://www.health.kr/drug/2021082400002)
+> 약제 정보: [<mark style="color:blue;">모노신 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042) · [<mark style="color:blue;">타이레놀 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
-> _✽ Type I penicillin 알레르기가 확인된 성인의 대체 처방례. 식도 자극 예방을 위해 충분한 물과 함께 복용하고 30분간 눕지 않도록 교육. **칼슘·마그네슘·알루미늄 함유 제산제와 철·아연 보충제 등은 최소 2시간 간격**을 두며 임부·수유부 및 12세 미만 소아의 단순 ABRS에는 사용하지 않음. 이 용량은 ABRS 지침 용량이며 일반 감염의 제품 유지 용량과 구분함. 광과민반응을 예방하도록 햇빛 노출을 줄이고, isotretinoin 등 전신 레티노이드와의 병용금기를 확인함._
+> _✽ Type I penicillin 알레르기가 확인된 성인의 대체 처방례. 식도 자극 예방을 위해 충분한 물과 함께 복용하고 30분간 눕지 않도록 교육. **칼슘·마그네슘·알루미늄 함유 제산제와 철·아연 보충제 등은 최소 2시간 간격**을 두며 임부·수유부 및 12세 미만 소아의 단순 ABRS에는 사용하지 않음. S. pneumoniae 내성률이 높아 \[KDCA 2026]은 대안에서 제외하므로 내성 위험·중증도를 함께 고려함. 이 용량은 ABRS 지침 용량이며 일반 감염의 제품 유지 용량과 구분함. 광과민반응을 예방하도록 햇빛 노출을 줄이고, isotretinoin 등 전신 레티노이드와의 병용금기를 확인함._
 >
-> _✽ 다른 적절한 대안이 없어 fluoroquinolone이 필요한 성인의 대체 처방례(국내 허가 기간) :_
+> _✽ 다른 적절한 대안이 없어 fluoroquinolone이 필요한 성인의 대체 처방례(허가 기간) :_
 >
 > ```
-> [크라비트] 500 ㎎/T   1T   qd   × 10~14일   (정상 신기능의 국내 허가 요법)
+> [크라비트] 500 ㎎/T   1T   qd   × 10~14일   (정상 신기능의 허가 요법)
 > ```
-> 약제 정보: [크라비트·500 ㎎](https://www.health.kr/drug/A11AOOOOO7621)
+> 약제 정보: [<mark style="color:blue;">크라비트 500 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO7621)
 >
-> _✽ 1차 치료 실패·중증·고위험이라는 이유만으로 자동 선택하지 않음. 크라비트의 위 기간은 국내 제품 허가 기준이며, amoxicillin ± clavulanate의 일반적인 5\~7일 권고와 구분. 신기능에 따라 용량 조절하고, tendon rupture, 말초신경병증·중추신경계 이상, QT 연장, 혈당 이상, 대동맥류/박리 위험과 C. difficile 감염 가능성을 고려. Moxifloxacin 400 ㎎ qd를 대안으로 선택하면 국내 부비동염 허가 기간은 7일임._
+> _✽ 1차 치료 실패·중증·고위험이라는 이유만으로 자동 선택하지 않음. 크라비트의 위 기간은 제품 허가 기준이며, amoxicillin ± clavulanate의 일반적인 5\~7일 권고와 구분. 신기능에 따라 용량 조절하고, tendon rupture, 말초신경병증·중추신경계 이상, QT 연장, 혈당 이상, 대동맥류/박리 위험과 C. difficile 감염 가능성을 고려. Moxifloxacin 400 ㎎ qd를 대안으로 선택하면 부비동염 허가 기간은 7일임._
 
 > **처방례 5. 알레르기비염 동반 ABRS**
 >
 > ```
 > [오구멘틴] 625 ㎎/T   1T   tid 식사 시작 때   × 5~7일
-> [아바미스나잘] 27.5 ㎍/puff   각 비공 2 puffs   qd
+> [아바미스] 27.5 ㎍/puff   각 비공 2 puffs   qd
 > [씨잘] 5 ㎎/T   1T   qd   저녁
 > ```
-> 약제 정보: [오구멘틴·625 ㎎](https://www.health.kr/drug/A11A1130A0289) · [아바미스나잘·27.5 ㎍/분무](https://www.health.kr/drug/A11AKP08G2622) · [씨잘·5 ㎎](https://www.health.kr/drug/A11AOOOOO3892)
+> 약제 정보: [<mark style="color:blue;">오구멘틴 625 ㎎</mark>](https://www.health.kr/drug/A11A1130A0289) · [<mark style="color:blue;">아바미스 27.5 ㎍/분무</mark>](https://www.health.kr/drug/A11AKP08G2622) · [<mark style="color:blue;">씨잘 5 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO3892)
 >
 > _✽ 항생제 적응증과 선택은 ABRS 경과·위험도에 따라 판단. 씨잘 추가는 눈 가려움 등 추가 이득이 있는 경우에 한하며, 모든 알레르기비염에서 INCS와 일률 병용하지 않음. 신장애에서는 levocetirizine 용량·간격을 조정함. 아바미스·씨잘은 동반 알레르기비염 증상을 치료하는 목적으로 사용하며, 알레르기 치료는 증상·노출 양상에 따라 항생제 종료 후에도 지속_
 
 > **처방례 6. 만성 비부비동염 - 기본 유지 치료**
 >
 > ```
-> [아바미스나잘] 27.5 ㎍/puff   각 비공 2 puffs   qd   (CRS 자체 치료는 허가 외)
+> [아바미스] 27.5 ㎍/puff   각 비공 2 puffs   qd   (CRS 자체 치료는 허가 외)
 > ```
-> 약제 정보: [아바미스나잘·27.5 ㎍/분무](https://www.health.kr/drug/A11AKP08G2622)
+> 약제 정보: [<mark style="color:blue;">아바미스 27.5 ㎍/분무</mark>](https://www.health.kr/drug/A11AKP08G2622)
 >
-> _✽ CRS의 기본 치료는 비내 스테로이드 장기 유지 + 대용량 식염수 비강 세척. 아바미스의 국내 허가 적응증은 알레르기비염으로, 이 처방례에서 CRS 자체를 치료하는 사용은 허가 외임. 성인 CRSwNP에서는 비용종 적응증이 있는 mometasone 제제를 선택할 수 있음._
+> _✽ CRS의 기본 치료는 비내 스테로이드 장기 유지 + 대용량 식염수 비강 세척. 아바미스의 허가 적응증은 알레르기비염으로, 이 처방례에서 CRS 자체를 치료하는 사용은 허가 외임. 성인 CRSwNP에서는 비용종 적응증이 있는 mometasone 제제를 선택할 수 있음._
 >
 > _✽ 경구 스테로이드는 모든 CRS의 기본 처방이 아니며 심한 CRSwNP에서 전문의 판단하에 제한적으로 사용. 충분한 치료에도 반응 없으면 객관적 진단을 재확인하고 부비동 CT 및 이비인후과 의뢰 고려._
 
@@ -650,19 +656,17 @@ flowchart TD
 * Chow AW, et al. IDSA clinical practice guideline for acute bacterial rhinosinusitis in children and adults. Clin Infect Dis. 2012;54(8):e72-e112. - 중증 발병 기준·고용량 항생제·치료 실패 평가 [https://doi.org/10.1093/cid/cis370](https://doi.org/10.1093/cid/cis370)
 * Wald ER, et al. Clinical practice guideline for the diagnosis and management of acute bacterial sinusitis in children aged 1 to 18 years. Pediatrics. 2013;132(1):e262-e280. - 소아 진단·관찰·항생제 치료 [https://publications.aap.org/pediatrics/article/132/1/e262/31288/](https://publications.aap.org/pediatrics/article/132/1/e262/31288/)
 * NICE. Sinusitis (acute): antimicrobial prescribing (NG79). 2017. - 대증 치료·비내 스테로이드·임신 중 항생제 선택; 영국 권고와 국내 허가 구분 [https://www.nice.org.uk/guidance/ng79](https://www.nice.org.uk/guidance/ng79)
-* 대한감염학회 외. 성인 급성 상기도 감염 항생제 사용 지침. 2017. - 국내 성인 급성 세균성 비부비동염 항생제 선택
+* 질병관리청. 2026 급성 상기도 감염 항생제 적정사용을 위한 실무지침. 2026. - 성인 급성 부비동염의 항생제 투여 시점·선택·치료 기간(doxycycline 제외) [https://www.kdca.go.kr/bbs/kdca/263/307007/download.do](https://www.kdca.go.kr/bbs/kdca/263/307007/download.do)
 * Philpott C, et al. The clinical effectiveness of clarithromycin versus endoscopic sinus surgery for adults with chronic rhinosinusitis with and without nasal polyps (MACRO): a pragmatic, multicentre, three-arm, randomised, placebo-controlled phase 4 trial. Lancet. 2025;406(10506):926-939. - 장기 clarithromycin의 일률적 사용을 지지하지 않는 무작위시험 [https://doi.org/10.1016/S0140-6736(25)01248-6](https://doi.org/10.1016/S0140-6736\(25\)01248-6)
 * American Academy of Pediatrics, Committee on Infectious Diseases. Red Book: 2024-2027 Report of the Committee on Infectious Diseases. 33rd ed. Systems-Based Treatment Table: Acute sinusitis. - 소아 급성 세균성 비부비동염의 항생제 선택 및 5\~7일 치료기간. [https://publications.aap.org/redbook/book/755/chapter/14074070/Systems-Based-Treatment-Table](https://publications.aap.org/redbook/book/755/chapter/14074070/Systems-Based-Treatment-Table)
+* CDC. [How to Safely Rinse Sinuses](https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html) - 비강 세척용 물의 안전한 준비
 * Khan DA, et al. Drug allergy: A 2022 practice parameter update. J Allergy Clin Immunol 2022;150(6):1333-1393. - AERD에서의 진통제 선택 및 중증 지연형 약물 과민반응 평가. [https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Drug-Allergy-2022.pdf](https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Drug-Allergy-2022.pdf)
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* CDC. [How to Safely Rinse Sinuses](https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html) - 비강 세척용 물의 안전한 준비
-* 식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보. - 국내 제품별 적응증·용법·금기 및 허가 상태 확인
-
-  [https://nedrug.mfds.go.kr/index](https://nedrug.mfds.go.kr/index)
-
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
 * [건강보험심사평가원. 고시 제2026-159호 - 약제 급여기준(dupilumab).](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260801\&sno=1\&mtgMtrRegSno=0005) - CRSwNP 및 동반 질환별 급여 범위 확인
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
@@ -671,7 +675,7 @@ flowchart TD
 {% hint style="info" %}
 **부비동염(비부비동염)이란 무엇인가요?**
 
-부비동(코 주변의 빈 공간)과 코 점막에 염증이 생긴 상태입니다. 대부분은 감기 바이러스에 의해 발생하며, 성인 감기 환자 100명 중 약 1\~2명에서 세균성 비부비동염으로 진행합니다. 세균 감염이 아닌 경우 항생제는 효과가 없으며, 대부분 7\~14일 내에 저절로 호전됩니다.
+부비동(코 주변의 빈 공간)과 코 점막에 염증이 생긴 상태입니다. 대부분은 감기 바이러스에 의해 발생하며, 성인 감기 환자 100명 중 2명 이하에서 세균성 비부비동염으로 진행합니다. 세균 감염이 아닌 경우 항생제는 효과가 없으며, 대부분 7\~14일 내에 저절로 호전됩니다.
 {% endhint %}
 
 #### <mark style="color:$primary;">항생제가 꼭 필요한가요?</mark>
