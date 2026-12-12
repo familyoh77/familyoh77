@@ -7,7 +7,7 @@
 * 속다래끼(내맥립종)는 눈꺼풀판 내 meibomian gland에 발생
 * 단순하고 국한된 병변은 항생제 없이 회복되는 경우가 많음
 
-<figure><img src="../.gitbook/assets/다래끼 비교.png" alt=""><figcaption><p align="center"><mark style="color:$info;">(AI 생성, 저자 편집)</mark></p></figcaption></figure>
+<div align="left"><figure><img src="../.gitbook/assets/다래끼 비교.png" alt="" width="563"><figcaption><p align="center"><mark style="color:$info;">(AI 생성, 저자 편집)</mark></p></figcaption></figure></div>
 
 * **다래끼 참고 사진** ☞ [겉다래끼](https://my.clevelandclinic.org/health/diseases/17658-stye), [속다래끼](https://my.clevelandclinic.org/health/diseases/24478-internal-stye)
 
