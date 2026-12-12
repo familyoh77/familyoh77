@@ -103,7 +103,29 @@ flowchart TD
     S -- "아니요" --> J["각막·결막 손상<br/>또는 감염 소견?"]
     U --> J
     J -- "없음" --> K["처방 불필요<br/>증상 경과 확인"]
-    J -- "있음" --> X["침윤·궤양·악화 등<br/>감염 의심?"]
+    J -- "있음" --> Z["이물 제거 후 처치·추적<br/>(알고리듬 2)"]
+
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    class A start
+    class B,D,T,F1,G,W,S,J decision
+    class C,E,V emergency
+    class H,U caution
+    class I care
+    class F,F2,Y,K,Z plain
+```
+
+_※ 어느 단계에서든 Seidel 양성·개방성 안구 손상 의심이 확인되면 조작을 중단하고 즉시 의뢰함. 전방축농·급격하고 심한 시력 저하가 새로 나타나면 즉각 조치함._
+
+<p align="center"><strong><mark style="background-color:red;">알고리듬 1. 진단 및 이물 제거</mark></strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AAO EyeWiki - Removal of Corneal Foreign Bodies; MSD Manual Professional - How To Remove a Foreign Body From the Eye)</mark></em></p>
+
+```mermaid
+flowchart TD
+    A2["이물 제거 후<br/>각막·결막 손상 또는<br/>감염 소견 있음"] --> X["침윤·궤양·악화 등<br/>감염 의심?"]
     X -- "예" --> H1["당일 안과 평가"]
     X -- "아니요" --> L["콘택트렌즈 관련 손상?"]
     L -- "예" --> M["항녹농균 점안액<br/>levofloxacin·ofloxacin<br/>또는 tobramycin"]
@@ -111,7 +133,7 @@ flowchart TD
     M --> O["24시간 이내 재진¹⁾<br/>콘택트렌즈 관련 손상은<br/>치유 확인까지 매일"]
     N --> O
     O --> P["재진 소견?"]
-    P -- "전방축농·천공 의심<br/>·급격하고 심한 시력 저하" --> V
+    P -- "전방축농·천공 의심<br/>·급격하고 심한 시력 저하" --> V2["즉각 조치<br/>응급 안과 평가"]
     P -- "결손 감소·증상 호전" --> R["치유될 때까지<br/>치료·추적 지속"]
     R --> O
     P -- "상피 치유·증상 소실" --> Q["잔류 이물·녹 없으면<br/>치료 종료"]
@@ -123,19 +145,17 @@ flowchart TD
     classDef caution fill:#fdebd0,stroke:#e67e22
     classDef care fill:#e3f2ff,stroke:#2196f3
     classDef plain fill:#ECECFF,stroke:#9370DB
-    class A start
-    class B,D,T,F1,G,W,S,J,X,L,P decision
-    class C,E,V emergency
-    class H,H1,U caution
-    class I,M,N,R care
-    class F,F2,Y,K,O,Q plain
+    class A2 start
+    class X,L,P decision
+    class V2 emergency
+    class H1 caution
+    class M,N,R care
+    class O,Q plain
 ```
-
-_※ 어느 단계에서든 Seidel 양성·개방성 안구 손상 의심이 확인되면 조작을 중단하고 즉시 의뢰함. 전방축농·급격하고 심한 시력 저하가 새로 나타나면 즉각 조치함._
 
 <mark style="background-color:red;">¹⁾_재진 생략은 작은 비중심부 결손(≤4 ㎜), 이물 완전 제거, 잔류 녹·감염 소견 없음, 정상 시력, 증상 호전을 모두 충족하는 경우에 한함. 콘택트렌즈 관련 손상과 유기물 등 감염 고위험 손상은 제외._</mark>
 
-<p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AAO EyeWiki - Removal of Corneal Foreign Bodies; MSD Manual Professional - How To Remove a Foreign Body From the Eye)</mark></em></p>
+<p align="center"><strong><mark style="background-color:red;">알고리듬 2. 이물 제거 후 처치·추적</mark></strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : <mark style="background-color:red;">Am Fam Physician 2013;</mark> AAO EyeWiki - Removal of Corneal Foreign Bodies)</mark></em></p>
 
 ***
 
