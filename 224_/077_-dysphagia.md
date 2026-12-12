@@ -47,7 +47,7 @@
 
 <table data-search="false"><thead><tr><th width="164">대표 약물</th><th width="241">기전</th><th>주의사항</th></tr></thead><tbody><tr><td><strong>Bisphosphonate (Alendronate)</strong></td><td>직접 점막 자극</td><td>약 200 ㎖ 이상의 물로 복용; 최소 30분 및 첫 음식 섭취 전까지 눕지 않음. 알렌드로네이트는 협착·이완불능증 등 식도 배출 지연 질환 또는 30분간 직립 유지 불가 시 금기; 제품별 허가사항 확인</td></tr><tr><td><strong>Doxycycline / Tetracycline</strong></td><td>직접 점막 손상</td><td>취침 직전 복용 금지; 충분한 물로 복용</td></tr><tr><td><strong>NSAIDs / Aspirin</strong></td><td>직접 점막 손상·점막 방어 저하</td><td>충분한 물로 복용; 위장관 위험은 별도 평가</td></tr><tr><td><strong>Clindamycin</strong></td><td>직접 점막 독성</td><td>취침 직전 복용 금지; 충분한 물로 복용</td></tr><tr><td><strong>Pinaverium</strong><br><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A0950A0197">디세텔</a>]</mark></td><td>식도에 정체될 때 점막 자극·궤양</td><td>식사 중 충분한 물과 함께 통째로 삼킴; 씹거나 빨지 않음. 누운 자세 또는 취침 직전 복용 회피</td></tr><tr><td><strong>Iron 제제, 칼륨제제</strong></td><td>직접 점막 자극</td><td>충분한 물로 복용; 제형 변경 고려</td></tr><tr><td><strong>고용량 비타민 C</strong></td><td>산성 자극</td><td>불필요한 대용량 복용 회피</td></tr></tbody></table>
 
-## <mark style="color:green;">원인 및 위험 인자</mark>
+## <mark style="color:green;">원인 및 위험인자</mark>
 
 #### <mark style="color:$primary;">기계적 폐쇄</mark>
 
@@ -89,7 +89,7 @@
 * 식도 칸디다증(면역 저하자, 광범위 항생제, 흡입 스테로이드), CMV 식도염, HSV 식도염
 * 디프테리아·뇌막염·라임병·공수병 등은 드물게 구인두 기능 또는 신경계를 침범하여 삼킴곤란을 유발할 수 있으나, 감염성 식도염과는 구분
 
-#### <mark style="color:$primary;">위험 인자</mark>
+#### <mark style="color:$primary;">위험인자</mark>
 
 * 고령, 흡연, 과음, 비만, 철 결핍(Plummer-Vinson syndrome)
 * GERD, 뇌졸중, COPD, 두경부암
@@ -203,7 +203,7 @@
 
 <table data-search="false"><thead><tr><th width="351">단서</th><th>시사하는 진단</th></tr></thead><tbody><tr><td>삼킴 시작 즉시 사레, 비강 역류, 흡인</td><td>구인두성 삼킴곤란 (신경근육 원인 우선)</td></tr><tr><td>삼킴 수 초 후 흉골 하부 걸림 느낌</td><td>식도성 삼킴곤란</td></tr><tr><td>진행성 고형식 삼킴곤란, 수 주~수개월</td><td>악성 종양 (식도암, 두경부암) - until proven otherwise</td></tr><tr><td>수년간 지속되는 간헐적 고형식 삼킴곤란</td><td>양성 질환 (Schatzki ring, EoE)</td></tr><tr><td>고형식 + 유동식 모두 삼킴 장애</td><td>신경근육 장애, achalasia</td></tr><tr><td>지속적인 가슴쓰림 선행</td><td>소화성 협착 (peptic stricture)</td></tr><tr><td>쉰 목소리 동반</td><td>후두·두경부 병변, 신경계 질환 등; 증상 선후만으로 양성·악성을 구분하지 않음</td></tr><tr><td>흉통 동반</td><td>심장 원인 배제 후 GERD, DES·과수축성 식도 등 평가</td></tr><tr><td>입 냄새(halitosis) + 미소화 음식 역류</td><td>Zenker diverticulum (인두식도게실)</td></tr><tr><td>젊은 남성 + 알레르기 병력 + food impaction</td><td>EoE (호산구성 식도염)</td></tr><tr><td>중년 이후 여성, 반복 확장술에도 재발하는 협착, 구강 편평태선</td><td>식도 편평태선</td></tr><tr><td>고령, 서서히 진행하는 구인두성 삼킴곤란 + 손가락 굴곡·대퇴사두근 약화</td><td>봉입체근염(IBM)</td></tr><tr><td>알약 복용 직후 또는 수 시간 내 삼킴통증</td><td>약제 유발성 식도염</td></tr><tr><td>면역 저하, 광범위 항생제·흡입 스테로이드</td><td>감염성 식도염 (칸디다, CMV, HSV)</td></tr><tr><td>Opioid 장기 복용</td><td>OIED (opioid 유발 식도 운동 장애)</td></tr><tr><td>노인 + 전신 근감소 + 구조적 이상 없음</td><td>근감소성 삼킴장애 고려; 증상성 삼킴곤란을 정상 노화로 단정하지 않음</td></tr></tbody></table>
 
-### <mark style="color:orange;">기능성 삼킴곤란(Functional dysphagia) 진단 기준 - Rome V</mark>
+### <mark style="color:orange;">기능성 삼킴곤란(Functional dysphagia) 진단 기준 - Rome V</mark> <a href="#functional-dysphagia" id="functional-dysphagia"></a>
 
 * 연구용 진단 기준 : 적어도 진단 6개월 전에 증상이 시작되었고 최근 3개월간 기준을 충족하며, 주 1회 이상 증상이 있으면서 다음을 모두 충족
   1. 고형식 및/또는 액체가 식도에 달라붙거나 걸리거나 비정상적으로 통과하는 느낌
@@ -284,7 +284,7 @@ flowchart TD
 * 원인 평가 : 음식물 제거 시 안전하면 외관이 정상이어도 ≥2개 식도 높이에서 총 ≥6개 생검하여 EoE를 평가함. 심하게 손상된 저류 부위는 피해서 채취함. 생검을 못 했거나 자연 해소된 경우에도 조기 추적 EGD·생검을 계획함. EoE가 의심되면 추적 생검 전 PPI·식이 변경이 진단에 미칠 영향을 전문의가 판단함
 {% endhint %}
 
-## ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
+## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
 ### <mark style="color:orange;">연하 재활: 보상 전략 vs 재활 전략</mark>
 
@@ -331,7 +331,7 @@ flowchart TD
 
 ### <mark style="color:orange;">GERD / 소화성 협착</mark>
 
-[**PPI**](073_-gidrugs.md#proton-pump-inhibitor-ppi) **(proton pump inhibitor)**
+[**PPI**](073_-gidrugs.md#ppi) **(proton pump inhibitor)**
 
 * 위산 분비 억제로 증상 호전 및 협착 재발 방지
 * omeprazole 20 ㎎ qd <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A0120A0565">오엠피</a>]</mark>; pantoprazole 40 ㎎ qd <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2010102700001">판토록</a>]</mark>; esomeprazole 20\~40 ㎎ qd <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11AGGGGA5272">넥시움</a>]</mark>. 적응증·중증도·반응에 따른 증량은 별도 판단
@@ -339,7 +339,7 @@ flowchart TD
   * dexlansoprazole·<a href="https://www.health.kr/drug/2020100700006">에소메졸디알</a>은 식사 무관
 * 소화성 협착·중증 미란성 식도염·PPI로 관해된 EoE는 유지 적응증이 될 수 있으므로 단순히 8주를 넘었다는 이유로 중단하지 않으며, 주기적으로 최저 유효 용량과 필요성을 재평가함
 * clopidogrel 병용 시 omeprazole·esomeprazole을 피하고 pantoprazole 등 대안을 고려함
-* 최적 PPI에도 남는 야간 역류 증상에는 취침 전 H₂ 차단제를 단기·필요시 추가할 수 있으나 일률적으로 병용하지 않음; famotidine은 신기능에 따라 조정
+* 최적 PPI에도 남는 야간 역류 증상에는 취침 전 H2RA를 단기·필요시 추가할 수 있으나 일률적으로 병용하지 않음; famotidine은 신기능에 따라 조정
 * 미란성 식도염에는 P-CAB(tegoprazan <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2018070600004">케이캡</a>]</mark>, fexuprazan <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2022010300016">펙수클루</a>]</mark> 등)도 허가되어 있으나, 소화성 협착의 확장술 후 재협착 예방 근거는 PPI 중심임
 
 ### <mark style="color:orange;">호산구성 식도염 (EoE)</mark>
@@ -387,8 +387,8 @@ flowchart TD
 
 ### <mark style="color:orange;">감염성 식도염</mark>
 
-* **칸디다 식도염** : 전신 항진균제가 필요함. IDSA 지침 용량은 fluconazole 200\~400 ㎎ qd × 14\~21일 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A0310A0230">디푸루칸</a>]</mark>
-  * **허가 용량과 구분** : 디푸루칸캡슐50㎎의 식도 칸디다증 허가 용법은 50 ㎎ qd × 14\~30일, 난치성은 100 ㎎ qd로 증량임. 위 200\~400 ㎎ 요법은 지침 기반의 허가 범위 밖 용량임 <mark style="color:$info;">\[Clin Infect Dis 2016; 제품설명서]</mark>
+* **칸디다 식도염** : 전신 항진균제가 필요함. IDSA 지침 용량은 fluconazole 200\~400 ㎎ qd × 14\~21일 <mark style="color:blue;">\[푸루나졸캡슐]</mark>
+  * **허가 용량과 구분** : fluconazole 50 ㎎ 경구제의 식도 칸디다증 허가 용법은 50 ㎎ qd × 14\~30일, 난치성은 100 ㎎ qd로 증량임. 위 200\~400 ㎎ 요법은 지침 기반의 허가 범위 밖 용량임 <mark style="color:$info;">\[Clin Infect Dis 2016; 제품설명서]</mark>
   * 반복 투여 시 신기능에 따라 유지용량 조정(일반적으로 CrCl ≤50 ㎖/min이면 부하용량 이후 50%; 투석 환자는 별도 조정), 간독성·QT 연장·약물상호작용 확인. domperidone과 병용 금기이며 warfarin·sulfonylurea 등과도 상호작용을 확인함
   * 임상적으로 전형적인 선택된 환자에서 경험적 치료가 가능하나, 48\~72시간에 초기 반응·섭취 상태를 점검하되, 그 시점의 무반응만으로 치료 실패를 단정하지 않음. 적절한 항진균 치료에도 약 7일 이내 호전이 없으면 EGD·생검/배양 등으로 내성 또는 다른 원인을 평가함; 악화·출혈·섭취 불가 시 더 일찍 평가 <mark style="color:$info;">\[Clin Infect Dis 2016; NIH]</mark>. 구강 칸디다가 없어도 식도 감염을 배제할 수 없고, nystatin만으로는 식도 감염 치료가 불충분함
   * 경구 투여가 불가능하면 정맥 fluconazole 또는 echinocandin 등 전신 치료를 전문의와 결정하고, 경구 섭취가 가능해지면 전환을 검토함; 각 주사제의 식도 감염 용량·허가 및 급여는 별도 확인
@@ -435,19 +435,19 @@ flowchart TD
 > (최적 PPI에도 야간 역류 증상이 남는 선택된 환자에서만 단기·필요시 추가)
 > 가스터 20 ㎎/T   1T   취침 전; 신기능에 따라 조정
 > ```
-> 약제 정보: [넥시움정 40㎎](https://www.health.kr/drug/A11AGGGGA5272) · [동아가스터정 20㎎](https://www.health.kr/drug/A11A0150B0001)
+> 약제 정보: [<mark style="color:blue;">넥시움정 40 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5272) · [<mark style="color:blue;">가스터정 20 ㎎</mark>](https://www.health.kr/drug/A11A0150B0001)
 >
-> _✽ 지속성·진행성 식도성 삼킴곤란은 PPI 경험적 치료에 앞서 EGD로 기계적·점막 원인을 평가함. 이 예는 4주에 반응을 평가하고 필요시 총 8주까지 치유 치료를 시행함. 야간 역류 증상이 객관적으로 지속되면 취침 전 H₂ 차단제를 단기 추가할 수 있으나 tachyphylaxis에 주의. 중증 역류성 식도염 또는 협착 등 적응증이 있을 때 추적 EGD/확장술과 PPI 유지 기간을 결정함._
+> _✽ 지속성·진행성 식도성 삼킴곤란은 PPI 경험적 치료에 앞서 EGD로 기계적·점막 원인을 평가함. 이 예는 4주에 반응을 평가하고 필요시 총 8주까지 치유 치료를 시행함. 야간 역류 증상이 객관적으로 지속되면 취침 전 H2RA를 단기 추가할 수 있으나 tachyphylaxis에 주의. 중증 역류성 식도염 또는 협착 등 적응증이 있을 때 추적 EGD/확장술과 PPI 유지 기간을 결정함._
 
 > **처방례 2. 식도 칸디다증**
 >
 > ```
-> 디푸루칸 50 ㎎/C   4~8C   qd   14~21일
+> 푸루나졸캡슐 50 ㎎/C   4~8C   qd   14~21일
 > (총 200~400 ㎎/일; 지침 용량, 식도 칸디다증 허가 용량과 다름)
 > ```
-> 약제 정보: [디푸루칸캡슐 50㎎](https://www.health.kr/drug/A11A0310A0230)
+> 약제 정보: <mark style="color:blue;">푸루나졸캡슐 50 ㎎</mark>
 >
-> _✽ IDSA 성인 지침 용량의 예임. 디푸루칸캡슐50㎎ 허가 용량은 50 ㎎ qd × 14\~30일, 난치성은 100 ㎎ qd로 증량이며 위 처방은 허가 범위 밖 용량임. 신기능에 따라 감량하고 QT 연장·간독성 및 warfarin, sulfonylurea 등 상호작용을 확인함. 48\~72시간에 초기 반응을 점검하고, 적절한 치료에도 약 7일 이내 호전이 없으면 내시경 등으로 재평가; 악화·출혈·섭취 불가 시 더 일찍 평가. 경구 섭취가 어렵거나 중증 면역 저하자는 전문과 협진. nystatin은 구인두 칸디다에만 유효하며 식도 감염에는 불충분._
+> _✽ IDSA 성인 지침 용량의 예임. fluconazole 50 ㎎ 경구제의 허가 용량은 50 ㎎ qd × 14\~30일, 난치성은 100 ㎎ qd로 증량이며 위 처방은 허가 범위 밖 용량임. 신기능에 따라 감량하고 QT 연장·간독성 및 warfarin, sulfonylurea 등 상호작용을 확인함. 48\~72시간에 초기 반응을 점검하고, 적절한 치료에도 약 7일 이내 호전이 없으면 내시경 등으로 재평가; 악화·출혈·섭취 불가 시 더 일찍 평가. 경구 섭취가 어렵거나 중증 면역 저하자는 전문과 협진. nystatin은 구인두 칸디다에만 유효하며 식도 감염에는 불충분._
 
 > **처방례 3. 호산구성 식도염(EoE) - 초기 치료 선택 예시**
 >
@@ -461,7 +461,7 @@ flowchart TD
 >   → EoE 치료 목적으로는 폐로 흡입하지 않음; 총 2 ㎎/일
 >   → 복용 후 30~60분 음식·음료 금지 / 구강 위생은 제형별 지시에 따름
 > ```
-> 약제 정보: [오엠피정 20㎎](https://www.health.kr/drug/A11A0120A0565) · [풀미코트레스퓰분무용현탁액 0.5㎎/2㎖](https://www.health.kr/drug/A11ABBBBB1672)
+> 약제 정보: [<mark style="color:blue;">오엠피정 20 ㎎</mark>](https://www.health.kr/drug/A11A0120A0565) · [<mark style="color:blue;">풀미코트레스퓰분무용현탁액 0.5 ㎎/2 ㎖</mark>](https://www.health.kr/drug/A11ABBBBB1672)
 >
 > _✽ EoE 허가 적응증이 없는 약물·제형은 허가 외 사용으로 구분함. PPI·swallowed topical steroid·덜 제한적인 경험적 제거식 중에서 공동 의사결정으로 초기 치료를 선택하며, 일률적인 순차 치료가 아님. 8\~12주 후 내시경·생검으로 재평가하고 관해 후 유지 치료를 결정함. 반복 food impaction·fibrostenotic EoE·초기 치료 불응 또는 다발성 아토피 질환 동반 시 EoE 허가 적응증이 없는 dupilumab의 사용 여부를 전문의가 판단함._
 
@@ -477,9 +477,9 @@ flowchart TD
 >
 > 1. 대부분의 일반형 PPI는 **식사 30\~60분 전** 복용합니다. 하루 2회이면 아침·저녁 식전에 복용합니다. 식사와 무관한 제형도 있으므로 제품별 복용법과 처방 지시를 따르십시오.
 > 2. 증상이 호전되더라도 **의사가 지시한 기간까지 복용**하십시오. 장기간 복용 후 중단하면 일시적인 반동 증상이 생길 수 있습니다. 중단이 적절한 경우 감량 또는 바로 중단하는 방법을 의사와 정할 수 있으며, 협착·중증 식도염·EoE의 유지 치료는 임의로 중단하지 마십시오.
-> 3. 장기 복용 중 검사 여부는 신장질환, 영양 결핍, 골절 위험, 이뇨제 병용 등 개인의 위험 인자에 따라 결정합니다. 모든 환자에게 일률적인 정기 혈액검사가 필요한 것은 아닙니다.
+> 3. 장기 복용 중 검사 여부는 신장질환, 영양 결핍, 골절 위험, 이뇨제 병용 등 개인의 위험인자에 따라 결정합니다. 모든 환자에게 일률적인 정기 혈액검사가 필요한 것은 아닙니다.
 
-> **Fluconazole(디푸루칸) - 식도 칸디다증 복용 안내**
+> **Fluconazole(푸루나졸캡슐) - 식도 칸디다증 복용 안내**
 >
 > 1. 식사와 관계없이 정해진 용량을 하루 한 번 복용하며, 증상이 좋아져도 처방된 기간(보통 14\~21일)을 지키십시오. 신장 기능에 따라 용량이 달라질 수 있으므로 임의로 조절하지 마십시오.
 > 2. 돔페리돈과 함께 복용하면 안 됩니다. Warfarin·일부 당뇨병약·부정맥약 등을 복용한다면 처방 전에 알리십시오.
@@ -604,7 +604,8 @@ flowchart TD
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 * [건강보험심사평가원. 약제급여기준 및 의약품안전사용서비스(DUR).](https://www.hira.or.kr) - 약제별 급여기준과 병용·연령·용량·투여기간 주의 정보
 
 ***

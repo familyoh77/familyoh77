@@ -42,7 +42,7 @@
 * **가슴쓰림 (heartburn)** : 흉골 뒤의 타는 듯한 느낌으로, 식후 또는 누운 자세에서 악화될 수 있음
   * 운동 시 흉부·상복부 불편감은 심근허혈과의 감별이 필요하며, 제산제로 호전되어도 심장 원인을 배제하지 못함
 
-## <mark style="color:green;">원인 및 위험 인자</mark>
+## <mark style="color:green;">원인 및 위험인자</mark>
 
 * **기능성 소화불량** : 소화불량의 가장 흔한 원인으로, 기질적 질병 없이 발생
 * **위식도역류질환 (GERD)** : 하부 식도괄약근(LES) 긴장 감소 또는 이완
@@ -57,7 +57,7 @@
 * **약물**
   * 점막 손상 : NSAID, aspirin, bisphosphonate, 철분제, 스테로이드(NSAID 병용 시 위험 증가)
   * LES 이완·역류 악화 : CCB, nitrate, 항콜린제, estrogen·progesterone
-  * 위배출 지연·위장 운동 저하 : GLP-1 계열 약물, opioid, 항콜린제, dopamine 작용제·levodopa
+  * 위배출 지연·위장 운동 저하 : GLP-1 계열 약제, opioid, 항콜린제, dopamine 작용제·levodopa
   * 구역·위장관 자극 : metformin, digoxin, SSRI·SNRI, donepezil, 항생제(특히 macrolide), orlistat, fibrate
   * 장기 PPI 사용과 bloating 또는 장내 미생물 변화의 연관성이 보고되었으나 인과관계는 불확실함 - 적응증과 최소 유효 용량을 주기적으로 재평가
 * **기타** : 유전, 비만, 임신, 스트레스, 우울, 불안, 신체증상장애, 폭식증, 알코올 남용
@@ -172,7 +172,7 @@
   * GERD 또는 EoE 등 비역류성 식도염이 증상의 원인이라는 증거 없음
   * Chicago v4.0에 따른 EGJ 기능·연동 장애 없음(IEM 제외)
 
-　☞ [삼킴곤란](077_-dysphagia.md#functional-dysphagia-rome-v-2026)
+　☞ [삼킴곤란](077_-dysphagia.md#functional-dysphagia)
 
 ### <mark style="color:orange;">검사</mark>
 
@@ -268,14 +268,14 @@
 **위마비(gastroparesis)** : 다음 상황에서 위마비 가능성을 적극 고려
 
 • 당뇨병 환자 (특히 유병 기간이 긴 경우)\
-• GLP-1 계열 약물(semaglutide, tirzepatide 등) 사용 중 새로 발생한 조기 포만감·구역\
+• GLP-1 계열 약제(semaglutide, tirzepatide 등) 사용 중 새로 발생한 조기 포만감·구역\
 • 식후 수 시간이 지나도 음식물이 남아있는 느낌 또는 소화 안 된 음식물 구토\
 • 내시경에서 적절한 금식 후에도 음식물 저류 확인(단, 이 소견만으로 확진하지 않음)\
 • 체중 감소 동반
 
-**진단** : 먼저 상부위장관내시경 등으로 기계적 폐쇄를 배제. 위마비 진단에는 표준화된 4시간 고형식 위배출 신티그래피 등 검증된 4시간 위배출검사로 위배출 지연을 객관적으로 확인; 일반적인 FD에서 일률적으로 시행하지 않음. 검사 전 고혈당 및 GLP-1 계열 약물·opioid·prokinetic 등 교란 요인을 확인하고, 약물 반감기·임상 상황에 맞춰 검사기관과 중단 계획을 정함. 장시간 작용하는 GLP-1 약물에 일률적인 48시간 중단만 적용하지 않음 <mark style="color:$info;">\[AGA 2025]</mark>
+**진단** : 먼저 상부위장관내시경 등으로 기계적 폐쇄를 배제. 위마비 진단에는 표준화된 4시간 고형식 위배출 신티그래피 등 검증된 4시간 위배출검사로 위배출 지연을 객관적으로 확인; 일반적인 FD에서 일률적으로 시행하지 않음. 검사 전 고혈당 및 GLP-1 계열 약제·opioid·prokinetic 등 교란 요인을 확인하고, 약물 반감기·임상 상황에 맞춰 검사기관과 중단 계획을 정함. 장시간 작용하는 GLP-1 약물에 일률적인 48시간 중단만 적용하지 않음 <mark style="color:$info;">\[AGA 2025]</mark>
 
-GLP-1 계열 약물 사용자는 적절한 금식 후에도 내시경에서 위 내 음식물 잔류가 있을 수 있으므로 검사 전 식이 조절 계획을 검사기관과 정함
+GLP-1 계열 약제 사용자는 적절한 금식 후에도 내시경에서 위 내 음식물 잔류가 있을 수 있으므로 검사 전 식이 조절 계획을 검사기관과 정함 (☞ [위장 증상의 감별](074_-gidz.md#upper-gi-endoscopy))
 {% endhint %}
 
 #### <mark style="color:$primary;">EPS / PDS / GERD overlap 감별</mark>
@@ -285,7 +285,7 @@ GLP-1 계열 약물 사용자는 적절한 금식 후에도 내시경에서 위 
 <table data-header-hidden data-search="false"><thead><tr><th></th><th></th><th></th><th></th></tr></thead><tbody><tr><td>구분</td><td>EPS (Epigastric Pain Syndrome)</td><td>PDS (Postprandial Distress Syndrome)</td><td>GERD overlap<br>(FD + GERD 중첩)</td></tr><tr><td><strong>핵심 증상</strong></td><td>상복부 통증, 작열감</td><td>조기 포만감, 식후 충만감</td><td>가슴쓰림, 산 역류 + FD 증상</td></tr><tr><td><strong>식사와 관계</strong></td><td>식사로 유발·악화되거나 식사와 무관하게 발생 가능</td><td>식후 악화가 특징적</td><td>식후·눕거나 야간에 악화</td></tr><tr><td><strong>조기 포만감</strong></td><td>PDS 기준 미충족</td><td>핵심 증상</td><td>동반 가능</td></tr><tr><td><strong>가슴쓰림/역류</strong></td><td>±</td><td>±</td><td>+++</td></tr><tr><td><strong>야간·체위성 증상</strong></td><td>드묾</td><td>드묾</td><td>흔함</td></tr><tr><td><strong>PPI 반응</strong></td><td>일부에서 도움; 아형만으로 예측 불가</td><td>아형만으로 예측 불가</td><td>효과 기대 가능</td></tr><tr><td><strong>Prokinetics 반응</strong></td><td>아형만으로 예측 불가</td><td>일부에서 도움; 아형만으로 예측 불가</td><td>선택적으로 고려</td></tr><tr><td><strong>병태생리 핵심</strong></td><td>내장 과민 (visceral hypersensitivity)</td><td>위 적응 장애·감각 과민 등; 위배출 지연이 필수는 아님</td><td>산 역류 + FD 기전 혼합</td></tr><tr><td><strong>외래 표현</strong></td><td>속이 쓰리고 아프다</td><td>조금만 먹어도 꽉 찬다</td><td>신물 올라오고 타는 느낌</td></tr><tr><td><strong>1차 접근</strong></td><td><em>H. pylori</em> 평가 → PPI 고려</td><td>식사 조절; PPI 또는 prokinetic 선택적 시도</td><td>생활 교정 + PPI</td></tr></tbody></table>
 
 {% hint style="info" %}
-**가스·복부 팽만·트림이 우세한 경우** : 이 증상들은 기능성 소화불량에 동반될 수 있으나 단독으로는 FD 진단을 충족하지 않음. 식사·탄산음료·껌·공기 삼킴, 변비, IBS, 유당·탄수화물 흡수장애와 위상부 트림(supragastric belching) 등을 우선 평가함. Rome V는 일상에 지장을 주는 트림이 주 3일을 넘고, 최근 3개월간 이 기준을 충족하며 증상 시작이 진단 ≥6개월 전인 경우 트림 장애로 분류함. 식후 증상 발생 시점(식후 30분)으로 위와 소장 원인을 구분할 수는 없음. 호흡검사, 셀리악병 혈청검사, 영상·내시경, 위배출검사 및 항문직장 기능검사는 위험 인자·Red Flag와 임상적 의심이 있을 때 선택적으로 시행함.
+**가스·복부 팽만·트림이 우세한 경우** : 이 증상들은 기능성 소화불량에 동반될 수 있으나 단독으로는 FD 진단을 충족하지 않음. 식사·탄산음료·껌·공기 삼킴, 변비, IBS, 유당·탄수화물 흡수장애와 위상부 트림(supragastric belching) 등을 우선 평가함. Rome V는 일상에 지장을 주는 트림이 주 3일을 넘고, 최근 3개월간 이 기준을 충족하며 증상 시작이 진단 ≥6개월 전인 경우 트림 장애로 분류함. 식후 증상 발생 시점(식후 30분)으로 위와 소장 원인을 구분할 수는 없음. 호흡검사, 셀리악병 혈청검사, 영상·내시경, 위배출검사 및 항문직장 기능검사는 위험인자·Red Flag와 임상적 의심이 있을 때 선택적으로 시행함.
 {% endhint %}
 
 ***
@@ -368,12 +368,12 @@ flowchart TD
 * ≥40세의 새 증상 또는 Red Flag·고위험 병력 : 긴급도별 원인 평가와 상부위장관내시경 고려
   * → 원인에 따른 치료
 * 약물이 원인인 경우 용량 조절 또는 약물 교체
-  * GLP-1 계열 약물 사용 중 새로운 소화불량 발생 시 연관성 확인
+  * GLP-1 계열 약제 사용 중 새로운 소화불량 발생 시 연관성 확인
 * PDS/EPS는 증상 양상을 이해하는 데 유용하지만 약물 반응을 확정적으로 예측하지 못함
   * 2025년 무작위시험에서는 아형별 초기 치료의 우월성이 입증되지 않았으나, 아형별 효과 차이가 전혀 없다는 뜻은 아님. 이 연구는 Rome V 발표 전 연구로, 개정 아형별 치료 전략을 직접 검증한 것은 아님. 한 계열을 우선 시도하고 불응 시 다른 계열로 전환, 부분반응 시 선택적으로 병용 <mark style="color:$info;">\[BSG 2022; Aliment Pharmacol Ther 2025]</mark>
 * FD는 P-CAB의 허가 적응증이 아님. 동반 GERD 등 별도의 허가 질환이 있으면 해당 질환의 용법으로 치료
 
-## ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
+## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
 ### <mark style="color:orange;">식생활 교정</mark>
 
@@ -417,7 +417,7 @@ flowchart TD
 
 <mark style="color:cyan;">**허가·급여 적용**</mark>
 
-* 임상 권고, 품목허가, 건강보험 급여는 서로 구분. FD 단독인 경우 PPI·P-CAB·저용량 TCA가 지침상 인정되더라도 보험급여가 적용되는 것은 아님
+* 임상 권고, 품목허가, 건강보험 급여는 서로 구분. FD 단독인 경우 PPI·저용량 TCA가 지침에서 권고되더라도 보험급여가 적용되는 것은 아님. P-CAB은 FD에 대한 근거도 확립되지 않음
 * mosapride, itopride, levosulpiride, 현호색·견우자 엑스는 기능성 소화불량(증상)에 허가된 약제이며, PPI·P-CAB·저용량 TCA는 FD 단독에 허가 외 사용임
 * 동반 GERD·궤양·위염 등이 실제 확인된 경우 해당 질환과 성분·용량·기간의 허가 및 급여기준을 적용
 
@@ -431,7 +431,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">PPI (Proton Pump Inhibitor)</mark>
 
-* 임상적 사용 : _H. pylori_ (−) 또는 제균 후 증상 지속 시 1차 약제로 고려; EPS 및 GERD 중첩에서 특히 고려하지만 PDS에서도 효과가 있을 수 있음 (☞ [소화기계 약제](073_-gidrugs.md#proton-pump-inhibitor-ppi))
+* 임상적 사용 : _H. pylori_ (−) 또는 제균 후 증상 지속 시 1차 약제로 고려; EPS 및 GERD 중첩에서 특히 고려하지만 PDS에서도 효과가 있을 수 있음 (☞ [소화기계 약제](073_-gidrugs.md#ppi))
 * FD 단독 치료는 허가 외 사용이며, 동반 GERD·궤양 등 허가 질환이 있으면 해당 용법 적용
 * 4\~8주 투여 후 재평가하고 효과가 없으면 지속하지 않음
 * 중단 후 재발하는 경우 적응증을 재평가하여 간헐적 또는 유지 투여 고려
@@ -439,7 +439,7 @@ flowchart TD
 {% hint style="info" %}
 **PPI 약물 상호작용 주의**\
 PPI는 위산을 억제하여 위내 pH를 높이고 일부 약물의 흡수에 영향을 줄 수 있음. 일부 성분은 CYP2C19 등을 억제하여 병용 약물의 대사에도 영향을 줌:\
-• **clopidogrel** 병용 시 : omeprazole/esomeprazole은 CYP2C19 경쟁적 억제로 clopidogrel 활성화를 저해 - 항혈소판 효과 감소 우려; omeprazole/esomeprazole과 clopidogrel의 병용을 피하고, 산 억제가 필요하면 pantoprazole 또는 rabeprazole 등 대안 고려\
+• **clopidogrel** 병용 시 : omeprazole/esomeprazole은 CYP2C19 경쟁적 억제로 clopidogrel 활성화를 저해 - 항혈소판 효과 감소 우려; omeprazole/esomeprazole과 clopidogrel의 병용을 피하고, 산 억제가 필요하면 pantoprazole 등 대안 고려\
 • **철분제** : 위산 감소로 비헴철 흡수가 저하될 수 있으며 단순히 복용 간격을 두는 것만으로 해결되지 않을 수 있음 - PPI 필요성·용량과 철분 투여 방법 재평가\
 • **항진균제** : itraconazole(캡슐), ketoconazole 등 위산 의존 약제의 흡수 감소 가능; 제형에 따라 다름
 {% endhint %}
@@ -470,14 +470,14 @@ PPI는 위산을 억제하여 위내 pH를 높이고 일부 약물의 흡수에 
   * mosapride는 보통 2주, 모티리톤은 4주 투여에도 개선이 없으면 장기 투여하지 않음
   * 다른 약제들도 효과·이상반응을 조기에 확인하며 무반응 상태로 반복 처방하지 않음
 
-<table><thead><tr><th width="154">약물</th><th width="194">용량</th><th>상품명 / 특이사항</th></tr></thead><tbody><tr><td>mosapride</td><td>5 ㎎ tid (식전 또는 식후)<br>서방정 15 ㎎ qd (공복)</td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AIIIII0006"><mark style="color:blue;">가스모틴</mark></a><mark style="color:blue;">]</mark>, <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2017120400002"><mark style="color:blue;">가스모틴에스알</mark></a><mark style="color:blue;">]</mark> - 보통 2주에 반응 재평가. 드물게 중증 간기능 장애·황달</td></tr><tr><td>itopride</td><td>50 ㎎ tid (식전)</td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2015050100105"><mark style="color:blue;">가나톤</mark></a><mark style="color:blue;">]</mark> - 비급여(2025. 2. 1. 급여 삭제); D2 차단 + AChE 억제; 고프로락틴혈증·유즙분비, 드물게 떨림</td></tr><tr><td>levosulpiride*</td><td>25 ㎎ tid (식전)</td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1890A0158"><mark style="color:blue;">레보프라이드</mark></a><mark style="color:blue;">]</mark> - D2 차단; 추체외로 증상·고프로락틴혈증; 고령자에서 가급적 회피, 장기 반복 처방 회피; 신기능 저하 시 주의; 임부·수유부 금기</td></tr><tr><td>현호색·견우자 엑스(DA-9701)</td><td>30 ㎎(1정) tid (식전)</td><td><mark style="color:blue;">[모티리톤]</mark> - 4주에 개선 없으면 중단·전환</td></tr></tbody></table>
+<table><thead><tr><th width="154">약물</th><th width="194">용량</th><th>상품명 / 특이사항</th></tr></thead><tbody><tr><td>mosapride</td><td>5 ㎎ tid (식전 또는 식후)<br>서방정 15 ㎎ qd (공복)</td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AIIIII0006"><mark style="color:blue;">가스모틴</mark></a><mark style="color:blue;">]</mark>, <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2017120400002"><mark style="color:blue;">가스모틴에스알</mark></a><mark style="color:blue;">]</mark> - 보통 2주에 반응 재평가. 드물게 중증 간기능 장애·황달</td></tr><tr><td>itopride</td><td>50 ㎎ tid (식전)</td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2015050100105"><mark style="color:blue;">가나톤</mark></a><mark style="color:blue;">]</mark> - 비급여(2025. 2. 1. 급여 삭제); D2 차단 + AChE 억제; 고프로락틴혈증·유즙분비, 드물게 떨림</td></tr><tr><td>levosulpiride*</td><td>25 ㎎ tid (식전)</td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1890A0158"><mark style="color:blue;">레보프라이드</mark></a><mark style="color:blue;">]</mark> - D2 차단; 추체외로 증상·고프로락틴혈증; 고령자에서 가급적 회피, 장기 반복 처방 회피; 신기능 저하 시 주의</td></tr><tr><td>현호색·견우자 엑스(DA-9701)</td><td>30 ㎎(1정) tid (식전)</td><td><mark style="color:blue;">[모티리톤]</mark> - 4주에 개선 없으면 중단·전환</td></tr></tbody></table>
 
 > _위 약제들은 기능성 소화불량에 허가됨_
 >
 > _\*levosulpiride는 단기 사용을 원칙으로 하며, 고령자에서는 가급적 피하고 장기 반복 처방을 피함. 새로 생긴 떨림·서동·경직·보행장애는 약물 유발 파킨슨증 가능성을 평가 <mark style="color:$info;">\[Mov Disord 2009]</mark>_
 
 {% hint style="danger" %}
-**metoclopramide는 기능성 소화불량의 routine 장기 치료제로 사용하지 않음** : [맥페란정](https://www.health.kr/drug/A11A0570A0089)은 구역·구토 관련 허가 적응증에 **최대 5일** 사용하며 최소 유효 용량·최단기간을 적용. 급성 근긴장이상, 정좌불능, 파킨슨증 및 지연성 운동장애 위험이 있음. **파킨슨병, levodopa·dopamine 작용제 병용, 위장관 출혈·기계적 폐색·천공 등은 금기**; 고령자·항정신병약 병용 환자는 특히 이상반응 위험 평가
+**metoclopramide는 기능성 소화불량의 routine 장기 치료제로 사용하지 않음** : [맥페란정](https://www.health.kr/drug/A11A0570A0089)은 구역·구토 관련 허가 적응증에 **최대 5일** 사용하며 최소 유효 용량·최단기간을 적용. 급성 근긴장이상, 정좌불능, 파킨슨증 및 지연성 운동장애 위험이 있음. **파킨슨병, 간질, levodopa·dopamine 작용제 병용, 위장관 출혈·기계적 폐색·천공 등은 금기**; domperidone과 병용하지 않음; 고령자·항정신병약 병용 환자는 특히 이상반응 위험 평가
 {% endhint %}
 
 #### <mark style="color:$primary;">위장관 신경조절제 (GI Neuromodulators)</mark>
@@ -489,8 +489,8 @@ PPI는 위산을 억제하여 위내 pH를 높이고 일부 약물의 흡수에 
 
 * 내장 과민성을 줄이고 통증 역치를 높이는 목적으로 사용하며, 특히 상복부 통증이 두드러지는 FD에서 2차 치료제로 고려 (☞ [소화기계 약제](073_-gidrugs.md#tca))
 * amitriptyline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에트라빌</mark>](https://www.health.kr/drug/A11A0570B0082)<mark style="color:blue;">]</mark> 10 ㎎ hs(취침 시)부터 시작하여 내약성과 반응에 따라 2\~3주 간격으로 서서히 증량(보통 30\~50 ㎎ 이하) <mark style="color:$info;">\[BSG 2022]</mark>; 2\~4주에 이상반응·순응도를 확인하고 가능하면 8\~12주에 효과 판정
-  * 금기 : 녹내장, 전립선비대 등 배뇨장애, 부정맥, 심근경색 회복 초기, MAO 저해제 투여 중
-* 졸림, 구강건조, 변비, 배뇨곤란, 기립저혈압·낙상, QT 연장에 주의. 고령자에서는 강한 항콜린 작용과 낙상 위험 때문에 가급적 피함. 심장질환·전도장애, QT 연장 약물 병용 등 위험이 있으면 시작 전 심전도·전해질 평가 고려
+  * 금기 : 녹내장, 전립선비대 등 배뇨장애, 부정맥, 심근경색 회복 초기, MAO 억제제 투여 중
+* 졸림, 구강건조, 변비, 배뇨곤란, 기립저혈압·낙상, QT 연장에 주의. 고령자에서는 강한 항콜린 작용과 낙상 위험 때문에 가급적 피함. 심장질환·전도장애, QT 연장 약물 병용 등 위험이 있으면 시작 전 심전도·전해질 평가 고려; domperidone과 병용하지 않음
 * 효과가 있으면 6\~12개월 유지 후 서서히 감량을 고려; 기간은 재발·내약성에 따라 개별화 <mark style="color:$info;">\[BSG 2022]</mark>
 
 **Mirtazapine (NaSSA)**
@@ -541,10 +541,10 @@ PPI는 위산을 억제하여 위내 pH를 높이고 일부 약물의 흡수에 
 > **처방례 2.** _H. pylori_ 음성 또는 제균 후 지속 증상 - EPS 아형 (상복부 통증/작열감; PDS 기준 미충족)
 >
 > ```
-> 넥시움 20 ㎎/T  1T  qd  아침 식전 30분  4주  (FD: 허가 외 사용)
+> 넥시움 20 ㎎/T  1T  qd  아침 식전 30~60분  4주  (FD: 허가 외 사용)
 > ```
 >
-> 약제 정보: [넥시움정 20㎎](https://www.health.kr/drug/A11AGGGGA5271)
+> 약제 정보: [<mark style="color:blue;">넥시움정 20 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5271)
 >
 > _✽4주 후 증상 재평가; 소실 시 투약 중단 후 관찰; 재발 시 간헐적 투여 고려_\
 > _✽EPS 우세형(상복부 통증·작열감)에 우선 고려; PDS 우세형(식후 충만감·조기 포만감)에서는 prokinetics를 선택적으로 고려_
@@ -555,7 +555,7 @@ PPI는 위산을 억제하여 위내 pH를 높이고 일부 약물의 흡수에 
 > 가스모틴 5 ㎎/T  1T  tid  식전 또는 식후  2주
 > ```
 >
-> 약제 정보: [가스모틴정 5㎎](https://www.health.kr/drug/A11AIIIII0006)
+> 약제 정보: [<mark style="color:blue;">가스모틴정 5 ㎎</mark>](https://www.health.kr/drug/A11AIIIII0006)
 >
 > _✽보통 2주에 반응 확인; 개선이 없으면 장기 투여하지 않음. 식후 충만감, 조기 포만감이 주 증상인 PDS에서 고려; itopride 50 ㎎ tid 식전 \[가나톤] (비급여)으로 대체 가능_\
 > _✽식후 증상과 통증·작열감이 함께 있으면 우세 증상에 따라 단독치료부터 시작하고, 반응이 불충분하면 선택적으로 병용_
@@ -566,11 +566,11 @@ PPI는 위산을 억제하여 위내 pH를 높이고 일부 약물의 흡수에 
 > 에트라빌 10 ㎎/T  1T  hs  취침 시  2주 (초기 처방)  (허가 외 사용)
 > ```
 >
-> 약제 정보: [에트라빌정 10㎎](https://www.health.kr/drug/A11A0570B0082)
+> 약제 정보: [<mark style="color:blue;">에트라빌정 10 ㎎</mark>](https://www.health.kr/drug/A11A0570B0082)
 >
 > _✽PPI가 효과 없으면 불필요하게 지속하지 않음. PPI 부분반응이나 동반 GERD 등 별도 적응증이 있을 때만 병용 고려_\
 > _✽저용량 TCA(보통 10\~50 ㎎)는 내장 과민성 억제 및 통증 역치 상향 목적; 우울증 치료와 다른 목적이며 낮은 용량부터 시작함을 환자에게 설명_\
-> _✽녹내장·전립선비대 등 배뇨장애·부정맥·심근경색 회복 초기·MAO 저해제 병용 등 금기 확인 후 적용; 초기 졸림·구강건조·변비·배뇨곤란·기립저혈압 가능성을 안내_\
+> _✽녹내장·전립선비대 등 배뇨장애·부정맥·심근경색 회복 초기·MAO 억제제 병용 등 금기 확인 후 적용; 초기 졸림·구강건조·변비·배뇨곤란·기립저혈압 가능성을 안내_\
 > _✽2\~4주 내 내약성·순응도를 확인하고 내약성과 반응에 따라 서서히 증량; 가능하면 8\~12주에 효과 판정. 중대한 이상반응이 있으면 기다리지 않고 중단·평가; 효과가 있으면 6\~12개월 유지 후 서서히 감량 고려_
 
 ***
@@ -637,7 +637,8 @@ PPI는 위산을 억제하여 위내 pH를 높이고 일부 약물의 흡수에 
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인; 마그밀의 신장애 금기, 에트라빌의 녹내장·배뇨장애·부정맥 등 금기, 모티리톤의 무반응 시 중단·전환 기준 포함
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인; 마그밀의 신장애 금기, 에트라빌의 녹내장·배뇨장애·부정맥 등 금기, 모티리톤의 무반응 시 중단·전환 기준 포함
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 

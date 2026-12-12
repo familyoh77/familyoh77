@@ -15,7 +15,9 @@
 * FD 자체는 생명을 위협하는 질환이 아니지만 증상이 재발하고 삶의 질을 크게 저하시킬 수 있음
   * 임상시험에서 위약 반응도 흔하므로 약물 반응만으로 진단을 확정하거나 부정하지 않음
 
-## <mark style="color:green;">원인 및 위험 인자</mark>
+## <mark style="color:green;">원인</mark>
+
+### <mark style="color:orange;">병태생리</mark>
 
 * 정확한 단일 원인은 불명확함 (☞ [소화불량](075_-indigestion-dyspepsia.md))
 * FD는 장-뇌 상호작용 장애(disorder of gut-brain interaction, DGBI)에 속하며, 아래 기전이 환자별로 복합적으로 관여
@@ -28,12 +30,12 @@
   * 장내 미생물총 이상 (dysbiosis) - 연구 진행 중; 아직 표준 치료 근거로 권고되지 않음
   * _H. pylori_ 감염 : 일부 환자에서 제균 후 장기간의 증상 호전을 보임
 
-### <mark style="color:orange;">관련 위험 인자</mark>
+### <mark style="color:orange;">위험인자</mark>
 
 * 증상 유발·악화 음식 : 고지방식, 카페인, 매운 음식, 밀 등이 보고되나 개인차가 커서 일률적으로 적용되는 원인 음식은 없음
 * 정신사회적 요소 : 스트레스, 불안, 우울, 신체화장애
 * 위장관 운동 이상, 내장 과민, 위장관 감염(post-infectious FD)
-* 흡연, NSAID·opioid·GLP-1 수용체 작용제 등이 소화불량을 유발·악화할 수 있음
+* 흡연, NSAID·opioid·GLP-1 계열 약제 등이 소화불량을 유발·악화할 수 있음
 * 유전, 가족 환경, 여성
 
 ## <mark style="color:green;">임상 양상</mark>
@@ -59,7 +61,7 @@
 
 * **(당일)** 지속적 구토 또는 수분 섭취 곤란·탈수 `위장관 폐쇄` `대사 이상`
 * **(당일)** 새로 발생한 황달 또는 지속적 상복부 통증에 발열·오한 동반 `급성 담관염` `급성 췌장염`
-* 진행성 연하곤란·연하통, 원인 불명 체중감소·철결핍성 빈혈 `상부 위장관 악성종양`
+* 진행성 삼킴곤란·삼킴통증, 원인 불명 체중감소·철결핍성 빈혈 `상부 위장관 악성종양`
 * 등으로 퍼지는 지속적 상복부 통증, 복부 종괴 `췌장·담도 질환`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
@@ -114,7 +116,7 @@
 ### <mark style="color:orange;">Test-and-Treat 전략</mark>
 
 * 내시경에 앞서 _H. pylori_ 검사를 시행하여 양성이면 제균하고, 음성이면 경험적 약물 치료를 하는 초기 접근법
-* 적용 대상 : ＜40세이면서 경고 증상·주요 위암 위험 인자가 없는 환자 <mark style="color:$info;">\[J Neurogastroenterol Motil 2020]</mark>
+* 적용 대상 : ＜40세이면서 경고 증상·주요 위암 위험인자가 없는 환자 <mark style="color:$info;">\[J Neurogastroenterol Motil 2020]</mark>
 * 위암 역학을 고려한 국내 지침은 ≥40세의 만성 소화불량에서 조기 상부 위장관 내시경을 권고함. 특히 아직 평가되지 않았거나 새로 발생·변화한 증상이 중요
   * 이미 충분히 평가된 안정적 FD에서 연령만으로 내시경을 반복하지 않음
 * 과정
@@ -191,11 +193,11 @@ flowchart TD
 > _- 다른 gut-brain interaction 이상에 의한 하부 GI 증상 여부_\
 > _- 다른 기능성 비위장관 질환의 존재 여부_\
 > _- H. pylori 과거 검사·제균력, PPI·항생제 복용력_\
-> _- 약물(NSAID, opioid, GLP-1 수용체 작용제 등)_
+> _- 약물(NSAID, opioid, GLP-1 계열 약제 등)_
 >
 > ²⁾_선택 검사_\
 > _- H. pylori 검사(요소 호기 또는 대변 항원; 검사 전 PPI/P-CAB ≥2주, 항생제·비스무트 ≥4주 중단). 제균 후에는 항생제 종료 ≥4주 후, 같은 중단 조건을 지켜 성공 확인_\
-> _- 필요시 CBC·간기능·전해질 등 선택; 만성 설사·철결핍·흡수장애 또는 위험 인자가 있으면 셀리악병 혈청검사 고려. 국내 저유병률을 고려하여 일률적 선별검사로 적용하지 않음_
+> _- 필요시 CBC·간기능·전해질 등 선택; 만성 설사·철결핍·흡수장애 또는 위험인자가 있으면 셀리악병 혈청검사 고려. 국내 저유병률을 고려하여 일률적 선별검사로 적용하지 않음_
 >
 > ³⁾_필요시 추가 검사_\
 > _- 상부 위장관 내시경: 국내에서는 ≥40세의 아직 평가되지 않은 만성 소화불량, 경고 증상, 치료 불응 또는 진단 불확실 시 고려_\
@@ -248,7 +250,7 @@ flowchart TD
 * 임신·수유 중 사용 가능 여부는 성분·품목별로 판단하며, 이 장에서 임부·수유부 금기를 따로 표시하지 않았다는 것이 임신·수유 중 사용 가능 또는 안전성 확립을 뜻하지 않음
 {% endhint %}
 
-## ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
+## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
 * 안심시킴
 * 증상의 원리를 설명(gut-brain interaction, 식이, 스트레스, 인지, 행동, 감정과의 관련성 설명)
@@ -288,7 +290,7 @@ flowchart TD
   * 연속 사용 시 수일\~수주 내 내성(tachyphylaxis)이 나타날 수 있어 단기 또는 간헐 사용 고려
   * famotidine 등은 신기능에 따라 감량 또는 투여 간격 연장. Cimetidine은 CYP 관련 상호작용이 많으므로 다약제 복용자에서 특히 주의; 성분·적응증별 용법은 해당 장 참조 (☞ [소화기계 약제](073_-gidrugs.md))
 
-[**PPI**](073_-gidrugs.md#proton-pump-inhibitor-ppi)
+[**PPI**](073_-gidrugs.md#ppi)
 
 * FD에서는 저용량 또는 표준용량을 4\~8주 시도하고 반응을 평가
   * FD 자체에서 고용량 증량의 추가 이득은 확립되지 않음
@@ -297,7 +299,7 @@ flowchart TD
 * FD 단독 치료는 허가 외 사용임. 동반되어 있는 GERD·소화성궤양 등은 해당 기준 적용
 * omeprazole·esomeprazole은 clopidogrel과의 병용을 피하고 필요시 pantoprazole 등 대안을 고려
 * 위산도 변화에 따른 흡수 상호작용과 다른 병용약도 확인
-* omeprazole : 20 ㎎ qd, 아침 공복 복용 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A0120A0565">오엠피</a>]</mark>
+* omeprazole : 20 ㎎ qd, 아침 식전 30\~60분 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A0120A0565">오엠피</a>]</mark>
 * dexlansoprazole : 30 ㎎ qd, 식사와 관계없이 복용 가능 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2012102300007">덱실란트디알</a>]</mark>
 
 [**P-CAB**](073_-gidrugs.md#potassium-competitive-acid-blocker-p-cab)
@@ -308,7 +310,7 @@ flowchart TD
 
 ### <mark style="color:orange;">위장관 운동 촉진제</mark>
 
-* 일부 FD 환자에서 유효하며 식후 충만감·조기 포만감이 우세할 때 선택할 수 있으나, 약제별 근거와 부작용이 다름 (☞ [Prokinetics](073_-gidrugs.md#gi-prokinetic-agent))
+* 일부 FD 환자에서 유효하며 식후 충만감·조기 포만감이 우세할 때 선택할 수 있으나, 약제별 근거와 부작용이 다름 (☞ [Prokinetics](073_-gidrugs.md#prokinetics))
 * _H. pylori_ 제균 치료 또는 위산 억제 치료에도 증상이 지속되는 환자에서 고려할 수 있음
 * 수 주 단위 치료가 필요하면 중추·심장 부작용이 적은 mosapride, itopride, 현호색·견우자 추출물을 우선 고려
 * 위장관 운동 자극이 위험한 상황(위장관 출혈·기계적 폐색·천공)에서는 투여를 피하고 성분별 금기를 확인
@@ -327,7 +329,7 @@ flowchart TD
 * domperidone : 성인 10 ㎎ tid 식전, 최대 30 ㎎/d; 말초 D2 수용체 차단제 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A0570A0382">돔피돈</a>]</mark>
   * 허가 효능 : 구역·구토 증상 완화에 허가; FD 자체의 장기 치료제로 사용하지 않음
   * QT 연장·심실성 부정맥 위험으로 최소 유효 용량·최단기간 사용하며 일반적으로 1주를 초과하지 않음
-  * 금기 : 프로락틴분비종양, QT 연장·서맥·심부전 등 심장 기저질환·유의한 전해질 이상, 중등도\~중증 간장애, amitriptyline, ondansetron, clarithromycin 등 QT 연장 약제 또는 강력한 CYP3A4 억제제와 병용 금기
+  * 금기 : 프로락틴분비종양, QT 연장·서맥·심부전 등 심장 기저질환·유의한 전해질 이상, 중등도\~중증 간장애, amitriptyline, ondansetron, clarithromycin 등 QT 연장 약제 또는 강력한 CYP3A4 억제제와 병용 금기; metoclopramide·prucalopride와도 DUR 병용금기
   * 심한 신장애에서 반복 투여가 필요하면 투여 횟수 감소 등 제품별 조정 기준 확인
 * metoclopramide : 추체외로증상과 지연성 운동장애 위험 때문에 만성 FD에 routine 사용하지 않음. 다른 원인을 평가한 심한 구역·구토에 불가피하게 사용할 때만 허가 적응증에 따라 최소 용량·최단기간 사용하며 최대 5일을 넘기지 않음. 투여 간격은 최소 6시간 유지
   * FD·위마비 자체는 허가 적응증이 아님 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A0570A0089">맥페란</a>]</mark>
@@ -400,7 +402,7 @@ flowchart TD
 > ```
 > 오엠피정 20 ㎎/T   1T   qd   아침 식전 30~60분   ×4주 후 평가   (FD: 허가 외 사용·보험주의)
 > ```
-> 약제 정보: [오엠피정 20㎎](https://www.health.kr/drug/A11A0120A0565)
+> 약제 정보: [<mark style="color:blue;">오엠피정 20 ㎎</mark>](https://www.health.kr/drug/A11A0120A0565)
 >
 > _✽상복부 통증·작열감이 우세하면 저용량 또는 표준용량 PPI를 4\~8주 시도할 수 있음. 이 예는 4주에 반응을 평가하고 필요시 총 8주까지 치료. 증상 호전 시 중단 또는 필요시 최소 유효 용량으로 조정하며 점막보호제의 routine 병용은 필요하지 않음. 오엠피는 장용정으로 씹거나 분쇄하지 않음. Clopidogrel 복용 중이면 omeprazole을 피하고 대안을 선택함_
 
@@ -409,7 +411,7 @@ flowchart TD
 > ```
 > 가스모틴정 5 ㎎/T    3T   #3   식전 또는 식후   ×2주 후 평가
 > ```
-> 약제 정보: [가스모틴정 5㎎](https://www.health.kr/drug/A11AIIIII0006)
+> 약제 정보: [<mark style="color:blue;">가스모틴정 5 ㎎</mark>](https://www.health.kr/drug/A11AIIIII0006)
 >
 > _✽식후 충만감·조기 포만감이 우세하면 prokinetic을 초기 약제로 선택할 수 있음. 1회 1T씩 1일 3회 복용. 보통 2주에 반응을 평가하며 호전이 없으면 장기간 지속하지 않음. 제산제는 PDS 기본 처방에 일괄 포함하지 않음_
 
@@ -418,7 +420,7 @@ flowchart TD
 > ```
 > 에트라빌정 10 ㎎/T    1T   qd   취침 시   ×2주(초기)   (허가 외 사용)
 > ```
-> 약제 정보: [에트라빌정 10㎎](https://www.health.kr/drug/A11A0570B0082)
+> 약제 정보: [<mark style="color:blue;">에트라빌정 10 ㎎</mark>](https://www.health.kr/drug/A11A0570B0082)
 >
 > _✽진단·복약 순응도를 재평가한 뒤 저용량 TCA를 gut-brain neuromodulator로 고려. 불안·우울 동반 자체가 처방 기준은 아니며 별도의 정신질환은 해당 진단에 따라 치료함. 고령자에서는 가급적 피함. 예외적으로 대안이 없고 이득이 위험보다 크다고 판단할 때에만 5\~10 ㎎ 등으로 매우 신중하게 시작함. 금기·상호작용을 먼저 확인하고 초기 2주에 내약성을 평가하여 필요시 서서히 증량함. 2주는 첫 재평가 시점이며 효과 판정·전체 치료기간을 뜻하지 않음; 유효하면 6\~12개월 유지 후 감량 고려_
 
@@ -514,7 +516,8 @@ flowchart TD
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - <mark style="color:$info;">국내 제품별 적응증·용법·금기 및 허가 상태 확인</mark>
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - <mark style="color:$info;">제품별 적응증·용법·금기 및 허가 상태 확인</mark>
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 *   건강보험심사평가원. 약제급여기준 및 의약품안전사용서비스(DUR). - <mark style="color:$info;">약제별 급여기준과 병용·연령·용량·투여기간 주의 정보</mark>
 
     [https://www.hira.or.kr](https://www.hira.or.kr)
