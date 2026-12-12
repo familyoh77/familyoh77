@@ -127,7 +127,7 @@
 
 * 온찜질의 목적과 시행 방법은 질환에 따라 다름. 아래 빈도·시간은 실용적인 안내이며, 누낭염에서 특정 온도·시간이 확립된 치료 기준은 아님; 상용 제품은 제조사 지침을 따르고 피부를 데일 정도의 열과 강한 압박을 피함
 
-<table><thead><tr><th width="100">질환</th><th>목적</th><th>권장 빈도·시간</th><th>찜질 후 처치</th></tr></thead><tbody><tr><td><strong>누낭염</strong></td><td>보조적 증상 완화</td><td>편안한 온도,<br>하루 수 회, 5~10분</td><td>분비물 닦기</td></tr><tr><td><strong>다래끼·</strong><br><strong>콩다래끼</strong></td><td><mark style="background-color:red;">분비물 연화·배출 및 자연 배농 유도</mark></td><td><mark style="background-color:red;">40~43°C, 10~15분,</mark><br><mark style="background-color:red;">1일 3~4회</mark></td><td><mark style="background-color:red;">부드러운 마사지 → 눈꺼풀 세척(다래끼는 딱지·분비물이 있을 때)</mark></td></tr><tr><td><mark style="background-color:red;"><strong>눈꺼풀염(안검염)</strong></mark></td><td>눈꺼풀 테두리 세정 보조, MGD 지질층 개선</td><td><mark style="background-color:red;">40~43°C,</mark> 5~10분,<br>1일 1~2회(필요시 증가)</td><td><mark style="background-color:red;">마사지 →</mark> 눈꺼풀 세척(lid scrub)</td></tr><tr><td><strong>눈마름증</strong><br><strong>(MGD)</strong></td><td>meibomian gland 기능 개선, 증상 예방</td><td>1일 1~2회, 5~10분</td><td>눈꺼풀 세척(lid scrub)</td></tr></tbody></table>
+<table><thead><tr><th width="100">질환</th><th>목적</th><th>권장 빈도·시간</th><th>찜질 후 처치</th></tr></thead><tbody><tr><td><strong>누낭염</strong></td><td>보조적 증상 완화</td><td>편안한 온도,<br>하루 수 회, 5~10분</td><td>분비물 닦기</td></tr><tr><td><strong>다래끼·</strong><br><strong>콩다래끼</strong></td><td><mark style="background-color:red;">분비물 연화·배출 및 자연 배농 유도</mark></td><td><mark style="background-color:red;">40~43°C, 10~15분,</mark><br><mark style="background-color:red;">1일 3~4회</mark><br><mark style="background-color:red;">(콩다래끼는 병변이 줄면 1~2회 유지)</mark></td><td><mark style="background-color:red;">부드러운 마사지 → 눈꺼풀 세척(다래끼는 딱지·분비물이 있을 때)</mark></td></tr><tr><td><mark style="background-color:red;"><strong>눈꺼풀염(안검염)</strong></mark></td><td>눈꺼풀 테두리 세정 보조, MGD 지질층 개선</td><td><mark style="background-color:red;">40~43°C,</mark> 5~10분,<br>1일 1~2회(필요시 증가)</td><td><mark style="background-color:red;">마사지 →</mark> 눈꺼풀 세척(lid scrub)</td></tr><tr><td><strong>눈마름증</strong><br><strong>(MGD)</strong></td><td>meibomian gland 기능 개선, 증상 예방</td><td><mark style="background-color:red;">40~43°C,</mark> 5~10분,<br>1일 1~2회</td><td><mark style="background-color:red;">마사지 →</mark> 눈꺼풀 세척(lid scrub)</td></tr></tbody></table>
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
@@ -275,7 +275,7 @@
 >
 > * 편안하게 따뜻한 찜질 팩을 눈 아래 코 옆(누낭 부위)에 하루 수 회, 1회 5\~10분 대십시오. 피부를 데일 정도의 열은 피하고, 상용 제품은 제조사 지침을 따르십시오.
 > * 사용 전 손목 안쪽에 대어 뜨겁지 않은지 확인하십시오. 고령자·당뇨 환자는 화상에 특히 주의하십시오.
-> * 아픈 누낭 부위를 직접 짜거나 반복해서 누르지 마십시오. 밖으로 나온 분비물은 깨끗한 거즈로 닦으십시오. 급성 염증이 있는 동안은 마사지하지 마십시오. 염증이 없는 아기의 선천성 눈물길 막힘에 대한 마사지는 안과에서 방법을 배운 뒤 시행하십시오.
+> * 아픈 누낭 부위를 직접 짜거나 반복해서 누르지 마십시오. 밖으로 나온 분비물은 깨끗한 거즈로 닦으십시오. <mark style="background-color:red;">누낭 부위를 마사지하지 마십시오. 아기도 마찬가지입니다.</mark>
 
 > **언제 다시 병원을 방문해야 하나요?**
 >
@@ -295,7 +295,7 @@
 * \[Am J Rhinol Allergy 2024] [Li J, Wang J, Sun C. Early Endonasal Dacryocystorhinostomy for Acute Dacryocystitis: A Systematic Review and Meta-Analysis. Am J Rhinol Allergy. 2024;38(3):185-191.](https://doi.org/10.1177/19458924241237009) - 급성기 조기 수술과 지연 수술의 비교
 * [American Academy of Ophthalmology, EyeWiki. Dacryocystitis.](https://eyewiki.org/Dacryocystitis) - 누낭염의 감별·전신 항생제·배농 및 수술 판단 (확인일 2026-10-11)
 * \[Orbit 2014] [Huang J, et al. Systematic review and meta-analysis on outcomes for endoscopic versus external dacryocystorhinostomy. Orbit. 2014;33(2):81-90.](https://doi.org/10.3109/01676830.2013.842253) - 내시경 DCR과 외부 DCR의 성공률 비교
-* [AAPOS. Nasolacrimal Duct Obstruction.](https://www.aapos.org/glossary/nasolacrimal-duct-obstruction) - 비감염성 폐쇄의 마사지와 급성 누낭염의 구분(확인일 2026-11-13)
+* [AAPOS. Nasolacrimal Duct Obstruction.](https://www.aapos.org/glossary/nasolacrimal-duct-obstruction) - <mark style="background-color:red;">선천성 코눈물관 폐쇄의 자연 경과와 영아 누낭염의 응급성</mark>(확인일 2026-11-13)
 * \[FDA 2020] [U.S. Food and Drug Administration. LEVAQUIN (levofloxacin) tablets: Prescribing Information. 2020.](https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/020634s073lbl.pdf) - 비복잡성 피부·연조직 감염의 500 ㎎ qd, 7\~10일 용법; 누낭염 용법을 직접 뒷받침하는 자료는 아님
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
@@ -322,12 +322,12 @@
 #### <mark style="color:$primary;">집에서 어떻게 관리하나요?</mark>
 
 * **온찜질** : 편안하게 따뜻한 찜질 팩을 누낭 부위(눈과 코 사이 아래)에 하루 수 회, 1회 5\~10분 대십시오. 증상을 줄이는 보조적인 방법입니다. 피부를 데일 정도의 열은 피하고, 상용 제품은 제조사 지침을 따르십시오. 사용 전 손목 안쪽에 대어 너무 뜨겁지 않은지 확인하십시오.
-* **분비물 관리** : 아픈 누낭 부위를 직접 짜거나 반복해서 누르지 마십시오. 밖으로 나온 분비물은 깨끗한 거즈로 닦으십시오. 급성 염증이 있는 동안은 마사지하지 마십시오. 염증이 없는 아기의 선천성 눈물길 막힘에 대한 마사지는 안과에서 방법을 배운 뒤 시행하십시오.
+* **분비물 관리** : 아픈 누낭 부위를 직접 짜거나 반복해서 누르지 마십시오. 밖으로 나온 분비물은 깨끗한 거즈로 닦으십시오. <mark style="background-color:red;">누낭 부위를 마사지하지 마십시오. 아기도 마찬가지입니다.</mark>
 * **손 위생** : 눈 주위를 만지기 전후로 반드시 손을 씻으십시오. 감염 확산을 막을 수 있습니다.
 * **눈 비비거나 강하게 누르지 않기** : 무리하게 짜거나 누르면 감염이 주변 조직으로 퍼질 수 있습니다.
 * **항생제 복용** : 정해진 용법과 기간에 따라 복용하십시오. 증상이 좋아져도 임의로 중단하지 말고, 발진·호흡곤란·심한 설사 등 이상반응이 생기면 복용을 멈추고 즉시 진료를 받으십시오.
 * **치료 후에도 눈물이 계속 흐르면** : 눈물길이 여전히 막혀 있어 재발할 수 있으므로 안과 진료를 받으십시오.
-* **아기 눈물 고임·눈곱** : 아기 눈에 눈물이 고이거나 눈곱이 낀다고 해서 집에서 눈물길 마사지를 하지 마십시오. 감염이 없는 선천성 눈물길 막힘은 생후 첫 1년 안에 자연 호전되는 경우가 많습니다. 진료로 원인을 확인하고, 마사지가 필요하면 올바른 방법을 배워 시행하십시오.
+* **아기 눈물 고임·눈곱** : 아기 눈에 눈물이 고이거나 눈곱이 낀다고 해서 집에서 눈물길 마사지를 하지 마십시오. 감염이 없는 선천성 눈물길 막힘은 생후 첫 1년 안에 자연 호전되는 경우가 많습니다. <mark style="background-color:red;">진료로 원인을 확인하십시오.</mark>
 
 #### <mark style="color:$primary;">이럴 때는 즉시 병원을 방문하세요</mark>
 
