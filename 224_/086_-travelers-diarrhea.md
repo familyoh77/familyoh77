@@ -6,7 +6,7 @@
 * 전파 경로 : 대부분 오염된 음식이나 음료수
 * 경과 : 치료하지 않으면 세균성은 대개 3\~7일, 바이러스성은 2\~3일 내 호전되고 원충 감염은 수 주\~수개월 지속될 수 있음. 일부는 2주 이상 지속되거나 post-infectious IBS(PI-IBS)로 이행함 <mark style="color:$info;">\[CDC]</mark>
 
-## <mark style="color:green;">원인 및 위험 인자</mark>
+## <mark style="color:green;">원인</mark>
 
 ### <mark style="color:orange;">원인균</mark>
 
@@ -14,9 +14,9 @@
 
 * 바이러스는 10\~25%까지 기여할 수 있으며(multiplex PCR 연구), 구토 우세 증상과 관련. 혼합 감염 및 중복 검출이 가능하므로 위 비율을 단순 합산하지 않음
 
-### <mark style="color:orange;">위험 인자</mark>
+### <mark style="color:orange;">위험인자</mark>
 
-* 숙주 요인 : 면역 저하자, 제산성 약물 복용자(PPI, H₂-차단제), 위장관 수술력, 젊은 성인
+* 숙주 요인 : 면역 저하자, 제산성 약물 복용자(PPI, H2RA), 위장관 수술력, 젊은 성인
 * 지역·여행 요인 : 더운 기후·고온다습한 계절, 상하수도 및 위생 인프라 미비 지역(사하라이남 아프리카, 남아시아, 중남미), 배낭여행·오지 여행 등 모험형 여행
 * 발현 시기 : 독소형은 섭취 후 수 시간 내, 세균·바이러스는 6\~96시간에 급격히 시작하며, 원충은 대개 1\~2주(Cyclospora 2\~14일) 후 나타남. 장기 체류에서는 원충 감염과 반복 노출을 함께 고려 <mark style="color:$info;">\[CDC]</mark>
 
@@ -337,7 +337,7 @@ ODT는 입에서 녹지만 삼킨 뒤 흡수되므로 지속 구토 시 투여�
 * A04.5 캄필로박터장염 Campylobacter enteritis
 * A03.9 상세불명의 시겔라증 Shigellosis, unspecified
 * A02.0 살모넬라장염 Salmonella enteritis
-* A07.1 편모충증[람블편모충증] Giardiasis [lambliasis]
+* A07.1 편모충증\[람블편모충증] Giardiasis \[lambliasis]
 * A07.8 기타 명시된 원충성 장질환 Other specified protozoal intestinal diseases - 원포자충 감염증(Cyclosporiasis)
 * A08.1 노로바이러스에 의한 급성 위장병증 Acute gastroenteropathy due to Norovirus
 
@@ -356,7 +356,7 @@ ODT는 입에서 녹지만 삼킨 뒤 흡수되므로 지속 구토 시 투여�
 > 펩토무스현탁액       30 ㎖  30분마다 필요시 (최대 240 ㎖/일, 최대 2일)
 > ```
 >
-> 약제 정보: [로프민캡슐 2㎎](https://www.health.kr/drug/A11A1660A0057) · [펩토무스현탁액](https://www.health.kr/drug/2023041200001)
+> 약제 정보: [<mark style="color:blue;">로프민캡슐 2 ㎎</mark>](https://www.health.kr/drug/A11A1660A0057) · [<mark style="color:blue;">펩토무스현탁액</mark>](https://www.health.kr/drug/2023041200001)
 >
 > _✽ 경증에서는 항생제 불필요. 독소형(잠복기 1\~6시간, 구토 위주, 발열 없음)은 수분 보충과 대증 치료만으로 충분. 발열·혈변 발생 시 지사제를 중단하고 재평가._
 
@@ -368,7 +368,7 @@ ODT는 입에서 녹지만 삼킨 뒤 흡수되므로 지속 구토 시 투여�
 > 티로파정 100 ㎎/T    1T   tid   (복통 시 선택)
 > ```
 >
-> 약제 정보: [노르믹스정 200㎎](https://www.health.kr/drug/A11AOOOOO0736) · [로프민캡슐 2㎎](https://www.health.kr/drug/A11A1660A0057) · [티로파정 100㎎](https://www.health.kr/drug/A11A0430A0302)
+> 약제 정보: [<mark style="color:blue;">노르믹스정 200 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO0736) · [<mark style="color:blue;">로프민캡슐 2 ㎎</mark>](https://www.health.kr/drug/A11A1660A0057) · [<mark style="color:blue;">티로파정 100 ㎎</mark>](https://www.health.kr/drug/A11A0430A0302)
 >
 > _✽ 항생제는 선택적 사용임. Rifaximin 처방은 CDC 지침 용법이며 허가 기본 용법(200 ㎎, 6시간마다)과 구분함. 침습성 여부를 확실히 구분하기 어려우므로 동남아(태국 포함) 여행자 또는 단일 비상약 전략에서는 처방례 3의 azithromycin을 우선 고려. 복용 중 발열·혈변이 생기면 rifaximin과 loperamide를 중단하고 재평가._
 
@@ -378,7 +378,7 @@ ODT는 입에서 녹지만 삼킨 뒤 흡수되므로 지속 구토 시 투여�
 > 지스로맥스정 250 ㎎/T 2T   qd   × 3일
 > ```
 >
-> 약제 정보: [지스로맥스정 250㎎](https://www.health.kr/drug/A11AGGGGA5794)
+> 약제 정보: [<mark style="color:blue;">지스로맥스정 250 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5794)
 >
 > _✽ 지스로맥스정의 TD 치료는 허가 외 사용임. 1 g(4정) 단회 요법은 편리하나 오심이 흔하므로, 오심이 걱정되면 위의 3일 요법 또는 1 g을 같은 날 2회로 나누는 방법을 선택. 혈변 또는 발열성 설사에서는 loperamide를 복용하지 않음. 24\~48시간 내 호전 없으면 의료기관 방문._
 
@@ -393,7 +393,7 @@ ODT는 입에서 녹지만 삼킨 뒤 흡수되므로 지속 구토 시 투여�
 > 지스로맥스정 250 ㎎/T 2T   qd   × 3일
 > ```
 >
-> 약제 정보: [노르믹스정 200㎎](https://www.health.kr/drug/A11AOOOOO0736) · [로프민캡슐 2㎎](https://www.health.kr/drug/A11A1660A0057) · [지스로맥스정 250㎎](https://www.health.kr/drug/A11AGGGGA5794)
+> 약제 정보: [<mark style="color:blue;">노르믹스정 200 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO0736) · [<mark style="color:blue;">로프민캡슐 2 ㎎</mark>](https://www.health.kr/drug/A11A1660A0057) · [<mark style="color:blue;">지스로맥스정 250 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5794)
 >
 > _✽ 포장 ORS를 함께 준비하도록 안내. 경증에서는 항생제를 사용하지 않음. Rifaximin은 CDC 지침 용법으로 허가 기본 용법과 구분하며, azithromycin의 TD 치료는 허가 외 사용임. 발열성·이질성 설사는 의료기관 평가를 우선하며, 바로 진료받기 어려우면 비상용 azithromycin을 사전 지시 범위에서 사용하고 loperamide는 복용하지 않음. 귀국 후 발열은 항생제 자가 복용으로 말라리아·장티푸스 평가를 지연하지 않음. 열이 없거나 미열이면서 혈변과 심한 복통이 함께 있으면 항생제도 복용하지 않고 즉시 진료._
 
@@ -472,6 +472,7 @@ ODT는 입에서 녹지만 삼킨 뒤 흡수되므로 지속 구토 시 투여�
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 

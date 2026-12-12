@@ -19,7 +19,7 @@
 
 <table><thead><tr><th width="131">기전</th><th width="253">임상 특징</th><th>주요 원인</th></tr></thead><tbody><tr><td><strong>삼투성 설사</strong></td><td>금식하면 감소</td><td>유당·과당·당알코올 흡수장애, Mg 제제·삼투성 하제</td></tr><tr><td><strong>분비성 설사</strong></td><td>대량 수양성; 금식해도 지속 가능; 혈변은 비전형적</td><td>바이러스·장독소 생성 세균, 일부 약물</td></tr><tr><td><strong>염증성 설사</strong></td><td>혈변·점액변·발열·복통·tenesmus 가능</td><td><em>Salmonella, Shigella, Campylobacter, Yersinia, E. coli</em>(EIEC/STEC), <em>C. difficile, E. histolytica</em>, IBD</td></tr></tbody></table>
 
-* 비감염성 원인 : 약물(항생제, Mg 제제, metformin, colchicine, GLP-1 수용체 작용제, 완하제 등), 허혈성 대장염, IBD - 약물력·기저질환과 복부 진찰이 핵심
+* 비감염성 원인 : 약물(항생제, Mg 제제, metformin, colchicine, GLP-1 계열 약제, 완하제 등), 허혈성 대장염, IBD - 약물력·기저질환과 복부 진찰이 핵심
 * 성인 급성 감염성 설사는 바이러스, 특히 노로바이러스가 흔함
 * 지역, 연도, 대상(산발 사례 또는 집단 발생)에 따라 주요 원인이 달라짐
 
@@ -55,7 +55,6 @@ _**Clostridioides difficile**_**&#x20;infection (CDI)** \
 <mark style="color:$danger;">**즉각 조치**</mark>
 
 * 의식 변화, 약한 맥박, 저혈압, 말초 관류 저하, 핍뇨 `중증 탈수·쇼크`
-* 지속적 구토로 경구용 수분 보충액(oral rehydration solution, ORS)의 경구·경관 투여가 불가능하거나 ORS 치료 실패 `탈수 진행`
 * 면역 저하 환자 + 전신 독성 징후 (고열, 패혈증 의심 징후) `패혈증`
 * 혈변 + 고열 + 전신 독성 동반 `침습성 장염·패혈증`
 * 복막 자극 징후, 복부 강직·심한 팽만, 장폐색 또는 통증에 비해 진찰 소견이 경미한 심한 복통 `복막염·장폐색·장간막 허혈`
@@ -64,6 +63,7 @@ _**Clostridioides difficile**_**&#x20;infection (CDI)** \
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
+* 지속적 구토로 경구용 수분 보충액(oral rehydration solution, ORS)의 경구·경관 투여가 불가능하거나 ORS 치료 실패  `탈수 진행`
 * 혈변 또는 농변 (발열 유무 불문) `염증성 설사`
 * 국소적이거나 지속되는 심한 복통 `허혈성 대장염·IBD·외과적 복증`
 * 발열 ≥38.5℃ `침습성 감염`
@@ -227,7 +227,7 @@ flowchart TD
   * 심부전·CKD에서는 투여량·속도를 개별화하며 과부하를 감시
 * 모유 수유는 탈수 교정 중에도 계속하며, 분유를 routine으로 희석하지 않음
 
-#### <mark style="color:$primary;">ORS 사용 원칙</mark>
+#### <mark style="color:$primary;">ORS 사용 원칙</mark> <a href="#ors" id="ors"></a>
 
 * 의료용 ORS 제품을 설명서에 따라 사용
   * 분말형은 표시된 정확한 양의 깨끗한 물에 녹이며, 바로 마시는 액상형은 제품 설명에 따라 그대로 사용
@@ -285,7 +285,7 @@ flowchart TD
 ### <mark style="color:orange;">항생제</mark>
 
 * 대부분의 급성 설사에서는 항생제가 필요하지 않음
-  * 원인균·중증도·위험 인자에 따른 항균제 선택과 용법 (☞ [감염성 설사](085_-acute-infectious-diarrhea.md#drug-treatment))
+  * 원인균·중증도·위험인자에 따른 항균제 선택과 용법 (☞ [감염성 설사](085_-acute-infectious-diarrhea.md#drug-treatment))
 * 전형적 중증 세균성이질, 고열 또는 패혈증을 동반한 여행자설사, 중증 혈성 설사를 보이는 면역 저하자, 장티푸스성 패혈증 의심 등에서는 검사·배양과 함께 경험적 항생제를 고려
   * 패혈증이 의심되면 배양 채취 때문에 치료를 지연하지 않음
 * 정상 면역 성인의 혈성 설사에는 원칙적으로 검사 결과 전 routine 경험적 항생제를 권고하지 않음
@@ -345,7 +345,7 @@ flowchart TD
     * 가장 흔한 부작용이 설사이므로 중등증\~중증 설사가 주증상인 소아에게는 routine으로 권고하지 않음
     * 소아 응급실 퇴원 후 필요시 반복 투여의 이득을 보인 2025년 RCT도 있으나, 모든 외래 환자에게 정규 반복 투여하는 근거로 확대하지 않음
   * 선천성 QT 연장 증후군에서는 피하며, 확인된 저칼륨혈증·저마그네슘혈증은 투여 전에 교정. apomorphine(심한 저혈압·의식 소실)·domperidone·ribociclib은 병용 금기이며, 그 외 QT 연장 약물 병용 및 설사 악화 가능성에 주의
-    * 심전도·전해질 검사는 위험 인자에 따라 판단하며 모든 소아의 단회 경구 투여 전에 일률적으로 시행하지는 않음
+    * 심전도·전해질 검사는 위험인자에 따라 판단하며 모든 소아의 단회 경구 투여 전에 일률적으로 시행하지는 않음
   * 지속 구토로 물·약을 유지하지 못하면 재진
   * 반복 투여 연구 대상은 생후 6개월\~18세 미만 소아이며 성인에 직접 적용하지 않음 <mark style="color:$info;">\[N Engl J Med 2025]</mark>
   * 급성 위장관염 구토에는 허가 외 사용이며, 허가 외 사용과 급여 여부는 별개임. 적응증별 용법·상호작용 (☞ [소화기계 약제](073_-gidrugs.md))
@@ -405,7 +405,7 @@ K59.1 기능성 설사는 급성 설사의 일반 코드로 사용하지 않음.
 > 티로파정 100 ㎎/T　　1T  tid  필요시 단기간
 > ```
 >
-> 약제 정보: [티로파정 100 ㎎](https://www.health.kr/drug/A11A0430A0302)
+> 약제 정보: [<mark style="color:blue;">티로파정 100 ㎎</mark>](https://www.health.kr/drug/A11A0430A0302)
 >
 > _✽치료의 기본은 저삼투압 ORS와 조기 정상 식이. 진경제는 장경련이 불편할 때만 선택적으로 사용하며 복막 자극·장폐색·허혈성 장질환이 의심되는 통증에는 사용하지 않음. 성인 급성 설사에서 probiotics를 routine 기본 처방에 포함하지 않음._
 
@@ -416,7 +416,7 @@ K59.1 기능성 설사는 급성 설사의 일반 코드로 사용하지 않음.
 > 　　　　　　　　　(최대 4C/일, 최대 2일)
 > ```
 >
-> 약제 정보: [로프민캡슐 2 ㎎](https://www.health.kr/drug/A11A1660A0057)
+> 약제 정보: [<mark style="color:blue;">로프민캡슐 2 ㎎</mark>](https://www.health.kr/drug/A11A1660A0057)
 >
 > _✽ORS로 충분히 수분을 보충한 뒤, 정상 면역 성인의 혈변·발열·전신 독성·CDI 의심·IBD 활성기가 없는 수양성 설사에서만 단기간 사용. 혈변·발열·복부 팽만·심한 통증이 발생하거나 48시간 내 호전이 없으면 즉시 중단하고 재평가._
 
@@ -491,6 +491,7 @@ K59.1 기능성 설사는 급성 설사의 일반 코드로 사용하지 않음.
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 * <mark style="color:$info;">건강보험심사평가원. 약제·검사 급여기준 및 의약품 정보 - 임상 권고와 허가·급여를 구분하여 적용</mark>
 
 [https://www.hira.or.kr](https://www.hira.or.kr)
