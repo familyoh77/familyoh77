@@ -7,14 +7,11 @@
 * 대부분 바이러스 감염
   * 세균 감염(주로 GAS)과의 감별이 치료 결정의 핵심
 * 재발 또는 만성 감염의 경우 해부학적 이상·면역 저하 등에 대한 평가·치료를 위하여 의뢰
-* 전파 경로 : 바이러스 - 코 분비물 접촉; GAS - 비말 감염
+* 전파 경로 : 바이러스·GAS 모두 호흡기 비말과 분비물·오염된 손을 통한 접촉으로 전파
 * GAS 경과 : 대개 2\~5일 잠복 후 발병 → 발병 2\~3일째 발열 최고조 → 합병증 없으면 5\~7일째 자연 호전
   * 항생제로 증상 기간 약 16\~24시간 단축
 * 항생제의 합병증 예방 효과 : 류마티스열 예방 가능(발병 9일 이내 투여 시), 편도주위농양 등 화농성 합병증 발생 빈도 감소
   * PSGN(사구체신염) 예방 효과는 입증되지 않음
-* 생활 복귀 : 적절한 항생제 시작 후 최소 12\~24시간이 경과하고 해열제를 사용하지 않아도 발열이 없으며 전신 상태가 양호하면 직장·학교 복귀 가능
-  * 성홍열은 국내 관리 기준에 따라 항생제 시작 후 24시간까지 격리
-  * 의료인·집단 유행 상황에서도 24시간 기준 적용
 
 ## <mark style="color:green;">원인</mark>
 
@@ -23,7 +20,7 @@
   * 그 외 group C/G Streptococcus, 청소년·젊은 성인의 _Fusobacterium necrophorum_, 성접촉 관련 _Neisseria gonorrhoeae_, 예방접종 미비자·해외 노출자의 _Corynebacterium diphtheriae_ 등
 * 비감염성 : 물리적·화학적 손상, 위산 역류, 건조한 공기
 
-### <mark style="color:orange;">위험 인자</mark>
+### <mark style="color:orange;">위험인자</mark>
 
 * 늦가을\~초봄의 감기·독감 유행 시기
 * 연령 : 소아·청소년 (GAS 호발; 주로 5\~15세 학령기 소아)
@@ -168,7 +165,7 @@
 
 #### <mark style="color:$primary;">증상·병력에 따른 감별</mark>
 
-<table data-search="false"><thead><tr><th width="141">원인·상태</th><th>특징적 소견</th><th>감별점 및 처치</th></tr></thead><tbody><tr><td><strong>바이러스성</strong><br><strong>인두염</strong></td><td>기침·콧물·쉰 소리 동반; 발열의 정도는 다양</td><td>가장 흔함; 항생제 불필요; 대증 치료</td></tr><tr><td><strong>GAS 인두염</strong></td><td>삼출성 편도, 전경부 림프절 비대·압통, 고열; 기침 없음</td><td>연령별 전략으로 검사 대상 선별; RADT 또는 배양 양성이면 amoxicillin 10일</td></tr><tr><td><strong>EBV 단핵구증</strong></td><td>심한 편도 비대·삼출, 후경부 림프절, 비장비대, 극심한 피로; 주로 청소년·청년</td><td>heterophile Ab 검사(위양성·위음성 가능, 특히 소아에서 음성이어도 배제 불가); 필요시 EBV VCA IgM/IgG·EBNA로 판정. 전염단핵구증 의심 시 amoxicillin/ampicillin을 피함. 전염단핵구증 환자는 amoxicillin 국내 허가사항상 금기임. 투여 후 발진이 곧 영구적 페니실린 알레르기를 뜻하지는 않으나 진성 지연성 과민반응도 가능하므로 추후 알레르기 평가 고려</td></tr><tr><td><strong>급성 HIV 감염</strong></td><td>성 위험 노출 후 발열, 인후통, 발진, 전신 림프절병증, 점막 궤양 등 단핵구증 유사 증상</td><td>HIV Ag/Ab 검사; 초기 감염이 강하게 의심되나 음성이면 HIV RNA 검사 고려</td></tr><tr><td><strong>편도주위농양</strong></td><td>편측 편도 돌출, 구개수 편위, trismus, "hot potato" voice</td><td>즉각 이비인후과 의뢰; 흡인 또는 배농 여부 평가</td></tr><tr><td><strong>급성 후두개염</strong></td><td>연하 장애·침 흘림, 경부 과신전 체위, stridor; 성인에서도 발생</td><td>즉각 이송 및 기도 평가; 안정된 경우에만 영상 검사를 보조적으로 고려</td></tr><tr><td><strong>COVID-19·</strong><br><strong>인플루엔자</strong></td><td>인후통, 발열, 기침, 근육통 등; 증상만으로 감별 어려움</td><td>유행 상황, 고위험군 여부 및 항바이러스제 치료 가능 기간을 고려하여 검사</td></tr><tr><td><strong>디프테리아</strong></td><td>회백색 위막(편도·인두), bull neck, 저음 쉰 소리</td><td>예방접종 미비·해외 노출 시 고려; 위막을 억지로 떼지 않고 비말격리, 즉시 이송·신고(제1급 감염병). 가능하면 투약 전 검체 채취하되 결과를 기다리지 않고 항독소·항생제 치료</td></tr><tr><td><strong>임균성 인두염</strong></td><td>구강성교 병력; 무증상이기도 함</td><td>인두 NAAT/배양 및 동반 STI 검사; 국내 STI 지침에 따라 ceftriaxone 치료 후 완치판정 검사</td></tr><tr><td><em><strong>F. necrophorum</strong></em></td><td>주로 청소년·젊은 성인; 심한 인두염 후 일시 호전 뒤 고열·오한, 편측 경부 통증</td><td>Lemierre 증후군 의심 시 즉각 이송, 혈액배양 및 경부 영상 평가</td></tr><tr><td><em><strong>A. haemolyticum</strong></em></td><td>10~20대 청소년·청년; GAS 유사 인후통 + 성홍열 모양 발진; GAS RADT 음성</td><td>배양 등으로 확인; 감수성 및 임상 상황에 따라 항생제 선택</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="141">원인·상태</th><th>특징적 소견</th><th>감별점 및 처치</th></tr></thead><tbody><tr><td><strong>바이러스성</strong><br><strong>인두염</strong></td><td>기침·콧물·쉰 소리 동반; 발열의 정도는 다양</td><td>가장 흔함; 항생제 불필요; 대증 치료</td></tr><tr><td><strong>GAS 인두염</strong></td><td>삼출성 편도, 전경부 림프절 비대·압통, 고열; 기침 없음</td><td>연령별 전략으로 검사 대상 선별; RADT 또는 배양 양성이면 amoxicillin 10일</td></tr><tr><td><strong>EBV 단핵구증</strong></td><td>심한 편도 비대·삼출, 후경부 림프절, 비장비대, 극심한 피로; 주로 청소년·청년</td><td>heterophile Ab 검사(위양성·위음성 가능, 특히 소아에서 음성이어도 배제 불가); 필요시 EBV VCA IgM/IgG·EBNA로 판정. 전염단핵구증 의심 시 amoxicillin/ampicillin을 피함. 전염단핵구증 환자에서 amoxicillin은 금기임. 투여 후 발진이 곧 영구적 페니실린 알레르기를 뜻하지는 않으나 진성 지연성 과민반응도 가능하므로 추후 알레르기 평가 고려</td></tr><tr><td><strong>급성 HIV 감염</strong></td><td>성 위험 노출 후 발열, 인후통, 발진, 전신 림프절병증, 점막 궤양 등 단핵구증 유사 증상</td><td>HIV Ag/Ab 검사; 초기 감염이 강하게 의심되나 음성이면 HIV RNA 검사 고려</td></tr><tr><td><strong>편도주위농양</strong></td><td>편측 편도 돌출, 구개수 편위, trismus, "hot potato" voice</td><td>즉각 이비인후과 의뢰; 흡인 또는 배농 여부 평가 (☞ <a href="065_-peritonsillar-abscess.md">편도주위농양</a>)</td></tr><tr><td><strong>급성 후두개염</strong></td><td>연하 장애·침 흘림, 경부 과신전 체위, stridor; 성인에서도 발생</td><td>즉각 이송 및 기도 평가; 안정된 경우에만 영상 검사를 보조적으로 고려</td></tr><tr><td><strong>COVID-19·</strong><br><strong>인플루엔자</strong></td><td>인후통, 발열, 기침, 근육통 등; 증상만으로 감별 어려움</td><td>유행 상황, 고위험군 여부 및 항바이러스제 치료 가능 기간을 고려하여 검사</td></tr><tr><td><strong>디프테리아</strong></td><td>회백색 위막(편도·인두), bull neck, 저음 쉰 소리</td><td>예방접종 미비·해외 노출 시 고려; 위막을 억지로 떼지 않고 비말격리, 즉시 이송·신고(제1급 감염병). 가능하면 투약 전 검체 채취하되 결과를 기다리지 않고 항독소·항생제 치료</td></tr><tr><td><strong>임균성 인두염</strong></td><td>구강성교 병력; 무증상이기도 함</td><td>인두 NAAT/배양 및 동반 STI 검사; 국내 STI 지침에 따라 ceftriaxone 치료 후 완치판정 검사</td></tr><tr><td><em><strong>F. necrophorum</strong></em></td><td>주로 청소년·젊은 성인; 심한 인두염 후 일시 호전 뒤 고열·오한, 편측 경부 통증</td><td>Lemierre 증후군 의심 시 즉각 이송, 혈액배양 및 경부 영상 평가</td></tr><tr><td><em><strong>A. haemolyticum</strong></em></td><td>10~20대 청소년·청년; GAS 유사 인후통 + 성홍열 모양 발진; GAS RADT 음성</td><td>배양 등으로 확인; 감수성 및 임상 상황에 따라 항생제 선택</td></tr></tbody></table>
 
 ***
 
@@ -228,13 +225,13 @@ graph TD
   * 급성 류마티스열 고위험군 또는 전형적 증상 재발 등 특수 상황에서만 고려
 * 항생제 투여 후 48\~72시간 내 반응이 없으면 진단·복약 순응도·화농성 합병증·다른 원인 및 보균 상태를 먼저 재평가한 뒤 항생제 변경 여부 결정
 
-## ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
+## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
 ### <mark style="color:orange;">비-약물 치료</mark>
 
 * 안정 휴식
 * 충분한 수분 섭취 (따뜻한 음료 권장)
-* 사탕 또는 throat lozenge 물고 있기 (질식 위험이 있어 어린 소아에게는 권하지 않음)
+* 사탕 또는 throat lozenge 물고 있기 (질식 위험이 있어 6세 미만에게는 권하지 않음)
   * 박하·멘톨 등의 제품이 도움이 될 수 있으나 일부에서는 증상을 악화시킬 수 있음
 * 소금물 가글 : 물 1컵(250 ㎖) + 소금 ½ 작은술(약 3 g); 일부에서 증상 완화(삼키지 말고 뱉음)
 * 흡연·간접 흡연 회피
@@ -246,6 +243,7 @@ graph TD
 * 적절한 항생제 시작 후 12\~24시간부터 전염성이 크게 감소
 * 해열제 없이 발열이 없고 전신 상태가 양호해야 복귀 가능
   * 성홍열은 국내 기준에 따라 항생제 시작 후 24시간까지 격리
+  * 의료인·집단 유행 상황에서도 24시간 기준 적용
 * 무증상 보호자·가족의 출근·등교는 제한하지 않음; 인후통·발열 등 증상이 생기면 평가받음
 * 예방적 항생제 : 급성 류마티스열 병력 환자는 재발 방지를 위한 장기 이차 예방요법이 필요하며, 전문과에서 연령·심장 침범·이전 발병 시점 등을 고려하여 기간·방법 결정
   * 일반 접촉자에게는 권하지 않음
@@ -280,7 +278,7 @@ graph TD
 {% endhint %}
 
 {% hint style="info" %}
-**NICE 지침** <mark style="color:$info;">\[NICE 2018]</mark> : FeverPAIN 0\~1점은 항생제를 처방하지 않고, 2\~3점은 무항생제 또는 지연 처방, 4\~5점은 즉시 또는 지연 처방을 고려. 항생제가 필요하면 phenoxymethylpenicillin 5\~10일을 1차 선택(국내 처방 접근성 낮음). 페니실린 알레르기 시 clarithromycin 250\~500 ㎎ bid ×5일; 임신부에서 macrolide가 꼭 필요하면 erythromycin 고려. 지연 처방의 복용 시작 조건은 위 FeverPAIN 항목 참조
+**NICE 지침** <mark style="color:$info;">\[NICE NG84]</mark> : FeverPAIN 0\~1점은 항생제를 처방하지 않고, 2\~3점은 무항생제 또는 지연 처방, 4\~5점은 즉시 또는 지연 처방을 고려. 항생제가 필요하면 phenoxymethylpenicillin 5\~10일을 1차 선택(국내 처방 접근성 낮음). 페니실린 알레르기 시 clarithromycin 250\~500 ㎎ bid ×5일; 임신부에서 macrolide가 꼭 필요하면 erythromycin 고려. 지연 처방의 복용 시작 조건은 위 FeverPAIN 항목 참조
 {% endhint %}
 
 ### <mark style="color:orange;">통증 및 대증 치료</mark>
@@ -289,12 +287,12 @@ graph TD
   * 국내 처방 대안으로 dexibuprofen을 사용할 수 있으며, 처방례에는 속방형 제제를 수록함
 * acetaminophen : NICE 지침은 acetaminophen 또는 ibuprofen을 권고
   * 위장관 출혈·궤양 병력, 콩팥기능 저하, 탈수, 임신 20주 이후 등 NSAID 사용이 부적절할 때 제품별 금기를 확인한 뒤 대안으로 고려
-  * 타이레놀정500㎎·타이레놀8시간이알서방정 등은 소화성궤양, 심한 간장애·신장애·심장기능저하, 아스피린 천식 또는 그 병력, TCA·바르비탈계 약물 복용 환자 등에서 국내 허가상 투여 금기임. 궤양 병력과 현재 궤양, 감량 가능한 신기능 저하와 심한 신장애를 구분하며, NSAID 금기 환자에게 자동 대체하지 않음(001 참조)
+  * acetaminophen은 소화성궤양, 심한 간장애·신장애·심장기능저하, 아스피린 천식 또는 그 병력, TCA·바르비탈계 약물 복용 환자 등에서 투여 금기임. 궤양 병력과 현재 궤양, 감량 가능한 신기능 저하와 심한 신장애를 구분하며, NSAID 금기 환자에게 자동 대체하지 않음 (☞ [통증](../220_/001_-pain.md))
   * NSAID의 금기는 제품별로 확인함. 국내 ibuprofen·dexibuprofen 제품 중에는 기관지 천식 또는 그 병력 자체를 금기로 정한 제품이 있으므로, NSAID 과민성 천식에만 한정하여 판단하지 않음
 * 단회 dexamethasone 10 ㎎(PO 또는 IM) : 일부 연구에서 24\~48시간 이내 통증 완전 소실 가능성을 높였으나 routine 사용은 권하지 않음
   * 기도 폐쇄·심경부 감염을 배제한 성인의 매우 심한 인후통에서 대안의 효과·위험을 설명한 뒤 선택적으로 단회 고려
   * 당뇨·면역저하 환자에서는 특히 신중하고 반복 투여는 권하지 않음
-* 국소 진통제 : 효과는 작음 <mark style="color:$info;">\[NICE 2018]</mark>
+* 국소 진통제 : 효과는 작음 <mark style="color:$info;">\[NICE NG84]</mark>
   * 약용 lozenge(flurbiprofen 등) : 위약 대비 통증을 소폭 줄이나 flurbiprofen lozenge는 국소 이상반응이 흔함
     * flurbiprofen <mark style="color:blue;">\[스트렙실]</mark>도 NSAID이므로 ibuprofen·dexibuprofen 등 다른 NSAID와 중복 사용하지 않음; 12세 이상에서 최대 3일간 사용
   * diclofenac 가글 <mark style="color:blue;">\[아프니벤큐]</mark> : 허가 효능은 인두염 등 구강인두 염증의 완화. 오래된 위약 대조 시험 보고는 있으나 근거의 한계를 고려하여 일상적 사용은 권하지 않음(비급여)
@@ -316,7 +314,7 @@ graph TD
 > **처방례 1. 성인의 바이러스성 인두염 (세균 감염 가능성 낮음)**
 >
 > ```
-> 부루펜 200 ㎎/T        1회 1T, 1일 3회, 식후 필요시 × 3～5일
+> 부루펜 200 ㎎/T        1회 1~2T, 1일 3회, 식후 필요시 × 3~5일
 > ```
 >
 > _✽ 진통·해열 목적으로 ibuprofen을 필요시 사용. 일상을 방해하는 기침이 있을 때만 코데닝 1회 2T, 1일 3회 식후 × 3\~5일을 선택적으로 추가; 콧물만으로 추가하지 않음. 졸림·호흡억제·구강 및 인후 건조에 주의하며 12세 미만에는 사용하지 않음. 항생제 불필요._
@@ -325,7 +323,7 @@ graph TD
 >
 > ```
 > 파목신 500 ㎎/C        1회 1C, 1일 2회 × 10일
-> 맥시쿨펜 300 ㎎/C     1회 1C, 1일 2～3회, 식후 필요시 × 3～5일
+> 맥시쿨펜 300 ㎎/C     1회 1C, 1일 2~3회, 식후 필요시 × 3~5일
 > ```
 >
 > _✽ 19세 이상 성인에서 RADT를 시행할 수 없는 경우에는 변형 Centor ≥3점에서 경험적 항생제를 고려할 수 있음. amoxicillin은 음식과 관계없이 복용 가능하나 위장 불편 시 식후 복용. bid는 GAS 인두염 지침 요법으로 제품 허가사항의 일반 투여 횟수(tid)와 다름(항생제 표 각주 1 참조). 맥시쿨펜은 dexibuprofen 속방형 300 ㎎ 제제로, 허가 용법은 1회 1C, 1일 2\~4회이며 최대 4C(1,200 ㎎)/일을 초과하지 않음. 다른 NSAID와 중복 복용하지 않음. 증상 호전 후에도 10일 완료 필수. 48\~72시간 내 반응 없으면 재평가. Probiotics는 균주·용량별 근거가 달라 일률적으로 병용하지 않으며 선택적으로 고려._
@@ -333,11 +331,11 @@ graph TD
 > **처방례 3. 성인의 GAS 인두염 + 페니실린 즉시형 알레르기(아나필락시스 병력)**
 >
 > ```
-> 지스로맥스 250 ㎎/T    첫날 1회 2T, 2～5일째 1회 1T, 1일 1회 × 5일
-> 맥시쿨펜 300 ㎎/C     1회 1C, 1일 2～3회, 식후 필요시 × 3～5일
+> 지스로맥스 250 ㎎/T    첫날 1회 2T, 2~5일째 1회 1T, 1일 1회 × 5일
+> 맥시쿨펜 300 ㎎/C     1회 1C, 1일 2~3회, 식후 필요시 × 3~5일
 > ```
 >
-> _✽ 국내 허가 용법(총 1.5 g)이자 CDC 요법. 질병관리청 2026 실무지침은 500 ㎎ qd ×5일을 제시하나 허가 용량을 초과함. **국내 과거 일부 연구에서 macrolide 내성률이 약 45%로 보고되었으나 현재 전국 내성률을 뜻하지 않음.** 지역·시기별 변동을 고려하여 치료 반응을 주의 깊게 관찰(항생제 표 각주 4 참조). 맥시쿨펜은 dexibuprofen 속방형 제제로 최대 4C(1,200 ㎎)/일을 초과하지 않으며 다른 NSAID와 중복 복용하지 않음. clindamycin도 내성 및 C. difficile 감염 위험이 있어 일률적인 우선 대체제로 사용하지 않음._
+> _✽ 허가 용법(총 1.5 g)이자 CDC 요법. 질병관리청 2026 실무지침은 500 ㎎ qd ×5일을 제시하나 허가 용량을 초과함. **국내 과거 일부 연구에서 macrolide 내성률이 약 45%로 보고되었으나 현재 전국 내성률을 뜻하지 않음.** 지역·시기별 변동을 고려하여 치료 반응을 주의 깊게 관찰(항생제 표 각주 4 참조). 맥시쿨펜은 dexibuprofen 속방형 제제로 최대 4C(1,200 ㎎)/일을 초과하지 않으며 다른 NSAID와 중복 복용하지 않음. clindamycin도 내성 및 C. difficile 감염 위험이 있어 일률적인 우선 대체제로 사용하지 않음._
 
 ***
 
@@ -345,7 +343,7 @@ graph TD
 
 * **항생제 완료** : 증상이 나아져도 약제에 따라 처방된 5\~10일 과정을 끝까지 복용
 * **생활 복귀** : 적절한 항생제 시작 후 최소 12\~24시간 경과 + 해열제 없이 발열 없음 + 전신 상태 양호; 성홍열·의료인·집단 유행 상황은 24시간 기준 적용
-* **진통제 선택** : NSAID는 식사 후 복용; 위장관 출혈·궤양 병력, 콩팥 기능 저하, 탈수, NSAID 과민성 천식 또는 임신부는 acetaminophen 우선. 기관지 천식·병력에 대한 제품별 금기도 확인함. 다만 아스피린 천식·병력, 활동성 소화성궤양, 심한 간·신장애 또는 TCA 복용 등에서는 타이레놀 제품도 금기일 수 있으므로 자동 대체하지 않음. 고령자는 위장관·콩팥 위험을 고려하여 최소 용량·단기간 사용. ibuprofen·dexibuprofen 등 NSAID를 중복 복용하지 않음
+* **진통제 선택** : NSAID는 식사 후 복용; 위장관 출혈·궤양 병력, 콩팥 기능 저하, 탈수, NSAID 과민성 천식 또는 임신부는 acetaminophen 우선. 기관지 천식·병력에 대한 제품별 금기도 확인함. 다만 아스피린 천식·병력, 활동성 소화성궤양, 심한 간·신장애 또는 TCA 복용 등에서는 acetaminophen도 금기이므로 자동 대체하지 않음. 고령자는 위장관·콩팥 위험을 고려하여 최소 용량·단기간 사용. ibuprofen·dexibuprofen 등 NSAID를 중복 복용하지 않음
 * **재방문 시점** : 항생제 복용 2\~3일 후에도 증상이 나빠지거나 호전 없으면 재내원
 * **복합 진해거담제 사용 시** : 일상을 방해하는 기침에만 선택적으로 사용; 졸림·구강 및 인후 건조에 주의하고 음주·운전 및 다른 진정성 약물과의 중복을 피함
 * **알레르기 고지** : 과거 페니실린 알레르기 반응이 있었던 경우 처방 전 반드시 고지
@@ -359,49 +357,50 @@ graph TD
 
 * 질병관리청·대한항균요법학회. 2026 급성 상기도 감염 항생제 적정사용을 위한 실무지침. 2026. - 19세 이상 성인의 GAS 검사 전략·항생제 선택·용량·치료 실패 평가.
 
-https://www.kdca.go.kr/bbs/kdca/263/307007/download.do
+  [https://www.kdca.go.kr/bbs/kdca/55/306853/download.do](https://www.kdca.go.kr/bbs/kdca/55/306853/download.do)
 
 * IDSA. Clinical Practice Guideline Update on GAS Pharyngitis: Risk Assessment Using Clinical Scoring Systems. 2025. - 소아·성인의 임상 점수 활용과 고위험군 검사; 항생제 치료 전체를 개정한 지침은 아님.
 
-https://www.idsociety.org/practice-guideline/streptococcal-pharyngitis2/
+  [https://www.idsociety.org/practice-guideline/streptococcal-pharyngitis2/](https://www.idsociety.org/practice-guideline/streptococcal-pharyngitis2/)
 
 * Shulman ST, et al. Clinical Practice Guideline for the Diagnosis and Management of Group A Streptococcal Pharyngitis: 2012 Update by IDSA. Clin Infect Dis. 2012;55(10):e86–e102. - 보균자의 통상 무치료 원칙 및 보균 제거 치료를 고려하는 예외.
 
-https://www.idsociety.org/practice-guideline/streptococcal-pharyngitis/
+  [https://www.idsociety.org/practice-guideline/streptococcal-pharyngitis/](https://www.idsociety.org/practice-guideline/streptococcal-pharyngitis/)
 
 * CDC. Clinical Guidance for Group A Streptococcal Pharyngitis. - 연령별 검사·소아 음성 RADT 후 배양·치료·생활 복귀.
 
-https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html
+  [https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html](https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html)
 
 * CDC. Clinical Guidance for Acute Rheumatic Fever; Clinical Guidelines for Post-Streptococcal Glomerulonephritis. - 선행 피부 감염과 류마티스열, 이차 예방 및 PSGN 예방 근거.
 
-https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/acute-rheumatic-fever.html
+  [https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/acute-rheumatic-fever.html](https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/acute-rheumatic-fever.html)
 
-https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/post-streptococcal-glomerulonephritis.html
+  [https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/post-streptococcal-glomerulonephritis.html](https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/post-streptococcal-glomerulonephritis.html)
 
 * CDC. Diagnosing Acute Rheumatic Fever. - ARF 의심·확진 환자의 심초음파/Doppler 평가.
 
-https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/diagnosing-acute-rheumatic-fever.html
+  [https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/diagnosing-acute-rheumatic-fever.html](https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/diagnosing-acute-rheumatic-fever.html)
 
 * CDC. Laboratory Testing for Epstein-Barr Virus (EBV). 2024. - heterophile Ab 검사의 한계 및 EBV 특이 항체 해석.
 
-https://www.cdc.gov/epstein-barr/php/laboratories/index.html
+  [https://www.cdc.gov/epstein-barr/php/laboratories/index.html](https://www.cdc.gov/epstein-barr/php/laboratories/index.html)
 
 * Kim S, et al. Predominance of emm4 and antibiotic resistance of Streptococcus pyogenes in acute pharyngitis in a southern region of Korea. J Med Microbiol. 2019;68(7):1053–1058. doi:10.1099/jmm.0.001005. - 2017년 창원 소아 인두염 분리주 내성률; 현재 전국 자료로 일반화하지 않음.
 
-https://pubmed.ncbi.nlm.nih.gov/31169483/
+  [https://pubmed.ncbi.nlm.nih.gov/31169483/](https://pubmed.ncbi.nlm.nih.gov/31169483/)
 
 * 질병관리청. 성홍열. - 국내 신고 대상·24시간 이내 신고·항생제 시작 후 24시간 격리.
 
-https://www.kdca.go.kr/kdca/3497/subview.do
+  [https://www.kdca.go.kr/kdca/3497/subview.do](https://www.kdca.go.kr/kdca/3497/subview.do)
 
 * NICE. Sore throat (acute): antimicrobial prescribing. NG84. 2018. - FeverPAIN·Centor를 이용한 즉시·지연 처방 전략.
 
-https://www.nice.org.uk/guidance/ng84
+  [https://www.nice.org.uk/guidance/ng84](https://www.nice.org.uk/guidance/ng84)
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 

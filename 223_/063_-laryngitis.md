@@ -8,12 +8,12 @@
 * 만성 후두염 : ≥3주 지속; 반복적 자극 또는 기저 질환에 의함
   * 다만 3주 이상 지속되는 쉰 목소리에는 성대 결절·종양·성대 마비 등 다른 원인도 포함되므로, 지속 시 후두경으로 원인을 감별
 
-## <mark style="color:green;">원인 및 위험 인자</mark>
+## <mark style="color:green;">원인 및 위험인자</mark>
 
 * 감염 : 바이러스(대부분; URI 관련), 세균(드묾), 진균(면역 저하자·흡입 스테로이드 사용자)
 * 비감염성 원인·악화 요인 : 공기 건조, 오염된 공기·연기 흡입, 흡연, 위식도역류질환(GERD)/인후두역류(LPR), 알레르겐, 후비루, 성대 과사용, 기도 삽관 등의 외상, 흡입 스테로이드(ICS)
 
-<table><thead><tr><th width="186">구분</th><th>주요 원인·위험 인자</th></tr></thead><tbody><tr><td>급성</td><td>상기도 감염(바이러스), 외상(기도 삽관), 성대 과사용(말하기·노래·소리 지르기), 심한 기침, 면역 저하</td></tr><tr><td>만성</td><td>알레르기·만성 비부비동염, 지속적인 성대 과사용(교사·상담원·가수 등), GERD/LPR, 흡연, 과도한 음주, ICS 사용, 환경오염</td></tr><tr><td>후두염 없이 dysphonia를 유발·악화할 수 있는 상태</td><td>뇌졸중·파킨슨병 등 신경계 질환, 반회후두신경 마비, 노인성 성대 위축, 류마티스관절염의 윤상피열관절 침범, sarcoidosis 등 침윤성 질환, 갑상선기능저하증, 점막을 건조하게 하는 약물(항콜린제·항히스타민제), ACEI 유발 기침</td></tr></tbody></table>
+<table><thead><tr><th width="186">구분</th><th>주요 원인·위험인자</th></tr></thead><tbody><tr><td>급성</td><td>상기도 감염(바이러스), 외상(기도 삽관), 성대 과사용(말하기·노래·소리 지르기), 심한 기침, 면역 저하</td></tr><tr><td>만성</td><td>알레르기·만성 비부비동염, 지속적인 성대 과사용(교사·상담원·가수 등), GERD/LPR, 흡연, 과도한 음주, ICS 사용, 환경오염</td></tr><tr><td>후두염 없이 dysphonia를 유발·악화할 수 있는 상태</td><td>뇌졸중·파킨슨병 등 신경계 질환, 반회후두신경 마비, 노인성 성대 위축, 류마티스관절염의 윤상피열관절 침범, sarcoidosis 등 침윤성 질환, 갑상선기능저하증, 점막을 건조하게 하는 약물(항콜린제·항히스타민제), ACEI 유발 기침</td></tr></tbody></table>
 
 {% hint style="info" %}
 **ICS(흡입 스테로이드)와 dysphonia** : ICS는 국소 점막 자극, 성대 기능 변화·근병증 또는 칸디다증 등을 통해 dysphonia를 유발할 수 있음. 흡입기 사용법을 점검하고 흡입 후 물로 입안을 헹구며, 정량식흡입기(pMDI)는 spacer 사용을 고려. 증상이 지속되면 처방의와 상의하여 최소 유효 용량·제형 조절 및 후두경 검사를 검토하며, 환자가 임의로 ICS를 중단하지 않도록 교육. ICS 사용력만으로 진균성 후두염을 진단하거나 항진균제를 경험적으로 투여하지 않음
@@ -46,7 +46,7 @@
 * 최근 두경부·갑상선·흉부 수술 또는 기관삽관 후 발생한 dysphonia, 특히 흡인·약한 기침 동반  `반회후두신경 마비` `삽관 손상`
 * 갑자기 발생한 기식성·약한 목소리 또는 흡인 증상  `성대 마비`
 * 면역 저하자에서 비전형적이거나 치료에 반응하지 않는 후두염  `진균성 후두염` `결핵성 후두염`
-* 소리 지르기·노래·심한 기침 직후 갑작스러운 심한 음성 변화·실성  `성대 출혈`
+* 소리 지르기·노래·심한 기침 직후 갑작스러운 심한 음성 변화·실성 **(당일)**  `성대 출혈`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
@@ -89,9 +89,9 @@ graph TD
     style A fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef yellow fill:#fff9c4,stroke:#ffe082
     class B,D,F,H yellow
-    style C fill:#ffcccc,stroke:#cc0000
-    style E fill:#fff3e0,stroke:#e65100
-    style G fill:#fff3e0,stroke:#e65100
+    style C fill:#f8d7da,stroke:#dc3545
+    style E fill:#fdebd0,stroke:#e67e22
+    style G fill:#fdebd0,stroke:#e67e22
     style I fill:#e3f2ff,stroke:#2196f3
     style N fill:#e3f2ff,stroke:#2196f3
 ```
@@ -114,7 +114,7 @@ graph TD
   * 전형적 GERD 증상이 있으면 GERD 치료는 별개로 시행
 * 원인 및 악화 요인 제거가 가장 중요한 치료
 
-## ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
+## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
 * 음성 보존(relative voice rest) : 큰 소리·노래·장시간 통화·무리한 발성을 피하고, 필요한 말만 힘주지 않은 평소의 편안한 음정과 크기로 짧게 함 (☞ [목쉼](../222_/058_-hoarseness.md#undefined-11))
   * 속삭이기도 일부 환자에서는 후두 긴장을 높일 수 있으므로 피함
@@ -137,12 +137,12 @@ graph TD
 
 * 통증·기침·콧물 : 대증 치료 (☞ [인후통](061_-acute-pharyngitis.md#undefined-14), [기침](../220_/006_-cough.md#management), [감기](060_-common-cold.md#management))
 * 항생제 : 후두염 단독으로는 원칙적으로 불필요
-  * 명확한 바이러스성 소견이 없는 동반 인두염에서 GAS 검사가 필요한지는 [Centor/McIsaac](061_-acute-pharyngitis.md#centor-score-modified-mcisaac) 또는 FeverPAIN 등 임상 점수 체계(FeverPAIN은 일부 지침에서 사용하나, IDSA 2025에서는 임상 판단 단독과 비교한 연구가 없어 해당 비교 분석에 포함되지 않음) <mark style="color:$info;">\[Clin Infect Dis 2025]</mark>, 연령별 검사 전략과 임상 양상에 따라 결정
+  * 명확한 바이러스성 소견이 없는 동반 인두염에서 GAS 검사가 필요한지는 [Centor/McIsaac](061_-acute-pharyngitis.md#centor-score-modified-mcisaac) 또는 FeverPAIN 등 임상 점수 체계(FeverPAIN은 일부 지침에서 사용하나, IDSA 2025에서는 임상 판단 단독과 비교한 연구가 없어 해당 비교 분석에 포함되지 않음) <mark style="color:$info;">\[IDSA 2025]</mark>, 연령별 검사 전략과 임상 양상에 따라 결정
   * 적절히 시행한 GAS RADT 또는 배양검사가 양성이면 성인에서 amoxicillin 500 ㎎ bid × 10일 <mark style="color:blue;">\[파목신]</mark>(소아 용량은 ☞ [급성 인두염](061_-acute-pharyngitis.md)); 성인의 GAS RADT 음성에서는 routine 배양검사나 경험적 항생제 처방을 권하지 않음 <mark style="color:$info;">\[CDC]</mark>
 * 복합 진해거담제 : 기침이 수면·일상을 방해할 때만 단기간 선택적으로 사용하며, 급성 상기도 감염 기침에서 codeine 계열의 효과 근거는 제한적. <mark style="color:blue;">\[코데닝]</mark>·<mark style="color:blue;">\[코푸시럽]</mark> 등에 함유된 chlorpheniramine은 구강·인후 건조로 음성 불편을 악화시킬 수 있고 dihydrocodeine은 졸림·호흡억제 위험이 있으므로 필요성을 재평가
-  * 12세 미만·수유부, 녹내장, 전립선비대 등 하부요로폐색 환자, MAO억제제 복용 중이거나 중단 후 2주 이내에는 사용하지 않고, 18세 미만의 비만·폐쇄성 수면무호흡·중증 폐질환에서는 피하며, 임부에게는 유익성이 위험성을 상회할 때만 신중히 투여
+  * 12세 미만·수유부, 녹내장, 전립선비대 등 하부요로폐색 환자, MAO 억제제 복용 중이거나 중단 후 2주 이내에는 사용하지 않고, 18세 미만의 비만·폐쇄성 수면무호흡·중증 폐질환에서는 피하며, 임부에게는 유익성이 위험성을 상회할 때만 신중히 투여
 * 항진균제 : ICS 사용자·면역 저하자에서 지속성 dysphonia, 백색 병변·궤양 등으로 진균성 후두염이 의심되면 후두경 검사 ± 조직검사·배양 의뢰
-  * ICS 사용력만으로 fluconazole을 경험적으로 투여하지 않으며, Candida 등 원인 진균이 확인되면 균종·침범 범위·면역 상태와 국내 허가사항에 따라 치료
+  * ICS 사용력만으로 fluconazole을 경험적으로 투여하지 않으며, Candida 등 원인 진균이 확인되면 균종·침범 범위·면역 상태와 허가사항에 따라 치료
 * 스테로이드 : 후두를 시각화하기 전에는 일반 환자뿐 아니라 professional voice user에서도 routine으로 처방하지 않음
   * professional voice user에서 중요한 일정이 임박했거나 dysphonia가 심하면 조기 후두경 검사 의뢰
   * 후두경으로 급성 염증성 성대 부종이 확인되고 성대 출혈·진균 감염 등 금기가 배제된 선택적 환자에서만, 기대 이득과 고혈당·불면·감염 악화 등의 위험을 설명한 후 전문가 판단하에 단기 전신 스테로이드를 고려
@@ -161,7 +161,7 @@ graph TD
 > **처방례 1. 성인의 바이러스성 급성 후두염 (대부분의 경우)**
 >
 > ```
-> 부루펜 200 ㎎/T  1회 1～2T, 1일 3회, 식후 필요시 × 3～5일
+> 부루펜 200 ㎎/T  1회 1~2T, 1일 3회, 식후 필요시 × 3~5일
 > ```
 >
 > _✽기침이 수면·일상을 방해할 때 코데닝 1회 2T, 1일 3회 식후 × 3\~5일을 선택적으로 추가; 졸림·인후 건조에 주의하고 항생제는 처방하지 않음_
@@ -170,10 +170,10 @@ graph TD
 >
 > ```
 > 파목신 500 ㎎/C        1회 1C, 1일 2회 × 10일
-> 부루펜 200 ㎎/T        1회 1～2T, 1일 3회, 식후 필요시 × 3～5일
+> 부루펜 200 ㎎/T        1회 1~2T, 1일 3회, 식후 필요시 × 3~5일
 > ```
 >
-> _✽amoxicillin 500 ㎎ bid × 10일은 GAS 인두염의 지침 권장 요법임. 파목신의 국내 허가상 성인 표준 용법은 1회 250\~500 ㎎, 1일 3회이며 연령·증상에 따라 증감하도록 기재되어 있어 차이가 있음_\
+> _✽amoxicillin 500 ㎎ bid × 10일은 GAS 인두염의 지침 권장 요법임. 파목신의 허가 용법은 성인 1회 250\~500 ㎎, 1일 3회이며 연령·증상에 따라 증감하도록 기재되어 있어 차이가 있음_\
 > _✽페니실린계 항생제 과민반응·쇼크 병력 또는 전염단핵구증이 있는 환자에는 적용하지 않음; 알레르기 환자의 대체 요법은 급성 인두염 챕터 참조_\
 > _✽기침이 수면·일상을 방해할 때 코푸시럽 20 ㎖/P 1회 1포, 필요시(1일 최대 4회, 식후 및 취침 시) × 3\~5일을 선택적으로 추가; 졸림·인후 건조에 주의_\
 > _✽쉰 목소리·기침·콧물 등 바이러스성 임상 양상이 뚜렷하면 GAS 검사는 대개 시행하지 않음; 그 밖의 인두염은 임상 점수·연령으로 검사 여부를 정하되, 가족 내 GAS 노출, 류마티스열 병력, 성홍열·국소 합병증 의심 시에는 점수와 관계없이 검사를 고려_\
@@ -196,7 +196,7 @@ graph TD
 ### <mark style="color:orange;">임상 근거</mark>
 
 * \[Otolaryngol Head Neck Surg 2018] [Stachler RJ, et al. Clinical Practice Guideline: Hoarseness (Dysphonia) (Update). Otolaryngol Head Neck Surg. 2018;158(1\_suppl):S1-S42.](https://doi.org/10.1177/0194599817751030) - 4주 이내 미호전 시 후두경, 조기 평가 인자, 음성치료, 항생제·스테로이드·항역류제의 제한적 사용
-* \[Clin Infect Dis 2025] [Linder JA, et al. 2025 Clinical Practice Guideline Update by the Infectious Diseases Society of America on Group A Streptococcal Pharyngitis: Risk Assessment Using Clinical Scoring Systems in Children and Adults. Clin Infect Dis. 2026;82(Suppl 3):i97-i104.](https://doi.org/10.1093/cid/ciaf668) - 임상 점수 체계에 의한 GAS 검사 선별
+* \[IDSA 2025] [Linder JA, et al. 2025 Clinical Practice Guideline Update by the Infectious Diseases Society of America on Group A Streptococcal Pharyngitis: Risk Assessment Using Clinical Scoring Systems in Children and Adults. Clin Infect Dis. 2026;82(Suppl 3):i97-i104.](https://doi.org/10.1093/cid/ciaf668) - 임상 점수 체계에 의한 GAS 검사 선별
 * \[NICE NG12] [NICE. Suspected cancer: recognition and referral (NG12).](https://www.nice.org.uk/guidance/ng12) - 45세 이상 지속성 쉰 목소리의 후두암 의뢰 기준
 * \[AAO-HNSF] [AAO-HNSF. ENT Health: Hoarseness.](https://www.enthealth.org/conditions/hoarseness/) - 성대 출혈의 발성 중단·신속한 전문 평가와 음성 위생
 * \[NHS] [NHS. Respiratory tract infections (RTIs).](https://www.nhs.uk/conditions/respiratory-tract-infection/) - 호흡기 감염의 자가 관리와 뜨거운 물그릇 증기 흡입의 화상 위험
@@ -207,7 +207,8 @@ graph TD
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
