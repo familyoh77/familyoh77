@@ -3,18 +3,20 @@
 ## <mark style="color:green;">일반 사항</mark>
 
 * functional valve 장애로 인하여 귀인두관(이관, Eustachian tube)의 적절한 개폐가 이루어지지 않아, 중이 내 압력 조절 이상과 관련된 증상·징후가 나타나는 증후군
-  * 귀인두관의 기능 : 중이 내 환기·압력 조절(중이와 주변 기압 균형), 중이 분비물 배출, 비인두 내용물의 중이 역류 차단
-  * 귀인두관의 정상 움직임 : 휴식 시 닫혀 있다가 하품·저작·삼킴 동작 시 개방
 * 다른 이름 : 이관기능부전, 유스타키오관 기능장애
 * 급성(＜3개월)과 만성(≥3개월)으로 구분
 * 편측 또는 양측 발생
-* 분류 (3개 표현형)
-  * 폐쇄성 ETD(obstructive ETD, dilatory ETD) : 이관이 충분히 열리지 않아 중이 환기가 저하되는 형태
-  * 기압 유발형 ETD(baro-challenge-induced ETD) : 평소에는 정상이지만 비행·잠수 등 급격한 기압 변화 시에는 증상이 발생
-  * 개방성 ETD(patulous ETD, PET) : 이관이 비정상적으로 지속적 또는 간헐적으로 열려 있는 형태
-* 폐쇄성 ETD 유병률 : 미국 성인의 약 5%(tympanometry상 중이 음압 기준 추정치) <mark style="color:$info;">\[JAMA Otolaryngol Head Neck Surg 2019]</mark>
-* 지속적 폐쇄는 삼출성 중이염·진주종 등 심각한 합병증을 유발할 수 있음
-* 개방성 ETD는 폐쇄성 ETD에 비해 중이의 구조적 합병증은 드물지만, 심한 autophony로 인한 일상생활 장애, 반복적 sniffing habit에 따른 이차적 고막 후퇴 등이 문제가 될 수 있음
+* 귀인두관의 기능 : 중이 내 환기·압력 조절(중이와 주변 기압 균형), 중이 분비물 배출, 비인두 내용물의 중이 역류 차단
+* 귀인두관의 정상 움직임 : 휴식 시 닫혀 있다가 하품·저작·삼킴 동작 시 개방
+
+##### <mark style="color:cyan;">분류</mark>
+
+1. 폐쇄성 ETD(obstructive ETD, dilatory ETD) : 이관이 충분히 열리지 않아 중이 환기가 저하되는 형태
+   * 유병률 : 미국 성인의 약 5%(tympanometry상 중이 음압 기준 추정치) <mark style="color:$info;">\[JAMA Otolaryngol Head Neck Surg 2019]</mark>
+   * 지속적 폐쇄는 삼출성 중이염·진주종 등 심각한 합병증을 유발할 수 있음
+2. 기압 유발형 ETD(baro-challenge-induced ETD) : 평소에는 정상이지만 비행·잠수 등 급격한 기압 변화 시에는 증상이 발생
+3. 개방성 ETD(patulous ETD, PET) : 이관이 비정상적으로 지속적 또는 간헐적으로 열려 있는 형태
+   * 중이의 구조적 합병증은 드물지만, 심한 autophony로 인한 일상생활 장애와 반복적 sniffing habit에 따른 이차적 고막 후퇴가 문제가 될 수 있음
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
@@ -27,7 +29,7 @@
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* <mark style="background-color:red;">**(당일)** 새로 생긴 복시 등 뇌신경 증상</mark> `비인두암` `두개저 병변`
+* <mark style="background-color:red;">**(당일)**</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">새로 생긴 복시 등 뇌신경 증상</mark> `비인두암` `두개저 병변`
 * 성인에서 상기도 감염으로 설명되지 않는 편측 삼출성 중이염 `비인두암`
 * 편측 귀 충만감에 경부 림프절 종대, 혈성 비루·비출혈 또는 편측 코막힘 동반 `비인두암`
 * 고막 후상방 retraction pocket의 진행, 상고실 골미란, 진주빛 상피 덩어리 또는 악취 나는 이루 `진주종`
@@ -40,7 +42,26 @@
 * 반복되는 급성 중이염
 * 3개월 이상 지속되는 삼출성 중이염
 * 체위 의존성 autophony가 지속되어 일상생활에 지장 `개방성 ETD`
-* 비행·잠수 때마다 반복되는 이통·충만감 `기압 유발형 ETD`
+* 비행·잠수 때마다 반복되는 이통·충만감 `기압 유발형 ETD`&#x20;
+
+***
+
+```mermaid
+graph TD
+  Mermaid --> Diagram
+```
+
+<p align="center"><strong>진단 및 치료 알고리듬</strong></p>
+
+<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Clin Otolaryngol 2015; Otolaryngol Head Neck Surg 2019;</mark></em><br><em><mark style="color:$info;">CMAJ 2025; J Laryngol Otol 2024)</mark></em></p>
+
+## <mark style="color:green;">폐쇄성 귀인두관기능부전 (Obstructive/Dilatory ETD)</mark>
+
+* ☞ 아래
+
+## <mark style="color:green;">개방성 귀인두관기능부전 (Patulous ETD, PET)</mark>
+
+* ☞ 아래
 
 ## <mark style="color:green;">기압 유발형 ETD (Baro-challenge-induced ETD)</mark>
 
@@ -48,13 +69,12 @@
 * 증상 : 이착륙·수중 입수 시 귀 통증·충만감·일시적 청력 저하; 회복 후 정상
 * 고막 출혈·삼출액·고막 파열(barotrauma) 동반 시 의뢰; 청력 저하·현훈·이명이 동반되면 내이 압력손상을 의심하여 즉시 평가
 
-#### <mark style="color:$warning;">Management</mark>
+### <mark style="color:orange;">Management</mark>
 
 * 상기도 감염·활동성 알레르기 시 비행·잠수 가급적 회피
 * 비행 예방 : 이착륙, 특히 착륙 하강 중 삼킴·하품·저작과 부드러운 압력 평형 반복이 기본
-  * 항공 여행 시 귀 통증 병력이 있는 성인에서 이륙 30분 전 경구 pseudoephedrine 120 ㎎이 항공 중이 압력손상을 줄였고, 국소 oxymetazoline은 위약과 차이가 없었음 <mark style="color:$info;">\[Am J Emerg Med 1998]</mark>
-    * <mark style="background-color:red;">허가 1회 용량(60 ㎎)은 연구 용량(120 ㎎)의 절반이며, 60 ㎎ 1회 투여의 예방 효과는 직접 확인되지 않음</mark>
-    * <mark style="background-color:red;">국소 분무제는 비충혈 완화에 단기 사용할 수 있으나 압력손상 예방 효과는 불확실</mark>
+  * pseudoephedrine : 항공 여행 시 귀 통증 병력이 있는 성인에서 이륙 30분 전 경구제 120 ㎎이 항공 중이 압력손상을 줄였다는 보고가 있으나 <mark style="color:$info;">\[Am J Emerg Med 1998]</mark>, 허가 1회 용량은 60 ㎎임
+  * 국소 분무제(oxymetazoline)는 비충혈 완화에 단기 사용할 수 있으나, 같은 연구에서 압력손상 예방 효과는 위약과 차이가 없었음
 * 잠수 : 하강 전·하강 중 자주 압력 평형
   * 이통 시 하강을 멈추고 약간 상승하여 평형 재시도, 실패하면 잠수를 중단하고 천천히 상승
   * 상승 중에는 Valsalva를 하지 않음
@@ -69,11 +89,11 @@
 * 임신 중에는 폐쇄성 ETD(임신 후기 점막 부종 등)와 개방성 ETD가 모두 발생할 수 있음
 * 임신 중 발생하는 이관 증상은 분만 후 대부분 자연 소실됨
 
-#### <mark style="color:$warning;">Management</mark>
+### <mark style="color:orange;">Management</mark>
 
 * 약물 사용보다 보존적 요법 우선
-  * 개방성 ETD : 증상이 있을 때 잠시 눕거나 고개를 숙이면 완화될 수 있음. 수분 충분 섭취
   * 폐쇄성 ETD : 부드러운 Valsalva와 생리식염수 비강 세척; 증상 지속 시 의뢰
+  * 개방성 ETD : 증상이 있을 때 잠시 눕거나 고개를 숙이면 완화될 수 있음. 수분 충분 섭취
 * 비강 세척 : 임신 비염 등 코막힘을 줄여 이관 입구 부종 완화를 기대하는 방법으로, 임신 중에도 안전하게 사용 가능 (귀 증상에 대한 직접 효과 근거는 제한적)
   * 방법 : 고개를 앞으로 숙이고 입으로 숨쉬며, 등장성 식염수(시판 세척 키트 또는 생리식염수) 약 120\~240 ㎖를 세척병으로 한쪽 콧구멍에 주입하여 반대쪽으로 흘려 보냄
     * 1일 1\~2회
@@ -86,53 +106,11 @@
 
 ***
 
-```mermaid
-flowchart TD
-    Start["귀 먹먹함·충만감"] --> RF["Red Flags의 즉각 조치 항목에 해당?"]
-    RF -- "예" --> Urgent["즉시 평가·이비인후과 또는 응급 의뢰"]
-    RF -- "아니요" --> Early["Red Flags의 당일~수일 내 평가 항목에 해당?"]
-    Early -- "예" --> Refer["해당 시한 내 원인 평가·의뢰"]
-    Early -- "아니요" --> Exam["이경·청력검사·tympanometry"]
-    Exam --> Oth["귀지·외이도염·급성 중이염 등 다른 원인?"]
-    Oth -- "예" --> OthT["원인 질환 치료"]
-    Oth -- "아니요" --> Pos["자기 목소리 또는 호흡음 울림 등 개방성 ETD 의심 소견?"]
-    Pos -- "예" --> PETs["개방성 ETD 평가: 호흡 동기화 고막 운동 등"]
-    PETs --> Confirm["개방성 ETD 소견 확인?"]
-    Confirm -- "예" --> P1["원인 교정·수분 섭취·sniffing 자제·울혈 제거제 회피"]
-    Confirm -- "아니요" --> Rev["감별 재검토·증상 시 재검사;<br/>지속되거나 일상생활에 지장이 크면<br/>이비인후과 의뢰(원인 확인)"]
-    Pos -- "아니요" --> Bar["기압 변화 때만 증상?"]
-    Bar -- "예" --> B1["기압 유발형 ETD: 압력 평형 교육·반복 시 의뢰"]
-    Bar -- "아니요" --> Obj["고막 후퇴·중이 음압 또는 삼출 소견?"]
-    Obj -- "예" --> S1["폐쇄성 ETD 평가·원인 치료·가능한 경우 자가 통기"]
-    Obj -- "아니요" --> Rev
-    S1 --> R1["3개월 이상 지속 또는 불편·청력 저하 지속?"]
-    R1 -- "예" --> ENT["이비인후과 의뢰·환기관 또는 BET 평가"]
-    R1 -- "아니요" --> FU["경과 관찰·재평가"]
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef decision fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef caution fill:#fdebd0,stroke:#e67e22
-    classDef lab fill:#e8f8e8,stroke:#4caf50
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    class Start start
-    class RF,Early,Oth,Pos,Confirm,Bar,Obj,R1 decision
-    class Urgent emergency
-    class Refer,ENT caution
-    class Exam,PETs lab
-    class OthT,P1,Rev,B1,S1,FU care
-```
-
-<p align="center"><strong>진단 및 치료 알고리듬</strong></p>
-
-<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Clin Otolaryngol 2015; Otolaryngol Head Neck Surg 2019;</mark></em><br><em><mark style="color:$info;">CMAJ 2025; J Laryngol Otol 2024)</mark></em></p>
-
-***
-
 ## ■ **폐쇄성 귀인두관기능부전 (Obstructive/Dilatory ETD)**
 
 ## <mark style="color:green;">원인</mark>
 
-<mark style="color:cyan;">**확립된/직접적 원인**</mark>
+**확립된/직접적 원인**
 
 * 염증 : 상기도 감염(아데노이드·비인두·부비동염), 알레르기비염, 담배 연기 등 자극, 임신 후기(호르몬성 점막 부종), primary ciliary dyskinesia, <mark style="background-color:red;">육아종성 질환(GPA 등)</mark>, 만성 호산구성 염증 질환
 * 해부학적·기계적 : 아데노이드 비대, 비인두 종괴, cleft palate(구개범장근 부착 이상), 비위관·경비 삽관
@@ -140,7 +118,7 @@ flowchart TD
 * 압력 조절 문제 : 잠수·항공 여행·급격한 고도 변화
 * 신경근육 이상 : myasthenia gravis
 
-<mark style="color:cyan;">**연관/위험인자**</mark> (역학적으로 ETD와 연관성이 보고되나, 단독으로 직접적 원인기전이 확립되지 않음)
+**연관/위험인자** (역학적으로 ETD와 연관성이 보고되나, 단독으로 직접적 원인기전이 확립되지 않음)
 
 * 후두인두역류, 위식도역류
 * 비중격 만곡
@@ -151,11 +129,11 @@ flowchart TD
 
 * 귀 충만감·압박감, 귀 통증, 청력 감소, 이명
 * "귀가 막힘", 삼킴·하품 시 "펑/딱" 소리 발생
-* 자기 목소리가 웅웅 울려 들릴 수 있음(전음성 난청으로 외부 소리는 작아지고, 골전도로 전달되는 자기 목소리는 상대적으로 크게 들림 - 폐쇄 효과)
-  * autophony는 개방성 ETD뿐 아니라 폐쇄성에서도 나타날 수 있음
+* 자기 목소리가 웅웅 울려 들릴 수 있음
+  * autophony는 폐쇄성 ETD에서도 나타날 수 있음(외부 소리는 공기 전달 차단으로 작아지고, 자기 목소리는 골전도로 전달되어 상대적으로 크게 들림)
 * 중증에서 어지럼, 불균형 동반 가능
 
-## <mark style="color:green;">합병증</mark>
+#### <mark style="color:$primary;">합병증</mark>
 
 * 개방 부전 지속 → 중이 내 음압 발생 → 장액성 삼출액 → 삼출성 중이염
 * 만성 음압 → 고막 후퇴·retraction pocket 형성 → 진주종(cholesteatoma)
@@ -166,7 +144,7 @@ flowchart TD
 
 * pneumatic otoscopy : 고막 후퇴, 삼출액, 고막 움직임 감소
 * Valsalva maneuver : 코와 입을 막고 부드럽게 내쉬어 중이 압력 평형을 시도하는 방법
-  * 이때 이경으로 고막이 바깥쪽으로 부풀어 오르는 것이 보이거나 환자가 귀가 "뻥" 뚫리는 느낌을 받으면 중이 통기가 된 것으로, 이관이 열릴 수 있음을 시사함; 통기가 되지 않으면 폐쇄를 시사하지만 Valsalva maneuver 동작이 서툴러서일 수도 있음
+  * 이때 이경으로 고막이 바깥쪽으로 부풀어 오르는 것이 보이거나, 환자가 귀가 "뻥" 뚫리는 느낌을 받으면 중이 통기가 된 것으로, 이관이 열릴 수 있음을 시사함; 통기가 되지 않으면 폐쇄를 시사하지만 Valsalva maneuver 동작이 서툴러서일 수도 있음
   * 민감도·특이도가 충분하지 않아 통기 여부만으로 ETD를 확진하거나 배제하지 않음
 * Toynbee maneuver : 코를 막은 채 침을 삼켜 중이·비인두 압력 변화를 유발하는 방법
   * 고막 내측 움직임 관찰에 보조적으로 사용하나 단독으로 ETD를 확진하기에는 충분하지 않음
@@ -175,10 +153,11 @@ flowchart TD
 * Rinne test : 유양돌기에서 귀 앞보다 크게/오래 들림(BC＞AC, <mark style="background-color:red;">Rinne 음성</mark>; 전음성 난청 패턴)
   * tuning fork를 유양돌기에 대어 골전도(BC)로 소리를 듣게 하고, 소리가 더 이상 들리지 않게 되면 tuning fork를 즉시 귀 앞쪽으로 옮기고(AC) 환자가 소리를 다시 듣는지 확인
   * 기도-골도 차이(air-bone gap)가 대략 20\~25 dB 이상일 때 BC＞AC가 되므로 경미한 전음성 난청에서는 정상일 수 있음
-* tympanometry : type B(외이도 용적 정상 - 삼출액; 용적 증가 - 고막 천공·환기관 개통) 또는 type C(중이 음압, 대개 -100 daPa 이하)
+* tympanometry : type B(외이도 용적 정상 시 삼출액, 증가 시 고막 천공·환기관 개통, 감소 시 귀지 전색 등 시사) 또는 type C(중이 음압, 대개 -100 daPa 이하)
   * 특이도는 높으나 민감도가 낮아 정상 소견이 간헐적 ETD를 배제하지 않음 <mark style="color:$info;">\[PLoS One 2018]</mark>
-* 이관기능 정밀검사(의뢰 시) : tubomanometry(TMM), sonotubometry, 9-step inflation-deflation test, pressure chamber test, Eustachian Tube Score(ETS)
-* 영상 검사 : ETD 자체의 routine 진단에는 필요하지 않음; 지속적 편측 삼출성 중이염, 비인두 병변 의심, 진주종·측두골 병변 의심 등 다른 병리가 시사되는 경우에 한해 비인두 내시경 및 CT·MRI를 선택적으로 시행
+* 이관기능 정밀검사(의뢰검사) : tubomanometry(TMM), sonotubometry, 9-step inflation-deflation test, pressure chamber test, Eustachian Tube Score(ETS)
+* 영상 검사 : ETD 자체의 routine 진단에는 필요하지 않음
+  * 지속적 편측 삼출성 중이염, 비인두 병변 의심, 진주종·측두골 병변 의심 등 다른 병리가 시사되는 경우에 한해 비인두 내시경 및 CT·MRI를 선택적으로 시행
 * 원인 질환 감별을 위한 비인두 내시경, 알레르기 검사 등 고려
 
 {% hint style="info" %}
@@ -195,7 +174,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">증상에 따른 감별</mark>
 
-<table data-search="false"><thead><tr><th>핵심 증상·상황</th><th>가장 의심되는 질환</th><th>감별 포인트</th></tr></thead><tbody><tr><td><strong>감기 후 귀 막힘, 하품 시 잠깐 뚫림</strong></td><td>폐쇄성 ETD</td><td>tympanometry type B/C, 고막 후퇴</td></tr><tr><td><strong>먹먹함 + 이경에서 귀지 또는 외이도 부종</strong></td><td>귀지 전색, 외이도염</td><td>이경으로 바로 확인; 귀 먹먹함의 흔한 원인</td></tr><tr><td><strong>내 목소리·숨소리가 울려 들림 (autophony), 누우면 호전</strong></td><td>개방성 ETD (PET)</td><td>호흡 동기화 고막 움직임; long time-base tympanometry의 호흡 동기화 변화; sniffing 시 고막 내측 함몰 관찰</td></tr><tr><td><strong>자신의 안구 움직이는 소리·발소리가 머리에서 울림; 큰 소리에 어지럼 유발</strong></td><td>상반고리관 결손 증후군 (SCDS)</td><td>저주파 전음성 난청 유사; 등골근 반사 보존은 이경화증 등 중이 전음성 병변과의 감별에 도움(단독 확진 소견은 아님); VEMP·고해상도 측두골 CT로 확진</td></tr><tr><td><strong>서서히 진행하는 전음성 난청, 고막 정상</strong></td><td>이경화증</td><td>tympanometry type A(또는 As), 등골근 반사 소실</td></tr><tr><td><strong>갑작스러운 편측 청력 저하 ("막힌 느낌"으로 표현하는 경우 흔함)</strong></td><td>돌발성 감각신경성 난청 (SSNHL)</td><td>Weber 건측 편위, Rinne 양성(AC＞BC); 즉시 ENT 의뢰</td></tr><tr><td><strong>편측 먹먹함 + 서서히 진행하는 감각신경성 난청·이명</strong></td><td>청신경초종</td><td>비대칭 감각신경성 난청 시 MRI</td></tr><tr><td><strong>회전성 어지럼 + 이명 + 변동성 난청, 반복</strong></td><td>메니에르병</td><td>episodic vertigo, 저주파 난청 패턴</td></tr><tr><td><strong>턱 통증, 입 벌릴 때 클릭음, 귀 검사 정상</strong></td><td>TMJ dysfunction</td><td>저작근·TMJ 압통, 정상 이경 소견</td></tr><tr><td><strong>비행기·잠수 후 심한 귀 통증·충만감</strong></td><td>기압 유발형 ETD / 압력손상</td><td>고막 충혈·삼출, 평소에는 정상</td></tr><tr><td><strong>리듬성 클릭성 이명</strong></td><td>구개 진전(palatal tremor/myoclonus), 중이 근간대경련</td><td>구개·고막의 리듬성 움직임 확인; PET의 호흡 동기화 움직임 및 혈관성 박동성 이명과 감별</td></tr><tr><td><strong>박동성 이명 ("심장 소리가 들림")</strong></td><td>혈관성 원인 (부신경절종(glomus), 경막 동정맥루(dAVF), 특발성 두개내압 상승, S상 정맥동 게실·결손 등)</td><td>pulsatile tinnitus = red flag; 혈관성·두개저 병변을 포함한 원인 평가 필요 - 이비인후과/신경영상의학적 판단에 따라 CTA/MRA/CTV/MRV, 측두골 CT 등 적절한 영상검사 선택</td></tr><tr><td><strong>성인 지속 편측 충만감 + OME (URI 무관)</strong></td><td>비인두 종양 (NPC 포함)</td><td>비인두 내시경, 영상 검사 필요</td></tr><tr><td><strong>귀는 정상인데 어지럼 + 불안 + 과호흡</strong></td><td>불안 장애 / 신체화 증폭</td><td>정상 이경·청력 검사, 공황 증상 동반</td></tr><tr><td><strong>저음 이명 + 충만감 + 경미한 어지럼 (초기)</strong></td><td>초기 메니에르 / 달팽이 수종</td><td>연속 청력 검사로 추적</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th>핵심 증상·상황</th><th>가장 의심되는 질환</th><th>감별 포인트</th></tr></thead><tbody><tr><td>감기 후 귀 막힘, 하품 시 잠깐 뚫림</td><td><strong>폐쇄성 ETD</strong></td><td>tympanometry type B/C, 고막 후퇴</td></tr><tr><td>먹먹함 + 이경에서 귀지 또는 외이도 부종</td><td><strong>귀지 전색, 외이도염</strong></td><td>이경으로 바로 확인; 귀 먹먹함의 흔한 원인</td></tr><tr><td>내 목소리·숨소리가 울려 들림 (autophony), 누우면 호전</td><td><strong>개방성 ETD (PET)</strong></td><td>호흡 동기화 고막 움직임; long time-base tympanometry의 호흡 동기화 변화; sniffing 시 고막 내측 함몰 관찰</td></tr><tr><td>자신의 안구 움직이는 소리·발소리가 머리에서 울림; 큰 소리에 어지럼 유발</td><td><strong>상반고리관 결손 증후군 (SCDS)</strong></td><td>저주파 전음성 난청 유사; 등골근 반사 보존은 이경화증 등 중이 전음성 병변과의 감별에 도움(단독 확진 소견은 아님); VEMP·고해상도 측두골 CT로 확진</td></tr><tr><td>서서히 진행하는 전음성 난청, 고막 정상</td><td><strong>이경화증</strong></td><td>tympanometry type A(또는 As), 등골근 반사 소실</td></tr><tr><td>갑작스러운 편측 청력 저하 ("막힌 느낌"으로 표현하는 경우 흔함)</td><td><strong>돌발성 감각신경성 난청 (SSNHL)</strong></td><td>Weber 건측 편위, Rinne 양성(AC＞BC); 즉시 ENT 의뢰</td></tr><tr><td>편측 먹먹함 + 서서히 진행하는 감각신경성 난청·이명</td><td><strong>청신경초종</strong></td><td>비대칭 감각신경성 난청 시 MRI</td></tr><tr><td>회전성 어지럼 + 이명 + 변동성 난청, 반복</td><td><strong>메니에르병</strong></td><td>episodic vertigo, 저주파 난청 패턴</td></tr><tr><td>턱 통증, 입 벌릴 때 클릭음, 귀 검사 정상</td><td><strong>TMJ dysfunction</strong></td><td>저작근·TMJ 압통, 정상 이경 소견</td></tr><tr><td>비행기·잠수 후 심한 귀 통증·충만감</td><td><strong>기압 유발형 ETD / 압력손상</strong></td><td>고막 충혈·삼출, 평소에는 정상</td></tr><tr><td>리듬성 클릭성 이명</td><td><strong>구개 진전(palatal tremor/myoclonus), 중이 근간대경련</strong></td><td>구개·고막의 리듬성 움직임 확인; PET의 호흡 동기화 움직임 및 혈관성 박동성 이명과 감별</td></tr><tr><td>박동성 이명 ("심장 소리가 들림")</td><td><strong>혈관성 원인</strong> (부신경절종(glomus), 경막 동정맥루(dAVF), 특발성 두개내압 상승, S상 정맥동 게실·결손 등)</td><td>pulsatile tinnitus = red flag; 혈관성·두개저 병변을 포함한 원인 평가 필요 - 이비인후과/신경영상의학적 판단에 따라 CTA/MRA/CTV/MRV, 측두골 CT 등 적절한 영상검사 선택</td></tr><tr><td>성인 지속 편측 충만감 + OME (URI 무관)</td><td><strong>비인두 종양 (NPC 포함)</strong></td><td>비인두 내시경, 영상 검사 필요</td></tr><tr><td>귀는 정상인데 어지럼 + 불안 + 과호흡</td><td><strong>불안 장애 / 신체화 증폭</strong></td><td>정상 이경·청력 검사, 공황 증상 동반</td></tr><tr><td>저음 이명 + 충만감 + 경미한 어지럼 (초기)</td><td><strong>초기 메니에르 / 달팽이 수종</strong></td><td>연속 청력 검사로 추적</td></tr></tbody></table>
 
 {% hint style="warning" %}
 **ETD와 혼동하기 쉬운 질환**
@@ -216,15 +195,14 @@ flowchart TD
 * 박동성 이명("심장 뛰는 소리")이 들리나요? → **혈관성 원인** (vascular evaluation 필요)
 {% endhint %}
 
-***
-
-## <mark style="color:$warning;">Management</mark>
+## <mark style="color:green;">Management</mark>
 
 ### <mark style="color:orange;">치료 방침</mark>
 
 * 원인 치료 우선 : 확인된 치료 가능한 동반 질환(알레르기비염·부비동염 등) 치료
   * 역류질환은 해당 적응증에 따라 평가·치료
-* 급성·일과성 ETD는 대부분 자연 호전되거나 보존적 치료로 호전되나, 만성 증상은 지속될 수 있음; 수술은 보존 치료 실패 후 고려
+* 급성·일과성 ETD는 대부분 자연 호전되거나 보존적 치료로 호전되나, 만성 증상은 지속될 수 있음
+* 수술은 보존 치료 실패 후 고려
 
 #### <mark style="color:$primary;">치료 Step</mark>
 
@@ -236,10 +214,10 @@ flowchart TD
 **Step 2.** 대상 - 알레르기비염·비부비동염 동반
 
 * 치료 : 동반 질환 치료로서 비강 스테로이드 ± 2세대 항히스타민제(재채기·가려움·콧물 등 증상에 따라 추가)
-  * 비강 스테로이드는 tympanometry 정상화를 대조군보다 유의하게 개선하지 못했고(4개 연구, 512귀; OR 1.21, 95% CI 0.65–2.24; 성인·소아 연구 포함) <mark style="color:$info;">\[J Laryngol Otol 2024]</mark>, 만성 폐쇄성 ETD의 증상 반응률도 11\~18%에 그침 <mark style="color:$info;">\[Laryngoscope 2022]</mark>
   * <mark style="background-color:red;">4\~6주에 귀 증상을 재평가</mark>
     * <mark style="background-color:red;">호전이 없으면 폐쇄성 ETD 치료 목적으로는 연장하지 않음</mark>
     * <mark style="background-color:red;">비염 자체의 치료가 필요하면 해당 적응증에 따라 지속</mark>
+  * 비강 스테로이드는 tympanometry 정상화를 대조군보다 유의하게 개선하지 못했고(4개 연구, 512귀; OR 1.21, 95% CI 0.65–2.24; 성인·소아 연구 포함) <mark style="color:$info;">\[J Laryngol Otol 2024]</mark>, 만성 폐쇄성 ETD의 증상 반응률도 11\~18%에 그침 <mark style="color:$info;">\[Laryngoscope 2022]</mark>
 
 **Step 3.** 대상 - 보존 치료 및 필요한 동반 질환 치료에도 불편·청력 저하가 지속되거나, 증상 또는 삼출성 중이염이 3개월 이상 지속
 
@@ -264,15 +242,15 @@ flowchart TD
 #### <mark style="color:$primary;">국소 비강 약제</mark>
 
 * 코 울혈 제거제 비강 분무 : 비충혈 완화에 단기 사용 가능하나 항공 중이 압력손상 예방 효과는 불확실
-  * <mark style="background-color:red;">허가 용법(최대 7일)보다 보수적으로, 보통 3일·길어도 5일 이내에 필요한 최소 횟수만 사용</mark>(비급여); 반동성 충혈 위험으로 장기 사용 금지
-  * xylometazoline 0.1% : 만 12세 이상 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오트리빈멘톨</mark>](https://health.kr/drug/A11ALLLLL0153)<mark style="color:blue;">]</mark>
+  * 반동성 충혈 위험으로 장기 사용 금지 - <mark style="background-color:red;">허가 용법은 최대 7일이지만, 보통 3일, 길어도 5일 이내에 필요한 최소 횟수만 사용</mark>(비급여)
+  * xylometazoline 0.1% : 만 12세 이상, 8시간 이상 간격으로 1일 3회 이내 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오트리빈멘톨</mark>](https://health.kr/drug/A11ALLLLL0153)<mark style="color:blue;">]</mark>
     * 금기 : 폐쇄각 녹내장, 건성·위축성 비염, <mark style="background-color:red;">크롬친화세포종</mark>, 전립선 비대증, MAO 억제제 복용 중 또는 중단 후 2주 이내, 뇌경질막 노출 수술·경접형동 뇌하수체절제술 후
     * 삼환계·사환계 항우울제 병용 시 주의
-  * oxymetazoline : 만 6세 이상 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레스피비엔</mark>](https://health.kr/drug/A11ALLLLL0015)<mark style="color:blue;">]</mark>
+  * oxymetazoline : 만 6세 이상, 12시간마다 1일 1\~2회  <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레스피비엔</mark>](https://health.kr/drug/A11ALLLLL0015)<mark style="color:blue;">]</mark>
     * 금기 : 녹내장(특히 폐쇄각), 건조성 비염, 전립선 비대로 인한 배뇨곤란, 경접형동 뇌하수체절제술 후, 급성 관상동맥 질환·심장 천식
     * 병용 금기 : MAO 억제제, 삼환계 항우울제, maprotiline, 혈압 상승제
-  * phenylephrine 0.5% : 만 7세 이상 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">시네프린나잘</mark>](https://www.health.kr/drug/2011040500003)<mark style="color:blue;">]</mark>
-  * naphazoline/chlorpheniramine/글리시리진산이칼륨 복합 : 허가 용법은 7세 이상이나 DUR에서는 12세 미만 연령금기로 표시됨 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">나리스타에스</mark>](https://www.health.kr/drug/A11A0840A0173)<mark style="color:blue;">]</mark>
+  * phenylephrine 0.5% : 만 7세 이상, 3시간 이상 간격으로 1일 6회 이내 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">시네프린나잘</mark>](https://www.health.kr/drug/2011040500003)<mark style="color:blue;">]</mark>
+  * naphazoline/chlorpheniramine/글리시리진산이칼륨 복합 : 3시간 이상 간격으로 1일 6회 이내; 허가 용법은 7세 이상이나 DUR에서는 12세 미만 연령금기로 표시됨 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">나리스타에스</mark>](https://www.health.kr/drug/A11A0840A0173)<mark style="color:blue;">]</mark>
 * 비강 스테로이드 : 알레르기비염 동반 시 1차 선택; 폐쇄성 ETD 자체에 대한 직접 효과는 근거 불충분
   * 동반 비염·비부비동염의 치료 목적으로 사용 (☞ [알레르기비염](051_-allergic-rhinitis.md#management))
 
@@ -294,15 +272,13 @@ flowchart TD
 ### <mark style="color:orange;">수술</mark>
 
 * Tympanostomy tube : 중이 환기관 삽입; 삼출성 중이염·재발성 급성 중이염 시
-* Balloon Eustachian Tuboplasty (BET) : 이관 연골부를 풍선 카테터로 확장; 만성 폐쇄성 ETD에서 선택적으로 고려하는 치료(기관별 시행 현황 차이가 있으며 모든 환자에 대한 표준 치료로 확립된 것은 아님)
-  * BET 적응증 <mark style="color:$info;">\[Otolaryngol Head Neck Surg 2019]</mark> : 18세 이상 성인에서 ① 폐쇄성 ETD 증상 ≥3개월 지속, ② 삶의 질에 영향, ③ 확인된 치료 가능한 동반 질환(비염·부비동염 등)을 적절히 치료했음에도 증상 지속, ④ 고막 후퇴·중이 음압(type C) 또는 삼출 소견(type B) 등 객관적 소견을 종합
-  * 기압 유발형 ETD는 평상시 이경·tympanometry가 정상일 수 있음. 반복되는 기압 변화 관련 증상이 보존적 관리에도 지속되면, 병력과 감별 평가를 바탕으로 전문 평가에서 BET 여부를 개별 판단 <mark style="color:$info;">\[Otolaryngol Head Neck Surg 2019]</mark>
-  * ETDQ-7은 증상 부담을 평가하는 보조 척도이며, 원 개발연구의 절단점 ≥14.5점(실제 정수 합계 15점 이상)을 단독으로 BET 적응증을 결정하는 필수조건으로 사용하지 않음 (객관적 검사와의 일치도 낮음 - 민감도 54%, 특이도 78% <mark style="color:$info;">\[Otolaryngol Head Neck Surg 2018]</mark>)
-  * BET 금기 : 개방성 ETD(확장 시 증상 악화), 내경동맥관 결손(깊이 표지 없는 기구 사용 시)
-  * 2025년 Cochrane 검토에서는 비수술 치료 대비 3개월 이내 증상 개선 가능성이 있었으나 근거 확실성은 낮았고, 3개월 이후 효과와 드문 중대한 이상반응은 불확실함 <mark style="color:$info;">\[Cochrane 2025]</mark>
-  * BET 한계 : 이관 연골부 자체의 dilatory dysfunction을 대상으로 하는 시술로, 아데노이드 비대·비인두 종양·점막하 종괴 등 기계적 원인에 대한 평가와 치료가 우선임
-  * 기계적 폐쇄가 의심되면 이비인후과에 의뢰하며, BET 시행 전 전문 평가에서 해당 원인을 확인·배제함
-* 기타 Eustachian tuboplasty : 레이저·미세수술 등은 근거가 제한적인 전문 시술로, 일반적인 1차 치료로 제시하지 않음
+* Balloon Eustachian Tuboplasty (BET) : 이관 연골부를 풍선 카테터로 확장; 만성 폐쇄성 ETD에서 선택적으로 고려(모든 환자에 대한 표준 치료로 확립되지는 않음)
+  * 대상 <mark style="color:$info;">\[Otolaryngol Head Neck Surg 2019]</mark> : 18세 이상에서 폐쇄성 ETD 증상이 3개월 이상 지속되어 삶의 질에 영향을 주고, 동반 질환(비염·부비동염 등)을 치료해도 증상이 지속되며, 고막 후퇴·tympanometry type B/C 등 객관적 소견이 있는 경우
+    * ETDQ-7 점수만으로 대상을 정하지 않으며, 기압 유발형 ETD는 전문 평가에서 개별 판단
+  * 금기 : 개방성 ETD(확장 시 증상 악화), 내경동맥관 결손
+  * 아데노이드 비대·비인두 종양·점막하 종괴 등 기계적 폐쇄는 BET 대상이 아니므로 먼저 확인·배제
+  * 효과 : 비수술 치료보다 3개월 이내 증상을 개선할 가능성이 있으나 근거 확실성이 낮고, 장기 효과와 드문 중대한 이상반응은 불확실 <mark style="color:$info;">\[Cochrane 2025]</mark>
+* 기타 Eustachian tuboplasty(레이저·미세수술 등) : 근거가 제한적인 전문 시술
 
 ***
 
@@ -328,7 +304,9 @@ flowchart TD
 
 * otoscopy : <mark style="background-color:red;">건측 콧구멍을 막고 환측 콧구멍으로 깊게 호흡하게 하면서 고막이 호흡에 따라 안팎으로 움직이는지 관찰</mark>
 * supine position 검사 : 누운 자세에서 증상 및 고막 움직임 일시적 소실 → 개방성 ETD 진단 지지
-* tympanometry : 일반 압력 스윕 검사는 정상(type A)일 수 있음; long time-base 측정에서 호흡에 동기화된 immittance 변화를 확인하며, 앉은 자세에서 시행. 간헐적 PET는 무증상 시 검사에서 이상이 없을 수 있음
+* tympanometry : long time-base 측정에서 호흡에 동기화된 immittance 변화를 확인하며, 앉은 자세에서 시행
+  * 일반 압력 스윕 검사는 정상(type A)일 수 있음
+  * 간헐적 PET는 무증상 시 검사에서 이상이 없을 수 있음&#x20;
 * Sniffing test : 코를 세게 들이마시게 하면 증상이 일시적으로 호전 → 개방성 ETD를 시사하는 보조적 단서(음압으로 이관이 강제 폐쇄되는 기전); 이후 고막의 일시적 내측 함몰(retraction) 관찰되기도 함
   * 단독으로는 확진할 수 없으며 증상·호흡 동기화 고막 운동 등과 종합하여 판단
 
@@ -342,9 +320,7 @@ PET 환자는 autophony를 일시적으로 줄이려고 반복적으로 코를 �
 
 <table data-search="false"><thead><tr><th width="145">특징</th><th>폐쇄성 ETD</th><th>개방성 ETD</th></tr></thead><tbody><tr><td><strong>주증상</strong></td><td>귀 막힘·충만감·통증</td><td>autophony (내 목소리가 울림)</td></tr><tr><td><strong>증상 완화 양상</strong></td><td>하품·삼킴 시 일시 호전</td><td>누우면 호전, 앉거나 서면 악화</td></tr><tr><td><strong>고막 소견</strong></td><td>후퇴, 삼출액, 움직임 감소</td><td>호흡 동기화 움직임</td></tr><tr><td><strong>tympanometry</strong></td><td>type B 또는 C</td><td>일반 검사 type A일 수 있음; long time-base에서 호흡 동기화 immittance 변화</td></tr><tr><td><strong>유발 인자</strong></td><td>감기, 알레르기, 비행</td><td>급격한 체중 감소, 임신<mark style="background-color:red;">, 코 울혈 제거제 과다 사용</mark></td></tr><tr><td><strong>청감 양상</strong></td><td>외부 소리가 작고 멀게 들림; 자기 목소리가 웅웅 울릴 수 있음(폐쇄 효과)</td><td>자기 목소리와 호흡음이 머리 안에서 크게 울림; 누우면 완화될 수 있음</td></tr><tr><td><strong>코 울혈 제거제</strong></td><td>비충혈 동반 시 단기 사용 고려</td><td><mark style="background-color:red;">회피 (악화 가능)</mark></td></tr></tbody></table>
 
-***
-
-## <mark style="color:$warning;">Management</mark>
+## <mark style="color:green;">Management</mark>
 
 ### <mark style="color:orange;">치료 방침</mark>
 
@@ -391,6 +367,7 @@ PET 환자는 autophony를 일시적으로 줄이려고 반복적으로 코를 �
 > 오트리빈멘톨0.1%분무제 10 ㎖/병  각 비공에 1회 1번 분무 prn
 >   최소 8시간 간격, 1일 최대 3회  ×3d  (비급여)
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">오트리빈멘톨 0.1%</mark>](https://health.kr/drug/A11ALLLLL0153)
 >
 > _✽비내 감염 등 금기가 없고 시행 가능한 경우 부드러운 Valsalva autoinflation 병행 고려. 코 울혈 제거제는 길어도 5일 이내로 사용 (반동성 충혈). 알레르기비염 동반 시 비강 스테로이드 추가_
@@ -402,15 +379,17 @@ PET 환자는 autophony를 일시적으로 줄이려고 반복적으로 코를 �
 >   각 비공에 2번씩 qd (총 200 ㎍/일)  ×4~6주
 > 클라리틴 10 ㎎/T  1T  qd  ×4~6주  (재채기·가려움·콧물 동반 시)
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">나조넥스나잘스프레이 50 ㎍/분무</mark>](https://health.kr/drug/A11AGGGGA3046) · [<mark style="color:blue;">클라리틴 10 ㎎</mark>](https://health.kr/drug/2009091800015)
 >
 > _✽알레르기비염 치료가 목적. 4\~6주에 귀 증상을 재평가하고, 호전이 없으면 ETD 목적의 연장은 하지 않음. 비염 자체의 치료가 필요하면 해당 적응증에 따라 지속. 3개월 이상 지속 시 의뢰_
 
-> **처방례 3. 비행 전 비충혈 완화 - <mark style="background-color:red;">성인</mark>**
+> **처방례 3. 비행 전 비충혈 완화 -&#x20;**<mark style="background-color:red;">**성인**</mark>
 >
 > ```
 > 슈다페드 60 ㎎/T  1T  이륙 30분~1시간 전  (비충혈 완화가 필요한 성인)
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">슈다페드 60 ㎎</mark>](https://health.kr/drug/A11A0500A0112)
 >
 > _✽착륙 하강 중 삼킴·하품·부드러운 압력 평형이 기본. 장시간 비행에서는 착륙 하강 시 비충혈 완화가 필요할 수 있으므로 하강 30분<mark style="background-color:red;">\~</mark>1시간 전 투여를 고려. 이륙 전에 이미 복용했다면 추가 복용까지 최소 4시간 간격을 두고, 1일 최대 4회·240 ㎎을 넘지 않음_
@@ -493,9 +472,8 @@ PET 환자는 autophony를 일시적으로 줄이려고 반복적으로 코를 �
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - <mark style="background-color:red;">제품별</mark> 적응증·용법·금기 및 허가 상태 확인
-* [건강보험심사평가원. 이관 풍선 확장술 - 자-566-1, 의료행위전문평가위원회 회의결과 및 최종고시 안내. 2020.](https://www.hira.or.kr/bbsDummy.do?brdBltNo=46107&brdScnBltNo=4&pgmid=HIRAA030051000009) - <mark style="background-color:red;">행위 정의·등재 근거</mark>; 현행 선별급여 기준은 시술 시 별도 확인
-* <mark style="background-color:red;">통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)</mark>
-
+* [건강보험심사평가원. 이관 풍선 확장술 - 자-566-1, 의료행위전문평가위원회 회의결과 및 최종고시 안내. 2020.](https://www.hira.or.kr/bbsDummy.do?brdBltNo=46107\&brdScnBltNo=4\&pgmid=HIRAA030051000009) - <mark style="background-color:red;">행위 정의·등재 근거</mark>; 현행 선별급여 기준은 시술 시 별도 확인
+* <mark style="background-color:red;">통계청.</mark> [<mark style="background-color:red;">한국표준질병·사인분류(KCD-9)</mark>](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
@@ -554,7 +532,7 @@ PET 환자는 autophony를 일시적으로 줄이려고 반복적으로 코를 �
 
 * 알레르기비염이 있다면 꾸준히 치료하십시오 - 비강 염증은 귀인두관 입구를 막는 흔한 원인 중 하나입니다.
 * 금연하십시오. 담배 연기는 이관 점막을 직접 자극합니다.
-* 급격한 체중 감소를 피하십시오<mark style="background-color:red;"> - 귀인두관이 계속 열려 있는 개방성의 원인이 될 수 있습니다</mark>.
+* 급격한 체중 감소를 피하십시오 <mark style="background-color:red;">- 귀인두관이 계속 열려 있는 개방성의 원인이 될 수 있습니다</mark>.
 * 가슴쓰림·위산 역류가 있으면 주치의와 상의하십시오. 목 이물감만으로 위산 억제제를 임의로 복용하지 마십시오.
 * **건조한 환경에서는 충분한 수분 섭취와 비강 생리식염수 사용을 고려해 보십시오.** 건조한 실내가 이관 증상을 직접 개선·악화시킨다는 근거는 아직 제한적이지만, 코 점막 건강 전반에는 도움이 될 수 있습니다. 겨울철 난방 중에는 가습기 사용도 고려해 보십시오.
 
