@@ -47,23 +47,52 @@
 ***
 
 ```mermaid
-graph TD
-  Mermaid --> Diagram
+flowchart TD
+    Start["귀 먹먹함·충만감"] --> RF["Red Flags의 즉각 조치 <br/>항목에 해당?"]
+    RF -- "예" --> Urgent["즉시 평가·이비인후과 <br/>또는 응급 의뢰"]
+    RF -- "아니요" --> Early["Red Flags의 당일~수일 내 <br/>평가 항목에 해당?"]
+    Early -- "아니요" --> Exam["이경·청력검사·<br/>tympanometry"]
+    Early -- "예" --> Refer["해당 시한 내 <br/>원인 평가·의뢰"]
+    Exam --> Oth["귀지·외이도염·급성 중이염 <br/>등 다른 원인?"]
+    Oth -- "예" --> OthT["원인 질환 치료"]
+    Oth -- "아니요" --> Pos["자기 목소리나 호흡음 울림 <br/>등 개방성 ETD 의심 소견?"]
+    Pos -- "예" --> PETs["<u>개방성 ETD</u> 평가: <br/>호흡 동기화 고막 운동 등"]
+    PETs --> Confirm["개방성 ETD 소견 <br/>확인?"]
+    Confirm -- "예" --> P1["원인 교정·수분 섭취·<br/>sniffing 자제·<br/>울혈 제거제 회피"]
+    Confirm -- "아니요" --> Rev["감별 재검토·증상 시 재검사;<br/>지속되거나 일상생활에 <br/>지장이 크면<br/>이비인후과 의뢰(원인 확인)"]
+    Pos -- "아니요" --> Bar["기압 변화 때만 증상?"]
+    Bar -- "예" --> B1["<u>기압 유발형 ETD</u>: <br/>압력 평형 교육·반복 시 의뢰"]
+    Bar -- "아니요" --> Obj["고막 후퇴·중이 음압 <br/>또는 삼출 소견?"]
+    Obj -- "예" --> S1["<u>폐쇄성 ETD</u> 평가·원인 치료·<br/>가능한 경우 자가 통기"]
+    Obj -- "아니요" --> Rev
+    S1 --> R1["3개월 이상 지속 또는 <br/>불편·청력 저하 지속?"]
+    R1 -- "예" --> ENT["이비인후과 의뢰·<br/>환기관 또는 BET 평가"]
+    R1 -- "아니요" --> FU["경과 관찰·재평가"]
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef lab fill:#e8f8e8,stroke:#4caf50
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    class Start start
+    class RF,Early,Oth,Pos,Confirm,Bar,Obj,R1 decision
+    class Urgent emergency
+    class Refer,ENT caution
+    class Exam lab
+    class OthT,P1 care
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    class FU,Rev plain
+    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+    class B1,S1,PETs diagnosis
 ```
 
 <p align="center"><strong>진단 및 치료 알고리듬</strong></p>
 
 <p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Clin Otolaryngol 2015; Otolaryngol Head Neck Surg 2019;</mark></em><br><em><mark style="color:$info;">CMAJ 2025; J Laryngol Otol 2024)</mark></em></p>
 
-## <mark style="color:green;">폐쇄성 귀인두관기능부전 (Obstructive/Dilatory ETD)</mark>
+***
 
-* ☞ 아래
-
-## <mark style="color:green;">개방성 귀인두관기능부전 (Patulous ETD, PET)</mark>
-
-* ☞ 아래
-
-## <mark style="color:green;">기압 유발형 ETD (Baro-challenge-induced ETD)</mark>
+## ■ 기압 유발형 ETD (Baro-challenge-induced ETD)
 
 * 평소에는 이관 기능이 정상이나, 비행·잠수·급격한 고도 변화 시에만 증상이 나타나는 ETD
 * 증상 : 이착륙·수중 입수 시 귀 통증·충만감·일시적 청력 저하; 회복 후 정상
@@ -84,7 +113,9 @@ graph TD
   * 잠수 : 환기관 유치 중에는 물이 중이로 들어가 현훈·감염 위험이 있어 잠수를 권장하지 않으므로, 이비인후과·잠수의학 평가 후 치료와 잠수 복귀 여부 결정
 * 잠수 후 내이 손상이 의심되면 추가 Valsalva와 강한 코풀기를 중단
 
-## <mark style="color:green;">임신 중 이관 증상</mark>
+***
+
+## ■ 임신 중 이관 증상
 
 * 임신 중에는 폐쇄성 ETD(임신 후기 점막 부종 등)와 개방성 ETD가 모두 발생할 수 있음
 * 임신 중 발생하는 이관 증상은 분만 후 대부분 자연 소실됨
@@ -304,9 +335,12 @@ graph TD
 
 * otoscopy : <mark style="background-color:red;">건측 콧구멍을 막고 환측 콧구멍으로 깊게 호흡하게 하면서 고막이 호흡에 따라 안팎으로 움직이는지 관찰</mark>
 * supine position 검사 : 누운 자세에서 증상 및 고막 움직임 일시적 소실 → 개방성 ETD 진단 지지
-* tympanometry : long time-base 측정에서 호흡에 동기화된 immittance 변화를 확인하며, 앉은 자세에서 시행
-  * 일반 압력 스윕 검사는 정상(type A)일 수 있음
-  * 간헐적 PET는 무증상 시 검사에서 이상이 없을 수 있음&#x20;
+* tympanometry : long time-base 측정에서 호흡에 동기화된 immittance 변화를 확인
+  * 방법 : 앉은 자세로, 외이도 압력을 고정한 채(0 daPa 또는 최고점 압력) immittance를 10\~20초 이상 연속 기록하며, 건측 콧구멍을 막고 환측 콧구멍으로 깊게 호흡하게 함
+    * 숨을 참게 하면 변동이 사라지는지 함께 확인
+  * 양성 : 호흡 주기와 일치하는 규칙적인 톱니 모양 변동
+  * 간헐적 PET는 무증상 시 검사에서 이상이 없을 수 있음 - 증상이 있을 때 검사하거나, 운동 등으로 증상을 유발한 뒤 재검사
+  * 일반 압력 스윕 검사는 정상(type A)일 수 있음 - 열린 이관을 통해 중이 압력이 대기압과 같아지기 때문
 * Sniffing test : 코를 세게 들이마시게 하면 증상이 일시적으로 호전 → 개방성 ETD를 시사하는 보조적 단서(음압으로 이관이 강제 폐쇄되는 기전); 이후 고막의 일시적 내측 함몰(retraction) 관찰되기도 함
   * 단독으로는 확진할 수 없으며 증상·호흡 동기화 고막 운동 등과 종합하여 판단
 
@@ -318,7 +352,7 @@ PET 환자는 autophony를 일시적으로 줄이려고 반복적으로 코를 �
 
 #### <mark style="color:$primary;">폐쇄성 ETD vs 개방성 ETD 감별</mark>
 
-<table data-search="false"><thead><tr><th width="145">특징</th><th>폐쇄성 ETD</th><th>개방성 ETD</th></tr></thead><tbody><tr><td><strong>주증상</strong></td><td>귀 막힘·충만감·통증</td><td>autophony (내 목소리가 울림)</td></tr><tr><td><strong>증상 완화 양상</strong></td><td>하품·삼킴 시 일시 호전</td><td>누우면 호전, 앉거나 서면 악화</td></tr><tr><td><strong>고막 소견</strong></td><td>후퇴, 삼출액, 움직임 감소</td><td>호흡 동기화 움직임</td></tr><tr><td><strong>tympanometry</strong></td><td>type B 또는 C</td><td>일반 검사 type A일 수 있음; long time-base에서 호흡 동기화 immittance 변화</td></tr><tr><td><strong>유발 인자</strong></td><td>감기, 알레르기, 비행</td><td>급격한 체중 감소, 임신<mark style="background-color:red;">, 코 울혈 제거제 과다 사용</mark></td></tr><tr><td><strong>청감 양상</strong></td><td>외부 소리가 작고 멀게 들림; 자기 목소리가 웅웅 울릴 수 있음(폐쇄 효과)</td><td>자기 목소리와 호흡음이 머리 안에서 크게 울림; 누우면 완화될 수 있음</td></tr><tr><td><strong>코 울혈 제거제</strong></td><td>비충혈 동반 시 단기 사용 고려</td><td><mark style="background-color:red;">회피 (악화 가능)</mark></td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="145">특징</th><th>폐쇄성 ETD</th><th>개방성 ETD</th></tr></thead><tbody><tr><td><strong>주증상</strong></td><td>귀 막힘·충만감·통증</td><td>autophony (폐쇄성에서도 발생가능)</td></tr><tr><td><strong>증상 완화 양상</strong></td><td>하품·삼킴 시 일시 호전</td><td>누우면 호전, 앉거나 서면 악화</td></tr><tr><td><strong>고막 소견</strong></td><td>후퇴, 삼출액, 움직임 감소</td><td>호흡 동기화 움직임</td></tr><tr><td><strong>tympanometry</strong></td><td>type B 또는 C</td><td> long time-base 측정에서 호흡에 동기화된 immittance 변화</td></tr><tr><td><strong>유발 인자</strong></td><td>감기, 알레르기, 비행</td><td>급격한 체중 감소, 임신<mark style="background-color:red;">, 코 울혈 제거제 과다 사용</mark></td></tr><tr><td><strong>청감 양상</strong></td><td>외부 소리가 작고 멀게 들림; 자기 목소리가 웅웅 울릴 수 있음(폐쇄 효과)</td><td>자기 목소리와 호흡음이 머리 안에서 크게 울림; 누우면 완화될 수 있음</td></tr><tr><td><strong>코 울혈 제거제</strong></td><td>비충혈 동반 시 단기 사용 고려</td><td><mark style="background-color:red;">회피 (악화 가능)</mark></td></tr></tbody></table>
 
 ## <mark style="color:green;">Management</mark>
 
@@ -334,11 +368,12 @@ PET 환자는 autophony를 일시적으로 줄이려고 반복적으로 코를 �
 
 * 치료 : 원인 교정 + 체위 조정(누운 자세 또는 고개를 숙인 자세에서 호전 확인) + 수분 충분 섭취 + nasal saline
   * 코 울혈 제거제는 피하고, 사용 중인 비강 스테로이드는 필요성을 재평가하여 중단 고려
-  * 동반 질환 관리 : 가슴쓰림·역류 등 전형적 GERD 증상이 있으면 생활 습관 교정과 위산 억제 치료를 고려(PET 자체에 대한 치료 효과는 입증되지 않음); 인후 증상만 있는 경우에는 경험적 PPI보다 다른 원인 평가와 필요시 역류 검사를 고려
+  * 동반 질환 관리 : 가슴쓰림·역류 등 전형적 GERD 증상이 있으면 생활 습관 교정과 위산 억제 치료를 고려(PET 자체에 대한 치료 효과는 입증되지 않음)
+    * 인후 증상만 있는 경우에는 경험적 PPI보다 다른 원인 평가와 필요시 역류 검사를 고려
 
 **Step 2.** 대상 - 보존 치료에 반응하지 않고 일상생활 장애 지속
 
-* 치료 : 이비인후과 의뢰; tympanostomy tube, intraluminal catheter, E-tube 폐쇄술, 연골 이식 등 수술적 치료 검토
+* 치료 : 이비인후과 의뢰 -  tympanostomy tube, intraluminal catheter, E-tube 폐쇄술, 연골 이식 등 수술적 치료 검토
 
 ### <mark style="color:orange;">비-약물 치료</mark>
 
