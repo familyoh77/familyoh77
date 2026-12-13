@@ -9,7 +9,7 @@
 * 귀인두관의 기능 : 중이 내 환기·압력 조절(중이와 주변 기압 균형), 중이 분비물 배출, 비인두 내용물의 중이 역류 차단
 * 귀인두관의 정상 움직임 : 휴식 시 닫혀 있다가 하품·저작·삼킴 동작 시 개방
 
-##### <mark style="color:cyan;">분류</mark>
+### <mark style="color:orange;">분류</mark>
 
 1. 폐쇄성 ETD(obstructive ETD, dilatory ETD) : 이관이 충분히 열리지 않아 중이 환기가 저하되는 형태
    * 유병률 : 미국 성인의 약 4.6%(tympanometry상 중이 음압 기준 추정치) <mark style="color:$info;">\[JAMA Otolaryngol Head Neck Surg 2019]</mark>
