@@ -8,7 +8,7 @@
   * 소아 AOM 발생은 24개월 이후 나이가 들수록 감소. 성인 AOM은 드묾
 * 치료 저해 요인 : 항생제 내성균, 불량한 순응도, 바이러스 동반 감염, 이관 기능 부전, 재감염, 면역 저하
 
-<mark style="color:cyan;">**중이염의 분류**</mark>
+### <mark style="color:orange;">중이염의 분류</mark>
 
 * 급성 중이염 (AOM) : 중이 삼출액(MEE)과 함께 급성 염증 소견(고막 팽륭, 이통 등)이 갑자기 발생
 * 삼출 중이염 (OME) : 급성 염증 소견 없이 MEE가 있는 상태; ≥3개월 지속 시 '만성 OME'
@@ -45,30 +45,26 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 두통, 고열, 구토, 의식 변화, 경부 강직  `수막염` `뇌농양` `경막외/하 농양`
-* 유두부종, 외전신경 마비(복시) 또는 안와 뒤 통증  `S상정맥동 혈전증` `추체첨부염`
-* 귀 뒤 발적·부종·파동, 귓바퀴의 전외방 돌출  `급성 유양돌기염` `골막하 농양`
-* 안면 마비  `안면신경 침범`
-* 자발 안진을 동반한 어지럼 또는 갑작스러운 심한 청력 저하  `미로염(내이염)`
-* 생후 ＜3개월 영아의 ≥38℃ 발열(특히 ＜28일 신생아)  `패혈증` `심부 세균 감염`
+* 두통, 고열, 구토, 의식 변화, 경부 강직 `수막염` `뇌농양` `경막외/하 농양`
+* 유두부종, 외전신경 마비(복시) 또는 안와 뒤 통증 `S상정맥동 혈전증` `추체첨부염`
+* 귀 뒤 발적·부종·파동, 귓바퀴의 전외방 돌출 `급성 유양돌기염` `골막하 농양`
+* 안면 마비 `안면신경 침범`
+* 자발 안진을 동반한 어지럼 또는 갑작스러운 심한 청력 저하 `미로염(내이염)`
+* 생후 ＜3개월 영아의 ≥38℃ 발열(특히 ＜28일 신생아) `패혈증` `심부 세균 감염`
 
-<mark style="color:$warning;">**당일\~수일 내 평가**</mark>
+<mark style="color:$warning;">**당일 평가**</mark>
 
-* **(당일)** 귀 뒤 압통이 발적·부종 없이 지속되거나 악화  `초기 유양돌기염`
-* **(당일)** 적절한 항생제 치료 48\~72시간에도 이통·발열 등 급성 증상이 호전되지 않거나 악화  `치료 실패` `내성균`
-* **(당일)** 면역 저하자 또는 와우 이식자의 AOM  `중증 감염` `이식물 감염`
-* 성인에서 편측으로 지속되는 삼출·청력 저하(흡연력·경부 림프절 종대·비출혈이 없어도 해당)  `비인두 병변`
+* 귀 뒤 압통이 발적·부종 없이 지속되거나 악화 `초기 유양돌기염`
+* 적절한 항생제 치료 48\~72시간에도 이통·발열 등 급성 증상이 호전되지 않거나 악화 `치료 실패` `내성균`
+* 면역 저하자 또는 와우 이식자의 AOM `중증 감염` `이식물 감염`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* AOM이 ≥3회/6개월 또는 ≥4회/1년 재발  `재발 중이염`
-* 6주 이상 지속되는 고막 천공  `지속 천공`
-* 악취 이루가 지속되거나 고막에 진주색 덩어리가 보임  `진주종`
-* 삼출 중이염이 ≥3개월 지속, 또는 언어 지연·청력 저하 동반  `만성 OME`
-
-***
-
-<figure><img src="../.gitbook/assets/중이2.JPG" alt=""><figcaption><p><strong>증상/병력에 따른 귀 문제의 감별</strong></p></figcaption></figure>
+* AOM이 ≥3회/6개월 또는 ≥4회/1년 재발 `재발 중이염`
+* 6주 이상 지속되는 고막 천공 `지속 천공`
+* 악취 이루가 지속되거나 고막에 진주색 덩어리가 보임 `진주종`
+* 삼출 중이염이 ≥3개월 지속, 또는 언어 지연·청력 저하 동반 `만성 OME`
+* 성인에서 편측으로 지속되는 삼출·청력 저하(흡연력·경부 림프절 종대·비출혈이 없어도 해당) `비인두 병변`&#x20;
 
 ***
 
@@ -85,7 +81,8 @@
 * 이통·발열 등 급성 염증 소견 없이 중이 내에 삼출액이 있는 상태
 * 기전 : 중이 자극 → mucin 생성↑, 이관 기능 부전/폐쇄 → 중이 내 mucin-rich effusion 축적
 * AOM 치료 2주 후 60\~70%, 1개월 후 40%, 3개월 후 10\~25%에서 중이에 삼출액 잔존
-* 경과 : 자연 소실이 흔하며 특히 AOM 후 발생한 삼출액은 소실 가능성이 높음. 자연 경과는 발생 원인·지속 기간에 따라 다름 <mark style="color:$info;">\[AAO-HNSF 2016]</mark>
+* 경과 : 자연 소실이 흔하며 특히 AOM 후 발생한 삼출액은 소실 가능성이 높음
+  * 자연 경과는 발생 원인·지속 기간에 따라 다름 <mark style="color:$info;">\[AAO-HNSF 2016]</mark>
   * OME 소아의 30\~40%에서 재발 경과
 * 지속 시 문제 : 전음성 난청과 의사소통·학습 영향, 고막 함몰·유착·이소골 손상·진주종 등 구조 변화
   * 언어 발달 영향은 지속 기간·양측 여부·기저 발달 상태에 따라 평가하며 일률적인 영구 언어 장애로 설명하지 않음
@@ -114,13 +111,11 @@
   * 청력 저하가 있으면 3개월 후 재평가(양측 OME는 권고, 편측은 고려) <mark style="color:$info;">\[NICE 2023]</mark>
   * MEE가 ≥3개월 지속되거나, 언어 지연·학습 장애가 있거나 고위험군(☞ 아래 '조기 조치 대상자')이면 반드시 청력 검사 <mark style="color:$info;">\[AAO-HNSF 2016]</mark>
 
-***
-
-## <mark style="color:$warning;">Management - OME</mark>
+## <mark style="color:green;">Management</mark>
 
 ### <mark style="color:orange;">치료 방침</mark>
 
-* 아래 관찰·수술 기준은 주로 소아 OME에 적용 (성인 지속성 편측 OME는 ☞ 위 '일반 사항'의 이비인후과 평가)
+* 아래 관찰·수술 기준은 주로 소아 OME에 적용 (성인 지속성 편측 OME는 이비인후과 평가)
 * 진단 시 청력·기능을 평가하고, OME 단독이고 고위험 인자·중대한 생활 영향·고막 구조 변화가 없으면 약물 요법 없이 경과 관찰 <mark style="color:$info;">\[NICE 2023; AAO-HNSF 2016]</mark>
   * 관찰 기간은 삼출액 발생 시점을 알면 발생일부터, 모르면 진단일부터 약 3개월
   * 이미 3개월 이상 지속된 OME는 관찰을 다시 시작하지 않고 현재 청력·증상·고막 상태에 따라 치료 결정
@@ -150,11 +145,13 @@
   * 진단 시 중등도 이상 난청(예: ≥40 ㏈) 또는 언어 발달 지연 의심
   * 경과 관찰 중 고막의 비가역적 구조 변화 발생 또는 예측
 
-## <mark style="color:green;">비-약물 치료</mark>
+### <mark style="color:orange;">비-약물 치료</mark>
 
 * 자가 통기법 (Autoinflation) : 협조 가능한 소아에서 관찰 기간 중 고려하는 비침습적 선택지; 연령 기준과 함께 정확한 동작 수행 가능 여부를 확인
-  * 풍선형 장치(예: [Otovent](https://www.youtube.com/watch?v=O5Y_bUqmQ1o)) : 제품 안내에 따라 3세 이상에서 사용. 단기적으로 OME 지속·질환 관련 삶의 질에 도움이 될 가능성은 있으나, 청력 정상화 효과는 불확실 <mark style="color:$info;">\[Cochrane 2023; NICE 2023]</mark>. 불편감·이통과 시행 부담을 설명
-  * 장치 사용법에 따라 보통 하루 2\~3회 시행; 통증·어지럼 발생 시 중단하고 평가. Otovent는 감기·상기도 감염·급성 귀 감염 중에는 사용하지 않음
+  * 풍선형 장치(예: [Otovent](https://www.youtube.com/watch?v=O5Y_bUqmQ1o)) : 제품 안내에 따라 3세 이상에서 사용
+    * 단기적으로 OME 지속·질환 관련 삶의 질에 도움이 될 가능성은 있으나, 청력 정상화 효과는 불확실 <mark style="color:$info;">\[Cochrane 2023; NICE 2023]</mark>. 불편감·이통과 시행 부담을 설명
+    * Otovent는 감기·상기도 감염·급성 귀 감염 중에는 사용하지 않음
+  * 장치 사용법에 따라 보통 하루 2\~3회 시행; 통증·어지럼 발생 시 중단하고 평가
 * 하품·삼킴은 중이 압력 조절에 도움이 될 수 있음
 * 껌 씹기나 일반 Valsalva 수기는 효과 근거가 없어 풍선 장치(자가 통기)의 대체 방법으로 권하지 않음
 * 난청 지원 장치 : 청각 환경 개선과 함께 보청기 또는 골전도 청각기기 고려
@@ -168,14 +165,15 @@
 * 대면하여 손동작을 더하며 이야기한다
 * 교실에서 선생님과 가까운 거리에 앉도록 하고 FM 시스템 등 음향 증폭 장치를 사용한다
 
-## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
+### <mark style="color:orange;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
 * 항히스타민제, 코 울혈 제거제, 점액용해제 : 효과 없음 - 사용하지 않음
 * 전신 스테로이드 : 임상적으로 유의한 청력 개선 이득이 입증되지 않음 <mark style="color:$info;">\[Lancet 2018]</mark> - 권고하지 않음
 * 비강 스테로이드 : OME 해소 효과 없음 - 권고하지 않음 (알레르기비염 동반 시 그 치료 목적으로는 사용 가능)
-* 항생제 : OME 자체를 치료하기 위한 사용은 권고하지 않음. 동반 AOM·세균성 부비동염 등 별도 감염이 확진되면 해당 질환의 항생제 적응증에 따라 치료
+* 항생제 : OME 자체를 치료하기 위한 사용은 권고하지 않음
+  * 동반 AOM·세균성 부비동염 등 별도 감염이 확진되면 해당 질환의 항생제 적응증에 따라 치료
 
-## <mark style="color:green;">수술</mark>
+### <mark style="color:orange;">수술</mark>
 
 * 일반적으로 OME 발생(모르면 진단) 후 약 3개월 경과 관찰 뒤 해당 시 고려
   * 양측 OME가 ≥3개월 지속 + 청력 저하가 객관적으로 확인(documented hearing difficulties)된 경우 고막튜브삽입술 제안 <mark style="color:$info;">\[AAO-HNSF 2022]</mark>
@@ -217,8 +215,10 @@ flowchart TD
     classDef care fill:#e3f2ff,stroke:#2196f3
     class Start start
     class Risk,Duration,Gone,Hearing,Bilateral decision
-    class Early,Other caution
-    class Observe,End,Offer,Tailor,Follow,Plan care
+    class Early,Other,Offer caution
+    class Observe,End,Tailor,Plan care
+classDef plain fill:#ECECFF,stroke:#9370DB
+class Follow plain
 ```
 
 > _\*감각신경성 난청·교정 불가 시각 저하·다운증후군/두개안면기형·구개열·자폐증/발달 장애·언어/인지 기능 저하, 고막의 비가역적 변화 또는 난청으로 인한 중대한 생활 영향. 한쪽 귀의 난청도 기능에 영향을 줄 수 있어 좋은 쪽 역치만으로 결정하지 않음._
@@ -229,7 +229,7 @@ flowchart TD
 
 ***
 
-## <mark style="color:red;">질병코드 - OME</mark>
+## <mark style="color:red;">질병코드</mark>
 
 * H65.0 급성 장액성 중이염 Acute serous otitis media
 * H65.2 만성 장액성 중이염 Chronic serous otitis media
@@ -237,7 +237,7 @@ flowchart TD
 
 ***
 
-## <mark style="color:purple;">처방례 - OME</mark>
+## <mark style="color:purple;">처방례</mark>
 
 > **처방례 1. OME - 경과 관찰 중 통증·발열 없이 청력 저하만 있는 소아**
 >
@@ -257,7 +257,7 @@ flowchart TD
 
 ***
 
-### <mark style="color:$success;">핵심 복약 지도 - OME</mark>
+### <mark style="color:$success;">핵심 복약 지도</mark>
 
 > **삼출 중이염(귀 안에 물이 찬 상태) 안내**
 >
@@ -330,12 +330,10 @@ flowchart TD
   * 악화 시 조기 검사·의뢰
 * 측두골 CT : 치료 실패, 진주종·골미란·합병증 의심 시
   * 잔존·재발 진주종 의심 : non-EPI DWI를 포함한 MRI
-  * 두개 내 감염·정맥동혈전증 등 합병증 의심 : 조영증강 MRI 등 목적에 맞는 검사 구성 <mark style="color:$info;">\[Eur Radiol 2025]</mark> (ESHNR 영상 권고)
-  * 두개 내·측두골 외 합병증이 의심되면(☞ Red Flags 즉각 조치) 외래 영상 검사 예약으로 이송을 지연하지 않고 응급 평가로 연결
+  * 두개 내 감염·정맥동혈전증 등 합병증 의심 : 조영증강 MRI 등 목적에 맞는 검사 구성 <mark style="color:$info;">\[Eur Radiol 2025]</mark>
+  * 두개 내·측두골 외 합병증이 의심되면 외래 영상 검사로 이송을 지연하지 않고 응급 평가로 연결
 
-***
-
-## <mark style="color:$warning;">Management - CSOM</mark>
+## <mark style="color:green;">Management</mark>
 
 ### <mark style="color:orange;">귀 청소</mark>
 
@@ -344,16 +342,16 @@ flowchart TD
 * 흡인·청소는 <mark style="background-color:red;">적절한 장비를 갖추고 숙련된 시술자가</mark> 시행
 * 천공된 귀에는 물 세척(이강 세척)을 하지 않으며, 건식 청소 또는 흡인으로 분비물 제거
 
-## <mark style="color:green;">약물 치료</mark> <a href="#csom-drug-treatment" id="csom-drug-treatment"></a>
+### <mark style="color:orange;">약물 치료</mark> <a href="#csom-drug-treatment" id="csom-drug-treatment"></a>
 
-### <mark style="color:orange;">국소 살균제</mark>
+#### <mark style="color:$primary;">국소 살균제</mark>
 
 * fluoroquinolone 점이액 : boric acid보다 1\~2주 이루 소실에 유리할 가능성
   * 다른 살균제와의 비교 효과·안전성 근거는 불확실 <mark style="color:$info;">\[Cochrane 2025 살균제]</mark>
 * acetic acid, boric acid, povidone-iodine, aluminium acetate(Burow 용액) : 농도·용매(특히 알코올)·천공 여부에 따른 자극·이독성 검토가 필요
   * <mark style="background-color:red;">천공된</mark> 귀에 임의 조제·가정용 용액을 사용하지 않으며 전문의가 제제별 안전성을 확인한 경우에 한해 고려
 
-### <mark style="color:orange;">국소 항생제</mark>
+#### <mark style="color:$primary;">국소 항생제</mark>
 
 * 국소 항생제가 전신 항생제보다 단기 이루 소실에 유리할 가능성이 있으나 비교 근거의 확실성은 낮음 <mark style="color:$info;">\[Cochrane 2025 국소·전신 비교]</mark>
 * <mark style="background-color:red;">귀 청소·배액 확보와 국소 치료를 우선</mark>
@@ -365,7 +363,7 @@ flowchart TD
   * <mark style="color:blue;background-color:red;">\[</mark>[<mark style="color:blue;background-color:red;">세트락살플러스</mark>](https://health.kr/drug/A11AOOOOO7764)<mark style="color:blue;background-color:red;">]</mark>(ciprofloxacin/fluocinolone) : 적응증은 '정상 고막'의 급성 외이염(≥7세)에 한정되고 중이염에서의 안전성이 확립되지 않아, CSOM·튜브 이루에는 일반적으로 권하지 않음
 * aminoglycoside : 고막 천공·튜브를 통해 중이에 노출되면 이독성 우려가 있어 일반적으로 피함
 
-### <mark style="color:orange;">경구 항생제</mark>
+#### <mark style="color:$primary;">경구 항생제</mark>
 
 * 경구제에 국소제를 추가하면 이루 소실에 도움이 될 가능성이 있음 <mark style="color:$info;">\[Cochrane 2025 국소 항생제]</mark>
   * 적절한 국소 항생제에 전신 항생제를 일률적으로 추가해도 이득은 작거나 불확실 <mark style="color:$info;">\[Cochrane 2025 전신 항생제]</mark>
@@ -382,7 +380,7 @@ flowchart TD
   * 점안·점이·피부 외용제는 제품·제형별 허가사항과 DUR 적용 범위를 별도로 확인
 * MRSA 의심 시 : 배양·감수성 결과에 따라 선택; 이비인후과 의뢰
 
-## <mark style="color:green;">수술</mark>
+### <mark style="color:orange;">수술</mark>
 
 * 적응증 : 진주종, 구조 손상, 지속 천공, 난청, 반복 이루
   * 모든 CSOM에서 수술이 필수인 것은 아님
@@ -395,7 +393,7 @@ flowchart TD
 
 ***
 
-## <mark style="color:red;">질병코드 - CSOM</mark>
+## <mark style="color:red;">질병코드</mark>
 
 * H66.1 만성 이관고실의 화농성 중이염 Chronic tubotympanic suppurative otitis media
 * H66.2 만성 상고실유돌동화농성 중이염 Chronic atticoantral suppurative otitis media
@@ -403,7 +401,7 @@ flowchart TD
 
 ***
 
-## <mark style="color:purple;">처방례 - CSOM</mark>
+## <mark style="color:purple;">처방례</mark>
 
 > **처방례 1. CSOM - 성인, 국소 항생제 (1차)**
 >
@@ -411,6 +409,7 @@ flowchart TD
 > 에펙신이용액 0.3% 5 ㎖/병   1회 10방울   bid   × 14d
 > (점이 후 약 10분 이욕; 치료 중 반응 재평가)
 > ```
+>
 > 약제 정보: [<mark style="color:blue;background-color:red;">에펙신이용액 0.3%</mark>](https://health.kr/drug/A11A0341A0014)
 >
 > _✽중이염에 허가된 ofloxacin 제제를 선택; 귀 청소 후 투여. 본 예시는 초기 14일 치료이며 1\~2주에 이루·고막·약물 전달을 재평가. 제품 설명서의 표준 기간은 4주이므로 반응·배양에 따라 총 기간 결정; 악화·무반응이면 조기 배양 및 의뢰._
@@ -425,7 +424,7 @@ flowchart TD
 
 ***
 
-### <mark style="color:$success;">핵심 복약 지도 - CSOM</mark>
+### <mark style="color:$success;">핵심 복약 지도</mark>
 
 > **점이용액 올바른 사용법**
 >
@@ -471,7 +470,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">치료 중 꼭 지켜야 할 것</mark>
 
-* **<mark style="background-color:red;">귀에서 분비물이 나오거나 고막에 구멍이 있는 동안</mark> 귀에 물이 들어가지 않게 주의하십시오.** 샤워 시 보호하고, 수영 재개는 귀 상태를 확인한 뒤 주치의와 상의하십시오.
+* <mark style="background-color:red;">**귀에서 분비물이 나오거나 고막에 구멍이 있는 동안**</mark>**&#x20;귀에 물이 들어가지 않게 주의하십시오.** 샤워 시 보호하고, 수영 재개는 귀 상태를 확인한 뒤 주치의와 상의하십시오.
 * 귀약(점이용액)을 처방대로 끝까지 사용하십시오.
 * 코를 세게 풀지 마십시오.
 
@@ -496,13 +495,12 @@ flowchart TD
 * 치료 직후 증상이 지속·재출현하면 치료 실패, 기존 감염 재발, 새 감염을 평가
 * 재발 위험에는 연령·이관 기능·호흡기 감염 노출 등이 관련; 불충분한 치료만으로 설명하지 않음
 
-***
-
-## <mark style="color:$warning;">Management - rAOM</mark>
+## <mark style="color:green;">Management</mark>
 
 * 치료 후 재출현 : AOM 진단·최근 사용 약제·복약·현재 중증도 확인 후 항생제 선택
   * 반복·난치성은 배양 또는 의뢰 고려
-* 시간 간격만으로 기존 균의 재발과 다른 균의 재감염을 구분할 수 없음. 2주 이후라는 이유만으로 다른 균주로 간주하지 않음
+* 시간 간격만으로 기존 균의 재발과 다른 균의 재감염을 구분할 수 없음
+  * 2주 이후라는 이유만으로 다른 균주로 간주하지 않음
 * 예방적 항생제 : 예방 이득이 제한적이고 내성·부작용 위험이 있어 일상적으로 권고하지 않음
 
 ### <mark style="color:orange;">고막튜브삽입술 (Tympanostomy Tube Insertion)</mark>
@@ -513,12 +511,13 @@ flowchart TD
 * 튜브 삽입 후 추적검사 원칙은 위 OME '수술' 항목 참조
 * 6\~35개월 rAOM에서 고막튜브삽입술과 약물 치료 사이에 2년간 AOM 발생률의 유의한 차이가 없었음 <mark style="color:$info;">\[NEJM 2021]</mark>
 
-<mark style="color:cyan;">**대상**</mark>
+**대상**
 
 * rAOM : ≥3회/6개월 또는 ≥4회/12개월 (이 중 한 번은 6개월 내 발생) <mark style="color:$info;">\[AAP 2013]</mark>
-* 평가 시점에 양측 모두 MEE가 없으면 시행하지 않음. 한쪽 또는 양쪽 MEE가 있으면 양측 튜브 삽입을 제안하고 이득·위험을 설명 <mark style="color:$info;">\[AAO-HNSF 2022]</mark>
+* 평가 시점에 양측 모두 MEE가 없으면 시행하지 않음
+* 한쪽 또는 양쪽 MEE가 있으면 양측 튜브 삽입을 제안하고 이득·위험을 설명 <mark style="color:$info;">\[AAO-HNSF 2022]</mark>
 
-<mark style="color:cyan;">**고막튜브 유지 중 AOM 발생 시 관리**</mark>
+**고막튜브 유지 중 AOM 발생 시 관리**
 
 * 고막튜브를 통해 이루가 배출되며 통증은 없거나 경미할 수 있음
 * 필요시 배양 검사 시행(진균 검사 포함)
@@ -531,9 +530,10 @@ flowchart TD
   * 반응이 없으면 청소·튜브 폐쇄·배양·진균 등을 먼저 평가
 * 활동성 이루 때는 오염된 물 노출에 주의
   * 장기적으로 튜브가 있다는 이유만으로 일상적인 귀마개·수영 제한을 일률적으로 권고하지 않음 <mark style="color:$info;">\[AAO-HNSF 2022]</mark>
-  * 수술 직후에는 수술팀의 지시를 따름; NICE 2023은 첫 2주간 물 노출 주의를 권고. 반복 이루·물 유입 시 통증·깊은 잠수 등은 별도 평가
+  * 수술 직후에는 수술팀의 지시를 따름
+  * NICE 2023은 첫 2주간 물 노출 주의를 권고. 반복 이루·물 유입 시 통증·깊은 잠수 등은 별도 평가
 
-<mark style="color:cyan;">**부작용**</mark>
+**부작용**
 
 * 이루, 고실 경화·고막 위축성 반흔, 지속 천공
 * 발생 빈도·임상 영향은 다르며, 모두 드물거나 영구 난청을 유발하는 것은 아님
@@ -558,13 +558,13 @@ flowchart TD
 
 ***
 
-## <mark style="color:red;">질병코드 - rAOM</mark>
+## <mark style="color:red;">질병코드</mark>
 
 * 별도 코드 없음 - 각 에피소드에 급성 중이염 코드(H66.0, H65.1) 사용
 
 ***
 
-## <mark style="color:purple;">처방례 - rAOM</mark>
+## <mark style="color:purple;">처방례</mark>
 
 > **처방례 1. rAOM - 급성 에피소드**
 >
@@ -580,13 +580,14 @@ flowchart TD
 > 에펙신이용액 0.3% 5 ㎖/병   1회 5방울   bid   × 10d
 > (점이 후 이주를 여러 번 눌러 줌; 약 10분 이욕)
 > ```
+>
 > 약제 정보: [<mark style="color:blue;background-color:red;">에펙신이용액 0.3%</mark>](https://health.kr/drug/A11A0341A0014)
 >
 > _✽합병증 없는 급성 튜브 이루는 국소 항생제 단독이 원칙 <mark style="color:$info;">\[AAO-HNSF 2022]</mark>. 점이 전 분비물을 닦아 내고 튜브 개방 여부 확인. <mark style="background-color:red;">제품 설명서는</mark> 연령·증상에 따라 적절히 증감하도록 하며 소아의 구체적 방울 수는 제시하지 않음. 본 예시의 1회 5방울 bid ×10일은 미국 ofloxacin 0.3%의 1\~12세 튜브 동반 AOM 허가 용법을 참고한 것임 <mark style="color:$info;">\[DailyMed]</mark>. 이욕 시간은 에펙신 <mark style="background-color:red;">제품 설명서에</mark> 맞춰 약 10분으로 안내. 7일째에도 이루가 지속되면 재평가하며, 주변 연조직염·전신 증상 또는 악화 시 조기 평가_
 
 ***
 
-### <mark style="color:$success;">핵심 복약 지도 - rAOM</mark>
+### <mark style="color:$success;">핵심 복약 지도</mark>
 
 > **급성 에피소드 치료**
 >
@@ -631,7 +632,7 @@ flowchart TD
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* \[DailyMed] [Ofloxacin Otic Solution 0.3%: prescribing information.](https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=42366170-e536-46a1-9735-d76e5820a9de&type=display) - 미국의 소아 튜브 동반 AOM 및 천공성 CSOM 용법; 국내 제품 허가사항과 구분
+* \[DailyMed] [Ofloxacin Otic Solution 0.3%: prescribing information.](https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=42366170-e536-46a1-9735-d76e5820a9de\&type=display) - 미국의 소아 튜브 동반 AOM 및 천공성 CSOM 용법; 국내 제품 허가사항과 구분
 * [Otovent. FAQ.](https://otovent.com/faq/) - 사용 연령·빈도와 감기·급성 귀 감염 중 사용 제한
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
 * 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
