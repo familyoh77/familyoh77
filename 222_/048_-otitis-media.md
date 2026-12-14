@@ -64,8 +64,8 @@
 * AOM이 ≥3회/6개월 또는 ≥4회/1년 재발 `재발 중이염`
 * 6주 이상 지속되는 고막 천공 `지속 천공`
 * 악취 이루가 지속되거나 고막에 진주색 덩어리가 보임 `진주종`
-* 삼출 중이염이 ≥3개월 지속  `만성 OME`
-* 삼출 중이염에 언어 지연·청력 저하 동반  `전음성 난청`
+* 삼출 중이염이 ≥3개월 지속 `만성 OME`
+* 삼출 중이염에 언어 지연·청력 저하 동반 `전음성 난청`
 * 성인에서 편측으로 지속되는 삼출·청력 저하(흡연력·경부 림프절 종대·비출혈이 없어도 해당) `비인두 병변`
 
 ***
@@ -113,7 +113,7 @@
   * 청력 저하가 있으면 3개월 후 재평가(양측 OME는 권고, 편측은 고려) <mark style="color:$info;">\[NICE 2023]</mark>
   * MEE가 ≥3개월 지속되거나, 언어 지연·학습 장애가 있거나 고위험군(☞ 아래 '조기 조치 대상자')이면 반드시 청력 검사 <mark style="color:$info;">\[AAO-HNSF 2016]</mark>
 
-## <mark style="color:green;">Management</mark>
+## <mark style="color:$warning;">Management</mark>
 
 ### <mark style="color:orange;">치료 방침</mark>
 
@@ -308,7 +308,7 @@ flowchart TD
   * 두개 내 감염·정맥동혈전증 등 합병증 의심 : 조영증강 MRI 등 목적에 맞는 검사 구성 <mark style="color:$info;">\[Eur Radiol 2025]</mark>
   * 두개 내·측두골 외 합병증이 의심되면 외래 영상 검사로 이송을 지연하지 않고 응급 평가로 연결
 
-## <mark style="color:green;">Management</mark>
+## <mark style="color:$warning;">Management</mark>
 
 ### <mark style="color:orange;">귀 청소</mark>
 
@@ -442,7 +442,7 @@ flowchart TD
 * 치료 직후 증상이 지속·재출현하면 치료 실패, 기존 감염 재발, 새 감염을 평가
 * 재발 위험에는 연령·이관 기능·호흡기 감염 노출 등이 관련; 불충분한 치료만으로 설명하지 않음
 
-## <mark style="color:green;">Management</mark> <a href="#management-raom" id="management-raom"></a>
+## <mark style="color:$warning;">Management</mark> <a href="#management-raom" id="management-raom"></a>
 
 * 치료 후 재출현 : AOM 진단·최근 사용 약제·복약·현재 중증도 확인 후 항생제 선택
   * 반복·난치성은 배양 또는 의뢰 고려

@@ -13,6 +13,8 @@
 
 * <mark style="background-color:red;">다음 상황에서는 초진 시 해당 항목을 의무 기록에 반드시 기재하고, 가능하면 사진을 촬영·보관함 (법적 분쟁 대비)</mark>
 
+- 다음 상황에서는 초진 시 아래 항목을 반드시 의무 기록에 기재하고 가능하면 사진 촬영·보관 (법적 분쟁 대비)
+
 1. 폭행·가정 폭력 의심 : 혈종 위치·범위, 주변 피부 손상, 혈흔 상태, 내원 경위 및 설명의 일치성
 2. 아동 이물 : 이물의 종류·위치, 보호자 진술, 반대쪽 귀·코 동반 이물 여부
 3. 직업성 소음성 난청 (NIHL) : 작업 환경·노출 기간·보호구 사용 여부, 기저 청력 검사 결과
@@ -22,13 +24,23 @@
 7. 귀 외상 : <mark style="background-color:red;">초진 시 음차 검사(Weber/Rinne) 결과</mark>
    * <mark style="background-color:red;">확정 진단 도구는 아니나 순음청력검사(PTA)·영상 검사 전에 전음성/감각신경성 여부를 가늠하는 초진 소견으로, 법적 분쟁 시 근거자료가 될 수 있음</mark>
 
+1) 폭행·가정 폭력 의심 : 혈종 위치·범위, 주변 피부 손상, 혈흔 상태, 내원 경위 및 설명의 일치성
+2) 아동 이물 : 이물의 종류·위치, 보호자 진술, 반대쪽 귀·코 동반 이물 여부
+3) 직업성 소음성 난청 (NIHL) : 작업 환경·노출 기간·보호구 사용 여부, 기저 청력 검사 결과
+4) 단추형 배터리 손상 : 발견 시각, 배터리 종류·크기, 응급실 이송 시각, 조직 손상
+5) 다이빙·잠수 사고 : 잠수 깊이·시간, 상승 속도, 감압 절차 준수 여부, 동반 증상 발생 시각
+6) 고막 천공 (외상·폭행) : 천공의 위치(사분면: 전상/전하/후상/후하) 및 크기(고막 전체 면적 대비 % 또는 사분면 기술), 천공의 형태(방사형·불규칙형); 혈흔 유무; 이소골 이환 의심 여부
+7) 귀 외상 : 청력 평가 - 초진 시 음차 검사(Weber/Rinne) 결과를 기록
+   * 확정 진단 도구는 아니나, 영상 검사·순음청력검사(PTA) 시행 전 전음성/감각신경성 방향성을 파악하는 초진 소견으로서 추후 법적 분쟁 시 근거자료가 될 수 있음
+
 ### <mark style="color:orange;">귀 응급 상황 권장 대응 시점</mark>
 
 {% hint style="info" %}
-아래 시간은 절대적 cutoff가 아니라 권장 목표 시점임. 이 시간을 넘겼다고 처치가 무의미해지는 것은 아니며, 핵심은 "가능한 한 지연 없이" 대응하는 것임
+아래 시간은 절대적 cutoff가 아니라 권장 목표 시점임. \
+이 시간을 넘겼다고 처치가 무의미해지는 것은 아니며, 핵심은 "가능한 한 지연 없이" 대응하는 것임
 {% endhint %}
 
-<table data-search="false"><thead><tr><th width="190">상황</th><th width="200">권장 목표 시점</th><th width="200">지연 시 결과</th><th>핵심 주의</th></tr></thead><tbody><tr><td><strong>원판(단추형) 배터리</strong></td><td>즉시</td><td>액화 괴사·조직 천공</td><td>절대 세척 금지, 즉시 응급실</td></tr><tr><td><strong>외림프 누공·내이 감압병 의심</strong></td><td>즉시</td><td>영구 감각신경성 난청·평형 장애</td><td>다이빙 후에는 잠수의학 응급 평가; 감압병 의심 시 산소 투여, 재압치료 여부는 전문가 결정</td></tr><tr><td><strong>이개혈종</strong></td><td>당일, 가능한 조기 (오래된 혈종도 전문 평가)</td><td>연골 섬유화 → cauliflower ear</td><td>배액 후 압박 고정 또는 quilting 봉합</td></tr><tr><td><strong>폭발음·급성 음향 외상</strong></td><td>당일 가능한 조기 (갑작스러운 난청은 즉시)</td><td>청력 회복 가능성 저하</td><td>소음 환경 즉시 이탈</td></tr><tr><td><strong>외상성 고막 천공</strong></td><td>가능한 조기 (건조 관리 즉시 시작)</td><td>2차 세균 감염·중이염</td><td>건조 유지, 귀 후비기 금지</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th>상황</th><th>권장 목표 시점</th><th>지연 시 결과</th><th>핵심 주의</th></tr></thead><tbody><tr><td><strong>원판(단추형) 배터리</strong></td><td>즉시</td><td>액화 괴사·조직 천공</td><td>절대 세척 금지, 즉시 응급실</td></tr><tr><td><strong>외림프 누공·내이 감압병 의심</strong></td><td>즉시</td><td>영구 감각신경성 난청·평형 장애</td><td>다이빙 후에는 잠수의학 응급 평가; 감압병 의심 시 산소 투여, 재압치료 여부는 전문가 결정</td></tr><tr><td><strong>이개혈종</strong></td><td>당일, 가능한 조기 (오래된 혈종도 전문 평가)</td><td>연골 섬유화 → cauliflower ear</td><td>배액 후 압박 고정 또는 quilting 봉합</td></tr><tr><td><strong>폭발음·급성 음향 외상</strong></td><td>당일 가능한 조기 (갑작스러운 난청은 즉시)</td><td>청력 회복 가능성 저하</td><td>소음 환경 즉시 이탈</td></tr><tr><td><strong>외상성 고막 천공</strong></td><td>가능한 조기 (건조 관리 즉시 시작)</td><td>2차 세균 감염·중이염</td><td>건조 유지, 귀 후비기 금지</td></tr></tbody></table>
 
 ### <mark style="color:orange;">어지럼증 동반 귀 외상 응급 감별</mark>
 
@@ -40,7 +52,7 @@
 4. 코를 풀거나 힘줄 때 어지럼이 더 심해집니까? (외림프 누공)
 5. 머리를 특정 방향으로 돌릴 때만 빙빙 돕니까? (외상 후 BPPV)
 
-<table data-search="false"><thead><tr><th>진단</th><th>대표 병력</th><th>핵심 증상</th><th>청력 변화</th><th>특징적 단서</th><th>응급도</th></tr></thead><tbody><tr><td><strong>외림프 누공 (PLF)</strong></td><td>다이빙, 압력손상, blast, slap injury</td><td>vertigo + 오심 + 불균형</td><td>다양</td><td>Valsalva·압력 시 악화</td><td>즉시 의뢰</td></tr><tr><td><strong>Labyrinthine concussion</strong></td><td>둔기 두부 외상, 폭행, 낙상</td><td>dizziness + 불균형</td><td>다양 (SNHL 가능)</td><td>영상·이경 검사상 뚜렷한 구조 손상 없이도 발생 가능</td><td>즉시 의뢰</td></tr><tr><td><strong>측두골 골절</strong></td><td>주요 두부 외상</td><td>vertigo + 출혈</td><td>흔함</td><td>facial palsy, Battle sign, hemotympanum</td><td>즉시 의뢰</td></tr><tr><td><strong>CSF leak</strong></td><td>두개골 외상</td><td>어지럼 + 맑은 이루</td><td>다양</td><td>halo sign은 비특이적; β₂-transferrin은 외림프에도 있으므로 영상·임상 소견과 종합하여 평가</td><td>즉시 의뢰</td></tr><tr><td><strong>내이 감압병 (Inner-ear DCS)</strong></td><td>다이빙(특히 상승 중·직후)</td><td>vertigo ± SNHL</td><td>다양</td><td>잠수 프로파일 이상(급상승·감압 절차 미준수); PLF와 감별 어려움</td><td>즉시 의뢰 (HBOT)</td></tr><tr><td><strong>경추 손상·추골동맥 박리 / 뇌손상 (중추성)</strong></td><td>두경부 외상</td><td>어지럼 + 경부통·신경학적 이상</td><td>없음</td><td>경부통, 보행 곤란, 운동·감각 이상; 경추·혈관 손상 평가 우선</td><td>즉시 의뢰</td></tr><tr><td><strong>급성 음향 외상</strong></td><td>폭발음, 사격</td><td>이명 + 청력 저하 (어지럼 드묾, blast 동반 시 가능)</td><td>있음 (SNHL)</td><td>이경 검사 정상 가능</td><td>당일 청력검사·ENT 평가<mark style="background-color:red;"> (갑작스러운 현저한 난청은 즉시)</mark>; 스테로이드 적응증 판단</td></tr><tr><td><strong>외상성 고막 천공 (단순)</strong></td><td>slap injury, 면봉</td><td>짧은 어지럼 가능; 지속·심한 어지럼은 내이 손상 평가</td><td>경미 (전음성)</td><td>통증 → 출혈</td><td>외래 가능</td></tr><tr><td><strong>귀 압력손상 (mild)</strong></td><td>비행 하강, 다이빙</td><td>이충만감·이통 ± 일시적 어지럼</td><td>경미 (전음성)</td><td>popping sensation</td><td>내이 손상 의심 소견이 없으면 경과 관찰; 다이빙 후 지속되는 어지럼은 즉시 평가</td></tr><tr><td><strong>외상 후 BPPV</strong></td><td>두부 외상 후 수일</td><td>체위 변화 시 회전성 어지럼</td><td>없음</td><td>경추 손상 배제 후 Dix-Hallpike 양성</td><td>외래 가능</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th>진단</th><th>대표 병력</th><th>핵심 증상</th><th>청력 변화</th><th>특징적 단서</th><th>응급도</th></tr></thead><tbody><tr><td><strong>외림프 누공 (PLF)</strong></td><td>다이빙, 압력손상, blast, slap injury</td><td>vertigo + 오심 + 불균형</td><td>다양</td><td>Valsalva·압력 시 악화</td><td>즉시 의뢰</td></tr><tr><td><strong>Labyrinthine concussion</strong></td><td>둔기 두부 외상, 폭행, 낙상</td><td>dizziness + 불균형</td><td>다양 (SNHL 가능)</td><td>영상·이경 검사상 뚜렷한 구조 손상 없이도 발생 가능</td><td>즉시 의뢰</td></tr><tr><td><strong>측두골 골절</strong></td><td>주요 두부 외상</td><td>vertigo + 출혈</td><td>흔함</td><td>facial palsy, Battle sign, hemotympanum</td><td>즉시 의뢰</td></tr><tr><td><strong>CSF leak</strong></td><td>두개골 외상</td><td>어지럼 + 맑은 이루</td><td>다양</td><td>halo sign은 비특이적; β₂-transferrin은 외림프에도 있으므로 영상·임상 소견과 종합하여 평가</td><td>즉시 의뢰</td></tr><tr><td><strong>내이 감압병 (Inner-ear DCS)</strong></td><td>다이빙(특히 상승 중·직후)</td><td>vertigo ± SNHL</td><td>다양</td><td>잠수 프로파일 이상(급상승·감압 절차 미준수); PLF와 감별 어려움</td><td>즉시 의뢰 (HBOT)</td></tr><tr><td><strong>경추 손상·추골동맥 박리 / 뇌손상 (중추성)</strong></td><td>두경부 외상</td><td>어지럼 + 경부통·신경학적 이상</td><td>없음</td><td>경부통, 보행 곤란, 운동·감각 이상; 경추·혈관 손상 평가 우선</td><td>즉시 의뢰</td></tr><tr><td><strong>급성 음향 외상</strong></td><td>폭발음, 사격</td><td>이명 + 청력 저하 (어지럼 드묾, blast 동반 시 가능)</td><td>있음 (SNHL)</td><td>이경 검사 정상 가능</td><td>당일 청력검사·ENT 평가 <mark style="background-color:red;">(갑작스러운 현저한 난청은 즉시)</mark>; 스테로이드 적응증 판단</td></tr><tr><td><strong>외상성 고막 천공 (단순)</strong></td><td>slap injury, 면봉</td><td>짧은 어지럼 가능; 지속·심한 어지럼은 내이 손상 평가</td><td>경미 (전음성)</td><td>통증 → 출혈</td><td>외래 가능</td></tr><tr><td><strong>귀 압력손상 (mild)</strong></td><td>비행 하강, 다이빙</td><td>이충만감·이통 ± 일시적 어지럼</td><td>경미 (전음성)</td><td>popping sensation</td><td>내이 손상 의심 소견이 없으면 경과 관찰; 다이빙 후 지속되는 어지럼은 즉시 평가</td></tr><tr><td><strong>외상 후 BPPV</strong></td><td>두부 외상 후 수일</td><td>체위 변화 시 회전성 어지럼</td><td>없음</td><td>경추 손상 배제 후 Dix-Hallpike 양성</td><td>외래 가능</td></tr></tbody></table>
 
 ***
 
@@ -69,7 +81,12 @@ flowchart TD
     class K followup
 ```
 
-> _✽음차 검사는 선별 검사로, 정상 소견만으로 내이 손상·감압병을 배제하지 못함. HINTS는 자발안진을 동반한 급성 전정증후군에서 훈련된 검사자만 시행하며, 두경부 외상에서는 경추·혈관 손상 평가를 우선함. 경추 손상 의심 시 head impulse·Dix-Hallpike 등 목 움직임을 유발하는 검사는 시행하지 않음._ <mark style="color:$info;">\[GRACE-3 2023]</mark>
+```mermaid
+flow
+```
+
+> _음차 검사는 선별 검사로, 정상 소견만으로 내이 손상·감압병을 배제하지 못함. HINTS는 자발안진을 동반한 급성 전정증후군에서 훈련된 검사자만 시행하며, 두경부 외상에서는 경추·혈관 손상 평가를 우선함._ \
+> _경추 손상 의심 시 head impulse·Dix-Hallpike 등 목 움직임을 유발하는 검사는 시행하지 않음._&#x20;
 
 <p align="center"><strong>어지럼증 동반 귀 외상 감별 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : JTS 2025; GRACE-3 2023; Divers Alert Network)</mark></em></p>
 
@@ -77,24 +94,26 @@ flowchart TD
 
 ## ■ 이개혈종 Otohematoma
 
-* 귓바퀴 연골막과 연골 사이에 혈액이 고인 상태; 둔상·마찰에 의해 발생
-* 스포츠(권투·레슬링·유도·럭비) 또는 귀 외상 후 흔함
+
+
+* 귓바퀴 연골막과 연골 사이에 혈액이 고인 상태
+* 둔상·마찰에 의해 발생; 스포츠(권투·레슬링·유도·럭비) 또는 귀 외상 후 흔함
 * 합병증 : 치료하지 않으면 섬유화·연골 괴사 → 영구적 변형(cauliflower ear) 발생
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 극심한 통증, 발열, 귀 전체 발적·부종·열감  `연골막염`  `이개 농양`
+* 극심한 통증, 발열, 귀 전체 발적·부종·열감 `연골막염` `이개 농양`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* 크거나(＞2 ㎝) 단단하게 굳기 시작한 혈종  `조직화 혈종`
-* <mark style="background-color:red;">배액·압박 고정 후 재발 (반복 재발 포함)</mark>  `연골 손상`  `압박 고정 실패`
+* 크거나(＞2 ㎝) 단단하게 굳기 시작한 혈종 `조직화 혈종`
+* <mark style="background-color:red;">배액·압박 고정 후 재발 (반복 재발 포함)</mark> `연골 손상` `압박 고정 실패`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 압박 고정 제거 후 귓바퀴가 두꺼워지거나 윤곽이 무뎌짐  `초기 cauliflower ear`  `연골 섬유화`
+* 압박 고정 제거 후 귓바퀴가 두꺼워지거나 윤곽이 무뎌짐 `초기 cauliflower ear` `연골 섬유화`
 
 ## <mark style="color:$warning;">Management</mark>
 
@@ -110,7 +129,7 @@ flowchart TD
    * 재발하면 재배액·고정 방법 재평가
 5. 스포츠 복귀 : 접촉 스포츠는 적어도 약 2주간 회피하고 혈종·상처가 회복된 뒤 의료진 확인 후 복귀. 귓바퀴 보호대(headgear) 착용 권고
 
-<mark style="color:cyan;">**흡인 vs 절개 배액**</mark>
+**흡인 vs 절개 배액**
 
 * 발생 초기(대략 48시간 이내)이고 작고 연성인 혈종은 흡인을 고려할 수 있음
   * 시간·크기만으로 결정하지 않고 응고 여부와 시술 가능성을 함께 평가
@@ -191,22 +210,22 @@ flowchart TD
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 귓바퀴의 절단 또는 광범위한 결손  `이개 절단`
-* 광범위한 연골 손상·결손을 동반한 복합 열상  `복합 이개 열상`
-* 극심한 통증, 발열, 귀 전체 발적·부종·열감  `연골막염`
+* 귓바퀴의 절단 또는 광범위한 결손 `이개 절단`
+* 광범위한 연골 손상·결손을 동반한 복합 열상 `복합 이개 열상`
+* 극심한 통증, 발열, 귀 전체 발적·부종·열감 `연골막염`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* 사람·동물 물림에 의한 열상  `물림 손상`
-* 외이도까지 침범한 열상  `외이도 열상`  `외이도 협착`
-* 열상 부위의 피하 혈종  `이개혈종`
-* 봉합 부위의 발적·부종·통증이 점점 심해짐  `상처 감염`
-* 봉합 부위가 벌어지거나 연골이 다시 드러남  `상처 열개`
+* 사람·동물 물림에 의한 열상 `물림 손상`
+* 외이도까지 침범한 열상 `외이도 열상` `외이도 협착`
+* 열상 부위의 피하 혈종 `이개혈종`
+* 봉합 부위의 발적·부종·통증이 점점 심해짐 `상처 감염`
+* 봉합 부위가 벌어지거나 연골이 다시 드러남 `상처 열개`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 상처 치유 후 귓바퀴 윤곽 변형·두꺼워짐  `연골 변형`
-* 봉합 부위가 점점 솟아오르며 커짐 (특히 귓불)  `켈로이드`
+* 상처 치유 후 귓바퀴 윤곽 변형·두꺼워짐 `연골 변형`
+* 봉합 부위가 점점 솟아오르며 커짐 (특히 귓불) `켈로이드`
 
 ## <mark style="color:$warning;">Management</mark>
 
@@ -257,6 +276,7 @@ flowchart TD
 > ```
 > 오구멘틴 625 ㎎/T   1T   tid   × 3~5d
 > ```
+>
 > 약제 정보: [오구멘틴·625 ㎎](https://www.health.kr/drug/A11A1130A0289)
 >
 > _✽감염이 없는 고위험 물림 손상의 예방적 투약 예시(3\~5일); 감염이 이미 있으면 치료 기간·배농 필요성을 별도 판단. Pasteurella, Eikenella, 혐기균 등 커버. 연골 손상 동반 시 이비인후과 협진, 파상풍·광견병 위험 평가_
@@ -271,7 +291,7 @@ flowchart TD
 > * 상처는 지시받은 방법으로 관리하십시오. 압박 드레싱을 임의로 제거하거나 젖게 하지 말고, 상처 세척 시점은 재진 때 확인하십시오.
 > * 봉합 부위를 베개로 누르지 않도록 반대쪽으로 누워 주무십시오.
 > * 실밥은 보통 5일 전후에 제거합니다.
-> * <mark style="color:blue;">[오구멘틴](https://www.health.kr/drug/A11A1130A0289)</mark>을 처방받았다면 식사 시작 때 복용하십시오. 페니실린계 중증 알레르기 또는 이 약 복용 후 황달·간기능 이상 병력이 있으면 복용 전 반드시 알리십시오.
+> * [<mark style="color:blue;">오구멘틴</mark>](https://www.health.kr/drug/A11A1130A0289)을 처방받았다면 식사 시작 때 복용하십시오. 페니실린계 중증 알레르기 또는 이 약 복용 후 황달·간기능 이상 병력이 있으면 복용 전 반드시 알리십시오.
 
 > **언제 다시 병원을 방문해야 하나요?**
 >
@@ -292,21 +312,21 @@ flowchart TD
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 원판(단추형) 배터리  `알칼리 액화 괴사`
-* 바늘, 깨진 유리 조각 등 날카로운 이물  `외이도·고막 관통 손상`
-* 구역·구토, 안진, 심한 어지럼, 청력 급감  `중이·내이 손상`
+* 원판(단추형) 배터리 `알칼리 액화 괴사`
+* 바늘, 깨진 유리 조각 등 날카로운 이물 `외이도·고막 관통 손상`
+* 구역·구토, 안진, 심한 어지럼, 청력 급감 `중이·내이 손상`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* 심한 통증 또는 외이도 부종  `외이도 손상`
-* 첫 제거 시도 실패(특히 소아) 또는 이전 제거 시도 실패 전력  `외이도 부종 악화`
-* 이물 제거 후 확인된 고막·외이도 손상  `외상성 고막 천공`  `외이도 열상`
-* 협조가 어려운 소아의 깊은 이물  `외이도·고막 손상`
+* 심한 통증 또는 외이도 부종 `외이도 손상`
+* 첫 제거 시도 실패(특히 소아) 또는 이전 제거 시도 실패 전력 `외이도 부종 악화`
+* 이물 제거 후 확인된 고막·외이도 손상 `외상성 고막 천공` `외이도 열상`
+* 협조가 어려운 소아의 깊은 이물 `외이도·고막 손상`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 이물 제거 후 통증·분비물 지속  `이차 감염`  `외이염`
-* 이물 제거 후 반대쪽 귀 또는 코의 악취 분비물  `동반 이물`
+* 이물 제거 후 통증·분비물 지속 `이차 감염` `외이염`
+* 이물 제거 후 반대쪽 귀 또는 코의 악취 분비물 `동반 이물`
 
 ## <mark style="color:green;">Pinna 이물</mark>
 
@@ -405,6 +425,9 @@ flowchart TD
     class Done followup
 ```
 
+```mermaid
+```
+
 <p align="center"><strong>외이도 이물 처치 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Queensland Health 2025)</mark></em></p>
 
 ***
@@ -424,6 +447,7 @@ flowchart TD
 > 에스로반연고 2% 10 g/tube   소량 bid   × 5~7d
 >   (국한된 표재성 감염 병변이 동반된 경우에만 선택적 추가)
 > ```
+>
 > 약제 정보: [팔렉신·500 ㎎](https://health.kr/drug/A11A0570A0301) · [에스로반연고·2%](https://www.health.kr/drug/A11A2190A0223)
 >
 > _✽경미하고 국한된 표재성 감염은 국소제만으로 치료 가능하며, 경구제·외용제를 일률 병용하지 않음. 외용 연고를 외이도 깊숙이 넣지 않음. 에스로반연고는 신질환 환자와 mupirocin·polyethylene glycol 함유 연고에 과민반응 병력이 있는 환자에게 금기이며, 손상된 피부에 장기간 사용하지 않음. 연골부 피어싱 감염은 Pseudomonas 비중이 높아 cephalexin이 부적절할 수 있음 - fluoroquinolone 고려. <mark style="background-color:red;">연골막염으로 진행하면(심한 통증·발열·귀 전체 발적) 경구 fluoroquinolone 또는 IV 항생제가 필요할 수 있으므로 즉시 의뢰</mark>_
@@ -454,22 +478,22 @@ flowchart TD
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 감각신경성 난청  `내이 손상`  `외림프 누공`
-* 지속되거나 심한 어지럼·안진  `외림프 누공`  `등골 아탈구`
-* 면봉·귀이개 등에 직접 찔린 후 어지럼·청력 저하  `등골 아탈구`  `외림프 누공`
-* 안면마비  `측두골 골절`
-* 두부 외상 후 맑은 이루  `CSF 이루`
+* 감각신경성 난청 `내이 손상` `외림프 누공`
+* 지속되거나 심한 어지럼·안진 `외림프 누공` `등골 아탈구`
+* 면봉·귀이개 등에 직접 찔린 후 어지럼·청력 저하 `등골 아탈구` `외림프 누공`
+* 안면마비 `측두골 골절`
+* 두부 외상 후 맑은 이루 `CSF 이루`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* 큰 천공, 가장자리(marginal) 또는 후상부 천공  `이소골 손상`  `진주종`
-* 천공 크기에 비해 심한 청력 저하(전음성) 또는 심하게 지속되는 이명  `이소골 연쇄 단절`  `내이 손상`
-* 이루 발생  `2차 세균 감염`
+* 큰 천공, 가장자리(marginal) 또는 후상부 천공 `이소골 손상` `진주종`
+* 천공 크기에 비해 심한 청력 저하(전음성) 또는 심하게 지속되는 이명 `이소골 연쇄 단절` `내이 손상`
+* 이루 발생 `2차 세균 감염`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 4\~6주 재평가 시 크기 감소·회복 소견 없음  `자연 치유 지연`
-* 2\~3개월 경과 후에도 자연 치유되지 않음  `영구 천공`
+* 4\~6주 재평가 시 크기 감소·회복 소견 없음 `자연 치유 지연`
+* 2\~3개월 경과 후에도 자연 치유되지 않음 `영구 천공`
 
 ## <mark style="color:green;">검사</mark>
 
@@ -524,10 +548,10 @@ flowchart TD
 * 고막 천공 시 점이제 원칙
   * aminoglycoside 계열(gentamicin, tobramycin, neomycin)은 천공을 통해 내이로 유입될 경우 감각신경성 난청을 유발하므로 절대 금기
   * 고막 천공 상태에서는 이독성이 없는 fluoroquinolone 점이제를 우선 선택함
-* ofloxacin 0.3% : 성인 1회 6\~10 방울 bid, 점이 후 약 10분간 이욕 <mark style="color:blue;">\[[에펙신이용액](https://health.kr/drug/A11A0341A0014)]</mark>
+* ofloxacin 0.3% : 성인 1회 6\~10 방울 bid, 점이 후 약 10분간 이욕 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에펙신이용액</mark>](https://health.kr/drug/A11A0341A0014)<mark style="color:blue;">]</mark>
   * 화농성 이루·오염 손상의 처방 예시는 7\~10일이며, 경과에 따라 조정
   * 허가 적응증은 중이염·외이염으로, 비감염성 외상성 천공의 오염 예방 사용은 허가 외 사용에 해당함
-* ciprofloxacin + fluocinolone <mark style="color:blue;">\[[세트락살플러스](https://health.kr/drug/A11AOOOOO7764)]</mark>는 급성 외이염(7세 이상) 허가 제제이나, 고막 천공·중이염에서 안전성·유효성 미확립으로 대체 처방으로 권하지 않음. ofloxacin을 사용할 수 없다면 의뢰 고려
+* ciprofloxacin + fluocinolone <mark style="color:blue;">\[</mark>[<mark style="color:blue;">세트락살플러스</mark>](https://health.kr/drug/A11AOOOOO7764)<mark style="color:blue;">]</mark>는 급성 외이염(7세 이상) 허가 제제이나, 고막 천공·중이염에서 안전성·유효성 미확립으로 대체 처방으로 권하지 않음. ofloxacin을 사용할 수 없다면 의뢰 고려
 
 ### <mark style="color:orange;">고막성형술 (Tympanoplasty)</mark>
 
@@ -562,9 +586,10 @@ flowchart TD
 > 타이레놀 500 ㎎/T          1T           q6~8h prn         × 3d (통증 시)
 > ※ 속방형 저용량 처방례. 제품별 금기 확인; 다른 acetaminophen 함유 제품과 중복 복용하지 않음
 > ```
+>
 > 약제 정보: [에펙신이용액·0.3%](https://health.kr/drug/A11A0341A0014) · [타이레놀·500 ㎎](https://health.kr/drug/2021082400002)
 >
-> _✽성인 처방 예시. 감염 치료는 중이염·외이염 허가 범위와 임상 양상을 확인하며, 비감염성 오염 손상의 예방 투여는 허가 외 사용. 고막 천공 시 aminoglycoside·이독성 점이제 피함; 비이독성 fluoroquinolone 단일제 우선. 약병을 손으로 잡아 체온에 가깝게 데우고, 발열·통증 악화 시 재내원. 진통제의 금기·주의는 ☞ [통증](../220_/001_-pain.md) 참조_
+> _✽성인 처방 예시. 감염 치료는 중이염·외이염 허가 범위와 임상 양상을 확인하며, 비감염성 오염 손상의 예방 투여는 허가 외 사용. 고막 천공 시 aminoglycoside·이독성 점이제 피함; 비이독성 fluoroquinolone 단일제 우선. 약병을 손으로 잡아 체온에 가깝게 데우고, 발열·통증 악화 시 재내원. 진통제의 금기·주의는 ☞_ [_통증_](../220_/001_-pain.md) _참조_
 
 ***
 
@@ -623,20 +648,20 @@ flowchart TD
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 감각신경성 난청  `내이 압력손상`  `외림프 누공`
-* 지속적인 어지럼·안진  `내이 압력손상`  `외림프 누공`
-* 다이빙 상승 중·직후 발생한 청력 손실·어지럼  `내이 감압병`  `내이 압력손상`
-* 다이빙 후 의식 변화, 마비·감각 이상, 호흡곤란, 흉통  `동맥 가스 색전증`  `감압병`
+* 감각신경성 난청 `내이 압력손상` `외림프 누공`
+* 지속적인 어지럼·안진 `내이 압력손상` `외림프 누공`
+* 다이빙 상승 중·직후 발생한 청력 손실·어지럼 `내이 감압병` `내이 압력손상`
+* 다이빙 후 의식 변화, 마비·감각 이상, 호흡곤란, 흉통 `동맥 가스 색전증` `감압병`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* 다이빙 후 수 시간 이상 지속되는 이통·먹먹함, 또는 귀 출혈·분비물  `중이 압력손상`  `고막 천공`
-* 증상이 48\~72시간 이상 지속되거나 악화  `중이 삼출`  `고막 손상`
+* 다이빙 후 수 시간 이상 지속되는 이통·먹먹함, 또는 귀 출혈·분비물 `중이 압력손상` `고막 천공`
+* 증상이 48\~72시간 이상 지속되거나 악화 `중이 삼출` `고막 손상`
 * <mark style="background-color:red;">이경 검사상 고막 천공</mark>
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 반복 발생  `알레르기비염`  `만성 부비동염`  `귀인두관기능부전`
+* 반복 발생 `알레르기비염` `만성 부비동염` `귀인두관기능부전`
 
 ## <mark style="color:$warning;">Management</mark>
 
@@ -671,7 +696,7 @@ flowchart TD
 
 * 성인에서 비행기 출발 30분 전 pseudoephedrine 120 ㎎ 복용 시 이통 감소 <mark style="color:$info;">\[Ann Emerg Med 1994]</mark>
   * 소아에서는 효과가 입증되지 않음 <mark style="color:$info;">\[Arch Pediatr Adolesc Med 1999]</mark>
-  * 연구의 120 ㎎ 1회량은 <mark style="color:blue;">[슈다페드](https://health.kr/drug/A11A0500A0112)</mark> 정제의 성인 허가 1회량(30\~60 ㎎)을 초과함. 연구 결과를 정제 2정의 일률적 처방으로 적용하지 않음
+  * 연구의 120 ㎎ 1회량은 [<mark style="color:blue;">슈다페드</mark>](https://health.kr/drug/A11A0500A0112) 정제의 성인 허가 1회량(30\~60 ㎎)을 초과함. 연구 결과를 정제 2정의 일률적 처방으로 적용하지 않음
 * 코막힘 동반 시 pseudoephedrine 30\~60 ㎎, 1일 3\~4회 범위에서 필요시 단기간(예: 3\~5일) 사용. 최소 4시간 간격, 최대 240 ㎎/d
   * 압력손상 자체의 회복 효과는 입증되지 않음
 
@@ -680,12 +705,12 @@ flowchart TD
 * 코막힘 완화를 위해 선택적으로 사용하며, 비강 분무 단독의 귀 압력손상 예방 효과는 불확실함 <mark style="color:$info;">\[Am J Emerg Med 1998]</mark>
 * 제품별 용법을 따르며, 반동성 비충혈 예방을 위해 단기간(예: 3일 이내) 사용
 * 슈다페드는 다른 교감신경흥분제 투여 중인 환자에게 금기이므로 비강 혈관수축제와 병용하지 않음
-* xylometazoline 0.1% : 만 12세 이상 <mark style="color:blue;">\[[오트리빈멘톨](https://health.kr/drug/A11ALLLLL0153)]</mark>
+* xylometazoline 0.1% : 만 12세 이상 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오트리빈멘톨</mark>](https://health.kr/drug/A11ALLLLL0153)<mark style="color:blue;">]</mark>
   * 금기 : 약 성분 과민반응, MAO 억제제 복용 중 또는 중단 후 2주 이내, 폐쇄각 녹내장, 건성·위축성 비염, 크롬친화세포종, 전립선 비대증, 경접형동 뇌하수체절제술 또는 뇌경질막이 노출되는 수술 후
   * 신중 투여 : 삼환계·사환계 항우울제 투여 중, 고혈압·심장질환·당뇨병·갑상선질환
-* oxymetazoline : 만 6세 이상 <mark style="color:blue;">\[[레스피비엔](https://health.kr/drug/A11ALLLLL0015)]</mark>
+* oxymetazoline : 만 6세 이상 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레스피비엔</mark>](https://health.kr/drug/A11ALLLLL0015)<mark style="color:blue;">]</mark>
   * 금기 : 약 성분(특히 벤잘코늄염화물) 과민반응, MAO 억제제·삼환계 항우울제·마프로틸린·혈압 상승제 투여 중, 녹내장(특히 폐쇄각), 건조성 비염, 전립선 비대로 인한 배뇨곤란, 급성 관상동맥질환·심장 천식, 경접형동 뇌하수체절제술 후
-* phenylephrine 0.5% : 만 7세 이상 <mark style="color:blue;">\[[시네프린나잘](https://www.health.kr/drug/2011040500003)]</mark>
+* phenylephrine 0.5% : 만 7세 이상 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">시네프린나잘</mark>](https://www.health.kr/drug/2011040500003)<mark style="color:blue;">]</mark>
   * 금기 : 약 성분 과민반응, MAO 억제제 복용 중 또는 중단 후 2주 이내
   * 신중 투여 : 고혈압·심장질환·당뇨병·갑상선질환·녹내장, 프로필렌글리콜 과민반응 병력
 
@@ -711,11 +736,11 @@ _✽갑작스러운 심한 두통·시각장애·혼돈·경련 등이 발생하
 
 <mark style="color:cyan;">**진통제**</mark>
 
-* acetaminophen 속방형 : 500\~1,000 ㎎, 필요시 4\~6시간 간격으로 1일 3\~4회; 모든 함유 제품을 합산하여 일반 성인 최대 4,000 ㎎/d, 반복·장기 사용은 통상 3,000 ㎎/d 이하를 보수적으로 권장 <mark style="color:blue;">\[[타이레놀](https://health.kr/drug/2021082400002)]</mark>
+* acetaminophen 속방형 : 500\~1,000 ㎎, 필요시 4\~6시간 간격으로 1일 3\~4회; 모든 함유 제품을 합산하여 일반 성인 최대 4,000 ㎎/d, 반복·장기 사용은 통상 3,000 ㎎/d 이하를 보수적으로 권장 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>
   * 소화성궤양, 심한 간장애·신장애·심장기능저하, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 복용 등 해당 제품의 투여 금기를 먼저 확인. 금기 환자에게 단순 감량하거나 NSAID 대신 자동 대체하지 않음 (☞ [통증](../220_/001_-pain.md))
   * 고령·쇠약·저체중·영양불량·지속적인 과음 등에서는 체중·위험요인·사용기간에 따라 감량. 간경변에서는 통상 최대 2,000 ㎎/d로 제한하되 심한 간장애의 금기와 구분
-  * <mark style="color:blue;">[타이레놀ER](https://health.kr/drug/2022020300026)</mark> 650 ㎎의 대표 허가 용법은 12세 이상에서 1회 2정, 최소 8시간 간격, 최대 6정(3,900 ㎎)/d. 낮은 총량이 필요한 경우 속방형 등으로 개별화하며, 서방정을 쪼개거나 씹지 않음
-* ibuprofen : 200\~[400 ㎎](https://www.health.kr/drug/A11A0500A0131), 1일 3\~4회 필요시; 최소 유효 용량·최단기간 사용하며 위장관 출혈·신장애·탈수·천식 병력 및 다른 NSAID 중복 등을 확인 (☞ [통증](../220_/001_-pain.md)) <mark style="color:blue;">\[[부루펜](https://health.kr/drug/A11A0500A0097)]</mark>
+  * [<mark style="color:blue;">타이레놀ER</mark>](https://health.kr/drug/2022020300026) 650 ㎎의 대표 허가 용법은 12세 이상에서 1회 2정, 최소 8시간 간격, 최대 6정(3,900 ㎎)/d. 낮은 총량이 필요한 경우 속방형 등으로 개별화하며, 서방정을 쪼개거나 씹지 않음
+* ibuprofen : 200\~[400 ㎎](https://www.health.kr/drug/A11A0500A0131), 1일 3\~4회 필요시; 최소 유효 용량·최단기간 사용하며 위장관 출혈·신장애·탈수·천식 병력 및 다른 NSAID 중복 등을 확인 (☞ [통증](../220_/001_-pain.md)) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://health.kr/drug/A11A0500A0097)<mark style="color:blue;">]</mark>
 
 ### <mark style="color:orange;">수술</mark>
 
@@ -737,6 +762,7 @@ _✽갑작스러운 심한 두통·시각장애·혼돈·경련 등이 발생하
 > ```
 > 슈다페드 60 ㎎/T   1T   이륙 30분~1시간 전 1회
 > ```
+>
 > 약제 정보: [슈다페드·60 ㎎](https://health.kr/drug/A11A0500A0112)
 >
 > _✽비충혈 완화를 위한 허가 용량 내 예시이며, 60 ㎎ 1회 투여의 항공 압력손상 예방 효과는 직접 입증되지 않음. 연구 용량 120 ㎎은 허가 1회량을 초과하므로 일률 적용하지 않음. 다른 교감신경흥분제 투여 중에는 금기이므로 비강 혈관수축제와 병용하지 않음. URI 심한 경우 탑승 연기 고려. 소아에서는 경구 pseudoephedrine의 이통 예방 효과가 입증되지 않음. 장시간 비행에서는 하강 시점까지의 약효 지속을 고려하여 복용 시점을 개별화하며, 추가 복용 시 최소 4시간 간격·1일 최대 4회·240 ㎎/d를 준수. 이는 허가 용법을 적용한 안내이며 착륙 전 추가 복용의 압력손상 예방 효과가 직접 입증된 것은 아님_
@@ -746,6 +772,7 @@ _✽갑작스러운 심한 두통·시각장애·혼돈·경련 등이 발생하
 > ```
 > 오트리빈멘톨0.1%분무제   1 puff/비공   tid prn   × 3d
 > ```
+>
 > 약제 정보: [오트리빈멘톨·0.1%](https://health.kr/drug/A11ALLLLL0153)
 >
 > _✽xylometazoline 0.1%의 코막힘 완화 예시. 최소 8시간 간격·1일 최대 3회, 귀 압력손상 예방 효과는 불확실함. 경구 pseudoephedrine과 병용하지 않음. MAO 억제제 복용 중 또는 중단 후 2주 이내, 폐쇄각 녹내장, 건성·위축성 비염, 전립선 비대증, 크롬친화세포종, 경접형동 뇌하수체절제술 또는 뇌경질막이 노출되는 수술 후에는 금기. 반동성 비충혈 예방을 위해 단기간 사용_
@@ -756,6 +783,7 @@ _✽갑작스러운 심한 두통·시각장애·혼돈·경련 등이 발생하
 > 슈다페드 60 ㎎/T   1T   tid~qid prn   × 3~5d
 > 부루펜 200 ㎎/T    1회 2T tid prn    × 3d
 > ```
+>
 > 약제 정보: [슈다페드·60 ㎎](https://health.kr/drug/A11A0500A0112) · [부루펜·200 ㎎](https://health.kr/drug/A11A0500A0097)
 >
 > _✽슈다페드는 코막힘 완화를 위한 선택적 처방이며 최소 4시간 간격·최대 240 ㎎/d, 투여 금기 확인. 하품·삼킴을 우선하고 반복 Valsalva는 일률 권하지 않음. 지속·심한 어지럼·안진·갑작스러운 난청 시 즉시 전문 평가_
@@ -803,20 +831,20 @@ _✽갑작스러운 심한 두통·시각장애·혼돈·경련 등이 발생하
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 폭발음·사격 직후 현저하거나 갑작스러운 청력 감소  `급성 음향 외상`
-* 감각신경성 난청과 지속되는 어지럼 동반  `내이 손상`  `외림프 누공`
-* 폭발 후 호흡곤란·기침·흉통 또는 복통  `폭발 폐 손상`  `폭발 장 손상`
+* 폭발음·사격 직후 현저하거나 갑작스러운 청력 감소 `급성 음향 외상`
+* 감각신경성 난청과 지속되는 어지럼 동반 `내이 손상` `외림프 누공`
+* 폭발 후 호흡곤란·기침·흉통 또는 복통 `폭발 폐 손상` `폭발 장 손상`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* 큰 소음·폭발 후 새로 생긴 경미한 청력 저하 또는 지속되는 먹먹함  `급성 음향 외상`  `일시적 역치 변동`
-* 큰 소음·폭발 후 새로 생긴 이명  `급성 음향 외상`
+* 큰 소음·폭발 후 새로 생긴 경미한 청력 저하 또는 지속되는 먹먹함 `급성 음향 외상` `일시적 역치 변동`
+* 큰 소음·폭발 후 새로 생긴 이명 `급성 음향 외상`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 청력 저하 없이 수일 이상 지속되는 이명  `소음성 이명`
-* 소음 노출자의 점진적 청력 저하, 대화 알아듣기 어려움  `소음성 난청(NIHL)`
-* 청력검사는 정상이나 시끄러운 곳에서 말소리 이해가 어려움  `기능적 청취 어려움`
+* 청력 저하 없이 수일 이상 지속되는 이명 `소음성 이명`
+* 소음 노출자의 점진적 청력 저하, 대화 알아듣기 어려움 `소음성 난청(NIHL)`
+* 청력검사는 정상이나 시끄러운 곳에서 말소리 이해가 어려움 `기능적 청취 어려움`
 
 ## <mark style="color:$warning;">Management</mark>
 
@@ -829,7 +857,7 @@ _✽갑작스러운 심한 두통·시각장애·혼돈·경련 등이 발생하
 
 * 급성 음향 외상 : 조기 청력검사로 손상 정도를 평가하고 스테로이드 적응증 판단. 조기 치료가 유리하다는 관찰연구가 있으나, 24\~48시간 또는 72시간을 절대적인 치료 cutoff로 사용하지 않음
 * 스테로이드
-  * prednisolone 1 ㎎/㎏/d(최대 60 ㎎/d), 1일 1회 아침 × 7\~10d <mark style="color:blue;">\[[소론도](https://health.kr/drug/A11A4290B0015)]</mark>를 고려할 수 있음
+  * prednisolone 1 ㎎/㎏/d(최대 60 ㎎/d), 1일 1회 아침 × 7\~10d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">소론도</mark>](https://health.kr/drug/A11A4290B0015)<mark style="color:blue;">]</mark>를 고려할 수 있음
     * JTS 2025의 prednisone 60 ㎎/d × 10d 예시에 동등 용량의 prednisolone을 적용한 요법이며, 급성 음향 외상 치료는 허가 외 사용 <mark style="color:$info;">\[JTS 2025]</mark>
   * 단기 요법 후 감량을 일률적으로 요구하지 않음
     * JTS 2025는 위 10일 요법의 의무적 감량 요구를 삭제했으며, ESE/Endocrine Society 2024는 일반적으로 3\~4주 미만 투여에서 부신억제 예방 목적의 감량이 불필요하다고 권고 <mark style="color:$info;">\[ESE/Endocrine Society 2024]</mark>
@@ -871,6 +899,7 @@ _✽갑작스러운 심한 두통·시각장애·혼돈·경련 등이 발생하
 > ```
 > 소론도 5 ㎎/T   12T   qd 아침 식후   × 10d
 > ```
+>
 > 약제 정보: [소론도·5 ㎎](https://health.kr/drug/A11A4290B0015)
 >
 > _✽prednisolone 60 ㎎/d × 10d의 허가 외 사용 예시. 60 ㎏ 미만은 1 ㎎/㎏/d(최대 60 ㎎/d) 범위에서 개별 결정. 단기 요법의 감량은 필수가 아니며 기존 장기·반복 투여 이력 등 고려. 청력검사·당일 이비인후과 평가를 병행하고 당뇨·궤양·고혈압·감염 위험 확인. 지연 내원해도 치료 가능성을 평가함_
@@ -1001,7 +1030,7 @@ _✽갑작스러운 심한 두통·시각장애·혼돈·경련 등이 발생하
 * **면봉·핀셋·머리핀으로 밀거나 파내지 마십시오.** 이물이 더 깊이 들어가거나 고막이 뚫릴 수 있습니다.
 * **귀를 손가락으로 후비지 마십시오.** 외이도 피부에 상처가 생겨 감염 위험이 높아집니다.
 * **콩·씨앗·나무 조각 등 식물성 이물에 물을 넣지 마십시오.** 물을 흡수하여 크게 부풀어 오르면 제거가 훨씬 어려워집니다.
-* <mark style="background-color:red;">**원판(단추형) 배터리는 물로 씻어 내지 마십시오.** 물기가 닿으면 반응이 빨라집니다. **즉시 응급실**에서 제거해야 귀 조직 괴사를 막을 수 있습니다.</mark>
+* <mark style="background-color:red;">**원판(단추형) 배터리는 물로 씻어 내지 마십시오.**</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">물기가 닿으면 반응이 빨라집니다.</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">**즉시 응급실**</mark><mark style="background-color:red;">에서 제거해야 귀 조직 괴사를 막을 수 있습니다.</mark>
 * **스스로 꺼내려고 시도하지 마십시오.** 반복 시도는 외이도를 붓게 만들어 병원에서의 제거를 더 어렵게 합니다.
 
 #### <mark style="color:$primary;">이럴 때는 즉시 병원(응급실)을 방문하세요</mark>

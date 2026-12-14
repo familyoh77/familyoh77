@@ -98,7 +98,7 @@ flowchart TD
 * 증상 : 이착륙·수중 입수 시 귀 통증·충만감·일시적 청력 저하; 회복 후 정상
 * 고막 출혈·삼출액·고막 파열(barotrauma) 동반 시 의뢰; 청력 저하·현훈·이명이 동반되면 내이 압력손상을 의심하여 즉시 평가
 
-## <mark style="color:green;">Management</mark>
+## <mark style="color:$warning;">Management</mark>
 
 * 상기도 감염·활동성 알레르기 시 비행·잠수 가급적 회피
 * 비행 예방 : 이착륙, 특히 착륙 하강 중 삼킴·하품·저작과 부드러운 압력 평형 반복이 기본
@@ -120,7 +120,7 @@ flowchart TD
 * 임신 중에는 폐쇄성 ETD(임신 후기 점막 부종 등)와 개방성 ETD가 모두 발생할 수 있음
 * 임신 중 발생하는 이관 증상은 분만 후 대부분 자연 소실됨
 
-## <mark style="color:green;">Management</mark>
+## <mark style="color:$warning;">Management</mark>
 
 * 약물 사용보다 보존적 요법 우선
   * 폐쇄성 ETD : 부드러운 Valsalva와 생리식염수 비강 세척; 증상 지속 시 의뢰
@@ -226,7 +226,7 @@ flowchart TD
 * 박동성 이명("심장 뛰는 소리")이 들리나요? → **혈관성 원인** (vascular evaluation 필요)
 {% endhint %}
 
-## <mark style="color:green;">Management</mark>
+## <mark style="color:$warning;">Management</mark>
 
 ### <mark style="color:orange;">치료 방침</mark>
 
