@@ -143,6 +143,10 @@ flow
 * 감염이 없는 단순 이개혈종에서 예방적 경구 항생제를 일률적으로 투여할 근거는 부족함
   * 흡인 또는 절개 배액 여부만으로 항생제 필요성을 결정하지 않음
 * 오염·개방창·연골 노출·면역 저하 등 고위험 상황에서는 예방적 항생제를 선택적으로 고려하며, 오염원·상처 특성·환자 위험도에 따라 약제 선택
+  * <mark style="background-color:red;">피부 상재균(포도알균·연쇄알균) 대상 : cephalexin</mark> <mark style="color:blue;background-color:red;">\[</mark>[<mark style="color:blue;background-color:red;">팔렉신</mark>](https://health.kr/drug/A11A0570A0301)<mark style="color:blue;background-color:red;">]</mark> <mark style="background-color:red;">또는 amoxicillin/clavulanate</mark> <mark style="color:blue;background-color:red;">\[</mark>[<mark style="color:blue;background-color:red;">오구멘틴</mark>](https://www.health.kr/drug/A11A1130A0289)<mark style="color:blue;background-color:red;">]</mark>
+  * <mark style="background-color:red;">사람·동물 물림 : amoxicillin/clavulanate</mark> <mark style="color:blue;background-color:red;">\[</mark>[<mark style="color:blue;background-color:red;">오구멘틴</mark>](https://www.health.kr/drug/A11A1130A0289)<mark style="color:blue;background-color:red;">]</mark> (☞ [물림](../230_/204_-bites.md))
+  * <mark style="background-color:red;">MRSA 위험 : TMP/SMX</mark> <mark style="color:blue;background-color:red;">\[</mark>[<mark style="color:blue;background-color:red;">셉트린</mark>](https://health.kr/drug/A11A0500A0065)<mark style="color:blue;background-color:red;">]</mark> <mark style="background-color:red;">또는 clindamycin</mark> <mark style="color:blue;background-color:red;">\[</mark>[<mark style="color:blue;background-color:red;">훌그램</mark>](https://health.kr/drug/A11A1270A0184)<mark style="color:blue;background-color:red;">]</mark><mark style="background-color:red;">; 둘 다 녹농균은 커버하지 않음</mark>
+  * <mark style="background-color:red;">피어싱 등 연골부 관통 손상 : 녹농균을 고려해 ciprofloxacin</mark> <mark style="color:blue;background-color:red;">\[</mark>[<mark style="color:blue;background-color:red;">베아신</mark>](https://health.kr/drug/2016040100009)<mark style="color:blue;background-color:red;">]</mark> <mark style="background-color:red;">(성인)</mark>
   * 피어싱 관련 연골막염의 녹농균 위험을 일반 외상성 혈종에 동일하게 적용하지 않음
   * 소아 amoxicillin/clavulanate는 피부 상재균을 대상으로 한 선택이며, 항녹농균 치료의 대체제가 아님. 연골막염·농양 또는 녹농균 감염 의심 시 전문과 의뢰
   * 소아에서 전신 fluoroquinolone의 일상적 1차 사용은 피함. 적절한 대안이 없는 감염에서는 전문과가 유익성/위험성과 품목별 허가를 확인하여 개별 판단 <mark style="color:$info;">\[AAP 2016]</mark>
@@ -167,7 +171,7 @@ flow
 > (예방적 항생제 일률 처방 없음 - 배액·고정 및 24~48시간 내 재평가)
 > ```
 >
-> _✽오염·개방창·면역 저하 등 고위험 상황에서는 예방적 항생제를 개별 결정. 소아 amoxicillin/clavulanate는 피부 상재균을 대상으로 한 선택이며 항녹농균 치료의 대체제가 아님. 연골막염·농양 또는 녹농균 감염 의심 시 전문과 의뢰_
+> _✽오염·개방창·면역 저하 등 고위험 상황에서는 예방적 항생제를 개별 결정. <mark style="background-color:red;">약제 선택은 본문 「항생제」 참조</mark>. 연골막염·농양 또는 녹농균 감염 의심 시 전문과 의뢰_
 
 > **처방례 2. 연골막염 의심 (극심한 통증·발열·귀 전체 발적)**
 >
