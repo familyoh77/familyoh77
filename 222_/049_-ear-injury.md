@@ -12,8 +12,7 @@
 ### <mark style="color:orange;">폭행·사고 관련 의심 시 기록</mark>
 
 * <mark style="background-color:red;">다음 상황에서는 초진 시 해당 항목을 의무 기록에 반드시 기재하고, 가능하면 사진을 촬영·보관함 (법적 분쟁 대비)</mark>
-
-- 다음 상황에서는 초진 시 아래 항목을 반드시 의무 기록에 기재하고 가능하면 사진 촬영·보관 (법적 분쟁 대비)
+* 다음 상황에서는 초진 시 아래 항목을 반드시 의무 기록에 기재하고 가능하면 사진 촬영·보관 (법적 분쟁 대비)
 
 1. 폭행·가정 폭력 의심 : 혈종 위치·범위, 주변 피부 손상, 혈흔 상태, 내원 경위 및 설명의 일치성
 2. 아동 이물 : 이물의 종류·위치, 보호자 진술, 반대쪽 귀·코 동반 이물 여부
@@ -23,20 +22,19 @@
 6. 고막 천공 (외상·폭행) : 천공의 위치(사분면: 전상/전하/후상/후하) 및 크기(고막 전체 면적 대비 % 또는 사분면 기술), 천공의 형태(방사형·불규칙형); <mark style="background-color:red;">혈흔·이물 유무</mark>; 이소골 이환 의심 여부
 7. 귀 외상 : <mark style="background-color:red;">초진 시 음차 검사(Weber/Rinne) 결과</mark>
    * <mark style="background-color:red;">확정 진단 도구는 아니나 순음청력검사(PTA)·영상 검사 전에 전음성/감각신경성 여부를 가늠하는 초진 소견으로, 법적 분쟁 시 근거자료가 될 수 있음</mark>
-
-1) 폭행·가정 폭력 의심 : 혈종 위치·범위, 주변 피부 손상, 혈흔 상태, 내원 경위 및 설명의 일치성
-2) 아동 이물 : 이물의 종류·위치, 보호자 진술, 반대쪽 귀·코 동반 이물 여부
-3) 직업성 소음성 난청 (NIHL) : 작업 환경·노출 기간·보호구 사용 여부, 기저 청력 검사 결과
-4) 단추형 배터리 손상 : 발견 시각, 배터리 종류·크기, 응급실 이송 시각, 조직 손상
-5) 다이빙·잠수 사고 : 잠수 깊이·시간, 상승 속도, 감압 절차 준수 여부, 동반 증상 발생 시각
-6) 고막 천공 (외상·폭행) : 천공의 위치(사분면: 전상/전하/후상/후하) 및 크기(고막 전체 면적 대비 % 또는 사분면 기술), 천공의 형태(방사형·불규칙형); 혈흔 유무; 이소골 이환 의심 여부
-7) 귀 외상 : 청력 평가 - 초진 시 음차 검사(Weber/Rinne) 결과를 기록
-   * 확정 진단 도구는 아니나, 영상 검사·순음청력검사(PTA) 시행 전 전음성/감각신경성 방향성을 파악하는 초진 소견으로서 추후 법적 분쟁 시 근거자료가 될 수 있음
+8. 폭행·가정 폭력 의심 : 혈종 위치·범위, 주변 피부 손상, 혈흔 상태, 내원 경위 및 설명의 일치성
+9. 아동 이물 : 이물의 종류·위치, 보호자 진술, 반대쪽 귀·코 동반 이물 여부
+10. 직업성 소음성 난청 (NIHL) : 작업 환경·노출 기간·보호구 사용 여부, 기저 청력 검사 결과
+11. 단추형 배터리 손상 : 발견 시각, 배터리 종류·크기, 응급실 이송 시각, 조직 손상
+12. 다이빙·잠수 사고 : 잠수 깊이·시간, 상승 속도, 감압 절차 준수 여부, 동반 증상 발생 시각
+13. 고막 천공 (외상·폭행) : 천공의 위치(사분면: 전상/전하/후상/후하) 및 크기(고막 전체 면적 대비 % 또는 사분면 기술), 천공의 형태(방사형·불규칙형); 혈흔 유무; 이소골 이환 의심 여부
+14. 귀 외상 : 청력 평가 - 초진 시 음차 검사(Weber/Rinne) 결과를 기록
+    * 확정 진단 도구는 아니나, 영상 검사·순음청력검사(PTA) 시행 전 전음성/감각신경성 방향성을 파악하는 초진 소견으로서 추후 법적 분쟁 시 근거자료가 될 수 있음
 
 ### <mark style="color:orange;">귀 응급 상황 권장 대응 시점</mark>
 
 {% hint style="info" %}
-아래 시간은 절대적 cutoff가 아니라 권장 목표 시점임. \
+아래 시간은 절대적 cutoff가 아니라 권장 목표 시점임.\
 이 시간을 넘겼다고 처치가 무의미해지는 것은 아니며, 핵심은 "가능한 한 지연 없이" 대응하는 것임
 {% endhint %}
 
@@ -59,34 +57,32 @@
 ```mermaid
 flowchart TD
     A["귀 외상·어지럼"] --> R["안면마비·맑은 이루·중증 두경부 외상·신경학적 이상?"]
-    R -- "예" --> ER["즉시 응급실·이비인후과 평가"]
-    R -- "아니요" --> D["다이빙 관련 지속 어지럼·안진·청력 저하?"]
-    D -- "예" --> Dive["내이 압력손상·감압병 감별 / 산소 투여·응급 의뢰"]
-    D -- "아니요" --> B["갑작스러운 난청 또는 지속·심한 어지럼·자발안진?"]
+    R -- "예" --> ER["즉시 응급실·<br/>이비인후과 평가"]
+    R -- "아니요" --> D["다이빙 관련 지속 어지럼·<br/>안진·청력 저하?"]
+    D -- "예" --> Dive["내이 압력손상·감압병 감별<br/>산소 투여·응급 의뢰"]
+    D -- "아니요" --> B["갑작스러운 난청 또는 지속·<br/>심한 어지럼·자발안진?"]
     B -- "예" --> ER
-    B -- "아니요" --> E["이경·음차 검사 / 경추 손상 없이 짧은 체위성 어지럼만?"]
-    E -- "예" --> G["Dix-Hallpike 검사 / 양성 시 BPPV 치료"]
-    E -- "아니요" --> H["단순 고막 천공·경증 중이 압력손상 평가"]
-    H --> K["외래 추적 / 원인 불명·증상 지속 시 조기 전문 평가"]
+    B -- "아니요" --> E["이경·음차 검사<br/>경추 손상 없이 <br/>짧은 체위성 어지럼만?"]
+    E -- "예" --> G["Dix-Hallpike 검사<br/>양성 시 BPPV 치료"]
+    E -- "아니요" --> H["단순 고막 천공·<br/>경증 중이 압력손상 평가"]
+    H --> K["외래 추적<br/>원인 불명·증상 지속 시 <br/>조기 전문 평가"]
     G --> K
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef start fill:#eee,stroke:#888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
     classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    classDef followup fill:#d0e8ff,stroke:#1a6abf
+    class ER,Dive emergency
+    classDef action fill:#e3f2fd,stroke:#1565c0
     class A start
     class R,D,B,E decision
-    class ER,Dive emergency
-    class G,H care
+    class G action
+    classDef lab fill:#e8f8e8,stroke:#4caf50
+    class H lab
+    classDef followup fill:#d0e8ff,stroke:#1a6abf
     class K followup
 ```
 
-```mermaid
-flow
-```
-
-> _음차 검사는 선별 검사로, 정상 소견만으로 내이 손상·감압병을 배제하지 못함. HINTS는 자발안진을 동반한 급성 전정증후군에서 훈련된 검사자만 시행하며, 두경부 외상에서는 경추·혈관 손상 평가를 우선함._ \
-> _경추 손상 의심 시 head impulse·Dix-Hallpike 등 목 움직임을 유발하는 검사는 시행하지 않음._&#x20;
+> _음차 검사는 선별 검사로, 정상 소견만으로 내이 손상·감압병을 배제하지 못함. HINTS는 자발안진을 동반한 급성 전정증후군에서 훈련된 검사자만 시행하며, 두경부 외상에서는 경추·혈관 손상 평가를 우선함._\
+> _&#xACBD;추 손상 의심 시 head impulse·Dix-Hallpike 등 목 움직임을 유발하는 검사는 시행하지 않음._
 
 <p align="center"><strong>어지럼증 동반 귀 외상 감별 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : JTS 2025; GRACE-3 2023; Divers Alert Network)</mark></em></p>
 
@@ -94,7 +90,7 @@ flow
 
 ## ■ 이개혈종 Otohematoma
 
-
+&#x20;
 
 * 귓바퀴 연골막과 연골 사이에 혈액이 고인 상태
 * 둔상·마찰에 의해 발생; 스포츠(권투·레슬링·유도·럭비) 또는 귀 외상 후 흔함
@@ -165,13 +161,15 @@ flow
 
 ## <mark style="color:purple;">처방례</mark>
 
-> **처방례 1. 단순 이개혈종 배액·고정 후 (감염 없음)**
+> **처방례 1. 단순 이개혈종 배액·고정 후 통증 (감염 없음)**
 >
 > ```
-> (예방적 항생제 일률 처방 없음 - 배액·고정 및 24~48시간 내 재평가)
+> 부루펜 200 ㎎/T    1회 2T tid prn    × 3d (통증 시)
 > ```
 >
-> _✽오염·개방창·면역 저하 등 고위험 상황에서는 예방적 항생제를 개별 결정. <mark style="background-color:red;">약제 선택은 본문 「항생제」 참조</mark>. 연골막염·농양 또는 녹농균 감염 의심 시 전문과 의뢰_
+> 약제 정보: [부루펜·200 ㎎](https://health.kr/drug/A11A0500A0097)
+>
+> _✽예방적 항생제는 일률적으로 처방하지 않으며, 고위험 상황의 약제 선택은 본문 「항생제」 참조. 항응고제·항혈소판제 복용 또는 NSAID 금기(위장관 출혈·신장애·aspirin 천식 등)가 있으면 acetaminophen으로 대체(☞_ [_통증_](../220_/001_-pain.md#drug-treatment)_). 24\~48시간 내 재평가_
 
 > **처방례 2. 연골막염 의심 (극심한 통증·발열·귀 전체 발적)**
 >
@@ -205,6 +203,8 @@ flow
 ***
 
 ## ■ 이개 열상 Auricular Laceration
+
+&#x20;
 
 * 귓바퀴 연골은 혈관이 없어 덮고 있는 피부·연골막에서 영양을 공급받으므로, 연골이 노출된 채 방치되면 연골막염·연골 괴사로 진행할 수 있음
 * 원인 : 날카로운 물체에 의한 열상, 둔상, 사람·동물 물림, 귀걸이에 의한 귓불 찢김
@@ -267,13 +267,15 @@ flow
 
 ## <mark style="color:purple;">처방례</mark>
 
-> **처방례 1. 단순 이개 열상 봉합 후 (감염·고위험 오염 없음)**
+> **처방례 1. 단순 이개 열상 봉합 후 통증 (감염·고위험 오염 없음)**
 >
 > ```
-> (예방적 항생제 일률 처방 없음 - 압박 드레싱 및 24~48시간 내 상처 확인)
+> 부루펜 200 ㎎/T    1회 2T tid prn    × 3d (통증 시)
 > ```
 >
-> _✽연골 노출만으로 ciprofloxacin을 자동 처방하지 않음. 심한 오염·압궤·면역 저하 등에서는 전문과와 예방적 항생제 개별 결정_
+> 약제 정보: [부루펜·200 ㎎](https://health.kr/drug/A11A0500A0097)
+>
+> _✽예방적 항생제는 일률적으로 처방하지 않으며, 연골 노출만으로 ciprofloxacin을 자동 처방하지 않음. 심한 오염·압궤·면역 저하 등에서는 전문과와 예방적 항생제 개별 결정. 항응고제·항혈소판제 복용 또는 NSAID 금기(위장관 출혈·신장애·aspirin 천식 등)가 있으면 acetaminophen으로 대체(☞ 통증). 24\~48시간 내 상처 확인_
 
 > **처방례 2. 사람·동물 물림에 의한 열상 (성인)**
 >
@@ -368,7 +370,7 @@ flow
   * 경미한 자극만으로 예방적 점이 항생제를 일률 사용하지 않음
   * 의미 있는 피부 열상·감염에서는 고막 상태에 맞는 점이제 고려. 천공이 있거나 의심되면 비이독성 ofloxacin 단일제 우선 (☞ [외이염](047_-otitis-externa.md))
 
-<mark style="color:cyan;">**원판(단추형) 배터리**</mark>
+##### <mark style="color:cyan;">원판(단추형) 배터리</mark>
 
 * 조직(습기)을 통해 전류가 흐르면서 음극에 수산화 이온이 생성되어 강알칼리 환경·액화 괴사를 일으킴; 압박 손상도 기여
 * 크기·배터리 종류·증상 유무와 관계없이 즉시 제거 대상. 작은 배터리도 안전하지 않음
@@ -377,7 +379,7 @@ flow
 * 진정·전신마취 가능성에 대비해 금식하되, 금식 시간 확보를 위해 제거·이송을 지연하지 않음
 * 제거 후에도 잔류 알칼리·조직 손상으로 지연 합병증이 발생할 수 있어 전문과에서 외이도·고막 손상 및 후속 추적 결정 <mark style="color:$info;">\[Queensland Health 2025]</mark>
 
-<mark style="color:cyan;">**살아 있는 곤충**</mark>
+##### <mark style="color:cyan;">살아 있는 곤충</mark>
 
 * 고막이 정상이고 환기관·중이 수술력이 없는 경우 2% lidocaine 또는 mineral oil 점이로 움직임을 멈춘 뒤 제거
   * lidocaine은 통증 완화에도 도움이 됨
@@ -398,38 +400,37 @@ flow
 
 ```mermaid
 flowchart TD
-    Start["외이도 이물 확인"] --> Red["Red Flags의 즉각 조치 항목에 해당?"]
-    Red -- "예" --> Urgent["즉시 이비인후과·응급실"]
-    Red -- "아니요" --> Day["Red Flags의 당일 평가 항목에 해당?"]
-    Day -- "예" --> Refer["당일 이비인후과 평가·전문 제거 / 진정 필요성 판단"]
-    Day -- "아니요" --> Assess["위치·재질·고막·수술력·시야·협조 확인"]
+    Start["외이도 이물 확인"] --> Red["배터리·관통 이물·심한 어지럼<br/>·급격한 청력 저하?"]
+    Red -- "아니요" --> Assess["위치·재질·고막·수술력·<br/>시야·협조 확인"]
+    Red -- "예" --> Urgent["즉시 이비인후과·<br/>응급실"]
     Assess --> Safe["안전한 첫 시도 가능?"]
-    Safe -- "아니요" --> Refer
+    Safe -- "아니요" --> Refer["전문 제거 의뢰·<br/>진정 필요성 판단"]
     Safe -- "예" --> Type["이물 종류?"]
-    Type -- "곤충" --> TM["고막 정상·환기관 및 중이 수술력 없음?"]
-    TM -- "아니요·미확인" --> Refer
-    TM -- "예" --> Insect["lidocaine 또는 mineral oil 점이 후 제거"]
-    Type -- "식물성·팽창성" --> Organic["세척 금지·직시하 적절한 기구 선택"]
-    Type -- "기타" --> Other["모양에 맞춰 기구 선택 / 세척은 정상 고막·적합한 이물만"]
+    Type -- "곤충" --> TM["고막 정상·환기관 및 <br/>중이 수술력 없음?"]
+    TM -- "아니요·<br/>미확인" --> Refer
+    TM -- "예" --> Insect["lidocaine 또는 <br/>mineral oil <br/>점이 후 제거"]
+    Type -- "식물성·<br/>팽창성" --> Organic["세척 금지·<br/>직시하 적절한 <br/>기구 선택"]
+    Type -- "기타" --> Other["모양에 맞춰 기구 선택<br/>세척은 정상 고막·<br/>적합한 이물만"]
     Insect --> Attempt["안전한 첫 제거 시도"]
     Organic --> Attempt
     Other --> Attempt
     Attempt --> Result["제거 성공·추가 손상 없음?"]
     Result -- "아니요" --> Refer
-    Result -- "예" --> Done["외이도·고막·청력 재평가·손상에 따른 추적"]
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    Result -- "예" --> Done["외이도·고막·청력 재평가·<br/>손상에 따른 추적"]
+    classDef start fill:#eee,stroke:#888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
     classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    classDef followup fill:#d0e8ff,stroke:#1a6abf
-    class Start start
-    class Red,Day,Safe,Type,TM,Result decision
     class Urgent emergency
-    class Refer,Insect,Organic,Other,Attempt care
-    class Done followup
-```
-
-```mermaid
+    class Start start
+    class Red,Safe,Type,TM,Result decision
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    class Organic plain
+classDef caution fill:#fdebd0,stroke:#e67e22
+class Refer caution
+classDef followup fill:#d0e8ff,stroke:#1a6abf
+class Done followup
+classDef care fill:#e3f2ff,stroke:#2196f3
+class Assess,Insect,Other,Attempt care
 ```
 
 <p align="center"><strong>외이도 이물 처치 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Queensland Health 2025)</mark></em></p>
@@ -508,8 +509,8 @@ flowchart TD
 <table><thead><tr><th width="166">항목</th><th width="200">Weber lateralization</th><th width="220">Rinne test</th></tr></thead><tbody><tr><td colspan="3"><strong>전음성 난청</strong></td></tr><tr><td>　건측</td><td></td><td>정상 (AC＞BC)</td></tr><tr><td>　환측</td><td>병변 측(환측)으로 편위</td><td>비정상 (BC＞AC)</td></tr><tr><td colspan="3"><strong>감각신경성 난청</strong></td></tr><tr><td>　건측</td><td>건측(정상 측)으로 편위</td><td>정상 (AC＞BC)</td></tr><tr><td>　환측</td><td></td><td>정상 (AC＞BC)</td></tr></tbody></table>
 
 > _AC=air conduction, BC=bone conduction; 512 ㎐ 음차 사용._\
-> _✽심한 일측 감각신경성 난청에서는 반대쪽 귀가 소리를 감지하여 Rinne 위음성(BC＞AC)이 나올 수 있음_\
-> _✽음차 검사가 정상이어도 감각신경성 난청을 배제할 수 없으므로, 청력 저하·어지럼이 있으면 PTA로 확인_
+> _&#xC2EC;한 일측 감각신경성 난청에서는 반대쪽 귀가 소리를 감지하여 Rinne 위음성(BC＞AC)이 나올 수 있음._\
+> _&#xC74C;차 검사가 정상이어도 감각신경성 난청을 배제할 수 없으므로, 청력 저하·어지럼이 있으면 PTA로 확인._
 
 * 감각신경성 난청이 확인되면(내이 손상) 즉시 이비인후과 의뢰
 
@@ -696,7 +697,7 @@ flowchart TD
 
 ### <mark style="color:orange;">약물 치료</mark>
 
-<mark style="color:cyan;">**코 울혈 제거제(경구)**</mark>
+**코 울혈 제거제(경구)**
 
 * 성인에서 비행기 출발 30분 전 pseudoephedrine 120 ㎎ 복용 시 이통 감소 <mark style="color:$info;">\[Ann Emerg Med 1994]</mark>
   * 소아에서는 효과가 입증되지 않음 <mark style="color:$info;">\[Arch Pediatr Adolesc Med 1999]</mark>
@@ -704,7 +705,7 @@ flowchart TD
 * 코막힘 동반 시 pseudoephedrine 30\~60 ㎎, 1일 3\~4회 범위에서 필요시 단기간(예: 3\~5일) 사용. 최소 4시간 간격, 최대 240 ㎎/d
   * 압력손상 자체의 회복 효과는 입증되지 않음
 
-<mark style="color:cyan;">**코 울혈 제거제(비강)**</mark>
+**코 울혈 제거제(비강)**
 
 * 코막힘 완화를 위해 선택적으로 사용하며, 비강 분무 단독의 귀 압력손상 예방 효과는 불확실함 <mark style="color:$info;">\[Am J Emerg Med 1998]</mark>
 * 제품별 용법을 따르며, 반동성 비충혈 예방을 위해 단기간(예: 3일 이내) 사용
@@ -738,7 +739,7 @@ flowchart TD
 _✽갑작스러운 심한 두통·시각장애·혼돈·경련 등이 발생하면 즉시 중단하고 응급 평가._
 {% endhint %}
 
-<mark style="color:cyan;">**진통제**</mark>
+**진통제**
 
 * acetaminophen 속방형 : 500\~1,000 ㎎, 필요시 4\~6시간 간격으로 1일 3\~4회; 모든 함유 제품을 합산하여 일반 성인 최대 4,000 ㎎/d, 반복·장기 사용은 통상 3,000 ㎎/d 이하를 보수적으로 권장 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>
   * 소화성궤양, 심한 간장애·신장애·심장기능저하, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 복용 등 해당 제품의 투여 금기를 먼저 확인. 금기 환자에게 단순 감량하거나 NSAID 대신 자동 대체하지 않음 (☞ [통증](../220_/001_-pain.md))
@@ -859,7 +860,8 @@ _✽갑작스러운 심한 두통·시각장애·혼돈·경련 등이 발생하
 
 ### <mark style="color:orange;">치료</mark>
 
-* 급성 음향 외상 : 조기 청력검사로 손상 정도를 평가하고 스테로이드 적응증 판단. 조기 치료가 유리하다는 관찰연구가 있으나, 24\~48시간 또는 72시간을 절대적인 치료 cutoff로 사용하지 않음
+* 급성 음향 외상 : 조기 청력검사로 손상 정도를 평가하고 스테로이드 적응증 판단
+  * 조기 치료가 유리하다는 관찰연구가 있으나, 24\~48시간 또는 72시간을 절대적인 치료 cutoff로 사용하지 않음
 * 스테로이드
   * prednisolone 1 ㎎/㎏/d(최대 60 ㎎/d), 1일 1회 아침 × 7\~10d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">소론도</mark>](https://health.kr/drug/A11A4290B0015)<mark style="color:blue;">]</mark>를 고려할 수 있음
     * JTS 2025의 prednisone 60 ㎎/d × 10d 예시에 동등 용량의 prednisolone을 적용한 요법이며, 급성 음향 외상 치료는 허가 외 사용 <mark style="color:$info;">\[JTS 2025]</mark>
@@ -1034,7 +1036,7 @@ _✽갑작스러운 심한 두통·시각장애·혼돈·경련 등이 발생하
 * **면봉·핀셋·머리핀으로 밀거나 파내지 마십시오.** 이물이 더 깊이 들어가거나 고막이 뚫릴 수 있습니다.
 * **귀를 손가락으로 후비지 마십시오.** 외이도 피부에 상처가 생겨 감염 위험이 높아집니다.
 * **콩·씨앗·나무 조각 등 식물성 이물에 물을 넣지 마십시오.** 물을 흡수하여 크게 부풀어 오르면 제거가 훨씬 어려워집니다.
-* <mark style="background-color:red;">**원판(단추형) 배터리는 물로 씻어 내지 마십시오.**</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">물기가 닿으면 반응이 빨라집니다.</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">**즉시 응급실**</mark><mark style="background-color:red;">에서 제거해야 귀 조직 괴사를 막을 수 있습니다.</mark>
+* <mark style="background-color:red;">**원판(단추형) 배터리는 물로 씻어 내지 마십시오.**</mark> <mark style="background-color:red;">물기가 닿으면 반응이 빨라집니다.</mark> <mark style="background-color:red;">**즉시 응급실**</mark><mark style="background-color:red;">에서 제거해야 귀 조직 괴사를 막을 수 있습니다.</mark>
 * **스스로 꺼내려고 시도하지 마십시오.** 반복 시도는 외이도를 붓게 만들어 병원에서의 제거를 더 어렵게 합니다.
 
 #### <mark style="color:$primary;">이럴 때는 즉시 병원(응급실)을 방문하세요</mark>
