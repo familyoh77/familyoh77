@@ -167,13 +167,13 @@ TRPV1(열·화학적 통증 자극 감지)과 TRPA1(다양한 화학적 자극 �
   * 제품별 허가사항과 개별 위험-이익을 확인하여 단일성분 제제를 선택함
 * 다른 방법으로 조절되지 않는 극심한 코막힘에서는 산과적 검토와 제품별 허가사항 확인 후 비내 oxymetazoline의 최소 용량·최단기간 사용을 예외적으로 고려
 
-### <mark style="color:orange;">약물 유발성 비염 (Drug-induced Rhinitis)</mark>
+### <mark style="color:orange;">약물 유발성 비염 (Drug-induced Rhinitis)</mark> <a href="#drug-induced-rhinitis" id="drug-induced-rhinitis"></a>
 
 * 증상 : 코막힘, 콧물
 * 원인 약물 : α-차단제(tamsulosin·doxazosin 등 전립선비대증 치료제 포함), β-차단제(점안 timolol 포함), clonidine·methyldopa·reserpine 등 교감신경억제제, 혈관확장제, PDE5 억제제, 일부 칼슘통로차단제·ACEI·향정신성 약물. Aspirin/NSAID는 단독 비증상 또는 AERD의 일부로 급성 비증상을 유발할 수 있음
 * 처치 : 원인 약물 중단 후 수 주 내 회복; 심혈관·정신과·비뇨기과 약물은 임의 중단 전 처방의와 협의
 
-### <mark style="color:orange;">약물 반동성 비염 (Rhinitis Medicamentosa)</mark>
+### <mark style="color:orange;">약물 반동성 비염 (Rhinitis Medicamentosa)</mark> <a href="#rhinitis-medicamentosa" id="rhinitis-medicamentosa"></a>
 
 * 증상 : 심한 코막힘(비내 울혈 제거제 사용 중단 시 악화되는 반동 현상)
 * 원인 : 비내 울혈 제거제(oxymetazoline, xylometazoline 등)의 빈번하거나 장기간 연속 사용. 발생 시점은 개인과 제제에 따라 수일\~수 주로 다양하므로, 반동성 코막힘 예방을 위해 연속 3일 이내를 원칙으로 하고 길어도 5일을 넘기지 않음(제품별 허가 기간은 상이)

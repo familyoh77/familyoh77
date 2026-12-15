@@ -67,37 +67,6 @@
 * 장마철 : 실내 습도 상승으로 인해 집먼지진드기·곰팡이 증가
 * 환절기·겨울 : 난방·환기 부족으로 실내 알레르겐 노출 증가; 기온 변화·찬 공기·건조한 공기 등 비특이적 자극(혼합형 비염·NAR에서 두드러짐)
 
-### <mark style="color:orange;">약물 관련 비염 (Drug-induced Rhinitis)</mark> <a href="#drug-induced-rhinitis" id="drug-induced-rhinitis"></a>
-
-* 고령 다약제 복용 환자에서 특히 주의; 치료 실패 또는 비전형 증상 시 복용 중인 약물 목록 전수 확인 권고
-
-<mark style="color:cyan;">**비내 혈관수축제에 의한 Rhinitis Medicamentosa (약물성 비염)**</mark>
-
-* 약물 관련 비염의 가장 흔한 원인
-* 비내 혈관수축제(oxymetazoline, xylometazoline 등)의 반복·장기간 사용 시 반동성 비충혈 발생 가능
-* 반동성 비충혈 예방을 위해 연속 3일 이내를 원칙으로 하고 길어도 5일을 넘기지 않음
-* 중단이 필요하지만, 일시적 악화로 순응도가 낮음; 중단 시 INCS를 병용하면 반동성 충혈 완화에 도움
-
-<mark style="color:cyan;">**기타 약물에 의한 비강 증상**</mark>
-
-* 교감신경 억제(신경성) : alpha-blocker(전립선비대증 치료에 사용되는 tamsulosin 등), methyldopa, reserpine - 비강 혈관의 교감신경 긴장이 줄어 혈관 확장·코막힘
-* 혈관 확장 : phosphodiesterase-5 억제제(sildenafil 등), hydralazine
-* 국소 염증성 : 아스피린·NSAIDs - 과민성 비염(NERD/AERD)
-* 기타 항고혈압제 : beta-blocker(비충혈·코막힘), ACE 억제제(콧물·비강 자극)
-* 경구 피임제는 연관이 보고되었으나 인과관계는 불확실
-
-{% hint style="info" %}
-**NERD / AERD** (NSAID or Aspirin-exacerbated respiratory disease)
-
-* 천식 및/또는 비용종 동반 만성 비부비동염 환자에서 아스피린·NSAIDs 복용 후 코막힘·천명·호흡곤란 등 호흡기 증상이 악화되는 질환
-* <mark style="background-color:red;">전형적 형태(구 Samter's triad) : ① 비용종 동반 만성 비부비동염(코막힘, 후각 저하), ② 천식(기관지 과민), ③ 아스피린·NSAID 과민반응(복용 후 수 분\~수 시간 내 코막힘, 천명, 호흡곤란)의 세 요소가 함께 나타남</mark>
-* 기전 : COX-1 억제 → 아라키돈산이 lipoxygenase 경로로 쏠림 → cysteinyl leukotriene 과잉 생산 → 비강 점막과 기관지의 강력한 염증·수축 반응 유발; LTRA가 보조적으로 도움이 될 수 있으나, 근본 관리는 원인 약물 회피이며 전문가 판단 아래 아스피린 탈감작·생물학적 제제를 고려
-* 유병률 : 성인 천식의 약 7%, 중증 천식의 약 15%, 비용종 환자의 약 10% <mark style="color:$info;">\[JACI 2015]</mark>
-* COX-1 억제제 계열 전체가 위험. 선택적 COX-2 억제제(예: celecoxib)의 높은 내약성에 관한 임상 근거와 국내 품목허가는 구분함. 국내 [쎄레브렉스](https://www.health.kr/drug/A11ABBBBB1345)는 aspirin·다른 NSAID에 대한 천식·급성 비염·비측 폴립·혈관부종·두드러기 또는 알레르기 반응 병력 등이 금기이므로, 내약성 근거를 일반 진료에서의 처방 허용으로 해석하지 않음(☞ [통증](../220_/001_-pain.md)). 필요한 대체 약제 선택·유발시험 등은 알레르기 전문진료로 의뢰
-* acetaminophen은 내약성 연구에서 대체로 내약되지만 용량 의존적 교차반응이 가능하며 650\~1,000 ㎎뿐 아니라 드물게 저용량에서도 반응할 수 있음 <mark style="color:$info;">\[JACI 2022]</mark>. 국내 [타이레놀정500㎎](https://www.health.kr/drug/2021082400002)·[타이레놀8시간이알서방정](https://www.health.kr/drug/2022020300026)·[세토펜현탁액](https://www.health.kr/drug/A11A0610B0025) 등은 aspirin 천식 또는 그 병력이 투여 금기이므로, 1회 500 ㎎ 등 저용량으로 자동 대체하지 않음. 내약성 근거와 국내 제품 금기를 구분하고 진통제 선택은 전문적으로 평가(☞ [통증](../220_/001_-pain.md))
-* 비용종 환자나 천식 환자 내원 시 아스피린이나 소염 진통제 복용 후 코막힘이 심해지거나 숨이 찬 적이 있는지 확인
-{% endhint %}
-
 ## <mark style="color:green;">임상 양상</mark>
 
 * **코 증상** : 코가려움증, 재채기, 콧물(묽은 수양성\~점성), 코막힘, 후비루
@@ -121,7 +90,7 @@
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* <mark style="background-color:red;">**(당일)**</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">새로 발생하거나 악화하는 천명·호흡곤란(안정 시 호흡곤란·저산소증 없음)</mark> `천식 동반`
+* **(당일)** 새로 발생하거나 악화하는 천명·호흡곤란(안정 시 호흡곤란·저산소증 없음) `천식 동반`
 * 지속되는 편측 코막힘, 혈성 분비물, 반복 코피, 편측 안면 통증·감각 저하 `비강·부비동 종양` `비중격 병변`
 * 외상 없이 지속되는 편측의 맑은 수양성 콧물(고개 숙이면 증가) `자발성 CSF 비루`
 * 소아의 편측 악취성 화농성 분비물 `비강 이물`
@@ -151,6 +120,32 @@
 * NAR은 온도·냄새 등 비특이적 자극에 주로 반응
 * 비강 알레르겐 유발검사(NAPT, Nasal Allergen Provocation Test) 양성으로 확진
   * 비강 분비물 특이 IgE는 전문기관에서 보조적으로 활용할 수 있으나 민감도와 표준화가 제한되어 단독으로 확진·배제하지 않음
+
+### <mark style="background-color:red;"><mark style="color:orange;">약물 유발성 비염 (Drug-induced Rhinitis)</mark></mark> <a href="#drug-induced-rhinitis" id="drug-induced-rhinitis"></a>
+
+* <mark style="background-color:red;">비-알레르기비염의 한 표현형으로, AR로 오인되거나 AR 치료 반응을 떨어뜨릴 수 있음 (☞ [비-알레르기비염](052_-non-allergic-rhinitis.md#drug-induced-rhinitis))</mark>
+* 고령 다약제 복용 환자에서 특히 주의; 치료 실패 또는 비전형 증상 시 복용 중인 약물 목록 전수 확인 권고
+* <mark style="background-color:red;">약물 반동성 비염(Rhinitis Medicamentosa) : 비내 혈관수축제(oxymetazoline, xylometazoline 등)의 반복·장기간 사용에 따른 반동성 비충혈; 약물 유발성 비염의 가장 흔한 원인</mark>
+  * 반동성 비충혈 예방을 위해 연속 3일 이내를 원칙으로 하고 길어도 5일을 넘기지 않음
+  * <mark style="background-color:red;">중단이 원칙이나 일시적 악화로 순응도가 낮음; 중단 시 INCS를 병용하면 반동성 충혈 완화에 도움 (☞ [약물 반동성 비염](052_-non-allergic-rhinitis.md#rhinitis-medicamentosa))</mark>
+* <mark style="background-color:red;">기타 원인 약물</mark>
+  * 교감신경 억제(신경성) : alpha-blocker(전립선비대증 치료에 사용되는 tamsulosin 등), methyldopa, reserpine - 비강 혈관의 교감신경 긴장이 줄어 혈관 확장·코막힘
+  * 혈관 확장 : phosphodiesterase-5 억제제(sildenafil 등), hydralazine
+  * 기타 항고혈압제 : beta-blocker(비충혈·코막힘), ACE 억제제(콧물·비강 자극)
+  * 국소 염증성 : 아스피린·NSAIDs - 과민성 비염(NERD/AERD)
+  * <mark style="background-color:red;">원인 약물은 임의로 중단하지 않도록 하고 처방의와 조정을 협의</mark>
+
+{% hint style="info" %}
+**NERD / AERD** (NSAID or Aspirin-exacerbated respiratory disease)
+
+* 천식 및/또는 비용종 동반 만성 비부비동염 환자에서 아스피린·NSAIDs 복용 후 코막힘·천명·호흡곤란 등 호흡기 증상이 악화되는 질환
+* 전형적 형태(구 Samter's triad) : ① 비용종 동반 만성 비부비동염(코막힘, 후각 저하), ② 천식(기관지 과민), ③ 아스피린·NSAID 과민반응(복용 후 수 분\~수 시간 내 코막힘, 천명, 호흡곤란)의 세 요소가 함께 나타남
+* 기전 : COX-1 억제 → 아라키돈산이 lipoxygenase 경로로 쏠림 → cysteinyl leukotriene 과잉 생산 → 비강 점막과 기관지의 강력한 염증·수축 반응 유발; LTRA가 보조적으로 도움이 될 수 있으나, 근본 관리는 원인 약물 회피이며 전문가 판단 아래 아스피린 탈감작·생물학적 제제를 고려
+* 유병률 : 성인 천식의 약 7%, 중증 천식의 약 15%, 비용종 환자의 약 10% <mark style="color:$info;">\[JACI 2015]</mark>
+* COX-1 억제제 계열 전체가 위험. 선택적 COX-2 억제제(예: celecoxib)의 높은 내약성에 관한 임상 근거와 국내 품목허가는 구분함. 국내 [쎄레브렉스](https://www.health.kr/drug/A11ABBBBB1345)는 aspirin·다른 NSAID에 대한 천식·급성 비염·비측 폴립·혈관부종·두드러기 또는 알레르기 반응 병력 등이 금기이므로, 내약성 근거를 일반 진료에서의 처방 허용으로 해석하지 않음(☞ [통증](../220_/001_-pain.md)). 필요한 대체 약제 선택·유발시험 등은 알레르기 전문진료로 의뢰
+* acetaminophen은 내약성 연구에서 대체로 내약되지만 용량 의존적 교차반응이 가능하며 650\~1,000 ㎎뿐 아니라 드물게 저용량에서도 반응할 수 있음 <mark style="color:$info;">\[JACI 2022]</mark>. 국내 [타이레놀정500㎎](https://www.health.kr/drug/2021082400002)·[타이레놀8시간이알서방정](https://www.health.kr/drug/2022020300026)·[세토펜현탁액](https://www.health.kr/drug/A11A0610B0025) 등은 aspirin 천식 또는 그 병력이 투여 금기이므로, 1회 500 ㎎ 등 저용량으로 자동 대체하지 않음. 내약성 근거와 국내 제품 금기를 구분하고 진통제 선택은 전문적으로 평가(☞ [통증](../220_/001_-pain.md))
+* 비용종 환자나 천식 환자 내원 시 아스피린이나 소염 진통제 복용 후 코막힘이 심해지거나 숨이 찬 적이 있는지 확인
+{% endhint %}
 
 ### <mark style="color:orange;">AR vs 부비동염 vs 비용종 감별</mark>
 
@@ -187,7 +182,7 @@
 <mark style="color:cyan;">**Total Nasal Symptom Score, TNSS**</mark>
 
 * 코 증상의 정도와 치료 전후 변화를 평가하는 도구
-* ① 재채기, ② 콧물, ③ 코막힘, ④ 코가려움증 4가지 증상에 대한 "**오늘 코 증상이 얼마나 괴로우신가요?**" 질문에 각각 0\~3점으로 표시(0=없음, 1=가벼움, 2=중간, 3=심함); <mark style="background-color:red;">합계(최대 12점)</mark>
+* ① 재채기, ② 콧물, ③ 코막힘, ④ 코가려움증 4가지 증상에 대한 "**오늘 코 증상이 얼마나 괴로우신가요?**" 질문에 각각 0\~3점으로 표시(0=없음, 1=가벼움, 2=중간, 3=심함); 합계(최대 12점)
 * 치료 단계는 ARIA 중증도, 수면·일상 기능 및 환자의 불편감을 함께 고려하여 결정하며, TNSS 총점을 일정 구간으로 나누어 치료 단계의 표준 경계값으로 사용하지 않음
 
 <mark style="color:cyan;">**VAS(Visual Analogue Scale)**</mark>
@@ -209,7 +204,7 @@
 * 계절성 AR : INCS 단독 또는 INCS+비내 H1 항히스타민제(intranasal H1-antihistamine, INAH) 고정 복합제
   * INCS에 경구 항히스타민제를 추가하는 것은 코 증상의 추가 이득이 크지 않으므로, 안구 증상 등 환자별 이득이 있을 때 고려
 * 통년성 AR : INCS 단독 또는 통년성 적응증이 허가된 INCS+INAH 고정 복합제
-* <mark style="background-color:red;">중등증 이상 : 단일 요법으로 충분한 개선이 어려울 것으로 예상되거나 빠른 효과가 필요한 경우, 또는 단일제로 조절되지 않는 경우 INCS+INAH 고정 복합제를 고려(초기 치료제로도 가능)</mark>
+* 중등증 이상 : 단일 요법으로 충분한 개선이 어려울 것으로 예상되거나 빠른 효과가 필요한 경우, 또는 단일제로 조절되지 않는 경우 INCS+INAH 고정 복합제를 고려(초기 치료제로도 가능)
   * ARIA-EAACI 2024\~2025에서는 INCS 단독보다 고정 복합제를 조건부 권고함(계절성 AR: 중등도 근거, 통년성 AR: 매우 낮은 근거); 성인 계절성 AR에서는 olopatadine+mometasone보다 azelastine+fluticasone을 조건부 우선하나, 소아·청소년에서는 두 복합제 중 하나를 특별히 우선할 근거가 부족함
 * 꽃가루 유발 AR에서 매년 반복적으로 악화되고 예방 치료를 원하는 경우 꽃가루 비산 1\~2주 전부터 약물 치료 시작을 고려할 수 있음(조건부 권고, 매우 낮은 근거)
 * 치료 반응 평가 : 치료 시작 2\~4주 후 반응 평가
@@ -427,8 +422,8 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 
 * 경구 항히스타민제보다 코 증상 개선이 우수할 수 있으나 쓴맛·국소 자극 등으로 선호도와 순응도가 낮을 수 있음
 * INCS를 INAH 단독보다 조건부 우선함
-* <mark style="background-color:red;">국제 지침에서는 빠른 효과가 필요하거나 스테로이드를 기피하거나 INCS 관련 코피가 있을 때 INAH 단독을 고려할 수 있음</mark>
-  * <mark style="background-color:red;">국내에는 INAH 단독제가 유통되지 않고 INCS와의 고정 복합제만 있으므로, 스테로이드 기피·INCS 관련 코피 상황에서는 경구 항히스타민제 등 다른 약제를 선택</mark>
+* 국제 지침에서는 빠른 효과가 필요하거나 스테로이드를 기피하거나 INCS 관련 코피가 있을 때 INAH 단독을 고려할 수 있음
+  * 국내에는 INAH 단독제가 유통되지 않고 INCS와의 고정 복합제만 있으므로, 스테로이드 기피·INCS 관련 코피 상황에서는 경구 항히스타민제 등 다른 약제를 선택
 * 대상 : 간헐적·계절적 AR, 혈관운동성 비염(NAR); 중증 AR에서 INCS와 병용
 * 효과 발현 : 분무 15\~30분 내 시작; 지속시간은 제제에 따라 다르며 azelastine은 통상 bid 사용
 * 부작용 : 쓴맛, 국소 자극, 코피, 두통, 졸음
@@ -463,7 +458,7 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 * 사용 제한 : 심한 코막힘의 단기 완화가 꼭 필요한 경우 제품별 허가 횟수를 따르되 반동성 비충혈 예방을 위해 연속 3일 이내를 원칙으로 하고 길어도 5일을 넘기지 않음
   * ARIA-EAACI는 5일 이내, 가능하면 더 짧게 사용하도록 제시
   * ARIA-EAACI는 12세 미만 소아에서 사용을 피하도록 제안
-  * <mark style="background-color:red;">임부</mark>·고령자도 피함. 제품별 허가 연령·농도·금기를 구분하며 허가 연령만으로 AR에서의 사용을 권장하지 않음
+  * 임부·고령자도 피함. 제품별 허가 연령·농도·금기를 구분하며 허가 연령만으로 AR에서의 사용을 권장하지 않음
   * MAO 억제제 병용 금기 등 제품별 금기를 확인
 * phenylephrine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">시네프린</mark>](https://www.health.kr/drug/2011040500003)<mark style="color:blue;">]</mark>, naphazoline+chlorpheniramine+dipotassium glycyrrhizinate <mark style="color:blue;">\[</mark>[<mark style="color:blue;">나리스타에스</mark>](https://www.health.kr/drug/A11A0840A0173)<mark style="color:blue;">]</mark>, xylometazoline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오트리빈</mark>](https://www.health.kr/drug/A11ALLLLL0153)<mark style="color:blue;">]</mark>, oxymetazoline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레스피비엔</mark>](https://www.health.kr/drug/A11ALLLLL0015)<mark style="color:blue;">]</mark> (비급여)
 
@@ -509,7 +504,7 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 * [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20231001\&sno=6\&mtgMtrRegSno=0013) : montelukast·pranlukast는 허가 범위 내에서 ① 1차 항히스타민제로 개선되지 않는 비폐색, ② 비폐색이 주 증상, ③ 비충혈제거제 또는 비강분무 스테로이드를 사용하지 못하는 경우에 AR 급여 인정; 항히스타민제와 동시 투여 가능. montelukast+levocetirizine 복합제는 천식 동반 등 별도 기준을 확인
 
 {% hint style="danger" %}
-<mark style="background-color:red;">**Montelukast 신경정신계 이상반응**</mark> : 불안, 우울, 수면장애, 공격성, 자살 충동 등 신경정신계 부작용이 보고됨. FDA는 알레르기비염에서는 다른 치료에 반응이 불충분하거나 내약성이 없는 환자에 한해 사용하도록 권고함. 소아·청소년, 불안·우울 병력 환자에서 특히 주의하되, 정신질환 병력이 없는 환자에서도 발생 가능. 처방 전 위험-이익을 환자(또는 보호자)와 충분히 논의하고, 새로운 신경정신계 증상 발생 시 복용을 중단하고 즉시 의료진에게 연락하도록 안내
+**Montelukast 신경정신계 이상반응** : 불안, 우울, 수면장애, 공격성, 자살 충동 등 신경정신계 부작용이 보고됨. FDA는 알레르기비염에서는 다른 치료에 반응이 불충분하거나 내약성이 없는 환자에 한해 사용하도록 권고함. 소아·청소년, 불안·우울 병력 환자에서 특히 주의하되, 정신질환 병력이 없는 환자에서도 발생 가능. 처방 전 위험-이익을 환자(또는 보호자)와 충분히 논의하고, 새로운 신경정신계 증상 발생 시 복용을 중단하고 즉시 의료진에게 연락하도록 안내
 {% endhint %}
 
 ### <mark style="color:orange;">Anti-IgE 항체</mark>
@@ -606,7 +601,7 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 >
 > 약제 정보: [<mark style="color:blue;">올로윈 5 ㎎</mark>](https://www.health.kr/drug/A11AKP08G1095) · [<mark style="color:blue;">슈다페드 60 ㎎</mark>](https://www.health.kr/drug/A11A0500A0112)
 >
-> _✽olopatadine은 안구 증상에도 효과적이며, 일부에서 졸음이 생길 수 있으므로 첫 복용 후 운전·기계조작에 주의. <mark style="background-color:red;">슈다페드는 1회 30 ㎎ bid의 저용량 예로, 심한 코막힘이 있을 때 5일 이내만 사용하고 불면·혈압 상승에 주의;</mark>_ _**고혈압을 포함한 심혈관질환·당뇨병·갑상선기능항진증·폐쇄각녹내장·수유 등 금기에서는 사용하지 않음**; 고령·전립선 비대에서는 신중 투여_
+> _✽olopatadine은 안구 증상에도 효과적이며, 일부에서 졸음이 생길 수 있으므로 첫 복용 후 운전·기계조작에 주의. 슈다페드는 1회 30 ㎎ bid의 저용량 예로, 심한 코막힘이 있을 때 5일 이내만 사용하고 불면·혈압 상승에 주의;_ _**고혈압을 포함한 심혈관질환·당뇨병·갑상선기능항진증·폐쇄각녹내장·수유 등 금기에서는 사용하지 않음**; 고령·전립선 비대에서는 신중 투여_
 
 > **처방례 3. 경증\~중등증, 지속적 - INCS 단독**
 >
@@ -705,7 +700,7 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 
 > **코막힘 약(슈다페드 등)을 처방받으셨습니다**
 >
-> * 슈다페드는 두근거림·불면·혈압 상승 등의 부작용 때문에 \*\*처방된 짧은 기간(이 처방에서는 5일 이내)\*\*만 사용하세요.
+> * 슈다페드는 두근거림·불면·혈압 상승 등의 부작용 때문에 <mark style="background-color:red;">**처방된 짧은 기간(이 처방에서는 5일 이내)**</mark>만 사용하세요.
 > * 코에 뿌리는 혈관수축제(오트리빈 등)는 오래 쓰면 반동성 코막힘이 생길 수 있어 **연속 3일 이내로 사용하고, 길어도 5일을 넘기지 마세요.** 어린이에게 임의로 사용하지 마세요.
 > * 두근거림, 잠이 안 옴, 소변이 잘 안 나옴이 생기면 중단하고 알려주세요.
 > * **고혈압·심장질환·당뇨병·갑상선기능항진증·녹내장·신장질환·수유 중인 경우** 또는 전립선 비대가 있거나 다른 약을 복용 중이면 처방 전에 알려주세요. 슈다페드는 일부 질환·수유에서 사용이 금지됩니다.
@@ -736,8 +731,8 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 
 * Sousa-Pinto B, et al. [Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines-2024-2025 Revision: Part I-Guidelines on Intranasal Treatments](https://doi.org/10.1111/all.70131). Allergy 2026;81(4):954-976.
 * Vieira RJ, et al. [Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines-2024-2025 Revision: Part II-Guidelines on Oral and Ocular Treatments](https://doi.org/10.1111/all.70305). Allergy 2026;81(6):1947-1970.
-* <mark style="background-color:red;">Kim MJ</mark>, et al. [<mark style="background-color:red;">대한천식알레르기학회</mark> 알레르기비염 진료지침: 파트 1. 약물치료의 업데이트](https://doi.org/10.4168/aard.2023.11.3.117). Allergy Asthma Respir Dis 2023;11(3):117-125.
-* Park SC, et al. [<mark style="background-color:red;">대한천식알레르기학회</mark> 알레르기비염 진료지침: 파트 2. 비약물치료의 업데이트](https://doi.org/10.4168/aard.2023.11.3.126). Allergy Asthma Respir Dis 2023;11(3):126-134.
+* Kim MJ, et al. [대한천식알레르기학회 알레르기비염 진료지침: 파트 1. 약물치료의 업데이트](https://doi.org/10.4168/aard.2023.11.3.117). Allergy Asthma Respir Dis 2023;11(3):117-125.
+* Park SC, et al. [대한천식알레르기학회 알레르기비염 진료지침: 파트 2. 비약물치료의 업데이트](https://doi.org/10.4168/aard.2023.11.3.126). Allergy Asthma Respir Dis 2023;11(3):126-134.
 * Min JY, et al. [The KAAACI Guidelines for Sublingual Immunotherapy](https://doi.org/10.4168/aair.2024.16.1.9). Allergy Asthma Immunol Res 2024;16(1):9-21.
 * Wise SK, et al. International Consensus Statement on Allergy and Rhinology: Allergic Rhinitis-2023. Int Forum Allergy Rhinol 2023;13(4):293-859.
 * Bousquet J, et al. [Next-generation Allergic Rhinitis and Its Impact on Asthma (ARIA) guidelines for allergic rhinitis based on Grading of Recommendations Assessment, Development and Evaluation (GRADE) and real-world evidence](https://doi.org/10.1016/j.jaci.2019.06.049). J Allergy Clin Immunol 2020;145(1):70-80.e3.
