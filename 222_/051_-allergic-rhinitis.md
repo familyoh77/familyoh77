@@ -28,10 +28,8 @@
   * 계절적 항원에 반응
 * **통년성** (Perennial) : 1년 내내 발생
   * 주로 실내 항원(집먼지진드기, 동물 비듬·털) 관련
-* **국소 알레르기비염** (Local allergic rhinitis, LAR) : 비강 점막에서만 알레르겐 특이 IgE가 국소 생성되어 AR과 같은 Th2형 비강 염증을 보이는 표현형; 장기 추적에서 전신 감작으로 이행하는 경우는 드물어 AR의 초기 단계라기보다 독립된 표현형으로 봄
-  * 피부단자검사와 혈청 특이 IgE는 음성임 - 일반 검사만으로는 비-알레르기비염으로 분류되기 쉬움
-  * AR과는 증상·알레르겐 노출과의 관련성·치료 반응은 거의 같고, 전신 감작 검사가 음성이라는 점만 다름
-  * 비강 알레르겐 유발검사로 확진하지만, 현실적으로 일차진료에서는 의심되면 AR에 준해 치료
+* **국소 알레르기비염** (Local allergic rhinitis, LAR) : 비강 점막에서만 알레르겐 특이 IgE가 국소 생성되어 AR과 같은 Th2형 비강 염증을 보이나, 전신 감작 검사(피부단자검사·혈청 특이 IgE)는 음성인 표현형
+  * 장기 추적에서 전신 감작으로 이행하는 경우는 드물어 AR의 초기 단계라기보다 독립된 표현형으로 봄
 * **혼합형 비염**(Mixed Rhinitis) : AR과 비-알레르기비염(NAR)이 혼재된 형태
   * 만성 비염의 약 1/3을 차지하며 알레르기비염 환자 중에서는 더 높은 비율로 보고되나, 연구 정의와 대상에 따라 차이가 큼
   * 알레르겐 노출뿐 아니라 온도·습도 변화·자극 물질에도 반응
@@ -51,7 +49,7 @@
 * 알레르기 가족력 : 특히 부모 모두 해당
 * 흡연 노출 : 특히 출생 후 첫 1년간 모성 흡연
 * 알레르겐 노출
-  * 실외(계절성)&#x20;
+  * 실외(계절성)
     * 봄 : 나무 꽃가루(참나무·자작나무·오리나무 등; 제주·남해안은 삼나무)
     * 늦봄\~여름 : 잔디(목초)류
     * 가을 : 돼지풀·쑥·환삼덩굴, 곰팡이 포자
@@ -61,7 +59,6 @@
 
 ### <mark style="color:orange;">악화 요인 (비-알레르겐)</mark>
 
-* 알레르겐 외에 기존 비염 증상을 악화시키는 환경 요인으로, 계절에 따라 양상이 다름
 * 봄 : 황사·미세먼지 - 점막 자극과 함께 꽃가루·곰팡이를 실어 와 알레르기 염증을 증폭. 나무 꽃가루 시기와 겹쳐 악화; 미세먼지는 늦가을\~겨울에도 고농도로 나타나기도 함
 * 여름 : 오존 - 점막 자극 및 알레르겐 반응 증가, 주로 맑고 더운 날 오후에 고농도로 발생
 * 장마철 : 실내 습도 상승으로 인해 집먼지진드기·곰팡이 증가
@@ -69,12 +66,16 @@
 
 ## <mark style="color:green;">임상 양상</mark>
 
-* **코 증상** : 코가려움증, 재채기, 콧물(묽은 수양성\~점성), 코막힘, 후비루
-* **코 징후** : 점막 부종, 창백 또는 홍반성 점막, 비갑개 비대; 비용종이 관찰되면 동반 만성 비부비동염 등을 평가
-* **코 외 증상** : 구강 호흡, 기침, 눈·인두 가려움, 눈물, 코골이, 수면장애, 피로, 두통
-* **코 외 징후** : allergic shiner(눈 밑 다크서클), Dennie-Morgan line, allergic salute·nasal crease(소아), 인두 후벽 림프여포 증식(cobblestoning)
-* **동반 질환** : 비부비동염, 아토피·습진·두드러기, 천식, 알레르기성 결막염, 중이염
-* **꽃가루-식품 알레르기 증후군(pollen-food allergy syndrome, PFAS; 구강 알레르기 증후군)** : 꽃가루 감작자에서 생과일·채소 섭취 후 입술·구강 가려움; 자작나무 - 사과·복숭아·체리 등, 쑥 - 셀러리·당근·향신료, 돼지풀 - 멜론·바나나 등; 전신 증상 동반 시 아나필락시스 위험 평가
+* 코 증상 : 코가려움증, 재채기, 콧물(묽은 수양성\~점성), 코막힘, 후비루
+* 코 징후 : 점막 부종, 창백 또는 홍반성 점막, 하비갑개 부종·비대
+  * 비용종이 관찰되면 동반 만성 비부비동염 등을 평가
+* 코 외 증상 : 구강 호흡, 기침, 눈·인두 가려움, 눈물, 코골이, 수면장애, 피로, 두통
+* 코 외 징후 : allergic shiner(눈 밑 다크서클), Dennie-Morgan line, allergic salute·nasal crease(소아), 인두 후벽 림프여포 증식(cobblestoning)
+* 동반 질환 : 비부비동염, 아토피피부염·두드러기, 천식, 알레르기 결막염, 중이염
+* 꽃가루-식품 알레르기 증후군(pollen-food allergy syndrome, PFAS; 구강 알레르기 증후군)
+  * 꽃가루 감작자에서 생과일·채소 섭취 직후(대개 수 분 이내) 입술·구강 가려움; 가열 조리하면 대개 증상이 없음
+  * 교차반응 식품 : 자작나무 - 사과·복숭아·체리 등, 쑥 - 셀러리·당근·향신료, 돼지풀 - 멜론·바나나 등
+  * 두드러기·호흡곤란·저혈압 등 전신 증상이 동반되면 아나필락시스 위험 평가
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
@@ -111,23 +112,27 @@
 
 ### <mark style="color:orange;">AR vs 비-알레르기비염(NAR) 감별</mark> <a href="#ar-vs-nar" id="ar-vs-nar"></a>
 
-<table data-search="false"><thead><tr><th width="147">임상 특징</th><th>AR</th><th>NAR</th></tr></thead><tbody><tr><td><strong>발병 연령</strong></td><td>소아·청년기(대개 20세 이전)</td><td>성인기(대개 20세 이후)</td></tr><tr><td><strong>주요 악화 요인</strong></td><td>임상적으로 관련된 알레르겐 노출; 계절성 또는 통년성</td><td>온도·습도 변화, 냄새·연기·매연 등 자극 물질, 음식, 약물·호르몬 등; 지속성 또는 간헐성</td></tr><tr><td><strong>알레르기 가족력</strong></td><td>흔함</td><td>상대적으로 적음</td></tr><tr><td><strong>눈·코·인두 가려움</strong></td><td>흔하고 특징적</td><td>드묾</td></tr><tr><td><strong>발작성 재채기</strong></td><td>흔함</td><td>덜 현저하나 가능</td></tr><tr><td><strong>콧물</strong></td><td>수양성 콧물 흔함</td><td>흔함; 일부 표현형의 주증상</td></tr><tr><td><strong>코막힘·후비루</strong></td><td>가능</td><td>흔함</td></tr><tr><td><strong>코 점막 소견</strong></td><td>창백·부종이 흔하나 비특이적</td><td>정상·발적·부종 등 다양하며 단독 감별 불가</td></tr><tr><td><strong>알레르기 검사</strong></td><td>병력과 일치하는 피부단자검사 또는 혈청 특이 IgE 양성</td><td>대개 음성; 양성이어도 증상과의 임상적 연관성이 없으면 비알레르기성 원인 감별 지속. 음성이면서 전형적 항원 관련 증상이면 LAR 고려(비강 알레르겐 유발검사로 감별)</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="147">임상 특징</th><th>AR</th><th>NAR</th></tr></thead><tbody><tr><td><strong>발병 연령</strong></td><td>소아·청년기(대개 20세 이전)</td><td>성인기(대개 20세 이후)</td></tr><tr><td><strong>주요 악화 요인</strong></td><td>임상적으로 관련된 알레르겐 노출; 계절성 또는 통년성</td><td>온도·습도 변화, 냄새·연기·매연 등 자극 물질, 음식, 약물·호르몬 등; 지속성 또는 간헐성</td></tr><tr><td><strong>알레르기 가족력</strong></td><td>흔함</td><td>상대적으로 적음</td></tr><tr><td><strong>눈·코·인두 가려움</strong></td><td>흔하고 특징적</td><td>드묾</td></tr><tr><td><strong>발작성 재채기</strong></td><td>흔함</td><td>덜 현저하나 가능</td></tr><tr><td><strong>콧물</strong></td><td>수양성 콧물 흔함</td><td>흔함; 일부 표현형의 주증상</td></tr><tr><td><strong>코막힘·후비루</strong></td><td>가능</td><td>흔함</td></tr><tr><td><strong>코 점막 소견</strong></td><td>창백·부종이 흔하나 비특이적</td><td>정상·발적·부종 등 다양하며 단독 감별 불가</td></tr><tr><td><strong>알레르기 검사</strong></td><td>병력과 일치하는 피부단자검사 또는 혈청 특이 IgE 양성</td><td>대개 음성*</td></tr></tbody></table>
 
-<mark style="color:cyan;">**LAR 감별**</mark>
+> _\*양성이어도 증상과의 임상적 연관성이 없으면 비-알레르기성 원인 감별 지속. 음성이면서 전형적 항원 관련 증상이면 LAR 고려(비강 알레르겐 유발검사로 감별)_
 
-* 알레르기비염 증상이 뚜렷 : 특정 알레르겐 노출 시 재채기·수양성 콧물·가려움·결막 증상
-* 전신 감작 검사 - 음성
-* NAR은 온도·냄새 등 비특이적 자극에 주로 반응
-* 비강 알레르겐 유발검사(NAPT, Nasal Allergen Provocation Test) 양성으로 확진
+<mark style="color:cyan;">**국소 알레르기비염(LAR) 감별**</mark>
+
+* 의심 : 특정 알레르겐 노출 시 재채기·수양성 콧물·가려움·결막 증상이 뚜렷하나 전신 감작 검사는 음성
+  * 증상·알레르겐 노출과의 관련성·치료 반응이 AR과 거의 같아, 일반 검사만으로는 NAR로 분류되기 쉬움
+* NAR과의 차이 : LAR은 특정 알레르겐 노출과 증상의 연관이 뚜렷한 반면, NAR은 온도·냄새 등 비특이적 자극이 주된 유발 인자임
+  * LAR과 AR 모두에서 비특이적 자극에 대한 코 과민반응이 나타날 수 있으므로, 비특이적 자극에 반응한다는 것만으로 LAR을 배제하지 않음
+* 확진 : 비강 알레르겐 유발검사(NAPT, Nasal Allergen Provocation Test) 양성
   * 비강 분비물 특이 IgE는 전문기관에서 보조적으로 활용할 수 있으나 민감도와 표준화가 제한되어 단독으로 확진·배제하지 않음
+* 일차진료에서는 의심되면 AR에 준해 치료하고, 확진이나 면역요법이 필요하면 의뢰
 
-### <mark style="background-color:red;"><mark style="color:orange;">약물 유발성 비염 (Drug-induced Rhinitis)</mark></mark> <a href="#drug-induced-rhinitis" id="drug-induced-rhinitis"></a>
+### <mark style="color:orange;">약물 유발성 비염 (Drug-induced Rhinitis)</mark> <a href="#drug-induced-rhinitis" id="drug-induced-rhinitis"></a>
 
-* <mark style="background-color:red;">비-알레르기비염의 한 표현형으로, AR로 오인되거나 AR 치료 반응을 떨어뜨릴 수 있음 (☞ [비-알레르기비염](052_-non-allergic-rhinitis.md#drug-induced-rhinitis))</mark>
+* <mark style="background-color:red;">비-알레르기비염의 한 표현형으로, AR로 오인되거나 AR 치료 반응을 떨어뜨릴 수 있음 (☞</mark> [<mark style="background-color:red;">비-알레르기비염</mark>](052_-non-allergic-rhinitis.md#drug-induced-rhinitis)<mark style="background-color:red;">)</mark>
 * 고령 다약제 복용 환자에서 특히 주의; 치료 실패 또는 비전형 증상 시 복용 중인 약물 목록 전수 확인 권고
 * <mark style="background-color:red;">약물 반동성 비염(Rhinitis Medicamentosa) : 비내 혈관수축제(oxymetazoline, xylometazoline 등)의 반복·장기간 사용에 따른 반동성 비충혈; 약물 유발성 비염의 가장 흔한 원인</mark>
-  * 반동성 비충혈 예방을 위해 연속 3일 이내를 원칙으로 하고 길어도 5일을 넘기지 않음
-  * <mark style="background-color:red;">중단이 원칙이나 일시적 악화로 순응도가 낮음; 중단 시 INCS를 병용하면 반동성 충혈 완화에 도움 (☞ [약물 반동성 비염](052_-non-allergic-rhinitis.md#rhinitis-medicamentosa))</mark>
+  * <mark style="background-color:red;">사용 중단이 원칙이나 일시적 악화로 순응도가 낮음; 중단 시 INCS를 병용하면 반동성 충혈 완화에 도움 (☞</mark> [<mark style="background-color:red;">약물 반동성 비염</mark>](052_-non-allergic-rhinitis.md#rhinitis-medicamentosa)<mark style="background-color:red;">)</mark>
+  * 반동성 비충혈 예방을 위해 <mark style="background-color:red;">비내 혈관수축제 사용은</mark> 연속 3일 이내를 원칙으로 하고 길어도 5일을 넘기지 않음
 * <mark style="background-color:red;">기타 원인 약물</mark>
   * 교감신경 억제(신경성) : alpha-blocker(전립선비대증 치료에 사용되는 tamsulosin 등), methyldopa, reserpine - 비강 혈관의 교감신경 긴장이 줄어 혈관 확장·코막힘
   * 혈관 확장 : phosphodiesterase-5 억제제(sildenafil 등), hydralazine
@@ -153,16 +158,16 @@
 
 ### <mark style="color:orange;">검사</mark>
 
-* **일반 검사(routine lab)** : 말초혈액 호산구 수, 혈청 총 IgE, 비강 분비물 호산구 도말 등이 있으나 진단적 가치가 낮아 일상적으로 시행하지 않음
+* 일반 검사(routine lab) : 말초혈액 호산구 수, 혈청 총 IgE, 비강 분비물 호산구 도말 등이 있으나 진단적 가치가 낮아 일상적으로 시행하지 않음
   * 혈청 총 IgE는 정상이어도 AR을 배제할 수 없으며, 호산구 증가와 함께 다른 아토피 질환·기생충 감염 등에서도 나타나는 비특이적 소견
   * 비강 호산구는 호산구증다 비-알레르기비염(NARES)에서도 증가하므로 AR과 감별되지 않음
-* **알레르겐 감작 검사 적응증** : 임상 진단이 불확실하거나 경험적 치료에 반응하지 않는 경우, 원인 알레르겐 확인 및 면역 치료를 고려하는 경우 시행
+* 알레르겐 감작 검사 적응증 : 임상 진단이 불확실하거나 경험적 치료에 반응하지 않는 경우, 원인 알레르겐 확인 및 면역 치료를 고려하는 경우 시행
   * 병력과 일치하는 감작만 임상적으로 의미 있게 해석
-* **피부단자검사(Skin-prick test)** : 민감도가 높고 다수의 흡입 알레르겐을 동시에 평가 가능
+* 피부단자검사(Skin-prick test) : 민감도가 높고 다수의 흡입 알레르겐을 동시에 평가 가능
   * 항히스타민제를 적절한 기간 동안 중단한 뒤 시행(2세대 경구 항히스타민제는 대개 3\~7일 전 중단; INCS·LTRA는 중단 불필요), 중단하기 어렵거나 광범위한 피부질환·피부묘기증이 있으면 혈청 특이 IgE 검사를 고려
-* **혈청 특이 IgE 검사** : 항히스타민제와 피부 상태의 영향을 받지 않음. 민감도·특이도는 알레르겐과 검사법에 따라 달라 피부단자검사보다 일률적으로 낮지 않음; 병력과 함께 해석
-* **다중 알레르겐 동시검사(MAST 등)** : 간편하나 ImmunoCAP 등 단일 특이 IgE 정량검사보다 민감도가 낮을 수 있어, 음성이라도 병력상 의심이 강하면 피부단자검사 또는 정량검사로 확인
-* **코 내시경·영상 검사** : 비전형 증상, 치료 무반응, 비용종·종양 의심 시
+* 혈청 특이 IgE 검사 : 항히스타민제와 피부 상태의 영향을 받지 않음. 민감도·특이도는 알레르겐과 검사법에 따라 달라 피부단자검사보다 일률적으로 낮지 않음; 병력과 함께 해석
+* 다중 알레르겐 동시검사(MAST 등) : 간편하나 ImmunoCAP 등 단일 특이 IgE 정량검사보다 민감도가 낮을 수 있어, 음성이라도 병력상 의심이 강하면 피부단자검사 또는 정량검사로 확인
+* 코 내시경·영상 검사 : 비전형 증상, 치료 무반응, 비용종·종양 의심 시
 
 {% hint style="info" %}
 식품 알레르기 병력이 없는 환자에게 **식품 알레르겐 검사**를 routine으로 시행하지 않음
@@ -179,19 +184,19 @@
 
 ### <mark style="color:orange;">증상 중증도 및 추적 평가</mark>
 
-<mark style="color:cyan;">**Total Nasal Symptom Score, TNSS**</mark>
+**Total Nasal Symptom Score, TNSS**
 
 * 코 증상의 정도와 치료 전후 변화를 평가하는 도구
 * ① 재채기, ② 콧물, ③ 코막힘, ④ 코가려움증 4가지 증상에 대한 "**오늘 코 증상이 얼마나 괴로우신가요?**" 질문에 각각 0\~3점으로 표시(0=없음, 1=가벼움, 2=중간, 3=심함); 합계(최대 12점)
 * 치료 단계는 ARIA 중증도, 수면·일상 기능 및 환자의 불편감을 함께 고려하여 결정하며, TNSS 총점을 일정 구간으로 나누어 치료 단계의 표준 경계값으로 사용하지 않음
 
-<mark style="color:cyan;">**VAS(Visual Analogue Scale)**</mark>
+**VAS(Visual Analogue Scale)**
 
 * "오늘 비염 증상으로 얼마나 불편하셨나요?"를 0\~10 ㎝ VAS에 표시하게 하여 전반적인 불편감을 평가(0=전혀 불편하지 않음, 10=견디기 어려울 정도로 심함) <mark style="color:$info;">\[ARIA 2020]</mark>
   * ARIA/MASK에서 사용하는 조절 구분 : ＜2 조절됨, 2 이상 5 미만 부분 조절, ≥5 조절되지 않음
   * 비염 진단의 절단값이나 치료 단계 조정의 단독 기준으로 사용하지 않음
 
-✽ **스마트폰 앱**(예: MASK-air) 같은 디지털 도구도 일상 자가 모니터링에 활용 가능
+✽ 스마트폰 앱(예: [MASK-air](https://www.mask-air.com/)) 같은 디지털 도구도 일상 자가 모니터링에 활용 가능
 
 ***
 
@@ -202,7 +207,7 @@
 * '알레르겐 회피 + 비강 세척 + 약물 치료'의 3요소 병행
 * 지속성 또는 중등증\~중증 : 비내 스테로이드(intranasal corticosteroid, INCS)가 우선 선택제 - 모든 코 증상(재채기·콧물·코막힘·가려움)에 가장 우수한 효과
 * 계절성 AR : INCS 단독 또는 INCS+비내 H1 항히스타민제(intranasal H1-antihistamine, INAH) 고정 복합제
-  * INCS에 경구 항히스타민제를 추가하는 것은 코 증상의 추가 이득이 크지 않으므로, 안구 증상 등 환자별 이득이 있을 때 고려
+  * INCS에 경구 항히스타민제를 추가하는 것은 코 증상에 대한 추가 이득이 크지 않으므로, 안구 증상 등 환자별 이득이 있을 때 고려
 * 통년성 AR : INCS 단독 또는 통년성 적응증이 허가된 INCS+INAH 고정 복합제
 * 중등증 이상 : 단일 요법으로 충분한 개선이 어려울 것으로 예상되거나 빠른 효과가 필요한 경우, 또는 단일제로 조절되지 않는 경우 INCS+INAH 고정 복합제를 고려(초기 치료제로도 가능)
   * ARIA-EAACI 2024\~2025에서는 INCS 단독보다 고정 복합제를 조건부 권고함(계절성 AR: 중등도 근거, 통년성 AR: 매우 낮은 근거); 성인 계절성 AR에서는 olopatadine+mometasone보다 azelastine+fluticasone을 조건부 우선하나, 소아·청소년에서는 두 복합제 중 하나를 특별히 우선할 근거가 부족함
@@ -230,72 +235,16 @@
 
 ### <mark style="color:orange;">중증도별 치료 방침</mark>
 
-<table><thead><tr><th width="102">중증도</th><th>1차 선택</th><th>비고 및 추가 옵션</th></tr></thead><tbody><tr><td><strong>경증,</strong><br><strong>간헐적</strong></td><td>• 경구 항히스타민제(OAH) 또는<br>• 비내 스테로이드(INCS) 중 선택</td><td>코막힘이 주 증상이면 INCS 우선; 안구 증상을 함께 조절하려면 OAH 고려; INAH 단독제는 국내 유통되지 않음</td></tr><tr><td><strong>경증,</strong><br><strong>지속적</strong></td><td>• INCS 우선<br>• 안구 증상 등 추가 이득이 있으면 OAH 고려<br>• 코 증상 조절 불충분 시 INCS+INAH 고정 복합제로 전환</td><td>수성 콧물 지속 시 비내 ipratropium 추가; 심한 코막힘에는 비내 혈관수축제를 예외적으로 연속 3일 이내(길어도 5일) 사용; 12세 미만은 피함</td></tr><tr><td><strong>중등증</strong><br><strong>~중증</strong></td><td>• INCS 또는<br>• INCS+INAH 고정 복합제</td><td>단일요법으로 충분한 개선이 어렵거나 빠른 조절이 필요하면 복합제 고려; 계절성 AR - <a href="https://www.health.kr/drug/2015022700005"><mark style="color:blue;">딜라스틴</mark></a><mark style="color:blue;">·</mark><a href="https://www.health.kr/drug/2022093000004"><mark style="color:blue;">리알트리스 나잘</mark></a>, 통년성 AR - <mark style="color:blue;">딜라스틴·</mark><a href="https://www.health.kr/drug/2012111900010"><mark style="color:blue;">모테손플러스나잘</mark></a>(허가 적응증 기준); 수성 콧물 지속 시 ipratropium 추가</td></tr><tr><td><strong>중증,</strong><br><strong>지속적</strong><br><strong>(불응성)</strong></td><td>• INCS+INAH 고정 복합제<br>• 순응도·분무법·진단 재평가</td><td>• 경구 스테로이드는 매우 심하거나 난치성인 경우에만 전문가 판단하에 5~7일을 예외적으로 고려<br>• 천식 동반·NERD 등 특정 상황에서 LTRA 선택적 추가*<br>• 증상 지속 : 면역 요법 평가<br>• 구조적 이상 : 이비인후과 의뢰</td></tr></tbody></table>
+<table><thead><tr><th width="102">중증도</th><th>1차 선택</th><th>비고 및 추가 옵션</th></tr></thead><tbody><tr><td><strong>경증,</strong><br><strong>간헐적</strong></td><td>• 경구 항히스타민제(OAH) 또는<br>• 비내 스테로이드(INCS) 중 선택</td><td>코막힘이 주 증상이면 INCS 우선; 안구 증상을 함께 조절하려면 OAH 고려; INAH 단독제는 국내 유통되지 않음</td></tr><tr><td><strong>경증,</strong><br><strong>지속적</strong></td><td>• INCS 우선<br>• 안구 증상 등 추가 이득이 있으면 OAH 고려<br>• 코 증상 조절 불충분 시 INCS+INAH 고정 복합제로 전환</td><td>수성 콧물 지속 시 비내 ipratropium 추가; 심한 코막힘에는 비내 혈관수축제를 예외적으로 연속 3일 이내(길어도 5일) 사용; 12세 미만은 피함</td></tr><tr><td><strong>중등증</strong><br><strong>~중증</strong></td><td>• INCS 또는<br>• INCS+INAH 고정 복합제</td><td>단일요법으로 충분한 개선이 어렵거나 빠른 조절이 필요하면 복합제 고려; 계절성 AR - <a href="https://www.health.kr/drug/2015022700005"><mark style="color:blue;">딜라스틴나잘</mark></a>, 통년성 AR - <mark style="color:blue;">딜라스틴·</mark><a href="https://www.health.kr/drug/2012111900010"><mark style="color:blue;">모테손플러스나잘</mark></a>(허가 적응증 기준); 수성 콧물 지속 시 ipratropium 추가</td></tr><tr><td><strong>중증,</strong><br><strong>지속적</strong><br><strong>(불응성)</strong></td><td>• INCS+INAH 고정 복합제<br>• 순응도·분무법·진단 재평가</td><td>• 경구 스테로이드는 매우 심하거나 난치성인 경우에만 전문가 판단하에 5~7일을 예외적으로 고려<br>• 천식 동반·NERD 등 특정 상황에서 LTRA 선택적 추가*<br>• 증상 지속 : 면역 요법 평가<br>• 구조적 이상 : 이비인후과 의뢰</td></tr></tbody></table>
 
 > \*_LTRA(montelukast 등)는 routine 중증 옵션이 아님. 다른 치료로 조절되지 않고 경구 치료를 강하게 선호하거나 천식·NERD가 동반된 경우 선택적으로 고려. OAH+LTRA의 routine 병용은 권고하지 않으며, FDA 박스형 경고(신경정신계 부작용)를 고려하여 처방 전 위험-이익을 충분히 논의_
 
 ***
 
 ```mermaid
-flowchart TD
-    Start["비염 의심 또는 진단"] --> RedQ["Red Flags의 즉각 조치 항목에 해당?"]
-    RedQ -- "예" --> Emergency["즉시 응급 처치·의뢰"]
-    RedQ -- "아니요" --> EarlyQ["Red Flags의 당일~수일 내 평가 항목에 해당?"]
-    EarlyQ -- "예" --> Urgent["해당 긴급도에 따라 원인 평가·의뢰"]
-    EarlyQ -- "아니요" --> Assess["중증도·기간 및 천식·결막염 등 평가"]
-    Assess --> Mild["경증·간헐적"]
-    Assess --> ModSev["지속적 또는 중등증~중증"]
-    Mild --> AH["경구 항히스타민제 또는 INCS"]
-    ModSev --> INCS0["INCS 단독"]
-    ModSev -- "심한 증상·빠른 조절 필요" --> Combo0["INCS+INAH 복합제"]
-    AH --> Review1["2~4주 후 치료 반응 평가"]
-    INCS0 --> Review1
-    Combo0 --> Review1
-    Review1 --> Control1["충분히 조절됨?"]
-    Control1 -- "예" --> Maintain["유지 또는 노출·증상에 따른 최저 유효 용량 조정"]
-    Control1 -- "아니요" --> Check1["순응도·분무법·진단 재평가"]
-    Check1 -- "진단 수정 필요" --> Refer["원인별 평가·치료 또는 전문과 의뢰"]
-    Check1 -- "AR 치료 강화 필요" --> Combine["INCS 용량 최적화 또는 INCS+INAH 전환"]
-    Combine --> Review2["적절한 기간 사용 후 반응·부작용 재평가"]
-    Review2 --> Control2["여전히 조절 불충분?"]
-    Control2 -- "아니요" --> Maintain
-    Control2 -- "예" --> Symptoms["우세 증상·동반 질환별 선택적 추가"]
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef question fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef action fill:#e3f2ff,stroke:#2196f3
-    class Start start
-    class RedQ,EarlyQ,Control1,Control2 question
-    class Emergency emergency
-    class Urgent,Assess,Mild,ModSev,AH,INCS0,Combo0,Review1,Maintain,Check1,Refer,Combine,Review2,Symptoms action
 ```
 
 ```mermaid
-flowchart TD
-
-Symptoms["우세 증상·동반 질환별 선택적 추가"]
-Symptoms --> Tx1["수성 콧물: ipratropium"]
-Symptoms --> Tx2["안구 증상: 점안제; 이득이 있으면 OAH 고려"]
-Symptoms --> Tx3["천식·NERD: 별도 관리; LTRA 선택적 고려"]
-Symptoms --> Tx4["심한 코막힘: 단기 혈관수축제; 12세 미만 피함"]
-Tx1 --> Reassess["추가 치료 후 반응·부작용 재평가"]
-Tx2 --> Reassess
-Tx3 --> Reassess
-Tx4 --> Reassess
-Reassess --> Control3["충분히 조절됨?"]
-Control3 -- "예" --> Maintain["유지 또는 노출·증상에 따른 최저 유효 용량 조정"]
-Control3 -- "아니요" --> Fail3["불응성 비염: 전문가 평가"]
-Fail3 --> Cause1["구조적 이상: 수술적 치료 평가"]
-Fail3 --> Cause2["관련 감작 또는 LAR: 전문가 판단 후 AIT 고려"]
-Fail3 --> Cause3["만성 비부비동염·비용종 등 재평가"]
-Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이드 판단"]
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef question fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef action fill:#e3f2ff,stroke:#2196f3
-    class Symptoms start
-    class Control3 question
-    class Tx1,Tx2,Tx3,Tx4,Reassess,Maintain,Fail3,Cause1,Cause2,Cause3,Rescue action
 ```
 
 <p align="center"><strong>알레르기비염 관리 알고리듬</strong></p>
@@ -312,12 +261,12 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 * 병력과 감작 검사에서 임상적 관련성이 확인된 알레르겐을 중심으로 노출 감소 조치를 시행하되, 단일 환경 조치의 효과는 제한적이고 완전한 회피는 현실적으로 어려움
 * 환경 조절 효과 발현까지 수 주\~수개월 소요
 
-<table><thead><tr><th width="208">구분</th><th>내용</th></tr></thead><tbody><tr><td><strong>집먼지진드기에 대한 조치¹⁾</strong></td><td>• 알레르겐 불투과 천으로 매트리스, 베개, 이불을 감쌈<br>• 카펫 및 부드러운 가구에 대한 살진드기제 사용</td></tr><tr><td><strong>꽃가루 회피 조치²⁾</strong></td><td>• 꽃가루가 많을 때 야외 활동 제한 (이른 아침, 이른 저녁, 풀 베는 동안)<br>• 집과 차에서 창문을 닫고 지내기<br>• 꽃가루 노출 후 샤워/세척<br>• 환경 지수가 나쁠 때 야외 세탁물 건조 회피</td></tr></tbody></table>
+<table><thead><tr><th width="208">구분</th><th>내용</th></tr></thead><tbody><tr><td><strong>집먼지진드기에 대한 조치</strong>¹⁾</td><td>• 알레르겐 불투과 천으로 매트리스, 베개, 이불을 감쌈<br>• 카펫 및 부드러운 가구에 대한 살진드기제 사용</td></tr><tr><td><strong>꽃가루 회피 조치²⁾</strong></td><td>• 꽃가루가 많을 때 야외 활동 제한 (이른 아침, 이른 저녁, 풀 베는 동안)<br>• 집과 차에서 창문을 닫고 지내기<br>• 꽃가루 노출 후 샤워/세척<br>• 환경 지수가 나쁠 때 야외 세탁물 건조 회피</td></tr></tbody></table>
 
 > _¹⁾집먼지진드기 차단 커버 등 단일 조치만으로는 임상 효과가 제한적이므로 여러 환경 조치를 함께 적용_\
 > _&#xB2;⁾꽃가루 회피 조치의 근거는 주로 관찰연구와 전문가의견임_
 
-<p align="center"><em><mark style="color:$info;">Ref. BSACI guideline for the diagnosis and management of allergic and non-allergic rhinitis. 2017.</mark></em></p>
+<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : BSACI guideline, Clin Exp Allergy 2017)</mark></em></p>
 
 ### <mark style="color:orange;">비강 세척</mark> <a href="#saline-irrigation" id="saline-irrigation"></a>
 
