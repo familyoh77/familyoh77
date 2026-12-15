@@ -5,30 +5,34 @@
 * 특정 알레르겐에 감작된 사람의 비강 점막이 그 알레르겐에 재노출될 때 발생하는 IgE 매개 면역 반응에 따른 코의 염증 반응
 * 콧물, 코막힘, 재채기, 코가려움증이 특징
 * 알레르기비염은 삶의 질, 수면, 학업·직업 수행 능력에 유의미한 영향을 미치며 천식, 부비동염, 중이염 등과 밀접하게 연관됨
-* 유병률 : 성인의 10\~30%, 소아의 \~40%; 국내 성인 유병률은 최근 약 20% 수준으로 추정
 * 흔히 소아·청소년기에 시작하지만 어느 연령에서나 발생할 수 있으며, 영아에서도 흡입 알레르겐 감작이 가능함
+* 유병률 : 미국에서 자가보고 기준으로 성인의 10\~30%, 소아의 최대 40%로 보고되며, 조사 방법·진단 정의·국가에 따라 차이가 큼 <mark style="color:$info;">\[JACI 2020]</mark>; 2024년 국내 알레르기비염 의사진단경험률은 19세 이상에서 20.9%임 <mark style="color:$info;">\[국민건강영양조사]</mark>
 
 ### <mark style="color:orange;">분류</mark>
 
-#### <mark style="color:$primary;">ARIA 분류 - 기간</mark>
+##### <mark style="color:cyan;">ARIA 분류 - 기간</mark>
 
-* **간헐적** : 증상 기간 ＜4일/주 또는 연속 ＜4주; 흔히 실외 항원(꽃가루) 관련
-* **지속적** : 증상 기간 ≥4일/주 및 연속 ≥4주; 흔히 실내 항원(집먼지진드기, 동물 털) 관련
+* **간헐적** : 증상 기간 ＜4일/주 또는 연속 ＜4주
+  * 흔히 실외 항원(꽃가루) 관련
+* **지속적** : 증상 기간 ≥4일/주 및 연속 ≥4주
+  * 흔히 실내 항원(집먼지진드기, 동물 털) 관련
 
-#### <mark style="color:$primary;">ARIA 분류 - 중증도</mark>
+##### <mark style="color:cyan;">ARIA 분류 - 중증도</mark>
 
 * **경증** : 수면장애나 일상생활·운동·여가 활동 장애나 직장·학교 수행 장애가 없고 증상이 괴롭지 않은 상태
 * **중등증\~중증** : ① 수면장애, ② 일상생활·운동·여가 활동 장애, ③ 직장·학교 수행 장애, ④ 괴로운 증상 중 하나 이상이 있는 상태
 
-#### <mark style="color:$primary;">기타 분류</mark>
+##### <mark style="color:cyan;">기타 분류</mark>
 
-* **계절성 (Seasonal)** : 계절적 항원에 반응하여 매년 같은 시기에 발생
-* **통년성 (Perennial)** : 1년 내내 발생; 주로 실내 항원(집먼지진드기, 동물 비듬·털) 관련
-* **국소 알레르기비염 (Local allergic rhinitis, LAR)** : 비강 점막에서만 알레르겐 특이 IgE가 국소 생성되어 AR과 같은 Th2형 비강 염증을 보이는 표현형. 피부단자검사와 혈청 특이 IgE는 음성임
-  * AR과는 증상·알레르겐 노출과의 관련성·치료 반응은 거의 같고, 전신 감작 검사가 음성이라는 점만 다름 - 일반 검사만으로는 비-알레르기비염(NAR)으로 분류되기 쉬움
-  * 장기 추적에서 전신 감작으로 이행하는 경우는 드물어 AR의 초기 단계라기보다 독립된 표현형으로 봄
+* **계절성** (Seasonal) : 매년 같은 시기에 발생
+  * 계절적 항원에 반응
+* **통년성** (Perennial) : 1년 내내 발생
+  * 주로 실내 항원(집먼지진드기, 동물 비듬·털) 관련
+* **국소 알레르기비염** (Local allergic rhinitis, LAR) : 비강 점막에서만 알레르겐 특이 IgE가 국소 생성되어 AR과 같은 Th2형 비강 염증을 보이는 표현형; 장기 추적에서 전신 감작으로 이행하는 경우는 드물어 AR의 초기 단계라기보다 독립된 표현형으로 봄
+  * 피부단자검사와 혈청 특이 IgE는 음성임 - 일반 검사만으로는 비-알레르기비염으로 분류되기 쉬움
+  * AR과는 증상·알레르겐 노출과의 관련성·치료 반응은 거의 같고, 전신 감작 검사가 음성이라는 점만 다름
   * 비강 알레르겐 유발검사로 확진하지만, 현실적으로 일차진료에서는 의심되면 AR에 준해 치료
-* **혼합형 비염(Mixed Rhinitis)** : AR과 비-알레르기비염(NAR)이 혼재된 형태
+* **혼합형 비염**(Mixed Rhinitis) : AR과 비-알레르기비염(NAR)이 혼재된 형태
   * 만성 비염의 약 1/3을 차지하며 알레르기비염 환자 중에서는 더 높은 비율로 보고되나, 연구 정의와 대상에 따라 차이가 큼
   * 알레르겐 노출뿐 아니라 온도·습도 변화·자극 물질에도 반응
   * 치료 반응이 불완전할 때 반드시 고려
@@ -37,31 +41,27 @@
 
 ### <mark style="color:orange;">병태생리</mark>
 
-* 알레르겐 → 항원제시세포\* → Th2 세포 활성화 → IL-4·IL-13(B세포의 IgE 생성) / IL-5(호산구 동원·활성화)
-
-> _**\***&#xD56D;원제시세포(Antigen-Presenting Cell, APC) : 체내에 침입한 세균, 바이러스 등 외래 항원을 분해한 뒤, 그 조각을 표면에 드러내어 T-림프구에게 보여주고 면역 반응을 시작하도록 돕는 면역 세포_
-
-* IgE → mast cell·basophil 감작 → 재노출 시 탈과립 → histamine·leukotriene·PGD2 방출 → 가려움·재채기·수양성 콧물·코막힘; 수 분\~1시간 **\[early-phase response]**
-* 호산구 등 염증세포 침윤 → MBP·ECP 등 독성 단백 → 점막 부종·과민성 증가 → 코막힘 우세; 4\~8시간 후 **\[<mark style="background-color:red;">late-phase response</mark>]**
-
-### <mark style="color:orange;">알레르겐</mark>
-
-* **실외(계절성)**
-  * 봄 : 나무 꽃가루(참나무·자작나무·오리나무 등; 제주·남해안은 삼나무)
-  * 늦봄\~여름 : 잔디(목초)류
-  * 가을 : 돼지풀, 쑥, 환삼덩굴; 곰팡이 포자
-* **실내(통년성)** : 집먼지진드기 배설물, 반려동물 비듬·털, 바퀴벌레 단백질, 곰팡이 포자
+* 알레르겐 → 항원제시세포 → Th2 세포 활성화 → IL-4·IL-13(B세포의 IgE 생성) / IL-5(호산구 동원·활성화)
+* IgE → mast cell·basophil 감작 → 재노출 시 탈과립 → histamine·leukotriene·PGD2 방출 → 가려움·재채기·수양성 콧물·코막힘; 수 분\~1시간 \[early-phase response]
+* 호산구 등 염증세포 침윤 → MBP·ECP 등 독성 단백 → 점막 부종·과민성 증가 → 코막힘 우세; 4\~8시간 후 \[late-phase response]
 
 ### <mark style="color:orange;">위험인자</mark>
 
 * 아토피·습진·천식 등 다른 알레르기 질환 보유
 * 알레르기 가족력 : 특히 부모 모두 해당
 * 흡연 노출 : 특히 출생 후 첫 1년간 모성 흡연
-* 대기오염 및 일부 실내 알레르겐 노출
-  * 영유아기 항생제 사용 등은 관찰연구에서 연관성이 보고되었으나 인과관계는 확정되지 않음
+* 알레르겐 노출
+  * 실외(계절성)&#x20;
+    * 봄 : 나무 꽃가루(참나무·자작나무·오리나무 등; 제주·남해안은 삼나무)
+    * 늦봄\~여름 : 잔디(목초)류
+    * 가을 : 돼지풀·쑥·환삼덩굴, 곰팡이 포자
+  * 실내(통년성) : 집먼지진드기 배설물, 반려동물 비듬·털, 바퀴벌레 단백질, 곰팡이 포자
+* 대기오염(장기 노출)
+* 기타 : 영유아기 항생제 사용 등은 관찰연구에서 연관성이 보고되었으나 인과관계는 확정되지 않음
 
-### <mark style="color:orange;">계절성 악화 요인 (비-알레르겐)</mark>
+### <mark style="color:orange;">악화 요인 (비-알레르겐)</mark>
 
+* 알레르겐 외에 기존 비염 증상을 악화시키는 환경 요인으로, 계절에 따라 양상이 다름
 * 봄 : 황사·미세먼지 - 점막 자극과 함께 꽃가루·곰팡이를 실어 와 알레르기 염증을 증폭. 나무 꽃가루 시기와 겹쳐 악화; 미세먼지는 늦가을\~겨울에도 고농도로 나타나기도 함
 * 여름 : 오존 - 점막 자극 및 알레르겐 반응 증가, 주로 맑고 더운 날 오후에 고농도로 발생
 * 장마철 : 실내 습도 상승으로 인해 집먼지진드기·곰팡이 증가
@@ -111,29 +111,29 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 안구 돌출, 시력 저하, 복시·안구운동 장애, 안와 주위 부종  `안와 합병증` `급성 합병성 부비동염`
-* 의식 변화, 수막자극징후, 심한 두통과 전신 독성 소견  `두개내 합병증`
-* 당뇨병·면역저하 환자에서 발열, 급속히 진행하는 편측 안면 통증·부종·감각저하, 비강 점막 창백·괴사 또는 검은 가피(검은 가피가 없어도 해당)  `급성 침습성 진균성 비부비동염`
-* 최근 두부 외상·비강 또는 두개저 수술 후 새로 발생한 편측의 맑은 수양성 콧물, 또는 신경학적 이상·수막염 증상을 동반한 맑은 콧물  `CSF 비루`
-* 음식·약물·면역요법 투여 후 입술·혀·인후 부종, 호흡곤란, 저혈압  `아나필락시스`
-* 소아에서 비강 내 단추형 전지 또는 비중격 양쪽에 걸린 자석 의심  `단추형 전지·자석 비강 이물`
-* 안정 시 호흡곤란, 심한 천명, 저산소증 또는 빠른 호흡기 증상 악화  `급성 천식 악화`
+* 안구 돌출, 시력 저하, 복시·안구운동 장애, 안와 주위 부종 `안와 합병증` `급성 합병성 부비동염`
+* 의식 변화, 수막자극징후, 심한 두통과 전신 독성 소견 `두개내 합병증`
+* 당뇨병·면역저하 환자에서 발열, 급속히 진행하는 편측 안면 통증·부종·감각저하, 비강 점막 창백·괴사 또는 검은 가피(검은 가피가 없어도 해당) `급성 침습성 진균성 비부비동염`
+* 최근 두부 외상·비강 또는 두개저 수술 후 새로 발생한 편측의 맑은 수양성 콧물, 또는 신경학적 이상·수막염 증상을 동반한 맑은 콧물 `CSF 비루`
+* 음식·약물·면역요법 투여 후 입술·혀·인후 부종, 호흡곤란, 저혈압 `아나필락시스`
+* 소아에서 비강 내 단추형 전지 또는 비중격 양쪽에 걸린 자석 의심 `단추형 전지·자석 비강 이물`
+* 안정 시 호흡곤란, 심한 천명, 저산소증 또는 빠른 호흡기 증상 악화 `급성 천식 악화`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* <mark style="background-color:red;">**(당일)** 새로 발생하거나 악화하는 천명·호흡곤란(안정 시 호흡곤란·저산소증 없음)</mark>  `천식 동반`
-* 지속되는 편측 코막힘, 혈성 분비물, 반복 코피, 편측 안면 통증·감각 저하  `비강·부비동 종양` `비중격 병변`
-* 외상 없이 지속되는 편측의 맑은 수양성 콧물(고개 숙이면 증가)  `자발성 CSF 비루`
-* 소아의 편측 악취성 화농성 분비물  `비강 이물`
+* <mark style="background-color:red;">**(당일)**</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">새로 발생하거나 악화하는 천명·호흡곤란(안정 시 호흡곤란·저산소증 없음)</mark> `천식 동반`
+* 지속되는 편측 코막힘, 혈성 분비물, 반복 코피, 편측 안면 통증·감각 저하 `비강·부비동 종양` `비중격 병변`
+* 외상 없이 지속되는 편측의 맑은 수양성 콧물(고개 숙이면 증가) `자발성 CSF 비루`
+* 소아의 편측 악취성 화농성 분비물 `비강 이물`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 적절한 용법의 INCS를 2\~4주 사용했는데도 호전 없음  `혼합형 비염` `LAR` `구조적 이상`
-* 양측성 코막힘과 후각 저하가 지속되며 항히스타민제 반응이 없음  `비용종 동반 만성 비부비동염`
-* 아스피린·NSAIDs 복용 후 코막힘·호흡곤란 악화 병력  `NERD/AERD`
-* 코골이, 목격된 무호흡, 주간 졸림  `폐쇄성 수면무호흡증`
-* 재발성 부비동염·중이염  `구조적 이상` `만성 비부비동염`
-* 안정적인 야간 기침·운동 시 호흡기 증상  `천식 동반 가능성`
+* 적절한 용법의 INCS를 2\~4주 사용했는데도 호전 없음 `혼합형 비염` `LAR` `구조적 이상`
+* 양측성 코막힘과 후각 저하가 지속되며 항히스타민제 반응이 없음 `비용종 동반 만성 비부비동염`
+* 아스피린·NSAIDs 복용 후 코막힘·호흡곤란 악화 병력 `NERD/AERD`
+* 코골이, 목격된 무호흡, 주간 졸림 `폐쇄성 수면무호흡증`
+* 재발성 부비동염·중이염 `구조적 이상` `만성 비부비동염`
+* 안정적인 야간 기침·운동 시 호흡기 증상 `천식 동반 가능성`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -235,7 +235,7 @@
 
 ### <mark style="color:orange;">중증도별 치료 방침</mark>
 
-<table><thead><tr><th width="102">중증도</th><th>1차 선택</th><th>비고 및 추가 옵션</th></tr></thead><tbody><tr><td><strong>경증,<br>간헐적</strong></td><td>• 경구 항히스타민제(OAH) 또는<br>• 비내 스테로이드(INCS) 중 선택</td><td>코막힘이 주 증상이면 INCS 우선; 안구 증상을 함께 조절하려면 OAH 고려; INAH 단독제는 국내 유통되지 않음</td></tr><tr><td><strong>경증,<br>지속적</strong></td><td>• INCS 우선<br>• 안구 증상 등 추가 이득이 있으면 OAH 고려<br>• 코 증상 조절 불충분 시 INCS+INAH 고정 복합제로 전환</td><td>수성 콧물 지속 시 비내 ipratropium 추가; 심한 코막힘에는 비내 혈관수축제를 예외적으로 연속 3일 이내(길어도 5일) 사용; 12세 미만은 피함</td></tr><tr><td><strong>중등증<br>~중증</strong></td><td>• INCS 또는<br>• INCS+INAH 고정 복합제</td><td>단일요법으로 충분한 개선이 어렵거나 빠른 조절이 필요하면 복합제 고려; 계절성 AR - <mark style="color:blue;"><a href="https://www.health.kr/drug/2015022700005">딜라스틴</a>·<a href="https://www.health.kr/drug/2022093000004">리알트리스 나잘</a></mark>, 통년성 AR - <mark style="color:blue;">딜라스틴·<a href="https://www.health.kr/drug/2012111900010">모테손플러스나잘</a></mark>(허가 적응증 기준); 수성 콧물 지속 시 ipratropium 추가</td></tr><tr><td><strong>중증,<br>지속적<br>(불응성)</strong></td><td>• INCS+INAH 고정 복합제<br>• 순응도·분무법·진단 재평가</td><td>• 경구 스테로이드는 매우 심하거나 난치성인 경우에만 전문가 판단하에 5~7일을 예외적으로 고려<br>• 천식 동반·NERD 등 특정 상황에서 LTRA 선택적 추가*<br>• 증상 지속 : 면역 요법 평가<br>• 구조적 이상 : 이비인후과 의뢰</td></tr></tbody></table>
+<table><thead><tr><th width="102">중증도</th><th>1차 선택</th><th>비고 및 추가 옵션</th></tr></thead><tbody><tr><td><strong>경증,</strong><br><strong>간헐적</strong></td><td>• 경구 항히스타민제(OAH) 또는<br>• 비내 스테로이드(INCS) 중 선택</td><td>코막힘이 주 증상이면 INCS 우선; 안구 증상을 함께 조절하려면 OAH 고려; INAH 단독제는 국내 유통되지 않음</td></tr><tr><td><strong>경증,</strong><br><strong>지속적</strong></td><td>• INCS 우선<br>• 안구 증상 등 추가 이득이 있으면 OAH 고려<br>• 코 증상 조절 불충분 시 INCS+INAH 고정 복합제로 전환</td><td>수성 콧물 지속 시 비내 ipratropium 추가; 심한 코막힘에는 비내 혈관수축제를 예외적으로 연속 3일 이내(길어도 5일) 사용; 12세 미만은 피함</td></tr><tr><td><strong>중등증</strong><br><strong>~중증</strong></td><td>• INCS 또는<br>• INCS+INAH 고정 복합제</td><td>단일요법으로 충분한 개선이 어렵거나 빠른 조절이 필요하면 복합제 고려; 계절성 AR - <a href="https://www.health.kr/drug/2015022700005"><mark style="color:blue;">딜라스틴</mark></a><mark style="color:blue;">·</mark><a href="https://www.health.kr/drug/2022093000004"><mark style="color:blue;">리알트리스 나잘</mark></a>, 통년성 AR - <mark style="color:blue;">딜라스틴·</mark><a href="https://www.health.kr/drug/2012111900010"><mark style="color:blue;">모테손플러스나잘</mark></a>(허가 적응증 기준); 수성 콧물 지속 시 ipratropium 추가</td></tr><tr><td><strong>중증,</strong><br><strong>지속적</strong><br><strong>(불응성)</strong></td><td>• INCS+INAH 고정 복합제<br>• 순응도·분무법·진단 재평가</td><td>• 경구 스테로이드는 매우 심하거나 난치성인 경우에만 전문가 판단하에 5~7일을 예외적으로 고려<br>• 천식 동반·NERD 등 특정 상황에서 LTRA 선택적 추가*<br>• 증상 지속 : 면역 요법 평가<br>• 구조적 이상 : 이비인후과 의뢰</td></tr></tbody></table>
 
 > \*_LTRA(montelukast 등)는 routine 중증 옵션이 아님. 다른 치료로 조절되지 않고 경구 치료를 강하게 선호하거나 천식·NERD가 동반된 경우 선택적으로 고려. OAH+LTRA의 routine 병용은 권고하지 않으며, FDA 박스형 경고(신경정신계 부작용)를 고려하여 처방 전 위험-이익을 충분히 논의_
 
@@ -367,7 +367,7 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
   * 소아에서의 성장 문제 : 낮은 전신 흡수율만으로 성장에 대한 스테로이드의 영향을 완전히 배제할 수 없으므로, 장기 사용 시 최저 유효 용량을 사용하고 정기적으로 성장을 확인. 영향은 성분·용량·연구에 따라 다르며, fluticasone furoate 비강분무제의 52주 소아 연구에서 위약 대비 약간의 성장 속도 감소가 보고됨 <mark style="color:$info;">\[JACI Pract 2014]</mark>
 * 상호작용 : fluticasone은 ritonavir·cobicistat, itraconazole 등 강한 CYP3A4 저해제와 병용 시 전신 corticosteroid 부작용 위험 증가
 
-<table><thead><tr><th width="169">성분명 [상품명]</th><th width="82">1회 분무량</th><th width="129">성인 용량*</th><th>소아 용량*</th><th width="101">사용 연령</th><th width="95">전신 흡수율</th></tr></thead><tbody><tr><td>ciclesonide<br><mark style="color:blue;">[<a href="https://www.health.kr/drug/2009071505409">옴나리스 나잘</a>]</mark></td><td>50 ㎍</td><td>2 puffs qd</td><td>계절성 6세 이상: 2 puffs qd<br>통년성 12세 이상: 성인과 동일</td><td>계절 ≥6세<br>통년 ≥12세</td><td>매우 낮음</td></tr><tr><td>mometasone f.<br><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11AGGGGA3046">나조넥스</a>]</mark></td><td>50 ㎍</td><td>2 puffs qd<br>조절 후 1 puff qd</td><td>2~11세: 1 puff qd<br>12세 이상: 성인과 동일</td><td>≥2세</td><td>매우 낮음</td></tr><tr><td>fluticasone f.<br><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11AKP08G2622">아바미스</a>]</mark></td><td>27.5 ㎍</td><td>2 puffs qd<br>조절 후 1 puff qd</td><td>2~11세: 1 puff qd; 불충분 시 2 puffs qd, 조절 후 감량<br>12세 이상: 성인과 동일</td><td>≥2세</td><td>＜1%</td></tr><tr><td>budesonide<br><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A0840A0274">나리타점비액</a>]</mark></td><td>50 ㎍</td><td>초기 4 puffs qd 또는 2 puffs bid<br>호전 후 1 puff bid</td><td>6~12세: 2 puffs qd 또는 1 puff bid</td><td>≥6세</td><td>약 34%</td></tr><tr><td>triamcinolone<br><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11ABBBBB0934">나자코트 비액</a>]</mark></td><td>55 ㎍</td><td>2 puffs qd<br>조절 후 1 puff qd</td><td>2~5세: 1 puff qd (최대)<br>6~11세: 1 puff qd; 최대 2 puffs qd<br>12세 이상: 성인과 동일</td><td>≥2세</td><td>약 46%</td></tr></tbody></table>
+<table><thead><tr><th width="169">성분명 [상품명]</th><th width="82">1회 분무량</th><th width="129">성인 용량*</th><th>소아 용량*</th><th width="101">사용 연령</th><th width="95">전신 흡수율</th></tr></thead><tbody><tr><td>ciclesonide<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2009071505409"><mark style="color:blue;">옴나리스 나잘</mark></a><mark style="color:blue;">]</mark></td><td>50 ㎍</td><td>2 puffs qd</td><td>계절성 6세 이상: 2 puffs qd<br>통년성 12세 이상: 성인과 동일</td><td>계절 ≥6세<br>통년 ≥12세</td><td>매우 낮음</td></tr><tr><td>mometasone f.<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AGGGGA3046"><mark style="color:blue;">나조넥스</mark></a><mark style="color:blue;">]</mark></td><td>50 ㎍</td><td>2 puffs qd<br>조절 후 1 puff qd</td><td>2~11세: 1 puff qd<br>12세 이상: 성인과 동일</td><td>≥2세</td><td>매우 낮음</td></tr><tr><td>fluticasone f.<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AKP08G2622"><mark style="color:blue;">아바미스</mark></a><mark style="color:blue;">]</mark></td><td>27.5 ㎍</td><td>2 puffs qd<br>조절 후 1 puff qd</td><td>2~11세: 1 puff qd; 불충분 시 2 puffs qd, 조절 후 감량<br>12세 이상: 성인과 동일</td><td>≥2세</td><td>＜1%</td></tr><tr><td>budesonide<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0840A0274"><mark style="color:blue;">나리타점비액</mark></a><mark style="color:blue;">]</mark></td><td>50 ㎍</td><td>초기 4 puffs qd 또는 2 puffs bid<br>호전 후 1 puff bid</td><td>6~12세: 2 puffs qd 또는 1 puff bid</td><td>≥6세</td><td>약 34%</td></tr><tr><td>triamcinolone<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB0934"><mark style="color:blue;">나자코트 비액</mark></a><mark style="color:blue;">]</mark></td><td>55 ㎍</td><td>2 puffs qd<br>조절 후 1 puff qd</td><td>2~5세: 1 puff qd (최대)<br>6~11세: 1 puff qd; 최대 2 puffs qd<br>12세 이상: 성인과 동일</td><td>≥2세</td><td>약 46%</td></tr></tbody></table>
 
 > _\*비공 당 분무 횟수_\
 > _※ 흡수율은 제형·측정법에 따라 달라 직접적인 안전성 순위를 뜻하지 않음. budesonide는 6세 미만에서 안전성·유효성이 확립되지 않음._
@@ -413,7 +413,7 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 
 * 대상 : 적절한 비내 치료 등으로도 조절되지 않는 매우 심하거나 난치성인 AR에서 전문가 판단 아래 예외적으로 단기간 고려
 * 용법 : 필요한 경우 최소 유효 용량을 5\~7일의 짧은 기간 사용
-  * 성인 예) prednisolone 30 ㎎/d × 5일 <mark style="color:blue;">\[[소론도](https://www.health.kr/drug/A11A4290B0015)]</mark>
+  * 성인 예) prednisolone 30 ㎎/d × 5일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">소론도</mark>](https://www.health.kr/drug/A11A4290B0015)<mark style="color:blue;">]</mark>
 * 단기 처방에서는 일반적으로 tapering 불필요
   * 기존 장기·반복 전신 스테로이드 사용력이나 부신 억제 가능성이 있으면 개별 판단
 
@@ -441,17 +441,17 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 * 2세대 제제 우선 선택 - 졸음·항콜린 부작용 적거나 없음
 * 1세대 제제는 진정·인지 및 항콜린 부작용 때문에 AR에서는 권고하지 않음; 난치성 NAR 후비루에 보조적으로 고려한다는 의견이 있으나 근거가 부족하고 위험-이익을 개별 평가
 * **알레르기비염에서는** 경구 항히스타민제의 표준 용량 초과 증량·동일 계열 병용을 일상적으로 권하지 않음. 추가 효과 근거가 제한적이므로 효과 부족 시 INCS 또는 INCS+INAH 고정 복합제 등으로 조정함. 만성 두드러기의 최대 4배 증량 원칙과 구분함(☞ [항히스타민제](../231_/212_-antihistamines.md))
-* cetirizine : 일부 졸음; 5\~10 ㎎ qd <mark style="color:blue;">\[[지르텍](https://www.health.kr/drug/A11ABBBBB2527)]</mark>
+* cetirizine : 일부 졸음; 5\~10 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지르텍</mark>](https://www.health.kr/drug/A11ABBBBB2527)<mark style="color:blue;">]</mark>
   * 신장애 : CrCl(㎖/min) 30\~49에서는 5 ㎎ qd, ＜30에서는 5 ㎎ 격일; 단, CrCl ＜10인 신부전 및 투석 중인 말기 신질환에서는 금기
-* levocetirizine : 일부에서 졸음 가능; 5 ㎎ qd <mark style="color:blue;">\[[씨잘](https://www.health.kr/drug/A11AOOOOO3892)]</mark>
+* levocetirizine : 일부에서 졸음 가능; 5 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">씨잘</mark>](https://www.health.kr/drug/A11AOOOOO3892)<mark style="color:blue;">]</mark>
   * 신장애 : eGFR(㎖/min) 30 이상 60 미만에서는 5 ㎎ 격일, 15 이상 30 미만에서는 5 ㎎ 3일마다; eGFR ＜15 또는 혈액투석에서는 금기
   * cetirizine·levocetirizine을 장기 연속 복용하다 중단한 뒤 드물게 심한 전신 가려움이 발생할 수 있음(대개 중단 후 수일 이내); 발생 시 평가·상담. 모든 환자에게 일률적으로 감량 중단을 지시할 근거는 부족함 <mark style="color:$info;">\[FDA 2025]</mark>
-* fexofenadine : 진정 가능성이 매우 낮음; 자몽·오렌지·사과 주스와 함께 복용하면 흡수가 감소하므로 물과 복용; 120 ㎎ qd; 신부전에서는 60 ㎎ qd로 시작 <mark style="color:blue;">\[[알레그라](https://www.health.kr/drug/A11ABBBBB1393)]</mark>
-* loratadine : 10 ㎎ qd <mark style="color:blue;">\[[클라리틴](https://www.health.kr/drug/2009091800015)]</mark>
-* desloratadine : 5 ㎎ qd <mark style="color:blue;">\[[에리우스](https://www.health.kr/drug/A11AKP08G0615)]</mark>
-* olopatadine : 5 ㎎ bid(아침·취침 전) <mark style="color:blue;">\[[올로윈](https://www.health.kr/drug/A11AKP08G1095)]</mark>
-* bepotastine : 10 ㎎ bid <mark style="color:blue;">\[[투리온](https://www.health.kr/drug/2017071100022)]</mark>; 비염 허가 적응증은 다년성 알레르기비염
-* ebastine : 10 ㎎ qd <mark style="color:blue;">\[[에바스텔](https://www.health.kr/drug/A11A0930A0365)]</mark>
+* fexofenadine : 진정 가능성이 매우 낮음; 자몽·오렌지·사과 주스와 함께 복용하면 흡수가 감소하므로 물과 복용; 120 ㎎ qd; 신부전에서는 60 ㎎ qd로 시작 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">알레그라</mark>](https://www.health.kr/drug/A11ABBBBB1393)<mark style="color:blue;">]</mark>
+* loratadine : 10 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">클라리틴</mark>](https://www.health.kr/drug/2009091800015)<mark style="color:blue;">]</mark>
+* desloratadine : 5 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에리우스</mark>](https://www.health.kr/drug/A11AKP08G0615)<mark style="color:blue;">]</mark>
+* olopatadine : 5 ㎎ bid(아침·취침 전) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">올로윈</mark>](https://www.health.kr/drug/A11AKP08G1095)<mark style="color:blue;">]</mark>
+* bepotastine : 10 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">투리온</mark>](https://www.health.kr/drug/2017071100022)<mark style="color:blue;">]</mark>; 비염 허가 적응증은 다년성 알레르기비염
+* ebastine : 10 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에바스텔</mark>](https://www.health.kr/drug/A11A0930A0365)<mark style="color:blue;">]</mark>
 
 ### <mark style="color:orange;">α-Adrenergic Agonist (코 울혈 제거제)</mark>
 
@@ -465,7 +465,7 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
   * ARIA-EAACI는 12세 미만 소아에서 사용을 피하도록 제안
   * <mark style="background-color:red;">임부</mark>·고령자도 피함. 제품별 허가 연령·농도·금기를 구분하며 허가 연령만으로 AR에서의 사용을 권장하지 않음
   * MAO 억제제 병용 금기 등 제품별 금기를 확인
-* phenylephrine <mark style="color:blue;">\[[시네프린](https://www.health.kr/drug/2011040500003)]</mark>, naphazoline+chlorpheniramine+dipotassium glycyrrhizinate <mark style="color:blue;">\[[나리스타에스](https://www.health.kr/drug/A11A0840A0173)]</mark>, xylometazoline <mark style="color:blue;">\[[오트리빈](https://www.health.kr/drug/A11ALLLLL0153)]</mark>, oxymetazoline <mark style="color:blue;">\[[레스피비엔](https://www.health.kr/drug/A11ALLLLL0015)]</mark> (비급여)
+* phenylephrine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">시네프린</mark>](https://www.health.kr/drug/2011040500003)<mark style="color:blue;">]</mark>, naphazoline+chlorpheniramine+dipotassium glycyrrhizinate <mark style="color:blue;">\[</mark>[<mark style="color:blue;">나리스타에스</mark>](https://www.health.kr/drug/A11A0840A0173)<mark style="color:blue;">]</mark>, xylometazoline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오트리빈</mark>](https://www.health.kr/drug/A11ALLLLL0153)<mark style="color:blue;">]</mark>, oxymetazoline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레스피비엔</mark>](https://www.health.kr/drug/A11ALLLLL0015)<mark style="color:blue;">]</mark> (비급여)
 
 #### <mark style="color:$primary;">경구제</mark>
 
@@ -475,7 +475,7 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 * 신중 투여 : 전립선비대증·방광 기능 이상, 고령, 신장애·중증 간부전, 안압 상승, 디기탈리스 복용
 * 가역적 후뇌병증 증후군(PRES)/가역적 뇌혈관수축 증후군(RCVS) 경고 : 갑작스러운 심한 두통·번개두통, 시각장애, 혼돈·발작 등이 발생하면 즉시 중단하고 응급 평가
 * 발열·홍반·다수의 작은 농포(급성 전신 발진성 농포증, AGEP) 등 중증 피부반응 발생 시에도 중단·평가
-* pseudoephedrine : 30\~60 ㎎ tid\~qid (최대 240 ㎎/d) <mark style="color:blue;">\[[슈다페드](https://www.health.kr/drug/A11A0500A0112)]</mark>
+* pseudoephedrine : 30\~60 ㎎ tid\~qid (최대 240 ㎎/d) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">슈다페드</mark>](https://www.health.kr/drug/A11A0500A0112)<mark style="color:blue;">]</mark>
 * phenylephrine : 경구 10 ㎎은 비충혈 개선 효과가 입증되지 않아 routine 사용하지 않음. FDA는 2024년 11월 유효성 부족을 근거로 OTC monograph에서 제외하는 제안 명령을 발표함; 국내 일반의약품 복합 감기약에도 다수 함유
 
 ### <mark style="color:orange;">항콜린제, 비내</mark>
@@ -488,12 +488,12 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 * 부작용 : 코·입마름, 국소 자극, 코막힘, 코피, 두통
 * 금기 : 폐쇄각녹내장·전립선비대증·감염성 비염
 * 눈에 분무되지 않도록 교육
-* ipratropium : 성인 및 12세 이상 각 비공 1 puff(42 ㎍) bid\~tid; 7\~12세 소아는 각 비공 1 puff bid <mark style="color:blue;">\[[리노벤트비액](https://www.health.kr/drug/A11A3780A0297)]</mark>
+* ipratropium : 성인 및 12세 이상 각 비공 1 puff(42 ㎍) bid\~tid; 7\~12세 소아는 각 비공 1 puff bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리노벤트비액</mark>](https://www.health.kr/drug/A11A3780A0297)<mark style="color:blue;">]</mark>
 
-### <mark style="background-color:red;"><mark style="color:orange;">Cromolyn, 비내</mark></mark>
+### <mark style="color:orange;">Cromolyn, 비내</mark>
 
 * mast cell 안정화제로 효과가 항히스타민제보다 약하고 1일 3\~6회 투여가 필요해 사용이 제한적임
-* 국내에는 비강용 단일제가 유통되지 않음 (점안제는 알레르기 결막염에 사용 <mark style="color:blue;">\[[아이크롬점안액](https://www.health.kr/drug/2014072300007)]</mark>)
+* 국내에는 비강용 단일제가 유통되지 않음 (점안제는 알레르기 결막염에 사용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아이크롬점안액</mark>](https://www.health.kr/drug/2014072300007)<mark style="color:blue;">]</mark>)
 
 ### <mark style="color:orange;">항류코트리엔제 (Leukotriene Modifier)</mark>
 
@@ -504,8 +504,8 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
   * 치료하지 않은 AR에서 routine 1차 치료제로 권고하지 않음
   * OAH+LTRA는 OAH 단독보다 임상적으로 의미 있는 추가 이득이 없고 안전성 우려와 비용이 증가하므로 routine 병용하지 않음
 * 부작용 : 간 효소 상승(montelukast에서는 드묾), 불안, 우울, 수면장애
-* montelukast : 10 ㎎ qd 저녁 <mark style="color:blue;">\[[싱귤레어](https://www.health.kr/drug/A11ADDDDD0796)]</mark>
-* pranlukast : 성인 50 ㎎(1정) bid, 아침·저녁 식후 <mark style="color:blue;">\[[씨투스정50㎎](https://www.health.kr/drug/2016032200010)]</mark> (소아는 별도 제형의 연령·체중별 허가용량 적용)
+* montelukast : 10 ㎎ qd 저녁 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">싱귤레어</mark>](https://www.health.kr/drug/A11ADDDDD0796)<mark style="color:blue;">]</mark>
+* pranlukast : 성인 50 ㎎(1정) bid, 아침·저녁 식후 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">씨투스정50㎎</mark>](https://www.health.kr/drug/2016032200010)<mark style="color:blue;">]</mark> (소아는 별도 제형의 연령·체중별 허가용량 적용)
 * [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20231001\&sno=6\&mtgMtrRegSno=0013) : montelukast·pranlukast는 허가 범위 내에서 ① 1차 항히스타민제로 개선되지 않는 비폐색, ② 비폐색이 주 증상, ③ 비충혈제거제 또는 비강분무 스테로이드를 사용하지 못하는 경우에 AR 급여 인정; 항히스타민제와 동시 투여 가능. montelukast+levocetirizine 복합제는 천식 동반 등 별도 기준을 확인
 
 {% hint style="danger" %}
@@ -516,7 +516,7 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 
 * 기전 : 순환 IgE와 결합 → mast cell·basophil 활성화 차단
 * 알레르기비염 자체에는 허가 적응증이 없음
-* omalizumab <mark style="color:blue;">\[[졸레어프리필드시린지주](https://www.health.kr/drug/2017062700009)]</mark>은 동반 중증 지속성 알레르기성 천식, 비용종 동반 만성 비부비동염 또는 만성 자발성 두드러기의 각 허가 적응증에 따라 전문가가 사용
+* omalizumab <mark style="color:blue;">\[</mark>[<mark style="color:blue;">졸레어프리필드시린지주</mark>](https://www.health.kr/drug/2017062700009)<mark style="color:blue;">]</mark>은 동반 중증 지속성 알레르기성 천식, 비용종 동반 만성 비부비동염 또는 만성 자발성 두드러기의 각 허가 적응증에 따라 전문가가 사용
   * 알레르기성 천식과 비용종 동반 만성 비부비동염에서는 치료 전 혈청 총 IgE와 체중에 따라 75\~600 ㎎을 2주 또는 4주 간격으로 SC 투여
 
 ### <mark style="color:orange;">기타 생물학적 제제</mark>
@@ -592,6 +592,7 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 > ```
 > [알레그라] 120 ㎎/T   1T   qd 식전
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">알레그라 120 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1393)
 >
 > _✽fexofenadine은 진정 가능성이 매우 낮지만 첫 복용 후 개인 반응을 확인. 물로 복용하고 자몽·오렌지·사과 주스와 함께 복용하지 않으며 알루미늄·마그네슘 함유 제산제와는 약 2시간 간격을 둠. 신부전에서는 시작 용량을 60 ㎎ qd로 조정함. 예상되는 알레르겐 노출 전에 복용하면 예방에 도움이 될 수 있음. 코막힘이 심하면 INCS를 우선 고려하고, pseudoephedrine은 금기·주의사항을 확인한 뒤 예외적으로 단기간 사용_
@@ -602,15 +603,17 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 > [올로윈] 5 ㎎/T   1회 1T   bid(아침·취침 전)
 > [슈다페드] 60 ㎎/T   1회 0.5T(30 ㎎)   bid   × 5일
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">올로윈 5 ㎎</mark>](https://www.health.kr/drug/A11AKP08G1095) · [<mark style="color:blue;">슈다페드 60 ㎎</mark>](https://www.health.kr/drug/A11A0500A0112)
 >
-> _✽olopatadine은 안구 증상에도 효과적이며, 일부에서 졸음이 생길 수 있으므로 첫 복용 후 운전·기계조작에 주의. <mark style="background-color:red;">슈다페드는 1회 30 ㎎ bid의 저용량 예로, 심한 코막힘이 있을 때 5일 이내만 사용하고 불면·혈압 상승에 주의;</mark> **고혈압을 포함한 심혈관질환·당뇨병·갑상선기능항진증·폐쇄각녹내장·수유 등 금기에서는 사용하지 않음**; 고령·전립선 비대에서는 신중 투여_
+> _✽olopatadine은 안구 증상에도 효과적이며, 일부에서 졸음이 생길 수 있으므로 첫 복용 후 운전·기계조작에 주의. <mark style="background-color:red;">슈다페드는 1회 30 ㎎ bid의 저용량 예로, 심한 코막힘이 있을 때 5일 이내만 사용하고 불면·혈압 상승에 주의;</mark>_ _**고혈압을 포함한 심혈관질환·당뇨병·갑상선기능항진증·폐쇄각녹내장·수유 등 금기에서는 사용하지 않음**; 고령·전립선 비대에서는 신중 투여_
 
 > **처방례 3. 경증\~중등증, 지속적 - INCS 단독**
 >
 > ```
 > [아바미스] 27.5 ㎍/puff   각 비강 2 puffs   qd   (증상 조절 후 1 puff qd로 감량)
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">아바미스 27.5 ㎍/분무</mark>](https://www.health.kr/drug/A11AKP08G2622)
 >
 > _✽첫날부터 효과가 시작될 수 있지만 최대 효과까지 수일\~2주 이상 소요될 수 있음을 환자에게 설명. 매년 반복되는 꽃가루 알레르기라면 시즌 1\~2주 전부터 시작을 고려. Cross-hand technique(오른쪽 코→왼손, 왼쪽 코→오른손) 교육 필수_
@@ -621,6 +624,7 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 > [아바미스] 27.5 ㎍/puff   각 비강 1 puff   qd
 > [씨잘] 5 ㎎/T   1T   qd   저녁
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">아바미스 27.5 ㎍/분무</mark>](https://www.health.kr/drug/A11AKP08G2622) · [<mark style="color:blue;">씨잘 5 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO3892)
 >
 > _✽아바미스 각 비강 1 puff qd는 코 증상 조절 후 유지 용량임. 조절 전에는 각 비강 2 puffs qd로 시작하고 반응에 따라 감량함. levocetirizine은 일부 환자에서 졸음이 생길 수 있으므로 첫 복용 후 운전·기계조작에 주의. OAH 추가는 안구 증상 등 환자별 이득을 고려하고, 효과가 부족하면 INCS+INAH 고정 복합제로 전환 가능. 신장애에서는 eGFR에 따라 투여 간격을 늘리고, eGFR ＜15 또는 혈액투석에서는 사용하지 않음_
@@ -631,6 +635,7 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 > [딜라스틴] (azelastine hydrochloride 137 ㎍ / fluticasone propionate 50 ㎍/puff)
 >    각 비강 1 puff   bid
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">딜라스틴 137 ㎍/50 ㎍/분무</mark>](https://www.health.kr/drug/2015022700005)
 >
 > _✽fluticasone propionate + azelastine 복합제. 단일요법으로 충분한 개선이 어렵거나 빠른 효과가 필요한 경우 초기부터 고려 가능. INCS 단독보다 조건부 권고이며 근거 확실성은 계절성 AR에서 중등도, 통년성 AR에서 매우 낮음. 6세 이상에서 사용. 졸음이 나타날 수 있어 운전·위험한 기계조작에 주의하고, 졸음이 있으면 피함. 알코올·중추신경억제제 병용을 피함. 쓴맛을 줄이려면 고개를 약간 숙이고 약하게 들이마심_
@@ -640,6 +645,7 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 > ```
 > [클라리틴] 10 ㎎/T   1T   qd   저녁
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">클라리틴 10 ㎎</mark>](https://www.health.kr/drug/2009091800015)
 >
 > _✽경구 2세대 항히스타민제를 우선 사용. 다른 치료로 조절되지 않고 경구 치료를 강하게 선호하거나 천식·NERD가 동반된 경우 montelukast 추가를 선택적으로 고려할 수 있으나, OAH+LTRA routine 병용은 권고하지 않음. 처방 시 신경정신계 부작용 위험을 설명_
@@ -651,6 +657,7 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 > [아바미스] 27.5 ㎍/puff   각 비강 2 puffs   qd
 > [알레그라] 120 ㎎/T   1T   qd 식전
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">소론도 5 ㎎</mark>](https://www.health.kr/drug/A11A4290B0015) · [<mark style="color:blue;">아바미스 27.5 ㎍/분무</mark>](https://www.health.kr/drug/A11AKP08G2622) · [<mark style="color:blue;">알레그라 120 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1393)
 >
 > _✽적절한 비내 치료에도 조절되지 않는 매우 심하거나 난치성인 경우에만 예외적으로 사용. 경구 스테로이드는 5\~7일 단기 사용하며 이 처방에서는 tapering 불필요. 증상 완화 후 INCS로 유지_
@@ -661,6 +668,7 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 > [아바미스] 27.5 ㎍/puff   각 비강 2 puffs   qd   (증상 조절 후 1 puff qd로 감량)
 > [싱귤레어] 10 ㎎/T   1T   qd   저녁
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">아바미스 27.5 ㎍/분무</mark>](https://www.health.kr/drug/A11AKP08G2622) · [<mark style="color:blue;">싱귤레어 10 ㎎</mark>](https://www.health.kr/drug/A11ADDDDD0796)
 >
 > _✽montelukast는 천식이 동반된 일부 환자에서 비염 증상에도 도움이 될 수 있으나 신경정신계 부작용을 고려. 이 처방은 동반 천식 자체의 치료를 대체하지 않으며, 천식은 진단·중증도에 따라 ICS를 포함한 흡입 치료로 별도 관리_
@@ -697,7 +705,7 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 
 > **코막힘 약(슈다페드 등)을 처방받으셨습니다**
 >
-> * 슈다페드는 두근거림·불면·혈압 상승 등의 부작용 때문에 **처방된 짧은 기간(이 처방에서는 5일 이내)**만 사용하세요.
+> * 슈다페드는 두근거림·불면·혈압 상승 등의 부작용 때문에 \*\*처방된 짧은 기간(이 처방에서는 5일 이내)\*\*만 사용하세요.
 > * 코에 뿌리는 혈관수축제(오트리빈 등)는 오래 쓰면 반동성 코막힘이 생길 수 있어 **연속 3일 이내로 사용하고, 길어도 5일을 넘기지 마세요.** 어린이에게 임의로 사용하지 마세요.
 > * 두근거림, 잠이 안 옴, 소변이 잘 안 나옴이 생기면 중단하고 알려주세요.
 > * **고혈압·심장질환·당뇨병·갑상선기능항진증·녹내장·신장질환·수유 중인 경우** 또는 전립선 비대가 있거나 다른 약을 복용 중이면 처방 전에 알려주세요. 슈다페드는 일부 질환·수유에서 사용이 금지됩니다.
@@ -728,8 +736,8 @@ Fail3 --> Rescue["매우 심한 난치성: 예외적 단기 경구 스테로이�
 
 * Sousa-Pinto B, et al. [Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines-2024-2025 Revision: Part I-Guidelines on Intranasal Treatments](https://doi.org/10.1111/all.70131). Allergy 2026;81(4):954-976.
 * Vieira RJ, et al. [Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines-2024-2025 Revision: Part II-Guidelines on Oral and Ocular Treatments](https://doi.org/10.1111/all.70305). Allergy 2026;81(6):1947-1970.
-* <mark style="background-color:red;">Kim MJ</mark>, et al. [<mark style="background-color:red;">대한천식알레르기학회 </mark>알레르기비염 진료지침: 파트 1. 약물치료의 업데이트](https://doi.org/10.4168/aard.2023.11.3.117). Allergy Asthma Respir Dis 2023;11(3):117-125.
-* Park SC, et al. [<mark style="background-color:red;">대한천식알레르기학회 </mark>알레르기비염 진료지침: 파트 2. 비약물치료의 업데이트](https://doi.org/10.4168/aard.2023.11.3.126). Allergy Asthma Respir Dis 2023;11(3):126-134.
+* <mark style="background-color:red;">Kim MJ</mark>, et al. [<mark style="background-color:red;">대한천식알레르기학회</mark> 알레르기비염 진료지침: 파트 1. 약물치료의 업데이트](https://doi.org/10.4168/aard.2023.11.3.117). Allergy Asthma Respir Dis 2023;11(3):117-125.
+* Park SC, et al. [<mark style="background-color:red;">대한천식알레르기학회</mark> 알레르기비염 진료지침: 파트 2. 비약물치료의 업데이트](https://doi.org/10.4168/aard.2023.11.3.126). Allergy Asthma Respir Dis 2023;11(3):126-134.
 * Min JY, et al. [The KAAACI Guidelines for Sublingual Immunotherapy](https://doi.org/10.4168/aair.2024.16.1.9). Allergy Asthma Immunol Res 2024;16(1):9-21.
 * Wise SK, et al. International Consensus Statement on Allergy and Rhinology: Allergic Rhinitis-2023. Int Forum Allergy Rhinol 2023;13(4):293-859.
 * Bousquet J, et al. [Next-generation Allergic Rhinitis and Its Impact on Asthma (ARIA) guidelines for allergic rhinitis based on Grading of Recommendations Assessment, Development and Evaluation (GRADE) and real-world evidence](https://doi.org/10.1016/j.jaci.2019.06.049). J Allergy Clin Immunol 2020;145(1):70-80.e3.
