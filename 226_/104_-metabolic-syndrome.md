@@ -113,6 +113,7 @@ _<mark style="color:$info;">Ref. AHA/ACC/ADA/ASN CKM Syndrome Guideline 2026</ma
   * eGFR ＜60 ㎖/min/1.73㎡ 또는 UACR ≥30 ㎎/g이 나오면 원인·일시적 상승 요인을 평가하고 재검. CKD는 신장 구조·기능 이상이 ≥3개월 지속됨을 확인하며, 급성 신손상 의심 시 즉시 별도 평가
   * MASLD 고위험군(특히 제2형 당뇨병, 또는 복부비만과 ≥1개 추가 대사 위험인자)에서는 간효소가 정상이더라도 AST·ALT·혈소판을 이용한 FIB-4 등 섬유화 위험 평가
     * FIB-4 ≥1.3(＞65세는 ≥2.0)이면 간탄성도 검사 등 이차 평가를 고려하고, ＞2.67이면 전문 진료를 고려. ＜35세·급성 질환에서는 정확도·해석에 한계가 있어 이 점수만으로 배제하지 않음(☞ [대사이상지방간질환](../224_/093_-nafld.md))
+    * <mark style="background-color:yellow;">T2DM과 비만이 함께 있으면 FIB-4 ≥1.0에서도 간탄성도 검사 등 이차 평가를 고려. 위의 일반 기준과 연령 보정을 대체하지 않는 추가 권고임</mark>  <mark style="color:$info;background-color:yellow;">\[ADA 2027]</mark>
   * 요산은 통풍·CKD·요산 상승 약물 사용 등 임상 적응증에 따라 선택적으로 검사
 * 대사증후군 진단과 별도로 ASCVD, CKD, 당뇨병, 고혈압 및 이상지질혈증의 진단·위험도·표적장기 손상을 평가
 
@@ -226,6 +227,7 @@ flowchart TD
 
 * 생활습관 교정과 과체중·비만의 체중 감량은 모든 단계의 기반임(☞ [당뇨병](100_-diabetes-mellitus.md#drug-treatment))
 * 확진 당뇨병은 진단·혈당 정도에 맞는 약물치료를 병행. ASCVD·CKD·심부전 동반 여부에 따라 SGLT2 억제제 또는 GLP-1 기반 치료 등의 장기 보호 적응증을 평가하며, 아래 당뇨병전단계 예방요법과 구분함
+  * <mark style="background-color:yellow;">제2형 당뇨병이 있으면서 ASCVD가 있거나 위험이 높으면 CKD가 발생하기 전이라도 1차 예방을 위해 SGLT2 억제제를 고려. 당뇨병이 없는 대사증후군에는 적용하지 않음</mark>  <mark style="color:$info;background-color:yellow;">\[ADA 2027]</mark>
 * ADA 2026은 진행 위험이 높은 당뇨병전단계에서 metformin을 고려하며, 특히 25~59세이면서 BMI ≥35 ㎏/㎡, 높은 공복혈당(예: ≥110 ㎎/㎗)·HbA1c(예: ≥6.0%)가 있는 경우와 과거 임신성 당뇨병 병력에서 우선 고려하도록 권고. 각 수치를 단독 처방 기준으로 해석하지 않음 <mark style="color:$info;">[ADA 2026]</mark>
   * metformin <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11ABBBBB1043" title="다이아벡스정 500㎎">다이아벡스</a>]</mark>을 당뇨병전단계의 당뇨병 예방 목적으로 사용하는 것은 국내 허가 외 사용
   * 국내 다이아벡스은 eGFR ＜45 ㎖/min/1.73㎡ 또는 CrCl ＜45 ㎖/min에서 투여하지 않음. eGFR 45~＜60 ㎖/min/1.73㎡에서는 유산산증 위험을 평가하고 최대 1,000 ㎎/d(2회 분할), 신기능 3~6개월마다 평가; 국제 metformin 일반 기준과 해당 품목 허가 기준을 구분
@@ -348,6 +350,8 @@ E88.8 기타 명시된 대사장애 – Other specified metabolic disorders
   [학회 지침](https://www.koreanhypertension.org/reference/guide?idno=10446&mode=read)
 * ADA. **Prevention or Delay of Diabetes and Associated Comorbidities: Standards of Care in Diabetes—2026**.
   [doi:10.2337/dc26-S003](https://doi.org/10.2337/dc26-S003)
+* <mark style="background-color:yellow;">ADA. **Standards of Care in Diabetes-2027**. Diabetes Care. 2027;50(Suppl 1). FIB-4 추가 평가 기준, CKD 1차 예방.</mark>
+  [동반 질환](https://doi.org/10.2337/dc27-S004) · [CKD](https://doi.org/10.2337/dc27-S011)
 * 대한비만학회. **2024 Clinical Practice Guidelines for the Diagnosis and Pharmacologic Treatment of Overweight and Obesity**. J Obes Metab Syndr. 2025;34:322–343. 약물치료 고려 기준과 국내 허가 적응증의 구분.
   [doi:10.7570/jomes25042](https://doi.org/10.7570/jomes25042)
 * EASL–EASD–EASO. **Clinical Practice Guidelines on the Management of MASLD**. 2024. 고위험군의 FIB-4 기반 단계적 간섬유화 평가.

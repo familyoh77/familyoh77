@@ -192,6 +192,7 @@ Ref. [EASO 고령자 비만 입장문](https://doi.org/10.1159/000549751); [ESPE
   * LFT 상승 시 복부 초음파 시행 (MASLD 평가)
   * ALT가 정상이어도 MASLD를 배제할 수 없음; 고위험군(T2DM, 복부 비만, 고중성지방혈증)에서는 FIB-4 score 기반 간 섬유화 위험 계층화 고려
   * 35\~64세 : FIB-4 ＜1.30은 낮은 위험; 1.30 이상 2.67 미만은 VCTE(FibroScan) 또는 ELF 등 2차 평가; ≥2.67은 높은 위험 → 간전문의 평가
+    * <mark style="background-color:yellow;">T2DM과 비만이 함께 있으면 FIB-4 ≥1.0에서도 VCTE(불가하면 ELF) 등 2차 평가를 고려. 일반 기준 1.30과 고령자 기준을 대체하지 않는 추가 권고임</mark> <mark style="color:$info;background-color:yellow;">[ADA 2027](https://doi.org/10.2337/dc27-S004)</mark>
   * ≥65세 : 저위험 절단값 ＜2.0 적용; 2.0 이상 2.67 미만은 2차 평가. ＜35세에서는 FIB-4 정확도가 낮아 임상적으로 의심되면 다른 비침습 검사를 고려
   * FIB-4 계산에는 CBC의 혈소판 수가 필요하며, 급성질환 중에는 해석을 피함. 저위험이어도 대사 위험이 지속되면 정기 재평가
 
@@ -266,6 +267,8 @@ flowchart TD
    * 고령자의 감량 여부는 연령만으로 결정하지 않음. 비만 관련 건강 문제와 기능 개선 가능성을 평가하되, 영양불량·비의도적 체중감소 또는 심한 허약이 있으면 영양·기능 회복을 우선하고 체중 유지 등으로 목표 조정; 소아·만성 중증 질환자는 해당 상태에 맞추어 개별화
    * 동반 질환에 따라 서서히 감량(예: 담석증, 고요산혈증) 또는 감량 금지(예: 신경성 식욕부진)
    * 동반 질환별 감량 목표(개별화) : 대사증후군 약 10%, 당뇨병 전단계 5\~7%(T2DM 발생 예방), T2DM 5\~15%(관해가 목표이면 ≥10\~15%), 이상지질혈증/고혈압 5\~15%, **MASLD ≥7\~10%**(지방간염 개선), **섬유화 개선에는 ≥10% 감량이 필요할 수 있음**, 수면무호흡증 7\~11%, 천식 7\~8%, GERD ≥10%
+     * <mark style="background-color:yellow;">T2DM의 초기 목표는 5\~7%이며, ＞10% 감량을 유지하면 관해 등 추가 이익을 기대할 수 있음</mark> <mark style="color:$info;background-color:yellow;">[ADA 2027](https://doi.org/10.2337/dc27-S008)</mark>
+   * <mark style="background-color:yellow;">감량 중 골건강 : 당뇨병 환자가 생활습관·약물·수술로 체중을 크게 줄일 때는 단백질·칼슘·비타민 D를 충분히 섭취하고 저항운동 또는 체중부하 운동을 병행</mark> <mark style="color:$info;background-color:yellow;">[ADA 2027](https://doi.org/10.2337/dc27-S004)</mark><mark style="background-color:yellow;">. 골절 위험인자가 있으면 골절 위험을 함께 평가</mark> (☞ [골다공증](../228_/149_-osteoporosis.md))
 3. **생활 습관 파악** : 식사 횟수·종류·양·폭식 습관, 활동 패턴, 과거 치료 방법·결과 파악
 4. **치료 단계** : 생활 습관 치료를 기본으로 하되, 약물 치료와 대사수술을 각각의 적응증에 따라 병행·검토. 약물 치료에 반응하지 않거나 초기 평가에서 이미 수술 기준에 해당하면 대사수술 평가로 연결
 5. **체중 유지** : 비만은 **만성 재발성 질환(chronic relapsing disease)**으로, 치료 중단 후 체중 재증가(weight regain)가 흔히 발생함. 이는 의지 부족이 아니라 감량 후 에너지 소비 감소·식욕 증가·호르몬 변화(ghrelin↑, leptin↓)에 의한 생물학적 적응임
@@ -832,6 +835,7 @@ Ref. [ASMBS/IFSO 2022 대사수술 적응증](https://doi.org/10.1007/s11695-022
 
 * 대한비만학회. [2024 비만 진료지침: 진단·평가·치료](https://doi.org/10.7570/jomes25042). J Obes Metab Syndr. 2025.
 * AASLD. [NAFLD/MASLD 평가·관리 Practice Guidance](https://doi.org/10.1097/HEP.0000000000000323). 2023.
+* <mark style="background-color:yellow;">American Diabetes Association. Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Suppl 1).</mark> [동반 질환](https://doi.org/10.2337/dc27-S004) · [비만과 체중 관리](https://doi.org/10.2337/dc27-S008)
 * 약물 비교표는 각 원시험 및 제품 허가문서를 근거로 작성함. STEP-1: [NEJM 2021](https://doi.org/10.1056/NEJMoa2032183); SELECT: [NEJM 2023](https://doi.org/10.1056/NEJMoa2307563); CONQUER: [Lancet 2011](https://doi.org/10.1016/S0140-6736(11)60205-5).
 * WHO. [허리둘레·허리엉덩이비 전문가 보고서](https://www.who.int/publications/i/item/9789241501491). 2011; [Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet). 2026.
 * NICE. [NG246: Physical activity and diet](https://www.nice.org.uk/guidance/ng246/chapter/Physical-activity-and-diet). 2025.

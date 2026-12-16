@@ -9,6 +9,7 @@
 * 약물 치료는 A1C, 혈당 수준·증상 및 동반질환에 근거하여 시작하며 개별화된 A1C·혈당 목표에 맞추어 조절함
   * 식전 포도당이 목표에 도달했음에도 A1C 목표가 달성되지 않을 경우 식후 포도당을 목표로 할 수 있음
   * 환자 상태 및 검사 조건에 따라 A1C 결과 해석에 오류가 있을 수 있음에 유의; 이 경우 CGM의 TIR(Time In Range, 목표: ＞70%), TBR(Time Below Range), TAR(Time Above Range) 또는 GMI(Glucose Management Indicator)를 A1C 보조 지표로 함께 활용
+    * <mark style="background-color:yellow;">A1C를 측정할 수 없거나 신뢰하기 어려우면 ≥14일 CGM 자료의 GMI를 A1C의 대리지표로 사용할 수 있으며, TIR·평균 혈당과 함께 해석함. 임신 중에는 GMI를 사용하지 않음</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 * 약물 치료 시작 및 초기부터 A1C의 목표와 현재 수준을 고려하여 치료
   * 약물 치료 시작 시 단독 또는 병용 요법 모두 가능
   * 약물 치료 초기 시 병용 요법을 적극적으로 고려
@@ -40,7 +41,7 @@
   * ADA의 임상적 AID·연속피하인슐린주입(CSII) 시작 요건에 C-peptide·자가항체 결과 또는 특정 인슐린 치료 기간은 포함되지 않음. 국내 기기 허가·급여 요건과는 구분
 * 저혈당 무감지증이나 중증 저혈당이 발생한 T1DM 성인에게는 저혈당 예방과 저혈당 인지 능력 회복을 위한 전문화·특화된 교육 시행
 * CGM 상시 사용에도 불구하고 저혈당 위험이 높으나 AID를 사용할 수 없는 T1DM 성인에게는 기저 인슐린 주입 중단 알고리듬을 내장한 센서 강화 인슐린 펌프(SAP) 사용을 고려
-* **비만 동반 T1DM** : BMI ≥30 ㎏/㎡(아시아계 ≥27.5)인 T1DM 성인에서는 일반 성인과 동일한 비만 관리 전략(GLP-1 기반 치료 및/또는 대사수술)을 고려할 수 있음 <mark style="color:$info;">[ADA 2026 신규]</mark>
+* **비만 동반 T1DM** : <mark style="background-color:yellow;">BMI ≥30 ㎏/㎡이면 GLP-1 기반 치료를 권고하고, BMI 27\~30 ㎏/㎡이면 고려. 비만한 성인에서는 대사수술도 선택할 수 있음</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
   * GLP-1 기반 약제는 T1DM의 혈당 강하 치료로 인슐린을 대체할 수 없음. 비만 치료의 국제 권고를 국내 모든 제품에 일괄 적용하지 않음. **국내 <a href="https://www.health.kr/drug/2023062900005" title="마운자로프리필드펜주 2.5㎎/0.5㎖">마운자로</a>는 T1DM이 투여 금기**이므로 해당 권고만으로 사용하지 않음. 전문 진료에서 약제별 국내 허가 범위와 근거를 구분하고, 인슐린 감량에 따른 저혈당·케톤증 위험을 교육·모니터링함
 
 ### <mark style="color:orange;">2형 당뇨병 (T2DM)</mark>
@@ -52,7 +53,11 @@
 * KDA 2025에서는 metformin을 모든 환자의 일률적인 1차 약제로 우선 권고하지 않으며, 초기부터 동반 질환과 약제 특성을 고려하여 선택함. 다만 ASCVD·심부전·CKD·비만 등 특정 동반질환이 없는 일반적인 T2DM 환자에서는 비용·안전성·혈당 강하 효과와 장기간의 임상 경험을 고려할 때 metformin이 여전히 합리적인 기본 약제임
 * 심부전 동반 시 심부전 이익이 입증된 SGLT2i를 A1C 수치와 무관하게 우선 사용하고 금기나 부작용이 없는 한 유지
 * 알부민뇨가 있거나 eGFR 감소 시 신장 이익이 입증된 SGLT2i를 A1C 수치와 무관하게 우선 사용하고 금기나 부작용이 없는 한 유지
-* ASCVD 동반 시: 심혈관 이익이 입증된 GLP-1 RA 혹은 SGLT2i를 포함한 치료를 우선 시행
+* <mark style="background-color:yellow;">CKD 1차 예방 : ASCVD가 있거나 위험이 높은 T2DM에서는 알부민뇨·eGFR 감소가 없어도 SGLT2i 사용을 고려</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+* ASCVD 동반 시: 심혈관 이익이 입증된 GLP-1 RA <mark style="background-color:yellow;">및/또는</mark> SGLT2i를 포함한 치료를 우선 시행
+  * <mark style="background-color:yellow;">ASCVD 고위험군에서도 A1C와 무관하게 같은 약제를 포함</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+* <mark style="background-color:yellow;">적절한 T2DM 환자에서는 SGLT2i, GLP-1 기반 약제 또는 두 약제의 병용을 조기에 시작하여 혈당·체중 조절과 심혈관·신장 보호를 함께 도모</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+  * <mark style="background-color:yellow;">중증 고혈당이 없으면 metformin + SGLT2i 및/또는 GLP-1 기반 약제로 저혈당 위험을 낮추고 인슐린 시작을 피할 수 있는 경우가 많음</mark>
 * 강력한 혈당 강하 효과가 필요한 경우 주사제를 포함한 치료 선택
   * 중증 고혈당·고혈당 위기·인슐린 결핍이 없는 T2DM에서 주사제 기반 치료 고려 시 기저 인슐린보다 GLP-1 RA 또는 tirzepatide를 우선 고려
   * GLP-1 RA 또는 기저 인슐린 단독으로 목표 혈당에 도달하지 못할 경우 두 약제 병용
@@ -67,11 +72,11 @@ flowchart TD
     B ---> C["<u>과이화 작용·증상성 중증 고혈당</u><br/>•케톤증·인슐린 결핍 의심?"]
     C --->|YES| INS["<u>인슐린 치료 포함</u><br/>(지연하지 말 것)"]
     C --->|NO| D["<u>심혈관·신장 위험 동반?</u>"]
-    D --->|ASCVD| E["<u>GLP-1 RA¹⁾/tirzepatide</u><br/>•또는 SGLT2i²⁾<br/>•우선 포함"]
+    D --->|"ASCVD 확립 또는 고위험"| E["<u>GLP-1 RA¹⁾/tirzepatide</u><br/>•및/또는 SGLT2i²⁾<br/>•우선 포함<br/>(A1C 무관)"]
     D --->|HF| F["<u>SGLT2i²⁾</u><br/>•우선 사용<br/>(A1C 무관)"]
     D --->|CKD·알부민뇨| G["<u>SGLT2i²⁾</u><br/>•우선 사용<br/>(A1C 무관)"]
     D --->|NO| H["<u>혈당 치료 계획</u><br/>•개별 A1C 목표<br/>•현재 혈당 수준"]
-    H ---> J["<u>단독 또는 병용 요법</u><br/>(조기 병용 적극 고려)"]
+    H ---> J["<u>단독 또는 병용 요법</u><br/>•metformin ± SGLT2i<br/>± GLP-1 기반 약제<br/>(조기 병용 적극 고려)"]
  E ---> K["<u>개별 혈당 목표 미달?</u>"]
  F ---> K
  G ---> K
@@ -96,13 +101,17 @@ classDef question fill:#fff9c4,stroke:#ffe082
 class C,D,M,K question
 classDef blue fill:#d0e8ff,stroke:#1a6abf
 class INS,P,MAINTAIN,L blue
+%% 변경 표시 시작 (확정 시 아래 줄 삭제)
+style E fill:#ffff00
+style J fill:#ffff00
+%% 변경 표시 끝
 ```
 
 ***
 
 <p align="center"><strong>2형 당뇨병 약물 치료 알고리듬</strong></p>
 
-<p align="center"><em><mark style="color:$info;">Ref. 대한당뇨병학회. 당뇨병 진료지침 제9판. 2025. 그림 6-2.1 및 ADA 2026을 바탕으로 저자 재구성</mark></em></p>
+<p align="center"><em><mark style="color:$info;background-color:yellow;">Ref. 대한당뇨병학회. 당뇨병 진료지침 제9판. 2025. 그림 6-2.1 및 ADA 2027을 바탕으로 저자 재구성</mark></em></p>
 
 {% hint style="info" %}
 1. ASCVD에 심혈관 이익이 입증된 GLP-1 RA: dulaglutide, liraglutide, semaglutide. Tirzepatide는 2026년 10월 국내 MACE 위험 감소 적응증 추가(본문 참조)\\
@@ -115,7 +124,7 @@ class INS,P,MAINTAIN,L blue
 
 ### <mark style="color:orange;">임상 상황별 우선 약제</mark>
 
-<table data-search="false"><thead><tr><th width="180">임상 상황</th><th width="230">우선 약제</th><th>임상 Pearls</th></tr></thead><tbody><tr><td>심부전(HFrEF/전반)</td><td>SGLT2i</td><td>A1C와 무관하게 우선 사용; 삼투성 이뇨에 따른 체액량 감소·저혈압 주의</td></tr><tr><td>증상성 HFpEF + 비만</td><td>효과가 입증된 GLP-1 기반 약제(semaglutide 2.4 ㎎ 또는 tirzepatide)</td><td>A1C와 무관하게 치료 계획에 포함; semaglutide는 증상·운동능력 개선, tirzepatide는 증상 및 심부전 악화 사건 감소 근거</td></tr><tr><td>CKD / 알부민뇨</td><td>SGLT2i</td><td>지침상 eGFR ≥20에서 신장 보호 목적으로 권고하나 실제 시작 기준은 성분별 국내 허가사항 확인; eGFR ＜45에서 혈당 강하 효과 제한적</td></tr><tr><td>진행된 CKD (eGFR ＜30)</td><td>신기능 제한이 적은 GLP-1 RA 등</td><td>저혈당 위험과 영양 상태를 평가; exenatide·lixisenatide에는 별도 신기능 제한이 있음</td></tr><tr><td>투석</td><td>허가·영양 상태에 따라 GLP-1 기반 약제, 인슐린, DPP-4i 등으로 개별화</td><td>ADA 2026은 신장 청소에 의존하지 않는 GLP-1 기반 치료를 고려하도록 권고함. 국내 성분별 말기신장병 허가·임상경험 및 위장관 증상·영양 악화를 구분하여 전문 진료에서 선택</td></tr><tr><td>ASCVD 동반</td><td>심혈관 이익 입증 GLP-1 RA 또는 SGLT2i; tirzepatide도 국내 적응증에 따라 고려</td><td>심혈관 보호 입증 약제 우선; GLP-1 RA는 체중 감소·뇌졸중 예방에도 유리</td></tr><tr><td>비만 동반</td><td>Tirzepatide 또는 Semaglutide</td><td>T2DM 동반 비만에서 tirzepatide의 72주 체중 감소는 약 13~15%(위약 대비 약 10~12%); 초기 위장관 부작용을 줄이기 위해 저용량부터 증량</td></tr><tr><td>생검 확인 MASH 또는 간섬유화 고위험</td><td>GLP-1 RA 우선</td><td>MASH 이득 입증 약제를 혈당 관리 목적으로 우선 사용 <mark style="color:$info;">[ADA 2026]</mark>; pioglitazone 또는 tirzepatide도 고려 가능</td></tr><tr><td>저혈당 우려 (고령·불규칙 식사)</td><td>DPP-4i / SGLT2i / GLP-1 RA</td><td>SU·meglitinide 회피; linagliptin은 CKD에서도 용량 조절 불필요</td></tr><tr><td>비용 부담</td><td>Metformin, Sulfonylurea</td><td>저렴·효과 검증; SU는 저혈당 위험 - 고령·신기능 저하 시 glibenclamide 회피</td></tr><tr><td>허혈성 뇌졸중 동반</td><td>GLP-1 RA 또는 Pioglitazone</td><td>출혈성 뇌졸중에는 적용 안 됨; TZD는 심부전 환자에서 회피하며 국내 성분별 금기를 적용</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="180">임상 상황</th><th width="230">우선 약제</th><th>임상 Pearls</th></tr></thead><tbody><tr><td>심부전(HFrEF/전반)</td><td>SGLT2i</td><td>A1C와 무관하게 우선 사용; 삼투성 이뇨에 따른 체액량 감소·저혈압 주의</td></tr><tr><td>증상성 HFpEF + 비만</td><td>효과가 입증된 GLP-1 기반 약제(semaglutide 2.4 ㎎ 또는 tirzepatide)</td><td>A1C와 무관하게 치료 계획에 포함; semaglutide는 증상·운동능력 개선, tirzepatide는 증상 및 심부전 악화 사건 감소 근거</td></tr><tr><td>CKD / 알부민뇨</td><td>SGLT2i</td><td>지침상 eGFR ≥20에서 신장 보호 목적으로 권고하나 실제 시작 기준은 성분별 국내 허가사항 확인; eGFR ＜45에서 혈당 강하 효과 제한적</td></tr><tr><td><mark style="background-color:yellow;">CKD 발생 전 + ASCVD 또는 그 위험</mark></td><td><mark style="background-color:yellow;">SGLT2i 고려</mark></td><td><mark style="background-color:yellow;">알부민뇨·eGFR 감소가 생기기 전의 1차 예방 목적. 이미 발생한 CKD의 진행 억제와 구분 [ADA 2027]</mark></td></tr><tr><td>진행된 CKD (eGFR ＜30)</td><td>신기능 제한이 적은 GLP-1 RA 등</td><td>저혈당 위험과 영양 상태를 평가; exenatide·lixisenatide에는 별도 신기능 제한이 있음</td></tr><tr><td>투석</td><td>허가·영양 상태에 따라 GLP-1 기반 약제, 인슐린, DPP-4i 등으로 개별화</td><td>ADA 2026은 신장 청소에 의존하지 않는 GLP-1 기반 치료를 고려하도록 권고함. 국내 성분별 말기신장병 허가·임상경험 및 위장관 증상·영양 악화를 구분하여 전문 진료에서 선택</td></tr><tr><td>ASCVD 동반</td><td>심혈관 이익 입증 GLP-1 RA 또는 SGLT2i; tirzepatide도 국내 적응증에 따라 고려</td><td>심혈관 보호 입증 약제 우선; GLP-1 RA는 체중 감소·뇌졸중 예방에도 유리</td></tr><tr><td>비만 동반</td><td>Tirzepatide 또는 Semaglutide</td><td>T2DM 동반 비만에서 tirzepatide의 72주 체중 감소는 약 13~15%(위약 대비 약 10~12%); 초기 위장관 부작용을 줄이기 위해 저용량부터 증량</td></tr><tr><td>생검 확인 MASH 또는 간섬유화 고위험</td><td>GLP-1 RA 우선</td><td>MASH 이득 입증 약제를 혈당 관리 목적으로 우선 사용 <mark style="color:$info;">[ADA 2026]</mark>; pioglitazone 또는 tirzepatide도 고려 가능. <mark style="background-color:yellow;">Pioglitazone + GLP-1 RA 및/또는 SGLT2i 병용도 고려 가능 [ADA 2027]</mark></td></tr><tr><td>저혈당 우려 (고령·불규칙 식사)</td><td>DPP-4i / SGLT2i / GLP-1 RA</td><td>SU·meglitinide 회피; linagliptin은 CKD에서도 용량 조절 불필요</td></tr><tr><td>비용 부담</td><td>Metformin, Sulfonylurea</td><td>저렴·효과 검증; SU는 저혈당 위험 - 고령·신기능 저하 시 glibenclamide 회피</td></tr><tr><td>허혈성 뇌졸중 동반</td><td>GLP-1 RA 또는 Pioglitazone</td><td>출혈성 뇌졸중에는 적용 안 됨; TZD는 심부전 환자에서 회피하며 국내 성분별 금기를 적용</td></tr></tbody></table>
 
 {% hint style="info" %}
 복합 질환 동반 시 단독 인자 기준이 아니라 우선 순위를 종합 판단. 예) CKD + ASCVD → SGLT2i 우선, GLP-1 RA 병용 고려.
@@ -159,10 +168,12 @@ _<mark style="color:$info;">Ref. KDA 당뇨병 진료지침 제9판. 2025. 표 6
   * 삼투성 이뇨 효과 → 전부하 감소 → 심부전 증상 개선
 * A1C 감소 효과: 0.5\~1.0%; eGFR ＜45인 경우 혈당 강하 효과 감소
 * 적응 : 심부전 또는 CKD(알부민뇨·eGFR 감소) 동반 시 A1C 수치와 무관하게 우선 사용 및 금기·부작용 없는 한 유지; ASCVD 동반 시 심혈관 이익 입증 약제 포함 우선
+  * <mark style="background-color:yellow;">ASCVD가 있거나 위험이 높은 T2DM에서는 CKD 1차 예방을 위해서도 고려</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 * 신기능에 따라 혈당 강하 효과와 시작·유지 기준이 달라지므로 성분별 허가사항을 확인
 * 부작용 : 요로 감염, 생식기 진균 감염, 케톤산증(T2DM에서 드묾; 상세 ☞ 아래 hint), 체액량 감소, 회음 괴사성 근막염(Fournier's Gangrene - 드묾)
 * 주의 : 신장애, 중증 간장애, 저혈압, 고령 (투여 중단 상황 ☞ 아래 hint)
 * 금기 : 투석
+* <mark style="background-color:yellow;">회피 : DKA 병력. 재발 위험이 높으므로 새로 시작하지 않음</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 * 용법 : 식사와 관계없이 복용
 
 <table><thead><tr><th width="190">성분명 [상품명]</th><th>1일 용량 (㎎)</th><th>혈당 조절 목적</th><th>심부전·CKD 장기 보호 목적</th></tr></thead><tbody><tr><td>dapagliflozin¹⁾²⁾ <mark style="color:blue;">[<a href="https://www.health.kr/drug/2020052500004" title="다파론정 10㎎">다파론</a>]</mark></td><td>10 qd</td><td>eGFR ＜45에서 혈당 조절 목적만의 사용은 권장되지 않음</td><td>10 ㎎ qd; eGFR ＜25에서는 신규 시작 권장되지 않음</td></tr><tr><td>empagliflozin¹⁾²⁾ <mark style="color:blue;">[<a href="https://www.health.kr/drug/2014081300012" title="자디앙정 10㎎">자디앙</a>]</mark></td><td>10~<a href="https://www.health.kr/drug/2014081300013" title="자디앙정25㎎">25</a> qd</td><td>eGFR ＜45에서 혈당 조절 목적의 사용은 권장되지 않음</td><td>10 ㎎ qd; HF는 eGFR ＜20에서 사용하지 않음. CKD는 eGFR ＜20에서 신규 시작 권장되지 않음</td></tr><tr><td>ipragliflozin <mark style="color:blue;">[<a href="https://www.health.kr/drug/2014091100004" title="슈글렛정 50㎎">슈글렛</a>]</mark></td><td>50 qd</td><td>eGFR/CrCl ＜60에서 시작하지 않으며, 지속적으로 ＜60이면 중단</td><td>장기 보호 목적의 확립된 국내 적응증 없음</td></tr><tr><td>enavogliflozin <mark style="color:blue;">[<a href="https://www.health.kr/drug/2022120100005" title="엔블로정 0.3㎎">엔블로</a>]</mark></td><td>0.3 qd</td><td>eGFR ＜60에서 시작하지 않음; eGFR ＜30, ESRD·투석은 금기</td><td>장기 보호 목적의 확립된 국내 적응증 없음</td></tr></tbody></table>
@@ -175,7 +186,7 @@ _※ Ertugliflozin 제품은 현재 처방 목록에서 제외함: 스테글라�
 {% hint style="danger" %}
 **Euglycemic DKA (정상 혈당 케톤산증)** : 혈당이 **200 ㎎/㎗ 미만**(정상\~경도 상승 수준)이어도 발생 가능하므로 혈당 정상=안전 으로 판단하지 말 것. 진단·Red Flags 상세 기준은 (☞ [당뇨병 합병증 - DKA](102_-complications-of-diabetes.md#dka)) 참조.
 
-**중단 적응 상황 :** 예정 수술 전 dapagliflozin·empagliflozin은 최소 3일 중단(해외 ertugliflozin은 최소 4일). 다른 성분은 해당 제품·수술 지침에 따라 중단 계획을 정함. 장기간 금식·급성 중증 질환·탈수 시에도 중단하고, 케톤식·현저한 탄수화물 제한 및 과음을 피함. 경구 섭취·체액량이 회복되고 케톤산증 위험이 해소된 뒤 재개함. 응급 수술은 투약력을 알리고 수술 후 케톤산증을 감시함
+**중단 적응 상황 :** 예정 수술 전 dapagliflozin·empagliflozin은 최소 3일 중단(해외 ertugliflozin은 최소 4일)<mark style="background-color:yellow;">하며, 수술 규모·금식 기간·DKA 위험에 따라 수술팀과 조정함</mark>. 다른 성분은 해당 제품·수술 지침에 따라 중단 계획을 정함. 장기간 금식·급성 중증 질환·탈수 시에도 중단하고, 케톤식·현저한 탄수화물 제한 및 과음을 피함. 경구 섭취·체액량이 회복되고 케톤산증 위험이 해소된 뒤 재개함. 응급 수술은 투약력을 알리고 수술 후 케톤산증을 감시함
 
 **케톤산증 증상 :** 구역·구토·복통·호흡 곤란 → 즉시 약을 중단하고 혈중 β-hydroxybutyrate·전해질·산염기 상태를 평가함. 혈중 케톤 측정을 우선하며, 소변 케톤 음성만으로 배제하지 않음. 인슐린 결핍 환자에서 기저 인슐린을 임의 중단하지 않음
 {% endhint %}
@@ -209,6 +220,8 @@ _✽표의 CrCl(㎖/min)과 eGFR(㎖/min/1.73㎡)은 서로 다른 지표임. �
 _✽rosiglitazone은 국내 유통 품목 없음._
 
 _\*pioglitazone은 MASLD/MASH(대사기능장애 관련 지방간 질환)에서 T2DM 성인의 일차 약제 후보로 고려할 수 있음 \[제한적권고] - 체중 증가·부종·골절 위험을 고려하여 개별화_
+
+* <mark style="background-color:yellow;">조직검사로 확인된 MASH 또는 간섬유화 고위험군의 고혈당 치료에는 GLP-1 RA 및/또는 SGLT2i와의 병용을 고려할 수 있음</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 
 ### <mark style="color:orange;">α-Glucosidase inhibitor (α-Gi)</mark>
 
@@ -323,6 +336,12 @@ _\*pioglitazone은 MASLD/MASH(대사기능장애 관련 지방간 질환)에서 
 * '증상성 HFpEF + 비만' 시 효과가 입증된 GLP-1 기반 약제(semaglutide 2.4 ㎎ 또는 tirzepatide)를 A1C와 무관하게 치료 계획에 포함; semaglutide는 증상·운동능력 개선, tirzepatide는 증상 및 심부전 악화 사건 감소 근거
 * 생검 확인 MASH 또는 간섬유화 고위험군에서 MASH에 대한 이득이 입증된 GLP-1 RA를 혈당 관리 목적으로 우선 사용
 * GLP-1 RA와 tirzepatide를 중복 투여하지 않음. SU·인슐린 병용 시 저혈당 위험에 따라 감량하며 인슐린을 갑자기 중단하지 않음
+  * <mark style="background-color:yellow;">인슐린 사용자에게 GLP-1 기반 약제를 시작할 때는 아래 표를 출발점으로 감량 여부를 정함. A1C ≤8%이거나 혈당이 목표에 가까운 환자, 저혈당이 잦거나 무감지·중증 저혈당·큰 혈당 변동이 있는 환자는 시작 전에 감량 계획을 세움</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+
+<table><thead><tr><th width="330"><mark style="background-color:yellow;">시작 시 A1C (평균 공복 혈당)</mark></th><th width="150"><mark style="background-color:yellow;">기저 인슐린</mark></th><th><mark style="background-color:yellow;">식사 인슐린</mark></th></tr></thead><tbody><tr><td><mark style="background-color:yellow;"><strong>＜7% (＜130 ㎎/㎗)</strong></mark></td><td><mark style="background-color:yellow;">20% 감량</mark></td><td><mark style="background-color:yellow;">50% 감량</mark></td></tr><tr><td><mark style="background-color:yellow;"><strong>7.1~8% (130~200 ㎎/㎗)</strong></mark></td><td><mark style="background-color:yellow;">10~20% 감량</mark></td><td><mark style="background-color:yellow;">25% 감량</mark></td></tr><tr><td><mark style="background-color:yellow;"><strong>＞8% (＞200 ㎎/㎗)</strong> + 큰 혈당 변동·저혈당 무감지·중증 저혈당</mark></td><td><mark style="background-color:yellow;">10% 감량</mark></td><td><mark style="background-color:yellow;">25% 감량</mark></td></tr><tr><td><mark style="background-color:yellow;"><strong>＞8% (＞200 ㎎/㎗)</strong>, 위 위험 없음</mark></td><td><mark style="background-color:yellow;">유지</mark></td><td><mark style="background-color:yellow;">10~20% 감량</mark></td></tr></tbody></table>
+
+> _<mark style="background-color:yellow;">모든 환자에게 일률 적용하는 용법이 아님. 약제의 예상 효과·저혈당 위험에 따라 개별화하고, 시작·증량 후 조기에 자가혈당 또는 CGM 추세로 다시 조정함. T1DM에서는 기저 인슐린을 중단하지 않음</mark>_
+
 * 전신마취·깊은 진정 예정 시 위 배출 지연 및 흡인 위험을 시술팀에 알림. 증량기·구역/구토·위마비 등 위험을 평가하여 액상식·일시 중단·시술 연기 여부를 개별 결정하며 주 1회 제제를 모두 일률적으로 7일 중단시키지는 않음
 * 임신 계획 시 semaglutide는 최소 2개월 전 중단함. Tirzepatide는 최소 1개월 전 중단하며 임신 중에는 사용하지 않음
 
@@ -475,6 +494,7 @@ _(제시된 구간은 예시이며, 개별화된 목표 공복 혈당에 맞추�
 * 심한 저혈당 위험이 없이 혈당 조절을 향상시키기 위하여 sensor-augmented pump therapy 또는 AID(Automated Insulin Delivery)를 고려
 * 강화 인슐린 요법과 real-time CGM이 목표 달성에 실패한 T1DM 환자에서 AID가 유용함
 * 안전하게 기기를 사용할 수 있는 T1DM 및 MDI/CSII 치료 중인 T2DM에서 AID를 우선 고려함. 기저 인슐린만 사용하는 T2DM은 개별화된 목표 미달 시 고려할 수 있음. 기존 MDI·CGM의 실패가 AID 시작의 필수 조건은 아님
+* <mark style="background-color:yellow;">CGM은 인슐린 치료 여부와 관계없이 약물 치료 중인 당뇨병 환자에게 진단 시점부터 권고함</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 * CGM은 환자 상황에 맞는 실시간·전문가용 등의 기기를 선택함. ADA 2026의 OTC-CGM은 **미국의 처방전 없이 구입 가능한 의료기기 분류**로, ‘일반의약품 CGM’으로 번역하지 않음. 저혈당 알람이 없는 소비자용 기기를 인슐린 사용·저혈당 고위험 환자의 안전 감시용으로 대체하지 않음. 국내에서는 기기별 허가·급여·알람 기능을 구분함(☞ [당뇨병](100_-diabetes-mellitus.md))
 
 ### <mark style="color:orange;">CGM 데이터 판독 및 관리 실무</mark> <a id="cgm-interpretation"></a>
@@ -483,12 +503,13 @@ _(제시된 구간은 예시이며, 개별화된 목표 공복 혈당에 맞추�
   * 통상 **10~14일, 데이터 확보율 ≥70%**를 바탕으로 TIR·TBR·TAR 및 일중 패턴을 평가함 <mark style="color:$info;">[ADA 2026]</mark>
   * 반복 패턴으로 치료를 조정하되 저혈당·급성 고혈당·케톤증 또는 약제 변경 직후에는 데이터가 1주 쌓일 때까지 조치를 미루지 않음
   * 안정적 혈당 조절, 저혈당 위험이 낮은 요법, 모니터링 피로가 있는 환자는 상시 착용 대신 연 수회 2\~4주씩 간헐 사용도 대안
+  * <mark style="background-color:yellow;">비인슐린 치료 환자에서도 식사·활동·약물 조정에 활용. 계속 착용하기 어려우면 주기적으로 사용하는 방법을 고려</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
   * 단일 수치보다 추세(trend)에 근거하여 해석·조정
 * 압박 저혈당 (compression low)
   * 수면·휴식 중 센서 부착 부위에 압력이 가해지면 인위적으로 낮은 수치가 나타날 수 있음 - 증상과 CGM 수치가 맞지 않으면 반드시 손끝 혈당으로 재확인
   * lag time(혈당 급변 시 수 분의 반응 지연)과는 별개의 현상이므로 감별할 것 (☞ [저혈당, 당뇨병성](103_-hypoglycemia-diabetic.md))
 * 알람 관리 : 과도한 알람의 원인과 정확도를 평가하고 고혈당 알람은 개별화함. **저혈당 고위험군의 저혈당 알람을 더 낮추거나 끄는 방식으로 완화하지 않음**; 필요 시 더 높은 혈당에서 조기 경고하도록 설정함. 혈당 치료 목표의 완화와 안전 알람 역치 조정을 구분함
-* 핵심 지표 : 일반적인 비임신 성인의 TIR(70~180 ㎎/㎗) ＞70%, TBR ＜70은 ＜4%·＜54는 ＜1%, TAR ＞180은 ＜25%·＞250은 ＜5%를 흔히 목표로 함. 고령·복합질환·저혈당 고위험군은 TIR ＞50%, TBR ＜70은 ＜1% 등으로 개별화함. GMI는 검사실 A1C와 다를 수 있으며 둘의 차이를 약제 증량만으로 교정하지 않음
+* 핵심 지표 : 일반적인 비임신 성인의 TIR(70~180 ㎎/㎗) ＞70%, TBR ＜70은 ＜4%·＜54는 ＜1%, TAR ＞180은 ＜25%·＞250은 ＜5%를 흔히 목표로 함. 고령·복합질환·저혈당 고위험군은 TIR ＞50%, TBR ＜70은 ＜1% 등으로 개별화함. GMI는 <mark style="background-color:yellow;">A1C를 측정할 수 없거나 신뢰하기 어려울 때 ≥14일 자료로 대리지표로 사용할 수 있음. 다만</mark> 검사실 A1C와 다를 수 있으며 둘의 차이를 약제 증량만으로 교정하지 않음
 
 ### <mark style="color:orange;">CGM 부착 부위 피부 관리</mark>
 
@@ -629,7 +650,7 @@ R73.9 상세불명의 고혈당증
 * 식사를 못 해도 T1DM의 기저 인슐린은 임의로 중단하지 마세요.
 * 주사 부위를 매번 바꿔 지방 비대를 예방하세요; 지방 비대 부위에 주사하면 흡수가 불규칙해집니다.
 * 미개봉 인슐린은 냉장(2\~8℃) 보관하며, 개봉 후 허용 온도와 사용기간은 제품에 따라 다르므로 해당 제품의 설명서에 따르세요(대개 4\~8주).
-* **인슐린을 사용하는 모든 환자 또는 저혈당 고위험군에게 글루카곤을 처방하고, 가족·간병인이 보관 위치와 사용법을 숙지하도록 교육하세요.** <mark style="color:$info;">[ADA 2026]</mark>
+* **인슐린을 사용하는 모든 환자 또는 저혈당 고위험군에게 글루카곤을 처방하고, 가족·간병인이 보관 위치와 사용법을 숙지하도록 교육하세요.** <mark style="background-color:yellow;">다른 사람이 투여해 줄 수 있는 환경인지도 확인하세요.</mark> <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 
 ***
 
@@ -639,6 +660,7 @@ R73.9 상세불명의 고혈당증
 
 * 대한당뇨병학회. 당뇨병 진료지침 제9판. 2025; 영문판: 2025 Clinical Practice Guidelines for Diabetes Management in Korea: Recommendation of the Korean Diabetes Association. Diabetes Metab J. 2025;49:582–783. [https://doi.org/10.4093/dmj.2025.0469](https://doi.org/10.4093/dmj.2025.0469)
 * American Diabetes Association. 9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes—2026. [https://doi.org/10.2337/dc26-S009](https://doi.org/10.2337/dc26-S009)
+* <mark style="background-color:yellow;">American Diabetes Association. Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Suppl 1). 이 장에서 [ADA 2027]로 표시한 권고.</mark> [동반 질환](https://doi.org/10.2337/dc27-S004) · [혈당 목표·저혈당](https://doi.org/10.2337/dc27-S006) · [기기](https://doi.org/10.2337/dc27-S007) · [비만](https://doi.org/10.2337/dc27-S008) · [약물](https://doi.org/10.2337/dc27-S009) · [CKD](https://doi.org/10.2337/dc27-S011)
 * American Diabetes Association. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises; 7. Diabetes Technology; 11. Chronic Kidney Disease and Risk Management; 16. Diabetes Care in the Hospital. Standards of Care in Diabetes—2026. [진료지침 모음](https://diabetesjournals.org/care/issue/49/Supplement_1)
 * American Diabetes Association; European Association for the Study of Diabetes. Management of type 2 diabetes, 2026: a consensus report. [https://doi.org/10.1007/s00125-026-06855-7](https://doi.org/10.1007/s00125-026-06855-7)
 * Jacobsen LM, Schatz DA. Type 1 Diabetes: A Review. JAMA. 2026;335:1070–1083. [https://doi.org/10.1001/jama.2026.0048](https://doi.org/10.1001/jama.2026.0048)

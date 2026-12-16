@@ -146,6 +146,8 @@ _\* PAD 무증상 고위험군 (PAD 진단이 치료 방침을 바꿀 때 ABI �
 
 #### <mark style="color:$primary;">신장·심혈관 보호를 위한 다요소 치료</mark>
 
+* <mark style="background-color:yellow;">1차 예방(CKD 발생 전) : ASCVD가 있거나 위험이 높은 T2DM에서는 알부민뇨·eGFR 감소가 없어도 SGLT2i 사용을 고려</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+* <mark style="background-color:yellow;">진행 억제(CKD 발생 후) : 아래의 다요소 치료를 적용</mark>
 * T2DM+CKD에서는 생활습관 중재에 RAS 차단제, SGLT2i, statin, 적응증이 있는 경우 finerenone을 조기에 병합하는 다요소 치료를 시행. 모든 CKD 환자에게 네 약물을 동시에 시작하는 원칙은 아니며 적응증·혈압·신기능·혈청 K·내약성에 따라 최적화  <mark style="color:$info;">[KDIGO 2024; ADA 2026]</mark>
 
 <table><thead><tr><th>약물</th><th>주요 적용 조건</th><th>목적</th></tr></thead><tbody><tr><td>SGLT2i</td><td>T2DM+CKD에서 지침상 eGFR ≥20; 국내 CKD/HF 적응증의 시작 기준은 empagliflozin ≥20, dapagliflozin ≥25로 구분</td><td>신장·심혈관 위험 감소</td></tr><tr><td>ACEI 또는 ARB</td><td>고혈압+알부민뇨/CKD에서 우선; 정상혈압+알부민뇨는 개별 고려. 두 계열 병용 금지</td><td>혈압 조절·알부민뇨 감소·신장 보호</td></tr><tr><td>Statin (±ezetimibe)</td><td>연령·ASCVD·CKD 위험도에 따라 선택; 유지투석 환자의 일률적 신규 시작은 아님</td><td>심혈관 위험 감소</td></tr><tr><td>Finerenone (ns-MRA)</td><td>T2DM+CKD, 최대내약 ACEI/ARB에도 알부민뇨 지속, eGFR ≥25 및 혈청 K 조건 충족</td><td>신장·심혈관 위험 감소</td></tr></tbody></table>
@@ -209,11 +211,13 @@ graph TD
 * CKD stage 3 이상 : 저혈당 위험 증가; 인슐린 용량 신중 조절
 * 투석 환자 : 저혈당 위험 낮은 약제 우선; 인슐린 용량 조절
 * 일반 성인 CGM 목표 : TIR(70\~180 ㎎/㎗) ＞70%, TBR(＜70) ＜4%, TBR(＜54) ＜1%. 고령·저혈당 고위험은 TIR ＞50%, TBR(＜70) ＜1% 등으로 완화하여 저혈당 예방 우선. 진행 CKD·투석·빈혈·ESA 사용 시 A1C가 실제 혈당과 어긋날 수 있어 CGM/자가혈당을 함께 해석  <mark style="color:$info;">[KDA 2025; ADA 2026]</mark>
+* <mark style="background-color:yellow;">CKD·투석 환자에서 CGM 및/또는 AID는 목표 범위 내 시간을 늘리고 혈당 변동을 줄이며 삶의 질 개선에 도움이 될 수 있음. AID는 인슐린 치료 중이면서 안전하게 사용할 수 있는 환자에서 고려</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 
 ### <mark style="color:orange;">고혈압 관리</mark>
 
 * 목표 : ＜130/80 ㎜Hg  <mark style="color:$info;">[KDA 2025, 대한고혈압학회 2026]</mark>; 안전하게 달성 가능한 경우 적용
   * 고령·노쇠 환자는 기립성 저혈압 위험 고려하여 개별화
+  * <mark style="background-color:yellow;">확인된 진료실 혈압이 ≥140/90 ㎜Hg이면 처음부터 2제 병용 또는 단일정 복합제를 신속히 시작</mark> (☞ [당뇨병](100_-diabetes-mellitus.md))  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
   *  심혈관·신장 고위험 시 수축기 혈압 ＜120 ㎜Hg 목표를 지지하나 측정법·기립성 증상·노쇠·내약성을 평가하여 개별화  <mark style="color:$info;">[ADA 2026]</mark>
 * 고혈압+알부민뇨 또는 eGFR ＜60에서 우선 약물 : ACEI 또는 ARB; 최대내약 용량으로 적정. 알부민뇨·다른 적응증이 없으면 DHP-CCB·thiazide 계열도 적절한 선택
   * 중등도 알부민뇨(uACR 30\~299 ㎎/g)에서 권고; 심한 알부민뇨(≥300 ㎎/g) &/or eGFR ＜60에서 강력 권고
@@ -222,6 +226,7 @@ graph TD
   * 증상성 저혈압·치료로 조절되지 않는 고칼륨혈증은 감량/중단 고려. 시작·증량 후 4주 내 sCr ＞30% 상승은 가역 원인 평가 후 조정하며 자동 영구 중단 기준으로 사용하지 않음. 임신 중 ACEI/ARB 금기; 임신 계획 시 미리 전환
 * 추가 : 이뇨제, DHP-CCB, β-차단제(MI 동반 시)
 * 모니터링 : ACEI/ARB, 이뇨제 투여 2\~4주 후 s-K, Cr 확인; 체액 고갈이 없으면 sCr 기저치의 30% 이내의 상승 시 중단하지 않음
+  * <mark style="background-color:yellow;">ADA 2027은 체액 고갈이 없는 eGFR 감소 ≤30%에서 RAS 차단제를 계속하도록 권고함. KDIGO의 sCr 상승 30%와는 다른 지표이므로 어느 기준을 적용했는지 구분</mark>
 
 ### <mark style="color:orange;">식이 및 생활습관</mark>
 
@@ -276,7 +281,7 @@ graph TD
 
 #### <mark style="color:$primary;">검사 시작 시기 및 주기</mark>
 
-<table><thead><tr><th width="180">대상</th><th width="220">검사 시작</th><th>추적 주기</th></tr></thead><tbody><tr><td>T1DM</td><td>진단 후 5년 이내</td><td>망막병증(-) + 혈당 양호 : 1~2년<br>망막병증(+) : 최소 매년 또는 더 자주</td></tr><tr><td>T2DM</td><td>진단 즉시</td><td>(상동)</td></tr><tr><td>임신 전 T1DM/T2DM</td><td>임신 전 및 임신 1기</td><td>임신 중 각 분기 및 산후 1년까지 망막병증 중증도에 따라 추적; 단순 GDM은 일률적 검사 불필요</td></tr></tbody></table>
+<table><thead><tr><th width="180">대상</th><th width="220">검사 시작</th><th>추적 주기</th></tr></thead><tbody><tr><td>T1DM</td><td>진단 후 5년 이내</td><td>망막병증(-) + 혈당 양호 : 1~2년<mark style="background-color:yellow;">(비임신; 1회 이상의 연례 검사에서 정상이고 혈당이 목표 범위이면 2년 간격도 적절 [ADA 2027])</mark><br>망막병증(+) : 최소 매년 또는 더 자주</td></tr><tr><td>T2DM</td><td>진단 즉시</td><td>(상동)</td></tr><tr><td>임신 전 T1DM/T2DM</td><td>임신 전 및 임신 1기</td><td>임신 중 각 분기 및 산후 1년까지 망막병증 중증도에 따라 추적; 단순 GDM은 일률적 검사 불필요</td></tr></tbody></table>
 
 ## <mark style="color:$warning;">Management</mark>
 
@@ -285,7 +290,8 @@ graph TD
   * bevacizumab(off-label) <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11APPPPP2635" title="아바스틴주(4㎖)">아바스틴</a>]</mark>, ranibizumab <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2017010400044" title="루센티스프리필드시린지(0.5㎎/0.05㎖)">루센티스</a>]</mark>, aflibercept <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2013032100007" title="아일리아프리필드시린지">아일리아</a>]</mark>, brolucizumab <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2020072900003" title="비오뷰프리필드시린지">비오뷰</a>]</mark>, faricimab <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2023012500001" title="바비스모주">바이스모</a>]</mark>
   * faricimab은 VEGF-A/Ang-2 이중 억제제, aflibercept 8 ㎎은 고용량 VEGF 억제제임. 초기 투여 후 해부학적·시력 반응과 국내 품목별 용법에 따라 투여 간격을 연장하며, 두 약제를 모두 동일한 16주 고정 간격으로 처방하지 않음
   * Brolucizumab은 안구 내 염증·망막혈관염/혈관폐쇄 위험을 고려하여 선택. Bevacizumab의 유리체내 투여는 허가 외 사용임
-* 고위험 PDR 및 일부 중증 NPDR : 범망막광응고(PRP). 일부 PDR은 anti-VEGF로 치료 가능하나 반복 주입·지속 추적이 전제되며 추적 탈락 위험을 고려하여 PRP와 선택/병합
+* 고위험 PDR 및 일부 중증 NPDR : <mark style="background-color:yellow;">범망막광응고(PRP)와 anti-VEGF 유리체내 주입이 모두 적절한 선택지임</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+  * <mark style="background-color:yellow;">anti-VEGF는 반복 주입과 지속적인 추적이 전제되므로, 추적 탈락 위험을 고려하여 PRP와 선택하거나 병합</mark>
 * DME에서 anti-VEGF 반응 불충분·사용 곤란 등은 덱사메타손 임플란트 등 선택적 치료 고려. 안압 상승·백내장 위험을 평가하며 모든 황반부종에서 anti-VEGF와 동등한 일차 선택으로 제시하지 않음
 * Vitrectomy : traction 망막박리, 유리체 출혈
 * Calcium dobesilate : 국내 당뇨병성 망막병증 허가가 있으나 시력 손상·DME 예방에 대한 일상적 사용 근거는 제한적(CALDIRET에서 DME 예방 효과 미입증). 표준 안과 치료를 대체하지 않으며 보조적 사용 여부 개별 결정. <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A1130A0224" title="일성독시움정 250㎎">일성독시움</a>]</mark> 250 ㎎, 망막병증 허가용량 500\~1,000 ㎎/d, 식후 투여
@@ -570,10 +576,11 @@ class H question
 
 1. **T1DM의 기저 인슐린은 금식 중에도 중단하지 않음**. 식사·교정 인슐린은 개인별 계획에 따라 조정하며 모든 당뇨약을 무조건 유지하라고 교육하지 않음
 2. 혈당은 일반적으로 2~4시간마다 측정. T1DM·SGLT2i 사용자의 구역·복통·권태 등에서는 혈당이 높지 않아도 케톤 확인
-3. SGLT2i는 급성 중증질환·탈수·금식 시 보류. 계획 수술 전 dapagliflozin·empagliflozin은 최소 3일, ertugliflozin은 최소 4일 중단; 회복·경구 섭취·케톤 위험을 확인한 뒤 재개
+3. <mark style="background-color:yellow;">DKA 병력이 있는 환자에게는 SGLT2i를 새로 시작하지 않음.</mark> SGLT2i는 급성 중증질환·탈수·금식 시 보류. 계획 수술 전 dapagliflozin·empagliflozin은 최소 3일, ertugliflozin은 최소 4일 중단; 회복·경구 섭취·케톤 위험을 확인한 뒤 재개
 4. Metformin은 탈수·AKI·저산소증 위험 시 보류. SU/glinide는 식사 불가·저혈당 위험 시 보류. GLP-1 기반 약제는 지속 구토·심한 위장관 증상·탈수 시 보류 고려
 5. 물을 조금씩 자주 섭취하되 HF·CKD의 수분 제한 계획을 따름. 식사 불가 시 탄수화물 보충·인슐린 조정은 사전 계획 적용
 6. 케톤이 높거나 증가하는 경우, 반복 구토·복통·호흡곤란·의식 변화·수분 섭취 불가 시 즉시 응급실. 케톤증 상태에서 운동하지 않음
+7. <mark style="background-color:yellow;">DKA 위험이 있는 환자에게 케톤 측정 도구(가능하면 혈중 β-hydroxybutyrate)를 갖추게 하고 케톤식을 피하도록 교육</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 
 * 상세 약제별 관리 ☞ [당뇨병 — 아픈 날 대처](100_-diabetes-mellitus.md#sick-day)
 
@@ -755,6 +762,7 @@ L98.4 달리 분류되지 않은 피부의 만성 궤양 - 비특이적 궤양 �
 
 * 대한당뇨병학회. 당뇨병 진료지침 제9판. 2025; 영문판: 2025 Clinical Practice Guidelines for Diabetes Management in Korea: Recommendation of the Korean Diabetes Association. Diabetes Metab J. 2025;49:582–783. [https://doi.org/10.4093/dmj.2025.0469](https://doi.org/10.4093/dmj.2025.0469)
 * American Diabetes Association. 11. Chronic Kidney Disease and Risk Management; 12. Retinopathy, Neuropathy, and Foot Care; 16. Diabetes Care in the Hospital. Standards of Care in Diabetes—2026. [진료지침 모음](https://diabetesjournals.org/care/issue/49/Supplement_1)
+* <mark style="background-color:yellow;">American Diabetes Association. Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Suppl 1). 이 장에서 [ADA 2027]로 표시한 권고.</mark> [영양·행동](https://doi.org/10.2337/dc27-S005) · [혈당 목표·고혈당 위기](https://doi.org/10.2337/dc27-S006) · [심혈관](https://doi.org/10.2337/dc27-S010) · [CKD](https://doi.org/10.2337/dc27-S011) · [망막·신경·발](https://doi.org/10.2337/dc27-S012)
 * American Diabetes Association. 4. Comprehensive Medical Evaluation and Assessment of Comorbidities; 14. Children and Adolescents. Standards of Care in Diabetes—2026 — 성인·소아청소년의 자가면역질환 선별 구분. [진료지침 모음](https://diabetesjournals.org/care/issue/49/Supplement_1)
 * Umpierrez GE, et al. Hyperglycemic Crises in Adults With Diabetes: A Consensus Report. Diabetes Care. 2024;47:1257–1275. [https://doi.org/10.2337/dci24-0032](https://doi.org/10.2337/dci24-0032)
 * KDIGO. 2022 Clinical Practice Guideline for Diabetes Management in CKD. [KDIGO](https://kdigo.org/guidelines/diabetes-ckd/) — 같은 페이지의 2026 공개검토 초안은 확정 지침과 구분함

@@ -135,11 +135,13 @@ _x = 0.953 × logₑ(TG [㎎/㎗]) + 0.139 × BMI + 0.718 × logₑ(γ-GTP [U/L]
 
 * 급성 질환·급성 간손상 중에는 FIB-4를 만성 섬유화 병기 판단에 직접 사용하지 않음. 저위험이라도 임상적 의심이 높으면 2차 평가 고려
 * 연령 보정 : 35세 미만에서는 FIB-4의 정확도가 낮아 단독 선별검사로 사용하지 않음. 65세 이상에서는 연령에 따른 FIB-4 상승으로 위양성이 많으므로 저위험 컷오프를 ＜2.0으로 적용
+* <mark style="background-color:yellow;">T2DM + 비만 : FIB-4 ≥1.0이면 VCTE(불가하면 ELF) 등 2차 평가를 고려. 선별 시 위음성을 줄이기 위한 추가 권고이며, 위의 1.3 기준과 연령 보정을 대체하지 않음</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 
 {% hint style="info" %}
 **지방간 발견 → FIB-4 계산**\
 → ＜1.3 (65세 이상 ＜2.0) : 생활습관 중재 + 정기 추적\
 → 1.3\~2.67 (65세 이상 2.0\~2.67) : FibroScan® / ELF로 2차 평가\
+→ <mark style="background-color:yellow;">T2DM과 비만이 함께 있으면 1.0 이상에서도 2차 평가 고려</mark>\
 → ＞2.67 또는 2차 NIT에서 중간·고위험 : 전문의 평가
 {% endhint %}
 
@@ -245,7 +247,8 @@ flowchart TD
 
 <p align="center"><strong>지방간질환 의심 환자 위험 평가 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AASLD 2023; 대한간학회 2025)</mark></em></p>
 
-> _ELF 경계값은 본문의 AASLD 경로를 적용함._
+> _ELF 경계값은 본문의 AASLD 경로를 적용함._\
+> _<mark style="background-color:yellow;">T2DM과 비만이 함께 있으면 FIB-4 1.0\~＜1.3에서도 VCTE 또는 ELF로 2차 평가를 고려함 [ADA 2027]</mark>_
 
 ***
 
@@ -295,6 +298,9 @@ MASLD의 장기 예후를 가장 잘 예측하는 인자는 ALT 수치가 아니
   * pioglitazone과 vitamin E는 특정 환자에서 고려할 수 있으나 MASH 전체 환자의 일률적 1차 치료제로 사용하지 않음
   * ALT가 정상이어도 진행성 섬유화가 존재할 수 있으므로 NIT로 위험을 평가; 약물치료 여부는 적응증과 fibrosis risk를 종합하여 결정
 * 치료 반응 평가 : ALT 단독보다 체중 변화·대사 지표·비침습적 섬유화 지표(FIB-4, VCTE)를 종합하여 평가; 치료 효과 불충분 시 약제 변경 또는 중단 고려
+  * <mark style="background-color:yellow;">섬유화를 동반한 MASH의 약물 치료를 시작하면 반응을 추적</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+    * <mark style="background-color:yellow;">1년 치료 후 반응이 불충분하면 추가 치료를 고려</mark>
+    * <mark style="background-color:yellow;">약제를 견디지 못하면 1년을 기다리지 않고 조정·대체를 검토</mark>
 
 ### <mark style="color:orange;">Phenotype-based 치료 접근</mark>
 
@@ -320,6 +326,7 @@ MASLD는 다양한 대사 표현형이 겹쳐질 수 있으므로, 비만·당�
   * 섬유화 1단계 이상 개선 (MASH 악화 없이) : 위약 14% vs 80 ㎎ 24%, 100 ㎎ 26%
   * 주요 이상반응 : 설사·오심 등; LDL-C 감소는 부작용이 아니라 동반 대사 효과임
 * 적용 조건 : 비간경화 MASH + F2\~F3 성인. 미국 허가사항은 임상시험의 조직학적 근거를 기반으로 하나 실제 처방에서는 NIT로 대상 환자를 선별할 수 있으며, 조직검사가 모든 환자에게 필수인 것은 아님
+  * <mark style="background-color:yellow;">T2DM이 있고 NIT로 F2\~F3 섬유화가 확인된 환자에서 MASH 치료제로 고려할 수 있음</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 * 용량(미국 허가사항) : 실제 체중 **＜100 ㎏은 80 ㎎ qd, ≥100 ㎏은 100 ㎎ qd** <mark style="color:$info;">[FDA Rezdiffra]</mark>
 * 주요 주의 : 간독성·담낭 관련 이상반응을 감시; 중등도·중증 간장애(Child-Pugh B/C) 및 비대상성 간경변증에서는 회피. 강력한 CYP2C8 억제제(gemfibrozil 등) 병용은 권고하지 않고 중등도 억제제(clopidogrel 등) 병용 시 실제 체중 ＜100 ㎏은 60 ㎎/d, ≥100 ㎏은 80 ㎎/d로 감량. OATP1B1/1B3 억제제(cyclosporine 등) 병용도 권고하지 않음. Statin 병용 시 rosuvastatin·simvastatin은 20 ㎎/d, atorvastatin·pravastatin은 40 ㎎/d를 넘지 않도록 미국 허가사항의 용량 제한 적용 <mark style="color:$info;">[FDA Rezdiffra]</mark>
 
@@ -332,6 +339,7 @@ MASLD는 다양한 대사 표현형이 겹쳐질 수 있으므로, 비만·당�
 * 주의사항 : 체중 증가·부종·심부전 악화 위험; 국내 제품의 심부전·심부전 병력 금기를 적용하고, 활동성 방광암·방광암 병력 또는 원인 미확인 육안적 혈뇨에서는 사용하지 않음; 골다공증 위험이 높은 고령 여성에서 골절 위험 증가 - 골밀도 평가 병행 고려
 * 시작 전 간기능·부종·심부전 병력 확인. 국내 액토스 허가사항의 간장애·중증 신장애 금기를 적용하며, 활동성 간질환 또는 ALT 정상 상한의 2.5배 이상에서는 시작하지 않음. MASH 연구 대상과 국내 품목 금기를 구분함
 * T2DM 동반 시 혈당강하 치료와 함께 선택적으로 고려; 체중 증가·부종·심부전·골절 위험을 환자별로 평가
+* <mark style="background-color:yellow;">T2DM + 조직검사로 확인된 MASH 또는 간섬유화 고위험군의 고혈당 치료에는 GLP-1 RA 및/또는 SGLT-2 억제제와의 병용을 고려할 수 있음</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 
 #### <mark style="color:$primary;">Metformin</mark>
 
@@ -384,7 +392,8 @@ GLP-1 계열 약제는 T2DM·비만 동반 MASLD 환자에서 혈당 조절·체
   * 이상지질혈증 동반 시 CVD 위험 감소 목적으로 권고
   * MASH 자체 치료제로는 권고 안 함 (간 조직 개선 효과 없음)
   * MASLD에서 간독성은 매우 드물며 안전하게 사용 가능
-  * 보상성 간경변에서는 적응증에 따라 사용할 수 있으나 비대상성 간경변에서는 전문의와 상의하여 신중히 사용
+  * 보상성 간경변에서는 <mark style="background-color:yellow;">심혈관 위험 감소 적응증에 따라 시작하거나 유지할 수 있음</mark>
+  * <mark style="background-color:yellow;">비대상성 간경변에서는 중단을 권고</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark><mark style="background-color:yellow;">. 지침에 따라 전문의 판단하에 선택적으로 사용하는 견해도 있으므로, 중단·유지는 간 전문의와 결정</mark>
 * Omega-3, icosapent ethyl, fibrate : 고중성지방혈증 동반 시 생활습관 중재와 병용 가능
 
 ### <mark style="color:orange;">간장질환용제</mark>
@@ -498,6 +507,9 @@ GLP-1 계열 약제는 T2DM·비만 동반 MASLD 환자에서 혈당 조절·체
 *   <mark style="color:$info;">Kanwal F, et al. Clinical Care Pathway for the Risk Stratification and Management of Patients With MASLD. Gastroenterology. 2026. - 고위험군 선별·2단계 평가와 추적 경로</mark>
 
     [https://doi.org/10.1053/j.gastro.2026.01.047](https://doi.org/10.1053/j.gastro.2026.01.047)
+*   <mark style="color:$info;background-color:yellow;">American Diabetes Association. 4. Comprehensive Medical Evaluation and Assessment of Comorbidities: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Suppl 1). - T2DM·비만의 FIB-4 추가 평가 기준, MASH 약물 치료와 반응 평가, 간경변증에서의 statin</mark>
+
+    [https://doi.org/10.2337/dc27-S004](https://doi.org/10.2337/dc27-S004)
 *   <mark style="color:$info;">대한간학회. KASL clinical practice guidelines for the management of metabolic dysfunction-associated steatotic liver disease 2025. Clin Mol Hepatol. 2025;31(Suppl):S1–S31. - 국내 진단 기준·명명법·치료 근거</mark>
 
     [https://doi.org/10.3350/cmh.2025.0045](https://doi.org/10.3350/cmh.2025.0045)

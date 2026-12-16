@@ -45,7 +45,8 @@
 
 <mark style="color:cyan;">**영양실조 관련 당뇨병 (Type 5 diabetes, malnutrition-related diabetes)**</mark>
 
-* IDF가 2025년 별도 유형으로 공식 인정; 저체중·만성 영양실조 배경에서 발생하는 인슐린 결핍성 당뇨병으로 주로 저소득국에서 보고됨. ADA 공식 분류나 KCD에는 아직 별도 반영되지 않았으며 국내 임상 의의는 제한적이나 용어 문의 시 참고
+* IDF가 2025년 별도 유형으로 공식 인정; 저체중·만성 영양실조 배경에서 발생하는 인슐린 결핍성 당뇨병으로 주로 저소득국에서 보고됨. <mark style="background-color:yellow;">ADA도 2027년부터 malnutrition-related diabetes mellitus를 별도 병형으로 분류에 포함함. 질병코드는 E12를 사용함</mark>
+* <mark style="background-color:yellow;">저소득국 출신이거나 식량 부족 환경에서 지낸 BMI ＜18.5의 마른 성인이 현저한 고혈당에도 케톤산증이 잘 생기지 않으면 고려. T1DM·T2DM으로 오인되기 쉬움</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 
 ## <mark style="color:green;">원인 및 위험 인자</mark>
 
@@ -131,6 +132,8 @@
    * 체중 증가, 새로운 위험 인자 발생(고혈압·이상지질혈증 진단, 심혈관 질환 발생 등)으로 위험도가 높아진 경우에는 3년을 기다리지 않고 더 이른 재검사를 고려 (ADA 2026)
 5. HIV 환자
 6. 당뇨병 유발 약물(예: steroid, 항정신병제) 투여 중인 환자
+   * <mark style="background-color:yellow;">스테로이드를 반복 또는 장기 사용하면 공복 혈당보다 식후 혈당 또는 무작위 혈당으로 확인</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+   * <mark style="background-color:yellow;">비정형 항정신병제는 시작 전, 시작 12\~16주 후, 이후 매년 검사</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 7. 급성 췌장염 발생 후 3\~6개월 이내 및 매년; 만성 췌장염 환자 - 매년
 
 #### <mark style="color:$primary;">당뇨병 위험도 체크 리스트</mark>
@@ -184,6 +187,9 @@ _**IFG** = impaired fasting glucose (공복혈당장애), **IGT** = impaired glu
 * **적혈구 수명 연장으로 A1C가 높아질 수 있는 경우** : 철결핍·Vit B12·folate 결핍 빈혈 등
 * **적혈구 수명 단축으로 A1C가 낮아질 수 있는 경우** : 급만성 실혈, 용혈성 빈혈, erythropoietin 치료, 임신 2·3분기/산욕기, 투석 등
 * **방향이 일정하지 않거나 검사법 의존적인 경우** : 수혈, Hb variants, 진행된 CKD/uremia, 고중성지방혈증·고빌리루빈혈증, 일부 약물·보충제. 혈당 자료와 불일치하면 사용한 검사법의 간섭 여부를 확인하고 fructosamine/glycated albumin 또는 CGM 지표를 보조적으로 고려
+* <mark style="background-color:yellow;">A1C를 측정할 수 없거나 신뢰하기 어려우면 ≥14일의 CGM 자료로 산출한 GMI(glucose management indicator)를 A1C의 대리지표로 사용할 수 있음</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+  * <mark style="background-color:yellow;">TIR·평균 혈당과 함께 해석하며 GMI만으로 치료를 결정하지 않음</mark>
+  * <mark style="background-color:yellow;">당뇨병 진단에는 사용하지 않음. 임신 중에는 GMI·추정 A1C를 사용하지 않음</mark>
 
 <table data-search="false"><thead><tr><th width="111">A1C (%)</th><th width="191">평균 혈장 혈당 (㎎/㎗)</th></tr></thead><tbody><tr><td>5</td><td>97</td></tr><tr><td>6</td><td>126</td></tr><tr><td>7</td><td>154</td></tr><tr><td>8</td><td>183</td></tr><tr><td>9</td><td>212</td></tr><tr><td>10</td><td>240</td></tr><tr><td>11</td><td>269</td></tr><tr><td>12</td><td>298</td></tr></tbody></table>
 
@@ -192,7 +198,7 @@ _**IFG** = impaired fasting glucose (공복혈당장애), **IGT** = impaired glu
 ### <mark style="color:orange;">T1DM vs T2DM 감별</mark>
 
 * 감별 검사 : islet auto-Ab(인슐린, glutamic acid decarboxylase(GAD), islet antigen 2(IA-2), zinc transporter 8(ZnT8)), c-peptide
-  * C-peptide는 주로 인슐린 치료 중이면서 당뇨병 유형이 불확실한 환자의 분류에 사용함. 무작위 검체를 식후 5시간 이내에 동시 혈당과 함께 측정할 수 있으며, ＜200 pmol/L은 심한 인슐린 결핍을 지지하고, 200 이상\~600 pmol/L 미만은 불확정, ≥600 pmol/L은 T2DM을 강하게 지지함. 단일 수치만으로 확진하거나 인슐린을 중단하지 않음
+  * <mark style="background-color:yellow;">C-peptide는 T1DM이 의심되나 자가항체가 음성이거나 저역가 단일 양성이어서 병형이 불확실한 성인의 분류에 사용함</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>. 무작위 검체를 식후 5시간 이내에 동시 혈당과 함께 측정할 수 있으며, ＜200 pmol/L은 심한 인슐린 결핍을 지지하고, 200 이상\~600 pmol/L 미만은 불확정, ≥600 pmol/L은 T2DM을 강하게 지지함. 단일 수치만으로 확진하거나 인슐린을 중단하지 않음
     * 단위 환산 참고 : 1 ng/㎖ ≒ 331 pmol/L; 0.6 ng/㎖ ≒ 200 pmol/L; 1.8 ng/㎖ ≒ 600 pmol/L
     * 경계값 해석 시 인슐린 치료 여부, 유병 기간, 임상 맥락을 함께 고려해야 함; 단일 수치로 확정 진단은 위험
     * 국내 자료의 공복 C-peptide 200/330 pmol/L 절단값은 보조적으로 참고할 수 있으나, 검사 조건·유병 기간·신기능과 인슐린 치료 여부를 함께 해석하고 국제 알고리듬의 200/600 pmol/L 구간과 혼용하여 확정 진단하지 않음
@@ -206,48 +212,57 @@ graph TD
 Start["<u>T1DM 의심 성인¹⁾</u>"]
 Islet["<u>islet 자가항체 검사²⁾</u>"]
 T1Support["<u>자가면역성 T1DM</u><br/>•자가항체 양성은 강한 지지 소견³⁾"]
-MonoCheck["<u>단일유전자 당뇨병의 특징?⁴⁾</u>"]
-GeneTest["<u>가능하면 유전자 검사</u>"]
-Unclear["<u>분류 불명확</u><br/>•임상상에 따라 안전하게 치료"]
-InsulinCheck["<u>C-peptide 분류 평가 대상?</u><br/>•인슐린 치료 중<br/>•진단 후 3년 초과"]
 Cpep["<u>C-peptide + 동시 혈당⁵⁾</u>"]
-Low["<u>＜200 pmol/L</u><br/>•심한 인슐린 결핍 지지"]
-Mid["<u>200~＜600 pmol/L</u><br/>•불확정·추적 재평가"]
-High["<u>≥600 pmol/L</u><br/>•T2DM을 강하게 지지"]
-Follow["<u>임상 경과 추적</u><br/>•필요 시 재평가"]
+Low["<u>＜200 pmol/L</u><br/>•심한 인슐린 결핍<br/>•T1DM을 강하게 지지"]
+MonoCheck["<u>＜35세이고<br/>단일유전자 당뇨병의 특징?⁴⁾</u>"]
+GeneTest["<u>가능하면 유전자 검사</u>"]
+T2Check["<u>≥600 pmol/L이고<br/>T2DM의 전형적 특징?⁶⁾</u>"]
+T2["<u>T2DM</u><br/>•인슐린이 빨리 필요해지면<br/>C-peptide 재검"]
+Unclear["<u>분류 불명확</u><br/>•임상상에 따라 안전하게 치료"]
+Retest["<u>진단 3년 후 C-peptide 재검</u><br/>•필요시 더 일찍"]
+Low2["<u>＜200 pmol/L</u><br/>•T1DM"]
+Mid2["<u>200~＜600 pmol/L</u><br/>•불확정<br/>•진단 5년 후 재검 고려"]
+High2["<u>≥600 pmol/L</u><br/>•T2DM"]
 
 Start ---> Islet
-Islet --->|양성| T1Support
-Islet --->|음성³⁾| MonoCheck
-MonoCheck --->|있음| GeneTest
-MonoCheck --->|없음| Unclear
-Unclear ---> InsulinCheck
-InsulinCheck --->|Yes| Cpep
-InsulinCheck --->|No| Follow
-Cpep ---> Low
-Cpep ---> Mid
-Cpep ---> High
+Islet --->|"강양성 1개 또는 양성 2개 이상"| T1Support
+Islet --->|"음성 또는 저역가 단일 양성³⁾"| Cpep
+Cpep --->|"＜200"| Low
+Cpep --->|"≥200"| MonoCheck
+MonoCheck --->|"있음"| GeneTest
+MonoCheck --->|"없음"| T2Check
+T2Check --->|"Yes"| T2
+T2Check --->|"No"| Unclear
+Unclear ---> Retest
+Retest ---> Low2
+Retest ---> Mid2
+Retest ---> High2
 
 style Start fill:#eeeeee,stroke:#888888,stroke-width:2px
 classDef lightGreen fill:#e8f8e8,stroke:#4caf50
 class GeneTest lightGreen
 classDef question fill:#fff9c4,stroke:#ffe082
-class MonoCheck,InsulinCheck,Islet,Cpep question
+class MonoCheck,T2Check,Islet,Cpep,Retest question
 classDef result fill:#e3f2ff,stroke:#2196f3
-class T1Support,Low,Mid,High,Follow result
+class T1Support,Low,T2,Unclear,Low2,Mid2,High2 result
+%% 변경 표시 시작 (확정 시 아래 줄 삭제)
+classDef changed fill:#ffff00,stroke:#e6b800
+class Cpep,Low,MonoCheck,T2Check,T2,Unclear,Retest,Low2,Mid2,High2 changed
+%% 변경 표시 끝
 ```
 
 ***
 
-<p align="center"><strong>T1DM 의심 환자의 진단 알고리듬 — 저자 재구성 (ADA 2026; KDA 2025)</strong></p>
+<p align="center"><strong><mark style="background-color:yellow;">T1DM 의심 환자의 진단 알고리듬 - 저자 재구성 (ADA 2027; KDA 2025)</mark></strong></p>
 
 ¹⁾ T1DM 의심 기준(다음 중 하나 이상) : 젊은 발병 연령, BMI＜25 또는 의도치 않은 체중 감소, DKA 또는 현저한 고혈당, 급속한 인슐린 치료 전환, 당뇨병 유형에 대한 불확실성. 연령과 BMI를 기계적인 진단 기준으로 사용하지 않음\
 ²⁾ GAD 항체를 우선 검사; 음성 시 IA-2, ZnT8 추가 검사(가능한 경우)\
 ✽IAA(인슐린 자가항체)는 외인성 인슐린 치료 시작 전 검사에서만 해석 가능 - 치료 시작 후에는 자가면역 반응과 인슐린 노출에 의한 반응성 항체를 구별할 수 없음\
-³⁾ 단일 항체 양성은 임상상·항체 종류·역가와 위양성 가능성을 함께 판단하고 필요 시 확인 검사. 성인 발병 T1DM의 5\~10%는 자가항체 음성일 수 있음\
+³⁾ <mark style="background-color:yellow;">저역가의 기준은 검사법·검사실에 따라 다름.</mark> 단일 항체 양성은 임상상·항체 종류·역가와 위양성 가능성을 함께 판단하고 필요 시 확인 검사. 성인 발병 T1DM의 5\~10%는 자가항체 음성일 수 있음\
 ⁴⁾ Monogenic diabetes 특징: 강한 가족력(다세대에 걸친 상염색체 우성 양상), 경미하고 안정적인 고혈당, 젊은 발병 연령, 상대적으로 적은 인슐린 요구량 등\
-⁵⁾ C-peptide는 주로 인슐린 치료 중이면서 분류가 불확실한 환자에서 사용.\
-✽검사 조건: 식후 5시간 이내 무작위 C-peptide와 동시 혈당을 측정할 수 있음. C-peptide가 ＜600 pmol/L이고 동시 혈당 ＜72 ㎎/㎗ 또는 공복 검체인 경우라면 적절한 조건에서 재검을 고려하고, DKA 등 고혈당 응급상황 후 2주 이내에는 검사하지 않음. 진행된 CKD에서는 제거 감소로 수치가 높게 측정될 수 있음. 검사 전 인슐린을 중단하지 않으며 결과만으로 인슐린 치료를 중단하지 않음\
+⁵⁾ <mark style="background-color:yellow;">자가항체 음성 또는 저역가 단일 양성으로 분류가 불확실할 때 시행. 인슐린 치료 중이면 인슐린 중단을 고려하기 전에 반드시 측정. ＜80 pmol/L로 매우 낮으면 재검이 필요하지 않음.</mark>\
+⁶⁾ <mark style="background-color:yellow;">BMI ≥23, 체중 감소 없음, 케톤산증 없음, 덜 심한 고혈당 등. 전형적이지 않으면 분류 불명확으로 추적함.</mark>\
+✽검사 조건: 식후 5시간 이내 무작위 C-peptide와 동시 혈당을 측정할 수 있음. C-peptide가 ＜600 pmol/L이고 동시 혈당 ＜72 ㎎/㎗ 또는 공복 검체인 경우라면 적절한 조건에서 재검을 고려하고, DKA 등 고혈당 응급상황 후 2주 이내<mark style="background-color:yellow;">, 중증 저혈당 후 12시간 이내</mark>에는 검사하지 않음. 진행된 CKD에서는 제거 감소로 수치가 높게 측정될 수 있음. 검사 전 인슐린을 중단하지 않으며 결과만으로 인슐린 치료를 중단하지 않음\
 ✽한국인 기준값(국내연구) : 공복 C-peptide 200/330 pmol/L 절단값은 보조적으로 참고할 수 있으나, 국제 알고리듬의 200/600 pmol/L 구간과 혼용하여 확정 진단하지 않음 <mark style="color:$info;">[KDA]</mark>\
 ✽분류가 불확실하면 임상 경과와 함께 추적 재평가하며, 고혈당 악화 위험이 있는 환자에서 인슐린을 성급히 중단하지 않음
 
@@ -348,7 +363,9 @@ _\*다음의 경우에 교육 및 지원 필요 : ⓵ 진단, ⓶ 매년 &/or �
 * 대사이상지방간질환(MASLD) 평가 : 모든 T2DM 성인에게 MASLD 평가를 권고 <mark style="color:$info;">[KDA]</mark>
   * 선별 검사: ALT + 복부 초음파 시행
   * 간섬유화 평가: FIB-4 등 비침습 점수로 일차 위험을 평가하고, 결과·연령·임상상에 따라 vibration-controlled transient elastography(VCTE, FibroScan) 등 추가 평가 또는 간 전문의 의뢰를 고려. KDA 2025의 VCTE 권고를 FIB-4의 역할이 없다는 의미로 해석하지 않음
+    * <mark style="background-color:yellow;">FIB-4 ≥1.3이면 간탄성도검사(불가하면 ELF)로 2차 평가하고, T2DM과 비만이 함께 있으면 FIB-4 ≥1.0에서도 2차 평가를 고려</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
   * T2DM + MASLD/MASH 동반 시 : MASH에 대한 이익이 입증된 GLP-1 RA 또는 GIP/GLP-1 이중작용제(tirzepatide)를 혈당·비만 치료 목적으로 고려. Resmetirom은 비간경변 MASH와 F2\~F3 섬유화가 확인된 성인에서 간 전문의 관리하에 고려하며, 국내 허가·도입 여부는 처방 시점에 확인 (☞ [MASLD](../224_/093_-nafld.md))
+    * <mark style="background-color:yellow;">조직검사로 확인된 MASH 또는 간섬유화 고위험군의 고혈당 치료에는 pioglitazone과 GLP-1 RA 및/또는 SGLT2i의 병용도 고려할 수 있음</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 
 <table data-search="false"><thead><tr><th width="405">항목</th><th width="80">첫 방문</th><th width="80">매 방문</th><th width="80">매년</th></tr></thead><tbody><tr><td><strong>과거력·가족력: 당뇨병 병력</strong></td><td></td><td></td><td></td></tr><tr><td>• 발병 시 특징 (예: 나이, 증상)</td><td>○</td><td></td><td></td></tr><tr><td>• 이전 치료 방법 및 반응 검토</td><td>○</td><td></td><td></td></tr><tr><td>• 과거 입원 빈도/원인/중증도 평가</td><td>○</td><td></td><td></td></tr><tr><td><strong>과거력·가족력: 가족력</strong></td><td></td><td></td><td></td></tr><tr><td>• 1st-degree 당뇨병 가족력</td><td>○</td><td></td><td></td></tr><tr><td>• 자가면역 질환 가족력</td><td>○</td><td></td><td></td></tr><tr><td><strong>과거력·가족력: 합병증 및 동반 질환 병력</strong></td><td></td><td></td><td></td></tr><tr><td>• 동반 상태 (예: 비만, OSA, MASLD)</td><td>○</td><td></td><td></td></tr><tr><td>• 고혈압 or 이상지질혈증</td><td>○</td><td></td><td>○</td></tr><tr><td>• 대혈관 &#x26; 미세혈관 합병증</td><td>○</td><td></td><td>○</td></tr><tr><td>• 저혈당: 상황, 빈도, 원인, 자각 여부</td><td>○</td><td>○</td><td>○</td></tr><tr><td>• hemoglobinopathies or 빈혈</td><td>○</td><td></td><td>○</td></tr><tr><td>• 마지막 치과 진료</td><td>○</td><td></td><td>○</td></tr><tr><td>• 마지막 동공 확대 안과 검진</td><td></td><td></td><td>○</td></tr><tr><td>• visits to specialists</td><td></td><td></td><td>○</td></tr><tr><td>• 장애 평가 &#x26; 보조 기기 사용¹⁾</td><td>○</td><td>○</td><td>○</td></tr><tr><td>• 자가면역 질환 병력</td><td>○</td><td></td><td></td></tr><tr><td><strong>과거력·가족력: Interval Hx</strong></td><td></td><td></td><td></td></tr><tr><td>• 이전 방문 후 질병/가족 변화</td><td></td><td>○</td><td>○</td></tr><tr><td><strong>생활 습관 인자</strong></td><td></td><td></td><td></td></tr><tr><td>• 식사 습관 &#x26; 체중 변화력</td><td>○</td><td>○</td><td>○</td></tr><tr><td>• 탄수화물 계산 숙련도 평가</td><td>○</td><td></td><td>○</td></tr><tr><td>• 신체 활동, 수면 습관; OSA 평가</td><td>○</td><td>○</td><td>○</td></tr><tr><td>• 흡연, 음주, 약물 남용</td><td>○</td><td></td><td>○</td></tr><tr><td><strong>약물 및 예방접종 병력</strong></td><td></td><td></td><td></td></tr><tr><td>• 현재 투여 약물</td><td>○</td><td>○</td><td>○</td></tr><tr><td>• 약물 투여 행동(순응도)</td><td>○</td><td>○</td><td>○</td></tr><tr><td>• 약물 불내성 or 부작용</td><td>○</td><td>○</td><td>○</td></tr><tr><td>• 민간/대체 요법</td><td>○</td><td>○</td><td>○</td></tr><tr><td>• 예방접종 경력 및 필요성</td><td>○</td><td></td><td>○</td></tr><tr><td><strong>Technology use</strong></td><td></td><td></td><td></td></tr><tr><td>• 건강 앱, 온라인 교육, 환자 포털 이용</td><td>○</td><td></td><td>○</td></tr><tr><td>• 당 모니터링: 결과 및 데이터 활용</td><td>○</td><td>○</td><td>○</td></tr><tr><td>• 인슐린 펌프 셋팅 및 사용 검토</td><td>○</td><td>○</td><td>○</td></tr><tr><td><strong>사회 생활 평가: Social network</strong></td><td></td><td></td><td></td></tr><tr><td>• 사회적 지지 존재 확인</td><td>○</td><td></td><td>○</td></tr><tr><td>• 의사결정 대리인, 추가 관리계획 확인</td><td>○</td><td></td><td>○</td></tr><tr><td>• 건강의 사회적 요인 확인</td><td>○</td><td></td><td>○</td></tr><tr><td>• 일상 및 환경 평가</td><td>○</td><td>○</td><td>○</td></tr><tr><td><strong>신체검사</strong></td><td></td><td></td><td></td></tr><tr><td>• 신장, 체중, BMI; 혈압</td><td>○</td><td>○</td><td>○</td></tr><tr><td>• 기립 혈압(필요시)</td><td>○</td><td></td><td></td></tr><tr><td>• 안저검사(안과 전문의 의뢰)</td><td>○</td><td></td><td>○</td></tr><tr><td>• 갑상선 촉진</td><td>○</td><td></td><td>○</td></tr><tr><td>• 피부 검사(예: 인슐린 주사 부위)</td><td>○</td><td>○</td><td>○</td></tr><tr><td>• 포괄적 발 검사</td><td>○</td><td></td><td>○</td></tr><tr><td>　시진(예: 상처, 굳은살, 변형, 궤양, 발톱)</td><td>○</td><td>○</td><td>○</td></tr><tr><td>　말초동맥질환 선별(pedal pulses)²⁾</td><td>○</td><td></td><td>○</td></tr><tr><td>　감각 검사³⁾</td><td>○</td><td></td><td>○</td></tr><tr><td>• 우울, 불안, 저혈당공포, 식사장애 선별</td><td>○</td><td></td><td>○</td></tr><tr><td>• 인지 장애 평가 고려(≥65세)</td><td>○</td><td></td><td>○</td></tr><tr><td>• 기능 수행 평가 고려(≥65세)</td><td>○</td><td></td><td>○</td></tr><tr><td>• 골 통증 평가 고려</td><td>○</td><td></td><td>○</td></tr><tr><td><strong>검사실 검사</strong></td><td></td><td></td><td></td></tr><tr><td>• A1C (3개월 내 검사하지 않은 경우)</td><td>○</td><td>○</td><td>○</td></tr><tr><td>• 총/LDL/HDL-C, TG; LFT; Cr, eGFR⁴⁾</td><td>○</td><td></td><td>○</td></tr><tr><td>• T1DM에서 TSH; metformin 투여 시 Vit B12; CBC; ACEI/ARB/이뇨제 투여 시 혈청 K; 필요시 Ca, Vit D, P⁵⁾</td><td>○</td><td></td><td>○⁶⁾</td></tr><tr><td>• 소변 Alb/Cr ratio</td><td>○</td><td></td><td>○</td></tr></tbody></table>
 
@@ -379,6 +396,7 @@ _\*다음의 경우에 교육 및 지원 필요 : ⓵ 진단, ⓶ 매년 &/or �
 * 탄수화물, 단백질, 지방의 이상적인 고정 비율은 없으며 총열량, 식품의 질, 치료 목표·선호·동반 질환에 따라 개별화
 * 식사량·탄수화물을 크게 줄이거나 끼니를 거를 때 인슐린·SU 등 저혈당 유발 약제의 용량과 식사 시간에 맞춘 투여 계획을 재평가하고 혈당 추적을 강화함. T1DM의 기저 인슐린을 임의로 중단하지 않음
 * SGLT2 억제제 사용 중에는 케톤산증 위험 때문에 극저탄수화물식·케톤식을 피함. 장시간 금식·급성질환·탈수·섭취 저하 시 약물 관리와 케톤 평가 계획을 확인함  <mark style="color:$info;">[ADA 2026]</mark>
+* <mark style="background-color:yellow;">DKA 위험이 있는 모든 환자(인슐린 결핍, DKA 병력, SGLT2 억제제 사용 등)에게 케톤식을 피하도록 하고, DKA 증상과 예방법을 교육하며 케톤 측정 도구(가능하면 혈중 β-hydroxybutyrate)를 갖추도록 함</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 
 #### <mark style="color:$primary;">탄수화물</mark>
 
@@ -487,6 +505,7 @@ _\*다음의 경우에 교육 및 지원 필요 : ⓵ 진단, ⓶ 매년 &/or �
 * 고위험 DM 고령자와 DM 및 다중 위험 인자를 가진 젊은층에서 2\~3년마다 DEXA법으로 골밀도 모니터링
 * 골절 위험이 높은 환자의 DM 치료 시 혈당 관리 목표를 개별화하고 약물 선택 시 골절 안전성 및 저혈당 위험을 고려
 * 취약골절 병력 또는 T-score ≤-2.5이면 골다공증 약물 치료를 고려하며, T-score -2.0\~-2.5에서도 낙상·높은 FRAX 등 추가 골절 위험 인자가 있으면 치료를 고려함. 당뇨병에서는 BMD만으로 골절 위험을 과소평가할 수 있으며, 임상 권고와 국내 급여 기준은 구분함  <mark style="color:$info;">[ADA 2026, Section 4]</mark>
+* <mark style="background-color:yellow;">생활습관·약물·수술로 체중을 크게 감량하는 동안에는 단백질·칼슘·Vit D를 충분히 섭취하고 저항운동 또는 체중부하 운동을 병행</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
@@ -503,6 +522,7 @@ _\*다음의 경우에 교육 및 지원 필요 : ⓵ 진단, ⓶ 매년 &/or �
 
 * 초기 A1C가 개별 목표보다 상당히 높거나 단독요법으로 도달하기 어려우면 초기 병용요법을 고려함. 대개 3개월 내 효과·내약성·복약 상황을 재평가하고 목표 미달 시 치료 조정을 지연하지 않음
 * 심한 고혈당·고혈당 위기가 없는 T2DM에서 주사 치료가 필요하면 GLP-1 기반 치료를 인슐린보다 우선 고려할 수 있음. GLP-1 기반 약제와 DPP-4 억제제는 병용하지 않으며, SU·glinide·인슐린 병용 시 저혈당 예방을 위해 용량을 재평가함  <mark style="color:$info;">[ADA 2026, Section 9]</mark>
+* <mark style="background-color:yellow;">적절한 T2DM 환자에서는 SGLT2i, GLP-1 기반 약제 또는 두 약제의 병용을 조기에 시작하여 혈당·체중 조절과 심혈관·신장 보호를 함께 도모</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 
 {% hint style="info" %}
 **ADA/EASD 2026 합의문(2026.10.2.)** - 체중·혈당·심혈관·신장 위험을 함께 평가하고 조기 치료를 개별화함. ASCVD·CKD 등 고위험군에서는 이익이 입증된 SGLT2i와 GLP-1 기반 약제의 병용을 A1C와 별개로 고려할 수 있으나, 성분별 근거·허가·부담을 함께 판단함. 관해는 완치가 아니며 심장·신장 보호약의 중단 목표로 삼지 않음.
@@ -514,7 +534,7 @@ _\*다음의 경우에 교육 및 지원 필요 : ⓵ 진단, ⓶ 매년 &/or �
 <a href="https://www.health.kr/drug/2022042900013" title="오젬픽프리필드펜 1.5㎖(1.34㎎/㎖)">오젬픽</a>(semaglutide)은 2026년 2월부터 정해진 T2DM 조건에서 급여가 적용됨. Metformin+SU를 2\~4개월 이상 사용해도 A1C ≥7%이고 BMI ≥25 또는 인슐린 사용 불가인 환자의 3제 병용, 또는 정해진 기저 인슐린 병용 경로 등에 해당해야 함. 최초 객관 자료 제출과 3개월마다 A1C 평가가 필요하며, 첫 3개월 처방은 1회 최대 4\~6주분, 이후 최대 3개월분임. 임상적 우선 선택·국내 허가·급여 요건을 구분하고 비만 제품·용량의 급여로 확대 해석하지 않음. <mark style="color:$info;">[HIRA 당뇨병용제 일반원칙·오젬픽 개별 급여기준]</mark>
 {% endhint %}
 
-<table data-search="false"><thead><tr><th width="220">임상 상황 / Phenotype</th><th>우선 고려 약제</th></tr></thead><tbody><tr><td>비만 우세 (체중 감량 필요)</td><td>GLP-1 RA (semaglutide <mark style="color:blue;">[오젬픽]</mark>, liraglutide <mark style="color:blue;">[<a href="https://www.health.kr/drug/2010100800001" title="빅토자펜주 6㎎/㎖">빅토자</a>]</mark>), GIP+GLP-1 RA (tirzepatide <mark style="color:blue;">[<a href="https://www.health.kr/drug/2023062900005" title="마운자로프리필드펜주 2.5㎎/0.5㎖">마운자로</a>]</mark>)</td></tr><tr><td>ASCVD 동반 또는 고위험</td><td>심혈관 이익이 입증된 GLP-1 RA(liraglutide, semaglutide, dulaglutide <mark style="color:blue;">[<a href="https://www.health.kr/drug/2015060300277" title="트루리시티일회용펜 0.75㎎/0.5㎖">트루리시티</a>]</mark>) 또는 SGLT2i</td></tr><tr><td>심부전(HF) 동반</td><td>SGLT2i (empagliflozin <mark style="color:blue;">[<a href="https://www.health.kr/drug/2014081300012" title="자디앙정 10㎎">자디앙</a>]</mark>, dapagliflozin <mark style="color:blue;">[<a href="https://www.health.kr/drug/2013112700010" title="포시가정 10㎎">포시가</a>]</mark>); A1C 무관하게 우선 사용<br>· 증상성 HFpEF + 비만 동반 시: HFpEF 이익이 입증된 GIP/GLP-1 이중작용제(tirzepatide <mark style="color:blue;">[마운자로]</mark>) 또는 GLP-1 RA(semaglutide)를 비만·혈당 치료 계획에 포함 고려</td></tr><tr><td>CKD 동반 (알부민뇨·eGFR 감소)</td><td>심장·신장 이익이 입증된 SGLT2i를 A1C와 무관하게 우선 고려; 진행된 CKD(eGFR ＜30)에서는 비신배설 GLP-1 기반 약제를 우선 고려 가능. T2DM+CKD에서 최대내약 ACEI/ARB에도 알부민뇨가 지속되고 eGFR·혈청 K 조건을 충족하면 finerenone <mark style="color:blue;">[<a href="https://www.health.kr/drug/2022051100011" title="케렌디아정 10㎎">케렌디아</a>]</mark> 고려</td></tr><tr><td>허혈성 뇌졸중 동반</td><td>GLP-1 RA 또는 pioglitazone 고려(KDA 2025 신규); pioglitazone은 심부전·부종·골절 위험을 평가</td></tr><tr><td>MASLD/MASH 동반</td><td>생검 확인 MASH 또는 간섬유화 고위험군: MASH에 대한 이득이 입증된 GLP-1 RA를 혈당 관리 목적으로 우선 사용; pioglitazone <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11ALLLLL0141" title="액토스정 15㎎">액토스</a>]</mark> 또는 GLP-1/GIP 이중작용제(tirzepatide)도 고려 가능. 비간경변 MASH와 F2~F3 섬유화가 확인된 성인에서 resmetirom <mark style="color:blue;">[레즈디프라]</mark>을 간 전문의 관리하에 고려; 국내 허가·도입 여부는 처방 시점에 확인</td></tr><tr><td>저혈당 위험 높음</td><td>DPP-4i, GLP-1 RA, SGLT2i (SU/glinide 회피)</td></tr><tr><td>비용 제한</td><td>Metformin, SU (국내 사용 가능한 저용량 SU를 선택하되 고령·CKD·불규칙 식사에서는 저혈당 위험 때문에 신중히 판단)</td></tr><tr><td>혈당 관리 중심 (심장·신장 우선 적응증 없음)</td><td>Metformin <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11ABBBBB1043" title="다이아벡스정 500㎎">다이아벡스</a>]</mark>을 합리적 초기 선택으로 고려하고, 필요시 체중·효능·저혈당 위험에 맞춰 병용</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="220">임상 상황 / Phenotype</th><th>우선 고려 약제</th></tr></thead><tbody><tr><td>비만 우세 (체중 감량 필요)</td><td>GLP-1 RA (semaglutide <mark style="color:blue;">[오젬픽]</mark>, liraglutide <mark style="color:blue;">[<a href="https://www.health.kr/drug/2010100800001" title="빅토자펜주 6㎎/㎖">빅토자</a>]</mark>), GIP+GLP-1 RA (tirzepatide <mark style="color:blue;">[<a href="https://www.health.kr/drug/2023062900005" title="마운자로프리필드펜주 2.5㎎/0.5㎖">마운자로</a>]</mark>)</td></tr><tr><td>ASCVD 동반 또는 고위험</td><td>심혈관 이익이 입증된 GLP-1 RA(liraglutide, semaglutide, dulaglutide <mark style="color:blue;">[<a href="https://www.health.kr/drug/2015060300277" title="트루리시티일회용펜 0.75㎎/0.5㎖">트루리시티</a>]</mark>) 또는 SGLT2i</td></tr><tr><td>심부전(HF) 동반</td><td>SGLT2i (empagliflozin <mark style="color:blue;">[<a href="https://www.health.kr/drug/2014081300012" title="자디앙정 10㎎">자디앙</a>]</mark>, dapagliflozin <mark style="color:blue;">[<a href="https://www.health.kr/drug/2013112700010" title="포시가정 10㎎">포시가</a>]</mark>); A1C 무관하게 우선 사용<br>· 증상성 HFpEF + 비만 동반 시: HFpEF 이익이 입증된 GIP/GLP-1 이중작용제(tirzepatide <mark style="color:blue;">[마운자로]</mark>) 또는 GLP-1 RA(semaglutide)를 비만·혈당 치료 계획에 포함 고려</td></tr><tr><td>CKD 동반 (알부민뇨·eGFR 감소)</td><td>심장·신장 이익이 입증된 SGLT2i를 A1C와 무관하게 우선 고려; 진행된 CKD(eGFR ＜30)에서는 비신배설 GLP-1 기반 약제를 우선 고려 가능. T2DM+CKD에서 최대내약 ACEI/ARB에도 알부민뇨가 지속되고 eGFR·혈청 K 조건을 충족하면 finerenone <mark style="color:blue;">[<a href="https://www.health.kr/drug/2022051100011" title="케렌디아정 10㎎">케렌디아</a>]</mark> 고려</td></tr><tr><td>허혈성 뇌졸중 동반</td><td>GLP-1 RA 또는 pioglitazone 고려(KDA 2025 신규); pioglitazone은 심부전·부종·골절 위험을 평가</td></tr><tr><td>MASLD/MASH 동반</td><td>생검 확인 MASH 또는 간섬유화 고위험군: MASH에 대한 이득이 입증된 GLP-1 RA를 혈당 관리 목적으로 우선 사용; pioglitazone <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11ALLLLL0141" title="액토스정 15㎎">액토스</a>]</mark> 또는 GLP-1/GIP 이중작용제(tirzepatide)도 고려 가능. <mark style="background-color:yellow;">Pioglitazone과 GLP-1 RA 및/또는 SGLT2i의 병용도 고려 가능.</mark> 비간경변 MASH와 F2~F3 섬유화가 확인된 성인에서 resmetirom <mark style="color:blue;">[레즈디프라]</mark>을 간 전문의 관리하에 고려; 국내 허가·도입 여부는 처방 시점에 확인</td></tr><tr><td>저혈당 위험 높음</td><td>DPP-4i, GLP-1 RA, SGLT2i (SU/glinide 회피)</td></tr><tr><td>비용 제한</td><td>Metformin, SU (국내 사용 가능한 저용량 SU를 선택하되 고령·CKD·불규칙 식사에서는 저혈당 위험 때문에 신중히 판단)</td></tr><tr><td>혈당 관리 중심 (심장·신장 우선 적응증 없음)</td><td>Metformin <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11ABBBBB1043" title="다이아벡스정 500㎎">다이아벡스</a>]</mark>을 합리적 초기 선택으로 고려하고, 필요시 체중·효능·저혈당 위험에 맞춰 병용</td></tr></tbody></table>
 
 ## <mark style="color:green;">평가 및 모니터링</mark>
 
@@ -551,16 +571,16 @@ _\*다음의 경우에 교육 및 지원 필요 : ⓵ 진단, ⓶ 매년 &/or �
 * 측정 횟수 및 대상 (환자 상태에 따라 개별화)
   1. 인슐린 사용 환자 : 정기적 BGM 권고; CGM 미사용 다회 인슐린 요법에서는 매 식전·취침 전 및 증상·운동·운전 등 필요 시 측정(흔히 하루 4회 이상)
   2. 비인슐린 치료 T2DM : 일률적 매일 측정은 권고하지 않으며 혈당 변동이 크거나 치료 변경 시 선택적 시행
-  3. 연속 혈당 검사 (CGM) : 혈당 조절 불량(저혈당 or 고혈당), 적극적 인슐린 요법 시행 환자
+  3. 연속 혈당 검사 (CGM) : <mark style="background-color:yellow;">인슐린 치료 여부와 관계없이 약물 치료 중인 당뇨병 환자에게 진단 시점부터 권고. 혈당 조절 불량(저혈당 or 고혈당)·적극적 인슐린 요법에서 우선 적용</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 
 <mark style="color:cyan;">**연속 혈당 측정기**</mark> <mark style="color:cyan;">(CGM, Continuous Glucose Monitoring)</mark>
 
 {% hint style="info" %}
-CGM은 인슐린 치료, 저혈당 위험, 혈당 변동, HbA1c 신뢰도 저하 등에서 적극적으로 제안할 수 있으나, 모든 환자에게 의무적으로 적용하는 검사는 아님. 도입 전 해결하려는 임상 문제, 환자의 사용 능력·선호, 부담·비용과 국내 급여 기준을 확인하고 이득을 주기적으로 재평가할 것.
+<mark style="background-color:yellow;">ADA 2027은 CGM 권고 대상을 인슐린 치료 환자에서 약물 치료 중인 모든 당뇨병 환자로 확대함. 인슐린 치료, 저혈당 위험, 혈당 변동, HbA1c 신뢰도 저하가 있으면 우선 제안하되,</mark> 모든 환자에게 의무적으로 적용하는 검사는 아님. 도입 전 해결하려는 임상 문제, 환자의 사용 능력·선호, 부담·비용과 국내 급여 기준을 확인하고 이득을 주기적으로 재평가할 것.
 {% endhint %}
 
-* 대상 : 인슐린을 사용하거나 저혈당 유발 약제를 투여받는 환자, 혈당 변동·저혈당·HbA1c 불일치 등에서 CGM이 관리에 도움이 되고 안전하게 사용할 수 있는 환자에게 진단 시점부터 그 이후 언제든지 사용을 제안. CGM 사용자도 증상과 센서 값 불일치·급격한 변화·센서 고장 등에 대비해 혈당계와 시험지를 확보
-  * \[고려] 비인슐린 치료 중인 T2DM 성인에서도 CGM 사용을 고려할 수 있음; 기저 인슐린만 사용하는 T2DM 환자에서도 CGM 고려 확대 (ADA 2026)
+* 대상 : <mark style="background-color:yellow;">인슐린 또는 다른 당뇨병 약물로 치료 중인 환자에게 진단 시점부터 그 이후 언제든지 사용을 권고. 기기와 사용 방법은 환자의 상황·선호·필요에 따라 선택</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>. CGM 사용자도 증상과 센서 값 불일치·급격한 변화·센서 고장 등에 대비해 혈당계와 시험지를 확보
+  * <mark style="background-color:yellow;">비인슐린 치료 T2DM : 식사·활동·약물을 조정하는 데 활용하며, 계속 착용하기 어려우면 주기적으로 사용하는 방법도 고려</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
   * 근거의 크기(T2DM 연구에 한정) : 인슐린 사용 T2DM에서 CGM은 손끝 혈당 측정 대비 HbA1c를 평균 **약 0.3%p** 낮춤(다수 메타분석 종합, 중등도 근거 수준); 비인슐린 치료군에서도 유사한 −0.3\~0.4%p 개선이 보고되나, **중증 저혈당(3자 도움 필요) 발생을 줄인다는 무작위 연구 근거는 아직 없음**(사건 자체가 드물어 검정력 부족) _<mark style="color:$info;">[JAMA Intern Med 2026]</mark>_
   * 삶의 질·당뇨병 distress·저혈당 공포 등 환자 보고 결과는 여러 메타분석에서 대조군과 유의한 차이가 없었으며, 환자 만족도만 일부 연구에서 개선됨
 * 저혈당이 문제가 되는 경우(예: 저혈당 무감지, 야간 저혈당)에는 간헐 스캔 연속 혈당 측정보다는 알람 기능이 있는 실시간 연속 혈당 측정을 권고
@@ -648,7 +668,8 @@ style F fill:#f3e5f5,stroke:#4a148c
 
 ### <mark style="color:orange;">T1DM 동반 비만 관리</mark>
 
-* 비만(BMI ≥30 ㎏/㎡, 아시아계 ≥27.5 ㎏/㎡)이 동반된 T1DM 성인에서는 일반 성인의 비만 관리 전략(GLP-1 RA 기반 치료 및/또는 대사수술)을 전문팀과 고려할 수 있음. 이는 국내 T1DM 혈당 치료 적응증이나 비만약 허가 연령·BMI 기준의 확대를 의미하지 않음 (ADA 2026 Recommendation 8.29 신규)
+* <mark style="background-color:yellow;">T1DM에서 BMI ≥30 ㎏/㎡이면 GLP-1 RA 기반 치료를 권고하고, BMI 27\~30 ㎏/㎡이면 고려. 비만한 성인에서는 대사수술도 선택할 수 있음</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+  * <mark style="background-color:yellow;">인슐린을 대체하는 치료가 아니며, T1DM이 금기인 제품과 비만 적응증의 연령·BMI 기준을 제품별로 확인하여 전문팀과 결정</mark>
   * 공동 의사결정에 따라 개별화; 저혈당·케톤증 위험에 대한 교육 및 모니터링 강화 필요 (상세 약물 선택 ☞ [당뇨병 약물 치료](101_-dmdrugs.md#type-1-diabetes))
 
 ***
@@ -658,7 +679,9 @@ style F fill:#f3e5f5,stroke:#4a148c
 * 매 진료 시 저혈당 사건·야간 저혈당·무감지 여부를 확인
 * 중증 저혈당이 반복되는 환자에서 실시간 연속 혈당 측정 장치 권고; 저혈당무감지증 의심 환자에서 검증된 도구(Gold 또는 Clarke 점수표)를 사용하여 저혈당무감지증 평가
   * T1DM 추적 연구에서 중증 저혈당(의식소실/경련/혼수) 1회 이상 경험 시 인지·정신운동 기능 저하가 연령 4.6세 증가에 상응하는 정도로 관찰됨 - 반복 저혈당 예방 교육의 근거로 활용 가능
-* **인슐린을 사용하는 모든 환자 또는 저혈당 고위험군**에게 glucagon을 처방(ADA 2026 Recommendation 6.16)하고, 가족·간병인·학교 직원 등 주변인들이 글루카곤의 보관 위치와 사용법을 숙지하도록 교육 (상세 용법·제품·처방례 ☞ [저혈당, 당뇨병성](103_-hypoglycemia-diabetic.md))
+* **인슐린을 사용하는 모든 환자 또는 저혈당 고위험군**에게 glucagon을 처방하고, 가족·간병인·학교 직원 등 주변인들이 글루카곤의 보관 위치와 사용법을 숙지하도록 교육 (상세 용법·제품·처방례 ☞ [저혈당, 당뇨병성](103_-hypoglycemia-diabetic.md))
+  * <mark style="background-color:yellow;">가정·학교·직장처럼 다른 사람이 투여해 줄 수 있는 환경인지 확인하고 처방</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+  * <mark style="background-color:yellow;">투여 상황 : 중증 저혈당에서 의식 저하·삼킴 장애가 있을 때뿐 아니라, 경구 탄수화물을 섭취할 수 없거나 거부할 때도 해당</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 * 저혈당 위험이 높은 모든 환자 및 인슐린을 사용하는 환자에 대하여 저혈당 예방과 관리에 대한 체계적 교육; 특히 저혈당을 경험한 사람은 지속적으로 저혈당 교육
 * 직장·학교·공공시설의 구급함에 포도당(oral glucose)을 비치하도록 권고
 
@@ -676,7 +699,8 @@ style F fill:#f3e5f5,stroke:#4a148c
 
 * 수술·시술 금식 중 혈당은 대개 2\~4시간마다 확인하고 수술 규모·혈당 상태에 따라 정맥 인슐린을 고려함. T1DM의 기저 인슐린은 유지하되 감량은 수술팀 계획에 따름
 * 일반 경구 혈당강하제는 수술 당일 보류하되, metformin은 품목별 수술 전 중단 기준을 따름. 이 장의 <a href="https://www.health.kr/drug/A11AOOOOO8208" title="다이아벡스엑스알서방정 500㎎">다이아벡스엑스알</a>은 음식·수액 제한이 없는 가벼운 수술을 제외하고 수술 48시간 전 중단하며, 수술 후 최소 48시간이 지나 경구 섭취·신기능이 회복된 뒤 재개함. SGLT2i는 아래의 수술 전 중단 기준을 적용함. CGM만으로 수술 중 혈당을 판단하지 않고 현장 혈당 검사로 확인
-* 수술 예정 시 A1C 목표 ＜8%, 수술 전후 혈당 목표 100\~180 ㎎/㎗를 권고. A1C만으로 수술을 일률적으로 연기하지 않고 수술 필요성과 혈당 관리 계획을 종합 평가
+* 수술 예정 시 A1C 목표 ＜8%, 수술 전후 혈당 목표 100\~180 ㎎/㎗를 권고. <mark style="background-color:yellow;">A1C·GMI만으로</mark> 수술을 일률적으로 연기하지 않고 수술 필요성과 혈당 관리 계획을 종합 평가
+  * <mark style="background-color:yellow;">수술 전 혈당 관리는 A1C 대신 CGM의 GMI ＜8% 또는 TIR ＞50%로도 평가할 수 있음</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 * GLP-1 기반 약제는 위배출 지연·흡인 위험을 마취팀과 평가하여 개별 관리. 저위험 환자는 지속할 수 있으며, 증량기·유의한 위장관 증상·위마비 등 고위험에서는 시술 전 24시간 액체식이, 필요 시 위초음파·마취 계획 조정 등을 고려. 주 1회 약제를 모든 환자에서 획일적으로 1주 중단하지 않음 <mark style="color:$info;">[ADA 2026, Hospital Care]</mark>
 
 ### <mark style="color:orange;">아픈 날 대처</mark> <a id="sick-day"></a>
@@ -685,7 +709,7 @@ style F fill:#f3e5f5,stroke:#4a148c
 * **T1DM의 기저 인슐린은 금식 중에도 중단하지 않음**. 혈당과 섭취량에 따라 추가 교정 및 식사 인슐린은 사전에 정한 sick-day plan에 따라 조절
 * 약제별 일시 중단
   * **Metformin** : 지속적인 구토·설사, 탈수, 저산소증 또는 AKI 위험이 있으면 보류하고 회복 후 신기능과 섭취 상태를 확인하여 재개
-  * **SGLT2 억제제** : 급성 중증질환·탈수·금식·수술 전후에는 euglycemic DKA 예방을 위해 중단. 계획 수술 전에는 일반적으로 3일 전(ertugliflozin은 4일 전)부터 중단하고, 임상적으로 안정되고 정상적인 경구 섭취가 재개된 뒤 투여
+  * **SGLT2 억제제** : 급성 중증질환·탈수·금식·수술 전후에는 euglycemic DKA 예방을 위해 중단. 계획 수술 전에는 일반적으로 3일 전(ertugliflozin은 4일 전)부터 중단하고<mark style="background-color:yellow;">(수술 규모·금식 기간·DKA 위험에 따라 수술팀과 조정)</mark>, 임상적으로 안정되고 정상적인 경구 섭취가 재개된 뒤 투여
   * **SU/glinide** : 식사를 못하거나 저혈당 위험이 높으면 보류
   * **GLP-1 기반 약제** : 지속적인 구토·심한 위장관 증상 또는 탈수가 있으면 일시 중단 고려
 * 탈수 예방을 위해 물 또는 무가당 음료를 조금씩 자주 섭취하되 심부전·신장질환으로 수분 제한 중이면 개별 계획을 따르고, 식사를 못하면서 인슐린을 사용하는 경우 저혈당 예방을 위한 탄수화물 섭취 계획을 적용
@@ -705,15 +729,16 @@ style F fill:#f3e5f5,stroke:#4a148c
     * 심혈관 또는 신장 위험이 높은 환자에서는 안전하게 달성 가능하다면 수축기 혈압 ＜120 ㎜Hg를 목표로 하도록 권장 <mark style="color:$info;">[ADA 2026; BPROAD(2024 온라인 발표)]</mark>
 * 선택 약제 : ACEI/ARB, thiazide 유사 이뇨제, dihydropyridine CCB 등 1차 항고혈압제 중 동반 질환에 따라 선택
   * 단, uACR(소변Alb/Cr ratio) ≥30 ㎎/g 또는 eGFR ＜60의 CKD가 있거나 관상동맥질환이 동반된 경우에는 ACEI 또는 ARB를 우선 고려
-  * 아래 알고리듬은 **ADA 2026 기준**으로, 반복 측정으로 혈압 상승을 확인한 뒤 적용함. 국내 고혈압 진단 기준·치료 시작 판단은 095장과 구분함. 수축기 ≥150 또는 이완기 ≥90 ㎜Hg이면 처음부터 서로 다른 계열의 2제 병용을 고려
+  * 아래 알고리듬은 <mark style="background-color:yellow;">ADA 2027 기준으로</mark>, 반복 측정으로 혈압 상승을 확인한 뒤 적용함. 국내 고혈압 진단 기준·치료 시작 판단은 095장과 구분함
+    * <mark style="background-color:yellow;">확인된 진료실 혈압이 수축기 ≥140 또는 이완기 ≥90 ㎜Hg이면 처음부터 서로 다른 계열의 2제 병용 또는 단일정 복합제를 신속히 시작</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 * ACEI와 ARB를 병용하지 않음. 시작·증량 후 Cr/eGFR·K를 확인하며, 저항성 고혈압에서는 복약·가정혈압·이차 원인·적절한 이뇨제 사용을 평가한 뒤 MRA를 고려
 
 ***
 
 ```mermaid
 graph TD
-    A["<u>확인된 혈압 상승</u><br/>•수축기 130~149 또는 이완기 80~89<br/>(수축기 ＜150, 이완기 ＜90)"] ---> B["<u>초기 치료</u><br/>•생활습관 중재<br/>•1제 요법"]
-    D["<u>확인된 혈압 상승</u><br/>•수축기 ≥150 또는 이완기 ≥90 ㎜Hg"] ---> E["<u>초기 치료</u><br/>•생활습관 중재<br/>•2제 요법"]
+    A["<u>확인된 혈압 상승</u><br/>•수축기 130~139 또는 이완기 80~89<br/>(수축기 ＜140, 이완기 ＜90)"] ---> B["<u>초기 치료</u><br/>•생활습관 중재<br/>•1제 요법"]
+    D["<u>확인된 혈압 상승</u><br/>•수축기 ≥140 또는 이완기 ≥90 ㎜Hg"] ---> E["<u>초기 치료</u><br/>•생활습관 중재<br/>•2제 요법 또는 단일정 복합제"]
     B ---> F["<u>알부민뇨·eGFR ＜60</u><br/>•또는 관상동맥질환?"]
     E ---> G["<u>알부민뇨·eGFR ＜60</u><br/>•또는 관상동맥질환?"]
     F --->|NO| H["<u>1제 요법:</u><br/>•ACEI or ARB<br/>•CCB<br/>•Diuretic"]
@@ -741,13 +766,18 @@ class B,E,H,I,J,K,N,O sky
 classDef blue fill:#d0e8ff,stroke:#1a6abf
 class M,Q blue
 style R fill:#d0e8ff,stroke:#1a6abf
+%% 변경 표시 시작 (확정 시 아래 줄 삭제)
+style A fill:#ffff00
+style D fill:#ffff00
+style E fill:#ffff00
+%% 변경 표시 끝
 ```
 
 ***
 
 <p align="center"><strong>당뇨병 환자에서의 고혈압 치료 알고리듬 — 저자 재구성</strong></p>
 
-<p align="center"><em><mark style="color:$info;">Ref. ADA. Standards of Care in Diabetes. 2026. Fig 10.2.</mark></em></p>
+<p align="center"><em><mark style="color:$info;background-color:yellow;">Ref. ADA. Standards of Care in Diabetes. 2027. Fig 10.2.</mark></em></p>
 
 ***
 
@@ -764,28 +794,38 @@ style R fill:#d0e8ff,stroke:#1a6abf
 
 #### <mark style="color:$primary;">모니터링 및 치료</mark>
 
-* 당뇨병 진단 시 및 매년 1회 이상 지질 검사(총콜레스테롤, HDL-C, LDL-C, TG); 약물 치료 4\~12주 후 치료 반응 및 순응도 평가
+* 당뇨병 진단 시 및 매년 1회 이상 지질 검사(총콜레스테롤, HDL-C, LDL-C, TG); 약물 치료 <mark style="background-color:yellow;">시작·변경</mark> 4\~12주 후 치료 반응 및 순응도 평가<mark style="background-color:yellow;">, 이후 6\~12개월마다 추적</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+  * <mark style="background-color:yellow;">지질강하제를 투여 중인 T2DM에서 LDL-C·non-HDL-C 목표에 도달한 뒤에도 추가 강화가 필요한지 판단할 때 ApoB 측정을 고려</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 * 1차 선택 : statin; LDL-C 목표치 도달을 우선으로 치료
 * 심혈관 질환 동반 환자에서 최대 내약 statin에도 목표 미달 시 ezetimibe 추가, 이후에도 미달 시 PCSK9i 병용 고려
 * Inclisiran : PCSK9을 표적으로 하는 siRNA계 약물; 6개월 간격 투여, LDL-C 49\~52% 감소 효과; 심혈관 질환 위험 감소에 대해서는 추가 근거 필요
 * statin 치료 중인 환자에서 fibrate, niacin, 또는 ω-3 지방산 보충제를 추가 심혈관 위험 감소 목적으로 병용하는 것은 권하지 않음 - 추가적인 심혈관 이득이 확인되지 않음 (단, 공복 TG ≥500 ㎎/㎗의 급성 췌장염 예방 목적 사용은 별개의 적응증으로 아래 참조)
 * TG ≥500 ㎎/㎗ 시 이차 원인 교정과 급성 췌장염 위험 감소를 위해 fenofibrate 또는 처방용 ω-3 지방산을 고려
-* Statin으로 LDL-C가 조절되지만 TG 150\~499 ㎎/㎗이고 ASCVD 또는 추가 심혈관 위험 인자가 있으면 **icosapent ethyl** 추가를 고려할 수 있음. 이 근거를 일반 fish oil·EPA/DHA 혼합제에 적용하지 않으며, 국내 제품 허가·접근 가능성은 별도로 판단함  <mark style="color:$info;">[ADA 2026, Section 10]</mark>
+* Statin <mark style="background-color:yellow;">치료 중 LDL-C ＜100 ㎎/㎗이지만</mark> TG 150\~499 ㎎/㎗이고 ASCVD 또는 추가 심혈관 위험 인자가 있으면 **icosapent ethyl** 추가를 고려할 수 있음. 이 근거를 일반 fish oil·EPA/DHA 혼합제에 적용하지 않으며, 국내 제품 허가·접근 가능성은 별도로 판단함  <mark style="color:$info;background-color:yellow;">[ADA 2027, Section 10]</mark>
 
-#### <mark style="color:$primary;">ASCVD 예방</mark>  <mark style="color:$info;">[ADA]</mark>
+#### <mark style="color:$primary;">ASCVD 예방</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 
 <mark style="color:cyan;">**ASCVD가 없는 당뇨병 환자에서의 1차 예방**</mark>
 
-* ASCVD가 없는 40\~75세 : 생활 습관 중재에 추가하여 중강도 statin 치료
-* ASCVD 위험 인자가 있는 20\~39세 : 생활 습관 중재에 추가하여 statin 치료를 고려
-* ASCVD 위험 인자 ≥1개의 40\~75세 : LDL ≥50% 줄임 & LDL ＜70 ㎎/㎗ 목표 statin 치료
-* 40\~75세 ASCVD 고위험군(복수의 위험 인자 & LDL ≥70 ㎎/㎗) : 최대 내약 statin & ezetimibe or PCSK9i
-* ＞75세 : 이미 statin 복용 중인 경우 유지; 신규 시작은 이익-위해를 비교하여 결정
+* <mark style="background-color:yellow;">아래 약물 치료는 모두 생활 습관 중재에 추가함</mark>
+* <mark style="background-color:yellow;">20\~29세 + 당뇨병 특이 위험강화인자¹⁾ : 중강도 이상 statin 고려</mark>
+* <mark style="background-color:yellow;">30\~39세 : PREVENT-ASCVD 10년 위험 ≥3%, 30년 위험 ≥10% 또는 당뇨병 특이 위험강화인자¹⁾가 있으면 중강도 이상 statin</mark>
+* <mark style="background-color:yellow;">40\~75세, 추가 ASCVD 위험인자 없음 : 중강도 이상 statin</mark>
+  * <mark style="background-color:yellow;">목표 : LDL-C ＜100 및 non-HDL-C ＜130 ㎎/㎗, 또는 ApoB ＜90 ㎎/㎗</mark>
+* <mark style="background-color:yellow;">40\~75세, PREVENT-ASCVD 10년 위험 ≥10% 또는 추가 ASCVD 위험인자²⁾ 있음 : 고강도 statin</mark>
+  * <mark style="background-color:yellow;">목표 : LDL-C ＜70 및 non-HDL-C ＜100 ㎎/㎗. 가능하면 LDL-C ＜55 및 non-HDL-C ＜85 ㎎/㎗까지 낮추도록 장려</mark>
+* <mark style="background-color:yellow;">최대 내약 statin에도 목표 미달 : ezetimibe 또는 PCSK9 단클론항체 추가</mark>
+* ＞75세 : 이미 statin 복용 중인 경우 유지; 신규 시작은 이익-위해를 <mark style="background-color:yellow;">상의한 뒤 중강도 statin 고려</mark>
+
+> ¹⁾_<mark style="background-color:yellow;">유병 기간(T2DM ≥10년, T1DM ≥20년), uACR ≥30 ㎎/g, eGFR ＜60, 망막병증, 신경병증, ABI ＜0.9</mark>_\
+> ²⁾_<mark style="background-color:yellow;">고령, 고혈압, 이상지질혈증, 흡연, CKD, 비만</mark>_\
+> _<mark style="background-color:yellow;">PREVENT는 미국의 위험 예측식임. 위의 KDA 치료 목표와 구분하여 적용함</mark>_
 
 <mark style="color:cyan;">**ASCVD 동반 당뇨병 환자에서의 2차 예방**</mark>
 
 * ASCVD와 당뇨병이 있는 모든 연령의 환자 : 생활 습관 중재 및 고강도 statin 치료
-* LDL ≥50% 줄임 & LDL ＜55 ㎎/㎗ 목표; 최대 내약 statin에도 목표 미달 시 ezetimibe or PCSK9i 추가
+* <mark style="background-color:yellow;">LDL-C ＜55 ㎎/㎗ 목표</mark>; 최대 내약 statin에도 목표 미달 시 ezetimibe or PCSK9i 추가
+  * <mark style="background-color:yellow;">ADA 2027은 기저치 대비 ≥50% 감소를 요구하지 않으나, KDA 2025 목표(＜55 ㎎/㎗ 및 ≥50% 감소)는 그대로 적용함</mark>
 
 #### <mark style="color:$primary;">항혈소판제</mark>
 
@@ -794,8 +834,15 @@ style R fill:#d0e8ff,stroke:#1a6abf
 * 급성관상동맥증후군 후에는 aspirin과 P2Y12수용체대항제 병용을 기본으로 하되 기간·약제는 PCI 여부·허혈 및 출혈 위험·항응고제 병용에 따라 결정
 * ASCVD가 없는 환자의 aspirin은 일률적으로 시작하지 않음. 심혈관 위험이 높고 출혈 위험이 낮은 선택된 환자에서 이득·출혈 위험을 설명한 뒤 100 ㎎/d를 고려하며, 특히 ＞70세에서는 일반적으로 1차 예방 사용을 권하지 않음  <mark style="color:$info;">[ADA 2026, Section 10]</mark>
 
+### <mark style="color:orange;background-color:yellow;">심부전 선별</mark>
+
+* <mark style="background-color:yellow;">무증상 당뇨병 성인에서 PREVENT-HF 10년 위험이 ≥5%이면 BNP, NT-proBNP 또는 고감도 troponin 중 하나의 측정을 고려</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+  * <mark style="background-color:yellow;">모든 당뇨병 환자에게 일률적으로 시행하는 검사가 아니며, PREVENT-ASCVD 위험도와 구분함</mark>
+* <mark style="background-color:yellow;">BNP ≥35 pg/㎖ 또는 NT-proBNP ≥125 pg/㎖이면 심초음파로 Stage B 심부전을 평가. 신기능 저하·폐질환 등은 수치를 높이고 비만은 낮출 수 있음</mark> (☞ [심부전](../225_/098_-heart-failure.md))
+
 ### <mark style="color:orange;">신장 질환 위험 관리</mark>
 
+* <mark style="background-color:yellow;">CKD 1차 예방 : ASCVD가 있거나 위험이 높은 T2DM에서는 알부민뇨·eGFR 감소가 나타나기 전이라도 SGLT2i 사용을 고려</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 * SGLT2i 시작 후 초기의 경미한 eGFR 감소만으로 중단하지 않으며 내약 시 신대체요법 전까지 유지 고려. 다만 급격하거나 큰 감소·저혈압·탈수·AKI 의심 시 원인을 평가하고 일시 보류 여부를 판단 (☞ [당뇨병 합병증](102_-complications-of-diabetes.md))
 * T2DM+CKD에서 최대내약 ACEI/ARB 치료에도 알부민뇨가 지속되고 eGFR·혈청 K가 허가 기준을 충족하면, 당뇨병콩팥병증 진행 억제를 위해 심혈관 및 신장 이익이 입증된 nonsteroidal mineralocorticoid receptor antagonist(finerenone)를 고려. 고칼륨혈증 위험 때문에 시작·증량 후 혈청 K와 eGFR을 모니터링하며, 구체적 시작 용량·K 경계값은 101·102장과 성분별 국내 허가에 따름
 * T2DM+CKD에서 이익이 입증된 GLP-1 RA는 혈당 조절뿐 아니라 신장병 진행·심혈관 위험 감소 목적으로도 권고됨. SGLT2i 사용 불가 또는 혈당 목표 미달에만 국한하지 않으며, 동반 질환에 따라 병용 고려. 전용 신장결과 시험 FLOW의 근거는 피하 semaglutide 1 ㎎/주에 해당함. 국내 오젬픽 허가에도 T2DM+CKD 성인의 신장병 진행·심혈관 사망 위험 감소가 포함되어 있으나 급여는 별도 조건을 적용 <mark style="color:$info;">[ADA 2026, CKD]</mark>
@@ -803,6 +850,9 @@ style R fill:#d0e8ff,stroke:#1a6abf
 
 ### <mark style="color:orange;">행동/정신 건강 상담</mark>
 
+* <mark style="background-color:yellow;">우울·불안 증상은 매년 이상 선별하고, 우울증 병력이 있으면 더 자주 선별</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+* <mark style="background-color:yellow;">중증·반복 저혈당 병력이 있거나 저혈당을 피하려고 혈당을 높게 유지하는 환자는 저혈당 공포를 매년 이상 선별</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+* <mark style="background-color:yellow;">우울·불안 선별 양성이면 진단 평가로 확인하고, 자가 관리나 삶의 질에 지장이 있으면 근거 기반 치료를 제공하거나 의뢰</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 * 다음의 경우가 확인되거나 의심 시 행동/정신 건강 전문가에게 의뢰 고려
   * 당뇨병 고통, 우울, 불안, 저혈당 공포, 인지 장애
   * 불규칙하거나 건강에 해로운 식사 행동 또는 식사 패턴, 섭식 장애
@@ -835,6 +885,8 @@ style R fill:#d0e8ff,stroke:#1a6abf
 
 * 첫 산전 방문에서 일반 당뇨병 기준을 충족하면 임신 전부터 존재한 명백한 당뇨병으로 분류함. 무증상일 때는 두 가지 비정상 검사 또는 반복 검사로 확인하며, 증상 없는 무작위 혈당 ≥200 ㎎/㎗만으로 확진하지 않음
 * 임신 초기 검사에서 정상이더라도 24\~28주 GDM 선별검사는 별도로 시행함. 이 시기의 75 g OGTT 절단값을 임신 초기 진단에 그대로 적용하지 않음
+  * <mark style="background-color:yellow;">예외 : 임신 초기의 경한 고혈당으로 이미 인슐린을 시작한 임신부는 24\~28주 OGTT를 시행하지 않음</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+* <mark style="background-color:yellow;">당뇨병 기준에는 미달하나 A1C 5.9\~6.4% 또는 공복 혈당 110\~125 ㎎/㎗이면 GDM과 임신·신생아 합병증 위험이 높음을 설명</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 
 #### <mark style="color:$primary;">임신 24\~28주 OGTT</mark>
 
@@ -876,6 +928,10 @@ flowchart TD
   * 공복 또는 식전 혈당보다 식후 혈당 조절에 비중을 둠
 * 목표 A1C : 유의한 저혈당 없이 가능하면 ＜6%; 저혈당 위험이 크면 ＜7%까지 개별화. 임신 중 A1C는 RBC turnover 증가로 낮아질 수 있어 식전·식후 혈당을 대신하지 않음
 * 임신 T1DM에서는 CGM을 권고하며 목표 범위는 **63\~140 ㎎/㎗**, TIR ＞70%, TBR(＜63) ＜4%·TBR(＜54) ＜1%임. 일반 성인의 70\~180 범위와 구분하고, 이 시간 목표를 GDM·T2DM 임신부에게 일률 적용하지 않음
+  * <mark style="background-color:yellow;">임신 전부터 CGM을 사용하던 당뇨병 환자는 임신 중에도 계속 사용</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+* <mark style="background-color:yellow;">임신 T1DM의 AID : 임신 중 사용이 허가되고, 무작위시험에서 목표 범위 미만 시간을 늘리지 않으면서 목표 범위 내 시간을 개선한 기기를 권고</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+  * <mark style="background-color:yellow;">그 외 기기는 이익·위험을 상의한 뒤 선택적으로 사용</mark>
+  * <mark style="background-color:yellow;">임신용 알고리듬·목표가 없는 기기는 검증된 프로토콜이나 보조 기법을 함께 적용</mark>
 * 저혈당 주의 : T1DM 시 임신 중(특히 1분기) 저혈당 위험이 증가하며, 저혈당 인지가 저하됨; 저혈당 예방을 위하여 필요시 ＜7%를 목표로 관리
 * 영양 상담으로 총열량·체중 증가·식사 구성을 개별화함. 임신 중 탄수화물은 일반적으로 최소 175 g/d를 확보하며, 극저탄수화물식·케톤식과 감량 목적의 과도한 제한은 피함
 * 운동 : 금기 사항이 없는 경우 가벼운 운동 권고; 예) 1일 20\~30분씩 1\~2회 걷기
@@ -891,6 +947,7 @@ flowchart TD
   * 임신 전 당뇨병에서는 출산 직후 인슐린 요구량이 급감하므로 임신 전 용량·분만 직후 혈당·수유 여부를 바탕으로 감량하며, 특히 T1DM에서는 기저 인슐린을 중단하지 않음
 * 인슐린이 임신 중 약물 치료의 우선 선택이며, 경구 혈당강하제를 일률적인 1차 치료로 사용하지 않음. 약제별 임신 자료와 국내 허가사항을 확인
 * 인슐린을 사용할 수 없거나 안전한 투여가 어려운 일부 환자에서 충분한 설명과 공동 의사결정 후 metformin을 고려할 수 있음. 고혈압·전자간증, 태반기능부전 또는 태아성장제한 위험이 있으면 사용하지 않음. 태반 통과와 자녀의 장기 안전성 불확실성을 설명하며, 국내 해당 품목의 임부 금기·권고를 우선 적용
+  * <mark style="background-color:yellow;">임신 전부터 복용하던 metformin을 임신 초기까지 지속한 경우에는 1분기가 끝나기 전에 중단</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 
 #### <mark style="color:$primary;">출산 후 관리</mark>
 
@@ -956,6 +1013,9 @@ _Very complex / Poor health : 장기요양 or 말기 질환 or 중등도 이상�
 
 * 환자의 상태에 따른 조절 목표 설정
 * 치료 방법, 저혈당 위험 및 자가 관리 능력에 따라 혈당 측정 빈도를 개별화
+* <mark style="background-color:yellow;">돌봄 환경의 전환(입원·퇴원·요양시설 입소 및 퇴소) 시 치료 계획을 다시 평가</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+  * <mark style="background-color:yellow;">평가 : 혈당 목표, 저혈당 위험, 약물·기기 사용 능력, 돌봄 지원, 옮겨 갈 시설의 혈당 측정·투약 여건</mark>
+  * <mark style="background-color:yellow;">인계 : 정리된 약물 목록, 마지막 기저 인슐린 투여 시각, 최근 저혈당과 식사량, 사용 중인 기기, 저혈당 대처법과 연락 기준</mark>
 * **저혈당 발생 주의** : 고령자는 저혈당 위험이 높고, 저혈당을 스스로 잘 인지하지 못하므로 치료 중재 및 목표 혈당 설정에 주의를 요함
   * 즉시 저혈당 처치 기준은 혈당 ＜70 ㎎/㎗. 반복되는 현저한 고혈당, 측정 한계 초과, 구토·탈수·의식 변화 또는 경구 섭취 불량은 별도의 신속 평가 대상
 
@@ -973,6 +1033,8 @@ _Very complex / Poor health : 장기요양 or 말기 질환 or 중등도 이상�
 <table><thead><tr><th width="494">SNAQ 문항</th><th width="160">점수</th></tr></thead><tbody><tr><td>⓵ 의도하지 않은 체중 감소가 있는가?</td><td></td></tr><tr><td>지난 6개월간 ＞6 ㎏</td><td>3점</td></tr><tr><td>지난 1개월간 ＞3 ㎏</td><td>2점</td></tr><tr><td>⓶ 지난 1개월간 식욕 저하를 경험했는가?</td><td>1점</td></tr><tr><td>⓷ 지난 1개월간 supplemental drink 또는 tube feeding을 했는가?</td><td>1점</td></tr></tbody></table>
 
 * 판정 : 0\~1점 = 영양 위험 낮음, 2점 = 중등도 영양 위험; 영양 중재 필요, ≥3점 = 높은 영양 위험; 영양 중재 및 영양사 평가
+* <mark style="background-color:yellow;">단백질은 0.8\~1.2 g/㎏/d를 섭취하여 제지방량을 유지하고, 제지방량 회복이 필요하면 개별적으로 늘림</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+  * <mark style="background-color:yellow;">비투석 CKD G3 이상에는 이 범위를 일률 적용하지 않고 약 0.8 g/㎏/d를 기준으로 조정</mark>
 * 영양실조 또는 그 위험이 있는 환자에서는 충분한 열량·단백질 섭취와 치료요법 단순화를 우선하며, 엄격한 식사 제한으로 섭취량이 더 감소하지 않도록 함
 * 식이 변화 시 당의 변화를 세심히 관찰해야 함
 
@@ -1068,9 +1130,11 @@ _Very complex / Poor health : 장기요양 or 말기 질환 or 중등도 이상�
 
 ### <mark style="color:red;">질병코드</mark>
 
-E10 인슐린-의존당뇨병 (Insulin-dependent diabetes mellitus; 제1형 당뇨병)
+<mark style="background-color:yellow;">E10 1형 당뇨병 (Type 1 diabetes mellitus)</mark>
 
-E11 비인슐린-의존당뇨병 (Non-insulin-dependent diabetes mellitus; 제2형 당뇨병)
+<mark style="background-color:yellow;">E11 2형 당뇨병 (Type 2 diabetes mellitus)</mark>
+
+<mark style="background-color:yellow;">E12 영양실조-관련 당뇨병 (Malnutrition-related diabetes mellitus)</mark>
 
 E13 기타 명시된 당뇨병 (Other specified diabetes mellitus)
 
@@ -1128,6 +1192,7 @@ R73.0 이상포도당내성검사 (Abnormal glucose tolerance test) — 공복�
 
 * 대한당뇨병학회. 당뇨병 진료지침 제9판. 2025; 영문판: 2025 Clinical Practice Guidelines for Diabetes Management in Korea: Recommendation of the Korean Diabetes Association. Diabetes Metab J. 2025;49:582–783. [https://doi.org/10.4093/dmj.2025.0469](https://doi.org/10.4093/dmj.2025.0469)
 * American Diabetes Association. Standards of Care in Diabetes—2026. 진단·분류, 영양·생활습관, 혈당 목표·저혈당, 고령자, 임신 및 입원·수술 관리. [진료지침 모음](https://diabetesjournals.org/care/issue/49/Supplement_1)
+* <mark style="background-color:yellow;">American Diabetes Association. Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Suppl 1). 이 장에서 [ADA 2027]로 표시한 권고.</mark> [개정 요약](https://doi.org/10.2337/dc27-SREV) · [진단·분류](https://doi.org/10.2337/dc27-S002) · [동반 질환](https://doi.org/10.2337/dc27-S004) · [영양·행동](https://doi.org/10.2337/dc27-S005) · [혈당 목표·저혈당](https://doi.org/10.2337/dc27-S006) · [기기](https://doi.org/10.2337/dc27-S007) · [비만](https://doi.org/10.2337/dc27-S008) · [약물](https://doi.org/10.2337/dc27-S009) · [심혈관](https://doi.org/10.2337/dc27-S010) · [CKD](https://doi.org/10.2337/dc27-S011) · [고령자](https://doi.org/10.2337/dc27-S013) · [임신](https://doi.org/10.2337/dc27-S015) · [<mark style="background-color:yellow;">입원·수술</mark>](https://doi.org/10.2337/dc27-S016)
 * American Diabetes Association; European Association for the Study of Diabetes. Management of type 2 diabetes, 2026: a consensus report. [https://doi.org/10.1007/s00125-026-06855-7](https://doi.org/10.1007/s00125-026-06855-7)
 * Jacobsen LM, Schatz DA. Type 1 Diabetes: A Review. JAMA. 2026;335:1070–1083. [https://doi.org/10.1001/jama.2026.0048](https://doi.org/10.1001/jama.2026.0048)
 * Riddle MC, et al. Consensus Report: Definition and Interpretation of Remission in Type 2 Diabetes. Diabetes Care. 2021;44:2438–2444. [https://doi.org/10.2337/dci21-0034](https://doi.org/10.2337/dci21-0034)

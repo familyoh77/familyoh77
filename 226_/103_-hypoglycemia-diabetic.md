@@ -144,14 +144,14 @@
 
 ```mermaid
 graph TD
-    A["<u>저혈당 의심</u>"] ---> B{"<u>경구 처치 가능?</u><br/>•의식 명료<br/>•안전한 삼킴 가능"}
+    A["<u>저혈당 의심</u>"] ---> B{"<u>경구 처치 가능?</u><br/>•의식 명료<br/>•안전한 삼킴·탄수화물 섭취 가능"}
     B --->|YES| C["<u>가능하면 즉시 혈당 확인</u>"]
     C --->|＜70 또는 측정 불가하나 전형적 증상| D["<u>포도당 15 g 섭취</u><br/>•개별 교육받은 AID 사용자는 5~10 g 고려"]
     C --->|≥70| E["<u>측정값·혈당 추세 재확인</u><br/>•상대적 저혈당·다른 원인 평가"]
     D ---> F{"<u>교정 후에도 ＜70?</u><br/>•15분 후 손끝 혈당 확인"}
     F --->|YES| D
     F --->|NO| G["<u>혈당 회복 후 증상 지속 시 다른 원인 평가</u><br/>•다음 식사까지 1시간 이상이면 간식"]
-    B --->|NO: 의식 저하·발작 등| H["<u>즉시 119 신고·경구 섭취 금지</u><br/>•정상 호흡 시 측와위·정상 호흡이 없으면 CPR/AED"]
+    B --->|"NO: 의식 저하·발작·섭취 불가 또는 거부"| H["<u>즉시 119 신고·경구 섭취 금지</u><br/>•정상 호흡 시 측와위·정상 호흡이 없으면 CPR/AED"]
     H ---> I{"<u>정맥로가 확보된 의료기관?</u>"}
     I --->|YES| J["<u>IV dextrose 투여</u><br/>•기관 프로토콜에 따라 적정"]
     I --->|NO| K["<u>Glucagon 즉시 투여</u><br/>•성인 주사 1 mg 또는 비강 3 mg"]
@@ -169,6 +169,9 @@ graph TD
     class B,C,F,I,N question
     classDef sky fill:#e3f2ff,stroke:#2196f3
     class D,E,G,J,K,L,M,O,P sky
+    %% 변경 표시 시작 (확정 시 아래 줄 삭제)
+    style B fill:#ffff00
+    %% 변경 표시 끝
 ```
 
 <p align="center"><strong>저혈당 대처 알고리듬</strong></p>
@@ -182,7 +185,7 @@ _✽혈당 단위는 ㎎/㎗. 경구 포도당·주사 glucagon 용량은 성인
 ## <mark style="color:$warning;">Management</mark>
 
 {% hint style="info" %}
-**삼킴·자가 대처 가능 여부에 따라 처치가 달라짐** : 안전하게 삼킬 수 있는 환자는 경구 포도당으로, 의식 저하·발작 또는 삼킴이 불가능한 환자는 경구 섭취를 금하고 glucagon 또는 IV dextrose로 처치
+**삼킴·자가 대처 가능 여부에 따라 처치가 달라짐** : 안전하게 삼킬 수 있는 환자는 경구 포도당으로, 의식 저하·발작 또는 삼킴이 불가능한 환자는 경구 섭취를 금하고 glucagon 또는 IV dextrose로 처치. <mark style="background-color:yellow;">의식이 있어도 경구 탄수화물을 섭취할 수 없거나 거부하면 glucagon 투여 대상임</mark>
 {% endhint %}
 
 ### <mark style="color:orange;">안전하게 삼킬 수 있을 때</mark>
@@ -207,6 +210,7 @@ _✽혈당 단위는 ㎎/㎗. 경구 포도당·주사 glucagon 용량은 성인
 
 * 즉시 119 신고; 기도·호흡을 확인하고 정상 호흡이 없으면 심폐소생술·AED 적용. 정상 호흡은 있으나 의식이 없으면 음식·음료·경구 gel을 먹이거나 입안에 넣지 않고 측와위 유지. 저혈당 교정을 위해 insulin을 추가 투여하지 않도록 보호자 교육
 * 비의료 현장 또는 IV 확보 전 glucagon
+  * <mark style="background-color:yellow;">대상 : 중증 저혈당에서 의식 저하·발작·삼킴 장애가 있거나, 경구 탄수화물을 섭취할 수 없거나 거부하는 경우</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
   * 주사형 : 성인 1 ㎎ IM 또는 SC; 소아는 체중별 제품설명서와 사전 처방 용량에 따름
   * 비강형 : 4세 이상 당뇨 환자에서 3 ㎎을 한쪽 비강에 1회 분무; 흡입할 필요 없음
   * 반응이 없으면 정맥 포도당 투여를 지연하지 않음. 재투여 여부·시점은 제품별 설명서와 사전 처방계획에 따르며, 재투여를 기다리느라 응급 이송을 지연하지 않음
@@ -233,8 +237,9 @@ _✽혈당 단위는 ㎎/㎗. 경구 포도당·주사 glucagon 용량은 성인
 * Insulin 또는 분비촉진제 사용자는 운동 전 혈당·CGM 추세, insulin on board, 운동 종류·강도·시간에 따라 탄수화물 섭취 또는 insulin 감량을 개별화
 * 저혈당 위험이 있는 환자는 운전 전 혈당을 확인. 낮거나 하강 중이면 탄수화물 섭취 후 안전 범위로 회복했는지 재확인하고, 인지기능이 충분히 회복될 때까지 운전하지 않음
 * CGM 사용자는 저혈당 경고 기능을 활성화하고 경고 역치·공유 기능을 개인 상황에 맞게 설정
-* Insulin을 사용하는 모든 환자 또는 저혈당 고위험군에게 glucagon 처방; 가족·보호자·학교 관계자 등 주변인에게 보관 위치와 사용법 교육  <mark style="color:$info;">[ADA 2026]</mark>
-* 가정용 구급상자와 외출 가방에 경구 포도당을 준비; 학교·직장 등 공공장소 구급상자에도 비치 권고  <mark style="color:$info;">[ADA 2026, 권고 6.17]</mark>
+* Insulin을 사용하는 모든 환자 또는 저혈당 고위험군에게 glucagon 처방; 가족·보호자·학교 관계자 등 주변인에게 보관 위치와 사용법 교육  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+  * <mark style="background-color:yellow;">가정·학교·직장 등 다른 사람이 투여해 줄 수 있는 환경인지, 또는 CGM 공유 알림을 받고 바로 올 수 있는 사람이 있는지 확인</mark>
+* 가정용 구급상자와 외출 가방에 경구 포도당을 준비; 학교·직장 등 공공장소 구급상자에도 비치 권고  <mark style="color:$info;background-color:yellow;">[ADA 2027, 권고 6.18]</mark>
 * 저혈당 불감증 또는 반복 Level 2/3 저혈당이 있으면 수 주 동안 저혈당 회피를 최우선으로 하여 혈당 목표를 일시 완화하고 약제를 조정
 * 인지기능을 정기적으로 평가하고 저하가 확인되면 치료계획을 단순화하며 보호자 참여를 강화
 * 저혈당 고위험군에서 real-time CGM 권고; T1DM에서 저혈당 예측 중단 기능 및 AID는 저혈당 감소에 도움
@@ -264,8 +269,8 @@ _✽ADA 2026 Table 6.7 재구성; 제시된 주기는 최소 권고이며 임상
 
 #### <mark style="color:$primary;">Glucagon</mark>
 
-* 의식 저하·발작 또는 삼킴 불가능으로 경구 섭취가 불가능한 경우 IV dextrose를 즉시 사용할 수 없는 현장에서 사용
-* Insulin 사용자 또는 저혈당 고위험군에게 미리 처방하고 주변인에게 사용법 교육; 재구성이 필요 없는 제형 우선 권고  <mark style="color:$info;">[ADA 2026]</mark>
+* 의식 저하·발작 또는 삼킴 불가능으로 경구 섭취가 불가능하<mark style="background-color:yellow;">거나 환자가 경구 탄수화물 섭취를 거부하</mark>는 경우 IV dextrose를 즉시 사용할 수 없는 현장에서 사용
+* Insulin 사용자 또는 저혈당 고위험군에게 미리 처방하고 주변인에게 사용법 교육; 재구성이 필요 없는 제형 우선 권고  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 * 주사형 : 성인 1 ㎎, 사용 직전 동봉된 희석액으로 재구성하여 IM 또는 SC <mark style="color:blue;">[글루카겐하이포키트주]</mark>
   * 소아는 체중별 용량으로 처방·교육하며 성인 1 ㎎을 일률 적용하지 않음. 긴급도입 제품의 소아 용량은 공급 제품 설명서에 따름. 주사 후 대개 10분 내 반응하며, 반응이 없으면 IV dextrose로 전환; 응급 이송은 투여와 동시에 진행
 * 비강형 : 4세 이상 당뇨 환자에서 3 ㎎을 한쪽 비강에 1회 분무; 흡입 불필요, 1회용 <mark style="color:blue;">[바크시미나잘스프레이]</mark>
@@ -398,6 +403,7 @@ _✽당뇨병에 동반된 저혈당은 해당 E1x.63을 우선 검토하며 E16
 7. Joint British Diabetes Societies for Inpatient Care. Diabetes at the Front Door. Revised May 2023. Appendix 2: Treatment of hypoglycaemia. [원문](https://www.diabetes.org.uk/sites/default/files/2023-06/JBDS%2016%20Diabetes%20at%20the%20Front%20Door%20Guideline%20qr%20code.pdf)
 8. Royal Children's Hospital Melbourne. Clinical Practice Guidelines: Oral Hypoglycaemic Poisoning. Updated December 2020. [원문](https://www.rch.org.au/clinicalguide/guideline_index/Oral_Hypoglycaemic_Poisoning/)
 9. Ryan E, Rushton W. Variations in Octreotide Dosing in Published Reports of Sulfonylurea Toxicity: A Systematic Review, 1988-Present. J Med Toxicol. 2025;21:260–275. [원문](https://doi.org/10.1007/s13181-024-01054-5)
+10. <mark style="background-color:yellow;">American Diabetes Association Professional Practice Committee for Diabetes. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Suppl 1).</mark> [원문](https://doi.org/10.2337/dc27-S006)
 10. Gupta M, et al. Octreotide Administration Methods in Sulfonylurea Poisoning: A Retrospective Chart Review. J Med Toxicol. 2026;22:415–422. [서지·초록](https://pubmed.ncbi.nlm.nih.gov/42687079/)
 
 ### 허가·급여 확인 자료
@@ -445,7 +451,7 @@ _✽당뇨병에 동반된 저혈당은 해당 E1x.63을 우선 검토하며 E16
 #### <mark style="color:$primary;">가족은 glucagon을 어떻게 사용하나요?</mark>
 
 * 환자가 의식이 없거나 발작 중이거나 삼킬 수 없으면 음식을 억지로 먹이지 말고 **즉시 119에 신고**하십시오.
-* 처방받은 glucagon을 바로 사용하십시오.
+* 처방받은 glucagon을 바로 사용하십시오. <mark style="background-color:yellow;">의식이 있더라도 당분을 먹지 못하거나 먹기를 거부하면 사용하십시오.</mark>
   * 비강형 : 한쪽 코에 1회 분무합니다. 환자가 들이마실 필요는 없습니다.
   * 주사형 : 동봉된 설명에 따라 가루약을 희석액에 녹여 처방받은 용량을 허벅지나 팔에 주사합니다. 소아는 성인과 용량이 다를 수 있으므로 미리 교육받은 용량을 지키십시오.
 * 정상 호흡이 있으면 구토에 대비해 환자를 옆으로 눕혀 두십시오. 정상적으로 숨 쉬지 않으면 119 안내에 따라 심폐소생술을 시작하고 AED를 사용하십시오. 저혈당을 고치려고 insulin을 추가 주사해서는 안 됩니다.

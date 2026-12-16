@@ -280,6 +280,7 @@ _✽함량은 1회 섭취량·품종·조리법에 따라 달라 아래 목록�
   * 근거가 확인된 최대 허가·내약 용량을 목표로 단계적 증량
   * 시작 또는 증량 후 2\~4주 내 혈압, s-Cr, K 확인(기저 eGFR·K 및 임상 상태에 따라 더 일찍 검사)
   * 4주 이내 s-Cr이 기저치보다 ＞30% 상승하면 탈수, NSAID, 이뇨제, 신동맥협착 등 가역적 원인을 평가한 뒤 감량·중단 여부 결정
+  * <mark style="background-color:yellow;">ADA 2027은 당뇨병 환자에서 체액 고갈이 없는 eGFR 감소 ≤30%이면 RAAS 차단제를 계속하도록 권고함. 위의 s-Cr 상승 30%(KDIGO)와는 다른 지표이므로 적용한 기준을 구분</mark>
   * 치료 가능한 고칼륨혈증만으로 즉시 중단하지 않으며, 증상성 저혈압 또는 치료에도 조절되지 않는 고칼륨혈증에서는 감량·중단 고려; 임신 시 금기
 * [이뇨제](../225_/095_-hypertension.md#diuretics) : 체액 과다·부종 또는 혈압 조절이 필요할 때 사용. 알부민뇨·당뇨병 유무에 관계없이 적응증에 따라 처방하며, 탈수·저Na·저K 및 신기능 변화를 감시
   * steroidal MRA(예: spironolactone) : 저항성 고혈압·심부전 등 적응증이 있을 때 고려하되 고칼륨혈증과 가역적 eGFR 저하에 주의
@@ -291,9 +292,11 @@ _✽함량은 1회 섭취량·품종·조리법에 따라 달라 아래 목록�
 * dapagliflozin, empagliflozin : 당뇨병 동반 여부와 무관하게 CKD 진행 지연 효과 (☞ [당뇨병](../226_/101_-dmdrugs.md#sglt2i-sodium-glucose-cotransporter-2-inhibitor))
 * 권고는 SGLT2 억제제 계열에 대한 것이나, CKD 임상 결과와 허가가 확인된 dapagliflozin·empagliflozin을 선택하며 제품별 적응증·시작 eGFR 하한을 구분
 * KDIGO 2024 권고 : 제2형 당뇨병 동반 CKD는 eGFR ≥20에서 권고(알부민뇨 문턱 없음). 당뇨병과 무관하게 eGFR ≥20 + uACR ≥200 ㎎/g, 또는 심부전 동반 CKD에도 권고. eGFR 20\~45 + uACR ＜200 ㎎/g에서는 사용을 제안(2B)
+* <mark style="background-color:yellow;">CKD 발생 전 1차 예방 : ASCVD가 있거나 위험이 높은 제2형 당뇨병에서는 알부민뇨·eGFR 감소가 없어도 사용을 고려</mark> (☞ [당뇨병 합병증](../226_/102_-complications-of-diabetes.md))  <mark style="color:$info;background-color:yellow;">\[ADA 2027]</mark>
 * 이미 투여 중인 경우 내약성이 양호하면 eGFR이 20 미만으로 떨어지더라도 투석·이식(KRT)을 시작하기 전까지 지속 가능 <mark style="color:$info;">\[KDIGO]</mark>
 * 초기의 경미하고 가역적인 eGFR 감소만으로 중단하지 않음. 탈수·저혈압 위험이 높으면 체액 상태와 이뇨제 용량을 평가
 * 부작용 : 생식기 진균 감염, 체액 감소, 드물게 정상혈당 케톤산증(euglycemic DKA). 장기 금식·수술·중증 급성 질환에서 일시 중단하며, 단순 감기 등 모든 급성 질환에서 자동 중단하는 것은 아님
+  * <mark style="background-color:yellow;">회피 : DKA 병력이 있는 환자에게는 새로 시작하지 않음</mark>  <mark style="color:$info;background-color:yellow;">\[ADA 2027]</mark>
 * 제1형 당뇨병·다낭콩팥병·최근 면역억제치료를 받는 활동성 콩팥 질환 등에는 본 일반 CKD 권고를 일괄 적용하지 않으며 제품별 허가 범위를 확인
 * 국내 CKD 급여(비당뇨 환자 기준, eGFR 단위 ㎖/min/1.73㎡) : 두 약제 모두 ACEI 또는 ARB 최대 내약 용량을 4주 이상 안정적으로 투여 중이어야 함. 당뇨병 환자는 당뇨병용제 일반원칙을 별도 적용
   * dapagliflozin 10 ㎎ qd [다파엔](https://health.kr/drug/2023013100015) : eGFR 25\~75, dipstick ≥1+ 또는 uACR ≥200 ㎎/g <mark style="color:$info;">\[심평원 고시 제2025-102호]</mark>
@@ -321,6 +324,7 @@ _✽KDIGO 2027 CKD 약물치료 집중 개정안은 2026-11-11 현재 공개 검
 * [metformin](../226_/101_-dmdrugs.md#metformin-mtf) : **국제 지침과 국내 품목허가를 구분**. KDIGO/ADA는 eGFR ≥30에서 사용 가능하며 30~44에서는 통상 1일 최대 1,000 ㎎으로 감량하나, 국내 [다이아벡스 500 ㎎](https://health.kr/drug/A11ABBBBB1043) 허가는 eGFR/CrCl ＜45에서 금기·중단이고 45~＜60에서도 감량·면밀한 추적을 요구함. 따라서 국제 지침의 30~44 감량 용법을 국내 모든 제품의 허가 용법으로 안내하지 않음. eGFR ＜30·투석에서는 사용하지 않으며 탈수·저산소증·급성 악화 시 일시 중단 <mark style="color:$info;">\[KDIGO 당뇨병 2022/ADA 합의; 국내 다이아벡스 허가사항]</mark>
 * metformin 장기 사용자는 B12 결핍을 확인하며, 다이아벡스 허가상 혈청 B12는 매년 모니터링 권고. 빈혈·말초신경병증이 있으면 적극 평가
 * G4~G5·투석 및 ESA 치료 중에는 HbA1c의 신뢰도가 낮아질 수 있어 자가혈당·연속혈당측정(CGM)을 함께 활용. 신기능 감소에 따라 인슐린·설포닐우레아의 저혈당 위험을 재평가
+  * <mark style="background-color:yellow;">투석 환자를 포함한 당뇨병 동반 CKD에서 CGM 및/또는 AID는 목표 범위 내 시간을 늘리고 혈당 변동을 줄이며 삶의 질 개선에 도움이 될 수 있음. AID는 인슐린 치료가 필요하고 안전하게 사용할 수 있는 환자에서 고려</mark>  <mark style="color:$info;background-color:yellow;">\[ADA 2027]</mark>
 * SGLT2 억제제, GLP-1 수용체 작용제는 혈당 조절과 별개로 신장·심혈관 보호 효과가 있어 당뇨병 동반 CKD에서 우선 고려되는 계열임
 * [GLP-1 수용체 작용제](../226_/101_-dmdrugs.md#glp-1-ra-glucagon-like-peptide-1-receptor-agonist) : 제2형 당뇨병 동반 CKD에서 신장·심혈관 이득이 입증된 제제를 개별 HbA1c와 별개로 고려할 수 있음. semaglutide는 FLOW에서 주요 콩팥 사건 위험 감소가 확인됨. metformin+SGLT2 억제제 치료 실패를 필수 선행조건으로 단정하지 않으며, 비당뇨병 CKD 전체에 같은 근거를 확대하지 않음 <mark style="color:$info;">\[FLOW 2024; ADA 2026]</mark>
 
@@ -651,6 +655,7 @@ _✽N18은 상위 분류이며 병기에 맞는 완전코드를 선택함. 국�
 * KDIGO Anemia Work Group. KDIGO 2026 Clinical Practice Guideline for the Management of Anemia in Chronic Kidney Disease. Kidney Int. 2026;109(Suppl 1S):S1–S99. [지침](https://kdigo.org/guidelines/anemia-in-ckd/)
 * de Boer IH, et al. Diabetes Management in Chronic Kidney Disease: A Consensus Report by the ADA and KDIGO. Diabetes Care. 2022;45:3075–3090. [합의 보고서](https://kdigo.org/wp-content/uploads/2018/03/ADA-KDIGO-Consensus-Report-Diabetes-CKD-Diabetes-Care-2022.pdf)
 * American Diabetes Association Professional Practice Committee. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1):S246–S260. [DOI](https://doi.org/10.2337/dc26-S011)
+* <mark style="background-color:yellow;">American Diabetes Association Professional Practice Committee for Diabetes. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Suppl 1).</mark> [DOI](https://doi.org/10.2337/dc27-S011)
 * Agarwal R, et al. Finerenone with Empagliflozin in Chronic Kidney Disease and Type 2 Diabetes. N Engl J Med. 2025;393:533–543. [DOI](https://doi.org/10.1056/NEJMoa2410659) — 병용 시 단기 uACR 감소 근거.
 * Heerspink HJL, et al. Finerenone in Persons with Chronic Kidney Disease without Diabetes. N Engl J Med. 2026;395:533–545. [DOI](https://doi.org/10.1056/NEJMoa2604625) — FIND-CKD; 국내 비당뇨병성 CKD 허가와 구분.
 * KDIGO. CKD 약물치료 집중 개정 현황. 2027 집중 개정안은 2026-11-11 현재 공개 검토 종료 후 수정 중인 초안. [개정 현황](https://kdigo.org/guidelines/ckd-evaluation-and-management/)
