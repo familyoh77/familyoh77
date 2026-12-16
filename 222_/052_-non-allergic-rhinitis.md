@@ -30,7 +30,7 @@
 
 * 전신 알레르기검사(피부단자검사·혈청 특이 IgE)가 음성이더라도 특정 알레르겐 노출 시 전형적인 알레르기 증상이 반복되면 LAR을 의심
   * 다중 항원 동시검사(MAST 등)만 음성이면 피부단자검사 또는 단일 항원 특이 IgE 검사로 재확인
-* 의심되면 AR에 준해 치료하고, 확진(비강 알레르겐 유발검사)이나 면역요법이 필요하면 의뢰 (☞ 국소 알레르기비염)
+* 의심되면 AR에 준해 치료하고, 확진(비강 알레르겐 유발검사)이나 면역요법이 필요하면 의뢰 (☞ [LAR](051_-allergic-rhinitis.md#lar))
 
 **생리적 비폐색 감별**
 
@@ -48,7 +48,7 @@
 * 비강 내 버튼전지 의심, 또는 비중격 양쪽에서 자석끼리·자석과 금속이 서로 붙어 있는 경우 `버튼전지·자석 비강 이물`
 * 혈관염 의심 소견과 함께 호흡곤란·저산소증을 동반한 객혈, 급성 신기능 저하·핍뇨, 급속히 진행하는 근력저하 `GPA·EGPA의 장기 위협 침범`
 * <mark style="background-color:red;">급속히 진행하는 비강 조직 괴사·파괴</mark> `급성 침습성 진균성 비부비동염`
-* <mark style="background-color:red;">당뇨병·면역저하 환자에서 새로 발생하거나 빠르게 악화하는 안면 통증·부종·감각저하 또는 비강 점막 창백·감각저하(흑색 괴사가 없어도 배제되지 않음)</mark> `급성 침습성 진균성 비부비동염`
+* <mark style="background-color:red;">당뇨병·면역저하 환자에서 새로 발생하거나 빠르게 악화하는 안면 통증·부종·감각저하 또는 비강 점막 창백·감각저하</mark> `급성 침습성 진균성 비부비동염`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
@@ -80,7 +80,7 @@
 {% hint style="info" %}
 <mark style="background-color:red;">**용어 정리**</mark>
 
-* <mark style="background-color:red;">과거 명칭은 혈관운동성 비염(Vasomotor Rhinitis)이나, 혈관 기전만으로 설명되지 않아 현재는 특발성 비염 또는 비-알레르기성 rhinopathy라는 용어를 선호함</mark>
+* <mark style="background-color:red;">과거 명칭은 혈관운동성비염(Vasomotor Rhinitis)이었지만, 혈관 기전만으로 설명되지 않아 현재는 특발성 비염 또는 비-알레르기성 rhinopathy라는 용어를 선호함</mark>
 * <mark style="background-color:red;">질병코드는 여전히 'J30.0 혈관운동성 비염'을 사용</mark>
 * <mark style="background-color:red;">비감염성 NAR(NINAR)은 특발성 비염, NARES 등 여러 표현형을 포괄하는 상위 개념임</mark>
 {% endhint %}
@@ -91,13 +91,13 @@
 * 유발 인자 : 온도 변화(덥거나 찬 공기), 운동, 자극(냄새·연기·먼지), 습도, 음주, 뜨겁거나 매운 음식
   * 특정 항원 또는 감염과 무관
 * 치료 : <mark style="background-color:red;">비내 스테로이드(INCS)로 시작</mark>
-  * <mark style="background-color:red;">지침은 비내 항히스타민제(INAH) 단독도 1차 치료로 제시하나, INAH 단독제는 유통되지 않음</mark>
+  * <mark style="background-color:red;">지침은 비내 항히스타민제(INAH) 단독도 1차 치료로 제시되지만, INAH 단독제는 유통되지 않음</mark>
   * INCS의 효과는 표현형에 따라 다를 수 있음. 온도·날씨 변화에 민감한 환자에서는 fluticasone furoate가 위약보다 우월하지 않았음 <mark style="color:$info;">\[Allergy Asthma Proc 2009]</mark>
   * 중등증\~중증이면서 <mark style="background-color:red;">INCS를 적절히 사용해도 반응이</mark> 불충분하면 INCS+INAH <mark style="background-color:red;">고정 복합제</mark> 고려 <mark style="color:$info;background-color:red;">\[Rhinitis 2020]</mark>
   * 콧물이 주증상이면 비내 ipratropium 단독 또는 INCS와 병용 고려
 
 {% hint style="info" %}
-TRPV1(열·화학적 통증 자극 감지)과 TRPA1(다양한 화학적 자극 감지)은 코 점막의 감각신경 말단에 분포하는 수용체. 일부 특발성 비염에서는 이들 감각신경 경로의 과반응이 증상 유발에 관여하지만, 모든 비-알레르기비염에 공통된 단일 기전은 아님
+**TRPV1**(열·화학적 통증 자극 감지)과 **TRPA1**(다양한 화학적 자극 감지)은 코 점막의 감각신경 말단에 분포하는 수용체. 일부 특발성 비염에서는 이들 감각신경 경로의 과반응이 증상 유발에 관여하지만, 모든 비-알레르기비염에 공통된 단일 기전은 아님
 {% endhint %}
 
 ### <mark style="color:orange;">NARES (Nonallergic Rhinitis with Eosinophilia Syndrome)</mark>
