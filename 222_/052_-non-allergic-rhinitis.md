@@ -1,4 +1,4 @@
-# 비-알레르기비염 Non-Allergic Rhinitis, NAR
+# 비-알레르기비염 Non-Allergic Rhinitis,NAR
 
 ## <mark style="color:green;">일반 사항</mark>
 
@@ -70,11 +70,12 @@
 
 ### <mark style="color:orange;">특발성 비염 / 비-알레르기성 rhinopathy (Idiopathic Rhinitis / Nonallergic Rhinopathy)</mark>
 
-* <mark style="background-color:red;">정의 : 감염·약물·호르몬·직업 등 특정 원인이 확인되지 않는 만성 비-알레르기비염; 다른 원인을 배제하여 진단</mark>
-* 유발 인자 : 온도 변화(덥거나 찬 공기), 운동, 자극(냄새·연기·먼지), 습도, 음주, 뜨겁거나 매운 음식
+* <mark style="background-color:red;">정의 : 감염·약물·호르몬·직업 등 특정 원인이 확인되지 않는 만성 비-알레르기비염</mark>
 * 기전 : 비특이적 자극 → <mark style="background-color:red;">삼차신경 감각신경</mark> 과민(TRPV1·TRPA1 활성화) 및 부교감신경 과항진 → 점액 분비·점막 부종·재채기 증가
+* 유발 인자 : 온도 변화(덥거나 찬 공기), 운동, 자극(냄새·연기·먼지), 습도, 음주, 뜨겁거나 매운 음식
 * 증상 : 코막힘, 콧물; 간혹 재채기; 알레르기성 눈·코 가려움은 드묾
   * 온도·습도 변화에 따른 계절성 악화 가능
+* <mark style="background-color:red;">다른 원인을 배제하여 진단</mark>
 * 치료 : <mark style="background-color:red;">비내 스테로이드(INCS)로 시작</mark>
   * <mark style="background-color:red;">지침은 비내 항히스타민제(INAH) 단독도 1차 치료로 제시하지만, INAH 단독제는 유통되지 않음</mark>
   * INCS의 효과는 표현형에 따라 다를 수 있음. 온도·날씨 변화에 민감한 환자에서는 fluticasone furoate가 위약보다 우월하지 않았음 <mark style="color:$info;">\[Allergy Asthma Proc 2009]</mark>
@@ -108,7 +109,8 @@
 
 ### <mark style="color:orange;">약물 유발성 비염 (Drug-induced Rhinitis)</mark> <a href="#drug-induced-rhinitis" id="drug-induced-rhinitis"></a>
 
-* <mark style="background-color:red;">정의 : 전신 또는 점안 약물의 작용으로 발생하는 비염; 비내 울혈 제거제에 의한 약물 반동성 비염은 별도로 구분</mark>
+* <mark style="background-color:red;">정의 : 전신 또는 점안 약물의 작용으로 발생하는 비염</mark>
+  * <mark style="background-color:red;">비내 울혈 제거제에 의한 약물 반동성 비염은 별도로 구분</mark>
 * 원인 약물
   * <mark style="background-color:red;">신경성 : α-차단제(tamsulosin·doxazosin 등 전립선비대증 치료제 포함), β-차단제(점안 timolol 포함), clonidine·methyldopa·reserpine, PDE5 억제제</mark>
   * <mark style="background-color:red;">국소 염증성 : aspirin/NSAID - 코 증상만 일으키거나 AERD의 일부로 급성 코 증상을 유발할 수 있음</mark>
@@ -122,15 +124,17 @@
 * <mark style="background-color:red;">정의 : 작업환경의 노출로 발생하거나 악화하는 비염</mark>
   * <mark style="background-color:red;">직업성 비염 : 작업환경 노출로 새로 발생</mark>
   * <mark style="background-color:red;">작업 악화성 비염(work-exacerbated rhinitis) : 기존 알레르기비염·비-알레르기비염이 작업환경에서 악화</mark>
-* 원인 물질 예시
+* 원인 물질 예
   * <mark style="background-color:red;">고분자 물질(주로 IgE 매개) : 식품 가공업의 음식물 단백질</mark>
   * <mark style="background-color:red;">저분자·자극 물질(IgE 없이도 유발 가능) : 제화업의 접착제, 화학 공장의 암모니아, 마트의 세정제·향수·찬 공기</mark>
 * 증상 : 코막힘, 콧물; <mark style="background-color:red;">알레르기성 및 비-알레르기성</mark> 특성이 혼재
 * <mark style="background-color:red;">진단·감별</mark>
-  * 근무 중 악화되고 휴일·휴가에 호전되는지 확인; 노출 후 지연 반응이 있어 퇴근 직후 반드시 호전되는 것은 아님
+  * 근무 중 악화되고 휴일·휴가에 호전되는지 확인
+    * 노출 후 지연 반응이 있어 퇴근 직후 반드시 호전되는 것은 아님
   * 기침·천명·호흡곤란 등 하기도 증상이 있으면 폐활량검사 등 직업성 천식 평가 및 의뢰 고려
 * 치료 : 직업환경 평가와 원인 노출 제거·감소가 핵심
-  * 증상에 따라 INCS 사용; 단독요법에 <mark style="background-color:red;">반응이 불충분한</mark> 중등증\~중증에서는 INCS+INAH 복합제 고려
+  * 증상에 따라 INCS 사용
+    * 단독요법에 <mark style="background-color:red;">반응이 불충분한</mark> 중등증\~중증에서는 INCS+INAH 복합제 고려
   * 알레르기성 직업성 비염은 해당 항원에 맞추어 치료
 
 ### <mark style="color:orange;">호르몬성 비염 (Hormonal Rhinitis)</mark>
@@ -142,8 +146,9 @@
 
 #### <mark style="color:$primary;">임신성 비염</mark>
 
-* <mark style="background-color:red;">정의 :</mark> <mark style="background-color:red;">임신 중 새로 발생하는 코막힘 중심의 비염; 임신부의 약 20%에서 발생하며 어느 시기에나 나타날 수 있음</mark>
+* <mark style="background-color:red;">정의 :</mark> <mark style="background-color:red;">임신 중 새로 발생하는 코막힘 중심의 비염</mark>
   * <mark style="background-color:red;">감염·알레르기 등 다른 원인 없이 6주 이상 지속되고 출산 후 2주 이내 소실</mark>
+  * <mark style="background-color:red;">임신부의 약 20%에서 발생하며 어느 시기에나 나타날 수 있음</mark>
 * <mark style="background-color:red;">치료 :</mark> <mark style="background-color:red;">비약물요법</mark>(취침 시 머리 높임·식염수 비강 세척·비강 확장 스트립)을 우선 시도
   * <mark style="background-color:red;">순수 임신성 비염에 대한 INCS의 효과는 확립되지 않음.</mark> fluticasone propionate를 8주 사용한 무작위시험에서 위약보다 유의한 개선이 확인되지 않아, 비약물요법 불응 시 일률적으로 추가하지 않음 <mark style="color:$info;">\[Clin Otolaryngol 2001]</mark>
   * 다른 방법으로 조절되지 않는 극심한 코막힘에서는 산과적 검토와 제품별 허가사항 확인 후 비내 oxymetazoline의 최소 용량·최단기간 사용을 예외적으로 고려
@@ -167,13 +172,16 @@
 * <mark style="background-color:red;">정의 :</mark> 고령에서 알레르기 감작 없이 발생하는 비-알레르기비염
 * 기전 : 노화에 따른 자율신경 불균형(부교감신경 우위)으로 점액 분비가 늘어나는 것으로 추정
   * 콜라겐·탄성 섬유 감소로 비첨(nasal tip)이 처지고 비전정 협착
-* 증상 : 맑은 콧물이 주증상(특히 식사 중 미각 비염 양상); 코막힘은 상대적으로 경미; 일부에서는 점막 건조가 함께 나타날 수 있음
+* 증상 : 맑은 콧물이 주증상(특히 식사 중 미각 비염 양상)
+  * 일부에서는 점막 건조가 함께 나타날 수 있음
+  * 코막힘은 상대적으로 경미
   * 식사 또는 신체 활동 시 악화
 * <mark style="background-color:red;">감별</mark>
   * <mark style="background-color:red;">위축성 비염 : 뚜렷한 점막 위축·딱지·악취가 특징</mark>
   * <mark style="background-color:red;">약물 유발성 비염 : 복용 중인 약물(전립선비대증 α-차단제 등)을 함께 확인</mark>
 * 치료 : <mark style="background-color:red;">식염수 비강 세척</mark>, 유발 상황 조절을 우선
-  * 비내 항콜린제(ipratropium) : 수양성 전방 비루가 주증상이면 우선 고려. 코막힘·재채기 조절 효과는 없으며, 후비루가 주증상인 경우 효과는 확립되지 않음 <mark style="color:$info;background-color:red;">\[Rhinitis 2020]</mark>
+  * 비내 항콜린제(ipratropium) : 수양성 전방 비루가 주증상이면 우선 고려
+    * 코막힘·재채기 조절 효과는 없으며, 후비루가 주증상인 경우 효과는 확립되지 않음 <mark style="color:$info;background-color:red;">\[Rhinitis 2020]</mark>
     * 전립선비대증·폐쇄각 녹내장<mark style="background-color:red;">·감염성 비염에는</mark> 투여 금기. 분무액이 눈에 들어가지 않도록 교육
 
 {% hint style="info" %}
@@ -219,16 +227,19 @@
 * <mark style="background-color:red;">정의 : 바이러스·세균 등의 감염으로 발생하는 비강 점막의 염증</mark>
   * NAR에 포함시키기도 하지만, EAACI·ARIA는 감염성 비염을 NAR과 별도 범주로 분류
 * 원인 : 바이러스(대부분), 세균
-* <mark style="background-color:red;">증상 :</mark> 급성 인후통·코막힘·콧물·재채기·기침이 다양한 순서로 나타나며, 발열·근육통 등 전신 증상 동반 가능
+* <mark style="background-color:red;">증상 :</mark> 급성 인후통·코막힘·콧물·재채기·기침이 다양한 순서로 나타남
+  * 발열·근육통 등 전신 증상 동반 가능
 * 치료 ☞ [<mark style="background-color:red;">비부비동염</mark>](053_-rhinosinusitis-sinusitis.md), [감기](../223_/060_-common-cold.md)
 
 #### <mark style="color:$primary;background-color:red;">구조적 비폐색</mark>
 
 * <mark style="background-color:red;">정의 : 비강의 해부학적 이상으로 공기 흐름이 막히는 상태; 비염과 동반될 수 있음</mark>
 * 원인 : 비중격 만곡, 비갑개 비후, 비용종, 아데노이드 비대
-* 특징 : 양측 또는 편측으로 나타날 수 있으나, 한쪽에 고정된 지속성 비폐색은 구조적 병변·종양을 우선 평가
+* 특징 : 양측 또는 편측으로 나타날 수 있음
+  * 한쪽에 고정된 지속성 비폐색은 구조적 병변·종양을 우선 평가
 * 치료 : 원인별 접근
-  * 비중격 만곡 → 증상·정도에 따라 의뢰. 만곡 자체는 약물로 교정되지 않으며, 동반 비염·점막 부종은 별도로 치료
+  * 비중격 만곡 → 증상·정도에 따라 의뢰
+    * 만곡 자체는 약물로 교정되지 않으며, 동반 비염·점막 부종은 별도로 치료
   * 비갑개 비후 → 비내 스테로이드 4\~6주 시도 후 반응 없으면 의뢰
   * <mark style="background-color:red;">비용종</mark>
     * <mark style="background-color:red;">양측성 → 비내 스테로이드 ± 단기 경구 스테로이드 후 반응 불충분 시 의뢰</mark>
@@ -320,7 +331,7 @@ flowchart TD
     class Urgent,Exam,OtherTx,Allergy,AR,ARTx,Recheck,Pheno,LAR,Tx,FU,Ref action
 ```
 
-<p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 :</mark> <mark style="color:$info;background-color:red;">Rhinitis 2020</mark><mark style="color:$info;">; Allergy 2017)</mark></em></p>
+<p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 :</mark></em> <em><mark style="color:$info;background-color:red;">Rhinitis 2020</mark><mark style="color:$info;">; Allergy 2017)</mark></em></p>
 
 ***
 
