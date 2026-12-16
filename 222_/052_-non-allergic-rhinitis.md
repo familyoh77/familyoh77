@@ -1,4 +1,4 @@
-# 비-알레르기비염 Non-Allergic Rhinitis, NAR
+# 비-알레르기비염 Non-Allergic Rhinitis,NAR
 
 ## <mark style="color:green;">일반 사항</mark>
 
@@ -9,16 +9,16 @@
 * <mark style="background-color:red;">알레르기비염과 감염·구조적 질환을 먼저 감별</mark>
   * <mark style="background-color:red;">전신 알레르기검사 음성 : 국소 알레르기비염(LAR)도 감별</mark>
   * <mark style="background-color:red;">검사 양성이지만 해당 항원과 증상의 임상적 연관성이 없음 : 비-알레르기성 원인도 감별</mark>
-* 유병률 : 비염의 약 20\~30%로 추정되나 연구 정의와 대상에 따라 차이가 <mark style="background-color:red;">큼</mark>
+* 비율 : 만성 비염 환자의 약 20\~30%가 순수 비-알레르기비염으로 추정되나, 연구 정의와 대상에 따라 차이가 큼
 * 기전은 표현형에 따라 다름
 
-[<mark style="color:cyan;">**알레르기비염(AR)과의 임상적 감별**</mark>](051_-allergic-rhinitis.md#ar-vs-nar)
+**알레르기비염(AR)과의 임상적 감별**
 
 * 눈·코·인두 가려움 또는 발작성 재채기가 현저하지 않음
 * 코막힘·후비루가 주증상일 수 있음
 * 특정 계절성 항원과의 일관된 연관은 적으나, 계절에 따른 온도·습도 변화로 악화될 수 있음
 
-<mark style="color:cyan;">**혼합형 비염(Mixed Rhinitis) 감별**</mark>
+**혼합형 비염(Mixed Rhinitis) 감별**
 
 * 알레르기와 비-알레르기 요인이 함께 증상을 유발하는 혼합형이 흔함
   * 만성 비염의 약 1/3을 차지하고, 알레르기비염 환자 중에서는 더 높은 비율로 보고됨
@@ -26,16 +26,13 @@
   * <mark style="background-color:red;">해당 항원 노출과 증상의 임상적 연관성</mark>
   * <mark style="background-color:red;">찬 공기·자극 냄새 등 비특이적 유발 인자에 대한 반응</mark>
 
-<mark style="color:cyan;">**국소 알레르기비염(LAR, Local Allergic Rhinitis) 감별**</mark>
+**국소 알레르기비염(LAR, Local Allergic Rhinitis) 감별**
 
-* 코 점막 내에서 국소적으로 알레르기 반응이 일어나지만, 전신 알레르기검사(피부단자검사·혈청 특이 IgE)는 음성인 상태
-* 피부단자검사와 혈청 특이 IgE 검사가 음성이더라도 특정 항원(집먼지진드기·꽃가루 등) 노출 시 전형적인 알레르기 증상이 반복되면 <mark style="background-color:red;">LAR을</mark> 의심
-  * 혈청 특이 IgE 검사 중 다중 항원 동시검사(MAST 등)는 검사법·항원에 따라 단일 항원 정량검사(ImmunoCAP 등)보다 민감도가 <mark style="background-color:red;">낮을 수 있음. 음성이더라도</mark> 임상적으로 의심되면 피부단자검사 또는 단일 항원 특이 IgE 검사로 재확인
-  * 혈청 총 IgE는 감작 여부를 판단하는 검사가 아님
-* 비강 분비물 특이 IgE는 민감도와 표준화가 제한되어 단독으로 확진·배제하는 검사가 아님
-* 확진의 표준은 <mark style="background-color:red;">비강 알레르겐 유발검사</mark>(NAPT, Nasal Allergen Provocation Test)
+* 전신 알레르기검사(피부단자검사·혈청 특이 IgE)가 음성이더라도 특정 알레르겐 노출 시 전형적인 알레르기 증상이 반복되면 LAR을 의심
+  * 다중 항원 동시검사(MAST 등)만 음성이면 피부단자검사 또는 단일 항원 특이 IgE 검사로 재확인
+* 의심되면 AR에 준해 치료하고, 확진(비강 알레르겐 유발검사)이나 면역요법이 필요하면 의뢰 (☞ 국소 알레르기비염)
 
-<mark style="color:cyan;">**생리적 비폐색 감별**</mark>
+**생리적 비폐색 감별**
 
 * 비주기(nasal cycle) : 양쪽 비강 점막(주로 하비갑개)의 울혈과 비울혈이 수 시간 간격으로 교대로 나타나는 정상 생리 현상
 * 생리적으로 자세에 따라 좌우의 비폐색이 바뀔 수 있으며, 누우면 비폐색이 증가하고 옆으로 누우면 아래쪽 비강의 저항이 증가할 수 있음
@@ -45,29 +42,29 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 급성 안면·안와 부종 또는 통증과 시력저하·복시·안구운동장애  `안와 합병증`
-* 심한 두통, 고열, 경부 강직 또는 의식 변화  `두개내 합병증`
-* 최근 두부 외상·비부비동 수술 후 새로 발생한 편측성 맑은 콧물, 또는 신경학적 이상·수막염 증상을 동반한 맑은 콧물  `CSF 비루`
-* 비강 내 버튼전지 의심, 또는 비중격 양쪽에서 자석끼리·자석과 금속이 서로 붙어 있는 경우  `버튼전지·자석 비강 이물`
-* 혈관염 의심 소견과 함께 호흡곤란·저산소증을 동반한 객혈, 급성 신기능 저하·핍뇨, 급속히 진행하는 근력저하  `GPA·EGPA의 장기 위협 침범`
-* <mark style="background-color:red;">급속히 진행하는 비강 조직 괴사·파괴</mark>  `급성 침습성 진균성 비부비동염`
-* <mark style="background-color:red;">당뇨병·면역저하 환자에서 새로 발생하거나 빠르게 악화하는 안면 통증·부종·감각저하 또는 비강 점막 창백·감각저하(흑색 괴사가 없어도 배제되지 않음)</mark>  `급성 침습성 진균성 비부비동염`
+* 급성 안면·안와 부종 또는 통증과 시력저하·복시·안구운동장애 `안와 합병증`
+* 심한 두통, 고열, 경부 강직 또는 의식 변화 `두개내 합병증`
+* 최근 두부 외상·비부비동 수술 후 새로 발생한 편측성 맑은 콧물, 또는 신경학적 이상·수막염 증상을 동반한 맑은 콧물 `CSF 비루`
+* 비강 내 버튼전지 의심, 또는 비중격 양쪽에서 자석끼리·자석과 금속이 서로 붙어 있는 경우 `버튼전지·자석 비강 이물`
+* 혈관염 의심 소견과 함께 호흡곤란·저산소증을 동반한 객혈, 급성 신기능 저하·핍뇨, 급속히 진행하는 근력저하 `GPA·EGPA의 장기 위협 침범`
+* <mark style="background-color:red;">급속히 진행하는 비강 조직 괴사·파괴</mark> `급성 침습성 진균성 비부비동염`
+* <mark style="background-color:red;">당뇨병·면역저하 환자에서 새로 발생하거나 빠르게 악화하는 안면 통증·부종·감각저하 또는 비강 점막 창백·감각저하(흑색 괴사가 없어도 배제되지 않음)</mark> `급성 침습성 진균성 비부비동염`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* <mark style="background-color:red;">**(당일)**</mark> 고개를 숙일 때 증가하는 지속성 편측 맑은 콧물  `자발성 CSF 비루`
-* 지속되는 편측 코막힘·혈성 분비물 또는 반복 비출혈  `비강 이물` `비부비동 종양`
-* 편측 증상과 함께 뺨 감각저하·안면 종창·치아 동요·눈물흘림  `비부비동 악성 종양`
-* 비강 딱지·혈성 분비물과 안장코 변형·비중격 천공, 또는 객혈·혈뇨 등 전신 증상  `GPA`
-* 천식·말초 호산구 증가와 함께 말초신경병증·자반 등 전신 증상  `EGPA`
-* 심한 통증 또는 출혈을 동반한 딱지·악취, 비강 궤양(급속한 조직 파괴 소견 없음)  `비부비동 종양` `NK/T세포 림프종` `혈관염` `만성 감염`
-* 소아의 편측 악취성 농성 분비물  `비강 이물`
+* <mark style="background-color:red;">**(당일)**</mark> 고개를 숙일 때 증가하는 지속성 편측 맑은 콧물 `자발성 CSF 비루`
+* 지속되는 편측 코막힘·혈성 분비물 또는 반복 비출혈 `비강 이물` `비부비동 종양`
+* 편측 증상과 함께 뺨 감각저하·안면 종창·치아 동요·눈물흘림 `비부비동 악성 종양`
+* 비강 딱지·혈성 분비물과 안장코 변형·비중격 천공, 또는 객혈·혈뇨 등 전신 증상 `GPA`
+* 천식·말초 호산구 증가와 함께 말초신경병증·자반 등 전신 증상 `EGPA`
+* 심한 통증 또는 출혈을 동반한 딱지·악취, 비강 궤양(급속한 조직 파괴 소견 없음) `비부비동 종양` `NK/T세포 림프종` `혈관염` `만성 감염`
+* 소아의 편측 악취성 농성 분비물 `비강 이물`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 적절한 치료를 4주 이상 시행해도 호전되지 않는 코막힘  `구조적 비폐색` `혼합형 비염`
-* 천식·비용종 또는 aspirin/NSAID 과민 동반  `AERD` `NARES`
-* 안정적으로 지속되는 비강 딱지·악취·후각 저하  `위축성 비염`
+* 적절한 치료를 4주 이상 시행해도 호전되지 않는 코막힘 `구조적 비폐색` `혼합형 비염`
+* 천식·비용종 또는 aspirin/NSAID 과민 동반 `AERD` `NARES`
+* 안정적으로 지속되는 비강 딱지·악취·후각 저하 `위축성 비염`
 
 ## <mark style="color:green;">종류 및 특성</mark>
 
@@ -269,7 +266,7 @@ TRPV1(열·화학적 통증 자극 감지)과 TRPA1(다양한 화학적 자극 �
 
 ### <mark style="color:orange;">AR vs 비-알레르기비염(NAR) 감별</mark>
 
-<table data-search="false"><thead><tr><th width="147">임상 특징</th><th>AR</th><th>NAR</th></tr></thead><tbody><tr><td><strong>발병 연령</strong></td><td>소아·청년기(대개 20세 이전)</td><td>성인기(대개 20세 이후)</td></tr><tr><td><strong>주요 악화 요인</strong></td><td>임상적으로 관련된 알레르겐 노출; 계절성 또는 통년성</td><td>온도·습도 변화, 냄새·연기·매연 등 자극 물질, 음식, 약물·호르몬 등; 지속성 또는 간헐성</td></tr><tr><td><strong>알레르기 가족력</strong></td><td>흔함</td><td>상대적으로 적음</td></tr><tr><td><strong>눈·코·인두 가려움</strong></td><td>흔하고 특징적</td><td>드묾</td></tr><tr><td><strong>발작성 재채기</strong></td><td>흔함</td><td>덜 현저하나 가능</td></tr><tr><td><strong>콧물</strong></td><td>수양성 콧물 흔함</td><td>흔함; 일부 표현형의 주증상</td></tr><tr><td><strong>코막힘·후비루</strong></td><td>가능</td><td>흔함</td></tr><tr><td><strong>코 점막 소견</strong></td><td>창백·부종이 흔하나 비특이적</td><td>정상·발적·부종 등 다양하며 단독 감별 불가</td></tr><tr><td><strong><mark style="background-color:red;">알레르기검사</mark></strong></td><td>병력과 일치하는 피부단자검사 또는 혈청 특이 IgE 양성</td><td>대개 음성; 양성이어도 증상과의 임상적 연관성이 없으면 비-알레르기성 원인 감별 지속. 음성이면서 전형적 항원 관련 증상이면 LAR 고려(비강 알레르겐 유발검사로 감별)</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="147">임상 특징</th><th>AR</th><th>NAR</th></tr></thead><tbody><tr><td><strong>발병 연령</strong></td><td>소아·청년기(대개 20세 이전)</td><td>성인기(대개 20세 이후)</td></tr><tr><td><strong>주요 악화 요인</strong></td><td>임상적으로 관련된 알레르겐 노출; 계절성 또는 통년성</td><td>온도·습도 변화, 냄새·연기·매연 등 자극 물질, 음식, 약물·호르몬 등; 지속성 또는 간헐성</td></tr><tr><td><strong>알레르기 가족력</strong></td><td>흔함</td><td>상대적으로 적음</td></tr><tr><td><strong>눈·코·인두 가려움</strong></td><td>흔하고 특징적</td><td>드묾</td></tr><tr><td><strong>발작성 재채기</strong></td><td>흔함</td><td>덜 현저하나 가능</td></tr><tr><td><strong>콧물</strong></td><td>수양성 콧물 흔함</td><td>흔함; 일부 표현형의 주증상</td></tr><tr><td><strong>코막힘·후비루</strong></td><td>가능</td><td>흔함</td></tr><tr><td><strong>코 점막 소견</strong></td><td>창백·부종이 흔하나 비특이적</td><td>정상·발적·부종 등 다양하며 단독 감별 불가</td></tr><tr><td><mark style="background-color:red;"><strong>알레르기검사</strong></mark></td><td>병력과 일치하는 피부단자검사 또는 혈청 특이 IgE 양성</td><td>대개 음성; 양성이어도 증상과의 임상적 연관성이 없으면 비-알레르기성 원인 감별 지속. 음성이면서 전형적 항원 관련 증상이면 LAR 고려(비강 알레르겐 유발검사로 감별)</td></tr></tbody></table>
 
 ***
 
@@ -306,7 +303,7 @@ flowchart TD
     class Urgent,Exam,OtherTx,Allergy,AR,ARTx,Recheck,Pheno,LAR,Tx,FU,Ref action
 ```
 
-<p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : </mark><mark style="color:$info;background-color:red;">Rhinitis 2020</mark><mark style="color:$info;">; Allergy 2017)</mark></em></p>
+<p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 :</mark> <mark style="color:$info;background-color:red;">Rhinitis 2020</mark><mark style="color:$info;">; Allergy 2017)</mark></em></p>
 
 ***
 
@@ -326,13 +323,13 @@ flowchart TD
 * 적절한 유지 치료에도 호전이 없으면 진단·분무법·순응도를 재평가하고 구조적 병변 확인
 
 {% hint style="info" %}
-**비내 항히스타민/스테로이드 <mark style="background-color:red;">복합제(INCS+INAH)</mark>**
+**비내 항히스타민/스테로이드&#x20;**<mark style="background-color:red;">**복합제(INCS+INAH)**</mark>
 
 * <mark style="background-color:red;">중등증\~중증 비-알레르기비염에서 단독요법에 반응이 불충분하면 고려할 수 있으나, 권고는 조건부이고 근거 수준이 낮음</mark> <mark style="color:$info;background-color:red;">\[Rhinitis 2020]</mark>
 * [<mark style="color:blue;background-color:red;">딜라스틴나잘</mark>](https://www.health.kr/drug/2015022700005)의 허가 적응증은 중등증\~중증의 통년성 또는 계절성 <mark style="background-color:red;">알레르기비염이며</mark>, 순수 비-알레르기비염 사용은 허가 외 사용
 * 혼합형 비염은 검사상 감작만이 아니라 해당 알레르겐 노출과 증상의 임상적 연관성을 확인하여 진단
 
-**<mark style="background-color:red;">Fluticasone</mark> 함유 분무제의 상호작용**
+<mark style="background-color:red;">**Fluticasone**</mark>**&#x20;함유 분무제의 상호작용**
 
 * [<mark style="color:blue;background-color:red;">아바미스나잘</mark>](https://www.health.kr/drug/A11AKP08G2622)·<mark style="color:blue;background-color:red;">딜라스틴나잘</mark>은 ritonavir(팍스로비드 포함)·cobicistat 등 강력한 CYP3A4 억제제와 병용하면 전신 스테로이드 노출이 증가하므로 가급적 병용을 피함
 
@@ -344,7 +341,7 @@ flowchart TD
 
 ### <mark style="color:orange;">유형별 치료제 선택 요약</mark>
 
-<table data-search="false"><thead><tr><th width="140">유형</th><th width="190">우선 치료</th><th>반응 불충분 시</th><th>비고</th></tr></thead><tbody><tr><td><strong>특발성</strong></td><td>INCS</td><td>INCS+INAH</td><td><mark style="background-color:red;">INAH 단독제는 미유통</mark>; 콧물 위주면 ipratropium 단독 또는 병용; 식염수 세척 병용 가능</td></tr><tr><td><strong>NARES</strong></td><td>INCS</td><td>INCS+INAH 복합제, 재평가·의뢰</td><td>LTRA는 권고하지 않음</td></tr><tr><td><strong><mark style="background-color:red;">미각</mark></strong></td><td>비내 ipratropium</td><td>유발 음식 조절</td><td>수양성 비루에만 효과</td></tr><tr><td><strong>노인성</strong></td><td>식염수 세척·유발 상황 조절; 수양성 비루가 불편하면 비내 ipratropium</td><td>유발 약물·동반 비염·구조적 원인 재평가</td><td><mark style="background-color:red;">ipratropium 금기(전립선비대증·폐쇄각 녹내장·감염성 비염) 확인</mark></td></tr><tr><td><strong>위축성</strong></td><td>식염수 세척·가습</td><td>보습, 딱지 제거</td><td>감염 시 배양·항생제 및 이비인후과 의뢰</td></tr><tr><td><strong>직업성</strong></td><td>노출 제거·감소</td><td>INCS; 반응 불충분한 중등증~중증이면 INCS+INAH 복합제 고려</td><td>직업환경 평가</td></tr><tr><td><strong>임신성</strong></td><td>취침 시 머리 높임·식염수 세척·비강 확장 스트립</td><td>진단 재평가·산과/이비인후과 협의</td><td>순수 임신성 비염에서 INCS 효과는 확립되지 않음; 동반 비염의 적응은 별도 평가</td></tr><tr><td><strong>약물 유발성</strong></td><td>처방의와 상의하여 원인 약물 조정</td><td>원인별 대증 치료</td><td>임의 중단 금지</td></tr><tr><td><strong>약물 반동성</strong></td><td>비내 울혈 제거제 중단+INCS</td><td>감량 중단법 개별 고려</td><td>경구 스테로이드 근거 제한적</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="140">유형</th><th width="190">우선 치료</th><th>반응 불충분 시</th><th>비고</th></tr></thead><tbody><tr><td><strong>특발성</strong></td><td>INCS</td><td>INCS+INAH</td><td><mark style="background-color:red;">INAH 단독제는 미유통</mark>; 콧물 위주면 ipratropium 단독 또는 병용; 식염수 세척 병용 가능</td></tr><tr><td><strong>NARES</strong></td><td>INCS</td><td>INCS+INAH 복합제, 재평가·의뢰</td><td>LTRA는 권고하지 않음</td></tr><tr><td><mark style="background-color:red;"><strong>미각</strong></mark></td><td>비내 ipratropium</td><td>유발 음식 조절</td><td>수양성 비루에만 효과</td></tr><tr><td><strong>노인성</strong></td><td>식염수 세척·유발 상황 조절; 수양성 비루가 불편하면 비내 ipratropium</td><td>유발 약물·동반 비염·구조적 원인 재평가</td><td><mark style="background-color:red;">ipratropium 금기(전립선비대증·폐쇄각 녹내장·감염성 비염) 확인</mark></td></tr><tr><td><strong>위축성</strong></td><td>식염수 세척·가습</td><td>보습, 딱지 제거</td><td>감염 시 배양·항생제 및 이비인후과 의뢰</td></tr><tr><td><strong>직업성</strong></td><td>노출 제거·감소</td><td>INCS; 반응 불충분한 중등증~중증이면 INCS+INAH 복합제 고려</td><td>직업환경 평가</td></tr><tr><td><strong>임신성</strong></td><td>취침 시 머리 높임·식염수 세척·비강 확장 스트립</td><td>진단 재평가·산과/이비인후과 협의</td><td>순수 임신성 비염에서 INCS 효과는 확립되지 않음; 동반 비염의 적응은 별도 평가</td></tr><tr><td><strong>약물 유발성</strong></td><td>처방의와 상의하여 원인 약물 조정</td><td>원인별 대증 치료</td><td>임의 중단 금지</td></tr><tr><td><strong>약물 반동성</strong></td><td>비내 울혈 제거제 중단+INCS</td><td>감량 중단법 개별 고려</td><td>경구 스테로이드 근거 제한적</td></tr></tbody></table>
 
 ### <mark style="color:orange;">약물치료 불응성 만성 비염</mark>
 
@@ -370,6 +367,7 @@ flowchart TD
 > [아바미스나잘] 27.5 ㎍/puff   각 비강 2 puffs   qd   (매일 일정한 시간)
 > → 증상 조절 후 각 비강 1 puff qd로 감량
 > ```
+>
 > 약제 정보: [<mark style="color:blue;background-color:red;">아바미스나잘 27.5 ㎍/분무</mark>](https://www.health.kr/drug/A11AKP08G2622)
 >
 > _✽ 성인·12세 이상 용량. <mark style="color:blue;background-color:red;">아바미스나잘</mark>의 허가 적응증은 알레르기비염으로, 순수 비-알레르기비염 사용은 허가 외 사용. 효과는 수일 내 시작될 수 있으나 충분한 반응은 규칙적으로 2\~4주 사용한 뒤 <mark style="background-color:red;">판단하며, 효과가 없으면 중단하고</mark> 진단과 치료를 재평가. 분무구를 눈 바깥쪽(비강 외측벽)으로 향하게 하여 비중격 직접 접촉 회피_
@@ -380,6 +378,7 @@ flowchart TD
 > [아바미스나잘] 27.5 ㎍/puff   각 비강 2 puffs   qd
 > [씨잘] 5 ㎎/T   1T   qd   저녁
 > ```
+>
 > 약제 정보: [<mark style="color:blue;background-color:red;">아바미스나잘 27.5 ㎍/분무</mark>](https://www.health.kr/drug/A11AKP08G2622) · [<mark style="color:blue;">씨잘 5 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO3892)
 >
 > _✽ 병력과 알레르기검사에서 임상적으로 관련된 알레르기 성분이 확인된 혼합형 비염에 한정. INCS에 경구 2세대 항히스타민제를 더하는 병용은 추가 이득이 적어 <mark style="background-color:red;">초기에 일상적으로는</mark> 권고되지 않으며 <mark style="color:$info;background-color:red;">\[Rhinitis 2020]</mark>, 눈 가려움 등 알레르기 증상이 뚜렷할 때 선택적으로 사용. 코 증상이 INCS 단독으로 조절되지 않으면 처방례 5(INCS+INAH)를 우선 고려. 1세대 항히스타민제는 진정·인지기능 저하·낙상·항콜린 부작용 때문에 routine으로 사용하지 않음. <mark style="color:blue;">씨잘</mark>은 신장애에서 eGFR에 따라 투여 간격을 늘리고(30\~＜60 ㎖/min: 격일, 15\~＜30 ㎖/min: 3일마다), eGFR ＜15 ㎖/min 또는 혈액투석에서는 사용하지 않음. 졸음이 나타날 수 있으므로 운전에 주의하고 음주를 피함_
@@ -389,6 +388,7 @@ flowchart TD
 > ```
 > [리노벤트] 42 ㎍/puff   각 비강 1 puff   증상이 예상되는 식사 15~30분 전 (하루 최대 3회)
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">리노벤트 42 ㎍/분무</mark>](https://www.health.kr/drug/A11A3780A0297)
 >
 > _✽ 허가 용법은 성인 및 12세 이상에서 각 비공 1회씩 1일 2\~3회이며, 식사 전 필요시 사용은 미각 비염의 증상 유발 상황에 맞춘 사용법임. 콧물에는 효과적이나 코막힘·재채기에는 효과가 없음. 비강 건조감·비출혈 가능. 폐쇄각 녹내장·전립선비대증·감염성 비염에는 투여 금기이며 눈에 분무되지 않도록 교육_
@@ -399,16 +399,18 @@ flowchart TD
 > [아바미스나잘] 27.5 ㎍/puff   각 비강 2 puffs   qd
 > (기존 울혈 제거 분무제는 중단; 즉시 중단이 어려우면 개별 감량)
 > ```
+>
 > 약제 정보: [<mark style="color:blue;background-color:red;">아바미스나잘 27.5 ㎍/분무</mark>](https://www.health.kr/drug/A11AKP08G2622)
 >
 > _✽ 중단 초기 수일\~수 주 동안 코막힘이 악화될 수 있음을 안내. 양쪽 동시 중단을 견디기 어려우면 사용 빈도 감량 또는 한쪽 비강씩 중단하는 방법을 개별적으로 고려할 수 있으나, 감량 방법과 경구 스테로이드 사용의 근거는 제한적. <mark style="color:blue;background-color:red;">아바미스나잘</mark>의 순수 비-알레르기비염·약물 반동성 비염 사용은 허가 외 사용_
 
-> **처방례 5. <mark style="background-color:red;">단독요법에 반응이 불충분한</mark> 중등증\~중증 비염 - 비내 항히스타민/스테로이드 복합제**
+> **처방례 5.&#x20;**<mark style="background-color:red;">**단독요법에 반응이 불충분한**</mark>**&#x20;중등증\~중증 비염 - 비내 항히스타민/스테로이드 복합제**
 >
 > ```
 > [딜라스틴나잘] (azelastine hydrochloride 137 ㎍ / fluticasone propionate 50 ㎍/puff)
 >    각 비강 1 puff   bid   (아침·저녁)
 > ```
+>
 > 약제 정보: [<mark style="color:blue;background-color:red;">딜라스틴나잘 137 ㎍/50 ㎍/분무</mark>](https://www.health.kr/drug/2015022700005)
 >
 > _✽ 6세 이상에서 사용. 졸음·불쾌한 맛이 나타날 수 있어 운전·음주에 주의. 비-알레르기비염에서는 INCS 단독요법에 반응하지 않는 중등증\~중증 환자에게 조건부로 고려하며 근거 수준은 낮음. azelastine 성분은 빠른 효과가 기대되지만 속효성 자료는 주로 알레르기비염 연구에서 얻어짐. 순수 비-알레르기비염 사용은 허가 외 사용이며, 실제 진단과 허가·급여기준에 따라 청구_
@@ -514,8 +516,8 @@ flowchart TD
 
 #### <mark style="color:$primary;">이럴 때는 병원을 방문하십시오</mark>
 
-* <mark style="background-color:red;">눈 주위가 붓고 **시력이 떨어지거나**, **심한 두통·고열**이 동반되면 즉시 응급실을 방문하십시오.</mark>
-* <mark style="background-color:red;">아이가 코에 **버튼전지나 자석**을 넣었다면 코를 풀게 하거나 직접 빼려 하지 말고 즉시 응급실을 방문하십시오.</mark>
+* <mark style="background-color:red;">눈 주위가 붓고</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">**시력이 떨어지거나**</mark><mark style="background-color:red;">,</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">**심한 두통·고열**</mark><mark style="background-color:red;">이 동반되면 즉시 응급실을 방문하십시오.</mark>
+* <mark style="background-color:red;">아이가 코에</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">**버튼전지나 자석**</mark><mark style="background-color:red;">을 넣었다면 코를 풀게 하거나 직접 빼려 하지 말고 즉시 응급실을 방문하십시오.</mark>
 * **한쪽 코에서만 증상**이 오래 지속될 때
 * 한쪽 코에서 **맑은 물 같은 콧물**이 계속 나오고 고개를 숙이면 더 흐를 때는 <mark style="background-color:red;">당일 진료를</mark> 받으십시오. 최근 머리 외상·코 수술 후 새로 생겼거나 고열·목 경직·의식 변화가 동반되면 즉시 응급실을 이용하십시오.
 * 콧물에 **피가 섞이거나** 코피가 자주 날 때
