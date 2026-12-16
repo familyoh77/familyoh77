@@ -70,16 +70,8 @@
 
 ### <mark style="color:orange;">특발성 비염 / 비-알레르기성 rhinopathy (Idiopathic Rhinitis / Nonallergic Rhinopathy)</mark>
 
-{% hint style="info" %}
-<mark style="background-color:red;">**용어 정리**</mark>
-
-* <mark style="background-color:red;">과거 명칭은 혈관운동성 비염(Vasomotor Rhinitis)이었지만, 혈관 기전만으로 설명되지 않아 현재는 특발성 비염 또는 비-알레르기성 rhinopathy라는 용어를 선호함</mark>
-* <mark style="background-color:red;">질병코드는 여전히 'J30.0 혈관운동성 비염'을 사용</mark>
-* <mark style="background-color:red;">비감염성 NAR(NINAR)은 특발성 비염, NARES 등 여러 표현형을 포괄하는 상위 개념임</mark>
-{% endhint %}
-
+* <mark style="background-color:red;">정의 : 감염·약물·호르몬·직업 등 특정 원인이 확인되지 않는 만성 비-알레르기비염; 다른 원인을 배제하여 진단</mark>
 * 유발 인자 : 온도 변화(덥거나 찬 공기), 운동, 자극(냄새·연기·먼지), 습도, 음주, 뜨겁거나 매운 음식
-  * 특정 항원 또는 감염과 무관
 * 기전 : 비특이적 자극 → <mark style="background-color:red;">삼차신경 감각신경</mark> 과민(TRPV1·TRPA1 활성화) 및 부교감신경 과항진 → 점액 분비·점막 부종·재채기 증가
 * 증상 : 코막힘, 콧물; 간혹 재채기; 알레르기성 눈·코 가려움은 드묾
   * 온도·습도 변화에 따른 계절성 악화 가능
@@ -90,15 +82,24 @@
   * 콧물이 주증상이면 비내 ipratropium 단독 또는 INCS와 병용 고려
 
 {% hint style="info" %}
+<mark style="background-color:red;">**용어 정리**</mark>
+
+* <mark style="background-color:red;">과거 명칭은 혈관운동성 비염(Vasomotor Rhinitis)이었지만, 혈관 기전만으로 설명되지 않아 현재는 특발성 비염 또는 비-알레르기성 rhinopathy라는 용어를 선호함</mark>
+* <mark style="background-color:red;">질병코드는 여전히 'J30.0 혈관운동성 비염'을 사용</mark>
+* <mark style="background-color:red;">비감염성 NAR(NINAR)은 특발성 비염, NARES 등 여러 표현형을 포괄하는 상위 개념임</mark>
+{% endhint %}
+
+{% hint style="info" %}
 **TRPV1**(열·화학적 통증 자극 감지)과 **TRPA1**(다양한 화학적 자극 감지)은 코 점막의 감각신경 말단에 분포하는 수용체. 일부 특발성 비염에서는 이들 감각신경 경로의 과반응이 증상 유발에 관여하지만, 모든 비-알레르기비염에 공통된 단일 기전은 아님
 {% endhint %}
 
 ### <mark style="color:orange;">약물 반동성 비염 (Rhinitis Medicamentosa)</mark> <a href="#rhinitis-medicamentosa" id="rhinitis-medicamentosa"></a>
 
+* <mark style="background-color:red;">정의 : 비내 울혈 제거제를 과다 사용하여 발생하는 반동성 코막힘</mark>
 * 원인 : 비내 울혈 제거제(oxymetazoline, xylometazoline 등)의 빈번하거나 장기간 연속 <mark style="background-color:red;">사용</mark>
   * <mark style="background-color:red;">발생 시점은 개인과 제제에 따라 수일\~수 주로 다양함</mark>
 * 기전 : 수용체 반응 저하, 점막 허혈·부종 등 복합 기전이 제시되나 완전히 규명되지 않음
-* 증상 : 심한 코막힘(비내 울혈 제거제 사용 중단 시 악화되는 반동 현상)
+* 증상 : <mark style="background-color:red;">심한 코막힘; 울혈 제거제를 중단하면 악화</mark>
 * 치료 : 원인 분무제 중단과 비내 스테로이드 사용
   * 즉시 중단이 원칙이나 견디기 어려우면 사용 빈도 감량 또는 한쪽 비강씩 중단하는 방법을 개별적으로 고려할 수 <mark style="background-color:red;">있음</mark>
   * <mark style="background-color:red;">감량법과 경구 스테로이드의 근거는 제한적</mark>
@@ -107,6 +108,7 @@
 
 ### <mark style="color:orange;">약물 유발성 비염 (Drug-induced Rhinitis)</mark> <a href="#drug-induced-rhinitis" id="drug-induced-rhinitis"></a>
 
+* <mark style="background-color:red;">정의 : 전신 또는 점안 약물의 작용으로 발생하는 비염; 비내 울혈 제거제에 의한 약물 반동성 비염은 별도로 구분</mark>
 * 원인 약물
   * <mark style="background-color:red;">신경성 : α-차단제(tamsulosin·doxazosin 등 전립선비대증 치료제 포함), β-차단제(점안 timolol 포함), clonidine·methyldopa·reserpine, PDE5 억제제</mark>
   * <mark style="background-color:red;">국소 염증성 : aspirin/NSAID - 코 증상만 일으키거나 AERD의 일부로 급성 코 증상을 유발할 수 있음</mark>
@@ -117,7 +119,7 @@
 
 ### <mark style="color:orange;">직업성 비염 (Occupational Rhinitis)</mark>
 
-* <mark style="background-color:red;">구분</mark>
+* <mark style="background-color:red;">정의 : 작업환경의 노출로 발생하거나 악화하는 비염</mark>
   * <mark style="background-color:red;">직업성 비염 : 작업환경 노출로 새로 발생</mark>
   * <mark style="background-color:red;">작업 악화성 비염(work-exacerbated rhinitis) : 기존 알레르기비염·비-알레르기비염이 작업환경에서 악화</mark>
 * 원인 물질 예시
@@ -133,6 +135,7 @@
 
 ### <mark style="color:orange;">호르몬성 비염 (Hormonal Rhinitis)</mark>
 
+* <mark style="background-color:red;">정의 : 임신·월경 주기·내분비 질환 등 호르몬 변화와 관련하여 발생하는 비염</mark>
 * 관련 상태 : 임신, 월경 주기·폐경·사춘기, 갑상선기능저하증, 말단비대증 등
   * 경구 피임약과 비염의 인과관계는 불확실
 * 증상 : 코막힘, 콧물
@@ -152,9 +155,10 @@
 
 ### <mark style="color:orange;">미각 비염 (Gustatory Rhinitis)</mark>
 
+* <mark style="background-color:red;">정의 : 음식을 먹은 직후 수양성 콧물이 나는 비염</mark>
 * <mark style="background-color:red;">유발 인자 : 뜨겁거나 매운 음식</mark>
 * <mark style="background-color:red;">기전 : 음식 자극에 의한 신경 반사로 추정</mark>
-* 증상 : 식사 직후 발생하는 수양성 전방 비루가 <mark style="background-color:red;">특징; 코막힘은</mark> 전형적이지 않음
+* 증상 : <mark style="background-color:red;">수양성 전방 비루;</mark> 코막힘은 전형적이지 않음
 * 치료 : <mark style="background-color:red;">유발 음식 조절; 필요시</mark> 식사 15\~30분 전 비내 항콜린제(ipratropium) 분무
   * <mark style="background-color:red;">전립선비대증·폐쇄각 녹내장·감염성 비염에는 투여 금기</mark>
 
@@ -182,11 +186,12 @@
 
 ### <mark style="color:orange;">NARES (Nonallergic Rhinitis with Eosinophilia Syndrome)</mark>
 
+* <mark style="background-color:red;">정의 : 전신 알레르기 감작 없이 비강 호산구 증가를 보이는 만성 비염</mark>
 * 원인 : 불확실
   * 천식·비용종·aspirin/NSAID 과민과 동반되거나 이들 질환에 선행할 수 있으므로 병력 확인
 * 증상 : 재채기, 수양성 콧물, 코막힘, 코 가려움; 후각 저하가 흔함
   * 알레르기비염·특발성 비염보다 증상이 심한 경향
-* 진단 : 전신 알레르기검사(피부단자검사·혈청 특이 IgE)에서 감작이 확인되지 않는 만성 비염 환자에서 비강 세포검사상 호산구 <mark style="background-color:red;">증가</mark>
+* 진단 : <mark style="background-color:red;">전신 알레르기검사(피부단자검사·혈청 특이 IgE)에서 감작이 없고, 비강 세포검사에서 호산구 증가를 확인</mark>
   * <mark style="background-color:red;">호산구 비율</mark> : 고전적으로 ＞20%를 사용했으나 합의된 절단값은 없으며, 문헌·검체 채취법에 따라 5\~25%로 다양함 <mark style="color:$info;background-color:red;">\[Rhinitis 2020]</mark>
   * 비강 세포검사는 시행 기관이 제한적이며 모든 비염 환자에게 일상적으로 시행하는 검사는 아님
 * <mark style="background-color:red;">감별 :</mark> 비강 호산구 증가는 NARES에 특이적이지 않으므로 LAR·만성 비부비동염·비용종·AERD 등을 감별
@@ -197,6 +202,7 @@
 
 ### <mark style="color:orange;">위축성 비염 (Atrophic Rhinitis)</mark>
 
+* <mark style="background-color:red;">정의 : 비강 점막과 점막선이 위축되어 비강이 넓어지고 딱지·악취가 생기는 만성 비염</mark>
 * <mark style="background-color:red;">원인</mark>
   * 1차(원발성) : 원인 불명, 세균 증식(_K. ozaenae_) 관련; 국내에서는 드묾
   * 2차(속발성) : 과도한 비갑개 절제 등 코·부비동 수술, 방사선 치료, 외상, 육아종성 질환(GPA·사르코이드증 등); 현재 대부분을 차지
@@ -210,13 +216,15 @@
 
 #### <mark style="color:$primary;background-color:red;">감염성 비염 (Infectious Rhinitis)</mark>
 
-* NAR에 포함시키기도 하지만, EAACI·ARIA는 감염성 비염을 NAR과 별도 범주로 분류
+* <mark style="background-color:red;">정의 : 바이러스·세균 등의 감염으로 발생하는 비강 점막의 염증</mark>
+  * NAR에 포함시키기도 하지만, EAACI·ARIA는 감염성 비염을 NAR과 별도 범주로 분류
 * 원인 : 바이러스(대부분), 세균
 * <mark style="background-color:red;">증상 :</mark> 급성 인후통·코막힘·콧물·재채기·기침이 다양한 순서로 나타나며, 발열·근육통 등 전신 증상 동반 가능
 * 치료 ☞ [<mark style="background-color:red;">비부비동염</mark>](053_-rhinosinusitis-sinusitis.md), [감기](../223_/060_-common-cold.md)
 
 #### <mark style="color:$primary;background-color:red;">구조적 비폐색</mark>
 
+* <mark style="background-color:red;">정의 : 비강의 해부학적 이상으로 공기 흐름이 막히는 상태; 비염과 동반될 수 있음</mark>
 * 원인 : 비중격 만곡, 비갑개 비후, 비용종, 아데노이드 비대
 * 특징 : 양측 또는 편측으로 나타날 수 있으나, 한쪽에 고정된 지속성 비폐색은 구조적 병변·종양을 우선 평가
 * 치료 : 원인별 접근
