@@ -81,29 +81,29 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 안구 돌출, 시력 저하, 복시·안구운동 장애, 안와 주위 부종  `안와 합병증`  `급성 합병성 부비동염`
-* 의식 변화, 수막자극징후, 심한 두통과 전신 독성 소견  `두개내 합병증`
-* 당뇨병·면역저하 환자에서 발열, 급속히 진행하는 편측 안면 통증·부종·감각저하, 비강 점막 창백·괴사 또는 검은 가피(검은 가피가 없어도 해당)  `급성 침습성 진균성 비부비동염`
-* 최근 두부 외상·비강 또는 두개저 수술 후 새로 발생한 편측의 맑은 수양성 콧물, 또는 신경학적 이상·수막염 증상을 동반한 맑은 콧물  `CSF 비루`
-* 음식·약물·면역요법 투여 후 입술·혀·인후 부종, 호흡곤란, 저혈압  `아나필락시스`
-* 소아에서 비강 내 단추형 전지 또는 비중격 양쪽에 걸린 자석 의심  `단추형 전지·자석 비강 이물`
-* 안정 시 호흡곤란, 심한 천명, 저산소증 또는 빠른 호흡기 증상 악화  `급성 천식 악화`
+* 안구 돌출, 시력 저하, 복시·안구운동 장애, 안와 주위 부종 `안와 합병증` `급성 합병성 부비동염`
+* 의식 변화, 수막자극징후, 심한 두통과 전신 독성 소견 `두개내 합병증`
+* 당뇨병·면역저하 환자에서 발열, 급속히 진행하는 편측 안면 통증·부종·감각저하, 비강 점막 창백·괴사 또는 검은 가피(검은 가피가 없어도 해당) `급성 침습성 진균성 비부비동염`
+* 최근 두부 외상·비강 또는 두개저 수술 후 새로 발생한 편측의 맑은 수양성 콧물, 또는 신경학적 이상·수막염 증상을 동반한 맑은 콧물 `CSF 비루`
+* 음식·약물·면역요법 투여 후 입술·혀·인후 부종, 호흡곤란, 저혈압 `아나필락시스`
+* 소아에서 비강 내 단추형 전지 또는 비중격 양쪽에 걸린 자석 의심 `단추형 전지·자석 비강 이물`
+* 안정 시 호흡곤란, 심한 천명, 저산소증 또는 빠른 호흡기 증상 악화 `급성 천식 악화`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* **(당일)** 새로 발생하거나 악화하는 천명·호흡곤란(안정 시 호흡곤란·저산소증 없음)  `천식 동반`
-* 지속되는 편측 코막힘, 혈성 분비물, 반복 코피, 편측 안면 통증·감각 저하  `비강·부비동 종양`  `비중격 병변`
-* 외상 없이 지속되는 편측의 맑은 수양성 콧물(고개 숙이면 증가)  `자발성 CSF 비루`
-* 소아의 편측 악취성 화농성 분비물  `비강 이물`
+* **(당일)** 새로 발생하거나 악화하는 천명·호흡곤란(안정 시 호흡곤란·저산소증 없음) `천식 동반`
+* 지속되는 편측 코막힘, 혈성 분비물, 반복 코피, 편측 안면 통증·감각 저하 `비강·부비동 종양` `비중격 병변`
+* 외상 없이 지속되는 편측의 맑은 수양성 콧물(고개 숙이면 증가) `자발성 CSF 비루`
+* 소아의 편측 악취성 화농성 분비물 `비강 이물`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 적절한 용법의 INCS를 2\~4주 사용했는데도 호전 없음  `혼합형 비염`  `LAR`  `구조적 이상`
-* 양측성 코막힘과 후각 저하가 지속되며 항히스타민제 반응이 없음  `비용종 동반 만성 비부비동염`
-* 아스피린·NSAIDs 복용 후 코막힘·호흡곤란 악화 병력  `NERD/AERD`
-* 코골이, 목격된 무호흡, 주간 졸림  `폐쇄성 수면무호흡증`
-* 재발성 부비동염·중이염  `구조적 이상`  `만성 비부비동염`
-* 안정적인 야간 기침·운동 시 호흡기 증상  `천식 동반 가능성`
+* 적절한 용법의 INCS를 2\~4주 사용했는데도 호전 없음 `혼합형 비염` `LAR` `구조적 이상`
+* 양측성 코막힘과 후각 저하가 지속되며 항히스타민제 반응이 없음 `비용종 동반 만성 비부비동염`
+* 아스피린·NSAIDs 복용 후 코막힘·호흡곤란 악화 병력 `NERD/AERD`
+* 코골이, 목격된 무호흡, 주간 졸림 `폐쇄성 수면무호흡증`
+* 재발성 부비동염·중이염 `구조적 이상` `만성 비부비동염`
+* 안정적인 야간 기침·운동 시 호흡기 증상 `천식 동반 가능성`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -235,7 +235,7 @@
 
 ### <mark style="color:orange;">중증도별 치료 방침</mark>
 
-<table><thead><tr><th width="102">중증도</th><th>1차 선택</th><th>비고 및 추가 옵션</th></tr></thead><tbody><tr><td><strong>경증,</strong><br><strong>간헐적</strong></td><td>• 경구 항히스타민제(OAH) 또는<br>• 비내 스테로이드(INCS) 중 선택</td><td>코막힘이 주 증상이면 INCS 우선; 안구 증상을 함께 조절하려면 OAH 고려; INAH 단독제는 국내 유통되지 않음</td></tr><tr><td><strong>경증,</strong><br><strong>지속적</strong></td><td>• INCS 우선<br>• 안구 증상 등 추가 이득이 있으면 OAH 고려<br>• 코 증상 조절 불충분 시 INCS+INAH 고정 복합제로 전환</td><td>수성 콧물 지속 시 비내 ipratropium 추가; 심한 코막힘에는 비내 혈관수축제를 예외적으로 연속 3일 이내(길어도 5일) 사용; 12세 미만은 피함</td></tr><tr><td><strong>중등증</strong><br><strong>~중증</strong></td><td>• INCS 또는<br>• INCS+INAH 고정 복합제</td><td>단일요법으로 충분한 개선이 어렵거나 빠른 조절이 필요하면 복합제 고려; 계절성 AR - <a href="https://www.health.kr/drug/2015022700005"><mark style="color:blue;">딜라스틴나잘</mark></a><mark style="color:blue;">·</mark><a href="https://www.health.kr/drug/2022093000004"><mark style="color:blue;">리알트리스나잘</mark></a>, 통년성 AR - <mark style="color:blue;">딜라스틴나잘</mark><mark style="color:blue;">·</mark><a href="https://www.health.kr/drug/2012111900010"><mark style="color:blue;">모테손플러스나잘</mark></a>(허가 적응증 기준); 수성 콧물 지속 시 ipratropium 추가</td></tr><tr><td><strong>중증,</strong><br><strong>지속적</strong><br><strong>(불응성)</strong></td><td>• INCS+INAH 고정 복합제<br>• 순응도·분무법·진단 재평가</td><td>• 경구 스테로이드는 매우 심하거나 난치성인 경우에만 전문가 판단하에 5~7일을 예외적으로 고려<br>• 기존 치료의 반응·내약성과 동반 천식·NERD 등을 고려하여 LTRA 선택적 추가*<br>• 증상 지속 : 면역요법 평가<br>• 구조적 이상 : 이비인후과 의뢰</td></tr></tbody></table>
+<table><thead><tr><th width="102">중증도</th><th>1차 선택</th><th>비고 및 추가 옵션</th></tr></thead><tbody><tr><td><strong>경증,</strong><br><strong>간헐적</strong></td><td>• 경구 항히스타민제(OAH) 또는<br>• 비내 스테로이드(INCS) 중 선택</td><td>코막힘이 주 증상이면 INCS 우선; 안구 증상을 함께 조절하려면 OAH 고려; INAH 단독제는 국내 유통되지 않음</td></tr><tr><td><strong>경증,</strong><br><strong>지속적</strong></td><td>• INCS 우선<br>• 안구 증상 등 추가 이득이 있으면 OAH 고려<br>• 코 증상 조절 불충분 시 INCS+INAH 고정 복합제로 전환</td><td>수성 콧물 지속 시 비내 ipratropium 추가; 심한 코막힘에는 비내 혈관수축제를 예외적으로 연속 3일 이내(길어도 5일) 사용; 12세 미만은 피함</td></tr><tr><td><strong>중등증</strong><br><strong>~중증</strong></td><td>• INCS 또는<br>• INCS+INAH 고정 복합제</td><td>단일요법으로 충분한 개선이 어렵거나 빠른 조절이 필요하면 복합제 고려; 계절성 AR - <a href="https://www.health.kr/drug/2015022700005"><mark style="color:blue;">딜라스틴나잘</mark></a><mark style="color:blue;">·</mark><a href="https://www.health.kr/drug/2022093000004"><mark style="color:blue;">리알트리스나잘</mark></a>, 통년성 AR - <mark style="color:blue;">딜라스틴나잘·</mark><a href="https://www.health.kr/drug/2012111900010"><mark style="color:blue;">모테손플러스나잘</mark></a>(허가 적응증 기준); 수성 콧물 지속 시 ipratropium 추가</td></tr><tr><td><strong>중증,</strong><br><strong>지속적</strong><br><strong>(불응성)</strong></td><td>• INCS+INAH 고정 복합제<br>• 순응도·분무법·진단 재평가</td><td>• 경구 스테로이드는 매우 심하거나 난치성인 경우에만 전문가 판단하에 5~7일을 예외적으로 고려<br>• 기존 치료의 반응·내약성과 동반 천식·NERD 등을 고려하여 LTRA 선택적 추가*<br>• 증상 지속 : 면역요법 평가<br>• 구조적 이상 : 이비인후과 의뢰</td></tr></tbody></table>
 
 > \*_LTRA는 routine 중증 옵션이 아님. 기존 치료의 반응·내약성, 경구 치료 선호 및 동반 천식·NERD를 고려하여 선택적으로 사용. OAH+LTRA의 routine 병용은 권고하지 않음. montelukast는 AR에서 다른 치료에 반응이 불충분하거나 내약성이 없는 경우에 한해 고려하며, FDA 박스형 경고(신경정신계 부작용)에 따른 위험-이익을 처방 전에 충분히 논의_
 
@@ -329,7 +329,7 @@ flowchart TD
 <table><thead><tr><th width="208">구분</th><th>내용</th></tr></thead><tbody><tr><td><strong>집먼지진드기에 대한 조치</strong>¹⁾</td><td>• 알레르겐 불투과 천으로 매트리스, 베개, 이불을 감쌈<br>• 카펫 및 부드러운 가구에 대한 살진드기제 사용</td></tr><tr><td><strong>꽃가루 회피 조치</strong>²⁾</td><td>• 꽃가루가 많을 때 야외 활동 제한 (이른 아침, 이른 저녁, 풀 베는 동안)<br>• 집과 차에서 창문을 닫고 지내기<br>• 꽃가루 노출 후 샤워/세척<br>• 환경 지수가 나쁠 때 야외 세탁물 건조 회피</td></tr></tbody></table>
 
 > _¹⁾집먼지진드기 차단 커버 등 단일 조치만으로는 임상 효과가 제한적이므로 여러 환경 조치를 함께 적용_\
-> _²⁾꽃가루 회피 조치의 근거는 주로 관찰연구와 전문가의견임_
+> _&#xB2;⁾꽃가루 회피 조치의 근거는 주로 관찰연구와 전문가의견임_
 
 <p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : BSACI 2017)</mark></em></p>
 
@@ -356,7 +356,7 @@ flowchart TD
 <table data-search="false"><thead><tr><th width="115">치료 제제</th><th width="66">방식</th><th width="105">재채기</th><th width="105">콧물</th><th width="105">코막힘</th><th width="105">코가려움증</th><th width="105">안구 증상</th></tr></thead><tbody><tr><td><strong>스테로이드제</strong></td><td>비내</td><td>+++</td><td>+++</td><td>+++</td><td>+++</td><td>++</td></tr><tr><td rowspan="3"><strong>항히스타민제</strong></td><td>비내</td><td>++</td><td>++</td><td>++*</td><td>++</td><td>+</td></tr><tr><td>경구</td><td>++</td><td>++</td><td>+</td><td>++</td><td>++</td></tr><tr><td>점안</td><td>-</td><td>-</td><td>-</td><td>-</td><td>+++</td></tr><tr><td rowspan="2"><strong>코 울혈 제거제</strong></td><td>비내</td><td>-</td><td>-</td><td>++++</td><td>-</td><td>-</td></tr><tr><td>경구</td><td>-</td><td>-</td><td>+</td><td>-</td><td>-</td></tr><tr><td rowspan="2"><strong>cromolyn</strong></td><td>비내</td><td>+</td><td>+</td><td>+</td><td>+</td><td>-</td></tr><tr><td>점안</td><td>-</td><td>-</td><td>-</td><td>-</td><td>++</td></tr><tr><td><strong>항콜린제</strong></td><td>비내</td><td>-</td><td>++</td><td>-</td><td>-</td><td>-</td></tr><tr><td><strong>항류코트리엔</strong></td><td>경구</td><td>+</td><td>+</td><td>+</td><td>+</td><td>+</td></tr><tr><td colspan="2"><strong>식염수 코 세척</strong></td><td>-</td><td>+</td><td>+</td><td>-</td><td>-</td></tr><tr><td colspan="2"><strong>면역요법</strong></td><td>장기적 감소</td><td>장기적 감소</td><td>장기적 감소</td><td>장기적 감소</td><td>장기적 감소</td></tr><tr><td><strong>INCS+INAH</strong></td><td>비내</td><td>+++</td><td>+++</td><td>+++</td><td>+++</td><td>++</td></tr></tbody></table>
 
 > _\*비내 azelastine 등 최신 INAH는 코막힘에 대해 경구 항히스타민제보다 우월하다는 연구들이 있음._\
-> _효과 표시는 최신 권고와 기존 비교 자료를 종합한 상대적·개략적 비교이며 환자별 반응은 다를 수 있음._
+> _&#xD6A8;과 표시는 최신 권고와 기존 비교 자료를 종합한 상대적·개략적 비교이며 환자별 반응은 다를 수 있음._
 
 <p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : ARIA-EAACI 2024~2025 Part I·II; Rhinitis 2020; KAAACI 2023 Part 2)</mark></em></p>
 
@@ -405,7 +405,7 @@ flowchart TD
 
 * 일시적인 경미한 자극은 가능하나, 자극·통증이 지속되거나 코피가 반복되면 분무법과 점막 상태를 재평가함
 
-<figure><img src="../.gitbook/assets/알러지7.JPG" alt="비강분무제 사용 방법"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/알레르기 비염 비강 스프레이.png" alt="" width="375"><figcaption><p><strong>코 스프레이 사용법 - 교차 손 기법과 분무 방향</strong> (AI 생성 - 저자 편집)</p></figcaption></figure>
 
 {% hint style="warning" %}
 **비내 분무 오류의 주요 원인** (치료 실패의 상당수가 technique 문제임)
@@ -716,7 +716,7 @@ flowchart TD
 
 > **코막힘 약(슈다페드 등)을 처방받으셨습니다**
 >
-> * 슈다페드는 두근거림·불면·혈압 상승 등의 부작용 때문에 **처방된 짧은 기간(이 처방에서는 5일 이내)**만 사용하세요.
+> * 슈다페드는 두근거림·불면·혈압 상승 등의 부작용 때문에 \*\*처방된 짧은 기간(이 처방에서는 5일 이내)\*\*만 사용하세요.
 > * 코에 뿌리는 혈관수축제(오트리빈 등)는 오래 쓰면 반동성 코막힘이 생길 수 있어 **연속 3일 이내로 사용하고, 길어도 5일을 넘기지 마세요.** 어린이에게 임의로 사용하지 마세요.
 > * 두근거림, 잠이 안 옴, 소변이 잘 안 나옴이 생기면 중단하고 알려주세요.
 > * **고혈압·심장질환·당뇨병·갑상선기능항진증·녹내장·신장질환·수유 중인 경우** 또는 전립선 비대가 있거나 다른 약을 복용 중이면 처방 전에 알려주세요. 슈다페드는 일부 질환·수유에서 사용이 금지됩니다.
