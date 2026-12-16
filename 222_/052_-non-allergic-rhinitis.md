@@ -254,21 +254,21 @@
 * 병력(유발 인자·복용 약물·직업·임신 여부)과 전비경·필요시 비내시경 검사
 * 병력에 맞는 흡입항원에 대한 피부단자검사 또는 혈청 특이 IgE로 알레르기성 원인을 평가
   * 검사 결과만으로 알레르기비염 여부를 확정하지 않음. 검사 결과와 증상의 임상적 연관성을 함께 판단
-* 검사 음성이지만 전형적 항원 관련 증상이 있으면 LAR을 의심하고 AR에 준해 치료; 확진이 필요하면 의뢰(NAPT)
-* 비강 세포검사(NARES 의심 시)는 시행 기관이 제한적
+* 검사는 음성이지만 전형적 항원 관련 증상이 있으면 LAR을 의심하고 AR에 준해 치료; 확진이 필요하면 의뢰(NAPT)
+* (NARES 의심 시) 비강 세포검사는 시행 기관이 제한적임
 * 단순 비염에서는 영상검사를 일상적으로 시행하지 않음
   * 만성 비부비동염·종양·합병증·CSF 비루 등이 의심되면 의뢰하여 목적에 맞는 CT/MRI를 선택
 
 ### <mark style="color:orange;">증상에 따른 감별</mark>
 
-<mark style="color:cyan;">**맑은 콧물 (Watery Rhinorrhea)**</mark>
+**맑은 콧물 (Watery Rhinorrhea)**
 
 * 뜨겁거나 매운 음식 후 → 미각 비염
 * 고령 + 활동/식사 시 악화 → 노인성 비염
 * 찬 공기 / 냄새 / 온도 변화 → 특발성 비염(과거 혈관운동성 비염)
 * 앞으로 숙이면 한쪽에서 흐름 → CSF 비루
 
-<mark style="color:cyan;">**코막힘 (Congestion dominant)**</mark>
+**코막힘 (Congestion dominant)**
 
 * 비내 울혈 제거제의 빈번하거나 장기간 연속 사용 + 중단 시 악화 → 약물 반동성 비염
 * 편측 지속 → 구조적 병변
@@ -277,58 +277,66 @@
 * 임신 중 새로 발생한 코막힘이 6주 이상 지속 → 감염·알레르기 등 다른 원인을 배제하고 임신성 비염 고려
 * 혈압약(α·β-차단제 등), 전립선비대증 치료제(α-차단제), PDE5 억제제, NSAID → 약물 유발성 비염
 
-<mark style="color:cyan;background-color:red;">**재채기 + 호산구성 양상 (Eosinophilic pattern)**</mark>
+**재채기 + 호산구성 양상 (Eosinophilic pattern)**
 
 * 전신 알레르기검사 음성만으로 NARES를 진단하지 않으며, 비강 세포검사에서 호산구 증가 확인 필요
 * 천식·비용종·NSAID 과민 동반 시 NARES 또는 AERD 등 감별
 
-<mark style="color:cyan;">**딱지 + 악취 (Crust + Foul odor)**</mark>
+**딱지 + 악취 (Crust + Foul odor)**
 
 * 악취 + 딱지 + <mark style="background-color:red;">후각 저하</mark> → 위축성 비염
 * 비강이 넓음 → 특징적
 * 반복 수술/방사선 병력 → 흔한 원인
 
-<mark style="color:cyan;">**기타**</mark>
+**기타**
 
 * 근무일에 악화되고 휴일·휴가에 호전 → 직업성 비염 또는 작업 악화성 비염
 
 ### <mark style="color:orange;">AR vs 비-알레르기비염(NAR) 감별</mark>
 
-<table data-search="false"><thead><tr><th width="147">임상 특징</th><th>AR</th><th>NAR</th></tr></thead><tbody><tr><td><strong>발병 연령</strong></td><td>소아·청년기(대개 20세 이전)</td><td>성인기(대개 20세 이후)</td></tr><tr><td><strong>주요 악화 요인</strong></td><td>임상적으로 관련된 알레르겐 노출; 계절성 또는 통년성</td><td>온도·습도 변화, 냄새·연기·매연 등 자극 물질, 음식, 약물·호르몬 등; 지속성 또는 간헐성</td></tr><tr><td><strong>알레르기 가족력</strong></td><td>흔함</td><td>상대적으로 적음</td></tr><tr><td><strong>눈·코·인두 가려움</strong></td><td>흔하고 특징적</td><td>드묾</td></tr><tr><td><strong>발작성 재채기</strong></td><td>흔함</td><td>덜 현저하나 가능</td></tr><tr><td><strong>콧물</strong></td><td>수양성 콧물 흔함</td><td>흔함; 일부 표현형의 주증상</td></tr><tr><td><strong>코막힘·후비루</strong></td><td>가능</td><td>흔함</td></tr><tr><td><strong>코 점막 소견</strong></td><td>창백·부종이 흔하나 비특이적</td><td>정상·발적·부종 등 다양하며 단독 감별 불가</td></tr><tr><td><mark style="background-color:red;"><strong>알레르기검사</strong></mark></td><td>병력과 일치하는 피부단자검사 또는 혈청 특이 IgE 양성</td><td>대개 음성; 양성이어도 증상과의 임상적 연관성이 없으면 비-알레르기성 원인 감별 지속. 음성이면서 전형적 항원 관련 증상이면 LAR 고려(비강 알레르겐 유발검사로 감별)</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="147">임상 특징</th><th>AR</th><th>NAR</th></tr></thead><tbody><tr><td><strong>발병 연령</strong></td><td>소아·청년기(대개 20세 이전)</td><td>성인기(대개 20세 이후)</td></tr><tr><td><strong>주요 악화 요인</strong></td><td>임상적으로 관련된 알레르겐 노출; 계절성 또는 통년성</td><td>온도·습도 변화, 냄새·연기·매연 등 자극 물질, 음식, 약물·호르몬 등; 지속성 또는 간헐성</td></tr><tr><td><strong>알레르기 가족력</strong></td><td>흔함</td><td>상대적으로 적음</td></tr><tr><td><strong>눈·코·인두 가려움</strong></td><td>흔하고 특징적</td><td>드묾</td></tr><tr><td><strong>발작성 재채기</strong></td><td>흔함</td><td>덜 현저하나 가능</td></tr><tr><td><strong>콧물</strong></td><td>수양성 콧물 흔함</td><td>흔함; 일부 표현형의 주증상</td></tr><tr><td><strong>코막힘·후비루</strong></td><td>가능</td><td>흔함</td></tr><tr><td><strong>코 점막 소견</strong></td><td>창백·부종이 흔하나 비특이적</td><td>정상·발적·부종 등 다양하며 단독 감별 불가</td></tr><tr><td><mark style="background-color:red;"><strong>알레르기검사</strong></mark></td><td>병력과 일치하는 피부단자검사 또는 혈청 특이 IgE 양성</td><td>대부분 음성; 양성이어도 증상과 임상적 연관성 없음; 음성이어도 LAR 감별</td></tr></tbody></table>
 
 ***
 
 ```mermaid
 flowchart TD
-    Start["만성 코 증상: 코막힘·콧물·후비루"] --> RF["Red Flags의 즉각 조치 항목에 해당?"]
-    RF -- "예" --> Emergency["즉시 응급 평가·의뢰"]
-    RF -- "아니요" --> EarlyQ["Red Flags의 당일~수일 내 평가 항목에 해당?"]
-    EarlyQ -- "예" --> Urgent["해당 긴급도에 따라 원인 평가·의뢰"]
-    EarlyQ -- "아니요" --> Exam["병력·전비경, 필요시 비내시경 검사"]
-    Exam --> Other["감염·구조적 질환·만성 비부비동염 등 다른 원인 의심?"]
-    Other -- "예" --> OtherTx["원인별 평가·치료 또는 의뢰; 동반 비염도 평가"]
-    Other -- "아니요" --> Allergy["피부단자검사 또는 혈청 특이 IgE"]
-    Allergy -- "양성" --> Relevant["해당 항원 노출과 증상의 임상적 연관?"]
-    Relevant -- "있음" --> AR["알레르기비염 또는 혼합형 비염"]
+    Start["만성 코 증상: <br/>코막힘·콧물·후비루"] --> RF["Red Flags의 즉각 조치 <br/>항목에 해당?"]
+    RF -- "예" --> Emergency["즉시 응급 평가·<br/>의뢰"]
+    RF -- "아니요" --> EarlyQ["Red Flags의 당일~수일 내 <br/>평가 항목에 해당?"]
+    EarlyQ -- "예" --> Urgent["해당 긴급도에 따라 <br/>원인 평가·의뢰"]
+    EarlyQ -- "아니요" --> Exam["병력·전비경, <br/>필요시 비내시경 검사"]
+    Exam --> Other["감염·만성 비부비동염·<br/>구조적 질환 등 다른 원인 의심?"]
+    Other -- "예" --> OtherTx["원인별 평가·치료 또는 의뢰;<br/>동반 비염도 평가"]
+    Other -- "아니요" --> Allergy["피부단자검사 또는<br/>혈청 특이 IgE"]
+    Allergy -- "양성" --> Relevant["해당 항원 노출과<br/>증상의 임상적 연관?"]
+    Relevant -- "있음" --> AR["알레르기비염 또는<br/>혼합형 비염"]
     AR -- "순수 AR" --> ARTx["알레르기비염 치료"]
-    AR -- "혼합형: AR 치료와 함께 비-알레르기성 성분 평가" --> Pheno
+    AR -- "혼합형: AR 치료와 함께<br/>비-알레르기성 성분 평가" --> Pheno
     Relevant -- "없음·불명확" --> Recheck["검사 항원·노출 병력 재평가; 비-알레르기성 원인 감별 지속"]
-    Recheck --> Pheno["표현형 분류: 특발성·약물 반동성·약물 유발성·직업성·호르몬성·미각·노인성·NARES·위축성"]
+    Recheck --> Pheno["표현형 분류: 특발성·약물 반동성·약물 유발성·직업성·<br/>호르몬성·미각·노인성·<br/>NARES·위축성"]
     Allergy -- "음성" --> LARq["전형적 항원 관련 증상?"]
-    LARq -- "예" --> LAR["LAR 의심: AR에 준해 치료, 확진 필요시 의뢰(NAPT)"]
+    LARq -- "예" --> LAR["LAR 의심: AR에 준해 치료,<br/>확진 필요시 의뢰(NAPT)"]
     LARq -- "아니요" --> Pheno
     Pheno --> Tx["유발 인자·약물 조정 + 표현형에 맞는 비약물·약물 치료"]
     Tx --> Resp["표현형·약제에 맞춘 시점에 호전? INCS는 대개 2~4주 후 평가"]
-    Resp -- "예" --> FU["표현형·반응에 따라 유지·감량"]
-    Resp -- "아니요" --> Ref["분무법·순응도·진단 재평가 → 이비인후과 의뢰"]
+    Resp -- "예" --> FU["표현형·반응에 따라<br/>유지·감량"]
+    Resp -- "아니요" --> Ref["분무법·순응도·진단 재평가<br/>→ 이비인후과 의뢰"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef question fill:#fff9c4,stroke:#ffe082
     classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef action fill:#e3f2ff,stroke:#2196f3
     class Start start
     class RF,EarlyQ,Other,Relevant,LARq,Resp question
     class Emergency emergency
-    class Urgent,Exam,OtherTx,Allergy,AR,ARTx,Recheck,Pheno,LAR,Tx,FU,Ref action
+classDef care fill:#e3f2ff,stroke:#2196f3
+class ARTx,Tx,FU care
+classDef caution fill:#fdebd0,stroke:#e67e22
+class Urgent caution
+classDef lab fill:#e8f8e8,stroke:#4caf50
+class Allergy,Exam lab
+classDef plain fill:#ECECFF,stroke:#9370DB
+class Recheck,OtherTx,Ref plain
+classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+class LAR,AR,Pheno diagnosis
 ```
 
 <p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 :</mark></em> <em><mark style="color:$info;background-color:red;">Rhinitis 2020</mark><mark style="color:$info;">; Allergy 2017)</mark></em></p>
@@ -369,7 +377,7 @@ flowchart TD
 
 ### <mark style="color:orange;">유형별 치료제 선택 요약</mark>
 
-<table data-search="false"><thead><tr><th width="140">유형</th><th width="190">우선 치료</th><th>반응 불충분 시</th><th>비고</th></tr></thead><tbody><tr><td><strong>특발성</strong></td><td>INCS</td><td>INCS+INAH</td><td><mark style="background-color:red;">INAH 단독제는 미유통</mark>; 콧물 위주면 ipratropium 단독 또는 병용; 식염수 세척 병용 가능</td></tr><tr><td><strong>약물 반동성</strong></td><td>비내 울혈 제거제 중단+INCS</td><td>감량 중단법 개별 고려</td><td>경구 스테로이드 근거 제한적</td></tr><tr><td><strong>약물 유발성</strong></td><td>처방의와 상의하여 원인 약물 조정</td><td>원인별 대증 치료</td><td>임의 중단 금지</td></tr><tr><td><strong>직업성</strong></td><td>노출 제거·감소</td><td>INCS; 반응 불충분한 중등증~중증이면 INCS+INAH 복합제 고려</td><td>직업환경 평가</td></tr><tr><td><strong>임신성</strong></td><td>취침 시 머리 높임·식염수 세척·비강 확장 스트립</td><td>진단 재평가·산과/이비인후과 협의</td><td>순수 임신성 비염에서 INCS 효과는 확립되지 않음; 동반 비염의 적응은 별도 평가</td></tr><tr><td><mark style="background-color:red;"><strong>미각</strong></mark></td><td>비내 ipratropium</td><td>유발 음식 조절</td><td>수양성 비루에만 효과</td></tr><tr><td><strong>노인성</strong></td><td>식염수 세척·유발 상황 조절; 수양성 비루가 불편하면 비내 ipratropium</td><td>유발 약물·동반 비염·구조적 원인 재평가</td><td><mark style="background-color:red;">ipratropium 금기(전립선비대증·폐쇄각 녹내장·감염성 비염) 확인</mark></td></tr><tr><td><strong>NARES</strong></td><td>INCS</td><td>INCS+INAH 복합제, 재평가·의뢰</td><td>LTRA는 권고하지 않음</td></tr><tr><td><strong>위축성</strong></td><td>식염수 세척·가습</td><td>보습, 딱지 제거</td><td>감염 시 배양·항생제 및 이비인후과 의뢰</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="109">유형</th><th>우선 치료</th><th>반응 불충분 시</th><th>비고</th></tr></thead><tbody><tr><td><strong>특발성</strong></td><td>INCS</td><td>INCS+INAH</td><td><mark style="background-color:red;">INAH 단독제는 미유통</mark>; 콧물 위주면 ipratropium 단독 또는 병용; 식염수 세척 병용 가능</td></tr><tr><td><strong>약물 반동성</strong></td><td>비내 울혈 제거제 중단+INCS</td><td>감량 중단법 개별 고려</td><td>경구 스테로이드 근거 제한적</td></tr><tr><td><strong>약물 유발성</strong></td><td>처방의와 상의하여 원인 약물 조정</td><td>원인별 대증 치료</td><td>임의 중단 금지</td></tr><tr><td><strong>직업성</strong></td><td>노출 제거·감소</td><td>INCS; 반응 불충분한 중등증~중증이면 INCS+INAH 복합제 고려</td><td>직업환경 평가</td></tr><tr><td><strong>임신성</strong></td><td>취침 시 머리 높임·식염수 세척·비강 확장 스트립</td><td>진단 재평가·산과/이비인후과 협의</td><td>순수 임신성 비염에서 INCS 효과는 확립되지 않음; 동반 비염의 적응은 별도 평가</td></tr><tr><td><mark style="background-color:red;"><strong>미각</strong></mark></td><td>비내 ipratropium</td><td>유발 음식 조절</td><td>수양성 비루에만 효과</td></tr><tr><td><strong>노인성</strong></td><td>식염수 세척·유발 상황 조절; 수양성 비루가 불편하면 비내 ipratropium</td><td>유발 약물·동반 비염·구조적 원인 재평가</td><td><mark style="background-color:red;">ipratropium 금기(전립선비대증·폐쇄각 녹내장·감염성 비염) 확인</mark></td></tr><tr><td><strong>NARES</strong></td><td>INCS</td><td>INCS+INAH 복합제, 재평가·의뢰</td><td>LTRA는 권고하지 않음</td></tr><tr><td><strong>위축성</strong></td><td>식염수 세척·가습</td><td>보습, 딱지 제거</td><td>감염 시 배양·항생제 및 이비인후과 의뢰</td></tr></tbody></table>
 
 ### <mark style="color:orange;">약물치료 불응성 만성 비염</mark>
 
