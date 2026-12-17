@@ -9,7 +9,7 @@
 * 유병률 : 일생에 한 번 이상 경험하는 비율 약 30%
   * 직업적 성대 사용자(교사, 가수, 강사, 성직자 등)에서 발생률 현저히 높음
 * 경과 : 대부분 양성
-* 악성 종양의 초기 증상일 수 있으므로 지속 기간 및 위험 인자에 따른 단계적 평가 필요
+* 악성 종양의 초기 증상일 수 있으므로 지속 기간 및 위험인자에 따른 단계적 평가 필요
 * 신생아에서 출생 직후부터 지속되는 쉰 울음·약한 울음은 선천성 후두 격막(laryngeal web; 출생아 약 1/10,000) 조기 감별을 요함. stridor·호흡곤란·수유 곤란이 동반되면 즉시 평가
 
 ## <mark style="color:green;">원인</mark>
@@ -54,7 +54,7 @@
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* 소리를 지르거나 노래한 직후 갑작스러운 심한 목소리 변화·실성  `성대 출혈`
+* **(당일)** 소리를 지르거나 노래한 직후 갑작스러운 심한 목소리 변화·실성  `성대 출혈`
 * 객혈, 경부 종괴·림프절 종대, 설명되지 않는 체중 감소  `후두암` `두경부암`
 * 귀 진찰은 정상인데 지속되는 편측 이통  `후두암` `하인두암`
 * 지속적으로 진행·악화되거나 연하통·연하곤란이 동반된 목쉼  `후두암` `하인두암`
@@ -62,7 +62,7 @@
 * 반복되는 사레·약한 기침·흡인성 폐렴이 동반된 목쉼  `성대 마비` `성문 폐쇄부전`
 * 피로에 따라 변동하거나 점진적으로 악화되는 목쉼 + 구음장애·복시·연하곤란  `중증근무력증` `ALS`
 * 면역저하 상태(장기 스테로이드·항암치료 등)에서 발생한 목쉼  `진균성 후두염`
-* 흡연자 또는 직업적 음성 사용자의 지속되거나 업무에 지장을 주는 목쉼  `후두암` `성대 병변`
+* 흡연자의 지속되는 목쉼  `후두암` `성대 병변`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
@@ -114,7 +114,7 @@
 {% hint style="danger" %}
 **흔한 진료 실수 (Pitfall)**
 
-* [인후두역류증](../223_/062_-laryngopharyngeal-reflux-lpr.md)(Laryngopharyngeal Reflux, LPR)으로 과잉 진단 → 불필요한 장기 PPI 처방
+* [인후두역류증](../223_/062_-laryngopharyngeal-reflux.md)(Laryngopharyngeal Reflux, LPR)으로 과잉 진단 → 불필요한 장기 PPI 처방
 * 흡입 스테로이드(ICS)를 목쉼 치료제로 추가 처방 → ICS는 목쉼의 원인이지 치료가 아님
 * 후두경 없이 경험적 치료만 지속
 * 흡연자·고위험군을 조기 평가하지 않거나, 일반 환자에서 4주를 넘겨 후두경 검사를 지연 → 중대한 후두 질환 진단 지연
@@ -144,8 +144,8 @@ graph TD
     Q4 -- "아니요" --> L2["후두경 검사 또는<br/>이비인후과 의뢰"]
     classDef start fill:#eee,stroke:#888,stroke-width:2px;
     classDef question fill:#fff9c4,stroke:#ffe082;
-    classDef blue fill:#E3F2FD,stroke:#90CAF9;
-    classDef red fill:#FFEBEE,stroke:#EF9A9A;
+    classDef blue fill:#e3f2ff,stroke:#2196f3;
+    classDef red fill:#f8d7da,stroke:#dc3545;
     class Start start;
     class Q1,Q2,QH,Q3,Q4 question;
     class S,O,C blue;
@@ -168,7 +168,7 @@ graph TD
     W --> F
     classDef start fill:#eee,stroke:#888,stroke-width:2px;
     classDef question fill:#fff9c4,stroke:#ffe082;
-    classDef blue fill:#E3F2FD,stroke:#90CAF9;
+    classDef blue fill:#e3f2ff,stroke:#2196f3;
     class Start start;
     class Q question;
     class T,F blue;
@@ -198,7 +198,7 @@ graph TD
 
 ***
 
-## <mark style="color:green;">비약물 치료 및 음성 위생</mark>
+## <mark style="color:green;">비-약물 치료 및 음성 위생</mark>
 
 ### <mark style="color:orange;">수분 및 환경</mark>
 
@@ -243,11 +243,11 @@ graph TD
 
 * 목쉼만 있는 환자는 증상만으로 LPR을 진단하거나 PPI를 경험적으로 처방하지 않음
   * 발병 후 4주까지 호전되지 않으면 PPI 반응을 기다리지 말고 후두경 평가
-* heartburn·산 역류 등 전형적 GERD 증상이 함께 있으면 추가 검사 전 PPI bid 8\~12주 시험 치료를 고려할 수 있음(근거 수준 낮음) <mark style="color:$info;">\[AJG 2022]</mark>; 보험 적용 주의
+* heartburn·산 역류 등 전형적 GERD 증상이 함께 있으면 추가 검사 전 PPI bid 8\~12주 시험 치료를 고려할 수 있음(근거 수준 낮음) <mark style="color:$info;">\[Am J Gastroenterol 2022]</mark>; 보험 적용 주의
 * 전형적 증상 없이 후두 증상만 있으면 경험적 PPI 투여보다 객관적 역류검사를 우선함
   * GERD가 확진되지 않은 환자에서 PPI 중단 상태의 객관적 역류검사가 음성이고 다른 유지 적응증이 없으면, 목쉼 치료 목적으로 투여한 PPI를 중단함
 * 후두 발적·부종 등 후두경 소견이나 증상 점수만으로 LPR을 확진하지 않음
-  * 후두경은 종양·성대 병변 등 다른 원인을 배제하는 데 중요 <mark style="color:$info;">\[AJG 2026]</mark>
+  * 후두경은 종양·성대 병변 등 다른 원인을 배제하는 데 중요 <mark style="color:$info;">\[Am J Gastroenterol 2026]</mark>
 * 지속적인 인후 증상에 대한 무작위시험에서 PPI가 위약보다 우수하지 않았으므로 반응이 없는데 장기 지속하지 않음 <mark style="color:$info;">\[BMJ 2021]</mark>
 
 ### <mark style="color:orange;">ICS 유발 dysphonia 관리</mark>
@@ -298,7 +298,7 @@ graph TD
 > ```
 > 오엠피 20 ㎎/T  1T  bid  아침·저녁 식전 30~60분
 > ```
-> 약제 정보: [오엠피·20 ㎎](https://www.health.kr/drug/A11A0120A0565)
+> 약제 정보: [<mark style="color:blue;">오엠피 20 ㎎</mark>](https://www.health.kr/drug/A11A0120A0565)
 >
 > _✽heartburn·산 역류 등 전형적 GERD 증상이 함께 있고 경고 증상이 없을 때 식도 외 증상에 대한 ACG 권고에 따라 8\~12주 시험 치료를 고려할 수 있음. omeprazole 20 ㎎ bid는 해당 제품 <mark style="color:blue;">\[[오엠피](https://www.health.kr/drug/A11A0120A0565)]</mark>의 GERD 허가 용법(1일 1회)을 벗어난 허가 외 용법임. 목쉼만으로 LPR을 진단해 처방하지 않으며, 목쉼이 발병 후 4주까지 호전되지 않으면 약물 반응을 더 기다리지 말고 후두경 검사 또는 의뢰._
 
@@ -307,9 +307,9 @@ graph TD
 > ```
 > 딜라스틴나잘스프레이  각 비공 1회 1번 분무  bid
 > ```
-> 약제 정보: [딜라스틴나잘스프레이·아젤라스틴염산염 0.137 ㎎·플루티카손프로피오네이트 0.05 ㎎/분무](https://health.kr/drug/2015022700005)
+> 약제 정보: [<mark style="color:blue;">딜라스틴나잘스프레이 아젤라스틴염산염 0.137 ㎎·플루티카손프로피오네이트 0.05 ㎎/분무</mark>](https://health.kr/drug/2015022700005)
 >
-> _✽중등도\~중증의 연중 또는 계절성 알레르기비염 자체의 치료이며, 목쉼 치료제로 직접 처방하는 약은 아님. 6세 이상에서 사용하며 임부·수유부에는 금기. 사용 전 코를 풀고 고개를 약간 숙인 상태에서 비중격을 피해 바깥쪽 벽을 향해 분무함. 목쉼이 지속되면 별도로 후두 평가._
+> _✽중등도\~중증의 연중 또는 계절성 알레르기비염 자체의 치료이며, 목쉼 치료제로 직접 처방하는 약은 아님. 6세 이상에서 사용함. 사용 전 코를 풀고 고개를 약간 숙인 상태에서 비중격을 피해 바깥쪽 벽을 향해 분무함. 목쉼이 지속되면 별도로 후두 평가._
 
 ***
 
@@ -361,10 +361,8 @@ graph TD
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인
-
-* [딜라스틴나잘스프레이 허가정보](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501017) - 6세 이상, 각 비공 1회씩 1일 2회, 제품별 금기.
-* [오엠피정20㎎ 제품 허가정보](https://www.health.kr/drug/A11A0120A0565) - 장용정 복용법.
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 

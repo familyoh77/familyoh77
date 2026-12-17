@@ -31,10 +31,10 @@
 
 <mark style="color:cyan;">**관련 인자**</mark>
 
-* 전신 질환 : 당뇨병, 갑상선 질환, 빈혈, Sjögren 증후군 등
+* 전신 질환 : 당뇨병, 갑상선 질환, 빈혈, Sjögren disease 등
 * 영양 결핍 : Vit B군(B1·B2·B6·B12), 엽산, 아연, 철분
-* 구강 질환 : 구강 칸디다증, 입마름증, 지도상 혀, 구강 편평태선
-* 역류 질환 : GERD/LPR와 연관성이 보고되지만 인과관계가 확립된 것은 아님 - 전형적 증상이나 위험 인자가 있을 때 평가
+* 구강 질환 : 입안 칸디다증(☞ [입안 칸디다증](055_-oral-candidiasis.md)), 입마름증(☞ [입안마름증](056_-dry-mouth.md)), 지도상 혀, 구강 편평태선
+* 역류 질환 : GERD/LPR와 연관성이 보고되지만 인과관계가 확립된 것은 아님 - 전형적 증상이나 위험인자가 있을 때 평가
 * 구강 이상기능(oral parafunction) : 혀를 구개·치아에 누르거나 비비는 습관, 이 악물기·이갈이 등 반복적 기계 자극
 * 신경병증 : 대상포진 후 신경통, 외상·치과 시술 후 설신경 또는 삼차신경병증
 * 감염 후 이상감각 : COVID-19 감염 후를 포함한 사례가 보고되나 빈도와 인과관계는 불확실
@@ -57,13 +57,14 @@
 <mark style="color:$danger;">**즉각 조치**</mark>
 
 * 급속히 진행하는 혀·구강저 부종, 호흡곤란, 협착음, 침 흘림, 청색증 `기도폐쇄` `아나필락시스` `혈관부종`
-* 고열·독성 외관과 함께 구강저 종창, 혀의 상방 변위, 개구장애, 연하곤란 `심부경부감염` `Ludwig angina`
+* 고열·독성 외관과 함께 구강저 종창, 혀의 상방 변위, 개구장애, 연하곤란 `심경부 감염` `Ludwig angina`
 * 갑자기 발생한 편측 얼굴 감각 저하, 구음장애·편측 마비·의식 변화 등 급성 신경학적 이상 `뇌졸중`
-* 최근 약물 시작 후 발열·급속한 피부발진·피부박리와 구강·안구 등 다발성 점막 미란이 동반되거나 안구 통증·시력 변화가 있음 `Stevens-Johnson 증후군` `독성 표피괴사용해`
-* 50세 이상에서 새로 발생한 혀 통증과 씹을 때 턱·혀 파행, 새로운 두통, 측두동맥 압통, 시력 변화 `거대세포동맥염`
+* 최근 약물 시작 후 발열·급속한 피부발진·피부박리와 구강·안구 등 다발성 점막 미란이 동반되거나 안구 통증·시력 변화가 있음 `SJS/TEN`
+* 50세 이상에서 새로 발생한 혀 통증과 함께 시력 저하·복시·일과성 흑암시 등 시각 증상 `거대세포동맥염`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
+* **(당일)** 50세 이상에서 새로 발생한 혀 통증과 씹을 때 턱·혀 파행, 새로운 두통 또는 측두동맥 압통(시각 증상 없음) `거대세포동맥염`
 * 지속·진행하는 연하곤란 또는 연하통, 설명되지 않는 체중 감소, 경부 종괴 `두경부암`
 * 기간과 무관하게 경결·종괴·쉽게 출혈하는 병변·의심스러운 적백색 변화 `구강암` `구강 잠재적 악성 질환`
 * 원인 불명 궤양 또는 백색·붉은 병변이 2주 이상 지속 `구강암` `구강 편평태선`
@@ -72,7 +73,7 @@
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 닦이는 백태, 국소 홍반·유두 위축 `구강 칸디다증`
+* 닦이는 백태, 국소 홍반·유두 위축 `입안 칸디다증`
 * 적절한 평가·치료에도 증상이 지속되거나 진단이 불확실함 `놓친 국소·전신 원인` `난치성 BMS`
 * 중등도 이상의 불안·우울, 수면장애 또는 현저한 일상기능 저하 `우울장애` `불안장애` `불면증`
 * 약물 시작·증량과 시간적으로 관련된 증상 발생 `약물 유발 구강 작열감`
@@ -119,8 +120,8 @@
 
 <mark style="color:cyan;">**확장 검사**</mark> <mark style="color:cyan;">(의심 질환에 따라)</mark>
 
-* ANA, anti-SSA(Ro) ± anti-SSB(La) : 객관적 입마름·안구건조, 타액선 종대 등 Sjögren 증후군 의심 시
-  * anti-SSB 단독 양성은 2016 ACR/EULAR 분류기준의 점수 항목이 아니며, anti-SSA 음성만으로 Sjögren 증후군을 배제하지 않음
+* ANA, anti-SSA(Ro) ± anti-SSB(La) : 객관적 입마름·안구건조, 타액선 종대 등 Sjögren disease 의심 시
+  * anti-SSB 단독 양성은 2016 ACR/EULAR 분류기준의 점수 항목이 아니며, anti-SSA 음성만으로 Sjögren disease를 배제하지 않음
 * [Sialometry](056_-dry-mouth.md#undefined-6) : 객관적 타액 감소 확인 필요시
   * 비자극 전타액 ≤0.1 ㎖/분, 파라핀 저작으로 자극한 전타액 ≤0.7 ㎖/분이면 타액분비저하; 채취법·측정 조건을 확인하고 필요시 같은 조건에서 반복
 * 구강 도말·배양 : 임상적으로 칸디다증이 의심되거나 치료 반응이 불분명할 때
@@ -142,7 +143,7 @@ Clonazepam이나 국소마취제에 대한 반응은 BMS를 확진하거나 말�
 
 #### <mark style="color:$primary;">추가 감별</mark>
 
-<table data-search="false"><thead><tr><th width="216">질환</th><th>감별 포인트</th></tr></thead><tbody><tr><td>구강 칸디다증</td><td>닦이는 백색 위막 또는 국소 홍반·유두 위축; 흡입 스테로이드, 항생제, 틀니, 면역저하 등 위험 인자가 있음</td></tr><tr><td>구강 편평태선·태선양 병변</td><td>망상성 백색선조, 홍반·미란; 필요시 생검</td></tr><tr><td>지도상 혀·위축성 설염</td><td>경계가 분명한 이동성 탈유두 병변 또는 매끈하고 붉은 혀; 영양결핍 등 평가</td></tr><tr><td>접촉 구내염</td><td>치과 재료·치약·향료 노출 부위와 증상의 시간적·해부학적 관련성</td></tr><tr><td>Sjögren 증후군</td><td>안구건조, 객관적 타액 감소, 타액선 종대; anti-SSA/SSB 등</td></tr><tr><td>외상성 삼차·설신경병증</td><td>치과 시술·외상 후 편측 지속통과 감각 저하 또는 이질통</td></tr><tr><td>삼차신경통</td><td>삼차신경 분포의 짧은 전기 쇼크형 편측 발작과 유발점</td></tr><tr><td>설인신경통</td><td>혀 뒤쪽·편도와·인두·귀 부위의 짧고 심한 편측 발작성 통증; 삼키기·말하기·기침 등으로 유발</td></tr><tr><td>지속특발안면통</td><td>구강 점막에 국한되지 않고 신경 분포를 따르지 않는 지속성 안면통</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="216">질환</th><th>감별 포인트</th></tr></thead><tbody><tr><td>입안 칸디다증</td><td>닦이는 백색 위막 또는 국소 홍반·유두 위축; 흡입 스테로이드, 항생제, 틀니, 면역저하 등 위험인자가 있음</td></tr><tr><td>구강 편평태선·태선양 병변</td><td>망상성 백색선조, 홍반·미란; 필요시 생검</td></tr><tr><td>지도상 혀·위축성 설염</td><td>경계가 분명한 이동성 탈유두 병변 또는 매끈하고 붉은 혀; 영양결핍 등 평가</td></tr><tr><td>접촉 구내염</td><td>치과 재료·치약·향료 노출 부위와 증상의 시간적·해부학적 관련성</td></tr><tr><td>Sjögren disease</td><td>안구건조, 객관적 타액 감소, 타액선 종대; anti-SSA/SSB 등</td></tr><tr><td>외상성 삼차·설신경병증</td><td>치과 시술·외상 후 편측 지속통과 감각 저하 또는 이질통</td></tr><tr><td>삼차신경통</td><td>삼차신경 분포의 짧은 전기 쇼크형 편측 발작과 유발점</td></tr><tr><td>설인신경통</td><td>혀 뒤쪽·편도와·인두·귀 부위의 짧고 심한 편측 발작성 통증; 삼키기·말하기·기침 등으로 유발</td></tr><tr><td>지속특발안면통</td><td>구강 점막에 국한되지 않고 신경 분포를 따르지 않는 지속성 안면통</td></tr></tbody></table>
 
 ***
 
@@ -165,7 +166,7 @@ flowchart TD
     T --> U["국소 clonazepam 등<br/>근거·위험 설명 후 <br/>단일 치료 시도"]
     U --> V["반응·부작용 평가<br/>불응·진단 불확실 시 <br/>전문의 의뢰"]
 style A fill:#eee,stroke:#888,stroke-width:2px
-style ER fill:#ffebee,stroke:#e53935,stroke-width:2px
+style ER fill:#f8d7da,stroke:#dc3545,stroke-width:2px
 classDef yellow fill:#fff9c4,stroke:#ffe082
 class EM,B,E,G,R yellow
 classDef sky fill:#e3f2ff,stroke:#2196f3
@@ -197,7 +198,7 @@ class C,D,F,H,I,Q,T,U,V,X sky
 
 * 근거 확실성은 네트워크 메타분석 기준 <mark style="color:$info;">\[J Dent Res 2023]</mark>
 
-## <mark style="color:green;">비약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
+## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
 * 충분한 수분 섭취; 얼음 조각·냉수로 일시적 증상 완화
 * 자극 회피 : 알코올 함유 구강 세정제, SLS 함유 치약(SLS-free 치약으로 교체), 탄산음료·커피, 맵고 뜨겁고 신 음식
@@ -239,7 +240,7 @@ class C,D,F,H,I,Q,T,U,V,X sky
 
 **국소·전신 투여 공통 안전성**
 
-* 국내 금기 : 급성 협우각형 녹내장, 중증 근무력증, 중증 간장애·호흡부전, 약물의존성·알코올 또는 약물남용 등
+* 금기 : 급성 협우각형 녹내장, 중증 근무력증, 중증 간장애·호흡부전, 약물의존성·알코올 또는 약물남용 등
   * 국소 사용도 전신 흡수되므로 해당 위험을 함께 검토
 * 수면무호흡증은 신중 투여 대상이며, 공황장애 치료가 필요한 수면무호흡증 환자는 허가사항상 금기임. BMS에서는 호흡억제 위험을 고려해 대체 치료를 우선 검토
 * opioid와의 병용은 대체 치료가 없는 경우에 한해 최소 용량·최단 기간으로 제한하고 진정·호흡억제를 관찰
@@ -259,7 +260,7 @@ class C,D,F,H,I,Q,T,U,V,X sky
 * BMS 자체에 대한 근거는 불충분하며 통증·수면장애를 고려해 선택적으로 사용
 * amitriptyline 10\~[25](https://www.health.kr/drug/A11A0570A0148) ㎎ hs <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에트라빌</mark>](https://www.health.kr/drug/A11A0570B0082)<mark style="color:blue;">]</mark> 또는 nortriptyline 10\~[25](https://health.kr/drug/A11A1130A0033) ㎎ hs <mark style="color:blue;">\[</mark>[<mark style="color:blue;">센시발</mark>](https://www.health.kr/drug/A11A1130A0032)<mark style="color:blue;">]</mark>
 * 항콜린성 입마름·변비·요폐·인지저하와 기립저혈압이 기존 증상 및 낙상 위험을 악화시킬 수 있어 고령자에서 특히 주의
-* Amitriptyline(에트라빌)은 국내 허가상 녹내장, 전립선비대 등 배뇨장애, 부정맥, 심근경색 회복 초기, 급성 섬망, MAOI 투여 중인 환자 등에서 금기. TCA 과민증·기타 제품 금기도 확인하며, nortriptyline 등 다른 TCA에는 각 제품의 허가사항을 적용(001·027 참조). 입마름에 대한 단순 주의와 투여 금기를 구분
+* Amitriptyline(에트라빌)은 녹내장, 전립선비대 등 배뇨장애, 부정맥, 심근경색 회복 초기, 급성 섬망, MAO 억제제 투여 중인 환자 등에서 금기. TCA 과민증·기타 제품 금기도 확인하며, nortriptyline 등 다른 TCA에는 각 제품의 허가사항을 적용(001·027 참조). 입마름에 대한 단순 주의와 투여 금기를 구분
 
 #### <mark style="color:$primary;">Gabapentinoid</mark>
 
@@ -274,7 +275,7 @@ class C,D,F,H,I,Q,T,U,V,X sky
 * 항산화·신경염증 억제 기전
 * 600 ㎎/day가 주로 연구되었으나 RCT와 메타분석 결과가 불일치하고 근거의 질이 낮음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">치옥타시드</mark>](https://www.health.kr/drug/A11AMMMMM1077)<mark style="color:blue;">]</mark>
 * 충분한 설명 후 선택적으로 단독 시도할 수 있으나 clonazepam과의 일률적 초기 병합은 권하지 않음; 위장관 증상·두통에 주의
-* 국내 제품 용법 : 성인 600 ㎎ qd, 충분한 물과 함께 아침식사 약 30분 전 복용
+* 제품 용법 : 성인 600 ㎎ qd, 충분한 물과 함께 아침식사 약 30분 전 복용
 * 철분·마그네슘 제제 및 우유 등 금속 함유 제품과 동시 복용하지 않음; 아침에 복용했다면 철분·마그네슘 제제는 점심이나 저녁에 복용
 * 인슐린·경구 혈당강하제 병용 시 혈당 감소 작용이 증가할 수 있음. 별도로, 당뇨병이 없는 사람에서도 드물게 인슐린 자가면역 증후군에 의한 저혈당(동아시아인에서 보고 多)이 생길 수 있어 의심 증상 발생 시 중단·평가 <mark style="color:$info;">\[EFSA 2021; Health Canada 2016]</mark>
 
@@ -288,7 +289,7 @@ class C,D,F,H,I,Q,T,U,V,X sky
 
 * TRPV1 탈감작 기전; 소규모 연구에서 효과 신호가 있으나 초기 작열감·위장관 부작용으로 순응도가 낮음. 2026년 체계적 문헌고찰에서도 근거 확실성은 낮음\~매우 낮음으로 평가됨 <mark style="color:$info;">\[J Oral Rehabil 2026]</mark>
 * 표준화된 구강용 농도·증량법이 확립되지 않았으므로 임의 희석 프로토콜을 일반 처방으로 제시하지 않음
-* 국내 구강용 제제 미허가; 전문의 감독하의 시험적 사용에 해당
+* 구강용 제제 미허가; 전문의 감독하의 시험적 사용에 해당
 
 #### <mark style="color:$primary;">영양 보충</mark>
 
@@ -304,7 +305,7 @@ class C,D,F,H,I,Q,T,U,V,X sky
 * 구강내과·구강악안면외과 또는 구강안면통증 전문 진료 의뢰; QST 등 전문 검사를 선택적으로 고려
 * photobiomodulation(저출력 레이저) : 효과 신호가 있으나 프로토콜이 표준화되지 않았고 근거 확실성이 낮아 숙련된 기관에서 고려
   * 2025년 평가자 눈가림 RCT(128명)에서 구강 냉각요법 병합의 통증 개선 신호가 보고됨. 약물 대조군은 mecobalamin+중탄산나트륨 가글이었으며 clonazepam 대비 우월성을 입증한 연구는 아님; 표준 1차 치료로 일반화하지 않음 <mark style="color:$info;">\[BMC Med 2025]</mark>
-* clonazepam 조제 용액·gel : 일부 연구가 있으나 표준화된 국내 시판 구강용 제제는 없음
+* clonazepam 조제 용액·gel : 일부 연구가 있으나 표준화된 시판 구강용 제제는 없음
 * gabapentinoid와 항우울제 병용은 각각의 독립 적응증, 단독 치료 반응과 상호 부작용을 검토한 뒤 제한적으로 고려
 * low-dose naltrexone과 호르몬 치료는 BMS 치료 근거가 불충분하여 일상적으로 권하지 않음; 폐경호르몬요법은 BMS가 아닌 독립적인 폐경 치료 적응증에 따라 결정
 
@@ -336,9 +337,9 @@ class C,D,F,H,I,Q,T,U,V,X sky
 > 리보트릴 0.5 ㎎/T  2T  tid  × 14일 (구강 국소 적용 후 뱉음)
 > ```
 >
-> 약제 정보: [리보트릴·0.5 ㎎](https://www.health.kr/drug/A11ABBBBB1153)
+> 약제 정보: [<mark style="color:blue;">리보트릴 0.5 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1153)
 >
-> _✽원시험은 1 ㎎ 정제 1정을 사용했으며, 위 처방은 국내 0.5 ㎎ 정제 2정으로 총량을 맞춘 적용 예임. 입 안에서 천천히 녹여 침을 통증 부위에 3분간 머금은 뒤 반드시 뱉음. 물 5\~10 ㎖에 희석하는 방법과 동일한 근거가 아님. 국소·전신 투여 공통 금기와 호흡억제 위험을 검토하고 1\~2주 후 통증·부작용을 평가; 뱉어도 전신 흡수·졸림·의존 가능성이 있음을 설명_
+> _✽원시험은 1 ㎎ 정제 1정을 사용했으며, 위 처방은 0.5 ㎎ 정제 2정으로 총량을 맞춘 적용 예임. 입 안에서 천천히 녹여 침을 통증 부위에 3분간 머금은 뒤 반드시 뱉음. 물 5\~10 ㎖에 희석하는 방법과 동일한 근거가 아님. 국소·전신 투여 공통 금기와 호흡억제 위험을 검토하고 1\~2주 후 통증·부작용을 평가; 뱉어도 전신 흡수·졸림·의존 가능성이 있음을 설명_
 
 > **처방례 2.** 국소 clonazepam 사용이 어렵고 단기간 전신 투여를 선택한 경우(허가 외 사용)
 >
@@ -346,9 +347,9 @@ class C,D,F,H,I,Q,T,U,V,X sky
 > 리보트릴 0.5 ㎎/T  0.5~1T  hs
 > ```
 >
-> 약제 정보: [리보트릴·0.5 ㎎](https://www.health.kr/drug/A11ABBBBB1153)
+> 약제 정보: [<mark style="color:blue;">리보트릴 0.5 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1153)
 >
-> _✽국소 투여보다 효과적이라는 근거는 없음. 중증 간장애·호흡부전 등 국내 금기를 확인하고, 수면무호흡증에서는 대체 치료를 우선 검토. 고령자·낙상 위험 환자는 특히 주의하며 최소 용량·단기간 사용. Opioid와 병용은 대체 치료가 없는 경우에 한해 제한하고 알코올 병용 회피_
+> _✽국소 투여보다 효과적이라는 근거는 없음. 중증 간장애·호흡부전 등 금기를 확인하고, 수면무호흡증에서는 대체 치료를 우선 검토. 고령자·낙상 위험 환자는 특히 주의하며 최소 용량·단기간 사용. Opioid와 병용은 대체 치료가 없는 경우에 한해 제한하고 알코올 병용 회피_
 
 > **처방례 3.** 주요우울장애·범불안장애·당뇨병성 말초신경병증성 통증 등 독립 적응증 동반
 >
@@ -356,7 +357,7 @@ class C,D,F,H,I,Q,T,U,V,X sky
 > 듀로셉톨 30 ㎎/캡슐  1캡슐  qd (초기 1~2주) → 필요시 60 ㎎으로 증량
 > ```
 >
-> 약제 정보: [듀로셉톨·30 ㎎](https://www.health.kr/drug/2014063000024)
+> 약제 정보: [<mark style="color:blue;">듀로셉톨 30 ㎎</mark>](https://www.health.kr/drug/2014063000024)
 >
 > _✽BMS만을 위한 표준 1차 처방이 아님. 독립 적응증·내약성에 따라 용량과 증량 시점을 결정. 간질환, CrCl ＜30 ㎖/min·투석, 조절되지 않는 고혈압, 조절되지 않는 협우각 녹내장, MAO 억제제 관련 금기를 확인. 오심·입마름·혈압·중단 증후군 등을 관찰_
 
@@ -366,7 +367,7 @@ class C,D,F,H,I,Q,T,U,V,X sky
 > 뉴론틴 100 ㎎/캡슐  1캡슐  hs
 > ```
 >
-> 약제 정보: [뉴론틴·100 ㎎](https://www.health.kr/drug/A11ABBBBB1033)
+> 약제 정보: [<mark style="color:blue;">뉴론틴 100 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1033)
 >
 > _✽반응과 내약성에 따라 서서히 증량. 신기능에 따라 감량하고 졸림·어지럼·낙상에 주의. Clonazepam·opioid 등 진정제 병용 시 호흡억제 위험을 확인하고, 정기 복용 후 중단은 최소 1주 이상에 걸쳐 감량하는 등 개별 계획을 따름_
 
@@ -441,12 +442,13 @@ class C,D,F,H,I,Q,T,U,V,X sky
 * de Andrade Silva AP, et al. Is Capsaicin Effective in Relieving the Symptoms of Burning Mouth Syndrome? A Systematic Review. J Oral Rehabil. 2026;53(10):1985-1996. [원문](https://doi.org/10.1111/joor.70275)
 * EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA). Scientific opinion on the relationship between intake of alpha-lipoic acid (thioctic acid) and the risk of insulin autoimmune syndrome. EFSA J. 2021;19(6):6577. [원문](https://doi.org/10.2903/j.efsa.2021.6577)
 * Health Canada. Summary Safety Review - Alpha Lipoic Acid - Assessing the Potential Risk of Low Blood Sugar (Hypoglycemic Episodes). 2016. [안전성 검토](https://www.canada.ca/en/health-canada/services/drugs-health-products/medeffect-canada/safety-reviews/summary-safety-review-alpha-lipoic-acid-assessing-potential-risk-low-blood-sugar-hypoglycemic.html)
+* [Mackie SL, et al. BSR guideline on diagnosis and treatment of giant cell arteritis. Rheumatology. 2020;59(3):e1-e23.](https://doi.org/10.1093/rheumatology/kez672) - 턱·혀 파행과 시각 증상, 신속 평가.
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인; amitriptyline의 제품별 금기와 국소 clonazepam을 포함한 허가 외 사용의 안전성 확인
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인; amitriptyline의 제품별 금기와 국소 clonazepam을 포함한 허가 외 사용의 안전성 확인
 * [FDA. Gabapentin·pregabalin: Serious Breathing Problems. 2019.](https://www.fda.gov/safety/medical-product-safety-information/neurontin-gralise-horizant-gabapentin-and-lyrica-lyrica-cr-pregabalin-drug-safety-communication) - 중추신경 억제제 병용 및 호흡억제 위험.
-* [Mackie SL, et al. BSR guideline on diagnosis and treatment of giant cell arteritis. Rheumatology. 2020;59(3):e1-e23.](https://doi.org/10.1093/rheumatology/kez672) - 턱·혀 파행과 시각 증상, 신속 평가.
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 

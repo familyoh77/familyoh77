@@ -5,9 +5,9 @@
 * 입술, 잇몸, 혀, 볼, 구강 천정/바닥 등 입안 구조물 점막의 염증
 * 보통 붉게 부어오름, 간혹 궤양 또는 출혈 발생
 * 국소 손상/자극에 의해 발생; 간혹 전신 질환의 증상으로 발생
-* 일차 진료에서 흔히 접하는 아형 : 외상성 궤양, 아프타 궤양(재발성 아프타성 구내염), 헤르페스 잇몸구내염, 구강 칸디다증, 치은염; 드물게 베체트병·PFAPA 증후군 등 전신 질환과 관련
+* 일차진료에서 흔히 접하는 아형 : 외상성 궤양, 아프타 궤양(재발성 아프타성 구내염), 헤르페스 잇몸구내염, 입안 칸디다증, 치은염; 드물게 베체트병·PFAPA 증후군 등 전신 질환과 관련
 
-## <mark style="color:green;">원인 및 위험 인자</mark>
+## <mark style="color:green;">원인 및 위험인자</mark>
 
 * 외상, 구강 건조, 불량한 구강 위생
 * 흡연·음주 : 구강암 및 여러 구강 병변의 위험인자
@@ -17,7 +17,7 @@
 * 감염
   * 바이러스 : herpetic stomatitis, herpangina, 수족구병, HIV 급성 감염, 엠폭스(mpox; 구강·입술 주위 병변이 첫 증상일 수 있음)
   * 세균 : 성홍열, 매독
-  * 진균 : 구강 칸디다증
+  * 진균 : 입안 칸디다증 (☞ [입안 칸디다증](055_-oral-candidiasis.md))
 * 전신·면역매개 질환 : 크론병, 베체트병, SLE, 셀리악병, 구강 편평태선, 천포창/점막 유천포창, erythema multiforme
 * 혈액 질환 : leukemia, cyclic neutropenia, 약물 유발 무과립구증
 * 호르몬 변화 : 월경, 임신
@@ -32,7 +32,7 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 호흡 곤란, 침을 삼키지 못할 정도의 연하 곤란, 혀·구강저의 급격한 부종 `혈관부종` `아나필락시스` `구강저 연조직염`
+* 호흡곤란, 침을 삼키지 못할 정도의 연하곤란, 혀·구강저의 급격한 부종 `혈관부종` `아나필락시스` `구강저 연조직염`
 * 발열을 동반한 광범위 구강 수포·미란과 눈 또는 생식기 점막 침범(피부 병변이 뚜렷하지 않을 수 있음) `SJS/TEN` `RIME`
 * 경구 섭취 불가로 인한 심한 탈수(특히 소아·고령자) `중증 헤르페스 잇몸구내염`
 * methotrexate 복용 중 새로 발생한 광범위·중증 구내염, 발열, 출혈 또는 멍 `methotrexate 독성` `골수억제`
@@ -40,10 +40,10 @@
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* 기간과 무관하게 경결(induration), 말린 듯 솟은 경계, 쉽게 출혈하는 적색·백색반, 경부 림프절병증, 감각 저하, 진행성 연하 곤란 또는 체중 감소를 동반한 구강 병변 `구강암`
+* **(당일)** 구강 궤양 + 통증·눈부심·시력 저하를 동반한 눈 충혈 `포도막염` `베체트병`
+* 기간과 무관하게 경결(induration), 말린 듯 솟은 경계, 쉽게 출혈하는 적색·백색반, 경부 림프절병증, 감각 저하, 진행성 연하곤란 또는 체중 감소를 동반한 구강 병변 `구강암`
 * 원인 불명의 단일 궤양이 3주 이상 지속 `구강암`
 * 구강 궤양 + 생식기 궤양·피부 병변 `베체트병`
-* **(당일)** 구강 궤양 + 통증·눈부심·시력 저하를 동반한 눈 충혈 `포도막염` `베체트병`
 * 면역 저하자(HIV, 항암치료 중, 고용량 스테로이드 복용)에서 발생한 광범위 또는 심한 구내염 `중증 HSV 감염` `칸디다증` `호중구감소증`
 * 반복되는 수포·미란, 박리성 치은염 또는 눈·피부 병변 `미란형 구강 편평태선` `천포창` `점막 유천포창`
 * 치간 유두의 괴사·궤양, 심한 잇몸 통증·출혈, 구취, 발열 `괴사성 치은염`
@@ -75,11 +75,11 @@
 
 ### <mark style="color:orange;">구강 병변 감별</mark>
 
-<table data-search="false"><thead><tr><th width="111">질환</th><th width="90">초기 병변</th><th width="128">특징적 소견</th><th width="128">호발 부위</th><th width="90">통증</th><th width="118">경과</th><th>감별 포인트</th></tr></thead><tbody><tr><td><strong>아프타 궤양</strong></td><td>바로 궤양</td><td>황백색~회색 위막, 붉은 경계, 둥글고 뚜렷함</td><td>비각화 점막(볼, 입술 안쪽, 혀 측면·아랫면)</td><td>매우 심함</td><td>소아프타는 1~2주 내 자연 치유, 재발 반복</td><td>수포 없음, 비각화 점막, 국소 스테로이드 반응</td></tr><tr><td><strong>헤르페스(HSV)</strong></td><td>수포 → 궤양</td><td>군집된 소수포, 파열 후 얕은 궤양; 초감염은 급성 미만성 치은염</td><td>면역 정상자의 재발성 구강 내 HSV는 주로 각화 점막; 초감염은 구강 전반 침범 가능</td><td>심함</td><td>1~2주; 초감염 시 발열·림프절병증</td><td>수포 병력, 전염성; 초감염과 재발의 분포가 다름</td></tr><tr><td><strong>구강 칸디다증</strong></td><td>흰색 plaque 또는 홍반</td><td>위막성은 닦아내면 벗겨지고 그 아래 발적·미란; 홍반성(위축성)·의치성은 흰 막 없이 발적·작열감</td><td>혀, 볼 점막, 구개, 의치 접촉면, 구각</td><td>화끈거림</td><td>항진균 치료에 반응</td><td>흡입 스테로이드, 당뇨병, 항생제, 틀니 등 위험인자 확인</td></tr><tr><td><strong>구강 편평태선(OLP)</strong></td><td>레이스 모양 흰 병변</td><td>양측성 망상형 흰 선조(Wickham striae), 만성 경과</td><td>양측 볼 점막</td><td>미란형은 심함</td><td>만성, 수개월~수년</td><td>구강 잠재적 악성 질환; 미란·경결·지속 궤양은 생검</td></tr><tr><td><strong>백반증/홍반증</strong></td><td>흰색 또는 붉은 판</td><td>닦이지 않음, 불규칙 경계</td><td>혀 측면, 구강저</td><td>초기 무통증</td><td>지속·악화</td><td>특히 홍반증은 신속 의뢰·생검 고려</td></tr><tr><td><strong>구강암(SCC)</strong></td><td>궤양/종괴</td><td>경결, 말린 듯 솟은 경계, 쉽게 출혈</td><td>혀 측면, 구강저, 잇몸</td><td>초기 무통 → 진행 시 통증</td><td>지속 악화</td><td>3주 이상 비치유 또는 의심 소견·경부 림프절병증 → 신속 의뢰</td></tr><tr><td><strong>약물 유발 궤양</strong></td><td>궤양</td><td>약물 시작·증량 후 발생, 비전형적 위치 가능</td><td>다양</td><td>다양</td><td>원인 교정 후 호전</td><td>nicorandil, bisphosphonate 점막 접촉, methotrexate, ICI, mTOR 억제제, 무과립구증 유발 약물 확인</td></tr><tr><td><strong>베체트병</strong></td><td>아프타 유사 궤양</td><td>반복성 구강·생식기 궤양</td><td>비각화 점막</td><td>심함</td><td>반복 재발</td><td>포도막염, 피부·혈관·신경 병변 확인</td></tr><tr><td><strong>Erythema multiforme</strong></td><td>홍반 → 수포·미란</td><td>입술의 출혈성 가피(hemorrhagic crust), 피부의 동심원성 target lesion</td><td>입술, 구강 전반</td><td>심함</td><td>급성, 재발 가능</td><td>HSV 감염 후 발생 가능; 광범위 피부 박리·전신 증상은 SJS/TEN 감별</td></tr><tr><td><strong>SJS/TEN·RIME</strong></td><td>미란/수포</td><td>광범위·다발성 점막 침범; SJS/TEN은 피부 병변 동반, RIME은 피부 병변이 적거나 없을 수 있음 <mark style="color:$info;">[Microorganisms 2026]</mark></td><td>광범위</td><td>심함</td><td>급성 악화</td><td>발열과 광범위 구강 병변, 눈 또는 생식기 점막 침범 → 응급 평가; 피부 병변이 없어도 RIME 고려</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="111">질환</th><th width="90">초기 병변</th><th width="128">특징적 소견</th><th width="128">호발 부위</th><th width="90">통증</th><th width="118">경과</th><th>감별 포인트</th></tr></thead><tbody><tr><td><strong>아프타 궤양</strong></td><td>바로 궤양</td><td>황백색~회색 위막, 붉은 경계, 둥글고 뚜렷함</td><td>비각화 점막(볼, 입술 안쪽, 혀 측면·아랫면)</td><td>매우 심함</td><td>소아프타는 1~2주 내 자연 치유, 재발 반복</td><td>수포 없음, 비각화 점막, 국소 스테로이드 반응</td></tr><tr><td><strong>헤르페스(HSV)</strong></td><td>수포 → 궤양</td><td>군집된 소수포, 파열 후 얕은 궤양; 초감염은 급성 미만성 치은염</td><td>면역 정상자의 재발성 구강 내 HSV는 주로 각화 점막; 초감염은 구강 전반 침범 가능</td><td>심함</td><td>1~2주; 초감염 시 발열·림프절병증</td><td>수포 병력, 전염성; 초감염과 재발의 분포가 다름</td></tr><tr><td><strong>입안 칸디다증</strong></td><td>흰색 plaque 또는 홍반</td><td>위막성은 닦아내면 벗겨지고 그 아래 발적·미란; 홍반성(위축성)·의치성은 흰 막 없이 발적·작열감</td><td>혀, 볼 점막, 구개, 의치 접촉면, 구각</td><td>화끈거림</td><td>항진균 치료에 반응</td><td>흡입 스테로이드, 당뇨병, 항생제, 틀니 등 위험인자 확인</td></tr><tr><td><strong>구강 편평태선(OLP)</strong></td><td>레이스 모양 흰 병변</td><td>양측성 망상형 흰 선조(Wickham striae), 만성 경과</td><td>양측 볼 점막</td><td>미란형은 심함</td><td>만성, 수개월~수년</td><td>구강 잠재적 악성 질환; 미란·경결·지속 궤양은 생검</td></tr><tr><td><strong>백반증/홍반증</strong></td><td>흰색 또는 붉은 판</td><td>닦이지 않음, 불규칙 경계</td><td>혀 측면, 구강저</td><td>초기 무통증</td><td>지속·악화</td><td>특히 홍반증은 신속 의뢰·생검 고려</td></tr><tr><td><strong>구강암(SCC)</strong></td><td>궤양/종괴</td><td>경결, 말린 듯 솟은 경계, 쉽게 출혈</td><td>혀 측면, 구강저, 잇몸</td><td>초기 무통 → 진행 시 통증</td><td>지속 악화</td><td>3주 이상 비치유 또는 의심 소견·경부 림프절병증 → 신속 의뢰</td></tr><tr><td><strong>약물 유발 궤양</strong></td><td>궤양</td><td>약물 시작·증량 후 발생, 비전형적 위치 가능</td><td>다양</td><td>다양</td><td>원인 교정 후 호전</td><td>nicorandil, bisphosphonate 점막 접촉, methotrexate, ICI, mTOR 억제제, 무과립구증 유발 약물 확인</td></tr><tr><td><strong>베체트병</strong></td><td>아프타 유사 궤양</td><td>반복성 구강·생식기 궤양</td><td>비각화 점막</td><td>심함</td><td>반복 재발</td><td>포도막염, 피부·혈관·신경 병변 확인</td></tr><tr><td><strong>Erythema multiforme</strong></td><td>홍반 → 수포·미란</td><td>입술의 출혈성 가피(hemorrhagic crust), 피부의 동심원성 target lesion</td><td>입술, 구강 전반</td><td>심함</td><td>급성, 재발 가능</td><td>HSV 감염 후 발생 가능; 광범위 피부 박리·전신 증상은 SJS/TEN 감별</td></tr><tr><td><strong>SJS/TEN·RIME</strong></td><td>미란/수포</td><td>광범위·다발성 점막 침범; SJS/TEN은 피부 병변 동반, RIME은 피부 병변이 적거나 없을 수 있음 <mark style="color:$info;">[Microorganisms 2026]</mark></td><td>광범위</td><td>심함</td><td>급성 악화</td><td>발열과 광범위 구강 병변, 눈 또는 생식기 점막 침범 → 응급 평가; 피부 병변이 없어도 RIME 고려</td></tr></tbody></table>
 
 > _SJS/TEN = Stevens‐Johnson Syndrome/Toxic Epidermal Necrolysis; RIME = Reactive infectious mucocutaneous eruption_
 
-* **구강 칸디다증(아구창)** : 아프타 궤양과 감별이 필요한 흔한 질환
+* **입안 칸디다증(아구창)** : 아프타 궤양과 감별이 필요한 흔한 질환
   * 스테로이드 흡입제 사용, 당뇨, 항생제 복용, 고령, 틀니 착용자에서 호발
   * 위막성은 흰색 반점/막이 특징이나 닦아내면 벗겨지며 그 아래 발적이 남음(아프타 궤양은 닦이지 않는 궤양)
   * 홍반성(위축성)·의치성 칸디다증은 흰 막 없이 발적·작열감만 보일 수 있음
@@ -104,7 +104,7 @@
 
 **경과 및 임상 아형**
 
-<table><thead><tr><th width="122">아형</th><th width="82">빈도</th><th width="115">크기</th><th width="192">경과</th><th>특징</th></tr></thead><tbody><tr><td><strong>Minor</strong><br>(소아프타)</td><td>＞80%</td><td>＜10 ㎜</td><td>7~14일, 흉터 없이 치유</td><td>가장 흔한 형태</td></tr><tr><td><strong>Major</strong><br>(대아프타)</td><td>~15%</td><td>＞10 ㎜</td><td>수 주~수개월, 흉터(scarring) 가능</td><td>깊고 불규칙한 경계; 베체트병·크론병 감별 필요</td></tr><tr><td><strong>Herpetiform</strong><br>(포진형)</td><td>~5%</td><td>1~3 ㎜,<br>수십 개 군집</td><td>1~2주</td><td>HSV와 무관하나 형태 유사; 합쳐져 큰 궤양 형성 가능</td></tr></tbody></table>
+<table><thead><tr><th width="122">아형</th><th width="82">빈도</th><th width="115">크기</th><th width="192">경과</th><th>특징</th></tr></thead><tbody><tr><td><strong>Minor</strong><br>(소아프타)</td><td>약 80\~85%</td><td>＜10 ㎜</td><td>7~14일, 흉터 없이 치유</td><td>가장 흔한 형태</td></tr><tr><td><strong>Major</strong><br>(대아프타)</td><td>약 10\~15%</td><td>＞10 ㎜</td><td>수 주~수개월, 흉터(scarring) 가능</td><td>깊고 불규칙한 경계; 베체트병·크론병 감별 필요</td></tr><tr><td><strong>Herpetiform</strong><br>(포진형)</td><td>약 5\~10%</td><td>1~3 ㎜,<br>수십 개 군집</td><td>1~2주</td><td>HSV와 무관하나 형태 유사; 합쳐져 큰 궤양 형성 가능</td></tr></tbody></table>
 
 * Complex aphthosis : 거의 연속적으로 ≥3개의 구강 아프타가 존재하거나, 베체트병 없이 구강·생식기 아프타가 반복되는 경우
 * 신체 다른 부위의 궤양·눈·피부 병변 여부를 확인(베체트병 등 감별)
@@ -114,7 +114,7 @@
 * 정확한 원인은 불명; 여러 요소가 복합적으로 관여
 * 유전적 소인(가족력 약 40%), 점막 국소 면역 이상(Th1·TNF-α 매개 세포성 면역)에 국소 외상·스트레스 등 유발 요인이 더해져 발생하는 것으로 추정
 
-#### <mark style="color:$primary;">위험 인자</mark>
+#### <mark style="color:$primary;">위험인자</mark>
 
 * 유전
 * 국소 외상 : 치아, 틀니, 칫솔
@@ -125,7 +125,7 @@
 * 영양 결핍 : 철분, 아연, Vit B(엽산 등)
 * 금연 직후
 * 약물 : alendronate, methotrexate; NSAID, β-차단제(관련 보고)
-* 동반 질환 : homocysteinemia, neutropenia, 빈혈, 면역 반응 이상, 알레르기, IBD, Behçet 병
+* 동반 질환 : hyperhomocysteinemia(고호모시스테인혈증), neutropenia, 빈혈, 면역 반응 이상, 알레르기, IBD, Behçet 병
 
 ### <mark style="color:orange;">임상 양상</mark>
 
@@ -245,7 +245,7 @@
 * 약물 : CCB, phenytoin, cyclosporine 등은 치은 비대를 유발하여 치태 축적을 악화할 수 있음
 * 영양 결핍 : 중증 Vit C 결핍 등은 치은 출혈·염증의 감별 원인
 
-#### <mark style="color:$primary;">위험 인자</mark>
+#### <mark style="color:$primary;">위험인자</mark>
 
 * 불결한 구강 위생(예: 부적절한 칫솔질), 흡연
 * 부정 교합, 치열 이상, 틀니/교정기 착용, 맹출 중인 치아
@@ -284,7 +284,7 @@ style A fill:#eee,stroke:#888,stroke-width:2px
 style RAS fill:#eee,stroke:#888,stroke-width:2px
 classDef yellow fill:#fff9c4,stroke:#ffe082
 class EM,PRE,DIFF,EXP yellow
-classDef red fill:#ffebee,stroke:#e53935
+classDef red fill:#f8d7da,stroke:#dc3545
 class ER red
 classDef sky fill:#e3f2ff,stroke:#2196f3
 class HSV,ENT,CAND,TRAUMA,DRUG sky
@@ -314,7 +314,9 @@ classDef blue fill:#d0e8ff,stroke:#1a6abf
 class REFER,FOLLOW blue
 ```
 
-구강 궤양 감별 및 재발성 아프타 궤양(RAS) 진단·치료 알고리듬. 저자 재구성(참고 문헌: NICE NG12; EULAR 2025 update, 2026; IDSA 2016).
+<p align="center"><strong>구강 궤양 감별 및 재발성 아프타 궤양(RAS) 진단·치료 알고리듬</strong></p>
+
+<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : NICE NG12; EULAR 2025 update, 2026; IDSA 2016)</mark></em></p>
 
 ***
 
@@ -327,7 +329,7 @@ class REFER,FOLLOW blue
 * 좋은 영양 섭취, 좋은 구강 위생, 외상 주의
 * 아형별 치료 전략 상이 - 헤르페스성에서는 항바이러스제 없이 스테로이드 단독 사용 금지
 
-## <mark style="color:green;">비약물 치료</mark>
+## <mark style="color:green;">비-약물 치료</mark>
 
 * 금연
   * 금연 직후 일시적으로 아프타 궤양이 늘 수 있으나 금연을 중단할 이유는 아님
@@ -342,14 +344,14 @@ class REFER,FOLLOW blue
   * 알코올 함유 구강 린스의 장기 사용은 점막 건조·자극을 악화시킬 수 있어 반복성 구내염 환자에서 비권장
 
 {% hint style="info" %}
-**항암·방사선 치료에 의한 구강점막염(oral mucositis)** <mark style="color:$info;">\[Cancer 2020]</mark>
+**항암·방사선 치료에 의한 구강점막염(oral mucositis)** <mark style="color:$info;">\[MASCC/ISOO 2020]</mark>
 
 * 기본 구강 관리 : 부드러운 칫솔질과 구강 청결 유지. 생리 식염수 또는 베이킹소다 가글은 구강 청결·편안함을 위한 보조 관리로 고려할 수 있으나 구강점막염 자체의 예방·치료 효과를 확정할 근거는 부족
 * 두경부 방사선 치료(＜50 Gy) 환자의 예방 : benzydamine 가글 권고. 방사선·항암 병용 치료에서도 예방 목적으로 고려할 수 있으나 권고 강도는 상대적으로 낮음
 * 구강 냉각요법(oral cryotherapy) : bolus 5-FU 투여 중 30분간 적용; 고용량 melphalan을 포함한 전처치 후 자가 조혈모세포이식 환자에서도 예방 목적으로 권고하며 구체적 시행은 해당 치료 프로토콜에 따름
 * 두경부 방사선 치료 환자의 구강점막염 예방 목적 chlorhexidine 사용은 권고하지 않음
 * mTOR 억제제(everolimus) 구내염 : 종양내과 치료 계획에 따라 dexamethasone 가글을 예방 또는 증상 발생 시 조기 치료로 고려
-  * SWISH 예방 요법 예 : everolimus 시작 시부터 알코올 무함유 dexamethasone 0.5 ㎎/5 ㎖ 용액 10 ㎖를 2분간 머금은 뒤 뱉기, 1일 4회 × 8주; 단일군 2상 연구에 근거하며 국내 조제 가능 여부 확인 <mark style="color:$info;">\[Lancet Oncol 2017]</mark>
+  * SWISH 예방 요법 예 : everolimus 시작 시부터 알코올 무함유 dexamethasone 0.5 ㎎/5 ㎖ 용액 10 ㎖를 2분간 머금은 뒤 뱉기, 1일 4회 × 8주; 단일군 2상 연구에 근거하며 조제 가능 여부 확인 <mark style="color:$info;">\[Lancet Oncol 2017]</mark>
   * MIST 무작위시험에서는 예방 투여가 첫 구강 통증 발생 시 시작하는 전략보다 우월함을 입증하지 못함. 등록 부진으로 39명 무작위배정 후 등록을 조기 종료하여 해석에 제한이 있으며 모든 환자에서 예방 투여의 우월성을 단정하지 않음 <mark style="color:$info;">\[Semin Oncol 2023]</mark>
 * 혀 백태 관리
   * 부드러운 칫솔이나 적신 거즈로 자주 닦기
@@ -392,13 +394,12 @@ class REFER,FOLLOW blue
   * 식전 사용을 일률적으로 권하지 않으며, 입안·목의 감각 저하나 삼킴 이상이 있으면 감각이 회복될 때까지 음식·음료 섭취를 피함
 * 소아 감염성 구강 궤양에서 국소 lidocaine의 수분 섭취량 개선 효과는 확립되지 않음. 경구 진통제와 수분 공급이 기본이며, 연령상 사용 가능한 제품도 소아에게 자동 대체 처방하지 않음 <mark style="color:$info;">\[Ann Emerg Med 2014]</mark>
 * lidocaine 0.5%/cetylpyridinium 겔 <mark style="color:blue;">\[[페리톡겔](https://www.health.kr/drug/2020021800004)]</mark> : 소량을 통증 부위에 도포하고 20분 후에도 통증이 지속되면 1회 추가 가능, 이후 3시간 이상 간격; 5개월 미만 영아 사용 금지, 소아는 보호자 감독하 사용
-* 카밀레화틴크/lidocaine <mark style="color:blue;">\[[카미스타드엔겔](https://health.kr/drug/2015111800007)]</mark> : ≥12세에서 1회 약 0.5 ㎝, 1일 3회; 임부·수유부 금기
+* 카밀레화틴크/lidocaine <mark style="color:blue;">\[[카미스타드엔겔](https://health.kr/drug/2015111800007)]</mark> : ≥12세에서 1회 약 0.5 ㎝, 1일 3회
 
 #### <mark style="color:$primary;">점막 보호제</mark>
 
 * 일부 연구에서 약간의 증상 완화 및 점막 재생 효과
-* sucralfate 액 : 점막 보호 기전; RAS에서 근거가 일관되지 않으며 구강 린스는 허가 외 사용
-  * 5\~10 ㎖를 1\~2분 린스 후 뱉는 방법을 선택적으로 고려 <mark style="color:blue;">\[아루사루민]</mark>
+* sucralfate 액 : 점막 보호 기전; RAS에서 근거가 일관되지 않으며 구강 린스는 허가 외 사용. 유통 제품 확인 안 됨
 * rebamipide : 일본 중심의 제한적 자료가 있으며 RAS 치료는 허가 외 사용 <mark style="color:blue;">\[[무코스타](https://www.health.kr/drug/A11A4270A0014)]</mark>; routine 권고하지 않음
 * 제산제+diphenhydramine 혼합액 등 이른바 magic mouthwash는 조성·안정성·효과가 일정하지 않고 전신 흡수 위험이 있어 routine 처방하지 않음
 
@@ -442,34 +443,23 @@ class REFER,FOLLOW blue
 * 소아 중증 초감염 : 증상 시작 72시간 이내라면 acyclovir 15 ㎎/㎏/회(최대 200 ㎎/회) 1일 5회 × 7일을 고려 <mark style="color:blue;">\[[지나시드건조시럽](https://www.health.kr/drug/A11A1070A0295)]</mark>(80 ㎎/㎖)
   * 허가 용법은 2세 이상 - 1회 200 ㎎, 2세 미만 - 1회 100 ㎎, 1일 5회 × 5일(중증 초감염은 연장 가능)
 * 성인 초감염/첫 임상 발현 : acyclovir 400 ㎎(200 ㎎ 2정) tid <mark style="color:blue;">\[[메노바](https://www.health.kr/drug/A11ABBBBB1184)]</mark> 또는 valacyclovir 1 g bid <mark style="color:blue;">\[[발트렉스](https://www.health.kr/drug/A11ACCCCC0036)]</mark> × 7\~10일을 고려
-  * acyclovir 400 ㎎ tid는 문헌에 근거한 대체 용법으로 국내 기본 허가 용법과 다름. 메노바정의 단순포진 치료 허가 용법은 200 ㎎씩 1일 5회 × 5일이며 중증 초발성 감염은 연장 가능
-  * valacyclovir의 초감염 잇몸구내염 치료는 국내 허가 외 사용이며 임상 반응과 신기능에 따라 조절
+  * acyclovir 400 ㎎ tid는 문헌에 근거한 대체 용법으로 기본 허가 용법과 다름. 메노바정의 단순포진 치료 허가 용법은 200 ㎎씩 1일 5회 × 5일이며 중증 초발성 감염은 연장 가능
+  * valacyclovir의 초감염 잇몸구내염 치료는 허가 외 사용이며 임상 반응과 신기능에 따라 조절
 * 성인 재발성 구순포진 : valacyclovir 2 g q12h 2회 × 1일 또는 acyclovir 400 ㎎(200 ㎎ 2정) tid × 5일
-  * acyclovir 400 ㎎ tid는 국내 허가 용법과 다름(위 참조)
+  * acyclovir 400 ㎎ tid는 허가 용법과 다름(위 참조)
   * famciclovir 1,500 ㎎ <mark style="color:blue;">\[[팜비어](https://www.health.kr/drug/A11AOOOOO8275)]</mark> 1회 요법도 국외 근거가 있으나 허가 적응증은 대상포진·생식기포진이므로 구순포진 치료는 허가 외 사용
   * 재발성 구순포진 요법을 초감염 잇몸구내염에 적용하지 않음
 * 면역 저하자에서 심한 경우 : 정주용 acyclovir 고려, 전문의 의뢰
 
-### <mark style="color:orange;">구강 칸디다증</mark>
+### <mark style="color:orange;">입안 칸디다증</mark>
 
-* 유발요인 교정 : 흡입 스테로이드 사용 후 물로 헹구기, 항생제 필요성 재검토, 구강 건조·당뇨병 관리, 의치의 매일 세척·야간 제거
-* 경증 : nystatin 현탁액 100,000 U/㎖ <mark style="color:blue;">\[[제이티니스타틴시럽](https://www.health.kr/drug/2021111700006)]</mark>
-  * 성인 : 4\~6 ㎖(40만\~60만 단위) qid, 입안에 골고루 약 2분간 머금은 뒤 삼킴 × 7\~14일
-  * 소아(≥24개월) : 1회 4\~6 ㎖(40만\~60만 단위), 1일 3\~4회; 가능한 한 오래 입안에 머금은 뒤 삼킴
-  * 영아(≥28일, ＜24개월) : 1회 1\~2 ㎖(10만\~20만 단위) 1일 1\~4회 입안 구석(잇몸과 볼 점막 사이)에 떨어뜨림
-  * 사용 전 충분히 흔들어 균일하게 하며, 증상이 소실된 후에도 48시간 더 치료를 계속함
-* 중등도 이상, 광범위 병변 또는 국소 치료 실패 : 성인에서 fluconazole 100\~200 ㎎ qd × 7\~14일 고려 <mark style="color:$info;">\[Clin Infect Dis 2016]</mark>
-  * IDSA 권장량은 100\~200 ㎎ qd이며, <mark style="color:blue;">\[[푸루나졸캡슐50㎎](https://www.health.kr/drug/A11A0431A0075)]</mark>의 구강인두 칸디다증 허가사항에 기재된 통상 용량은 50 ㎎ qd로 차이가 있음
-  * 지침 용량 적용 예 : 50 ㎎ 캡슐 2개(100 ㎎) 또는 4개(200 ㎎)를 1일 1회 투여
-  * 소아는 체중에 따른 별도 용량 적용; 약물 상호작용, 신·간기능, 임신 가능성 확인
-* 면역 저하자, 반복·난치성 감염, 연하통·흉통 동반 시 HIV 등 기저 면역저하와 식도 칸디다증을 평가하고 조기 의뢰
-  * 식도 칸디다증은 전신 항진균 치료가 필요하며 구강 칸디다증과 용량·기간이 다름; nystatin만으로 치료하지 않음
+* 유발요인 교정과 국소 항진균제가 기본이며, 광범위 병변·국소 치료 실패·면역저하·식도 침범 의심 시 전신 치료와 평가가 필요함
+* 약제 선택·용법·처방례 (☞ [입안 칸디다증](055_-oral-candidiasis.md))
 
 ### <mark style="color:orange;">베체트병</mark>
 
 * 구강 병소에 대해 아프타 궤양에 준한 국소 치료
   * triamcinolone : 0.1% 연고 qid <mark style="color:blue;">\[오라메디연고]</mark>; 0.025 ㎎ 정제 bid 병소 부착 <mark style="color:blue;">\[아프타치정]</mark>
-  * sucralfate : 5\~10 ㎖ 1\~2분 린스 qid <mark style="color:blue;">\[아루사루민]</mark>
 * 전신 치료 (류마티스내과 협진) <mark style="color:$info;">\[Ann Rheum Dis 2026]</mark>
   * colchicine : 반복성 점막피부 병변의 일차 전신 치료로 고려; 특히 생식기 궤양·결절홍반에 효과가 있으며 용량·모니터링은 신·간기능과 병용약에 따라 개별화 <mark style="color:blue;">\[콜킨]</mark>
   * colchicine에 불응하거나 내약성이 없으면 apremilast 또는 TNF-α 억제제 등을 전문의가 고려
@@ -485,7 +475,7 @@ class REFER,FOLLOW blue
 * triamcinolone은 일반적인 plaque-induced gingivitis에 routine 사용하지 않음
   * 박리성 치은염, OLP 등 면역매개 질환이 의심되면 진단·생검 후 전문의 판단으로 사용
 * 괴사성 치은염(과거 Vincent disease) : 조기 치과 의뢰, 조심스러운 debridement와 구강 위생이 핵심
-  * 발열·권태·림프절병증, 연조직 확산 또는 면역저하가 있을 때 전신 항생제(예: metronidazole 400\~500 ㎎ tid × 3일 <mark style="color:blue;">\[[후라시닐](https://www.health.kr/drug/A11A0100A0080)]</mark>) 고려
+  * 발열·권태·림프절병증, 연조직 확산 또는 면역저하가 있을 때 전신 항생제(예: metronidazole 500 ㎎(250 ㎎ 2정) tid × 3일 <mark style="color:blue;">\[[후라시닐](https://www.health.kr/drug/A11A0100A0080)]</mark>) 고려
 
 ### <mark style="color:orange;">외상성 구강 궤양</mark>
 
@@ -515,9 +505,9 @@ class REFER,FOLLOW blue
 > 오라메디 연고 5 g/tube      소량 병소 도포 qid × 1주
 > 카미스타드엔겔 10 g/tube    0.5 ㎝ 병소 도포 tid (12세 이상)
 > ```
-> 약제 정보: [오라메디 연고·0.1%](https://www.health.kr/drug/A11A0071B0011) · [카미스타드엔겔·리도카인염산염수화물 20 ㎎/g·카밀레화틴크 185 ㎎/g](https://health.kr/drug/2015111800007)
+> 약제 정보: [<mark style="color:blue;">오라메디 연고 0.1%</mark>](https://www.health.kr/drug/A11A0071B0011) · [<mark style="color:blue;">카미스타드엔겔 리도카인염산염수화물 20 ㎎/g·카밀레화틴크 185 ㎎/g</mark>](https://health.kr/drug/2015111800007)
 >
-> _✽triamcinolone 국소 연고가 1차 선택. 식후 및 취침 시 적용. 2주 이상 사용 시 구강 칸디다증 주의. 국소 마취제는 통증 부위에 소량만 사용하고 감각 저하·삼킴 이상이 있으면 회복될 때까지 음식·음료 섭취를 피함. 소아에서는 경구 진통제와 수분 공급이 기본이며 연령상 사용 가능한 국소 마취제로 자동 대체하지 않음_
+> _✽triamcinolone 국소 연고가 1차 선택. 식후 및 취침 시 적용. 2주 이상 사용 시 입안 칸디다증 주의. 국소 마취제는 통증 부위에 소량만 사용하고 감각 저하·삼킴 이상이 있으면 회복될 때까지 음식·음료 섭취를 피함. 소아에서는 경구 진통제와 수분 공급이 기본이며 연령상 사용 가능한 국소 마취제로 자동 대체하지 않음_
 
 > **처방례 2. 아프타 궤양 - 중등도/다발성**
 >
@@ -525,7 +515,7 @@ class REFER,FOLLOW blue
 > 아프타치 0.025 ㎎/T        1T 흰색 면을 병소에 부착 bid
 > 삼아탄툼액 100 ㎖/병      15 ㎖ 가글 bid~tid (12세 이하에는 적합하지 않음)
 > ```
-> 약제 정보: [아프타치·0.025 ㎎](https://www.health.kr/drug/A11AKP07L0147) · [삼아탄툼액·0.15%](https://www.health.kr/drug/A11A0610A0166)
+> 약제 정보: [<mark style="color:blue;">아프타치 0.025 ㎎</mark>](https://www.health.kr/drug/A11AKP07L0147) · [<mark style="color:blue;">삼아탄툼액 0.15%</mark>](https://www.health.kr/drug/A11A0610A0166)
 >
 > _✽다발성·심한 통증일 때 부착형 triamcinolone + 국소 소염·진통 가글을 고려. 삼아탄툼액은 12세 이하 소아에는 적합하지 않음. 자극감이 있으면 소량의 물로 희석하고 의사의 감독 없이 7일 이상 연속 사용하지 않음. 대안으로 [아프니벤큐 액](https://www.health.kr/drug/2015081800005)(diclofenac 0.074%, 15 ㎖/포) 15 ㎖ 가글 bid\~tid_
 
@@ -535,7 +525,7 @@ class REFER,FOLLOW blue
 > 소론도 5 ㎎/T             10~30 ㎎/d × 5~7일
 > 오라메디 연고 5 g/tube    소량 병소 도포 qid
 > ```
-> 약제 정보: [소론도·5 ㎎](https://www.health.kr/drug/A11A4290B0015) · [오라메디 연고·0.1%](https://www.health.kr/drug/A11A0071B0011)
+> 약제 정보: [<mark style="color:blue;">소론도 5 ㎎</mark>](https://www.health.kr/drug/A11A4290B0015) · [<mark style="color:blue;">오라메디 연고 0.1%</mark>](https://www.health.kr/drug/A11A0071B0011)
 >
 > _✽감염·악성·전신질환을 재평가한 뒤, 광범위하고 섭취를 방해하는 중증 flare에 한해 고려하는 허가 외 치료. 1회의 단기 치료 과정(5\~7일) 후에는 대개 tapering이 필요하지 않으나 최근 반복 투여·장기 복용력에 따라 개별 결정. 반복 재발 시 CBC·ferritin·엽산·B12 등 평가_
 
@@ -544,7 +534,7 @@ class REFER,FOLLOW blue
 > ```
 > 콜킨 0.6 ㎎/T   1T qd, 필요시 bid로 증량
 > ```
-> 약제 정보: [콜킨·0.6 ㎎](https://www.health.kr/drug/A11A1291A0210)
+> 약제 정보: [<mark style="color:blue;">콜킨 0.6 ㎎</mark>](https://www.health.kr/drug/A11A1291A0210)
 >
 > _✽단순히 연 3회 이상 재발한다는 이유만으로 시작하지 않음. 거의 연속적인 궤양·major/complex aphthosis 또는 국소 치료 실패 시 고려하는 허가 외 사용. 시작 전 CBC·신기능·간기능 및 병용약을 확인하고 투여 초기에 재검. 설사·호중구감소증·간효소 상승·근병증과 clarithromycin·azole계 항진균제·cyclosporine 등 CYP3A4/P-gp 억제제 병용에 주의_
 
@@ -554,11 +544,11 @@ class REFER,FOLLOW blue
 > 발트렉스 500 ㎎/T      2T bid × 7~10일
 > 카미스타드엔겔         0.5 ㎝ 병소 도포 tid (12세 이상)
 > 타이레놀 500 ㎎/T      1T q6h prn       발열·통증
-> ※ 소화성궤양·심한 간/신장애·aspirin 천식 병력·TCA 복용 등 제품별 금기를 확인; 다른 acetaminophen 함유 제품과 중복 복용하지 않음(001 참조)
+> ※ 소화성궤양·심한 간/신장애·aspirin 천식 병력·TCA 복용 등 투여 금기를 확인; 다른 acetaminophen 함유 제품과 중복 복용하지 않음(001 참조)
 > ```
-> 약제 정보: [발트렉스·500 ㎎](https://www.health.kr/drug/A11ACCCCC0036) · [카미스타드엔겔·리도카인염산염수화물 20 ㎎/g·카밀레화틴크 185 ㎎/g](https://health.kr/drug/2015111800007) · [타이레놀·500 ㎎](https://www.health.kr/drug/2021082400002)
+> 약제 정보: [<mark style="color:blue;">발트렉스 500 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0036) · [<mark style="color:blue;">카미스타드엔겔 리도카인염산염수화물 20 ㎎/g·카밀레화틴크 185 ㎎/g</mark>](https://health.kr/drug/2015111800007) · [<mark style="color:blue;">타이레놀 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
-> _✽valacyclovir의 초감염 잇몸구내염 치료는 국내 허가 외 사용. 가능한 조기에 시작하되, 중증 초감염은 병변이 진행된 뒤에도 치료 고려. 신기능에 따라 감량. 재발성 구순포진에는 별도의 단기요법을 적용하며 초감염과 혼용하지 않음. **활동성 HSV 병변에 항바이러스제 없이 스테로이드 단독 사용 금지**_
+> _✽valacyclovir의 초감염 잇몸구내염 치료는 허가 외 사용. 가능한 조기에 시작하되, 중증 초감염은 병변이 진행된 뒤에도 치료 고려. 신기능에 따라 감량. 재발성 구순포진에는 별도의 단기요법을 적용하며 초감염과 혼용하지 않음. **활동성 HSV 병변에 항바이러스제 없이 스테로이드 단독 사용 금지**_
 
 > **처방례 6. 헤르페스 잇몸구내염 - 소아 중증 초감염 (예: 체중 15 ㎏, 2세 이상)**
 >
@@ -567,7 +557,7 @@ class REFER,FOLLOW blue
 > 세토펜현탁액 32 ㎎/㎖       5 ㎖(160 ㎎) q4~6h prn   발열·통증
 > ※ 체중 15 ㎏ 예시. 1일 최대 5회 및 75 ㎎/㎏/d 이내; 다른 acetaminophen 함유 약제와 중복하지 않음
 > ```
-> 약제 정보: [지나시드건조시럽·80 ㎎/㎖](https://www.health.kr/drug/A11A1070A0295) · [세토펜현탁액·32 ㎎/㎖](https://www.health.kr/drug/A11A0610B0025)
+> 약제 정보: [<mark style="color:blue;">지나시드건조시럽 80 ㎎/㎖</mark>](https://www.health.kr/drug/A11A1070A0295) · [<mark style="color:blue;">세토펜현탁액 32 ㎎/㎖</mark>](https://www.health.kr/drug/A11A0610B0025)
 >
 > _✽증상 시작 72시간 이내, 섭취 곤란·심한 통증이 있을 때 고려. 15 ㎎/㎏/회(최대 200 ㎎/회) 기준이며 허가 용법(1일 5회 × 5일, 중증 초감염 연장 가능)과 신기능을 확인. 차가운 유동식을 자주 조금씩 주어 탈수를 예방하고, 경구 섭취가 불가능하면 즉시 의뢰_
 
@@ -576,25 +566,16 @@ class REFER,FOLLOW blue
 > ```
 > 발트렉스 500 ㎎/T      4T씩 12시간 간격으로 2회, 1일만 투여
 > ```
-> 약제 정보: [발트렉스·500 ㎎](https://www.health.kr/drug/A11ACCCCC0036)
+> 약제 정보: [<mark style="color:blue;">발트렉스 500 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0036)
 >
 > _✽전구 증상(따끔거림·열감)이 나타나자마자 복용 시작. 구진·수포·궤양 발생 후 시작한 경우 유효성이 확립되지 않음. 신기능 저하 시 감량. 초감염 잇몸구내염에는 적용하지 않음_
 
-> **처방례 8. 구강 칸디다증 - 경증 (성인)**
->
-> ```
-> 제이티니스타틴시럽 100,000 U/㎖ 100 ㎖/병   5 ㎖ qid × 7~14일
-> ```
-> 약제 정보: [제이티니스타틴시럽·100,000 U/㎖](https://www.health.kr/drug/2021111700006)
->
-> _✽사용 전 충분히 흔들고 입안에 골고루 머금은 뒤 삼킴. 증상 소실 후에도 48시간 더 치료. 의치 착용자는 의치를 빼고 사용하며 의치도 매일 세척·야간 제거. 흡입 스테로이드 사용자는 흡입 후 물로 헹구기. 광범위 병변·국소 치료 실패 시 성인에서 fluconazole 100\~200 ㎎ qd × 7\~14일 고려(IDSA 권장량; [푸루나졸캡슐50㎎](https://www.health.kr/drug/A11A0431A0075)의 구강인두 칸디다증 허가사항에 기재된 통상 용량은 50 ㎎ qd로 차이가 있음). 식도 칸디다증 의심 시에는 별도 평가·치료_
-
-> **처방례 9. 치은염**
+> **처방례 8. 치은염**
 >
 > ```
 > 헥사메딘 액 0.12% 100 ㎖/병   15 ㎖ 1일 2회 약 1분간 가글
 > ```
-> 약제 정보: [헥사메딘 액·0.12%](https://www.health.kr/drug/2017121200005)
+> 약제 정보: [<mark style="color:blue;">헥사메딘 액 0.12%</mark>](https://www.health.kr/drug/2017121200005)
 >
 > _✽구강 위생 개선과 치과 치석 제거가 근본 치료이며 chlorhexidine은 단기간 보조요법. 외래 급여 인정량은 100 ㎖이며 초과분 약값은 전액 본인부담. 입원환자 및 암환자는 허가 용법·용량 범위 내 인정. 일반적인 plaque-induced gingivitis에 오라메디를 routine 처방하지 않음. 괴사성 치은염에서 전신 항생제는 발열·전신 증상·연조직 확산·면역저하 등 선택적 상황에 한함_
 
@@ -629,12 +610,6 @@ class REFER,FOLLOW blue
 > * 특히 헥사메딘은 치약 성분에 의해 효과가 감소할 수 있으므로 양치 후 충분히 헹구고 약 30분 간격을 두어 사용하며, 사용 후 30분간 음식·음료를 피하십시오.
 > * 헥사메딘(chlorhexidine) 장기 사용 시 일시적 치아·혀 착색이 생길 수 있습니다. 사용 중단 후 대부분 회복됩니다.
 > * 삼아탄툼액·아프니벤큐 액이 너무 자극적이면 소량의 물로 희석할 수 있습니다. 삼아탄툼액은 **12세 이하 어린이에게 적합하지 않으며**, 의사의 감독 없이 7일 이상 연속 사용하지 마십시오.
-
-> **니스타틴 시럽 사용법**
->
-> * **사용 전 충분히 흔든 뒤** 입안 구석구석에 골고루 퍼지게 하여 약 2분간 머금었다가 삼키십시오. 처방된 횟수에 따라 식후·취침 전 등에 사용하고 사용 후 바로 음식을 먹지 마십시오.
-> * **증상이 사라진 후에도 48시간 더 사용**하고 처방된 치료 기간을 지키십시오.
-> * 틀니를 사용하면 틀니를 뺀 상태에서 사용하고, 틀니는 매일 세척하여 밤에는 빼 두십시오.
 
 > **경구 스테로이드·콜킨 복용 시 주의**
 >
@@ -684,11 +659,9 @@ class REFER,FOLLOW blue
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 국내 제품별 적응증·용법·금기 및 허가 상태 확인; acetaminophen 제품별 금기와 중복 투여 여부 확인
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인; acetaminophen 투여 금기와 중복 투여 여부 확인
 * [건강보험심사평가원. 가글 용제(품명: 헥사메딘가글액 등). 고시 제2018-253호.](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20181201\&mtgMtrRegSno=0023\&sno=1) - 외래 인정 용량 및 입원환자·암환자의 인정 범위
-
-* [세토펜현탁액 제품 허가정보](https://www.health.kr/drug/A11A0610B0025) - acetaminophen 32 ㎎/㎖ 및 소아 최대 투여 횟수·용량.
-* [페리톡겔 제품 허가정보](https://www.health.kr/drug/2020021800004) - 추가 도포 간격.
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
