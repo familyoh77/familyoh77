@@ -94,7 +94,7 @@
 AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 **초기 호전 후 재악화**임. 발병 초기 ≥39℃ 고열과 농성 비루 또는 안면통이 3\~4일 연속 지속되는 **severe onset**은 IDSA(2012) 기준으로 함께 <mark style="background-color:red;">평가</mark>
 {% endhint %}
 
-#### <mark style="color:$primary;">소아 ABRS 진단</mark> <mark style="color:$primary;background-color:red;">기준</mark>
+##### <mark style="color:cyan;">소아 ABRS 진단</mark> <mark style="color:cyan;background-color:red;">기준</mark>
 
 * 소아는 성인보다 바이러스 상기도 감염이 빈번하며 일부가 ABRS로 진행; 진단 기준이 성인과 일부 다름
 * 1\~18세 대상 ABRS 진단 기준 <mark style="color:$info;">\[AAP 2013]</mark>
@@ -107,7 +107,7 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 
 <table><thead><tr><th width="189">부위</th><th>특징적 증상</th></tr></thead><tbody><tr><td><strong>Maxillary sinusitis</strong></td><td>협부·치아 통증/압박감; 전두부 두통 동반 가능</td></tr><tr><td><strong>Ethmoidal sinusitis</strong></td><td>눈 사이 내안각 부위 통증/압박감, 안와로 방사; maxillary sinusitis에 동반 발생이 흔함</td></tr><tr><td><strong>Frontal sinusitis</strong></td><td>전두부 통증/압통; 눈썹 내측 끝 아래 orbital roof 촉지 시 통증 유발</td></tr><tr><td><strong>Sphenoidal sinusitis</strong></td><td>머리 중앙/vertex 두통; 단독 또는 pansinusitis의 일부로 발생; 진단 지연 시 두개내 합병증 위험</td></tr></tbody></table>
 
-> _통증 위치만으로 침범 부비동을 정확히 판별할 수 없으며, 위 소견은 가능성을 시사할 뿐 진단 기준은 아님_
+* 통증 위치만으로 침범 부비동을 정확히 판별할 수 없으며, 위 소견은 가능성을 시사할 뿐 진단 기준은 아님
 
 #### <mark style="color:$primary;">증상에 따른 감별</mark>
 
@@ -141,20 +141,20 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 
 * "이마·눈 주위 두통 = 부비동염"으로 착각하기 쉬움 - <mark style="background-color:red;">편두통이 부비동염으로 오진되는 경우가 흔함</mark>
 
-<table data-search="false"><thead><tr><th width="199">소견</th><th>ABRS</th><th>편두통</th></tr></thead><tbody><tr><td><strong>앞으로 숙일 때 통증 악화</strong></td><td>가능</td><td>매우 흔함</td></tr><tr><td><strong>농성 분비물</strong></td><td>흔함</td><td>드묾</td></tr><tr><td><strong>후각 저하</strong></td><td>흔함</td><td>드묾</td></tr><tr><td><strong>광과민증(photophobia)</strong></td><td>드묾</td><td>매우 흔함</td></tr><tr><td><strong>오심·구토</strong></td><td>드묾</td><td>흔함</td></tr><tr><td><strong>박동성 두통</strong></td><td>드묾</td><td>흔함</td></tr><tr><td><strong>증상 경과</strong></td><td>비부비동염 증상이 ≥10일 호전 없이 지속하거나 초기 호전 후 재악화; 중증 발병도 평가</td><td>반복 발작과 두통 특성을 중심으로 평가; 두통 지속기간만으로 감별하지 않음</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="199">소견</th><th>ABRS</th><th>편두통</th></tr></thead><tbody><tr><td><strong>앞으로 숙일 때 통증 악화</strong></td><td>가능</td><td>매우 흔함</td></tr><tr><td><strong>농성 비루</strong></td><td>흔함</td><td>드묾</td></tr><tr><td><strong>후각 저하</strong></td><td>흔함</td><td>드묾</td></tr><tr><td><strong>광과민증(photophobia)</strong></td><td>드묾</td><td>매우 흔함</td></tr><tr><td><strong>오심·구토</strong></td><td>드묾</td><td>흔함</td></tr><tr><td><strong>박동성 두통</strong></td><td>드묾</td><td>흔함</td></tr><tr><td><strong>증상 경과</strong></td><td>비부비동염 증상이 ≥10일 호전 없이 지속하거나 초기 호전 후 재악화; 중증 발병도 평가</td><td>반복 발작과 두통 특성을 중심으로 평가; 두통 지속기간만으로 감별하지 않음</td></tr></tbody></table>
 
-* 코 증상(농성 비루·후각 저하) 없이 두통·안면 통증만 있는 경우 ABRS 가능성 낮음<mark style="background-color:red;">;</mark> 편두통·삼차신경통을 우선 고려
-* <mark style="background-color:red;">편두통에서도 맑은 비루·코막힘이 동반될 수 있으므로, 이러한 코 증상만으로 편두통을 배제하지 않음</mark>
+* 코 증상(농성 비루·후각 저하) 없이 두통·안면 통증만 있는 경우 ABRS 가능성 낮음 - 편두통·삼차신경통을 우선 고려
+* 편두통에서도 맑은 비루·코막힘이 동반될 수 있으므로, 이러한 코 증상이 있다는 것만으로 편두통을 배제하지 않음
 
 #### <mark style="color:$primary;">비부비동염 주요 진단 오류</mark>
 
 * 편두통을 부비동염으로 오진 : 코 증상 없는 두통 → 편두통 우선 고려
 * 편측 증상에서 종양 놓침 : 편측 막힘·출혈·분비물 → 영상 검사 및 의뢰
 * 치성 부비동염 간과 : 편측 상악동염 + 악취 비루 → 치과 평가 및 dental CT/CBCT 또는 부비동 CT 고려
-* 초록색 콧물 = 세균 감염으로 판단 : 색깔로 감별 불가 - 10일 기준과 중증도 감안
+* 초록색 콧물을 곧 세균 감염으로 판단 : 색깔로 감별 불가 - 10일 기준과 중증도 감안
 * CRS에 반복 단기 항생제 : CRS는 단순한 지속 세균 감염으로 설명되지 않는 만성 염증 질환 - 비내 스테로이드 장기 유지가 핵심
-* 합병증 없는 ARS에 CT 남용 : CT를 일상적으로 시행하지 않음<mark style="background-color:red;">;</mark> 치료 실패 시 진단·순응도·다른 원인·합병증을 <mark style="background-color:red;">먼저 재평가한 뒤 필요하면 시행</mark>
-* ABRS 기준 미충족 시 항생제 처방 : 10일 기준·severe onset·double worsening 확인 후 처방
+* 합병증 없는 ARS에 CT 남용 : CT를 일상적으로 시행하지 않음<mark style="background-color:red;">;</mark> 치료 실패 시 진단, 순응도, 다른 원인, 합병증을 <mark style="background-color:red;">먼저 재평가한 뒤 필요하면 시행</mark>
+* ABRS 기준 미충족 시 항생제 처방 : 10일 기준, severe onset, double worsening 확인 후 처방
 * 알레르기비염을 반복 부비동염으로 오인 : 맑은 비루·재채기·양측 코막힘 → 알레르기 검사
 * Aspirin 과민 + 비용종에서 비선택적 COX-1 억제 NSAID 처방 : AERD/NERD에서는 회피하고, 진통제 대안·aspirin 탈감작 여부는 전문적으로 평가
 * 면역 저하자 ARS에서 진균 감염 간과 : 당뇨·이식·HIV → 침습성 진균성 비부비동염 배제
@@ -259,7 +259,7 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 
 <table><thead><tr><th width="127">질문 항목</th><th>상태 확인</th><th>권고 사항</th></tr></thead><tbody><tr><td><strong>Red Flags</strong></td><td><mark style="background-color:red;">「즉각 조치」 항목에 해당</mark></td><td><mark style="background-color:red;">즉각 조치(응급실 이송)</mark></td></tr><tr><td><strong>증상 기간</strong></td><td>10일 미만이며 호전 중</td><td>항생제 불필요; 대증 치료</td></tr><tr><td><strong>ABRS,</strong><br><strong>합병증 없음</strong></td><td>10일 이상 호전 없음 또는 double worsening</td><td>추적이 보장되면 진단 후 보통 3~5일* 주의 관찰; 경과에 따라 조정</td></tr><tr><td><strong>중증/고위험</strong></td><td>≥39℃ 고열 + (농성 비루 또는 안면통)이 3~4일 연속 지속, 면역 저하 등</td><td>즉시 항생제 치료를 개별적으로 고려</td></tr><tr><td><strong>관찰 중 실패</strong></td><td>보통 3~5일* 관찰 후 호전 없음 또는 관찰 중 악화</td><td>항생제 시작</td></tr></tbody></table>
 
-> _\*주의 관찰 <mark style="background-color:red;">기간은 **ABRS를 진단한 날**부터 계산하며, 증상 발생일부터 계산하지 않음. 진단 시점과 증상 경과에 따라 조정하고,</mark> 관찰 중 언제든 악화하면 재평가함 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>_
+> _\*주의 관찰 <mark style="background-color:red;">기간은</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">**ABRS를 진단한 날**</mark><mark style="background-color:red;">부터 계산하며, 증상 발생일부터 계산하지 않음. 진단 시점과 증상 경과에 따라 조정하고,</mark> 관찰 중 언제든 악화하면 재평가함 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>_
 
 #### <mark style="color:$primary;">주의 관찰 및 지연 처방</mark>
 
