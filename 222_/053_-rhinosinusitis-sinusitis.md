@@ -288,14 +288,14 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
   * <mark style="background-color:red;">금기 :</mark> β-lactam계(페니실린계·세펨계) 과민반응, 전염단핵구증·림프성백혈병, 이 약 또는 penicillin에 의한 황달·간기능 장애 병력
   * <mark style="background-color:red;">신장애 시 오구멘틴 625 ㎎ 투여 간격 : CrCl ≥30 ㎖/min 조절 불필요, 10＜CrCl＜30 ㎖/min 12시간, CrCl ≤10 ㎖/min 24시간; 투석 환자는 별도 용법 확인</mark>
   * 폐렴구균 내성 고위험군의 고용량 요법 : <mark style="background-color:red;">2,000/125 ㎎ bid</mark>(amoxicillin 4 g/d) <mark style="color:$info;">\[AAO-HNSF 2025; IDSA 2012]</mark>
-    * <mark style="background-color:red;">대상 : S. pneumoniae 비감수성 ＞10% 지역, ≥39℃ 고열 등 전신 독성이나 화농성 합병증 위험이 있는 중증, ＞65세, 최근 입원, 최근 1개월 내 항생제 사용, 면역 저하</mark>
+    * <mark style="background-color:red;">대상 : ≥39℃ 고열 등 전신 독성이나 화농성 합병증 위험이 있는 중증, ＞65세, 최근 입원, 최근 1개월 내 항생제 사용, 면역 저하</mark>
     * <mark style="background-color:red;">국내 속방형 복합제의 정제 수를 늘려 고용량을 맞추지 않음(clav. 과량 위험)</mark>
     * 고용량이 필요한 환자는 중증도·감수성·가용 제형을 고려하여 전문적으로 치료 요법 결정
 * **Cephalosporin(Pc 알레르기에서 대체 시)**
   * <mark style="background-color:red;">중증 지연형 과민반응이 없는 non-type I 알레르기에 한함</mark>
   * <mark style="background-color:red;">SJS/TEN·DRESS 등 중증 피부반응 또는 약물 관련 장기 손상 병력이 있으면 β-lactam으로 대체하지 않고 전문 평가</mark> <mark style="color:$info;">\[JACI 2022]</mark>
 * **Doxycycline**
-  * <mark style="background-color:red;">국내 S. pneumoniae 내성률이 70%를 넘어 경험적 치료에서 일률적으로 선택하지 않음</mark> <mark style="color:$info;">\[KDCA 2026]</mark>
+  * <mark style="background-color:red;">국내 _S. pneumoniae_ 내성률이 70%를 넘어 경험적 치료에서 일률적으로 선택하지 않음</mark> <mark style="color:$info;">\[KDCA 2026]</mark>
   * <mark style="background-color:red;">Type I Pc 알레르기에서 중등도 이상이거나 내성 위험이 있고 다른 적절한 대안이 없으면 levofloxacin 고려</mark>
 * **Fluoroquinolone**
   * <mark style="background-color:red;">다른 적절한 대안이 없는 경우에만 사용; 금기와 병용 금기는 ☞ 아래 처방례 4</mark>
@@ -344,14 +344,14 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 
 #### <mark style="color:$primary;background-color:red;">약제와 용량</mark>
 
-* amoxicillin 또는 amoxicillin/clavulanate가 1차 선택; 내성 위험·중증도에 따라 clav. 포함 여부와 용량 결정
-  * amoxicillin : 45 ㎎/㎏/d #2(≥2세, 경증\~중등도, 어린이집에 다니지 않고 최근 4주 내 항생제 사용이 없는 경우)
-    * _S. pneumoniae_ 비감수성이 높은(＞10%) 지역에서는 80\~90 ㎎/㎏/d #2
-  * amoxicillin/clav. 고용량 : 중등도 이상, ＜2세, 어린이집 또는 최근 4주 내 항생제 사용 시 amoxicillin 80\~90 ㎎/㎏/d + clav. 6.4 ㎎/㎏/d #2
-    * 14:1 제형으로 amoxicillin 90 ㎎/㎏/d + clav. 약 6.4 ㎎/㎏/d #2 투여 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아모크라네오시럽</mark>](https://www.health.kr/drug/2019020700039)<mark style="color:blue;">]</mark>
-    * 허가기준 : 소아 재발성 급성부비동염<mark style="background-color:red;">으로</mark> 최근 3개월 이내 급성중이염/급성부비동염으로 항생제 투여 경험이 있으면서 2세 이하 또는 어린이집 재원인 경우
-    * <mark style="background-color:red;">허가 용법 :</mark> ≥3개월 연령에서 amoxicillin 90 ㎎/㎏/d #2로 7일 투여; ≥40 ㎏ 소아·성인에서 사용 경험 없음
-  * 두 고용량 요법 모두 amoxicillin으로서 1회 최대 2,000 ㎎; 제형별 연령·체중 제한은 별도로 확인
+* <mark style="background-color:red;">1차 : amoxicillin/clavulanate 표준 용량(amoxicillin 40\~50 ㎎/㎏/d #2)</mark> <mark style="color:$info;">\[J Korean Med Assoc 2018]</mark>
+  * <mark style="background-color:red;">위험 요인이 없는 ≥2세의 경증\~중등도에서는 amoxicillin 단독 45 ㎎/㎏/d #2도 가능</mark> <mark style="color:$info;">\[AAP 2013]</mark>
+* <mark style="background-color:red;">고용량 amoxicillin/clav.(amoxicillin 90 ㎎/㎏/d + clav. 6.4 ㎎/㎏/d #2) : 다음 중 하나 이상 해당 시</mark> <mark style="color:$info;">\[J Korean Med Assoc 2018]</mark>
+  * <mark style="background-color:red;">대상 : 중증 감염(≥39℃ 발열, 화농성 합병증 위험), ＜2세, 어린이집, 최근 입원, 최근 1개월 내 항생제 사용, 면역 저하</mark>
+  * <mark style="background-color:red;">14:1 제형 사용</mark> <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아모크라네오시럽</mark>](https://www.health.kr/drug/2019020700039)<mark style="color:blue;">]</mark>
+  * 허가기준 : 소아 재발성 급성부비동염<mark style="background-color:red;">으로</mark> 최근 3개월 이내 급성중이염/급성부비동염으로 항생제 투여 경험이 있으면서 2세 이하 또는 어린이집 재원인 경우
+  * <mark style="background-color:red;">허가 용법 :</mark> ≥3개월 연령에서 amoxicillin 90 ㎎/㎏/d #2로 7일 투여; ≥40 ㎏ 소아·성인에서 사용 경험 없음
+  * <mark style="background-color:red;">amoxicillin으로서</mark> 1회 최대 2,000 ㎎; 제형별 연령·체중 제한은 별도로 확인
   * 4:1·7:1 제형을 같은 부피로 대체하거나 amoxicillin 고용량에 맞춰 일률 증량하지 않음(clav. 과량 주의)
 * Pc 알레르기 : cefdinir, cefuroxime 또는 cefpodoxime을 대안으로 고려 <mark style="color:$info;">\[AAP 2013]</mark>
   * 중증 즉시형·중증 지연형 반응 병력은 전문 평가 후 약제 결정
@@ -359,12 +359,14 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 
 #### <mark style="color:$primary;background-color:red;">투여 기간</mark>
 
-* 지침 간 차이가 있음
+* <mark style="background-color:red;">10\~28일; 대안으로 증상·징후 호전 후 7일간 유지</mark> <mark style="color:$info;">\[J Korean Med Assoc 2018]</mark>
+  * <mark style="background-color:red;">중증도·면역 상태·임상 반응에 따라 개별화</mark>
+  * <mark style="background-color:red;">아모크라네오시럽의 허가 투여 기간(7일)과 다르므로 처방 시 구분</mark>
+* <mark style="background-color:red;">국외 지침은 더 짧은 기간도 제시</mark>
   * <mark style="background-color:red;">AAP Red Book 2024\~2027 : 5\~7일</mark>
   * <mark style="background-color:red;">IDSA 2012 : 10\~14일</mark>
   * <mark style="background-color:red;">AAP 2013 : 증상 소실 후 7일까지(최소 10일)</mark>
-  * 합병증 없는 환자에서는 단기 요법을 고려하되 중증도·면역 상태·임상 반응에 따라 개별화
-  * 소아의 직접적인 단기 대 장기 비교 근거는 제한적이며, 중증 환자에서는 더 긴 치료가 필요할 수 있음
+  * <mark style="background-color:red;">소아에서 단기와 장기 요법을 직접 비교한 근거는 제한적임</mark>
 
 ***
 
@@ -703,6 +705,7 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 * Fokkens WJ, et al. EPOS/EUFOREA update on indication and evaluation of Biologics in Chronic Rhinosinusitis with Nasal Polyps 2023. Rhinology. 2023;61(3):194-202. - 생물학적 제제 선정·반응 평가 [https://doi.org/10.4193/Rhin22.489](https://doi.org/10.4193/Rhin22.489)
 * Chow AW, et al. IDSA clinical practice guideline for acute bacterial rhinosinusitis in children and adults. Clin Infect Dis. 2012;54(8):e72-e112. - 중증 발병 기준·고용량 항생제·치료 실패 평가 [https://doi.org/10.1093/cid/cis370](https://doi.org/10.1093/cid/cis370)
 * Wald ER, et al. Clinical practice guideline for the diagnosis and management of acute bacterial sinusitis in children aged 1 to 18 years. Pediatrics. 2013;132(1):e262-e280. - 소아 진단·관찰·항생제 치료 [https://publications.aap.org/pediatrics/article/132/1/e262/31288/](https://publications.aap.org/pediatrics/article/132/1/e262/31288/)
+* <mark style="background-color:red;">Lee H. 소아 급성부비동염의 진단과 치료. J Korean Med Assoc. 2018;61(2):125-129. - 2016년 국내 소아 급성 상기도 감염 항생제 사용지침의 부비동염 항생제 선택·용량·기간</mark> [https://doi.org/10.5124/jkma.2018.61.2.125](https://doi.org/10.5124/jkma.2018.61.2.125)
 * NICE. Sinusitis (acute): antimicrobial prescribing (NG79). 2017. - 대증 치료·비내 스테로이드·임신 중 항생제 선택; 영국 권고와 국내 허가 구분 [https://www.nice.org.uk/guidance/ng79](https://www.nice.org.uk/guidance/ng79)
 * 질병관리청. 2026 급성 상기도 감염 항생제 적정사용을 위한 실무지침. 2026. - 성인 급성 부비동염의 항생제 투여 시점·선택·치료 기간(doxycycline 제외) [https://www.kdca.go.kr/bbs/kdca/263/307007/download.do](https://www.kdca.go.kr/bbs/kdca/263/307007/download.do)
 * Philpott C, et al. The clinical effectiveness of clarithromycin versus endoscopic sinus surgery for adults with chronic rhinosinusitis with and without nasal polyps (MACRO): a pragmatic, multicentre, three-arm, randomised, placebo-controlled phase 4 trial. Lancet. 2025;406(10506):926-939. - 장기 clarithromycin의 일률적 사용을 지지하지 않는 무작위시험 [https://doi.org/10.1016/S0140-6736(25)01248-6](https://doi.org/10.1016/S0140-6736\(25\)01248-6)
