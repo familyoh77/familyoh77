@@ -232,7 +232,7 @@
 
 * CBC 백혈구 감별계산의 호산구 절대수 (cells/㎕)
 * 기도질환에서 2형(T2) 염증의 혈액 지표
-  * 성인 만성기침 : 혈중 호산구 ≥0.3×10⁹/L는 호산구성 기도 염증 및 ICS 반응 가능성을 평가하는 보조 지표 <mark style="color:$info;">[Thorax 2023]</mark>
+  * 성인 만성기침 : 혈중 호산구 ≥0.3×10⁹/L는 호산구성 기도 염증 및 ICS 반응 가능성을 평가하는 보조 지표 <mark style="color:$info;">\[BTS 2023]</mark>
   * 천식 : 진단 보조, 중증 천식의 표현형 평가와 생물학적 제제 선택
   * COPD : ICS가 악화를 줄일 가능성 예측
 
@@ -672,14 +672,13 @@
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* [British Thoracic Society Clinical Statement on chronic cough in adults. Thorax 2023.](https://thorax.bmj.com/content/78/Suppl_6/s3)
 * [Metlay JP, et al. ATS/IDSA Guideline for Community-acquired Pneumonia. Am J Respir Crit Care Med 2019.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/)
 * [Coates AL, et al. ERS technical standard on bronchial challenge testing: general considerations and performance of methacholine challenge tests. Eur Respir J 2017;49:1601526.](https://doi.org/10.1183/13993003.01526-2016)
 * Dweik RA, et al. An official ATS clinical practice guideline: interpretation of exhaled nitric oxide levels (FeNO) for clinical applications. Am J Respir Crit Care Med 2011;184(5):602-615.
 * American Thoracic Society, European Respiratory Society. ATS/ERS recommendations for standardized procedures for the online and offline measurement of exhaled lower respiratory nitric oxide and nasal nitric oxide, 2005. Am J Respir Crit Care Med 2005;171(8):912-930.
 * NICE, BTS, SIGN. Asthma: diagnosis, monitoring and chronic asthma management (NG245). 2024.
 * 대한결핵 및 호흡기학회. 천식 진료지침 4차 개정. 2020.
-* Parker SM, et al. British Thoracic Society Clinical Statement on chronic cough in adults. Thorax 2023;78(Suppl 6):s3-s19.
+* [Parker SM, et al. British Thoracic Society Clinical Statement on chronic cough in adults. Thorax 2023;78(Suppl 6):s3-s19.](https://thorax.bmj.com/content/78/Suppl_6/s3)
 * Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention. 2026.
 * 한국보건의료연구원. 의료기술재평가보고서 - 호기산화질소 측정(NECA-R-24-001-30). 2025.
 * [Stanojevic S, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60:2101499.](https://doi.org/10.1183/13993003.01499-2021)

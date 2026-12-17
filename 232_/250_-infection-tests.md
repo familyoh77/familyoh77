@@ -15,6 +15,7 @@
 
 **언제 시행하는가**
 
+* <mark style="background-color:red;">급성 감염에서 염증표지자가 필요하면 CRP를 우선하고, PCT를 일률적으로 추가하지 않음</mark> (☞ [공통 기본 검사 - CRP](242_-common-tests.md#crp))
 * 입원 폐렴 환자에서 항생제 치료 반응 평가와 중단 판단
 * 성인 패혈증 의심 시 항생제 시작은 임상 평가로 결정하며 PCT 결과를 기다리지 않음 <mark style="color:$info;">\[SSC 2026]</mark>
 * 성인 패혈증·패혈성 쇼크에서 감염원 조절이 충분하고 적정 치료 기간이 불명확하면 PCT 추세와 임상 소견을 함께 보아 항생제 중단을 판단 <mark style="color:$info;">\[SSC 2026]</mark>
@@ -39,7 +40,7 @@
 
 **위양성·위음성**
 
-* 감염 없이 높은 경우 : 큰 수술·외상·화상, 심인성 쇼크, 신생아(생후 48시간), 신기능 저하(특히 eGFR ＜30 또는 투석), 갑상선 수질암·소세포폐암, 말라리아
+* <mark style="background-color:red;">세균 감염 없이</mark> 높은 경우 : 큰 수술·외상·화상, 심인성 쇼크, 신생아(생후 48시간), 신기능 저하(특히 eGFR ＜30 또는 투석), 갑상선 수질암·소세포폐암, 말라리아
 * 세균 감염인데 낮은 경우 : 감염 초기, 국소 감염(농양·농흉), 비정형 병원체(_Mycoplasma_ 등)
 
 **급여**
@@ -642,10 +643,8 @@
 ### <mark style="color:orange;">임상 근거</mark>
 
 * [Infectious Mononucleosis: Rapid Evidence Review. Am Fam Physician 2023.](https://www.aafp.org/pubs/afp/issues/2023/0100/infectious-mononucleosis.html)
-* [CDC. Laboratory Testing for Epstein-Barr Virus.](https://www.cdc.gov/epstein-barr/php/laboratories/index.html)
 
 * [질병관리청·대한감염학회 등. 성매개감염 진료지침 2023, 임균감염의 추적 관찰.](https://www.daedeok.go.kr/board/binary/CHC_000005/2085881.pdf)
-* [CDC. Sexually Transmitted Infections Treatment Guidelines.](https://www.cdc.gov/std/treatment-guidelines/STI-Guidelines-2021.pdf)
 * [질병관리청. 2026년 국가예방접종 지침, B형간염 주산기감염 예방사업.](https://www.kdca.go.kr/bbs/kdca/55/306843/download.do)
 * [CDC. STI Treatment Guidelines, Hepatitis B.](https://www.cdc.gov/std/treatment-guidelines/hbv.htm)
 * [Canadian Paediatric Society. Management of well-appearing febrile young infants aged ≤90 days. Updated 2026.](https://cps.ca/en/documents/position/management-of-well-appearing-febrile-young-infants-aged-90-days) - 위험 분류 표 1과 체온·소변 검체 기준
@@ -667,7 +666,7 @@
 * CDC. Pertussis: Clinical Testing; COVID-19: Clinical Testing Guidance.
 * Nicolle LE, et al. Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update by IDSA. Clin Infect Dis 2019;68:e83-e110.
 * EAU Guidelines on Urological Infections. 2026.
-* Workowski KA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep 2021;70(4):1-187.
+* [Workowski KA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep 2021;70(4):1-187.](https://www.cdc.gov/std/treatment-guidelines/STI-Guidelines-2021.pdf)
 * 질병관리청. 홍역 대응 지침 2026; 2026년도 예방접종대상감염병 관리 지침(유행성이하선염); 2026년도 엔테로바이러스감염증·수족구병 관리지침.
 * CDC. Measles Surveillance Manual 2025; Laboratory Testing for Mumps.
 * Mitchell KB, et al. Academy of Breastfeeding Medicine Clinical Protocol #36: The Mastitis Spectrum. Breastfeed Med 2022.

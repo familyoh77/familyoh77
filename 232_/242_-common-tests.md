@@ -169,7 +169,7 @@
 
 ***
 
-## <mark style="color:green;">C-반응단백 CRP (현장검사 포함)</mark>
+## <mark style="color:green;">C-반응단백 CRP (현장검사 포함)</mark> <a href="#crp" id="crp"></a>
 
 **무엇을 보는가**
 
@@ -179,10 +179,13 @@
 
 **언제 시행하는가**
 
-* 하기도감염에서 진찰 후에도 항생제 필요성이 불확실할 때 (16세 이상) <mark style="color:$info;">\[NICE 2023]</mark>
+* <mark style="background-color:red;">의심하는 질환의 판단을 돕는 검사로 시행. 막연한 선별이나 중대한 질환을 배제할 목적으로 시행하지 않음</mark> <mark style="color:$info;">\[Br J Gen Pract 2019]</mark>
+* <mark style="background-color:red;">급성 감염·염증에는 CRP를 우선하며, ESR을 일률적으로 함께 검사하지 않음</mark> <mark style="color:$info;">\[미국병리학회 2025]</mark>
+  * <mark style="background-color:red;">병행이 유용한 경우 : 거대세포동맥염, 발열이 있는 SLE, 골·관절 감염, 가와사키병, 류마티스관절염 분류기준 적용, 질환별 지침이 함께 권고하는 경우</mark>
+* 하기도감염에서 진찰 후에도 항생제 필요성이 불확실할 때 (16세 이상) <mark style="color:$info;">\[NICE NG237]</mark>
   * 합병증 없는 급성 기관지염의 routine 검사, 소아 기준, 확진된 COVID-19에는 적용하지 않음
 * 폐렴의 중증도·치료 반응 평가 (영상 소견과 함께)
-* 입원 폐렴 환자에서 치료 3\~4일째 반응이 우려될 때 재측정 <mark style="color:$info;">\[NICE 2025]</mark>
+* 입원 폐렴 환자에서 치료 3\~4일째 반응이 우려될 때 재측정 <mark style="color:$info;">\[NICE NG250]</mark>
 
 **검사 방법**
 
@@ -191,7 +194,7 @@
 
 **해석·절단값**
 
-* 하기도감염 항생제 판단 <mark style="color:$info;">\[NICE 2023]</mark>
+* 하기도감염 항생제 판단 <mark style="color:$info;">\[NICE NG237]</mark>
 
 <table><thead><tr><th width="150">CRP</th><th>대응</th></tr></thead><tbody><tr><td><strong>＜20 ㎎/L</strong></td><td>항생제를 통상 처방하지 않음</td></tr><tr><td><strong>20~100 ㎎/L</strong></td><td>임상 소견·위험 인자와 종합하여 지연(back-up) 처방 고려</td></tr><tr><td><strong>＞100 ㎎/L</strong></td><td>항생제 처방; 폐렴·중증 세균 감염 가능성과 추가 검사·의뢰 필요성 평가</td></tr></tbody></table>
 
@@ -199,6 +202,7 @@
 
 **위양성·위음성**
 
+* <mark style="background-color:red;">정상 CRP만으로 감염·자가면역질환·암을 배제하지 않음</mark>
 * 낮게 나오는 경우 : 증상 발생 초기(12시간 이내), 고령자·면역 저하자, 중증 간부전, tocilizumab 등 IL-6 억제제 사용
 * 감염 없이 높은 경우 : 수술·외상·화상, 자가면역질환, 악성 종양, 심근경색, 비만(경도 상승)
 
@@ -222,6 +226,12 @@
 **검사 방법·해석**
 
 * 검사법·검사실 참고구간과 과거 수치를 함께 기록. ESR·CRP 상승과 혈소판 증가는 GCA를 지지하지만 진단 특이 소견은 아님
+* <mark style="background-color:red;">염증 후 24\~48시간에 걸쳐 오르고 정상화에 수 주가 걸릴 수 있어, 급성기의 단기 변화는 CRP로 평가</mark>
+* <mark style="background-color:red;">ESR ≥100 ㎜/h이면 감염·악성종양·혈관염 등 기저 질환을 적극적으로 평가</mark>
+* <mark style="background-color:red;">전신 상태가 양호하고 단서가 없는 환자에서 우연히 발견된 경도·중등도 상승은 병력·진찰을 다시 확인하고 경과에 따라 재검. 현저하거나 지속되는 상승은 원인을 표적 평가</mark>
+* <mark style="background-color:red;">CRP와 ESR의 불일치</mark>
+  * <mark style="background-color:red;">CRP 상승·ESR 정상 : 염증 초기, 경미한 염증</mark>
+  * <mark style="background-color:red;">CRP 정상·ESR 상승 : 염증 회복기, 만성 염증·면역글로불린 증가, 고령·여성·임신·빈혈·신질환</mark>
 * GCA의 확진은 전문진료에서 측두·액와동맥 초음파 또는 측두동맥 생검 등을 임상 상황·검사 접근성에 따라 선택. 염증 수치만으로 확진하지 않음
 * 시각 증상이 있으면 응급 평가. 시각 증상이 없더라도 임상적 의심이 높으면 확진검사 결과를 기다리지 않고 glucocorticoid 치료와 신속한 전문 평가를 진행 <mark style="color:$info;">\[Rheumatology (Oxford) 2020]</mark>
 
@@ -364,6 +374,7 @@
 
 * 지속되는 빈혈·신기능 저하·고칼슘혈증·뼈 통증 또는 원인 불명 단백뇨·신경병증에서 단클론감마병증이 의심될 때
 * AL 아밀로이드증 의심, 특히 심장 침범이 의심될 때
+* <mark style="background-color:red;">CRP에 비해 ESR이 뚜렷이 높고 다른 원인이 없을 때</mark>
 
 **검사 방법·해석**
 
@@ -656,7 +667,6 @@
 * [Mackie SL, et al. British Society for Rheumatology guideline on diagnosis and treatment of giant cell arteritis. Rheumatology (Oxford) 2020;59:e1-e23.](https://doi.org/10.1093/rheumatology/kez672)
 * [NHS Specialist Pharmacy Service. ACE inhibitors and angiotensin II receptor blockers monitoring.](https://www.sps.nhs.uk/monitorings/ace-inhibitors-and-angiotensin-ii-receptor-blockers-monitoring/)
 
-* [ASH 2026. Clinical practice guidelines on diagnosis of iron deficiency.](https://doi.org/10.1182/bloodadvances.2025015950)
 * [NICE NG12. Suspected cancer: recognition and referral.](https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-site-of-cancer)
 * [NICE NG239. Vitamin B12 deficiency in over 16s: diagnosis and management.](https://www.nice.org.uk/guidance/ng239/chapter/Recommendations)
 * [Gulati M, et al. 2021 AHA/ACC Guideline for the Evaluation and Diagnosis of Chest Pain.](https://doi.org/10.1161/CIR.0000000000001029)
@@ -668,12 +678,14 @@
 * [AHA scientific statement. Drug-Induced Arrhythmias. Circulation 2020.](https://doi.org/10.1161/CIR.0000000000000905)
 * [AHA/ACCF/HRS recommendations for the standardization and interpretation of the electrocardiogram. Circulation 2007.](https://doi.org/10.1161/CIRCULATIONAHA.106.180200)
 * [AHA 2025 Guidelines for CPR and ECC, Part 11: Post–Cardiac Arrest Care.](https://doi.org/10.1161/CIR.0000000000001375)
-* [NICE NG35. Myeloma: diagnosis and management.](https://www.nice.org.uk/guidance/ng35/chapter/recommendations)
 * [ASH 2026 Guidelines on Diagnosis of Light Chain Amyloidosis. Blood Adv 2026.](https://doi.org/10.1182/bloodadvances.2025017073)
 * [Silber MH, et al. Serum ferritin measurements differ according to the assay used: implications for iron therapy in restless legs syndrome. J Clin Sleep Med 2025;21:65-67.](https://doi.org/10.5664/jcsm.11332)
 * [American Society of Hematology 2026 guidelines for diagnosis of iron deficiency. Blood Adv 2026.](https://pmc.ncbi.nlm.nih.gov/articles/PMC13743953/)
 * [Fontana RJ, et al. AASLD practice guidance on drug, herbal, and dietary supplement–induced liver injury. Hepatology 2023;77:1036-1065.](https://doi.org/10.1002/hep.32689)
 * NICE. Suspected acute respiratory infection in over 16s: assessment at first presentation and initial management (NG237). 2023.
+* NICE. Pneumonia: diagnosis and management (NG250). 2025.
+* \[Br J Gen Pract 2019] [Watson J, et al. Added value and cascade effects of inflammatory marker tests in UK primary care. Br J Gen Pract 2019;69:e470-e478.](https://doi.org/10.3399/bjgp19X704321) - <mark style="background-color:red;">염증표지자의 낮은 민감도와 배제 검사로서의 한계</mark>
+* \[미국병리학회 2025] [College of American Pathologists. C-Reactive Protein and Erythrocyte Sedimentation Rate Test Use. 2025.](https://documents.cap.org/documents/C-ReactiveProteinandErythrocyteSedimentationRateTestUse.pdf) - <mark style="background-color:red;">CRP 우선 선택, ESR 병행 대상과 불일치 해석</mark>
 * KDIGO. 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int 2024;105(4S):S117-S314.
 * Kwo PY, et al. ACG Clinical Guideline: Evaluation of Abnormal Liver Chemistries. Am J Gastroenterol 2017;112:18-35.
 * 대한간학회. 2026 만성 B형간염 진료 가이드라인.

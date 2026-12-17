@@ -303,6 +303,7 @@
 **언제 시행하는가**
 
 * 4주 이상의 만성 설사, IBS-D·IBS-M 의심, IBD를 시사하는 하부위장관 증상
+  * <mark style="background-color:red;">혈액 CRP·ESR은 장 염증에 대한 예측력이 낮아 정상이어도 IBD를 배제하지 않음</mark>
 * 진단된 IBD의 활동성 추적
 * 급성 설사의 원인 감별에는 권고하지 않음
 
@@ -794,7 +795,6 @@
 ### <mark style="color:orange;">임상 근거</mark>
 
 * [NICE NG12. Suspected cancer: recognition and referral.](https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-site-of-cancer)
-* [NICE DG56. Quantitative FIT for symptomatic colorectal cancer referral.](https://www.nice.org.uk/guidance/dg56/chapter/1-Recommendations)
 * [Quality Metrics of a FIT-Based Colorectal Cancer Screening Program in Korea.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5832343/)
 * [KASL. Clinical practice guidelines for liver cirrhosis: ascites and related complications 2026.](https://doi.org/10.3350/cmh.2026.0281)
 * [ASGE guideline on the role of endoscopy in the evaluation and management of choledocholithiasis. 2019.](https://doi.org/10.1016/j.gie.2018.10.001)
@@ -803,7 +803,6 @@
 * [AGA Clinical Practice Update on Medical Management of Colonic Diverticulitis. 2021.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7878331/)
 * [WSES. Acute mesenteric ischemia: updated guidelines. 2022.](https://doi.org/10.1186/s13017-022-00443-x)
 * [ACG Clinical Guideline: Epidemiology, Risk Factors, Patterns of Presentation, Diagnosis, and Management of Colon Ischemia. 2015.](https://doi.org/10.1038/ajg.2014.395)
-* [ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease. 2022.](https://doi.org/10.14309/ajg.0000000000001538)
 * [ESGE Guideline. Endoscopic management of gastrointestinal motility disorders, part 2. 2020.](https://doi.org/10.1055/a-1171-3174)
 
 * [Andersson RE, et al. Validation of the Appendicitis Inflammatory Response (AIR) Score. World J Surg 2021.](https://doi.org/10.1007/s00268-021-06042-2)
@@ -818,7 +817,7 @@
 * Chey WD, et al. ACG Clinical Guideline: Treatment of Helicobacter pylori Infection. Am J Gastroenterol 2024;119:1730-1753.
 * Malfertheiner P, et al. Management of Helicobacter pylori infection: the Maastricht VI/Florence consensus report. Gut 2022;71:1724-1762.
 * Gyawali CP, et al. Updates to the modern diagnosis of GERD: Lyon consensus 2.0. Gut 2024;73:361-371.
-* Katz PO, et al. ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease. Am J Gastroenterol 2022;117:27-56.
+* [Katz PO, et al. ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease. Am J Gastroenterol 2022;117:27-56.](https://doi.org/10.14309/ajg.0000000000001538)
 * Shaheen NJ, et al. Diagnosis and Management of Barrett's Esophagus: An Updated ACG Guideline. Am J Gastroenterol 2022;117:559-587.
 * ACG. Clinical Guideline: Diagnosis and Management of Eosinophilic Esophagitis. 2025.
 * Rome Foundation. Rome V Diagnostic Criteria for Disorders of Gut-Brain Interaction. Gastroenterology 2026.
@@ -832,7 +831,7 @@
 * Rinella ME, et al. AASLD Practice Guidance on the clinical assessment and management of NAFLD. Hepatology 2023;77:1797-1835.
 * EASL. Clinical Practice Guidelines on non-invasive tests for evaluation of liver disease severity and prognosis - 2021 update. J Hepatol 2021;75:659-689.
 * Jophlin LL, et al. ACG Clinical Guideline: Alcohol-Associated Liver Disease. Am J Gastroenterol 2024;119:30-54.
-* NICE. Quantitative faecal immunochemical testing to guide colorectal cancer pathway referral in primary care (DG56). 2023.
+* [NICE. Quantitative faecal immunochemical testing to guide colorectal cancer pathway referral in primary care (DG56). 2023.](https://www.nice.org.uk/guidance/dg56/chapter/1-Recommendations)
 * Di Saverio S, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27.
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
