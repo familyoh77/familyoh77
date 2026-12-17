@@ -240,7 +240,7 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
   * ibuprofen : 200\~[400 ㎎](https://www.health.kr/drug/A11A0500A0131) q6\~8h prn; 위장관·신장·심혈관 위험과 항응고제 병용 여부 확인 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0097)<mark style="color:blue;">]</mark>
   * acetaminophen : 500\~1,000 ㎎ q6\~8h prn; 이 장은 보수적으로 최대 3,000 ㎎/d 범위에서 사용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>
     * 고령·쇠약·저체중·과음 등 위험요인에 따라 추가 감량
-    * <mark style="background-color:red;">금기 :</mark> 소화성궤양, 심한 간장애·신장애·심장기능저하, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 복용  <mark style="background-color:red;">(☞</mark> [통증](../220_/001_-pain.md)<mark style="background-color:red;">)</mark>
+    * <mark style="background-color:red;">금기 :</mark> 소화성궤양, 심한 간장애·신장애·심장기능저하, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 복용 <mark style="background-color:red;">(☞</mark> [통증](../220_/001_-pain.md)<mark style="background-color:red;">)</mark>
     * <mark style="background-color:red;">금기 환자에서는 감량하여 쓰거나 NSAID의 대체약으로 쓰지 않음</mark>
 * Tramadol 등 opioid는 단순 비부비동염 통증에 routine으로 사용하지 않음
 
@@ -259,7 +259,7 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 
 <table><thead><tr><th width="127">질문 항목</th><th>상태 확인</th><th>권고 사항</th></tr></thead><tbody><tr><td><strong>Red Flags</strong></td><td><mark style="background-color:red;">「즉각 조치」 항목에 해당</mark></td><td><mark style="background-color:red;">즉각 조치(응급실 이송)</mark></td></tr><tr><td><strong>증상 기간</strong></td><td>10일 미만이며 호전 중</td><td>항생제 불필요; 대증 치료</td></tr><tr><td><strong>ABRS,</strong><br><strong>합병증 없음</strong></td><td>10일 이상 호전 없음 또는 double worsening</td><td>추적이 보장되면 진단 후 보통 3~5일* 주의 관찰; 경과에 따라 조정</td></tr><tr><td><strong>중증/고위험</strong></td><td>≥39℃ 고열 + (농성 비루 또는 안면통)이 3~4일 연속 지속, 면역 저하 등</td><td>즉시 항생제 치료를 개별적으로 고려</td></tr><tr><td><strong>관찰 중 실패</strong></td><td>보통 3~5일* 관찰 후 호전 없음 또는 관찰 중 악화</td><td>항생제 시작</td></tr></tbody></table>
 
-> _\*주의 관찰 <mark style="background-color:red;">기간은 **ABRS를 진단한 날**부터 계산하며, 증상 발생일부터 계산하지 않음. 진단 시점과 증상 경과에 따라 조정하고,</mark> 관찰 중 언제든 악화하면 재평가함 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>_
+> _\*주의 관찰 <mark style="background-color:red;">기간은</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">**ABRS를 진단한 날**</mark><mark style="background-color:red;">부터 계산하며, 증상 발생일부터 계산하지 않음. 진단 시점과 증상 경과에 따라 조정하고,</mark> 관찰 중 언제든 악화하면 재평가함 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>_
 
 #### <mark style="color:$primary;">주의 관찰 및 지연 처방</mark>
 
@@ -295,10 +295,11 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
   * <mark style="background-color:red;">중증 지연형 과민반응이 없는 non-type I 알레르기에 한함</mark>
   * <mark style="background-color:red;">SJS/TEN·DRESS 등 중증 피부반응 또는 약물 관련 장기 손상 병력이 있으면 β-lactam으로 대체하지 않고 전문 평가</mark> <mark style="color:$info;">\[JACI 2022]</mark>
 * **Doxycycline**
-  * <mark style="background-color:red;">국내 S. pneumoniae 내성률이 70%를 넘어 경험적 치료에서 일률적으로 선택하지 않음</mark> <mark style="color:$info;">\[KDCA 2026]</mark>
+  * <mark style="background-color:red;">국내</mark> <mark style="background-color:red;"></mark>_<mark style="background-color:red;">S. pneumoniae</mark>_ <mark style="background-color:red;"></mark><mark style="background-color:red;">내성률이 70%를 넘어 경험적 치료에서 일률적으로 선택하지 않음</mark> <mark style="color:$info;">\[KDCA 2026]</mark>
   * <mark style="background-color:red;">Type I Pc 알레르기에서 중등도 이상이거나 내성 위험이 있고 다른 적절한 대안이 없으면 levofloxacin 고려</mark>
 * **Fluoroquinolone**
-  * <mark style="background-color:red;">다른 적절한 대안이 없는 경우에만 사용; 금기와 병용 금기는 ☞ 아래 처방례 4</mark>
+  * <mark style="background-color:red;">다른 적절한 대안이 없는 경우에만 사용</mark>
+  * <mark style="background-color:red;">금기 및 병용 금기 ☞ 아래 처방례 4</mark>
 
 #### <mark style="color:$primary;background-color:red;">지침별 권고와 근거</mark>
 
