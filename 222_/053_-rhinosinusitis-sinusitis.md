@@ -259,7 +259,7 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 
 <table><thead><tr><th width="127">질문 항목</th><th>상태 확인</th><th>권고 사항</th></tr></thead><tbody><tr><td><strong>Red Flags</strong></td><td><mark style="background-color:red;">「즉각 조치」 항목에 해당</mark></td><td><mark style="background-color:red;">즉각 조치(응급실 이송)</mark></td></tr><tr><td><strong>증상 기간</strong></td><td>10일 미만이며 호전 중</td><td>항생제 불필요; 대증 치료</td></tr><tr><td><strong>ABRS,</strong><br><strong>합병증 없음</strong></td><td>10일 이상 호전 없음 또는 double worsening</td><td>추적이 보장되면 진단 후 보통 3~5일* 주의 관찰; 경과에 따라 조정</td></tr><tr><td><strong>중증/고위험</strong></td><td>≥39℃ 고열 + (농성 비루 또는 안면통)이 3~4일 연속 지속, 면역 저하 등</td><td>즉시 항생제 치료를 개별적으로 고려</td></tr><tr><td><strong>관찰 중 실패</strong></td><td>보통 3~5일* 관찰 후 호전 없음 또는 관찰 중 악화</td><td>항생제 시작</td></tr></tbody></table>
 
-> _\*주의 관찰 <mark style="background-color:red;">기간은</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">**ABRS를 진단한 날**</mark><mark style="background-color:red;">부터 계산하며, 증상 발생일부터 계산하지 않음. 진단 시점과 증상 경과에 따라 조정하고,</mark> 관찰 중 언제든 악화하면 재평가함 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>_
+> _\*주의 관찰 <mark style="background-color:red;">기간은 **ABRS를 진단한 날**부터 계산하며, 증상 발생일부터 계산하지 않음. 진단 시점과 증상 경과에 따라 조정하고,</mark> 관찰 중 언제든 악화하면 재평가함 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>_
 
 #### <mark style="color:$primary;">주의 관찰 및 지연 처방</mark>
 
@@ -278,33 +278,38 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 
 #### <mark style="color:$primary;">항생제 선택</mark>
 
-<table><thead><tr><th width="149">구분</th><th width="204">약물</th><th>성인 용량·기간</th></tr></thead><tbody><tr><td><strong>저위험군 1차</strong></td><td>amoxicillin <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0570A0284"><mark style="color:blue;">파목신</mark></a><mark style="color:blue;">]</mark></td><td>500 ㎎ tid ×5~7일</td></tr><tr><td><strong>β-lactamase 생성균 등 위험 시</strong></td><td>amoxicillin/clav. <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1130A0289"><mark style="color:blue;">오구멘틴</mark></a><mark style="color:blue;">]</mark></td><td>표준 용량 500/125 ㎎ tid ×5~7일; 폐렴구균 내성 고위험군의 고용량 요법은 아래 주석 참조</td></tr><tr><td><strong>Type I Pc 알레르기</strong><br><strong>국외 지침 대안</strong></td><td>doxycycline <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1590B0042"><mark style="color:blue;">모노신</mark></a><mark style="color:blue;">]</mark></td><td>성인 100 ㎎ bid 또는 200 ㎎ qd ×5~7일 <mark style="color:$info;">[IDSA 2012]</mark>; 국내 경험적 선택은 아래 내성 제한 주석 참조</td></tr><tr><td><strong>Non-type I Pc 알레르기</strong></td><td>cefpodoxime <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0100A0334"><mark style="color:blue;">바난</mark></a><mark style="color:blue;">]</mark> 또는 cefixime <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0150A0521"><mark style="color:blue;">슈프락스</mark></a><mark style="color:blue;">]</mark></td><td>cefpodoxime 200 ㎎(100 ㎎ 2T) bid 또는 cefixime 400 ㎎/d ×5~7일; 필요시 clindamycin 450 ㎎ tid 병용을 전문적으로 고려 <mark style="color:$info;">[AAO-HNSF 2025]</mark></td></tr><tr><td><strong>다른 대안이 없는 경우</strong></td><td>levofloxacin <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AOOOOO7621"><mark style="color:blue;">크라비트</mark></a><mark style="color:blue;">]</mark> 또는 moxifloxacin <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AGGGGA2033"><mark style="color:blue;">아벨록스</mark></a><mark style="color:blue;">]</mark></td><td>levofloxacin 500 ㎎ qd ×10~14일; moxifloxacin 400 ㎎ qd ×7일. 다른 적절한 대안이 없는 경우에만 사용; levofloxacin은 신기능에 따른 용량 조절 필요</td></tr></tbody></table>
+<table><thead><tr><th width="149">구분</th><th width="204">약물</th><th>성인 용량·기간</th></tr></thead><tbody><tr><td><strong>저위험군 1차</strong></td><td>amoxicillin <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0570A0284"><mark style="color:blue;">파목신</mark></a><mark style="color:blue;">]</mark></td><td>500 ㎎ tid ×5~7일</td></tr><tr><td><strong>β-lactamase 생성균 등 위험 시</strong></td><td>amoxicillin/clav. <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1130A0289"><mark style="color:blue;">오구멘틴</mark></a><mark style="color:blue;">]</mark></td><td>표준 용량 500/125 ㎎ tid ×5~7일; 폐렴구균 내성 고위험군의 고용량 요법은 아래 <mark style="background-color:red;">「약제별 주의사항」</mark> 참조</td></tr><tr><td><strong>Type I Pc 알레르기</strong><br><strong>국외 지침 대안</strong></td><td>doxycycline <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1590B0042"><mark style="color:blue;">모노신</mark></a><mark style="color:blue;">]</mark></td><td>성인 100 ㎎ bid 또는 200 ㎎ qd ×5~7일 <mark style="color:$info;">[IDSA 2012]</mark>; 국내 경험적 선택은 아래 <mark style="background-color:red;">「약제별 주의사항」</mark> 참조</td></tr><tr><td><strong>Non-type I Pc 알레르기</strong></td><td>cefpodoxime <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0100A0334"><mark style="color:blue;">바난</mark></a><mark style="color:blue;">]</mark> 또는 cefixime <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0150A0521"><mark style="color:blue;">슈프락스</mark></a><mark style="color:blue;">]</mark></td><td>cefpodoxime 200 ㎎(100 ㎎ 2T) bid 또는 cefixime 400 ㎎/d ×5~7일; 필요시 clindamycin 450 ㎎ tid 병용을 전문적으로 고려 <mark style="color:$info;">[AAO-HNSF 2025]</mark></td></tr><tr><td><strong>다른 대안이 없는 경우</strong></td><td>levofloxacin <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AOOOOO7621"><mark style="color:blue;">크라비트</mark></a><mark style="color:blue;">]</mark> 또는 moxifloxacin <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AGGGGA2033"><mark style="color:blue;">아벨록스</mark></a><mark style="color:blue;">]</mark></td><td>levofloxacin 500 ㎎ qd ×10~14일; moxifloxacin 400 ㎎ qd ×7일. 다른 적절한 대안이 없는 경우에만 사용; levofloxacin은 신기능에 따른 용량 조절 필요</td></tr></tbody></table>
 
 > _Cefixime 400 ㎎ qd는 AAO-HNSF 2025의 용량임. 슈프락스 허가 용량은 50\~100 ㎎ bid, 중증·효과 불충분 시 200 ㎎ bid_
 
+#### <mark style="color:$primary;background-color:red;">약제별 주의사항</mark>
 
+* **Amoxicillin/clavulanate**
+  * <mark style="background-color:red;">금기 :</mark> β-lactam계(페니실린계·세펨계) 과민반응, 전염단핵구증·림프성백혈병, 이 약 또는 penicillin에 의한 황달·간기능 장애 병력
+  * <mark style="background-color:red;">신장애 시 오구멘틴 625 ㎎ 투여 간격 : CrCl ≥30 ㎖/min 조절 불필요, 10＜CrCl＜30 ㎖/min 12시간, CrCl ≤10 ㎖/min 24시간; 투석 환자는 별도 용법 확인</mark>
+  * 폐렴구균 내성 고위험군의 고용량 요법 : <mark style="background-color:red;">2,000/125 ㎎ bid</mark>(amoxicillin 4 g/d) <mark style="color:$info;">\[AAO-HNSF 2025; IDSA 2012]</mark>
+    * <mark style="background-color:red;">대상 : S. pneumoniae 비감수성 ＞10% 지역, ≥39℃ 고열 등 전신 독성이나 화농성 합병증 위험이 있는 중증, ＞65세, 최근 입원, 최근 1개월 내 항생제 사용, 면역 저하</mark>
+    * <mark style="background-color:red;">국내 속방형 복합제의 정제 수를 늘려 고용량을 맞추지 않음(clav. 과량 위험)</mark>
+    * 고용량이 필요한 환자는 중증도·감수성·가용 제형을 고려하여 전문적으로 치료 요법 결정
+* **Cephalosporin(Pc 알레르기에서 대체 시)**
+  * <mark style="background-color:red;">중증 지연형 과민반응이 없는 non-type I 알레르기에 한함</mark>
+  * <mark style="background-color:red;">SJS/TEN·DRESS 등 중증 피부반응 또는 약물 관련 장기 손상 병력이 있으면 β-lactam으로 대체하지 않고 전문 평가</mark> <mark style="color:$info;">\[JACI 2022]</mark>
+* **Doxycycline**
+  * <mark style="background-color:red;">국내 S. pneumoniae 내성률이 70%를 넘어 경험적 치료에서 일률적으로 선택하지 않음</mark> <mark style="color:$info;">\[KDCA 2026]</mark>
+  * <mark style="background-color:red;">Type I Pc 알레르기에서 중등도 이상이거나 내성 위험이 있고 다른 적절한 대안이 없으면 levofloxacin 고려</mark>
+* **Fluoroquinolone**
+  * <mark style="background-color:red;">다른 적절한 대안이 없는 경우에만 사용; 금기와 병용 금기는 ☞ 아래 처방례 4</mark>
 
+#### <mark style="color:$primary;background-color:red;">지침별 권고와 근거</mark>
 
-
-* **폐렴구균 내성 고위험군의 고용량 요법 :** 국외 지침의 amoxicillin/clav. 고용량은 2,000/125 ㎎ bid(amoxicillin 4 g/d)임 <mark style="color:$info;">\[AAO-HNSF 2025; IDSA 2012]</mark>
-  * <mark style="background-color:red;">대상 : S. pneumoniae 비감수성 ＞10% 지역, ≥39℃ 고열 등 전신 독성이나 화농성 합병증 위험이 있는 중증, ＞65세, 최근 입원, 최근 1개월 내 항생제 사용, 면역 저하</mark>
-  * <mark style="background-color:red;">국내 속방형 복합제의 정제 수를 늘려 고용량을 맞추지 않음(clav. 과량 위험)</mark>
-  * 고용량이 필요한 환자는 중증도·감수성·가용 제형을 고려하여 전문적으로 치료 요법 결정
 * <mark style="color:$info;">**\[AAO-HNSF 2025]**</mark> : amoxicillin 단독 또는 amoxicillin/clav.를 1차로 5\~7일 사용
   * 건강한 경증\~중등도 저위험군 <mark style="background-color:red;">:</mark> amoxicillin 단독 고려
   * β-lactamase 생성균·중증·고위험군 <mark style="background-color:red;">:</mark> amoxicillin/clav. 우선 고려
-* **Amoxicillin 단독요법의 최신 근거 :** <mark style="background-color:red;">저위험 성인에서 amoxicillin 단독을 1차로 선택하는 근거를 보완함</mark> <mark style="color:$info;">\[JAMA 2026a]</mark>
-  * <mark style="background-color:red;">대상 :</mark> 18\~64세 미국 외래 급성 부비동염 환자의 후향적 코호트(전체 521,244명, 성향점수 매칭 후 234,608명)
-  * <mark style="background-color:red;">14일 이내 치료 실패율 : 복합제 3.0%, 단독 3.1%로</mark> 유의한 차이 없음(RR 0.96; 95% CI <mark style="background-color:red;">0.92\~1.01</mark>)
-  * <mark style="background-color:red;">이상반응 : 14일 이내 항생제 관련 이상반응은 전체·위장관 모두 유의한 차이 없음</mark>
-  * 90일 이내 이차 감염 <mark style="background-color:red;">: 복합제에서 더 흔함</mark> - 효모균 감염 1.1% vs 0.8%, _C. difficile_ 감염 0.04% vs 0.02%<mark style="background-color:red;">(절대위험 차이는 작음)</mark>
-  * <mark style="background-color:red;">한계 :</mark> 무작위시험이 아니며 세균학적 확진 자료가 없고, 최근 항생제 사용·입원 환자는 제외됨<mark style="background-color:red;">;</mark> ≥65세·중증·내성 고위험군 또는 소아에 일괄 적용하지 않음
-  * 지역 내성 양상·치성 감염·치료 실패 등을 고려하여 clav. 포함 여부 결정
-  * 연구의 복합제 용량은 875/125 ㎎ bid<mark style="background-color:red;">로, 위 표의 용량과 다름</mark>
+  * <mark style="background-color:red;">clav. 포함 여부는 지역 내성 양상·치성 감염·치료 실패 등도 고려하여 결정</mark>
 * <mark style="color:$info;">**\[KDCA 2026]**</mark> : 성인 대상 국내 실무지침
   * 항생제 고려 : 약 7일 관찰에도 호전 없음, 발병 초기부터 3\~4일 이상 ≥39℃ 고열·화농성 비루·안면 통증 지속, 또는 1주 이내 일시 호전 후 재악화
   * 1차 : amoxicillin 500 ㎎ tid 또는 amoxicillin/clav. 500/125 ㎎ tid(875/125 ㎎ bid)
-  * Pc 알레르기 대안 : levofloxacin 500 ㎎ qd 또는 cefpodoxime 200 ㎎ bid(Pc 아나필락시스에서는 제외); doxycycline은 국내 역학 연구의 _S. pneumoniae_ 내성률이 70%를 넘어 제외
+  * Pc 알레르기 대안 : levofloxacin 500 ㎎ qd 또는 cefpodoxime 200 ㎎ bid(Pc 아나필락시스에서는 제외); <mark style="background-color:red;">doxycycline은 제외</mark>
   * 치료 기간 : 증상 호전 후 4\~7일(총 5\~10일)
   * <mark style="background-color:red;">반응 평가 : 치료 시작 후 3일 내 재평가; 3일 이내 악화하거나 3\~5일째에도 호전이 없으면 항생제 변경 고려</mark>
 * <mark style="color:$info;">**\[NICE 2017]**</mark> : ≤10일 증상에는 항생제 미사용 원칙. ＞10일 호전 없는 경우 세균 감염 가능성에 따라 처방
@@ -312,6 +317,13 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
   * 대체 : doxycycline 200 ㎎ 1일 후 100 ㎎ qd ×4d, clarithromycin 500 ㎎ bid ×5d
   * 임신부에서 진정한 Pc 알레르기 등으로 macrolide가 필요한 경우 : erythromycin 500\~1,000 ㎎ bid ×5d
   * 2차 또는 고위험군 : amoxicillin/clav. 500/125 ㎎ tid ×5d
+* **Amoxicillin 단독요법의 최신 근거 :** <mark style="background-color:red;">저위험 성인에서 amoxicillin 단독을 1차로 선택하는 근거를 보완함</mark> <mark style="color:$info;">\[JAMA 2026a]</mark>
+  * <mark style="background-color:red;">대상 :</mark> 18\~64세 미국 외래 급성 부비동염 환자의 후향적 코호트(전체 521,244명, 성향점수 매칭 후 234,608명)
+  * <mark style="background-color:red;">14일 이내 치료 실패율 : 복합제 3.0%, 단독 3.1%로</mark> 유의한 차이 없음(RR 0.96; 95% CI <mark style="background-color:red;">0.92\~1.01</mark>)
+  * <mark style="background-color:red;">이상반응 : 14일 이내 항생제 관련 이상반응은 전체·위장관 모두 유의한 차이 없음</mark>
+  * 90일 이내 이차 감염 <mark style="background-color:red;">: 복합제에서 더 흔함</mark> - 효모균 감염 1.1% vs 0.8%, _C. difficile_ 감염 0.04% vs 0.02%<mark style="background-color:red;">(절대위험 차이는 작음)</mark>
+  * <mark style="background-color:red;">한계 :</mark> 무작위시험이 아니며 세균학적 확진 자료가 없고, 최근 항생제 사용·입원 환자는 제외됨<mark style="background-color:red;">;</mark> ≥65세·중증·내성 고위험군 또는 소아에 일괄 적용하지 않음
+  * 연구의 복합제 용량은 875/125 ㎎ bid<mark style="background-color:red;">로, 위 표의 용량과 다름</mark>
 
 ### <mark style="color:orange;">치료 실패 시 조치</mark>
 
@@ -556,7 +568,7 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 >
 > 약제 정보: [<mark style="color:blue;">오구멘틴 625 ㎎</mark>](https://www.health.kr/drug/A11A1130A0289) · [<mark style="color:blue;">타이레놀 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
-> _✽ 오구멘틴 625 ㎎ 1T는 amoxicillin 500 ㎎/clavulanate 125 ㎎. β-lactam 과민반응, 전염단핵구증 및 약물 관련 황달·간기능 장애 병력을 확인하고, 신장애에서는 위 항생제 선택 주석에 따라 간격 조절. β-lactamase 생성균 위험·최근 항생제 사용·치료 실패 병력 등을 고려하여 선택. 이 처방은 고용량 요법이 아니며, 폐렴구균 내성 고위험·중증 감염에서는 고용량 필요성과 합병증·입원 여부를 별도로 평가(항생제 선택의 고용량 주석 참조). 중증도·반응에 따라 기간 개별화_
+> _✽ 오구멘틴 625 ㎎ 1T는 amoxicillin 500 ㎎/clavulanate 125 ㎎. β-lactam 과민반응, 전염단핵구증 및 약물 관련 황달·간기능 장애 병력을 확인하고, 신장애에서는 위 <mark style="background-color:red;">「약제별 주의사항」에</mark> 따라 간격 조절. β-lactamase 생성균 위험·최근 항생제 사용·치료 실패 병력 등을 고려하여 선택. 이 처방은 고용량 요법이 아니며, 폐렴구균 내성 고위험·중증 감염에서는 고용량 필요성과 합병증·입원 여부를 별도로 평가(<mark style="background-color:red;">「약제별 주의사항」의 고용량 요법</mark> 참조). 중증도·반응에 따라 기간 개별화_
 
 > **처방례 4. ABRS - Pc 알레르기**
 >
