@@ -176,6 +176,53 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 ***
 
 ```mermaid
+flowchart TD
+    Start["비부비동염이 의심되는 성인"] --> Red["Red Flags의 즉각 조치<br/>항목에 해당?"]
+    Red -- "예" --> ER["즉각 조치"]
+    Red -- "아니요" --> Urgent["Red Flags의 당일~수일 내<br/>평가 항목에 해당?"]
+    Urgent -- "예" --> SameDay["당일~수일 내 평가"]
+    Urgent -- "아니요" ---> Duration["증상 기간은?"]
+
+    Duration -- "≤4주" --> ARS["ARS 증상 조합 또는<br/>severe onset?"]
+    ARS -- "아니요" --> Alt["다른 진단 평가<br/>(감기·비염·편두통 등)"]
+    ARS -- "예" --> ABRS["ABRS 기준?"]
+    ABRS -- "아니요" --> Viral["바이러스성 ARS :<br/>대증 치료 (10일 이상<br/>호전 없거나 재악화 시 <br/>재평가)"]
+    ABRS -- "예" --> Risk["중증·면역 저하 등<br/>즉시 치료가 필요하거나,<br/>추적이 보장되지 않음?"]
+    Risk -- "예" --> Antibiotic["항생제 시작 : amoxicillin ± clavulanate 5~7일 (알레르기·내성 위험은 항생제 선택 표 참조, 필요시 전문 의뢰)"]
+    Risk -- "아니요" --> Watch["진단 후 보통 3~5일 <br/>주의 관찰(진단 시점·<br/>경과에 따라 조정)"]
+    Watch --> Improve["관찰 기간 내 호전?"]
+    Improve -- "아니요 또는 언제든 악화" --> Antibiotic
+    Improve -- "예" --> End1["대증 치료 유지,<br/>항생제 불필요"]
+    Antibiotic --> Fail["투여 3~5일 내 호전?"]
+    Fail -- "예" --> End2["계획한 항생제 치료 <br/>완료"]
+    Fail -- "아니요 또는 언제든 악화" --> Reassess["진단·합병증 재평가, <br/>ABRS로 재확인되면 <br/>항생제 변경"]
+    Duration -- "＞4주, ＜12주" ---> Subacute["ARS 또는 <br/>CRS에 준해 <br/>개별 판단"]
+    Duration -- "≥12주" --> CRScheck["CRS 증상 +<br/>객관적 염증 증거?"]
+    CRScheck -- "예" --> CRS["CRS :<br/>비용종·동반 질환·<br/>endotype 평가"]
+    CRS --> Basic["대용량 식염수 세척<br/>+ 비내 스테로이드"]
+    Basic --> Control["조절됨?"]
+    Control -- "예" --> Maintain["유지 치료"]
+    Control -- "아니요" --> Refer["이비인후과 의뢰<br/>(수술/선별적<br/>생물학적 제제 평가)"]
+    CRScheck -- "아니요" --> Alt2["다른 진단 평가"]
+
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef followup fill:#d0e8ff,stroke:#1a6abf
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    class Start start
+    class Red,Urgent,Duration,ARS,ABRS,Risk,Improve,Fail,CRScheck,Control decision
+    class ER emergency
+    class SameDay caution
+    class Viral,CRS,Subacute diagnosis
+    class Antibiotic,Basic care
+    class Watch,End1,End2,Maintain followup
+    class Alt,Alt2 plain
+    class Refer,Reassess caution
 ```
 
 <p align="center"><strong>비부비동염 관리 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AAO-HNSF 2025; IDSA 2012; EPOS 2020)</mark></em></p>
@@ -216,12 +263,12 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
     * <mark style="background-color:red;">갑작스러운 극심한 두통·발작·시각 장애가 나타나면 즉시 중단(PRES/RCVS 가능성)</mark>
 * 비내<mark style="background-color:red;">(비급여)</mark> : 강력한 혈관 수축 효과
   * 반동성 비충혈 예방을 위해 연속 사용 3일 이내를 원칙으로 하고 길어도 5일을 넘기지 않음
-  * phenylephrine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">시네프린</mark>](https://www.health.kr/drug/2011040500003)<mark style="color:blue;">]</mark>, naphazoline/chlorpheniramine/dipotassium glycyrrhizinate 복합제 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">나리스타에스</mark>](https://www.health.kr/drug/A11A0840A0173)<mark style="color:blue;">]</mark>, xylometazoline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오트리빈</mark>](https://www.health.kr/drug/A11ALLLLL0153)<mark style="color:blue;">]</mark>, oxymetazoline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레스피비엔</mark>](https://www.health.kr/drug/A11ALLLLL0015)<mark style="color:blue;">]</mark>
+  * phenylephrine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">시네프린나잘</mark>](https://www.health.kr/drug/2011040500003)<mark style="color:blue;">]</mark>, naphazoline/chlorpheniramine/dipotassium glycyrrhizinate 복합제 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">나리스타에스점비액</mark>](https://www.health.kr/drug/A11A0840A0173)<mark style="color:blue;">]</mark>, xylometazoline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오트리빈멘톨분무제</mark>](https://www.health.kr/drug/A11ALLLLL0153)<mark style="color:blue;">]</mark>, oxymetazoline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레스피비엔액</mark>](https://www.health.kr/drug/A11ALLLLL0015)<mark style="color:blue;">]</mark>
 
 ### <mark style="color:orange;">스테로이드 (Steroids)</mark>
 
 * 비내 스테로이드 : 알레르기비염 동반 시 유효; ABRS에서도 증상 완화에 도움
-  * budesonide <mark style="color:blue;">\[</mark>[<mark style="color:blue;">나리타점비액</mark>](https://www.health.kr/drug/A11A0840A0274)<mark style="color:blue;">]</mark>, mometasone <mark style="color:blue;">\[</mark>[<mark style="color:blue;">나조넥스</mark>](https://www.health.kr/drug/A11AGGGGA3046)<mark style="color:blue;">]</mark>, fluticasone furoate <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아바미스</mark>](https://www.health.kr/drug/A11AKP08G2622)<mark style="color:blue;">]</mark>
+  * budesonide <mark style="color:blue;">\[</mark>[<mark style="color:blue;">나리타점비액</mark>](https://www.health.kr/drug/A11A0840A0274)<mark style="color:blue;">]</mark>, mometasone <mark style="color:blue;">\[</mark>[<mark style="color:blue;">나조넥스나잘</mark>](https://www.health.kr/drug/A11AGGGGA3046)<mark style="color:blue;">]</mark>, fluticasone furoate <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아바미스나잘</mark>](https://www.health.kr/drug/A11AKP08G2622)<mark style="color:blue;">]</mark>
   * 약 10일 이상 호전 없는 경우 ≥12세에서 고용량 비내 스테로이드 14일 고려(예 : mometasone <mark style="background-color:red;">1회</mark> 200 ㎍ bid) <mark style="color:$info;">\[NICE 2017]</mark>
   * 나조넥스 허가 : 성인 및 ≥12세의 중증 세균 감염이 없는 급성 비부비동염에 각 비공 2번씩 bid<mark style="background-color:red;">(위 14일은 허가 사항이 아닌 NICE의 치료 기간)</mark>
   * 아바미스 허가 : 알레르기비염<mark style="background-color:red;">;</mark> 알레르기비염 없이 ARS·CRS 자체를 치료하는 사용은 허가 외임
@@ -240,7 +287,7 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
   * ibuprofen : 200\~[400 ㎎](https://www.health.kr/drug/A11A0500A0131) q6\~8h prn; 위장관·신장·심혈관 위험과 항응고제 병용 여부 확인 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0097)<mark style="color:blue;">]</mark>
   * acetaminophen : 500\~1,000 ㎎ q6\~8h prn; 이 장은 보수적으로 최대 3,000 ㎎/d 범위에서 사용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>
     * 고령·쇠약·저체중·과음 등 위험요인에 따라 추가 감량
-    * <mark style="background-color:red;">금기 :</mark> 소화성궤양, 심한 간장애·신장애·심장기능저하, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 복용  <mark style="background-color:red;">(☞</mark> [통증](../220_/001_-pain.md)<mark style="background-color:red;">)</mark>
+    * <mark style="background-color:red;">금기 :</mark> 소화성궤양, 심한 간장애·신장애·심장기능저하, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 복용 <mark style="background-color:red;">(☞</mark> [통증](../220_/001_-pain.md)<mark style="background-color:red;">)</mark>
     * <mark style="background-color:red;">금기 환자에서는 감량하여 쓰거나 NSAID의 대체약으로 쓰지 않음</mark>
 * Tramadol 등 opioid는 단순 비부비동염 통증에 routine으로 사용하지 않음
 
@@ -259,7 +306,7 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 
 <table><thead><tr><th width="127">질문 항목</th><th>상태 확인</th><th>권고 사항</th></tr></thead><tbody><tr><td><strong>Red Flags</strong></td><td><mark style="background-color:red;">「즉각 조치」 항목에 해당</mark></td><td><mark style="background-color:red;">즉각 조치(응급실 이송)</mark></td></tr><tr><td><strong>증상 기간</strong></td><td>10일 미만이며 호전 중</td><td>항생제 불필요; 대증 치료</td></tr><tr><td><strong>ABRS,</strong><br><strong>합병증 없음</strong></td><td>10일 이상 호전 없음 또는 double worsening</td><td>추적이 보장되면 진단 후 보통 3~5일* 주의 관찰; 경과에 따라 조정</td></tr><tr><td><strong>중증/고위험</strong></td><td>≥39℃ 고열 + (농성 비루 또는 안면통)이 3~4일 연속 지속, 면역 저하 등</td><td>즉시 항생제 치료를 개별적으로 고려</td></tr><tr><td><strong>관찰 중 실패</strong></td><td>보통 3~5일* 관찰 후 호전 없음 또는 관찰 중 악화</td><td>항생제 시작</td></tr></tbody></table>
 
-> _\*주의 관찰 <mark style="background-color:red;">기간은 **ABRS를 진단한 날**부터 계산하며, 증상 발생일부터 계산하지 않음. 진단 시점과 증상 경과에 따라 조정하고,</mark> 관찰 중 언제든 악화하면 재평가함 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>_
+> _\*주의 관찰 <mark style="background-color:red;">기간은</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">**ABRS를 진단한 날**</mark><mark style="background-color:red;">부터 계산하며, 증상 발생일부터 계산하지 않음. 진단 시점과 증상 경과에 따라 조정하고,</mark> 관찰 중 언제든 악화하면 재평가함 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>_
 
 #### <mark style="color:$primary;">주의 관찰 및 지연 처방</mark>
 
@@ -295,10 +342,11 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
   * <mark style="background-color:red;">중증 지연형 과민반응이 없는 non-type I 알레르기에 한함</mark>
   * <mark style="background-color:red;">SJS/TEN·DRESS 등 중증 피부반응 또는 약물 관련 장기 손상 병력이 있으면 β-lactam으로 대체하지 않고 전문 평가</mark> <mark style="color:$info;">\[JACI 2022]</mark>
 * **Doxycycline**
-  * <mark style="background-color:red;">국내 _S. pneumoniae_ 내성률이 70%를 넘어 경험적 치료에서 일률적으로 선택하지 않음</mark> <mark style="color:$info;">\[KDCA 2026]</mark>
+  * <mark style="background-color:red;">국내</mark> <mark style="background-color:red;"></mark>_<mark style="background-color:red;">S. pneumoniae</mark>_ <mark style="background-color:red;"></mark><mark style="background-color:red;">내성률이 70%를 넘어 경험적 치료에서 일률적으로 선택하지 않음</mark> <mark style="color:$info;">\[KDCA 2026]</mark>
   * <mark style="background-color:red;">Type I Pc 알레르기에서 중등도 이상이거나 내성 위험이 있고 다른 적절한 대안이 없으면 levofloxacin 고려</mark>
 * **Fluoroquinolone**
-  * <mark style="background-color:red;">다른 적절한 대안이 없는 경우에만 사용; 금기와 병용 금기는 ☞ 아래 처방례 4</mark>
+  * <mark style="background-color:red;">다른 적절한 대안이 없는 경우에만 사용</mark>
+  * <mark style="background-color:red;">금기 및 병용 금기 ☞ 아래 처방례 4</mark>
 
 #### <mark style="color:$primary;background-color:red;">지침별 권고와 근거</mark>
 
@@ -344,7 +392,7 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 
 #### <mark style="color:$primary;background-color:red;">약제와 용량</mark>
 
-* <mark style="background-color:red;">1차 : amoxicillin/clavulanate 표준 용량(amoxicillin 40\~50 ㎎/㎏/d #2)</mark> <mark style="color:$info;">\[J Korean Med Assoc 2018]</mark>
+* <mark style="background-color:red;">1차 : amoxicillin/clav. 표준 용량(amoxicillin 40\~50 ㎎/㎏/d #2)</mark> <mark style="color:$info;">\[J Korean Med Assoc 2018]</mark>
   * <mark style="background-color:red;">위험 요인이 없는 ≥2세의 경증\~중등도에서는 amoxicillin 단독 45 ㎎/㎏/d #2도 가능</mark> <mark style="color:$info;">\[AAP 2013]</mark>
 * <mark style="background-color:red;">고용량 amoxicillin/clav.(amoxicillin 90 ㎎/㎏/d + clav. 6.4 ㎎/㎏/d #2) : 다음 중 하나 이상 해당 시</mark> <mark style="color:$info;">\[J Korean Med Assoc 2018]</mark>
   * <mark style="background-color:red;">대상 : 중증 감염(≥39℃ 발열, 화농성 합병증 위험), ＜2세, 어린이집, 최근 입원, 최근 1개월 내 항생제 사용, 면역 저하</mark>
@@ -386,7 +434,7 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 #### <mark style="color:$primary;">CRS 아형 분류 (최신 지견)</mark>
 
 * 임상 표현형 : CRS without nasal polyps (CRSsNP)와 CRS with nasal polyps (CRSwNP)
-* <mark style="color:$info;">\[EPOS 2020]</mark> 분류 : 일차성/이차성으로 나눈 뒤 각각 국소성/미만성으로 구분
+* EPOS(2020) 분류 : 일차성/이차성으로 나눈 뒤 각각 국소성/미만성으로 구분
   * 일차성 : type 2/non-type 2 염증으로 세분
   * 이차성 <mark style="background-color:red;">국소성 :</mark> 국소 병변(치성 감염, 진균구, 종양)
   * 이차성 <mark style="background-color:red;">미만성 :</mark> 기계적(PCD, cystic fibrosis), 염증성(GPA, EGPA), <mark style="background-color:red;">면역 결핍</mark>
@@ -422,7 +470,7 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
   * 상악 후방 치아(제1·2대구치, 제2소구치)의 치근이 상악동 바닥<mark style="background-color:red;">에</mark> 매우 근접하거나 상악동 내로 돌출되<mark style="background-color:red;">어 있기 때문</mark>
 * 상악동염, 특히 편측성 상악동염의 중요한 원인이며 임플란트 등 상악 치과 시술 증가로 비중이 커지는 추세
 
-<mark style="color:cyan;">**임상 단서**</mark>
+**임상 단서**
 
 * 치통이나 최근 치과 시술력이 없어도 배제할 수 없음
 * 편측성 상악동염이 가장 흔하지만 양측성도 가능
@@ -431,12 +479,12 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 * 상악 치아 통증·최근 발치/임플란트 시술 병력
 * 항생제로 일시 호전되더라도 치과적 원인이 해결되지 않으면 지속하거나 재발할 수 있음; 반복되면 치성 원인을 적극 의심
 
-<mark style="color:cyan;">**진단**</mark>
+**진단**
 
 * 치과용 panoramic X선은 선별에 사용할 수 있으나 치근단 병변을 놓칠 수 있음
 * dental CT/CBCT 또는 부비동 CT로 치근단 병변·상악동 바닥 침범 평가
 
-<mark style="color:cyan;">**치료**</mark>
+**치료**
 
 * 원인 치아 치료(근관 치료, 발치, 임플란트 관련 처치) 없이는 항생제만으로 완치가 어려움
 * 전신 증상·급성 감염 등 항생제 적응이 있으면 amoxicillin/clav. 등 구강 혐기성균을 포함하는 약제를 고려
@@ -450,19 +498,16 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 * 전비경 : 제한적이나 비용종·농성 분비물·점막 부종 확인 가능
 * 알레르기·면역 검사 : 병력상 동반 알레르기 또는 면역 결핍이 의심될 때 선택적으로 시행
 
-***
-
-## <mark style="color:green;">Management - 만성 비부비동염</mark>
+## <mark style="color:$warning;">Management - 만성비부비동염</mark>
 
 ### <mark style="color:orange;">치료 방침</mark>
 
-* 모든 CRS의 기본 치료는 대용량 식염수 비강 세척과 비내 스테로이드
+* 모든 CRS의 기본 치료는 대용량 식염수 비강 세척과 비내 스테로이드임
 * 알레르기비염·천식·AERD 등 동반 질환을 함께 치료하고, 비용종 유무 및 type 2 염증 가능성에 따라 치료를 단계화
 * 급성 악화나 치성 감염이 없는 안정된 CRS에 항생제를 routine으로 처방하거나 CT·수술 전 필수 선행치료로 요구하지 않음 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>
 * 일반 CRS에 국소 또는 전신 항진균제를 사용하지 않음
   * 급성 침습성 진균성 비부비동염과 allergic fungal rhinosinusitis는 별도 전문 치료 영역
-
-☞ 약물 및 비약물 치료제에 대하여 [알레르기비염](051_-allergic-rhinitis.md#management) 챕터 참조
+* 약물 및 비약물 치료제 ☞  [알레르기비염](051_-allergic-rhinitis.md#management) 챕터&#x20;
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
@@ -479,13 +524,15 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 #### <mark style="color:$primary;">비내 스테로이드</mark>
 
 * CRS의 핵심 장기 유지 치료
-* 허가 사항 : <mark style="color:blue;">나조넥스</mark>는 성인 비용종에 허가
-  * <mark style="background-color:red;">비용종 용법 : 각 비공 2번씩 qd; 5\~6주 후에도 호전이 없으면 bid로 증량</mark>
-  * CRSsNP 자체를 치료하거나 <mark style="color:blue;">아바미스</mark>를 알레르기비염 없이 CRS에 사용하는 경우는 <mark style="background-color:red;">허가 외 사용임</mark>
+* 허가 사항 :&#x20;
+  * [<mark style="color:blue;">나조넥스나잘</mark>](https://www.health.kr/drug/A11AGGGGA3046) : 성인 비용종에 허가
+    * <mark style="background-color:red;">비용종 용법 : 각 비공 2번씩 qd; 5\~6주 후에도 호전이 없으면 bid로 증량</mark>
+  * [<mark style="color:blue;">아바미스나잘</mark>](https://www.health.kr/drug/A11AKP08G2622) : 알레르기비염에만 허가; 알레르기비염 없이 CRS에 사용하면 허가 외 사용
+  * 비용종이 없는 CRS(CRSsNP) 자체의 치료는 두 약제 모두 허가 외 사용
 * **스테로이드 비강 세척** (Off-label, 비급여)
   * 심한 CRS, 특히 FESS 후 일반 비내 스프레이로 조절되지 않는 환자에서 부비동 내 약물 전달을 높이기 위해 전문의가 선택적으로 고려
   * 방법 예 : budesonide 흡입용 현탁액 0.5 ㎎/2 ㎖ <mark style="color:blue;">\[</mark>[<mark style="color:blue;">풀미코트 레스퓰</mark>](https://www.health.kr/drug/A11ABBBBB1672)<mark style="color:blue;">]</mark>을 생리식염수 240 ㎖에 혼합하여 1일 1\~2회 비강 세척
-  * <mark style="color:blue;">나리타점비액</mark> 등 비강분무제는 <mark style="background-color:red;">함량과 제형이 다르므로 위 혼합 세척에 대신 사용하지 않음</mark>
+  * [<mark style="color:blue;">나리타점비액</mark>](https://www.health.kr/drug/A11A0840A0274) 등 비강분무제는 <mark style="background-color:red;">함량과 제형이 다르므로 위 혼합 세척에 대신 사용하지 않음</mark>
   * 장기 고용량 사용 시 드물게 HPA axis·안압에 영향을 줄 수 있으므로 총 스테로이드 노출, 녹내장 위험, 반복 경구 스테로이드 사용 등을 고려하여 개별 모니터링
 
 #### <mark style="color:$primary;">경구 스테로이드</mark>
@@ -496,7 +543,8 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 
 ### <mark style="color:orange;">생물학적 제제 (Biologics)</mark>
 
-* CRSwNP 전문 치료
+* 대상 : 적절한 치료에도 조절되지 않는 CRSwNP; 전문 의뢰 영역
+  * 비용종이 없는 CRS(CRSsNP)에는 routine으로 사용하지 않음 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>
 * 적절한 약물·수술 치료 후에도 조절되지 않는 양측 CRSwNP에서 다음 5개 중 3개 이상 해당 시 고려 <mark style="color:$info;">\[EPOS/EUFOREA 2023]</mark>
   1. type 2 염증 : 혈중 호산구 ≥150/㎕, 조직 호산구 ≥10/HPF 또는 총 IgE ≥100 IU/㎖
   2. 전신 스테로이드 필요(연 2회 이상 또는 ＞3개월 장기 저용량 사용) 또는 금기
@@ -506,8 +554,7 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 * 수술력이 없는 환자는 수술 부적합·금기 사유, 질병 부담과 위 기준, 환자 선호를 고려하여 전문기관에서 생물학적 제제 적합성을 별도로 평가함
 * dupilumab : IL-4Rα 차단 → IL-4·IL-13 동시 억제; 성인(18세 이상) CRSwNP 추가 유지 <mark style="background-color:red;">치료</mark>, 300 ㎎ SC q2w <mark style="color:blue;">\[</mark>[<mark style="color:blue;">듀피젠트</mark>](https://www.health.kr/drug/2018040200003)<mark style="color:blue;">]</mark>
   * <mark style="background-color:red;">급여 :</mark> CRSwNP 자체의 적응증으로 투여하면 약값 전액 본인부담<mark style="background-color:red;">;</mark> 동반 중증 천식 등 별도 급여 적응증을 충족하는 경우와 구분 <mark style="color:$info;">\[HIRA 고시 제2026-159호]</mark>
-* 기타 : mepolizumab(IL-5 차단), omalizumab(IgE 차단), tezepelumab(TSLP 차단; 2025년 10월 FDA에서 12세 이상 CRSwNP 추가 유지 치료 허가) 등; 국외 CRSwNP 허가를 국내 허가·급여로 해석하지 않음
-* CRSsNP에는 생물학적 제제를 routine으로 사용하지 않음 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>
+* 기타 : omalizumab \[졸레어]\(IgE 차단), tezepelumab \[테즈파이어]\(TSLP 차단)도 성인 CRSwNP 추가 유지 치료에 허가됨(비급여)
 * 일차진료에서의 역할 : 생물학적 제제 처방 자체는 이비인후과·알레르기내과 전문 의뢰 영역. <mark style="background-color:red;">일차진료에서는</mark> 아래 기준 해당 시 적극적으로 의뢰
   1. 충분한 비내 스테로이드·비강 세척에도 큰 양측 비용종과 후각 소실이 지속
   2. 적절한 FESS 후 재발하거나 반복적인 전신 스테로이드·재수술이 필요
