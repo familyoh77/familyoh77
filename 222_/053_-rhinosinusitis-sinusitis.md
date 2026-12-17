@@ -240,7 +240,7 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
   * ibuprofen : 200\~[400 ㎎](https://www.health.kr/drug/A11A0500A0131) q6\~8h prn; 위장관·신장·심혈관 위험과 항응고제 병용 여부 확인 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0097)<mark style="color:blue;">]</mark>
   * acetaminophen : 500\~1,000 ㎎ q6\~8h prn; 이 장은 보수적으로 최대 3,000 ㎎/d 범위에서 사용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>
     * 고령·쇠약·저체중·과음 등 위험요인에 따라 추가 감량
-    * <mark style="background-color:red;">금기 :</mark> 소화성궤양, 심한 간장애·신장애·심장기능저하, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 복용 <mark style="background-color:red;">등(☞</mark> [통증](../220_/001_-pain.md)<mark style="background-color:red;">)</mark>
+    * <mark style="background-color:red;">금기 :</mark> 소화성궤양, 심한 간장애·신장애·심장기능저하, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 복용  <mark style="background-color:red;">(☞</mark> [통증](../220_/001_-pain.md)<mark style="background-color:red;">)</mark>
     * <mark style="background-color:red;">금기 환자에서는 감량하여 쓰거나 NSAID의 대체약으로 쓰지 않음</mark>
 * Tramadol 등 opioid는 단순 비부비동염 통증에 routine으로 사용하지 않음
 
@@ -280,15 +280,11 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 
 <table><thead><tr><th width="149">구분</th><th width="204">약물</th><th>성인 용량·기간</th></tr></thead><tbody><tr><td><strong>저위험군 1차</strong></td><td>amoxicillin <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0570A0284"><mark style="color:blue;">파목신</mark></a><mark style="color:blue;">]</mark></td><td>500 ㎎ tid ×5~7일</td></tr><tr><td><strong>β-lactamase 생성균 등 위험 시</strong></td><td>amoxicillin/clav. <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1130A0289"><mark style="color:blue;">오구멘틴</mark></a><mark style="color:blue;">]</mark></td><td>표준 용량 500/125 ㎎ tid ×5~7일; 폐렴구균 내성 고위험군의 고용량 요법은 아래 주석 참조</td></tr><tr><td><strong>Type I Pc 알레르기</strong><br><strong>국외 지침 대안</strong></td><td>doxycycline <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1590B0042"><mark style="color:blue;">모노신</mark></a><mark style="color:blue;">]</mark></td><td>성인 100 ㎎ bid 또는 200 ㎎ qd ×5~7일 <mark style="color:$info;">[IDSA 2012]</mark>; 국내 경험적 선택은 아래 내성 제한 주석 참조</td></tr><tr><td><strong>Non-type I Pc 알레르기</strong></td><td>cefpodoxime <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0100A0334"><mark style="color:blue;">바난</mark></a><mark style="color:blue;">]</mark> 또는 cefixime <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0150A0521"><mark style="color:blue;">슈프락스</mark></a><mark style="color:blue;">]</mark></td><td>cefpodoxime 200 ㎎(100 ㎎ 2T) bid 또는 cefixime 400 ㎎/d ×5~7일; 필요시 clindamycin 450 ㎎ tid 병용을 전문적으로 고려 <mark style="color:$info;">[AAO-HNSF 2025]</mark></td></tr><tr><td><strong>다른 대안이 없는 경우</strong></td><td>levofloxacin <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AOOOOO7621"><mark style="color:blue;">크라비트</mark></a><mark style="color:blue;">]</mark> 또는 moxifloxacin <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AGGGGA2033"><mark style="color:blue;">아벨록스</mark></a><mark style="color:blue;">]</mark></td><td>levofloxacin 500 ㎎ qd ×10~14일; moxifloxacin 400 ㎎ qd ×7일. 다른 적절한 대안이 없는 경우에만 사용; levofloxacin은 신기능에 따른 용량 조절 필요</td></tr></tbody></table>
 
-> _Cefixime 용량 기준 : <mark style="background-color:red;">슈프락스 허가 용량은</mark> 성인 50\~100 ㎎ bid, 중증·효과 불충분 시 200 ㎎ bid<mark style="background-color:red;">이고,</mark> AAO-HNSF 2025의 ABRS 대체요법 용량은 400 ㎎ qd임. <mark style="background-color:red;">허가 최대량과</mark> 1일 총량은 같으나 투여 간격이 다름_
+> _Cefixime 400 ㎎ qd는 AAO-HNSF 2025의 용량임. 슈프락스 허가 용량은 50\~100 ㎎ bid, 중증·효과 불충분 시 200 ㎎ bid_
 
-> _Doxycycline은 국내 역학 연구에서 S. pneumoniae 내성률이 70%를 넘어 <mark style="color:$info;">\[KDCA 2026]</mark>의 대안에서 제외됨. 위 표의 용량은 국외 지침의 대안 용량이며, 국내 경험적 치료에서 일률적으로 선택하지 않음._\
-> _&#x54;ype I Pc 알레르기에서 중등도 이상이거나 내성 위험이 있<mark style="background-color:red;">고 다른 적절한 대안이 없으면</mark> levofloxacin을 고려함_
 
-> _Amoxicillin/clav.는 β-lactam계(페니실린계·세펨계) 과민반응, 전염단핵구증·림프성백혈병, 이 약 또는 penicillin에 의한 황달·간기능 장애 병력이 있으면 금기._\
-> _<mark style="background-color:red;">신장애 시 오구멘틴 625 ㎎ 투여 간격 :</mark> CrCl ≥30 ㎖/min <mark style="background-color:red;">조절 불필요;</mark> 10＜CrCl＜30 ㎖/min <mark style="background-color:red;">12시간;</mark> CrCl ≤10 ㎖/min <mark style="background-color:red;">24시간.</mark> 투석 환자는 별도 용법 확인_
 
-> _Non-type I penicillin 알레르기의 cephalosporin 대체요법은 중증 지연형 과민반응이 없는 경우에 한함. SJS/TEN·DRESS 등 중증 피부반응 또는 약물 관련 장기 손상 병력에서는 단순한 non-type I로 분류하여 β-lactam을 대체 처방하지 않고 전문 평가 <mark style="color:$info;">\[JACI 2022]</mark>_
+
 
 * **폐렴구균 내성 고위험군의 고용량 요법 :** 국외 지침의 amoxicillin/clav. 고용량은 2,000/125 ㎎ bid(amoxicillin 4 g/d)임 <mark style="color:$info;">\[AAO-HNSF 2025; IDSA 2012]</mark>
   * <mark style="background-color:red;">대상 : S. pneumoniae 비감수성 ＞10% 지역, ≥39℃ 고열 등 전신 독성이나 화농성 합병증 위험이 있는 중증, ＞65세, 최근 입원, 최근 1개월 내 항생제 사용, 면역 저하</mark>
