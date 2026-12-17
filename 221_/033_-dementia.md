@@ -143,7 +143,7 @@
 
 #### <mark style="color:$primary;">알츠하이머병 진단 체계 비교</mark> <a href="#ad-diagnostic-frameworks" id="ad-diagnostic-frameworks"></a>
 
-* 진료 현장에서는 임상 증후군(MCI·치매)을 먼저 판정하고, 원인으로 AD를 추정한 뒤 필요하면 바이오마커로 확인함 <mark style="color:$info;">\[DETeCD-ADRD 2025]</mark>
+* 진료 현장에서는 임상 증후군(MCI·치매)을 먼저 판정하고, 원인으로 AD를 추정한 뒤 필요하면 바이오마커로 확인함 <mark style="color:$info;">\[DETeCD-ADRD 일차진료 2025]</mark>
   * 병력, 객관적 인지평가, 기능 평가, 신경학적 진찰, 단계별 검사를 통합하여 진단하고, 결과를 환자·보호자에게 설명·상담
 * 바이오마커 결과의 해석과 항아밀로이드 치료 적격성 판단에는 아래 진단 체계의 차이를 알아야 함
   * 2024 Alzheimer's Association 기준은 AD의 생물학적 진단·병기 체계이며, 일차진료의 단계별 평가 절차나 치료 프로토콜을 제시하는 임상진료지침과는 구분
@@ -282,22 +282,23 @@
 
 ## <mark style="color:green;">진단</mark>
 
-### <mark style="color:orange;">진단 과정</mark>
+### <mark style="color:orange;">진단 과정</mark> <a href="#diagnostic-process" id="diagnostic-process"></a>
 
-* 다음 3단계로 평가함 <mark style="color:$info;">\[DETeCD-ADRD 2025]</mark>
+* 다음 3단계로 평가함 <mark style="color:$info;">\[DETeCD-ADRD 일차진료 2025]</mark>
 
 1. **인지·기능 상태 판정** : 정상, 주관적 인지 저하, 경도인지장애(MCI), 치매(경도·중등도·중증) 중 어디에 해당하는지 판정 - 필요한 지원 수준이 달라짐
-   * 정보제공자(보호자) 면담을 반드시 포함 : 인지, 일상생활 기능, 기분·신경정신 증상, 감각·운동 기능의 변화를 확인
+   * <mark style="background-color:red;">가능한 한 환자를 잘 아는 정보제공자(가족·보호자 등)를 면담하여</mark> 인지, 일상생활 기능, 기분·신경정신 증상, 감각·운동 기능의 변화를 확인. <mark style="background-color:red;">정보제공자가 없다는 이유로 평가를 미루지 않음</mark>
    * 인지 평가는 가능하면 구조화·타당화된 도구로 시행
-   * 인지 정상으로 판정되더라도 뇌 건강 생활습관을 안내하고, 12개월 후 또는 증상이 새로 생기거나 악화되면 재평가
+   * <mark style="background-color:red;">종합 평가에서 인지 정상으로 판단되면 뇌 건강 생활습관을 안내하고, 12개월 후 재평가를 고려함. 증상이 새로 생기거나 악화되면 더 일찍 평가</mark>
 2. **인지-행동 증후군 확인** : 기억 우세형, 언어형, 시공간형, 행동·집행기능형, 운동증상 동반형 등 - 원인 추정의 핵심 단서
    * 병력과 인지검사에서 가장 먼저, 가장 두드러지게 저하된 영역과 동반 증상(행동 변화, 파킨슨증, 환시 등)으로 판단
+   * <mark style="background-color:red;">인지·기분·행동에 대한 정신상태 검사와 함께 보행, 파킨슨증, 안구운동, 국소 신경학적 징후 등 치매 감별에 초점을 맞춘 신경학적 진찰을 시행</mark>
 3. **원인 감별** : 신경퇴행성(AD, DLB, FTLD), 혈관성, 혼합 병리와 기여 요인(우울, 수면무호흡, 약물·알코올 등)을 구분
    * 개인별 위험인자(혈관 위험인자, 가족력, 복용 약물, 음주, 청력·시력 등)를 함께 확인
    * 우울 증상이나 항콜린제·진정제 사용이 있으면 치료·약물 조정 후 인지·기능 상태를 재평가
    * 필요한 검사는 「실험실/영상검사」와 「전문의 평가 단계」 참조
 
-* 일차진료에서 정보제공자 면담과 표준화 인지검사까지 마치려면 대개 2회 이상의 문제 중심 방문이 필요
+* <mark style="background-color:red;">일차진료에서 정보제공자 면담과 표준화 인지검사를 거쳐 의뢰 여부를 판단하기까지 대개 2회 이상의 문제 중심 방문이 필요. 신속 의뢰 대상은 예외</mark> (☞ [전문의 평가 단계](033_-dementia.md#specialist-evaluation))
 
 ### <mark style="color:orange;">선별검사 : 인지 기능 검사</mark>
 
@@ -409,7 +410,7 @@
 ##### <mark style="color:cyan;">기본 검사</mark>
 
 * 일차진료의 실용적 기본 항목 : CBC(감별 포함), 전해질, 혈당 또는 HbA1c, 칼슘, 신·간기능, TSH, Vit B12
-* DETeCD-ADRD는 위 기본 항목에 마그네슘·인산염, homocysteine, ESR, CRP 등을 포함한 Tier 1 패널을 거의 모든 인지·행동 증후군 의심 환자에게 권고함. 실제 시행 범위는 임상상과 진료 여건을 고려하여 결정
+* DETeCD-ADRD는 위 기본 항목에 마그네슘·인산염, homocysteine, ESR, CRP 등을 포함한 Tier 1 패널을 거의 모든 인지·행동 증후군 의심 환자에게 권고함. 실제 시행 범위는 임상상과 진료 여건을 고려하여 결정 <mark style="color:$info;">\[DETeCD-ADRD 일차진료 2025]</mark>
 * homocysteine : 기능적 Vit B12 결핍과 혈관 위험 평가의 보조 지표이나, 엽산 결핍·신기능 저하 등에서도 상승하므로 단독으로 B12 결핍을 진단하지 않음
 * Vit B12가 경계 범위이고 결핍에 합당한 증상·징후가 있으면 혈청 methylmalonic acid(MMA)를 고려. 신기능 저하는 MMA를 높일 수 있어 검사실 기준·신기능과 함께 해석하며, 빈혈·거대적혈구증이 없다고 B12 결핍을 배제하지 않음 <mark style="color:$info;">\[NICE NG239]</mark>
 * ESR/CRP : 잠재된 염증·감염·종양을 거르는 비특이적 선별
@@ -487,10 +488,18 @@
 * 혈액검사 결과만으로 치매를 진단하거나 항아밀로이드 치료를 결정하지 않으며 임상상과 함께 해석
   * lecanemab 치료 전에 amyloid PET 또는 CSF 검사로 Aβ 병리를 확인
 
-### <mark style="color:orange;">전문의 평가 단계</mark>
+### <mark style="color:orange;">전문의 평가 단계</mark> <a href="#specialist-evaluation" id="specialist-evaluation"></a>
 
+* <mark style="background-color:red;">**신속 의뢰** : 다음의 경우 일차진료에서 원인 검사를 모두 마칠 때까지 기다리지 않고 의뢰</mark> <mark style="color:$info;">\[DETeCD-ADRD 일차진료 2025]</mark>
+  * <mark style="background-color:red;">65세 미만 발병 또는 급속 진행성 인지 저하</mark>
+  * <mark style="background-color:red;">실어증·실행증·실인증, 피질성 시각 이상 등 비전형적 인지장애</mark>
+  * <mark style="background-color:red;">비대칭 강직, 근간대경련, 안구운동 이상, 운동실조, 보행장애 등 신경학적 이상</mark>
+  * <mark style="background-color:red;">인지 변동 또는 뚜렷한 불안·우울·무감동·정신병적 증상·성격 변화가 동반된 인지 저하</mark>
+  * <mark style="background-color:red;">병력과 진찰·검사 결과가 맞지 않거나 평가 결과의 해석이 어려운 경우</mark>
+* <mark style="background-color:red;">급성 변화에서는 섬망·뇌졸중 등 응급 원인을 먼저 평가하고, 급속 진행성 치매는 당일\~수일 내 평가 (☞ Red Flags)</mark>
 * 진찰실 인지검사로 판단이 불분명하면 표준화 신경심리검사(SNSB-II, CERAD-K 등)로 기억(지연 자유회상·단서회상·재인), 주의, 집행, 시공간, 언어 기능을 평가
-* 원인 불확실성이 남으면 전문의가 구조적 뇌영상·인지평가 결과와 임상 질문에 따라 추가 검사를 선택
+  * <mark style="background-color:red;">의뢰 시 확인하려는 임상적 문제(정상과 MCI의 구분, 인지 저하 유형 확인, 우울 관련 인지 저하 감별 등)를 명시</mark> <mark style="color:$info;">\[DETeCD-ADRD 일차진료 2025]</mark>
+* 원인 불확실성이 남으면 전문의가 구조적 뇌영상·인지평가 결과와 임상 질문에 따라 추가 검사를 선택 <mark style="color:$info;">\[DETeCD-ADRD 전문진료 2025]</mark>
   * AD 병리 확인 : 검증된 CSF 바이오마커 또는 amyloid PET
   * 신경퇴행성 질환의 아형 감별 : FDG-PET
   * DLB 의심 : dopamine transporter 영상, MIBG 심근 섬광조영술
@@ -549,8 +558,10 @@ flowchart TD
     B -- "예" --> C["즉각 평가"]
     B -- "아니요" --> B2["Red Flags의 당일~수일 내 <br/>평가 항목에 해당?"]
     B2 -- "예" --> C2["RPD·만성 경막하혈종 등 <br/>신속 평가·전문 의뢰"]
-    B2 -- "아니요" --> D["환자·보호자 병력·<br/>인지검사·IADL 평가"]
-    D --> E["기분·수면·약물·감각·<br/>혈액검사·뇌영상 평가"]
+    B2 -- "아니요" --> D["환자·보호자 병력·<br/>인지검사·IADL·<br/>신경학적 검사"]
+    D --> X["65세 미만 발병·<br/>비전형 소견·<br/>판단 불확실?"]
+    X -- "예" --> Y["<u>전문 의뢰</u><br/>• 기본 검사 병행 가능"]
+    X -- "아니요" --> E["기분·수면·약물·감각·<br/>혈액검사·뇌영상 평가"]
     E --> F["인지 저하와 독립성 상태?"]
     F -- "객관적 저하(-)·<br/>독립 유지" --> S["<u>SCD·정상 범위</u><br/>• 위험인자 관리·추적"]
     F -- "객관적 저하(+)·<br/>독립 유지" --> M["<u>MCI</u><br/>• 원인 관리·6~12개월 추적<br/>• AD 의심 시 항체 적격성 의뢰"]
@@ -561,6 +572,7 @@ flowchart TD
     Q -- "DLB·PDD" --> L["<u>ChEI 고려</u><br/>• 항정신병제 <br/>과민성 주의"]
     Q -- "FTD" --> FT["<u>증상별 관리</u><br/>• ChEI·memantine <br/>회피"]
     Q -- "정상압수두증·<br/>경막하혈종 등" --> R["<u>원인 치료</u><br/>• 전문 의뢰"]
+    Q -- "원인 불확실" --> Y2["전문 의뢰"]
     AD --> U["<u>3~6개월 추적</u><br/>• 안전·보호자·지역 지원"]
     V --> U
     L --> U
@@ -574,10 +586,10 @@ flowchart TD
     classDef care fill:#e3f2ff,stroke:#2196f3
     classDef plain fill:#ECECFF,stroke:#9370DB
     class A start
-    class B,B2,F,Q decision
+    class B,B2,X,F,Q decision
     class C emergency
     class C2 caution
-    class D,E,U plain
+    class D,E,U,Y,Y2 plain
     class S,M,T diagnosis
     class AD,V,L,FT,R care
 ```
@@ -593,6 +605,7 @@ flowchart TD
 * 진단명뿐 아니라 현재 인지·기능 단계, 원인·혼합병리, 동반 질환, 환자 목표와 보호자 상황에 따라 개별 관리계획을 수립
 * 진단 고지 : 평가 과정 전반에 걸쳐 환자·보호자와 대화를 이어가며, 인지-행동 증후군의 명칭·특징·중증도, 추정 원인, 병기와 향후 경과, 치료 선택지와 안전 문제, 이용 가능한 지원 서비스를 정직하고 공감적으로 설명
   * 환자 본인에게도 진단을 알리는 것을 원칙으로 하되 이해 수준에 맞춰 반복 설명
+  * <mark style="background-color:red;">진단 결과를 설명하기 전에 환자가 자신의 상태에 관하여 어느 정도까지 설명받기를 원하는지 확인하고 기록함. 환자의 이해·의사결정능력과 선호에 따라 설명의 내용과 시점, 보호자의 참여 범위를 조정</mark> <mark style="color:$info;">\[DETeCD-ADRD 일차진료 2025; AA 일차진료 체크리스트 2025]</mark>
 * 평가 초기부터 환자·보호자와 협력 관계를 형성하고, 환자의 목표 설정 능력을 고려하여 진료 목표를 함께 정함
 * 안전·의사결정 : 운전, 약물·금전 관리, 화기·가스 사용, 실종·낙상 위험을 정기적으로 평가
   * 환자가 의사결정능력을 유지할 때 향후 치료·돌봄 선호와 대리의사결정자를 논의
@@ -960,14 +973,15 @@ _<mark style="color:$info;">✽ 원인질환과 치매 발현을 함께 표시�
 * [Sims JR, et al. Donanemab in Early Symptomatic Alzheimer Disease: The TRAILBLAZER-ALZ 2 Randomized Clinical Trial. JAMA. 2023;330(6):512-527.](https://doi.org/10.1001/jama.2023.13239) - ARIA-E·ARIA-H 빈도
 * \[JAMA Neurol 2025] [The VasCog-2-WSO Criteria Consortium. Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia - The VasCog-2-WSO Criteria. JAMA Neurol. 2025;82(11):1103-1112.](https://doi.org/10.1001/jamaneurol.2025.3242) - 뇌졸중 관련 경로와 피질하 허혈성 경로를 포함한 혈관성 인지장애 진단 기준
 * [US Preventive Services Task Force. Screening for Cognitive Impairment in Older Adults: US Preventive Services Task Force Recommendation Statement. JAMA. 2020;323(8):757-763.](https://doi.org/10.1001/jama.2020.0435) - 무증상 지역사회 거주 65세 이상 성인의 인지 선별에 대한 I statement
-* [Atri A, et al. Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for primary care. Alzheimers Dement. 2025;21(6):e14333.](https://doi.org/10.1002/alz.14333) - 일차의료의 인지·기능 평가, 원인 감별과 의뢰; 2024년 온라인 공개, 2025년 정식 출판
+* \[DETeCD-ADRD 일차진료 2025] [Atri A, et al. Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for primary care. Alzheimers Dement. 2025;21(6):e14333.](https://doi.org/10.1002/alz.14333) - <mark style="background-color:red;">일차진료</mark>의 인지·기능 평가, 원인 감별과 의뢰; <mark style="background-color:red;">Tier 1 혈액검사 항목(인산염 포함)은 Recommendation 8 본문</mark>; 2024년 온라인 공개, 2025년 정식 출판
+* \[AA 일차진료 체크리스트 2025] [Alzheimer's Association. Early Detection and Diagnosis of Dementia: A Practical Checklist for Primary Care Clinicians. 2025.](https://www.alz.org/getmedia/b8fc333d-889f-4852-9e60-fa6a4e03864d/8F541F11-3086-4866-B828-0E42312AE868.pdf) - <mark style="background-color:red;">DETeCD-ADRD에 근거한 일차진료 점검표; 진단 설명 전 환자의 의사 확인</mark>
 * \[DETeCD-ADRD 검사도구 2025] [Atri A, et al. The Alzheimer's Association clinical practice guideline for the diagnostic evaluation, testing, counseling, and disclosure of suspected Alzheimer's disease and related disorders (DETeCD-ADRD): Validated clinical assessment instruments. Alzheimers Dement. 2025;21(1):e14335.](https://doi.org/10.1002/alz.14335) - Table 4·5의 인지검사별 소요 시간·특성과 CDR 등 인지·기능 평가도구; 2024년 온라인 공개, 2025년 정식 출판
 * \[SIGN 168] [Burton JK, Soiza RL, Quinn TJ, on behalf of the SIGN 168 guideline development group. Guideline summary: assessment, diagnosis, care and support for people with dementia and their carers \[Scottish Intercollegiate Guidelines Network SIGN Guideline 168\]. Age Ageing. 2024;53(7):afae147.](https://doi.org/10.1093/ageing/afae147) - SIGN 168(2023)의 검사 선택 원칙과 시간·문해력·시행 여건에 따른 검사도구 구분
 * \[대한신경과학회지 1997] [강연욱 등. 치매환자들을 대상으로 한 K-MMSE의 타당도 연구. 대한신경과학회지. 1997;15(2):300-308.](https://www.jkna.org/upload/pdf/9702006.pdf) - K-MMSE의 문항 구성과 치매 환자 대상 타당도
 * 강연욱 등. 한국판 간이정신상태검사 2판(K-MMSE\~2). 서울: 학지사; 2020. - K-MMSE\~2 간이판·표준판·확장판의 표준화와 규준(사용자지침서)
 * \[Dement Neurocogn Disord 2024] [Kim J, et al. A Comparison of Item Characteristics and Test Information Between the K-MMSE\~2:SV and K-MMSE. Dement Neurocogn Disord. 2024;23(3):117-126.](https://doi.org/10.12779/dnd.2024.23.3.117) - K-MMSE와 K-MMSE\~2:SV의 문항 특성·검사 정보량 비교와 심리측정적 동등성
 * \[Dement Neurocogn Disord 2025] [Kim M, Heo D, Kim S, et al. Cognitive Impairment Screening Test in Korea as a Screening Tool for Dementia: The Correlation Study of Subtest Scores With Korean Version of the Mini Mental State Examination 2nd Edition. Dement Neurocogn Disord. 2025;24(2):126-134.](https://doi.org/10.12779/dnd.2025.24.2.126) - CIST와 K-MMSE\~2의 총점·하위검사 상관 및 인지 정상·MCI·AD군 비교; 대상군에 따른 해석의 한계
-* \[DETeCD-ADRD 2025] [Dickerson BC, et al. The Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for specialty care. Alzheimers Dement. 2025;21(1):e14337.](https://doi.org/10.1002/alz.14337) - 전문의 단계의 진단 검사·상담과 바이오마커 적용 범위
+* \[DETeCD-ADRD 전문진료 2025] [Dickerson BC, et al. The Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for specialty care. Alzheimers Dement. 2025;21(1):e14337.](https://doi.org/10.1002/alz.14337) - 전문의 단계의 진단 검사·상담과 바이오마커 적용 범위
 * [Jack CR Jr, et al. Revised criteria for diagnosis and staging of Alzheimer's disease: Alzheimer's Association Workgroup. Alzheimers Dement. 2024;20(8):5143-5169.](https://doi.org/10.1002/alz.13859) - 생물학적 진단·병기 기준; 임상 적용 대상과 IWG 견해의 차이 확인
 * [Dubois B, et al. Alzheimer Disease as a Clinical-Biological Construct - An International Working Group Recommendation. JAMA Neurol. 2024;81(12):1304-1311.](https://doi.org/10.1001/jamaneurol.2024.3770) - 임상 증상과 바이오마커를 함께 해석하는 IWG 견해; 무증상자 진단에 관한 논쟁
 * \[Alzheimers Dement 2025] [Palmqvist S, et al. Alzheimer's Association Clinical Practice Guideline on the use of blood-based biomarkers in the diagnostic workup of suspected Alzheimer's disease within specialized care settings. Alzheimers Dement. 2025;21(7):e70535.](https://doi.org/10.1002/alz.70535) - 인지장애 환자의 전문 진료 환경에서 혈액 바이오마커 사용; 무증상 일반인 선별과 구분

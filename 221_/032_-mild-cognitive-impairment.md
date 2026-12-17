@@ -115,6 +115,8 @@
 * 파킨슨증, 반복되는 시각환각, 인지 변동, 렘수면행동장애 `루이소체병`
 * 65세 미만에서 시작된 인지·행동 변화 `조기발병 알츠하이머병` `전두측두엽변성`
 * 언어·행동·인격 변화가 기억 저하보다 뚜렷하게 선행 `전두측두엽변성`
+* <mark style="background-color:red;">실어증·실행증·실인증, 피질성 시각 이상, 비대칭 강직 등 비전형 소견</mark> `PPA` `PCA` `CBS`
+* <mark style="background-color:red;">병력과 검사 결과가 맞지 않거나 진찰 소견의 해석이 어려움</mark>
 
 ## <mark style="color:green;">진단</mark>
 
@@ -137,9 +139,11 @@
 
 ### <mark style="color:orange;">1차 평가</mark>
 
+* <mark style="background-color:red;">인지·기능 상태 판정 → 인지-행동 증후군 확인 → 원인 감별의 3단계로 평가함</mark> (☞ [치매 - 진단 과정](033_-dementia.md#diagnostic-process))
+
 **병력**
 
-* 발병 시점과 진행 속도, 손상된 인지 영역, 일상 기능, 행동·정서 변화
+* 발병 시점과 진행 속도, <mark style="background-color:red;">저하된</mark> 인지 영역, 일상 기능, <mark style="background-color:red;">행동·정서 및 감각·운동 기능의 변화</mark>
 * 가능하면 환자를 잘 아는 보호자에게서 환자와 따로 병력을 청취
   * 환자 본인의 보고만으로는 인지·기능 저하가 과소 또는 과대 평가될 수 있음
 * 교육, 직업, 주 사용 언어, 청력, 시력, 수면, 음주, 두부 외상, 가족력 확인
@@ -165,9 +169,9 @@
 
 **기본 검사**
 
-* 일차진료의 실용적 기본 항목 : CBC, 전해질, glucose 또는 HbA1c, calcium, 신장·간기능, TSH, Vit B12
+* 일차진료의 실용적 기본 항목 : CBC<mark style="background-color:red;">(감별 포함)</mark>, 전해질, glucose 또는 HbA1c, calcium, 신장·간기능, TSH, Vit B12
   * Vit B12가 경계 범위이고 결핍에 합당한 증상·징후가 있으면 혈청 methylmalonic acid(MMA)를 고려. 신기능 저하는 MMA를 높일 수 있어 검사실 기준·신기능과 함께 해석하며, 빈혈·거대적혈구증이 없다고 B12 결핍을 배제하지 않음 <mark style="color:$info;">\[NICE NG239]</mark>
-* DETeCD-ADRD는 위 기본 항목에 Mg·인산염, homocysteine, CRP, ESR 등을 포함한 Tier 1 패널을 거의 모든 인지·행동 증후군 의심 환자에게 권고함. 실제 시행 범위는 임상상과 진료 여건을 고려하여 결정
+* DETeCD-ADRD는 위 기본 항목에 Mg·인산염, homocysteine, CRP, ESR 등을 포함한 Tier 1 패널을 거의 모든 인지·행동 증후군 의심 환자에게 권고함. 실제 시행 범위는 임상상과 진료 여건을 고려하여 결정 <mark style="color:$info;">\[DETeCD-ADRD 일차진료 2025]</mark>
   * folate, thiamine, HIV, 매독, 자가면역·독성·감염 검사 등은 필요시 선택
 * 지질 검사는 인지 저하의 직접적인 교정 원인 검사가 아니라 혈관 위험 평가·관리를 위해 시행
 
@@ -240,7 +244,9 @@ flowchart TD
     B -- "아니요" --> B2["Red Flags의 당일~수일 내 <br/>평가 항목에 해당?"]
     B2 -- "예" --> E2["해당 항목 평가"]
     B2 -- "아니요" --> C["환자·보호자 병력, <br/>약물·기분·수면·감각 검토<br/>인지검사·IADL·<br/>신경학적 검사"]
-    C --> Q1["객관적 인지 저하 또는 <br/>높은 임상적 의심?"]
+    C --> X["65세 미만 발병·<br/>비전형 소견·<br/>판단 불확실?"]
+    X -- "예" --> I0["<u>전문 의뢰</u><br/>• 기본 검사 병행 가능"]
+    X -- "아니요" --> Q1["객관적 인지 저하 또는 <br/>높은 임상적 의심?"]
     Q1 -- "아니요" --> F["<u>SCD 또는 정상 범위</u><br/>• 원인 관리·위험도별 추적"]
     Q1 -- "예" --> D["기본 혈액검사·구조적 뇌영상<br/>필요시 정밀신경심리검사"]
     D --> Q2["객관적 인지 저하와 <br/>독립성 상태?"]
@@ -259,13 +265,13 @@ flowchart TD
     classDef care fill:#e3f2ff,stroke:#2196f3
     classDef plain fill:#ECECFF,stroke:#9370DB
     class A start
-    class B,B2,Q1,Q2,R decision
+    class B,B2,X,Q1,Q2,R decision
     class E emergency
     class E2 caution
     class D lab
     class G diagnosis
     class F,F2,J care
-    class C,H,I plain
+    class C,H,I0,I plain
 ```
 
 <p align="center"><strong>경도인지장애 일차진료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Alzheimer's Association DETeCD-ADRD 2025;</mark></em><br><em><mark style="color:$info;">Revised Criteria for Diagnosis and Staging of Alzheimer's Disease 2024)</mark></em></p>
@@ -275,6 +281,7 @@ flowchart TD
 ## <mark style="background-color:$warning;">Management</mark>
 
 * 환자·보호자에게 진단명만 알리지 말고, MCI는 치매와 같지 않으며 경과와 원인이 다양하다는 점을 함께 설명
+  * <mark style="background-color:red;">평가 과정 전반에 걸쳐 환자·보호자와 대화를 이어가며 인지 저하의 양상과 정도, 추정 원인과 진단의 확실성, 예상 경과, 치료 선택지와 안전 문제, 이용 가능한 지원 서비스를 설명</mark> <mark style="color:$info;">\[DETeCD-ADRD 일차진료 2025]</mark>
 * 교정하거나 악화를 줄일 수 있는 동반 질환 및 약물을 우선 관리
 * 환자와 보호자를 함께 의사결정에 참여시키되 환자의 자율성과 사생활을 존중
 * 추적 때마다 인지점수뿐 아니라 IADL, 행동·정서, 안전, 운전·금전·약물관리와 돌봄 부담을 확인
@@ -480,7 +487,7 @@ flowchart TD
 
 * \[NICE NG239] [NICE. Vitamin B12 deficiency in over 16s: diagnosis and management. NICE guideline NG239. 2024.](https://www.nice.org.uk/guidance/ng239/chapter/Recommendations) - B12 경계 결과에서 증상·징후에 따른 MMA 추가 검사와 해석
 * \[Alzheimers Dement 2025] [Palmqvist S, et al. Alzheimer's Association Clinical Practice Guideline on the use of blood-based biomarkers in the diagnostic workup of suspected Alzheimer's disease within specialized care settings. Alzheimers Dement. 2025;21(7):e70535.](https://doi.org/10.1002/alz.70535) - 전문 진료에서 검사 성능에 따른 분류(triage)·확인검사 활용
-* \[Alzheimers Dement 2025] [Atri A, et al. Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for primary care. Alzheimers Dement. 2025;21(6):e14333.](https://doi.org/10.1002/alz.14333) - 일차진료의 인지·기능 평가, 원인 감별과 의뢰; 2024년 온라인 공개, 2025년 정식 출판
+* \[DETeCD-ADRD 일차진료 2025] [Atri A, et al. Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for primary care. Alzheimers Dement. 2025;21(6):e14333.](https://doi.org/10.1002/alz.14333) - 일차진료의 인지·기능 평가, 원인 감별과 의뢰; <mark style="background-color:red;">Tier 1 혈액검사 항목(인산염 포함)은 Recommendation 8 본문</mark>; 2024년 온라인 공개, 2025년 정식 출판
 * \[Alzheimers Dement 2024] [Jack CR Jr, et al. Revised criteria for diagnosis and staging of Alzheimer's disease: Alzheimer's Association Workgroup. Alzheimers Dement. 2024;20(8):5143-5169.](https://doi.org/10.1002/alz.13859) - 생물학적 진단·병기 기준; 임상 적용 대상과 IWG 견해의 차이 확인
 * \[DSM-5-TR] [American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR). 2022.](https://doi.org/10.1176/appi.books.9780890425787) - 경도 신경인지장애 진단 기준
 * \[NIA-AA 2011] [Albert MS, et al. The diagnosis of mild cognitive impairment due to Alzheimer's disease: recommendations from the National Institute on Aging-Alzheimer's Association workgroups on diagnostic guidelines for Alzheimer's disease. Alzheimers Dement. 2011;7(3):270-279.](https://doi.org/10.1016/j.jalz.2011.03.008) - MCI 임상 진단 기준(NIA-AA)

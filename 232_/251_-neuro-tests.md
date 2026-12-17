@@ -270,11 +270,11 @@
 
 **검사 방법**
 
-<table><thead><tr><th width="120">도구</th><th width="110">시간</th><th>구성과 특징</th></tr></thead><tbody><tr><td><strong>Mini-Cog</strong></td><td>약 3분</td><td>3단어 등록 → 시계 그리기(11시 10분) → 3단어 회상; 교육 수준 영향이 적음</td></tr><tr><td><strong>K-MMSE</strong></td><td>7~10분</td><td>지남력·기억·주의·언어·시각구성 30점; 가장 널리 사용, 경증·초기 치매와 MCI에 민감하지 않음(천장 효과)</td></tr><tr><td><strong>K-MoCA</strong></td><td>약 10분</td><td>집행·시공간·주의 기능을 더 평가 - MCI 감별에 유리; 판본(K-MoCA, MoCA-K)마다 규준이 다름</td></tr><tr><td><strong>CIST</strong></td><td>5~10분</td><td>국가치매검진사업의 표준 1차 선별검사(2021년부터); 13문항 30점, 연령·학력별 규준으로 판정; 수행교육 이수 후 사용</td></tr></tbody></table>
+<table><thead><tr><th width="120">도구</th><th width="110">시간</th><th>구성과 특징</th></tr></thead><tbody><tr><td><strong>Mini-Cog</strong></td><td><mark style="background-color:red;">약 2~4분</mark></td><td>3단어 등록 → 시계 그리기(11시 10분) → 3단어 회상; 교육 수준 영향이 적음</td></tr><tr><td><strong>K-MMSE</strong></td><td>7~10분</td><td>지남력·기억·주의·언어·시각구성 30점; 가장 널리 사용, 경증·초기 치매와 MCI에 민감하지 않음(천장 효과)</td></tr><tr><td><strong>K-MoCA</strong></td><td><mark style="background-color:red;">약 10~15분</mark></td><td>집행·시공간·주의 기능을 더 평가 - MCI 감별에 유리; 판본(K-MoCA, MoCA-K)마다 규준이 다름</td></tr><tr><td><strong>CIST</strong></td><td>5~10분</td><td><mark style="background-color:red;">치매조기검진사업</mark>의 표준 1차 선별검사(2021년부터); 13문항 30점, 연령·학력별 규준으로 판정; 수행교육 이수 후 사용</td></tr></tbody></table>
 
-* 인지 평가와 함께 IADL(도구적 일상생활 능력)을 평가하고, 보호자 병력을 환자와 따로 청취
-* 기본 혈액검사(CBC, 전해질, 혈당·A1C, Ca, 신·간기능, TSH, Vit B12)와 구조적 뇌영상(MRI 우선)으로 원인 평가
-  * <mark style="background-color:yellow;">이 목록은 일차진료의 실용적 기본 항목임. DETeCD-ADRD의 Tier 1 패널은 Mg·인산염·homocysteine·ESR·CRP도 포함하며 진료 여건·임상상과 적용 지침을 구분. B12 경계 결과에서는 증상·징후에 따라 MMA를 추가하고 신기능과 함께 해석</mark>
+* 인지 평가와 함께 IADL(도구적 일상생활 능력)을 평가하고, <mark style="background-color:red;">가능한 한 환자를 잘 아는 정보제공자(가족·보호자 등)에게서</mark> 병력을 환자와 따로 청취
+* 기본 혈액검사(CBC<mark style="background-color:red;">(감별 포함)</mark>, 전해질, 혈당·A1C, Ca, 신·간기능, TSH, Vit B12)와 구조적 뇌영상(<mark style="background-color:red;">비조영 MRI 우선, 불가 시 비조영 CT</mark>)으로 원인 평가
+  * <mark style="background-color:yellow;">이 목록은 일차진료의 실용적 기본 항목임. DETeCD-ADRD의 Tier 1 패널은 Mg·인산염·homocysteine·ESR·CRP도 포함하며 진료 여건·임상상과 적용 지침을 구분. B12 경계 결과에서는 증상·징후에 따라 MMA를 추가하고 신기능과 함께 해석</mark> <mark style="color:$info;">\[DETeCD-ADRD 일차진료 2025]</mark>
 
 **해석·절단값**
 
@@ -348,8 +348,8 @@
 
 **해석·절단값**
 
-* 혈액 바이오마커의 사용 기준 : 객관적 인지장애가 있고 알츠하이머병이 의심되어 전문진료에서 평가받는 환자에게 성능이 검증된 검사법을 적용 <mark style="color:$info;">\[Alzheimer's Association 2025]</mark>
-  * 민감도 ≥90%·특이도 ≥75% : 선별(triage)용 - 양성이면 PET·CSF로 확인
+* 혈액 바이오마커의 사용 기준 : 객관적 인지장애가 있고 알츠하이머병이 의심되어 전문진료에서 평가받는 환자에게 성능이 검증된 검사법을 적용 <mark style="color:$info;">\[Alzheimers Dement 2025]</mark>
+  * 민감도 ≥90%·특이도 ≥75% : <mark style="background-color:red;">분류(triage)용</mark> - 양성이면 PET·CSF로 확인
   * 민감도·특이도 모두 ≥90% : PET·CSF를 대체하는 확인 검사
 * 중간 결과나 임상상과 불일치하는 결과는 PET·CSF로 추가 평가
 * <mark style="background-color:yellow;">충분한 성능의 혈액 확인검사라는 점과 특정 항아밀로이드 약제의 치료 전 검사 요건은 별개임. 예를 들어 lecanemab의 치료 적격성은 해당 품목정보의 amyloid PET·CSF 확인, APOE 검사와 기저·추적 MRI 요건을 전문기관에서 별도로 확인</mark>
@@ -540,7 +540,7 @@
 * <mark style="background-color:yellow;">[Neurosymptoms.org. Functional Limb Weakness.](https://neurosymptoms.org/en/symptoms/fnd-symptoms/functional-limb-weakness/) - Hoover 징후와 양성 임상 소견</mark>
 * <mark style="background-color:yellow;">[Neurosymptoms.org. Functional Tremor.](https://neurosymptoms.org/en/symptoms/fnd-symptoms/functional-tremor/) - 떨림 동조·주의분산성</mark>
 * <mark style="background-color:yellow;">[Morbelli S, et al. EANM practice guideline/SNMMI procedure standard for dopaminergic imaging in Parkinsonian syndromes 1.0. Eur J Nucl Med Mol Imaging. 2020;47:1885-1912.](https://doi.org/10.1007/s00259-020-04817-8) - DAT 영상 목적·약물 영향</mark>
-* \[Acad Emerg Med 2023] [Edlow JA, et al. GRACE-3: Acute dizziness and vertigo in the emergency department.](https://doi.org/10.1111/acem.14728)
+* \[Acad Emerg Med 2023] [Edlow JA, et al. GRACE-3: Acute dizziness and vertigo in the emergency department. Acad Emerg Med 2023;30:442-486.](https://doi.org/10.1111/acem.14728)
 * \[AHA/ASA 2026] [Prabhakaran S, et al. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke.](https://doi.org/10.1161/STR.0000000000000513)
 * \[Eur Stroke J 2024] [Caso V, et al. ESO Guidelines on the diagnosis and management of PFO after stroke.](https://doi.org/10.1177/23969873241247978)
 * [Canadian Stroke Best Practices. Triage and Initial Diagnostic Evaluation of TIA and Non-Disabling Stroke.](https://www.strokebestpractices.ca/recommendations/acute-stroke-management/triage-and-initial-diagnostic-evaluation-of-transient-ischemic-attack-and-non-disabling-stroke)
@@ -556,7 +556,6 @@
 * [NICE NG217. Epilepsies in children, young people and adults: diagnosis and assessment.](https://www.nice.org.uk/guidance/ng217/chapter/1-Diagnosis-and-assessment-of-epilepsy)
 * [ARUP Consult. Cerebrospinal Fluid Leak: Beta-2 Transferrin.](https://arupconsult.com/content/csf-leak-beta-2-transferrin)
 
-* [Edlow JA, et al. GRACE-3: Acute dizziness and vertigo in the emergency department. Acad Emerg Med 2023;30:442-486.](https://doi.org/10.1111/acem.14728)
 * [Hoh BL, et al. 2023 guideline for the management of patients with aneurysmal subarachnoid hemorrhage. Stroke 2023;54:e314-e370.](https://doi.org/10.1161/STR.0000000000000436)
 * [Washington University Knight ADRC. CDR Scoring Table.](https://knightadrc.wustl.edu/professionals-clinicians/cdr-dementia-staging-instrument/cdr-scoring-table/) / 나덕렬 등. 한국판 Expanded Clinical Dementia Rating(CDR) 척도의 타당도. 대한신경과학회지 2001;19:585-591.
 * [Perry JJ, et al. Validation of the Ottawa Subarachnoid Hemorrhage Rule in patients with acute headache. CMAJ 2017;189:E1379-E1385.](https://doi.org/10.1503/cmaj.170072)
@@ -565,6 +564,7 @@
 * Bhattacharyya N, et al. Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update). Otolaryngol Head Neck Surg 2017;156(3 Suppl):S1-S47.
 * Johnston SC, et al. Validation and refinement of scores to predict very early stroke risk after transient ischaemic attack. Lancet 2007;369:283-292.
 * K-MoCA 연령·교육수준별 규준 연구. Dement Neurocogn Disord 2026.
-* [Palmqvist S, et al. Alzheimer's Association clinical practice guideline on use of blood-based biomarkers for suspected Alzheimer's disease within specialized care settings. Alzheimers Dement 2025.](https://pubmed.ncbi.nlm.nih.gov/40729527/)
+* \[DETeCD-ADRD 일차진료 2025] [Atri A, et al. Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for primary care. Alzheimers Dement 2025;21(6):e14333.](https://doi.org/10.1002/alz.14333) - <mark style="background-color:red;">Tier 1 혈액검사 항목(인산염 포함)은 Recommendation 8 본문</mark>
+* \[Alzheimers Dement 2025] [Palmqvist S, et al. Alzheimer's Association clinical practice guideline on use of blood-based biomarkers for suspected Alzheimer's disease within specialized care settings. Alzheimers Dement 2025.](https://pubmed.ncbi.nlm.nih.gov/40729527/)
 * Postuma RB, et al. MDS clinical diagnostic criteria for Parkinson's disease. Mov Disord 2015;30:1591-1601.
 * AAOS. Management of Carpal Tunnel Syndrome Evidence-Based Clinical Practice Guideline. 2024.
