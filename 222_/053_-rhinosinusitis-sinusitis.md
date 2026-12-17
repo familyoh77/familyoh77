@@ -13,7 +13,7 @@
 ### <mark style="color:orange;">분류</mark>
 
 * Acute rhinosinusitis (ARS) : ≤4주
-  * Acute bacterial rhinosinusitis (ABRS) : ARS 중 세균 감염으로 추정되는 경우(☞ 아래 「 ABRS 임상 진단」)
+  * Acute bacterial rhinosinusitis (ABRS) : ARS 중 세균 감염으로 추정되는 경우(☞ 아래 <mark style="background-color:red;">「세균 감염(ABRS) 임상 진단」</mark>)
 * Subacute rhinosinusitis : ＞4주, ＜12주; ARS 또는 CRS에 준해 임상적으로 개별 판단
 * Chronic rhinosinusitis (CRS) : ≥12주
 * Recurrent acute rhinosinusitis (RARS) : ABRS가 연 4회 이상 발생하고 각 episode 사이에는 무증상
@@ -88,48 +88,20 @@
   3. Double worsening : 초기 호전 후 다시 악화 - 새로운 발열·두통 또는 비루 증가 등
 * <mark style="background-color:red;">위 기준은 세균성 가능성을 판단하는 임상 기준이며, 세균 감염을 확정하는 소견은 아님</mark>
   * 발열이나 농성 비루만으로 바이러스성과 세균성을 구분할 수 없음
-  * ABRS 기준을 충족하더라도 합병증·중증도·추적 가능성을 고려하여 항생제 투여 여부 결정 <mark style="color:$info;">\[AAO-HNSF 2025; JAMA 2026b]</mark>
+  * <mark style="background-color:red;">ABRS 기준을 충족해도 항생제가 항상 필요한 것은 아님(☞ 아래 「항생제 투여 결정」)</mark> <mark style="color:$info;">\[AAO-HNSF 2025; JAMA 2026b]</mark>
 
 {% hint style="info" %}
-AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 **초기 호전 후 재악화**임. 발병 초기 ≥39℃ 고열과 농성 비루 또는 안면통이 3\~4일 연속 지속되는 **severe onset**은 IDSA(2012) 기준으로 함께 평가하며, 중증 감염이면 즉시 항생제 치료 고려
+AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 **초기 호전 후 재악화**임. 발병 초기 ≥39℃ 고열과 농성 비루 또는 안면통이 3\~4일 연속 지속되는 **severe onset**은 IDSA(2012) 기준으로 함께 <mark style="background-color:red;">평가</mark>
 {% endhint %}
 
-#### <mark style="color:$primary;">ABRS 진단 및 항생제 투여 결정 가이드</mark>
-
-<table><thead><tr><th width="127">질문 항목</th><th>상태 확인</th><th>권고 사항</th></tr></thead><tbody><tr><td><strong>증상 기간</strong></td><td>10일 미만이며 호전 중</td><td>항생제 불필요; 대증 치료</td></tr><tr><td><strong>ABRS,</strong><br><strong>합병증 없음</strong></td><td>10일 이상 호전 없음 또는 double worsening</td><td>추적이 보장되면 진단 후 보통 3~5일 주의 관찰; 경과에 따라 조정</td></tr><tr><td><strong>중증/고위험</strong></td><td>≥39℃ 고열 + (농성 비루 또는 안면통)이 3~4일 연속 지속, 면역 저하 등</td><td>즉시 항생제 치료를 개별적으로 고려</td></tr><tr><td><strong>관찰 중 실패</strong></td><td>보통 3~5일* 관찰 후 호전 없음 또는 관찰 중 악화</td><td>항생제 시작</td></tr><tr><td><strong>Red Flags</strong></td><td>「즉각 조치」 항목에 해당</td><td>즉각 조치(응급실 이송)</td></tr></tbody></table>
-
-> _\*주의 관찰 <mark style="background-color:red;">기간 3\~5일은</mark>_ _**ABRS 진단 후**<mark style="background-color:red;">부터 계산하며, 증상 발생일부터 계산하지 않음.</mark>_ \
-> _<mark style="background-color:red;">관찰 기간은 진단 시점과 증상 경과에 따라 조정하고,</mark> 관찰 중 언제든 악화하면 재평가함._\
-> _&#xD56D;생제 시작 후의 무반응 평가에도 별도로 3\~5일을 적용함._
-
-#### <mark style="color:$primary;">소아 ABRS 진단</mark> <mark style="color:$primary;background-color:red;">및 치료</mark>
+#### <mark style="color:$primary;">소아 ABRS 진단</mark> <mark style="color:$primary;background-color:red;">기준</mark>
 
 * 소아는 성인보다 바이러스 상기도 감염이 빈번하며 일부가 ABRS로 진행; 진단 기준이 성인과 일부 다름
 * 1\~18세 대상 ABRS 진단 기준 <mark style="color:$info;">\[AAP 2013]</mark>
   1. 중증 발병 : 고열(≥39℃)과 농성 비루가 최소 3일 연속 동반
   2. 지속형 : 비루(색·성상 무관), 주간 기침 또는 둘 다가 ＞10일간 호전 없이 지속
   3. 악화형 : 초기 호전 후 비루·주간 기침·발열이 새로 발생하거나 악화(double worsening)
-* <mark style="background-color:red;">중증 발병 또는 악화형 : 항생제 투여</mark>
-* <mark style="background-color:red;">지속형(중증이 아닌 경우) : 항생제를 투여하거나, 추적이 가능하면 3일간 추가 관찰</mark>
-* 초기 관찰 또는 항생제 치료 시작 후 72시간 내 호전되지 않거나 언제든 악화하면 재평가
-* 소아 항생제 투여 기간 : 지침 간 차이가 있음
-  * <mark style="background-color:red;">AAP Red Book 2024\~2027 : 5\~7일</mark>
-  * <mark style="background-color:red;">IDSA 2012 : 10\~14일</mark>
-  * <mark style="background-color:red;">AAP 2013 : 증상 소실 후 7일까지(최소 10일)</mark>
-  * 합병증 없는 환자에서는 단기 요법을 고려하되 중증도·면역 상태·임상 반응에 따라 개별화
-  * 소아의 직접적인 단기 대 장기 비교 근거는 제한적이며, 중증 환자에서는 더 긴 치료가 필요할 수 있음
-* amoxicillin 또는 amoxicillin/clavulanate가 1차 선택; 내성 위험·중증도에 따라 clav. 포함 여부와 용량 결정
-  * amoxicillin : 45 ㎎/㎏/d #2(≥2세, 경증\~중등도, 어린이집에 다니지 않고 최근 4주 내 항생제 사용이 없는 경우)
-    * _S. pneumoniae_ 비감수성이 높은(＞10%) 지역에서는 80\~90 ㎎/㎏/d #2
-  * amoxicillin/clav. 고용량 : 중등도 이상, ＜2세, 어린이집 또는 최근 4주 내 항생제 사용 시 amoxicillin 80\~90 ㎎/㎏/d + clav. 6.4 ㎎/㎏/d #2
-    * 14:1 제형으로 amoxicillin 90 ㎎/㎏/d + clav. 약 6.4 ㎎/㎏/d #2 투여 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아모크라네오시럽</mark>](https://www.health.kr/drug/2019020700039)<mark style="color:blue;">]</mark>
-    * 허가기준 : 소아 재발성 급성부비동염<mark style="background-color:red;">으로</mark> 최근 3개월 이내 급성중이염/급성부비동염으로 항생제 투여 경험이 있으면서 2세 이하 또는 어린이집 재원인 경우
-    * <mark style="background-color:red;">허가 용법 :</mark> ≥3개월 연령에서 amoxicillin 90 ㎎/㎏/d #2로 7일 투여; ≥40 ㎏ 소아·성인에서 사용 경험 없음
-  * 두 고용량 요법 모두 amoxicillin으로서 1회 최대 2,000 ㎎; 제형별 연령·체중 제한은 별도로 확인
-  * 4:1·7:1 제형을 같은 부피로 대체하거나 amoxicillin 고용량에 맞춰 일률 증량하지 않음(clav. 과량 주의)
-* Pc 알레르기 : cefdinir, cefuroxime 또는 cefpodoxime을 대안으로 고려 <mark style="color:$info;">\[AAP 2013]</mark>
-  * 중증 즉시형·중증 지연형 반응 병력은 전문 평가 후 약제 결정
-  * TMP/SMX와 azithromycin은 내성 때문에 소아 Pc 알레르기의 경험적 대체요법으로 권장하지 않음
+* <mark style="background-color:red;">치료(☞ 아래 「소아 ABRS 치료」)</mark>
 
 #### <mark style="color:$primary;">부위별 부비동염 특징</mark>
 
@@ -172,7 +144,7 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 <table data-search="false"><thead><tr><th width="199">소견</th><th>ABRS</th><th>편두통</th></tr></thead><tbody><tr><td><strong>앞으로 숙일 때 통증 악화</strong></td><td>가능</td><td>매우 흔함</td></tr><tr><td><strong>농성 분비물</strong></td><td>흔함</td><td>드묾</td></tr><tr><td><strong>후각 저하</strong></td><td>흔함</td><td>드묾</td></tr><tr><td><strong>광과민증(photophobia)</strong></td><td>드묾</td><td>매우 흔함</td></tr><tr><td><strong>오심·구토</strong></td><td>드묾</td><td>흔함</td></tr><tr><td><strong>박동성 두통</strong></td><td>드묾</td><td>흔함</td></tr><tr><td><strong>증상 경과</strong></td><td>비부비동염 증상이 ≥10일 호전 없이 지속하거나 초기 호전 후 재악화; 중증 발병도 평가</td><td>반복 발작과 두통 특성을 중심으로 평가; 두통 지속기간만으로 감별하지 않음</td></tr></tbody></table>
 
 * 코 증상(농성 비루·후각 저하) 없이 두통·안면 통증만 있는 경우 ABRS 가능성 낮음<mark style="background-color:red;">;</mark> 편두통·삼차신경통을 우선 고려
-* <mark style="background-color:red;">편두통에서도 맑은 콧물·코막힘이 동반될 수 있으므로, 이러한 코 증상만으로 편두통을 배제하지 않음</mark>
+* <mark style="background-color:red;">편두통에서도 맑은 비루·코막힘이 동반될 수 있으므로, 이러한 코 증상만으로 편두통을 배제하지 않음</mark>
 
 #### <mark style="color:$primary;">비부비동염 주요 진단 오류</mark>
 
@@ -218,10 +190,7 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
   * 응급 영상검사와 이비인후과 진료, 필요시 안과·신경외과 협진 및 입원 치료
 * 대부분 대증 치료로 회복 - 항생제는 선택적 적용
   * 임상적으로 진단한 uncomplicated ABRS에서도 자연 회복이 흔하며 항생제의 추가 이득은 작고 부작용은 증가
-  * ABRS 기준을 충족해도 합병증이 없고 추적이 보장되면 진단 후 보통 3\~5일간 주의 관찰
-    * 진단 시점과 증상 경과에 따라 조정 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>
-  * 관찰 기간 내 호전되지 않거나 언제든 악화하면 항생제 시작
-    * 중증·면역 저하·합병증 위험군은 관찰 적합성을 별도로 판단하고 즉시 항생제 치료 개시 고려
+  * <mark style="background-color:red;">ABRS 기준을 충족해도 합병증이 없고 추적이 보장되면 먼저 주의 관찰(☞ 아래 「항생제 투여 결정」)</mark>
 * 대증 치료 : 진통제, 비내 스테로이드, 식염수 비강 세척
 * 동반 질환 치료 : 알레르기비염, 당뇨
 * 합병증 없이 치료된 비부비동염에 대한 추가 평가는 불필요
@@ -286,15 +255,30 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 * 투여 기간 : amoxicillin ± clav.는 합병증 없는 대부분의 성인에서 5\~7일 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>; 중증도·치료 반응에 따라 개별화하되 호전 중인 잔여 증상만으로 자동 연장하지 않음
 * 투여 후 3\~5일 내 호전되지 않거나 언제든 악화하면 <mark style="background-color:red;">재평가(☞ 아래 「치료 실패 시 조치」)</mark>
 
+#### <mark style="color:$primary;background-color:red;">항생제 투여 결정</mark>
+
+<table><thead><tr><th width="127">질문 항목</th><th>상태 확인</th><th>권고 사항</th></tr></thead><tbody><tr><td><strong>Red Flags</strong></td><td><mark style="background-color:red;">「즉각 조치」 항목에 해당</mark></td><td><mark style="background-color:red;">즉각 조치(응급실 이송)</mark></td></tr><tr><td><strong>증상 기간</strong></td><td>10일 미만이며 호전 중</td><td>항생제 불필요; 대증 치료</td></tr><tr><td><strong>ABRS,</strong><br><strong>합병증 없음</strong></td><td>10일 이상 호전 없음 또는 double worsening</td><td>추적이 보장되면 진단 후 보통 3~5일* 주의 관찰; 경과에 따라 조정</td></tr><tr><td><strong>중증/고위험</strong></td><td>≥39℃ 고열 + (농성 비루 또는 안면통)이 3~4일 연속 지속, 면역 저하 등</td><td>즉시 항생제 치료를 개별적으로 고려</td></tr><tr><td><strong>관찰 중 실패</strong></td><td>보통 3~5일* 관찰 후 호전 없음 또는 관찰 중 악화</td><td>항생제 시작</td></tr></tbody></table>
+
+> _\*주의 관찰 <mark style="background-color:red;">기간은 **ABRS를 진단한 날**부터 계산하며, 증상 발생일부터 계산하지 않음. 진단 시점과 증상 경과에 따라 조정하고,</mark> 관찰 중 언제든 악화하면 재평가함 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>_
+
+#### <mark style="color:$primary;">주의 관찰 및 지연 처방</mark>
+
+* <mark style="background-color:red;">관찰 대상과 기간은 위 표를 따르며, 관찰 중에는 대증 치료를 시행</mark>
+* <mark style="background-color:red;">증상이 14일을 넘어서도 지속하거나 악화하여 진단된 경우에는 추가 관찰 없이 항생제 투여 고려</mark> <mark style="color:$info;">\[AAO-HNSF 2025]</mark>
+  * <mark style="background-color:red;">호전이 없거나 악화 중이면 증상 발생 후 15\~20일을 넘겨 관찰하지 않음</mark>
+* 지연 처방을 할 경우 “언제든 악화하거나 정해진 관찰 기간(보통 진단 후 3\~5일) 내 <mark style="background-color:red;">호전되지</mark> 않으면 복용을 시작하고 의료진에게 알릴 것”을 안내
+* 중증 감염, 면역 저하, 합병증 의심 또는 다른 세균 감염이 동반된 경우에는 관찰 대상이 아니며 즉시 치료 고려
+
 #### <mark style="color:$primary;">내성 위험군</mark>
 
-* ≥65세, 최근 입원, 최근 1개월 내 항생제 사용
+* <mark style="background-color:red;">＞65세</mark>, 최근 입원, 최근 1개월 내 항생제 사용<mark style="background-color:red;">, 이전 항생제 치료 실패</mark>
 * 중등도 이상·장기화된 증상, frontal/sphenoidal sinusitis, RARS
 * 당뇨병 및 심장·간·신장질환, 면역 저하
+* <mark style="background-color:red;">본인 또는 가족의 흡연, 어린이집에 다니는 소아와의 밀접 접촉, 의료 환경 노출</mark> <mark style="color:$info;">\[AAO-HNSF 2025]</mark>
 
 #### <mark style="color:$primary;">항생제 선택</mark>
 
-<table><thead><tr><th width="149">구분</th><th width="204">약물</th><th>성인 용량·기간</th></tr></thead><tbody><tr><td><strong>저위험군 1차</strong></td><td>amoxicillin <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0570A0284"><mark style="color:blue;">파목신</mark></a><mark style="color:blue;">]</mark></td><td>500 ㎎ tid ×5~7일</td></tr><tr><td><strong>β-lactamase 생성균 등 위험 시</strong></td><td>amoxicillin/clav. <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1130A0289"><mark style="color:blue;">오구멘틴</mark></a><mark style="color:blue;">]</mark></td><td>표준 용량 500/125 ㎎ tid ×5~7일; 폐렴구균 내성 고위험군의 고용량 요법은 아래 주석 참조</td></tr><tr><td><strong>Type I Pc 알레르기</strong><br><strong>국외 지침 대안</strong></td><td>doxycycline <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1590B0042"><mark style="color:blue;">모노신</mark></a><mark style="color:blue;">]</mark></td><td>성인 100 ㎎ bid 또는 200 ㎎ qd ×5~7일; 국내 경험적 선택은 아래 내성 제한 주석 참조</td></tr><tr><td><strong>Non-type I Pc 알레르기</strong></td><td>cefpodoxime <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0100A0334"><mark style="color:blue;">바난</mark></a><mark style="color:blue;">]</mark> 또는 cefixime <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0150A0521"><mark style="color:blue;">슈프락스</mark></a><mark style="color:blue;">]</mark></td><td>cefpodoxime 200 ㎎(100 ㎎ 2T) bid 또는 cefixime 400 ㎎/d ×5~7일; 필요시 clindamycin 450 ㎎ tid 병용을 전문적으로 고려 <mark style="color:$info;">[AAO-HNSF 2025]</mark></td></tr><tr><td><strong>다른 대안이 없는 경우</strong></td><td>levofloxacin <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AOOOOO7621"><mark style="color:blue;">크라비트</mark></a><mark style="color:blue;">]</mark> 또는 moxifloxacin <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AGGGGA2033"><mark style="color:blue;">아벨록스</mark></a><mark style="color:blue;">]</mark></td><td>levofloxacin 500 ㎎ qd ×10~14일; moxifloxacin 400 ㎎ qd ×7일. 다른 적절한 대안이 없는 경우에만 사용; levofloxacin은 신기능에 따른 용량 조절 필요</td></tr></tbody></table>
+<table><thead><tr><th width="149">구분</th><th width="204">약물</th><th>성인 용량·기간</th></tr></thead><tbody><tr><td><strong>저위험군 1차</strong></td><td>amoxicillin <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0570A0284"><mark style="color:blue;">파목신</mark></a><mark style="color:blue;">]</mark></td><td>500 ㎎ tid ×5~7일</td></tr><tr><td><strong>β-lactamase 생성균 등 위험 시</strong></td><td>amoxicillin/clav. <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1130A0289"><mark style="color:blue;">오구멘틴</mark></a><mark style="color:blue;">]</mark></td><td>표준 용량 500/125 ㎎ tid ×5~7일; 폐렴구균 내성 고위험군의 고용량 요법은 아래 주석 참조</td></tr><tr><td><strong>Type I Pc 알레르기</strong><br><strong>국외 지침 대안</strong></td><td>doxycycline <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1590B0042"><mark style="color:blue;">모노신</mark></a><mark style="color:blue;">]</mark></td><td>성인 100 ㎎ bid 또는 200 ㎎ qd ×5~7일 <mark style="color:$info;">[IDSA 2012]</mark>; 국내 경험적 선택은 아래 내성 제한 주석 참조</td></tr><tr><td><strong>Non-type I Pc 알레르기</strong></td><td>cefpodoxime <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0100A0334"><mark style="color:blue;">바난</mark></a><mark style="color:blue;">]</mark> 또는 cefixime <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0150A0521"><mark style="color:blue;">슈프락스</mark></a><mark style="color:blue;">]</mark></td><td>cefpodoxime 200 ㎎(100 ㎎ 2T) bid 또는 cefixime 400 ㎎/d ×5~7일; 필요시 clindamycin 450 ㎎ tid 병용을 전문적으로 고려 <mark style="color:$info;">[AAO-HNSF 2025]</mark></td></tr><tr><td><strong>다른 대안이 없는 경우</strong></td><td>levofloxacin <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AOOOOO7621"><mark style="color:blue;">크라비트</mark></a><mark style="color:blue;">]</mark> 또는 moxifloxacin <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AGGGGA2033"><mark style="color:blue;">아벨록스</mark></a><mark style="color:blue;">]</mark></td><td>levofloxacin 500 ㎎ qd ×10~14일; moxifloxacin 400 ㎎ qd ×7일. 다른 적절한 대안이 없는 경우에만 사용; levofloxacin은 신기능에 따른 용량 조절 필요</td></tr></tbody></table>
 
 > _Cefixime 용량 기준 : <mark style="background-color:red;">슈프락스 허가 용량은</mark> 성인 50\~100 ㎎ bid, 중증·효과 불충분 시 200 ㎎ bid<mark style="background-color:red;">이고,</mark> AAO-HNSF 2025의 ABRS 대체요법 용량은 400 ㎎ qd임. <mark style="background-color:red;">허가 최대량과</mark> 1일 총량은 같으나 투여 간격이 다름_
 
@@ -307,6 +291,7 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 > _Non-type I penicillin 알레르기의 cephalosporin 대체요법은 중증 지연형 과민반응이 없는 경우에 한함. SJS/TEN·DRESS 등 중증 피부반응 또는 약물 관련 장기 손상 병력에서는 단순한 non-type I로 분류하여 β-lactam을 대체 처방하지 않고 전문 평가 <mark style="color:$info;">\[JACI 2022]</mark>_
 
 * **폐렴구균 내성 고위험군의 고용량 요법 :** 국외 지침의 amoxicillin/clav. 고용량은 2,000/125 ㎎ bid(amoxicillin 4 g/d)임 <mark style="color:$info;">\[AAO-HNSF 2025; IDSA 2012]</mark>
+  * <mark style="background-color:red;">대상 : S. pneumoniae 비감수성 ＞10% 지역, ≥39℃ 고열 등 전신 독성이나 화농성 합병증 위험이 있는 중증, ＞65세, 최근 입원, 최근 1개월 내 항생제 사용, 면역 저하</mark>
   * <mark style="background-color:red;">국내 속방형 복합제의 정제 수를 늘려 고용량을 맞추지 않음(clav. 과량 위험)</mark>
   * 고용량이 필요한 환자는 중증도·감수성·가용 제형을 고려하여 전문적으로 치료 요법 결정
 * <mark style="color:$info;">**\[AAO-HNSF 2025]**</mark> : amoxicillin 단독 또는 amoxicillin/clav.를 1차로 5\~7일 사용
@@ -332,12 +317,6 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
   * 임신부에서 진정한 Pc 알레르기 등으로 macrolide가 필요한 경우 : erythromycin 500\~1,000 ㎎ bid ×5d
   * 2차 또는 고위험군 : amoxicillin/clav. 500/125 ㎎ tid ×5d
 
-#### <mark style="color:$primary;">주의 관찰 및 지연 처방</mark>
-
-* 합병증 없는 성인 ABRS에서 추적이 보장되면 항생제 없이 대증 치료하며 진단 후 보통 3\~5일 관찰; 진단 시점과 증상 경과에 따라 조정
-* 지연 처방을 할 경우 “언제든 악화하거나 정해진 관찰 기간(보통 진단 후 3\~5일) 내 <mark style="background-color:red;">호전되지</mark> 않으면 복용을 시작하고 의료진에게 알릴 것”을 안내
-* 중증 감염, 면역 저하, 합병증 의심 또는 다른 세균 감염이 동반된 경우에는 관찰 대상이 아니며 즉시 치료 고려
-
 ### <mark style="color:orange;">치료 실패 시 조치</mark>
 
 * 항생제 시작 후 3\~5일 내 호전되지 않거나 언제든 악화하면 재평가 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>
@@ -346,6 +325,38 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
   * amoxicillin 사용 중 실패한 경우에는 amoxicillin/clav. 등으로 변경 고려
 * 반복 실패·면역 저하·비전형적 경과에서는 내시경 유도 배양 및 감수성 검사, CT, 이비인후과 의뢰 고려
 * 증상이 서서히 호전 중이라는 이유만으로 항생제를 10\~14일 자동 연장하지 않음
+
+### <mark style="color:orange;background-color:red;">소아 ABRS 치료</mark>
+
+#### <mark style="color:$primary;background-color:red;">항생제 투여 여부와 재평가</mark>
+
+* <mark style="background-color:red;">중증 발병 또는 악화형 : 항생제 투여</mark>
+* <mark style="background-color:red;">지속형(중증이 아닌 경우) : 항생제를 투여하거나, 추적이 가능하면 3일간 추가 관찰</mark> <mark style="color:$info;">\[AAP 2013]</mark>
+* 초기 관찰 또는 항생제 치료 시작 후 72시간 내 호전되지 않거나 언제든 악화하면 재평가
+
+#### <mark style="color:$primary;background-color:red;">약제와 용량</mark>
+
+* amoxicillin 또는 amoxicillin/clavulanate가 1차 선택; 내성 위험·중증도에 따라 clav. 포함 여부와 용량 결정
+  * amoxicillin : 45 ㎎/㎏/d #2(≥2세, 경증\~중등도, 어린이집에 다니지 않고 최근 4주 내 항생제 사용이 없는 경우)
+    * _S. pneumoniae_ 비감수성이 높은(＞10%) 지역에서는 80\~90 ㎎/㎏/d #2
+  * amoxicillin/clav. 고용량 : 중등도 이상, ＜2세, 어린이집 또는 최근 4주 내 항생제 사용 시 amoxicillin 80\~90 ㎎/㎏/d + clav. 6.4 ㎎/㎏/d #2
+    * 14:1 제형으로 amoxicillin 90 ㎎/㎏/d + clav. 약 6.4 ㎎/㎏/d #2 투여 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아모크라네오시럽</mark>](https://www.health.kr/drug/2019020700039)<mark style="color:blue;">]</mark>
+    * 허가기준 : 소아 재발성 급성부비동염<mark style="background-color:red;">으로</mark> 최근 3개월 이내 급성중이염/급성부비동염으로 항생제 투여 경험이 있으면서 2세 이하 또는 어린이집 재원인 경우
+    * <mark style="background-color:red;">허가 용법 :</mark> ≥3개월 연령에서 amoxicillin 90 ㎎/㎏/d #2로 7일 투여; ≥40 ㎏ 소아·성인에서 사용 경험 없음
+  * 두 고용량 요법 모두 amoxicillin으로서 1회 최대 2,000 ㎎; 제형별 연령·체중 제한은 별도로 확인
+  * 4:1·7:1 제형을 같은 부피로 대체하거나 amoxicillin 고용량에 맞춰 일률 증량하지 않음(clav. 과량 주의)
+* Pc 알레르기 : cefdinir, cefuroxime 또는 cefpodoxime을 대안으로 고려 <mark style="color:$info;">\[AAP 2013]</mark>
+  * 중증 즉시형·중증 지연형 반응 병력은 전문 평가 후 약제 결정
+  * TMP/SMX와 azithromycin은 내성 때문에 소아 Pc 알레르기의 경험적 대체요법으로 권장하지 않음
+
+#### <mark style="color:$primary;background-color:red;">투여 기간</mark>
+
+* 지침 간 차이가 있음
+  * <mark style="background-color:red;">AAP Red Book 2024\~2027 : 5\~7일</mark>
+  * <mark style="background-color:red;">IDSA 2012 : 10\~14일</mark>
+  * <mark style="background-color:red;">AAP 2013 : 증상 소실 후 7일까지(최소 10일)</mark>
+  * 합병증 없는 환자에서는 단기 요법을 고려하되 중증도·면역 상태·임상 반응에 따라 개별화
+  * 소아의 직접적인 단기 대 장기 비교 근거는 제한적이며, 중증 환자에서는 더 긴 치료가 필요할 수 있음
 
 ***
 
