@@ -272,54 +272,9 @@
 ***
 
 ```mermaid
-flowchart TD
-    A["구강 궤양 환자"] --> EM["Red Flags의 즉각 조치 항목에 해당?"]
-    EM -- "예" --> ER["응급 평가·처치"]
-    EM -- "아니요" --> PRE["Red Flags의 당일~수일 내 평가 항목에 해당?"]
-    PRE -- "예" --> RF["포도막염 의심 시 당일 안과 평가<br/>그 외 소견에 따라 신속 전문 평가"]
-    PRE -- "아니요" --> DIFF["형태·분포·병력에 따른 감별"]
-    DIFF -- "수포·급성 치은염" --> HSV["HSV 감별<br/>필요시 항바이러스제<br/>스테로이드 <br/>단독 금지"]
-    DIFF -- "손발 발진<br/>·연구개 궤양" --> ENT["수족구병<br/>·헤르판지나<br/>대증 치료<br/>·탈수 예방"]
-    DIFF -- "닦이는 백색 plaque<br/>또는 홍반·작열감과 위험인자" --> CAND["칸디다증 감별<br/>유발요인 교정<br/>·항진균제"]
-    DIFF -- "외상·약물 관련" --> EXP["관련 병력은?"]
-    EXP -- "외상 원인 명확" --> TRAUMA["원인 제거<br/>·대증 치료<br/>2주 내 치유 확인"]
-    DIFF -- "전형적 <br/>재발 궤양" --> RAS["RAS 의심"]
-    DIFF -- "기타·비전형·<br/>원인 불명" --> OTHER["지속 기간·전신 증상 재평가<br/>2주 이상 미치유 시 전문 평가"]
-    EXP -- "약물 시작 또는 <br/>증량 후 발생" --> DRUG["약물 유발 궤양 <br/>의심<br/>원인 약물 확인<br/>·처방의와 상의"]
-
-style A fill:#eee,stroke:#888,stroke-width:2px
-style RAS fill:#eee,stroke:#888,stroke-width:2px
-classDef yellow fill:#fff9c4,stroke:#ffe082
-class EM,PRE,DIFF,EXP yellow
-classDef red fill:#f8d7da,stroke:#dc3545
-class ER red
-classDef sky fill:#e3f2ff,stroke:#2196f3
-class HSV,ENT,CAND,TRAUMA,DRUG,OTHER sky
-classDef blue fill:#d0e8ff,stroke:#1a6abf
-class RF blue
 ```
 
 ```mermaid
-flowchart TD
-    RAS["RAS 의심"] --> SEV["비전형·빈번·중증<br/>또는 전신 증상?"]
-    SEV -- "아니요" --> LOCAL["국소 스테로이드<br/>통증 조절·생활 교정"]
-    SEV -- "예" --> WORK["원인 재평가<br/>CBC·ferritin·B12·folate<br/>필요시 추가 검사·의뢰"]
-    WORK --> CAUSE["교정 가능한 원인?"]
-    CAUSE -- "있음" --> CORRECT["결핍·약물·기저질환 교정<br/>국소 치료 병행"]
-    CAUSE -- "없음 또는 지속" --> REFER["구강내과·피부과 의뢰<br/>전신 치료 필요성 평가"]
-    REFER --> SYSTEMIC["전문의 감독하 선택적 치료<br/>단기 경구 스테로이드 또는 colchicine 등<br/>허가 외 사용·모니터링"]
-    LOCAL --> FOLLOW["1~2주 내 치유 확인<br/>재발 양상 추적"]
-    CORRECT --> FOLLOW
-    SYSTEMIC --> FOLLOW
-    FOLLOW -- "미치유·악화" --> REEVAL["진단 재평가<br/>필요시 전문 평가·생검<br/>원인 불명 궤양 3주 이상 시 신속 의뢰"]
-
-style RAS fill:#eee,stroke:#888,stroke-width:2px
-classDef yellow fill:#fff9c4,stroke:#ffe082
-class SEV,CAUSE yellow
-classDef sky fill:#e3f2ff,stroke:#2196f3
-class LOCAL,WORK,CORRECT,SYSTEMIC sky
-classDef blue fill:#d0e8ff,stroke:#1a6abf
-class REFER,FOLLOW,REEVAL blue
 ```
 
 <p align="center"><strong>구강 궤양 감별 및 재발성 아프타 궤양(RAS) 진단·치료 알고리듬</strong></p>
@@ -382,9 +337,9 @@ class REFER,FOLLOW,REEVAL blue
 
 * 효과 : 항염, 통증 완화, 치유 촉진
 * 치유될 때까지(보통 \~2주) 식후 및 취침 시 적용
-* triamcinolone : 0.1% 연고 1일 1\~수회 <mark style="color:blue;">\[[오라메디연고](https://www.health.kr/drug/A11A0071B0011)]</mark>; 0.025 ㎎ 부착정 1일 1\~2회 <mark style="color:blue;">\[[아프타치정](https://www.health.kr/drug/A11AKP07L0147)]</mark>
+* triamcinolone : 0.1% 연고 1일 1\~수회 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오라메디연고</mark>](https://www.health.kr/drug/A11A0071B0011)<mark style="color:blue;">]</mark>; 0.025 ㎎ 부착정 1일 1\~2회 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아프타치정</mark>](https://www.health.kr/drug/A11AKP07L0147)<mark style="color:blue;">]</mark>
   * 금기 : 오라메디연고 - 구강의 결핵성·바이러스성·화농성 감염증, 진균증, 매독, 수두, 비타민 C 결핍에 의한 치은염, 입주위 피부염, 주사 등; 아프타치정 - 유당 함유로 갈락토오스 불내성 등 유전 질환에 금기
-* dexamethasone : 0.1% 구강용 연고 1일 1\~수회 환부 도포 <mark style="color:blue;">\[[페리덱스연고](https://www.health.kr/drug/A11A3550A0152)]</mark>
+* dexamethasone : 0.1% 구강용 연고 1일 1\~수회 환부 도포 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">페리덱스연고</mark>](https://www.health.kr/drug/A11A3550A0152)<mark style="color:blue;">]</mark>
   * 미란·궤양을 동반하는 난치성 구내염 및 설염 허가. 결핵성·바이러스성·화농성 구강 감염증에는 금기
 * <mark style="background-color:red;">다발성 병변 : dexamethasone 0.01%(0.5 ㎎/5 ㎖) 액 5 ㎖를 2분간 머금은 뒤 뱉기, 1일 2\~4회</mark> <mark style="color:$info;">\[AAPD Useful Medications]</mark>
   * <mark style="background-color:red;">청소년·성인에 한하며 14일을 넘기지 않고, 지속되면 재평가</mark>
@@ -402,42 +357,42 @@ class REFER,FOLLOW,REEVAL blue
   * 식전 사용을 일률적으로 권하지 않으며, 입안·목의 감각 저하나 삼킴 이상이 있으면 감각이 회복될 때까지 음식·음료 섭취를 피함
 * <mark style="background-color:red;">소아 감염성 구강 궤양 : 국소 lidocaine의 수분 섭취량 개선 효과는 확립되지 않음</mark> <mark style="color:$info;">\[Ann Emerg Med 2014]</mark>
   * <mark style="background-color:red;">경구 진통제와 수분 공급이 기본이며, 연령상 사용 가능한 국소 마취제라도 자동으로 처방하지 않음</mark>
-* lidocaine 0.5%/cetylpyridinium 겔 <mark style="color:blue;">\[[페리톡겔](https://www.health.kr/drug/2020021800004)]</mark> : 소량을 통증 부위에 도포하고 20분 후에도 통증이 지속되면 1회 추가 가능, 이후 3시간 이상 간격; 5개월 미만 영아 사용 금지, 소아는 보호자 감독하 사용
-* 카밀레화틴크/lidocaine <mark style="color:blue;">\[[카미스타드엔겔](https://health.kr/drug/2015111800007)]</mark> : ≥12세에서 1회 약 0.5 ㎝, 1일 3회
+* lidocaine 0.5%/cetylpyridinium 겔 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">페리톡겔</mark>](https://www.health.kr/drug/2020021800004)<mark style="color:blue;">]</mark> : 소량을 통증 부위에 도포하고 20분 후에도 통증이 지속되면 1회 추가 가능, 이후 3시간 이상 간격; 5개월 미만 영아 사용 금지, 소아는 보호자 감독하 사용
+* 카밀레화틴크/lidocaine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">카미스타드엔겔</mark>](https://health.kr/drug/2015111800007)<mark style="color:blue;">]</mark> : ≥12세에서 1회 약 0.5 ㎝, 1일 3회
 
 #### <mark style="color:$primary;">점막 보호제</mark>
 
 * 일부 연구에서 약간의 증상 완화 및 점막 재생 효과
-* rebamipide : 일본 중심의 제한적 자료가 있으며 RAS 치료는 허가 외 사용 <mark style="color:blue;">\[[무코스타](https://www.health.kr/drug/A11A4270A0014)]</mark>; routine 권고하지 않음
+* rebamipide : 일본 중심의 제한적 자료가 있으며 RAS 치료는 허가 외 사용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">무코스타</mark>](https://www.health.kr/drug/A11A4270A0014)<mark style="color:blue;">]</mark>; routine 권고하지 않음
 * 제산제+diphenhydramine 혼합액 등 이른바 magic mouthwash는 조성·안정성·효과가 일정하지 않고 전신 흡수 위험이 있어 routine 처방하지 않음
 
 #### <mark style="color:$primary;">경구 스테로이드</mark>
 
 * 국소제로 치료되지 않는 심한 증상에 단기 적용
 * 경구제 치료 후 국소제로 이행
-* prednisolone 상당량 10\~30 ㎎/d의 단기 투여를 예로 고려할 수 있으나 RAS 치료는 허가 외 사용이며 감염·악성·전신질환을 재평가한 뒤 개별화 <mark style="color:blue;">\[[소론도](https://www.health.kr/drug/A11A4290B0015)]</mark>
+* prednisolone 상당량 10\~30 ㎎/d의 단기 투여를 예로 고려할 수 있으나 RAS 치료는 허가 외 사용이며 감염·악성·전신질환을 재평가한 뒤 개별화 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">소론도</mark>](https://www.health.kr/drug/A11A4290B0015)<mark style="color:blue;">]</mark>
   * 1회의 단기 치료 과정(5\~7일) 후에는 대개 tapering이 필요하지 않으나, 최근 반복 투여·장기 복용·기저질환에 따라 개별 결정
 
 #### <mark style="color:$primary;">기타</mark>
 
-* diclofenac : 0.074% 액 1회 15 ㎖, 1일 2\~3회 원액 또는 소량의 물에 희석하여 가글 후 뱉음 <mark style="color:blue;">\[[아프니벤큐액](https://www.health.kr/drug/2015081800005)]</mark>; RAS에서 통증 완화 효과의 근거는 제한적
+* diclofenac : 0.074% 액 1회 15 ㎖, 1일 2\~3회 원액 또는 소량의 물에 희석하여 가글 후 뱉음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아프니벤큐액</mark>](https://www.health.kr/drug/2015081800005)<mark style="color:blue;">]</mark>; RAS에서 통증 완화 효과의 근거는 제한적
   * <mark style="background-color:red;">금기 : aspirin 또는 다른 NSAID에 의한 천식·두드러기·비염 병력</mark>
-* colchicine : 국소 치료에 반응하지 않는 빈번하고 중증인 RAS에서 전문의 감독하 고려하는 허가 외 전신 치료; 0.6 ㎎ qd로 시작하여 필요시 bid <mark style="color:blue;">\[[콜킨](https://www.health.kr/drug/A11A1291A0210)]</mark>
+* colchicine : 국소 치료에 반응하지 않는 빈번하고 중증인 RAS에서 전문의 감독하 고려하는 허가 외 전신 치료; 0.6 ㎎ qd로 시작하여 필요시 bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">콜킨</mark>](https://www.health.kr/drug/A11A1291A0210)<mark style="color:blue;">]</mark>
   * 시작 전 CBC·신기능·간기능 확인 및 투여 초기에 재검
   * 금기 : <mark style="background-color:red;">중증 위장관·간·신·심·혈액질환; 간·신장애 환자의 강력한 CYP3A4 또는 P-gp 억제제 병용; clarithromycin·nirmatrelvir/ritonavir 병용(DUR 병용금기)</mark>
   * <mark style="background-color:red;">그 밖의 CYP3A4/P-gp 억제제(azole계 항진균제·cyclosporine 등) 병용 시 대체약·감량을 검토하고 독성을 모니터링</mark>
   * <mark style="background-color:red;">설사·호중구감소증·간효소 상승·근병증 주의</mark>
   * 단순 RAS에서 colchicine 실패 후 biologic으로 바로 진행하지 않음
 * Vit B12 : 결핍 시 보충; 정상 수치에서의 예방 효과는 제한된 연구에 근거하므로 개별 결정
-* 국소 소염·진통제 : benzydamine hydrochloride 액 1회 15 ㎖, 1일 2\~3회 가글 <mark style="color:blue;">\[[삼아탄툼액](https://www.health.kr/drug/A11A0610A0166)]</mark>
+* 국소 소염·진통제 : benzydamine hydrochloride 액 1회 15 ㎖, 1일 2\~3회 가글 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">삼아탄툼액</mark>](https://www.health.kr/drug/A11A0610A0166)<mark style="color:blue;">]</mark>
   * 자극감이 강하면 소량의 물로 희석하며 의사의 감독 없이 7일 이상 연속 사용하지 않음; 12세 이하에는 적합하지 않음
-* 살균 가글 : chlorhexidine 0.12% 액 1회 15 ㎖, 1일 2회 약 1분간 가글 후 뱉음 <mark style="color:blue;">\[[헥사메딘액](https://www.health.kr/drug/2017121200005)]</mark>
+* 살균 가글 : chlorhexidine 0.12% 액 1회 15 ㎖, 1일 2회 약 1분간 가글 후 뱉음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">헥사메딘액</mark>](https://www.health.kr/drug/2017121200005)<mark style="color:blue;">]</mark>
   * 치태 억제·구강 위생 보조 목적. RAS의 통증·치유기간을 줄이는 효과는 제한적이며 보통 10일을 넘기지 않음
   * [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20181201\&sno=1\&mtgMtrRegSno=0023) : 보철(의치)에 의한 염증, 아구창 등의 구강 내 칸디다 감염증, 치은염, 인두염, 아프타성구내염에 의한 염증의 완화, 치근막 수술 후 살균 소독; 외래환자 인정 용량은 100 ㎖이며 초과분 약값은 전액 환자 부담. 입원환자 및 암환자는 허가사항의 용법·용량 범위 내 인정
 * amlexanox 5% 페이스트 : 미유통
 
 {% hint style="danger" %}
-**[알보칠](https://www.health.kr/drug/2015101200012)(policresulen) 사용 주의** : 고농도 용액을 넓게 바르거나 반복 사용하면 병소 주변 정상 점막까지 화학적 손상을 입혀 회복을 지연시킬 수 있음. RAS의 routine 1차 치료로 권하지 않으며, 사용할 경우 병소에만 정확히 적용
+[**알보칠**](https://www.health.kr/drug/2015101200012)**(policresulen) 사용 주의** : 고농도 용액을 넓게 바르거나 반복 사용하면 병소 주변 정상 점막까지 화학적 손상을 입혀 회복을 지연시킬 수 있음. RAS의 routine 1차 치료로 권하지 않으며, 사용할 경우 병소에만 정확히 적용
 {% endhint %}
 
 ### <mark style="color:orange;">헤르페스 잇몸구내염</mark>
@@ -453,14 +408,14 @@ class REFER,FOLLOW,REEVAL blue
 * 재발성 병변은 전구 증상이 나타나자마자 시작할수록 효과가 좋음
   * 구순포진의 valacyclovir 1일 요법은 구진·수포·궤양 발생 후 시작한 경우 유효성이 확립되지 않음
   * 중증 초감염 또는 <mark style="background-color:red;">면역저하</mark>자에서는 병변이 진행한 뒤라도 투여 고려
-* 소아 중증 초감염 : 증상 시작 72시간 이내라면 acyclovir 15 ㎎/㎏/회(최대 200 ㎎/회) 1일 5회 × 7일을 고려 <mark style="color:blue;">\[[지나시드건조시럽](https://www.health.kr/drug/A11A1070A0295)]</mark>(80 ㎎/㎖)
+* 소아 중증 초감염 : 증상 시작 72시간 이내라면 acyclovir 15 ㎎/㎏/회(최대 200 ㎎/회) 1일 5회 × 7일을 고려 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지나시드건조시럽</mark>](https://www.health.kr/drug/A11A1070A0295)<mark style="color:blue;">]</mark>(80 ㎎/㎖)
   * 허가 용법은 2세 이상 - 1회 200 ㎎, 2세 미만 - 1회 100 ㎎, 1일 5회 × 5일(중증 초감염은 연장 가능)
-* 성인 초감염/첫 임상 발현 : acyclovir 400 ㎎(200 ㎎ 2정) tid <mark style="color:blue;">\[[메노바](https://www.health.kr/drug/A11ABBBBB1184)]</mark> 또는 valacyclovir 1 g bid <mark style="color:blue;">\[[발트렉스](https://www.health.kr/drug/A11ACCCCC0036)]</mark> × 7\~10일을 고려
+* 성인 초감염/첫 임상 발현 : acyclovir 400 ㎎(200 ㎎ 2정) tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">메노바</mark>](https://www.health.kr/drug/A11ABBBBB1184)<mark style="color:blue;">]</mark> 또는 valacyclovir 1 g bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">발트렉스</mark>](https://www.health.kr/drug/A11ACCCCC0036)<mark style="color:blue;">]</mark> × 7\~10일을 고려
   * acyclovir 400 ㎎ tid는 문헌에 근거한 대체 용법으로 기본 허가 용법과 다름. 메노바정의 단순포진 치료 허가 용법은 200 ㎎씩 1일 5회 × 5일이며 중증 초발성 감염은 연장 가능
   * valacyclovir의 초감염 잇몸구내염 치료는 허가 외 사용이며 임상 반응과 신기능에 따라 조절
 * 성인 재발성 구순포진 : valacyclovir 2 g q12h 2회 × 1일 또는 acyclovir 400 ㎎(200 ㎎ 2정) 1일 5회 × 5일 <mark style="color:$info;">\[J Infect Dis 1990]</mark>
   * acyclovir 400 ㎎ 1일 5회는 허가 용법(200 ㎎ 1일 5회 × 5일)과 다름
-  * famciclovir 1,500 ㎎ <mark style="color:blue;">\[[팜비어](https://www.health.kr/drug/A11AOOOOO8275)]</mark> 1회 요법도 국외 근거가 있으나 허가 적응증은 대상포진·생식기포진이므로 구순포진 치료는 허가 외 사용
+  * famciclovir 1,500 ㎎ <mark style="color:blue;">\[</mark>[<mark style="color:blue;">팜비어</mark>](https://www.health.kr/drug/A11AOOOOO8275)<mark style="color:blue;">]</mark> 1회 요법도 국외 근거가 있으나 허가 적응증은 대상포진·생식기포진이므로 구순포진 치료는 허가 외 사용
   * 재발성 구순포진 요법을 초감염 잇몸구내염에 적용하지 않음
 * <mark style="background-color:red;">면역저하</mark>자에서 심한 경우 : 정주용 acyclovir 고려, 전문의 의뢰
 
@@ -476,7 +431,7 @@ class REFER,FOLLOW,REEVAL blue
 * 전신 치료 (류마티스내과 협진) <mark style="color:$info;">\[Ann Rheum Dis 2026]</mark>
   * colchicine : 반복성 점막피부 병변의 일차 전신 치료로 고려; 특히 생식기 궤양·결절홍반에 효과가 있으며 용량·모니터링은 신·간기능과 병용약에 따라 개별화 <mark style="color:blue;">\[콜킨]</mark>
   * colchicine에 불응하거나 내약성이 없으면 apremilast 또는 TNF-α 억제제 등을 전문의가 고려
-  * apremilast : 베체트병 구강 궤양 감소에 근거가 있음 <mark style="color:$info;">\[NEJM 2019]</mark> <mark style="color:blue;">\[[오테리아](https://www.health.kr/drug/2024110500006)]</mark> 등
+  * apremilast : 베체트병 구강 궤양 감소에 근거가 있음 <mark style="color:$info;">\[NEJM 2019]</mark> <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오테리아</mark>](https://www.health.kr/drug/2024110500006)<mark style="color:blue;">]</mark> 등
     * 베체트병 구강 궤양은 허가 외 사용; 건선·건선성 관절염의 급여와 베체트병에서의 급여 적용을 구분
   * azathioprine, thalidomide, IFN-α 등 추가 치료는 장기 침범과 중증도에 따라 전문의가 선택
   * 점막피부 병변 조절을 위한 전신 스테로이드의 만성 사용은 피함
@@ -488,7 +443,7 @@ class REFER,FOLLOW,REEVAL blue
 * triamcinolone은 일반적인 plaque-induced gingivitis에 routine 사용하지 않음
   * 박리성 치은염, OLP 등 면역매개 질환이 의심되면 진단·생검 후 전문의 판단으로 사용
 * 괴사성 치은염(과거 Vincent disease) : 조기 치과 의뢰, 조심스러운 debridement와 구강 위생이 핵심
-  * 발열·권태·림프절병증, 연조직 확산 또는 면역저하가 있을 때 전신 항생제(예: metronidazole 500 ㎎(250 ㎎ 2정) tid × 3일 <mark style="color:blue;">\[[후라시닐](https://www.health.kr/drug/A11A0100A0080)]</mark>) 고려; 3일 무렵 재평가, 투여 중과 종료 후 3일간 금주
+  * 발열·권태·림프절병증, 연조직 확산 또는 면역저하가 있을 때 전신 항생제(예: metronidazole 500 ㎎(250 ㎎ 2정) tid × 3일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">후라시닐</mark>](https://www.health.kr/drug/A11A0100A0080)<mark style="color:blue;">]</mark>) 고려; 3일 무렵 재평가, 투여 중과 종료 후 3일간 금주
 
 ### <mark style="color:orange;">외상성 구강 궤양</mark>
 
@@ -519,6 +474,7 @@ class REFER,FOLLOW,REEVAL blue
 > 오라메디연고 6 g/tube       소량 병소 도포 qid × 1주
 > 카미스타드엔겔 10 g/tube    0.5 ㎝ 병소 도포 tid (12세 이상)
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">오라메디연고 0.1%</mark>](https://www.health.kr/drug/A11A0071B0011) · [<mark style="color:blue;">카미스타드엔겔 리도카인염산염수화물 20 ㎎/g·카밀레화틴크 185 ㎎/g</mark>](https://health.kr/drug/2015111800007)
 >
 > _✽triamcinolone 국소 연고가 1차 선택. 식후 및 취침 시 적용. 2주 이상 사용 시 입안 칸디다증 주의. 국소 마취제는 통증 부위에 소량만 사용하고 감각 저하·삼킴 이상이 있으면 회복될 때까지 음식·음료 섭취를 피함. 소아에서는 경구 진통제와 수분 공급이 기본이며 연령상 사용 가능한 국소 마취제로 자동 대체하지 않음_
@@ -529,9 +485,10 @@ class REFER,FOLLOW,REEVAL blue
 > 아프타치 0.025 ㎎/T        1T 흰색 면을 병소에 부착 bid
 > 삼아탄툼액 100 ㎖/병      15 ㎖ 가글 bid~tid (12세 이하에는 적합하지 않음)
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">아프타치 0.025 ㎎</mark>](https://www.health.kr/drug/A11AKP07L0147) · [<mark style="color:blue;">삼아탄툼액 0.15%</mark>](https://www.health.kr/drug/A11A0610A0166)
 >
-> _✽다발성·심한 통증일 때 부착형 triamcinolone + 국소 소염·진통 가글을 고려. 삼아탄툼액은 12세 이하 소아에는 적합하지 않음. 자극감이 있으면 소량의 물로 희석하고 의사의 감독 없이 7일 이상 연속 사용하지 않음. 대안으로 [아프니벤큐액](https://www.health.kr/drug/2015081800005)(diclofenac 0.074%, 15 ㎖/포) 15 ㎖ 가글 bid\~tid(aspirin·NSAID 과민 병력자 금기)_
+> _✽다발성·심한 통증일 때 부착형 triamcinolone + 국소 소염·진통 가글을 고려. 삼아탄툼액은 12세 이하 소아에는 적합하지 않음. 자극감이 있으면 소량의 물로 희석하고 의사의 감독 없이 7일 이상 연속 사용하지 않음. 대안으로_ [_아프니벤큐액_](https://www.health.kr/drug/2015081800005)_(diclofenac 0.074%, 15 ㎖/포) 15 ㎖ 가글 bid\~tid(aspirin·NSAID 과민 병력자 금기)_
 
 > **처방례 3. 아프타 궤양 - 국소제 실패/심한 중증**
 >
@@ -539,6 +496,7 @@ class REFER,FOLLOW,REEVAL blue
 > 소론도 5 ㎎/T             10~30 ㎎/d × 5~7일
 > 오라메디연고 6 g/tube     소량 병소 도포 qid
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">소론도 5 ㎎</mark>](https://www.health.kr/drug/A11A4290B0015) · [<mark style="color:blue;">오라메디연고 0.1%</mark>](https://www.health.kr/drug/A11A0071B0011)
 >
 > _✽감염·악성·전신질환을 재평가한 뒤, 광범위하고 섭취를 방해하는 중증 flare에 한해 고려하는 허가 외 치료. 1회의 단기 치료 과정(5\~7일) 후에는 대개 tapering이 필요하지 않으나 최근 반복 투여·장기 복용력에 따라 개별 결정. 반복 재발 시 CBC·ferritin·엽산·B12 등 평가_
@@ -548,6 +506,7 @@ class REFER,FOLLOW,REEVAL blue
 > ```
 > 콜킨 0.6 ㎎/T   1T qd, 필요시 bid로 증량
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">콜킨 0.6 ㎎</mark>](https://www.health.kr/drug/A11A1291A0210)
 >
 > _✽단순히 연 3회 이상 재발한다는 이유만으로 시작하지 않음. 거의 연속적인 궤양·major/complex aphthosis 또는 국소 치료 실패 시 고려하는 허가 외 사용. 시작 전 CBC·신기능·간기능과 병용약을 확인하고 투여 초기에 재검. <mark style="background-color:red;">금기 : 중증 위장관·간·신·심·혈액질환, 간·신장애 환자의 강력한 CYP3A4/P-gp 억제제 병용, clarithromycin·nirmatrelvir/ritonavir 병용(DUR). 설사·호중구감소증·간효소 상승·근병증에 주의</mark>_
@@ -560,6 +519,7 @@ class REFER,FOLLOW,REEVAL blue
 > 타이레놀 500 ㎎/T      1T q6h prn       발열·통증
 > ※ 소화성궤양·심한 간/신장애·aspirin 천식 병력·TCA 복용 등 투여 금기를 확인; 다른 acetaminophen 함유 제품과 중복 복용하지 않음(001 참조)
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">발트렉스 500 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0036) · [<mark style="color:blue;">카미스타드엔겔 리도카인염산염수화물 20 ㎎/g·카밀레화틴크 185 ㎎/g</mark>](https://health.kr/drug/2015111800007) · [<mark style="color:blue;">타이레놀 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
 > _✽valacyclovir의 초감염 잇몸구내염 치료는 허가 외 사용. 가능한 조기에 시작하되, 중증 초감염은 병변이 진행된 뒤에도 치료 고려. 신기능에 따라 감량. 재발성 구순포진에는 별도의 단기요법을 적용하며 초감염과 혼용하지 않음. **활동성 HSV 병변에 항바이러스제 없이 스테로이드 단독 사용 금지**_
@@ -571,6 +531,7 @@ class REFER,FOLLOW,REEVAL blue
 > 세토펜현탁액 32 ㎎/㎖       5 ㎖(160 ㎎) q4~6h prn   발열·통증
 > ※ 체중 15 ㎏ 예시. 1일 최대 5회 및 75 ㎎/㎏/d 이내; 다른 acetaminophen 함유 약제와 중복하지 않음
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">지나시드건조시럽 80 ㎎/㎖</mark>](https://www.health.kr/drug/A11A1070A0295) · [<mark style="color:blue;">세토펜현탁액 32 ㎎/㎖</mark>](https://www.health.kr/drug/A11A0610B0025)
 >
 > _✽증상 시작 72시간 이내, 섭취 곤란·심한 통증이 있을 때 고려. 15 ㎎/㎏/회(최대 200 ㎎/회) 기준이며 허가 용법(1일 5회 × 5일, 중증 초감염 연장 가능)과 신기능을 확인. 차가운 유동식을 자주 조금씩 주어 탈수를 예방하고, 경구 섭취가 불가능하면 즉시 의뢰_
@@ -580,6 +541,7 @@ class REFER,FOLLOW,REEVAL blue
 > ```
 > 발트렉스 500 ㎎/T      4T씩 12시간 간격으로 2회, 1일만 투여
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">발트렉스 500 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0036)
 >
 > _✽전구 증상(따끔거림·열감)이 나타나자마자 복용 시작. 구진·수포·궤양 발생 후 시작한 경우 유효성이 확립되지 않음. 신기능 저하 시 감량. 초감염 잇몸구내염에는 적용하지 않음_
@@ -589,6 +551,7 @@ class REFER,FOLLOW,REEVAL blue
 > ```
 > 헥사메딘액 0.12% 100 ㎖/병    15 ㎖ 1일 2회 약 1분간 가글
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">헥사메딘액 0.12%</mark>](https://www.health.kr/drug/2017121200005)
 >
 > _✽구강 위생 개선과 치과 치석 제거가 근본 치료이며 chlorhexidine은 단기간(보통 10일 이내) 보조요법. 외래 급여 인정량은 100 ㎖이며 초과분 약값은 전액 본인부담. 입원환자 및 암환자는 허가 용법·용량 범위 내 인정. 일반적인 plaque-induced gingivitis에 오라메디를 routine 처방하지 않음. 괴사성 치은염에서 전신 항생제는 발열·전신 증상·연조직 확산·면역저하 등 선택적 상황에 한함_
@@ -601,7 +564,7 @@ class REFER,FOLLOW,REEVAL blue
 >
 > * 타이레놀은 처방받은 용량만 복용하고 감기약·다른 진통제에 같은 성분이 있는지 확인하십시오. 위궤양, 심한 간·콩팥 질환, 진통제로 유발된 천식 병력이나 삼환계 항우울제 복용 사실을 의료진에게 알리십시오. <mark style="background-color:red;">금기에 해당하면 용량을 줄여서 복용하는 것도 안 됩니다.</mark>
 
-> **국소 스테로이드 연고 (<mark style="background-color:red;">오라메디연고</mark> 등) 바르는 법**
+> **국소 스테로이드 연고 (**<mark style="background-color:red;">**오라메디연고**</mark>**&#x20;등) 바르는 법**
 >
 > * 식사 후 입안을 깨끗이 헹구고 거즈나 면봉으로 병소 부위를 가볍게 닦아 물기를 제거한 뒤 **소량**을 병소에 직접 도포하십시오.
 > * 처방된 횟수에 따라 보통 식후 및 취침 전에 적용합니다. 도포 후 30분간 음식·음료 섭취를 피하면 약물이 더 오래 병소에 머뭅니다.
@@ -618,7 +581,7 @@ class REFER,FOLLOW,REEVAL blue
 > * 입안·목의 감각이 둔해지거나 삼키기 불편하면 **감각이 회복될 때까지 음식·음료 섭취를 피하십시오.** 혀나 볼을 깨물지 않도록 주의하십시오.
 > * 카미스타드엔겔은 12세 미만, 임신부·수유부에게 사용하지 마십시오. 페리톡겔은 5개월 미만 영아에게 사용하지 말고, 소아는 보호자가 지켜보는 가운데 사용하십시오. 페리톡겔은 20분 이상 지나도 통증이 지속되면 1회 추가할 수 있고, 그 이후에는 3시간 이상 간격을 두십시오. 카미스타드엔겔은 1일 3회를 지키십시오.
 
-> **가글제 (<mark style="background-color:red;">헥사메딘액</mark>·삼아탄툼액·<mark style="background-color:red;">아프니벤큐액</mark>) 사용법**
+> **가글제 (**<mark style="background-color:red;">**헥사메딘액**</mark>**·삼아탄툼액·**<mark style="background-color:red;">**아프니벤큐액**</mark>**) 사용법**
 >
 > * 각 제품 권장 용량을 **삼키지 말고** 제품별 지시 시간 동안 입안을 헹군 뒤 뱉으십시오. 헥사메딘은 약 1분간 사용합니다.
 > * 특히 헥사메딘은 치약 성분에 의해 효과가 감소할 수 있으므로 양치 후 충분히 헹구고 약 30분 간격을 두어 사용하며, 사용 후 30분간 음식·음료를 피하십시오.
