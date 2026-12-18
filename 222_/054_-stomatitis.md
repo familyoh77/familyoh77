@@ -5,17 +5,19 @@
 * 입술, 잇몸, 혀, 볼, 구강 천정/바닥 등 입안 구조물 점막의 염증
 * 보통 붉게 부어오름, 간혹 궤양 또는 출혈 발생
 * 국소 손상/자극에 의해 발생; 간혹 전신 질환의 증상으로 발생
-* 일차진료에서 흔히 접하는 아형 : 외상성 궤양, 아프타 궤양(재발성 아프타성 구내염), 헤르페스 잇몸구내염, 입안 칸디다증, 치은염; 드물게 베체트병·PFAPA 증후군 등 전신 질환과 관련
+* 일차진료에서 흔히 접하는 아형 : 외상성 궤양, 아프타 궤양(재발성 아프타성 구내염), 헤르페스 잇몸구내염, 입안 칸디다증, 치은염
+  * 드물게 베체트병·PFAPA 증후군 등 전신 질환과 관련
 
 ## <mark style="color:green;">원인 및 위험인자</mark>
 
 * 외상, 구강 건조, 불량한 구강 위생
-* 흡연·음주 : 구강암 및 여러 구강 병변의 위험인자
+* 흡연, 음주 : 구강암 및 여러 구강 병변의 위험인자
   * 흡연은 재발성 아프타 궤양(RAS)과는 오히려 역상관을 보이며, 금연 후 RAS가 새로 발생하거나 악화할 수 있음
 * 알레르기 : 음식, 약물, 접촉
-* 영양 결핍 : 철분, Vit B12, folate, Zn; Vit B2(riboflavin) 결핍은 주로 구각염과 관련
+* 영양 결핍 : 철분, Vit B12, folate, Zn
+  * Vit B2(riboflavin) 결핍은 궤양보다 구각염·구순염·설염으로 주로 나타남
 * 감염
-  * 바이러스 : herpetic stomatitis, herpangina, 수족구병, HIV 급성 감염, 엠폭스(mpox; 구강·입술 주위 병변이 첫 증상일 수 있음)
+  * 바이러스 : herpetic stomatitis, herpangina, 수족구병, HIV 급성 감염, mpox(구강·입술 주위 병변이 첫 증상일 수 있음)
   * 세균 : 성홍열, 매독
   * 진균 : 입안 칸디다증 (☞ [입안 칸디다증](055_-oral-candidiasis.md))
 * 전신·면역매개 질환 : 크론병, 베체트병, SLE, 셀리악병, 구강 편평태선, 천포창/점막 유천포창, erythema multiforme
@@ -56,14 +58,14 @@
 * 수 주\~수개월 지속되는 치은염 `치주염`
 * 적절한 국소 치료에도 지속되는 재발, major/herpetiform aphthosis, 거의 연속적인 궤양 `complex aphthosis` `베체트병`
 
-## <mark style="color:green;">임상 양상 및 질환별 특징</mark>
+## <mark style="color:green;">구강 병변의 감별</mark>
 
 ### <mark style="color:orange;">증상/병력에 따른 구강 문제의 감별</mark>
 
 * 혀의 작은 통증성 돌출 → 유두 염증 (매운 음식, 뜨거운 음식에 의한 자극)
 * 알칼리/산/aspirin/뜨거운 음식 점막 접촉 병력 + 통증 → 화학적/열성 화상
 
-**구강 궤양**
+##### <mark style="color:cyan;">구강 궤양</mark>
 
 * 구강의 통증성 작은 궤양 + 손·발(엉덩이)의 구진수포성 발진 → [수족구병](../230_/198_-hand-foot-mouth-dz.md)
 * 구강(주로 연구개, 구강인두)의 통증성 작은 궤양, 피부 병변 없음 → [헤르판지나](../230_/199_-herpangina.md)
@@ -71,15 +73,13 @@
 * 흰색 plaque + 닦이면 벗겨짐 → 칸디다증
 * 위 감염성 병변의 특징이 없고 비각화 점막에 전형적인 궤양이 재발 → 아프타 궤양 고려
 
-![](../.gitbook/assets/e80e570d-2382-4fa5-a619-bf230f3b8d39.JPG)
+### <mark style="color:orange;">질환별 특징 및 감별</mark>
 
-### <mark style="color:orange;">구강 병변 감별</mark>
-
-<table data-search="false"><thead><tr><th width="111">질환</th><th width="90">초기 병변</th><th width="128">특징적 소견</th><th width="128">호발 부위</th><th width="90">통증</th><th width="118">경과</th><th>감별 포인트</th></tr></thead><tbody><tr><td><strong>아프타 궤양</strong></td><td>바로 궤양</td><td>황백색~회색 위막, 붉은 경계, 둥글고 뚜렷함</td><td>비각화 점막(볼, 입술 안쪽, 혀 측면·아랫면)</td><td>매우 심함</td><td>소아프타는 1~2주 내 자연 치유, 재발 반복</td><td>수포 없음, 비각화 점막, 국소 스테로이드 반응</td></tr><tr><td><strong>헤르페스(HSV)</strong></td><td>수포 → 궤양</td><td>군집된 소수포, 파열 후 얕은 궤양; 초감염은 급성 미만성 치은염</td><td>면역 정상자의 재발성 구강 내 HSV는 주로 각화 점막; 초감염은 구강 전반 침범 가능</td><td>심함</td><td>1~2주; 초감염 시 발열·림프절병증</td><td>수포 병력, 전염성; 초감염과 재발의 분포가 다름</td></tr><tr><td><strong>입안 칸디다증</strong></td><td>흰색 plaque 또는 홍반</td><td>위막성은 닦아내면 벗겨지고 그 아래 발적·미란; 홍반성(위축성)·의치성은 흰 막 없이 발적·작열감</td><td>혀, 볼 점막, 구개, 의치 접촉면, 구각</td><td>화끈거림</td><td>항진균 치료에 반응</td><td>흡입 스테로이드, 당뇨병, 항생제, 틀니 등 위험인자 확인</td></tr><tr><td><strong>구강 편평태선(OLP)</strong></td><td>레이스 모양 흰 병변</td><td>양측성 망상형 흰 선조(Wickham striae), 만성 경과</td><td>양측 볼 점막</td><td>미란형은 심함</td><td>만성, 수개월~수년</td><td>구강 잠재적 악성 질환; 미란·경결·지속 궤양은 생검</td></tr><tr><td><strong>백반증/홍반증</strong></td><td>흰색 또는 붉은 판</td><td>닦이지 않음, 불규칙 경계</td><td>혀 측면, 구강저</td><td>초기 무통증</td><td>지속·악화</td><td>특히 홍반증은 신속 의뢰·생검 고려</td></tr><tr><td><strong>구강암(SCC)</strong></td><td>궤양/종괴</td><td>경결, 말린 듯 솟은 경계, 쉽게 출혈</td><td>혀 측면, 구강저, 잇몸</td><td>초기 무통 → 진행 시 통증</td><td>지속 악화</td><td>3주 이상 비치유 또는 의심 소견·경부 림프절병증 → 신속 의뢰</td></tr><tr><td><strong>약물 유발 궤양</strong></td><td>궤양</td><td>약물 시작·증량 후 발생, 비전형적 위치 가능</td><td>다양</td><td>다양</td><td>원인 교정 후 호전</td><td>nicorandil, bisphosphonate 점막 접촉, methotrexate, ICI, mTOR 억제제, 무과립구증 유발 약물 확인</td></tr><tr><td><strong>베체트병</strong></td><td>아프타 유사 궤양</td><td>반복성 구강·생식기 궤양</td><td>비각화 점막</td><td>심함</td><td>반복 재발</td><td>포도막염, 피부·혈관·신경 병변 확인</td></tr><tr><td><strong>Erythema multiforme</strong></td><td>홍반 → 수포·미란</td><td>입술의 출혈성 가피(hemorrhagic crust), 피부의 동심원성 target lesion</td><td>입술, 구강 전반</td><td>심함</td><td>급성, 재발 가능</td><td>HSV 감염 후 발생 가능; 광범위 피부 박리·전신 증상은 SJS/TEN 감별</td></tr><tr><td><strong>SJS/TEN·RIME</strong></td><td>미란/수포</td><td>광범위·다발성 점막 침범; SJS/TEN은 피부 병변 동반, RIME은 피부 병변이 적거나 없을 수 있음 <mark style="color:$info;">[Microorganisms 2026]</mark></td><td>광범위</td><td>심함</td><td>급성 악화</td><td>발열과 광범위 구강 병변, 눈 또는 생식기 점막 침범 → 응급 평가; 피부 병변이 없어도 RIME 고려</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="100">질환</th><th width="90">초기 병변</th><th width="165">특징적 소견 및 통증</th><th width="130">호발 부위</th><th width="125">경과</th><th>감별 포인트</th></tr></thead><tbody><tr><td><strong>아프타 궤양</strong></td><td>바로 궤양</td><td>황백색~회색 위막, 붉은 경계, 둥글고 뚜렷함<br>• 통증 : 매우 심함</td><td>비각화 점막(볼, 입술 안쪽, 혀 측면·아랫면)</td><td>소아프타는 1~2주 내 자연 치유, 재발 반복</td><td>수포 없음, 비각화 점막, 국소 스테로이드 반응</td></tr><tr><td><strong>헤르페스(HSV)</strong></td><td>수포 → 궤양</td><td>군집된 소수포, 파열 후 얕은 궤양; 초감염은 급성 미만성 치은염<br>• 통증 : 심함</td><td>면역 정상자의 재발성 구강 내 HSV는 주로 각화 점막; 초감염은 구강 전반 침범 가능</td><td>1~2주; 초감염 시 발열·림프절병증</td><td>수포 병력, 전염성; 초감염과 재발의 분포가 다름</td></tr><tr><td><strong>입안 칸디다증 (아구창)</strong></td><td>흰색 plaque 또는 홍반</td><td>위막성은 닦아내면 벗겨지고 그 아래 발적·미란; 홍반성(위축성)·의치성은 흰 막 없이 발적·작열감<br>• 통증 : 화끈거림</td><td>혀, 볼 점막, 구개, 의치 접촉면, 구각</td><td>항진균 치료에 반응</td><td>흡입 스테로이드, 당뇨병, 항생제, 틀니 등 위험인자 확인</td></tr><tr><td><strong>구강 편평태선(OLP)</strong></td><td>레이스 모양 흰 병변</td><td>양측성 망상형 흰 선조(Wickham striae), 만성 경과<br>• 통증 : 미란형은 심함</td><td>양측 볼 점막</td><td>만성, 수개월~수년</td><td>구강 잠재적 악성 질환; 미란·경결·지속 궤양은 생검</td></tr><tr><td><strong>백반증/홍반증</strong></td><td>흰색 또는 붉은 판</td><td>닦이지 않음, 불규칙 경계<br>• 통증 : 초기 무통증</td><td>혀 측면, 구강저</td><td>지속·악화</td><td>특히 홍반증은 신속 의뢰·생검 고려</td></tr><tr><td><strong>구강암(SCC)</strong></td><td>궤양/종괴</td><td>경결, 말린 듯 솟은 경계, 쉽게 출혈<br>• 통증 : 초기 무통 → 진행 시 통증</td><td>혀 측면, 구강저, 잇몸</td><td>지속 악화</td><td>3주 이상 비치유 또는 의심 소견·경부 림프절병증 → 신속 의뢰</td></tr><tr><td><strong>약물 유발 궤양</strong></td><td>궤양</td><td>약물 시작·증량 후 발생, 비전형적 위치 가능<br>• 통증 : 다양</td><td>다양</td><td>원인 교정 후 호전</td><td>nicorandil, bisphosphonate 점막 접촉, methotrexate, ICI, mTOR 억제제, 무과립구증 유발 약물 확인</td></tr><tr><td><strong>베체트병</strong></td><td>아프타 유사 궤양</td><td>반복성 구강·생식기 궤양<br>• 통증 : 심함</td><td>비각화 점막</td><td>반복 재발</td><td>포도막염, 피부·혈관·신경 병변 확인</td></tr><tr><td><strong>Erythema multiforme</strong></td><td>홍반 → 수포·미란</td><td>입술의 출혈성 가피(hemorrhagic crust), 피부의 동심원성 target lesion<br>• 통증 : 심함</td><td>입술, 구강 전반</td><td>급성, 재발 가능</td><td>HSV 감염 후 발생 가능; 광범위 피부 박리·전신 증상은 SJS/TEN 감별</td></tr><tr><td><strong>SJS/TEN·RIME</strong></td><td>미란/수포</td><td>광범위·다발성 점막 침범; SJS/TEN은 피부 병변 동반, RIME은 피부 병변이 적거나 없을 수 있음 <mark style="color:$info;">[Microorganisms 2026]</mark><br>• 통증 : 심함</td><td>광범위</td><td>급성 악화</td><td>발열과 광범위 구강 병변, 눈 또는 생식기 점막 침범 → 응급 평가; 피부 병변이 없어도 RIME 고려</td></tr></tbody></table>
 
 > _SJS/TEN = Stevens-Johnson Syndrome/Toxic Epidermal Necrolysis; RIME = Reactive infectious mucocutaneous eruption_
 
-* **입안 칸디다증(아구창)** : 아프타 궤양과 감별이 필요한 흔한 질환
+* **입안 칸디다증(아구창)** : 아프타 궤양과 감별이 필요한 흔한 질환 (☞ [입안 칸디다증](055_-oral-candidiasis.md))
   * 스테로이드 흡입제 사용, 당뇨, 항생제 복용, 고령, 틀니 착용자에서 호발
   * 위막성은 흰색 반점/막이 특징이나 닦아내면 벗겨지며 그 아래 발적이 남음(아프타 궤양은 닦이지 않는 궤양)
   * 홍반성(위축성)·의치성 칸디다증은 흰 막 없이 발적·작열감만 보일 수 있음
