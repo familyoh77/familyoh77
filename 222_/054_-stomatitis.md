@@ -456,14 +456,15 @@ flowchart TD
 * Vit B12 : 결핍 시 보충; 정상 수치에서의 예방 효과는 제한된 연구에 근거하므로 식이·흡수장애 등을 고려하여 개별 결정
 * 국소 소염·진통제 : benzydamine hydrochloride 액 1회 15 ㎖, 1일 2\~3회 가글 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">삼아탄툼액</mark>](https://www.health.kr/drug/A11A0610A0166)<mark style="color:blue;">]</mark>
   * 자극감이 강하면 소량의 물로 희석하며 의사의 감독 없이 7일 이상 연속 사용하지 않음
+  * 허가 대상 : 치은염, 구내염, 아구창, 발치전/후, 인두염, 편도염 등
   * 12세 이하에는 적합하지 않음
 * 살균 가글 : chlorhexidine 0.12% 액 1회 15 ㎖, 1일 2회 약 1분간 가글 후 뱉음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">헥사메딘액</mark>](https://www.health.kr/drug/2017121200005)<mark style="color:blue;">]</mark>
-  * 치태 억제·구강 위생 보조 목적
   * RAS의 통증·치유기간을 줄이는 효과는 제한적
+  * 허가 대상 : 의치에 의한 염증, 아구창, 치은염, 인두염, 아프타성 구내염 등&#x20;
   * 사용 기간은 보통 10일을 넘기지 않음
 
 {% hint style="info" %}
-[가글 용제 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20181201\&sno=1\&mtgMtrRegSno=0023) : 허가사항 범위 내에서 인정; 외래환자 인정 용량은 100 ㎖이며 초과분 약값은 전액 환자 부담; 입원환자 및 암환자는 허가사항(용법·용량) 범위 내 인정
+[가글 용제 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20181201\&sno=1\&mtgMtrRegSno=0023) : 각 제품의 허가사항 범위 내에서 인정; 외래환자 인정 용량은 100 ㎖이며 초과분 약값은 전액 환자 부담; 입원환자 및 암환자는 허가사항(용법·용량) 범위 내 인정
 {% endhint %}
 
 * policresulen <mark style="color:blue;">\[</mark>[<mark style="color:blue;">알보칠</mark>](https://www.health.kr/drug/2015101200012)<mark style="color:blue;">]</mark> : 강산성 국소 살균·지혈제로 화학적 소작 작용
@@ -704,15 +705,15 @@ flowchart TD
 * Hatemi G, et al. [EULAR recommendations for the management of Behçet's syndrome: 2025 update](https://doi.org/10.1016/j.ard.2026.02.009). Ann Rheum Dis 2026;85(6):1010-1025
 * Hatemi G, et al. [Trial of apremilast for oral ulcers in Behçet's syndrome](https://doi.org/10.1056/NEJMoa1816594) (RELIEF). N Engl J Med 2019;381(20):1918-1928
 * International Team for the Revision of the International Criteria for Behçet's Disease (ITR-ICBD). [The International Criteria for Behçet's Disease (ICBD): a collaborative study of 27 countries on the sensitivity and specificity of the new criteria](https://doi.org/10.1111/jdv.12107). J Eur Acad Dermatol Venereol 2014;28(3):338-347
-* International Study Group for Behçet's Disease. [Criteria for diagnosis of Behçet's disease](https://doi.org/10.1016/0140-6736(90)92643-V). Lancet 1990;335(8697):1078-1080
+* International Study Group for Behçet's Disease. [Criteria for diagnosis of Behçet's disease](https://doi.org/10.1016/0140-6736\(90\)92643-V). Lancet 1990;335(8697):1078-1080
 * Pappas PG, et al. [Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the Infectious Diseases Society of America](https://doi.org/10.1093/cid/civ933). Clin Infect Dis 2016;62(4):e1-e50
 * Workowski KA, et al. [Sexually Transmitted Infections Treatment Guidelines, 2021](https://doi.org/10.15585/mmwr.rr7004a1). MMWR Recomm Rep 2021;70(4):1-187
 * Warnakulasuriya S, et al. [Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer](https://doi.org/10.1111/odi.13704). Oral Dis 2021;27(8):1862-1880
 * European Association of Oral Medicine. [Oral Lichen Planus](https://eaom.eu/education/eaom-handbook/oral-lichen-planus/). EAOM Handbook
 * NICE. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12)
-* Rugo HS, et al. [Prevention of everolimus-related stomatitis in women with hormone receptor-positive, HER2-negative metastatic breast cancer using dexamethasone mouthwash (SWISH): a single-arm, phase 2 trial](https://doi.org/10.1016/S1470-2045(17)30109-2). Lancet Oncol 2017;18(5):654-662
+* Rugo HS, et al. [Prevention of everolimus-related stomatitis in women with hormone receptor-positive, HER2-negative metastatic breast cancer using dexamethasone mouthwash (SWISH): a single-arm, phase 2 trial](https://doi.org/10.1016/S1470-2045\(17\)30109-2). Lancet Oncol 2017;18(5):654-662
 * Alli BY, et al. [Effect of sodium lauryl sulfate on recurrent aphthous stomatitis: a systematic review](https://doi.org/10.1111/jop.12845). J Oral Pathol Med 2019;48(5):358-364
-* Saxen MA, et al. [Sustained relief of oral aphthous ulcer pain from topical diclofenac in hyaluronan: a randomized, double-blind clinical trial](https://doi.org/10.1016/s1079-2104(97)90031-7). Oral Surg Oral Med Oral Pathol Oral Radiol Endod 1997;84(4):356-361
+* Saxen MA, et al. [Sustained relief of oral aphthous ulcer pain from topical diclofenac in hyaluronan: a randomized, double-blind clinical trial](https://doi.org/10.1016/s1079-2104\(97\)90031-7). Oral Surg Oral Med Oral Pathol Oral Radiol Endod 1997;84(4):356-361
 * Spruance SL, et al. [Treatment of recurrent herpes simplex labialis with oral acyclovir](https://doi.org/10.1093/infdis/161.2.185). J Infect Dis 1990;161(2):185-190
 * Spruance SL, et al. [Single-dose, patient-initiated famciclovir: a randomized, double-blind, placebo-controlled trial for episodic treatment of herpes labialis](https://doi.org/10.1016/j.jaad.2006.02.031). J Am Acad Dermatol 2006;55(1):47-53
 * American Academy of Pediatric Dentistry. [Useful Medications for Oral Conditions](https://www.aapd.org/globalassets/media/policies_guidelines/r_usefulmeds25.pdf). The Reference Manual of Pediatric Dentistry 2025-2026. pp. 669-677
