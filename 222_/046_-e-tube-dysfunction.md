@@ -22,13 +22,14 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 갑작스러운 청력 저하, 특히 편측 `돌발성 감각신경성 난청`
+* 갑작스러운 청력 저하에 급성 지속성 현훈·자발 안진·현저한 보행 장애 또는 급성 신경학적 이상 동반 `AICA 경색` `급성 미로 질환`
 * 귀 통증·발열과 함께 귀 뒤 부종·발적, 귓바퀴 돌출, 안면마비, 심한 두통·경부 경직·의식 변화 `급성 유양돌기염` `두개내 합병증`
 * 복시에 심한 두통·동공 확대 동반, 의식 변화 또는 다른 급성 신경학적 이상 `급성 신경계 병변`
 * 비행·잠수 후 발생한 청력 저하, 이명, 지속적 현훈 또는 신경학적 증상 `내이 압력손상` `외림프 누공` `감압병`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
+* **(당일)** 외이·중이 질환으로 설명되지 않는 갑작스러운 청력 저하(편측 또는 양측) `돌발성 감각신경성 난청`
 * **(당일)** 새로 생긴 복시 등 뇌신경 증상 `비인두암` `두개저 병변`
 * 성인에서 상기도 감염으로 설명되지 않는 편측 삼출성 중이염 `비인두암`
 * 편측 귀 충만감에 경부 림프절 종대, 혈성 비루·비출혈 또는 편측 코막힘 동반 `비인두암`
@@ -183,7 +184,7 @@ flowchart TD
 * Weber test : tuning fork(512 ㎐)를 이마 중앙에 대면 이환 귀 쪽에서 더 크게 들림(전음성 난청)
 * Rinne test : 유양돌기에서 귀 앞보다 크게/오래 들림(BC＞AC, Rinne 음성; 전음성 난청 패턴)
   * tuning fork를 유양돌기에 대어 골전도(BC)로 소리를 듣게 하고, 소리가 더 이상 들리지 않게 되면 tuning fork를 즉시 귀 앞쪽으로 옮기고(AC) 환자가 소리를 다시 듣는지 확인
-  * 기도-골도 차이(air-bone gap)가 대략 20\~25 dB 이상일 때 BC＞AC가 되므로 경미한 전음성 난청에서는 정상일 수 있음
+  * 기도-골도 차이(air-bone gap)가 일정 수준 이상이면 BC＞AC가 됨(전환 역치는 연구마다 약 13\~40 dB로 다양함). 경미한 전음성 난청에서는 Rinne 양성(AC＞BC)일 수 있음
 * tympanometry : type B(외이도 용적 정상 시 삼출액, 증가 시 고막 천공·환기관 개통, 감소 시 귀지 전색 등 시사) 또는 type C(중이 음압, 대개 -100 daPa 이하)
   * tympanometry상 중이 음압은 폐쇄성 ETD를 지지하나, 정상 소견만으로 간헐적 ETD를 배제하지 못함 <mark style="color:$info;">\[PLoS One 2018]</mark>
 * 이관기능 정밀검사(의뢰검사) : tubomanometry(TMM), sonotubometry, 9-step inflation-deflation test, pressure chamber test, Eustachian Tube Score(ETS)
@@ -205,7 +206,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">증상에 따른 감별</mark>
 
-<table data-search="false"><thead><tr><th>핵심 증상·상황</th><th>가장 의심되는 질환</th><th>감별 포인트</th></tr></thead><tbody><tr><td>감기 후 귀 막힘, 하품 시 잠깐 뚫림</td><td><strong>폐쇄성 ETD</strong></td><td>tympanometry type B/C, 고막 후퇴</td></tr><tr><td>먹먹함 + 이경에서 귀지 또는 외이도 부종</td><td><strong>귀지 전색, 외이도염</strong></td><td>이경으로 바로 확인; 귀 먹먹함의 흔한 원인</td></tr><tr><td>내 목소리·숨소리가 울려 들림 (autophony), 누우면 호전</td><td><strong>개방성 ETD (PET)</strong></td><td>호흡 동기화 고막 움직임; long time-base tympanometry의 호흡 동기화 변화; sniffing 시 고막 내측 함몰 관찰</td></tr><tr><td>자신의 안구 움직이는 소리·발소리가 머리에서 울림; 큰 소리에 어지럼 유발</td><td><strong>상반고리관 결손 증후군 (SCDS)</strong></td><td>저주파 전음성 난청 유사; 등골근 반사 보존은 이경화증 등 중이 전음성 병변과의 감별에 도움(단독 확진 소견은 아님); VEMP·고해상도 측두골 CT로 확진</td></tr><tr><td>서서히 진행하는 전음성 난청, 고막 정상</td><td><strong>이경화증</strong></td><td>tympanometry type A(또는 As), 등골근 반사 소실</td></tr><tr><td>갑작스러운 편측 청력 저하 ("막힌 느낌"으로 표현하는 경우 흔함)</td><td><strong>돌발성 감각신경성 난청 (SSNHL)</strong></td><td>Weber 건측 편위, Rinne 양성(AC＞BC); 즉시 ENT 의뢰</td></tr><tr><td>편측 먹먹함 + 서서히 진행하는 감각신경성 난청·이명</td><td><strong>청신경초종</strong></td><td>비대칭 감각신경성 난청 시 MRI</td></tr><tr><td>회전성 어지럼 + 이명 + 변동성 난청, 반복</td><td><strong>메니에르병</strong></td><td>episodic vertigo, 저주파 난청 패턴</td></tr><tr><td>턱 통증, 입 벌릴 때 클릭음, 귀 검사 정상</td><td><strong>TMJ dysfunction</strong></td><td>저작근·TMJ 압통, 정상 이경 소견</td></tr><tr><td>비행기·잠수 후 심한 귀 통증·충만감</td><td><strong>기압 유발형 ETD / 압력손상</strong></td><td>고막 충혈·삼출, 평소에는 정상</td></tr><tr><td>리듬성 클릭성 이명</td><td><strong>구개 진전(palatal tremor/myoclonus), 중이 근간대경련</strong></td><td>구개·고막의 리듬성 움직임 확인; PET의 호흡 동기화 움직임 및 혈관성 박동성 이명과 감별</td></tr><tr><td>박동성 이명 ("심장 소리가 들림")</td><td><strong>혈관성 원인</strong> (부신경절종(glomus), 경막 동정맥루(dAVF), 특발성 두개내압 상승, S상 정맥동 게실·결손 등)</td><td>pulsatile tinnitus = red flag; 혈관성·두개저 병변을 포함한 원인 평가 필요 - 이비인후과/신경영상의학적 판단에 따라 CTA/MRA/CTV/MRV, 측두골 CT 등 적절한 영상검사 선택</td></tr><tr><td>성인 지속 편측 충만감 + OME (URI 무관)</td><td><strong>비인두 종양 (NPC 포함)</strong></td><td>비인두 내시경, 영상 검사 필요</td></tr><tr><td>귀는 정상인데 어지럼 + 불안 + 과호흡</td><td><strong>불안 장애 / 신체화 증폭</strong></td><td>정상 이경·청력 검사, 공황 증상 동반</td></tr><tr><td>저음 이명 + 충만감 + 경미한 어지럼 (초기)</td><td><strong>초기 메니에르 / 달팽이 수종</strong></td><td>연속 청력 검사로 추적</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th>핵심 증상·상황</th><th>가장 의심되는 질환</th><th>감별 포인트</th></tr></thead><tbody><tr><td>감기 후 귀 막힘, 하품 시 잠깐 뚫림</td><td><strong>폐쇄성 ETD</strong></td><td>tympanometry type B/C, 고막 후퇴</td></tr><tr><td>먹먹함 + 이경에서 귀지 또는 외이도 부종</td><td><strong>귀지 전색, 외이도염</strong></td><td>이경으로 바로 확인; 귀 먹먹함의 흔한 원인</td></tr><tr><td>내 목소리·숨소리가 울려 들림 (autophony), 누우면 호전</td><td><strong>개방성 ETD (PET)</strong></td><td>호흡 동기화 고막 움직임; long time-base tympanometry의 호흡 동기화 변화; sniffing 시 고막 내측 함몰 관찰</td></tr><tr><td>자신의 안구 움직이는 소리·발소리가 머리에서 울림; 큰 소리에 어지럼 유발</td><td><strong>상반고리관 결손 증후군 (SCDS)</strong></td><td>저주파 전음성 난청 유사; 등골근 반사 보존은 이경화증 등 중이 전음성 병변과의 감별에 도움(단독 확진 소견은 아님); VEMP·고해상도 측두골 CT로 확진</td></tr><tr><td>서서히 진행하는 전음성 난청, 고막 정상</td><td><strong>이경화증</strong></td><td>tympanometry type A(또는 As), 등골근 반사 소실</td></tr><tr><td>갑작스러운 편측 청력 저하 ("막힌 느낌"으로 표현하는 경우 흔함)</td><td><strong>돌발성 감각신경성 난청 (SSNHL)</strong></td><td>Weber 건측 편위, Rinne 양성(AC＞BC)이 전형적; 당일 이비인후과 의뢰(급성 지속성 현훈·신경학적 이상 등 동반 시 즉시 응급 의뢰)</td></tr><tr><td>편측 먹먹함 + 서서히 진행하는 감각신경성 난청·이명</td><td><strong>청신경초종</strong></td><td>비대칭 감각신경성 난청 시 MRI</td></tr><tr><td>회전성 어지럼 + 이명 + 변동성 난청, 반복</td><td><strong>메니에르병</strong></td><td>episodic vertigo, 저주파 난청 패턴</td></tr><tr><td>턱 통증, 입 벌릴 때 클릭음, 귀 검사 정상</td><td><strong>TMJ dysfunction</strong></td><td>저작근·TMJ 압통, 정상 이경 소견</td></tr><tr><td>비행기·잠수 후 심한 귀 통증·충만감</td><td><strong>기압 유발형 ETD / 압력손상</strong></td><td>고막 충혈·삼출, 평소에는 정상</td></tr><tr><td>리듬성 클릭성 이명</td><td><strong>구개 진전(palatal tremor/myoclonus), 중이 근간대경련</strong></td><td>구개·고막의 리듬성 움직임 확인; PET의 호흡 동기화 움직임 및 혈관성 박동성 이명과 감별</td></tr><tr><td>박동성 이명 ("심장 소리가 들림")</td><td><strong>혈관성 원인</strong> (부신경절종(glomus), 경막 동정맥루(dAVF), 특발성 두개내압 상승, S상 정맥동 게실·결손 등)</td><td>pulsatile tinnitus = red flag; 혈관성·두개저 병변을 포함한 원인 평가 필요 - 이비인후과/신경영상의학적 판단에 따라 CTA/MRA/CTV/MRV, 측두골 CT 등 적절한 영상검사 선택</td></tr><tr><td>성인 지속 편측 충만감 + OME (URI 무관)</td><td><strong>비인두 종양 (NPC 포함)</strong></td><td>비인두 내시경, 영상 검사 필요</td></tr><tr><td>귀는 정상인데 어지럼 + 불안 + 과호흡</td><td><strong>불안 장애 / 신체화 증폭</strong></td><td>정상 이경·청력 검사, 공황 증상 동반</td></tr><tr><td>저음 이명 + 충만감 + 경미한 어지럼 (초기)</td><td><strong>초기 메니에르 / 달팽이 수종</strong></td><td>연속 청력 검사로 추적</td></tr></tbody></table>
 
 {% hint style="warning" %}
 **ETD와 혼동하기 쉬운 질환**
@@ -220,7 +221,7 @@ flowchart TD
 **"귀가 막혔어요, 먹먹해요"**
 
 * 내 목소리·숨소리가 머리 안에서 울리나요? → **개방성 ETD(PET)** 의심 (SCDS 등 감별 필요)
-* 갑자기 청력이 뚝 떨어졌나요? → **돌발성 감각신경성 난청(SSNHL)** 먼저 배제 (즉시 의뢰)
+* 갑자기 청력이 뚝 떨어졌나요? → **돌발성 감각신경성 난청(SSNHL)** 먼저 배제 (당일 의뢰; 급성 지속성 현훈·신경학적 이상 등 동반 시 즉시 응급 의뢰) <mark style="color:$info;">\[NICE NG98; GRACE-3 2023]</mark>
 * 회전성 어지럼이 같이 있나요? → **메니에르병 / 미로 질환** 고려
 * 턱이 아프거나 입 벌릴 때 딱 소리 나나요? → **TMJ dysfunction** 가능성 고려
 * 박동성 이명("심장 뛰는 소리")이 들리나요? → **혈관성 원인** (vascular evaluation 필요)
@@ -482,7 +483,8 @@ PET 환자는 autophony를 일시적으로 줄이려고 반복적으로 코를 �
 >
 > * 치료 후 **3\~4주가 지나도 귀 막힘·충만감이 호전되지 않는** 경우
 > * 귀 통증이 **점점 심해지거나 발열이 동반**되는 경우 - 급성 중이염 합병 가능, 즉시 내원
-> * **청력이 갑자기 떨어지거나 어지럼증이 심해지는** 경우 - 즉시 내원
+> * **청력이 갑자기 떨어지는** 경우 - 당일 이비인후과 진료(당일 진료가 어려우면 응급실)
+> * 갑작스러운 청력 저하와 함께 **심한 어지럼이 계속되거나, 걷기 어렵거나, 얼굴·팔다리 마비·말하기 어려움** 등이 생기는 경우 - 즉시 응급실
 > * 한쪽 귀에서만 증상이 **수 주 이상 지속**되는 경우 - 비인두암 등 기저 질환 배제 필요
 > * 치료 중 **귀에서 분비물**이 나오는 경우
 
@@ -505,6 +507,8 @@ PET 환자는 autophony를 일시적으로 줄이려고 반복적으로 코를 �
 * \[World J Otorhinolaryngol Head Neck Surg 2019] [Bance M, et al. Patulous Eustachian tube (PET), a practical overview. World J Otorhinolaryngol Head Neck Surg. 2019;5(3):137-142.](https://doi.org/10.1016/j.wjorl.2019.08.003) - 개방성 ETD의 진단 검사와 치료
 * \[CMAJ 2025] [Pradhan A, et al. Eustachian tube dysfunction in adults. CMAJ. 2025;197(37):E1227.](https://doi.org/10.1503/cmaj.250163) - 일차진료의 성인 ETD 평가와 초기 관리 요약
 * \[Cochrane 2025] [Swords C, et al. Balloon dilatation of the Eustachian tube for obstructive Eustachian tube dysfunction in adults. Cochrane Database Syst Rev. 2025;2:CD013429.](https://doi.org/10.1002/14651858.CD013429.pub2) - 단기 효과와 장기 효과·안전성의 근거 한계
+* \[NICE NG98] [NICE. Hearing loss in adults: assessment and management. NICE guideline NG98. 2018.](https://www.nice.org.uk/guidance/ng98) - 외이·중이 질환으로 설명되지 않는 갑작스러운 청력 저하의 24시간 이내 평가
+* \[GRACE-3 2023] [Edlow JA, et al. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute dizziness and vertigo in the emergency department. Acad Emerg Med. 2023;30(5):442-486.](https://pubmed.ncbi.nlm.nih.gov/37166022/) - 급성 전정증후군에서 새 청력 저하와 AICA 경색 감별
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
@@ -580,7 +584,8 @@ PET 환자는 autophony를 일시적으로 줄이려고 반복적으로 코를 �
 #### <mark style="color:$primary;">이럴 때는 즉시 병원을 방문하세요</mark>
 
 * 발열과 함께 귀 통증이 점점 심해지는 경우
-* 청력이 갑자기 떨어지거나 어지럼증이 심한 경우
+* 갑작스러운 청력 저하와 함께 심한 어지럼이 계속되거나, 걷기 어렵거나, 얼굴·팔다리 마비·말하기 어려움 등이 생기는 경우
+* 청력이 갑자기 떨어지는 경우 - 당일 이비인후과 진료를 받으십시오. 당일 진료가 어려우면 응급실을 방문하십시오.
 * 비행기 탑승이나 잠수 후 청력이 떨어지거나 어지럽고 귀가 울리는 경우
 
 #### <mark style="color:$primary;">이럴 때는 진료 예약을 하세요</mark>

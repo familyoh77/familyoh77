@@ -108,9 +108,9 @@
 * 고막 소견 : retracted 또는 neutral position, 운동성 감소, 불투명, 색깔 변화, air-fluid level·bubble
 * pneumatic otoscopy : 1차 진단 도구 - 고막 운동성 감소 확인
 * 고막운동성계측(tympanometry) : 진단이 불확실할 때 시행; 정상 외이도 용적을 동반한 type B는 MEE 지지
-* 청력 검사 : OME가 의심되면 3개월을 기다리지 않고 연령에 맞는 청력 검사를 시행 <mark style="color:$info;">\[NICE 2023]</mark>
+* 청력 검사 : OME가 의심되면 3개월을 기다리지 않고 연령에 맞는 청력 검사를 시행 <mark style="color:$info;">\[NICE NG233]</mark>
   * 각 귀의 청력 저하 여부, 편측/양측 여부, 일상생활(언어·학습·행동)에 미치는 영향 확인
-  * 청력 저하가 있으면 3개월 후 재평가(양측 OME는 권고, 편측은 고려) <mark style="color:$info;">\[NICE 2023]</mark>
+  * 청력 저하가 있으면 3개월 후 재평가(양측 OME는 권고, 편측은 고려) <mark style="color:$info;">\[NICE NG233]</mark>
   * MEE가 ≥3개월 지속되거나, 언어 지연·학습 장애가 있거나 고위험군(☞ 아래 '조기 조치 대상자')이면 반드시 청력 검사 <mark style="color:$info;">\[AAO-HNSF 2016]</mark>
 
 ## <mark style="color:$warning;">Management</mark>
@@ -118,7 +118,7 @@
 ### <mark style="color:orange;">치료 방침</mark>
 
 * 아래 관찰·수술 기준은 주로 소아 OME에 적용 (성인 지속성 편측 OME는 이비인후과 평가)
-* 진단 시 청력·기능을 평가하고, OME 단독이고 고위험 인자·중대한 생활 영향·고막 구조 변화가 없으면 약물 요법 없이 경과 관찰 <mark style="color:$info;">\[NICE 2023; AAO-HNSF 2016]</mark>
+* 진단 시 청력·기능을 평가하고, OME 단독이고 고위험 인자·중대한 생활 영향·고막 구조 변화가 없으면 약물 요법 없이 경과 관찰 <mark style="color:$info;">\[NICE NG233; AAO-HNSF 2016]</mark>
   * 관찰 기간은 삼출액 발생 시점을 알면 발생일부터, 모르면 진단일부터 약 3개월
   * 이미 3개월 이상 지속된 OME는 관찰을 다시 시작하지 않고 현재 청력·증상·고막 상태에 따라 치료 결정
   * 3개월 시점에 고막 상태·청력·언어 발달을 재평가하여 추가 치료 결정
@@ -151,14 +151,14 @@
 
 * 자가 통기법 (Autoinflation) : 협조 가능한 소아에서 관찰 기간 중 고려하는 비침습적 선택지; 연령 기준과 함께 정확한 동작 수행 가능 여부를 확인
   * 풍선형 장치(예: [Otovent](https://www.youtube.com/watch?v=O5Y_bUqmQ1o)) : 제품 안내에 따라 3세 이상에서 사용
-    * 단기적으로 OME 지속·질환 관련 삶의 질에 도움이 될 가능성은 있으나, 청력 정상화 효과는 불확실 <mark style="color:$info;">\[Cochrane 2023; NICE 2023]</mark>. 불편감·이통과 시행 부담을 설명
+    * 단기적으로 OME 지속·질환 관련 삶의 질에 도움이 될 가능성은 있으나, 청력 정상화 효과는 불확실 <mark style="color:$info;">\[Cochrane 2023; NICE NG233]</mark>. 불편감·이통과 시행 부담을 설명
     * Otovent는 감기·상기도 감염·급성 귀 감염 중에는 사용하지 않음
     * 장치 사용법에 따라 보통 하루 2\~3회 시행; 통증·어지럼 발생 시 중단하고 평가
 * 하품·삼킴은 중이 압력 조절에 도움이 될 수 있음
 * 껌 씹기나 일반 Valsalva 수기는 효과 근거가 없어 풍선 장치(자가 통기)의 대체 방법으로 권하지 않음
 * 난청 지원 장치 : 청각 환경 개선과 함께 보청기 또는 골전도 청각기기 고려
   * 관찰 중 난청이 지속될 때, 수술을 기다리거나 원하지 않을 때에도 선택 가능
-  * 청력 변동·이루·착용 가능성에 따라 청각 전문가와 결정 <mark style="color:$info;">\[NICE 2023]</mark>
+  * 청력 변동·이루·착용 가능성에 따라 청각 전문가와 결정 <mark style="color:$info;">\[NICE NG233]</mark>
 
 #### <mark style="color:$primary;">난청 동반 유소아 삼출 중이염 - 청각 환경 개선</mark>
 
@@ -186,8 +186,8 @@
   * 단순 고막절개술만으로 장기 환기 효과를 기대하기 어려움
 * 튜브 삽입 시 아데노이드절제술 병행
   * AAO-HNSF 2016·2022 : ≥4세에서 병행 고려; ＜4세는 별도 적응증(코막힘·아데노이드 감염 등)이 없으면 병행하지 않음. 튜브 재삽입 자체는 이 조건을 대신하지 않음
-  * NICE 2023 : 튜브 수술 시 동반 절제를 더 넓게 고려하되 구개 이상이 있으면 별도 판단. 구개열·점막하 구개열·구개인두 기능 부전은 수술 전 전문 평가
-* 수술 6주 후에 청력 검사 <mark style="color:$info;">\[NICE 2023]</mark>
+  * NICE NG233 : 튜브 수술 시 동반 절제를 더 넓게 고려하되 구개 이상이 있으면 별도 판단. 구개열·점막하 구개열·구개인두 기능 부전은 수술 전 전문 평가
+* 수술 6주 후에 청력 검사 <mark style="color:$info;">\[NICE NG233]</mark>
 * 튜브 삽입 후 3개월 이내 귀 상태 확인, 이후 튜브 배출까지 정기 추적 <mark style="color:$info;">\[AAO-HNSF 2022]</mark>
 
 ***
@@ -228,7 +228,7 @@ flowchart TD
 >
 > _관찰 3개월은 삼출액 발생 시점(모르면 진단일)부터 계산하며, 이미 3개월 이상 지속된 경우 바로 재평가 단계로 진행._
 
-<p align="center"><strong>소아 삼출 중이염 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AAO-HNSF OME 지침 2016; AAO-HNSF 고막튜브 지침 2022; NICE 2023)</mark></em></p>
+<p align="center"><strong>소아 삼출 중이염 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AAO-HNSF OME 지침 2016; AAO-HNSF 고막튜브 지침 2022; NICE NG233)</mark></em></p>
 
 ***
 
@@ -478,7 +478,7 @@ flowchart TD
 * 활동성 이루 때는 오염된 물 노출에 주의
   * 장기적으로 튜브가 있다는 이유만으로 일상적인 귀마개·수영 제한을 일률적으로 권고하지 않음 <mark style="color:$info;">\[AAO-HNSF 2022]</mark>
   * 수술 직후에는 수술팀의 지시를 따름
-  * NICE 2023은 첫 2주간 물 노출 주의를 권고. 반복 이루·물 유입 시 통증·깊은 잠수 등은 별도 평가
+  * NICE NG233은 고막튜브 삽입 후 첫 2주간 물 노출 주의를 권고. 반복 이루·물 유입 시 통증·깊은 잠수 등은 별도 평가
 
 **부작용**
 
@@ -560,7 +560,7 @@ flowchart TD
 ### <mark style="color:orange;">임상 근거</mark>
 
 * \[AAO-HNSF 2016] [Rosenfeld RM, et al. Clinical practice guideline: otitis media with effusion (update). Otolaryngol Head Neck Surg. 2016;154(1 Suppl):S1-S41.](https://doi.org/10.1177/0194599815623467) - OME의 진단·청력 검사·관찰 기간과 고위험군
-* \[NICE 2023] [NICE. Otitis media with effusion in under 12s. NICE guideline NG233. 2023.](https://www.nice.org.uk/guidance/ng233) - 초기 청력 평가·3개월 재평가, 청각기기·자가 통기와 튜브·아데노이드 수술
+* \[NICE NG233] [NICE. Otitis media with effusion in under 12s. NICE guideline NG233. 2023.](https://www.nice.org.uk/guidance/ng233) - 초기 청력 평가·3개월 재평가, 청각기기·자가 통기와 튜브·아데노이드 수술
 * \[AAO-HNSF 2022] [Rosenfeld RM, et al. Clinical practice guideline: tympanostomy tubes in children (update). Otolaryngol Head Neck Surg. 2022;166(1 Suppl):S1-S55.](https://doi.org/10.1177/01945998211065662) - 튜브 삽입 적응증(OME·rAOM), 아데노이드 병행, 튜브 이루의 국소 항생제와 추적·재삽입
 * \[AAP 2013] [Lieberthal AS, et al. The diagnosis and management of acute otitis media. Pediatrics. 2013;131(3):e964-e999.](https://doi.org/10.1542/peds.2012-3488) - rAOM 정의와 AOM 진단·치료 기준
 * \[NEJM 2021] [Hoberman A, et al. Tympanostomy Tubes or Medical Management for Recurrent Acute Otitis Media. N Engl J Med. 2021;384(19):1789-1799.](https://doi.org/10.1056/NEJMoa2027278) - 6\~35개월 rAOM에서 튜브 삽입과 약물 치료의 2년 AOM 발생률 비교
