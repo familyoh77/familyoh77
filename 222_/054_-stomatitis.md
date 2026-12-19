@@ -82,12 +82,12 @@
 * **입안 칸디다증(아구창)** : 아프타 궤양과 감별이 필요한 흔한 질환 (☞ [입안 칸디다증](055_-oral-candidiasis.md))
   * 위험요인 : 스테로이드 흡입제 사용, 당뇨, 항생제 복용, 고령, 틀니 착용
   * 위막성은 흰색 위막(반점)이 특징이나 닦아내면 벗겨지며 그 아래 발적이 남음(아프타 궤양은 닦이지 않는 궤양)
-  * 홍반성(위축성)·의치성 칸디다증은 막 없이 발적·작열감만 보일 수 있음
-  * 항진균제(nystatin 또는 fluconazole)에 빠르게 반응
-* **재발성 아프타 궤양 + 복통/설사/체중 감소** 동반 시 → 크론병, 셀리악병, neutropenia 감별 검사 시행 (CBC, 철분/B12/엽산, 필요시 의뢰)
-* **구강 편평태선(OLP) - 미란형(Erosive OLP)** : <mark style="background-color:red;">구강 잠재적 악성 질환</mark>
-  * <mark style="background-color:red;">악성 전환의 절대 위험은 낮으나 미란·홍반형, 혀 병변, 흡연·음주가 동반되면 상대적으로 높음</mark>
-  * <mark style="background-color:red;">구강내과에서 대개 6\~12개월 간격으로 추적하고, 지속 궤양·경결·융기·출혈 등 변화가 있으면 조기 생검</mark>
+  * 홍반성(위축성)·의치성 칸디다증은 위막 없이 발적·작열감만 보일 수 있음
+  * nystatin 또는 fluconazole 등 항진균제에 빠르게 반응
+* **재발성 아프타 궤양** : 복통/설사/체중 감소 동반 시 크론병, 셀리악병, neutropenia 감별 검사 시행 (CBC, 철분/B12/엽산, 필요시 의뢰)
+* **구강 편평태선(OLP) - 미란형(Erosive OLP)** : 구강 잠재적 악성 질환
+  * 악성 전환의 절대 위험은 낮으나 미란·홍반형, 혀 병변, 흡연·음주가 동반되면 상대적으로 높음
+  * 구강내과에서 6\~12개월 간격으로 추적하고, 지속 궤양·경결·융기·출혈 등 변화가 있으면 조기 생검
 
 ## <mark style="color:green;">외상성 구강 궤양 (Traumatic Oral Ulcer)</mark>
 
@@ -101,24 +101,23 @@
 ### <mark style="color:orange;">일반 사항</mark>
 
 * 볼 및 입술 안쪽 점막, 혀 측면·아랫면의 심한 통증을 동반하는 황백색\~회색 위막의 단일 또는 다발성 둥근 궤양
-* 동의어 : aphthous stomatitis, canker sore, 재발성 아프타성 구내염(Recurrent Aphthous Stomatitis, RAS)
 * 유병률 : 가장 흔한 구강 점막 질환으로, 일반 인구의 약 20%(보고에 따라 5\~25%)
+* 동의어 : aphthous stomatitis, canker sore
+* **재발성 아프타성 구내염**(Recurrent Aphthous Stomatitis, RAS) : 아프타 궤양이 반복되는 질환
+  * 전신 질환이 없는 특발성 형태를 말함
+  * 베체트병, IBD, 영양 결핍 등에 동반된 아프타 유사 궤양과 구분 필요 - 생식기 궤양, 눈·피부 병변, 소화기 증상 여부 확인
 
-**경과 및 임상 아형**
+##### <mark style="color:cyan;">경과 및 임상 아형</mark>
 
-<table><thead><tr><th width="122">아형</th><th width="82">빈도</th><th width="115">크기</th><th width="192">경과</th><th>특징</th></tr></thead><tbody><tr><td><strong>Minor</strong><br>(소아프타)</td><td>약 80~85%</td><td>＜10 ㎜</td><td>7~14일, 흉터 없이 치유</td><td>가장 흔한 형태</td></tr><tr><td><strong>Major</strong><br>(대아프타)</td><td>약 10~15%</td><td>＞10 ㎜</td><td>수 주~수개월, 흉터(scarring) 가능</td><td>깊고 불규칙한 경계; 베체트병·크론병 감별 필요</td></tr><tr><td><strong>Herpetiform</strong><br>(포진형)</td><td>약 5~10%</td><td>1~3 ㎜,<br>수십 개 군집</td><td>1~2주</td><td>HSV와 무관하나 형태 유사; 합쳐져 큰 궤양 형성 가능</td></tr></tbody></table>
+<table><thead><tr><th width="122">아형</th><th width="97">빈도</th><th width="112">크기</th><th width="186">경과</th><th>특징</th></tr></thead><tbody><tr><td><strong>Minor</strong><br>(소아프타)</td><td>80~85%</td><td>＜10 ㎜</td><td>7~14일, 흉터 없이 치유</td><td>가장 흔한 형태</td></tr><tr><td><strong>Major</strong><br>(대아프타)</td><td>10~15%</td><td>＞10 ㎜</td><td>수 주~수개월, 흉터(scarring) 가능</td><td>깊고 불규칙한 경계; 베체트병·크론병 감별 필요</td></tr><tr><td><strong>Herpetiform</strong><br>(포진형)</td><td>5~10%</td><td>1~3 ㎜,<br>수십 개 군집</td><td>1~2주</td><td>HSV와 무관하나 형태 유사; 합쳐져 큰 궤양 형성 가능</td></tr></tbody></table>
 
-* Complex aphthosis : 거의 연속적으로 ≥3개의 구강 아프타가 존재하거나, 베체트병 없이 구강·생식기 아프타가 반복되는 경우
-* 신체 다른 부위의 궤양·눈·피부 병변 여부를 확인(베체트병 등 감별)
+* **Complex aphthosis** : 거의 연속적으로 ≥3개의 구강 아프타가 존재하거나, 베체트병 없이 구강·생식기 아프타가 반복되는 경우
 
-### <mark style="color:orange;">원인</mark>
+### <mark style="color:orange;">원인 및 위험인자</mark>
 
-* 정확한 원인은 불명; 여러 요소가 복합적으로 관여
-* 유전적 소인(가족력 약 40%), 점막 국소 면역 이상(Th1·TNF-α 매개 세포성 면역)에 국소 외상·스트레스 등 유발 요인이 더해져 발생하는 것으로 추정
-
-#### <mark style="color:$primary;">위험인자</mark>
-
-* 유전
+* 정확한 원인은 불명
+  * 점막 국소 면역 이상(Th1·TNF-α 매개 세포성 면역)에 유발 요인이 더해져 발생하는 것으로 추정
+* 유전 : 가족력 약 40%
 * 국소 외상 : 치아, 틀니, 칫솔
 * sodium lauryl sulfate(SLS) 함유 치약 : SLS 무함유 치약 사용 시 궤양 수·기간·통증 감소가 보고됨 <mark style="color:$info;">\[J Oral Pathol Med 2019]</mark>
 * 특정 음식(음식 과민)
