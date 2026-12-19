@@ -308,7 +308,7 @@ _&#xCF69;다래끼가 줄어든 뒤에도 동반 눈꺼풀염·MGD 관리가 필
 * Thermal pulsation(예: LipiFlow 등 기기) : meibomian gland 가온·압출을 통한 개방
 * Meibomian gland probing : 폐쇄가 뚜렷한 경우 탐침을 이용한 물리적 개통
 * BlephEx 등 기계적 눈꺼풀 가장자리 디브리망 : 딱지·biofilm 제거 목적의 전문 시술; 근거 수준은 제한적
-* MGD에서는 온찜질, 눈꺼풀 위생, 항염증 치료와 IPL·thermal treatment 등 다양한 치료를 환자 표현형에 맞추어 선택 <mark style="color:$info;">\[Am J Ophthalmol 2025]</mark>
+* MGD에서는 온찜질, 눈꺼풀 위생, 항염증 치료와 IPL·thermal treatment 등 다양한 치료를 환자 표현형에 맞추어 선택 <mark style="color:$info;">\[Am J Ophthalmol 2025b]</mark>
 * 전문 시술은 직접 비교 및 장기 효과 근거가 제한적이며, 대부분 안과 전문의 시행
 
 ***
@@ -430,7 +430,7 @@ _&#xCF69;다래끼가 줄어든 뒤에도 동반 눈꺼풀염·MGD 관리가 필
 ### <mark style="color:orange;">임상 근거</mark>
 
 * \[Ophthalmology 2024a] [Lin A, et al. Blepharitis Preferred Practice Pattern®. Ophthalmology. 2024;131(4):P50-P86.](https://www.aaojournal.org/article/S0161-6420\(24\)00008-3/fulltext) - 눈꺼풀염·MGD 치료 및 전신 약제의 선택적 사용
-* \[Am J Ophthalmol 2025] [Jones L, et al. TFOS DEWS III: Management and Therapy. Am J Ophthalmol. 2025;279:289-386.](https://doi.org/10.1016/j.ajo.2025.05.039) - 원인 기전에 따른 눈마름증·MGD 치료
+* \[Am J Ophthalmol 2025b] [Jones L, et al. TFOS DEWS III: Management and Therapy. Am J Ophthalmol. 2025;279:289-386.](https://doi.org/10.1016/j.ajo.2025.05.039) - 원인 기전에 따른 눈마름증·MGD 치료
 * \[JAMA Ophthalmol 2023] [Upaphong P, et al. Pulsed Oral Azithromycin vs 6-Week Oral Doxycycline for Moderate to Severe Meibomian Gland Dysfunction: A Randomized Clinical Trial. JAMA Ophthalmol. 2023;141(5):423-429.](https://doi.org/10.1001/jamaophthalmol.2023.0302) - 중등도\~중증 MGD에서 두 경구 항생제의 효과·내약성 비교
 * \[NEJM 2018] [Dry Eye Assessment and Management Study Research Group. n-3 Fatty Acid Supplementation for the Treatment of Dry Eye Disease. N Engl J Med. 2018;378:1681-1690.](https://doi.org/10.1056/NEJMoa1709691) - DREAM trial; 오메가-3 보충의 효과 평가
 * \[JAMA Ophthalmol 2024] [Eom Y, et al. Re-Esterified Triglyceride ω-3 Fatty Acids in Dry Eye Disease With Meibomian Gland Dysfunction: A Randomized Clinical Trial. JAMA Ophthalmol. 2024;142(7):617-624.](https://doi.org/10.1001/jamaophthalmol.2024.1482) - 국내 다기관 무작위시험; 오메가-3 보충의 효과 평가

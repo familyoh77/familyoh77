@@ -79,14 +79,14 @@
 
 * 세균성 결막염에서 항균제 점안 후 24\~48시간이 지나도 호전이 없거나 반복되는 충혈
 * 반복되는 단안 충혈, 재발성 다래끼·같은 위치에 재발하는 콩다래끼, 장기간 지속되는 눈꺼풀 병변 `피지선암`
-* 안압 검사 없이 수 주 이상 corticosteroid 점안을 지속하는 경우 `스테로이드 유발 안압 상승·녹내장`
+* 안압 확인 없이 corticosteroid 점안을 10일 이상 지속하거나 반복 처방하는 경우 `스테로이드 유발 안압 상승·녹내장`
 
 ## <mark style="color:green;">인공눈물과 눈마름증(안구건조증) 약제</mark>
 
 * 인공눈물은 눈마름증, 경미한 자극성 충혈, 바이러스·알레르기 결막염의 증상 완화에 사용
 * 1회 1방울이면 충분하며, 제품별 용법과 증상에 따라 사용 횟수를 조절함
 * 잦은 장기 사용이나 안구 표면 손상이 있으면 무보존제 제제를 우선 고려
-* 눈물막 불안정·염증·눈꺼풀 및 마이봄샘기능장애(Meibomian gland dysfunction, MGD)·신경감각 이상 등 환자별 원인에 맞추어 눈물 보충·보존·분비 자극과 원인 치료를 조합하며, 수성층 결핍형·증발과다형의 이분법만으로 치료하지 않음 <mark style="color:$info;">\[Am J Ophthalmol 2025]</mark>
+* 눈물막 불안정·염증·눈꺼풀 및 마이봄샘기능장애(Meibomian gland dysfunction, MGD)·신경감각 이상 등 환자별 원인에 맞추어 눈물 보충·보존·분비 자극과 원인 치료를 조합하며, 수성층 결핍형·증발과다형의 이분법만으로 치료하지 않음 <mark style="color:$info;">\[Am J Ophthalmol 2025b]</mark>
 * [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701\&sno=1\&mtgMtrRegSno=0003) : 건성안증후군에 사용하는 일회용 인공누액제는 동일 기전 내에서의 1종만 인정하며, 동 인정기준 이외에는 약값 전액을 환자가 부담토록 함.
   * [히알루론산나트륨 점안제 급여 대상](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20241201\&sno=3\&mtgMtrRegSno=0005) : 쇼그렌증후군, 피부점막안증후군(스티븐스-존슨증후군), 건성안증후군과 같은 내인성질환에 의한 각결막상피장애. 다만, 수술 후, 약제성, 외상, 콘텍트렌즈 착용 등 외인성 질환 이후 지속되는 내인성 각결막상피장애로 진단된 경우도 포함. 일회용 점안제는 1일 당 최대 6관 이내로 인정. 다만, 쇼그렌증후군, 피부점막안증후군(스티븐스-존슨증후군), 이식편대숙주병으로 인한 건성안증후군은 예외로 함
 
@@ -478,7 +478,7 @@ doxycycline 금기([<mark style="color:blue;">모노신정</mark>](https://www.h
 * \[Ann Emerg Med 2024] [Green SM, et al. Use of Topical Anesthetics in the Management of Patients With Simple Corneal Abrasions: Consensus Guidelines From the American College of Emergency Physicians. Ann Emerg Med. 2024;83(5):477-489.](https://doi.org/10.1016/j.annemergmed.2024.01.004) - 엄격히 선별된 성인의 단순 각막찰과상에서 국소 마취제의 24시간 제한 공급에 관한 ACEP 합의 권고
 * \[Ophthalmology 2024a] [Lin A, et al. Blepharitis Preferred Practice Pattern®. Ophthalmology. 2024;131(4):P50-P86.](https://www.aaojournal.org/article/S0161-6420\(24\)00008-3/fulltext) - 눈꺼풀염·MGD 치료 및 전신 약제의 선택적 사용 (AAO 2023년 발표, 2024년 게재)
 * \[Ophthalmology 2024b] [Cheung AY, et al. Conjunctivitis Preferred Practice Pattern. Ophthalmology. 2024;131(4):P134-P204.](https://www.aaojournal.org/article/S0161-6420\(24\)00009-5/fulltext) - 결막염의 진단·항생제 및 스테로이드 사용 원칙
-* \[Am J Ophthalmol 2025] [Jones L, et al. TFOS DEWS III: Management and Therapy. Am J Ophthalmol. 2025;279:289-386.](https://doi.org/10.1016/j.ajo.2025.05.039) - 원인 기전에 따른 눈마름증·MGD 치료
+* \[Am J Ophthalmol 2025b] [Jones L, et al. TFOS DEWS III: Management and Therapy. Am J Ophthalmol. 2025;279:289-386.](https://doi.org/10.1016/j.ajo.2025.05.039) - 원인 기전에 따른 눈마름증·MGD 치료
 * \[AAO 2014] [White ML, Chodosh J. Herpes Simplex Virus Keratitis: A Treatment Guideline. American Academy of Ophthalmology. 2014.](https://www.aao.org/education/clinical-statement/herpes-simplex-virus-keratitis-treatment-guideline) - HSV 각막염의 치료·재발 예방; 용량은 [Appendix VI](https://www.aao.org/asset.axd?id=36d44a57-18f4-4017-8ca9-f5fa6e3369fb) 참조; 국내 경구제 허가와 구분
 * \[CDC 2021] [Workowski KA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep. 2021;70(4):1-187.](https://www.cdc.gov/mmwr/volumes/70/rr/rr7004a1.htm) - 임균·클라미디아 결막염과 신생아 감염의 전신 치료
 * \[AAO 2025] [Marmor MF, et al. Special AAO Report: Recommendations on Screening for Hydroxychloroquine Retinopathy (2025 Revision). Ophthalmology. 2026;133:439-450.](https://doi.org/10.1016/j.ophtha.2025.11.001) - hydroxychloroquine 용량과 망막병증 선별검사

@@ -39,7 +39,7 @@
 #### <mark style="color:$primary;">눈물 생성 부족/감소 (ADDE)</mark>
 
 * 눈물샘 기능 부전으로 수성 눈물 생성 감소
-* 유발 요인 : androgen 감소(고령), 눈물샘 결함·침윤(사르코이드증, 림프종 등), Sjögren syndrome, 이식편대숙주병(GVHD), Stevens-Johnson syndrome, RA, 당뇨병, 눈 수술(예: blepharoplasty, 백내장 수술, 시력 교정술)
+* 유발 요인 : androgen 감소(고령), 눈물샘 결함·침윤(사르코이드증, 림프종 등), 쇼그렌병(Sjögren disease, SjD) <mark style="color:$info;">\[Nat Rev Rheumatol 2025]</mark>, 이식편대숙주병(GVHD), Stevens-Johnson syndrome, RA, 당뇨병, 눈 수술(예: blepharoplasty, 백내장 수술, 시력 교정술)
 * 유발 약물
   * 항콜린 작용 : 항히스타민제, 항콜린제
   * 정신신경계 : 항우울제, 항불안제·항정신병제
@@ -100,7 +100,7 @@
 * 인공눈물 등 1차 치료로 4\~6주 내 호전 없음 `난치성 DED`
 * 적절한 1차 치료에도 지속되는 충혈·안구 표면 염색 소견 `안구 표면 염증`
 * 각막 염색 소견에 비해 통증이 현저히 심함 `신경병증성 각막통증`
-* 구강건조, 반복되는 침샘종창, 관절통·피로 등 동반 `Sjögren syndrome`
+* 구강건조, 반복되는 침샘종창, 관절통·피로 등 동반 `쇼그렌병`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -121,7 +121,7 @@
 * Schirmer I 검사(점안마취 없이) : 5분 후 젖은 길이 ≤5 ㎜이면 수성 눈물 결핍 기전을 시사함(DED 자체의 필수 확진 검사는 아님)
 * MGD 평가 : meibomian gland expressibility, 눈꺼풀 가장자리 관찰
   * meibography(마이봄샘 촬영)로 meibomian gland 위축·소실 및 구조적 손상 평가 가능
-* 임상적으로 Sjögren syndrome이 의심될 때 자가항체(우선 anti-SSA/Ro; 필요시 ANA·ENA 등) 및 관련 검사를 시행하고 류마티스내과 협진 고려
+* 임상적으로 쇼그렌병이 의심될 때 자가항체(우선 anti-SSA/Ro; 필요시 ANA·ENA 등) 및 관련 검사를 시행하고 류마티스내과 협진 고려
   * 구강건조, 반복되는 침샘종창, 관절통·피로 등 전신 증상과 현저한 수성 눈물 결핍이 의심을 높임
   * Schirmer ≤5 ㎜/5분과 안구 염색은 2016 ACR/EULAR 분류기준의 일부일 뿐 단독 진단기준이 아니며, anti-SSB/La 단독 양성은 해당 분류 기준 항목이 아님
 * 갑상선기능검사는 갑상선질환을 시사하는 병력·진찰 소견이 있거나 관련 자가면역질환이 의심될 때 고려
@@ -139,11 +139,11 @@
 **DEQ-5** ([Dry Eye Questionnaire 5](https://www.reviewofoptometry.com/CMSDocuments/2022/05/DEQ5.pdf))
 
 * 지난 1개월 동안의 눈 불편감·건조감의 빈도와 하루 끝 무렵의 강도, 과도한 눈물 빈도를 평가하는 5문항 보조 설문(총점 0\~22점)
-* TFOS DEWS II의 눈마름증 증상 선별 기준은 ≥6점이며, 원 개발논문에서는 ＞12점에서 Sjögren syndrome 관련 추가 평가를 고려하도록 제안함. 점수만으로 Sjögren syndrome을 진단하지 않음
+* TFOS DEWS II의 눈마름증 증상 선별 기준은 ≥6점이며, 원 개발논문에서는 ＞12점에서 쇼그렌병 관련 추가 평가를 고려하도록 제안함. 점수만으로 쇼그렌병을 진단하지 않음
 
 #### <mark style="color:$primary;">원인 기전(driver) 평가</mark>
 
-<table><thead><tr><th width="139">영역</th><th>핵심 평가</th><th>치료 방향</th></tr></thead><tbody><tr><td><strong>눈물막 결핍</strong></td><td>지질층·meibum 상태, tear meniscus, Schirmer, mucin/glycocalyx 관련 염색</td><td>성분에 맞춘 윤활제·지질 보충, 눈물 보존 또는 분비 촉진</td></tr><tr><td><strong>눈꺼풀 이상</strong></td><td>불완전 깜박임, 눈꺼풀닫힘부전, 눈꺼풀가장자리염·Demodex·MGD</td><td>깜박임 교정, 온찜질·눈꺼풀 위생, 원인별 눈꺼풀 치료</td></tr><tr><td><strong>안구 표면 이상</strong></td><td>결막이완증 등 구조 이상, 각막감각, 세포 손상·염색, 염증·산화스트레스</td><td>구조 이상 교정, 항염치료, 신경기능 이상 및 상피 손상 치료</td></tr><tr><td><strong>전신 원인</strong></td><td>Sjögren syndrome, rosacea, 갑상선질환, 약물·수술 관련 요인</td><td>원인 질환 평가·치료 및 관련 약물 조정</td></tr></tbody></table>
+<table><thead><tr><th width="139">영역</th><th>핵심 평가</th><th>치료 방향</th></tr></thead><tbody><tr><td><strong>눈물막 결핍</strong></td><td>지질층·meibum 상태, tear meniscus, Schirmer, mucin/glycocalyx 관련 염색</td><td>성분에 맞춘 윤활제·지질 보충, 눈물 보존 또는 분비 촉진</td></tr><tr><td><strong>눈꺼풀 이상</strong></td><td>불완전 깜박임, 눈꺼풀닫힘부전, 눈꺼풀가장자리염·Demodex·MGD</td><td>깜박임 교정, 온찜질·눈꺼풀 위생, 원인별 눈꺼풀 치료</td></tr><tr><td><strong>안구 표면 이상</strong></td><td>결막이완증 등 구조 이상, 각막감각, 세포 손상·염색, 염증·산화스트레스</td><td>구조 이상 교정, 항염치료, 신경기능 이상 및 상피 손상 치료</td></tr><tr><td><strong>전신 원인</strong></td><td>쇼그렌병, rosacea, 갑상선질환, 약물·수술 관련 요인</td><td>원인 질환 평가·치료 및 관련 약물 조정</td></tr></tbody></table>
 
 * ADDE, EDE 및 혼합형 표현은 임상적 방향 설정에 유용하지만, 한 환자에서 여러 원인 기전이 함께 존재할 수 있으므로 배타적으로 적용하지 않음
 
@@ -209,7 +209,7 @@ flowchart TD
 
 * 복수의 원인 기전이 동반되는 경우에는 순차적 단계 상승보다 확인된 기전에 대한 치료를 병행 적용
 
-<table><thead><tr><th width="205">확인된 기전</th><th>주요 치료 선택지</th></tr></thead><tbody><tr><td><strong>모든 환자의 기본 관리</strong></td><td>교육, 유발 요인 조정, 깜박임·환경·수면 개선, 적절한 인공눈물</td></tr><tr><td><strong>지질 결핍·MGD</strong></td><td>온찜질·눈꺼풀 위생, 지질 함유 윤활제; 불응 시 안과에서 약물·기기 치료 선별</td></tr><tr><td><strong>수성 눈물 결핍</strong></td><td>무보존제 윤활제, 야간 연고; Sjögren 등 원인 평가, 선별된 환자에서 눈물 보존·분비 촉진</td></tr><tr><td><strong>mucin/glycocalyx 이상</strong></td><td>허가된 분비촉진제(rebamipide·diquafosol 등)를 적응증과 허가사항에 따라 고려</td></tr><tr><td><strong>안구 표면 염증</strong></td><td>감염 배제 후 안과 감독 아래 단기 국소 스테로이드 또는 장기 면역조절제 고려</td></tr><tr><td><strong>구조·신경·상피 이상</strong></td><td>원인 구조 교정, 신경병증성 통증·신경영양각막염 평가; 중증에서는 재생치료·보호렌즈 등 전문치료</td></tr></tbody></table>
+<table><thead><tr><th width="205">확인된 기전</th><th>주요 치료 선택지</th></tr></thead><tbody><tr><td><strong>모든 환자의 기본 관리</strong></td><td>교육, 유발 요인 조정, 깜박임·환경·수면 개선, 적절한 인공눈물</td></tr><tr><td><strong>지질 결핍·MGD</strong></td><td>온찜질·눈꺼풀 위생, 지질 함유 윤활제; 불응 시 안과에서 약물·기기 치료 선별</td></tr><tr><td><strong>수성 눈물 결핍</strong></td><td>무보존제 윤활제, 야간 연고; 쇼그렌병 등 원인 평가, 선별된 환자에서 눈물 보존·분비 촉진</td></tr><tr><td><strong>mucin/glycocalyx 이상</strong></td><td>허가된 분비촉진제(rebamipide·diquafosol 등)를 적응증과 허가사항에 따라 고려</td></tr><tr><td><strong>안구 표면 염증</strong></td><td>감염 배제 후 안과 감독 아래 단기 국소 스테로이드 또는 장기 면역조절제 고려</td></tr><tr><td><strong>구조·신경·상피 이상</strong></td><td>원인 구조 교정, 신경병증성 통증·신경영양각막염 평가; 중증에서는 재생치료·보호렌즈 등 전문치료</td></tr></tbody></table>
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
@@ -241,7 +241,7 @@ flowchart TD
   * 다회용 병 제품 중에도 무보존제 용기가 있으므로 제품별 보존제 포함 여부와 허가사항을 확인
 * 콘택트렌즈 착용 중 사용할 때는 무보존제 여부만으로 판단하지 말고 해당 제품의 렌즈 착용 중 사용 가능 여부를 확인
 * MGD에 의한 증발과다형에는 지질 함유 인공눈물 또는 연고제 선택(특히 취침 시 적용)
-* [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701\&sno=1\&mtgMtrRegSno=0003) : 건성안증후군에 사용하는 일회용 인공누액제는 동일 기전 내 1종만 급여 인정. sodium hyaluronate 일회용 제제는 내인성 질환에 의한 각결막상피장애 등 인정 범위에서 원칙적으로 1일 최대 6관이며, Sjögren syndrome·Stevens-Johnson syndrome·이식편대숙주병으로 인한 건성안증후군은 용량 제한의 예외
+* [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701\&sno=1\&mtgMtrRegSno=0003) : 건성안증후군에 사용하는 일회용 인공누액제는 동일 기전 내 1종만 급여 인정. sodium hyaluronate 일회용 제제는 내인성 질환에 의한 각결막상피장애 등 인정 범위에서 원칙적으로 1일 최대 6관이며, 쇼그렌증후군·피부점막안증후군(스티븐스-존슨증후군)·이식편대숙주병으로 인한 건성안증후군은 용량 제한의 예외(고시 표기)
   * 기전 분류 : 눈물대치제(hyaluronate, carboxymethylcellulose, polysorbate 80, polyethylene glycol 400 + propylene glycol), 분비촉진제(diquafosol, rebamipide), 면역조절제(cyclosporine)
   * 기전이 다른 약제의 병용은 각 약제의 허가사항·세부인정기준 범위 내에서 급여 가능
   * 콘택트렌즈 착용·굴절교정술 후 단순 건조감 등 외인성 원인은 급여 대상에서 제외(외인성 질환 이후 지속되는 내인성 각결막상피장애로 진단된 경우는 인정)
@@ -285,7 +285,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">경구 콜린성 작용제</mark>
 
-* pilocarpine : 일반 DED의 routine 치료가 아니라 Sjögren syndrome의 구강건조증·눈마름증에서 전문의 판단으로 고려; 허가 용법은 1회 5 ㎎, 1일 4회, 6주간 투여 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">살라겐</mark>](https://health.kr/drug/A11ABBBBB2588)<mark style="color:blue;">]</mark>
+* pilocarpine : 일반 DED의 routine 치료가 아니라 쇼그렌병의 구강건조증·눈마름증에서 전문의 판단으로 고려; 허가 용법은 1회 5 ㎎, 1일 4회, 6주간 투여 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">살라겐</mark>](https://health.kr/drug/A11ABBBBB2588)<mark style="color:blue;">]</mark>
   * 이후 효과·내약성을 평가하여 지속 여부 결정
   * 부작용 : 발한, 구역·설사, 빈뇨, 서맥·저혈압, 기관지수축 등의 콜린성 이상반응
   * 금기 : 천식, 급성 홍채염·폐쇄각녹내장 등 축동이 바람직하지 않은 경우
@@ -364,7 +364,7 @@ flowchart TD
 * H04.11 건성안증후군 Dry eye syndrome
 * H04.9 눈물계통의 상세불명 장애 Disorder of lacrimal system, unspecified
 
-> KCD-9(2026.1.1. 시행) 기준. 눈마름증에는 H04.11을 사용하며, 상위 분류인 H04.1(눈물샘의 기타 장애)은 청구용 완전코드가 아니므로 단독 청구에 사용하지 않음. H04.9를 대체 코드처럼 일률적으로 사용하지 않으며, 각결막염, Sjögren syndrome 등 원인 질환이 확진된 경우에는 해당 원인 질환 코드를 우선 또는 함께 사용
+> KCD-9(2026.1.1. 시행) 기준. 눈마름증에는 H04.11을 사용하며, 상위 분류인 H04.1(눈물샘의 기타 장애)은 청구용 완전코드가 아니므로 단독 청구에 사용하지 않음. H04.9를 대체 코드처럼 일률적으로 사용하지 않으며, 각결막염, 쇼그렌병 등 원인 질환이 확진된 경우에는 해당 원인 질환 코드를 우선 또는 함께 사용
 
 ***
 
@@ -487,6 +487,7 @@ flowchart TD
 * \[NEJM 2018] [Dry Eye Assessment and Management Study Research Group. n-3 Fatty Acid Supplementation for the Treatment of Dry Eye Disease. N Engl J Med. 2018;378:1681-1690.](https://doi.org/10.1056/NEJMoa1709691) - DREAM trial; 오메가-3 보충의 효과 평가
 * \[JAMA Ophthalmol 2024] [Eom Y, et al. Re-Esterified Triglyceride ω-3 Fatty Acids in Dry Eye Disease With Meibomian Gland Dysfunction: A Randomized Clinical Trial. JAMA Ophthalmol. 2024;142(7):617-624.](https://doi.org/10.1001/jamaophthalmol.2024.1482) - 국내 다기관 무작위시험; 오메가-3 보충의 효과 평가
 * [Kim DH, et al. New Korean Guidelines for the Diagnosis and Management of Dry Eye Disease. Korean J Ophthalmol. 2024;38(2):156-163.](https://doi.org/10.3341/kjo.2023.0076) - 국내 눈마름증 진단·치료 지침
+* \[Nat Rev Rheumatol 2025] [Ramos-Casals M, et al. 2023 International Rome consensus for the nomenclature of Sjögren disease. Nat Rev Rheumatol. 2025;21(7):426-437.](https://doi.org/10.1038/s41584-025-01268-z) - 쇼그렌병(Sjögren disease) 명칭 합의
 * \[Ocul Surf 2017] [Tsubota K, et al. New Perspectives on Dry Eye Definition and Diagnosis: A Consensus Report by the Asia Dry Eye Society. Ocul Surf. 2017;15(1):65-76.](https://doi.org/10.1016/j.jtos.2016.09.003) - ADES의 정의·진단기준
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
@@ -509,7 +510,7 @@ flowchart TD
 #### <mark style="color:$primary;">왜 눈이 건조해지나요?</mark>
 
 * 눈물막은 바깥쪽 기름층과 그 아래 수분·점액 성분이 어우러진 층으로 이루어져 있습니다. 어느 성분이 부족하거나 균형이 무너지더라도 눈물막이 불안정해질 수 있습니다.
-* **수성 결핍형** : 눈물샘 기능 저하로 눈물 자체가 부족한 경우입니다. 쇼그렌증후군 등 전신 질환이 원인이 될 수 있습니다.
+* **수성 결핍형** : 눈물샘 기능 저하로 눈물 자체가 부족한 경우입니다. 쇼그렌병(이전 명칭 쇼그렌증후군) 등 전신 질환이 원인이 될 수 있습니다.
 * **증발과다형 (가장 흔함)** : 눈꺼풀 안쪽 기름샘(마이봄샘)의 기능 저하로 눈물 기름층이 부족해 눈물이 빨리 증발하는 경우입니다.
 * 주요 유발 요인으로는 고령, 장시간 화면(스마트폰·PC) 사용, 건조한 환경, 콘택트렌즈 착용, 항히스타민제·이뇨제 등 일부 약물, 수면 부족, 스트레스 등이 있습니다.
 
@@ -537,5 +538,5 @@ flowchart TD
 * 화학물질이 들어간 경우 - 수돗물 등으로 즉시 충분히 씻고, 응급 진료를 요청한 뒤 기다리는 동안에도 계속 씻으십시오.
 * 날카로운 물체나 빠르게 튄 파편에 눈을 다친 경우 - 눈을 비비거나 누르거나 씻지 말고, 눈에 닿지 않는 단단한 보호 덮개로 보호하고 즉시 응급 진료를 받으십시오.
 * 인공눈물 등 치료를 해도 **4\~6주 이내에 호전이 없는 경우** - 외래 재평가
-* 구강 건조·반복되는 침샘 부종·관절통 등 전신 증상이 함께 나타나는 경우 - 쇼그렌증후군 등 감별을 위한 외래 평가
+* 구강 건조·반복되는 침샘 부종·관절통 등 전신 증상이 함께 나타나는 경우 - 쇼그렌병 등 감별을 위한 외래 평가
 * 치료를 꾸준히 했는데도 통증·불편감이 계속 심한 경우 - 외래 재평가
