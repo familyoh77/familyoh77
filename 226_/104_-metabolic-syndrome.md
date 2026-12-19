@@ -228,7 +228,7 @@ flowchart TD
 * 생활습관 교정과 과체중·비만의 체중 감량은 모든 단계의 기반임(☞ [당뇨병](100_-diabetes-mellitus.md#drug-treatment))
 * 확진 당뇨병은 진단·혈당 정도에 맞는 약물치료를 병행. ASCVD·CKD·심부전 동반 여부에 따라 SGLT2 억제제 또는 GLP-1 기반 치료 등의 장기 보호 적응증을 평가하며, 아래 당뇨병전단계 예방요법과 구분함
   * <mark style="background-color:yellow;">제2형 당뇨병이 있으면서 ASCVD가 있거나 위험이 높으면 CKD가 발생하기 전이라도 1차 예방을 위해 SGLT2 억제제를 고려. 당뇨병이 없는 대사증후군에는 적용하지 않음</mark>  <mark style="color:$info;background-color:yellow;">\[ADA 2027]</mark>
-* ADA 2026은 진행 위험이 높은 당뇨병전단계에서 metformin을 고려하며, 특히 25~59세이면서 BMI ≥35 ㎏/㎡, 높은 공복혈당(예: ≥110 ㎎/㎗)·HbA1c(예: ≥6.0%)가 있는 경우와 과거 임신성 당뇨병 병력에서 우선 고려하도록 권고. 각 수치를 단독 처방 기준으로 해석하지 않음 <mark style="color:$info;">[ADA 2026]</mark>
+* <mark style="background-color:yellow;">ADA 2027</mark>은 진행 위험이 높은 당뇨병전단계에서 metformin을 고려하며, 특히 25~59세이면서 BMI ≥35 ㎏/㎡, 높은 공복혈당(예: ≥110 ㎎/㎗)·HbA1c(예: ≥6.0%)가 있는 경우와 과거 임신성 당뇨병 병력에서 우선 고려하도록 권고. 각 수치를 단독 처방 기준으로 해석하지 않음 <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
   * metformin <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11ABBBBB1043" title="다이아벡스정 500㎎">다이아벡스</a>]</mark>을 당뇨병전단계의 당뇨병 예방 목적으로 사용하는 것은 국내 허가 외 사용
   * 국내 다이아벡스은 eGFR ＜45 ㎖/min/1.73㎡ 또는 CrCl ＜45 ㎖/min에서 투여하지 않음. eGFR 45~＜60 ㎖/min/1.73㎡에서는 유산산증 위험을 평가하고 최대 1,000 ㎎/d(2회 분할), 신기능 3~6개월마다 평가; 국제 metformin 일반 기준과 해당 품목 허가 기준을 구분
   * 급성·불안정형 심부전, 대사성산증·케톤산증, 간기능장애·과량 음주 등 금기·유산산증 위험을 확인. 안정형 만성 심부전은 국내 허가상 심장·신장기능 모니터링하에 투여할 수 있어 급성 심부전과 구분(☞ [당뇨병 약물 치료](101_-dmdrugs.md))
@@ -291,7 +291,7 @@ E88.8 기타 명시된 대사장애 – Other specified metabolic disorders
 >
 > 약제 정보: [다이아벡스정 500㎎](https://www.health.kr/drug/A11ABBBBB1043)
 >
-> _✽진행 위험이 높은 당뇨병전단계에서 생활습관 중재와 함께 선택적으로 고려. 특히 25~59세이며 BMI ≥35 ㎏/㎡·높은 혈당/HbA1c가 있는 경우 또는 임신성 당뇨병 병력에서 이익이 큼. 예방 목적의 허가 외 저용량 시작 예이며 국내 성인 당뇨병 허가 용법과 구분(ADA 2026)_
+> _✽진행 위험이 높은 당뇨병전단계에서 생활습관 중재와 함께 선택적으로 고려. 특히 25~59세이며 BMI ≥35 ㎏/㎡·높은 혈당/HbA1c가 있는 경우 또는 임신성 당뇨병 병력에서 이익이 큼. 예방 목적의 허가 외 저용량 시작 예이며 국내 성인 당뇨병 허가 용법과 구분(<mark style="background-color:yellow;">ADA 2027</mark>)_
 
 > **처방례 4. 비만 동반**
 >
@@ -348,8 +348,8 @@ E88.8 기타 명시된 대사장애 – Other specified metabolic disorders
   [학회 원문](https://lipid.or.kr/reference/guideline.php?boardid=guideline&idx=1456&mode=view)
 * 대한고혈압학회. **2026년 제6판 고혈압 진료지침(수정본)**. 위험도별 혈압 목표 및 치료.
   [학회 지침](https://www.koreanhypertension.org/reference/guide?idno=10446&mode=read)
-* ADA. **Prevention or Delay of Diabetes and Associated Comorbidities: Standards of Care in Diabetes—2026**.
-  [doi:10.2337/dc26-S003](https://doi.org/10.2337/dc26-S003)
+* ADA. **Prevention or Delay of Diabetes and Associated Comorbidities: Standards of Care in Diabetes—<mark style="background-color:yellow;">2027</mark>**. <mark style="background-color:yellow;">Diabetes Care. 2027;50(Suppl 1):S53–S63.</mark>
+  [doi:10.2337/dc27-S003](https://doi.org/10.2337/dc27-S003)
 * <mark style="background-color:yellow;">ADA. **Standards of Care in Diabetes-2027**. Diabetes Care. 2027;50(Suppl 1). FIB-4 추가 평가 기준, CKD 1차 예방.</mark>
   [동반 질환](https://doi.org/10.2337/dc27-S004) · [CKD](https://doi.org/10.2337/dc27-S011)
 * 대한비만학회. **2024 Clinical Practice Guidelines for the Diagnosis and Pharmacologic Treatment of Overweight and Obesity**. J Obes Metab Syndr. 2025;34:322–343. 약물치료 고려 기준과 국내 허가 적응증의 구분.

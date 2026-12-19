@@ -22,7 +22,7 @@
 
 <table><thead><tr><th>합병증</th><th>성인 T1DM</th><th>성인 T2DM</th><th>추적 주기</th></tr></thead><tbody><tr><td>망막병증</td><td>진단 후 5년 이내 첫 검사</td><td>진단 즉시</td><td>기본 매년; 망막병증 없고 혈당 안정 시 1~2년, 이상 시 더 자주</td></tr><tr><td>DKD (uACR + eGFR)</td><td>유병기간 5년부터</td><td>진단 즉시</td><td>선별 매년; CKD 확진 시 GFR·알부민뇨 위험도에 따라 연 1~4회 이상</td></tr><tr><td>말초신경병증</td><td>유병기간 5년부터</td><td>진단 즉시</td><td>매년</td></tr><tr><td>발 검사</td><td>진단 시부터 발 상태·위험 평가</td><td>진단 시부터 발 상태·위험 평가</td><td>포괄적 발 검사 최소 매년; 보호감각 소실·과거 궤양/절단은 매 방문 발 시진</td></tr><tr><td>PAD (ABI)</td><td>증상 시; 고위험 무증상자는 선별 고려</td><td>증상 시; 고위험 무증상자는 선별 고려</td><td>증상·발 소견 변화 시; 위험도에 따라 추적</td></tr><tr><td>심혈관자율신경병증</td><td>유병기간 5년부터</td><td>진단 즉시</td><td>증상·징후 최소 매년 평가</td></tr></tbody></table>
 
-_\* PAD 무증상 고위험군 (PAD 진단이 치료 방침을 바꿀 때 ABI 선별 고려, ADA 2026) : ⓵ 65세 이상 모든 당뇨병 환자, ⓶ 65세 미만이더라도 미세혈관 합병증·당뇨발 합병증·당뇨 관련 말기 장기 손상 동반, ⓷ 당뇨 유병기간 ≥10년에서는 추가로 고려_
+_\* PAD 무증상 고위험군 (PAD 진단이 치료 방침을 바꿀 때 ABI 선별 고려, <mark style="background-color:yellow;">ADA 2027</mark>) : ⓵ 65세 이상 모든 당뇨병 환자, ⓶ 65세 미만이더라도 미세혈관 합병증·당뇨발 합병증·당뇨 관련 말기 장기 손상 동반, ⓷ 당뇨 유병기간 ≥10년에서는 추가로 고려_
 
 * T2DM은 진단 시 이미 수년간의 고혈당 노출이 있을 수 있어 진단 즉시 전반적인 합병증 선별검사를 시작함
 * T1DM은 발병 연령이 낮아 소아 및 청소년기에는 성인에 비해 일부 검사 시작 시기를 조정할 수 있음
@@ -99,7 +99,7 @@ _\* PAD 무증상 고위험군 (PAD 진단이 치료 방침을 바꿀 때 ABI �
   * 당뇨병망막병증 등 다른 당뇨병 미세혈관 합병증이 동반되어 있으면 신장 생검 없이도 당뇨병콩팥병증으로 추정 진단 가능. 그렇지 않은 경우-특히 급격한 신기능 악화, 활동성 요침사, 망막병증 없는 T1DM-에는 다른 신장 질환 감별 고려
 
 {% hint style="info" %}
-비알부민뇨성 DKD (Non-albuminuric DKD) : 일부 당뇨병 환자는 알부민뇨 없이 eGFR 감소로 CKD가 발견됨. 빈도는 전체 T2DM인지 DKD 환자인지 등 분모와 정의에 따라 달라지므로 일률적인 30~40%로 제시하지 않음. 알부민뇨가 정상이더라도 eGFR을 별도로 추적하고 고령·혈관질환 등 다른 원인도 평가. 신장 예후와 심혈관 위험은 동반 질환·GFR 단계에 따라 다름  <mark style="color:$info;">[ADA 2026, CKD]</mark>
+비알부민뇨성 DKD (Non-albuminuric DKD) : 일부 당뇨병 환자는 알부민뇨 없이 eGFR 감소로 CKD가 발견됨. 빈도는 전체 T2DM인지 DKD 환자인지 등 분모와 정의에 따라 달라지므로 일률적인 30~40%로 제시하지 않음. 알부민뇨가 정상이더라도 eGFR을 별도로 추적하고 고령·혈관질환 등 다른 원인도 평가. 신장 예후와 심혈관 위험은 동반 질환·GFR 단계에 따라 다름  <mark style="color:$info;background-color:yellow;">[ADA 2027, CKD]</mark>
 {% endhint %}
 
 * 당뇨병 환자의 약 20\~40%에서 CKD가 동반됨. 유병률은 당뇨병 유형·기간·대상군과 CKD 정의에 따라 달라짐
@@ -148,11 +148,11 @@ _\* PAD 무증상 고위험군 (PAD 진단이 치료 방침을 바꿀 때 ABI �
 
 * <mark style="background-color:yellow;">1차 예방(CKD 발생 전) : ASCVD가 있거나 위험이 높은 T2DM에서는 알부민뇨·eGFR 감소가 없어도 SGLT2i 사용을 고려</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 * <mark style="background-color:yellow;">진행 억제(CKD 발생 후) : 아래의 다요소 치료를 적용</mark>
-* T2DM+CKD에서는 생활습관 중재에 RAS 차단제, SGLT2i, statin, 적응증이 있는 경우 finerenone을 조기에 병합하는 다요소 치료를 시행. 모든 CKD 환자에게 네 약물을 동시에 시작하는 원칙은 아니며 적응증·혈압·신기능·혈청 K·내약성에 따라 최적화  <mark style="color:$info;">[KDIGO 2024; ADA 2026]</mark>
+* T2DM+CKD에서는 생활습관 중재에 RAS 차단제, SGLT2i, statin, 적응증이 있는 경우 finerenone을 조기에 병합하는 다요소 치료를 시행. 모든 CKD 환자에게 네 약물을 동시에 시작하는 원칙은 아니며 적응증·혈압·신기능·혈청 K·내약성에 따라 최적화  <mark style="color:$info;background-color:yellow;">[KDIGO 2024; ADA 2027]</mark>
 
 <table><thead><tr><th>약물</th><th>주요 적용 조건</th><th>목적</th></tr></thead><tbody><tr><td>SGLT2i</td><td>T2DM+CKD에서 지침상 eGFR ≥20; 국내 CKD/HF 적응증의 시작 기준은 empagliflozin ≥20, dapagliflozin ≥25로 구분</td><td>신장·심혈관 위험 감소</td></tr><tr><td>ACEI 또는 ARB</td><td>고혈압+알부민뇨/CKD에서 우선; 정상혈압+알부민뇨는 개별 고려. 두 계열 병용 금지</td><td>혈압 조절·알부민뇨 감소·신장 보호</td></tr><tr><td>Statin (±ezetimibe)</td><td>연령·ASCVD·CKD 위험도에 따라 선택; 유지투석 환자의 일률적 신규 시작은 아님</td><td>심혈관 위험 감소</td></tr><tr><td>Finerenone (ns-MRA)</td><td>T2DM+CKD, 최대내약 ACEI/ARB에도 알부민뇨 지속, eGFR ≥25 및 혈청 K 조건 충족</td><td>신장·심혈관 위험 감소</td></tr></tbody></table>
 
-* GLP-1 RA : T2DM+CKD에서 이익이 입증된 성분을 신장병 진행 및 심혈관 위험 감소 목적으로 권고. SGLT2i 불가 또는 혈당 목표 미달에만 국한하지 않으며 동반 질환·체중·내약성에 따라 병용을 고려  <mark style="color:$info;">[ADA 2026, CKD]</mark>
+* GLP-1 RA : T2DM+CKD에서 이익이 입증된 성분을 신장병 진행 및 심혈관 위험 감소 목적으로 권고. SGLT2i 불가 또는 혈당 목표 미달에만 국한하지 않으며 동반 질환·체중·내약성에 따라 병용을 고려  <mark style="color:$info;background-color:yellow;">[ADA 2027, CKD]</mark>
   * FLOW trial (2024) : semaglutide 1 ㎎ 주 1회 → T2DM + CKD 환자에서 신장 기능 악화(eGFR 50% 이상 감소)·신부전·신장 관련 사망·심혈관 사망을 포함한 복합 위험을 24% 감소(HR 0.76); 미국 FDA 2025년 승인에 이어 국내에도 T2DM+CKD의 eGFR 지속 감소·말기신장병·심혈관 사망 위험 감소 적응증이 반영됨
 * Aspirin : 확인된 ASCVD의 2차 예방에 사용. 1차 예방은 심혈관 위험과 출혈 위험을 비교하여 선택하며, CKD 자체만으로 일률적으로 투여하지 않음
 * Finerenone <mark style="color:blue;">[<a href="https://www.health.kr/drug/2022051100011" title="케렌디아정 10㎎">케렌디아</a>]</mark> — 아래는 **T2DM+CKD 적응증**의 용법임
@@ -162,7 +162,7 @@ _\* PAD 무증상 고위험군 (PAD 진단이 치료 방침을 바꿀 때 ABI �
   * 강력한 CYP3A4 억제제(예: clarithromycin·ritonavir) 병용 금기, 강력/중등도 CYP3A4 유도제 회피; K 보충제·다른 MRA 등 고칼륨혈증 유발 약제 점검. 심부전(LVEF ≥40%) 적응증의 목표용량·K 조절표와 혼용하지 않음  <mark style="color:$info;">[국내 품목허가정보]</mark>
 
 {% hint style="info" %}
-**SGLT2i·nsMRA 동시 시작** : RAS 차단제를 사용 중인 T2DM 환자에서 uACR ≥100 ㎎/g이고 eGFR 30\~90인 경우, SGLT2i와 nsMRA(finerenone)를 순차적이 아닌 동시에 시작하는 것을 고려할 수 있음; CONFIDENCE의 주 평가변수는 180일 uACR 변화이므로 병용 자체의 신부전·사망 감소가 별도 입증된 것으로 표현하지 않음. 동시 시작 시 K·eGFR·혈압·체액 상태 추적  <mark style="color:$info;">[ADA 2026; CONFIDENCE 2025]</mark>
+**SGLT2i·nsMRA 동시 시작** : RAS 차단제를 사용 중인 T2DM 환자에서 uACR ≥100 ㎎/g이고 eGFR 30\~90인 경우, SGLT2i와 nsMRA(finerenone)를 순차적이 아닌 동시에 시작하는 것을 고려할 수 있음; CONFIDENCE의 주 평가변수는 180일 uACR 변화이므로 병용 자체의 신부전·사망 감소가 별도 입증된 것으로 표현하지 않음. 동시 시작 시 K·eGFR·혈압·체액 상태 추적  <mark style="color:$info;background-color:yellow;">[ADA 2027; CONFIDENCE 2025]</mark>
 {% endhint %}
 
 {% hint style="info" %}
@@ -198,7 +198,7 @@ graph TD
     style E fill:#e3f2ff,stroke:#2196f3
 ```
 
-<p align="center"><strong>CKD 환자의 신장·심장 위험 인자 관리 — 저자 재구성 (KDIGO 2024; KDA 2025; ADA 2026)</strong></p>
+<p align="center"><strong>CKD 환자의 신장·심장 위험 인자 관리 — 저자 재구성 (KDIGO 2024; KDA 2025; <mark style="background-color:yellow;">ADA 2027</mark>)</strong></p>
 
 ***
 
@@ -210,7 +210,7 @@ graph TD
 * GLP-1 RA : 혈당 목표 미달·기존 약제 사용 불가 외에도 이익 입증 성분을 심혈관·신장 위험 감소 목적으로 고려. FLOW의 피하 semaglutide 신장결과를 다른 모든 GLP-1 RA의 동일한 근거로 간주하지 않음
 * CKD stage 3 이상 : 저혈당 위험 증가; 인슐린 용량 신중 조절
 * 투석 환자 : 저혈당 위험 낮은 약제 우선; 인슐린 용량 조절
-* 일반 성인 CGM 목표 : TIR(70\~180 ㎎/㎗) ＞70%, TBR(＜70) ＜4%, TBR(＜54) ＜1%. 고령·저혈당 고위험은 TIR ＞50%, TBR(＜70) ＜1% 등으로 완화하여 저혈당 예방 우선. 진행 CKD·투석·빈혈·ESA 사용 시 A1C가 실제 혈당과 어긋날 수 있어 CGM/자가혈당을 함께 해석  <mark style="color:$info;">[KDA 2025; ADA 2026]</mark>
+* 일반 성인 CGM 목표 : TIR(70\~180 ㎎/㎗) ＞70%, TBR(＜70) ＜4%, TBR(＜54) ＜1%. 고령·저혈당 고위험은 TIR ＞50%, TBR(＜70) ＜1% 등으로 완화하여 저혈당 예방 우선. 진행 CKD·투석·빈혈·ESA 사용 시 A1C가 실제 혈당과 어긋날 수 있어 CGM/자가혈당을 함께 해석  <mark style="color:$info;background-color:yellow;">[KDA 2025; ADA 2027]</mark>
 * <mark style="background-color:yellow;">CKD·투석 환자에서 CGM 및/또는 AID는 목표 범위 내 시간을 늘리고 혈당 변동을 줄이며 삶의 질 개선에 도움이 될 수 있음. AID는 인슐린 치료 중이면서 안전하게 사용할 수 있는 환자에서 고려</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 
 ### <mark style="color:orange;">고혈압 관리</mark>
@@ -218,7 +218,7 @@ graph TD
 * 목표 : ＜130/80 ㎜Hg  <mark style="color:$info;">[KDA 2025, 대한고혈압학회 2026]</mark>; 안전하게 달성 가능한 경우 적용
   * 고령·노쇠 환자는 기립성 저혈압 위험 고려하여 개별화
   * <mark style="background-color:yellow;">확인된 진료실 혈압이 ≥140/90 ㎜Hg이면 처음부터 2제 병용 또는 단일정 복합제를 신속히 시작</mark> (☞ [당뇨병](100_-diabetes-mellitus.md))  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
-  *  심혈관·신장 고위험 시 수축기 혈압 ＜120 ㎜Hg 목표를 지지하나 측정법·기립성 증상·노쇠·내약성을 평가하여 개별화  <mark style="color:$info;">[ADA 2026]</mark>
+  *  심혈관·신장 고위험 시 수축기 혈압 ＜120 ㎜Hg 목표를 지지하나 측정법·기립성 증상·노쇠·내약성을 평가하여 개별화  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 * 고혈압+알부민뇨 또는 eGFR ＜60에서 우선 약물 : ACEI 또는 ARB; 최대내약 용량으로 적정. 알부민뇨·다른 적응증이 없으면 DHP-CCB·thiazide 계열도 적절한 선택
   * 중등도 알부민뇨(uACR 30\~299 ㎎/g)에서 권고; 심한 알부민뇨(≥300 ㎎/g) &/or eGFR ＜60에서 강력 권고
   * 정상 혈압이라도 알부민뇨(uACR ≥30 ㎎/g)가 있으면 신장 보호 목적으로 ACEI/ARB 사용 고려
@@ -230,7 +230,7 @@ graph TD
 
 ### <mark style="color:orange;">식이 및 생활습관</mark>
 
-* 비투석 DKD의 단백질 : 통상 약 0.8 g/㎏/d를 기준으로 영양 상태·노쇠·동반 질환에 따라 개별화. 과다 섭취(＞1.3 g/㎏/d)와 일률적인 ＜0.8 g/㎏/d 제한을 피함; 전문 영양관리하 특수 저단백 식이와 구분  <mark style="color:$info;">[KDA 2025; KDIGO 2024; ADA 2026]</mark>
+* 비투석 DKD의 단백질 : 통상 약 0.8 g/㎏/d를 기준으로 영양 상태·노쇠·동반 질환에 따라 개별화. 과다 섭취(＞1.3 g/㎏/d)와 일률적인 ＜0.8 g/㎏/d 제한을 피함; 전문 영양관리하 특수 저단백 식이와 구분  <mark style="color:$info;background-color:yellow;">[KDA 2025; KDIGO 2024; ADA 2027]</mark>
   * 투석 중에는 1.0\~1.2 g/㎏/d 유지
   * KDIGO 2024는 CKD 환자에서 0.8 g/㎏/d 권고를 유지함
 * 저염식 : Na ＜2 g/d (소금 약 5 g)
@@ -356,7 +356,7 @@ GLP-1 기반 치료 등 혈당 조절을 강화할 때 망막병증 상태를 �
 2. 신경계 진찰
    * 소섬유 : 온도(냉/온) 감각, pinprick 감각
    * 대섬유 : ankle reflex, 128 Hz tuning fork 진동 감각, 10-g monofilament, proprioception
-     * Ipswich touch test : 검사자가 검지 손가락 끝으로 양발의 제1·3·5족지 끝 6곳을 각각 1\~2초 가볍게 접촉. 2곳 이상 느끼지 못하면 보호감각 소실 의심. 도구가 없을 때 유용하나 초기 DSPN의 소섬유 검사를 대신하지 않으며 진동/통각 등 다른 검사 최소 1개를 함께 시행  <mark style="color:$info;">[ADA 2026]</mark>
+     * Ipswich touch test : 검사자가 검지 손가락 끝으로 양발의 제1·3·5족지 끝 6곳을 각각 1\~2초 가볍게 접촉. 2곳 이상 느끼지 못하면 보호감각 소실 의심. 도구가 없을 때 유용하나 초기 DSPN의 소섬유 검사를 대신하지 않으며 진동/통각 등 다른 검사 최소 1개를 함께 시행  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 3. 보조 검사 (옵션)
    * 기본 감별 : 약물·음주력, CBC, 신장/간 기능, Vit B12(특히 metformin 장기 복용), TSH. 필요 시 엽산·단백전기영동/면역고정검사; ANA·RF·HIV·간염·cryoglobulin 등은 증상·노출·진찰 소견에 맞추어 선택하며 일괄 패널로 시행하지 않음
    * 신경전도/근전도 : 전형적 DSPN의 일률 검사로 필요하지 않음. 비대칭·운동 우세·빠른 진행·진단 불명확 시 시행; 소섬유만 침범하면 정상일 수 있음. 현저한 탈수초 소견이면 CIDP 등 감별
@@ -411,7 +411,7 @@ _²⁾ 10 g 모노필라멘트 : 눈을 감은 상태로 엄지발가락 등쪽 
 * Vit B12·folate : 결핍을 확인하거나 강하게 의심하면 보충. B12 결핍이 배제되지 않은 상태에서 folate만 투여하지 않으며 고용량 Vit B6의 장기 사용은 오히려 신경병증을 유발할 수 있음
 * 척수 자극술(SCS) : 약물 난치성 통증성 DPN에 고려
 * 병용 요법 : 적절한 용량·기간에도 부분 반응이면 서로 다른 기전의 약제(gabapentinoid + SNRI 또는 TCA) 병용을 고려. 효과가 없거나 내약성이 나쁘면 다른 계열로 교체. TCA+SNRI를 일상적 병용 조합으로 제시하지 않음
-* Tramadol·tapentadol·oxycodone 등 opioid는 DPN의 일반적인 다음 단계 치료로 사용하지 않음. 드문 예외는 통증 전문의가 이익·위해를 평가하여 결정  <mark style="color:$info;">[ADA 2026, Neuropathy]</mark>
+* Tramadol·tapentadol·oxycodone 등 opioid는 DPN의 일반적인 다음 단계 치료로 사용하지 않음. 드문 예외는 통증 전문의가 이익·위해를 평가하여 결정  <mark style="color:$info;background-color:yellow;">[ADA 2027, Neuropathy]</mark>
 
 ***
 
@@ -444,7 +444,7 @@ class H question
 
 <p align="center"><strong>당뇨병성 말초신경병증(DPN) 치료 알고리듬</strong></p>
 
-<p align="center"><em><mark style="color:$info;">Ref. KDA 2025 및 ADA Standards of Care 2026의 권고를 바탕으로 저자 재구성</mark></em></p>
+<p align="center"><em><mark style="color:$info;background-color:yellow;">Ref. KDA 2025 및 ADA Standards of Care 2027의 권고를 바탕으로 저자 재구성</mark></em></p>
 
 ***
 
@@ -549,7 +549,7 @@ class H question
 
 ## <mark style="color:green;">진단</mark>
 
-**다음 세 요소를 모두 충족함.**  <mark style="color:$info;">[2024 Hyperglycemic Crises Consensus; ADA 2026]</mark>
+**다음 세 요소를 모두 충족함.**  <mark style="color:$info;background-color:yellow;">[2024 Hyperglycemic Crises Consensus; ADA 2027]</mark>
 
 | 요소 | 기준 |
 | --- | --- |
@@ -570,7 +570,7 @@ class H question
 * K 보충은 혈청 K가 ＜5.0 mmol/L로 내려오면 시작하여 4~5 mmol/L를 목표로 함. 통상 수액 1 L당 K 20~30 mmol을 추가하며, K ＜3.5이면 약 10 mmol/h로 먼저 보충함. 소변량·신기능·ECG와 기관별 정맥 보충 프로토콜에 맞춰 조정하며 핍뇨·투석 환자에게 일률 적용하지 않음
 * 혈당은 1~2시간마다, 전해질·sCr·정맥 pH·β-hydroxybutyrate는 통상 4시간마다 확인. K는 인슐린 시작 2시간 후 및 이후 4시간마다 확인하며 이상 시 더 자주 검사. 중탄산염·인산염은 일률 보충하지 않음
 * DKA 해소 : **β-hydroxybutyrate ＜0.6 mmol/L 및 (정맥 pH ≥7.3 또는 HCO₃⁻ ≥18)**; 가능하면 혈당 ＜200 ㎎/㎗도 확인. 혈당 정상화만으로 인슐린 주입을 종료하지 않음
-* 피하 기저 인슐린 투여 후 정맥 인슐린을 일정 시간 겹쳐 유지(ADA 2026: 보통 2~4시간; 2024 합의문: 최소 1~2시간)하고 제제·병원 프로토콜에 따라 전환. 경증~중등도 비합병 DKA의 피하 속효성 인슐린 치료도 충분한 모니터링이 가능한 의료기관에서만 선택
+* 피하 기저 인슐린 투여 후 정맥 인슐린을 일정 시간 겹쳐 유지(<mark style="background-color:yellow;">ADA 2027: 1~2시간</mark>; 2024 합의문: 최소 1~2시간)하고 제제·병원 프로토콜에 따라 전환. 경증~중등도 비합병 DKA의 피하 속효성 인슐린 치료도 충분한 모니터링이 가능한 의료기관에서만 선택
 
 ### <mark style="color:orange;">예방 교육 — 아픈 날 대처</mark>
 
@@ -613,7 +613,7 @@ class H question
 
 ## <mark style="color:green;">진단</mark>
 
-**다음 네 요소를 모두 충족함.**  <mark style="color:$info;">[2024 Hyperglycemic Crises Consensus; ADA 2026]</mark>
+**다음 네 요소를 모두 충족함.**  <mark style="color:$info;background-color:yellow;">[2024 Hyperglycemic Crises Consensus; ADA 2027]</mark>
 
 | 요소 | 기준 |
 | --- | --- |
@@ -761,9 +761,8 @@ L98.4 달리 분류되지 않은 피부의 만성 궤양 - 비특이적 궤양 �
 ### <mark style="color:orange;">임상 근거</mark>
 
 * 대한당뇨병학회. 당뇨병 진료지침 제9판. 2025; 영문판: 2025 Clinical Practice Guidelines for Diabetes Management in Korea: Recommendation of the Korean Diabetes Association. Diabetes Metab J. 2025;49:582–783. [https://doi.org/10.4093/dmj.2025.0469](https://doi.org/10.4093/dmj.2025.0469)
-* American Diabetes Association. 11. Chronic Kidney Disease and Risk Management; 12. Retinopathy, Neuropathy, and Foot Care; 16. Diabetes Care in the Hospital. Standards of Care in Diabetes—2026. [진료지침 모음](https://diabetesjournals.org/care/issue/49/Supplement_1)
-* <mark style="background-color:yellow;">American Diabetes Association. Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Suppl 1). 이 장에서 [ADA 2027]로 표시한 권고.</mark> [영양·행동](https://doi.org/10.2337/dc27-S005) · [혈당 목표·고혈당 위기](https://doi.org/10.2337/dc27-S006) · [심혈관](https://doi.org/10.2337/dc27-S010) · [CKD](https://doi.org/10.2337/dc27-S011) · [망막·신경·발](https://doi.org/10.2337/dc27-S012)
-* American Diabetes Association. 4. Comprehensive Medical Evaluation and Assessment of Comorbidities; 14. Children and Adolescents. Standards of Care in Diabetes—2026 — 성인·소아청소년의 자가면역질환 선별 구분. [진료지침 모음](https://diabetesjournals.org/care/issue/49/Supplement_1)
+* American Diabetes Association. Standards of Care in Diabetes—2026. <mark style="background-color:yellow;">DCCT/EDIC 장기 추적 근거.</mark> [진료지침 모음](https://diabetesjournals.org/care/issue/49/Supplement_1)
+* <mark style="background-color:yellow;">American Diabetes Association. Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Suppl 1). 동반 질환, 영양, 혈당 목표·고혈당 위기, 심혈관, CKD, 망막·신경·발, 소아청소년 및 입원 관리.</mark> [진료지침 모음](https://diabetesjournals.org/care/issue/50/Supplement_1) · [영양·행동](https://doi.org/10.2337/dc27-S005) · [혈당 목표·고혈당 위기](https://doi.org/10.2337/dc27-S006) · [심혈관](https://doi.org/10.2337/dc27-S010) · [CKD](https://doi.org/10.2337/dc27-S011) · [망막·신경·발](https://doi.org/10.2337/dc27-S012) · [<mark style="background-color:yellow;">동반 질환</mark>](https://doi.org/10.2337/dc27-S004) · [<mark style="background-color:yellow;">소아청소년</mark>](https://doi.org/10.2337/dc27-S014) · [<mark style="background-color:yellow;">입원</mark>](https://doi.org/10.2337/dc27-S016)
 * Umpierrez GE, et al. Hyperglycemic Crises in Adults With Diabetes: A Consensus Report. Diabetes Care. 2024;47:1257–1275. [https://doi.org/10.2337/dci24-0032](https://doi.org/10.2337/dci24-0032)
 * KDIGO. 2022 Clinical Practice Guideline for Diabetes Management in CKD. [KDIGO](https://kdigo.org/guidelines/diabetes-ckd/) — 같은 페이지의 2026 공개검토 초안은 확정 지침과 구분함
 * KDIGO. 2026 Clinical Practice Guideline for the Management of Anemia in CKD. [확정 지침](https://kdigo.org/wp-content/uploads/2026/01/KDIGO-2026-Anemia-in-CKD-Guideline.pdf)

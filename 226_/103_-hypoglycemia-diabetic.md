@@ -36,7 +36,7 @@
 * Sulfonylurea와 상호작용할 수 있는 약물(예: fluoroquinolone, clarithromycin, trimethoprim/sulfamethoxazole, metronidazole, fluconazole 등) 또는 insulin·SU 효과에 영향을 주는 병용약
 * 원인 불명의 반복 저혈당 또는 insulin 필요량 감소가 있는 T1DM에서는 동반 자가면역 부신질환·갑상선질환 및 coeliac disease도 임상 소견에 따라 감별  <mark style="color:$info;">[ADA/EASD 2026]</mark>
 * 사회경제적 위기 : 식품 불안정, 저소득, 주거 불안정, 의료보장 미흡, 낮은 건강 문해력
-* 여성에서 위험 증가가 보고되지만 개인별 위험은 약제·질환·사회적 요인을 함께 평가  <mark style="color:$info;">[ADA 2026]</mark>
+* 여성에서 위험 증가가 보고되지만 개인별 위험은 약제·질환·사회적 요인을 함께 평가  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 
 ## <mark style="color:green;">임상 양상</mark>
 
@@ -178,7 +178,7 @@ graph TD
 
 _✽혈당 단위는 ㎎/㎗. 경구 포도당·주사 glucagon 용량은 성인 기준; 소아는 개별 처방에 따르며 비강 glucagon의 국내 인정 연령은 4세 이상. 경구 처치를 반복해도 회복되지 않으면 응급 평가_
 
-<p align="center"><em><mark style="color:$info;">저자 재구성(참고문헌 : ADA Standards of Care in Diabetes, Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises, 2026; KDA 당뇨병 진료지침 제9판, 2025; Endocrine Society, 2009)</mark></em></p>
+<p align="center"><em><mark style="color:$info;background-color:yellow;">저자 재구성(참고문헌 : ADA Standards of Care in Diabetes, Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises, 2027; KDA 당뇨병 진료지침 제9판, 2025; Endocrine Society, 2009)</mark></em></p>
 
 ***
 
@@ -200,7 +200,7 @@ _✽혈당 단위는 ㎎/㎗. 경구 포도당·주사 glucagon 용량은 성인
   * 설탕 또는 꿀 : 계량·제품 표시상 탄수화물 약 15 g에 해당하는 양; 한 큰술은 종류·계량에 따라 함량 차이가 있음. α-glucosidase inhibitor 병용자는 순수 포도당 사용
   * 사탕 : 제품별 탄수화물 함량을 확인하여 총량 약 15 g이 되도록 사용
 * 순수 포도당이 1차 선택이며, 지방·단백질이 많은 초콜릿·아이스크림은 흡수가 지연되어 초기 치료에 적합하지 않음
-* AID 사용자는 insulin delivery가 이미 감소·중단되므로 5\~10 g으로도 충분할 수 있음. 운동 동반, 수동 모드, 많은 insulin on board 등에서는 더 필요할 수 있으므로 기기·과거 반응에 따라 사전에 개별 교육  <mark style="color:$info;">[ADA 2026]</mark>
+* AID 사용자는 insulin delivery가 이미 감소·중단되므로 5\~10 g으로도 충분할 수 있음. 운동 동반, 수동 모드, 많은 insulin on board 등에서는 더 필요할 수 있으므로 기기·과거 반응에 따라 사전에 개별 교육  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 
 {% hint style="danger" %}
 **Acarbose 등 α-glucosidase inhibitor를 다른 저혈당 유발 약제와 병용하는 환자** : α-glucosidase inhibitor 단독은 보통 저혈당을 일으키지 않지만, insulin·SU 등과 병용 중 발생한 저혈당은 sucrose(설탕)가 아니라 순수 포도당으로 치료. 과일주스·사탕은 성분이 일정하지 않으므로 포도당 정제·gel이 가장 예측 가능한 선택
@@ -248,7 +248,7 @@ _✽혈당 단위는 ㎎/㎗. 경구 포도당·주사 glucagon 용량은 성인
 ### <mark style="color:orange;">CGM 저혈당 지표와 치료계획 조정</mark>
 
 * 비임신 성인의 일반적인 TBR(time below range) 목표 : ＜70 ㎎/㎗인 시간 ＜4%, ＜54 ㎎/㎗인 시간 ＜1%. 고령·고위험군에서는 ＜70 ㎎/㎗인 시간 ＜1%를 우선하여 개별화; 임신·소아에는 별도 목표 적용
-* 목표를 초과하면 insulin·SU·meglitinide의 감량·변경, 식사·활동 패턴 및 CGM/AID 설정을 재검토. 중증 저혈당은 TBR 목표 달성 여부와 관계없이 치료계획 재평가  <mark style="color:$info;">[ADA 2026]</mark>
+* 목표를 초과하면 insulin·SU·meglitinide의 감량·변경, 식사·활동 패턴 및 CGM/AID 설정을 재검토. 중증 저혈당은 TBR 목표 달성 여부와 관계없이 치료계획 재평가  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 * 야간·공복 저혈당은 기저 insulin의 과다, 식후 저혈당은 식사 insulin 용량·투여 시점·섭취량의 불일치를 우선 점검; 반복 교정 bolus에 의한 insulin stacking도 확인
 * T1DM에서는 저혈당 교정 후에도 기저 insulin을 임의로 완전히 중단하지 않음. 지속 주입 중 일시 중단·감량은 기기와 응급 프로토콜에 따라 시행하고 재개 계획을 마련  <mark style="color:$info;">[ADA/EASD 2026]</mark>
 * 고위험군의 기저 insulin은 NPH보다 장시간형 유사체, 기저-식사요법의 식사 insulin은 regular insulin보다 속효성 유사체를 우선 고려  <mark style="color:$info;">[Endocrine Society 2023]</mark>
@@ -257,7 +257,7 @@ _✽혈당 단위는 ㎎/㎗. 경구 포도당·주사 glucagon 용량은 성인
 
 <table><thead><tr><th width="290">예방 활동</th><th width="90" align="center">초진</th><th width="150" align="center">매 방문</th><th align="center">연 1회</th></tr></thead><tbody><tr><td>저혈당 병력 평가</td><td align="center">✓</td><td align="center">✓</td><td align="center">✓</td></tr><tr><td>저혈당 불감증 평가</td><td align="center">✓</td><td align="center"></td><td align="center">✓</td></tr><tr><td>인지기능 및 기타 저혈당 위험 인자 평가</td><td align="center">✓</td><td align="center"></td><td align="center">✓</td></tr><tr><td>저혈당 예방·대처 구조화 교육</td><td align="center">✓</td><td align="center">재발 또는 고위험 약제 시작 시</td><td align="center">재발 또는 고위험 약제 시작 시</td></tr><tr><td>당뇨병 기술(CGM/AID 등) 필요성 검토</td><td align="center">✓</td><td align="center">✓</td><td align="center">✓</td></tr><tr><td>치료계획 재평가·단순화·약제 변경</td><td align="center">✓</td><td align="center">Level 2/3, 급성 질환·상호작용 시</td><td align="center">Level 2/3, 급성 질환·상호작용 시</td></tr><tr><td>Glucagon 처방·주변인 교육</td><td align="center">✓</td><td align="center"></td><td align="center">✓</td></tr><tr><td>저혈당 인지능 회복 교육</td><td align="center">불감증 시</td><td align="center"></td><td align="center">불감증 시</td></tr></tbody></table>
 
-_✽ADA 2026 Table 6.7 재구성; 제시된 주기는 최소 권고이며 임상 판단에 따라 더 자주 시행_
+_✽<mark style="background-color:yellow;">ADA 2027</mark> Table 6.7 재구성; 제시된 주기는 최소 권고이며 임상 판단에 따라 더 자주 시행_
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
@@ -393,7 +393,7 @@ _✽당뇨병에 동반된 저혈당은 해당 E1x.63을 우선 검토하며 E16
 
 ### 임상 근거
 
-1. American Diabetes Association Professional Practice Committee for Diabetes. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1):S132–S149. [원문](https://doi.org/10.2337/dc26-S006)
+1. <mark style="background-color:yellow;">American Diabetes Association Professional Practice Committee for Diabetes. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S144–S171.</mark> [원문](https://doi.org/10.2337/dc27-S006)
 2. 대한당뇨병학회. 2025 당뇨병 진료지침. 제9판. 저혈당 평가·예방·관리. [학회 자료](https://www.diabetes.or.kr/bbs/?code=guide&mode=view&number=2078)
 3. McCall AL, et al. Management of Individuals With Diabetes at High Risk for Hypoglycemia: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2023;108:529–562. [원문](https://doi.org/10.1210/clinem/dgac596)
 4. Cryer PE, et al. Evaluation and Management of Adult Hypoglycemic Disorders: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2009;94:709–728. [원문](https://doi.org/10.1210/jc.2008-1410)
@@ -403,7 +403,6 @@ _✽당뇨병에 동반된 저혈당은 해당 E1x.63을 우선 검토하며 E16
 7. Joint British Diabetes Societies for Inpatient Care. Diabetes at the Front Door. Revised May 2023. Appendix 2: Treatment of hypoglycaemia. [원문](https://www.diabetes.org.uk/sites/default/files/2023-06/JBDS%2016%20Diabetes%20at%20the%20Front%20Door%20Guideline%20qr%20code.pdf)
 8. Royal Children's Hospital Melbourne. Clinical Practice Guidelines: Oral Hypoglycaemic Poisoning. Updated December 2020. [원문](https://www.rch.org.au/clinicalguide/guideline_index/Oral_Hypoglycaemic_Poisoning/)
 9. Ryan E, Rushton W. Variations in Octreotide Dosing in Published Reports of Sulfonylurea Toxicity: A Systematic Review, 1988-Present. J Med Toxicol. 2025;21:260–275. [원문](https://doi.org/10.1007/s13181-024-01054-5)
-10. <mark style="background-color:yellow;">American Diabetes Association Professional Practice Committee for Diabetes. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Suppl 1).</mark> [원문](https://doi.org/10.2337/dc27-S006)
 10. Gupta M, et al. Octreotide Administration Methods in Sulfonylurea Poisoning: A Retrospective Chart Review. J Med Toxicol. 2026;22:415–422. [서지·초록](https://pubmed.ncbi.nlm.nih.gov/42687079/)
 
 ### 허가·급여 확인 자료

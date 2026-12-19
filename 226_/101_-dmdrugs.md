@@ -28,7 +28,7 @@
 
 * 생활 습관 중재, 체중 감량 등 예방 조치 우선; 당뇨병 예방을 위해 주 150분 이상 중강도 이상의 신체 활동, 과체중/비만 시 체중의 5% 이상 감량·유지 (☞ [당뇨병 관리](100_-diabetes-mellitus.md#prediabetes))
 * 과체중/비만인 당뇨병전단계 성인에서 T2DM 예방을 위해 metformin 사용을 고려할 수 있음 \[제한적권고]. 국내 당뇨병전단계 예방 목적은 허가 외 사용임
-  * 특히 25~59세, BMI ≥35 ㎏/㎡, 공복혈당 ≥110 ㎎/㎗, A1C ≥6.0% 또는 임신당뇨병 과거력 등 진행 고위험군에서 고려 가치가 큼. 생활 습관 중재를 대체하지 않음 <mark style="color:$info;">[ADA 2026]</mark>
+  * 특히 25~59세, BMI ≥35 ㎏/㎡, 공복혈당 ≥110 ㎎/㎗, A1C ≥6.0% 또는 임신당뇨병 과거력 등 진행 고위험군에서 고려 가치가 큼. 생활 습관 중재를 대체하지 않음 <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 
 ### <mark style="color:orange;">1형 당뇨병 (T1DM)</mark> <a id="type-1-diabetes"></a>
 
@@ -37,7 +37,7 @@
 * T1DM 성인에서 MDI 또는 인슐린 펌프 치료 시 연속 혈당 측정기(CGM)를 연동한 치료를 권고
 * MDI 시 초단기 작용 인슐린 유사체 및 장기 작용 인슐린 유사체를 우선 사용
 * 자동 인슐린 주입기(AID, Automated Insulin Delivery)를 안전하게 사용할 수 있는 모든 T1DM 성인에서-저혈당 위험과 A1C를 모두 낮추기 위해- AID 사용을 권고
-  * AID는 T1DM 성인·소아뿐 아니라 다회 인슐린 주사(MDI)·인슐린 펌프(CSII)·센서 강화 펌프 치료 중인 T2DM 환자에서도 우선 고려되는 인슐린 전달 방식이며, 기저 인슐린만 사용 중인 T2DM 환자가 개별화된 혈당 목표에 도달하지 못하는 경우에도 AID 사용을 고려할 수 있음 <mark style="color:$info;">[ADA 2026]</mark>
+  * AID는 T1DM 성인·소아뿐 아니라 다회 인슐린 주사(MDI)·인슐린 펌프(CSII)·센서 강화 펌프 치료 중인 T2DM 환자에서도 우선 고려되는 인슐린 전달 방식이며, 기저 인슐린만 사용 중인 T2DM 환자가 개별화된 혈당 목표에 도달하지 못하는 경우에도 AID 사용을 고려할 수 있음 <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
   * ADA의 임상적 AID·연속피하인슐린주입(CSII) 시작 요건에 C-peptide·자가항체 결과 또는 특정 인슐린 치료 기간은 포함되지 않음. 국내 기기 허가·급여 요건과는 구분
 * 저혈당 무감지증이나 중증 저혈당이 발생한 T1DM 성인에게는 저혈당 예방과 저혈당 인지 능력 회복을 위한 전문화·특화된 교육 시행
 * CGM 상시 사용에도 불구하고 저혈당 위험이 높으나 AID를 사용할 수 없는 T1DM 성인에게는 기저 인슐린 주입 중단 알고리듬을 내장한 센서 강화 인슐린 펌프(SAP) 사용을 고려
@@ -48,7 +48,7 @@
 
 * 진단 즉시 생활 습관 교정과 자기 관리 방법을 적극적으로 교육하고 지속하도록 모니터링
 * 과이화 작용(설명되지 않는 체중 감소 등), 증상성 고혈당(다음·다뇨), 케톤증 또는 인슐린 결핍 의심 시 인슐린 치료를 지연하지 않음
-  * 증상이 없어도 A1C ＞10% 또는 혈당 ≥300 ㎎/㎗이면 인슐린 치료를 적극 고려함. DKA/HHS가 의심되면 외래 약제 조정보다 응급 평가가 우선임 <mark style="color:$info;">[ADA 2026]</mark>
+  * 증상이 없어도 A1C ＞10% 또는 혈당 ≥300 ㎎/㎗이면 인슐린 치료를 적극 고려함. DKA/HHS가 의심되면 외래 약제 조정보다 응급 평가가 우선임 <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
   * A1C 9%를 기준으로 인슐린 치료 여부를 결정하는 것은 근거가 빈약하고 현실에 맞지 않음. A1C 9% 이하에서도 과이화 작용 증상이 있으면 인슐린 치료가 필요하고, A1C 9% 이상이더라도 반드시 인슐린이 필요한 것은 아닐 수 있음 <mark style="color:$info;">[KDA 2025]</mark>
 * KDA 2025에서는 metformin을 모든 환자의 일률적인 1차 약제로 우선 권고하지 않으며, 초기부터 동반 질환과 약제 특성을 고려하여 선택함. 다만 ASCVD·심부전·CKD·비만 등 특정 동반질환이 없는 일반적인 T2DM 환자에서는 비용·안전성·혈당 강하 효과와 장기간의 임상 경험을 고려할 때 metformin이 여전히 합리적인 기본 약제임
 * 심부전 동반 시 심부전 이익이 입증된 SGLT2i를 A1C 수치와 무관하게 우선 사용하고 금기나 부작용이 없는 한 유지
@@ -124,7 +124,7 @@ style J fill:#ffff00
 
 ### <mark style="color:orange;">임상 상황별 우선 약제</mark>
 
-<table data-search="false"><thead><tr><th width="180">임상 상황</th><th width="230">우선 약제</th><th>임상 Pearls</th></tr></thead><tbody><tr><td>심부전(HFrEF/전반)</td><td>SGLT2i</td><td>A1C와 무관하게 우선 사용; 삼투성 이뇨에 따른 체액량 감소·저혈압 주의</td></tr><tr><td>증상성 HFpEF + 비만</td><td>효과가 입증된 GLP-1 기반 약제(semaglutide 2.4 ㎎ 또는 tirzepatide)</td><td>A1C와 무관하게 치료 계획에 포함; semaglutide는 증상·운동능력 개선, tirzepatide는 증상 및 심부전 악화 사건 감소 근거</td></tr><tr><td>CKD / 알부민뇨</td><td>SGLT2i</td><td>지침상 eGFR ≥20에서 신장 보호 목적으로 권고하나 실제 시작 기준은 성분별 국내 허가사항 확인; eGFR ＜45에서 혈당 강하 효과 제한적</td></tr><tr><td><mark style="background-color:yellow;">CKD 발생 전 + ASCVD 또는 그 위험</mark></td><td><mark style="background-color:yellow;">SGLT2i 고려</mark></td><td><mark style="background-color:yellow;">알부민뇨·eGFR 감소가 생기기 전의 1차 예방 목적. 이미 발생한 CKD의 진행 억제와 구분 [ADA 2027]</mark></td></tr><tr><td>진행된 CKD (eGFR ＜30)</td><td>신기능 제한이 적은 GLP-1 RA 등</td><td>저혈당 위험과 영양 상태를 평가; exenatide·lixisenatide에는 별도 신기능 제한이 있음</td></tr><tr><td>투석</td><td>허가·영양 상태에 따라 GLP-1 기반 약제, 인슐린, DPP-4i 등으로 개별화</td><td>ADA 2026은 신장 청소에 의존하지 않는 GLP-1 기반 치료를 고려하도록 권고함. 국내 성분별 말기신장병 허가·임상경험 및 위장관 증상·영양 악화를 구분하여 전문 진료에서 선택</td></tr><tr><td>ASCVD 동반</td><td>심혈관 이익 입증 GLP-1 RA 또는 SGLT2i; tirzepatide도 국내 적응증에 따라 고려</td><td>심혈관 보호 입증 약제 우선; GLP-1 RA는 체중 감소·뇌졸중 예방에도 유리</td></tr><tr><td>비만 동반</td><td>Tirzepatide 또는 Semaglutide</td><td>T2DM 동반 비만에서 tirzepatide의 72주 체중 감소는 약 13~15%(위약 대비 약 10~12%); 초기 위장관 부작용을 줄이기 위해 저용량부터 증량</td></tr><tr><td>생검 확인 MASH 또는 간섬유화 고위험</td><td>GLP-1 RA 우선</td><td>MASH 이득 입증 약제를 혈당 관리 목적으로 우선 사용 <mark style="color:$info;">[ADA 2026]</mark>; pioglitazone 또는 tirzepatide도 고려 가능. <mark style="background-color:yellow;">Pioglitazone + GLP-1 RA 및/또는 SGLT2i 병용도 고려 가능 [ADA 2027]</mark></td></tr><tr><td>저혈당 우려 (고령·불규칙 식사)</td><td>DPP-4i / SGLT2i / GLP-1 RA</td><td>SU·meglitinide 회피; linagliptin은 CKD에서도 용량 조절 불필요</td></tr><tr><td>비용 부담</td><td>Metformin, Sulfonylurea</td><td>저렴·효과 검증; SU는 저혈당 위험 - 고령·신기능 저하 시 glibenclamide 회피</td></tr><tr><td>허혈성 뇌졸중 동반</td><td>GLP-1 RA 또는 Pioglitazone</td><td>출혈성 뇌졸중에는 적용 안 됨; TZD는 심부전 환자에서 회피하며 국내 성분별 금기를 적용</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="180">임상 상황</th><th width="230">우선 약제</th><th>임상 Pearls</th></tr></thead><tbody><tr><td>심부전(HFrEF/전반)</td><td>SGLT2i</td><td>A1C와 무관하게 우선 사용; 삼투성 이뇨에 따른 체액량 감소·저혈압 주의</td></tr><tr><td>증상성 HFpEF + 비만</td><td>효과가 입증된 GLP-1 기반 약제(semaglutide 2.4 ㎎ 또는 tirzepatide)</td><td>A1C와 무관하게 치료 계획에 포함; semaglutide는 증상·운동능력 개선, tirzepatide는 증상 및 심부전 악화 사건 감소 근거</td></tr><tr><td>CKD / 알부민뇨</td><td>SGLT2i</td><td>지침상 eGFR ≥20에서 신장 보호 목적으로 권고하나 실제 시작 기준은 성분별 국내 허가사항 확인; eGFR ＜45에서 혈당 강하 효과 제한적</td></tr><tr><td><mark style="background-color:yellow;">CKD 발생 전 + ASCVD 또는 그 위험</mark></td><td><mark style="background-color:yellow;">SGLT2i 고려</mark></td><td><mark style="background-color:yellow;">알부민뇨·eGFR 감소가 생기기 전의 1차 예방 목적. 이미 발생한 CKD의 진행 억제와 구분 [ADA 2027]</mark></td></tr><tr><td>진행된 CKD (eGFR ＜30)</td><td>신기능 제한이 적은 GLP-1 RA 등</td><td>저혈당 위험과 영양 상태를 평가; exenatide·lixisenatide에는 별도 신기능 제한이 있음</td></tr><tr><td>투석</td><td>허가·영양 상태에 따라 GLP-1 기반 약제, 인슐린, DPP-4i 등으로 개별화</td><td><mark style="background-color:yellow;">ADA 2027</mark>은 신장 청소에 의존하지 않는 GLP-1 기반 치료를 고려하도록 권고함. 국내 성분별 말기신장병 허가·임상경험 및 위장관 증상·영양 악화를 구분하여 전문 진료에서 선택</td></tr><tr><td>ASCVD 동반</td><td>심혈관 이익 입증 GLP-1 RA 또는 SGLT2i; tirzepatide도 국내 적응증에 따라 고려</td><td>심혈관 보호 입증 약제 우선; GLP-1 RA는 체중 감소·뇌졸중 예방에도 유리</td></tr><tr><td>비만 동반</td><td>Tirzepatide 또는 Semaglutide</td><td>T2DM 동반 비만에서 tirzepatide의 72주 체중 감소는 약 13~15%(위약 대비 약 10~12%); 초기 위장관 부작용을 줄이기 위해 저용량부터 증량</td></tr><tr><td>생검 확인 MASH 또는 간섬유화 고위험</td><td>GLP-1 RA 우선</td><td>MASH 이득 입증 약제를 혈당 관리 목적으로 우선 사용 <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>; pioglitazone 또는 tirzepatide도 고려 가능. <mark style="background-color:yellow;">Pioglitazone + GLP-1 RA 및/또는 SGLT2i 병용도 고려 가능 [ADA 2027]</mark></td></tr><tr><td>저혈당 우려 (고령·불규칙 식사)</td><td>DPP-4i / SGLT2i / GLP-1 RA</td><td>SU·meglitinide 회피; linagliptin은 CKD에서도 용량 조절 불필요</td></tr><tr><td>비용 부담</td><td>Metformin, Sulfonylurea</td><td>저렴·효과 검증; SU는 저혈당 위험 - 고령·신기능 저하 시 glibenclamide 회피</td></tr><tr><td>허혈성 뇌졸중 동반</td><td>GLP-1 RA 또는 Pioglitazone</td><td>출혈성 뇌졸중에는 적용 안 됨; TZD는 심부전 환자에서 회피하며 국내 성분별 금기를 적용</td></tr></tbody></table>
 
 {% hint style="info" %}
 복합 질환 동반 시 단독 인자 기준이 아니라 우선 순위를 종합 판단. 예) CKD + ASCVD → SGLT2i 우선, GLP-1 RA 병용 고려.
@@ -139,7 +139,7 @@ style J fill:#ffff00
 α-Gi=α-Glucosidase inhibitor; CG=cana-, DG=dapa-, EG=empa-, ETG=ertu-gliflozin (CG·ETG는 임상시험 근거 표기이며 현재 국내 처방 목록에서 제외)\
 _✽ A1C 변화는 시작 A1C·용량·병용약·관찰 기간에 따라 달라지며 약제 간 직접 비교 수치가 아님. 저혈당 ‘-’는 단독 사용 시 낮은 위험을 뜻하며 SU·인슐린 병용 시 위험이 증가함._
 
-_<mark style="color:$info;">Ref. KDA 당뇨병 진료지침 제9판. 2025. 표 6-2.1; ADA Standards of Care in Diabetes 2026; FLOW; SURPASS-CVOT; SUMMIT</mark>_
+_<mark style="color:$info;background-color:yellow;">Ref. KDA 당뇨병 진료지침 제9판. 2025. 표 6-2.1; ADA Standards of Care in Diabetes 2027; FLOW; SURPASS-CVOT; SUMMIT</mark>_
 
 ## <mark style="color:green;">경구제</mark>
 
@@ -363,14 +363,14 @@ _¹⁾ 심혈관 질환 예방 효과가 입증됨(ASCVD 동반 시 우선 선�
 
 * GLP-1 및 GIP(glucose-dependent insulinotropic polypeptide) receptor에 모두 작용
 * 작용 : 인슐린 생산↑, 간 당 생성↓, 위장관 통과 지연(포만감 유지), 식욕 억제; 혈당 강하 + 체중 감소
-* A1C 및 체중 감소 효과 : 비만 동반 T2DM 대상 연구(SURMOUNT-2)에서 위약 대비 A1C 1.55\~1.57%, 체중 9.6\~11.6% 감소(72주, 10 ㎎·15 ㎎ 용량); 혈당·체중 감소 효과가 큰 약제 중 하나 <mark style="color:$info;">[ADA 2026]</mark>
+* A1C 및 체중 감소 효과 : 비만 동반 T2DM 대상 연구(SURMOUNT-2)에서 위약 대비 A1C 1.55\~1.57%, 체중 9.6\~11.6% 감소(72주, 10 ㎎·15 ㎎ 용량); 혈당·체중 감소 효과가 큰 약제 중 하나 <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
 * 심혈관 이득 : SURPASS-CVOT에서 dulaglutide 대비 MACE 비열등성 확인(HR 0.92, 95.3% CI 0.83~1.01); 우월성은 입증되지 않음. **2026년 10월 22일 국내 허가 변경으로 확증된 심혈관질환이 있는 성인 T2DM에서 MACE 위험 감소 적응증이 추가됨**. KDA 2025의 우선 약제 목록 이후의 변경임 <mark style="color:$info;">[SURPASS-CVOT; 국내 품목허가정보]</mark>
 * 금기 : 갑상선 수질암의 개인력·가족력 또는 MEN2, 주성분·첨가제 과민반응, **T1DM(국내 허가)**
 * 주의 : 췌장염, GLP-1 RA에 과민 반응 병력, 중증 위장관 질환, 급성 신장 손상, 중증 간장애, 당뇨병 망막병증, 급성 담낭 질환
 * tirzepatide : 2.5 ㎎ qwk SQ ×4주 → <a href="https://www.health.kr/drug/2023062900006" title="마운자로프리필드펜주5㎎/0.5㎖">5 ㎎</a> qwk; 추가 조절이 필요한 경우에만 현재 용량을 최소 4주 유지한 뒤 2.5 ㎎씩 증량(성인 최대 <a href="https://www.health.kr/drug/2023062900008" title="마운자로프리필드펜주15㎎/0.5㎖">15 ㎎</a>/wk) <mark style="color:blue;">\[마운자로]</mark>
   * 2.5 ㎎은 치료 시작과 위장관 적응을 위한 용량이며 혈당 조절을 위한 유지 용량은 아님
   * 2026년 10월 국내 허가에는 만 10세 이상 소아 T2DM의 **병용요법**도 포함됨(소아 최대 <a href="https://www.health.kr/drug/2023062900003" title="마운자로프리필드펜주10㎎/0.5㎖">10 ㎎</a>/wk). 성인 단독요법·체중관리 적응증 및 용량과 구분하고 소아 전문 진료에서 시행함
-  * 증상성 HFpEF + 비만 동반 T2DM : 심부전 관련 증상 개선 및 이벤트 감소 효과가 입증되어 A1C와 무관하게 혈당 치료 계획에 포함 권고 (ADA 2026)
+  * 증상성 HFpEF + 비만 동반 T2DM : 심부전 관련 증상 개선 및 이벤트 감소 효과가 입증되어 A1C와 무관하게 혈당 치료 계획에 포함 권고 (<mark style="background-color:yellow;">ADA 2027</mark>)
   * 경구피임약 복용 여성 주의 : 위 배출 지연으로 경구피임약 흡수가 저하될 수 있음; 투여 시작 후 4주간 및 매 증량 후 4주간 비경구 피임법으로 전환하거나 차단(barrier) 피임법을 병행
 
 #### <mark style="color:$primary;">인슐린/GLP-1 RA 복합제</mark>
@@ -441,7 +441,7 @@ _LAA=long-acting insulin analog; MDI=multiple daily injections; RAA=rapid-acting
 ✽ +와 $ 기호는 각 항목 간 상대적 비교를 나타냄\
 ✽Insulin-only bionic pancreas(예: iLet) : 초기 체중 입력을 바탕으로 용량을 적응 조절하며 정밀한 탄수화물 g 계산은 필요하지 않지만, **식사 종류와 평소 대비 양(보통·많음·적음)을 알리는 입력은 필요**함. 식사 입력이 전혀 필요 없는 완전 자동 시스템으로 설명하지 않음 <mark style="color:$info;">[제조사 사용안내]</mark>
 
-<p align="center"><em><mark style="color:$info;">Ref. ADA. Standards of Care in Diabetes. 2026. Figure 9.1</mark></em></p>
+<p align="center"><em><mark style="color:$info;background-color:yellow;">Ref. ADA. Standards of Care in Diabetes. 2027. Figure 9.1</mark></em></p>
 
 ### <mark style="color:orange;">인슐린 치료 시작 용량 및 용량 조절</mark>
 
@@ -495,12 +495,12 @@ _(제시된 구간은 예시이며, 개별화된 목표 공복 혈당에 맞추�
 * 강화 인슐린 요법과 real-time CGM이 목표 달성에 실패한 T1DM 환자에서 AID가 유용함
 * 안전하게 기기를 사용할 수 있는 T1DM 및 MDI/CSII 치료 중인 T2DM에서 AID를 우선 고려함. 기저 인슐린만 사용하는 T2DM은 개별화된 목표 미달 시 고려할 수 있음. 기존 MDI·CGM의 실패가 AID 시작의 필수 조건은 아님
 * <mark style="background-color:yellow;">CGM은 인슐린 치료 여부와 관계없이 약물 치료 중인 당뇨병 환자에게 진단 시점부터 권고함</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
-* CGM은 환자 상황에 맞는 실시간·전문가용 등의 기기를 선택함. ADA 2026의 OTC-CGM은 **미국의 처방전 없이 구입 가능한 의료기기 분류**로, ‘일반의약품 CGM’으로 번역하지 않음. 저혈당 알람이 없는 소비자용 기기를 인슐린 사용·저혈당 고위험 환자의 안전 감시용으로 대체하지 않음. 국내에서는 기기별 허가·급여·알람 기능을 구분함(☞ [당뇨병](100_-diabetes-mellitus.md))
+* CGM은 환자 상황에 맞는 실시간·전문가용 등의 기기를 선택함. <mark style="background-color:yellow;">ADA 2027</mark>의 OTC-CGM은 **미국의 처방전 없이 구입 가능한 의료기기 분류**로, ‘일반의약품 CGM’으로 번역하지 않음. 저혈당 알람이 없는 소비자용 기기를 인슐린 사용·저혈당 고위험 환자의 안전 감시용으로 대체하지 않음. 국내에서는 기기별 허가·급여·알람 기능을 구분함(☞ [당뇨병](100_-diabetes-mellitus.md))
 
 ### <mark style="color:orange;">CGM 데이터 판독 및 관리 실무</mark> <a id="cgm-interpretation"></a>
 
 * 데이터 확보 기간
-  * 통상 **10~14일, 데이터 확보율 ≥70%**를 바탕으로 TIR·TBR·TAR 및 일중 패턴을 평가함 <mark style="color:$info;">[ADA 2026]</mark>
+  * 통상 <mark style="background-color:yellow;">**≥14일, CGM 작동 시간 ≥70%**</mark>를 바탕으로 TIR·TBR·TAR 및 일중 패턴을 평가함 <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
   * 반복 패턴으로 치료를 조정하되 저혈당·급성 고혈당·케톤증 또는 약제 변경 직후에는 데이터가 1주 쌓일 때까지 조치를 미루지 않음
   * 안정적 혈당 조절, 저혈당 위험이 낮은 요법, 모니터링 피로가 있는 환자는 상시 착용 대신 연 수회 2\~4주씩 간헐 사용도 대안
   * <mark style="background-color:yellow;">비인슐린 치료 환자에서도 식사·활동·약물 조정에 활용. 계속 착용하기 어려우면 주기적으로 사용하는 방법을 고려</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
@@ -659,9 +659,7 @@ R73.9 상세불명의 고혈당증
 ### <mark style="color:orange;">임상 근거</mark>
 
 * 대한당뇨병학회. 당뇨병 진료지침 제9판. 2025; 영문판: 2025 Clinical Practice Guidelines for Diabetes Management in Korea: Recommendation of the Korean Diabetes Association. Diabetes Metab J. 2025;49:582–783. [https://doi.org/10.4093/dmj.2025.0469](https://doi.org/10.4093/dmj.2025.0469)
-* American Diabetes Association. 9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes—2026. [https://doi.org/10.2337/dc26-S009](https://doi.org/10.2337/dc26-S009)
-* <mark style="background-color:yellow;">American Diabetes Association. Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Suppl 1). 이 장에서 [ADA 2027]로 표시한 권고.</mark> [동반 질환](https://doi.org/10.2337/dc27-S004) · [혈당 목표·저혈당](https://doi.org/10.2337/dc27-S006) · [기기](https://doi.org/10.2337/dc27-S007) · [비만](https://doi.org/10.2337/dc27-S008) · [약물](https://doi.org/10.2337/dc27-S009) · [CKD](https://doi.org/10.2337/dc27-S011)
-* American Diabetes Association. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises; 7. Diabetes Technology; 11. Chronic Kidney Disease and Risk Management; 16. Diabetes Care in the Hospital. Standards of Care in Diabetes—2026. [진료지침 모음](https://diabetesjournals.org/care/issue/49/Supplement_1)
+* <mark style="background-color:yellow;">American Diabetes Association. Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Suppl 1). 예방, 동반 질환, 혈당 목표·저혈당, 기기, 비만, 약물, 심혈관, CKD 및 입원 관리.</mark> [진료지침 모음](https://diabetesjournals.org/care/issue/50/Supplement_1) · [동반 질환](https://doi.org/10.2337/dc27-S004) · [혈당 목표·저혈당](https://doi.org/10.2337/dc27-S006) · [기기](https://doi.org/10.2337/dc27-S007) · [비만](https://doi.org/10.2337/dc27-S008) · [약물](https://doi.org/10.2337/dc27-S009) · [CKD](https://doi.org/10.2337/dc27-S011) · [<mark style="background-color:yellow;">예방</mark>](https://doi.org/10.2337/dc27-S003) · [<mark style="background-color:yellow;">심혈관</mark>](https://doi.org/10.2337/dc27-S010) · [<mark style="background-color:yellow;">입원</mark>](https://doi.org/10.2337/dc27-S016)
 * American Diabetes Association; European Association for the Study of Diabetes. Management of type 2 diabetes, 2026: a consensus report. [https://doi.org/10.1007/s00125-026-06855-7](https://doi.org/10.1007/s00125-026-06855-7)
 * Jacobsen LM, Schatz DA. Type 1 Diabetes: A Review. JAMA. 2026;335:1070–1083. [https://doi.org/10.1001/jama.2026.0048](https://doi.org/10.1001/jama.2026.0048)
 * Beta Bionics. iLet Bionic Pancreas — Meal Announcements Guide/FAQs. 정밀 탄수화물 계산과 식사 알림의 차이. [제조사 사용안내](https://www.betabionics.com/faqs/)
