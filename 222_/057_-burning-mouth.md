@@ -443,25 +443,29 @@ class C,D,F,H,I,Q,T,U,V,X sky
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). Cephalalgia. 2018;38(1):1-211. - 13.11 Burning mouth syndrome 및 13.2.1 Glossopharyngeal neuralgia. [BMS 진단 기준](https://ichd-3.org/13-painful-cranial-neuropathies-and-other-facial-pains/13-11-persistent-idiopathic-facial-pain-pifp/); [설인신경통 진단 기준](https://ichd-3.org/13-painful-cranial-neuropathies-and-other-facial-pains/13-2-glossopharyngeal-neuralgia/13-2-1-glossopharyngeal-neuralgia/)
-* International Classification of Orofacial Pain, 1st edition (ICOP). Cephalalgia. 2020;40(2):129-221. [원문](https://doi.org/10.1177/0333102419893823)
-* Currie CC, et al. Developing a research diagnostic criteria for burning mouth syndrome: Results from an international Delphi process. J Oral Rehabil. 2021;48(3):308-331. [원문](https://doi.org/10.1111/joor.13123)
-* El-Rubaiy M, et al. Optimized and validated clinical diagnostic criteria for burning mouth syndrome. Cephalalgia. 2026;46(6):03331024261455835. - 수정 기준 제안 연구이며 공식 ICHD-3/ICOP-1 개정을 의미하지 않음. [원문](https://doi.org/10.1177/03331024261455835)
-* Wu S, et al. Worldwide prevalence estimates of burning mouth syndrome: A systematic review and meta-analysis. Oral Dis. 2022;28(6):1431-1440. [원문](https://doi.org/10.1111/odi.13868)
-* Sardella A, et al. Burning mouth syndrome: a retrospective study investigating spontaneous remission and response to treatments. Oral Dis. 2006;12(2):152-155. [원문](https://doi.org/10.1111/j.1601-0825.2005.01174.x)
-* Alvarenga-Brant R, et al. Treatments for Burning Mouth Syndrome: A Network Meta-analysis. J Dent Res. 2023;102(2):135-145. [원문](https://doi.org/10.1177/00220345221130025)
-* Gremeau-Richard C, et al. Topical clonazepam in stomatodynia: a randomised placebo-controlled study. Pain. 2004;108(1-2):51-57. [서지](https://pubmed.ncbi.nlm.nih.gov/15109507/)
-* Aravena-Ávila CL, Santander-Sandoval JF, Rivera C. Clinical–Psychological Characteristics and Clonazepam Outcomes in Burning Mouth Syndrome: A Systematic Review Based on the SWiM Approach. J Oral Pathol Med. 2026;55(9):994-1007. [원문](https://doi.org/10.1111/jop.70164)
-* Lu C, Zhou X, Yang C, et al. Efficacy and safety of photobiomodulation combined with oral cryotherapy on oral mucosa pain in patients with burning mouth syndrome: a multi-institutional, randomized, controlled trial. BMC Med. 2025;23:196. [원문](https://doi.org/10.1186/s12916-025-04015-z)
-* de Andrade Silva AP, et al. Is Capsaicin Effective in Relieving the Symptoms of Burning Mouth Syndrome? A Systematic Review. J Oral Rehabil. 2026;53(10):1985-1996. [원문](https://doi.org/10.1111/joor.70275)
-* EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA). Scientific opinion on the relationship between intake of alpha-lipoic acid (thioctic acid) and the risk of insulin autoimmune syndrome. EFSA J. 2021;19(6):6577. [원문](https://doi.org/10.2903/j.efsa.2021.6577)
-* Health Canada. Summary Safety Review - Alpha Lipoic Acid - Assessing the Potential Risk of Low Blood Sugar (Hypoglycemic Episodes). 2016. [안전성 검토](https://www.canada.ca/en/health-canada/services/drugs-health-products/medeffect-canada/safety-reviews/summary-safety-review-alpha-lipoic-acid-assessing-potential-risk-low-blood-sugar-hypoglycemic.html)
-* [Mackie SL, et al. BSR guideline on diagnosis and treatment of giant cell arteritis. Rheumatology. 2020;59(3):e1-e23.](https://doi.org/10.1093/rheumatology/kez672) - 턱·혀 파행과 시각 증상, 신속 평가.
+* Headache Classification Committee of the International Headache Society (IHS). [The International Classification of Headache Disorders, 3rd edition (ICHD-3)](https://doi.org/10.1177/0333102417738202). Cephalalgia 2018;38(1):1-211
+  * 13.11 Burning mouth syndrome([BMS 진단 기준](https://ichd-3.org/13-painful-cranial-neuropathies-and-other-facial-pains/13-11-persistent-idiopathic-facial-pain-pifp/))과 13.2.1 Glossopharyngeal neuralgia([설인신경통 진단 기준](https://ichd-3.org/13-painful-cranial-neuropathies-and-other-facial-pains/13-2-glossopharyngeal-neuralgia/13-2-1-glossopharyngeal-neuralgia/))
+* [International Classification of Orofacial Pain, 1st edition (ICOP)](https://doi.org/10.1177/0333102419893823). Cephalalgia 2020;40(2):129-221
+* Currie CC, et al. [Developing a research diagnostic criteria for burning mouth syndrome: Results from an international Delphi process](https://doi.org/10.1111/joor.13123). J Oral Rehabil 2021;48(3):308-331
+* El-Rubaiy M, et al. [Optimized and validated clinical diagnostic criteria for burning mouth syndrome](https://doi.org/10.1177/03331024261455835). Cephalalgia 2026;46(6):03331024261455835
+  * 수정 기준 제안 연구이며 공식 ICHD-3/ICOP-1 개정을 의미하지 않음
+* Wu S, et al. [Worldwide prevalence estimates of burning mouth syndrome: A systematic review and meta-analysis](https://doi.org/10.1111/odi.13868). Oral Dis 2022;28(6):1431-1440
+* Sardella A, et al. [Burning mouth syndrome: a retrospective study investigating spontaneous remission and response to treatments](https://doi.org/10.1111/j.1601-0825.2005.01174.x). Oral Dis 2006;12(2):152-155
+* Alvarenga-Brant R, et al. [Treatments for Burning Mouth Syndrome: A Network Meta-analysis](https://doi.org/10.1177/00220345221130025). J Dent Res 2023;102(2):135-145
+* Gremeau-Richard C, et al. [Topical clonazepam in stomatodynia: a randomised placebo-controlled study](https://doi.org/10.1016/j.pain.2003.12.002). Pain 2004;108(1-2):51-57
+* Aravena-Ávila CL, et al. [Clinical–Psychological Characteristics and Clonazepam Outcomes in Burning Mouth Syndrome: A Systematic Review Based on the SWiM Approach](https://doi.org/10.1111/jop.70164). J Oral Pathol Med 2026;55(9):994-1007
+* Lu C, et al. [Efficacy and safety of photobiomodulation combined with oral cryotherapy on oral mucosa pain in patients with burning mouth syndrome: a multi-institutional, randomized, controlled trial](https://doi.org/10.1186/s12916-025-04015-z). BMC Med 2025;23:196
+* de Andrade Silva AP, et al. [Is Capsaicin Effective in Relieving the Symptoms of Burning Mouth Syndrome? A Systematic Review](https://doi.org/10.1111/joor.70275). J Oral Rehabil 2026;53(10):1985-1996
+* EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA). [Scientific opinion on the relationship between intake of alpha-lipoic acid (thioctic acid) and the risk of insulin autoimmune syndrome](https://doi.org/10.2903/j.efsa.2021.6577). EFSA J 2021;19(6):6577
+* Health Canada. [Summary Safety Review - Alpha Lipoic Acid - Assessing the Potential Risk of Low Blood Sugar (Hypoglycemic Episodes)](https://www.canada.ca/en/health-canada/services/drugs-health-products/medeffect-canada/safety-reviews/summary-safety-review-alpha-lipoic-acid-assessing-potential-risk-low-blood-sugar-hypoglycemic.html). 2016
+* Mackie SL, et al. [BSR guideline on diagnosis and treatment of giant cell arteritis](https://doi.org/10.1093/rheumatology/kez672). Rheumatology 2020;59(3):e1-e23
+  * 턱·혀 파행과 시각 증상, 신속 평가
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인; amitriptyline의 제품별 금기와 국소 clonazepam을 포함한 허가 외 사용의 안전성 확인
-* [FDA. Gabapentin·pregabalin: Serious Breathing Problems. 2019.](https://www.fda.gov/safety/medical-product-safety-information/neurontin-gralise-horizant-gabapentin-and-lyrica-lyrica-cr-pregabalin-drug-safety-communication) - 중추신경 억제제 병용 및 호흡억제 위험.
+* FDA. [Gabapentin·pregabalin: Serious Breathing Problems](https://www.fda.gov/safety/medical-product-safety-information/neurontin-gralise-horizant-gabapentin-and-lyrica-lyrica-cr-pregabalin-drug-safety-communication). 2019
+  * 중추신경 억제제 병용 및 호흡억제 위험
 * 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
