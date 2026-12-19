@@ -2,14 +2,16 @@
 
 ## <mark style="color:green;">일반 사항</mark>
 
-* '구강건조증(xerostomia)'은 입이 마르다고 느끼는 주관적 증상이며, '타액분비저하(hyposalivation)'는 타액 분비량이 객관적으로 감소한 상태임
-* 침의 기능 : 구강 점막 보호, 소화 효소(amylase, lipase) 함유, 항균 작용(lactoferrin, lysozyme, sIgA(분비형 면역글로불린 A), lactoperoxidase), 완충 작용, 발음 보조
-* 유병률 : 성인의 약 10\~46%; 노인 및 다약제 복용자에서 높음
-  * 50세 이상 성인을 대상으로 한 연구들의 메타분석에서 주관적 구강 건조의 통합 유병률은 약 21%였으며, 타액분비저하는 비자극 전타액 기준 약 12%, 자극 전타액 기준 약 13%였음. 연구 간 이질성이 커 해석에 주의함 <mark style="color:$info;">\[Gerodontology 2026]</mark>
+* 구강건조증(xerostomia) : 입이 마르다고 느끼는 주관적 증상
+* 타액분비저하(hyposalivation) : 타액 분비량이 객관적으로 감소한 상태
+* 유병률
+  * 구강건조증 : 정의와 대상에 따라 성인의 약 10\~46%로 보고됨; 노인 및 다약제 복용자에서 높음
+  * 50세 이상 성인 메타분석 : 구강건조증 약 21%, 타액분비저하 약 12%(비자극 전타액)·13%(자극 전타액). 연구 간 이질성이 커 해석에 주의함 <mark style="color:$info;">\[Gerodontology 2026]</mark>
 * 합병증 : 삼킴곤란, 수면장애, 구취, 충치(특히 치경부 우식증), 치주 질환, 입안 칸디다증, 미각 장애, 영양 섭취 저하
 * 두 핵심 개념 : xerostomia (입마름 호소) / hyposalivation (타액 분비 감소) - 증상이 있어도 분비량은 정상일 수 있고, 분비량이 줄어도 증상이 없을 수 있음
-  * Xerostomia & 정상 분비량 → 구강 호흡, 타액 성상 변화, 약물, 불안, 구강작열감증후군(☞ [혀 통증, 구강작열감증후군](057_-burning-mouth.md)) 등 평가
+  * 정상 분비량 & Xerostomia → 구강 호흡, 타액 성상 변화, 약물, 불안, 구강작열감증후군(☞ [혀 통증, 구강작열감증후군](057_-burning-mouth.md)) 등 평가
   * Hyposalivation & 건조감 없음 → 무증상일 수 있으므로 구강 소견과 치과 합병증을 함께 평가
+* 침의 기능 : 구강 점막 보호, 소화 효소(amylase, lipase) 함유, 항균 작용(lactoferrin, lysozyme, sIgA(분비형 면역글로불린 A), lactoperoxidase), 완충 작용, 발음 보조
 
 ## <mark style="color:green;">원인 및 위험인자</mark>
 
@@ -17,31 +19,31 @@
 
 #### <mark style="color:$primary;">전신 질환 및 상태</mark>
 
-* 고령층 - 구강건조증이 흔하지만 정상 노화 자체보다는 다약제 복용, 만성질환, 탈수 등의 영향이 더 중요
-* 당뇨병 - 고혈당에 따른 삼투성 이뇨·탈수, 자율신경병증
-* Sjögren disease (원발성/속발성) - 건조증후군의 대표 원인
+* 고령층 : 구강건조증이 흔하지만 정상 노화 자체보다는 다약제 복용, 만성질환, 탈수 등의 영향이 더 중요
+* 당뇨병 : 고혈당에 따른 삼투성 이뇨·탈수, 자율신경병증
+* Sjögren disease : 건조증후군의 대표 원인
 * 두경부 방사선 치료, 조혈모세포이식 후 만성 이식편대숙주질환(chronic GVHD)
 * 만성 이하선염, 침샘관 폐쇄(결석, 협착)
-* 탈수 상태 (수분 섭취 부족, 구토, 설사, 발열)
-* 폐쇄성 수면무호흡증(OSA) - 구강 호흡 + CPAP 사용으로 건조 악화
-* 파킨슨병 - 침흘림(sialorrhea)이 더 흔하나 항콜린제·도파민 작용제 복용 시 구강 건조가 생길 수 있음
-* 만성콩팥병(CKD) - 요독증 관련 타액 성분 변화
-* C형간염 (Sjögren-like <mark style="background-color:red;">건조증후군</mark> 유발 가능)
-* IgG4 연관 질환 (IgG4-related disease) - 침샘 실질 침윤·섬유화; 최근 인식 증가
-* HIV/AIDS, HTLV-1 - 침샘 림프구 침윤 → Sjögren-like <mark style="background-color:red;">건조증후군</mark> 유발 가능; HIV 환자 구강 건조 시 면역 상태 평가 병행
+* 탈수 상태 : 수분 섭취 부족, 구토, 설사, 발열
+* 폐쇄성 수면무호흡증(OSA) : 구강 호흡 + CPAP 사용으로 건조 악화
+* 파킨슨병 : 침흘림이 더 흔하지만, 항콜린제·도파민 작용제 복용 시 구강 건조가 생길 수 있음
+* 만성콩팥병(CKD) : 요독증 관련 타액 성분 변화
+* C형간염 : Sjögren-like <mark style="background-color:red;">건조증후군</mark> 유발 가능
+* IgG4 연관 질환 : 침샘 실질 침윤·섬유화; 최근 인식 증가
+* HIV/AIDS, HTLV-1 : 침샘 림프구 침윤 → Sjögren-like <mark style="background-color:red;">건조증후군</mark> 유발 가능; HIV 환자 구강 건조 시 면역 상태 평가 병행
 
 #### <mark style="color:$primary;">약물</mark>
 
-* 항콜린제 : oxybutynin, solifenacin, tolterodine, 삼환계 항우울제, 흡입 항콜린제(tiotropium, ipratropium 등)
-* 항히스타민제 (1세대) : chlorpheniramine, hydroxyzine
+* 항콜린 작용제 : oxybutynin, solifenacin, tolterodine, 흡입 항콜린제(tiotropium, ipratropium 등); 삼환계 항우울제, disopyramide(항부정맥제)
+* 1세대 항히스타민제 : chlorpheniramine, hydroxyzine
 * 항우울제 : SSRI, SNRI, mirtazapine
-* 항정신병약 : quetiapine, haloperidol 등; clozapine은 구강 건조도 가능하지만 타액과다·침흘림이 더 특징적으로 나타날 수 있음
+* 항정신병약 : quetiapine, haloperidol
+  * clozapine은 구강 건조도 가능하지만 타액과다·침흘림이 더 특징적으로 나타날 수 있음
 * 항고혈압제 : α/β-차단제, 칼슘차단제, thiazide·furosemide 이뇨제
-* 벤조디아제핀계 : alprazolam, lorazepam 등
-* 기분안정제 : lithium - 다뇨·갈증(신성 요붕증)과 관련된 구강 건조
-* 항부정맥제 : disopyramide - 강한 항콜린 작용
+* 벤조디아제핀계 : alprazolam, lorazepam
+* lithium : 다뇨·갈증(신성 요붕증)과 관련된 구강 건조
 * 기타 : isotretinoin, opioid, 항경련제; SGLT-2 억제제는 삼투성 이뇨·체액 감소에 따른 갈증과 건조감에 간접적으로 기여할 수 있음
-* 면역관문억제제(Immune Checkpoint Inhibitors, ICI) - anti-PD-1/PD-L1, anti-CTLA-4 등; 면역 관련 부작용(irAE)으로 기존 Sjögren disease와 다른 침샘염·건조증이 갑자기 발생할 수 있음. 특히 투여 초기 수개월에 새로 발생한 심한 건조증은 종양내과와 신속히 협의
+* 면역관문억제제(Immune Checkpoint Inhibitors, ICI) : 면역 관련 부작용(irAE)으로 Sjögren disease와 구별되는 침샘염·건조증이 갑자기 발생할 수 있음. 종양내과와 협의
 
 {% hint style="info" %}
 **항콜린 부담 (Anticholinergic Burden)** : 개별 약물보다 복용 중인 항콜린성 약물의 누적 부담(cumulative burden)이 중요. 특히 노인에서는 한 가지 약물만으로는 기준에 미치지 않더라도 여러 약물의 조합으로 구강 건조가 발생하거나 악화됨. 증상이 지속될 경우 전체 약물 구성을 재검토하는 처방 최적화가 필요
@@ -49,10 +51,10 @@
 
 #### <mark style="color:$primary;">생활 습관 및 환경</mark>
 
-* 흡연, 전자담배(e-cigarette) - 전자담배 에어로졸도 구강 점막 건조·염증 유발, 흡연과 동일 주의 필요
+* 흡연, 전자담배
 * 과도한 음주
 * 코막힘으로 인한 구강 호흡
-* 건조 환경 (에어컨, 온풍기, 겨울 난방, 장거리 비행)
+* 건조 환경 : 에어컨, 온풍기, 겨울 난방, 장거리 비행
 * 알코올 함유 구강 청정액, 향이 강한 치약 사용
 * 소금/나트륨 과다 식사, 카페인 과다 섭취
 
@@ -63,7 +65,7 @@
 * 미각 변화, 음식 맛 감소
 * 구강 점막 : 광택 소실, 창백 또는 충혈, 균열; 혀 균열·유두 소실
 * 야간에 갈증으로 수면 중 각성
-* 구강 항균력 저하 → 치아 우식증(특히 치경부), 입안 칸디다증(☞ [입안 칸디다증](055_-oral-candidiasis.md)), 구취
+* 구강 항균력 저하 → 치아 우식증(특히 치경부), [입안 칸디다증](055_-oral-candidiasis.md), 구취
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
@@ -100,48 +102,49 @@
 #### <mark style="color:$primary;">문진</mark> <a href="#fox" id="fox"></a>
 
 * 건조감 지속 기간, 야간 음수 습관, 충치 빈도, 안구/질 건조 동반 여부, 약물력, 방사선 치료력
-* **구강 건조 선별 질문 (Fox 4문항을 바탕으로 재구성)** : 다음 질문 중 하나 이상이 양성이면 약물력·<mark style="background-color:red;">구강 검진</mark> 및 필요시 타액 분비량을 추가 평가함. 문진만으로 타액분비저하를 확진하지 않음
-  1. 식사할 때 입이 마르다고 느끼십니까?
-  2. 음식을 삼키기 어렵습니까?
-  3. 마른 음식을 삼킬 때 물을 마셔야 합니까?
-  4. 입안의 침이 너무 적다고 느끼십니까?
+
+**구강 건조 선별 질문 (Fox 4문항)**
+
+1. 식사할 때 입이 마르다고 느끼십니까?
+2. 음식을 삼키기 어렵습니까?
+3. 마른 음식을 삼킬 때 물을 마셔야 합니까?
+4. 입안의 침이 너무 적다고 느끼십니까?
+
+* 입마름 관련 증상 가운데 객관적인 타액 분비 감소와 연관된 4가지질문 <mark style="color:$info;">\[J Am Dent Assoc 1987]</mark>
+* 한 문항 이상에 양성으로 응답하면 약물력·구강 검진 및 필요시 타액 분비량을 추가 평가함. 문진만으로 타액분비저하를 확진하지 않음
 
 #### <mark style="color:$primary;">구강 검진</mark>
 
 * 구강 점막 광택 소실, 건조·균열, 혀 유두 소실 또는 균열
 * 구강저 검사 : 침 고임(pooling)의 감소 또는 소실 여부 확인
 * 타액분비저하의 진찰 소견
-  * 거울 점착 징후 (mirror sticking sign) : 구강 점막에 치경 거울을 대었을 때 달라붙음
-  * 구순 건조 징후 (lipstick sign) : 윗 앞니에 립스틱이 묻어남 (여성 환자)
-* Clinical Oral Dryness Score (CODS, Challacombe scale) : 다음 10개 소견을 각 1점으로 합산
-  * ① 치경(구강 거울)이 협점막에 붙음, ② 치경이 혀에 붙음, ③ 거품 같은 침, ④ 구강저 침 고임 없음, ⑤ 혀 유두 위축, ⑥ 잇몸 표면 매끈함, ⑦ 점막이 건조·위축되어 유리처럼 번들거림(특히 구개), ⑧ 혀의 분엽·균열, ⑨ 2개 초과 치아에서 활동성 치경부 우식 또는 최근 6개월 이내 수복한 치경부 우식, ⑩ 구개에 음식 찌꺼기·점액 등 debris가 들러붙어 있음(틀니로 덮였던 부위는 제외)
-  * 1\~3점 경증 / 4\~6점 중등도 / 7\~10점 중증 - 중증이면 Sjögren disease 등 원인 평가 및 의뢰
-  * 치경이 없으면 설압자로 같은 소견을 관찰할 수 있으나, CODS의 정식 채점은 치경 기준임
-  * CODS는 임상적 건조 소견을 평가하는 도구이며 타액 분비량 자체를 측정하지 않음. 분비량 확인이 필요하면 sialometry를 시행하고, 점수가 낮아도 임상 단서가 있으면 원인 평가를 진행 <mark style="color:$info;">\[Odontology 2018]</mark>
+  * 거울 점착 징후(mirror sticking sign) : 구강 점막에 치경(구강 거울)을 대었을 때 달라붙음
+  * 구순 건조 징후(lipstick sign) : (여성 환자) 윗 앞니에 립스틱이 묻어남
+* Clinical Oral Dryness Score(CODS) : 임상적으로 건조 정도를 평가
+  * 타액 분비량을 측정하지는 않으므로 분비량 확인이 필요하면 sialometry를 시행
 * 이하선·악하선 촉진 - 종창, 압통, 종괴 여부
 * 치아 : 치경부 우식증, 다발성 우식증
 
-#### <mark style="color:$primary;">타액 분비량 측정 (Sialometry)</mark>
+**Clinical Oral Dryness Score** (CODS, Challacombe scale)&#x20;
 
-* 비자극 전타액(Unstimulated Whole Saliva, UWS) : 5\~15분간 채취 → ≤0.1 ㎖/분이면 타액분비저하
-* 자극 전타액(Stimulated Whole Saliva) : 파라핀 왁스 저작 중 5분간 채취 → ≤0.7 ㎖/분이면 타액분비저하
-* 경계값은 측정 조건·일중 변동의 영향을 받으므로 필요시 같은 조건에서 반복하고 증상·구강 소견과 함께 해석
-* 일차진료에서 정밀 측정이 어려우면 선별 질문과 CODS로 저분비 가능성을 평가하되, 필요시 치과·구강내과에서 객관적 측정
+* 다음 10개 소견을 각 1점으로 합산 : ① 치경이 협점막에 붙음, ② 치경이 혀에 붙음, ③ 거품 같은 침, ④ 구강저 침 고임 없음, ⑤ 혀 유두 위축, ⑥ 잇몸 표면 매끈함, ⑦ 점막이 건조·위축되어 유리처럼 번들거림(특히 구개), ⑧ 혀의 분엽·균열, ⑨ 2개 초과 치아에서 활동성 치경부 우식 또는 최근 6개월 이내 수복한 치경부 우식, ⑩ 구개에 음식 찌꺼기·점액 등 debris가 들러붙어 있음(틀니로 덮였던 부위는 제외)
+* 1\~3점 = 경증 / 4\~6점 = 중등도 / 7\~10점 = 중증; 중증이면 Sjögren disease 등 원인 평가 및 의뢰
+* 치경이 없으면 설압자로 같은 소견을 관찰할 수 있으나, CODS의 정식 채점은 치경 기준임
+* 점수가 낮아도 임상 단서가 있으면 원인 평가를 진행 <mark style="color:$info;">\[Odontology 2018]</mark>
 
-{% hint style="info" %}
-**검사 전 처치** : 측정 전 최소 1\~2시간 동안 음식·음료 섭취, 껌 저작, 흡연, 양치·구강 청정액 사용을 피하고, 가능하면 같은 시간대에 안정된 상태에서 측정함. 측정 직전 격렬한 운동·스트레스 회피. 이를 지키지 않으면 결과 오차가 커질 수 있음.
-{% endhint %}
+##### <mark style="color:$primary;">선택 검사</mark>
 
-#### <mark style="color:$primary;">선택 검사 (원인 규명)</mark>
-
-* 모든 환자에게 일률적으로 혈액검사를 시행하지 않고 병력·진찰에 따라 선택
-* 혈당·HbA1c, 신기능·전해질 - 당뇨, 탈수, <mark style="background-color:red;">콩팥질환</mark> 의심 시
-* ANA, anti-SSA(Ro) ± anti-SSB(La), CBC, ESR/CRP, 면역글로불린 - Sjögren disease·자가면역질환 의심 시; anti-SSB 단독 양성은 2016 ACR/EULAR 점수 항목이 아님
-* TSH, HCV·HIV 검사 - 임상 단서나 위험인자가 있을 때
-* IgG4 - IgG4 연관 질환이 의심될 때
-* 타액선 초음파 - 종괴·결석·협착·반복 종창 평가 및 Sjögren disease의 보조 평가에 유용하나 2016 ACR/EULAR 분류 기준의 정식 항목은 아님
-* 타액선 신티그래피·CT/MRI·소타액선 생검 - 의심 원인에 따라 전문과에서 선택
-* anti-SSA 음성만으로 Sjögren disease를 배제하지 않음. 임상적으로 의심되면 류마티스내과·구강내과에서 입술 소타액선 생검 등 추가 평가를 검토
+* 모든 환자에게 일률적으로 시행하지 않고 병력·진찰에 따라 선택
+* 타액 분비량 측정(sialometry) : 선별 질문·CODS로 저분비가 의심되나 확인이 필요하면 치과·구강내과에 의뢰
+  * 타액분비저하 기준 : 비자극 전타액 ≤0.1 ㎖/분(5\~15분 채취), 자극 전타액 ≤0.7 ㎖/분(파라핀 왁스 저작 중 5분 채취)
+  * 측정 조건·일중 변동의 영향을 받으므로 증상·구강 소견과 함께 해석
+* 원인 규명을 위한 일차진료 검사
+  * 혈당·HbA1c, 신기능·전해질 : 당뇨, 탈수, 콩팥질환 의심 시
+  * ANA, anti-SSA(Ro) ± anti-SSB(La), CBC, ESR/CRP : Sjögren disease 의심 시
+  * TSH, HCV·HIV 검사 : 임상 단서나 위험인자가 있을 때
+  * 타액선 초음파 : 침샘 종괴·결석·반복 종창 평가
+* 전문과 검사 : 면역글로불린·IgG4, 타액선 신티그래피·CT/MRI, 입술 소타액선 생검 등
+* anti-SSA 음성만으로 Sjögren disease를 배제하지 않음 - 임상적으로 의심되면 류마티스과 의뢰
 
 {% hint style="info" %}
 **원발성 Sjögren disease 분류 기준** (2016 ACR/EULAR, 간략 요약)\
@@ -164,20 +167,20 @@
 
 ```mermaid
 graph TD
-    A["구강 건조 호소"] --> EM["Red Flags의<br/>즉각 조치 항목에 해당?"]
-    EM -- "예" --> ER["응급 평가·처치"]
-    EM -- "아니요" --> B["Red Flags의<br/>당일~수일 내 평가 항목에 해당?"]
-    B -- "예" --> C["소견에 따라 신속 평가·전문과 의뢰"]
+    A["구강 건조 호소"] --> EM["Red Flags의 즉각 조치<br/>항목에 해당?"]
+    EM -- "아니요" --> B["Red Flags의 당일~수일 내<br/>평가 항목에 해당?"]
+    B -- "예" --> C["소견에 따라<br/>신속 평가·의뢰"]
     B -- "아니요" --> D["원인 평가<br/>•문진+구강 검진(CODS)<br/>+선택 검사<br/>•필요시 초기부터 sialometry"]
+    EM -- "예" --> ER["응급 평가·<br/>처치"]
     D --> E["약물 유발?"]
-    E -- "예" --> F["원인 약물 교체<br/>·감량 + 항콜린 <br/>부담 재검토"]
+    E -- "예" --> F["원인 약물 교체<br/>·감량 + 항콜린<br/>부담 재검토"]
     E -- "아니요" --> G["원인 범주?"]
-    G -- "Sjögren<br/>·자가면역" --> H["anti-SSA, <br/>ANA 등<br/>류마티스내과 협진"]
-    G -- "두경부 방사선<br/>·GVHD·ICI" --> S["원 치료과 협진<br/>불소 전략 <br/>즉시 시작"]
+    G -- "Sjögren<br/>·자가면역" --> H["anti-SSA,<br/>ANA 등<br/>류마티스내과<br/>협진"]
+    G -- "두경부 방사선<br/>·GVHD·ICI" --> S["원 치료과 협진<br/>불소 전략<br/>즉시 시작"]
     G -- "당뇨·CKD<br/>·탈수" --> I["혈당/HbA1c<br/>·신기능<br/>기저 질환 조절"]
-    G -- "OSA<br/>·구강 호흡" --> P["수면 평가<br/>비강 호흡 교정"]
-    G -- "폐쇄·구조적 원인" --> U["타액선 초음파<br/>필요시 전문과 의뢰"]
-    G -- "뚜렷한 <br/>원인 없음" --> J
+    G -- "OSA<br/>·구강 호흡" --> P["수면 평가<br/>비강 호흡<br/>교정"]
+    G -- "폐쇄·구조적 원인" --> U["타액선<br/>초음파<br/>필요시 의뢰"]
+    G -- "뚜렷한<br/>원인 없음" --> J
     F --> J["비약물 치료 + 인공 침<br/>+ 불소 전략"]
     H --> J
     S --> J
@@ -187,20 +190,31 @@ graph TD
     J --> K["원인·중증도에 따라 재평가<br/>(위험 단서 없는 경증은<br/>4~6주 후)<br/>호전?"]
     K -- "예" --> M["현 치료 유지<br/>정기 치과 방문"]
     K -- "아니요" --> Q["임상 소견 재평가<br/>필요시 sialometry<br/>타액 분비 상태?"]
-    Q -- "분비량 정상" --> R["구강 호흡·약물<br/>·점막질환·구강작열감증후군 감별<br/>원인별 치료 및 필요시 전문과 의뢰"]
-    Q -- "평가 불확실" --> V["치과·구강내과 의뢰<br/>객관적 타액 분비 평가"]
+    Q -- "분비량 정상" --> R["구강 호흡·약물·점막질환·<br/>구강작열감증후군 감별<br/>원인별 치료 및<br/>필요시 의뢰"]
+    Q -- "평가 불확실" --> V["치과 의뢰<br/>객관적 타액 분비<br/>평가"]
     Q -- "분비저하" --> T["Sjögren<br/>·두경부 방사선 후이며<br/>잔여 침샘 기능이 있음?"]
     T -- "예" --> L["금기·간기능·병용약 확인 후<br/>pilocarpine 고려"]
     T -- "아니요" --> O
     L --> N["원인별 평가 기간 후<br/>효과·내약성 양호?"]
     N -- "예" --> M
-    N -- "아니요" --> O["전문과 의뢰<br/>원인에 따라 영상·생검 선택"]
-    style A fill:#eee,stroke:#888,stroke-width:2px
-    classDef yellow fill:#fff9c4,stroke:#ffe082
-    class EM,B,E,G,K,Q,T,N yellow
-    classDef sky fill:#e3f2ff,stroke:#2196f3
-    class H,S,I,P,U,R,V,M,D,F,J,L,O,C sky
-    style ER fill:#f8d7da,stroke:#dc3545,stroke-width:2px
+    N -- "아니요" --> O["전문과 의뢰<br/>원인에 따라<br/>영상·생검 선택"]
+
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef lab fill:#e8f8e8,stroke:#4caf50
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef followup fill:#d0e8ff,stroke:#1a6abf
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    class A start
+    class EM,B,E,G,K,Q,T,N decision
+    class ER emergency
+    class C,O caution
+    class H,I,U lab
+    class F,S,J,L care
+    class M followup
+    class D,P,R,V plain
 ```
 
 > _심한 건조 소견·다발성 우식증·Sjögren disease 의심 단서가 있으면 4\~6주 경과를 기다리지 않고 처음부터 객관적 평가와 치과 관리를 병행함. CODS는 분비량 측정을 대체하지 않음._
@@ -238,7 +252,7 @@ graph TD
 
 #### <mark style="color:$primary;">분비 자극</mark>
 
-* 무설탕 껌 또는 자일리톨 함유 사탕/껌 - 저작 자극으로 타액 분비 촉진, 우식증 예방 부가 효과
+* 무설탕 껌 또는 자일리톨 함유 사탕/껌 : 저작 자극으로 타액 분비 촉진, 우식증 예방 부가 효과
   * 자일리톨은 설탕을 대체하는 용도로 선택하며 특정 1일 용량을 확정적인 우식 예방 기준으로 제시하지 않음
 * 산성 사탕·감귤·레몬은 치아 부식 위험이 있어 일상적으로 권하지 않으며, 사용한다면 비침식성 무설탕 제품을 선택
 
@@ -256,24 +270,14 @@ graph TD
   * 불소 겔과 맞춤 트레이의 농도·적용 시간은 제품과 치과 처방에 따르며 일률적으로 20분 적용하지 않음
   * 불소 바니시(fluoride varnish) : 치과에서 3\~6개월마다 적용
 * 알코올 무함유 구강 청정액 선택
-* 중탄산나트륨(sodium bicarbonate) 세척 : 필요시 0.5% 용액으로 헹구어 점막 불편감과 구강 내 산성도를 완화할 수 있으나 불소 치료를 대체하지 않음
+* 중탄산나트륨(sodium bicarbonate) 세척 : 필요시 0.5% 용액(물 1컵 약 250 ㎖에 베이킹소다 ¼ 작은술)으로 헹구어 점막 불편감과 구강 내 산성도를 완화할 수 있음. 단, 불소 치료를 대체하지 않음
 * CPP-ACP (Casein Phosphopeptide-Amorphous Calcium Phosphate) 페이스트 : 근거가 제한적인 재광화 보조제이므로 치과 판단에 따라 사용; 우유 단백 알레르기 환자에서는 사용하지 않음
 * 틀니 착용자 : 야간에는 틀니를 제거하여 세척·관리하고 보관법은 틀니 재질과 제품 지침에 따름
-* chlorhexidine 구강 청정액 : 구강건조증·우식증·반복 칸디다증의 일상적인 예방제로 사용하지 않음. 치은염·치주질환 등 명확한 적응증이 있을 때 치과 지시에 따라 단기간 사용; 장기 사용 시 치아 착색·미각 변화 가능
+* chlorhexidine 0.12% 액 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">헥사메딘액</mark>](https://www.health.kr/drug/2017121200005)<mark style="color:blue;">]</mark> : 구강건조증·우식증·반복 칸디다증의 일상적인 예방제로 사용하지 않음
+  * 치은염·치주질환 등 명확한 적응증이 있을 때 단기 보조요법(보통 10일 이내)으로 사용
+  * 치약 성분이 효과를 떨어뜨릴 수 있어 양치 후 약 30분 간격을 둠; 장기 사용 시 치아 착색·미각 변화 가능
+  * 사용법·급여기준 (☞ [구내염](054_-stomatitis.md#management))
 * 6개월마다 정기 치과 방문 권고 (고위험군은 3개월마다)
-
-#### <mark style="color:$primary;">방사선 치료 후 건조증 (Radiation-induced Xerostomia)</mark>
-
-* 두경부 방사선 치료 시 타액 분비는 치료 첫 주부터 감소할 수 있으며 치료 기간과 종료 후 수개월 동안 더 악화될 수 있음; 회복 정도는 조사 범위·선량에 따라 다르고 영구적일 수 있음
-* 방사선 치료 중 예방 : 이하선 보존 IMRT(세기조절방사선치료)로 침샘 노출 선량을 최소화하는 것이 핵심이며, 침술·bethanechol(허가 외)은 보조 선택지로 제시됨 <mark style="color:$info;">\[J Clin Oncol 2021]</mark>
-* amifostine : 현대적 방사선 치료에서 예방 효과에 대한 근거가 불충분하고 저혈압·구역 등의 부작용이 있어 일상적인 사용을 권고하기 어려움
-* 치료 후 : 잔여 침샘 기능이 있으면 pilocarpine 고려(허가 적응증); 무설탕 미각·저작 자극, 치아가 있는 환자의 불소 처방을 병행
-* 만성 방사선 관련 건조증에서 표준 관리로 불충분하면 침술을 보조적으로 고려할 수 있음. 방사선 치료 종료 ≥1년 후 환자 258명의 무작위시험에서 표준 구강관리 대비 증상 개선이 있었으나, 가짜침 대비 4주 차 차이는 다중비교 보정 후 유의하지 않았음 <mark style="color:$info;">\[JAMA Netw Open 2024]</mark>
-
-#### <mark style="color:$primary;">면역항암제 연관 건조증</mark>
-
-* ICI 투여 중·후 새로 발생한 심한 건조증은 종양내과·구강내과와 신속히 협의하고, 구강 습윤·우식 예방과 함께 칸디다증(홍반성·위축성 병변 포함) 동반 여부를 평가함
-* ICI 중단 또는 전신 스테로이드로 건조증·침샘 기능이 회복된다는 근거는 약함. 항암 치료 변경과 전신 스테로이드 사용은 중증도에 따라 종양내과와 협의하여 결정 <mark style="color:$info;">\[Support Care Cancer 2025]</mark>
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
@@ -295,26 +299,25 @@ graph TD
 
 * 작용 기전 : muscarinic receptor agonist → 주로 M3 수용체 매개 침샘 분비 자극
 * 잔여 침샘 기능이 있는 환자에서 비약물 치료 및 인공 침으로 불충분할 때 고려
-* pilocarpine 허가 적응증 : 두경부암 방사선치료 후 침샘 기능 저하로 인한 구강건조증, 쇼그렌증후군 환자의 구강건조증 또는 안구건조증
 * 공통 부작용 : 발한, 홍조, 소화불량, 위장 팽만, 설사, 빈뇨, 눈물 분비 증가
-* pilocarpine 금기 : 천식, <mark style="background-color:red;">성분 과민증</mark>, 축동이 바람직하지 않은 급성 홍채염·폐쇄각녹내장
 * 주의 : 유의한 심혈관질환, 만성기관지염·COPD, 담석·담도질환, 신결석, 인지·정신질환, 중등도 간장애, β-차단제 병용 등
 * 상호작용 : 항콜린제와 병용 시 약리 작용이 서로 길항할 수 있으며, 다른 부교감신경 흥분제와 병용 시 약리 작용이 증가할 수 있음
 * 발한 등 부작용을 줄이기 위해 저용량·저빈도로 시작해 증량할 수 있으나, 이는 내약성 개선 전략이며 제품별 허가 용법과 구분하여 적용
 
 #### <mark style="color:$primary;">pilocarpine</mark>
 
-* 비선택적 muscarinic agonist; 반감기가 짧아 하루 여러 번 복용 필요
+* 비선택적 muscarinic agonist
+* 반감기가 짧아 하루 여러 번 복용 필요
+* 허가 적응증 : 두경부암 방사선치료 후 침샘 기능 저하로 인한 구강건조증, 쇼그렌증후군 환자의 구강건조증 또는 안구건조증
 * 두경부암 방사선 치료 후 : 초기 5 ㎎ tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">살라겐</mark>](https://health.kr/drug/A11ABBBBB2588)<mark style="color:blue;">]</mark>
   * 반응·내약성에 따라 15\~30 ㎎/일(1회 최대 10 ㎎). 유익한 반응 판정을 위해 최소 12주 유지할 수 있음
 * Sjögren disease : 5 ㎎ qid, 6주간 투여 후 반응 평가
-* 간장애 : 경증은 용량 감소 불필요; 중등도는 초기 5 ㎎ bid로 시작하여 반응·내약성에 따라 조절
-  * 중증에서는 사용을 권하지 않음
+* 금기 : 천식, <mark style="background-color:red;">성분 과민증</mark>, 축동이 바람직하지 않은 급성 홍채염·폐쇄각녹내장
+* 간장애 시 조절 : 경증은 용량 감소 불필요; 중등도는 초기 5 ㎎ bid로 시작하여 반응·내약성에 따라 조절. 중증에서는 사용을 권하지 않음
 * 발한 부작용이 심하면 용량·복용 횟수 조정 또는 중단을 검토
   * <mark style="background-color:red;">과도한 발한으로 충분한 수분 섭취가 어려우면 탈수 위험이 있으므로 복용을 중단하고 당일 진료·상담</mark>
   * <mark style="background-color:red;">호흡곤란, 심한 두근거림·흉통, 실신 또는 심한 발한·어지러움이 생기면 복용을 중단하고 즉시 진료</mark>
 * 야간 시야 흐림·암순응 저하가 생길 수 있어 야간 운전과 어두운 곳에서의 위험 작업에 주의
-* 건강보험 급여 품목임
 
 #### <mark style="color:$primary;">cevimeline</mark>
 
@@ -322,8 +325,26 @@ graph TD
 
 ### <mark style="color:orange;">기타</mark>
 
-* rebamipide <mark style="color:blue;">\[</mark>[<mark style="color:blue;">무코스타</mark>](https://www.health.kr/drug/A11A4270A0014)<mark style="color:blue;">]</mark> : 일부 연구에서 구강 건조 개선이 보고되었으나 위약대조시험 결과가 일관되지 않아 유효성이 확립되지 않음. 구강건조증 적응증이 없는 허가 외 사용이고 주요 지침의 표준 치료가 아니므로 일상적으로 권고하지 않음 <mark style="color:$info;">\[</mark><mark style="background-color:red;"><mark style="color:$info;">Mod Rheumatol 2009, Ann Rheum Dis 2012<mark style="color:$info;"></mark><mark style="color:$info;">]</mark>
+* rebamipide <mark style="color:blue;">\[</mark>[<mark style="color:blue;">무코스타</mark>](https://www.health.kr/drug/A11A4270A0014)<mark style="color:blue;">]</mark> : 일부 연구에서 구강 건조 개선이 보고되었으나 위약대조시험 결과가 일관되지 않아 유효성이 확립되지 않음. 구강건조증 적응증이 없는 허가 외 사용이고 주요 지침의 표준 치료가 아니므로 일상적으로 권고하지 않음 <mark style="color:$info;">\[</mark><mark style="background-color:red;">Mod Rheumatol 2009, Ann Rheum Dis 2012</mark><mark style="color:$info;">]</mark>
 * 광생체조절(photobiomodulation, PBM)·레이저 침술 : 일상적인 치료로 권고할 근거가 충분하지 않음. 레이저 침술의 경우 2026년 Sjögren disease 환자 50명의 무작위시험에서 주요 결과의 명확한 군 간 우월성이 확인되지 않았고, 12주에도 유의한 차이가 없었음 <mark style="color:$info;">\[Oral Dis 2026]</mark>
+
+{% hint style="info" %}
+<mark style="color:$primary;">**방사선 치료 후 건조증 (Radiation-induced Xerostomia)**</mark>
+
+* 두경부 방사선 치료 중과 종료 후 수개월에 걸쳐 악화될 수 있으며, 조사 범위·선량에 따라 영구적일 수 있음
+* 치료 중 예방(이하선 보존 IMRT 등)은 방사선종양학과에서 결정 <mark style="color:$info;">\[J Clin Oncol 2021]</mark>
+* 일차진료 관리
+  * 무설탕 미각·저작 자극과 인공 침으로 증상 완화
+  * 잔여 침샘 기능이 있으면 pilocarpine 고려(허가 적응증)
+  * 우식 고위험군이므로 불소 전략을 병행하고 3개월마다 치과 추적
+* 침술은 보조적으로 고려할 수 있으나 가짜침 대비 효과는 불확실 <mark style="color:$info;">\[JAMA Netw Open 2024]</mark>
+
+<mark style="color:$primary;">**면역항암제 연관 건조증**</mark>
+
+* ICI 투여 중·후 새로 발생한 심한 건조증은 종양내과와 신속히 협의
+* 구강 습윤·우식 예방을 시작하고 입안 칸디다증(홍반성·위축성 병변 포함) 동반 여부를 확인 (☞ 입안 칸디다증)
+* ICI 중단이나 전신 스테로이드로 회복된다는 근거는 약하며, 치료 변경은 종양내과에서 결정 <mark style="color:$info;">\[Support Care Cancer 2025]</mark>
+{% endhint %}
 
 ***
 
