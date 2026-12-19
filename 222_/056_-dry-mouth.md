@@ -97,7 +97,7 @@
 
 * 주로 임상적 진단; 원인 규명이 핵심
 
-#### <mark style="color:$primary;">문진</mark><a href="#fox" id="fox"></a>
+#### <mark style="color:$primary;">문진</mark> <a href="#fox" id="fox"></a>
 
 * 건조감 지속 기간, 야간 음수 습관, 충치 빈도, 안구/질 건조 동반 여부, 약물력, 방사선 치료력
 * **구강 건조 선별 질문 (Fox 4문항을 바탕으로 재구성)** : 다음 질문 중 하나 이상이 양성이면 약물력·<mark style="background-color:red;">구강 검진</mark> 및 필요시 타액 분비량을 추가 평가함. 문진만으로 타액분비저하를 확진하지 않음
@@ -146,11 +146,11 @@
 {% hint style="info" %}
 **원발성 Sjögren disease 분류 기준** (2016 ACR/EULAR, 간략 요약)\
 ① anti-SSA(Ro) 양성 (3점), ② 입술 소타액선 생검에서 focal lymphocytic sialadenitis 및 focus score ≥1 foci/4 ㎟ (3점), ③ 적어도 한쪽 눈에서 Ocular Staining Score ≥5 또는 van Bijsterveld score ≥4 (1점), ④ 적어도 한쪽 눈에서 Schirmer test ≤5 ㎜/5분 (1점), ⑤ unstimulated whole salivary flow ≤0.1 ㎖/분 (1점)\
-<mark style="background-color:red;">→ **적용 대상** : 3개월 넘는 지속적 구강 또는 안구 건조, 반복되는 눈의 모래알 이물감, 하루 3회를 초과하는 인공눈물 사용, 마른 음식을 삼키기 위해 자주 음수하는 등의 원문 선별 문항 중 1개 이상에 해당하거나 ESSDAI상 Sjögren disease가 의심되는 환자. 모든 환자에서 증상 지속 3개월이 필수인 것은 아님</mark>\
-<mark style="background-color:red;">→ **판정** : 제외조건을 확인한 뒤 총 4점 이상이면 분류 기준을 충족함. 임상 진단을 대체하지 않음</mark>\
-<mark style="background-color:red;">→ **제외조건** : 두경부 방사선 치료력, HCV RNA PCR로 확인된 활동성 C형간염, AIDS(후천성면역결핍증), sarcoidosis, amyloidosis, GVHD, IgG4 연관 질환 등에서는 기준을 그대로 적용하지 않음</mark>\
-<mark style="background-color:red;">→ **검사 시 주의** : 항콜린성 약물 복용자는 처방의와 협의해 안전하게 중단할 수 있으면 충분히 휴약한 뒤 Schirmer test 등 객관적인 안구 건조 검사 및 타액 분비량을 평가함</mark>\
-<mark style="background-color:red;">→ **의뢰** : 구강 건조와 함께 안구 건조, 피로, 관절통 또는 반복 침샘 종창이 동반되면 류마티스내과 의뢰</mark>\
+<mark style="background-color:red;">→</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">**적용 대상**</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">: 3개월 넘는 지속적 구강 또는 안구 건조, 반복되는 눈의 모래알 이물감, 하루 3회를 초과하는 인공눈물 사용, 마른 음식을 삼키기 위해 자주 음수하는 등의 원문 선별 문항 중 1개 이상에 해당하거나 ESSDAI상 Sjögren disease가 의심되는 환자. 모든 환자에서 증상 지속 3개월이 필수인 것은 아님</mark>\
+<mark style="background-color:red;">→</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">**판정**</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">: 제외조건을 확인한 뒤 총 4점 이상이면 분류 기준을 충족함. 임상 진단을 대체하지 않음</mark>\
+<mark style="background-color:red;">→</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">**제외조건**</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">: 두경부 방사선 치료력, HCV RNA PCR로 확인된 활동성 C형간염, AIDS(후천성면역결핍증), sarcoidosis, amyloidosis, GVHD, IgG4 연관 질환 등에서는 기준을 그대로 적용하지 않음</mark>\
+<mark style="background-color:red;">→</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">**검사 시 주의**</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">: 항콜린성 약물 복용자는 처방의와 협의해 안전하게 중단할 수 있으면 충분히 휴약한 뒤 Schirmer test 등 객관적인 안구 건조 검사 및 타액 분비량을 평가함</mark>\
+<mark style="background-color:red;">→</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">**의뢰**</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">: 구강 건조와 함께 안구 건조, 피로, 관절통 또는 반복 침샘 종창이 동반되면 류마티스내과 의뢰</mark>\
 **Schirmer test 주의** : Schirmer I 검사(점안마취 없이)는 눈물 분비량을, 안구 표면 염색 점수(Ocular Staining Score, OSS)는 표면 손상을 평가하여 서로 보완함. 어느 한 검사만으로 Sjögren disease를 확진·배제하지 않음 (☞ [눈마름증](042_-dry-eye.md))
 {% endhint %}
 
@@ -207,7 +207,7 @@ graph TD
 >
 > _약물 유발성 등 허가 적응증 이외의 원인에서는 pilocarpine을 일상적으로 추가하지 않으며, 잔여 침샘 기능이 부족한 경우 인공 침·구강 습윤과 원인별 전문 진료를 중심으로 관리함._
 
-<p align="center"><strong>구강건조증 진단 및 치료 알고리듬</strong><br/><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Price EJ et al., Rheumatology 2025; Mercadante V et al., J Clin Oncol 2021; Hong C et al., Support Care Cancer 2024)</mark></em></p>
+<p align="center"><strong>구강건조증 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Price EJ et al., Rheumatology 2025; Mercadante V et al., J Clin Oncol 2021; Hong C et al., Support Care Cancer 2024)</mark></em></p>
 
 ***
 
@@ -322,7 +322,7 @@ graph TD
 
 ### <mark style="color:orange;">기타</mark>
 
-* rebamipide <mark style="color:blue;">\[</mark>[<mark style="color:blue;">무코스타</mark>](https://www.health.kr/drug/A11A4270A0014)<mark style="color:blue;">]</mark> : 일부 연구에서 구강 건조 개선이 보고되었으나 위약대조시험 결과가 일관되지 않아 유효성이 확립되지 않음. 구강건조증 적응증이 없는 허가 외 사용이고 주요 지침의 표준 치료가 아니므로 일상적으로 권고하지 않음 <mark style="color:$info;">\[<mark style="background-color:red;">Mod Rheumatol 2009, Ann Rheum Dis 2012</mark>]</mark>
+* rebamipide <mark style="color:blue;">\[</mark>[<mark style="color:blue;">무코스타</mark>](https://www.health.kr/drug/A11A4270A0014)<mark style="color:blue;">]</mark> : 일부 연구에서 구강 건조 개선이 보고되었으나 위약대조시험 결과가 일관되지 않아 유효성이 확립되지 않음. 구강건조증 적응증이 없는 허가 외 사용이고 주요 지침의 표준 치료가 아니므로 일상적으로 권고하지 않음 <mark style="color:$info;">\[</mark><mark style="background-color:red;"><mark style="color:$info;">Mod Rheumatol 2009, Ann Rheum Dis 2012<mark style="color:$info;"></mark><mark style="color:$info;">]</mark>
 * 광생체조절(photobiomodulation, PBM)·레이저 침술 : 일상적인 치료로 권고할 근거가 충분하지 않음. 레이저 침술의 경우 2026년 Sjögren disease 환자 50명의 무작위시험에서 주요 결과의 명확한 군 간 우월성이 확인되지 않았고, 12주에도 유의한 차이가 없었음 <mark style="color:$info;">\[Oral Dis 2026]</mark>
 
 ***
@@ -343,6 +343,7 @@ graph TD
 > 제로바액  40 ㎖/병  구강 또는 인후에 1~2회 직접 분무
 >                       구강 내 습기 유지에 필요한 만큼 사용
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">제로바액 40 ㎖</mark>](https://www.health.kr/drug/2013011600008)
 >
 > _✽ 비약물 치료(소량씩 수분 섭취, 가습, 무설탕·비산성 껌, 구강 자극 회피)를 함께 시행. 취침 전 사용은 야간 증상 완화에 도움이 될 수 있음. 제로바액은 일반의약품으로 처방 시 비급여. 위험 단서가 없는 경증이면 4\~6주 후 재평가하되, 심한 건조 소견·다발성 우식증·Sjögren disease 의심 단서가 있으면 초기부터 추가 평가·치과 관리를 병행._
@@ -353,6 +354,7 @@ graph TD
 > 제로바액  40 ㎖/병  필요시 구강 또는 인후에 1~2회 직접 분무
 > 살라겐정  5 ㎎  1일 3회
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">제로바액 40 ㎖</mark>](https://www.health.kr/drug/2013011600008) · [<mark style="color:blue;">살라겐정 5 ㎎</mark>](https://health.kr/drug/A11ABBBBB2588)
 >
 > _✽ 반응·내약성에 따라 pilocarpine을 15\~30 ㎎/일 범위에서 조절하되 1회 10 ㎎을 넘지 않음. 유익한 반응을 판정하려면 최소 12주 유지가 필요할 수 있음. 발한·홍조·소화불량과 야간 시야 흐림을 확인. 중등도 간장애에서는 초기 5 ㎎ bid로 시작하고 중증 간장애에서는 사용을 권장하지 않음. 천식, <mark style="background-color:red;">pilocarpine 과민증</mark>, 급성 홍채염, 폐쇄각녹내장에서는 금기._
@@ -363,6 +365,7 @@ graph TD
 > 살라겐정  5 ㎎  1일 4회
 > 제로바액  40 ㎖/병  필요시 구강 또는 인후에 1~2회 직접 분무
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">살라겐정 5 ㎎</mark>](https://health.kr/drug/A11ABBBBB2588) · [<mark style="color:blue;">제로바액 40 ㎖</mark>](https://www.health.kr/drug/2013011600008)
 >
 > _✽ 잔여 침샘 기능이 있는 유의한 구강 건조에서 pilocarpine을 고려하며 6주 후 반응과 내약성을 평가. 전신 치료는 장기 침범과 질병 활성도에 따라 류마티스내과에서 결정하며, hydroxychloroquine을 구강 건조 자체의 치료제로 일상적으로 사용하지 않음. 안구 건조는 안과 협진 및 별도 치료 필요. 중등도 간장애에서는 초기 5 ㎎ bid로 시작하고 중증 간장애에서는 사용을 권장하지 않음. 천식, <mark style="background-color:red;">pilocarpine 과민증</mark>, 급성 홍채염, 폐쇄각녹내장에서는 금기._
@@ -372,6 +375,7 @@ graph TD
 > ```
 > 제로바액  40 ㎖/병  필요시 구강 또는 인후에 1~2회 직접 분무
 > ```
+>
 > 약제 정보: [<mark style="color:blue;">제로바액 40 ㎖</mark>](https://www.health.kr/drug/2013011600008)
 >
 > _✽ 항콜린제, 항정신병약, 항우울제 등 교체가 어려운 경우 인공 침과 무설탕·비산성 껌(필요시 저작)으로 증상 관리. 약물 유발성 구강 건조에 대한 pilocarpine 사용은 허가 적응증이 아니므로 일상적으로 추가하지 않음. 우식 위험에 따라 3\~6개월 간격으로 치과 추적._
@@ -470,7 +474,7 @@ graph TD
 * 인공 침(제로바액 등)은 건조할 때 사용하십시오. 제로바액은 입이나 목에 1\~2회 직접 뿌립니다. 눈에 분무하지 마십시오. 실제 침의 모든 기능을 대신하지 못하므로 원인 치료와 충치 예방을 함께 시행하십시오.
 * 필로카르핀(살라겐)은 남아 있는 침샘 기능을 자극하는 약입니다. 처방된 횟수대로 복용하십시오.
   * <mark style="background-color:red;">땀이 나고 얼굴이 달아오를 수 있습니다. 땀이 지나치게 나서 충분히 마시기 어려우면 복용을 중단하고 당일 주치의와 상의하십시오.</mark>
-  * <mark style="background-color:red;">호흡곤란, 심한 두근거림·흉통, 실신 또는 심한 발한·어지러움이 생기면 **복용을 중단하고 즉시 진료받으십시오**.</mark>
+  * <mark style="background-color:red;">호흡곤란, 심한 두근거림·흉통, 실신 또는 심한 발한·어지러움이 생기면</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">**복용을 중단하고 즉시 진료받으십시오**</mark><mark style="background-color:red;">.</mark>
   * <mark style="background-color:red;">야간 시야가 흐려질 수 있어 밤 운전에 주의해야 합니다.</mark>
 
 #### <mark style="color:$primary;">이럴 때는 병원을 방문하세요</mark>

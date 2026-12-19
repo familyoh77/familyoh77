@@ -8,8 +8,8 @@
   * 제8기(2019\~2021)의 24.9%에서 제9기 21.5%로 감소했으나 성별 격차는 확대됨
   * 남성은 50\~60대에 유병률이 정점에 이르고, 여성은 폐경 이후 연령이 증가할수록 빠르게 상승하는 양상
 * 대사증후군은 향후 당뇨병·심뇌혈관질환 위험 증가와 연관됨. 개인의 절대위험은 나이, 흡연, LDL-C, 당뇨병·CKD 및 기존 심혈관질환 등에 따라 달라지므로, 구성요소 개수만으로 예후나 치료 강도를 정하지 않음
-* 국내 KNHANES–NHIS/HIRA 연계 코호트(33,697명; 2007~2013년 기초조사, 2014~2023년 추적)에서 대사증후군은 비대사증후군 대비 모든 원인 사망의 보정 HR 1.15(95% CI 1.06~1.25), 심뇌혈관질환 발생의 보정 HR 1.77(1.57~1.99)과 연관. 각각 상대적 위험도 지표가 15%·77% 높은 것으로, 절대위험이 15%p·77%p 증가했다는 뜻은 아님
-  * Cox 비례위험모형에서 연령·성별·교육수준·가구소득·흡연·음주·규칙적 운동을 보정. 심뇌혈관질환은 처음 발생한 심근경색·협심증·허혈성뇌졸중의 복합결과이며, 관찰연구의 연관성으로 해석 <mark style="color:$info;">\[한국 대사증후군 팩트시트 2026, 책자 39~40쪽]</mark>
+* 국내 KNHANES–NHIS/HIRA 연계 코호트(33,697명; 2007~~2013년 기초조사, 2014~~2023년 추적)에서 대사증후군은 비대사증후군 대비 모든 원인 사망의 보정 HR 1.15(95% CI 1.06~~1.25), 심뇌혈관질환 발생의 보정 HR 1.77(1.57~~1.99)과 연관. 각각 상대적 위험도 지표가 15%·77% 높은 것으로, 절대위험이 15%p·77%p 증가했다는 뜻은 아님
+  * Cox 비례위험모형에서 연령·성별·교육수준·가구소득·흡연·음주·규칙적 운동을 보정. 심뇌혈관질환은 처음 발생한 심근경색·협심증·허혈성뇌졸중의 복합결과이며, 관찰연구의 연관성으로 해석 <mark style="color:$info;">\[한국 대사증후군 팩트시트 2026, 책자 39\~40쪽]</mark>
 
 **대사증후군과 CKM 증후군(Cardiovascular-Kidney-Metabolic Syndrome)**
 
@@ -19,7 +19,7 @@
 
 <table><thead><tr><th width="110">CKM Stage</th><th>정의</th><th>대사증후군과의 관계</th></tr></thead><tbody><tr><td>Stage 0</td><td>과체중·비만, 대사 위험인자, CKD, 심혈관질환이 없음</td><td>대사증후군에 해당하지 않음</td></tr><tr><td>Stage 1</td><td>과체중·비만·기능 이상 지방조직 또는 당뇨병전단계가 있으나 다른 대사 위험인자·CKD·CVD는 없음</td><td>복부비만·당뇨병전단계만으로는 대사증후군 3항목 기준을 충족하지 않음</td></tr><tr><td>Stage 2</td><td>고혈압·고중성지방혈증·당뇨병 등의 대사 위험인자 또는 CKD가 있으며 Stage 3·4에 해당하지 않음</td><td>대사증후군은 대개 이 단계 이상에 해당하지만, 5항목 중 3개 충족이 Stage 2의 필수조건은 아님</td></tr><tr><td>Stage 3</td><td>CKM 위험인자와 무증상 CVD가 있거나, 위험 등가 상태인 매우 고위험 CKD 또는 PREVENT-CVD 10년 위험 ≥20%</td><td>대사증후군 유무와 별도로 무증상 심혈관질환·전체 위험도로 판정</td></tr><tr><td>Stage 4</td><td>비만·대사 위험인자 또는 CKD와 함께 임상적 CVD(관상동맥질환·심부전·뇌졸중·PAD·심방세동 등) 동반</td><td>대사증후군 3항목 충족은 필수가 아니며 임상적 CVD와 CKM 위험인자의 동반으로 판단</td></tr></tbody></table>
 
-* CKM 단계 판정의 **PREVENT-CVD(총 CVD)**와 미국 지질 지침의 **PREVENT-ASCVD(죽상경화성 CVD)**는 예측 결과가 다름. Stage 3의 ≥20%를 미국 이상지질혈증 지침의 ≥10% 고위험 기준과 혼용하지 않음
+* CKM 단계 판정의 \*\*PREVENT-CVD(총 CVD)\*\*와 미국 지질 지침의 \*\*PREVENT-ASCVD(죽상경화성 CVD)\*\*는 예측 결과가 다름. Stage 3의 ≥20%를 미국 이상지질혈증 지침의 ≥10% 고위험 기준과 혼용하지 않음
 * PREVENT의 적용 연령·기존 CVD 유무·예측 결과를 확인함. 미국 지침의 위험도 절단값을 국내 지질 치료의 위험군·LDL-C 목표에 그대로 대입하지 않으며, 국내 지침과 임상 상황을 함께 적용함
 * <mark style="background-color:yellow;">2026 ACC/AHA 1차 예방 지침도 고혈압·이상지질혈증·당뇨병·비만·CKD를 따로 보지 않고 CKM 위험으로 함께 평가하도록 하며, CKM 단계에 따라 선별 검사 주기를 정함</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
 
@@ -73,25 +73,25 @@ _<mark style="color:$info;">Ref. AHA/ACC/ADA/ASN CKM Syndrome Guideline 2026</ma
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 급성 흉통, 심한 호흡곤란, 실신 또는 혈역학적 불안정 → 즉시 응급 평가·필요 시 119 이송  `급성 관상동맥증후군·급성 심부전·폐색전증 등`
-* 편측 위약감, 언어 장애, 갑작스러운 시야 장애 → 증상이 소실되어도 즉시 응급 평가  `급성 뇌졸중·일과성허혈발작`
-* 심한 혈압 상승(흔히 SBP ≥180 또는 DBP ≥120 ㎜Hg)과 흉통·호흡곤란·신경학적 이상·시야 이상·의식 변화·급성 신기능 저하 등 → 급성 표적장기 손상 평가; 증상이 있으면 반복 측정 때문에 이송을 지연하지 않음. 수치가 이보다 낮아도 장기 손상이 있으면 응급 대응  `고혈압응급증`
-* 심한 다뇨·다음과 함께 탈수, 구토, 복통, Kussmaul 호흡 또는 의식 변화 → 즉시 응급 평가  `당뇨병성 케톤산증·고삼투압성 고혈당상태`
-* 새로 발생한 심한 상복부 통증·지속적인 구토 → TG 수치와 관계없이 즉시 평가; TG ≥1,000 ㎎/㎗이면 고중성지방혈증성 췌장염을 강하게 의심  `급성 췌장염·급성 복증`
+* 급성 흉통, 심한 호흡곤란, 실신 또는 혈역학적 불안정 → 즉시 응급 평가·필요 시 119 이송 `급성 관상동맥증후군·급성 심부전·폐색전증 등`
+* 편측 위약감, 언어 장애, 갑작스러운 시야 장애 → 증상이 소실되어도 즉시 응급 평가 `급성 뇌졸중·일과성허혈발작`
+* 심한 혈압 상승(흔히 SBP ≥180 또는 DBP ≥120 ㎜Hg)과 흉통·호흡곤란·신경학적 이상·시야 이상·의식 변화·급성 신기능 저하 등 → 급성 표적장기 손상 평가; 증상이 있으면 반복 측정 때문에 이송을 지연하지 않음. 수치가 이보다 낮아도 장기 손상이 있으면 응급 대응 `고혈압응급증`
+* 심한 다뇨·다음과 함께 탈수, 구토, 복통, Kussmaul 호흡 또는 의식 변화 → 즉시 응급 평가 `당뇨병성 케톤산증·고삼투압성 고혈당상태`
+* 새로 발생한 심한 상복부 통증·지속적인 구토 → TG 수치와 관계없이 즉시 평가; TG ≥1,000 ㎎/㎗이면 고중성지방혈증성 췌장염을 강하게 의심 `급성 췌장염·급성 복증`
 
-<mark style="color:$warning;">**당일~수일 내 평가**</mark>
+<mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* 반복 측정한 SBP ≥180 또는 DBP ≥120 ㎜Hg이나 급성 표적장기 손상 증후는 없는 경우 → 가능하면 당일 평가하여 손상 유무·복약 순응도·유발 요인을 확인하고 치료 조정; 임의의 급격한 강압은 피함  `중증 무증상 혈압 상승`
-* 현저한 고혈당과 다뇨·다음·체중 감소가 있으나 위기 소견은 없는 경우 → **당일** 당뇨병 및 케톤·탈수 여부 평가와 치료 결정  `증상성 고혈당`
-* TG ≥500 ㎎/㎗ → 금주·식이 교정·이차성 원인 평가와 신속한 약물치료 검토. 특히 ≥1,000 ㎎/㎗이면 **당일** 평가를 우선하며 복통·구토가 생기면 즉시 응급 평가  `중증 고중성지방혈증·췌장염 위험`
+* 반복 측정한 SBP ≥180 또는 DBP ≥120 ㎜Hg이나 급성 표적장기 손상 증후는 없는 경우 → 가능하면 당일 평가하여 손상 유무·복약 순응도·유발 요인을 확인하고 치료 조정; 임의의 급격한 강압은 피함 `중증 무증상 혈압 상승`
+* 현저한 고혈당과 다뇨·다음·체중 감소가 있으나 위기 소견은 없는 경우 → **당일** 당뇨병 및 케톤·탈수 여부 평가와 치료 결정 `증상성 고혈당`
+* TG ≥500 ㎎/㎗ → 금주·식이 교정·이차성 원인 평가와 신속한 약물치료 검토. 특히 ≥1,000 ㎎/㎗이면 **당일** 평가를 우선하며 복통·구토가 생기면 즉시 응급 평가 `중증 고중성지방혈증·췌장염 위험`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* LDL-C ≥190 ㎎/㎗ → 이차성 원인·가족력·건황색종 등을 평가하고 조속히 지질강하치료; 수치만으로 응급실 의뢰하지 않음  `중증 고콜레스테롤혈증·가족성 고콜레스테롤혈증 의심`
-* 급속한 체중 증가, 넓은 자색 선조, 근위부 근력 저하 등 → 표적 내분비 검사·필요 시 의뢰; 중증 고혈압·고혈당 등이 동반되면 긴급도를 상향  `쿠싱증후군 등 이차성 원인`
-* 코골이·수면 중 무호흡 목격·주간 졸림 → 수면 평가; 졸음운전은 즉시 피하도록 교육  `폐쇄수면무호흡증`
-* 경계역 혈압·공복혈당·지질 이상 또는 대사증후군 구성요소 1~2개 → 생활습관 중재와 정기 재평가  `심혈관·대사 위험 증가`
-* 적절한 생활습관·약물 치료 후에도 체중·혈압·지질·혈당 목표 미달성  `잔여 위험·치료 반응 불충분`
+* LDL-C ≥190 ㎎/㎗ → 이차성 원인·가족력·건황색종 등을 평가하고 조속히 지질강하치료; 수치만으로 응급실 의뢰하지 않음 `중증 고콜레스테롤혈증·가족성 고콜레스테롤혈증 의심`
+* 급속한 체중 증가, 넓은 자색 선조, 근위부 근력 저하 등 → 표적 내분비 검사·필요 시 의뢰; 중증 고혈압·고혈당 등이 동반되면 긴급도를 상향 `쿠싱증후군 등 이차성 원인`
+* 코골이·수면 중 무호흡 목격·주간 졸림 → 수면 평가; 졸음운전은 즉시 피하도록 교육 `폐쇄수면무호흡증`
+* 경계역 혈압·공복혈당·지질 이상 또는 대사증후군 구성요소 1\~2개 → 생활습관 중재와 정기 재평가 `심혈관·대사 위험 증가`
+* 적절한 생활습관·약물 치료 후에도 체중·혈압·지질·혈당 목표 미달성 `잔여 위험·치료 반응 불충분`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -114,7 +114,7 @@ _<mark style="color:$info;">Ref. AHA/ACC/ADA/ASN CKM Syndrome Guideline 2026</ma
   * eGFR ＜60 ㎖/min/1.73㎡ 또는 UACR ≥30 ㎎/g이 나오면 원인·일시적 상승 요인을 평가하고 재검. CKD는 신장 구조·기능 이상이 ≥3개월 지속됨을 확인하며, 급성 신손상 의심 시 즉시 별도 평가
   * MASLD 고위험군(특히 제2형 당뇨병, 또는 복부비만과 ≥1개 추가 대사 위험인자)에서는 간효소가 정상이더라도 AST·ALT·혈소판을 이용한 FIB-4 등 섬유화 위험 평가
     * FIB-4 ≥1.3(＞65세는 ≥2.0)이면 간탄성도 검사 등 이차 평가를 고려하고, ＞2.67이면 전문 진료를 고려. ＜35세·급성 질환에서는 정확도·해석에 한계가 있어 이 점수만으로 배제하지 않음(☞ [대사이상지방간질환](../224_/093_-nafld.md))
-    * <mark style="background-color:yellow;">T2DM과 비만이 함께 있으면 FIB-4 ≥1.0에서도 간탄성도 검사 등 이차 평가를 고려. 위의 일반 기준과 연령 보정을 대체하지 않는 추가 권고임</mark>  <mark style="color:$info;background-color:yellow;">\[ADA 2027]</mark>
+    * <mark style="background-color:yellow;">T2DM과 비만이 함께 있으면 FIB-4 ≥1.0에서도 간탄성도 검사 등 이차 평가를 고려. 위의 일반 기준과 연령 보정을 대체하지 않는 추가 권고임</mark> <mark style="color:$info;background-color:yellow;">\[ADA 2027]</mark>
   * 요산은 통풍·CKD·요산 상승 약물 사용 등 임상 적응증에 따라 선택적으로 검사
 * 대사증후군 진단과 별도로 ASCVD, CKD, 당뇨병, 고혈압 및 이상지질혈증의 진단·위험도·표적장기 손상을 평가
 
@@ -216,9 +216,9 @@ flowchart TD
 
 * 대사증후군 자체만으로 LDL-C 치료 목표를 정하지 않으며, ASCVD·당뇨병·CKD와 전체 위험도에 따라 위험군별 LDL-C 목표 및 스타틴 강도를 결정(☞ [이상지질혈증](../225_/099_-dyslipidemia.md))
 * TG 150\~499 ㎎/㎗ : 체중 감량, 운동, 음주·정제 탄수화물 제한, 당뇨병·갑상선저하증·약물 등 이차성 원인 교정 및 ASCVD 위험에 따른 스타틴 치료가 우선
-* TG 500~999 ㎎/㎗ : 췌장염 예방을 위해 금주·첨가당/정제 탄수화물 제한·저지방식과 총지방 제한의 개별화; 이차성 원인 교정과 함께 fibrate 또는 처방용 omega-3 등 신속한 약물치료를 검토. 수개월간 생활습관 교정만 하며 기다리지 않음
-* TG ≥1,000 ㎎/㎗ : 매우 저지방식(총에너지의 약 10~15%, 대개 지방 ≤20~30 g/d), 첨가당 배제·금주 및 신속한 TG·혈당 조절; 복통·구토 시 즉시 췌장염 평가. 반복·지속되는 극심한 상승이나 췌장염 병력은 유전성 지질이상 등 전문 평가
-* 스타틴 치료 후 TG 135~499 ㎎/㎗가 지속되는 선택된 ASCVD·고위험 당뇨병 환자에서는 고순도 EPA 제제인 icosapent ethyl(IPE) 4 g/d 추가를 2026 국내 지침에서도 고려하도록 권고(IIa, B). 임상시험 근거·학회 권고와 국내 품목별 허가·공급 여부는 구분
+* TG 500\~999 ㎎/㎗ : 췌장염 예방을 위해 금주·첨가당/정제 탄수화물 제한·저지방식과 총지방 제한의 개별화; 이차성 원인 교정과 함께 fibrate 또는 처방용 omega-3 등 신속한 약물치료를 검토. 수개월간 생활습관 교정만 하며 기다리지 않음
+* TG ≥1,000 ㎎/㎗ : 매우 저지방식(총에너지의 약 10~~15%, 대개 지방 ≤20~~30 g/d), 첨가당 배제·금주 및 신속한 TG·혈당 조절; 복통·구토 시 즉시 췌장염 평가. 반복·지속되는 극심한 상승이나 췌장염 병력은 유전성 지질이상 등 전문 평가
+* 스타틴 치료 후 TG 135\~499 ㎎/㎗가 지속되는 선택된 ASCVD·고위험 당뇨병 환자에서는 고순도 EPA 제제인 icosapent ethyl(IPE) 4 g/d 추가를 2026 국내 지침에서도 고려하도록 권고(IIa, B). 임상시험 근거·학회 권고와 국내 품목별 허가·공급 여부는 구분
   * EPA+DHA 혼합제·일반 보충제를 IPE와 동등한 심혈관사건 예방제로 대체하지 않음. 국내 지침의 선택적 EPA+DHA 추가 고려는 약한 권고(IIb, 전문가 의견)이며, IPE와 같은 사건 감소 근거를 뜻하지 않음
 * **낮은 HDL-C만 올리기 위한 약물치료는 권고하지 않음**. 생활습관 교정과 LDL-C·non-HDL-C 및 전체 위험 관리가 우선
 * 스타틴으로 혈당이 소폭 오를 수 있으나 적응증이 있으면 당뇨병 발생 우려만으로 회피·중단하지 않고 혈당을 추적
@@ -228,18 +228,17 @@ flowchart TD
 
 * 생활습관 교정과 과체중·비만의 체중 감량은 모든 단계의 기반임(☞ [당뇨병](100_-diabetes-mellitus.md#drug-treatment))
 * 확진 당뇨병은 진단·혈당 정도에 맞는 약물치료를 병행. ASCVD·CKD·심부전 동반 여부에 따라 SGLT2 억제제 또는 GLP-1 기반 치료 등의 장기 보호 적응증을 평가하며, 아래 당뇨병전단계 예방요법과 구분함
-  * <mark style="background-color:yellow;">제2형 당뇨병이 있으면서 ASCVD가 있거나 위험이 높으면 CKD가 발생하기 전이라도 1차 예방을 위해 SGLT2 억제제를 고려. 당뇨병이 없는 대사증후군에는 적용하지 않음</mark>  <mark style="color:$info;background-color:yellow;">\[ADA 2027]</mark>
+  * <mark style="background-color:yellow;">제2형 당뇨병이 있으면서 ASCVD가 있거나 위험이 높으면 CKD가 발생하기 전이라도 1차 예방을 위해 SGLT2 억제제를 고려. 당뇨병이 없는 대사증후군에는 적용하지 않음</mark> <mark style="color:$info;background-color:yellow;">\[ADA 2027]</mark>
   * <mark style="background-color:yellow;">당뇨병이면서 PREVENT-CVD 10년 위험이 ≥7.5%이면 SGLT2 억제제 또는 GLP-1 기반 치료를 권고. 허가·급여 기준과 구분</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
-* <mark style="background-color:yellow;">ADA 2027</mark>은 진행 위험이 높은 당뇨병전단계에서 metformin을 고려하며, 특히 25~59세이면서 BMI ≥35 ㎏/㎡, 높은 공복혈당(예: ≥110 ㎎/㎗)·HbA1c(예: ≥6.0%)가 있는 경우와 과거 임신성 당뇨병 병력에서 우선 고려하도록 권고. 각 수치를 단독 처방 기준으로 해석하지 않음 <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
-  * metformin <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11ABBBBB1043" title="다이아벡스정 500㎎">다이아벡스</a>]</mark>을 당뇨병전단계의 당뇨병 예방 목적으로 사용하는 것은 국내 허가 외 사용
-  * 국내 다이아벡스은 eGFR ＜45 ㎖/min/1.73㎡ 또는 CrCl ＜45 ㎖/min에서 투여하지 않음. eGFR 45~＜60 ㎖/min/1.73㎡에서는 유산산증 위험을 평가하고 최대 1,000 ㎎/d(2회 분할), 신기능 3~6개월마다 평가; 국제 metformin 일반 기준과 해당 품목 허가 기준을 구분
+* <mark style="background-color:yellow;">ADA 2027</mark>은 진행 위험이 높은 당뇨병전단계에서 metformin을 고려하며, 특히 25\~59세이면서 BMI ≥35 ㎏/㎡, 높은 공복혈당(예: ≥110 ㎎/㎗)·HbA1c(예: ≥6.0%)가 있는 경우와 과거 임신성 당뇨병 병력에서 우선 고려하도록 권고. 각 수치를 단독 처방 기준으로 해석하지 않음 <mark style="color:$info;background-color:yellow;">\[ADA 2027]</mark>
+  * metformin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">다이아벡스</mark>](https://www.health.kr/drug/A11ABBBBB1043)<mark style="color:blue;">]</mark>을 당뇨병전단계의 당뇨병 예방 목적으로 사용하는 것은 국내 허가 외 사용
+  * 국내 다이아벡스은 eGFR ＜45 ㎖/min/1.73㎡ 또는 CrCl ＜45 ㎖/min에서 투여하지 않음. eGFR 45\~＜60 ㎖/min/1.73㎡에서는 유산산증 위험을 평가하고 최대 1,000 ㎎/d(2회 분할), 신기능 3\~6개월마다 평가; 국제 metformin 일반 기준과 해당 품목 허가 기준을 구분
   * 급성·불안정형 심부전, 대사성산증·케톤산증, 간기능장애·과량 음주 등 금기·유산산증 위험을 확인. 안정형 만성 심부전은 국내 허가상 심장·신장기능 모니터링하에 투여할 수 있어 급성 심부전과 구분(☞ [당뇨병 약물 치료](101_-dmdrugs.md))
   * ADA는 장기 복용 시 특히 빈혈·말초신경병증이 있으면 Vit B12를 주기적으로 평가하도록 권고하며, **국내 다이아벡스 허가사항은 혈청 Vit B12 연 1회 검사를 권고**
   * 심한 구토·설사·탈수, 중증 감염·저산소증 또는 급성 신손상 시 일시 중단하고 진료; 회복·신기능을 확인한 뒤 재개
   * 예방요법의 이익·부작용·장기 복용 부담을 설명하여 결정. 당뇨병 발생 지연 효과를 심혈관사건 감소 효과로 동일시하지 않음
-  * 국내 다이아벡스의 요오드 조영제 검사 중단 기준은 국제 영상의학 지침보다 보수적임. eGFR ＞60에서는 검사 시점 또는 사전에, 45~60에서는 검사 48시간 전 중단하며 검사 후 최소 48시간 경과 및 신기능 재평가 뒤 재개
-
-* 당뇨병전단계는 적어도 연 1회 혈당 상태를 재평가하고, 경계값 상승·증상·치료 변경 등 진행 위험에 따라 3~6개월 등으로 앞당김
+  * 국내 다이아벡스의 요오드 조영제 검사 중단 기준은 국제 영상의학 지침보다 보수적임. eGFR ＞60에서는 검사 시점 또는 사전에, 45\~60에서는 검사 48시간 전 중단하며 검사 후 최소 48시간 경과 및 신기능 재평가 뒤 재개
+* 당뇨병전단계는 적어도 연 1회 혈당 상태를 재평가하고, 경계값 상승·증상·치료 변경 등 진행 위험에 따라 3\~6개월 등으로 앞당김
 
 ### <mark style="color:orange;">기타</mark>
 
@@ -280,7 +279,7 @@ E88.8 기타 명시된 대사장애 – Other specified metabolic disorders
 >
 > 약제 정보: [리피토정 10㎎](https://www.health.kr/drug/A11ABBBBB1503)
 >
-> _✽대사증후군 또는 LDL-C ≥100 ㎎/㎗만으로 일률적으로 처방하지 않으며, ASCVD·당뇨병·CKD·LDL-C ≥190 ㎎/㎗ 및 전체 위험도에 따라 적응증과 강도를 결정. atorvastatin 10 ㎎은 중등도 강도 치료의 예이며, ASCVD·LDL-C ≥190 ㎎/㎗ 등 더 강한 치료가 필요한 환자에게 일률 적용하지 않음. 리피토정 허가사항은 시작·용량 조정 후 2~4주 내 지질검사와 용량 조정을 안내_
+> _✽대사증후군 또는 LDL-C ≥100 ㎎/㎗만으로 일률적으로 처방하지 않으며, ASCVD·당뇨병·CKD·LDL-C ≥190 ㎎/㎗ 및 전체 위험도에 따라 적응증과 강도를 결정. atorvastatin 10 ㎎은 중등도 강도 치료의 예이며, ASCVD·LDL-C ≥190 ㎎/㎗ 등 더 강한 치료가 필요한 환자에게 일률 적용하지 않음. 리피토정 허가사항은 시작·용량 조정 후 2\~4주 내 지질검사와 용량 조정을 안내_
 
 > **처방례 3. 진행 위험이 특히 높은 당뇨병전단계**
 >
@@ -294,7 +293,7 @@ E88.8 기타 명시된 대사장애 – Other specified metabolic disorders
 >
 > 약제 정보: [다이아벡스정 500㎎](https://www.health.kr/drug/A11ABBBBB1043)
 >
-> _✽진행 위험이 높은 당뇨병전단계에서 생활습관 중재와 함께 선택적으로 고려. 특히 25~59세이며 BMI ≥35 ㎏/㎡·높은 혈당/HbA1c가 있는 경우 또는 임신성 당뇨병 병력에서 이익이 큼. 예방 목적의 허가 외 저용량 시작 예이며 국내 성인 당뇨병 허가 용법과 구분(<mark style="background-color:yellow;">ADA 2027</mark>)_
+> _✽진행 위험이 높은 당뇨병전단계에서 생활습관 중재와 함께 선택적으로 고려. 특히 25\~59세이며 BMI ≥35 ㎏/㎡·높은 혈당/HbA1c가 있는 경우 또는 임신성 당뇨병 병력에서 이익이 큼. 예방 목적의 허가 외 저용량 시작 예이며 국내 성인 당뇨병 허가 용법과 구분(<mark style="background-color:yellow;">ADA 2027</mark>)_
 
 > **처방례 4. 비만 동반**
 >
@@ -307,7 +306,7 @@ E88.8 기타 명시된 대사장애 – Other specified metabolic disorders
 
 ***
 
-### <mark style="color:$success;">핵심 복약 지도</mark> <a id="medication-counseling"></a>
+### <mark style="color:$success;">핵심 복약 지도</mark> <a href="#medication-counseling" id="medication-counseling"></a>
 
 > **생활습관 개선은 모든 치료의 기반입니다**
 >
@@ -323,7 +322,7 @@ E88.8 기타 명시된 대사장애 – Other specified metabolic disorders
 
 > **정기 모니터링**
 >
-> * 생활습관 중재는 대개 3~6개월 간격으로 체중·허리둘레·혈압·혈당·지질을 평가하되, 약물 시작·변경이나 중증 이상 시 더 일찍 확인. 스타틴 시작·용량 변경 후 지질은 일반 지침상 4~12주에 재검하며, 리피토은 품목 허가사항에 따라 2~4주 내 확인
+> * 생활습관 중재는 대개 3~~6개월 간격으로 체중·허리둘레·혈압·혈당·지질을 평가하되, 약물 시작·변경이나 중증 이상 시 더 일찍 확인. 스타틴 시작·용량 변경 후 지질은 일반 지침상 4~~12주에 재검하며, 리피토은 품목 허가사항에 따라 2\~4주 내 확인
 > * 신기능은 eGFR과 UACR로 평가하고, MASLD 고위험군은 FIB-4 등 섬유화 위험 평가를 고려; 요산은 임상 적응증에 따라 확인
 
 > **언제 다시 병원을 방문해야 하나요?**
@@ -339,42 +338,28 @@ E88.8 기타 명시된 대사장애 – Other specified metabolic disorders
 
 ### ＜임상 근거＞
 
-* 심장대사증후군학회. **대사증후군 팩트시트 2026 최종본**. 국내 연령표준화 유병률·산출 방법(책자 2~3·19쪽), KNHANES–NHIS/HIRA 연계 코호트의 연구설계·보정 HR·신뢰구간(책자 39~40쪽).
-  [학회 자료](https://www.kscms.org/Fact-sheet)
-* Alberti KGMM, et al. **Harmonizing the Metabolic Syndrome**. Circulation. 2009;120:1640–1645. 구성요소 5개 중 3개·인구별 허리둘레 기준.
-  [doi:10.1161/CIRCULATIONAHA.109.192644](https://doi.org/10.1161/CIRCULATIONAHA.109.192644)
-* 질병관리청. **국가건강정보포털 — 대사증후군**. 한국인 진단 기준 및 생활습관 관리.
-  [국가건강정보포털](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6781)
-* AHA/ACC/ADA/ASN. **2026 Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome**. CKM 단계·PREVENT-CVD·통합 치료.
-  [AHA 지침 자료](https://professional.heart.org/en/science-news/2026-guideline-for-the-prevention-detection-evaluation-and-management-of-ckm-syndrome)
-* <mark style="background-color:yellow;">ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA. **2026 Guideline on the Primary Prevention of Cardiovascular Disease**. Circulation. Published online December 10, 2026. CKM 통합 평가, 성별 특이 위험 강화 인자, aspirin 1차 예방.</mark>
-  [doi:10.1161/CIR.0000000000001498](https://doi.org/10.1161/CIR.0000000000001498)
-* 한국지질·동맥경화학회. **이상지질혈증 진료지침 2026**. 지질 치료목표·TG 치료·모니터링.
-  [학회 원문](https://lipid.or.kr/reference/guideline.php?boardid=guideline&idx=1456&mode=view)
-* 대한고혈압학회. **2026년 제6판 고혈압 진료지침(수정본)**. 위험도별 혈압 목표 및 치료.
-  [학회 지침](https://www.koreanhypertension.org/reference/guide?idno=10446&mode=read)
-* ADA. **Prevention or Delay of Diabetes and Associated Comorbidities: Standards of Care in Diabetes—<mark style="background-color:yellow;">2027</mark>**. <mark style="background-color:yellow;">Diabetes Care. 2027;50(Suppl 1):S53–S63.</mark>
-  [doi:10.2337/dc27-S003](https://doi.org/10.2337/dc27-S003)
-* <mark style="background-color:yellow;">ADA. **Standards of Care in Diabetes-2027**. Diabetes Care. 2027;50(Suppl 1). FIB-4 추가 평가 기준, CKD 1차 예방.</mark>
-  [동반 질환](https://doi.org/10.2337/dc27-S004) · [CKD](https://doi.org/10.2337/dc27-S011)
-* 대한비만학회. **2024 Clinical Practice Guidelines for the Diagnosis and Pharmacologic Treatment of Overweight and Obesity**. J Obes Metab Syndr. 2025;34:322–343. 약물치료 고려 기준과 국내 허가 적응증의 구분.
-  [doi:10.7570/jomes25042](https://doi.org/10.7570/jomes25042)
-* EASL–EASD–EASO. **Clinical Practice Guidelines on the Management of MASLD**. 2024. 고위험군의 FIB-4 기반 단계적 간섬유화 평가.
-  [학회 지침](https://easlcampus.eu/sites/default/files/2024-08/EASL_CPGs_management_of_MASLD.pdf)
-* KDIGO. **2024 Clinical Practice Guideline for the Evaluation and Management of CKD**. eGFR·UACR 및 만성성 확인.
-  [학회 지침](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf)
+* 심장대사증후군학회. **대사증후군 팩트시트 2026 최종본**. 국내 연령표준화 유병률·산출 방법(책자 2~~3·19쪽), KNHANES–NHIS/HIRA 연계 코호트의 연구설계·보정 HR·신뢰구간(책자 39~~40쪽). [학회 자료](https://www.kscms.org/Fact-sheet)
+* Alberti KGMM, et al. **Harmonizing the Metabolic Syndrome**. Circulation. 2009;120:1640–1645. 구성요소 5개 중 3개·인구별 허리둘레 기준. [doi:10.1161/CIRCULATIONAHA.109.192644](https://doi.org/10.1161/CIRCULATIONAHA.109.192644)
+* 질병관리청. **국가건강정보포털 — 대사증후군**. 한국인 진단 기준 및 생활습관 관리. [국가건강정보포털](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6781)
+* AHA/ACC/ADA/ASN. **2026 Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome**. CKM 단계·PREVENT-CVD·통합 치료. [AHA 지침 자료](https://professional.heart.org/en/science-news/2026-guideline-for-the-prevention-detection-evaluation-and-management-of-ckm-syndrome)
+* <mark style="background-color:yellow;">ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA.</mark> <mark style="background-color:yellow;"></mark><mark style="background-color:yellow;">**2026 Guideline on the Primary Prevention of Cardiovascular Disease**</mark><mark style="background-color:yellow;">. Circulation. Published online December 10, 2026. CKM 통합 평가, 성별 특이 위험 강화 인자, aspirin 1차 예방.</mark> [doi:10.1161/CIR.0000000000001498](https://doi.org/10.1161/CIR.0000000000001498)
+* 한국지질·동맥경화학회. **이상지질혈증 진료지침 2026**. 지질 치료목표·TG 치료·모니터링. [학회 원문](https://lipid.or.kr/reference/guideline.php?boardid=guideline\&idx=1456\&mode=view)
+* 대한고혈압학회. **2026년 제6판 고혈압 진료지침(수정본)**. 위험도별 혈압 목표 및 치료. [학회 지침](https://www.koreanhypertension.org/reference/guide?idno=10446\&mode=read)
+* ADA. **Prevention or Delay of Diabetes and Associated Comorbidities: Standards of Care in Diabetes—**<mark style="background-color:yellow;">**2027**</mark>. <mark style="background-color:yellow;">Diabetes Care. 2027;50(Suppl 1):S53–S63.</mark> [doi:10.2337/dc27-S003](https://doi.org/10.2337/dc27-S003)
+* <mark style="background-color:yellow;">ADA.</mark> <mark style="background-color:yellow;"></mark><mark style="background-color:yellow;">**Standards of Care in Diabetes-2027**</mark><mark style="background-color:yellow;">. Diabetes Care. 2027;50(Suppl 1). FIB-4 추가 평가 기준, CKD 1차 예방.</mark> [동반 질환](https://doi.org/10.2337/dc27-S004) · [CKD](https://doi.org/10.2337/dc27-S011)
+* 대한비만학회. **2024 Clinical Practice Guidelines for the Diagnosis and Pharmacologic Treatment of Overweight and Obesity**. J Obes Metab Syndr. 2025;34:322–343. 약물치료 고려 기준과 국내 허가 적응증의 구분. [doi:10.7570/jomes25042](https://doi.org/10.7570/jomes25042)
+* EASL–EASD–EASO. **Clinical Practice Guidelines on the Management of MASLD**. 2024. 고위험군의 FIB-4 기반 단계적 간섬유화 평가. [학회 지침](https://easlcampus.eu/sites/default/files/2024-08/EASL_CPGs_management_of_MASLD.pdf)
+* KDIGO. **2024 Clinical Practice Guideline for the Evaluation and Management of CKD**. eGFR·UACR 및 만성성 확인. [학회 지침](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf)
 
 ### ＜허가·급여 확인 자료＞
 
-* 식품의약품안전처. **의약품안전나라 — 의약품 품목허가정보**. 국내 제품별 적응증·용법·금기 및 허가 상태; 다이아벡스500밀리그램의 신기능·요오드 조영제 중단·Vit B12 검사 기준은 해당 품목 허가사항으로 대조(2026-10-27 확인).
-  [의약품안전나라](https://nedrug.mfds.go.kr/index)
+* 식품의약품안전처. **의약품안전나라 — 의약품 품목허가정보**. 국내 제품별 적응증·용법·금기 및 허가 상태; 다이아벡스500밀리그램의 신기능·요오드 조영제 중단·Vit B12 검사 기준은 해당 품목 허가사항으로 대조(2026-10-27 확인). [의약품안전나라](https://nedrug.mfds.go.kr/index)
   * 리피토은 제조사가 제공하는 국내 허가문서(최종 변경명령일 2025-12-03)의 용법·금기·지질검사 시점을 대조.
-* 건강보험심사평가원. **배포용 상병마스터_260329**. KCD-9 기반 E88.8 코드·명칭 확인. 대사증후군만의 별도 세부코드로 해석하지 않음.
-  [상병마스터 배포 공지](https://www.hira.or.kr/rc/drug/insuadtcrtr/bbsView.do?brdBltNo=53117&brdScnBltNo=4&pgmid=HIRAA030069000400)
+* 건강보험심사평가원. **배포용 상병마스터\_260329**. KCD-9 기반 E88.8 코드·명칭 확인. 대사증후군만의 별도 세부코드로 해석하지 않음. [상병마스터 배포 공지](https://www.hira.or.kr/rc/drug/insuadtcrtr/bbsView.do?brdBltNo=53117\&brdScnBltNo=4\&pgmid=HIRAA030069000400)
 
 ***
 
-### <mark style="color:blue;">환자 안내서</mark> <a id="patient-guide"></a>
+### <mark style="color:blue;">환자 안내서</mark> <a href="#patient-guide" id="patient-guide"></a>
 
 {% hint style="info" %}
 **대사증후군, 여러 위험 신호가 한꺼번에 나타난 상태입니다**

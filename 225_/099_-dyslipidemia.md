@@ -294,7 +294,7 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">한국지�
 * 위험 평가에 [PREVENT-ASCVD 방정식](https://professional.heart.org/en/guidelines-and-statements/prevent-calculator) 사용(30\~79세 적용); 결과가 애매한 경우(경계 위험) risk enhancer(조기 심혈관질환 가족력, 만성 염증질환, Lp(a) ≥125 nmol/L 또는 ≥50 ㎎/㎗, hs-CRP 연속 2회 ≥2 ㎎/L, ApoB ≥120 ㎎/㎗, **South Asian 혈통**, **임신 관련 위험 인자**(임신성 고혈압·전자간증·임신성 당뇨·조산) 등) 또는 CAC score(30\~45세 [CAC](https://www.cac-tools.com/), 45세 이상 [MESA](https://mesa-nhlbi.org/researchers/tools/mesa-score-risk-calculator-nr))로 재평가
 * <mark style="background-color:yellow;">성별 특이 위험 강화 인자 : 여성 - 임신 합병증, 다낭성난소증후군, 조기 폐경, 폐경 이행기(폐경 시 위험도를 재평가하며 1차 예방만을 목적으로 폐경 호르몬 요법을 쓰지 않음); 남성 - 혈관성 발기부전. 위험 강화 인자가 없다는 이유로 위험도를 낮추어 평가하지 않음</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
 * LDL-C 70\~189 ㎎/㎗ 성인에서 위험도별 권고
-  * 저위험(＜3%) : 생활 습관 중재 우선; 단 **30\~59세에서 LDL-C 160\~189 ㎎/㎗ 또는 30년 위험 ≥10%**인 경우 중강도 statin 고려(COR 2a) - 10년 위험은 낮아도 장기 누적 위험이 높은 30\~59세 젊은 환자에서 특히 중요
+  * 저위험(＜3%) : 생활 습관 중재 우선; 단 \*\*30\~59세에서 LDL-C 160\~189 ㎎/㎗ 또는 30년 위험 ≥10%\*\*인 경우 중강도 statin 고려(COR 2a) - 10년 위험은 낮아도 장기 누적 위험이 높은 30\~59세 젊은 환자에서 특히 중요
   * 경계위험(3\~＜5%) : 중강도 statin 고려, ≥30% LDL 감소 & ＜100 ㎎/㎗ 목표
   * 중등도위험(5\~＜10%) : 중강도 statin(30\~49% 감소) 권고, ＜100 ㎎/㎗ 목표
   * 고위험(≥10%) : 고강도 statin 권고, ＜70 ㎎/㎗ 목표
@@ -338,7 +338,7 @@ _<mark style="color:$info;">Ref. ACC/AHA et al. 2026 Guideline on the Management
 LDL 목표치는 2019년판과 동일하게 유지함. 1차 예방에서는 SCORE2/SCORE2-OP와 위험 수정 인자를 활용하고, ACS 입원 중 조기 치료 강화, bempedoic acid, 고위험 환자의 icosapent ethyl 및 Lp(a) 관련 새 근거를 반영함. Inclisiran은 LDL을 낮추지만 심혈관 사건 감소 결과가 아직 확립되지 않았음을 구분함.
 {% endhint %}
 
-#### <mark style="color:$primary;">LDL 관리 목표</mark> <a id="ldl-goals"></a>
+#### <mark style="color:$primary;">LDL 관리 목표</mark> <a href="#ldl-goals" id="ldl-goals"></a>
 
 * 초고위험 환자 : 기저치 대비 ≥50% 강하 & ＜55 ㎎/㎗
 * 고위험 환자 : 기저치 대비 ≥50% 강하 & ＜70 ㎎/㎗
@@ -364,17 +364,17 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">2025 Focus
 
 ### <mark style="color:orange;">가이드라인별 LDL 조절 전략 비교</mark>
 
-| 구분             | ESC/EAS 2025                             | ACC/AHA 2026                           | 한국지질·동맥경화학회 2026                                               |
-| -------------- | ---------------------------------------- | -------------------------------------- | -------------------------------------------------------------- |
-| 위험도 평가         | SCORE2/SCORE2-OP와 위험 수정 인자               | PREVENT-ASCVD(30\~79세), 위험강화인자·CAC     | 질환군·주요 위험인자 개수 + 위험강화인자·CAC                                    |
-| LDL ＜55 목표     | 초고위험군; 기저치 대비 ≥50% 감소                    | Very high-risk 임상 ASCVD                | 관상동맥질환·ASCVD 동반 당뇨병; 재발 위험 높은 허혈뇌졸중 및 일부 고위험 당뇨병은 선택적          |
-| 그 밖의 LDL 목표    | 고위험 ＜70, 중등도 ＜100, 저위험 ＜116              | 비-초고위험 임상 ASCVD ＜70; 1차예방은 위험도별 목표     | 비심장성 혈관질환·고위험 당뇨병 ＜70; 위험인자 없는 단기 당뇨병 ＜100; 중등도 ＜130; 저위험 ＜160 |
-| Ezetimibe      | 목표 미달 시 추가; ACS 조기 병용 고려                 | 목표 미달 시 병용 약제로 권고                      | 목표 미달 시 추가; ACS 초기 병용 고려                                       |
-| PCSK9 단클론항체    | 고위험 상황에서 목표 미달 시 추가                      | ASCVD 위험·필요 강하율에 따라 추가                 | 최대 내약 statin+ezetimibe에도 목표 미달 시 고려                            |
-| Inclisiran     | LDL 저하 효과; 심혈관 사건 결과와 구분                 | PCSK9 단클론항체 사용 곤란·저빈도 투여 선호 등에서 선택적 고려 | LDL 저하 약제로 소개; 국내 허가 있음                                        |
-| Bempedoic acid | Statin 불내성 등의 치료 선택지                     | Statin 근육 증상 및 목표 미달 상황에 따라 선택         | Statin 불내성·목표 미달에서 고려; <a href="https://www.health.kr/drug/2026101900013" title="약학정보원: 넥스레톨정180mg" data-kpic-body="1">넥스레톨</a>정180㎎ 국내 허가(2026.10.14), 출시·급여와 구분 |
-| 영상/CAC         | 위험 수정·재분류에 활용                            | CAC 부담별 치료 강화                          | 중등도·저위험군의 치료 결정에 활용                                            |
-| IPE            | Statin 치료 후 TG 135\~499인 고위험군에서 4 g/d 고려 | 선택된 ASCVD 또는 당뇨병 환자에서 TG 150\~499 시 고려 | Statin 치료 후 TG 135\~499인 ASCVD·고위험 당뇨병에서 4 g/d 고려              |
+| 구분             | ESC/EAS 2025                             | ACC/AHA 2026                           | 한국지질·동맥경화학회 2026                                                                                          |
+| -------------- | ---------------------------------------- | -------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| 위험도 평가         | SCORE2/SCORE2-OP와 위험 수정 인자               | PREVENT-ASCVD(30\~79세), 위험강화인자·CAC     | 질환군·주요 위험인자 개수 + 위험강화인자·CAC                                                                               |
+| LDL ＜55 목표     | 초고위험군; 기저치 대비 ≥50% 감소                    | Very high-risk 임상 ASCVD                | 관상동맥질환·ASCVD 동반 당뇨병; 재발 위험 높은 허혈뇌졸중 및 일부 고위험 당뇨병은 선택적                                                     |
+| 그 밖의 LDL 목표    | 고위험 ＜70, 중등도 ＜100, 저위험 ＜116              | 비-초고위험 임상 ASCVD ＜70; 1차예방은 위험도별 목표     | 비심장성 혈관질환·고위험 당뇨병 ＜70; 위험인자 없는 단기 당뇨병 ＜100; 중등도 ＜130; 저위험 ＜160                                            |
+| Ezetimibe      | 목표 미달 시 추가; ACS 조기 병용 고려                 | 목표 미달 시 병용 약제로 권고                      | 목표 미달 시 추가; ACS 초기 병용 고려                                                                                  |
+| PCSK9 단클론항체    | 고위험 상황에서 목표 미달 시 추가                      | ASCVD 위험·필요 강하율에 따라 추가                 | 최대 내약 statin+ezetimibe에도 목표 미달 시 고려                                                                       |
+| Inclisiran     | LDL 저하 효과; 심혈관 사건 결과와 구분                 | PCSK9 단클론항체 사용 곤란·저빈도 투여 선호 등에서 선택적 고려 | LDL 저하 약제로 소개; 국내 허가 있음                                                                                   |
+| Bempedoic acid | Statin 불내성 등의 치료 선택지                     | Statin 근육 증상 및 목표 미달 상황에 따라 선택         | Statin 불내성·목표 미달에서 고려; [넥스레톨](https://www.health.kr/drug/2026101900013)정180㎎ 국내 허가(2026.10.14), 출시·급여와 구분 |
+| 영상/CAC         | 위험 수정·재분류에 활용                            | CAC 부담별 치료 강화                          | 중등도·저위험군의 치료 결정에 활용                                                                                       |
+| IPE            | Statin 치료 후 TG 135\~499인 고위험군에서 4 g/d 고려 | 선택된 ASCVD 또는 당뇨병 환자에서 TG 150\~499 시 고려 | Statin 치료 후 TG 135\~499인 ASCVD·고위험 당뇨병에서 4 g/d 고려                                                         |
 
 _✽위험군 명칭·대상·권고 강도가 서로 다르므로 동일 명칭만으로 목표를 대응시키지 않음. 국외 약제 근거와 국내 허가·급여는 별개임 - 저자 편집_
 
@@ -458,7 +458,7 @@ _<mark style="color:$info;">Ref. 한국지질·동맥경화학회 2026; ACC/AHA 
 
 <table data-header-hidden data-search="false"><thead><tr><th width="130"></th><th width="102"></th><th width="102"></th><th width="102"></th><th></th></tr></thead><tbody><tr><td><strong>약물군</strong></td><td><strong>LDL 변화</strong></td><td><strong>HDL 변화</strong></td><td><strong>TG 변화</strong></td><td><strong>비고</strong></td></tr><tr><td><strong>Statin</strong></td><td>↓ 21–55%</td><td>↑ 2–10%</td><td>↓ 6–30%</td><td>중등강도 30~49%, 고강도 ≥50%; 고강도+ezetimibe 총 감소 약 60~65%</td></tr><tr><td><strong>Ezetimibe</strong></td><td>↓ 10–18%</td><td>-</td><td>-</td><td>단독 약 15~20%; statin 치료 후 수치에서 추가 약 15~25% 감소</td></tr><tr><td><strong>Fibrate</strong></td><td>변동</td><td>↑ 6–18%</td><td>↓ 약 25–50%</td><td>TG 중심 개선, LDL은 변동 가능</td></tr><tr><td><strong>Niacin</strong></td><td>↓ 10–25%</td><td>↑ 10–35%</td><td>↓ 20–30%</td><td>HDL 상승 자체를 치료목표로 사용하지 않음; 국내 사용 가능한 니코틴산 제제 없음(2026 지침)</td></tr><tr><td><strong>Bile acid sequestrant</strong></td><td>↓ 15–25%</td><td>-</td><td>↑(경향)</td><td>TG 상승 가능성 주의</td></tr><tr><td><strong>PCSK9 억제제(단클론항체)</strong></td><td>↓ 48–71%</td><td>-</td><td>-</td><td>단독 ≈60%, 고강도 statin 병용 ≈75%, +ezetimibe ≈85%</td></tr><tr><td><strong>Inclisiran(siRNA)</strong></td><td>↓ 약 50%</td><td>-</td><td>-</td><td>statin 병용 시 지속적 LDL 감소; 연 2회 투여</td></tr><tr><td><strong>Bempedoic acid</strong></td><td>↓ 17–28%</td><td>-</td><td>-</td><td>넥스레톨정180㎎ 국내 허가(2026.10.14); 출시·급여와 구분</td></tr><tr><td><strong>처방용 Omega-3</strong></td><td>DHA 함유 시 ↑ 가능</td><td>-</td><td>↓ 약 20–45%</td><td>EPA 단독 IPE와 EPA+DHA 혼합제의 사건 감소 근거를 구분</td></tr></tbody></table>
 
-### <mark style="color:orange;">Statin (HMG-CoA reductase inhibitor)</mark> <a id="statin"></a>
+### <mark style="color:orange;">Statin (HMG-CoA reductase inhibitor)</mark> <a href="#statin" id="statin"></a>
 
 * ASCVD 예방의 근거가 확립된 1차 선택제; 위험도와 필요한 LDL 강하율에 따라 용량·병용요법 선택
 * 약제 용량 2배 증량 시 LDL 강하 효과 약 6%p 추가 감소("rule of 6")
@@ -485,30 +485,30 @@ _<mark style="color:$info;">Ref. 한국지질·동맥경화학회 2026; ACC/AHA.
 
 #### <mark style="color:$primary;">약제 종류</mark>
 
-* lovastatin : 통상 시작 용량 20 ㎎(범위 10\~80 ㎎), 저녁 식사와 함께 복용 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A0120A0659" title="약학정보원: 로바로드정" data-kpic-body="1">로바로드</a>]</mark>
-* simvastatin : 심장 약물(amiodarone, amlodipine, diltiazem, dronedarone, ranolazine, verapamil) 병용 시 용량 제한; 20 ㎎(5\~40 ㎎), 저녁 복용 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A5950A0005" title="약학정보원: 조코정20mg" data-kpic-body="1">조코</a>]</mark>
-* pravastatin : 40 ㎎(국내 10\~40 ㎎), 저녁 복용 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2011081600001" title="약학정보원: 메바로친정40mg" data-kpic-body="1">메바로친</a>]</mark>
-* fluvastatin 서방형 : 80 ㎎ qd <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11AMMMMM2081" title="약학정보원: 레스콜엑스엘서방정, fluvastatin 80㎎" data-kpic-supplement="1">레스콜엑스엘</a>]</mark>; LDL-C 기저치·치료 목표에 따라 80 ㎎/d 요법이 필요한 경우 선택. 식사와 관계없이 매일 일정한 시간에 물과 함께 통째로 복용하며, 분할·분쇄하거나 씹지 않음
-* atorvastatin : 10\~20 ㎎(10\~80 ㎎), 복용 시간·식사 무관 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11ABBBBB1504" title="약학정보원: 리피토정20mg" data-kpic-body="1">리피토</a>]</mark>
-* rosuvastatin : 국내 <a href="https://www.health.kr/drug/A11AOOOOO9123" title="약학정보원: 크레스토정5mg" data-kpic-body="1">크레스토</a> 허가상 **5 ㎎ qd로 시작**, 통상 유지 10 ㎎, 최대 20 ㎎/d; 복용 시간·식사 무관. 중증 신장애(**CrCl ＜30 ㎖/min**)는 금기이며 중등도 신장애에서 20 ㎎은 각별히 주의 <mark style="color:blue;">\[크레스토]</mark>
-* pitavastatin : 2 ㎎(1\~4 ㎎), 복용 시간 무관 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11AOOOOO5664" title="약학정보원: 리바로정2mg" data-kpic-body="1">리바로</a>]</mark>
+* lovastatin : 통상 시작 용량 20 ㎎(범위 10\~80 ㎎), 저녁 식사와 함께 복용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">로바로드</mark>](https://www.health.kr/drug/A11A0120A0659)<mark style="color:blue;">]</mark>
+* simvastatin : 심장 약물(amiodarone, amlodipine, diltiazem, dronedarone, ranolazine, verapamil) 병용 시 용량 제한; 20 ㎎(5\~40 ㎎), 저녁 복용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">조코</mark>](https://www.health.kr/drug/A11A5950A0005)<mark style="color:blue;">]</mark>
+* pravastatin : 40 ㎎(국내 10\~40 ㎎), 저녁 복용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">메바로친</mark>](https://www.health.kr/drug/2011081600001)<mark style="color:blue;">]</mark>
+* fluvastatin 서방형 : 80 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레스콜엑스엘</mark>](https://www.health.kr/drug/A11AMMMMM2081)<mark style="color:blue;">]</mark>; LDL-C 기저치·치료 목표에 따라 80 ㎎/d 요법이 필요한 경우 선택. 식사와 관계없이 매일 일정한 시간에 물과 함께 통째로 복용하며, 분할·분쇄하거나 씹지 않음
+* atorvastatin : 10\~20 ㎎(10\~80 ㎎), 복용 시간·식사 무관 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리피토</mark>](https://www.health.kr/drug/A11ABBBBB1504)<mark style="color:blue;">]</mark>
+* rosuvastatin : 국내 [크레스토](https://www.health.kr/drug/A11AOOOOO9123) 허가상 **5 ㎎ qd로 시작**, 통상 유지 10 ㎎, 최대 20 ㎎/d; 복용 시간·식사 무관. 중증 신장애(**CrCl ＜30 ㎖/min**)는 금기이며 중등도 신장애에서 20 ㎎은 각별히 주의 <mark style="color:blue;">\[크레스토]</mark>
+* pitavastatin : 2 ㎎(1\~4 ㎎), 복용 시간 무관 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리바로</mark>](https://www.health.kr/drug/A11AOOOOO5664)<mark style="color:blue;">]</mark>
 
 **Statin/항고혈압제 복합제**
 
-* rosuvastatin/candesartan <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2017051700025" title="약학정보원: 투게논정10/8mg" data-kpic-body="1">투게논</a>]</mark>
-* rosuvastatin/fimasartan <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2016090100013" title="약학정보원: 투베로정30/10mg" data-kpic-body="1">투베로</a>]</mark>
-* rosuvastatin/valsartan <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2013101100012" title="약학정보원: 로바티탄정10/80mg" data-kpic-body="1">로바티탄</a>]</mark>
-* rosuvastatin/losartan/amlodipine <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2017071700011" title="약학정보원: 아모잘탄큐정5/50/10mg" data-kpic-body="1">아모잘탄 큐</a>]</mark>
-* rosuvastatin/telmisartan <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2014110300055" title="약학정보원: 듀오웰정40/10mg" data-kpic-body="1">듀오웰</a>]</mark>
-* rosuvastatin/telmisartan/amlodipine <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2018051400019" title="약학정보원: 텔로스톱플러스정40/5/10mg" data-kpic-body="1">텔로스톱 플러스</a>]</mark>
-* pitavastatin/valsartan <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2015022600007" title="약학정보원: 리바로브이정2/80mg" data-kpic-body="1">리바로 브이</a>]</mark>
-* pitavastatin/valsartan/amlodipine <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2025092500007" title="약학정보원: 리바로하이정2/80/5mg" data-kpic-body="1">리바로 하이</a>]</mark>
-* rosuvastatin/ezetimibe/losartan/amlodipine <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2020111100001" title="약학정보원: 아모잘탄엑스큐정5/50/5/10mg" data-kpic-body="1">아모잘탄엑스큐</a>]</mark>
-* rosuvastatin/ezetimibe/telmisartan/amlodipine <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2022072100005" title="약학정보원: 누보로젯정40/2.5/10/10mg" data-kpic-body="1">누보로젯</a>]</mark>
+* rosuvastatin/candesartan <mark style="color:blue;">\[</mark>[<mark style="color:blue;">투게논</mark>](https://www.health.kr/drug/2017051700025)<mark style="color:blue;">]</mark>
+* rosuvastatin/fimasartan <mark style="color:blue;">\[</mark>[<mark style="color:blue;">투베로</mark>](https://www.health.kr/drug/2016090100013)<mark style="color:blue;">]</mark>
+* rosuvastatin/valsartan <mark style="color:blue;">\[</mark>[<mark style="color:blue;">로바티탄</mark>](https://www.health.kr/drug/2013101100012)<mark style="color:blue;">]</mark>
+* rosuvastatin/losartan/amlodipine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아모잘탄 큐</mark>](https://www.health.kr/drug/2017071700011)<mark style="color:blue;">]</mark>
+* rosuvastatin/telmisartan <mark style="color:blue;">\[</mark>[<mark style="color:blue;">듀오웰</mark>](https://www.health.kr/drug/2014110300055)<mark style="color:blue;">]</mark>
+* rosuvastatin/telmisartan/amlodipine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">텔로스톱 플러스</mark>](https://www.health.kr/drug/2018051400019)<mark style="color:blue;">]</mark>
+* pitavastatin/valsartan <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리바로 브이</mark>](https://www.health.kr/drug/2015022600007)<mark style="color:blue;">]</mark>
+* pitavastatin/valsartan/amlodipine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리바로 하이</mark>](https://www.health.kr/drug/2025092500007)<mark style="color:blue;">]</mark>
+* rosuvastatin/ezetimibe/losartan/amlodipine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아모잘탄엑스큐</mark>](https://www.health.kr/drug/2020111100001)<mark style="color:blue;">]</mark>
+* rosuvastatin/ezetimibe/telmisartan/amlodipine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">누보로젯</mark>](https://www.health.kr/drug/2022072100005)<mark style="color:blue;">]</mark>
 
 **Statin/항당뇨병제 복합제**
 
-* rosuvastatin/gemigliptin <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2017080100040" title="약학정보원: 제미로우정50/10mg" data-kpic-body="1">제미로우</a>]</mark>
+* rosuvastatin/gemigliptin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">제미로우</mark>](https://www.health.kr/drug/2017080100040)<mark style="color:blue;">]</mark>
 
 ### <mark style="color:orange;">콜레스테롤 흡수 억제제</mark>
 
@@ -517,7 +517,7 @@ _<mark style="color:$info;">Ref. 한국지질·동맥경화학회 2026; ACC/AHA.
 * 부작용 : 복통, 설사, 부글거림, 피로감, 근육병증(드묾)
 * 임신·수유 시 국내 제품 허가사항의 제한을 적용함. 중등도\~중증 간장애에서는 권장하지 않으며 statin 병용 시 해당 statin의 금기도 적용
 * 신기능에 따른 ezetimibe 용량 조절은 통상 필요하지 않음
-* ezetimibe : 10 ㎎/d qd, 식사 무관 복용 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11AOOOOO5289" title="약학정보원: 이지트롤정" data-kpic-body="1">이지트롤</a>]</mark>
+* ezetimibe : 10 ㎎/d qd, 식사 무관 복용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">이지트롤</mark>](https://www.health.kr/drug/A11AOOOOO5289)<mark style="color:blue;">]</mark>
 
 ### <mark style="color:orange;">Fibrate (fibric acid derivative)</mark>
 
@@ -525,9 +525,9 @@ _<mark style="color:$info;">Ref. 한국지질·동맥경화학회 2026; ACC/AHA.
 * TG ≥500 ㎎/㎗, 특히 ≥1,000 ㎎/㎗에서 췌장염 예방 목적으로 고려. 이 수치 범위에서 췌장염 사건 감소를 직접 입증한 무작위시험 근거는 제한적이며 TG 감소 효과와 임상 위험에 근거한 권고임. ASCVD 예방 목적의 기본 약제는 statin이며, statin과 fibrate를 모든 고중성지방혈증 환자에게 일률적으로 병용하지 않음
 * 부작용 : 소화 장애, 담석, 간염, 근육병증
 * 주의/금기 : warfarin 병용(항응고작용↑), statin 병용(근육병증↑). Fenofibrate는 리피딜슈프라는 간장애·선재성 담낭질환·임신/수유·소아·중등도\~중증 신장애에서 금기
-* **리피딜슈프라의 국내 신장애 기준** : 혈청 creatinine ≥2.5 ㎎/㎗이면 투여하지 않음; 1.5\~＜2.5 ㎎/㎗는 감량 또는 투여 간격 연장. 임상적으로 eGFR 30\~59는 감량, ＜30은 회피 원칙도 함께 고려하되, 중등도~중증 신장애 금기에 해당하면 사용하지 않으며, 감량 문구를 금기 해제의 근거로 삼지 않음. 다른 제형의 저용량을 160 ㎎정에 임의 환산하지 않음
-* fenofibrate : statin 병용에 상대적으로 안전; 160 ㎎ qd 식후 즉시(제형 간 함량·생체이용률이 달라 임의 환산하지 않음) <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11AOOOOO2588" title="약학정보원: 리피딜슈프라정" data-kpic-body="1">리피딜 슈프라</a>]</mark>
-* bezafibrate : 200\~600 ㎎ #2\~3 식후 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11A0120A0390" title="약학정보원: 베자립정" data-kpic-body="1">베자립</a>]</mark>
+* **리피딜슈프라의 국내 신장애 기준** : 혈청 creatinine ≥2.5 ㎎/㎗이면 투여하지 않음; 1.5\~＜2.5 ㎎/㎗는 감량 또는 투여 간격 연장. 임상적으로 eGFR 30\~59는 감량, ＜30은 회피 원칙도 함께 고려하되, 중등도\~중증 신장애 금기에 해당하면 사용하지 않으며, 감량 문구를 금기 해제의 근거로 삼지 않음. 다른 제형의 저용량을 160 ㎎정에 임의 환산하지 않음
+* fenofibrate : statin 병용에 상대적으로 안전; 160 ㎎ qd 식후 즉시(제형 간 함량·생체이용률이 달라 임의 환산하지 않음) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리피딜 슈프라</mark>](https://www.health.kr/drug/A11AOOOOO2588)<mark style="color:blue;">]</mark>
+* bezafibrate : 200\~600 ㎎ #2\~3 식후 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">베자립</mark>](https://www.health.kr/drug/A11A0120A0390)<mark style="color:blue;">]</mark>
 * Gemfibrozil은 statin 병용 시 근육병증 위험이 높아 병용을 피함. Ciprofibrate·gemfibrozil은 국내 유통이 확인된 약제로 제시하지 않음
 
 ### <mark style="color:orange;">Bile acid sequestrant (담즙산 분리제)</mark>
@@ -537,7 +537,7 @@ _<mark style="color:$info;">Ref. 한국지질·동맥경화학회 2026; ACC/AHA.
 * 부작용 : 변비, 복부 팽만, 담석증
 * 타 약제 흡수 억제 : digitalis, warfarin, propranolol, thiazide, amiodarone, thyroxine, acetaminophen, NSAID, steroid, folic acid, Vit A/D/K, penicillin G, tetracycline
 * TG를 높일 수 있어 TG ≥300 ㎎/㎗에서는 사용을 피하며, TG 상승 환자에서 LDL 저하 목적으로 우선 선택하지 않음
-* cholestyramine : 4\~24 g/d, #2\~3, 식사와 함께 복용 <mark style="color:blue;">\[<a href="https://www.kodc.or.kr/KDCB101" title="한국희귀필수의약품센터: 에픽콜레스티라민현탁용산(라이트), 4 g/포" data-kpic-supplement="1">에픽콜레스티라민현탁용산(라이트)</a>]</mark>
+* cholestyramine : 4\~24 g/d, #2\~3, 식사와 함께 복용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에픽콜레스티라민현탁용산(라이트)</mark>](https://www.kodc.or.kr/KDCB101)<mark style="color:blue;">]</mark>
 * colestipol, colesevelam : ezetimibe와 비슷한 효과가 있으나 tolerability가 낮다는 보고가 있음(국내 유통 제한적 - 처방 전 확인 필요)
 
 ### <mark style="color:orange;">Niacin (Nicotinic acid)</mark>
@@ -553,8 +553,8 @@ _<mark style="color:$info;">Ref. 한국지질·동맥경화학회 2026; ACC/AHA.
   * 최대 내약 statin 치료에 추가했을 때 LDL 강하와 함께 ASCVD 사건을 감소시킴
 * 가족성 고콜레스테롤혈증 등에서 statin에 추가 고려
 * 부작용 : 주사 부위 반응
-* alirocumab : 통상 75 ㎎ 격주 피하주사. 큰 LDL 감소가 필요하면 150 ㎎ 격주 또는 300 ㎎ 4주마다로 시작 가능; 4\~8주 후 반응에 따라 조절 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2017012300011" title="약학정보원: 프랄런트펜주75mg" data-kpic-body="1">프랄런트펜</a>]</mark>. 국내 허가된 성인 치료제임
-* evolocumab : 140 ㎎ 격주 또는 420 ㎎ 매월 피하주사 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2017041700018" title="약학정보원: 레파타주프리필드펜" data-kpic-body="1">레파타 주</a>]</mark> (ASCVD 급여 경로: 급여상 초고위험군이면서 최대 내약 statin+ezetimibe에도 LDL ≥70 또는 감소율 ＜50%. 주요 ASCVD ≥2개 또는 주요 ASCVD 1개+고위험요인 ≥2개 등 급여상 위험군 정의가 선행하며, HeFH·HoFH·불내성 경로는 별도임)
+* alirocumab : 통상 75 ㎎ 격주 피하주사. 큰 LDL 감소가 필요하면 150 ㎎ 격주 또는 300 ㎎ 4주마다로 시작 가능; 4\~8주 후 반응에 따라 조절 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">프랄런트펜</mark>](https://www.health.kr/drug/2017012300011)<mark style="color:blue;">]</mark>. 국내 허가된 성인 치료제임
+* evolocumab : 140 ㎎ 격주 또는 420 ㎎ 매월 피하주사 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레파타 주</mark>](https://www.health.kr/drug/2017041700018)<mark style="color:blue;">]</mark> (ASCVD 급여 경로: 급여상 초고위험군이면서 최대 내약 statin+ezetimibe에도 LDL ≥70 또는 감소율 ＜50%. 주요 ASCVD ≥2개 또는 주요 ASCVD 1개+고위험요인 ≥2개 등 급여상 위험군 정의가 선행하며, HeFH·HoFH·불내성 경로는 별도임)
 * **FOURIER 시험(NEJM 2017)** : statin 치료 중인 ASCVD 환자(LDL ≥70 ㎎/㎗) 27,564명을 evolocumab군과 위약군으로 무작위 배정; 심혈관 사망·심근경색·뇌졸중·불안정 협심증 입원·관상동맥 재관류술의 복합 발생률이 evolocumab군 9.8% vs 위약군 11.3%(HR 0.85, 95% CI 0.79\~0.92, P＜0.001) - PCSK9 단클론항체의 심혈관 사건 감소 근거. Alirocumab도 ODYSSEY OUTCOMES에서 사건 감소를 입증함
 * **VESALIUS-CV(NEJM 2026)** : 이전 심근경색·뇌졸중이 없지만 죽상경화증 또는 고위험 당뇨병이 있고 LDL ≥90인 환자에서 evolocumab이 3-point MACE를 감소시킴(5년 추정 6.2% vs 8.0%, HR 0.75). 일반 저위험 일차예방 환자에게 그대로 확대 적용하지 않음
 
@@ -578,7 +578,7 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">FDA. Lipfe
 
 * 기전 : 간세포 ASGPR을 통해 흡수되어 RNA 간섭으로 PCSK9 mRNA를 분해 → PCSK9 단백질 생성 억제 → LDL 수용체 재활용 증가 → LDL-C 감소
 * 효과 : statin 병용 시 LDL 약 50% 감소, 1회 투여 후 효과가 수개월 지속
-* inclisiran : 1회 284 ㎎/1.5 ㎖(inclisiran sodium 300 ㎎), 최초 및 3개월 후 투여하고 이후 6개월마다 의료기관에서 피하주사 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2024062100007" title="약학정보원: 렉비오프리필드시린지" data-kpic-body="1">렉비오프리필드시린지</a>]</mark>
+* inclisiran : 1회 284 ㎎/1.5 ㎖(inclisiran sodium 300 ㎎), 최초 및 3개월 후 투여하고 이후 6개월마다 의료기관에서 피하주사 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">렉비오프리필드시린지</mark>](https://www.health.kr/drug/2024062100007)<mark style="color:blue;">]</mark>
 * LDL 저하 효과는 확립되어 있으나 심혈관 사건 감소 결과는 단클론항체와 구분함; evolocumab/alirocumab과의 일률적 중복 투여는 권고하지 않음
 
 ### <mark style="color:orange;">Bempedoic acid (벰페도익산)</mark>
@@ -601,7 +601,7 @@ _<mark style="color:$info;">Ref. 식품의약품안전처. 넥스레톨정180㎎
   * AHA는 중성지방 강하를 위하여 4 g/d(＞3 g/d)의 EPA+DHA 또는 EPA 단독 투여를 권고
 * 부작용 : 관절통, 트림, 소화불량, 변비, 가려움, 출혈 위험 증가 가능성(항혈전제 병용 시 주의), (간 장애 환자에서) ALT↑
   * 1 g 이상의 해양 오메가-3 보충제 복용은 용량에 비례하여 심방세동 위험 증가와 관련이 있다는 보고가 있음
-* omega-3-acid ethyl esters(EPA+DHA) : 2 g/d, 필요 시 4 g/d로 증량하여 1\~2회 식사와 함께 복용 <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11AOOOOO7510" title="약학정보원: 오마코연질캡슐" data-kpic-body="1">오마코</a>]</mark>
+* omega-3-acid ethyl esters(EPA+DHA) : 2 g/d, 필요 시 4 g/d로 증량하여 1\~2회 식사와 함께 복용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오마코</mark>](https://www.health.kr/drug/A11AOOOOO7510)<mark style="color:blue;">]</mark>
 * DHA 함유 제제는 LDL을 높일 수 있음. EPA 단독 IPE의 ASCVD 사건 감소 근거와 EPA+DHA 제제의 TG 저하 효과를 구분함
 
 ### <mark style="color:orange;">병용 요법</mark>
@@ -610,8 +610,8 @@ _<mark style="color:$info;">Ref. 식품의약품안전처. 넥스레톨정180㎎
   * 당뇨병 동반 시 일차예방 고위험군 LDL ＜70, ASCVD 동반 시 ＜55 등 해당 위험군의 목표 미달 여부로 판단
 * 장점 : 서로 다른 기전으로 추가 LDL 강하를 얻으며, 일부 조합에서는 statin 증량 부담을 줄일 수 있음; 부작용은 조합별로 평가
 * statin/ezetimibe 또는 statin/PCSK9i
-* statin/ezetimibe : ezetimibe/simvastatin <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11AOOOOO5504" title="약학정보원: 바이토린정10/10" data-kpic-body="1">바이토린</a>]</mark>, ezetimibe/rosuvastatin <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2015061500050" title="약학정보원: 로수젯정10/10mg" data-kpic-body="1">로수젯</a>]</mark>
-* statin/omega-3 : omega-3/rosuvastatin <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2017080100039" title="약학정보원: 로수메가연질캡슐" data-kpic-body="1">로수메가</a>]</mark>
+* statin/ezetimibe : ezetimibe/simvastatin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">바이토린</mark>](https://www.health.kr/drug/A11AOOOOO5504)<mark style="color:blue;">]</mark>, ezetimibe/rosuvastatin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">로수젯</mark>](https://www.health.kr/drug/2015061500050)<mark style="color:blue;">]</mark>
+* statin/omega-3 : omega-3/rosuvastatin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">로수메가</mark>](https://www.health.kr/drug/2017080100039)<mark style="color:blue;">]</mark>
 * statin + fibrate 또는 niacin : ASCVD 예방 목적으로 일률적 병용은 권고하지 않음. 다만 TG ≥500 ㎎/㎗에서 췌장염 위험을 낮추려는 경우에는 fenofibrate 병용을 개별적으로 고려할 수 있음(gemfibrozil 병용은 회피)
 
 ### <mark style="color:orange;">기타 보완 요법 (근거 제한적)</mark>
@@ -623,7 +623,7 @@ _<mark style="color:$info;">Ref. 식품의약품안전처. 넥스레톨정180㎎
 
 ## <mark style="color:green;">특수 상황별 관리</mark>
 
-### <mark style="color:orange;">당뇨병 환자의 이상지질혈증</mark> <mark style="color:$info;">[ADA 2026]</mark>
+### <mark style="color:orange;">당뇨병 환자의 이상지질혈증</mark> <mark style="color:$info;">\[ADA 2026]</mark>
 
 #### <mark style="color:$primary;">1차 예방</mark>
 
@@ -820,7 +820,7 @@ _<mark style="color:$info;">Ref. 건강보험심사평가원. 고지혈증치료
 >
 > 약제 정보: [리피딜슈프라정 160㎎](https://www.health.kr/drug/A11AOOOOO2588)
 >
-> _✽정상 신기능이며 간장애·선재성 담낭질환 등 금기가 없는 성인의 예시임. 중등도~중증 신장애에서는 위 160 ㎎ 처방을 적용하지 않음. 급성 췌장염 예방이 1차 목표. 음주·고탄수화물 식사 제한과 2차 원인 교정을 병행하고, 신기능에 따라 fenofibrate 용량을 조절하거나 피함. 반응이 불충분하면 처방용 omega-3 4 g/d 병용을 고려_
+> _✽정상 신기능이며 간장애·선재성 담낭질환 등 금기가 없는 성인의 예시임. 중등도\~중증 신장애에서는 위 160 ㎎ 처방을 적용하지 않음. 급성 췌장염 예방이 1차 목표. 음주·고탄수화물 식사 제한과 2차 원인 교정을 병행하고, 신기능에 따라 fenofibrate 용량을 조절하거나 피함. 반응이 불충분하면 처방용 omega-3 4 g/d 병용을 고려_
 
 > **처방례 5. 혼합형 고지질혈증 (LDL 높음 + TG 200\~499 ㎎/㎗)**
 >
@@ -863,7 +863,7 @@ _<mark style="color:$info;">Ref. 건강보험심사평가원. 고지혈증치료
 > * 설명되지 않는 근육통·근력 저하·진한 갈색뇨가 발생하는 경우 - 즉시 내원
 > * 피로감·식욕 부진·복통·황달 등 간 기능 이상이 의심되는 증상이 발생하는 경우 - 즉시 내원
 > * 심한 복통(특히 등으로 방사하는 통증)이 발생하는 경우 - 급성 췌장염 감별을 위해 즉시 내원
-> * 목표 미달 시 3개월을 기다리지 말고 시작·변경 4~12주에 예정된 지질 검사를 받고 치료 조정. ACS 등은 더 이른 계획을 따름
+> * 목표 미달 시 3개월을 기다리지 말고 시작·변경 4\~12주에 예정된 지질 검사를 받고 치료 조정. ACS 등은 더 이른 계획을 따름
 
 ***
 
@@ -873,7 +873,7 @@ _<mark style="color:$info;">Ref. 건강보험심사평가원. 고지혈증치료
 
 * 한국지질·동맥경화학회. **이상지질혈증 진료지침 2026**. 국내 위험군·치료목표·위험강화인자·약제 및 모니터링 기준. [학회 원문](https://lipid.or.kr/reference/guideline.php?boardid=guideline\&idx=1456\&mode=view)
 * ACC/AHA et al. **2026 Guideline on the Management of Dyslipidemia**. PREVENT-ASCVD, Lp(a), CAC 및 위험도별 치료. [AHA 지침 자료](https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia)
-* <mark style="background-color:yellow;">ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA. **2026 Guideline on the Primary Prevention of Cardiovascular Disease**. Circulation. Published online December 10, 2026. PREVENT 용도, 성별 특이 위험 강화 인자, CAC, 소아 지질 선별.</mark> [doi:10.1161/CIR.0000000000001498](https://doi.org/10.1161/CIR.0000000000001498)
+* <mark style="background-color:yellow;">ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA.</mark> <mark style="background-color:yellow;"></mark><mark style="background-color:yellow;">**2026 Guideline on the Primary Prevention of Cardiovascular Disease**</mark><mark style="background-color:yellow;">. Circulation. Published online December 10, 2026. PREVENT 용도, 성별 특이 위험 강화 인자, CAC, 소아 지질 선별.</mark> [doi:10.1161/CIR.0000000000001498](https://doi.org/10.1161/CIR.0000000000001498)
 * ESC/EAS. **2025 Focused Update of the 2019 ESC/EAS Guidelines for the management of dyslipidaemias**. [ESC 원문 안내](https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/dyslipidaemias/) · [EAS 위험분류 해설](https://eas-society.org/publications/guidelines/score2-score2-op/)
 * 한국지질·동맥경화학회 FH 태스크포스. **2022 Consensus statement on the management of familial hypercholesterolemia in Korea**. DLCN·가족 선별·치료목표. [원문](https://www.kjim.org/journal/view.php?number=170712)
 * ADA. **Standards of Care in Diabetes—2026**, Cardiovascular Disease and Risk Management. [doi:10.2337/dc26-S010](https://doi.org/10.2337/dc26-S010)

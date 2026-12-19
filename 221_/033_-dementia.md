@@ -490,7 +490,7 @@
 
 ### <mark style="color:orange;">전문의 평가 단계</mark> <a href="#specialist-evaluation" id="specialist-evaluation"></a>
 
-* <mark style="background-color:red;">**신속 의뢰** : 다음의 경우 일차진료에서 원인 검사를 모두 마칠 때까지 기다리지 않고 의뢰</mark> <mark style="color:$info;">\[DETeCD-ADRD 일차진료 2025]</mark>
+* <mark style="background-color:red;">**신속 의뢰**</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">: 다음의 경우 일차진료에서 원인 검사를 모두 마칠 때까지 기다리지 않고 의뢰</mark> <mark style="color:$info;">\[DETeCD-ADRD 일차진료 2025]</mark>
   * <mark style="background-color:red;">65세 미만 발병 또는 급속 진행성 인지 저하</mark>
   * <mark style="background-color:red;">실어증·실행증·실인증, 피질성 시각 이상 등 비전형적 인지장애</mark>
   * <mark style="background-color:red;">비대칭 강직, 근간대경련, 안구운동 이상, 운동실조, 보행장애 등 신경학적 이상</mark>
