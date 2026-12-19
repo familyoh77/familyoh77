@@ -283,6 +283,7 @@ _서로 다른 범주에 속하면 높은 혈압 범주를 적용; 고혈압 범
 * ≥20세 모든 성인에 대하여 2년마다 진료실혈압 측정 <mark style="color:$info;">\[대한고혈압학회]</mark>
   * 고혈압 또는 고혈압전단계 진단 시 가정혈압 또는 활동혈압 측정
 * 다음의 경우에는 매년 진료실혈압 측정 : 고혈압전단계, ≥40세, 고혈압 가족력, 비만
+* <mark style="background-color:yellow;">소아청소년 : ≥3세부터 적어도 매년 혈압을 측정하고 연령·성별·키에 맞는 소아청소년 기준으로 판정</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
 
 #### <mark style="color:$primary;">준비 단계</mark>
 
@@ -350,6 +351,7 @@ _서로 다른 범주에 속하면 높은 혈압 범주를 적용; 고혈압 범
 2. 이차성 고혈압 의심 병력
 3. 무증상 장기 손상\* 의심 병력
 4. 심혈관 질환 위험 인자 유무
+   * <mark style="background-color:yellow;">성별 특이 위험인자 : 여성 - 임신 합병증(임신성 고혈압·전자간증·임신성 당뇨병·조산), 다낭성난소증후군, 조기 폐경·폐경 이행기; 남성 - 혈관성 발기부전</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
 5. 동반 질환 병력
 6. 식이, 흡연, 음주, 신체 활동, 운동 및 수면 등의 생활 습관, 성격과 심리 상태
 7. 과거 고혈압의 유병 기간, 치료 여부, 결과 및 부작용
@@ -389,7 +391,7 @@ _서로 다른 범주에 속하면 높은 혈압 범주를 적용; 고혈압 범
 * TSH
 * 흉부 X선
 * 미세알부민뇨 : 단회뇨 중 Alb/Cr ratio (✽eGFR ＜60 시 3\~6개월 간격으로 추적 관찰)
-* [ASCVD 10년 위험도](https://www.mdcalc.com/calc/3398/ascvd-atherosclerotic-cardiovascular-disease-2013-risk-calculator-aha-acc) (또는 [PREVENT 위험도](https://www.mdcalc.com/calc/10491/predicting-risk-cardiovascular-disease-events-prevent)) 계산
+* [PREVENT 위험도](https://www.mdcalc.com/calc/10491/predicting-risk-cardiovascular-disease-events-prevent) 계산 <mark style="background-color:yellow;">- 2026 ACC/AHA 1차 예방 지침은 PCE 기반 ASCVD 10년 위험도를 PREVENT로 대체함. 고혈압 치료 결정에는 PREVENT-CVD 10년 위험을 사용하며, 국내 인구에서의 보정·검증은 충분하지 않으므로 국내 위험도 분류와 함께 참고</mark>
 
 　<mark style="color:purple;">※ 진단 시 기본 검사를 시행하고 안정 후 위험도·약제에 따라 주기적으로 재평가함; K·Cr은 적어도 연 1~2회 고려. 흉부 X선·TSH·심전도 등 모든 항목을 증상과 무관하게 매년 일률적으로 반복하지 않음</mark>
 
@@ -610,6 +612,7 @@ DM·CKD·HMOD?"}
 ### <mark style="color:orange;">식사 요법</mark>
 
 * 칼로리/동물성 지방 섭취↓, 야채/과일/생선류/견과류/저지방유제품 섭취↑; DASH diet 권고
+  * <mark style="background-color:yellow;">가공을 최소화한 채소·과일·콩류·통곡물·견과류·불포화지방 위주로 먹고 초가공식품을 줄임</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
 
 #### <mark style="color:$primary;">DASH(Dietary Approaches to Stop Hypertension) diet</mark>
 
@@ -618,6 +621,7 @@ DM·CKD·HMOD?"}
 * 권장 : 과일 및 채소(8\~10 serv./d), 저지방 유제품(2\~3 serv./d), 생선(2회/wk)
 * 제한 : 음주(금주 권고; 어려우면 남 ≤2 SD/d, 여 ≤1 SD/d 및 음주량 50% 이상 감소 <mark style="color:$info;">\[2025 ACC/AHA]</mark>), 소금(＜5 g/d, 나트륨으로 ＜2 g; 2022년 기준 6 g/d에서 하향 조정), 단순 당(예: 설탕), 포화지방, 붉은 고기
   * 카페인 : 일시적으로 혈압을 상승시킬 수 있음; 하루 2잔의 커피는 일반적으로 고혈압의 위험 인자는 아님; 카페인 ＜300 ㎎/d, 중증 비조절 고혈압에서는 커피 1잔/d 이하 <mark style="color:$info;">\[2025 ACC/AHA]</mark>
+  * <mark style="background-color:yellow;">음주 : 심혈관 이득을 목적으로 음주를 시작하지 않음. 소량 음주도 혈압과 고혈압 발생 위험을 높일 수 있음</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
 
 #### <mark style="color:$primary;">저염 식이</mark>
 
@@ -1048,6 +1052,12 @@ _\*ARNI(심부전 동반 시 ACEI/ARB보다 우선), SGLT2i(CKD·심부전·알�
 
 * ≥60세에서의 CVD 일차 예방을 위한 저용량 aspirin 투여 개시는 권고하지 않음
 * ASCVD 10년 위험도가 ≥10%인 40\~59세에서의 CVD 일차 예방을 위한 저용량 aspirin 투여 시작 결정은 개별적으로 결정되어야 함 (이득에 대한 증거가 적음; 출혈 위험이 높지 않고 매일 저용량 aspirin을 복용할 의사가 있는 사람들은 이득이 보다 많을 수 있음)
+
+**<mark style="background-color:yellow;">ACC/AHA</mark>** <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
+
+* <mark style="background-color:yellow;">출혈 위험이 낮고 이득이 출혈 위험보다 클 것으로 판단되는 선택된 ＞40세 성인(예: CAC ＞100)에서 저용량 aspirin을 고려할 수 있음</mark>
+* <mark style="background-color:yellow;">＞70세에서 1차 예방 목적의 일상적 사용은 해로움</mark>
+* <mark style="background-color:yellow;">출혈 위험이 높거나 CAC가 0이면 복용 중인 aspirin의 중단을 고려</mark>
 
 ### <mark style="color:orange;">항콜레스테롤제</mark>
 
@@ -1539,6 +1549,8 @@ R03.0 고혈압의 진단 없이 혈압수치 상승
   * https://doi.org/10.5646/ch.2026.32.e31
 * AHA/ACC et al. 2025 Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults. - PREVENT, 약물 치료 및 급성 ICH 혈압 관리
   * https://doi.org/10.1161/CIR.0000000000001356
+* <mark style="background-color:yellow;">ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA. 2026 Guideline on the Primary Prevention of Cardiovascular Disease. Circulation. Published online December 10, 2026. - PREVENT, 성별 특이 위험인자, 음주·식사, aspirin 1차 예방, 소아청소년 혈압 선별</mark>
+  * https://doi.org/10.1161/CIR.0000000000001498
 * McEvoy JW, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45:3912–4018.
   * https://doi.org/10.1093/eurheartj/ehae178
 * Mancia G, et al. 2023 ESH Guidelines for the management of arterial hypertension. J Hypertens. 2023;41:1874–2071.

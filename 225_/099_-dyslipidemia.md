@@ -50,7 +50,8 @@ _<mark style="color:$info;">Ref. 한국지질·동맥경화학회. 이상지질�
 {% hint style="info" %}
 **2026 ACC/AHA/Multisociety 이상지질혈증 가이드라인 - PREVENT-ASCVD 위험도 구간**\
 2018년 가이드라인의 Pooled Cohort Equations(PCE)를 대체하여 [**PREVENT-ASCVD 방정식**](https://professional.heart.org/en/guidelines-and-statements/prevent-calculator)을 1차 예방 위험도 산출에 사용하도록 권고함(30\~79세 적용). PCE와 산출값·위험 구간이 다르며, 국내 환자에서 절대위험의 보정·검증이 충분하지 않으므로 미국의 치료 절단값을 국내 기준과 동일시하지 않음\
-• **＜3%- 저위험(Low); 3\~＜5% - 경계(Borderline); 5\~＜10% - 중등도(Intermediate); ≥10% - 고위험(High)**
+• **＜3%- 저위험(Low); 3\~＜5% - 경계(Borderline); 5\~＜10% - 중등도(Intermediate); ≥10% - 고위험(High)**\
+• <mark style="background-color:yellow;">30년 PREVENT-ASCVD는 10년 위험 ＜3%인 30\~59세의 장기 위험 평가에 사용. 2026 ACC/AHA 1차 예방 지침은 PREVENT의 용도를 지질 치료 - PREVENT-ASCVD, 고혈압·CKM - PREVENT-CVD, 무증상 심부전 선별 - PREVENT-HF로 정리함</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
 {% endhint %}
 
 ## <mark style="color:green;">원인</mark>
@@ -164,6 +165,7 @@ _\*정량적으로 개수를 세는 위험 인자가 아니라, 경계/중등위
 **Lp(a)**
 
 • <mark style="color:$info;">\[2026 ACC/AHA]</mark> 성인에서 평생 1회 보편적 선별 검사를 권고(유전적 영향이 큰 지표로 통상 반복 측정하지 않으나, 급성 질환·임신·신장질환 등으로 해석이 불확실하거나 치료 반응 평가가 필요한 경우 재검을 개별화)\
+• <mark style="background-color:yellow;">Lp(a)는 폐경 후 상승할 수 있으므로 폐경 이행기·폐경 후에 재평가</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>\
 • Risk enhancer 역치 : ≥50 ㎎/㎗ 또는 ≥125 nmol/L - 경계/중등위험군을 상위 위험군으로 재분류할지 판단하는 데 활용\
 • 매우 높은 수치(＞180 ㎎/㎗ 또는 ＞430 nmol/L)는 평생 ASCVD 위험이 매우 높음을 시사하지만, 그 자체만으로 임상 ASCVD와 같은 초고위험군으로 자동 분류하지는 않음\
 • LDL이 목표에 도달한 상태에서도 Lp(a) 상승은 독립적인 잔여 위험 인자로 작용함\
@@ -217,7 +219,7 @@ _<mark style="color:$info;">Ref. 한국지질·동맥경화학회 FH 합의문(2
 
 ### <mark style="color:orange;">선별 검사 대상 및 주기</mark>
 
-<table><thead><tr><th width="188">가이드라인</th><th width="321">대상</th><th>검사 주기</th></tr></thead><tbody><tr><td><strong>한국지질·동맥경화학회</strong> (2026)</td><td>20세 이상 모든 성인; 조기 ASCVD·중증 이상지질혈증 가족력 등이 있으면 더 젊은 연령에서도 검사</td><td>적어도 4~6년마다; 위험도·치료 여부에 따라 더 자주</td></tr><tr><td><strong>ESC/EAS</strong> (2025)</td><td>≥40세 남성, ≥50세 여성 (SCORE2/SCORE2-OP 적용)</td><td>위험 인자 평가 시 포함</td></tr><tr><td><strong>ACC/AHA</strong> (2026)</td><td>소아 9~11세 1회 선별; 19세부터 성인 선별 시작</td><td>19세 이후 적어도 5년마다; 위험인자가 있으면 더 자주</td></tr></tbody></table>
+<table><thead><tr><th width="188">가이드라인</th><th width="321">대상</th><th>검사 주기</th></tr></thead><tbody><tr><td><strong>한국지질·동맥경화학회</strong> (2026)</td><td>20세 이상 모든 성인; 조기 ASCVD·중증 이상지질혈증 가족력 등이 있으면 더 젊은 연령에서도 검사</td><td>적어도 4~6년마다; 위험도·치료 여부에 따라 더 자주</td></tr><tr><td><strong>ESC/EAS</strong> (2025)</td><td>≥40세 남성, ≥50세 여성 (SCORE2/SCORE2-OP 적용)</td><td>위험 인자 평가 시 포함</td></tr><tr><td><strong>ACC/AHA</strong> (2026)</td><td>소아 9~11세 1회 선별<mark style="background-color:yellow;">(조기 ASCVD 가족력·중증 고콜레스테롤혈증·FH가 있으면 2세부터)</mark> <mark style="color:$info;background-color:yellow;">[2026 ACC/AHA 1차 예방]</mark>; 19세부터 성인 선별 시작</td><td>19세 이후 적어도 5년마다; 위험인자가 있으면 더 자주</td></tr></tbody></table>
 
 _✽ACC/AHA의 PREVENT-ASCVD 위험도 구간(저/경계/중등도/고위험)은 위 "심혈관 위험도 분류" 섹션 참조_
 
@@ -290,6 +292,7 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">한국지�
 #### <mark style="color:$primary;">1차 예방 (30\~79세, ASCVD 병력 없음)</mark>
 
 * 위험 평가에 [PREVENT-ASCVD 방정식](https://professional.heart.org/en/guidelines-and-statements/prevent-calculator) 사용(30\~79세 적용); 결과가 애매한 경우(경계 위험) risk enhancer(조기 심혈관질환 가족력, 만성 염증질환, Lp(a) ≥125 nmol/L 또는 ≥50 ㎎/㎗, hs-CRP 연속 2회 ≥2 ㎎/L, ApoB ≥120 ㎎/㎗, **South Asian 혈통**, **임신 관련 위험 인자**(임신성 고혈압·전자간증·임신성 당뇨·조산) 등) 또는 CAC score(30\~45세 [CAC](https://www.cac-tools.com/), 45세 이상 [MESA](https://mesa-nhlbi.org/researchers/tools/mesa-score-risk-calculator-nr))로 재평가
+* <mark style="background-color:yellow;">성별 특이 위험 강화 인자 : 여성 - 임신 합병증, 다낭성난소증후군, 조기 폐경, 폐경 이행기(폐경 시 위험도를 재평가하며 1차 예방만을 목적으로 폐경 호르몬 요법을 쓰지 않음); 남성 - 혈관성 발기부전. 위험 강화 인자가 없다는 이유로 위험도를 낮추어 평가하지 않음</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
 * LDL-C 70\~189 ㎎/㎗ 성인에서 위험도별 권고
   * 저위험(＜3%) : 생활 습관 중재 우선; 단 **30\~59세에서 LDL-C 160\~189 ㎎/㎗ 또는 30년 위험 ≥10%**인 경우 중강도 statin 고려(COR 2a) - 10년 위험은 낮아도 장기 누적 위험이 높은 30\~59세 젊은 환자에서 특히 중요
   * 경계위험(3\~＜5%) : 중강도 statin 고려, ≥30% LDL 감소 & ＜100 ㎎/㎗ 목표
@@ -297,6 +300,8 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">한국지�
   * 고위험(≥10%) : 고강도 statin 권고, ＜70 ㎎/㎗ 목표
 * LDL-C ≥190 ㎎/㎗(중증 고콜레스테롤혈증) : 2차 원인·FH를 평가하고 위험계산기 결과와 관계없이 최대 내약 statin을 우선 사용. 필요하면 ezetimibe·PCSK9 단클론항체·bempedoic acid 추가; 목표는 FH·추가 위험·임상 ASCVD 여부에 따라 정하며 임상 ASCVD 동반 시 ＜55 ㎎/㎗
 * 관상동맥석회화점수(CAC score) : 10년 위험 ≥3%이면서 statin 시작 여부나 치료 강도가 불확실한 경우 위험 재분류에 활용. CAC=0이면 당뇨병, 현재 흡연, 강한 조기 ASCVD 가족력 등 고위험 조건이 없는 일부 환자에서 약물치료 연기를 고려하고 3\~7년 후 위험도를 재평가할 수 있으며, CAC ≥100 AU 또는 ≥75th percentile이면 statin 시작·강화 근거가 됨
+  * <mark style="background-color:yellow;">2026 ACC/AHA 1차 예방 지침 : 위험도가 불확실한 40\~75세 경계·중등도 위험(3\~＜10%)에서 고려하며, 위험인자가 여럿인 30\~39세와 ＞75세에서도 고려할 수 있음. CAC 0이어도 LDL-C ≥190 ㎎/㎗의 치료 적응증은 바뀌지 않으며, 흉부 CT에서 우연히 발견된 관상동맥 석회화는 예방 치료의 근거가 됨</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
+  * <mark style="background-color:yellow;">PREVENT 추정치가 낮아도 관상동맥 석회화, 심한 죽상경화성 지질 이상 또는 고혈압이 있으면 치료를 미루지 않음</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
 * 40\~75세 당뇨병 성인 : 중강도 statin으로 LDL-C ＜100 ㎎/㎗ 목표(대부분 중등도\~고위험으로 간주); 다중 위험인자 동반 시 고강도 statin & ＜70 ㎎/㎗ 고려
 * 40\~75세의 비투석 CKD 3\~4기 또는 HIV 감염도 위험계산기 결과와 별도로 statin 기반 치료 적응증을 평가함
 * 20\~39세 당뇨병 : 일률적 치료보다는 당뇨병 특이 risk enhancer(2형 유병기간 ≥10년, 1형 ≥20년 등) 평가 후 결정
@@ -395,7 +400,8 @@ _<mark style="color:$info;">효과 크기는 중재 강도·기저 수치에 따
 * 지중해식·DASH 등 건강한 식사 패턴을 권고함. 일반 성인에게 식이 콜레스테롤을 일률적으로 엄격히 제한하기보다는 전체 식사의 질을 평가하되, **고콜레스테롤혈증·LDL 조절 불충분 시 콜레스테롤 섭취를 줄이는 것을 고려**함(국내 2026)
   * 계란을 포함한 식이 콜레스테롤과 심혈관 위험의 연관성은 일반 인구에서는 명확히 확인되지 않았음; 관련 근거는 제한적이고 연구마다 결과가 엇갈림
 * 권장 : 과일 및 채소 섭취(8\~10 servings/d), 저지방 유제품(2\~3 servings/d), 생선(2회/wk)
-* 제한 : 음주는 시작을 권하지 않으며 가급적 금주 또는 최소화(TG ≥500에서는 금주), 소금(＜5 g/d), 첨가당·설탕 가미 음료, 포화지방·트랜스지방, 가공육·과도한 붉은 고기
+* 제한 : 음주는 시작을 권하지 않으며 가급적 금주 또는 최소화(TG ≥500에서는 금주), 소금(＜5 g/d), 첨가당·설탕 가미 음료, 포화지방·트랜스지방, 가공육·과도한 붉은 고기<mark style="background-color:yellow;">, 초가공식품</mark>
+  * <mark style="background-color:yellow;">심혈관 이득을 목적으로 음주를 시작하지 않음. 소량 음주도 혈압을 높일 수 있음</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
   * 지나친 지방 섭취 제한은 탄수화물 섭취를 증가시켜 TG 상승을 유발할 수 있음
   * 국내 2026 이상지질혈증 지침 : 총지방은 총에너지의 **30% 이내**, 포화지방산은 **7% 이내**로 제한하고 불포화지방으로 대체. TG ≥1,000의 매우 저지방식은 별도 적용
   * 총탄수화물은 총에너지의 50\~65%, 총당류는 20% 이내·첨가당은 10% 이내를 고려하며 정제 탄수화물을 줄임
@@ -867,6 +873,7 @@ _<mark style="color:$info;">Ref. 건강보험심사평가원. 고지혈증치료
 
 * 한국지질·동맥경화학회. **이상지질혈증 진료지침 2026**. 국내 위험군·치료목표·위험강화인자·약제 및 모니터링 기준. [학회 원문](https://lipid.or.kr/reference/guideline.php?boardid=guideline\&idx=1456\&mode=view)
 * ACC/AHA et al. **2026 Guideline on the Management of Dyslipidemia**. PREVENT-ASCVD, Lp(a), CAC 및 위험도별 치료. [AHA 지침 자료](https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia)
+* <mark style="background-color:yellow;">ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA. **2026 Guideline on the Primary Prevention of Cardiovascular Disease**. Circulation. Published online December 10, 2026. PREVENT 용도, 성별 특이 위험 강화 인자, CAC, 소아 지질 선별.</mark> [doi:10.1161/CIR.0000000000001498](https://doi.org/10.1161/CIR.0000000000001498)
 * ESC/EAS. **2025 Focused Update of the 2019 ESC/EAS Guidelines for the management of dyslipidaemias**. [ESC 원문 안내](https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/dyslipidaemias/) · [EAS 위험분류 해설](https://eas-society.org/publications/guidelines/score2-score2-op/)
 * 한국지질·동맥경화학회 FH 태스크포스. **2022 Consensus statement on the management of familial hypercholesterolemia in Korea**. DLCN·가족 선별·치료목표. [원문](https://www.kjim.org/journal/view.php?number=170712)
 * ADA. **Standards of Care in Diabetes—2026**, Cardiovascular Disease and Risk Management. [doi:10.2337/dc26-S010](https://doi.org/10.2337/dc26-S010)

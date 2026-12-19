@@ -21,6 +21,7 @@
 
 * CKM 단계 판정의 **PREVENT-CVD(총 CVD)**와 미국 지질 지침의 **PREVENT-ASCVD(죽상경화성 CVD)**는 예측 결과가 다름. Stage 3의 ≥20%를 미국 이상지질혈증 지침의 ≥10% 고위험 기준과 혼용하지 않음
 * PREVENT의 적용 연령·기존 CVD 유무·예측 결과를 확인함. 미국 지침의 위험도 절단값을 국내 지질 치료의 위험군·LDL-C 목표에 그대로 대입하지 않으며, 국내 지침과 임상 상황을 함께 적용함
+* <mark style="background-color:yellow;">2026 ACC/AHA 1차 예방 지침도 고혈압·이상지질혈증·당뇨병·비만·CKD를 따로 보지 않고 CKM 위험으로 함께 평가하도록 하며, CKM 단계에 따라 선별 검사 주기를 정함</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
 
 _<mark style="color:$info;">Ref. AHA/ACC/ADA/ASN CKM Syndrome Guideline 2026</mark>_
 
@@ -54,9 +55,9 @@ _<mark style="color:$info;">Ref. AHA/ACC/ADA/ASN CKM Syndrome Guideline 2026</ma
 * OSA (폐쇄수면무호흡증) : 중심비만·인슐린저항성 및 대사증후군과 양방향으로 강하게 연관
 * 고요산혈증/통풍 : 요산이 대사증후군 개별 구성 요소와 연동됨
 * CKD : 대사증후군이 있으면 위험도가 유의하게 상승함. 단, eGFR·알부민뇨 포함 여부 등 CKD 정의에 따라 연관성 크기의 편차가 큼
-* PCOS (다낭성난소증후군) : 가임기 여성에서 대사증후군 위험과 연관
+* PCOS (다낭성난소증후군) : 가임기 여성에서 대사증후군 위험과 연관<mark style="background-color:yellow;">; 2026 ACC/AHA는 여성의 심혈관 위험 강화 인자로 봄</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
 * acanthosis nigricans : 인슐린저항성을 시사하는 임상 표지
-* 발기 장애 : 혈관내피기능이상 경로로 대사증후군과 연관될 수 있음
+* 발기 장애 : 혈관내피기능이상 경로로 대사증후군과 연관될 수 있음<mark style="background-color:yellow;">; 2026 ACC/AHA는 혈관성 발기부전을 남성의 심혈관 위험 강화 인자로 봄</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
 * 담석증 : 비만·이상지질혈증 경로로 연관
 * 우울·인지 장애 : 연관성이 있으나 인과관계는 명확하지 않음
 * 무증상 갑상선저하증·Vit D 결핍 : 관찰 연구상 연관성이 보고되나 인과관계와 치료 효과의 근거는 제한적임
@@ -228,6 +229,7 @@ flowchart TD
 * 생활습관 교정과 과체중·비만의 체중 감량은 모든 단계의 기반임(☞ [당뇨병](100_-diabetes-mellitus.md#drug-treatment))
 * 확진 당뇨병은 진단·혈당 정도에 맞는 약물치료를 병행. ASCVD·CKD·심부전 동반 여부에 따라 SGLT2 억제제 또는 GLP-1 기반 치료 등의 장기 보호 적응증을 평가하며, 아래 당뇨병전단계 예방요법과 구분함
   * <mark style="background-color:yellow;">제2형 당뇨병이 있으면서 ASCVD가 있거나 위험이 높으면 CKD가 발생하기 전이라도 1차 예방을 위해 SGLT2 억제제를 고려. 당뇨병이 없는 대사증후군에는 적용하지 않음</mark>  <mark style="color:$info;background-color:yellow;">\[ADA 2027]</mark>
+  * <mark style="background-color:yellow;">당뇨병이면서 PREVENT-CVD 10년 위험이 ≥7.5%이면 SGLT2 억제제 또는 GLP-1 기반 치료를 권고. 허가·급여 기준과 구분</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
 * <mark style="background-color:yellow;">ADA 2027</mark>은 진행 위험이 높은 당뇨병전단계에서 metformin을 고려하며, 특히 25~59세이면서 BMI ≥35 ㎏/㎡, 높은 공복혈당(예: ≥110 ㎎/㎗)·HbA1c(예: ≥6.0%)가 있는 경우와 과거 임신성 당뇨병 병력에서 우선 고려하도록 권고. 각 수치를 단독 처방 기준으로 해석하지 않음 <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
   * metformin <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11ABBBBB1043" title="다이아벡스정 500㎎">다이아벡스</a>]</mark>을 당뇨병전단계의 당뇨병 예방 목적으로 사용하는 것은 국내 허가 외 사용
   * 국내 다이아벡스은 eGFR ＜45 ㎖/min/1.73㎡ 또는 CrCl ＜45 ㎖/min에서 투여하지 않음. eGFR 45~＜60 ㎖/min/1.73㎡에서는 유산산증 위험을 평가하고 최대 1,000 ㎎/d(2회 분할), 신기능 3~6개월마다 평가; 국제 metformin 일반 기준과 해당 품목 허가 기준을 구분
@@ -242,6 +244,7 @@ flowchart TD
 ### <mark style="color:orange;">기타</mark>
 
 * 저용량 aspirin : 대사증후군만을 이유로 일차예방에 일률적으로 사용하지 않음. 연령·심혈관 위험·출혈 위험을 함께 평가하여 제한적으로 고려
+  * <mark style="background-color:yellow;">ACC/AHA는 출혈 위험이 낮고 이득이 클 것으로 보이는 선택된 ＞40세(예: CAC ＞100)에서 고려하며, ＞70세의 일상적 1차 예방 사용은 해롭다고 봄</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
   * 관상동맥질환, 허혈성뇌졸중 등 확진된 죽상경화성 심혈관질환의 이차예방에서는 질환별 항혈전 지침을 적용(☞ [항혈전제](../231_/214_-anti-thrombotics-anti-coagulants.md))
 
 ## <mark style="color:green;">시술 및 기타 처치</mark>
@@ -344,6 +347,8 @@ E88.8 기타 명시된 대사장애 – Other specified metabolic disorders
   [국가건강정보포털](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6781)
 * AHA/ACC/ADA/ASN. **2026 Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome**. CKM 단계·PREVENT-CVD·통합 치료.
   [AHA 지침 자료](https://professional.heart.org/en/science-news/2026-guideline-for-the-prevention-detection-evaluation-and-management-of-ckm-syndrome)
+* <mark style="background-color:yellow;">ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA. **2026 Guideline on the Primary Prevention of Cardiovascular Disease**. Circulation. Published online December 10, 2026. CKM 통합 평가, 성별 특이 위험 강화 인자, aspirin 1차 예방.</mark>
+  [doi:10.1161/CIR.0000000000001498](https://doi.org/10.1161/CIR.0000000000001498)
 * 한국지질·동맥경화학회. **이상지질혈증 진료지침 2026**. 지질 치료목표·TG 치료·모니터링.
   [학회 원문](https://lipid.or.kr/reference/guideline.php?boardid=guideline&idx=1456&mode=view)
 * 대한고혈압학회. **2026년 제6판 고혈압 진료지침(수정본)**. 위험도별 혈압 목표 및 치료.

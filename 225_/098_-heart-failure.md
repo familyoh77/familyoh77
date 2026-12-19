@@ -244,6 +244,7 @@ flowchart TD
    * <mark style="background-color:yellow;">무증상 당뇨병 성인 : PREVENT-HF 10년 위험이 ≥5%이면 BNP, NT-proBNP 또는 고감도 troponin 중 하나의 측정을 고려</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
    * <mark style="background-color:yellow;">BNP ≥35 pg/㎖ 또는 NT-proBNP ≥125 pg/㎖이면 심초음파로 Stage B 여부를 평가</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
    * <mark style="background-color:yellow;">PREVENT-HF는 심부전 위험도로, PREVENT-ASCVD와 구분함. 모든 당뇨병 환자에게 일률적으로 검사하지 않음</mark>
+   * <mark style="background-color:yellow;">PREVENT 방정식은 30\~79세에서 10년 ASCVD·총 CVD와 함께 심부전 위험을 산출함. 2026 ACC/AHA 1차 예방 지침은 무증상 심부전 선별 판단에 PREVENT-HF를 쓰도록 한 CKM 지침의 권고를 함께 정리함. 국내 인구에서의 절대위험 보정·검증은 충분하지 않음</mark>  <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
 
 #### <mark style="color:$primary;">Stage B : Pre-HF</mark>
 
@@ -594,6 +595,7 @@ _검토 기준일: 2026-11-09. 임상 권고와 국내 허가·급여를 구분�
 - AHA/ACC/ESC/WHF. Expert Consensus Document: Second Universal Definition of Heart Failure (2026). Eur Heart J. 2026;47:4357-4374. doi:10.1093/eurheartj/ehag500.
 - ACC. Management of Heart Failure With Preserved Ejection Fraction: 2026 ACC Expert Consensus Decision Pathway. doi:10.1016/j.jacc.2026.06.018.
 - <mark style="background-color:yellow;">ADA. 10. Cardiovascular Disease and Risk Management: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Suppl 1). doi:10.2337/dc27-S010.</mark>
+- <mark style="background-color:yellow;">ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA. 2026 Guideline on the Primary Prevention of Cardiovascular Disease. Circulation. Published online December 10, 2026. doi:10.1161/CIR.0000000000001498.</mark>
 - AHA/ACC/HFSA. Guideline for the Management of Heart Failure. Circulation. 2022;145:e895-e1032.
 - 대한심부전학회. 2022 심부전 진료지침. https://khfs.or.kr/uploaded/board/kspatientdata/_c2fc1eacbe3440d3e11d18be6b6e8fd20.pdf
 - Solomon SD et al. Finerenone in Heart Failure with Mildly Reduced or Preserved Ejection Fraction. N Engl J Med. 2024;391:1475-1485. doi:10.1056/NEJMoa2407107.

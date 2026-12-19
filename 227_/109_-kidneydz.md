@@ -134,6 +134,7 @@ AKI에서는 체액 고갈과 울혈을 구분함. 심부전·폐부종 환자�
 #### <mark style="color:$primary;">초기 평가 원칙</mark>
 
 * CKD 위험군(당뇨병, 고혈압, 심혈관질환, AKI 병력, CKD 가족력, 전신질환, 신독성 약물 장기 사용 등)은 혈청 Cr 기반 eGFR과 uACR을 함께 평가
+  * <mark style="background-color:yellow;">eGFR은 PREVENT 심혈관 위험 방정식의 기본 입력값이고 uACR은 선택 입력값으로, 콩팥 지표는 심혈관 위험 평가에도 쓰임. 2026 ACC/AHA 1차 예방 지침은 고혈압·당뇨병·비만·CKD를 심혈관-콩팥-대사(CKM) 위험으로 함께 평가하도록 함</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
 * 우연히 발견된 낮은 eGFR·알부민뇨·혈뇨는 긴급도에 맞춰 재검. 안정된 새 eGFR ＜60은 보통 2주 이내 재검해 급성 저하를 배제하고, 이후 과거 자료·≥3개월의 지속 여부로 만성성 확인. AKI 의심이면 당일 평가 <mark style="color:$info;">\[NICE NG203]</mark>
 * CKD 확진 후 eGFR·uACR은 적어도 매년 평가하고 고위험군은 더 자주 검사. 추적 eGFR ＞20% 변화, 혈역학적 작용 약물 시작 후 GFR ＞30% 감소, uACR ≥2배 증가는 예상 변동을 넘어서는 변화로 원인을 평가 <mark style="color:$info;">\[KDIGO 2024]</mark>
 * 시험지봉 잠혈 양성은 요현미경검사로 RBC 존재 여부를 확인하여 혈뇨와 hemoglobinuria·myoglobinuria를 구분; 희석뇨·알칼리뇨에서는 RBC가 용혈되어 현미경상 적혈구가 적게 보일 수 있으므로 결과가 불일치하면 신선한 검체로 재검
@@ -358,6 +359,7 @@ AKI에서는 체액 고갈과 울혈을 구분함. 심부전·폐부종 환자�
 
 * KDIGO CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(Suppl 4S):S117–S314. [지침](https://kdigo.org/guidelines/ckd-evaluation-and-management/)
 * American Diabetes Association Professional Practice Committee. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1):S246–S260. [DOI](https://doi.org/10.2337/dc26-S011)
+* <mark style="background-color:yellow;">ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA. 2026 Guideline on the Primary Prevention of Cardiovascular Disease. Circulation. Published online December 10, 2026.</mark> [DOI](https://doi.org/10.1161/CIR.0000000000001498)
 * KDIGO Acute Kidney Injury Work Group. KDIGO Clinical Practice Guideline for Acute Kidney Injury. Kidney Int Suppl. 2012;2:1–138. [지침](https://kdigo.org/guidelines/acute-kidney-injury/)
 * Nicolle LE, et al. Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update by IDSA. Clin Infect Dis. 2019;68:e83–e110. [DOI](https://doi.org/10.1093/cid/ciy1121)
 * UK Kidney Association. Management of Hyperkalaemia in Adults. 2023. [지침](https://www.ukkidney.org/sites/renal.org/files/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20191223_0.pdf)
