@@ -166,7 +166,7 @@
 * 감염이 의심되면 병변 PCR(HSV 등), 진균검사 또는 배양을 임상 상황에 따라 선택
   * 생검과 배양의 적응증을 구분
 
-### <mark style="color:orange;">PFAPA 증후군</mark>
+### <mark style="color:orange;">PFAPA 증후군</mark><a href="#pfapa" id="pfapa"></a>
 
 * Periodic Fever, Aphthous stomatitis, Pharyngitis, Adenitis의 복합 증상이 발생하는 증후군
 * 증상 : 규칙적인 발열, 인후통, 구강 궤양, 경부 림프절 부종
