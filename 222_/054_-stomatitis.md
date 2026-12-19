@@ -472,13 +472,8 @@ flowchart TD
   * 바른 뒤 입안을 충분히 헹굼; 치아 법랑질 손상 가능; 다른 외용제와 병용하지 않음
 * amlexanox 5% 페이스트 : 미유통
 * diclofenac : 0.074% 액 1회 15 ㎖, 1일 2\~3회 원액 또는 희석하여 가글 후 뱉음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아프니벤큐액</mark>](https://www.health.kr/drug/2015081800005)<mark style="color:blue;">]</mark>
-<<<<<<< HEAD
   * RAS에 대한 0.074% diclofenac 가글액의 통증 완화 효과를 입증할 신뢰도 높은 임상 근거가 없음; 통증 완화 효과가 보고된 연구는 3% diclofenac + 2.5% hyaluronic acid 겔 제형으로, 가글액의 효과를 뒷받침하지 못함 <mark style="color:$info;">\[Oral Surg Oral Med Oral Pathol Oral Radiol Endod 1997]</mark>
   * 금기 : aspirin 또는 다른 NSAID에 의한 천식·두드러기·비염 병력; methotrexate 병용금기(DUR)
-=======
-  * RAS를 대상으로 한 0.074% 가글액의 통증 완화 효과는 입증되지 않음; <mark style="background-color:red;">효과가 보고된 대표 연구는 '3% diclofenac + 2.5% hyaluronic acid' 겔 제형임</mark>
-  * 금기 : aspirin 또는 다른 NSAID에 의한 천식·두드러기·비염 병력
->>>>>>> 2703e268cce1a421e0a450e066196daa1702180a
 
 ### <mark style="color:orange;">헤르페스 잇몸구내염</mark>
 
@@ -521,11 +516,7 @@ flowchart TD
   * colchicine : 반복성 점막피부 병변의 일차 전신 치료로 고려; 특히 생식기 궤양·결절홍반에 효과가 있으며 용량·모니터링은 신·간기능과 병용약에 따라 개별화 <mark style="color:blue;">\[콜킨]</mark>
   * colchicine에 불응하거나 내약성이 없으면 apremilast 또는 TNF-α 억제제 등을 전문의가 고려
   * apremilast : 베체트병 구강 궤양 감소에 근거가 있음 <mark style="color:$info;">\[NEJM 2019]</mark> <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오테리아</mark>](https://www.health.kr/drug/2024110500006)<mark style="color:blue;">]</mark>
-<<<<<<< HEAD
     * 베체트병 구강 궤양은 허가 외 사용; 건선·건선성 관절염의 [급여기준(고시 제2026-117호, 2026.6.1. 시행)](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260601\&mtgMtrRegSno=0002\&sno=1)을 베체트병에 적용하지 않음
-=======
-    * 베체트병 구강 궤양은 허가 외 사용; 건선·건선성 관절염의 급여와 베체트병에서의 급여 적용을 구분
->>>>>>> 2703e268cce1a421e0a450e066196daa1702180a
   * azathioprine, thalidomide, IFN-α 등 추가 치료는 장기 침범과 중증도에 따라 전문의가 선택
   * 점막피부 병변 조절을 위한 전신 스테로이드의 만성 사용은 피함
 
@@ -579,11 +570,7 @@ flowchart TD
 >
 > 약제 정보: [<mark style="color:blue;">아프타치 0.025 ㎎</mark>](https://www.health.kr/drug/A11AKP07L0147) · [<mark style="color:blue;">삼아탄툼액 0.15%</mark>](https://www.health.kr/drug/A11A0610A0166)
 >
-<<<<<<< HEAD
 > _✽다발성·심한 통증일 때 부착형 triamcinolone + 국소 소염·진통 가글을 고려. 1주 후 치유 여부 재평가. 삼아탄툼액은 12세 이하 소아에는 적합하지 않음. 자극감이 있으면 소량의 물로 희석하고 의사의 감독 없이 7일 이상 연속 사용하지 않음_
-=======
-> _✽다발성·심한 통증일 때 부착형 triamcinolone + 국소 소염·진통 가글을 고려. 삼아탄툼액은 12세 이하 소아에는 적합하지 않음. 자극감이 있으면 소량의 물로 희석하고 의사의 감독 없이 7일 이상 연속 사용하지 않음._
->>>>>>> 2703e268cce1a421e0a450e066196daa1702180a
 
 > **처방례 3. 아프타 궤양 - 국소제 실패/심한 중증**
 >
