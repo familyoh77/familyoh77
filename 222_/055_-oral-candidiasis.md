@@ -38,7 +38,7 @@
 
 * 구강의 여러 부위에 각기 다른 형태로 발생 가능
 
-<table><thead><tr><th width="143">형태</th><th width="435">특징</th><th>주요 발생 부위</th></tr></thead><tbody><tr><td><strong>Thrush</strong><br>(위막형)</td><td>흰색 curdlike plaque; 거즈로 닦으면 제거되고 발적·점상출혈 노출</td><td>혀, 볼 점막, 구개</td></tr><tr><td><strong>Erythematous</strong><br>(홍반형)</td><td>얇고 beefy한 발적 병소; 백색 위막 없이 발적만 나타나 놓치기 쉬움; 자각 증상 뚜렷한 편<br>정중능형설염(Median Rhomboid Glossitis)은 <em>Candida</em>와 연관될 수 있으나 항상 감염을 의미하지는 않음; 혀 중앙 후방부의 마름모꼴 발적과 유두 소실이 지속되면 다른 병변 감별</td><td>혀 등쪽, 틀니 접촉 점막</td></tr><tr><td><p><strong>Angular cheilitis</strong></p><p>(구각 입술염)</p></td><td>구각의 균열·발적·삼출; <em>Candida</em>와 <em>S. aureus</em> 혼합 감염이 흔하나 침에 의한 maceration, 틀니·수직고경 문제, 접촉피부염, 영양 결핍 등 비감염성 원인도 평가</td><td>구각</td></tr><tr><td><strong>Hyperplastic form</strong> (증식형)</td><td>흰색 두꺼운 반점; 거즈로 제거 불가; leukoplakia와 외관상 구분하기 어려움. 이형성 병변 또는 기존 백반증에 <em>Candida</em>가 동반될 수 있고 악성 전환과의 연관성이 보고되어, 닦이지 않는 지속성 병변은 <em>Candida</em>가 검출되더라도 조직 생검 고려</td><td>볼 점막, 혀</td></tr></tbody></table>
+<table><thead><tr><th width="143">형태</th><th width="435">특징</th><th>주요 발생 부위</th></tr></thead><tbody><tr><td><strong>Thrush</strong><br>(위막형)</td><td>흰색 curdlike plaque; 거즈로 닦으면 제거되고 발적·점상출혈 노출</td><td>혀, 볼 점막, 구개</td></tr><tr><td><strong>Erythematous</strong><br>(홍반형)</td><td>얇고 beefy한 발적 병소; 백색 위막 없이 발적만 나타나 놓치기 쉬움; 자각 증상 뚜렷한 편<br>정중능형설염(Median Rhomboid Glossitis)은 <em>Candida</em>와 연관될 수 있으나 항상 감염을 의미하지는 않음; 혀 중앙 후방부의 마름모꼴 발적과 유두 소실이 지속되면 다른 병변 감별</td><td>혀 등쪽, 틀니 접촉 점막</td></tr><tr><td><p><strong>Angular cheilitis</strong></p><p>(구각 입술염)</p></td><td>구각의 균열·발적·삼출; <em>Candida</em>와 <em>S. aureus</em> 혼합 감염이 흔하나 침에 의한 maceration, 잘 맞지 않는 틀니, 접촉피부염, 영양 결핍 등 비감염성 원인도 평가</td><td>구각</td></tr><tr><td><strong>Hyperplastic form</strong><br>(증식형)</td><td>흰색 두꺼운 반점; 거즈로 제거 불가; leukoplakia와 외관상 구분하기 어려움. 이형성 병변 또는 기존 백반증에 <em>Candida</em>가 동반될 수 있고 악성 전환과의 연관성이 보고되어, 닦이지 않는 지속성 병변은 <em>Candida</em>가 검출되더라도 조직 생검 고려</td><td>볼 점막, 혀</td></tr></tbody></table>
 
 ##### <mark style="color:cyan;">유발 인자와 임상형 관계</mark>
 
@@ -60,14 +60,16 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 중심정맥관·호중구감소증·면역저하(HIV 감염, 항암 치료 중, 장기이식 수혜자 등) 환자에서 고열·오한, 저혈압, 의식 변화 또는 호흡곤란 `칸디다혈증` `침습성 칸디다증` `패혈증`
+* 호중구감소증이 있거나 예상되는 환자(항암 치료 중 등)의 38℃ 이상 발열 `발열성 호중구감소증`
+* 중심정맥관 유치 또는 중증 면역저하(진행된 HIV 감염, 장기이식 후 면역억제 치료 등) 환자의 발열·오한, 저혈압, 의식 변화 또는 호흡곤란 `칸디다혈증` `침습성 칸디다증` `패혈증`
 * 연하통·삼킴곤란으로 수분 섭취도 불가능하거나 전신상태 불량 `중증 식도 칸디다증` `탈수`
+* 갑자기 발생한 심한 흉통 또는 새로 발생한 뚜렷한 흉부 압박감 `급성 관상동맥증후군` `대동맥 박리`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
 * **(당일)** 연하통·삼킴곤란으로 음식 섭취가 어렵지만 수분 섭취는 가능하거나, 중증 면역저하자의 연하통·흉골후 통증 `식도 칸디다증` `CMV·HSV 식도염`
 * 연하통·삼킴곤란 또는 흉골후 통증, 경구 섭취·전신상태는 안정 `식도 칸디다증` `기타 식도염`
-* 뚜렷한 위험인자 없이 발생한 입안 칸디다증 또는 체중 감소·반복 감염 등 면역저하 단서 `HIV 감염` `혈액 악성 종양`&#x20;
+* 뚜렷한 위험인자 없이 발생한 입안 칸디다증 또는 체중 감소·반복 감염 등 면역저하 단서 `HIV 감염` `혈액 악성 종양`
 * 닦이지 않는 지속성 백색 병변, 경결·궤양·적백색 변화 `만성 증식성 칸디다증` `백반증` `구강암`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
@@ -93,9 +95,9 @@
 **진단 실수 주의**
 
 * **Leukoplakia를 candidiasis로 오진** : 거즈로 제거 여부를 확인하되, 닦이지 않는 병변은 조기 의뢰·생검 고려
-* **홍반형 놓침** : ICS 사용 환자에서 백색 위막 없이 혀 발적만 나타날 수 있음; 정중능형설염은 \_Candida\_와 연관될 수 있으나 항상 칸디다 감염은 아님
+* **홍반형 놓침** : ICS 사용 환자에서 백색 위막 없이 혀 발적만 나타날 수 있음; 정중능형설염은 _Candid&#x61;_&#xC640; 연관될 수 있으나 항상 칸디다 감염은 아님
 * **Angular cheilitis를 herpes labialis로 오진** : herpes는 수포·딱지, angular cheilitis는 구각 균열·삼출
-* **원인 불명·반복 칸디다증에서 기저 요인 미평가** : <mark style="background-color:red;">첫 발생이라도 뚜렷한 유발 요인이 없거나 면역저하 단서(체중 감소·반복 감염 등)가 있으면 치료와 병행하여 기저질환을 평가. HIV 검사 등 세부 사항은 아래 「반복적·난치성 입안 칸디다증 평가」 Step 3 참조</mark>
+* **원인 불명·반복 칸디다증에서 기저 요인 미평가** : 첫 발생이라도 뚜렷한 유발 요인이 없거나 면역저하 단서(체중 감소·반복 감염 등)가 있으면 치료와 병행하여 기저질환을 평가. HIV 검사 등 세부 사항은 아래 「반복적·난치성 입안 칸디다증 평가」 Step 3 참조
 * **chlorhexidine + nystatin 동시 사용** : 시험관 연구에서 상호작용 가능성이 보고되어 혼합하거나 동시에 적용하는 것은 피함. 임상적 영향과 최적 투여 간격은 확립되지 않음 <mark style="color:$info;">\[Arch Oral Biol 2018; Clin Oral Investig 2022]</mark>
 {% endhint %}
 
@@ -116,7 +118,7 @@
 **Step 3. 전신 평가**
 
 * 당뇨병 위험 또는 조절 불량이 의심되면 혈당·HbA1c 평가
-* HIV 검사 : 성인에서 뚜렷한 유발 요인이 없거나 국소 요인 교정·적절한 치료에도 반복·난치성이면, 노출력이 확인되지 않더라도 검사를 권유하고 설명·동의 후 시행 <mark style="color:$info;">\[BHIVA/BASHH/BIA 2020]</mark>
+* HIV 검사 : 성인에서 식도 칸디다증이 의심·확인되거나, 뚜렷한 유발 요인이 없거나, 국소 요인 교정·적절한 치료에도 반복·난치성이면 노출력이 확인되지 않더라도 검사를 권유하고 설명·동의 후 시행 <mark style="color:$info;">\[BHIVA/BASHH/BIA 2020]</mark>
 * 약물 검토 (항생제, 스테로이드)
 * CBC with differential, ANC(절대호중구수) : 항암치료, 반복 감염 또는 혈액질환 등 호중구감소증 의심 단서가 있을 때 선택적으로 확인
 * 드문 원인 : 소아기부터 피부·구강·손발톱 칸디다증이 지속·반복되면 만성 점막피부 칸디다증(CMC) 등 선천 면역결핍을 의심하여 전문의 의뢰
@@ -125,7 +127,7 @@
 
 * 임상 병변이 있는 부위에서 검체를 채취하여 배양·감수성 검사; 모든 선행 평가가 끝날 때까지 채취를 미루지 않음
 * 균종명만으로 경험적 고용량 fluconazole을 투여하지 않으며, 감수성 결과와 병용약물·간신기능을 바탕으로 치료 선택
-* fluconazole 불응 시 감염내과 협진하에 posaconazole 현탁액 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">녹사필현탁액</mark>](https://www.health.kr/drug/A11AKP08G0748)<mark style="color:blue;">]</mark>(전액본인부담) 또는 voriconazole <mark style="color:blue;">\[</mark>[<mark style="color:blue;">브이펜드</mark>](https://www.health.kr/drug/A11AOOOOO5528)<mark style="color:blue;">]</mark>(식도 칸디다증은 급여, 구강인두 칸디다증은 비급여) 등을 고려
+* fluconazole 불응 시 감염내과 협진하에 posaconazole 현탁액 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">녹사필현탁액</mark>](https://www.health.kr/drug/A11AKP08G0748)<mark style="color:blue;">]</mark>(전액본인부담) 또는 voriconazole <mark style="color:blue;">\[</mark>[<mark style="color:blue;">브이펜드</mark>](https://www.health.kr/drug/A11AOOOOO5528)<mark style="color:blue;">]</mark>(식도 칸디다증은 타 항진균제 실패 또는 투여 불가 시 급여; 구강인두 칸디다증은 허가 외로 급여 대상 아님) 등을 고려
 * 재발성 구강인두 칸디다증의 억제요법 : 장기 억제요법은 통상 필요하지 않음
   * 위험인자 교정과 적절한 치료에도 빈번하거나 중증인 재발이 지속되는 경우 감염내과 협진하에 fluconazole 100 ㎎ 주 3회 고려(허가 외); 내성·상호작용 위험을 함께 평가함
   * HIV 감염자는 ART를 통한 면역 재구성이 재발 예방의 핵심 <mark style="color:$info;">\[IDSA 2016; NIH OI 지침]</mark>
@@ -142,14 +144,14 @@ flowchart TD
     EM -- "예" --> ER["즉각 조치"]
     EM -- "아니요" --> B["거즈로 닦이는가?"]
     B -- "예" --> C["위막형 Thrush <br/>가능성↑"]
-    B -- "아니요" --> D["흰 반점 또는<br/>발적 병소?"]
-    D -- "두꺼운 흰 반점" --> E["Hyperplastic vs <br/>Leukoplakia<br/>조기 의뢰·<br/>생검 고려"]
+    B -- "아니요" --> D["병변 형태?"]
+    D -- "닦이지 않는 백색 병변" --> E["Hyperplastic vs <br/>Leukoplakia<br/>조기 의뢰·<br/>생검 고려"]
     D -- "발적만, 위막 없음" --> H["홍반형 의심<br/>ICS 사용·틀니<br/>·정중능형설염<br/>확인"]
     D -- "구각 균열·삼출" --> G["Angular<br/>cheilitis"]
     D -- "기타" --> Z["아프타·<br/>편평태선<br/>·기타 감별"]
     C --> I["연하통·삼킴곤란 또는<br/>흉골후 통증?"]
     H --> I
-    I -- "예" --> J["식도 칸디다증 의심·감별<br/>가능성 높으면 <br/>전신 항진균제 14~21일<br/>수분 섭취 불가·전신상태 <br/>불량은 즉각 조치<br/>7일 내 무호전 시 내시경"]
+    I -- "예" --> J["식도 칸디다증 의심·감별<br/>가능성 높으면 전신 항진균제<br/>14~21일(국제 지침)<br/>7일 내 무호전 시 내시경<br/>기저질환 평가 병행"]
     I -- "아니요" --> K["특징적인 임상 병변?"]
     K -- "아니요" --> N["다른 구강 병변 재평가<br/>배양 양성만으로 <br/>치료하지 않음"]
     K -- "예" --> K2["뚜렷한 유발 요인 없음<br/>또는 면역저하 단서?"]
@@ -160,16 +162,17 @@ flowchart TD
     O -- "예" --> Q["Fluconazole - 성인<br/>•국내 허가 50 ㎎/d ×7~14일<br/>•IDSA 2016: 100~200 ㎎/d<br/>•ECMM 2025: 100 ㎎/d"]
     P --> R["치료 반응은?<br/>3일 내 호전 경향·<br/>7일 내 증상과 병변 평가"]
     Q --> R
-    R -- "호전" --> S["예정된 치료기간 완료<br/>병변·증상 소실 확인<br/>재발 예방 교육"]
+    R -- "호전" --> S["예정된 치료기간 완료<br/>병변·증상 소실 확인<br/>재발 예방 교육<br/>재발 시 재평가"]
     R -- "미호전" --> T["진단·순응도·용량<br/>·국소 요인 재평가<br/>필요시 배양·감수성 검사"]
     T --> U["단기간 내 반복·난치성?"]
     U -- "예" --> V["기저질환 평가<br/>필요시 HbA1c·HIV 검사<br/>·약물·입안마름증<br/>틀니 관리 점검"]
-    U -- "아니요" --> Y["평가 결과에 따라 치료 조정<br/>국소 치료 실패 시 <br/>전신 치료 고려<br/>다른 진단·전문의 의뢰 검토"]
+    U -- "아니요" --> Y["평가 결과에 따라 치료 조정<br/>구강인두 칸디다증의<br/>국소 치료 실패 시 전신 치료 고려<br/>구각 병변은 세균성·<br/>비감염성 원인 재평가<br/>치료 조정에도 지속 시 전문의 의뢰"]
     V --> Y
-    Y --> R
-    G --> W["Clotrimazole 크림<br/>보호막·기계적<br/>원인 교정<br/>세균성 소견 시 <br/>항생제 고려"]
+    Y -- "치료 조정 후" --> R
+    Y -- "지속·난치성" --> X
+    G --> W["칸디다 감염 의심 시<br/>clotrimazole 크림<br/>보호막·기계적 원인 교정<br/>세균성 소견 시 항생제 고려"]
     W --> R
-    E --> X["구강내과·치과<br/>·이비인후과<br/>평가"]
+    E --> X["구강내과·치과<br/>·이비인후과·감염내과 등<br/>전문의 평가"]
 classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
 class A start
 classDef decision fill:#fff9c4,stroke:#ffe082
@@ -188,7 +191,7 @@ classDef plain fill:#ECECFF,stroke:#9370DB
 class N,T,V,V0 plain
 ```
 
-<p align="center"><strong>입안 칸디다증 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : IDSA 2016; ECMM/ISHAM/ASM 2025)</mark></em></p>
+<p align="center"><strong>입안 칸디다증 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : IDSA 2016; ECMM/ISHAM/ASM 2025; NIH OI 지침)</mark></em></p>
 
 ***
 
@@ -200,15 +203,17 @@ class N,T,V,V0 plain
 * 특징적인 구강 병변이 있으면 통증 유무와 관계없이 임상적 입안 칸디다증으로 보고 위험인자 교정과 항진균제 치료 고려
 * 경증, 면역 정상, 식도 증상 없음 → 국소 항진균제
 * 중등도 이상, 국소 치료 실패 또는 면역저하자 → 경구 fluconazole 우선 고려
-* 연하통·삼킴곤란·흉골후 통증 → 식도 칸디다증을 의심하여 면역 상태·위험인자와 다른 식도질환 가능성을 평가
-  * 임상적으로 가능성이 높으면 <mark style="background-color:red;">경험적 전신 항진균 치료(국제 지침 14\~21일)를 시행하고,</mark> 7일 이내 뚜렷한 호전이 없거나 비전형적이면 내시경 평가
+* 연하통·삼킴곤란·흉골후 통증 → Red Flags의 긴급도에 따라 평가하며, 식도 칸디다증과 다른 식도질환을 감별하고 면역 상태·위험인자를 확인
+  * 급성 흉통을 식도질환으로 단정하지 않음
+  * 임상적으로 가능성이 높으면 경험적 전신 항진균 치료(국제 지침 14\~21일)를 시행하고, 7일 이내 뚜렷한 호전이 없거나 비전형적이면 내시경 평가 <mark style="color:$info;">\[IDSA 2016; NIH OI 지침]</mark>
+  * 기저질환 평가를 병행함(「반복적·난치성 입안 칸디다증 평가」 Step 3 참조)
   * 수분 섭취 불가 또는 전신상태 불량은 즉각 조치 대상 <mark style="color:$info;">\[IDSA 2016]</mark>
 
 #### <mark style="color:$primary;">국소 vs 전신 치료 선택 기준</mark>
 
 <table><thead><tr><th width="76">항목</th><th width="174">국소 항진균제</th><th width="190">구강인두 칸디다증의 전신 치료</th><th>식도 칸디다증</th></tr></thead><tbody><tr><td><strong>대상</strong></td><td>경증, 면역 정상, 식도 증상 없음</td><td>중등도 이상, 면역저하, 국소 치료 실패</td><td>연하통·삼킴곤란·흉골후 통증으로 식도 칸디다증이 의심되는 경우; 위험인자와 감별 진단을 함께 평가</td></tr><tr><td><strong>약제</strong><br><strong>(성인)</strong></td><td>nystatin</td><td>•국내 허가: fluconazole 50 ㎎/d<br>•IDSA 2016: 중등도~중증 100~200 ㎎/d<br>•ECMM/ISHAM/ASM 2025: 100 ㎎/d</td><td>•국내 허가: fluconazole 50 ㎎/d(난치성 100 ㎎/d)<br>•IDSA 2016: 경구 200~400 ㎎/d; 경구 불가 시 정주 400 ㎎/d<br>•ECMM/ISHAM/ASM 2025: 경구 100~200 ㎎/d</td></tr><tr><td><strong>기간</strong></td><td>7~14일; 증상 소실 후에도 48시간 더 투여</td><td>7~14일</td><td>•국내 허가: 14~30일<br>•IDSA 2016 및 ECMM/ISHAM/ASM 2025: 14~21일</td></tr><tr><td><strong>추적</strong></td><td colspan="2">대개 48~72시간 내 호전 시작; 7일에도 지속되면 진단·순응도·용량·국소 요인 재확인 후 배양·감수성 검사 고려</td><td>7일 이내 뚜렷한 호전이 없으면 내시경 및 다른 식도염 감별</td></tr></tbody></table>
 
-> _지침별 성인 권고 용량에 차이가 있으므로 출처를 구분하며, 국내 허가를 초과하는 용량은 허가·급여와 별도로 해석함 <mark style="color:$info;">\[IDSA 2016; ECMM/ISHAM/ASM 2025, 부록 pp 141\~144]</mark>_
+> _지침별 성인 권고 용량에 차이가 있으므로 출처를 구분하며, 국내 허가를 초과하는 용량은 허가·급여와 별도로 해석함 <mark style="color:$info;">\[IDSA 2016; ECMM/ISHAM/ASM 2025, 부록 pp 141\~144]</mark>; 치료 반응 및 내시경 평가 시점 <mark style="color:$info;">\[NIH OI 지침]</mark>_
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
@@ -222,23 +227,23 @@ class N,T,V,V0 plain
   * 필요시 틀니 표면에 nystatin 도포 고려
   * 잘 맞지 않는 틀니는 치과에서 재조정
 * 영유아 : 젖병 꼭지·노리개젖꼭지를 매일 세척·소독
-  * 수유모에게 유두 칸디다증이 임상적으로 의심되면 유두에 국소 항진균 크림을 병행하여 모자를 함께 치료
+  * 수유모의 유두 통증·발적은 다른 원인을 감별하고, 유두 칸디다증이 임상적으로 의심되는 경우 국소 항진균 크림을 병행하여 모자를 함께 치료하는 것을 고려
 * [입안마름증](056_-dry-mouth.md) 치료
 * 흡입 스테로이드 사용자
   * 유지치료용 ICS 흡입 후 물로 입안을 충분히 헹구고 뱉음; 가능한 경우 가글을 함께 시행함 <mark style="color:$info;">\[GINA 2026]</mark>
-  * 가압식 정량흡입기(pMDI) 사용자는 필요시 spacer를 사용하여 구강 내 침착 감소; DPI 등에는 적용하지 않음
+  * 가압식 정량흡입기(pMDI)로 ICS를 사용하는 경우 spacer 사용을 권고하여 구강 내 약물 침착 감소 <mark style="color:$info;">\[GINA 2026]</mark>; DPI 등에는 적용하지 않음
   * 고용량 ICS가 필요한 경우 최소 유효 용량과 흡입법을 정기적으로 재평가
 * 혈당 조절 : 당뇨병 환자에서 혈당 조절 개선이 재발 예방에 필수
-* 영양 상태 개선 : Angular cheilitis 반복 시 철분·비타민 B2·B12·엽산 결핍 여부를 평가하고 필요한 영양소 보충
+* 영양 상태 개선 : Angular cheilitis 반복 시 철분·Vit B2·B12·엽산 결핍 여부를 평가하고 필요한 영양소 보충
 * 프로바이오틱스 : 임상적 유효성, 최적 균주·용량 및 면역저하자에서의 안전성이 확립되지 않아 입안 칸디다증의 일상적인 치료·예방으로 권고하지 않음
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
 ### <mark style="color:orange;">국소 항진균제</mark>
 
-* <mark style="background-color:red;">국소 제제는 제형별 사용법을 따름</mark>
-  * <mark style="background-color:red;">성인·협조 가능한 소아 : nystatin 현탁액이 구강 전체에 닿도록 한 뒤 가능한 한 오래 머금고 삼킴</mark>
-  * <mark style="background-color:red;">영아 : 볼 안쪽에 소량씩 나누어 넣고, 목 뒤로 한꺼번에 넣지 않음</mark>
+* 국소 제제는 제형별 사용법을 따름
+  * 성인·협조 가능한 소아 : nystatin 현탁액이 구강 전체에 닿도록 한 뒤 가능한 한 오래 머금고 삼킴
+  * 영아 : 볼 안쪽에 소량씩 나누어 넣고, 목 뒤로 한꺼번에 넣지 않음
 * 적응증 : 임상 병변이 확인된 경증; 식도 침범 증상이 없는 경우
 * 치료 기간 : 통상 7\~14일이나 제제별 허가사항을 따르며, 임의로 조기 중단하지 않음
 
@@ -253,17 +258,17 @@ miconazole 구강 겔과 clotrimazole 트로키는 해외 지침에 포함되지
     * 삼키기 전에 가능한 한 오래 입안에 머물게 하고 증상 소실 후에도 48시간 더 투여
   * 생후 28일 이상\~24개월 미만 영아의 구강 칸디다증 : 1회 총 1\~2 ㎖를 1일 1\~4회 입에 떨어뜨림
   * 생후 28일 미만 신생아 : 위 영아 허가 용량의 대상에 포함되지 않으므로 해당 용량을 그대로 적용하지 않고 개별 평가
-  * IDSA 지침(2016) : 성인 4\~6 ㎖ qid ×7\~14d
-* chlorhexidine 가글과의 상호작용은 시험관 연구 결과가 일관되지 않으며 임상적 영향이 확립되지 않음
+  * IDSA 지침(2016) : 경증의 대체요법으로 성인 4\~6 ㎖ qid ×7\~14d
+* chlorhexidine 가글과의 상호작용 가능성이 시험관 연구에서 보고되었으나, 약물 농도·적용 간격·순서 및 biofilm 형성 여부에 따라 결과가 다르며 임상적 영향은 확립되지 않음
   * 혼합·동시 적용은 피하되 특정 최소 간격을 확정적으로 제시하지 않음
 * 당분이 함유되어 있으나 사용 직후 물로 헹구면 점막 접촉 시간이 감소하므로 즉시 헹구지 않음
-  * 사용 후 약 30분간 음식·음료를 피하고 평소 구강 위생으로 충치 위험 관리 <mark style="color:$info;">\[NHS Pharmacy First Scotland 2026, PGD p 13]</mark>
+  * 식후에 사용하고, 사용 후 최소 30분간 음식·음료를 피하며 평소 구강 위생으로 충치 위험 관리 <mark style="color:$info;">\[NHS Pharmacy First Scotland 2026, PGD p 13]</mark>
 * 국내 공급 상황이 변동될 수 있으므로 처방 전 약국 재고 확인
 
 **Clotrimazole 크림 - 구각 입술염**
 
 * clotrimazole 크림 1% bid\~tid 구각의 피부 병변에 국소 도포(구강 안쪽에 바르거나 삼키지 않으며, 심한 미란 부위에는 적용하지 않음) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">카네스텐</mark>](https://www.health.kr/drug/A11A1380A0031)<mark style="color:blue;">]</mark>
-* 침에 의한 maceration에는 petrolatum 또는 zinc oxide 등의 보호막제를 병행하고, 잘 맞지 않는 틀니·수직고경 등 기계적 원인을 교정
+* 침에 의한 maceration에는 petrolatum 또는 zinc oxide 등의 보호막제를 병행하고, 잘 맞지 않거나 닳은 틀니는 치과에서 조정
 * 세균성 소견이 뚜렷하거나 항진균제 반응이 불량할 때 도말·배양을 고려하고 mupirocin 또는 fusidic acid 크림을 선택적으로 추가 또는 교체
 * 재발성인 경우 병력에 따라 CBC, ferritin/iron, vitamin B12, folate 등을 선택적으로 평가
 
@@ -276,46 +281,46 @@ miconazole 구강 겔과 clotrimazole 트로키는 해외 지침에 포함되지
 * 1차 선택제
 * **구강인두 칸디다증**
   * fluconazole : 50 ㎎ PO qd ×7\~14d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">푸루나졸</mark>](https://www.health.kr/drug/A11A0431A0075)<mark style="color:blue;">]</mark>
-  * IDSA(2016) : 중등도\~중증에서 fluconazole 100\~200 ㎎ PO qd ×7\~14d
+  * IDSA 지침(2016) : 중등도\~중증에서 fluconazole 100\~200 ㎎ PO qd ×7\~14d
   * ECMM/ISHAM/ASM(2025) : fluconazole 100 ㎎ PO qd를 강하게 권고
 * **의치 관련 만성 위축성 구강칸디다증**
   * fluconazole : 50 ㎎ PO qd ×14d + 의치 소독 병행
 * **식도 칸디다증**
   * fluconazole : 50 ㎎ PO 또는 IV qd ×14\~30d
     * 난치성 점막 칸디다증은 100 ㎎/d로 증량 가능
-  * IDSA(2016) : fluconazole 200\~400 ㎎ PO qd ×14\~21d
+  * IDSA 지침(2016) : fluconazole 200\~400 ㎎ PO qd ×14\~21d
     * 경구 투여가 불가능하면 400 ㎎ IV qd 또는 정주 echinocandin 고려
   * ECMM/ISHAM/ASM(2025) : fluconazole 100\~200 ㎎ PO qd ×14\~21d
     * 경구 투여가 불가능하면 정주 항진균제 사용
-  * NIH OI 지침(HIV 감염자) : 첫날 200 ㎎ 후 100\~200 ㎎(최대 400 ㎎) PO 또는 IV qd ×14\~21d; echinocandin은 fluconazole보다 재발률이 높게 보고됨 <mark style="color:$info;">\[NIH OI 지침]</mark>
+  * NIH OI 지침(HIV 감염자) : 첫날 200 ㎎ 후 100\~200 ㎎(최대 400 ㎎) PO 또는 IV qd ×14\~21d; echinocandin은 fluconazole보다 재발률이 높게 보고됨
 * **소아** (1일 최대 400 ㎎)
   * 생후 6개월 미만 영아는 안전성·유효성이 확립되지 않았으므로, 아래 용량을 일률적으로 적용하지 않고 투여가 꼭 필요한 경우에 한해 개별 판단
   * 구강인두 칸디다증 : 첫날 6 ㎎/㎏, 이후 3 ㎎/㎏ qd; 재발 방지를 위해 최소 2주
   * 식도 칸디다증 : 첫날 6 ㎎/㎏, 이후 3 ㎎/㎏ qd, 반응에 따라 12 ㎎/㎏까지 증량; 최소 3주이면서 증상 소실 후 2주
-* 병용 금기 : domperidone, triazolam, erythromycin, pimozide, ergotamine 함유제, dihydroergotamine 등. 그 밖의 병용약물은 제품별 금기·상호작용을 확인함
-* <mark style="background-color:red;">반복 투여 시 신기능 조절 : 첫날은 상용량, 다음 날부터 CrCl ≤50 ㎖/min인 비투석 환자는 상용량의 50%. 혈액투석 환자는 각 투석 후 상용량을 투여하고, 비투석일에는 CrCl에 따라 감량</mark>
-* 간질환, QT 연장 위험 및 warfarin·sulfonylurea·phenytoin·일부 statin 등 병용약물 확인
+* 병용 금기 : domperidone, triazolam, erythromycin, pimozide, quinidine, ergotamine 함유제, dihydroergotamine 등. 그 밖의 병용약물은 제품별 금기·상호작용을 확인함
+* 반복 투여 시 신기능 조절 : 첫날은 상용량, 다음 날부터 CrCl ≤50 ㎖/min인 비투석 환자는 상용량의 50%. 혈액투석 환자는 각 투석 후 상용량을 투여하고, 비투석일에는 CrCl에 따라 감량
+* 투여 전 신기능·간기능을 확인하고, QT 연장 위험이 있으면 전해질·심전도를 평가함; 장기 투여 시 간기능·QTc 감시 고려. warfarin·sulfonylurea·phenytoin·일부 statin 등 병용약물 확인
 * 통증 치료 약제와의 상호작용 (일률적 병용 금기 아님)
-  * celecoxib: 노출 증가로 병용 시작 시 권장용량의 절반 투여 (<mark style="color:blue;">\[</mark>[<mark style="color:blue;">쎄레브렉스</mark>](https://www.health.kr/drug/A11ABBBBB1345)<mark style="color:blue;">]</mark> 허가사항)
-  * fentanyl: 제거 지연·호흡억제 위험 → 대안·감량 및 호흡·진정 감시
-  * carbamazepine: 농도 상승·독성 위험 → 혈중농도·임상반응에 따라 용량 조절 (☞ [통증](../220_/001_-pain.md))
-  * ibuprofen 등 일부 NSAID: 노출 증가 가능 → 이상반응 관찰 및 필요시 용량 조절
-* 가임 여성은 투여기간 및 마지막 투여 후 약 1개월간 확실한 피임법을 사용함(<mark style="color:blue;">푸루나졸</mark> 허가사항 기준)
-* 임신 중 입안 칸디다증은 국소 치료 우선; 임신 중 경구 fluconazole 노출과 자연유산 위험 증가의 연관성이 보고됨 <mark style="color:$info;">\[JAMA 2016; NIH OI 지침]</mark>
+  * celecoxib : 노출 증가로 병용 시작 시 권장용량의 절반 투여 (<mark style="color:blue;">\[</mark>[<mark style="color:blue;">쎄레브렉스</mark>](https://www.health.kr/drug/A11ABBBBB1345)<mark style="color:blue;">]</mark> 허가사항)
+  * fentanyl : 제거 지연·호흡억제 위험 → 대안·감량 및 호흡·진정 감시
+  * carbamazepine : 농도 상승·독성 위험 → 혈중농도·임상반응에 따라 용량 조절 (☞ [통증](../220_/001_-pain.md))
+  * ibuprofen 등 일부 NSAID : 노출 증가 가능 → 이상반응 관찰 및 필요시 용량 조절
+* 가임 여성은 투여기간 및 마지막 투여 후 약 1개월간 확실한 피임법을 사용함(푸루나졸 허가사항 기준)
+* 임신 중 입안 칸디다증은 국소 치료를 우선하며 경구 azole은 피함; 임신 중 경구 fluconazole 노출과 자연유산 위험 증가의 연관성이 보고됨 <mark style="color:$info;">\[JAMA 2016; NIH OI 지침]</mark>
 
 **Posaconazole 현탁액**
 
 * 2차 선택
   * fluconazole 불응 또는 중증·면역저하로 국소 치료 효과가 낮을 것으로 예상되는 경우
-* 구강인두 칸디다증 : 첫날 200 ㎎(5 ㎖) qd, 이후 100 ㎎(2.5 ㎖) qd ×13d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">녹사필현탁액</mark>](https://www.health.kr/drug/A11AKP08G0748)<mark style="color:blue;">]</mark>
-  * ＜18세는 사용 권장 않함
-  * <mark style="background-color:red;">칸디다 감염 치료는</mark> [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250701\&sno=2\&mtgMtrRegSno=0018)<mark style="background-color:red;">상 인정 대상이 아님</mark>(침습성 진균감염 예방 일부만 급여)
-* 국제 지침 : fluconazole 불응 시 400 ㎎ bid ×3d 후 400 ㎎ qd, 최대 28일 (허가 외) <mark style="color:$info;">\[IDSA 2016]</mark>
+* 성인 구강인두 칸디다증 : 첫날 200 ㎎(5 ㎖) qd, 이후 100 ㎎(2.5 ㎖) qd ×13d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">녹사필현탁액</mark>](https://www.health.kr/drug/A11AKP08G0748)<mark style="color:blue;">]</mark>
+  * ＜18세는 사용을 권장하지 않음
+  * 칸디다 감염 치료는 [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250701\&sno=2\&mtgMtrRegSno=0018)상 인정 대상이 아님(침습성 진균감염 예방 일부만 급여)
+* 국제 지침 : fluconazole 불응 구강인두 칸디다증에서 400 ㎎ bid ×3d 후 400 ㎎ qd, 최대 28일 (허가 외) <mark style="color:$info;">\[IDSA 2016]</mark>
 * 흡수를 위해 반드시 식사 또는 경구 영양보충제와 함께 복용
 * 현탁액(40 ㎎/㎖)과 장용정은 용법·흡수가 달라 동일 용량으로 임의 교체하지 않음
 * 강력한 CYP3A4 억제제로 다음 약제 병용 금기 : simvastatin·lovastatin·atorvastatin, rivaroxaban, domperidone, pimozide·quinidine, 맥각 알칼로이드 등
-* 면역억제제(tacrolimus·cyclosporine 등)는 감량·혈중농도 감시가 필요함
-  * QT 연장 위험을 확인하고 반복 난치성·면역저하자는 감염내과 협진하에 사용
+* tacrolimus·cyclosporine은 병용 시작·중단 시 혈중농도 감시와 용량 조절이 필요하고, sirolimus는 가급적 병용하지 않음
+* QT 연장 위험을 확인하고, 감염내과 협진하에 사용
 
 {% hint style="info" %}
 _Candida auri&#x73;_&#xC758; 내성·의료기관 감염관리와 무증상 집락의 원칙은 칸디다 감염 총론 참조 (☞ [칸디다 감염](../229_/174_-candida-infection.md))
@@ -340,7 +345,7 @@ _Candida auri&#x73;_&#xC758; 내성·의료기관 감염관리와 무증상 집�
 >
 > 약제 정보: [<mark style="color:blue;">제이티니스타틴시럽 100,000 단위/㎖</mark>](https://www.health.kr/drug/2021111700006)
 >
-> _✽성인 처방례. 식후 사용하고 가능한 한 오래 머금은 뒤 삼킴. 사용 직후 물로 헹구지 않고 약 30분간 음식·음료를 피함. 증상 소실 후에도 48시간 더 투여하도록 치료 종료 시점을 확인함. chlorhexidine 가글과 혼합·동시 적용은 피하되, 임상적으로 검증된 최적 간격은 확립되지 않음._
+> _✽성인 처방례. 식후 사용하고 가능한 한 오래 머금은 뒤 삼킴. 사용 직후 물로 헹구지 않고 최소 30분간 음식·음료를 피함. 증상 소실 후에도 48시간 더 투여하도록 치료 종료 시점을 확인함. chlorhexidine 가글과 혼합·동시 적용은 피하되, 임상적으로 검증된 최적 간격은 확립되지 않음._
 
 > **처방례 2. 구각 입술염 (Angular cheilitis)**
 >
@@ -360,7 +365,7 @@ _Candida auri&#x73;_&#xC758; 내성·의료기관 감염관리와 무증상 집�
 >
 > 약제 정보: [<mark style="color:blue;">푸루나졸캡슐 50 ㎎</mark>](https://www.health.kr/drug/A11A0431A0075)
 >
-> _✽성인 국내 허가 용법. celecoxib·fentanyl·carbamazepine 등 기존 통증 약제의 병용 여부를 확인하고 본문의 감량·감시 원칙을 적용(☞_ [_통증_](../220_/001_-pain.md)_). IDSA 2016은 중등도\~중증 구강인두 칸디다증에 100\~200 ㎎/d ×7\~14일, ECMM/ISHAM/ASM 2025는 100 ㎎ qd를 권고함. 연하통·삼킴곤란·흉골후 통증이 있으면 식도 칸디다증으로 별도 평가. 치료 실패 시 진단·순응도·용량 재확인 후 배양·감수성 검사 및 필요시 감염내과 협진._
+> _✽신기능이 정상인 성인의 허가 용법. 신장애 환자는 본문의 신기능별 조절 기준을, 병용 금기는 본문 목록을 확인함. celecoxib·fentanyl·carbamazepine 등 기존 통증 약제의 병용 여부를 확인하고 본문의 감량·감시 원칙을 적용(☞_ [_통증_](../220_/001_-pain.md)_). IDSA 2016은 중등도\~중증 구강인두 칸디다증에 100\~200 ㎎/d ×7\~14일, ECMM/ISHAM/ASM 2025는 100 ㎎ qd를 권고함. 연하통·삼킴곤란·흉골후 통증이 있으면 식도 칸디다증으로 별도 평가. 치료 실패 시 진단·순응도·용량 재확인 후 배양·감수성 검사 및 필요시 감염내과 협진._
 
 ***
 
@@ -370,28 +375,28 @@ _Candida auri&#x73;_&#xC758; 내성·의료기관 감염관리와 무증상 집�
 >
 > 1. 사용 전 반드시 **잘 흔들어** 사용하십시오.
 > 2. 성인과 머금을 수 있는 소아는 처방된 양을 입 안 좌우로 나누어 넣고 구강 전체에 닿도록 한 뒤 **가능한 한 오래 머금은 후** 삼키십시오. 영아는 볼 안쪽에 소량씩 나누어 넣고 목 뒤로 한꺼번에 넣지 마십시오.
-> 3. 식후에 사용하고, 사용 직후 물로 헹구지 마십시오. 사용 후 약 30분간 음식·음료를 피하십시오.
-> 4. **chlorhexidine 가글(헥사메딘)과 섞거나 동시에 사용하지 마십시오.** 두 약을 함께 처방받았다면 사용 순서와 시간을 <mark style="background-color:red;">주치의에게</mark> 안내받으십시오.
-> 5. **처방된 기간을 완료**하십시오. 증상이 완전히 사라진 뒤에도 48시간 더 사용할 수 있도록, 증상이 늦게 없어지면 치료 종료 시점을 <mark style="background-color:red;">주치의와</mark> 확인하십시오.
+> 3. 식후에 사용하고, 사용 직후 물로 헹구지 마십시오. 사용 후 최소 30분간 음식·음료를 피하십시오.
+> 4. **chlorhexidine 가글(헥사메딘)과 섞거나 동시에 사용하지 마십시오.** 두 약을 함께 처방받았다면 사용 순서와 시간을 주치의에게 안내받으십시오.
+> 5. **처방된 기간을 완료**하십시오. 증상이 완전히 사라진 뒤에도 48시간 더 사용할 수 있도록, 증상이 늦게 없어지면 치료 종료 시점을 주치의와 확인하십시오.
 
 > **Fluconazole (푸루나졸) 복약 안내**
 >
 > 1. 1일 1회, **같은 시간대**에 복용하십시오.
 > 2. 간 독성이 드물게 발생할 수 있습니다 - 황달, 진한 소변, 극심한 피로감 발생 시 즉시 내원하십시오.
-> 3. 다른 약물과의 상호작용이 많으므로, 복용 중인 **모든 약(혈압약, 혈당약 포함)을 주치의에게 알려**주십시오. 쎄레브렉스, 펜타닐 패취, 테그레톨 등 통증 치료약도 반드시 알리고 임의로 용량을 바꾸지 마십시오. 심한 졸림·느린 호흡이 나타나면 즉시 진료를 받으십시오.
-> 4. 임신 중이거나 임신 가능성이 있는 분, 수유 중인 분은 복용 전에 반드시 <mark style="background-color:red;">주치의에게</mark> 알리십시오. 가임 여성은 복용 기간과 마지막 복용 후 약 1개월간 확실한 피임법을 사용하십시오.
+> 3. 다른 약물과의 상호작용이 많으므로, 복용 중인 **모든 약(혈압약, 혈당약 포함)을 주치의에게 알려**주십시오. 쎄레브렉스, 펜타닐(패취 등), 테그레톨 등 통증 치료약도 반드시 알리고 임의로 용량을 바꾸지 마십시오. 심한 졸림·느린 호흡이 나타나면 즉시 응급 진료를 받으십시오.
+> 4. 임신 중이거나 임신 가능성이 있는 분, 수유 중인 분은 복용 전에 반드시 주치의에게 알리십시오. 가임 여성은 복용 기간과 마지막 복용 후 약 1개월간 확실한 피임법을 사용하십시오.
 
 > **흡입 스테로이드 사용자를 위한 안내**
 >
 > * 유지치료용 흡입 스테로이드 사용 후에는 **물로 입안을 충분히 헹구고 뱉으십시오**. 가능한 경우 가글을 함께 하십시오.
-> * 가압식 정량흡입기(pMDI)를 사용하는 분은 필요시 spacer(흡입 보조기구)를 사용하면 입 안에 약이 덜 쌓입니다. DPI 등 다른 흡입기에는 연결하지 않습니다.
+> * 가압식 정량흡입기(pMDI)로 흡입 스테로이드를 사용하는 분은 spacer(흡입 보조기구)를 사용하십시오. 입 안에 약이 덜 쌓여 칸디다증 예방에 도움이 됩니다. DPI 등 다른 흡입기에는 연결하지 마십시오.
 
 > **언제 다시 병원을 방문해야 하나요?**
 >
-> * **물을 마시지 못하거나 심하게 처짐·의식 변화·숨참이 생긴 경우** <mark style="background-color:red;">- 즉시 응급 진료</mark>
+> * **물을 마시지 못하거나 심하게 처짐·의식 변화·숨참 또는 갑자기 생긴 심한 가슴 통증·압박감이 있는 경우** - 즉시 응급 진료
 > * 치료 3일 내 호전되는 경향이 없거나 7일 후에도 증상·병변이 지속되는 경우
-> * **삼킬 때 통증이 있거나 흉골 뒤쪽이 쓰리고 아픈 경우** - <mark style="background-color:red;">당일 진료</mark> (식도 칸디다증 의심)
-> * 발열, 전신 쇠약감이 동반되는 경우 - <mark style="background-color:red;">당일 진료</mark>
+> * **음식을 삼키기 어렵거나 삼킬 때 아프거나 가슴(흉골 뒤쪽)이 아픈 경우** - 당일 진료 (식도 칸디다증 의심)
+> * 발열, 전신 쇠약감이 동반되는 경우 - 당일 진료 (항암 치료 중 38℃ 이상 발열은 즉시 응급 진료)
 > * 치료 후 단기간 내 다시 생기거나 반복적으로 재발하는 경우
 
 ***
@@ -400,21 +405,27 @@ _Candida auri&#x73;_&#xC758; 내성·의료기관 감염관리와 무증상 집�
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* Pappas PG, et al. Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the Infectious Diseases Society of America. Clin Infect Dis. 2016;62(4):e1-e50. [원문](https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/)
-* Cornely OA, et al. Global guideline for the diagnosis and management of candidiasis: an initiative of the ECMM in cooperation with ISHAM and ASM. Lancet Infect Dis. 2025;25(5):e280-e293. - 구강인두·식도 칸디다증은 부록 pp 141\~144 참조. [서지](https://pubmed.ncbi.nlm.nih.gov/39956121/) · [부록(저자 공개본)](https://www.researchgate.net/profile/Rosanne-Sprute/publication/389051456_Cornely_TLID_2025_Suppl_Global_guideline_for_the_diagnosis_and_management_of_candidiasis_an_initiapdf/data/67b300ef461fb56424dcc17f/Cornely-TLID-2025-Suppl-Global-guideline-for-the-diagnosis-and-management-of-candidiasis-an-initia.pdf)
-* Scheibler E, et al. Stability and efficacy of combined nystatin and chlorhexidine against suspensions and biofilms of Candida albicans. Arch Oral Biol. 2018;89:70-76. doi:10.1016/j.archoralbio.2018.02.009. - 시험관 연구; 임상적으로 검증된 최소 투여 간격을 제시하는 근거는 아님. [서지](https://pubmed.ncbi.nlm.nih.gov/29477025/)
-* Baldino MEL, et al. Nystatin effect on chlorhexidine efficacy against Streptococcus mutans as planktonic cells and mixed biofilm with Candida albicans. Clin Oral Investig. 2022;26(1):633-642. doi:10.1007/s00784-021-04041-0. - 시험관 연구; 병용 상호작용의 임상적 영향은 미확립. [서지](https://pubmed.ncbi.nlm.nih.gov/34160701/)
-* Palfreeman A, et al. British HIV Association/British Association for Sexual Health and HIV/British Infection Association adult HIV testing guidelines 2020. HIV Med. 2020;21(Suppl 6):1-26. - 원인 불명의 입안 칸디다증에서 HIV 검사 권고. [원문](https://www.bashh.org/_userfiles/pages/files/resources/hivtesting2020wiley.pdf)
-* National Institutes of Health. Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents With HIV. Candidiasis (Mucocutaneous). - 빈번하거나 중증인 재발에서의 선택적 억제요법 및 임신 중 치료 원칙. [지침](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/candidiasis)
-* Global Initiative for Asthma. Summary Guide for Asthma Management and Prevention. 2026. - 유지치료용 ICS 사용 후 구강 세척과 pMDI의 spacer 사용. [자료](https://ginasthma.org/2026-gina-summary-guide/)
-* NHS Pharmacy First Scotland. Patient Group Direction: Nystatin oral suspension. Version 1.0. March 2026. §3.3, p 13. NHS Circular PCA(P)(2026)05, Annex A. - 구강 현탁액 사용 후 최소 30분간 음식·음료 회피에 대한 복약 안내. [원문](https://static1.squarespace.com/static/6465418b5e15221808eb56ea/t/69c5170c737b456ba11118ee/1774524172554/Circular%2BPCA\(P\)\(2026\)05%2B-%2BNHS%2BPharmacy%2BFirst%2BScotland%2Bnew%2Bconditions%2Boral%2Bthrush%2B-%2B25%2BMarch%2B2026%2B-%2BFINAL.pdf)
-* Mølgaard-Nielsen D, et al. Association Between Use of Oral Fluconazole During Pregnancy and Risk of Spontaneous Abortion and Stillbirth. JAMA. 2016;315(1):58-67. [서지](https://pubmed.ncbi.nlm.nih.gov/26746458/)
+* Pappas PG, et al. [Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the Infectious Diseases Society of America](https://doi.org/10.1093/cid/civ933). Clin Infect Dis 2016;62(4):e1-e50
+* Cornely OA, et al. [Global guideline for the diagnosis and management of candidiasis: an initiative of the ECMM in cooperation with ISHAM and ASM](https://doi.org/10.1016/S1473-3099%2824%2900749-7). Lancet Infect Dis 2025;25(5):e280-e293
+  * 구강인두·식도 칸디다증은 부록 pp 141\~144 참조 ([부록 저자 공개본](https://www.researchgate.net/profile/Rosanne-Sprute/publication/389051456_Cornely_TLID_2025_Suppl_Global_guideline_for_the_diagnosis_and_management_of_candidiasis_an_initiapdf/data/67b300ef461fb56424dcc17f/Cornely-TLID-2025-Suppl-Global-guideline-for-the-diagnosis-and-management-of-candidiasis-an-initia.pdf))
+* Scheibler E, et al. [Stability and efficacy of combined nystatin and chlorhexidine against suspensions and biofilms of Candida albicans](https://doi.org/10.1016/j.archoralbio.2018.02.009). Arch Oral Biol 2018;89:70-76
+* Baldino MEL, et al. [Nystatin effect on chlorhexidine efficacy against Streptococcus mutans as planktonic cells and mixed biofilm with Candida albicans](https://doi.org/10.1007/s00784-021-04041-0). Clin Oral Investig 2022;26(1):633-642
+  * 두 연구 모두 시험관 연구로, 병용 상호작용의 임상적 영향이나 임상적으로 검증된 최소 투여 간격을 제시하는 근거는 아님
+* Palfreeman A, et al. [BHIVA/BASHH/BIA adult HIV testing guidelines 2020](https://doi.org/10.1111/hiv.13015). HIV Med 2020;21(Suppl 6):1-26
+  * 원인 불명의 입안 칸디다증을 HIV 검사 권고 대상 지표 질환으로 제시; 식도 칸디다증은 AIDS 정의 질환
+* National Institutes of Health. [Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents With HIV: Candidiasis (Mucocutaneous)](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/candidiasis). 2024-09-16 (2026-11-18 재검토)
+  * 치료 반응 평가·내시경 평가 시점, 빈번하거나 중증인 재발에서의 선택적 억제요법 및 임신 중 치료 원칙
+* Global Initiative for Asthma. [Summary Guide for Asthma Management and Prevention](https://ginasthma.org/2026-gina-summary-guide/). 2026
+  * 유지치료용 ICS 사용 후 구강 세척과 pMDI의 spacer 사용
+* NHS Pharmacy First Scotland. [Patient Group Direction: Nystatin oral suspension](https://static1.squarespace.com/static/6465418b5e15221808eb56ea/t/69c5170c737b456ba11118ee/1774524172554/Circular%2BPCA\(P\)\(2026\)05%2B-%2BNHS%2BPharmacy%2BFirst%2BScotland%2Bnew%2Bconditions%2Boral%2Bthrush%2B-%2B25%2BMarch%2B2026%2B-%2BFINAL.pdf). Version 1.0, March 2026
+  * NHS Circular PCA(P)(2026)05, Annex A, §3.3, p 13 - 구강 현탁액 사용 후 최소 30분간 음식·음료 회피에 대한 복약 안내
+* Mølgaard-Nielsen D, et al. [Association Between Use of Oral Fluconazole During Pregnancy and Risk of Spontaneous Abortion and Stillbirth](https://pubmed.ncbi.nlm.nih.gov/26746458/). JAMA 2016;315(1):58-67
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
 * 건강보험심사평가원. \[일반원칙] 항진균제. - Posaconazole의 침습성 진균감염 예방 및 항진균제별 급여 인정 범위. [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250701\&sno=2\&mtgMtrRegSno=0018)
-* <mark style="background-color:red;">통계청.</mark> [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
@@ -438,25 +449,26 @@ _Candida auri&#x73;_&#xC758; 내성·의료기관 감염관리와 무증상 집�
 #### <mark style="color:$primary;">일상생활에서 어떻게 관리하나요?</mark>
 
 * **금연**하십시오.
-* 식사 후 **칫솔질**을 철저히 하십시오. nystatin과 chlorhexidine 가글을 함께 처방받았다면 섞거나 동시에 사용하지 말고 <mark style="background-color:red;">주치의가</mark> 안내한 방법을 따르십시오.
+* 식사 후 **칫솔질**을 철저히 하십시오. nystatin과 chlorhexidine 가글을 함께 처방받았다면 섞거나 동시에 사용하지 말고 주치의가 안내한 방법을 따르십시오.
 * 틀니는 **밤에 빼서** 세정하고, 물에 담가 두는지 등 보관 방법은 틀니 재질과 치과 지시에 따르십시오 - 밤새 틀니를 끼고 있으면 균이 번식하기 쉽습니다.
 * 유지치료용 흡입 스테로이드 사용 후에는 **물로 입안을 충분히 헹구고 뱉으십시오**. 가능한 경우 가글을 함께 하십시오.
+* 가압식 정량흡입기(pMDI)로 흡입 스테로이드를 사용하는 분은 spacer(흡입 보조기구)를 사용하십시오. 다른 종류의 흡입기에는 임의로 연결하지 마십시오.
 * 당뇨병이 있으시면 **혈당 관리**에 특히 신경 쓰십시오.
 * 아기에게 생긴 경우 **젖병 꼭지와 노리개젖꼭지(쪽쪽이)를 매일 세척·소독**하십시오. 모유 수유 중 엄마의 유두가 아프거나 붉어지면 함께 진료를 받으십시오.
 
 #### <mark style="color:$primary;">약은 어떻게 사용하나요?</mark>
 
 * nystatin 액체약은 사용 전 충분히 흔들어 사용하십시오. 성인과 머금을 수 있는 소아의 경우 입 안 전체에 닿도록 한 뒤 **가능한 한 오래 머금고** 삼키십시오. 영아는 볼 안쪽에 소량씩 나누어 넣고 목 뒤로 한꺼번에 넣지 마십시오.
-* nystatin 사용 직후에는 물로 헹구지 않고 약 30분간 음식·음료를 피하십시오.
-* 증상이 나아도 **처방받은 기간을 끝까지** 사용하십시오. nystatin은 증상이 사라진 후에도 48시간 더 사용하므로, 증상이 늦게 없어지면 치료 종료 시점을 <mark style="background-color:red;">주치의와</mark> 확인하십시오.
-* chlorhexidine 가글을 함께 처방받으셨다면 nystatin과 **섞거나 동시에 사용하지 말고** <mark style="background-color:red;">주치의가</mark> 안내한 사용 순서와 시간을 따르십시오.
-* fluconazole(푸루나졸)을 처방받았다면 임신·임신 가능성·수유 여부와 복용 중인 모든 약을 <mark style="background-color:red;">주치의에게</mark> 알리십시오. 황달·진한 소변·심한 피로가 생기면 즉시 진료받으십시오. 용량과 치료 기간은 임의로 바꾸지 마십시오.
+* nystatin 사용 직후에는 물로 헹구지 않고 최소 30분간 음식·음료를 피하십시오.
+* 증상이 나아도 **처방받은 기간을 끝까지** 사용하십시오. nystatin은 증상이 사라진 후에도 48시간 더 사용하므로, 증상이 늦게 없어지면 치료 종료 시점을 주치의와 확인하십시오.
+* chlorhexidine 가글을 함께 처방받으셨다면 nystatin과 **섞거나 동시에 사용하지 말고** 주치의가 안내한 사용 순서와 시간을 따르십시오.
+* fluconazole(푸루나졸)을 처방받았다면 임신·임신 가능성·수유 여부와 복용 중인 모든 약을 주치의에게 알리십시오. 황달·진한 소변·심한 피로가 생기면 즉시 진료받으십시오. 용량과 치료 기간은 임의로 바꾸지 마십시오. 임신할 가능성이 있는 여성은 복용 기간과 마지막 복용 후 약 1개월간 확실한 피임법을 사용하십시오.
 * 카네스텐크림은 지시받은 입꼬리 피부에만 바르고, 입안에 바르거나 삼키지 마십시오. 심하게 짓무른 부위에는 바르지 말고 진료를 받으십시오.
 
 #### <mark style="color:$primary;">이럴 때는 다시 진료받으십시오</mark>
 
-* **물을 마시지 못하거나 심하게 처짐·의식 변화·숨참이 생기면 즉시 응급 진료를 받으십시오.**
-* **음식을 삼킬 때 통증이 있거나** 가슴(흉골 뒤쪽)이 쓰리고 아프면 <mark style="background-color:red;">당일 진료를 받으십시오.</mark>
-* 발열이나 전신 쇠약감이 동반되면 <mark style="background-color:red;">당일 진료를 받으십시오.</mark>
-* 치료 3일 내 좋아지는 경향이 없거나 7일 후에도 증상·병변이 지속되는 경우
-* 흰 반점이 닦아도 지워지지 않거나 점점 커지는 경우
+* **물을 마시지 못하거나 심하게 처짐·의식 변화·숨참 또는 갑자기 생긴 심한 가슴 통증·압박감이 있으면 즉시 응급 진료를 받으십시오.**
+* **음식을 삼키기 어렵거나 삼킬 때 아프거나 가슴(흉골 뒤쪽)이 아프면** 당일 진료를 받으십시오.
+* 발열이나 전신 쇠약감이 동반되면 당일 진료를 받으십시오. 항암 치료 중 38℃ 이상 발열은 즉시 응급 진료를 받으십시오.
+* 치료 3일 내 좋아지는 경향이 없거나 7일 후에도 증상·병변이 지속되면 다시 진료를 받으십시오.
+* 흰 반점이 닦아도 지워지지 않거나 점점 커지면 진료를 받으십시오.
