@@ -1259,7 +1259,7 @@ _\*목/겨드랑이의 림프절이 비대해 질 수 있으나(단순 비화농
 
 ## ■ 폐렴구균 Pneumococcal Pneumonia {#pneumococcal-pneumonia}
 
-* 불활성화 백신; PCV13 <mark style="color:blue;">\[화이자 프리베나13]</mark>, PCV15 <mark style="color:blue;">\[MSD 박스뉴반스]</mark>, PCV20 <mark style="color:blue;">\[화이자 프리베나20]</mark>, PCV21 <mark style="color:blue;">\[MSD 캡박시브]</mark>, PPSV23 <mark style="color:blue;">\[MSD 프로디악스-23]</mark>
+* 불활성화 백신; PCV13 <mark style="color:blue;">\[프리베나13]</mark>, PCV15 <mark style="color:blue;">\[박스뉴반스]</mark>, PCV20 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">프리베나20</mark>](https://health.kr/drug/2024110100006)<mark style="color:blue;">]</mark>, PCV21 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">캡박시브</mark>](https://health.kr/drug/2025082800003)<mark style="color:blue;">]</mark>, PPSV23 <mark style="color:blue;">\[프로디악스-23]</mark>
 * 국내 국가사업과 CDC 임상 권고의 백신 종류·대상·지원 범위가 다름
 
 #### <mark style="color:$primary;">접종 대상 및 방법</mark>
