@@ -166,7 +166,7 @@ flowchart TD
     R -- "미호전" --> T["진단·순응도·용량<br/>·국소 요인 재평가<br/>필요시 배양·감수성 검사"]
     T --> U["단기간 내 반복·난치성?"]
     U -- "예" --> V["기저질환 평가<br/>필요시 HbA1c·HIV 검사<br/>·약물·입안마름증<br/>틀니 관리 점검"]
-    U -- "아니요" --> Y["평가 결과에 따라 치료 조정<br/>구강인두 칸디다증의<br/>국소 치료 실패 시 전신 치료 고려<br/>구각 병변은 세균성·<br/>비감염성 원인 재평가<br/>치료 조정에도 지속 시 전문의 의뢰"]
+    U -- "아니요" --> Y["<u>평가 결과에 따라 치료 조정</u><br/>•구강인두 칸디다증의 국소 <br/>치료 실패 시 전신 치료 고려<br/>•구각 병변은 세균성·<br/>비감염성 원인 재평가<br/>•치료 조정에도 지속 시 의뢰"]
     V --> Y
     Y -- "치료 조정 후" --> R
     Y -- "지속·난치성" --> X
@@ -265,9 +265,10 @@ miconazole 구강 겔과 clotrimazole 트로키는 해외 지침에 포함되지
   * 식후에 사용하고, 사용 후 최소 30분간 음식·음료를 피하며 평소 구강 위생으로 충치 위험 관리 <mark style="color:$info;">\[NHS Pharmacy First Scotland 2026, PGD p 13]</mark>
 * 국내 공급 상황이 변동될 수 있으므로 처방 전 약국 재고 확인
 
-**Clotrimazole 크림 - 구각 입술염**
+**Clotrimazole 크림**&#x20;
 
-* clotrimazole 크림 1% bid\~tid 구각의 피부 병변에 국소 도포(구강 안쪽에 바르거나 삼키지 않으며, 심한 미란 부위에는 적용하지 않음) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">카네스텐</mark>](https://www.health.kr/drug/A11A1380A0031)<mark style="color:blue;">]</mark>
+* 구각 입술염에 적용; 구강 안쪽에 바르거나 삼키지 않으며, 심한 미란 부위에는 적용하지 않음
+* clotrimazole 크림 1% bid\~tid 구각의 피부 병변에 국소 도포 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">카네스텐</mark>](https://www.health.kr/drug/A11A1380A0031)<mark style="color:blue;">]</mark>
 * 침에 의한 maceration에는 petrolatum 또는 zinc oxide 등의 보호막제를 병행하고, 잘 맞지 않거나 닳은 틀니는 치과에서 조정
 * 세균성 소견이 뚜렷하거나 항진균제 반응이 불량할 때 도말·배양을 고려하고 mupirocin 또는 fusidic acid 크림을 선택적으로 추가 또는 교체
 * 재발성인 경우 병력에 따라 CBC, ferritin/iron, vitamin B12, folate 등을 선택적으로 평가
@@ -406,7 +407,7 @@ _Candida auri&#x73;_&#xC758; 내성·의료기관 감염관리와 무증상 집�
 ### <mark style="color:orange;">임상 근거</mark>
 
 * Pappas PG, et al. [Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the Infectious Diseases Society of America](https://doi.org/10.1093/cid/civ933). Clin Infect Dis 2016;62(4):e1-e50
-* Cornely OA, et al. [Global guideline for the diagnosis and management of candidiasis: an initiative of the ECMM in cooperation with ISHAM and ASM](https://doi.org/10.1016/S1473-3099%2824%2900749-7). Lancet Infect Dis 2025;25(5):e280-e293
+* Cornely OA, et al. [Global guideline for the diagnosis and management of candidiasis: an initiative of the ECMM in cooperation with ISHAM and ASM](https://doi.org/10.1016/S1473-3099\(24\)00749-7). Lancet Infect Dis 2025;25(5):e280-e293
   * 구강인두·식도 칸디다증은 부록 pp 141\~144 참조 ([부록 저자 공개본](https://www.researchgate.net/profile/Rosanne-Sprute/publication/389051456_Cornely_TLID_2025_Suppl_Global_guideline_for_the_diagnosis_and_management_of_candidiasis_an_initiapdf/data/67b300ef461fb56424dcc17f/Cornely-TLID-2025-Suppl-Global-guideline-for-the-diagnosis-and-management-of-candidiasis-an-initia.pdf))
 * Scheibler E, et al. [Stability and efficacy of combined nystatin and chlorhexidine against suspensions and biofilms of Candida albicans](https://doi.org/10.1016/j.archoralbio.2018.02.009). Arch Oral Biol 2018;89:70-76
 * Baldino MEL, et al. [Nystatin effect on chlorhexidine efficacy against Streptococcus mutans as planktonic cells and mixed biofilm with Candida albicans](https://doi.org/10.1007/s00784-021-04041-0). Clin Oral Investig 2022;26(1):633-642
