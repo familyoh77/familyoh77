@@ -402,7 +402,7 @@ class REEVAL caution
 * 효과 : 항염, 통증 완화, 치유 촉진
 * 치유될 때까지(보통 \~2주) 식후 및 취침 시 적용
 * triamcinolone : 0.1% 연고 1일 1\~수회 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오라메디연고</mark>](https://www.health.kr/drug/A11A0071B0011)<mark style="color:blue;">]</mark>; 0.025 ㎎ 부착정 1일 1\~2회 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아프타치정</mark>](https://www.health.kr/drug/A11AKP07L0147)<mark style="color:blue;">]</mark>
-  * 금기&#x20;
+  * 금기
     * <mark style="color:blue;">오라메디연고</mark> : 구강의 결핵성·바이러스성·화농성 감염증, 진균증, 매독, 수두, 비타민 C 결핍에 의한 치은염, 입주위 피부염, 주사
     * <mark style="color:blue;">아프타치정</mark> : 갈락토오스 불내성 등 유전 질환(유당을 함유하고 있음)
 * <mark style="background-color:red;">dexamethasone 구강용 연고 :</mark> 0.1% 1일 1\~수회 환부 도포 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">페리덱스연고</mark>](https://www.health.kr/drug/A11A3550A0152)<mark style="color:blue;">]</mark>
@@ -469,7 +469,7 @@ class REEVAL caution
   * RAS의 치유를 앞당긴다는 근거가 부족하여 routine 1차 치료로 권하지 않으며, 사용할 경우 병소에만 정확히 적용
 * amlexanox 5% 페이스트 : 미유통
 * diclofenac : 0.074% 액 1회 15 ㎖, 1일 2\~3회 원액 또는 희석하여 가글 후 뱉음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아프니벤큐액</mark>](https://www.health.kr/drug/2015081800005)<mark style="color:blue;">]</mark>
-  * RAS를 대상으로 한 0.074% 가글액의 통증 완화 효과는 입증되지 않음; <mark style="background-color:red;">효과가 보고된 대표 연구는 3% diclofenac + 2.5% hyaluronic acid 겔 제형임</mark>
+  * RAS를 대상으로 한 0.074% 가글액의 통증 완화 효과는 입증되지 않음; <mark style="background-color:red;">효과가 보고된 대표 연구는 '3% diclofenac + 2.5% hyaluronic acid' 겔 제형임</mark>
   * 금기 : aspirin 또는 다른 NSAID에 의한 천식·두드러기·비염 병력
 
 ### <mark style="color:orange;">헤르페스 잇몸구내염</mark>
@@ -485,10 +485,10 @@ class REEVAL caution
 * 재발성 병변은 전구 증상이 나타나자마자 시작할수록 효과가 좋음
   * 중증 초감염 또는 면역저하자에서는 병변이 진행한 뒤라도 투여 고려
   * 구순포진의 valacyclovir 1일 요법은 구진·수포·궤양 발생 후 시작한 경우 유효성이 확립되지 않음
-* 소아 중증 초감염&#x20;
+* 소아 중증 초감염
   * 증상 시작 72시간 이내라면 acyclovir 15 ㎎/㎏/회(최대 200 ㎎/회) 1일 5회 × 7일을 고려 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지나시드건조시럽</mark>](https://www.health.kr/drug/A11A1070A0295)<mark style="color:blue;">]</mark>(80 ㎎/㎖)
   * 허가 용법 : ≥2세 - 1회 200 ㎎, ＜2세 - 1회 100 ㎎, 1일 5회 × 5일(중증 초감염은 연장 가능)
-* 성인 초감염/첫 임상 발현&#x20;
+* 성인 초감염/첫 임상 발현
   * acyclovir 400 ㎎ tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">메노바</mark>](https://www.health.kr/drug/A11ABBBBB1184)<mark style="color:blue;">]</mark> 또는 valacyclovir 1 g bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">발트렉스</mark>](https://www.health.kr/drug/A11ACCCCC0036)<mark style="color:blue;">]</mark> × 7\~10일을 고려
   * <mark style="color:blue;">메노바정</mark>의 단순포진 치료 허가 용법은 200 ㎎씩 1일 5회 × 5일이며 중증 초발성 감염은 연장 가능
   * acyclovir 400 ㎎ tid는 문헌에 근거한 대체 용법으로 기본 허가 용법과 다름
@@ -510,7 +510,7 @@ class REEVAL caution
 * 전신 치료 (류마티스내과 협진) <mark style="color:$info;">\[Ann Rheum Dis 2026]</mark>
   * colchicine : 반복성 점막피부 병변의 일차 전신 치료로 고려; 특히 생식기 궤양·결절홍반에 효과가 있으며 용량·모니터링은 신·간기능과 병용약에 따라 개별화 <mark style="color:blue;">\[콜킨]</mark>
   * colchicine에 불응하거나 내약성이 없으면 apremilast 또는 TNF-α 억제제 등을 전문의가 고려
-  * apremilast : 베체트병 구강 궤양 감소에 근거가 있음 <mark style="color:$info;">\[NEJM 2019]</mark> <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오테리아</mark>](https://www.health.kr/drug/2024110500006)<mark style="color:blue;">]</mark>&#x20;
+  * apremilast : 베체트병 구강 궤양 감소에 근거가 있음 <mark style="color:$info;">\[NEJM 2019]</mark> <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오테리아</mark>](https://www.health.kr/drug/2024110500006)<mark style="color:blue;">]</mark>
     * 베체트병 구강 궤양은 허가 외 사용; 건선·건선성 관절염의 급여와 베체트병에서의 급여 적용을 구분
   * azathioprine, thalidomide, IFN-α 등 추가 치료는 장기 침범과 중증도에 따라 전문의가 선택
   * 점막피부 병변 조절을 위한 전신 스테로이드의 만성 사용은 피함
@@ -565,7 +565,7 @@ class REEVAL caution
 >
 > 약제 정보: [<mark style="color:blue;">아프타치 0.025 ㎎</mark>](https://www.health.kr/drug/A11AKP07L0147) · [<mark style="color:blue;">삼아탄툼액 0.15%</mark>](https://www.health.kr/drug/A11A0610A0166)
 >
-> _✽다발성·심한 통증일 때 부착형 triamcinolone + 국소 소염·진통 가글을 고려. 삼아탄툼액은 12세 이하 소아에는 적합하지 않음. 자극감이 있으면 소량의 물로 희석하고 의사의 감독 없이 7일 이상 연속 사용하지 않음._&#x20;
+> _✽다발성·심한 통증일 때 부착형 triamcinolone + 국소 소염·진통 가글을 고려. 삼아탄툼액은 12세 이하 소아에는 적합하지 않음. 자극감이 있으면 소량의 물로 희석하고 의사의 감독 없이 7일 이상 연속 사용하지 않음._
 
 > **처방례 3. 아프타 궤양 - 국소제 실패/심한 중증**
 >
