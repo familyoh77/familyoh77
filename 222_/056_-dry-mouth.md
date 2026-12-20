@@ -391,8 +391,8 @@ graph TD
 > **처방례 3. 쇼그렌병 동반 - 류마티스내과 협진 후**
 >
 > ```
-> 살라겐정  5 ㎎  1일 4회
 > 제로바액  40 ㎖/병  필요시 구강 또는 인후에 1~2회 직접 분무
+> 살라겐정  5 ㎎  1일 4회
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">살라겐정 5 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB2588) · [<mark style="color:blue;">제로바액 40 ㎖</mark>](https://www.health.kr/drug/2013011600008)

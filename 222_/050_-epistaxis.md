@@ -88,7 +88,9 @@
   * 비중격이 부드럽게 부풀어 오르며 파동이 느껴지면 즉시 의뢰
 * 코 변형은 초기 진찰에서 비중격 혈종 유무를 확인한 뒤 부종이 감소하는 시점에 재평가하며, 소아는 보통 외상 후 3\~7일 내 이비인후과 평가를 연결함
 
-### <mark style="color:orange;">전방 vs 후방 출혈 감별</mark>
+### <mark style="color:orange;">감별</mark>&#x20;
+
+#### <mark style="color:$primary;">전방 vs 후방 출혈</mark>
 
 <table data-search="false"><thead><tr><th width="127">항목</th><th>전방 출혈 (Anterior)</th><th>후방 출혈 (Posterior)</th></tr></thead><tbody><tr><td><strong>출혈 부위</strong></td><td>Kiesselbach's plexus</td><td>접형구개동맥 분지 (± Woodruff's plexus)</td></tr><tr><td><strong>빈도</strong></td><td>90~95%</td><td>5~10%</td></tr><tr><td><strong>연령</strong></td><td>모든 연령, 특히 소아·청소년</td><td>고령, 고혈압·동맥경화</td></tr><tr><td><strong>출혈 방향</strong></td><td>전방(콧구멍으로)</td><td>후방(인후로 넘어감)</td></tr><tr><td><strong>검사 소견</strong></td><td>전방 비경으로 출혈점 확인 가능</td><td>비경 검사에서 출혈점 보이지 않고 인후로 혈액 지속 유입</td></tr><tr><td><strong>혈역학적 영향</strong></td><td>대부분 경미하나 다량 출혈 가능</td><td>다량 출혈·흡인 위험이 상대적으로 큼</td></tr><tr><td><strong>처치</strong></td><td>압박·소작·전방 패킹</td><td>신속한 이비인후과 평가; 지속 다량 출혈이면 응급 의뢰·입원 처치</td></tr></tbody></table>
 
@@ -98,18 +100,18 @@
 **후방 출혈의 실제 출혈량 과소 평가 주의.** 후방 출혈은 겉으로 보이는 출혈보다 실제 출혈량이 훨씬 많을 수 있음. 혈액이 목 뒤로 넘어가 삼켜지면서 구역·구토·토혈이 나타날 수 있으며, 삼킨 혈액이 소화관을 통과하면서 흑색변으로 나타날 수도 있음. 고령·항응고제 복용자·흡인 위험 환자에서 특히 주의
 {% endhint %}
 
-### <mark style="color:orange;">출혈 상황별 감별 접근</mark>
+#### <mark style="color:$primary;">출혈 상황별 접근</mark>
 
 <table data-search="false"><thead><tr><th>상황</th><th>의심 상황</th><th>확인 사항</th><th>우선 조치</th></tr></thead><tbody><tr><td><strong>10~15분 압박에도 출혈 지속</strong></td><td>전방 출혈 지속 / 후방 출혈 가능</td><td>압박 위치, 출혈량, 활력징후, 항혈전제 여부</td><td>안정적인 소량 출혈은 국소 처치 진행; 다량 출혈·기도 위협·처치 역량 부족이면 즉시 의뢰</td></tr><tr><td><strong>피가 목 뒤로 계속 넘어감</strong></td><td>후방 출혈 의심 / 다량 전방 출혈 가능</td><td>삼키는 혈액량, 구토·흑색변, 고령/고혈압 여부</td><td>즉시 의뢰</td></tr><tr><td><strong>창백 + 어지럼 + 빈맥 동반</strong></td><td>상당한 혈액 손실</td><td>BP, HR, 실신 여부, Hb 필요성 판단</td><td>즉시 의뢰</td></tr><tr><td><strong>전방 패킹에도 출혈 지속</strong></td><td>후방 출혈 과소 평가</td><td>인후 혈류 지속 여부, 활력징후</td><td>즉시 의뢰</td></tr><tr><td><strong>외상 후 지속 출혈</strong></td><td>점막 손상 / 비중격 혈종 / 코뼈 골절·복합 손상</td><td>압박 반응·출혈량, 코 변형, 비중격 종창·파동, 코막힘, 복합 손상 징후</td><td>압박·국소 처치에도 지속되거나 다량 출혈·비중격 혈종·복합 손상 의심 시 즉시 의뢰; 지혈된 단순 코 변형은 부종 감소 후 재평가·이비인후과 평가</td></tr><tr><td><strong>항응고제 복용 중 반복 출혈</strong></td><td>항응고제 관련 출혈</td><td>•warfarin: 목표 INR과 비교<br>•DOAC: 마지막 복용·용량·신기능 확인</td><td>국소 지혈 우선, 항응고 처방의와 협의; 다량 출혈·지혈 실패 시 응급 의뢰</td></tr><tr><td><strong>한쪽 코에서 반복 출혈</strong></td><td>비강·비인두 종양 / 구조적 병변</td><td>코막힘, 체중감소, 얼굴 통증, 일측 중이 삼출, 경부 림프절, 청소년 남아 여부</td><td>이비인후과 의뢰, 비강 내시경 평가</td></tr><tr><td><strong>쉽게 멍 + 코피 반복 / 반복적 양측 코피</strong></td><td>혈소판 감소증 / VWD / HHT</td><td>발치 후 출혈, 월경 과다, 가족력, CBC/PT/aPTT, 입술·혀·손끝 모세혈관 확장</td><td>출혈 양상에 따른 혈액학적 검사; HHT 의심 시 비강·구강 모세혈관 확장 확인 및 전문 평가</td></tr><tr><td><strong>아침마다 반복되는 소량 코피</strong></td><td>점막 건조 / 보습 부족</td><td>겨울철·난방 환경, 가습기 사용 여부</td><td>식염수 분무·비강용 수용성 보습 겔 + 원인·습관 교정</td></tr><tr><td><strong>코 후빔 직후 출혈</strong></td><td>전방 비중격 출혈</td><td>소아 흔함, 손톱 길이, 습관 여부</td><td>교육 + 보습 + 소작 고려</td></tr></tbody></table>
 
-**HHT (유전성 출혈 모세혈관 확장증)**
+#### <mark style="color:$primary;">HHT (유전성 출혈 모세혈관 확장증)</mark>
 
 * **의심 단서** : 반복적·양측성 코피, 반복 코피 가족력 또는 입술·혀·손가락 끝 telangiectasia가 있으면 비강·구강 모세혈관 확장을 확인하고 필요시 의뢰함; 모든 단서가 함께 있어야 하는 것은 아님
 * **Curaçao 진단 기준** : ① 자발적·반복적 코피 ② 특징적 부위(입술, 구강, 손가락, 코)의 다발성 모세혈관 확장 ③ 내장 병변(위장관 모세혈관 확장 또는 폐·간·뇌·척수 동정맥 기형) ④ 1도 친족 HHT 가족력
   * 3개 이상이면 임상적으로 확진, 2개면 의증
   * 소아·젊은 환자는 기준을 충족하지 않아도 배제하지 않으며, HHT 가족력 등 상황에 따라 유전자 검사 평가를 의뢰함
 
-**JNA (청소년 비인두 혈관섬유종)**
+#### <mark style="color:$primary;">JNA (청소년 비인두 혈관섬유종)</mark>
 
 * 청소년 남아 반복 코피의 숨겨진 원인
 * **의심 단서** : 청소년 남아 + 일측성 반복 출혈 + 코막힘 (± 얼굴 충만감) → 신속한 이비인후과 평가·영상검사
