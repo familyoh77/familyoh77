@@ -110,54 +110,6 @@
 * 증상·병력·신체 검진 및 치료 반응으로 임상 진단
 * 지속적 비염 환자는 적응되어 증상을 과소 보고하는 경향이 있음 - 능동적 문진 필요
 
-### <mark style="color:orange;">AR vs 비-알레르기비염(NAR) 감별</mark> <a href="#ar-vs-nar" id="ar-vs-nar"></a>
-
-<table data-search="false"><thead><tr><th width="147">임상 특징</th><th>AR</th><th>NAR</th></tr></thead><tbody><tr><td><strong>발병 연령</strong></td><td>소아·청년기(대개 20세 이전)</td><td>성인기(대개 20세 이후)</td></tr><tr><td><strong>주요 악화 요인</strong></td><td>임상적으로 관련된 알레르겐 노출; 계절성 또는 통년성</td><td>온도·습도 변화, 냄새·연기·매연 등 자극 물질, 음식, 약물·호르몬 등; 지속성 또는 간헐성</td></tr><tr><td><strong>알레르기 가족력</strong></td><td>흔함</td><td>상대적으로 적음</td></tr><tr><td><strong>눈·코·인두 가려움</strong></td><td>흔하고 특징적</td><td>드묾</td></tr><tr><td><strong>발작성 재채기</strong></td><td>흔함</td><td>덜 현저하나 가능</td></tr><tr><td><strong>콧물</strong></td><td>수양성 콧물 흔함</td><td>흔함; 일부 표현형의 주증상</td></tr><tr><td><strong>코막힘·후비루</strong></td><td>가능</td><td>흔함</td></tr><tr><td><strong>코 점막 소견</strong></td><td>창백·부종이 흔하나 비특이적</td><td>정상·발적·부종 등 다양하며 단독 감별 불가</td></tr><tr><td><strong>알레르기 검사</strong></td><td>병력과 일치하는 피부단자검사 또는 혈청 특이 IgE 양성</td><td>대개 음성*</td></tr></tbody></table>
-
-> _\*양성이어도 증상과의 임상적 연관성이 없으면 비-알레르기성 원인 감별 지속. 음성이면서 전형적 항원 관련 증상이면 LAR 고려(비강 알레르겐 유발검사로 감별)_
-
-#### <mark style="color:$primary;">국소 알레르기비염(LAR) 감별</mark> <a href="#lar" id="lar"></a>
-
-* 정의 : 코 점막에서 국소적으로 알레르기 반응이 일어나지만, 전신 알레르기검사(피부단자검사·혈청 특이 IgE)는 음성인 상태
-* 의심 : 특정 알레르겐(집먼지진드기·꽃가루 등) 노출 시 재채기·수양성 콧물·가려움·결막 증상이 반복되나 전신 알레르기검사는 음성
-  * 다중 항원 동시검사(MAST 등)는 검사법·항원에 따라 민감도가 낮을 수 있으므로, 이 검사만 음성이면 피부단자검사 또는 단일 항원 특이 IgE 검사(ImmunoCAP 등)로 재확인
-  * 증상과 치료 반응이 AR과 거의 같으나, 검사 결과만 보면 NAR로 분류되기 쉬움
-* NAR과의 차이 : LAR은 특정 알레르겐 노출과 증상의 연관이 뚜렷하고, NAR은 온도·냄새 등 비특이적 자극이 주된 유발 인자임
-  * LAR과 AR에서도 비특이적 자극에 대한 코 과민반응이 나타날 수 있으므로, 이것만으로 LAR을 배제하지 않음
-* 확진 : 비강 알레르겐 유발검사(NAPT, Nasal Allergen Provocation Test) 양성
-  * 비강 분비물 특이 IgE는 보조적으로 활용할 수 있으나, 민감도와 표준화가 제한되어 단독으로 확진·배제하지 않음
-* 일차진료에서는 의심되면 AR에 준해 치료하고, 확진이나 면역요법이 필요하면 의뢰
-
-### <mark style="color:orange;">약물 유발성 비염 (Drug-induced Rhinitis)</mark> <a href="#drug-induced-rhinitis" id="drug-induced-rhinitis"></a>
-
-* 비-알레르기비염의 한 표현형으로, AR로 오인되거나 AR 치료 반응을 떨어뜨릴 수 있음 (☞ [비-알레르기비염](052_-non-allergic-rhinitis.md#drug-induced-rhinitis))
-* 고령 다약제 복용 환자에서 특히 주의; 치료 실패 또는 비전형 증상 시 복용 중인 약물 목록 전수 확인 권고
-* 약물 반동성 비염(Rhinitis Medicamentosa) : 비내 혈관수축제(oxymetazoline, xylometazoline 등)의 반복·장기간 사용에 따른 반동성 비충혈; 약물 유발성 비염의 가장 흔한 원인
-  * 사용 중단이 원칙이나 일시적 악화로 순응도가 낮음; 중단 시 INCS를 병용하면 반동성 충혈 완화에 도움 (☞ [약물 반동성 비염](052_-non-allergic-rhinitis.md#rhinitis-medicamentosa))
-  * 반동성 비충혈 예방을 위해 비내 혈관수축제 사용은 연속 3일 이내를 원칙으로 하고 길어도 5일을 넘기지 않음
-* 기타 원인 약물
-  * 교감신경 억제(신경성) : alpha-blocker(전립선비대증 치료에 사용되는 tamsulosin 등), methyldopa, reserpine - 비강 혈관의 교감신경 긴장이 줄어 혈관 확장·코막힘
-  * 혈관 확장 : phosphodiesterase-5 억제제(sildenafil 등), hydralazine
-  * 기타 항고혈압제 : beta-blocker(비충혈·코막힘), ACE 억제제(콧물·비강 자극)
-  * 국소 염증성 : 아스피린·NSAIDs - NERD/AERD의 비강 증상
-  * 원인 약물은 임의로 중단하지 않도록 하고 처방의와 조정을 협의
-
-{% hint style="info" %}
-**NERD / AERD** (NSAID or Aspirin-exacerbated respiratory disease)
-
-* 천식 및/또는 비용종 동반 만성 비부비동염 환자에서 아스피린·NSAIDs 복용 후 코막힘·천명·호흡곤란 등 호흡기 증상이 악화되는 질환
-* 전형적 형태(구 Samter's triad) : ① 비용종 동반 만성 비부비동염(코막힘, 후각 저하), ② 천식(기관지 과민), ③ 아스피린·NSAID 과민반응(복용 후 수 분\~수 시간 내 코막힘, 천명, 호흡곤란)의 세 요소가 함께 나타남
-* 기전 : COX-1 억제 → 아라키돈산이 lipoxygenase 경로로 쏠림 → cysteinyl leukotriene 과잉 생산 → 비강 점막과 기관지의 강력한 염증·수축 반응 유발; LTRA가 보조적으로 도움이 될 수 있으나, 근본 관리는 원인 약물 회피이며 전문가 판단 아래 아스피린 탈감작·생물학적 제제를 고려
-* 유병률 : 성인 천식의 약 7%, 중증 천식의 약 15%, 비용종 환자의 약 10% <mark style="color:$info;">\[JACI 2015]</mark>
-* COX-1 억제제 계열 전체가 위험. 선택적 COX-2 억제제(예: celecoxib)의 높은 내약성에 관한 임상 근거와 국내 품목허가는 구분함. 국내 [쎄레브렉스](https://www.health.kr/drug/A11ABBBBB1345)는 aspirin·다른 NSAID에 대한 천식·급성 비염·비측 폴립·혈관부종·두드러기 또는 알레르기 반응 병력 등이 금기이므로, 내약성 근거를 일반 진료에서의 처방 허용으로 해석하지 않음(☞ [통증](../220_/001_-pain.md)). 필요한 대체 약제 선택·유발시험 등은 알레르기 전문진료로 의뢰
-* acetaminophen은 내약성 연구에서 대체로 내약되지만 용량 의존적 교차반응이 가능하며 650\~1,000 ㎎뿐 아니라 드물게 저용량에서도 반응할 수 있음 <mark style="color:$info;">\[JACI 2022]</mark>. 국내 [타이레놀정500㎎](https://www.health.kr/drug/2021082400002)·[타이레놀8시간이알서방정](https://www.health.kr/drug/2022020300026)·[세토펜현탁액](https://www.health.kr/drug/A11A0610B0025) 등은 aspirin 천식 또는 그 병력이 투여 금기이므로, 1회 500 ㎎ 등 저용량으로 자동 대체하지 않음. 내약성 근거와 국내 제품 금기를 구분하고 진통제 선택은 전문적으로 평가(☞ [통증](../220_/001_-pain.md))
-* 비용종 환자나 천식 환자 내원 시 아스피린이나 소염 진통제 복용 후 코막힘이 심해지거나 숨이 찬 적이 있는지 확인
-{% endhint %}
-
-### <mark style="color:orange;">AR vs 부비동염 vs 비용종 감별</mark>
-
-<table data-search="false"><thead><tr><th width="131">핵심 포인트</th><th>알레르기비염</th><th>급성/만성 비부비동염</th><th>비용종 동반 만성 비부비동염</th></tr></thead><tbody><tr><td><strong>대표 증상</strong></td><td>재채기, 맑은 콧물, 코가려움증, 코막힘</td><td>코막힘·분비물과 안면 통증/압박감 또는 후각 저하</td><td>지속적 코막힘, 후각 저하</td></tr><tr><td><strong>콧물 성상</strong></td><td>맑고 수양성</td><td>점액성·농성 가능; 색만으로 세균성 여부 판단 불가</td><td>콧물·후비루 가능</td></tr><tr><td><strong>재채기·가려움</strong></td><td>흔하고 특징적</td><td>비전형적</td><td>비전형적</td></tr><tr><td><strong>눈 증상</strong></td><td>결막 가려움·눈물·충혈 흔함</td><td>알레르기 동반 시 가능</td><td>알레르기 동반 시 가능</td></tr><tr><td><strong>후각 저하</strong></td><td>코막힘이 심하면 가능</td><td>가능</td><td>매우 흔함</td></tr><tr><td><strong>안면 통증·발열</strong></td><td>비전형적</td><td>급성 비부비동염에서 가능; 만성에서는 가변적</td><td>통증·발열은 비전형적이며 다른 원인 평가</td></tr><tr><td><strong>증상 패턴</strong></td><td>계절성/노출 관련, 반복적</td><td>급성은 감기 후 악화 가능; 만성은 ≥12주</td><td>서서히 진행하는 만성 경과</td></tr><tr><td><strong>비내시경/진찰</strong></td><td>창백·부종 점막이 흔하나 비특이적</td><td>중비도 농성 분비물·점막 부종 등</td><td>양측성의 창백하고 반투명한 종물</td></tr><tr><td><strong>편측 증상</strong></td><td>드묾</td><td>치성 원인·종양·이물 등 감별</td><td>편측 종물은 종양 등 감별 필요</td></tr><tr><td><strong>주요 치료</strong></td><td>INCS, 항히스타민제</td><td>비강 세척·INCS; 항생제는 세균성 기준 충족 시</td><td>INCS 중심; 중증·불응 시 이비인후과 평가</td></tr></tbody></table>
-
 ### <mark style="color:orange;">검사</mark>
 
 * 일반 검사(routine lab) : 말초혈액 호산구 수, 혈청 총 IgE, 비강 분비물 호산구 도말 등이 있으나 진단적 가치가 낮아 일상적으로 시행하지 않음
@@ -199,6 +151,58 @@
   * 비염 진단의 절단값이나 치료 단계 조정의 단독 기준으로 사용하지 않음
 
 ✽ 스마트폰 앱(예: [MASK-air](https://www.mask-air.com/)) 같은 디지털 도구도 일상 자가 모니터링에 활용 가능
+
+### <mark style="color:orange;">감별</mark> <a href="#ar-vs-nar" id="ar-vs-nar"></a>
+
+#### <mark style="color:$primary;">AR vs 비-알레르기비염(NAR)</mark>  <a href="#ar-vs-nar" id="ar-vs-nar"></a>
+
+<table data-search="false"><thead><tr><th width="147">임상 특징</th><th>AR</th><th>NAR</th></tr></thead><tbody><tr><td><strong>발병 연령</strong></td><td>소아·청년기(대개 20세 이전)</td><td>성인기(대개 20세 이후)</td></tr><tr><td><strong>주요 악화 요인</strong></td><td>임상적으로 관련된 알레르겐 노출; 계절성 또는 통년성</td><td>온도·습도 변화, 냄새·연기·매연 등 자극 물질, 음식, 약물·호르몬 등; 지속성 또는 간헐성</td></tr><tr><td><strong>알레르기 가족력</strong></td><td>흔함</td><td>상대적으로 적음</td></tr><tr><td><strong>눈·코·인두 가려움</strong></td><td>흔하고 특징적</td><td>드묾</td></tr><tr><td><strong>발작성 재채기</strong></td><td>흔함</td><td>덜 현저하나 가능</td></tr><tr><td><strong>콧물</strong></td><td>수양성 콧물 흔함</td><td>흔함; 일부 표현형의 주증상</td></tr><tr><td><strong>코막힘·후비루</strong></td><td>가능</td><td>흔함</td></tr><tr><td><strong>코 점막 소견</strong></td><td>창백·부종이 흔하나 비특이적</td><td>정상·발적·부종 등 다양하며 단독 감별 불가</td></tr><tr><td><strong>알레르기 검사</strong></td><td>병력과 일치하는 피부단자검사 또는 혈청 특이 IgE 양성</td><td>대개 음성*</td></tr></tbody></table>
+
+> _\*양성이어도 증상과의 임상적 연관성이 없으면 비-알레르기성 원인 감별 지속. 음성이면서 전형적 항원 관련 증상이면 LAR 고려(비강 알레르겐 유발검사로 감별)_
+
+##### <mark style="color:cyan;">국소 알레르기비염(LAR) 감별</mark> <a href="#lar" id="lar"></a>
+
+* 정의 : 코 점막에서 국소적으로 알레르기 반응이 일어나지만, 전신 알레르기검사(피부단자검사·혈청 특이 IgE)는 음성인 상태
+* 의심 : 특정 알레르겐(집먼지진드기·꽃가루 등) 노출 시 재채기·수양성 콧물·가려움·결막 증상이 반복되나 전신 알레르기검사는 음성
+  * 다중 항원 동시검사(MAST 등)는 검사법·항원에 따라 민감도가 낮을 수 있으므로, 이 검사만 음성이면 피부단자검사 또는 단일 항원 특이 IgE 검사(ImmunoCAP 등)로 재확인
+  * 증상과 치료 반응이 AR과 거의 같으나, 검사 결과만 보면 NAR로 분류되기 쉬움
+* NAR과의 차이 : LAR은 특정 알레르겐 노출과 증상의 연관이 뚜렷하고, NAR은 온도·냄새 등 비특이적 자극이 주된 유발 인자임
+  * LAR과 AR에서도 비특이적 자극에 대한 코 과민반응이 나타날 수 있으므로, 이것만으로 LAR을 배제하지 않음
+* 확진 : 비강 알레르겐 유발검사(NAPT, Nasal Allergen Provocation Test) 양성
+  * 비강 분비물 특이 IgE는 보조적으로 활용할 수 있으나, 민감도와 표준화가 제한되어 단독으로 확진·배제하지 않음
+* 일차진료에서는 의심되면 AR에 준해 치료하고, 확진이나 면역요법이 필요하면 의뢰
+
+#### <mark style="color:$primary;">약물 유발성 비염 (Drug-induced Rhinitis)</mark> <a href="#drug-induced-rhinitis" id="drug-induced-rhinitis"></a>
+
+* 비-알레르기비염의 한 표현형으로, AR로 오인되거나 AR 치료 반응을 떨어뜨릴 수 있음 (☞ [비-알레르기비염](052_-non-allergic-rhinitis.md#drug-induced-rhinitis))
+* 고령 다약제 복용 환자에서 특히 주의; 치료 실패 또는 비전형 증상 시 복용 중인 약물 목록 전수 확인 권고
+* 약물 반동성 비염(Rhinitis Medicamentosa) : 비내 혈관수축제(oxymetazoline, xylometazoline 등)의 반복·장기간 사용에 따른 반동성 비충혈; 약물 유발성 비염의 가장 흔한 원인
+  * 사용 중단이 원칙이나 일시적 악화로 순응도가 낮음; 중단 시 INCS를 병용하면 반동성 충혈 완화에 도움 (☞ [약물 반동성 비염](052_-non-allergic-rhinitis.md#rhinitis-medicamentosa))
+  * 반동성 비충혈 예방을 위해 비내 혈관수축제 사용은 연속 3일 이내를 원칙으로 하고 길어도 5일을 넘기지 않음
+* 기타 원인 약물
+  * 교감신경 억제(신경성) : alpha-blocker(전립선비대증 치료에 사용되는 tamsulosin 등), methyldopa, reserpine - 비강 혈관의 교감신경 긴장이 줄어 혈관 확장·코막힘
+  * 혈관 확장 : phosphodiesterase-5 억제제(sildenafil 등), hydralazine
+  * 기타 항고혈압제 : beta-blocker(비충혈·코막힘), ACE 억제제(콧물·비강 자극)
+  * 국소 염증성 : 아스피린·NSAIDs - NERD/AERD의 비강 증상
+  * 원인 약물은 임의로 중단하지 않도록 하고 처방의와 조정을 협의
+
+{% hint style="info" %}
+**NERD / AERD** (NSAID or Aspirin-exacerbated respiratory disease)
+
+* 천식 및/또는 비용종 동반 만성 비부비동염 환자에서 아스피린·NSAIDs 복용 후 코막힘·천명·호흡곤란 등 호흡기 증상이 악화되는 질환
+* 전형적 형태(구 Samter's triad) : ① 비용종 동반 만성 비부비동염(코막힘, 후각 저하), ② 천식(기관지 과민), ③ 아스피린·NSAID 과민반응(복용 후 수 분\~수 시간 내 코막힘, 천명, 호흡곤란)의 세 요소가 함께 나타남
+* 기전 : COX-1 억제 → 아라키돈산이 lipoxygenase 경로로 쏠림 → cysteinyl leukotriene 과잉 생산 → 비강 점막과 기관지의 강력한 염증·수축 반응 유발; LTRA가 보조적으로 도움이 될 수 있으나, 근본 관리는 원인 약물 회피이며 전문가 판단 아래 아스피린 탈감작·생물학적 제제를 고려
+* 유병률 : 성인 천식의 약 7%, 중증 천식의 약 15%, 비용종 환자의 약 10% <mark style="color:$info;">\[JACI 2015]</mark>
+* COX-1 억제제 계열 전체가 위험. 선택적 COX-2 억제제(예: celecoxib)의 높은 내약성에 관한 임상 근거와 국내 품목허가는 구분함. 국내 [쎄레브렉스](https://www.health.kr/drug/A11ABBBBB1345)는 aspirin·다른 NSAID에 대한 천식·급성 비염·비측 폴립·혈관부종·두드러기 또는 알레르기 반응 병력 등이 금기이므로, 내약성 근거를 일반 진료에서의 처방 허용으로 해석하지 않음(☞ [통증](../220_/001_-pain.md)). 필요한 대체 약제 선택·유발시험 등은 알레르기 전문진료로 의뢰
+* acetaminophen은 내약성 연구에서 대체로 내약되지만 용량 의존적 교차반응이 가능하며 650\~1,000 ㎎뿐 아니라 드물게 저용량에서도 반응할 수 있음 <mark style="color:$info;">\[JACI 2022]</mark>. 국내 [타이레놀정500㎎](https://www.health.kr/drug/2021082400002)·[타이레놀8시간이알서방정](https://www.health.kr/drug/2022020300026)·[세토펜현탁액](https://www.health.kr/drug/A11A0610B0025) 등은 aspirin 천식 또는 그 병력이 투여 금기이므로, 1회 500 ㎎ 등 저용량으로 자동 대체하지 않음. 내약성 근거와 국내 제품 금기를 구분하고 진통제 선택은 전문적으로 평가(☞ [통증](../220_/001_-pain.md))
+* 비용종 환자나 천식 환자 내원 시 아스피린이나 소염 진통제 복용 후 코막힘이 심해지거나 숨이 찬 적이 있는지 확인
+{% endhint %}
+
+#### <mark style="color:$primary;">AR vs 부비동염 vs 비용종</mark>
+
+<table data-search="false"><thead><tr><th width="131">핵심 포인트</th><th>알레르기비염</th><th>급성/만성 비부비동염</th><th>비용종 동반 만성 비부비동염</th></tr></thead><tbody><tr><td><strong>대표 증상</strong></td><td>재채기, 맑은 콧물, 코가려움증, 코막힘</td><td>코막힘·분비물과 안면 통증/압박감 또는 후각 저하</td><td>지속적 코막힘, 후각 저하</td></tr><tr><td><strong>콧물 성상</strong></td><td>맑고 수양성</td><td>점액성·농성 가능; 색만으로 세균성 여부 판단 불가</td><td>콧물·후비루 가능</td></tr><tr><td><strong>재채기·가려움</strong></td><td>흔하고 특징적</td><td>비전형적</td><td>비전형적</td></tr><tr><td><strong>눈 증상</strong></td><td>결막 가려움·눈물·충혈 흔함</td><td>알레르기 동반 시 가능</td><td>알레르기 동반 시 가능</td></tr><tr><td><strong>후각 저하</strong></td><td>코막힘이 심하면 가능</td><td>가능</td><td>매우 흔함</td></tr><tr><td><strong>안면 통증·발열</strong></td><td>비전형적</td><td>급성 비부비동염에서 가능; 만성에서는 가변적</td><td>통증·발열은 비전형적이며 다른 원인 평가</td></tr><tr><td><strong>증상 패턴</strong></td><td>계절성/노출 관련, 반복적</td><td>급성은 감기 후 악화 가능; 만성은 ≥12주</td><td>서서히 진행하는 만성 경과</td></tr><tr><td><strong>비내시경/진찰</strong></td><td>창백·부종 점막이 흔하나 비특이적</td><td>중비도 농성 분비물·점막 부종 등</td><td>양측성의 창백하고 반투명한 종물</td></tr><tr><td><strong>편측 증상</strong></td><td>드묾</td><td>치성 원인·종양·이물 등 감별</td><td>편측 종물은 종양 등 감별 필요</td></tr><tr><td><strong>주요 치료</strong></td><td>INCS, 항히스타민제</td><td>비강 세척·INCS; 항생제는 세균성 기준 충족 시</td><td>INCS 중심; 중증·불응 시 이비인후과 평가</td></tr></tbody></table>
+
+###
 
 ***
 
