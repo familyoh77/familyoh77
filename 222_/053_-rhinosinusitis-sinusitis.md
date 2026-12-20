@@ -13,7 +13,7 @@
 ### <mark style="color:orange;">분류</mark>
 
 * Acute rhinosinusitis (ARS) : ≤4주
-  * Acute bacterial rhinosinusitis (ABRS) : ARS 중 세균 감염으로 추정되는 경우(☞ 아래 「세균 감염(ABRS) 임상 진단」)
+  * Acute bacterial rhinosinusitis (ABRS) : ARS 중 세균 감염으로 추정되는 경우(☞ 아래 「세균 감염(ABRS)」)
 * Subacute rhinosinusitis : ＞4주, ＜12주; ARS 또는 CRS에 준해 임상적으로 개별 판단
 * Chronic rhinosinusitis (CRS) : ≥12주
 * Recurrent acute rhinosinusitis (RARS) : ABRS가 연 4회 이상 발생하고 각 episode 사이에는 무증상
@@ -45,7 +45,16 @@
 * 전신 질환 : 조절되지 않는 당뇨병, 백혈구 감소, 스테로이드 장기 사용, GERD, sarcoidosis, granulomatosis with polyangiitis(GPA), eosinophilic granulomatosis with polyangiitis(EGPA), cystic fibrosis
 * 치과 질환 : 치성 부비동염(상악 치아의 치근단 감염이 상악동염 유발)
 
-## <mark style="color:green;">임상 양상 및 진단</mark>
+## <mark style="color:green;">임상 양상</mark>
+
+* 주요 증상 : 농성 비루(전방 또는 후방), 코막힘, 안면 통증·압박감, 후각 저하
+  * 발열, 두통, 치통, 기침, 피로감 등이 동반될 수 있음
+
+### <mark style="color:orange;">부위별 부비동염 특징</mark>
+
+<table><thead><tr><th width="189">부위</th><th>특징적 증상</th></tr></thead><tbody><tr><td><strong>Maxillary sinusitis</strong></td><td>협부·치아 통증/압박감; 전두부 두통 동반 가능</td></tr><tr><td><strong>Ethmoidal sinusitis</strong></td><td>눈 사이 내안각 부위 통증/압박감, 안와로 방사; maxillary sinusitis에 동반 발생이 흔함</td></tr><tr><td><strong>Frontal sinusitis</strong></td><td>전두부 통증/압통; 눈썹 내측 끝 아래 orbital roof 촉지 시 통증 유발</td></tr><tr><td><strong>Sphenoidal sinusitis</strong></td><td>머리 중앙/vertex 두통; 단독 또는 pansinusitis의 일부로 발생; 진단 지연 시 두개내 합병증 위험</td></tr></tbody></table>
+
+* 통증 위치만으로 침범 부비동을 정확히 판별할 수 없으며, 위 소견은 가능성을 시사할 뿐 진단 기준은 아님
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
@@ -72,17 +81,18 @@
 * 12주 이상 지속되는 코막힘·비루·후각 저하 `CRS`
 * 큰 폐쇄성 비용종, 합병증이 없는 mucocele 또는 수술이 필요할 수 있는 구조적 병변 의심
 
-### <mark style="color:orange;">임상 진단</mark>
+## <mark style="color:green;">진단</mark>
 
-#### <mark style="color:$primary;">급성 비부비동염 임상 진단</mark>
+### <mark style="color:orange;">진단 기준</mark>
+
+#### <mark style="color:$primary;">급성 비부비동염</mark>
 
 * 성인에서 다음을 모두 충족하고 증상 기간이 ≤4주이면 ARS로 임상 진단 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>
   1. 농성 비루(전방 또는 후방)
   2. 다음 중 하나 이상 : ① 코막힘, ② 안면 통증 또는 압박감
 * 후각 저하, 발열, 두통, 치통, 기침, 피로감 등은 진단을 보조하지만 단독으로 ARS를 진단하지 않음
-* 다른 코 증상 없이 안면 통증·두통만 있으면 편두통·삼차신경통·측두하악관절 장애를 우선 감별
 
-#### <mark style="color:$primary;">세균 감염(ABRS) 임상 진단</mark>
+#### <mark style="color:$primary;">세균 감염(ABRS)</mark>
 
 * 다음 중 하나 이상 해당 시 ABRS로 임상 진단(배양 확인이 아닌 추정 진단)
   1. 농성 비루, 코막힘, 안면 통증 등 ARS 증상이 호전 없이 ≥10일 지속
@@ -105,13 +115,9 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
   3. 악화형 : 초기 호전 후 비루·주간 기침·발열이 새로 발생하거나 악화(double worsening)
 * 치료(☞ 아래 「소아 ABRS 치료」)
 
-#### <mark style="color:$primary;">부위별 부비동염 특징</mark>
+### <mark style="color:orange;">감별</mark>
 
-<table><thead><tr><th width="189">부위</th><th>특징적 증상</th></tr></thead><tbody><tr><td><strong>Maxillary sinusitis</strong></td><td>협부·치아 통증/압박감; 전두부 두통 동반 가능</td></tr><tr><td><strong>Ethmoidal sinusitis</strong></td><td>눈 사이 내안각 부위 통증/압박감, 안와로 방사; maxillary sinusitis에 동반 발생이 흔함</td></tr><tr><td><strong>Frontal sinusitis</strong></td><td>전두부 통증/압통; 눈썹 내측 끝 아래 orbital roof 촉지 시 통증 유발</td></tr><tr><td><strong>Sphenoidal sinusitis</strong></td><td>머리 중앙/vertex 두통; 단독 또는 pansinusitis의 일부로 발생; 진단 지연 시 두개내 합병증 위험</td></tr></tbody></table>
-
-* 통증 위치만으로 침범 부비동을 정확히 판별할 수 없으며, 위 소견은 가능성을 시사할 뿐 진단 기준은 아님
-
-#### <mark style="color:$primary;">증상에 따른 감별</mark>
+#### <mark style="color:$primary;">증상에 따른 구분</mark>
 
 **코 분비물**
 
@@ -137,9 +143,8 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 **통증**
 
 * 분비물·후각 저하 동반 → 비부비동염
-* 다른 코 증상 없이 통증만 → 비부비동염 가능성 낮음; 편두통·삼차신경통·측두하악관절 장애 고려
 
-#### <mark style="color:$primary;">ABRS vs 편두통 감별</mark>
+#### <mark style="color:$primary;">ABRS vs 편두통</mark>
 
 * "이마·눈 주위 두통 = 부비동염"으로 착각하기 쉬움 - 편두통이 부비동염으로 오진되는 경우가 흔함
 
@@ -147,19 +152,6 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 
 * 코 증상(농성 비루·후각 저하) 없이 두통·안면 통증만 있는 경우 ABRS 가능성 낮음 - 편두통·삼차신경통을 우선 고려
 * 편두통에서도 맑은 비루·코막힘이 동반될 수 있으므로, 이러한 코 증상이 있다는 것만으로 편두통을 배제하지 않음
-
-#### <mark style="color:$primary;">비부비동염 주요 진단 오류</mark>
-
-* 편두통을 부비동염으로 오진 : 코 증상 없는 두통 → 편두통 우선 고려
-* 편측 증상에서 종양 놓침 : 편측 막힘·출혈·분비물 → 영상 검사 및 의뢰
-* 치성 부비동염 간과 : 편측 상악동염 + 악취 비루 → 치과 평가 및 dental CT/CBCT 또는 부비동 CT 고려
-* 초록색 콧물을 곧 세균 감염으로 판단 : 색깔로 감별 불가 - 10일 기준과 중증도 감안
-* CRS에 반복 단기 항생제 : CRS는 단순한 지속 세균 감염으로 설명되지 않는 만성 염증 질환 - 비내 스테로이드 장기 유지가 핵심
-* 합병증 없는 ARS에 CT 남용 : CT를 일상적으로 시행하지 않음; 치료 실패 시 진단, 순응도, 다른 원인, 합병증을 먼저 재평가한 뒤 필요하면 시행
-* ABRS 기준 미충족 시 항생제 처방 : 10일 기준, severe onset, double worsening 확인 후 처방
-* 알레르기비염을 반복 부비동염으로 오인 : 맑은 비루·재채기·양측 코막힘 → 알레르기 검사
-* Aspirin 과민 + 비용종에서 비선택적 COX-1 억제 NSAID 처방 : AERD/NERD에서는 회피하고, 진통제 대안·aspirin 탈감작 여부는 전문적으로 평가
-* 면역 저하자 ARS에서 진균 감염 간과 : 당뇨·이식·HIV → 침습성 진균성 비부비동염 배제
 
 ### <mark style="color:orange;">검사</mark>
 
@@ -175,6 +167,19 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 * MRI : 액체·염증·종양 감별에 유리; 두개내·안와 합병증 의심 시
 * 비강 내시경 : 치료 실패 또는 CRS에서 구조적 원인 확인
   * RARS : 각 episode가 ABRS 기준을 충족하고, 적어도 한 번은 내시경 또는 CT로 염증이 확인되어야 함. 증상이 가장 심할 때 내시경을 시행 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>
+
+### <mark style="color:orange;">주요 진단 오류</mark>
+
+* 편두통을 부비동염으로 오진 : 코 증상 없는 두통 → 편두통 우선 고려
+* 편측 증상에서 종양 놓침 : 편측 막힘·출혈·분비물 → 영상 검사 및 의뢰
+* 치성 부비동염 간과 : 편측 상악동염 + 악취 비루 → 치과 평가 및 dental CT/CBCT 또는 부비동 CT 고려
+* 초록색 콧물을 곧 세균 감염으로 판단 : 색깔로 감별 불가 - 10일 기준과 중증도 감안
+* CRS에 반복 단기 항생제 : CRS는 단순한 지속 세균 감염으로 설명되지 않는 만성 염증 질환 - 비내 스테로이드 장기 유지가 핵심
+* 합병증 없는 ARS에 CT 남용 : CT를 일상적으로 시행하지 않음; 치료 실패 시 진단, 순응도, 다른 원인, 합병증을 먼저 재평가한 뒤 필요하면 시행
+* ABRS 기준 미충족 시 항생제 처방 : 10일 기준, severe onset, double worsening 확인 후 처방
+* 알레르기비염을 반복 부비동염으로 오인 : 맑은 비루·재채기·양측 코막힘 → 알레르기 검사
+* Aspirin 과민 + 비용종에서 비선택적 COX-1 억제 NSAID 처방 : AERD/NERD에서는 회피하고, 진통제 대안·aspirin 탈감작 여부는 전문적으로 평가
+* 면역 저하자 ARS에서 진균 감염 간과 : 당뇨·이식·HIV → 침습성 진균성 비부비동염 배제
 
 ***
 
@@ -247,6 +252,8 @@ flowchart TD
 * 합병증 없이 치료된 비부비동염에 대한 추가 평가는 불필요
 * 약물 및 비약물 치료제 ☞ [알레르기비염](051_-allergic-rhinitis.md#management) 챕터
 
+## <mark style="color:green;">비-약물 치료</mark>
+
 ### <mark style="color:orange;">비강 세척 (Nasal Saline Irrigation)</mark>
 
 * 점막 보습·점액 배출 촉진·자극 물질 제거에 도움
@@ -255,6 +262,8 @@ flowchart TD
 * 고장성 식염수(hypertonic saline, 2\~3%) : 일부 연구에서 등장성보다 증상 개선이 컸으나 결과가 일관되지 않으며 작열감·자극감이 더 흔함; 환자 선호와 내약성에 따라 선택
 * 대용량 세척에는 증류수·멸균수 또는 팔팔 끓는 상태로 1분 이상 유지한 뒤 식힌 물만 사용하고, 수돗물을 그대로 사용하지 않음
 * 세척 방법 (☞ [알레르기비염](051_-allergic-rhinitis.md#saline-irrigation))
+
+## <mark style="color:green;">약물 치료</mark>
 
 ### <mark style="color:orange;">코 울혈 제거제 (Decongestants)</mark>
 
@@ -364,6 +373,15 @@ flowchart TD
   * 크라비트 신기능별 용량(제품 허가 기준) : CrCl ＞80 ㎖/min은 500 ㎎ qd; 신장애 시 초회 500 ㎎, 이후 CrCl 20\~80 ㎖/min [250 ㎎](https://www.health.kr/drug/A11AOOOOO7622) qd, CrCl 10\~19 ㎖/min 및 혈액·복막투석 환자는 250 ㎎ q48h. CrCl ＜10 ㎖/min이면서 투석 중이 아닌 환자의 용량은 허가 용량표에 별도로 제시되지 않음
   * 금기 및 병용 금기 ☞ 아래 처방례 4
 
+#### <mark style="color:$primary;">치료 실패 시 조치</mark>
+
+* 항생제 시작 후 3\~5일 내 호전되지 않거나 언제든 악화하면 재평가 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>
+* 복약 순응도와 ABRS 진단을 재확인하고 편두통·치성 감염·알레르기비염·종양 등 다른 원인 및 안와/두개내 합병증 배제
+* ABRS가 재확인되면 초기 약제의 항균 범위를 고려하여 항생제 변경
+  * amoxicillin 사용 중 실패한 경우에는 amoxicillin/clav. 등으로 변경 고려
+* 반복 실패·면역 저하·비전형적 경과에서는 내시경 유도 배양 및 감수성 검사, CT, 이비인후과 의뢰 고려
+* 증상이 서서히 호전 중이라는 이유만으로 항생제를 10\~14일 자동 연장하지 않음
+
 #### <mark style="color:$primary;">지침별 권고와 근거</mark>
 
 * <mark style="color:$info;">**\[AAO-HNSF 2025]**</mark> : amoxicillin 단독 또는 amoxicillin/clav.를 1차로 5\~7일 사용
@@ -388,15 +406,6 @@ flowchart TD
   * 90일 이내 이차 감염 : 복합제에서 더 흔함 - 효모균 감염 1.1% vs 0.8%, _C. difficile_ 감염 0.04% vs 0.02%(절대위험 차이는 작음)
   * 한계 : 무작위시험이 아니며 세균학적 확진 자료가 없고, 최근 항생제 사용·입원 환자는 제외됨; ≥65세·중증·내성 고위험군 또는 소아에 일괄 적용하지 않음
   * 연구의 복합제 용량은 875/125 ㎎ bid로, 위 표의 용량과 다름
-
-### <mark style="color:orange;">치료 실패 시 조치</mark>
-
-* 항생제 시작 후 3\~5일 내 호전되지 않거나 언제든 악화하면 재평가 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>
-* 복약 순응도와 ABRS 진단을 재확인하고 편두통·치성 감염·알레르기비염·종양 등 다른 원인 및 안와/두개내 합병증 배제
-* ABRS가 재확인되면 초기 약제의 항균 범위를 고려하여 항생제 변경
-  * amoxicillin 사용 중 실패한 경우에는 amoxicillin/clav. 등으로 변경 고려
-* 반복 실패·면역 저하·비전형적 경과에서는 내시경 유도 배양 및 감수성 검사, CT, 이비인후과 의뢰 고려
-* 증상이 서서히 호전 중이라는 이유만으로 항생제를 10\~14일 자동 연장하지 않음
 
 ### <mark style="color:orange;">소아 ABRS 치료</mark>
 
@@ -525,15 +534,15 @@ flowchart TD
   * 급성 침습성 진균성 비부비동염과 allergic fungal rhinosinusitis는 별도 전문 치료 영역
 * 약물 및 비약물 치료제 ☞ [알레르기비염](051_-allergic-rhinitis.md#management) 챕터
 
+## <mark style="color:green;">비-약물 치료</mark>
+
+### <mark style="color:orange;">비강 세척</mark>
+
+* 대용량(약 240 ㎖) 식염수 비강 세척을 1일 1\~2회 장기간 유지
+* 세척액의 안전 기준과 등장성·고장성 식염수 선택 ☞ 위 급성 비부비동염의 「비강 세척」
+* 세척 방법 (☞ [알레르기비염](051_-allergic-rhinitis.md#saline-irrigation))
+
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
-
-### <mark style="color:orange;">항생제</mark>
-
-* 안정된 CRS에 경험적 항생제를 routine으로 사용하지 않음 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>
-* 급성 세균성 악화, 치성 부비동염, 안와/두개내 합병증 등 감염이 명확한 상황에서만 임상 양상과 배양 결과에 따라 선택
-* 저용량 장기 macrolide를 일률적으로 사용하지 않음
-  * MACRO 무작위시험에서 비내 치료에 추가한 3개월 clarithromycin은 위약 대비 6개월 삶의 질을 유의하게 개선하지 못함 <mark style="color:$info;">\[Lancet 2025]</mark>
-  * 일부 non-type 2/저호산구성 CRSsNP에서의 선별적 효과는 여전히 불확실함; 내성·QT 연장 등 위해를 고려하여 전문의가 제한적으로 판단
 
 ### <mark style="color:orange;">스테로이드</mark>
 
@@ -577,9 +586,17 @@ flowchart TD
   2. 적절한 FESS 후 재발하거나 반복적인 전신 스테로이드·재수술이 필요
   3. CRSwNP와 조절되지 않는 천식 또는 AERD가 동반
 
-### <mark style="color:orange;">치료 실패 시 조치</mark>
+### <mark style="color:orange;">항생제</mark>
 
-* aspirin-exacerbated respiratory disease, allergic fungal rhinosinusitis 고려
+* 안정된 CRS에 경험적 항생제를 routine으로 사용하지 않음 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>
+* 급성 세균성 악화, 치성 부비동염, 안와/두개내 합병증 등 감염이 명확한 상황에서만 임상 양상과 배양 결과에 따라 선택
+* 저용량 장기 macrolide를 일률적으로 사용하지 않음
+  * MACRO 무작위시험에서 비내 치료에 추가한 3개월 clarithromycin은 위약 대비 6개월 삶의 질을 유의하게 개선하지 못함 <mark style="color:$info;">\[Lancet 2025]</mark>
+  * 일부 non-type 2/저호산구성 CRSsNP에서의 선별적 효과는 여전히 불확실함; 내성·QT 연장 등 위해를 고려하여 전문의가 제한적으로 판단
+
+## <mark style="color:green;">조절되지 않을 때</mark>
+
+* AERD, allergic fungal rhinosinusitis 고려
 * 필요시 부비동 CT·비강 내시경; 종양·진균성 질환·두개내 합병증이 의심될 때 MRI 고려
 * 비내 스테로이드 및 식염수 비강 세척 지속
 * 급성 세균성 악화가 객관적으로 의심될 때만 내시경 유도 배양 및 항생제 고려
@@ -762,21 +779,36 @@ flowchart TD
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* Payne SC, et al. Clinical Practice Guideline: Adult Sinusitis Update. Otolaryngol Head Neck Surg. 2025;173(Suppl 1):S1-S56. - 성인 ABRS 진단·주의 관찰·항생제 및 CRS 관리 [https://doi.org/10.1002/ohn.1344](https://doi.org/10.1002/ohn.1344)
-* <mark style="color:$info;">\[JAMA 2026a]</mark> Savage TJ, et al. Amoxicillin-Clavulanate vs Amoxicillin for Acute Sinusitis in Adults. JAMA. 2026;335(19):1694-1705. - 미국 18\~64세 외래 급성 부비동염 환자의 amoxicillin 단독·복합제 비교 후향적 코호트 연구 [https://doi.org/10.1001/jama.2025.26902](https://doi.org/10.1001/jama.2025.26902)
-* <mark style="color:$info;">\[JAMA 2026b]</mark> Fan J, Alexander JT. Diagnosis and Management of Acute Rhinosinusitis in Adults. JAMA. Published online October 28, 2026. - AAO-HNSF 2025 성인 급성 비부비동염 지침 요약·해설; 세부 권고는 원 지침과 대조 [https://doi.org/10.1001/jama.2026.16552](https://doi.org/10.1001/jama.2026.16552)
-* Shin JJ, et al. Clinical Practice Guideline: Surgical Management of Chronic Rhinosinusitis. Otolaryngol Head Neck Surg. 2025;172(Suppl 2):S1-S47. - 수술 의뢰·수술 전 치료의 개별화 [https://doi.org/10.1002/ohn.1287](https://doi.org/10.1002/ohn.1287)
-* Fokkens WJ, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020). Rhinology. 2020;58(Suppl S29):1-464. - CRS 정의·표현형·치료 경로 [https://www.epos2020.eu/Documents/supplement\_29.pdf](https://www.epos2020.eu/Documents/supplement_29.pdf)
-* Fokkens WJ, et al. EPOS/EUFOREA update on indication and evaluation of Biologics in Chronic Rhinosinusitis with Nasal Polyps 2023. Rhinology. 2023;61(3):194-202. - 생물학적 제제 선정·반응 평가 [https://doi.org/10.4193/Rhin22.489](https://doi.org/10.4193/Rhin22.489)
-* Chow AW, et al. IDSA clinical practice guideline for acute bacterial rhinosinusitis in children and adults. Clin Infect Dis. 2012;54(8):e72-e112. - 중증 발병 기준·고용량 항생제·치료 실패 평가 [https://doi.org/10.1093/cid/cis370](https://doi.org/10.1093/cid/cis370)
-* Wald ER, et al. Clinical practice guideline for the diagnosis and management of acute bacterial sinusitis in children aged 1 to 18 years. Pediatrics. 2013;132(1):e262-e280. - 소아 진단·관찰·항생제 치료 [https://publications.aap.org/pediatrics/article/132/1/e262/31288/](https://publications.aap.org/pediatrics/article/132/1/e262/31288/)
-* Lee H. 소아 급성부비동염의 진단과 치료. J Korean Med Assoc. 2018;61(2):125-129. - 2016년 국내 소아 급성 상기도 감염 항생제 사용지침의 부비동염 항생제 선택·용량·기간 [https://doi.org/10.5124/jkma.2018.61.2.125](https://doi.org/10.5124/jkma.2018.61.2.125)
-* NICE. Sinusitis (acute): antimicrobial prescribing (NG79). 2017. - 대증 치료·비내 스테로이드·임신 중 항생제 선택; 영국 권고와 국내 허가 구분 [https://www.nice.org.uk/guidance/ng79](https://www.nice.org.uk/guidance/ng79)
-* 질병관리청. 2026 급성 상기도 감염 항생제 적정사용을 위한 실무지침. 2026. - 성인 급성 부비동염의 항생제 투여 시점·선택·치료 기간(doxycycline 제외) [https://www.kdca.go.kr/bbs/kdca/263/307007/download.do](https://www.kdca.go.kr/bbs/kdca/263/307007/download.do)
-* Philpott C, et al. The clinical effectiveness of clarithromycin versus endoscopic sinus surgery for adults with chronic rhinosinusitis with and without nasal polyps (MACRO): a pragmatic, multicentre, three-arm, randomised, placebo-controlled phase 4 trial. Lancet. 2025;406(10506):926-939. - 장기 clarithromycin의 일률적 사용을 지지하지 않는 무작위시험 [https://doi.org/10.1016/S0140-6736(25)01248-6](https://doi.org/10.1016/S0140-6736\(25\)01248-6)
-* American Academy of Pediatrics, Committee on Infectious Diseases. Red Book: 2024-2027 Report of the Committee on Infectious Diseases. 33rd ed. Systems-Based Treatment Table: Acute sinusitis. - 소아 급성 세균성 비부비동염의 항생제 선택 및 5\~7일 치료기간. [https://publications.aap.org/redbook/book/755/chapter/14074070/Systems-Based-Treatment-Table](https://publications.aap.org/redbook/book/755/chapter/14074070/Systems-Based-Treatment-Table)
-* CDC. [How to Safely Rinse Sinuses](https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html) - 비강 세척용 물의 안전한 준비
-* Khan DA, et al. Drug allergy: A 2022 practice parameter update. J Allergy Clin Immunol. 2022;150(6):1333-1393. - AERD에서의 진통제 선택 및 중증 지연형 약물 과민반응 평가. [https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Drug-Allergy-2022.pdf](https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Drug-Allergy-2022.pdf)
+* Payne SC, et al. [Clinical Practice Guideline: Adult Sinusitis Update](https://doi.org/10.1002/ohn.1344). Otolaryngol Head Neck Surg 2025;173(Suppl 1):S1-S56
+  * 성인 ABRS 진단·주의 관찰·항생제 및 CRS 관리
+* <mark style="color:$info;">\[JAMA 2026a]</mark> Savage TJ, et al. [Amoxicillin-Clavulanate vs Amoxicillin for Acute Sinusitis in Adults](https://doi.org/10.1001/jama.2025.26902). JAMA 2026;335(19):1694-1705
+  * 미국 18\~64세 외래 급성 부비동염 환자의 amoxicillin 단독·복합제 비교 후향적 코호트 연구
+* <mark style="color:$info;">\[JAMA 2026b]</mark> Fan J, Alexander JT. [Diagnosis and Management of Acute Rhinosinusitis in Adults](https://doi.org/10.1001/jama.2026.16552). JAMA 2026 (온라인 출판 2026-10-28)
+  * AAO-HNSF 2025 성인 급성 비부비동염 지침 요약·해설; 세부 권고는 원 지침과 대조
+* Shin JJ, et al. [Clinical Practice Guideline: Surgical Management of Chronic Rhinosinusitis](https://doi.org/10.1002/ohn.1287). Otolaryngol Head Neck Surg 2025;172(Suppl 2):S1-S47
+  * 수술 의뢰·수술 전 치료의 개별화
+* Fokkens WJ, et al. [European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020)](https://www.epos2020.eu/Documents/supplement_29.pdf). Rhinology 2020;58(Suppl S29):1-464
+  * CRS 정의·표현형·치료 경로
+* Fokkens WJ, et al. [EPOS/EUFOREA update on indication and evaluation of Biologics in Chronic Rhinosinusitis with Nasal Polyps 2023](https://doi.org/10.4193/Rhin22.489). Rhinology 2023;61(3):194-202
+  * 생물학적 제제 선정·반응 평가
+* Chow AW, et al. [IDSA clinical practice guideline for acute bacterial rhinosinusitis in children and adults](https://doi.org/10.1093/cid/cis370). Clin Infect Dis 2012;54(8):e72-e112
+  * 중증 발병 기준·고용량 항생제·치료 실패 평가
+* Wald ER, et al. [Clinical practice guideline for the diagnosis and management of acute bacterial sinusitis in children aged 1 to 18 years](https://publications.aap.org/pediatrics/article/132/1/e262/31288/). Pediatrics 2013;132(1):e262-e280
+  * 소아 진단·관찰·항생제 치료
+* Lee H. [소아 급성부비동염의 진단과 치료](https://doi.org/10.5124/jkma.2018.61.2.125). J Korean Med Assoc 2018;61(2):125-129
+  * 2016년 국내 소아 급성 상기도 감염 항생제 사용지침의 부비동염 항생제 선택·용량·기간
+* NICE. [Sinusitis (acute): antimicrobial prescribing (NG79)](https://www.nice.org.uk/guidance/ng79). 2017
+  * 대증 치료·비내 스테로이드·임신 중 항생제 선택; 영국 권고와 국내 허가 구분
+* 질병관리청. [2026 급성 상기도 감염 항생제 적정사용을 위한 실무지침](https://www.kdca.go.kr/bbs/kdca/263/307007/download.do). 2026
+  * 성인 급성 부비동염의 항생제 투여 시점·선택·치료 기간(doxycycline 제외)
+* Philpott C, et al. [The clinical effectiveness of clarithromycin versus endoscopic sinus surgery for adults with chronic rhinosinusitis with and without nasal polyps (MACRO): a pragmatic, multicentre, three-arm, randomised, placebo-controlled phase 4 trial](https://doi.org/10.1016/S0140-6736\(25\)01248-6). Lancet 2025;406(10506):926-939
+  * 장기 clarithromycin의 일률적 사용을 지지하지 않는 무작위시험
+* American Academy of Pediatrics, Committee on Infectious Diseases. [Red Book: 2024-2027 Report of the Committee on Infectious Diseases, 33rd ed. - Systems-Based Treatment Table: Acute sinusitis](https://publications.aap.org/redbook/book/755/chapter/14074070/Systems-Based-Treatment-Table)
+  * 소아 급성 세균성 비부비동염의 항생제 선택 및 5\~7일 치료 기간
+* CDC. [How to Safely Rinse Sinuses](https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html)
+  * 비강 세척용 물의 안전한 준비
+* Khan DA, et al. [Drug allergy: A 2022 practice parameter update](https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Drug-Allergy-2022.pdf). J Allergy Clin Immunol 2022;150(6):1333-1393
+  * AERD에서의 진통제 선택 및 중증 지연형 약물 과민반응 평가
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
