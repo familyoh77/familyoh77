@@ -73,16 +73,17 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 심한 호흡곤란(뚜렷한 흉벽 함몰·비익 확장 등), 청색증 또는 산소포화도 저하 `폐렴` `중증 하기도 감염`
+* 심한 호흡곤란(뚜렷한 흉벽 함몰·비익 확장 등), 청색증 또는 현저한 산소포화도 저하 `폐렴` `중증 하기도 감염`
 * 소아의 무호흡(보호자가 관찰한 경우 포함) `세기관지염` `하기도 감염`
 * 의식 변화, 경련, 쇼크 소견 `패혈증` `중추신경계 감염`
 * 심한 두통과 목 강직, 특히 발열·의식 변화 또는 신경학적 이상 동반 `중추신경계 감염`
+* 압박해도 사라지지 않는 자반성 발진 또는 빠르게 퍼지는 점상출혈·자반, 특히 발열·전신 상태 악화 동반 `수막구균 감염` `패혈증`
 * 안구운동 통증·제한, 복시, 시력 저하, 안구돌출을 동반한 안와 주위 부종·발적 `안와연조직염`
 * 이마 부종 또는 심한 전두부 두통을 동반한 비부비동염 증상 `Pott's puffy tumor` `두개내 합병증`
 * 급격한 침 흘림, 삼킴곤란, 흡기성 협착음 또는 호흡곤란 `후두개염` `심경부 감염`
 * 다량 객혈 또는 호흡곤란·혈역학적 불안정을 동반한 객혈 `폐렴` `폐결핵`
 * 코 이물이 단추형 전지 또는 자석으로 의심됨 `점막 괴사` `비중격 천공`
-* 생후 3개월 미만 영아에서 38℃ 이상 발열
+* 생후 3개월 미만 영아에서 38℃ 이상 발열 `중증 세균 감염`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
@@ -90,11 +91,12 @@
 * 고열이 3\~4일 이상 지속되거나 전신 상태가 뚜렷하게 악화 `세균성 합병증` `인플루엔자`
 * 생후 3개월 이상 6개월 미만 영아에서 39℃ 이상 발열 `중증 세균 감염`
 * 중증 호흡곤란·저산소증 없이 나타난 빈호흡, 국소 수포음, 흉막성 흉통 또는 새로 생긴 천명 `폐렴` `천식 악화`
-* 소아에서 경도의 호흡 노력 증가 또는 수유량 감소(평소 섭취량의 50\~75%로 감소) `세기관지염` `하기도 감염`
-* 소량 객혈(피 섞인 가래 포함) `폐렴` `폐결핵` (☞ [객혈](../220_/008_-hemoptysis.md))
+* 즉각 조치 기준에 해당하지 않으나 산소포화도가 지속적으로 저하된 경우 `하기도 감염`
+* 소아에서 경도의 호흡 노력 증가 또는 수유량 감소(평소의 75% 이하) `세기관지염` `하기도 감염`
+* 호흡·혈역학적으로 안정된 환자의 소량 객혈(피 섞인 가래 포함) `폐렴` `폐결핵` (☞ [객혈](../220_/008_-hemoptysis.md))
 * 만성 심폐질환자의 기저질환 악화(평소보다 숨참, 부종 증가, 흡입제 사용 증가 등) `COPD 악화` `천식 악화` `심부전 악화`
 * 심한 귀 통증·이루 `급성 중이염`
-* 갑작스러운 청력 저하, 특히 편측성·이명 동반 `돌발성 난청`
+* 외이·중이 원인으로 설명되지 않는 갑작스러운 청력 저하(3일 이내 발생, 발병 후 30일 이내), 특히 편측성·이명 동반 `돌발성 난청`
 * 심한 일측 인후통, 개구장애, 목젖 편위, 웅얼거리는 음성 `편도주위농양`
 * 소아의 편측 악취성 콧물 `코 이물`
 
@@ -153,9 +155,9 @@
 
 ### <mark style="color:orange;">감별</mark>
 
-<table data-search="false"><thead><tr><th width="120">질환</th><th>감별에 도움이 되는 양상</th><th>확인 사항</th></tr></thead><tbody><tr><td><strong>인플루엔자</strong></td><td>갑작스러운 발병, 발열·오한·근육통·두통 등 전신 증상이 현저</td><td>유행 상황, 고위험군, 항바이러스 치료 가능 시 검사 고려; 신속항원검사 음성만으로 배제하지 않음</td></tr><tr><td><strong>COVID-19</strong></td><td>감기와 임상적으로 구분되지 않을 수 있음</td><td>유행·노출력, 고위험군, 항바이러스 치료 가능 시 검사 고려</td></tr><tr><td><strong>알레르기비염</strong></td><td>코·눈 가려움, 반복적 재채기, 수양성 콧물; 발열 없음</td><td>계절성·노출 연관성과 반복 경과</td></tr><tr><td><strong>급성 세균성 비부비동염</strong></td><td>10일 이상 무호전 또는 호전 후 재악화; 농성 비루와 코막힘/안면 통증</td><td>안구·신경학적 합병증 소견</td></tr><tr><td><strong>급성 기관지염</strong></td><td>기침이 주 증상이며 흔히 2~3주 지속</td><td>폐렴을 시사하는 활력징후·국소 폐 소견 배제</td></tr><tr><td><strong>백일해</strong></td><td>발작적 기침, 흡기성 whoop, 기침 후 구토; 초기에는 감기와 유사</td><td>지속 기간, 접촉력, 예방접종력</td></tr><tr><td><strong>인두염/편도염</strong></td><td>인후통이 주 증상; 기침·콧물 동반 시 바이러스성 가능성이 높음</td><td>GAS 평가 기준 및 필요시 신속항원검사</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="120">질환</th><th>감별에 도움이 되는 양상</th><th>확인 사항</th></tr></thead><tbody><tr><td><strong>인플루엔자</strong></td><td>갑작스러운 발병, 발열·오한·근육통·두통 등 전신 증상이 현저</td><td>유행 상황, 고위험군, 항바이러스 치료 가능 시 신속항원검사 또는 분자진단검사 고려; 신속항원검사 음성만으로 배제하지 않음</td></tr><tr><td><strong>COVID-19</strong></td><td>감기와 임상적으로 구분되지 않을 수 있음</td><td>유행·노출력, 고위험군, 항바이러스 치료 가능 시 검사 고려</td></tr><tr><td><strong>알레르기비염</strong></td><td>코·눈 가려움, 반복적 재채기, 수양성 콧물; 발열 없음</td><td>계절성·노출 연관성과 반복 경과</td></tr><tr><td><strong>급성 세균성 비부비동염</strong></td><td>10일 이상 무호전 또는 호전 후 재악화; 농성 비루와 코막힘/안면 통증</td><td>안구·신경학적 합병증 소견</td></tr><tr><td><strong>급성 기관지염</strong></td><td>기침이 주 증상이며 흔히 2~3주 지속</td><td>폐렴을 시사하는 활력징후·국소 폐 소견 배제</td></tr><tr><td><strong>백일해</strong></td><td>발작적 기침, 흡기성 whoop, 기침 후 구토; 초기에는 감기와 유사</td><td>지속 기간, 접촉력, 예방접종력</td></tr><tr><td><strong>인두염/편도염</strong></td><td>인후통이 주 증상; 기침·콧물 동반 시 바이러스성 가능성이 높음</td><td>GAS 평가 기준 및 필요시 신속항원검사</td></tr></tbody></table>
 
-<p align="center"><em><mark style="color:$info;">Ref. Treatment of the Common Cold. AFP 2019;100(5); CDC Common Cold</mark></em></p>
+<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Treatment of the Common Cold. AFP 2019;100(5); CDC Common Cold)</mark></em></p>
 
 * [기침](../220_/006_-cough.md)
 * 편측의 피가 섞인 악취가 나는 콧물 → 코 이물
@@ -213,7 +215,7 @@ flowchart TD
 * 원칙적으로 대증 치료 : 휴식, 적절한 영양 및 갈증·손실량에 맞춘 수분 섭취
 * 항히스타민제, 코 울혈 제거제, 진해제 등은 효과가 제한적이므로 연령·기저질환·병용약을 확인하고 가장 불편한 증상 1\~2개에만 단기간 사용
   * 약물 치료는 전체 이환 기간을 거의 단축하지 못하고 부작용 우려가 있음
-* 감기 증상 완화 목적으로 비내 또는 전신 스테로이드를 일상적으로 사용하지 않음 <mark style="color:$info;background-color:red;">\[Cochrane 2015b]</mark>
+* 감기 증상 완화 목적으로 비내 또는 전신 스테로이드를 일상적으로 사용하지 않음 <mark style="color:$info;">\[Cochrane 2015b]</mark>
   * 동반 알레르기비염·천식은 해당 질환에 따라 치료
 * 단순 감기에는 항생제가 효과 없고 일반적인 감기 바이러스를 대상으로 한 특이 항바이러스제도 없음
 * 인플루엔자나 COVID-19가 의심되고 항바이러스 치료 대상이 될 수 있는 환자는 조기에 검사·평가
@@ -232,7 +234,7 @@ flowchart TD
   * 1\~2제 이내로 구성; 효과 근거가 낮고 부작용이 우려되는 경우 사용하지 않음
   * 단순 감기에는 항생제를 사용하지 않으며, 세균성 합병증 등 별도 적응증이 있을 때만 사용
   * OTC 자가 치료 가능 항목(식염수 코 세척, 꿀, 해열진통제 등)은 환자에게 안내
-* **환자 기대 관리** : 진료 시 미리 <mark style="background-color:red;">안내하여</mark> 항생제 요구를 줄임
+* **환자 기대 관리** : 진료 시 미리 안내하여 항생제 요구를 줄임
   * "대개 2\~3일째 증상이 가장 심하고, 이후 서서히 나아집니다."
   * "콧물이 누렇게 변하는 것은 정상적인 경과이며, 항생제가 필요한 신호가 아닙니다."
   * "기침은 다른 증상이 나은 뒤에도 감기 시작 후 2\~3주까지 계속될 수 있습니다."
@@ -242,7 +244,7 @@ flowchart TD
 **임상 Pitfalls - 흔한 오류**
 
 * **농성 콧물 = 항생제 필요 ❌** - 감기의 정상 경과이며 세균 감염 지표가 아님
-* **5일 이상 감기 → 항생제 ❌** - 세균성 비부비동염은 10일 이상 무호전, 호전 후 재악화(double worsening) 또는 중증 발병 양상(39℃ 이상 발열과 농성 비루가 소아 3일, 성인 3\~4일 이상 연속)으로 판단하며, 중증 발병은 10일을 기다리지 않고 조기에 평가
+* **5일 이상 감기 → 항생제 ❌** - 세균성 비부비동염은 10일 이상 무호전, 호전 후 재악화(double worsening) 또는 중증 발병 양상(☞ 위 「합병증」)으로 판단하며, 중증 발병은 10일을 기다리지 않고 조기에 평가
 * **기침 2주 = 폐렴 ❌** - 기침 기간만으로 폐렴을 진단하거나 항생제를 처방하지 않음. 활력징후·SpO₂·국소 폐 소견을 평가하고 폐렴이 의심되면 흉부 X선 등 적절한 영상검사를 시행; 숙련된 환경에서는 폐초음파도 대안이 될 수 있음. 영상검사 때문에 중증 환자의 치료·이송을 지연하지 않음. 고령자는 기침·발열 없이 전신 쇠약·식욕 저하 등으로 나타날 수 있음 <mark style="color:$info;">\[ATS 2025; NICE NG250]</mark>
 * **발열 없음 = 바이러스성 확실 ❌** - 세균 감염·합병증도 발열 없이 발현 가능 (특히 고령자)
 * **비내 코 울혈 제거제 장기 사용 ❌** - 연속 3일 이내를 원칙으로 하고, 길어도 5일을 넘기지 않아야 반동성 비염을 예방
@@ -252,7 +254,7 @@ flowchart TD
 
 {% hint style="info" %}
 **지연 처방 전략 (Delayed Prescription)**\
-단순 감기에는 항생제를 처방하지 않음. 급성 세균성 비부비동염 등 항생제 적응증 가능성이 있으나 관찰이 안전하고 추적이 보장되는 경우에만 지연 처방을 고려. 시작 조건과 재평가 시점을 명확히 안내해야 하며, 2023 Cochrane 검토에서 항생제 실제 사용률은 즉시 처방 93%, 지연 처방 29%, 무처방 13%였음. 환자 만족도는 지연 처방과 즉시 처방에서 비슷했으며, 지연 처방은 무처방보다 다소 높았음
+단순 감기에는 항생제를 처방하지 않음. 급성 세균성 비부비동염 등 항생제 적응증 가능성이 있으나 관찰이 안전하고 추적이 보장되는 경우에만 지연 처방을 고려. 시작 조건과 재평가 시점을 명확히 안내해야 하며, 2023 Cochrane 검토에서 항생제 실제 사용률은 즉시 처방 93%, 지연 처방 29%, 무처방 13%였음. 환자 만족도는 지연 처방과 즉시 처방에서 비슷했으며, 지연 처방은 무처방보다 다소 높았음 <mark style="color:$info;">\[Cochrane 2023]</mark>
 {% endhint %}
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
@@ -262,12 +264,13 @@ flowchart TD
   * 가습기 사용 시 위생 관리 필수, 뜨거운 증기 흡입은 효과가 불확실하고 화상 위험이 있어 피함
 * 식염수 코 분무 또는 세척 : 일시적 증상 완화 가능 (☞ [알레르기비염](../222_/051_-allergic-rhinitis.md#saline-irrigation))
   * 시판 비강세척용 분말을 제품 설명서대로 희석하는 방법을 우선 권고함
-  * 직접 만들 때는 팔팔 끓는 상태로 1분 이상 유지한 뒤 식힌 물(또는 증류수·멸균수) 200 ㎖에 첨가물 없는 정제 소금 약 2 g을 녹임. 수돗물을 그대로 사용하지 않고, 세척 기구는 사용 후 씻어 완전히 말림
+  * 직접 만들 때는 물 200 ㎖에 첨가물 없는 정제 소금 약 2 g을 녹임
+  * 시판 분말 희석과 직접 조제에 모두 증류수·멸균수 또는 팔팔 끓는 상태로 1분 이상 유지한 뒤 식힌 물을 사용하고, 수돗물을 그대로 쓰지 않음; 세척 기구는 사용 후 씻어 완전히 말림
   * 6세 이하 소아에서 고장성 식염수 점비가 감기 기간을 단축할 가능성을 보인 RCT가 있으나 예비 결과임 <mark style="color:$info;">\[Eur Respir J 2024]</mark>
 * 꿀 : 야간 기침 완화; ≥1세에서 사용 (＜1세 영아 보툴리즘 위험으로 금기); 취침 전 2.5\~10 ㎖ 고려
-  * 2018 Cochrane 검토와 이후 연구에서 소아의 기침 빈도·중증도 및 수면을 일부 개선할 가능성이 있으나 근거 확실성은 낮음\~중등도임; 성인에서는 근거 제한적
+  * 2018 Cochrane 검토와 이후 연구에서 소아의 기침 빈도·중증도 및 수면을 일부 개선할 가능성이 있으나 근거 확실성은 낮음\~중등도임; 성인에서는 근거 제한적 <mark style="color:$info;">\[Cochrane 2018]</mark>
 * 수액 치료 : 탈수가 없으면 이득이 입증되지 않았고, 주사 관련 합병증, 수분 과부하(심부전·신부전·고령자), 저나트륨혈증(특히 소아) 등 위해와 비용이 있어 권고하지 않음
-  * 탈수 또는 경구 섭취 곤란이 있으면 원인(인플루엔자·폐렴·기저질환 악화 등)을 평가하면서 등장성 수액으로 교정함; 영양불량·알코올 사용 장애가 있으면 thiamine 보충을 고려
+  * 탈수 또는 경구 섭취 곤란이 있으면 원인(인플루엔자·폐렴·기저질환 악화 등)과 탈수 정도를 평가하고 가능한 경우 경구 수분 보충을 우선함; 중증 탈수이거나 경구 보충이 충분하지 않으면 등장성 정맥 수액으로 교정함; 영양불량·알코올 사용 장애가 있으면 thiamine 보충을 고려
   * 비타민·미네랄 등을 혼합한 이른바 영양 수액은 감기 회복을 앞당긴다는 근거가 없으며, 고용량 비타민 C 정맥 투여는 신결석·옥살산 신병증, G6PD 결핍 환자의 용혈 위험이 있어 권고하지 않음
 
 ### <mark style="color:orange;">예방</mark>
@@ -286,12 +289,12 @@ flowchart TD
 * 감기 기침에 대하여 일관된 강력한 효과를 보이는 진해제는 없으나, 일부 환자에서 증상 완화 목적의 선택적 사용은 가능함
   * codeine : 성인 급성 기침 연구에서 위약 대비 유익이 입증되지 않음 <mark style="color:$info;">\[NICE NG120]</mark>
     * dihydrocodeine 복합제 역시 단순 감기에서 유익이 확립되지 않았으며 부작용·의존성·호흡 억제 위험을 고려하여 일상적 사용은 비권고
-  * dextromethorphan : 성인에서 단회 투여 후 수 시간 동안 기침 빈도를 소폭(약 12\~36%) 줄였다는 연구가 있으나 일관되지 않음; 소아에서는 위약 대비 효과가 확인되지 않음 <mark style="color:$info;">\[Cochrane 2014]</mark>
+  * dextromethorphan : 성인에서 단회 투여 후 수 시간 동안 기침 횟수가 위약 대비 약 19\~36% 감소했다는 연구가 있으나 효과가 일관되지 않고 근거 확실성은 매우 낮음; 소아에서는 위약 대비 효과가 확인되지 않음 <mark style="color:$info;">\[Cochrane 2014]</mark>
   * levodropropizine : 일부 메타분석에서 긍정적 결과
 * 항히스타민제 : 코 분비물과 상기도 자극이 기침에 관여할 수 있으나, 항히스타민제는 기침 증상 개선에 도움이 되지 않는다는 제한적 근거가 있음 <mark style="color:$info;">\[NICE NG120]</mark>
   * 콧물·재채기가 특히 불편한 성인에서 1세대를 단기간 선택적으로 고려
 * 기관지확장제 : 단순 감기 기침에 routine으로 사용하지 않으며, 천명·기관지경련 또는 객관적 기류 제한이 확인된 경우 해당 질환에 따라 사용
-* [진해거담제 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901\&sno=1\&mtgMtrRegSno=0022) : 경구 진해거담제는 허가 범위 내에서 상기도감염에 시럽제 포함 2종까지 인정(예외 기준은 고시 확인); 급여 인정이 병용을 권한다는 뜻은 아님
+* [진해거담제 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901&sno=1&mtgMtrRegSno=0022) : 경구 진해거담제는 허가 범위 내에서 상기도 질환에 시럽제 포함 2종까지 인정(예외 기준은 고시 확인); 급여 인정이 병용을 권한다는 뜻은 아님
 
 #### <mark style="color:$primary;">중추성</mark>
 
@@ -321,7 +324,7 @@ flowchart TD
   * 금기 (두 제품 공통) : 수유부, 녹내장, 전립선비대 등 하부요로폐색성 질환, MAO 억제제 복용 중 또는 중단 후 2주 이내 등
   * <mark style="color:blue;">\[코푸시럽]</mark> 10 ㎖ 중 : dihydrocodeine 5 ㎎/methylephedrine 13.1 ㎎/chlorpheniramine 1.5 ㎎/ammonium chloride 0.1 g; 성인 1회 20 ㎖ tid\~qid
   * <mark style="color:blue;">\[코데닝]</mark> : dihydrocodeine 5 ㎎/methylephedrine 17.5 ㎎/chlorpheniramine 1.5 ㎎/guaifenesin 50 ㎎; 2T tid
-  * 두 제품 모두 methylephedrine(교감신경흥분제)과 chlorpheniramine을 함유하므로 pseudoephedrine이나 다른 항히스타민제와 병용하지 않음
+  * 두 제품 모두 methylephedrine(교감신경흥분제)과 chlorpheniramine을 함유함; pseudoephedrine 등 다른 교감신경흥분제, 다른 진해거담제·감기약·항히스타민제·진정제와 병용하지 않음
 
 #### <mark style="color:$primary;">비중추성</mark>
 
@@ -335,7 +338,7 @@ flowchart TD
 * 소아 : 10\~20 ㎏은 18 ㎎(3 ㎖) tid, 20\~30 ㎏은 30 ㎎(5 ㎖) tid, 최소 6시간 간격
   * 소아 단순 감기에서는 routine 사용하지 않음
 * 성인 서방정 : <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레보케어 CR</mark>](https://www.health.kr/drug/2017041300005)<mark style="color:blue;">]</mark> 90 ㎎/T bid; 쪼개거나 부수지 않고 그대로 삼킴
-* 금기 : 기관지 점액 분비 증가·점액섬모기능 이상, 중증 간장애
+* 금기 : 기관지 점액 분비 증가·점액섬모기능 이상, 중증 간장애, 임부·수유부 등
   * 2세 미만은 근거가 부족하고 허가사항상 신중 투여 대상이므로 일반 감기 대증 처방에 사용하지 않음
   * 중증 심부전·중증 신부전 및 고령자는 신중 투여
 * 부작용 : 졸음, 어지러움, 집중력 저하, 위장관 증상; 드물게 아나필락시스
@@ -345,6 +348,7 @@ flowchart TD
 * 기전 : 거담·기관지 이완 작용이 제안
 * 효과 : 급성 감기 기침의 임상 근거는 제한적
 * <mark style="color:blue;">\[</mark>[<mark style="color:blue;">푸로스판시럽</mark>](https://www.health.kr/drug/2019102300030)<mark style="color:blue;">]</mark> 7 ㎎/㎖; 성인 및 15세 이상 5 ㎖ tid 또는 7.5 ㎖ bid, 최대 15 ㎖/d(추출물 105 ㎎/d); 6\~14세 5 ㎖ bid, 2\~5세 2.5 ㎖ bid (용량은 추출물 기준임)
+  * 과당불내성 환자 금기; 2세 미만에서는 꼭 필요한 경우가 아니면 투여하지 않음
 
 **Benzonatate**
 
@@ -360,8 +364,9 @@ flowchart TD
 * 효과 : 감기 기침에 대한 근거는 제한적
 * 허가 적응증 : 비염·부비동염·비인후염에 의한 후비루 및 급·만성기관지염에 의한 기침
 * 부작용 : 두통, 어지러움, 구역; 때때로 불면, 심계항진 등
-* 크산틴계 약물 과민증 또는 중증 이상반응 병력은 금기; <mark style="background-color:red;">경련, 소화성 궤양 병력, 고혈압·빈맥성 부정맥·울혈성 심부전·심근경색, 간장애 등</mark>에서는 신중 투여
-* <mark style="color:blue;">\[</mark>[<mark style="color:blue;">애니코프</mark>](https://www.health.kr/drug/A11AKP08G4675)<mark style="color:blue;">]</mark> 300 ㎎/C; 1C bid
+* 크산틴계 약물 과민증 또는 중증 이상반응 병력은 금기; 경련, 소화성 궤양 병력, 고혈압·빈맥성 부정맥·울혈성 심부전·심근경색, 간장애 등에서는 신중 투여
+* <mark style="color:blue;">\[</mark>[<mark style="color:blue;">애니코프</mark>](https://www.health.kr/drug/A11AKP08G4675)<mark style="color:blue;">]</mark> 300 ㎎/C; 성인 1C bid
+* 18세 미만 및 70세 초과에서는 안전성·유효성 미확립
 
 **β2-agonist**
 
@@ -373,7 +378,7 @@ flowchart TD
 **Ipratropium**
 
 * 흡입 ipratropium <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아트로벤트흡입액유디비</mark>](https://www.health.kr/drug/A11ABBBBB1384)<mark style="color:blue;">]</mark>은 단순 감기 또는 일반적인 감염 후 기침의 1차 치료가 아님
-* 기관지경련 등 실제 적응 질환이 확인된 경우 허가사항과 보험기준에 따라 사용 (☞ [하기도 증기흡입치료 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20170825\&sno=2\&mtgMtrRegSno=0031))
+* 기관지경련 등 실제 적응 질환이 확인된 경우 허가사항과 보험기준에 따라 사용 (☞ [하기도 증기흡입치료 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20170825&sno=2&mtgMtrRegSno=0031))
 
 #### <mark style="color:$primary;">기타</mark>
 
@@ -402,12 +407,13 @@ flowchart TD
   * 특히 소아에서는 유의미한 효과가 입증되지 않음
 * guaifenesin, bromhexine 등 일부 성분의 연구가 있으나 결과와 임상적 유용성이 일관되지 않음
 * 만성 기도 질환이 동반된 경우에는 감기가 아니라 해당 질환과 객담 양상에 따라 선택
+* 이하 용량은 성인 기준
 
 ##### <mark style="color:cyan;">분비 촉진제 (Expectorant)</mark>
 
 * 고장성 식염수 aerosol, 이온 통로 조절제 등도 이 계열에 속함
 * guaifenesin : 2T tid (복합제) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">코데닝</mark>](https://www.health.kr/drug/A11ABBBBB1574)<mark style="color:blue;">]</mark>; 단순 감기에서 근거 제한적
-  * 코데닝은 guaifenesin 단일제가 아닌 오피오이드성 진해제 복합제이므로 다른 진해제·항히스타민제·교감신경작용제와 중복하지 않음
+  * 코데닝은 guaifenesin 단일제가 아닌 오피오이드성 진해제 복합제이므로 다른 진해거담제·감기약·항히스타민제·진정제 및 pseudoephedrine 등 다른 교감신경흥분제와 병용하지 않음
 
 ##### <mark style="color:cyan;">점액 조절제 (Mucoregulator)</mark>
 
@@ -461,6 +467,7 @@ flowchart TD
 * 3일 사용해도 호전되지 않으면 중단하고 재평가함
 * phenylephrine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">시네프린</mark>](https://www.health.kr/drug/2011040500003)<mark style="color:blue;">]</mark>, naphazoline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">나리스타에스점비액</mark>](https://www.health.kr/drug/A11A0840A0173)<mark style="color:blue;">]</mark> (chlorpheniramine·dipotassium glycyrrhizinate 복합), xylometazoline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오트리빈멘톨 0.1%</mark>](https://www.health.kr/drug/A11ALLLLL0153)<mark style="color:blue;">]</mark>, oxymetazoline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레스피비엔</mark>](https://www.health.kr/drug/A11ALLLLL0015)<mark style="color:blue;">]</mark>
 * 비내 제형에도 금기·전신 이상반응이 있음
+  * 나리스타에스점비액은 만 7세 미만 금기; 항히스타민제 함유 복합제로 졸음·운전 주의, 사용 중 음주 금지
   * 오트리빈멘톨 0.1%는 12세 미만, 건성·위축성 비염, 폐쇄각녹내장, 전립선비대증, 크롬친화세포종, MAO 억제제 사용 중·중단 후 2주 이내 등에 금기
   * 고혈압·심장질환 등에서는 신중히 사용하며, 경구제를 피해야 하는 환자에서도 비내 제형을 자동으로 안전한 대안으로 보지 않음
   * 오트리빈멘톨 0.1%도 PRES·RCVS 경고가 있음; 갑작스러운 심한 두통, 구역·구토 또는 시각장애 발생 시 사용을 중단하고 즉시 평가
@@ -483,16 +490,17 @@ flowchart TD
 #### <mark style="color:$primary;">기타</mark>
 
 * menthol 함유 외용 도포제 : 주관적인 통기감을 줄 수 있으나 실제 비강 저항 개선 효과는 제한적임. 제품별 허가 연령·도포 부위를 준수하며, 비강용으로 허가되지 않은 제제는 비강 내에 사용하지 않고 영유아의 코 주변 도포를 피함
-* 식염수 코 세척 : 일시적 증상 완화 <mark style="background-color:red;">(☞ [알레르기비염](../222_/051_-allergic-rhinitis.md#saline-irrigation))</mark>
+* 식염수 코 세척 : 일시적 증상 완화 (☞ [알레르기비염](../222_/051_-allergic-rhinitis.md#saline-irrigation))
 
 ### <mark style="color:orange;">진통·해열제</mark>
 
 * acetaminophen 또는 NSAID는 발열·두통·근육통·인후통을 완화하며, 코 증상·기침 또는 전체 이환 기간과는 무관
 * ibuprofen : 200\~400 ㎎ q6\~8h prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0097)<mark style="color:blue;">]</mark>; 성인 일반의약품 자가 복용은 제품별 1일 최대 용량 확인
+  * 금기 : 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, aspirin/NSAID 과민반응, 심한 신·간·심장기능 장애 등 (☞ [통증](../220_/001_-pain.md))
 * acetaminophen 일반정 : 500\~1,000 ㎎ q6h prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>; 성인 최대 4 g/d
-  * 금기 : 심한 간장애·신장애, 소화성궤양, aspirin 천식, TCA·바르비탈계 약물 투여 등
+  * 금기 : 심한 간장애·신장애, 소화성궤양, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 투여, 음주한 사람 등 (제품별 허가사항 확인)
   * 금기에 해당하지 않는 고령·저체중·간질환 환자는 감량하고, 복합제의 중복 성분을 확인 (☞ [통증](../220_/001_-pain.md))
-* 소아 : acetaminophen 10\~15 ㎎/㎏ q4\~6h PRN(최대 5회/d·75 ㎎/㎏/d), ibuprofen 5\~10 ㎎/㎏ q6\~8h PRN(최대 40 ㎎/㎏/d, 생후 ≥6개월); 연령별 허가 용량은 ☞ [발열<mark style="background-color:red;"> - acetaminophen</mark>](../220_/011_-fever.md#pediatric-acetaminophen)<mark style="background-color:red;"> · [ibuprofen](../220_/011_-fever.md#pediatric-ibuprofen)</mark>
+* 소아(체중별 용량) : acetaminophen 10\~15 ㎎/㎏/회 q4\~6h prn(최대 5회/d·75 ㎎/㎏/d), ibuprofen 5\~10 ㎎/㎏/회 q6\~8h prn(최대 40 ㎎/㎏/d, 생후 ≥6개월); 제품별 허가 연령과 1회·1일 최대 용량은 ☞ [발열 - acetaminophen](../220_/011_-fever.md#pediatric-acetaminophen) · [ibuprofen](../220_/011_-fever.md#pediatric-ibuprofen)
 
 {% hint style="danger" %}
 **소아에서 aspirin 사용 금지** : 인플루엔자 또는 수두가 의심되는 소아·청소년에서 aspirin 투여 시 라이 증후군(Reye syndrome; 간부전·뇌병증) 위험이 있어 금기. acetaminophen을 사용할 수 있으며, ibuprofen은 생후 6개월 이상에서 탈수·신질환 등 금기를 확인하여 사용
@@ -502,7 +510,7 @@ flowchart TD
 
 ##### <mark style="color:cyan;">아연 (zinc)</mark>
 
-* 2024 Cochrane 검토에서 경구 아연이 감기 기간을 줄일 가능성이 있었으나 근거 확실성이 낮고 제형·용량 간 이질성이 큼; routine으로 권고하지 않음
+* 2024 Cochrane 검토에서 경구 아연이 감기 기간을 줄일 가능성이 있었으나 근거 확실성이 낮고 제형·용량 간 이질성이 큼; routine으로 권고하지 않음 <mark style="color:$info;">\[Cochrane 2024]</mark>
 * 경구 사탕(lozenge)·시럽 등으로 투여한 연구가 있으나 표준 용량을 확정할 수 없음; 쓴맛, 구역 등 비중대한 이상반응이 증가할 수 있음
 * 장기간 또는 고용량 복용 시 구리 결핍 및 약물 상호작용 위험에 주의
 
@@ -588,7 +596,7 @@ flowchart TD
 >
 > 약제 정보: [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
-> _✽ 고령자에서 1세대 항히스타민제·경구 코 울혈 제거제는 낙상·섬망·요폐·혈압 상승 위험으로 가급적 회피하고, 오피오이드성 진해제도 변비·과진정·호흡 억제에 주의. acetaminophen은 일반적으로 최대 2,000\~3,000 ㎎/d 범위에서 개별화하며 체중 ＜50 ㎏, 쇠약·영양불량, 간질환(심한 간장애는 금기) 또는 과음이 있으면 2,000 ㎎/d 이하를 고려. NSAIDs는 신기능 저하·위장관 출혈·심부전 위험을 확인._
+> _✽ 고령자에서 1세대 항히스타민제·경구 코 울혈 제거제는 낙상·섬망·요폐·혈압 상승 위험으로 가급적 회피하고, 오피오이드성 진해제도 변비·과진정·호흡 억제에 주의. acetaminophen은 일반적으로 최대 2,000\~3,000 ㎎/d 범위에서 개별화하며, 심한 간장애·음주한 경우 등 금기에 해당하면 투여하지 않음. 금기에 해당하지 않는 체중 ＜50 ㎏, 쇠약·영양불량, 간질환 또는 만성 과음(매일 3잔 이상) 환자는 2,000 ㎎/d 이하를 고려하고, 복용 중에는 음주하지 않도록 지도. NSAIDs는 신기능 저하·위장관 출혈·심부전 위험을 확인._
 
 > **처방례 5. 성인 - 코막힘이 가장 불편한 경우**
 >
@@ -608,9 +616,9 @@ flowchart TD
 
 * **항히스타민제 (1세대)** - 졸음 부작용이 있으므로 복용 중 운전·기계 조작·음주를 삼가도록 안내; 소아에서 역설적 흥분이 나타나면 즉시 복용 중단; 고령자에서 낙상·섬망 위험 증가
 * **비내 코 울혈 제거제** - 연속 3일 이내를 원칙으로 하고 길어도 5일을 넘기지 않음 (반동성 비염 예방); 3일 사용해도 호전되지 않으면 중단하고 재평가; 오트리빈멘톨 0.1% 사용 중 갑작스러운 심한 두통·구토·시각장애가 발생하면 중단하고 즉시 평가
-* **dihydrocodeine 함유 복합제** - ＜12세에서 사용 금지; 졸음·변비·호흡 억제가 발생할 수 있으므로 음주·운전과 다른 진정제 병용 금지; methylephedrine 함유 제품은 pseudoephedrine과 병용하지 않음
-* **benzonatate (지콜)** - 10세 이하 사용 금지; 캡슐을 씹거나 빨지 않고 통째로 삼키도록 안내하며, 소아 우발 복용 시 소량으로도 치명적일 수 있으므로 손이 닿지 않는 곳에 보관; 소아가 삼켰다면 증상이 없어도 즉시 응급 진료를 받도록 안내
-* **acetaminophen** - 제품별 1일 최대 용량을 지키고 다른 감기 복합제와 acetaminophen 중복 성분을 반드시 확인; 금기를 확인하고, 금기에 해당하지 않는 고령자·저체중·쇠약·영양불량·간질환·과음 환자는 감량
+* **dihydrocodeine 함유 복합제** - ＜12세에서 사용 금지; 졸음·변비·호흡 억제가 발생할 수 있으므로 음주·운전 금지; 다른 진해거담제·감기약·항히스타민제·진정제 및 pseudoephedrine 등 다른 교감신경흥분제와 병용하지 않음
+* **benzonatate** <mark style="color:blue;">\[지콜]</mark> - 10세 이하 사용 금지; 캡슐을 씹거나 빨지 않고 통째로 삼키도록 안내하며, 소아 우발 복용 시 소량으로도 치명적일 수 있으므로 손이 닿지 않는 곳에 보관; 소아가 삼켰다면 증상이 없어도 즉시 응급 진료를 받도록 안내
+* **acetaminophen** - 제품별 1일 최대 용량을 지키고 다른 감기 복합제와 acetaminophen 중복 성분을 반드시 확인; 금기를 확인하고, 금기에 해당하지 않는 고령자·저체중·쇠약·영양불량·간질환·만성 과음 환자는 감량; 복용 중 음주 금지
 * **경구 코 울혈 제거제(pseudoephedrine)** - 고혈압 포함 심혈관질환, 갑상선기능항진증·당뇨병·중증 신장애·폐쇄각녹내장·크롬친화세포종·수유부 및 MAO 억제제·다른 교감신경흥분제·β차단제 병용은 금기; 전립선비대 등은 신중 투여
   * 불면을 유발할 수 있으므로 늦은 오후 이후에는 복용하지 않음
   * 갑작스러운 심한 두통·시각 이상·경련 등이 생기면 즉시 중단하고 응급 평가
@@ -626,9 +634,11 @@ flowchart TD
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* CDC. [About Common Cold / Manage Common Cold](https://www.cdc.gov/common-cold/treatment/)
-  * 감기의 자연 경과, 대증 치료·소아 감기약 주의 및 재평가 기준
-* DeGeorge KC, et al. [Treatment of the Common Cold](https://www.aafp.org/pubs/afp/issues/2019/0901/p281.html). Am Fam Physician 2019;100(5):281-289
+* CDC. [About Common Cold](https://www.cdc.gov/common-cold/about/)
+  * 감기의 원인·임상 양상·자연 경과 및 합병증
+* CDC. [Manage Common Cold](https://www.cdc.gov/common-cold/treatment/)
+  * 대증 치료·소아 감기약 주의 및 재평가 기준
+* DeGeorge KC, et al. [Treatment of the Common Cold](https://www.aafp.org/afp/2019/0901/p281). Am Fam Physician 2019;100(5):281-289
   * 감기의 자연 경과와 성인·소아 대증 치료 근거
 * CDC. [Outpatient Clinical Care for Pediatric Populations](https://www.cdc.gov/antibiotic-use/hcp/clinical-care/pediatric-outpatient.html)
   * 소아 세균성 비부비동염의 지속·악화·중증 발병 기준 및 감기약 사용 주의
@@ -644,15 +654,15 @@ flowchart TD
   * 영아 발열 위험 평가
 * NICE. [Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management](https://www.nice.org.uk/guidance/ng240). NG240
   * 중추신경계 감염의 경고 증상
-* <mark style="background-color:red;">WHO. [Global technical consultation report on proposed terminology for pathogens that transmit through the air](https://www.who.int/publications/m/item/global-technical-consultation-report-on-proposed-terminology-for-pathogens-that-transmit-through-the-air). 2024</mark>
-  * <mark style="background-color:red;">감염성 호흡기 입자 용어와 공기를 통한 전파·직접 침착의 구분</mark>
+* WHO. [Global technical consultation report on proposed terminology for pathogens that transmit through the air](https://www.who.int/publications/m/item/global-technical-consultation-report-on-proposed-terminology-for-pathogens-that-transmit-through-the-air). 2024
+  * 감염성 호흡기 입자 용어와 공기를 통한 전파·직접 침착의 구분
 * Smith SM, et al. [Over-the-counter (OTC) medications for acute cough in children and adults in community settings](https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001831.pub5/information). Cochrane Database Syst Rev 2014;(11):CD001831
   * 급성 기침에서 dextromethorphan 등 OTC 진해제의 성인·소아 효과
 * Joo H, et al. [Revised Korean Cough Guidelines, 2020: Recommendations and Summary Statements](https://doi.org/10.4046/trd.2021.0038). Tuberc Respir Dis 2021;84(4):263-273
   * 아급성 기침의 병력·신체진찰·흉부 X선 평가 및 CVA·호산구성 기관지염의 치료
 * Liang K, et al. [Postinfectious cough in adults](https://doi.org/10.1503/cmaj.231523). CMAJ 2024;196(5):E157
   * 성인 감염 후 기침의 정의·감별 및 약물 근거의 한계
-* Morice AH, et al. [ERS guidelines on the diagnosis and treatment of chronic cough in adults and children](https://pmc.ncbi.nlm.nih.gov/articles/PMC6942543/). Eur Respir J 2020;55:1901136
+* Morice AH, et al. [ERS guidelines on the diagnosis and treatment of chronic cough in adults and children](https://pmc.ncbi.nlm.nih.gov/articles/PMC6942543/). Eur Respir J 2020;55(1):1901136
   * 성인과 소아의 만성 기침 평가 기준 구분
 * Nault D, et al. [Zinc for prevention and treatment of the common cold](https://doi.org/10.1002/14651858.CD014914.pub2). Cochrane Database Syst Rev 2024;5:CD014914
   * 아연의 감기 예방·치료 효과와 이상반응, 근거 확실성
@@ -664,25 +674,27 @@ flowchart TD
   * 숙련된 환경에서 폐초음파를 흉부 X선의 진단 대안으로 조건부 권고
 * NICE. [Pneumonia: diagnosis and management](https://www.nice.org.uk/guidance/ng250). NG250. 2025
   * 감기와 감별할 폐렴의 임상·영상 평가
-* Ramalingam S, et al. [A randomised controlled trial of hypertonic saline nose drops as a treatment in children with the common cold (ELVIS-Kids trial)](https://doi.org/10.1183/13993003.congress-2024.OA1985). Eur Respir J 2024;64(Suppl 68):OA1985
+* Cunningham S, et al. [A randomised controlled trial of hypertonic saline nose drops as a treatment in children with the common cold (ELVIS-Kids trial)](https://doi.org/10.1183/13993003.congress-2024.OA1985). Eur Respir J 2024;64(Suppl 68):OA1985
   * 소아 감기에서 고장성 식염수 점비의 증상 기간 단축 (학회 발표 예비 결과)
-* 미국 FDA. [Key Information about Nonprescription, Over-the-Counter (OTC), Oral Phenylephrine](https://www.fda.gov/drugs/understanding-over-counter-medicines/key-information-about-nonprescription-over-counter-otc-oral-phenylephrine)
+* FDA. [Key Information about Nonprescription, Over-the-Counter (OTC), Oral Phenylephrine](https://www.fda.gov/drugs/understanding-over-counter-medicines/key-information-about-nonprescription-over-counter-otc-oral-phenylephrine)
   * 경구 phenylephrine의 유효성 평가와 OTC 명령안
 * De Sutter AIM, et al. [Antihistamines for the common cold](https://www.cochrane.org/evidence/CD009345_antihistamines-common-cold). Cochrane Database Syst Rev 2015;11:CD009345
   * 항히스타민제 단독요법의 제한적 단기 효과와 임상적 의미
 * Hayward G, et al. [Corticosteroids for the common cold](https://doi.org/10.1002/14651858.CD008116.pub3). Cochrane Database Syst Rev 2015;10:CD008116
-  * 비내 스테로이드의 효과 부족 및 전신 스테로이드 연구 부재
+  * 비내 스테로이드의 효과 부족 및 경구 스테로이드 연구 부재
 * Oduwole O, et al. [Honey for acute cough in children](https://doi.org/10.1002/14651858.CD007094.pub5). Cochrane Database Syst Rev 2018;4:CD007094
   * 소아 급성 기침과 수면에 대한 꿀의 효과 및 근거 확실성
 * FDA. [Use Caution When Giving Cough and Cold Products to Kids](https://www.fda.gov/drugs/safe-use-over-counter-otc-medicines-children/use-caution-when-giving-cough-and-cold-products-kids)
   * 2세 미만 소아 감기약 사용 주의
-* 질병관리청. [2026 국가결핵관리지침](https://www.kdca.go.kr/bbs/kdca/55/304426/download.do)
+* 질병관리청. [2026 국가결핵관리지침](https://www.kdca.go.kr/bbs/kdca/55/309608/artclView.do)
   * 결핵 의심 증상 및 접촉자 검진
+* NICE. [Intravenous fluid therapy in adults in hospital](https://www.nice.org.uk/guidance/cg174). CG174
+  * 성인에서 경구·경장 수분 보충 우선 및 정맥 수액 치료의 적용 원칙
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
-* 건강보험심사평가원. [진해거담제 일반원칙](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901\&sno=1\&mtgMtrRegSno=0022)
+* 건강보험심사평가원. [진해거담제 일반원칙](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901&sno=1&mtgMtrRegSno=0022)
   * 경구 진해거담제 급여 인정 범위
 * 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
@@ -711,6 +723,7 @@ flowchart TD
 * 생후 3개월 미만 아기에게 38℃ 이상의 열이 날 때
 * 아이 코에 단추형 건전지나 자석이 들어간 것 같을 때
 * 심한 두통과 함께 목이 뻣뻣할 때
+* 눌러도 사라지지 않는 붉거나 자주색 반점이 생기고 열이 나거나 반점이 빠르게 퍼질 때
 * 기침할 때 피가 많이 나오거나 피 섞인 가래와 함께 숨쉬기 힘들 때
 
 #### <mark style="color:$primary;">다음과 같은 경우에는 다시 진료받으세요</mark>
@@ -719,10 +732,11 @@ flowchart TD
 * 열이 3\~4일 이상 지속되거나 전신 상태가 나빠질 때 (당일 진료)
 * 생후 3개월 이상 6개월 미만 아기에게 39℃ 이상의 열이 날 때 (당일 진료)
 * 물을 마시기 어렵거나 소변량이 줄어드는 등 탈수가 의심될 때 (당일 진료)
-* 아이가 평소보다 숨을 빠르게 쉬거나 먹는 양이 평소 먹던 양의 절반에서 4분의 3 정도로 줄었을 때 (당일 진료)
+* 아이가 평소보다 숨을 빠르게 쉬거나 먹는 양이 평소의 4분의 3 이하로 줄었을 때 (당일 진료)
 * 귀가 심하게 아프거나 귀에서 분비물이 나올 때 (당일 진료)
 * 갑자기 잘 안 들릴 때 (당일 진료)
 * 쌕쌕거리는 숨소리, 가슴 통증, 피 섞인 가래가 새로 생길 때 (당일 진료)
+* 천식이나 만성 심장·폐질환이 있는 분이 평소보다 숨이 차거나 부종이 심해질 때 (당일 진료)
 * 증상이 10일 이상 호전되지 않거나, 좋아지다가 다시 나빠질 때
 * 기침이 2주 이상 계속되며 잘 낫지 않을 때, 특히 열·밤에 흘리는 땀·체중 감소가 함께 있을 때
 * 전염성 결핵 환자와 가까이 지낸 적이 있을 때
@@ -732,12 +746,12 @@ flowchart TD
 #### <mark style="color:$primary;">집에서 이렇게 하세요</mark>
 
 * 충분히 쉬고, 물을 자주 마시세요.
-* 콧물이 심하면 생리식염수로 코를 분무하거나 세척해 주세요. 시판 세척용 분말을 설명서대로 쓰는 것이 가장 간편합니다. 직접 만들 때는 팔팔 끓여 1분 이상 유지한 뒤 식힌 물 200 ㎖에 첨가물 없는 소금 약 2 g을 녹이고, 수돗물을 그대로 사용하지 마세요.
+* 콧물이 심하면 생리식염수로 코를 분무하거나 세척해 주세요. 시판 세척용 분말을 설명서대로 쓰는 것이 가장 간편합니다. 분말을 녹일 때나 직접 만들 때 모두 팔팔 끓여 1분 이상 유지한 뒤 식힌 물(또는 증류수·멸균수)을 쓰고, 수돗물을 그대로 사용하지 마세요. 직접 만들 때는 이 물 200 ㎖에 첨가물 없는 소금 약 2 g을 녹입니다.
 * 발열이나 통증으로 불편하면 해열진통제(아세트아미노펜, 이부프로펜 등)를 사용하고, 증상이 없으면 정해진 시간마다 계속 복용할 필요는 없습니다. 다른 감기약에 같은 성분이 들어 있는지 확인하세요.
-* 어린이에게 어른용 감기약을 먹이지 말고, 만 2세 미만 아기에게는 주치의와 상의 없이 기침·감기약을 먹이지 마세요.
+* 어린이에게 어른용 감기약을 먹이지 마세요. 만 2세 미만 아기에게는 코막힘이나 콧물을 줄이는 성분이 든 기침·감기약을 먹이지 말고, 다른 약도 먼저 주치의와 상의하세요.
 * 목이 간지럽거나 기침이 심하면 꿀을 따뜻한 물에 타서 마시면 도움이 됩니다 (만 1세 미만은 금지).
 * 가습기를 사용할 경우 매일 깨끗이 씻어 세균이 자라지 않도록 하세요.
-* 코막힘 스프레이는 3일 써도 나아지지 않으면 중단하고 주치의와 상의하세요. 나아지더라도 5일을 넘기지 마세요. 고혈압·심장질환·녹내장·전립선질환이 있거나 다른 약을 복용 중이면 먼저 주치의와 상의하세요.
+* 약 성분이 든 코막힘 스프레이(생리식염수 제외)는 3일 써도 나아지지 않으면 중단하고 주치의와 상의하세요. 나아지더라도 5일을 넘기지 마세요. 고혈압·심장질환·녹내장·전립선질환이 있거나 다른 약을 복용 중이면 먼저 주치의와 상의하세요.
 
 #### <mark style="color:$primary;">감기를 다른 사람에게 옮기지 않으려면</mark>
 
@@ -747,4 +761,4 @@ flowchart TD
 
 #### <mark style="color:$primary;">항생제는 필요하지 않습니다</mark>
 
-감기는 바이러스가 원인이므로 항생제가 효과 없습니다. 항생제를 불필요하게 복용하면 내성균이 생겨 나중에 꼭 필요할 때 효과가 떨어질 수 있습니다. 주치의가 항생제를 처방하지 않았다면, 이것은 정상적인 진료입니다. <mark style="background-color:red;">탈수가 없다면 수액(링거)이나 영양 수액도 감기를 빨리 낫게 하지 않습니다.</mark>
+감기는 바이러스가 원인이므로 항생제가 효과 없습니다. 항생제를 불필요하게 복용하면 내성균이 생겨 나중에 꼭 필요할 때 효과가 떨어질 수 있습니다. 주치의가 항생제를 처방하지 않았다면, 이것은 정상적인 진료입니다. 탈수가 없다면 수액(링거)이나 영양 수액도 감기를 빨리 낫게 하지 않습니다.
