@@ -3,49 +3,55 @@
 ## <mark style="color:green;">일반 사항</mark>
 
 * 구강작열감증후군(Burning Mouth Syndrome, BMS) : 원인을 설명할 만한 구강 점막 병변이나 국소·전신 질환 없이 발생하는 만성 구강 내 작열감 또는 이상감각
+* 과거 명칭 : stomatodynia, glossodynia(혀에 국한된 경우), primary BMS&#x20;
+  * glossodynia(설통)는 KCD 질병코드 표제어로 여전히 쓰임
+  * oral dysaesthesia는 통증 이외의 이상감각까지 포함하는 더 넓은 표현
 * 명칭 : glossodynia(혀에 국한된 경우), stomatodynia는 과거 명칭
   * oral dysaesthesia는 통증 이외의 이상감각까지 포함하는 더 넓은 표현
-* 혀 통증·구강 작열감은 여러 국소·전신 질환에서 나타나는 증상이며, 원인을 확인할 수 없고 진단 기준을 충족할 때에만 BMS로 진단
-* 진단 기준 요약 <mark style="color:$info;">\[ICHD-3 2018; ICOP-1 2020]</mark> : 구강 점막에서 매일 ＞2시간, ＞3개월 지속되는 표재성 작열통
-* 증상 : 혀(특히 혀끝·혀 앞쪽 2/3)에 가장 흔하며, 입술·구개·잇몸 등 구강 점막 어디서든 발생하거나 확산 가능; 미각 변화(쓴맛·금속 맛), 입마름 동반 多
+* 진단 기준 요약 : 구강 점막에서 매일 ＞2시간, ＞3개월 지속되는 표재성 작열통 <mark style="color:$info;">\[ICHD-3 2018; ICOP-1 2020]</mark>
 * 유병률 : 일반 인구의 약 1.7%, 진료 환경에서 약 7.7%, 연구 정의에 따라 편차가 큼
   * 중년 이후 여성, 특히 폐경 후 여성에서 흔함(보고된 남녀비 약 1 : 3\~1 : 7)
 * 경과 : 증상이 일부 호전될 수 있으나 장기 지속이 흔하고 완전한 자연 관해는 드묾(한 후향적 연구에서 5년 이내 완전 관해 약 3%)
+* 혀 통증·구강 작열감은 여러 국소·전신 질환에서 나타나는 증상임
+  * 원인을 확인할 수 없고 진단 기준을 충족할 때에만 BMS로 진단
 
 ## <mark style="color:green;">원인 및 분류</mark>
 
-### <mark style="color:orange;">BMS</mark>
+### <mark style="color:orange;">원인이 확인되지 않은 구강 작열감 (BMS)</mark>
 
-* 국소·전신 원인으로 설명되지 않는 특발성 만성 구강안면 통증 - 신경병증성·통각변조성 기전, 내분비 및 심리사회적 요인이 복합적으로 관여하는 것으로 추정
-* ICOP-1은 <mark style="background-color:red;">정성적 또는 정량적 감각검사 소견에 따라</mark> 체성감각 변화 있음/없음으로 세분함
-* Type I\~III 분류는 증상의 일중 변동을 기술한 고전적 분류로 증상 기술에 참고하되 병태생리나 약제 선택을 결정하는 분류가 아님
+* 국소·전신 원인으로 설명되지 않는 특발성 만성 구강안면 통증
+  * 신경병증성·통각변조성 기전, 내분비 및 심리사회적 요인이 복합적으로 관여하는 것으로 추정
+* 원인이 확인되지 않더라도 기간·빈도 등 진단 기준을 충족해야 BMS로 진단함
+* Type I\~III 분류 : 증상의 일중 변동을 기술한 고전적 분류
   * Type I : 기상 시 없거나 경미 → 하루 중 점진적 악화
   * Type II : 깨어 있는 동안 거의 지속
   * Type III : 간헐적, 증상 없는 날이 있음
-* Type III처럼 증상 없는 날이 반복되는 경우에는 현행 BMS 진단 기준의 매일 반복되는 증상 요건 충족 여부를 별도로 판단함
+  * 증상 기술에 참고하되 이 분류로 약제 선택을 결정하지 않음
+* Type III처럼 증상 없는 날이 있으면 ICHD-3·ICOP-1의 "매일 반복" 요건을 충족하지 못하므로 이 기준으로는 BMS로 진단하지 않음; 한편 ICD-11은 3개월 넘게 50% 이상의 날에 반복되면 진단할 수 있어 기준에 따라 판단이 달라짐
 
 ### <mark style="color:orange;">원인이 확인된 구강 작열감</mark>
 
 * 구강 국소·전신 질환이나 약물로 설명되는 구강 작열감은 BMS가 아니라 해당 원인에 귀속된 구강 점막 통증으로 분류
 * 과거 문헌의 ‘secondary BMS’에 해당하나, ICOP-1에서는 이 용어를 사용하지 않음
 
-<mark style="color:cyan;">**관련 인자**</mark>
+##### <mark style="color:cyan;">관련 인자</mark>
 
 * 전신 질환 : 당뇨병, 갑상선 질환, 빈혈, Sjögren disease 등
 * 영양 결핍 : Vit B군(B1·B2·B6·B12), 엽산, 아연, 철분
-* 구강 질환 : 입안 칸디다증(☞ [입안 칸디다증](055_-oral-candidiasis.md)), 입안마름증(☞ [입안마름증](056_-dry-mouth.md)), 지도상 혀, 구강 편평태선
-* 역류 질환 : GERD/LPR<mark style="background-color:red;">과</mark> 연관성이 보고되지만 인과관계가 확립된 것은 아님 - 전형적 증상이나 위험인자가 있을 때 평가
+* 구강 질환 : [입안 칸디다증](055_-oral-candidiasis.md), [입안마름증](056_-dry-mouth.md), 지도상 혀, 구강 편평태선
+* 역류 질환 : GERD/LPR - 구강 작열감과의 연관성이 보고되나 인과관계는 확립되지 않음; 전형적 증상이나 위험인자가 있을 때 평가
 * 구강 이상기능(oral parafunction) : 혀를 구개·치아에 누르거나 비비는 습관, 이 악물기·이갈이 등 반복적 기계 자극
 * 신경병증 : 대상포진 후 신경통, 외상·치과 시술 후 설신경 또는 삼차신경병증
 * 감염 후 이상감각 : COVID-19 감염 후를 포함한 사례가 보고되나 빈도와 인과관계는 불확실
-* 접촉 자극 : 틀니·치과 재료(아말감), 치약(SLS 계면활성제), 구강 세정제(알코올), 맵고 뜨거운 음식
-* 약물 : ACEI 등 일부 항고혈압제, 항히스타민제, 항콜린제, 이뇨제 등 - 약물 시작·증량과 증상 발생의 시간적 관계를 확인
+* 접촉 자극 : 틀니·치과 재료(아말감 등), SLS 함유 치약, 알코올 함유 구강 세정제, 맵고 뜨거운 음식
+* 약물 : 항고혈압제(ACEI 등), 항히스타민제, 항콜린제, 이뇨제
+  * 약물 시작·증량과 증상 발생의 시간적 관계로 원인 가능성을 평가
+* 심리 요인 : 불안, 우울, 수면장애, 건강염려 - 흔한 동반 질환이자 통증 증폭 요인이나, 이것만으로 BMS를 배제하거나 원인으로 단정하지 않음
 * 기타 : 방사선 치료 후, 접촉 알레르기, 흡연·니코틴
-* 불안·우울·수면장애·건강염려 : 흔한 동반 질환 또는 통증 증폭 요인이지만, 그 자체만으로 BMS를 배제하거나 원인으로 단정하지 않음
 
 ## <mark style="color:green;">임상 양상</mark>
 
-* 구강 내 작열감, 따끔거림, 화끈거림 - 혀끝이 가장 흔하고 입천장·입술·잇몸으로 확산
+* 구강 내 작열감, 따끔거림, 화끈거림 - 혀끝·혀 앞쪽 2/3에 가장 흔하며, 입천장·입술·잇몸 등 구강 점막 어디서든 발생하거나 확산 가능
 * 미각 변화 : 쓴맛, 금속 맛, 미각 감소
 * 입마름 - 실제 타액 분비량은 정상인 경우가 많음
 * 식사 중 일시적으로 호전되는 경우가 있음 - 진단 기준이나 단독 감별 소견은 아님
@@ -91,22 +97,14 @@
 {% hint style="info" %}
 **진단은 배제 진단(diagnosis of exclusion)** : 병력·구강 진찰과 임상적으로 필요한 검사를 통해 원인을 설명할 국소·전신 질환을 배제한 후 BMS로 진단. 원인이 확인되면 BMS가 아니라 해당 원인에 귀속된 구강 점막 통증으로 진단함.
 
-✽ICOP-1에서는 기간만 3개월 미만이고 다른 기준을 충족하면 **probable BMS**로 분류할 수 있음. <mark style="background-color:red;">또한 정성적 또는 정량적 감각검사 소견에 따라 체성감각 변화 유무를 세분함.</mark> ICHD-3는 임상 감각 진찰이 정상일 것을 요구하지만, ICOP-1은 체성감각 변화가 있는 아형도 인정함. QST 이상만으로 외상성 삼차신경병증을 진단하지 않고, 외상력·치과 시술력과 신경 해부학적 분포를 함께 판단함. <mark style="color:$info;">\[ICHD-3 2018; ICOP-1 2020]</mark>
+ICOP-1에서는 기간만 3개월 미만이고 다른 기준을 충족하면 **probable BMS**로 분류할 수 있음. <mark style="background-color:red;">또한 정성적 또는 정량적 감각검사 소견에 따라 체성감각 변화 유무를 세분함.</mark> ICHD-3는 임상 감각 진찰이 정상일 것을 요구하지만, ICOP-1은 체성감각 변화가 있는 아형도 인정함. QST 이상만으로 외상성 삼차신경병증을 진단하지 않고, 외상력·치과 시술력과 신경 해부학적 분포를 함께 판단함. <mark style="color:$info;">\[ICHD-3 2018; ICOP-1 2020]</mark>
 
-✽**정량감각검사(QST, Quantitative Sensory Testing)** : 온도·기계적 자극·진동 등 통제된 자극에 대한 환자의 반응을 이용하여 감각 역치와 체성감각 기능을 정량화하는 정신물리학적 검사; 환자의 협조와 주관적 보고에 의존하며 임상 소견과 함께 해석함
-{% endhint %}
-
-{% hint style="info" %}
-**2026년 최신 지견** : 기존 ICHD-3·ICOP-1·ICD-11·WCOM 기준을 비교 검증한 연구에서 어느 기준도 민감도와 특이도가 모두 높지 않았음. <mark style="background-color:red;">이 연구는 수정 ICOP 기준을 제안함(민감도 94%, 특이도 약 79%).</mark>
-
-* <mark style="background-color:red;">수정 내용 : 양측성, 하루 6시간 이상, 3개월 이상; 정상 점막은 필수 조건이 아니나 통증을 설명하는 국소·전신 원인은 배제해야 함</mark>
-* <mark style="background-color:red;">한계 : BMS 34명을 포함한 소규모 연구, 같은 자료로 기준을 개발·평가, 진단 정확도 계산에 증상 기준 A\~C만 포함(원인 배제 등 D\~E는 제외)</mark>
-* <mark style="background-color:red;">공식 ICHD-3/ICOP-1 개정이 아니므로 외부 검증 전에는 기존 공식 기준을 사용함</mark> <mark style="color:$info;">\[Cephalalgia 2026]</mark>
+**정량감각검사**(QST, Quantitative Sensory Testing) : 온도·기계적 자극·진동 등 통제된 자극에 대한 환자의 반응을 이용하여 감각 역치와 체성감각 기능을 정량화하는 정신물리학적 검사; 환자의 협조와 주관적 보고에 의존하며 임상 소견과 함께 해석함
 {% endhint %}
 
 ### <mark style="color:orange;">검사</mark>
 
-<mark style="color:cyan;">**기본 평가**</mark>
+##### <mark style="color:cyan;">기본 평가</mark>
 
 * 병력 : 통증 위치·양측성·성격·강도·지속시간·일중 변동, 미각 변화·입마름, 음식과의 관계, 동반 질환, 약물 시작·증량 시점, 흡연·음주, 틀니·치과 시술·외상력
 * 구강 진찰 : 충분한 조명 아래 혀의 배면·측면·복면, 구강저, 협점막, 잇몸, 구개를 시진·촉진
@@ -115,17 +113,20 @@
   * 이상 소견이 있으면 삼차신경병증 등 별도 진단 평가
 * 통증 및 동반 증상 : [NRS/VAS](../220_/001_-pain.md#undefined)로 기준 통증을 기록하고, 필요시 [PHQ-9](../221_/027_-depression.md#undefined-8)/[GAD-7](../221_/025_-anxiety-disorder.md#undefined-5) 또는 PHQ-4로 우울·불안을 선별
 
-<mark style="color:cyan;">**혈액 검사**</mark> <mark style="color:cyan;">(병력·진찰과 임상 상황에 따라 선택)</mark>
+##### <mark style="color:cyan;">혈액 검사</mark>&#x20;
 
+* 병력·진찰과 임상 상황에 따라 선택
 * CBC, ferritin ± serum iron/TIBC 또는 transferrin saturation
 * 공복혈당 또는 HbA1c
-* Vit B12, 엽산; 식이·흡수장애 위험 또는 임상적으로 의심될 때 아연 등
-* 갑상선 질환이 의심되면 TSH ± free T4
+* Vit B12, 엽산
+* 아연 : 식이 제한·흡수장애 위험이 있거나 결핍이 임상적으로 의심될 때
+* TSH ± free T4 : 갑상선 질환 의심 시&#x20;
 
-<mark style="color:cyan;">**확장 검사**</mark> <mark style="color:cyan;">(의심 질환에 따라)</mark>
+##### <mark style="color:cyan;">확장 검사</mark>
 
-* ANA, anti-SSA(Ro) ± anti-SSB(La) : 객관적 입마름·안구건조, 타액선 종대 등 Sjögren disease 의심 시
-  * anti-SSB 단독 양성은 2016 ACR/EULAR 분류기준의 점수 항목이 아니며, anti-SSA 음성만으로 Sjögren disease를 배제하지 않음
+* 의심 질환에 따라 선택
+* ANA, anti-SSA(Ro) ± anti-SSB(La) : 객관적 입마름·안구건조, 타액선 종대 등 쇼그렌병 의심 시
+  * anti-SSB 단독 양성은 2016 ACR/EULAR 분류기준의 점수 항목이 아니며, anti-SSA 음성만으로 쇼그렌병을 배제하지 않음
 * [Sialometry](056_-dry-mouth.md#undefined-6) : 객관적 타액 감소 확인 필요시
   * 비자극 전타액 ≤0.1 ㎖/분, 파라핀 저작으로 자극한 전타액 ≤0.7 ㎖/분이면 타액분비저하; 채취법·측정 조건을 확인하고 필요시 같은 조건에서 반복
 * 구강 도말·배양 : 임상적으로 칸디다증이 의심되거나 치료 반응이 불분명할 때
@@ -154,31 +155,40 @@ clonazepam이나 국소마취제에 대한 반응은 BMS를 확진하거나 말�
 ```mermaid
 flowchart TD
     A["구강 작열감·혀 통증 호소"] --> EM["Red Flags의 즉각 조치<br/>항목에 해당?"]
+    EM -- "아니요" --> R["Red Flags의 당일~수일 내<br/>평가 항목에 해당?"]
     EM -- "예" --> ER["응급 평가·처치"]
-    EM -- "아니요" --> R["Red Flags의 당일~수일 내 평가<br/>항목에 해당?"]
     R -- "예" --> Q["신속 평가·전문과 의뢰"]
     R -- "아니요" --> B["구강 점막 병변?"]
     B -- "있음" --> C["병변별 검사·치료 또는 의뢰<br/>필요시 도말·배양·생검"]
-    B -- "없음" --> D["병력·구강/신경 진찰·필요한 검사<br/>약물·치과 시술·입마름 평가"]
+    B -- "없음" --> D["병력·구강/신경 진찰·<br/>필요한 검사<br/>약물·치과 시술·입마름 평가"]
     D --> E["국소·전신 원인이<br/>증상을 설명하는가?"]
     E -- "예" --> F["원인 귀속 구강 점막 통증<br/>원인 질환 치료·약물 검토"]
-    E -- "아니요" --> G["ICHD-3 / ICOP-1<br/>기준 충족?"]
-    G -- "기간만 3개월 미만<br/>나머지 기준 충족" --> H["Probable BMS 고려<br/>대증치료·추적 재평가"]
-    G -- "충족" --> I["BMS 진단<br/>교육·비약물 치료"]
+    E -- "아니요" --> G["ICHD-3<br/>ICOP-1<br/>기준 충족?"]
+    G -- "기간만 3개월 미만<br/>나머지 기준 충족" --> H["Probable BMS <br/>고려"]
+    H --> HTx["대증치료·<br/>추적 재평가"]
+    G -- "충족" --> I["BMS 진단"]
+    I --> ITx["교육·비약물 치료"]
     G -- "불충족" --> X["진단 재검토<br/>전문의 의뢰"]
-    I --> T["통증·입마름·미각 변화<br/>수면·심리사회 요인 평가"]
-    T --> U["국소 clonazepam 등<br/>근거·위험 설명 후 <br/>단일 치료 시도"]
-    U --> V["반응·부작용 평가<br/>불응·진단 불확실 시 <br/>전문의 의뢰"]
-style A fill:#eee,stroke:#888,stroke-width:2px
-style ER fill:#f8d7da,stroke:#dc3545,stroke-width:2px
-classDef yellow fill:#fff9c4,stroke:#ffe082
-class EM,B,E,G,R yellow
-classDef sky fill:#e3f2ff,stroke:#2196f3
-class C,D,F,H,I,Q,T,U,V,X sky
-
+    ITx --> T["통증·입마름·미각 변화<br/>수면·심리사회 요인 평가"]
+    T --> U["근거·위험 설명 후 단일 치료<br/>시도(국소 clonazepam 등)"]
+    U --> V["반응·부작용 평가<br/>불응·진단 불확실 시<br/>전문의 의뢰"]
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    class A start
+    class EM,R,B,E,G decision
+    class ER emergency
+    class Q,X,V caution
+    class I,H diagnosis
+    class C,U,ITx,HTx care
+    class F,D,T plain
 ```
 
-<p align="center"><strong>혀 통증·BMS 진단 및 치료 알고리듬</strong><br/><em><mark style="color:$info;">저자 재구성 (참고 문헌 : ICHD-3 2018; ICOP-1 2020; Currie 2021; El-Rubaiy 2026)</mark></em></p>
+<p align="center"><strong>혀 통증·BMS 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : ICHD-3 2018; ICOP-1 2020; Currie 2021; El-Rubaiy 2026)</mark></em></p>
 
 ***
 
@@ -186,27 +196,27 @@ class C,D,F,H,I,Q,T,U,V,X sky
 
 ### <mark style="color:orange;">치료 방침</mark>
 
-* BMS : 진단과 양성 경과를 설명하고 완치보다 통증·기능·수면·삶의 질 개선을 목표로 공동 의사 결정
-* <mark style="background-color:red;">거대세포동맥염이 강하게 의심될 때 : CBC·ESR·CRP 등 검사를 시행하되 결과나 확진을 기다리지 않고 고용량 스테로이드를 시작하고 당일 전문과에 의뢰</mark>
-  * <mark style="background-color:red;">시각 증상이 있으면 즉시 응급 안과 평가</mark> <mark style="color:$info;">\[BSR 2020]</mark>
-* 원인이 확인된 구강 작열감 : 해당 질환을 치료
-  * 의심 약물은 임의로 중단하지 않고 처방의와 상의하여 대체 가능성을 검토
-  * 원인 치료 후에도 통증이 지속되면 BMS의 병존 여부를 재평가
+* 진단과 양성 경과를 설명하고 완치보다 통증·기능·수면·삶의 질 개선을 목표로 공동 의사 결정
 * 특정 표현형에 따른 표준 치료는 확립되지 않았으며, 한 번에 한 가지 치료를 낮은 용량으로 시작하여 효과와 부작용을 평가
 * 약제별 예상 반응 시점이 다르므로 일률적으로 8\~12주를 요구하지 않음
   * 효과가 없으면 진단·복약 순응도·동반 질환을 재검토하고 불필요한 다약제 병용을 피함
+* 치과 관련 문제 확인 : 틀니 적합도 재평가. 치과 재료 알레르기 의심 시 패치 검사
+* 거대세포동맥염이 강하게 의심되면 검사 결과를 기다리지 않고 고용량 스테로이드를 시작하고 당일 전문과에 의뢰; 시각 증상이 있으면 즉시 응급 안과 평가 (☞ [두통](../221_/015_-headache.md)) <mark style="color:$info;">\[BSR 2020]</mark>
+* 원인이 확인된 구강 작열감은 해당 질환을 치료
+  * 의심 약물은 임의로 중단하지 않고 처방의와 상의하여 대체 가능성을 검토
+  * 원인 치료 후에도 통증이 지속되면 BMS의 병존 여부를 재평가
 
 ### <mark style="color:orange;">치료 근거 요약</mark>
 
-<table><thead><tr><th width="206">치료</th><th>근거</th><th>임상적 위치</th></tr></thead><tbody><tr><td><strong>clonazepam<br>(국소 또는 전신)</strong></td><td>메타분석에서 위약 대비 통증 감소 가능성, 중등도 확실성; 국소 투여의 직접 RCT 근거가 비교적 많음</td><td>위험·허가 외 사용을 설명한 후 고려; 고령자·낙상 위험 환자 주의</td></tr><tr><td><strong>pregabalin /<br>photobiomodulation</strong></td><td>효과 신호가 있으나 낮음 또는 매우 낮은 확실성</td><td>초기 치료 불충분 시 개별적으로 고려</td></tr><tr><td><strong>gabapentin / CBT / capsaicin</strong></td><td>소규모 연구의 제한적 근거</td><td>환자 특성·선호에 따라 보조적으로 고려</td></tr><tr><td><strong>항우울제 / α-lipoic acid</strong></td><td>결과 불일치 또는 근거 불충분</td><td>공존 질환 또는 충분한 설명 후 선택적 사용</td></tr></tbody></table>
+<table><thead><tr><th width="206">치료</th><th>근거</th><th>임상적 위치</th></tr></thead><tbody><tr><td><strong>clonazepam</strong><br><strong>(국소 또는 전신)</strong></td><td>메타분석에서 위약 대비 통증 감소 가능성, 중등도 확실성; 국소 투여의 직접 RCT 근거가 비교적 많음</td><td>위험·허가 외 사용을 설명한 후 고려; 고령자·낙상 위험 환자 주의</td></tr><tr><td><strong>pregabalin /</strong><br><strong>photobiomodulation</strong></td><td>효과 신호가 있으나 낮음 또는 매우 낮은 확실성</td><td>초기 치료 불충분 시 개별적으로 고려</td></tr><tr><td><strong>gabapentin / CBT / capsaicin</strong></td><td>소규모 연구의 제한적 근거</td><td>환자 특성·선호에 따라 보조적으로 고려</td></tr><tr><td><strong>항우울제 / α-lipoic acid</strong></td><td>결과 불일치 또는 근거 불충분</td><td>공존 질환 또는 충분한 설명 후 선택적 사용</td></tr></tbody></table>
 
 * 근거 확실성은 네트워크 메타분석 기준 <mark style="color:$info;">\[J Dent Res 2023]</mark>
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
-* 충분한 수분 섭취; 얼음 조각·냉수로 일시적 증상 완화
+* 충분한 수분 섭취
+* 얼음 조각·냉수로 일시적 증상 완화
 * 자극 회피 : 알코올 함유 구강 세정제, SLS 함유 치약(SLS-free 치약으로 교체), 탄산음료·커피, 맵고 뜨겁고 신 음식
-* 틀니 적합도 재평가; 치과 재료 알레르기 의심 시 패치 검사
 * 음주·흡연 회피
 * 구강 이상기능 교정 : 혀 밀기·혀 누르기·이 악물기·이갈이를 인식하고 이완
   * 임상적 관련성이 분명하면 치과 평가 후 장치·행동치료 고려
@@ -276,28 +286,14 @@ class C,D,F,H,I,Q,T,U,V,X sky
 * 어지럼·졸림·말초부종·낙상에 주의하고 신기능에 따라 감량
 * clonazepam·opioid 등 중추신경 억제제와 병용 시 호흡억제 위험, 고령자·호흡기 질환자에서 특히 주의
 
-#### <mark style="color:$primary;">α-Lipoic acid</mark>
+#### <mark style="color:$primary;">근거가 제한적인 기타 치료</mark>
 
-* 항산화·신경염증 억제 기전
-* 600 ㎎/day가 주로 연구되었으나 RCT와 메타분석 결과가 불일치하고 근거의 질이 낮음
-* 충분한 설명 후 선택적으로 단독 시도할 수 있으나 clonazepam과의 일률적 초기 병합은 권하지 않음; 위장관 증상·두통에 주의
-* 제품 용법 : 성인 600 ㎎ qd, 충분한 물과 함께 아침식사 약 30분 전 복용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">치옥타시드</mark>](https://www.health.kr/drug/A11AMMMMM1077)<mark style="color:blue;">]</mark>
-* 철분·마그네슘 제제 및 우유 등 금속 함유 제품과 동시 복용하지 않음; 아침에 복용했다면 철분·마그네슘 제제는 점심이나 저녁에 복용
-* 인슐린·경구 혈당강하제 병용 시 혈당 감소 작용이 증가할 수 있음
-* <mark style="background-color:red;">당뇨병이 없는 사람에서도</mark> 드물게 인슐린 자가면역 증후군에 의한 저혈당(동아시아인에서 보고 多)이 생길 수 있어 의심 증상 발생 시 중단·평가 <mark style="color:$info;">\[EFSA 2021; Health Canada 2016]</mark>
-
-#### <mark style="color:$primary;">Topical lidocaine</mark>
-
-* 구강용 2% 점성 lidocaine 액제를 소량 국소 적용하여 일시적 완화를 시도할 수 있으나, 지속 효과 근거는 부족하고 일상적 장기 치료로 권하지 않음
-  * <mark style="background-color:red;">제품별 1회 사용량·사용 간격·1일 최대 사용 횟수를 지킴</mark>
-* 반응 여부로 말초 신경병증을 진단하지 않으며, 광범위 사용 시 구강·인두 감각 저하에 따른 교상·흡인 위험에 주의
-* <mark style="background-color:red;">적용 후 60분간, 그리고 구강·인두 감각이 회복될 때까지 음식 섭취·껌 씹기·뜨거운 음료를 피함</mark>
-
-#### <mark style="color:$primary;">Capsaicin</mark>
-
-* TRPV1 탈감작 기전; 소규모 연구에서 효과 신호가 있으나 초기 작열감·위장관 부작용으로 순응도가 낮음. 2026년 체계적 문헌고찰에서도 근거 확실성은 낮음\~매우 낮음으로 평가됨 <mark style="color:$info;">\[J Oral Rehabil 2026]</mark>
-* 표준화된 구강용 농도·증량법이 확립되지 않았으므로 임의 희석 프로토콜을 일반 처방으로 제시하지 않음
-* 구강용 제제 미허가; 전문의 감독하의 시험적 사용에 해당
+* α-lipoic acid : 600 ㎎ qd가 주로 연구되었으나 결과가 불일치하고 근거의 질이 낮음; 충분한 설명 후 단독으로 선택적으로 시도할 수 있음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">치옥타시드</mark>](https://www.health.kr/drug/A11AMMMMM1077)<mark style="color:blue;">]</mark>
+  * 아침식사 약 30분 전 복용, 철분·마그네슘 제제·우유와 동시 복용 피함
+  * 당뇨병 약 병용 시 혈당 감소 증강; 당뇨병이 없어도 드물게 인슐린 자가면역 증후군에 의한 저혈당이 생길 수 있음 <mark style="color:$info;">\[EFSA 2021; Health Canada 2016]</mark>
+* 국소 lidocaine 겔 : 일시적 완화를 시도할 수 있으나 지속 효과 근거가 부족함; lidocaine 단일 성분 구강용 겔은 유통 확인 안 됨
+  * 복합제 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">페리톡겔</mark>](https://www.health.kr/drug/2020021800004)<mark style="color:blue;">]</mark>(lidocaine 0.5%/cetylpyridinium)은 lidocaine 농도가 낮고 첨가 성분(에탄올 등)에 의한 자극 가능성이 있음
+* capsaicin : 소규모 연구에서 효과 신호가 있으나 초기 작열감으로 순응도가 낮고 근거 확실성이 낮음; 구강용 제제 미허가 <mark style="color:$info;">\[J Oral Rehabil 2026]</mark>
 
 #### <mark style="color:$primary;">영양 보충</mark>
 
@@ -307,7 +303,7 @@ class C,D,F,H,I,Q,T,U,V,X sky
 * 철결핍은 ferritin 단일 수치가 아니라 빈혈 여부, transferrin saturation 및 염증 상태를 종합하여 판단하며 BMS만을 위한 ferritin 50 ng/㎖ 치료 역치는 없음
 * 아연을 고용량 또는 장기간 투여하면 구리결핍이 발생할 수 있어 투여량·투여기간과 추적검사를 개별화
 
-### <mark style="color:orange;">난치성 BMS</mark>
+## <mark style="color:green;">난치성 BMS</mark>
 
 * 진단 재검토 : 놓친 점막 질환·타액분비저하·영양결핍·약물·외상성 신경병증, 동반 우울·불안·수면장애 확인
 * 구강내과·구강악안면외과 또는 구강안면통증 전문 진료 의뢰; QST 등 전문 검사를 선택적으로 고려
