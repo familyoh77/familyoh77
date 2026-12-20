@@ -208,7 +208,7 @@ flowchart TD
 
 ### <mark style="color:orange;">치료 근거 요약</mark>
 
-<table><thead><tr><th width="206">치료</th><th>근거</th><th>임상적 위치</th></tr></thead><tbody><tr><td><strong>clonazepam</strong><br><strong>(국소 또는 전신)</strong></td><td>국소·전신 투여를 통합한 네트워크 메타분석에서 위약 대비 임상적으로 중요한 통증 감소 효과가 있을 가능성이 높음; 근거 확실성 중등도</td><td>위험·허가 외 사용을 설명한 후 고려; 고령자·낙상 위험 환자 주의</td></tr><tr><td><strong>pregabalin /</strong><br><strong>photobiomodulation</strong></td><td>효과 신호가 있으나 낮음 또는 매우 낮은 확실성</td><td>초기 치료 불충분 시 개별적으로 고려</td></tr><tr><td><strong>gabapentin / CBT / capsaicin</strong></td><td>소규모 연구의 제한적 근거</td><td>환자 특성·선호에 따라 보조적으로 고려</td></tr><tr><td><strong>항우울제</strong></td><td>위약 대비 최소 임상적 중요 차이(MID)에 이르는 통증 감소가 입증되지 않음; 근거 확실성 매우 낮음</td><td>우울증·불안장애 등 별도의 적응증이 있는 경우 고려</td></tr><tr><td><strong>α-lipoic acid</strong></td><td>위약 대비 효과가 일관되지 않으며 임상적으로 중요한 통증 감소는 입증되지 않음; 근거 확실성 낮음~매우 낮음</td><td>일률적인 투여를 권하지 않으며 충분한 설명 후 선택적 사용</td></tr></tbody></table>
+<table><thead><tr><th width="186">치료</th><th width="334">근거</th><th>임상적 위치</th></tr></thead><tbody><tr><td><strong>clonazepam</strong><br><strong>(국소 또는 전신)</strong></td><td>국소·전신 투여를 통합한 네트워크 메타분석에서 위약 대비 임상적으로 중요한 통증 감소 효과가 있을 가능성이 높음; 근거 확실성 중등도</td><td>약물 치료가 필요할 때 우선 고려(국소 적용 우선)</td></tr><tr><td><strong>pregabalin /</strong><br><strong>photobiomodulation</strong></td><td>효과 신호가 있으나 낮음 또는 매우 낮은 확실성</td><td>초기 치료 불충분 시 개별적으로 고려</td></tr><tr><td><strong>gabapentin / CBT / capsaicin</strong></td><td>소규모 연구의 제한적 근거</td><td>환자 특성·선호에 따라 보조적으로 고려</td></tr><tr><td><strong>항우울제</strong></td><td>위약 대비 최소 임상적 중요 차이(MID)에 이르는 통증 감소가 입증되지 않음; 근거 확실성 매우 낮음</td><td>우울증·불안장애 등 별도의 적응증이 있는 경우 고려</td></tr><tr><td><strong>α-lipoic acid</strong></td><td>위약 대비 효과가 일관되지 않으며 임상적으로 중요한 통증 감소는 입증되지 않음; 근거 확실성 낮음~매우 낮음</td><td>일률적인 투여를 권하지 않으며 충분한 설명 후 선택적 사용</td></tr></tbody></table>
 
 * 근거 확실성은 네트워크 메타분석 기준 <mark style="color:$info;">\[J Dent Res 2023]</mark>
 
@@ -235,6 +235,7 @@ flowchart TD
 * BMS 약물 중 비교적 근거가 많지만 장기 효과·안전성 자료는 제한적
 * GABA-A 수용체 조절을 통한 통증 억제 기전으로 추정
 * 2026년 체계적 문헌고찰(20개 연구, 1,042명)에서도 국소 사용의 통증 개선 경향이 보고되었으나 연구 간 이질성이 커 국소·전신 투여의 우열이나 표현형별 반응 예측은 확정할 수 없음 <mark style="color:$info;">\[J Oral Pathol Med 2026]</mark>
+* 허가 외 사용임과 부작용을 설명한 후 고려
 
 **국소 적용 (swish-and-spit)**
 
