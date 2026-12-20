@@ -506,16 +506,22 @@ class LAR,AR,Pheno diagnosis
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* Dykewicz MS, et al. Rhinitis 2020: A practice parameter update. J Allergy Clin Immunol 2020;146(4):721-767.
-* Hellings PW, et al. Non-allergic rhinitis: Position paper of the European Academy of Allergy and Clinical Immunology. Allergy 2017;72(11):1657-1665.
-* Wise SK, et al. International consensus statement on allergy and rhinology: Allergic rhinitis - 2023. Int Forum Allergy Rhinol 2023;13(4):293-859.
-* Jacobs R, et al. Weather/temperature-sensitive vasomotor rhinitis may be refractory to intranasal corticosteroid treatment. Allergy Asthma Proc 2009;30(2):120-127.
-* Ellegård EK, et al. Fluticasone propionate aqueous nasal spray in pregnancy rhinitis. Clin Otolaryngol Allied Sci 2001;26(5):394-400. - 순수 임신성 비염에서 비내 스테로이드 효과를 평가한 무작위 위약 대조시험. [https://doi.org/10.1046/j.1365-2273.2001.00491.x](https://doi.org/10.1046/j.1365-2273.2001.00491.x)
-* Lundberg M, et al. Surgical Management of Non-Allergic Rhinitis - An EAACI Task Force Position Paper. Allergy 2026;81(11):3779-3796. - 비-알레르기비염의 표현형별 수술·시술 선택. [https://doi.org/10.1111/all.70424](https://doi.org/10.1111/all.70424)
-* American Academy of Otolaryngology-Head and Neck Surgery. Position Statement: PNN Ablation for the Treatment of Chronic Rhinitis. Approved February 2023; updated October 2026. - 약물 치료 불응성 만성 비염의 후비신경 시술. [https://www.entnet.org/resource/position-statement-posterior-nasal-nerve/](https://www.entnet.org/resource/position-statement-posterior-nasal-nerve/)
-* CDC. [How to Safely Rinse Sinuses](https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html) - 비강 세척용 물의 안전한 준비
-* American College of Radiology. ACR Appropriateness Criteria®: Sinonasal Disease. - 단순 비염과 구분되는 비부비동 질환·합병증·CSF 누출 의심 시 영상검사 선택. [https://acsearch.acr.org/docs/69502/Narrative/](https://acsearch.acr.org/docs/69502/Narrative/)
-* Children’s Health Queensland. Foreign body in the nose - Emergency management in children. 2025. - 비강 이물, 특히 버튼전지의 즉시 제거 및 자석 관련 처치. [https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/foreign-body-nose](https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/foreign-body-nose)
+* Dykewicz MS, et al. [Rhinitis 2020: A practice parameter update](https://doi.org/10.1016/j.jaci.2020.07.007). J Allergy Clin Immunol 2020;146(4):721-767
+* Hellings PW, et al. [Non-allergic rhinitis: Position paper of the European Academy of Allergy and Clinical Immunology](https://doi.org/10.1111/all.13200). Allergy 2017;72(11):1657-1665
+* Wise SK, et al. [International consensus statement on allergy and rhinology: Allergic rhinitis - 2023](https://doi.org/10.1002/alr.23090). Int Forum Allergy Rhinol 2023;13(4):293-859
+* Jacobs R, et al. [Weather/temperature-sensitive vasomotor rhinitis may be refractory to intranasal corticosteroid treatment](https://doi.org/10.2500/aap.2009.30.3206). Allergy Asthma Proc 2009;30(2):120-127
+* Ellegård EK, et al. [Fluticasone propionate aqueous nasal spray in pregnancy rhinitis](https://doi.org/10.1046/j.1365-2273.2001.00491.x). Clin Otolaryngol Allied Sci 2001;26(5):394-400
+  * 순수 임신성 비염에서 비내 스테로이드 효과를 평가한 무작위 위약 대조시험
+* Lundberg M, et al. [Surgical Management of Non-Allergic Rhinitis - An EAACI Task Force Position Paper](https://doi.org/10.1111/all.70424). Allergy 2026;81(11):3779-3796
+  * 비-알레르기비염의 표현형별 수술·시술 선택
+* American Academy of Otolaryngology-Head and Neck Surgery. [Position Statement: PNN Ablation for the Treatment of Chronic Rhinitis](https://www.entnet.org/resource/position-statement-posterior-nasal-nerve/). Approved February 2023; updated October 2026
+  * 약물 치료 불응성 만성 비염의 후비신경 시술
+* CDC. [How to Safely Rinse Sinuses](https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html)
+  * 비강 세척용 물의 안전한 준비
+* American College of Radiology. [ACR Appropriateness Criteria®: Sinonasal Disease](https://acsearch.acr.org/docs/69502/Narrative/)
+  * 단순 비염과 구분되는 비부비동 질환·합병증·CSF 누출 의심 시 영상검사 선택
+* Children’s Health Queensland. [Foreign body in the nose - Emergency management in children](https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/foreign-body-nose). 2025
+  * 비강 이물, 특히 버튼전지의 즉시 제거 및 자석 관련 처치
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
