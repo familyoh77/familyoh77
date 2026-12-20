@@ -6,8 +6,8 @@
 * 빈도 : 소아 6\~8회/년, 성인 2\~3회/년
 * 재감염 : 원인 바이러스의 종류·혈청형이 다양하고 서로 다른 형 사이의 교차면역이 제한적이며, 일부 바이러스에서는 감염 후 보호면역이 불완전하거나 감소하여 반복 감염이 가능함
 * 바이러스 배출 및 전염력 : 대개 증상 발생 전후와 초기 수일에 높지만 바이러스·연령·면역 상태에 따라 다르며, 증상 호전 후에도 바이러스가 검출될 수 있음
-* 경과 : 증상은 대개 2\~3일째 가장 심하고 7\~10일 내 자연 호전
-  * 콧물은 2주 이상 지속될 수 있으며, 다른 감기 증상이 먼저 좋아져도 기침은 발병 후 2\~3주까지 이어질 수 있음; 흡연자는 증상이 더 오래 지속될 수 있음
+* 경과 : 증상은 대개 2\~3일째 가장 심하고 7\~10일 내 자연 호전되나, 콧물·기침은 더 오래 지속될 수 있음
+  * 흡연자는 증상이 더 오래 지속될 수 있음
 
 ## <mark style="color:green;">원인</mark>
 
@@ -19,14 +19,23 @@
 
 * 200종 이상의 바이러스가 감기 증후군을 일으킬 수 있으며 rhinovirus가 가장 흔함
 * 계절성 human coronavirus, adenovirus, parainfluenza virus, RSV, human metapneumovirus 등도 감기 유사 증상을 일으킬 수 있음
-* 인플루엔자와 SARS-CoV-2 감염은 초기에는 감기처럼 보일 수 있으나, 고위험군에서 조기 진단과 특이 치료가 가능하므로 별도 질환으로 감별
-* 호흡기 검체에서 세균이 검출되더라도 집락화일 수 있으므로, 검출 자체가 세균성 감염이나 항생제 적응증을 의미하지 않음
+* 인플루엔자와 SARS-CoV-2 감염은 초기에는 감기처럼 보일 수 있으나, 조기 진단과 특이 치료가 가능하므로 별도 질환으로 감별
+
+{% hint style="info" %}
+호흡기 검체에서 세균이 검출되더라도 집락화일 수 있으므로, 검출 자체가 세균성 감염이나 항생제 적응증을 의미하지 않음
+{% endhint %}
 
 ### <mark style="color:orange;">전파 경로</mark>
 
 * 대화·호흡·기침·재채기에서 발생한 호흡기 입자의 흡입, 눈·코·입 점막으로의 직접 침착, 오염된 손을 통한 자가 접종 등으로 전파
 * 전파 경로의 상대적 중요도는 바이러스, 환기, 거리, 체류 시간에 따라 달라지므로 비말과 에어로졸을 1\~2 m 기준으로 엄격히 구분하지 않음
 * 밀폐·밀집·밀접 환경과 환기 불량은 호흡기 바이러스 전파 위험을 높임
+* 전파 경로의 상대적 중요도는 바이러스, 환기, 거리, 체류 시간에 따라 달라짐
+
+{% hint style="info" %}
+과거에는 입자 크기(약 5 ㎛)와 거리(1\~2 m)를 기준으로 비말과 에어로졸(공기 매개)을 나누었으나, 실제 호흡기 입자의 크기는 연속적임. 작은 입자는 가까운 거리에서 농도가 가장 높고, 환기가 나쁜 실내에서는 더 멀리까지 떠다니며 오래 머물 수 있음 - 이에 따라 WHO는 이를 '감염성 호흡기 입자'로 통칭하고, 공기를 통한 전파(흡입)와 점막 직접 침착으로 나누어 설명함 <mark style="color:$info;">\[WHO].</mark>\
+가까운 거리일수록 위험이 크지만 1\~2 m 거리 유지만으로 안전하다고 보지 않으며, 환기와 마스크 착용을 함께 고려함.
+{% endhint %}
 
 ### <mark style="color:orange;">위험인자</mark>
 
@@ -41,8 +50,9 @@
 
 * 일반적 경과 : 인후 불편감, 콧물·코막힘, 재채기, 기침 등이 서서히 나타나며 2\~3일째 가장 심함
   * 경과 중 콧물이 누렇거나 진해질 수 있으나 그 자체는 세균 감염의 증거가 아님
-* 콧물/코막힘 : 거의 모든 환자에서 발생; 보통 빨리 호전
 * 재채기 : 환자의 ⅔에서 초기에 발생
+* 콧물/코막힘 : 거의 모든 환자에서 발생
+  * 보통 빨리 호전되나 콧물은 2주 이상 지속될 수 있음
 * 기침 : 환자의 ½에서 발생; 보통 코 증상 발생 후 출현
   * 다른 감기 증상이 먼저 좋아져도 기침은 발병 후 2\~3주까지 이어질 수 있음
 * 목구멍의 통증 또는 자극, 쉰 목소리, 두통, 전신 권태감 등이 동반될 수 있음
@@ -86,7 +96,7 @@
 * 만성 심폐질환자의 기저질환 악화(평소보다 숨참, 부종 증가, 흡입제 사용 증가 등) `COPD 악화` `천식 악화` `심부전 악화`
 * 심한 귀 통증·이루 `급성 중이염`
 * 갑작스러운 청력 저하, 특히 편측성·이명 동반 `돌발성 난청`
-* 심한 일측 인후통, 개구장애, 목젖 편위, 웅얼거리는 음성  `편도주위농양`
+* 심한 일측 인후통, 개구장애, 목젖 편위, 웅얼거리는 음성 `편도주위농양`
 * 소아의 편측 악취성 콧물 `코 이물`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
@@ -158,35 +168,6 @@
 ***
 
 ```mermaid
-flowchart TD
-    A["감기 유사 증상"] --> X["Red Flags 또는<br/>고위험군?"]
-    X -->|예| E["응급도 판단 및 원인 평가<br/>폐렴·인플루엔자·<br/>COVID-19·합병증 감별"]
-    X --->|아니오| B["가장 불편한 증상<br/>1~2개 선택<br/>✽＜2세: 코 울혈 제거제·<br/>항히스타민제 함유<br/>감기약 사용 안 함"]
-    B -->|콧물·재채기| R["•생리식염수<br/>•성인: 1세대 <br/>항히스타민제<br/>선택적 단기 사용"]
-    B -->|코막힘| C["•생리식염수<br/>•성인: 비내 코 울혈 제거제<br/>원칙 3일 이내, 최대 5일<br/>경구제는<br/>금기·상호작용 확인"]
-    B -->|기침| K["•따뜻한 음료·꿀(≥1세)<br/>•성인: 진해제 1종<br/> 선택 가능<br/>•천명 시 천식<br/>·기도폐쇄 평가"]
-    B -->|발열·통증| F["•acetaminophen <br/>또는 NSAID<br/>•복합제 중복<br/>성분 확인"]
-    B -->|인후통| S["•수분 섭취·가글<br/>•해열진통제<br/>•인후 사탕(≥6세)"]
-    R --> Z["환자 교육 + 경과 관찰"]
-    C --> Z
-    K --> Z
-    F --> Z
-    S --> Z
-    Z --> Y["코·전신 증상<br/>10일 이내 호전?"]
-    Y -->|예| END["코·전신 증상 호전"]
-    Y -->|아니오 또는 재악화| RE["재평가<br/>세균성 비부비동염<br/>·폐렴 등 감별"]
-    END -.->|성인: 기침만 3주 이상 지속| PIC["지속 기침 원인 평가<br/>3주 이상~8주 이하: PIC 등 감별<br/>＞8주: 만성 기침 평가"]
-    END -.->|소아: 기침 4주 초과 지속| PC["만성 기침 원인 평가"]
-    style A fill:#eeeeee,stroke:#888888,stroke-width:2px
-    style E fill:#f8d7da,stroke:#dc3545
-    classDef yellow fill:#fff9c4,stroke:#ffe082
-    class X,B,Y yellow
-    classDef sky fill:#e3f2ff,stroke:#2196f3
-    class R,C,K,F,S sky
-    style END fill:#e3f2ff,stroke:#2196f3
-    style RE fill:#fdebd0,stroke:#e67e22
-    style PIC fill:#ECECFF,stroke:#9370DB
-    style PC fill:#ECECFF,stroke:#9370DB
 ```
 
 <p align="center"><strong>감기 접근 및 치료 알고리듬</strong></p>
@@ -315,7 +296,7 @@ flowchart TD
 * 기전 : 기침 경로의 C-fiber 억제
 * 효과 : 일부 메타분석에서 dextromethorphan 대비 동등 이상 효과
 * 허가 적응증 : 급·만성기관지염에서의 기침; 단순 감기 기침에 대한 사용은 허가 외 사용이며, 효과 근거는 제한적임
-* 성인 : levodropropizine 60 ㎎ tid, 최소 6시간 간격 <mark style="color:blue;">\[드로피진 </mark>[<mark style="color:blue;">60 ㎎/T</mark>](https://www.health.kr/drug/A11APPPPP1126)<mark style="color:blue;">, 시럽 </mark>[<mark style="color:blue;">6 ㎎/㎖</mark>](https://www.health.kr/drug/A11AOOOOO0086)<mark style="color:blue;">]</mark>; 시럽은 1회 10 ㎖
+* 성인 : levodropropizine 60 ㎎ tid, 최소 6시간 간격 <mark style="color:blue;">\[드로피진</mark> [<mark style="color:blue;">60 ㎎/T</mark>](https://www.health.kr/drug/A11APPPPP1126)<mark style="color:blue;">, 시럽</mark> [<mark style="color:blue;">6 ㎎/㎖</mark>](https://www.health.kr/drug/A11AOOOOO0086)<mark style="color:blue;">]</mark>; 시럽은 1회 10 ㎖
 * 소아 시럽 : 10\~20 ㎏은 18 ㎎(3 ㎖) tid, 20\~30 ㎏은 30 ㎎(5 ㎖) tid, 최소 6시간 간격
   * 소아 단순 감기에서는 routine 사용하지 않음
 * 성인 서방정 : <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레보케어 CR</mark>](https://www.health.kr/drug/2017041300005)<mark style="color:blue;">]</mark> 90 ㎎/T bid; 쪼개거나 부수지 않고 그대로 삼킴
@@ -395,7 +376,7 @@ flowchart TD
 * 점액 용해제 (mucolytics) : N-acetylcysteine, bromhexine, erdosteine, sobrerol
 * 점액 활성제 (mucokinetics) : ambroxol, acebrophylline 등
 
-<table data-header-hidden data-search="false"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td>성분명 <mark style="color:blue;">[상품명]</mark></td><td>용법</td><td>비고</td></tr><tr><td>guaifenesin <mark style="color:blue;">[코데닝]*</mark></td><td>2T tid (복합제)</td><td>단순 감기에서 근거 제한적; chlorpheniramine·dihydrocodeine 등 중복 주의</td></tr><tr><td>carbocysteine <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A3060A0189">리나치올</a>]</mark></td><td>375 ㎎/C 2C tid (호전 후 1C qid)</td><td>점액 조절</td></tr><tr><td>N-acetylcysteine <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A1530A0114">뮤테란</a>]</mark></td><td>200 ㎎/C tid</td><td>단순 감기에서 routine 사용하지 않음</td></tr><tr><td>bromhexine <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A2070A0052">브롬헥신</a>]</mark></td><td>8 ㎎/T 1~2T tid</td><td>근거 제한적</td></tr><tr><td>erdosteine <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A0431A0054">엘도스</a>]</mark></td><td>300 ㎎/C bid~tid</td><td>단순 감기에서 routine 사용하지 않음</td></tr><tr><td>sobrerol <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A1070A0106">소부날</a>]</mark></td><td>200 ㎎/C bid</td><td>단순 감기에서 routine 사용하지 않음</td></tr><tr><td>ambroxol <mark style="color:blue;">[<a href="https://www.health.kr/drug/2009071505405">뮤코펙트</a>]</mark></td><td>30 ㎎/T tid</td><td>점액 활성; 근거 제한적</td></tr><tr><td>acebrophylline <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11ABBBBB1287">설포라제</a>]</mark></td><td>100 ㎎/C bid</td><td>단순 감기에서 routine 사용하지 않음</td></tr></tbody></table>
+<table data-header-hidden data-search="false"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td>성분명 <mark style="color:blue;">[상품명]</mark></td><td>용법</td><td>비고</td></tr><tr><td>guaifenesin <mark style="color:blue;">[코데닝]*</mark></td><td>2T tid (복합제)</td><td>단순 감기에서 근거 제한적; chlorpheniramine·dihydrocodeine 등 중복 주의</td></tr><tr><td>carbocysteine <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A3060A0189"><mark style="color:blue;">리나치올</mark></a><mark style="color:blue;">]</mark></td><td>375 ㎎/C 2C tid (호전 후 1C qid)</td><td>점액 조절</td></tr><tr><td>N-acetylcysteine <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1530A0114"><mark style="color:blue;">뮤테란</mark></a><mark style="color:blue;">]</mark></td><td>200 ㎎/C tid</td><td>단순 감기에서 routine 사용하지 않음</td></tr><tr><td>bromhexine <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A2070A0052"><mark style="color:blue;">브롬헥신</mark></a><mark style="color:blue;">]</mark></td><td>8 ㎎/T 1~2T tid</td><td>근거 제한적</td></tr><tr><td>erdosteine <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0431A0054"><mark style="color:blue;">엘도스</mark></a><mark style="color:blue;">]</mark></td><td>300 ㎎/C bid~tid</td><td>단순 감기에서 routine 사용하지 않음</td></tr><tr><td>sobrerol <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1070A0106"><mark style="color:blue;">소부날</mark></a><mark style="color:blue;">]</mark></td><td>200 ㎎/C bid</td><td>단순 감기에서 routine 사용하지 않음</td></tr><tr><td>ambroxol <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2009071505405"><mark style="color:blue;">뮤코펙트</mark></a><mark style="color:blue;">]</mark></td><td>30 ㎎/T tid</td><td>점액 활성; 근거 제한적</td></tr><tr><td>acebrophylline <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB1287"><mark style="color:blue;">설포라제</mark></a><mark style="color:blue;">]</mark></td><td>100 ㎎/C bid</td><td>단순 감기에서 routine 사용하지 않음</td></tr></tbody></table>
 
 > _\*코데닝은 guaifenesin 단일제가 아닌 오피오이드성 진해제 복합제이므로 다른 진해제·항히스타민제·교감신경작용제와 중복하지 않음. 위 약제들은 단순 감기의 필수 치료가 아님._
 
@@ -655,7 +636,7 @@ flowchart TD
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
-* 건강보험심사평가원. [진해거담제 일반원칙](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901&sno=1&mtgMtrRegSno=0022)
+* 건강보험심사평가원. [진해거담제 일반원칙](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901\&sno=1\&mtgMtrRegSno=0022)
   * 경구 진해거담제 급여 인정 범위
 * 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
