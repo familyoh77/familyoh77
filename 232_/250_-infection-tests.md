@@ -15,7 +15,6 @@
 
 **언제 시행하는가**
 
-* <mark style="background-color:red;">급성 감염에서 염증표지자가 필요하면 CRP를 우선하고, PCT를 일률적으로 추가하지 않음</mark> (☞ [공통 기본 검사 - CRP](242_-common-tests.md#crp))
 * 입원 폐렴 환자에서 항생제 치료 반응 평가와 중단 판단
 * 성인 패혈증 의심 시 항생제 시작은 임상 평가로 결정하며 PCT 결과를 기다리지 않음 <mark style="color:$info;">\[SSC 2026]</mark>
 * 성인 패혈증·패혈성 쇼크에서 감염원 조절이 충분하고 적정 치료 기간이 불명확하면 PCT 추세와 임상 소견을 함께 보아 항생제 중단을 판단 <mark style="color:$info;">\[SSC 2026]</mark>
@@ -40,7 +39,7 @@
 
 **위양성·위음성**
 
-* <mark style="background-color:red;">세균 감염 없이</mark> 높은 경우 : 큰 수술·외상·화상, 심인성 쇼크, 신생아(생후 48시간), 신기능 저하(특히 eGFR ＜30 또는 투석), 갑상선 수질암·소세포폐암, 말라리아
+* 감염 없이 높은 경우 : 큰 수술·외상·화상, 심인성 쇼크, 신생아(생후 48시간), 신기능 저하(특히 eGFR ＜30 또는 투석), 갑상선 수질암·소세포폐암, 말라리아
 * 세균 감염인데 낮은 경우 : 감염 초기, 국소 감염(농양·농흉), 비정형 병원체(_Mycoplasma_ 등)
 
 **급여**
@@ -336,6 +335,7 @@
   * 25세 이상이라도 새 파트너·다수 파트너 등 위험이 있으면 매년
   * MSM : 최소 연 1회 노출 부위별 임질·클라미디아와 매독·HIV (고위험은 3\~6개월)
   * 임신 초기 : 매독·HIV·HBsAg; 25세 미만·위험인자 임신부는 클라미디아·임질
+* HIV 검사 권고 지표 질환 : 원인 불명이거나 반복되는 입안 칸디다증, 식도 칸디다증 등. 노출력이 확인되지 않아도 설명·동의 후 검사를 권유 <mark style="color:$info;">\[BHIVA/BASHH/BIA 2020]</mark>
 * 한 가지 STI가 진단되면 HIV 검사와 노출에 따른 매독·HBV·HCV 등 동반 감염 평가
 * 저위험 무증상 이성애 남성의 일률적 선별은 근거가 충분하지 않음
 
@@ -349,6 +349,7 @@
 * 임질 치료 실패·내성 의심 : 재치료 전 배양·감수성
 * 임균 NAAT는 감수성을 알려주지 않음. 인두 NAAT 완치 판정 양성은 가능한 경우 재치료 전에 배양으로 확인하고 분리 균주의 감수성을 평가
 * 생식기 궤양 : 매독 혈청검사 + 병변 HSV NAAT 또는 배양
+* 결막 임균·클라미디아 의심 : 결막 검체 NAAT는 검사실 검증 여부를 확인하고, 노출 부위(생식기 등) 검사를 함께 시행 (☞ 결막염의 병원체 검사)
 * 최근 노출 후 창기간이면 병원체별 적정 시점에 반복 검사
 
 **해석·절단값**
@@ -643,8 +644,11 @@
 ### <mark style="color:orange;">임상 근거</mark>
 
 * [Infectious Mononucleosis: Rapid Evidence Review. Am Fam Physician 2023.](https://www.aafp.org/pubs/afp/issues/2023/0100/infectious-mononucleosis.html)
+* [CDC. Laboratory Testing for Epstein-Barr Virus.](https://www.cdc.gov/epstein-barr/php/laboratories/index.html)
 
 * [질병관리청·대한감염학회 등. 성매개감염 진료지침 2023, 임균감염의 추적 관찰.](https://www.daedeok.go.kr/board/binary/CHC_000005/2085881.pdf)
+* [Palfreeman A, et al. BHIVA/BASHH/BIA adult HIV testing guidelines 2020. HIV Med 2020;21(Suppl 6):1-26.](https://doi.org/10.1111/hiv.13015) - HIV 검사 권고 지표 질환
+* [CDC. Sexually Transmitted Infections Treatment Guidelines.](https://www.cdc.gov/std/treatment-guidelines/STI-Guidelines-2021.pdf)
 * [질병관리청. 2026년 국가예방접종 지침, B형간염 주산기감염 예방사업.](https://www.kdca.go.kr/bbs/kdca/55/306843/download.do)
 * [CDC. STI Treatment Guidelines, Hepatitis B.](https://www.cdc.gov/std/treatment-guidelines/hbv.htm)
 * [Canadian Paediatric Society. Management of well-appearing febrile young infants aged ≤90 days. Updated 2026.](https://cps.ca/en/documents/position/management-of-well-appearing-febrile-young-infants-aged-90-days) - 위험 분류 표 1과 체온·소변 검체 기준
@@ -666,7 +670,7 @@
 * CDC. Pertussis: Clinical Testing; COVID-19: Clinical Testing Guidance.
 * Nicolle LE, et al. Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update by IDSA. Clin Infect Dis 2019;68:e83-e110.
 * EAU Guidelines on Urological Infections. 2026.
-* [Workowski KA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep 2021;70(4):1-187.](https://www.cdc.gov/std/treatment-guidelines/STI-Guidelines-2021.pdf)
+* Workowski KA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep 2021;70(4):1-187.
 * 질병관리청. 홍역 대응 지침 2026; 2026년도 예방접종대상감염병 관리 지침(유행성이하선염); 2026년도 엔테로바이러스감염증·수족구병 관리지침.
 * CDC. Measles Surveillance Manual 2025; Laboratory Testing for Mumps.
 * Mitchell KB, et al. Academy of Breastfeeding Medicine Clinical Protocol #36: The Mastitis Spectrum. Breastfeed Med 2022.

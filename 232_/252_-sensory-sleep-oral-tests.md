@@ -14,21 +14,24 @@
 
 **검사 방법**
 
-1. 화학 손상이면 검사보다 세척을 먼저; 안구 개방손상이 의심되면 조작을 멈추고 보호대 적용
+1. 화학 손상이면 검사보다 세척을 먼저; 가능한 경우 결막낭 pH를 확인하되 세척을 지연하지 않음. 생리적 범위(약 7.0\~7.2)에 도달한 뒤 세척을 멈추고 5\~10분 후에도 유지되는지 재확인. 안구 개방손상이 의심되면 점안제·안압 측정·안구 초음파 등 추가 조작을 하지 않고 보호대 적용
 2. 시력 : 안경을 쓴 상태로 양안 각각 측정, 저하되면 핀홀로 굴절 이상과 구분 - 처치 전에 기준치 기록
 3. 눈꺼풀·안와 주위, 안구운동·복시·운동 시 통증, 안구돌출
 4. 동공 : 크기·모양, 직접·간접 대광반사, swinging flashlight test로 상대구심동공운동장애(RAPD)
-5. 충혈 양상, 분비물, 각막 투명도·백색 침윤, 전방출혈·전방축농
+5. 충혈 양상, 분비물, 각막 투명도·백색 침윤, 전방출혈·전방축농. 각막감각저하·신경영양각막염이 의심되면 국소마취제 점안 전에 각막감각을 평가
 6. fluorescein 염색 후 코발트블루 빛(또는 세극등) 관찰; 선상 찰과상·이물이 의심되면 위눈꺼풀을 뒤집어 확인 (개방손상이 배제된 경우만)
 7. 안압 : 안구 개방손상이 배제된 경우에만 측정
+   * 급성 폐쇄각녹내장이 의심되면 안압 측정을 위해 의뢰를 지연하지 않음
+   * corticosteroid 점안을 10일 이상 지속하거나 반복 처방할 때는 안압을 확인
 
 **해석·절단값**
 
 * 형광 염색
   * 선상·지도 모양 결손 : 찰과상 (위눈꺼풀 이물이면 세로 선상 결손)
   * 말단이 팽대한 수지상 병변 : HSV 각막염 - 당일 안과, 스테로이드 점안 금지
-  * 미만성 점상 염색 : 광각막염(용접·자외선, 6\~12시간 후 양안), 건성안
-  * 콘택트렌즈 착용자의 백색 침윤·염색 : 감염성 각막염 - 당일 안과
+  * 미만성 점상 염색 : 광각막염(용접·자외선, 6\~12시간 후 양안), 눈마름증
+  * 하부 각막의 점상 염색 : 토안·노출각막염, 점안제 독성, 눈꺼풀염 등
+  * 콘택트렌즈 착용자의 백색 침윤·염색 : 감염성 각막염 - 당일 안과; 빠르게 진행하거나 시력 저하·심한 통증이 동반되면 즉시 의뢰 (☞ 그 밖의 안과 평가)
 * Seidel 양성 : 형광 색소가 방수에 희석되어 흘러내림 - 개방손상, 즉시 의뢰
 * 교감성 눈부심(반대쪽 눈에 빛을 비출 때 환측 통증) : 전방포도막염 시사
 * 지속되는 시력 저하, RAPD, 동공 변형은 단순 결막염이 아님
@@ -39,6 +42,8 @@
 * 분비물의 색·성상만으로 바이러스성과 세균성 결막염을 구분하지 못함
 * 안압계가 없을 때 안구 촉진은 보조 단서일 뿐 확진·배제 검사가 아님 (외상·개방손상 의심 시 금지)
 * 안구 내 이물 : 비조영 박절편 안와 CT - 나무 등 유기물은 CT에서 놓칠 수 있고, 금속 이물 의심 시 MRI 금기; 단순 X선은 배제 목적으로 권장하지 않음
+* CT 음성만으로 안구 내 이물을 배제하지 않음 - 고속 금속 파편 손상 등 의심이 지속되면 안과 평가
+* 각막 이물 제거 후 시력·형광 염색·Seidel을 다시 확인
 
 ***
 
@@ -67,9 +72,9 @@
 
 **무엇을 보는가**
 
-* 건성안(DED) : 증상 + 눈물막·안구 표면 항상성 이상 <mark style="color:$info;">\[TFOS DEWS III 2025]</mark>
+* 눈마름증(DED) : 증상 + 눈물막·안구 표면 항상성 이상 <mark style="color:$info;">\[Am J Ophthalmol 2025a]</mark>
 * 눈물막 파괴 시간(NIBUT·FBUT) : 눈물막 안정성
-* 안구 표면 염색 : 각막(fluorescein)·결막(lissamine green)·안검연 손상
+* 안구 표면 염색 : 각막(fluorescein)·결막(lissamine green)·눈꺼풀 가장자리 손상
 * 눈물 삼투압 : 눈물의 고삼투압
 * Schirmer 검사 : 수성 눈물 분비량
 
@@ -81,22 +86,24 @@
 **검사 방법**
 
 * 증상 선별 : OSDI-6 (지난 1개월, 6문항, 각 0\~4점, 0\~24점)
-* 덜 침습적인 검사부터 : NIBUT → 삼투압 → FBUT(형광 색소 최소량) → 염색
-* Schirmer : 점안 마취 없이 아래눈꺼풀 바깥 1/3에 여과지를 걸고 5분 후 젖은 길이 측정
+  * OSDI-6은 한국어판 타당도 검증이 확인되지 않음
+  * DEQ-5는 보조 설문으로 사용할 수 있으나 DEWS III 표준 진단 알고리듬의 동등한 대안은 아님
+* 응급질환을 우선 배제한 뒤 덜 침습적인 검사부터 시행 : NIBUT → 삼투압 → FBUT(형광 색소 최소량) → 염색 → Schirmer(마지막). 점안·눈꺼풀 조작·마이봄샘 압출은 비침습 검사 뒤에 시행
+* Schirmer I : 점안마취 없이 아래눈꺼풀 바깥 1/3에 여과지를 걸고 5분 후 젖은 길이 측정. 안구 표면 염색은 표면 손상, Schirmer는 눈물 분비량을 평가하므로 서로 대체하지 않음
 
 **해석·절단값**
 
-* OSDI-6 ≥4점 : 건성안 의심 (0\~3 정상, 4\~8 경증\~중등도, 9\~24 중증 증상) <mark style="color:$info;">\[Am J Ophthalmol 2025]</mark>
-* 증상 양성 + 다음 중 1가지 이상 양성이면 건성안 진단
+* OSDI-6 ≥4점 : 눈마름증 의심 (0\~3 정상, 4\~8 경증\~중등도, 9\~24 중증 증상) <mark style="color:$info;">\[Am J Ophthalmol 2025a]</mark>
+* 증상 양성 + 다음 중 1가지 이상 양성이면 눈마름증 진단
   * NIBUT ＜10초
   * FBUT ＜5초 (NIBUT을 할 수 없을 때)
   * 눈물 삼투압 ≥308 mOsm/L 또는 양안 차이 ＞8 mOsm/L (TearLab 기준)
-  * 각막 형광 점상 ＞5개, 결막 lissamine green 점상 ＞9개, 또는 안검연 염색 길이 ≥2 ㎜·폭 ≥25%
-* Schirmer ≤5 ㎜/5분 : 수성 눈물 결핍 기전 시사 (건성안 진단의 필수 검사는 아님)
+  * 각막 형광 점상 ＞5개, 결막 lissamine green 점상 ＞9개, 또는 눈꺼풀 가장자리 염색 길이 ≥2 ㎜·폭 ≥25%
+* Schirmer ≤5 ㎜/5분 : 수성 눈물 결핍 기전 시사 (눈마름증 진단의 필수 검사는 아님)
 
 **위양성·위음성**
 
-* 검사 1가지 음성으로 건성안을 배제하지 않음 - 최소 2가지 항상성 지표를 평가
+* 검사 1가지 음성으로 눈마름증을 배제하지 않음 - 최소 2가지 항상성 지표를 평가
 * 형광 색소를 많이 넣으면 FBUT이 짧아짐
 * 쇼그렌병 분류기준에서 Schirmer·안구 염색은 일부 항목일 뿐 - 자가항체(anti-SSA/Ro)와 함께 판단
 
@@ -137,6 +144,7 @@
 
 * 공기이경(pneumatic otoscopy) : 고막 위치·색·투명도와 압력 변화에 따른 움직임 - 중이 삼출액(MEE)
 * 고막운동성계측(tympanometry) : 외이도 압력 변화에 따른 고막 탄성(compliance) - 중이 삼출액, 이관 음압, 천공
+* 등골근 반사(acoustic reflex)·이관 기능검사 : 전음성 난청·이관 기능장애의 보조 평가로 전문 청각검사에서 선택
 
 **언제 시행하는가**
 
@@ -148,22 +156,24 @@
 
 * 이경 : 귀지를 제거하고 밀폐되는 이경 귀경으로 고막을 가볍게 가압 - 움직임 관찰
 * tympanometry : 외이도를 탐침으로 밀폐하고 자동 측정; 외이도 용적을 함께 확인
+* 외상성 고막 천공이 의심되면 공기이경 가압과 귀 세척을 하지 않음
 
 **해석·절단값**
 
-* 급성 중이염 : MEE + 중등도\~고도 고막 팽륜, 또는 새로운 이루(외이도염 아님), 또는 경도 팽륜 + 48시간 이내 귀 통증 또는 고막의 강한 발적 <mark style="color:$info;">\[AAP 2013]</mark>
-  * 고막 팽륜이 가장 신뢰할 만한 소견
+* 급성 중이염 : MEE + 중등도\~고도 고막 팽륭, 또는 새로운 이루(외이도염 아님), 또는 경도 팽륭 + 48시간 이내 귀 통증 또는 고막의 강한 발적 <mark style="color:$info;">\[AAP 2013]</mark>
+  * 고막 팽륭이 가장 신뢰할 만한 소견
 * tympanometry
 
 <table><thead><tr><th width="120">유형</th><th>해석</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>정상</td></tr><tr><td><strong>B + 외이도 용적 정상</strong></td><td>중이 삼출액</td></tr><tr><td><strong>B + 외이도 용적 증가</strong></td><td>고막 천공 또는 개방된 환기관</td></tr><tr><td><strong>B + 외이도 용적 감소</strong></td><td>귀지·외이도 폐쇄, 측정 오류</td></tr><tr><td><strong>C</strong></td><td>중이 음압(대개 −100 daPa 이하) - 이관 기능장애 시사, 급성 중이염 근거로는 약함</td></tr></tbody></table>
 
 * Valsalva 통기 여부나 ETDQ-7 점수만으로 이관 기능장애를 확진하지 않음
+* OME가 의심되는 소아는 초기 정식 평가에서 연령에 맞는 청력검사를 시행하고, 진단이 불확실하면 tympanometry를 시행. 난청을 동반한 양측 OME는 약 3개월 후 청력을 재평가하고, 편측 OME도 3개월 재평가를 고려. 일상·의사소통 영향이 크거나 발달 위험이 높으면 조기 개입하며, 3개월 관찰을 최초 청력검사를 미루는 근거로 삼지 않음. NICE NG233은 OME 수술 6주 후 청력검사를 권고 <mark style="color:$info;">[NICE NG233]</mark>
 
 **위양성·위음성**
 
 * 우는 아이는 고막이 붉어짐 - 발적만으로 중이염을 진단하지 않음
-* tympanometry는 특이도는 높으나 민감도가 낮아 정상이어도 간헐적 이관 기능장애를 배제하지 못함
-* 내 목소리·숨소리가 울리면(autophony) 개방성 이관 - 호흡에 따른 고막 움직임 관찰
+* tympanometry의 성능은 판정 대상·기준·연령에 따라 다름. Type B는 중이 삼출액을 지지하지만 단독으로 AOM을 확진하지 않으며, 정상 결과도 간헐적·기압 유발형 이관 기능장애를 배제하지 못함
+* 내 목소리·숨소리가 울리면(autophony) 개방성 이관 의심 - 호흡에 따른 고막 움직임을 관찰하고, 필요하면 호흡하며 장시간 기록하는 tympanometry(long time-base)로 확인
 
 ***
 
@@ -177,7 +187,8 @@
 **언제 시행하는가**
 
 * 청력 저하, 귀 먹먹함, 이명, 어지럼 동반 청각 증상
-* 갑작스러운 일측 청력 저하 : 돌발성 감각신경성 난청(SSNHL) 등을 고려하여 당일 평가
+* 갑작스러운 청력 저하(편측 또는 양측) : 돌발성 감각신경성 난청(SSNHL) 등을 고려하여 당일 평가
+* 급성 음향 외상(폭발음·총성 등) 후 : 가능한 한 조기에 순음청력검사로 기준 역치를 기록하고 2주 이내와 약 6개월에 재검. 소음 속 어음 인지 저하도 평가
 * AVS와 새 일측 청력 저하가 동반되면 AICA·미로 경색을 감별하기 위해 즉시 뇌졸중 평가와 청각 평가를 병행. 지속성 AVS 없이 새 청력 저하가 주증상이면 24시간 이내 이비인후과 평가
 
 **검사 방법**
@@ -195,7 +206,9 @@
 
 **위양성·위음성**
 
-* Rinne는 기도-골도 차이가 약 20\~25 dB 이상일 때 음성이 되므로 경미한 전음성 난청은 놓침
+* 경미한 전음성 난청에서는 Rinne가 양성일 수 있으며, 음성으로 전환되는 기도-골도 차이는 검사 조건에 따라 달라 일정 수치로 확정하지 않음
+* 심한 일측 감각신경성 난청에서는 반대쪽 귀가 골전도음을 감지하여 Rinne 위음성이 생길 수 있음. 소리굽쇠 검사만으로 청력 정도·기전을 확정하지 않고 정식 청력검사로 확인
+* 외상·소음 노출 후에는 가능한 한 조기에 기도·골도 역치를 기록하고, 기존 청력 대비 변화량과 절대 역치(dB HL)를 구분. 기저 자료가 없으면 건측·과거 기록 등을 참고하여 전문적으로 해석
 * 귀지 전색은 가장 흔한 전음성 원인 - 이경으로 먼저 확인
 * 저주파 전음성 난청처럼 보이는 상반고리관 피열증후군(SCDS) - VEMP·측두골 CT로 확진
 
@@ -212,7 +225,8 @@
 
 * 만성 비부비동염(CRS) 의심 : 객관적 염증 증거가 필요할 때 - 증상만으로 진단하지 않음
 * 알레르기비염 등이 비전형적이거나 치료에 반응하지 않을 때, 비용종·종양 의심
-* 일측성 반복 코피, 패킹·소작 후 반복 출혈
+* 코피는 전비경으로 출혈점을 확인. 일측성 반복 코피, 패킹·소작 후 반복 출혈, 지혈이 어렵거나 숨은 병변이 의심되면 비강 내시경 평가
+* 반복 양측 코피나 가족력이 있으면 비강·구강 모세혈관확장과 HHT 단서를 확인. 청소년 남아의 반복 편측 출혈·코막힘·혈관성 종괴는 JNA를 고려하며 외래에서 무리하게 조작·생검하지 않음
 * 편측 혈성·악취성 비루, 지속하는 편측 비폐색 등은 이비인후과 내시경 평가. CT는 의심되는 부비동 병변·합병증과 전문 진찰 소견에 따라 선택
 * 합병증 없는 급성 비부비동염(ARS)에는 CT를 하지 않음
 
@@ -220,13 +234,15 @@
 
 * 비강 내시경 : 국소 마취·혈관수축제 분무 후 시행 (이비인후과)
 * 같은 방문에서 후각 기능 검사를 함께 시행하면 비강 국소마취제·혈관수축제 분무 전에 후각을 검사
-* CT : 비조영 부비동 CT; 치성 원인이 의심되면 dental CT/CBCT
+* CT : 일반 CRS·수술 전 해부학적 평가는 비조영 부비동 CT. 안와·두개내 감염 합병증 의심 시 조영증강 CT 또는 조영 MRI를 침범 부위에 따라 선택·병행. 치성 원인이 의심되면 치과 평가와 dental CT/CBCT 또는 부비동 CT를 선택 <mark style="color:$info;">[ACR Sinonasal Disease]</mark>
 
 **해석·절단값**
 
 * CRS 진단 : 12주 이상 코막힘·비루·안면 통증/압박감·후각 저하 중 2개 이상(코막힘 또는 비루 하나는 필수) + 내시경(비용종, 중비도 부종·농) 또는 CT의 객관적 염증 <mark style="color:$info;">\[EPOS 2020]</mark>
-* 편측 중비도에 국한된 농 + 악취 + 상악 치아 시술력 : 치성 부비동염
-* CT 적응 : 합병증 의심, CRS 객관적 확진·치료 불응 원인, 수술 전 평가
+* 편측 상악동염·중비도 농·악취는 치성 부비동염의 의심 단서. 비강 내시경·영상으로 부비동 염증을 확인하고 치과 평가로 원인 치아 병변을 확인하며, 치통·최근 치과 시술력이 없어도 배제하지 않음
+* CT 적응 : 합병증·다른 질환 의심, CRS 객관적 확진·치료 불응 원인, 수술 전 평가. ARS 치료 실패만으로 자동 촬영하지 않고 진단·순응도·합병증·다른 원인을 재평가한 뒤 선택
+* CRS의 CT·수술 전 항생제 선행치료를 일률적인 필수조건으로 요구하지 않음 <mark style="color:$info;">[AAO-HNSF 2025]</mark>
+* 비부비동염 배양은 항생제 치료 실패·면역저하·비전형적 감염 등에서 선택. 일반 비강·비인두 면봉 배양은 원인균 예측에 부적절하며, 필요시 부비동 천자 또는 성인의 내시경 유도 중비도 배양을 시행. 소아 중비도 배양의 신뢰도는 확립되지 않음 <mark style="color:$info;">[IDSA 2012]</mark>
 
 **위양성·위음성**
 
@@ -245,7 +261,9 @@
 **언제 시행하는가**
 
 * 목쉼이 4주까지 호전되지 않으면 후두경 또는 이비인후과 의뢰
-* 기간과 무관하게 조기 : 흡연력, 최근 두경부·흉부 수술·기관삽관, 경부 종괴, 호흡곤란·stridor, 연하곤란·객혈, 직업적 음성 사용자
+* 기간과 무관하게 조기 : 흡연력, 최근 두경부·전방 경추·흉부·심장 수술, 기관삽관 또는 경부 방사선 치료, 경부 종괴, 연하곤란·객혈, 반복되는 사레·약한 기침·흡인성 폐렴, 피로에 따라 변동하거나 진행하는 목쉼과 구음장애·복시·삼킴곤란, 면역저하 상태에서 발생한 목쉼, 지속적으로 진행·악화되는 목쉼, 직업적 음성 사용자
+* 호흡곤란·stridor, 침을 삼키지 못함, 갑작스러운 신경학적 이상은 후두경 일정이 아니라 즉각 조치 대상 - 응급 평가
+* 출생 직후부터 지속되는 신생아의 쉰 울음·약한 울음은 조기 후두경 평가
 * 음성 치료 시작 전
 
 **검사 방법**
@@ -254,14 +272,16 @@
 
 **해석·절단값**
 
-* 소리 지른 직후 갑작스러운 실성 : 성대 출혈 의심 - 발성 중단, 당일 평가
+* 소리를 지르거나 노래한 직후 갑작스러운 실성 : 성대 출혈 의심 - 즉시 발성을 중단하고 가능하면 당일 이비인후과 평가; 평가 전까지 음성 운동을 하지 않음
 * 기식성 음성 + 약한 기침 + 흡인 경향 : 성대 마비·노인성 발성장애
 * 암 확진은 조직검사
+* 원인 불명의 일측 성대 마비 : 두개저부터 흉곽 입구·대동맥궁까지 미주신경·되돌이후두신경 주행을 포함한 CT 또는 MRI <mark style="color:$info;">[대한후두음성언어의학회 2020]</mark>
 
 **위양성·위음성**
 
 * 후두경 소견만으로 인후두역류(LPR)를 확정하지 않음 - 후두 발적·부종은 비특이적
-* 후두경 전에 목쉼 평가 목적의 CT·MRI는 하지 않음 (병변 확인 후 병기·마비 원인 평가에 사용)
+* 목쉼이 주된 호소이고 다른 적응증이 없으면 후두경 전에 CT·MRI를 일상적으로 시행하지 않음. 후두경 후 병변의 병기·성대 마비 원인에 따라 선택하되, 뇌졸중·경부 외상·심경부 감염 의심 시에는 해당 응급질환의 영상 평가를 지연하지 않음
+* 음성 치료 전 후두경 소견을 확인하고 결과를 음성치료사에게 전달
 
 ***
 
@@ -281,13 +301,13 @@
 
 **검사 방법**
 
-* <mark style="background-color:yellow;">수면일기 : 최소 1주, 가능하면 2주간 매일 기록. 잠자리에 누운 시각·잠을 청한 시각·입면까지 걸린 시간·입면 후 야간 각성·최종 각성·침상에서 나온 시각을 구분</mark>
+* 수면일기 : 최소 1주, 가능하면 2주간 매일 기록. 잠자리에 누운 시각·잠을 청한 시각·입면까지 걸린 시간·입면 후 야간 각성·최종 각성·침상에서 나온 시각을 구분
 * ISI : 입면 곤란, 수면 유지 곤란, 조기 각성, 수면 만족도, 일상 기능 영향, 타인이 알아챈 정도, 수면 문제 걱정 7문항, 각 0\~4점
 * ESS(K-ESS) : 독서, TV 시청, 공공장소 착석, 차량 동승, 오후 누워 휴식, 앉아서 대화, 점심 식후, 운전 중 정차 8가지 상황의 졸림을 각 0\~3점
 
-<table><thead><tr><th><mark style="background-color:yellow;">지표</mark></th><th><mark style="background-color:yellow;">계산·기록</mark></th><th><mark style="background-color:yellow;">해석</mark></th></tr></thead><tbody><tr><td><mark style="background-color:yellow;">입면 잠복기(SOL)</mark></td><td><mark style="background-color:yellow;">잠을 청한 뒤 잠들기까지의 시간</mark></td><td><mark style="background-color:yellow;">일반적으로 ≤30분을 참고</mark></td></tr><tr><td><mark style="background-color:yellow;">입면 후 각성시간(WASO)</mark></td><td><mark style="background-color:yellow;">입면 후부터 최종 각성 전까지 깨어 있던 시간의 합</mark></td><td><mark style="background-color:yellow;">최종 각성 후 침상에서 깨어 있던 시간과 구분</mark></td></tr><tr><td><mark style="background-color:yellow;">총 수면시간(TST)</mark></td><td><mark style="background-color:yellow;">(최종 각성 시각 − 잠을 청한 시각) − SOL − WASO</mark></td><td><mark style="background-color:yellow;">자정을 넘는 시각·분 단위를 일치시켜 계산</mark></td></tr><tr><td><mark style="background-color:yellow;">침상 시간(TIB)</mark></td><td><mark style="background-color:yellow;">침상에서 나온 시각 − 잠자리에 누운 시각</mark></td><td><mark style="background-color:yellow;">소등 시각과 잠자리에 누운 시각을 구분</mark></td></tr><tr><td><mark style="background-color:yellow;">수면효율(SE)</mark></td><td><mark style="background-color:yellow;">(TST ÷ TIB) ×100 (%)</mark></td><td><mark style="background-color:yellow;">일반적으로 ≥85%를 참고</mark></td></tr></tbody></table>
+<table><thead><tr><th>지표</th><th>계산·기록</th><th>해석</th></tr></thead><tbody><tr><td>입면 잠복기(SOL)</td><td>잠을 청한 뒤 잠들기까지의 시간</td><td>일반적으로 ≤30분을 참고</td></tr><tr><td>입면 후 각성시간(WASO)</td><td>입면 후부터 최종 각성 전까지 깨어 있던 시간의 합</td><td>최종 각성 후 침상에서 깨어 있던 시간과 구분</td></tr><tr><td>총 수면시간(TST)</td><td>(최종 각성 시각 − 잠을 청한 시각) − SOL − WASO</td><td>자정을 넘는 시각·분 단위를 일치시켜 계산</td></tr><tr><td>침상 시간(TIB)</td><td>침상에서 나온 시각 − 잠자리에 누운 시각</td><td>소등 시각과 잠자리에 누운 시각을 구분</td></tr><tr><td>수면효율(SE)</td><td>(TST ÷ TIB) ×100 (%)</td><td>일반적으로 ≥85%를 참고</td></tr></tbody></table>
 
-* <mark style="background-color:yellow;">수면효율은 CBT-I의 처방·조정 지표 중 하나로 사용. SE ＜85%만으로 불면증을 진단하거나 치료 적응증을 자동 결정하지 않고 증상·주간 기능·안전 위험을 함께 평가</mark>
+* 수면효율은 CBT-I의 처방·조정 지표 중 하나로 사용. SE ＜85%만으로 불면증을 진단하거나 치료 적응증을 자동 결정하지 않고 증상·주간 기능·안전 위험을 함께 평가
 
 **해석·절단값**
 
@@ -315,8 +335,8 @@
 
 * 코골이, 목격된 무호흡, 주간 졸림, 비만, 치료 저항성 고혈압·AF·심부전·뇌졸중
 * 수면두통·아침 두통 감별에서도 OSA 증상·위험을 확인하여 적응증에 따라 검사. 야간 두통만으로 모든 환자에게 PSG를 시행하지 않음
-* <mark style="background-color:yellow;">불면 환자에서 진단이 불확실하거나 치료 반응이 없고, 다른 수면장애 또는 객관적 수면 평가가 임상적 의사결정에 영향을 줄 때 PSG 고려</mark>
-* <mark style="background-color:yellow;">하지불안증후군 자체의 진단에는 통상 PSG가 필요하지 않으나, 동반 수면장애가 의심되거나 비전형적이어서 감별이 어렵거나 RLS 조절 후에도 수면 문제가 지속되면 고려</mark>
+* 불면 환자에서 진단이 불확실하거나 치료 반응이 없고, 다른 수면장애 또는 객관적 수면 평가가 임상적 의사결정에 영향을 줄 때 PSG 고려
+* 하지불안증후군 자체의 진단에는 통상 PSG가 필요하지 않으나, 동반 수면장애가 의심되거나 비전형적이어서 감별이 어렵거나 RLS 조절 후에도 수면 문제가 지속되면 고려
 * HSAT : 중등도 이상 OSA 가능성이 높고 검사에 영향을 주는 동반 질환이 없는 성인
 * 처음부터 검사실 PSG : 중요한 심폐질환, 신경근육질환에 따른 호흡근 약화 의심, 각성 시 저환기 또는 수면 관련 저환기 의심, 만성 opioid 사용, 뇌졸중 병력, 심한 불면 <mark style="color:$info;">[J Clin Sleep Med 2017]</mark>
 
@@ -331,8 +351,8 @@
 
 * STOP-Bang : 0\~2점 저위험, 3\~4점 중간 위험, 5\~8점 고위험
   * 3~4점에서 STOP 항목 ≥2개에 남성, BMI ＞35 ㎏/㎡, 목둘레 ＞40 ㎝ 중 하나가 동반되면 고위험으로 재분류할 수 있음 <mark style="color:$info;">[Chest 2016]</mark>
-* <mark style="background-color:yellow;">무호흡-저호흡 지수(AHI, 수면 1시간당 무호흡·저호흡 횟수) : 5 ≤ AHI ＜15 경증, 15 ≤ AHI ＜30 중등도, AHI ≥30 중증</mark>
-* 성인의 주기성 사지운동장애 : PLMI ＞15회/시간에 임상적으로 유의한 수면장애 또는 주간 기능 저하가 동반되고, <mark style="background-color:yellow;">하지불안증후군·기면병·렘수면행동장애·치료하지 않은 OSA 등으로 더 잘 설명되지 않을 때 진단</mark> <mark style="color:$info;">\[J Clin Sleep Med 2025]</mark>
+* 무호흡-저호흡 지수(AHI, 수면 1시간당 무호흡·저호흡 횟수) : 5 ≤ AHI ＜15 경증, 15 ≤ AHI ＜30 중등도, AHI ≥30 중증
+* 성인의 주기성 사지운동장애 : PLMI ＞15회/시간에 임상적으로 유의한 수면장애 또는 주간 기능 저하가 동반되고, 하지불안증후군·기면병·렘수면행동장애·치료하지 않은 OSA 등으로 더 잘 설명되지 않을 때 진단 <mark style="color:$info;">\[J Clin Sleep Med 2025]</mark>
 
 **위양성·위음성**
 
@@ -364,7 +384,8 @@
 **검사 방법**
 
 * 병변을 설압자로 긁어 KOH 도말; 틀니를 쓰면 틀니 점막면도 확인
-* 반복·난치성이면 순응도·흡입 스테로이드 사용법·틀니 관리를 먼저 확인한 뒤 혈당·A1C, CBC, (위험이 있으면) HIV 검사
+* 반복·난치성이면 접촉 시간·용량·순응도, ICS 사용법, 틀니 관리·구강건조를 확인. 임상 단서에 따라 혈당·HbA1c, CBC with differential·ANC, HIV 검사를 선택하고, 치료 실패·내성 의심 시 배양·감수성 검사를 병행. 모든 기저 원인 평가가 끝날 때까지 검체 채취를 미루지 않음
+* 소아기부터 피부·구강·손발톱 칸디다증이 지속·반복되면 만성 점막피부 칸디다증(CMC) 등 선천 면역결핍을 의심하여 전문의 의뢰
 
 **해석·절단값**
 
@@ -373,7 +394,8 @@
 
 **위양성·위음성**
 
-* 백반증·편평태선을 칸디다증으로 오진 - 닦이지 않으면 조기 의뢰·생검
+* 백반증·편평태선을 칸디다증으로 오진 - 닦이지 않는 지속성 병변은 조기 의뢰·생검 검토. 홍반형은 백색 위막이 없을 수 있으며, 정상 점막의 배양 양성만으로 치료하지 않음
+* 연하통·연하곤란·흉골후 통증은 식도 침범 등 별도 평가 대상. 식도 칸디다증이 의심되어 적절한 전신 치료를 시작했으나 약 7일 내 호전이 없으면 내시경 등으로 다른 식도염·내성을 평가하며, 경고 증상이 있으면 더 일찍 평가
 * 항진균제 사용 후 채취하면 위음성
 
 ***
@@ -398,18 +420,21 @@
 * sialometry : 측정 1\~2시간 전 금식·금연·양치 금지
   * 비자극 전타액 : 5\~15분간 자연스럽게 흘린 침을 모음
   * 자극 전타액 : 파라핀 왁스를 씹으며 5분간 모음
-* 원인 검사(선택) : 혈당·A1C, 신기능·전해질, ANA·anti-SSA(Ro) ± anti-SSB(La), CBC, ESR/CRP, TSH, HCV·HIV, IgG4
+* 원인 검사는 병력·진찰에 따라 선택하며 일괄 패널로 시행하지 않음 : 당뇨·탈수·신장질환 의심 시 혈당·HbA1c·신기능·전해질, 쇼그렌병 의심 시 ANA·anti-SSA(Ro) ± anti-SSB(La)·CBC·ESR/CRP 등을 선택하고, 면역글로불린·혈청 단백 전기영동은 확진 후 기초 평가 또는 전문과 협진 시 고려. TSH·HCV·HIV·IgG4는 각각의 임상 단서·위험 인자가 있을 때
+* 침샘 초음파는 종괴·결석·반복 종창 및 쇼그렌병의 보조 평가에 활용하나 2016 ACR/EULAR 분류기준 점수 항목은 아님. 영상·입술 소타액선 생검은 원인에 따라 전문과에서 선택
 
 **해석·절단값**
 
 * 비자극 전타액 ≤0.1 ㎖/분, 자극 전타액 ≤0.7 ㎖/분 : 타액분비저하
-* CODS : 점수가 높을수록 건조가 심함 (1\~3 경도, 4\~6 중등도, 7\~10 중증)
-* 쇼그렌병 2016 ACR/EULAR 분류기준 : anti-SSA(Ro) 양성 3점, 입술 소타액선 생검 focus score ≥1 3점, Ocular Staining Score ≥5(또는 van Bijsterveld ≥4) 1점, Schirmer ≤5 ㎜/5분 1점, 비자극 타액 ≤0.1 ㎖/분 1점 - 합 ≥4점이면 분류기준 충족
+* CODS : 점수가 높을수록 임상적 건조 소견이 많음 (1\~3 경도, 4\~6 중등도, 7\~10 중증). 타액 분비량 자체를 측정하지 않으며, 낮은 점수만으로 저분비·쇼그렌병을 배제하지 않음
+* 쇼그렌병 2016 ACR/EULAR 분류기준 : anti-SSA(Ro) 양성 3점, 입술 소타액선 생검의 focal lymphocytic sialadenitis 및 focus score ≥1 foci/4 ㎟ 3점, 적어도 한쪽 눈의 Ocular Staining Score ≥5(또는 van Bijsterveld ≥4) 1점, 적어도 한쪽 눈의 Schirmer I ≤5 ㎜/5분 1점, 비자극 전타액 ≤0.1 ㎖/분 1점 - 합 ≥4점이면 분류기준 충족
+* 위 분류기준은 원문의 안구·구강 건조 선별 문항 중 하나 이상 또는 ESSDAI상 임상 의심이 있는 환자에게 적용. 모든 환자에서 건조 증상 3개월이 필수는 아니며, 임상 진단을 대체하지 않음
+* 제외조건 : 두경부 방사선 치료력, HCV RNA PCR 양성의 활동성 C형간염, AIDS, sarcoidosis, amyloidosis, GVHD, IgG4 연관 질환. 항콜린성 약물의 영향과 안전한 조정 가능성을 확인한 뒤 객관적 건조 검사를 해석 <mark style="color:$info;">[ACR/EULAR 2016]</mark>
 
 **위양성·위음성**
 
 * 증상만으로 타액분비저하를 확진하지 않음 - 분비량이 정상인 구강건조감도 흔함
-* 항콜린성 약물은 측정 결과를 낮춤 - 분류기준 적용 전 충분한 휴약
+* 항콜린성 약물은 분비량을 낮출 수 있음. 객관적 건조 검사를 위한 휴약 필요성·기간·안전성은 처방 주치의와 조정하고, 약물 영향이 남아 있으면 해석에 반영
 * anti-SSA 음성만으로 쇼그렌병을 배제하지 않음; anti-SSB 단독 양성은 분류기준 항목이 아님
 * 측정 조건·일중 변동으로 오차가 큼 - 같은 조건에서 반복
 
@@ -484,43 +509,166 @@
 
 ***
 
-## <mark style="color:green;background-color:yellow;">주간졸림의 전문 검사 (야간 PSG·MSLT)</mark> <a id="mslt"></a>
+## 주간졸림의 전문 검사 (야간 PSG·MSLT) <a id="mslt"></a>
 
-<mark style="background-color:yellow;"><strong>무엇을 보는가·언제 시행하는가</strong></mark>
+<strong>무엇을 보는가·언제 시행하는가</strong>
 
-* <mark style="background-color:yellow;">다중수면잠복기검사(MSLT) : 주간의 잠드는 경향과 입면 REM 수면(SOREMP)을 평가. 충분한 수면에도 지속되는 심한 졸림에서 기면병·중추성 과다수면장애가 의심될 때 수면전문 평가 후 선택</mark>
-* <mark style="background-color:yellow;">불면증이나 ESS 점수 상승만으로 일률적으로 시행하지 않음</mark>
+* 다중수면잠복기검사(MSLT) : 주간의 잠드는 경향과 입면 REM 수면(SOREMP)을 평가. 충분한 수면에도 지속되는 심한 졸림에서 기면병·중추성 과다수면장애가 의심될 때 수면전문 평가 후 선택
+* 불면증이나 ESS 점수 상승만으로 일률적으로 시행하지 않음
 
-<mark style="background-color:yellow;"><strong>검사 순서·준비</strong></mark>
+<strong>검사 순서·준비</strong>
 
-* <mark style="background-color:yellow;">검사 전 약 2주간 수면일기, 필요시 활동기록계로 충분하고 규칙적인 수면을 확인. 수면부족·교대근무·일주기 지연과 치료되지 않은 OSA를 먼저 평가·교정</mark>
-* <mark style="background-color:yellow;">각성·진정·REM 수면에 영향을 주는 처방약·일반약·물질을 검토하고, 중단 여부와 기간은 환자 안전을 고려해 검사기관과 계획. 항우울제 등을 임의로 중단하지 않음</mark>
-* <mark style="background-color:yellow;">통상 검사실 야간 PSG 후 다음 날 MSLT를 시행. 선행 PSG에서 적절한 수면 기회와 실제 수면을 확보하며 일반적인 HSAT로 대체하지 않음</mark>
+* 검사 전 약 2주간 수면일기, 필요시 활동기록계로 충분하고 규칙적인 수면을 확인. 수면부족·교대근무·일주기 지연과 치료되지 않은 OSA를 먼저 평가·교정
+* 각성·진정·REM 수면에 영향을 주는 처방약·일반약·물질을 검토하고, 중단 여부와 기간은 환자 안전을 고려해 검사기관과 계획. 항우울제 등을 임의로 중단하지 않음
+* 통상 검사실 야간 PSG 후 다음 날 MSLT를 시행. 선행 PSG에서 적절한 수면 기회와 실제 수면을 확보하며 일반적인 HSAT로 대체하지 않음
 
-<mark style="background-color:yellow;"><strong>해석·절단값</strong></mark>
+<strong>해석·절단값</strong>
 
-* <mark style="background-color:yellow;">기면병 평가의 주요 MSLT 기준 : 평균 수면잠복기 ≤8분 및 SOREMP ≥2회. 선행 야간 PSG에서 입면 후 15분 이내 REM 수면이 확인되면 SOREMP 1회로 인정</mark>
-* <mark style="background-color:yellow;">결과는 탈력발작, 수면·약물 조건 및 적용 진단 기준과 함께 해석. 제1형 기면병에는 명확한 탈력발작＋야간 PSG SOREMP 또는 CSF hypocretin 결핍 등 별도 진단 경로가 있어 MSLT 결과만으로 일괄 진단·배제하지 않음</mark>
-* <mark style="background-color:yellow;">특발성 과다수면증은 긴 총 수면시간 평가 등 다른 객관적 기준이 필요할 수 있어 MSLT 한 값만으로 확정하지 않음</mark>
+* 기면병 평가의 주요 MSLT 기준 : 평균 수면잠복기 ≤8분 및 SOREMP ≥2회. 선행 야간 PSG에서 입면 후 15분 이내 REM 수면이 확인되면 SOREMP 1회로 인정
+* 결과는 탈력발작, 수면·약물 조건 및 적용 진단 기준과 함께 해석. 제1형 기면병에는 명확한 탈력발작＋야간 PSG SOREMP 또는 CSF hypocretin 결핍 등 별도 진단 경로가 있어 MSLT 결과만으로 일괄 진단·배제하지 않음
+* 특발성 과다수면증은 긴 총 수면시간 평가 등 다른 객관적 기준이 필요할 수 있어 MSLT 한 값만으로 확정하지 않음
 
-<mark style="background-color:yellow;"><strong>위양성·위음성</strong></mark>
+<strong>위양성·위음성</strong>
 
-* <mark style="background-color:yellow;">수면부족·일주기 변화·치료되지 않은 OSA·REM 반동은 위양성, REM 억제 약물은 SOREMP 위음성을 유발할 수 있음. 준비 조건이 부적절하거나 임상상과 불일치하면 전문의가 재평가</mark>
+* 수면부족·일주기 변화·치료되지 않은 OSA·REM 반동은 위양성, REM 억제 약물은 SOREMP 위음성을 유발할 수 있음. 준비 조건이 부적절하거나 임상상과 불일치하면 전문의가 재평가
 
 ***
 
-## <mark style="color:green;background-color:yellow;">사건수면의 비디오 수면다원검사 (RBD)</mark> <a id="parasomnia-video-psg"></a>
+## 사건수면의 비디오 수면다원검사 (RBD) <a id="parasomnia-video-psg"></a>
 
-<mark style="background-color:yellow;"><strong>언제 시행하는가·검사 방법</strong></mark>
+<strong>언제 시행하는가·검사 방법</strong>
 
-* <mark style="background-color:yellow;">꿈을 행동으로 옮기는 발성·팔다리 움직임·수면 중 손상 등 렘수면행동장애(RBD)가 의심될 때 전문 평가와 비디오 PSG를 시행</mark>
-* <mark style="background-color:yellow;">뇌파·안구운동·턱 및 사지 근전도와 동시 비디오를 기록하여 REM 수면 중 무긴장 소실(REM sleep without atonia, RSWA)과 행동 양상을 확인</mark>
-* <mark style="background-color:yellow;">위험한·비전형적 비렘수면 사건수면 또는 야간 발작과의 감별에서도 선택적으로 고려</mark>
+* 꿈을 행동으로 옮기는 발성·팔다리 움직임·수면 중 손상 등 렘수면행동장애(RBD)가 의심될 때 전문 평가와 비디오 PSG를 시행
+* 뇌파·안구운동·턱 및 사지 근전도와 동시 비디오를 기록하여 REM 수면 중 무긴장 소실(REM sleep without atonia, RSWA)과 행동 양상을 확인
+* 위험한·비전형적 비렘수면 사건수면 또는 야간 발작과의 감별에서도 선택적으로 고려
 
-<mark style="background-color:yellow;"><strong>해석·위양성·위음성</strong></mark>
+<strong>해석·위양성·위음성</strong>
 
-* <mark style="background-color:yellow;">목격자 병력·영상과 PSG 소견을 통합하며, 행동 병력이나 RSWA 한 소견만으로 확진하지 않음. OSA 관련 각성 행동·야간 뇌전증·약물 영향을 함께 감별</mark>
-* <mark style="background-color:yellow;">검사 의뢰·결과 대기 중에도 손상을 줄이기 위한 침실 환경 조정을 시행. 손상이 발생했거나 현재 안전 확보가 어려우면 평가를 앞당김</mark>
+* 목격자 병력·영상과 PSG 소견을 통합하며, 행동 병력이나 RSWA 한 소견만으로 확진하지 않음. OSA 관련 각성 행동·야간 뇌전증·약물 영향을 함께 감별
+* 검사 의뢰·결과 대기 중에도 손상을 줄이기 위한 침실 환경 조정을 시행. 손상이 발생했거나 현재 안전 확보가 어려우면 평가를 앞당김
+
+***
+
+## <mark style="color:green;">결막염의 병원체 검사 (배양·NAAT)</mark> <a id="conjunctivitis-pathogen-testing"></a>
+
+**언제 시행하는가·검사 방법**
+
+* 단순한 임상 양상의 결막염에는 일상적인 배양·바이러스 검사를 시행하지 않음
+* 신생아, 심한 화농성·과급성 결막염, 임균·클라미디아 의심, 면역저하, 재발성·치료 불응에서는 분비물 배양과 필요한 병원체 검사를 선택 <mark style="color:$info;">[Ophthalmology 2024b]</mark>
+* 임균 의심 시 긴급 안과 평가·치료와 검체 채취를 병행. 그람염색·배양·감수성 및 검사실에서 검증한 안구 검체 NAAT를 상황에 따라 선택하며 검사 결과를 기다려 치료를 지연하지 않음
+* 클라미디아 검체는 검사실 지침에 따라 결막 세포가 포함되도록 채취하고, 해당 부위·연령에 검증된 검사법을 사용
+
+**해석·주의**
+
+* 각막 침윤·상피 결손·시력 저하·심한 통증이 있으면 각막염 등 별도 평가가 우선. 생후 28일 이내 눈 충혈은 분비물·부종 여부와 무관하게 당일 평가
+* 항생제 사용 후 채취하거나 검체가 부적절하면 음성일 수 있음. 배양 음성만으로 임균·클라미디아를 배제하지 않음
+
+***
+
+## <mark style="color:green;">눈꺼풀·눈물길 평가 (MGD·종괴 생검·눈물길검사)</mark> <a id="eyelid-lacrimal-assessment"></a>
+
+**검사 방법·해석**
+
+* 눈꺼풀 가장자리·속눈썹·마이봄샘 입구와 각막 상태를 확인. 눈마름증 정량검사를 함께 하면 NIBUT·삼투압 등 비침습 검사를 점안·압출 전에 시행
+* 마이봄샘 분비물 성상은 샘별 0\~3점 : 0 투명 액상, 1 혼탁 액상, 2 과립이 섞인 혼탁 액상, 3 농축된 치약 양상
+* 압출성은 아래눈꺼풀 중앙 5개 샘 중 압출되는 수로 평가 : 0=5개, 1=3\~4개, 2=1\~2개, 3=0개. 성상 점수와 압출성 점수를 구분하고 압출 압력·평가 부위를 일정하게 유지
+* 동일 부위 반복 재발, 딱딱하고 경계가 불분명한 종괴, 고령의 첫 발생, 황색 비후, 속눈썹 소실·궤양, 비전형적 편측 눈꺼풀염, 국소 림프절 종대가 있는 눈꺼풀 종괴는 피지선암 등 감별을 위해 안과에서 생검 검토. 일반 콩다래끼의 일률적 생검은 불필요
+* 크기가 커지거나 영양혈관·각막 침범·색소 변화가 있는 결막 종괴는 편평세포 신생물·흑색종 등 감별을 위해 안과 의뢰·생검 검토
+* 속눈썹 뿌리의 원통형 비듬(cylindrical dandruff)은 Demodex의 단서이며 필요시 속눈썹 발거 현미경 검사. 눈꺼풀 가장자리 배양은 재발·치료 불응 등에서 선택하고, 마이봄샘 촬영(meibography)·눈물길 세척·눈물소관 검사는 안과 전문 평가
+* 큰 위눈꺼풀 병변·소아에서는 시축 가림·유발 난시·약시를 평가하고 필요시 굴절검사
+* 급성 누낭염은 대개 임상 진단. 재발·치료 실패·중증, MRSA 위험·입원 환자 등 고위험 숙주에서는 가능한 배농 검체로 배양을 선택. 안와 침범·농양·종양 등 의심 시 조영증강 안와 CT 등 목적에 맞는 영상검사를 선택
+* 눈꺼풀 부종이 안와사이막앞연조직염인지 안와연조직염인지 불확실하거나 안구돌출·안구운동장애·복시·시력 저하·RAPD가 있으면 조영증강 안와·부비동 CT
+* 일반적인 급성 누낭염에서 눈물길 세척·탐침은 피하고, 감염 조절 후 잔여 폐쇄를 전문 평가. 영아의 선천성 폐쇄·누낭염에서는 전신 치료와 함께 안과 전문의가 조기 탐침·비강 내 낭종 처치 필요성을 별도로 판단
+
+***
+
+## <mark style="color:green;">그 밖의 안과 평가 (감염성 각막염 검체·광시증과 비문증·색각·HCQ 망막병증 선별)</mark> <a id="other-eye-assessment"></a>
+
+**감염성 각막염**
+
+* 콘택트렌즈 착용자의 각막 침윤·궤양, 중심부·큰 침윤, 깊은 궤양, 비전형적 양상, 치료 불응은 당일 안과 의뢰. 빠르게 진행하거나 시력 저하·심한 통증이 동반되면 즉시 의뢰
+* 각막 찰과 도말·배양은 안과에서 가능하면 항생제 점안 전에 시행. 일차진료에서 경험적 항생제·스테로이드 점안으로 의뢰를 늦추지 않으며, 콘택트렌즈와 렌즈 케이스를 가져오도록 안내
+* 아칸트아메바·진균은 일반 배양에서 놓칠 수 있어 안과에서 특수 배지·PCR·공초점 현미경 등을 선택
+
+**광시증·비문증**
+
+* 새로 생긴 광시증·비문증은 망막열공·망막박리를 배제하기 위해 당일 산동 안저검사(안과)
+* 커튼처럼 가리는 시야 결손이나 시력 저하가 동반되면 즉시 의뢰. 첫 검사가 정상이어도 비문증이 늘거나 시야 결손이 새로 생기면 재평가
+
+**색각 검사**
+
+* 가성동색표(Ishihara 등)로 적·녹 색각을 평가. 시신경 질환에서는 시력보다 먼저 저하될 수 있으며, 선천성 색각 이상과 구분하기 위해 기준 검사를 기록
+* ethambutol : 투여 전 시력·색각을 기록하고, 투여 중 시력 저하·색각 이상이 생기면 투약을 중단하고 안과 평가
+* 갑상샘눈병증 : 색각 저하·RAPD·시력 저하는 압박성 시신경병증을 시사 - 당일 안과 평가
+
+**Hydroxychloroquine 망막병증 선별**
+
+* 투여 시작 후 1년 이내 기준 안과 검사. 위험인자가 없으면 투여 5년 후부터 매년 선별 <mark style="color:$info;">[AAO 2016]</mark>
+* 실제 체중당 ＞5 ㎎/㎏/일, 신기능 저하, tamoxifen 병용, 기존 황반 질환이 있으면 첫해 이후 매년 선별
+* 자동 시야검사와 SD-OCT를 함께 시행. 아시아인은 황반 바깥(주변부) 손상이 흔해 중심 10도 시야와 함께 24-2 또는 30-2 시야와 넓은 영역의 OCT를 고려
+* 시력·안저검사·Amsler 격자만으로 초기 망막병증을 배제하지 않음
+
+***
+
+## <mark style="color:green;">귀 감염·외상의 배양과 영상검사</mark> <a id="ear-culture-imaging"></a>
+
+**언제 시행하는가**
+
+* 단순 외이염·합병증 없는 AOM에 일률적인 배양·CT·MRI는 불필요. 이경으로 외이도·고막과 천공·환기관 여부를 먼저 확인
+* 외이염의 치료 불응·재발·면역저하·진균 의심에서는 배양을 선택. CSOM의 반복·난치성 이루, 내성 의심 또는 초기 국소 치료 1\~2주 후 지속 이루는 배양·감수성 검사와 청력 평가를 고려하며 악화 시 더 일찍 의뢰
+* AOM 치료 실패·중증·면역저하·신생아에서는 고막천자·중이 삼출액 배양을 이비인후과에서 선택
+
+**검사 순서·해석**
+
+* 괴사성 외이염 의심 : 심한 야간 통증·육아조직·당뇨·면역저하·뇌신경 이상 등을 종합하여 즉시 의뢰. 가능한 경우 항생제 전 배양 및 ESR/CRP·혈당 등을 평가하되 치료를 지연하지 않음
+* 측두골 CT는 골미란, 조영증강 MRI는 연부조직·뇌신경·두개내 파급 평가에 유용. 침범 부위와 임상 의심에 따라 선택·병행하며 CT 음성 또는 정상 ESR/CRP만으로 괴사성 외이염을 배제하지 않음 <mark style="color:$info;">[ACR 2025]</mark>
+* 치료에 반응하지 않는 괴사성 외이염은 편평세포암 등 감별을 위해 육아조직 생검을 고려
+* 만성 중이염의 진주종·골미란·합병증 의심 시 측두골 CT를 선택. 잔존·재발 진주종은 non-EPI DWI MRI, 두개내 감염·정맥동혈전증은 조영 MRI·정맥영상 등으로 목적을 구분
+* 외상 후 단순 외이도 상처만으로 CT를 일괄 시행하지 않음. 측두골 골절·중이/내이 손상·CSF 누출 등이 의심되면 응급 평가와 적응증에 맞는 영상검사
+* 맑은 이루·비루의 CSF 누출은 β₂-transferrin과 위치 확인 영상을 종합. Halo sign은 비특이적이며, 급성 외상·수막염 의심 시 검체 결과를 기다리지 않음
+* 지속성 성인 편측 OME는 비인두 병변 평가가 필요. 단순 OME·ETD와 별도로 비인두 내시경·필요한 영상을 선택
+
+***
+
+## <mark style="color:green;">구강 궤양의 원인 검사와 생검 (재발 아프타·주기성 호중구감소·베체트병)</mark> <a id="oral-ulcer-workup-biopsy"></a>
+
+**언제 시행하는가**
+
+* 드물게 재발하고 1~2주 내 완전히 낫는 전형적 minor aphthae는 임상 진단하며 일률적 혈액검사가 필요하지 않음
+* 성인에서 새로 시작, 잦거나 거의 연속적인 재발, major/herpetiform 양상, 지속 병변, 전신 증상·치료 불응에서는 원인 평가. 연 3회 등 재발 횟수만을 보편적 검사 절단값으로 사용하지 않음
+
+**검사 순서·방법**
+
+* 약물·외상·수포 병력·감염 위험·식이와 체중 변화, 장·생식기·피부·눈 증상을 확인하고 구강 전체와 경부 림프절을 시진·촉진
+* 선택적 1차 검사 : CBC with differential·ANC, ferritin, B12, folate. 병력에 따라 ESR/CRP, 셀리악병 혈청검사(tTG-IgA+total IgA), HIV·매독 등으로 확장. 전형적 아프타에 광범위 감염·자가면역 패널을 일괄 처방하지 않음
+* 주기적 발열·아프타·인두염·경부 림프절병증은 PFAPA와 주기성 호중구감소증 등을 감별. 발작 중·사이 CBC·ANC를 확인하고 주기성 호중구감소증이 의심되면 전문의와 상의하여 약 6주간 주 2회 이상의 연속 CBC를 시행. 한두 차례 정상 ANC로 배제하지 않음 <mark style="color:$info;">[HemaSphere 2023]</mark>
+* 감염 검사는 의심 병원체에 맞춰 병변 NAAT·진균 도말·배양 등을 선택. HSV 검사 필요 시 활동성 병변 바닥에서 채취하고, 아프타와 HSV를 혈청 항체 양성만으로 구분하지 않음
+* 성접촉력·면역저하·여행력이 있는 단일 무통성 또는 비전형 궤양은 매독 혈청검사·HIV 검사와 병변 NAAT(HSV·mpox) 등을 선택하고, 결핵·심부 진균감염도 감별
+* 원인 불명 또는 원인 제거 후에도 2주 이상 낫지 않는 병변은 전문 평가·생검 여부를 판단. 원인 불명의 구강 궤양이 3주를 초과하여 지속되면 구강암 감별을 위해 신속히 의뢰 <mark style="color:$info;">[NICE NG12]</mark>. 경결·종괴·쉽게 출혈하는 병변, 홍반증·적백반증, 경부 림프절 종대 등 악성 의심 소견은 기간과 무관하게 신속 평가·생검을 검토 <mark style="color:$info;">[ADA Oral Cancer]</mark>
+* 면역매개 수포성 질환이 의심되면 병리검사와 직접면역형광검사의 검체 위치·운반액이 다르므로 채취 전 전문과·검사실과 조정
+
+**해석·한계**
+
+* 베체트병을 확진하는 단일 혈액검사는 없음. ICBD는 구강·생식기·안 병변 각 2점, 피부·신경계·혈관 병변 각 1점, 선택적 pathergy 1점으로 합계 4점 이상이면 분류기준 충족. Pathergy는 전문기관에서 시행·24~48시간 후 판독하며 음성으로 배제하지 않음. 분류 점수만으로 임상 진단을 확정하지 않음 <mark style="color:$info;">[ICBD 2014]</mark>
+* 눈 통증·눈부심·시력 저하를 동반한 충혈은 혈액검사·분류 점수 확인보다 당일 안과 평가가 우선
+
+***
+
+## <mark style="color:green;">구강 작열감의 원인 평가와 BMS 진단</mark> <a id="burning-mouth-assessment"></a>
+
+**무엇을 보는가·검사 순서**
+
+* 구강 작열감은 증상이며 국소·전신 원인이 확인되면 해당 질환으로 진단. BMS는 원인을 설명할 병변·질환을 배제한 뒤 판단
+* 통증 위치·하루 지속시간·기간·약물·치과 시술력·외상력, 입마름·미각 변화와 구강 점막·치아·보철물·뇌신경 감각을 평가. NRS/VAS로 통증을 기록하고 필요시 우울·불안을 선별
+* 혈액검사는 병력·진찰에 따라 CBC·ferritin/TSAT·혈당 또는 HbA1c·B12·folate, 결핍 위험 시 아연, 갑상선 의심 시 TSH±free T4를 선택. 모든 환자에게 일률적 광범위 검사를 요구하지 않음
+* 객관적 건조·침샘 종대·안구건조가 있으면 sialometry와 쇼그렌병 평가. 칸디다 소견이 있으면 도말·배양, 특정 재료 노출과 관련되면 첩포검사, 지속·의심 점막 병변은 전문 평가·생검을 선택
+
+**진단 기준·한계**
+
+* ICHD-3 : 매일 반복되는 구강 점막의 표재성 작열통이 하루 2시간 초과·3개월 초과 지속, 점막 외관과 감각검사를 포함한 임상 진찰이 정상이며 다른 진단으로 더 잘 설명되지 않음 <mark style="color:$info;">[ICHD-3 2018]</mark>
+* ICOP-1은 QST를 시행한 경우 체성감각 변화 유무로 아형을 구분할 수 있으나, QST는 모든 일차진료 환자의 필수 확진검사가 아님. 외상성 신경병증은 병력·분포·임상 소견을 함께 판단
+* 정상 외관의 점막에 일률적 생검·칸디다 배양·뇌영상을 시행하지 않음. 편측 감각 저하·뇌신경 이상 등은 별도 신경학적 원인을 평가
+* Clonazepam·국소마취제에 대한 반응은 BMS 확진 또는 말초·중추 기전 구분 검사가 아님
 
 ***
 
@@ -528,9 +676,29 @@
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* <mark style="background-color:yellow;">[Carney CE, et al. The consensus sleep diary: standardizing prospective sleep self-monitoring. Sleep. 2012;35(2):287-302.](https://doi.org/10.5665/sleep.1642) - 수면일기 항목과 지표</mark>
-* <mark style="background-color:yellow;">[Krahn LE, et al. Recommended protocols for the Multiple Sleep Latency Test and Maintenance of Wakefulness Test in adults: guidance from the AASM. J Clin Sleep Med. 2021;17(12):2489-2498.](https://doi.org/10.5664/jcsm.9620) - MSLT 준비와 선행 PSG</mark>
-* <mark style="background-color:yellow;">[Cesari M, et al. Video-polysomnography procedures for diagnosis of RBD and the identification of its prodromal stages: Guidelines from the International RBD Study Group. Sleep. 2022;45(3):zsab257.](https://doi.org/10.1093/sleep/zsab257) - RBD 비디오 PSG</mark>
+* [NICE NG233] NICE. Otitis media with effusion in under 12s. 2023. https://www.nice.org.uk/guidance/ng233/chapter/Recommendations
+* [Ophthalmology 2024b] American Academy of Ophthalmology. Conjunctivitis Preferred Practice Pattern. Ophthalmology. 2024. https://www.aaojournal.org/article/S0161-6420%2824%2900009-5/fulltext
+* Lin A, et al. Blepharitis Preferred Practice Pattern. Ophthalmology. 2024;131:P50-P86. https://www.aaojournal.org/article/S0161-6420%2824%2900008-3/fulltext
+* [ACR 2025] ACR Appropriateness Criteria: Inflammatory Ear Disease. https://acsearch.acr.org/docs/3195157/Narrative/
+* Touska P, Connor SEJ. ESR Essentials: imaging of middle ear cholesteatoma. Eur Radiol. 2025;35:2053-2064. https://doi.org/10.1007/s00330-024-11021-x
+* [ACR Sinonasal Disease] ACR Appropriateness Criteria: Sinonasal Disease. https://acsearch.acr.org/docs/69502/Narrative/
+* [AAO-HNSF 2025] Payne SC, et al. Clinical Practice Guideline: Adult Sinusitis Update. Otolaryngol Head Neck Surg. 2025. https://doi.org/10.1002/ohn.1344
+* [IDSA 2012] Chow AW, et al. IDSA clinical practice guideline for acute bacterial rhinosinusitis in children and adults. Clin Infect Dis. 2012;54:e72-e112. https://doi.org/10.1093/cid/cis370
+* NIH. Candidiasis (Mucocutaneous): Adult and Adolescent Opportunistic Infections. https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/candidiasis
+* American Dental Association. Xerostomia (Dry Mouth). https://www.ada.org/resources/ada-library/oral-health-topics/xerostomia
+* [ACR/EULAR 2016] Shiboski CH, et al. 2016 ACR/EULAR Classification Criteria for primary Sjögren's Syndrome. Arthritis Rheumatol. 2017;69:35-45. https://pmc.ncbi.nlm.nih.gov/articles/PMC5650478/
+* [HemaSphere 2023] Fioredda F, et al. The European Guidelines on Diagnosis and Management of Neutropenia in Adults and Children. HemaSphere. 2023;7:e872. https://pmc.ncbi.nlm.nih.gov/articles/PMC10065839/
+* [ADA Oral Cancer] American Dental Association. Oral Cancer Guideline; 2026 update and 2017 guideline archive. https://www.ada.org/resources/research/science/evidence-based-dental-research/oral-cancer-guideline
+* [NICE NG12] NICE. Suspected cancer: recognition and referral. https://www.nice.org.uk/guidance/ng12
+* [대한후두음성언어의학회 2020] 대한후두음성언어의학회. Guidelines for the Management of Unilateral Vocal Fold Paralysis From the Korean Society of Laryngology, Phoniatrics and Logopedics. Clin Exp Otorhinolaryngol. 2020;13(4):340-360. https://doi.org/10.21053/ceo.2020.00409
+* [AAO 2016] Marmor MF, et al. Recommendations on Screening for Chloroquine and Hydroxychloroquine Retinopathy (2016 Revision). Ophthalmology. 2016;123:1386-1394. https://doi.org/10.1016/j.ophtha.2016.01.058
+* [ICBD 2014] International Team for the Revision of the ICBD. The International Criteria for Behçet's Disease. J Eur Acad Dermatol Venereol. 2014;28:338-347. https://doi.org/10.1111/jdv.12107
+* [ICHD-3 2018] International Headache Society. ICHD-3: 13.11 Burning mouth syndrome. https://ichd-3.org/13-painful-cranial-neuropathies-and-other-facial-pains/13-11-persistent-idiopathic-facial-pain-pifp/
+* International Classification of Orofacial Pain, 1st edition (ICOP). Cephalalgia. 2020;40:129-221. https://doi.org/10.1177/0333102419893823
+
+* [Carney CE, et al. The consensus sleep diary: standardizing prospective sleep self-monitoring. Sleep. 2012;35(2):287-302.](https://doi.org/10.5665/sleep.1642) - 수면일기 항목과 지표
+* [Krahn LE, et al. Recommended protocols for the Multiple Sleep Latency Test and Maintenance of Wakefulness Test in adults: guidance from the AASM. J Clin Sleep Med. 2021;17(12):2489-2498.](https://doi.org/10.5664/jcsm.9620) - MSLT 준비와 선행 PSG
+* [Cesari M, et al. Video-polysomnography procedures for diagnosis of RBD and the identification of its prodromal stages: Guidelines from the International RBD Study Group. Sleep. 2022;45(3):zsab257.](https://doi.org/10.1093/sleep/zsab257) - RBD 비디오 PSG
 * \[Otolaryngol Clin North Am 2021] [Zuniga SA, Adams ME. Efficient Use of Vestibular Testing. 2021;54:875-891.](https://doi.org/10.1016/j.otc.2021.05.011)
 * \[AAO-HNS 2017] [Bhattacharyya N, et al. Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update).](https://doi.org/10.1177/0194599816689667)
 
@@ -547,14 +715,13 @@
 * [Winkelman JW, et al. Treatment of restless legs syndrome and periodic limb movement disorder: an AASM clinical practice guideline. J Clin Sleep Med 2025.](https://doi.org/10.5664/jcsm.11390)
 * [American Diabetes Association. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2026. Diabetes Care 2026.](https://doi.org/10.2337/dc26-S012)
 * Kapur VK, et al. Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea: AASM. J Clin Sleep Med 2017;13:479-504.
-* TFOS DEWS III: Diagnostic Methodology; Management and Therapy. Am J Ophthalmol 2025.
-* Lieberman AH, et al. The Diagnosis and Management of Acute Otitis Media. Pediatrics 2013;131:e964-e999.
+* [Am J Ophthalmol 2025a] Wolffsohn JS, et al. TFOS DEWS III: Diagnostic Methodology. Am J Ophthalmol. 2025;279:387-450. https://doi.org/10.1016/j.ajo.2025.05.033
+* Lieberthal AS, et al. The Diagnosis and Management of Acute Otitis Media. Pediatrics 2013;131:e964-e999.
 * Tucci DL, et al. Clinical Consensus Statement: Balloon Dilation of the Eustachian Tube. Otolaryngol Head Neck Surg 2019;161:6-17.
 * Chandrasekhar SS, et al. Clinical Practice Guideline: Sudden Hearing Loss (Update). Otolaryngol Head Neck Surg 2019;161(1 Suppl):S1-S45.
 * Fokkens WJ, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020. Rhinology 2020;58(Suppl S29):1-464.
 * Stachler RJ, et al. Clinical Practice Guideline: Hoarseness (Dysphonia) (Update). Otolaryngol Head Neck Surg 2018;158(1 Suppl):S1-S42.
 * Dykewicz MS, et al. Rhinitis 2020: A practice parameter update. J Allergy Clin Immunol 2020;146:721-767.
 * Pappas PG, et al. Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by IDSA. Clin Infect Dis 2016;62:e1-e50.
-* Shiboski CH, et al. 2016 ACR/EULAR Classification Criteria for Primary Sjögren's Syndrome. Arthritis Rheumatol 2017;69:35-45.
 * Challacombe SJ, et al. Clinical Oral Dryness Score. Odontology 2018.
 * Tunkel DE, et al. Clinical Practice Guideline: Nosebleed (Epistaxis). Otolaryngol Head Neck Surg 2020;162(1 Suppl):S1-S38.

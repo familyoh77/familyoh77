@@ -37,6 +37,7 @@
 > _SBP와 DBP가 서로 다른 범주에 속하면 높은 범주를 적용._
 
 * AOBP : ≥135/85 ㎜Hg이면 고혈압
+* ≥180/120 ㎜Hg : 안정 후 재측정하고 두통·흉통·호흡곤란·신경학적 이상·시력 변화 등 급성 장기손상의 증상·징후를 확인. 있으면 고혈압 응급으로 즉시 응급 평가, 없으면 단기간 내 재평가와 치료 조정 (☞ 고혈압)
 * 양팔 차이가 지속적으로 SBP ≥20 ㎜Hg 또는 DBP ≥10 ㎜Hg이면 대동맥 축착·상지동맥 질환을 확인
 * 당뇨병, 80세 이상, 기립 시 어지럼이 있으면 기립혈압도 측정 (☞ 능동 기립 검사)
 
@@ -106,7 +107,7 @@
 **무엇을 보는가**
 
 * 누운 자세에서 일어설 때의 혈압·맥박 변화
-* 기립성 저혈압(OH)과 <mark style="background-color:red;">기립빈맥증후군</mark>(POTS)을 진료실에서 진단하는 기본 검사
+* 기립성 저혈압(OH)과 체위 기립성 빈맥 증후군(POTS)을 진료실에서 진단하는 기본 검사
 
 **언제 시행하는가**
 
@@ -124,7 +125,7 @@
 * 기립 직후(15초 이내) 급격히 떨어졌다 회복되는 초기형 OH는 일반 커프 측정으로 잡기 어려움 - 필요하면 연속 혈압 측정
   * 혈압 회복 지연 : 기립 직후 하강한 혈압이 약 30초에도 충분히 회복되지 않는 양상. 1·3분 커프 측정 사이에 놓칠 수 있음
 * 앉은 자세에서 시작한 검사가 음성이어도 의심되면 누운 자세에서 재검
-* <mark style="background-color:yellow;">POTS는 1·3·5·8·10분 측정 외에 매분 측정하는 프로토콜도 가능. 기립 10분 동안 증상과 혈압·맥박을 기록하며 1분 이상 간격의 2회 이상 측정에서 지속 증가를 확인</mark>
+* POTS는 1·3·5·8·10분 측정 외에 매분 측정하는 프로토콜도 가능. 기립 10분 동안 증상과 혈압·맥박을 기록하며 1분 이상 간격의 2회 이상 측정에서 지속 증가를 확인
 
 **해석·절단값**
 
@@ -132,7 +133,7 @@
   * ESC 실신 지침은 SBP가 ＜90 ㎜Hg로 저하하는 경우도 포함. 실신 원인으로 판단할 때에는 기립 증상·병력과 함께 해석 <mark style="color:$info;">\[ESC 2018]</mark>
   * 앙와위 고혈압에서는 SBP ≥30 ㎜Hg 감소 기준을 고려할 수 있으며 실제 기립혈압과 증상도 함께 평가
   * 1분에 이미 기준을 충족하면 3분까지 기다릴 필요 없음
-  * <mark style="background-color:yellow;">파킨슨병 MDS 진단 기준의 수축기 ≥30 또는 이완기 ≥15 ㎜Hg 감소는 발병 5년 이내 중증 자율신경부전을 시사하는 red flag 평가용이며, 일반 OH 판정의 20/10 기준과 용도가 다름</mark>
+  * 파킨슨병 MDS 진단 기준의 수축기 ≥30 또는 이완기 ≥15 ㎜Hg 감소는 발병 5년 이내 중증 자율신경부전을 시사하는 red flag 평가용이며, 일반 OH 판정의 20/10 기준과 용도가 다름
 * 초기형 OH : 기립 15초 이내 SBP ＞40 또는 DBP ＞20 ㎜Hg 일시적 감소. 객관적 확인에는 능동 기립 중 연속 혈압을 측정
 * 신경인성 OH 시사 : ΔHR/ΔSBP ＜0.5 회/분/㎜Hg. ΔSBP는 양의 혈압 감소량으로 계산하며 β차단제, 심방세동, 서맥성 부정맥, 심박동기 등이 있으면 심박 반응의 해석에 주의
 * POTS : 다음을 모두 충족 <mark style="color:$info;">\[CMAJ 2022]</mark>
@@ -143,11 +144,11 @@
 
 **위양성·위음성**
 
-* <mark style="background-color:yellow;">위음성 : 누운 자세 안정 시간이 부족하거나 검사를 3분에서 중단하면 평가가 불충분하거나 지연형 OH를 놓칠 수 있음</mark>
-  * <mark style="background-color:yellow;">POTS는 오후보다 아침에 심박수 증가가 뚜렷할 수 있어 의심이 높으나 음성이면 아침 재검을 고려. 기본 검사의 식사·수분·약물 조건을 기록하고, 식후 악화가 주된 증상이면 식후 혈압·증상 관계를 별도로 평가</mark>
-  * <mark style="background-color:yellow;">전형적 병력이 지속되면 증상 시간 재검, 가정혈압·ABPM과 자세·식사·증상 일지를 활용</mark>
+* 위음성 : 누운 자세 안정 시간이 부족하거나 검사를 3분에서 중단하면 평가가 불충분하거나 지연형 OH를 놓칠 수 있음
+  * POTS는 오후보다 아침에 심박수 증가가 뚜렷할 수 있어 의심이 높으나 음성이면 아침 재검을 고려. 기본 검사의 식사·수분·약물 조건을 기록하고, 식후 악화가 주된 증상이면 식후 혈압·증상 관계를 별도로 평가
+  * 전형적 병력이 지속되면 증상 시간 재검, 가정혈압·ABPM과 자세·식사·증상 일지를 활용
   * ABPM은 증상과 일중 혈압 변동을 대조하는 데 유용하며 초기형 OH의 확인에는 기립 중 연속 측정이 필요
-* <mark style="background-color:yellow;">POTS 유사 빈맥 : 탈수, 장기간 침상 안정 후 탈조건화, 공황·심한 불안 등이 빈맥을 충분히 설명하는지 평가. 불안장애의 동반만으로 POTS를 배제하지 않음</mark>
+* POTS 유사 빈맥 : 탈수, 장기간 침상 안정 후 탈조건화, 공황·심한 불안 등이 빈맥을 충분히 설명하는지 평가. 불안장애의 동반만으로 POTS를 배제하지 않음
 * 혈압 하강이 확인되어도 실신의 유일한 원인으로 단정하지 않으며, 운동 중·누운 자세 실신 등 심장성 위험 소견은 따로 평가
 
 ***
@@ -714,9 +715,7 @@
 
 * 국내 분류 : 위험인자 2개 이상 중등도위험군, 1개 이하 저위험군
   * 위험강화인자(Lp(a) ≥50 ㎎/㎗, hsCRP ≥2 ㎎/L, ApoB 상승, 만성 염증질환, 조기폐경, 전자간증 병력, 수면무호흡증 등)가 있으면 치료목표 강화를 고려
-  * <mark style="background-color:red;">hsCRP는 일반 CRP와 같은 단백을 낮은 농도까지 측정하는 검사. 급성 감염·염증이 없을 때 측정하며, 감염·염증성 질환의 평가와 추적에는 일반 CRP를 사용</mark>
 * PREVENT-ASCVD 10년 위험 : ＜3% 저위험, 3\~＜5% 경계, 5\~＜10% 중등도, ≥10% 고위험 <mark style="color:$info;">\[ACC/AHA 2026]</mark>
-  * <mark style="background-color:red;">경계 위험군에서 hsCRP가 다른 원인 없이 연속 2회 ≥2 ㎎/L이면 고강도 스타틴을 고려할 수 있음</mark> <mark style="color:$info;">\[ACC/AHA 2026]</mark>
 * PREVENT-CVD 10년 총 심혈관질환 위험 ≥7.5% : 알려진 CVD·당뇨병·CKD가 없는 미국 지침 1기 고혈압(130~139 또는 80~89 ㎜Hg)의 약물치료 판단에 사용 <mark style="color:$info;">[AHA/ACC 2025]</mark>
 
 **위양성·위음성**
@@ -947,7 +946,7 @@
   * 0~3점은 저위험 참고값. 기관의 검증된 임상 경로에서 비허혈성 ECG와 필요한 반복 troponin 등을 함께 확인하여 처분을 결정
   * 원점수의 troponin 배점 : 검사법 정상 상한(ULN) 이하 0점, ULN 초과~3배 이하 1점, ＞3배 2점. 기관별 hs-cTn 기반 경로의 기준을 적용
   * 새 허혈성 ECG 변화나 임상 고위험 소견이 있으면 점수로 응급 ACS 평가를 늦추지 않음
-* Marburg Heart Score·INTERCHEST : <mark style="background-color:red;">일차진료</mark> 흉통 환자의 관상동맥질환 가능성을 추정하는 도구
+* Marburg Heart Score·INTERCHEST : 1차 진료 흉통 환자의 관상동맥질환 가능성을 추정하는 도구
   * Marburg Heart Score ≤2점은 낮은 가능성, ≥3점이면 추가 평가를 고려
     * 각 1점 : 남성 ≥55세 또는 여성 ≥65세, 혈관질환 병력, 압박으로 통증이 재현되지 않음, 운동 시 악화, 환자가 심장 원인이라고 생각함
   * INTERCHEST ＜2점은 낮은 가능성, ≥2점이면 추가 평가를 고려
@@ -1013,11 +1012,13 @@
 * [Bösner S, et al. Ruling out coronary artery disease in primary care. CMAJ 2010.](https://doi.org/10.1503/cmaj.100212)
 * [Aerts M, et al. INTERCHEST clinical prediction rule for coronary artery disease in primary care. J Clin Epidemiol 2017.](https://doi.org/10.1016/j.jclinepi.2016.09.011)
 * [Backus BE, et al. A prospective validation of the HEART score. Int J Cardiol 2013.](https://doi.org/10.1016/j.ijcard.2013.01.255)
+* [2022 ACC Expert Consensus Decision Pathway on the Evaluation and Disposition of Acute Chest Pain in the Emergency Department.](https://doi.org/10.1016/j.jacc.2022.08.750)
 * [2023 ESC Guidelines for the management of acute coronary syndromes.](https://doi.org/10.1093/eurheartj/ehad191)
 
 * [NICE NG158. Venous thromboembolic diseases: diagnosis and management.](https://www.nice.org.uk/guidance/ng158/chapter/recommendations)
 * [2026 AHA/ACC Guideline for the Evaluation and Management of Acute Pulmonary Embolism.](https://doi.org/10.1161/CIR.0000000000001415)
 * [van der Hulle T, et al. YEARS prospective multicentre cohort study. Lancet 2017.](https://doi.org/10.1016/S0140-6736(17)30885-1)
+* [ESVS 2022 Clinical Practice Guidelines on the Management of Chronic Venous Disease of the Lower Limbs.](https://doi.org/10.1016/j.ejvs.2021.12.024)
 * [2024 ESC Guidelines for the management of peripheral arterial and aortic diseases.](https://doi.org/10.1093/eurheartj/ehae179)
 * [Nazerian P, et al. ADvISED. Circulation 2018.](https://pubmed.ncbi.nlm.nih.gov/29030346/)
 * [Harskamp RE, et al. Chest pain in general practice: a systematic review of prediction rules. BMJ Open 2019.](https://doi.org/10.1136/bmjopen-2018-027081)
@@ -1031,6 +1032,7 @@
 * [Validation of 2 syncope risk scores and comparison with physician risk estimation. JAMA Netw Open 2026.](https://pubmed.ncbi.nlm.nih.gov/42154462/)
 * [Thiruganasambandamoorthy V, et al. Multicenter emergency department validation of the Canadian Syncope Risk Score. JAMA Intern Med 2020;180:737-744.](https://doi.org/10.1001/jamainternmed.2020.0288)
 * ESC. Guidelines for the diagnosis and treatment of acute and chronic heart failure. Eur Heart J 2021.
+* [ESC. 2026 ESC Guidelines for the management of heart failure. Eur Heart J 2026.](https://doi.org/10.1093/eurheartj/ehag100)
 * 대한심부전학회. 2022 심부전 진료지침.
 * American Diabetes Association. Standards of Care in Diabetes - 2024. Diabetes Care 2024;47(Suppl 1).
 * Gornik HL, et al. 2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower Extremity Peripheral Artery Disease. Circulation 2024;149(24):e1313-e1410.
@@ -1044,6 +1046,7 @@
 * [ESC/ACC/AHA/WHF. Fifth Universal Definition of Myocardial Infarction. Eur Heart J 2026.](https://doi.org/10.1093/eurheartj/ehag101)
 * ESC. Guidelines for the management of chronic coronary syndromes. Eur Heart J 2024. doi:10.1093/eurheartj/ehae177.
 * AHA/ACC. Guideline for the Evaluation and Diagnosis of Chest Pain. 2021. doi:10.1016/j.jacc.2021.07.053.
+* [Kontos MC, et al. ACC Expert Consensus Decision Pathway on the Evaluation and Disposition of Acute Chest Pain in the Emergency Department. J Am Coll Cardiol 2022.](https://doi.org/10.1016/j.jacc.2022.08.750)
 * [Køber L, et al. 2026 ESC Guidelines for the management of heart failure. Eur Heart J 2026.](https://doi.org/10.1093/eurheartj/ehag100)
 * [AHA. Measurement of Blood Pressure in Humans. Hypertension 2019.](https://doi.org/10.1161/HYP.0000000000000087)
 * [ESVS. Clinical Practice Guidelines on the Management of Chronic Venous Disease of the Lower Limbs. Eur J Vasc Endovasc Surg 2022.](https://doi.org/10.1016/j.ejvs.2021.12.024)
