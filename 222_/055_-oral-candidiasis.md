@@ -91,16 +91,6 @@
 * 조직 생검 : Hyperplastic form에서 조직 내 _Candid&#x61;_&#xC758; 상피 침윤과 dysplasia 또는 leukoplakia 감별 시
   * 닦이지 않는 지속성 백색 병변, 경결·궤양·적백색 변화가 있으면 항진균제 반응만 기다리지 말고 생검 고려
 
-{% hint style="danger" %}
-**진단 실수 주의**
-
-* **Leukoplakia를 candidiasis로 오진** : 거즈로 제거 여부를 확인하되, 닦이지 않는 병변은 조기 의뢰·생검 고려
-* **홍반형 놓침** : ICS 사용 환자에서 백색 위막 없이 혀 발적만 나타날 수 있음; 정중능형설염은 _Candid&#x61;_&#xC640; 연관될 수 있으나 항상 칸디다 감염은 아님
-* **Angular cheilitis를 herpes labialis로 오진** : herpes는 수포·딱지, angular cheilitis는 구각 균열·삼출
-* **원인 불명·반복 칸디다증에서 기저 요인 미평가** : 첫 발생이라도 뚜렷한 유발 요인이 없거나 면역저하 단서(체중 감소·반복 감염 등)가 있으면 치료와 병행하여 기저질환을 평가. HIV 검사 등 세부 사항은 아래 「반복적·난치성 입안 칸디다증 평가」 Step 3 참조
-* **chlorhexidine + nystatin 동시 사용** : 시험관 연구에서 상호작용 가능성이 보고되어 혼합하거나 동시에 적용하는 것은 피함. 임상적 영향과 최적 투여 간격은 확립되지 않음 <mark style="color:$info;">\[Arch Oral Biol 2018; Clin Oral Investig 2022]</mark>
-{% endhint %}
-
 ### <mark style="color:orange;">반복적·난치성 입안 칸디다증 평가</mark>
 
 **Step 1. 치료 실패처럼 보이는 원인 및 투약 방법 확인**
@@ -135,6 +125,15 @@
 ### <mark style="color:orange;">주요 구강 백색 병소 감별</mark>
 
 <table data-search="false"><thead><tr><th width="131">항목</th><th>입안 칸디다증</th><th>백반증 (Leukoplakia)</th><th>구강 편평태선</th></tr></thead><tbody><tr><td><strong>거즈로 닦임?</strong></td><td>닦임(thrush 한정); 증식형은 닦이지 않음</td><td>안 닦임</td><td>안 닦임</td></tr><tr><td><strong>표면 모양</strong></td><td>Curd-like, 불균일; 홍반형은 발적만</td><td>균일 또는 불균일한 흰 plaque</td><td>레이스형 Wickham 선조</td></tr><tr><td><strong>기저 점막</strong></td><td>닦으면 발적·점상출혈</td><td>병변 형태에 따라 다양</td><td>홍반·미란 동반 가능</td></tr><tr><td><strong>통증</strong></td><td>±; 홍반형은 통증↑</td><td>대개 없음</td><td>작열감·통증 흔함</td></tr><tr><td><strong>주요 위험인자</strong></td><td>항생제, 스테로이드, DM, 면역저하</td><td>흡연, 음주 등</td><td>자가면역, 약물</td></tr><tr><td><strong>전암 가능성</strong></td><td>위막형·홍반형은 전암병변으로 보지 않으나 만성 증식형은 이형성·악성 전환 가능성이 보고됨</td><td>있음</td><td>낮지만 있음; 위축·미란형에서 더 높음 - 정기 추적</td></tr><tr><td><strong>진단 방법</strong></td><td>임상 ± KOH; 증식형은 생검 고려</td><td>조직 생검 필요</td><td>조직 생검으로 확진</td></tr><tr><td><strong>치료 반응</strong></td><td>대개 항진균제에 반응</td><td>항진균제만으로 소실되지 않음</td><td>스테로이드 반응</td></tr></tbody></table>
+
+{% hint style="danger" %}
+**진단 실수 주의**
+
+* **Leukoplakia를 candidiasis로 오진** : 거즈로 제거 여부를 확인하되, 닦이지 않는 병변은 조기 의뢰·생검 고려
+* **홍반형 놓침** : ICS 사용 환자에서 백색 위막 없이 혀 발적만 나타날 수 있음; 정중능형설염은 _Candid&#x61;_&#xC640; 연관될 수 있으나 항상 칸디다 감염은 아님
+* **Angular cheilitis를 herpes labialis로 오진** : herpes는 수포·딱지, angular cheilitis는 구각 균열·삼출
+* **원인 불명·반복 칸디다증에서 기저 요인 미평가** : 첫 발생이라도 뚜렷한 유발 요인이 없거나 면역저하 단서(체중 감소·반복 감염 등)가 있으면 치료와 병행하여 기저질환을 평가. HIV 검사 등 세부 사항은「반복적·난치성 입안 칸디다증 평가」 Step 3 참조
+{% endhint %}
 
 ***
 
@@ -209,11 +208,11 @@ class N,T,V,V0 plain
   * 기저질환 평가를 병행함(「반복적·난치성 입안 칸디다증 평가」 Step 3 참조)
   * 수분 섭취 불가 또는 전신상태 불량은 즉각 조치 대상 <mark style="color:$info;">\[IDSA 2016]</mark>
 
-#### <mark style="color:$primary;">국소 vs 전신 치료 선택 기준</mark>
+#### <mark style="color:$primary;">구강 인두 칸디다증의 국소 vs 전신 치료 선택 기준</mark>
 
-<table><thead><tr><th width="76">항목</th><th width="174">국소 항진균제</th><th width="190">구강인두 칸디다증의 전신 치료</th><th>식도 칸디다증</th></tr></thead><tbody><tr><td><strong>대상</strong></td><td>경증, 면역 정상, 식도 증상 없음</td><td>중등도 이상, 면역저하, 국소 치료 실패</td><td>연하통·삼킴곤란·흉골후 통증으로 식도 칸디다증이 의심되는 경우; 위험인자와 감별 진단을 함께 평가</td></tr><tr><td><strong>약제</strong><br><strong>(성인)</strong></td><td>nystatin</td><td>•국내 허가: fluconazole 50 ㎎/d<br>•IDSA 2016: 중등도~중증 100~200 ㎎/d<br>•ECMM/ISHAM/ASM 2025: 100 ㎎/d</td><td>•국내 허가: fluconazole 50 ㎎/d(난치성 100 ㎎/d)<br>•IDSA 2016: 경구 200~400 ㎎/d; 경구 불가 시 정주 400 ㎎/d<br>•ECMM/ISHAM/ASM 2025: 경구 100~200 ㎎/d</td></tr><tr><td><strong>기간</strong></td><td>7~14일; 증상 소실 후에도 48시간 더 투여</td><td>7~14일</td><td>•국내 허가: 14~30일<br>•IDSA 2016 및 ECMM/ISHAM/ASM 2025: 14~21일</td></tr><tr><td><strong>추적</strong></td><td colspan="2">대개 48~72시간 내 호전 시작; 7일에도 지속되면 진단·순응도·용량·국소 요인 재확인 후 배양·감수성 검사 고려</td><td>7일 이내 뚜렷한 호전이 없으면 내시경 및 다른 식도염 감별</td></tr></tbody></table>
+<table><thead><tr><th width="76">항목</th><th>국소 항진균제</th><th>전신 항진균제</th></tr></thead><tbody><tr><td><strong>대상</strong></td><td>경증, 면역 정상, 식도 증상 없음</td><td>중등도 이상, 면역저하, 국소 치료 실패</td></tr><tr><td><strong>약제(성인)</strong></td><td>nystatin</td><td>• 국내 허가: fluconazole 50 ㎎/d<br>• IDSA 2016: 중등도~중증 100~200 ㎎/d<br>• ECMM/ISHAM/ASM 2025: 100 ㎎/d</td></tr><tr><td><strong>기간</strong></td><td>7~14일; 증상 소실 후에도 48시간 더 투여</td><td>7~14일</td></tr><tr><td><strong>추적</strong></td><td>대개 48~72시간 내 호전 시작; 7일에도 지속되면 진단·순응도·국소 요인 재확인 후 배양·감수성 검사 고려</td><td>대개 48~72시간 내 호전 시작; 7일에도 지속되면 진단·순응도·용량 재확인 후 배양·감수성 검사 고려</td></tr></tbody></table>
 
-> _지침별 성인 권고 용량에 차이가 있으므로 출처를 구분하며, 국내 허가를 초과하는 용량은 허가·급여와 별도로 해석함 <mark style="color:$info;">\[IDSA 2016; ECMM/ISHAM/ASM 2025, 부록 pp 141\~144]</mark>; 치료 반응 및 내시경 평가 시점 <mark style="color:$info;">\[NIH OI 지침]</mark>_
+> _식도 칸디다증은 국소 치료 대상이 아니며 전신 항진균제로 치료함(☞ 아래 Fluconazole)_
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
@@ -251,7 +250,7 @@ class N,T,V,V0 plain
 miconazole 구강 겔과 clotrimazole 트로키는 해외 지침에 포함되지만 현재 국내 유통 제품이 확인되지 않음. 해외 제제를 사용할 때에는 miconazole의 영유아 질식 위험과 warfarin·sulfonylurea·DOAC·일부 CYP3A4 기질 약물과의 중대한 상호작용을 별도로 확인함
 {% endhint %}
 
-**Nystatin 현탁액**
+##### <mark style="color:cyan;">Nystatin 현탁액</mark>
 
 * nystatin suspension 100,000 단위/㎖ <mark style="color:blue;">\[</mark>[<mark style="color:blue;">제이티니스타틴</mark>](https://www.health.kr/drug/2021111700006)<mark style="color:blue;">]</mark> (비급여)
   * 성인 및 24개월 이상 소아 : 1회 4\~6 ㎖를 1일 3\~4회
@@ -259,13 +258,13 @@ miconazole 구강 겔과 clotrimazole 트로키는 해외 지침에 포함되지
   * 생후 28일 이상\~24개월 미만 영아의 구강 칸디다증 : 1회 총 1\~2 ㎖를 1일 1\~4회 입에 떨어뜨림
   * 생후 28일 미만 신생아 : 위 영아 허가 용량의 대상에 포함되지 않으므로 해당 용량을 그대로 적용하지 않고 개별 평가
   * IDSA 지침(2016) : 경증의 대체요법으로 성인 4\~6 ㎖ qid ×7\~14d
-* chlorhexidine 가글과의 상호작용 가능성이 시험관 연구에서 보고되었으나, 약물 농도·적용 간격·순서 및 biofilm 형성 여부에 따라 결과가 다르며 임상적 영향은 확립되지 않음
+* chlorhexidine 가글과의 상호작용 : 가능성이 시험관 연구에서 보고되었으나, 약물 농도·적용 간격·순서 및 biofilm 형성 여부에 따라 결과가 다르며 임상적 영향은 확립되지 않음 <mark style="color:$info;">\[Arch Oral Biol 2018; Clin Oral Investig 2022]</mark>
   * 혼합·동시 적용은 피하되 특정 최소 간격을 확정적으로 제시하지 않음
 * 당분이 함유되어 있으나 사용 직후 물로 헹구면 점막 접촉 시간이 감소하므로 즉시 헹구지 않음
   * 식후에 사용하고, 사용 후 최소 30분간 음식·음료를 피하며 평소 구강 위생으로 충치 위험 관리 <mark style="color:$info;">\[NHS Pharmacy First Scotland 2026, PGD p 13]</mark>
 * 국내 공급 상황이 변동될 수 있으므로 처방 전 약국 재고 확인
 
-**Clotrimazole 크림**&#x20;
+##### <mark style="color:cyan;">Clotrimazole 크림</mark>&#x20;
 
 * 구각 입술염에 적용; 구강 안쪽에 바르거나 삼키지 않으며, 심한 미란 부위에는 적용하지 않음
 * clotrimazole 크림 1% bid\~tid 구각의 피부 병변에 국소 도포 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">카네스텐</mark>](https://www.health.kr/drug/A11A1380A0031)<mark style="color:blue;">]</mark>
@@ -277,27 +276,9 @@ miconazole 구강 겔과 clotrimazole 트로키는 해외 지침에 포함되지
 
 * 적응증 : 중등도 이상, 국소 치료 반응 불량, 면역저하자 또는 식도 침범 의심
 
-**Fluconazole**
+##### <mark style="color:cyan;">Fluconazole</mark>
 
 * 1차 선택제
-* **구강인두 칸디다증**
-  * fluconazole : 50 ㎎ PO qd ×7\~14d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">푸루나졸</mark>](https://www.health.kr/drug/A11A0431A0075)<mark style="color:blue;">]</mark>
-  * IDSA 지침(2016) : 중등도\~중증에서 fluconazole 100\~200 ㎎ PO qd ×7\~14d
-  * ECMM/ISHAM/ASM(2025) : fluconazole 100 ㎎ PO qd를 강하게 권고
-* **의치 관련 만성 위축성 구강칸디다증**
-  * fluconazole : 50 ㎎ PO qd ×14d + 의치 소독 병행
-* **식도 칸디다증**
-  * fluconazole : 50 ㎎ PO 또는 IV qd ×14\~30d
-    * 난치성 점막 칸디다증은 100 ㎎/d로 증량 가능
-  * IDSA 지침(2016) : fluconazole 200\~400 ㎎ PO qd ×14\~21d
-    * 경구 투여가 불가능하면 400 ㎎ IV qd 또는 정주 echinocandin 고려
-  * ECMM/ISHAM/ASM(2025) : fluconazole 100\~200 ㎎ PO qd ×14\~21d
-    * 경구 투여가 불가능하면 정주 항진균제 사용
-  * NIH OI 지침(HIV 감염자) : 첫날 200 ㎎ 후 100\~200 ㎎(최대 400 ㎎) PO 또는 IV qd ×14\~21d; echinocandin은 fluconazole보다 재발률이 높게 보고됨
-* **소아** (1일 최대 400 ㎎)
-  * 생후 6개월 미만 영아는 안전성·유효성이 확립되지 않았으므로, 아래 용량을 일률적으로 적용하지 않고 투여가 꼭 필요한 경우에 한해 개별 판단
-  * 구강인두 칸디다증 : 첫날 6 ㎎/㎏, 이후 3 ㎎/㎏ qd; 재발 방지를 위해 최소 2주
-  * 식도 칸디다증 : 첫날 6 ㎎/㎏, 이후 3 ㎎/㎏ qd, 반응에 따라 12 ㎎/㎏까지 증량; 최소 3주이면서 증상 소실 후 2주
 * 병용 금기 : domperidone, triazolam, erythromycin, pimozide, quinidine, ergotamine 함유제, dihydroergotamine 등. 그 밖의 병용약물은 제품별 금기·상호작용을 확인함
 * 반복 투여 시 신기능 조절 : 첫날은 상용량, 다음 날부터 CrCl ≤50 ㎖/min인 비투석 환자는 상용량의 50%. 혈액투석 환자는 각 투석 후 상용량을 투여하고, 비투석일에는 CrCl에 따라 감량
 * 투여 전 신기능·간기능을 확인하고, QT 연장 위험이 있으면 전해질·심전도를 평가함; 장기 투여 시 간기능·QTc 감시 고려. warfarin·sulfonylurea·phenytoin·일부 statin 등 병용약물 확인
@@ -309,7 +290,33 @@ miconazole 구강 겔과 clotrimazole 트로키는 해외 지침에 포함되지
 * 가임 여성은 투여기간 및 마지막 투여 후 약 1개월간 확실한 피임법을 사용함(푸루나졸 허가사항 기준)
 * 임신 중 입안 칸디다증은 국소 치료를 우선하며 경구 azole은 피함; 임신 중 경구 fluconazole 노출과 자연유산 위험 증가의 연관성이 보고됨 <mark style="color:$info;">\[JAMA 2016; NIH OI 지침]</mark>
 
-**Posaconazole 현탁액**
+**구강인두 칸디다증**
+
+* fluconazole : 50 ㎎ PO qd ×7\~14d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">푸루나졸</mark>](https://www.health.kr/drug/A11A0431A0075)<mark style="color:blue;">]</mark>
+* IDSA 지침(2016) : 중등도\~중증에서 fluconazole 100\~200 ㎎ PO qd ×7\~14d
+* ECMM/ISHAM/ASM(2025) : fluconazole 100 ㎎ PO qd를 강하게 권고
+
+**의치 관련 만성 위축성 구강칸디다증**
+
+* fluconazole : 50 ㎎ PO qd ×14d + 의치 소독 병행
+
+**식도 칸디다증**
+
+* fluconazole : 50 ㎎ PO 또는 IV qd ×14\~30d
+  * 난치성 점막 칸디다증은 100 ㎎/d로 증량 가능
+* IDSA 지침(2016) : fluconazole 200\~400 ㎎ PO qd ×14\~21d
+  * 경구 투여가 불가능하면 400 ㎎ IV qd 또는 정주 echinocandin 고려
+* ECMM/ISHAM/ASM(2025) : fluconazole 100\~200 ㎎ PO qd ×14\~21d
+  * 경구 투여가 불가능하면 정주 항진균제 사용
+* NIH OI 지침(HIV 감염자) : 첫날 200 ㎎ 후 100\~200 ㎎(최대 400 ㎎) PO 또는 IV qd ×14\~21d; echinocandin은 fluconazole보다 재발률이 높게 보고됨
+
+**소아** (1일 최대 400 ㎎)
+
+* 생후 6개월 미만 영아는 안전성·유효성이 확립되지 않았으므로, 아래 용량을 일률적으로 적용하지 않고 투여가 꼭 필요한 경우에 한해 개별 판단
+* 구강인두 칸디다증 : 첫날 6 ㎎/㎏, 이후 3 ㎎/㎏ qd; 재발 방지를 위해 최소 2주
+* 식도 칸디다증 : 첫날 6 ㎎/㎏, 이후 3 ㎎/㎏ qd, 반응에 따라 12 ㎎/㎏까지 증량; 최소 3주이면서 증상 소실 후 2주
+
+##### <mark style="color:cyan;">Posaconazole 현탁액</mark>
 
 * 2차 선택
   * fluconazole 불응 또는 중증·면역저하로 국소 치료 효과가 낮을 것으로 예상되는 경우

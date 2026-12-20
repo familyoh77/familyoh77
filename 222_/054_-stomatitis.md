@@ -173,12 +173,13 @@
 * 감염이 의심되면 병변 PCR(HSV 등), 진균검사 또는 배양을 임상 상황에 따라 선택
   * 생검과 배양의 적응증을 구분
 
-### <mark style="color:orange;">PFAPA 증후군</mark> <a href="#pfapa" id="pfapa"></a>
+{% hint style="info" %}
+<mark style="color:$primary;">**PFAPA 증후군**</mark>
 
-* Periodic Fever, Aphthous stomatitis, Pharyngitis, Adenitis의 복합 증상이 발생하는 증후군
+* Periodic Fever, **Aphthous stomatitis**, Pharyngitis, Adenitis의 복합 증상이 발생하는 증후군
 * 증상 : 규칙적인 발열, 인후통, 구강 궤양, 경부 림프절 부종
 * 대개 5세 이전 시작하지만 이후 소아에서도 발생 가능; 3\~8주 간격으로 재발하며 발작은 보통 3\~6일 지속; 대개 소아·청소년기에 호전되나 일부는 성인기까지 지속하거나 재발할 수 있음
-  * 성인에서도 드물게 발생 가능 (adult-onset PFAPA); 진단 지연이 흔함
+  * 성인에서도 드물게 발생 가능(adult-onset PFAPA); 진단 지연이 흔함
 * 감별 : 발작 중과 발작 사이 CBC with differential 및 ANC를 확인
   * 주기성 호중구감소증이 의심되면 관련 전문의와 상의하여 약 6주 동안 주 2회 연속 검사로 주기적 감소 여부를 평가하며, 소수의 정상 검사만으로 배제하지 않음 <mark style="color:$info;">\[HemaSphere 2023]</mark>
 * 원인 : 불명; 면역 관련 추정
@@ -190,6 +191,7 @@
     * 발작 간격이 14일 초과\~21일 미만이면 증량, ≤14일이면 다른 치료 전략으로 전환; 증량 후 간격이 ≥21일로 늘면 그 용량을 유지하고, 그렇지 않으면 다른 전략을 고려
   * 발작 예방 : 발작이 잦으면 colchicine 또는 cimetidine을 선택적으로 고려(근거 제한적)
   * 편도절제술 : 빈번한 발작, 현저한 삶의 질 저하 또는 약물 치료가 불충분할 때 고려
+{% endhint %}
 
 ***
 
@@ -224,7 +226,7 @@
   * A군 사슬알균(GAS) 인두염과 비슷하지만 증상이 더 오래 지속
   * 입술·잇몸 등 구강 앞쪽의 수포나 얕은 궤양이 함께 있으면 HSV를 시사하나, HSV 인두편도염은 인두·편도 병변만 있을 수도 있음
 
-#### <mark style="color:$primary;">재발성 아프타성 구내염 vs 헤르페스성 구내염 감별</mark>
+### <mark style="color:orange;">재발성 아프타성 구내염과 헤르페스성 구내염 감별</mark>
 
 <table data-search="false"><thead><tr><th width="113">감별점</th><th>재발성 아프타성 구내염</th><th>헤르페스성 구내염</th></tr></thead><tbody><tr><td><strong>호발 연령</strong></td><td>소아·청소년기에 시작하여 성인기까지 재발 가능</td><td>초감염은 소아에서 흔하나 모든 연령에서 가능</td></tr><tr><td><strong>초기 병변</strong></td><td>궤양(임상적으로 뚜렷한 수포 단계 없음)</td><td>다발성 수포 → 빠르게 파열 후 궤양</td></tr><tr><td><strong>호발 부위</strong></td><td>볼, 입술 안쪽, 혀 측면·아랫면, 구강저, 연구개(주로 비각화 점막)</td><td>초감염은 잇몸을 포함한 구강 전반 침범 가능; 면역 정상자의 재발성 구강 내 HSV는 주로 부착 치은·경구개</td></tr><tr><td><strong>치은염</strong></td><td>전형적이지 않음</td><td>초감염에서 통증성 급성 미만성 치은염이 특징적</td></tr><tr><td><strong>전신 증상</strong></td><td>드묾</td><td>초감염 시 발열·림프절병증 흔함</td></tr><tr><td><strong>전염성</strong></td><td>없음</td><td>병변이 완전히 아물 때까지 직접 접촉 주의; 무증상 바이러스 배출도 가능</td></tr><tr><td><strong>치료</strong></td><td>국소 스테로이드, 대증 치료</td><td>중증도와 발병 시점을 고려한 항바이러스제; 항바이러스제 없이 스테로이드 단독 사용 금지</td></tr></tbody></table>
 
@@ -373,17 +375,7 @@ flowchart TD
   * 따뜻한 생리 식염수로 1일 2회 린스
   * chlorhexidine 가글(약물 치료 참조)
   * 알코올 함유 구강 린스는 점막을 건조하게 하고 자극할 수 있어, 궤양이 있는 동안과 재발이 잦은 환자의 일상적 사용은 피하고 무알코올 제품을 권함
-
-{% hint style="info" %}
-**항암·방사선 치료에 의한 구강점막염(oral mucositis)** <mark style="color:$info;">\[MASCC/ISOO 2020]</mark>
-
-* 기본 구강 관리 : 부드러운 칫솔질과 구강 청결 유지. 생리 식염수 또는 베이킹소다 가글은 구강 청결·편안함을 위한 보조 관리로 고려할 수 있으나 구강점막염 자체의 예방·치료 효과를 확정할 근거는 부족
-* 두경부 방사선 치료(＜50 Gy) 환자의 예방 : benzydamine 가글 권고. 방사선·항암 병용 치료에서도 예방 목적으로 고려할 수 있으나 권고 강도는 상대적으로 낮음
-* 구강 냉각요법(oral cryotherapy) : bolus 5-FU 투여 중 30분간 적용; 고용량 melphalan을 포함한 전처치 후 자가 조혈모세포이식 환자에서도 예방 목적으로 권고하며 구체적 시행은 해당 치료 프로토콜에 따름
-* 두경부 방사선 치료 환자의 구강점막염 예방 목적으로 chlorhexidine을 사용하지 않을 것을 제안함; 동반 구강 감염의 치료·예방 등 다른 적응증에 따른 사용은 별도 판단
-* mTOR 억제제(everolimus) 구내염 : 종양내과 치료 계획에 따라 dexamethasone 가글을 예방 또는 증상 발생 시 조기 치료로 고려
-  * SWISH 예방 요법 예 : everolimus 시작 시부터 알코올 무함유 dexamethasone 0.5 ㎎/5 ㎖ 용액 10 ㎖를 2분간 머금은 뒤 뱉기, 1일 4회 × 8주; 단일군 2상 연구에 근거하며 조제 가능 여부 확인 <mark style="color:$info;">\[Lancet Oncol 2017]</mark>
-{% endhint %}
+* 항암·방사선 치료 중 구강 관리는 아래「항암·방사선 치료에 의한 구강점막염」 참고
 
 ### <mark style="color:orange;">영양 요법</mark>
 
@@ -423,8 +415,8 @@ flowchart TD
 
 #### <mark style="color:$primary;">국소 마취제</mark>
 
+* lidocaine 2%/카밀레화틴크 겔  <mark style="color:blue;">\[</mark>[<mark style="color:blue;">카미스타드엔겔</mark>](https://health.kr/drug/2015111800007)<mark style="color:blue;">]</mark> : 1회 약 0.5 ㎝, 1일 3회 도포; 12세 미만 사용 금지
 * lidocaine 0.5%/cetylpyridinium 겔 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">페리톡겔</mark>](https://www.health.kr/drug/2020021800004)<mark style="color:blue;">]</mark> : 소량을 통증 부위에 도포하고 20분 후에도 통증이 지속되면 1회 추가 가능, 이후 3시간 이상 간격; 5개월 미만 영아 사용 금지, 소아는 보호자 감독하 사용
-* 카밀레화틴크/lidocaine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">카미스타드엔겔</mark>](https://health.kr/drug/2015111800007)<mark style="color:blue;">]</mark> : ≥12세에서 1회 약 0.5 ㎝, 1일 3회
 * 사용 : 병소에 소량만 도포하며, 식전 사용을 일률적으로 권하지 않음
   * 과량·반복 도포와 삼킴, 혀·볼 깨물림에 주의
   * 입안·목의 감각 저하나 삼킴 이상이 있으면 감각이 회복될 때까지 음식·음료 섭취를 피함
@@ -534,6 +526,20 @@ flowchart TD
 
 * 원인 제거 (날카로운 치아·틀니 교정)
 * 궤양 발생 시 아프타 구내염과 같은 치료
+
+***
+
+{% hint style="info" %}
+<mark style="color:$primary;">**항암·방사선 치료에 의한 구강점막염(oral mucositis)**</mark> <mark style="color:$info;">\[MASCC/ISOO 2020]</mark>
+
+* 기본 구강 관리 : 부드러운 칫솔질과 구강 청결 유지. 생리 식염수 또는 베이킹소다 가글은 구강 청결·편안함을 위한 보조 관리로 고려할 수 있으나 구강점막염 자체의 예방·치료 효과를 확정할 근거는 부족
+* 두경부 방사선 치료(＜50 Gy) 환자의 예방 : benzydamine 가글 권고. 방사선·항암 병용 치료에서도 예방 목적으로 고려할 수 있으나 권고 강도는 상대적으로 낮음
+* 구강 냉각요법(oral cryotherapy) : bolus 5-FU 투여 중 30분간 적용; 고용량 melphalan을 포함한 전처치 후 자가 조혈모세포이식 환자에서도 예방 목적으로 권고하며 구체적 시행은 해당 치료 프로토콜에 따름
+* 두경부 방사선 치료 환자의 구강점막염 예방 목적으로 chlorhexidine을 사용하지 않을 것을 제안함; 동반 구강 감염의 치료·예방 등 다른 적응증에 따른 사용은 별도 판단
+* mTOR 억제제(everolimus) 구내염 : 종양내과 치료 계획에 따라 dexamethasone 가글을 예방 또는 증상 발생 시 조기 치료로 고려
+  * SWISH 예방 요법 예 : everolimus 시작 시부터 알코올 무함유 dexamethasone 0.5 ㎎/5 ㎖ 용액 10 ㎖를 2분간 머금은 뒤 뱉기, 1일 4회 × 8주; 단일군 2상 연구에 근거하며 조제 가능 여부 확인 <mark style="color:$info;">\[Lancet Oncol 2017]</mark>
+* 두경부 방사선 치료 후 지속되는 입마름은 침샘 손상에 의한 후기 합병증으로 별도로 관리 (☞ [입안마름증](056_-dry-mouth.md))
+{% endhint %}
 
 ***
 
