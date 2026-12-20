@@ -115,6 +115,21 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
   3. 악화형 : 초기 호전 후 비루·주간 기침·발열이 새로 발생하거나 악화(double worsening)
 * 치료(☞ 아래 「소아 ABRS 치료」)
 
+### <mark style="color:orange;">검사</mark>
+
+* 합병증이 발생하지 않는 한 바이러스·세균 감별을 위한 일상적 검사는 불필요
+* 배양 검사 : 항생제 치료 실패·면역 저하·비전형적 감염 시 고려
+  * Blind nasal/nasopharyngeal swab은 원인균 예측에 부적절하며, 필요시 부비동 천자 또는 성인에서 내시경 유도 중비도 배양 시행
+  * 소아에서 중비도 배양의 신뢰도는 확립되지 않음
+* Sinus X선 : 거의 도움이 되지 않으며 합병증 없는 비부비동염에서 권고하지 않음
+* CT : 합병증 의심, CRS 객관적 확진, 치료 불응 원인 평가, 수술 전 해부학적 평가 시 시행
+  * 일반 CRS 평가는 비조영 CT, 안와/두개내 감염 합병증 의심 시에는 조영증강 CT 및 필요시 MRI 고려
+  * 합병증 없는 ARS/ABRS에서는 시행하지 않음
+    * 바이러스성 상기도 감염에서도 CT상 점막 비후·분비물 저류가 나타날 수 있어 영상 소견만으로 세균성을 확정할 수 없음
+* MRI : 액체·염증·종양 감별에 유리; 두개내·안와 합병증 의심 시
+* 비강 내시경 : 치료 실패 또는 CRS에서 구조적 원인 확인
+  * RARS : 각 episode가 ABRS 기준을 충족하고, 적어도 한 번은 내시경 또는 CT로 염증이 확인되어야 함. 증상이 가장 심할 때 내시경을 시행 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>
+
 ### <mark style="color:orange;">감별</mark>
 
 #### <mark style="color:$primary;">증상에 따른 구분</mark>
@@ -153,21 +168,6 @@ AAO-HNSF(2025)의 핵심 진단 기준은 **10일 이상 호전 없음** 또는 
 * 코 증상(농성 비루·후각 저하) 없이 두통·안면 통증만 있는 경우 ABRS 가능성 낮음 - 편두통·삼차신경통을 우선 고려
 * 편두통에서도 맑은 비루·코막힘이 동반될 수 있으므로, 이러한 코 증상이 있다는 것만으로 편두통을 배제하지 않음
 
-### <mark style="color:orange;">검사</mark>
-
-* 합병증이 발생하지 않는 한 바이러스·세균 감별을 위한 일상적 검사는 불필요
-* 배양 검사 : 항생제 치료 실패·면역 저하·비전형적 감염 시 고려
-  * Blind nasal/nasopharyngeal swab은 원인균 예측에 부적절하며, 필요시 부비동 천자 또는 성인에서 내시경 유도 중비도 배양 시행
-  * 소아에서 중비도 배양의 신뢰도는 확립되지 않음
-* Sinus X선 : 거의 도움이 되지 않으며 합병증 없는 비부비동염에서 권고하지 않음
-* CT : 합병증 의심, CRS 객관적 확진, 치료 불응 원인 평가, 수술 전 해부학적 평가 시 시행
-  * 일반 CRS 평가는 비조영 CT, 안와/두개내 감염 합병증 의심 시에는 조영증강 CT 및 필요시 MRI 고려
-  * 합병증 없는 ARS/ABRS에서는 시행하지 않음
-    * 바이러스성 상기도 감염에서도 CT상 점막 비후·분비물 저류가 나타날 수 있어 영상 소견만으로 세균성을 확정할 수 없음
-* MRI : 액체·염증·종양 감별에 유리; 두개내·안와 합병증 의심 시
-* 비강 내시경 : 치료 실패 또는 CRS에서 구조적 원인 확인
-  * RARS : 각 episode가 ABRS 기준을 충족하고, 적어도 한 번은 내시경 또는 CT로 염증이 확인되어야 함. 증상이 가장 심할 때 내시경을 시행 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>
-
 ### <mark style="color:orange;">주요 진단 오류</mark>
 
 * 편두통을 부비동염으로 오진 : 코 증상 없는 두통 → 편두통 우선 고려
@@ -190,20 +190,19 @@ flowchart TD
     Red -- "아니요" --> Urgent["Red Flags의 당일~수일 내<br/>평가 항목에 해당?"]
     Urgent -- "예" --> SameDay["당일~수일 내 평가"]
     Urgent -- "아니요" ---> Duration["증상 기간은?"]
-
     Duration -- "≤4주" --> ARS["ARS 증상 조합 또는<br/>severe onset?"]
-    ARS -- "아니요" --> Alt["다른 진단 평가<br/>(감기·비염·편두통 등)"]
+    ARS -- "아니요" --> Alt["다른 진단 평가<br/>(감기·비염·<br/>편두통 등)"]
     ARS -- "예" --> ABRS["ABRS 기준?"]
-    ABRS -- "아니요" --> Viral["바이러스성 ARS :<br/>대증 치료 (10일 이상<br/>호전 없거나 재악화 시 <br/>재평가)"]
-    ABRS -- "예" --> Risk["중증·면역 저하 등<br/>즉시 치료가 필요하거나,<br/>추적이 보장되지 않음?"]
+    ABRS -- "아니요" --> Viral["바이러스성 ARS :<br/>대증 치료 (≥10일<br/>호전 없거나 <br/>재악화 시 <br/>재평가)"]
+    ABRS -- "예" --> Risk["중증·면역 저하 등<br/>즉시 치료 필요<br/> 또는 추적이 <br/>보장되지 않음?"]
     Risk -- "예" --> Antibiotic["항생제 시작 : amoxicillin ± clavulanate 5~7일 (알레르기·복합제 선택은 본문 「항생제」 참조, 필요시 전문 의뢰)"]
     Risk -- "아니요" --> Watch["진단 후 보통 3~5일 <br/>주의 관찰(진단 시점·<br/>경과에 따라 조정)"]
     Watch --> Improve["관찰 기간 내 호전?"]
     Improve -- "아니요 또는 언제든 악화" --> Recheck["진단·Red Flags·합병증<br/>재평가"]
-    Recheck -- "ABRS 재확인,<br/>합병증 없음" --> Antibiotic
-    Improve -- "예" --> End1["대증 치료 유지,<br/>항생제 불필요"]
+    Recheck --> ABRS1["ABRS 재확인,<br/>합병증 없음"] --> Antibiotic
+    Improve -- "예" ---> End1["대증 치료 유지,<br/>항생제 불필요"]
     Antibiotic --> Fail["투여 3~5일 내 호전?"]
-    Fail -- "예" --> End2["계획한 항생제 치료 <br/>완료"]
+    Fail -- "예" --> End2["계획한 <br/>항생제 치료 <br/>완료"]
     Fail -- "아니요 또는 언제든 악화" --> Reassess["진단·합병증 재평가, <br/>ABRS로 재확인되면 <br/>항생제 변경"]
     Duration -- "＞4주, ＜12주" ---> Subacute["ARS 또는 <br/>CRS에 준해 <br/>개별 판단"]
     Duration -- "≥12주" --> CRScheck["CRS 증상 +<br/>객관적 염증 증거?"]
@@ -212,9 +211,8 @@ flowchart TD
     Basic --> Control["조절됨?"]
     Control -- "예" --> Maintain["유지 치료"]
     Control -- "아니요" --> Refer["이비인후과 의뢰<br/>(수술/선별적<br/>생물학적 제제 평가)"]
-    CRScheck -- "객관적 평가에서<br/>염증 증거 없음" --> Alt2["다른 진단 평가"]
-    CRScheck -- "객관적 평가 미시행" --> Workup["내시경·CT 시행 또는<br/>이비인후과 의뢰"]
-
+    CRScheck -- "객관적 평가에서<br/>염증 증거 없음" --> Alt2["다른 진단 <br/>평가"]
+    CRScheck -- "객관적 평가 <br/>미시행" --> Workup["내시경·CT <br/>시행 또는<br/>의뢰"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
     classDef emergency fill:#f8d7da,stroke:#dc3545
@@ -227,7 +225,7 @@ flowchart TD
     class Red,Urgent,Duration,ARS,ABRS,Risk,Improve,Fail,CRScheck,Control decision
     class ER emergency
     class SameDay caution
-    class Viral,CRS,Subacute diagnosis
+    class Viral,CRS,Subacute,ABRS1 diagnosis
     class Antibiotic,Basic care
     class Watch,End1,End2,Maintain followup
     class Alt,Alt2,Workup plain
@@ -466,7 +464,7 @@ flowchart TD
   * CRSwNP에서는 type 2 염증(호산구, IL-4/IL-5/IL-13)이 흔하지만 모든 환자에게 동일하지 않고, CRSsNP도 type 2 염증을 보일 수 있음
   * CRSwNP + 천식 + COX-1 억제제 과민반응이면 [AERD/NERD](051_-allergic-rhinitis.md#drug-induced-rhinitis) 고려; 전문 의뢰
 
-### <mark style="color:orange;">원인 및 위험인자</mark>
+## <mark style="color:green;">원인 및 위험인자</mark>
 
 * 고령, 면역 저하, 알레르기, 환경 자극/오염 지속 노출
 * 해부학적 이상, mucociliary 기능 저하(cystic fibrosis, primary ciliary dyskinesia)
@@ -479,7 +477,14 @@ flowchart TD
 * 객관적 염증 증거 : 전비경/비강 내시경의 비용종·중비도 부종·농성 분비물 또는 CT의 부비동 점막 염증
 * 비용종 유무를 확인하고 천식, cystic fibrosis, 면역 결핍, 원발성 섬모운동이상증(PCD), AERD 등 치료를 변경하는 동반 질환 평가 (AERD는 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>에 새로 추가)
 
-#### <mark style="color:$primary;">감별</mark>
+### <mark style="color:orange;">검사</mark>
+
+* CT : CRS 객관적 확진이 필요하거나 치료 불응 원인·구조적 이상·수술 적응증을 평가할 때 시행; 항생제 선행치료는 필수조건이 아님
+* 비강 내시경 : 비용종·배농 위치·점막 상태 직접 확인
+* 전비경 : 제한적이나 비용종·농성 분비물·점막 부종 확인 가능
+* 알레르기·면역 검사 : 병력상 동반 알레르기 또는 면역 결핍이 의심될 때 선택적으로 시행
+
+### <mark style="color:orange;">감별</mark>
 
 * [알레르기비염](051_-allergic-rhinitis.md)
 * [비-알레르기비염](052_-non-allergic-rhinitis.md)
@@ -494,7 +499,7 @@ flowchart TD
   * 상악 후방 치아(제1·2대구치, 제2소구치)의 치근이 상악동 바닥에 매우 근접하거나 상악동 내로 돌출되어 있기 때문
 * 상악동염, 특히 편측성 상악동염의 중요한 원인이며 임플란트 등 상악 치과 시술 증가로 비중이 커지는 추세
 
-**임상 단서**
+##### <mark style="color:cyan;">임상 단서</mark>
 
 * 치통이나 최근 치과 시술력이 없어도 배제할 수 없음
 * 편측성 상악동염이 가장 흔하지만 양측성도 가능
@@ -503,25 +508,18 @@ flowchart TD
 * 상악 치아 통증·최근 발치/임플란트 시술 병력
 * 항생제로 일시 호전되더라도 치과적 원인이 해결되지 않으면 지속하거나 재발할 수 있음; 반복되면 치성 원인을 적극 의심
 
-**진단**
+##### <mark style="color:cyan;">진단</mark>
 
 * 치과적 감염 원인과 부비동 염증을 함께 확인하여 진단
 * 치과용 panoramic X선은 선별에 사용할 수 있으나 치근단 병변을 놓칠 수 있음
 * dental CT/CBCT 또는 부비동 CT로 치근단 병변·상악동 바닥 침범 평가
 
-**치료**
+##### <mark style="color:cyan;">치료</mark>
 
 * 원인 치아 치료(근관 치료, 발치, 임플란트 관련 처치) 없이는 항생제만으로 완치가 어려움
 * 전신 증상·급성 감염 등 항생제 적응이 있으면 amoxicillin/clav. 등 구강 혐기성균을 포함하는 약제를 고려
   * metronidazole의 일률적 추가 병용은 권장하지 않고 배양·중증도·치과 처치 계획에 따라 결정
 * 치과 협진. 필요시 이비인후과+구강악안면외과 협진
-
-### <mark style="color:orange;">검사</mark>
-
-* CT : CRS 객관적 확진이 필요하거나 치료 불응 원인·구조적 이상·수술 적응증을 평가할 때 시행; 항생제 선행치료는 필수조건이 아님
-* 비강 내시경 : 비용종·배농 위치·점막 상태 직접 확인
-* 전비경 : 제한적이나 비용종·농성 분비물·점막 부종 확인 가능
-* 알레르기·면역 검사 : 병력상 동반 알레르기 또는 면역 결핍이 의심될 때 선택적으로 시행
 
 ## <mark style="color:$warning;">Management - 만성 비부비동염</mark>
 
