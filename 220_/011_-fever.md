@@ -442,8 +442,16 @@ flowchart TD
 * 소아 : 10\~15 ㎎/㎏ q4\~6h PRN; 최대 5회/d 및 75 ㎎/㎏/d
   * 체중 기준 계산량이 성인 1회 최대량 1,000 ㎎·1일 최대량 4 g을 넘지 않도록 함
   * [세토펜현탁액](https://www.health.kr/drug/A11A0610B0025)(32 ㎎/㎖) : 1회 약 0.31\~0.47 ㎖/㎏; 실용적으로 0.4 ㎖/㎏/회
-  * 허가 용량표는 생후 4개월부터 제시하며, 만 ＜2세는 투여 전 의사와 상담하도록 명시
-    * 생후 ＜4개월은 허가 용량표에 제시되지 않으므로 연령·체중·진단을 확인하여 개별 판단
+  * <a href="#pediatric-acetaminophen" id="pediatric-acetaminophen"></a><mark style="background-color:red;">세토펜현탁액(32 ㎎/㎖) 허가 용량 : 아래 1회 용량을 4\~6시간마다 필요시 투여; 1일 최대 5회. 체중을 알면 체중 기준 용량이 더 적절함</mark>
+    * <mark style="background-color:red;">4\~6개월(7\~7.9 ㎏) : 2.5 ㎖</mark>
+    * <mark style="background-color:red;">7\~23개월(8\~11.9 ㎏) : 3.5 ㎖</mark>
+    * <mark style="background-color:red;">2\~3세(12\~15.9 ㎏) : 5 ㎖</mark>
+    * <mark style="background-color:red;">4\~6세(16\~22.9 ㎏) : 7.5 ㎖</mark>
+    * <mark style="background-color:red;">7\~8세(23\~29.9 ㎏) : 10 ㎖</mark>
+    * <mark style="background-color:red;">9\~10세(30\~37.9 ㎏) : 12.5 ㎖</mark>
+    * <mark style="background-color:red;">11세(38\~42.9 ㎏) : 15 ㎖</mark>
+    * <mark style="background-color:red;">12세(≥43 ㎏) : 20 ㎖</mark>
+    * <mark style="background-color:red;">허가 용량표는 생후 4개월부터 제시하며, 만 ＜2세는 투여 전 의사와 상담하도록 명시; 생후 ＜4개월에는 허가 용량이 없으므로 연령·체중·진단을 확인하여 개별 판단</mark>
 * 임신 중 해열제가 필요하면 acetaminophen을 우선 고려하며, 의료진과 상의하여 최소 유효용량을 필요한 최단기간 사용
 
 #### <mark style="color:$primary;">Ibuprofen</mark>
@@ -451,8 +459,13 @@ flowchart TD
 * 성인 : 감기·발열에 [200](https://health.kr/drug/A11A0500A0097)\~[400 ㎎](https://www.health.kr/drug/A11A0500A0131) tid\~qid; 연령·증상과 제품별 허가사항에 따라 조절 <mark style="color:blue;">\[부루펜]</mark>
 * 소아 : 국제 지침 기준 1회 5\~10 ㎎/㎏ q6\~8h PRN, 최대 40 ㎎/㎏/d (생후 ≥6개월에서 사용)
   * [어린이부루펜시럽](https://health.kr/drug/2019101800001)(20 ㎎/㎖) : 체중 기준 용량을 환산하면 1회 0.25\~0.5 ㎖/㎏
-  * 해당 제품의 허가 용량표는 1세부터 제시(1일 3\~4회); 만 2세 미만은 투여 전 의사 또는 약사와 상의
-  * 체중으로 계산한 1회량과 1일 총량이 각각 연령별 상한을 넘지 않는지 확인(예: 3\~6세 1회 150 ㎎, 1일 600 ㎎)
+  * <a href="#pediatric-ibuprofen" id="pediatric-ibuprofen"></a><mark style="background-color:red;">어린이부루펜시럽(20 ㎎/㎖) 허가 용량 : 아래 1회 용량을 1일 3\~4회 투여; 1회 용량과 1일 최대 용량을 함께 확인</mark>
+    * <mark style="background-color:red;">1\~2세 : 1회 50\~100 ㎎(2.5\~5 ㎖); 최대 400 ㎎(20 ㎖)/d</mark>
+    * <mark style="background-color:red;">3\~6세 : 1회 100\~150 ㎎(5\~7.5 ㎖); 최대 600 ㎎(30 ㎖)/d</mark>
+    * <mark style="background-color:red;">7\~10세 : 1회 150\~200 ㎎(7.5\~10 ㎖); 최대 800 ㎎(40 ㎖)/d</mark>
+    * <mark style="background-color:red;">11\~14세 : 1회 200\~250 ㎎(10\~12.5 ㎖); 최대 1,000 ㎎(50 ㎖)/d</mark>
+    * <mark style="background-color:red;">허가 용량표는 1세부터 제시하며, 만 ＜2세는 투여 전 의사와 상담하도록 명시</mark>
+  * 체중으로 계산한 1회량과 1일 총량이 <mark style="background-color:red;">위</mark> 연령별 상한을 넘지 않는지 확인
 * 부루펜의 주요 금기 : 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, aspirin/NSAID 과민반응 또는 그 병력, 심한 신·간·심장기능 장애 등 (☞ [통증](001_-pain.md))
   * 시럽 등 다른 품목은 금기 항목이 다를 수 있으므로 해당 제품의 허가사항을 적용
 * 신기능 주의

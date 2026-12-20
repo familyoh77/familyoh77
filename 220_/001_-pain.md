@@ -359,7 +359,7 @@ flowchart TD
 * **소아** : 10\~15 ㎎/㎏ q4\~6h PRN; 최대 5회/d 및 75 ㎎/㎏/d
   * 체중 기준 계산량이 성인 최대량(1회 1 g, 1일 4 g)을 넘지 않도록 함
   * [세토펜현탁액](https://www.health.kr/drug/A11A0610B0025)(32 ㎎/㎖) : 1회 약 0.31\~0.47 ㎖/㎏; 실용적으로 0.4 ㎖/㎏/회
-  * 만 ＜2세는 투여 전 의사와 상담; 생후 ＜4개월에는 허가 용량표가 제시되어 있지 않으므로, 위 용법을 일괄 적용하지 않고 연령·체중·진단에 따라 개별 판단
+  * <mark style="background-color:red;">연령별 허가 용량과 생후 ＜4개월의 판단은</mark> ☞ [발열](011_-fever.md#pediatric-acetaminophen)
 
 ### <mark style="color:orange;">NSAID</mark>
 
@@ -873,7 +873,7 @@ flowchart TD
 > _&#xB2;⁾ Castellsague 2012의 상부 위장관 합병증(출혈·천공·폐색) pooled RR._\
 > _&#xD3C9;가 지표와 연구 집단이 달라 수치를 같은 척도로 직접 비교하거나 현재 처방 용량의 절대위험으로 해석하지 않음_
 >
-> _³⁾ 소아 : 국제 지침 기준 1회 5\~10 ㎎/㎏ q6\~8h PRN, 최대 40 ㎎/㎏/d (생후 ≥6개월에서 사용). <mark style="color:blue;">\[</mark>_[_<mark style="color:blue;">어린이부루펜시럽</mark>_](https://health.kr/drug/2019101800001)_<mark style="color:blue;">]</mark>(20 ㎎/㎖)은 1회 0.25\~0.5 ㎖/㎏; 허가 용량표는 1세부터 제시(1일 3\~4회), 만 2세 미만은 투여 전 의사 또는 약사와 상의. 1회량과 1일 총량이 연령별 상한을 넘지 않는지 확인(예: 3\~6세 1회 150 ㎎, 1일 600 ㎎)_
+> _³⁾ 소아 : 국제 지침 기준 1회 5\~10 ㎎/㎏ q6\~8h PRN, 최대 40 ㎎/㎏/d (생후 ≥6개월에서 사용). <mark style="color:blue;">\[</mark>_[_<mark style="color:blue;">어린이부루펜시럽</mark>_](https://health.kr/drug/2019101800001)_<mark style="color:blue;">]</mark>(20 ㎎/㎖)은 1회 0.25\~0.5 ㎖/㎏; <mark style="background-color:red;">연령별 허가 용량과 1회·1일 상한은 발열 챕터 참조</mark>_ (☞ [발열](011_-fever.md#pediatric-ibuprofen))
 
 <p align="center"><em><mark style="color:$info;">Ref. Tawfik AG et al. Nonsteroidal Anti-Inflammatory Drugs and Risk of Gastrointestinal Bleeding: A Systematic Review and Meta-Analysis. Clin Pharmacol Ther. 2026;119(1):46-62. / Castellsague J et al. Individual NSAIDs and Upper Gastrointestinal Complications. Drug Saf. 2012;35(12):1127-46.</mark></em></p>
 
