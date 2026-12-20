@@ -504,7 +504,7 @@ flowchart TD
 
 ## <mark style="color:$warning;">Management</mark>
 
-### <mark style="color:orange;">치료 원칙</mark>
+### <mark style="color:orange;">치료 방침</mark>
 
 * 건조 상태 유지 : 외이도에 물이 들어가지 않게 함 (수영·잠수 금지) <mark style="color:$info;">\[CMAJ 2024]</mark>
 * 관찰을 가리는 혈액·blood clot은 숙련된 의료진이 직시하에 저압으로 조심스럽게 제거할 수 있음

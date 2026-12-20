@@ -187,7 +187,7 @@ class G,K care;
 
 ## <mark style="background-color:$warning;">Management</mark>
 
-### <mark style="color:orange;">치료 원칙</mark>
+### <mark style="color:orange;">치료 방침</mark>
 
 {% hint style="info" %}
 **Clinical Pearl** : 양측성·압박성·활동으로 악화되지 않고 구역·구토가 없는 두통 → 긴장형두통을 우선 고려

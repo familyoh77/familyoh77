@@ -213,7 +213,7 @@ class B2,N,Q caution;
 
 ## <mark style="background-color:$warning;">Management</mark>
 
-### <mark style="color:orange;">치료 원칙</mark>
+### <mark style="color:orange;">치료 방침</mark>
 
 * 교육, 능동적 운동, 필요시 관절가동술을 조합한 개별화된 비-약물 치료를 우선 권고
 * 수동치료는 단독 반복치료보다 운동 참여와 기능 회복을 돕는 보조수단으로 사용

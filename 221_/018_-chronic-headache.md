@@ -210,7 +210,7 @@ class L followup;
 
 ## <mark style="background-color:$warning;">Management</mark>
 
-### <mark style="color:orange;">치료 원칙</mark>
+### <mark style="color:orange;">치료 방침</mark>
 
 * 생활 치료 : 수면 개선, 규칙적 유산소 운동, 스트레스 관리, [두통일기](015_-headache.md#headache-diary) 작성
 * 유발 요인 제거, 만성편두통 또는 만성긴장형두통 치료

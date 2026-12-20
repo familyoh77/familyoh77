@@ -208,7 +208,7 @@
 
 ## <mark style="background-color:$warning;">Management</mark> <a href="#management" id="management"></a>
 
-### <mark style="color:orange;">치료 원칙</mark>
+### <mark style="color:orange;">치료 방침</mark>
 
 * '알레르겐 회피 + 비강 세척 + 약물 치료'의 3요소 병행
 * 지속성 또는 중등증\~중증 : 비내 스테로이드(intranasal corticosteroid, INCS)가 우선 선택제 - 모든 코 증상(재채기·콧물·코막힘·가려움)에 가장 우수한 효과

@@ -171,7 +171,7 @@ class H followup
 
 ## <mark style="background-color:$warning;">Management</mark>
 
-### <mark style="color:orange;">치료 원칙</mark>
+### <mark style="color:orange;">치료 방침</mark>
 
 * 진단과 양성 경과를 설명하고 재발 가능성, 유발 인자, 전조 증상 및 대처법을 교육하는 것이 모든 환자의 1차 치료
 * 드물고 경증인 전형적 반사성 실신에는 보통 약물이나 추가 검사가 필요하지 않음

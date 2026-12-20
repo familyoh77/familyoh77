@@ -261,7 +261,7 @@ class K followup;
 
 ## <mark style="background-color:$warning;">Management</mark>
 
-### <mark style="color:orange;">치료 원칙</mark>
+### <mark style="color:orange;">치료 방침</mark>
 
 * 이 챕터는 두통의 초기 분류와 이차성 두통 가능성 평가를 중심으로 하며, 일차성 두통의 상세 약물 선택은 각 질환별 챕터를 참조
   * [편두통](016_-migraine.md)
