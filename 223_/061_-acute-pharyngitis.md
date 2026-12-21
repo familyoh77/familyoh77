@@ -8,15 +8,15 @@
   * 세균 감염(주로 GAS)과의 감별이 치료 결정의 핵심
 * 재발 또는 만성 감염의 경우 해부학적 이상·면역 저하 등에 대한 평가·치료를 위하여 의뢰
 * 전파 경로 : 바이러스·GAS 모두 호흡기 비말과 분비물·오염된 손을 통한 접촉으로 전파
-* GAS 경과 : 대개 2\~5일 잠복 후 발병 → 발병 2\~3일째 발열 최고조 → 합병증 없으면 5\~7일째 자연 호전
+* GAS 경과 : 2\~5일 잠복 후 발병 → 발병 2\~3일째 발열 최고조 → 합병증 없으면 5\~7일째 자연 호전
   * 항생제로 증상 기간 약 16\~24시간 단축
-* 항생제의 합병증 예방 효과 : 류마티스열 예방 가능(발병 9일 이내 투여 시), 편도주위농양 등 화농성 합병증 발생 빈도 감소
+* 항생제의 합병증 예방 효과 : 류마티스열 위험 감소(발병 9일 이내 투여 시), 편도주위농양 등 화농성 합병증 발생 빈도 감소
   * PSGN(사구체신염) 예방 효과는 입증되지 않음
 
 ## <mark style="color:green;">원인</mark>
 
-* 바이러스 (감염의 대부분) : rhinovirus, adenovirus, EBV, CMV, influenza, parainfluenza, SARS-CoV-2 등
-* 세균 : 주로 group A Streptococcus (GAS, GABHS = _S. pyogenes_) - 성인 인두염의 약 5\~15%, 소아 인두염의 약 20\~30% 차지
+* 바이러스(감염의 대부분) : rhinovirus, adenovirus, EBV, CMV, influenza, parainfluenza, SARS-CoV-2 등
+* 세균 : 주로 group A Streptococcus(GAS, GABHS = _S. pyogenes_) - 성인 인두염의 약 5\~15%, 소아 인두염의 약 20\~30% 차지
   * 그 외 group C/G Streptococcus, 청소년·젊은 성인의 _Fusobacterium necrophorum_·_Arcanobacterium haemolyticum_, 성접촉 관련 _Neisseria gonorrhoeae_, 예방접종 미비자·해외 노출자의 _Corynebacterium diphtheriae_ 등
 * 비감염성 : 물리적·화학적 손상, 위산 역류, 건조한 공기
 
@@ -24,9 +24,9 @@
 
 * 늦가을\~초봄의 감기·독감 유행 시기
 * 연령 : 소아·청소년 (GAS 호발; 주로 5\~15세 학령기 소아)
-* 급성 류마티스열의 과거력, 확진 GAS 환자와의 가정 내 밀접 접촉
+* 급성 류마티스열의 과거력, GAS 환자와의 가정 내 밀접 접촉
 * 보육 시설, 학교 등 집단 생활
-* 당뇨, 면역 저하자
+* 당뇨병, 면역 저하자
 * 직·간접 흡연
 * 위산 역류
 * 편도·아데노이드의 세균 군체 형성
@@ -39,18 +39,19 @@
 * 연구개 점상 출혈 : GAS 또는 EBV 감염에서 관찰 가능
 * adenovirus 감염 시 인두결막열 (발열 최대 7일, 결막염 최대 14일 지속)
 
-<table><thead><tr><th width="114">구분</th><th>바이러스 의심 소견</th><th>세균(GAS) 의심 소견</th></tr></thead><tbody><tr><td><strong>동반 증상</strong></td><td>기침, 콧물, 코막힘, 쉰 소리¹⁾</td><td>기침·콧물·쉰 소리 없음</td></tr><tr><td><strong>발열</strong></td><td>다양함; adenovirus·인플루엔자·EBV 등에서는 고열 가능</td><td>갑작스러운 인후통 + 고열</td></tr><tr><td><strong>전신 증상</strong></td><td>일반적 감기 양상</td><td>두통, 구역·구토, 복통</td></tr><tr><td><strong>구강 내 소견</strong></td><td>구강 궤양·수포 가능(viral enanthem, 예: herpangina)</td><td>편도인두 염증·삼출물, 구개 점상 출혈</td></tr><tr><td><strong>림프절</strong></td><td>경미한 전경부 림프절염</td><td>전경부 림프절 비대·압통</td></tr><tr><td><strong>기타</strong></td><td>결막염 (adenovirus)</td><td>성홍열 모양 발진 가능; 5~15세 학령기 소아에서 흔함</td></tr></tbody></table>
+<table><thead><tr><th width="114">구분</th><th>바이러스 의심 소견</th><th>세균(GAS) 의심 소견</th></tr></thead><tbody><tr><td><strong>동반 증상</strong></td><td>기침, 콧물, 코막힘, 쉰 소리*</td><td>기침·콧물·쉰 소리 없음</td></tr><tr><td><strong>발열</strong></td><td>다양함; adenovirus·인플루엔자·EBV 등에서는 고열 가능</td><td>갑작스러운 인후통 + 고열</td></tr><tr><td><strong>전신 증상</strong></td><td>일반적 감기 양상</td><td>두통, 구역·구토, 복통</td></tr><tr><td><strong>구강 내 소견</strong></td><td>구강 궤양·수포 가능(예: <a href="../230_/199_-herpangina.md">herpangina</a>)</td><td>편도인두 염증·삼출물, 구개 점상 출혈</td></tr><tr><td><strong>림프절</strong></td><td>경미한 전경부 림프절염</td><td>전경부 림프절 비대·압통</td></tr><tr><td><strong>기타</strong></td><td>결막염(adenovirus)</td><td>성홍열 모양 발진; 5~15세 학령기 소아에서 흔함</td></tr></tbody></table>
 
-> ¹⁾_기침·콧물·쉰 소리·구강 궤양·결막염 등 명백한 바이러스 소견이 있으면 GAS 검사와 항생제 치료가 일반적으로 불필요_
+> \*_기침, 콧물, 쉰 소리, 구강 궤양, 결막염 등 명백한 바이러스 소견이 있으면 GAS 검사와 항생제 치료가 일반적으로 불필요_
 
 ### <mark style="color:orange;">GAS 관련 합병증 및 연관 질환</mark>
 
 #### <mark style="color:$primary;">성홍열 Scarlet Fever</mark>
 
-* GAS 인두염 증상 + 피부 발진; 딸기혀(strawberry tongue)가 동반될 수 있음
-* 국내 제2급 법정감염병 : 환자·의사환자는 24시간 이내 신고하며, 항생제 치료 시작 후 24시간까지 격리 <mark style="color:$info;">\[질병관리청 성홍열]</mark>
+* GAS 인두염 증상 + 피부 발진
+  * 딸기혀(strawberry tongue)가 동반될 수 있음
+* 국내 제2급 법정감염병 : 환자 및 의사환자는 24시간 이내 신고하며, 항생제 치료 시작 후 24시간까지 격리 <mark style="color:$info;">\[질병관리청 성홍열]</mark>
 
-**피부 증상**
+[**피부 증상**](https://www.lumen.luc.edu/lumen/meded/peds/lectures/rashininfectiousdiseases.pdf?utm_source=chatgpt.com#page=8)
 
 * 선홍색 작은 구진; 피부는 건조·거친 사포 질감 또는 goose pimple appearance
 * 홍반은 누르면 일시적으로 소실; 굴곡부에 Pastia's line 형성 가능
@@ -61,9 +62,8 @@
 #### <mark style="color:$primary;">연쇄구균 감염 후 사구체신염 PSGN</mark>
 
 * GAS 인두염 발병 1\~3주 후 고혈압, 부종, 혈뇨 발생
-* 항생제의 PSGN 예방 효과는 입증되지 않음 <mark style="color:$info;">\[CDC PSGN]</mark>
 * GAS 피부 감염(농가진 등) 후에도 발생할 수 있음; 잠복기는 약 3주이며 6주까지 지연될 수 있음 <mark style="color:$info;">\[CDC PSGN; Queensland Health]</mark>
-  * 급성 류마티스열 역시 피부 감염 후 발생 가능하므로 두 합병증을 선행 감염 부위만으로 구분하지 않음
+* 항생제의 PSGN 예방 효과는 입증되지 않음 <mark style="color:$info;">\[CDC PSGN]</mark>
 
 #### <mark style="color:$primary;">류마티스열 Rheumatic Fever</mark>
 
@@ -90,19 +90,19 @@
 **후두개염 의심 시 주의** : 환자를 눕히거나 불필요하게 자극하지 않고 즉각 이송. 특히 소아에서 설압자를 이용한 무리한 인두 시진은 급성 기도 폐쇄를 촉발할 수 있음. 영상 검사는 안정된 환자에서만 보조적으로 고려하며 기도 확보를 지연해서는 안 됨
 {% endhint %}
 
-<mark style="color:$warning;">**당일\~수일 내 평가**</mark>
+<mark style="color:$warning;">**당일 평가**</mark>
 
-* **(당일)** 심한 편측 인후 통증 + 목젖 편위, "hot potato" voice 또는 trismus(기도 폐쇄 소견 없음) `편도주위농양`
-* **(당일)** 경부 부종·압통 + 발열(기도 폐쇄·패혈증 소견 없음) `심경부 감염`
-* **(당일)** 연하 장애로 충분한 수분 섭취가 불가능함(침은 삼킬 수 있으며 기도 폐쇄·중증 탈수 소견 없음) `탈수`
-* **(당일)** GAS 인두염 1\~5주 후 새로운 심잡음 또는 경미한 흉통·호흡곤란(즉각 조치 소견 없음) `급성 류마티스열 심장염`
-* **(당일)** <mark style="background-color:red;">GAS 인두염 1\~3주 후(피부 감염 후에는 대개 3주, 최대 6주)</mark> 새로 생긴 혈뇨(콜라색 소변)·부종·고혈압 중 하나 이상(즉각 조치 소견 없음) `PSGN`
-* **(당일)** GAS 인두염 1\~5주 후 새로 발생한 이동성 관절통·관절 부종 `급성 류마티스열`
+* 심한 편측 인후 통증 + 목젖 편위, "hot potato" voice 또는 trismus(기도 폐쇄 소견 없음) `편도주위농양`
+* 경부 부종·압통 + 발열(기도 폐쇄·패혈증 소견 없음) `심경부 감염`
+* 연하 장애로 충분한 수분 섭취가 불가능함(침은 삼킬 수 있으며 기도 폐쇄·중증 탈수 소견 없음) `탈수`
+* GAS 인두염 1\~5주 후 새로운 심잡음 또는 경미한 흉통·호흡곤란(즉각 조치 소견 없음) `급성 류마티스열 심장염`
+* <mark style="background-color:red;">GAS 인두염 1\~3주 후(피부 감염 후에는 대개 3주, 최대 6주)</mark> 새로 생긴 혈뇨(콜라색 소변)·부종·고혈압 중 하나 이상(즉각 조치 소견 없음) `PSGN`
+* GAS 인두염 1\~5주 후 새로 발생한 이동성 관절통·관절 부종 `급성 류마티스열`
 * 항생제 치료 중 뚜렷한 악화 또는 48\~72시간 후에도 무반응 `화농성 합병증` `비-GAS 원인`
-* 성 위험 노출 후 발열·발진·전신 림프절병증·점막 궤양 `급성 HIV 감염`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
+* 성 위험 노출 후 발열·발진·전신 림프절병증·점막 궤양 `급성 HIV 감염`
 * 일상생활에 지장을 주는 GAS 인두편도염의 반복 `재발성 편도염`
 * 심한 편도 비대·삼출, 후경부 림프절 비대, 심한 피로(기도 폐쇄·섭취 불능 소견 없음) `EBV 단핵구증`
 * 항생제 치료 완료 후에도 지속되는 인후통(보균자에 동반된 바이러스 감염 등) `비-GAS 원인` `GAS 보균자`
@@ -116,15 +116,15 @@
   * 보균 상태에서도 양성이 나올 수 있어 과잉 치료로 이어질 수 있음
 * Rapid GAS 항원 검사(RADT, 인후 면봉) : 특이도 높음(≥95%), 민감도는 검사법에 따라 차이
   * 양성이면 GAS 감염으로 판단
-  * 3세 이상 소아·청소년에서는 음성 RADT를 인후 배양으로 확인하고, 성인에서는 음성 후 배양 검사를 통상 시행하지 않음
-    * 확인 배양을 시행했으면 결과를 반드시 추적하고, 양성이면 환자·보호자에게 연락하여 항생제 치료 시작
+  * 음성 시 3세 이상 소아·청소년에서는 인후 배양으로 확인하고, 성인에서는 배양을 통상 시행하지 않음
+    * 확인 배양 검사를 시행했으면 반드시 결과를 추적하고, 양성이면 환자·보호자에게 연락하여 항생제 치료를 시작
 * 신속 분자 검사(NAAT) : RADT보다 민감도가 높음
   * 적절한 검사 대상에서 양성이면 GAS 감염으로 판단
-  * 음성 후 확인 배양 필요 여부는 검사 제품의 검증 성능·사용설명서와 기관 기준에 따름
+  * 음성 시 확인 배양 필요 여부는 검사 제품의 검증 성능·사용설명서와 기관 기준에 따름
   * 보균자 검출도 늘어나므로 검사 대상 선별 원칙은 동일
 * 3세 미만 : GAS 인두염과 류마티스열이 드물어 routine 검사하지 않음
   * 다만 유증상이며 확진 GAS 환자와 밀접 접촉했거나 집단 유행 상황이면 선택적으로 고려
-* 항연쇄구균 항체 (ASO, anti-DNase B) : 과거 감염 반영
+* 항연쇄구균 항체(ASO, anti-DNase B) : 과거 감염 반영
   * 급성기 진단에 부적합
 * 배양 검사 : 표준 검사이나 결과까지 24\~48시간 소요
   * 보균 상태에서도 양성으로 나옴에 유의
@@ -133,11 +133,12 @@
 **GAS 보균자(carrier)** : 편도에 GAS가 존재하지만 실제 감염이 아닌 상태. 통상 항생제 치료가 필요하지 않으며 전파·합병증 위험도 낮음. 반복 GAS 양성 환자에서는 보균자에 동반된 바이러스 감염을 감별해야 함. 다만 본인·가족의 류마티스열 과거력, 지역사회 ARF·PSGN·침습성 GAS 유행, 폐쇄 집단 내 GAS 인두염 유행 등 특수 상황에서는 보균 제거 치료를 고려 <mark style="color:$info;">\[IDSA 2012]</mark>
 {% endhint %}
 
-### <mark style="color:orange;">감별</mark>
+### <mark style="color:orange;">임상 점수 체계</mark>
 
-{% hint style="info" %}
-**점수 체계 사용 전 전제** : FeverPAIN과 Centor Score는 연쇄구균성 인두염(FeverPAIN은 C·G군 포함)의 가능성을 평가하는 도구로서, 바이러스성 인두염을 진단하거나 GAS 감염을 확진하는 검사가 아님. 기침·콧물 등 바이러스 의심 증상이 뚜렷한 환자에게는 통상 점수 산정 없이 대증 치료로 진행
-{% endhint %}
+* FeverPAIN과 Centor Score는 연쇄구균성 인두염의 가능성을 평가하는 도구
+  * FeverPAIN은 C·G군 연쇄구균 감염도 평가 대상에 포함
+  * 바이러스성 인두염을 진단하거나 GAS 감염을 확진하는 검사가 아님
+* 기침·콧물 등 바이러스 의심 증상이 뚜렷하면 통상 점수 산정 없이 대증 치료로 진행
 
 #### <mark style="color:$primary;">FeverPAIN scoring</mark>
 
@@ -153,11 +154,11 @@
 
 #### <mark style="color:$primary;">Centor Score (Modified McIsaac)</mark>
 
-<table data-search="false"><thead><tr><th width="198">기준 항목</th><th>점수</th></tr></thead><tbody><tr><td><strong>발열 (＞38℃)</strong></td><td>+1점</td></tr><tr><td><strong>기침 없음</strong></td><td>+1점</td></tr><tr><td><strong>전경부 림프절 비대·압통</strong></td><td>+1점</td></tr><tr><td><strong>편도 부종 또는 삼출물</strong></td><td>+1점</td></tr><tr><td><strong>연령 : 3~14세</strong></td><td>+1점</td></tr><tr><td>　　<strong>15~44세</strong></td><td>0점</td></tr><tr><td>　　<strong>≥45세</strong></td><td>-1점 (연령 증가에 따른 GAS 가능성 감소를 반영)</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="103">기준 항목</th><th width="130"></th><th>점수</th></tr></thead><tbody><tr><td colspan="2"><strong>발열 (＞38℃)</strong></td><td>+1점</td></tr><tr><td colspan="2"><strong>기침 없음</strong></td><td>+1점</td></tr><tr><td colspan="2"><strong>전경부 림프절 비대·압통</strong></td><td>+1점</td></tr><tr><td colspan="2"><strong>편도 부종 또는 삼출물</strong></td><td>+1점</td></tr><tr><td rowspan="3"><strong>연령</strong></td><td><strong>3~14세</strong></td><td>+1점</td></tr><tr><td><strong>15~44세</strong></td><td>0점</td></tr><tr><td><strong>≥45세</strong></td><td>-1점 (연령 증가에 따른 GAS 가능성 감소를 반영)</td></tr></tbody></table>
 
-* 성인(19세 이상) : 질병관리청 「2026 급성 상기도 감염 항생제 적정사용을 위한 실무지침」의 검사 전략을 준용
-  * ＜3점 → 해당 성인 전략에서는 일반적으로 검사·항생제를 시행하지 않고 대증 치료. 단, 2점은 국제 점수 분류상 중간위험이므로 노출력·지역 역학·임상 경과를 함께 판단
-  * ≥3점 → RADT 시행; 양성이면 항생제 치료
+* 성인(19세 이상) <mark style="color:$info;">\[질병관리청 2026]</mark>
+  * ＜3점 → 일반적으로 검사나 항생제 투여를 하지 않고 대증 치료. 단, 2점은 국제 점수 분류상 중간위험이므로 노출력·지역 역학·임상 경과를 함께 판단
+  * ≥3점 → RADT 시행 - 양성이면 항생제 치료
   * ≥3점이지만 RADT를 시행할 수 없는 경우 → NAAT 등 대체 검사를 이용하거나, 검사 자체가 불가능하면 경험적 항생제 치료 고려
 * 소아·청소년(3세 이상\~19세 미만) : 명백한 바이러스 소견이 없으면 임상상·노출력·지역 역학 및 점수를 보조적으로 고려하여 GAS 검사 결정
   * 성인의 ＜3점 무검사 전략이나 검사 불가 시 경험적 치료 전략을 그대로 적용하지 않음
@@ -167,9 +168,11 @@
 * 급성 류마티스열 과거력, 확진 GAS 환자와의 가정 내 접촉, 성홍열·국소 합병증 의심 등 고위험 상황에서는 점수가 낮아도 검사를 적극 고려
 * 3세 미만에는 점수 체계를 적용하지 않음
 
+### <mark style="color:orange;">감별</mark>
+
 #### <mark style="color:$primary;">증상·병력에 따른 감별</mark>
 
-<table data-search="false"><thead><tr><th width="141">원인·상태</th><th>특징적 소견</th><th>감별점 및 처치</th></tr></thead><tbody><tr><td><strong>바이러스성</strong><br><strong>인두염</strong></td><td>기침·콧물·쉰 소리 동반; 발열의 정도는 다양</td><td>가장 흔함; 항생제 불필요; 대증 치료</td></tr><tr><td><strong>GAS 인두염</strong></td><td>삼출성 편도, 전경부 림프절 비대·압통, 고열; 기침 없음</td><td>연령별 전략으로 검사 대상 선별; RADT·NAAT 또는 배양 양성이면 amoxicillin 10일(또는 알레르기에 따른 대체제)</td></tr><tr><td><strong>EBV 단핵구증</strong><br><strong>(전염단핵구증)</strong></td><td>심한 편도 비대·삼출, 후경부 림프절, 비장비대, 극심한 피로; 주로 청소년·청년</td><td>검사가 필요하면 EBV 특이 항체(VCA IgM/IgG, EBNA)로 판정; heterophile Ab 검사는 선택적 신속 선별용이나 위양성·위음성이 있음(특히 소아에서 음성이어도 배제 불가). <mark style="background-color:red;">amoxicillin·ampicillin은 전염단핵구증 환자에서 금기이므로 의심 시 피함.</mark> 투여 후 발진이 곧 영구적 페니실린 알레르기를 뜻하지는 않으나 진성 지연성 과민반응도 가능하므로 추후 알레르기 평가 고려. 비장 파열 위험이 있으므로 회복 시까지 접촉 스포츠·격렬한 운동을 피하고 재개 시점은 개별 평가 <mark style="color:$info;background-color:red;">[CDC]</mark></td></tr><tr><td><strong>급성 HIV 감염</strong></td><td>성 위험 노출 후 발열, 인후통, 발진, 전신 림프절병증, 점막 궤양 등 단핵구증 유사 증상</td><td>HIV Ag/Ab 검사; 급성 감염이 의심되나 음성 또는 불확정이면 HIV RNA 검사 시행</td></tr><tr><td><strong>편도주위농양</strong></td><td>편측 편도 돌출, 목젖 편위, trismus, "hot potato" voice</td><td>당일 이비인후과 의뢰 및 흡인·배농 여부 평가; 기도 폐쇄 소견이 있으면 즉각 이송 (☞ <a href="065_-peritonsillar-abscess.md">편도주위농양</a>)</td></tr><tr><td><strong>급성 후두개염</strong></td><td>연하 장애·침 흘림, 경부 과신전 체위, stridor; 성인에서도 발생</td><td>즉각 이송 및 기도 평가; 안정된 경우에만 영상 검사를 보조적으로 고려</td></tr><tr><td><strong>COVID-19·</strong><br><strong>인플루엔자</strong></td><td>인후통, 발열, 기침, 근육통 등; 증상만으로 감별 어려움</td><td>유행 상황, 고위험군 여부 및 항바이러스제 치료 가능 기간을 고려하여 검사</td></tr><tr><td><strong>디프테리아</strong></td><td>회백색 위막(편도·인두), bull neck, 저음 쉰 소리</td><td>예방접종 미비·해외 노출 시 고려; 위막을 억지로 떼지 않고 비말격리, 즉시 이송·신고(제1급 감염병). 가능하면 투약 전 검체 채취하되 결과를 기다리지 않고 항독소·항생제 치료</td></tr><tr><td><strong>임균성 인두염</strong></td><td>구강성교 병력; 무증상이기도 함</td><td>인두 NAAT/배양 및 동반 STI 검사; 국내 STI 지침에 따라 ceftriaxone 치료 후 완치판정 검사</td></tr><tr><td><em><strong>F. necrophorum</strong></em></td><td>주로 청소년·젊은 성인; 심한 인두염 후 일시 호전 뒤 고열·오한, 편측 경부 통증</td><td>Lemierre 증후군 의심 시 즉각 이송, 혈액배양 및 경부 영상 평가</td></tr><tr><td><em><strong>A. haemolyticum</strong></em></td><td>10~20대 청소년·청년; GAS 유사 인후통 + 성홍열 모양 발진; GAS RADT 음성</td><td>배양 등으로 확인; 감수성 및 임상 상황에 따라 항생제 선택</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="164">원인·상태</th><th>특징적 소견</th><th>감별점 및 처치</th></tr></thead><tbody><tr><td><strong>바이러스성</strong><br><strong>인두염</strong></td><td>기침·콧물·쉰 소리 동반; 발열의 정도는 다양</td><td>가장 흔함; 항생제 불필요; 대증 치료</td></tr><tr><td><strong>GAS 인두염</strong></td><td>삼출성 편도, 전경부 림프절 비대·압통, 고열; 기침 없음</td><td>연령별 전략으로 검사 대상 선별; RADT·NAAT 또는 배양 양성이면 amoxicillin 10일(또는 알레르기에 따른 대체제)</td></tr><tr><td><strong>EBV 단핵구증</strong><br><strong>(전염단핵구증)</strong></td><td>심한 편도 비대·삼출, 후경부 림프절, 비장비대, 극심한 피로; 주로 청소년·청년</td><td>•EBV 특이 항체(VCA IgM/IgG, EBNA)로 판정; heterophile Ab는 신속 선별용(위음성 가능, 특히 소아)<br>•amoxicillin·ampicillin 금기; 투여 후 발진이 영구적 페니실린 알레르기를 뜻하지는 않음<br>•비장 파열 위험 - 회복 시까지 접촉 스포츠·격렬한 운동 금지 <mark style="color:$info;">[CDC]</mark></td></tr><tr><td><strong>급성 HIV 감염</strong></td><td>성 위험 노출 후 발열, 인후통, 발진, 전신 림프절병증, 점막 궤양 등 단핵구증 유사 증상</td><td>HIV Ag/Ab 검사; 급성 감염이 의심되나 음성 또는 불확정이면 HIV RNA 검사 시행</td></tr><tr><td><strong>편도주위농양</strong></td><td>편측 편도 돌출, 목젖 편위, trismus, "hot potato" voice</td><td>당일 이비인후과 의뢰 및 흡인·배농 여부 평가; 기도 폐쇄 소견이 있으면 즉각 이송 (☞ <a href="065_-peritonsillar-abscess.md">편도주위농양</a>)</td></tr><tr><td><strong>급성 후두개염</strong></td><td>연하 장애·침 흘림, 경부 과신전 체위, stridor; 성인에서도 발생</td><td>즉각 이송 및 기도 평가; 안정된 경우에만 영상 검사를 보조적으로 고려</td></tr><tr><td><strong>COVID-19·</strong><br><strong>인플루엔자</strong></td><td>인후통, 발열, 기침, 근육통 등; 증상만으로 감별 어려움</td><td>유행 상황, 고위험군 여부 및 항바이러스제 치료 가능 기간을 고려하여 검사</td></tr><tr><td><strong>디프테리아</strong></td><td>회백색 위막(편도·인두), bull neck, 저음 쉰 소리</td><td>예방접종 미비·해외 노출 시 고려; 위막을 억지로 떼지 않고 비말격리, 즉시 이송·신고(제1급 감염병). 가능하면 투약 전 검체 채취하되 결과를 기다리지 않고 항독소·항생제 치료</td></tr><tr><td><strong>임균성 인두염</strong></td><td>구강성교 병력; 무증상이기도 함</td><td>인두 NAAT/배양 및 동반 STI 검사; 국내 STI 지침에 따라 ceftriaxone 치료 후 완치판정 검사</td></tr><tr><td><em><strong>F. necrophorum</strong></em></td><td>주로 청소년·젊은 성인; 심한 인두염 후 일시 호전 뒤 고열·오한, 편측 경부 통증</td><td>Lemierre 증후군 의심 시 즉각 이송, 혈액배양 및 경부 영상 평가</td></tr><tr><td><em><strong>A. haemolyticum</strong></em></td><td>10~20대 청소년·청년; GAS 유사 인후통 + 성홍열 모양 발진; GAS RADT 음성</td><td>배양 등으로 확인; 감수성 및 임상 상황에 따라 항생제 선택</td></tr></tbody></table>
 
 ***
 
