@@ -410,7 +410,7 @@ flowchart TD
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
-### <mark style="color:orange;">해열제</mark>
+### <mark style="color:orange;">해열제</mark><a href="#antipyretics" id="antipyretics"></a>
 
 * 선택제 : acetaminophen, NSAID(예: ibuprofen)
 * 뎅기열이 의심되거나 배제되지 않은 여행 후 발열에서는 출혈 위험 때문에 aspirin과 ibuprofen 등 NSAID를 피하고 acetaminophen을 우선 사용
