@@ -185,7 +185,7 @@ flowchart TD
     Z --> Y["코·전신 증상<br/>10일 이내 호전?"]
     Y -->|"예"| END["코·전신 증상 호전"]
     Y -->|"아니오 또는 재악화"| RE["재평가<br/>세균성 비부비동염<br/>·폐렴 등 감별"]
-    END -.->|"성인: 기침만 3주 이상 지속"| PIC["지속 기침 원인 평가<br/>3주 이상~8주 이하: PIC 등 감별<br/>＞8주: 만성 기침 평가"]
+    END -.->|"성인: 기침만 3주 이상 지속"| PIC["지속 기침 원인 평가<br/>•3주 이상~8주 이하: <br/>PIC 등 감별<br/>＞•8주: 만성 기침 평가"]
     END -.->|"소아: 기침 4주 초과 지속"| PC["만성 기침 원인 평가"]
 
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
@@ -294,7 +294,7 @@ flowchart TD
 * 항히스타민제 : 코 분비물과 상기도 자극이 기침에 관여할 수 있으나, 항히스타민제는 기침 증상 개선에 도움이 되지 않는다는 제한적 근거가 있음 <mark style="color:$info;">\[NICE NG120]</mark>
   * 콧물·재채기가 특히 불편한 성인에서 1세대를 단기간 선택적으로 고려
 * 기관지확장제 : 단순 감기 기침에 routine으로 사용하지 않으며, 천명·기관지경련 또는 객관적 기류 제한이 확인된 경우 해당 질환에 따라 사용
-* [진해거담제 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901&sno=1&mtgMtrRegSno=0022) : 경구 진해거담제는 허가 범위 내에서 상기도 질환에 시럽제 포함 2종까지 인정(예외 기준은 고시 확인); 급여 인정이 병용을 권한다는 뜻은 아님
+* [진해거담제 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901\&sno=1\&mtgMtrRegSno=0022) : 경구 진해거담제는 허가 범위 내에서 상기도 질환에 시럽제 포함 2종까지 인정(예외 기준은 고시 확인); 급여 인정이 병용을 권한다는 뜻은 아님
 
 #### <mark style="color:$primary;">중추성</mark>
 
@@ -378,7 +378,7 @@ flowchart TD
 **Ipratropium**
 
 * 흡입 ipratropium <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아트로벤트흡입액유디비</mark>](https://www.health.kr/drug/A11ABBBBB1384)<mark style="color:blue;">]</mark>은 단순 감기 또는 일반적인 감염 후 기침의 1차 치료가 아님
-* 기관지경련 등 실제 적응 질환이 확인된 경우 허가사항과 보험기준에 따라 사용 (☞ [하기도 증기흡입치료 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20170825&sno=2&mtgMtrRegSno=0031))
+* 기관지경련 등 실제 적응 질환이 확인된 경우 허가사항과 보험기준에 따라 사용 (☞ [하기도 증기흡입치료 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20170825\&sno=2\&mtgMtrRegSno=0031))
 
 #### <mark style="color:$primary;">기타</mark>
 
@@ -500,7 +500,9 @@ flowchart TD
 * acetaminophen 일반정 : 500\~1,000 ㎎ q6h prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>; 성인 최대 4 g/d
   * 금기 : 심한 간장애·신장애, 소화성궤양, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 투여, 음주한 사람 등 (제품별 허가사항 확인)
   * 금기에 해당하지 않는 고령·저체중·간질환 환자는 감량하고, 복합제의 중복 성분을 확인 (☞ [통증](../220_/001_-pain.md))
-* 소아(체중별 용량) : acetaminophen 10\~15 ㎎/㎏/회 q4\~6h prn(최대 5회/d·75 ㎎/㎏/d), ibuprofen 5\~10 ㎎/㎏/회 q6\~8h prn(최대 40 ㎎/㎏/d, 생후 ≥6개월); 제품별 허가 연령과 1회·1일 최대 용량은 ☞ [발열 - acetaminophen](../220_/011_-fever.md#pediatric-acetaminophen) · [ibuprofen](../220_/011_-fever.md#pediatric-ibuprofen)
+* 소아(체중별 용량) ; 제품별 허가 연령과 1회·1일 최대 용량은 ☞ [발열](../220_/011_-fever.md#undefined-19)
+  * acetaminophen : 10\~15 ㎎/㎏/회 q4\~6h prn(최대 5회/d·75 ㎎/㎏/d)
+  * ibuprofen : 5\~10 ㎎/㎏/회 q6\~8h prn(최대 40 ㎎/㎏/d, 생후 ≥6개월)
 
 {% hint style="danger" %}
 **소아에서 aspirin 사용 금지** : 인플루엔자 또는 수두가 의심되는 소아·청소년에서 aspirin 투여 시 라이 증후군(Reye syndrome; 간부전·뇌병증) 위험이 있어 금기. acetaminophen을 사용할 수 있으며, ibuprofen은 생후 6개월 이상에서 탈수·신질환 등 금기를 확인하여 사용
@@ -694,7 +696,7 @@ flowchart TD
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
-* 건강보험심사평가원. [진해거담제 일반원칙](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901&sno=1&mtgMtrRegSno=0022)
+* 건강보험심사평가원. [진해거담제 일반원칙](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901\&sno=1\&mtgMtrRegSno=0022)
   * 경구 진해거담제 급여 인정 범위
 * 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
