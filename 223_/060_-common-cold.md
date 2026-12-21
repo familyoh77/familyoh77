@@ -495,16 +495,22 @@ flowchart TD
 ### <mark style="color:orange;">진통·해열제</mark>
 
 * acetaminophen 또는 NSAID는 발열·두통·근육통·인후통을 완화하며, 코 증상·기침 또는 전체 이환 기간과는 무관
-* ibuprofen : 200\~400 ㎎ q6\~8h prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0097)<mark style="color:blue;">]</mark>; 성인 일반의약품 자가 복용은 제품별 1일 최대 용량 확인
+* ibuprofen : 200\~400 ㎎ q6\~8h prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0097)<mark style="color:blue;">]</mark>; 일반의약품 자가 복용은 제품별 1일 최대 용량 확인
   * 금기 : 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, aspirin/NSAID 과민반응, 심한 신·간·심장기능 장애 등 (☞ [통증](../220_/001_-pain.md))
-* acetaminophen 일반정 : 500\~1,000 ㎎ q6h prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>; 성인 최대 4 g/d
+* acetaminophen 일반정 : 500\~1,000 ㎎ q6h prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>; 최대 4 g/d
   * 금기 : 심한 간장애·신장애, 소화성궤양, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 투여, 음주한 사람 등 (제품별 허가사항 확인)
   * 금기에 해당하지 않는 고령·저체중·간질환 환자는 감량하고, 복합제의 중복 성분을 확인 (☞ [통증](../220_/001_-pain.md))
-* 소아(체중별 용량) : 제품별 허가 연령과 1회·1일 최대 용량은 ☞ [발열](../220_/011_-fever.md#antipyretics)
-  * acetaminophen : 10\~15 ㎎/㎏/회 q4\~6h prn(최대 5회/d·75 ㎎/㎏/d)
-    * [세토펜현탁액](https://www.health.kr/drug/A11A0610B0025)(32 ㎎/㎖) : 1회 약 0.31\~0.47 ㎖/㎏; 실용적으로 0.4 ㎖/㎏/회
-  * ibuprofen : 5\~10 ㎎/㎏/회 q6\~8h prn(최대 40 ㎎/㎏/d, 생후 ≥6개월)
-    * [어린이부루펜시럽](https://health.kr/drug/2019101800001)(20 ㎎/㎖) : 체중 기준 용량을 환산하면 1회 0.25\~0.5 ㎖/㎏
+
+##### <mark style="color:cyan;">소아</mark>
+
+* acetaminophen : 10\~15 ㎎/㎏ q4\~6h prn; 최대 5회/d 및 75 ㎎/㎏/d
+  * 체중 계산량이 1회 최대 1 g·1일 최대 4 g을 초과하지 않도록 함
+  * [세토펜현탁액](https://www.health.kr/drug/A11A0610B0025)(32 ㎎/㎖) : 1회 약 0.31\~0.47 ㎖/㎏; 실용적으로 0.4 ㎖/㎏/회
+    * 연령별 허가 용량 : ☞ [발열](../220_/011_-fever.md#antipyretics)
+* ibuprofen : 5\~10 ㎎/㎏ q6\~8h prn; 최대 40 ㎎/㎏/d. 일반적으로 생후 ≥6개월에서 사용
+  * 체중 계산량이 1회 400 ㎎을 초과하지 않도록 함
+  * [어린이부루펜시럽](https://health.kr/drug/2019101800001)(20 ㎎/㎖) : 1회 0.25\~0.5 ㎖/㎏
+    * 연령별 허가 용량 : ☞ [발열](../220_/011_-fever.md#antipyretics)
 
 {% hint style="danger" %}
 **소아에서 aspirin 사용 금지** : 인플루엔자 또는 수두가 의심되는 소아·청소년에서 aspirin 투여 시 라이 증후군(Reye syndrome; 간부전·뇌병증) 위험이 있어 금기. acetaminophen을 사용할 수 있으며, ibuprofen은 생후 6개월 이상에서 탈수·신질환 등 금기를 확인하여 사용
