@@ -500,7 +500,7 @@ flowchart TD
 * acetaminophen 일반정 : 500\~1,000 ㎎ q6h prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>; 성인 최대 4 g/d
   * 금기 : 심한 간장애·신장애, 소화성궤양, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 투여, 음주한 사람 등 (제품별 허가사항 확인)
   * 금기에 해당하지 않는 고령·저체중·간질환 환자는 감량하고, 복합제의 중복 성분을 확인 (☞ [통증](../220_/001_-pain.md))
-* 소아(체중별 용량) ; 제품별 허가 연령과 1회·1일 최대 용량은 ☞ [발열](../220_/011_-fever.md#undefined-19)
+* 소아(체중별 용량) : 제품별 허가 연령과 1회·1일 최대 용량은 ☞ [발열](../220_/011_-fever.md#antipyretics)
   * acetaminophen : 10\~15 ㎎/㎏/회 q4\~6h prn(최대 5회/d·75 ㎎/㎏/d)
   * ibuprofen : 5\~10 ㎎/㎏/회 q6\~8h prn(최대 40 ㎎/㎏/d, 생후 ≥6개월)
 
