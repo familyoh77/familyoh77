@@ -171,12 +171,12 @@
 flowchart TD
     A["감기 유사 증상"] --> X["Red Flags 또는<br/>고위험군?"]
     X -->|"예"| E["응급도 판단 및 원인 평가<br/>폐렴·인플루엔자·<br/>COVID-19·합병증 감별"]
-    X --->|"아니오"| B["가장 불편한 증상<br/>1~2개 선택<br/>✽＜2세: 코 울혈 제거제·<br/>항히스타민제 함유<br/>기침·감기약 사용 안 함"]
+    X --->|"아니오"| B["가장 불편한 증상<br/>1~2개 선택"]
     B -->|"콧물·재채기"| R["•생리식염수<br/>•성인: 1세대<br/>항히스타민제<br/>선택적 단기 사용"]
-    B -->|"코막힘"| C["•생리식염수<br/>•성인: 비내 코 울혈 제거제<br/>원칙 3일 이내, 최대 5일<br/>경구제는<br/>금기·상호작용 확인"]
-    B -->|"기침"| K["•따뜻한 음료·꿀(≥1세)<br/>•성인: 진해제 1종<br/>선택 가능<br/>•천명 시 천식<br/>·기도폐쇄 평가"]
+    B -->|"코막힘"| C["•생리식염수<br/>•성인: <br/>비내 코 울혈 제거제<br/>(3일 이내 사용)<br/>경구제는<br/>금기 등 확인"]
+    B -->|"기침"| K["•따뜻한 음료 등<br/>•성인: 진해제 1종<br/>선택 가능<br/>•천명 시 천식<br/>·기도폐쇄 평가"]
     B -->|"발열·통증"| F["•acetaminophen<br/>또는 NSAID<br/>•복합제 중복<br/>성분 확인"]
-    B -->|"인후통"| S["•수분 섭취·가글<br/>•해열진통제<br/>•인후 사탕(≥6세)"]
+    B -->|"인후통"| S["•수분 섭취·<br/>가글<br/>•해열진통제<br/>•인후 트로키<br/>(≥6세)"]
     R --> Z["환자 교육 + 경과 관찰"]
     C --> Z
     K --> Z
@@ -186,7 +186,7 @@ flowchart TD
     Y -->|"예"| END["코·전신 증상 호전"]
     Y -->|"아니오 또는 재악화"| RE["재평가<br/>세균성 비부비동염<br/>·폐렴 등 감별"]
     END -.->|"성인: 기침만 3주 이상 지속"| PIC["지속 기침 원인 평가<br/>•3주 이상~8주 이하: <br/>PIC 등 감별<br/>＞•8주: 만성 기침 평가"]
-    END -.->|"소아: 기침 4주 초과 지속"| PC["만성 기침 원인 평가"]
+    END -.->|"소아: 기침 4주 초과 지속"| PC["만성 기침 <br/>원인 평가"]
 
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
@@ -198,8 +198,10 @@ flowchart TD
     class X,B,Y decision
     class E emergency
     class RE caution
-    class R,C,K,F,S,Z,END care
+    class R,C,K,F,S,Z care
     class PIC,PC plain
+classDef followup fill:#d0e8ff,stroke:#1a6abf
+class Z,END followup
 ```
 
 <p align="center"><strong>감기 접근 및 치료 알고리듬</strong></p>
