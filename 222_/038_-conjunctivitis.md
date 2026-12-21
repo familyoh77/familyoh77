@@ -309,6 +309,17 @@
   * 생후 6주 미만에서 erythromycin 또는 azithromycin 투여 시 비후성 유문협착증(IHPS) 위험을 설명하고 분출성 구토, 수유불량, 체중 증가 부진을 추적
 * 산모와 성 파트너도 평가·치료하며, 클라미디아 감염에서는 동반 폐렴 가능성을 추적
 
+{% hint style="info" %}
+**신생아·영아 결막염에서 눈물길 마사지**
+
+* 코눈물관 폐쇄의 임상적 근거가 없는 단순 결막염에서는 눈물길 마사지를 권고하지 않음 <mark style="color:$info;">\[CDC 2024]</mark>
+  * 크리글러 마사지(Crigler method)는 누낭 내 정수압을 높여 코눈물관 원위부의 막성 폐쇄를 해소하고 정체된 분비물의 배출을 돕기 위한 방법
+  * 마사지 효과를 평가한 연구는 선천 코눈물관 폐쇄 환아를 대상으로 하였으며, 일부 연구에서는 결막염 환아를 제외함. 따라서 연구 결과를 단순 결막염에 적용할 수 없으며, 결막염 자체에 대한 치료 효과는 입증되지 않음 <mark style="color:$info;">\[Middle East Afr J Ophthalmol 2022]</mark> <mark style="color:$info;">\[Br J Ophthalmol 2024]</mark>
+  * 과도한 압박이나 반복적인 마찰은 눈주위 피부의 자극·손상을 유발할 수 있음
+* 급성 누낭염이 의심되는 경우 감염 확산의 우려가 있으므로 마사지를 피함 <mark style="color:$info;">\[StatPearls]</mark>
+* 분비물 제거 등 위생 관리와 원인별 치료를 우선하며, 신생아 결막염에서는 원인 평가와 전신 치료 필요 여부를 판단
+{% endhint %}
+
 ## <mark style="color:green;">진단</mark>
 
 * 경증·전형적인 결막염에서 병원체 확인 검사는 보통 필요 없음; 시력·각막 등 기본 안과 평가는 시행
@@ -729,7 +740,7 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 > * 눈이 충혈되면서 **시력이 흐려지거나 떨어지는** 경우 - 즉시 내원
 > * **심한 눈의 통증** 또는 두통이 동반되는 경우 - 즉시 내원
 > * 강한 빛을 보기 힘들 정도로 **눈부심이 심해지는** 경우 - 즉시 내원
-> * 생후 28일 이내 아기의 흰자위가 붉어지면 당일 진료를 받으십시오. 고름이 많아 닦아도 계속 다시 고이거나, 눈꺼풀이 심하게 붓고 붉어지거나, 눈동자 앞이 흐리거나, 발열·수유불량이 동반되면 즉시 응급실로 가십시오.
+> * 생후 28일 이내 아기의 흰자위가 붉어지면 당일 진료를 받으십시오. 고름이 많아 닦아도 계속 다시 고이거나, 눈꺼풀이 심하게 붓고 붉어지거나, 눈동자 앞이 흐리거나, 발열·수유불량이 동반되면 즉시 응급실로 가십시오. 눈물길이 막혔는지 확인하지 않고 결막염을 치료하기 위해 눈 안쪽을 임의로 마사지하지 마십시오.
 > * 화학물질이 눈에 들어가면 즉시 수돗물 등 흐르는 물로 충분히 씻기 시작하고, 응급실로 이동하면서도 세척을 계속하십시오.
 
 ***
@@ -749,6 +760,10 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 * [Leonardi A, et al. Management of ocular allergy. Allergy. 2019;74(9):1611-1630.](https://doi.org/10.1111/all.13786) - 점안 약제 분류와 알레르기 결막염 치료 (안약제 종류 표 참고 문헌)
 * [Jackson WB. Differentiating conjunctivitis of diverse origins. Surv Ophthalmol. 1993;38 Suppl:91-104.](https://doi.org/10.1016/0039-6257\(93\)90034-5) - 원인별 결막염 감별 (감별표 참고 문헌)
 * [Azari AA, Arabi A. Conjunctivitis: A Systematic Review. J Ophthalmic Vis Res. 2020;15(3):372-395.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7431717/) - 원인별 결막염 임상 사진(거짓막 등)
+* \[Middle East Afr J Ophthalmol 2022] [Nanda D, Sarkar M. Efficacy of Lacrimal Sac Massage in Management of Congenital Nasolacrimal Duct Obstruction in Infants: An Observational Study of 853 Cases from a Single Institute of Eastern Asia. Middle East Afr J Ophthalmol. 2022;29(4):216-219.](https://doi.org/10.4103/meajo.meajo_122_23) - 선천 코눈물관 폐쇄 환아 대상 마사지 연구(결막염 제외)
+* \[Br J Ophthalmol 2024] [Asano M, et al. Lacrimal sac massage for congenital nasolacrimal duct obstruction: a multicentre randomised controlled trial. Br J Ophthalmol. 2024;108(9):1281-1285.](https://doi.org/10.1136/bjo-2023-324595) - 선천 코눈물관 폐쇄에 대한 마사지 효과
+* \[CDC 2024] [CDC. Pink Eye in Newborns. 2024.](https://www.cdc.gov/conjunctivitis/newborns/index.html) - 신생아 결막염의 원인별 치료 및 코눈물관 폐쇄에서의 마사지
+* \[StatPearls] [StatPearls. Congenital Nasolacrimal Duct Obstruction.](https://www.ncbi.nlm.nih.gov/books/NBK559267/) - 누낭 마사지의 금기 및 주의사항
 * [질병관리청. 국가건강정보포털. 유행각결막염.](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5270) - 소금물·비눗물 세척 금기, 거짓막과 합병증 관리
 * [CDC. How to Treat Pink Eye.](https://www.cdc.gov/conjunctivitis/treatment/index.html) - 무호전·악화 시 재평가 안내
 * [CDC. Preventing Epidemic Keratoconjunctivitis.](https://www.cdc.gov/conjunctivitis/hcp/infection-control-ekc/index.html) - 아데노바이러스의 표면 소독·접촉시간
@@ -812,6 +827,7 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 * 콘택트렌즈 착용 중 충혈과 함께 **통증·눈부심·시력 변화·눈곱이나 분비물**이 생기거나 눈동자 앞에 흰 점·혼탁이 보이면 렌즈를 제거하고 **당일 안과 진료**를 받으십시오.
 * 생후 28일 이내 아기의 흰자위가 붉어지면 당일 진료를 받으십시오. 고름이 많아 닦아도 계속 다시 고이거나, 눈꺼풀이 심하게 붓고 붉어지거나, 눈동자 앞이 흐리거나, 발열·수유불량이 동반되면 즉시 응급실로 가십시오.
   * 흰자위가 붉지 않고 눈물이 고이거나 소량의 눈곱이 말라붙는 것은 눈물길이 잘 열리지 않아 생기는 경우가 흔하며, 대개 자라면서 좋아집니다. 진료 때 확인하십시오.
+  * 눈물길이 막혔는지 확인하지 않고 결막염을 치료하기 위해 눈 안쪽을 임의로 마사지하지 마십시오.
 * 화학물질이 눈에 들어가면 즉시 수돗물 등 흐르는 물로 충분히 씻기 시작하고, 응급실로 이동하면서도 세척을 계속하십시오.
 
 #### <mark style="color:$primary;">이럴 때는 다시 진료를 받으세요</mark>
