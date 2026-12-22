@@ -177,6 +177,41 @@
 ***
 
 ```mermaid
+graph TD
+    A["인후통 환자"] --> B["Red Flags 해당?"]
+    B -- "즉각 조치 또는 <br/>당일~수일 내 평가 항목" --> C["해당 긴급도에 따른 <br/>조치 및 평가"]
+    B -- "없음 또는 <br/>조기 평가 및 <br/>추적 항목만" ---> D["명백한 바이러스 소견?"]
+    D -- "있음" --> E0["대증 치료와 <br/>경과 관찰"]
+    D -- "없음" --> F["연령별 검사 전략"]
+    F -- "≥19세" --> G["변형 Centor와 노출력 평가"]
+    G -- "＜3점이며 고위험군 아님" --> E0
+    G -- "≥3점 또는 고위험군" --> H0["GAS RADT"]
+    H0 -- "양성" --> I0["항생제 치료 <br/>(amoxicillin 10일 <br/>또는 대체제)"]
+    G -- "≥3점이며 <br/>검사 불가: <br/>경험적 치료 <br/>선택적 고려" --> I0
+    H0 -- "음성" --> E0
+    F -- "≥3세 ＜19세" --> J["임상상과 <br/>노출력으로 <br/>검사 결정"]
+    J -- "검사 필요" --> H["GAS RADT"]
+    J -- "불필요" --> E["대증 치료와 <br/>경과 관찰"]
+    F -- "＜3세" --> K["통상 무검사, <br/>유증상 밀접 접촉 등에서 <br/>선택적 검사"]
+    K -- "검사 필요" --> H
+    K -- "불필요" --> E
+    H -- "＜3세 <br/>음성" --> E
+    H -- "≥3세 <br/>소아·청소년 <br/>음성" --> L["인후 배양"]
+    L -- "양성" --> I["항생제 치료"]
+    H -- "양성" --> I
+    L -- "음성" --> E
+    I --> M["amoxicillin 10일 <br/>또는 알레르기에 <br/>따른 대체제"]
+    style A fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    class B,D,F,G,J,K decision
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    class C emergency
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    class I0,I,M care
+    classDef lab fill:#e8f8e8,stroke:#4caf50
+    class H,H0,L lab
+    classDef followup fill:#d0e8ff,stroke:#1a6abf
+    class E,E0 followup
 ```
 
 <p align="center"><strong>급성 인두염 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : 질병관리청 2026; IDSA 2025; CDC)</mark></em></p>
@@ -196,10 +231,10 @@
 
 * 바이러스성 : 항생제 불필요; 대증 치료
 * 세균성(GAS) : 연령별 검사 전략에 따라 RADT·NAAT 또는 배양 양성이면 항생제 치료
-  * 19세 이상 성인은 <mark style="background-color:red;">질병관리청 지침을 준용하여</mark> 변형 Centor ≥3점이며 RADT·NAAT 등 GAS 검사가 불가능한 경우 경험적 치료를 선택적으로 고려
-* GAS 인두염은 치료 완료 후 완치 판정 검사가 통상 불필요
-  * 급성 류마티스열 고위험군 또는 전형적 증상 재발 등 특수 상황에서만 고려
+  * RADT·NAAT 등 GAS 검사가 불가능한 경우 19세 이상 성인은 변형 Centor ≥3점이면 경험적 치료를 선택적으로 고려 <mark style="color:$info;">\[질병관리청 2026]</mark>
 * 치료 중 증상이 뚜렷하게 악화되거나 항생제 투여 48\~72시간 후에도 반응이 없으면 진단·복약 순응도·화농성 합병증·다른 원인 및 보균 상태를 먼저 재평가한 뒤 항생제 변경 여부 결정
+* 완치 판정 검사 : GAS 인두염은 치료 완료 후 통상 불필요
+  * 급성 류마티스열 고위험군 또는 전형적 증상 재발 등 특수 상황에서만 고려
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
@@ -207,9 +242,12 @@
 
 * 안정 휴식
 * 충분한 수분 섭취 (따뜻한 음료 권장)
-* 사탕 또는 throat lozenge 물고 있기 (질식 위험이 있어 6세 미만에게는 권하지 않음)
-  * 박하·멘톨 등의 제품이 도움이 될 수 있으나 일부에서는 증상을 악화시킬 수 있음
-* 소금물 가글 : 물 1컵(250 ㎖) + 소금 ½ 작은술(약 3 g); 일부에서 증상 완화(삼키지 말고 뱉음); 스스로 뱉지 못하는 어린 소아에게는 하지 않음
+* 사탕 : 입에 물고 천천히 녹임
+  * 박하·멘톨 제품이 도움이 될 수 있으나 일부에서는 증상을 악화시킬 수 있음
+  * 질식 위험이 있어 ＜6세에서는 피함
+* 소금물 가글 : 일부에서 증상 완화
+  * 물 1컵(250 ㎖) + 소금 ½ 작은술(약 3 g); 삼키지 말고 뱉음
+  * 스스로 뱉지 못하는 어린 소아에게는 하지 않음
 * 흡연·간접 흡연 회피
 * 건조한 환경에서 공기 가습
 
@@ -265,23 +303,34 @@
 ### <mark style="color:orange;">통증 및 대증 치료</mark>
 
 * NSAID (ibuprofen, naproxen) : acetaminophen보다 인후통 완화에 다소 우수한 보고 있음
-  * 국내 처방 대안으로 dexibuprofen을 사용할 수 있으며, 처방례에는 속방형 제제를 수록함
+  * ibuprofen : 200\~400 ㎎ q6\~8h prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0097)<mark style="color:blue;">]</mark>
+  * dexibuprofen : 300 ㎎ bid\~qid prn, 최대 1,200 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">애니펜</mark>](https://www.health.kr/drug/A11AEEEEE0492)<mark style="color:blue;">]</mark>
   * NSAID의 금기는 제품별로 확인함. 국내 ibuprofen·dexibuprofen 제품 중에는 기관지 천식 또는 그 병력 자체를 금기로 정한 제품이 있으므로, NSAID 과민성 천식에만 한정하여 판단하지 않음
 * acetaminophen : NICE 지침은 acetaminophen 또는 ibuprofen을 권고
+  * 500\~1,000 ㎎ q6h prn, 최대 4 g/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>
   * 위장관 출혈·궤양 병력, 콩팥 기능 저하, 탈수, 임신 20주 이후 등 NSAID 사용이 부적절할 때 제품별 금기를 확인한 뒤 대안으로 고려
   * acetaminophen은 소화성궤양, 심한 간장애·신장애·심장기능저하, 아스피린 천식 또는 그 병력, TCA·바르비탈계 약물 복용 환자 등에서 투여 금기임
-    * <mark style="background-color:red;">금기는 현재의 소화성궤양·심한 신장애에 해당하며, 궤양 병력만 있거나 경도 신기능 저하인 경우(신중 투여)와 구분함</mark>
-  * <mark style="background-color:red;">NSAID 금기 환자에게 acetaminophen을 자동 대체하지 않음</mark> (☞ [통증](../220_/001_-pain.md))
+    * 금기는 현재의 소화성궤양·심한 신장애에 해당하며, 궤양 병력만 있거나 경도 신기능 저하인 경우(신중 투여)와 구분함
+  * NSAID 금기 환자에게 acetaminophen을 자동 대체하지 않음 (☞ 통증)
+* 소아
+  * acetaminophen : 10\~15 ㎎/㎏ q4\~6h prn; 최대 5회/d 및 75 ㎎/㎏/d
+    * 체중 계산량이 1회 최대 1 g·1일 최대 4 g을 초과하지 않도록 함
+    * [세토펜현탁액](https://www.health.kr/drug/A11A0610B0025)(32 ㎎/㎖) : 1회 약 0.31\~0.47 ㎖/㎏; 실용적으로 0.4 ㎖/㎏/회
+      * 연령별 허가 용량 : ☞ [발열](../220_/011_-fever.md#antipyretics)
+  * ibuprofen : 5\~10 ㎎/㎏ q6\~8h prn; 최대 40 ㎎/㎏/d. 일반적으로 생후 ≥6개월에서 사용
+    * 체중 계산량이 1회 400 ㎎을 초과하지 않도록 함
+    * [어린이부루펜시럽](https://health.kr/drug/2019101800001)(20 ㎎/㎖) : 1회 0.25\~0.5 ㎖/㎏
+      * 연령별 허가 용량 : ☞ [발열](../220_/011_-fever.md#antipyretics)
+  * dexibuprofen : 5\~7 ㎎/㎏ q4\~6h prn; 최대 4회/d 및 28 ㎎/㎏/d. 생후 ≥6개월에서 사용
+    * 체중 계산량이 1회 300 ㎎·1일 1,200 ㎎을 초과하지 않도록 함
+    * [애니펜시럽](https://www.health.kr/drug/2010020200085)(12 ㎎/㎖) : 1회 0.4\~0.6 ㎖/㎏
 * 단회 dexamethasone 10 ㎎(PO 또는 IM) : 일부 연구에서 24\~48시간 이내 통증 완전 소실 가능성을 높였으나 routine 사용은 권하지 않음
   * 기도 폐쇄·심경부 감염을 배제한 성인의 매우 심한 인후통에서 대안의 효과·위험을 설명한 뒤 선택적으로 단회 고려
   * 당뇨·면역저하 환자에서는 특히 신중하고 반복 투여는 권하지 않음
 * 국소 진통제 : 효과는 작음 <mark style="color:$info;">\[NICE NG84]</mark>
   * 약용 lozenge(flurbiprofen 등) : 위약 대비 통증을 소폭 줄이나 flurbiprofen lozenge는 국소 이상반응이 흔함
     * flurbiprofen <mark style="color:blue;">\[</mark>[<mark style="color:blue;">스트렙실</mark>](https://www.health.kr/drug/2009092800048)<mark style="color:blue;">]</mark> 8.75 ㎎ : 12세 이상에서 1회 1개를 입안에서 천천히 녹여 복용; 필요시 3\~6시간 간격, 1일 최대 5개, 최대 3일간 사용
-      * <mark style="background-color:red;">NSAID이므로 다른 NSAID와 중복하지 않음</mark>
-  * diclofenac 가글 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아프니벤큐액</mark>](https://www.health.kr/drug/2015081800005)<mark style="color:blue;">]</mark> : 허가 효능은 인두염 등 구강인두 염증의 완화<mark style="background-color:red;">(비급여)</mark>
-    * <mark style="background-color:red;">오래된 위약 대조 시험 보고는 있으나 근거의 한계를 고려하여 일상적 사용은 권하지 않음</mark>
-    * <mark style="background-color:red;">aspirin·다른 NSAID 과민반응 또는 그 병력이 있으면 금기이며, 다른 NSAID와의 병용은 피함</mark>
+      * NSAID이므로 다른 NSAID와 중복하지 않음
   * 구강점막용 마취 겔을 인두에 직접 도포하지 않음
 
 ***
