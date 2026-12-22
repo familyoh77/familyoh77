@@ -358,6 +358,7 @@ class LAR,AR,Pheno diagnosis
 * [식염수 비강 세척](051_-allergic-rhinitis.md#saline-irrigation)
 * 약물 치료 (☞ [알레르기비염](051_-allergic-rhinitis.md#management))
   * 특발성 비염 → 비내 스테로이드(INCS)로 시작
+    * budesonide <mark style="color:blue;">\[</mark>[<mark style="color:blue;">나리타점비액</mark>](https://www.health.kr/drug/A11A0840A0274)·[<mark style="color:blue;">데소나비액</mark>](https://www.health.kr/drug/A11A3780A0265)<mark style="color:blue;">]</mark> : 혈관운동성 비염이 허가 적응증에 포함됨
   * 수양성 콧물 위주 → 비내 ipratropium 단독 또는 INCS와 병용
   * 울혈 제거 분무제 의존 → 분무제 중단 + INCS
   * 구조적 질환 → 의뢰

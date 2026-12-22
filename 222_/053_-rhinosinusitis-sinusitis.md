@@ -248,7 +248,7 @@ flowchart TD
 * 대증 치료 : 진통제, 비내 스테로이드, 식염수 비강 세척
 * 동반 질환 치료 : 알레르기비염, 당뇨
 * 합병증 없이 치료된 비부비동염에 대한 추가 평가는 불필요
-* 약물 및 비약물 치료제 ☞ [알레르기비염](051_-allergic-rhinitis.md#management) 챕터
+* 약물 및 비-약물 치료 ☞ [알레르기비염](051_-allergic-rhinitis.md#management) 챕터
 
 ## <mark style="color:green;">비-약물 치료</mark>
 
@@ -530,7 +530,7 @@ flowchart TD
 * 급성 악화나 치성 감염이 없는 안정된 CRS에 항생제를 routine으로 처방하거나 CT·수술 전 필수 선행치료로 요구하지 않음 <mark style="color:$info;">\[AAO-HNSF 2025]</mark>
 * 일반 CRS에 국소 또는 전신 항진균제를 사용하지 않음
   * 급성 침습성 진균성 비부비동염과 allergic fungal rhinosinusitis는 별도 전문 치료 영역
-* 약물 및 비약물 치료제 ☞ [알레르기비염](051_-allergic-rhinitis.md#management) 챕터
+* 약물 및 비-약물 치료 ☞ [알레르기비염](051_-allergic-rhinitis.md#management) 챕터
 
 ## <mark style="color:green;">비-약물 치료</mark>
 
@@ -606,8 +606,13 @@ flowchart TD
 ## <mark style="color:red;">질병코드</mark>
 
 * J01 급성 부비동염 Acute sinusitis
+  * J01.90 재발성으로 명시되어 있지 않은 상세불명의 급성 부비동염 Acute sinusitis, unspecified, not specified as recurrent
+  * J01.91 재발성 상세불명의 급성 부비동염 Acute sinusitis, unspecified, recurrent
 * J32 만성 부비동염 Chronic sinusitis
+  * J32.9 상세불명의 만성 부비동염 Chronic sinusitis, unspecified
 * J33 코용종 Nasal polyp
+  * J33.9 상세불명의 코용종 Nasal polyp, unspecified
+* 실제 질병코드는 병변의 위치·재발 여부 등에 따라 해당 세분류를 선택함
 
 ***
 
