@@ -50,6 +50,7 @@
 <mark style="color:$danger;">**즉각 조치**</mark>
 
 * 심한 호흡곤란, 호흡 보조근 사용·흉벽 함몰, 청색증, 의식 변화, 혈역학적 불안정  `중증 폐렴` `호흡부전` `패혈증`
+* 성인에서 안정 시 지속되는 빈호흡(RR ≥30회/분); 소아는 연령별 기준 적용  `중증 폐렴` `호흡부전`
 * 빠르게 악화하거나 지속되는 심한 저산소증  `호흡부전` `중증 폐렴` `폐색전증`
 * 기도 유지 또는 가스교환을 위협하는 대량 객혈  `대량 객혈`
 * 새로 발생한 심한 흉통, 특히 호흡곤란·실신·식은땀을 동반하는 경우  `급성 관상동맥증후군` `폐색전증` `기흉`
@@ -57,7 +58,7 @@
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
 * **(당일)** 반복 측정에서도 새로 확인되는 SpO₂ ≤92%(COPD 등 기저 저산소증 환자는 평소 기저치 대비 의미 있는 감소), 즉각적 호흡부전 소견은 없음  `폐렴` `COPD 악화` `폐색전증`
-* **(당일)** 성인에서 빈맥(≥100회/분)·빈호흡(≥24회/분)·체온 ≥38℃ 중 하나 이상, 또는 국소 crackle·기관지 호흡음·egophony  `폐렴`
+* **(당일)** 성인에서 빈맥(≥100회/분)·빈호흡(24~29회/분 또는 즉각 조치 기준에 해당하지 않는 지속적인 빈호흡)·체온 ≥38℃ 중 하나 이상, 또는 국소 crackle·기관지 호흡음·egophony  `폐렴`
 * **(당일)** 고령·면역 저하·만성 심폐질환 환자의 전신 상태 또는 호흡기 증상 악화  `폐렴` `COPD 악화` `심부전 악화`
 * 발작성 기침, 흡기성 whoop, 기침 후 구토 또는 백일해 환자 접촉력(기침 2주 미만 포함)  `백일해`
 * 반복·지속되는 혈담, 흡연·고령 등 위험 요인이 있는 환자의 혈담, 또는 체중 감소·야간 발한 동반  `결핵` `폐암`
@@ -80,6 +81,7 @@
 * 실험실 검사 : 통상 불필요
   * 폐렴 등 감별이 불확실할 때 CBC·CRP를 선택적으로 시행
   * 결핵 의심 시 객담 항산균 도말·배양 및 핵산증폭검사
+  * 결핵은 제2급 감염병으로 결핵환자 및 결핵 의사환자 진단 시 24시간 이내 관할 보건소에 신고함 (☞ [결핵](070_-tuberculosis.md))
 * 흉부 X선 : 비정상 활력징후, 저산소증, 국소 폐 소견, 객혈, 호흡곤란, 전신 상태 악화 또는 결핵·종양 위험이 있을 때 시행
   * 합병증 없는 급성 기관지염이 의심되는 급성 기침(＜3주)에서, 건강한 성인의 활력징후가 정상이고 국소 폐 소견·저산소증·위험 소견이 없으면 흉부 X선을 통상 시행하지 않음
   * 성인에서 3주 이상\~8주 이하 지속되는 아급성 기침으로 재평가할 때에는 국내 지침에 따라 병력·신체진찰과 흉부 X선을 초기 평가에 포함함. 이미 시행한 적절한 흉부 영상이 있으면 결과와 이후 임상 경과를 확인하여 재촬영 필요성을 판단함 <mark style="color:$info;">\[Tuberc Respir Dis 2021]</mark>
@@ -407,7 +409,7 @@ _Mycoplasma pneumonia&#x65;_&#xC758; 국내 macrolide 내성은 주로 소아 �
 * [Dicpinigaitis PV. Angiotensin-converting enzyme inhibitor-induced cough: ACCP evidence-based clinical practice guidelines. Chest. 2006;129(1 Suppl):169S-173S.](https://doi.org/10.1378/chest.129.1_suppl.169S) - ACEI 기침의 발생 시기와 평가
 * [Postinfectious cough in adults. CMAJ. 2024;196:E157.](https://doi.org/10.1503/cmaj.231523) - 성인 감염 후 기침의 자연 경과와 약물 근거의 한계
 * [ERS guidelines on the diagnosis and treatment of chronic cough in adults and children. Eur Respir J. 2020.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6942543/) - 성인·소아 만성 기침의 기간 기준과 초기 평가
-* [질병관리청. 국가결핵관리지침. 2026.](https://www.kdca.go.kr/bbs/kdca/55/304426/download.do) - 2주 이상 기침 등 결핵 의심 증상·위험인자에 따른 평가
+* [질병관리청. 국가결핵관리지침. 2026.](https://www.kdca.go.kr/bbs/kdca/55/309608/artclView.do) - 2주 이상 기침 등 결핵 의심 증상·위험인자에 따른 평가
 * [BTS. Guideline for oxygen use in adults in healthcare and emergency settings. 2017.](https://doi.org/10.1136/thoraxjnl-2016-209729) - 산소포화도의 임상적 해석과 산소화·혈액가스 평가
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
@@ -450,6 +452,7 @@ _Mycoplasma pneumonia&#x65;_&#xC758; 국내 macrolide 내성은 주로 소아 �
 #### <mark style="color:$primary;">이럴 때는 즉시 응급실 또는 119를 이용하세요</mark>
 
 * 숨이 매우 차거나 입술이 파래지거나 의식이 흐려질 때
+* 쉬고 있는데도 성인의 호흡수가 분당 30회 이상으로 계속 빠른 경우
 * 산소포화도가 빠르게 떨어지면서 숨이 차거나 상태가 급격히 나빠질 때
 * 심한 가슴 통증 또는 많은 양의 피를 기침으로 뱉을 때
 

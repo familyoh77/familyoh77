@@ -793,7 +793,8 @@ flowchart LR
 * 치료 첫 1\~2시간 이후에는 추가 이득이 없음
 * 장기 완화제로 사용하지 않음
 * 국내에는 네뷸라이저 제형만 유통 : \[[아트로벤트흡입액유디비](https://www.health.kr/drug/A11ABBBBB1384)] 500 ㎍/2 ㎖/바이알; 허가 용량은 성인 100\~500 ㎍ qid, 3\~14세 100\~250 ㎍ tid\~qid
-* 급성 악화(중등증\~중증) 시 : 성인·청소년·6\~11세 모두 네뷸라이저 250 ㎍(국내 500 ㎍/2 ㎖ 바이알의 1 ㎖)을 초기 치료에서 필요시 SABA 투여 때마다 함께 20\~30분 간격으로 최대 3회; 위의 일반 허가용량·투여 간격과 구분 <mark style="color:$info;">\[GINA 2026]</mark>
+* 급성 악화(중등증\~중증) 시 : 성인 네뷸라이저 500 ㎍(1바이알) <mark style="color:$info;">\[BTS/SIGN]</mark>; 3~14세는 제품 허가의 연령별 1회 용량(100~250 ㎍) 적용. 반복 투여는 반응·제품별 허가 용법 및 응급 진료 지침에 따라 결정함
+* GINA 2026 Box 9-6은 ipratropium pMDI 4분무를 SABA와 함께 초기 최대 3회 병용하는 방법을 제시함; 네뷸라이저 용량 및 반복 투여와 구분
 * 분무 시 약제가 눈에 닿지 않도록 마우스피스 사용이 바람직함
 
 #### <mark style="color:$primary;">전신 스테로이드</mark> <a href="#systemic-corticosteroids" id="systemic-corticosteroids"></a>
@@ -1048,8 +1049,8 @@ flowchart TD
 * 아래 초기 기관지확장제 용량과 알고리듬은 **GINA 2026의 성인·청소년·6\~11세 일차의료 접근임**(salbutamol 100 ㎍/puff). OCS는 연령별 용량을 따로 적용하며, 18세 미만은 PRAM 등 검증된 임상 점수를 함께 평가. 6\~11세의 급성 경증 악화에 제시된 budesonide-formoterol 160/4.5 2 puffs는 평상시 소아 AIR/MART 80/4.5 용법과 다른 상황이며, 국내 허가상 소아 증상완화 용법과도 구분; 국내 일차의료에서는 SABA+spacer를 기본 선택으로 사용할 수 있음
 * pMDI+spacer로 **한 번에 1 puff씩** 투여(숨이 차서 호흡 정지가 어려우면 tidal breathing)하고, salbutamol 등 서스펜션 제형은 **매 흡입(puff) 직전마다** 흔듦. 여러 번 흡입하기 전에 한 번만 흔들면 새 흡입기에서 과량(예상의 3배 이상)이, 많이 쓴 흡입기에서는 과소 용량이 전달될 수 있으며, 30초만 지연돼도 전달 용량이 크게 달라짐 <mark style="color:$info;">\[GINA 2026]</mark>
 * 경증(문장으로 대화 가능, 누울 수 있음) : salbutamol 4 puffs 또는 budesonide-formoterol 160/4.5 ㎍ 2 puffs 투여 후 반응 평가; 필요하면 30\~60분 후 1회 반복. ICS-formoterol은 퇴원 후 최적 조절제 치료로 자연스럽게 연결되는 장점 <mark style="color:$info;">\[GINA 2026]</mark>
-* 중등증(구 단위로 대화, 앉는 것을 선호) : salbutamol 4\~6 puffs(또는 네뷸라이저 2.5 ㎎\[벤토린 네뷸])를 20\~30분 간격으로 필요하면 최대 3회; ipratropium 병용(네뷸라이저, ☞ 속효성 항콜린제) 최대 3회; 경구 스테로이드 시작
-* 중증·생명 위협 : 즉시 이송을 준비하면서 salbutamol 6\~10 puffs(또는 네뷸라이저 5 ㎎)를 필요하면 20\~30분마다 반복, ipratropium 병용 최대 3회, 산소, 전신 스테로이드 투여; 지속 모니터링
+* 중등증(구 단위로 대화, 앉는 것을 선호) : salbutamol 4\~6 puffs(또는 네뷸라이저 2.5 ㎎\[벤토린 네뷸])를 20\~30분 간격으로 필요하면 최대 3회; 필요시 ipratropium 병용(pMDI 최대 3회; 네뷸라이저 용량·반복은 ☞ 속효성 항콜린제); 경구 스테로이드 시작
+* 중증·생명 위협 : 즉시 이송을 준비하면서 salbutamol 6\~10 puffs(또는 네뷸라이저 5 ㎎)를 필요하면 20\~30분마다 반복, ipratropium 병용(pMDI 최대 3회; 네뷸라이저 용량·반복은 위 참조), 산소, 전신 스테로이드 투여; 지속 모니터링
 * 경구 스테로이드 : 성인 prednisolone 40\~50 ㎎/일, 보통 5\~7일; 6\~11세 1\~2 ㎎/㎏/일(최대 40 ㎎) 3\~5일 또는 dexamethasone 0.3\~0.6 ㎎/㎏(최대 12 ㎎) 1\~2일. 경구 투여가 가능하면 주사제 대비 효과 차이 없음
 * 산소 투여 목표 <mark style="color:$info;">**\[GINA 2026 개정]**</mark>
   * 성인·청소년·6\~11세 : **중증·생명 위협 악화 또는 실내 공기 SpO₂ ＜92%에서 산소 투여**; 투여 시 목표 SpO₂ 92\~95%(종전보다 투여 기준·목표 상한 하향). 맥박산소측정기가 없으면 중증 악화에서 산소를 보류하지 않음
@@ -1086,7 +1087,7 @@ flowchart TD
     D["`중등증¹⁾; 구 단위로 대화, 앉는 것을 선호; 호흡수 증가하나 ≤30회/분; 보조근 사용, 호기 천명; SpO₂ ≥92%²⁾; PEF 50~70%³⁾`"]
     E["`중증·생명 위협; 말하기·마시기·눕기 불가; 호흡수 ＞30회/분; SpO₂ ＜92%²⁾ ; 또는 PEF ＜50%³⁾; silent chest, ; 기면·혼동·청색증`"]
     H1["`치료 시작; salbutamol 4 puffs 또는; budesonide-formoterol ; 160/4.5 2 puffs; 필요하면 30~60분 후 ; 1회 반복`"]
-    H2["`치료 시작; salbutamol 4~6 puffs; (네뷸 2.5 ㎎); 20~30분 간격 최대 3회; ipratropium 병용 최대 3회; 경구 스테로이드 시작`"]
+    H2["`치료 시작; salbutamol 4~6 puffs; (네뷸 2.5 ㎎); 20~30분 간격 최대 3회; 필요시 ipratropium 병용; 경구 스테로이드 시작`"]
     F["`즉시 이송 + 치료 시작; 아나필락시스 동반 시 ; 에피네프린 먼저; salbutamol 6~10 puffs; (네뷸 5 ㎎); 20~30분마다 반복; ipratropium, ; 전신 스테로이드; O₂ 목표 92~95%, ; 지속 모니터링`"]
     R1["`1시간 이내 반응 재평가; SpO₂, 호흡수, 보조근, ; 공기 유입, PEF`"]
     R2["`1시간 이내 반응 재평가; SpO₂, 호흡수, 보조근, ; 공기 유입, PEF`"]
@@ -1422,7 +1423,8 @@ flowchart TD
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* [GINA. Global Strategy for Asthma Management and Prevention. 2026.](https://ginasthma.org/2026-gina-strategy-report/) - 진단, 성인·청소년 Track 1/2, AIR/MART 및 급성 악화 관리(급성 악화 시 ipratropium 용량: Box 9-6)
+* [GINA. Global Strategy for Asthma Management and Prevention. 2026.](https://ginasthma.org/2026-gina-strategy-report/) - 진단, 성인·청소년 Track 1/2, AIR/MART 및 급성 악화 관리(급성 악화 시 ipratropium pMDI 병용: Box 9-6)
+* [BTS/SIGN. Management of acute asthma in adults in hospital.](https://cprguidelines.eu/assets/posters/Special-13-BTS-SIGN-Asthma.pdf) - 성인 중증 급성 천식의 ipratropium 네뷸라이저 0.5 ㎎ 용량
 * [GINA. Summary Guide for Asthma Management and Prevention. 2026.](https://ginasthma.org/2026-gina-summary-guide/) - ICS 용량 범주, 6\~11세 단계별 치료와 AIR/MART 용법
 * [GINA. Difficult-to-Treat & Severe Asthma in Adolescent and Adult Patients: Diagnosis and Management. 2026.](https://ginasthma.org/2026-gina-severe-asthma-guide/) - 중증 천식 평가 및 생물학적 제제 선택
 * [대한결핵 및 호흡기학회 천식 진료지침 개정위원회. 천식 진료지침 2026 6차 개정.](https://new.lungkorea.org/board/guide) - p.25(적정성 평가), pp.85-87(면역치료·예방), p.94(관리 주기), pp.96-103(초기·단계별 치료·AIR/MART), pp.107-112(반응 검토·추적·의뢰), pp.129-134(급성 악화), p.137(MgSO₄), pp.149-155(중증 천식), p.170(수술 전후), pp.182-188(흡입기·순응도 교육·서면 행동계획)

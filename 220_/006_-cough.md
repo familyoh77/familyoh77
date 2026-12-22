@@ -25,13 +25,14 @@
 * 심한 호흡 곤란, 호흡근 피로, 의식 변화 또는 중증·진행성 저산소증
 * SBP ＜90 ㎜Hg 또는 말초 저관류·의식 변화를 동반하는 저혈압
 * 빈맥(＞130회/분)
+* 성인에서 안정 시 지속되는 빈호흡(RR ≥30회/분); 소아는 연령별 기준 적용
 * 설명할 수 없는 급성 흉통
 * 이물 흡인, 독성 연기 흡입 의심
 * 객혈 + 기도 유지 곤란·저산소증·혈역학적 불안정 또는 지속적 다량 출혈 `생명위협 객혈`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* **(당일)** 안정 시 RR ≥30회/분 또는 지속되는 뚜렷한 빈호흡(즉각 조치 소견은 없음) `폐렴` `폐색전증`
+* **(당일)** 즉각 조치 기준에 해당하지 않는 지속적인 빈호흡 `폐렴` `폐색전증`
 * **(당일)** 새로 발생한 원인 불명의 객혈·혈담 `폐암` `결핵` `기관지확장증`
 * **(당일)** 증상과 위험인자(접촉력, 과거 결핵, 면역억제 등)를 종합하여 활동성 폐결핵이 의심됨 `폐결핵`
 * ＞3일 지속되는 발열 `폐렴`
@@ -191,7 +192,7 @@
   * 영아기 발병, 반복 폐렴, 성장 장애, 심잡음, 곤봉지 또는 적절한 치료에도 지속되는 습성·화농성 기침
   * 이물 흡인, 낭성섬유증, 원발섬모운동이상증, 기관지확장증, 선천성 기도·심장 기형 등을 적극 감별함
 * 지속성 세균성 기관지염(protracted bacterial bronchitis, PBB) 고려 : 다른 질환을 시사하는 특이 임상 단서 없이 지속되는 소아의 만성 습성기침(chronic wet cough)의 중요한 원인이며, 적절한 항생제 치료에 반응함
-  * 적절한 항생제 2주 투여 후 반응을 평가함
+  * 1차 선택 : amoxicillin/clavulanate (amoxicillin 기준 25 ㎎/㎏/회 bid, 1회 최대 875 ㎎) × 2주 후 반응 평가; 제품별 허가 연령·용량·clavulanate 함량을 확인하여 적용 <mark style="color:$info;">\[CAHS ChAMP]</mark>
   * 습성기침이 지속하면 진단·복약 순응도 등을 재평가하고, 적절한 항생제 2주 추가 투여를 고려함
   * 총 4주 치료에도 습성기침이 지속하면 전문 평가와 추가 검사를 시행함
 
@@ -243,6 +244,7 @@
 * 예상보다 기침이 지속·악화되는 경우에도 고려
 * 결핵의 역학적 상황을 고려하여 2주 이상 지속되는 기침에서는 활동성 폐결핵을 감별하기 위해 흉부 X선을 시행
   * 활동성 폐결핵이 의심되면 객담 항산균 도말·배양 및 결핵균 핵산증폭검사(NAAT)를 시행
+  * 결핵은 제2급 감염병으로 결핵환자 및 결핵 의사환자 진단 시 24시간 이내 관할 보건소에 신고함 (☞ [결핵](../223_/070_-tuberculosis.md))
   * 흉부 X선이 정상이어도 접촉력·면역억제 등으로 의심이 높으면 평가를 이어감
 * 고령에서는 동반 위험인자와 임상 양상을 고려하여 검사 문턱을 낮춤
 
@@ -684,6 +686,7 @@ flowchart TD
 * [Morice AH, et al. Opiate therapy in chronic cough. Am J Respir Crit Care Med. 2007;175(4):312-315.](https://doi.org/10.1164/rccm.200607-892OC) - 저용량 서방형 morphine의 RCT 근거
 * [Rouadi PW, et al. WAO-ARIA consensus on chronic cough: Executive summary. World Allergy Organ J. 2025;18(3):101034.](https://doi.org/10.1016/j.waojou.2025.101034) - 일차의료·전문 진료의 만성기침 관리와 원인별 치료
 * [Chang AB, et al. Managing Chronic Cough as a Symptom in Children and Management Algorithms: CHEST Guideline and Expert Panel Report. Chest. 2020;158(1):303-329.](https://doi.org/10.1016/j.chest.2020.01.042) - 14세 이하 소아의 4주 초과 만성기침과 소아별 평가·치료 알고리듬
+* [Child and Adolescent Health Service. ChAMP: Chronic Respiratory Tract Infection (Non-CF) – Paediatric Empiric Guideline.](https://www.healthywa.wa.gov.au/-/media/Files/Hospitals/PCH/General-documents/Health-professionals/ChAMP-Guidelines/Chronic-Respiratory-Tract-Infection-Non-CF.ashx?la=en) - 지속성 세균성 기관지염의 항생제 선택·용량·기간
 * [GSK. CALM-1·CALM-2 결과 및 camlipixant RCC 개발 중단 발표. 2026-07-17.](https://www.gsk.com/en-gb/media/press-releases/gsk-provides-an-update-on-calm-1-and-calm-2-phase-iii-trials/) - 개발 중단 발표 원문
 * [Vertigan AE, et al. Somatic Cough Syndrome and Tic Cough in Adults and Children: CHEST Guideline and Expert Panel Report. Chest. 2015;148(1):24-31.](https://doi.org/10.1378/chest.15-0423) - Tic cough 및 somatic cough syndrome의 진단·치료 원칙
 * [CDC. Treatment of Pertussis. 2026-08-25.](https://www.cdc.gov/pertussis/hcp/clinical-care/index.html) - 백일해 항생제 선택과 치료 시점
@@ -738,7 +741,8 @@ flowchart TD
 #### <mark style="color:$primary;">이럴 때는 즉시 또는 조기에 진료받으세요</mark>
 
 * 많은 양의 객혈, 심한 호흡 곤란, 흉통, 의식 저하 등 응급 증상이 동반되면 **119 또는 응급실로 즉시 이동**하십시오
-* 객혈이 새로 생기거나 고열이 지속되는 경우, 새로 발생하거나 악화되는 호흡곤란이 있으면 **당일 진료**를 받으십시오
+* 쉬고 있는데도 성인의 호흡수가 분당 30회 이상으로 계속 빠르면 즉시 응급실을 방문하십시오
+* 객혈이 새로 생기거나 고열이 지속되는 경우, 새로 발생하거나 악화되는 호흡곤란이 있으면 위의 응급 상황에 해당하지 않더라도 **당일 진료**를 받으십시오
 * 뚜렷한 원인 없이 기침이 2주 이상 계속되면 결핵 등을 확인하기 위해 진료받으십시오
 * 쉰 목소리, 설명되지 않는 체중 감소, 목 또는 쇄골 위 림프절 부종이 새로 생기면 조기에 원인 평가를 받으십시오
 * 성인의 기침이 8주 이상 지속되거나 적절한 치료에도 호전되지 않으면 만성 기침 원인에 대한 계획적 평가를 받으십시오

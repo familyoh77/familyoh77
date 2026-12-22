@@ -34,7 +34,7 @@ SpO₂는 절대값 단독보다 평소 기저치 대비 저하, 측정 신뢰�
 * 쇼크 소견 : SBP ＜90 ㎜Hg 또는 말초 저관류·의식 변화를 동반하는 저혈압
 * 청색증
 * 새로 발생한 뚜렷한 저산소혈증 또는 빠르게 하강하는 SpO₂(실내공기 ＜90%, 천식 급성 악화는 ＜92%) `급성 호흡 부전`
-* 안정 시 지속되는 빈호흡(＞30회/분)
+* 성인에서 안정 시 지속되는 빈호흡(RR ≥30회/분); 소아는 연령별 기준 적용
 * 호흡 시 부근육 사용
 * 안정 시 지속되는 빈맥(＞130회/분)
 * 초조, 혼돈, 의식 저하
@@ -49,6 +49,8 @@ SpO₂는 절대값 단독보다 평소 기저치 대비 저하, 측정 신뢰�
 * 저혈압과 함께 경정맥 확장, 심음 감소, pulsus paradoxus 중 하나 이상 동반 `심낭압전`
 
 <mark style="color:$warning;">**당일 평가**</mark>
+
+* 즉각 조치 기준에 해당하지 않는 지속적인 빈호흡
 
 * 휴식 중에도 지속되는 호흡곤란 또는 새로 발생한 안정 시 호흡곤란
 * 수포음(crackles), 호흡음 감소
@@ -466,8 +468,9 @@ flowchart TD
 * 협심증 발작 : nitroglycerin 0.6 ㎎ 설하 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">니트로글리세린</mark>](https://www.health.kr/drug/A11ABBBBB0474)<mark style="color:blue;">]</mark>
 * 급성 심인성 폐부종 : nitrate 사용은 혈압을 감시하며 응급 진료에서 판단
 * 금기·주의
-  * 저혈압·쇼크
+  * 저혈압·쇼크, 녹내장, 중증 빈혈, 두부외상·뇌출혈, 질산염제제 과민반응
   * 최근 PDE5 억제제 사용 : avanafil 12시간, sildenafil·vardenafil 24시간, tadalafil 48시간 이내
+    * udenafil·mirodenafil 등 다른 PDE5 억제제도 병용 금기
   * riociguat 병용
   * 명문니트로글리세린설하정은 허가사항상 급성 심근경색이 금기임 - ACS가 의심되면 품목 허가사항과 응급 진료 지침을 확인하여 판단
   * 하벽 심근경색(inferior MI) 의심 시 우심실 경색 동반 가능성이 있으므로 투여에 주의
@@ -496,8 +499,8 @@ flowchart TD
   * 중증 : 병용
   * 중등도 악화 또는 초기 SABA 반응 불충분 : 추가 고려
   * 경증 : 일률 병용하지 않음
-  * 1회 용량 : 0.25 ㎎(250 ㎍) nebulizer; <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아트로벤트</mark>](https://www.health.kr/drug/A11ABBBBB1384)<mark style="color:blue;">]</mark> 0.5 ㎎/2 ㎖ 중 1 ㎖
-  * 필요시 SABA 투여 때마다 함께 20\~30분 간격으로 초기 최대 3회 <mark style="color:$info;">\[GINA 2026 Box 9-6]</mark>
+  * 성인 1회 용량 : 0.5 ㎎(500 ㎍) nebulizer; <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아트로벤트</mark>](https://www.health.kr/drug/A11ABBBBB1384)<mark style="color:blue;">]</mark> 0.5 ㎎/2 ㎖ 1바이알 <mark style="color:$info;">\[BTS/SIGN]</mark>
+  * GINA 2026 Box 9-6의 ipratropium pMDI 병용(초기 최대 3회)과 구분하며, 네뷸라이저 반복 투여는 반응·제품별 허가 용법 및 응급 진료 지침에 따라 결정함; 소아는 연령별 허가 용량 적용
   * 금기 : 폐쇄각녹내장, 전립선비대증
 * COPD 악화 : SABA ± ipratropium
   * ipratropium 병용 예시 : 1회 0.5 ㎎(500 ㎍, 2 ㎖) nebulizer
@@ -541,11 +544,11 @@ flowchart TD
 >
 > 약제 정보: <mark style="color:blue;">\[</mark>[<mark style="color:blue;">명문니트로글리세린설하정</mark>](https://www.health.kr/drug/A11ABBBBB0474)<mark style="color:blue;">]</mark> 0.6 ㎎
 >
-> _✽ **금기·주의 :** 저혈압·쇼크, 최근 PDE5 억제제 사용(avanafil 12시간, sildenafil·vardenafil 24시간, tadalafil 48시간 이내), riociguat 병용. 명문니트로글리세린설하정은 허가사항상 급성 심근경색이 금기이므로, ACS가 의심되면 이 처방례를 적용하지 않고 119 이송과 응급 진료 지침에 따름_
+> _✽ **금기·주의 :** 저혈압·쇼크, 녹내장, 중증 빈혈, 두부외상·뇌출혈, 질산염제제 과민반응, 최근 PDE5 억제제 사용(avanafil 12시간, sildenafil·vardenafil 24시간, tadalafil 48시간 이내; udenafil·mirodenafil 등도 병용 금기), riociguat 병용. 명문니트로글리세린설하정은 허가사항상 급성 심근경색이 금기이므로, ACS가 의심되면 이 처방례를 적용하지 않고 119 이송과 응급 진료 지침에 따름_
 >
 > _✽ **응급 평가 :** 새 증상·ACS 의심은 즉시 119 호출, 기존 협심증 발작도 첫 투여 후 5분 내 완전 호전이 없으면 즉시 119 호출, 투여 반응만으로 심근허혈을 진단·배제하지 않음_
 
-> **처방례 2. 천식/COPD 급성 악화 - 의료기관 초기 처치**
+> **처방례 2. 천식/COPD 급성 악화 - 의료기관 초기 처치 (성인)**
 >
 > ```
 > ▶천식 악화 - 벤토린에보할러 100 ㎍/분무, MDI + spacer
@@ -553,9 +556,9 @@ flowchart TD
 > 중등도: 4~6분무, 필요하면 20~30분 간격으로 초기 총 3회까지
 > 중증·생명위협: 즉시 이송 준비, 6~10분무 또는 벤토린네뷸 2.5 ㎎/2.5 ㎖ 2앰플(salbutamol 5 ㎎) nebulizer
 > ※ 중증은 필요하면 20~30분 간격으로 반복하며 지속 감시
-> ipratropium 병용 시: 아트로벤트흡입액유디비 0.5 ㎎/2 ㎖ 중 1 ㎖(0.25 ㎎, 250 ㎍) nebulizer
+> ipratropium 병용 시: 아트로벤트흡입액유디비 0.5 ㎎/2 ㎖ 1바이알 nebulizer (성인)
 > ※ 중증 악화에서는 병용, 중등도 악화 또는 초기 SABA 반응 불충분 시 추가 고려
-> ※ ipratropium은 필요시 salbutamol 투여 때마다 함께 20~30분 간격으로 초기 최대 3회
+> ※ ipratropium의 반복 투여는 반응·응급 진료 지침 및 제품별 용법에 따름
 >
 > ▶COPD 악화 - SABA ± SAMA를 중증도·반응에 따라 조절
 > ipratropium 병용 시: 아트로벤트흡입액유디비 0.5 ㎎/2 ㎖ 1바이알 nebulizer
@@ -564,7 +567,7 @@ flowchart TD
 >
 > 약제 정보: <mark style="color:blue;">\[</mark>[<mark style="color:blue;">벤토린에보할러</mark>](https://www.health.kr/drug/A11ABBBBB1232)<mark style="color:blue;">]</mark> 100 ㎍/분무 · <mark style="color:blue;">\[</mark>[<mark style="color:blue;">벤토린네뷸</mark>](https://www.health.kr/drug/A11ABBBBB1231)<mark style="color:blue;">]</mark> 2.5 ㎎/2.5 ㎖ · <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아트로벤트흡입액유디비</mark>](https://www.health.kr/drug/A11ABBBBB1384)<mark style="color:blue;">]</mark> 0.5 ㎎/2 ㎖
 >
-> _✽ **흡입 용량·방법 :** 천식의 반복 흡입량은 GINA 2026의 의료진 감시하 급성 악화 치료 예시임 (<mark style="color:blue;">벤토린</mark> 제품의 통상 자가 사용량과 구분함). salbutamol pMDI는 매 분무 직전에 흔들고, spacer로 한 번에 1분무씩 흡입한 뒤 다음 분무를 시행. 네뷸라이저가 필요한 중증 상황이라면 해당 제형·용량으로 대체_
+> _✽ **흡입 용량·방법 :** 천식의 salbutamol 반복 흡입량은 GINA 2026의 의료진 감시하 급성 악화 치료 예시이며, ipratropium 네뷸라이저 성인 용량은 BTS/SIGN에 근거함 (<mark style="color:blue;">벤토린</mark> 제품의 통상 자가 사용량과 구분함). salbutamol pMDI는 매 분무 직전에 흔들고, spacer로 한 번에 1분무씩 흡입한 뒤 다음 분무를 시행. 네뷸라이저가 필요한 중증 상황이라면 해당 제형·용량으로 대체_
 >
 > _✽ **전신 스테로이드 병행 :** 천식 - 중등도 이상 급성 악화에서 전신 스테로이드 병행; COPD - 임상적으로 유의한 중등도·중증 악화에서 전신 스테로이드 단기 투여; 전신 스테로이드 용량·기간 및 상세 흡입 용량·반복 간격은_ [_천식_](../223_/071_-asthma.md)_/_[_COPD_](../223_/072_-copd.md) _챕터 참조_
 >
@@ -654,6 +657,7 @@ flowchart TD
 * \[ERS/ATS 2017] [Rochwerg B, et al. Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure. Eur Respir J. 2017;50(2):1602426.](https://doi.org/10.1183/13993003.02426-2016) - COPD 악화의 호흡성 산증과 급성 심인성 폐부종에서 NIV 적응증·환기 방식 확인
 * \[GOLD 2026] [Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease. 2026 Report.](https://goldcopd.org/2026-gold-report-and-pocket-guide/) - COPD 증상·악화 평가(ABE 분류)와 급성 악화 시 초기 관리
 * \[GINA 2026] [Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention. 2026.](https://ginasthma.org/2026-gina-strategy-report/) - 천식 악화의 중증도 평가·초기 치료와 의뢰 판단
+* [BTS/SIGN. Management of acute asthma in adults in hospital.](https://cprguidelines.eu/assets/posters/Special-13-BTS-SIGN-Asthma.pdf) - 성인 중증 급성 천식의 ipratropium 네뷸라이저 0.5 ㎎ 용량
 * \[AHA/ACC 2026] [Creager MA, et al. 2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults. Circulation. 2026;153:e977-e1051.](https://doi.org/10.1161/CIR.0000000000001415) - 성인 급성 폐색전증의 진단·위험 분류, 초기 치료와 입원·의뢰 판단
 * \[ASCIA 2026] [ASCIA. Guidelines for Acute Management of Anaphylaxis. 2026.](https://www.allergy.org.au/hp/anaphylaxis/acute-management-guidelines) - 에피네프린 즉시 투여·체위·마지막 투여 후 관찰 기준
 
@@ -705,6 +709,7 @@ flowchart TD
 * 갑자기 심한 호흡곤란이 발생하거나, 흉통·식은땀이 동반되는 경우
 * 입술이나 손발톱이 파랗게 변하는 경우 (청색증)
 * 앉아 있어도 숨이 차서 말하기 어려운 경우
+* 쉬고 있는데도 성인의 호흡수가 분당 30회 이상으로 계속 빠른 경우
 * 의식이 흐려지거나 기운이 없어 쓰러질 것 같은 경우
 * 팔다리에 힘이 빠지거나 말이 어눌해지면서 숨이 차는 경우
 * 최근 큰 수술·장기간 침상 안정 후 갑자기 숨이 차거나 흉통이 발생한 경우

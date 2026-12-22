@@ -544,8 +544,10 @@
 * 작용 : 점막 보호·재생 증진
 * 대상 : NSAID 투여 환자 (특히 위궤양·출혈 병력자에서 병용)
 * 부작용 : 설사, 복통
-* **misoprostol** : 200 ㎍ qid, 음식과 함께 복용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">싸이토텍</mark>](https://www.health.kr/drug/A11A4340A0040)<mark style="color:blue;">]</mark>
-  * 금기 : 임부 - 자궁수축·유산 위험. 임신 가능 여성은 투여 전 임신 배제 및 피임 등 허가사항 준수
+* **misoprostol** : 200 ㎍ qid, 식사 시와 취침 시 복용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">싸이토텍</mark>](https://www.health.kr/drug/A11A4340A0040)<mark style="color:blue;">]</mark>
+  * NSAID 유발 궤양 예방 목적의 사용에서 임부 또는 현재 임신하고 있을 가능성이 있는 여성은 투여 금기(자궁수축·유산 위험)
+  * 가임 여성은 NSAID 유발 궤양 고위험군에서 치료 시작 전 2주 이내 혈청 임신검사 음성 확인, 확실한 피임법 시행, 약제의 위해 및 피임 실패 등에 대한 구두·서면 경고 등 허가사항의 조건을 모두 충족할 때만 사용; 정상 월경 주기의 제2~3일에 투여 시작
+  * 설사를 줄이기 위해 식사 시와 취침 시 복용하며 마그네슘 함유 제산제 병용을 피함
 
 ### <mark style="color:orange;">기타 점막 보호제 (Mucosal protective agents)</mark>
 
