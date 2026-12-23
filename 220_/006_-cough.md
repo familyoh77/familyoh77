@@ -83,7 +83,7 @@
 
 ## <mark style="color:green;">지속되는 기침의 원인 질환들</mark>
 
-#### <mark style="color:$primary;">상기도기침증후군 (Upper airway cough syndrome)</mark>
+#### <mark style="color:$primary;">상기도기침증후군 (Upper airway cough syndrome)</mark> <a href="#uacs" id="uacs"></a>
 
 * 정의 : 비염·비부비동염 등 상기도 질환과 관련된 만성기침을 포괄하는 용어로, 과거의 후비루증후군(postnasal drip syndrome, PNDS)을 대체함
 * 기전 : 명확히 확립되지 않았으며, 상기도 염증, 후비루, 기침반사 과민성이 관여하는 것으로 추정됨
