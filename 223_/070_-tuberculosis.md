@@ -42,14 +42,15 @@
 ## <mark style="color:green;">임상 양상</mark>
 
 * 결핵 초기에는 무증상이 많음
-* 폐 증상 : 지속되는 기침, 수포음(rale), 호흡곤란(진행 시·흉수 발생 시), 객혈(공동 형성 시)
+* 폐 증상 : 지속되는 기침, 수포음(rale), 호흡곤란(진행 시·흉수 발생 시), 객혈(공동 형성 시) (☞ [객혈](../220_/008_-hemoptysis.md))
 * 전신 증상 : 발열, 야간 발한, 체중 감소, 무력감, 식욕 부진, 무통성 림프절 부종
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 대량 객혈 또는 급격히 진행하는 호흡부전  `공동성 폐결핵` `결핵 후 기관지 확장증`
+* 다량 객혈 또는 객혈과 기도 유지 곤란·저산소혈증·혈역학적 불안정 동반  `생명위협 객혈` `공동성 폐결핵` `결핵 후 기관지 확장증`
+* 급격히 진행하는 호흡부전
 * 극심한 두통, 의식 변화, 경부 강직, 광선 공포증  `결핵성 수막염`
 * 고열·전신 소모와 흉부 X선의 미만성 좁쌀 음영  `속립성 결핵`
 * 심낭 삼출과 저혈압·경정맥 팽대 등 쇼크 전구 증상  `결핵성 심낭염` `심장눌림증`
@@ -58,6 +59,8 @@
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
+* **(당일)** 증상(발열·야간 발한·체중 감소 등)과 위험인자(결핵 접촉·과거 결핵·면역억제 등)를 종합하여 활동성 폐결핵이 의심됨  `폐결핵`
+* **(당일)** 새로 발생한 소량 객혈·혈담  `공동성 폐결핵` `결핵 후 기관지 확장증` `폐암`
 * **(당일)** 간염 증상을 동반한 ALT ≥3×ULN 또는 증상 없는 ALT ≥5×ULN, 황달  `약물 유발 간손상`
 * **(당일)** 시력 저하·색각 변화·중심 암점  `ethambutol 시신경병증`
 * 치료 4개월 이후 배양 양성, 이전 치료 실패력 또는 RIF 내성 검출  `치료 실패` `MDR/RR-TB`
@@ -66,7 +69,7 @@
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 2주 이상 지속되는 원인 불명의 기침  `폐결핵`
+* 다른 경고 소견 없이 원인 불명으로 2주 이상 지속되는 기침  `폐결핵`
 * 치료 2개월 시점의 객담 배양 양성 지속  `치료 반응 지연` `약제 내성`
 * 간염 증상 없는 ALT ＜5×ULN의 경도 상승 또는 경미한 위장 증상  `항결핵제 간독성`
 * 치료 종결 후 지속되는 호흡곤란·객담·반복 감염  `결핵 후 폐 질환`
@@ -299,7 +302,7 @@ graph TD
 
 **Rifampicin의 주요 약물상호작용**
 
-<table data-search="false"><thead><tr><th width="259">약제</th><th width="161">상호작용 결과</th><th>임상적 주의사항</th></tr></thead><tbody><tr><td><strong>DOAC</strong> (rivaroxaban, apixaban)</td><td>노출량 현저히 감소</td><td>병용을 피하고 대체 항응고 전략을 검토</td></tr><tr><td><strong>tacrolimus / cyclosporine</strong></td><td>농도 현저히 감소</td><td>이식 거부 위험; 전문가 협진과 치료약물농도 모니터링 필요</td></tr><tr><td><strong>Azole 항진균제</strong></td><td>성분별 노출량 감소</td><td>병용 가능 여부와 대체제를 성분별로 확인</td></tr><tr><td><strong>HIV 항레트로바이러스제</strong></td><td>요법별로 상호작용 상이</td><td>항레트로바이러스 요법과 rifamycin 선택·용량을 감염 전문가와 조정</td></tr><tr><td><strong>호르몬 피임제</strong></td><td>피임 효과 감소</td><td>비호르몬성 또는 추가 피임법 사용</td></tr><tr><td><strong>warfarin</strong></td><td>항응고 효과 감소</td><td>INR을 면밀히 추적하고 용량 조정</td></tr><tr><td><strong>일부 혈당강하제·CCB·항경련제</strong></td><td>약효 감소 가능</td><td>약제별 상호작용 확인 및 임상 지표 모니터링</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="259">약제</th><th width="161">상호작용 결과</th><th>임상적 주의사항</th></tr></thead><tbody><tr><td><strong>DOAC</strong> (rivaroxaban, apixaban)</td><td>노출량 현저히 감소</td><td>병용을 피하고 대체 항응고 전략을 검토</td></tr><tr><td><strong>tacrolimus / cyclosporine</strong></td><td>농도 현저히 감소</td><td>이식 거부 위험; 전문가 협진과 치료약물농도 모니터링 필요</td></tr><tr><td><strong>Azole 항진균제</strong></td><td>성분별 노출량 감소</td><td>병용 가능 여부와 대체제를 성분별로 확인</td></tr><tr><td><strong>HIV 항레트로바이러스제</strong></td><td>요법별로 상호작용 상이</td><td>항레트로바이러스 요법과 rifamycin 선택·용량을 감염 전문가와 조정</td></tr><tr><td><strong>호르몬 피임제</strong></td><td>피임 효과 감소</td><td>비호르몬성 또는 추가 피임법 사용</td></tr><tr><td><strong>warfarin</strong></td><td>항응고 효과 감소</td><td>INR을 면밀히 추적하고 용량 조정</td></tr><tr><td><strong>일부 혈당강하제·CCB·항경련제</strong></td><td>약효 감소 가능</td><td>약제별 상호작용 확인 및 임상 지표 모니터링</td></tr><tr><td><strong>전신 스테로이드</strong> (prednisolone 등)</td><td>노출량 현저히 감소</td><td>천식·COPD 악화, 부신기능저하 등에서 치료 반응을 확인하고 용량 조정 검토</td></tr><tr><td><strong>theophylline</strong></td><td>농도 감소</td><td>혈중 농도와 증상을 추적하여 용량 조정; RIF 중단 후에는 농도 상승에 주의</td></tr><tr><td><strong>nirmatrelvir/ritonavir</strong> <mark style="color:blue;">[팍스로비드]</mark></td><td>농도 현저히 감소, 항바이러스 효과 상실 가능</td><td>병용 금기; RIF 중단 직후에도 효소 유도가 남으므로 다른 코로나19 치료제 검토</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">Ethambutol (EMB)</mark>
 
@@ -871,7 +874,7 @@ graph TD
 * **간독성** - 황달·짙은 소변·극심한 피로는 즉시 내원, 기준에 해당하는 간손상은 간독성 약제를 즉시 보류; 치료 기간 중 금주
 * **EMB 시신경병증** - 시력 저하·색각 변화는 EMB를 즉시 중단하고 당일 안과 평가
 * **중증 피부 반응** - 전신 발진·점막 침범은 즉시 내원; 호흡곤란, 물집·피부 벗겨짐이 동반되면 즉시 응급실
-* **RIF 상호작용** - 처방약·일반약·건강기능식품 모두 확인; 호르몬 피임제(추가 또는 대체 피임법 상의)·항응고제·이식 면역억제제 등 새 약의 시작·중단 전 확인
+* **RIF 상호작용** - 처방약·일반약·건강기능식품 모두 확인; 호르몬 피임제(추가 또는 대체 피임법 상의)·항응고제·이식 면역억제제·스테로이드·theophylline·<mark style="color:blue;">\[팍스로비드]</mark> 등 새 약의 시작·중단 전 확인
 * **RIF 체액 변색** - 소변·눈물·땀이 오렌지색으로 변하는 것은 정상; 소프트 콘택트렌즈는 착색되므로 착용을 피함
 * **pyridoxine** - 당뇨병, 임신, 영양실조, 알코올 남용, 고령, 만성콩팥병 등 위험군에서 INH 복용 시 25\~50 ㎎/d 병용(말초신경염 예방)
 * **복약 지원 제도** - 보건소의 DOT(직접 복약 확인 치료)와 치료 관련 지원 안내
@@ -943,6 +946,10 @@ graph TD
 * 기침할 때 피가 많이 나옴
 * 숨쉬기가 갑자기 힘들어짐
 * 심한 두통과 함께 의식이 흐려지거나 목이 뻣뻣해짐
+
+#### <mark style="color:$primary;">이럴 때는 당일 진료를 받으세요</mark>
+
+* 적은 양이라도 가래에 피가 새로 섞여 나옴
 
 #### <mark style="color:$primary;">가족과 주변 분들께</mark>
 

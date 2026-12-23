@@ -59,7 +59,7 @@
 •천식 진료지침 6차 개정. 대한결핵및호흡기학회 (2026)\
 •Interpretation of exhaled nitric oxide levels (FeNO) for clinical applications. ATS (2011)\
 •Exercise-induced bronchoconstriction. ATS (2013)\
-•Global strategy for the diagnosis management and prevention of COPD. GOLD guideline (2026)\
+•Global strategy for the diagnosis management and prevention of COPD. GOLD guideline (2027)\
 •Joint statement on the use of spirometry to define airflow obstruction and diagnose COPD. GOLD/GLI (2026)\
 •COPD 진료지침 개정판. 대한결핵및호흡기학회 (2024)\
 •Chronic obstructive pulmonary disease in over 16s: diagnosis and management. NICE NG115 (2018)\

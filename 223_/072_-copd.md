@@ -40,7 +40,7 @@
 ## <mark style="color:green;">임상 양상</mark>
 
 * 핵심 양상 : 호흡곤란, 활동 제한 &/or 기침(± 가래); 급성 악화 가능
-* 호흡곤란 : 점차 악화, 활동 시 악화, 지속적; pursed-lip breathing(오므린 입술 호흡), 부호흡근 사용, 호흡음 감소, 쌕쌕거림
+* 호흡곤란 : 점차 악화, 활동 시 악화, 지속적; pursed-lip breathing(오므린 입술 호흡), 보조호흡근 사용, 호흡음 감소, 쌕쌕거림
 * 만성 기침 (초기에는 아침 기상 시 심함) ± 가래
 * 과팽창 : 타진 시 폐 울림 증가, 흉부 전후 직경 증가(barrel chest, protruding abdomen), 횡격막 flattening
 * 중심부 청색증(빈호흡, 빈맥 동반), 중심 정맥압 상승, 말초 부종 및 우측 심부전
@@ -52,18 +52,24 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* SpO₂가 평소보다 현저히 감소하면서 심한 호흡곤란·호흡 노력 증가, 새로 발생하거나 악화된 중심부 청색증  `급성 호흡부전`
+* 성인에서 안정 시 지속되는 빈호흡(RR ≥30회/분)  `급성 호흡부전` `폐렴`
+* 새로 확인된 안정 시 SpO₂ ＜90% 또는 빠르게 악화하는 저산소혈증  `급성 호흡부전`
+  * 만성 저산소혈증·재택 산소치료 환자는 평소보다 현저히 저하되거나 평소 산소 유량으로 목표 SpO₂를 유지하지 못하는 경우
+* 심한 호흡곤란·호흡 노력 증가, 또는 새로 발생하거나 악화된 중심부 청색증  `급성 호흡부전`
 * 의식 혼탁·심한 졸림 또는 혼수  `고탄산혈증`  `환기부전`
 * 혈역학적 불안정, 쇼크, 지속되는 압박성 흉통 또는 갑작스러운 흉통과 심한 호흡곤란  `패혈증`  `급성 관상동맥증후군`  `폐색전증`  `기흉`
-* 다량 객혈 또는 객혈과 저산소증·혈역학적 이상 동반  `대량 객혈`
-* 급성 호흡성 산증 또는 중증 저산소혈증을 동반한 악화  `중증 ECOPD`
+* 다량 객혈 또는 객혈과 저산소혈증·혈역학적 이상 동반  `생명위협 객혈`
+* 급성 호흡성 산증을 동반한 악화  `중증 ECOPD`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* 휴식 시 호흡곤란의 뚜렷한 악화, 평소보다 새로 감소한 산소포화도  `ECOPD`  `폐렴`
+* 휴식 시 호흡곤란의 뚜렷한 악화  `ECOPD`  `폐렴`
+* 즉각 조치 기준에 해당하지 않으나 새로 확인된 안정 시 SpO₂ 90\~92% 또는 평소보다 ＞3%p 저하  `ECOPD` `폐렴`
 * 새로 발생한 말초 부종, 심부전·부정맥 의심 소견  `우심부전`  `심부전`  `부정맥`
 * 초기 SABA/SAMA 치료에 반응하지 않거나 빠르게 다시 악화  `ECOPD`  `폐렴`  `심부전`  `폐색전증`
+* 초기 치료 48\~72시간 후에도 호전이 없거나 악화  `치료 실패` `폐렴` `내성균`
 * 새로 발생한 소량 객혈  `폐암`  `폐결핵`  `기관지확장증`
+* 증상(발열·야간 발한·체중 감소 등)과 위험인자(결핵 접촉·과거 결핵·면역억제 등)를 종합하여 활동성 폐결핵이 의심됨  `폐결핵`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
@@ -119,7 +125,7 @@
 <table><thead><tr><th width="176.4705810546875">혈중 호산구 (cells/㎕)</th><th width="194.11767578125">ICS 악화 예방 효과 가능성</th><th>임상적 의미</th></tr></thead><tbody><tr><td><strong>＜100</strong></td><td>낮음</td><td>ICS 추가 효과가 거의 없을 가능성; 세균 감염·폐렴 위험인자도 함께 평가</td></tr><tr><td><strong>100~299</strong></td><td>연속적으로 증가</td><td>LABA+LAMA 치료 중 악화가 발생하면 ICS 추가 고려</td></tr><tr><td><strong>≥300</strong></td><td>가장 높음</td><td>Group E 초치료로 triple therapy 고려; ICS 중단 시 악화 위험 증가</td></tr></tbody></table>
 
 * 산소화 및 환기 : pulse oximetry(SpO₂); SpO₂ ≤92%이거나 호흡부전·우심부전이 의심되면 ABG(PaO₂, PaCO₂, pH) 고려
-  * 야간 저산소증이 의심되는 경우 수면 중 평가
+  * 야간 저산소혈증이 의심되는 경우 수면 중 평가
 * 흉부 X선 : hyperinflation, vascular marking 감소/bullae (emphysema), thickened bronchial marking (chronic bronchitis)
   * 특이적이지 않음, 다른 질환 감별에 이용
 * chest CT : GOLD는 가능하면 모든 COPD 환자에서 1회 이상 흡기·호기 비조영 흉부 CT를 고려하도록 제안함 - 폐기종 범위·분포, 기관지확장증·점액전·기관지벽 비후, 간질성 폐이상, 관상동맥 석회화·골밀도 저하 등 동반 질환 평가 <mark style="color:$info;">\[GOLD 2027]</mark>. 실제 시행은 증상·악화 병력·동반 질환, 방사선 노출과 비용·급여 여부 등 임상 상황을 고려하여 결정함. CT가 진단 시 폐활량검사를 대체하지는 않음
@@ -137,7 +143,7 @@
   * 연령·성별·신장·검사 코스·산소 사용의 영향을 받으므로 단일 절대 절단값보다 기준 예측치와 환자 내 변화를 함께 해석
 * 1분 앉았다 일어서기 검사(1-min STS) : 의자에서 1분간 일어선 횟수로 기능을 평가하는 간단한 검사로, 외래에서 시행 가능함(최소 임상 의미 차이 3회)
 * 신체 활동 평가 : "하루에 빠르게 걷는 시간이 몇 분입니까?"에 30분 미만이면 신체 활동 부족 가능성이 높음
-* CBC : 악화 시 WBC↑(neutrophilia), 만성 저산소증 시 RBC↑
+* CBC : 악화 시 WBC↑(neutrophilia), 만성 저산소혈증 시 RBC↑
 * 가래 염색/배양 검사 : 세균 감염 감별 및 항생제 반응 불량 시 대비하여 고려
 
 ### <mark style="color:orange;">환자 평가</mark>
@@ -219,7 +225,7 @@ GOLD grade는 기류 폐쇄 정도와 예후 평가에 사용하며 약물 치�
 * 비-약물 치료 : 금연, 적절한 영양 및 수분 공급, 활동적 생활 및 운동, 적정 체중 유지, 백신 접종 (인플루엔자, 폐렴구균, RSV, Tdap, 대상포진, COVID-19), 호흡 재활 치료 (Group B, E)
 * 약물 치료 : 기본 치료제 - 흡입 기관지확장제
 * 저산소혈증 시 산소치료 적응증 평가. 급성 악화에서는 고탄산혈증 위험을 고려하여 일반적으로 목표 SpO₂ 88\~92%로 조절하고, 안정기 장기 산소치료는 별도 기준에 따라 처방
-* 폐쇄수면무호흡 동반 시 지속양압(CPAP) 치료
+* 폐쇄성 수면무호흡증 동반 시 지속양압(CPAP) 치료
 * 자가 관리 교육 : 위험인자 관리, 흡입제 사용 교육, 급성 악화 시 대응 요령
 
 #### <mark style="color:$primary;">약물 치료 단계적 접근 (Escalation Ladder)</mark>
@@ -269,13 +275,13 @@ GOLD grade는 기류 폐쇄 정도와 예후 평가에 사용하며 약물 치�
 
 #### <mark style="color:$primary;">장기 산소치료</mark>
 
-* 적응증 : 안정 상태에서 PaO₂ ≤55 ㎜Hg 또는 SaO₂ ≤88%(3주에 걸쳐 2회 확인); 또는 PaO₂ 55\~60 ㎜Hg 또는 SaO₂ 88%이면서 폐고혈압, 말초 부종을 동반한 우심부전, 또는 적혈구증가증(Hct ＞55%)이 있는 경우
+* 적응증 : 안정 상태에서 PaO₂ ≤55 ㎜Hg 또는 SaO₂ ≤88%(3주에 걸쳐 2회 확인); 또는 PaO₂ 56\~59 ㎜Hg 또는 SaO₂ 89%이면서 폐고혈압, 말초 부종을 동반한 우심부전, 또는 적혈구증가증(Hct ≥55%)이 있는 경우 <mark style="color:$info;">\[ATS 2020]</mark>
 * 하루 ≥15시간 사용 시 생존율 향상
 * 산소 유량은 휴식·수면·활동 시 필요량에 맞춰 개별 처방하고, 안정기에 시작한 경우 60\~90일에 실내공기 및 처방 산소 유량에서 ABG 또는 산소포화도로 적응증과 처방 유량을 재평가
 * 악화 후 가정 산소치료를 새로 시작한 경우에는 1\~4주 및 12\~16주에 산소 필요성과 처방을 재평가함 <mark style="color:$info;">\[GOLD 2027]</mark>
 * 중등도 휴식 저산소혈증이나 운동 시 중등도 탈포화만 있는 경우 장기 산소치료가 생존·입원을 개선하지 못하므로 일률적으로 처방하지 않음. 운동 시 중증 저산소혈증의 이동용 산소는 별도로 평가함 <mark style="color:$info;">\[N Engl J Med 2016; ATS 2020]</mark>
 * 비-침습 양압 환기(NIV) : 최근 입원 후에도 현저한 주간 고탄산혈증이 지속되는 등 선택된 중증 COPD 환자에서 전문의 평가 후 고려. 환자 선정과 적절한 환기압 설정이 중요
-  * 입원 악화 중의 고탄산혈증은 회복기에 호전될 수 있으므로 급성기 해소 후 2\~4주에 PaCO₂를 재평가하고, 장기 NIV 시작 전 폐쇄수면무호흡을 평가함. 단, 입원 중 NIV를 이탈하지 못하는 환자는 장기 NIV 전환을 별도로 판단함 <mark style="color:$info;">\[ATS 2020]</mark>
+  * 입원 악화 중의 고탄산혈증은 회복기에 호전될 수 있으므로 급성기 해소 후 2\~4주에 PaCO₂를 재평가하고, 장기 NIV 시작 전 폐쇄성 수면무호흡증을 평가함. 단, 입원 중 NIV를 이탈하지 못하는 환자는 장기 NIV 전환을 별도로 판단함 <mark style="color:$info;">\[ATS 2020]</mark>
 
 #### <mark style="color:$primary;">Frailty 및 Sarcopenia 관리</mark>
 
@@ -286,7 +292,7 @@ GOLD grade는 기류 폐쇄 정도와 예후 평가에 사용하며 약물 치�
 #### <mark style="color:$primary;">기타 비-약물 치료</mark>
 
 * 영양 : 충분한 단백질 섭취와 근감소증 예방이 최우선; 저체중 환자에서 전반적 영양 보충 권고. 고지방/저탄수화물 식이는 CO₂ 생성 감소 이론적 근거가 있으나 임상 실용성은 제한적임
-* 수면 : 충분한 수면, 폐쇄수면무호흡 동반 시 CPAP
+* 수면 : 충분한 수면, 폐쇄성 수면무호흡증 동반 시 CPAP
 
 ### <mark style="color:orange;">비-약물 치료 Follow-up</mark>
 
@@ -331,6 +337,7 @@ GOLD grade는 기류 폐쇄 정도와 예후 평가에 사용하며 약물 치�
   * 주요 금기 : 성분·교감신경흥분성 아민류 과민증, 비후성 심근병증
 * 흡입 SABA : salbutamol
 * 흡입 LABA : 1일 2회 - formoterol, salmeterol; 1일 1회 - indacaterol, olodaterol, vilanterol
+* salmeterol 함유 흡입제는 <mark style="color:blue;">팍스로비드</mark>와 병용하지 않음. 흡입 스테로이드는 임의로 중단하지 않고 성분별 상호작용을 확인함 (☞ [코로나19](070_1_-covid-19.md))
 
 <table><thead><tr><th width="74">분류</th><th width="263">성분명 [상품명]</th><th width="294">흡입제 용량</th><th width="101">작용 시간(hr)</th></tr></thead><tbody><tr><td><strong>SABA</strong></td><td>salbutamol <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB1232"><mark style="color:blue;">벤토린 에보할러</mark></a><mark style="color:blue;">]</mark></td><td>100 ㎍/puff 1~2 puffs prn<br>외래 자가 사용: 24시간 최대 8회 분무</td><td>4~6</td></tr><tr><td><strong>LABA</strong></td><td>indacaterol <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2010082700002"><mark style="color:blue;">온브리즈 흡입용캡슐</mark></a><mark style="color:blue;">]</mark></td><td>150 또는 <a href="https://www.health.kr/drug/2010082700003">300</a> ㎍/C qd</td><td>24</td></tr></tbody></table>
 
@@ -572,10 +579,11 @@ flowchart TD
 
 * 정의 : 호흡곤란 &/or 기침·가래가 14일 이내에 걸쳐 악화되는 사건. 빈호흡·빈맥을 동반할 수 있으며, 감염·대기 오염 등 기도 손상에 따른 국소·전신 염증 증가와 흔히 관련됨
 * 원인 : 기도 감염(가장 흔함 - 바이러스·세균 혼합), 대기 오염, 순응도 저하
+  * 유행 상황과 노출력을 고려하여 인플루엔자·코로나19 검사를 시행함. 만성 폐질환자는 인플루엔자 고위험군이므로, 임상적으로 의심되면 검사 결과를 기다리지 않고 항바이러스제를 시작함 (☞ [인플루엔자](069_-influenza.md), [코로나19](070_1_-covid-19.md))
 
 ### <mark style="color:orange;">증상</mark>
 
-* 호흡곤란 악화, 기침 증가, 가래 양 증가, 가래 색 변화(화농성), 부호흡근 사용, paradoxical chest wall movement, 청색증 발생 또는 악화, 말초 부종, 정신 상태 악화
+* 호흡곤란 악화, 기침 증가, 가래 양 증가, 가래 색 변화(화농성), 보조호흡근 사용, paradoxical chest wall movement, 청색증 발생 또는 악화, 말초 부종, 정신 상태 악화
 
 ### <mark style="color:orange;">중증도 분류</mark>
 
@@ -655,7 +663,7 @@ flowchart TD
 
 * amoxicillin : 500 ㎎ tid ×5일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">파목신</mark>](https://www.health.kr/drug/A11A0570A0284)<mark style="color:blue;">]</mark>
 * doxycycline : 첫날 100 ㎎ bid, 이후 100 ㎎ qd × 4일(총 5일) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark>
-  * 중증 감염에서의 100 ㎎ bid 유지와 구분하고 임부·수유부·12세 미만 등 금기를 확인함
+  * 중증 감염에서의 100 ㎎ bid 유지와 구분하고 신부전·임부·수유부·12세 미만 등 금기를 확인함
 * clarithromycin : 500 ㎎ bid ×5일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">클래리시드</mark>](https://www.health.kr/drug/A11ABBBBB1594)<mark style="color:blue;">]</mark>
   * 신기능에 따른 감량, QT 연장 위험 및 병용약 상호작용을 확인. 특히 simvastatin 등 병용금기 약제 확인
 
@@ -668,8 +676,11 @@ flowchart TD
 * sulfamethoxazole/trimethoprim : 800/160 ㎎(2T) bid ×5일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">셉트린</mark>](https://www.health.kr/drug/A11A0500A0065)<mark style="color:blue;">]</mark>
   * 유익성에 대한 세균학적 증거가 있는 경우 고려
 * levofloxacin : 다른 권장 항생제가 부적절한 경우에만 선택
+  * 결핵 진단을 지연시킬 수 있으므로 투여 전 결핵 가능성을 평가함
   * 건·근골격계, 말초신경 및 중추신경계의 중대하고 지속될 수 있는 이상반응에 주의
+  * 전신 스테로이드와의 병용은 건염·건파열 위험을 높이므로 피함; 고령자·신기능 저하 환자에서 특히 주의
   * 500 ㎎ qd ×5일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">크라비트</mark>](https://www.health.kr/drug/A11AOOOOO7621)<mark style="color:blue;">]</mark> (허가 투여기간은 만성 기관지염의 급성 세균성 악화에서 7일)
+  * 신기능 조정(500 ㎎ 요법) : CrCl 20\~80 ㎖/min은 초회 500 ㎎ 후 [250 ㎎](https://health.kr/drug/A11AOOOOO7622) q24h, 10\~19 ㎖/min 또는 혈액·복막투석은 초회 500 ㎎ 후 250 ㎎ q48h
 
 **IV**
 
@@ -692,7 +703,7 @@ flowchart TD
     Severity --> Moderate["중등증<br/>5개 임상 항목 중 ≥3개<br/>중증 혈액가스 기준 없음"]
     Severity --> Severe["중증<br/>중등증과 같은 임상 항목<br/>+ ABG<br/>(PaO₂ ≤60 ㎜Hg)<br/>또는<br/>(PaCO₂ ＞45 ㎜Hg<br/>및 pH ＜7.35)<br/>두 조건의 동반도 가능"]
     Mild --> OutTx["외래 치료 가능<br/>SABA ± SAMA<br/>전신 스테로이드는<br/>유의한 악화 시<br/>항생제는 적응 시<br/>48~72시간 내 반응 확인"]
-    Moderate --> HospTx["응급실/입원 필요성 평가<br/>SABA ± SAMA<br/>O₂ → SpO₂ 88~92%<br/>prednisone 40 ㎎ × 5일<br/>항생제 (적응 시)<br/>심한 저산소혈증·<br/>호흡 노력 증가가 지속되면<br/>환기보조 및 중환자실<br/>치료 필요성 평가"]
+    Moderate --> HospTx["응급실/입원 필요성 평가<br/>SABA ± SAMA<br/>O₂ → SpO₂ 88~92%<br/>prednisolone 40 ㎎ × 5일<br/>항생제 (적응 시)<br/>심한 저산소혈증·<br/>호흡 노력 증가가 지속되면<br/>환기보조 및 중환자실<br/>치료 필요성 평가"]
     Severe --> SevereTx["응급실/중환자실 평가<br/>SABA ± SAMA,<br/>전신 스테로이드<br/>조절 산소치료 및<br/>항생제(적응 시)"]
     SevereTx --> NIVcheck["NIV 적응증 및<br/>적용 가능성 평가"]
     NIVcheck -- "적응증 있고 적용 가능" --> NIV["NIV 적용 및<br/>면밀한 재평가<br/>호흡성 산증·호흡 노력·<br/>산소화 평가"]
@@ -739,7 +750,7 @@ flowchart TD
   * 증상, 악화, 치료 효과·부작용, 흡입기 사용, 순응도, 생활 습관 및 위험 요인 점검
 * 폐렴 또는 다른 합병증이 의심되거나 증상과 폐기능이 불일치하면 흉부 X선 또는 필요시 chest CT 시행
 * 가정 산소치료 시 pulse oximetry와 임상 상태를 모니터링하고, 장기 산소치료 항목의 일정에 따라 산소 필요성과 처방 유량을 재평가
-  * 가정 산소치료 : 만성 중증 휴식 저산소증이 있는 환자에서 장기 공급(≥15시간/일) 시 생존율 향상 효과
+  * 가정 산소치료 : 만성 중증 휴식 저산소혈증이 있는 환자에서 장기 공급(≥15시간/일) 시 생존율 향상 효과
 * 연 1회 이상 spirometry 시행
 * 심혈관 질환, 골다공증, 우울증, 폐암 동반 시 예후 불량
 
@@ -853,7 +864,7 @@ J42(상세불명의 만성 기관지염)는 비폐쇄성 만성 기관지염에�
 * **전신 스테로이드 단기 요법** - 1일 용량을 아침 식후 복용; 통상 5일 요법은 감량 없이 종료 가능하나 최근 반복 투여·장기 복용·부신기능저하 위험은 별도 평가; 혈당 상승(당뇨병 환자 주의), 수면장애·기분 변화 안내
 * **항생제** - 처방 용량·기간 준수, 남은 약을 다음 악화 때 임의 복용 금지; 2\~3일 내 호전이 없거나 악화되면 재평가
   * 심한 설사·혈변·황달·실신/심계항진은 즉시 연락; 호흡곤란·안면부종 등 중증 알레르기 반응은 응급 평가
-* **가정 산소** - 처방 유량과 사용시간 준수, 임의로 유량을 높이지 않음; 산소포화도 저하, 졸림·의식 변화·심한 호흡곤란은 즉시 진료; 사용 공간의 금연·화기 금지
+* **가정 산소** - 처방 유량과 사용시간 준수, 임의로 유량을 높이지 않음; 처방 유량에서도 목표 산소포화도를 유지하지 못함, 졸림·의식 변화·심한 호흡곤란은 즉시 진료; 사용 공간의 금연·화기 금지
 * **roflumilast** <mark style="color:blue;">\[닥사스]</mark> - 복용 초기 설사·구역이 흔함, 체중 정기 측정; 유의한 체중 감소, 심한 복통, 새로 생기거나 악화된 불면·불안·우울·자살 생각은 즉시 알림
 * **theophylline** - 유효 농도와 독성 농도의 차이가 적어 임의 용량 변경 금지; clarithromycin·erythromycin·ciprofloxacin 등과 상호작용하고, 금연 시 청소율이 감소할 수 있음
 
@@ -959,7 +970,7 @@ J42(상세불명의 만성 기관지염)는 비폐쇄성 만성 기관지염에�
 
 #### <mark style="color:$primary;">악화 시 연락하거나 즉시 내원해야 하는 증상</mark>
 
-평소보다 숨이 차거나 가래가 늘고 누렇거나 푸르게 변하면 당일 주치의에게 연락하세요. 응급 흡입제에도 호전되지 않는 심한 호흡곤란, 입술이 파래짐, 의식이 흐려짐, 흉통 또는 실신이 있으면 즉시 119를 부르거나 응급실로 가세요.
+평소보다 숨이 차거나 가래가 늘고 누렇거나 푸르게 변하면 당일 주치의에게 연락하세요. 응급 흡입제에도 호전되지 않는 심한 호흡곤란, 입술이 파래짐, 의식이 흐려짐, 흉통 또는 실신이 있거나, 쉬면서 다시 재어도 산소포화도가 90% 미만이면(평소에도 낮은 분은 평소보다 뚜렷이 떨어졌거나 정해진 산소 유량으로 목표 수치가 유지되지 않으면) 즉시 119를 부르거나 응급실로 가세요.
 
 #### <mark style="color:$primary;">규칙적인 운동을 하세요</mark>
 
@@ -967,4 +978,4 @@ J42(상세불명의 만성 기관지염)는 비폐쇄성 만성 기관지염에�
 
 #### <mark style="color:$primary;">악화 행동 계획 (Exacerbation Action Plan)</mark>
 
-<table><thead><tr><th width="120">단계</th><th width="280">상황</th><th>행동</th></tr></thead><tbody><tr><td><strong>🟡 주의</strong></td><td>평소보다 숨이 더 차거나 가래가 늘고 색이 변할 때</td><td>응급 흡입제를 처방된 행동계획에 따라 사용하고 당일 주치의에게 연락. 서면 계획 없이 스테로이드·항생제를 임의로 시작하지 않음</td></tr><tr><td><strong>🔴 즉시 내원/119</strong></td><td>응급 흡입제에도 숨이 매우 차거나 입술이 파래지고, 흉통·실신 또는 의식 혼미가 있을 때</td><td>즉시 응급실 방문 또는 119 호출</td></tr></tbody></table>
+<table><thead><tr><th width="120">단계</th><th width="280">상황</th><th>행동</th></tr></thead><tbody><tr><td><strong>🟡 주의</strong></td><td>평소보다 숨이 더 차거나 가래가 늘고 색이 변할 때</td><td>응급 흡입제를 처방된 행동계획에 따라 사용하고 당일 주치의에게 연락. 서면 계획 없이 스테로이드·항생제를 임의로 시작하지 않음</td></tr><tr><td><strong>🔴 즉시 내원/119</strong></td><td>응급 흡입제에도 숨이 매우 차거나 입술이 파래지고, 흉통·실신 또는 의식 혼미가 있을 때, 또는 산소포화도가 90% 미만일 때(평소에도 낮은 분은 평소보다 뚜렷이 떨어졌을 때)</td><td>즉시 응급실 방문 또는 119 호출</td></tr></tbody></table>

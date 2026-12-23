@@ -37,7 +37,7 @@
 * 영양 결핍, 면역저하
 * 집단생활
 * 고령(특히 ≥65세)
-* 최근 항생제 치료, PPI 장기 복용
+* 최근 항생제 치료, PPI 장기 복용, 흡입 스테로이드(ICS) 사용(특히 COPD 환자)
 * 기저 질환 : 만성 폐질환(천식, COPD, 기관지확장증), 흡인 위험(삼킴곤란, GERD), 만성 심/신/간 질환, 당뇨병, 신경계 질환, 알코올 남용, 무비증, 악성 종양
 
 ## <mark style="color:green;">임상 양상</mark>
@@ -68,25 +68,28 @@
 <mark style="color:$danger;">**즉각 조치**</mark>
 
 * 호흡수 ≥30/분, 늑간 함몰, 청색증  `중증 폐렴` `호흡부전`
-* SpO₂ ＜90%  `저산소혈증`
+* 새로 확인된 안정 시 SpO₂ ＜90% 또는 빠르게 악화하는 저산소혈증(만성 저산소혈증·재택 산소치료 환자는 평소 수치와 비교)  `급성 호흡부전`
 * 수축기혈압 ＜90 ㎜Hg 또는 심박수 ≥125/분  `패혈증` `패혈성 쇼크`
 * 의식 저하 또는 혼란  `중증 폐렴` `패혈증`
+* 객혈 + 기도 유지 곤란·저산소혈증·혈역학적 불안정 또는 지속적 다량 출혈  `생명위협 객혈`
 * 치료 중 호흡곤란·산소화·의식·혈압이 악화됨  `치료 실패` `중증 폐렴`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* **(당일)** SpO₂ 90\~92% 또는 기저치보다 의미 있는 저하  `저산소혈증`
+* **(당일)** 즉각 조치 기준에 해당하지 않으나 새로 확인된 안정 시 SpO₂ 90\~92% 또는 평소보다 의미 있는 저하  `저산소혈증`
 * **(당일)** CRB-65 ≥2점 또는 PSI ≥91점  `중등증 이상 폐렴`
 * **(당일)** 치료 48\~72시간 후에도 뚜렷한 호전이 없음  `치료 실패` `농흉` `진단 오류`
-* **(당일)** 흉막성 흉통과 빈맥이 있으나 CXR 소견이 경미함  `폐색전증`
+* **(당일)** 즉각 조치 소견 없이 흉막성 흉통과 빈맥이 있으나 CXR 소견이 경미함  `폐색전증`
 * **(당일)** 심한 구토, 경구 섭취 곤란, 탈수  `경구 치료 실패`
 * **(당일)** 흉부 X선상 다엽 침범 또는 흉막 삼출  `중증 폐렴` `농흉`
+* **(당일)** 새로 발생한 소량 객혈·혈담  `폐결핵` `폐암` `폐색전증`
+* **(당일)** 증상(발열·야간 발한·체중 감소 등), 위험인자(결핵 접촉·과거 결핵·면역억제 등)와 상엽 공동 등 영상 소견을 종합하여 활동성 폐결핵이 의심됨  `폐결핵`
 * CRB-65 1점 또는 PSI 71\~90점이면서 산소화·경구 섭취·돌봄 여건이 불확실함  `중등증 폐렴`
 * 고령(≥65세) 또는 면역저하 환자의 중등증 이상 증상  `중증 폐렴`
-* 2주 이상 기침, 체중 감소, 야간 발한, 상엽 공동  `폐결핵`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
+* 다른 경고 소견 없이 원인 불명으로 2주 이상 지속되는 기침  `폐결핵`
 * 임상·영상학적 호전 후 같은 부위 또는 다른 부위에 폐렴이 반복됨  `기관지 폐쇄` `흡인` `면역저하`
 
 ## <mark style="color:green;">진단</mark>
@@ -203,7 +206,7 @@ flowchart TD
 * 외래에서는 BUN을 제외한 CRB-65를 활용할 수 있고, 검사 가능한 경우 CURB-65 또는 PSI를 적용
 * 점수는 임상 판단·산소화·경구 섭취 가능성·돌봄 여건을 대체하지 않음
 * 배점 : 각 항목에 1점씩 부여
-* CRB-65 판정 및 조치
+* CRB-65 판정 및 조치 (중증도 점수와 관계없이 Red Flags의 즉각 조치 항목을 우선 적용)
   * 0점 = 대체로 외래 치료
   * 1점 = 산소화·경구 섭취·동반 질환·돌봄 여건을 평가하여 외래 치료(악화 시 재방문 기준 안내) 또는 당일 병원 평가 결정; 연령만으로 1점인 안정된 환자를 일률적으로 의뢰하지 않음
   * 2점 = 당일 병원 평가·의뢰
@@ -296,6 +299,7 @@ flowchart TD
 * 병용 약제
   * macrolide : azithromycin 500 ㎎ 1일 후 250 ㎎ qd ×4일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지스로맥스</mark>](https://health.kr/drug/A11AGGGGA5794)<mark style="color:blue;">]</mark> 또는 clarithromycin 500 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">클래리시드</mark>](https://health.kr/drug/A11ABBBBB1594)<mark style="color:blue;">]</mark>
     * 폐렴구균의 높은 macrolide 내성은 단독요법을 피하는 근거이며, β-lactam 병용 시 macrolide는 비전형균 치료를 위해 사용
+    * azithromycin·clarithromycin은 QT 연장 병력·저칼륨혈증·QT 연장 약물 병용 등 위험을 확인. clarithromycin은 CYP3A4를 억제하므로 simvastatin·lovastatin과 병용하지 않음
     * azithromycin 신기능 조정 : 통상 용량 조정 불필요. 단, GFR ＜10 ㎖/min에서는 신중 투여
     * clarithromycin 신기능 조정 : 일반정은 CrCl ≤30 ㎖/min에서 1일 용량을 절반으로 감량(본문의 500 ㎎ bid 요법은 250 ㎎ bid로 감량). 서방정과 구분
   * doxycycline : 100 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark>
@@ -303,14 +307,15 @@ flowchart TD
 
 **또는 단독요법 : Respiratory FQ**
 
-* FQ는 힘줄·신경·대동맥·QT 관련 중대한 이상반응 때문에 β-lactam 병용요법을 쓸 수 없을 때 선택하며, 전신 스테로이드 병용 시 힘줄 손상 위험이 커짐
+* FQ는 힘줄·신경·대동맥·QT 관련 중대한 이상반응 때문에 β-lactam 병용요법을 쓸 수 없을 때 선택
+* 전신 스테로이드와의 병용은 건염·건파열 위험을 높이므로 피함; 고령자·신기능 저하 환자에서 특히 주의
 * 결핵 가능성 배제 후 선택
 * 공통 금기 : 퀴놀론계 과민반응 병력, 퀴놀론계로 인한 건염·건파열 병력, 소아·성장기 청소년
 * moxifloxacin 400 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아벨록스</mark>](https://health.kr/drug/A11AGGGGA2033)<mark style="color:blue;">]</mark> (허가 CAP 권장 기간 10일)
   * 신기능 조정 : 신장애에서 용량 조정 불필요
   * 추가 금기 : QT 연장 질환, 전해질 이상(특히 교정되지 않은 저칼륨혈증), 서맥·부정맥 병력, 좌심실 박출률이 감소한 심부전, QT 연장 약물(IA·III군 항부정맥제, 항정신병약, 삼환계 항우울제 등) 병용, 중증 간장애 또는 아미노전달효소 정상의 5배 이상
 * levofloxacin 750 ㎎ qd ([500 ㎎](https://health.kr/drug/A11AOOOOO7621) 1정 + [250 ㎎](https://health.kr/drug/A11AOOOOO7622) 1정) <mark style="color:blue;">\[크라비트]</mark> <mark style="color:$info;">\[KDCA 2026]</mark> (허가 CAP 용법은 500 ㎎ qd ×7일)
-  * 신기능 조정(750 ㎎ 요법) : CrCl 20\~49 ㎖/min은 750 ㎎ q48h, 10\~19 ㎖/min 또는 혈액·복막투석은 초회 750 ㎎ 후 500 ㎎ q48h
+  * 신기능 조정(750 ㎎ 요법) : CrCl 20\~49 ㎖/min은 750 ㎎ q48h, 10\~19 ㎖/min 또는 혈액·복막투석은 초회 750 ㎎ 후 500 ㎎ q48h. 500 ㎎ 요법에는 적용하지 않음 (☞ [COPD](072_-copd.md))
   * 추가 금기 : 뇌전증
   * QT 연장 병력·전해질 이상·QT 연장 약물 병용 시 신중 투여
 * gemifloxacin 320 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">팩티브</mark>](https://health.kr/drug/A11AKKKKK0502)<mark style="color:blue;">]</mark> (허가 CAP 권장 기간 7일, 중증은 최대 14일)
@@ -398,7 +403,7 @@ flowchart TD
   * 투여를 지지하는 요인 : 중증 기준 충족 24시간 이내 시작 가능, CRP 상승, ICU 입원, PaO₂/FiO₂ ＜300
 * REMAP-CAP(ICU 중증 CAP, hydrocortisone 7일 고정 요법)에서는 사망률 감소가 확인되지 않고 <mark style="color:$info;">\[Intensive Care Med 2025]</mark> 연구별 결과가 일치하지 않음
 * 모든 중증 CAP에 일률적으로 적용하지 않고 조기 투여 가능성·호흡부전·염증 정도와 고혈당 등 위해를 고려하여 개별 결정
-* 입원한 고위험 CAP(쇼크, 심한 저산소증, 기계환기 필요 등)에서 항생제와 함께 정맥 hydrocortisone을 우선 고려하고, 부적합하면 dexamethasone 등 대체. 기간은 4\~7일(그 전에 퇴원하면 퇴원 시까지) <mark style="color:$info;">\[NICE NG250]</mark>
+* 입원한 고위험 CAP(쇼크, 심한 저산소혈증, 기계환기 필요 등)에서 항생제와 함께 정맥 hydrocortisone을 우선 고려하고, 부적합하면 dexamethasone 등 대체. 기간은 4\~7일(그 전에 퇴원하면 퇴원 시까지) <mark style="color:$info;">\[NICE NG250]</mark>
 * 인플루엔자 관련 폐렴에는 위 중증 CAP 권고를 적용하지 않음. 불응성 패혈성 쇼크는 패혈증 지침에 따라 별도로 판단
 
 ### <mark style="color:orange;">해열·진통제</mark>
@@ -438,7 +443,7 @@ flowchart TD
 **항생제 실패 패턴별 감별 단서**
 
 * 48시간 이후 발열 지속만으로 치료 실패로 단정하지 않음. 임상적 안정 여부와 증상 추세를 함께 평가하며, 전혀 호전이 없거나 악화하면 내성균·미커버 병원체·복약/흡수 문제·합병증·진단 오류를 재평가
-* 저산소증 진행·악화 → 농흉/삼출액 등 합병증, 또는 진단 오류
+* 저산소혈증 진행·악화 → 농흉/삼출액 등 합병증, 또는 진단 오류
 * CXR 소견 지속되나 증상 호전 → 정상 회복 경과 (영상 소실은 수 주가 걸리며 고령·다엽 침범·흡연자에서는 12주까지 늦어질 수 있음); 반드시 치료 실패로 해석하지 않음
 {% endhint %}
 
@@ -468,17 +473,16 @@ flowchart TD
 
 ## <mark style="color:purple;">처방례</mark>
 
-> _진해제는 심한 기침으로 수면이 어려운 안정된 성인에서 필요시 단기간 고려하며, 저산소증·호흡억제 위험·객담 배출 장애가 있으면 피함_
+> _진해제는 일상적으로 사용하지 않으며, 심한 기침으로 수면이 어려운 안정된 성인에서만 코푸시럽 20 ㎖/P 1회 1포 또는 코데닝정 1회 2T를 단기간 고려함. 저산소혈증·호흡억제 위험·객담 배출 장애가 있으면 피함. 고령자, 고열, 가래가 많은 기침, 만성 심폐질환·고혈압·당뇨병·갑상선질환에서는 신중 투여. 12세 미만, 수유부, 녹내장, 하부요로폐색, MAO 억제제 복용 중 또는 중단 후 2주 이내에는 금기_ (☞ [감기](060_-common-cold.md#antitussive))
 
 > **처방례 1. 경증 CAP - 동반 질환 없음 (amoxicillin 선택)**
 >
 > ```
 > 파목신캡슐 500 ㎎/C   2C   tid   ×5d   (= amoxicillin 1 g tid)
 > 부루펜정 400 ㎎/T      1T   tid 필요시
-> 코푸시럽 20 ㎖/P       1P   tid 필요시
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284) · [<mark style="color:blue;">부루펜정 400 ㎎</mark>](https://www.health.kr/drug/A11A0500A0131) · [<mark style="color:blue;">코푸시럽 20 ㎖/P</mark>](https://health.kr/drug/2019101600062)
+> 약제 정보: [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284) · [<mark style="color:blue;">부루펜정 400 ㎎</mark>](https://www.health.kr/drug/A11A0500A0131)
 >
 > _✽동반 질환 없는 경증 CAP의 1차 선택 중 하나. 파목신 500 ㎎ 2캡슐=amoxicillin 1 g. 치료 기간은 임상 안정성을 확인하여 결정하며 외래에서는 5일 요법이 실용적. NICE는 amoxicillin 500 ㎎ tid를 권고함._
 
@@ -487,10 +491,9 @@ flowchart TD
 > ```
 > 모노신 100 ㎎/T        1T   bid   ×5d
 > 타이레놀정 500 ㎎/T    1T   tid 필요시
-> 코데닝정               2T   tid 필요시
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">모노신 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002) · [<mark style="color:blue;">코데닝정</mark>](https://health.kr/drug/A11ABBBBB1574)
+> 약제 정보: [<mark style="color:blue;">모노신 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
 > _✽amoxicillin을 사용할 수 없을 때의 대안. 폐렴구균의 tetracycline 내성이 높으므로 48\~72시간 임상 반응을 반드시 확인. penicillin 알레르기는 유형을 확인하여 cephalosporin 등 다른 대체 약제와 비교. 신부전·중증 간기능장애는 금기. 식도 자극 예방을 위해 충분한 물(200 ㎖ 이상)과 함께 복용하고 복용 후 30분간 눕지 않도록 안내._
 
@@ -499,23 +502,20 @@ flowchart TD
 > ```
 > 오구멘틴정 625 ㎎/T    1T   tid   ×5d
 > 모노신 100 ㎎/T        1T   bid   ×5d
-> 애니펜 300 ㎎/T        1T   tid 필요시
-> 코푸시럽 20 ㎖/P       1P   tid 필요시
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">오구멘틴정 625 ㎎</mark>](https://www.health.kr/drug/A11A1130A0289) · [<mark style="color:blue;">모노신 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042) · [<mark style="color:blue;">애니펜 300 ㎎</mark>](https://www.health.kr/drug/A11AEEEEE0492) · [<mark style="color:blue;">코푸시럽 20 ㎖/P</mark>](https://health.kr/drug/2019101600062)
+> 약제 정보: [<mark style="color:blue;">오구멘틴정 625 ㎎</mark>](https://www.health.kr/drug/A11A1130A0289) · [<mark style="color:blue;">모노신 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042)
 >
-> _✽외래 치료가 가능한 안정된 환자 중 동반 질환이 있는 CAP. amox/clav+doxycycline 병용의 5일 예시이며 doxycycline 대신 macrolide를 병용할 수 있음. 모노신은 신부전·중증 간기능장애 등이 금기이므로 만성 신질환 동반 시 확인. 임상 안정성과 원인균·합병증에 따라 기간 조정. 중등증·불안정 소견이 있으면 입원 평가를 우선._
+> _✽외래 치료가 가능한 안정된 환자 중 동반 질환이 있는 CAP. amox/clav+doxycycline 병용의 5일 예시이며 doxycycline 대신 macrolide를 병용할 수 있음. 모노신은 신부전·중증 간기능장애 등이 금기이므로 만성 신질환 동반 시 확인. 임상 안정성과 원인균·합병증에 따라 기간 조정. 해열·진통제가 필요하면 천식, 소화성궤양, 심혈관질환, 신·간기능 저하, 탈수와 제품별 금기를 확인하여 선택. 중등증·불안정 소견이 있으면 입원 평가를 우선._
 
 > **처방례 4. 외래 CAP - 동반 질환 있음 (Respiratory FQ 단독요법)**
 >
 > ```
 > 아벨록스정 400 ㎎/T    1T   qd    ×5d
 > 타이레놀정 500 ㎎/T    1T   tid 필요시
-> 코푸시럽 20 ㎖/P       1P   tid 필요시
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">아벨록스정 400 ㎎</mark>](https://health.kr/drug/A11AGGGGA2033) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002) · [<mark style="color:blue;">코푸시럽 20 ㎖/P</mark>](https://health.kr/drug/2019101600062)
+> 약제 정보: [<mark style="color:blue;">아벨록스정 400 ㎎</mark>](https://health.kr/drug/A11AGGGGA2033) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
 > _✽임상 안정성에 따라 결정한 지침 기반 단기 치료 예시이며, 아벨록스의 허가 CAP 권장 기간은 10일임. β-lactam+doxycycline 병용이 어렵거나 단독요법이 적절한 경우. QT 연장·저칼륨혈증·박출률 감소 심부전 등 금기, 대동맥류·박리 위험, 힘줄·신경계 이상, 약물상호작용을 확인. **결핵 가능성이 있으면 객담 검사를 시행하고 가능하면 평가가 끝날 때까지 FQ를 보류.**_
 
@@ -526,10 +526,12 @@ flowchart TD
 * **항생제 공통** - 처방 용량·기간 준수, 임의 중단·연장 금지
 * **amoxicillin** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">파목신</mark>](https://www.health.kr/drug/A11A0570A0284)<mark style="color:blue;">]</mark> - 식후 복용하면 위장 자극 감소; 설사가 심하면 즉시 연락
 * **amoxicillin/clavulanate** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오구멘틴</mark>](https://www.health.kr/drug/A11A1130A0289)<mark style="color:blue;">]</mark> - 식사 시작 시 복용(위장 자극 감소); 설사가 심하면 즉시 연락
-* **doxycycline** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark> - 물 200 ㎖ 이상으로 복용하고 30분간 눕지 않음(식도 자극 방지); 제산제·철분제와 간격을 두고 복용; 광과민 주의
+* **doxycycline** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark> - 신부전 여부 확인(금기); 물 200 ㎖ 이상으로 복용하고 30분간 눕지 않음(식도 자극 방지); 제산제·철분제와 간격을 두고 복용; 광과민 주의
 * **fluoroquinolone** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">크라비트</mark>](https://health.kr/drug/A11AOOOOO7621)<mark style="color:blue;">]</mark>·<mark style="color:blue;">\[</mark>[<mark style="color:blue;">아벨록스</mark>](https://health.kr/drug/A11AGGGGA2033)<mark style="color:blue;">]</mark>·<mark style="color:blue;">\[</mark>[<mark style="color:blue;">팩티브</mark>](https://health.kr/drug/A11AKKKKK0502)<mark style="color:blue;">]</mark> - 제산제, 철분·아연·마그네슘·칼슘 보충제와 제품별 권장 간격 준수; 힘줄 통증·말초 감각 이상·심한 신경계 증상은 중단하고 즉시 상담
+* **macrolide** <mark style="color:blue;">\[지스로맥스]</mark>·<mark style="color:blue;">\[클래리시드]</mark> - 심장질환·QT 연장 위험과 고지혈증약 등 병용약 사전 확인; 두근거림·어지럼·실신은 즉시 진료
+* **dihydrocodeine 복합제** <mark style="color:blue;">\[코푸시럽]</mark>·<mark style="color:blue;">\[코데닝]</mark> - 기침이 수면을 방해할 때만 단기간 복용; 졸림·변비, 음주·운전 금지; 다른 감기약·항히스타민제·진정제와 병용 금지; 숨이 느려지거나 깨우기 어려우면 즉시 응급 진료
 * **수분·휴식** - 심부전·신질환 등 수분 제한 사유가 없으면 탈수되지 않게 섭취
-* **재진 기준** - 호흡곤란·청색증·의식 변화가 생기거나 악화되면 즉시 응급실; 48\~72시간 후에도 뚜렷한 호전이 없거나 발열이 지속되면 재평가
+* **재진 기준** - 호흡곤란·청색증·의식 변화가 생기거나 악화, 다량 객혈, 안정 시 산소포화도 ＜90%(평소 수치가 낮은 환자는 평소보다 현저한 저하)는 즉시 응급실; 새로 생긴 혈담(소량 포함)은 당일 진료; 48\~72시간 후에도 뚜렷한 호전이 없거나 발열이 지속되면 당일 재평가
 
 ***
 
@@ -582,15 +584,19 @@ flowchart TD
 * 아목시실린(파목신)은 식후에, 아목시실린/클라불란산(오구멘틴)은 식사를 시작할 때 복용하면 속이 덜 불편합니다. 설사가 심하면 즉시 알려 주세요.
 * 독시사이클린은 물 200 ㎖ 이상과 함께 복용하고 30분간 눕지 마세요. 제산제나 철분제는 흡수를 줄이므로 시간 간격을 두고 드세요. 햇빛에 민감해질 수 있으니 외출할 때 자외선을 차단하세요.
 * 크라비트·아벨록스·팩티브는 제산제나 철분·아연·마그네슘·칼슘 보충제와 함께 먹으면 흡수가 줄어듭니다. 복용 간격을 확인하세요. 힘줄 통증, 손발 저림, 심한 어지럼·혼란 같은 신경 증상이 생기면 중단하고 즉시 상담하세요.
+* 기침약(코푸시럽, 코데닝)을 처방받았다면 기침 때문에 잠들기 어려울 때만 드세요. 졸릴 수 있으므로 운전과 음주를 피하고, 다른 감기약·수면제와 함께 드시지 마세요. 숨이 느려지거나 깨우기 어려우면 즉시 응급 진료를 받으세요.
 
 #### <mark style="color:$primary;">이럴 때는 즉시 응급실로 가세요</mark>
 
 * 숨이 더 가빠지거나 입술·손발이 파래짐
 * 가슴 통증이 심해지거나 의식이 흐릿해짐
+* 많은 양의 피를 기침으로 뱉음
+* 쉬면서 다시 재어도 산소포화도가 90% 미만임(평소에도 낮은 분은 평소보다 뚜렷이 떨어짐)
 
 #### <mark style="color:$primary;">이럴 때는 당일 진료를 받으세요</mark>
 
 * 치료 시작 후 48\~72시간이 지나도 열이 떨어지지 않거나 좋아지지 않음
+* 적은 양이라도 가래에 피가 새로 섞여 나옴
 * 물을 마시기 어려울 정도로 구역·구토가 심함
 
 #### <mark style="color:$primary;">회복 중 주의사항</mark>

@@ -34,7 +34,7 @@
 <mark style="color:$danger;">**즉각 조치**</mark>
 
 * 분비물을 삼키지 못하는 심한 침흘림, 빠르게 진행하는 구강저·경부 부종  `기도 폐쇄`
-* 협착음(stridor), 호흡곤란, 저산소증·청색증, tripod position  `기도 폐쇄` `급성 후두개염`
+* 협착음(stridor), 호흡곤란, 저산소혈증·청색증, tripod position  `기도 폐쇄` `급성 후두개염`
 * 의식 저하 또는 호흡 피로 징후  `호흡부전`
 * 악하 공간 부종·경결, 혀 거상  `Ludwig's angina`
 * 경부 강직·운동 제한, 하악각 아래 경부 종창  `후인두 농양` `부인두 농양`
@@ -107,7 +107,7 @@
 
 {% hint style="warning" %}
 외래에서 절대 놓치면 안 되는 세 가지 :\
-**기도 폐쇄** (Airway compromise) : 협착음, 호흡곤란, 저산소증 또는 분비물을 전혀 처리하지 못하는 심한 침흘림이 있으면 즉시 응급 이송\
+**기도 폐쇄** (Airway compromise) : 협착음, 호흡곤란, 저산소혈증 또는 분비물을 전혀 처리하지 못하는 심한 침흘림이 있으면 즉시 응급 이송\
 **심경부 감염** (Deep neck infection) : 부인두·후인두 농양, Ludwig's angina 배제\
 **Lemierre 증후군** : 특히 젊은 성인에서 고열 지속 + 경정맥 압통 + 폐 증상 동반 시 의심
 {% endhint %}
@@ -244,7 +244,7 @@ flowchart TD
 
 ## <mark style="color:green;">항생제</mark>
 
-* 아래 용량은 신기능이 정상인 성인 기준. 신기능 저하 시 약제별 용량·간격을 조정(예: amoxicillin/clavulanate는 CrCl ＜30 ㎖/분에서 투여 간격 연장)
+* 아래 용량은 신기능이 정상인 성인 기준. 신기능 저하 시 약제별 용량·간격을 조정(예: amoxicillin/clavulanate는 CrCl ＜30 ㎖/min에서 투여 간격 연장)
 * 목표 균주 : GAS 및 _Streptococcus anginosus_ group, _Fusobacterium necrophorum_ 등 구강 혐기성균
 * 다균성 감염을 고려하여 amoxicillin/clav.가 기본 경구제로 흔히 사용됨
   * 북유럽에서는 충분히 배농된 면역 정상 환자에서 penicillin V 단독요법이 표준으로 쓰임
@@ -260,7 +260,7 @@ flowchart TD
 {% hint style="danger" %}
 **전염단핵구증(EBV) 동반 가능성을 항상 고려할 것**
 
-양측성 편도 부종, 후경부 림프절병증, 비장비대 동반 시 EBV를 고려. 필요하면 CBC와 EBV 특이 항체(VCA IgM/IgG, EBNA)를 임상 시점에 맞춰 시행하며, Monospot은 위양성·위음성 때문에 EBV 확진검사로 일률적으로 사용하지 않음. 전염단핵구증이 확인되거나 강하게 의심되면 오구멘틴·박타목신 등 amoxicillin 함유 제제와 ampicillin/sulbactam은 투여하지 않음(금기; 발진 위험). 세균성 PTA가 동반되면 배농과 함께 알레르기 병력·중증도·배양 결과를 고려하여 다른 적절한 항생제(예: 외래 clindamycin, 입원 ceftriaxone + metronidazole)를 선택함. azithromycin은 _Fusobacterium_ 및 구강 혐기성균 치료 신뢰도가 낮아 PTA의 일반적인 대체제로 권고하지 않음
+양측성 편도 부종, 후경부 림프절병증, 비장비대 동반 시 EBV를 고려 (☞ [편도염](064_-tonsillitis.md)). 필요하면 CBC와 EBV 특이 항체(VCA IgM/IgG, EBNA)를 임상 시점에 맞춰 시행하며, Monospot은 위양성·위음성 때문에 EBV 확진검사로 일률적으로 사용하지 않음. 전염단핵구증이 확인되거나 강하게 의심되면 오구멘틴·박타목신 등 amoxicillin 함유 제제와 ampicillin/sulbactam은 투여하지 않음(금기; 발진 위험). 세균성 PTA가 동반되면 배농과 함께 알레르기 병력·중증도·배양 결과를 고려하여 다른 적절한 항생제(예: 외래 clindamycin, 입원 ceftriaxone + metronidazole)를 선택함. azithromycin은 _Fusobacterium_ 및 구강 혐기성균 치료 신뢰도가 낮아 PTA의 일반적인 대체제로 권고하지 않음
 {% endhint %}
 
 <mark style="color:cyan;">**배양 검사 (Culture & Sensitivity)**</mark>
@@ -290,7 +290,7 @@ flowchart TD
 
 * naproxen sodium : 275 ㎎ tid 또는 550 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아나프록스</mark>](https://health.kr/drug/A11ABBBBB2070)<mark style="color:blue;">]</mark> (보험주의)
 * ibuprofen : 400 ㎎ tid\~qid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0131)<mark style="color:blue;">]</mark>
-* acetaminophen : 500\~1,000 ㎎ q6\~8h; 최대 4 g/d이나 일반적으로 3 g/d 이하 권장
+* acetaminophen : 500 ㎎ q4\~6h 또는 1,000 ㎎ q6h prn; 최대 4 g/d, 반복·장기 사용에서는 3 g/d 이하 권장
   * acetaminophen ER 650 ㎎ <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀ER</mark>](https://health.kr/drug/2022020300026)<mark style="color:blue;">]</mark> : 12세 이상에서 필요시 1회 2정 q8h, 24시간 최대 6정(3,900 ㎎). 씹거나 쪼개거나 분쇄하지 않고 그대로 삼킴. 하루 3 g 이하로 제한하거나 더 세밀한 감량이 필요한 환자는 속방형 등으로 용량을 개별 조정함
   * acetaminophen과 NSAID 병용의 임상 근거와 제품별 허가사항을 구분함. 타이레놀ER은 다른 소염진통제와의 병용을 피하도록 되어 있으므로 부루펜·아나프록스를 일률적으로 추가하지 않고, 단독 치료 반응을 재평가하여 적절한 대안·제형을 선택함
   * acetaminophen은 소화성궤양, 심한 간장애·신장애·심장기능저하, 아스피린 천식 또는 그 병력, TCA·바르비탈계 약물 복용 환자 등에서 금기이며, 용량을 줄여 쓰는 신중 투여 대상과 구분함 (☞ [통증](../220_/001_-pain.md))

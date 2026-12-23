@@ -73,7 +73,8 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 심한 호흡곤란(뚜렷한 흉벽 함몰·비익 확장 등), 청색증 또는 현저한 산소포화도 저하 `폐렴` `중증 하기도 감염`
+* 심한 호흡곤란(뚜렷한 흉벽 함몰·비익 확장 등), 청색증, 새로 확인된 안정 시 SpO₂ ＜90% 또는 빠르게 악화하는 저산소혈증 `폐렴` `중증 하기도 감염`
+* 성인에서 안정 시 지속되는 빈호흡(RR ≥30회/분); 소아는 연령별 기준 적용 `폐렴` `호흡부전`
 * 소아의 무호흡(보호자가 관찰한 경우 포함) `세기관지염` `하기도 감염`
 * 의식 변화, 경련, 쇼크 소견 `패혈증` `중추신경계 감염`
 * 심한 두통과 목 강직, 특히 발열·의식 변화 또는 신경학적 이상 동반 `중추신경계 감염`
@@ -90,10 +91,11 @@
 * 탈수, 지속적 구토 또는 경구 섭취 곤란
 * 고열이 3\~4일 이상 지속되거나 전신 상태가 뚜렷하게 악화 `세균성 합병증` `인플루엔자`
 * 생후 3개월 이상 6개월 미만 영아에서 39℃ 이상 발열 `중증 세균 감염`
-* 중증 호흡곤란·저산소증 없이 나타난 빈호흡, 국소 수포음, 흉막성 흉통 또는 새로 생긴 천명 `폐렴` `천식 악화`
-* 즉각 조치 기준에 해당하지 않으나 산소포화도가 지속적으로 저하된 경우 `하기도 감염`
+* 중증 호흡곤란·저산소혈증 없이 나타난 빈호흡, 국소 수포음, 흉막성 흉통 또는 새로 생긴 천명 `폐렴` `천식 악화`
+* 즉각 조치 기준에 해당하지 않으나 새로 확인된 안정 시 SpO₂ 90\~92% 또는 평소보다 의미 있는 저하 `하기도 감염`
 * 소아에서 경도의 호흡 노력 증가 또는 수유량 감소(평소의 75% 이하) `세기관지염` `하기도 감염`
 * 호흡·혈역학적으로 안정된 환자의 소량 객혈(피 섞인 가래 포함) `폐렴` `폐결핵` (☞ [객혈](../220_/008_-hemoptysis.md))
+* 증상(발열·야간 발한·체중 감소 등)과 위험인자(결핵 접촉·과거 결핵·면역억제 등)를 종합하여 활동성 폐결핵이 의심됨 `폐결핵`
 * 만성 심폐질환자의 기저질환 악화(평소보다 숨참, 부종 증가, 흡입제 사용 증가 등) `COPD 악화` `천식 악화` `심부전 악화`
 * 심한 귀 통증·이루 `급성 중이염`
 * 외이·중이 원인으로 설명되지 않는 갑작스러운 청력 저하(3일 이내 발생, 발병 후 30일 이내), 특히 편측성·이명 동반 `돌발성 난청`
@@ -103,7 +105,7 @@
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
 * 증상이 10일 이상 호전 없이 지속되거나 호전 후 다시 악화 `급성 세균성 비부비동염`
-* 2주 이상 지속되며 잘 호전되지 않는 기침, 특히 발열·야간 발한·체중 감소 동반 `폐결핵`
+* 다른 경고 소견 없이 원인 불명으로 2주 이상 지속되는 기침 `폐결핵`
 * 전염성 결핵 환자 밀접 접촉력(증상 유무와 무관) `폐결핵`
 * 성인에서 3주 이상 또는 소아에서 4주를 넘어 지속되는 기침 `감염 후 기침` `천식` `상기도기침증후군`
 * 계절성·노출 관련 반복 증상, 자극·날씨 변화로 유발되는 콧물 또는 코 울혈 제거제 장기 사용력 `알레르기비염` `특발성 비염` `약물 비염`
@@ -185,7 +187,7 @@ flowchart TD
     Z --> Y["코·전신 증상<br/>10일 이내 호전?"]
     Y -->|"예"| END["코·전신 증상 호전"]
     Y -->|"아니오 또는 재악화"| RE["재평가<br/>세균성 비부비동염<br/>·폐렴 등 감별"]
-    END -.->|"성인: 기침만 3주 이상 지속"| PIC["지속 기침 원인 평가<br/>•3주 이상~8주 이하: <br/>PIC 등 감별<br/>＞•8주: 만성 기침 평가"]
+    END -.->|"성인: 기침만 3주 이상 지속"| PIC["지속 기침 원인 평가<br/>•3주 이상~8주 이하: <br/>PIC 등 감별<br/>•＞8주: 만성 기침 평가"]
     END -.->|"소아: 기침 4주 초과 지속"| PC["만성 기침 <br/>원인 평가"]
 
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
@@ -324,6 +326,7 @@ class Z,END followup
 * 복합제로 시판 : <mark style="color:blue;">\[</mark>[<mark style="color:blue;">코푸시럽</mark>](https://www.health.kr/drug/2019101600062)<mark style="color:blue;">]</mark>, <mark style="color:blue;">\[</mark>[<mark style="color:blue;">코데닝</mark>](https://www.health.kr/drug/A11ABBBBB1574)<mark style="color:blue;">]</mark>; ＜12세 사용 금지
   * 12세 이상 18세 미만 중 비만, 폐쇄성 수면무호흡증, 중증 폐질환 환자는 중증 호흡 억제 위험 때문에 투여를 피함 (허가사항 경고)
   * 금기 (두 제품 공통) : 수유부, 녹내장, 전립선비대 등 하부요로폐색성 질환, MAO 억제제 복용 중 또는 중단 후 2주 이내 등
+  * 신중 투여 : 고령자, 고열, 가래가 많은 기침, 천식·만성 기관지염·폐기종·기관지확장증, 고혈압 등 심혈관질환, 당뇨병, 갑상선질환, 간·신장애
   * <mark style="color:blue;">\[코푸시럽]</mark> 10 ㎖ 중 : dihydrocodeine 5 ㎎/methylephedrine 13.1 ㎎/chlorpheniramine 1.5 ㎎/ammonium chloride 0.1 g; 성인 1회 20 ㎖ tid\~qid
   * <mark style="color:blue;">\[코데닝]</mark> : dihydrocodeine 5 ㎎/methylephedrine 17.5 ㎎/chlorpheniramine 1.5 ㎎/guaifenesin 50 ㎎; 2T tid
   * 두 제품 모두 methylephedrine(교감신경흥분제)과 chlorpheniramine을 함유함; pseudoephedrine 등 다른 교감신경흥분제, 다른 진해거담제·감기약·항히스타민제·진정제와 병용하지 않음
@@ -410,20 +413,22 @@ class Z,END followup
 * guaifenesin, bromhexine 등 일부 성분의 연구가 있으나 결과와 임상적 유용성이 일관되지 않음
 * 만성 기도 질환이 동반된 경우에는 감기가 아니라 해당 질환과 객담 양상에 따라 선택
 * 이하 용량은 성인 기준
+* N-acetylcysteine·erdosteine의 금기·용량 제한은 만성 기관지염 챕터 참조 (☞ [거담제 및 점액용해제](067_-chronic-bronchitis.md#mucolytics))
 
 ##### <mark style="color:cyan;">분비 촉진제 (Expectorant)</mark>
 
 * 고장성 식염수 aerosol, 이온 통로 조절제 등도 이 계열에 속함
-* guaifenesin : 2T tid (복합제) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">코데닝</mark>](https://www.health.kr/drug/A11ABBBBB1574)<mark style="color:blue;">]</mark>; 단순 감기에서 근거 제한적
-  * 코데닝은 guaifenesin 단일제가 아닌 오피오이드성 진해제 복합제이므로 다른 진해거담제·감기약·항히스타민제·진정제 및 pseudoephedrine 등 다른 교감신경흥분제와 병용하지 않음
+* guaifenesin : 단순 감기에서 효과 근거는 제한적임
+  * 코데닝은 guaifenesin 단일제가 아닌 오피오이드성 진해제 복합제이므로 단순 거담 목적으로 선택하지 않음 (☞ 오피오이드성 진해제)
 
 ##### <mark style="color:cyan;">점액 조절제 (Mucoregulator)</mark>
 
-* carbocysteine : 375 ㎎/C 2C tid (호전 후 1C qid) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리나치올</mark>](https://www.health.kr/drug/A11A3060A0189)<mark style="color:blue;">]</mark>; 2세 미만 금기
+* carbocisteine : 375 ㎎/C 2C tid (호전 후 1C qid) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리나치올</mark>](https://www.health.kr/drug/A11A3060A0189)<mark style="color:blue;">]</mark>; 2세 미만 금기
 
 ##### <mark style="color:cyan;">점액 용해제 (Mucolytics)</mark>
 
 * N-acetylcysteine : 200 ㎎/C tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">뮤테란</mark>](https://www.health.kr/drug/A11A1530A0114)<mark style="color:blue;">]</mark>; 단순 감기에서 routine 사용하지 않음; 2세 미만 금기
+  * 경구 항생제와 함께 처방하면 2시간 이상 간격을 둠
 * bromhexine : 8 ㎎/T 1\~2T tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">브롬헥신</mark>](https://www.health.kr/drug/A11A2070A0052)<mark style="color:blue;">]</mark>; 근거 제한적
 * erdosteine : 300 ㎎/C bid\~tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">엘도스</mark>](https://www.health.kr/drug/A11A0431A0054)<mark style="color:blue;">]</mark>; 단순 감기에서 routine 사용하지 않음
 * sobrerol : 200 ㎎/C bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">소부날</mark>](https://www.health.kr/drug/A11A1070A0106)<mark style="color:blue;">]</mark>; 단순 감기에서 routine 사용하지 않음
@@ -638,7 +643,7 @@ class Z,END followup
 * **항생제는 필요 없음** - 감기는 바이러스 감염이므로 항생제가 효과 없음을 명확히 설명; 농성 콧물·5일 이상 증상만으로는 항생제 적응증이 아님을 안내
 * **기침 지속 안내** - 다른 감기 증상이 먼저 좋아져도 기침은 발병 후 2\~3주까지 이어질 수 있음을 안내
   * 재진 기준 : 성인은 3주 이상 지속 시 재진, 8주를 넘으면 만성 기침 평가; 소아는 4주를 넘으면 만성 기침 평가
-  * 결핵 : 2주 이상 기침이 계속되면 결핵 평가를 고려하고(발열·야간 발한·체중 감소 동반 시 특히), 전염성 결핵 환자와 밀접 접촉한 적이 있으면 증상과 관계없이 평가 <mark style="color:$info;">\[질병관리청 2026]</mark>
+  * 결핵 : 2주 이상 기침이 계속되면 결핵 평가를 고려하고(발열·야간 발한·체중 감소 동반 시 특히), 전염성 결핵 환자와 밀접 접촉한 적이 있으면 증상과 관계없이 평가; 증상과 위험인자로 활동성 결핵이 의심되면 당일 평가 <mark style="color:$info;">\[질병관리청 2026]</mark>
 
 ***
 
