@@ -323,7 +323,7 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">보건복�
 
 <mark style="color:cyan;">**성인 신기능 저하 시 용량 조절**</mark>
 
-<table><thead><tr><th>신기능</th><th>치료 용량</th><th>예방 용량</th></tr></thead><tbody><tr><td><strong>CrCl 31~60 ㎖/분</strong></td><td>30 ㎎ bid</td><td>30 ㎎ qd</td></tr><tr><td><strong>CrCl 11~30 ㎖/분</strong></td><td>30 ㎎ qd</td><td>30 ㎎ qod</td></tr><tr><td><strong>혈액투석(HD), CrCl ≤10 ㎖/분</strong></td><td>30 ㎎을 각 투석 직후 투여(치료기간 5일 이내)¹⁾</td><td>초회 30 ㎎ 후 격회 투석 직후 30 ㎎²⁾</td></tr><tr><td><strong>지속성 외래복막투석(CAPD), CrCl ≤10 ㎖/분</strong></td><td>투석 교환 직후 30 ㎎ 단회</td><td>투석 교환 직후 30 ㎎, 이후 주 1회²⁾</td></tr><tr><td><strong>투석하지 않는 ESRD</strong></td><td colspan="2">권고하지 않음</td></tr></tbody></table>
+<table><thead><tr><th>신기능</th><th>치료 용량</th><th>예방 용량</th></tr></thead><tbody><tr><td><strong>CrCl 31~60 ㎖/min</strong></td><td>30 ㎎ bid</td><td>30 ㎎ qd</td></tr><tr><td><strong>CrCl 11~30 ㎖/min</strong></td><td>30 ㎎ qd</td><td>30 ㎎ qod</td></tr><tr><td><strong>혈액투석(HD), CrCl ≤10 ㎖/min</strong></td><td>30 ㎎을 각 투석 직후 투여(치료기간 5일 이내)¹⁾</td><td>초회 30 ㎎ 후 격회 투석 직후 30 ㎎²⁾</td></tr><tr><td><strong>지속성 외래복막투석(CAPD), CrCl ≤10 ㎖/min</strong></td><td>투석 교환 직후 30 ㎎ 단회</td><td>투석 교환 직후 30 ㎎, 이후 주 1회²⁾</td></tr><tr><td><strong>투석하지 않는 ESRD</strong></td><td colspan="2">권고하지 않음</td></tr></tbody></table>
 
 > ¹⁾_증상이 투석 사이에 발생하면 초회 용량을 즉시 투여할 수 있으며, 이후 투석 후 용량은 별도로 투여_
 >
@@ -376,15 +376,15 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">보건복�
 * 용법 : 성인 300 ㎎ 1회 IV, 합병증 등에 의해 중증화될 우려가 있는 성인은 600 ㎎ 1회 고려. 생후 6개월 이상 소아 10 ㎎/㎏(최대 600 ㎎) 1회; 15분 이상 정주 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">페라미플루주</mark>](https://www.health.kr/drug/2010081900010)<mark style="color:blue;">]</mark>(비급여)
   * 초기 증상 발현 48시간 이내 투여 시작
 * 부작용 : 중증 피부 반응, 설사, 호중구 감소, 단백뇨
-* 주의 : CrCl ＜50 ㎖/분인 성인에서 아래 표에 따라 감량. 소아 신기능 저하 환자의 용량 조절 자료는 없으므로 성인 감량표를 그대로 적용하지 않고 전문가 협의
+* 주의 : CrCl ＜50 ㎖/min인 성인에서 아래 표에 따라 감량. 소아 신기능 저하 환자의 용량 조절 자료는 없으므로 성인 감량표를 그대로 적용하지 않고 전문가 협의
 * 임신·수유 중에는 oseltamivir를 우선하며, 경구·경관 투여가 불가능하고 이득이 위험을 상회할 때 개별 고려
 * 중증·입원 환자에서의 사용, 발병 48시간 초과 후 시작 또는 반복 투여는 근거 및 허가된 단회 요법과의 차이를 구분하여 감염내과와 개별 결정; 정맥주사라는 이유만으로 경구 oseltamivir보다 우선하지 않음
 
 **성인 신기능별 단회 용량**
 
-<table><thead><tr><th width="160">CrCl (㎖/분)</th><th width="180">기본 300 ㎎ 요법</th><th>기본 600 ㎎ 요법</th></tr></thead><tbody><tr><td><strong>≥50</strong></td><td>300 ㎎</td><td>600 ㎎</td></tr><tr><td><strong>≥30~＜50</strong></td><td>100 ㎎</td><td>200 ㎎</td></tr><tr><td><strong>≥10~＜30</strong></td><td>50 ㎎</td><td>100 ㎎</td></tr></tbody></table>
+<table><thead><tr><th width="160">CrCl (㎖/min)</th><th width="180">기본 300 ㎎ 요법</th><th>기본 600 ㎎ 요법</th></tr></thead><tbody><tr><td><strong>≥50</strong></td><td>300 ㎎</td><td>600 ㎎</td></tr><tr><td><strong>≥30~＜50</strong></td><td>100 ㎎</td><td>200 ㎎</td></tr><tr><td><strong>≥10~＜30</strong></td><td>50 ㎎</td><td>100 ㎎</td></tr></tbody></table>
 
-* CrCl ＜10 ㎖/분 또는 투석 환자에는 위 표를 단순 연장 적용하지 않고 투석 방식·일정과 약물 제거를 고려하여 전문 협의
+* CrCl ＜10 ㎖/min 또는 투석 환자에는 위 표를 단순 연장 적용하지 않고 투석 방식·일정과 약물 제거를 고려하여 전문 협의
 
 ## <mark style="color:green;">예방</mark>
 
@@ -416,7 +416,7 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">보건복�
 
 <table><thead><tr><th width="150">연령</th><th width="191">체중</th><th width="165">예방 용량 (1회, qd)</th></tr></thead><tbody><tr><td colspan="2"><strong>3개월~＜1세</strong> (허가 외; CDC·AAP 권고)</td><td>3 ㎎/㎏ (AAP는 9~11개월에서 3.5 ㎎/㎏)</td></tr><tr><td rowspan="4"><strong>1~12세</strong></td><td>≤15 ㎏</td><td>30 ㎎</td></tr><tr><td>＞15~23 ㎏</td><td>45 ㎎</td></tr><tr><td>＞23~40 ㎏</td><td>60 ㎎</td></tr><tr><td>＞40 ㎏</td><td>75 ㎎</td></tr><tr><td colspan="2"><strong>≥13세</strong></td><td>75 ㎎</td></tr></tbody></table>
 
-* 성인 신기능 저하 시 감량 : CrCl 31\~60 ㎖/분 → 30 ㎎ qd; CrCl 11\~30 ㎖/분 → 30 ㎎ qod
+* 성인 신기능 저하 시 감량 : CrCl 31\~60 ㎖/min → 30 ㎎ qd; CrCl 11\~30 ㎖/min → 30 ㎎ qod
 
 **Zanamivir**
 
@@ -489,7 +489,7 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">보건복�
 > _✽코데닝정은 dihydrocodeine·chlorpheniramine·methylephedrine·guaifenesin 복합제임. 모든 환자의 기본 처방으로 사용하지 않고 심한 기침으로 수면이 어려운 성인에서 단기간 선택함. 졸림·호흡 억제·변비·항콜린 부작용에 주의하며 음주·진정제 병용을 피함. 12세 미만 금기이며 호흡기능이 손상된 12\~18세에는 사용하지 않음._\
 > _✽애니펜은 해열·진통이 필요한 경우에만 최소 기간 사용하며 NSAID 금기·탈수·신기능 저하·위장관 궤양 또는 출혈 위험을 확인함._
 
-> **처방례 2. 고령자 치료 (CrCl 31\~60 ㎖/분)**
+> **처방례 2. 고령자 치료 (CrCl 31\~60 ㎖/min)**
 >
 > ```
 > 타미플루 30 ㎎/C    2C  #2  × 5일
@@ -498,7 +498,7 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">보건복�
 >
 > 약제 정보: [<mark style="color:blue;">타미플루캡슐 30 ㎎</mark>](https://www.health.kr/drug/A11AKP08G0592) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
-> _✽신기능에 따라 감량: CrCl 31\~60 ㎖/분 → 30 ㎎ bid, CrCl 11\~30 ㎖/분 → 30 ㎎ qd. 투석 환자는 본문 표 참조._\
+> _✽신기능에 따라 감량: CrCl 31\~60 ㎖/min → 30 ㎎ bid, CrCl 11\~30 ㎖/min → 30 ㎎ qd. 투석 환자는 본문 표 참조._\
 > _✽고령·신기능 저하 환자의 해열진통제는 아세트아미노펜 우선(NSAID는 탈수 동반 시 AKI 위험). 항콜린 작용이 강한 항히스타민제는 피함._
 
 > **처방례 3. 소아 치료 (체중 20 ㎏, 만 4세)**
