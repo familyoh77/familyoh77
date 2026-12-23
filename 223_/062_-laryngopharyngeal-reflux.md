@@ -39,10 +39,10 @@
 
 {% hint style="info" %}
 **RSI (Reflux Symptom Index)** : 최근 1개월 동안의 9개 증상(① 쉰 소리 또는 발성 문제, ② 목 청소, ③ 목의 과도한 점액 또는 후비루, ④ 음식·물·알약 삼킴곤란, ⑤ 식후 또는 누운 후 기침, ⑥ 호흡곤란 또는 숨막힘, ⑦ 성가신 기침, ⑧ 인두 이물감, ⑨ 가슴쓰림/흉통/소화불량/산 역류)을 각 0점(문제없음)\~5점(극심함)으로 환자가 평가하여 합산(0\~45점).\
-통상 ＞13점을 비정상으로 보았으나 특이도가 낮으므로, LPR 진단이나 역류검사 필요 여부를 결정하는 절단점으로 사용하지 않고 증상 부담과 치료 전후 변화를 추적하는 데 참고.
+통상 ＞13점을 비정상으로 보았으나 특이도가 낮으므로, LPR 진단이나 역류검사 필요 여부를 결정하는 절단점으로 사용하지 않고 증상 부담과 치료 전후 변화를 추적하는 데 <mark style="background-color:red;">참고</mark>
 
 **RFS (Reflux Finding Score)** : 후두경 소견 8항목(① 성문하 부종, ② 후두실 소실, ③ 발적, ④ 성대 부종, ⑤ 미만성 후두 부종, ⑥ 후연합부 비후, ⑦ 육아종, ⑧ 후두 내 점액)을 의사가 평가하여 합산(0\~26점).\
-통상 ＞7점을 비정상으로 보았으나 비특이적이고 관찰자 간 일치도가 낮아 단독 진단 근거로 사용하지 않음.
+통상 ＞7점을 비정상으로 보았으나 비특이적이고 관찰자 간 일치도가 낮아 단독 진단 근거로 <mark style="background-color:red;">사용하지 않음</mark>
 {% endhint %}
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
@@ -58,7 +58,7 @@
 
 * **(당일)** 소리 지르기·노래·심한 기침 직후 갑작스러운 심한 음성 변화 또는 목소리가 나오지 않음 `성대 출혈`
 * **(당일)** 혈역학적으로 안정적이나 새로 발생한 토혈·흑색변 `상부위장관 출혈`
-* ≥4주 호전되지 않는 쉰 목소리, <mark style="background-color:red;">4주 전이라도</mark> ≥<mark style="background-color:red;">45세에서 원인 불명으로 지속되는 쉰 목소리</mark>, 또는 흡연력·경부 종괴·두경부암 병력·최근 삽관/경부 수술 등 고위험 소견을 동반한 발성장애 `후두암` `성대 마비`
+* ≥4주 호전되지 않는 쉰 목소리, 4주 전이라도 ≥45세에서 원인 불명으로 지속되는 쉰 목소리, 또는 흡연력·경부 종괴·두경부암 병력·최근 삽관/경부 수술 등 고위험 소견을 동반한 발성장애 `후두암` `성대 마비`
 * 진행성 삼킴곤란 또는 연하통(odynophagia) `식도암` `식도 협착` `호산구 식도염`
 * 원인 불명의 체중 감소·빈혈 `식도암` `상부위장관 출혈`
 * 귀 진찰이 정상인 원인 불명의 일측성 이통, 지속성·일측성 인후통, 경부 종괴 `두경부 악성 종양`
@@ -96,7 +96,7 @@
   * 결과 해석 : AET ＞6%(무선 pH 검사는 2일 이상)는 GERD의 객관적 근거, 모든 날 AET ＜4%이면 산 억제 치료 반응 가능성이 낮음. 이는 GERD 평가 지표이며 LPRD 확진 기준이 아님 <mark style="color:$info;">\[Gut 2024]</mark>
   * 역류와 인후두 증상 사이의 양성 연관성은 LPRD 가능성을 높이지만, 증상 기록의 정확성에 따라 해석에 한계가 있음 <mark style="color:$info;">\[Am J Gastroenterol 2026]</mark>
 * HEMII-pH(하인두 역류 평가), 타액 pepsin 검사 : 절단점·표준화에 논란이 있어 일상적 진단검사로 사용하지 않음
-* <mark style="background-color:red;">oropharyngeal pH 검사 : 현재 routine 진단검사로 권고하지 않음</mark>
+* oropharyngeal pH 검사 : 현재 routine 진단검사로 권고하지 않음
 * 경험적 치료 반응은 진단을 확정하지 못하며, 무반응이면 약제 증량보다 진단 재평가를 우선
 
 ### <mark style="color:orange;">감별</mark>
@@ -210,16 +210,16 @@ flowchart TD
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
-* [산 분비 억제제](../224_/073_-gidrugs.md#gastric-antisecretory-drug) : PPI, H2-차단제; 전형적 GERD 증상이 없는 단독 인후두 증상에서의 효과는 제한적이며 논란이 있음
+* [산 분비 억제제](../224_/073_-gidrugs.md#gastric-antisecretory-drug) : PPI, H2-차단제, <mark style="background-color:red;">P-CAB</mark>; 전형적 GERD 증상이 없는 단독 인후두 증상에서의 효과는 제한적이며 논란이 있음
 
 #### <mark style="color:$primary;">PPI</mark>
 
 * 전형적 GERD 증상 또는 객관적 GERD가 있는 환자에서 GERD 치료 기준에 따라 사용
 * isolated throat symptom만 있는 경우 routine 경험 치료를 피함
-* omeprazole : 20 ㎎ qd 또는 동등 표준 용량을 식전 30\~60분에 시작할 수 있음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오엠피</mark>](https://www.health.kr/drug/A11A0120A0565)<mark style="color:blue;">]</mark>
+* <mark style="background-color:red;">omeprazole 20 ㎎ qd</mark> 또는 동등 표준 용량을 식전 30\~60분에 시작할 수 있음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오엠피</mark>](https://www.health.kr/drug/A11A0120A0565)<mark style="color:blue;">]</mark>
   * 2\~4주경 부분 반응 시 복용법·순응도 확인 후 필요시 omeprazole 20 ㎎ bid 또는 동등 용량으로 최적화하고, 계획된 약 8\~12주 평가에서 효과 판정
-  * <mark style="background-color:red;">1일 2회 투여와 8\~12주 평가는 지침에 따른 요법으로, 오엠피의 GERD 증상 치료 허가 용법(20 ㎎ qd, 2\~4주)과 다르므로 급여 인정 여부를 별도로 확인</mark>
-  * <mark style="background-color:red;">LPRD 자체의 치료는 허가 적응증에 해당하지 않음</mark>
+  * 1일 2회 투여와 8\~12주 평가는 지침에 따른 요법으로, 오엠피의 GERD 증상 치료 허가 용법(20 ㎎ qd, 2\~4주)과 다르므로 급여 인정 여부를 별도로 확인
+  * LPRD 자체의 치료는 허가 적응증에 해당하지 않음
 * 전형적 GERD 증상이 동반된 LPS의 PPI trial 용량 <mark style="color:$info;">\[Am J Gastroenterol 2026; Clin Gastroenterol Hepatol 2023]</mark>
   * San Diego 합의문 : 처음부터 bid로 약 3개월 투여하면 반응 평가에 충분함
   * AGA : qd로 시작하고 반응이 불충분하면 bid로 증량
@@ -245,7 +245,7 @@ flowchart TD
 * 제한점
   * LPR 치료는 허가 외 사용
   * 객관적 GERD 근거 없는 단독 인후두 증상에 routine으로 권고할 근거는 부족
-  * PPI 무반응만을 근거로 P-CAB로 교체하지 않음
+  * PPI 무반응만을 근거로 <mark style="background-color:red;">P-CAB으로</mark> 교체하지 않음
 * 장기 복용 후 중단 방법은 환자의 GERD 적응증·용량·복용 기간과 중단 증상에 따라 개별화
 
 #### <mark style="color:$primary;">Alginate</mark>
@@ -284,7 +284,7 @@ flowchart TD
 
 ## <mark style="color:green;">시술 및 기타 처치</mark>
 
-* 항역류 수술은 단독 인후두 증상 또는 PPI 무반응만으로 결정하지 않으며, 객관적 GERD가 확인되고 역류와 치료 대상 증상의 관련성, 식도 운동 기능 및 수술 적합성을 평가한 뒤 전문기관에서 선별적으로 고려 <mark style="color:$info;background-color:red;">\[Am J Gastroenterol 2022]</mark>
+* 항역류 수술은 단독 인후두 증상 또는 PPI 무반응만으로 결정하지 않으며, 객관적 GERD가 확인되고 역류와 치료 대상 증상의 관련성, 식도 운동 기능 및 수술 적합성을 평가한 뒤 전문기관에서 선별적으로 고려 <mark style="color:$info;">\[Am J Gastroenterol 2022]</mark>
 * 수술 후 인후두 증상 호전은 보장되지 않음
 
 ***
@@ -311,7 +311,7 @@ flowchart TD
 >
 > 약제 정보: [<mark style="color:blue;">거드액 1.25 g/25 ㎖</mark>](https://www.health.kr/drug/2018120300069)
 >
-> _✽ 생활습관 교정과 비-reflux 원인 평가를 병행. 객관적 GERD 근거 없는 단독 인후두 증상에는 PPI를 routine으로 추가하지 않음. 허가 용법은 1회 20\~60 ㎖, 1일 3\~4회 공복 투여. <mark style="background-color:red;">단독 인후두 증상에 대한 사용은 허가 외 사용이며 급여 인정기준에도 해당하지 않음.</mark>_
+> _✽ 생활습관 교정과 비-reflux 원인 평가를 병행. 객관적 GERD 근거 없는 단독 인후두 증상에는 PPI를 routine으로 추가하지 않음. 허가 용법은 1회 20\~60 ㎖, 1일 3\~4회 공복 투여. 단독 인후두 증상에 대한 사용은 허가 외 사용이며 급여 인정기준에도 해당하지 않음._
 
 > **처방례 2. 전형적 GERD 증상이 동반된 경우의 초기 trial**
 >
@@ -320,11 +320,11 @@ flowchart TD
 > 거드액 1.25 g/25 ㎖   1회 1포, 1일 3~4회 (식간 및 취침 전 공복, 필요시 병용)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">오엠피정 20 ㎎</mark>](https://www.health.kr/drug/A11A0120A0565) <mark style="background-color:red;">·</mark> [<mark style="color:blue;">거드액 1.25 g/25 ㎖</mark>](https://www.health.kr/drug/2018120300069)
+> 약제 정보: [<mark style="color:blue;">오엠피정 20 ㎎</mark>](https://www.health.kr/drug/A11A0120A0565) · [<mark style="color:blue;">거드액 1.25 g/25 ㎖</mark>](https://www.health.kr/drug/2018120300069)
 >
 > _✽ heartburn/regurgitation 등 전형적 GERD 증상이 동반된 경우에 사용. 2\~4주경 초기 경과에서 부분 반응이면 복용법·순응도를 먼저 확인하고 필요시 omeprazole 20 ㎎ bid 또는 동등 용량으로 최적화(오엠피의 허가 용법 외). 계획된 약 8\~12주 평가에서 효과를 판정하며 무반응이면 고용량 trial을 반복하지 않고 진단 재평가 및 객관적 역류검사 고려. 약제 감량·중단은 별도의 GERD 유지치료 적응증과 구분하여 결정._
 >
-> _<mark style="background-color:red;">✽ 거드액은 필요시 선택적으로 병용하며, 급여는 역류성식도염의 자각증상 개선에 한함.</mark>_
+> _✽ 거드액은 필요시 선택적으로 병용하며, 급여는 역류성식도염의 자각증상 개선에 한함._
 
 ***
 
@@ -336,7 +336,7 @@ flowchart TD
   * 장기·고용량 복용 후 중단하면 일시적 반동 증상이 생길 수 있음; 단계적 감량 또는 즉시 중단 중 상황에 맞게 선택
 * **P-CAB(tegoprazan, fexuprazan)** - 식사와 무관하게 복용 가능
 * **alginate** <mark style="color:blue;">\[거드액]</mark> - 공복(식전 1시간 또는 식후 3시간)에 복용, 야간 증상이 있으면 취침 전 공복 시점; 다른 경구약과 시간 간격을 둠
-* **gabapentin·pregabalin** - 허가 외 사용임을 설명; <mark style="background-color:red;">졸림·어지럼으로 운전에 주의하고 음주 금지; 진정제·opioid 등 병용 여부 확인; 임의 중단 금지</mark>
+* **gabapentin·pregabalin** - 허가 외 사용임을 설명; 졸림·어지럼으로 운전에 주의하고 음주 금지; 진정제·opioid 등 병용 여부 확인; 임의 중단 금지
 * **nortriptyline** - 허가 외 사용임을 설명; 졸음·구강 건조·변비·배뇨장애·기립저혈압 안내
 
 ***
@@ -349,7 +349,7 @@ flowchart TD
   * 지속성 발성장애 4주 후두경 평가와 후두 관찰 전 단독 발성장애의 항역류제 처방 제한
 * \[Am J Gastroenterol 2026] Yadlapati R, et al. [The San Diego Consensus for Laryngopharyngeal Symptoms and Laryngopharyngeal Reflux Disease](https://doi.org/10.14309/ajg.0000000000003482). Am J Gastroenterol. 2026;121(2):322-336.
   * LPS와 LPRD 구분·검사 경로·PPI trial·다학제 접근
-* \[Clin Gastroenterol Hepatol 2023] Chen JW, et al. [AGA Clinical Practice Update on the Diagnosis and Management of Extraesophageal Gastroesophageal Reflux Disease: Expert Review](https://doi.org/10.1016/j.cgh.2023.01.040). Clin Gastroenterol Hepatol. 2023;21<mark style="background-color:red;">(6)</mark>:1414-1421.e3.
+* \[Clin Gastroenterol Hepatol 2023] Chen JW, et al. [AGA Clinical Practice Update on the Diagnosis and Management of Extraesophageal Gastroesophageal Reflux Disease: Expert Review](https://doi.org/10.1016/j.cgh.2023.01.040). Clin Gastroenterol Hepatol. 2023;21(6):1414-1421.e3.
   * 단독 인후두 증상의 검사 우선 전략과 치료 무반응 평가
 * \[Eur Arch Otorhinolaryngol 2026] Lechien JR, et al. [European clinical practice guideline: managing and treating laryngopharyngeal reflux disease](https://doi.org/10.1007/s00405-024-09181-z). Eur Arch Otorhinolaryngol. 2026;283:629-641.
   * 온라인 출판 2024; HEMII-pH·식이·alginate에 관한 유럽 합의, 검사 지위는 다른 합의문과 차이가 있음
@@ -362,11 +362,11 @@ flowchart TD
   * fexuprazan과 esomeprazole 비교; 위약군 부재 및 증상·후두 소견 기반 환자 선정의 한계
 * \[Ann Otol Rhinol Laryngol 2011] Koufman JA. [Low-acid diet for recalcitrant laryngopharyngeal reflux: therapeutic benefits and their implications](https://doi.org/10.1177/000348941112000501). Ann Otol Rhinol Laryngol. 2011;120(5):281-287.
   * 저산성 식이의 소규모 비대조 연구
-* <mark style="background-color:red;">\[Am J Gastroenterol 2022]</mark> Katz PO, et al. [ACG Clinical Guideline: Guidelines for the Diagnosis and Management of Gastroesophageal Reflux Disease](https://doi.org/10.14309/ajg.0000000000001538). Am J Gastroenterol. 2022;117<mark style="background-color:red;">(1)</mark>:27-56.
+* \[Am J Gastroenterol 2022] Katz PO, et al. [ACG Clinical Guideline: Guidelines for the Diagnosis and Management of Gastroesophageal Reflux Disease](https://doi.org/10.14309/ajg.0000000000001538). Am J Gastroenterol. 2022;117(1):27-56.
   * 식도외 증상·치료 불응 시 검사·항역류 수술 적응증
-* <mark style="background-color:red;">\[Gut 2024]</mark> Gyawali CP, et al. [Updates to the modern diagnosis of GERD: Lyon consensus 2.0](https://doi.org/10.1136/gutjnl-2023-330616). Gut. 2024;73<mark style="background-color:red;">(2)</mark>:361-371.
+* \[Gut 2024] Gyawali CP, et al. [Updates to the modern diagnosis of GERD: Lyon consensus 2.0](https://doi.org/10.1136/gutjnl-2023-330616). Gut. 2024;73(2):361-371.
   * 역류검사의 AET 해석과 객관적 GERD 진단
-* <mark style="background-color:red;">\[NICE NG12]</mark> NICE. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12).
+* \[NICE NG12] NICE. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12).
   * 45세 이상에서 지속되는 원인 불명 목쉼과 경부 종괴 평가
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
@@ -398,12 +398,11 @@ flowchart TD
 
 #### <mark style="color:$primary;">약을 처방받으셨다면</mark>
 
-* 위산 억제제(PPI)는 1일 1회이면 **아침 식사 30\~60분 전**, 1일 2회이면 **아침·저녁 식사 30\~60분 전**에 드세요.
+* 위산 억제제(PPI)는 1일 1회이면 **아침 식사 30\~60분 전**, 1일 2회이면 **아침·저녁 식사 30\~60분 전**에 <mark style="background-color:red;">씹거나 부수지 말고 그대로 삼키세요.</mark>
 * 케이캡, 펙수클루 등 새로운 위산 억제제(P-CAB)는 식사와 무관하게 복용할 수 있습니다.
 * 거드액 같은 공복 복용 알긴산나트륨 제제는 **식사와 식사 사이의 공복**에 드세요. 밤에 증상이 있어 자기 전에 복용하도록 처방받았다면, 저녁 식사 후 충분한 시간이 지난 공복 상태에서 드세요. 다른 약과의 복용 간격은 주치의·약사에게 확인하세요.
 * 모든 인후두 증상에 위산 억제제가 필요한 것은 아닙니다. 정해진 평가 기간 후 효과가 없으면 임의로 증량·연장하지 말고 진단을 다시 확인하세요. 다만 식도 질환 때문에 약을 유지해야 하는 경우가 있으므로 중단 여부는 주치의와 상의하세요.
-* 장기간 위산 억제제를 복용했다면 중단 방법을 주치의와 상의하세요.
-* 위산 억제제(PPI)는 씹거나 부수지 말고 삼키세요. 오래 복용하다 중단하면 일시적으로 증상이 다시 심해질 수 있습니다.
+* <mark style="background-color:red;">장기간 위산 억제제를 복용하다 중단하면 일시적으로 증상이 다시 심해질 수 있으므로, 중단 방법을 주치의와 상의하세요.</mark>
 * 가바펜틴·프레가발린은 허가된 용도 밖으로 처방하는 약입니다. 졸리거나 어지러울 수 있으므로 운전에 주의하고 술을 피하세요. 수면제·진정제·마약성 진통제를 복용 중이면 알려 주시고, 임의로 중단하지 마세요.
 * 노르트립틸린도 허가된 용도 밖으로 처방하는 약입니다. 졸음, 입마름, 변비, 소변보기 어려움, 일어설 때 어지럼이 생길 수 있습니다.
 
@@ -416,8 +415,8 @@ flowchart TD
 
 #### <mark style="color:$primary;">당일 진료가 필요한 경우</mark>
 
-* <mark style="background-color:red;">어지럼이 없더라도 피를 토하거나 검은 변이 나올 때</mark>
-* <mark style="background-color:red;">소리를 지르거나 노래를 부르거나 심하게 기침한 직후 갑자기 목소리가 심하게 변하거나 나오지 않을 때</mark>
+* 어지럼이 없더라도 피를 토하거나 검은 변이 나올 때
+* 소리를 지르거나 노래를 부르거나 심하게 기침한 직후 갑자기 목소리가 심하게 변하거나 나오지 않을 때
 
 #### <mark style="color:$primary;">빠른 시일 내 진료가 필요한 경우</mark>
 
@@ -425,7 +424,7 @@ flowchart TD
 * 삼킬 때 통증이 생기거나 점차 음식을 삼키기 어려워질 때
 * 한쪽 귀가 원인 불명으로 아플 때
 * 목 한쪽이 계속 아프거나 목에 원인 모를 덩이가 만져질 때
-* <mark style="background-color:red;">쉰 소리가 4주가 지나도 낫지 않을 때</mark>
-  * <mark style="background-color:red;">45세 이상이거나 담배를 피우는 분, 목의 덩이·삼킴곤란이 함께 있는 분은 4주를 기다리지 말고 진료받으세요.</mark>
+* 쉰 소리가 4주가 지나도 낫지 않을 때
+  * 45세 이상이거나 담배를 피우는 분, 목의 덩이·삼킴곤란이 함께 있는 분은 4주를 기다리지 말고 진료받으세요.
 * 이유 없이 체중이 줄 때
 * 음식물이 자주 기도로 넘어가거나 흡인성 폐렴이 반복될 때
