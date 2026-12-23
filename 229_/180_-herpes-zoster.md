@@ -3,7 +3,7 @@
 ## <mark style="color:green;">일반 사항</mark>
 
 * 수두-대상포진바이러스(varicella-zoster virus, VZV)가 감각신경절에 잠복한 후 재활성화되어 발생하는 통증성 수포성 질환
-* 기전 : 수두 감염 후 VZV가 후근신경절 또는 뇌신경 감각신경절에 잠복 → 세포매개면역 저하 시 재활성화 → 해당 감각신경을 따라 피부로 이동하여 피부분절성 발진과 신경통 유발
+* 기전 : 수두 감염 후 VZV가 후근신경절 또는 뇌신경 감각신경절에 잠복 → 세포매개면역저하 시 재활성화 → 해당 감각신경을 따라 피부로 이동하여 피부분절성 발진과 신경통 유발
   * 항바이러스제는 증식 중인 VZV의 DNA 복제를 억제하지만 잠복 감염을 제거하지는 못함
 * 일생 중 발생 위험은 약 30%로 추정되며(미국 자료), 연령 증가와 면역저하에 따라 위험 및 합병증이 증가
 * 호발 부위 : 몸통(특히 흉부 피부분절)과 얼굴; 얼굴에서는 삼차신경 제1분지(V1)가 중요함. 일반적으로 한 개 또는 인접한 두 개의 피부분절을 편측으로 침범하며 정중선을 거의 넘지 않음
@@ -22,7 +22,7 @@
 * 반면 COVID-19 백신 접종 후 대상포진 위험 증가 여부는 연구 결과가 일관되지 않고 인과관계가 확립되지 않음. <mark style="color:$info;">\[JAMA Netw Open 2022; J Infect Dis 2023]</mark>
   * 이러한 관찰 결과를 COVID-19 예방접종 제한의 근거로 해석하지 않으며, 발생 시 조기 진단·치료 원칙은 동일함
 
-### <mark style="color:orange;">합병증 위험 인자</mark>
+### <mark style="color:orange;">합병증 위험인자</mark>
 
 * 고령, 면역저하 상태
 * 안구(V1) 또는 귀 부위 이환
@@ -100,7 +100,7 @@
 * 가장 흔히 사용하는 정의 : 발진 발생 후 90일 이상 해당 피부분절에 지속되는 통증
   * 발진 후 30\~90일의 통증은 아급성 대상포진 통증으로 구분할 수 있으나, 치료를 90일까지 미루지 않음
   * 대한통증학회 2026 난치성 PHN 지침은 실제 진료를 반영하여 발진 후 1개월을 초과해 1차 약제에도 NRS ≥4인 통증이 지속되는 환자를 적용 대상으로 삼음
-* 위험 인자 : 고령, 심한 급성 통증, 심한 발진, 안면 또는 V1 침범, 면역저하
+* 위험인자 : 고령, 심한 급성 통증, 심한 발진, 안면 또는 V1 침범, 면역저하
 * 작열통·전격통·감각저하·감각과민·이질통(allodynia)이 나타나며 수개월\~수년 지속될 수 있음
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
@@ -355,10 +355,10 @@ brivudine 종료 후 최소 4주가 지난 뒤 fluoropyrimidine 또는 flucytosi
 * 중단 시 점진적으로 감량함. [뉴론틴](https://www.health.kr/drug/A11ABBBBB1034) 2026-10-07 개정 설명서 예시 : 900\~1,800 ㎎/day는 최소 1주, 3,600 ㎎/day는 최소 3주에 걸쳐 중단. Pregabalin은 최소 1주에 걸쳐 감량하며 장기 투여·금단 증상 등에 따라 더 천천히 조정
 * Gabapentinoid와 opioid·benzodiazepine 등 중추신경억제제를 병용하면 호흡억제 위험이 증가하므로 고령·호흡기질환 환자는 특히 주의
 * Gabapentin은 마그네슘·알루미늄 제산제 투여 최소 2시간 후 복용함. Pregabalin은 부종·체중증가와 심부전 악화 가능성을 확인하며, 가임 여성은 임신 가능성·효과적인 피임을 상담함
-* amitriptyline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에트라빌</mark>](https://www.health.kr/drug/A11A0570B0082)<mark style="color:blue;">]</mark>은 심근경색 회복 초기·녹내장·전립선비대 등 배뇨장애·부정맥·급성 섬망·MAOI 투여 중 등에서 금기임. 저용량 허가 외 사용에도 해당 금기를 적용하며 단순 부작용 관찰로 대체하지 않음; 다른 TCA에는 해당 제품의 허가사항을 별도 적용(☞ [통증](001_-pain.md))
+* amitriptyline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에트라빌</mark>](https://www.health.kr/drug/A11A0570B0082)<mark style="color:blue;">]</mark>은 심근경색 회복 초기·녹내장·전립선비대 등 배뇨장애·부정맥·급성 섬망·MAO 억제제 투여 중 등에서 금기임. 저용량 허가 외 사용에도 해당 금기를 적용하며 단순 부작용 관찰로 대체하지 않음; 다른 TCA에는 해당 제품의 허가사항을 별도 적용(☞ [통증](001_-pain.md))
 * TCA의 신경병성 통증 치료는 허가 외 사용임; 부정맥·QT 연장 위험, 녹내장·요폐 및 항콜린 부작용을 확인. acetaminophen 제품의 TCA 병용 금기에도 유의하며 tramadol 병용 시 세로토닌증후군·경련 위험이 증가함
 
-<table><thead><tr><th width="150">약제</th><th width="230">시작 및 증량 예시</th><th>주요 주의사항</th></tr></thead><tbody><tr><td><strong>lidocaine patch</strong><br><mark style="color:blue;">[리도탑 카타플라스마]</mark></td><td>통증 부위의 손상되지 않은 피부에 1\~3매<br>최대 12시간 부착 후 12시간 휴약</td><td>열린 상처·활성 수포 위에 부착하지 않음<br>찜질팩·전기장판 등 외부 열원 회피<br>국소 피부반응</td></tr><tr><td><strong>gabapentin</strong><br><mark style="color:blue;">[뉴론틴 등]</mark></td><td>300 ㎎ hs → 300 ㎎ bid → 300 ㎎ tid<br>고령자는 [<mark style="color:blue;">100</mark>](https://www.health.kr/drug/A11ABBBBB1033)\~300 ㎎ hs부터 더 천천히 증량<br>통상 900\~1,800 ㎎/day, 필요시 최대 3,600 ㎎/day</td><td>신기능에 따른 감량 필수<br>졸림, 어지럼, 부종, 낙상</td></tr><tr><td><strong>pregabalin</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">리리카</mark>](https://www.health.kr/drug/A11AOOOOO8537)<mark style="color:blue;"> 등]</mark></td><td>75 ㎎ bid로 시작<br>3\~7일 후 [<mark style="color:blue;">150 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO8538) bid까지 증량 가능<br>필요시 이후 7일 간격으로 최대 [<mark style="color:blue;">300 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO9637) bid<br>고령·쇠약자는 더 낮게 시작</td><td>신기능에 따른 감량 필수<br>졸림, 어지럼, 부종, 체중증가</td></tr><tr><td><strong>amitriptyline</strong><br><mark style="color:blue;">[에트라빌]</mark></td><td>10\~[<mark style="color:blue;">25 ㎎</mark>](https://www.health.kr/drug/A11A0570A0148) hs로 시작<br>1\~2주 간격으로 서서히 증량</td><td>항콜린작용, 기립저혈압, 진정, QT 연장<br>고령자는 가능한 한 회피하거나 매우 저용량 사용</td></tr><tr><td><strong>nortriptyline</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">센시발</mark>](https://www.health.kr/drug/A11A1130A0032)<mark style="color:blue;">]</mark></td><td>10\~[<mark style="color:blue;">25 ㎎</mark>](https://www.health.kr/drug/A11A1130A0033) hs로 시작<br>1\~2주 간격으로 서서히 증량</td><td>amitriptyline보다 항콜린·진정 작용이 상대적으로 적지만 고령자 주의<br>센시발 금기 : 녹내장·요폐, 최근 심근경색, 중증 전도장애, MAOI/다른 TCA 병용 등</td></tr><tr><td><strong>capsaicin 0.075% cream</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">다이악센</mark>](https://www.health.kr/drug/A11AMMMMM0570)<mark style="color:blue;">]</mark></td><td>소량 1일 3\~4회(4시간 이상 간격)<br>수 주간 규칙적으로 사용</td><td>초기 작열감·발적, 점막·손상 피부 회피<br>피부 상처가 치유된 뒤 사용<br>도포 후 손 씻기, 가열·온수욕·붕대 밀폐 회피</td></tr><tr><td><strong>tramadol ± acetaminophen</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">울트라셋</mark>](https://www.health.kr/drug/2020052200012)<mark style="color:blue;"> 등]</mark></td><td>다른 치료가 불충분한 중증 통증의 단기 구조요법</td><td>진정, 낙상, 변비, 의존성, 경련, 세로토닌증후군<br>신·간기능 및 병용약물 확인</td></tr></tbody></table>
+<table><thead><tr><th width="150">약제</th><th width="230">시작 및 증량 예시</th><th>주요 주의사항</th></tr></thead><tbody><tr><td><strong>lidocaine patch</strong><br><mark style="color:blue;">[리도탑 카타플라스마]</mark></td><td>통증 부위의 손상되지 않은 피부에 1\~3매<br>최대 12시간 부착 후 12시간 휴약</td><td>열린 상처·활성 수포 위에 부착하지 않음<br>찜질팩·전기장판 등 외부 열원 회피<br>국소 피부반응</td></tr><tr><td><strong>gabapentin</strong><br><mark style="color:blue;">[뉴론틴 등]</mark></td><td>300 ㎎ hs → 300 ㎎ bid → 300 ㎎ tid<br>고령자는 [<mark style="color:blue;">100</mark>](https://www.health.kr/drug/A11ABBBBB1033)\~300 ㎎ hs부터 더 천천히 증량<br>통상 900\~1,800 ㎎/day, 필요시 최대 3,600 ㎎/day</td><td>신기능에 따른 감량 필수<br>졸림, 어지럼, 부종, 낙상</td></tr><tr><td><strong>pregabalin</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">리리카</mark>](https://www.health.kr/drug/A11AOOOOO8537)<mark style="color:blue;"> 등]</mark></td><td>75 ㎎ bid로 시작<br>3\~7일 후 [<mark style="color:blue;">150 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO8538) bid까지 증량 가능<br>필요시 이후 7일 간격으로 최대 [<mark style="color:blue;">300 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO9637) bid<br>고령·쇠약자는 더 낮게 시작</td><td>신기능에 따른 감량 필수<br>졸림, 어지럼, 부종, 체중증가</td></tr><tr><td><strong>amitriptyline</strong><br><mark style="color:blue;">[에트라빌]</mark></td><td>10\~[<mark style="color:blue;">25 ㎎</mark>](https://www.health.kr/drug/A11A0570A0148) hs로 시작<br>1\~2주 간격으로 서서히 증량</td><td>항콜린작용, 기립저혈압, 진정, QT 연장<br>고령자는 가능한 한 회피하거나 매우 저용량 사용</td></tr><tr><td><strong>nortriptyline</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">센시발</mark>](https://www.health.kr/drug/A11A1130A0032)<mark style="color:blue;">]</mark></td><td>10\~[<mark style="color:blue;">25 ㎎</mark>](https://www.health.kr/drug/A11A1130A0033) hs로 시작<br>1\~2주 간격으로 서서히 증량</td><td>amitriptyline보다 항콜린·진정 작용이 상대적으로 적지만 고령자 주의<br>센시발 금기 : 녹내장·요폐, 최근 심근경색, 중증 전도장애, MAO 억제제/다른 TCA 병용 등</td></tr><tr><td><strong>capsaicin 0.075% cream</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">다이악센</mark>](https://www.health.kr/drug/A11AMMMMM0570)<mark style="color:blue;">]</mark></td><td>소량 1일 3\~4회(4시간 이상 간격)<br>수 주간 규칙적으로 사용</td><td>초기 작열감·발적, 점막·손상 피부 회피<br>피부 상처가 치유된 뒤 사용<br>도포 후 손 씻기, 가열·온수욕·붕대 밀폐 회피</td></tr><tr><td><strong>tramadol ± acetaminophen</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">울트라셋</mark>](https://www.health.kr/drug/2020052200012)<mark style="color:blue;"> 등]</mark></td><td>다른 치료가 불충분한 중증 통증의 단기 구조요법</td><td>진정, 낙상, 변비, 의존성, 경련, 세로토닌증후군<br>신·간기능 및 병용약물 확인</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">Gabapentinoid 신기능 조절</mark>
 
@@ -462,32 +462,16 @@ brivudine 종료 후 최소 4주가 지난 뒤 fluoropyrimidine 또는 flucytosi
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-> **항바이러스제 복용**
->
-> * 처방된 기간(보통 7일) 동안 정해진 횟수를 지켜 복용합니다. 임의로 중단하거나 남은 약을 다음 재발 시 복용하지 않습니다.
-> * 신기능이 저하된 환자는 용량·간격 조절이 필요하므로 반드시 확인합니다.
-
-> **통증약 복용과 중단**
->
-> * 신경통약을 복용한 뒤 졸리거나 어지러우면 운전·음주를 피하고 낙상에 주의합니다. 갑자기 중단하지 말고 의료진이 안내한 감량 일정을 따릅니다.
-> * 항바이러스제 복용 중 소변이 뚜렷하게 줄거나 혼란·환각·심한 졸림이 새로 생기면 즉시 진료받습니다.
-> * 리도탑은 12시간 붙인 뒤 12시간 떼어 두며, 물집·상처 위에는 붙이지 않고 찜질팩·전기장판으로 데우지 않습니다.
-> * amitriptyline을 복용하는 동안에는 타이레놀 등 acetaminophen 제품을 함께 복용하지 않도록 설명합니다.
-
-> **전파 예방**
->
-> * 모든 병변이 딱지로 변할 때까지 병변을 덮고 손 위생을 철저히 합니다.
-> * 수두 면역이 없는 임신부, 신생아 및 중증 면역저하자와의 접촉을 피하도록 설명합니다.
-
-> **경고 징후 교육**
->
-> * 눈 통증·충혈·시력저하, 안면마비, 청력저하·현훈, 심한 두통·의식 변화, 새로운 근력저하, 호흡곤란 또는 전신 발진이 생기면 즉시 재평가가 필요함을 설명합니다.
-
-> **언제 다시 병원을 방문해야 하나요?**
->
-> * 발진 발생 7일 이후에도 새 수포가 나타나거나 치료 중 병변이 계속 확대되는 경우
-> * 발진이 나은 뒤에도 4주 이상 통증이 지속되거나 악화되는 경우
-> * PHN 약물치료에도 통증·수면장애가 지속되거나 부작용으로 복용이 어려운 경우 - 통증의학과 의뢰 고려
+* **항바이러스제** - 처방 기간(보통 7일) 동안 정해진 횟수로 복용; 남은 약을 다음 재발 때 복용하지 않음; 신기능 저하 시 용량·간격 조절 확인
+  * 소변량 감소, 새로운 혼란·환각·심한 졸림은 즉시 진료
+* **신경통약** - 졸리거나 어지러우면 운전·음주를 피하고 낙상 주의; 갑자기 중단하지 않고 감량 일정에 따름
+* **lidocaine 패취** <mark style="color:blue;">\[리도탑]</mark> - 12시간 붙이고 12시간 뗌; 물집·상처 위에 붙이지 않고 찜질팩·전기장판으로 데우지 않음
+* **amitriptyline** - 복용 중 타이레놀 등 acetaminophen 제품을 함께 복용하지 않음
+* **전파 예방** - 모든 병변이 딱지로 변할 때까지 덮고 손 위생; 수두 면역이 없는 임신부, 신생아, 중증 면역저하자와의 접촉을 피함
+* **재진 기준**
+  * 눈 통증·충혈·시력저하, 안면마비, 청력저하·현훈, 심한 두통·의식 변화, 새 근력저하, 호흡곤란, 전신 발진은 즉시 재평가
+  * 발진 발생 7일 이후에도 새 수포가 나타나거나 병변이 계속 확대되면 재진
+  * 발진이 나은 뒤에도 4주 이상 통증이 지속·악화되거나, PHN 약물치료에도 조절되지 않거나 부작용으로 복용이 어려우면 통증의학과 의뢰 고려
 
 ***
 
@@ -547,11 +531,15 @@ brivudine 종료 후 최소 4주가 지난 뒤 fluoropyrimidine 또는 flucytosi
 * 항바이러스제는 발진 후 가능한 한 빨리, 가급적 3일 이내에 시작해야 효과가 좋습니다.
 * 처방된 기간을 다 채워 복용하며, 증상이 좋아졌다고 임의로 중단하지 않습니다.
 * 통증약은 처방된 용법에 따라 복용하고, 아세트아미노펜(타이레놀 등)의 하루 총량과 소염진통제의 사용 기간을 지킵니다.
+  * **에트라빌(아미트리프틸린)을 먹는 동안에는 타이레놀 등 아세트아미노펜이 든 약을 함께 먹지 마십시오.** 감기약에도 들어 있을 수 있으니 확인하십시오.
+  * 신경통약을 먹고 졸리거나 어지러우면 운전과 술을 피하고 넘어지지 않게 주의하십시오. 갑자기 끊지 말고 안내받은 대로 줄이십시오.
+* 리도탑은 12시간 붙인 뒤 12시간 떼어 두십시오. 물집이나 상처 위에 붙이지 말고, 찜질팩이나 전기장판으로 데우지 마십시오.
+* 신장이 좋지 않으면 항바이러스제 용량을 조절해야 하므로 미리 알리십시오.
 
 #### <mark style="color:$primary;">이럴 때는 즉시 병원을 방문하세요</mark>
 
 * 눈 주위에 물집이 생기거나 눈이 아프고 시야가 흐려질 때
-* 귀 주위 물집과 함께 얼굴 한쪽이 움직이지 않거나 어지러울 때
+* 귀 주위 물집과 함께 얼굴 한쪽이 움직이지 않거나 어지럽거나 귀가 잘 안 들릴 때
 * 심한 두통, 의식이 흐려짐, 팔다리에 힘이 빠질 때
 * 물집이 몸 여러 곳으로 퍼지거나 숨이 찰 때
 * 항바이러스제를 먹는 중 소변이 크게 줄거나 정신이 혼란스러울 때
@@ -559,6 +547,7 @@ brivudine 종료 후 최소 4주가 지난 뒤 fluoropyrimidine 또는 flucytosi
 #### <mark style="color:$primary;">통증이 계속되면 다시 진료받으세요</mark>
 
 * 피부 병변이 나은 뒤에도 통증이 지속되거나 옷깃만 스쳐도 아프면 외래를 다시 방문하여 대상포진후신경통 여부를 평가받으십시오.
+* 발진이 생긴 지 7일이 지나도 새 물집이 계속 생기면 다시 진료받으십시오.
 
 #### <mark style="color:$primary;">예방접종이 권고됩니다</mark>
 
