@@ -378,6 +378,7 @@ class K followup;
 * [ACOG. Headaches in Pregnancy and Postpartum. Obstet Gynecol. 2022;139(5):944-972.](https://doi.org/10.1097/AOG.0000000000004766) - 임신·산후의 이차성 두통 평가
 * [Amin HP, et al. Diagnosis, Workup, Risk Reduction of Transient Ischemic Attack in the Emergency Department Setting. Stroke. 2023;54(3):e109-e121.](https://doi.org/10.1161/STR.0000000000000418) - 증상이 회복된 환자의 TIA 응급 평가
 * [Yaghi S, et al. Treatment and Outcomes of Cervical Artery Dissection in Adults. Stroke. 2024;55(3):e91-e106.](https://doi.org/10.1161/STR.0000000000000457) - 경부동맥 박리 의심 소견과 혈관영상
+* [대한고혈압학회. 고혈압 진료지침 2026. 제6판 수정본.](https://www.koreanhypertension.org/reference/guide?idno=10446\&mode=read) - 고혈압성 응급의 혈압 기준(≥180/110 ㎜Hg)
 * [Jones DW, et al. 2025 AHA/ACC High Blood Pressure Guideline. Circulation. 2025;152(11):e114-e218.](https://doi.org/10.1161/CIR.0000000000001356) - 고혈압성 응급과 급성 표적장기 손상
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>

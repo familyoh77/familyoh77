@@ -353,9 +353,9 @@ AKI에서는 체액 고갈과 울혈을 구분함. 심부전·폐부종 환자�
 
 * 본 챕터는 콩팥 질환 전반의 진단 도구를 다루므로 단일 질병코드를 적용하지 않으며, 진단된 개별 질환의 질병코드는 해당 챕터 참조
 
-## 주요 참고문헌 및 확인 자료
+## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
-### ＜임상 근거＞
+### <mark style="color:orange;">임상 근거</mark>
 
 * KDIGO CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(Suppl 4S):S117–S314. [지침](https://kdigo.org/guidelines/ckd-evaluation-and-management/)
 * American Diabetes Association Professional Practice Committee. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1):S246–S260. [DOI](https://doi.org/10.2337/dc26-S011)
@@ -375,7 +375,7 @@ AKI에서는 체액 고갈과 울혈을 구분함. 심부전·폐부종 환자�
 * Muriithi AK, et al. Utility of urine eosinophils in the diagnosis of acute interstitial nephritis. Clin J Am Soc Nephrol. 2013;8:1857–1862. [DOI](https://doi.org/10.2215/CJN.01330213)
 * Abdelhafez M, et al. Diagnostic Performance of Fractional Excretion of Sodium for the Differential Diagnosis of Acute Kidney Injury: A Systematic Review and Meta-Analysis. Clin J Am Soc Nephrol. 2022;17:785–797. [DOI](https://doi.org/10.2215/CJN.14561121)
 
-### ＜허가·급여 확인 자료＞
+### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * 식품의약품안전처. 의약품안전나라 — 의약품 품목허가정보. 국내 제품별 적응증·용법·금기 확인. [의약품안전나라](https://nedrug.mfds.go.kr/index)
 * 건강보험심사평가원. 검사·약제 급여기준 및 적용 조건. [HIRA](https://www.hira.or.kr)
@@ -384,24 +384,24 @@ AKI에서는 체액 고갈과 울혈을 구분함. 심부전·폐부종 환자�
 
 ## <mark style="color:blue;">환자 안내서</mark>
 
-### <mark style="color:$primary;">왜 소변 검사와 콩팥 기능 검사를 하나요?</mark>
+#### <mark style="color:$primary;">왜 소변 검사와 콩팥 기능 검사를 하나요?</mark>
 
 * 콩팥은 몸의 노폐물을 걸러내고 수분·전해질 균형을 맞추는 장기입니다. 초기에는 증상이 거의 없는 경우가 많아, 검사로 미리 확인하는 것이 중요합니다.
 * 혈액 크레아티닌으로 계산한 eGFR과 소변 알부민/크레아티닌 비율(uACR)을 함께 확인합니다. 일반 소변 검사에서 단백이 음성이어도 소량의 알부민은 검출되지 않을 수 있습니다.
 
-### <mark style="color:$primary;">검사 결과가 이상하다고 나오면 어떻게 하나요?</mark>
+#### <mark style="color:$primary;">검사 결과가 이상하다고 나오면 어떻게 하나요?</mark>
 
 * 한 번의 이상 소견만으로 만성콩팥병이라고 단정하지 않습니다. 물을 충분히 마시지 않았거나, 운동 직후, 발열 시에도 일시적으로 이상 소견이 나올 수 있습니다.
 * 검사 종류와 이상 정도에 따라 며칠\~수개월 안에 재검할 수 있습니다. 3개월 이상 지속되는 콩팥 구조 또는 기능 이상은 만성콩팥병을 시사하지만, 한 번의 이상 검사만으로 3개월을 기다리는 것은 아닙니다.
 
-### <mark style="color:$primary;">이런 증상이 있으면 바로 병원에 가세요</mark> 🚨
+#### <mark style="color:$primary;">이런 증상이 있으면 바로 병원에 가세요</mark> 🚨
 
 * 소변량이 갑자기 줄었거나 거의 나오지 않습니다
 * 붉은 소변에 핏덩어리(혈괴)가 섞여 나오면서 아랫배가 아프고 팽팽합니다
 * 평소와 다르게 숨이 차거나 의식이 흐릿합니다
 * 열·오한과 옆구리 통증이 함께 있거나, 열이 나면서 소변이 잘 나오지 않습니다
 
-### <mark style="color:$primary;">콩팥을 보호하는 습관</mark>
+#### <mark style="color:$primary;">콩팥을 보호하는 습관</mark>
 
 * **이부프로펜 등 진통소염제를 임의로 자주 복용하지 마십시오.** 특히 콩팥 기능이 떨어졌거나 탈수된 상태에서는 콩팥 손상이 생길 수 있습니다.
 * 복용 중인 처방약·일반약·한약·건강기능식품을 의료진에게 알려 주세요.
