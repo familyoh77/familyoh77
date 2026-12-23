@@ -208,7 +208,7 @@ flowchart TD
 #### <mark style="color:$primary;">경증 경구 치료</mark>
 
 * Cephalexin 500 ㎎ qid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">팔렉신</mark>](https://health.kr/drug/A11A0570A0301)<mark style="color:blue;">]</mark> - 1차 선택
-* Cefadroxil 500 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">듀리세프</mark>](https://www.health.kr/drug/A11A0930A0171)<mark style="color:blue;">]</mark> - 1차 선택
+* Cefadroxil 500 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">듀리세프</mark>](https://www.health.kr/drug/A11A0930A0171)<mark style="color:blue;">]</mark> - 1차 선택; 전염단핵구증에서는 금기
 * Cephradine 500 ㎎ qid - 질병관리청 2026 실무지침의 동급 대안
 * Clindamycin 300\~450 ㎎ qid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">훌그램</mark>](https://health.kr/drug/A11A1270A0184)<mark style="color:blue;">]</mark> - 대체 선택(150 ㎎ 캡슐 1회 2\~3개)
   * β-lactam을 사용할 수 없고 감수성이 적절한 경우 고려; 훌그램은 다른 항생제로 치료가 적당하지 않은 중증 감염에 사용하도록 제한되어 있어 경증에서 자동으로 선택하지 않음
@@ -223,7 +223,7 @@ flowchart TD
 
 * Cephalexin 500 ㎎ qid는 질병관리청 2026 실무지침 용법임. 팔렉신의 허가 성인 용량은 1일 1\~4 g, 통상 500 ㎎ bid\~tid로 기재되어 있어 기본 투여 횟수와 구분함
 * Cefadroxil 500 ㎎ bid는 성인 피부·피부조직 감염 허가 용법인 **1일 1 g, 1\~2회 분할**에 해당함. 질병관리청 2026 표의 1,000 ㎎ bid는 더 높은 지침 용량이므로 구분함
-* 같은 제품의 소아 피부·피부조직 감염 허가 용법은 **1일 30 ㎎/㎏을 2회 분할**임. 조제 후 [125 ㎎/5 ㎖](https://health.kr/drug/A11A0930A0186)는 25 ㎎/㎖이며, 성인 캡슐 처방례를 소아에게 그대로 적용하지 않음
+* 같은 제품의 소아 피부·피부조직 감염 허가 용법은 **1일 30 ㎎/㎏을 2회 분할**임. 건조시럽은 조제 후 [250 ㎎/5 ㎖](https://health.kr/drug/2019101700028)(50 ㎎/㎖)이며, 성인 캡슐 처방례를 소아에게 그대로 적용하지 않음
 * Cefadroxil의 **최소 10일**이라는 β-용혈성 사슬알균 감염 문구는 소아 **인두염·편도염** 용법 항목에 있으며, 피부감염 항목에는 별도 기간이 명시되어 있지 않음. 연조직염의 지침상 5일 요법과 구분하고 모든 연조직염에 10일을 일률적으로 적용하지 않음. 원인균·감염 부위·반응과 허가 문구를 함께 고려하여 기간을 결정함
 * 비복잡성 연조직염의 지침상 5일 요법과 달리, 훌그램 허가사항에는 β-용혈성 사슬알균 감염에 최소 10일 투여가 바람직하다는 문구가 있음. 팔렉신에는 대부분의 급성 감염에서 증상 소실 후 최소 2일간 투여를 계속한다는 문구가 있음. 5일을 모든 약제의 허가 기간으로 일반화하지 않으며, 남아 있는 피부 변색만으로 항생제를 계속 연장하지 않음
 
