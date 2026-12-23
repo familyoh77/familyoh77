@@ -331,7 +331,7 @@ _<mark style="color:$info;">(Ref. Korean J Lab Med 2010; J Med Microbiol 2019; J
 * 면봉·날카로운 기구 또는 강한 water jet을 이용한 공격적인 자가 제거는 출혈·점막 손상·흡인 위험이 있어 피함
 * 크거나 깊이 박혀 있거나 통증·연하곤란·구취가 지속되는 경우 이비인후과에서 제거 또는 cryptolysis/편도절제술을 개별 검토; 질산은 소작을 routine으로 권고할 근거는 부족
 
-### <mark style="color:orange;">편도 절제</mark>
+### <mark style="color:orange;">편도 절제</mark> <a href="#tonsillectomy" id="tonsillectomy"></a>
 
 #### <mark style="color:$primary;">효과 및 한계</mark>
 

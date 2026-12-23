@@ -408,7 +408,7 @@ flowchart TD
 * COPD : propranolol은 금기, arotinolol은 주의하며 다른 약제를 우선 고려
 * 저체중·쇠약 환자 : topiramate 피함(체중 감소); 초저용량부터 시작하여 천천히 적정
 
-#### <mark style="color:$primary;">약물</mark>
+#### <mark style="color:$primary;">약물</mark> <a href="#gabapentin-et" id="gabapentin-et"></a>
 
 **Arotinolol**
 

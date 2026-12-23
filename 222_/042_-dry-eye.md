@@ -306,7 +306,7 @@ flowchart TD
 #### <mark style="color:$primary;">국소 스테로이드</mark>
 
 * 단순 자극감만으로 사용하지 않으며, 감염성 각막염·헤르페스각막염 등을 배제하고 임상적으로 안구 표면 염증이 확인된 경우에 안과 감독 아래 단기간 사용
-* 염증의 정도에 맞는 점안 스테로이드를 선택하고 치료 전후 각막 상태와 안압을 평가; 임의 연장 또는 간헐적 장기 사용을 피함 (☞ [안과계 약제](037_1-ophthalmic-med.md#undefined-14))
+* 염증의 정도에 맞는 점안 스테로이드를 선택하고 치료 전후 각막 상태와 안압을 평가; 임의 연장 또는 간헐적 장기 사용을 피함 (☞ [안과계 약제](037_1-ophthalmic-med.md#topical-corticosteroids))
 * fluorometholone <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오큐메토론</mark>](https://www.health.kr/drug/A11ABBBBB0296)<mark style="color:blue;">]</mark>
   * 금기 : 만성 눈꺼풀염(제품 허가사항). 만성 눈꺼풀염이 동반되어 점안 스테로이드가 필요한 경우에는 안과 판단으로 loteprednol 등 대안을 고려(눈마름증 치료 목적은 허가 외 사용)
 * loteprednol <mark style="color:blue;">\[</mark>[<mark style="color:blue;">로테프로점안현탁액</mark>](https://www.health.kr/drug/2016072500005)<mark style="color:blue;">]</mark>
@@ -335,7 +335,7 @@ flowchart TD
 ### <mark style="color:orange;">항생제</mark>
 
 * 대상 : 2차 감염, MGD, rosacea, 눈꺼풀염
-* 국소 항생제 (☞ [안과계 약제](037_1-ophthalmic-med.md#undefined-10))
+* 국소 항생제 (☞ [안과계 약제](037_1-ophthalmic-med.md#topical-antibiotics))
 * 전신 항생제 : 보존치료에 반응하지 않는 중등도\~중증 MGD 또는 ocular rosacea에서 doxycycline 등을 안과 판단으로 제한적으로 고려(허가 외 사용)
   * 용량·기간은 연구마다 다양하며 장기간 routine 사용 근거는 제한적
   * doxycycline 금기 : 임부·수유부, 12세 미만 소아, 신부전, 중증 간기능 이상, 중증 근무력증([<mark style="color:blue;">모노신정</mark>](https://www.health.kr/drug/A11A1590B0042) 허가사항)

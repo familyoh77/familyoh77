@@ -89,7 +89,7 @@ Red flag가 없더라도 임상적으로 중증 질환이 의심되면 해당 �
   * 통증 상태나 기저질환이 변화할 때는 더 자주 재평가
 * 영상 검사 등은 통증 자체의 진단이 아닌 원인 및 심각한 문제 감별 목적으로 고려
 
-#### <mark style="color:$primary;">통증 강도 평가 척도</mark>
+#### <mark style="color:$primary;">통증 강도 평가 척도</mark> <a href="#pain-scales" id="pain-scales"></a>
 
 * 환자로 하여금 통증 정도를 표현하도록 함
 * 수치 평가 척도(Numeric Rating Scale, NRS) : 0("통증 없음")\~10("상상할 수 있는 가장 심한 통증") 숫자 중 현재 통증 강도를 선택; 임상에서 가장 널리 사용됨

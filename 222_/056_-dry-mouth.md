@@ -132,7 +132,7 @@
 * 치경이 없으면 설압자로 같은 소견을 관찰할 수 있으나, CODS의 정식 채점은 치경 기준임
 * 점수가 낮아도 임상 단서가 있으면 원인 평가를 진행 <mark style="color:$info;">\[Odontology 2018]</mark>
 
-#### <mark style="color:$primary;">선택 검사</mark>
+#### <mark style="color:$primary;">선택 검사</mark> <a href="#sialometry" id="sialometry"></a>
 
 * 모든 환자에게 일률적으로 시행하지 않고 병력·진찰에 따라 선택
 * 타액 분비량 측정(sialometry) : 선별 질문·CODS로 저분비가 의심되나 확인이 필요하면 치과·구강내과에 의뢰

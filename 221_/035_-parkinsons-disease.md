@@ -471,7 +471,7 @@ carbidopa/levodopa 치료 시작 전과 치료 중 주기적으로, 그리고 �
 * benztropine : 1일 0.5\~1 ㎎으로 시작하여 5\~6일 간격으로 1일 0.5 ㎎씩 증량; 최대 1일 6 ㎎ <mark style="color:blue;">\[</mark>[<mark style="color:blue;">벤즈트로핀</mark>](https://health.kr/drug/A11A0970A0190)<mark style="color:blue;">]</mark>
   * 파킨슨병에서는 항콜린 부작용 때문에 가능한 한 저용량(대개 1일 2 ㎎ 이하)으로 사용
 
-### <mark style="color:orange;">운동 합병증</mark>
+### <mark style="color:orange;">운동 합병증</mark> <a href="#wearing-off" id="wearing-off"></a>
 
 * wearing-off : 다음 복용 전 약 효과가 떨어지면서 운동 증상이 다시 악화되는 현상
   * levodopa 장기 사용 후 점차 발생

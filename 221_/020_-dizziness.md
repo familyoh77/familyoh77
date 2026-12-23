@@ -91,7 +91,7 @@
 * 체위(특정 자세나 머리 움직임)에 따라 심한 회전감 발생
 * 경과 : 돌발적 발생 → 자세를 바꾸고 안정하면 수 초\~1분 이내 호전 (대개 10\~30초)
   * 수일\~수 주 동안 반복될 수 있으나 진단에 필요한 최소 지속기간은 없음
-  * <mark style="background-color:red;">현훈 발작 사이에도 가벼운 불균형감·비특이적 어지럼이 남을 수 있음</mark>
+  * 현훈 발작 사이에도 가벼운 불균형감·비특이적 어지럼이 남을 수 있음
 * 동반 증상 : 구역
   * 청력 이상이나 신경학적 이상은 없음
 * 안진 : 말초성
@@ -113,8 +113,8 @@
   * 20분\~24시간 지속되는 현훈 또는 어지럼 발작 2회 이상
   * 환측의 변동성 청각 증상(난청, 이명 또는 귀 충만감)
   * 다른 전정질환으로 더 잘 설명되지 않음
-* <mark style="background-color:red;">의심되면 청력검사를 시행하고 전정편두통 기준에 해당하는지 확인</mark> <mark style="color:$info;">\[AAO-HNS 2020]</mark>
-  * <mark style="background-color:red;">청력검사가 어렵거나 진단이 불확실하면 치료 반응을 기다리지 않고 이비인후과에 의뢰</mark>
+* 의심되면 청력검사를 시행하고 전정편두통 기준에 해당하는지 확인 <mark style="color:$info;">\[AAO-HNS 2020]</mark>
+  * 청력검사가 어렵거나 진단이 불확실하면 치료 반응을 기다리지 않고 이비인후과에 의뢰
 * 동반 증상 : 귀 충만감(± 불편감), 구역, 구토, 두통 악화
   * 신경학적 이상은 없음
 * 안진 : 발작 중 주로 수평-회선성 안진이 관찰되지만 질병 단계와 발작 경과에 따라 방향이 변할 수 있으므로 단일한 방향으로 고정되지 않음
@@ -132,7 +132,7 @@
   * 초진 시 증상이 3시간을 넘겨 지속되었으나 24시간 미만이고 나머지 진단기준을 충족하면, 진행 중인 AUVP(AUVP in evolution)로 분류할 수 있음 <mark style="color:$info;">\[국제 전정장애 분류(ICVD)]</mark>
   * 불안정성은 수개월 동안 지속될 수 있음
   * 발병 후 15%에서 BPPV가 발생할 수 있음
-  * <mark style="background-color:red;">재발은 드묾. 자발성 현훈 발작이 반복되면 전정편두통·메니에르병·후순환 TIA 등을, 체위로 유발되는 짧은 발작이면 BPPV를 평가</mark> <mark style="color:$info;">\[국제 전정장애 분류(ICVD)]</mark>
+  * 재발은 드묾. 자발성 현훈 발작이 반복되면 전정편두통·메니에르병·후순환 TIA 등을, 체위로 유발되는 짧은 발작이면 BPPV를 평가 <mark style="color:$info;">\[국제 전정장애 분류(ICVD)]</mark>
 * 동반 증상 : 구역·구토(처음 수일 동안 심함)
 * 청각 증상 : 새로운 청력 저하·이명 등 급성 청각 증상이 없어야 함
 * 안진 : 급성기에 방향고정성 수평-회선성 자발안진이 나타나며, 시고정을 제거하면 증가
@@ -188,8 +188,8 @@
   * 전정 발작의 50% 이상에서 다음 중 하나 이상 동반
     * 편두통성 두통(편측성, 박동성, 중등도 이상 강도, 일상 신체활동으로 악화 중 2가지 이상), 빛공포와 소리공포, 시각조짐
   * 다른 전정질환 또는 ICHD 진단으로 더 잘 설명되지 않음
-* <mark style="background-color:red;">첫 발작이거나 중추성 안진 등 중추성 소견이 있으면 편두통 병력이 있더라도 전정편두통으로 단정하지 않고 후순환 뇌졸중을 먼저 평가</mark>
-* <mark style="background-color:red;">멀미 병력이나 움직임에 대한 과민성은 진단에 참고할 수 있으나 특이적인 소견은 아님</mark>
+* 첫 발작이거나 중추성 안진 등 중추성 소견이 있으면 편두통 병력이 있더라도 전정편두통으로 단정하지 않고 후순환 뇌졸중을 먼저 평가
+* 멀미 병력이나 움직임에 대한 과민성은 진단에 참고할 수 있으나 특이적인 소견은 아님
 * 전정 증상
   * 자발성·체위성·시각유발 현훈
   * 머리 움직임으로 유발되는 증상 - 현훈 또는 구역을 동반한 어지럼
@@ -201,8 +201,8 @@
 ### <mark style="color:orange;">기타</mark>
 
 * Cerebrovascular disease : TIA, 뇌졸중
-  * <mark style="background-color:red;">후순환 뇌졸중은 어지럼·균형장애만으로 발현할 수 있으므로, 국소 신경학적 이상이 없다는 이유만으로 배제하지 않음</mark>
-  * <mark style="background-color:red;">새로 발생했거나 짧은 기간에 반복되는 자발성 현훈은, 특히 혈관 위험인자가 있으면 후순환 TIA 가능성을 고려</mark>
+  * 후순환 뇌졸중은 어지럼·균형장애만으로 발현할 수 있으므로, 국소 신경학적 이상이 없다는 이유만으로 배제하지 않음
+  * 새로 발생했거나 짧은 기간에 반복되는 자발성 현훈은, 특히 혈관 위험인자가 있으면 후순환 TIA 가능성을 고려
 * 소뇌·뇌간 종양, meningioma 등 : 뇌간·소뇌 압박이나 침범으로 중추성 어지럼·불균형을 유발할 수 있음
 * Multiple sclerosis : white matter의 demyelination
 * 파킨슨병 : disequilibrium; resting tremor, rigidity, bradykinesia
@@ -234,8 +234,8 @@
   * 선행 요인 : 급성·삽화성·만성 전정 증후군, 다른 신경계·내과 질환 또는 심리적 고통 등 어지럼이나 균형장애를 일으키는 상태
   * 임상적으로 유의한 고통 또는 기능장애
   * 다른 질환으로 더 잘 설명되지 않음
-* <mark style="background-color:red;">특이적인 진찰·검사 소견은 없으며, 배제진단이 아니라 위 기준을 충족할 때 진단</mark>
-  * <mark style="background-color:red;">진찰·검사는 정상인 경우가 많으나, 이상 소견이 있어도 PPPD를 배제하지 않고 선행 질환의 잔여 장애나 다른 전정질환의 공존을 평가</mark>
+* 특이적인 진찰·검사 소견은 없으며, 배제진단이 아니라 위 기준을 충족할 때 진단
+  * 진찰·검사는 정상인 경우가 많으나, 이상 소견이 있어도 PPPD를 배제하지 않고 선행 질환의 잔여 장애나 다른 전정질환의 공존을 평가
 
 ### <mark style="color:orange;">기타</mark>
 
@@ -358,13 +358,13 @@
 **결과 해석**
 
 * 말초성 패턴 : 다음 소견이 모두 충족되고 다른 중추성 위험 징후가 없으면 AUVP를 시사
-  * Head impulse test <mark style="background-color:red;">일측 양성</mark> : 환측으로 머리를 회전할 <mark style="background-color:red;">때만</mark> 교정성 단속운동(catch-up saccade)이 관찰됨 (☞ 아래)
+  * Head impulse test 일측 양성 : 환측으로 머리를 회전할 때만 교정성 단속운동(catch-up saccade)이 관찰됨 (☞ 아래)
   * 안진 : 방향고정성 수평 또는 수평-회선성 안진으로, 주시 방향을 바꿔도 안진 방향이 변하지 않음
   * Test of skew 음성 : 교대가림검사에서 수직 안구 재정렬 움직임이 없음 (☞ 아래)
   * 새 일측성 청력 저하 없음 : 양측을 비교한 손가락 비빔(finger rub) 등 침상 청력 선별검사에서 새로운 비대칭 청력 저하가 확인되지 않음
 * 중추성 의심 패턴 : 다음 중 하나 이상 관찰
   * Head impulse test 정상 : 양측 머리 회전에서 교정성 단속운동이 관찰되지 않음
-  * <mark style="background-color:red;">Head impulse test 양측 양성 : 양쪽 머리 회전에서 모두 교정성 단속운동이 관찰됨. AICA 경색 등을 의심하되 확진 소견은 아님(기존 양측 전정기능저하에서도 가능)</mark>
+  * Head impulse test 양측 양성 : 양쪽 머리 회전에서 모두 교정성 단속운동이 관찰됨. AICA 경색 등을 의심하되 확진 소견은 아님(기존 양측 전정기능저하에서도 가능)
   * 순수 수직·순수 회선성 또는 주시 방향에 따른 방향변환성 안진
   * Test of skew 양성 : 수직 안구 재정렬 움직임(skew deviation)이 관찰됨
   * 새 일측성 청력 저하
@@ -459,7 +459,7 @@
 
 #### <mark style="color:$primary;">중추성 vs 말초성 감별</mark>
 
-<table><thead><tr><th width="165">소견</th><th>말초성 패턴</th><th>중추성 위험 소견</th></tr></thead><tbody><tr><td>자발안진</td><td>방향고정성 수평-회선성</td><td>주시 방향에 따른 방향변환성, 수직 또는 순수 회선성</td></tr><tr><td>Head impulse</td><td>병변 측 교정성 단속운동</td><td>AVS에서 정상 <mark style="background-color:red;">또는 양측 비정상</mark> 반응. 단, <mark style="background-color:red;">일측</mark> 비정상 반응도 AICA 경색을 배제하지 못함</td></tr><tr><td>Skew</td><td>없음</td><td>수직 안구 재정렬</td></tr><tr><td>보행·체간</td><td>불안정할 수 있으나 대개 보조하여 보행 가능</td><td>부축 없이 앉거나 서기 어렵거나 보행 불가</td></tr><tr><td>청각</td><td>질환에 따라 난청·이명 동반 가능</td><td>AVS와 새 일측성 청력 저하가 동반되면 AICA 경색 위험 증가</td></tr><tr><td>기타 신경학적 소견</td><td>없음</td><td>복시, 구음·연하 장애, 편측 위약·감각저하, 사지실조 등</td></tr></tbody></table>
+<table><thead><tr><th width="165">소견</th><th>말초성 패턴</th><th>중추성 위험 소견</th></tr></thead><tbody><tr><td>자발안진</td><td>방향고정성 수평-회선성</td><td>주시 방향에 따른 방향변환성, 수직 또는 순수 회선성</td></tr><tr><td>Head impulse</td><td>병변 측 교정성 단속운동</td><td>AVS에서 정상 또는 양측 비정상 반응. 단, 일측 비정상 반응도 AICA 경색을 배제하지 못함</td></tr><tr><td>Skew</td><td>없음</td><td>수직 안구 재정렬</td></tr><tr><td>보행·체간</td><td>불안정할 수 있으나 대개 보조하여 보행 가능</td><td>부축 없이 앉거나 서기 어렵거나 보행 불가</td></tr><tr><td>청각</td><td>질환에 따라 난청·이명 동반 가능</td><td>AVS와 새 일측성 청력 저하가 동반되면 AICA 경색 위험 증가</td></tr><tr><td>기타 신경학적 소견</td><td>없음</td><td>복시, 구음·연하 장애, 편측 위약·감각저하, 사지실조 등</td></tr></tbody></table>
 
 > _<mark style="color:$info;">증상 강도·구역·청각 증상만으로 중추성과 말초성을 구분하지 않음.</mark>_\
 > _<mark style="color:$info;">HINTS Plus는 중추성 위험 징후를 먼저 확인한 뒤, 안정 시 안진이 있는 AVS에서 훈련된 검사자가 시행함. 말초성 패턴이라도 다른 중추성 위험 징후가 있으면 뇌졸중 평가가 필요함.</mark>_
@@ -957,11 +957,11 @@ class E,N,H decision;
 * [NICE. Hearing loss in adults: assessment and management (NG98).](https://www.nice.org.uk/guidance/ng98/chapter/recommendations) - 돌발성 청력 저하의 의뢰 시점
 * [Newman-Toker DE, Edlow JA. TiTrATE: A Novel, Evidence-Based Approach to Diagnosing Acute Dizziness and Vertigo. Neurol Clin. 2015;33(3):577-599.](https://doi.org/10.1016/j.ncl.2015.04.011) - 발생 시점·지속시간·유발 인자에 따른 분류와 표적 진찰
 * [Edlow JA, et al. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute dizziness and vertigo in the emergency department. Acad Emerg Med. 2023;30(5):442-486.](https://doi.org/10.1111/acem.14728) - 시간 경과·유발 인자에 따른 어지럼 평가, HINTS와 영상검사
-* [Paul NL, et al. Transient isolated brainstem symptoms preceding posterior circulation stroke: a population-based study. Lancet Neurol. 2013;12(1):65-71.](https://doi.org/10.1016/S1474-4422%2812%2970299-5) - <mark style="background-color:red;">후순환 뇌졸중에 선행하는 단독 현훈 등 일과성 뇌간 증상</mark>
+* [Paul NL, et al. Transient isolated brainstem symptoms preceding posterior circulation stroke: a population-based study. Lancet Neurol. 2013;12(1):65-71.](https://doi.org/10.1016/S1474-4422%2812%2970299-5) - 후순환 뇌졸중에 선행하는 단독 현훈 등 일과성 뇌간 증상
 * \[Otolaryngol Clin North Am 2021] [Zuniga SA, Adams ME. Efficient Use of Vestibular Testing. Otolaryngol Clin North Am. 2021;54(5):875-891.](https://doi.org/10.1016/j.otc.2021.05.011) - 전정기능검사의 선택·적응증과 해석
 * \[J Neurol 2021] [Starkov D, et al. Diagnosing vestibular hypofunction: an update. J Neurol. 2021;268(1):377-385.](https://doi.org/10.1007/s00415-020-10139-4) - vHIT·온도안진검사·VEMP·회전의자검사의 평가 범위와 한계
 * [Sars C, et al. When to Use the HINTS Examination in Patients With Dizziness: A Review. JAMA Neurol. 2026;83(11):1129-1134.](https://doi.org/10.1001/jamaneurol.2026.2942) - HINTS 적용 대상과 검사자 숙련도·해석의 한계
-* [Kim SH, et al. Bilaterally positive head-impulse tests can differentiate AICA infarction from labyrinthitis. Front Neurol. 2024;15:1448989.](https://doi.org/10.3389/fneur.2024.1448989) - <mark style="background-color:red;">양측성 비정상 두부충동검사와 AICA 경색(비디오 검사 연구)</mark>
+* [Kim SH, et al. Bilaterally positive head-impulse tests can differentiate AICA infarction from labyrinthitis. Front Neurol. 2024;15:1448989.](https://doi.org/10.3389/fneur.2024.1448989) - 양측성 비정상 두부충동검사와 AICA 경색(비디오 검사 연구)
 * \[국제 전정장애 분류(ICVD)] [Strupp M, et al. Acute unilateral vestibulopathy/vestibular neuritis: Diagnostic criteria. Consensus document of the committee for the classification of vestibular disorders of the Bárány Society. J Vestib Res. 2022;32(5):389-406.](https://doi.org/10.3233/VES-220201) - AUVP 용어와 진단 기준
 * \[J Vestib Res 2025] [Sjögren J, et al. Acute unilateral vestibulopathy and corticosteroid treatment - A randomized placebo-controlled double-blind trial. J Vestib Res. 2025;35(2):91-101.](https://doi.org/10.1177/09574271241307649) - AUVP에서 스테로이드의 임상적 이득 평가
 * [von Brevern M, et al. Benign paroxysmal positional vertigo: Diagnostic criteria. J Vestib Res. 2015;25(3-4):105-117.](https://doi.org/10.3233/VES-150553) - Bárány Society BPPV 진단 기준

@@ -141,7 +141,7 @@
 * 국소 NSAID는 바이러스 결막염·각막찰과상의 일반 치료제가 아님
 * 브로낙 금기·용법 확인 : [식약처 허가정보](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201507252)
 
-## <mark style="color:green;">항생제 점안제·안연고</mark>
+## <mark style="color:green;">항생제 점안제·안연고</mark> <a href="#topical-antibiotics" id="topical-antibiotics"></a>
 
 {% hint style="info" %}
 **항생제 선택 원칙** <mark style="color:$info;">\[Ophthalmology 2024b]</mark>\
@@ -201,7 +201,7 @@
 
 <table><thead><tr><th width="143">질환</th><th>약제 선택</th><th>핵심 사항</th></tr></thead><tbody><tr><td><strong>경증 세균 결막염</strong></td><td>대증 치료 또는 지연 처방 고려; 항생제가 필요하면 tobramycin 등 국소 항생제. fluoroquinolone은 콘택트렌즈 착용·각막 소견 등 위험인자에 따라 선별</td><td>대개 5~7일 범위에서 제품별 허가 용법 적용. 항균제 점안 후 24~48시간이 지나도 호전이 없으면 재평가; 악화 시에는 기다리지 않음</td></tr><tr><td><strong>눈꺼풀염</strong></td><td>눈꺼풀 위생·온찜질 우선; 필요한 경우 안연고</td><td>만성 MGD·주사 관련 질환과 급성 감염을 구분</td></tr><tr><td><strong>겉다래끼</strong></td><td>온찜질 10~15분, 1일 3~5회 우선; 세균성 앞눈꺼풀염(전안검염)·눈꺼풀결막염이 동반된 경우 국소 항생제 선택적 고려</td><td>자연 배농 자체만으로 항생제를 쓰지 않음. 국소 항생제가 자연경과를 뚜렷하게 단축한다는 근거는 제한적</td></tr><tr><td><strong>세균각막염 의심</strong></td><td>Pseudomonas를 포함하는 fluoroquinolone 등</td><td>콘택트렌즈 착용자는 특히 고위험. 당일 안과 의뢰 후 병변에 따라 배양·고빈도 점안</td></tr><tr><td><strong>급성 누낭염</strong></td><td>전신 항생제가 기본; 점안 항생제는 분비물 조절 보조</td><td>당일 안과 평가, 농양·안와 침범·전신 증상 시 응급 치료</td></tr></tbody></table>
 
-## <mark style="color:green;">Corticosteroid 및 항생제/Corticosteroid 복합 점안제·안연고</mark>
+## <mark style="color:green;">Corticosteroid 및 항생제/Corticosteroid 복합 점안제·안연고</mark> <a href="#topical-corticosteroids" id="topical-corticosteroids"></a>
 
 {% hint style="danger" %}
 **일차진료 원칙:** 세극등·형광염색 등으로 각막 상피 결손과 감염성 각막염 여부를 평가하고 제품별 금기를 확인한 뒤, 안압·추적 관찰 계획을 세울 수 있는 안과 진단하에 사용. 단순 세균 결막염·바이러스 결막염·다래끼·누낭염에 경험적으로 처방하지 않음

@@ -292,18 +292,18 @@
 * 다음 3단계로 평가함 <mark style="color:$info;">\[DETeCD-ADRD 일차진료 2025]</mark>
 
 1. **인지·기능 상태 판정** : 정상, 주관적 인지 저하, 경도인지장애(MCI), 치매(경도·중등도·중증) 중 어디에 해당하는지 판정 - 필요한 지원 수준이 달라짐
-   * <mark style="background-color:red;">가능한 한 환자를 잘 아는 정보제공자(가족·보호자 등)를 면담하여</mark> 인지, 일상생활 기능, 기분·신경정신 증상, 감각·운동 기능의 변화를 확인. <mark style="background-color:red;">정보제공자가 없다는 이유로 평가를 미루지 않음</mark>
+   * 가능한 한 환자를 잘 아는 정보제공자(가족·보호자 등)를 면담하여 인지, 일상생활 기능, 기분·신경정신 증상, 감각·운동 기능의 변화를 확인. 정보제공자가 없다는 이유로 평가를 미루지 않음
    * 인지 평가는 가능하면 구조화·타당화된 도구로 시행
-   * <mark style="background-color:red;">종합 평가에서 인지 정상으로 판단되면 뇌 건강 생활습관을 안내하고, 12개월 후 재평가를 고려함. 증상이 새로 생기거나 악화되면 더 일찍 평가</mark>
+   * 종합 평가에서 인지 정상으로 판단되면 뇌 건강 생활습관을 안내하고, 12개월 후 재평가를 고려함. 증상이 새로 생기거나 악화되면 더 일찍 평가
 2. **인지-행동 증후군 확인** : 기억 우세형, 언어형, 시공간형, 행동·집행기능형, 운동증상 동반형 등 - 원인 추정의 핵심 단서
    * 병력과 인지검사에서 가장 먼저, 가장 두드러지게 저하된 영역과 동반 증상(행동 변화, 파킨슨증, 환시 등)으로 판단
-   * <mark style="background-color:red;">인지·기분·행동에 대한 정신상태 검사와 함께 보행, 파킨슨증, 안구운동, 국소 신경학적 징후 등 치매 감별에 초점을 맞춘 신경학적 진찰을 시행</mark>
+   * 인지·기분·행동에 대한 정신상태 검사와 함께 보행, 파킨슨증, 안구운동, 국소 신경학적 징후 등 치매 감별에 초점을 맞춘 신경학적 진찰을 시행
 3. **원인 감별** : 신경퇴행성(AD, DLB, FTLD), 혈관성, 혼합 병리와 기여 요인(우울, 수면무호흡, 약물·알코올 등)을 구분
    * 개인별 위험인자(혈관 위험인자, 가족력, 복용 약물, 음주, 청력·시력 등)를 함께 확인
    * 우울 증상이나 항콜린제·진정제 사용이 있으면 치료·약물 조정 후 인지·기능 상태를 재평가
    * 필요한 검사는 「실험실/영상검사」와 「전문의 평가 단계」 참조
 
-* <mark style="background-color:red;">일차진료에서 정보제공자 면담과 표준화 인지검사를 거쳐 의뢰 여부를 판단하기까지 대개 2회 이상의 문제 중심 방문이 필요. 신속 의뢰 대상은 예외</mark> (☞ [전문의 평가 단계](033_-dementia.md#specialist-evaluation))
+* 일차진료에서 정보제공자 면담과 표준화 인지검사를 거쳐 의뢰 여부를 판단하기까지 대개 2회 이상의 문제 중심 방문이 필요. 신속 의뢰 대상은 예외 (☞ [전문의 평가 단계](033_-dementia.md#specialist-evaluation))
 
 ### <mark style="color:orange;">선별검사 : 인지 기능 검사</mark>
 
@@ -495,15 +495,15 @@
 
 ### <mark style="color:orange;">전문의 평가 단계</mark> <a href="#specialist-evaluation" id="specialist-evaluation"></a>
 
-* <mark style="background-color:red;">**신속 의뢰**</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">: 다음의 경우 일차진료에서 원인 검사를 모두 마칠 때까지 기다리지 않고 의뢰</mark> <mark style="color:$info;">\[DETeCD-ADRD 일차진료 2025]</mark>
-  * <mark style="background-color:red;">65세 미만 발병 또는 급속 진행성 인지 저하</mark>
-  * <mark style="background-color:red;">실어증·실행증·실인증, 피질성 시각 이상 등 비전형적 인지장애</mark>
-  * <mark style="background-color:red;">비대칭 강직, 근간대경련, 안구운동 이상, 운동실조, 보행장애 등 신경학적 이상</mark>
-  * <mark style="background-color:red;">인지 변동 또는 뚜렷한 불안·우울·무감동·정신병적 증상·성격 변화가 동반된 인지 저하</mark>
-  * <mark style="background-color:red;">병력과 진찰·검사 결과가 맞지 않거나 평가 결과의 해석이 어려운 경우</mark>
-* <mark style="background-color:red;">급성 변화에서는 섬망·뇌졸중 등 응급 원인을 먼저 평가하고, 급속 진행성 치매는 당일\~수일 내 평가 (☞ Red Flags)</mark>
+* **신속 의뢰** : 다음의 경우 일차진료에서 원인 검사를 모두 마칠 때까지 기다리지 않고 의뢰 <mark style="color:$info;">\[DETeCD-ADRD 일차진료 2025]</mark>
+  * 65세 미만 발병 또는 급속 진행성 인지 저하
+  * 실어증·실행증·실인증, 피질성 시각 이상 등 비전형적 인지장애
+  * 비대칭 강직, 근간대경련, 안구운동 이상, 운동실조, 보행장애 등 신경학적 이상
+  * 인지 변동 또는 뚜렷한 불안·우울·무감동·정신병적 증상·성격 변화가 동반된 인지 저하
+  * 병력과 진찰·검사 결과가 맞지 않거나 평가 결과의 해석이 어려운 경우
+* 급성 변화에서는 섬망·뇌졸중 등 응급 원인을 먼저 평가하고, 급속 진행성 치매는 당일\~수일 내 평가 (☞ Red Flags)
 * 진찰실 인지검사로 판단이 불분명하면 표준화 신경심리검사(SNSB-II, CERAD-K 등)로 기억(지연 자유회상·단서회상·재인), 주의, 집행, 시공간, 언어 기능을 평가
-  * <mark style="background-color:red;">의뢰 시 확인하려는 임상적 문제(정상과 MCI의 구분, 인지 저하 유형 확인, 우울 관련 인지 저하 감별 등)를 명시</mark> <mark style="color:$info;">\[DETeCD-ADRD 일차진료 2025]</mark>
+  * 의뢰 시 확인하려는 임상적 문제(정상과 MCI의 구분, 인지 저하 유형 확인, 우울 관련 인지 저하 감별 등)를 명시 <mark style="color:$info;">\[DETeCD-ADRD 일차진료 2025]</mark>
 * 원인 불확실성이 남으면 전문의가 구조적 뇌영상·인지평가 결과와 임상 질문에 따라 추가 검사를 선택 <mark style="color:$info;">\[DETeCD-ADRD 전문진료 2025]</mark>
   * AD 병리 확인 : 검증된 CSF 바이오마커 또는 amyloid PET
   * 신경퇴행성 질환의 아형 감별 : FDG-PET
@@ -610,7 +610,7 @@ flowchart TD
 * 진단명뿐 아니라 현재 인지·기능 단계, 원인·혼합병리, 동반 질환, 환자 목표와 보호자 상황에 따라 개별 관리계획을 수립
 * 진단 고지 : 평가 과정 전반에 걸쳐 환자·보호자와 대화를 이어가며, 인지-행동 증후군의 명칭·특징·중증도, 추정 원인, 병기와 향후 경과, 치료 선택지와 안전 문제, 이용 가능한 지원 서비스를 정직하고 공감적으로 설명
   * 환자 본인에게도 진단을 알리는 것을 원칙으로 하되 이해 수준에 맞춰 반복 설명
-  * <mark style="background-color:red;">진단 결과를 설명하기 전에 환자가 자신의 상태에 관하여 어느 정도까지 설명받기를 원하는지 확인하고 기록함. 환자의 이해·의사결정능력과 선호에 따라 설명의 내용과 시점, 보호자의 참여 범위를 조정</mark> <mark style="color:$info;">\[DETeCD-ADRD 일차진료 2025; AA 일차진료 체크리스트 2025]</mark>
+  * 진단 결과를 설명하기 전에 환자가 자신의 상태에 관하여 어느 정도까지 설명받기를 원하는지 확인하고 기록함. 환자의 이해·의사결정능력과 선호에 따라 설명의 내용과 시점, 보호자의 참여 범위를 조정 <mark style="color:$info;">\[DETeCD-ADRD 일차진료 2025; AA 일차진료 체크리스트 2025]</mark>
 * 평가 초기부터 환자·보호자와 협력 관계를 형성하고, 환자의 목표 설정 능력을 고려하여 진료 목표를 함께 정함
 * 안전·의사결정 : 운전, 약물·금전 관리, 화기·가스 사용, 실종·낙상 위험을 정기적으로 평가
   * 환자가 의사결정능력을 유지할 때 향후 치료·돌봄 선호와 대리의사결정자를 논의
@@ -970,8 +970,8 @@ _<mark style="color:$info;">✽ 원인질환과 치매 발현을 함께 표시�
 * [Sims JR, et al. Donanemab in Early Symptomatic Alzheimer Disease: The TRAILBLAZER-ALZ 2 Randomized Clinical Trial. JAMA. 2023;330(6):512-527.](https://doi.org/10.1001/jama.2023.13239) - ARIA-E·ARIA-H 빈도
 * \[JAMA Neurol 2025] [The VasCog-2-WSO Criteria Consortium. Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia - The VasCog-2-WSO Criteria. JAMA Neurol. 2025;82(11):1103-1112.](https://doi.org/10.1001/jamaneurol.2025.3242) - 뇌졸중 관련 경로와 피질하 허혈성 경로를 포함한 혈관성 인지장애 진단 기준
 * [US Preventive Services Task Force. Screening for Cognitive Impairment in Older Adults: US Preventive Services Task Force Recommendation Statement. JAMA. 2020;323(8):757-763.](https://doi.org/10.1001/jama.2020.0435) - 무증상 지역사회 거주 65세 이상 성인의 인지 선별에 대한 I statement
-* \[DETeCD-ADRD 일차진료 2025] [Atri A, et al. Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for primary care. Alzheimers Dement. 2025;21(6):e14333.](https://doi.org/10.1002/alz.14333) - <mark style="background-color:red;">일차진료</mark>의 인지·기능 평가, 원인 감별과 의뢰; <mark style="background-color:red;">Tier 1 혈액검사 항목(인산염 포함)은 Recommendation 8 본문</mark>; 2024년 온라인 공개, 2025년 정식 출판
-* \[AA 일차진료 체크리스트 2025] [Alzheimer's Association. Early Detection and Diagnosis of Dementia: A Practical Checklist for Primary Care Clinicians. 2025.](https://www.alz.org/getmedia/b8fc333d-889f-4852-9e60-fa6a4e03864d/8F541F11-3086-4866-B828-0E42312AE868.pdf) - <mark style="background-color:red;">DETeCD-ADRD에 근거한 일차진료 점검표; 진단 설명 전 환자의 의사 확인</mark>
+* \[DETeCD-ADRD 일차진료 2025] [Atri A, et al. Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for primary care. Alzheimers Dement. 2025;21(6):e14333.](https://doi.org/10.1002/alz.14333) - 일차진료의 인지·기능 평가, 원인 감별과 의뢰; Tier 1 혈액검사 항목(인산염 포함)은 Recommendation 8 본문; 2024년 온라인 공개, 2025년 정식 출판
+* \[AA 일차진료 체크리스트 2025] [Alzheimer's Association. Early Detection and Diagnosis of Dementia: A Practical Checklist for Primary Care Clinicians. 2025.](https://www.alz.org/getmedia/b8fc333d-889f-4852-9e60-fa6a4e03864d/8F541F11-3086-4866-B828-0E42312AE868.pdf) - DETeCD-ADRD에 근거한 일차진료 점검표; 진단 설명 전 환자의 의사 확인
 * \[DETeCD-ADRD 검사도구 2025] [Atri A, et al. The Alzheimer's Association clinical practice guideline for the diagnostic evaluation, testing, counseling, and disclosure of suspected Alzheimer's disease and related disorders (DETeCD-ADRD): Validated clinical assessment instruments. Alzheimers Dement. 2025;21(1):e14335.](https://doi.org/10.1002/alz.14335) - Table 4·5의 인지검사별 소요 시간·특성과 CDR 등 인지·기능 평가도구; 2024년 온라인 공개, 2025년 정식 출판
 * \[SIGN 168] [Burton JK, Soiza RL, Quinn TJ, on behalf of the SIGN 168 guideline development group. Guideline summary: assessment, diagnosis, care and support for people with dementia and their carers \[Scottish Intercollegiate Guidelines Network SIGN Guideline 168\]. Age Ageing. 2024;53(7):afae147.](https://doi.org/10.1093/ageing/afae147) - SIGN 168(2023)의 검사 선택 원칙과 시간·문해력·시행 여건에 따른 검사도구 구분
 * \[대한신경과학회지 1997] [강연욱 등. 치매환자들을 대상으로 한 K-MMSE의 타당도 연구. 대한신경과학회지. 1997;15(2):300-308.](https://www.jkna.org/upload/pdf/9702006.pdf) - K-MMSE의 문항 구성과 치매 환자 대상 타당도

@@ -187,7 +187,7 @@ flowchart TD
 
 * 국소 항생제 점안액 : 분비물·결막염이 동반될 때 보조적으로 사용
   * 누낭의 주 병소에 도달이 불충분하므로 전신 항생제를 대체할 수 없음
-* 국소 스테로이드 : 안과 전문의의 판단에 따라 사용 (☞ [안과계 약제](037_1-ophthalmic-med.md#undefined-14))
+* 국소 스테로이드 : 안과 전문의의 판단에 따라 사용 (☞ [안과계 약제](037_1-ophthalmic-med.md#topical-corticosteroids))
 
 #### <mark style="color:$primary;">국소 항생제 점안액</mark>
 

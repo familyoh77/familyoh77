@@ -489,7 +489,7 @@ class Ref caution
 * imipramine : 25\~50 ㎎/d, 100\~300 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">이미프라민</mark>](https://health.kr/drug/A11A0970A0140)<mark style="color:blue;">]</mark>
 * nortriptyline : 25 ㎎/d, 50\~150 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">센시발</mark>](https://health.kr/drug/A11A1130A0033)<mark style="color:blue;">]</mark>
 
-#### <mark style="color:$primary;">기타 항우울제</mark>
+#### <mark style="color:$primary;">기타 항우울제</mark> <a href="#agomelatine" id="agomelatine"></a>
 
 * mirtazapine : 15 ㎎ 취침 전 시작, 15\~45 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레메론</mark>](https://health.kr/drug/A11ABBBBB1118)<mark style="color:blue;">]</mark>
   * 불면·식욕 저하가 동반된 우울증에 유용; 성기능·위장관 부작용이 SSRI보다 적음

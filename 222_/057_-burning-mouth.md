@@ -111,7 +111,7 @@ ICOP-1에서는 기간만 3개월 미만이고 다른 기준을 충족하면 **p
   * 경결·궤양·백반·홍반·칸디다 소견, 침 분비, 치아·보철물 및 틀니 적합도 확인
 * 신경학적 진찰 : 안면·혀의 촉각·통각·온도감각, 뇌신경 이상을 좌우 비교
   * 이상 소견이 있으면 삼차신경병증 등 별도 진단 평가
-* 통증 및 동반 증상 : [NRS/VAS](../220_/001_-pain.md#undefined)로 기준 통증을 기록하고, 필요시 [PHQ-9](../221_/027_-depression.md#undefined-8)/[GAD-7](../221_/025_-anxiety-disorder.md#undefined-5) 또는 PHQ-4로 우울·불안을 선별
+* 통증 및 동반 증상 : [NRS/VAS](../220_/001_-pain.md#pain-scales)로 기준 통증을 기록하고, 필요시 [PHQ-9](../221_/027_-depression.md#phq-9)/[GAD-7](../221_/025_-anxiety-disorder.md#generalized-anxiety-disorder-7-item-gad-7) 또는 PHQ-4로 우울·불안을 선별
 
 ##### <mark style="color:cyan;">혈액 검사</mark>
 
@@ -127,7 +127,7 @@ ICOP-1에서는 기간만 3개월 미만이고 다른 기준을 충족하면 **p
 * 의심 질환에 따라 선택
 * ANA, anti-SSA(Ro) ± anti-SSB(La) : 객관적 입마름·안구건조, 타액선 종대 등 쇼그렌병 의심 시
   * anti-SSB 단독 양성은 2016 ACR/EULAR 분류기준의 점수 항목이 아니며, anti-SSA 음성만으로 쇼그렌병을 배제하지 않음
-* [Sialometry](056_-dry-mouth.md#undefined-6) : 객관적 타액 감소 확인 필요시
+* [Sialometry](056_-dry-mouth.md#sialometry) : 객관적 타액 감소 확인 필요시
   * 비자극 전타액 ≤0.1 ㎖/분, 파라핀 저작으로 자극한 전타액 ≤0.7 ㎖/분이면 타액분비저하; 채취법·측정 조건을 확인하고 필요시 같은 조건에서 반복
 * 구강 도말·배양 : 임상적으로 칸디다증이 의심되거나 치료 반응이 불분명할 때
   * Candida 양성만으로 감염을 확진하지 않음
