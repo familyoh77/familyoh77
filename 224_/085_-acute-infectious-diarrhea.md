@@ -17,14 +17,14 @@
 
 * 원인균 : 바이러스(외래 급성 물 설사의 대부분), 세균, 기생충
   * 외래 급성 물 설사는 바이러스성 또는 원인 미상인 경우가 많고 대부분 자연 호전됨. 성인에서는 norovirus가 흔하고 소아에서도 norovirus·rotavirus 등이 중요하나 백신 접종률·지역·시기·감시 대상에 따라 다름
-  * 혈성 설사·고열·심한 복통·여행력·집단 발병이 있으면 세균성 원인의 가능성이 높아지며, 입원 환자·면역 저하자는 세균성 감염·CDI·기회감염 및 비감염성 원인을 함께 고려
+  * 혈성 설사·고열·심한 복통·여행력·집단 발병이 있으면 세균성 원인의 가능성이 높아지며, 입원 환자·면역저하자는 세균성 감염·CDI·기회감염 및 비감염성 원인을 함께 고려
 * 발열·심한 복통·혈변은 침습성 감염 가능성을 높이나 증상만으로 병원체를 확정할 수 없음
 * 탈수는 바이러스성 감염에서도 심할 수 있음
 * 최근 항생제 사용 또는 입원력이 있으면 _C. difficile_ infection(CDI) 의심
 
 ### <mark style="color:orange;">위험인자</mark>
 
-<table><thead><tr><th width="140">위험인자</th><th>세부 내용</th></tr></thead><tbody><tr><td><strong>여행</strong></td><td>저개발 국가 방문; 식품·물 위생 주의 미흡</td></tr><tr><td><strong>면역 저하</strong></td><td>쇠약, 영양 불량, 면역억제제 사용, HIV</td></tr><tr><td><strong>시설 생활</strong></td><td>보호·요양 시설 거주, 최근 입원</td></tr><tr><td><strong>약물</strong></td><td>항생제(최근 3개월 내), PPI (위산 감소 → 방어 약화)</td></tr><tr><td><strong>임신</strong></td><td>면역 변화, <em>Listeria</em> 등 위험 증가</td></tr><tr><td><strong>만성 간질환</strong></td><td>생굴 등 날 해산물 섭취 후 <em>Vibrio vulnificus</em> 패혈증 위험 ↑↑</td></tr></tbody></table>
+<table><thead><tr><th width="140">위험인자</th><th>세부 내용</th></tr></thead><tbody><tr><td><strong>여행</strong></td><td>저개발 국가 방문; 식품·물 위생 주의 미흡</td></tr><tr><td><strong>면역저하</strong></td><td>쇠약, 영양 불량, 면역억제제 사용, HIV</td></tr><tr><td><strong>시설 생활</strong></td><td>보호·요양 시설 거주, 최근 입원</td></tr><tr><td><strong>약물</strong></td><td>항생제(최근 3개월 내), PPI (위산 감소 → 방어 약화)</td></tr><tr><td><strong>임신</strong></td><td>면역 변화, <em>Listeria</em> 등 위험 증가</td></tr><tr><td><strong>만성 간질환</strong></td><td>생굴 등 날 해산물 섭취 후 <em>Vibrio vulnificus</em> 패혈증 위험 ↑↑</td></tr></tbody></table>
 
 {% hint style="danger" %}
 **만성 간질환 환자의 날 해산물 섭취 주의** : 간경변·만성 간염 등 만성 간질환 환자는 생굴 섭취 후 _Vibrio vulnificus_ 패혈증 위험이 건강인보다 수십 배 높으며 사망률이 매우 높음. 여름철 특히 주의하고 날 조개·생굴 섭취를 반드시 피해야 함
@@ -75,7 +75,7 @@
 
 * 오염 지역의 물·음식 노출 후 발생하여 ＞7일 지속되는 물 설사 시 의심
 * _Giardia_ : 복부 팽만·지방변·장기 지속 설사; 무증상 보균도 흔함
-* _Cryptosporidium_ : 자가 제한적이나 면역 저하자에서 만성화·중증화 위험
+* _Cryptosporidium_ : 자가 제한적이나 면역저하자에서 만성화·중증화 위험
 * _E. histolytica_ : 아메바성 이질; 혈성 점액 설사, 우하복부 통증; 간 농양 합병 주의
 
 ## <mark style="color:green;">임상 양상</mark>
@@ -99,14 +99,14 @@
 * 발열 또는 저체온에 저혈압·의식 변화·장기 기능 이상 동반 `패혈증`
 * 심한 복통과 복막 자극 징후·복벽 강직 `장 천공` `장 허혈`
 * 혈성 설사 중 또는 호전 후 소변 감소·창백·멍·혈소판 감소·신기능 악화 `HUS`
-* 면역 저하자의 심한 설사·발열에 활력징후 불안정 또는 장기 기능 이상 동반 `중증 감염`
+* 면역저하자의 심한 설사·발열에 활력징후 불안정 또는 장기 기능 이상 동반 `중증 감염`
 * 만성 간질환 환자의 날 해산물 섭취 후 발열·저혈압·통증성 수포성 피부 병변 `V. vulnificus 패혈증`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
 * 혈변·농변 또는 ≥38.5℃ 발열에 심한 복통·전신 증상 동반 `침습성 장염` `STEC`
 * ≥6회/24시간의 설사 지속과 기립 시 어지럼·빈맥 등 탈수 진행, 또는 지속 구토로 경구 수분 섭취 불가 `탈수`
-* 고령·허약, 임신, 영아 또는 면역 저하자의 중등도 이상 설사 `중증화 고위험군`
+* 고령·허약, 임신, 영아 또는 면역저하자의 중등도 이상 설사 `중증화 고위험군`
 * 최근 3개월 내 항생제 사용 후 새 설사에 발열·복통 동반 `C. difficile 감염`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
@@ -155,14 +155,14 @@
   * CBC, CRP, 전해질, creatinine
   * lactate (조직 관류 저하, 패혈증·장 경색 감별)
 * LFT·lipase는 간담도 질환·췌장염을 시사하는 증상·진찰 소견이 있을 때 선택적으로 시행
-* 혈액 배양 : 생후 3개월 미만 영아의 세균성 감염 의심, 패혈증 징후, 장티푸스(창자열) 의심, 면역 저하자, 고위험(용혈성 빈혈 등), 유행 지역 여행력 + 원인불명 발열
+* 혈액 배양 : 생후 3개월 미만 영아의 세균성 감염 의심, 패혈증 징후, 장티푸스(창자열) 의심, 면역저하자, 고위험(용혈성 빈혈 등), 유행 지역 여행력 + 원인불명 발열
 
 #### <mark style="color:$primary;">대변 검사</mark>
 
 * 다음의 경우 고려
   * 중등증 이상 : 심한 설사(탈수), ≥6회/24시간, 심한 복통
   * 염증성 설사 : 혈성·점액성 변, 발열 ≥38.5℃
-  * 고위험군 : 고령·허약, 요양 시설 거주, 기저 질환(심장 질환·IBD), 면역 저하, 임신
+  * 고위험군 : 고령·허약, 요양 시설 거주, 기저 질환(심장 질환·IBD), 면역저하, 임신
   * 7일 지속, 집단 내 전염 우려, 항생제 투여 예정
 * _C. difficile_ 검사 : GDH+toxin±NAAT 또는 NAAT+toxin 다단계 알고리듬; 엄격한 검체 제출 기준이 있는 기관은 NAAT 단독도 가능
   * 생후 12개월 이하 routine 검사 금지; 1\~2세는 다른 원인을 배제한 뒤 제한적 검사
@@ -197,7 +197,7 @@
 
 * 영상 검사 : 복막염·장 천공·장 허혈·독성거대결장 등 외과적 원인이 의심될 때 임상 상황에 따라 복부·골반 CT, 단순 촬영 또는 초음파 선택
 * 대장 내시경 : 대변 검사 음성의 지속성 설사에서 감별 진단 목적으로 고려
-* 기생충 검사 : 14일 이상 지속되는 설사, 오염된 물·음식 노출, 구강-항문 성접촉, 면역 저하자에서 고려
+* 기생충 검사 : 14일 이상 지속되는 설사, 오염된 물·음식 노출, 구강-항문 성접촉, 면역저하자에서 고려
 * 성매개 직장염·장염이 의심되면 노출 부위에 따라 임질·클라미디아 검사와 매독·HIV 검사를 함께 고려
 
 ***
@@ -244,12 +244,12 @@ flowchart TD
 ### <mark style="color:orange;">치료 원칙</mark>
 
 * 대부분 자연 호전 - 수분·전해질 보충과 대증 치료가 핵심
-* 항생제는 치료 이득이 기대되는 특정 세균·기생충 감염, 중증·전신 증상 또는 면역 저하자에서 선별적으로 고려
+* 항생제는 치료 이득이 기대되는 특정 세균·기생충 감염, 중증·전신 증상 또는 면역저하자에서 선별적으로 고려
 * 장 운동 억제제는 침습성 세균 감염(발열·혈성변) 시 사용하지 않음
 
 <mark style="color:cyan;">**항생제가 필요한 상황 vs. 일반적으로 불필요한 상황**</mark>
 
-<table><thead><tr><th width="327">항생제 적극 고려</th><th>일반적으로 불필요</th></tr></thead><tbody><tr><td>패혈증 또는 장티푸스(창자열) 의심</td><td>단순 물 설사 (바이러스 의심)</td></tr><tr><td>전형적인 중증 세균성이질</td><td>짧은 경과, 자연 호전 추세</td></tr><tr><td>해외여행 후 고열(≥38.5℃) 또는 패혈증</td><td>Norovirus 의심 집단 발생</td></tr><tr><td>면역 저하자의 중증 혈성 설사</td><td>발열이 없거나 경미한 혈성 설사 (STEC 의심)</td></tr><tr><td>치료 적응증이 있는 병원체 확인</td><td>비티푸스 Salmonella (면역 정상, 합병증 위험 낮음)</td></tr><tr><td><em>C. difficile</em> 감염 (증상·검사 일치)</td><td>단순 바이러스 위장관염</td></tr></tbody></table>
+<table><thead><tr><th width="327">항생제 적극 고려</th><th>일반적으로 불필요</th></tr></thead><tbody><tr><td>패혈증 또는 장티푸스(창자열) 의심</td><td>단순 물 설사 (바이러스 의심)</td></tr><tr><td>전형적인 중증 세균성이질</td><td>짧은 경과, 자연 호전 추세</td></tr><tr><td>해외여행 후 고열(≥38.5℃) 또는 패혈증</td><td>Norovirus 의심 집단 발생</td></tr><tr><td>면역저하자의 중증 혈성 설사</td><td>발열이 없거나 경미한 혈성 설사 (STEC 의심)</td></tr><tr><td>치료 적응증이 있는 병원체 확인</td><td>비티푸스 Salmonella (면역 정상, 합병증 위험 낮음)</td></tr><tr><td><em>C. difficile</em> 감염 (증상·검사 일치)</td><td>단순 바이러스 위장관염</td></tr></tbody></table>
 
 <mark style="color:cyan;">**약물 치료의 흔한 오류**</mark>
 
@@ -305,11 +305,11 @@ flowchart TD
 
 ### <mark style="color:orange;">항생제</mark>
 
-* 항생제 적응증 : 패혈증·장티푸스(창자열) 의심, 전형적인 중증 세균성이질, 해외여행 후 고열 또는 패혈증, 면역 저하자의 중증 혈성 설사, 치료 이득이 확인된 특정 병원체 감염
+* 항생제 적응증 : 패혈증·장티푸스(창자열) 의심, 전형적인 중증 세균성이질, 해외여행 후 고열 또는 패혈증, 면역저하자의 중증 혈성 설사, 치료 이득이 확인된 특정 병원체 감염
 
 #### <mark style="color:$primary;">병원체별 항생제 선택</mark>
 
-<table data-search="false"><thead><tr><th width="135">병원체 / 상황</th><th width="276">선호 항생제 (용법)</th><th>비고</th></tr></thead><tbody><tr><td><strong>경험적 치료</strong><br>(적응증에 해당하는 중증 침습성 설사)</td><td>azithromycin 500 ㎎ qd × 3일<br>ciprofloxacin 500 ㎎ bid × 3일</td><td>면역 정상 성인의 혈성 설사에 일률적으로 투여하지 않음. 여행력·지역 내성·중증도에 따라 선택; 동남아·인도 등 fluoroquinolone 내성 <em>Campylobacter</em> 위험 지역에서는 azithromycin 우선</td></tr><tr><td><strong>여행자설사</strong><br>(중등증 이상, 비침습성)</td><td>azithromycin 1,000 ㎎ 단회<br>또는 500 ㎎ qd × 3일<br>rifaximin 200 ㎎ tid × 3일 (대안) <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11AOOOOO0736"><mark style="color:blue;">노르믹스</mark></a><mark style="color:blue;">]</mark></td><td>경증에는 항생제 권고하지 않음. rifaximin은 발열·혈변 없는 비침습성 설사에만 사용</td></tr><tr><td><em><strong>Shigella</strong></em></td><td>azithromycin 500 ㎎ qd × 3일<br>ciprofloxacin 500 ㎎ bid × 3일<br>ceftriaxone 1~2 g IV qd × 3~5일 (중증)</td><td>경증은 수액 치료만으로 호전 가능. 다제·광범위 내성 증가 → 치료 필요 시 배양 및 감수성검사에 따라 선택</td></tr><tr><td><em><strong>Campylobacter</strong></em></td><td>azithromycin 500 ㎎ qd × 3일</td><td>fluoroquinolone 내성 매우 흔함; 자연 호전도 많으므로 중증·고위험군 또는 증상 초기에 선별 사용</td></tr><tr><td><em><strong>V. cholerae</strong></em></td><td>doxycycline 300 ㎎ 단회 (감수성일 때)<br>ciprofloxacin 1 g 단회<br>azithromycin 1 g 단회</td><td>중증 탈수·고배출·초기 수분 치료 실패 또는 중증화 고위험군(임신, 고령, 중증 영양불량·HIV 등 동반 질환)에서 항생제 치료. 적극적 수액 보충이 치료의 핵심; 감수성·임신 여부를 고려하여 항생제 선택</td></tr><tr><td><strong>비티푸스 </strong><em><strong>Salmonella</strong></em></td><td>일반적으로 항생제 불필요</td><td>중증 감염, 면역 저하, 생후 3개월 미만 영아, ≥50세이면서 죽상경화증 의심, 판막성·혈관내 질환·중요 관절질환 등 침습성 감염 고위험군에서 치료; 감수성에 따라 ceftriaxone, azithromycin 또는 ciprofloxacin 선택</td></tr><tr><td><strong>STEC (O157:H7 등)</strong></td><td>항생제 피함</td><td>발열이 없거나 경미한 혈성 설사와 심한 복통 시 특히 의심; HUS 위험 때문에 장 운동 억제제도 피함</td></tr><tr><td><em><strong>C. difficile</strong></em></td><td>vancomycin 경구 125 ㎎ qid × 10일 (초발, 비전격성)</td><td>중증도 분류·전격성·재발 치료는 아래 <a href="085_-acute-infectious-diarrhea.md#cdi">CDI</a> 참조</td></tr><tr><td><em><strong>Giardia</strong></em></td><td>tinidazole 2 g 단회, 식사와 함께 <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A2070A0134"><mark style="color:blue;">티니다진</mark></a><mark style="color:blue;">]</mark>(500 ㎎ 4정)<br>또는 metronidazole 250 ㎎ tid × 5~7일 <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0100A0080"><mark style="color:blue;">후라시닐</mark></a><mark style="color:blue;">]</mark></td><td>metronidazole의 <em>Giardia</em> 치료는 허가 외 사용</td></tr><tr><td><em><strong>E. histolytica</strong></em></td><td>metronidazole 500~750 ㎎ tid × 5~10일 <mark style="color:blue;">[후라시닐]</mark><br>또는 tinidazole 2 g qd × 2~3일 <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A2070A0134"><mark style="color:blue;">티니다진</mark></a><mark style="color:blue;">]</mark></td><td>이후 paromomycin(해외 약제) 등 luminal agent로 장내 낭종 제거 필요</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="135">병원체 / 상황</th><th width="276">선호 항생제 (용법)</th><th>비고</th></tr></thead><tbody><tr><td><strong>경험적 치료</strong><br>(적응증에 해당하는 중증 침습성 설사)</td><td>azithromycin 500 ㎎ qd × 3일<br>ciprofloxacin 500 ㎎ bid × 3일</td><td>면역 정상 성인의 혈성 설사에 일률적으로 투여하지 않음. 여행력·지역 내성·중증도에 따라 선택; 동남아·인도 등 fluoroquinolone 내성 <em>Campylobacter</em> 위험 지역에서는 azithromycin 우선</td></tr><tr><td><strong>여행자설사</strong><br>(중등증 이상, 비침습성)</td><td>azithromycin 1,000 ㎎ 단회<br>또는 500 ㎎ qd × 3일<br>rifaximin 200 ㎎ tid × 3일 (대안) <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11AOOOOO0736"><mark style="color:blue;">노르믹스</mark></a><mark style="color:blue;">]</mark></td><td>경증에는 항생제 권고하지 않음. rifaximin은 발열·혈변 없는 비침습성 설사에만 사용</td></tr><tr><td><em><strong>Shigella</strong></em></td><td>azithromycin 500 ㎎ qd × 3일<br>ciprofloxacin 500 ㎎ bid × 3일<br>ceftriaxone 1~2 g IV qd × 3~5일 (중증)</td><td>경증은 수액 치료만으로 호전 가능. 다제·광범위 내성 증가 → 치료 필요 시 배양 및 감수성검사에 따라 선택</td></tr><tr><td><em><strong>Campylobacter</strong></em></td><td>azithromycin 500 ㎎ qd × 3일</td><td>fluoroquinolone 내성 매우 흔함; 자연 호전도 많으므로 중증·고위험군 또는 증상 초기에 선별 사용</td></tr><tr><td><em><strong>V. cholerae</strong></em></td><td>doxycycline 300 ㎎ 단회 (감수성일 때)<br>ciprofloxacin 1 g 단회<br>azithromycin 1 g 단회</td><td>중증 탈수·고배출·초기 수분 치료 실패 또는 중증화 고위험군(임신, 고령, 중증 영양불량·HIV 등 동반 질환)에서 항생제 치료. 적극적 수액 보충이 치료의 핵심; 감수성·임신 여부를 고려하여 항생제 선택</td></tr><tr><td><strong>비티푸스 </strong><em><strong>Salmonella</strong></em></td><td>일반적으로 항생제 불필요</td><td>중증 감염, 면역저하, 생후 3개월 미만 영아, ≥50세이면서 죽상경화증 의심, 판막성·혈관내 질환·중요 관절질환 등 침습성 감염 고위험군에서 치료; 감수성에 따라 ceftriaxone, azithromycin 또는 ciprofloxacin 선택</td></tr><tr><td><strong>STEC (O157:H7 등)</strong></td><td>항생제 피함</td><td>발열이 없거나 경미한 혈성 설사와 심한 복통 시 특히 의심; HUS 위험 때문에 장 운동 억제제도 피함</td></tr><tr><td><em><strong>C. difficile</strong></em></td><td>vancomycin 경구 125 ㎎ qid × 10일 (초발, 비전격성)</td><td>중증도 분류·전격성·재발 치료는 아래 <a href="085_-acute-infectious-diarrhea.md#cdi">CDI</a> 참조</td></tr><tr><td><em><strong>Giardia</strong></em></td><td>tinidazole 2 g 단회, 식사와 함께 <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A2070A0134"><mark style="color:blue;">티니다진</mark></a><mark style="color:blue;">]</mark>(500 ㎎ 4정)<br>또는 metronidazole 250 ㎎ tid × 5~7일 <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0100A0080"><mark style="color:blue;">후라시닐</mark></a><mark style="color:blue;">]</mark></td><td>metronidazole의 <em>Giardia</em> 치료는 허가 외 사용</td></tr><tr><td><em><strong>E. histolytica</strong></em></td><td>metronidazole 500~750 ㎎ tid × 5~10일 <mark style="color:blue;">[후라시닐]</mark><br>또는 tinidazole 2 g qd × 2~3일 <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A2070A0134"><mark style="color:blue;">티니다진</mark></a><mark style="color:blue;">]</mark></td><td>이후 paromomycin(해외 약제) 등 luminal agent로 장내 낭종 제거 필요</td></tr></tbody></table>
 
 > _azithromycin의 감염성 설사·여행자설사 치료는 허가 외 사용임 <mark style="color:blue;">\[</mark>_[_<mark style="color:blue;">지스로맥스</mark>_](https://www.health.kr/drug/A11AGGGGA5794)_<mark style="color:blue;">]</mark> (유효균종에 Campylobacter가 기재되어 있어도 장염 적응증 허가를 의미하지 않음)_
 
@@ -411,7 +411,7 @@ flowchart TD
 
 * 급성 감염성 설사 치료 또는 여행자설사 예방에 대한 효과는 균주 특이적이고 이득이 제한적이므로 일상적으로 권고하지 않음
 * 항생제 연관 설사(AAD) 예방 : _Lactobacillus rhamnosus_ GG, _S. boulardii_ 일부 효과; 고위험군에서 고려. 다만 CDI의 초발·재발 예방 목적으로는 권고하지 않음 <mark style="color:$info;">\[AGA 2026]</mark>
-* **주의**: 중증 면역 저하자, 중심정맥관 보유 환자에서는 균혈증·진균혈증 위험 때문에 피함
+* **주의**: 중증 면역저하자, 중심정맥관 보유 환자에서는 균혈증·진균혈증 위험 때문에 피함
 
 ***
 
@@ -472,7 +472,7 @@ flowchart TD
 >
 > 약제 정보: [<mark style="color:blue;">지스로맥스정 250 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5794) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
-> _✽ 활력징후가 안정되고 경구 섭취가 가능한 성인에서 발열·복통·뒤무직을 동반한 전형적인 세균성이질 등 경험적 치료 적응증을 확인하여 선택함. 패혈증·장티푸스 의심·중증 면역 저하자의 전신감염은 이 외래 처방을 적용하지 않고 입원 치료함. Azithromycin의 장염 치료는 허가 외 사용임. **loperamide는 사용하지 않음**. STEC 의심(혈성 설사 + 심한 복통; 무발열·미열에서 특히 의심하되 발열로 배제하지 않음) 시 항생제 투여를 보류하고 Shiga toxin 검사를 시행함. 고열 지속·패혈증 징후 시 혈액 배양 및 전문의 의뢰._
+> _✽ 활력징후가 안정되고 경구 섭취가 가능한 성인에서 발열·복통·뒤무직을 동반한 전형적인 세균성이질 등 경험적 치료 적응증을 확인하여 선택함. 패혈증·장티푸스 의심·중증 면역저하자의 전신감염은 이 외래 처방을 적용하지 않고 입원 치료함. Azithromycin의 장염 치료는 허가 외 사용임. **loperamide는 사용하지 않음**. STEC 의심(혈성 설사 + 심한 복통; 무발열·미열에서 특히 의심하되 발열로 배제하지 않음) 시 항생제 투여를 보류하고 Shiga toxin 검사를 시행함. 고열 지속·패혈증 징후 시 혈액 배양 및 전문의 의뢰._
 
 > **처방례 4. 확인된 초발&#x20;**_**C. difficile**_**&#x20;감염 (비전격성)**
 >
@@ -488,13 +488,16 @@ flowchart TD
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-1. **수분 보충이 가장 중요합니다** - 설사·구토가 있을 때는 묽은 변을 볼 때마다 ORS 한 컵(200\~250 ㎖)부터 추가로 마시고, 설사량이 많으면 더 보충하세요. 심장·신장 질환으로 수분 제한을 받는 분은 의료진이 정한 양을 따르세요. 구토가 있으면 **1\~2분마다 한두 모금씩** 조금씩 반복해서 드세요.
-2. **지사제(loperamide·로프민)**: 처음 2캡슐, 이후 묽은 변마다 1캡슐이며 **첫 복용분을 포함해 하루 최대 4캡슐(8 ㎎), 최대 2일**을 지키세요. 변이 정상화되면 중단하세요. 복부 팽만·변비·통증 악화가 생겨도 중단하고 평가받으세요. 혈변이나 발열이 생기면 즉시 중단하고 내원하세요 - 염증성·침습성 설사에서 계속 복용하면 증상을 악화시킬 수 있습니다.
-3. **항생제는 처방된 용법과 기간대로 복용**하고 임의로 중단하거나 연장하지 마세요. 복용을 잊었다고 두 배로 먹지 마세요. 호흡곤란·입술/혀 부종·실신은 중단 후 즉시 119/응급실, 새 황달·심한 전신 발진은 중단 후 당일 평가가 필요합니다. Azithromycin과 ondansetron 등 QT 연장 약물을 임의로 함께 먹지 마세요. Metronidazole은 복용 중과 종료 후 최소 3일간 음주를 피하고 warfarin 등 병용약을 알리세요.
-4. **프로바이오틱스(비오플 등)**: 급성 설사에 반드시 필요한 약은 아닙니다. _S. boulardii_ 제품은 항진균제와 함께 복용하지 마세요.
-5. **식사**: 금식하지 말고 죽·삶은 감자·토스트 등 소화 쉬운 음식을 소량씩 드세요. 견딜 수 있는 평소 음식으로 빨리 돌아가세요. 유제품은 먹은 뒤 증상이 심해질 때만 일시적으로 줄이고, 기름진 음식·커피·알코올도 증상을 악화하면 피하세요.
-6. **CDI의 경구 vancomycin은 처방된 1일 4회·10일을 지키세요.** 설사가 좋아져도 임의 중단하지 말고, 누락분을 한꺼번에 두 배로 먹지 마세요. 심한 팽만·복통, 발열·어지럼·소변량 감소 또는 재발은 바로 알리세요. 치료 후 완치 확인용 대변 검사는 보통 필요하지 않습니다. cholestyramine 등 담즙산 결합제를 임의로 함께 먹지 마세요.
-7. **손 위생**: 화장실 이용 후 반드시 **비누와 물로 20초 이상** 손을 씻어 가족에게 옮기지 않도록 주의하세요.
+* **수분 보충** - 가장 중요한 치료; 묽은 변을 볼 때마다 ORS 한 컵(200\~250 ㎖)부터 추가, 구토 시 1\~2분마다 한두 모금씩; 심장·신장 질환으로 수분 제한 중이면 정한 양을 따름
+* **loperamide** <mark style="color:blue;">\[로프민]</mark> - 처음 2캡슐, 이후 묽은 변마다 1캡슐; 첫 복용분 포함 1일 최대 4캡슐(8 ㎎), 최대 2일
+  * 혈변·발열은 즉시 중단하고 내원(염증성·침습성 설사에서 악화); 변이 정상화되거나 복부 팽만·변비·통증 악화가 생기면 중단
+* **항생제** - 처방 용법·기간 준수, 임의 중단·연장·두 배 복용 금지; 호흡곤란·입술/혀 부종·실신은 중단하고 즉시 119·응급실, 새 황달·심한 전신 발진은 중단하고 당일 평가
+  * azithromycin : ondansetron 등 QT 연장 약물과 임의 병용 금지
+  * metronidazole : 복용 중과 종료 후 최소 3일간 금주; warfarin 등 병용약 확인
+* **경구 vancomycin(CDI)** <mark style="color:blue;">\[반코진]</mark> - 1일 4회·10일 준수, 호전되어도 임의 중단 금지; cholestyramine 등 담즙산 결합제와 임의 병용 금지
+  * 심한 팽만·복통, 발열·어지럼·소변량 감소, 재발은 바로 알림; 완치 확인용 대변 검사는 보통 불필요
+* **프로바이오틱스** <mark style="color:blue;">\[비오플]</mark> 등 - 급성 설사에 필수 약이 아님; _S. boulardii_ 제품은 항진균제와 병용 금지
+* **식사·손 위생** - 금식하지 않고 소화 쉬운 음식부터 평소 식사로 조기 복귀; 화장실 이용 후 비누와 물로 20초 이상 손 씻기
 
 ***
 
@@ -590,7 +593,13 @@ flowchart TD
 
 #### <mark style="color:$primary;">약은 언제 먹어야 하나요?</mark>
 
-처방받은 항생제는 정해진 용법과 기간대로 복용하고 임의로 중단하거나 연장하지 마세요. 다만 숨이 차거나 입술·혀가 붓고 쓰러질 것 같으면 약을 중단하고 즉시 119 또는 응급실을 이용하세요. 새 황달·심한 전신 발진은 중단 후 당일 진료받으세요. 지사제(loperamide)는 혈변이나 발열이 있으면 드시면 안 됩니다. 시판 지사제를 임의로 복용하기 전에 의사와 상담하세요. 성인 처방약을 아이에게 주지 마세요. 만성질환 약도 설사 중 계속 복용할지 의료진에게 확인하고 임의로 조절하지 마세요.
+처방받은 항생제는 정해진 용법과 기간대로 복용하고 임의로 중단하거나 연장하지 마세요. 다만 숨이 차거나 입술·혀가 붓고 쓰러질 것 같으면 약을 중단하고 즉시 119 또는 응급실을 이용하세요. 새 황달·심한 전신 발진은 중단 후 당일 진료받으세요. 복용을 잊었다고 두 배로 먹지 마세요. 성인 처방약을 아이에게 주지 마세요. 만성질환 약도 설사 중 계속 복용할지 의료진에게 확인하고 임의로 조절하지 마세요.
+
+* **지사제(로프민)** : 혈변이나 발열이 있으면 드시면 안 됩니다. 시판 지사제를 임의로 복용하기 전에 상담하세요. 처방받았다면 처음 2캡슐, 이후 묽은 변마다 1캡슐을 드시되 하루 4캡슐, 2일을 넘기지 마세요. 변이 정상으로 돌아오거나 배가 부풀고 아프면 중단하세요.
+* **지스로맥스** : 구토약(온단세트론) 등 다른 약을 임의로 함께 먹지 마세요.
+* **메트로니다졸** : 복용 중과 끝난 뒤 최소 3일간 술을 피하고, 와파린 등 복용 중인 약을 알려 주세요.
+* **반코진(클로스트리디오이데스 디피실 장염)** : 하루 4회, 10일을 지키고 좋아져도 중단하지 마세요. 배가 심하게 붓거나 아프고, 열·어지럼·소변량 감소가 있거나 재발하면 바로 알려 주세요.
+* **유산균제** : 꼭 필요한 약은 아닙니다. 비오플 등 효모(_S. boulardii_) 제품은 항진균제와 함께 먹지 마세요.
 
 #### <mark style="color:$primary;">예방 수칙</mark>
 
