@@ -38,10 +38,10 @@
 * 삼킴곤란이 동반될 수 있으나, 진행성 삼킴곤란·연하통은 경고 증상으로 평가
 
 {% hint style="info" %}
-**RSI (Reflux Symptom Index)** : 최근 1개월 동안의 9개 증상(① 쉰 소리 또는 발성 문제, ② 목 청소, ③ 목의 과도한 점액 또는 후비루, ④ 음식·물·알약 삼킴곤란, ⑤ 식후 또는 누운 후 기침, ⑥ 호흡곤란 또는 숨막힘, ⑦ 성가신 기침, ⑧ 인두 이물감, ⑨ 가슴쓰림/흉통/소화불량/산 역류)을 각 0점(문제없음)\~5점(극심함)으로 환자가 평가하여 합산(0\~45점). \
+**RSI (Reflux Symptom Index)** : 최근 1개월 동안의 9개 증상(① 쉰 소리 또는 발성 문제, ② 목 청소, ③ 목의 과도한 점액 또는 후비루, ④ 음식·물·알약 삼킴곤란, ⑤ 식후 또는 누운 후 기침, ⑥ 호흡곤란 또는 숨막힘, ⑦ 성가신 기침, ⑧ 인두 이물감, ⑨ 가슴쓰림/흉통/소화불량/산 역류)을 각 0점(문제없음)\~5점(극심함)으로 환자가 평가하여 합산(0\~45점).\
 통상 ＞13점을 비정상으로 보았으나 특이도가 낮으므로, LPR 진단이나 역류검사 필요 여부를 결정하는 절단점으로 사용하지 않고 증상 부담과 치료 전후 변화를 추적하는 데 참고.
 
-**RFS (Reflux Finding Score)** : 후두경 소견 8항목(① 성문하 부종, ② 후두실 소실, ③ 발적, ④ 성대 부종, ⑤ 미만성 후두 부종, ⑥ 후연합부 비후, ⑦ 육아종, ⑧ 후두 내 점액)을 의사가 평가하여 합산(0\~26점). \
+**RFS (Reflux Finding Score)** : 후두경 소견 8항목(① 성문하 부종, ② 후두실 소실, ③ 발적, ④ 성대 부종, ⑤ 미만성 후두 부종, ⑥ 후연합부 비후, ⑦ 육아종, ⑧ 후두 내 점액)을 의사가 평가하여 합산(0\~26점).\
 통상 ＞7점을 비정상으로 보았으나 비특이적이고 관찰자 간 일치도가 낮아 단독 진단 근거로 사용하지 않음.
 {% endhint %}
 
@@ -121,6 +121,45 @@
 ***
 
 ```mermaid
+flowchart TD
+    A["인후두 증상"] --> B["Red Flags 해당?"]
+    B -- "즉각 조치" --> C["즉각 조치"]
+    B -- "당일~수일 내 평가" --> D["경고 증상에 따른 <br/>신속한 평가 및 <br/>전문과 의뢰"]
+    B -- "해당 없음" --> E["비역류성 원인 평가, <br/>생활습관 교정"]
+    E --> F["전형적 GERD 증상 동반?"]
+    F -- "있음" --> G["PPI trial, 부분 반응 시 <br/>복용법 확인 후 <br/>bid 최적화"]
+    G --> H["계획된 약 8~12주 <br/>평가에서 반응?"]
+    H -- "두 증상군 모두 호전" --> I["최저 유효 치료, <br/>유지 적응증 재평가"]
+    H -- "GERD 증상만 호전" --> S["GERD 치료 유지, <br/>인후두 증상은 비역류성 <br/>원인도 재평가"]
+    H -- "불충분" --> J["진단 재평가와 <br/>전문과 협진"]
+    F -- "없음" --> K["후두 평가, <br/>산 억제제 전 객관적 <br/>역류검사·필요시 내시경 <br/>우선 고려"]
+    K --> L["미확진 GERD는 <br/>산 억제제 중단 <br/>상태에서 검사"]
+    J --> R["객관적 GERD 확진 여부?"]
+    R -- "미확진" --> L
+    R -- "확진" --> Q["PPI 1일 2회에도 <br/>증상 지속 시 <br/>PPI 유지 상태에서 <br/>pH-impedance 고려"]
+    L --> M["병적 역류 근거?"]
+    M -- "확인" --> N["GERD 치료, <br/>인후두 증상은 별도 추적"]
+    M -- "없음" --> O["비역류성 원인과 후두 과민, <br/>음성 및 기침 행동치료"]
+    M -- "경계 또는 불확실" --> P["임상 양상과 검사 결과를 <br/>전문과에서 종합"]
+    Q --> P
+
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef lab fill:#e8f8e8,stroke:#4caf50
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef followup fill:#d0e8ff,stroke:#1a6abf
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    class A start
+    class B,F,H,R,M decision
+    class C emergency
+    class D caution
+    class K,L,Q lab
+    class G,N,O,S care
+    class I followup
+    class E,J,P plain
+
 ```
 
 <p align="center"><strong>인후두역류 진단 및 치료 알고리듬</strong></p>
@@ -140,26 +179,11 @@
   * 별도의 GERD 유지치료 적응증이 없으면 감량·중단을 고려하며, 확진된 식도 질환의 치료는 인후두 증상 반응과 구분하여 판단
 
 {% hint style="info" %}
-**PPI를 고려할 임상 상황**
+**PPI를 고려/피할 임상 상황**
 
-* PPI trial 고려 : heartburn/regurgitation 등 전형적 GERD 증상 동반 또는 객관적 GERD 확인
-* 인후두 증상 개선 목적의 PPI routine 사용을 피할 상황 : isolated throat symptom만 있는 경우 / 객관적 검사 정상 / 한 차례 적절한 PPI trial에 완전 무반응
+* PPI trial **고려** : heartburn/regurgitation 등 전형적 GERD 증상 동반 또는 객관적 GERD 확인
+* 인후두 증상 개선 목적의 PPI routine 사용을 **피할** 상황 : isolated throat symptom만 있는 경우, 객관적 검사 정상, 한 차례 적절한 PPI trial에 완전 무반응
 {% endhint %}
-
-#### <mark style="color:$primary;">치료 불응 시 고려할 기전 및 감별진단</mark>
-
-* 아래 구분은 확립된 LPR phenotype 분류가 아니라, 치료 불응 환자에서 진단과 치료 방향을 재검토하기 위한 임상적 사고 틀임
-
-<table><thead><tr><th width="182">기전·감별진단</th><th>임상 단서</th><th>평가 및 치료 방향</th></tr></thead><tbody><tr><td><strong>GERD overlap</strong></td><td>heartburn/regurgitation 동반; 식후·야간 악화; 비만·열공탈장 등 GERD 위험인자</td><td>GERD 기준에 따른 lifestyle + PPI; 필요시 alginate</td></tr><tr><td><strong>Non-acid reflux 의심</strong></td><td>산 억제 중에도 식후 역류감·기침 지속</td><td>증상만으로 진단하지 않고 pH-impedance 고려; alginate를 선택적으로 사용</td></tr><tr><td><strong>Laryngeal hypersensitivity</strong></td><td>목 청소·마른기침 반복; 냄새·찬 공기 등 자극 과민; 적절한 검사에서 원인 불명</td><td>Speech-language/cough-control therapy 우선 또는 병행; 선택적 neuromodulator</td></tr><tr><td><strong>Functional globus</strong></td><td>연하 시보다 공복·비연하 시 이물감; 식사 시 호전; 구조적 이상 없음</td><td>Reassurance; 필요시 CBT 또는 speech therapy; 선택적 neuromodulator</td></tr><tr><td><strong>Muscle tension dysphonia</strong></td><td>음성 피로; 직업적 음성 사용자; 말 많이 하면 악화; 후두경상 긴장 패턴</td><td>Speech/voice therapy 및 후두 긴장 완화 훈련</td></tr><tr><td><strong>Inducible laryngeal obstruction</strong></td><td>냄새·운동·자극으로 유발되는 흡기 곤란·목 조임; 천식 치료에 반응 없음</td><td>유발 후두경 평가; 호흡 재훈련·speech therapy</td></tr></tbody></table>
-
-#### <mark style="color:$primary;">진단·치료 시 흔한 오류</mark>
-
-* 인후두 증상이 있으면 무조건 PPI 시작 → 비-reflux 원인을 먼저 배제할 것
-* PPI 실패 시 증량만 반복 → 진단 재평가 및 객관적 검사; 별도의 GERD 유지치료 적응증이 없으면 감량·중단 고려
-* RSI 점수만으로 LPR 진단 → RSI는 증상 부담·치료 전후 변화 평가 도구이며, 진단·역류검사 필요 여부를 결정하는 도구가 아님
-* 후두경 소견(RFS)을 과신 → 특이도 낮음; 단독 진단 불가
-* Muscle tension dysphonia, laryngeal hypersensitivity 등 비-reflux 원인을 간과
-* PPI 반응을 LPR 확진으로 해석 → 자연 경과·위약 효과·다른 기전에 의한 호전 가능
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
@@ -186,60 +210,77 @@
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
-* [산 분비 억제](../224_/073_-gidrugs.md#gastric-antisecretory-drug) : PPI, H2-차단제; 전형적 GERD 증상이 없는 단독 인후두 증상에서의 효과는 제한적이며 논란이 있음
+* [산 분비 억제제](../224_/073_-gidrugs.md#gastric-antisecretory-drug) : PPI, H2-차단제; 전형적 GERD 증상이 없는 단독 인후두 증상에서의 효과는 제한적이며 논란이 있음
 
 #### <mark style="color:$primary;">PPI</mark>
 
 * 전형적 GERD 증상 또는 객관적 GERD가 있는 환자에서 GERD 치료 기준에 따라 사용
 * isolated throat symptom만 있는 경우 routine 경험 치료를 피함
-* omeprazole [20 ㎎](https://www.health.kr/drug/A11A0120A0565) qd 또는 동등 표준 용량을 식전 30\~60분에 시작할 수 있음 <mark style="color:blue;">\[오엠피]</mark>
+* omeprazole : 20 ㎎ qd 또는 동등 표준 용량을 식전 30\~60분에 시작할 수 있음 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오엠피</mark>](https://www.health.kr/drug/A11A0120A0565)<mark style="color:blue;">]</mark>
   * 2\~4주경 부분 반응 시 복용법·순응도 확인 후 필요시 omeprazole 20 ㎎ bid 또는 동등 용량으로 최적화하고, 계획된 약 8\~12주 평가에서 효과 판정
   * <mark style="background-color:red;">1일 2회 투여와 8\~12주 평가는 지침에 따른 요법으로, 오엠피의 GERD 증상 치료 허가 용법(20 ㎎ qd, 2\~4주)과 다르므로 급여 인정 여부를 별도로 확인</mark>
   * <mark style="background-color:red;">LPRD 자체의 치료는 허가 적응증에 해당하지 않음</mark>
-* San Diego 합의문은 전형적 식도 역류 증상이 동반된 LPS 환자의 항역류 trial에서 PPI bid 약 3개월을 반응 평가에 충분한 요법으로 제시. AGA는 전형적 GERD 증상 동반 시 qd 시작 후 필요시 bid 증량을 허용하며, 모든 단독 인후두 증상 환자에게 고용량 PPI를 일률적으로 투여한다는 의미는 아님 <mark style="color:$info;">\[Am J Gastroenterol 2026; Clin Gastroenterol Hepatol 2023]</mark>
-* 한 차례 적절한 trial에 무반응이면 다른 PPI·P-CAB로 반복 교체하거나 고용량을 지속하기보다 진단 재평가 및 객관적 검사. 감량·중단 여부는 별도의 GERD 유지치료 적응증과 구분하여 결정
-* 유지 적응증이 없으면 최저 유효 용량으로 줄이거나 중단. 장기·고용량 복용자는 반동성 위산 과다 가능성을 설명하고 단계적 감량 또는 즉시 중단 중 환자 상황에 맞는 방법을 선택
+* 전형적 GERD 증상이 동반된 LPS의 PPI trial 용량 <mark style="color:$info;">\[Am J Gastroenterol 2026; Clin Gastroenterol Hepatol 2023]</mark>
+  * San Diego 합의문 : 처음부터 bid로 약 3개월 투여하면 반응 평가에 충분함
+  * AGA : qd로 시작하고 반응이 불충분하면 bid로 증량
+* 한 차례 적절한 trial에 무반응이면 다른 PPI나 P-CAB으로 반복 교체하거나 고용량을 지속하기보다 진단 재평가 및 객관적 검사
+  * 감량·중단 여부는 별도의 GERD 유지치료 적응증과 구분하여 결정
+* 유지 적응증이 없으면 최저 유효 용량으로 줄이거나 중단
+  * 장기·고용량 복용자는 반동성 위산 과다 가능성을 설명하고 단계적 감량 또는 즉시 중단 중 환자 상황에 맞는 방법을 선택
 
 #### <mark style="color:$primary;">H2-차단제</mark>
 
-* LPR의 1차 치료로 권고하지 않으며, 객관적 GERD 환자의 간헐적 야간 돌파 증상 또는 PPI 중단 후 일시적 반동 증상에 선택적으로 고려
-* famotidine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">가스터</mark>](https://www.health.kr/drug/A11A0150B0001)<mark style="color:blue;">]</mark> 또는 nizatidine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">액시드</mark>](https://www.health.kr/drug/A11A4370A0013)<mark style="color:blue;">]</mark> 등을 사용할 수 있으나, 지속 투여 시 tachyphylaxis가 발생할 수 있어 routine 장기 병용은 피함
+* 객관적 GERD 환자의 간헐적 야간 돌파 증상 또는 PPI 중단 후 일시적 반동 증상에 선택적으로 고려
+  * LPR의 1차 치료제로 권고하지 않음
+* famotidine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">가스터</mark>](https://www.health.kr/drug/A11A0150B0001)<mark style="color:blue;">]</mark> 등을 사용할 수 있으나, 지속 투여 시 tachyphylaxis가 발생할 수 있어 routine 장기 병용은 피함
 * 신기능 저하 시 제품별 허가사항에 따라 감량 또는 투여 간격 연장
 
 #### <mark style="color:$primary;">P-CAB (Potassium-Competitive Acid Blocker)</mark>
 
-* 임상에서 사용 비중이 증가한 PPI 대안이나 LPR 치료는 허가 외 사용임
-* 객관적 GERD 근거 없는 단독 인후두 증상에 routine으로 권고할 근거는 부족
 * 장점 : 식사 여부와 상관없이 복용 가능, 초회 복용부터 빠른 산 억제 효과, 야간 산 돌파(nocturnal acid breakthrough) 억제에 효과적
-* 임상시험 적용 용량 : tegoprazan [50 ㎎](https://www.health.kr/drug/2018070600004) qd <mark style="color:blue;">\[케이캡]</mark>
+* 임상시험 적용 용량 : tegoprazan 50 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">케이캡</mark>](https://www.health.kr/drug/2018070600004)<mark style="color:blue;">]</mark>
   * 소규모 위약대조 RCT에서 증상·소견은 개선되었으나 위약보다 우월하지 않았음 <mark style="color:$info;">\[J Clin Med 2023]</mark>
-* 임상시험 적용 용량 : fexuprazan [40 ㎎](https://www.health.kr/drug/2022010300016) qd <mark style="color:blue;">\[펙수클루]</mark>
+* 임상시험 적용 용량 : fexuprazan 40 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">펙수클루</mark>](https://www.health.kr/drug/2022010300016)<mark style="color:blue;">]</mark>
   * 8주 RCT에서 esomeprazole 40 ㎎ qd와 전체 효과에 유의한 차이가 없었으나 동등성이 입증된 것은 아니며, 중증 RSI 하위군에서 초기 호전이 빨랐음. RSI/RFS만으로 환자를 선정하고 위약군이 없었다는 한계 <mark style="color:$info;">\[Eur Arch Otorhinolaryngol 2024]</mark>
-* PPI 무반응만을 근거로 P-CAB로 교체하지 않으며, 장기 복용 후 중단 방법은 환자의 GERD 적응증·용량·복용 기간과 중단 증상에 따라 개별화
+* 제한점
+  * LPR 치료는 허가 외 사용
+  * 객관적 GERD 근거 없는 단독 인후두 증상에 routine으로 권고할 근거는 부족
+  * PPI 무반응만을 근거로 P-CAB로 교체하지 않음
+* 장기 복용 후 중단 방법은 환자의 GERD 적응증·용량·복용 기간과 중단 증상에 따라 개별화
 
 #### <mark style="color:$primary;">Alginate</mark>
 
-* 산성 환경에서 점성 겔을 형성하여 식도·위 점막을 피복·보호; 일부 환자에서 인후두 증상 완화 가능
-  * 단독 또는 GERD 치료의 보조로 선택적 사용
-* 용법 : 1회 20\~60 ㎖(알긴산나트륨 1\~3 g), 1일 3\~4회 공복 경구(복약 안내상 식전 1시간 또는 식후 3시간) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">거드액</mark>](https://www.health.kr/drug/2018120300069)<mark style="color:blue;">]</mark>
-  * 야간 증상이 있으면 저녁 식후 충분한 시간이 지난 취침 전 공복 시점에 투여할 수 있음
-* 허가 적응증 : 위·십이지장궤양, 미란성위염의 지혈 및 자각증상 개선, 역류성식도염의 자각증상 개선, 위 생검 출혈 시 지혈
-  * 역류성식도염이 확인되지 않은 단독 인후두 증상 또는 <mark style="background-color:red;">비미란성 GERD(NERD)</mark>의 증상 치료는 허가 적응증에 해당하지 않음
-  * [<mark style="background-color:red;">급여기준</mark>](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20221201\&mtgMtrRegSno=0010\&sno=8) <mark style="background-color:red;">: 역류성식도염의 자각증상 개선에 인정. NERD의 잔여 증상이나 단독 인후두 증상에 대한 처방은 인정 범위에 해당하지 않음</mark>
-* LPR 관련 alginate 연구는 주로 중탄산염·칼슘 성분을 포함한 raft 형성 복합 제제를 대상으로 하였으며, 연구 규모와 진단 기준에 한계가 있음. 순수 알긴산나트륨 제제의 위식도역류 증상 개선 연구도 있으나, 알긴산나트륨 단일제의 LPRD 치료 효과를 직접 입증하는 근거는 부족함
-* 이상반응 : 설사, 변비 등이 나타날 수 있음
-* 위산결핍증이 있으면 겔화가 <mark style="background-color:red;">충분하지 않아 효과가 떨어질 수 있음</mark>
-* 다른 경구약과는 동시 복용을 피하고 병용 약제의 허가사항에 따라 투여 간격을 조정
+* 산성 환경에서 점성 겔을 형성하여 점막을 피복·보호; 단독 또는 GERD 치료의 보조로 선택적 사용
+* 용법 : 1회 20\~60 ㎖(알긴산나트륨 1\~3 g), 1일 3\~4회 공복(식전 1시간 또는 식후 3시간), 야간 증상이 있으면 취침 전 공복 시점 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">거드액</mark>](https://www.health.kr/drug/2018120300069)<mark style="color:blue;">]</mark>
+  * 다른 경구약과 시간 간격을 둠; 위산결핍증에서는 겔화가 충분하지 않아 효과가 떨어질 수 있음; 이상반응은 설사·변비 등
+* 허가·급여 : 역류성식도염의 자각증상 개선이 해당 적응증·[급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20221201\&mtgMtrRegSno=0010\&sno=8)이며, 단독 인후두 증상과 NERD는 해당하지 않음
+* 근거 : LPR 연구는 주로 raft 형성 복합 제제(중탄산염·칼슘 함유)로 시행되었으며, 알긴산나트륨 단일제의 LPRD 치료 효과를 직접 입증한 근거는 부족함
 
 #### <mark style="color:$primary;">Neuromodulator (난치성 만성 기침·후두 과민)</mark>
 
-* PPI 불응만으로 후두 과민을 진단하지 않음
-  * 비-reflux 원인과 객관적 GERD를 적절히 평가한 뒤 원인불명 또는 난치성 만성 기침·후두 과민이 확인된 환자에서 speech-language/cough-control therapy를 우선 또는 병행
-  * 아래 약제의 LPR 또는 난치성 만성 기침·후두 과민 치료 목적 사용은 허가 외 사용임. 적절한 감별진단과 위험-편익 평가 후 선택적으로 고려하며, 필요시 이비인후과·호흡기·음성치료 전문가와 협진
-* gabapentin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">뉴론틴</mark>](https://www.health.kr/drug/A11ABBBBB1033)<mark style="color:blue;">]</mark> 또는 pregabalin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리리카</mark>](https://www.health.kr/drug/2018022700007)<mark style="color:blue;">]</mark> : 전문적 평가와 위험-편익 상의 후 저용량부터 선택적으로 사용
-  * <mark style="background-color:red;">주의 : 졸림·어지럼·인지 저하·낙상; opioid 등 다른 중추신경 억제제 병용, 고령자, 호흡기능 저하 환자에서 호흡억제 위험</mark>
-  * <mark style="background-color:red;">신기능에 따라 용량 조절</mark>
-* nortriptyline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">센시발</mark>](https://www.health.kr/drug/A11A1130A0032)<mark style="color:blue;">]</mark> : 근거가 주로 소규모 후향 연구에 국한되므로 routine 1차 선택으로 권고하지 않음. 선택 시 저용량부터 시작하고 항콜린성 부작용, 기립저혈압, 심전도 위험 등을 고려
+* 적응증 : 비-reflux 원인과 객관적 GERD를 적절히 평가·치료한 뒤에도 지속되는 원인 불명 또는 난치성 만성 기침·후두 과민
+  * PPI 불응만으로 후두 과민을 진단하지 않음
+  * speech-language/cough-control therapy를 우선 또는 병행
+* 아래 약제의 이 목적 사용은 허가 외 사용으로, 위험-편익 평가 후 선택적으로 고려하며 필요시 이비인후과·호흡기·음성치료 전문가와 협진
+* gabapentin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">뉴론틴</mark>](https://www.health.kr/drug/A11ABBBBB1033)<mark style="color:blue;">]</mark> 또는 pregabalin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리리카</mark>](https://www.health.kr/drug/2018022700007)<mark style="color:blue;">]</mark> : 저용량부터 선택적으로 사용
+  * 주의 : 졸림·어지럼·인지 저하·낙상; opioid 등 다른 중추신경 억제제 병용, 고령자, 호흡기능 저하 환자에서 호흡억제 위험
+  * 신기능에 따라 용량 조절
+* nortriptyline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">센시발</mark>](https://www.health.kr/drug/A11A1130A0032)<mark style="color:blue;">]</mark> : 근거가 주로 소규모 후향 연구에 국한되므로 routine 1차 선택으로 권고하지 않음; 선택 시 저용량부터 시작하고 항콜린성 부작용, 기립저혈압, 심전도 위험 등을 고려
+
+## <mark style="color:green;">치료 불응 시 재평가</mark>
+
+* 아래 구분은 확립된 LPR phenotype 분류가 아니라, 치료 불응 환자에서 진단과 치료 방향을 재검토하기 위한 임상적 사고 틀임
+
+<table><thead><tr><th width="182">기전·감별진단</th><th>임상 단서</th><th>평가 및 치료 방향</th></tr></thead><tbody><tr><td><strong>GERD overlap</strong></td><td>heartburn/regurgitation 동반; 식후·야간 악화; 비만·열공탈장 등 GERD 위험인자</td><td>GERD 기준에 따른 lifestyle + PPI; 필요시 alginate</td></tr><tr><td><strong>Non-acid reflux 의심</strong></td><td>산 억제 중에도 식후 역류감·기침 지속</td><td>증상만으로 진단하지 않고 pH-impedance 고려; alginate를 선택적으로 사용</td></tr><tr><td><strong>Laryngeal hypersensitivity</strong></td><td>목 청소·마른기침 반복; 냄새·찬 공기 등 자극 과민; 적절한 검사에서 원인 불명</td><td>Speech-language/cough-control therapy 우선 또는 병행; 선택적 neuromodulator</td></tr><tr><td><strong>Functional globus</strong></td><td>연하 시보다 공복·비연하 시 이물감; 식사 시 호전; 구조적 이상 없음</td><td>Reassurance; 필요시 CBT 또는 speech therapy; 선택적 neuromodulator</td></tr><tr><td><strong>Muscle tension dysphonia</strong></td><td>음성 피로; 직업적 음성 사용자; 말 많이 하면 악화; 후두경상 긴장 패턴</td><td>Speech/voice therapy 및 후두 긴장 완화 훈련</td></tr><tr><td><strong>Inducible laryngeal obstruction</strong></td><td>냄새·운동·자극으로 유발되는 흡기 곤란·목 조임; 천식 치료에 반응 없음</td><td>유발 후두경 평가; 호흡 재훈련·speech therapy</td></tr></tbody></table>
+
+#### <mark style="color:$primary;">진단·치료 시 흔한 오류</mark>
+
+* 인후두 증상이 있으면 무조건 PPI 시작 → 비-reflux 원인을 먼저 배제할 것
+* PPI 실패 시 증량만 반복 → 진단 재평가 및 객관적 검사; 별도의 GERD 유지치료 적응증이 없으면 감량·중단 고려
+* RSI 점수만으로 LPR 진단 → RSI는 증상 부담·치료 전후 변화 평가 도구이며, 진단·역류검사 필요 여부를 결정하는 도구가 아님
+* 후두경 소견(RFS)을 과신 → 특이도 낮음; 단독 진단 불가
+* Muscle tension dysphonia, laryngeal hypersensitivity 등 비-reflux 원인을 간과
+* PPI 반응을 LPR 확진으로 해석 → 자연 경과·위약 효과·다른 기전에 의한 호전 가능
 
 ## <mark style="color:green;">시술 및 기타 처치</mark>
 
