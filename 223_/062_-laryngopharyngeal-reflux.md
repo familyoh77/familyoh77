@@ -58,7 +58,7 @@
 
 * **(당일)** 소리 지르기·노래·심한 기침 직후 갑작스러운 심한 음성 변화 또는 목소리가 나오지 않음 `성대 출혈`
 * **(당일)** 혈역학적으로 안정적이나 새로 발생한 토혈·흑색변 `상부위장관 출혈`
-* ≥4주 호전되지 않는 쉰 목소리, <mark style="background-color:red;">4주 전이라도</mark> ≥<mark style="background-color:red;">45세 에서 원인 불명으로 지속되는 쉰 목소리</mark>, 또는 흡연력·경부 종괴·두경부암 병력·최근 삽관/경부 수술 등 고위험 소견을 동반한 발성장애 `후두암` `성대 마비`
+* ≥4주 호전되지 않는 쉰 목소리, <mark style="background-color:red;">4주 전이라도</mark> ≥<mark style="background-color:red;">45세에서 원인 불명으로 지속되는 쉰 목소리</mark>, 또는 흡연력·경부 종괴·두경부암 병력·최근 삽관/경부 수술 등 고위험 소견을 동반한 발성장애 `후두암` `성대 마비`
 * 진행성 삼킴곤란 또는 연하통(odynophagia) `식도암` `식도 협착` `호산구 식도염`
 * 원인 불명의 체중 감소·빈혈 `식도암` `상부위장관 출혈`
 * 귀 진찰이 정상인 원인 불명의 일측성 이통, 지속성·일측성 인후통, 경부 종괴 `두경부 악성 종양`
@@ -96,12 +96,12 @@
   * 결과 해석 : AET ＞6%(무선 pH 검사는 2일 이상)는 GERD의 객관적 근거, 모든 날 AET ＜4%이면 산 억제 치료 반응 가능성이 낮음. 이는 GERD 평가 지표이며 LPRD 확진 기준이 아님 <mark style="color:$info;">\[Gut 2024]</mark>
   * 역류와 인후두 증상 사이의 양성 연관성은 LPRD 가능성을 높이지만, 증상 기록의 정확성에 따라 해석에 한계가 있음 <mark style="color:$info;">\[Am J Gastroenterol 2026]</mark>
 * HEMII-pH(하인두 역류 평가), 타액 pepsin 검사 : 절단점·표준화에 논란이 있어 일상적 진단검사로 사용하지 않음
-* 타액 pepsin 검사, oropharyngeal pH 검사 : 현재 routine 진단검사로 권고하지 않음
+* <mark style="background-color:red;">oropharyngeal pH 검사 : 현재 routine 진단검사로 권고하지 않음</mark>
 * 경험적 치료 반응은 진단을 확정하지 못하며, 무반응이면 약제 증량보다 진단 재평가를 우선
 
 ### <mark style="color:orange;">감별</mark>
 
-* 후비루 (부비동염, 알레르기비염, 비-알레르기비염) - [Upper Airway Cough Syndrome (UACS)](../220_/006_-cough.md#undefined-4)
+* 후비루 (부비동염, 알레르기비염, 비-알레르기비염) - [Upper Airway Cough Syndrome (UACS)](../220_/006_-cough.md#uacs)
 * 만성 기침 증후군 (UACS, GERD, 천식, 비천식성 호산구성 기관지염 중복 가능) - ACE 억제제 복용 여부 확인
 * 흡입 스테로이드 관련 후두염·후두 칸디다증 - ICS를 사용하는 천식·COPD 환자에서 감별 (☞ [후두염](063_-laryngitis.md))
 * 성대 결절, 폴립, Reinke 부종, 성대 마비 - 지속성 발성장애에서 후두경 평가
@@ -139,23 +139,18 @@
   * 한 차례 적절한 PPI trial에 반응이 없으면 고용량 PPI trial을 반복하기보다 진단 재평가 및 객관적 검사를 우선 고려
   * 별도의 GERD 유지치료 적응증이 없으면 감량·중단을 고려하며, 확진된 식도 질환의 치료는 인후두 증상 반응과 구분하여 판단
 
-### <mark style="color:orange;">후두 과민 및 행동치료</mark>
-
-* 비역류성 원인을 평가한 뒤에도 후두 과민·만성 기침·목 청소가 지속되면 언어재활사 또는 음성치료 전문가의 기침 억제 훈련, 목 청소 행동 교정, 호흡 재훈련, 후두 재훈련(laryngeal recalibration)을 고려
-* 후두 과민을 정신질환으로 단정하지 않으며, 필요시 증상 관련 과도한 경계(hypervigilance)를 줄이는 인지행동적 접근을 병행
-
-### <mark style="color:orange;">치료 불응 시 고려할 기전 및 감별진단</mark>
-
-* 아래 구분은 확립된 LPR phenotype 분류가 아니라, 치료 불응 환자에서 진단과 치료 방향을 재검토하기 위한 임상적 사고 틀임
-
-<table><thead><tr><th width="182">기전·감별진단</th><th>임상 단서</th><th>평가 및 치료 방향</th></tr></thead><tbody><tr><td><strong>GERD overlap</strong></td><td>heartburn/regurgitation 동반; 식후·야간 악화; 비만·열공탈장 등 GERD 위험인자</td><td>GERD 기준에 따른 lifestyle + PPI; 필요시 alginate</td></tr><tr><td><strong>Non-acid reflux 의심</strong></td><td>산 억제 중에도 식후 역류감·기침 지속</td><td>증상만으로 진단하지 않고 pH-impedance 고려; alginate를 선택적으로 사용</td></tr><tr><td><strong>Laryngeal hypersensitivity</strong></td><td>목 청소·마른기침 반복; 냄새·찬 공기 등 자극 과민; 적절한 검사에서 원인 불명</td><td>Speech-language/cough-control therapy 우선 또는 병행; 선택적 neuromodulator</td></tr><tr><td><strong>Functional globus</strong></td><td>연하 시보다 공복·비연하 시 이물감; 식사 시 호전; 구조적 이상 없음</td><td>Reassurance; 필요시 CBT 또는 speech therapy; 선택적 neuromodulator</td></tr><tr><td><strong>Muscle tension dysphonia</strong></td><td>음성 피로; 직업적 음성 사용자; 말 많이 하면 악화; 후두경상 긴장 패턴</td><td>Speech/voice therapy 및 후두 긴장 완화 훈련</td></tr><tr><td><strong>Inducible laryngeal obstruction</strong></td><td>냄새·운동·자극으로 유발되는 흡기 곤란·목 조임; 천식 치료에 반응 없음</td><td>유발 후두경 평가; 호흡 재훈련·speech therapy</td></tr></tbody></table>
-
 {% hint style="info" %}
 **PPI를 고려할 임상 상황**
 
 * PPI trial 고려 : heartburn/regurgitation 등 전형적 GERD 증상 동반 또는 객관적 GERD 확인
 * 인후두 증상 개선 목적의 PPI routine 사용을 피할 상황 : isolated throat symptom만 있는 경우 / 객관적 검사 정상 / 한 차례 적절한 PPI trial에 완전 무반응
 {% endhint %}
+
+#### <mark style="color:$primary;">치료 불응 시 고려할 기전 및 감별진단</mark>
+
+* 아래 구분은 확립된 LPR phenotype 분류가 아니라, 치료 불응 환자에서 진단과 치료 방향을 재검토하기 위한 임상적 사고 틀임
+
+<table><thead><tr><th width="182">기전·감별진단</th><th>임상 단서</th><th>평가 및 치료 방향</th></tr></thead><tbody><tr><td><strong>GERD overlap</strong></td><td>heartburn/regurgitation 동반; 식후·야간 악화; 비만·열공탈장 등 GERD 위험인자</td><td>GERD 기준에 따른 lifestyle + PPI; 필요시 alginate</td></tr><tr><td><strong>Non-acid reflux 의심</strong></td><td>산 억제 중에도 식후 역류감·기침 지속</td><td>증상만으로 진단하지 않고 pH-impedance 고려; alginate를 선택적으로 사용</td></tr><tr><td><strong>Laryngeal hypersensitivity</strong></td><td>목 청소·마른기침 반복; 냄새·찬 공기 등 자극 과민; 적절한 검사에서 원인 불명</td><td>Speech-language/cough-control therapy 우선 또는 병행; 선택적 neuromodulator</td></tr><tr><td><strong>Functional globus</strong></td><td>연하 시보다 공복·비연하 시 이물감; 식사 시 호전; 구조적 이상 없음</td><td>Reassurance; 필요시 CBT 또는 speech therapy; 선택적 neuromodulator</td></tr><tr><td><strong>Muscle tension dysphonia</strong></td><td>음성 피로; 직업적 음성 사용자; 말 많이 하면 악화; 후두경상 긴장 패턴</td><td>Speech/voice therapy 및 후두 긴장 완화 훈련</td></tr><tr><td><strong>Inducible laryngeal obstruction</strong></td><td>냄새·운동·자극으로 유발되는 흡기 곤란·목 조임; 천식 치료에 반응 없음</td><td>유발 후두경 평가; 호흡 재훈련·speech therapy</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">진단·치료 시 흔한 오류</mark>
 
@@ -184,23 +179,14 @@
 * Low-acid diet (pH 5 이상 식품 중심) : 산성 음식·음료를 제한하는 식이가 일부 환자의 증상 개선에 도움이 될 수 있으나 소규모 연구에 근거함 <mark style="color:$info;">\[Ann Otol Rhinol Laryngol 2011]</mark>
 * Mediterranean diet : 채소·통곡물 등 식물성 식품 위주의 식이 유형도 고려할 수 있음
 
+### <mark style="color:orange;">후두 과민 및 행동치료</mark>
+
+* 비역류성 원인을 평가한 뒤에도 후두 과민·만성 기침·목 청소가 지속되면 언어재활사 또는 음성치료 전문가의 기침 억제 훈련, 목 청소 행동 교정, 호흡 재훈련, 후두 재훈련(laryngeal recalibration)을 고려
+* 후두 과민을 정신질환으로 단정하지 않으며, 필요시 증상 관련 과도한 경계(hypervigilance)를 줄이는 인지행동적 접근을 병행
+
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
 * [산 분비 억제](../224_/073_-gidrugs.md#gastric-antisecretory-drug) : PPI, H2-차단제; 전형적 GERD 증상이 없는 단독 인후두 증상에서의 효과는 제한적이며 논란이 있음
-
-#### <mark style="color:$primary;">Alginate</mark>
-
-* 산성 환경에서 점성 겔을 형성하여 식도·위 점막을 피복·보호; 일부 환자에서 인후두 증상 완화 가능
-  * 단독 또는 GERD 치료의 보조로 선택적 사용
-* 용법 : 1회 20\~60 ㎖(알긴산나트륨 1\~3 g), 1일 3\~4회 공복 경구(복약 안내상 식전 1시간 또는 식후 3시간) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">거드액</mark>](https://www.health.kr/drug/2018120300069)<mark style="color:blue;">]</mark>
-  * 야간 증상이 있으면 저녁 식후 충분한 시간이 지난 취침 전 공복 시점에 투여할 수 있음
-* 허가 적응증 : 위·십이지장궤양, 미란성위염의 지혈 및 자각증상 개선, 역류성식도염의 자각증상 개선, 위 생검 출혈 시 지혈
-  * 역류성식도염이 확인되지 않은 단독 인후두 증상 또는 <mark style="background-color:red;">비미란성 GERD(NERD)</mark>의 증상 치료는 허가 적응증에 해당하지 않음
-  * [<mark style="background-color:red;">급여기준</mark>](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20221201\&mtgMtrRegSno=0010\&sno=8) <mark style="background-color:red;">: 역류성식도염의 자각증상 개선에 인정. NERD의 잔여 증상이나 단독 인후두 증상에 대한 처방은 인정 범위에 해당하지 않음</mark>
-* LPR 관련 alginate 연구는 주로 중탄산염·칼슘 성분을 포함한 raft 형성 복합 제제를 대상으로 하였으며, 연구 규모와 진단 기준에 한계가 있음. 순수 알긴산나트륨 제제의 위식도역류 증상 개선 연구도 있으나, 알긴산나트륨 단일제의 LPRD 치료 효과를 직접 입증하는 근거는 부족함
-* 이상반응 : 설사, 변비 등이 나타날 수 있음
-* 위산결핍증이 있으면 겔화가 <mark style="background-color:red;">충분하지 않아 효과가 떨어질 수 있음</mark>
-* 다른 경구약과는 동시 복용을 피하고 병용 약제의 허가사항에 따라 투여 간격을 조정
 
 #### <mark style="color:$primary;">PPI</mark>
 
@@ -230,6 +216,20 @@
 * 임상시험 적용 용량 : fexuprazan [40 ㎎](https://www.health.kr/drug/2022010300016) qd <mark style="color:blue;">\[펙수클루]</mark>
   * 8주 RCT에서 esomeprazole 40 ㎎ qd와 전체 효과에 유의한 차이가 없었으나 동등성이 입증된 것은 아니며, 중증 RSI 하위군에서 초기 호전이 빨랐음. RSI/RFS만으로 환자를 선정하고 위약군이 없었다는 한계 <mark style="color:$info;">\[Eur Arch Otorhinolaryngol 2024]</mark>
 * PPI 무반응만을 근거로 P-CAB로 교체하지 않으며, 장기 복용 후 중단 방법은 환자의 GERD 적응증·용량·복용 기간과 중단 증상에 따라 개별화
+
+#### <mark style="color:$primary;">Alginate</mark>
+
+* 산성 환경에서 점성 겔을 형성하여 식도·위 점막을 피복·보호; 일부 환자에서 인후두 증상 완화 가능
+  * 단독 또는 GERD 치료의 보조로 선택적 사용
+* 용법 : 1회 20\~60 ㎖(알긴산나트륨 1\~3 g), 1일 3\~4회 공복 경구(복약 안내상 식전 1시간 또는 식후 3시간) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">거드액</mark>](https://www.health.kr/drug/2018120300069)<mark style="color:blue;">]</mark>
+  * 야간 증상이 있으면 저녁 식후 충분한 시간이 지난 취침 전 공복 시점에 투여할 수 있음
+* 허가 적응증 : 위·십이지장궤양, 미란성위염의 지혈 및 자각증상 개선, 역류성식도염의 자각증상 개선, 위 생검 출혈 시 지혈
+  * 역류성식도염이 확인되지 않은 단독 인후두 증상 또는 <mark style="background-color:red;">비미란성 GERD(NERD)</mark>의 증상 치료는 허가 적응증에 해당하지 않음
+  * [<mark style="background-color:red;">급여기준</mark>](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20221201\&mtgMtrRegSno=0010\&sno=8) <mark style="background-color:red;">: 역류성식도염의 자각증상 개선에 인정. NERD의 잔여 증상이나 단독 인후두 증상에 대한 처방은 인정 범위에 해당하지 않음</mark>
+* LPR 관련 alginate 연구는 주로 중탄산염·칼슘 성분을 포함한 raft 형성 복합 제제를 대상으로 하였으며, 연구 규모와 진단 기준에 한계가 있음. 순수 알긴산나트륨 제제의 위식도역류 증상 개선 연구도 있으나, 알긴산나트륨 단일제의 LPRD 치료 효과를 직접 입증하는 근거는 부족함
+* 이상반응 : 설사, 변비 등이 나타날 수 있음
+* 위산결핍증이 있으면 겔화가 <mark style="background-color:red;">충분하지 않아 효과가 떨어질 수 있음</mark>
+* 다른 경구약과는 동시 복용을 피하고 병용 약제의 허가사항에 따라 투여 간격을 조정
 
 #### <mark style="color:$primary;">Neuromodulator (난치성 만성 기침·후두 과민)</mark>
 
