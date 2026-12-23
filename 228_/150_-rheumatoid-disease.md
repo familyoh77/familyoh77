@@ -80,7 +80,7 @@
 
 ### <mark style="color:orange;">증상·징후 기반 초고속 감별</mark>
 
-<table><thead><tr><th width="190">임상 단서</th><th width="220">우선 고려</th><th>확인할 추가 소견 / 주요 감별</th></tr></thead><tbody><tr><td>대칭적 소관절 종창 + 조조강직</td><td>류마티스관절염(RA)</td><td>RF, anti-CCP; 감염후 관절염, PsA 등 감별 (☞ <a href="151_-rheumatoid-arthritis.md">류마티스관절염</a>)</td></tr><tr><td>염증성 요통(젊은 연령에서 시작, 휴식보다 운동 시 호전·야간통) ± 부착부염·dactylitis</td><td>척추관절염(SpA)</td><td>건선·손발톱 변화, 포도막염, 염증성 장질환, 가족력 확인; 필요 시 HLA-B27·천장관절 영상</td></tr><tr><td>건선/손발톱 변화 + 관절염·dactylitis·부착부염</td><td>건선관절염(PsA)</td><td>건선보다 관절 증상이 먼저 나타날 수 있음; RF 음성 여부만으로 진단하지 않음</td></tr><tr><td>광과민 발진·뺨 발진 + 구강궤양 ± cytopenia·단백뇨</td><td>전신홍반루푸스(SLE)</td><td>ANA, anti-dsDNA, C3/C4, CBC, Cr, UA/단백뇨 평가</td></tr><tr><td>안구·구강 건조 ± 이하선 종창·관절통</td><td>Sjögren disease</td><td>객관적 건조 평가, anti-SSA/Ro 등; 약물·갑상선질환·탈수 감별</td></tr><tr><td>Raynaud 현상 + 손가락 부종·피부경화·digital ulcer</td><td>Systemic sclerosis</td><td>폐·심장·신장·위장관 침범 확인; 새 혈압 상승 또는 AKI는 응급; 중증 고혈압이 없어도 신위기 가능</td></tr><tr><td>객관적 근위부 근력저하 ± Gottron papule/heliotrope rash</td><td>Inflammatory myopathy / dermatomyositis</td><td>CK, AST/ALT, LDH 등; 약물·갑상선·신경근육질환 감별</td></tr><tr><td>Palpable purpura ± 혈뇨·신기능저하·폐/신경 증상</td><td>전신 혈관염, IgA vasculitis 등</td><td>CBC, Cr, UA, 염증표지자; 임상 phenotype에 따라 ANCA 등 선택</td></tr><tr><td>새로운 두통 + 턱 파행·두피 압통 ± 시각증상, ≥50세</td><td>거대세포동맥염(GCA)</td><td>ESR/CRP, CBC; 의심되면 당일 평가, 시각증상은 즉각 조치; 혈관 초음파/생검 등 확진 검사를 계획하되 강하게 의심되는 경우 치료를 지연하지 않음</td></tr><tr><td>양측 어깨/골반대 통증 + 현저한 조조강직, ≥50세</td><td>Polymyalgia rheumatica(PMR)</td><td>ESR/CRP; GCA 동반 증상 반드시 확인; 통증에 따른 움직임 제한과 객관적 근력저하를 구분하고, steroid 반응만으로 확진하지 않음</td></tr><tr><td>반복 혈전 또는 특징적 임신 합병증</td><td>Antiphospholipid syndrome(APS)</td><td>임상 기준 + 지속적인 antiphospholipid antibodies 평가</td></tr><tr><td>반복 구강궤양 + 생식기 궤양 ± 안구염</td><td>Behçet disease</td><td>피부·혈관·신경·위장관 침범 확인; HSV 등 감별</td></tr><tr><td>고열(spiking fever) + 관절통/관절염 + 일과성 연어색 발진 ± 현저한 ferritin 상승</td><td>성인스틸병(Adult-onset Still disease, AOSD)</td><td>감염·혈액종양 우선 배제; ferritin은 보조 소견으로 단독 진단 기준으로 사용하지 않음</td></tr><tr><td>수면 장애·광범위 통증·피로, 객관적 염증 소견 없음</td><td>Pain syndrome(예: 섬유근육통)</td><td>증상·진찰 및 적절한 선별검사로 임상 진단; 필요한 감별을 하되 모든 질환의 배제가 전제는 아니며, 염증성 류마티스 질환과 공존 가능</td></tr></tbody></table>
+<table><thead><tr><th width="190">임상 단서</th><th width="220">우선 고려</th><th>확인할 추가 소견 / 주요 감별</th></tr></thead><tbody><tr><td>대칭적 소관절 종창 + 조조강직</td><td>류마티스관절염(RA)</td><td>RF, anti-CCP; 감염후 관절염, PsA 등 감별 (☞ <a href="151_-rheumatoid-arthritis.md">류마티스관절염</a>)</td></tr><tr><td>염증성 요통(젊은 연령에서 시작, 휴식보다 운동 시 호전·야간통) ± 부착부염·dactylitis</td><td>척추관절염(SpA)</td><td>건선·손발톱 변화, 포도막염, 염증성 장질환, 가족력 확인; 필요 시 HLA-B27·천장관절 영상</td></tr><tr><td>건선/손발톱 변화 + 관절염·dactylitis·부착부염</td><td>건선관절염(PsA)</td><td>건선보다 관절 증상이 먼저 나타날 수 있음; RF 음성 여부만으로 진단하지 않음</td></tr><tr><td>광과민 발진·뺨 발진 + 구강궤양 ± cytopenia·단백뇨</td><td>전신홍반루푸스(SLE)</td><td>ANA, anti-dsDNA, C3/C4, CBC, Cr, UA/단백뇨 평가</td></tr><tr><td>안구·구강 건조 ± 이하선 종창·관절통</td><td>Sjögren disease</td><td>객관적 건조 평가, anti-SSA/Ro 등; 약물·갑상선질환·탈수 감별</td></tr><tr><td>Raynaud 현상 + 손가락 부종·피부경화·digital ulcer</td><td>Systemic sclerosis</td><td>폐·심장·신장·위장관 침범 확인; 새 혈압 상승 또는 AKI는 응급; 중증 고혈압이 없어도 신위기 가능</td></tr><tr><td>객관적 근위부 근력저하 ± Gottron papule/heliotrope rash</td><td>Inflammatory myopathy / dermatomyositis</td><td>CK, AST/ALT, LDH 등; 약물·갑상선·신경근육질환 감별</td></tr><tr><td>Palpable purpura ± 혈뇨·신기능저하·폐/신경 증상</td><td>전신 혈관염, IgA vasculitis 등</td><td>CBC, Cr, UA, 염증표지자; 임상 phenotype에 따라 ANCA 등 선택</td></tr><tr><td>새로운 두통 + 턱 파행·두피 압통 ± 시각증상, ≥50세</td><td>거대세포동맥염(GCA)</td><td>ESR/CRP, CBC; 의심되면 당일 평가, 시각증상은 즉각 조치; 혈관 초음파/생검 등 확진 검사를 계획하되 강하게 의심되는 경우 치료를 지연하지 않음</td></tr><tr><td>양측 어깨/골반대 통증 + 현저한 조조강직, ≥50세</td><td>Polymyalgia rheumatica(PMR)</td><td>ESR/CRP; GCA 동반 증상 반드시 확인; 통증에 따른 움직임 제한과 객관적 근력저하를 구분하고, steroid 반응만으로 확진하지 않음</td></tr><tr><td>반복 혈전 또는 특징적 임신 합병증</td><td>Antiphospholipid syndrome(APS)</td><td>임상 기준 + 지속적인 antiphospholipid antibodies 평가</td></tr><tr><td>반복 구강궤양 + 생식기 궤양 ± 안구염</td><td>Behçet disease</td><td>피부·혈관·신경·위장관 침범 확인; HSV 등 감별</td></tr><tr><td>고열(spiking fever) + 관절통/관절염 + 일과성 연어색 발진 ± 현저한 ferritin 상승</td><td>성인스틸병(Adult-onset Still disease, AOSD)</td><td>감염·혈액종양 우선 배제; ferritin은 보조 소견으로 단독 진단 기준으로 사용하지 않음</td></tr><tr><td>수면장애·광범위 통증·피로, 객관적 염증 소견 없음</td><td>Pain syndrome(예: 섬유근육통)</td><td>증상·진찰 및 적절한 선별검사로 임상 진단; 필요한 감별을 하되 모든 질환의 배제가 전제는 아니며, 염증성 류마티스 질환과 공존 가능</td></tr></tbody></table>
 
 _✽원인불명의 다장기 종대·종괴성 병변(췌장, 침샘·눈물샘, 후복막, 신장 등)이 있으면 IgG4-related disease도 감별에 포함할 수 있음; 혈청 IgG4는 정상일 수도 있고 상승도 비특이적이므로 단독으로 확진·배제하지 않으며, 악성종양 등과 감별하면서 필요 시 조직검사_
 
@@ -221,10 +221,10 @@ flowchart TD
 
 #### <mark style="color:$primary;">Pneumocystis jirovecii pneumonia(PJP) 예방</mark>
 
-* 중등도–고용량 glucocorticoid를 수 주 이상 사용하는 경우, 특히 다른 면역억제제 병용·림프구감소·고령·기저 폐질환 등 추가 위험인자가 있으면 PJP 예방(TMP-SMX 등)을 고려
+* 중등도–고용량 glucocorticoid를 수 주 이상 사용하는 경우, 특히 다른 면역억제제 병용·림프구감소·고령·기저 폐질환 등 추가 위험인자가 있으면 PJP 예방(TMP/SMX 등)을 고려
   * 대략 prednisolone equivalent ＞15\~30 ㎎/day를 ＞2\~4주 사용하는 환자에서 PJP prophylaxis가 유익할 수 있다는 근거가 있으며 <mark style="color:$info;">(EULAR 2022)</mark>, 절대적인 시작 cutoff가 아니라 개별 위험도 판단의 참고 범위로 활용
   * 위 범위보다 낮은 용량이라도 고령, 병용 면역억제제, 기저 폐질환 등 위험인자가 여러 개 겹치면 예방을 고려할 수 있음
-  * TMP-SMX 선택 시 신기능·K·CBC 및 약물 상호작용을 확인; **methotrexate와 병용하면 혈구감소/골수억제 위험이 증가할 수 있어**, 예방 용량이라도 전문의와 병용 필요성·대체약·검사 계획을 검토
+  * TMP/SMX 선택 시 신기능·K·CBC 및 약물 상호작용을 확인; **methotrexate와 병용하면 혈구감소/골수억제 위험이 증가할 수 있어**, 예방 용량이라도 전문의와 병용 필요성·대체약·검사 계획을 검토
 
 #### <mark style="color:$primary;">예방접종</mark>
 
@@ -280,39 +280,20 @@ flowchart TD
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-> **면역조절제·DMARD 복용 시 안전 관리**
->
-> * 처방된 면역조절제는 임의로 중단하거나 용량을 변경하지 않도록 안내
-> * methotrexate를 복용하는 환자에서는 **주 1회 복용**임을 반드시 확인하고, 복용 요일을 정해 매일 복용하는 투약 오류를 예방
-> * MTX를 매일 또는 과량 복용했다면 증상이 없어도 추가 복용을 중단하고 즉시 응급 평가
-> * methotrexate 복용 중 새 항생제를 처방받을 때 복용 사실을 알리고, 특히 TMP-SMX는 병용 위험을 확인
-> * HCQ 복용 환자는 시력에 이상이 없어도 계획된 안과검사를 받도록 안내
-> * 약제에 따라 CBC, LFT, 신기능 등의 정기 모니터링이 필요하므로 검사 일정을 지키도록 안내
-> * 새로운 약·건강기능식품을 시작하거나 수술·시술·예방접종 예정이 있으면 담당 의료진과 상의
-
-> **NSAID·Steroid 복용 시 주의사항**
->
-> * NSAID 복용 중 심한 복통, 흑색변·토혈, 부종·소변 감소 등 부작용이 의심되면 진료
-> * Steroid는 임의로 갑자기 중단하지 말고 의사의 감량 계획에 따름
-> * 장기간 steroid 사용 시 골다공증·고혈당·고혈압·감염 위험 등에 대한 예방과 모니터링 필요
-
-> **면역억제 치료 중 감염 경고**
->
-> * 면역억제제·생물학적 제제·고용량 steroid 치료 중에는 감염 위험이 증가할 수 있음
-> * 발열, 오한, 지속적인 기침·호흡곤란, 배뇨통, 피부 감염 등 새로운 감염 징후가 나타나면 조기에 의료진에게 알림
-> * 중증 감염이 의심되면 단순한 류마티스 질환 flare로 판단하지 말고 신속히 평가
-
-> **즉시 평가가 필요한 증상**
->
-> * 갑작스러운 시력저하·복시·일과성 흑암시; ≥50세에서 새 두통·턱 파행 등 GCA 의심은 시각증상이 없어도 당일 평가
-> * 객혈·심한 호흡곤란, 흉통
-> * 소변량 감소·혈뇨와 함께 전신 상태가 급격히 악화되는 경우
-> * 관절 하나가 갑자기 매우 붓고 뜨거우며 움직이기 어려운 경우
-> * 고열·저혈압·의식 변화 등 중증 감염이 의심되는 경우
+* **면역조절제·DMARD** - 임의로 중단하거나 용량을 변경하지 않음; CBC, LFT, 신기능 등 정기 검사 일정 준수; 새 약·건강기능식품, 수술·시술·예방접종 전 상의
+* **methotrexate** - **주 1회 복용**임을 반드시 확인하고 복용 요일을 지정; 매일 또는 과량 복용했다면 증상이 없어도 중단하고 즉시 응급 평가
+  * 새 항생제를 처방받을 때 복용 사실을 알리고 특히 TMP/SMX 병용 위험 확인
+* **hydroxychloroquine** - 시력에 이상이 없어도 계획된 안과검사 시행
+* **NSAID** - 심한 복통, 흑색변·토혈, 부종·소변 감소는 진료
+* **steroid** - 임의로 갑자기 중단하지 않고 감량 계획에 따름; 장기간 사용 시 골다공증·고혈당·고혈압·감염 예방과 모니터링
+* **면역억제 치료 중 감염** - 발열, 오한, 지속적인 기침·호흡곤란, 배뇨통, 피부 감염은 조기에 알림; 중증 감염이 의심되면 flare로 판단하지 말고 신속히 평가
+* **재진 기준**
+  * 갑작스러운 시력저하·복시·일과성 흑암시, 객혈·심한 호흡곤란·흉통, 소변량 감소·혈뇨와 급격한 전신 악화, 갑자기 매우 붓고 뜨거운 단일 관절, 고열·저혈압·의식 변화는 즉시 평가
+  * ≥50세의 새 두통·턱 파행 등 GCA 의심은 시각증상이 없어도 당일 평가
 
 ***
 
-## <mark style="color:orange;">주요 참고문헌 및 확인 자료</mark>
+## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
 ### <mark style="color:orange;">임상 근거</mark>
 
@@ -326,7 +307,7 @@ flowchart TD
 * EULAR. [EULAR recommendations for the management of ANCA-associated vasculitis: 2022 update](https://doi.org/10.1136/ard-2022-223764). 2023년 온라인/2024년 권호 출판 — PR3/MPO-ANCA 검사 및 음성 결과의 한계.
 * EULAR/PReS. [EULAR/PReS recommendations for the diagnosis and management of Still’s disease, comprising systemic juvenile idiopathic arthritis and adult-onset Still’s disease](https://doi.org/10.1136/ard-2024-225851). 2024 — Still disease 및 MAS 경고 소견.
 * ACR. [2022 American College of Rheumatology Guideline for the Prevention and Treatment of Glucocorticoid-Induced Osteoporosis](https://doi.org/10.1002/acr.25240). 2023년 출판 — 골절 위험 평가 및 위험군별 약물치료.
-* EULAR. [2022 EULAR recommendations for screening and prophylaxis of chronic and opportunistic infections in adults with autoimmune inflammatory rheumatic diseases](https://doi.org/10.1136/ard-2022-223335). 2023년 권호 출판 — TB/HBV 선별·PJP 예방 및 TMP-SMX/MTX 병용 위험.
+* EULAR. [2022 EULAR recommendations for screening and prophylaxis of chronic and opportunistic infections in adults with autoimmune inflammatory rheumatic diseases](https://doi.org/10.1136/ard-2022-223335). 2023년 권호 출판 — TB/HBV 선별·PJP 예방 및 TMP/SMX/MTX 병용 위험.
 * ACR. [2022 American College of Rheumatology Guideline for Vaccinations in Patients With Rheumatic and Musculoskeletal Diseases](https://doi.org/10.1002/acr.25045). 2023년 출판 — 백신별 접종 및 약제별 시기 조정.
 * EULAR. [EULAR recommendations for use of antirheumatic drugs in reproduction, pregnancy, and lactation: 2024 update](https://doi.org/10.1016/j.ard.2025.02.023). 2025년 출판 — 계획임신·약제 전환 및 부계 노출의 구분.
 * Soontrapa P, et al. [Disease spectrum of myopathies with elevated aldolase and normal creatine kinase](https://doi.org/10.1111/ene.16117). 2024 — 정상 CK를 보이는 근염의 임상 근거.
@@ -362,27 +343,29 @@ flowchart TD
 류마티스 질환은 면역계 이상과 염증으로 관절·근육·피부·혈관뿐 아니라 폐, 신장, 눈, 신경계 등 여러 장기에 문제가 생길 수 있는 다양한 질환군입니다. 질환에 따라 증상과 치료법이 다르며, 조기에 정확한 진단을 받고 필요한 경우 꾸준히 추적 관찰하는 것이 중요합니다.
 {% endhint %}
 
-### <mark style="color:$primary;">어떤 증상이 나타날 수 있나요?</mark>
+#### <mark style="color:$primary;">어떤 증상이 나타날 수 있나요?</mark>
 
 * 관절이 붓고 아프거나 아침에 오래 뻣뻣할 수 있습니다.
 * 피부 발진, 반복되는 입안 궤양, 손가락이 추울 때 하얗거나 파랗게 변하는 현상, 눈·입의 심한 건조, 근력저하 등이 나타날 수 있습니다.
 * 일부 질환은 폐·신장·혈관 등 내부 장기를 침범할 수 있으므로 관절 증상만으로 판단하지 않습니다.
 
-### <mark style="color:$primary;">검사에서 자가항체가 양성이면 류마티스 질환인가요?</mark>
+#### <mark style="color:$primary;">검사에서 자가항체가 양성이면 류마티스 질환인가요?</mark>
 
 * 아닙니다. ANA, RF 같은 자가항체는 류마티스 질환이 없는 사람에서도 양성으로 나올 수 있습니다.
 * 검사 결과는 증상, 진찰 소견, 다른 혈액·소변검사와 함께 해석해야 합니다.
 * 증상이 없는데 여러 자가항체 검사를 반복하는 것은 도움이 되지 않을 수 있습니다.
 
-### <mark style="color:$primary;">약은 어떻게 써야 하나요?</mark>
+#### <mark style="color:$primary;">약은 어떻게 써야 하나요?</mark>
 
-* 류마티스 질환마다 사용하는 약과 용량이 다르므로 처방된 약을 임의로 중단하거나 다른 사람의 약을 복용하지 마십시오.
+* 류마티스 질환마다 사용하는 약과 용량이 다르므로 처방된 약을 임의로 중단하거나 다른 사람의 약을 복용하지 마십시오. 증상이 없어도 정해진 날짜에 혈액검사를 받으십시오.
+* **메토트렉세이트(MTX)는 매일이 아니라 일주일에 한 번만 먹는 약입니다.** 복용 요일을 정해 두십시오. 다른 병원에서 항생제를 처방받을 때는 이 약을 먹고 있다고 반드시 알리십시오.
+* 소염진통제를 먹은 뒤 심한 복통, 검은 변·피 토함, 부종·소변량 감소가 생기면 진료를 받으십시오.
 * 특히 steroid를 장기간 복용한 경우 갑자기 끊으면 위험할 수 있으므로 반드시 의료진의 감량 계획을 따르십시오.
 * 면역을 억제하는 약을 사용하는 동안에는 감염에 더 취약할 수 있으므로 발열이나 몸 상태 변화가 생기면 의료진에게 알려 주십시오.
 * 예방접종이 필요한 경우 현재 복용하는 면역억제제에 따라 접종 시기를 조정할 수 있으므로 미리 상의하십시오.
 * 하이드록시클로로퀸(HCQ)을 복용하는 경우 눈에 증상이 없어도 정해진 안과검사를 받으십시오.
 
-### <mark style="color:$primary;">일상생활에서 어떻게 관리하나요?</mark>
+#### <mark style="color:$primary;">일상생활에서 어떻게 관리하나요?</mark>
 
 * 질환 상태에 맞게 규칙적으로 움직이고 근력과 관절 기능을 유지하십시오.
 * 흡연은 일부 류마티스 질환과 심혈관·폐 합병증 위험을 높일 수 있으므로 금연하십시오.
@@ -391,7 +374,7 @@ flowchart TD
 * 손가락이 추위에 하얗거나 파랗게 변한다면 몸과 손을 따뜻하게 유지하고, 지속적인 통증·상처가 생기면 진료를 받으십시오.
 * 손 씻기 등 기본 감염 예방수칙을 지키고 필요한 예방접종은 의료진과 상의하십시오.
 
-### <mark style="color:$primary;">이럴 때는 즉시 병원을 방문하세요</mark>
+#### <mark style="color:$primary;">이럴 때는 즉시 병원을 방문하세요</mark>
 
 * 갑자기 시력이 떨어지거나 물체가 둘로 보이고, 잠깐 눈앞이 캄캄해지는 경우
 * 특히 50세 이후 새 두통·두피 통증·씹을 때 턱 통증이 생기면 시력 변화가 없어도 당일 진료를 받으십시오.

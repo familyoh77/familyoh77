@@ -4,7 +4,7 @@
 
 * 고관절 자체(관절 내) 또는 고관절 주위 연부 조직(관절 외)의 통증, 또는 요추부·골반 등 인접 구조물로부터의 연관통을 포괄하는 증상
 * 통증 부위에 따라 anterior(전방 고관절/서혜부), lateral(외측 고관절), posterior(후방 고관절/둔부) 3영역으로 구분하는 것이 병력 청취와 감별 진단에 유용
-* 일차 진료에서 흔히 접하는 근골격계 주소 중 하나이며, 연령대에 따라 원인 분포가 크게 다름 (소아·청소년 - 선천/apophyseal 병변, 감염, 활막염; 청장년 - 과사용·염좌·FAI; 고령 - 퇴행성 관절염·골절)
+* 일차진료에서 흔히 접하는 근골격계 주소 중 하나이며, 연령대에 따라 원인 분포가 크게 다름 (소아·청소년 - 선천/apophyseal 병변, 감염, 활막염; 청장년 - 과사용·염좌·FAI; 고령 - 퇴행성 관절염·골절)
 * 고관절 골관절염의 전 세계 통합 유병률은 약 7.2%로 보고되었으나, 연구의 연령·지역·진단 기준에 따라 차이가 큼; 국내 유병률을 뜻하지 않음 <mark style="color:$info;">\[Arthritis Res Ther 2023]</mark>
 * 병력·신체검사만으로 원인별 접근이 가능한 경우가 많으나, 부위별로 다양한 감별 진단이 존재하여 체계적 접근이 필요
 
@@ -23,15 +23,15 @@
 * \~사춘기 : 선천 기형, avulsion Fx, apophyseal/epiphyseal injury, transient synovitis, 화농성 관절염, Legg-Calvé-Perthes disease(4\~10세 호발), slipped capital femoral epiphysis(SCFE, 비만 청소년에서 호발)
 * 성인 : 염좌, femoroacetabular impingement, 타박상, 점액낭염, greater trochanteric pain syndrome
 * 고령 : 퇴행성 골관절염, 골절(낙상 후 대퇴골 경부/전자간부 골절), 골다공증성 불충분골절
-* 대퇴골두 골괴사(osteonecrosis)는 청장년에서도 중요한 원인이며, 연령보다 glucocorticoid 사용·과음·외상 등 위험 인자를 함께 평가
+* 대퇴골두 골괴사(osteonecrosis)는 청장년에서도 중요한 원인이며, 연령보다 glucocorticoid 사용·과음·외상 등 위험인자를 함께 평가
 
-### <mark style="color:orange;">위험 인자</mark>
+### <mark style="color:orange;">위험인자</mark>
 
 * 골절 : 고령, 골다공증, 취약골절 병력, 부모의 고관절 골절 가족력, 낙상, glucocorticoid 사용
 * 골괴사 : 고용량/장기간 glucocorticoid 사용, 과음, 대퇴골 경부 골절·고관절 탈구 병력
 * 과사용성 병변·피로골절 : 반복적 스포츠 활동, 급격한 훈련량 증가; 낮은 에너지 가용성·월경 이상·낮은 골밀도 등도 확인
 * 비전형 대퇴골절(atypical femoral fracture, AFF) : bisphosphonate·denosumab 등 골흡수억제제 사용, 특히 장기 치료; 외상 없이 대퇴부·서혜부 통증이 먼저 나타날 수 있음
-* OA·GTPS : 고령, 비만, 이전 관절 손상, 보행 역학 이상 등; 위험 인자만으로 원인을 확정하지 않음
+* OA·GTPS : 고령, 비만, 이전 관절 손상, 보행 역학 이상 등; 위험인자만으로 원인을 확정하지 않음
 
 ***
 
@@ -63,7 +63,7 @@
 * 운동·훈련 증가 후 지속되는 체중 부하성 서혜부 통증, 특히 절뚝거림 동반 **(당일)**  `대퇴골경부 피로골절`
 * 골흡수억제제 사용 중 새로 발생한 원인 불명의 대퇴부·서혜부 통증, 특히 체중 부하 시 악화 **(당일)**  `비전형 대퇴골절 의심`
 * 의도하지 않은 체중 감소, 암 병력, 지속·진행하는 휴식통/야간통  `악성 질환 감별`
-* glucocorticoid 사용·과음 등 위험 인자와 지속되는 서혜부 통증  `골괴사 의심`
+* glucocorticoid 사용·과음 등 위험인자와 지속되는 서혜부 통증  `골괴사 의심`
 
 ✽의심 골절은 운동·체중 부하를 중단하고 당일 추가 영상검사·정형외과 평가. 초기 X선이 정상이어도 배제하지 않음(☞ 불현성 골절). 골괴사는 X선 정상이어도 MRI·조기 의뢰를 고려함. 야간통 단독으로 악성 종양을 단정하지 않음.
 
@@ -94,7 +94,7 @@
   * 외상 후 X선이 음성·불확실하나 불현성 골절이 의심되면 비조영 MRI 또는 CT로 신속히 평가(ACR 2024에서는 둘 다 적절). NICE CG124는 MRI를 우선 권고하며 24시간 내 MRI 불가 또는 금기이면 CT를 고려; CT 음성 후에도 의심이 지속되면 MRI 시행. 골수 병변(불현성 골절, 골괴사 등) 평가에는 MRI가 특히 유용 (☞ Red Flags) <mark style="color:$info;">\[ACR 2024]</mark>
 * ✽45세 이상에서 활동 관련 관절통과 아침 강직이 없거나 30분 이내인 전형적 OA 양상은 임상적으로 진단 가능하며, 다른 원인·비전형적 소견이 없으면 진단·비수술 치료 추적 목적으로 영상을 일률적으로 시행하지 않음 <mark style="color:$info;">\[NICE NG226]</mark>
 * MRI : 진찰·초기 영상검사에서 의심한 병변을 확인할 필요가 있을 때(특히 대퇴골두 osteonecrosis, labral tear, 불현성 골절); 관절순 파열 의심 시 고해상도 3-T hip protocol MRI로 평가 가능하며, 장비·판독 경험·임상 상황에 따라 MR arthrography 고려. 무증상자에게도 관절순 영상 이상이 있으므로 증상·진찰과 함께 해석 _✽전통적으로 MR arthrography가 labral tear의 diagnostic test of choice로 여겨져 왔으나(AFP 2014), 최근에는 3-T non-arthrographic MRI의 진단 정확도가 개선되어 장비·판독 경험에 따라 우선 고려되기도 함_ <mark style="color:$info;">\[ESSKA–EHPA–ESMA 2026]</mark>
-  * ✽Osteonecrosis 초기(Stage I)는 X선상 정상으로 보이는 경우가 흔함; 고용량/장기간 glucocorticoid 사용, 과음 등 위험 인자가 있는 환자가 지속적인 서혜부 통증을 호소하면 X선이 정상이더라도 조기 MRI를 고려
+  * ✽Osteonecrosis 초기(Stage I)는 X선상 정상으로 보이는 경우가 흔함; 고용량/장기간 glucocorticoid 사용, 과음 등 위험인자가 있는 환자가 지속적인 서혜부 통증을 호소하면 X선이 정상이더라도 조기 MRI를 고려
 * 초음파 : 둔근힘줄·점액낭·관절삼출 평가 및 snapping hip의 동적 관찰, 천자·주사 유도에 유용; 관절삼출만으로 일과성 활막염과 화농성 관절염을 구분할 수 없음
 * GTPS는 대개 임상 진단; 지속 증상, 뚜렷한 외전 약화/Trendelenburg 소견 또는 적절한 운동치료에도 호전이 없으면 둔근힘줄 파열 확인을 위해 초음파 또는 MRI 고려
 * bone scan : MRI 시행이 어렵거나 다발성 골병변/전이성 병변 평가 등 제한적 상황에서 고려
@@ -187,13 +187,13 @@ _<mark style="color:$info;">(Ref. Evaluation of the Patient with Hip Pain. AFP 2
 
 #### <mark style="color:$primary;">Anterior thigh or groin pain</mark>
 
-<table><thead><tr><th width="180">진단</th><th width="360">임상 양상</th><th>병력/위험 인자</th></tr></thead><tbody><tr><td><strong>Meralgia paresthetica</strong></td><td>(외측대퇴피신경 압박에 의한) 대퇴 전외측 감각 저하·저림·화끈거림; 순수 감각신경 병변으로 근력·심부건반사는 보존. 위약·반사 변화가 있으면 요추 신경근병증 등 다른 원인을 평가</td><td>복부 비만, 임신, 조이는 내의</td></tr><tr><td><strong>운동선수의 서혜부 통증</strong><br>(과거 athletic pubalgia / sports hernia로 통칭)</td><td>내전근 관련: 국소 압통 및 저항성 내전 시 통증; 장요근 관련: 압통, 저항성 굴곡/신전 스트레칭 시 통증; 서혜관 관련: 서혜관 부위 통증·압통, 저항성 복근 수축·기침/Valsalva 시 악화 가능; 치골 관련: 치골결합 부위 압통. 실제 탈장 및 관절 내 원인과 감별</td><td>심한 운동(예: 축구, 럭비, 하키, 역도)</td></tr></tbody></table>
+<table><thead><tr><th width="180">진단</th><th width="360">임상 양상</th><th>병력/위험인자</th></tr></thead><tbody><tr><td><strong>Meralgia paresthetica</strong></td><td>(외측대퇴피신경 압박에 의한) 대퇴 전외측 감각 저하·저림·화끈거림; 순수 감각신경 병변으로 근력·심부건반사는 보존. 위약·반사 변화가 있으면 요추 신경근병증 등 다른 원인을 평가</td><td>복부 비만, 임신, 조이는 내의</td></tr><tr><td><strong>운동선수의 서혜부 통증</strong><br>(과거 athletic pubalgia / sports hernia로 통칭)</td><td>내전근 관련: 국소 압통 및 저항성 내전 시 통증; 장요근 관련: 압통, 저항성 굴곡/신전 스트레칭 시 통증; 서혜관 관련: 서혜관 부위 통증·압통, 저항성 복근 수축·기침/Valsalva 시 악화 가능; 치골 관련: 치골결합 부위 압통. 실제 탈장 및 관절 내 원인과 감별</td><td>심한 운동(예: 축구, 럭비, 하키, 역도)</td></tr></tbody></table>
 
 ✽운동선수·신체 활동이 많은 성인의 서혜부 통증은 여러 병태가 겹칠 수 있음. Doha 분류 및 2026 ESSKA–EHPA–ESMA 합의문에 따라 내전근·장요근·서혜관·치골·고관절 관련 통증을 구분하고, 관절 내 원인에서는 FAI 증후군뿐 아니라 비구이형성증/불안정성도 고려함. 통증 부위가 겹칠 수 있으므로 단일 유발검사나 영상 이상만으로 원인을 확정하지 않음. 합의문의 권고는 모두 Grade C로, 높은 수준의 확진 근거로 해석하지 않음 <mark style="color:$info;">\[Br J Sports Med 2015; ESSKA–EHPA–ESMA 2026]</mark>
 
 #### <mark style="color:$primary;">Anterolateral hip and groin pain</mark>
 
-<table><thead><tr><th width="180">진단</th><th width="360">임상 양상</th><th>병력/위험 인자</th></tr></thead><tbody><tr><td><strong>Osteoarthritis</strong></td><td>점차 악화, 깊은 쑤시는 일관된 통증(특히 체중 부하 시), 강직, 활동으로 악화/휴식으로 완화; ROM 감소</td><td>고령, 비만, 이전 관절 손상; 45세 이상에서 전형적 임상 양상도 고려</td></tr><tr><td><strong>Osteonecrosis</strong>¹⁾</td><td>deep groin, 체중 부하/움직임 시 통증, 휴식 시 통증, thigh/buttock 연관통; 잠행성 시작; 외상으로 급성 악화; log roll test(+), 점진적 ROM 제한</td><td>고용량/장기간 glucocorticoid 사용, 과도한 음주, 외상성 femoral neck fracture/dislocation(우선 고려); SLE, sickle cell disease, HIV 감염, 흡연</td></tr><tr><td><strong>Femoroacetabular impingement syndrome (FAI 증후군)</strong></td><td>deep groin, 장시간 앉은 후 일어설 때 통증, Lat hip/Ant thigh 방사통; FADIR/FABER tests(+)</td><td>cam/pincer 형태 등 구조적 요인; 깊은 굴곡·회전 및 장시간 앉기는 증상 유발 동작. 장거리 운전 자체를 원인으로 단정하지 않음</td></tr><tr><td><strong>Hip labral tear</strong></td><td>dull or sharp groin pain, lat hip/ant thigh/buttock 방사통, 체중 부하 시 통증; Trendelenburg or antalgic gait²⁾, mechanical Sx³⁾, 내회전 장애, FADIR/FABER tests(+)</td><td>FAI 형태, 고관절 이형성증, 반복 부하·외상 또는 퇴행성 변화; 탈구 병력이 없어도 발생</td></tr><tr><td><strong>Femoral neck fracture</strong>⁴⁾</td><td>deep, 연관통, 체중 부하 시 통증, GT 압통; painful ROM</td><td>여성, 운동선수(피로 골절), 스테로이드, 흡연, 골다공증(고령, 저에너지 낙상)</td></tr><tr><td><strong>Iliopsoas tendinopathy/bursitis, internal snapping hip</strong></td><td>장요근 병변: 전방/서혜부 통증, 저항성 고관절 굴곡 또는 장요근 신장 시 통증. Internal snapping hip은 장요근힘줄의 이동으로 인한 전방 snapping으로, 점액낭염과 동의어가 아니며 무통성으로도 발생</td><td>발레, 달리기</td></tr><tr><td><strong>Loose body / Chondral lesion</strong></td><td>deep, 연관통; mechanical Sx; ROM 제한, catching/grinding, FADIR/FABER test(+)</td><td>고관절 탈구/외상, Legg-Calvé-Perthes disease</td></tr><tr><td><strong>Septic arthritis</strong></td><td>체중 부하 시 통증, 수동 움직임/휴식 중에도 통증; 발열이 없어도 배제하지 않음</td><td>고령, 당뇨병, RA, 최근 관절 수술, 인공 관절; (소아) ☞ Red Flags</td></tr></tbody></table>
+<table><thead><tr><th width="180">진단</th><th width="360">임상 양상</th><th>병력/위험인자</th></tr></thead><tbody><tr><td><strong>Osteoarthritis</strong></td><td>점차 악화, 깊은 쑤시는 일관된 통증(특히 체중 부하 시), 강직, 활동으로 악화/휴식으로 완화; ROM 감소</td><td>고령, 비만, 이전 관절 손상; 45세 이상에서 전형적 임상 양상도 고려</td></tr><tr><td><strong>Osteonecrosis</strong>¹⁾</td><td>deep groin, 체중 부하/움직임 시 통증, 휴식 시 통증, thigh/buttock 연관통; 잠행성 시작; 외상으로 급성 악화; log roll test(+), 점진적 ROM 제한</td><td>고용량/장기간 glucocorticoid 사용, 과도한 음주, 외상성 femoral neck fracture/dislocation(우선 고려); SLE, sickle cell disease, HIV 감염, 흡연</td></tr><tr><td><strong>Femoroacetabular impingement syndrome (FAI 증후군)</strong></td><td>deep groin, 장시간 앉은 후 일어설 때 통증, Lat hip/Ant thigh 방사통; FADIR/FABER tests(+)</td><td>cam/pincer 형태 등 구조적 요인; 깊은 굴곡·회전 및 장시간 앉기는 증상 유발 동작. 장거리 운전 자체를 원인으로 단정하지 않음</td></tr><tr><td><strong>Hip labral tear</strong></td><td>dull or sharp groin pain, lat hip/ant thigh/buttock 방사통, 체중 부하 시 통증; Trendelenburg or antalgic gait²⁾, mechanical Sx³⁾, 내회전 장애, FADIR/FABER tests(+)</td><td>FAI 형태, 고관절 이형성증, 반복 부하·외상 또는 퇴행성 변화; 탈구 병력이 없어도 발생</td></tr><tr><td><strong>Femoral neck fracture</strong>⁴⁾</td><td>deep, 연관통, 체중 부하 시 통증, GT 압통; painful ROM</td><td>여성, 운동선수(피로 골절), 스테로이드, 흡연, 골다공증(고령, 저에너지 낙상)</td></tr><tr><td><strong>Iliopsoas tendinopathy/bursitis, internal snapping hip</strong></td><td>장요근 병변: 전방/서혜부 통증, 저항성 고관절 굴곡 또는 장요근 신장 시 통증. Internal snapping hip은 장요근힘줄의 이동으로 인한 전방 snapping으로, 점액낭염과 동의어가 아니며 무통성으로도 발생</td><td>발레, 달리기</td></tr><tr><td><strong>Loose body / Chondral lesion</strong></td><td>deep, 연관통; mechanical Sx; ROM 제한, catching/grinding, FADIR/FABER test(+)</td><td>고관절 탈구/외상, Legg-Calvé-Perthes disease</td></tr><tr><td><strong>Septic arthritis</strong></td><td>체중 부하 시 통증, 수동 움직임/휴식 중에도 통증; 발열이 없어도 배제하지 않음</td><td>고령, 당뇨병, RA, 최근 관절 수술, 인공 관절; (소아) ☞ Red Flags</td></tr></tbody></table>
 
 _¹⁾ osteonecrosis는 aseptic necrosis, avascular necrosis, ischemic necrosis라고도 불림_\
 _&#xB2;⁾ antalgic gait : 통증을 줄이기 위하여 환측 보행 시간(체중이 실리는 시간)을 보다 짧게 걸음_\
@@ -203,17 +203,17 @@ _⁴⁾ 고관절 골절은 관절낭 기준 intracapsular(femoral neck 34%, fem
 
 #### <mark style="color:$primary;">Posterolateral pain</mark>
 
-<table><thead><tr><th width="220">진단</th><th width="320">임상 양상</th><th>병력/위험 인자</th></tr></thead><tbody><tr><td><strong>Gluteus medius/minimus tendon tear or avulsion</strong>*</td><td>압통, lat thigh/buttock 방사통, 저항성 외전/외회전 시 통증; 외전 약화, Trendelenburg gait</td><td>중년 여성</td></tr><tr><td><strong>Iliac crest apophysis avulsion</strong></td><td>iliac crest 압통 및/또는 ecchymosis</td><td>주로 골격 미성숙 청소년, 달리기·발차기 등 갑작스러운 근수축</td></tr></tbody></table>
+<table><thead><tr><th width="220">진단</th><th width="320">임상 양상</th><th>병력/위험인자</th></tr></thead><tbody><tr><td><strong>Gluteus medius/minimus tendon tear or avulsion</strong>*</td><td>압통, lat thigh/buttock 방사통, 저항성 외전/외회전 시 통증; 외전 약화, Trendelenburg gait</td><td>중년 여성</td></tr><tr><td><strong>Iliac crest apophysis avulsion</strong></td><td>iliac crest 압통 및/또는 ecchymosis</td><td>주로 골격 미성숙 청소년, 달리기·발차기 등 갑작스러운 근수축</td></tr></tbody></table>
 
 _\*Conditions associated with Greater trochanter pain syndrome_
 
 #### <mark style="color:$primary;">Posterior pain</mark>
 
-<table><thead><tr><th width="220">진단</th><th width="320">임상 양상</th><th>병력/위험 인자</th></tr></thead><tbody><tr><td><strong>Hamstring muscle strain or avulsion</strong></td><td>엉덩이 통증, 압통, ischial tuberosity 압통; ecchymosis, 하지 굴곡 약화, palpable gap</td><td>고관절 굴곡 &#x26; 하지 신전 시 eccentric muscle contraction</td></tr><tr><td><strong>Ischial apophysis avulsion</strong></td><td>엉덩이 통증, 압통, ecchymosis</td><td>골격 미성숙, eccentric muscle contraction</td></tr><tr><td><strong>Ischiofemoral impingement</strong></td><td>buttock/back pain, post thigh 방사통; sciatica 증상</td><td>-</td></tr><tr><td><strong>Piriformis syndrome</strong></td><td>buttock pain, 앉거나 걸을 때 악화, post thigh 방사통, sciatic notch 위 압통; sciatica 유사 증상; 다른 요추·고관절 원인 배제 필요</td><td>buttock 외상</td></tr><tr><td><strong>SIJ dysfunction</strong></td><td>허리/엉덩이/서혜부 방사통, FABER test 시 국소 SIJ 통증, SIJ line 압통</td><td>여성(특히 임신), 경증 외상</td></tr></tbody></table>
+<table><thead><tr><th width="220">진단</th><th width="320">임상 양상</th><th>병력/위험인자</th></tr></thead><tbody><tr><td><strong>Hamstring muscle strain or avulsion</strong></td><td>엉덩이 통증, 압통, ischial tuberosity 압통; ecchymosis, 하지 굴곡 약화, palpable gap</td><td>고관절 굴곡 &#x26; 하지 신전 시 eccentric muscle contraction</td></tr><tr><td><strong>Ischial apophysis avulsion</strong></td><td>엉덩이 통증, 압통, ecchymosis</td><td>골격 미성숙, eccentric muscle contraction</td></tr><tr><td><strong>Ischiofemoral impingement</strong></td><td>buttock/back pain, post thigh 방사통; sciatica 증상</td><td>-</td></tr><tr><td><strong>Piriformis syndrome</strong></td><td>buttock pain, 앉거나 걸을 때 악화, post thigh 방사통, sciatic notch 위 압통; sciatica 유사 증상; 다른 요추·고관절 원인 배제 필요</td><td>buttock 외상</td></tr><tr><td><strong>SIJ dysfunction</strong></td><td>허리/엉덩이/서혜부 방사통, FABER test 시 국소 SIJ 통증, SIJ line 압통</td><td>여성(특히 임신), 경증 외상</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">Lateral pain</mark>
 
-<table><thead><tr><th width="220">진단</th><th width="320">임상 양상</th><th>병력/위험 인자</th></tr></thead><tbody><tr><td><strong>Greater trochanteric bursitis</strong>*</td><td>대전자 주변 국소 압통, lat thigh 방사통; ROM 정상</td><td>달리기, 중년 여성; 보행 장애(무릎/발목 질환, 다리 길이 차이)</td></tr><tr><td><strong>Greater trochanteric pain syndrome</strong></td><td>압통, lat thigh 방사통, 근위 iliotibial band 압통; 경증 아침 강직, 이환 부위로 누워 자기 어려움; Trendelenburg gait</td><td>knee OA, 비만, 요통, 여성; 반복 작업</td></tr><tr><td><strong>External snapping hip</strong></td><td>압통, lat thigh 방사통; 보행 시 snapping or popping; 고관절 굴곡·신전 시 GT 위에서 snapping 재현; 동적 초음파로 확인 가능</td><td>-</td></tr></tbody></table>
+<table><thead><tr><th width="220">진단</th><th width="320">임상 양상</th><th>병력/위험인자</th></tr></thead><tbody><tr><td><strong>Greater trochanteric bursitis</strong>*</td><td>대전자 주변 국소 압통, lat thigh 방사통; ROM 정상</td><td>달리기, 중년 여성; 보행 장애(무릎/발목 질환, 다리 길이 차이)</td></tr><tr><td><strong>Greater trochanteric pain syndrome</strong></td><td>압통, lat thigh 방사통, 근위 iliotibial band 압통; 경증 아침 강직, 이환 부위로 누워 자기 어려움; Trendelenburg gait</td><td>knee OA, 비만, 요통, 여성; 반복 작업</td></tr><tr><td><strong>External snapping hip</strong></td><td>압통, lat thigh 방사통; 보행 시 snapping or popping; 고관절 굴곡·신전 시 GT 위에서 snapping 재현; 동적 초음파로 확인 가능</td><td>-</td></tr></tbody></table>
 
 _\*Conditions associated with Greater trochanter pain syndrome_
 
@@ -420,38 +420,19 @@ Red Flags 배제 후, 통증 부위(anterior/lateral/posterior)와 유발 기전
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-> **NSAID 복용 시 주의사항**
->
-> * 공복 복용 시 위장 자극이 있을 수 있어 식후 복용 권장; 식후 복용만으로 궤양·출혈 위험이 예방되지는 않음
-> * 다른 소염진통제와 중복 복용하지 않음; 골관절염의 경구 NSAID 처방에서는 PPI 등 위장관 보호도 함께 검토
-> * 항응고제·저용량 aspirin 병용 시 출혈 위험 증가 - 병용 여부 확인 필요
-> * 고령자, 신기능 저하 환자에서는 신독성·체액 저류 위험으로 최소 용량·최단 기간 사용
-
-> **Acetaminophen 복용 시 주의사항**
->
-> * 일반정·서방정의 용량과 복용 간격을 구분; 감기약·복합진통제를 포함한 총량을 확인
-> * 일반정은 이 챕터 기준 총 3,000 ㎎/일 이내; 간질환·음주·저체중·영양불량이 있으면 감량/회피를 개별 판단
-> * warfarin 복용 중 반복 투여하면 INR 상승에 유의
-
-> **국소 스테로이드 주사 관련 안내**
->
-> * 반복 주사는 이전 효과와 주사 횟수·간격, 감염·조직 손상 위험을 평가해 개별 결정; 힘줄 안에 직접 주사하지 않음
-> * 관절강내 주사는 rapidly progressive osteoarthritis(RPOA) 등 관절 손상 가능성이 있어 반복 주사 시 증상·영상 변화를 관찰하며 신중히 결정
-> * 주사 후 1\~2일간 국소 통증이 일시적으로 악화될 수 있음을 안내; 심한 통증이 지속/악화하거나 열감·홍반·발열이 생기면 감염 평가
-> * 당뇨병 환자에서는 일시적 고혈당 가능성을 안내하고 주사 후 최소 48시간 동안 혈당을 자주 확인하며 정상화될 때까지 추적(일부는 7일까지); 개인별 조절 계획을 안내
-
-> **활동 조절**
->
-> * 통증을 유발하는 반복 동작(계단, 쪼그려 앉기, 장시간 서기)을 줄이도록 안내
-> * 골절·감염 등 긴급 원인이 배제되었다면 완전한 안정보다는 통증 범위 내에서의 활동 유지가 회복에 도움이 됨을 강조
-
-> **언제 다시 병원을 방문해야 하나요?**
->
-> * 성인은 초기 치료 후 2\~4주 내 재평가; 악화하거나 새로운 위험 신호가 생기면 즉시 재평가
-> * 소아의 절뚝거림은 지속 시 발생 7일 이내 재평가; 보행 불가·발열·악화 시 즉시 내원
-> * 발열 유무와 관계없이 고관절을 움직이기 몹시 아프거나, 국소 열감·홍반이 동반되는 경우 - 즉시 내원
-> * 갑자기 체중 부하가 불가능해지거나 변형이 발생하는 경우 - 즉시 내원
-> * 하지 위약, 감각 저하, 대소변 조절 이상이 동반되는 경우 - 즉시 내원
+* **NSAID** - 식후 복용 권장(궤양·출혈 위험이 예방되지는 않음), 다른 소염진통제와 중복 금지; 골관절염의 경구 NSAID 처방에서는 PPI 등 위장관 보호도 검토
+  * 항응고제·저용량 aspirin 병용 시 출혈 위험 증가; 고령자·신기능 저하 환자는 신독성·체액 저류 위험으로 최소 용량·최단 기간 사용
+* **acetaminophen** - 일반정·서방정의 용량과 간격 구분, 감기약·복합진통제를 포함한 총량 확인; 일반정은 총 3,000 ㎎/일 이내, 간질환·음주·저체중·영양불량은 감량/회피 개별 판단
+  * warfarin 복용 중 반복 투여하면 INR 상승 주의
+* **국소 스테로이드 주사** - 반복 여부는 이전 효과, 횟수·간격, 감염·조직 손상 위험을 평가하여 개별 결정; 힘줄 안에 직접 주사하지 않음
+  * 관절강내 주사는 rapidly progressive osteoarthritis(RPOA) 등 관절 손상 가능성이 있어 반복 시 증상·영상 변화 관찰
+  * 1\~2일간 일시적 통증 악화 가능; 심한 통증이 지속/악화하거나 열감·홍반·발열이 생기면 감염 평가
+  * 당뇨병 환자는 최소 48시간 동안, 이후 정상화될 때까지(일부는 7일까지) 혈당을 자주 확인하고 조절 계획 안내
+* **활동 조절** - 계단, 쪼그려 앉기, 장시간 서기 등 통증을 유발하는 반복 동작을 줄임; 골절·감염 등 긴급 원인이 배제되면 완전한 안정보다 통증 범위 내 활동 유지
+* **재진 기준**
+  * 발열과 관계없이 움직이기 몹시 아프거나 열감·홍반 동반, 갑작스러운 체중 부하 불가·변형, 하지 위약·감각 저하·대소변 조절 이상은 즉시 내원
+  * 소아의 절뚝거림은 지속 시 발생 7일 이내 재평가; 보행 불가·발열·악화는 즉시 내원
+  * 성인은 초기 치료 후 2\~4주 내 재평가; 악화하거나 새 위험 신호가 생기면 즉시 재평가
 
 ***
 
@@ -511,9 +492,10 @@ Red Flags 배제 후, 통증 부위(anterior/lateral/posterior)와 유발 기전
 
 #### <mark style="color:$primary;">약은 어떻게 써야 하나요?</mark>
 
-* 소염진통제는 식후에 복용하고, 정해진 기간만 사용하십시오. 다른 소염진통제를 함께 복용하지 마십시오.
-* 아세트아미노펜(타이레놀 등)은 감기약·복합진통제에도 들어 있을 수 있습니다. 모든 약에 들어 있는 총량을 확인하고, 일반정과 서방정의 복용법을 구분하십시오.
+* 소염진통제는 식후에 복용하고, 정해진 기간만 사용하십시오. 다른 소염진통제를 함께 복용하지 마십시오. 항응고제나 아스피린을 복용 중이거나 신장이 좋지 않으면 미리 알리십시오.
+* 아세트아미노펜(타이레놀 등)은 감기약·복합진통제에도 들어 있을 수 있습니다. 모든 약에 들어 있는 총량을 확인하고, 일반정과 서방정의 복용법을 구분하십시오. 일반정은 하루 3,000 ㎎(500 ㎎ 6정)을 넘기지 말고, 간 질환이 있거나 술을 자주 마시거나 와파린을 복용 중이면 미리 알리십시오.
 * 지속되는 속쓰림 등 이상 증상이 있으면 복용을 중단하고 병원에 문의하십시오. 검은 변·피를 토함·실신/심한 어지러움이 나타나면 즉시 진료를 받으십시오.
+* 스테로이드 주사 후 1\~2일은 통증이 잠시 심해질 수 있습니다. 심한 통증이 계속되거나 붉고 뜨거워지거나 열이 나면 진료를 받으십시오. 당뇨병이 있으면 최소 48시간 동안, 그 뒤에도 정상으로 돌아올 때까지 혈당을 자주 확인하십시오
 
 #### <mark style="color:$primary;">이럴 때는 즉시 병원을 방문하세요</mark>
 

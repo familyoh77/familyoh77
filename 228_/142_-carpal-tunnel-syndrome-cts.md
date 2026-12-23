@@ -10,20 +10,20 @@
 ## <mark style="color:green;">원인</mark>
 
 * 대부분 특정 단일 원인을 확인하기 어려운 특발성(idiopathic) CTS
-* 아래 위험 인자는 발생과의 연관성을 뜻하며 개인별 원인이나 인과관계를 확정하는 기준은 아님; AAOS 2016의 근거 등급을 최신 2024·2026 지침의 등급으로 해석하지 않음
+* 아래 위험인자는 발생과의 연관성을 뜻하며 개인별 원인이나 인과관계를 확정하는 기준은 아님; AAOS 2016의 근거 등급을 최신 2024·2026 지침의 등급으로 해석하지 않음
 
-### <mark style="color:orange;">위험 인자</mark>
+### <mark style="color:orange;">위험인자</mark>
 
 * 연령 : 중년에서 흔함; 연령과 위험의 관계가 일률적으로 증가하는 것은 아님 <mark style="color:$info;">[APTA/JOSPT 2026]</mark>
 * 성별 : 여성(남성의 2\~5배)
 * 비만/높은 BMI, 높은 손·손목 반복 동작 노출 <mark style="color:$info;">[AAOS 2016 Strong evidence]</mark>
 * 폐경 주변기, wrist ratio/index 증가, 류마티스 관절염, 정신사회적 요인, 원예, 원위부 상지 건병증, 조립라인 작업, 일부 컴퓨터 관련 작업, 진동 노출, 건염, 작업장에서의 강한 악력/힘 사용 <mark style="color:$info;">[AAOS 2016 Moderate evidence]</mark>
-  * ✽ 위 위험 인자의 근거 수준은 AAOS **2016** 지침의 분류임. AAOS 2024 지침은 단순한 키보드 사용량(high keyboard use) 자체와 CTS 발생 간 연관성을 뒷받침할 신뢰할 만한 근거가 없다는 실무진 합의 의견(committee opinion)을 제시함; 직업적 요인 중 반복·힘 사용·진동과 단순 키보드 사용은 구분하여 평가
+  * ✽ 위 위험인자의 근거 수준은 AAOS **2016** 지침의 분류임. AAOS 2024 지침은 단순한 키보드 사용량(high keyboard use) 자체와 CTS 발생 간 연관성을 뒷받침할 신뢰할 만한 근거가 없다는 실무진 합의 의견(committee opinion)을 제시함; 직업적 요인 중 반복·힘 사용·진동과 단순 키보드 사용은 구분하여 평가
 * 투석, 섬유근통, 정맥류, 원위 요골 골절 <mark style="color:$info;">[AAOS 2016 Limited evidence]</mark>
 * 신체 활동/운동과 발생 위험 감소의 연관성이 보고됨 <mark style="color:$info;">[AAOS 2016 Moderate evidence]</mark>; 후속 근거 평가에서는 보호 효과의 근거가 제한적이므로 개인의 운동이 CTS를 예방한다고 단정하지 않음
 * 경구 피임약, 호르몬 대체요법 : AAOS 2016은 발생 위험 증가·감소와 연관성이 없다고 평가했으나(Moderate evidence), 후속 근거는 상충함 <mark style="color:$info;">[APTA/JOSPT 2026]</mark>; 위험 여부를 확정적으로 단정하지 않음
 * 전신 연관 질환 : 당뇨병, RA, 갑상선저하증, 신부전
-  * 고령자의 양측 CTS에 원인 불명 심부전/심실벽 비후, 요추관협착증 등 다른 단서가 동반되면 ATTR 아밀로이드증 감별을 고려; 양측 CTS만으로 일률적 선별 검사를 시행하지는 않음. 수술 환자에서 아밀로이드증 위험 인자가 여러 개인 경우 건활막 병리검사는 개별적으로 고려 가능 <mark style="color:$info;">[AAOS 2024 Consensus]</mark>
+  * 고령자의 양측 CTS에 원인 불명 심부전/심실벽 비후, 요추관협착증 등 다른 단서가 동반되면 ATTR 아밀로이드증 감별을 고려; 양측 CTS만으로 일률적 선별 검사를 시행하지는 않음. 수술 환자에서 아밀로이드증 위험인자가 여러 개인 경우 건활막 병리검사는 개별적으로 고려 가능 <mark style="color:$info;">[AAOS 2024 Consensus]</mark>
 * 체액/호르몬 변화 : 임신, 비만, CHF
   * 임신 관련 CTS는 출산 후 호전되는 경우가 많으나 수주\~수개월 이상 지속될 수 있음; 지속적 감각저하·근력저하가 있으면 재평가
 
@@ -303,28 +303,15 @@ flowchart TD
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-> **스플린트 사용법**
->
-> * 야간(수면 중) 착용을 기본으로 하며, 손목을 중립위에 가깝게(neutral, 대략 0도) 유지하도록 지도; 너무 조이지 않게 착용하고 피부 눌림·부종·저림 증가가 있으면 맞춤 상태를 확인
-> * 4\~8주 꾸준히 착용한 후에도 증상이 지속되면 재평가
-
-> **국소 스테로이드 주사**
->
-> * 단기 증상 완화 목적이며, 장기적 효과는 제한적임을 설명
-> * 감염 소견이 있으면 주사하지 않으며, 종괴가 의심되면 원인을 먼저 평가. 항응고제·항혈소판제 복용 등 출혈 위험은 개별 평가
-> * 주사 부위 발적·열감·통증이 계속 심해지거나 새로운 감각소실·근력저하가 생기면 즉시 재평가; 당뇨병 환자는 수일간 혈당 확인
-> * 반복 주사보다는 반응이 없으면 수술적 치료를 미루지 않도록 안내
-
-> **경구 스테로이드/NSAID**
->
-> * NSAID는 CTS 자체에 대한 치료 효과가 입증되지 않았으므로 routine 사용은 권장하지 않으며, 동반된 비특이적 손목·근골격계 통증에 대해서만 단기간 제한적으로 사용; CTS의 장기 경과를 개선하는 치료는 아님
-> * 경구 steroid는 진행성 신경손상 소견이 없는 환자에서 제한적으로 단기간 고려; thenar weakness/atrophy 또는 지속 감각저하가 있으면 약물 치료로 수부외과 의뢰를 지연하지 않음
-
-> **언제 다시 병원을 방문해야 하나요?**
->
-> * 4\~8주 보존 치료 후에도 호전이 없는 경우
-> * thenar 위축, 객관적인 엄지 벌림/맞섬 근력 저하(thumb abduction/opposition weakness)가 새로 발생한 경우
-> * 외상 후 손저림·부종이 급격히 악화되는 경우 - 즉시 내원
+* **스플린트** - 야간 착용을 기본으로 손목을 중립위(대략 0도)에 가깝게 유지; 너무 조이지 않게 착용하고 피부 눌림·부종·저림 증가 시 맞춤 상태 확인; 4\~8주 꾸준히 착용해도 지속되면 재평가
+* **국소 스테로이드 주사** - 단기 증상 완화 목적으로 장기적 효과는 제한적; 반응이 없으면 반복하기보다 수술적 치료를 미루지 않음
+  * 감염 소견이 있으면 주사하지 않고, 종괴가 의심되면 원인을 먼저 평가; 항응고제·항혈소판제 복용 등 출혈 위험은 개별 평가
+  * 주사 부위 발적·열감·통증이 계속 심해지거나 새 감각소실·근력저하가 생기면 즉시 재평가; 당뇨병 환자는 수일간 혈당 확인
+* **NSAID** - CTS 자체에 대한 치료 효과가 입증되지 않아 동반된 비특이적 통증에만 단기간 제한적으로 사용
+* **경구 steroid** - 진행성 신경손상 소견이 없는 환자에서 제한적으로 단기간 고려; thenar weakness/atrophy나 지속 감각저하가 있으면 약물 치료로 수부외과 의뢰를 지연하지 않음
+* **재진 기준**
+  * 외상 후 손저림·부종이 급격히 악화되면 즉시 내원
+  * thenar 위축, 엄지 벌림/맞섬 근력 저하가 새로 발생하거나 4\~8주 보존 치료 후에도 호전이 없으면 재진
 
 ***
 
@@ -333,7 +320,7 @@ flowchart TD
 ### <mark style="color:orange;">임상 근거</mark>
 
 * [AAOS. Management of Carpal Tunnel Syndrome: Evidence-Based Clinical Practice Guideline (2024)](https://www.aaos.org/globalassets/quality-and-practice-resources/carpal-tunnel/carpal-tunnel-2024/cts-cpg.pdf).
-* [AAOS. Management of Carpal Tunnel Syndrome: Evidence-Based Clinical Practice Guideline (2016)](https://www.aaos.org/globalassets/quality-and-practice-resources/carpal-tunnel/cts_cpg_4-25-19.pdf). 위험 인자의 당시 근거 수준과 개별 진찰 소견을 인용.
+* [AAOS. Management of Carpal Tunnel Syndrome: Evidence-Based Clinical Practice Guideline (2016)](https://www.aaos.org/globalassets/quality-and-practice-resources/carpal-tunnel/cts_cpg_4-25-19.pdf). 위험인자의 당시 근거 수준과 개별 진찰 소견을 인용.
 * Erickson M, et al. Hand Pain and Sensory Deficits: Carpal Tunnel Syndrome: Revision 2026. J Orthop Sports Phys Ther. 2026;56(4):CPG1-CPG79. [doi:10.2519/jospt.2026.0301](https://doi.org/10.2519/jospt.2026.0301)
 * Raatikainen S, et al. Efficacy and Safety of Gabapentinoids in the Treatment of Carpal Tunnel Syndrome: A Systematic Review and Meta-Analysis. J Hand Surg Asian Pac Vol. 2025. [doi:10.1142/S2424835525500328](https://doi.org/10.1142/S2424835525500328).
 * Unda-Solano FH, et al. Pharmacologic and Neurodynamic Interventions for Carpal Tunnel Syndrome: A Randomized Clinical Trial. Arch Phys Med Rehabil. 2026;107(9):2372-2380. [doi:10.1016/j.apmr.2026.04.012](https://doi.org/10.1016/j.apmr.2026.04.012). 단기·대기군 비교시험의 한계를 고려하여 해석.
@@ -369,14 +356,14 @@ flowchart TD
 
 #### <mark style="color:$primary;">일상생활에서 어떻게 관리하나요?</mark>
 
-* **밤에 손목 보조기(스플린트)를 착용하십시오.** 자는 동안 손목이 구부러지지 않게 하여 신경 압박을 줄여줍니다.
+* **밤에 손목 보조기(스플린트)를 착용하십시오.** 자는 동안 손목이 구부러지지 않게 하여 신경 압박을 줄여줍니다. 손목을 곧게 편 상태로 너무 조이지 않게 착용하고, 피부가 눌리거나 붓거나 더 저리면 병원에서 맞춤 상태를 확인받으십시오.
 * **손목을 심하게 구부리거나 반복적으로 사용하는 동작을 줄이십시오.** 운전, 스마트폰 사용, 타이핑 시 자주 쉬어 주세요.
 * **의사나 치료사의 안내에 따라 손목 스트레칭이나 신경 활주 운동을 시행할 수 있습니다.** 일부 환자에서 증상 조절에 도움이 될 수 있으나, 야간 스플린트를 대체하는 핵심 치료는 아닙니다. (아래 운동법 참고)
 
 #### <mark style="color:$primary;">약은 어떻게 써야 하나요?</mark>
 
 * 소염진통제는 동반된 통증을 줄이는 데 도움이 될 수 있으나, 수근관증후군 자체의 경과를 바꾸지는 않습니다.
-* 국소 주사는 일시적으로 증상을 크게 줄여줄 수 있지만 효과가 오래가지 않을 수 있습니다. 당뇨병이 있으면 주사 후 며칠간 혈당을 자주 확인하십시오.
+* 국소 주사는 일시적으로 증상을 크게 줄여줄 수 있지만 효과가 오래가지 않을 수 있습니다. 당뇨병이 있으면 주사 후 며칠간 혈당을 자주 확인하십시오. 주사 맞은 자리가 점점 더 붉고 뜨겁고 아프거나, 감각이 없어지고 힘이 빠지면 즉시 진료받으십시오.
 * 임신 중 손저림은 보조기 착용을 우선합니다. 진통제가 필요하면 임의로 소염진통제를 복용하지 말고 의료진과 상의하십시오.
 
 #### <mark style="color:$primary;">언제 진료를 받아야 하나요?</mark>
