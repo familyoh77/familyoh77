@@ -29,7 +29,7 @@ _✽Improvement, remission, recovery는 HFimpEF뿐 아니라 모든 HF 표현형
 
 <table><thead><tr><th width="80">Class</th><th width="393">증상 유발 활동 강도</th><th>신체 활동 제한</th></tr></thead><tbody><tr><td><strong>I</strong></td><td>일상적인 활동으로는 심부전 증상*이 발생하지 않음</td><td>제한 없음</td></tr><tr><td><strong>II</strong></td><td>휴식 시 편안하지만 일상적인 활동으로 심부전 증상이 유발됨</td><td>약간 제한</td></tr><tr><td><strong>III</strong></td><td>휴식 시 편안하지만 일상적인 것보다 작은 활동으로도 증상 유발</td><td>상당한 제한</td></tr><tr><td><strong>IV</strong></td><td>휴식 시에도 증상 발생. 어떤 신체 활동도 불편함 증가</td><td>모든 활동 제한</td></tr></tbody></table>
 
-_✽심부전 증상 : 호흡 곤란(dyspnea), 피로(fatigue), 운동 내성 저하(reduced exercise tolerance)_
+_✽심부전 증상 : 호흡곤란(dyspnea), 피로(fatigue), 운동 내성 저하(reduced exercise tolerance)_
 
 ## <mark style="color:green;">원인</mark>
 
@@ -40,14 +40,14 @@ _✽심부전 증상 : 호흡 곤란(dyspnea), 피로(fatigue), 운동 내성 �
 * 심부전의 원인과 유병 양상은 지역·이주·의료 접근성·사회경제적 환경에 따라 달라질 수 있으므로 환자의 출신 지역과 노출력도 함께 고려함
 * 심장 아밀로이드증 의심 단서(놓치기 쉬우나 치료 가능) : 고령 + 좌심실비대(LVH) 소견인데 심전도 전압은 낮거나 정상인 경우(전압-질량 불일치), 양측 수근관증후군 병력, NP가 임상 중증도에 비해 불균형하게 높은 경우 → 순환기내과에서 혈청·소변 면역고정검사와 혈청 유리경쇄 검사로 AL형을 먼저 또는 뼈스캔과 병행하여 평가하고, PYP/DPD/HMDP 뼈스캔·심장 MRI 등을 시행함. 단클론성 단백질이 있으면 뼈스캔 양성만으로 ATTR형을 확진하지 않으며 조직검사 등을 검토함. ATTR 확진 후에는 TTR 유전자 검사로 유전형·야생형을 구분함
 
-### <mark style="color:orange;">위험 인자</mark>
+### <mark style="color:orange;">위험인자</mark>
 
 * 고혈압, 관상동맥질환/ASCVD, 당뇨병, 비만, CKD, AF, 판막질환, 선천성 심질환, cardiotoxin 노출, 심근병증 가족력·유전적 위험
 
 ## <mark style="color:green;">임상 양상</mark>
 
-* 활동 시 호흡 곤란, 운동 능력 저하(피로·전신 약화), 말초 부종(양측 발목 부종)
-* 야간 기침(nonproductive 또는 거품/분홍색 가래), orthopnea, 발작성 야간 호흡 곤란(PND)
+* 활동 시 호흡곤란, 운동 능력 저하(피로·전신 약화), 말초 부종(양측 발목 부종)
+* 야간 기침(nonproductive 또는 거품/분홍색 가래), orthopnea, 발작성 야간 호흡곤란(PND)
 * Wheezing(특히 야간; cardiac asthma), Cheyne-Stokes respiration, rale, heart murmur, 경정맥 확장
 * Advanced HF : 식욕 부진, 우상복부 팽만(hepatic congestion), 복수, 구역, 저혈압, pulsus alternans, 빈맥, narrow pulse pressure, 사지 냉증, 청색증
 
@@ -99,7 +99,7 @@ _✽만성 의심 시 통상적 배제 기준은 BNP ＜35 또는 NT-proBNP ＜1
 
 * 심부전 진단은 임상적 판단이 우선이며, Framingham 기준은 보조적 도구로 활용; 증상·징후·검사 소견을 종합하여 판단하고, 단일 기준에 의존하지 않음
 
-<table data-search="false"><thead><tr><th width="319">Major criteria</th><th>Minor criteria</th></tr></thead><tbody><tr><td>발작성 야간 호흡 곤란</td><td>양측 발목 부종</td></tr><tr><td>경정맥 팽창</td><td>야간 기침</td></tr><tr><td>폐수포음</td><td>보통의 활동 중 호흡 곤란</td></tr><tr><td>심 비대 (흉부 X선상)</td><td>흉막 삼출</td></tr><tr><td>급성 폐부종</td><td>간 비대</td></tr><tr><td>S3 gallop</td><td>빈맥 (HR ＞120회/분)</td></tr><tr><td>Hepatojugular reflux, 중심정맥압 ＞16 cmH₂O</td><td>-</td></tr><tr><td>치료 반응으로 5일간 ＞4.5 ㎏ 체중 감소</td><td>-</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="319">Major criteria</th><th>Minor criteria</th></tr></thead><tbody><tr><td>발작성 야간 호흡곤란</td><td>양측 발목 부종</td></tr><tr><td>경정맥 팽창</td><td>야간 기침</td></tr><tr><td>폐수포음</td><td>보통의 활동 중 호흡곤란</td></tr><tr><td>심 비대 (흉부 X선상)</td><td>흉막 삼출</td></tr><tr><td>급성 폐부종</td><td>간 비대</td></tr><tr><td>S3 gallop</td><td>빈맥 (HR ＞120회/분)</td></tr><tr><td>Hepatojugular reflux, 중심정맥압 ＞16 cmH₂O</td><td>-</td></tr><tr><td>치료 반응으로 5일간 ＞4.5 ㎏ 체중 감소</td><td>-</td></tr></tbody></table>
 
 * 판정 : '2 Major' 또는 '1 Major + 2 Minor'. Minor 항목은 다른 질환으로 설명되지 않을 때만 인정함. 현재는 NP·심초음파 등 객관적 평가가 우선이며 Framingham 기준은 보조적·역사적 기준으로 활용
 
@@ -157,7 +157,7 @@ flowchart TD
 
 ### <mark style="color:orange;">감별 진단</mark>
 
-<table><thead><tr><th width="125">질환</th><th width="250">HF와의 차이점</th><th>핵심 감별 포인트</th></tr></thead><tbody><tr><td>COPD·천식</td><td>호흡곤란·야간 wheezing으로 HF와 혼동(cardiac asthma)</td><td>폐기능 검사, NP가 진단에 도움이 되나 정상치만으로 HF 배제 불가, 흉부 X선상 심비대·폐부종 소견 없음</td></tr><tr><td>폐색전증</td><td>급성 호흡곤란·저산소증 공존 가능</td><td>D-dimer, CT-PA; 급성 발생·흉통·위험 인자(부동·수술 등) 확인</td></tr><tr><td>만성 신질환 (체액 과부하)</td><td>부종·호흡곤란 유사</td><td>BUN/Cr·단백뇨, 심초음파상 EF·충만압 정상 여부</td></tr><tr><td>간경변·저알부민혈증</td><td>하지 부종·복수 유사</td><td>LFT·알부민, 경정맥 확장 없음, NP 및 임상 소견을 종합</td></tr><tr><td>정맥부전·림프부종</td><td>양측 또는 편측 하지 부종</td><td>호흡곤란·기좌호흡 없음, NP 및 임상 소견을 종합, 필요 시 하지 정맥 초음파</td></tr><tr><td>비만·탈조건화</td><td>운동 시 호흡곤란·피로</td><td>NP 및 심초음파 소견을 종합, 운동부하 검사로 감별</td></tr></tbody></table>
+<table><thead><tr><th width="125">질환</th><th width="250">HF와의 차이점</th><th>핵심 감별 포인트</th></tr></thead><tbody><tr><td>COPD·천식</td><td>호흡곤란·야간 wheezing으로 HF와 혼동(cardiac asthma)</td><td>폐기능 검사, NP가 진단에 도움이 되나 정상치만으로 HF 배제 불가, 흉부 X선상 심비대·폐부종 소견 없음</td></tr><tr><td>폐색전증</td><td>급성 호흡곤란·저산소증 공존 가능</td><td>D-dimer, CT-PA; 급성 발생·흉통·위험인자(부동·수술 등) 확인</td></tr><tr><td>만성 신질환 (체액 과부하)</td><td>부종·호흡곤란 유사</td><td>BUN/Cr·단백뇨, 심초음파상 EF·충만압 정상 여부</td></tr><tr><td>간경변·저알부민혈증</td><td>하지 부종·복수 유사</td><td>LFT·알부민, 경정맥 확장 없음, NP 및 임상 소견을 종합</td></tr><tr><td>정맥부전·림프부종</td><td>양측 또는 편측 하지 부종</td><td>호흡곤란·기좌호흡 없음, NP 및 임상 소견을 종합, 필요 시 하지 정맥 초음파</td></tr><tr><td>비만·탈조건화</td><td>운동 시 호흡곤란·피로</td><td>NP 및 심초음파 소견을 종합, 운동부하 검사로 감별</td></tr></tbody></table>
 
 ***
 
@@ -231,8 +231,8 @@ flowchart TD
 
 #### <mark style="color:$primary;">Stage A : HF 위험군</mark>
 
-* 현재 또는 과거의 HF 증상·징후와 구조적 심장 변화, 심장질환을 시사하는 바이오마커 상승이 없는 상태에서 HF 위험 인자가 존재하는 단계
-* 주요 위험 인자 : 고혈압, ASCVD, 선천성 심질환, T2DM, 비만, CKD, AF, cardiotoxin 노출, 심근병증 가족력 또는 유전적 위험
+* 현재 또는 과거의 HF 증상·징후와 구조적 심장 변화, 심장질환을 시사하는 바이오마커 상승이 없는 상태에서 HF 위험인자가 존재하는 단계
+* 주요 위험인자 : 고혈압, ASCVD, 선천성 심질환, T2DM, 비만, CKD, AF, cardiotoxin 노출, 심근병증 가족력 또는 유전적 위험
 
 **관리**
 
@@ -288,7 +288,7 @@ flowchart TD
 
 ### <mark style="color:orange;">Stage별 관리 요약</mark>
 
-<table><thead><tr><th width="120">Stage</th><th width="158">특징</th><th>주요 관리 전략</th></tr></thead><tbody><tr><td><strong>Stage A</strong><br>(HF 위험군)</td><td>증상/징후 없음<br>구조적 이상·심장 바이오마커 상승 없음<br>위험 인자 존재</td><td>· 생활습관·혈압·당뇨·비만·CKD·ASCVD 등 위험 인자 관리<br>· T2DM + 심혈관 위험에서는 SGLT2i 등 적응증 기반 예방 치료</td></tr><tr><td><strong>Stage B</strong><br>(Pre-HF)</td><td>증상/징후 없음<br>구조적·기능적 이상 또는 심장 바이오마커 이상</td><td>· LVEF ≤40%에서 ACEi/ARB<br>· LVEF ＜50% 무증상 LV 수축기 기능저하에서 β-blocker<br>· 선택된 post-MI 환자에서 eplerenone<br>· 원인·위험 인자 적극 치료</td></tr><tr><td><strong>Stage C</strong><br>(증상성 HF)</td><td>구조적/기능적 심장 이상<br>+ 현재/과거 증상·징후</td><td>· HFrEF: SGLT2i + MRA + β-blocker + ACEi/ARNI/ARB<br>· HFpEF: SGLT2i + MRA; 울혈 시 loop diuretic<br>· 비만 HF(LVEF ≥45%)에서는 semaglutide/tirzepatide 고려<br>· ICD/CRT 등 GDIT 평가</td></tr><tr><td><strong>Stage D</strong><br>(Advanced HF)</td><td>난치성 증상·반복 악화<br>FMT/AMT 불응·불내성</td><td>· Advanced HF 전문센터 조기 의뢰<br>· LVAD/MCS, 심장이식, 완화의료 및 임상시험 고려</td></tr></tbody></table>
+<table><thead><tr><th width="120">Stage</th><th width="158">특징</th><th>주요 관리 전략</th></tr></thead><tbody><tr><td><strong>Stage A</strong><br>(HF 위험군)</td><td>증상/징후 없음<br>구조적 이상·심장 바이오마커 상승 없음<br>위험인자 존재</td><td>· 생활습관·혈압·당뇨·비만·CKD·ASCVD 등 위험인자 관리<br>· T2DM + 심혈관 위험에서는 SGLT2i 등 적응증 기반 예방 치료</td></tr><tr><td><strong>Stage B</strong><br>(Pre-HF)</td><td>증상/징후 없음<br>구조적·기능적 이상 또는 심장 바이오마커 이상</td><td>· LVEF ≤40%에서 ACEi/ARB<br>· LVEF ＜50% 무증상 LV 수축기 기능저하에서 β-blocker<br>· 선택된 post-MI 환자에서 eplerenone<br>· 원인·위험인자 적극 치료</td></tr><tr><td><strong>Stage C</strong><br>(증상성 HF)</td><td>구조적/기능적 심장 이상<br>+ 현재/과거 증상·징후</td><td>· HFrEF: SGLT2i + MRA + β-blocker + ACEi/ARNI/ARB<br>· HFpEF: SGLT2i + MRA; 울혈 시 loop diuretic<br>· 비만 HF(LVEF ≥45%)에서는 semaglutide/tirzepatide 고려<br>· ICD/CRT 등 GDIT 평가</td></tr><tr><td><strong>Stage D</strong><br>(Advanced HF)</td><td>난치성 증상·반복 악화<br>FMT/AMT 불응·불내성</td><td>· Advanced HF 전문센터 조기 의뢰<br>· LVAD/MCS, 심장이식, 완화의료 및 임상시험 고려</td></tr></tbody></table>
 
 ***
 
@@ -573,23 +573,24 @@ I50.9 상세불명의 심부전 Heart failure, unspecified
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-1. **이뇨제(라식스 등)** : 아침에 복용하여 야간 빈뇨를 줄이세요. 체중이 2\~3일 내에 2 ㎏ 이상 늘면 바로 연락하세요.
-2. **β-차단제(콩코르 등)** : 처음에 어지럼·피로가 생길 수 있으나 점차 호전될 수 있습니다. 심한 어지럼·실신·숨참 악화는 바로 평가받으세요. 임의로 중단하지 마세요.
-3. **ACEi(레니프릴 등)** : 마른 기침이 생기면 ARNi(엔트레스토)나 ARB로 교체할 수 있습니다. 혈압 저하·어지럼 발생 시 알려주세요. 입술·혀·목이 붓거나 숨이 차면 약을 중단하고 즉시 응급실로 가세요.
-4. **MRA(알닥톤 등)** : 칼륨이 높아질 수 있어 정기 혈액 검사가 필요합니다. 칼륨이 포함된 소금 대체제나 칼륨 보충제를 임의로 사용하지 마세요. 칼륨이 높아 약을 줄여야 하는 경우 칼륨 결합제를 병용하며 유지하는 방법도 있으니 임의로 중단하지 말고 상의하세요.
-5. **SGLT2i(다파엔·자디앙)** : 생식기·요로 감염에 주의하고 위생을 철저히 하세요. 오랜 금식이 필요한 예정 수술·시술은 최소 3일 전부터 쉬어야 하므로 미리 알려주세요. 구토·탈수로 식사를 못할 때도 일시 중단과 재개 시점을 의료진에게 안내받으세요. 구역·복통·숨참이 생기면 혈당이 높지 않아도 케톤산증일 수 있으므로 즉시 진료받으세요.
-6. **엔트레스토** : 이전 ACEi 마지막 복용 후 최소 36시간 뒤부터 복용하세요. 기존 ARB는 함께 복용하지 마세요. 반대로 엔트레스토에서 ACEi로 바꿀 때도 최소 36시간 간격이 필요합니다. 입술·혀·목이 붓거나 숨이 차면 즉시 응급실로 가세요.
-7. **Digoxin** : 심한 서맥·어지럼·실신이 있으면 복용을 임의로 조절하지 말고 의료진에게 연락하세요. 구역·시야 흐림·황녹색 시야 또는 심계항진이 생기면 즉시 알려주세요.
-8. **항응고제(엘리퀴스 등)** : 정해진 횟수로 복용하고 임의로 끊지 마세요. 흑색변·토혈·멎지 않는 출혈 또는 머리를 다친 경우 즉시 평가받으세요. 치과 치료·수술 전에는 복용 사실을 알리고 중단·재개 계획을 안내받으세요.
-9. **심부전 약물 전반** : EF가 좋아져도 절대로 임의로 약을 끊지 마세요. 약을 멈추면 심장이 다시 나빠질 수 있습니다.
+* **약물 전반** - EF가 좋아져도 임의 중단 금지(심기능이 다시 악화될 수 있음)
+* **이뇨제** <mark style="color:blue;">\[라식스]</mark> 등 - 아침 복용(야간 빈뇨 감소); 2\~3일 내 체중이 2 ㎏ 이상 늘면 바로 연락
+* **β-차단제** <mark style="color:blue;">\[콩코르]</mark> 등 - 초기 어지럼·피로는 점차 호전 가능; 심한 어지럼·실신·숨참 악화는 바로 평가; 임의 중단 금지
+* **ACEi** <mark style="color:blue;">\[레니프릴]</mark> 등 - 마른기침은 ARNi나 ARB로 교체 가능, 저혈압·어지럼은 알림; 입술·혀·목 부종이나 호흡곤란은 중단하고 즉시 응급실
+* **sacubitril/valsartan** <mark style="color:blue;">\[엔트레스토]</mark> - ACEi와 서로 전환할 때 양방향 모두 최소 36시간 간격; 기존 ARB와 병용 금지; 입술·혀·목 부종이나 호흡곤란은 즉시 응급실
+* **MRA** <mark style="color:blue;">\[알닥톤]</mark> 등 - 정기적인 칼륨 검사; 칼륨 함유 소금 대체제·칼륨 보충제 임의 사용 금지; 고칼륨혈증이 있어도 칼륨 결합제를 병용하며 유지할 수 있으므로 임의 중단하지 않고 상의
+* **SGLT2i** <mark style="color:blue;">\[다파엔]</mark>·<mark style="color:blue;">\[자디앙]</mark> - 생식기·요로 감염 주의; 오랜 금식이 필요한 예정 수술·시술은 최소 3일 전부터 중단
+  * 구토·탈수로 식사를 못 하면 일시 중단과 재개 시점 안내; 구역·복통·숨참은 혈당이 높지 않아도 케톤산증 가능성으로 즉시 진료
+* **digoxin** - 심한 서맥·어지럼·실신, 구역·시야 흐림·황녹색 시야·심계항진은 임의로 조절하지 말고 즉시 연락
+* **항응고제** <mark style="color:blue;">\[엘리퀴스]</mark> 등 - 정한 횟수 준수, 임의 중단 금지; 흑색변·토혈·멎지 않는 출혈, 두부 외상은 즉시 평가; 치과 치료·수술 전 중단·재개 계획 안내
 
 ***
 
-## <mark style="color:orange;">참고문헌</mark>
+## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
 _검토 기준일: 2026-11-09. 임상 권고와 국내 허가·급여를 구분하여 기재함._
 
-### 임상 근거
+### <mark style="color:orange;">임상 근거</mark>
 
 - ESC. Guidelines for the management of heart failure. 2026. doi:10.1093/eurheartj/ehag100.
 - AHA/ACC/ESC/WHF. Expert Consensus Document: Second Universal Definition of Heart Failure (2026). Eur Heart J. 2026;47:4357-4374. doi:10.1093/eurheartj/ehag500.
@@ -605,7 +606,7 @@ _검토 기준일: 2026-11-09. 임상 권고와 국내 허가·급여를 구분�
 - Mentz RJ et al. TRANSFORM-HF. JAMA. 2023;329:214-223. doi:10.1001/jama.2022.23924.
 - ACC/AHA/ACCP/HRS. Guideline for the Diagnosis and Management of Atrial Fibrillation. 2023. doi:10.1016/j.jacc.2023.08.017.
 
-### 허가·급여 확인 자료
+### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 - 식품의약품안전처. 의약품안전나라 — 국내 제품별 적응증·용법·금기 및 허가 상태. https://nedrug.mfds.go.kr/index
 - 건강보험심사평가원. Dapagliflozin 경구제. 고시 2025-102호, 2025-07-01. https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250701&mtgMtrRegSno=0031&sno=2
@@ -617,22 +618,23 @@ _검토 기준일: 2026-11-09. 임상 권고와 국내 허가·급여를 구분�
 
 ***
 
-### <mark style="color:blue;">환자 안내서</mark>
+## <mark style="color:blue;">환자 안내서</mark>
 
-**심부전이란 무엇인가요?**\
+#### <mark style="color:$primary;">심부전이란 무엇인가요?</mark>
+
 심장의 구조나 기능에 이상이 생겨 숨이 차거나 붓는 등의 증상이 나타나는 임상 증후군입니다. 치료로 호전될 수 있지만 증상이 좋아져도 재발 위험이 있으므로 장기적인 관리가 중요합니다.
 
-**즉시 119 또는 응급실 평가가 필요한 증상**
+#### <mark style="color:$primary;">즉시 119 또는 응급실 평가가 필요한 증상</mark>
 
-* 갑작스런 심한 호흡 곤란 또는 눕기 어려울 만큼 숨이 찰 때
+* 갑작스런 심한 호흡곤란 또는 눕기 어려울 만큼 숨이 찰 때
 * 가슴 통증, 실신·의식 저하, 심한 어지럼과 식은땀이 동반될 때
 
-**당일 의료진에게 연락할 변화**
+#### <mark style="color:$primary;">당일 의료진에게 연락할 변화</mark>
 
 * 2~3일 내 체중이 2 ㎏ 이상 갑자기 증가할 때
 * 발목·다리 부종이나 숨참이 평소보다 뚜렷하게 악화될 때
 
-**매일 지켜야 할 것들**
+#### <mark style="color:$primary;">매일 지켜야 할 것들</mark>
 
 1. **체중 측정** : 매일 아침 같은 시간, 비슷한 옷차림으로 측정하고 기록하세요
 2. **소금 제한** : 국·찌개·절인 음식을 줄이되, 극단적인 제한은 오히려 해로울 수 있으므로 의사와 상의하세요
@@ -641,13 +643,20 @@ _검토 기준일: 2026-11-09. 임상 권고와 국내 허가·급여를 구분�
 5. **운동** : 상태가 안정되면 의료진과 상의하여 걷기 등 가벼운 운동부터 시작하고 심장재활 참여를 고려하세요. 처음부터 주 150분을 무리하게 채우지 마세요. 숨참·부종이 악화되거나 체중이 빠르게 늘면 운동을 쉬고 의료진에게 알리세요
 6. **금연·금주** : 흡연과 음주는 심장 기능을 크게 악화시킵니다
 
-**약을 복용할 때**
+#### <mark style="color:$primary;">약을 복용할 때</mark>
 
+* 이뇨제는 아침에 복용하면 밤에 소변 때문에 깨는 일을 줄일 수 있습니다.
 * 이뇨제는 체중이 늘었다고 임의로 늘리지 말고, 미리 정해 둔 조절 계획이 있을 때만 그 계획을 따르세요.
 * 약을 잊었다고 두 배로 복용하지 마세요. 신장기능·칼륨 검사 일정을 지키고 소염진통제·한약·칼륨소금을 새로 쓰기 전 상담하세요.
-* 다파엔·자디앙 복용 중 구토·복통·숨참이 생기면 혈당이 정상이어도 즉시 진료받으세요. 수술·금식 계획은 미리 알리세요.
+* 다파엔·자디앙 복용 중 구토·복통·숨참이 생기면 혈당이 정상이어도 즉시 진료받으세요. 수술·금식 계획은 미리 알리세요. 오래 금식하는 수술·시술은 최소 3일 전부터 약을 쉬어야 합니다. 식사를 못 할 때도 언제 쉬고 다시 시작할지 확인하세요. 생식기와 요로 감염을 예방하기 위해 청결을 유지하세요.
+* 콩코르 등 베타차단제는 처음에 어지럽고 피로할 수 있으나 점차 나아질 수 있습니다. 심한 어지럼·실신이 있거나 숨이 더 차면 바로 진료받으세요.
+* 레니프릴·엔트레스토를 복용하는 중에 입술·혀·목이 붓거나 숨이 차면 더 복용하지 말고 즉시 응급실로 가세요. 마른기침이나 어지럼이 생기면 알려 주세요. 두 약은 함께 먹으면 안 되며, 바꿀 때는 최소 36시간 간격이 필요합니다.
+* 알닥톤을 복용하면 칼륨이 높아질 수 있습니다. 칼륨 보충제도 임의로 먹지 마세요.
+* 디고신을 복용하는 중에 맥박이 많이 느려지거나, 어지럼·실신, 구역, 시야 흐림, 노랗거나 초록빛으로 보임, 두근거림이 생기면 즉시 연락하세요.
+* 엘리퀴스 등 항응고제를 임의로 끊지 마세요. 검은 변, 토혈, 멎지 않는 출혈이 있거나 머리를 다치면 즉시 진료받으세요. 치과 치료나 수술 전에는 복용 사실을 알리세요.
 
-**정기 검진이 중요합니다**\
+#### <mark style="color:$primary;">정기 검진이 중요합니다</mark>
+
 혈압, 혈액 검사(신기능·전해질), 심전도, 심초음파 추적 검사가 필요합니다. 증상 변화가 없더라도 꾸준히 외래를 방문해 주세요.
 
 ***

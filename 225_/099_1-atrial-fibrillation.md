@@ -16,7 +16,7 @@
 삽입형 심장기기에서 발견되는 AHRE(atrial high-rate episode) 또는 기기 감지 subclinical AF는 임상적 AF와 동일하게 취급하지 않음. 심전도에서 임상적 AF가 확진되면 일반적인 AF 관리 원칙을 적용함. AHRE/subclinical AF에서는 에피소드 지속시간, 뇌졸중 위험인자 및 환자 선호도를 함께 고려하여 추적 또는 선택적 항응고를 결정함.
 {% endhint %}
 
-## <mark style="color:green;">원인 및 위험 인자</mark>
+## <mark style="color:green;">원인 및 위험인자</mark>
 
 * 고혈압 : 가장 흔한 동반 위험인자
 * 심부전, 관상동맥 질환, 판막 질환(특히 승모판 협착), 비후성 심근병증
@@ -135,7 +135,7 @@ flowchart TD
 
 <mark style="color:cyan;">**AF-CARE**</mark> (2024 ESC/EACTS)
 
-<table><thead><tr><th width="64"></th><th width="154">핵심</th><th>1차 진료 포인트</th></tr></thead><tbody><tr><td><strong>C</strong></td><td>Comorbidity and risk factor management</td><td>고혈압·비만·음주·OSA·당뇨 등 위험인자와 동반질환 관리</td></tr><tr><td><strong>A</strong></td><td>Avoid stroke and thromboembolism</td><td>뇌졸중 위험도 평가 후 적응증에 따라 항응고</td></tr><tr><td><strong>R</strong></td><td>Reduce symptoms by rate and rhythm control</td><td>심박수 조절과 조기·선택적 리듬 조절을 환자 특성에 맞게 시행</td></tr><tr><td><strong>E</strong></td><td>Evaluation and dynamic reassessment</td><td>증상·AF burden·신기능·복약 순응도·위험인자 및 치료 결과를 정기 재평가</td></tr></tbody></table>
+<table><thead><tr><th width="64"></th><th width="154">핵심</th><th>일차진료 포인트</th></tr></thead><tbody><tr><td><strong>C</strong></td><td>Comorbidity and risk factor management</td><td>고혈압·비만·음주·OSA·당뇨 등 위험인자와 동반질환 관리</td></tr><tr><td><strong>A</strong></td><td>Avoid stroke and thromboembolism</td><td>뇌졸중 위험도 평가 후 적응증에 따라 항응고</td></tr><tr><td><strong>R</strong></td><td>Reduce symptoms by rate and rhythm control</td><td>심박수 조절과 조기·선택적 리듬 조절을 환자 특성에 맞게 시행</td></tr><tr><td><strong>E</strong></td><td>Evaluation and dynamic reassessment</td><td>증상·AF burden·신기능·복약 순응도·위험인자 및 치료 결과를 정기 재평가</td></tr></tbody></table>
 
 {% hint style="info" %}
 **AF burden 개념**
@@ -400,33 +400,23 @@ pre-excited AF에서는 β-차단제·non-DHP CCB·Digoxin·adenosine 등 AV nod
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-> **NOAC (다비가트란·리바록사반·아픽사반·에독사반)**
->
-> * 이 약은 혈전이 생기는 것을 억제하여 뇌졸중을 예방합니다. **임의로 중단하면 뇌졸중 위험이 증가할 수 있습니다.** 반드시 의사와 상의 후 중단 여부를 결정하십시오.
-> * 출혈이 멈추지 않거나, 소변이 붉거나, 대변이 검고 끈적하거나, 피를 토하거나, 갑작스러운 심한 두통·시야 이상·언어 장애가 생기면 즉시 진료를 받으십시오.
-> * 수술·시술·발치가 필요한 경우 복용 약과 마지막 복용 시각을 알리고 중단·재개 계획을 안내받으십시오. 스스로 끊지 마십시오.
-> * 넘어져 머리를 부딪히면 겉으로 피가 나지 않아도 즉시 평가받으십시오.
-> * 소염진통제·아스피린·건강기능식품을 새로 복용하기 전 상담하십시오. 과다 월경·지속적인 질 출혈이 생기면 바로 알리고, 출혈이 심하거나 실신·심한 어지럼이 동반되면 응급실로 가십시오. 임신 계획·가능성이 있으면 미리 알리십시오.
-> * 리바록사반(자렐토)은 AF 용량인 15 ㎎ 또는 20 ㎎을 음식과 함께 복용하십시오.
-> * 다비가트란(프라닥사)은 캡슐을 열거나 씹지 말고 그대로 삼키십시오(개봉 시 흡수율 증가로 출혈 위험 상승). 습기에 민감하므로 원래 포장(블리스터)에 보관하고 미리 다른 약통에 옮겨 담지 마십시오.
-> * **다비가트란 복용 누락** : 다음 복용까지 6시간 이상 남았으면 복용하고, 6시간 미만이면 건너뛴 뒤 다음 정규 시간에 복용하십시오. 누락분을 보충하려고 두 배로 복용하지 마십시오.
-> * **아픽사반 복용 누락** : 기억나는 즉시 복용하고 기존 1일 2회 일정을 계속하십시오. 두 배로 복용하지 마십시오. 다음 복용 시점이 임박했거나 복용 여부가 불확실하면 의료진·약사에게 확인하십시오.
-> * **리바록사반·에독사반(AF 1일 1회 용법) 복용 누락** : 당일 중 기억나면 복용하고 다음날에는 정해진 용량을 복용하십시오. 다음날로 넘어간 누락분을 보충하거나 두 배로 복용하지 마십시오.
-
-> **콩코르(비소프롤롤) / 헤르벤(딜티아젬)·이솦틴(베라파밀) - 심박수 조절제**
->
-> * 약을 갑자기 중단하지 마십시오. 중단이 필요하면 의사와 상의하십시오. 헤르벤·이솦틴의 서방제는 임의로 부수거나 씹지 마십시오.
-> * 맥박이 지나치게 느려지거나 심한 어지럼·실신·호흡곤란이 생기면 즉시 진료를 받으십시오.
-
-> **디고신(디곡신)**
->
-> * 정해진 용량·횟수를 지키고 잊었다고 두 배로 복용하지 마십시오. 식욕 저하·구역·구토, 시야가 흐리거나 노랗게 보임, 심한 어지럼·느린 맥박은 독성 신호일 수 있으므로 바로 진료받으십시오. 정해진 신기능·전해질 검사 일정을 지키십시오.
+* **NOAC 공통** - 임의로 중단하면 뇌졸중 위험 증가; 수술·시술·발치 전 복용 약과 마지막 복용 시각을 알리고 중단·재개 계획 확인
+  * 멈추지 않는 출혈, 혈뇨, 흑색변·토혈, 갑작스러운 심한 두통·시야 이상·언어 장애, 두부 외상(겉으로 출혈이 없어도 해당)은 즉시 평가
+  * NSAID·아스피린·건강기능식품은 새로 복용하기 전 상담; 임신 계획·가능성 확인; 과다 월경·지속적인 질 출혈은 바로 알리고, 심하거나 실신·심한 어지럼이 동반되면 응급실
+* **rivaroxaban** <mark style="color:blue;">\[자렐토]</mark> - AF 용량 15 ㎎·20 ㎎은 음식과 함께 복용
+* **dabigatran** <mark style="color:blue;">\[프라닥사]</mark> - 캡슐을 열거나 씹지 않음(흡수 증가로 출혈 위험); 원래 블리스터에 보관하고 다른 약통에 옮기지 않음
+* **복용 누락** - 두 배로 복용하지 않음
+  * dabigatran : 다음 복용까지 6시간 이상 남았으면 복용, 6시간 미만이면 건너뜀
+  * apixaban : 기억나는 즉시 복용하고 1일 2회 일정 유지; 다음 복용이 임박했거나 복용 여부가 불확실하면 확인
+  * rivaroxaban·edoxaban(1일 1회) : 당일 중이면 복용, 다음날로 넘어가면 보충하지 않음
+* **심박수 조절제** <mark style="color:blue;">\[콩코르]</mark>·<mark style="color:blue;">\[헤르벤]</mark>·<mark style="color:blue;">\[이솦틴]</mark> - 갑자기 중단 금지; 헤르벤·이솦틴 서방제는 부수거나 씹지 않음; 지나친 서맥·심한 어지럼·실신·호흡곤란은 즉시 진료
+* **digoxin** <mark style="color:blue;">\[디고신]</mark> - 정한 용량·횟수 준수, 두 배 복용 금지; 식욕 저하·구역·구토, 흐리거나 노란 시야, 심한 어지럼·느린 맥박은 독성 신호로 바로 진료; 신기능·전해질 검사 일정 준수
 
 ***
 
-## <mark style="color:orange;">참고문헌</mark>
+## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
-### 임상 근거
+### <mark style="color:orange;">임상 근거</mark>
 
 - 대한부정맥학회. 2024 심방세동 일반 치료 진료지침; 심방세동 NOAC 치료 진료지침. https://k-hrs.org/expert/guide/atrial
 - ACC/AHA/ACCP/HRS. Guideline for the Diagnosis and Management of Atrial Fibrillation. 2023. doi:10.1016/j.jacc.2023.08.017.
@@ -439,7 +429,7 @@ pre-excited AF에서는 β-차단제·non-DHP CCB·Digoxin·adenosine 등 AV nod
 - Doshi SK, et al. Left Atrial Appendage Closure or Anticoagulation for Atrial Fibrillation. N Engl J Med. 2026;394:2083–2094. doi:10.1056/NEJMoa2517213.
 - Landmesser U, et al. Left Atrial Appendage Closure or Medical Therapy in Atrial Fibrillation. N Engl J Med. 2026;394:1270–1280. doi:10.1056/NEJMoa2513310.
 
-### 허가·급여 확인 자료
+### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 - 식품의약품안전처. 의약품안전나라 — 국내 제품별 적응증·용법·금기 및 허가 상태. https://nedrug.mfds.go.kr/index
 - 건강보험심사평가원. 고시 제2022-184호(2022.8.1. 시행), Rivaroxaban 등의 비판막성 AF 및 심율동전환술·도자절제술 전후 급여기준 — 임상적 권고·품목허가와 구분하여 적용. [Rivaroxaban 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20220801&mtgMtrRegSno=0006&sno=4)
@@ -449,7 +439,7 @@ pre-excited AF에서는 β-차단제·non-DHP CCB·Digoxin·adenosine 등 AV nod
 
 ***
 
-### <mark style="color:blue;">환자 안내서</mark>
+## <mark style="color:blue;">환자 안내서</mark>
 
 {% hint style="info" %}
 **심방세동은 뇌졸중 예방과 위험인자 관리가 중요합니다**
@@ -487,10 +477,25 @@ pre-excited AF에서는 β-차단제·non-DHP CCB·Digoxin·adenosine 등 AV nod
 * **약을 꾸준히 복용하기** : 증상이 없어지거나 정상 맥박으로 돌아와도 항응고제를 임의로 끊지 마십시오. 약 이름·용량을 기록해 가지고 다니고, 복용을 놓쳤을 때는 약제별 안내를 따르십시오.
 * **금연** : 심방세동뿐 아니라 뇌졸중·심근경색 등 심혈관 위험을 낮추기 위해 금연하십시오
 
+#### <mark style="color:$primary;">처방받은 약을 복용할 때</mark>
+
+* **항응고제 공통**
+  * 수술·시술·발치를 앞두고 있으면 약 이름과 마지막으로 먹은 시각을 알리십시오. 스스로 끊지 마십시오.
+  * 소염진통제·아스피린·건강기능식품을 새로 먹기 전에 상담하십시오. 임신 계획이나 가능성이 있으면 미리 알리십시오.
+  * 피가 멈추지 않거나 소변이 붉으면 즉시 진료받으십시오. 월경량이 많거나 질 출혈이 계속되면 바로 알리고, 출혈이 심하거나 실신·심한 어지럼이 있으면 응급실로 가십시오.
+* **자렐토**는 음식과 함께 복용하십시오.
+* **프라닥사**는 캡슐을 열거나 씹지 마십시오. 습기에 약하므로 원래 포장에 두고 다른 약통에 옮기지 마십시오.
+* **항응고제를 잊었을 때는 두 배로 먹지 마십시오.**
+  * 프라닥사 : 다음 복용까지 6시간 이상 남았으면 복용하고, 6시간 미만이면 건너뛰십시오.
+  * 엘리퀴스 : 생각나는 즉시 복용하고 원래 일정대로 계속하십시오. 다음 복용 시간이 가깝거나 먹었는지 확실하지 않으면 문의하십시오.
+  * 자렐토·에독사반 : 그날 안에 생각나면 복용하고, 다음날이 되었으면 그날 약만 복용하십시오.
+* **콩코르·헤르벤·이솦틴** : 갑자기 끊지 마십시오. 헤르벤·이솦틴 서방제는 부수거나 씹지 마십시오. 맥박이 지나치게 느리거나 심한 어지럼·실신·숨참이 있으면 즉시 진료받으십시오.
+* **디고신** : 잊었다고 두 배로 먹지 마십시오. 입맛이 없고 구역·구토가 나거나, 시야가 흐리거나 노랗게 보이거나, 심하게 어지럽거나 맥박이 느리면 바로 진료받으십시오.
+
 #### <mark style="color:$primary;">이럴 때는 즉시 119를 부르거나 응급실로 가세요</mark>
 
 * 갑작스러운 한쪽 팔다리 마비, 발음 이상, 시야 장애 등 뇌졸중 증상
-* 극심한 흉통 또는 심한 호흡 곤란
+* 극심한 흉통 또는 심한 호흡곤란
 * 두근거림과 함께 실신 또는 심한 어지럼이 발생할 때
 * 대변이 검고 끈적거리거나 피를 토하는 등 심한 출혈이 의심될 때
 * 항응고제 복용 중 넘어져 머리를 다쳤을 때는 겉으로 출혈이 없어도 즉시 평가받으세요

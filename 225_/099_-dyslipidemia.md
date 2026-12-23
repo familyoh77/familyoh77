@@ -3,7 +3,7 @@
 ## <mark style="color:green;">일반 사항</mark>
 
 * LDL-cholesterol(LDL) 증가, 중성지방(TG) 증가, HDL-cholesterol(HDL) 감소, 또는 이들의 복합 이상
-* 대부분 무증상이지만 atherosclerotic cardiovascular disease(ASCVD)의 중요한 위험 인자임; 연령 증가에 따라 유병률 증가
+* 대부분 무증상이지만 atherosclerotic cardiovascular disease(ASCVD)의 중요한 위험인자임; 연령 증가에 따라 유병률 증가
 
 **대사증후군 관련 국내 역학** (2022\~2024 국민건강영양조사 통합; 대사증후군 팩트시트 2026, 심장대사증후군학회)
 
@@ -13,7 +13,7 @@
 
 * 대사증후군이 있는 경우 주요 심혈관 질환 발생 위험이 뚜렷하게 증가함
   * 위험비(HR) : 모든 원인 사망 1.15, 심뇌혈관질환(전체) 1.77, 심근경색 1.78, 협심증 1.75, 허혈성뇌졸중 1.69, 대장암 1.39, 위암 1.31, 신장암 1.89
-* LDL은 ASCVD의 주요 위험 인자이며, 현재까지는 매우 낮은 LDL-C 수준에서도 ASCVD 위험 감소가 지속되는 것으로 보고됨
+* LDL은 ASCVD의 주요 위험인자이며, 현재까지는 매우 낮은 LDL-C 수준에서도 ASCVD 위험 감소가 지속되는 것으로 보고됨
   * 관찰연구의 LDL–전체 사망률 관계에는 동반 질환·영양 상태·역인과 등이 영향을 줄 수 있으므로 이를 치료 목표로 적용하지 않음
   * ≥75세에서도 지질 저하의 심혈관 이득이 확인됨. 다만 ASCVD가 없는 고령자의 일차예방은 근거의 불확실성, 노쇠·기대여명·병용약·환자 선호를 고려하여 개별화함
 * non-HDL 수준이 CVD의 1st event와 강력하게 관련되어 있고 이를 조기에 낮추면 그 위험이 크게 감소한다는 보고가 있음
@@ -67,11 +67,11 @@ _<mark style="color:$info;">Ref. 한국지질·동맥경화학회. 이상지질�
 
 _✽새롭게 발견된 이상지질혈증에서 이 패턴에 해당하는 병력·검사 소견이 있으면 2차성 원인을 우선 감별_
 
-### <mark style="color:orange;">위험 인자</mark>
+### <mark style="color:orange;">위험인자</mark>
 
-#### <mark style="color:$primary;">LDL을 제외한 ASCVD의 주요 위험 인자</mark>
+#### <mark style="color:$primary;">LDL을 제외한 ASCVD의 주요 위험인자</mark>
 
-_\*위험 인자의 개수를 정량적으로 셀 때 적용하는 목록_
+_\*위험인자의 개수를 정량적으로 셀 때 적용하는 목록_
 
 1. 흡연
 2. 고혈압 : SBP ≥140 ㎜Hg 또는 DBP ≥90 ㎜Hg 또는 항고혈압제 복용
@@ -88,9 +88,9 @@ _\*위험 인자의 개수를 정량적으로 셀 때 적용하는 목록_
 
 _<mark style="color:$info;">Ref. 한국지질·동맥경화학회. 이상지질혈증 진료지침 2026</mark>_
 
-#### <mark style="color:$primary;">관상동맥에 영향을 주는 위험 인자 \[ESC/EAS]</mark>
+#### <mark style="color:$primary;">관상동맥에 영향을 주는 위험인자 \[ESC/EAS]</mark>
 
-_\*정량적으로 개수를 세는 위험 인자가 아니라, 경계/중등위험군 환자의 위험도를 상향 재분류할지 판단할 때 참고하는 정성적 위험 수정 인자(risk modifier)_
+_\*정량적으로 개수를 세는 위험인자가 아니라, 경계/중등위험군 환자의 위험도를 상향 재분류할지 판단할 때 참고하는 정성적 위험 수정 인자(risk modifier)_
 
 * 비만 & 중심 비만
 * 신체 비활동
@@ -168,7 +168,7 @@ _\*정량적으로 개수를 세는 위험 인자가 아니라, 경계/중등위
 • <mark style="background-color:yellow;">Lp(a)는 폐경 후 상승할 수 있으므로 폐경 이행기·폐경 후에 재평가</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>\
 • Risk enhancer 역치 : ≥50 ㎎/㎗ 또는 ≥125 nmol/L - 경계/중등위험군을 상위 위험군으로 재분류할지 판단하는 데 활용\
 • 매우 높은 수치(＞180 ㎎/㎗ 또는 ＞430 nmol/L)는 평생 ASCVD 위험이 매우 높음을 시사하지만, 그 자체만으로 임상 ASCVD와 같은 초고위험군으로 자동 분류하지는 않음\
-• LDL이 목표에 도달한 상태에서도 Lp(a) 상승은 독립적인 잔여 위험 인자로 작용함\
+• LDL이 목표에 도달한 상태에서도 Lp(a) 상승은 독립적인 잔여 위험인자로 작용함\
 • 특히 조기 CVD 가족력이 있거나 경계/중등위험군 재분류가 필요한 환자에서 우선 고려\
 • ㎎/㎗와 nmol/L는 고정 환산계수로 변환하지 않음
 {% endhint %}
@@ -219,7 +219,7 @@ _<mark style="color:$info;">Ref. 한국지질·동맥경화학회 FH 합의문(2
 
 ### <mark style="color:orange;">선별 검사 대상 및 주기</mark>
 
-<table><thead><tr><th width="188">가이드라인</th><th width="321">대상</th><th>검사 주기</th></tr></thead><tbody><tr><td><strong>한국지질·동맥경화학회</strong> (2026)</td><td>20세 이상 모든 성인; 조기 ASCVD·중증 이상지질혈증 가족력 등이 있으면 더 젊은 연령에서도 검사</td><td>적어도 4~6년마다; 위험도·치료 여부에 따라 더 자주</td></tr><tr><td><strong>ESC/EAS</strong> (2025)</td><td>≥40세 남성, ≥50세 여성 (SCORE2/SCORE2-OP 적용)</td><td>위험 인자 평가 시 포함</td></tr><tr><td><strong>ACC/AHA</strong> (2026)</td><td>소아 9~11세 1회 선별<mark style="background-color:yellow;">(조기 ASCVD 가족력·중증 고콜레스테롤혈증·FH가 있으면 2세부터)</mark> <mark style="color:$info;background-color:yellow;">[2026 ACC/AHA 1차 예방]</mark>; 19세부터 성인 선별 시작</td><td>19세 이후 적어도 5년마다; 위험인자가 있으면 더 자주</td></tr></tbody></table>
+<table><thead><tr><th width="188">가이드라인</th><th width="321">대상</th><th>검사 주기</th></tr></thead><tbody><tr><td><strong>한국지질·동맥경화학회</strong> (2026)</td><td>20세 이상 모든 성인; 조기 ASCVD·중증 이상지질혈증 가족력 등이 있으면 더 젊은 연령에서도 검사</td><td>적어도 4~6년마다; 위험도·치료 여부에 따라 더 자주</td></tr><tr><td><strong>ESC/EAS</strong> (2025)</td><td>≥40세 남성, ≥50세 여성 (SCORE2/SCORE2-OP 적용)</td><td>위험인자 평가 시 포함</td></tr><tr><td><strong>ACC/AHA</strong> (2026)</td><td>소아 9~11세 1회 선별<mark style="background-color:yellow;">(조기 ASCVD 가족력·중증 고콜레스테롤혈증·FH가 있으면 2세부터)</mark> <mark style="color:$info;background-color:yellow;">[2026 ACC/AHA 1차 예방]</mark>; 19세부터 성인 선별 시작</td><td>19세 이후 적어도 5년마다; 위험인자가 있으면 더 자주</td></tr></tbody></table>
 
 _✽ACC/AHA의 PREVENT-ASCVD 위험도 구간(저/경계/중등도/고위험)은 위 "심혈관 위험도 분류" 섹션 참조_
 
@@ -291,7 +291,7 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">한국지�
 
 #### <mark style="color:$primary;">1차 예방 (30\~79세, ASCVD 병력 없음)</mark>
 
-* 위험 평가에 [PREVENT-ASCVD 방정식](https://professional.heart.org/en/guidelines-and-statements/prevent-calculator) 사용(30\~79세 적용); 결과가 애매한 경우(경계 위험) risk enhancer(조기 심혈관질환 가족력, 만성 염증질환, Lp(a) ≥125 nmol/L 또는 ≥50 ㎎/㎗, hs-CRP 연속 2회 ≥2 ㎎/L, ApoB ≥120 ㎎/㎗, **South Asian 혈통**, **임신 관련 위험 인자**(임신성 고혈압·전자간증·임신성 당뇨·조산) 등) 또는 CAC score(30\~45세 [CAC](https://www.cac-tools.com/), 45세 이상 [MESA](https://mesa-nhlbi.org/researchers/tools/mesa-score-risk-calculator-nr))로 재평가
+* 위험 평가에 [PREVENT-ASCVD 방정식](https://professional.heart.org/en/guidelines-and-statements/prevent-calculator) 사용(30\~79세 적용); 결과가 애매한 경우(경계 위험) risk enhancer(조기 심혈관질환 가족력, 만성 염증질환, Lp(a) ≥125 nmol/L 또는 ≥50 ㎎/㎗, hs-CRP 연속 2회 ≥2 ㎎/L, ApoB ≥120 ㎎/㎗, **South Asian 혈통**, **임신 관련 위험인자**(임신성 고혈압·전자간증·임신성 당뇨·조산) 등) 또는 CAC score(30\~45세 [CAC](https://www.cac-tools.com/), 45세 이상 [MESA](https://mesa-nhlbi.org/researchers/tools/mesa-score-risk-calculator-nr))로 재평가
 * <mark style="background-color:yellow;">성별 특이 위험 강화 인자 : 여성 - 임신 합병증, 다낭성난소증후군, 조기 폐경, 폐경 이행기(폐경 시 위험도를 재평가하며 1차 예방만을 목적으로 폐경 호르몬 요법을 쓰지 않음); 남성 - 혈관성 발기부전. 위험 강화 인자가 없다는 이유로 위험도를 낮추어 평가하지 않음</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
 * LDL-C 70\~189 ㎎/㎗ 성인에서 위험도별 권고
   * 저위험(＜3%) : 생활 습관 중재 우선; 단 \*\*30\~59세에서 LDL-C 160\~189 ㎎/㎗ 또는 30년 위험 ≥10%\*\*인 경우 중강도 statin 고려(COR 2a) - 10년 위험은 낮아도 장기 누적 위험이 높은 30\~59세 젊은 환자에서 특히 중요
@@ -628,9 +628,9 @@ _<mark style="color:$info;">Ref. 식품의약품안전처. 넥스레톨정180㎎
 #### <mark style="color:$primary;">1차 예방</mark>
 
 * ASCVD가 없는 40\~75세 : 생활 습관 중재에 추가하여 중강도 statin 치료
-* ASCVD 위험 인자가 있는 20\~39세 : 생활 습관 중재에 추가하여 statin 치료를 고려
-* ASCVD 위험 인자 ≥1개의 40\~75세 : LDL ≥50% 줄임 & LDL ＜70 ㎎/㎗ 목표 statin 치료
-* 40\~75세 ASCVD 고위험군(특히 복수의 위험 인자 & LDL ≥70 ㎎/㎗) : statin 최대 내약 용량 & {ezetimibe or PCSK9i}
+* ASCVD 위험인자가 있는 20\~39세 : 생활 습관 중재에 추가하여 statin 치료를 고려
+* ASCVD 위험인자 ≥1개의 40\~75세 : LDL ≥50% 줄임 & LDL ＜70 ㎎/㎗ 목표 statin 치료
+* 40\~75세 ASCVD 고위험군(특히 복수의 위험인자 & LDL ≥70 ㎎/㎗) : statin 최대 내약 용량 & {ezetimibe or PCSK9i}
 * ＞75세 : 이미 statin 복용 중인 경우 유지; 새로운 시작은 이익-위해를 비교하여 결정(노쇠·기대여명·병용약·환자 선호를 함께 평가)
 
 #### <mark style="color:$primary;">2차 예방</mark>
@@ -690,7 +690,7 @@ _<mark style="color:$info;">Ref. 한국지질·동맥경화학회 2026; ESC/EAS 
 #### <mark style="color:$primary;">지질</mark>
 
 * 치료 시작·용량 변경 4\~12주 후 지질 검사; 이후 위험도·치료 반응에 따라 3\~12개월 간격(안정적으로 목표 달성 시 6\~12개월)으로 추적
-* 빈번한 지질 평가 대상 : 치료 방침 변경, 당뇨병 악화, 지질에 영향을 주는 새로운 약물 투여, 죽상 혈전 질환 진행, 상당한 체중 증가, 예상 외의 지질 악화, 새로운 CAD 위험 인자 발생
+* 빈번한 지질 평가 대상 : 치료 방침 변경, 당뇨병 악화, 지질에 영향을 주는 새로운 약물 투여, 죽상 혈전 질환 진행, 상당한 체중 증가, 예상 외의 지질 악화, 새로운 CAD 위험인자 발생
 * LDL이 매우 낮게 측정되더라도 수치만을 이유로 일률적으로 감량하지 않으며, 전체 위험도·부작용·환자 선호와 측정 정확도를 함께 평가
 
 #### <mark style="color:$primary;">간 효소 (AST/ALT)</mark>
@@ -738,7 +738,7 @@ _<mark style="color:$info;">Ref. 한국지질·동맥경화학회 2026; ACC/AHA 
 ### <mark style="color:orange;">치료 종료 또는 중단</mark>
 
 * ASCVD, 가족성 고콜레스테롤혈증, 당뇨병 등 지속되는 위험이 있으면 장기 치료가 원칙임
-* 생활 습관 개선 후 수치가 낮아졌더라도 약물 효과가 포함된 결과일 수 있으므로 임의 중단하지 않음. 위험 인자와 치료 적응증이 소실된 저위험 환자에서만 공유 의사결정으로 감량·중단을 고려하고, 중단 후 4\~12주 내 재검
+* 생활 습관 개선 후 수치가 낮아졌더라도 약물 효과가 포함된 결과일 수 있으므로 임의 중단하지 않음. 위험인자와 치료 적응증이 소실된 저위험 환자에서만 공유 의사결정으로 감량·중단을 고려하고, 중단 후 4\~12주 내 재검
 
 ***
 
@@ -836,40 +836,25 @@ _<mark style="color:$info;">Ref. 건강보험심사평가원. 고지혈증치료
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-> **Statin - 언제, 어떻게 복용하나요**
->
-> * simvastatin, lovastatin, pravastatin, fluvastatin 속방형은 콜레스테롤 합성이 야간에 활발하므로 **저녁 복용**을 권장; atorvastatin, rosuvastatin, pitavastatin은 반감기가 길어 **복용 시간과 무관**
-> * lovastatin은 저녁 식사와 함께 복용하며, fluvastatin 서방형(레스콜엑스엘)은 식사와 관계없이 매일 일정한 시간에 물과 함께 통째로 복용함. 서방정은 분할·분쇄하거나 씹지 않음
-> * 매일 같은 시간에 복용하도록 안내 - 순응도가 LDL 목표 달성률에 직접 영향을 미침
-> * 자몽(grapefruit) 및 자몽 주스는 simvastatin, lovastatin, atorvastatin과 상호작용할 수 있어 다량 섭취 회피
-
-> **근육 증상 모니터링**
->
-> * 새로운 근육통·근력 저하는 조기에 상담. 심한 근육 증상에 갈색뇨·소변 감소가 동반되면 약을 중단하고 응급 평가(횡문근융해증 감별)
-> * 임의로 용량을 늘리거나 다른 statin과 중복 복용하지 않도록 안내
-> * fibrate, cyclosporine, macrolide계 항생제, azole계 항진균제 등 병용 시작 시 반드시 처방의에게 알리도록 교육
-
-> **병용 약물 및 상호작용**
->
-> * warfarin 복용 중인 환자에서 fibrate, niacin 병용 시 INR 변동 가능 - 병용 시작·중단 시 INR 재확인
-> * cholestyramine과 다른 경구약은 다른 약을 최소 1시간 먼저 또는 cholestyramine 복용 4\~6시간 뒤 투여하도록 간격을 둠(흡수 방해 예방)
-> * 레파타·프랄런트는 교육받은 경우 처방·기기 안내에 따라 자가주사할 수 있으나 렉비오는 의료진이 투여함. 렉비오는 최초·3개월 후·이후 6개월마다이며 다음 투여일을 명확히 안내
-> * 리피딜슈프라는 식후 즉시 복용하고 다른 fenofibrate 제형과 ㎎ 단위로 임의 교체하지 않음. Warfarin 병용자는 INR 추적 일정 확인
-> * 퀘스트란은 정해진 물·음료에 잘 섞어 마시며 마른 가루를 그대로 삼키지 않음
-> * 복용을 잊었다고 두 배로 복용하지 않으며 약제별 누락 용량 안내를 따름
-
-> **언제 다시 병원을 방문해야 하나요?**
->
-> * 설명되지 않는 근육통·근력 저하·진한 갈색뇨가 발생하는 경우 - 즉시 내원
-> * 피로감·식욕 부진·복통·황달 등 간 기능 이상이 의심되는 증상이 발생하는 경우 - 즉시 내원
-> * 심한 복통(특히 등으로 방사하는 통증)이 발생하는 경우 - 급성 췌장염 감별을 위해 즉시 내원
-> * 목표 미달 시 3개월을 기다리지 말고 시작·변경 4\~12주에 예정된 지질 검사를 받고 치료 조정. ACS 등은 더 이른 계획을 따름
+* **statin 복용 시점** - 매일 같은 시간에 복용(순응도가 LDL 목표 달성에 직접 영향)
+  * 저녁 : simvastatin, lovastatin(저녁 식사와 함께), pravastatin, fluvastatin 속방형; 시간 무관 : atorvastatin, rosuvastatin, pitavastatin
+  * fluvastatin 서방형 <mark style="color:blue;">\[레스콜엑스엘]</mark> : 식사와 관계없이 일정한 시간에 물과 함께 통째로 복용, 분할·분쇄 금지
+* **statin 상호작용** - simvastatin·lovastatin·atorvastatin은 자몽 다량 섭취를 피함; fibrate, cyclosporine, macrolide계 항생제, azole계 항진균제 병용 시작 시 반드시 알림
+* **근육 증상** - 새로운 근육통·근력 저하는 조기 상담; 심한 증상에 갈색뇨·소변 감소가 동반되면 중단하고 응급 평가(횡문근융해증 감별); 임의 증량·다른 statin과 중복 금지
+* **fenofibrate** <mark style="color:blue;">\[리피딜슈프라]</mark> - 식후 즉시 복용; 다른 제형과 ㎎ 단위로 임의 교체 금지
+* **warfarin 복용자** - fibrate·niacin 병용 시작·중단 시 INR 재확인
+* **cholestyramine** <mark style="color:blue;">\[퀘스트란]</mark> - 물·음료에 잘 섞어 복용(마른 가루 금지); 다른 경구약은 최소 1시간 전 또는 4\~6시간 후 복용
+* **주사제** - <mark style="color:blue;">\[레파타]</mark>·<mark style="color:blue;">\[프랄런트]</mark>는 교육 후 자가주사 가능; <mark style="color:blue;">\[렉비오]</mark>는 의료진이 최초, 3개월 후, 이후 6개월마다 투여하며 다음 투여일 안내
+* **복용 누락** - 두 배로 복용하지 않고 약제별 안내에 따름
+* **재진 기준**
+  * 설명되지 않는 근육통·근력 저하·진한 갈색뇨, 피로·식욕 부진·복통·황달(간 기능 이상), 등으로 뻗치는 심한 복통(급성 췌장염)은 즉시 내원
+  * 시작·변경 4\~12주에 지질 검사 후 치료 조정, 목표 미달 시 3개월을 기다리지 않음(ACS 등은 더 이른 계획)
 
 ***
 
-## <mark style="color:green;">참고문헌</mark>
+## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
-### 임상 근거
+### <mark style="color:orange;">임상 근거</mark>
 
 * 한국지질·동맥경화학회. **이상지질혈증 진료지침 2026**. 국내 위험군·치료목표·위험강화인자·약제 및 모니터링 기준. [학회 원문](https://lipid.or.kr/reference/guideline.php?boardid=guideline\&idx=1456\&mode=view)
 * ACC/AHA et al. **2026 Guideline on the Management of Dyslipidemia**. PREVENT-ASCVD, Lp(a), CAC 및 위험도별 치료. [AHA 지침 자료](https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia)
@@ -888,7 +873,7 @@ _<mark style="color:$info;">Ref. 건강보험심사평가원. 고지혈증치료
 * Cholesterol Treatment Trialists’ Collaboration. **Efficacy and safety of statin therapy in older people**. Lancet. 2019;393:407–415. [PubMed](https://pubmed.ncbi.nlm.nih.gov/30712900/)
 * 심장대사증후군학회. **대사증후군 팩트시트 2026**. 국내 대사증후군 역학 자료. [학회 자료](https://www.kscms.org/Fact-sheet)
 
-### 허가·급여 확인 자료
+### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * 식품의약품안전처. **의약품안전나라 — 의약품 품목허가정보**. 국내 제품별 적응증·용법·금기 및 허가 상태. [의약품안전나라](https://nedrug.mfds.go.kr/index)
 * 건강보험심사평가원. **약제 급여기준 및 약제급여평가 자료**. Evolocumab 등 약제별 인정 대상·치료 반응 요건과 급여평가 자료. [고지혈증치료제 일반원칙](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20140301\&mtgMtrRegSno=4\&sno=1) · [Evolocumab 고시](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240301\&mtgMtrRegSno=0004\&sno=1)
@@ -898,7 +883,7 @@ _<mark style="color:$info;">Ref. 건강보험심사평가원. 고지혈증치료
 
 ***
 
-### <mark style="color:blue;">환자 안내서</mark>
+## <mark style="color:blue;">환자 안내서</mark>
 
 {% hint style="info" %}
 **이상지질혈증, 증상이 없어도 관리가 필요합니다**
@@ -925,12 +910,18 @@ _<mark style="color:$info;">Ref. 건강보험심사평가원. 고지혈증치료
 * 콜레스테롤 약(statin 등)은 **평생 꾸준히 복용하는 것이 원칙**인 경우가 많습니다. 수치가 좋아졌다고 임의로 중단하지 마십시오.
 * 저녁 복용이 권장되는 약과 시간에 상관없이 복용 가능한 약이 있으니, 처방받은 방법대로 매일 같은 시간에 복용하십시오.
 * 자몽이나 자몽 주스는 일부 콜레스테롤 약과 상호작용할 수 있으니 많이 섭취하지 않도록 주의하십시오.
+* 항생제나 무좀약(항진균제), 면역억제제 등 새 약을 처방받을 때는 콜레스테롤 약을 복용 중이라고 반드시 알리십시오. 임의로 양을 늘리거나 다른 스타틴과 함께 먹지 마십시오.
+* 복용을 잊었다고 두 배로 먹지 마십시오.
+* **서방정**(레스콜엑스엘 등)은 쪼개거나 씹지 말고 통째로 삼키십시오.
+* **리피딜슈프라**는 식사 직후에 복용하십시오. 와파린을 함께 복용하면 INR 검사 일정을 확인하십시오.
+* **퀘스트란**은 물이나 음료에 잘 섞어 드십시오. 다른 약은 최소 1시간 먼저 먹거나 4\~6시간 뒤에 드십시오.
+* **레파타·프랄런트**는 교육받은 방법대로 스스로 주사할 수 있습니다. **렉비오**는 병원에서 맞으며, 첫 주사 3개월 후와 이후 6개월마다 맞으므로 다음 날짜를 확인하십시오.
 * 임신을 계획하거나 임신이 확인되면 즉시 의료진에게 알리십시오. Statin은 임신·수유 중 사용하지 않습니다.
 * 중성지방이 매우 높다면 일반 식단과 다른 지방 제한이 필요할 수 있으므로 영양 상담을 받으십시오. 건강보조식품으로 처방약을 대신하지 마십시오.
 
 #### <mark style="color:$primary;">이럴 때는 즉시 병원을 방문하세요</mark>
 
-* 원인 없이 심한 **근육통이나 힘이 빠지는 느낌**이 들 때, 소변 색이 진해질 때
+* 원인 없이 심한 **근육통이나 힘이 빠지는 느낌**이 들 때, 소변 색이 진해지거나 소변량이 줄 때(심하면 약을 중단하고 응급실로 가십시오)
 * 피로감·입맛 저하·복통·눈이나 피부가 노랗게 변하는 증상(황달)이 나타날 때
 * 등으로 뻗치는 심한 복통이 있을 때 - 특히 중성지방이 매우 높다고 들으신 경우
 * 갑작스러운 가슴 통증, 팔·턱으로 퍼지는 통증, 편측 마비나 언어 장애가 생길 때 - 즉시 119
