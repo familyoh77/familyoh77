@@ -79,11 +79,11 @@ flowchart TD
 <tr><td>Nitrate·NO 공여제(nicorandil 등) 또는 riociguat + PDE5 억제제(sildenafil 등)</td><td>중증 저혈압</td><td>-</td><td>병용금기</td></tr>
 <tr><td>opioid + benzodiazepine/Z-drug/가바펜티노이드</td><td>호흡억제, 과도한 진정</td><td>고령, 호흡기질환, 다른 중추신경 억제제 병용</td><td>병용 최소화; 불가피 시 최소 유효용량·모니터링</td></tr>
 <tr><td>QT 연장 약물의 중복</td><td>Torsades de pointes</td><td>저칼륨·저마그네슘혈증, 서맥, 구조적 심질환</td><td>중복 처방 회피; 전해질 교정, 필요시 ECG 확인</td></tr>
-<tr><td>MAOI·linezolid·정맥 methylene blue + serotonergic 약물(SSRI/SNRI/tramadol 등)</td><td>세로토닌 증후군</td><td>-</td><td>통상 회피·금기 및 약물별 휴약기간 확인. Linezolid·정맥 methylene blue가 응급으로 필요하면 대체 가능성·감염 위험을 평가하고 serotonergic 약물 중단과 감시를 전문진료와 결정</td></tr>
+<tr><td>MAO 억제제·linezolid·정맥 methylene blue + serotonergic 약물(SSRI/SNRI/tramadol 등)</td><td>세로토닌 증후군</td><td>-</td><td>통상 회피·금기 및 약물별 휴약기간 확인. Linezolid·정맥 methylene blue가 응급으로 필요하면 대체 가능성·감염 위험을 평가하고 serotonergic 약물 중단과 감시를 전문진료와 결정</td></tr>
 <tr><td>ACE 억제제/ARB + 이뇨제 + NSAID (triple whammy)</td><td>급성 신손상</td><td>탈수, 고령, 기존 신기능 저하</td><td>가능한 한 회피; 불가피 시 체액 상태에 맞춘 탈수 예방과 creatinine·K 추적; 심부전·신부전 환자에게 일률적으로 음료량을 늘리지 않음</td></tr>
 <tr><td>RAAS 억제제/MRA + 칼륨제제·칼륨 대체소금·trimethoprim</td><td>고칼륨혈증</td><td>신기능 저하</td><td>병용 시 혈중 K 모니터링</td></tr>
 <tr><td>β차단제 + verapamil/diltiazem</td><td>서맥, 방실차단, 심부전 악화</td><td>기존 전도장애·심부전</td><td>서맥·전도장애 또는 HFrEF에서는 회피; 선택적 적응증으로 불가피하면 심장 전문진료와 ECG·심박수·혈압 추적</td></tr>
-<tr><td>Warfarin + TMP-SMX·metronidazole·azole 항진균제 등</td><td>INR 상승·출혈; rifampicin 등 유도제는 INR 저하 가능</td><td>감염·섭취 저하·다약제</td><td>추가·중단 시 INR를 조기에 재확인하고 이후 안정될 때까지 추적; 조정 시점·용량은 환자별 결정</td></tr>
+<tr><td>Warfarin + TMP/SMX·metronidazole·azole 항진균제 등</td><td>INR 상승·출혈; rifampicin 등 유도제는 INR 저하 가능</td><td>감염·섭취 저하·다약제</td><td>추가·중단 시 INR를 조기에 재확인하고 이후 안정될 때까지 추적; 조정 시점·용량은 환자별 결정</td></tr>
 <tr><td>항응고제/항혈소판제 + NSAID, 또는 불필요한 항혈전제 중복</td><td>위장관·기타 출혈</td><td>고령, 궤양 병력, CKD</td><td>중복 적응증과 기간을 확인하고 NSAID 회피·대체; PPI가 모든 출혈 위험을 없애지는 않음</td></tr>
 <tr><td>ACE 억제제 + sacubitril/valsartan</td><td>혈관부종</td><td>이전 ACE 억제제 관련 혈관부종</td><td>병용금기; 양방향 전환 시 최소 36시간 간격. Sacubitril/valsartan에는 ARB가 포함되므로 별도 ARB도 중복하지 않음</td></tr>
 <tr><td>Cholinesterase 억제제(donepezil 등) + β차단제/verapamil·diltiazem/digoxin 등</td><td>서맥·방실차단·실신</td><td>고령, 기존 전도장애, 원인 불명 낙상·실신</td><td>일률적 병용금기로 취급하지 않고 적응증·기저 맥박·전도장애와 병용약을 검토. 시작·증량 시 맥박·증상을 추적하고 위험요인이나 증상이 있으면 ECG 확인; 실신·심한 서맥은 Red Flags에 따라 평가. 033·215장 참조</td></tr>
@@ -99,7 +99,7 @@ flowchart TD
 <tr><td>Nirmatrelvir/ritonavir + salmeterol(흡입 복합제 포함)</td><td>QT 연장·빈맥·심계항진</td><td>부정맥·심혈관질환</td><td>병용 회피 및 국내 DUR 확인. 흡입제라는 이유로 제외하지 않으며, 호흡기 유지치료를 끊어 방치하지 않고 대체 항바이러스제 또는 흡입제 변경을 결정</td></tr>
 <tr><td>Valproate + lamotrigine</td><td>Lamotrigine 노출 증가·중증 피부반응</td><td>높은 초기용량·빠른 증량</td><td>병용용 초기용량·증량표를 적용; valproate 추가·중단 때에도 재조정. 새 발진은 신속히 평가하고 점막 병변·수포·발열 동반 시 즉각 조치</td></tr>
 <tr><td>에스트로겐 함유 피임제 + lamotrigine</td><td>피임제 복용 중 lamotrigine 효과 감소; 중단·휴약기에 lamotrigine 독성 증가 가능</td><td>발작 조절이 불안정하거나 피임제 변경 시</td><td>시작·중단·휴약기 변화를 확인하고 신경과·정신건강 전문진료와 용량·피임법을 조정. 임의 증량이나 휴약기만의 용량 변경을 피함</td></tr>
-<tr><td>Sulfonylurea + fluconazole/TMP-SMX/일부 quinolone</td><td>저혈당</td><td>고령, CKD, 식사량 감소</td><td>혈당 추적 강화, 대체 항감염제 또는 혈당강하제 감량 검토. 의식 저하·경련 등 중증 저혈당은 즉각 조치</td></tr>
+<tr><td>Sulfonylurea + fluconazole/TMP/SMX/일부 quinolone</td><td>저혈당</td><td>고령, CKD, 식사량 감소</td><td>혈당 추적 강화, 대체 항감염제 또는 혈당강하제 감량 검토. 의식 저하·경련 등 중증 저혈당은 즉각 조치</td></tr>
 <tr><td>Colchicine + statin/fibrate</td><td>근육병증·횡문근융해증</td><td>고령, CKD, 추가 CYP3A/P-gp 억제제</td><td>필요성·증상 및 신기능 평가; CYP3A 영향이 적은 statin도 예외가 아님. 증상 발생 시 CK·신기능 등 확인</td></tr>
 <tr><td>Nirmatrelvir/ritonavir + mavacamten</td><td>Mavacamten 노출 증가·심부전</td><td>폐색성 비대심장근육병증 치료 중</td><td>2026 국내 코로나19 관리자료의 병용금기 성분에 포함. 대체 항바이러스 치료를 우선 검토하고, 복용 보류·재개는 심장 전문진료와 결정. 팍스로비드 종료 직후 임의 재개하지 않음</td></tr></tbody></table>
 
@@ -201,10 +201,10 @@ flowchart TD
 
 ### <mark style="color:orange;">세로토닌 독성</mark>
 
-* MAOI, linezolid, methylene blue와 serotonergic 약물의 병용이 고위험 조합의 핵심
+* MAO 억제제, linezolid, methylene blue와 serotonergic 약물의 병용이 고위험 조합의 핵심
 * SSRI/SNRI/TCA와 tramadol·dextromethorphan 등의 병용도 위험을 높일 수 있음
 
-* 정신과적 MAOI와 항우울제의 **전환 방향·성분별 휴약기간**을 확인함. 비가역적 MAOI 중단 후 serotonergic 항우울제 시작은 통상 최소 14일, fluoxetine 중단 후 정신과적 MAOI 시작은 최소 5주가 필요함. 다른 항우울제에서 MAOI로 전환할 때에는 성분별 허가사항을 적용하며 모든 전환·linezolid 상황에 일률적으로 14일을 적용하지 않음
+* 정신과적 MAO 억제제와 항우울제의 **전환 방향·성분별 휴약기간**을 확인함. 비가역적 MAO 억제제 중단 후 serotonergic 항우울제 시작은 통상 최소 14일, fluoxetine 중단 후 정신과적 MAO 억제제 시작은 최소 5주가 필요함. 다른 항우울제에서 MAO 억제제로 전환할 때에는 성분별 허가사항을 적용하며 모든 전환·linezolid 상황에 일률적으로 14일을 적용하지 않음
 * Linezolid·정맥 methylene blue 응급 투여는 적절한 대안이 없는 상황에서 감염·중독 치료의 긴급성을 함께 판단함. 고위험 병용을 재평가 없이 지속하거나 필요한 응급치료를 기계적인 휴약기간 때문에 지연하지 않음
 
 ### <mark style="color:orange;">출혈</mark>
@@ -220,9 +220,9 @@ flowchart TD
 
 ### <mark style="color:orange;">저혈당·근육독성·골수억제</mark>
 
-* Sulfonylurea(glimepiride 등) 복용 중 fluconazole·TMP-SMX·일부 quinolone 등 항감염제를 추가하면 저혈당 위험을 재평가함. 고령·CKD·섭취 저하에서 혈당 확인을 강화하고 대체 항균제 또는 혈당강하제의 일시 감량을 검토함
+* Sulfonylurea(glimepiride 등) 복용 중 fluconazole·TMP/SMX·일부 quinolone 등 항감염제를 추가하면 저혈당 위험을 재평가함. 고령·CKD·섭취 저하에서 혈당 확인을 강화하고 대체 항균제 또는 혈당강하제의 일시 감량을 검토함
 * Colchicine과 statin·fibrate 병용 시 근육병증 위험을 평가함. Pravastatin·rosuvastatin처럼 CYP3A 영향이 적은 statin도 이 위험에서 제외되지 않으며, 근육통·심한 위약·짙은 소변이 생기면 CK·신기능 등을 확인함
-* 저용량 주 1회 MTX에서도 TMP-SMX·trimethoprim은 원칙적으로 회피함. 불가피한 노출 후 CBC 추적 기간은 전문진료와 결정하며, 국외 SPS는 지연 골수억제 사례에 근거하여 통상 검사 외 추가 CBC 감시를 최소 2개월 고려하도록 제시함
+* 저용량 주 1회 MTX에서도 TMP/SMX·trimethoprim은 원칙적으로 회피함. 불가피한 노출 후 CBC 추적 기간은 전문진료와 결정하며, 국외 SPS는 지연 골수억제 사례에 근거하여 통상 검사 외 추가 CBC 감시를 최소 2개월 고려하도록 제시함
 * MTX와 NSAID·penicillin·PPI의 상호작용은 고용량 MTX·신장애에서 특히 문제됨. 저용량 MTX의 전문진료하 NSAID 병용이나 항혈소판용 aspirin을 모두 금기로 묶지 않으며, 일반약 NSAID의 임의 추가를 피하고 CBC·신기능 및 독성 증상을 확인함
 
 ### <mark style="color:orange;">저혈압·서맥·전도장애</mark>
@@ -270,17 +270,19 @@ DUR은 병용·연령·임부금기, 중복, 용량·투여기간 주의 등 다
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* 다른 병원 처방약, 일반약·감기약, 영양제·한약, 흡입제·주사제를 포함한 전체 약 목록을 진료 때마다 보여주도록 안내
-* 새 약을 시작할 때뿐 아니라 기존 약을 끊거나 금연·흡연을 재개할 때에도 상호작용 확인이 필요함
-* 약을 몇 시간 띄워 먹는 방법으로 모든 상호작용이 해결되지는 않음. 필요한 복용 간격·일시 중단·재개 시점은 약별로 안내받도록 함
-* 심한 졸림·호흡곤란·실신·출혈·발열과 피부 벗겨짐·심한 근력 저하가 생기면 즉시 진료. 복약 후 새 구강궤양·인후통·멍도 신속히 알리도록 함
-* 필수약을 임의 중단하거나 줄이지 않고, 의사가 작성한 보류·감량·재개 계획을 따르도록 안내
+* **전체 약 확인** - 다른 병원 처방약, 일반약·감기약, 영양제·한약, 흡입제·주사제를 포함한 약 목록을 진료 때마다 보여주도록 안내
+* **상호작용 확인 시점** - 새 약을 시작할 때뿐 아니라 기존 약을 끊거나 금연·흡연을 재개할 때에도 필요
+* **복용 간격** - 몇 시간 띄워 먹는 방법으로 모든 상호작용이 해결되지 않음; 필요한 간격·일시 중단·재개 시점은 약별로 안내
+* **필수약** - 임의로 중단하거나 줄이지 않고 의사가 작성한 보류·감량·재개 계획을 따름
+* **재진 기준**
+  * 즉시 : 심한 졸림·호흡곤란·실신·출혈·의식 저하, 발열과 피부 벗겨짐·점막 병변, 심한 근력 저하
+  * 당일 : 복약 후 새로 생긴 구강궤양·인후통·멍
 
 ***
 
 ## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
-### <mark style="color:$info;">임상 근거</mark>
+### <mark style="color:orange;">임상 근거</mark>
 
 * [Medsafe. Donepezil: Syncope, Heart Block and Beta-adrenergic Blockade. 2013.](https://medsafe.govt.nz/profs/PUArticles/Sept2013Donepezil.htm) — β차단제·diltiazem 병용과 서맥·실신·전도장애 감시
 * [FDA. Examples of Drugs that Interact with CYP Enzymes and Transporter Systems](https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems) — 효소 억제·유도 강도와 수송체 분류
@@ -293,7 +295,7 @@ DUR은 병용·연령·임부금기, 중복, 용량·투여기간 주의 등 다
 * [MHRA. GLP-1 medicines for weight loss and diabetes: what you need to know.](https://www.gov.uk/government/publications/glp-1-medicines-for-weight-loss-and-diabetes-what-you-need-to-know/glp-1-medicines-for-weight-loss-and-diabetes-what-you-need-to-know) — tirzepatide와 경구피임제; 시작·매 증량 후 4주 추가 피임
 * [KSSMA Guideline on Erectile Dysfunction. World J Mens Health. 2013;31:83–102](https://wjmh.org/DOIx.php?id=10.5534/wjmh.2013.31.2.83) — nitrate·nicorandil과 PDE5 억제제 병용금기 및 회피 간격
 
-### <mark style="color:$info;">허가·급여 확인 자료</mark>
+### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처 의약품안전나라](https://nedrug.mfds.go.kr/) — 국내 제품별 최신 허가사항·DUR 확인. 주요 확인 품목: 팍스로비드정(202302166), 콜킨정(198801219), 이뮤란정(199203272), 페브릭정80밀리그램(200904445), 씬지록신정75마이크로그램(201706147), 돔페리움엠정(201207597), 케렌디아정40밀리그램(202601915), 티자리드정1밀리그람(201001737), 마운자로바이알주2.5밀리그램/0.5밀리리터(202503264). 국외 감량표를 국내 제품에 자동 적용하지 않음
 * [건강보험심사평가원 DUR](https://www.hira.or.kr/ra/medi/form.do?pgmid=HIRAA030029000000) — 국내 병용금기·주의 정보
@@ -308,7 +310,7 @@ DUR은 병용·연령·임부금기, 중복, 용량·투여기간 주의 등 다
 * [Ciprofloxacin prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0) — 다가 양이온에 의한 흡수 감소; 국외 허가자료
 * [Sporanox capsules prescribing information](https://www.janssenlabels.com/package-insert/product-monograph/prescribing-information/SPORANOX-Capsules-pi.pdf) — 위산도 감소에 따른 itraconazole 캡슐 흡수 저하; 국외 허가자료
 * [Microgynon 30 SmPC](https://www.medicines.org.uk/emc/product/1130/smpc) — 효소 유도제와 피임 효과 감소; 국외 허가자료
-* [Fluoxetine prescribing information](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a9ed97dd-8041-4a02-889c-dcb8b2805f36) — MAOI 전환 방향별 휴약기간과 linezolid·정맥 methylene blue 응급 병용 관리; 국외 허가자료
+* [Fluoxetine prescribing information](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a9ed97dd-8041-4a02-889c-dcb8b2805f36) — MAO 억제제 전환 방향별 휴약기간과 linezolid·정맥 methylene blue 응급 병용 관리; 국외 허가자료
 * [Levothyroxine prescribing information](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=46bc9ab7-7251-490e-b16a-56200d6f26b4) — 칼슘·철 제제와의 복용 간격; 국외 허가자료
 
 {% hint style="info" %}
@@ -318,14 +320,14 @@ DUR은 병용·연령·임부금기, 중복, 용량·투여기간 주의 등 다
 
 ***
 
-## <mark style="color:green;">환자 안내서</mark>
+## <mark style="color:blue;">환자 안내서</mark>
 
-### 여러 약을 함께 복용할 때
+#### <mark style="color:$primary;">여러 약을 함께 복용할 때</mark>
 
 약끼리 서로 영향을 주면 약효가 약해지거나 부작용이 심해질 수 있습니다. 짧게 먹는 항생제·감기약·코로나19 치료제도 해당합니다. 처방약뿐 아니라 영양제·한약과 흡입제·주사제까지 의료진에게 알려주세요.
 
-* 약을 새로 받거나 끊을 때에는 기존 약과 함께 사용해도 되는지 확인하세요. 처방된 필수약은 임의로 끊지 마세요.
+* 약을 새로 받거나 끊을 때에는 기존 약과 함께 사용해도 되는지 확인하세요. 처방된 필수약은 임의로 끊지 말고, 잠시 쉬거나 줄이거나 다시 시작하는 날짜는 의사가 적어 준 계획을 따르세요. 담배를 끊거나 다시 피울 때도 약효가 달라질 수 있으니 알려주세요.
 * 일부 약은 시간을 띄워 복용해야 하지만, 함께 먹으면 안 되는 약은 시간만 나누어도 위험할 수 있습니다.
 * 깨우기 어려울 만큼 졸리거나 숨이 느려질 때, 실신·심한 출혈·의식 저하가 있으면 즉시 119 또는 응급실의 도움을 받으세요. 심한 발진에 입안이 헐거나 물집·피부 벗겨짐·열이 동반될 때에도 즉시 진료받으세요.
-* 약을 먹은 뒤 새 입안 궤양·인후통·멍, 심한 근육통·위약·짙은 소변이 생기면 신속히 의료진에게 알리세요.
+* 약을 먹은 뒤 새 입안 궤양·인후통·멍, 심한 근육통·위약·짙은 소변이 생기면 당일 의료진에게 알리세요. 힘이 심하게 빠지면 즉시 진료받으세요.
 * 발기부전약을 복용한 뒤 흉통이 생기면 니트로글리세린을 스스로 사용하지 말고 즉시 응급 진료를 받으세요. 마지막 복용 약과 시간을 반드시 알려주세요.
