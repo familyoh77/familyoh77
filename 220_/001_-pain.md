@@ -401,7 +401,7 @@ flowchart TD
 * 12세 미만 소아 및 18세 미만 환자의 편도절제술·아데노이드절제술 후 통증 관리에는 투여 금기
 * 발작 역치 저하·세로토닌 증후군 주의 - 경련 발생 위험이 있으므로 고령이나 간/신기능 저하자에서는 감량
   * 경도\~중등도 간·신기능 저하에서는 용량·투여간격을 개별 조정; 중증 신장애·간장애는 금기
-  * MAOI(MAO-B 억제제 포함) 병용 및 중단 후 14일 이내 투여는 금기
+  * MAO 억제제(MAO-B 억제제 포함) 병용 및 중단 후 14일 이내 투여는 금기
   * SSRI, SNRI, TCA 등 다른 serotonergic 약물 병용 시 serotonin syndrome 및 발작 위험 증가
   * bupropion(금연약 포함)은 발작 역치를 낮추고 CYP2D6를 억제하여 tramadol 노출을 높이는 반면, 활성대사체 M1 생성을 줄일 수 있음. 진통 효과 저하와 발작 등 이상반응 위험을 함께 평가하고 대체 진통제를 우선 검토함. 병용 또는 bupropion 중단이 필요한 경우 용량·반응·호흡 및 진정 상태를 재평가함(☞ [흡연](../230_/190_-smoking.md))
   * 조루 치료제 dapoxetine([프릴리지](https://www.health.kr/drug/2009090700540))은 tramadol과 병용 금기임. tramadol 중단 후 최소 14일이 지난 뒤 dapoxetine을 사용하고, dapoxetine 중단 후에는 최소 7일이 지난 뒤 tramadol을 사용함. 일반적인 항우울제 병용 주의만으로 대체하지 않으며 제품별 전환 간격을 적용(☞ [성기능장애](../227_/132_-sexual-dysfunction.md))
@@ -437,7 +437,7 @@ flowchart TD
   * neuropathic component가 동반된 경우에도 원인 질환별 근거를 고려
 * 장점 : 기존 opioid에 비하여 위장관 부작용(구역, 변비)이 적음
 * 부작용 : 어지럼, 구역, 두통, 졸음
-* 주의 : MAOI 병용 금기; SSRI/SNRI 병용 시 serotonin syndrome 위험
+* 주의 : MAO 억제제 병용 금기; SSRI/SNRI 병용 시 serotonin syndrome 위험
 * 용법 : 서방형 50 ㎎ bid로 시작, 1일 2회 투여를 유지하면서 3일 간격으로 1회량을 50 ㎎씩 증량 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">뉴신타 서방</mark>](https://www.health.kr/drug/2016061300034)<mark style="color:blue;">]</mark>; 500 ㎎/d 초과는 연구되지 않아 권장하지 않음. 비암성 통증 급여 인정 용량 300 ㎎/d와 구분
 
 #### <mark style="color:$primary;">Hydromorphone</mark>
@@ -609,7 +609,7 @@ flowchart TD
   * 대처 : 저용량으로 시작, 취침 시 복용
   * 고령 또는 심혈관질환·전도장애 위험이 있으면 제품별 금기를 먼저 확인하고, 투여 가능한 환자에서 투여 전 ECG를 고려하며 혈압/맥박을 모니터링
 * 주의 : 고령, 심질환·전도장애 위험, 심한 위장 기능 장애 등. 금기와 단순 주의를 구분하여 제품별 허가사항 확인
-* amitriptyline 금기 : 심근경색 회복 초기, 녹내장, 전립선비대 등 배뇨장애, 부정맥, 급성 섬망, 중추신경억제제·알코올 급성 중독, 대뇌손상·무과립구증, MAOI 투여 중인 환자 등
+* amitriptyline 금기 : 심근경색 회복 초기, 녹내장, 전립선비대 등 배뇨장애, 부정맥, 급성 섬망, 중추신경억제제·알코올 급성 중독, 대뇌손상·무과립구증, MAO 억제제 투여 중인 환자 등
 * 항콜린작용이 있는 amitriptyline 등 TCA와 고형 potassium citrate 서방정<mark style="color:blue;">\[</mark>[<mark style="color:blue;">유로시트라케이</mark>](https://health.kr/drug/A11AOOOOO9528)<mark style="color:blue;">]</mark>의 병용은 해당 칼륨 제제 허가상 금기임. 위장관 정체·점막 손상 위험이 있으므로 결석 예방약을 함께 확인하며, 이 제한을 모든 액상 칼륨 제제에 일률적으로 확대하지 않음
 * 용량 : 저용량으로 시작(고령에서는 ½ 용량으로 시작); 1주 간격으로 증량
 * amitriptyline : 항콜린 작용이 가장 큼; 10\~25 ㎎ hs로 시작하여 1주 간격으로 효과·내약성에 따라 증량 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에트라빌</mark>](https://www.health.kr/drug/A11A0570B0082)<mark style="color:blue;">]</mark>; 통증에 대한 허가 외 용법이며, [우울증](../221_/027_-depression.md)의 치료 용량은 해당 장 참조
@@ -623,7 +623,7 @@ flowchart TD
   * 고령·심혈관질환 위험이 높으면 duloxetine 등 SNRI 우선 고려
 * duloxetine
   * 통증 적응증 : 당뇨병성 말초신경병증성 통증, 섬유근육통, NSAID에 반응이 적절하지 않은 골관절염 통증
-  * 금기 : 간질환, 중증 신장애(CrCl ＜30 ㎖/min) 및 투석이 필요한 말기 신질환. 조절되지 않는 고혈압·조절되지 않는 협우각 녹내장·MAOI 병용 등도 금기이며, 다른 SNRI/SSRI에 일률 적용하지 않음
+  * 금기 : 간질환, 중증 신장애(CrCl ＜30 ㎖/min) 및 투석이 필요한 말기 신질환. 조절되지 않는 고혈압·조절되지 않는 협우각 녹내장·MAO 억제제 병용 등도 금기이며, 다른 SNRI/SSRI에 일률 적용하지 않음
     * fluvoxamine 등 강력한 CYP1A2 저해제와 병용하지 않음. 경구·전신 ciprofloxacin도 CYP1A2를 억제하여 duloxetine 노출을 증가시킬 수 있으므로 병용을 피하고 항생제 대안을 검토. 점안·점이제는 전신제와 구분하여 해당 제품의 허가사항 확인
   * 당뇨병성 말초신경병증성 통증 : 60 ㎎ qd. 내약성이 우려되면 저용량으로 시작하여 증량; 60 ㎎/d 초과의 추가 이득은 입증되지 않았고 내약성이 감소함 <mark style="color:blue;">\[</mark>[듀로셉톨](https://www.health.kr/drug/2014063000024)<mark style="color:blue;">]</mark>
   * 섬유근육통 및 NSAID에 반응이 적절하지 않은 골관절염 통증 : [30](https://www.health.kr/drug/2014050900005) ㎎ qd ×1주 → [60](https://www.health.kr/drug/2014050900006) ㎎ qd
@@ -718,7 +718,7 @@ flowchart TD
 * methocarbamol : 1.5\~2.25 g/d #3 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">메토카르바몰정</mark>](https://www.health.kr/drug/A11A3180A0080)<mark style="color:blue;">]</mark>
 * cyclobenzaprine : 서방형 15\~30 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">본렉스이알</mark>](https://www.health.kr/drug/2009071505791)<mark style="color:blue;">]</mark>
   * 2\~3주 이상 장기 투여하지 않음, 고령자·간장애 환자 투여 금기
-  * MAOI 투여 중 또는 중단 후 14일 이내, 심근경색 회복기, 부정맥·심차단·심전도장애, 울혈성 심부전, 갑상선기능항진증에서도 금기
+  * MAO 억제제 투여 중 또는 중단 후 14일 이내, 심근경색 회복기, 부정맥·심차단·심전도장애, 울혈성 심부전, 갑상선기능항진증에서도 금기
   * SSRI/SNRI·TCA·tramadol 등 세로토닌성 약물 병용 시 세로토닌 증후군 및 중추신경계 부작용에 주의
 
 ### <mark style="color:orange;">스테로이드</mark>
@@ -911,7 +911,7 @@ flowchart TD
 
 * 품목별 허가상 금기, DUR 병용 금기 및 임상적 고위험 병용을 구분하여 표시
 
-<table data-search="false"><thead><tr><th width="151">약물군</th><th>병용 주의/금기 약물</th><th>주요 위험</th><th>임상적 대처 방안</th></tr></thead><tbody><tr><td><strong>acetaminophen</strong></td><td>삼환계 항우울제(TCA), 바르비탈계 약물</td><td>투여 금기</td><td>acetaminophen 단일제 대부분에 해당; 투여하지 않음</td></tr><tr><td><strong>tizanidine</strong></td><td>ciprofloxacin, fluvoxamine</td><td>노출 증가에 따른 심한 저혈압·진정</td><td>병용 금기; 다른 근이완제 또는 병용약 대안 검토</td></tr><tr><td><strong>duloxetine</strong></td><td>ciprofloxacin(경구·전신제), fluvoxamine</td><td>CYP1A2 억제로 duloxetine 노출 증가</td><td>병용 회피·항생제 대안 검토. fluvoxamine 등 강력한 CYP1A2 저해제는 병용하지 않음</td></tr><tr><td><strong>ketoprofen</strong><br>(경구·주사제)</td><td>ciprofloxacin(경구·전신제)</td><td>DUR 병용 금기 조합</td><td>병용하지 않음. 피부 외용제·점안·점이제는 제품·제형별 허가사항과 DUR 범위 별도 확인</td></tr><tr><td><strong>celecoxib</strong></td><td>fluconazole</td><td>CYP2C9 억제로 celecoxib 노출 증가</td><td>병용 시작 시 권장용량의 절반 투여; 이상반응 관찰</td></tr><tr><td><strong>fentanyl</strong></td><td>fluconazole</td><td>제거 지연·농도 상승에 따른 호흡억제 위험</td><td>대안·감량 및 호흡·진정 감시를 개별 판단; 모든 opioid에 일괄 금기로 적용하지 않음</td></tr><tr><td><strong>carbamazepine</strong></td><td>fluconazole</td><td>농도 상승·독성 위험</td><td>혈중농도·임상반응을 확인하고 필요시 용량 조절</td></tr><tr><td><strong>Opioids</strong>¹⁾</td><td>Benzodiazepines</td><td>호흡 저하, 사망 위험</td><td>가급적 병용 회피; 대안이 없어 불가피하면 최소 용량·최단 기간 및 호흡·진정 감시</td></tr><tr><td><strong>tramadol</strong></td><td>SSRIs, SNRIs, TCAs</td><td>세로토닌 증후군, 발작 위험 (TCAs는 경련 역치 저하 추가)</td><td>항우울제 병용 시 세로토닌 증상 및 경련 징후 관찰</td></tr><tr><td><strong>tramadol</strong></td><td>bupropion(금연약 포함)</td><td>발작 위험 및 CYP2D6 억제에 따른 tramadol 노출 증가·M1 감소</td><td>대체 진통제 우선 검토; 병용·중단 시 효과·발작·호흡 및 진정 상태 재평가</td></tr><tr><td><strong>tramadol</strong></td><td>dapoxetine(프릴리지)</td><td>세로토닌 증후군 위험; dapoxetine 허가상 병용 금기</td><td>병용하지 않음. tramadol 중단 후 dapoxetine 시작까지 최소 14일, dapoxetine 중단 후 tramadol 시작까지 최소 7일</td></tr><tr><td><strong>tramadol</strong></td><td>MAOIs<br>MAO-B 억제제 포함</td><td>세로토닌 증후군, 고혈압 위기</td><td>병용 금기. MAOI 중단 후 최소 14일 경과 후 사용</td></tr><tr><td><strong>항콜린성 TCA</strong></td><td>고형 potassium citrate 서방정(유로시트라케이)</td><td>위장관 정체·점막 손상; 해당 칼륨 제제 허가상 금기</td><td>병용하지 않고 대안 검토. 제형별 허가사항을 구분</td></tr><tr><td><strong>NSAIDs</strong></td><td>warfarin</td><td>위장관 출혈 위험 (INR 변화 여부와 무관)</td><td>NSAID 회피·대안 검토 우선; 불가피하면 PPI 등 위장 보호와 출혈 감시·INR 추적</td></tr><tr><td><strong>NSAIDs</strong></td><td>DOAC²⁾</td><td>위장관 출혈 위험</td><td>NSAID 회피·대안 검토 우선; 불가피하면 위장 보호·출혈 감시. DOAC는 routine INR 추적 대상 아님</td></tr><tr><td><strong>NSAIDs</strong></td><td>스테로이드</td><td>위궤양/천공 위험</td><td>가능한 한 병용 회피가 우선; 불가피 시 위장관 위험 재평가 후 PPI 예방 및 최소 용량·최단 기간 병용</td></tr><tr><td><strong>NSAIDs</strong></td><td>ACEI/ARB + Diuretics (Triple Whammy³⁾)</td><td>급성 신손상</td><td>신기능(eGFR) 및 혈압 모니터링 필수. 3제 병용은 가급적 회피</td></tr><tr><td><strong>NSAIDs</strong></td><td>저용량 aspirin</td><td>심혈관 보호 효과 감소 (ibuprofen에서 특히 문제)</td><td>가급적 병용 회피. 속방형 저용량 aspirin 81 ㎎과 단회 ibuprofen 400 ㎎ 자료의 30분/8시간 간격은 본문 참조; 장용 aspirin·반복 투여에 일률 적용하지 않음</td></tr><tr><td><strong>Gabapentinoid</strong></td><td>Opioids</td><td>과도한 진정, 호흡 억제</td><td>각각의 시작 용량을 평소보다 감량</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="151">약물군</th><th>병용 주의/금기 약물</th><th>주요 위험</th><th>임상적 대처 방안</th></tr></thead><tbody><tr><td><strong>acetaminophen</strong></td><td>삼환계 항우울제(TCA), 바르비탈계 약물</td><td>투여 금기</td><td>acetaminophen 단일제 대부분에 해당; 투여하지 않음</td></tr><tr><td><strong>tizanidine</strong></td><td>ciprofloxacin, fluvoxamine</td><td>노출 증가에 따른 심한 저혈압·진정</td><td>병용 금기; 다른 근이완제 또는 병용약 대안 검토</td></tr><tr><td><strong>duloxetine</strong></td><td>ciprofloxacin(경구·전신제), fluvoxamine</td><td>CYP1A2 억제로 duloxetine 노출 증가</td><td>병용 회피·항생제 대안 검토. fluvoxamine 등 강력한 CYP1A2 저해제는 병용하지 않음</td></tr><tr><td><strong>ketoprofen</strong><br>(경구·주사제)</td><td>ciprofloxacin(경구·전신제)</td><td>DUR 병용 금기 조합</td><td>병용하지 않음. 피부 외용제·점안·점이제는 제품·제형별 허가사항과 DUR 범위 별도 확인</td></tr><tr><td><strong>celecoxib</strong></td><td>fluconazole</td><td>CYP2C9 억제로 celecoxib 노출 증가</td><td>병용 시작 시 권장용량의 절반 투여; 이상반응 관찰</td></tr><tr><td><strong>fentanyl</strong></td><td>fluconazole</td><td>제거 지연·농도 상승에 따른 호흡억제 위험</td><td>대안·감량 및 호흡·진정 감시를 개별 판단; 모든 opioid에 일괄 금기로 적용하지 않음</td></tr><tr><td><strong>carbamazepine</strong></td><td>fluconazole</td><td>농도 상승·독성 위험</td><td>혈중농도·임상반응을 확인하고 필요시 용량 조절</td></tr><tr><td><strong>Opioids</strong>¹⁾</td><td>Benzodiazepines</td><td>호흡 저하, 사망 위험</td><td>가급적 병용 회피; 대안이 없어 불가피하면 최소 용량·최단 기간 및 호흡·진정 감시</td></tr><tr><td><strong>tramadol</strong></td><td>SSRIs, SNRIs, TCAs</td><td>세로토닌 증후군, 발작 위험 (TCAs는 경련 역치 저하 추가)</td><td>항우울제 병용 시 세로토닌 증상 및 경련 징후 관찰</td></tr><tr><td><strong>tramadol</strong></td><td>bupropion(금연약 포함)</td><td>발작 위험 및 CYP2D6 억제에 따른 tramadol 노출 증가·M1 감소</td><td>대체 진통제 우선 검토; 병용·중단 시 효과·발작·호흡 및 진정 상태 재평가</td></tr><tr><td><strong>tramadol</strong></td><td>dapoxetine(프릴리지)</td><td>세로토닌 증후군 위험; dapoxetine 허가상 병용 금기</td><td>병용하지 않음. tramadol 중단 후 dapoxetine 시작까지 최소 14일, dapoxetine 중단 후 tramadol 시작까지 최소 7일</td></tr><tr><td><strong>tramadol</strong></td><td>MAO 억제제<br>MAO-B 억제제 포함</td><td>세로토닌 증후군, 고혈압 위기</td><td>병용 금기. MAO 억제제 중단 후 최소 14일 경과 후 사용</td></tr><tr><td><strong>항콜린성 TCA</strong></td><td>고형 potassium citrate 서방정(유로시트라케이)</td><td>위장관 정체·점막 손상; 해당 칼륨 제제 허가상 금기</td><td>병용하지 않고 대안 검토. 제형별 허가사항을 구분</td></tr><tr><td><strong>NSAIDs</strong></td><td>warfarin</td><td>위장관 출혈 위험 (INR 변화 여부와 무관)</td><td>NSAID 회피·대안 검토 우선; 불가피하면 PPI 등 위장 보호와 출혈 감시·INR 추적</td></tr><tr><td><strong>NSAIDs</strong></td><td>DOAC²⁾</td><td>위장관 출혈 위험</td><td>NSAID 회피·대안 검토 우선; 불가피하면 위장 보호·출혈 감시. DOAC는 routine INR 추적 대상 아님</td></tr><tr><td><strong>NSAIDs</strong></td><td>스테로이드</td><td>위궤양/천공 위험</td><td>가능한 한 병용 회피가 우선; 불가피 시 위장관 위험 재평가 후 PPI 예방 및 최소 용량·최단 기간 병용</td></tr><tr><td><strong>NSAIDs</strong></td><td>ACEI/ARB + Diuretics (Triple Whammy³⁾)</td><td>급성 신손상</td><td>신기능(eGFR) 및 혈압 모니터링 필수. 3제 병용은 가급적 회피</td></tr><tr><td><strong>NSAIDs</strong></td><td>저용량 aspirin</td><td>심혈관 보호 효과 감소 (ibuprofen에서 특히 문제)</td><td>가급적 병용 회피. 속방형 저용량 aspirin 81 ㎎과 단회 ibuprofen 400 ㎎ 자료의 30분/8시간 간격은 본문 참조; 장용 aspirin·반복 투여에 일률 적용하지 않음</td></tr><tr><td><strong>Gabapentinoid</strong></td><td>Opioids</td><td>과도한 진정, 호흡 억제</td><td>각각의 시작 용량을 평소보다 감량</td></tr></tbody></table>
 
 > _¹⁾Opioid + Benzodiazepine 조합은 중추신경계 억제를 심화시켜 치명적인 호흡 정지를 유발할 수 있음. 환자가 기존에 수면제나 불안 해소제를 복용 중인지 반드시 확인_\
 > _&#xB2;⁾DOAC : rivaroxaban, apixaban, dabigatran 등 직접 경구항응고제_\
@@ -1004,54 +1004,20 @@ _✽ 표의 상병코드는 대표 분류의 예시이며, 실제 청구 시 해
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-> **진통제 공통 주의사항**
->
-> * 정기적으로 복용하도록 처방된 약은 정해진 간격으로 복용하면 더 적은 용량으로도 잘 조절될 수 있습니다. 필요할 때만 복용하도록 처방된 약은 정해진 최대 횟수 안에서 통증이 있을 때 복용하십시오.
-> * 음주 중에는 진통제(특히 아세트아미노펜, NSAIDs) 복용을 피하십시오. 간 손상 및 위장관 출혈 위험이 높아집니다.
-> * 주치의의 지시 없이 여러 진통제를 임의로 함께 복용하지 마십시오. 같은 성분이 중복되거나 NSAID를 두 종류 이상 함께 복용하면 부작용 위험이 증가할 수 있습니다.
-
-> **NSAIDs (이부프로펜, 나프록센, 셀레콕시브 등)**
->
-> * 위장장애를 줄이기 위해 가능하면 식후 또는 음식과 함께 복용하십시오. 음식과 함께 복용해도 위장관 궤양·출혈을 완전히 예방하지는 못합니다.
-> * 부종(발·발목 붓기), 혈압 상승, 소변량 감소가 생기면 즉시 알려 주십시오.
-> * 심장 질환, 신장 질환, 위궤양 병력이 있으신 분은 진료 시 반드시 주치의에게 알려 주십시오.
-> * 탈수되었거나 잘 먹지 못하는 경우에는 복용 전 주치의에게 알려 주십시오.
-> * 임신 중에는 소염진통제를 임의로 복용하지 마십시오. 임신 20주 이후에는 태아의 신장 기능 저하와 양수 감소 위험 때문에 원칙적으로 피하며, 부루펜은 임신 말기 3개월에 사용하지 않습니다.
-> * 심근경색·뇌졸중 예방을 위해 저용량 아스피린을 복용 중이면 이부프로펜을 임의로 추가하지 마십시오.
-> * 장기 복용 시 정기적인 혈액 검사가 필요합니다.
-
-> **아세트아미노펜 (타이레놀정)**
->
-> * 성인 속방형은 일반적으로 1회 500 ㎎을 4\~6시간 간격 또는 1,000 ㎎을 6시간 간격으로 복용합니다. 하루 동안 복용한 모든 아세트아미노펜 함유 제품을 합산하여 4 g을 초과하지 마십시오. 반복·장기 사용은 3 g/d 이하를 보수적으로 권하며, 쇠약·저체중·영양불량·지속적인 과음 등이 있으면 더 적은 용량이 필요할 수 있습니다. 간경변에서는 통상 하루 2 g 이하로 제한하지만, 심한 간장애·심한 신장애는 해당 제품의 투여 금기이므로 임의로 감량하여 복용하지 마십시오.
-> * **서방형(타이레놀8시간이알서방정)** : 12세 이상에서 필요시 1회 2정씩, 최소 8시간 간격으로 복용하고 24시간 동안 6정(3,900 ㎎)을 초과하지 마십시오. 반드시 통째로 삼키고 씹거나 쪼개거나 분쇄하지 마십시오. 효과가 늦게 느껴진다고 추가 복용하지 마십시오. 주치의가 하루 3 g 이하로 제한한 경우에는 2정씩 하루 3회 복용하면 그 제한을 넘습니다.
-> * 감기약·두통약·수면제 및 복합 진통제에도 아세트아미노펜이 포함된 경우가 많으니, 중복 복용에 주의하십시오.
-> * 복용 후 피부발진, 물집, 입안·눈 등의 점막 손상 또는 다른 과민반응이 나타나면 복용을 중단하고 즉시 진료받으십시오.
-> * 에트라빌 등 삼환계 항우울제나 바르비탈계 약물을 복용 중이거나 아스피린 천식 병력이 있으면 복용 전 주치의에게 알려 주십시오.
-> * 와파린을 복용 중이면 아세트아미노펜을 수일 이상 규칙적으로 복용할 때 의료진에게 알려 INR 검사를 받으십시오.
-> * 위 자극이 적어 식사와 무관하게 복용 가능합니다.
-
-> **오피오이드 (트라마돌, 코데인 등)**
->
-> * 울트라셋(트라마돌)·마이폴(코데인) 등 복합 진통제에도 오피오이드가 들어 있습니다.
-> * 어지럼, 졸음이 생길 수 있으므로 운전이나 기계 조작을 삼가 주십시오.
-> * 변비가 흔하므로 처방받은 하제를 함께 사용하고 배변 상태를 확인하십시오. 수분·식이 조절만으로 충분하지 않을 수 있으며, 심장·신장질환으로 수분 제한을 받는 분은 정해진 범위를 지키십시오.
-> * 주치의 처방 없이 용량을 늘리거나 임의로 중단하지 마십시오.
-> * 펜타닐·부프레노르핀 패취를 사용 중 열이 나면 의료진에게 알리십시오. 패취 부위에 온찜질을 하거나 전기장판 등 직접적인 열을 가하지 마십시오.
-> * 호흡이 느려지거나 깨우기 어려우면 즉시 119를 부르십시오. 스스로 운전하지 마십시오. 처방받은 날록손이 있다면 교육받은 방법대로 사용하십시오.
-
-> **신경통약 (가바펜틴·프레가발린)**
->
-> * 갑자기 끊지 말고 의료진과 감량 계획을 세우십시오. 복용 기간·용량에 따라 천천히 줄이는 기간이 달라질 수 있습니다.
-> * 졸음·어지럼이 생기면 운전을 피하고, 복용 중에는 음주를 삼가십시오. 수면제·진정제·오피오이드 진통제를 함께 복용 중이면 의료진에게 알려 주십시오.
-> * 가바펜틴은 알루미늄·마그네슘이 든 제산제를 복용한 뒤 최소 2시간이 지나서 복용하십시오.
-
-> **언제 다시 병원을 방문해야 하나요?**
->
-> * 진통제 복용 중 호흡이 느려지거나 깨우기 어려우면 즉시 119를 부르십시오.
-> * 대소변 조절이 안 되거나, 항문·생식기 주변이나 엉덩이 안쪽이 먹먹하고 감각이 둔해지면 즉시 응급실에서 평가받으십시오.
-> * 팔다리에 새로 힘이 빠지거나 감각이 떨어지면 바로 진료받으십시오.
-> * 열이나 오한과 함께 척추 통증이 심하면 바로 진료받으십시오.
-> * 치료를 받는데도 통증이나 움직임이 계속 나빠지면 다시 진료받으십시오.
+* **진통제 공통** - 정기 복용 약은 정해진 간격으로, 필요시 복용 약은 정해진 최대 횟수 안에서 사용; 같은 성분의 중복 및 NSAID 2종 이상 병용 금지; 음주 중 복용을 피함(간 손상·위장관 출혈)
+* **NSAID** - 가능하면 식후에 복용하되 위장관 궤양·출혈을 완전히 예방하지는 못함을 설명; 심장·신장질환, 위궤양 병력, 탈수·섭취 저하 확인; 부종·혈압 상승·소변량 감소 시 즉시 연락; 장기 복용 시 정기 혈액검사
+  * 임신 : 임의 복용 금지; 임신 20주 이후에는 원칙적으로 피하고(태아 신기능 저하·양수 감소), <mark style="color:blue;">\[부루펜]</mark>은 임신 말기 3개월에 사용하지 않음
+  * 심근경색·뇌졸중 예방용 저용량 aspirin 복용자는 ibuprofen을 임의로 추가하지 않음
+* **acetaminophen 속방형** <mark style="color:blue;">\[타이레놀]</mark> - 성인 1회 500 ㎎ 4\~6시간 간격 또는 1,000 ㎎ 6시간 간격; 감기약·두통약·수면제·복합 진통제를 합산하여 4 g/d 이하, 반복·장기 사용은 3 g/d 이하 권장; 쇠약·저체중·영양불량·지속적 과음은 감량, 간경변은 통상 2 g/d 이하; 식사와 무관하게 복용 가능
+  * 심한 간장애·신장애는 투여 금기(감량하여 복용하지 않음); 삼환계 항우울제(<mark style="color:blue;">\[에트라빌]</mark> 등)·바르비탈계 복용, aspirin 천식 병력은 복용 전 확인
+  * warfarin 복용자가 수일 이상 규칙적으로 복용하면 INR 확인
+  * 발진·물집·점막 손상 등 과민반응 시 중단하고 즉시 진료
+* **acetaminophen 서방형** <mark style="color:blue;">\[타이레놀ER]</mark> - 12세 이상에서 필요시 1회 2정, 최소 8시간 간격, 24시간 6정(3,900 ㎎) 이하; 씹거나 쪼개지 않고 통째로 삼킴; 효과가 늦어도 추가 복용하지 않음; 3 g/d 이하로 제한한 환자는 2정씩 1일 3회 복용하면 제한을 초과함
+* **opioid** (tramadol, codeine 등; <mark style="color:blue;">\[울트라셋]</mark>·<mark style="color:blue;">\[마이폴]</mark> 등 복합제 포함) - 졸음·어지럼이 생길 수 있으므로 운전·기계 조작을 삼감; 임의 증량·중단 금지; 변비가 흔하므로 처방된 하제를 함께 사용하고 배변 상태 확인(심장·신장질환자는 수분 제한 범위 준수)
+  * 호흡이 느려지거나 깨우기 어려우면 즉시 119; 처방된 naloxone이 있으면 교육받은 대로 사용
+  * fentanyl·buprenorphine 패취 : 열이 나면 연락하고, 부착 부위에 온찜질·전기장판 등 직접적인 열을 가하지 않음
+* **gabapentin·pregabalin** - 갑자기 중단하지 않고 계획에 따라 서서히 감량; 졸음·어지럼 시 운전을 피하고 음주를 삼감; 수면제·진정제·opioid 병용 확인; gabapentin은 알루미늄·마그네슘 함유 제산제 복용 후 최소 2시간 뒤 복용
+* **재진 기준** - 대소변 조절 장애 또는 안장 부위 감각 저하는 즉시 응급실; 새로운 근력·감각 저하, 발열·오한을 동반한 심한 척추 통증은 바로 진료; 치료에도 통증·움직임이 계속 나빠지면 재진
 
 ***
 
@@ -1128,6 +1094,14 @@ _✽ 표의 상병코드는 대표 분류의 예시이며, 실제 청구 시 해
 * **비약물 방법 병행** : 온찜질·냉찜질, 가벼운 스트레칭, 명상 등을 병행하면 약의 효과를 높일 수 있습니다
 * **음주 삼가** : 진통제 복용 중 음주는 간 손상 및 위장관 출혈 위험을 크게 높이므로 피해야 합니다
 
+#### <mark style="color:$primary;">진통제를 복용할 때 주의하세요</mark>
+
+* **중복 복용 주의** : 감기약·두통약·수면제·복합 진통제에도 아세트아미노펜이 들어 있는 경우가 많습니다. 여러 진통제를 임의로 함께 복용하지 마십시오
+* **아세트아미노펜(타이레놀 등)** : 모든 제품을 합산하여 하루 4 g을 넘기지 말고, 주치의가 더 적은 양을 정해 주었다면 그 양을 지키십시오. 서방정은 씹거나 쪼개지 말고 통째로 삼키십시오. 심한 간·신장질환이나 아스피린 천식 병력이 있거나, 에트라빌 등 삼환계 항우울제나 와파린을 복용 중이면 먼저 주치의와 상의하십시오
+* **소염진통제(이부프로펜, 나프록센, 셀레콕시브 등)** : 가능하면 식후에 복용하십시오. 심장·신장질환이나 위궤양 병력이 있거나, 임신 중이거나, 탈수되었거나, 저용량 아스피린을 복용 중이면 먼저 주치의와 상의하십시오. 몸이 붓거나 소변량이 줄면 즉시 알려 주십시오
+* **마약성 진통제(트라마돌, 코데인 등)·신경통약(가바펜틴, 프레가발린)** : 졸리거나 어지러우면 운전과 기계 조작을 피하고, 술을 마시지 마십시오. 임의로 양을 늘리거나 갑자기 끊지 마십시오. 가바펜틴은 제산제를 복용한 뒤 최소 2시간이 지나서 복용하십시오
+* **붙이는 마약성 진통제(펜타닐, 부프레노르핀 패취)** : 열이 나면 주치의에게 알리고, 붙인 자리에 온찜질이나 전기장판 등 직접적인 열을 가하지 마십시오
+
 #### <mark style="color:$primary;">생활 속 실천 사항</mark>
 
 * **적절한 수면** : 수면이 부족하면 통증 역치가 낮아져 통증을 더 심하게 느끼게 됩니다
@@ -1138,7 +1112,9 @@ _✽ 표의 상병코드는 대표 분류의 예시이며, 실제 청구 시 해
 
 * 갑자기 극심한 통증(가슴, 배, 머리)이 생기면 즉시 응급실을 방문하십시오
 * 팔다리 마비나 감각 소실이 생기거나, 대소변 조절이 안 되거나, 항문·생식기 주변이나 엉덩이 안쪽이 먹먹하고 감각이 둔해지면 즉시 응급실을 방문하십시오
-* 통증으로 인해 자살 생각이 들거나 스스로를 해치고 싶은 마음이 들면 즉시 병원을 방문하거나 자살예방상담전화 109로 연락하십시오
+* 마약성 진통제를 사용하는 중 호흡이 느려지거나 깨우기 어려우면 즉시 119를 부르십시오
+* 진통제 복용 후 발진, 물집, 입안·눈의 점막 손상이 생기면 복용을 중단하고 즉시 진료를 받으십시오
+* 통증으로 인해 자살 생각이 들거나 스스로를 해치고 싶은 마음이 들면 즉시 병원을 방문하거나 **자살예방 상담전화** [**109**](tel:109)로 연락하십시오
 * 열이나 오한과 함께 통증이 심하면 당일 진료를 받으십시오
 * 처방받은 진통제를 사용해도 통증이 계속 심하거나 점점 나빠지면 진료를 받으십시오
 * 원인 모를 체중 감소나 밤에 계속되는 통증이 있으면 가까운 시일 내 진료를 받아 원인을 확인하십시오
