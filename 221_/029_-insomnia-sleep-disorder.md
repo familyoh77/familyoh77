@@ -306,7 +306,7 @@ flowchart TD
 * 치료 목표는 불면 증상과 수면에 대한 고통을 줄이고 주간 기능을 개선하는 것
 * 수면일기를 바탕으로 치료를 개별화하고, 추적 시 치료 수행 여부·반응·안전성을 확인
 
-### <mark style="color:orange;">1차 진료의 치료 흐름</mark>
+### <mark style="color:orange;">일차진료의 치료 흐름</mark>
 
 **Step 1. 위험징후·동반 질환 평가**
 
@@ -333,7 +333,7 @@ flowchart TD
 * 만성 불면장애에서는 표준 CBT-I를 우선 권고 <mark style="color:$info;">\[AASM 2021]</mark>
 * 표준 CBT-I에 접근하기 어렵다면 환자의 선호·수행 능력·접근성을 고려하여 BBT-I 또는 근거 기반 디지털 CBT-I를 선택
 * BBT-I를 시행하는 경우 수면일기를 바탕으로 기상 시각과 침상 시간을 개별 처방하고, 자극조절 지침을 교육한 뒤 추적 일정까지 정함
-  * 구체적인 시행 방법 (☞ [1차 진료에서 BBT-I 시행](029_-insomnia-sleep-disorder.md#bbt-i))
+  * 구체적인 시행 방법 (☞ [일차진료에서 BBT-I 시행](029_-insomnia-sleep-disorder.md#bbt-i))
 * 디지털 CBT-I를 선택한 경우 프로그램 참여 여부와 수면일기·증상 변화를 진료에서 함께 확인
 
 **Step 4. 치료 반응·주간 기능·안전성 평가**
@@ -424,7 +424,7 @@ flowchart TD
 * 전진수면-각성위상장애가 확인된 경우 저녁 빛 치료를 개별 고려; 모든 고령자에게 일률적으로 저녁 빛 노출을 늘리지는 않음
 * 수면 압축요법(sleep compression) 권장 : 침상 시간을 수 주에 걸쳐 서서히 단축하여 초기 졸림과 부담을 줄임
 * 수면 압력 증가 전략 : 낮잠 줄이기, 기상 시간 고정
-* 1차 진료에서는 BBT-I 형식으로 시행할 수 있음 (☞ [1차 진료에서 BBT-I 시행](029_-insomnia-sleep-disorder.md#bbt-i))
+* 일차진료에서는 BBT-I 형식으로 시행할 수 있음 (☞ [일차진료에서 BBT-I 시행](029_-insomnia-sleep-disorder.md#bbt-i))
 
 **Step 4. 약물 선택 우선 순위**
 
@@ -476,7 +476,7 @@ flowchart TD
 * 대표적인 형태가 BBT-I(Brief Behavioral Treatment for Insomnia)
 * 자극조절과 수면제한을 중심으로 구성하며, 표준 CBT-I에 접근하기 어려운 1차 의료 환경에서 활용 가능
 * 단순한 생활습관 안내에 그치지 않고 수면일기에 근거한 개별 처방과 추적 조정을 시행
-* 구체적인 방법 (☞ [1차 진료에서 BBT-I 시행](029_-insomnia-sleep-disorder.md#bbt-i))
+* 구체적인 방법 (☞ [일차진료에서 BBT-I 시행](029_-insomnia-sleep-disorder.md#bbt-i))
 
 ##### <mark style="color:cyan;">디지털 CBT-I (dCBT-I)</mark>
 
@@ -493,7 +493,7 @@ flowchart TD
 * 수면제한에 따른 졸림 위험이 있으므로 고위험 운전·작업 여부를 확인
   * 조절되지 않은 양극성장애·경련성 질환에서는 안정화 여부를 평가하고 수면제한 강도를 조정
 
-### <mark style="color:orange;">1차 진료에서 BBT-I 시행</mark> <a href="#bbt-i" id="bbt-i"></a>
+### <mark style="color:orange;">일차진료에서 BBT-I 시행</mark> <a href="#bbt-i" id="bbt-i"></a>
 
 * 주치의가 초기 평가와 치료 계획을 수립하고, 정해진 프로토콜에 따라 교육받은 의료진과 추적 관리를 분담할 수 있음
 * 치료 전 수면일기로 평균 수면시간과 침상 시간을 확인하고, 환자가 지킬 수 있는 기상 시각을 정함
@@ -923,25 +923,12 @@ flowchart TD
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-> **수면제 복용 안내**
->
-> * 약마다 복용 시점이 다르므로 처방 지시를 따르십시오. 취침 직전 약은 **취침 준비를 마친 뒤 안전한 곳에 앉아** 물과 함께 복용하고 바로 주무십시오. 약에 맞는 수면 가능 시간(대개 7\~8시간)을 확보하십시오.
-> * 처방된 1회 용량을 지키고 **같은 밤에 추가 복용하거나 다른 수면제와 임의로 함께 복용하지 마십시오.**
-> * 치료 기간은 약제와 경과에 따라 다릅니다. 졸피뎀 같은 수면제와 벤조디아제핀계 약물은 가능한 짧게 사용하며, 장기 복용 후 중단할 때는 반동 불면과 금단을 피하도록 주치의와 감량 계획을 세우십시오.
-> * **음주는 피하고, opioid·다른 진정제를 임의로 함께 복용하지 마십시오.** 의료진이 병용을 지시한 경우에도 위험과 조정 필요성을 확인하십시오. 심한 진정, 호흡 억제, 낙상이나 기억 상실 위험이 커질 수 있습니다.
-> * 다음날 졸리면 운전·기계 조작을 하지 말고 주치의와 상담하십시오.
-
-{% hint style="danger" %}
-**졸피뎀 등 Z-drug 계열 위험 행동 경고 (FDA Boxed Warning)**\
-수면 보행(몽유병), 수면 중 운전, 수면 중 식사 등 **본인이 기억하지 못하는 복합수면행동**이 발생한 경우 즉시 복용을 중단하고 내원하십시오. 이러한 행동은 심각한 사고 및 사망으로 이어질 수 있으며, 이전에 한 번이라도 이런 증상이 있었던 경우 이 약의 복용은 금기입니다.
-{% endhint %}
-
-> **언제 다시 병원을 방문해야 하나요?**
->
-> * 수면 보행(자다가 일어나 돌아다님), 수면 중 기억하지 못하는 행동이 생기는 경우 - 즉시 내원
-> * 약물 복용 1\~2주에도 호전이 없거나 증상이 악화되면 예정된 재평가를 앞당기십시오
-> * 코골이와 수면 중 숨막힘이 동반되는 경우 (수면무호흡증 의심)
-> * 자살 생각이 들면 당일 평가받으십시오. 구체적 계획이 있거나 안전을 지키기 어렵다면 혼자 있지 말고 즉시 응급실로 이동하십시오. 상담: **자살예방 상담전화** [**109**](tel:109)
+* **복용 방법** - 약제별 복용 시점을 확인; 취침 직전 약은 취침 준비를 마친 뒤 안전한 곳에 앉아 복용하고 바로 취침; 약에 맞는 수면 가능 시간(대개 7\~8시간) 확보; 같은 밤에 추가 복용하거나 다른 수면제와 임의로 병용하지 않음
+* **복합수면행동** (zolpidem 등 Z-drug, FDA Boxed Warning) - 수면 보행, 수면 중 운전·식사 등 기억하지 못하는 행동이 생기면 즉시 중단하고 내원; 심각한 사고·사망 위험이 있으며, 한 번이라도 경험했으면 금기
+* **기간·중단** - Z-drug과 BZD는 가능한 짧게 사용; 장기 복용 후에는 반동 불면·금단을 피하도록 계획에 따라 감량
+* **병용·음주** - 음주 금지; opioid·다른 진정제를 임의로 병용하지 않음(심한 진정, 호흡억제, 낙상, 기억 상실)
+* **다음 날 졸림** - 운전·기계 조작을 하지 않고 상담
+* **재진 기준** - 복용 1\~2주에도 호전이 없거나 악화되면 재평가를 앞당김; 코골이와 수면 중 숨막힘은 수면무호흡증 평가; 자살사고는 당일 평가, 구체적 계획이 있거나 안전을 지키기 어려우면 즉시 응급실(**자살예방 상담전화** [**109**](tel:109))
 
 ***
 
@@ -958,7 +945,7 @@ flowchart TD
 * \[ICSD-3-TR] [American Academy of Sleep Medicine. International Classification of Sleep Disorders, 3rd edition, text revision (ICSD-3-TR). 2023.](https://shop.aasm.org/products/icsd-3-text-revision-ebook) - 불면장애·수면장애의 분류와 진단 기준
 * \[European Insomnia Guideline 2023] [Riemann D, et al. The European Insomnia Guideline: An update on the diagnosis and treatment of insomnia 2023. J Sleep Res. 2023;32(6):e14035.](https://doi.org/10.1111/jsr.14035) - 불면 평가, CBT-I 우선 치료와 약물 선택·기간
 * \[AASM 2021] [Edinger JD, et al. Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. J Clin Sleep Med. 2021;17(2):255-262.](https://doi.org/10.5664/jcsm.8986) - CBT-I 및 개별 행동·심리 치료의 권고 강도
-* \[Arch Intern Med 2011] [Buysse DJ, et al. Efficacy of brief behavioral treatment for chronic insomnia in older adults. Arch Intern Med. 2011;171(10):887-895.](https://doi.org/10.1001/archinternmed.2010.535) - 고령자 대상 BBT-I 무작위 시험, 1차 진료 시행 예의 근거
+* \[Arch Intern Med 2011] [Buysse DJ, et al. Efficacy of brief behavioral treatment for chronic insomnia in older adults. Arch Intern Med. 2011;171(10):887-895.](https://doi.org/10.1001/archinternmed.2010.535) - 고령자 대상 BBT-I 무작위 시험, 일차진료 시행 예의 근거
 * \[AASM 2017] [Sateia MJ, et al. Clinical Practice Guideline for the Pharmacologic Treatment of Chronic Insomnia in Adults: An American Academy of Sleep Medicine Clinical Practice Guideline. J Clin Sleep Med. 2017;13(2):307-349.](https://doi.org/10.5664/jcsm.6470) - 수면제별 권고와 근거 한계; 이후 지침·허가사항과 함께 해석
 * \[AASM 2026] [Buysse DJ, et al. Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. J Clin Sleep Med. 2026;22(1):56.](https://doi.org/10.1007/s44470-025-00038-8) - CBT-I·약물 병용과 각 단독 치료의 비교 및 조건부 권고
 * \[VA/DoD 2025] [Department of Veterans Affairs/Department of Defense. VA/DoD Clinical Practice Guideline for the Management of Chronic Insomnia Disorder and Obstructive Sleep Apnea. Version 3.0. 2025.](https://www.healthquality.va.gov/guidelines/CD/insomnia/) - CBT-I, 단기 약물 치료와 동반 수면무호흡 평가
@@ -1012,12 +999,16 @@ flowchart TD
 
 * 수면제의 치료 기간과 의존 위험은 약제마다 다릅니다. 특히 벤조디아제핀계 약물이나 졸피뎀 같은 수면제는 가능한 짧게 사용하고 정기적으로 필요성을 재평가합니다
 * 이런 약을 오래 복용했다면 **갑자기 끊지 마세요**. 주치의와 상의하여 서서히 줄입니다
-* **음주와 절대 함께 복용하지 마세요**
+* **음주와 절대 함께 복용하지 마세요**. 마약성 진통제나 다른 진정제도 임의로 함께 복용하지 마세요
+* 취침 직전에 먹는 약은 **잘 준비를 모두 마친 뒤** 안전한 곳에 앉아 복용하고 바로 누우세요. 7\~8시간 정도 잘 수 있는 시간을 확보하세요
+* 처방된 양만 복용하고, 잠이 오지 않아도 **같은 밤에 더 먹지 마세요**
+* 다음 날 졸리면 운전이나 기계 조작을 하지 말고 주치의와 상의하세요
 
 #### <mark style="color:$primary;">이럴 때는 약을 중단하거나 진료를 받으세요</mark>
 
-* 자다가 모르게 일어나 돌아다니거나 기억하지 못하는 행동을 하는 경우 → 해당 수면제를 중단하고 신속히 진료
+* 자다가 모르게 일어나 돌아다니거나 기억하지 못하는 행동을 하는 경우 → 해당 수면제를 즉시 중단하고 신속히 진료. 졸피뎀 등에서 이런 일이 한 번이라도 있었다면 다시 복용하면 안 됩니다
 * 코골이와 함께 수면 중 숨이 멈추는 것이 목격되는 경우 → 수면무호흡증 평가 예약
+* 약을 1\~2주 복용해도 나아지지 않거나 심해지는 경우 → 예정보다 앞당겨 진료
 * 불면과 함께 자살 생각이 들면 당일 도움을 받으십시오. 구체적 계획이 있거나 안전을 지키기 어렵다면 혼자 있지 말고 즉시 응급실로 이동하십시오. 상담: **자살예방 상담전화** [**109**](tel:109)
 
 ### <mark style="color:orange;">수면일기, 왜/어떻게 써야 하나요?</mark>
