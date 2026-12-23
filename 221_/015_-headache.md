@@ -190,7 +190,7 @@
   * 안과 응급
 * 턱관절 장애(TMD) : 턱관절 통증 및 압통. 저작 시 악화
 * 삼차신경통(Trigeminal neuralgia) : 삼차신경 분포에서 대개 1초 미만\~2분간 지속되는 전기충격 같은 발작성 통증; 세수·말하기·씹기·가벼운 접촉 등 무해한 자극으로 유발
-* 고혈압 응급(hypertensive emergency) : 심한 혈압 상승(수축기혈압 ＞180 ㎜Hg 또는 이완기혈압 ＞120 ㎜Hg)에 급성 표적장기 손상(고혈압성 뇌병증, 급성 신손상, 급성 심부전·폐부종 등)이 동반된 경우
+* 고혈압성 응급(hypertensive emergency) : 심한 혈압 상승(수축기혈압 ≥180 ㎜Hg 또는 이완기혈압 ≥110 ㎜Hg)에 급성 표적장기 손상(고혈압성 뇌병증, 급성 신손상, 급성 심부전·폐부종 등)이 동반된 경우
   * 혈압 수치만으로 두통의 원인을 단정하지 않음 <mark style="color:$info;">\[AHA/ACC 2025]</mark>
 * 일산화탄소 중독 : 난방기 사용 또는 밀폐 공간 노출, 동거인·동일 공간 인원의 동시 두통·오심·어지럼
   * 실외에서 호전되는 양상 확인. 일반 맥박산소측정기는 CO 중독 배제에 부적합
@@ -378,7 +378,7 @@ class K followup;
 * [ACOG. Headaches in Pregnancy and Postpartum. Obstet Gynecol. 2022;139(5):944-972.](https://doi.org/10.1097/AOG.0000000000004766) - 임신·산후의 이차성 두통 평가
 * [Amin HP, et al. Diagnosis, Workup, Risk Reduction of Transient Ischemic Attack in the Emergency Department Setting. Stroke. 2023;54(3):e109-e121.](https://doi.org/10.1161/STR.0000000000000418) - 증상이 회복된 환자의 TIA 응급 평가
 * [Yaghi S, et al. Treatment and Outcomes of Cervical Artery Dissection in Adults. Stroke. 2024;55(3):e91-e106.](https://doi.org/10.1161/STR.0000000000000457) - 경부동맥 박리 의심 소견과 혈관영상
-* [Jones DW, et al. 2025 AHA/ACC High Blood Pressure Guideline. Circulation. 2025;152(11):e114-e218.](https://doi.org/10.1161/CIR.0000000000001356) - 고혈압 응급과 급성 표적장기 손상
+* [Jones DW, et al. 2025 AHA/ACC High Blood Pressure Guideline. Circulation. 2025;152(11):e114-e218.](https://doi.org/10.1161/CIR.0000000000001356) - 고혈압성 응급과 급성 표적장기 손상
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 

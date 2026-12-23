@@ -16,7 +16,7 @@
 * 야간 저혈당(nocturnal hypoglycemia)은 증상을 인지하기 어렵고 발견이 지연될 수 있음
 * 저혈당에 대한 과잉 치료는 반동성 고혈당 및 불필요한 열량 섭취·체중 증가를 초래할 수 있음
 
-## <mark style="color:green;">원인 및 위험 인자</mark>
+## <mark style="color:green;">원인 및 위험인자</mark>
 
 * 인슐린 또는 인슐린 분비 촉진제(예: sulfonylurea, meglitinide) 사용
   * 식사 인슐린을 포함한 다회주사요법이나 비자동 펌프요법에서 위험이 높을 수 있음
@@ -255,7 +255,7 @@ _✽혈당 단위는 ㎎/㎗. 경구 포도당·주사 glucagon 용량은 성인
 
 ### <mark style="color:orange;">방문 시기별 저혈당 예방 체크리스트</mark>
 
-<table><thead><tr><th width="290">예방 활동</th><th width="90" align="center">초진</th><th width="150" align="center">매 방문</th><th align="center">연 1회</th></tr></thead><tbody><tr><td>저혈당 병력 평가</td><td align="center">✓</td><td align="center">✓</td><td align="center">✓</td></tr><tr><td>저혈당 불감증 평가</td><td align="center">✓</td><td align="center"></td><td align="center">✓</td></tr><tr><td>인지기능 및 기타 저혈당 위험 인자 평가</td><td align="center">✓</td><td align="center"></td><td align="center">✓</td></tr><tr><td>저혈당 예방·대처 구조화 교육</td><td align="center">✓</td><td align="center">재발 또는 고위험 약제 시작 시</td><td align="center">재발 또는 고위험 약제 시작 시</td></tr><tr><td>당뇨병 기술(CGM/AID 등) 필요성 검토</td><td align="center">✓</td><td align="center">✓</td><td align="center">✓</td></tr><tr><td>치료계획 재평가·단순화·약제 변경</td><td align="center">✓</td><td align="center">Level 2/3, 급성 질환·상호작용 시</td><td align="center">Level 2/3, 급성 질환·상호작용 시</td></tr><tr><td>Glucagon 처방·주변인 교육</td><td align="center">✓</td><td align="center"></td><td align="center">✓</td></tr><tr><td>저혈당 인지능 회복 교육</td><td align="center">불감증 시</td><td align="center"></td><td align="center">불감증 시</td></tr></tbody></table>
+<table><thead><tr><th width="290">예방 활동</th><th width="90" align="center">초진</th><th width="150" align="center">매 방문</th><th align="center">연 1회</th></tr></thead><tbody><tr><td>저혈당 병력 평가</td><td align="center">✓</td><td align="center">✓</td><td align="center">✓</td></tr><tr><td>저혈당 불감증 평가</td><td align="center">✓</td><td align="center"></td><td align="center">✓</td></tr><tr><td>인지기능 및 기타 저혈당 위험인자 평가</td><td align="center">✓</td><td align="center"></td><td align="center">✓</td></tr><tr><td>저혈당 예방·대처 구조화 교육</td><td align="center">✓</td><td align="center">재발 또는 고위험 약제 시작 시</td><td align="center">재발 또는 고위험 약제 시작 시</td></tr><tr><td>당뇨병 기술(CGM/AID 등) 필요성 검토</td><td align="center">✓</td><td align="center">✓</td><td align="center">✓</td></tr><tr><td>치료계획 재평가·단순화·약제 변경</td><td align="center">✓</td><td align="center">Level 2/3, 급성 질환·상호작용 시</td><td align="center">Level 2/3, 급성 질환·상호작용 시</td></tr><tr><td>Glucagon 처방·주변인 교육</td><td align="center">✓</td><td align="center"></td><td align="center">✓</td></tr><tr><td>저혈당 인지능 회복 교육</td><td align="center">불감증 시</td><td align="center"></td><td align="center">불감증 시</td></tr></tbody></table>
 
 _✽<mark style="background-color:yellow;">ADA 2027</mark> Table 6.7 재구성; 제시된 주기는 최소 권고이며 임상 판단에 따라 더 자주 시행_
 
@@ -359,39 +359,26 @@ _✽당뇨병에 동반된 저혈당은 해당 E1x.63을 우선 검토하며 E16
 
 ### <mark style="color:$success;">핵심 복약 지도</mark> <a id="medication-counseling"></a>
 
-> **15분 원칙, 정확히 지키기**
->
-> * 의식이 명료하고 안전하게 삼킬 수 있으면 포도당 15 g 섭취 → 15분 대기 → 재측정; 여전히 ＜70 ㎎/㎗이면 반복
-> * AID 사용자는 사전에 개별 교육받은 경우 5\~10 g으로 시작할 수 있음
-> * 지방·단백질 함유 식품(초콜릿, 아이스크림)은 흡수가 늦어 초기 치료제로 부적합
-> * α-glucosidase inhibitor를 insulin·SU와 병용 중이면 반드시 순수 포도당으로 치료
-
-> **Glucagon, 투여 즉시 119 신고**
->
-> * 환자 본인이 아니라 가족·동거인·보호자가 사용하는 구조약임을 안내
-> * 주사형은 사용 직전 재구성하고, 비강형은 한쪽 코에 1회 분무하며 흡입할 필요가 없음
-> * 즉시 119 신고와 함께 투여하고 정상 호흡 시 구토에 대비해 환자를 옆으로 눕힘; 정상 호흡이 없으면 CPR/AED
-> * 반응이 없으면 정맥 포도당 처치가 필요하며, 재투여는 제품별 설명서와 사전 교육 내용에 따름
-> * 유효기간을 정기적으로 확인하고 사용 후 재처방
-
-> **원인 약제 재검토 및 저혈당 불감증 선별**
->
-> * Sulfonylurea·지속형 insulin 관련 저혈당은 지연·재발할 수 있어 회복만으로 안심하지 않음
-> * Level 2 또는 3 저혈당이 한 번이라도 발생하면 원인 약제·혈당 목표·CGM 필요성을 재평가
-> * 최소 매년 및 재발 시 “혈당이 낮아질 때 항상 느낄 수 있습니까?”라고 질문하여 저혈당 불감증 선별
-
-> **언제 다시 병원을 방문해야 하나요?**
->
-> * 의식 저하·발작·삼킴 불가능 또는 다른 사람의 도움이 필요한 경우 - 즉시 119 신고
-> * 포도당을 반복 섭취해도 저혈당이 교정되지 않거나 다시 발생하는 경우
-> * 최근 수 주 내 Level 2 저혈당이 반복되는 경우
-> * 원인을 알 수 없는 저혈당 또는 저혈당 불감증이 의심되는 경우
+* **15분 원칙** - 의식이 명료하고 안전하게 삼킬 수 있으면 포도당 15 g 섭취, 15분 후 재측정하여 여전히 ＜70 ㎎/㎗이면 반복
+  * AID 사용자는 사전에 개별 교육받은 경우 5\~10 g으로 시작 가능
+  * 초콜릿·아이스크림 등 지방·단백질 함유 식품은 흡수가 늦어 초기 치료제로 부적합
+  * **α-glucosidase inhibitor를 insulin·SU와 병용 중이면 반드시 순수 포도당으로 치료**
+* **glucagon** - 가족·동거인·보호자가 사용하는 구조약임을 안내; 투여와 함께 즉시 119 신고
+  * 주사형은 사용 직전 재구성, 비강형은 한쪽 코에 1회 분무(흡입 불필요)
+  * 정상 호흡 시 구토에 대비해 옆으로 눕힘, 정상 호흡이 없으면 CPR/AED
+  * 반응이 없으면 정맥 포도당 필요, 재투여는 제품별 설명서와 사전 교육에 따름; 유효기간 정기 확인, 사용 후 재처방
+* **지연·재발 저혈당** - sulfonylurea·지속형 insulin 관련 저혈당은 회복 후에도 다시 발생할 수 있어 안심하지 않음
+* **원인 재평가** - Level 2 또는 3 저혈당이 한 번이라도 발생하면 원인 약제·혈당 목표·CGM 필요성 재평가
+* **저혈당 불감증 선별** - 최소 매년 및 재발 시 "혈당이 낮아질 때 항상 느낄 수 있습니까?"라고 질문
+* **재진 기준**
+  * 의식 저하·발작·삼킴 불가, 다른 사람의 도움이 필요한 경우, 포도당을 반복 섭취해도 교정되지 않거나 곧 재발하는 경우는 즉시 119
+  * 최근 수 주 내 Level 2 저혈당 반복은 당일 진료; 원인 불명 저혈당이나 저혈당 불감증 의심은 진료
 
 ***
 
-## <mark style="color:green;">참고문헌</mark>
+## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
-### 임상 근거
+### <mark style="color:orange;">임상 근거</mark>
 
 1. <mark style="background-color:yellow;">American Diabetes Association Professional Practice Committee for Diabetes. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S144–S171.</mark> [원문](https://doi.org/10.2337/dc27-S006)
 2. 대한당뇨병학회. 2025 당뇨병 진료지침. 제9판. 저혈당 평가·예방·관리. [학회 자료](https://www.diabetes.or.kr/bbs/?code=guide&mode=view&number=2078)
@@ -405,7 +392,7 @@ _✽당뇨병에 동반된 저혈당은 해당 E1x.63을 우선 검토하며 E16
 9. Ryan E, Rushton W. Variations in Octreotide Dosing in Published Reports of Sulfonylurea Toxicity: A Systematic Review, 1988-Present. J Med Toxicol. 2025;21:260–275. [원문](https://doi.org/10.1007/s13181-024-01054-5)
 10. Gupta M, et al. Octreotide Administration Methods in Sulfonylurea Poisoning: A Retrospective Chart Review. J Med Toxicol. 2026;22:415–422. [서지·초록](https://pubmed.ncbi.nlm.nih.gov/42687079/)
 
-### 허가·급여 확인 자료
+### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * 식품의약품안전처. 의약품안전나라 — 의약품 품목허가정보. 국내 제품별 적응증·용법·금기 및 허가 상태 확인.
 
@@ -420,7 +407,7 @@ _✽당뇨병에 동반된 저혈당은 해당 E1x.63을 우선 검토하며 E16
 
 ***
 
-### <mark style="color:blue;">환자 안내서</mark> <a id="patient-guide"></a>
+## <mark style="color:blue;">환자 안내서</mark> <a id="patient-guide"></a>
 
 {% hint style="info" %}
 **저혈당, 빠르게 알아채고 빠르게 대처하는 것이 가장 중요합니다**
@@ -444,6 +431,7 @@ _✽당뇨병에 동반된 저혈당은 해당 E1x.63을 우선 검토하며 E16
   * 설탕 함유 주스·청량음료는 제품 표시에서 탄수화물 약 15 g에 해당하는 양
 * 15분간 기다린 뒤 다시 측정하고, 아직 70 ㎎/㎗ 미만이면 같은 양을 반복하십시오. 혈당이 회복되었는데도 증상이 남으면 당을 계속 먹지 말고 혈당을 재확인한 뒤 의료진의 평가를 받으십시오.
 * 회복 후 다음 식사가 1시간 이상 남았다면 복합 탄수화물이 포함된 간식을 드십시오.
+* Sulfonylurea 계열 약이나 오래 작용하는 insulin을 사용한다면 회복한 뒤에도 저혈당이 다시 올 수 있습니다. 안심하지 말고 혈당을 더 확인하십시오.
 * 초콜릿이나 아이스크림은 흡수가 느려 첫 응급 처치용으로 적합하지 않습니다.
 * Acarbose 같은 약을 insulin·sulfonylurea와 함께 복용한다면 설탕이나 사탕 대신 순수 포도당 정제·gel을 사용하십시오.
 
@@ -464,7 +452,7 @@ _✽당뇨병에 동반된 저혈당은 해당 E1x.63을 우선 검토하며 E16
 * 평소와 다른 운동을 할 때는 혈당과 CGM 추세를 확인하고 필요한 탄수화물이나 insulin 조절법을 미리 정하십시오.
 * 포도당 정제·gel을 항상 가지고 다니고 가정 구급상자에도 넣어 두십시오.
 * CGM을 사용한다면 저혈당 경고 기능을 켜 두십시오.
-* 저혈당이 반복되면 약 용량·종류, 목표 혈당 및 CGM/AID 사용을 담당 의료진과 재검토하십시오.
+* 저혈당이 반복되면(특히 54 ㎎/㎗ 미만) 당일 진료를 받아 약 용량·종류, 목표 혈당 및 CGM/AID 사용을 담당 의료진과 재검토하십시오.
 * 혈당이 낮아져도 잘 느끼지 못한다면 반드시 의료진에게 알리십시오.
 * 운전 전에 혈당을 확인하고, 운전 중 증상이 생기면 안전한 곳에 정차한 뒤 대처하십시오. 혈당과 판단력이 충분히 회복될 때까지 운전을 재개하지 마십시오.
 * 본인에게 정해진 탄수화물 양이 다른 소아·AID 사용자는 미리 교육받은 계획을 따르십시오.
