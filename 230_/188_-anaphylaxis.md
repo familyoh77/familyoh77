@@ -103,6 +103,8 @@ NIAID/FAAN 2006 또는 WAO 2020 기준을 진단 보조도구로 사용할 수 �
 진단기준은 치료 시작의 필수조건이 아님. 아나필락시스가 의심되거나 반응이 빠르게 진행하면 기준을 모두 충족하기 전에도 epinephrine을 투여할 수 있음. 다만 epinephrine을 투여했다는 사실이나 투여 후 호전만으로 진단을 확정하지 않으며, 증상 없는 단순 노출에 예방적으로 투여하는 것은 권고하지 않음.
 {% endhint %}
 
+* **지역사회에서의 투여 판단** : 2025년 국제 전문가 합의는 호흡기·순환기 증상, 반복 구토·심한 복통, 두 장기 이상의 침범에서 epinephrine 투여를 권고하고, 경증 피부 증상 또는 1회 구토·구역만 있으면 권고하지 않음. 전신 두드러기 단독은 합의되지 않았으나, 과거 한 번의 반응에 2회 이상 투여했거나 비만세포질환이 있으면 투여를 권고함. ASCIA는 곤충 알레르기가 아닌 위장관 증상을 아나필락시스 징후로 보지 않으므로 차이가 있음. <mark style="color:$info;">[J Allergy Clin Immunol 2026]</mark>
+
 ### <mark style="color:orange;">검사</mark>
 
 * **Acute serum tryptase** : 치료 시작 후 가능한 한 빨리 채혈하되 처치를 지연하지 않음. 증상 시작 **1\~2시간** 채혈이 가장 유용하며, 늦어도 4시간 이내 채혈함. 매우 이른 시점에만 채혈했다면 1\~2시간 채혈을 추가하는 것을 고려하고, 증상 시작·채혈 시각을 기록함.
@@ -180,7 +182,7 @@ flowchart TD
 
 ### <mark style="color:orange;">관찰 및 이송</mark>
 
-이 챕터는 국내 젝스트 허가사항·응급대처 안내와 ASCIA 2026에 맞추어, 자가주사 후 즉시 응급의료 지원을 요청하고 의료기관에서 관찰하는 체계를 기본으로 함. AAAAI/ACAAI 2023은 충분히 교육받은 일부 환자에서 신속·완전·지속적 호전과 추가 자가주사기 확보 등을 전제로 즉시 응급의료체계 호출을 생략할 수 있다고 제안하지만, 이를 국내 환자 안내의 일반 원칙으로 적용하지 않음.
+이 챕터는 국내 젝스트 허가사항·응급대처 안내와 ASCIA 2026에 맞추어, 자가주사 후 즉시 응급의료 지원을 요청하고 의료기관에서 관찰하는 체계를 기본으로 함. AAAAI/ACAAI 2023은 충분히 교육받은 일부 환자에서 신속·완전·지속적 호전과 추가 자가주사기 확보 등을 전제로 즉시 응급의료체계 호출을 생략할 수 있다고 제안하지만, 이를 국내 환자 안내의 일반 원칙으로 적용하지 않음. 2025년 국제 합의도 1회 투여 후 완전히 회복하고 여분의 자가주사기, 투여할 수 있는 동반자, 30분 이내의 병원 접근성이 모두 갖추어진 경우에만 지역사회 관찰이 가능할 수 있다고 봄. 투여 전 중증 징후가 있었다면 회복 여부와 관계없이 이송 대상임. <mark style="color:$info;">[J Allergy Clin Immunol 2026]</mark>
 
 * 아나필락시스로 epinephrine을 투여한 환자는 원칙적으로 119를 통해 응급실로 이송함.
 * **마지막 epinephrine 투여 후 최소 4시간** 의료기관에서 관찰하고 **증상 완전 소실·혈역학적 안정**을 확인함. 지속주입을 시행했다면 종료 후부터 판단하며, 이러한 환자는 야간 또는 입원 관찰 대상임. 4시간이 지나도 증상이 남아 있거나 infusion·반복 소생술이 필요하면 퇴원하지 않음. <mark style="color:$info;">[ASCIA 2026]</mark>
@@ -417,6 +419,8 @@ T78.4(상세불명의 알레르기)는 아나필락시스쇼크의 대표 코드
 
 14. 질병관리청·대한심폐소생협회. [2025년 한국 심폐소생술 가이드라인](https://www.kdca.go.kr/injury/biz/injury/recsroom/ruleNdManual/ruleNdManualView.do?no=213). <mark style="color:$info;">2026년 공개, 2026-02-09 수정본. 심정지 발생 시 별도 CPR 알고리듬의 근거.</mark>
 
+15. Dribin TE, et al. [Epinephrine and emergency medical services activation recommendations during acute allergic reactions in community settings: International consensus report](https://pmc.ncbi.nlm.nih.gov/articles/PMC12812044/). J Allergy Clin Immunol. 2026;157(2):429-441. doi:10.1016/j.jaci.2025.11.008. <mark style="color:$info;">지역사회에서의 epinephrine 투여·응급의료체계 호출 기준.</mark>
+
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 1. [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
@@ -436,6 +440,7 @@ T78.4(상세불명의 알레르기)는 아나필락시스쇼크의 대표 코드
 #### <mark style="color:$primary;">이럴 때는 즉시 자가주사용 epinephrine을 사용하세요</mark>
 
 * <mark style="color:green;">갑작스러운 호흡곤란·목 조임·혀 부종·천명·실신감이 있으면 피부 발진이 없어도 자가주사용 epinephrine을 즉시 허벅지 바깥쪽에 주사합니다.</mark>
+* 알레르기 원인에 노출된 뒤 **두드러기와 함께 반복해서 토하거나 배가 심하게 아프면** epinephrine을 사용합니다.
 * 천식과 음식·약물·곤충 알레르기가 있는 사람이 갑자기 숨이 차거나 쌕쌕거리면 **천식 흡입제보다 epinephrine을 먼저** 사용합니다.
 * 환자 본인이 주사하기 어려운 상태라면 옆에 있는 보호자·동료·교사가 즉시 대신 주사해야 합니다. 주저하다가 시간을 놓치는 것이 가장 위험합니다.
 * 심장질환이 있거나 임신 중이어도 아나필락시스가 의심되면 처방된 epinephrine 사용을 미루지 않습니다.

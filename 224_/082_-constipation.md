@@ -442,6 +442,46 @@ flowchart TD
 
 ***
 
+## <mark style="color:green;">소아 기능성 변비</mark> {#pediatric-constipation}
+
+### <mark style="color:orange;">진단</mark>
+
+* 최근 1개월 동안 다음 중 ≥2개에 해당하고 IBS나 다른 질환으로 설명되지 않음 <mark style="color:$info;">\[Rome V]</mark>
+  * 배변 주 2회 이하
+  * 대변실금 주 1회 이상 (배변 훈련을 마친 소아만 적용)
+  * 변을 참는 자세 또는 힘주기
+  * 아프거나 단단한 변
+  * 직장 내 큰 대변 덩어리
+  * 굵은 변
+* 복부 X-ray는 일상적으로 시행하지 않음 <mark style="color:$info;">\[AGA-NASPGHAN 2026]</mark>
+* 영아 배변곤란(infant dyschezia) : 9개월 미만에서 10분 이상 힘주고 운 뒤 무른 변을 봄 <mark style="color:$info;">\[Rome V]</mark>. 변비와 구분하며 하제가 필요하지 않음
+
+### <mark style="color:orange;">기질적 원인을 의심하여 의뢰할 소견</mark>
+
+* 병력 : 생후 1개월 이내 발병, 태변 배출 48시간 초과, Hirschsprung병 가족력, 리본 모양 변, 항문열상 없는 혈변, 성장 부진, 발열 <mark style="color:$info;">\[ESPGHAN/NASPGHAN 2014]</mark>
+* 진찰 : 심한 복부 팽만, 항문 위치 이상·항문 주위 누공, 하지 근력·반사 저하, 천골 함몰·털뭉치 <mark style="color:$info;">\[ESPGHAN/NASPGHAN 2014]</mark>
+* 담즙성 구토 또는 심한 복부 팽만은 즉시 응급 평가
+
+### <mark style="color:orange;">치료</mark>
+
+1. **분변매복 제거** (유지 치료 전에 먼저 시행) : PEG 1\~1.5 g/㎏/d, 최대 6일 또는 관장 <mark style="color:$info;">\[ESPGHAN/NASPGHAN 2026]</mark>
+2. **유지** : PEG 0.4\~0.8 g/㎏/d를 우선하고 부드럽고 아프지 않은 변을 보도록 조절. 강한 권고를 받은 치료는 PEG뿐임 <mark style="color:$info;">\[ESPGHAN/NASPGHAN 2026]</mark>
+   * <mark style="color:blue;">\[마이락스산]</mark>은 국내 허가 용법이 성인에 한정되고 소아·청소년의 안전성·유효성이 확립되지 않음 → 소아 사용은 허가 외 사용임을 설명. 6개월 미만은 근거가 부족함
+3. **대체** : lactulose <mark style="color:blue;">\[듀락칸이지]</mark> 12개월 미만 5 ㎖/d, 1\~6세 5\~10 ㎖/d, 7\~14세 첫 2\~3일 15 ㎖/d 후 10 ㎖/d (국내 허가)
+4. **구제** : bisacodyl 좌약 <mark style="color:blue;">\[둘코락스좌약]</mark> 6\~12세 5 ㎎(½개) 1일 1회 필요시 (국내 허가)
+
+* 기간 : 최소 2개월 유지하고, 증상이 없는 상태가 1개월 이상 지속된 뒤 서서히 감량. 배변 훈련 중이면 훈련을 마친 뒤 중단 <mark style="color:$info;">\[ESPGHAN/NASPGHAN 2014]</mark>
+* 권하지 않음 : prucalopride, lubiprostone, 유지 치료에 일상적으로 추가하는 관장 <mark style="color:$info;">\[ESPGHAN/NASPGHAN 2026]</mark>
+* 의뢰 : 경고 소견이 있거나 적절한 치료를 3개월 이상 해도 지속되는 경우
+
+### <mark style="color:orange;">생활 관리</mark>
+
+* 식후 변기에 앉는 습관과 보상을 이용한 배변 훈련 <mark style="color:$info;">\[ESPGHAN/NASPGHAN 2026]</mark>
+* 수분·식이 섬유는 연령별 권장량이면 충분하며, 그 이상 늘려도 추가 효과의 근거가 없음 <mark style="color:$info;">\[ESPGHAN/NASPGHAN 2026]</mark>
+* 우유 알레르기가 의심되고 기존 치료에 반응하지 않으면 2\~4주간 우유 제한을 시도할 수 있음 <mark style="color:$info;">\[ESPGHAN/NASPGHAN 2026]</mark>
+
+***
+
 ## <mark style="color:red;">질병코드</mark>
 
 * K59.00 서행성 변비 Slow transit constipation
@@ -580,6 +620,18 @@ flowchart TD
 *   <mark style="color:$info;">MHRA. Clozapine: reminder of potentially fatal risk of intestinal obstruction, faecal impaction, and paralytic ileus. 2017. - 새 변비의 조기 확인·적극적 치료</mark>
 
     [https://www.gov.uk/drug-safety-update/clozapine-reminder-of-potentially-fatal-risk-of-intestinal-obstruction-faecal-impaction-and-paralytic-ileus](https://www.gov.uk/drug-safety-update/clozapine-reminder-of-potentially-fatal-risk-of-intestinal-obstruction-faecal-impaction-and-paralytic-ileus)
+*   <mark style="color:$info;">Gordon M, et al. ESPGHAN/NASPGHAN guidelines for treatment of functional constipation in children aged 0-18 years. J Pediatr Gastroenterol Nutr. 2026;83(2):335-366. - 소아 분변매복 제거·유지 치료와 비약물 치료 권고</mark>
+
+    [https://doi.org/10.1002/jpn3.70447](https://doi.org/10.1002/jpn3.70447)
+*   <mark style="color:$info;">Tabbers MM, et al. Evaluation and Treatment of Functional Constipation in Infants and Children: Evidence-Based Recommendations From ESPGHAN and NASPGHAN. J Pediatr Gastroenterol Nutr. 2014;58(2):258-274. - 소아 경고 증상, 유지 치료 기간과 감량</mark>
+
+    [https://doi.org/10.1097/MPG.0000000000000266](https://doi.org/10.1097/MPG.0000000000000266)
+*   <mark style="color:$info;">Rome Foundation. Lower and Biliary Disorders of Gut-Brain Interaction: Child and Adolescent. Gastroenterology. 2026. - 소아 기능성 변비·영아 배변곤란의 Rome V 기준</mark>
+
+    [https://www.gastrojournal.org/article/S0016-5085%2826%2900125-3/fulltext](https://www.gastrojournal.org/article/S0016-5085%2826%2900125-3/fulltext)
+*   <mark style="color:$info;">Rodriguez L, et al. AGA-NASPGHAN Pediatric Functional Constipation Clinical Care Pathway. Clin Gastroenterol Hepatol. 2026;24(10):2839-2851. - 소아 변비의 검사 제한과 단계별 진료</mark>
+
+    [https://doi.org/10.1016/j.cgh.2026.03.003](https://doi.org/10.1016/j.cgh.2026.03.003)
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
@@ -630,6 +682,13 @@ flowchart TD
 * **모비졸로·레졸로**는 하루 한 번 일정한 시간에 복용합니다. 돔페리돈과 함께 먹지 마십시오. 처음 1\~2일 두통·구역·설사가 생길 수 있습니다. 우울감, 행동 변화, 자살 생각이 새로 생기거나 심해지면 중단하고 즉시 알려 주십시오.
 * **마그밀·마그밀에스는 신장 기능이 나쁜 분에게 금기**입니다. 처방 전 신장질환을 알리십시오. 항생제·철분제·갑상선약·골다공증약·칼슘제를 복용 중이면 복용 간격을 확인하십시오. 숨쉬기 어렵거나 심하게 졸리거나 근육에 힘이 빠지면 중단하고 즉시 진료받으십시오.
 * 배가 심하게 붓고 아프면서 토하거나 대변·방귀가 끊기면 하제·관장을 추가하지 말고 즉시 응급실로 가십시오.
+
+#### <mark style="color:$primary;">아이가 변비일 때</mark>
+
+* 변을 참으면 더 굳고 아파져 다시 참게 됩니다. 식사 후 5\~10분 정도 편안히 변기에 앉게 하고, 실수해도 혼내지 마십시오.
+* 약은 좋아져도 바로 끊지 마십시오. 보통 몇 달간 쓰고 의사와 상의하여 서서히 줄입니다.
+* 속옷에 변이 묻는 것은 설사가 아니라 변이 꽉 찬 신호일 수 있으니 진료를 받으십시오.
+* 초록색 구토를 하거나 배가 심하게 부르면 즉시 응급실로 가십시오.
 
 #### <mark style="color:$primary;">이럴 때는 다시 진료받으세요 🚨</mark>
 

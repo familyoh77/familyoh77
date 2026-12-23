@@ -1325,22 +1325,24 @@ _³⁾ Thiazide-like diuretic : 장기 작용제 (예: chlorthalidone, indapamid
 
 #### <mark style="color:$primary;">대처</mark>
 
-* 순응도 점검, HBPM 또는 24시간 ABPM 측정 (백의 고혈압 배제), 생활 습관 교정
+* 4차 약제 추가나 의뢰 전에 처방·조제 이력, 잔여 약 등으로 순응도를 객관적으로 확인; 메타분석에서 겉보기 저항성 고혈압의 37%가 비순응이었음 <mark style="color:$info;">\[2026 ACC]</mark>
+* HBPM 또는 24시간 ABPM으로 백의 효과 배제(가능하면 야간 혈압을 볼 수 있는 ABPM 우선), 혈압을 올리는 약물·보충제 확인, 생활 습관 교정(특히 저염식)
 * 약물 조정 : 이뇨제 추가(예: 저용량 spironolactone) 또는 교체, 다른 기전의 약제 추가(예: bisoprolol, doxazosin)
-* 검사 : 전해질, 혈당, BUN, Cr, U/A; 모든 난치성(혹은 저항성) 고혈압 환자에서 aldosterone-to-renin ratio (ARR) 측정 고려; 기타 이차성 고혈압 감별 검사
+* 검사 : 전해질, 혈당, BUN, Cr, U/A; 모든 난치성(혹은 저항성) 고혈압 환자에서 aldosterone-to-renin ratio (ARR) 측정 고려 - 레닌·알도스테론은 위음성을 피하기 위해 가능하면 MRA 시작 전에 측정; 기타 이차성 고혈압 감별 검사
 * 의뢰
 
 **난치성**(또는 저항성) **고혈압 단계별 치료 요약** <mark style="color:$info;">\[2026 대한고혈압학회]</mark>
 
-1. ACEI/ARB + CCB + T/TL 정규 용량 3제 요법 → 미조절 시 이뇨제 최적화: T/TL 정규 용량 조절 또는 eGFR ＜30 시 loop diuretic으로 변경
+1. ACEI/ARB + CCB + T/TL 정규 용량 3제 요법 → 미조절 시 이뇨제 최적화: T/TL 정규 용량 조절 또는 eGFR ＜30 시 loop diuretic으로 변경; 4차 약제 추가 전에 지속시간이 길거나 강압 효과가 큰 같은 계열 약제로 교체하고 단일제형 복합제로 단순화 <mark style="color:$info;">\[2026 ACC]</mark>
 2. → 4차 약제로 Spironolactone 추가 (eGFR ≥45에서 권고 <mark style="color:$info;">\[2025 ACC/AHA]</mark>); 시작 전 K·Cr 확인, 시작·증량 후 1주 이내 재검 및 이후 약 4주에 재평가; 고위험군은 더 촘촘히 추적
-3. → Spironolactone 사용 어려운 경우(여성형유방 등) → Amiloride 추가 고려 또는 대안으로 α-차단제, β-차단제 등 고려
+3. → Spironolactone 사용 어려운 경우(여성형유방 등) → **대신** amiloride 고려(MRA와 병용은 고칼륨혈증 위험으로 권장하지 않음) 또는 대안으로 α-차단제, β-차단제 등 고려; 심부전·심근경색 병력·심방세동이 있으면 β-차단제 우선 <mark style="color:$info;">\[2026 ACC]</mark>
 4. 추가 치료 고려(병행 가능)
    * ACEI/ARB를 ARNI로 변경 고려
-   * 알도스테론합성효소억제제(ASI) 추가 고려 - 표준 치료 최적화 후 제한적 사용 권고
+   * 알도스테론합성효소억제제(ASI, 예: baxdrostat) 또는 endothelin 수용체 길항제(aprocitentan, 2024년 미국 승인) 고려 - MRA를 포함한 4제를 최적화한 뒤 전문의와 상의하여 진성 저항성 고혈압에서만 사용; ASI는 MRA와 병용하지 않음, aprocitentan은 부종·체액 저류 주의; 두 약제 모두 국내 미허가 <mark style="color:$info;">\[2026 ACC]</mark>
    * 콩팥교감신경차단술(renal sympathetic denervation, RDN) 고려 - 초음파·고주파 기반 카테터 시술; 약제 최적화에도 불응하거나 약제 불내성이 있는 환자에서 공유의사결정을 거쳐 선별적으로 고려
      * <mark style="color:$info;">\[2025 ACC/AHA]</mark> 대상 - 진료실 SBP 140\~180 & DBP ≥90 ㎜Hg, eGFR ≥40; 제외 - 신경성 기립성 저혈압, 임신, FMD, 신동맥 스텐트·동맥류·유의한 협착, 신장 종양 또는 기능성 부신 종양
-5. 의뢰
+     * 완치 시술이 아니며 시술 후에도 약을 계속 복용할 수 있음을 설명(6개월에 SBP 약 5\~10 ㎜Hg 감소 예상); 심혈관 사건 감소에 대한 장기 자료는 제한적 <mark style="color:$info;">\[2026 ACC]</mark>
+5. 의뢰 : 위 단계를 거쳐도 6개월 이상 미조절, 이차성 고혈압 의심 또는 검사 해석이 어려운 경우, 여러 약제 불내성, 고혈압성 응급 병력 <mark style="color:$info;">\[2026 ACC]</mark>
 
 ### <mark style="color:orange;">고혈압성 위기</mark>
 
@@ -1549,6 +1551,8 @@ R03.0 고혈압의 진단 없이 혈압수치 상승
   * https://doi.org/10.5646/ch.2026.32.e31
 * AHA/ACC et al. 2025 Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults. - PREVENT, 약물 치료 및 급성 ICH 혈압 관리
   * https://doi.org/10.1161/CIR.0000000000001356
+* Davis LL, et al. Optimizing blood pressure care in patients with resistant hypertension: 2026 ACC expert consensus decision pathway. J Am Coll Cardiol. 2026;88(22):2463-2488. - 저항성 고혈압의 순응도 확인, 약제 최적화, RDN 및 의뢰 기준
+  * https://doi.org/10.1016/j.jacc.2026.08.028
 * <mark style="background-color:yellow;">ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA. 2026 Guideline on the Primary Prevention of Cardiovascular Disease. Circulation. Published online December 10, 2026. - PREVENT, 성별 특이 위험인자, 음주·식사, aspirin 1차 예방, 소아청소년 혈압 선별</mark>
   * https://doi.org/10.1161/CIR.0000000000001498
 * McEvoy JW, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45:3912–4018.

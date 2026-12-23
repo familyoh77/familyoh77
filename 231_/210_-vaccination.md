@@ -1106,20 +1106,21 @@ _\*목/겨드랑이의 림프절이 비대해 질 수 있으나(단순 비화농
 
 * 방법 : 총 0.2 ㎖ 비강 분무 (각 비공 0.1 ㎖)
 
-#### <mark style="color:$primary;">금기 및 주의 사항</mark>
-
-* 일반적 금기 사항 (☞ [금기](210_-vaccination.md#contraindications))
-
 <mark style="color:cyan;">**2026~2027절기 국가사업 일정**</mark>
 
 <table><thead><tr><th>대상</th><th>시작일</th><th>종료일</th></tr></thead><tbody><tr><td>생후 6개월~14세 어린이(1·2회 접종 대상 모두), 임신부</td><td>2026.9.21.</td><td>2027.4.30.</td></tr><tr><td>75세 이상</td><td>2026.10.6.</td><td>2027.4.30.</td></tr><tr><td>70~74세</td><td>2026.10.12.</td><td>2027.4.30.</td></tr><tr><td>65~69세</td><td>2026.10.15.</td><td>2027.4.30.</td></tr></tbody></table>
 
 * 어린이 지원 출생일 : 2012.1.1.~2026.8.31. 생후 6개월이 된 뒤 접종함. 9세 미만의 절기 접종 횟수는 2026.6.30.까지의 과거 접종력으로 판정함
 
+#### <mark style="color:$primary;">금기 및 주의 사항</mark>
+
+* 일반적 금기 사항 (☞ [금기](210_-vaccination.md#contraindications))
+
 <mark style="color:cyan;">**불활성화 백신**</mark>
 
 * 이전 인플루엔자 백신 접종 6주 이내 길랭-바레증후군이 발생했다면 주의사항으로 접종 이득과 위험을 평가함.
 * 계란 알레르기는 중증도와 관계없이 금기가 아니며, 연령·건강상태에 맞는 유정란 또는 비유정란 백신을 사용할 수 있다. 일반 예방접종과 다른 별도 관찰 장소나 추가 안전조치는 필요하지 않다.
+* 경련 또는 열성 경련 병력은 금기나 주의 사항이 아님 <mark style="color:$info;">\[AAP 2026]</mark>
 
 <mark style="color:cyan;">**생백신**</mark>
 
@@ -1150,6 +1151,7 @@ _\*목/겨드랑이의 림프절이 비대해 질 수 있으나(단순 비화농
 * 국소 : 발적, 통증
 * 전신 : 발열, 무력감, 근육통, 두통; 첫 백신 접종자에서 보다 흔함
 * 계란 단백 알레르기 반응, 길랭-바레증후군(✽인플루엔자 감염에 의한 것보다는 적게 발생함)
+* 열성 경련 : 미국 시판 후 연구에서 생후 6개월\~4세의 접종 다음 날까지 위험이 소폭 증가(3가 백신 약 22,600회당 1건 추가). 절대 위험이 낮아 접종 권고는 바뀌지 않음 <mark style="color:$info;">\[AAP 2026]</mark>
 
 <mark style="color:cyan;">**생백신**</mark>
 
@@ -2029,6 +2031,7 @@ _<mark style="color:$info;">2026\~2027절기 사업계획 기준. 대상·제품
 
 * CDC. [Vaccine administration](https://www.cdc.gov/vaccines/hcp/imz-best-practices/vaccine-administration.html), [Timing and spacing](https://www.cdc.gov/vaccines/hcp/imz-best-practices/timing-spacing-immunobiologics.html), [Contraindications and precautions](https://www.cdc.gov/vaccines/hcp/imz-best-practices/contraindications-precautions.html), [Child and adolescent schedule notes](https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-notes.html) — 국외 보완 기준
 * CDC. [Influenza ACIP recommendations](https://www.cdc.gov/flu/hcp/acip/), [Meningococcal risk indications](https://www.cdc.gov/meningococcal/hcp/vaccine-recommendations/risk-indications.html) — 국외 금기·위험군 기준
+* AAP Committee on Infectious Diseases. [Recommendations for Prevention and Control of Influenza in Children, 2026-2027: Policy Statement](https://doi.org/10.1542/peds.2026-078778). Pediatrics. 2026;158(5):e2026078778. - 접종 후 열성 경련, 금기·주의 사항
 * IDSA. [2026–2027 Seasonal RTI vaccinations in immunocompromised patients](https://www.idsociety.org/practice-guideline/Seasonal-RTI-Vaccinations-in-Immunocompromised-Patients/) — 면역저하자 접종 시점 참고
 * GSK. [Shingrix 장기 추적 자료](https://us.gsk.com/en-us/media/press-releases/new-long-term-data-show-shingrix-continues-to-provide-high-protection-against-shingles/) — 제품별 장기 효과
 * WHO. [Typhoid vaccines: position paper, August 2026](https://www.who.int/publications/i/item/who-wer10132-166-180); CDC Yellow Book. [Typhoid and paratyphoid fever](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html), [Long-term travelers](https://www.cdc.gov/yellow-book/hcp/travel-for-work-other/long-term-travelers-and-expatriates.html) — 여행의학 참고

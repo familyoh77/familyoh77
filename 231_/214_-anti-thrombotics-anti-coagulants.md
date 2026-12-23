@@ -145,7 +145,7 @@ flowchart TD
 
 ## <mark style="color:green;">약물 치료</mark>
 
-### <mark style="color:orange;">항혈소판제</mark>
+### <mark style="color:orange;">항혈소판제</mark> {#antiplatelet}
 
 #### <mark style="color:$primary;">Aspirin</mark>
 
@@ -162,9 +162,9 @@ flowchart TD
 
 **심혈관질환 예방**
 
-* 이차예방 : 항혈소판요법이 필요한 ASCVD 환자에서 저용량 aspirin 또는 적응증에 맞는 단독 항혈소판제를 사용함. PCI 후 장기 유지요법에서 clopidogrel 75 ㎎ qd는 aspirin 알레르기가 있을 때만 쓰는 약제로 한정하지 않으며, 허혈·출혈위험과 과거 치료를 고려해 선택함. 장기 항응고가 필요한 AF·안정 CAD에서는 위 항응고제 단독요법 원칙을 적용함. <mark style="color:$info;">[J Am Coll Cardiol 2026: 항혈소판요법 과학성명]</mark>
-* 일차예방 : 출혈위험이 낮고 심혈관위험이 높은 일부 환자에서만 개별적으로 고려함. ≥60세에서 일차예방 목적의 신규 투여는 권고하지 않음 <mark style="color:$info;">[USPSTF 2022]</mark>.
-* 당뇨병 환자 : ASCVD 병력이 있으면 이차예방으로 사용하고, 일차예방은 심혈관 이득과 출혈위험을 환자와 함께 논의함 <mark style="color:$info;">[Diabetes Care 2026]</mark>.
+* 이차예방 : 항혈소판요법이 필요한 ASCVD 환자에서 저용량 aspirin 또는 적응증에 맞는 단독 항혈소판제를 사용함. PCI 후 장기 유지요법에서 clopidogrel 75 ㎎ qd는 aspirin 알레르기가 있을 때만 쓰는 약제로 한정하지 않으며, 허혈·출혈위험과 과거 치료를 고려해 선택함. ACS 후 1년이 지나면 clopidogrel 단독이 aspirin보다 허혈 예방 효과가 클 수 있고 출혈은 비슷하거나 적음. 장기 항응고가 필요한 AF·안정 CAD에서는 위 항응고제 단독요법 원칙을 적용함. <mark style="color:$info;">[J Am Coll Cardiol 2026: 항혈소판요법 과학성명]</mark>
+* 일차예방 : 출혈위험이 낮고 심혈관위험이 높은 일부 환자에서만 개별적으로 고려함. ≥60세에서 일차예방 목적의 신규 투여는 권고하지 않음 <mark style="color:$info;">[USPSTF 2022]</mark>. 2026 ACC/AHA는 출혈위험이 낮고 이득이 클 것으로 보이는 선택된 ＞40세(예: CAC ＞100)에서 고려하며, ＞70세의 일상적 사용은 해롭다고 봄 <mark style="color:$info;">[2026 ACC/AHA 1차 예방]</mark>.
+* 당뇨병 환자 : ASCVD 병력이 있으면 이차예방으로 사용하고, 일차예방은 심혈관 이득과 출혈위험을 환자와 함께 논의함 <mark style="color:$info;">[ADA 2027]</mark>.
 * 안정된 관상동맥·말초동맥질환에서 허혈위험이 높고 출혈위험이 낮은 일부 환자는 aspirin + rivaroxaban 2.5 ㎎ bid를 고려할 수 있음(COMPASS 요법). 이는 심방세동의 항응고 용량이 아님.
 
 #### <mark style="color:$primary;">P2Y12 수용체 억제제</mark>
@@ -178,7 +178,7 @@ Thienopyridine(ticlopidine, clopidogrel, prasugrel)과 비-thienopyridine(ticagr
 **이중항혈소판요법(DAPT)**
 
 * 급성 뇌혈관질환에서는 뇌출혈을 배제하고 혈전용해술·혈전제거술 등 재관류치료 대상 여부를 먼저 평가함. DAPT가 필요한 재관류치료를 지연시키지 않도록 함.
-* ACS에서는 aspirin + P2Y12 억제제가 기본이며 출혈 고위험이 아니면 통상 12개월을 기본 전략으로 함. PCI 형태·허혈위험·출혈위험에 따라 기간 단축, P2Y12 단독요법 전환 또는 연장을 개별화함. <mark style="color:$info;">[J Am Coll Cardiol 2025, 2026]</mark>
+* ACS에서는 aspirin + P2Y12 억제제가 기본이며 출혈 고위험이 아니면 통상 12개월을 기본 전략으로 함. PCI 형태·허혈위험·출혈위험에 따라 기간 단축, P2Y12 단독요법 전환 또는 연장을 개별화함. 출혈을 줄이기 위해 PCI 약 1개월 뒤 ticagrelor·prasugrel을 clopidogrel로 변경하는 방법도 있음. DAPT 단축은 STEMI 등 허혈위험이 높으면 주의함. <mark style="color:$info;">[J Am Coll Cardiol 2025, 2026]</mark>
 * PCI를 시행하는 ACS에서는 금기가 없으면 ticagrelor 또는 prasugrel을 clopidogrel보다 우선 권고함. 출혈위험·금기·장기 항응고 병용 필요성·내약성 등을 고려하여 clopidogrel을 선택함. Prasugrel은 뇌졸중·TIA 병력에서 금기임.
 * 섬유소용해 치료를 받은 STEMI 환자에서는 clopidogrel 기반 DAPT가 권장되며 부하용량 적용은 연령·치료 상황에 따라 달라질 수 있음.
 * P2Y12 억제제 2종을 유지요법으로 병용하지 않으며, 약제 전환 시 부하용량·투여 시점을 별도로 결정함.
@@ -227,7 +227,7 @@ Thienopyridine(ticlopidine, clopidogrel, prasugrel)과 비-thienopyridine(ticagr
 
 **Warfarin 복용 중 출혈 없는 INR 상승**
 
-<table><thead><tr><th width="160">상황</th><th>대처</th></tr></thead><tbody><tr><td>INR 4.5\~10, 출혈 없음</td><td>Warfarin을 일시 보류하고 원인·상호작용을 교정함. Vitamin K는 일률적으로 투여하지 않으며 고출혈위험·장기간 INR 상승 예상 시 개별 검토함. INR 수준·출혈위험에 따라 조기 재검을 계획하며 상한에 가깝거나 고위험이면 당일\~24시간 이내 재평가함.</td></tr><tr><td>INR ＞10, 출혈 없음</td><td>Warfarin을 보류하고 당일 평가하여 경구 vitamin K 투여를 검토함. 통상 24시간 전후 INR 재검과 추가 처치를 계획함. 실제 제형·용량·투여경로는 기관 프로토콜을 확인함.</td></tr><tr><td>중대한 출혈, INR 수치와 무관</td><td>응급실 이송 및 아래 PCC + IV vitamin K 중화 원칙 적용</td></tr></tbody></table>
+<table><thead><tr><th width="160">상황</th><th>대처</th></tr></thead><tbody><tr><td>INR 4.5~10, 출혈 없음</td><td>Warfarin을 일시 보류하고 원인·상호작용을 교정함. Vitamin K는 일률적으로 투여하지 않으며 고출혈위험·장기간 INR 상승 예상 시 개별 검토함. INR 수준·출혈위험에 따라 조기 재검을 계획하며 상한에 가깝거나 고위험이면 당일~24시간 이내 재평가함.</td></tr><tr><td>INR ＞10, 출혈 없음</td><td>Warfarin을 보류하고 당일 평가하여 경구 vitamin K 투여를 검토함. 통상 24시간 전후 INR 재검과 추가 처치를 계획함. 실제 제형·용량·투여경로는 기관 프로토콜을 확인함.</td></tr><tr><td>중대한 출혈, INR 수치와 무관</td><td>응급실 이송 및 아래 PCC + IV vitamin K 중화 원칙 적용</td></tr></tbody></table>
 
 <mark style="color:$info;">[Chest 2012; Blood Adv 2018: 항응고 관리]</mark>
 
@@ -283,7 +283,7 @@ DOAC는 약제별로 허가된 감량 조건을 충족하지 않는데도 출혈
 
 ## <mark style="color:green;">시술 및 기타 처치</mark>
 
-### <mark style="color:orange;">수술·시술 전후 관리</mark>
+### <mark style="color:orange;">수술·시술 전후 관리</mark> {#perioperative}
 
 * 시술의 출혈위험과 환자의 혈전위험을 함께 평가하고, 처방의·시술의와 계획을 사전에 공유함.
 * Warfarin은 중단이 필요한 대부분의 시술에서 약 5일 전 중단하되, 목표 INR·시술 종류에 따라 3\~5일로 개별화함. 주요 수술에서는 시술 직전 INR을 확인하고 흔히 ＜1.5를 목표로 하지만, 실제 허용치는 시술·마취 방식별 기준을 따름. 목표에 도달하지 못하면 시술을 연기하거나 소량의 vitamin K 투여를 고려함. 출혈위험이 매우 낮은 시술(단순 치과처치, 피부 시술, 백내장 수술 등)은 중단 없이 유지할 수 있음.
@@ -291,6 +291,8 @@ DOAC는 약제별로 허가된 감량 조건을 충족하지 않는데도 출혈
 * DOAC 중단기간은 약제·CrCl·시술 출혈위험에 따라 정함. CHEST 2022의 선택적 시술 권고는 통상 1\~2일 전 중단(dabigatran은 1\~4일)이지만, 이를 모든 시술·신경축마취에 일률 적용하지 않음. Dabigatran은 신기능의 영향을 특히 많이 받음. DOAC에는 통상 bridging이 필요 없음.
 * 재개 시점 : 지혈이 확보되면 warfarin은 흔히 당일 저녁\~24시간 내 재개함. DOAC는 저출혈위험 시술 후 약 24시간, 고출혈위험 시술 후 약 48\~72시간 재개를 흔히 고려하되 실제 지혈 상태에 따라 조절함.
 * 항혈소판제 중단·재개는 ACS·PCI 시점과 스텐트 혈전위험을 고려하여 심장내과와 협의함. 최근 관상동맥 스텐트 환자는 임의로 중단하지 않음.
+  * 선택적 비심장 수술은 만성 관상동맥질환 PCI 후 최소 6개월, ACS PCI 후 12개월까지 연기하며, 선별 환자에서는 더 짧은 DAPT도 고려함. <mark style="color:$info;">[J Am Coll Cardiol 2026: 항혈소판요법 과학성명]</mark>
+  * P2Y12 억제제를 중단할 때는 clopidogrel·ticagrelor 5일 전, prasugrel 7일 전에 중단하고 저용량 aspirin은 유지함. <mark style="color:$info;">[J Am Coll Cardiol 2026: 항혈소판요법 과학성명]</mark>
 * 선택적 COX-2 억제제(예 : celecoxib)는 혈소판 기능에 미치는 영향이 제한적이므로 warfarin·항혈소판제와 동일하게 "1주 전 중단"으로 일괄 분류하지 않고 약제별로 판단함. 다만 항응고제와 병용 시 위장관 출혈·신장애 위험이 있으므로 안전한 병용약으로 단정하지 않음.
 * 신경축마취·척추천자를 계획하는 경우에는 별도의 마취과 지침을 따름.
 
@@ -301,7 +303,7 @@ DOAC는 약제별로 허가된 감량 조건을 충족하지 않는데도 출혈
 * **정상 PT/INR·aPTT만으로 임상적으로 의미 있는 DOAC 약효를 배제할 수 없음.** 가능하면 dabigatran은 희석 thrombin time(dTT)·ecarin 검사, Xa 억제제는 해당 약제로 보정된 anti-Xa 검사를 활용함. INR로 DOAC 중화 여부를 결정하지 않음.
 * 중화제는 주로 생명 위협·조절되지 않는 중대한 출혈에 사용하며, 단순 멍·가벼운 코피에 일률 투여하지 않음. 지혈 후에는 중화 관련 혈전위험과 원래 적응증을 고려하여 항응고 재개를 재평가함.
 
-<table><thead><tr><th width="130">원인 약제</th><th width="190">우선 중화·대응</th><th>비고</th></tr></thead><tbody><tr><td>Warfarin</td><td>4-factor PCC + IV vitamin K</td><td>중대한 출혈에서는 vitamin K 5\~10 ㎎을 천천히 IV 투여하는 전략을 사용함. PCC는 INR·체중·제품별 프로토콜로 용량 결정. PCC 사용이 어려우면 FFP 고려. Vitamin K 단독은 즉각 중화를 대체하지 못함.</td></tr><tr><td>Dabigatran</td><td>Idarucizumab 5 g IV</td><td>신부전·지속 출혈 시 재상승 가능성 및 투석 고려</td></tr><tr><td>Apixaban·Rivaroxaban</td><td>국내에서는 4-factor PCC 등 기관 프로토콜</td><td>Andexanet alfa는 apixaban·rivaroxaban의 특이 중화제로 개발되었으나 ANNEXA-I 관련 FDA 검토에서 혈전색전 사건과 혈전 관련 사망 증가가 확인되었음(전체 사망률 증가로 확대 해석하지 않음). FDA는 위험이 이익을 초과한다고 판단했으며 제조사는 BLA 자진 철회를 요청하고 2025년 12월 22일 미국용 제조·판매를 종료함. 해외 허가와 국내 사용 가능성을 구분하고, 국내 공급·기관 프로토콜을 확인함.</td></tr><tr><td>Edoxaban</td><td>4-factor PCC 등 기관 프로토콜</td><td>Andexanet alfa의 적용 근거가 확립되지 않았음.</td></tr><tr><td>UFH</td><td>Protamine</td><td>투여 후 경과시간과 heparin 용량으로 용량 계산</td></tr><tr><td>LMWH</td><td>Protamine</td><td>부분 중화만 가능</td></tr></tbody></table>
+<table><thead><tr><th width="130">원인 약제</th><th width="190">우선 중화·대응</th><th>비고</th></tr></thead><tbody><tr><td>Warfarin</td><td>4-factor PCC + IV vitamin K</td><td>중대한 출혈에서는 vitamin K 5~10 ㎎을 천천히 IV 투여하는 전략을 사용함. PCC는 INR·체중·제품별 프로토콜로 용량 결정. PCC 사용이 어려우면 FFP 고려. Vitamin K 단독은 즉각 중화를 대체하지 못함.</td></tr><tr><td>Dabigatran</td><td>Idarucizumab 5 g IV</td><td>신부전·지속 출혈 시 재상승 가능성 및 투석 고려</td></tr><tr><td>Apixaban·Rivaroxaban</td><td>국내에서는 4-factor PCC 등 기관 프로토콜</td><td>Andexanet alfa는 apixaban·rivaroxaban의 특이 중화제로 개발되었으나 ANNEXA-I 관련 FDA 검토에서 혈전색전 사건과 혈전 관련 사망 증가가 확인되었음(전체 사망률 증가로 확대 해석하지 않음). FDA는 위험이 이익을 초과한다고 판단했으며 제조사는 BLA 자진 철회를 요청하고 2025년 12월 22일 미국용 제조·판매를 종료함. 해외 허가와 국내 사용 가능성을 구분하고, 국내 공급·기관 프로토콜을 확인함.</td></tr><tr><td>Edoxaban</td><td>4-factor PCC 등 기관 프로토콜</td><td>Andexanet alfa의 적용 근거가 확립되지 않았음.</td></tr><tr><td>UFH</td><td>Protamine</td><td>투여 후 경과시간과 heparin 용량으로 용량 계산</td></tr><tr><td>LMWH</td><td>Protamine</td><td>부분 중화만 가능</td></tr></tbody></table>
 
 ***
 
@@ -409,6 +411,8 @@ DOAC는 약제별로 허가된 감량 조건을 충족하지 않는데도 출혈
 15. Holbrook A, et al. [Evidence-Based Management of Anticoagulant Therapy](https://pmc.ncbi.nlm.nih.gov/articles/PMC3278055/). *Chest*. 2012;141:e152S–e184S.
 16. Witt DM, et al. [ASH 2018 Guidelines: Optimal Management of Anticoagulation Therapy](https://doi.org/10.1182/bloodadvances.2018024893). *Blood Adv*. 2018;2:3257–3291.
 17. USPSTF. [Aspirin Use to Prevent Cardiovascular Disease](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/aspirin-to-prevent-cardiovascular-disease-preventive-medication). 2022.
+18. ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA. [2026 Guideline on the Primary Prevention of Cardiovascular Disease](https://doi.org/10.1161/CIR.0000000000001498). *Circulation*. Published online December 10, 2026.
+19. American Diabetes Association. [Standards of Care in Diabetes-2027](https://diabetesjournals.org/care/issue/50/Supplement_1). *Diabetes Care*. 2027;50(Suppl 1).
 
 ### <허가·급여 확인 자료>
 

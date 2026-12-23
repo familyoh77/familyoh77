@@ -482,7 +482,7 @@ _PCI=Percutaneous Coronary Intervention, CABG=Coronary Artery Bypass Grafting_
 * aspirin 불내성 또는 특정 임상 상황에서는 clopidogrel 75 ㎎/d 단독을 대안으로 사용할 수 있음
 
 {% hint style="info" %}
-**장기 단일 항혈소판요법** : ESC 2024는 prior MI/PCI 환자에서 초기 DAPT 이후 aspirin 75\~100 ㎎/d 또는 clopidogrel 75 ㎎/d를 장기 단독요법으로 권고. MI/재관류술 병력 없이 유의한 폐쇄성 CAD가 있으면 aspirin을 기본으로 하며, **죽상경화성 CAD/다른 적응증이 없는 순수 혈관연축·ANOCA/INOCA에 aspirin을 일률 투여하지 않음**. HOST-EXAM은 PCI 후 안정된 환자에서 clopidogrel이 aspirin보다 순복합임상결과가 우수했지만, 이를 모든 CCS 환자에서 clopidogrel이 aspirin보다 우선이라는 의미로 해석해서는 안 됨.
+**장기 단일 항혈소판요법** : ESC 2024는 prior MI/PCI 환자에서 초기 DAPT 이후 aspirin 75\~100 ㎎/d 또는 clopidogrel 75 ㎎/d를 장기 단독요법으로 권고. MI/재관류술 병력 없이 유의한 폐쇄성 CAD가 있으면 aspirin을 기본으로 하며, **죽상경화성 CAD/다른 적응증이 없는 순수 혈관연축·ANOCA/INOCA에 aspirin을 일률 투여하지 않음**. HOST-EXAM은 PCI 후 안정된 환자에서 clopidogrel이 aspirin보다 순복합임상결과가 우수했지만, 이를 모든 CCS 환자에서 clopidogrel이 aspirin보다 우선이라는 의미로 해석해서는 안 됨. ACC 2026은 ACS 후 1년이 지난 환자에서 clopidogrel 단독이 aspirin보다 허혈 예방 효과가 클 수 있고 출혈은 비슷하거나 적다고 정리함 <mark style="color:$info;">[ACC 2026]</mark>.
 {% endhint %}
 
 #### <mark style="color:$primary;">P2Y12 수용체 차단제</mark>
@@ -500,6 +500,7 @@ _PCI=Percutaneous Coronary Intervention, CABG=Coronary Artery Bypass Grafting_
 
 * 위장관 출혈 병력·소화성 궤양 등 출혈위험이 높은 항혈전 치료 환자에서는 PPI 병용을 고려함. Clopidogrel과 omeprazole/esomeprazole 병용은 피하고, 필요한 경우 상호작용이 적은 PPI를 선택함
 * NSAID·항응고제·스테로이드 등의 중복과 출혈위험을 점검하며, PCI 후 항혈소판제 중단/변경은 시술 담당의와 협의함
+* PCI 후 수술 전 항혈소판제 중단 시점은 시술 담당의와 협의 (☞ [항혈전제](../231_/214_-anti-thrombotics-anti-coagulants.md#perioperative))
 
 ***
 
@@ -851,6 +852,7 @@ LVEF·신기능·K에 따른 기초치료
 - 한국지질·동맥경화학회. 이상지질혈증 진료지침 2026. 요약슬라이드 16쪽(관상동맥질환), 2026-09-10 게시. https://lipid.or.kr/reference/guideline.php?boardid=guideline&category=&idx=1454&mode=view
 - ACC/AHA et al. Guideline on the Management of Dyslipidemia. 2026. doi:10.1161/CIR.0000000000001423.
 - Rao SV et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes. doi:10.1161/CIR.0000000000001309.
+- Kumbhani DJ et al. Antiplatelet Therapy in the Management of Atherosclerotic Cardiovascular Disease: 2026 ACC Scientific Statement. JACC. Published online June 30, 2026. doi:10.1016/j.jacc.2026.05.037.
 - Kristensen AMD et al. Beta-Blockers after Myocardial Infarction with Normal Ejection Fraction. N Engl J Med. 2026;394:540–550. doi:10.1056/NEJMoa2512686. (온라인 2025-11-09)
 - Bhatt DL et al. Cardiovascular Risk Reduction with Icosapent Ethyl for Hypertriglyceridemia. N Engl J Med. 2019;380:11–22. doi:10.1056/NEJMoa1812792.
 - Novartis. Lp(a)HORIZON Phase III topline results. 2026-09-04. 제조사 발표로, 상세 동료심사 논문과 구분함. https://www.novartis.com/news/media-releases/novartis-announces-lpahorizon-phase-iii-topline-results-pelacarsen-patients-elevated-lpa-and-established-cardiovascular-disease-cvd

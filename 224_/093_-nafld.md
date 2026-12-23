@@ -299,6 +299,7 @@ MASLD의 장기 예후를 가장 잘 예측하는 인자는 ALT 수치가 아니
   * ALT가 정상이어도 진행성 섬유화가 존재할 수 있으므로 NIT로 위험을 평가; 약물치료 여부는 적응증과 fibrosis risk를 종합하여 결정
 * 치료 반응 평가 : ALT 단독보다 체중 변화·대사 지표·비침습적 섬유화 지표(FIB-4, VCTE)를 종합하여 평가; 치료 효과 불충분 시 약제 변경 또는 중단 고려
   * <mark style="background-color:yellow;">섬유화를 동반한 MASH의 약물 치료를 시작하면 반응을 추적</mark>  <mark style="color:$info;background-color:yellow;">[ADA 2027]</mark>
+    * 1년 후 반응 기준 : VCTE 간 경직도 30% 이상 감소 또는 ELF 0.5점 이상 감소. 치료 전과 같은 검사로 비교 <mark style="color:$info;">[국제 합의 2026]</mark>
     * <mark style="background-color:yellow;">1년 치료 후 반응이 불충분하면 추가 치료를 고려</mark>
     * <mark style="background-color:yellow;">약제를 견디지 못하면 1년을 기다리지 않고 조정·대체를 검토</mark>
 
@@ -527,6 +528,9 @@ GLP-1 계열 약제는 T2DM·비만 동반 MASLD 환자에서 혈당 조절·체
 *   <mark style="color:$info;">AASLD. Semaglutide therapy for MASH: November 2025 updates to AASLD Practice Guidance. - 치료 대상 선별·안전성·병용 근거의 한계</mark>
 
     [https://pubmed.ncbi.nlm.nih.gov/41201884/](https://pubmed.ncbi.nlm.nih.gov/41201884/)
+*   <mark style="color:$info;">Younossi ZM, et al. Updated Global Consensus Recommendations for Risk Stratification, Treatment Initiation, and Response Monitoring in Metabolic Dysfunction-Associated Steatotic Liver Disease. Clin Gastroenterol Hepatol. 2026;24(9):2333-2347. - 비침습적 검사로 보는 1년 치료 반응 기준</mark>
+
+    [https://doi.org/10.1016/j.cgh.2026.03.030](https://doi.org/10.1016/j.cgh.2026.03.030)
 *   <mark style="color:$info;">Arab JP, et al. AGA Clinical Practice Update on the Evaluation and Management of Metabolic Dysfunction- and Alcohol-Associated Liver Disease: Expert Review. 2026. - MetALD 분류·금주·MASH 치료 근거 적용의 한계</mark>
 
     [https://doi.org/10.1016/j.cgh.2026.07.027](https://doi.org/10.1016/j.cgh.2026.07.027)

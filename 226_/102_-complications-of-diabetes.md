@@ -22,7 +22,7 @@
 
 <table><thead><tr><th>합병증</th><th>성인 T1DM</th><th>성인 T2DM</th><th>추적 주기</th></tr></thead><tbody><tr><td>망막병증</td><td>진단 후 5년 이내 첫 검사</td><td>진단 즉시</td><td>기본 매년; 망막병증 없고 혈당 안정 시 1~2년, 이상 시 더 자주</td></tr><tr><td>DKD (uACR + eGFR)</td><td>유병기간 5년부터</td><td>진단 즉시</td><td>선별 매년; CKD 확진 시 GFR·알부민뇨 위험도에 따라 연 1~4회 이상</td></tr><tr><td>말초신경병증</td><td>유병기간 5년부터</td><td>진단 즉시</td><td>매년</td></tr><tr><td>발 검사</td><td>진단 시부터 발 상태·위험 평가</td><td>진단 시부터 발 상태·위험 평가</td><td>포괄적 발 검사 최소 매년; 보호감각 소실·과거 궤양/절단은 매 방문 발 시진</td></tr><tr><td>PAD (ABI)</td><td>증상 시; 고위험 무증상자는 선별 고려</td><td>증상 시; 고위험 무증상자는 선별 고려</td><td>증상·발 소견 변화 시; 위험도에 따라 추적</td></tr><tr><td>심혈관자율신경병증</td><td>유병기간 5년부터</td><td>진단 즉시</td><td>증상·징후 최소 매년 평가</td></tr></tbody></table>
 
-_\* PAD 무증상 고위험군 (PAD 진단이 치료 방침을 바꿀 때 ABI 선별 고려, <mark style="background-color:yellow;">ADA 2027</mark>) : ⓵ 65세 이상 모든 당뇨병 환자, ⓶ 65세 미만이더라도 미세혈관 합병증·당뇨발 합병증·당뇨 관련 말기 장기 손상 동반, ⓷ 당뇨 유병기간 ≥10년에서는 추가로 고려_
+_\* PAD 무증상 고위험군 (PAD 진단이 치료 방침을 바꿀 때 ABI 선별 고려, <mark style="background-color:yellow;">ADA 2027</mark>) : ⓵ 65세 이상 모든 당뇨병 환자, ⓶ 65세 미만이더라도 미세혈관 합병증·당뇨발 합병증·당뇨 관련 말기 장기 손상 동반, ⓷ 당뇨 유병기간 ≥10년에서는 추가로 고려; 흡연도 위험인자로 고려 [ACC 2025]_
 
 * T2DM은 진단 시 이미 수년간의 고혈당 노출이 있을 수 있어 진단 즉시 전반적인 합병증 선별검사를 시작함
 * T1DM은 발병 연령이 낮아 소아 및 청소년기에는 성인에 비해 일부 검사 시작 시기를 조정할 수 있음
@@ -74,6 +74,7 @@ _\* PAD 무증상 고위험군 (PAD 진단이 치료 방침을 바꿀 때 ABI �
 **혈당·혈압·지질** 통합 관리
 
 * 혈당·혈압·지질·금연을 함께 관리. PAD는 임상 ASCVD이므로 최대내약 statin을 기본으로 LDL-C ＜55 ㎎/㎗ 및 기저 대비 ≥50% 감소 목표(KDA 2025); 필요 시 ezetimibe 등 추가. 세부 사항 ☞ 당뇨병콩팥병증 치료 방침 및 이상지질혈증 장
+* 혈압 목표 : ＜130/80 ㎜Hg <mark style="color:$info;">[KDA 2025, 대한고혈압학회 2026]</mark>; 안전하게 달성 가능하면 수축기 혈압 ＜120 ㎜Hg를 고려하되 기립성 증상·노쇠·내약성을 평가하여 개별화 <mark style="color:$info;">[ACC 2025]</mark>
 
 **SGLT2i · GLP-1 RA**
 
@@ -764,6 +765,7 @@ L98.4 달리 분류되지 않은 피부의 만성 궤양 - 비특이적 궤양 �
 * Agarwal R, et al. Finerenone with Empagliflozin in Chronic Kidney Disease and Type 2 Diabetes (CONFIDENCE). N Engl J Med. 2025;393:533–543. [https://doi.org/10.1056/NEJMoa2410659](https://doi.org/10.1056/NEJMoa2410659)
 * Heerspink HJL, et al. Finerenone in Type 1 Diabetes and Chronic Kidney Disease (FINE-ONE). N Engl J Med. 2026;394:947–957. [https://doi.org/10.1056/NEJMoa2512854](https://doi.org/10.1056/NEJMoa2512854)
 * Gornik HL, et al. 2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease. [https://doi.org/10.1161/CIR.0000000000001251](https://doi.org/10.1161/CIR.0000000000001251)
+* Das SR, et al. Management of Peripheral Artery Disease in Adults With Diabetes: 2025 ACC Scientific Statement. J Am Coll Cardiol. Published online December 17, 2025. [https://doi.org/10.1016/j.jacc.2025.11.027](https://doi.org/10.1016/j.jacc.2025.11.027)
 * STRIDE investigators. Semaglutide and walking capacity in people with symptomatic peripheral artery disease and type 2 diabetes. Lancet. 2025. [https://doi.org/10.1016/S0140-6736(25)00509-4](https://doi.org/10.1016/S0140-6736(25)00509-4)
 * IWGDF. Guidelines on the Prevention and Management of Diabetes-related Foot Disease. 2023 update. [공식 지침 모음](https://iwgdfguidelines.org/guidelines-2023/)
 * Staller K, et al. AGA Clinical Practice Guideline on Management of Gastroparesis. Gastroenterology. 2025;169:828–861. [https://doi.org/10.1053/j.gastro.2025.08.004](https://doi.org/10.1053/j.gastro.2025.08.004)

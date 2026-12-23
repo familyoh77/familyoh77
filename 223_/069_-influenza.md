@@ -26,7 +26,7 @@
 #### <mark style="color:$primary;">합병증 발병 고위험군</mark>
 
 * ＜5세 (특히 ＜2세), 고령 (≥65세), 임신 전 기간, 출산 2주 이내 산모
-* 기저 질환자 : 면역저하, 악성 종양, 만성 폐/심/신/간 질환, 당뇨병 등 대사 질환, 신경·신경근 질환, 뇌졸중, 발달 장애, 고도 비만(BMI ≥40 ㎏/㎡)
+* 기저 질환자 : 면역저하(무비증 포함), 악성 종양, 만성 폐/심/신/간 질환, 혈액 질환, 당뇨병 등 대사 질환, 신경·신경근 질환, 뇌졸중, 발달 장애, 고도 비만(성인 BMI ≥40 ㎏/㎡; 소아는 연령·성별 BMI ≥95백분위수 고려)
 * 최근 심혈관 사건(심근경색, 뇌졸중) 병력이 있는 환자를 포함한 심혈관 질환자 - 인플루엔자가 급성 심혈관 사건의 트리거가 될 수 있음
 * 장기 요양 시설 거주자
 * 아스피린·살리실산 제제를 장기 복용 중인 19세 미만 - Reye 증후군 위험
@@ -208,9 +208,10 @@ flowchart TD
 
 1. **즉시 투여 권장**
    * 입원, 중증(severe)·진행성 경과 → 임상적으로 인플루엔자가 의심되면 RAT 음성이나 검사 결과 대기로 지연하지 않고 oseltamivir 시작; 발병 48시간 초과여도 치료
-   * 고위험군 외래 환자 (≥65세, ＜5세, 임신부, 면역저하, 만성 질환 등) → 검사 결과를 기다리지 않고 가능한 한 빨리 시작; 발병 48시간 초과여도 고려 가능
+   * 고위험군 외래 환자 (≥65세, ＜5세, 임신부, 면역저하, 만성 질환 등) → 검사 결과를 기다리지 않고 가능한 한 빨리 시작; 발병 48시간 초과여도 고려 가능; AAP는 5세 미만 및 고위험 소아에서 증상 기간과 관계없이 치료를 권고 <mark style="color:$info;">\[AAP 2026]</mark>
 2. **선택적 투여 가능** - 비고위험군 + 증상 발생 48시간 이내 + 증상이 뚜렷하거나 환자 선호 높음\
    → shared decision; 질병 기간 약 1일 단축. Oseltamivir는 아래의 10세 이상 소아 관련 국내 허가 경고도 함께 고려
+   * 6개월 미만 영아나 고위험자와 함께 사는 소아에서도 치료를 고려할 수 있음 <mark style="color:$info;">\[AAP 2026]</mark>
 3. **일반적으로 투여하지 않음** - 비고위험군 + 합병증 없는 경증(mild) + 증상 발생 ＞48시간 또는 회복 단계\
    → 대증치료 중심
 
@@ -409,7 +410,7 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">보건복�
 
 **Oseltamivir** (예방 국내 허가 ≥1세; CDC는 생후 ≥3개월에서 권고):
 
-<table><thead><tr><th width="150">연령</th><th width="191">체중</th><th width="165">예방 용량 (1회, qd)</th></tr></thead><tbody><tr><td colspan="2">3개월~＜1세 (국내 허가 외; CDC·AAP 권고)</td><td>3 ㎎/㎏</td></tr><tr><td rowspan="4">1~12세</td><td>≤15 ㎏</td><td>30 ㎎</td></tr><tr><td>＞15~23 ㎏</td><td>45 ㎎</td></tr><tr><td>＞23~40 ㎏</td><td>60 ㎎</td></tr><tr><td>＞40 ㎏</td><td>75 ㎎</td></tr><tr><td colspan="2">≥13세</td><td>75 ㎎</td></tr></tbody></table>
+<table><thead><tr><th width="150">연령</th><th width="191">체중</th><th width="165">예방 용량 (1회, qd)</th></tr></thead><tbody><tr><td colspan="2">3개월~＜1세 (국내 허가 외; CDC·AAP 권고)</td><td>3 ㎎/㎏ (AAP는 9~11개월에서 3.5 ㎎/㎏)</td></tr><tr><td rowspan="4">1~12세</td><td>≤15 ㎏</td><td>30 ㎎</td></tr><tr><td>＞15~23 ㎏</td><td>45 ㎎</td></tr><tr><td>＞23~40 ㎏</td><td>60 ㎎</td></tr><tr><td>＞40 ㎏</td><td>75 ㎎</td></tr><tr><td colspan="2">≥13세</td><td>75 ㎎</td></tr></tbody></table>
 
 * 성인 신기능 저하 시 감량 : CrCl 31\~60 ㎖/분 → 30 ㎎ qd; CrCl 11\~30 ㎖/분 → 30 ㎎ qod
 
@@ -558,6 +559,7 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">보건복�
 * [CDC. Influenza Antiviral Medications: Summary for Clinicians. 2026.](https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html) - 고위험·중증·입원 환자 조기 치료, 약제 선택, 신기능별 용량 및 예방요법. 미국 허가 연령·용량은 국내 허가와 구분
 * [WHO. Clinical practice guidelines for influenza. 2024.](https://www.who.int/publications/i/item/9789240097759) - 중증·비중증 환자의 항바이러스제, 진단검사 및 노출 후 예방; CDC·IDSA와의 권고 차이
 * [IDSA. Seasonal Influenza Clinical Practice Guideline. 2018.](https://www.idsociety.org/practice-guideline/influenza/) - 진단검사, 경험적 치료, 세균 동시감염 및 시설 집단발생 관리
+* [AAP Committee on Infectious Diseases. Recommendations for Prevention and Control of Influenza in Children, 2026-2027: Policy Statement. Pediatrics. 2026;158(5):e2026078778.](https://doi.org/10.1542/peds.2026-078778) - 소아 고위험군, 항바이러스제 치료·노출 후 예방 대상과 용량; 국내 허가와 구분
 * [Vandvik PO et al. Summary of WHO clinical practice guidelines for influenza. BMJ. 2026;392:e087397.](https://www.bmj.com/content/392/bmj-2025-087397) - WHO 2024 지침의 요약이며 별도의 WHO 2026 신규 지침은 아님
 * [NICE. Fever in under 5s: assessment and initial management. NG143.](https://www.nice.org.uk/guidance/ng143/chapter/recommendations) - 소아 발열에서 미온수 마사지·찜질의 일률적 사용을 권고하지 않음
 * [Gao Y et al. Antiviral Medications for Treatment of Nonsevere Influenza: A Systematic Review and Network Meta-Analysis. JAMA Intern Med. 2025.](https://doi.org/10.1001/jamainternmed.2024.7193) - WHO 2024 비-중증 환자 권고의 근거 메타분석
