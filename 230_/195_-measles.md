@@ -1,8 +1,8 @@
-# 홍역 Measles (Rubeola)
+# 홍역 Measles
 
 ## <mark style="color:green;">일반 사항</mark>
 
-* 홍역바이러스(measles virus, MeV)에 의한 전염력이 매우 강한 급성 열성 발진성 질환
+* 홍역바이러스(measles virus, MeV)에 의한 전염력이 매우 강한 급성 열성 발진성 질환; 다른 이름 : rubeola
 * 우리나라는 2014년 세계보건기구(WHO)로부터 홍역 퇴치 인증을 받았으나, 해외 유입과 이에 따른 소규모 전파가 지속될 수 있음
 * 잠복기 : 7\~21일(평균 10\~12일); 발진은 노출 후 평균 약 14일에 발생
 * 전염 기간 : **발진 발생 4일 전부터 발진 발생 후 4일까지**(발진 발생일=0일)
@@ -23,13 +23,16 @@
 * 아급성 경화성 범뇌염(subacute sclerosing panencephalitis, SSPE) : 감염 후 평균 7\~10년 뒤 발생할 수 있는 드물고 진행성·치명적인 중추신경계 합병증; 2세 미만, 특히 1세 미만에 감염된 경우 발병 위험이 현저히 높음
 * 임신 중 감염 : 유산, 조산 및 저체중 출생 위험 증가
   * 분만 전후 모체 감염 시 선천·신생아 홍역 위험이 있으므로 산과·신생아/소아감염 전문과와 신속히 협의하여 신생아의 면역글로불린 투여 필요성을 평가
-* 면역기억 소실(immune amnesia) : 감염 후 기존 병원체에 대한 면역기억이 감소하여 회복 후 수개월\~수년간 다른 감염에 취약할 수 있음 <mark style="color:$info;">[CDC Clinical Overview of Measles 2026]</mark>
+* 면역기억 소실(immune amnesia) : 감염 후 기존 병원체에 대한 면역기억이 감소하여 회복 후 수개월\~수년간 다른 감염에 취약할 수 있음 <mark style="color:$info;">\[CDC]</mark>
 
-## <mark style="color:green;">원인 및 위험인자</mark>
+## <mark style="color:green;">원인</mark>
 
-* 홍역바이러스(measles virus, MeV) : *Paramyxoviridae*과 *Morbillivirus*속의 외피를 가진 음성극성 단일가닥 RNA 바이러스
-  * 현행 ICTV 종명은 *Morbillivirus hominis*; 국내 신고 지침에는 과거 종명인 *Measles morbillivirus*가 사용되어 있으므로 명칭을 구분
+### <mark style="color:orange;">병태생리</mark>
+
+* 원인 바이러스 : *Paramyxoviridae*과 *Morbillivirus*속의 외피를 가진 음성극성 단일가닥 RNA 바이러스
+  * 종명은 *Morbillivirus hominis*(과거 *Measles morbillivirus*)
 * 사람만이 자연 숙주임
+* 호흡기로 침입하여 국소 림프조직에서 증식한 뒤 바이러스혈증을 통해 피부, 호흡기, 결막 등 전신으로 파급
 
 ### <mark style="color:orange;">위험인자</mark>
 
@@ -62,22 +65,22 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 호흡곤란, 청색증, 저산소증, 무호흡 또는 호흡부전  `호흡부전`
-* 의식저하, 심한 처짐, 행동 변화, 경련 또는 국소 신경학적 이상  `중추신경계 합병증`
-* 쇼크 소견 또는 중증 탈수(수분 섭취 불가, 현저한 소변량 감소, 말초순환 저하)  `쇼크·중증 탈수`
-* 급격한 전신상태 악화  `전신 악화`
+* 호흡곤란, 청색증, 저산소혈증 또는 무호흡  `중증 폐렴` `호흡부전`
+* 의식저하, 심한 처짐, 행동 변화, 경련 또는 국소 신경학적 이상  `급성뇌염`
+* 저혈압, 말초순환 저하, 현저한 소변량 감소 또는 수분 섭취 불가  `쇼크` `중증 탈수`
+* 급격한 전신상태 악화  `패혈증`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* 발진 후 3일 이상 지속되는 고열, 5일 이상 발열 또는 호전 후 재발열  `지속·재발열`
-* 심한 기침, 흉통, 객혈, 빈호흡, 폐렴 의심  `폐렴 의심`
-* 지속적인 구토·설사, 경구 수분 섭취 곤란  `탈수 위험`
-* 안구통, 눈부심 악화 또는 시력 변화  `안구 합병증`
-* 1세 미만 영아, 임신부, 중증 면역저하자 또는 심한 영양결핍 환자  `중증 고위험군`
+* 발진 후 3일 이상 지속되는 고열, 5일 이상 발열 또는 호전 후 재발열  `폐렴` `중이염` `이차 세균감염`
+* 심한 기침, 흉통, 객혈 또는 빈호흡  `폐렴`
+* 지속적인 구토·설사, 경구 수분 섭취 곤란  `탈수`
+* 안구통, 눈부심 악화 또는 시력 변화  `각막염` `각막궤양`
+* 1세 미만 영아, 임신부, 중증 면역저하자 또는 심한 영양결핍 환자의 홍역
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 안정적이나 기침·설사·귀 통증 등 증상이 지속되는 경우  `지속 증상`
+* 전신상태는 안정적이나 기침·설사·귀 통증이 지속됨  `중이염` `기관지염`
 
 {% hint style="danger" %}
 홍역 의심환자를 다른 의료기관으로 의뢰할 때에는 수용기관에 먼저 연락하여 공기주의 격리를 준비하도록 함. 환자와 보호자는 착용 가능한 경우 마스크를 착용하고 대중교통 이용을 피함. 호흡부전·쇼크·의식 변화 등 응급상황에서는 검체 채취나 신고 절차 때문에 응급 처치를 지연하지 않음.
@@ -99,12 +102,13 @@
 
 * 의심환자 첫 접촉 시 가능한 한 다음 검체를 동시에 채취하고 보건소·보건환경연구원과 검사 절차를 협의
   * 구인두 또는 비인두 도말 : 홍역바이러스 real-time RT-PCR
-    * 발진 발생 즉시 채취할수록 민감도가 높으며, 국내 지침상 발진 후 5일 이내 채취가 적정하며 최대 14일까지 가능 <mark style="color:$info;">[질병관리청 홍역 대응 지침 2026]</mark>
+    * 발진 발생 즉시 채취할수록 민감도가 높으며, 발진 후 5일 이내 채취가 적정하고 최대 14일까지 가능 <mark style="color:$info;">\[질병관리청 2026]</mark>
   * 혈청 : 홍역 특이 IgM 항체
-    * 발진 후 72시간 이내에는 위음성 가능
-    * 초기 IgM 음성이지만 임상·역학적 의심이 높으면 발진 72시간 이후 재채혈; 국내 적정 채혈 시기는 발진 후 4\~11일이며 28일 이내 채취 가능. 이미 PCR로 확진되었다면 진단을 위한 반복 채혈은 일률적으로 시행하지 않음 <mark style="color:$info;">[질병관리청 홍역 대응 지침 2026; CDC Laboratory Testing for Measles 2024]</mark>
+    * 적정 채혈 시기는 발진 후 4\~11일이며 28일 이내 채취 가능 <mark style="color:$info;">\[질병관리청 2026]</mark>
+    * 발진 후 72시간 이내에는 위음성 가능 - 초기 IgM이 음성이어도 임상·역학적 의심이 높으면 72시간 이후 재채혈 <mark style="color:$info;">\[CDC]</mark>
+    * 이미 PCR로 확진되었으면 진단을 위한 반복 채혈을 일률적으로 시행하지 않음
   * 소변 RT-PCR : 호흡기검체와 함께 채취하면 검출 가능성을 높일 수 있음
-* 기접종자의 재감염에서는 IgM 반응이 지연되거나 일시적·음성일 수 있어 RT-PCR을 특히 중시하며, IgM 음성만으로 배제하지 않음 <mark style="color:$info;">[CDC 홍역 감시 매뉴얼 2025]</mark>
+* 기접종자의 재감염에서는 IgM 반응이 지연되거나 일시적·음성일 수 있어 RT-PCR을 특히 중시하며, IgM 음성만으로 배제하지 않음 <mark style="color:$info;">\[CDC]</mark>
 * RT-PCR 음성도 검체 채취 시점·채취 및 운송 상태에 따라 위음성일 수 있음. 임상·역학적 의심이 높으면 격리를 유지하고 보건소와 재검을 협의
 * 바이러스 배양은 확진 기준에 포함되지만 일상적인 1차 검사는 RT-PCR과 혈청 IgM임
 * 홍역 퇴치국에서는 IgM 단독 양성의 양성예측도가 낮으므로 위양성, 검체 채취 시점, 최근 MMR 접종 및 역학적 연관성을 함께 평가
@@ -117,54 +121,64 @@
 * 백혈구감소·림프구감소 및 간효소 상승이 나타날 수 있으나 비특이적임
 * CBC, 전해질, 간기능검사, 흉부 X선 등은 탈수, 간염, 폐렴 또는 이차 세균감염이 의심될 때 선택적으로 시행
 
-### <mark style="color:orange;">감별 진단</mark>
+### <mark style="color:orange;">감별</mark>
 
-<table><thead><tr><th width="125">질환</th><th>주요 감별점</th></tr></thead><tbody><tr><td>풍진</td><td>비교적 경한 발열·전신증상, 후이개·후두부 림프절병증; Koplik 반점 없음</td></tr><tr><td>돌발진</td><td>주로 영유아; 수일간의 고열이 떨어진 뒤 몸통부터 발진</td></tr><tr><td>성홍열</td><td>인두염, 딸기혀, 사포 같은 미세 발진, Pastia 선</td></tr><tr><td>약물발진</td><td>새 약물 노출과의 시간적 연관성, 소양감; 3 Cs·Koplik 반점 없음</td></tr><tr><td>가와사키병</td><td>5일 이상 발열, 양측 비화농성 결막충혈, 구강·사지 변화와 경부 림프절병증</td></tr><tr><td>기타 바이러스 발진</td><td>Parvovirus B19, HHV-6, 장바이러스 등; 연령·노출력과 발진 경과를 종합</td></tr><tr><td>여행 관련 발열·발진</td><td>뎅기열 등; 여행지역, 혈소판감소, 출혈·쇼크 소견 확인</td></tr></tbody></table>
+<table><thead><tr><th width="125">질환</th><th>주요 감별점</th></tr></thead><tbody><tr><td><strong>풍진</strong></td><td>비교적 경한 발열·전신증상, 귀뒤·후두부 림프절병증; Koplik 반점 없음</td></tr><tr><td><strong>돌발진</strong></td><td>주로 영유아; 수일간의 고열이 떨어진 뒤 몸통부터 발진</td></tr><tr><td><strong>성홍열</strong></td><td>인두염, 딸기혀, 사포 같은 미세 발진, Pastia 선</td></tr><tr><td><strong>약물발진</strong></td><td>새 약물 노출과의 시간적 연관성, 소양감; 3 Cs·Koplik 반점 없음</td></tr><tr><td><strong>가와사키병</strong></td><td>5일 이상 발열, 양측 비화농성 결막충혈, 구강·사지 변화와 경부 림프절병증</td></tr><tr><td><strong>기타 바이러스 발진</strong></td><td>Parvovirus B19, HHV-6, 장바이러스 등; 연령·노출력과 발진 경과를 종합</td></tr><tr><td><strong>여행 관련 발열·발진</strong></td><td>뎅기열 등; 여행지역, 혈소판감소, 출혈·쇼크 소견 확인</td></tr></tbody></table>
 
 ***
 
 ```mermaid
-graph TD
+flowchart TD
     subgraph 의심부터_검사까지
-    A["홍역 의심<br/>발열·발진 또는 노출 후 증상 발생"] ---> B["홍역 의심?<br/>3Cs·Koplik·여행력·접촉력<br/>면역저하자는 발진 없어도 고려"]
+    A["홍역 의심<br/>발열·발진 또는 노출 후 증상 발생"] ---> B["홍역에 합당?<br/>3 Cs·Koplik 반점·여행력·접촉력<br/>면역저하자는 발진이 없어도 고려"]
     B -- "아니오" ---> C["통상적 발열·발진 평가"]
-    B -- "예" ---> D["내원 전 전화 확인 → 별도 동선<br/>환자 마스크(착용 가능 시)·의료진 호흡보호구<br/>음압격리실 우선, 없으면 별도 공간에 임시 격리"]
-    D ---> U["호흡부전·쇼크·의식 변화 등<br/>즉각 조치 필요?"]
-    U -- "예" ---> U1["응급 처치·수용기관 사전 연락 후 이송<br/>신고·검체 채취는 처치와 병행"]
+    B -- "예" ---> D["별도 동선·공기주의 격리<br/>환자 마스크(착용 가능 시), 의료진 호흡보호구<br/>음압격리실 우선, 없으면 별도 공간"]
+    D ---> U["Red Flags의 즉각 조치 항목에 해당?"]
+    U -- "예" ---> U1["즉각 조치<br/>응급 처치, 수용기관에 사전 연락 후 이송<br/>신고·검체 채취는 처치와 병행"]
     U -- "아니오" ---> E["24시간 이내 보건소 신고<br/>의사환자 단계부터 시행"]
     U1 ---> E
     E ---> F["검체 동시 채취<br/>구인두 또는 비인두 RT-PCR + 혈청 IgM"]
     end
     subgraph 결과_해석부터_접촉자관리까지
     F ---> G["검사 결과?"]
-    G -- "확진" ---> H["격리 유지: 발진 D0 → D+4까지<br/>무발진·면역저하는 별도 기준<br/>보건소 역학조사 협조"]
-    G -- "음성" ---> L["채취 시점 적절하고<br/>임상·역학적 의심 낮은가?"]
-    L -- "의심 높음/초기 검체" ---> M["공기주의 격리 유지<br/>PCR 또는 IgM 재검·보건소 협의<br/>재검 결과로 다시 판정"]
-    L -- "예, 충분히 배제됨" ---> I["보건당국·감염관리 판단 하에 격리 해제"]
-    E ---> J["의심 단계부터 접촉자 면역 상태 확인"]
-    J ---> K["연령·노출시간별 PEP 결정<br/>MMR 또는 IG"]
+    G -- "확진" ---> H["격리 유지: 발진일(D0)부터 D+4까지<br/>무발진·면역저하는 별도 기준<br/>보건소 역학조사 협조"]
+    G -- "음성" ---> L["채취 시점이 적절하고<br/>임상·역학적 의심이 낮은가?"]
+    L -- "아니오" ---> N["공기주의 격리 유지<br/>PCR 또는 IgM 재검, 보건소 협의<br/>재검 결과로 다시 판정"]
+    L -- "예" ---> I["보건당국·감염관리 판단하에<br/>격리 해제"]
+    E ---> J["의심 단계부터<br/>접촉자 면역 상태 확인"]
+    J ---> K["연령·노출 시간별 PEP 결정<br/>MMR 또는 면역글로불린"]
     end
-    classDef question fill:#fff9c4,stroke:#ffe082
-    class B,U,G,L question
-    style A fill:#eeeeee,stroke:#888888,stroke-width:2px
-    style D fill:#f96,stroke:#e65100,stroke-width:2px
-    style E fill:#f96,stroke:#e65100,stroke-width:2px
-    style F fill:#e1f5fe,stroke:#01579b
-    style K fill:#f3e5f5,stroke:#4a148c
-```
-<p align="center"><strong>홍역 의심 시 초기 대응 알고리듬</strong></p>
 
-<p align="center"><em><mark style="color:$info;">Ref. 질병관리청 홍역 대응 지침 (2026.5); CDC Clinical Overview of Measles</mark></em></p>
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef lab fill:#e8f8e8,stroke:#4caf50
+    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef followup fill:#d0e8ff,stroke:#1a6abf
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    class A start
+    class B,U,G,L decision
+    class U1 emergency
+    class D,E caution
+    class F lab
+    class H,K care
+    class I,N followup
+    class C,J plain
+```
+
+<p align="center"><strong>홍역 의심 시 초기 대응 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : 질병관리청 홍역 대응 지침 2026; CDC Clinical Overview of Measles)</mark></em></p>
 
 ***
 
 ## <mark style="background-color:$warning;">Management</mark>
 
-{% hint style="info" %}
-**홍역 대응의 핵심 흐름**
+### <mark style="color:orange;">치료 방침</mark>
 
-의심 즉시 공기주의 격리와 24시간 이내 신고를 시행함. PCR·IgM 검체 채취와 접촉자 확인·PEP 검토를 병행하며, PEP 시한이 짧으므로 검사 결과를 기다려 접촉자 조치를 늦추지 않음.
-{% endhint %}
+* 의심 즉시 공기주의 격리와 24시간 이내 신고를 시행
+* PCR·IgM 검체 채취와 접촉자 확인·PEP 검토를 병행하며, PEP 시한이 짧으므로 검사 결과를 기다려 접촉자 조치를 늦추지 않음
+* 특이 항바이러스제는 없음 - 수분 공급, 해열, Vit A 투여(소아)와 합병증 감시가 중심
 
 ### <mark style="color:orange;">감염관리와 격리</mark>
 
@@ -172,11 +186,13 @@ graph TD
 * 환자에게 착용 가능한 경우 수술용 마스크를 착용시키고 음압격리실에 우선 배치. 없으면 문을 닫은 별도 진료실에 임시 격리하고 일반 환자와 동선·공유 공기를 분리하며, 감염관리실·보건소와 이후 진료·필요시 이송 계획을 협의
 * 표준주의와 공기주의를 적용하고 환자 진료영역에 들어갈 때 N95 또는 적절히 밀착된 동등 수준의 호흡보호구를 사용
   * CDC는 의료진의 홍역 면역 여부와 관계없이 호흡보호구 착용을 권고
-  * 질병관리청 지침에는 면역이 확인된 의료종사자의 예외가 함께 기술되어 있으므로 국내에서는 기관 감염관리 규정을 따름
+  * 질병관리청 지침은 면역이 확인된 의료종사자의 예외를 함께 두고 있으므로 기관 감염관리 규정을 따름
 * 환자가 머물렀던 공간은 충분히 환기하고, 의료기관 접촉자 범위는 환자가 떠난 뒤 최대 2시간 동안 같은 공간을 이용한 사람까지 고려
-  * 환자 퇴실 후 공기교환횟수에 따른 공기정화 시간이 지날 때까지 공간을 비워 두며(최대 2시간 고려), 그 전에 출입하는 의료진은 호흡보호구를 착용 <mark style="color:$info;">[CDC 의료기관 홍역 감염관리 2025]</mark>
+  * 환자 퇴실 후 공기교환횟수에 따른 공기정화 시간이 지날 때까지 공간을 비워 두며(최대 2시간 고려), 그 전에 출입하는 의료진은 호흡보호구를 착용 <mark style="color:$info;">\[CDC]</mark>
 * 환자 격리 : 발진 발생일을 0일(D0)로 하여 4일째(D+4)까지 출근·등교·등원 및 외부활동 제한; 일반 환자는 5일째(D+5)부터 보건당국·의료진 판단에 따라 격리 해제
-  * 발진 없는 의사환자 : 국내 2026년 지침에 따라 **발열 발생일을 기준으로 D+9까지** 매일 발진 여부를 관찰하며 격리. 도중 발진이 생기면 그 발진일을 D0로 다시 산정하여 D+4까지 격리함. 발열도 없으면 다른 증상 발생일을 기준으로 하며 해제는 보건소와 결정 <mark style="color:$info;">[질병관리청 홍역 대응 지침 2026, p24·28]</mark>
+  * 발진 없는 의사환자 : **발열 발생일을 기준으로 D+9까지** 매일 발진 여부를 관찰하며 격리 <mark style="color:$info;">\[질병관리청 2026]</mark>
+    * 도중 발진이 생기면 그 발진일을 D0로 다시 산정하여 D+4까지 격리
+    * 발열도 없으면 다른 증상 발생일을 기준으로 하며 해제는 보건소와 결정
   * 중증 면역저하자는 질병 경과와 바이러스 배출 가능성을 고려하여 격리기간을 개별 결정하며, 위 D+4·D+9만으로 기계적으로 해제하지 않음
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
@@ -190,7 +206,7 @@ graph TD
 
 #### <mark style="color:$primary;">면역의 증거</mark>
 
-* 다음 중 하나 이상이면 국내에서 홍역 면역이 있는 것으로 간주
+* 다음 중 하나 이상이면 홍역 면역이 있는 것으로 간주
   * 실험실 검사로 확진된 홍역 병력
   * 생후 12개월 이후, 4주 이상의 간격으로 시행한 홍역 함유 백신 2회 접종 기록
   * 혈청검사에서 홍역 IgG 항체 확인
@@ -198,7 +214,7 @@ graph TD
 * 의료종사자는 출생연도만으로 면역을 인정하지 않음
 * 모체 항체의 지속기간은 개인과 산모의 면역 획득 방식에 따라 달라지므로 출생 후 6개월간 완전한 보호가 지속된다고 단정하지 않음
 * 자연감염 후 면역은 대개 평생 지속
-* 유효한 2회 접종 기록이 있으면 효과 확인을 위한 항체검사나 홍역 예방 목적의 3차 MMR을 일률적으로 권하지 않음. 이는 볼거리 유행 시 특정 고위험군에 대한 미국 ACIP의 3차 접종 권고와 구분함 <mark style="color:$info;">[CDC Measles Vaccine Recommendations 2026]</mark>
+* 유효한 2회 접종 기록이 있으면 효과 확인을 위한 항체검사나 홍역 예방 목적의 3차 MMR을 일률적으로 권하지 않음. 이는 볼거리 유행 시 특정 고위험군에 대한 미국 ACIP의 3차 접종 권고와 구분함 <mark style="color:$info;">\[CDC]</mark>
 
 #### <mark style="color:$primary;">MMR 예방접종</mark>
 
@@ -227,20 +243,22 @@ MMR 백신은 닭 배아 섬유아세포 배양 백신으로 난백 단백질이
 
 #### <mark style="color:$primary;">접촉자 조치와 노출 후 예방요법(PEP)</mark>
 
-* 모든 접촉자에서 접종 기록, 확진 병력, 항체검사 및 국내 출생연도 기준으로 면역 여부를 확인
+* 모든 접촉자에서 접종 기록, 확진 병력, 항체검사 및 출생연도 기준으로 면역 여부를 확인
 * 노출 후 경과시간은 **처음 노출된 시점**을 기준으로 판단하며, 보건소·역학조사관과 신속히 협의
 * 면역 증거 확인을 위해 IgG 검사를 활용할 수 있으나 **검사 결과를 기다리느라 MMR 72시간·IG 6일의 PEP 시한을 넘기지 않음**
 
-<table><thead><tr><th width="140">접촉자</th><th width="160">처음 노출 후 ≤72시간</th><th width="160">처음 노출 후 ＞72시간&#126;6일</th><th>노출 후 ＞6일</th></tr></thead><tbody><tr><td>면역의 증거 있음</td><td colspan="3">PEP 불필요; 마지막 노출 후 21일까지 증상 모니터링</td></tr><tr><td>생후 ＜6개월</td><td colspan="2">IMIG 0.5 ㎖/㎏ IM(최대 15 ㎖)<sup>†</sup></td><td>PEP 권고하지 않음; 마지막 노출 후 21일까지 격리</td></tr><tr><td>생후 6&#126;11개월, 비면역</td><td>MMR 접종 우선<sup>‡</sup>; 접종 후 일반 환경에서는 격리 불필요</td><td>IMIG 0.5 ㎖/㎏ IM(최대 15 ㎖)<sup>†</sup></td><td>PEP 권고하지 않음; 마지막 노출 후 21일까지 격리</td></tr><tr><td>≥12개월, 비면역</td><td>MMR 접종<sup>‡</sup>; 일반 환경에서는 격리 불필요</td><td>routine PEP는 권고하지 않으며 마지막 노출 후 21일까지 격리. 밀접·장시간 노출과 중증 위험을 고려하여 보건당국과 IMIG<sup>†</sup> 여부 협의</td><td>마지막 노출 후 21일까지 격리; 이후 향후 노출 예방을 위해 MMR 접종</td></tr><tr><td>MMR 1회 접종(생후 12개월 이후 유효 1차 접종)</td><td colspan="3">노출 전에 유효한 1차 접종을 받은 경우 마지막 생백신 접종 후 ≥28일 간격으로 2차 MMR 접종; 일반 환경에서는 격리 불필요. 의료기관 환경은 아래 별도 기준에 따라 판단</td></tr><tr><td>면역 없는 임신부</td><td colspan="2">IVIG 400 ㎎/㎏ IV<sup>†</sup></td><td>PEP 권고하지 않음; 마지막 노출 후 21일까지 격리</td></tr><tr><td>중증 면역저하자</td><td colspan="2">접종력·항체 유무와 관계없이 IVIG 400 ㎎/㎏ IV<sup>†</sup></td><td>PEP 권고하지 않음; 마지막 노출 후 21일까지 격리</td></tr></tbody></table>
+<table><thead><tr><th width="140">접촉자</th><th width="160">처음 노출 후 ≤72시간</th><th width="160">처음 노출 후 ＞72시간~6일</th><th>노출 후 ＞6일</th></tr></thead><tbody><tr><td><strong>면역의 증거 있음</strong></td><td colspan="3">PEP 불필요; 마지막 노출 후 21일까지 증상 모니터링</td></tr><tr><td><strong>생후 ＜6개월</strong></td><td colspan="2">IMIG 0.5 ㎖/㎏ IM(최대 15 ㎖)¹⁾</td><td>PEP 권고하지 않음; 마지막 노출 후 21일까지 격리</td></tr><tr><td><strong>생후 6~11개월, 비면역</strong></td><td>MMR 접종 우선²⁾; 접종 후 일반 환경에서는 격리 불필요</td><td>IMIG 0.5 ㎖/㎏ IM(최대 15 ㎖)¹⁾</td><td>PEP 권고하지 않음; 마지막 노출 후 21일까지 격리</td></tr><tr><td><strong>≥12개월, 비면역</strong></td><td>MMR 접종²⁾; 일반 환경에서는 격리 불필요</td><td>일률적인 PEP는 권고하지 않으며 마지막 노출 후 21일까지 격리. 밀접·장시간 노출과 중증 위험을 고려하여 보건당국과 IMIG¹⁾ 여부 협의</td><td>마지막 노출 후 21일까지 격리; 이후 향후 노출 예방을 위해 MMR 접종</td></tr><tr><td><strong>MMR 1회 접종(생후 12개월 이후 유효 1차 접종)</strong></td><td colspan="3">1차 접종과 ≥28일 간격으로 2차 MMR 접종; 일반 환경에서는 격리 불필요. 의료기관 환경은 아래 별도 기준에 따라 판단</td></tr><tr><td><strong>면역 없는 임신부</strong></td><td colspan="2">IVIG 400 ㎎/㎏ IV¹⁾</td><td>PEP 권고하지 않음; 마지막 노출 후 21일까지 격리</td></tr><tr><td><strong>중증 면역저하자</strong></td><td colspan="2">접종력·항체 유무와 관계없이 IVIG 400 ㎎/㎏ IV¹⁾</td><td>PEP 권고하지 않음; 마지막 노출 후 21일까지 격리</td></tr></tbody></table>
 
-<sup>†</sup> IG(IMIG/IVIG) 투여자는 잠복기가 연장될 수 있어 증상 모니터링을 마지막 노출 후 **28일까지** 연장하며, 원칙적으로 가정 내 격리도 28일까지 권고한다. 어린이집·학교·직장 복귀는 면역상태·접촉 강도·주변 고위험군을 고려하여 개별 판단하고, 의료기관 환경에서는 28일까지 업무·출입을 제한한다.\
-<sup>‡</sup> 노출 후 72시간 이내 MMR을 접종하면 일반 환경(가정·어린이집·학교 등)에서는 격리하지 않을 수 있으나, **노출 전 접종력이 없는 의료기관 종사자·출입자는 마지막 노출 후 21일까지 별도 업무·출입 제한 기준을 적용**한다. 노출 전 1회 접종 의료종사자는 아래 별도 기준으로 판단한다. 생후 6\~11개월의 조기접종은 유효한 1차 접종으로 인정하지 않으며, 12개월 이후 표준일정에 따라 재접종한다.
+> ¹⁾_면역글로불린(IMIG/IVIG) 투여자는 잠복기가 연장될 수 있어 증상 모니터링과 가정 내 격리를 마지막 노출 후 **28일까지** 연장. 어린이집·학교·직장 복귀는 면역 상태, 접촉 강도, 주변 고위험군을 고려하여 개별 판단하고, 의료기관에서는 28일까지 업무·출입을 제한_\
+> ²⁾_노출 후 72시간 이내 MMR을 접종하면 가정·어린이집·학교 등 일반 환경에서는 격리하지 않을 수 있으나, **노출 전 접종력이 없는 의료기관 종사자·출입자는 마지막 노출 후 21일까지 업무·출입 제한 기준을 적용**. 생후 6\~11개월의 조기접종은 유효한 1차 접종으로 인정하지 않으며, 12개월 이후 표준일정에 따라 재접종_
 
-* 일반 비면역 접촉자의 격리가 필요한 경우 국내 지침상 통상 **처음 노출 후 5일째부터 마지막 노출 후 21일째까지** 제한하며, 보건당국의 추가 조치가 있으면 따름. IG 투여자는 위 각주에 따라 기간·복귀 여부를 개별 결정
-* **노출 전 유효한 MMR 1회 접종 의료종사자** : 국내 2026년 지침의 의료기관 별도 기준에서는 노출 후 ≤72시간에 2차 접종하면 업무복귀가 가능하며, 2차 접종도 1차와 ≥28일 간격을 지켜야 함. 72시간 이내 2차 접종을 못하면 처음 노출 후 5일째부터 마지막 노출 후 21일째까지 업무배제를 권고. CDC는 노출 전 1회 접종자의 업무 지속을 허용하므로 국내 조치는 감염관리실·보건소와 결정 <mark style="color:$info;">[질병관리청 홍역 대응 지침 2026, p41\~42; CDC 2024]</mark>
+* 일반 비면역 접촉자의 격리 기간 : **처음 노출 후 5일째부터 마지막 노출 후 21일째까지**; 보건당국의 추가 조치가 있으면 따름
+* 노출 전 유효한 MMR을 1회 접종한 의료종사자
+  * 노출 후 ≤72시간에 2차 접종(1차와 ≥28일 간격)하면 업무 복귀 가능; 접종하지 못하면 처음 노출 후 5일째부터 마지막 노출 후 21일째까지 업무 배제 <mark style="color:$info;">\[질병관리청 2026]</mark>
+  * CDC는 업무 제한 없이 2차 접종과 증상 감시를 권고하므로, 실제 조치는 감염관리실·보건소와 결정 <mark style="color:$info;">\[CDC]</mark>
 * PEP를 받았더라도 증상 감시를 계속하며, 증상이 발생하면 접종·항체 유무와 관계없이 즉시 업무·등교를 중단하고 홍역 의사환자 경로로 평가
 
-**면역글로불린 투여 원칙**
+#### <mark style="color:$primary;">면역글로불린 투여 원칙</mark>
 
 * 홍역 노출 후 가능한 한 빨리, 늦어도 6일 이내 투여
 * IMIG : 0.5 ㎖/㎏ IM, 최대 15 ㎖; 한 주사부위에 5 ㎖를 초과하지 않음
@@ -250,7 +268,6 @@ MMR 백신은 닭 배아 섬유아세포 배양 백신으로 난백 단백질이
 * MMR과 IG를 같은 노출에 임의로 병용하지 않음
   * MMR 접종 후 14일 이내 IG 투여가 불가피해지면 생백신 반응이 저하될 수 있어 이후 재접종 여부·간격을 전문의와 결정
   * IG는 생백신 면역반응을 방해하므로 PEP 목적으로 IG를 투여받은 경우 MMR 접종은 **IMIG 투여 후 최소 6개월, IVIG(400 ㎎/㎏) 투여 후 최소 8개월**이 지난 뒤 시행
-* IG 투여자는 잠복기가 연장될 수 있어 마지막 노출 후 28일까지 증상 모니터링하며, 가정 내 격리도 원칙적으로 28일까지 연장; 어린이집·학교·직장 복귀는 접촉 강도와 주변 고위험군을 고려하여 개별 판단
 * 사용 가능 제제와 수급 여부는 투여 전 보건소·약제부와 확인
 
 #### <mark style="color:$primary;">가정 내 관리</mark>
@@ -264,33 +281,37 @@ MMR 백신은 닭 배아 섬유아세포 배양 백신으로 난백 단백질이
 
 ### <mark style="color:orange;">해열제</mark>
 
-* 발열의 숫자보다 통증·불편감 완화를 목적으로 한 가지 해열제를 체중 기준으로 투여
-* 소아 acetaminophen(세토펜현탁액은 생후 4개월 이상) : 10\~15 ㎎/㎏/회 q4\~6hr PRN; 1일 최대 5회·75 ㎎/㎏(성인 최대용량 초과 금지), 제품별 한도를 우선 적용
-  * <mark style="color:blue;">\[세토펜현탁액]</mark> 32 ㎎/㎖
-* ibuprofen : 5\~10 ㎎/㎏/회 q6\~8hr PRN; 일반 소아 용량의 상한은 40 ㎎/㎏/d이나 **현행 어린이부루펜시럽 허가상 연령별 1일 최대용량도 함께 적용**
-  * 1\~2세 400 ㎎(20 ㎖), 3\~6세 600 ㎎(30 ㎖), 7\~10세 800 ㎎(40 ㎖), 11\~14세 1,000 ㎎(50 ㎖)/d; 체중별 상한과 연령별 허가 상한 중 낮은 값을 적용 <mark style="color:$info;">[허가사항, 2026.11.2 확인]</mark>
-  * 일반 소아 임상용량은 ≥6개월에서 사용하나, 해당 제품의 허가 용량표는 1세부터 제시됨. 6\~11개월은 제품 허가와 구분하여 의료진이 개별 판단하며, 만 2세 미만은 허가상 투여 전 상담 대상임. 탈수, 수분 섭취 불량 또는 신장질환이 있으면 피함
-  * <mark style="color:blue;">\[어린이부루펜시럽]</mark> 20 ㎎/㎖
-* 성인 acetaminophen(속방형) : 500\~1,000 ㎎ q6\~8hr PRN. 이 챕터 외래 처방례는 1일 최대 3 g으로 제한하며, 허가 최대 4 g/d와 구분함
-* **Acetaminophen 주요 금기** : 소화성궤양, 심한 간·신장장애·심장기능저하·혈액 이상, aspirin 천식 또는 그 병력, 바르비탈계·삼환계 항우울제 복용 등에서는 투여하지 않음; 음주 중 복용하지 않음 <mark style="color:$info;">[허가사항]</mark>
-* **Ibuprofen 주요 금기** : 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, aspirin·다른 NSAID에 의한 과민반응, 중증 혈액 이상·신장장애·간장애·심장기능부전·고혈압, 고용량 methotrexate 병용, 임신 말기 3개월 등. 임신 20주 이후에는 태아 신기능·양수 감소 위험으로 원칙적으로 피함 <mark style="color:$info;">[허가사항]</mark>
-* acetaminophen 함유 감기약 등과 중복하지 않음. 새로 발생한 수포·점막 미란·피부 통증 또는 급격히 악화되는 발진은 약물 과민반응도 평가하며 의심 약물을 중단
-* acetaminophen과 ibuprofen의 routine 교차투여는 용량·간격 오류 위험 때문에 권고하지 않음
-* 소아·청소년에게 aspirin을 투여하지 않음
+* 통증·불편감 완화를 위해 한 가지만 필요시 사용; acetaminophen과 NSAID의 일률적 교차·병용 투여는 용량·간격 오류 위험 때문에 권고하지 않음
+* 소아·청소년에게 aspirin을 투여하지 않음(Reye 증후군 위험)
+* acetaminophen
+  * 소아 : 1회 10\~15 ㎎/㎏ q4\~6h prn; 최대 5회/d 및 75 ㎎/㎏/d(4 g/d 초과 금지)
+    * <mark style="color:blue;">\[</mark>[<mark style="color:blue;">세토펜현탁액</mark>](https://health.kr/drug/A11A0610B0025)<mark style="color:blue;">]</mark>(32 ㎎/㎖) : 1회 약 0.31\~0.47 ㎖/㎏; 생후 ＜4개월은 진료 후 개별 결정
+  * 성인 : 500\~1,000 ㎎ q6\~8h prn, 최대 4 g/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>; 저체중·영양불량·간질환·과음 시 감량
+  * 금기 : 소화성궤양, 심한 간장애·신장애·심장기능저하·혈액 이상, aspirin 천식 또는 그 병력, 바르비탈계 약물·삼환계 항우울제(TCA) 복용, 음주 상태
+  * 감기약 등 복합제에 든 acetaminophen까지 합산
+* ibuprofen
+  * 소아 : 생후 ≥6개월에서 1회 5\~10 ㎎/㎏ q6\~8h prn; 최대 40 ㎎/㎏/d
+    * <mark style="color:blue;">\[</mark>[<mark style="color:blue;">어린이부루펜시럽</mark>](https://health.kr/drug/2019101800001)<mark style="color:blue;">]</mark>(20 ㎎/㎖) : 1회 0.25\~0.5 ㎖/㎏; 연령별 1일 최대량(예: 3\~6세 600 ㎎)을 넘지 않는지 확인
+  * 성인 : 200\~400 ㎎ tid\~qid prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://health.kr/drug/A11A0500A0097)<mark style="color:blue;">]</mark>
+  * 금기 : 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, aspirin·다른 NSAID 과민반응, 심한 간장애·신장애·심장기능부전·고혈압·혈액 이상, 고용량 methotrexate 병용, 임신 말기 3개월 등
+  * 탈수, 수분 섭취 불량, 신기능 저하에서는 보류하고 수분 상태를 재평가; 임신 20주 이후에는 태아 신기능 저하·양수 감소 위험으로 피함
+* 제품별 연령·체중 용량 : ☞ [발열](../220_/011_-fever.md#antipyretics)
+* 새로 발생한 수포, 점막 미란, 피부 통증 또는 급격히 악화되는 발진이 있으면 약물 과민반응을 평가하고 의심 약물을 중단
 
 ### <mark style="color:orange;">Vit A</mark>
 
-* WHO는 5세 미만 홍역 의심 소아에게, AAP·CDC는 홍역 소아에서 의료진 감독하에 Vit A 투여를 고려하도록 권고하며 중증·입원 환아에서는 적극적으로 투여
+* WHO는 5세 미만 홍역 의심 소아에게 2회 투여를 권고하고, AAP·CDC는 홍역 소아에서 의료진 감독하에 투여를 고려하도록 권고; 중증·입원 환아에서는 적극적으로 투여
 * 진단 즉시 1회 투여하고 다음 날 같은 용량을 반복(총 2회)
   * ＜6개월 : 50,000 IU PO qd ×2d
   * 6\~11개월 : 100,000 IU PO qd ×2d
   * ≥12개월 : 200,000 IU PO qd ×2d
-* **질병관리청 예방접종 대상 감염병 관리 지침(2024)** : Vit A 결핍의 임상 증상·징후가 있으면 **2\~4주 후** 같은 연령별 1회 용량을 추가 투여함. WHO의 현행 fact sheet는 **안구 합병증을 동반한 결핍에서 4\~6주 후** 3차 투여를 제시하므로 적용 기준을 구분하고, 안구 침범 시 소아감염·안과와 협의 <mark style="color:$info;">[질병관리청 2024; WHO 2026]</mark>
+* Vit A 결핍의 징후가 있으면 같은 연령별 용량을 1회 추가 투여(3차); 안구 침범 시 소아감염·안과와 협의
+  * 추가 투여 시점 : 2\~4주 후 <mark style="color:$info;">\[질병관리청 2024]</mark>; 안구 합병증을 동반한 결핍에서 4\~6주 후 <mark style="color:$info;">\[WHO]</mark>
 * 예방 목적으로 사용하거나 MMR 백신을 대신할 수 없음
 * 연령별 고용량 치료에 맞는 단일성분 경구제의 함량·제형을 보건소·약제부와 확인; 종합비타민을 여러 정 복용하는 방식으로 대체하지 않음
 
 {% hint style="danger" %}
-고용량 Vit A의 반복·과량 투여는 간, 골격, 피부 및 중추신경계 독성을 일으킬 수 있음. 임신부에게 소아 홍역 치료에 사용하는 고용량 Vit A 요법을 routine으로 투여하지 않음 - 고용량 Vit A는 태아 기형(두개안면·심혈관·중추신경계 기형 등) 위험이 있는 것으로 알려져 있으므로 임신부에서는 특히 주의함. 환자·보호자가 임의로 고용량 보충제를 복용하지 않도록 교육함.
+고용량 Vit A의 반복·과량 투여는 간, 골격, 피부 및 중추신경계 독성을 일으킬 수 있음. 태아 기형(두개안면·심혈관·중추신경계 기형 등) 위험이 있으므로 임신부에게 소아 홍역 치료용 고용량 요법을 투여하지 않음. 환자·보호자가 임의로 고용량 보충제를 복용하지 않도록 교육함
 {% endhint %}
 
 ### <mark style="color:orange;">항바이러스제</mark>
@@ -300,12 +321,12 @@ MMR 백신은 닭 배아 섬유아세포 배양 백신으로 난백 단백질이
 
 ### <mark style="color:orange;">항생제</mark>
 
-* 홍역 자체 또는 바이러스성 폐렴에 routine으로 투여하지 않음
+* 홍역 자체 또는 바이러스성 폐렴에 일률적으로 투여하지 않음
 * 세균성 중이염, 세균성 폐렴 등 이차 세균감염이 확인되거나 강하게 의심될 때 해당 감염에 맞추어 투여
 
 ## <mark style="color:green;">시술 및 기타 처치</mark>
 
-* 호흡부전·쇼크·뇌염 의심 또는 중증 탈수는 응급 처치와 격리입원 평가; 필요 시 산소·정맥 수액 및 합병증 치료를 시행
+* 호흡부전·쇼크·뇌염 의심 또는 중증 탈수는 응급 처치와 격리입원 평가; 필요시 산소·정맥 수액 및 합병증 치료를 시행
 * 고위험군이거나 가정 내 안전한 격리가 어려운 경우 입원 필요성을 개별 판단하고 수용기관에 사전 연락
 
 ***
@@ -321,39 +342,41 @@ MMR 백신은 닭 배아 섬유아세포 배양 백신으로 난백 단백질이
 * B05.9 합병증 없는 홍역 Measles without complication
 * A81.1 아급성 경화성 범뇌염 Subacute sclerosing panencephalitis
 
-✽B05(홍역)는 범주코드이며 실제 진단에는 합병증에 맞는 완전코드를 선택. 괄호 안 별표(\*) 코드는 해당 발현 병태의 분류를 표시하며 단독 주진단으로 사용하지 않음. SSPE는 급성 홍역뇌염과 구분하여 A81.1로 분류 (KCD-9, 2026.1.1 시행)
+> _괄호 안 별표(\*) 코드는 발현 병태의 분류이며 단독 주진단으로 사용하지 않음. SSPE는 급성 홍역뇌염과 구분하여 A81.1로 분류_
 
 ***
 
 ## <mark style="color:purple;">처방례</mark>
 
-{% hint style="info" %}
-아래 처방은 예시임. 두 해열제를 동시에 routine 처방하지 않으며, 탈수·신장질환·병용약물과 제품별 금기를 확인함.
-{% endhint %}
+> **처방례 1. 15 ㎏ 소아 - acetaminophen**
+>
+> ```
+> 세토펜현탁액 32 ㎎/㎖   1회 6 ㎖   q4~6h prn  (최대 5회/d)
+> ```
+>
+> 약제 정보: [<mark style="color:blue;">세토펜현탁액 32 ㎎/㎖</mark>](https://health.kr/drug/A11A0610B0025)
+>
+> _✽1회 192 ㎎(12.8 ㎎/㎏). 발열·통증으로 불편할 때만 사용하고 호전되면 중단_
 
-> **처방례 1. 15 ㎏ 소아 - acetaminophen 선택 시**
+> **처방례 2. 4세·15 ㎏ 소아 - ibuprofen**
 >
 > ```
-> 세토펜현탁액 32 ㎎/㎖　6 ㎖　PO　q4~6hr　PRN 발열·통증 (1일 최대 4회)
+> 어린이부루펜시럽 20 ㎎/㎖   1회 5 ㎖   q6~8h prn  (최대 4회/d)
 > ```
 >
-> _✽1회 192 ㎎(12.8 ㎎/㎏); 이 예시의 처방 상한은 1일 4회이며 일반 허가 상한 5회와 구분함. 호전되면 중단_
+> 약제 정보: [<mark style="color:blue;">어린이부루펜시럽 20 ㎎/㎖</mark>](https://health.kr/drug/2019101800001)
+>
+> _✽1회 100 ㎎(6.7 ㎎/㎏), 1일 최대 400 ㎎. 탈수·신장질환이 없는 경우에만 사용. 처방례 1과 2 중 하나를 선택하며 일률적으로 병용·교차 투여하지 않음_
 
-> **처방례 2. 4세·15 ㎏ 소아 - ibuprofen 선택 시**
+> **처방례 3. 성인 - 발열·통증**
 >
 > ```
-> 어린이부루펜시럽 20 ㎎/㎖　5 ㎖　PO　q6~8hr　PRN 발열·통증 (1일 최대 4회)
+> 타이레놀정 500 ㎎/T   1~2T   tid prn
 > ```
 >
-> _✽1회 100 ㎎(6.7 ㎎/㎏); 1일 최대 4회(400 ㎎); 4세의 허가상 상한 600 ㎎/d 및 체중별 상한 600 ㎎/d 이내. 탈수·신장질환이 없는 경우에만 사용_
-
-> **처방례 3. 성인 - 해열·통증**
+> 약제 정보: [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://health.kr/drug/2021082400002)
 >
-> ```
-> 타이레놀정 500 ㎎　1~2정　PO　q6~8hr　PRN 발열·통증 (1일 최대 6정=3 g)
-> ```
->
-> _✽1일 최대 3 g을 기본으로 하고, 저체중·영양불량·장기간 금식·간질환·과음이 있으면 추가 감량; 허가 최대 4 g/d를 저위험 성인에서 적용할 수 있으나 본 예시는 3 g/d로 제한함. 심한 간장애 등 금기는 감량 투여 대상과 구분함. 경한 안구 자극에는 무보존제 인공눈물을 제품별 용법에 따라 보조적으로 고려할 수 있으나, 심한 눈부심·안구통 또는 시력저하는 안과 평가를 우선함_
+> _✽저체중·영양불량·장기간 금식·간질환·과음이 있으면 감량. 경한 안구 자극에는 무보존제 인공눈물을 보조적으로 고려할 수 있으나, 심한 눈부심·안구통 또는 시력저하는 안과 평가를 우선_
 
 ***
 
@@ -375,23 +398,23 @@ MMR 백신은 닭 배아 섬유아세포 배양 백신으로 난백 단백질이
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* 질병관리청. [홍역 대응 지침](https://www.kdca.go.kr/bbs/kdca/55/311031/artclView.do). 2026.5. 2026.5.29. 접촉자 관리·PEP 개정 반영.
-* 질병관리청. [2026년도 예방접종 대상 감염병 관리 지침](https://www.kdca.go.kr/bbs/kdca/55/311032/artclView.do). 2026.6.11 개정. 비타민 A 추가 투여 간격의 인용 근거는 아래 2024년판과 WHO 2026.
-* 질병관리청. [2024년도 예방접종 대상 감염병 관리 지침](https://ulsancidc.or.kr/kor/?idx=1762&mode=fdn&num=1&pCode=MN0000019&pg=2). 홍역 치료의 비타민 A 결핍 시 추가 투여 간격.
-* CDC. [Clinical Overview of Measles](https://www.cdc.gov/measles/hcp/clinical-overview/index.html). 2026.8.5.
-* CDC. [Interim Infection Prevention and Control Recommendations for Measles in Healthcare Settings](https://www.cdc.gov/infection-control/hcp/measles/index.html). 2025.
-* CDC. [Measles: Infection Control in Healthcare Personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/measles.html). 2024.4.5.
-* CDC. [Manual for the Surveillance of Vaccine-Preventable Diseases, Chapter 7: Measles](https://www.cdc.gov/surv-manual/php/table-of-contents/chapter-7-measles.html). 2025.
-* CDC. [Laboratory Testing for Measles](https://www.cdc.gov/measles/php/laboratories/index.html). 2024.
-* CDC. [Measles Vaccine Recommendations](https://www.cdc.gov/measles/hcp/vaccine-considerations/index.html). 2026.
-* WHO. [Measles](https://www.who.int/news-room/fact-sheets/detail/measles). 2026.
-* ICTV. [Genus: Morbillivirus](https://ictv.global/report/chapter/paramyxoviridae/paramyxoviridae/morbillivirus).
+* 질병관리청. [홍역 대응 지침](https://www.kdca.go.kr/bbs/kdca/55/311031/artclView.do). 2026.5.29 수정
+* 질병관리청. [2026년도 예방접종 대상 감염병 관리 지침](https://www.kdca.go.kr/bbs/kdca/55/311032/artclView.do). 2026.6.11 수정
+* 질병관리청. [2024년도 예방접종 대상 감염병 관리 지침](https://ulsancidc.or.kr/kor/?idx=1762&mode=fdn&num=1&pCode=MN0000019&pg=2). 2024
+  * Vit A 결핍 시 추가 투여 간격
+* CDC. [Clinical Overview of Measles](https://www.cdc.gov/measles/hcp/clinical-overview/index.html). 2026
+* CDC. [Interim Infection Prevention and Control Recommendations for Measles in Healthcare Settings](https://www.cdc.gov/infection-control/hcp/measles/index.html). 2025
+* CDC. [Measles: Infection Control in Healthcare Personnel](https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/measles.html). 2024
+* CDC. [Manual for the Surveillance of Vaccine-Preventable Diseases, Chapter 7: Measles](https://www.cdc.gov/surv-manual/php/table-of-contents/chapter-7-measles.html). 2025
+* CDC. [Laboratory Testing for Measles](https://www.cdc.gov/measles/php/laboratories/index.html). 2024
+* CDC. [Measles Vaccine Recommendations](https://www.cdc.gov/measles/hcp/vaccine-considerations/index.html). 2026
+* WHO. [Measles](https://www.who.int/news-room/fact-sheets/detail/measles). 2026
+* ICTV. [Genus: Morbillivirus](https://ictv.global/report/chapter/paramyxoviridae/paramyxoviridae/morbillivirus)
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
-* 질병코드 : KCD-9(2026.1.1 시행).
-* 국가예방접종 비용 지원은 위 질병관리청 홍역 대응 지침의 예방접종·임시예방접종 항목 참조.
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
@@ -419,22 +442,22 @@ MMR 백신은 닭 배아 섬유아세포 배양 백신으로 난백 단백질이
 
 * **충분히 쉬고 물을 자주 나누어 드세요.** 설사나 구토가 있으면 물과 경구수분보충액을 조금씩 자주 드세요. 탈수 위험이 있는 영유아에서는 스포츠음료보다 경구수분보충액을 우선 사용합니다.
 * **방을 자주 환기하고 가능하면 별도 방에서 지내세요.** 가족 중 면역이 없는 영유아, 임신부, 면역저하자와는 접촉을 피해주세요.
-* **발진이 시작된 날을 0일로 하여 4일째까지는 외출·등교·출근을 하지 마세요.** 예를 들어 월요일에 발진이 시작되면 금요일까지 격리하고, 토요일부터 의료진·보건소의 안내에 따라 복귀할 수 있습니다. 발진이 없는 경우나 면역력이 크게 저하된 경우에는 격리 기간을 별도로 안내받으세요.
+* **발진이 시작된 날을 0일로 하여 4일째까지는 외출·등교·출근을 하지 마세요.** 예를 들어 월요일에 발진이 시작되면 금요일까지 격리하고, 토요일부터 주치의·보건소의 안내에 따라 복귀할 수 있습니다. 발진이 없는 경우나 면역력이 크게 저하된 경우에는 격리 기간을 별도로 안내받으세요.
 
 #### <mark style="color:$primary;">약은 어떻게 써야 하나요?</mark>
 
 * 열과 몸살 기운에는 처방받은 해열제 한 가지만 사용하세요. 감기약과 성분이 겹치지 않는지 확인하고, 시럽은 흔든 뒤 전용 계량기구로 재세요.
 * 두 가지 해열제를 임의로 번갈아 사용하지 마세요. 탈수되었거나 물을 잘 못 마시거나 신장 질환이 있으면 이부프로펜은 피하세요.
 * 항생제는 홍역 바이러스 자체에는 효과가 없으며, 세균 합병증이 있을 때만 처방됩니다.
-* Vitamin A는 처방된 경우에만, 처방된 용량만 복용하세요. 임의로 추가 복용하면 오히려 해로울 수 있습니다.
+* 비타민 A는 처방된 경우에만, 처방된 용량만 복용하세요. 임의로 추가 복용하면 오히려 해로울 수 있습니다.
 
-#### <mark style="color:$primary;">이럴 때는 즉시 병원을 방문하세요</mark>
+#### <mark style="color:$primary;">이럴 때는 즉시 응급실로 가세요</mark>
 
 * 숨쉬기 힘들어하거나 입술·손끝이 파랗게 보이는 경우
 * 심하게 처지거나 의식이 흐려지거나 경련이 있는 경우
 * 물을 전혀 마시지 못하거나 소변량이 눈에 띄게 줄어든 경우
 
-**다음의 경우에는 당일 진료를 받으세요**
+#### <mark style="color:$primary;">이럴 때는 당일 진료를 받으세요</mark>
 
 * 발진 후 3일 이상 고열이 지속되거나 좋아지다가 다시 열이 오르는 경우
 * 기침이 심하거나 가슴이 아프거나 피가 섞인 가래가 나오는 경우
@@ -444,4 +467,4 @@ MMR 백신은 닭 배아 섬유아세포 배양 백신으로 난백 단백질이
 
 * 생후 12\~15개월과 만 4\~6세에 시행하는 MMR 2회 접종은 홍역을 약 97% 예방하며 장기간 보호 효과가 있습니다. 접종을 완료했더라도 노출 후 의심 증상이 생기면 평가가 필요합니다.
 * 1968년 이후 출생한 성인 중 면역의 증거가 없으면 최소 1회, 의료종사자·해외여행자·대학생 등 고위험군은 최소 4주 간격으로 2회 접종합니다.
-* 홍역 환자와 접촉했다면 증상이 없어도 즉시 의료기관이나 보건소에 문의하세요. 면역상태·연령·임신 여부와 노출 후 경과시간에 따라 72시간 이내 MMR 또는 6일 이내 면역글로불린이 발병을 예방하거나 증상을 완화할 수 있습니다. ⏰
+* 홍역 환자와 접촉했다면 증상이 없어도 즉시 의료기관이나 보건소에 문의하세요. 면역상태·연령·임신 여부와 노출 후 경과시간에 따라 72시간 이내 MMR 또는 6일 이내 면역글로불린이 발병을 예방하거나 증상을 완화할 수 있습니다.
