@@ -13,9 +13,9 @@
 
 ## <mark style="color:green;">원인</mark>
 
-### <mark style="color:orange;">원인균</mark>
+### <mark style="color:orange;">원인 병원체</mark>
 
-* 원인균 : 바이러스(외래 급성 물 설사의 대부분), 세균, 기생충
+* 병원체 : 바이러스(외래 급성 물 설사의 대부분), 세균, 기생충
   * 외래 급성 물 설사는 바이러스성 또는 원인 미상인 경우가 많고 대부분 자연 호전됨. 성인에서는 norovirus가 흔하고 소아에서도 norovirus·rotavirus 등이 중요하나 백신 접종률·지역·시기·감시 대상에 따라 다름
   * 혈성 설사·고열·심한 복통·여행력·집단 발병이 있으면 세균성 원인의 가능성이 높아지며, 입원 환자·면역저하자는 세균성 감염·CDI·기회감염 및 비감염성 원인을 함께 고려
 * 발열·심한 복통·혈변은 침습성 감염 가능성을 높이나 증상만으로 병원체를 확정할 수 없음
@@ -27,25 +27,25 @@
 <table><thead><tr><th width="140">위험인자</th><th>세부 내용</th></tr></thead><tbody><tr><td><strong>여행</strong></td><td>저개발 국가 방문; 식품·물 위생 주의 미흡</td></tr><tr><td><strong>면역저하</strong></td><td>쇠약, 영양 불량, 면역억제제 사용, HIV</td></tr><tr><td><strong>시설 생활</strong></td><td>보호·요양 시설 거주, 최근 입원</td></tr><tr><td><strong>약물</strong></td><td>항생제(최근 3개월 내), PPI (위산 감소 → 방어 약화)</td></tr><tr><td><strong>임신</strong></td><td>면역 변화, <em>Listeria</em> 등 위험 증가</td></tr><tr><td><strong>만성 간질환</strong></td><td>생굴 등 날 해산물 섭취 후 <em>Vibrio vulnificus</em> 패혈증 위험 ↑↑</td></tr></tbody></table>
 
 {% hint style="danger" %}
-**만성 간질환 환자의 날 해산물 섭취 주의** : 간경변·만성 간염 등 만성 간질환 환자는 생굴 섭취 후 _Vibrio vulnificus_ 패혈증 위험이 건강인보다 수십 배 높으며 사망률이 매우 높음. 여름철 특히 주의하고 날 조개·생굴 섭취를 반드시 피해야 함
+**만성 간질환 환자의 날 해산물 섭취 주의** : 간경변증·만성 간염 등 만성 간질환 환자는 생굴 섭취 후 _Vibrio vulnificus_ 패혈증 위험이 건강인보다 수십 배 높으며 사망률이 매우 높음. 여름철 특히 주의하고 날 조개·생굴 섭취를 반드시 피해야 함
 {% endhint %}
 
-### <mark style="color:orange;">원인균별 임상 특징</mark>
+### <mark style="color:orange;">병원체별 임상 특징</mark>
 
 #### <mark style="color:$primary;">바이러스 vs. 세균 비교</mark>
 
-<table data-search="false"><thead><tr><th width="130">특징</th><th width="230">바이러스</th><th>세균</th></tr></thead><tbody><tr><td><strong>계절</strong></td><td>온대: 겨울 / 열대: 연중</td><td>여름, 우기</td></tr><tr><td><strong>전염 경로</strong></td><td>분변-경구, 음식</td><td>음식·물, 분변-경구</td></tr><tr><td><strong>잠복기</strong></td><td>대개 1~3일</td><td>수 시간~수일 (병원체별 차이)</td></tr><tr><td><strong>이환 부위</strong></td><td>주로 소장</td><td>소장 또는 대장</td></tr><tr><td><strong>설사 양상</strong></td><td>대개 물 설사, 비염증성</td><td>물 설사 또는 염증성 설사</td></tr><tr><td><strong>발열</strong></td><td>보통 없음 또는 경미</td><td>침습성 설사에서 흔함</td></tr><tr><td><strong>구토</strong></td><td>흔함 (특히 norovirus)</td><td>미리 형성된 독소형에서 흔함</td></tr><tr><td><strong>치료 원칙</strong></td><td>대증 치료; 항생제 불필요</td><td>대증 치료; 일부에서 항생제 고려</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="130">특징</th><th width="230">바이러스</th><th>세균</th></tr></thead><tbody><tr><td><strong>계절</strong></td><td>온대: 겨울 / 열대: 연중</td><td>여름, 우기</td></tr><tr><td><strong>전염 경로</strong></td><td>분변-경구, 음식</td><td>음식·물, 분변-경구</td></tr><tr><td><strong>잠복기</strong></td><td>대개 1~3일</td><td>수 시간~수일 (병원체별 차이)</td></tr><tr><td><strong>이환 부위</strong></td><td>주로 소장</td><td>소장 또는 대장</td></tr><tr><td><strong>설사 양상</strong></td><td>대개 물 설사, 비염증성</td><td>물 설사 또는 염증성 설사</td></tr><tr><td><strong>발열</strong></td><td>보통 없음 또는 경미 (rotavirus는 흔함)</td><td>침습성 설사에서 흔함</td></tr><tr><td><strong>구토</strong></td><td>흔함 (특히 norovirus)</td><td>미리 형성된 독소형에서 흔함</td></tr><tr><td><strong>치료 원칙</strong></td><td>대증 치료; 항생제 불필요</td><td>대증 치료; 일부에서 항생제 고려</td></tr></tbody></table>
 
 > _위 비교는 전형적인 경향이며 예외가 많음._\
 > _&#x45;TEC·콜레라·독소형 식중독 등 세균 감염도 비염증성 물 설사를 자주 일으킴._
 
 <p align="center"><em><mark style="color:$info;">Ref. Harrison's Principles of Internal Medicine 21st ed. 2022</mark></em></p>
 
-#### <mark style="color:$primary;">균주별 임상 양상</mark>
+#### <mark style="color:$primary;">병원체별 임상 양상</mark>
 
 <table data-search="false"><thead><tr><th width="210">병원체</th><th width="98">발열</th><th width="98">복통</th><th width="98">구역·구토</th><th width="98">혈변</th><th>점액변</th></tr></thead><tbody><tr><td><em><strong>Salmonella</strong></em></td><td>++</td><td>++</td><td>+</td><td>+</td><td>±</td></tr><tr><td><em><strong>Shigella</strong></em></td><td>++</td><td>++</td><td>++</td><td>++</td><td>+</td></tr><tr><td><em><strong>Campylobacter</strong></em></td><td>++</td><td>++</td><td>++</td><td>+</td><td>±</td></tr><tr><td><strong>STEC (O157:H7 등)</strong></td><td>0/±</td><td>++</td><td>+</td><td>++</td><td>0/±</td></tr><tr><td><em><strong>C. difficile</strong></em></td><td>+</td><td>+</td><td>NC</td><td>0/±</td><td>+</td></tr><tr><td><em><strong>Yersinia</strong></em></td><td>++</td><td>++</td><td>+</td><td>+</td><td>±</td></tr><tr><td><em><strong>Vibrio</strong></em><strong> (비콜레라)</strong></td><td>±</td><td>++</td><td>++</td><td>+</td><td>±</td></tr><tr><td><em><strong>E. histolytica</strong></em></td><td>±</td><td>+</td><td>+</td><td>+</td><td>+</td></tr><tr><td><em><strong>Cryptosporidium</strong></em></td><td>±</td><td>±</td><td>±</td><td>NC</td><td>NC</td></tr><tr><td><em><strong>Giardia</strong></em></td><td>NC</td><td>+</td><td>+</td><td>NC</td><td>NC</td></tr><tr><td><strong>Norovirus</strong></td><td>NC/경미</td><td>+</td><td><strong>++</strong></td><td>NC</td><td>NC</td></tr></tbody></table>
 
-> _++=흔함, +=발생함, ±=변이, NC=전형적이지 않음, 0=드물거나 없음. STEC=Shiga toxin-producing E. coli._\
+> _++=흔함, +=발생함, ±=일정하지 않음, NC=전형적이지 않음, 0=드물거나 없음. STEC=Shiga toxin-producing E. coli._\
 > _&#x4E;orovirus: 구토 우세, 짧은 잠복기(12\~48시간), 폭발적 집단 발생이 특징. 발열은 경미하거나 없음._\
 > _&#xBE44;콜레라 Vibrio는 주로 장염비브리오(V. parahaemolyticus)를 뜻함. 콜레라는 전형적으로 혈변 없는 다량의 물 설사이며, V. vulnificus는 패혈증 경고(위 hint) 참조._\
 > _&#x53;TEC: 강력한 시가 독소(Shiga toxin)에 의해 심한 출혈성 결장염(hemorrhagic colitis)을 유발하므로 혈성 설사와 심한 복통이 특징이나 초기에는 비혈성 설사일 수 있음. 대변 백혈구 검사는 원인 병원체를 판별하는 데 권고되지 않음._
@@ -56,18 +56,18 @@
 
 **1\~6시간**
 
-<table><thead><tr><th width="148">원인균</th><th width="141">증상 / 설사 특징</th><th>원인 음식 / 관련 인자</th></tr></thead><tbody><tr><td><em><strong>S. aureus</strong></em></td><td>구역, 구토, 설사</td><td>햄, 가금류, 감자/계란 샐러드, 마요네즈, 크림 패스트리</td></tr><tr><td><em><strong>Bacillus cereus</strong></em></td><td>구역, 구토, 설사</td><td>볶음밥</td></tr></tbody></table>
+<table><thead><tr><th width="148">병원체</th><th width="141">증상 / 설사 특징</th><th>원인 음식 / 관련 인자</th></tr></thead><tbody><tr><td><em><strong>S. aureus</strong></em></td><td>구역, 구토, 설사</td><td>햄, 가금류, 감자/계란 샐러드, 마요네즈, 크림 패스트리</td></tr><tr><td><em><strong>Bacillus cereus</strong></em></td><td>구역, 구토, 설사</td><td>볶음밥</td></tr></tbody></table>
 
 **8\~16시간**
 
-<table><thead><tr><th width="148">원인균</th><th width="195">증상 / 설사 특징</th><th>원인 음식 / 관련 인자</th></tr></thead><tbody><tr><td><em><strong>C. perfringens</strong></em></td><td>복통, 설사 (구토는 드묾)</td><td>소/가금류 고기, 콩류, gravy</td></tr><tr><td><em><strong>B. cereus</strong></em></td><td>복통, 설사 (구토는 드묾)</td><td>육류, 채소, 말린 콩, 시리얼</td></tr></tbody></table>
+<table><thead><tr><th width="148">병원체</th><th width="195">증상 / 설사 특징</th><th>원인 음식 / 관련 인자</th></tr></thead><tbody><tr><td><em><strong>C. perfringens</strong></em></td><td>복통, 설사 (구토는 드묾)</td><td>소/가금류 고기, 콩류, gravy</td></tr><tr><td><em><strong>B. cereus</strong></em></td><td>복통, 설사 (구토는 드묾)</td><td>육류, 채소, 말린 콩, 시리얼</td></tr></tbody></table>
 
 **수 시간\~수일: 독소형 외 감염 (잠복기가 서로 겹침)**
 
-<table data-search="false"><thead><tr><th width="187">원인균</th><th width="142">증상 / 설사 특징</th><th>원인 음식 / 관련 인자</th></tr></thead><tbody><tr><td><em><strong>Vibrio cholerae</strong></em></td><td>물 설사</td><td>어패류, 물</td></tr><tr><td><strong>ETEC</strong></td><td>물 설사</td><td>샐러드, 치즈, 육류, 물; 여행</td></tr><tr><td><strong>STEC</strong></td><td>혈성 설사</td><td>소고기, 살라미, 비살균 우유/채소, 사과 주스; 단체 생활, 고령</td></tr><tr><td><em><strong>Salmonella</strong></em></td><td>염증성 설사</td><td>소고기, 가금류, 계란, 유제품</td></tr><tr><td><em><strong>Campylobacter</strong></em></td><td>염증성 설사</td><td>가금류, 비살균 우유; 여행, 동물 접촉</td></tr><tr><td><em><strong>Shigella</strong></em></td><td>dysentery</td><td>감자/계란 샐러드, 상추, 비살균 채소; 밀집 생활, 여행</td></tr><tr><td><em><strong>V. parahaemolyticus</strong></em></td><td>주로 물 설사; 때때로 혈변</td><td>연체동물, 갑각류</td></tr><tr><td><strong>Norovirus</strong></td><td>발열, 복통, 구토, 물 설사</td><td>감염 분변/구토물에 오염; 레스토랑, 단체 시설</td></tr><tr><td><strong>Rotavirus</strong></td><td>발열, 복통, 구토, 물 설사</td><td>감염 분변에 오염; 단체 시설, 어린이 시설</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="187">병원체</th><th width="142">증상 / 설사 특징</th><th>원인 음식 / 관련 인자</th></tr></thead><tbody><tr><td><em><strong>Vibrio cholerae</strong></em></td><td>물 설사</td><td>어패류, 물</td></tr><tr><td><strong>ETEC</strong></td><td>물 설사</td><td>샐러드, 치즈, 육류, 물; 여행</td></tr><tr><td><strong>STEC</strong></td><td>혈성 설사</td><td>소고기, 살라미, 비살균 우유, 생채소, 사과 주스; 단체 생활, 고령</td></tr><tr><td><em><strong>Salmonella</strong></em></td><td>염증성 설사</td><td>소고기, 가금류, 계란, 유제품</td></tr><tr><td><em><strong>Campylobacter</strong></em></td><td>염증성 설사</td><td>가금류, 비살균 우유; 여행, 동물 접촉</td></tr><tr><td><em><strong>Shigella</strong></em></td><td>dysentery</td><td>감자/계란 샐러드, 상추, 생채소; 밀집 생활, 여행</td></tr><tr><td><em><strong>V. parahaemolyticus</strong></em></td><td>주로 물 설사; 때때로 혈변</td><td>연체동물, 갑각류</td></tr><tr><td><strong>Norovirus</strong></td><td>구토, 복통, 물 설사; 발열은 없거나 경미</td><td>감염 분변/구토물에 오염; 레스토랑, 단체 시설</td></tr><tr><td><strong>Rotavirus</strong></td><td>발열, 복통, 구토, 물 설사</td><td>감염 분변에 오염; 단체 시설, 어린이 시설</td></tr></tbody></table>
 
 > _ETEC=Enterotoxigenic E. coli._\
-> _&#xC704; 시간대는 대략적인 경향임. Norovirus는 12\~48시간, 비티푸스 Salmonella는 6시간\~6일, 장염비브리오는 4\~96시간에도 발병하므로 '16시간 초과'로 일률 분류하지 않음._
+> _&#xC704; 시간대는 대략적인 경향임. Norovirus는 12\~48시간, 비장티푸스 Salmonella는 6시간\~6일, 장염비브리오는 4\~96시간에도 발병하므로 '16시간 초과'로 일률 분류하지 않음. CDC는 C. perfringens 6\~24시간, STEC 대개 3\~4일로 제시함._
 
 <p align="center"><em><mark style="color:$info;">Ref. Harrison's Principles of Internal Medicine 21st ed. 2022</mark></em></p>
 
@@ -98,22 +98,23 @@
 * 저혈압·말초 순환 부전·의식 변화·무뇨 또는 현저한 핍뇨 `중증 탈수` `쇼크`
 * 발열 또는 저체온에 저혈압·의식 변화·장기 기능 이상 동반 `패혈증`
 * 심한 복통과 복막 자극 징후·복벽 강직 `장 천공` `장 허혈`
+* 생후 3개월 미만 영아의 ≥38℃ 발열 또는 반응 저하·수유 불량 등 전신 상태 악화 `소아 중증 감염`
 * 혈성 설사 중 또는 호전 후 소변 감소·창백·멍·혈소판 감소·신기능 악화 `HUS`
 * 면역저하자의 심한 설사·발열에 활력징후 불안정 또는 장기 기능 이상 동반 `중증 감염`
 * 만성 간질환 환자의 날 해산물 섭취 후 발열·저혈압·통증성 수포성 피부 병변 `V. vulnificus 패혈증`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* 혈변·농변 또는 ≥38.5℃ 발열에 심한 복통·전신 증상 동반 `침습성 장염` `STEC`
+* 혈변·농변, ≥38.5℃ 발열 또는 심한 복통 `침습성 장염` `STEC`
 * ≥6회/24시간의 설사 지속과 기립 시 어지럼·빈맥 등 탈수 진행, 또는 지속 구토로 경구 수분 섭취 불가 `탈수`
-* 고령·허약, 임신, 영아 또는 면역저하자의 중등도 이상 설사 `중증화 고위험군`
-* 최근 3개월 내 항생제 사용 후 새 설사에 발열·복통 동반 `C. difficile 감염`
+* 고령·허약, 임신, 영아 또는 면역저하자의 중등증 이상 설사 `중증화 고위험군`
+* 최근 3개월 내 항생제 사용 또는 의료기관 노출 후 중등증 이상이거나 발열·복통을 동반한 설사 `C. difficile 감염`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
 * 대증 치료 48\~72시간 후에도 호전이 없거나 7일 이상 지속되는 설사 `원충 감염` `약물성 설사`
 * 14일 이상 지속되는 설사 `지속성 설사` `IBD` `감염 후 IBS`
-* 설사 소실 후에도 지속되는 체중 감소·복통 `흡수 불량` `IBD` `악성 종양`
+* 설사 소실 후에도 지속되는 체중 감소·복통 `흡수장애` `IBD` `악성 종양`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -121,15 +122,15 @@
 
 **구토**
 
-<table><thead><tr><th width="130">균주</th><th width="123">잠복기</th><th>원인 음식</th></tr></thead><tbody><tr><td><em><strong>S. aureus</strong></em></td><td>1~6시간</td><td>샐러드, 유제품, 육류</td></tr><tr><td><em><strong>B. cereus</strong></em></td><td>1~6시간</td><td>쌀밥, 육류</td></tr><tr><td><strong>Norovirus</strong></td><td>12~48시간</td><td>조개, 조리된 음식, 샐러드, 샌드위치, 주스</td></tr></tbody></table>
+<table><thead><tr><th width="130">병원체</th><th width="123">잠복기</th><th>원인 음식</th></tr></thead><tbody><tr><td><em><strong>S. aureus</strong></em></td><td>1~6시간</td><td>샐러드, 유제품, 육류</td></tr><tr><td><em><strong>B. cereus</strong></em></td><td>1~6시간</td><td>쌀밥, 육류</td></tr><tr><td><strong>Norovirus</strong></td><td>12~48시간</td><td>조개, 조리된 음식, 샐러드, 샌드위치, 주스</td></tr></tbody></table>
 
 **물 설사**
 
-<table><thead><tr><th width="161">균주</th><th width="197">잠복기</th><th>원인 음식</th></tr></thead><tbody><tr><td><em><strong>C. perfringens</strong></em></td><td>8~16시간</td><td>육류, 가금류, 고기 국물</td></tr><tr><td><strong>ETEC</strong></td><td>1~3일</td><td>분변 오염(물/음식)</td></tr><tr><td><strong>Enteric viruses</strong></td><td>10~72시간</td><td>분변 오염(물/음식)</td></tr><tr><td><em><strong>C. parvum</strong></em></td><td>2~10일 (평균 7일)</td><td>채소, 과일, 비살균 우유, 물</td></tr><tr><td><em><strong>C. cayetanensis</strong></em></td><td>대개 1주 (2~14일 이상)</td><td>수입 베리류, 바질</td></tr></tbody></table>
+<table><thead><tr><th width="161">병원체</th><th width="197">잠복기</th><th>원인 음식</th></tr></thead><tbody><tr><td><em><strong>C. perfringens</strong></em></td><td>8~16시간</td><td>육류, 가금류, 고기 국물</td></tr><tr><td><strong>ETEC</strong></td><td>1~3일</td><td>분변 오염(물/음식)</td></tr><tr><td><strong>Enteric viruses</strong></td><td>10~72시간</td><td>분변 오염(물/음식)</td></tr><tr><td><em><strong>C. parvum</strong></em></td><td>2~10일 (평균 7일)</td><td>채소, 과일, 비살균 우유, 물</td></tr><tr><td><em><strong>C. cayetanensis</strong></em></td><td>대개 1주 (2~14일 이상)</td><td>수입 베리류, 바질</td></tr></tbody></table>
 
 **염증성 설사 (발열, 혈성/점액성 설사)**
 
-<table><thead><tr><th width="242">균주</th><th width="150">잠복기</th><th>원인 음식</th></tr></thead><tbody><tr><td><em><strong>Campylobacter</strong></em></td><td>2~5일</td><td>가금류, 비살균 우유, 물</td></tr><tr><td><strong>Nontyphoidal </strong><em><strong>Salmonella</strong></em></td><td>6시간~6일</td><td>계란, 가금류, 육류, 비살균 우유/주스, 날 음식</td></tr><tr><td><strong>STEC</strong></td><td>1~8일</td><td>갈아 놓은 쇠고기, 비살균 우유/주스, 날 채소, 물</td></tr><tr><td><em><strong>Shigella</strong></em><strong> spp</strong></td><td>1~3일</td><td>분변 오염(물/음식)</td></tr><tr><td><em><strong>V. parahaemolyticus</strong></em></td><td>4~96시간</td><td>익히지 않은 조개</td></tr></tbody></table>
+<table><thead><tr><th width="242">병원체</th><th width="150">잠복기</th><th>원인 음식</th></tr></thead><tbody><tr><td><em><strong>Campylobacter</strong></em></td><td>2~5일</td><td>가금류, 비살균 우유, 물</td></tr><tr><td><strong>Nontyphoidal </strong><em><strong>Salmonella</strong></em></td><td>6시간~6일</td><td>계란, 가금류, 육류, 비살균 우유/주스, 날 음식</td></tr><tr><td><strong>STEC</strong></td><td>1~8일</td><td>갈아 놓은 쇠고기, 비살균 우유/주스, 날 채소, 물</td></tr><tr><td><em><strong>Shigella</strong></em><strong> spp</strong></td><td>1~3일</td><td>분변 오염(물/음식)</td></tr><tr><td><em><strong>V. parahaemolyticus</strong></em></td><td>4~96시간</td><td>익히지 않은 조개</td></tr></tbody></table>
 
 <p align="center"><em><mark style="color:$info;">Ref. Approach to the adult with acute diarrhea in resource-rich settings. UpToDate 2024</mark></em></p>
 
@@ -137,7 +138,7 @@
 
 * 혈성 설사에서 실무적으로 특히 중요한 세 병원체를 우선 감별. 단, _Salmonella_, _Yersinia_, 비콜레라 _Vibrio_, _E. histolytica_ 등과 허혈성 대장염·IBD 등 비감염성 원인도 고려
 
-<table><thead><tr><th width="130">균주</th><th>발열</th><th>혈변</th><th>복통</th><th>항생제</th><th>특기 사항</th></tr></thead><tbody><tr><td><strong>STEC</strong></td><td>드물거나 없음</td><td>흔함, 대량</td><td>매우 심함</td><td>일반적으로 피함</td><td>HUS 위험</td></tr><tr><td><em><strong>Shigella</strong></em></td><td>흔함 (++)</td><td>흔함, 점액 동반</td><td>중등도, tenesmus</td><td>중증·고위험군에서 감수성 기반 사용</td><td>tenesmus, 이질</td></tr><tr><td><em><strong>Campylobacter</strong></em></td><td>흔함 (++)</td><td>가능 (중등도)</td><td>심한 경련성</td><td>중증 시 사용</td><td>가금류 노출력</td></tr></tbody></table>
+<table><thead><tr><th width="130">병원체</th><th>발열</th><th>혈변</th><th>복통</th><th>항생제</th><th>특기 사항</th></tr></thead><tbody><tr><td><strong>STEC</strong></td><td>드물거나 없음</td><td>흔함, 대량</td><td>매우 심함</td><td>일반적으로 피함</td><td>HUS 위험</td></tr><tr><td><em><strong>Shigella</strong></em></td><td>흔함 (++)</td><td>흔함, 점액 동반</td><td>중등도, tenesmus</td><td>중증·고위험군에서 감수성 기반 사용</td><td>tenesmus, 이질</td></tr><tr><td><em><strong>Campylobacter</strong></em></td><td>흔함 (++)</td><td>가능 (중등도)</td><td>심한 경련성</td><td>중증 시 사용</td><td>가금류 노출력</td></tr></tbody></table>
 
 {% hint style="danger" %}
 **STEC 감별 핵심** : 혈변·심한 복통, 특히 무발열 또는 미열이면 STEC를 의심하나 발열만으로 배제하지 않음. 혈변·염증성 설사는 대변 배양/분자검사와 Shiga toxin 또는 독소 유전자 검사를 고려. STEC 의심 시 항생제·장운동억제제를 피하고 HUS를 추적; 패혈증·장티푸스 의심은 배양 채취 후 즉시 치료·의뢰하며 일률적으로 검사 결과를 기다리지 않음.
@@ -163,9 +164,9 @@
   * 중등증 이상 : 심한 설사(탈수), ≥6회/24시간, 심한 복통
   * 염증성 설사 : 혈성·점액성 변, 발열 ≥38.5℃
   * 고위험군 : 고령·허약, 요양 시설 거주, 기저 질환(심장 질환·IBD), 면역저하, 임신
-  * 7일 지속, 집단 내 전염 우려, 항생제 투여 예정
+  * 7일 이상 지속, 집단 내 전염 우려, 항생제 투여 예정
 * _C. difficile_ 검사 : GDH+toxin±NAAT 또는 NAAT+toxin 다단계 알고리듬; 엄격한 검체 제출 기준이 있는 기관은 NAAT 단독도 가능
-  * 생후 12개월 이하 routine 검사 금지; 1\~2세는 다른 원인을 배제한 뒤 제한적 검사
+  * 생후 12개월 이하에서는 일상적으로 검사하지 않음; 1\~2세는 다른 원인을 배제한 뒤 제한적 검사
   * 설명되지 않는 새로 발생한 하루 3회 이상의 무른 변에서 시행하며 최근 항생제 사용·입원·요양 시설 노출은 위험인자로 고려
   * 형태를 유지하지 못하는 대변만 검사하고 최근 완하제 투여 여부를 확인; 무증상 환자·형성변 검사 및 치료 후 test of cure는 시행하지 않음
 * STEC 확진 또는 강력히 의심되는 경우: CBC(hemoglobin·platelet), 전해질, BUN/creatinine을 반복 추적함. 설사 호전 후에도 HUS가 나타날 수 있으며 고위험 환자는 임상 경과에 따라 매일 검사; HUS 의심 시 말초혈액도말, LDH, bilirubin 추가
@@ -181,15 +182,15 @@
 • 세균성 병원체가 검출되어 감수성 검사 또는 공중 보건 조사가 필요하면 대변 배양(reflex culture)을 추가
 {% endhint %}
 
-#### <mark style="color:$primary;">대변 원인균 검사</mark>
+#### <mark style="color:$primary;">대변 병원체 검사</mark>
 
-* 다음 상황에서 원인균 검사를 시행 <mark style="color:$info;">\[대한감염학회 등 2019; IDSA 2017]</mark>
-* 혈변·점액변·심한 복통·압통·패혈증 징후 : _Salmonella_, _Shigella_, _Campylobacter_, _Yersinia_, _C. difficile_, STEC 대변 검사
-* 콜레라 유행 지역 여행 또는 오염된 물·음식 노출 후 다량의 쌀뜨물 설사 : 콜레라 대변 검사 (잠복기는 수 시간\~5일이며 3일을 넘었다고 배제하지 않음)
-* 집단 발생 또는 요양 시설·단체 시설 관련 발생 의심 : 대변 배양/분자검사로 원인 병원체를 확인하고 보건당국과 감염 관리·신고·역학 조사 필요성을 협의
-* 역학적 연관 + Shiga toxin 생성균 가능성 (발열 없이 혈성 설사 또는 심한 복통): Shiga toxin 검사. 검사실의 배양·분자검사가 O157 및 비-O157 STEC와 Shiga toxin 또는 독소 유전자를 검출하는지 확인
-* 여행자 14일 이상 설사 지속 : 기생충 검사
-* 설사 발생 전 8\~12주 내 항생제 복용력 : 임상적 검사 적응증을 충족하면 _C. difficile_ 검사; 항생제·입원력이 없어도 지역사회 CDI 가능
+* 다음 상황에서 병원체 검사를 시행 <mark style="color:$info;">\[대한감염학회 등 2019; IDSA 2017]</mark>
+  * 혈변·점액변·심한 복통·압통·패혈증 징후 : _Salmonella_, _Shigella_, _Campylobacter_, _Yersinia_, _C. difficile_, STEC 대변 검사
+  * 콜레라 유행 지역 여행 또는 오염된 물·음식 노출 후 다량의 쌀뜨물 설사 : 콜레라 대변 검사 (잠복기는 수 시간\~5일이며 3일을 넘었다고 배제하지 않음)
+  * 집단 발생 또는 요양 시설·단체 시설 관련 발생 의심 : 대변 배양/분자검사로 원인 병원체를 확인하고 보건당국과 감염 관리·신고·역학 조사 필요성을 협의
+  * 역학적 연관 + Shiga toxin 생성균 가능성 (발열 없이 혈성 설사 또는 심한 복통): Shiga toxin 검사. 검사실의 배양·분자검사가 O157 및 비-O157 STEC와 Shiga toxin 또는 독소 유전자를 검출하는지 확인
+  * 여행자 14일 이상 설사 지속 : 기생충 검사
+  * 설사 발생 전 8\~12주 내 항생제 복용력 : 임상적 검사 적응증을 충족하면 _C. difficile_ 검사; 항생제·입원력이 없어도 지역사회 CDI 가능
 * 대변 백혈구·lactoferrin·잠혈만으로 세균성 원인을 확정하거나 항생제 여부를 결정하지 않음
 * 기생충 일반 충란 검사만으로 _Cryptosporidium_·_Cyclospor&#x61;_&#xAC00; 빠질 수 있어 의심 병원체의 항원·PCR 또는 특수 염색을 별도 의뢰
 
@@ -219,21 +220,21 @@ flowchart TD
     CT --> CD["CDI 확인 시 <br/>중증도별 치료<br/>불필요한 원인 <br/>항생제 중단 검토"]
     C -- "아니오" --> T["해외여행·고위험군<br/>집단 발생·장기화 등?"]
     T -- "예" --> X["노출·기능적 <br/>중증도 평가<br/>선택 검사 및 <br/>치료 적응증 판단"]
-    X --> N["원인별 치료 단계로<br/>경증 여행자 설사는 <br/>항생제 불필요"]
+    X --> N["원인별 치료 단계로<br/>경증 여행자설사는 <br/>항생제 불필요"]
     T -- "아니오" --> W2["ORS·<br/>조기 식이와 <br/>경과 관찰"]
-    classDef neutral fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef question fill:#fff9c4,stroke:#ffe082
-    classDef test fill:#e8f5e9,stroke:#81c784
-    classDef treatment fill:#e3f2ff,stroke:#2196f3
-    classDef emergency fill:#ffdddd,stroke:#d32f2f
-    class A neutral
-    class U,P,Q,I,C,T question
-    class B,CT,X test
-    class S,AB,CD,W1,W2,N treatment
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef lab fill:#e8f8e8,stroke:#4caf50
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    class A start
+    class U,P,Q,I,C,T decision
+    class B,CT,X lab
+    class S,AB,CD,W1,W2,N care
     class E emergency
 ```
 
-> _치료 시작 48\~72시간 내 반응을 평가하고, 악화·탈수·혈변은 즉시 재평가. STEC은 설사 호전 뒤에도 HUS 징후를 확인._
+> _치료 시작 48\~72시간 내 반응을 평가하되, 혈변·탈수 진행은 당일, Red Flags의 즉각 조치 항목은 즉시 재평가. STEC는 설사 호전 뒤에도 HUS 징후를 확인._
 
 <p align="center"><strong>급성 감염성 설사 진단·치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : IDSA 2017; 대한감염학회 등 2019; CDC Yellow Book 2026; AGA 2026)</mark></em></p>
 
@@ -245,11 +246,11 @@ flowchart TD
 
 * 대부분 자연 호전 - 수분·전해질 보충과 대증 치료가 핵심
 * 항생제는 치료 이득이 기대되는 특정 세균·기생충 감염, 중증·전신 증상 또는 면역저하자에서 선별적으로 고려
-* 장 운동 억제제는 침습성 세균 감염(발열·혈성변) 시 사용하지 않음
+* 장운동억제제는 침습성 세균 감염(발열·혈성변) 시 사용하지 않음
 
 <mark style="color:cyan;">**항생제가 필요한 상황 vs. 일반적으로 불필요한 상황**</mark>
 
-<table><thead><tr><th width="327">항생제 적극 고려</th><th>일반적으로 불필요</th></tr></thead><tbody><tr><td>패혈증 또는 장티푸스(창자열) 의심</td><td>단순 물 설사 (바이러스 의심)</td></tr><tr><td>전형적인 중증 세균성이질</td><td>짧은 경과, 자연 호전 추세</td></tr><tr><td>해외여행 후 고열(≥38.5℃) 또는 패혈증</td><td>Norovirus 의심 집단 발생</td></tr><tr><td>면역저하자의 중증 혈성 설사</td><td>발열이 없거나 경미한 혈성 설사 (STEC 의심)</td></tr><tr><td>치료 적응증이 있는 병원체 확인</td><td>비티푸스 Salmonella (면역 정상, 합병증 위험 낮음)</td></tr><tr><td><em>C. difficile</em> 감염 (증상·검사 일치)</td><td>단순 바이러스 위장관염</td></tr></tbody></table>
+<table><thead><tr><th width="327">항생제 적극 고려</th><th>일반적으로 불필요</th></tr></thead><tbody><tr><td>패혈증 또는 장티푸스(창자열) 의심</td><td>단순 물 설사 (바이러스 의심)</td></tr><tr><td>전형적인 중증 세균성이질</td><td>짧은 경과, 자연 호전 추세</td></tr><tr><td>해외여행 후 고열(≥38.5℃) 또는 패혈증</td><td>Norovirus 의심 집단 발생</td></tr><tr><td>면역저하자의 중증 혈성 설사</td><td>발열이 없거나 경미한 혈성 설사 (STEC 의심)</td></tr><tr><td>치료 적응증이 있는 병원체 확인</td><td>비장티푸스 Salmonella (면역 정상, 합병증 위험 낮음)</td></tr><tr><td><em>C. difficile</em> 감염 (증상·검사 일치)</td><td>단순 바이러스 위장관염</td></tr></tbody></table>
 
 <mark style="color:cyan;">**약물 치료의 흔한 오류**</mark>
 
@@ -263,11 +264,11 @@ flowchart TD
 
 ### <mark style="color:orange;">수분 및 전해질 보충</mark>
 
-<table><thead><tr><th width="156">상황</th><th>권장 수액</th></tr></thead><tbody><tr><td><strong>경증 탈수</strong></td><td>ORS (경구 수분 보충액) 우선</td></tr><tr><td><strong>중등도 탈수</strong></td><td>ORS 우선; 경구 불가 시 IV 병용</td></tr><tr><td><strong>쇼크·패혈증</strong></td><td>Lactated Ringer's 또는 NS IV bolus 우선</td></tr><tr><td><strong>콜레라</strong></td><td>탈수 정도에 따라 ORS 우선; 중증 탈수·쇼크는 신속한 LR 또는 NS IV와 지속 소실량 보충. 마실 수 있으면 ORS 병행</td></tr></tbody></table>
+<table><thead><tr><th width="156">상황</th><th>권장 수액</th></tr></thead><tbody><tr><td><strong>경증 탈수</strong></td><td>ORS (경구 수분 보충액) 우선</td></tr><tr><td><strong>중등증 탈수</strong></td><td>ORS 우선; 경구 불가 시 IV 병용</td></tr><tr><td><strong>쇼크·패혈증</strong></td><td>Lactated Ringer's 또는 NS IV bolus 우선</td></tr><tr><td><strong>콜레라</strong></td><td>탈수 정도에 따라 ORS 우선; 중증 탈수·쇼크는 신속한 LR 또는 NS IV와 지속 소실량 보충. 마실 수 있으면 ORS 병행</td></tr></tbody></table>
 
 * 경구 수분 보충([ORS](083_-acute-diarrhea.md#ors)): 경증\~중등증 탈수의 일차 치료
 * 성인은 매 묽은 변 후 ORS 약 200\~250 ㎖부터 추가하고 실제 소실량·갈증·소변량에 따라 증량
-  * 많은 양의 물설사는 200\~250 ㎖로 보충이 부족할 수 있으며, 심부전·신부전 환자는 투여량과 전해질을 개별 조절
+  * 많은 양의 물 설사는 200\~250 ㎖로 보충이 부족할 수 있으며, 심부전·신부전 환자는 투여량과 전해질을 개별 조절
 * 중증 탈수·의식 변화·장마비 또는 ORS 실패 시는 등장성 정맥 수액 적용
   * 의식이 회복되고 마실 수 있으면 ORS 병행
 * WHO 저삼투압 ORS(Na 75 mEq/L)를 우선하며 분말형 ORS는 제품 설명에 따라 정확히 조제하고, 바로 마시는 액상형 ORS는 그대로 사용
@@ -278,7 +279,7 @@ flowchart TD
 
 * 금식은 권장하지 않음 - 가능한 한 조기에 정상 식이 재개
 * 초기에는 소화되기 쉬운 식품 선택: 죽, 삶은 감자, 토스트, 바나나
-* 유제품은 섭취 후 복부팽만·설사 악화 또는 이차성 유당 불내성이 의심될 때만 일시 제한
+* 유제품은 섭취 후 복부 팽만·설사 악화 또는 2차성 유당불내증이 의심될 때만 일시 제한
 * 고지방식·카페인·알코올도 증상을 악화하면 줄임
 * BRAT 식이(바나나·쌀밥·사과소스·토스트)처럼 몇 가지 음식으로만 제한하는 식이는 영양 불균형 우려로 권고하지 않음
 
@@ -290,7 +291,7 @@ flowchart TD
   * 알코올 손소독제는 _C. difficile_ 포자에 효과 없음 - 반드시 비누 세척
   * Norovirus가 의심될 때도 비누와 물을 이용한 손 씻기를 우선
 * 식품 안전 : 고기·해산물 충분히 가열, 생채소·과일 세척, 비살균 유제품 회피
-* 여행 시 : 병수(bottled water) 또는 끓인 물 사용; 길거리 음식·생선회 주의
+* 여행 시 : 밀봉된 생수 또는 끓인 물 사용; 길거리 음식·생선회 주의
 * 전파 예방 : 증상이 있는 동안 음식 조리·수영·성접촉을 피함
   * Norovirus 의심 시 증상 소실 후에도 최소 48시간 타인의 음식 조리·돌봄을 피하고, 식품 취급·의료·돌봄 종사자는 보건당국의 업무 복귀 기준을 따름
   * 확인된 _Shigella_ 감염 : 설사 소실 후 최소 2주간 성접촉 회피 <mark style="color:$info;">\[CDC]</mark>
@@ -309,7 +310,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">병원체별 항생제 선택</mark>
 
-<table data-search="false"><thead><tr><th width="135">병원체 / 상황</th><th width="276">선호 항생제 (용법)</th><th>비고</th></tr></thead><tbody><tr><td><strong>경험적 치료</strong><br>(적응증에 해당하는 중증 침습성 설사)</td><td>azithromycin 500 ㎎ qd × 3일<br>ciprofloxacin 500 ㎎ bid × 3일</td><td>면역 정상 성인의 혈성 설사에 일률적으로 투여하지 않음. 여행력·지역 내성·중증도에 따라 선택; 동남아·인도 등 fluoroquinolone 내성 <em>Campylobacter</em> 위험 지역에서는 azithromycin 우선</td></tr><tr><td><strong>여행자설사</strong><br>(중등증 이상, 비침습성)</td><td>azithromycin 1,000 ㎎ 단회<br>또는 500 ㎎ qd × 3일<br>rifaximin 200 ㎎ tid × 3일 (대안) <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11AOOOOO0736"><mark style="color:blue;">노르믹스</mark></a><mark style="color:blue;">]</mark></td><td>경증에는 항생제 권고하지 않음. rifaximin은 발열·혈변 없는 비침습성 설사에만 사용</td></tr><tr><td><em><strong>Shigella</strong></em></td><td>azithromycin 500 ㎎ qd × 3일<br>ciprofloxacin 500 ㎎ bid × 3일<br>ceftriaxone 1~2 g IV qd × 3~5일 (중증)</td><td>경증은 수액 치료만으로 호전 가능. 다제·광범위 내성 증가 → 치료 필요 시 배양 및 감수성검사에 따라 선택</td></tr><tr><td><em><strong>Campylobacter</strong></em></td><td>azithromycin 500 ㎎ qd × 3일</td><td>fluoroquinolone 내성 매우 흔함; 자연 호전도 많으므로 중증·고위험군 또는 증상 초기에 선별 사용</td></tr><tr><td><em><strong>V. cholerae</strong></em></td><td>doxycycline 300 ㎎ 단회 (감수성일 때)<br>ciprofloxacin 1 g 단회<br>azithromycin 1 g 단회</td><td>중증 탈수·고배출·초기 수분 치료 실패 또는 중증화 고위험군(임신, 고령, 중증 영양불량·HIV 등 동반 질환)에서 항생제 치료. 적극적 수액 보충이 치료의 핵심; 감수성·임신 여부를 고려하여 항생제 선택</td></tr><tr><td><strong>비티푸스 </strong><em><strong>Salmonella</strong></em></td><td>일반적으로 항생제 불필요</td><td>중증 감염, 면역저하, 생후 3개월 미만 영아, ≥50세이면서 죽상경화증 의심, 판막성·혈관내 질환·중요 관절질환 등 침습성 감염 고위험군에서 치료; 감수성에 따라 ceftriaxone, azithromycin 또는 ciprofloxacin 선택</td></tr><tr><td><strong>STEC (O157:H7 등)</strong></td><td>항생제 피함</td><td>발열이 없거나 경미한 혈성 설사와 심한 복통 시 특히 의심; HUS 위험 때문에 장 운동 억제제도 피함</td></tr><tr><td><em><strong>C. difficile</strong></em></td><td>vancomycin 경구 125 ㎎ qid × 10일 (초발, 비전격성)</td><td>중증도 분류·전격성·재발 치료는 아래 <a href="085_-acute-infectious-diarrhea.md#cdi">CDI</a> 참조</td></tr><tr><td><em><strong>Giardia</strong></em></td><td>tinidazole 2 g 단회, 식사와 함께 <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A2070A0134"><mark style="color:blue;">티니다진</mark></a><mark style="color:blue;">]</mark>(500 ㎎ 4정)<br>또는 metronidazole 250 ㎎ tid × 5~7일 <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0100A0080"><mark style="color:blue;">후라시닐</mark></a><mark style="color:blue;">]</mark></td><td>metronidazole의 <em>Giardia</em> 치료는 허가 외 사용</td></tr><tr><td><em><strong>E. histolytica</strong></em></td><td>metronidazole 500~750 ㎎ tid × 5~10일 <mark style="color:blue;">[후라시닐]</mark><br>또는 tinidazole 2 g qd × 2~3일 <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A2070A0134"><mark style="color:blue;">티니다진</mark></a><mark style="color:blue;">]</mark></td><td>이후 paromomycin(해외 약제) 등 luminal agent로 장내 낭종 제거 필요</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="135">병원체 / 상황</th><th width="276">선호 항생제 (용법)</th><th>비고</th></tr></thead><tbody><tr><td><strong>경험적 치료</strong><br>(적응증에 해당하는 중증 침습성 설사)</td><td>azithromycin 500 ㎎ qd × 3일<br>또는 ciprofloxacin 500 ㎎ bid × 3일</td><td>면역 정상 성인의 혈성 설사에 일률적으로 투여하지 않음. 여행력·지역 내성·중증도에 따라 선택; 동남아·인도 등 fluoroquinolone 내성 <em>Campylobacter</em> 위험 지역에서는 azithromycin 우선</td></tr><tr><td><strong>여행자설사</strong><br>(중등증 이상, 비침습성)</td><td>azithromycin 1,000 ㎎ 단회<br>또는 500 ㎎ qd × 3일<br>또는 rifaximin 200 ㎎ tid × 3일 (대안) <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11AOOOOO0736"><mark style="color:blue;">노르믹스</mark></a><mark style="color:blue;">]</mark></td><td>경증에는 항생제 권고하지 않음. rifaximin은 발열·혈변 없는 비침습성 설사에만 사용하며, tid × 3일은 국제 지침 용법임(제품의 허가 용법은 200 ㎎ 6시간마다)</td></tr><tr><td><em><strong>Shigella</strong></em></td><td>azithromycin 500 ㎎ qd × 3일<br>또는 ciprofloxacin 500 ㎎ bid × 3일<br>또는 ceftriaxone 1~2 g IV qd × 3~5일 (중증)</td><td>경증은 수액 치료만으로 호전 가능. 다제·광범위 내성 증가 → 치료 필요 시 배양 및 감수성검사에 따라 선택</td></tr><tr><td><em><strong>Campylobacter</strong></em></td><td>azithromycin 500 ㎎ qd × 3일</td><td>fluoroquinolone 내성 매우 흔함; 자연 호전도 많으므로 중증·고위험군 또는 증상 초기에 선별 사용</td></tr><tr><td><em><strong>V. cholerae</strong></em></td><td>doxycycline 300 ㎎ 단회 (감수성일 때)<br>또는 azithromycin 1 g 단회<br>또는 ciprofloxacin 1 g 단회</td><td>중증 탈수·고배출·초기 수분 치료 실패 또는 중증화 고위험군(임신, 고령, 중증 영양불량·HIV 등 동반 질환)에서 항생제 치료. 적극적 수액 보충이 치료의 핵심; 감수성·임신 여부를 고려하여 항생제 선택</td></tr><tr><td><strong>비장티푸스 </strong><em><strong>Salmonella</strong></em></td><td>일반적으로 항생제 불필요</td><td>중증 감염, 면역저하, 생후 3개월 미만 영아, ≥50세이면서 죽상경화증 의심, 판막성·혈관내 질환·중요 관절질환 등 침습성 감염 고위험군에서 치료; 감수성에 따라 ceftriaxone, azithromycin 또는 ciprofloxacin 선택</td></tr><tr><td><strong>STEC (O157:H7 등)</strong></td><td>항생제 피함</td><td>발열이 없거나 경미한 혈성 설사와 심한 복통 시 특히 의심; HUS 위험 때문에 장운동억제제도 피함</td></tr><tr><td><em><strong>C. difficile</strong></em></td><td>vancomycin 경구 125 ㎎ qid × 10일 (초발, 비전격성)</td><td>중증도 분류·전격성·재발 치료는 아래 <a href="085_-acute-infectious-diarrhea.md#cdi">CDI</a> 참조</td></tr><tr><td><em><strong>Giardia</strong></em></td><td>tinidazole 2 g 단회, 식사와 함께 <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A2070A0134"><mark style="color:blue;">티니다진</mark></a><mark style="color:blue;">]</mark>(500 ㎎ 4정)<br>또는 metronidazole 250 ㎎ tid × 5~7일 <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0100A0080"><mark style="color:blue;">후라시닐</mark></a><mark style="color:blue;">]</mark></td><td>metronidazole의 <em>Giardia</em> 치료는 허가 외 사용</td></tr><tr><td><em><strong>E. histolytica</strong></em></td><td>metronidazole 500~750 ㎎ tid × 5~10일 <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0100A0080"><mark style="color:blue;">후라시닐</mark></a><mark style="color:blue;">]</mark><br>또는 tinidazole 2 g qd × 2~3일 <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11A2070A0134"><mark style="color:blue;">티니다진</mark></a><mark style="color:blue;">]</mark></td><td>이후 paromomycin(해외 약제) 등 luminal agent로 장내 낭종 제거 필요</td></tr></tbody></table>
 
 > _azithromycin의 감염성 설사·여행자설사 치료는 허가 외 사용임 <mark style="color:blue;">\[</mark>_[_<mark style="color:blue;">지스로맥스</mark>_](https://www.health.kr/drug/A11AGGGGA5794)_<mark style="color:blue;">]</mark> (유효균종에 Campylobacter가 기재되어 있어도 장염 적응증 허가를 의미하지 않음)_
 
@@ -385,7 +386,7 @@ flowchart TD
 ### <mark style="color:orange;">구토 조절제 (Antiemetics)</mark>
 
 * 심한 구토로 ORS 섭취가 어려울 때 제한적으로 고려; 성인 급성 위장관염에서 일상적 반복 처방 근거는 제한적
-* ondansetron : 성인 1회 경구 용량 4\~8 ㎎ <mark style="color:blue;">\[</mark>[<mark style="color:blue;">조프란자이디스</mark>](https://www.health.kr/drug/A11ABBBBB1538)<mark style="color:blue;">]</mark>(구강붕해정 4 ㎎), <mark style="color:blue;">\[</mark>[<mark style="color:blue;">조프란</mark>](https://www.health.kr/searchDrug/result_drug.asp?drug_cd=A11ABBBBB1541)<mark style="color:blue;">]</mark>(필름코팅정 8 ㎎). 급성 위장관염 구토에는 허가 외 사용
+* ondansetron : 성인 1회 경구 용량 4\~8 ㎎ <mark style="color:blue;">\[</mark>[<mark style="color:blue;">조프란자이디스</mark>](https://www.health.kr/drug/A11ABBBBB1538)<mark style="color:blue;">]</mark>(구강붕해정 4 ㎎), <mark style="color:blue;">\[</mark>[<mark style="color:blue;">조프란</mark>](https://www.health.kr/drug/A11ABBBBB1541)<mark style="color:blue;">]</mark>(필름코팅정 8 ㎎). 급성 위장관염 구토에는 허가 외 사용
   * 소아의 적용 연령·체중별 용량 및 소량 조제 시 주의 (☞ [급성 설사](083_-acute-diarrhea.md))
   * 구토 조절을 통해 ORS 섭취를 도울 수 있으나 수액 치료를 대신하지 않음
   * 선천성 QT 연장 증후군에서는 피하고, 확인된 저칼륨혈증·저마그네슘혈증은 투여 전에 교정. 서맥·다른 QT 연장 약물 병용에 주의하며 설사가 증가할 수 있음. apomorphine(심한 저혈압·의식 소실), domperidone, ribociclib은 병용 금기
@@ -394,7 +395,7 @@ flowchart TD
 
 * bismuth subsalicylate (BSS) : 경증 급성 설사·여행자설사의 선택적 증상 완화
   * 성인 급성 설사·여행자설사 : 현탁액 30 ㎖(525 ㎎)를 30분마다 또는 60 ㎖(1,050 ㎎)를 1시간마다 필요시 복용; 24시간 최대 240 ㎖(30 ㎖ 기준 8회 용량), 최대 2일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">펩토무스현탁액</mark>](https://www.health.kr/drug/2023041200001)<mark style="color:blue;">]</mark>
-  * Salicylate 과민, 소화성 궤양·출혈 이상·혈변/흑변, 다른 salicylate 제제 병용에서는 사용하지 않음. 바이러스 감염이 의심되는 소아·청소년은 Reye 증후군 위험 때문에 피함
+  * Salicylate 과민, 소화성 궤양·출혈 이상·혈변/흑변, 다른 salicylate 제제 병용에서는 사용하지 않음. 바이러스 감염이 의심되는 소아·청소년은 Reye 증후군 위험 때문에 피함. 임부(특히 임신 후기)·수유부는 사용하지 않음
   * 신기능 저하·통풍 환자 및 항응고제·methotrexate·probenecid 복용자는 피함 <mark style="color:$info;">\[CDC]</mark>. 상세 주의사항 (☞ [소화기계 약제 - Bismuth subsalicylate](073_-gidrugs.md#bismuth-subsalicylate))
   * 혀·변의 일시적 흑색 변색이 생길 수 있음; 이명·청력 저하, 증상 악화 또는 2일 이상 지속 시 중단·평가
 * racecadotril : 성인 100 ㎎ tid, 식전 복용 권장 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">하이드라섹</mark>](https://www.health.kr/drug/2019012500080)<mark style="color:blue;">]</mark>; 정상 배변 2회까지, 최대 7일
@@ -405,12 +406,12 @@ flowchart TD
 
 ### <mark style="color:orange;">흡착제</mark>
 
-* diosmectite (dioctahedral smectite) : ORS의 선택적 보조요법 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">스타빅현탁액</mark>](https://www.health.kr/drug/2021030800001)<mark style="color:blue;">]</mark>. 용법·주의사항 (☞ [소화기계 약제 - 흡착제](073_-gidrugs.md#adsorbent))
+* diosmectite (dioctahedral smectite) : ORS의 선택적 보조요법 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">스타빅현탁액</mark>](https://www.health.kr/drug/2021030800001)<mark style="color:blue;">]</mark>. 만 19세 미만, 임부·수유부는 사용 금지. 용법·주의사항 (☞ [소화기계 약제 - 흡착제](073_-gidrugs.md#adsorbent))
 
 ### <mark style="color:orange;">Probiotics</mark>
 
 * 급성 감염성 설사 치료 또는 여행자설사 예방에 대한 효과는 균주 특이적이고 이득이 제한적이므로 일상적으로 권고하지 않음
-* 항생제 연관 설사(AAD) 예방 : _Lactobacillus rhamnosus_ GG, _S. boulardii_ 일부 효과; 고위험군에서 고려. 다만 CDI의 초발·재발 예방 목적으로는 권고하지 않음 <mark style="color:$info;">\[AGA 2026]</mark>
+* 항생제 관련 설사(AAD) 예방 : _Lactobacillus rhamnosus_ GG, _S. boulardii_ 일부 효과; 고위험군에서 고려. 다만 CDI의 초발·재발 예방 목적으로는 권고하지 않음 <mark style="color:$info;">\[AGA 2026]</mark>
 * **주의**: 중증 면역저하자, 중심정맥관 보유 환자에서는 균혈증·진균혈증 위험 때문에 피함
 
 ***
@@ -447,9 +448,9 @@ flowchart TD
 > 　　　　　　　　　　　(이 책의 일반 외래·자가 치료 한도 4C/일, 최대 2일)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">로프민캡슐 2 ㎎</mark>](https://www.health.kr/drug/A11A1660A0057) · 선택 : [<mark style="color:blue;">알피움정 50 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO7809) · [<mark style="color:blue;">조프란자이디스정 4 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1538)
+> 약제 정보: [<mark style="color:blue;">로프민캡슐 2 ㎎</mark>](https://www.health.kr/drug/A11A1660A0057) · 선택 : [<mark style="color:blue;">티로파정 100 ㎎</mark>](https://www.health.kr/drug/A11A0430A0302) · [<mark style="color:blue;">알피움정 50 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO7809) · [<mark style="color:blue;">조프란자이디스정 4 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1538)
 >
-> _✽ 성인 비염증성 물 설사에서 ORS 후 필요할 때 선택하는 증상 완화 예시. 경련성 통증이 불편하면 금기를 확인하여 알피움정 50 ㎎ 1T bid\~tid를 단기간 고려하되 고령에서는 가능한 한 회피. 이를 모두 병용하는 처방은 아님. ORS를 우선하며 loperamide는 혈변·발열 발생 시 즉시 중단. 구토가 심하면 QT 연장 위험 등을 확인한 후 조프란자이디스정 4 ㎎(구강붕해정) 추가 고려. 프로바이오틱스는 일상적으로 권고하지 않으며, 기대 이득과 균주별 근거를 검토하여 제한적으로 고려._
+> _✽ 성인 비염증성 물 설사에서 ORS 후 필요할 때 선택하는 증상 완화 예시. 경련성 통증이 불편하면 금기를 확인하여 티로파정 100 ㎎ 1T bid\~tid를 단기간 고려. 항콜린제인 알피움정 50 ㎎ 1T bid\~tid는 대안이며 고령에서는 가능한 한 회피. 이를 모두 병용하는 처방은 아님. ORS를 우선하며 loperamide는 혈변·발열 발생 시 즉시 중단. 구토가 심하면 QT 연장 위험 등을 확인한 후 조프란자이디스정 4 ㎎(구강붕해정) 추가 고려. 프로바이오틱스는 일상적으로 권고하지 않으며, 기대 이득과 균주별 근거를 검토하여 제한적으로 고려._
 
 > **처방례 2. 여행자설사, 중등증 (발열 없음, 비혈성)**
 >
@@ -493,11 +494,13 @@ flowchart TD
   * 혈변·발열은 즉시 중단하고 내원(염증성·침습성 설사에서 악화); 변이 정상화되거나 복부 팽만·변비·통증 악화가 생기면 중단
 * **항생제** - 처방 용법·기간 준수, 임의 중단·연장·두 배 복용 금지; 호흡곤란·입술/혀 부종·실신은 중단하고 즉시 119·응급실, 새 황달·심한 전신 발진은 중단하고 당일 평가
   * azithromycin : ondansetron 등 QT 연장 약물과 임의 병용 금지
-  * metronidazole : 복용 중과 종료 후 최소 3일간 금주; warfarin 등 병용약 확인
+  * metronidazole·tinidazole : 복용 중과 종료 후 최소 3일간 금주; warfarin 등 병용약 확인
 * **경구 vancomycin(CDI)** <mark style="color:blue;">\[반코진]</mark> - 1일 4회·10일 준수, 호전되어도 임의 중단 금지; cholestyramine 등 담즙산 결합제와 임의 병용 금지
   * 심한 팽만·복통, 발열·어지럼·소변량 감소, 재발은 바로 알림; 완치 확인용 대변 검사는 보통 불필요
 * **프로바이오틱스** <mark style="color:blue;">\[비오플]</mark> 등 - 급성 설사에 필수 약이 아님; _S. boulardii_ 제품은 항진균제와 병용 금지
 * **식사·손 위생** - 금식하지 않고 소화 쉬운 음식부터 평소 식사로 조기 복귀; 화장실 이용 후 비누와 물로 20초 이상 손 씻기
+* **재진 기준** - 의식 저하, 무뇨, 복부 강직을 동반한 심한 복통, 혈성 설사 후 창백·멍·소변 감소, 만성 간질환 환자의 날 해산물 섭취 후 발열·수포, 생후 3개월 미만의 ≥38℃ 발열은 즉시 응급 평가
+  * 혈변·농변, ≥38.5℃ 발열, 심한 복통, 수분 섭취가 어려운 구토, 탈수 진행, 최근 3개월 내 항생제 사용·입원 후 심하거나 발열·복통을 동반한 설사는 당일 평가; 48\~72시간 내 호전이 없으면 재진
 
 ***
 
@@ -505,63 +508,48 @@ flowchart TD
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* <mark style="color:$info;">Thielman NM, Guerrant RL. Acute infectious diarrhea. N Engl J Med. 2004;350(1):38-47. - 균주별 임상 양상 표</mark>
-
-[https://doi.org/10.1056/NEJMcp031534](https://doi.org/10.1056/NEJMcp031534)
-
-* <mark style="color:$info;">Harrison's Principles of Internal Medicine. 21st ed. 2022. - 바이러스·세균 비교, 잠복기별 감염 특징</mark>
-* <mark style="color:$info;">UpToDate. Approach to the adult with acute diarrhea in resource-rich settings. 2024. - 주요 증상별 감별</mark>
-* <mark style="color:$info;">Kim YJ, et al. Guideline for the Antibiotic Use in Acute Gastroenteritis. Infect Chemother. 2019;51:217-243. - 국내 성인 지침</mark>
-
-[https://doi.org/10.3947/ic.2019.51.2.217](https://doi.org/10.3947/ic.2019.51.2.217)
-
-* <mark style="color:$info;">Fischer M, et al. AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review. Clin Gastroenterol Hepatol. 2026;24:2359-2369. - 진단·치료·재발 예방에 관한 전문가 권고</mark>
-
-[https://doi.org/10.1016/j.cgh.2026.05.007](https://doi.org/10.1016/j.cgh.2026.05.007)
-
-* <mark style="color:$info;">McDonald LC, et al. Clinical Practice Guidelines for Clostridium difficile Infection in Adults and Children: 2017 Update by IDSA and SHEA. Clin Infect Dis. 2018;66(7):e1-e48. - CDI 중증도 기준, 소아 검사 제한</mark>
-
-[https://doi.org/10.1093/cid/cix1085](https://doi.org/10.1093/cid/cix1085)
-
-* <mark style="color:$info;">CDC. Food Poisoning Symptoms; Cryptosporidium·Cyclospora Symptoms; How to Prevent Norovirus. - 잠복기 및 전파 예방</mark>
-
-[식중독 증상](https://www.cdc.gov/food-safety/signs-symptoms/index.html) · [Cryptosporidium](https://www.cdc.gov/cryptosporidium/signs-symptoms/index.html) · [Cyclospora](https://www.cdc.gov/cyclosporiasis/signs-symptoms/) · [Norovirus 예방](https://www.cdc.gov/norovirus/prevention/index.html)
-
-* <mark style="color:$info;">CDC. Preventing Shigella Infection; Preventing Diarrheal Illnesses. - 설사 소실 후 Shigella의 성접촉 제한 및 Cryptosporidium의 수영·물놀이 제한</mark>
-
-[Shigella 전파 예방](https://www.cdc.gov/shigella/prevention/index.html) · [설사와 수영·물놀이](https://www.cdc.gov/healthy-swimming/prevention/preventing-diarrheal-illnesses.html)
-
-* <mark style="color:$info;">Shane AL, et al. 2017 Infectious Diseases Society of America Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea. Clin Infect Dis. 2017;65(12):e45-e80. - 검사·STEC·항생제·수분 보충 원칙</mark>
-
-[https://doi.org/10.1093/cid/cix669](https://doi.org/10.1093/cid/cix669)
-
-* <mark style="color:$info;">IDSA·SHEA. 2021 Focused Update: Management of Clostridioides difficile Infection in Adults. - 항생제 선택과 재발 치료</mark>
-
-[https://doi.org/10.1093/cid/ciab549](https://doi.org/10.1093/cid/ciab549)
-
-* <mark style="color:$info;">Moon JM, et al. Clinical Approaches to Clostridioides difficile Infection Management: Insights From a Nationwide Survey of Korean Physicians. J Korean Med Sci. 2026;41(21):e150. - 국내 치료 접근성·진료 현황; 설문은 2024년 시행</mark>
-
-[https://doi.org/10.3346/jkms.2026.41.e150](https://doi.org/10.3346/jkms.2026.41.e150)
-
-* <mark style="color:$info;">CDC Yellow Book 2026. Travelers' Diarrhea. - 기능적 중증도·항생제·자가 치료 및 예방</mark>
-
-[https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/travelers-diarrhea.html](https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/travelers-diarrhea.html)
-
-* <mark style="color:$info;">Logan N, et al. Emergence of Extensively Drug-Resistant Shigellosis - United States, 2011-2023. MMWR Morb Mortal Wkly Rep. 2026;75:173-178. - 치료 실패 시 배양·감수성검사 필요성</mark>
-
-[https://www.cdc.gov/mmwr/volumes/75/wr/mm7513a1.htm](https://www.cdc.gov/mmwr/volumes/75/wr/mm7513a1.htm)
-
-* <mark style="color:$info;">GTFCC. Technical Note: Use of antibiotics for the treatment and control of cholera (2022년 10월 개정). - 콜레라 항생제 선택(임부·소아 포함)</mark>
-
-[https://www.gtfcc.org/wp-content/uploads/2025/02/gtfcc-technical-note-on-use-of-antibiotics-for-the-treatment-of-cholera.pdf](https://www.gtfcc.org/wp-content/uploads/2025/02/gtfcc-technical-note-on-use-of-antibiotics-for-the-treatment-of-cholera.pdf)
+* Thielman NM, Guerrant RL. [Acute infectious diarrhea](https://doi.org/10.1056/NEJMcp031534). N Engl J Med 2004;350(1):38-47
+  * 병원체별 임상 양상 표
+* Harrison's Principles of Internal Medicine. 21st ed. 2022
+  * 바이러스·세균 비교, 잠복기별 감염 특징
+* UpToDate. Approach to the adult with acute diarrhea in resource-rich settings. 2024
+  * 주요 증상별 감별
+* Kim YJ, et al. [Guideline for the Antibiotic Use in Acute Gastroenteritis](https://doi.org/10.3947/ic.2019.51.2.217). Infect Chemother 2019;51(2):217-243
+  * 국내 성인 지침
+* Shane AL, et al. [2017 Infectious Diseases Society of America Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea](https://doi.org/10.1093/cid/cix669). Clin Infect Dis 2017;65(12):e45-e80
+  * 검사·STEC·항생제·수분 보충 원칙
+* Fischer M, et al. [AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review](https://doi.org/10.1016/j.cgh.2026.05.007). Clin Gastroenterol Hepatol 2026;24(9):2359-2369
+  * 진단·치료·재발 예방에 관한 전문가 권고
+* McDonald LC, et al. [Clinical Practice Guidelines for Clostridium difficile Infection in Adults and Children: 2017 Update by IDSA and SHEA](https://doi.org/10.1093/cid/cix1085). Clin Infect Dis 2018;66(7):e1-e48
+  * CDI 중증도 기준, 소아 검사 제한
+* Johnson S, et al. [Clinical Practice Guideline by IDSA and SHEA: 2021 Focused Update Guidelines on Management of Clostridioides difficile Infection in Adults](https://doi.org/10.1093/cid/ciab549). Clin Infect Dis 2021;73(5):e1029-e1044
+  * 항생제 선택과 재발 치료
+* Moon JM, et al. [Clinical Approaches to Clostridioides difficile Infection Management: Insights From a Nationwide Survey of Korean Physicians](https://doi.org/10.3346/jkms.2026.41.e150). J Korean Med Sci 2026;41(21):e150
+  * 국내 치료 접근성·진료 현황; 설문은 2024년 시행
+* Logan N, et al. [Emergence of Extensively Drug-Resistant Shigellosis - United States, 2011-2023](https://www.cdc.gov/mmwr/volumes/75/wr/mm7513a1.htm). MMWR Morb Mortal Wkly Rep 2026;75(13):173-178
+  * 치료 실패 시 배양·감수성검사 필요성
+* CDC Yellow Book 2026. [Travelers' Diarrhea](https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/travelers-diarrhea.html)
+  * 기능적 중증도·항생제·자가 치료 및 예방
+* GTFCC. [Technical Note: Use of antibiotics for the treatment and control of cholera](https://www.gtfcc.org/wp-content/uploads/2025/02/gtfcc-technical-note-on-use-of-antibiotics-for-the-treatment-of-cholera.pdf). 2022년 10월 개정
+  * 콜레라 항생제 선택(임부·소아 포함)
+* CDC. [Food Poisoning Symptoms](https://www.cdc.gov/food-safety/signs-symptoms/index.html). 2025. 11. 24.
+  * 병원체별 잠복기·원인 음식
+* CDC. [Symptoms of Crypto](https://www.cdc.gov/cryptosporidium/signs-symptoms/index.html). 2026. 11. 6.
+  * Cryptosporidium 잠복기
+* CDC. [Symptoms of Cyclosporiasis](https://www.cdc.gov/cyclosporiasis/signs-symptoms/). 2026. 9. 11.
+  * Cyclospora 잠복기
+* CDC. [How to Prevent Norovirus](https://www.cdc.gov/norovirus/prevention/index.html). 2025. 1. 13.
+  * 손 위생, 증상 소실 후 음식 조리·돌봄 제한
+* CDC. [How to Prevent Shigella Infection](https://www.cdc.gov/shigella/prevention/index.html). 2026. 12. 7.
+  * 설사 소실 후 성접촉 제한
+* CDC. [Preventing Diarrheal Illnesses](https://www.cdc.gov/healthy-swimming/prevention/preventing-diarrheal-illnesses.html). 2026. 11. 17.
+  * Cryptosporidium 감염 후 수영·물놀이 제한
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
 * 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
-* <mark style="color:$info;">건강보험심사평가원. 약제·검사 급여기준 및 의약품 정보 - 임상 권고와 허가·급여를 구분하여 적용</mark>
-
-[https://www.hira.or.kr](https://www.hira.or.kr)
+* 건강보험심사평가원. [약제·검사 급여기준 및 의약품 정보](https://www.hira.or.kr) - 임상 권고와 허가·급여를 구분하여 적용
 
 ***
 
@@ -576,36 +564,39 @@ flowchart TD
 * 의식이 흐려지거나 쓰러짐, 소변이 거의 나오지 않음, 심한 복통과 배가 단단해짐
 * 피 섞인 설사 뒤 창백해지거나 멍이 생기고 소변량이 줄어듦
 * 간질환이 있는 분이 날 해산물 섭취 후 발열·심한 피부 통증·수포를 보임
+* 생후 3개월 미만 아기의 38℃ 이상 발열 또는 반응 저하·수유 불량 등 전신 상태 악화
 
 #### <mark style="color:$primary;">다음은 당일 진료받으세요</mark>
 
-* 대변에 피가 섞이거나 복통이 계속될 때
+* 대변에 피나 고름이 섞이거나 복통이 심할 때
 * 하루 6회 이상 설사가 지속되거나, 물을 마셔도 구토가 반복될 때
 * 입이 심하게 마르고 평소보다 소변량이 줄었을 때 (탈수 위험)
 * 어지러워서 일어서기 힘들 때 (쓰러지거나 정신이 흐려지면 즉시 응급실)
-* 고열(38.5℃ 이상)이 지속될 때
+* 38.5℃ 이상의 열이 날 때
+* 최근 3개월 안에 항생제를 복용했거나 입원한 뒤 설사가 심하거나 열·복통이 함께 있을 때
+* 고령이거나 임신 중인 분, 영아, 면역이 약한 분의 설사가 잦거나 심할 때
 
-설사가 48\~72시간 내 호전되지 않으면 다시 진료받고, 7일 이상 계속되면 원인 검사를 상담하세요.
+설사가 48\~72시간 내 호전되지 않으면 다시 진료받고, 7일 이상 계속되면 원인 검사에 대해 주치의와 상담하십시오.
 
 #### <mark style="color:$primary;">집에서 이렇게 관리하세요</mark>
 
-<table><thead><tr><th width="120">항목</th><th>방법</th></tr></thead><tbody><tr><td>수분 보충</td><td>ORS를 우선하여 설사할 때마다 한 컵씩 추가; 구토 시에는 1~2분마다 한두 모금씩. 스포츠 음료는 ORS를 대신하지 못하며 당 함량이 높아 설사를 악화시킬 수 있습니다.</td></tr><tr><td>식사</td><td>죽, 밥, 삶은 감자, 토스트 등 소화 쉬운 음식을 소량씩; 금식은 하지 마세요</td></tr><tr><td>피할 것</td><td>기름진 음식, 생과일주스, 카페인, 알코올; 유제품은 섭취 후 증상이 심해질 때 일시 제한</td></tr><tr><td>손 위생</td><td>화장실 이용 후·식사 전 반드시 비누로 20초 이상 손씻기</td></tr><tr><td>전파 예방</td><td>증상이 있는 동안 다른 사람의 음식 조리·수영·성접촉을 피하세요. 노로바이러스 의심 시 증상이 멎은 뒤에도 최소 48시간 다른 사람의 음식 조리·돌봄을 피하고, 구토물·화장실은 적절히 소독하세요. 이질균 감염으로 진단되면 설사가 멎은 뒤 2주간 성접촉을, 와포자충(크립토스포리디움) 감염이면 2주간 수영장 이용을 피하세요.</td></tr></tbody></table>
+<table><thead><tr><th width="120">항목</th><th>방법</th></tr></thead><tbody><tr><td><strong>수분 보충</strong></td><td>경구 수분 보충액(ORS)을 우선하여 설사할 때마다 한 컵씩 추가; 구토 시에는 1~2분마다 한두 모금씩. 심장·신장 질환으로 수분을 제한 중이면 주치의가 정한 양을 따르십시오. 스포츠 음료는 경구 수분 보충액을 대신하지 못하며 당 함량이 높아 설사를 악화시킬 수 있습니다.</td></tr><tr><td><strong>식사</strong></td><td>죽, 밥, 삶은 감자, 토스트 등 소화 쉬운 음식을 소량씩; 금식은 하지 마십시오</td></tr><tr><td><strong>피할 것</strong></td><td>기름진 음식, 생과일주스, 카페인, 알코올; 유제품은 섭취 후 증상이 심해질 때 일시 제한</td></tr><tr><td><strong>손 위생</strong></td><td>화장실 이용 후·식사 전 반드시 비누로 20초 이상 손씻기</td></tr><tr><td><strong>전파 예방</strong></td><td>증상이 있는 동안 다른 사람의 음식 조리·수영·성접촉을 피하십시오. 노로바이러스 의심 시 증상이 멎은 뒤에도 최소 48시간 다른 사람의 음식 조리·돌봄을 피하고, 구토물·화장실은 적절히 소독하십시오. 이질균 감염으로 진단되면 설사가 멎은 뒤 2주간 성접촉을, 와포자충(크립토스포리디움) 감염이면 2주간 수영장 이용을 피하십시오.</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">약은 언제 먹어야 하나요?</mark>
 
-처방받은 항생제는 정해진 용법과 기간대로 복용하고 임의로 중단하거나 연장하지 마세요. 다만 숨이 차거나 입술·혀가 붓고 쓰러질 것 같으면 약을 중단하고 즉시 119 또는 응급실을 이용하세요. 새 황달·심한 전신 발진은 중단 후 당일 진료받으세요. 복용을 잊었다고 두 배로 먹지 마세요. 성인 처방약을 아이에게 주지 마세요. 만성질환 약도 설사 중 계속 복용할지 의료진에게 확인하고 임의로 조절하지 마세요.
+처방받은 항생제는 정해진 용법과 기간대로 복용하고 임의로 중단하거나 연장하지 마십시오. 다만 숨이 차거나 입술·혀가 붓고 쓰러질 것 같으면 약을 중단하고 즉시 119 또는 응급실을 이용하십시오. 새 황달·심한 전신 발진은 중단 후 당일 진료받으십시오. 복용을 잊었다고 두 배로 먹지 마십시오. 성인 처방약을 아이에게 주지 마십시오. 만성질환 약도 설사 중 계속 복용할지 주치의에게 확인하고 임의로 조절하지 마십시오.
 
-* **지사제(로프민)** : 혈변이나 발열이 있으면 드시면 안 됩니다. 시판 지사제를 임의로 복용하기 전에 상담하세요. 처방받았다면 처음 2캡슐, 이후 묽은 변마다 1캡슐을 드시되 하루 4캡슐, 2일을 넘기지 마세요. 변이 정상으로 돌아오거나 배가 부풀고 아프면 중단하세요.
-* **지스로맥스** : 구토약(온단세트론) 등 다른 약을 임의로 함께 먹지 마세요.
-* **메트로니다졸** : 복용 중과 끝난 뒤 최소 3일간 술을 피하고, 와파린 등 복용 중인 약을 알려 주세요.
-* **반코진(클로스트리디오이데스 디피실 장염)** : 하루 4회, 10일을 지키고 좋아져도 중단하지 마세요. 배가 심하게 붓거나 아프고, 열·어지럼·소변량 감소가 있거나 재발하면 바로 알려 주세요.
-* **유산균제** : 꼭 필요한 약은 아닙니다. 비오플 등 효모(_S. boulardii_) 제품은 항진균제와 함께 먹지 마세요.
+* **지사제(로프민)** : 혈변이나 발열이 있으면 드시면 안 됩니다. 시판 지사제를 임의로 복용하기 전에 주치의와 상담하십시오. 처방받았다면 처음 2캡슐, 이후 묽은 변마다 1캡슐을 드시되 하루 4캡슐, 2일을 넘기지 마십시오. 변이 정상으로 돌아오거나 배가 부풀고 아프면 중단하십시오.
+* **지스로맥스** : 구토약(온단세트론) 등 다른 약을 임의로 함께 먹지 마십시오.
+* **메트로니다졸·티니다졸** : 복용 중과 끝난 뒤 최소 3일간 술을 피하고, 와파린 등 복용 중인 약을 알려 주십시오.
+* **반코진(클로스트리디오이데스 디피실 장염)** : 하루 4회, 10일을 지키고 좋아져도 중단하지 마십시오. 배가 심하게 붓거나 아프고, 열·어지럼·소변량 감소가 있거나 재발하면 바로 알려 주십시오.
+* **유산균제** : 꼭 필요한 약은 아닙니다. 비오플 등 효모(_S. boulardii_) 제품은 항진균제와 함께 먹지 마십시오.
 
 #### <mark style="color:$primary;">예방 수칙</mark>
 
-* 고기·해산물은 완전히 익혀 드세요 (특히 조개류·생선)
-* 생채소·과일은 흐르는 물에 충분히 씻으세요
-* 날 음식 조리 후 손과 도마·칼을 깨끗이 씻으세요
-* 해외 여행 시 병수 또는 끓인 물을 사용하고 길거리 음식에 주의하세요
-* **간 질환이 있으신 분은 생굴이나 날 조개를 드시지 마세요**
-* 영아에게 로타바이러스 백신을 접종하세요
+* 고기·해산물은 완전히 익혀 드십시오 (특히 조개류·생선)
+* 생채소·과일은 흐르는 물에 충분히 씻으십시오
+* 날 음식 조리 후 손과 도마·칼을 깨끗이 씻으십시오
+* 해외여행 시 밀봉된 생수 또는 끓인 물을 사용하고 길거리 음식에 주의하십시오
+* **간 질환이 있으신 분은 생굴이나 날 조개를 드시지 마십시오**
+* 영아에게 로타바이러스 백신을 접종하십시오
