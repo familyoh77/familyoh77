@@ -53,7 +53,7 @@
 * 불완전한 배출감, 항문 폐쇄감
 * 하복부 불편감/팽만감
 
-<figure><img src="../.gitbook/assets/배변 상태 7가지 유형 안내.png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/배변 상태 7가지 유형 안내.png" alt="" width="375"><figcaption><p><strong>Bristol stool scale</strong> (AI 생성, 저자 편집)</p></figcaption></figure>
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
@@ -65,7 +65,7 @@
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* **(당일)** 혈역학적으로 안정적이나 새로 발생한 토혈·흑색변  `상부위장관 출혈`
+* **(당일)** 혈역학적으로 안정적이나 새로 발생한 토혈·흑색변 `상부위장관 출혈`
 * **(당일)** 고령자에서 범람 설사·요폐·급성 섬망을 동반한 변비 `분변 매복`
 * 혈변 또는 철결핍빈혈 `대장암` `하부위장관 출혈`
 * 설명되지 않는 체중 감소 또는 지속적·진행성 배변 습관 변화, 특히 중·고령에서 새로 발생한 경우 `대장암`
