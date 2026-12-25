@@ -183,6 +183,7 @@ graph TD
 
 * 전염 위험을 감안하여 외부와 환기가 잘 되는 곳에서 시행
 * 유도객담 채취 : 가래가 잘 나오지 않는 경우 고려; 네뷸라이저로 고장성(3\~4.5%) 식염수를 15\~30분간 흡입 후 기침을 자극하여 가래를 얻음
+  * 에어로졸 발생에 따른 공기주의 감염관리 조치가 가능한 환경에서 시행함
 
 #### <mark style="color:$primary;">가래 결핵균 핵산증폭검사 (NAAT; Tb-PCR)</mark>
 
@@ -670,10 +671,11 @@ graph TD
 
 #### <mark style="color:$primary;">LTBI 검사 방법 및 양성 기준</mark>
 
-<table><thead><tr><th width="75">검사</th><th width="131">제품</th><th width="309">양성 기준</th><th>비고</th></tr></thead><tbody><tr><td colspan="2"><strong>TST</strong></td><td>경결 ≥10 ㎜ (일반),<br>경결 ≥5 ㎜ (HIV 감염인)</td><td>BCG 접종력의 영향을 받을 수 있음</td></tr><tr><td rowspan="2"><strong>IGRA</strong></td><td>QuantiFERON</td><td>Nil ≤8.0 IU/㎖이면서 TB1−Nil 또는 TB2−Nil ≥0.35 IU/㎖이고 해당 Nil 값의 ≥25%; Nil ＞8.0 IU/㎖이면 미결정</td><td>BCG 접종에 영향 받지 않음</td></tr><tr><td>T-SPOT</td><td>음성 대조 보정과 대조군 적합성을 포함한 검사실·제조사 기준으로 판정</td><td>BCG 접종에 영향 받지 않음</td></tr></tbody></table>
+<table><thead><tr><th width="75">검사</th><th width="131">제품</th><th width="309">양성 기준</th><th>비고</th></tr></thead><tbody><tr><td colspan="2"><strong>TST</strong></td><td>경결 ≥10 ㎜ (일반),<br>경결 ≥5 ㎜ (HIV 감염인)</td><td>BCG 접종력의 영향을 받을 수 있음</td></tr><tr><td rowspan="2"><strong>IGRA</strong></td><td>QuantiFERON</td><td>Nil ≤8.0 IU/㎖이면서 TB1−Nil 또는 TB2−Nil ≥0.35 IU/㎖이고 해당 Nil 값의 ≥25%; Nil ＞8.0 IU/㎖ 또는 항원 반응이 양성 기준에 미달하면서 Mitogen−Nil ＜0.50 IU/㎖이면 미결정</td><td>BCG 접종에 영향 받지 않음</td></tr><tr><td>T-SPOT</td><td>음성 대조 보정과 대조군 적합성을 포함한 검사실·제조사 기준으로 판정</td><td>BCG 접종에 영향 받지 않음</td></tr></tbody></table>
 
 * HIV 감염인을 제외한 면역저하 성인의 TST 양성 기준도 원칙적으로 ≥10 ㎜임
 * 음성 결과만으로 LTBI를 배제하지 않으며, IGRA가 음성이면 TST 추가 등으로 보완함
+* QuantiFERON 음성 : Nil ≤8.0 IU/㎖이고 항원 반응이 양성 기준에 미달하며 Mitogen−Nil ≥0.50 IU/㎖인 경우
 * IGRA의 미결정 결과는 음성으로 해석하지 않고 검체·면역 상태를 확인하여 재검 또는 다른 검사를 고려함
 * T-SPOT은 음성 대조 보정과 대조군 적합성을 포함한 검사실 판정(양성·음성·경계·무효)에 따름
 * 연령별 검사 선택은 위 IGRA 항목을 따름
