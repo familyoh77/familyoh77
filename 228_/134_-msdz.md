@@ -266,7 +266,7 @@ flowchart TD
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
 ✽M25.5·M79.1·M79.6은 상위 분류이므로 부위에 맞는 세분코드를 선택함. R29.8은 완전코드임. 확정 진단이 있으면 해당 질환 코드를 우선함.
 
@@ -284,22 +284,22 @@ R29.8 신경계통 및 근골격계통의 기타 및 상세불명의 증상 및 
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* [NICE NG100. Rheumatoid arthritis in adults: management](https://www.nice.org.uk/guidance/ng100/chapter/recommendations) — 지속성 활막염의 조기 의뢰
-* [EBJIS. Guideline for management of septic arthritis in native joints (SANJO), 2023](https://doi.org/10.5194/jbji-8-29-2023) — 관절천자·활액 해석·항생제 투여 전 검체 채취
-* [NICE NG234. Spinal metastases and metastatic spinal cord compression, 2023](https://www.nice.org.uk/guidance/ng234/chapter/recommendations) — 척추전이·척수압박의 긴급도
-* [NICE NG158. Venous thromboembolic diseases: diagnosis, management and thrombophilia testing](https://www.nice.org.uk/guidance/ng158/chapter/Recommendations) — DVT 의심 시 검사 경로
-* [2024 ACC/AHA multisociety Guideline for the Management of Lower Extremity Peripheral Artery Disease](https://doi.org/10.1161/CIR.0000000000001251) — ABI·운동 ABI·TBI
-* [BOASt. Diagnosis and Management of Compartment Syndrome of the Extremities, 2025 개정](https://www.boa.ac.uk/resource/boast-10-pdf.html) — 급성 구획증후군의 조기 소견과 즉시 치료
-* [BSR. Guideline on diagnosis and treatment of giant cell arteritis, 2020](https://doi.org/10.1093/rheumatology/kez672) — 강하게 의심되는 경우 확진 전 치료
-* [NICE NG127. Suspected neurological conditions: recognition and referral](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16) — 급속 진행 근력저하의 긴급 의뢰
-* [AAST. Rhabdomyolysis: a Critical Care Committee Clinical Consensus Document, 2022](https://doi.org/10.1136/tsaco-2021-000836) — 횡문근융해증의 임상·검사 소견
-* [IDSA. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections, 2014](https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/) — 괴사성 연조직 감염의 긴급 외과 평가
-* [IWGDF. Guidelines on the diagnosis and treatment of active Charcot neuro-osteoarthropathy in persons with diabetes mellitus, 2023](https://iwgdfguidelines.org/charcot-2023/) — 활동성 Charcot 병변 의심 시 고정·부하 경감
-* [NICE NG65. Spondyloarthritis in over 16s: diagnosis and management](https://www.nice.org.uk/guidance/ng65/chapter/recommendations) — 성별에 따른 배제 금지 및 임상 감별
-* [NICE NG226. Osteoarthritis in over 16s: diagnosis and management, 2022](https://www.nice.org.uk/guidance/ng226/chapter/recommendations) — 임상 진단과 선택적 영상검사
-* [NICE CG124. Hip fracture: management](https://www.nice.org.uk/guidance/cg124/chapter/Recommendations) — 단순 X선 음성인 고관절 골절 의심 환자의 추가 영상
-* [NICE NG219. Gout: diagnosis and management, 2022](https://www.nice.org.uk/guidance/ng219/chapter/Recommendations) — 급성 발작 중 혈청 요산 해석 및 재측정
-* [AAOS OrthoInfo. Elbow (Olecranon) Bursitis](https://orthoinfo.aaos.org/en/diseases--conditions/elbow-olecranon-bursitis/) — 점액낭염의 감염·결정성 원인 감별
+* [NICE NG100. Rheumatoid arthritis in adults: management](https://www.nice.org.uk/guidance/ng100/chapter/recommendations) - 지속성 활막염의 조기 의뢰
+* [EBJIS. Guideline for management of septic arthritis in native joints (SANJO), 2023](https://doi.org/10.5194/jbji-8-29-2023) - 관절천자·활액 해석·항생제 투여 전 검체 채취
+* [NICE NG234. Spinal metastases and metastatic spinal cord compression, 2023](https://www.nice.org.uk/guidance/ng234/chapter/recommendations) - 척추전이·척수압박의 긴급도
+* [NICE NG158. Venous thromboembolic diseases: diagnosis, management and thrombophilia testing](https://www.nice.org.uk/guidance/ng158/chapter/Recommendations) - DVT 의심 시 검사 경로
+* [2024 ACC/AHA multisociety Guideline for the Management of Lower Extremity Peripheral Artery Disease](https://doi.org/10.1161/CIR.0000000000001251) - ABI·운동 ABI·TBI
+* [BOASt. Diagnosis and Management of Compartment Syndrome of the Extremities, 2025 개정](https://www.boa.ac.uk/resource/boast-10-pdf.html) - 급성 구획증후군의 조기 소견과 즉시 치료
+* [BSR. Guideline on diagnosis and treatment of giant cell arteritis, 2020](https://doi.org/10.1093/rheumatology/kez672) - 강하게 의심되는 경우 확진 전 치료
+* [NICE NG127. Suspected neurological conditions: recognition and referral](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16) - 급속 진행 근력저하의 긴급 의뢰
+* [AAST. Rhabdomyolysis: a Critical Care Committee Clinical Consensus Document, 2022](https://doi.org/10.1136/tsaco-2021-000836) - 횡문근융해증의 임상·검사 소견
+* [IDSA. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections, 2014](https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/) - 괴사성 연조직 감염의 긴급 외과 평가
+* [IWGDF. Guidelines on the diagnosis and treatment of active Charcot neuro-osteoarthropathy in persons with diabetes mellitus, 2023](https://iwgdfguidelines.org/charcot-2023/) - 활동성 Charcot 병변 의심 시 고정·부하 경감
+* [NICE NG65. Spondyloarthritis in over 16s: diagnosis and management](https://www.nice.org.uk/guidance/ng65/chapter/recommendations) - 성별에 따른 배제 금지 및 임상 감별
+* [NICE NG226. Osteoarthritis in over 16s: diagnosis and management, 2022](https://www.nice.org.uk/guidance/ng226/chapter/recommendations) - 임상 진단과 선택적 영상검사
+* [NICE CG124. Hip fracture: management](https://www.nice.org.uk/guidance/cg124/chapter/Recommendations) - 단순 X선 음성인 고관절 골절 의심 환자의 추가 영상
+* [NICE NG219. Gout: diagnosis and management, 2022](https://www.nice.org.uk/guidance/ng219/chapter/Recommendations) - 급성 발작 중 혈청 요산 해석 및 재측정
+* [AAOS OrthoInfo. Elbow (Olecranon) Bursitis](https://orthoinfo.aaos.org/en/diseases--conditions/elbow-olecranon-bursitis/) - 점액낭염의 감염·결정성 원인 감별
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 

@@ -365,11 +365,11 @@ graph TD
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
-<table><thead><tr><th>코드</th><th>저장된 KCD-9 엑셀의 명칭</th><th>적용상 주의</th></tr></thead><tbody><tr><td>M79.67</td><td>사지의 통증, 발목 및 발<br>Pain in limb, ankle and foot</td><td>원인 질환이 확정되지 않은 발 통증의 증상 코드</td></tr><tr><td>M72.2</td><td>발바닥근막염<br>Plantar fasciitis<br>발바닥근막성 섬유종증<br>Plantar fascial fibromatosis</td><td>엑셀에 두 명칭이 같은 코드로 수록됨. 족저근막염과 Ledderhose disease는 임상적으로 구별하여 진단명 기록</td></tr><tr><td>M77.3</td><td>종골돌기<br>Calcaneal spur</td><td>영상상 골극만으로 통증의 원인을 확정하지 않음</td></tr></tbody></table>
+<table><thead><tr><th>코드</th><th>KCD-9 명칭</th><th>적용상 주의</th></tr></thead><tbody><tr><td>M79.67</td><td>사지의 통증, 발목 및 발<br>Pain in limb, ankle and foot</td><td>원인 질환이 확정되지 않은 발 통증의 증상 코드</td></tr><tr><td>M72.2</td><td>발바닥근막염<br>Plantar fasciitis<br>발바닥근막성 섬유종증<br>Plantar fascial fibromatosis</td><td>KCD-9에 두 명칭이 같은 코드로 수록됨. 족저근막염과 Ledderhose disease는 임상적으로 구별하여 진단명 기록</td></tr><tr><td>M77.3</td><td>종골돌기<br>Calcaneal spur</td><td>영상상 골극만으로 통증의 원인을 확정하지 않음</td></tr></tbody></table>
 
-✽저장된 <code>KCD9_251216(6).xlsx</code>의 「상병분류기호(전체)」와 「상병분류기호(완전코드)」를 직접 대조했으며, 위 세 코드는 모두 완전코드임.
+✽위 세 코드는 모두 완전코드임.
 
 ✽원인 질환이 확인되면 증상 코드만 사용하는 대신 해당 진단을 기록함. 영상에서 종골돌기가 보인다는 이유만으로 족저근막염을 종골돌기로 대체 코딩하지 않음. 실제 적용은 KCD-9 분류표·색인 및 청구 시점의 심사평가원 기준으로 확인함.
 
@@ -386,52 +386,41 @@ graph TD
 > **처방례 1. 경증 족저근막염**
 >
 > ```
-> 부루펜정(ibuprofen) 200 ㎎/T  1T  bid  pc  필요시
+> 부루펜정 200 ㎎/T  1T  bid  식후 필요시
 > ```
-> 약제 정보: [부루펜정·200 ㎎](https://www.health.kr/drug/A11A0500A0097)
+>
+> 약제 정보: [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://www.health.kr/drug/A11A0500A0097)
 >
 > _✽경증에서는 통증 시에만 간헐적으로 NSAID 사용; 족저근막 스트레칭 및 신발 교정을 병행 지도_
 
 > **처방례 2. 중등도, 아침 통증이 두드러지는 경우**
 >
 > ```
-> 낙센정(naproxen) 250 ㎎/T  1T  bid  pc  필요시, 5~7일 이내 재평가
+> 낙센정 250 ㎎/T  1T  bid  식후 필요시, 5~7일 이내 재평가
 > ```
-> 약제 정보: [낙센정·250 ㎎](https://www.health.kr/drug/A11A0120A0286)
 >
-> ※ 호전되면 중단하고, 5~7일 이상 필요하면 진단·약물 위험을 재평가\
-> ※ 아침 첫 걸음 통증이 심한 경우 야간 부목 1\~3개월 병행 고려\
-> ※ 경구 NSAID가 꼭 필요하고 위장관 위험이 높으면 PPI 병용 고려; 활동성 출혈·중증 신기능 저하·심부전 등에서는 경구 NSAID 회피 여부를 우선 판단. PPI는 신장·심혈관 위험을 줄이지 못함
-> ※ 여러 경구 NSAID 또는 일반약 진통제를 중복 복용하지 않도록 확인
+> 약제 정보: [<mark style="color:blue;">낙센정 250 ㎎</mark>](https://www.health.kr/drug/A11A0120A0286)
+>
+> _✽호전되면 중단하고, 5\~7일 이상 필요하면 진단·약물 위험을 재평가. 아침 첫 걸음 통증이 심한 경우 야간 부목 1\~3개월 병행 고려. 경구 NSAID가 꼭 필요하고 위장관 위험이 높으면 PPI 병용 고려; 활동성 출혈·중증 신기능 저하·심부전 등에서는 경구 NSAID 회피 여부를 우선 판단. PPI는 신장·심혈관 위험을 줄이지 못함. 여러 경구 NSAID 또는 일반약 진통제를 중복 복용하지 않도록 확인._
 
-> **처방례 3. 충분한 보존적 치료에도 기능 제한이 지속되는 난치성 족저근막염**
+> **처방례 3. 당뇨병 동반 환자의 근골격계 통증 - 감염·허혈·Charcot 등 배제 후, NSAID를 피하려는 경우**
 >
 > ```
-> (정형외과/재활의학과 의뢰)
-> 진단·보존치료 수행 재평가 후 ESWT 등 추가 치료 검토
-> 일반적인 비염증성 족저근막염에는 corticosteroid 주사를 통상 시행하지 않음
+> 타이레놀정 500 ㎎/T  1~2T  tid  필요시  (이 처방례에서 1일 최대 6T)
 > ```
 >
-> _✽4\~6주에도 호전이 불충분하면 우선 진단·순응도·스트레칭 수행 여부·신발 및 활동 조절·다른 heel pain 원인을 재평가; 충분한 core conservative treatment에도 기능 제한이 지속되는 경우 ESWT·교정기 등 추가 치료를 검토함. 염증성 enthesitis가 의심되면 류마티스 질환을 별도 평가하며 주사를 보존치료 실패의 자동 다음 단계로 두지 않음_
-
-> **처방례 4. 당뇨병 동반 환자의 근골격계 통증 — 감염·허혈·Charcot 등 배제 후, NSAID를 피하려는 경우**
+> 약제 정보: [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
-> ```
-> 타이레놀정(acetaminophen, 즉방형) 500 ㎎/T  1~2T  tid  필요시
-> 1회 2T(1,000 ㎎) 복용 시 최소 6시간 간격, 이 처방례에서는 최대 6T(3,000 ㎎)/일
-> ```
-> 약제 정보: [타이레놀정·500 ㎎](https://www.health.kr/drug/2021082400002)
->
-> _✽이 예시의 보수적 일일 상한은 3,000 ㎎이며 타이레놀정 500 ㎎의 국내 허가 최대량 4,000 ㎎/일과 구별함. 저체중·영양불량·간질환 등에서는 추가 감량/회피 여부를 개별 판단하고 심한 간장애에서는 사용하지 않음. 복용 중 음주 및 acetaminophen 함유 복합제 중복 사용을 피함. NSAID는 신기능 저하 위험이 있는 당뇨병 환자에서 신중히 사용하고, 발 감각 저하 여부를 반드시 함께 확인. 근골격계 통증과 burning pain·야간 악화 등 신경병증성 통증 양상이 혼재된 경우 pregabalin, gabapentin, duloxetine 등 신경병증성 통증 1차 약제를 별도로 고려_
+> _✽1회 2정(1,000 ㎎)을 복용할 때는 최소 6시간 간격을 둠. 이 예시의 보수적 일일 상한은 3,000 ㎎이며 타이레놀정 500 ㎎의 국내 허가 최대량 4,000 ㎎/일과 구별함. 저체중·영양불량·간질환 등에서는 추가 감량/회피 여부를 개별 판단하고 심한 간장애에서는 사용하지 않음. 복용 중 음주 및 acetaminophen 함유 복합제 중복 사용을 피함. NSAID는 신기능 저하 위험이 있는 당뇨병 환자에서 신중히 사용하고, 발 감각 저하 여부를 반드시 함께 확인. 근골격계 통증과 burning pain·야간 악화 등 신경병증성 통증 양상이 혼재된 경우 pregabalin, gabapentin, duloxetine 등 신경병증성 통증 1차 약제를 별도로 고려_
 
 ***
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **NSAID** - 식후 복용 권장; 통증이 없는 날에는 중단하고 필요시 복용으로 전환 가능; 다른 NSAID와 중복 금지
+* **NSAID** <mark style="color:blue;">\[부루펜]</mark>·<mark style="color:blue;">\[낙센]</mark> - 식후 복용 권장; 통증이 없는 날에는 중단하고 필요시 복용으로 전환 가능; 다른 NSAID와 중복 금지
   * 고령, 항응고제·항혈소판제 병용, 신기능 저하는 사용 가능 여부부터 확인하고 최소 유효용량·단기간 사용; 식후 복용이나 PPI 병용이 중대한 출혈·신장·심혈관 위험을 없애지는 않음
   * 흑색변·토혈·소변량 감소·호흡곤란은 중단하고 진료
-* **acetaminophen** - 이 처방례의 최대량은 3,000 ㎎/일(500 ㎎ 정제 6정), 다른 감기약·복합진통제까지 합산; 허가 최대량 4,000 ㎎/일을 증량 목표로 안내하지 않음
+* **acetaminophen** <mark style="color:blue;">\[타이레놀]</mark> - 이 처방례의 최대량은 3,000 ㎎/일(500 ㎎ 정제 6정), 다른 감기약·복합진통제까지 합산; 허가 최대량 4,000 ㎎/일을 증량 목표로 안내하지 않음
   * 간질환·영양불량·저체중은 감량/회피 확인, 복용 중 음주를 피함
 * **국소 스테로이드 주사** - 일반적인 비염증성 족저근막염에는 통상 권고하지 않음(과거 일부 지침과 다름); 시행 여부는 적응증·대안·파열/지방패드 위축 위험을 전문의와 논의; 주사 후 수일간 격렬한 체중 부하 활동을 피함
 * **재진 기준**
@@ -447,13 +436,13 @@ graph TD
 
 * Koc TA Jr, et al. **Heel Pain–Plantar Fasciitis: Revision 2023.** J Orthop Sports Phys Ther. 2023;53(12):CPG1–CPG39. [doi:10.2519/jospt.2023.0303](https://doi.org/10.2519/jospt.2023.0303)
 * Morrissey D, et al. **Management of plantar heel pain: a best practice guide informed by a systematic review, expert clinical reasoning and patient values.** Br J Sports Med. 2021;55:1106–1118. [doi:10.1136/bjsports-2019-101970](https://doi.org/10.1136/bjsports-2019-101970)
-* Schneider HP, et al. **American College of Foot and Ankle Surgeons Clinical Consensus Statement: Diagnosis and Treatment of Adult Acquired Infracalcaneal Heel Pain.** J Foot Ankle Surg. 2018;57(2):370–381. [doi:10.1053/j.jfas.2017.10.018](https://doi.org/10.1053/j.jfas.2017.10.018) — 전문가 합의문이며 정식 임상진료지침과 구별; 2017년 온라인 선공개, 정식 권호는 2018년
+* Schneider HP, et al. **American College of Foot and Ankle Surgeons Clinical Consensus Statement: Diagnosis and Treatment of Adult Acquired Infracalcaneal Heel Pain.** J Foot Ankle Surg. 2018;57(2):370–381. [doi:10.1053/j.jfas.2017.10.018](https://doi.org/10.1053/j.jfas.2017.10.018) - 전문가 합의문이며 정식 임상진료지침과 구별; 2017년 온라인 선공개, 정식 권호는 2018년
 * ACR. **Appropriateness Criteria® Acute Trauma to the Foot.** Revised 2019. [원문](https://acsearch.acr.org/docs/70546/Narrative/)
 * ACR. **Appropriateness Criteria® Chronic Foot Pain: Update 2025.** 2025 개정, 2026 논문 출판. [원문](https://acsearch.acr.org/docs/69424/Narrative/), [doi:10.1016/j.jacr.2026.01.012](https://doi.org/10.1016/j.jacr.2026.01.012)
 * Wukich DK, et al. **Guidelines on the diagnosis and treatment of active Charcot neuro-osteoarthropathy in persons with diabetes mellitus (IWGDF 2023).** [doi:10.1002/dmrr.3646](https://doi.org/10.1002/dmrr.3646)
 * IWGDF/IDSA. **Guidelines on the Diagnosis and Treatment of Diabetes-Related Foot Infections.** 2023. [원문](https://www.idsociety.org/practice-guideline/diabetic-foot-infections/)
-* ADA. [Taking Care of Your Feet](https://diabetesjournals.org/clinical/article-pdf/39/2/225/502450/diaclincd21pe02.pdf). Clinical Diabetes. 2021;39(2):225 — 열 손상·맨발 보행·굳은살 자가처치 예방 교육
-* ADA. **12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2026.** [doi:10.2337/dc26-s012](https://doi.org/10.2337/dc26-s012)
+* ADA. [Taking Care of Your Feet](https://diabetesjournals.org/clinical/article-pdf/39/2/225/502450/diaclincd21pe02.pdf). Clinical Diabetes. 2021;39(2):225 - 열 손상·맨발 보행·굳은살 자가처치 예방 교육
+* ADA. **12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes-2026.** [doi:10.2337/dc26-s012](https://doi.org/10.2337/dc26-s012)
 * ACC/AHA, et al. **2024 Guideline for the Management of Lower Extremity Peripheral Artery Disease.** [doi:10.1016/j.jacc.2024.02.013](https://doi.org/10.1016/j.jacc.2024.02.013)
 * NICE. **Venous thromboembolic diseases: diagnosis, management and thrombophilia testing (NG158).** [권고 원문](https://www.nice.org.uk/guidance/ng158/chapter/Recommendations)
 * Ravn C, et al. **Guideline for management of septic arthritis in native joints (SANJO).** J Bone Jt Infect. 2023;8:29–37. [원문](https://jbji.copernicus.org/articles/8/29/2023/)
@@ -466,10 +455,10 @@ graph TD
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* 식품의약품안전처 [의약품안전나라](https://nedrug.mfds.go.kr/) — 부루펜정 200 ㎎, 낙센정 250 ㎎, 타이레놀정 500 ㎎의 효능·용법·금기·주의사항
-* 종근당 낙센정 제품 정보 — 급성 골격근장애의 허가 용법과 본 장의 저용량 필요시 처방례를 대조
-* 건강보험심사평가원 KCD-9 상병분류기호 자료: 저장된 <code>KCD9_251216(6).xlsx</code> — 전체·완전코드 시트에서 M79.67, M72.2, M77.3 및 한글·영문 명칭 직접 대조
-* FDA. [NSAID 임신 20주 이후 사용에 대한 안전성 서한](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic) — 산과적 적응으로 처방하는 저용량 aspirin은 별도 권고를 따름
+* 식품의약품안전처 [의약품안전나라](https://nedrug.mfds.go.kr/) - 부루펜정 200 ㎎, 낙센정 250 ㎎, 타이레놀정 500 ㎎의 효능·용법·금기·주의사항
+* 종근당 낙센정 제품 정보 - 급성 골격근장애의 허가 용법과 본 장의 저용량 필요시 처방례를 대조
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
+* FDA. [NSAID 임신 20주 이후 사용에 대한 안전성 서한](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic) - 산과적 적응으로 처방하는 저용량 aspirin은 별도 권고를 따름
 
 ***
 

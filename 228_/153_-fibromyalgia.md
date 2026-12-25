@@ -300,10 +300,10 @@ flowchart TD
 * 부작용 : 구역, 어지럼
 * duloxetine : 30 ㎎ qd ×1주 → [60 ㎎](https://www.health.kr/drug/2014051500004) qd <mark style="color:blue;">\[[드록틴](https://www.health.kr/drug/2014052800008)]</mark>
   * FM에서 60 ㎎/d 초과는 추가 이득의 근거가 없고 이상반응이 증가하므로 권하지 않음
-  * **간질환, CrCl ＜30 ㎖/분 또는 투석 환자, 조절되지 않는 고혈압·조절되지 않는 협우각 녹내장은 국내 허가상 금기**임. MAO 억제제 병용도 금기이며, 약제 전환 시 허가된 휴약 간격을 적용함; 과음·상호작용·저나트륨혈증 위험을 확인하고 혈압·맥박 및 기립성 증상을 평가함
+  * **간질환, CrCl ＜30 ㎖/min 또는 투석 환자, 조절되지 않는 고혈압·조절되지 않는 협우각 녹내장은 국내 허가상 금기**임. MAO 억제제 병용도 금기이며, 약제 전환 시 허가된 휴약 간격을 적용함; 과음·상호작용·저나트륨혈증 위험을 확인하고 혈압·맥박 및 기립성 증상을 평가함
 * milnacipran : 1일째 12.5 ㎎, 2\~3일째 12.5 ㎎ bid, 4\~7일째 [25 ㎎](https://www.health.kr/drug/A11ACCCCC0074) bid, 8일째부터 [50 ㎎](https://www.health.kr/drug/A11ACCCCC0075) bid(1일 100 ㎎, **권장 유지 용량**); 반응·내약성에 따라 100 ㎎ bid(1일 200 ㎎)까지 증량 가능 <mark style="color:blue;">\[[익셀](https://www.health.kr/drug/2010122700005)]</mark>
   * 국내 허가문서에는 3개월 초과 위약대조시험에서 유효성이 관찰되지 않았다는 문구가 있음. 이를 모든 환자에서 3개월 후 효과가 사라진다는 뜻으로 해석하지 않으며, duloxetine도 같은 취지의 문구가 있어 장기 유지 여부를 반응·내약성으로 재평가함
-  * 혈압·맥박, 배뇨곤란 및 신기능을 확인함. 국내 허가상 CrCl 30~＜60 ㎖/분은 25 ㎎ bid, 10~＜30 ㎖/분은 25 ㎎ qd로 감량; 더 심한 신장애는 허가사항을 확인하여 전문 평가함
+  * 혈압·맥박, 배뇨곤란 및 신기능을 확인함. 국내 허가상 CrCl 30~＜60 ㎖/min은 25 ㎎ bid, 10~＜30 ㎖/min은 25 ㎎ qd로 감량; 더 심한 신장애는 허가사항을 확인하여 전문 평가함
   * **국내 금기** : 조절되지 않는 고혈압·폐쇄각녹내장, 중증 또는 불안정 관상동맥질환, 전립선비대와 기타 비뇨생식기계 질환, 18세 미만, 임부·임신하고 있을 가능성이 있는 여성·수유부. MAO 억제제, digoxin 등 digitalis 제제, sumatriptan, clonidine 등 병용 금기도 확인함. 배뇨 증상·혈압을 관찰하는 것만으로 금기 확인을 대신하지 않음
   * duloxetine·milnacipran 중단 시 국내 허가상 최소 1~2주에 걸쳐 감량하며, 장기 복용·금단 증상에 따라 더 느리게 감량함
 
@@ -385,7 +385,7 @@ flowchart TD
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
 * M79.7 섬유근통 Fibromyalgia (**상위 분류·불완전코드**)
 * M79.70 섬유근통, 여러 부위 Fibromyalgia, multiple sites
@@ -400,39 +400,34 @@ flowchart TD
 > **처방례 1. 경증 - 통증 + 수면장애 위주**
 >
 > ```
-> 에트라빌(amitriptyline) 10 ㎎/T  1T  취침 시
-> ※ 섬유근육통 허가 외 사용; TCA 급여 확진 조건 확인
-> ※ 타이레놀정500밀리그람 병용 금기: 해당 품목의 국내 허가사항
-> ※ 다른 acetaminophen 함유제·감기약도 품목별 금기·상호작용 확인
-> ※ 2~4주 간격으로 효과·부작용을 보며 저용량 범위에서 증량 고려
+> 에트라빌정 10 ㎎/T  1T  취침 시
 > ```
-> 약제 정보: [에트라빌·10 ㎎](https://www.health.kr/drug/A11A0570B0082)
 >
-> _✽ 비약물치료(교육·운동·수면관리)를 병행하면서 저용량 TCA로 시작하여 통증과 수면을 동시에 개선. 통상 4주 정도 후 효과와 내약성을 평가하되, 심한 부작용이 생기면 기다리지 않고 재평가_
+> 약제 정보: [<mark style="color:blue;">에트라빌정 10 ㎎</mark>](https://www.health.kr/drug/A11A0570B0082)
+>
+> _✽ 섬유근육통에는 허가 외 사용이며, TCA 급여 확진 조건을 확인함. 타이레놀정 500 ㎎은 국내 허가사항상 TCA와 병용 금기이고, 다른 acetaminophen 함유제·감기약도 품목별 금기·상호작용을 확인함. 2\~4주 간격으로 효과·부작용을 보며 저용량 범위에서 증량을 고려함. 비약물치료(교육·운동·수면관리)를 병행하면서 저용량 TCA로 시작하여 통증과 수면을 동시에 개선. 통상 4주 정도 후 효과와 내약성을 평가하되, 심한 부작용이 생기면 기다리지 않고 재평가_
 
 > **처방례 2. 중등도\~중증 - 우울 동반**
 >
 > ```
-> 드록틴(duloxetine) 30 ㎎/C  1C  아침
-> ※ 내약성을 확인하여 1주 후 60 ㎎ qd로 증량
-> ※ 간질환, CrCl ＜30 ㎖/분·투석, 조절되지 않는 고혈압·조절되지 않는 협우각 녹내장 등 금기 확인
+> 드록틴캡슐 30 ㎎/C  1C  qd × 1주  아침
+> → 드록틴캡슐 60 ㎎/C  1C  qd  아침
 > ```
-> 약제 정보: [드록틴·30 ㎎](https://www.health.kr/drug/2014052800008)
 >
-> _✽ 우울·불안이 동반되거나 통증 phenotype상 SNRI가 적합할 때 고려. 급여 적용 여부는 duloxetine 최신 HIRA 고시를 확인하고, pregabalin과의 병용 급여 제한에 유의_
+> 약제 정보: [<mark style="color:blue;">드록틴캡슐 30 ㎎</mark>](https://www.health.kr/drug/2014052800008) · [<mark style="color:blue;">드록틴캡슐 60 ㎎</mark>](https://www.health.kr/drug/2014051500004)
+>
+> _✽ 내약성을 확인한 뒤 60 ㎎으로 증량함. 간질환, CrCl ＜30 ㎖/min·투석, 조절되지 않는 고혈압, 조절되지 않는 협우각 녹내장 등 금기를 확인함. 우울·불안이 동반되거나 통증 phenotype상 SNRI가 적합할 때 고려. 급여 적용 여부는 duloxetine 최신 HIRA 고시를 확인하고, pregabalin과의 병용 급여 제한에 유의_
 
 > **처방례 3. 심한 통증 + 수면장애 우세**
 >
 > ```
-> 리리카(pregabalin) 75 ㎎/C  1C  bid
-> ※ 1주 간격으로 증량, 유지 150 ㎎ bid, 최대 450 ㎎/d
-> ※ 신기능 저하 시 CrCl에 따라 용량 감량
-> ※ 졸음·어지럼·체중 증가·하지 부종 모니터링
-> ※ duloxetine과 병용 시 HIRA 기준상 병용 급여 불인정
+> 리리카캡슐 75 ㎎/C  1C  bid × 1주
+> → 리리카캡슐 75 ㎎/C  2C(150 ㎎)  bid
 > ```
-> 약제 정보: [리리카·75 ㎎](https://www.health.kr/drug/A11AOOOOO8537)
 >
-> _✽ 신기능이 정상인 성인의 일반형 캡슐 허가 용법 예시임. 고령·허약·신기능 저하 환자는 시작 용량 및 증량 속도를 조정하고, 수면 증상 개선을 위해 주간 과진정·낙상 위험을 늘리지 않도록 함_
+> 약제 정보: [<mark style="color:blue;">리리카캡슐 75 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO8537)
+>
+> _✽ 1주 간격으로 증량하며 유지 용량은 150 ㎎ bid, 최대 450 ㎎/d임. 신기능 저하 시 CrCl에 따라 감량하고 졸음·어지럼·체중 증가·하지 부종을 확인함. duloxetine과의 병용 급여는 인정되지 않음(HIRA 기준). 신기능이 정상인 성인의 일반형 캡슐 허가 용법 예시임. 고령·허약·신기능 저하 환자는 시작 용량 및 증량 속도를 조정하고, 수면 증상 개선을 위해 주간 과진정·낙상 위험을 늘리지 않도록 함_
 
 ***
 
@@ -440,10 +435,10 @@ flowchart TD
 
 * **저용량 시작** - 낮게 시작하여 반응·내약성에 맞춰 증량; amitriptyline(통상 10\~25 ㎎ hs)은 우울증 치료 용량보다 낮으나 duloxetine·pregabalin은 그렇지 않음
   * 효과는 수주에 걸쳐 나타날 수 있어 적절한 용량·기간 후 기능·통증·수면 평가; 효과가 부족하거나 부작용이 있으면 임의로 중단하지 말고 상의
-* **TCA** - 입마름, 변비, 체중 증가, 기립성 저혈압; 고령자는 대안을 우선 검토하고 선택 시 더 낮은 용량에서 시작
+* **TCA** <mark style="color:blue;">\[에트라빌]</mark> - 입마름, 변비, 체중 증가, 기립성 저혈압; 고령자는 대안을 우선 검토하고 선택 시 더 낮은 용량에서 시작
   * 복용 중 <mark style="color:blue;">\[타이레놀정500밀리그람]</mark>은 국내 허가상 금기; 다른 acetaminophen 함유 진통제·감기약도 품목별로 확인하고 임의로 추가하지 않음
-* **pregabalin, gabapentin** - 졸음, 어지럼, 하지 부종, 체중 증가; 운전·기계 조작 주의
-* **duloxetine, milnacipran** - 초기 구역, 혈압·맥박 상승 가능, 치료 전후 확인
+* **pregabalin** <mark style="color:blue;">\[리리카]</mark>**, gabapentin** - 졸음, 어지럼, 하지 부종, 체중 증가; 운전·기계 조작 주의
+* **duloxetine** <mark style="color:blue;">\[드록틴]</mark>**, milnacipran** - 초기 구역, 혈압·맥박 상승 가능, 치료 전후 확인
   * milnacipran : 임신·수유·전립선비대 등 국내 금기를 먼저 확인; 새 배뇨곤란·심계항진·지속 혈압 상승 시 재평가
 * **급여 제한 고지** - duloxetine과 pregabalin은 **병용 급여가 인정되지 않음**; gabapentin은 FM 허가 외 사용이며 급여 인정 상병이 아니므로 약값 부담을 확인(세부 기준은 「섬유근육통 관련 급여 기준」)
 * **재진 기준**
@@ -479,7 +474,7 @@ flowchart TD
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* 식품의약품안전처. [의약품안전나라](https://nedrug.mfds.go.kr/searchDrug) — 드록틴·익셀·리리카 일반형·타이레놀정 등의 국내 적응증·용법·금기 확인.
+* 식품의약품안전처. [의약품안전나라](https://nedrug.mfds.go.kr/searchDrug) - 드록틴·익셀·리리카 일반형·타이레놀정 등의 국내 적응증·용법·금기 확인.
 * HIRA. **Duloxetine 경구제**, 고시 제2016-263호(2017-01-01 시행). [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20170101&mtgMtrRegSno=0003&sno=1)
 * HIRA. **Gabapentin 경구제**, 고시 제2019-191호(2019-09-01 시행). [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20190901&mtgMtrRegSno=0006&sno=6)
 * HIRA. **Pregabalin 일반형 경구제**, 고시 제2019-191호(2019-09-01 시행). [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20190901&mtgMtrRegSno=0013&sno=6)

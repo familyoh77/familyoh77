@@ -258,20 +258,20 @@ flowchart TD
 
 {% hint style="info" %}
 **ACR 2026 권고 요약본 기준(2026년 9월 14일 공개)**\
-2019 지침의 개정 요약본이며 정식 논문은 출판 전. 아래는 주요 항목만 정리한 표로, 적용 시 환자의 금기·선호·접근성을 함께 판단. ‘—’는 해당 부위의 권고를 이 표에 제시하지 않았다는 뜻임.
+2019 지침의 개정 요약본이며 정식 논문은 출판 전. 아래는 주요 항목만 정리한 표로, 적용 시 환자의 금기·선호·접근성을 함께 판단. ‘-’는 해당 부위의 권고를 이 표에 제시하지 않았다는 뜻임.
 {% endhint %}
 
 <table><thead><tr><th>요법</th><th>손</th><th>무릎</th><th>고관절</th></tr></thead><tbody>
 <tr><td>운동</td><td>조건부 권고</td><td>강한 권고</td><td>강한 권고</td></tr>
-<tr><td>감량(과체중·비만)</td><td>—</td><td>강한 권고</td><td>강한 권고</td></tr>
-<tr><td>보조기(손: 1st CMC·손가락 / 무릎: TF·PF)</td><td>조건부 권고</td><td>조건부 권고</td><td>—</td></tr>
-<tr><td>치료적 테이핑(손은 1st CMC)</td><td>조건부 권고</td><td>조건부 권고</td><td>—</td></tr>
+<tr><td>감량(과체중·비만)</td><td>-</td><td>강한 권고</td><td>강한 권고</td></tr>
+<tr><td>보조기(손: 1st CMC·손가락 / 무릎: TF·PF)</td><td>조건부 권고</td><td>조건부 권고</td><td>-</td></tr>
+<tr><td>치료적 테이핑(손은 1st CMC)</td><td>조건부 권고</td><td>조건부 권고</td><td>-</td></tr>
 <tr><td>CBT·온/냉 치료·침</td><td>조건부 권고</td><td>조건부 권고</td><td>조건부 권고</td></tr>
-<tr><td>태극권·마사지</td><td>—</td><td>조건부 권고</td><td>조건부 권고</td></tr>
-<tr><td>파라핀 / 요가</td><td>조건부 권고(파라핀)</td><td>조건부 권고(요가)</td><td>—</td></tr>
-<tr><td>관절염용 장갑</td><td>조건부 권고</td><td>—</td><td>—</td></tr>
-<tr><td>RFA</td><td>—</td><td>조건부 권고</td><td>—</td></tr>
-<tr><td>쐐기 깔창·TENS</td><td>—</td><td>조건부 반대</td><td>조건부 반대</td></tr>
+<tr><td>태극권·마사지</td><td>-</td><td>조건부 권고</td><td>조건부 권고</td></tr>
+<tr><td>파라핀 / 요가</td><td>조건부 권고(파라핀)</td><td>조건부 권고(요가)</td><td>-</td></tr>
+<tr><td>관절염용 장갑</td><td>조건부 권고</td><td>-</td><td>-</td></tr>
+<tr><td>RFA</td><td>-</td><td>조건부 권고</td><td>-</td></tr>
+<tr><td>쐐기 깔창·TENS</td><td>-</td><td>조건부 반대</td><td>조건부 반대</td></tr>
 </tbody></table>
 
 * 교육·자가 관리, 보행 보조 및 필요한 물리·작업치료 의뢰를 함께 시행
@@ -292,22 +292,22 @@ flowchart TD
 
 {% hint style="info" %}
 **ACR 2026 권고 요약본 기준(2026년 9월 14일 공개)**\
-정식 논문 출판 전 공개된 요약본의 주요 항목을 정리함. 권고 강도는 치료 순서를 뜻하지 않으며, 강한 권고도 모든 환자에게 일률적으로 적용하지 않음. 금기·동반질환·이상반응 위험·환자 선호를 함께 판단. ‘—’는 해당 요약본에 그 부위의 별도 권고가 제시되지 않았다는 뜻이며, 반대 권고와 구분함.
+정식 논문 출판 전 공개된 요약본의 주요 항목을 정리함. 권고 강도는 치료 순서를 뜻하지 않으며, 강한 권고도 모든 환자에게 일률적으로 적용하지 않음. 금기·동반질환·이상반응 위험·환자 선호를 함께 판단. ‘-’는 해당 요약본에 그 부위의 별도 권고가 제시되지 않았다는 뜻이며, 반대 권고와 구분함.
 {% endhint %}
 
 <table><thead><tr><th>요법</th><th>손</th><th>무릎</th><th>고관절</th></tr></thead><tbody>
-<tr><td>국소 NSAID</td><td>강한 권고</td><td>강한 권고</td><td>—</td></tr>
+<tr><td>국소 NSAID</td><td>강한 권고</td><td>강한 권고</td><td>-</td></tr>
 <tr><td>경구 NSAID</td><td>강한 권고</td><td>강한 권고</td><td>강한 권고</td></tr>
 <tr><td>관절내 steroid</td><td>조건부 권고</td><td>강한 권고</td><td>강한 권고</td></tr>
 <tr><td>Acetaminophen</td><td>조건부 권고</td><td>조건부 권고</td><td>조건부 권고</td></tr>
 <tr><td>Duloxetine</td><td>조건부 권고</td><td>조건부 권고</td><td>조건부 권고</td></tr>
-<tr><td>국소 capsaicin</td><td>조건부 반대</td><td>조건부 권고</td><td>—</td></tr>
-<tr><td>GLP-1 수용체 작용제</td><td>—</td><td>조건부 권고(비만 동반 시 체중 관리 목적)</td><td>—</td></tr>
+<tr><td>국소 capsaicin</td><td>조건부 반대</td><td>조건부 권고</td><td>-</td></tr>
+<tr><td>GLP-1 수용체 작용제</td><td>-</td><td>조건부 권고(비만 동반 시 체중 관리 목적)</td><td>-</td></tr>
 <tr><td>Methotrexate</td><td>조건부 권고(미란성 손 OA에 한함)</td><td>조건부 반대</td><td>조건부 반대</td></tr>
 <tr><td>관절내 hyaluronic acid(HA)</td><td>조건부 반대</td><td>조건부 반대</td><td>조건부 반대</td></tr>
 <tr><td>Opioid(tramadol 포함)</td><td>조건부 반대</td><td>조건부 반대</td><td>조건부 반대</td></tr>
-<tr><td>PRP 주사</td><td>—</td><td>강한 반대</td><td>강한 반대</td></tr>
-<tr><td>줄기세포 주사</td><td>—</td><td>강한 반대</td><td>강한 반대</td></tr>
+<tr><td>PRP 주사</td><td>-</td><td>강한 반대</td><td>강한 반대</td></tr>
+<tr><td>줄기세포 주사</td><td>-</td><td>강한 반대</td><td>강한 반대</td></tr>
 <tr><td>Glucosamine·chondroitin 및 복합제</td><td>강한 반대</td><td>강한 반대</td><td>강한 반대</td></tr>
 </tbody></table>
 
@@ -326,7 +326,7 @@ flowchart TD
 * 작용 : 진통 및 항염; 약제·용량에 따라 효과·위험이 다르고 개인차가 있음 (☞ p.15)
 * 최소 유효 용량으로 최단 기간 투여
 * 위장관 위험이 높은 경우 심혈관·신장 위험까지 함께 평가하여 COX-2 억제제 또는 NSAID+PPI 등을 선택; 장기 사용 필요성 자체가 COX-2 억제제의 적응증은 아님
-* 주의 : 위궤양·위장 출혈, 만성콩팥병·급성 신손상, 심부전·심혈관 질환, 고혈압·부종; 항응고제 및 이뇨제·ACE 억제제/ARB 병용 여부 확인
+* 주의 : 위궤양·위장 출혈, 만성콩팥병·급성콩팥손상, 심부전·심혈관 질환, 고혈압·부종; 항응고제 및 이뇨제·ACE 억제제/ARB 병용 여부 확인
   * 시작 전 혈압·신기능·복용 약물을 확인; 고위험 환자는 시작·증량 후 조기에 Cr/eGFR·K를 재확인하고 장기 사용 시 혈압·CBC·신기능 등을 주기적으로 평가. 대변 잠혈 검사만으로 NSAID 관련 출혈을 감시하거나 배제하지 않음
   * 서로 다른 경구 NSAID를 중복 처방하지 않으며 경구·국소 NSAID의 정규 병용도 피함; NICE NG226은 경구 NSAID 사용 시 위장 보호 치료(PPI 등) 병용을 권고
 * ibuprofen : 예 200\~400 ㎎ tid부터 반응에 따라 조절; 허가 기본 용법은 1회 200\~600 ㎎, 1일 3\~4회(허가상 1일 최고 3,200 ㎎). 저용량으로 충분하면 증량하지 않으며 2,400 ㎎/일 이상의 고용량은 심혈관 위험에 특히 유의함. 국내 [부루펜](https://www.health.kr/drug/A11A0500A0097) 허가사항상 기관지천식 환자는 금기 부루펜
@@ -435,7 +435,7 @@ ACR 2026은 손·무릎·고관절 관절내 HA에 조건부 반대. NICE NG226�
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
 ✽아래 M15~M19 및 M19.9는 상위 분류임. 실제 청구 시 원인·관절 부위에 맞는 세분코드를 선택함.
 
@@ -458,41 +458,41 @@ M19.9 상세불명의 관절증 Arthrosis, unspecified
 > **처방례 1. 경증, 손 골관절염**
 >
 > ```
-> 케토톱플라스타  1매  환부 부착 bid
+> 케토톱플라스타  1매  환부 부착  bid
 > ```
 >
-> 약제 정보: [케토톱플라스타·30 ㎎/매](https://www.health.kr/drug/A11A0230A0381)
+> 약제 정보: [<mark style="color:blue;">케토톱플라스타 30 ㎎/매</mark>](https://www.health.kr/drug/A11A0230A0381)
 >
 > _✽손 OA에서 국소 NSAID는 강한 권고 <mark style="color:$info;">[ACR 2026]</mark>. 엄지 기저부의 작은 관절에는 부착 면적·굴곡에 맞는 제품 규격을 확인하고 필요시 겔 제형을 선택_
 
 > **처방례 2. 일시적·간헐적 통증(다른 치료가 부적절할 때 단기간)**
 >
 > ```
-> 타이레놀정 500 ㎎/T  1~2T  q8h prn (1일 최대 6T)
+> 타이레놀정 500 ㎎/T  1~2T  q8h  필요시  (1일 최대 6T)
 > ```
 >
-> 약제 정보: [타이레놀정·500 ㎎](https://www.health.kr/drug/2021082400002)
+> 약제 정보: [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
 > _✽다른 치료가 금기·불내성·무효일 때 단기간·간헐적 사용; 일반정 처방이며 1일 총량 3 g 이하. 고령·저체중·간질환·과음 시 더 낮추고 다른 acetaminophen 함유 약을 합산_
 
 > **처방례 3. NSAID 관련 위·십이지장궤양 위험이 있고 저용량 NSAID로 충분하지 않은 무릎/고관절 OA**
 >
 > ```
-> 낙소졸정 500/20 ㎎/T  1T  bid, 식전 최소 30분 (보험주의)
+> 낙소졸정 500/20 ㎎/T  1T  bid  식사 최소 30분 전  (보험주의)
 > ```
 >
-> 약제 정보: [낙소졸정·500/20 ㎎](https://www.health.kr/drug/2013082200006)
+> 약제 정보: [<mark style="color:blue;">낙소졸정 500/20 ㎎</mark>](https://www.health.kr/drug/2013082200006)
 >
 > _✽나프록센/에스오메프라졸 복합제. 정제를 쪼개거나 씹거나 부수지 않음; PPI가 상부 위장관 위험을 낮추어도 나프록센의 심혈관·신장 위험은 남음_
 
 > **처방례 4. 고령, 위장관 위험이 높은 지속적 통증(무릎)**
 >
 > ```
-> 케토톱플라스타  1매  환부 부착 bid (1차)
-> 반응 불충분 시 경구제로 전환 검토 : 쎄레브렉스캡슐 200 ㎎/C  1C  qd + PPI 병용
+> 케토톱플라스타  1매  환부 부착  bid
+> → 반응 불충분 시 쎄레브렉스캡슐 200 ㎎/C  1C  qd + 넥시움정 20 ㎎/T  1T  qd
 > ```
 >
-> 약제 정보: [케토톱플라스타·30 ㎎/매](https://www.health.kr/drug/A11A0230A0381) · [쎄레브렉스캡슐·200 ㎎](https://www.health.kr/drug/A11ABBBBB1346)
+> 약제 정보: [<mark style="color:blue;">케토톱플라스타 30 ㎎/매</mark>](https://www.health.kr/drug/A11A0230A0381) · [<mark style="color:blue;">쎄레브렉스캡슐 200 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1346) · [<mark style="color:blue;">넥시움정 20 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5271)
 >
 > _✽고령·위장관 위험이 높은 환자에서는 국소 NSAID를 먼저 시도. 경구제가 필요하면 위장관·심혈관·신장 위험을 함께 평가하고, 이 처방례처럼 위장관 위험이 높은 경우 PPI를 병용; TCA를 OA 진통 목적으로 통상적으로 병용하지 않음_
 >
@@ -501,10 +501,11 @@ M19.9 상세불명의 관절증 Arthrosis, unspecified
 > **처방례 5. 경구 NSAID로 호전 없는 중등도 만성 통증**
 >
 > ```
-> 드록틴캡슐 30 ㎎/C  1C  qd × 1주 → 드록틴캡슐 60 ㎎/C  1C  qd
+> 드록틴캡슐 30 ㎎/C  1C  qd × 1주
+> → 드록틴캡슐 60 ㎎/C  1C  qd
 > ```
 >
-> 약제 정보: [드록틴캡슐·30 ㎎](https://www.health.kr/drug/2014052800008) · [드록틴캡슐·60 ㎎](https://health.kr/drug/2014051500004)
+> 약제 정보: [<mark style="color:blue;">드록틴캡슐 30 ㎎</mark>](https://www.health.kr/drug/2014052800008) · [<mark style="color:blue;">드록틴캡슐 60 ㎎</mark>](https://health.kr/drug/2014051500004)
 >
 > _✽국내 허가는 NSAID에 반응이 적절하지 않은 OA 통증; 매일 규칙적으로 복용하며 통증이 있을 때만 복용하는 약이 아님. 치료 반응·이상반응과 지속 필요성을 재평가하고 중단 시 감량_
 
@@ -515,9 +516,12 @@ M19.9 상세불명의 관절증 Arthrosis, unspecified
 * **경구 NSAID** - 최소 유효 용량·최단 기간 사용, 임의로 장기 복용하지 않음; 위장관 출혈 병력·항응고제 병용 시 출혈·심혈관·신장 위험까지 평가하여 약제와 PPI 병용 결정
   * 심혈관 질환·심부전·신기능 저하에서는 피하거나 신중히 사용하고 국소제와 비약물 치료 우선 고려
   * 검은 변·토혈·심한 복통은 중단하고 즉시 진료
-* **국소 NSAID** - 무릎·손 등 표재성 관절에는 경구제보다 먼저 시도; 고관절은 깊어 효과를 기대하기 어려움
+  * celecoxib <mark style="color:blue;">\[쎄레브렉스]</mark> : 허혈성 심장질환·말초동맥질환·뇌혈관질환, NYHA II\~IV 심부전은 투여 금기
+* **naproxen/esomeprazole** <mark style="color:blue;">\[낙소졸]</mark> - 식사 최소 30분 전 복용; 쪼개거나 씹지 않음
+* **acetaminophen** <mark style="color:blue;">\[타이레놀]</mark> - 필요할 때만 단기간 복용, 1일 6정 이내; 감기약과 성분 중복 확인
+* **국소 NSAID** <mark style="color:blue;">\[케토톱]</mark> - 무릎·손 등 표재성 관절에는 경구제보다 먼저 시도; 고관절은 깊어 효과를 기대하기 어려움
   * ketoprofen은 사용 중과 중단 후 2주까지 적용 부위 자외선 차단
-* **duloxetine** - 매일 복용하고 갑자기 끊지 않음; 어지럼·졸림이 있으면 운전을 피함; tramadol·다른 항우울제 병용 확인
+* **duloxetine** <mark style="color:blue;">\[드록틴]</mark> - 매일 복용하고 갑자기 끊지 않음; 어지럼·졸림이 있으면 운전을 피함; tramadol·다른 항우울제 병용 확인
 * **관절내 steroid 주사** - 반복 횟수는 효과·위험에 따라 개별 결정(관행적인 연 3\~4회가 절대 상한은 아님); 주사 후 24시간은 과사용을 피하고, 당뇨병 환자는 1\~3일 혈당 관찰
   * 통증·열감·부종 악화나 발열은 감염 평가를 위해 즉시 내원
 * **hyaluronic acid, PRP** - 지침별 권고가 다르므로(PRP는 ACR/AF와 AAOS의 평가가 다름) 기대효과·비용을 함께 검토; <mark style="color:blue;">\[시노비안]</mark>은 투여 후 48시간 격렬한 운동·과부하를 피함
@@ -546,15 +550,15 @@ M19.9 상세불명의 관절증 Arthrosis, unspecified
 12. EMA. [Ketoprofen topical: 자외선 노출과 광과민 반응](https://www.ema.europa.eu/en/medicines/human/referrals/ketoprofen-topical)
 13. NHS Specialist Pharmacy Service. [NSAIDs monitoring](https://www.sps.nhs.uk/monitorings/nsaids-monitoring/)
 14. Australian Commission on Safety and Quality in Health Care. [Osteoarthritis of the Knee Clinical Care Standard (2024)](https://www.safetyandquality.gov.au/clinical-care-standards/osteoarthritis-knee)
-15. NICE. Rheumatoid arthritis in adults: management. NG100 — 지속성 활막염의 조기 의뢰. [권고](https://www.nice.org.uk/guidance/ng100/chapter/recommendations)
-16. NICE. Suspected neurological conditions: recognition and referral. NG127 — 마미증후군 의심 시 즉시 의뢰. [권고](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16)
+15. NICE. Rheumatoid arthritis in adults: management. NG100 - 지속성 활막염의 조기 의뢰. [권고](https://www.nice.org.uk/guidance/ng100/chapter/recommendations)
+16. NICE. Suspected neurological conditions: recognition and referral. NG127 - 마미증후군 의심 시 즉시 의뢰. [권고](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16)
 17. NICE. Spinal metastases and metastatic spinal cord compression. NG234, 2023. [권고](https://www.nice.org.uk/guidance/ng234/chapter/recommendations)
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* 종근당. [이모튼 제품정보](https://www.ckdpharm.com/product/productView.do?prodCode=CKD0000111) — 300.03 ㎎/캡슐 및 식사와 함께 1일 1회 복용 확인 자료
-* 식품의약품안전처. [의약품안전나라](https://nedrug.mfds.go.kr/) — 부루펜정, 타이레놀정, 낙소졸정, 쎄레브렉스캡슐, 드록틴캡슐, 트리돌캡슐·서방정, 케토톱플라스타·겔, 트라스트패취·겔, 다이악센크림, 노스판패취, 이모튼캡슐, 히루안플러스주·시노비안주의 허가 효능·용법·주의사항
-* 건강보험심사평가원. [치료재료 급여기준(2024년 자료)](https://www.hira.or.kr/ebooksc/2024/08/BZ202408190383445.pdf) — PN 동일·동시 투여 제한의 확인 자료. 현행 본인부담률·횟수·기간은 최신 고시 및 집행정지 적용 여부에 따라 확인이 필요함
+* 종근당. [이모튼 제품정보](https://www.ckdpharm.com/product/productView.do?prodCode=CKD0000111) - 300.03 ㎎/캡슐 및 식사와 함께 1일 1회 복용 확인 자료
+* 식품의약품안전처. [의약품안전나라](https://nedrug.mfds.go.kr/) - 부루펜정, 타이레놀정, 낙소졸정, 쎄레브렉스캡슐, 드록틴캡슐, 트리돌캡슐·서방정, 케토톱플라스타·겔, 트라스트패취·겔, 다이악센크림, 노스판패취, 이모튼캡슐, 히루안플러스주·시노비안주의 허가 효능·용법·주의사항
+* 건강보험심사평가원. [치료재료 급여기준(2024년 자료)](https://www.hira.or.kr/ebooksc/2024/08/BZ202408190383445.pdf) - PN 동일·동시 투여 제한의 확인 자료. 현행 본인부담률·횟수·기간은 최신 고시 및 집행정지 적용 여부에 따라 확인이 필요함
 
 ***
 

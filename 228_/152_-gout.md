@@ -28,7 +28,7 @@
 * 비만(특히 BMI ＞30), 과식 또는 금식, 스트레스
 * 나이 증가, 남성, 폐경 후 여성, 가족력·유전적 소인
 * 외상, 감염, 수술, 다제약물 복용(특히 이뇨제, 저용량 aspirin, cyclosporine, tacrolimus)
-* 이상지질혈증, 고혈압, 당뇨병, 고인슐린혈증, 관상동맥병, CHF, 만성 신질환, 장기 이식
+* 이상지질혈증, 고혈압, 당뇨병, 고인슐린혈증, 관상동맥병, CHF, 만성콩팥병, 장기 이식
 * 요산 저하제(ULT) 치료 시작 시기 - 급격한 SU 변동으로 오히려 발작 위험이 일시적으로 증가할 수 있음
 
 ## <mark style="color:green;">임상 양상</mark>
@@ -220,7 +220,7 @@ Colchicine은 과량 복용·상호작용 시 치명적 독성이 발생할 수 
 * 주의 : 소화성 궤양, 신 기능 저하 ; CKD 또는 심부전 환자에서는 회피 고려
   * [부루펜](https://www.health.kr/drug/A11A0500A0097)정은 국내 허가상 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, 아스피린/NSAID 과민반응 병력, 심한 신·간·심장기능 장애, 심한 고혈압, 임신 말기 3개월 등에서 금기임. PPI 병용으로 해당 금기를 해소하지 않으며, 이 금기를 모든 NSAID에 일률적으로 확대하지 않고 제품별로 적용함
   * 활동성 궤양/출혈·중증 신장애·심부전 등으로 NSAID가 부적절하면 colchicine 또는 corticosteroid를 각각의 금기·상호작용에 따라 선택함. Acetaminophen은 급성 통풍의 항염증 치료를 대체하지 않음
-  * 장기 저용량 NSAID 예방에서도 혈압·신기능·K 및 GI 위험을 재평가하고 필요 시 위장 보호를 병용하되, PPI로 NSAID 금기를 해소하지 않음
+  * 장기 저용량 NSAID 예방에서도 혈압·신기능·K 및 GI 위험을 재평가하고 필요시 위장 보호를 병용하되, PPI로 NSAID 금기를 해소하지 않음
 * naproxen 국내 급성 통풍 허가 용법 : 초회 750 ㎎ → 발작 소실 시까지 250 ㎎ q8h <mark style="color:blue;">[[낙센](https://www.health.kr/drug/A11A0120A0286)]</mark> ; naproxen sodium은 초회 825 ㎎ → 275 ㎎ q8h <mark style="color:blue;">[[아나프록스](https://www.health.kr/drug/A11ABBBBB2070)]</mark>
 * naproxen 500 ㎎ bid는 급성 통풍 연구·지침에서 사용하는 대안 요법이며 위 국내 적응증별 허가 용법과 구분 <mark style="color:blue;">[[낙센에프](https://www.health.kr/drug/A11A0120A0594)]</mark>
 * ibuprofen : 국내 허가상 1회 200~600 ㎎, 1일 3~4회 ; 급성기에는 예를 들어 400~600 ㎎ tid~qid를 위험도에 따라 선택. 허가상 최고 3.2 g/d이나 이를 목표 용량으로 삼지 않으며 고용량의 심혈관·위장관·신장 위험에 주의 <mark style="color:blue;">[부루펜]</mark>
@@ -264,7 +264,7 @@ Colchicine은 과량 복용·상호작용 시 치명적 독성이 발생할 수 
   * 요산 합성 억제제(xanthine oxidase inhibitors, XOI) : 1차 선택 ; allopurinol, febuxostat
   * 요산 배설 촉진제(uricosuric drugs) : benzbromarone, probenecid, losartan(보조적)
   * 요산 분해제(uricolytic drugs) : pegloticase
-* 목표 SU 미도달 시 복약순응도와 현재 용량을 먼저 확인하고 허가 용량·최대 내약 용량까지 신중히 증량 ; 충분한 XOI에도 목표 미도달 및 잦은 발작·잔존 tophi가 있으면 다른 XOI로 교체를 우선 고려 [ACR 2020 조건부]. 필요 시 적절한 환자에서 XOI+요산배설촉진제 병용을 전문의와 상의하며 **allopurinol+febuxostat 병용은 권하지 않음**
+* 목표 SU 미도달 시 복약순응도와 현재 용량을 먼저 확인하고 허가 용량·최대 내약 용량까지 신중히 증량 ; 충분한 XOI에도 목표 미도달 및 잦은 발작·잔존 tophi가 있으면 다른 XOI로 교체를 우선 고려 [ACR 2020 조건부]. 필요시 적절한 환자에서 XOI+요산배설촉진제 병용을 전문의와 상의하며 **allopurinol+febuxostat 병용은 권하지 않음**
 * 모니터링
   * 목표 도달까지 2~4주 간격으로 SU 확인·용량 조절 ; CBC·간·신기능 검사는 기저 상태·약제·증량 단계에 맞춰 시행하고 모든 검사·U/A를 매번 일률적으로 반복하지 않음
   * 용량이 정해지면 1~2회/년 주기로 검사
@@ -351,7 +351,7 @@ CKD 환자에서 ＞100 ㎎/d으로 투여를 시작하는 것은 Stevens-Johnso
 * 대상 : XOI 투여 곤란 또는 효과 부족 시 대체 또는 추가 투여
 * 요산 결석에서는 회피 ; CKD stage ≥3에서는 XOI 우선 선택이며 CrCl ＜50을 일률적인 절대금기로 표현하지 않음(신기능 저하 시 효과 감소, 국외 허가상 GFR ≤30 ㎖/min에서는 효과가 없을 수 있음) ; 저용량 aspirin의 적절한 심혈관 적응증은 유지
 * 요산배설촉진제 공통 주의 : 적절한 수분 섭취 교육 ; 복용만을 이유로 구연산칼륨을 일률적으로 추가하지 않음 [ACR 2020 조건부 비권고]. 국내 유리논·국외 probenecid 설명서의 알칼리화 관련 안내와는 차이가 있으므로, 실제 요산 결석·낮은 소변 pH 등 별도 적응증이 있으면 결석 전문 진료에 따라 결정
-* 국외 허가 참고 용법 : 250 ㎎ bid ×1주 → 500 ㎎ bid ; 필요 시 증량하되 통상 최대 2 g/d [DailyMed]
+* 국외 허가 참고 용법 : 250 ㎎ bid ×1주 → 500 ㎎ bid ; 필요시 증량하되 통상 최대 2 g/d [DailyMed]
 
 #### <mark style="color:$primary;">요산 분해제</mark>
 
@@ -374,7 +374,7 @@ CKD 환자에서 ＞100 ㎎/d으로 투여를 시작하는 것은 Stevens-Johnso
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
 * M10 통풍, M10.0 특발성 통풍, M10.9 상세불명의 통풍은 **상위 분류**이며 부위별 세분화가 필요함 ; KCD-9 완전코드 예시는 아래와 같음
 
@@ -382,7 +382,7 @@ CKD 환자에서 ＞100 ㎎/d으로 투여를 시작하는 것은 Stevens-Johnso
 
 * M10.1 납-유발 통풍, M10.2 약물-유발 통풍, M10.3 신장기능장애로 인한 통풍, M10.4 기타 이차성 통풍도 원인에 맞게 선택하고 부위를 세분화함. CKD가 동반되었다는 이유만으로 M10.3을 자동 적용하지 않고 인과관계를 판단
 * 무릎은 코드의 부위명에서 **아래다리**, 손목은 **아래팔**에 포함됨. 원인이 특발성인지 불명확한 경우 M10.0 계열을 일률적으로 적용하지 않으며, 부위가 확인되면 상세불명 부위 코드를 피함
-* 대조 자료 : KCD9_251216(6).xlsx의 「상병분류기호(전체)」 및 「상병분류기호(완전코드)」. 코드표의 E79.0은 무증상 고요산혈증에 해당하며 통풍 코드와 구분
+* E79.0은 무증상 고요산혈증에 해당하며 통풍 코드와 구분
 
 ***
 
@@ -391,49 +391,54 @@ CKD 환자에서 ＞100 ㎎/d으로 투여를 시작하는 것은 Stevens-Johnso
 > **처방례 1. 급성 발작 - 경증/중등도**
 >
 > ```
-> 콜킨 0.6 ㎎/T 2T stat → 1시간 후 1T  (급성기 loading)
-> 또는 낙센에프정 500 ㎎/T 1T bid  (지침·문헌 대안 용법)
+> 콜킨정 0.6 ㎎/T  2T  즉시 → 1시간 후 1T
+> 또는 낙센에프정 500 ㎎/T  1T  bid  (지침·문헌 대안 용법)
 > ```
-> 약제 정보: [콜킨·0.6 ㎎](https://www.health.kr/drug/A11A1291A0210) · [낙센에프정·500 ㎎](https://www.health.kr/drug/A11A0120A0594)
+>
+> 약제 정보: [<mark style="color:blue;">콜킨정 0.6 ㎎</mark>](https://www.health.kr/drug/A11A1291A0210) · [<mark style="color:blue;">낙센에프정 500 ㎎</mark>](https://www.health.kr/drug/A11A0120A0594)
 >
 > _✽경증/중등도에서는 위 두 약제 중 한 가지를 선택 ; 병용은 중증도·반응에 따라 결정. Colchicine 금기·상호작용 및 NSAID 국내 급성 통풍 허가 용법은 본문 참조_
 
 > **처방례 2. 급성 발작 - 중증 또는 다관절 이환**
 >
 > ```
-> 소론도정(prednisolone 5 ㎎) 6T qd  ×5d  (경과에 따라 조정)
-> 필요 시 콜킨 0.6 ㎎/T 1T qd 또는 1T bid  (저용량 지속 요법, 개별 결정)
+> 소론도정 5 ㎎/T  6T  qd × 5일  (경과에 따라 조정)
+> 필요시 콜킨정 0.6 ㎎/T  1T  qd 또는 bid  (저용량 지속 요법, 개별 결정)
 > ```
-> 약제 정보: [소론도정·5 ㎎](https://www.health.kr/drug/A11A4290B0015) · [콜킨·0.6 ㎎](https://www.health.kr/drug/A11A1291A0210)
+>
+> 약제 정보: [<mark style="color:blue;">소론도정 5 ㎎</mark>](https://www.health.kr/drug/A11A4290B0015) · [<mark style="color:blue;">콜킨정 0.6 ㎎</mark>](https://www.health.kr/drug/A11A1291A0210)
 >
 > _✽매우 심하거나 다관절 발작 시 선택적으로 병용 ; 발작 초기에 colchicine을 처음 사용하는 경우 초기 요법은 본문 참조. 급성기 저용량 지속 요법은 지침·문헌 용법이며 초기 loading과 구분함. 신·간기능 및 이미 복용한 colchicine 양을 확인하고 일률적 병용·중복 투여를 피함_
 
 > **처방례 3. 신기능 저하 환자의 급성 발작**
 >
 > ```
-> 소론도정(prednisolone 5 ㎎) 6T qd  ×5d
-> 또는 트리암시놀론 관절강내 주사 10~40 ㎎  (1~2개 관절 이환 시, 감염 배제 후)
+> 소론도정 5 ㎎/T  6T  qd × 5일
+> 또는 트리암주 40 ㎎/㎖  0.25~1 ㎖(10~40 ㎎)  관절강 내 1회  (1~2개 관절, 감염 배제 후)
 > ```
-> 약제 정보: [소론도정·5 ㎎](https://www.health.kr/drug/A11A4290B0015)
+>
+> 약제 정보: [<mark style="color:blue;">소론도정 5 ㎎</mark>](https://www.health.kr/drug/A11A4290B0015) · [<mark style="color:blue;">트리암주 40 ㎎/㎖</mark>](https://www.health.kr/drug/A11A0030A0148)
 >
 > _✽CKD에서는 NSAID 위험이 증가하며 중증 신장애에서 국내 colchicine은 금기 ; CKD stage 3 자체를 모든 colchicine 사용의 절대금기로 간주하지 않음. 감염을 배제하고 steroid를 우선 고려하되 당뇨병에서는 혈당 확인_
 
 > **처방례 4. 요산 저하제 치료 시작(예방 요법 병용)**
 >
 > ```
-> 자이로릭 100 ㎎/T 1T qd
-> 콜킨 0.6 ㎎/T 1T qd  (예방 요법, 최소 3~6개월)
+> 자이로릭정 100 ㎎/T  1T  qd
+> 콜킨정 0.6 ㎎/T  1T  qd  (예방 요법, 최소 3~6개월)
 > ```
-> 약제 정보: [자이로릭·100 ㎎](https://www.health.kr/drug/A11A0500A0069) · [콜킨·0.6 ㎎](https://www.health.kr/drug/A11A1291A0210)
+>
+> 약제 정보: [<mark style="color:blue;">자이로릭정 100 ㎎</mark>](https://www.health.kr/drug/A11A0500A0069) · [<mark style="color:blue;">콜킨정 0.6 ㎎</mark>](https://www.health.kr/drug/A11A1291A0210)
 >
 > _✽급성 발작이 진정된 뒤 시작(국내 허가사항). HLA-B\*58:01 음성·중증 과민반응 병력 없음과 병용약을 확인 ; CKD에서는 더 낮은 시작 용량 검토. ULT 시작 시 초기 발작 예방을 위해 저용량 colchicine을 최소 3\~6개월 병용 ; 2\~4주마다 SU 확인 후 증량_
 
 > **처방례 5. Allopurinol 알레르기 또는 HLA-B\*58:01 양성 환자**
 >
 > ```
-> 페브릭 40 ㎎/T 1T qd
+> 페브릭정 40 ㎎/T  1T  qd
 > ```
-> 약제 정보: [페브릭·40 ㎎](https://www.health.kr/drug/2013060300005)
+>
+> 약제 정보: [<mark style="color:blue;">페브릭정 40 ㎎</mark>](https://www.health.kr/drug/2013060300005)
 >
 > _✽발작이 진정된 뒤 시작(국내 허가사항) ; azathioprine·6-mercaptopurine 병용금기, 주요 심혈관질환·신·간기능을 평가. 예방 항염 요법을 적절히 병용하고 국내 페브릭은 최소 6개월 이상 권장_
 
@@ -441,15 +446,16 @@ CKD 환자에서 ＞100 ㎎/d으로 투여를 시작하는 것은 Stevens-Johnso
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **colchicine** - 발작이 시작되면 처방 계획에 따라 가능한 한 빨리 복용; 처음 용량을 임의로 반복하거나 예방 용량과 겹쳐 먹지 않음
+* **colchicine** <mark style="color:blue;">\[콜킨]</mark> - 발작이 시작되면 처방 계획에 따라 가능한 한 빨리 복용; 처음 용량을 임의로 반복하거나 예방 용량과 겹쳐 먹지 않음
   * **심한 설사·구토, 근력 저하·근육통, 저림, 멍·출혈은 중단하고 즉시 진료**; 가벼운 소화기 증상도 알림
   * 과량·중복 복용했다면 증상이 없어도 즉시 응급 진료
   * clarithromycin, itraconazole 등과 병용하면 중독 위험, 새 약 처방 시 복용 사실을 알림
-* **allopurinol** - 새 피부 발진, 가려움, 발열은 **즉시 중단**하고 내원(SJS/TEN 초기 징후 가능); 신기능에 따라 저용량으로 시작하여 서서히 증량
+* **allopurinol** <mark style="color:blue;">\[자이로릭]</mark> - 새 피부 발진, 가려움, 발열은 **즉시 중단**하고 내원(SJS/TEN 초기 징후 가능); 신기능에 따라 저용량으로 시작하여 서서히 증량
+* **febuxostat** <mark style="color:blue;">\[페브릭]</mark> - azathioprine·6-mercaptopurine 병용 금기; 심혈관질환 병력 확인; 새 흉통·호흡곤란·신경학적 증상은 즉시 진료
 * **요산 저하제 시작 초기** - 일시적으로 발작이 증가할 수 있어 예방용 저용량 colchicine/NSAID를 함께 처방함을 설명; 발작만을 이유로 요산 저하제를 중단하지 않음
   * 새 발진·발열·점막 병변·황달 등 이상반응이 의심되면 중단하고 즉시 평가
-* **NSAID** - 위장관 출혈·궤양 위험, 필요시 PPI 병용; 흑색변·토혈은 즉시 알림
-* **경구 steroid** - 며칠간의 사용에도 혈당이 오를 수 있어 당뇨병 환자는 혈당을 더 자주 확인
+* **NSAID** <mark style="color:blue;">\[낙센에프]</mark> - 위장관 출혈·궤양 위험, 필요시 PPI 병용; 흑색변·토혈은 즉시 알림
+* **경구 steroid** <mark style="color:blue;">\[소론도]</mark> - 며칠간의 사용에도 혈당이 오를 수 있어 당뇨병 환자는 혈당을 더 자주 확인
 * **재진 기준**
   * 심한 관절 부종·통증에 열·오한·전신 쇠약이 있거나 평소 발작과 다르면 즉시 내원(열이 없어도 감염 가능)
   * 급성기 치료 후 24\~48시간이 지나도 뚜렷하게 줄지 않거나 악화하면 조기 재평가
@@ -517,11 +523,11 @@ CKD 환자에서 ＞100 ㎎/d으로 투여를 시작하는 것은 Stevens-Johnso
 * prednisolone : 예를 들어 30 ㎎/d 단기 투여 후 반응에 따라 종료·조정 ; 모든 환자에게 7~10일 감량을 의무화하지 않음 <mark style="color:blue;">[소론도]</mark>
 * COLCHICORT 2023 : ≥65세 급성 CPP 관절염에서 저용량 colchicine과 prednisone의 24시간 통증 감소가 동등했고 이상반응 양상은 달랐음(설사 vs 혈압·혈당 상승) ; 환자별 선택을 지지하는 근거이며 고령 환자에 대한 용량·금기 확인이 필요
 * Prednisolone 10 vs 30 ㎎/d ×7일을 비교한 79명 규모 공개 RCT에서는 완전 증상 소실 시간의 차이가 없었음. 초기 호전 속도·중증도·동반 질환을 고려해 저용량도 선택할 수 있으나, 소규모 연구만으로 모든 환자에서 동등하거나 더 안전하다고 단정하지 않음 <mark style="color:$info;">[Clinical Rheumatology 2024]</mark>
-* triamcinolone : 관절 내 주사 10\~40 ㎎ 1회 <mark style="color:blue;">\[트리암시놀론]</mark>
+* triamcinolone : 관절 내 주사 10\~40 ㎎ 1회 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">트리암주</mark>](https://www.health.kr/drug/A11A0030A0148)<mark style="color:blue;">]</mark>
 
 ### <mark style="color:orange;">만성</mark>
 
-* 만성 염증성 CPPD : 저용량 colchicine(허가 외) 또는 필요 시 NSAID
+* 만성 염증성 CPPD : 저용량 colchicine(허가 외) 또는 필요시 NSAID
 * 지속성 만성 염증성 CPPD가 난치성인 경우 저용량 steroid 또는 hydroxychloroquine(허가 외) 등을 전문의와 상의하여 고려 ; 근거가 제한적이며 hydroxychloroquine 사용 시 용량·안과 독성 감시를 별도로 적용
 * methotrexate는 소규모 무작위시험에서 명확한 이득을 입증하지 못하여 routine 사용은 권하지 않으며, 난치성 증례에서 전문의가 검토(허가 외)
 
@@ -532,14 +538,13 @@ CKD 환자에서 ＞100 ㎎/d으로 투여를 시작하는 것은 Stevens-Johnso
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
 * M11.2 기타 연골석회증 Other chondrocalcinosis는 **상위 분류**이며 부위를 세분화함
 
 <table><thead><tr><th>코드</th><th>공식 한글명</th><th>공식 영문명</th></tr></thead><tbody><tr><td>M11.20</td><td>기타 연골석회증, 여러 부위</td><td>Other chondrocalcinosis, multiple sites</td></tr><tr><td>M11.23</td><td>기타 연골석회증, 아래팔</td><td>Other chondrocalcinosis, forearm</td></tr><tr><td>M11.26</td><td>기타 연골석회증, 아래다리</td><td>Other chondrocalcinosis, lower leg</td></tr><tr><td>M11.29</td><td>기타 연골석회증, 상세불명 부분</td><td>Other chondrocalcinosis, site unspecified</td></tr></tbody></table>
 
 * 가족성으로 확인되면 M11.1 계열(가족성 연골석회증)을 검토하고 부위를 세분화함 ; 영상상 연골석회화가 있다는 사실만으로 현재의 관절 통증 원인을 CPP 결정 관절염으로 확정하지 않음
-* 대조 자료 : KCD9_251216(6).xlsx의 「상병분류기호(전체)」 및 「상병분류기호(완전코드)」
 
 ***
 
@@ -548,19 +553,21 @@ CKD 환자에서 ＞100 ㎎/d으로 투여를 시작하는 것은 Stevens-Johnso
 > **처방례 1. 급성 CPP 관절염 - 단일 약제 선택**
 >
 > ```
-> 소론도정 5 ㎎/T 6T qd  ×3~5d  (반응에 따라 조정)
-> 또는 콜킨 0.6 ㎎/T 1T qd 또는 1T bid  (허가 외, 환자별 조절)
+> 소론도정 5 ㎎/T  6T  qd × 3~5일  (반응에 따라 조정)
+> 또는 콜킨정 0.6 ㎎/T  1T  qd 또는 bid  (허가 외, 환자별 조절)
 > ```
-> 약제 정보: [소론도정·5 ㎎](https://www.health.kr/drug/A11A4290B0015) · [콜킨·0.6 ㎎](https://www.health.kr/drug/A11A1291A0210)
+>
+> 약제 정보: [<mark style="color:blue;">소론도정 5 ㎎</mark>](https://www.health.kr/drug/A11A4290B0015) · [<mark style="color:blue;">콜킨정 0.6 ㎎</mark>](https://www.health.kr/drug/A11A1291A0210)
 >
 > _✽감염을 배제한 뒤 한 가지를 선택 ; prednisolone은 중증도·혈당·혈압에 따라 더 낮은 용량도 검토(본문 10 vs 30 ㎎ 연구는 7일 요법). 고령·신기능 저하에서는 특히 colchicine 금기·상호작용을 확인. 1~2개 관절이면 관절 흡인·관절 내 steroid도 고려_
 
 > **처방례 2. 재발 예방**
 >
 > ```
-> 콜킨 0.6 ㎎/T 1T qd 또는 1T bid  (허가 외, 환자별 조절)
+> 콜킨정 0.6 ㎎/T  1T  qd 또는 bid  (허가 외, 환자별 조절)
 > ```
-> 약제 정보: [콜킨·0.6 ㎎](https://www.health.kr/drug/A11A1291A0210)
+>
+> 약제 정보: [<mark style="color:blue;">콜킨정 0.6 ㎎</mark>](https://www.health.kr/drug/A11A1291A0210)
 >
 > _✽재발 빈도·기능 저하·내약성을 고려하여 예방 여부 결정 ; 최저 유효 용량을 선택하고 주기적으로 지속 필요성 평가_
 
@@ -569,8 +576,8 @@ CKD 환자에서 ＞100 ㎎/d으로 투여를 시작하는 것은 Stevens-Johnso
 
 ### <mark style="color:$success;">CPPD의 핵심 복약 지도</mark>
 
-* **colchicine** - CPPD에서 허가 외 사용; 통풍과 동일하게 과량·중복 복용, 신·간기능, 상호작용 주의; 심한 설사·구토·근력 저하는 중단하고 평가
-* **steroid 단기요법** - 혈당·혈압 변화 확인; NSAID를 임의로 추가하지 않음
+* **colchicine** <mark style="color:blue;">\[콜킨]</mark> - CPPD에서 허가 외 사용; 통풍과 동일하게 과량·중복 복용, 신·간기능, 상호작용 주의; 심한 설사·구토·근력 저하는 중단하고 평가
+* **steroid 단기요법** <mark style="color:blue;">\[소론도]</mark> - 혈당·혈압 변화 확인; NSAID를 임의로 추가하지 않음
 * **요산 저하제** - 통풍이 없으면 allopurinol·febuxostat을 CPPD 치료로 새로 처방하지 않음; 통풍을 동반하여 복용 중이면 CPPD 발작만을 이유로 중단하지 않음
 
 ***
@@ -606,10 +613,10 @@ CKD 환자에서 ＞100 ㎎/d으로 투여를 시작하는 것은 Stevens-Johnso
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* 식품의약품안전처. [의약품안전나라](https://nedrug.mfds.go.kr/searchDrug) — 콜킨·자이로릭·페브릭·유리논·낙센·아나프록스·부루펜 등의 국내 용법·금기·상호작용 확인 자료. 국내 허가와 지침·문헌 용법의 차이는 본문에 구분함.
+* 식품의약품안전처. [의약품안전나라](https://nedrug.mfds.go.kr/searchDrug) - 콜킨·자이로릭·페브릭·유리논·낙센·아나프록스·부루펜 등의 국내 용법·금기·상호작용 확인 자료. 국내 허가와 지침·문헌 용법의 차이는 본문에 구분함.
 * Probenecid. [DailyMed 국외 허가사항](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ab497fd8-00c3-4364-b003-b39d21fbdf38).
-* Pegloticase. [DailyMed KRYSTEXXA 국외 허가사항](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e566303-d93a-4130-b764-25749829aa95) — MTX 병용·G6PD 결핍·주입 전 SU 및 주입 반응 감시에 관한 국외 참고 자료.
-* KCD-9. 저장된 **KCD9_251216(6).xlsx** — 「상병분류기호(전체)」·「상병분류기호(완전코드)」 직접 대조(2026-10-29).
+* Pegloticase. [DailyMed KRYSTEXXA 국외 허가사항](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e566303-d93a-4130-b764-25749829aa95) - MTX 병용·G6PD 결핍·주입 전 SU 및 주입 반응 감시에 관한 국외 참고 자료.
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 

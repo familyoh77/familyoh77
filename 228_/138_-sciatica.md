@@ -122,14 +122,14 @@ flowchart TD
     A(["좌골신경통 의심: 하지 방사통 ± 감각 이상·신경학적 결손"]) --> B{"긴급 평가 소견?"}
     B -- "즉각 조치" --> C(["응급 평가·원인별 긴급 영상 및 전문의뢰"])
     B -- "당일~수일 내 평가" --> D(["해당 긴급도에 따른 평가·영상·전문의뢰"])
-    B -- "없음" --> E["설명·활동 유지·개별 운동, 필요 시 단기 NSAID"]
+    B -- "없음" --> E["설명·활동 유지·개별 운동, 필요시 단기 NSAID"]
     E --> F{"초기 1~2주 및 증상 변화 시 재평가"}
     F -- "말총 증상·중증 또는 급속 진행성 위약·패혈증 등" --> C
     F -- "새 경도 위약·감염 또는 골절 의심" --> D
     F -- "급성 중증 통증·심한 기능 제한" --> K["전문의 평가: 경막외 주사 등 이득·위험 논의"]
     F -- "안정 또는 호전" --> G{"수주 후 통증·기능 경과?"}
     K --> G
-    G -- "호전" --> L(["점진적 활동 복귀·필요 시 추적"])
+    G -- "호전" --> L(["점진적 활동 복귀·필요시 추적"])
     G -- "지속하나 침습 치료 불필요" --> N(["진단·운동·약물 재검토 후 추적"])
     G -- "6주 전후 지속·기능 제한 및 시술·수술 고려" --> H["치료 방침을 바꿀 때 MRI 고려"]
     H --> I{"영상·임상 소견 일치?"}
@@ -156,7 +156,7 @@ flowchart TD
 **단계별 치료 전략 (Step-wise Approach)**
 {% endhint %}
 
-<table><thead><tr><th width="90">단계</th><th width="230">핵심 치료</th><th>대상</th></tr></thead><tbody><tr><td>Step 1</td><td>Red Flag 선별, 설명·활동 유지·자가관리; 필요 시 NSAID 단기 고려</td><td>모든 환자(첫 내원); NSAID는 위험 평가 후 선택</td></tr><tr><td>Step 2</td><td>개별화한 운동/물리치료, 증상 완화 목적 온·냉찜질</td><td>증상에 따라 초기부터, 또는 단기 자가관리로 충분히 호전되지 않는 경우</td></tr><tr><td>Step 3</td><td>진단 재평가, 치료 방침을 바꿀 때 MRI 고려; 급성·중증 통증에는 경막외 스테로이드 주사 전문의 상담 가능</td><td>증상·기능장애가 지속하여 침습적 치료 고려 시; 급성 중증 통증은 6주를 일률적으로 기다리지 않음</td></tr><tr><td>Step 4</td><td>수술적 치료 의뢰</td><td>중증·진행성 결손은 조기 의뢰; 비수술 치료 후 심한 통증·기능장애가 지속하고 영상·임상이 일치하는 경우</td></tr></tbody></table>
+<table><thead><tr><th width="90">단계</th><th width="230">핵심 치료</th><th>대상</th></tr></thead><tbody><tr><td>Step 1</td><td>Red Flag 선별, 설명·활동 유지·자가관리; 필요시 NSAID 단기 고려</td><td>모든 환자(첫 내원); NSAID는 위험 평가 후 선택</td></tr><tr><td>Step 2</td><td>개별화한 운동/물리치료, 증상 완화 목적 온·냉찜질</td><td>증상에 따라 초기부터, 또는 단기 자가관리로 충분히 호전되지 않는 경우</td></tr><tr><td>Step 3</td><td>진단 재평가, 치료 방침을 바꿀 때 MRI 고려; 급성·중증 통증에는 경막외 스테로이드 주사 전문의 상담 가능</td><td>증상·기능장애가 지속하여 침습적 치료 고려 시; 급성 중증 통증은 6주를 일률적으로 기다리지 않음</td></tr><tr><td>Step 4</td><td>수술적 치료 의뢰</td><td>중증·진행성 결손은 조기 의뢰; 비수술 치료 후 심한 통증·기능장애가 지속하고 영상·임상이 일치하는 경우</td></tr></tbody></table>
 
 ### <mark style="color:orange;">경과 확인 및 6주 재평가 체크리스트</mark>
 
@@ -180,9 +180,9 @@ flowchart TD
 * 증상을 악화시키는 신발·자세를 피하고 편안한 신발을 선택함
 * 지속적인 근력 및 유연성 훈련 또는 활동
 * 운동 또는 활동 전에 준비 운동을 함
-* 급성 통증기에 증상을 악화시키는 무거운 들기·비틀기를 줄이고, 호전되면 점진적으로 활동 부하를 늘림(필요 시 장보기 카트 이용)
+* 급성 통증기에 증상을 악화시키는 무거운 들기·비틀기를 줄이고, 호전되면 점진적으로 활동 부하를 늘림(필요시 장보기 카트 이용)
 * 물건을 몸 가까이 두고 무릎·고관절을 함께 사용하여 편안하게 들어 올림. 특정 자세 하나를 정답으로 강요하지 않으며, 통증이 심한 시기에는 무게·반복 들기·비틀기를 조절하고 호전 시 점진적으로 복귀함
-* 앉을 때 편안한 자세를 취하고 필요 시 허리 지지를 사용함; 한 가지 자세를 오래 유지하기보다 자주 자세를 바꿈
+* 앉을 때 편안한 자세를 취하고 필요시 허리 지지를 사용함; 한 가지 자세를 오래 유지하기보다 자주 자세를 바꿈
 * 의자·발받침은 체형과 증상에 맞춰 선택함
 * 장시간 앉아서 작업할 때는 자주 일어나 짧게 걷고, 간격·시간은 증상과 작업 환경에 맞춤
 * 장시간 서서 작업할 때는 발받침을 두고 번갈아 발을 올리고 있음
@@ -222,13 +222,13 @@ flowchart TD
 
 ### <mark style="color:orange;">NSAID</mark>
 
-* 좌골신경통 자체에 대한 효과 근거는 제한적임. 위장관 출혈·궤양, 신기능, 심혈관 위험, 병용약물 및 필요 시 위장 보호를 평가하여 증상 완화가 필요할 때 최소 유효 용량·최단 기간 사용; 장기 사용은 피함
-* ibuprofen : 성인 일반 통증용량 1회 200\~400 ㎎, 1일 3\~4회 범위에서 필요 시 단기간 사용 [부루펜](https://www.health.kr/drug/A11A0500A0097). 국내 허가의 관절염 등 용량과 일반 통증용량을 구별하며 800 ㎎/회를 일률적인 시작·일반 용량으로 제시하지 않음
-* naproxen : [낙센 250 ㎎](https://www.health.kr/drug/A11A0120A0286)·[낙센에프 500 ㎎](https://www.health.kr/drug/A11A0120A0594). 국내 골격근장애(요천통 포함) 허가용량은 초회 500 ㎎ 후 필요 시 6\~8시간 간격으로 250 ㎎, 1일 총량 ≤1,250 ㎎; 연령·증상에 따라 조절. 250\~500 ㎎ bid는 관절염 등의 허가용법이므로 급성 통증용법과 구별함
-* 여러 NSAID를 병용하지 않으며 탈수·급성 신손상·활동성 궤양/출혈 등에서는 피함. 고위험 환자는 PPI 병용 등 위장 보호를 고려하되 신장·심혈관 위험까지 줄여주는 것은 아님
+* 좌골신경통 자체에 대한 효과 근거는 제한적임. 위장관 출혈·궤양, 신기능, 심혈관 위험, 병용약물 및 필요시 위장 보호를 평가하여 증상 완화가 필요할 때 최소 유효 용량·최단 기간 사용; 장기 사용은 피함
+* ibuprofen : 성인 일반 통증용량 1회 200\~400 ㎎, 1일 3\~4회 범위에서 필요시 단기간 사용 [부루펜](https://www.health.kr/drug/A11A0500A0097). 국내 허가의 관절염 등 용량과 일반 통증용량을 구별하며 800 ㎎/회를 일률적인 시작·일반 용량으로 제시하지 않음
+* naproxen : [낙센 250 ㎎](https://www.health.kr/drug/A11A0120A0286)·[낙센에프 500 ㎎](https://www.health.kr/drug/A11A0120A0594). 국내 골격근장애(요천통 포함) 허가용량은 초회 500 ㎎ 후 필요시 6\~8시간 간격으로 250 ㎎, 1일 총량 ≤1,250 ㎎; 연령·증상에 따라 조절. 250\~500 ㎎ bid는 관절염 등의 허가용법이므로 급성 통증용법과 구별함
+* 여러 NSAID를 병용하지 않으며 탈수·급성콩팥손상·활동성 궤양/출혈 등에서는 피함. 고위험 환자는 PPI 병용 등 위장 보호를 고려하되 신장·심혈관 위험까지 줄여주는 것은 아님
 * 제품별 금기 : 부루펜은 허가사항상 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, 아스피린/NSAID 과민반응 병력, 심한 혈액이상·신장애·간장애·심장기능부전·고혈압, 관상동맥우회로술 전후 통증, 항암요법으로 고용량 methotrexate 투여 중인 환자 등에서 금기임. PPI 병용으로 해당 금기를 해소하지 않으며, 이 금기를 모든 NSAID에 일률적으로 확대하지 않고 제품별로 적용함 <mark style="color:$info;">[국내 허가사항]</mark>
 
-* 고령자, 신기능 저하·탈수 위험, ACE 억제제/ARB와 이뇨제 병용 환자는 신손상 위험을 평가하고 필요 시 크레아티닌·칼륨·혈압을 확인함. 저용량 aspirin·항응고제·SSRI 등과의 출혈 위험도 확인함
+* 고령자, 신기능 저하·탈수 위험, ACE 억제제/ARB와 이뇨제 병용 환자는 콩팥손상 위험을 평가하고 필요시 크레아티닌·칼륨·혈압을 확인함. 저용량 aspirin·항응고제·SSRI 등과의 출혈 위험도 확인함
 
 ### <mark style="color:orange;">경구 Steroid</mark>
 
@@ -271,7 +271,7 @@ FDA는 corticosteroid의 경막외 투여를 승인하지 않았음을 명시함
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
 <table><thead><tr><th>완전코드</th><th>KCD-9 명칭</th><th>적용 참고</th></tr></thead><tbody>
 <tr><td>M54.36</td><td>좌골신경통, 요추부</td><td rowspan="2">원인 질환이 확정되지 않은 좌골신경통에서 기록한 부위에 맞게 선택</td></tr>
@@ -291,24 +291,24 @@ FDA는 corticosteroid의 경막외 투여를 승인하지 않았음을 명시함
 
 ## <mark style="color:purple;">처방례</mark>
 
-> **처방례 1. 급성 좌골신경통 - NSAID 필요 시, 동반 근육경련이 뚜렷하면 근이완제 개별 고려**
+> **처방례 1. 급성 좌골신경통 - NSAID 필요시, 동반 근육경련이 뚜렷하면 근이완제 개별 고려**
 >
 > ```
-> 낙센정 250 ㎎/T　초회 2T, 이후 통증 시 1T를 6~8시간 간격으로 (최대 5T/일, 단기간)
-> 아로베스트정 20 ㎎/T　1T　tid (근육경련 동반 시 단기간, 필요 시 감량)
+> 낙센정 250 ㎎/T  초회 2T, 이후 1T  q6~8h  통증 시  (1일 최대 5T, 단기간)
+> 아로베스트정 20 ㎎/T  1T  tid  (근육경련 동반 시 단기간, 필요시 감량)
 > ```
 >
-> 약제 정보: [낙센정·250 ㎎](https://www.health.kr/drug/A11A0120A0286) · [아로베스트정·20 ㎎](https://www.health.kr/drug/A11ABBBBB1358)
+> 약제 정보: [<mark style="color:blue;">낙센정 250 ㎎</mark>](https://www.health.kr/drug/A11A0120A0286) · [<mark style="color:blue;">아로베스트정 20 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1358)
 >
 > _✽성인 예시. NSAID는 모든 좌골신경통 환자에게 필수인 약제가 아님. 낙센정 용법은 국내 골격근장애(요천통 포함)의 허가용법에 따른 예시이며, 낮은 용량으로 충분하면 감량함. 첫날 초회량도 1일 최대량에 포함함. 위장관·신장·심혈관 위험과 병용약을 확인하여 투여 여부·기간 결정. 아로베스트정의 통상 허가용법은 20 ㎎ tid이며 고령자·졸림 등에서는 감량; 요통증에 따른 근긴장 개선 목적이며 신경근성 방사통 자체의 치료 효과와 구별함_
 
 > **처방례 2. 다른 NSAID를 선택하는 단기 예 - 처방례 1의 NSAID와 병용하지 않음**
 >
 > ```
-> 부루펜정 200 ㎎/T　1~2T　tid (통증 시, 단기간)
+> 부루펜정 200 ㎎/T  1~2T  tid  (통증 시, 단기간)
 > ```
 >
-> 약제 정보: [부루펜정·200 ㎎](https://www.health.kr/drug/A11A0500A0097)
+> 약제 정보: [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://www.health.kr/drug/A11A0500A0097)
 >
 > _✽성인 일반 통증의 국내 허가용량은 1회 200\~400 ㎎, 1일 3\~4회이며 위 예시는 그 범위 내 단기 사용임. NSAID 선택·용량은 위험과 반응에 따라 결정함. 좌골신경통 자체의 효과는 제한적이므로 호전이 없으면 증량·연장만 하지 않고 진단·기능·전문의뢰 필요성을 재평가함. 항우울제를 좌골신경통의 정형화한 추가 처방으로 사용하지 않음_
 
@@ -316,11 +316,11 @@ FDA는 corticosteroid의 경막외 투여를 승인하지 않았음을 명시함
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **NSAID** - 최소 유효 용량·최단 기간; 위장 불편을 줄이기 위해 식후 복용하나 궤양·출혈을 예방하는 것은 아님
+* **NSAID** <mark style="color:blue;">\[낙센]</mark>·<mark style="color:blue;">\[부루펜]</mark> - 최소 유효 용량·최단 기간; 위장 불편을 줄이기 위해 식후 복용하나 궤양·출혈을 예방하는 것은 아님
   * 위장관 출혈·궤양 병력, 항응고제·항혈소판제, 콩팥 기능, 심혈관 위험, 다른 NSAID 복용 확인; 필요시 위장 보호 전략 고려
   * 검은 변·토혈·심한 복통은 중단하고 즉시 진료, 소변량 감소·새 부종은 중단하고 신속히 신기능 평가
   * 임신·임신 가능성·수유 여부 확인, 특히 임신 20주 이후에는 임의로 복용하지 않음
-* **근이완제(afloqualone 등)** - 졸림·어지러움으로 운전·위험한 기계 조작을 피함; 음주 금지
+* **근이완제(afloqualone 등)** <mark style="color:blue;">\[아로베스트]</mark> - 졸림·어지러움으로 운전·위험한 기계 조작을 피함; 음주 금지
 * **자가 운동** - 통증을 유발하지 않는 범위에서 시행; 통증이 다리 아래쪽에서 허리 쪽으로 옮겨오면(centralization) 유리한 반응일 수 있음; 통증·저림이 발 쪽으로 더 뻗치거나 새 위약이 생기면 중단하고 재평가
 * **재진 기준**
   * 소변이 잘 나오지 않거나 줄기·배뇨감각 변화, 배변 조절 곤란, 회음부·생식기 감각이나 성기능의 새 변화는 요폐·실금을 기다리지 말고 즉시 응급실
@@ -333,31 +333,31 @@ FDA는 corticosteroid의 경막외 투여를 승인하지 않았음을 명시함
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* [NICE NG59. Low back pain and sciatica in over 16s: assessment and management](https://www.nice.org.uk/guidance/ng59) — 2016년 제정, 좌골신경통 약물 권고 2020년 개정. 2026-07-29 개정은 심리치료·신체/심리 복합 프로그램 관련 권고 철회 및 연결 문구 정리이며, 약물·경막외 주사 권고의 신규 근거 개정으로 해석하지 않음
-* [Lee JJ, et al. Evidence-Based Clinical Practice Guidelines for Patients With Lumbar Disc Herniation With Radiculopathy in South Korea. Neurospine. 2025;22:366–383](https://doi.org/10.14245/ns.2550094.047) — 요추 추간판탈출증의 운동·신경차단·수술에 관한 국내 지침; 모든 원인의 좌골신경통에 일괄 적용하지 않음
-* [NICE NG234. Spinal metastases and metastatic spinal cord compression](https://www.nice.org.uk/guidance/ng234) — 암 병력과 신경근성 통증 등 압박 의심 증상의 응급 평가 기준
+* [NICE NG59. Low back pain and sciatica in over 16s: assessment and management](https://www.nice.org.uk/guidance/ng59) - 2016년 제정, 좌골신경통 약물 권고 2020년 개정. 2026-07-29 개정은 심리치료·신체/심리 복합 프로그램 관련 권고 철회 및 연결 문구 정리이며, 약물·경막외 주사 권고의 신규 근거 개정으로 해석하지 않음
+* [Lee JJ, et al. Evidence-Based Clinical Practice Guidelines for Patients With Lumbar Disc Herniation With Radiculopathy in South Korea. Neurospine. 2025;22:366–383](https://doi.org/10.14245/ns.2550094.047) - 요추 추간판탈출증의 운동·신경차단·수술에 관한 국내 지침; 모든 원인의 좌골신경통에 일괄 적용하지 않음
+* [NICE NG234. Spinal metastases and metastatic spinal cord compression](https://www.nice.org.uk/guidance/ng234) - 암 병력과 신경근성 통증 등 압박 의심 증상의 응급 평가 기준
 * NICE. [Spinal injury: assessment and initial management (NG41)](https://www.nice.org.uk/guidance/ng41). 2016. 중증 외상 후 척추 손상 평가·이송·영상 경로.
-* [ACR Appropriateness Criteria®: Low Back Pain](https://acsearch.acr.org/docs/69483/narrative/) — 초기 일률적 영상검사 제한 및 지속 증상·위험 소견의 영상검사 선택
-* [Majlesi J, et al. The sensitivity and specificity of the Slump and the Straight Leg Raising tests in patients with lumbar disc herniation. J Clin Rheumatol. 2008;14(2):87–91](https://pubmed.ncbi.nlm.nih.gov/18391677/) — 신체검사 진단 정확도 연구; 결과를 모든 진료 환경에 일반화하지 않음
-* [Todd NV, et al. Post-void bladder ultrasound in suspected cauda equina syndrome. Int Orthop. 2022](https://pubmed.ncbi.nlm.nih.gov/35182176/) — 잔뇨량 ≤200 ㎖만으로 말총증후군을 배제하지 않음
-* [Tabrah J, et al. Can digital rectal examination be used to detect cauda equina compression? Musculoskelet Sci Pract. 2022](https://pubmed.ncbi.nlm.nih.gov/35180641/) — 항문 긴장도 검사의 진단 정확도 한계
-* [Oliveira CB, et al. Epidural corticosteroid injections for lumbosacral radicular pain. Cochrane Database Syst Rev. 2020;CD013577](https://www.cochrane.org/evidence/CD013577_corticosteroid-injections-treatment-sciatica) — 위약 대비 작은 단기 평균 효과
-* [Armon C, et al. Epidural Steroids for Cervical and Lumbar Radicular Pain and Spinal Stenosis Systematic Review Summary: Report of the AAN Guidelines Subcommittee. Neurology. 2025](https://pubmed.ncbi.nlm.nih.gov/39938000/) — 단기 통증·기능 개선과 장기 통증 효과의 불확실성
-* [Busse JW, et al. Commonly used interventional procedures for non-cancer chronic spine pain: a clinical practice guideline. BMJ. 2025;388:e079970](https://doi.org/10.1136/bmj-2024-079970) — 만성 신경근성 척추 통증의 경막외 주사 비권고
-* [IPSIS. Safety practices for interventional pain procedures: Epidural and sacroiliac interventions. 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12002863/) — 영상·조영제 확인 및 요추 TFESI 첫 주사의 비입자성 스테로이드 권고
-* [FDA. DEPO-MEDROL prescribing information. 2021: Serious Neurologic Adverse Reactions with Epidural Administration](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/011757s120lbl.pdf) — 중대한 신경학적 위해 및 미국 경막외 투여 미승인 고지
-* [Chou R, et al. Systemic corticosteroids for radicular and non-radicular low back pain. Cochrane Database Syst Rev. 2022;CD012450](https://doi.org/10.1002/14651858.CD012450.pub2) — 전신 스테로이드의 제한적인 평균 효과
-* [Martin HD, et al. Deep gluteal syndrome. J Hip Preserv Surg. 2015;2:99–107](https://doi.org/10.1093/jhps/hnv029) — 이상근증후군을 포함한 둔부 공간의 좌골신경 포착
-* [Liu C, et al. Surgical versus non-surgical treatment for sciatica. BMJ. 2023;381:e070730](https://pubmed.ncbi.nlm.nih.gov/37076169/) — 수술의 빠른 증상 완화와 시간에 따른 군 간 차이 감소
-* [Zhu Z, et al. Effectiveness of non-surgical interventions for patients with chronic sciatica. J Pain. 2025;33:105431](https://doi.org/10.1016/j.jpain.2025.105431) — 비수술 치료 간 비교 효과의 매우 낮은 확실성
-* [Tu JF, et al. Acupuncture vs Sham Acupuncture for Chronic Sciatica From Herniated Disk. JAMA Intern Med. 2024;184:1417–1424](https://pubmed.ncbi.nlm.nih.gov/39401008/) — 만성 추간판성 좌골신경통의 다기관 무작위시험
-* [Qu Z, et al. Effectiveness of acupuncture in the treatment of chronic sciatica from herniated disks. Front Med. 2026;13:1689124](https://doi.org/10.3389/fmed.2026.1689124) — 11개 시험의 종합 결과; 연구·시술의 이질성 등 한계를 함께 고려
-* [NHS. Sciatica](https://www.nhs.uk/conditions/sciatica/) — 활동 유지·자가관리 및 재평가 안내
+* [ACR Appropriateness Criteria®: Low Back Pain](https://acsearch.acr.org/docs/69483/narrative/) - 초기 일률적 영상검사 제한 및 지속 증상·위험 소견의 영상검사 선택
+* [Majlesi J, et al. The sensitivity and specificity of the Slump and the Straight Leg Raising tests in patients with lumbar disc herniation. J Clin Rheumatol. 2008;14(2):87–91](https://pubmed.ncbi.nlm.nih.gov/18391677/) - 신체검사 진단 정확도 연구; 결과를 모든 진료 환경에 일반화하지 않음
+* [Todd NV, et al. Post-void bladder ultrasound in suspected cauda equina syndrome. Int Orthop. 2022](https://pubmed.ncbi.nlm.nih.gov/35182176/) - 잔뇨량 ≤200 ㎖만으로 말총증후군을 배제하지 않음
+* [Tabrah J, et al. Can digital rectal examination be used to detect cauda equina compression? Musculoskelet Sci Pract. 2022](https://pubmed.ncbi.nlm.nih.gov/35180641/) - 항문 긴장도 검사의 진단 정확도 한계
+* [Oliveira CB, et al. Epidural corticosteroid injections for lumbosacral radicular pain. Cochrane Database Syst Rev. 2020;CD013577](https://www.cochrane.org/evidence/CD013577_corticosteroid-injections-treatment-sciatica) - 위약 대비 작은 단기 평균 효과
+* [Armon C, et al. Epidural Steroids for Cervical and Lumbar Radicular Pain and Spinal Stenosis Systematic Review Summary: Report of the AAN Guidelines Subcommittee. Neurology. 2025](https://pubmed.ncbi.nlm.nih.gov/39938000/) - 단기 통증·기능 개선과 장기 통증 효과의 불확실성
+* [Busse JW, et al. Commonly used interventional procedures for non-cancer chronic spine pain: a clinical practice guideline. BMJ. 2025;388:e079970](https://doi.org/10.1136/bmj-2024-079970) - 만성 신경근성 척추 통증의 경막외 주사 비권고
+* [IPSIS. Safety practices for interventional pain procedures: Epidural and sacroiliac interventions. 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12002863/) - 영상·조영제 확인 및 요추 TFESI 첫 주사의 비입자성 스테로이드 권고
+* [FDA. DEPO-MEDROL prescribing information. 2021: Serious Neurologic Adverse Reactions with Epidural Administration](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/011757s120lbl.pdf) - 중대한 신경학적 위해 및 미국 경막외 투여 미승인 고지
+* [Chou R, et al. Systemic corticosteroids for radicular and non-radicular low back pain. Cochrane Database Syst Rev. 2022;CD012450](https://doi.org/10.1002/14651858.CD012450.pub2) - 전신 스테로이드의 제한적인 평균 효과
+* [Martin HD, et al. Deep gluteal syndrome. J Hip Preserv Surg. 2015;2:99–107](https://doi.org/10.1093/jhps/hnv029) - 이상근증후군을 포함한 둔부 공간의 좌골신경 포착
+* [Liu C, et al. Surgical versus non-surgical treatment for sciatica. BMJ. 2023;381:e070730](https://pubmed.ncbi.nlm.nih.gov/37076169/) - 수술의 빠른 증상 완화와 시간에 따른 군 간 차이 감소
+* [Zhu Z, et al. Effectiveness of non-surgical interventions for patients with chronic sciatica. J Pain. 2025;33:105431](https://doi.org/10.1016/j.jpain.2025.105431) - 비수술 치료 간 비교 효과의 매우 낮은 확실성
+* [Tu JF, et al. Acupuncture vs Sham Acupuncture for Chronic Sciatica From Herniated Disk. JAMA Intern Med. 2024;184:1417–1424](https://pubmed.ncbi.nlm.nih.gov/39401008/) - 만성 추간판성 좌골신경통의 다기관 무작위시험
+* [Qu Z, et al. Effectiveness of acupuncture in the treatment of chronic sciatica from herniated disks. Front Med. 2026;13:1689124](https://doi.org/10.3389/fmed.2026.1689124) - 11개 시험의 종합 결과; 연구·시술의 이질성 등 한계를 함께 고려
+* [NHS. Sciatica](https://www.nhs.uk/conditions/sciatica/) - 활동 유지·자가관리 및 재평가 안내
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * 식품의약품안전처. [의약품안전나라](https://nedrug.mfds.go.kr/). 국내 ibuprofen·naproxen·afloqualone의 허가 효능·용법·안전성 및 시술에 사용하는 약제의 허가 투여경로 확인 자료.
-* [FDA. NSAIDs: Avoid Use in Pregnancy at 20 Weeks or Later](https://www.fda.gov/safety/medical-product-safety-information/nonsteroidal-anti-inflammatory-drugs-nsaids-drug-safety-communication-avoid-use-nsaids-pregnancy-20) — 임신 중 태아 신기능 저하·양수과소증 관련 안전성 자료.
+* [FDA. NSAIDs: Avoid Use in Pregnancy at 20 Weeks or Later](https://www.fda.gov/safety/medical-product-safety-information/nonsteroidal-anti-inflammatory-drugs-nsaids-drug-safety-communication-avoid-use-nsaids-pregnancy-20) - 임신 중 태아 신기능 저하·양수과소증 관련 안전성 자료.
 
 ***
 

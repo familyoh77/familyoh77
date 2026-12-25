@@ -6,7 +6,7 @@
 * 주요 범주 : 염증성 관절염(류마티스관절염, 척추관절염 등), 전신 결합조직질환(SLE, Sjögren disease, systemic sclerosis, inflammatory myopathy 등), 혈관염, 자가염증질환 등
   * 이 챕터는 위와 같은 면역매개 염증성 류마티스 질환을 중심으로 다루며, 골관절염·결정유발관절염 등 다른 근골격계·관절질환은 별도 챕터에서 다룸
 * 한 환자에서 둘 이상의 결합조직질환 특징이 함께 나타날 수 있음(overlap syndrome)
-* 류마티스 질환 전체를 확진하는 단일 검사는 없으며, 임상 양상과 혈액검사·자가항체·영상검사 및 필요 시 조직검사를 종합하여 진단
+* 류마티스 질환 전체를 확진하는 단일 검사는 없으며, 임상 양상과 혈액검사·자가항체·영상검사 및 필요시 조직검사를 종합하여 진단
 * 자가항체는 건강인이나 다른 질환에서도 양성일 수 있으므로 **검사 결과 자체가 아니라 임상적 사전확률(pretest probability)에 따라 해석**
 * 감염, 악성 종양, 내분비·대사 질환, 퇴행성·기계적 근골격계 질환, 약물, 만성 통증질환 등이 류마티스 질환과 유사하게 나타날 수 있음
 * 류마티스관절염의 진단·치료는 별도 챕터 참조 (☞ [류마티스관절염](151_-rheumatoid-arthritis.md))
@@ -80,9 +80,9 @@
 
 ### <mark style="color:orange;">증상·징후 기반 초고속 감별</mark>
 
-<table><thead><tr><th width="190">임상 단서</th><th width="220">우선 고려</th><th>확인할 추가 소견 / 주요 감별</th></tr></thead><tbody><tr><td>대칭적 소관절 종창 + 조조강직</td><td>류마티스관절염(RA)</td><td>RF, anti-CCP; 감염후 관절염, PsA 등 감별 (☞ <a href="151_-rheumatoid-arthritis.md">류마티스관절염</a>)</td></tr><tr><td>염증성 요통(젊은 연령에서 시작, 휴식보다 운동 시 호전·야간통) ± 부착부염·dactylitis</td><td>척추관절염(SpA)</td><td>건선·손발톱 변화, 포도막염, 염증성 장질환, 가족력 확인; 필요 시 HLA-B27·천장관절 영상</td></tr><tr><td>건선/손발톱 변화 + 관절염·dactylitis·부착부염</td><td>건선관절염(PsA)</td><td>건선보다 관절 증상이 먼저 나타날 수 있음; RF 음성 여부만으로 진단하지 않음</td></tr><tr><td>광과민 발진·뺨 발진 + 구강궤양 ± cytopenia·단백뇨</td><td>전신홍반루푸스(SLE)</td><td>ANA, anti-dsDNA, C3/C4, CBC, Cr, UA/단백뇨 평가</td></tr><tr><td>안구·구강 건조 ± 이하선 종창·관절통</td><td>Sjögren disease</td><td>객관적 건조 평가, anti-SSA/Ro 등; 약물·갑상선질환·탈수 감별</td></tr><tr><td>Raynaud 현상 + 손가락 부종·피부경화·digital ulcer</td><td>Systemic sclerosis</td><td>폐·심장·신장·위장관 침범 확인; 새 혈압 상승 또는 AKI는 응급; 중증 고혈압이 없어도 신위기 가능</td></tr><tr><td>객관적 근위부 근력저하 ± Gottron papule/heliotrope rash</td><td>Inflammatory myopathy / dermatomyositis</td><td>CK, AST/ALT, LDH 등; 약물·갑상선·신경근육질환 감별</td></tr><tr><td>Palpable purpura ± 혈뇨·신기능저하·폐/신경 증상</td><td>전신 혈관염, IgA vasculitis 등</td><td>CBC, Cr, UA, 염증표지자; 임상 phenotype에 따라 ANCA 등 선택</td></tr><tr><td>새로운 두통 + 턱 파행·두피 압통 ± 시각증상, ≥50세</td><td>거대세포동맥염(GCA)</td><td>ESR/CRP, CBC; 의심되면 당일 평가, 시각증상은 즉각 조치; 혈관 초음파/생검 등 확진 검사를 계획하되 강하게 의심되는 경우 치료를 지연하지 않음</td></tr><tr><td>양측 어깨/골반대 통증 + 현저한 조조강직, ≥50세</td><td>Polymyalgia rheumatica(PMR)</td><td>ESR/CRP; GCA 동반 증상 반드시 확인; 통증에 따른 움직임 제한과 객관적 근력저하를 구분하고, steroid 반응만으로 확진하지 않음</td></tr><tr><td>반복 혈전 또는 특징적 임신 합병증</td><td>Antiphospholipid syndrome(APS)</td><td>임상 기준 + 지속적인 antiphospholipid antibodies 평가</td></tr><tr><td>반복 구강궤양 + 생식기 궤양 ± 안구염</td><td>Behçet disease</td><td>피부·혈관·신경·위장관 침범 확인; HSV 등 감별</td></tr><tr><td>고열(spiking fever) + 관절통/관절염 + 일과성 연어색 발진 ± 현저한 ferritin 상승</td><td>성인스틸병(Adult-onset Still disease, AOSD)</td><td>감염·혈액종양 우선 배제; ferritin은 보조 소견으로 단독 진단 기준으로 사용하지 않음</td></tr><tr><td>수면장애·광범위 통증·피로, 객관적 염증 소견 없음</td><td>Pain syndrome(예: 섬유근육통)</td><td>증상·진찰 및 적절한 선별검사로 임상 진단; 필요한 감별을 하되 모든 질환의 배제가 전제는 아니며, 염증성 류마티스 질환과 공존 가능</td></tr></tbody></table>
+<table><thead><tr><th width="190">임상 단서</th><th width="220">우선 고려</th><th>확인할 추가 소견 / 주요 감별</th></tr></thead><tbody><tr><td>대칭적 소관절 종창 + 조조강직</td><td>류마티스관절염(RA)</td><td>RF, anti-CCP; 감염후 관절염, PsA 등 감별 (☞ <a href="151_-rheumatoid-arthritis.md">류마티스관절염</a>)</td></tr><tr><td>염증성 요통(젊은 연령에서 시작, 휴식보다 운동 시 호전·야간통) ± 부착부염·dactylitis</td><td>척추관절염(SpA)</td><td>건선·손발톱 변화, 포도막염, 염증성 장질환, 가족력 확인; 필요시 HLA-B27·천장관절 영상</td></tr><tr><td>건선/손발톱 변화 + 관절염·dactylitis·부착부염</td><td>건선관절염(PsA)</td><td>건선보다 관절 증상이 먼저 나타날 수 있음; RF 음성 여부만으로 진단하지 않음</td></tr><tr><td>광과민 발진·뺨 발진 + 구강궤양 ± cytopenia·단백뇨</td><td>전신홍반루푸스(SLE)</td><td>ANA, anti-dsDNA, C3/C4, CBC, Cr, UA/단백뇨 평가</td></tr><tr><td>안구·구강 건조 ± 이하선 종창·관절통</td><td>Sjögren disease</td><td>객관적 건조 평가, anti-SSA/Ro 등; 약물·갑상선질환·탈수 감별</td></tr><tr><td>Raynaud 현상 + 손가락 부종·피부경화·digital ulcer</td><td>Systemic sclerosis</td><td>폐·심장·신장·위장관 침범 확인; 새 혈압 상승 또는 AKI는 응급; 중증 고혈압이 없어도 신위기 가능</td></tr><tr><td>객관적 근위부 근력저하 ± Gottron papule/heliotrope rash</td><td>Inflammatory myopathy / dermatomyositis</td><td>CK, AST/ALT, LDH 등; 약물·갑상선·신경근육질환 감별</td></tr><tr><td>Palpable purpura ± 혈뇨·신기능저하·폐/신경 증상</td><td>전신 혈관염, IgA vasculitis 등</td><td>CBC, Cr, UA, 염증표지자; 임상 phenotype에 따라 ANCA 등 선택</td></tr><tr><td>새로운 두통 + 턱 파행·두피 압통 ± 시각증상, ≥50세</td><td>거대세포동맥염(GCA)</td><td>ESR/CRP, CBC; 의심되면 당일 평가, 시각증상은 즉각 조치; 혈관 초음파/생검 등 확진 검사를 계획하되 강하게 의심되는 경우 치료를 지연하지 않음</td></tr><tr><td>양측 어깨/골반대 통증 + 현저한 조조강직, ≥50세</td><td>Polymyalgia rheumatica(PMR)</td><td>ESR/CRP; GCA 동반 증상 반드시 확인; 통증에 따른 움직임 제한과 객관적 근력저하를 구분하고, steroid 반응만으로 확진하지 않음</td></tr><tr><td>반복 혈전 또는 특징적 임신 합병증</td><td>Antiphospholipid syndrome(APS)</td><td>임상 기준 + 지속적인 antiphospholipid antibodies 평가</td></tr><tr><td>반복 구강궤양 + 생식기 궤양 ± 안구염</td><td>Behçet disease</td><td>피부·혈관·신경·위장관 침범 확인; HSV 등 감별</td></tr><tr><td>고열(spiking fever) + 관절통/관절염 + 일과성 연어색 발진 ± 현저한 ferritin 상승</td><td>성인스틸병(Adult-onset Still disease, AOSD)</td><td>감염·혈액종양 우선 배제; ferritin은 보조 소견으로 단독 진단 기준으로 사용하지 않음</td></tr><tr><td>수면장애·광범위 통증·피로, 객관적 염증 소견 없음</td><td>Pain syndrome(예: 섬유근육통)</td><td>증상·진찰 및 적절한 선별검사로 임상 진단; 필요한 감별을 하되 모든 질환의 배제가 전제는 아니며, 염증성 류마티스 질환과 공존 가능</td></tr></tbody></table>
 
-_✽원인불명의 다장기 종대·종괴성 병변(췌장, 침샘·눈물샘, 후복막, 신장 등)이 있으면 IgG4-related disease도 감별에 포함할 수 있음; 혈청 IgG4는 정상일 수도 있고 상승도 비특이적이므로 단독으로 확진·배제하지 않으며, 악성종양 등과 감별하면서 필요 시 조직검사_
+_✽원인불명의 다장기 종대·종괴성 병변(췌장, 침샘·눈물샘, 후복막, 신장 등)이 있으면 IgG4-related disease도 감별에 포함할 수 있음; 혈청 IgG4는 정상일 수도 있고 상승도 비특이적이므로 단독으로 확진·배제하지 않으며, 악성종양 등과 감별하면서 필요시 조직검사_
 
 ### <mark style="color:orange;">류마티스 유사 질환 감별</mark>
 
@@ -194,7 +194,7 @@ flowchart TD
 * **혈전성 APS**의 항응고제 선택은 정맥/동맥 혈전, aPL 위험도, 임신 여부에 따라 전문의와 결정함. 특히 triple-positive APS에서 rivaroxaban을 사용하지 않으며, aPL 양성만으로 모든 환자에게 항응고제를 시작하지 않음 <mark style="color:$info;">(EULAR 2019)</mark>
 * 치료 전후 감염 위험, CBC/LFT/신기능 등 약제별 모니터링을 시행
   * bDMARD/tsDMARD 시작 전에는 잠복결핵 screening을 시행; csDMARD·glucocorticoid·기타 면역억제제에서는 치료 강도와 위험인자에 따라 평가
-  * 면역억제 치료 전 HBsAg, anti-HBc, anti-HBs로 B형간염 상태를 확인하고 필요 시 HBV DNA 평가·간 전문의 협진; anti-HBc 양성 환자는 HBsAg 음성이어도 특히 rituximab 등에서 재활성화 위험이 있어 항바이러스 예방/감시 계획을 수립 <mark style="color:$info;">(EULAR 2022)</mark>
+  * 면역억제 치료 전 HBsAg, anti-HBc, anti-HBs로 B형간염 상태를 확인하고 필요시 HBV DNA 평가·간 전문의 협진; anti-HBc 양성 환자는 HBsAg 음성이어도 특히 rituximab 등에서 재활성화 위험이 있어 항바이러스 예방/감시 계획을 수립 <mark style="color:$info;">(EULAR 2022)</mark>
 
 #### <mark style="color:$primary;">Glucocorticoid</mark>
 
@@ -216,7 +216,7 @@ flowchart TD
 
 * 장기간 glucocorticoid(대략 prednisolone equivalent ≥2.5 ㎎/day를 3개월 초과) 사용이 예상되거나 지속되는 성인에서는 초기 골절 위험을 평가
 * calcium/vitamin D 섭취, 체중부하 운동, 금연 등 기본 예방을 시행
-* 성인에서는 골절력·임상 위험인자와 BMD ± 척추골절평가(VFA)/척추 X-ray를 평가하고, ≥40세에서는 FRAX도 활용; 필요 시 glucocorticoid 용량을 보정
+* 성인에서는 골절력·임상 위험인자와 BMD ± 척추골절평가(VFA)/척추 X-ray를 평가하고, ≥40세에서는 FRAX도 활용; 필요시 glucocorticoid 용량을 보정
 * **중등도·고위험·매우 높은 골절 위험군에는 골다공증 약물치료가 권고**됨; bisphosphonate, denosumab, 골형성 촉진제 등은 위험도·신기능·임신 가능성 등에 따라 선택 <mark style="color:$info;">(ACR 2022 GIOP guideline; 2023년 출판)</mark>
 
 #### <mark style="color:$primary;">Pneumocystis jirovecii pneumonia(PJP) 예방</mark>
@@ -250,9 +250,9 @@ flowchart TD
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
-* 저장된 **KCD9_251216(6).xlsx**의 「상병분류기호(전체)」 및 「상병분류기호(완전코드)」와 대조함. 아래 상위 분류는 임상 개요용이며, 청구 시 진단·장기·부위에 맞는 완전코드를 선택함
+* 아래 상위 분류는 임상 개요용이며, 청구 시 진단·장기·부위에 맞는 완전코드를 선택함
 
 <table><thead><tr><th>코드</th><th>공식 한글명</th><th>공식 영문명</th><th>구분 / 적용 시 주의</th></tr></thead><tbody>
 <tr><td>M05</td><td>혈청검사양성 류마티스관절염</td><td>Seropositive rheumatoid arthritis</td><td>상위 분류·불완전코드</td></tr>
@@ -297,41 +297,41 @@ flowchart TD
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* BSR. [British Society for Rheumatology guideline on diagnosis and treatment of giant cell arteritis](https://doi.org/10.1093/rheumatology/kez672). 2020 — GCA 의심 시 치료 지연 방지.
-* ACR/VF. [2021 American College of Rheumatology/Vasculitis Foundation Guideline for the Management of Giant Cell Arteritis and Takayasu Arteritis](https://doi.org/10.1002/acr.24632). 2021 — 시력소실 위험에 따른 초기 glucocorticoid 치료.
-* BSR. [The 2024 British Society for Rheumatology guideline for management of systemic sclerosis](https://doi.org/10.1093/rheumatology/keae394). 2024 — 신위기·glucocorticoid 안전성.
-* Helfrich DJ, et al. [Normotensive renal failure in systemic sclerosis](https://pubmed.ncbi.nlm.nih.gov/2775321/). 1989 — 정상 혈압 신위기의 임상 근거.
-* BSR. [The 2026 British Society for Rheumatology guideline for the management of children, young people and adults with systemic lupus erythematosus](https://doi.org/10.1093/rheumatology/keag223). 2026 — SLE 의심 환자의 임상·혈청·신장 평가 및 aPL 지속성 확인.
-* NICE. [Spondyloarthritis in over 16s: diagnosis and management (NG65)](https://www.nice.org.uk/guidance/ng65/chapter/recommendations). 2017 — SpA 인지·의뢰 및 HLA-B27/염증표지자의 한계.
-* EBJIS. [Guideline for management of septic arthritis in native joints (SANJO)](https://doi.org/10.5194/jbji-8-29-2023). 2023 — 신속한 관절천자·배양 및 결정 동반 시 감염 배제의 한계.
-* EULAR. [EULAR recommendations for the management of ANCA-associated vasculitis: 2022 update](https://doi.org/10.1136/ard-2022-223764). 2023년 온라인/2024년 권호 출판 — PR3/MPO-ANCA 검사 및 음성 결과의 한계.
-* EULAR/PReS. [EULAR/PReS recommendations for the diagnosis and management of Still’s disease, comprising systemic juvenile idiopathic arthritis and adult-onset Still’s disease](https://doi.org/10.1136/ard-2024-225851). 2024 — Still disease 및 MAS 경고 소견.
-* ACR. [2022 American College of Rheumatology Guideline for the Prevention and Treatment of Glucocorticoid-Induced Osteoporosis](https://doi.org/10.1002/acr.25240). 2023년 출판 — 골절 위험 평가 및 위험군별 약물치료.
-* EULAR. [2022 EULAR recommendations for screening and prophylaxis of chronic and opportunistic infections in adults with autoimmune inflammatory rheumatic diseases](https://doi.org/10.1136/ard-2022-223335). 2023년 권호 출판 — TB/HBV 선별·PJP 예방 및 TMP/SMX/MTX 병용 위험.
-* ACR. [2022 American College of Rheumatology Guideline for Vaccinations in Patients With Rheumatic and Musculoskeletal Diseases](https://doi.org/10.1002/acr.25045). 2023년 출판 — 백신별 접종 및 약제별 시기 조정.
-* EULAR. [EULAR recommendations for use of antirheumatic drugs in reproduction, pregnancy, and lactation: 2024 update](https://doi.org/10.1016/j.ard.2025.02.023). 2025년 출판 — 계획임신·약제 전환 및 부계 노출의 구분.
-* Soontrapa P, et al. [Disease spectrum of myopathies with elevated aldolase and normal creatine kinase](https://doi.org/10.1111/ene.16117). 2024 — 정상 CK를 보이는 근염의 임상 근거.
-* AHA. [Update on Diagnosis and Management of Kawasaki Disease: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/CIR.0000000000001295). 2024 — 의심 환자의 조기 소아 평가.
-* Croatian Society of Medical Biochemistry and Laboratory Medicine. [Assessment of antinuclear antibodies (ANA): National recommendations](https://pmc.ncbi.nlm.nih.gov/articles/PMC8047791/). 2021 — ANA 검사 선택·해석 및 반복검사의 한계.
-* ACR. [2024 American College of Rheumatology Guideline for the Screening, Treatment, and Management of Lupus Nephritis](https://doi.org/10.1002/acr.25528). 2025년 출판 — SLE 단백뇨 선별 및 신장생검 검토 기준.
+* BSR. [British Society for Rheumatology guideline on diagnosis and treatment of giant cell arteritis](https://doi.org/10.1093/rheumatology/kez672). 2020 - GCA 의심 시 치료 지연 방지.
+* ACR/VF. [2021 American College of Rheumatology/Vasculitis Foundation Guideline for the Management of Giant Cell Arteritis and Takayasu Arteritis](https://doi.org/10.1002/acr.24632). 2021 - 시력소실 위험에 따른 초기 glucocorticoid 치료.
+* BSR. [The 2024 British Society for Rheumatology guideline for management of systemic sclerosis](https://doi.org/10.1093/rheumatology/keae394). 2024 - 신위기·glucocorticoid 안전성.
+* Helfrich DJ, et al. [Normotensive renal failure in systemic sclerosis](https://pubmed.ncbi.nlm.nih.gov/2775321/). 1989 - 정상 혈압 신위기의 임상 근거.
+* BSR. [The 2026 British Society for Rheumatology guideline for the management of children, young people and adults with systemic lupus erythematosus](https://doi.org/10.1093/rheumatology/keag223). 2026 - SLE 의심 환자의 임상·혈청·신장 평가 및 aPL 지속성 확인.
+* NICE. [Spondyloarthritis in over 16s: diagnosis and management (NG65)](https://www.nice.org.uk/guidance/ng65/chapter/recommendations). 2017 - SpA 인지·의뢰 및 HLA-B27/염증표지자의 한계.
+* EBJIS. [Guideline for management of septic arthritis in native joints (SANJO)](https://doi.org/10.5194/jbji-8-29-2023). 2023 - 신속한 관절천자·배양 및 결정 동반 시 감염 배제의 한계.
+* EULAR. [EULAR recommendations for the management of ANCA-associated vasculitis: 2022 update](https://doi.org/10.1136/ard-2022-223764). 2023년 온라인/2024년 권호 출판 - PR3/MPO-ANCA 검사 및 음성 결과의 한계.
+* EULAR/PReS. [EULAR/PReS recommendations for the diagnosis and management of Still’s disease, comprising systemic juvenile idiopathic arthritis and adult-onset Still’s disease](https://doi.org/10.1136/ard-2024-225851). 2024 - Still disease 및 MAS 경고 소견.
+* ACR. [2022 American College of Rheumatology Guideline for the Prevention and Treatment of Glucocorticoid-Induced Osteoporosis](https://doi.org/10.1002/acr.25240). 2023년 출판 - 골절 위험 평가 및 위험군별 약물치료.
+* EULAR. [2022 EULAR recommendations for screening and prophylaxis of chronic and opportunistic infections in adults with autoimmune inflammatory rheumatic diseases](https://doi.org/10.1136/ard-2022-223335). 2023년 권호 출판 - TB/HBV 선별·PJP 예방 및 TMP/SMX/MTX 병용 위험.
+* ACR. [2022 American College of Rheumatology Guideline for Vaccinations in Patients With Rheumatic and Musculoskeletal Diseases](https://doi.org/10.1002/acr.25045). 2023년 출판 - 백신별 접종 및 약제별 시기 조정.
+* EULAR. [EULAR recommendations for use of antirheumatic drugs in reproduction, pregnancy, and lactation: 2024 update](https://doi.org/10.1016/j.ard.2025.02.023). 2025년 출판 - 계획임신·약제 전환 및 부계 노출의 구분.
+* Soontrapa P, et al. [Disease spectrum of myopathies with elevated aldolase and normal creatine kinase](https://doi.org/10.1111/ene.16117). 2024 - 정상 CK를 보이는 근염의 임상 근거.
+* AHA. [Update on Diagnosis and Management of Kawasaki Disease: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/CIR.0000000000001295). 2024 - 의심 환자의 조기 소아 평가.
+* Croatian Society of Medical Biochemistry and Laboratory Medicine. [Assessment of antinuclear antibodies (ANA): National recommendations](https://pmc.ncbi.nlm.nih.gov/articles/PMC8047791/). 2021 - ANA 검사 선택·해석 및 반복검사의 한계.
+* ACR. [2024 American College of Rheumatology Guideline for the Screening, Treatment, and Management of Lupus Nephritis](https://doi.org/10.1002/acr.25528). 2025년 출판 - SLE 단백뇨 선별 및 신장생검 검토 기준.
 
-* KDIGO. [2024 Clinical Practice Guideline for the Management of Lupus Nephritis.](https://kdigo.org/wp-content/uploads/2024/01/KDIGO-2024-Lupus-Nephritis-Guideline.pdf) — 신장 침범에서 신독성 노출 및 급성 신손상 예방 원칙.
+* KDIGO. [2024 Clinical Practice Guideline for the Management of Lupus Nephritis.](https://kdigo.org/wp-content/uploads/2024/01/KDIGO-2024-Lupus-Nephritis-Guideline.pdf) - 신장 침범에서 신독성 노출 및 급성콩팥손상 예방 원칙.
 
 
-* ACR. [2025 Guideline for the Treatment of Systemic Lupus Erythematosus — official summary](https://rheumatology.org/api/asset/bltec93920aad624e33). 2025 — HCQ 기본 치료, 평균 용량 목표 및 안정기 glucocorticoid 감량.
-* AAO. [Recommendations on Screening for Hydroxychloroquine Retinopathy (2025 Revision)](https://pubmed.ncbi.nlm.nih.gov/41232611/). 2025년 온라인/2026년 권호 출판. doi:10.1016/j.ophtha.2025.11.001 — OCT·FAF, 위험도별 선별 시기 및 동아시아인 독성 양상.
-* EULAR. [Recommendations for the use of imaging in large vessel vasculitis: 2023 update](https://doi.org/10.1136/ard-2023-224543). 2023년 온라인/2024년 권호 출판 — GCA에서 측두·액와동맥 초음파 및 검사 여건에 따른 선택.
-* ACR/CHEST. [2023 Guideline for the Screening and Monitoring of Interstitial Lung Disease in People with Systemic Autoimmune Rheumatic Diseases](https://doi.org/10.1002/art.42860). 2024 — ILD 고위험군에서 PFT·HRCT 선별.
-* IMACS. [International Guideline for Idiopathic Inflammatory Myopathy-Associated Cancer Screening](https://doi.org/10.1038/s41584-023-01045-w). 2023 — 성인 근염의 위험도별 암 평가.
-* BSR. [Guideline on management of adult and juvenile onset Sjögren disease](https://pmc.ncbi.nlm.nih.gov/articles/PMC12013823/). 2024년 온라인/2025년 권호 출판 — 새 침샘 종창·림프종 의심 소견의 조기 평가.
-* IPNA. [Clinical practice recommendations for children with IgA nephropathy and IgA vasculitis nephritis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11666671/). 2024년 온라인/2025년 권호 출판 — 소아 IgA 혈관염의 초기·추적 신장 평가.
-* KDIGO. [2025 Clinical Practice Guideline for IgAN and IgAV](https://doi.org/10.1016/j.kint.2025.04.004). 2025 — 소아 IgA 혈관염의 요검사 추적.
-* EULAR. [Recommendations for the management of antiphospholipid syndrome in adults](https://doi.org/10.1136/annrheumdis-2019-215213). 2019 — 혈전성 APS의 항응고 치료와 triple-positive 환자의 rivaroxaban 회피.
+* ACR. [2025 Guideline for the Treatment of Systemic Lupus Erythematosus - official summary](https://rheumatology.org/api/asset/bltec93920aad624e33). 2025 - HCQ 기본 치료, 평균 용량 목표 및 안정기 glucocorticoid 감량.
+* AAO. [Recommendations on Screening for Hydroxychloroquine Retinopathy (2025 Revision)](https://pubmed.ncbi.nlm.nih.gov/41232611/). 2025년 온라인/2026년 권호 출판. doi:10.1016/j.ophtha.2025.11.001 - OCT·FAF, 위험도별 선별 시기 및 동아시아인 독성 양상.
+* EULAR. [Recommendations for the use of imaging in large vessel vasculitis: 2023 update](https://doi.org/10.1136/ard-2023-224543). 2023년 온라인/2024년 권호 출판 - GCA에서 측두·액와동맥 초음파 및 검사 여건에 따른 선택.
+* ACR/CHEST. [2023 Guideline for the Screening and Monitoring of Interstitial Lung Disease in People with Systemic Autoimmune Rheumatic Diseases](https://doi.org/10.1002/art.42860). 2024 - ILD 고위험군에서 PFT·HRCT 선별.
+* IMACS. [International Guideline for Idiopathic Inflammatory Myopathy-Associated Cancer Screening](https://doi.org/10.1038/s41584-023-01045-w). 2023 - 성인 근염의 위험도별 암 평가.
+* BSR. [Guideline on management of adult and juvenile onset Sjögren disease](https://pmc.ncbi.nlm.nih.gov/articles/PMC12013823/). 2024년 온라인/2025년 권호 출판 - 새 침샘 종창·림프종 의심 소견의 조기 평가.
+* IPNA. [Clinical practice recommendations for children with IgA nephropathy and IgA vasculitis nephritis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11666671/). 2024년 온라인/2025년 권호 출판 - 소아 IgA 혈관염의 초기·추적 신장 평가.
+* KDIGO. [2025 Clinical Practice Guideline for IgAN and IgAV](https://doi.org/10.1016/j.kint.2025.04.004). 2025 - 소아 IgA 혈관염의 요검사 추적.
+* EULAR. [Recommendations for the management of antiphospholipid syndrome in adults](https://doi.org/10.1136/annrheumdis-2019-215213). 2019 - 혈전성 APS의 항응고 치료와 triple-positive 환자의 rivaroxaban 회피.
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* 식품의약품안전처. [의약품안전나라](https://nedrug.mfds.go.kr/searchDrug) — 항류마티스 약제의 국내 적응증·용법·금기 확인.
-* 건강보험심사평가원. 저장된 **KCD9_251216(6).xlsx** — 전체·완전코드·삭제코드·신설코드 시트 대조(2026-10-29). 질병코드의 공식 명칭·완전코드 여부는 이 파일을 우선 근거로 확인함.
+* 식품의약품안전처. [의약품안전나라](https://nedrug.mfds.go.kr/searchDrug) - 항류마티스 약제의 국내 적응증·용법·금기 확인.
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 

@@ -21,7 +21,7 @@
 
 {% hint style="info" %}
 **Pre-RA**\
-임상적 관절염이 나타나기 전 자가면역·관절통 등의 위험 단계가 존재할 수 있음. RF/ACPA 양성만으로 RA 또는 향후 RA 발생을 확정하지 않으며, 혈청음성 위험 단계도 가능함. 2025 EULAR/ACR 위험 계층화 기준은 2차 진료에서 RA 위험이 있다고 판단된 관절통 환자를 대상으로 개발된 것으로, 무증상 일반 인구 선별 또는 RA 확진 기준이 아님. 임상적 활막염이 없는 항체 양성·관절통만으로 예방적 DMARD를 일상적으로 시작하지 않으며, 전문 추적 및 필요 시 임상시험 참여를 검토함.
+임상적 관절염이 나타나기 전 자가면역·관절통 등의 위험 단계가 존재할 수 있음. RF/ACPA 양성만으로 RA 또는 향후 RA 발생을 확정하지 않으며, 혈청음성 위험 단계도 가능함. 2025 EULAR/ACR 위험 계층화 기준은 2차 진료에서 RA 위험이 있다고 판단된 관절통 환자를 대상으로 개발된 것으로, 무증상 일반 인구 선별 또는 RA 확진 기준이 아님. 임상적 활막염이 없는 항체 양성·관절통만으로 예방적 DMARD를 일상적으로 시작하지 않으며, 전문 추적 및 필요시 임상시험 참여를 검토함.
 {% endhint %}
 
 ### <mark style="color:orange;">나쁜 예후 인자 (Poor Prognostic Factors)</mark>
@@ -367,13 +367,13 @@ ORAL Surveillance(50세 이상 + 심혈관 위험인자 ≥1개; tofacitinib vs 
   * ✽**매일 복용이 아닌 주 1회 복용**임을 반드시 강조·확인(과다 복용 시 심각한 골수 억제·간독성 위험) - 처방전·복약 라벨에 요일 명시 권장
 * 부작용 : 구역·구토·구내염, 간효소 상승, 골수억제·범혈구감소증, 감염, 약물유발 폐렴 등; 빈도는 용량·환자군에 따라 다름
   * 간독성은 비만·당뇨·MASLD·음주 등과 함께 평가; 신기능 저하·탈수·상호작용은 MTX 축적·골수억제 위험을 높임. 혈청 Cr의 단일 절단값 대신 CrCl/eGFR 평가
-  * 폴산 ≥5 ㎎/wk를 MTX 투여일을 피하여 보충(예: 1 ㎎/d, MTX 투여일 제외 또는 5 ㎎/wk) <mark style="color:blue;">[폴산]</mark>; 부작용 지속 시 용량 조정 또는 MTX 투여 ≥24시간 후 folinic acid 보충을 전문의와 검토
+  * 폴산 ≥5 ㎎/wk를 MTX 투여일을 피하여 보충(예: 1 ㎎/d, MTX 투여일 제외 또는 5 ㎎/wk) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">일동폴산</mark>](https://www.health.kr/drug/2014112800001)<mark style="color:blue;">]</mark>; 부작용 지속 시 용량 조정 또는 MTX 투여 ≥24시간 후 folinic acid 보충을 전문의와 검토
 * 약물 상호작용·독성 주의
   * **TMP/SMX 또는 trimethoprim**은 folate 길항 및 골수억제 위험 때문에 가능하면 병용을 피함
   * 고용량 salicylate, 신배설을 저해하거나 신기능을 악화시키는 약물은 MTX 농도·독성을 높일 수 있어 주의
   * RA의 저용량 주 1회 MTX와 NSAID 병용은 전문의 관리 아래 선택될 수 있으나, 모든 NSAID에서 허용되는 것으로 일반화하지 않고 선택 제품의 허가·DUR 병용금기를 우선 확인함. 항암 고용량 MTX와의 병용은 회피하며, 고령·신기능 저하·탈수에서는 MTX 신배설 감소·골수억제·신독성 위험을 평가하고 CBC·간·신기능을 추적함; 일반약 NSAID 임의 추가를 피함
 * **국내 유한메토트렉세이트정 금기** : 신장애, 간장애, 흉수·복수, 기존 혈액질환(골수형성부전·백혈구감소·혈소판감소·심한 빈혈), 명백한 면역결핍, 알코올중독·알코올성/만성 간질환, 임신·수유, acitretin 병용 등. 국내 금기가 중증 신·간장애에만 한정된 것으로 쓰지 않음
-  * 국외 지침의 신기능별 감량 방안(CrCl 30~59 mL/min 감량, ＜30 mL/min 회피 등)은 국내 이 경구 제품의 허가 용법과 동일하지 않음. 신장애 환자에게 단순 감량하여 일반 허가 처방으로 제시하지 않고 전문의가 대안·제형별 허가를 검토함
+  * 국외 지침의 신기능별 감량 방안(CrCl 30~59 ㎖/min 감량, ＜30 ㎖/min 회피 등)은 국내 이 경구 제품의 허가 용법과 동일하지 않음. 신장애 환자에게 단순 감량하여 일반 허가 처방으로 제시하지 않고 전문의가 대안·제형별 허가를 검토함
 * 주의 및 개별 위험평가 : 음주, 비만·당뇨 등 간독성 위험인자, 감염, 기존 폐질환 등; 간장애·만성 간질환이 확인되면 위 국내 금기 적용
   * 여성은 임신 전 MTX 중단이 필요함. 남성이 임신을 계획하는 경우 ACR은 MTX 지속을 조건부 권고하므로 일률적 중단은 필요하지 않으나, 제품 허가사항·지침 간 차이를 고려하여 개별 상담
 * 모니터링
@@ -420,7 +420,7 @@ ORAL Surveillance(50세 이상 + 심혈관 위험인자 ≥1개; tofacitinib vs 
 * 대상포진 위험 증가 → 재조합 대상포진 백신 접종 여부 확인; 특정 JAK 억제제가 더 안전하다고 일반화하지 않음
 * IL-6R 억제제와 마찬가지로 게실염·장천공 위험 증가 → 게실염 병력 환자에서 주의
 * tofacitinib : 통상 5 ㎎ bid <mark style="color:blue;">[젤잔즈]</mark>; 중등도·중증 신장애 또는 중등도 간장애, 강력한 CYP3A4 억제제 또는 중등도 CYP3A4 + 강력한 CYP2C19 억제제(예: fluconazole) 병용 시 **5 ㎎ qd로 감량**. 중증 간장애에서는 금기이며 RA에 10 ㎎ bid를 사용하지 않음
-* baricitinib : 통상 [4 ㎎](https://www.health.kr/drug/2017121200002) qd; 고령·위험인자·신기능 등에 따라 2 ㎎ qd <mark style="color:blue;">[[올루미언트](https://www.health.kr/drug/2017121200001)]</mark>; eGFR ＜30 mL/min/1.73㎡에서는 사용하지 않으며 감량은 제품 허가사항 적용
+* baricitinib : 통상 [4 ㎎](https://www.health.kr/drug/2017121200002) qd; 고령·위험인자·신기능 등에 따라 2 ㎎ qd <mark style="color:blue;">[[올루미언트](https://www.health.kr/drug/2017121200001)]</mark>; eGFR ＜30 ㎖/min/1.73㎡에서는 사용하지 않으며 감량은 제품 허가사항 적용
 * upadacitinib 15 ㎎ qd <mark style="color:blue;">\[[린버크](https://www.health.kr/drug/2020060500002)]</mark>
 * filgotinib : 통상 [200 ㎎](https://www.health.kr/drug/2022040500007) qd, 고령·신기능·위험인자에 따라 100 ㎎ qd <mark style="color:blue;">[[지셀레카](https://www.health.kr/drug/2022040500008)]</mark>; 국내에 RA와 궤양성대장염 적응증이 있음
 * 신·간기능 저하, CYP 관련 상호작용 및 임신·수유 금기를 약제별 확인; bDMARD·다른 JAK 억제제와 병용하지 않으며 azathioprine·cyclosporine 등 강력한 면역억제제 병용도 피함
@@ -447,13 +447,13 @@ ORAL Surveillance(50세 이상 + 심혈관 위험인자 ≥1개; tofacitinib vs 
 * infliximab : **3 ㎎/㎏ IV, 0·2·6주 및 이후 8주마다**, MTX 병용 <mark style="color:blue;">[[램시마 주](https://www.health.kr/drug/2012072400011)]</mark>. 불충분 반응·반응 소실 시 국내 RA 허가상 8주마다 약 1.5 ㎎/㎏씩 증량하여 최대 7.5 ㎎/㎏ 또는 3 ㎎/㎏를 4주마다 투여 고려. 국내 허가 용법에 10 ㎎/㎏를 일률적으로 포함하지 않음
 * etanercept : 매주 [50 ㎎](https://www.health.kr/drug/A11AKP08G0699) 또는 주 2회 25 ㎎씩 SC <mark style="color:blue;">\[[엔브렐 주](https://www.health.kr/drug/A11AOOOOO2409)]</mark>
 * adalimumab : **40 ㎎ 격주 SC** <mark style="color:blue;">[[휴미라 주](https://www.health.kr/drug/2018101900008)]</mark>; MTX를 병용하지 않는 단독요법에서 반응 감소 시 제품 허가사항에 따라 40 ㎎ 매주 또는 80 ㎎ 격주 증량을 고려
-* certolizumab pegol : 국외 용법 참고—0·2·4주 400 ㎎ SC 후 **200 ㎎ 2주마다 또는 400 ㎎ 4주마다**; Cimzia는 국내 사용 가능한 제품으로 확인되지 않아 국내 제품명 목록과 구분
+* certolizumab pegol : 국외 용법 참고 - 0·2·4주 400 ㎎ SC 후 **200 ㎎ 2주마다 또는 400 ㎎ 4주마다**; Cimzia는 국내 사용 가능한 제품으로 확인되지 않아 국내 제품명 목록과 구분
 * golimumab : 50 ㎎ 매달 SC <mark style="color:blue;">[[심퍼니프리필드시린지주](https://www.health.kr/drug/2012081600001)]</mark>, 또는 **2 ㎎/㎏ IV, 0·4주 및 이후 8주마다** <mark style="color:blue;">[[심퍼니주](https://www.health.kr/drug/2015022300001)]</mark>; RA에서는 MTX 병용, 두 제형의 투여경로 혼동 주의
 
 #### <mark style="color:orange;">IL-6 receptor 억제제</mark>
 
 * tocilizumab : 국내 RA 용법 **8 ㎎/㎏ IV 4주마다(1회 최대 800 ㎎)** <mark style="color:blue;">[[악템라주](https://www.health.kr/drug/2012040900001)]</mark>, 또는 **162 ㎎ SC 2주마다**, 효과 불충분 시 매주로 단축 <mark style="color:blue;">[[악템라피하주사](https://www.health.kr/drug/2018032200007)]</mark>; 검사치 이상 발생 시 허가사항에 따라 감량·보류
-* sarilumab : 국외 용법 참고—200 ㎎ SC 2주마다, 검사치 이상 시 150 ㎎로 감량 등; Kevzara는 국내 사용 가능한 제품으로 확인되지 않아 국내 제품명 목록과 구분
+* sarilumab : 국외 용법 참고 - 200 ㎎ SC 2주마다, 검사치 이상 시 150 ㎎로 감량 등; Kevzara는 국내 사용 가능한 제품으로 확인되지 않아 국내 제품명 목록과 구분
 * ✽csDMARD 병용이 어려운 환자에서 단독요법 시 상대적으로 유리할 수 있음; 호중구 감소, 이상지질혈증, 장천공(게실염 병력 시 주의) 모니터링 필요
 * IL-6 억제 시 CRP·발열 반응이 둔화될 수 있음; 낮은 CRP로 중증 감염을 배제하거나 DAS28 관해만으로 염증 소실을 단정하지 않음
 
@@ -492,7 +492,7 @@ ORAL Surveillance(50세 이상 + 심혈관 위험인자 ≥1개; tofacitinib vs 
 
 * 소수 관절에서의 활성기(flare) 시 고려
 * 시술 전 관절 내 감염 배제 필요
-* triamcinolone : 관절 크기·제형에 따라 용량 개별화(큰 관절 10~40 ㎎ 등) <mark style="color:blue;">[트리암시놀론 주]</mark>. 동일 관절의 반복 주사는 효과·부작용·간격을 평가; 통상 연 3~4회 초과를 피하나 이를 근거가 확립된 일률적 안전 상한으로 해석하지 않음
+* triamcinolone : 관절 크기·제형에 따라 용량 개별화(큰 관절 10~40 ㎎ 등) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">트리암주</mark>](https://www.health.kr/drug/A11A0030A0148)<mark style="color:blue;">]</mark>. 동일 관절의 반복 주사는 효과·부작용·간격을 평가; 통상 연 3~4회 초과를 피하나 이를 근거가 확립된 일률적 안전 상한으로 해석하지 않음
 
 ### <mark style="color:orange;">진통제</mark>
 
@@ -504,7 +504,7 @@ ORAL Surveillance(50세 이상 + 심혈관 위험인자 ≥1개; tofacitinib vs 
 
 * 위궤양·심혈관 위험 등 부작용을 고려하여 선택
 * 최소 유효 용량을 최단기간 사용; 충분한 NSAID 반응이 없어도 고용량을 지속하기보다 RA 염증 조절과 다른 통증 원인을 재평가
-* 단기간 사용 후 효과가 부족하면 활막염 지속·감염·비염증성 통증 등 원인을 재평가하고, 필요 시 NSAID 변경을 고려; 서로 다른 NSAID를 동시에 병용하지 않음
+* 단기간 사용 후 효과가 부족하면 활막염 지속·감염·비염증성 통증 등 원인을 재평가하고, 필요시 NSAID 변경을 고려; 서로 다른 NSAID를 동시에 병용하지 않음
 * naproxen : 500 ㎎ bid <mark style="color:blue;">\[[낙센](https://www.health.kr/drug/A11A0120A0286)]</mark>
 * ibuprofen : 국내 RA 허가 기본 용법은 1회 200~600 ㎎, 1일 3~4회 <mark style="color:blue;">\[[부루펜](https://www.health.kr/drug/A11A0500A0097)]</mark>; 저용량부터 효과·위험을 평가함. 허가상 1일 최고 3,200 ㎎을 목표량으로 사용하지 않으며, 800 ㎎/회를 일률적인 국내 기본 용법으로 제시하지 않음. 2,400 ㎎/d 이상의 고용량은 심혈관 위험에 특히 유의함
 * celecoxib : RA 국내 용법 100~200 ㎎ bid <mark style="color:blue;">[[쎄레브렉스](https://www.health.kr/drug/A11ABBBBB1345)]</mark>; 필요 최소량을 선택
@@ -539,9 +539,8 @@ ORAL Surveillance(50세 이상 + 심혈관 위험인자 ≥1개; tofacitinib vs 
 * 보류한 약은 창상 치유·봉합사 제거, 부종·발적·배액 및 감염이 없음을 확인 후 재개(통상 약 14일); 응급 수술·다른 시술은 별도 판단
 * 삽관·마취 전에는 경추 불안정성, 개구 제한·턱관절 침범, 쉰목소리·협착음(윤상피열관절 침범)을 확인하고 마취과에 알림. 경추 불안정성이 의심되면 과도한 신전·굴곡을 피하고 필요한 영상을 선택적으로 평가; 신경학적 결손이 있으면 MRI·척추 평가 우선
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
-* 저장된 **KCD9_251216(6).xlsx**의 「상병분류기호(전체)」·「상병분류기호(완전코드)」와 대조함.
 * M05·M06 및 M05.9·M06.0·M06.9는 하위 분류가 있는 **불완전코드**임. 실제 입력 시 진단 유형·관절 외 침범·부위·중증도에 맞는 완전코드를 선택함.
 
 <table><thead><tr><th>상위 분류(불완전코드)</th><th>KCD-9 명칭</th></tr></thead><tbody><tr><td>M05</td><td>혈청검사양성 류마티스관절염</td></tr><tr><td>M05.9</td><td>상세불명의 혈청검사양성 류마티스관절염</td></tr><tr><td>M06</td><td>기타 류마티스관절염</td></tr><tr><td>M06.0</td><td>혈청검사음성 류마티스관절염</td></tr><tr><td>M06.9</td><td>상세불명의 류마티스관절염</td></tr></tbody></table>
@@ -552,7 +551,7 @@ ORAL Surveillance(50세 이상 + 심혈관 위험인자 ≥1개; tofacitinib vs 
 
 * 혈청검사음성 RA가 확인된 경우 M06.9로 일괄 처리하지 않고 M06.0 계열의 해당 부위 코드를 검토함. RF/ACPA 음성만으로 RA를 진단하여 코드를 부여하지 않음.
 * 위 M05.9·M06.9 계열 예시 중 마지막 자리 0/1/2/9는 각각 경도/중등도/중증/상세불명 분류임. 부위·중증도를 기록으로 확인하고, 현재 CDAI·DAS28 값만으로 중증도 자릿수를 자동 치환하지 않음. M06.0 계열에는 같은 형식의 중증도 자릿수를 임의로 덧붙이지 않음.
-* “상세불명 상세불명의 …”는 제공된 엑셀의 공식 표기를 그대로 옮김. 부위·유형이 확인된 경우 상세불명 코드를 편의상 선택하지 않음.
+* “상세불명 상세불명의 …”는 KCD-9 공식 표기를 그대로 옮김. 부위·유형이 확인된 경우 상세불명 코드를 편의상 선택하지 않음.
 * M05.1의 J99.0* 표기는 원인질환·발현분류 관계를 뜻하므로 적용 시 해당 이원분류 지침을 함께 확인함.
 ***
 
@@ -561,11 +560,12 @@ ORAL Surveillance(50세 이상 + 심혈관 위험인자 ≥1개; tofacitinib vs 
 > **처방례 1. 초기 RA, MTX 기반 치료(전문 진료와 협력)**
 >
 > ```
-> 유한메토트렉세이트정 2.5 ㎎/T  6T  주 1회(요일 지정) (총 15 ㎎/wk)
-> 폴산 1 ㎎/T  1T  qd (MTX 투여일 제외)
-> 쎄레브렉스 100 ㎎/C  1C  bid (통증 시 단기간)
+> 유한메토트렉세이트정 2.5 ㎎/T  6T(15 ㎎)  주 1회  (요일 지정)
+> 일동폴산정 1 ㎎/T  1T  qd  (MTX 투여일 제외)
+> 쎄레브렉스캡슐 100 ㎎/C  1C  bid  (통증 시 단기간)
 > ```
-> 약제 정보: [유한메토트렉세이트정·2.5 ㎎](https://www.health.kr/drug/A11A0450A0312) · [쎄레브렉스·100 ㎎](https://www.health.kr/drug/A11ABBBBB1345)
+>
+> 약제 정보: [<mark style="color:blue;">유한메토트렉세이트정 2.5 ㎎</mark>](https://www.health.kr/drug/A11A0450A0312) · [<mark style="color:blue;">일동폴산정 1 ㎎</mark>](https://www.health.kr/drug/2014112800001) · [<mark style="color:blue;">쎄레브렉스캡슐 100 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1345)
 >
 > _✽성인 초기 처방 예(15 ㎎/wk); 7.5~10 ㎎/wk로 더 낮게 시작한 뒤 증량할 수도 있음. 이 경구 제품의 국내 RA 허가 상한은 20 ㎎/wk이며 국제 지침의 25 ㎎/wk와 구분. 기저 CBC·LFT·신기능 확인 및 시작·증량 후 추적. 쎄레브렉스 200 ㎎/d는 국내 RA 용법 100 ㎎ bid로 표기; 장기 자동 유지 없이 필요 기간만 병용_
 >
@@ -574,44 +574,37 @@ ORAL Surveillance(50세 이상 + 심혈관 위험인자 ≥1개; tofacitinib vs 
 > **처방례 2. MTX 불내약, SSZ 금기가 없는 경우**
 >
 > ```
-> 조피린장용정 500 ㎎/T  1T  qd 시작 → 매주 일일 총량 500 ㎎씩 증량
-> 타이레놀정 500 ㎎/T  1T  필요시 4~6시간 간격 (이 예에서는 1일 최대 6T)
+> 조피린장용정 500 ㎎/T  1T  qd × 1주
+> → 매주 1일 총량을 500 ㎎씩 증량, 유지 1T씩 1일 2~4회
+> 타이레놀정 500 ㎎/T  1T  q4~6h  필요시  (이 처방례에서 1일 최대 6T)
 > ```
-> 약제 정보: [조피린장용정·500 ㎎](https://www.health.kr/drug/A11A3780B0024) · [타이레놀정·500 ㎎](https://www.health.kr/drug/2021082400002)
+>
+> 약제 정보: [<mark style="color:blue;">조피린장용정 500 ㎎</mark>](https://www.health.kr/drug/A11A3780B0024) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
 > _✽이 예는 임신·중증 간/신부전·G6PD 결핍 등 SSZ 금기가 없는 MTX 불내약 환자 대상. 국내 조피린장용정 RA 유지 용법은 500 ㎎씩 1일 2~4회. MTX 금기 원인이 SSZ의 금기에도 해당하면 다른 약제 선택; 임신 환자에게 그대로 적용하지 않음_
 
 > **처방례 3. 활동기, 단기 스테로이드 병용**
 >
 > ```
-> 유한메토트렉세이트정 2.5 ㎎/T  6T  주 1회(요일 지정) (총 15 ㎎/wk)
-> 폴산 1 ㎎/T  1T  qd (MTX 투여일 제외)
-> 소론도 5 ㎎/T  1T  qd 아침
+> 유한메토트렉세이트정 2.5 ㎎/T  6T(15 ㎎)  주 1회  (요일 지정)
+> 일동폴산정 1 ㎎/T  1T  qd  (MTX 투여일 제외)
+> 소론도정 5 ㎎/T  1T  qd  아침
 > ```
-> 약제 정보: [유한메토트렉세이트정·2.5 ㎎](https://www.health.kr/drug/A11A0450A0312) · [소론도·5 ㎎](https://www.health.kr/drug/A11A4290B0015)
+>
+> 약제 정보: [<mark style="color:blue;">유한메토트렉세이트정 2.5 ㎎</mark>](https://www.health.kr/drug/A11A0450A0312) · [<mark style="color:blue;">일동폴산정 1 ㎎</mark>](https://www.health.kr/drug/2014112800001) · [<mark style="color:blue;">소론도정 5 ㎎</mark>](https://www.health.kr/drug/A11A4290B0015)
 >
 > _✽DMARD 효과 발현 전 선택적 가교 치료; 시작할 때부터 감량 계획을 정하고 호전 시 신속히 감량하여 통상 3개월 이내 중단을 목표로 함. 모든 환자에게 GC 병용이 필수는 아님_
-
-> **처방례 4. csDMARD 전략 실패 → bDMARD 추가 (전문의 의뢰 후)**
->
-> ```
-> 유한메토트렉세이트정 2.5 ㎎/T  6T  주 1회(요일 지정) (총 15 ㎎/wk, 기존 유지)
-> 폴산 1 ㎎/T  1T  qd (MTX 투여일 제외)
-> 휴미라 주 40 ㎎  격주 SC
-> ```
-> 약제 정보: [유한메토트렉세이트정·2.5 ㎎](https://www.health.kr/drug/A11A0450A0312) · [휴미라 주·40 ㎎/0.8 ㎖](https://www.health.kr/drug/2018101900008)
->
-> _✽적절히 최적화한 csDMARD 전략에도 치료 목표에 도달하지 못한 경우 bDMARD 추가; JAK 억제제는 위험 평가 후 고려. 투여 전 잠복결핵·B형간염 선별 필수(류마티스내과 협진)_
 
 ***
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **methotrexate** - **주 1회 복용**, 요일을 지정하여 반복 확인; 매일 복용 시 심각한 골수 억제·간독성·점막염 발생 가능
+* **methotrexate** <mark style="color:blue;">\[유한메토트렉세이트]</mark> - **주 1회 복용**, 요일을 지정하여 반복 확인; 매일 복용 시 심각한 골수 억제·간독성·점막염 발생 가능
   * 매일 또는 과량 복용했다면 증상이 없어도 중단하고 즉시 응급 진료
   * 폴산은 MTX 복용일을 피해서 복용; 음주는 최소화, 간질환·비만·당뇨·MASLD 등 간독성 위험인자가 있으면 금주 또는 더 엄격히 제한
-* **NSAID** - 출혈 위험은 식후 복용만으로 없어지지 않음; 궤양 병력·고령·항응고제·스테로이드 병용 시 PPI 고려
-* **스테로이드** - 임의로 증량하거나 갑자기 중단하지 않고 정한 일정대로 감량; 장기 복용이 예상되면 초기에 골절 위험·골밀도와 칼슘·비타민D 섭취를 평가하고 예방 치료 상담
+* **sulfasalazine** <mark style="color:blue;">\[조피린]</mark> - 500 ㎎/일로 시작해 매주 증량; sulfonamide·salicylate 과민반응, G6PD 결핍, 임신·수유는 금기; 발열·인후통·발진은 중단하고 즉시 진료
+* **NSAID** <mark style="color:blue;">\[쎄레브렉스]</mark> - 출혈 위험은 식후 복용만으로 없어지지 않음; 궤양 병력·고령·항응고제·스테로이드 병용 시 PPI 고려
+* **스테로이드** <mark style="color:blue;">\[소론도]</mark> - 임의로 증량하거나 갑자기 중단하지 않고 정한 일정대로 감량; 장기 복용이 예상되면 초기에 골절 위험·골밀도와 칼슘·비타민D 섭취를 평가하고 예방 치료 상담
 * **생물학적 제제, JAK 억제제** - 발열, 오한, 잘 낫지 않는 상처 등 감염 징후는 즉시 내원하고 다음 투여 보류; 수술 예정 시 약제별 중단·재개 계획을 미리 정함(☞ 시술 및 기타 처치)
   * 자가주사제는 안내된 시간만큼 실온에 두고 매번 부위를 바꿈; 전자레인지·뜨거운 물로 가열하지 않음
   * JAK 억제제 : 새 흉통, 호흡곤란, 하지 부종·통증(혈전 의심)은 즉시 내원; 치료 시작 전 재조합 대상포진 백신(RZV) 접종 여부 확인
@@ -650,18 +643,18 @@ ORAL Surveillance(50세 이상 + 심혈관 위험인자 ≥1개; tofacitinib vs 
 * Humphrey MB, et al. 2022 ACR Guideline for the Prevention and Treatment of Glucocorticoid-Induced Osteoporosis. [doi:10.1002/acr.25240](https://doi.org/10.1002/acr.25240).
 
 * Yamaoka K, et al. 2024 Update of the Asia-Pacific League of Associations for Rheumatology (APLAR) Recommendations for Rheumatoid Arthritis Management. Int J Rheum Dis. 2026;29:e70752. [doi:10.1111/1756-185X.70752](https://doi.org/10.1111/1756-185X.70752).
-* Antoniou KM, et al. ERS/EULAR clinical practice guidelines for connective tissue disease-associated interstitial lung disease. [doi:10.1183/13993003.02533-2024](https://doi.org/10.1183/13993003.02533-2024) — 2025년 온라인 발표, 2026년 권호 출판.
+* Antoniou KM, et al. ERS/EULAR clinical practice guidelines for connective tissue disease-associated interstitial lung disease. [doi:10.1183/13993003.02533-2024](https://doi.org/10.1183/13993003.02533-2024) - 2025년 온라인 발표, 2026년 권호 출판.
 * Maher TM, et al. Nerandomilast in Patients with Progressive Pulmonary Fibrosis. N Engl J Med. 2025;392:2203-2214. [doi:10.1056/NEJMoa2503643](https://doi.org/10.1056/NEJMoa2503643).
 * Fragoulis GE, et al. 2022 EULAR recommendations for screening and prophylaxis of chronic and opportunistic infections in adults with autoimmune inflammatory rheumatic diseases. Ann Rheum Dis. 2023;82:742-753. [doi:10.1136/ard-2022-223335](https://doi.org/10.1136/ard-2022-223335).
-* Kim HR, Kim SH. Perioperative and anesthetic management of patients with rheumatoid arthritis. Korean J Intern Med. 2022;37:732-739. [doi:10.3904/kjim.2021.555](https://doi.org/10.3904/kjim.2021.555) — 기도·경추 평가 참고; 약제 보류 일정은 ACR/AAHKS 2022 권고 적용.
+* Kim HR, Kim SH. Perioperative and anesthetic management of patients with rheumatoid arthritis. Korean J Intern Med. 2022;37:732-739. [doi:10.3904/kjim.2021.555](https://doi.org/10.3904/kjim.2021.555) - 기도·경추 평가 참고; 약제 보류 일정은 ACR/AAHKS 2022 권고 적용.
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* 식품의약품안전처. [의약품안전나라](https://nedrug.mfds.go.kr/searchDrug) — 국내 항류마티스 약제의 적응증·용법·금기·안전성 제한 확인. 유한메토트렉세이트정, 조피린장용정, 아라바정, 젤잔즈정 및 오렌시아주 등의 국내 제품 설명서를 함께 대조함.
-* 건강보험심사평가원. [건강보험심사평가원](https://www.hira.or.kr/) — 국내 b/tsDMARD의 선행 치료·질병활성도 및 반응 평가 등 급여 요건 확인 자료. 특히 [Baricitinib 경구제, 고시 제2026-133호(2026.7.1.)](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701&mtgMtrRegSno=0001&sno=1)의 고위험군 선행 생물학적 제제 요건을 대조함.
-* KCD-9 대조 자료: 사용자 제공 KCD9_251216(6).xlsx, 「상병분류기호(전체)」·「상병분류기호(완전코드)」.
+* 식품의약품안전처. [의약품안전나라](https://nedrug.mfds.go.kr/searchDrug) - 국내 항류마티스 약제의 적응증·용법·금기·안전성 제한 확인. 유한메토트렉세이트정, 조피린장용정, 아라바정, 젤잔즈정 및 오렌시아주 등의 국내 제품 설명서를 함께 대조함.
+* 건강보험심사평가원. [건강보험심사평가원](https://www.hira.or.kr/) - 국내 b/tsDMARD의 선행 치료·질병활성도 및 반응 평가 등 급여 요건 확인 자료. 특히 [Baricitinib 경구제, 고시 제2026-133호(2026.7.1.)](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701&mtgMtrRegSno=0001&sno=1)의 고위험군 선행 생물학적 제제 요건을 대조함.
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
-* NHS Specialist Pharmacy Service. [Managing interactions with methotrexate.](https://www.sps.nhs.uk/articles/managing-interactions-with-methotrexate/) — 저용량 MTX와 NSAID 병용의 신배설·독성·감시 원칙; 국내 제품별 금기 및 DUR을 대체하지 않음.
+* NHS Specialist Pharmacy Service. [Managing interactions with methotrexate.](https://www.sps.nhs.uk/articles/managing-interactions-with-methotrexate/) - 저용량 MTX와 NSAID 병용의 신배설·독성·감시 원칙; 국내 제품별 금기 및 DUR을 대체하지 않음.
 
 ***
 

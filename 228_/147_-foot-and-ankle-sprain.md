@@ -299,13 +299,11 @@ JOSPT CPG(2021)는 급성 외측 발목 염좌에서 **external support, 통증�
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
-
-✽저장된 **KCD9_251216(6).xlsx**의 「상병분류기호(전체)」·「상병분류기호(완전코드)」 시트와 대조함(2026-10-29). 표에서는 가독성을 위해 소수점을 표기함.
+## <mark style="color:red;">질병코드</mark>
 
 <table><thead><tr><th width="100">완전코드</th><th width="290">KCD-9 명칭</th><th>적용 시 참고</th></tr></thead><tbody><tr><td>S93.40</td><td>발목 삼각(인대)의 염좌 및 긴장</td><td>내측측부(인대)의 염좌 및 긴장도 같은 코드에 수록</td></tr><tr><td>S93.41</td><td>종골비골(인대)의 염좌 및 긴장</td><td>CFL 손상이 최종 진단으로 명시된 경우</td></tr><tr><td>S93.42</td><td>경골비골(인대)의 염좌 및 긴장</td><td>원위 경골비골인대 손상 포함; syndesmotic sprain에 해당하는 구조를 확인</td></tr><tr><td>S93.48</td><td>발목의 기타 부분의 염좌 및 긴장</td><td>ATFL 등 구조가 특정되어도 독립 세부코드가 없는 기타 부위의 염좌는 최종 진단과 분류에 맞춰 선택</td></tr><tr><td>S93.49</td><td>발목의 상세불명 부분의 염좌 및 긴장</td><td>손상 부위가 특정되지 않은 발목 염좌</td></tr><tr><td>S93.5</td><td>발가락의 염좌 및 긴장</td><td>지골간·중족지골 관절의 염좌 및 긴장 포함</td></tr><tr><td>S93.6</td><td>발의 기타 및 상세불명 부분의 염좌 및 긴장</td><td>족근·족근골중족골 인대 염좌 포함; 골절·탈구는 해당 손상 코드로 구분</td></tr><tr><td>S93.2</td><td>발목 및 발 부위의 인대의 파열</td><td>최종 진단이 외상성 인대 파열인 경우 염좌 코드와 구분 검토; Grade III 추정만으로 자동 선택하지 않음</td></tr><tr><td>S86.00</td><td>아킬레스힘줄의 손상, 열상</td><td>아킬레스힘줄 열상</td></tr><tr><td>S86.08</td><td>아킬레스힘줄의 손상, 기타 및 상세불명의 손상</td><td>열상이 아닌 외상성 아킬레스힘줄 손상 등에서 최종 진단에 맞춰 선택</td></tr></tbody></table>
 
-* **S93.4·S96·S86.0은 엑셀상 불완전코드**임. S93.4는 위 S93.40·S93.41·S93.42·S93.48·S93.49로 세분하며, S93.5·S93.6·S93.2는 완전코드임
+* **S93.4·S96·S86.0은 불완전코드**임. S93.4는 위 S93.40·S93.41·S93.42·S93.48·S93.49로 세분하며, S93.5·S93.6·S93.2는 완전코드임
 * S96(발목 및 발 부위의 근육 및 힘줄의 손상)은 인대 염좌와 구분함. 동반 근·힘줄 손상은 S96.00/08, S96.10/18, S96.20/28, S96.70/78, S96.80/88, S96.90/98 중 손상 구조와 열상 여부에 맞는 완전코드를 선택함. 아킬레스힘줄 손상은 S86.00/08을 확인함
 * 급성 외상성 손상, 반복 염좌에 따른 만성 불안정성, 자발성 힘줄 파열을 구분하고 최종 진단명·손상 구조·외상 여부에 맞춰 코딩함. 미국 ICD-10-CM의 좌우·진료시기 접미사를 KCD에 임의로 덧붙이지 않음
 
@@ -315,40 +313,43 @@ JOSPT CPG(2021)는 급성 외측 발목 염좌에서 **external support, 통증�
 
 ✽성인 예시이며 등급만으로 약물·용량을 결정하지 않음. 각 약은 대안으로 선택하고, 통증이 줄면 중단함; 소아·고령자·간/신장질환·임신 등에서는 개별 조정함.
 
-> **처방례 1. 단기 진통이 필요한 외측 염좌 — ibuprofen 예**
+> **처방례 1. 단기 진통이 필요한 외측 염좌 - ibuprofen 예**
 >
 > ```
-> 부루펜정 200 ㎎/T  1~2T tid 필요시  3일분
+> 부루펜정 200 ㎎/T  1~2T  tid  필요시 × 3일
 > ```
-> 약제 정보: [부루펜정·200 ㎎](https://www.health.kr/drug/A11A0500A0097)
+>
+> 약제 정보: [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://www.health.kr/drug/A11A0500A0097)
 >
 > _✽경증에서는 조기 보행 및 지지 테이핑/보조기만으로도 충분한 경우가 많으며, 진통제는 필요시에 한해 단기간 사용_
 
-> **처방례 2. 경구 NSAID 대안 — naproxen 예**
+> **처방례 2. 경구 NSAID 대안 - naproxen 예**
 >
 > ```
-> 낙센정 250 ㎎/T  초회 2T, 이후 1T를 6~8시간 간격 필요시  3일분
+> 낙센정 250 ㎎/T  초회 2T, 이후 1T  q6~8h  필요시 × 3일
 > ```
-> 약제 정보: [낙센정·250 ㎎](https://www.health.kr/drug/A11A0120A0286)
+>
+> 약제 정보: [<mark style="color:blue;">낙센정 250 ㎎</mark>](https://www.health.kr/drug/A11A0120A0286)
 >
 > _✽semirigid 또는 lace-up brace 등 external support 병용 고려; 통증이 허용하는 범위에서 조기 체중부하와 단계적 재활 시작. 스포츠 복귀는 주수보다 PAASS 기능 기준으로 결정. 국소 NSAID를 경구제에 앞서 고려할 수 있으며 경구제와 일률적으로 병용하지 않음. naproxen은 1일 총량 1,250 ㎎ 이하; 약물보다 보조기·부하·재활이 회복의 중심임_
 
-> **처방례 3. 비NSAID 진통제 대안 — acetaminophen 예**
+> **처방례 3. 비NSAID 진통제 대안 - acetaminophen 예**
 >
 > ```
-> 타이레놀정 500 ㎎/T  1~2T tid 필요시, 복용 간격 최소 4~6시간  3일분
-> 이 처방례에서는 1일 최대 6T(3,000 ㎎)
+> 타이레놀정 500 ㎎/T  1~2T  tid  필요시 × 3일  (복용 간격 최소 4~6시간, 이 처방례에서 1일 최대 6T)
 > ```
-> 약제 정보: [타이레놀정·500 ㎎](https://www.health.kr/drug/2021082400002)
+>
+> 약제 정보: [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
 > _✽중증 외측 염좌라면 초기 단기 고정(최대 약 10일)을 고려할 수 있으나 이후 조기에 기능적 재활로 전환. 이 처방례의 보수적 상한 3,000 ㎎/일은 일반정의 국내 허가 최대량 4,000 ㎎/일과 구별하며 감기약·복합제 성분도 합산함; 심한 통증이 지속되면 누락 손상과 구획증후군 등을 먼저 재평가하며 tramadol을 통상적으로 추가하지 않음_
 
 > **처방례 4. Syndesmotic(High ankle) sprain 의심**
 >
 > ```
-> 낙센정 250 ㎎/T  초회 2T, 이후 1T를 6~8시간 간격 필요시  3일분
+> 낙센정 250 ㎎/T  초회 2T, 이후 1T  q6~8h  필요시 × 3일
 > ```
-> 약제 정보: [낙센정·250 ㎎](https://www.health.kr/drug/A11A0120A0286)
+>
+> 약제 정보: [<mark style="color:blue;">낙센정 250 ㎎</mark>](https://www.health.kr/drug/A11A0120A0286)
 >
 > _✽유발 검사만으로 안정성을 판정하지 않음. 초기 고정·목발 및 체중부하 제한 후 영상·정형외과 평가로 stable/unstable injury를 구분함; 안정 손상도 초기 보호 기간을 개별 결정하고, 불안정 손상은 수술 평가가 필요함. 진통제 처방만으로 평가를 미루지 않음; naproxen 1일 총량 1,250 ㎎ 이하_
 
@@ -356,8 +357,8 @@ JOSPT CPG(2021)는 급성 외측 발목 염좌에서 **external support, 통증�
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **NSAID** - 통증·기능 개선에 도움이 될 수 있으나 위장관·신장·심혈관 위험과 금기를 고려하여 최소 유효용량으로 단기간 사용
-* **acetaminophen** - 일반정·서방정의 용법을 구분하고 감기약·복합진통제와 성분 중복을 피함
+* **NSAID** <mark style="color:blue;">\[부루펜]</mark>·<mark style="color:blue;">\[낙센]</mark> - 통증·기능 개선에 도움이 될 수 있으나 위장관·신장·심혈관 위험과 금기를 고려하여 최소 유효용량으로 단기간 사용
+* **acetaminophen** <mark style="color:blue;">\[타이레놀]</mark> - 일반정·서방정의 용법을 구분하고 감기약·복합진통제와 성분 중복을 피함
 * **ketoprofen 파스** - 사용 중과 중단 후 2주간 적용 부위 햇빛·자외선 차단
 * **냉찜질** - 단기 통증 완화 목적으로 선택적으로 사용; 수건으로 감싸 한 번에 약 10\~20분 이내, 감각 저하·혈액순환 장애가 있으면 피하거나 상의
 * **보조기·테이핑** - 활동 중 lace-up 또는 semirigid brace가 재발 예방에 도움이 될 수 있음; 통증·저림·피부 손상·과도한 압박 시 조정; 압박붕대·스타킹은 기능적 보조기를 대체하지 못함
@@ -372,7 +373,7 @@ JOSPT CPG(2021)는 급성 외측 발목 염좌에서 **external support, 통증�
 
 ## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
-✽주요 근거·허가사항·KCD 대조 확인일: 2026-10-29.
+✽주요 근거·허가사항 확인일: 2026-10-29.
 
 ### <mark style="color:orange;">임상 근거</mark>
 
@@ -384,7 +385,7 @@ JOSPT CPG(2021)는 급성 외측 발목 염좌에서 **external support, 통증�
 * ACR Appropriateness Criteria®. [Acute Trauma to the Ankle](https://acsearch.acr.org/docs/69436/Narrative/); [Acute Trauma to the Foot](https://acsearch.acr.org/docs/70546/Narrative/).
 * van Dijk CN, et al. Conservative and surgical management of acute isolated syndesmotic injuries: ESSKA-AFAS consensus and guidelines. Knee Surg Sports Traumatol Arthrosc. 2016;24(4):1217–1227. [doi:10.1007/s00167-016-4017-1](https://doi.org/10.1007/s00167-016-4017-1).
 * Delahunt E, et al. Clinical assessment of acute lateral ankle sprain injuries (ROAST): 2019 consensus statement and recommendations of the International Ankle Consortium. Br J Sports Med. 2018;52:1304–1310. [doi:10.1136/bjsports-2017-098885](https://doi.org/10.1136/bjsports-2017-098885). ✽문서명은 2019 consensus이며 학술지 발행은 2018년임.
-* Smith MD, et al. Return to sport decisions after an acute lateral ankle sprain injury: introducing the PAASS framework—an international multidisciplinary consensus. Br J Sports Med. 2021;55:1270–1276. [doi:10.1136/bjsports-2021-104087](https://doi.org/10.1136/bjsports-2021-104087).
+* Smith MD, et al. Return to sport decisions after an acute lateral ankle sprain injury: introducing the PAASS framework-an international multidisciplinary consensus. Br J Sports Med. 2021;55:1270–1276. [doi:10.1136/bjsports-2021-104087](https://doi.org/10.1136/bjsports-2021-104087).
 * Gribble PA, et al. Selection Criteria for Patients With Chronic Ankle Instability in Controlled Research: A Position Statement of the International Ankle Consortium. J Athl Train. 2014;49:121–127. [원문](https://pmc.ncbi.nlm.nih.gov/articles/PMC3917288/).
 * Netterström-Wedin F, Matthews M, Bleakley C. Diagnostic Accuracy of Clinical Tests Assessing Ligamentous Injury of the Talocrural and Subtalar Joints: A Systematic Review With Meta-Analysis. Sports Health. 2022;14:336–347. [doi:10.1177/19417381211029953](https://doi.org/10.1177/19417381211029953).
 * Bachmann LM, et al. Accuracy of Ottawa ankle rules to exclude fractures of the ankle and mid-foot: systematic review. BMJ. 2003;326:417. [doi:10.1136/bmj.326.7386.417](https://doi.org/10.1136/bmj.326.7386.417).
@@ -398,17 +399,17 @@ JOSPT CPG(2021)는 급성 외측 발목 염좌에서 **external support, 통증�
 * Sharifi Razavi D, Seiri M, Farrokhi M. **Revisiting the Diagnostic Accuracy of Ottawa Ankle Rules for Ankle Fractures: A Systematic Review and Meta-Analysis.** Arch Acad Emerg Med. 2026;14(1):e24. [doi:10.22037/aaem.v14i1.3051](https://doi.org/10.22037/aaem.v14i1.3051)
 
 * Boutis K, et al. Radiograph-Negative Lateral Ankle Injuries in Children: Occult Growth Plate Fracture or Sprain? JAMA Pediatr. 2016;170(1):e154114. [doi:10.1001/jamapediatrics.2015.4114](https://doi.org/10.1001/jamapediatrics.2015.4114).
-* Royal Children's Hospital Melbourne. [Ankle Sprains — Emergency Department](https://www.rch.org.au/clinicalguide/guideline_index/fractures/Ankle_Sprains_-_Emergency_Department/); [Distal tibia and/or fibula physeal fractures — Emergency Department](https://www.rch.org.au/clinicalguide/guideline_index/fractures/Distal_tibia_and-or_fibula_physeal_fractures_-_Emergency_Department/).
+* Royal Children's Hospital Melbourne. [Ankle Sprains - Emergency Department](https://www.rch.org.au/clinicalguide/guideline_index/fractures/Ankle_Sprains_-_Emergency_Department/); [Distal tibia and/or fibula physeal fractures - Emergency Department](https://www.rch.org.au/clinicalguide/guideline_index/fractures/Distal_tibia_and-or_fibula_physeal_fractures_-_Emergency_Department/).
 * Picot B, et al. Low Ankle-GO Score While Returning to Sport After Lateral Ankle Sprain Leads to a 9-fold Increased Risk of Recurrence: A Two-year Prospective Cohort Study. Sports Med Open. 2024;10:23. [doi:10.1186/s40798-024-00693-w](https://doi.org/10.1186/s40798-024-00693-w).
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* 식품의약품안전처 [의약품안전나라](https://nedrug.mfds.go.kr/) — 부루펜정 200 ㎎, 낙센정/낙센에프정, 타이레놀정 500 ㎎/타이레놀8시간이알서방정 650 ㎎, 케토톱플라스타의 허가사항
-* 종근당 낙센정 250 ㎎·낙센에프정 500 ㎎ 제품 정보 — 염좌의 초회량·투여 간격·최대량 확인
-* 한독 케토톱 제품 정보 — 플라스타 제형과 다른 케토톱 제형의 용법을 구별
-* European Medicines Agency. [Ketoprofen topical formulations: product information](https://www.ema.europa.eu/en/documents/referral/ketoprofen-article-107-referral-annex-iii_en.pdf) — 광과민반응·중단 후 2주 자외선 회피
-* KCD9_251216(6).xlsx — 저장된 KCD-9 상병분류기호, 전체 및 완전코드 시트 직접 대조(2026-10-29)
-* FDA. [NSAID 임신 20주 이후 사용에 대한 안전성 서한](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic) — 산과적 적응으로 처방하는 저용량 aspirin은 별도 권고를 따름
+* 식품의약품안전처 [의약품안전나라](https://nedrug.mfds.go.kr/) - 부루펜정 200 ㎎, 낙센정/낙센에프정, 타이레놀정 500 ㎎/타이레놀8시간이알서방정 650 ㎎, 케토톱플라스타의 허가사항
+* 종근당 낙센정 250 ㎎·낙센에프정 500 ㎎ 제품 정보 - 염좌의 초회량·투여 간격·최대량 확인
+* 한독 케토톱 제품 정보 - 플라스타 제형과 다른 케토톱 제형의 용법을 구별
+* European Medicines Agency. [Ketoprofen topical formulations: product information](https://www.ema.europa.eu/en/documents/referral/ketoprofen-article-107-referral-annex-iii_en.pdf) - 광과민반응·중단 후 2주 자외선 회피
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
+* FDA. [NSAID 임신 20주 이후 사용에 대한 안전성 서한](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic) - 산과적 적응으로 처방하는 저용량 aspirin은 별도 권고를 따름
 
 ***
 

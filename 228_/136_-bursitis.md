@@ -255,7 +255,7 @@ flowchart TD
 ### <mark style="color:orange;">윤활낭 및 주위 조직 주사</mark>
 
 * lidocaine : 시술 시 국소 마취 목적으로 필요에 따라 사용; 약제 농도·총량·알레르기 병력 확인
-* steroid : 감염 배제 후 선택적으로 고려; triamcinolone acetonide 40 ㎎/㎖ [트리암시놀론주사40㎎](https://www.health.kr/drug/A11A0130B0087) 등
+* steroid : 감염 배제 후 선택적으로 고려; triamcinolone acetonide 40 ㎎/㎖ <mark style="color:blue;">\[</mark>[<mark style="color:blue;">트리암주</mark>](https://www.health.kr/drug/A11A0030A0148)<mark style="color:blue;">]</mark> 등
   * 국내 관절강내·점액낭내·건초내 허가 용량은 1회 2\~40 ㎎, 원칙적으로 2주 이상 간격이며 부위·병태에 따라 조절함. 이는 2주마다 반복하라는 뜻이 아니며, 모든 낭에 20\~40 ㎎을 일률 적용하지 않음 <mark style="color:$info;">[국내 허가사항]</mark>
   * 견봉하-삼각근하 윤활낭 주사는 triamcinolone 20 ㎎으로도 40 ㎎과 비슷한 효과가 보고되며, 2025 온라인 발표·2026 정식 게재 다학회 지침은 초기 용량을 triamcinolone 환산 20 ㎎ 이하로 권고함; 대전자 주위 주사는 20\~40 ㎎(0.5~1.0 ㎖)이 사용되는 임상 예시임 <mark style="color:$info;">[6]</mark>
   * 표재성 윤활낭염(팔꿈치, 슬개골 앞)에 대한 steroid 주사는 단기 증상 완화에는 도움이 될 수 있으나, 장기 효과는 불확실하고 부작용(감염, 피부 위축) 우려가 있어 1차로는 일반적으로 권하지 않음
@@ -288,7 +288,7 @@ flowchart TD
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
 ✽아래의 ‘상위 분류’는 실제 청구 시 부위에 맞는 완전코드를 선택해야 함.
 
@@ -318,43 +318,43 @@ flowchart TD
 
 ## <mark style="color:purple;">처방례</mark>
 
-> **처방례 1.** 경증 비감염성 표재성 윤활낭염의 단기 진통
+> **처방례 1. 경증 비감염성 표재성 윤활낭염의 단기 진통**
 >
 > ```
-> 트라스트패취 1매  2일마다 1회 부착
+> 트라스트패취 48 ㎎/매  1매  2일마다 1회 부착
 > ```
 >
-> 약제 정보: [트라스트패취·48 ㎎/매](https://health.kr/drug/A11A1890A0154)
+> 약제 정보: [<mark style="color:blue;">트라스트패취 48 ㎎/매</mark>](https://health.kr/drug/A11A1890A0154)
 >
 > _✽경피 NSAID 단독 사용; 경증 표재성 병변에서는 국소 치료만으로 통증 조절이 가능한 경우가 많음. PRICE와 병행; 목욕·샤워 후 또는 땀이 날 경우에는 허가상 1일 1매 사용 가능. 피록시캄 패취의 허가 효능에 윤활낭염이 별도로 명시되어 있지는 않으므로, 외상후 통증 등 해당 허가범위와 임상 진통 목적을 구분함. 2\~4주 내 호전 없으면 재평가_
 
-> **처방례 2.** 경구 NSAID가 필요한 성인 비감염성 윤활낭염(국소 NSAID 사용 중이면 중단)
+> **처방례 2. 경구 NSAID가 필요한 성인 비감염성 윤활낭염(국소 NSAID 사용 중이면 중단)**
 >
 > ```
-> 부루펜정 200 ㎎/T (ibuprofen)  1~2T  tid, 필요시 단기간
+> 부루펜정 200 ㎎/T  1~2T  tid  필요시, 단기간
 > ```
 >
-> 약제 정보: [부루펜정·200 ㎎](https://www.health.kr/drug/A11A0500A0097)
+> 약제 정보: [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://www.health.kr/drug/A11A0500A0097)
 >
 > _✽부루펜은 국내 허가 효능에 활액낭염이 포함됨. 이 예시는 1일 600\~1,200 ㎎의 초기 단기 진통 용법이며 증상·위험도에 따라 조절함. 고령·심혈관/신장/위장관 고위험 환자에서는 경구 NSAID 회피와 대체 진통제를 우선 검토함. 경구·국소 NSAID의 정규 병용은 피함. 만성 반복 압박이 원인인 경우 보호대·자세 교정 등 유발 요인 관리가 약물보다 우선_
 
-> **처방례 3.** Septic bursitis(성인 외래 경증\~중등도 표재성 병변, 전신 증상 없음·면역기능 보존)
+> **처방례 3. Septic bursitis(성인 외래 경증\~중등도 표재성 병변, 전신 증상 없음·면역기능 보존)**
 >
 > ```
-> 팔렉신캡슐 500 ㎎/C (cephalexin)  1C  qid × 10~14일
+> 팔렉신캡슐 500 ㎎/C  1C  qid × 10~14일
 > ```
 >
-> 약제 정보: [팔렉신캡슐·500 ㎎](https://www.health.kr/drug/A11A0570A0301)
+> 약제 정보: [<mark style="color:blue;">팔렉신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0301)
 >
 > _✽500 ㎎ qid는 1일 총량 2 g의 임상 용법 예시이며 국내 기본 용법(보통 500 ㎎ 1일 2\~3회) 및 적응증의 표기와 구분함. S. aureus(MSSA) 및 Streptococcus spp.를 표적; MRSA 위험·약물 알레르기·신기능 확인. 가능하면 치료 전 낭액 배양 후 결과에 따라 조정; 10\~14일은 통상적 예시이며 반응에 따라 기간 조절. 24\~48시간 내 재평가하고 그 전에 악화하거나 전신 증상이 생기면 즉시 평가/의뢰_
 
-> **처방례 4.** Greater trochanteric pain syndrome, 보존치료에도 지속되는 통증으로 재활이 어려운 경우
+> **처방례 4. Greater trochanteric pain syndrome, 보존치료에도 지속되는 통증으로 재활이 어려운 경우**
 >
 > ```
-> 트리암시놀론주사40㎎ 40 ㎎/㎖  0.5~1.0 ㎖ (20~40 ㎎)  대전자 주위 국소 주사(1회)
+> 트리암주 40 ㎎/㎖  0.5~1 ㎖(20~40 ㎎)  대전자 주위 국소 주사  1회
 > ```
 >
-> 약제 정보: [트리암시놀론주사40㎎·40 ㎎/㎖](https://www.health.kr/drug/A11A0130B0087)
+> 약제 정보: [<mark style="color:blue;">트리암주 40 ㎎/㎖</mark>](https://www.health.kr/drug/A11A0030A0148)
 >
 > _✽감염 배제 후 시행; 이 예시 용량은 대전자 주위에 해당하며 견봉하 주사의 초기 용량 권고와 구분함. 급성·아급성 윤활낭염은 국내 허가 적응증이나 순수 둔근건병증에 대한 건 주위 주사는 해당 명시 적응증과 구분함. 임상/초음파 소견에 따라 대전자 주위 윤활낭 또는 적절한 건 주위 공간에 주사하되 건 내 주입은 피함. 표재성 부위(팔꿈치·슬개골 앞)에는 권장하지 않음. 정기적인 반복 주사는 피하고 주사 반응과 재활 경과를 재평가함; 둔근 강화 운동 병행_
 
@@ -362,14 +362,16 @@ flowchart TD
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **NSAID** - 최소 용량으로 짧게 복용하고 호전되면 감량·중단; 경피제와 경구제를 정규 병용하지 않고 한 가지 제형 우선
+* **NSAID** <mark style="color:blue;">\[부루펜]</mark> - 최소 용량으로 짧게 복용하고 호전되면 감량·중단; 경피제와 경구제를 정규 병용하지 않고 한 가지 제형 우선
   * 식후 복용만으로 궤양·출혈을 예방할 수 없음; 고위험 환자는 위장 보호·대체 치료 검토, 필요시 신기능·혈압 확인; 항응고제 복용 중에는 출혈 위험을 확인하고 결정
   * 검은 변·토혈·심한 복통은 중단하고 즉시 진료
-* **스테로이드 주사** - 감염이 배제된 경우에만 시행; 표재성 윤활낭(팔꿈치, 슬개골 앞)은 효과가 제한적이고 피부 위축·감염 위험이 있어 일반적으로 권하지 않음
+  * <mark style="color:blue;">\[트라스트패취]</mark> : 2일에 1회 1매 부착; 경구 NSAID와 함께 쓰지 않음
+* **스테로이드 주사** <mark style="color:blue;">\[트리암주]</mark> - 감염이 배제된 경우에만 시행; 표재성 윤활낭(팔꿈치, 슬개골 앞)은 효과가 제한적이고 피부 위축·감염 위험이 있어 일반적으로 권하지 않음
   * 건 내 직접 주입을 피하며, 아킬레스건 주변 주사는 일차진료에서 통상 피함
   * 당뇨병 환자는 수일간 혈당을 더 자주 확인; 심해지는 통증·발적·발열은 즉시 재평가
 * **항생제(septic bursitis)** - 호전되어도 임의로 중단·단축하지 않고 경과와 배양 결과에 따라 기간 결정; 24\~48시간 내 예정된 재평가, 악화되거나 발열이 생기면 그 전이라도 즉시 재내원
   * 호흡곤란·얼굴/입술 부종은 중단하고 즉시 응급 평가, 심하거나 지속되는 설사는 진료
+  * cephalexin <mark style="color:blue;">\[팔렉신]</mark> : 페니실린·세팔로스포린 알레르기 확인; 신기능 저하 시 용량 조절
 * **재진 기준**
   * 의식 변화·심한 어지럼/실신·호흡곤란 등 전신 상태 악화, 수동으로 움직여도 심하게 아픈 관절은 응급 평가
   * 새로 생기거나 악화되는 발열·오한, 빠르게 퍼지는 발적·부종은 즉시 내원
@@ -385,7 +387,7 @@ flowchart TD
 2. Beyde A, et al. Efficacy of empiric antibiotic management of septic olecranon bursitis without bursal aspiration in emergency department patients. Acad Emerg Med. 2022;29:6–14. [원문](https://pmc.ncbi.nlm.nih.gov/articles/PMC8766900/)
 3. Slouma M, et al. Bicipitoradial bursitis: A diagnosis challenge! Clin Case Rep. 2020;8:2265–2268. doi:10.1002/ccr3.3125. [원문](https://onlinelibrary.wiley.com/doi/full/10.1002/ccr3.3125)
 4. Mellor R, et al. Education plus exercise versus corticosteroid injection use versus a wait and see approach on global outcome and pain from gluteal tendinopathy: prospective, single blinded, randomised clinical trial. BMJ. 2018;361:k1662. [원문](https://www.bmj.com/content/361/bmj.k1662)
-5. European Medicines Agency. Ketoprofen topical — referral: 광과민반응 및 사용 중·중단 후 2주 자외선 차단 권고. [자료](https://www.ema.europa.eu/en/medicines/human/referrals/ketoprofen-topical)
+5. European Medicines Agency. Ketoprofen topical - referral: 광과민반응 및 사용 중·중단 후 2주 자외선 차단 권고. [자료](https://www.ema.europa.eu/en/medicines/human/referrals/ketoprofen-topical)
 6. Benzon HT, et al. Use and safety of corticosteroid injections in joints and musculoskeletal soft tissue: guidelines from the American Society of Regional Anesthesia and Pain Medicine, the American Academy of Pain Medicine, the American Society of Interventional Pain Physicians, and the International Pain and Spine Intervention Society. Reg Anesth Pain Med. 2026;51(7):746–773 (온라인 선공개 2025). doi:10.1136/rapm-2024-105656. [원문](https://doi.org/10.1136/rapm-2024-105656)
 7. Baumbach SF, Lobo CM, Badyine I, Mutschler W, Kanz KG. Prepatellar and olecranon bursitis: literature review and development of a treatment algorithm. Arch Orthop Trauma Surg. 2014;134:359–370. [서지·초록](https://pubmed.ncbi.nlm.nih.gov/24305696/)
 
@@ -397,7 +399,7 @@ flowchart TD
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* 식품의약품안전처. [의약품안전나라](https://nedrug.mfds.go.kr/) — 부루펜정, 케토톱플라스타·겔, 트라스트패취·겔, 다이악센크림, 트리암시놀론주사40㎎, 팔렉신캡슐500㎎의 허가 효능·용법·주의사항
+* 식품의약품안전처. [의약품안전나라](https://nedrug.mfds.go.kr/) - 부루펜정, 케토톱플라스타·겔, 트라스트패취·겔, 다이악센크림, 트리암주, 팔렉신캡슐500㎎의 허가 효능·용법·주의사항
 * 국내 용법 대조 보조자료: SK케미칼·종근당·동화약품의 제품설명 자료(트라스트패취, 낙센정, 팔렉신캡슐500㎎). 개별 품목은 본문 및 처방례의 약제 정보 링크 참조
 
 ***
