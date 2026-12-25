@@ -327,7 +327,7 @@ AKI에서는 체액 고갈과 울혈을 구분함. 심부전·폐부종 환자�
 
 #### <mark style="color:$primary;">CT·MRI 등</mark>
 
-* 요관결석 의심에서는 초음파만으로 놓칠 수 있어 필요 시 비조영 CT를 선택; 임신에서는 초음파를 우선
+* 요관결석 의심에서는 초음파만으로 놓칠 수 있어 필요시 비조영 CT를 선택; 임신에서는 초음파를 우선
 * 신동맥협착 의심 시 CT angiography 또는 MR angiography, 상부요로상피 종양 의심 시 CT urography, 콩팥 종괴 평가 시 조영증강 다중시기 CT 또는 MRI를 선택
 * 검사 목적·임신 여부·AKI/CKD·조영제 종류를 함께 고려. 응급으로 필요한 영상검사를 콩팥 기능 수치만으로 일률적으로 배제하지 않음
 
@@ -349,7 +349,7 @@ AKI에서는 체액 고갈과 울혈을 구분함. 심부전·폐부종 환자�
 
 ***
 
-### 질병코드
+## <mark style="color:red;">질병코드</mark>
 
 * 본 챕터는 콩팥 질환 전반의 진단 도구를 다루므로 단일 질병코드를 적용하지 않으며, 진단된 개별 질환의 질병코드는 해당 챕터 참조
 
@@ -358,7 +358,7 @@ AKI에서는 체액 고갈과 울혈을 구분함. 심부전·폐부종 환자�
 ### <mark style="color:orange;">임상 근거</mark>
 
 * KDIGO CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(Suppl 4S):S117–S314. [지침](https://kdigo.org/guidelines/ckd-evaluation-and-management/)
-* American Diabetes Association Professional Practice Committee. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1):S246–S260. [DOI](https://doi.org/10.2337/dc26-S011)
+* American Diabetes Association Professional Practice Committee. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes-2026. Diabetes Care. 2026;49(Suppl 1):S246–S260. [DOI](https://doi.org/10.2337/dc26-S011)
 * <mark style="background-color:yellow;">ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA. 2026 Guideline on the Primary Prevention of Cardiovascular Disease. Circulation. Published online December 10, 2026.</mark> [DOI](https://doi.org/10.1161/CIR.0000000000001498)
 * KDIGO Acute Kidney Injury Work Group. KDIGO Clinical Practice Guideline for Acute Kidney Injury. Kidney Int Suppl. 2012;2:1–138. [지침](https://kdigo.org/guidelines/acute-kidney-injury/)
 * Nicolle LE, et al. Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update by IDSA. Clin Infect Dis. 2019;68:e83–e110. [DOI](https://doi.org/10.1093/cid/ciy1121)
@@ -377,7 +377,7 @@ AKI에서는 체액 고갈과 울혈을 구분함. 심부전·폐부종 환자�
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* 식품의약품안전처. 의약품안전나라 — 의약품 품목허가정보. 국내 제품별 적응증·용법·금기 확인. [의약품안전나라](https://nedrug.mfds.go.kr/index)
+* 식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보. 국내 제품별 적응증·용법·금기 확인. [의약품안전나라](https://nedrug.mfds.go.kr/index)
 * 건강보험심사평가원. 검사·약제 급여기준 및 적용 조건. [HIRA](https://www.hira.or.kr)
 
 ***

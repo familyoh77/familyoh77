@@ -153,14 +153,14 @@ flowchart TD
 
 {% hint style="info" %}
 **Ceftriaxone 용량 - 지침별 차이**\
-CDC 2021 부고환염 요법 : ceftriaxone 500 ㎎ IM ×1회(체중 ≥150 kg이면 1 g IM) + doxycycline 100 ㎎ bid ×10일\
+CDC 2021 부고환염 요법 : ceftriaxone 500 ㎎ IM ×1회(체중 ≥150 ㎏이면 1 g IM) + doxycycline 100 ㎎ bid ×10일\
 2024 European 부고환-고환염 지침(2026년 출판) : 임균 등 STI 가능성이 높으면 ceftriaxone 1 g IM ×1회 + doxycycline 권고(azithromycin의 일률적 병용 비권고)\
 EAU 2026 : 임균 가능성이 높으면 ceftriaxone 1 g IM/IV ×1회 + doxycycline 10~14일 등\
-국내 성매개감염 진료지침 2023의 임균 감염 치료 용량 : ceftriaxone 500 ㎎ IM/IV 또는 1 g IV ×1회(부고환염 전용 요법은 아님). 아래 처방례는 **CDC 2021 부고환염 전용 요법**에 따르며, 단순 임질 챕터의 국내 학회 100 kg 기준을 부고환염에 자동 대입하지 않음. Doxycycline 10일과 단순 클라미디아 7일 요법의 차이도 질환에 따른 것임
+국내 성매개감염 진료지침 2023의 임균 감염 치료 용량 : ceftriaxone 500 ㎎ IM/IV 또는 1 g IV ×1회(부고환염 전용 요법은 아님). 아래 처방례는 **CDC 2021 부고환염 전용 요법**에 따르되, 증량 체중 기준은 다른 챕터와 같이 국내 학회 해설의 100 ㎏을 적용함. Doxycycline 10일과 단순 클라미디아 7일 요법의 차이도 질환에 따른 것임
 {% endhint %}
 
-* STI(Chlamydia or Gonorrhea) 의심 : ceftriaxone 500 ㎎ IM ×1회(체중 ≥150 ㎏은 1 g IM) <mark style="color:blue;">[트리악손](https://www.health.kr/drug/A11A2140A0160)</mark> plus doxycycline 100 ㎎ bid ×10d <mark style="color:blue;">[국제독시사이클린](https://www.health.kr/drug/A11A0300A0226)</mark>
-* Insertive anal sex 등으로 STI와 장내 균주가 모두 의심 : ceftriaxone 500 ㎎ IM ×1회(체중 ≥150 ㎏은 1 g IM) plus levofloxacin 500 ㎎ qd ×10d
+* STI(Chlamydia or Gonorrhea) 의심 : ceftriaxone 500 ㎎ IM ×1회(체중 ≥100 ㎏은 1 g IM) <mark style="color:blue;">[트리악손](https://www.health.kr/drug/A11A2140A0160)</mark> plus doxycycline 100 ㎎ bid ×10d <mark style="color:blue;">[모노신](https://www.health.kr/drug/A11A1590B0042)</mark>
+* Insertive anal sex 등으로 STI와 장내 균주가 모두 의심 : ceftriaxone 500 ㎎ IM ×1회(체중 ≥100 ㎏은 1 g IM) plus levofloxacin 500 ㎎ qd ×10d
 * 장내 균주만 의심 : 임균 가능성이 낮고 임균을 배제한 경우 levofloxacin 500 ㎎ qd ×10d <mark style="color:blue;">크라비트</mark> 단독. 요도 분비물이 없거나 그람염색이 음성이라는 이유만으로 무증상 임균 감염을 배제하지 말고 성접촉 병력·NAAT를 함께 고려; 배양·감수성 결과에 따라 조정
 * Mycoplasma genitalium이 검출되고 다른 원인 및 동반감염을 평가하여 관련 부고환염으로 판단한 경우 : moxifloxacin 400 ㎎ qd ×14d <mark style="color:blue;">[아벨록스](https://www.health.kr/drug/A11AGGGGA2033)</mark> (IUSTI 2021 및 BASHH 2025 복잡 감염 권고, Grade 1C). 균 검출만으로 부고환염의 원인이라고 단정하지 않으며 전문의와 상의하여 적용. 국내 아벨록스정 허가 적응증에 부고환염이 없어 허가 외 사용에 해당; QT 연장·저칼륨혈증·병용약 확인. BASHH 2025에서는 이 복잡 감염 요법 전에 doxycycline을 의무적으로 선행할 필요는 없다고 함. levofloxacin/ofloxacin은 M. genitalium 대체제로 권장하지 않음
 * 위 levofloxacin 500 ㎎ qd ×10일은 **CDC 부고환염 지침 요법**으로, 국내 크라비트정500㎎에는 부고환염이 별도 허가 적응증으로 명시되어 있지 않아 허가 외 사용임. 신기능·배양 감수성을 반영하며 국내 제품별 신기능 조정표를 따름; 만성 전립선염의 국내 허가 용법은 해당 챕터 참조 <mark style="color:$info;">[CDC 2021; 식약처 크라비트정500㎎]</mark>
@@ -168,12 +168,12 @@ EAU 2026 : 임균 가능성이 높으면 ceftriaxone 1 g IM/IV ×1회 + doxycycl
 * **FQ를 사용할 수 없는 경우의 EAU 2026 대안** : 임균을 배제하고 장내세균 감수성을 고려하여 선택. 임균 가능성이 남아 있으면 아래 요법만으로 치료하지 않음
   * 장내세균만 원인으로 판단 : TMP/SMX 160/800 ㎎ bid ×10~14일
   * 임균 위험이 낮으나 클라미디아와 장내세균을 모두 포괄해야 함 : doxycycline(초회 200 ㎎ 후 100 ㎎ bid) + TMP/SMX 160/800 ㎎ bid ×10~14일. 병원체와 반응에 따라 기간 조정
-  * TMP/SMX 160/800 ㎎은 국내 [셉트린정](https://www.health.kr/drug/A11A0500A0065)(TMP 80 ㎎/SMX 400 ㎎) **1회 2정**에 해당. 국내 해당 제품에 부고환염은 별도 허가 적응증이 없어 허가 외 사용; 설폰아미드 과민반응·신기능·혈구감소·고칼륨혈증 및 ACE 억제제/ARB·spironolactone·warfarin 등 병용약 확인. CrCl 15~30 mL/min은 정상 용량의 1/2, 15 mL/min 이하는 투여가 권장되지 않음. 경계값·제형은 제품표 확인
+  * TMP/SMX 160/800 ㎎은 국내 [셉트린정](https://www.health.kr/drug/A11A0500A0065)(TMP 80 ㎎/SMX 400 ㎎) **1회 2정**에 해당. 국내 해당 제품에 부고환염은 별도 허가 적응증이 없어 허가 외 사용; 설폰아미드 과민반응·신기능·혈구감소·고칼륨혈증 및 ACE 억제제/ARB·spironolactone·warfarin 등 병용약 확인. CrCl 15~30 ㎖/min은 정상 용량의 1/2, 15 ㎖/min 이하는 투여가 권장되지 않음. 경계값·제형은 제품표 확인
 
 {% hint style="warning" %}
 **Levofloxacin 신기능 조정은 국내 제품표를 확인**
 
-본 장의 500 ㎎ qd ×10일은 신기능이 보존된 성인의 CDC 지침 요법이며, 크라비트정500㎎의 부고환염 전용 허가 용법은 없습니다. 해당 국내 제품의 다른 적응증(500 ㎎ 시작 요법) 조정표에는 CrCl 50~80 mL/min에서도 초회 500 ㎎ 후 250 ㎎ q24h가 기재되어 있어, 해외의 ‘CrCl ＜50에서 조정’ 기준과 차이가 있습니다. 부고환염에 다른 적응증 표를 그대로 대입하거나 CrCl 50 이상이면 무조건 500 ㎎을 유지하지 말고, 선택 제품의 허가표·감염 중증도·감수성을 바탕으로 용량을 결정합니다.
+본 장의 500 ㎎ qd ×10일은 신기능이 보존된 성인의 CDC 지침 요법이며, 크라비트정500㎎의 부고환염 전용 허가 용법은 없습니다. 해당 국내 제품의 다른 적응증(500 ㎎ 시작 요법) 조정표에는 CrCl 50~80 ㎖/min에서도 초회 500 ㎎ 후 250 ㎎ q24h가 기재되어 있어, 해외의 ‘CrCl ＜50에서 조정’ 기준과 차이가 있습니다. 부고환염에 다른 적응증 표를 그대로 대입하거나 CrCl 50 이상이면 무조건 500 ㎎을 유지하지 말고, 선택 제품의 허가표·감염 중증도·감수성을 바탕으로 용량을 결정합니다.
 {% endhint %}
 
 * FQ는 임균 치료제로 사용하지 않음. Moxifloxacin을 장내세균성 부고환염의 levofloxacin 대체제로 일률적으로 사용하지 않음
@@ -181,7 +181,7 @@ EAU 2026 : 임균 가능성이 높으면 ceftriaxone 1 g IM/IV ×1회 + doxycycl
 
 ### <mark style="color:orange;">항생제 안전성·상호작용</mark>
 
-* Doxycycline 100 ㎎ bid ×10일도 부고환염 지침 요법이며, 위 처방례의 국제독시사이클린캡슐에는 부고환염이 별도 허가 적응증으로 명시되어 있지 않음(허가 외 사용). 요도염 등 다른 적응증의 허가와 구분
+* Doxycycline 100 ㎎ bid ×10일도 부고환염 지침 요법이며, 아래 처방례의 모노신정에는 부고환염이 별도 허가 적응증으로 명시되어 있지 않음(허가 외 사용). 요도염 등 다른 적응증의 허가와 구분
 
 * FQ : 과거 FQ 관련 건염/건파열·중대한 신경계 이상반응, 중증근무력증, QT 연장·병용약, 대동맥류/박리 고위험 및 혈당 이상 위험 등을 평가. 크라비트정은 뇌전증 환자에게 금기이며 전신 corticosteroid 병용은 건파열 위험 때문에 피함. 새 힘줄 통증·말초신경 증상이 나타나면 중단·재평가
 * Doxycycline : 충분한 물과 함께 앉거나 선 자세로 복용하고 취침 최소 1시간 전에 복용. 철·아연·칼슘/마그네슘/알루미늄 함유 제제와 2시간 이상 간격; isotretinoin 등 retinoid 병용 금지
@@ -222,7 +222,6 @@ EAU 2026 : 임균 가능성이 높으면 ceftriaxone 1 g IM/IV ×1회 + doxycycl
   * 클라미디아 부고환염 : A56.1†, 발현 코드 N51.1*
   * 결핵성 부고환염 : A18.14†, 발현 코드 N51.1*
 * †는 원인 질환, *는 달리 분류된 질환의 발현 코드로 *코드만 단독 사용하지 않음. 위 확진 원인 질환을 단순히 N45 또는 하부요로감염 코드 A54.0/A56.0으로 대체하지 않음
-* 확인 자료 : 제공된 KCD9_251216(7).xlsx의 「상병분류기호(완전코드)」 및 포함 항목
 
 ***
 
@@ -231,48 +230,48 @@ EAU 2026 : 임균 가능성이 높으면 ceftriaxone 1 g IM/IV ×1회 + doxycycl
 > **처방례 1. STI(클라미디아/임균) 의심**
 >
 > ```
-> 트리악손주사 500 ㎎  IM 1회 (체중 ＜150 ㎏)
-> 체중 ≥150 ㎏이면 트리악손주사 500 ㎎/병  2병(총 1 g)  IM 1회
-> 국제독시사이클린하이클레이트수화물캡슐 100 ㎎/C  1C bid  10일간
-> 애니펜정 300 ㎎/T  1T tid 필요 시  3일간
+> 트리악손주사 500 ㎎/V  1V  IM 1회  (체중 ＜100 ㎏)
+> 체중 ≥100 ㎏이면 트리악손주사 500 ㎎/V  2V(총 1 g)  IM 1회
+> 모노신정 100 ㎎/T  1T  bid × 10일
+> 애니펜정 300 ㎎/T  1T  tid  필요시 × 3일
 > ```
 >
-> 약제 정보: [트리악손주사 500 ㎎](https://www.health.kr/drug/A11A2140A0160) · [국제독시사이클린하이클레이트수화물캡슐 100 ㎎](https://www.health.kr/drug/A11A0300A0226) · [애니펜정 300 ㎎](https://www.health.kr/drug/A11AEEEEE0492)
+> 약제 정보: [<mark style="color:blue;">트리악손주사 500 ㎎</mark>](https://www.health.kr/drug/A11A2140A0160) · [<mark style="color:blue;">모노신정 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042) · [<mark style="color:blue;">애니펜정 300 ㎎</mark>](https://www.health.kr/drug/A11AEEEEE0492)
 >
-> _✽체중 ≥150 ㎏은 ceftriaxone 1 g IM. Lidocaine으로 조제한 IM 주사액은 IV 투여 금지. Ceftriaxone 500 ㎎ IM 1회 + doxycycline 100 ㎎ bid ×10d 병용(CDC 2021 부고환염 요법); 애니펜은 dexibuprofen으로 통증 조절용 NSAID_
+> _✽증량 기준은 국내 학회 해설의 체중 100 ㎏을 적용함(CDC는 150 ㎏). Lidocaine으로 조제한 IM 주사액은 IV 투여 금지. Ceftriaxone 500 ㎎ IM 1회 + doxycycline 100 ㎎ bid ×10d 병용(CDC 2021 부고환염 요법); 애니펜은 dexibuprofen으로 통증 조절용 NSAID_
 
 > **처방례 2. 장내 균주만 의심·임균 배제**
 >
 > ```
-> 크라비트정 500 ㎎/T  1T qd  ×10d
-> 부루펜정 200 ㎎/T  2T tid 필요 시  3일간
+> 크라비트정 500 ㎎/T  1T  qd × 10일
+> 부루펜정 200 ㎎/T  2T  tid  필요시 × 3일
 > ```
 >
-> 약제 정보: [크라비트정 500 ㎎](https://www.health.kr/drug/A11AOOOOO7621) · [부루펜정 200 ㎎](https://www.health.kr/drug/A11A0500A0097)
+> 약제 정보: [<mark style="color:blue;">크라비트정 500 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO7621) · [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://www.health.kr/drug/A11A0500A0097)
 >
 > _✽levofloxacin은 국내 해당 제품의 부고환염 허가 외 사용이며 신기능별 용량 조정. 단독 요법(CDC 2021); 장내세균 원인이 유력하고 임균 가능성을 평가·배제한 경우에만 사용. 배양·감수성 결과에 따라 조정_
 
 > **처방례 3. STI + 장내 균주 동시 의심**
 >
 > ```
-> 트리악손주사 500 ㎎  IM 1회 (체중 ＜150 ㎏)
-> 체중 ≥150 ㎏이면 트리악손주사 500 ㎎/병  2병(총 1 g)  IM 1회
-> 크라비트정 500 ㎎/T  1T qd  ×10d
-> 부루펜정 200 ㎎/T  2T tid 필요 시  3일간
+> 트리악손주사 500 ㎎/V  1V  IM 1회  (체중 ＜100 ㎏)
+> 체중 ≥100 ㎏이면 트리악손주사 500 ㎎/V  2V(총 1 g)  IM 1회
+> 크라비트정 500 ㎎/T  1T  qd × 10일
+> 부루펜정 200 ㎎/T  2T  tid  필요시 × 3일
 > ```
 >
-> 약제 정보: [트리악손주사 500 ㎎](https://www.health.kr/drug/A11A2140A0160) · [크라비트정 500 ㎎](https://www.health.kr/drug/A11AOOOOO7621) · [부루펜정 200 ㎎](https://www.health.kr/drug/A11A0500A0097)
+> 약제 정보: [<mark style="color:blue;">트리악손주사 500 ㎎</mark>](https://www.health.kr/drug/A11A2140A0160) · [<mark style="color:blue;">크라비트정 500 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO7621) · [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://www.health.kr/drug/A11A0500A0097)
 >
-> _✽체중 ≥150 ㎏은 ceftriaxone 1 g IM. Levofloxacin은 국내 해당 제품의 부고환염 허가 외 사용. Ceftriaxone 500 ㎎ IM 1회 + levofloxacin 500 ㎎ qd ×10d 병용(CDC 2021 부고환염 요법); 임균·클라미디아와 장내세균이 모두 의심되는 경우(예: 삽입 항문성교). 국내 임균 지침과 유럽 부고환염 지침의 ceftriaxone 용량 차이는 상단 hint 참조_
+> _✽증량 기준은 국내 학회 해설의 체중 100 ㎏을 적용함(CDC는 150 ㎏). Levofloxacin은 국내 해당 제품의 부고환염 허가 외 사용. Ceftriaxone 500 ㎎ IM 1회 + levofloxacin 500 ㎎ qd ×10d 병용(CDC 2021 부고환염 요법); 임균·클라미디아와 장내세균이 모두 의심되는 경우(예: 삽입 항문성교). 국내 임균 지침과 유럽 부고환염 지침의 ceftriaxone 용량 차이는 상단 hint 참조_
 
 > **처방례 4. M. genitalium 관련 부고환염으로 판단된 경우**
 >
 > ```
-> 아벨록스정 400 ㎎/T  1T qd  ×14d
-> 부루펜정 200 ㎎/T  2T tid 필요 시  3일간
+> 아벨록스정 400 ㎎/T  1T  qd × 14일
+> 부루펜정 200 ㎎/T  2T  tid  필요시 × 3일
 > ```
 >
-> 약제 정보: [아벨록스정 400 ㎎](https://www.health.kr/drug/A11AGGGGA2033) · [부루펜정 200 ㎎](https://www.health.kr/drug/A11A0500A0097)
+> 약제 정보: [<mark style="color:blue;">아벨록스정 400 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA2033) · [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://www.health.kr/drug/A11A0500A0097)
 >
 > _✽M. genitalium 검출만으로 인과관계를 확정하지 않음. 다른 원인·동반감염을 평가하고 M. genitalium 관련 복잡 감염으로 판단한 경우 IUSTI 2021/BASHH 2025 복잡 감염 권고(Grade 1C)에 따름. 국내 허가 외 사용으로 QT 연장 위험·병용약 확인 및 완치검사 여부를 포함한 추적 계획 필요_
 
@@ -281,10 +280,11 @@ EAU 2026 : 임균 가능성이 높으면 ceftriaxone 1 g IM/IV ×1회 + doxycycl
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
 * **항생제 복용** - 정해진 용량과 기간에 따라 복용; 임의로 중단하거나 남은 약으로 연장하지 않음; 중대한 이상반응이 의심되면 중단하고 즉시 평가
-* **doxycycline** - 충분한 물과 함께 앉거나 선 자세로, 취침 최소 1시간 전에 복용(식도 자극 예방); 자외선 차단
-* **levofloxacin, moxifloxacin** - 새로운 힘줄 통증·부종, 저림·감각 이상은 중단하고 즉시 상담; levofloxacin은 신기능 저하 시 용량 조정 확인; moxifloxacin은 두근거림·실신, 심한 정신·신경 증상 시 중단하고 즉시 평가
+* **ceftriaxone** <mark style="color:blue;">\[트리악손]</mark> - 세팔로스포린·페니실린 중증 알레르기, lidocaine 과민 확인; 주사 후 호흡곤란·두드러기는 즉시 알림
+* **doxycycline** <mark style="color:blue;">\[모노신]</mark> - 충분한 물과 함께 앉거나 선 자세로, 취침 최소 1시간 전에 복용(식도 자극 예방); 자외선 차단
+* **levofloxacin** <mark style="color:blue;">\[크라비트]</mark>**, moxifloxacin** <mark style="color:blue;">\[아벨록스]</mark> - 새로운 힘줄 통증·부종, 저림·감각 이상은 중단하고 즉시 상담; levofloxacin은 신기능 저하 시 용량 조정 확인; moxifloxacin은 두근거림·실신, 심한 정신·신경 증상 시 중단하고 즉시 평가
 * **복용 간격** - doxycycline·levofloxacin은 철분·아연·제산제 등과 2시간 이상; moxifloxacin은 해당 제제·sucralfate 복용 4시간 전 또는 8시간 후
-* **NSAID** - 항생제 기간 내내 복용하지 말고 필요한 최소 기간만 사용; 증량이 필요하거나 조절되지 않는 심한 통증은 torsion·abscess 등 재평가 우선, 배제 후 추가 통증 치료 고려
+* **NSAID** <mark style="color:blue;">\[애니펜]</mark>·<mark style="color:blue;">\[부루펜]</mark> - 항생제 기간 내내 복용하지 말고 필요한 최소 기간만 사용; 증량이 필요하거나 조절되지 않는 심한 통증은 torsion·abscess 등 재평가 우선, 배제 후 추가 통증 치료 고려
 * **음낭 지지·냉찜질** - 서포터 착용과 안정; 냉팩은 수건에 감싸 한 번에 10\~15분, 피부에 직접 대지 않음
 * **성 파트너** - STI가 확인·의심되면 본인과 파트너의 치료가 완료되고 증상이 소실될 때까지 성관계 금지; 최근 파트너도 검사·치료
 * **재진 기준**
@@ -316,10 +316,12 @@ EAU 2026 : 임균 가능성이 높으면 ceftriaxone 1 g IM/IV ×1회 + doxycycl
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* 식품의약품안전처. 의약품안전나라 - 국내 제품별 적응증·용법·금기 및 허가 상태(허가 외 사용의 급여 인정 여부와는 별개). 크라비트정500밀리그람, 아벨록스정400밀리그람, 국제독시사이클린하이클레이트수화물캡슐100밀리그램, 셉트린정, 애니펜정300밀리그램, 부루펜정200밀리그램 대조(2026-11-11).
+* 식품의약품안전처. 의약품안전나라 - 국내 제품별 적응증·용법·금기 및 허가 상태(허가 외 사용의 급여 인정 여부와는 별개). 크라비트정500밀리그람, 아벨록스정400밀리그람, 셉트린정, 애니펜정300밀리그램, 부루펜정200밀리그램 대조(2026-11-11).
   [https://nedrug.mfds.go.kr/index](https://nedrug.mfds.go.kr/index)
 
-* 질병코드 확인 : 제공된 KCD9_251216(7).xlsx(2026년 시행 KCD-9), 상병분류기호(완전코드).
+* 약학정보원. [모노신정 100 ㎎](https://www.health.kr/drug/A11A1590B0042)
+
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 

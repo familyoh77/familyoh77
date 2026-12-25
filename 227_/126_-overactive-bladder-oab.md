@@ -49,7 +49,7 @@
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
 * 현미경적 혈뇨 → 현미경검사로 확인하고 일시적 원인 평가 후 위험도에 따라 재검·영상검사·방광경 또는 의뢰 결정. 저위험 환자에게 일률적으로 즉시 방광경을 시행하지 않음  <mark style="color:$info;">[조기 평가 및 추적]</mark>
-* 반복 요로감염, 지속 배뇨통·방광/골반 통증, 뚜렷한 배출 증상, 이전 요실금 수술·골반 수술·방사선 치료력 → 원인 평가 및 필요 시 의뢰  <mark style="color:$info;">[조기 평가 및 추적]</mark>
+* 반복 요로감염, 지속 배뇨통·방광/골반 통증, 뚜렷한 배출 증상, 이전 요실금 수술·골반 수술·방사선 치료력 → 원인 평가 및 필요시 의뢰  <mark style="color:$info;">[조기 평가 및 추적]</mark>
 * 뇌졸중·파킨슨병·척수질환 등 → 잔뇨·기능 상태를 평가하고 신경인성 하부요로기능장애가 의심되면 의뢰  <mark style="color:$info;">[조기 평가 및 추적]</mark>
 * 적절한 치료에도 반응이 불충분하거나 부작용으로 지속하기 어려운 경우, 시술을 원하는 경우, 진단 불확실·예상 밖 치료 반응이 있는 경우 → 재평가 및 전문의 의뢰  <mark style="color:$info;">[조기 평가 및 추적]</mark>
 
@@ -109,7 +109,7 @@
 * **[미니린정](https://www.health.kr/drug/A11ABBBBB2539)의 야간뇨 용법은 65세 이상에서 치료 시작을 권장하지 않으나, 이를 모든 desmopressin 제형에 적용하지 않음.**
 * 저용량 [녹더나설하정](https://www.health.kr/drug/2017102500004)은 성인 특발성 야간다뇨에 대해 여성 25 μg·남성 [50 μg](https://www.health.kr/drug/2017102500005)을 취침 1시간 전 물 없이 설하 투여하는 별도 제제이며, 고령자에서는 저나트륨혈증 위험을 특히 평가.
 * 제제별 금기(심부전/체액 과부하, CrCl ＜50 ㎖/min, 저나트륨혈증, SIADH 등)를 확인. **미니린정은 이뇨제 복용 중인 환자에게 금기**이며, 녹더나의 이뇨제 관련 금기·신중투여 범위와 구별. SSRI·TCA·NSAID 등 병용 시 저나트륨혈증 위험을 평가.
-* 시작 전 혈청 Na가 정상인지 확인. 녹더나를 사용하는 65세 이상 환자는 시작 전·시작 후 4\~8일·1개월에 Na를 측정하고 이후 위험도에 따라 추적; 미니린정을 고령자에게 예외적으로 고려하면 투여 직전·시작 3일 후·증량 시 및 투약 중 필요 시 Na를 확인하는 해당 제제 기준을 적용. 65세 미만이라도 저나트륨혈증 위험이 있으면 조기 Na 재검을 개별화.
+* 시작 전 혈청 Na가 정상인지 확인. 녹더나를 사용하는 65세 이상 환자는 시작 전·시작 후 4\~8일·1개월에 Na를 측정하고 이후 위험도에 따라 추적; 미니린정을 고령자에게 예외적으로 고려하면 투여 직전·시작 3일 후·증량 시 및 투약 중 필요시 Na를 확인하는 해당 제제 기준을 적용. 65세 미만이라도 저나트륨혈증 위험이 있으면 조기 Na 재검을 개별화.
 * 녹더나는 65세 이상에서 증량하지 않으며, Na가 정상 하한 미만으로 감소하면 중단. 발열·구토·설사 등 수분·전해질 불균형을 일으킬 급성 질환 때에는 중단하고 재평가.
 * 투여 1시간 전부터 8시간 후까지 수분 섭취를 제한하며 두통·구역·급격한 체중 증가·혼동·경련이 생기면 중단하고 즉시 평가 <mark style="color:$info;">[국내 desmopressin 제제별 허가사항]</mark>
 {% endhint %}
@@ -122,7 +122,7 @@ flowchart TD
     M -- "예" --> N["응급 평가·원인별 조치"]
     M -- "아니오" --> B{"다른 원인 의심?"}
     B -- "있음" --> C["원인 평가·치료 또는 의뢰"]
-    B -- "없음" --> D["병력·진찰·소변검사, 배뇨 일지와 필요 시 PVR"]
+    B -- "없음" --> D["병력·진찰·소변검사, 배뇨 일지와 필요시 PVR"]
     D --> E["OAB 진단 및 공동 의사결정"]
     E --> F["행동 요법 및 동반 질환 관리"]
     E --> G["항무스카린제 또는 β3-작용제"]
@@ -262,7 +262,7 @@ flowchart TD
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
 N32.8 방광의 기타 명시된 장애 Other specified disorders of bladder (과민성 방광을 나타내는 코드)
 
@@ -280,7 +280,7 @@ N39.41 혼합요실금 Mixed incontinence (복압성·절박성 요실금이 함
 > 디트루시톨SR캡슐 4 ㎎/C  1C  qd
 > ```
 >
-> 약제 정보: [디트루시톨SR캡슐·4 ㎎](https://www.health.kr/drug/A11AOOOOO3053)
+> 약제 정보: [<mark style="color:blue;">디트루시톨SR캡슐 4 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO3053)
 >
 > _✽tolterodine SR의 통상 성인 권장량은 4 ㎎ qd; 신·간기능 장애 시 2 ㎎ qd; 강력한 CYP3A4 억제제 병용은 가능하면 피하며 불가피한 경우 허가 용량은 2 ㎎ qd. 이상반응 시에도 감량 가능. 효과와 구강건조·변비 등을 추적_
 
@@ -290,7 +290,7 @@ N39.41 혼합요실금 Mixed incontinence (복압성·절박성 요실금이 함
 > 베타미가서방정 50 ㎎/T  1T  qd
 > ```
 >
-> 약제 정보: [베타미가서방정·50 ㎎](https://www.health.kr/drug/2014010200015)
+> 약제 정보: [<mark style="color:blue;">베타미가서방정 50 ㎎</mark>](https://www.health.kr/drug/2014010200015)
 >
 > _✽β3-작용제는 OAB dry/wet 모두에서 사용 가능. 구강건조·변비·항콜린 부담 회피를 원하는 경우 고려; 투여 전 혈압·심장질환·신/간기능·상호작용 확인_
 
@@ -300,7 +300,7 @@ N39.41 혼합요실금 Mixed incontinence (복압성·절박성 요실금이 함
 > 베오바정 50 ㎎/T  1T  qd pc
 > ```
 >
-> 약제 정보: [베오바정·50 ㎎](https://www.health.kr/drug/2022110100005)
+> 약제 정보: [<mark style="color:blue;">베오바정 50 ㎎</mark>](https://www.health.kr/drug/2022110100005)
 >
 > _✽항콜린 부담을 피해야 하는 고령·경도인지장애 환자에서는 β3-작용제를 우선 고려하되 vibegron을 일률적인 최우선 약제로 정하지 않음. 심장질환·QT 연장·신/간기능·병용약·잔뇨를 점검하고 식후 복용_
 
@@ -311,7 +311,7 @@ N39.41 혼합요실금 Mixed incontinence (복압성·절박성 요실금이 함
 > 베타미가서방정 50 ㎎/T  1T  qd
 > ```
 >
-> 약제 정보: [베시케어정·5 ㎎](https://www.health.kr/drug/A11APPPPP1278) · [베타미가서방정·50 ㎎](https://www.health.kr/drug/2014010200015)
+> 약제 정보: [<mark style="color:blue;">베시케어정 5 ㎎</mark>](https://www.health.kr/drug/A11APPPPP1278) · [<mark style="color:blue;">베타미가서방정 50 ㎎</mark>](https://www.health.kr/drug/2014010200015)
 >
 > _✽anti-muscarinic 또는 β3-agonist 단독 요법으로 4\~8주 치료 후 반응이 불충분한 경우 병용 고려; 병용 시 급여 기준 사전 확인. 베시케어의 신·간기능/CYP3A4 제한과 베타미가의 신·간기능/CYP3A 용량표를 각각 적용하고, 혈압·배뇨 상태·입마름·변비를 추적_
 
@@ -322,7 +322,7 @@ N39.41 혼합요실금 Mixed incontinence (복압성·절박성 요실금이 함
 > 베타미가서방정 50 ㎎/T  1T  qd
 > ```
 >
-> 약제 정보: [하루날디정·0.2 ㎎](https://www.health.kr/drug/A11AOOOOO9776) · [베타미가서방정·50 ㎎](https://www.health.kr/drug/2014010200015)
+> 약제 정보: [<mark style="color:blue;">하루날디정 0.2 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO9776) · [<mark style="color:blue;">베타미가서방정 50 ㎎</mark>](https://www.health.kr/drug/2014010200015)
 >
 > _✽BPH와 OAB가 함께 있는 남성에서 α-blocker(BPH 표준 치료) + β3-agonist 병용은 AUA/SUFU 2024에서도 다루는 치료 옵션; 국내 개별 제품의 적응증·급여 기준은 처방 전 확인 필요; 배뇨 증상·잔뇨가 있는 경우 배뇨 후 잔뇨 검사로 주기적 확인. 탐스로신의 기립성 저혈압·낙상, 백내장 수술 전 복용력 고지를 안내_
 
@@ -330,12 +330,13 @@ N39.41 혼합요실금 Mixed incontinence (복압성·절박성 요실금이 함
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **제형별 복용법** - <mark style="color:blue;">\[디트루시톨SR]</mark>, <mark style="color:blue;">\[베타미가 서방정]</mark> 등 서방형은 씹거나 쪼개지 않고 삼킴; <mark style="color:blue;">\[베오바]</mark>는 1일 1회 식후; <mark style="color:blue;">\[하루날디정]</mark>(구강붕해정)은 씹지 않고 혀 위에서 녹이거나 물과 함께 삼킴
+* **제형별 복용법** - <mark style="color:blue;">\[디트루시톨SR]</mark>, <mark style="color:blue;">\[베타미가]</mark> 등 서방형은 씹거나 쪼개지 않고 삼킴; <mark style="color:blue;">\[베오바]</mark>는 1일 1회 식후; <mark style="color:blue;">\[하루날디]</mark>(구강붕해정)은 씹지 않고 혀 위에서 녹이거나 물과 함께 삼킴
 * **효과 발현** - 통상 2\~4주 이상 걸릴 수 있음을 미리 설명하여 임의 중단 방지
-* **항무스카린제** - 구강건조, 변비, 시야 흐림, 요폐(특히 BPH 동반 남성) 발생 시 계열 교체 고려; 고령 환자는 건망증·혼돈 여부를 보호자와 함께 확인
+* **항무스카린제** <mark style="color:blue;">\[디트루시톨SR]</mark>·<mark style="color:blue;">\[베시케어]</mark> - 구강건조, 변비, 시야 흐림, 요폐(특히 BPH 동반 남성) 발생 시 계열 교체 고려; 고령 환자는 건망증·혼돈 여부를 보호자와 함께 확인
   * 배뇨 곤란·잔뇨감이 새로 생기거나 악화되면 PVR 재측정; 유의하게 증가하거나 배뇨 곤란이 동반되면 보류·감량하고 배출 장애 평가(β3-작용제로 바꾸어도 요폐 위험이 없어지지 않음)
-* **mirabegron** - 혈압 상승·요폐 가능, 치료 전·중 혈압과 배뇨 상태 확인; 중증의 조절되지 않는 고혈압·심각한 심장질환은 금기
-* **vibegron** - 중증 고혈압 제한 문구는 없으나 심장질환·QT 연장·방광출구폐쇄에서 주의; 배뇨 곤란·잔뇨감 악화 시 요폐 평가
+* **mirabegron** <mark style="color:blue;">\[베타미가]</mark> - 혈압 상승·요폐 가능, 치료 전·중 혈압과 배뇨 상태 확인; 중증의 조절되지 않는 고혈압·심각한 심장질환은 금기
+* **vibegron** <mark style="color:blue;">\[베오바]</mark> - 중증 고혈압 제한 문구는 없으나 심장질환·QT 연장·방광출구폐쇄에서 주의; 배뇨 곤란·잔뇨감 악화 시 요폐 평가
+* **tamsulosin** <mark style="color:blue;">\[하루날디]</mark> - 식후 복용; 천천히 일어서고 어지럼·실신 주의; 백내장 수술 전 복용 사실을 알림
 * **재진 기준**
   * **갑자기 소변을 전혀 볼 수 없으면** 통증이 없어도 즉시 응급 진료
   * 육안혈뇨는 당일 연락하거나 내원
@@ -368,7 +369,7 @@ N39.41 혼합요실금 Mixed incontinence (복압성·절박성 요실금이 함
 * 식품의약품안전처. [베시케어정5밀리그램](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200703674), [비유피-4정20밀리그램](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199500420). 성분별 금기·신/간기능 조절·상호작용.
 * 식품의약품안전처. [베타미가서방정50밀리그램](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201310988). 성인 50 ㎎, 신·간기능/CYP3A 용량표, 심혈관 금기 및 요폐 주의.
 * 식품의약품안전처. [베오바정50밀리그램](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202203951). 50 ㎎ 1일 1회 식후, 심장질환·QT·요폐 및 상호작용.
-* 식품의약품안전처. [보톡스주](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200804190). 성인 OAB 적응증·100 U 용법·시술 후 2주 이내 PVR 및 필요 시 12주까지 추적.
+* 식품의약품안전처. [보톡스주](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200804190). 성인 OAB 적응증·100 U 용법·시술 후 2주 이내 PVR 및 필요시 12주까지 추적.
 * 식품의약품안전처. [미니린정](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199504249). 야간뇨 적응증·65세 이상 신규 시작 제한·이뇨제 복용 금기.
 * 식품의약품안전처. [녹더나설하정25마이크로그램](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201707570). 성별 용량·65세 이상 증량 제한·Na 검사 및 중단 기준. 미니린정은 별도 제제별 허가사항 적용.
 * 건강보험심사평가원. [Vibegron 경구제 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260901&mtgMtrRegSno=0005&sno=2). 게시일·관련근거: 2026년 9월 1일, 고시 제2026-176호. 해당 페이지 본문에 2025년으로 적힌 시행일 문구가 혼재하므로 실제 청구 시 원 고시·최신 기준 확인.

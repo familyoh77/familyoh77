@@ -19,7 +19,7 @@
 #### <mark style="color:$primary;">사구체성 혈뇨 (Glomerular hematuria)</mark>
 
 * 사구체신염 : IgA 신증, 감염후 사구체신염(PIGN; 연쇄상구균감염후 사구체신염 PSGN 포함), lupus nephritis, ANCA 연관 혈관염, 항사구체기저막병
-* 유전성 신증 : Alport 증후군, 얇은기저막병(thin basement membrane disease). COL4A3/COL4A4 이형접합 변이 관련 질환은 단독 혈뇨에서 진행성 콩팥병까지 표현형이 다양하여 "양성 가족성 혈뇨"로 단정하지 않음; 가족력·알부민뇨·콩팥기능을 확인하며 필요 시 COL4A3/COL4A4/COL4A5 유전자검사를 고려
+* 유전성 신증 : Alport 증후군, 얇은기저막병(thin basement membrane disease). COL4A3/COL4A4 이형접합 변이 관련 질환은 단독 혈뇨에서 진행성 콩팥병까지 표현형이 다양하여 "양성 가족성 혈뇨"로 단정하지 않음; 가족력·알부민뇨·콩팥기능을 확인하며 필요시 COL4A3/COL4A4/COL4A5 유전자검사를 고려
 
 #### <mark style="color:$primary;">비사구체성 혈뇨 (Non-glomerular hematuria)</mark>
 
@@ -251,7 +251,7 @@ flowchart TD
 
 * **무증상 육안혈뇨** : 신장·방광 초음파를 권고함(강한 권고, 근거 수준 낮음)
 * **원인이 밝혀지지 않은 지속 무증상 현미경적 혈뇨** : 신장·방광 초음파를 고려할 수 있음(조건부 권고, 근거 수준 낮음)
-* 초음파는 양쪽 신장과 방광을 모두 평가함. 결석, 선천 신·요로기형, 낭성콩팥병, 종양, 수신증 및 필요 시 도플러로 호두까기증후군 등을 확인
+* 초음파는 양쪽 신장과 방광을 모두 평가함. 결석, 선천 신·요로기형, 낭성콩팥병, 종양, 수신증 및 필요시 도플러로 호두까기증후군 등을 확인
 * 방사선 노출을 고려하여 CT를 일차검사로 사용하지 않음. 초음파로 진단되지 않는 결석, 반복 육안혈뇨 또는 종양·구조 이상이 의심되는 선택된 환자에서 전문가 판단으로 CT/MR을 고려
 
 #### <mark style="color:$primary;">신장조직검사·방광경 및 치료</mark>
@@ -322,7 +322,7 @@ flowchart TD
 
 ***
 
-### 질병코드
+## <mark style="color:red;">질병코드</mark>
 
 <table><thead><tr><th>KCD-9</th><th>질병명</th></tr></thead><tbody>
 <tr><td><mark style="color:red;">R31.0</mark></td><td>육안적 혈뇨 Gross hematuria</td></tr>
@@ -363,7 +363,7 @@ flowchart TD
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * 이 장은 원인 평가·의뢰를 다루며 개별 약제 처방례는 제시하지 않음. 원인 질환별 치료는 해당 장을 참조함
-* 질병코드 확인 : KCD9_251216.xlsx, 「상병분류기호(전체)」 및 「상병분류기호(완전코드)」의 R31·R310·R311·R318 대조
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 

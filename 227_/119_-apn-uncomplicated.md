@@ -8,7 +8,7 @@
 * 경증부터 중증(패혈증)까지 다양한 수준의 임상 증상 발생
 * 발생률 : 국내 건강보험 자료(2010\~2014)에서 연평균 39.1례/10,000명(여성 약 71.3례, 남성 약 6.5례); 해당 기간의 진단·청구 자료에 근거한 수치로 현재 발생률과 동일시하지 않음
   * 같은 연구에서 12개월 내 재발률 15.8%(남성 13.1%, 여성 16.1%). 재원 중 사망은 전체 신우신염 발생 1,000건당 0.6건(입원 환자만을 분모로 한 수치가 아님); 패혈증이 주진단인 중증 사례가 누락되었을 가능성 있음
-* 합병증 : 신/신주위 농양(renal/perinephric abscess), 기종성 신우신염(emphysematous PN, 특히 당뇨병 환자), 패혈증·패혈성 쇼크, 급성신손상(AKI), 반복 감염에 역류·폐쇄 등 요로 이상이 동반되면 콩팥 반흔·만성콩팥병 위험 증가, 만성 폐쇄 동반 시 황색육아종성 신우신염(xanthogranulomatous PN)
+* 합병증 : 신/신주위 농양(renal/perinephric abscess), 기종성 신우신염(emphysematous PN, 특히 당뇨병 환자), 패혈증·패혈성 쇼크, 급성콩팥손상(AKI), 반복 감염에 역류·폐쇄 등 요로 이상이 동반되면 콩팥 반흔·만성콩팥병 위험 증가, 만성 폐쇄 동반 시 황색육아종성 신우신염(xanthogranulomatous PN)
 * 본 챕터는 요로의 구조적·기능적 이상, 요로 폐쇄, 유치 도뇨관, 최근 요로기구 사용, 면역저하, 임신 등이 없는 성인의 급성 신우신염을 중심으로 기술함; 남성·고령·당뇨병은 그 자체만으로 일률적으로 complicated로 분류하기보다, 전립선 침범 가능성·요로 이상·중증도·내성균 위험을 함께 평가. 이 장의 Uncomplicated는 전통적인 임상 범위를 뜻함. **IDSA 2025에서는 신우신염 자체를 방광 밖으로 진행한 cUTI로 분류**하며, EAU 2026에서는 전신 요로감염으로 분류함. 기저 위험인자 유무와 감염의 범위를 구분하여 기술함
 
 **2025 요로감염 항생제 사용 지침 분류 체계(2026 배포본)** \[질병청]
@@ -85,7 +85,7 @@ _\*전신 요로감염에는 신우신염 외에 급성 전립선염·요로패�
   * 국내 2026 요로감염 항생제 적정사용 실무지침은 전신 발열 동반 시 혈액배양을 제시함. 안정적인 외래 환자에서의 시행 여부는 발열·중증도와 결과가 치료 선택에 미칠 영향을 고려해 판단
 * 영상 검사 : 첫 비중증 발병이며 요로 이상 위험이 낮고 치료에 잘 반응하면 CT를 일률적으로 시행하지 않음. 결석 병력, 신기능 저하, 높은 소변 pH, 요폐·수신증/폐쇄 의심, 중증 감염에서는 초기 영상 검사를 시행
   * 초음파로 수신증·요폐 등을 우선 평가할 수 있으나 정상 초음파만으로 요관결석·농양을 완전히 배제하지 못함. EAU 2026 전신 UTI 절은 초기 초음파를 보다 적극적으로 권고함
-  * 악화 시 즉시, 적절한 치료에도 48\~72시간 내 전반적 호전이 없으면 CT 등 추가 검사. 결석은 비조영 CT, 신실질 합병증·신/신주위 농양은 조영증강 CT가 유용; 임신은 초음파 우선, 추가 검사 필요 시 MRI 등을 전문의와 결정 (☞ [콩팥질환의 진단](109_-kidneydz.md))
+  * 악화 시 즉시, 적절한 치료에도 48\~72시간 내 전반적 호전이 없으면 CT 등 추가 검사. 결석은 비조영 CT, 신실질 합병증·신/신주위 농양은 조영증강 CT가 유용; 임신은 초음파 우선, 추가 검사 필요시 MRI 등을 전문의와 결정 (☞ [콩팥질환의 진단](109_-kidneydz.md))
 
 {% hint style="info" %}
 **중증도 선별** : 활력징후, 의식 상태 및 장기 기능 이상을 종합적으로 평가. qSOFA(의식 변화, 수축기 혈압 ≤100 ㎜Hg, 호흡수 ≥22회/분 중 각 1점)는 중증 감염 환자의 위험도 평가에 참고할 수 있으나, 패혈증 선별·진단을 위한 단독 도구로 사용하지 않음. 가능하면 [SOFA 점수](https://www.mdcalc.com/calc/691/sequential-organ-failure-assessment-sofa-score)의 정식 평가를 함께 고려.
@@ -109,13 +109,13 @@ graph TD
     Q1 -- "예" --> Admit1["즉각 평가·입원/정주 치료 - 폐쇄 시 응급 배액 - 이전 배양·기관 감수성에 맞춰 항생제 선택"]
     Q1 -- "아니오" --> Q2{"안정적·경구 복용 가능 - 폐쇄 등 긴급 위험 없음 - 유효한 항생제·추적 가능?"}
     Q2 -- "예" --> OP["외래 치료 - 내성 위험·과거 배양을 반영한 - 경구 항생제"]
-    Q2 -- "아니오" --> Admit2["당일 평가·입원 고려 - 필요 시 정주 치료 후 경구 전환"]
+    Q2 -- "아니오" --> Admit2["당일 평가·입원 고려 - 필요시 정주 치료 후 경구 전환"]
     OP --> FU["48시간 내 호전 시작·배양 결과 확인"]
     Admit1 --> FU
     Admit2 --> FU
     FU --> Q3{"임상적으로 호전?"}
     Q3 -- "예" --> Complete(["배양 결과로 표적치료 - 유효 치료 첫날부터 기간 산정 - FQ 5~7일 / 기타 통상 7일* - 남성·임신·전립선염 등 별도 평가"])
-    Q3 -- "아니오" --> Image["당일 재평가 - 배양·내성·폐쇄·농양·다른 진단 확인 - 필요 시 CT/초음파"]
+    Q3 -- "아니오" --> Image["당일 재평가 - 배양·내성·폐쇄·농양·다른 진단 확인 - 필요시 CT/초음파"]
     Image --> Adjust(["항생제 조정·배액 - 비뇨의학과/감염내과 협진"])
 
     classDef neutral fill:#eeeeee,stroke:#888888
@@ -175,7 +175,7 @@ _\*단기요법은 효과적인 항생제 투여, 임상적 호전, 해부학적
 * **Nitrofurantoin·경구 fosfomycin·pivmecillinam은 신실질 감염의 초기 치료로 권장하지 않음.** Methenamine은 일부 재발성 하부 UTI의 예방약이며 급성 신우신염 치료제가 아님
   * 최신 예외(IDSA AMR 2026): 다른 유효 경구 대안이 없는 일부 **ESBL 생성&#x20;**_**E. coli**_ cUTI에서 초기 유효 정주 치료 후 임상적으로 호전되면 다회 경구 fosfomycin 전환을 전문의가 제한적으로 고려할 수 있음. 근거가 충분하지 않은 허가 외 선택으로, 방광염의 3 g 단회요법을 신우신염에 적용하지 않음. 정주 fosfomycin과도 구분
 
-<table data-search="false"><thead><tr><th width="170.952392578125">성분명 [상품명]</th><th width="180.47607421875">용법</th><th>비고</th></tr></thead><tbody><tr><td>ciprofloxacin<br><mark style="color:blue;"><a href="https://www.health.kr/drug/2019081900007">씨프로바이</a></mark></td><td>500 ㎎ bid ×7일</td><td>씨프로바이정 250 ㎎은 1회 2정. 선택지; 감수성이 확인되었거나 경험적 사용 시 지역/기관 내성률 ＜10%인 경우. Tizanidine 병용 금기; 퀴놀론 관련 힘줄질환 병력·중증 근무력증 등 금기 확인; 최근 12개월 내 사용력이 있으면 경험적 사용 회피; 임부·수유부 금기</td></tr><tr><td>levofloxacin</td><td>750 ㎎ qd ×5일</td><td>국내 지침 고용량 단기요법; 기관별 내성률·최근 12개월 내 사용력 확인. 제품마다 정제 규격과 허가 용법이 다르므로 처방 전 확인(크라비트정은 <a href="https://www.health.kr/drug/A11AOOOOO7622">250</a>·<a href="https://www.health.kr/drug/A11AOOOOO7621">500 ㎎</a>이며 식약처 허가사항의 신우신염 용법은 250 ㎎ qd ×10일; 아래 주석 참조)</td></tr><tr><td>TMP/SMX<br><mark style="color:blue;"><a href="https://www.health.kr/drug/A11A0500A0065">셉트린</a></mark></td><td>160/800 ㎎ bid ×7일</td><td>감수성 확인 후 표적치료 우선; 비중증·임상 호전 시 7일 고려. 국내 셉트린정은 TMP/SMX 80/400 ㎎/정이므로 1회 2정; 임부·수유부 금기</td></tr><tr><td>cefpodoxime<br><mark style="color:blue;"><a href="https://www.health.kr/drug/A11A0100A0334">바난</a></mark></td><td>200 ㎎ bid, 식후 ×7일</td><td>대안(국내 2026 지침; EAU는 10일); 배양 결과에 따른 표적치료 시 사용 우선, 경험적 단독요법은 신중히. 정제는 식후 복용</td></tr><tr><td>amoxicillin<br>/clavulanate<br><mark style="color:blue;"><a href="https://www.health.kr/drug/A11A1130A0289">오구멘틴</a></mark></td><td>625 ㎎(500/125 ㎎) tid ×7일</td><td>경험적 단독 요법으로는 권장되지 않음; 감수성 확인 후 표적 치료로 사용(비-ESBL 감염에서 고려); 기존 amox/clav 관련 황달·간기능 장애 병력은 금기</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="170.952392578125">성분명 [상품명]</th><th width="180.47607421875">용법</th><th>비고</th></tr></thead><tbody><tr><td>ciprofloxacin<br><mark style="color:blue;"><a href="https://health.kr/drug/2016040100009">베아신</a></mark></td><td>500 ㎎ bid ×7일</td><td>베아신정 500 ㎎은 1회 1정. 선택지; 감수성이 확인되었거나 경험적 사용 시 지역/기관 내성률 ＜10%인 경우. Tizanidine 병용 금기; 퀴놀론 관련 힘줄질환 병력·중증 근무력증 등 금기 확인; 최근 12개월 내 사용력이 있으면 경험적 사용 회피; 임부·수유부 금기</td></tr><tr><td>levofloxacin</td><td>750 ㎎ qd ×5일</td><td>국내 지침 고용량 단기요법; 기관별 내성률·최근 12개월 내 사용력 확인. 제품마다 정제 규격과 허가 용법이 다르므로 처방 전 확인(크라비트정은 <a href="https://www.health.kr/drug/A11AOOOOO7622">250</a>·<a href="https://www.health.kr/drug/A11AOOOOO7621">500 ㎎</a>이며 식약처 허가사항의 신우신염 용법은 250 ㎎ qd ×10일; 아래 주석 참조)</td></tr><tr><td>TMP/SMX<br><mark style="color:blue;"><a href="https://www.health.kr/drug/A11A0500A0065">셉트린</a></mark></td><td>160/800 ㎎ bid ×7일</td><td>감수성 확인 후 표적치료 우선; 비중증·임상 호전 시 7일 고려. 국내 셉트린정은 TMP/SMX 80/400 ㎎/정이므로 1회 2정; 임부·수유부 금기</td></tr><tr><td>cefpodoxime<br><mark style="color:blue;"><a href="https://www.health.kr/drug/A11A0100A0334">바난</a></mark></td><td>200 ㎎ bid, 식후 ×7일</td><td>대안(국내 2026 지침; EAU는 10일); 배양 결과에 따른 표적치료 시 사용 우선, 경험적 단독요법은 신중히. 정제는 식후 복용</td></tr><tr><td>amoxicillin<br>/clavulanate<br><mark style="color:blue;"><a href="https://www.health.kr/drug/A11A1130A0289">오구멘틴</a></mark></td><td>625 ㎎(500/125 ㎎) tid ×7일</td><td>경험적 단독 요법으로는 권장되지 않음; 감수성 확인 후 표적 치료로 사용(비-ESBL 감염에서 고려); 기존 amox/clav 관련 황달·간기능 장애 병력은 금기</td></tr></tbody></table>
 
 ✽경구 표의 기간은 비임신 성인 여성의 비중증 감염에서 임상적 호전이 확인된 경우를 중심으로 함. 남성·임신·전립선염·농양 등의 예외는 「치료 방침」을 따름.
 
@@ -193,7 +193,7 @@ _✽본 챕터의 7일 요법은 국내 2026 지침에 따른 선택임. 모든 
 
 <mark style="color:cyan;">**정주(입원) - 중등도\~중증**</mark>
 
-<table data-search="false"><thead><tr><th width="226">성분명</th><th width="150">용법</th><th>비고</th></tr></thead><tbody><tr><td>ceftriaxone <mark style="color:blue;"><a href="https://www.health.kr/drug/2018031900021">트리악손</a></mark></td><td>2 g IV qd</td><td>신장애 단독에서는 보통 감량 불필요; 중증 신·간장애 동반 시 별도 평가</td></tr><tr><td>cefotaxime <mark style="color:blue;"><a href="https://www.health.kr/drug/A11A0740A0282">크라포란</a></mark></td><td>1~2 g IV q8h</td><td>1차 선택</td></tr><tr><td>cefepime <mark style="color:blue;"><a href="https://www.health.kr/drug/A11A0930A0459">보령맥스핌</a></mark></td><td>1~<a href="https://health.kr/drug/A11A0930A0460">2 g</a> IV q8~12h<br>중증·녹농균 감염: 2 g IV q8h</td><td>AmpC 위험균(<em>Enterobacter cloacae</em> complex, <em>Citrobacter freundii</em> 등) 의심 시 고려; ESBL 생성균으로 확인되면 회피</td></tr><tr><td>piperacillin/tazobactam<br><mark style="color:blue;"><a href="https://www.health.kr/drug/2012070400002">타조신</a></mark></td><td>4.5 g IV q6~8h</td><td>기관 감수성·중증도에 따라 선택; ESBL 감염에서는 감수성이 확인된 비중증·비균혈증 환자의 대안으로 제한(IDSA AMR 2026); 중증 또는 균혈증이면 회피</td></tr><tr><td>ciprofloxacin</td><td>400 ㎎ IV q12h</td><td>기관별 내성률이 낮고 12개월 내 fluoroquinolone 사용력이 없는 경우, 임부·수유부 금기</td></tr><tr><td>amikacin</td><td>15 ㎎/㎏ IV qd</td><td>대안; older aminoglycoside로 1차 옵션보다 후순위(IDSA 2025), ESBL 등 다제내성 의심 시 감수성 확인 후 사용, 신독성·이독성 주의. qd 요법은 신기능·체중·혈중농도(TDM)에 따른 기관 프로토콜로 적용</td></tr><tr><td>ertapenem</td><td>1 g IV qd</td><td>ESBL 감염 등에서 감수성·중증도에 따라 선택; 녹농균에는 효과 없음. 중환자·저알부민혈증에서는 meropenem 등을 우선 고려</td></tr><tr><td>meropenem</td><td>1 g IV q8h</td><td>중증·패혈증, ESBL 위험 또는 녹농균 치료 필요 시 감수성에 따라 선택. 내성균·중증 감염에서는 연장 주입 등 병원 프로토콜 적용; 결과 확인 후 치료 범위 축소</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="226">성분명</th><th width="150">용법</th><th>비고</th></tr></thead><tbody><tr><td>ceftriaxone <mark style="color:blue;"><a href="https://www.health.kr/drug/2018031900021">트리악손</a></mark></td><td>2 g IV qd</td><td>신장애 단독에서는 보통 감량 불필요; 중증 신·간장애 동반 시 별도 평가</td></tr><tr><td>cefotaxime <mark style="color:blue;"><a href="https://www.health.kr/drug/A11A0740A0282">크라포란</a></mark></td><td>1~2 g IV q8h</td><td>1차 선택</td></tr><tr><td>cefepime <mark style="color:blue;"><a href="https://www.health.kr/drug/A11A0930A0459">보령맥스핌</a></mark></td><td>1~<a href="https://health.kr/drug/A11A0930A0460">2 g</a> IV q8~12h<br>중증·녹농균 감염: 2 g IV q8h</td><td>AmpC 위험균(<em>Enterobacter cloacae</em> complex, <em>Citrobacter freundii</em> 등) 의심 시 고려; ESBL 생성균으로 확인되면 회피</td></tr><tr><td>piperacillin/tazobactam<br><mark style="color:blue;"><a href="https://www.health.kr/drug/2012070400002">타조신</a></mark></td><td>4.5 g IV q6~8h</td><td>기관 감수성·중증도에 따라 선택; ESBL 감염에서는 감수성이 확인된 비중증·비균혈증 환자의 대안으로 제한(IDSA AMR 2026); 중증 또는 균혈증이면 회피</td></tr><tr><td>ciprofloxacin</td><td>400 ㎎ IV q12h</td><td>기관별 내성률이 낮고 12개월 내 fluoroquinolone 사용력이 없는 경우, 임부·수유부 금기</td></tr><tr><td>amikacin</td><td>15 ㎎/㎏ IV qd</td><td>대안; older aminoglycoside로 1차 옵션보다 후순위(IDSA 2025), ESBL 등 다제내성 의심 시 감수성 확인 후 사용, 신독성·이독성 주의. qd 요법은 신기능·체중·혈중농도(TDM)에 따른 기관 프로토콜로 적용</td></tr><tr><td>ertapenem</td><td>1 g IV qd</td><td>ESBL 감염 등에서 감수성·중증도에 따라 선택; 녹농균에는 효과 없음. 중환자·저알부민혈증에서는 meropenem 등을 우선 고려</td></tr><tr><td>meropenem</td><td>1 g IV q8h</td><td>중증·패혈증, ESBL 위험 또는 녹농균 치료 필요시 감수성에 따라 선택. 내성균·중증 감염에서는 연장 주입 등 병원 프로토콜 적용; 결과 확인 후 치료 범위 축소</td></tr></tbody></table>
 
 ✽표는 정상 신기능 성인 기준임. Cefepime, cefotaxime, piperacillin/tazobactam, fluoroquinolone, TMP/SMX, aminoglycoside, 대부분의 carbapenem·경구 β-lactam은 신기능에 따라 용량/간격 조정이 필요함; cefepime 신경독성과 aminoglycoside 신·이독성에 유의. Ceftriaxone은 신장애 단독 시 보통 감량하지 않으나 중증 간장애 동반 시 별도 평가
 
@@ -211,7 +211,7 @@ _✽본 챕터의 7일 요법은 국내 2026 지침에 따른 선택임. 모든 
 ### <mark style="color:orange;">치료 반응 및 추적</mark>
 
 * 외래 환자는 48\~72시간 내 진료 또는 전화로 증상·경구 섭취·배양 결과를 확인. **48시간 내 호전이 시작되지 않으면 재평가**하며, 악화는 즉시 평가
-* 단독 발열 지속만으로 항생제를 자동 변경하지 않음. 전반적 반응, 복약 여부, 감수성, 폐쇄·농양, 다른 감염원·비감염성 질환을 함께 확인; 필요 시 요배양을 다시 채취하고 영상 검사
+* 단독 발열 지속만으로 항생제를 자동 변경하지 않음. 전반적 반응, 복약 여부, 감수성, 폐쇄·농양, 다른 감염원·비감염성 질환을 함께 확인; 필요시 요배양을 다시 채취하고 영상 검사
 * 치료 종료 후 증상이 완전히 소실된 **비임신 성인**은 일률적인 요검사·요배양을 시행하지 않음. 증상 지속 또는 수주 이내 재발 시 재배양·감수성 및 요로 이상 평가. 임신부 추적은 산과 계획에 따름
 * 감염 시 혈뇨가 있었다면 치료 후 수주에 요검사로 소실 여부를 확인하고, 지속하면 혈뇨 평가 경로 적용
 
@@ -228,7 +228,7 @@ N10 급성 세뇨관-간질신장염(급성 신우신염 포함)
 
 N12 급성 또는 만성으로 명시되지 않은 세뇨관-간질신장염
 
-✽급성 신우신염으로 명시된 경우 N10, 급성·만성 여부가 명시되지 않은 경우 N12. 한국표준질병·사인분류 제9차 개정(2026년 시행) 기준; 제공된 KCD9_251216(7).xlsx의 N10·N12 항목과 대조함
+✽급성 신우신염으로 명시된 경우 N10, 급성·만성 여부가 명시되지 않은 경우 N12. 한국표준질병·사인분류 제9차 개정(2026년 시행) 기준
 
 ***
 
@@ -237,32 +237,32 @@ N12 급성 또는 만성으로 명시되지 않은 세뇨관-간질신장염
 > **처방례 1. 비중증 외래 신우신염 - ciprofloxacin 적용 조건 충족 시**
 >
 > ```
-> 씨프로바이정 250 ㎎/T  2T bid ×7일
-> 타이레놀8시간이알서방정 650 ㎎/T  2T q8h 필요시(1일 최대 6정)
+> 베아신정 500 ㎎/T  1T  bid × 7일
+> 타이레놀8시간이알서방정 650 ㎎/T  2T  q8h  필요시  (1일 최대 6T)
 > ```
 >
-> 약제 정보: [씨프로바이정 250 ㎎](https://www.health.kr/drug/2019081900007) · [타이레놀8시간이알서방정 650 ㎎](https://www.health.kr/drug/2022020300026)
+> 약제 정보: [<mark style="color:blue;">베아신정 500 ㎎</mark>](https://health.kr/drug/2016040100009) · [<mark style="color:blue;">타이레놀8시간이알서방정 650 ㎎</mark>](https://www.health.kr/drug/2022020300026)
 >
 > _✽비임신 성인 여성으로 경구 섭취와 추적이 가능하고 폐쇄·중증 위험이 낮은 경우의 예시. 원인균 감수성 확인 후 사용을 우선하며, 경험적 단독 경구 사용은 최근 12개월 내 fluoroquinolone 사용력이 없고 지역/기관 내성률 ＜10%인 경우에 한함. 해열·진통에는 acetaminophen 우선. 위 서방정 용법은 중증 간·신장애 등 금기 없는 성인 기준이며, 다른 acetaminophen 함유제와 중복 복용하지 않음_
 
 > **처방례 2. TMP/SMX 감수성 확인 후 표적치료(비임신 성인 여성, 비중증)**
 >
 > ```
-> 셉트린정 80/400 ㎎/T  2T bid ×7일
+> 셉트린정 80/400 ㎎/T  2T  bid × 7일
 > ```
 >
-> 약제 정보: [셉트린정 TMP/SMX 80/400 ㎎](https://www.health.kr/drug/A11A0500A0065)
+> 약제 정보: [<mark style="color:blue;">셉트린정 80/400 ㎎</mark>](https://www.health.kr/drug/A11A0500A0065)
 >
 > _✽감수성이 확인되고 임상 호전이 있는 경우 총 7일 치료를 고려하는 예시. 초기 유효 정주 항생제를 투여했다면 그 기간을 포함하여 산정함. 감수성 미확인 시 TMP/SMX 경험적 단독요법은 피하고 초기 유효 정주 치료를 고려함. 셉트린정 1정은 TMP/SMX 80/400 ㎎이며, 신기능·칼륨·병용약을 확인함_
 
 > **처방례 3. 배양 결과 확인 후 경구 β-lactam 표적치료(비임신 성인 여성, 비중증)**
 >
 > ```
-> 바난정 100 ㎎/T  2T bid 식후 ×5일
-> 타이레놀8시간이알서방정 650 ㎎/T  2T q8h 필요시(1일 최대 6정)
+> 바난정 100 ㎎/T  2T  bid × 5일  식후
+> 타이레놀8시간이알서방정 650 ㎎/T  2T  q8h  필요시  (1일 최대 6T)
 > ```
 >
-> 약제 정보: [바난정 100 ㎎](https://www.health.kr/drug/A11A0100A0334) · [타이레놀8시간이알서방정 650 ㎎](https://www.health.kr/drug/2022020300026)
+> 약제 정보: [<mark style="color:blue;">바난정 100 ㎎</mark>](https://www.health.kr/drug/A11A0100A0334) · [<mark style="color:blue;">타이레놀8시간이알서방정 650 ㎎</mark>](https://www.health.kr/drug/2022020300026)
 >
 > _✽원인균에 대한 cefpodoxime 감수성, 경구 섭취 및 임상 호전을 확인한 경우의 예시. 유효한 정주 항생제를 먼저 2일 투여하고 경구로 전환해 총 7일을 채우는 예시이며, 치료기간은 유효한 정주 항생제의 첫날부터 계산함. 초기부터 이 약제를 경험적 단독요법으로 사용하는 예시가 아니며, 경구 β-lactam 단기요법의 근거가 상대적으로 제한적이므로 중증도·반응에 따라 기간을 개별화(국내 지침 7일, EAU 10일). 해열·진통에는 acetaminophen을 우선 고려._
 
@@ -274,11 +274,12 @@ _✽최근 ESBL 생성균 분리력이나 패혈증 등 내성·중증 위험이
 
 * **항생제 복용** - 증상이 좋아져도 임의로 중단하거나 기간을 바꾸지 않음; 요배양 결과에 따라 약이나 기간이 조정될 수 있음을 미리 안내(결과가 나오면 표적 치료로 전환)
 * **48시간 내 호전 확인** - 적절히 치료되어도 발열은 72시간까지 지속될 수 있으나, 48시간 내 전반적 호전이 시작되지 않으면 연락; 48\~72시간에도 호전이 없으면 배양·감수성 재확인과 영상 검사 등 재평가
-* **ciprofloxacin, levofloxacin** - 제산제와 철·아연·칼슘 보충제의 동시 복용을 피하고 간격 확인; 힘줄 통증·부종, 저림은 중단하고 즉시 상담
+* **ciprofloxacin** <mark style="color:blue;">\[베아신]</mark>**, levofloxacin** <mark style="color:blue;">\[크라비트]</mark> - 제산제와 철·아연·칼슘 보충제의 동시 복용을 피하고 간격 확인; 힘줄 통증·부종, 저림은 중단하고 즉시 상담
   * ciprofloxacin은 tizanidine과 병용 금기, ketoprofen 등 NSAID 병용 금기 확인
-* **TMP/SMX** - 신기능과 칼륨 상승 위험(특히 ACEI·ARB·spironolactone 병용), warfarin 상호작용 확인; 새 발진은 점막 병변이 없어도 중단하고 신속히 평가, 발열·점막 병변 동반 시 즉시 평가
+* **TMP/SMX** <mark style="color:blue;">\[셉트린]</mark> - 신기능과 칼륨 상승 위험(특히 ACEI·ARB·spironolactone 병용), warfarin 상호작용 확인; 새 발진은 점막 병변이 없어도 중단하고 신속히 평가, 발열·점막 병변 동반 시 즉시 평가
+* **cefpodoxime** <mark style="color:blue;">\[바난]</mark> - 식후 복용; 제산제·위산 억제제와 함께 복용하면 흡수 감소
 * **알레르기** - 항생제 복용 중 호흡곤란·얼굴 부종·심한 발진은 중단하고 즉시 진료
-* **진통·해열제** - acetaminophen 우선(제품별 금기 확인); 서방정은 부수거나 씹지 않고 다른 acetaminophen 함유제와 중복 복용하지 않음
+* **진통·해열제** - acetaminophen <mark style="color:blue;">\[타이레놀8시간이알]</mark> 우선(제품별 금기 확인); 서방정은 부수거나 씹지 않고 다른 acetaminophen 함유제와 중복 복용하지 않음
   * 탈수·저혈압·AKI·중증 패혈증에서는 신기능 악화 위험으로 NSAID를 피하거나 신중히 사용
 * **재진 기준**
   * 오한, 혈압 저하, 의식 변화 등 패혈증 의심 증상은 즉시 응급실; 언제든 증상이 악화되면 즉시 진료
@@ -304,7 +305,7 @@ _✽최근 ESBL 생성균 분리력이나 패혈증 등 내성·중증 위험이
 
 * 식품의약품안전처. 의약품안전나라 - 국내 제품별 적응증·용법·금기 및 허가 상태. 크라비트정의 250 ㎎ qd ×10일 허가 용법과 지침의 750 ㎎ qd ×5일을 구분; acetaminophen 서방정의 8시간 간격·1일 최대 6정 확인. [https://nedrug.mfds.go.kr/index](https://nedrug.mfds.go.kr/index)
 * 질병관리청 2026 실무지침의 국내 항생제 급여 관련 설명 - 국소 요로감염에서 ciprofloxacin 1차 사용 제한을 신우신염에 동일하게 적용하는 것으로 오해하지 않음.
-* 건강보험심사평가원 상병마스터. 한국표준질병·사인분류 제9차 개정 반영 자료(2026년 시행) - 제공된 KCD9_251216(7).xlsx의 N10·N12 항목 확인.
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 _임상 근거·주요 제품 허가사항 확인일: 2026-10-28. JAMA cUTI 요약 및 IDSA 2025 치료 원칙 추가 검토·보완일: 2026-11-11._
 

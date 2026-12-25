@@ -30,7 +30,7 @@
 <mark style="color:$danger;">**즉각 조치**</mark>
 
 * 저혈압, 의식 저하, 심한 오한·전신 쇠약 등 중증 감염 소견 → 패혈증을 포함한 전신 요로감염 평가 및 응급 처치; 소변배양 양성만으로 감염원을 요로로 단정하지 않음  <mark style="color:$danger;">[응급]</mark>
-* 발열·오한과 함께 요로 폐쇄가 의심되거나 무뇨가 발생 → 감염성 폐쇄 가능성; 응급 비뇨의학과 평가 및 필요 시 배액  <mark style="color:$danger;">[응급]</mark>
+* 발열·오한과 함께 요로 폐쇄가 의심되거나 무뇨가 발생 → 감염성 폐쇄 가능성; 응급 비뇨의학과 평가 및 필요시 배액  <mark style="color:$danger;">[응급]</mark>
 * 임신부의 발열·옆구리 통증·늑척추각 압통 또는 조기진통 징후 → 신우신염 및 산과적 합병증 평가를 위해 즉시 의뢰  <mark style="color:$danger;">[응급]</mark>
 
 <mark style="color:$warning;">**당일~수일 내 평가**</mark>
@@ -83,7 +83,7 @@ flowchart TD
     B -- "없음" --> D{"임신 또는 요로 점막 손상 시술 예정?"}
     D -- "아니오" --> E(["일반적으로 치료·추가 배양 불필요 / 이식 직후·고위험 면역저하는 전문팀 협의"])
     D -- "예" --> F{"적절한 검체·균종·균수 기준 충족?"}
-    F -- "아니오" --> G(["오염·낮은 균수 해석 및 필요 시 재채취 / 임신 중 GBS는 분만 예방 계획에 기록"])
+    F -- "아니오" --> G(["오염·낮은 균수 해석 및 필요시 재채취 / 임신 중 GBS는 분만 예방 계획에 기록"])
     F -- "예" --> H{"임신부?"}
     H -- "예" --> I(["배양 기반 표적 항균제 5~7일 / fosfomycin은 단회요법 가능"])
     H -- "아니오" --> J(["시술 전 배양 기반 표적 항균제 / 30~60분 전 시작, 일반적으로 총 1~2회"])
@@ -178,6 +178,12 @@ flowchart TD
 
 ***
 
+## <mark style="color:red;">질병코드</mark>
+
+* R82.7 요의 미생물학적 검사상 이상소견 Abnormal findings on microbiological examination of urine
+
+***
+
 ## <mark style="color:purple;">처방례</mark>
 
 > **처방례 1. 임신부 ASB, cephalexin 감수성 확인**
@@ -186,46 +192,29 @@ flowchart TD
 > 팔렉신캡슐 500 ㎎/C  1C  qid × 5일
 > ```
 >
-> 약제 정보: [팔렉신캡슐·500 ㎎](https://health.kr/drug/A11A0570A0301)
+> 약제 정보: [<mark style="color:blue;">팔렉신캡슐 500 ㎎</mark>](https://health.kr/drug/A11A0570A0301)
 >
 > _✽배양·감수성 결과에 근거한 ACOG 지침 용법; 국내 팔렉신의 경한 요로감염 허가 용법은 500 ㎎ bid이므로 구분. 신기능 저하 시 조정_
 
 > **처방례 2. 임신부, 1삼분기, 적절한 대안이 없는 경우**
 >
 > ```
-> 보령니트로푸란토인캡슐 50 ㎎/C  1C  qid × 5~7일
-> ※ 식후 및 취침 시 복용
+> 보령니트로푸란토인캡슐 50 ㎎/C  1C  qid × 5~7일  식후·취침 시
 > ```
 >
-> 약제 정보: [보령니트로푸란토인캡슐·50 ㎎](https://health.kr/drug/2018032600010)
+> 약제 정보: [<mark style="color:blue;">보령니트로푸란토인캡슐 50 ㎎</mark>](https://health.kr/drug/2018032600010)
 >
-> _✽대안이 없을 때 1삼분기에도 사용 가능; G6PD 결핍, 국내 허가사항상 CrCl ＜60 ㎖/min, 임신 38~42주·분만 또는 출산 시에는 금기_
+> _✽대안이 없을 때 1삼분기에도 사용 가능; G6PD 결핍, 국내 허가사항상 CrCl ＜60 ㎖/min, 임신 38\~42주·분만 또는 출산 시에는 금기_
 
-> **처방례 3. 침습적 비뇨기과 시술(경요도 전립선절제술 등) 예정**
+> **처방례 3. 임신부 ASB, fosfomycin 감수성 확인 시 단회요법**
 >
 > ```
-> 배양·감수성 결과에 기반한 표적 항균제를 시술 30~60분 전 단회 투여
-> (필요하면 시술 종류와 기관 지침에 따라 2회째 투여)
+> 모누롤산 8 g/포(포스포마이신 3 g)  1포  1회  공복
 > ```
 >
-> _✽약제와 투여경로는 배양·감수성 결과, 시술 종류 및 기관별 예방적 항균제 지침에 따라 결정_
-
-> **처방례 4. 임신부 ASB, fosfomycin 감수성 확인 시 단회요법**
+> 약제 정보: [<mark style="color:blue;">모누롤산 3 g(역가)/포</mark>](https://health.kr/drug/A11ACCCCC0199)
 >
-> ```
-> 모누롤산 8 g/포 (포스포마이신으로서 3 g)  1포  1회 복용
-> ※ 물 반 컵에 녹여 공복(식사 전 2~3시간)에 복용; 가능하면 취침 전 배뇨 후 복용
-> ```
->
-> 약제 정보: [모누롤산·포스포마이신 3 g/포](https://health.kr/drug/A11ACCCCC0199)
->
-> _✽물에 녹여 공복에 복용. ESBL 관련 근거는 주로 E. coli에 해당하며 다른 그람음성균에 일률 적용하지 않음. 신우신염 의심, CrCl ≤10 ㎖/min 또는 혈액투석 시 사용하지 않음_
-
-***
-
-### 질병코드
-
-<mark style="color:red;">R82.7 요의 미생물학적 검사상 이상소견 Abnormal findings on microbiological examination of urine</mark>
+> _✽물 반 컵에 녹여 공복(식사 전 2\~3시간)에, 가능하면 취침 전 배뇨 후 복용. ESBL 관련 근거는 주로 E. coli에 해당하며 다른 그람음성균에 일률 적용하지 않음. 신우신염 의심, CrCl ≤10 ㎖/min 또는 혈액투석 시 사용하지 않음_
 
 ***
 
@@ -235,11 +224,12 @@ flowchart TD
   * 요배양 결과만으로 처방하지 않고 배뇨통·빈뇨·절박뇨·치골상부 압통 등 증상 유무를 먼저 확인; 탁한 소변이나 냄새만으로는 항생제가 필요하지 않음
 * **임신부 치료** - 증상이 없어도 처방 기간(보통 5\~7일, fosfomycin은 단회)을 끝까지 복용; 1삼분기에는 β-lactam 계열(cephalexin, amoxicillin/clavulanate) 우선, nitrofurantoin은 적절한 대안이 없을 때 사용
   * 치료 후 반복 선별검사의 이득은 근거가 불충분하므로 산과 추적 계획을 개별화; 증상성 방광염에서 치료 1\~2주 후 재배양을 고려하는 권고와 구분
-* **nitrofurantoin** - 식후 및 취침 시 복용; 국내 50 ㎎ 캡슐을 임의로 1일 2회 요법으로 바꾸지 않음
+* **cephalexin** <mark style="color:blue;">\[팔렉신]</mark> - 1일 4회, 처방 기간까지 복용; 페니실린·세팔로스포린 알레르기 확인; 신기능 저하 시 용량 조절
+* **nitrofurantoin** <mark style="color:blue;">\[보령니트로푸란토인]</mark> - 식후 및 취침 시 복용; 국내 50 ㎎ 캡슐을 임의로 1일 2회 요법으로 바꾸지 않음
   * **금기** : 임신 38\~42주·분만 또는 출산 시, CrCl ＜60 ㎖/min, G6PD 결핍
   * 새 호흡곤란·기침, 황달, 손발 저림은 중단하고 신속히 평가; 갈색 소변은 약물에 의한 정상 변화일 수 있음
-* **fosfomycin** - 물 반 컵에 녹여 공복에 복용; metoclopramide 등 위장관 운동촉진제는 약효를 낮출 수 있어 병용 확인
-* **TMP/SMX** - 국내 허가상 임부·임신 가능성이 있는 여성·수유부에 금기
+* **fosfomycin** <mark style="color:blue;">\[모누롤산]</mark> - 물 반 컵에 녹여 공복에 복용; metoclopramide 등 위장관 운동촉진제는 약효를 낮출 수 있어 병용 확인
+* **TMP/SMX** <mark style="color:blue;">\[셉트린]</mark> - 국내 허가상 임부·임신 가능성이 있는 여성·수유부에 금기
 * **재진 기준**
   * 발열·옆구리 통증·오한(신우신염 의심)은 당일 진료; 임신부이거나 의식 변화·저혈압·요폐/무뇨가 동반되면 즉시 응급 평가
   * 임신부의 잦은 배 뭉침·조기진통 징후는 즉시 산과 평가
@@ -254,10 +244,10 @@ flowchart TD
 * Nicolle LE, et al. IDSA Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update.
   [공식 지침](https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/)
 
-* EAU. Guidelines on Urological Infections. 2026. — ASB 진단·비치료군, 결석·전립선 평가, 기구 삽입·교환 및 임신부 치료.
+* EAU. Guidelines on Urological Infections. 2026. - ASB 진단·비치료군, 결석·전립선 평가, 기구 삽입·교환 및 임신부 치료.
   [공식 지침](https://uroweb.org/guidelines/urological-infections/chapter/the-guideline)
 
-* EAU. Guidelines on Urolithiasis. 2026. — 감염성 폐쇄의 응급 배액 및 고위험 경피적 신결석 제거술 전 항균제 전략.
+* EAU. Guidelines on Urolithiasis. 2026. - 감염성 폐쇄의 응급 배액 및 고위험 경피적 신결석 제거술 전 항균제 전략.
   [공식 지침](https://uroweb.org/guidelines/urolithiasis/chapter/guidelines)
 
 * ACOG. Urinary Tract Infections in Pregnant Individuals. Clinical Consensus No. 4. 2023.
@@ -266,27 +256,27 @@ flowchart TD
 * ACOG. Prevention of Group B Streptococcal Early-Onset Disease in Newborns. Committee Opinion No. 797. 2020.
   [공식 권고문](https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2020/02/prevention-of-group-b-streptococcal-early-onset-disease-in-newborns)
 
-* USPSTF. Asymptomatic Bacteriuria in Adults: Screening. 2019. — 산전 선별 시점 참고; GBS 산전 치료 기준은 ACOG 2020·2023 적용.
+* USPSTF. Asymptomatic Bacteriuria in Adults: Screening. 2019. - 산전 선별 시점 참고; GBS 산전 치료 기준은 ACOG 2020·2023 적용.
   [공식 권고문](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/asymptomatic-bacteriuria-in-adults-screening)
 
-* IDSA. Guidance on the Treatment of Antimicrobial Resistant Gram-Negative Infections. 2026-07-30. — 경구 fosfomycin의 ESBL 생성 E. coli 관련 근거 및 다른 그람음성균에 대한 제한.
+* IDSA. Guidance on the Treatment of Antimicrobial Resistant Gram-Negative Infections. 2026-07-30. - 경구 fosfomycin의 ESBL 생성 E. coli 관련 근거 및 다른 그람음성균에 대한 제한.
   [공식 지침](https://www.idsociety.org/practice-guideline/amr-guidance/)
 
-* CDC. Guideline for Prevention of Catheter-Associated Urinary Tract Infections: Summary of Recommendations. — 도뇨관 관리와 배양 검체 채취.
+* CDC. Guideline for Prevention of Catheter-Associated Urinary Tract Infections: Summary of Recommendations. - 도뇨관 관리와 배양 검체 채취.
   [공식 권고문](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html)
 
-* 질병관리청·대한항균요법학회. 2025 요로감염 항생제 사용 지침(2026 배포본: 요로감염 항생제 적정사용을 위한 실무지침). — 국내 ASB 비치료 원칙과 예외. 일반 요로감염 용량표와 국내 제품별 허가사항이 다른 경우를 구분함.
+* 질병관리청·대한항균요법학회. 2025 요로감염 항생제 사용 지침(2026 배포본: 요로감염 항생제 적정사용을 위한 실무지침). - 국내 ASB 비치료 원칙과 예외. 일반 요로감염 용량표와 국내 제품별 허가사항이 다른 경우를 구분함.
   [공식 지침](https://www.kdca.go.kr/bbs/kdca/263/307010/download.do)
 
-* First-Trimester Antibiotic Use for Urinary Tract Infection and Risk of Congenital Malformations. JAMA Netw Open. 2025;8:e2519544. — 임신 초기 관찰연구; 인과관계 확정 근거와 구분.
+* First-Trimester Antibiotic Use for Urinary Tract Infection and Risk of Congenital Malformations. JAMA Netw Open. 2025;8:e2519544. - 임신 초기 관찰연구; 인과관계 확정 근거와 구분.
   [https://doi.org/10.1001/jamanetworkopen.2025.19544](https://doi.org/10.1001/jamanetworkopen.2025.19544)
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* 식품의약품안전처. 의약품안전나라 — 보령니트로푸란토인캡슐, 모누롤산, 팔렉신캡슐, 셉트린정 등 국내 제품별 적응증·용법·금기 확인. 지침상의 권고와 국내 허가사항을 구분함.
+* 식품의약품안전처. 의약품안전나라 - 보령니트로푸란토인캡슐, 모누롤산, 팔렉신캡슐, 셉트린정 등 국내 제품별 적응증·용법·금기 확인. 지침상의 권고와 국내 허가사항을 구분함.
   [https://nedrug.mfds.go.kr/index](https://nedrug.mfds.go.kr/index)
 
-* 국내 제조사 공개 제품정보·설명서 — 팔렉신캡슐 500 ㎎의 경한 요로감염 1일 2회 용법과 지침상의 임신부 용법을 대조.
+* 국내 제조사 공개 제품정보·설명서 - 팔렉신캡슐 500 ㎎의 경한 요로감염 1일 2회 용법과 지침상의 임신부 용법을 대조.
 
 <mark style="color:$info;">임상 근거 및 공개 품목정보 확인 기준일: 2026-10-27.</mark>
 

@@ -47,7 +47,7 @@
 
 ## <mark style="color:green;">임상 양상</mark>
 
-* 상부 UTI를 시사하는 소견 : 발열·오한, 옆구리 통증/늑골척추각 압통, 오심·구토; 고령자·면역저하 환자는 발열이 뚜렷하지 않을 수 있음
+* 상부 UTI를 시사하는 소견 : 발열·오한, 옆구리 통증/늑골척추각 압통, 구역·구토; 고령자·면역저하 환자는 발열이 뚜렷하지 않을 수 있음
 * 하부 UTI 증상 : 배뇨통, 치골 상부 압통, 혈뇨, 빈뇨, 야간뇨, 절박뇨, 잔뇨감, 요실금, 요도 통증, 하복부 통증, 요통, 성교통
 * 혈뇨가 동반될 수 있음; 소변 악취·혼탁뇨만으로 UTI를 진단하거나 배양 검사를 시행하지 않음
 * 인지 장애가 있는 환자는 증상 호소가 정확하지 않을 수 있음. 고령자에서 섬망·전신 쇠약이 나타날 수 있으나 UTI에 특이적이지 않으므로, 새로 발생한 국소 요로 증상이나 전신 감염 징후가 없다면 다른 원인을 우선 평가함 (☞ ≥65세 알고리듬)
@@ -58,13 +58,13 @@
 
 * 저혈압·빈호흡·의식 저하 등 장기 기능장애 또는 쇼크 의심; NEWS2 고위험군·qSOFA ≥2는 경고 신호이며 점수가 낮아도 패혈증을 배제하지 않음  <mark style="color:$danger;">[응급]</mark>
 * 감염과 요로 폐쇄의 동반 의심(예: 발열·옆구리 통증 + 결석/수신증) → 항균제와 함께 긴급 요로 감압 평가  <mark style="color:$danger;">[응급]</mark>
-* 급성 요폐·무뇨, 혈괴에 의한 배뇨 곤란 또는 급성 신손상 의심  <mark style="color:$danger;">[응급]</mark>
+* 급성 요폐·무뇨, 혈괴에 의한 배뇨 곤란 또는 급성콩팥손상 의심  <mark style="color:$danger;">[응급]</mark>
 * 임신 중 발열·오한·옆구리 통증 등 신우신염 의심 → 즉시 병원 평가, 초기 입원 치료 고려  <mark style="color:$danger;">[응급]</mark>
 * 호중구감소증·장기이식·강력한 면역억제 치료 중의 발열성 UTI, 또는 생후 2개월 미만 영아의 발열·처짐·수유 저하  <mark style="color:$danger;">[응급]</mark>
 
 <mark style="color:$warning;">**당일~수일 내 평가**</mark>
 
-* 옆구리 통증, 늑골척추각 압통, 발열/오한, 오심·구토 → 신우신염 평가, 가능하면 항균제 전 배양 후 즉시 치료; 구토·탈수로 경구 치료가 어렵다면 입원 평가  <mark style="color:$warning;">[당일]</mark>
+* 옆구리 통증, 늑골척추각 압통, 발열/오한, 구역·구토 → 신우신염 평가, 가능하면 항균제 전 배양 후 즉시 치료; 구토·탈수로 경구 치료가 어렵다면 입원 평가  <mark style="color:$warning;">[당일]</mark>
 * 항균제 시작 후 48시간 내 호전이 시작되지 않음, 또는 48~72시간에도 증상 지속 → 내성·폐쇄·농양·다른 진단 재평가; 악화 시 즉각 조치  <mark style="color:$warning;">[당일]</mark>
 * 임신 중 증상성 UTI → 당일 평가·치료; 무증상 세균뇨는 배양 결과를 확인하여 수일 내 치료 계획 수립  <mark style="color:$warning;">[당일~수일]</mark>
 * 남성의 발열·오한·회음부 통증·요폐 등 전립선염 또는 전신형 UTI 의심  <mark style="color:$warning;">[당일]</mark>
@@ -98,7 +98,7 @@
 #### <mark style="color:$primary;">소변 배양 검사 UTI 진단 기준(성인)</mark>
 
 * 결과는 증상과 비교하여 해석함; 불확실한 경우 재검
-* 소아의 검체별 배양 기준은 아래 「소아에서의 UTI — AAP 2026」 참조
+* 소아의 검체별 배양 기준은 아래 「소아에서의 UTI - AAP 2026」 참조
 * 증상이 있는 환자는 무증상 세균뇨 선별 기준보다 낮은 균수에서도 진단 가능하며, 상황별 구체적 기준은 아래 표를 따름
 
 <table><thead><tr><th width="332.3809814453125">임상 상황</th><th>해석 기준</th></tr></thead><tbody><tr><td>증상이 있는 여성</td><td>전형적 증상과 농뇨가 있고 단일 요로병원균이 검출된 선택된 환자에서는 ≥10² cfu/㎖도 임상적으로 의미가 있을 수 있음</td></tr><tr><td>증상이 있는 남성</td><td>≥10³ cfu/㎖를 임상 증상과 함께 해석</td></tr><tr><td>도뇨관 유치 또는 제거 후 48시간 이내(증상 동반)</td><td>단일 도뇨관 소변 또는 중간뇨 검체에서 1종 이상 세균 ≥10³ cfu/㎖</td></tr><tr><td>무증상 세균뇨 - 여성</td><td>중간뇨 2회 연속 배양에서 동일 균종 ≥10⁵ cfu/㎖</td></tr><tr><td>무증상 세균뇨 - 남성</td><td>중간뇨 1회 배양에서 ≥10⁵ cfu/㎖</td></tr></tbody></table>
@@ -111,7 +111,7 @@
 ### <mark style="color:orange;">영상 검사</mark>
 
 * 대상 : 요로 폐쇄·결석·농양·해부학적 이상이 의심되는 경우, 중증 systemic UTI, 반복되는 신우신염 또는 비전형 재발, 48\~72시간의 적절한 항균제 치료에도 호전되지 않는 경우
-* 소아의 첫 발열성 UTI는 별도의 영상 검사 기준을 적용함 (☞ 아래 「소아에서의 UTI — AAP 2026」)
+* 소아의 첫 발열성 UTI는 별도의 영상 검사 기준을 적용함 (☞ 아래 「소아에서의 UTI - AAP 2026」)
 * 전신형 UTI의 초기 영상은 신장·방광 초음파를 우선 고려함. 수신증/상부 요로 폐쇄 의심, 중증 경과 또는 48~72시간 반응 불량 시 CT 등 단층 영상을 시행함; 임신에서는 초음파를 우선하고 필요한 추가 검사는 전문의와 결정함
 * 방광경은 종양·결석·누공 등 특정 병변이 의심될 때 고려하며 단순 재발성 방광염에서 일률적으로 시행하지 않음
 
@@ -169,7 +169,7 @@ class N,M sky
 ```mermaid
 graph TD
     A["UTI 의심 - ≥65세에서 · 새로 발생한 증상·징후"] --> B["패혈증 또는 systemic UTI · 의심 징후¹⁾"]
-    B -- "있음" --> B1["소변·필요 시 혈액 배양 후 · 즉시 경험적 항균제 · 중증 시 응급 의뢰"]
+    B -- "있음" --> B1["소변·필요시 혈액 배양 후 · 즉시 경험적 항균제 · 중증 시 응급 의뢰"]
     B -- "없음" --> C["새 국소 요로 증상²⁾"]
     C -- "있음" --> D["U/A·소변 배양 · 증상과 검사 결과를 함께 판단"]
     C -- "없음" --> E["섬망·쇠약·낙상 등 · 비특이 증상만 있음"]
@@ -235,7 +235,7 @@ _²⁾ 새로 발생한 배뇨통·빈뇨·절박뇨·치골 상부 통증·육�
 * 주된 선별·치료 대상은 **임신부**와 **요로 점막 손상이 예상되는 비뇨기 시술 전**임. 단순 도뇨관 교환·비뇨기계 외 수술을 모두 치료 대상으로 확대하지 않음
 * 신장이식 후 1개월을 지난 환자는 IDSA에서 무증상 세균뇨의 일률적 선별·치료를 권고하지 않음; 이식 직후 1개월 이내·고위험 호중구감소증은 근거가 부족하므로 이식/감염 전문의와 판단함
 
-### <mark style="color:orange;">소아에서의 UTI — AAP 2026</mark>
+### <mark style="color:orange;">소아에서의 UTI - AAP 2026</mark>
 
 {% hint style="info" %}
 **적용 범위** : 생후 8일~5세 소아를 대상으로 한 지침이며, 복잡한 기저 질환이 없는 환자를 중심으로 함. 면역저하·신경인성 방광·알려진 선천성 신장/요로 이상 등은 전문 진료로 개별화함; 성인의 항생제 치료 기간과 구분하여 적용
@@ -244,7 +244,7 @@ _²⁾ 새로 발생한 배뇨통·빈뇨·절박뇨·치골 상부 통증·육�
 #### <mark style="color:$primary;">평가 및 진단</mark>
 
 * 생후 2개월 미만의 발열·처짐·수유 저하는 즉시 평가하며 영아 발열/패혈증 경로를 함께 적용함
-* 생후 2~24개월의 원인 불명 발열, 2~5세의 UTI 의심 증상은 발생 후 72시간 이내 평가를 제안함; 신우신염·신손상 고위험군은 더 신속히 평가하며, 72시간 동안 대기하라는 의미는 아님
+* 생후 2~24개월의 원인 불명 발열, 2~5세의 UTI 의심 증상은 발생 후 72시간 이내 평가를 제안함; 신우신염·콩팥손상 고위험군은 더 신속히 평가하며, 72시간 동안 대기하라는 의미는 아님
 * 진단은 임상 양상 + 소변의 염증 소견 + 적절히 채취한 검체의 배양 결과를 함께 판단함
   * 일회 도뇨/치골상부 천자 : 단일 요로병원균 ≥10⁴ cfu/㎖
   * 청결 채취뇨 : ≥10⁵ cfu/㎖
@@ -339,7 +339,7 @@ _\*무증상 세균뇨는 치료하지 않음이 원칙이며, 예방적 항균 
 
 ### <mark style="color:orange;">칸디다뇨·진균성 UTI</mark>
 
-* 칸디다뇨는 집락화가 흔하며 농뇨·균수만으로 감염을 구분하기 어려움. 증상과 위험인자를 확인하고 필요 시 재배양·균종/감수성 검사를 시행함
+* 칸디다뇨는 집락화가 흔하며 농뇨·균수만으로 감염을 구분하기 어려움. 증상과 위험인자를 확인하고 필요시 재배양·균종/감수성 검사를 시행함
 * 무증상 칸디다뇨는 대개 항진균제가 필요하지 않으며 불필요한 도뇨관·유발 인자를 교정함. 호중구감소증·출생체중 ＜1,500 g 영아·요로 점막 손상 시술 예정은 예외적으로 전문의와 치료를 검토함
 * 증상성 감염은 균종·감수성과 감염 부위에 맞춰 치료하며 폐쇄가 있으면 배액함; echinocandin의 낮은 요중 농도를 고려하여 칸디다 방광염의 일반적인 1차 약제로 선택하지 않음
 
@@ -543,8 +543,8 @@ rUTI=Recurrent UTI
 
 **배양 감수성에 따른 대안**
 
-* cephalexin : \[유발 요인 노출 후 1회] 500 ㎎; \[지속] 125 ㎎ 야간(NICE 용법; 해당 용량 조제가 가능한 제형 사용) [팔렉신](https://health.kr/drug/A11A0570A0301) — 국내 허가 외 재발 예방 용법; 신기능에 따라 조정
-* amoxicillin : \[유발 요인 노출 후 1회] [500 ㎎](https://health.kr/drug/A11A0570A0284); \[지속] 250 ㎎ 야간(NICE 용법) [파목신](https://health.kr/drug/A11A0570A0158) — 국내 허가 외 재발 예방 용법; 감수성이 확인된 경우에만 고려하고 신기능에 따라 조정
+* cephalexin : \[유발 요인 노출 후 1회] 500 ㎎; \[지속] 125 ㎎ 야간(NICE 용법; 해당 용량 조제가 가능한 제형 사용) [팔렉신](https://health.kr/drug/A11A0570A0301) - 국내 허가 외 재발 예방 용법; 신기능에 따라 조정
+* amoxicillin : \[유발 요인 노출 후 1회] [500 ㎎](https://health.kr/drug/A11A0570A0284); \[지속] 250 ㎎ 야간(NICE 용법) [파목신](https://health.kr/drug/A11A0570A0158) - 국내 허가 외 재발 예방 용법; 감수성이 확인된 경우에만 고려하고 신기능에 따라 조정
 
 {% hint style="danger" %}
 **국내 처방 주의** : trimethoprim 100 ㎎ 단일제는 국내 통상 처방 선택지로 제시하지 않음. [셉트린정](https://www.health.kr/drug/A11A0500A0065)은 trimethoprim/sulfamethoxazole 복합제이므로 단일제 용량을 그대로 대응시키지 않으며, 복합제 예방요법을 선택할 때는 별도의 지침 용량·배양 감수성과 신기능·고칼륨혈증/상호작용 위험을 적용함
@@ -567,43 +567,7 @@ rUTI=Recurrent UTI
 
 ***
 
-## <mark style="color:purple;">처방례</mark>
-
-> **처방례 1. 성관계 유발 재발성 방광염 - 성관계 후 1회 예방 투여**
->
-> ```
-> 보령니트로푸란토인캡슐 50 ㎎/C  2C  성관계 후 2시간 이내 1회
-> ※ 음식과 함께 복용
-> ```
->
-> 약제 정보: [보령니트로푸란토인캡슐·50 ㎎](https://health.kr/drug/2018032600010)
->
-> _✽ 국제 지침에 근거한 국내 허가 외 단회 예방 용법. 재발이 성관계와 뚜렷하게 연관되는 경우에 적합하며, 본문 금기·신기능을 확인하고 6개월 이내 효과·부작용을 재평가_
-
-> **처방례 2. 저용량 지속 예방 요법**
->
-> ```
-> 보령니트로푸란토인캡슐 50 ㎎/C  1C  취침 전
-> ※ 음식과 함께 복용
-> ```
->
-> 약제 정보: [보령니트로푸란토인캡슐·50 ㎎](https://health.kr/drug/2018032600010)
->
-> _✽ 국내 허가상 CrCl ≥60 ㎖/min이고 G6PD 결핍·임신 말기 등 금기가 없는지 확인하고, 장기 투여 중 간 기능과 새로 발생하는 기침·호흡곤란 등 폐 독성 증상을 모니터링. 6개월 이내 효과·부작용을 재평가_
-
-> **처방례 3. 폐경 후 재발성 방광염 - 국소 질 estrogen**
->
-> ```
-> 유센스질크림 (estriol 1 ㎎/g)  0.5 g  질내 투여, 취침 전 ×2~3주, 이후 주 2회
-> ```
->
-> 약제 정보: [유센스질크림·estriol 1 ㎎/g](https://health.kr/drug/2023011800013)
->
-> _✽ 폐경비뇨생식증후군이 동반된 경우 항생제 예방 투여에 앞서 우선 고려. 유센스 허가상 유지 중 매 2\~3개월마다 4주 휴약하여 지속 필요성 판단. 유방암 또는 그 병력은 국내 제품의 금기이며 이 처방례를 적용하지 않음_
-
-***
-
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
 N39.0 부위가 명시되지 않은 요로감염 Urinary tract infection, site not specified
 
@@ -611,11 +575,46 @@ N39.0 부위가 명시되지 않은 요로감염 Urinary tract infection, site n
 
 ***
 
+## <mark style="color:purple;">처방례</mark>
+
+> **처방례 1. 성관계 유발 재발성 방광염 - 성관계 후 1회 예방 투여**
+>
+> ```
+> 보령니트로푸란토인캡슐 50 ㎎/C  2C  성관계 후 2시간 이내 1회, 음식과 함께
+> ```
+>
+> 약제 정보: [<mark style="color:blue;">보령니트로푸란토인캡슐 50 ㎎</mark>](https://health.kr/drug/2018032600010)
+>
+> _✽ 국제 지침에 근거한 국내 허가 외 단회 예방 용법. 재발이 성관계와 뚜렷하게 연관되는 경우에 적합하며, 본문 금기·신기능을 확인하고 6개월 이내 효과·부작용을 재평가_
+
+> **처방례 2. 저용량 지속 예방 요법**
+>
+> ```
+> 보령니트로푸란토인캡슐 50 ㎎/C  1C  취침 전, 음식과 함께
+> ```
+>
+> 약제 정보: [<mark style="color:blue;">보령니트로푸란토인캡슐 50 ㎎</mark>](https://health.kr/drug/2018032600010)
+>
+> _✽ 국내 허가상 CrCl ≥60 ㎖/min이고 G6PD 결핍·임신 말기 등 금기가 없는지 확인하고, 장기 투여 중 간 기능과 새로 발생하는 기침·호흡곤란 등 폐 독성 증상을 모니터링. 6개월 이내 효과·부작용을 재평가_
+
+> **처방례 3. 폐경 후 재발성 방광염 - 국소 질 estrogen**
+>
+> ```
+> 유센스질크림 1 ㎎/g  0.5 g  질내 투여  취침 전 × 2~3주 → 이후 주 2회
+> ```
+>
+> 약제 정보: [<mark style="color:blue;">유센스질크림 1 ㎎/g</mark>](https://health.kr/drug/2023011800013)
+>
+> _✽ 폐경비뇨생식증후군이 동반된 경우 항생제 예방 투여에 앞서 우선 고려. 유센스 허가상 유지 중 매 2\~3개월마다 4주 휴약하여 지속 필요성 판단. 유방암 또는 그 병력은 국내 제품의 금기이며 이 처방례를 적용하지 않음_
+
+***
+
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
 * **예방적 항생제** - 성관계 후 1회 요법과 매일 저용량 지속 요법 중 생활 패턴에 맞게 선택; 복용 중 재발을 줄이나 중단 후 다시 재발할 수 있음; 시작 후 6개월 이내 효과·부작용을 평가하여 지속 여부 결정
   * 예방 중 UTI 증상이 생기면 예방약을 중단하고 소변 배양 후 다른 항생제로 치료; 내성이 확인되지 않았다면 이후 같은 예방약 재개 가능
-* **nitrofurantoin** - 음식과 함께 복용; 새 기침·호흡곤란·흉통·황달은 중단하고 즉시 진료, 손발 저림·감각 이상은 알림; 장기 예방 중 호흡기 증상과 간·신기능 정기 확인
+* **nitrofurantoin** <mark style="color:blue;">\[보령니트로푸란토인]</mark> - 음식과 함께 복용; 새 기침·호흡곤란·흉통·황달은 중단하고 즉시 진료, 손발 저림·감각 이상은 알림; 장기 예방 중 호흡기 증상과 간·신기능 정기 확인
+  * **금기** : CrCl ＜60 ㎖/min, G6PD 결핍, 임신 38\~42주·분만 시
 * **estrogen 질 크림** - 폐경 후 점막 위축을 회복시키는 치료로 항생제 예방보다 우선 고려될 수 있음; 저용량도 흡수가 전혀 없는 것은 아니므로 유방암 병력 등 국내 금기 확인, 예상하지 못한 질 출혈은 진료
   * <mark style="color:blue;">\[유센스]</mark> : 처음 2\~3주간 매일, 이후 주 2회; 유지 중 2\~3개월마다 4주 휴약하여 지속 필요성 판단
   * 라텍스 콘돔·질내 피임격막의 강도를 낮출 수 있어 피임법 상의
@@ -631,16 +630,16 @@ N39.0 부위가 명시되지 않은 요로감염 Urinary tract infection, site n
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* 질병관리청·대한항균요법학회. 2025 요로감염 항생제 사용 지침(2026 배포본: 요로감염 항생제 적정사용을 위한 실무지침). — 국내 국소형/전신형 분류, 약제 선택 및 기간.
+* 질병관리청·대한항균요법학회. 2025 요로감염 항생제 사용 지침(2026 배포본: 요로감염 항생제 적정사용을 위한 실무지침). - 국내 국소형/전신형 분류, 약제 선택 및 기간.
   [공식 지침](https://www.kdca.go.kr/bbs/kdca/263/307010/download.do)
 
 * European Association of Urology. EAU Guidelines on Urological Infections. 2026.
   [공식 지침](https://uroweb.org/guidelines/urological-infections/chapter/the-guideline)
 
-* IDSA. 2025 Guideline on Management and Treatment of Complicated Urinary Tract Infections. — 단기요법·경구 전환과 적용 제외군.
+* IDSA. 2025 Guideline on Management and Treatment of Complicated Urinary Tract Infections. - 단기요법·경구 전환과 적용 제외군.
   [공식 지침](https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections/)
 
-* Nagarajan PV, Davis AM, Bell EF. Therapy for Adults With Complicated Urinary Tract Infection. JAMA. Published online October 19, 2026. doi:10.1001/jama.2026.17754. — IDSA 2025 지침 요약; 세부 약제 선택과 적용 범위는 IDSA 원문을 우선함.
+* Nagarajan PV, Davis AM, Bell EF. Therapy for Adults With Complicated Urinary Tract Infection. JAMA. Published online October 19, 2026. doi:10.1001/jama.2026.17754. - IDSA 2025 지침 요약; 세부 약제 선택과 적용 범위는 IDSA 원문을 우선함.
   [논문](https://doi.org/10.1001/jama.2026.17754)
 
 * Nicolle LE, et al. IDSA Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update.
@@ -649,20 +648,20 @@ N39.0 부위가 명시되지 않은 요로감염 Urinary tract infection, site n
 * AAP. Clinical Practice Guideline for the Diagnosis and Treatment of Urinary Tract Infection in Children From 8 Days to 5 Years of Age. Pediatrics. 2026;158(4):e2026078565.
   [https://doi.org/10.1542/peds.2026-078565](https://doi.org/10.1542/peds.2026-078565)
 
-* AAP. Urinary Tract Infection Diagnosis—A Companion to the 2026 Clinical Practice Guideline: Technical Report. Pediatrics. 2026;158(4):e2026078566. [DOI](https://doi.org/10.1542/peds.2026-078566)
+* AAP. Urinary Tract Infection Diagnosis - A Companion to the 2026 Clinical Practice Guideline: Technical Report. Pediatrics. 2026;158(4):e2026078566. [DOI](https://doi.org/10.1542/peds.2026-078566)
 
 * Hooton TM, et al. IDSA 2009 International Clinical Practice Guidelines for Catheter-Associated UTI in Adults. Clin Infect Dis. 2010;50:625–663. [DOI](https://doi.org/10.1086/650482)
 
 * AUA/CUA/SUFU. Recurrent Uncomplicated Urinary Tract Infections in Women. 2025 Amendment.
   [개정 권고문](https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/rUTI%20Update/rUTI%202025%20Amendment%20Summary%20Final.pdf)
 
-* NICE. Urinary tract infection (recurrent): antimicrobial prescribing. NG112(2024 개정). — 유발 요인 후/지속 예방 및 methenamine.
+* NICE. Urinary tract infection (recurrent): antimicrobial prescribing. NG112(2024 개정). - 유발 요인 후/지속 예방 및 methenamine.
   [권고문](https://www.nice.org.uk/guidance/ng112/chapter/recommendations)
 
-* NICE. Urinary tract infection (lower): antimicrobial prescribing. NG109. — 비임신 여성의 지연 처방·48시간 재평가.
+* NICE. Urinary tract infection (lower): antimicrobial prescribing. NG109. - 비임신 여성의 지연 처방·48시간 재평가.
   [권고문](https://www.nice.org.uk/guidance/ng109/chapter/Recommendations)
 
-* UK Kidney Association. SGLT-2 Inhibition in Adults with Kidney Disease: 2023 UPDATE. BMC Nephrol. 2023;24:310. — 급성 신우신염·요로 패혈증과 급성 질환 시 일시 중단.
+* UK Kidney Association. SGLT-2 Inhibition in Adults with Kidney Disease: 2023 UPDATE. BMC Nephrol. 2023;24:310. - 급성 신우신염·요로 패혈증과 급성 질환 시 일시 중단.
   [https://doi.org/10.1186/s12882-023-03339-3](https://doi.org/10.1186/s12882-023-03339-3)
 
 * Harding C, et al. Alternative to prophylactic antibiotics for the treatment of recurrent urinary tract infections in women: multicentre, open label, randomised, non-inferiority trial(ALTAR). BMJ. 2022;376:e068229.
@@ -679,7 +678,7 @@ N39.0 부위가 명시되지 않은 요로감염 Urinary tract infection, site n
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* 식품의약품안전처. 의약품안전나라 — 국내 제품별 적응증·용법·금기 및 허가 상태. 보령니트로푸란토인캡슐(품목기준코드 201801271), 유로렉스정(202303230)의 현행 공개 허가정보를 직접 대조함. 유센스·프레미나의 용법은 공개 제품정보와 대조함; 허가·공급·급여 인정은 서로 구분함.
+* 식품의약품안전처. 의약품안전나라 - 국내 제품별 적응증·용법·금기 및 허가 상태. 보령니트로푸란토인캡슐(품목기준코드 201801271), 유로렉스정(202303230)의 현행 공개 허가정보를 직접 대조함. 유센스·프레미나의 용법은 공개 제품정보와 대조함; 허가·공급·급여 인정은 서로 구분함.
   [https://nedrug.mfds.go.kr/index](https://nedrug.mfds.go.kr/index)
 
 ***

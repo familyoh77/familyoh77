@@ -186,7 +186,7 @@ _✽시험지봉 검사는 소변 농축도와 제품별 판독 기준에 영향
 * 기본 검사 : 혈청 Cr/eGFR, 전해질, 알부민·총단백, 혈당/HbA1c, 지질, CBC, 요침사
 * 임상 소견에 따른 원인 검사
   * 사구체 질환 의심 : 전신질환·임상상에 따라 ANA, C3/C4; 막성신병증 의심 시 anti-PLA2R Ab; 급속진행사구체신염·폐-콩팥증후군 의심 시 ANCA·anti-GBM Ab 등. 모든 환자에게 일률적으로 시행하지 않음
-  * 감염 연관 의심 : HBV, HCV, HIV; 필요 시 antistreptolysin O titer 등
+  * 감염 연관 의심 : HBV, HCV, HIV; 필요시 antistreptolysin O titer 등
   * 단클론감마글로불린병증 의심 : 혈청 유리경쇄, 혈청·소변 단백전기영동 및 면역고정검사
   * ferritin·철분, ESR/CRP, LFT, prothrombin time, 매독검사 등은 임상 적응증에 따라 선택
 
@@ -291,34 +291,34 @@ flowchart TD
 
 ### <mark style="color:orange;">SGLT2 억제제</mark>
 
-* 제2형 당뇨병 동반 성인 CKD, eGFR ≥20 mL/min/1.73㎡ 환자에서 SGLT2 억제제 치료 권고
+* 제2형 당뇨병 동반 성인 CKD, eGFR ≥20 ㎖/min/1.73㎡ 환자에서 SGLT2 억제제 치료 권고
 * 성인 CKD에서 당뇨병 유무와 관계없이 다음 중 하나이면 치료 권고
-  * eGFR ≥20 mL/min/1.73㎡이면서 uACR ≥200 ㎎/g
+  * eGFR ≥20 ㎖/min/1.73㎡이면서 uACR ≥200 ㎎/g
   * 심부전 동반(알부민뇨 수준과 무관; 신규 시작은 제품별 eGFR 허가 기준 적용)
-* eGFR 20\~45 mL/min/1.73㎡이면서 uACR ＜200 ㎎/g인 성인 CKD에서도 치료 고려
+* eGFR 20\~45 ㎖/min/1.73㎡이면서 uACR ＜200 ㎎/g인 성인 CKD에서도 치료 고려
 * CKD 신보호 용량은 dapagliflozin·empagliflozin 모두 10 ㎎ qd. 종류 : dapagliflozin [다파엔](https://health.kr/drug/2023013100015), empagliflozin [자디앙](https://health.kr/drug/2014081300012) (☞ [당뇨병](../226_/101_-dmdrugs.md#sglt2i-sodium-glucose-cotransporter-2-inhibitor))
 * 투여 시작 후에는 eGFR이 20 미만으로 감소해도 내약성이 좋으면 신대체요법(KRT) 개시 전까지 유지 가능(practice point). 예상되는 작은 초기 eGFR 감소만으로 중단하지 않으며 체액 감소·증상·큰 감소는 별도 평가
 * 장기 금식·수술·중증 급성질환에서는 일시 중단. 계획 수술 전 dapagliflozin·empagliflozin은 적어도 3일 전부터 중단하고, 식사·수분 섭취 및 전신 상태가 회복되고 케톤산증 위험 요인이 해소된 뒤 재시작 <mark style="color:$info;">[ADA 2026, 입원 진료]</mark>
 * 생식기 진균감염·체액 감소·정상혈당 케톤산증 교육. 제1형 당뇨병의 단백뇨에 일률적으로 사용하지 않으며, 다낭콩팥병·최근 면역억제치료 등 근거·허가가 제한된 상황은 전문 평가
-* 국내 CKD 급여(비당뇨 환자 기준, eGFR 단위 mL/min/1.73㎡) : 두 약제 모두 ACEI 또는 ARB 최대 내약 용량을 4주 이상 안정적으로 투여 중이어야 함. 당뇨병 환자는 당뇨병용제 일반원칙을 별도 적용
+* 국내 CKD 급여(비당뇨 환자 기준, eGFR 단위 ㎖/min/1.73㎡) : 두 약제 모두 ACEI 또는 ARB 최대 내약 용량을 4주 이상 안정적으로 투여 중이어야 함. 당뇨병 환자는 당뇨병용제 일반원칙을 별도 적용
   * dapagliflozin 10 ㎎ qd [다파엔] : eGFR 25\~75, dipstick ≥1+ 또는 uACR ≥200 ㎎/g <mark style="color:$info;">\[심평원 고시 제2025-102호]</mark>
   * empagliflozin 10 ㎎ qd [자디앙] : eGFR 20\~＜45에서는 알부민뇨 문턱 없이, eGFR 45\~90에서는 uACR ≥200 또는 uPCR ≥300 ㎎/g <mark style="color:$info;">\[심평원 고시 제2026-159호]</mark>
   * 신규 시작 허가 하한은 dapagliflozin eGFR ≥25, empagliflozin ≥20으로 구분함. 계열 권고 eGFR ≥20을 모든 제품의 신규 시작 허가로 해석하지 않음
 
 ### <mark style="color:orange;">비스테로이드성 무기질코르티코이드 수용체 길항제 (ns-MRA)</mark>
 
-* finerenone [케렌디아](https://health.kr/drug/2022051100011) : 최대 내약 용량 ACEI 또는 ARB를 사용 중인데도 알부민뇨(uACR ≥30 ㎎/g)가 지속되는 2형 당뇨병 동반 CKD(국내 시작 기준 eGFR ≥25 mL/min/1.73㎡, 혈청 칼륨 확인)에서 콩팥·심혈관 사건 위험 감소
+* finerenone [케렌디아](https://health.kr/drug/2022051100011) : 최대 내약 용량 ACEI 또는 ARB를 사용 중인데도 알부민뇨(uACR ≥30 ㎎/g)가 지속되는 2형 당뇨병 동반 CKD(국내 시작 기준 eGFR ≥25 ㎖/min/1.73㎡, 혈청 칼륨 확인)에서 콩팥·심혈관 사건 위험 감소
 * 국내 제2형 당뇨병 동반 CKD 용량(심부전 용법과 구별) : eGFR 25\~＜60이면 10 ㎎ qd, ≥60이면 [20 ㎎](https://www.health.kr/drug/2022051100010) qd로 시작; ＜25이면 시작하지 않음. K ≤4.8 mmol/L에서 시작 권장, 4.8＜K≤5.0에서는 첫 4주 내 추가 모니터링을 전제로 고려; K ＞5.0이면 시작하지 않음
 * 시작·재시작·용량 조절 4주 후 K·eGFR 확인. K ≤4.8이고 이전 대비 eGFR 감소가 ＜30%이면 10→20 ㎎ 증량; 4.8＜K≤5.5이면 현 용량 유지. K ＞5.5이면 중단하고 ≤5.0이면 10 ㎎ qd로 재시작
 * 금기·상호작용 : 강력한 CYP3A4 억제제(clarithromycin·itraconazole 등), 애디슨병 등. 다른 MRA·칼륨보존 이뇨제·칼륨 보충제 병용은 피하고, verapamil·diltiazem·trimethoprim 병용 시 K 추가 검사; 자몽·자몽주스 회피, 중증 간장애에서는 투여 회피 <mark style="color:$info;">[국내 finerenone 허가사항]</mark>
 * finerenone은 ACEI 또는 ARB 및 SGLT2 억제제에 추가 가능. ADA 2026은 RAS 억제제를 사용 중인 제2형 당뇨병에서 uACR ≥100 ㎎/g, eGFR 30~90이면 SGLT2 억제제와 finerenone의 동시 시작도 고려하도록 제시함. CONFIDENCE(2025)의 병용 이득은 180일 uACR 감소 근거이며 추가 신부전·사망 감소의 확증은 아님; 국내 급여 인정 범위와 별도 판단 <mark style="color:$info;">[ADA 2026, 11.9; CONFIDENCE 2025]</mark>
-* 국내 당뇨병 동반 CKD 급여 : ACEI 또는 ARB 최대 내약 용량을 4주 이상 안정적으로 투여 중이며, ① uACR ＞300 ㎎/g 또는 dipstick ≥1+, ② eGFR 25\~＜75 mL/min/1.73㎡를 모두 충족하는 제2형 당뇨병 성인. 지속적인 증상이 있는 만성 심부전(NYHA II\~IV)은 이 CKD 급여기준에서 제외하며, eGFR ＜15이면 중단함 <mark style="color:$info;">\[심평원 고시 제2024-20호]</mark>
+* 국내 당뇨병 동반 CKD 급여 : ACEI 또는 ARB 최대 내약 용량을 4주 이상 안정적으로 투여 중이며, ① uACR ＞300 ㎎/g 또는 dipstick ≥1+, ② eGFR 25\~＜75 ㎖/min/1.73㎡를 모두 충족하는 제2형 당뇨병 성인. 지속적인 증상이 있는 만성 심부전(NYHA II\~IV)은 이 CKD 급여기준에서 제외하며, eGFR ＜15이면 중단함 <mark style="color:$info;">\[심평원 고시 제2024-20호]</mark>
 
 {% hint style="info" %}
 **적응증 및 최신 연구의 구별(2026.11.11. 확인)**
 
 * 국내 finerenone에는 만성 심부전(LVEF ≥40%) 적응증도 있으나, 본 항목은 제2형 당뇨병 동반 CKD의 용량·칼륨 기준임. 심부전의 최대 40 ㎎ 용량 및 칼륨 조절표를 CKD 처방에 적용하지 않음 (☞ [심부전](../225_/098_-heart-failure.md))
-* **FIND-CKD(2026)** : RAS 억제제를 사용 중인 비당뇨병 CKD(eGFR 25~＜90, uACR 200~≤3,500 ㎎/g) 성인 1,584명에서 finerenone이 32개월 eGFR 감소를 늦춤(연간 기울기 차이 0.7 mL/min/1.73㎡). 콩팥·심혈관 복합 결과 HR 0.77(95% CI 0.60~0.99)이었으나 콩팥 결과 단독 HR 0.78의 95% CI는 0.60~1.01이었으며 고칼륨혈증에 주의. 이 연구만으로 비당뇨병 단백뇨의 국내 허가·급여가 확대된 것으로 해석하지 않음
+* **FIND-CKD(2026)** : RAS 억제제를 사용 중인 비당뇨병 CKD(eGFR 25~＜90, uACR 200~≤3,500 ㎎/g) 성인 1,584명에서 finerenone이 32개월 eGFR 감소를 늦춤(연간 기울기 차이 0.7 ㎖/min/1.73㎡). 콩팥·심혈관 복합 결과 HR 0.77(95% CI 0.60~0.99)이었으나 콩팥 결과 단독 HR 0.78의 95% CI는 0.60~1.01이었으며 고칼륨혈증에 주의. 이 연구만으로 비당뇨병 단백뇨의 국내 허가·급여가 확대된 것으로 해석하지 않음
 * **FINE-ONE(2026)** : 제1형 당뇨병 CKD에서 6개월 uACR이 위약 대비 25% 더 감소했으나 장기 콩팥기능상실·사망 감소를 검증한 연구는 아님. 제1형 당뇨병 CKD 적응증으로 자동 확대하지 않음
 * KDIGO 약물치료 focused update는 현재 **2027 지침 공개검토 종료 후 수정** 단계이므로 확정 권고로 인용하지 않음. 본문의 확정 지침 근거는 KDIGO 2024와 ADA 2026임
 {% endhint %}
@@ -338,42 +338,7 @@ flowchart TD
 
 ***
 
-## <mark style="color:purple;">처방례</mark>
-
-> **처방례 1. 중등도 증가 알부민뇨(A2), 고혈압 동반**
->
-> ```
-> 코자정 50 ㎎/T  1T  qd
-> ※ 혈압·eGFR·K·체액 상태 확인 후 시작; 필요·내약 시 100 ㎎ qd까지 증량
-> ※ 2~4주 후 혈압·혈청 크레아티닌·칼륨 재검
-> ```
->
-> 약제 정보: [코자정·50 ㎎](https://www.health.kr/drug/A11A5950A0003) · [코자정·100 ㎎](https://www.health.kr/drug/A11AHHHHH0364)
->
-> _✽지속성 CKD A2 이상에서는 정상 혈압이라도 신보호 목적으로 ACEI/ARB 시작을 고려하되, 저혈압·고칼륨혈증·AKI 위험을 평가_
-
-> **처방례 2. 2형 당뇨병 동반 CKD(A3), eGFR 25\~＜60, ACEI 또는 ARB 최대 내약 용량 사용 중**
->
-> ```
-> 케렌디아정 10 ㎎/T  1T  qd
-> ※ 4주 후 K ≤4.8 및 이전 대비 eGFR 감소 ＜30%이면 20 ㎎ qd로 증량
-> ※ eGFR ≥60이면 CKD 용량 20 ㎎ qd로 시작; eGFR ＜25이면 시작 권장하지 않음
-> ※ 시작 전 K 확인: ≤4.8 mmol/L에서 권장, 4.8＜K≤5.0이면 조기 추가 검사 조건으로 고려, ＞5.0이면 시작하지 않음
-> ※ 시작·재시작·용량 조절 4주 후 K·eGFR 재검; 4.8＜K≤5.5이면 현 용량 유지
-> ※ ACEI 또는 ARB 한 가지에 추가; 급여 세부 조건은 위 ns-MRA 항목 참조. K ＞5.5이면 중단, ≤5.0이면 10 ㎎으로 재시작
-> ```
->
-> 약제 정보: [케렌디아정·10 ㎎](https://health.kr/drug/2022051100011) · [케렌디아정·20 ㎎](https://www.health.kr/drug/2022051100010)
->
-> _✽고칼륨혈증 위험으로 칼륨보존 이뇨제·다른 MRA·칼륨 보충제 병용은 피함_
-
-{% hint style="warning" %}
-**신규 신증후군은 원인 평가와 신장내과 조기 의뢰가 우선임.** 심한 저알부민혈증에서는 유효순환혈액량 감소가 동반될 수 있으므로, 체액 상태·혈압·eGFR·전해질을 확인하지 않고 ACEI/ARB와 이뇨제를 일률적으로 시작하지 않음.
-{% endhint %}
-
-***
-
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
 N04.9 상세불명의 신증후군 Nephrotic syndrome, unspecified
 
@@ -393,15 +358,46 @@ _✽R80은 상위 분류이며 완전코드 R80.0 또는 R80.8을 사용함. R80
 
 ***
 
+## <mark style="color:purple;">처방례</mark>
+
+> **처방례 1. 중등도 증가 알부민뇨(A2), 고혈압 동반**
+>
+> ```
+> 코자정 50 ㎎/T  1T  qd
+> → 필요·내약 시 코자정 100 ㎎/T  1T  qd
+> ```
+>
+> 약제 정보: [<mark style="color:blue;">코자정 50 ㎎</mark>](https://www.health.kr/drug/A11A5950A0003) · [<mark style="color:blue;">코자정 100 ㎎</mark>](https://www.health.kr/drug/A11AHHHHH0364)
+>
+> _✽혈압·eGFR·K·체액 상태를 확인한 뒤 시작하고, 2\~4주 후 혈압·혈청 크레아티닌·칼륨을 재검함. 지속성 CKD A2 이상에서는 정상 혈압이라도 신보호 목적으로 ACEI/ARB 시작을 고려하되, 저혈압·고칼륨혈증·AKI 위험을 평가_
+
+> **처방례 2. 2형 당뇨병 동반 CKD(A3), eGFR 25\~＜60, ACEI 또는 ARB 최대 내약 용량 사용 중**
+>
+> ```
+> 케렌디아정 10 ㎎/T  1T  qd  (eGFR 25~＜60)
+> → 4주 후 K ≤4.8이고 eGFR 감소 ＜30%이면 케렌디아정 20 ㎎/T  1T  qd
+> ```
+>
+> 약제 정보: [<mark style="color:blue;">케렌디아정 10 ㎎</mark>](https://health.kr/drug/2022051100011) · [<mark style="color:blue;">케렌디아정 20 ㎎</mark>](https://www.health.kr/drug/2022051100010)
+>
+> _✽ACEI 또는 ARB 한 가지에 추가함. 시작 전 K는 ≤4.8 mmol/L에서 권장하고, 4.8＜K≤5.0이면 조기 추가 검사를 조건으로 고려하며, ＞5.0이면 시작하지 않음. eGFR ≥60이면 20 ㎎ qd로 시작하고, eGFR ＜25이면 시작을 권장하지 않음. 시작·재시작·용량 조절 4주 후 K·eGFR을 재검하여 4.8＜K≤5.5이면 현 용량을 유지하고, K ＞5.5이면 중단한 뒤 ≤5.0이면 10 ㎎으로 재시작함. 급여 세부 조건은 위 ns-MRA 항목 참조. 고칼륨혈증 위험으로 칼륨보존 이뇨제·다른 MRA·칼륨 보충제 병용은 피함_
+
+{% hint style="warning" %}
+**신규 신증후군은 원인 평가와 신장내과 조기 의뢰가 우선임.** 심한 저알부민혈증에서는 유효순환혈액량 감소가 동반될 수 있으므로, 체액 상태·혈압·eGFR·전해질을 확인하지 않고 ACEI/ARB와 이뇨제를 일률적으로 시작하지 않음.
+{% endhint %}
+
+***
+
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **ACEI/ARB** - 시작·증량 2\~4주 후 혈압, 혈청 크레아티닌, 칼륨 재검; 4주 이내 크레아티닌이 ＞30% 상승하면 체액량 감소·NSAID 병용·콩팥동맥협착 등 평가(경미한 상승은 예상 반응일 수 있음)
+* **ACEI/ARB** <mark style="color:blue;">\[코자]</mark> - 시작·증량 2\~4주 후 혈압, 혈청 크레아티닌, 칼륨 재검; 4주 이내 크레아티닌이 ＞30% 상승하면 체액량 감소·NSAID 병용·콩팥동맥협착 등 평가(경미한 상승은 예상 반응일 수 있음)
   * 임신 계획 시 미리 대체 약제로 변경, 복용 중 임신이 확인되면 즉시 중단하고 진료
   * NSAID 병용은 콩팥 기능 저하 위험을 높이므로 가능하면 피함
 * **finerenone** <mark style="color:blue;">\[케렌디아]</mark> - 제2형 당뇨병 동반 CKD에서 시작 전 K ≤4.8 mmol/L 권장, 4.8＜K≤5.0이면 조기 추가 검사 조건으로 고려, ＞5.0이면 시작하지 않음
   * ACEI 또는 ARB 한 가지와 병용; ACEI·ARB·DRI 중 두 가지 이상을 함께 쓰지 않음
   * 시작·재시작·용량 변경 4주 후와 이후 정기적으로 칼륨·콩팥 기능 검사(고칼륨혈증은 무증상일 수 있음)
-* **SGLT2 억제제** (dapagliflozin, empagliflozin) - 심한 구토·설사, 장기 금식, 중증 질환으로 먹고 마시기 어려우면 중단·재개 시점 상의; 계획 수술은 적어도 3일 전부터 중단
+  * 강한 CYP3A4 억제제(itraconazole, clarithromycin 등) 병용 금기; 자몽·자몽주스를 피함
+* **SGLT2 억제제** <mark style="color:blue;">\[다파엔]</mark>·<mark style="color:blue;">\[자디앙]</mark> - 심한 구토·설사, 장기 금식, 중증 질환으로 먹고 마시기 어려우면 중단·재개 시점 상의; 계획 수술은 적어도 3일 전부터 중단
   * 구역·구토·복통·심한 무력감·숨참은 혈당이 높지 않아도 즉시 진료(케톤산증 가능)
   * 생식기 가려움·발적·분비물, 어지럼·탈수 증상은 알림
 * **재진 기준**
@@ -418,20 +414,20 @@ _✽R80은 상위 분류이며 완전코드 R80.0 또는 R80.8을 사용함. R80
 * KDIGO CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(Suppl 4S):S117–S314. [지침](https://kdigo.org/guidelines/ckd-evaluation-and-management/)
 * Lee EM, et al. Highlights of the 2026 Korean Society of Hypertension guidelines for the management of hypertension. [논문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13197191/)
 * 대한신장학회. 2025 고혈압콩팥병 진료지침. [지침](https://ksn.or.kr/bbs/skin/publication/download.php?code=guideline_k&number=2252)
-* American Diabetes Association Professional Practice Committee. 16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2026. [DOI](https://doi.org/10.2337/dc26-S016) — SGLT2 억제제 수술 전 중단.
-* American Diabetes Association Professional Practice Committee. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1):S246–S260. [DOI](https://doi.org/10.2337/dc26-S011)
-* Agarwal R, et al. Finerenone with Empagliflozin in Chronic Kidney Disease and Type 2 Diabetes. N Engl J Med. 2025;393:533–543. [DOI](https://doi.org/10.1056/NEJMoa2410659) — 병용 시 단기 uACR 감소 근거.
+* American Diabetes Association Professional Practice Committee. 16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2026. [DOI](https://doi.org/10.2337/dc26-S016) - SGLT2 억제제 수술 전 중단.
+* American Diabetes Association Professional Practice Committee. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes-2026. Diabetes Care. 2026;49(Suppl 1):S246–S260. [DOI](https://doi.org/10.2337/dc26-S011)
+* Agarwal R, et al. Finerenone with Empagliflozin in Chronic Kidney Disease and Type 2 Diabetes. N Engl J Med. 2025;393:533–543. [DOI](https://doi.org/10.1056/NEJMoa2410659) - 병용 시 단기 uACR 감소 근거.
 * Perkovic V, et al. Effects of Semaglutide on Chronic Kidney Disease in Patients with Type 2 Diabetes. N Engl J Med. 2024;391:109–121. [DOI](https://doi.org/10.1056/NEJMoa2403347)
 * KDIGO. KDIGO 2025 Clinical Practice Guideline for the Management of Nephrotic Syndrome in Children. Kidney Int. 2025;107(Suppl 5S):S241–S289. [지침](https://kdigo.org/guidelines/nephrotic-syndrome-in-children/)
 * KDIGO. KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases. 일반 원칙·생검·신증후군 지지치료. [지침](https://kdigo.org/guidelines/gd/)
 * NICE. Hypertension in pregnancy: diagnosis and management. NG133. 단백뇨 정량검사·전자간증 평가. [권고](https://www.nice.org.uk/guidance/ng133/chapter/recommendations)
-* Heerspink HJL, et al. Finerenone in Persons with Chronic Kidney Disease without Diabetes. N Engl J Med. 2026;395:533–545. [DOI](https://doi.org/10.1056/NEJMoa2604625) — FIND-CKD, 비당뇨병 CKD 연구.
-* Heerspink HJL, et al. Finerenone in Type 1 Diabetes and Chronic Kidney Disease. N Engl J Med. 2026;394:947–957. [PubMed](https://pubmed.ncbi.nlm.nih.gov/41780000/) — FINE-ONE, 6개월 uACR 대리지표 연구.
-* KDIGO. 2027 CKD Guideline Focused Update — Public Review Draft. 2026.11.4. 공개검토 종료 후 수정 중이며, 확정 지침으로 적용하지 않음. [현황](https://kdigo.org/guidelines/ckd-evaluation-and-management/)
+* Heerspink HJL, et al. Finerenone in Persons with Chronic Kidney Disease without Diabetes. N Engl J Med. 2026;395:533–545. [DOI](https://doi.org/10.1056/NEJMoa2604625) - FIND-CKD, 비당뇨병 CKD 연구.
+* Heerspink HJL, et al. Finerenone in Type 1 Diabetes and Chronic Kidney Disease. N Engl J Med. 2026;394:947–957. [PubMed](https://pubmed.ncbi.nlm.nih.gov/41780000/) - FINE-ONE, 6개월 uACR 대리지표 연구.
+* KDIGO. 2027 CKD Guideline Focused Update - Public Review Draft. 2026.11.4. 공개검토 종료 후 수정 중이며, 확정 지침으로 적용하지 않음. [현황](https://kdigo.org/guidelines/ckd-evaluation-and-management/)
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* 식품의약품안전처. 의약품안전나라 — 의약품 품목허가정보. 국내 제품별 적응증·용법·금기 확인(케렌디아정10밀리그램 품목정보, 2026.10.27. 확인; CKD와 심부전의 용량·칼륨 조절표 구별). [의약품안전나라](https://nedrug.mfds.go.kr/index)
+* 식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보. 국내 제품별 적응증·용법·금기 확인(케렌디아정10밀리그램 품목정보, 2026.10.27. 확인; CKD와 심부전의 용량·칼륨 조절표 구별). [의약품안전나라](https://nedrug.mfds.go.kr/index)
 * 건강보험심사평가원. Dapagliflozin 경구제, 고시 제2025-102호(2025.7.1.). [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250701&sno=2&mtgMtrRegSno=0031)
 * 건강보험심사평가원. Empagliflozin 경구제, 고시 제2026-159호(2026.8.1.). [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260801&sno=1&mtgMtrRegSno=0007)
 * 건강보험심사평가원. Finerenone 경구제, 고시 제2024-20호(2024.2.1.). [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240201&sno=4&mtgMtrRegSno=0002)

@@ -86,10 +86,10 @@
 * 대상 : 일반 사항의 평가 시작 기준에 해당하는 경우; 경고 소견·임신 가능성이 있으면 해당 기간을 기다리지 않음. FHA가 의심되면 월경 간격이 지속적으로 45일을 초과하거나 3개월 이상 무월경일 때 평가함 <mark style="color:$info;">[Endocrine Society 2017]</mark>
 * 1차 실험실 검사 : s/u-hCG, FSH, LH, estradiol(E2), prolactin, TSH
   * 선택 : 영양결핍·섭식장애·만성 전신질환 의심 시 CBC, 전해질, glucose, 신·간기능, ESR/CRP
-  * hyperandrogenism 의심 시 total testosterone 및 계산 free testosterone(예: SHBG 기반), DHEA-S, 아침 17-hydroxyprogesterone(17-OHP; 비전형 선천성 부신과형성 선별); 필요 시 ACTH 자극검사. Testosterone은 가능하면 LC-MS/MS로 측정하며 직접 free testosterone 면역측정은 정확도가 낮음
+  * hyperandrogenism 의심 시 total testosterone 및 계산 free testosterone(예: SHBG 기반), DHEA-S, 아침 17-hydroxyprogesterone(17-OHP; 비전형 선천성 부신과형성 선별); 필요시 ACTH 자극검사. Testosterone은 가능하면 LC-MS/MS로 측정하며 직접 free testosterone 면역측정은 정확도가 낮음
   * 복합 경구피임제는 SHBG를 높이고 androgen을 낮춰 검사 해석을 방해함. 생화학적 확인이 꼭 필요하면 처방의와 상의하여 최소 3개월 중단하고 별도 피임을 적용함. 급속 남성화·종양 의심은 이 기간을 기다리지 않고 신속히 평가함 <mark style="color:$info;">[국제 PCOS 가이드라인 2023]</mark>
   * 중추성 질환/FHA 의심 또는 TSH 이상 시 free T4 추가; 뇌하수체 기능저하가 의심되면 아침 cortisol 등 추가 평가
-  * Prolactin 경도 상승(예: 20~40 ng/mL; 검사실 기준 적용)은 채혈 스트레스·운동·유방 자극·약물·갑상선 및 신기능 영향을 확인하고 재검함. 특히 증상과 수치가 맞지 않는 지속적 경도 상승은 macroprolactin을 확인함. Macroprolactin 단독 상승으로 무월경을 설명하지 않으며, MRI·dopamine agonist를 자동 적용하지 않음 <mark style="color:$info;">[ASRM 2024]</mark>
+  * Prolactin 경도 상승(예: 20~40 ng/㎖; 검사실 기준 적용)은 채혈 스트레스·운동·유방 자극·약물·갑상선 및 신기능 영향을 확인하고 재검함. 특히 증상과 수치가 맞지 않는 지속적 경도 상승은 macroprolactin을 확인함. Macroprolactin 단독 상승으로 무월경을 설명하지 않으며, MRI·dopamine agonist를 자동 적용하지 않음 <mark style="color:$info;">[ASRM 2024]</mark>
   * 비의인성 POI 확진 : 유전상담 후 karyotype 및 FMR1 premutation 검사; 원인 불명 POI는 21-hydroxylase 자가항체(양성이면 내분비내과에서 부신기능 평가), TSH 확인. 항난소항체 및 TPO 항체의 일괄 선별은 권장하지 않음 <mark style="color:$info;">[국제 POI 가이드라인 2024/2025]</mark>
 * 영상 검사 : 골반 초음파를 초기 평가에서 우선 고려(자궁·자궁내막·난소 평가; 가능한 경우 질식, 상황에 따라 경복부); 작은 저에스트로겐성 자궁이 초음파에서 불명확한 경우 MRI 등으로 확인한 뒤 자궁 무형성 판단
   * 뇌하수체 MRI : 설명되지 않는 지속성·진성 prolactin 상승, 심한/지속적 두통·시야 이상·비유도성 지속 구토·다뇨/갈증·국소 신경징후 또는 뇌하수체 호르몬 결핍/과잉 의심 시 시행함
@@ -108,7 +108,7 @@
 
 ### <mark style="color:orange;">1차 검사 소견별 시사 진단</mark>
 
-<table><thead><tr><th width="220">1차 검사 소견</th><th width="220">시사 진단</th><th>다음 단계</th></tr></thead><tbody><tr><td>1차성 무월경 + 2차 성징 미발달/저신장 + FSH 상승</td><td>선천성 성선 저하(Gonadal dysgenesis, Turner syndrome 등)</td><td>karyotype 검사(Turner syndrome, Y 염색체 물질 확인)</td></tr><tr><td>FSH·LH 낮음/low-normal + E2 낮음, 자궁 있음</td><td>FHA/central hypogonadism, 체질적 사춘기 지연</td><td>에너지 균형·스트레스·체중 변화, 중추성 원인 평가</td></tr><tr><td>자궁 있음, 배란장애 + hyperandrogenism 소견(FSH는 흔히 정상; LH 상승 가능)</td><td>PCOS 우선 고려; 기타 androgen excess 원인 감별</td><td>testosterone, DHEA-S, 17-OHP; 필요 시 골반 초음파</td></tr><tr><td>FSH·LH 정상, 자궁 있음, 산부인과 시술력</td><td>Asherman 증후군(자궁강내 유착)</td><td>hysteroscopy</td></tr><tr><td>40세 미만 + 4개월 이상 무월경/희발월경 + FSH ＞25 IU/L</td><td>조기 난소기능부전(POI)</td><td>진단 불확실 시 4~6주 후 FSH 재검 또는 AMH 고려; 비의인성 POI 확진 시 karyotype, FMR1; 원인 불명은 21-hydroxylase 자가항체</td></tr><tr><td>TSH 이상</td><td>갑상선 질환</td><td>TFT 추가, 갑상선 질환 치료</td></tr><tr><td>Prolactin 상승</td><td>고프로락틴혈증</td><td>경도 상승은 일시적 요인·약물 확인 후 재검; 지속 시 macroprolactin/TSH 평가, 설명되지 않는 진성·지속성 상승이면 pituitary MRI</td></tr><tr><td>자궁 없음, 46,XX, 여성 범위 testosterone</td><td>Müllerian agenesis</td><td>영상으로 확인, 신장 등 동반 기형 평가, 산부인과 의뢰</td></tr><tr><td>자궁 없음, 46,XY, 남성 범위 testosterone</td><td>Androgen 불감성 증후군 우선 고려</td><td>유전 상담; 사춘기 virilization이 있으면 5α-reductase 결핍 등 46,XY DSD 감별</td></tr></tbody></table>
+<table><thead><tr><th width="220">1차 검사 소견</th><th width="220">시사 진단</th><th>다음 단계</th></tr></thead><tbody><tr><td>1차성 무월경 + 2차 성징 미발달/저신장 + FSH 상승</td><td>선천성 성선 저하(Gonadal dysgenesis, Turner syndrome 등)</td><td>karyotype 검사(Turner syndrome, Y 염색체 물질 확인)</td></tr><tr><td>FSH·LH 낮음/low-normal + E2 낮음, 자궁 있음</td><td>FHA/central hypogonadism, 체질적 사춘기 지연</td><td>에너지 균형·스트레스·체중 변화, 중추성 원인 평가</td></tr><tr><td>자궁 있음, 배란장애 + hyperandrogenism 소견(FSH는 흔히 정상; LH 상승 가능)</td><td>PCOS 우선 고려; 기타 androgen excess 원인 감별</td><td>testosterone, DHEA-S, 17-OHP; 필요시 골반 초음파</td></tr><tr><td>FSH·LH 정상, 자궁 있음, 산부인과 시술력</td><td>Asherman 증후군(자궁강내 유착)</td><td>hysteroscopy</td></tr><tr><td>40세 미만 + 4개월 이상 무월경/희발월경 + FSH ＞25 IU/L</td><td>조기 난소기능부전(POI)</td><td>진단 불확실 시 4~6주 후 FSH 재검 또는 AMH 고려; 비의인성 POI 확진 시 karyotype, FMR1; 원인 불명은 21-hydroxylase 자가항체</td></tr><tr><td>TSH 이상</td><td>갑상선 질환</td><td>TFT 추가, 갑상선 질환 치료</td></tr><tr><td>Prolactin 상승</td><td>고프로락틴혈증</td><td>경도 상승은 일시적 요인·약물 확인 후 재검; 지속 시 macroprolactin/TSH 평가, 설명되지 않는 진성·지속성 상승이면 pituitary MRI</td></tr><tr><td>자궁 없음, 46,XX, 여성 범위 testosterone</td><td>Müllerian agenesis</td><td>영상으로 확인, 신장 등 동반 기형 평가, 산부인과 의뢰</td></tr><tr><td>자궁 없음, 46,XY, 남성 범위 testosterone</td><td>Androgen 불감성 증후군 우선 고려</td><td>유전 상담; 사춘기 virilization이 있으면 5α-reductase 결핍 등 46,XY DSD 감별</td></tr></tbody></table>
 
 ***
 
@@ -119,7 +119,7 @@ flowchart TD
     R -- "아니오" --> B{"임신 검사 양성?"}
     B -- "예" --> P(["임신 평가 / 복통·출혈이면 자궁외임신 배제"])
     B -- "아니오" --> C["FSH·LH·E2·TSH·prolactin / 골반 초음파"]
-    C --> T(["TSH·prolactin 이상은 별도 평가 / 필요 시 뇌하수체 MRI"])
+    C --> T(["TSH·prolactin 이상은 별도 평가 / 필요시 뇌하수체 MRI"])
     C --> D{"자궁 확인됨?"}
     D -- "아니오·불명확" --> G["MRI 등으로 확인 / 자궁 없으면 핵형·testosterone"]
     G --> H(["46,XX·여성 범위 testosterone: Müllerian agenesis / 46,XY·남성 범위: androgen 불감성 등 DSD"])
@@ -200,7 +200,7 @@ flowchart TD
 * 수면 위생 및 스트레스 관리; 필요시 정신건강의학과 의뢰
 * 골밀도 검사(DXA) : FHA에서 무월경 6개월 이상, 심한 영양결핍·에너지 부족 또는 취약골절이면 더 일찍 시행; POI는 진단 시 시행 권고함. PCOS 등 모든 무월경에 6개월 기준을 일괄 적용하지 않음
 * 청소년·폐경 전 여성의 DXA는 원칙적으로 Z-score를 사용함. Z-score ≤−2.0은 연령 기대치 미만이며 수치만으로 골다공증을 확진하지 않음; 청소년은 골절력·성장 상태를 함께 평가함 <mark style="color:$info;">[ISCD Official Positions]</mark>
-* 칼슘·비타민 D 섭취 및 결핍을 평가하고 필요 시 보충함
+* 칼슘·비타민 D 섭취 및 결핍을 평가하고 필요시 보충함
 * POI 추적 : 진단 시 혈당·지질, 이후 적어도 매년 혈압·체중·흡연 상태와 치료 순응도 확인; TSH는 정상이어도 5년마다 또는 증상 발생 시 재검함. 저골밀도·골다공증이면 DXA를 1~3년 간격으로 재평가하며, 초기 골밀도가 정상이고 적절한 호르몬 치료를 유지하면 5년 이내 반복 DXA의 이득은 작음 <mark style="color:$info;">[국제 POI 가이드라인 2024/2025]</mark>
 
 ***
@@ -242,7 +242,7 @@ flowchart TD
 * Metformin은 PCOS에서 대사 위험이 높거나 복합 경구피임제를 사용할 수 없는 월경 불규칙 환자에서 고려할 수 있음(PCOS 목적 국내 허가 외 사용). 무월경이 지속되면 metformin만으로 자궁내막 보호가 충분하다고 보지 않으며 주기적 progestin 등을 별도 계획함 <mark style="color:$info;">[국제 PCOS 가이드라인 2023]</mark>
 * 임신 희망 시 원인별 난임 평가·배란 유도 상담을 의뢰함. PCOS의 무배란성 난임에서 다른 난임 요인이 없으면 letrozole이 지침상 1차 배란 유도제이나 국내 배란 유도 목적은 허가 외 사용임. FHA에는 PCOS의 배란 유도 요법을 그대로 적용하지 않고 에너지 상태를 먼저 교정함
 * 호르몬 치료의 기간·중단 여부는 원인에 따라 결정
-  * FHA : 생활습관 교정을 지속하며 필요 시 단기 경피 E2 + 주기적 progestin 사용 후 정기 재평가
+  * FHA : 생활습관 교정을 지속하며 필요시 단기 경피 E2 + 주기적 progestin 사용 후 정기 재평가
   * POI : 금기가 없으면 증상 유무와 무관하게 통상 자연 폐경 연령까지 호르몬 치료 권고; 자궁이 있으면 progestogen 병용. 골 보호를 위한 성인 지침 용량은 경구 E2 ≥2 ㎎/일 또는 경피 패취 전달량 ≥100 ㎍/일(또는 동등 용량)을 제안함. 사춘기 미완료 환자에는 성인 용량을 바로 적용하지 않고 점진적 사춘기 유도 요법을 사용함
   * 사춘기 미완료 POI는 소아내분비·산부인과에서 저용량 E2를 시작하여 약 2~3년에 걸쳐 증량하고, 대개 E2 시작 약 2년 뒤 또는 파탄출혈 발생 시 주기적 progestogen을 추가함. 복합 경구피임제는 사춘기 유도에 사용하지 않음
   * POI에서 복합 경구피임제를 호르몬 보충·피임 목적으로 선택하면 골 보호를 위해 **연속 또는 연장 주기요법을 권고**하며, 제품 허가 용법과 구분함 <mark style="color:$info;">[국제 POI 가이드라인 2024/2025]</mark>
@@ -259,7 +259,7 @@ flowchart TD
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
 N91.0 원발성 무월경 Primary amenorrhoea
 
@@ -276,52 +276,41 @@ N91.2 상세불명의 무월경 Amenorrhoea, unspecified
 > **처방례 1. 무배란성 2차성 무월경 - 프로게스틴 소퇴 요법**
 >
 > ```
-> 프로베라정 5 ㎎/T  2T  qd  ×10일
+> 프로베라정 5 ㎎/T  2T  qd × 10일
 > ```
 >
-> 약제 정보: [프로베라정·5 ㎎](https://www.health.kr/drug/A11A3770A0075)
+> 약제 정보: [<mark style="color:blue;">프로베라정 5 ㎎</mark>](https://www.health.kr/drug/A11A3770A0075)
 >
 > _✽임신 배제 후 시행함. 만성 무배란에서 자궁내막 보호가 필요하면 반복 주기를 계획함(통상 1\~3개월마다). 소퇴성 출혈은 보통 중단 후 3\~7일 내 나타나며 이 요법 자체에는 피임 효과가 없음. 참고로 소퇴성 출혈 유무는 무배란 여부를 시사할 수 있으나 진단적 가치는 제한적이며(ASRM, 2024), 원인 감별은 FSH/estradiol 및 골반 초음파를 우선함._
 
 > **처방례 2. 불규칙 주기 조절 및 자궁내막 보호(만성 무배란, PCOS 등)**
 >
 > ```
-> 야스민정(EE 0.03 ㎎/drospirenone 3 ㎎)  1T  qd  21일 복용
-> 이후 7일 휴약 후 출혈 여부와 무관하게 다음 팩 시작
+> 야스민정 21정/팩  1T  qd × 21일
+> → 7일 휴약 후 출혈 여부와 무관하게 다음 팩 시작
 > ```
 >
-> 약제 정보: [야스민정·drospirenone 3 ㎎/EE 0.03 ㎎](https://www.health.kr/drug/A11AKP08F0334)
+> 약제 정보: [<mark style="color:blue;">야스민정 drospirenone 3 ㎎/EE 0.03 ㎎</mark>](https://www.health.kr/drug/A11AKP08F0334)
 >
 > _✽PCOS 주기 조절·자궁내막 보호 목적은 국내 허가 외 사용임(허가 적응증: 피임). 혈압·조짐편두통·35세 이상 흡연·혈전증 위험·신기능장애·부신부전 및 칼륨 상승 약물 병용을 사전 확인함. 임신 희망 환자에서는 별도 치료 계획함. POI의 호르몬 보충 목적으로는 이 21/7 용법을 그대로 적용하지 않고 연속·연장 요법을 별도 계획함._
 
-> **처방례 3. 기능성 시상하부 무월경, 충분한 생활습관 교정에도 월경이 회복되지 않는 경우**
+> **처방례 3. 갑상선기능저하증 동반**
 >
 > ```
-> 경피 17β-estradiol  제형·용량을 전문의와 개별 결정
-> 프로베라정 5 ㎎/T  2T  qd  ×12~14일/매월(자궁이 있는 경우)
+> 씬지로이드정 25 ㎍/T  1~2T  qd  공복  (초기 용량을 개별 결정)
 > ```
 >
-> 약제 정보: [프로베라정·5 ㎎](https://www.health.kr/drug/A11A3770A0075)
+> 약제 정보: [<mark style="color:blue;">씬지로이드정 25 ㎍</mark>](https://www.health.kr/drug/2019052200017)
 >
-> _✽전문의 협진 후 사용하는 요법 예시임. FHA에 대한 estradiol 사용은 허가 외 사용임. [에스트레바겔](https://www.health.kr/drug/A11ABBBBB0522)은 1회 펌프당 E2 0.5 ㎎이며 폐경 관련 estrogen 결핍의 통상 허가 용법은 1일 1.5 ㎎(3회 누름), 24\~28일임. 이 허가 용법을 FHA의 검증된 표준 용량으로 간주하지 않으며, 패취 연구의 100 ㎍/일 전달량과 겔 도포량을 직접 환산하지 않음. MPA 12\~14일은 폐경기 여성의 국내 estrogen 병용 주기적 허가 용법을 참고한 FHA 허가 외 요법 예시이며, E2 용량·출혈 양상에 따라 조정함. 본 처방례는 사춘기 유도용이 아님. 피임 효과는 없음._
-
-> **처방례 4. 갑상선기능저하증 동반**
->
-> ```
-> 씬지로이드정 25 ㎍/T  1~2T  qd  공복(초기 용량을 개별 결정)
-> ```
->
-> 약제 정보: [씬지로이드정·25 ㎍](https://www.health.kr/drug/2019052200017)
->
-> _✽명백한 원발성 갑상선기능저하증의 예시. 초기 용량은 체중·연령·심장질환·저하증 정도에 따라 결정하며 25~50 ㎍을 모든 환자의 표준 용량으로 적용하지 않음. TSH를 약 4~6주 후 재검하여 조정하고 월경 재개 여부 재평가. 중추성 저하증은 free T4 중심으로 판단하고 부신기능저하 동반 여부를 먼저 평가함._
+> _✽명백한 원발성 갑상선기능저하증의 예시. 초기 용량은 체중·연령·심장질환·저하증 정도에 따라 결정하며 25\~50 ㎍을 모든 환자의 표준 용량으로 적용하지 않음. TSH를 약 4\~6주 후 재검하여 조정하고 월경 재개 여부 재평가. 중추성 저하증은 free T4 중심으로 판단하고 부신기능저하 동반 여부를 먼저 평가함._
 
 ***
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **프로게스틴 소퇴 요법** - 만성 무배란에서 자궁내막 보호와 주기적 출혈 유도가 주 목적이며, 출혈 유무로 원인을 확진하지 않음(출혈이 있으면 충분한 estrogen 노출과 유출로 개방을 시사할 수 있음)
+* **프로게스틴 소퇴 요법** <mark style="color:blue;">\[프로베라]</mark> - 만성 무배란에서 자궁내막 보호와 주기적 출혈 유도가 주 목적이며, 출혈 유무로 원인을 확진하지 않음(출혈이 있으면 충분한 estrogen 노출과 유출로 개방을 시사할 수 있음)
   * 출혈이 없으면 임신 가능성과 실제 복약을 먼저 재확인하고 저에스트로겐 상태, 자궁내막 손상·유출로 이상 재평가; 임의로 반복·증량하지 않음
-* **경피 estrogen + 주기적 progestin** - 자궁이 있으면 progestin 병용, 본 처방례는 MPA를 매월 12\~14일 투여; 임의로 생략하면 자궁내막증식증 위험 증가
+* **경피 estrogen + 주기적 progestin** - 전문의와 제형·용량을 결정하며, 자궁이 있으면 progestin을 매월 주기적으로 병용; 임의로 생략하면 자궁내막증식증 위험 증가
   * 경피 17β-estradiol은 특히 패취 연구에서 ethinyl estradiol 함유 복합 경구피임제보다 골밀도에 유리한 근거; 겔과 패취의 투여량은 직접 환산할 수 없고 골절 예방 효과까지 확립된 것은 아님
 * **복합 경구피임제(FHA)** - 월경 재개나 골밀도 개선 목적만으로 사용하지 않음; 피임 목적으로 쓰면 자연 월경 회복을 가릴 수 있어 영양·골 건강을 따로 추적
 * **피임** - 경피 estrogen 병용요법과 간헐적 <mark style="color:blue;">\[프로베라]</mark> 복용에는 피임 효과가 없으며, 월경이 돌아오기 전에도 임신 가능
@@ -356,8 +345,8 @@ N91.2 상세불명의 무월경 Amenorrhoea, unspecified
 
 * 식품의약품안전처. [의약품안전나라 - 의약품 품목허가정보](https://nedrug.mfds.go.kr/index). 국내 제품별 적응증·용법·금기 및 허가 상태 확인.
 * 프로베라정 5·10 ㎎ 국내 제품설명서(2025-06-09 개정): 속발성 무월경·estrogen 병용 용법 및 금기·장기 투여 주의사항 대조.
-* 야스민정·카버락틴정·에스트레바겔: 의약품안전나라 품목정보에서 적응증·용법·금기 확인(2026-10-29). 에스트레바겔은 허가·제품정보와 실제 공급 상태를 구분하여 확인함.
-* KCD-9 상병분류기호: 사용자 제공 「KCD9_251216(7).xlsx」의 완전코드와 대조.
+* 야스민정·카버락틴정: 의약품안전나라 품목정보에서 적응증·용법·금기 확인(2026-10-29).
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 

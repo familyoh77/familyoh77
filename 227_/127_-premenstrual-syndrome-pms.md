@@ -249,7 +249,7 @@ graph TD
 * **치료 시작 시부터 저에스트로겐 부작용·골소실을 줄이기 위한 호르몬 add-back 병행을 원칙적으로 고려**. 자궁이 있으면 자궁내막 보호가 가능한 요법이 필요하며, 지속 저용량 estrogen-progestogen 병합 또는 tibolone 등은 전문의가 개별 선택. Add-back 초기에 증상이 재발할 수 있어 증상 일지와 함께 조정  <mark style="color:$info;">[ACOG 2023; RCOG GTG48]</mark>
   * Add-back 없는 단독요법을 통상 6개월 이상 지속하지 않음. 이 기간 제한을 ‘처음 6개월은 add-back이 불필요하다’는 의미로 해석하지 않음
   * 치료 전 골절·골다공증 위험, 호르몬 요법 금기 및 골밀도 평가 필요성을 확인. 장기 치료 시 DXA 등 골건강을 추적하며 유의한 골밀도 감소 시 재평가; RCOG는 장기 사용 시 연례 골밀도 측정을 제시
-  * GnRH 작용제 및 add-back 자체를 신뢰할 수 있는 피임법으로 간주하지 않으며, 필요 시 비호르몬 피임을 병행
+  * GnRH 작용제 및 add-back 자체를 신뢰할 수 있는 피임법으로 간주하지 않으며, 필요시 비호르몬 피임을 병행
 * **2025 Cochrane 검토** : 11개 RCT, 265명. Add-back 없는 GnRH 작용제의 전반적 PMS 증상 감소는 높은 확실성의 근거이나 저에스트로겐 부작용·부작용에 따른 중단이 증가. Add-back 병행 대 위약의 유효성 근거는 낮은 확실성이며, 최적 보충 용법·용량과 장기 안전성은 불확실함. 해당 검토에는 GnRH 길항제 RCT가 없어 작용제 결과를 길항제로 확대하지 않음  <mark style="color:$info;">[Cochrane 2025]</mark>
 * leuprolide(leuprorelin) acetate : 문헌상 3.75 ㎎ depot, **4주 간격**; 해당 국내 제품은 피하 투여 제제  <mark style="color:blue;">[루피어데포 3.75 ㎎](https://www.health.kr/drug/A11AOOOOO3095)</mark>
 * goserelin : 3.6 ㎎ depot, **28일 간격** 전복벽 피하 투여  <mark style="color:blue;">[졸라덱스데포](https://www.health.kr/drug/A11ACCCCC0529)</mark>. 4주·28일을 달력상 매월과 혼용하지 않음
@@ -258,9 +258,9 @@ graph TD
 ### <mark style="color:orange;">진통제</mark>
 
 * 통증에 대한 대증 치료. 정서 증상 치료를 목적으로 NSAID를 사용하지 않으며, 필요한 기간에 최소 유효 용량 사용. SSRI 병용 시 위장관 출혈 위험을 함께 고려
-* naproxen sodium : 초회 550 ㎎ → 이후 필요 시 275 ㎎ q6\~8h  <mark style="color:blue;">[아나프록스](https://www.health.kr/drug/A11ABBBBB2070)</mark>
+* naproxen sodium : 초회 550 ㎎ → 이후 필요시 275 ㎎ q6\~8h  <mark style="color:blue;">[아나프록스](https://www.health.kr/drug/A11ABBBBB2070)</mark>
   * 제조사 공개 제품정보의 1일 상한은 1,375 ㎎이나, 식약처 DUR 성분별 용량주의 기준은 1,350 ㎎으로 자료 간 차이가 있음. 실제 처방 시 최신 해당 품목 허가와 DUR을 함께 확인하며, 아래 단기 처방례는 총 1,100 ㎎/d 이내로 제시
-* ibuprofen : 필요 시 400 ㎎ tid  <mark style="color:blue;">[부루펜](https://www.health.kr/drug/A11A0500A0131)</mark>
+* ibuprofen : 필요시 400 ㎎ tid  <mark style="color:blue;">[부루펜](https://www.health.kr/drug/A11A0500A0131)</mark>
 * 위궤양·출혈 병력, 신장병·탈수, 항응고제 병용, NSAID 과민반응·천식 및 임신 여부를 확인. 부루펜은 국내 허가상 기관지천식 또는 그 병력 자체가 금기이며, 위장관궤양·출혈 또는 그 병력, 심한 간·신장·심장기능장애·고혈압 등 제품별 금기를 적용함. 다른 NSAID와 중복하지 않음
 * NSAID를 쓸 수 없으면 acetaminophen 등 대안을 고려하되 [타이레놀](https://www.health.kr/drug/2021082400002) 일반정·[ER](https://www.health.kr/drug/2022020300026) 등은 소화성궤양, 심한 간·신장애·심장기능저하, 아스피린 천식 또는 그 병력, TCA·바르비탈계 약물 복용 환자 등에서 금기임. 궤양 병력과 현재 궤양, 감량 가능한 신기능 저하와 심한 신장애를 구분하며 NSAID 금기라는 이유로 자동 대체하지 않음(☞ [통증](001_-pain.md))
 
@@ -294,7 +294,7 @@ graph TD
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
 N94.3 월경전긴장증후군 Premenstrual tension syndrome
 
@@ -304,35 +304,34 @@ N94.3 월경전긴장증후군 Premenstrual tension syndrome
 
 ## <mark style="color:purple;">처방례</mark>
 
-> **처방례 1.** 정서 증상이 뚜렷한 중등도 PMS/PMDD
+> **처방례 1. 정서 증상이 뚜렷한 중등도 PMS/PMDD**
 >
 > ```
 > 졸로푸트정 50 ㎎/T  1T  qd  매일 지속 투여
 > ```
 >
-> 약제 정보: [졸로푸트정·50 ㎎](https://www.health.kr/drug/A11A0310A0239)
+> 약제 정보: [<mark style="color:blue;">졸로푸트정 50 ㎎</mark>](https://www.health.kr/drug/A11A0310A0239)
 >
 > _✽성인 처방 예. PMDD 또는 정서 증상이 뚜렷한 PMS에서 SSRI 고려(PMS 자체의 치료 목적은 허가 외). 위 처방은 지속 투여 예시. 황체기 투여를 선택하면 월경 예정일 약 14일 전부터 월경 시작까지 50 ㎎/d를 투여하고, 시작·종료 시점을 처방에 별도로 명시; 이후 증량 한도는 각 용법별 허가사항에 따름. 통증 동반 시 NSAID는 필요한 기간에만 사용하고 위장관 출혈 위험을 확인_
 
-> **처방례 2.** 피임을 원하며 복합 경구 피임제에 적합한 PMDD
+> **처방례 2. 피임을 원하며 복합 경구 피임제에 적합한 PMDD**
 >
 > ```
 > 야즈정 28정/팩  1T  qd  포장 순서대로 매일 같은 시각
 > 활성정 24일 → 위약 4일 → 추가 휴약 없이 다음 포장 시작
 > ```
 >
-> 약제 정보: [야즈정·drospirenone 3 ㎎/ethinyl estradiol 0.02 ㎎](https://health.kr/drug/A11AKP08G3788)
+> 약제 정보: [<mark style="color:blue;">야즈정 drospirenone 3 ㎎/ethinyl estradiol 0.02 ㎎</mark>](https://health.kr/drug/A11AKP08G3788)
 >
 > _✽피임법으로 경구피임약을 사용하고자 하는 PMDD 환자에서 고려. 처방 전 혈압·흡연·조짐편두통·혈전 병력·신기능·병용 약물 등 금기와 위험 요인을 확인; drospirenone/EE 24+4 요법. 월경 첫날 이후 시작하면 첫 7일간 콘돔 등 비호르몬 피임을 병행. 복용 누락·구토·설사 시 제품의 별도 지침을 적용_
 
-> **처방례 3.** 신체 증상(경련성 통증) 동반
+> **처방례 3. 신체 증상(경련성 통증) 동반**
 >
 > ```
-> 아나프록스정 275 ㎎/T  초회 2T, 이후 필요시 6~8시간마다 1T
->                         초회량 포함 1일 총 4T(1,100 ㎎) 이내
+> 아나프록스정 275 ㎎/T  초회 2T, 이후 1T  q6~8h  필요시  (초회량 포함 1일 총 4T 이내)
 > ```
 >
-> 약제 정보: [아나프록스정·275 ㎎](https://www.health.kr/drug/A11ABBBBB2070)
+> 약제 정보: [<mark style="color:blue;">아나프록스정 275 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB2070)
 >
 > _✽통증에 대한 단기 대증 처방. 지속하거나 기능 장애가 큰 정서 증상이 있으면 PMS/PMDD 평가 및 CBT·SSRI 등 근거에 기반한 치료를 고려. NSAID 금기와 출혈 위험 확인_
 
@@ -340,7 +339,7 @@ N94.3 월경전긴장증후군 Premenstrual tension syndrome
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **SSRI** - 지속 투여(매일)와 황체기 간헐 투여(대개 월경 예정일 약 14일 전부터 월경 시작까지) 중 근거·허가 용법, 증상 양상, 순응도를 고려하여 결정; 간헐 투여의 종료 시점과 최대 용량은 제품에 따라 다름
+* **SSRI** <mark style="color:blue;">\[졸로푸트]</mark> - 지속 투여(매일)와 황체기 간헐 투여(대개 월경 예정일 약 14일 전부터 월경 시작까지) 중 근거·허가 용법, 증상 양상, 순응도를 고려하여 결정; 간헐 투여의 종료 시점과 최대 용량은 제품에 따라 다름
   * PMDD에서는 비교적 빠르게 반응할 수 있으나 용량·약제 변경은 1\~2주기에 걸쳐 판단
   * 지속 복용 중인 SSRI/SNRI는 감량 계획을 정하여 중단(황체기 간헐 투여와 구분)
   * **자살 사고·행동** : 특히 청소년·24세 이하는 치료 초기와 용량 변경 시 관찰; 새로 발생하거나 악화되면 임의로 중단하지 말고 즉시 내원
@@ -348,6 +347,7 @@ N94.3 월경전긴장증후군 Premenstrual tension syndrome
   * <mark style="color:blue;">\[야즈]</mark> : 활성정 24정과 위약 4정을 순서대로 복용하고 다음 날 새 포장 시작, 별도의 휴약기를 두지 않음; 누락, 구토·심한 설사 시 제품 지침에 따라 추가 피임 확인
   * 휴약 기간이 짧거나 없는 방식은 제품별 허가 용법과 구분하고 부정출혈·기분 변화 관찰
   * **혈전색전증** : 한쪽 다리의 통증·부종, 갑작스러운 흉통·호흡곤란, 새 신경학적 증상은 즉시 응급 평가
+* **naproxen sodium** <mark style="color:blue;">\[아나프록스]</mark> - 식후 필요한 날만, 1일 4정 이내 복용; 다른 NSAID와 중복 금지; 위궤양·신장질환·천식 확인
 * **progestogen 단독 제제** - 고용량 경구, DMPA 등은 근거가 약하고 일부에서 증상을 악화시킬 수 있음
 * **보충제** - Ca은 식이 섭취를 확인한 뒤 보충량 결정; Vit B6는 고용량 장기 복용을 피하고 여러 영양제의 함량을 합산, 손발 저림·화끈거림은 중단하고 평가
   * chasteberry는 국내 PMS 허가 표준화 추출물과 일반 보충제를 구분; 오메가-3는 표준 치료로 권고할 근거 부족

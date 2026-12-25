@@ -148,7 +148,7 @@ _✽uACR/uPCR 수치와 침사 소견은 원인 질환을 확정하지 않으므
 
 * 새로 발견된 신기능 저하는 **먼저 AKI·폐쇄·응급 합병증을 평가**하면서 만성성도 확인. CKD에 AKI가 겹칠 수 있으며, 아래 소견 하나만으로 급성·만성을 확정하지 않음
 
-<table><thead><tr><th width="140.4761962890625">감별 포인트</th><th width="295.2381591796875">만성콩팥병(CKD) 시사</th><th>급성 신손상(AKI) 시사</th></tr></thead><tbody><tr><td>과거 검사 기록</td><td>3개월 이전부터 s-Cr 상승/eGFR 저하 확인됨</td><td>수일~수주 전까지 정상 또는 기저치 확인됨</td></tr><tr><td>신장 초음파 크기</td><td>양측 신장 위축(다낭콩팥병 등 예외 있음)</td><td>정상 또는 증대된 크기; CKD도 당뇨병콩팥병·다낭콩팥병·침윤성 질환 등에서는 정상 또는 증대 가능</td></tr><tr><td>빈혈</td><td>정상적혈구성 빈혈 동반 흔함</td><td>출혈·용혈·염증·중증 질환 등에 의해 조기에도 발생 가능; 만성성의 단독 근거가 아님</td></tr><tr><td>미네랄·PTH 이상</td><td>진행 CKD에서 P↑·PTH↑, 경우에 따라 Ca↓</td><td>AKI에서도 Ca·P·PTH 이상이 생길 수 있어 만성성의 단독 근거가 아님</td></tr><tr><td>진행 속도</td><td>수개월~수년에 걸친 완만한 저하</td><td>수시간~수일의 급격한 저하</td></tr></tbody></table>
+<table><thead><tr><th width="140.4761962890625">감별 포인트</th><th width="295.2381591796875">만성콩팥병(CKD) 시사</th><th>급성콩팥손상(AKI) 시사</th></tr></thead><tbody><tr><td>과거 검사 기록</td><td>3개월 이전부터 s-Cr 상승/eGFR 저하 확인됨</td><td>수일~수주 전까지 정상 또는 기저치 확인됨</td></tr><tr><td>신장 초음파 크기</td><td>양측 신장 위축(다낭콩팥병 등 예외 있음)</td><td>정상 또는 증대된 크기; CKD도 당뇨병콩팥병·다낭콩팥병·침윤성 질환 등에서는 정상 또는 증대 가능</td></tr><tr><td>빈혈</td><td>정상적혈구성 빈혈 동반 흔함</td><td>출혈·용혈·염증·중증 질환 등에 의해 조기에도 발생 가능; 만성성의 단독 근거가 아님</td></tr><tr><td>미네랄·PTH 이상</td><td>진행 CKD에서 P↑·PTH↑, 경우에 따라 Ca↓</td><td>AKI에서도 Ca·P·PTH 이상이 생길 수 있어 만성성의 단독 근거가 아님</td></tr><tr><td>진행 속도</td><td>수개월~수년에 걸친 완만한 저하</td><td>수시간~수일의 급격한 저하</td></tr></tbody></table>
 
 * 감별이 불명확하거나 원인 미상의 급격한 악화 시 → 신장내과 의뢰
 
@@ -485,7 +485,7 @@ _✽KDIGO 2027 CKD 약물치료 집중 개정안은 2026-11-11 현재 공개 검
 <mark style="color:cyan;">**조영제 검사**</mark>
 
 * 조영 CT가 반드시 필요한 경우, CKD가 있다는 이유만으로 검사를 포기하지 않음 - 위험도를 평가하고 예방적 조치를 함께 시행하는 것이 원칙
-* 잔여 신기능이 남아있는 경우 조영제 유발 급성 신손상 위험을 평가 (무뇨 혈액투석 환자는 상대적으로 위험이 낮으나 여전히 주의)
+* 잔여 신기능이 남아있는 경우 조영제 유발 급성콩팥손상 위험을 평가 (무뇨 혈액투석 환자는 상대적으로 위험이 낮으나 여전히 주의)
 * AKI 또는 eGFR ＜30인 비투석 환자 등에서는 금기가 없으면 등장성 수액 예방을 고려하되 체액 과다 위험에 맞추어 조정. 무뇨 투석 환자에게 예방 목적의 일률적 수액·추가 투석을 시행하지 않음; 잔여 신기능이 있으면 보존 필요성을 별도로 평가
 * metformin은 조영제 종류·경로·AKI 여부와 국내 제품 허가를 확인. 다이아벡스 허가에서는 eGFR 45~60 ㎖/min/1.73㎡이면 정맥 요오드 조영제 투여 48시간 전에 중단하며, eGFR ＞60이면 검사 전 또는 검사 시 중단함. 검사 후 최소 48시간이 지난 뒤 신기능을 재평가하여 추가 손상 위험이 없을 때 재시작(투석 환자에서는 사용 금기)
 
@@ -500,12 +500,12 @@ _✽KDIGO 2027 CKD 약물치료 집중 개정안은 2026-11-11 현재 공개 검
 
 * 체액 과다로 인한 폐부종이 폐렴 등 감염성 질환과 임상적으로 혼동될 수 있어 흉부 영상과 체액 상태를 함께 평가
 * 요독증 (및 이식 환자의 면역억제)으로 결핵 등 만성 감염 위험이 일반인보다 높음 - 의심 소견 시 적극적으로 검사
-* 동반되는 탈수·급성 신손상 위험에 대해서는 아래 "감염" 항목의 sick-day 원칙을 함께 참조
+* 동반되는 탈수·급성콩팥손상 위험에 대해서는 아래 "감염" 항목의 sick-day 원칙을 함께 참조
 
 <mark style="color:cyan;">**감염 / 피부 감염**</mark>
 
 * 항생제는 신기능(eGFR) 및 투석 여부에 맞게 용량·투여 시점을 조정 - aminoglycoside는 가능하면 회피, vancomycin은 혈중 농도(TDM) 모니터링 하에 용량·간격 조정
-* 피부·요로·호흡기 감염 모두 탈수와 급성 신손상을 악화시킬 수 있어 수분 상태를 함께 평가
+* 피부·요로·호흡기 감염 모두 탈수와 급성콩팥손상을 악화시킬 수 있어 수분 상태를 함께 평가
 * 혈관통로 또는 복막투석 카테터 주변 감염은 전신 패혈증으로 진행할 수 있어 통상적인 연조직염보다 낮은 문턱으로 신장내과·투석실에 연락
 * 요독성 소양감(uremic pruritus)과 감염성 피부 질환을 감별
 * 이식 환자에서는 면역억제로 감염이 발열 없이 경미하게 나타날 수 있어 통상 기준보다 적극적으로 평가하고, 상처 치유가 지연될 수 있음을 고려
@@ -525,65 +525,7 @@ _✽KDIGO 2027 CKD 약물치료 집중 개정안은 2026-11-11 현재 공개 검
 
 ***
 
-## <mark style="color:purple;">처방례</mark>
-
-> **처방례 1. 단백뇨 동반 고혈압 - RAAS 차단제**
->
-> ```
-> 코자정 50 ㎎/T　1T　qd
-> ```
->
-> 약제 정보: [코자정·50 ㎎](https://www.health.kr/drug/A11A5950A0003)
->
-> _✽ARB/ACEI는 강압 효과 외에 사구체내압 감소를 통한 알부민뇨 감소 및 콩팥 기능 보호 효과가 있음. 혈압·내약성을 보며 최대 허가·내약 용량으로 증량하고, 시작·증량 후 2\~4주 내 s-Cr, K 재검. 4주 이내 s-Cr이 기저치 대비 ＞30% 상승하면 탈수, NSAID, 이뇨제, 신동맥협착 등 가역적 원인을 평가한 뒤 감량·중단 여부 결정_
-
-> **처방례 2. 비당뇨병성 만성콩팥병 - SGLT2 억제제 추가**
->
-> ```
-> 다파엔정 10 ㎎/T　1T　qd
-> ```
->
-> 약제 정보: [다파엔정·10 ㎎](https://health.kr/drug/2023013100015)
->
-> _✽비당뇨병 CKD의 dapagliflozin 급여 예시: ACEI 또는 ARB 최대 내약 용량 4주 이상 + eGFR 25\~75 + dipstick ≥1+ 또는 uACR ≥200 ㎎/g. empagliflozin의 2026.8.1. 확대 기준과 구분(위 SGLT2 억제제 항목 참조)_
-
-> **처방례 3. 제2형 당뇨병 동반 만성콩팥병 - 비스테로이드성 MRA 추가**
->
-> ```
-> 케렌디아정 10 ㎎/T　1T　qd
-> ```
->
-> 약제 정보: [케렌디아정·10 ㎎](https://health.kr/drug/2022051100011) · [케렌디아정·20 ㎎](https://www.health.kr/drug/2022051100010)
->
-> _✽제2형 당뇨병 동반 성인 CKD에서 최대 내약 용량 ACEI/ARB에도 알부민뇨가 지속되고 K가 정상인 경우 추가. 시작 용량은 eGFR 25\~＜60이면 10 ㎎ qd, eGFR ≥60이면 20 ㎎ qd이며, eGFR ＜25에서는 시작하지 않음. K ＞5.0이면 시작하지 않고, 시작·재시작·증량 4주 후 K·eGFR 확인; K ＞5.5이면 중단, ≤5.0이면 10 ㎎ 재시작. 국내 CKD 급여 세부 조건은 위 finerenone 항목 참조_
-
-> **처방례 4. RAAS 차단제 유지 중 고칼륨혈증 동반**
->
-> ```
-> 로켈마현탁용분말 10 g/포　1포　tid (교정기 48시간)
-> ※ 48시간 후 고칼륨혈증이 지속되면 24시간 추가 가능; 72시간 후에도 미교정 시 다른 치료 고려
-> ※ 이후 유지 용량 5 g qd, 필요시 10 g qd 또는 5 g 격일로 조정(1일 최대 10 g)
-> ※ 매회 물 약 45 ㎖에 잘 현탁하여 즉시 복용; 잔에 남은 분말도 물을 더해 모두 복용
-> ```
->
-> 약제 정보: [로켈마현탁용분말·10 g](https://www.health.kr/drug/2025120100003) · [로켈마현탁용분말·5 g](https://www.health.kr/drug/2025120100002)
->
-> _✽비응급 고칼륨혈증에서 ACEI/ARB 지속을 돕기 위한 예시임. 조절되지 않는 고칼륨혈증에서는 원인 약물 감량·중단이 필요하며 finerenone의 K별 중단 기준은 별도 적용. 혈청 K·부종·나트륨 부하를 감시하고, 생명을 위협하는 고칼륨혈증의 표준 응급 처치를 대체하지 않음. 이 예시는 비투석 환자 용법이며 유지혈액투석에서는 비투석일 전용 용법을 적용_
-
-> **처방례 5. 요독증 증상 동반**
->
-> ```
-> 크레메진세립 2 g/포　1포　tid
-> ※ 타 약물과 동시 복용을 피하고 약제별로 복용 시간을 조정
-> ```
->
-> 약제 정보: [크레메진세립·2 g/포](https://health.kr/drug/A11AOOOOO5006)
->
-> _✽s-Cr 2\~5 ㎎/㎗ 범위의 투석 전 진행성 CKD 환자에서 급여 인정. 허가 효능과 달리 대규모 무작위시험에서 투석 지연 효과가 확증되지는 않았으며, 투석 적응증 평가를 지연하지 않음. 변비·식욕 감퇴와 타 약물 흡수 저해 가능성을 교육_
-
-***
-
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
 N18 만성 콩팥병 Chronic kidney disease
 
@@ -603,14 +545,72 @@ _✽N18은 상위 분류이며 병기에 맞는 완전코드를 선택함. 국�
 
 ***
 
+## <mark style="color:purple;">처방례</mark>
+
+> **처방례 1. 단백뇨 동반 고혈압 - RAAS 차단제**
+>
+> ```
+> 코자정 50 ㎎/T  1T  qd
+> ```
+>
+> 약제 정보: [<mark style="color:blue;">코자정 50 ㎎</mark>](https://www.health.kr/drug/A11A5950A0003)
+>
+> _✽ARB/ACEI는 강압 효과 외에 사구체내압 감소를 통한 알부민뇨 감소 및 콩팥 기능 보호 효과가 있음. 혈압·내약성을 보며 최대 허가·내약 용량으로 증량하고, 시작·증량 후 2\~4주 내 s-Cr, K 재검. 4주 이내 s-Cr이 기저치 대비 ＞30% 상승하면 탈수, NSAID, 이뇨제, 신동맥협착 등 가역적 원인을 평가한 뒤 감량·중단 여부 결정_
+
+> **처방례 2. 비당뇨병성 만성콩팥병 - SGLT2 억제제 추가**
+>
+> ```
+> 다파엔정 10 ㎎/T  1T  qd
+> ```
+>
+> 약제 정보: [<mark style="color:blue;">다파엔정 10 ㎎</mark>](https://health.kr/drug/2023013100015)
+>
+> _✽비당뇨병 CKD의 dapagliflozin 급여 예시: ACEI 또는 ARB 최대 내약 용량 4주 이상 + eGFR 25\~75 + dipstick ≥1+ 또는 uACR ≥200 ㎎/g. empagliflozin의 2026.8.1. 확대 기준과 구분(위 SGLT2 억제제 항목 참조)_
+
+> **처방례 3. 제2형 당뇨병 동반 만성콩팥병 - 비스테로이드성 MRA 추가**
+>
+> ```
+> 케렌디아정 10 ㎎/T  1T  qd  (eGFR 25~＜60)
+> → 4주 후 K ≤4.8이고 eGFR 감소 ＜30%이면 케렌디아정 20 ㎎/T  1T  qd
+> 또는 케렌디아정 20 ㎎/T  1T  qd  (eGFR ≥60)
+> ```
+>
+> 약제 정보: [<mark style="color:blue;">케렌디아정 10 ㎎</mark>](https://health.kr/drug/2022051100011) · [<mark style="color:blue;">케렌디아정 20 ㎎</mark>](https://www.health.kr/drug/2022051100010)
+>
+> _✽제2형 당뇨병 동반 성인 CKD에서 최대 내약 용량 ACEI/ARB에도 알부민뇨가 지속되고 K가 정상인 경우 추가. 시작 용량은 eGFR 25\~＜60이면 10 ㎎ qd, eGFR ≥60이면 20 ㎎ qd이며, eGFR ＜25에서는 시작하지 않음. K ＞5.0이면 시작하지 않고, 시작·재시작·증량 4주 후 K·eGFR 확인; K ＞5.5이면 중단, ≤5.0이면 10 ㎎ 재시작. 국내 CKD 급여 세부 조건은 위 finerenone 항목 참조_
+
+> **처방례 4. RAAS 차단제 유지 중 고칼륨혈증 동반**
+>
+> ```
+> 로켈마현탁용분말 10 g/포  1포  tid × 48시간
+> → 로켈마현탁용분말 5 g/포  1포  qd  (유지)
+> ```
+>
+> 약제 정보: [<mark style="color:blue;">로켈마현탁용분말 10 g</mark>](https://www.health.kr/drug/2025120100003) · [<mark style="color:blue;">로켈마현탁용분말 5 g</mark>](https://www.health.kr/drug/2025120100002)
+>
+> _✽48시간 후 고칼륨혈증이 지속되면 24시간 추가할 수 있고, 72시간 후에도 교정되지 않으면 다른 치료를 고려함. 유지 용량은 필요시 10 g qd 또는 5 g 격일로 조정함(1일 최대 10 g). 매회 물 약 45 ㎖에 잘 현탁하여 즉시 복용하고, 잔에 남은 분말도 물을 더해 모두 복용함. 비응급 고칼륨혈증에서 ACEI/ARB 지속을 돕기 위한 예시임. 조절되지 않는 고칼륨혈증에서는 원인 약물 감량·중단이 필요하며 finerenone의 K별 중단 기준은 별도 적용. 혈청 K·부종·나트륨 부하를 감시하고, 생명을 위협하는 고칼륨혈증의 표준 응급 처치를 대체하지 않음. 이 예시는 비투석 환자 용법이며 유지혈액투석에서는 비투석일 전용 용법을 적용_
+
+> **처방례 5. 요독증 증상 동반**
+>
+> ```
+> 크레메진세립 2 g/포  1포  tid
+> ```
+>
+> 약제 정보: [<mark style="color:blue;">크레메진세립 2 g/포</mark>](https://health.kr/drug/A11AOOOOO5006)
+>
+> _✽다른 약물과 동시 복용을 피하고 약제별로 복용 시간을 조정함. s-Cr 2\~5 ㎎/㎗ 범위의 투석 전 진행성 CKD 환자에서 급여 인정. 허가 효능과 달리 대규모 무작위시험에서 투석 지연 효과가 확증되지는 않았으며, 투석 적응증 평가를 지연하지 않음. 변비·식욕 감퇴와 타 약물 흡수 저해 가능성을 교육_
+
+***
+
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **ACEI/ARB** - 시작·증량 2\~4주 후 s-Cr, K 재검(고위험 환자는 더 일찍); 4주 이내 s-Cr이 기저치 대비 ＞30% 상승하면 탈수·동반 약물 등 가역적 원인을 먼저 확인하고 감량·중단 결정
+* **ACEI/ARB** <mark style="color:blue;">\[코자]</mark> - 시작·증량 2\~4주 후 s-Cr, K 재검(고위험 환자는 더 일찍); 4주 이내 s-Cr이 기저치 대비 ＞30% 상승하면 탈수·동반 약물 등 가역적 원인을 먼저 확인하고 감량·중단 결정
   * 임신 계획 시 미리 대체 약제 상담, 복용 중 임신이 확인되면 즉시 중단하고 진료
-* **SGLT2 억제제** - 구토·설사로 인한 탈수, 장기 금식, 수술·중증 급성 질환 시 일시 중단(sick-day rule); 단순 감기 등 가벼운 질환마다 중단하지 않음
+* **SGLT2 억제제** <mark style="color:blue;">\[다파엔]</mark> - 구토·설사로 인한 탈수, 장기 금식, 수술·중증 급성 질환 시 일시 중단(sick-day rule); 단순 감기 등 가벼운 질환마다 중단하지 않음
   * 계획 수술은 적어도 3일 전 중단(dapagliflozin·empagliflozin); 회복 후 식사·수분 섭취와 케톤증 위험이 안정되면 지시에 따라 재시작
   * 구역·구토·복통·과호흡은 혈당이 정상이어도 즉시 내원(euglycemic DKA); 생식기 가려움·분비물은 알림
 * **finerenone** <mark style="color:blue;">\[케렌디아]</mark> - 시작·재시작·용량 변경 4주 후와 이후 정기적으로 칼륨·콩팥 기능 검사(고칼륨혈증은 무증상일 수 있음); 자몽·자몽주스를 피하고, 칼륨 보충제·칼륨 함유 저염 소금·새 약은 상담 후 사용
+  * 강한 CYP3A4 억제제(itraconazole, clarithromycin 등) 병용 금기
 * **칼륨 결합제**
   * <mark style="color:blue;">\[카리메트]</mark> : 다른 경구약과 적어도 3시간 간격(위배출 지연 시 6시간); 심한 변비·지속 복통·구토는 중단하고 즉시 진료; 부갑상선기능항진증·고칼슘혈증·장폐색 병력은 처방 전 확인
   * <mark style="color:blue;">\[로켈마]</mark> : 물 약 45 ㎖에 저어 즉시 마시고 남은 분말도 물을 더해 전량 복용; pH 의존성 흡수 약물·tacrolimus와 전후 2시간 간격(모든 경구약에 일률 적용하지 않음); 부종·체중 증가는 알리고 칼륨 재검 일정 준수
@@ -633,22 +633,22 @@ _✽N18은 상위 분류이며 병기에 맞는 완전코드를 선택함. 국�
 * 대한신장학회. 2025 고혈압콩팥병 진료지침. [지침](https://ksn.or.kr/bbs/skin/publication/download.php?code=guideline_k&number=2252)
 * KDIGO Anemia Work Group. KDIGO 2026 Clinical Practice Guideline for the Management of Anemia in Chronic Kidney Disease. Kidney Int. 2026;109(Suppl 1S):S1–S99. [지침](https://kdigo.org/guidelines/anemia-in-ckd/)
 * de Boer IH, et al. Diabetes Management in Chronic Kidney Disease: A Consensus Report by the ADA and KDIGO. Diabetes Care. 2022;45:3075–3090. [합의 보고서](https://kdigo.org/wp-content/uploads/2018/03/ADA-KDIGO-Consensus-Report-Diabetes-CKD-Diabetes-Care-2022.pdf)
-* American Diabetes Association Professional Practice Committee. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1):S246–S260. [DOI](https://doi.org/10.2337/dc26-S011)
+* American Diabetes Association Professional Practice Committee. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes-2026. Diabetes Care. 2026;49(Suppl 1):S246–S260. [DOI](https://doi.org/10.2337/dc26-S011)
 * <mark style="background-color:yellow;">American Diabetes Association Professional Practice Committee for Diabetes. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Suppl 1).</mark> [DOI](https://doi.org/10.2337/dc27-S011)
-* Agarwal R, et al. Finerenone with Empagliflozin in Chronic Kidney Disease and Type 2 Diabetes. N Engl J Med. 2025;393:533–543. [DOI](https://doi.org/10.1056/NEJMoa2410659) — 병용 시 단기 uACR 감소 근거.
-* Heerspink HJL, et al. Finerenone in Persons with Chronic Kidney Disease without Diabetes. N Engl J Med. 2026;395:533–545. [DOI](https://doi.org/10.1056/NEJMoa2604625) — FIND-CKD; 국내 비당뇨병성 CKD 허가와 구분.
+* Agarwal R, et al. Finerenone with Empagliflozin in Chronic Kidney Disease and Type 2 Diabetes. N Engl J Med. 2025;393:533–543. [DOI](https://doi.org/10.1056/NEJMoa2410659) - 병용 시 단기 uACR 감소 근거.
+* Heerspink HJL, et al. Finerenone in Persons with Chronic Kidney Disease without Diabetes. N Engl J Med. 2026;395:533–545. [DOI](https://doi.org/10.1056/NEJMoa2604625) - FIND-CKD; 국내 비당뇨병성 CKD 허가와 구분.
 * KDIGO. CKD 약물치료 집중 개정 현황. 2027 집중 개정안은 2026-11-11 현재 공개 검토 종료 후 수정 중인 초안. [개정 현황](https://kdigo.org/guidelines/ckd-evaluation-and-management/)
 * Perkovic V, et al. Effects of Semaglutide on Chronic Kidney Disease in Patients with Type 2 Diabetes. N Engl J Med. 2024;391:109–121. [DOI](https://doi.org/10.1056/NEJMoa2403347)
 * Schulman G, et al. Randomized Placebo-Controlled EPPIC Trials of AST-120 in CKD. J Am Soc Nephrol. 2015;26:1732–1746. [DOI](https://doi.org/10.1681/ASN.2014010042)
 * KDIGO CKD-MBD Update Work Group. KDIGO 2017 Clinical Practice Guideline Update for CKD–Mineral and Bone Disorder. Kidney Int Suppl. 2017;7:1–59. [지침](https://kdigo.org/wp-content/uploads/2017/02/2017-KDIGO-CKD-MBD-GL-Update.pdf)
 * FDA. Prolia(denosumab): advanced CKD에서 중증 저칼슘혈증 위험에 대한 Boxed Warning. 2024. [안전성 정보](https://www.fda.gov/drugs/drug-safety-and-availability/fda-adds-boxed-warning-increased-risk-severe-hypocalcemia-patients-advanced-chronic-kidney-disease)
 * 대한신장학회. 만성콩팥병–투석전문의 팩트시트 2026. [자료](https://ksn.or.kr/bbs/skin/publication/download.php?code=Factsheet&number=2358)
-* 질병관리청. 진단 및 수술 코드 분류 지침 — 만성 신장병 병기별 분류(N18.5의 말기신장병 포함). [자료](https://is.kdca.go.kr/cscdfile2/biz/ip/filecmmn/ipFileDown.do?fileId=191d48d46731)
+* 질병관리청. 진단 및 수술 코드 분류 지침 - 만성 신장병 병기별 분류(N18.5의 말기신장병 포함). [자료](https://is.kdca.go.kr/cscdfile2/biz/ip/filecmmn/ipFileDown.do?fileId=191d48d46731)
 * 대한신장학회 윤리위원회. 고령 말기콩팥병 환자의 투석 유보와 중단에 대한 권고안. 2024. [학회 설명 자료](https://www.ksnnews.or.kr/article/1065575891648292)
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* 식품의약품안전처. 의약품안전나라 — 의약품 품목허가정보. 국내 제품별 적응증·용법·금기 확인(2026-10-27): 다파엔정10밀리그램, 자디앙정10밀리그램, 케렌디아정20밀리그램, 로켈마현탁용분말5그램, 카리메트산, 크레메진세립, 다이아벡스정500밀리그램 등. [의약품안전나라](https://nedrug.mfds.go.kr/index)
+* 식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보. 국내 제품별 적응증·용법·금기 확인(2026-10-27): 다파엔정10밀리그램, 자디앙정10밀리그램, 케렌디아정20밀리그램, 로켈마현탁용분말5그램, 카리메트산, 크레메진세립, 다이아벡스정500밀리그램 등. [의약품안전나라](https://nedrug.mfds.go.kr/index)
 * 건강보험심사평가원. Dapagliflozin 경구제, 고시 제2025-102호(2025.7.1.). [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250701&sno=2&mtgMtrRegSno=0031)
 * 건강보험심사평가원. Empagliflozin 경구제, 고시 제2026-159호(2026.8.1.). [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260801&sno=1&mtgMtrRegSno=0007)
 * 건강보험심사평가원. Finerenone 경구제, 고시 제2024-20호(2024.2.1.). [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240201&sno=4&mtgMtrRegSno=0002)

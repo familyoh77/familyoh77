@@ -85,7 +85,7 @@
 <mark style="color:$danger;">**즉각 조치**</mark>
 
 * 요로 폐쇄와 UTI/sepsis 의심 소견 동반  `감염성 폐쇄`
-* 무뇨 또는 폐쇄에 의한 급성 신손상  `응급 감압 가능성`
+* 무뇨 또는 폐쇄에 의한 급성콩팥손상  `응급 감압 가능성`
 * 단일신의 폐쇄 또는 양측 요로 폐쇄  `신기능 소실 위험`
 * 저혈압·의식 변화 등 혈역학적 불안정  `패혈성 쇼크`  `다른 응급 질환 가능성`
 
@@ -98,7 +98,7 @@
 * 임신에서 폐쇄 또는 합병증 의심 **(당일)**  `임신 중 결석 합병증`
 * 의미 있는 수신증·지속 폐쇄 또는 해부학적 이상과 동반된 폐쇄  `지속 폐쇄`
 
-→ 비뇨의학과 평가 및 진통·수액/항구토 치료, 감압·제거술 필요성을 판단함. 폐쇄성 급성 신손상은 즉각 조치에 해당하며, 지속 폐쇄는 단순 외래 관찰 대상으로 두지 않음.
+→ 비뇨의학과 평가 및 진통·수액/항구토 치료, 감압·제거술 필요성을 판단함. 폐쇄성 급성콩팥손상은 즉각 조치에 해당하며, 지속 폐쇄는 단순 외래 관찰 대상으로 두지 않음.
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
@@ -134,7 +134,7 @@
 * 소아·≤25세 성인, 또는 유전성/대사성 질환이 의심되는 그 외 성인은 유전검사 상담을 고려함; 반복 결석·양측성·강한 가족력은 의심을 높이는 소견이며 혈액·24시간 소변 대사검사와 함께 평가함 <mark style="color:$info;">[EAU Urolithiasis, 2026]</mark>
 * 24시간 소변 : **연속 2회 채취**(EAU; AUA 2026은 1회 이상 허용)
   * 요량, Cr, pH, Ca, Na, K, uric acid, oxalate, citrate 등; Cr로 채집의 완전성 확인
-* 혈액 : Cr/eGFR, Na, K, Ca, P, uric acid 등; 필요 시 PTH, bicarbonate(특히 Ca phosphate stone·RTA 의심 시)
+* 혈액 : Cr/eGFR, Na, K, Ca, P, uric acid 등; 필요시 PTH, bicarbonate(특히 Ca phosphate stone·RTA 의심 시)
 * 결석을 확보할 수 있으면 성분 분석
 
 ### <mark style="color:orange;">영상 검사</mark>
@@ -206,7 +206,7 @@ flowchart TD
     D --> F{"경과 악화?"}
     E --> F
     F -- "예" --> G{"감염성 폐쇄 의심·무뇨·폐쇄성 AKI?"}
-    G -- "예" --> H["즉시 응급 평가·필요 시 항생제·감압"]
+    G -- "예" --> H["즉시 응급 평가·필요시 항생제·감압"]
     G -- "아니오" --> I["난치성 통증·지속 구토 등 당일 전문 평가"]
     F -- "아니오" --> J{"결석 배출 확인?"}
     J -- "예" --> K["성분 분석·폐쇄 해소·재발 위험도 평가"]
@@ -289,8 +289,8 @@ EAU는 특히 **5\~10 ㎜ 원위부 요관결석**에서 α-blocker의 이득이
 
 #### <mark style="color:$primary;">NSAID - 1차 선택</mark>
 
-* ibuprofen : 200\~[400 ㎎](https://www.health.kr/drug/A11A0500A0131) 1일 3-4회 필요 시(예: 400 ㎎ tid) <mark style="color:blue;">[부루펜](https://www.health.kr/drug/A11A0500A0097)</mark>
-* dexibuprofen : 300 ㎎ tid 필요 시 <mark style="color:blue;">[애니펜](https://www.health.kr/drug/A11AEEEEE0492)</mark>; 국내 허가 최대 1,200 ㎎/d
+* ibuprofen : 200\~[400 ㎎](https://www.health.kr/drug/A11A0500A0131) 1일 3-4회 필요시(예: 400 ㎎ tid) <mark style="color:blue;">[부루펜](https://www.health.kr/drug/A11A0500A0097)</mark>
+* dexibuprofen : 300 ㎎ tid 필요시 <mark style="color:blue;">[애니펜](https://www.health.kr/drug/A11AEEEEE0492)</mark>; 국내 허가 최대 1,200 ㎎/d
 * naproxen : 500 ㎎ bid <mark style="color:blue;">[낙센](https://www.health.kr/drug/A11A0120A0286)</mark>
 * 최소 유효용량을 최단기간 사용; 통증 소실 후 일률적인 장기 복용은 피함
 * **NSAID끼리 병용하지 않음**; [마이폴](https://www.health.kr/drug/A11AOOOOO1290)에 포함된 ibuprofen도 NSAID임
@@ -302,7 +302,7 @@ EAU는 특히 **5\~10 ㎜ 원위부 요관결석**에서 α-blocker의 이득이
 #### <mark style="color:$primary;">Acetaminophen</mark>
 
 * NSAID 금기 또는 추가 진통이 필요한 경우 제품별 허가사항을 확인한 뒤 고려. [타이레놀8시간이알](https://www.health.kr/drug/2022020300026)서방정은 다른 소염진통제와의 병용을 피하도록 되어 있으므로 NSAID에 일률적으로 추가하지 않음. 급성 심한 산통에서는 정맥주사 acetaminophen 등 의료기관 치료를 고려하며, 경구 ER 제품의 병용 문구를 모든 acetaminophen 제형의 절대적 병용금기로 확대하지 않음
-* acetaminophen 서방정 650 ㎎ : 1회 2정, 8시간 간격 필요 시; **24시간 최대 6정(3,900 ㎎)** <mark style="color:blue;">타이레놀8시간이알</mark>
+* acetaminophen 서방정 650 ㎎ : 1회 2정, 8시간 간격 필요시; **24시간 최대 6정(3,900 ㎎)** <mark style="color:blue;">타이레놀8시간이알</mark>
 * 타이레놀8시간이알은 국내 허가상 **다른 acetaminophen 함유제와 병용하지 않음**; 약제 변경 시에도 이미 복용한 전체 용량 확인. 간질환·과음·저체중/쇠약 환자는 더 낮은 한도를 개별 적용; 서방정은 쪼개거나 씹지 않음
 * 국내 타이레놀8시간이알 허가사항은 TCA(clomipramine·amitriptyline 등)·바르비탈계 복용자를 금기로 규정함. NSAID 금기라는 이유로 자동 대체하지 않으며 소화성궤양·심한 간·신장애·심한 심장기능저하·아스피린 천식 등 해당 제품의 금기도 적용함 <mark style="color:$info;">[타이레놀8시간이알 국내 허가사항]</mark>
 
@@ -322,7 +322,7 @@ EAU는 특히 **5\~10 ㎜ 원위부 요관결석**에서 α-blocker의 이득이
 
 ### <mark style="color:orange;">구역, 구토 조절</mark>
 
-* 필요 시 항구토제 사용
+* 필요시 항구토제 사용
 * 지속 구토로 경구 섭취가 불가능하면 **당일** 응급실/비뇨의학과 평가; 탈수 교정은 필요하지만 배출 촉진 목적의 강제 수액은 시행하지 않음
 
 ### <mark style="color:orange;">재발 예방 약물</mark>
@@ -337,7 +337,7 @@ EAU는 특히 **5\~10 ㎜ 원위부 요관결석**에서 α-blocker의 이득이
   * 고용량 Vit C 보충제 피함
   * 식이 calcium은 과도하게 제한하지 않음(Ca 섭취 부족 → 장내 oxalate 결합 Ca 감소 → oxalate 흡수↑ → 소변 oxalate↑ → 결석 형성↑ 가능)
   * calcium 보충제가 필요한 경우 식사와 함께 복용하는 것이 oxalate 결합에 유리할 수 있음
-* Hypocitraturia : 과일·채소 섭취 증가 및 필요 시 potassium citrate 고려
+* Hypocitraturia : 과일·채소 섭취 증가 및 필요시 potassium citrate 고려
 
 **약물** (재발성 결석에서 장기 예방 목적)
 
@@ -345,7 +345,7 @@ EAU는 특히 **5\~10 ㎜ 원위부 요관결석**에서 α-blocker의 이득이
   * 우선 sodium 섭취 제한
   * 지속되는 hypercalciuria에서 thiazide 계열 고려
     * hydrochlorothiazide : 25 ㎎ qd <mark style="color:blue;">[다이크로짇](https://www.health.kr/drug/A11A0450A0076)</mark>
-    * 24시간 소변 Ca·Na, 혈압·전해질 및 재발 상태를 확인한 뒤 증량/변경 판단; 필요 시 25 ㎎ bid(50 ㎎/d) 또는 indapamide, chlorthalidone 등 장시간 작용 제제 고려(국내 제품 가용성·허가·급여 확인)
+    * 24시간 소변 Ca·Na, 혈압·전해질 및 재발 상태를 확인한 뒤 증량/변경 판단; 필요시 25 ㎎ bid(50 ㎎/d) 또는 indapamide, chlorthalidone 등 장시간 작용 제제 고려(국내 제품 가용성·허가·급여 확인)
     * CARI는 식이 교정 후 지속 고칼슘뇨·재발에서 조건부로 thiazide를 권고하며 장시간 작용 제제를 선호함; HCTZ 반응 불충분 시 자동 증량하지 않음
     * 국내 hydrochlorothiazide의 결석 예방 사용은 허가 외임
     * NOSTONE 시험(NEJM 2023)에서 HCTZ 12.5·25·50 ㎎/d의 복합 재발 지표는 위약보다 유의하게 감소하지 않았음. EAU 2026은 고칼슘뇨에서 thiazide를 계속 권고하므로, 식이 교정 후에도 고칼슘뇨·재발이 지속되는 환자에서 이득·위험을 상의하여 선택함
@@ -454,7 +454,7 @@ EAU는 특히 **5\~10 ㎜ 원위부 요관결석**에서 α-blocker의 이득이
 
 * 보존적 치료 중
   * 진단 시 재평가 일정을 정함; 외래에서는 실무적으로 1\~2주 내 초기 재평가를 고려하고 증상·결석 크기/위치·폐쇄 정도에 따라 조절(모든 환자에게 적용하는 지침상의 고정 간격은 아님)
-  * 통증·체온·섭취·소변량, 신기능 및 필요 시 US/KUB/저선량 NCCT 확인; 통증이 없어져도 배출을 확인하지 못하면 잔류 폐쇄 평가
+  * 통증·체온·섭취·소변량, 신기능 및 필요시 US/KUB/저선량 NCCT 확인; 통증이 없어져도 배출을 확인하지 못하면 잔류 폐쇄 평가
   * 약 30일 MET 후 미배출이면 적극적 치료 상담; 지속 폐쇄·신기능 악화 등에서는 기다리지 않음
   * 발열/UTI, refractory pain, renal function deterioration, 지속 구토가 발생하면 즉시 재평가
 * 적극적 치료 후 잔류 결석 평가 : 시술 종류와 임상 상황에 따라 US/KUB/NCCT 선택; 통상 약 4주 후 영상을 고려하되 증상·감염·폐쇄 의심 시 앞당김. 잔류 결석 ＞4 ㎜는 추가 치료를 적극 검토
@@ -464,93 +464,89 @@ EAU는 특히 **5\~10 ㎜ 원위부 요관결석**에서 α-blocker의 이득이
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
 <table><thead><tr><th>코드</th><th>KCD-9 정식 명칭</th><th>적용 참고</th></tr></thead><tbody><tr><td>N20.0</td><td>신장의 결석</td><td>신결석</td></tr><tr><td>N20.1</td><td>요관의 결석</td><td>요관결석</td></tr><tr><td>N20.2</td><td>요관결석을 동반한 신장결석</td><td>신장·요관 모두 결석</td></tr><tr><td>N20.9</td><td>상세불명의 요로결석</td><td>위치 불명</td></tr><tr><td>N21.0</td><td>방광의 결석</td><td>방광결석</td></tr><tr><td>N21.1</td><td>요도결석</td><td>요도 위치</td></tr><tr><td>N21.8</td><td>기타 하부요로결석</td><td>해당 진단이 확인된 경우</td></tr><tr><td>N21.9</td><td>상세불명의 하부요로결석</td><td>하부요로로 확인되나 위치 불명</td></tr><tr><td>N13.2</td><td>신장 및 요관의 결석성 폐색을 동반한 수신증</td><td>결석성 폐색과 수신증 동반</td></tr><tr><td>N23</td><td>상세불명의 신장 급통증</td><td>원인 미확정 신산통</td></tr></tbody></table>
 
-* 저장된 `KCD9_251216(7).xlsx`의 「상병분류기호(완전코드)」와 직접 대조함(엑셀은 소수점 없는 코드 형식).
 * 결석성 폐색에 의한 수신증이 확인되면 N13.2 적용을 검토함. 코드의 존재·명칭 확인과 주상병/부상병·중복 청구 결정은 구분하며 실제 확정 진단과 분류 지침에 따라 선택함.
 
 ***
 
 ## <mark style="color:purple;">처방례</mark>
 
-✽성인 외래 예시이며 신기능·출혈 위험·임신 여부·병용약을 확인하고 개별 조절함. 난치성 산통·감염·무뇨·급성 신손상에서는 외래 경구 처방보다 당일/응급 평가를 우선함.
+✽성인 외래 예시이며 신기능·출혈 위험·임신 여부·병용약을 확인하고 개별 조절함. 난치성 산통·감염·무뇨·급성콩팥손상에서는 외래 경구 처방보다 당일/응급 평가를 우선함.
 
 > **처방례 1. 합병증 없는 급성 통증**
 >
 > ```
-> 애니펜정 300 ㎎/T[dexibuprofen]  1T tid  통증 시, 식후, 단기간
+> 애니펜정 300 ㎎/T  1T  tid  통증 시 식후, 단기간
 > ```
 >
-> 약제 정보: [애니펜정·300 ㎎](https://www.health.kr/drug/A11AEEEEE0492)
+> 약제 정보: [<mark style="color:blue;">애니펜정 300 ㎎</mark>](https://www.health.kr/drug/A11AEEEEE0492)
 >
-> _✽NSAID는 한 가지만 사용하고 타이레놀 ER을 일률적으로 추가하지 않음. 통증 조절이 불충분하면 감염·폐쇄·신기능 악화 및 감압/제거술 적응증을 재평가하고, 의료기관에서 정맥주사 acetaminophen 등 제품별 허가사항에 맞는 추가 진통 전략을 검토함. 타이레놀 ER로 변경하는 경우에도 TCA·바르비탈계 복용 등 금기와 이미 복용한 acetaminophen 총량을 확인함._
+> _✽애니펜은 dexibuprofen 제제임. NSAID는 한 가지만 사용하고 타이레놀 ER을 일률적으로 추가하지 않음. 통증 조절이 불충분하면 감염·폐쇄·신기능 악화 및 감압/제거술 적응증을 재평가하고, 의료기관에서 정맥주사 acetaminophen 등 제품별 허가사항에 맞는 추가 진통 전략을 검토함. 타이레놀 ER로 변경하는 경우에도 TCA·바르비탈계 복용 등 금기와 이미 복용한 acetaminophen 총량을 확인함._
 
 > **처방례 2. MET(주로 5\~10 ㎜ 원위 요관결석)**
 >
 > ```
-> 한미탐스캡슐 0.4 ㎎/C[tamsulosin]  1C qd  식후
-> 애니펜정 300 ㎎/T[dexibuprofen]  1T tid  통증 시, 식후, 단기간
+> 한미탐스캡슐 0.4 ㎎/C  1C  qd  식후
+> 애니펜정 300 ㎎/T  1T  tid  통증 시 식후, 단기간
 > ```
 >
-> 약제 정보: [한미탐스캡슐·0.4 ㎎](https://www.health.kr/drug/2016010500011) · [애니펜정·300 ㎎](https://www.health.kr/drug/A11AEEEEE0492)
+> 약제 정보: [<mark style="color:blue;">한미탐스캡슐 0.4 ㎎</mark>](https://www.health.kr/drug/2016010500011) · [<mark style="color:blue;">애니펜정 300 ㎎</mark>](https://www.health.kr/drug/A11AEEEEE0492)
 >
 > _✽tamsulosin의 요로결석 사용은 국내 허가 외. 약 30일 이내 재평가하되 중간 경과 확인을 계획하고, 감염·신기능 악화·난치성 통증이면 즉시 중단·의뢰. 기립성 저혈압 및 사정 장애 안내._
 
 > **처방례 3. NSAID 단독 효과가 불충분하여 복합제로 대체하는 경우**
 >
 > ```
-> 마이폴캡슐[acetaminophen 250 ㎎+ibuprofen 200 ㎎+codeine phosphate hydrate 10 ㎎]/C
-> 1C tid  필요 시, 단기간  (기존 NSAID 중단)
+> 마이폴캡슐  1C  tid  필요시 단기간  (기존 NSAID 중단)
 > ```
 >
-> 약제 정보: [마이폴캡슐·acetaminophen 250 ㎎/ibuprofen 200 ㎎/codeine phosphate hydrate 10 ㎎](https://www.health.kr/drug/A11AOOOOO1290)
+> 약제 정보: [<mark style="color:blue;">마이폴캡슐</mark>](https://www.health.kr/drug/A11AOOOOO1290)
 >
-> _✽기존 NSAID에 추가하지 않음. NSAID 금기 환자에게 사용하지 않으며, acetaminophen 총량·졸림·호흡억제·변비를 확인함. 조절되지 않는 산통은 약제 변경만으로 지연하지 않고 감압/제거술 평가._
+> _✽1캡슐에 acetaminophen 250 ㎎, ibuprofen 200 ㎎, codeine phosphate hydrate 10 ㎎이 들어 있음. 기존 NSAID에 추가하지 않음. NSAID 금기 환자에게 사용하지 않으며, acetaminophen 총량·졸림·호흡억제·변비를 확인함. 조절되지 않는 산통은 약제 변경만으로 지연하지 않고 감압/제거술 평가._
 
 > **처방례 3-1. NSAID 금기이며 acetaminophen만으로 부족한 경우**
 >
 > ```
-> 하이코돈정5 ㎎[hydrocodone tartrate 5 ㎎+acetaminophen 325 ㎎]/T
-> 1T q6h prn  단기간
+> 하이코돈정 5/325 ㎎/T  1T  q6h  필요시 단기간
 > ```
 >
-> 약제 정보: [하이코돈정·hydrocodone tartrate 5 ㎎/acetaminophen 325 ㎎](https://www.health.kr/drug/2012040200006)
+> 약제 정보: [<mark style="color:blue;">하이코돈정 5/325 ㎎</mark>](https://www.health.kr/drug/2012040200006)
 >
-> _✽최저 용량의 예시. 중증 신·간장애에서는 축적 위험이 있어 별도 조절·평가가 필요하며, NSAID 금기라는 이유만으로 자동 선택하지 않음. 다른 opioid·진정제·음주와 병용하지 않으며 운전 금지. 복합제의 acetaminophen도 총량에 포함함._
+> _✽1정에 hydrocodone tartrate 5 ㎎, acetaminophen 325 ㎎이 들어 있음. 최저 용량의 예시. 중증 신·간장애에서는 축적 위험이 있어 별도 조절·평가가 필요하며, NSAID 금기라는 이유만으로 자동 선택하지 않음. 다른 opioid·진정제·음주와 병용하지 않으며 운전 금지. 복합제의 acetaminophen도 총량에 포함함._
 
 > **처방례 4. 재발성 calcium stone + 지속 고칼슘뇨**
 >
 > ```
-> 다이크로짇정 25 ㎎/T[hydrochlorothiazide]  1T qd  아침
+> 다이크로짇정 25 ㎎/T  1T  qd  아침
 > ```
 >
-> 약제 정보: [다이크로짇정·25 ㎎](https://www.health.kr/drug/A11A0450A0076)
+> 약제 정보: [<mark style="color:blue;">다이크로짇정 25 ㎎</mark>](https://www.health.kr/drug/A11A0450A0076)
 >
-> _✽저염식 후에도 고칼슘뇨·재발이 지속될 때 이득·위험을 상의하여 선택하는 국내 허가 외 처방. 혈압·Na·K·Cr·요산·혈당 확인. Citrate를 일률적으로 병용하지 않으며 저구연산염뇨 등 별도 적응증이 있을 때 추가함._
+> _✽다이크로짇은 hydrochlorothiazide 제제임. 저염식 후에도 고칼슘뇨·재발이 지속될 때 이득·위험을 상의하여 선택하는 국내 허가 외 처방. 혈압·Na·K·Cr·요산·혈당 확인. Citrate를 일률적으로 병용하지 않으며 저구연산염뇨 등 별도 적응증이 있을 때 추가함._
 
 > **처방례 4-1. 저구연산염뇨성 calcium oxalate stone**
 >
 > ```
-> 유로시트라케이10mEq서방정 10 mEq/T  1T tid  식사 중
-> 중증 저구연산염뇨 시 : 2T tid(60 mEq/d)로 시작 고려
+> 유로시트라케이10mEq서방정  1T  tid  식사 중
+> → 중증 저구연산염뇨이면 2T  tid(60 mEq/d)로 시작 고려
 > ```
 >
-> 약제 정보: [유로시트라케이10mEq서방정·10 mEq](https://www.health.kr/drug/A11AOOOOO9528)
+> 약제 정보: [<mark style="color:blue;">유로시트라케이10mEq서방정</mark>](https://www.health.kr/drug/A11AOOOOO9528)
 >
 > _✽24시간 urine citrate·pH와 혈청 K·신기능에 따라 조절; 100 mEq/d 초과 금지. 서방정이므로 포 단위로 쓰지 않으며 분할·분쇄·씹기 금지. 고칼륨혈증·만성 신부전·항콜린제 병용 등 금기 및 drospirenone 피임약 복용 확인._
 
 > **처방례 5. Uric acid stone - 경구 용해 치료**
 >
 > ```
-> 유로시트라케이10mEq서방정 10 mEq/T  2T tid(60 mEq/d)  식사 중/식후
-> 소변 pH 및 K·신기능에 따라 조절, 100 mEq/d 초과 금지
+> 유로시트라케이10mEq서방정  2T  tid(60 mEq/d)  식사 중 또는 식후
 > ```
 >
-> 약제 정보: [유로시트라케이10mEq서방정·10 mEq](https://www.health.kr/drug/A11AOOOOO9528)
+> 약제 정보: [<mark style="color:blue;">유로시트라케이10mEq서방정</mark>](https://www.health.kr/drug/A11AOOOOO9528)
 >
-> _✽초기 용량의 예시이며 전문의와 치료 계획 수립. pH 7.0\~7.2는 EAU §3.4.4 용해 목표(Fig. 4.7은 6.5\~7.2)이며 AUA 내과적 관리 2026은 6.5\~7.0을 제시함(국내 허가 일반 목표 6.0\~7.0과 구분). 자가 pH 및 영상으로 용해·폐쇄 해소 확인; 폐쇄 시 배액 병행, 감염성 폐쇄는 응급 감압을 우선함._
+> _✽소변 pH 및 K·신기능에 따라 조절하며 100 mEq/d를 초과하지 않음. 초기 용량의 예시이며 전문의와 치료 계획 수립. pH 7.0\~7.2는 EAU §3.4.4 용해 목표(Fig. 4.7은 6.5\~7.2)이며 AUA 내과적 관리 2026은 6.5\~7.0을 제시함(국내 허가 일반 목표 6.0\~7.0과 구분). 자가 pH 및 영상으로 용해·폐쇄 해소 확인; 폐쇄 시 배액 병행, 감염성 폐쇄는 응급 감압을 우선함._
 
 ***
 
@@ -561,12 +557,12 @@ EAU는 특히 **5\~10 ㎜ 원위부 요관결석**에서 α-blocker의 이득이
   * 천천히 일어나고 심한 어지럼·실신은 중단하고 진료; 발열·소변량 감소·난치성 통증은 중단하고 즉시 평가
   * 정액량 감소·무사정 가능(모두 역행성 사정은 아님), 임신 계획이 있으면 미리 알림
   * 전립선약·혈압약·발기부전약·조루약 복용 확인; 다른 α-차단제를 임의로 추가하지 않음
-* **thiazide(재발 예방)** - 시작·증량 후 4주 이내 전해질·신기능 확인, 혈압·요산·혈당 추적
+* **thiazide(재발 예방)** <mark style="color:blue;">\[다이크로짇]</mark> - 시작·증량 후 4주 이내 전해질·신기능 확인, 혈압·요산·혈당 추적
 * **citrate** <mark style="color:blue;">\[유로시트라케이]</mark> - 재발 예방과 요산결석 용해에 쓰이며 목적에 따라 용량·기간이 다름; 식사 중 또는 식후 30분 이내 통째로 삼키고 쪼개거나 씹지 않음
   * 신부전·고칼륨혈증, 칼륨보존성 이뇨제, 항콜린작용 약물(<mark style="color:blue;">\[네노마]</mark> 등), drospirenone 피임약 복용은 처방 전 확인; 칼륨 보충제·칼륨 함유 소금 대체품을 임의로 추가하지 않음
   * 혈청 K·신기능, 소변 pH·citrate 확인; 용해 치료는 pH 측정·용량 조절 계획을 따르고 영상 재검
   * 심한 구토·복통·검은 변·토혈은 중단하고 즉시 평가
-* **acetaminophen 중복 주의** - <mark style="color:blue;">\[타이레놀8시간이알]</mark>은 다른 acetaminophen 함유제와 함께 복용하지 않음; <mark style="color:blue;">\[마이폴]</mark>(250 ㎎/캡슐), <mark style="color:blue;">\[하이코돈5 ㎎]</mark>(325 ㎎/정)에도 함유되어 진통제를 바꿀 때 이미 복용한 양을 합산
+* **acetaminophen 중복 주의** - <mark style="color:blue;">\[타이레놀8시간이알]</mark>은 다른 acetaminophen 함유제와 함께 복용하지 않음; <mark style="color:blue;">\[마이폴]</mark>(250 ㎎/캡슐), <mark style="color:blue;">\[하이코돈]</mark>(325 ㎎/정)에도 함유되어 진통제를 바꿀 때 이미 복용한 양을 합산
   * 650 ㎎ 서방정은 24시간 6정(3,900 ㎎) 이내, 간질환·과음·쇠약 시 더 낮은 한도 지정
   * 타이레놀8시간이알에 애니펜·부루펜·낙센 등을 임의로 추가하지 않음; 마이폴은 ibuprofen을 함유하므로 다른 NSAID와 함께 복용하지 않음
 * **opioid 함유제** (<mark style="color:blue;">\[마이폴]</mark>, <mark style="color:blue;">\[하이코돈]</mark>) - 졸림·호흡억제 가능, 운전·음주를 피하고 수면제·항불안제·다른 opioid를 임의로 병용하지 않음; 깨우기 어렵거나 호흡이 느려지면 즉시 119/응급실
@@ -596,7 +592,7 @@ EAU는 특히 **5\~10 ㎜ 원위부 요관결석**에서 α-blocker의 이득이
 
 * [식품의약품안전처 의약품안전나라](https://nedrug.mfds.go.kr/): 국내 품목별 효능·효과, 용법·용량, 금기·주의사항 확인 자료.
 * 본문 관련 국내 품목: 부루펜정, 애니펜정300밀리그램, 한미탐스캡슐0.4밀리그램, 유로시트라케이10mEq서방정, 타이레놀8시간이알서방정, 마이폴캡슐, 하이코돈정5밀리그램, 다이크로짇정.
-* 질병코드: 저장된 `KCD9_251216(7).xlsx`, 「상병분류기호(전체)」 및 「상병분류기호(완전코드)」(대조일: 2026-11-11).
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
