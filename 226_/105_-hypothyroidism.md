@@ -307,9 +307,9 @@ flowchart TD
 
 ### <mark style="color:orange;">산후갑상선염 (Postpartum thyroiditis)</mark>
 
-* <mark style="background-color:red;">파괴성 갑상선중독기에 이어, 또는 단독으로 저하기(대개 분만 후 4\~8개월)가 나타날 수 있으며 일부는 영구 저하증으로 이행함</mark>
-* <mark style="background-color:red;">저하기 치료 : 현성 저하증 또는 TSH ＞10 mIU/L이면 LT4로 치료하고, TSH ≤10 mIU/L의 무증상 저하증은 증상·임신 계획 등에 따라 결정</mark>  <mark style="color:$info;">\[ATA 2026]</mark>
-* <mark style="background-color:red;">경과, Graves병과의 감별, 세부 치료 기준 및 장기 추적</mark> (☞ [산후갑상선염](106_-hyperthyroidism.md#postpartum-thyroiditis))
+* 파괴성 갑상선중독기에 이어, 또는 단독으로 저하기(대개 분만 후 4\~8개월)가 나타날 수 있으며 일부는 영구 저하증으로 이행함
+* 저하기 치료 : 현성 저하증 또는 TSH ＞10 mIU/L이면 LT4로 치료하고, TSH ≤10 mIU/L의 무증상 저하증은 증상·임신 계획 등에 따라 결정  <mark style="color:$info;">\[ATA 2026]</mark>
+* 경과, Graves병과의 감별, 세부 치료 기준 및 장기 추적 (☞ [산후갑상선염](106_-hyperthyroidism.md#postpartum-thyroiditis))
 
 ***
 

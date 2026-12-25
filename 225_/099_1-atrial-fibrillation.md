@@ -49,7 +49,7 @@
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* **(당일)** <mark style="background-color:red;">항응고 중 육안적 혈뇨</mark>  `출혈`
+* **(당일)** 항응고 중 육안적 혈뇨  `출혈`
 * **(당일)** 조기 심율동전환 여부를 판단해야 하는 신규 또는 발병 시점 불명의 AF  `신규 심방세동`
 * **(당일)** 심박수 조절에도 지속되는 빠른 심실 반응·증상  `조절되지 않는 심방세동`
 * **(당일)** 호흡곤란·부종 등이 악화되는 AF  `심부전 악화`
@@ -220,7 +220,7 @@ ESC 2024는 성별 항목을 제외한 CHA₂DS₂-VA를 권고함. **0점은 �
   * 활동성 중대한 출혈 등 실제 금기는 별도로 평가함
 * 교정 가능한 출혈 위험인자를 먼저 교정 : 혈압 조절, NSAID/항혈소판제 병용, 음주, 약물 상호작용 등
 
-<table data-header-hidden data-search="false"><thead><tr><th width="214"></th><th width="60"></th><th width="326"></th></tr></thead><tbody><tr><td><strong>항목</strong></td><td><strong>점수</strong></td><td><strong>내용</strong></td></tr><tr><td><strong>H</strong>ypertension</td><td>1</td><td>조절되지 않는 고혈압(수축기 ＞160 ㎜Hg)</td></tr><tr><td><strong>A</strong>bnormal renal/liver function</td><td>1 또는 2</td><td>신기능 이상(투석·이식·Cr ＞2.26 ㎎/㎗) 1점, 간기능 이상(간경변 또는 빌리루빈 ＞정상상한 2배이면서 AST/ALT/ALP ＞정상상한 3배) 1점 - 각각 해당 시 가산</td></tr><tr><td><strong>S</strong>troke</td><td>1</td><td>뇌졸중 과거력</td></tr><tr><td><strong>B</strong>leeding</td><td>1</td><td>출혈 병력 또는 출혈 소인</td></tr><tr><td><strong>L</strong>abile INR</td><td>1</td><td>불안정한 INR(warfarin 복용 시 TTR ＜60%)</td></tr><tr><td><strong>E</strong>lderly</td><td>1</td><td>65세 이상(대한부정맥학회 2024<mark style="background-color:red;">; 원 척도는 ＞65세</mark>)</td></tr><tr><td><strong>D</strong>rugs/alcohol</td><td>1 또는 2</td><td>출혈 유발 약물(항혈소판제·NSAID) 병용 1점, 과음<mark style="background-color:red;">(주 14단위 이상, 1단위 = 알코올 10 g; 대한부정맥학회 2024)</mark> 1점 - 각각 해당 시 가산</td></tr></tbody></table>
+<table data-header-hidden data-search="false"><thead><tr><th width="214"></th><th width="60"></th><th width="326"></th></tr></thead><tbody><tr><td><strong>항목</strong></td><td><strong>점수</strong></td><td><strong>내용</strong></td></tr><tr><td><strong>H</strong>ypertension</td><td>1</td><td>조절되지 않는 고혈압(수축기 ＞160 ㎜Hg)</td></tr><tr><td><strong>A</strong>bnormal renal/liver function</td><td>1 또는 2</td><td>신기능 이상(투석·이식·Cr ＞2.26 ㎎/㎗) 1점, 간기능 이상(간경변 또는 빌리루빈 ＞정상상한 2배이면서 AST/ALT/ALP ＞정상상한 3배) 1점 - 각각 해당 시 가산</td></tr><tr><td><strong>S</strong>troke</td><td>1</td><td>뇌졸중 과거력</td></tr><tr><td><strong>B</strong>leeding</td><td>1</td><td>출혈 병력 또는 출혈 소인</td></tr><tr><td><strong>L</strong>abile INR</td><td>1</td><td>불안정한 INR(warfarin 복용 시 TTR ＜60%)</td></tr><tr><td><strong>E</strong>lderly</td><td>1</td><td>65세 이상(대한부정맥학회 2024; 원 척도는 ＞65세)</td></tr><tr><td><strong>D</strong>rugs/alcohol</td><td>1 또는 2</td><td>출혈 유발 약물(항혈소판제·NSAID) 병용 1점, 과음(주 14단위 이상, 1단위 = 알코올 10 g; 대한부정맥학회 2024) 1점 - 각각 해당 시 가산</td></tr></tbody></table>
 
 * 3점 이상이면 출혈 고위험군으로 간주하여 더 자주 추적하고 교정 가능한 위험인자를 재평가; 최대 9점이며 신·간기능 및 약물·음주는 각각 가산함
 
@@ -234,7 +234,7 @@ ESC 2024는 성별 항목을 제외한 CHA₂DS₂-VA를 권고함. **0점은 �
 **관상동맥질환 동반 시 항혈전요법**
 
 * 장기 항응고가 필요한 AF + 안정 CAD에서, 재관류술 후 1년 경과 또는 재관류술이 필요하지 않은 CAD이고 스텐트 혈전증 병력이 없으면 **항응고제 단독**이 기본임. aspirin/clopidogrel을 자동으로 장기 추가하지 않음
-* 최근 PCI/ACS에서는 보통 짧은 삼중요법(항응고제 + aspirin + clopidogrel) 후 항응고제 + clopidogrel로 전환함. aspirin은 <mark style="background-color:red;">보통 1주 이내에 중단하고(대한부정맥학회 2024; ESC 2024), ACC/AHA 2023은 1\~4주 사이 중단을 권고함. 스텐트 혈전증 위험이 높으면 최대 1개월까지</mark> 개별화함. 병용 기간은 통상 안정 CAD의 PCI 후 최대 6개월, ACS 후 최대 12개월이며 출혈 위험에 따라 단축하고, 이후 항응고제 단독으로 전환함
+* 최근 PCI/ACS에서는 보통 짧은 삼중요법(항응고제 + aspirin + clopidogrel) 후 항응고제 + clopidogrel로 전환함. aspirin은 보통 1주 이내에 중단하고(대한부정맥학회 2024; ESC 2024), ACC/AHA 2023은 1\~4주 사이 중단을 권고함. 스텐트 혈전증 위험이 높으면 최대 1개월까지 개별화함. 병용 기간은 통상 안정 CAD의 PCI 후 최대 6개월, ACS 후 최대 12개월이며 출혈 위험에 따라 단축하고, 이후 항응고제 단독으로 전환함
 * CAD 예방용 rivaroxaban 2.5 ㎎ bid + aspirin은 AF 항응고 용량을 대체하지 않음 (☞ [협심증](097_-angina-pectoris.md))
 
 <mark style="color:$info;">\[ACC/AHA 2023; ESC 2024]</mark>
@@ -249,11 +249,11 @@ ESC 2024는 성별 항목을 제외한 CHA₂DS₂-VA를 권고함. **0점은 �
 
 <mark style="color:cyan;">**1차 약제**</mark>
 
-<table><thead><tr><th width="146">약제</th><th>경구 처방 예시</th><th>주의</th></tr></thead><tbody><tr><td><strong>β-차단제<br>bisoprolol</strong> <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AJJJJJ0165"><mark style="color:blue;">콩코르</mark></a><mark style="color:blue;">]</mark></td><td>1.25~2.5 ㎎ qd부터 시작하여 심박수·혈압에 따라 증량(통상 유지 1.25~10 ㎎/일)</td><td>AF 심박수 조절은 허가 외 사용(<mark style="background-color:red;">콩코르정 2.5 ㎎의</mark> 허가 적응증 : 안정형 만성 심부전). HFrEF 신규 시작은 안정된 상태에서 1.25 ㎎부터. 금기 : 맥박 ＜60회/분, SBP ≤100 ㎜Hg, 2~3도 방실차단, 쇼크·급성 심부전, 중증 천식·중증 COPD</td></tr><tr><td><strong>non-DHP CCB<br>diltiazem / verapamil</strong></td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0100A0232"><mark style="color:blue;">헤르벤서방</mark></a><mark style="color:blue;">]</mark> 90 ㎎ bid 또는<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1130A0333"><mark style="color:blue;">이솦틴서방</mark></a><mark style="color:blue;">]</mark> 180 ㎎ qd</td><td>헤르벤서방의 AF 심박수 조절은 허가 외 사용(허가 적응증 : 협심증·본태성고혈압); 이솦틴서방은 부정맥 적응증이 있음. LVEF ≤40%에서는 사용하지 않으며 <mark style="color:$info;">[ESC 2024]</mark>, 심부전이 동반되면 LVEF ＜50%에서도 회피 <mark style="color:$info;">[ESC 2026]</mark>. 금기 : 2~3도 방실차단, SBP ＜90 ㎜Hg, ivabradine 병용</td></tr><tr><td><strong>digoxin</strong> <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0100A0034"><mark style="color:blue;">디고신</mark></a><mark style="color:blue;">]</mark></td><td>유지 0.0625~0.25 ㎎ qd; 고령·신기능 저하 시 저용량</td><td>허가 유지량은 0.25~0.5 ㎎/일이나 지침은 저용량을 권고함. HFrEF 또는 다른 약제의 효과·내약성이 제한될 때 고려; 운동 시 조절 효과가 제한됨. 신기능·K·Mg 및 독성 증상을 확인하고 필요시 혈중농도 측정. 금기 : WPW 증후군, 폐쇄성 비후성 심근병증, 방실차단, 심실빈맥</td></tr></tbody></table>
+<table><thead><tr><th width="146">약제</th><th>경구 처방 예시</th><th>주의</th></tr></thead><tbody><tr><td><strong>β-차단제<br>bisoprolol</strong> <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AJJJJJ0165"><mark style="color:blue;">콩코르</mark></a><mark style="color:blue;">]</mark></td><td>1.25~2.5 ㎎ qd부터 시작하여 심박수·혈압에 따라 증량(통상 유지 1.25~10 ㎎/일)</td><td>AF 심박수 조절은 허가 외 사용(콩코르정 2.5 ㎎의 허가 적응증 : 안정형 만성 심부전). HFrEF 신규 시작은 안정된 상태에서 1.25 ㎎부터. 금기 : 맥박 ＜60회/분, SBP ≤100 ㎜Hg, 2~3도 방실차단, 쇼크·급성 심부전, 중증 천식·중증 COPD</td></tr><tr><td><strong>non-DHP CCB<br>diltiazem / verapamil</strong></td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0100A0232"><mark style="color:blue;">헤르벤서방</mark></a><mark style="color:blue;">]</mark> 90 ㎎ bid 또는<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1130A0333"><mark style="color:blue;">이솦틴서방</mark></a><mark style="color:blue;">]</mark> 180 ㎎ qd</td><td>헤르벤서방의 AF 심박수 조절은 허가 외 사용(허가 적응증 : 협심증·본태성고혈압); 이솦틴서방은 부정맥 적응증이 있음. LVEF ≤40%에서는 사용하지 않으며 <mark style="color:$info;">[ESC 2024]</mark>, 심부전이 동반되면 LVEF ＜50%에서도 회피 <mark style="color:$info;">[ESC 2026]</mark>. 금기 : 2~3도 방실차단, SBP ＜90 ㎜Hg, ivabradine 병용</td></tr><tr><td><strong>digoxin</strong> <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0100A0034"><mark style="color:blue;">디고신</mark></a><mark style="color:blue;">]</mark></td><td>유지 0.0625~0.25 ㎎ qd; 고령·신기능 저하 시 저용량</td><td>허가 유지량은 0.25~0.5 ㎎/일이나 지침은 저용량을 권고함. HFrEF 또는 다른 약제의 효과·내약성이 제한될 때 고려; 운동 시 조절 효과가 제한됨. 신기능·K·Mg 및 독성 증상을 확인하고 필요시 혈중농도 측정. 금기 : WPW 증후군, 폐쇄성 비후성 심근병증, 방실차단, 심실빈맥</td></tr></tbody></table>
 
 * 위 용량은 안정된 환자의 유지 치료 예시임
 * β-차단제와 non-DHP CCB 병용은 서맥·방실차단 위험 때문에 전문 감시하에 제한적으로 사용함
-* digoxin 혈중농도는 마지막 복용 후 최소 6시간 뒤 채혈하며, AF에서는 1.2 ng/㎖ 미만을 지향함<mark style="background-color:red;">; HFrEF가 동반되면 0.5\~0.9 ng/㎖</mark>
+* digoxin 혈중농도는 마지막 복용 후 최소 6시간 뒤 채혈하며, AF에서는 1.2 ng/㎖ 미만을 지향함; HFrEF가 동반되면 0.5\~0.9 ng/㎖
   * 디고신은 0.25 ㎎ 제형이므로 저용량 처방 시 조제 가능한 분할·투여간격을 확인함
 
 {% hint style="danger" %}
@@ -430,7 +430,7 @@ CHAMPION-AF는 항응고 가능한 환자에서 LAAO가 DOAC 대비 심혈관 �
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
 * **DOAC 공통** - 임의로 중단하면 뇌졸중 위험 증가; 수술·시술·발치 전 복용 약과 마지막 복용 시각을 알리고 중단·재개 계획 확인
-  * 멈추지 않는 출혈, 흑색변·토혈, <mark style="background-color:red;">다량의 혈뇨(혈괴·요폐 동반 포함),</mark> 갑작스러운 심한 두통·시야 이상·언어 장애, 두부 외상(겉으로 출혈이 없어도 해당)은 즉시 평가<mark style="background-color:red;">; 그 밖의 육안적 혈뇨는 당일 평가</mark>
+  * 멈추지 않는 출혈, 흑색변·토혈, 다량의 혈뇨(혈괴·요폐 동반 포함), 갑작스러운 심한 두통·시야 이상·언어 장애, 두부 외상(겉으로 출혈이 없어도 해당)은 즉시 평가; 그 밖의 육안적 혈뇨는 당일 평가
   * NSAID·아스피린·건강기능식품은 새로 복용하기 전 상담; 임신 계획·가능성 확인; 과다 월경·지속적인 질 출혈은 바로 알리고, 심하거나 실신·심한 어지럼이 동반되면 응급실
 * **apixaban** <mark style="color:blue;">\[엘리퀴스]</mark> - 1일 2회, 식사와 무관; 1일 1회로 줄여 복용하지 않음
 * **rivaroxaban** <mark style="color:blue;">\[자렐토]</mark> - AF 용량 15 ㎎·20 ㎎은 음식과 함께 복용
@@ -522,7 +522,7 @@ CHAMPION-AF는 항응고 가능한 환자에서 LAAO가 DOAC 대비 심혈관 �
 * **항응고제 공통**
   * 수술·시술·발치를 앞두고 있으면 약 이름과 마지막으로 먹은 시각을 알리십시오. 스스로 끊지 마십시오.
   * 소염진통제·아스피린·건강기능식품을 새로 먹기 전에 상담하십시오. 임신 계획이나 가능성이 있으면 미리 알리십시오.
-  * 피가 멈추지 않거나 <mark style="background-color:red;">소변에 피가 많이 나오거나 핏덩이가 섞이거나 소변이 막히면</mark> 즉시 진료받으십시오. <mark style="background-color:red;">소변이 붉은 정도라도 그날 안에 진료받으십시오.</mark> 월경량이 많거나 질 출혈이 계속되면 바로 알리고, 출혈이 심하거나 실신·심한 어지럼이 있으면 응급실로 가십시오.
+  * 피가 멈추지 않거나 소변에 피가 많이 나오거나 핏덩이가 섞이거나 소변이 막히면 즉시 진료받으십시오. 소변이 붉은 정도라도 그날 안에 진료받으십시오. 월경량이 많거나 질 출혈이 계속되면 바로 알리고, 출혈이 심하거나 실신·심한 어지럼이 있으면 응급실로 가십시오.
 * **자렐토**는 음식과 함께 복용하십시오.
 * **프라닥사**는 캡슐을 열거나 씹지 마십시오. 습기에 약하므로 원래 포장에 두고 다른 약통에 옮기지 마십시오.
 * **항응고제를 잊었을 때는 두 배로 먹지 마십시오.**

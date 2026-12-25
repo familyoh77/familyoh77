@@ -458,21 +458,21 @@ flowchart TD
 * 유병률 : 지역·대상군에 따라 다르며 대략 5\~10%; 고위험 자가면역질환군에서 더 흔함
 * 위험인자 : PPT 과거력, TPOAb 양성(가장 강력한 위험인자로, 양성 시 PPT 위험 33\~50%), 자가면역질환 병력·가족력, 초음파상 갑상선 저에코 소견
 * 경과 : PPT 과거력이 있으면 다음 임신에서 재발 위험 약 70%; 갑상선저하기가 관해된 여성의 10\~50%는 이후 수년 내 영구 갑상선저하증으로 이행 - 정상화 후 1년째 TSH 재검, 갑상선저하 증상 발생 또는 다음 임신 계획 시 조기 평가; 이후 영구 저하증 위험에 따라 장기 추적
-  * <mark style="background-color:red;">영구 저하증 위험인자 : 다분만력, 초음파상 저에코, 초기 저하증 중증도, TPOAb 양성, 고령, 유산력</mark>
+  * 영구 저하증 위험인자 : 다분만력, 초음파상 저에코, 초기 저하증 중증도, TPOAb 양성, 고령, 유산력
 
 #### <mark style="color:$primary;">Graves' disease와의 감별</mark>
 
-<table><thead><tr><th width="202.38092041015625">특징</th><th width="200">PPT 갑상선중독기</th><th>Graves' disease</th></tr></thead><tbody><tr><td><strong>갑상선중독 발생 시기</strong></td><td>산후 1~6개월</td><td>산후 3~12개월</td></tr><tr><td><strong>TRAb 또는 TSI</strong></td><td>음성</td><td>대부분 양성</td></tr><tr><td><strong>갑상선항진 증상</strong></td><td>대개 경미</td><td>심할 수 있음</td></tr><tr><td><strong>안병증</strong></td><td>없음</td><td>동반 가능</td></tr><tr><td><strong>갑상선중독기 지속 기간</strong></td><td>0~3개월</td><td>3개월 이상</td></tr><tr><td><strong>갑상선 혈류(도플러)</strong></td><td>낮음</td><td>높음</td></tr><tr><td><strong><mark style="background-color:red;">TT3/TT4 비율¹⁾</mark></strong></td><td><mark style="background-color:red;">전형적으로 ＜20</mark></td><td><mark style="background-color:red;">전형적으로 ＞20</mark></td></tr></tbody></table>
+<table><thead><tr><th width="202.38092041015625">특징</th><th width="200">PPT 갑상선중독기</th><th>Graves' disease</th></tr></thead><tbody><tr><td><strong>갑상선중독 발생 시기</strong></td><td>산후 1~6개월</td><td>산후 3~12개월</td></tr><tr><td><strong>TRAb 또는 TSI</strong></td><td>음성</td><td>대부분 양성</td></tr><tr><td><strong>갑상선항진 증상</strong></td><td>대개 경미</td><td>심할 수 있음</td></tr><tr><td><strong>안병증</strong></td><td>없음</td><td>동반 가능</td></tr><tr><td><strong>갑상선중독기 지속 기간</strong></td><td>0~3개월</td><td>3개월 이상</td></tr><tr><td><strong>갑상선 혈류(도플러)</strong></td><td>낮음</td><td>높음</td></tr><tr><td><strong>TT3/TT4 비율¹⁾</strong></td><td>전형적으로 ＜20</td><td>전형적으로 ＞20</td></tr></tbody></table>
 
-> ¹⁾_<mark style="background-color:red;">TT3 ng/㎗, TT4 ㎍/㎗ 단위 기준이며 다른 단위에는 같은 기준을 적용하지 않음</mark>_
+> ¹⁾_TT3 ng/㎗, TT4 ㎍/㎗ 단위 기준이며 다른 단위에는 같은 기준을 적용하지 않음_
 
-* <mark style="background-color:red;">TRAb/TSI가 가장 확실한 감별점임. 감별이 애매하면 보존적 경과 관찰을 우선하고 필요시 의뢰</mark>
+* TRAb/TSI가 가장 확실한 감별점임. 감별이 애매하면 보존적 경과 관찰을 우선하고 필요시 의뢰
 
 #### <mark style="color:$primary;">치료</mark>
 
 * 갑상선중독기 : 증상이 있는 경우 최소 유효 용량의 β-차단제(propranolol 또는 metoprolol - 수유 중 사용 가능)로 수 주간 대증 치료; 파괴성 갑상선염이므로 항갑상선제는 사용하지 않음
-* 갑상선저하기 : 현성 저하증 또는 TSH ＞10 mIU/L이면 levothyroxine 치료 (☞ [갑상선저하증](105_-hypothyroidism.md#drug-treatment)). <mark style="background-color:red;">TSH ≤10 mIU/L의 무증상 저하증은 증상, 6개월 이내 임신 계획, TPOAb 양성이 있으면 고려하고 수유 여부도 함께 판단(수유 자체에 대한 치료 이득 근거는 제한적)</mark>; 치료하지 않으면 4\~8주 간격 재검  <mark style="color:$info;">\[ATA 2026]</mark>
-* Levothyroxine을 시작한 경우 산후 1년 무렵 감량·중단을 고려하되, 곧 임신을 계획하거나 저하증이 지속되면 유지; 감량·중단 후 <mark style="background-color:red;">약 6주에 TSH 재검</mark>
+* 갑상선저하기 : 현성 저하증 또는 TSH ＞10 mIU/L이면 levothyroxine 치료 (☞ [갑상선저하증](105_-hypothyroidism.md#drug-treatment)). TSH ≤10 mIU/L의 무증상 저하증은 증상, 6개월 이내 임신 계획, TPOAb 양성이 있으면 고려하고 수유 여부도 함께 판단(수유 자체에 대한 치료 이득 근거는 제한적); 치료하지 않으면 4\~8주 간격 재검  <mark style="color:$info;">\[ATA 2026]</mark>
+* Levothyroxine을 시작한 경우 산후 1년 무렵 감량·중단을 고려하되, 곧 임신을 계획하거나 저하증이 지속되면 유지; 감량·중단 후 약 6주에 TSH 재검
 * TPOAb 양성 임신부에게 PPT 예방 목적의 levothyroxine이나 셀레늄 보충은 권고하지 않음(예방 효과 근거 부족)
 
 ***

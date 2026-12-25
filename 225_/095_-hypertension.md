@@ -722,7 +722,7 @@ DM·CKD·HMOD?"]
 * 부작용 : K↑, 남성에서 여성형 유방, 발기 부전; 여성에서 월경불순
 * 주의/금기 : 신부전, 고칼륨혈증
 
-<table><thead><tr><th width="220">성분명</th><th width="130">상품명</th><th>용량/일 [투여횟수]</th></tr></thead><tbody><tr><td>spironolactone</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11AOOOOO3515" title="약학정보원: 알닥톤필름코팅정25mg" data-kpic-body="1">알닥톤</a>]</mark></td><td>25~50 [1~2]</td></tr><tr><td>eplerenone <mark style="background-color:red;"><em>(에프레논 허가 취하)</em></mark></td><td>-</td><td>25~100 [1]</td></tr></tbody></table>
+<table><thead><tr><th width="220">성분명</th><th width="130">상품명</th><th>용량/일 [투여횟수]</th></tr></thead><tbody><tr><td>spironolactone</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11AOOOOO3515" title="약학정보원: 알닥톤필름코팅정25mg" data-kpic-body="1">알닥톤</a>]</mark></td><td>25~50 [1~2]</td></tr><tr><td>eplerenone <em>(에프레논 허가 취하)</em></td><td>-</td><td>25~100 [1]</td></tr></tbody></table>
 
 {% hint style="info" %}
 **Baxdrostat (<mark style="color:blue;">[BAXFENDY]</mark>)** - aldosterone synthase inhibitor (ASI). MRA가 수용체에서 알도스테론을 차단하는 것과 달리 부신에서 알도스테론 합성 자체를 억제함. 2026년 미국 FDA 승인: 다른 항고혈압제와 병용하여 다른 약제로 충분히 조절되지 않는 성인 고혈압의 혈압 강하에 사용; 초기 2 ㎎ 1일 1회(고칼륨혈증·저나트륨혈증 위험이 높은 경우 1 ㎎). 시작 전 및 치료 중 K·Na 모니터링이 필요하며, eGFR ＜45 ㎖/min/1.73㎡에서의 초기 투여 안전성·유효성은 확립되지 않음. 임상시험에서 고칼륨혈증 발생률은 1 ㎎ 투여군 6.6%, 2 ㎎ 투여군 10.2%로 보고됨. 국내는 2026년 9월 현재 품목허가 전으로 확인되므로 국내 처방 불가
@@ -750,7 +750,7 @@ DM·CKD·HMOD?"]
 
 **ACEI**
 
-<table><thead><tr><th width="180">성분명</th><th width="130">상품명</th><th>용량/일 [투여횟수]</th></tr></thead><tbody><tr><td>alacepril</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A1310A0254" title="약학정보원: 세타프릴정25mg" data-kpic-body="1">세타프릴</a>]</mark></td><td>25~75 [1 or 2]</td></tr><tr><td>captopril</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A0930A0241" title="약학정보원: 카프릴정25mg" data-kpic-body="1">카프릴</a>]</mark></td><td>25~200 [2]</td></tr><tr><td>cilazapril</td><td><mark style="color:blue;">[실라프릴]</mark></td><td>초기 1~1.25 ㎎ [1], 유지 2.5~5 ㎎ [1]; 신성 고혈압은 더 낮은 용량으로 시작</td></tr><tr><td>enalapril</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11AJJJJJ0525" title="약학정보원: 레니프릴정5mg" data-kpic-body="1">레니프릴</a>]</mark></td><td>5~40 [1 or 2]</td></tr><tr><td>fosinopril</td><td><mark style="color:blue;">[포시릴]</mark></td><td>10~40 [1 or 2]</td></tr><tr><td>imidapril</td><td><mark style="color:blue;">[타나트릴]</mark></td><td>2.5~10 [1]</td></tr><tr><td>lisinopril</td><td><mark style="color:blue;background-color:red;">[</mark><a href="https://www.health.kr/drug/A11A3060A0278"><mark style="color:blue;background-color:red;">제스트릴</mark></a><mark style="color:blue;background-color:red;">]</mark></td><td>5~40 [1]</td></tr><tr><td>perindopril</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11AKP08J0001" title="약학정보원: 아서틸정4mg" data-kpic-body="1">아서틸</a>]</mark></td><td>4~8 [1]</td></tr><tr><td>quinapril</td><td><mark style="color:blue;">[아큐프릴]</mark></td><td>5~80 [1 or 2]</td></tr><tr><td>ramipril</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A0740A0369" title="약학정보원: 트리테이스정2.5mg" data-kpic-body="1">트리테이스</a>]</mark></td><td>고혈압 2.5~10 ㎎ [1]; 신장애·간장애·신증 적응증은 별도 감량·상한 적용</td></tr></tbody></table>
+<table><thead><tr><th width="180">성분명</th><th width="130">상품명</th><th>용량/일 [투여횟수]</th></tr></thead><tbody><tr><td>alacepril</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A1310A0254" title="약학정보원: 세타프릴정25mg" data-kpic-body="1">세타프릴</a>]</mark></td><td>25~75 [1 or 2]</td></tr><tr><td>captopril</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A0930A0241" title="약학정보원: 카프릴정25mg" data-kpic-body="1">카프릴</a>]</mark></td><td>25~200 [2]</td></tr><tr><td>cilazapril</td><td><mark style="color:blue;">[실라프릴]</mark></td><td>초기 1~1.25 ㎎ [1], 유지 2.5~5 ㎎ [1]; 신성 고혈압은 더 낮은 용량으로 시작</td></tr><tr><td>enalapril</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11AJJJJJ0525" title="약학정보원: 레니프릴정5mg" data-kpic-body="1">레니프릴</a>]</mark></td><td>5~40 [1 or 2]</td></tr><tr><td>fosinopril</td><td><mark style="color:blue;">[포시릴]</mark></td><td>10~40 [1 or 2]</td></tr><tr><td>imidapril</td><td><mark style="color:blue;">[타나트릴]</mark></td><td>2.5~10 [1]</td></tr><tr><td>lisinopril</td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A3060A0278"><mark style="color:blue;">제스트릴</mark></a><mark style="color:blue;">]</mark></td><td>5~40 [1]</td></tr><tr><td>perindopril</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11AKP08J0001" title="약학정보원: 아서틸정4mg" data-kpic-body="1">아서틸</a>]</mark></td><td>4~8 [1]</td></tr><tr><td>quinapril</td><td><mark style="color:blue;">[아큐프릴]</mark></td><td>5~80 [1 or 2]</td></tr><tr><td>ramipril</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A0740A0369" title="약학정보원: 트리테이스정2.5mg" data-kpic-body="1">트리테이스</a>]</mark></td><td>고혈압 2.5~10 ㎎ [1]; 신장애·간장애·신증 적응증은 별도 감량·상한 적용</td></tr></tbody></table>
 
 **ARB**
 
@@ -800,7 +800,7 @@ DM·CKD·HMOD?"]
 
 **Cardioselective**
 
-<table><thead><tr><th width="160">성분명</th><th width="80">ISA</th><th width="130">상품명</th><th>용량/일 [투여횟수]</th></tr></thead><tbody><tr><td>atenolol</td><td>-</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A3060B0004" title="약학정보원: 현대테놀민정25mg" data-kpic-body="1">테놀민</a>]</mark></td><td>25~100 [1]</td></tr><tr><td>betaxolol</td><td>-</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A1310A0214" title="약학정보원: 부광켈론정10mg" data-kpic-body="1">켈론</a>]</mark></td><td>5~20 [1]</td></tr><tr><td>bevantolol</td><td>-</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A3324A0233" title="약학정보원: 칼반정100mg" data-kpic-body="1">칼반</a>]</mark></td><td>100~200 [2]</td></tr><tr><td>bisoprolol</td><td>-</td><td><mark style="color:blue;background-color:red;">[</mark><a href="https://www.health.kr/drug/A11AFFFFF0258"><mark style="color:blue;background-color:red;">콩코르</mark></a><mark style="color:blue;background-color:red;">]</mark></td><td><mark style="background-color:red;">5~10 [1]</mark></td></tr><tr><td>celiprolol</td><td>+</td><td>-</td><td>200~400 [1]</td></tr><tr><td>metoprolol</td><td>-</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A0450A0329" title="약학정보원: 베타록정100mg" data-kpic-body="1">베타록</a>]</mark></td><td>25~400 [1 or 2]</td></tr><tr><td>nebivolol¹⁾</td><td>-</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11AOOOOO9370" title="약학정보원: 네비레트정" data-kpic-body="1">네비레트</a>]</mark></td><td>2.5~5 [1]</td></tr></tbody></table>
+<table><thead><tr><th width="160">성분명</th><th width="80">ISA</th><th width="130">상품명</th><th>용량/일 [투여횟수]</th></tr></thead><tbody><tr><td>atenolol</td><td>-</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A3060B0004" title="약학정보원: 현대테놀민정25mg" data-kpic-body="1">테놀민</a>]</mark></td><td>25~100 [1]</td></tr><tr><td>betaxolol</td><td>-</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A1310A0214" title="약학정보원: 부광켈론정10mg" data-kpic-body="1">켈론</a>]</mark></td><td>5~20 [1]</td></tr><tr><td>bevantolol</td><td>-</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A3324A0233" title="약학정보원: 칼반정100mg" data-kpic-body="1">칼반</a>]</mark></td><td>100~200 [2]</td></tr><tr><td>bisoprolol</td><td>-</td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AFFFFF0258"><mark style="color:blue;">콩코르</mark></a><mark style="color:blue;">]</mark></td><td>5~10 [1]</td></tr><tr><td>celiprolol</td><td>+</td><td>-</td><td>200~400 [1]</td></tr><tr><td>metoprolol</td><td>-</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A0450A0329" title="약학정보원: 베타록정100mg" data-kpic-body="1">베타록</a>]</mark></td><td>25~400 [1 or 2]</td></tr><tr><td>nebivolol¹⁾</td><td>-</td><td><mark style="color:blue;">[<a href="https://www.health.kr/drug/A11AOOOOO9370" title="약학정보원: 네비레트정" data-kpic-body="1">네비레트</a>]</mark></td><td>2.5~5 [1]</td></tr></tbody></table>
 
 **Non-cardioselective**
 
@@ -1035,7 +1035,7 @@ _\*ARNI(심부전 동반 시 ACEI/ARB보다 우선), SGLT2i(CKD·심부전·알�
 * 1차 예방 : 출혈 위험이 낮은 40\~70세의 고위험 고혈압 환자에서 개별적으로 고려할 수 있으나, routine 사용은 권고하지 않음; USPSTF는 ≥60세에서 1차 예방 목적으로 새로 시작하지 않도록 권고 (아래 국내 권고와 구분)
 * 금기 : 높은 위장 출혈 위험 (예: 활동성 소화성 궤양), 출혈성 소인, aspirin 과민
 * 용량 : 100 ㎎ (75\~162 ㎎)
-* <mark style="background-color:red;">ASCVD 이차 예방에서</mark> clopidogrel (75 ㎎/d) <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11ABBBBB0533" title="약학정보원: 플라빅스정75mg" data-kpic-body="1">플라빅스</a>]</mark> <mark style="background-color:red;">단독요법도 선택할 수 있으며, aspirin 과민이 있을 때로 한정하지 않음</mark> (☞ [<mark style="background-color:red;">항혈소판제</mark>](../231_/214_-anti-thrombotics-anti-coagulants.md#antiplatelet))
+* ASCVD 이차 예방에서 clopidogrel (75 ㎎/d) <mark style="color:blue;">\[<a href="https://www.health.kr/drug/A11ABBBBB0533" title="약학정보원: 플라빅스정75mg" data-kpic-body="1">플라빅스</a>]</mark> 단독요법도 선택할 수 있으며, aspirin 과민이 있을 때로 한정하지 않음 (☞ [항혈소판제](../231_/214_-anti-thrombotics-anti-coagulants.md#antiplatelet))
 
 **대한고혈압학회**
 
@@ -1192,11 +1192,11 @@ _\*ARNI(심부전 동반 시 ACEI/ARB보다 우선), SGLT2i(CKD·심부전·알�
 ### <mark style="color:orange;">관상동맥병</mark>
 
 * ≥130/80 ㎜Hg에서 치료 시작, 목표 혈압 ＜130/80 ㎜Hg <mark style="color:$info;">\[2026 대한고혈압학회]</mark>
-* <mark style="background-color:red;">맥박수는 고정된 목표보다 증상, 혈압 및 내약성에 따라 조절(ESH 참고치 60\~80/분)</mark>
+* 맥박수는 고정된 목표보다 증상, 혈압 및 내약성에 따라 조절(ESH 참고치 60\~80/분)
 * 선택 약제 : ACEI/ARB, BB
   * angina가 있는 CAD 환자의 경우 BB, DHP/non-DHP CCB
   * BB와 non-DHP CCB (diltiazem, verapamil) 병용은 회피 (서맥·전도장애·심부전 위험)
-  * 맥박수가 ＜50/분인 경우 BB 또는 non-DHP는 시작하지 않음<mark style="background-color:red;">; 콩코르는 맥박 ＜60/분 또는 SBP ≤100 ㎜Hg이면 금기</mark>
+  * 맥박수가 ＜50/분인 경우 BB 또는 non-DHP는 시작하지 않음; 콩코르는 맥박 ＜60/분 또는 SBP ≤100 ㎜Hg이면 금기
 
 ### <mark style="color:orange;">심부전</mark>
 
@@ -1209,7 +1209,7 @@ _\*ARNI(심부전 동반 시 ACEI/ARB보다 우선), SGLT2i(CKD·심부전·알�
   * ARNI(sacubitril/valsartan)는 ACEI/ARB보다 우선 권고 <mark style="color:$info;">\[2026 대한고혈압학회, I/A]</mark>; ARNI 사용 불가 시 ACEI 또는 ARB로 대체
   * 1차 병용 : ARNI(또는 ACEI/ARB) + β-차단제 + spironolactone + SGLT2i
   * 위 병용에도 미조절 시 → thiazide계 이뇨제 추가 → 그래도 미조절 시 → DHP-CCB 추가
-* HFpEF <mark style="color:$info;">\[2025 ACC/AHA]</mark> : 체액 과부하에는 이뇨제; β-차단제는 부정맥·ACS 등 특정 적응증 외에는 피함; 당뇨병 유무와 관계없이 SGLT2i 고려(저혈압 모니터링)<mark style="background-color:red;">; 2026 ESC는 SGLT2i + MRA를 기본 치료로 권고</mark> (☞ [<mark style="background-color:red;">심부전</mark>](098_-heart-failure.md))
+* HFpEF <mark style="color:$info;">\[2025 ACC/AHA]</mark> : 체액 과부하에는 이뇨제; β-차단제는 부정맥·ACS 등 특정 적응증 외에는 피함; 당뇨병 유무와 관계없이 SGLT2i 고려(저혈압 모니터링); 2026 ESC는 SGLT2i + MRA를 기본 치료로 권고 (☞ [심부전](098_-heart-failure.md))
 * 증상이 있는 hypervolemia(폐 &/또는 말초 부종) 시 : 이뇨제
 * non-DHP CCB(verapamil, diltiazem)는 좌심실 수축 기능을 저하시킬 수 있으므로 HFrEF에서는 피함
 * α-차단제는 신경호르몬계 활성화, 수분 저류, 심부전 악화를 유발할 수 있어 사용에 주의 <mark style="color:$info;">\[2026 대한고혈압학회]</mark>
@@ -1361,13 +1361,13 @@ _⁴⁾ thiazide계 이뇨제를 포함한 3개 계열로도 목표에 도달하
 
 <mark style="color:cyan;">**임상 양상별 정맥내 강압제 선택**</mark>
 
-<table><thead><tr><th>임상 양상</th><th width="187.619140625">Timeline/Target</th><th width="198.3809815625">주요 정주 약제</th><th width="149.317626953125">핵심 사항</th></tr></thead><tbody><tr><td>악성 고혈압 TMA/AKI</td><td>첫 1시간 MAP 약 20~25% 감소</td><td>labetalol, nicardipine</td><td>장기 관류를 고려하여 점진적 강압</td></tr><tr><td>고혈압성 뇌증</td><td>첫 1시간 MAP 약 20~25% 감소</td><td>labetalol, nicardipine</td><td>과도한 급강압 금지</td></tr><tr><td>급성 뇌경색, 재관류치료 없음</td><td>BP ≥220/120이면 첫 24시간 약 15% 감소 고려</td><td>labetalol, nicardipine 등</td><td>＜220/120이면 일반적으로 급성기 강압하지 않음</td></tr><tr><td>급성 뇌경색, IV thrombolysis</td><td>치료 전 ＜185/110; 치료 후 첫 24시간 ＜180/105</td><td>labetalol, nicardipine 등</td><td>2026 AHA/ASA</td></tr><tr><td>급성 뇌경색, EVT 후</td><td>시술 중 및 후 24시간 ≤180/105 유지; SBP ＜140의 집중 강압은 피함</td><td>개별화</td><td>2026 AHA/ASA: 집중 강압은 기능적 예후 악화 가능</td></tr><tr><td>급성 뇌내출혈</td><td><mark style="background-color:red;">SBP 140~220이면 치료 시작 30~60분 안에 130~140 ㎜Hg로 낮춤(발병 6시간 이내 시작이 이상적); ＞220이면 더 천천히 낮춤</mark></td><td>nicardipine, labetalol 등</td><td><mark style="background-color:red;">2026 AHA/ASA; 초기 조절 후 수일간 혈압 변동을 최소화</mark></td></tr><tr><td>급성관상동맥증후군/폐부종</td><td>임상 상황에 따라 신속한 강압</td><td>NTG, nicardipine 등</td><td>허혈·관류 상태를 함께 고려</td></tr><tr><td>급성 대동맥증후군</td><td>SBP ＜120 또는 장기 관류 유지 가능한 최저 혈압, HR 60~80/분</td><td>esmolol 또는 labetalol + 혈관확장제</td><td>즉시 치료; 혈관확장제는 β-차단 후 추가(반사성 빈맥 방지)</td></tr><tr><td>자간증/중증 전자간증/HELLP</td><td>SBP ＜160 및 DBP ＜110</td><td>labetalol, nifedipine 또는 hydralazine + magnesium sulfate</td><td>신속한 강압 및 경련 예방</td></tr></tbody></table>
+<table><thead><tr><th>임상 양상</th><th width="187.619140625">Timeline/Target</th><th width="198.3809815625">주요 정주 약제</th><th width="149.317626953125">핵심 사항</th></tr></thead><tbody><tr><td>악성 고혈압 TMA/AKI</td><td>첫 1시간 MAP 약 20~25% 감소</td><td>labetalol, nicardipine</td><td>장기 관류를 고려하여 점진적 강압</td></tr><tr><td>고혈압성 뇌증</td><td>첫 1시간 MAP 약 20~25% 감소</td><td>labetalol, nicardipine</td><td>과도한 급강압 금지</td></tr><tr><td>급성 뇌경색, 재관류치료 없음</td><td>BP ≥220/120이면 첫 24시간 약 15% 감소 고려</td><td>labetalol, nicardipine 등</td><td>＜220/120이면 일반적으로 급성기 강압하지 않음</td></tr><tr><td>급성 뇌경색, IV thrombolysis</td><td>치료 전 ＜185/110; 치료 후 첫 24시간 ＜180/105</td><td>labetalol, nicardipine 등</td><td>2026 AHA/ASA</td></tr><tr><td>급성 뇌경색, EVT 후</td><td>시술 중 및 후 24시간 ≤180/105 유지; SBP ＜140의 집중 강압은 피함</td><td>개별화</td><td>2026 AHA/ASA: 집중 강압은 기능적 예후 악화 가능</td></tr><tr><td>급성 뇌내출혈</td><td>SBP 140~220이면 치료 시작 30~60분 안에 130~140 ㎜Hg로 낮춤(발병 6시간 이내 시작이 이상적); ＞220이면 더 천천히 낮춤</td><td>nicardipine, labetalol 등</td><td>2026 AHA/ASA; 초기 조절 후 수일간 혈압 변동을 최소화</td></tr><tr><td>급성관상동맥증후군/폐부종</td><td>임상 상황에 따라 신속한 강압</td><td>NTG, nicardipine 등</td><td>허혈·관류 상태를 함께 고려</td></tr><tr><td>급성 대동맥증후군</td><td>SBP ＜120 또는 장기 관류 유지 가능한 최저 혈압, HR 60~80/분</td><td>esmolol 또는 labetalol + 혈관확장제</td><td>즉시 치료; 혈관확장제는 β-차단 후 추가(반사성 빈맥 방지)</td></tr><tr><td>자간증/중증 전자간증/HELLP</td><td>SBP ＜160 및 DBP ＜110</td><td>labetalol, nifedipine 또는 hydralazine + magnesium sulfate</td><td>신속한 강압 및 경련 예방</td></tr></tbody></table>
 
 _TMA=thrombotic micro-angiopathy, AKI=acute kidney injury, MAP=mean arterial pressure, NTG=Nitroglycerin_
 
 <p align="center"><em><mark style="color:$info;">Ref. 2026 KSH; 2025 AHA/ACC high BP guideline; 2026 AHA/ASA acute ischemic stroke guideline; 2026 AHA/ASA spontaneous ICH guideline.</mark></em></p>
 
-※ <mark style="background-color:red;">급성 자발성 ICH에서 SBP 140\~220 ㎜Hg이면 치료 시작 30\~60분 안에 130\~140 ㎜Hg로 낮추며, 발병 6시간 이내 시작이 이상적임. SBP ＞220 ㎜Hg이면 더 천천히 낮춤. 혈종 ≥30 ㎖, NIHSS ≥20 또는 수술이 필요한 환자는 같은 목표를 고려하되 강압 속도를 신경중환자·수술팀과 조율함. 초기 조절 후 수일간 혈압 변동을 최소화함</mark> <mark style="color:$info;background-color:red;">\[2026 AHA/ASA]</mark><mark style="background-color:red;">. SBP ＜130 ㎜Hg이면 강압제를 보류</mark> <mark style="color:$info;background-color:red;">\[2025 ACC/AHA]</mark>
+※ 급성 자발성 ICH에서 SBP 140\~220 ㎜Hg이면 치료 시작 30\~60분 안에 130\~140 ㎜Hg로 낮추며, 발병 6시간 이내 시작이 이상적임. SBP ＞220 ㎜Hg이면 더 천천히 낮춤. 혈종 ≥30 ㎖, NIHSS ≥20 또는 수술이 필요한 환자는 같은 목표를 고려하되 강압 속도를 신경중환자·수술팀과 조율함. 초기 조절 후 수일간 혈압 변동을 최소화함 <mark style="color:$info;">\[2026 AHA/ASA]</mark>. SBP ＜130 ㎜Hg이면 강압제를 보류 <mark style="color:$info;">\[2025 ACC/AHA]</mark>
 
 #### <mark style="color:$primary;">급성 중증 고혈압 (Acute Severe Hypertension)</mark>
 
@@ -1557,8 +1557,8 @@ _<mark style="color:$info;">\[2026 대한고혈압학회]</mark> SGLT2i - 심부
 * Endocrine Society. [Primary Aldosteronism: An Endocrine Society Clinical Practice Guideline](https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2). 2025
   * ARR 선별, 간섭 약물, 확진·편측성 평가
 * Juraschek SP, et al. [Orthostatic Hypotension in Adults With Hypertension: A Scientific Statement From the AHA](https://doi.org/10.1161/HYP.0000000000000236). Hypertension 2024;81:e16-e30
-* <mark style="background-color:red;">Ziai WC, et al.</mark> [<mark style="background-color:red;">2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage</mark>](https://doi.org/10.1161/STR.0000000000000541)<mark style="background-color:red;">. Stroke. 2026년 12월 17일 온라인 게재</mark>
-* <mark style="background-color:red;">ESC.</mark> [<mark style="background-color:red;">2026 ESC Guidelines for the management of heart failure</mark>](https://doi.org/10.1093/eurheartj/ehag100)<mark style="background-color:red;">. Eur Heart J 2026;47(38):5346</mark>
+* Ziai WC, et al. [2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage](https://doi.org/10.1161/STR.0000000000000541). Stroke. 2026년 12월 17일 온라인 게재
+* ESC. [2026 ESC Guidelines for the management of heart failure](https://doi.org/10.1093/eurheartj/ehag100). Eur Heart J 2026;47(38):5346
 * AHA/ASA. [2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke](https://doi.org/10.1161/STR.0000000000000513)
   * 급성 뇌졸중 유형별 혈압 관리
 * Bakkila BF, et al. [As-Needed Treatment of Postoperative Hypertension for Inpatient Surgical Patients: A Review](https://doi.org/10.1001/jamasurg.2026.2059). JAMA Surg 2026;161(8):840-845

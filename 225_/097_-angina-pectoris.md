@@ -349,14 +349,14 @@ _PCI=Percutaneous Coronary Intervention, CABG=Coronary Artery Bypass Grafting_
 * cardioselective β₁-차단제를 선호할 수 있으며, ISA가 있는 약제는 허혈성 심질환의 장기 치료에는 일반적으로 선호하지 않음 (☞ [β-차단제](095_-hypertension.md#v-v-adrenergic-receptor-blocker-bb))
 * atenolol : 협심증에서 100 ㎎/d를 1\~2회 분할(**최대 100 ㎎/d**); 고령·신장애에서는 저용량으로 개별화 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">테놀민</mark>](https://www.health.kr/drug/A11A3060B0004)<mark style="color:blue;">]</mark>
   * CrCl 15\~35 ㎖/min/1.73㎡이면 50 ㎎/d, ＜15이면 25 ㎎/d 또는 50 ㎎ 격일 투여
-* bisoprolol : <mark style="background-color:red;">5\~10 ㎎ qd</mark> <mark style="color:blue;background-color:red;">\[</mark>[<mark style="color:blue;background-color:red;">콩코르</mark>](https://www.health.kr/drug/A11AFFFFF0258)<mark style="color:blue;background-color:red;">]</mark><mark style="background-color:red;">. 콩코르정 2.5 ㎎은 심부전에만 허가됨</mark>
+* bisoprolol : 5\~10 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">콩코르</mark>](https://www.health.kr/drug/A11AFFFFF0258)<mark style="color:blue;">]</mark>. 콩코르정 2.5 ㎎은 심부전에만 허가됨
 * carvedilol : 속방정 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">딜라트렌</mark>](https://www.health.kr/drug/A11A0120A0673)<mark style="color:blue;">]</mark>과 서방정 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">딜라트렌에스알</mark>](https://www.health.kr/drug/2022062900002)<mark style="color:blue;">]</mark>의 용량을 구분함
   * **만성 안정 협심증**(서방정) : 처음 2일 32 ㎎ qd, 이후 64 ㎎ qd; 64 ㎎으로 2주 투여 후 필요시 비고령자에서 128 ㎎ qd까지 증량 가능. 식사와 함께 정제 전체를 삼킴
   * 속방정 12.5 ㎎ bid는 서방정 32 ㎎ qd, 속방정 25 ㎎ bid는 서방정 64 ㎎ qd에 상응함. **㎎ 대 ㎎으로 대체하지 않음**; 심부전의 시작·증량 일정은 별도임
 * metoprolol : 제품의 염(succinate·tartrate)과 함량 표기를 구분하여 사용; HFrEF 용량은 심부전 챕터를 따름 (☞ [심부전](098_-heart-failure.md))
 
 {% hint style="info" %}
-**COPD와 β-차단제** : 지침상 COPD 자체는 모든 β-차단제의 일률적 금기가 아니며, 심혈관 적응증이 있으면 심선택적 β₁-차단제를 고려할 수 있음. 다만 **테놀민<mark style="background-color:red;">과 콩코르</mark>는 중증 기관지천식·COPD가, 딜라트렌은 천식·COPD 등 기관지 경련성 질환과 그 병력이 금기**이므로, 계열에 대한 지침 권고를 근거로 제품별 금기를 무시하지 않음. 활동성/중증 기관지경련에서는 피함.
+**COPD와 β-차단제** : 지침상 COPD 자체는 모든 β-차단제의 일률적 금기가 아니며, 심혈관 적응증이 있으면 심선택적 β₁-차단제를 고려할 수 있음. 다만 **테놀민과 콩코르는 중증 기관지천식·COPD가, 딜라트렌은 천식·COPD 등 기관지 경련성 질환과 그 병력이 금기**이므로, 계열에 대한 지침 권고를 근거로 제품별 금기를 무시하지 않음. 활동성/중증 기관지경련에서는 피함.
 {% endhint %}
 
 {% hint style="info" %}
@@ -387,7 +387,7 @@ _PCI=Percutaneous Coronary Intervention, CABG=Coronary Artery Bypass Grafting_
 * verapamil 서방형 : 180 또는 240 ㎎ qd로 시작하며 필요시 최대 480 ㎎/d를 2회 분할 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">이솦틴 서방</mark>](https://www.health.kr/drug/A11A1130A0333)<mark style="color:blue;">]</mark>
 * 작용 : negative chronotropic/dromotropic 및 negative inotropic effect
 * 부작용 : 서맥, 방실전도 장애, 변비, 말초 부종
-* 금기/주의 : 고도 방실전도 장애, sick sinus syndrome, 심한 서맥, 좌심실 수축기 기능저하<mark style="background-color:red;">(LVEF ≤40%; 심부전이 동반되면 ＜50%)</mark> 또는 비보상성 심부전에서는 피함; ivabradine과 병용 금기
+* 금기/주의 : 고도 방실전도 장애, sick sinus syndrome, 심한 서맥, 좌심실 수축기 기능저하(LVEF ≤40%; 심부전이 동반되면 ＜50%) 또는 비보상성 심부전에서는 피함; ivabradine과 병용 금기
 
 {% hint style="info" %}
 **β-차단제와 non-DHP CCB 병용** : 둘 다 심박수와 AV conduction을 억제하므로 서맥·방실차단 위험이 증가함. 일반적인 일차의료에서는 병용을 피하고, 꼭 필요한 경우 ECG·맥박·혈압을 면밀히 모니터링.
@@ -398,9 +398,9 @@ _PCI=Percutaneous Coronary Intervention, CABG=Coronary Artery Bypass Grafting_
 * 작용 : 혈압↓, afterload↓, MI 후 cardiac remodeling 억제
 * 적응증 : 고혈압, 당뇨병, CKD, 심부전 또는 좌심실 수축기 기능 저하 동반 시; 동반질환이 없더라도 심혈관 위험이 매우 높은 CCS에서 ACEI를 고려할 수 있음
 * 부작용 : 기침(ACEI), 고칼륨혈증, 혈관부종; 단순 ACEI 기침이면 ARB 전환 가능. 혈관부종 병력이 있으면 ACEI를 재투여하지 않고 ARB도 위험을 평가하여 선택함
-* 시작·증량 후 <mark style="background-color:red;">2\~4주(심부전 등 고위험군은 1\~2주)</mark> 내 혈압·Cr/eGFR·K⁺를 확인함. 임신 중 사용 금기이며 ACEI+ARB를 병용하지 않음
+* 시작·증량 후 2\~4주(심부전 등 고위험군은 1\~2주) 내 혈압·Cr/eGFR·K⁺를 확인함. 임신 중 사용 금기이며 ACEI+ARB를 병용하지 않음
 * enalapril : 5\~40 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">레니프릴</mark>](https://www.health.kr/drug/A11AJJJJJ0525)<mark style="color:blue;">]</mark>
-* lisinopril : 5\~40 ㎎/d <mark style="color:blue;background-color:red;">\[</mark>[<mark style="color:blue;background-color:red;">제스트릴</mark>](https://www.health.kr/drug/A11A3060A0278)<mark style="color:blue;background-color:red;">]</mark>
+* lisinopril : 5\~40 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">제스트릴</mark>](https://www.health.kr/drug/A11A3060A0278)<mark style="color:blue;">]</mark>
 * ramipril : 2.5\~10 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">트리테이스</mark>](https://www.health.kr/drug/A11A0740A0369)<mark style="color:blue;">]</mark>
 
 ### <mark style="color:orange;">Nitrate</mark>

@@ -16,15 +16,15 @@
 <mark style="color:$danger;">**즉각 조치**</mark>
 
 * 항혈전제 복용 중 갑작스러운 심한 두통, 의식저하, 새로 생긴 국소신경학적 이상  `두개내출혈` `급성 뇌졸중`
-* <mark style="background-color:red;">토혈·흑색변, 다량의 혈변, 혈역학적 불안정을 동반한 출혈</mark>  `중대한 출혈`
-* <mark style="background-color:red;">항혈전제 복용 중 두부외상(겉으로 출혈이나 증상이 없어도 해당)</mark>  `두개내출혈`
-* <mark style="background-color:red;">다량의 육안적 혈뇨, 혈괴 또는 요폐 동반</mark>  `중대한 출혈` `요폐`
+* 토혈·흑색변, 다량의 혈변, 혈역학적 불안정을 동반한 출혈  `중대한 출혈`
+* 항혈전제 복용 중 두부외상(겉으로 출혈이나 증상이 없어도 해당)  `두개내출혈`
+* 다량의 육안적 혈뇨, 혈괴 또는 요폐 동반  `중대한 출혈` `요폐`
 * 급성 사지허혈 또는 폐색전증이 의심되는 증상  `급성 혈전색전증`
 * 항응고제 복용 중 생명 위협 출혈 또는 지연할 수 없는 응급수술 필요  `응급 중화 필요`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* **(당일)** <mark style="background-color:red;">육안적 혈뇨</mark> 또는 원인 불명의 유의한 Hb 감소  `출혈`
+* **(당일)** 육안적 혈뇨 또는 원인 불명의 유의한 Hb 감소  `출혈`
 * **(당일)** 항응고제 과량 복용, 중대한 약물상호작용 발생, 출혈을 동반한 INR 상승 또는 출혈이 없어도 INR ＞10  `과량·상호작용` `INR 과상승`
 * **(당일)** 신기능의 급격한 악화 또는 긴급 수술·침습적 시술 필요  `항응고제 축적` `시술 관련 출혈`
 * **(당일)** heparin 사용 중 혈소판 감소 또는 새 혈전 발생  `HIT`
@@ -72,7 +72,7 @@ DOAC(direct oral anticoagulant)는 정기적인 INR 측정이 필요 없다는 �
 
 심방세동 환자에서 교정 가능한 출혈 위험인자를 찾기 위한 도구이며, 점수가 높다는 이유만으로 항응고제 투여를 거부하거나 중단하는 근거로 사용하지 않음.
 
-<mark style="background-color:red;">항목별 기준과 점수는 심방세동 챕터를 따름</mark> (☞ [HAS-BLED](../225_/099_1-atrial-fibrillation.md#has-bled))
+항목별 기준과 점수는 심방세동 챕터를 따름 (☞ [HAS-BLED](../225_/099_1-atrial-fibrillation.md#has-bled))
 
 ✽점수별 절대 출혈위험 수치(Euro Heart Survey 등)는 과거 warfarin 중심 코호트에서 산출되어 현대 DOAC 사용 환자에게 그대로 적용하기 어려우므로 절대값보다 위험인자 교정 목적으로 활용함. (☞ [온라인 계산기](https://www.mdcalc.com/has-bled-score-major-bleeding-risk))
 
@@ -133,7 +133,7 @@ flowchart TD
 항혈소판제는 동맥혈전(관상동맥·뇌·말초동맥) 예방에, 항응고제는 심방세동의 심장색전 및 정맥혈전색전증 예방·치료에 사용함. 두 계열을 함께 사용해야 하는 경우(예: 심방세동 환자의 PCI 후)에는 병용 기간을 최소화하는 것이 최근 지침의 공통된 방향임.
 {% endhint %}
 
-* 장기 경구항응고가 필요한 PCI 환자에서는 불필요한 장기 삼중요법(항응고제+aspirin+P2Y12 억제제)을 피함. <mark style="background-color:red;">aspirin은 PCI 후 보통 1주 이내에 중단하고(대한부정맥학회 2024; ESC 2024), ACC/AHA는 1\~4주 사이 중단을 권고함. 스텐트 혈전증 위험이 높으면 최대 1개월까지 개별화함. 이후</mark> 항응고제 + P2Y12 억제제(대개 clopidogrel)를 유지하는 전략을 순환기내과와 결정함. <mark style="color:$info;">[J Am Coll Cardiol 2025: ACS 지침]</mark>
+* 장기 경구항응고가 필요한 PCI 환자에서는 불필요한 장기 삼중요법(항응고제+aspirin+P2Y12 억제제)을 피함. aspirin은 PCI 후 보통 1주 이내에 중단하고(대한부정맥학회 2024; ESC 2024), ACC/AHA는 1\~4주 사이 중단을 권고함. 스텐트 혈전증 위험이 높으면 최대 1개월까지 개별화함. 이후 항응고제 + P2Y12 억제제(대개 clopidogrel)를 유지하는 전략을 순환기내과와 결정함. <mark style="color:$info;">[J Am Coll Cardiol 2025: ACS 지침]</mark>
 * 관상동맥 스텐트 삽입 환자의 항혈소판제를 임의로 중단하지 않음 - 스텐트 혈전증 위험.
 * 생명 위협 출혈에서는 원인 항응고제 중단·중화와 지혈을 즉시 시행함. 항혈소판제까지 중단할지는 출혈 부위·정도와 최근 스텐트 위험을 함께 평가함. 응급수술에서는 수술 시급성·마지막 복용시간·잔여 약효에 따라 중단·중화 필요성을 결정함. 계획된 시술이나 환자의 중단 희망만으로 두 계열을 일괄 즉시 중단하지 않음.
 * AF와 안정 관상동맥질환이 함께 있고 재관류술 후 1년이 지났거나 재관류술이 필요 없는 CAD이며 스텐트 혈전증 병력이 없으면, 장기적으로 항응고제 단독요법을 우선함. Aspirin·clopidogrel을 계속 추가해야 하는 별도 적응증이 있는지 확인함 <mark style="color:$info;">[J Am Coll Cardiol 2024: AF 지침]</mark>.
@@ -188,7 +188,7 @@ Thienopyridine(ticlopidine, clopidogrel, prasugrel)과 비-thienopyridine(ticagr
 <table><thead><tr><th width="180">적응증</th><th>요법 및 기간의 핵심</th></tr></thead><tbody><tr><td>만성 관상동맥질환의 선택적 PCI</td><td>항응고 병용이 필요하지 않은 환자는 aspirin + clopidogrel DAPT 6개월 후 단독요법이 기본 전략임. 출혈 고위험 등 선별 환자에서는 1~3개월 후 단독요법 전환을 검토하며 ACS의 12개월 기준과 구분함.</td></tr><tr><td>ACS</td><td>Aspirin + P2Y12 억제제. 출혈 고위험이 아니면 통상 12개월을 기본으로 개별화함. 장기 경구항응고가 필요한 PCI 환자는 위 Management의 조기 aspirin 중단 원칙을 별도 적용함.</td></tr><tr><td>비심인성 경미한 뇌졸중·고위험 TIA</td><td>뇌출혈을 배제하고 정맥내 혈전용해술을 받지 않은 NIHSS ≤3 뇌졸중 또는 ABCD² ≥4 TIA에서, 출혈위험을 평가하여 24시간 이내 aspirin + clopidogrel을 시작하고 21일 후 단독 항혈소판요법으로 전환함. Aspirin 160~325 ㎎ 부하 후 75~100 ㎎ qd 및 clopidogrel 300 ㎎ 부하 후 75 ㎎ qd가 대표적이며, 부하 600 ㎎은 연구·출혈위험 등을 고려하여 선별 적용함.</td></tr><tr><td>선별된 비심인성 경증~중등도 뇌졸중·고위험 TIA</td><td>THALES 기반 ticagrelor + aspirin 30일 후 단독요법 전환을 고려함. 대표 대상은 24시간 이내 NIHSS ≤5 뇌졸중 또는 ABCD² ≥6/증상 관련 동맥 ≥50% 협착의 고위험 TIA이며, 출혈위험을 평가하고 혈전용해술·혈전제거술을 받지 않은 환자에서 선별 적용함. Ticagrelor 180 ㎎ 부하 → 90 ㎎ bid, aspirin 300~325 ㎎ 부하 → 75~100 ㎎ qd. 국내 ticagrelor의 뇌졸중·TIA 적응증은 aspirin 병용 30일 투여로 허가됨.</td></tr></tbody></table>
 
 * 2026 AHA/ASA는 정맥내 혈전용해술을 받지 않았고 죽상경화성 원인(증상 관련 두개내·두개외 동맥 ≥50% 협착 또는 대혈관 죽상경화 기원 추정 급성 경색)이 추정되는 환자 중, 발생 24~72시간의 NIHSS ≤5 뇌졸중·ABCD² ≥4 TIA 또는 24시간 이내 NIHSS 4~5 뇌졸중에서 21일 clopidogrel + aspirin 요법을 고려함. 모든 TIA에 확대 적용하지 않음.
-* 뇌혈관질환에서 ACS의 12개월 DAPT 기간을 그대로 적용하지 않음. 최근 증상성 중증 두개내동맥협착의 90일 예외, CHANCE-2 기반 요법 및 세부 적응증은 일과성 뇌허혈발작 챕터를 따름 (☞ [일과성 뇌허혈발작](../221_/023_-tia.md)). <mark style="background-color:red;">CHANCE-2 기반 요법의 22\~90일 ticagrelor 단독 투여는 허가 범위(aspirin 병용 30일)를 벗어난 사용임.</mark>
+* 뇌혈관질환에서 ACS의 12개월 DAPT 기간을 그대로 적용하지 않음. 최근 증상성 중증 두개내동맥협착의 90일 예외, CHANCE-2 기반 요법 및 세부 적응증은 일과성 뇌허혈발작 챕터를 따름 (☞ [일과성 뇌허혈발작](../221_/023_-tia.md)). CHANCE-2 기반 요법의 22\~90일 ticagrelor 단독 투여는 허가 범위(aspirin 병용 30일)를 벗어난 사용임.
 * 임상 권고·허가·급여는 별도 판단함. 2025-02-01 경구용 항혈전제 일반 급여기준의 병용 인정 범위를 단기 TIA·경증 뇌졸중 DAPT에 자동 적용하지 않으며, ticagrelor의 뇌졸중·TIA 허가가 곧 급여 인정을 의미하지 않음. 처방 시 최신 일반·개별 급여기준을 확인함.
 
 <mark style="color:$info;">Ref. AHA/ASA 2026 급성 허혈뇌졸중 지침; 국내 ticagrelor 허가사항. Aspirin의 뇌혈관질환 부하용량과 상세 시작 조건은 일과성 뇌허혈발작 챕터를 따름 (☞ [일과성 뇌허혈발작](../221_/023_-tia.md)).</mark>
@@ -220,7 +220,7 @@ Thienopyridine(ticlopidine, clopidogrel, prasugrel)과 비-thienopyridine(ticagr
 
 * 기전 : Vitamin K epoxide reductase를 억제하여 응고인자 II, VII, IX, X와 protein C·S의 합성을 감소시킴
 * 목표 INR은 적응증에 따라 통상 2.0\~3.0임. 기계판막은 판막 위치·종류·추가 혈전위험인자에 따라 목표가 달라짐(예 : 일부 저위험 기계 대동맥판막은 목표 INR 2.5, 치료범위 2.0\~3.0; 일부 기계 승모판막·고위험 조건은 목표 INR 3.0, 치료범위 2.5\~3.5). 일률적으로 적용하지 않고 심장내과 기준을 확인함.
-* 상품명 : <mark style="color:blue;background-color:red;">\[</mark>[<mark style="color:blue;background-color:red;">와르파린</mark>](https://www.health.kr/drug/A11A1560A0054)<mark style="color:blue;background-color:red;">]</mark> 2 ㎎, 5 ㎎
+* 상품명 : <mark style="color:blue;">\[</mark>[<mark style="color:blue;">와르파린</mark>](https://www.health.kr/drug/A11A1560A0054)<mark style="color:blue;">]</mark> 2 ㎎, 5 ㎎
 * 시작 용량은 통상 2\~5 ㎎/day 범위에서 개별화함. 특별한 위험인자가 없는 평균적 성인은 5 ㎎/day 전후로 시작할 수 있으나, 고령, 저체중, 영양불량, 간질환, 심부전, 상호작용 약물 사용 시에는 2\~3 ㎎/day의 낮은 용량으로 시작하는 경우가 많음. 초기 INR 검사 간격은 임상 상황에 따라 조절하며, 외래에서 매일 검사가 필수는 아님.
 * 급성 VTE를 warfarin으로 치료할 때는 비경구 항응고제를 최소 5일간 병용하고 INR ≥2.0이 최소 24시간 유지될 때까지 중첩함 - warfarin 단독은 초기에 충분한 항응고 효과를 내지 못함.
 * 안정화 후에는 흔히 약 4주 간격으로 INR을 확인하며, 장기간 매우 안정적인 일부 환자는 더 긴 간격을 고려할 수 있음.
@@ -230,7 +230,7 @@ Thienopyridine(ticlopidine, clopidogrel, prasugrel)과 비-thienopyridine(ticagr
 
 **Warfarin 복용 중 출혈 없는 INR 상승**
 
-<table><thead><tr><th width="160">상황</th><th>대처</th></tr></thead><tbody><tr><td>INR 4.5~10, 출혈 없음</td><td>Warfarin을 일시 보류하고 원인·상호작용을 교정함. Vitamin K는 일률적으로 투여하지 않으며 고출혈위험·장기간 INR 상승 예상 시 개별 검토함. INR 수준·출혈위험에 따라 조기 재검을 계획하며 상한에 가깝거나 고위험이면 당일~24시간 이내 재평가함. <mark style="background-color:red;">기계판막 등 혈전 고위험군은 전문과와 상의함.</mark></td></tr><tr><td>INR ＞10, 출혈 없음</td><td>Warfarin을 보류하고 당일 평가하여 경구 vitamin K 투여를 검토함. 통상 24시간 전후 INR 재검과 추가 처치를 계획함. 실제 제형·용량·투여경로는 기관 프로토콜을 확인함.</td></tr><tr><td>중대한 출혈, INR 수치와 무관</td><td>응급실 이송 및 아래 PCC + IV vitamin K 중화 원칙 적용</td></tr></tbody></table>
+<table><thead><tr><th width="160">상황</th><th>대처</th></tr></thead><tbody><tr><td>INR 4.5~10, 출혈 없음</td><td>Warfarin을 일시 보류하고 원인·상호작용을 교정함. Vitamin K는 일률적으로 투여하지 않으며 고출혈위험·장기간 INR 상승 예상 시 개별 검토함. INR 수준·출혈위험에 따라 조기 재검을 계획하며 상한에 가깝거나 고위험이면 당일~24시간 이내 재평가함. 기계판막 등 혈전 고위험군은 전문과와 상의함.</td></tr><tr><td>INR ＞10, 출혈 없음</td><td>Warfarin을 보류하고 당일 평가하여 경구 vitamin K 투여를 검토함. 통상 24시간 전후 INR 재검과 추가 처치를 계획함. 실제 제형·용량·투여경로는 기관 프로토콜을 확인함.</td></tr><tr><td>중대한 출혈, INR 수치와 무관</td><td>응급실 이송 및 아래 PCC + IV vitamin K 중화 원칙 적용</td></tr></tbody></table>
 
 <mark style="color:$info;">[Chest 2012; Blood Adv 2018: 항응고 관리]</mark>
 
@@ -279,7 +279,7 @@ DOAC는 약제별로 허가된 감량 조건을 충족하지 않는데도 출혈
 * LMWH(low molecular weight heparin) : 일상적인 anti-Xa 검사는 필요하지 않으며, 임신·비만만으로 자동 시행하지 않음. 중증 신장애에서는 축적 가능성을 고려하여 허가상 감량 또는 UFH 대체를 우선 검토하고, 기계판막 임신부 등 특수 상황의 anti-Xa 검사는 전문과 프로토콜을 따름.
 * Fondaparinux : 신배설 약물이므로 중증 신장애에서는 피함.
 * 급성 PE에서 비경구 치료가 필요한 대부분의 환자는 LMWH를 UFH보다 우선함. 위 UFH의 장점은 중증 신장애·빠른 중단이나 중화가 필요한 경우에 대한 것임. <mark style="color:$info;">[J Am Coll Cardiol 2026: PE 지침]</mark>
-* UFH·LMWH 모두 HIT를 유발할 수 있음. Heparin 사용 중 혈소판 감소·새 혈전에서는 4Ts로 사전확률을 평가하며, <mark style="background-color:red;">중등도 이상 의심(≥4점)이면 모든 heparin(UFH·LMWH·heparin flush 포함)을 중단하고 비헤파린계 항응고 치료를 전문과와 결정함.</mark> <mark style="color:$info;">[ASH HIT 지침]</mark>
+* UFH·LMWH 모두 HIT를 유발할 수 있음. Heparin 사용 중 혈소판 감소·새 혈전에서는 4Ts로 사전확률을 평가하며, 중등도 이상 의심(≥4점)이면 모든 heparin(UFH·LMWH·heparin flush 포함)을 중단하고 비헤파린계 항응고 치료를 전문과와 결정함. <mark style="color:$info;">[ASH HIT 지침]</mark>
 * 급성 HIT에서는 혈소판이 회복되기 전(통상 ≥150,000/㎕) warfarin을 새로 시작하지 않음. 이미 복용 중이면 중단·vitamin K 처치를 전문과와 결정함.
 
 ***
@@ -306,7 +306,7 @@ DOAC는 약제별로 허가된 감량 조건을 충족하지 않는데도 출혈
 * **정상 PT/INR·aPTT만으로 임상적으로 의미 있는 DOAC 약효를 배제할 수 없음.** 가능하면 dabigatran은 희석 thrombin time(dTT)·ecarin 검사, Xa 억제제는 해당 약제로 보정된 anti-Xa 검사를 활용함. INR로 DOAC 중화 여부를 결정하지 않음.
 * 중화제는 주로 생명 위협·조절되지 않는 중대한 출혈에 사용하며, 단순 멍·가벼운 코피에 일률 투여하지 않음. 지혈 후에는 중화 관련 혈전위험과 원래 적응증을 고려하여 항응고 재개를 재평가함.
 
-<table><thead><tr><th width="130">원인 약제</th><th width="190">우선 중화·대응</th><th>비고</th></tr></thead><tbody><tr><td>Warfarin</td><td>4-factor PCC + IV vitamin K</td><td>중대한 출혈에서는 vitamin K 5~10 ㎎<mark style="background-color:red;">(뇌내출혈은 10 ㎎ </mark><mark style="color:$info;background-color:red;">[AHA/ASA 2026]</mark><mark style="background-color:red;">)</mark>을 천천히 IV 투여하는 전략을 사용함. PCC는 INR·체중·제품별 프로토콜로 용량 결정. PCC 사용이 어려우면 FFP 고려. Vitamin K 단독은 즉각 중화를 대체하지 못함.</td></tr><tr><td>Dabigatran</td><td>Idarucizumab 5 g IV</td><td>신부전·지속 출혈 시 재상승 가능성 및 투석 고려</td></tr><tr><td>Apixaban·Rivaroxaban</td><td>국내에서는 4-factor PCC 등 기관 프로토콜</td><td>Andexanet alfa는 apixaban·rivaroxaban의 특이 중화제로 개발되었으나 ANNEXA-I 관련 FDA 검토에서 혈전색전 사건과 혈전 관련 사망 증가가 확인되었음(전체 사망률 증가로 확대 해석하지 않음). FDA는 위험이 이익을 초과한다고 판단했으며 제조사는 BLA 자진 철회를 요청하고 2025년 12월 22일 미국용 제조·판매를 종료함. 해외 허가와 국내 사용 가능성을 구분하고, 국내 공급·기관 프로토콜을 확인함.</td></tr><tr><td>Edoxaban</td><td>4-factor PCC 등 기관 프로토콜</td><td>Andexanet alfa의 적용 근거가 확립되지 않았음.</td></tr><tr><td>UFH</td><td>Protamine</td><td>투여 후 경과시간과 heparin 용량으로 용량 계산</td></tr><tr><td>LMWH</td><td>Protamine</td><td>부분 중화만 가능</td></tr></tbody></table>
+<table><thead><tr><th width="130">원인 약제</th><th width="190">우선 중화·대응</th><th>비고</th></tr></thead><tbody><tr><td>Warfarin</td><td>4-factor PCC + IV vitamin K</td><td>중대한 출혈에서는 vitamin K 5~10 ㎎(뇌내출혈은 10 ㎎ <mark style="color:$info;">[AHA/ASA 2026]</mark>)을 천천히 IV 투여하는 전략을 사용함. PCC는 INR·체중·제품별 프로토콜로 용량 결정. PCC 사용이 어려우면 FFP 고려. Vitamin K 단독은 즉각 중화를 대체하지 못함.</td></tr><tr><td>Dabigatran</td><td>Idarucizumab 5 g IV</td><td>신부전·지속 출혈 시 재상승 가능성 및 투석 고려</td></tr><tr><td>Apixaban·Rivaroxaban</td><td>국내에서는 4-factor PCC 등 기관 프로토콜</td><td>Andexanet alfa는 apixaban·rivaroxaban의 특이 중화제로 개발되었으나 ANNEXA-I 관련 FDA 검토에서 혈전색전 사건과 혈전 관련 사망 증가가 확인되었음(전체 사망률 증가로 확대 해석하지 않음). FDA는 위험이 이익을 초과한다고 판단했으며 제조사는 BLA 자진 철회를 요청하고 2025년 12월 22일 미국용 제조·판매를 종료함. 해외 허가와 국내 사용 가능성을 구분하고, 국내 공급·기관 프로토콜을 확인함.</td></tr><tr><td>Edoxaban</td><td>4-factor PCC 등 기관 프로토콜</td><td>Andexanet alfa의 적용 근거가 확립되지 않았음.</td></tr><tr><td>UFH</td><td>Protamine</td><td>투여 후 경과시간과 heparin 용량으로 용량 계산</td></tr><tr><td>LMWH</td><td>Protamine</td><td>부분 중화만 가능</td></tr></tbody></table>
 
 ***
 
@@ -388,8 +388,8 @@ DOAC는 약제별로 허가된 감량 조건을 충족하지 않는데도 출혈
 * **수술·시술** - 치과치료·내시경·수술 계획이 생기면 약 이름과 마지막 복용시간을 미리 알림; 임의로 며칠씩 미리 중단하지 않음
 * **병용약** - 새로운 약(진통제 포함)·한약·건강기능식품을 시작하기 전 상의
 * **재진 기준**
-  * 즉시 응급실 : 갑작스러운 심한 두통·팔다리 마비·언어장애; <mark style="background-color:red;">토혈·흑색변, 다량의 혈변·혈뇨, 멎지 않는 출혈; 두부외상(겉으로 출혈이나 증상이 없어도 해당)</mark>
-  * 당일 평가 : <mark style="background-color:red;">육안적 혈뇨(다량, 혈괴·요폐 동반은 즉시)</mark>
+  * 즉시 응급실 : 갑작스러운 심한 두통·팔다리 마비·언어장애; 토혈·흑색변, 다량의 혈변·혈뇨, 멎지 않는 출혈; 두부외상(겉으로 출혈이나 증상이 없어도 해당)
+  * 당일 평가 : 육안적 혈뇨(다량, 혈괴·요폐 동반은 즉시)
 
 ***
 
@@ -455,9 +455,9 @@ DOAC는 약제별로 허가된 감량 조건을 충족하지 않는데도 출혈
 
 #### <mark style="color:$primary;">이럴 때는 즉시 병원을 방문하세요</mark>
 
-* 대변이 검게 나오거나, <mark style="background-color:red;">피를 토하거나, 소변에 피가 많이 나오거나 핏덩이가 섞이거나 소변이 막히거나,</mark> 코피·잇몸출혈이 멎지 않을 때
-  * <mark style="background-color:red;">소변이 붉은 정도라도 그날 안에 진료받으세요.</mark>
+* 대변이 검게 나오거나, 피를 토하거나, 소변에 피가 많이 나오거나 핏덩이가 섞이거나 소변이 막히거나, 코피·잇몸출혈이 멎지 않을 때
+  * 소변이 붉은 정도라도 그날 안에 진료받으세요.
 * 갑자기 심한 두통이 생기거나, 팔다리에 힘이 빠지거나, 말이 어눌해질 때
-* <mark style="background-color:red;">머리를 다쳤을 때는 겉으로 출혈이나 증상이 없어도 즉시 진료받으세요.</mark>
+* 머리를 다쳤을 때는 겉으로 출혈이나 증상이 없어도 즉시 진료받으세요.
 
 ***

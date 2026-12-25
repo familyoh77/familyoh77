@@ -447,8 +447,8 @@ _✽최대 용량은 통상 외래 목표가 아님. furosemide 600 ㎎/d 등 �
 
 * AF 등 별도 항응고 적응증이 있는 경우에 한해 새로 시작 시 VKA보다 DOAC(NOAC) 우선; 기계판막 또는 중등도 이상 승모판협착에서는 VKA 사용
   * apixaban <mark style="color:blue;">\[</mark>[<mark style="color:blue;">엘리퀴스</mark>](https://www.health.kr/drug/2013022800002)<mark style="color:blue;">]</mark>, dabigatran <mark style="color:blue;">\[</mark>[<mark style="color:blue;">프라닥사</mark>](https://www.health.kr/drug/2011022100001)<mark style="color:blue;">]</mark>, edoxaban <mark style="color:blue;">\[</mark>[<mark style="color:blue;">릭시아나</mark>](https://www.health.kr/drug/2015082600014)<mark style="color:blue;">]</mark>, rivaroxaban <mark style="color:blue;">\[</mark>[<mark style="color:blue;">자렐토</mark>](https://www.health.kr/drug/2012030200002)<mark style="color:blue;">]</mark>
-* AF 동반 HF : <mark style="background-color:red;">CHA₂DS₂-VASc 남성 ≥2점, 여성 ≥3점에서 항응고를 권고하고 남성 1점, 여성 2점에서는 고려함(2026 ESC는 성별을 제외한 CHA₂DS₂-VA로 ≥2점 권고, 1점 고려). HF 외에 다른 위험인자가 없는 환자도</mark> 출혈 위험·선호도를 함께 판단하며, HF가 있다는 이유만으로 DOAC를 자동 처방하지 않음 (☞ [심방세동](099_1-atrial-fibrillation.md))
-  * <mark style="background-color:red;">비후성 심근병증 또는 심장 아밀로이드증을 동반한 AF는 점수가 낮아도 항응고를 권고함</mark> <mark style="color:$info;background-color:red;">\[ESC 2024]</mark>
+* AF 동반 HF : CHA₂DS₂-VASc 남성 ≥2점, 여성 ≥3점에서 항응고를 권고하고 남성 1점, 여성 2점에서는 고려함(2026 ESC는 성별을 제외한 CHA₂DS₂-VA로 ≥2점 권고, 1점 고려). HF 외에 다른 위험인자가 없는 환자도 출혈 위험·선호도를 함께 판단하며, HF가 있다는 이유만으로 DOAC를 자동 처방하지 않음 (☞ [심방세동](099_1-atrial-fibrillation.md))
+  * 비후성 심근병증 또는 심장 아밀로이드증을 동반한 AF는 점수가 낮아도 항응고를 권고함 <mark style="color:$info;">\[ESC 2024]</mark>
 * AF + 안정 CAD에서는 최근 PCI/ACS 및 스텐트 혈전증 병력 등을 확인하여 항응고 단독 또는 항혈소판제 병용 기간을 결정함. 안정 CAD에서 항혈소판제를 자동으로 장기 추가하지 않음 (☞ [협심증](097_-angina-pectoris.md))
 
 #### <mark style="color:$primary;">기타 약물</mark>
@@ -477,9 +477,9 @@ _✽최대 용량은 통상 외래 목표가 아님. furosemide 600 ㎎/d 등 �
 * Non-DHP CCB(verapamil·diltiazem) : HFrEF에서 피함(음성 변력작용 및 HF 악화 가능); DHP CCB(amlodipine·felodipine)는 HF 치료 목적은 아니나 병존 고혈압·협심증 등에 필요시 사용 가능(mortality benefit 없음)
 * Class IC 항부정맥제 : HFrEF에서 사망 위험 증가
 * TZD : HFrEF에서 HF 증상 악화 및 입원 위험 증가
-* <mark style="background-color:red;">cilostazol : 울혈성 심부전에서 금기</mark> (☞ [<mark style="background-color:red;">항혈전제, 항응고제</mark>](../231_/214_-anti-thrombotics-anti-coagulants.md))
-* <mark style="background-color:red;">fludrocortisone : 수분 저류로 심부전을 악화시킬 수 있어 기립성 저혈압 치료 목적으로는 피함</mark> (☞ [<mark style="background-color:red;">기립성 저혈압</mark>](096_-orthostatic-hypotension.md))
-* <mark style="background-color:red;">α1-차단제 : 수분 저류와 심부전 악화를 유발할 수 있어 주의</mark>
+* cilostazol : 울혈성 심부전에서 금기 (☞ [항혈전제, 항응고제](../231_/214_-anti-thrombotics-anti-coagulants.md))
+* fludrocortisone : 수분 저류로 심부전을 악화시킬 수 있어 기립성 저혈압 치료 목적으로는 피함 (☞ [기립성 저혈압](096_-orthostatic-hypotension.md))
+* α1-차단제 : 수분 저류와 심부전 악화를 유발할 수 있어 주의
 * DPP-4i 중 saxagliptin은 HF 입원 위험 증가 신호가 있어 HF 고위험 환자에서 주의; alogliptin은 위험 신호가 일관되지 않음
 * NSAID(선택적 COX-2 억제제 포함) : HF에서 나트륨·수분 저류, 신기능 악화 및 이뇨 효과 감소를 유발하므로 회피함
 * 항응고제 : AF, LV thrombus, VTE 등 별도 적응증이 없는 HF 자체만으로 일률적으로 사용하지 않음
@@ -492,7 +492,7 @@ _✽최대 용량은 통상 외래 목표가 아님. furosemide 600 ㎎/d 등 �
 * Mitral TEER : 최적 FMT/CRT에도 중증 secondary MR이 지속되는 적절한 HFrEF 환자에서 평가
 * LVAD/MCS : Stage D 또는 cardiogenic shock 등에서 전문센터와 적응증 평가
 * 심장 이식 : advanced HF의 적절한 후보에서 평가
-* 기타 GDIT : 적응증에 따라 관상동맥 혈관재개통, AF 동반 시 <mark style="background-color:red;">카테터 절제술(선별된 증상성 환자, 빈맥유발 심근병증;</mark> ☞ [<mark style="background-color:red;">심방세동</mark>](099_1-atrial-fibrillation.md)<mark style="background-color:red;">)</mark> 또는 방실결절 절제(+ 조율), 선택된 수면호흡장애 환자의 ASV 등을 평가
+* 기타 GDIT : 적응증에 따라 관상동맥 혈관재개통, AF 동반 시 카테터 절제술(선별된 증상성 환자, 빈맥유발 심근병증; ☞ [심방세동](099_1-atrial-fibrillation.md)) 또는 방실결절 절제(+ 조율), 선택된 수면호흡장애 환자의 ASV 등을 평가
   * ✽ASV는 **LVEF ≤45% + 중추성 수면무호흡 우세 HF에서는 권고하지 않음**(SERVE-HF). 2026 ESC의 제한적 고려 대상은 폐쇄성 수면무호흡 우세 환자의 수면·증상 개선 목적이며, 사망·입원 감소를 위한 일률적 HF 치료가 아님
 
 ***
@@ -529,7 +529,7 @@ _✽최대 용량은 통상 외래 목표가 아님. furosemide 600 ㎎/d 등 �
 > 약제 정보: [<mark style="color:blue;">카프릴정 12.5 ㎎</mark>](https://www.health.kr/drug/A11A0930A0235) · [<mark style="color:blue;">콩코르정 2.5 ㎎</mark>](https://www.health.kr/drug/A11AJJJJJ0165)
 >
 > _✽급성기 이후 혈역학이 안정된 환자의 예시임. captopril은 심근경색 후 좌심실기능부전 적응증이 있음. 무증상 Stage B에서의 β-차단제 지침 근거와 콩코르의 안정형 만성 심부전 적응증을 구분함. 최근 MI에서는 상태를 면밀히 평가함. 콩코르는 맥박 ＜60회/분 또는 SBP ≤100 ㎜Hg이면 시작하지 않으며, 증량은 단계마다 최소 2주 간격으로 시행함. 혈압·맥박·신기능·전해질 모니터링 필수._\
-> _<mark style="background-color:red;">✽ 최근 MI의 항혈소판요법과 statin은 협심증 챕터에 따라 함께 처방함</mark>_ (☞ [<mark style="background-color:red;">협심증</mark>](097_-angina-pectoris.md))
+> _✽ 최근 MI의 항혈소판요법과 statin은 협심증 챕터에 따라 함께 처방함_ (☞ [협심증](097_-angina-pectoris.md))
 
 > **처방례 3. Stage C - HFrEF (LVEF ≤40%, NYHA II\~III), FMT 4제**
 >
@@ -621,7 +621,7 @@ _검토 기준일: 2026-12-24. 임상 권고와 허가·급여를 구분하여 �
 * <mark style="background-color:yellow;">ADA. </mark>[<mark style="background-color:yellow;">10. Cardiovascular Disease and Risk Management: Standards of Care in Diabetes-2027</mark>](https://doi.org/10.2337/dc27-S010)<mark style="background-color:yellow;">. Diabetes Care 2027;50(Suppl 1):S247-S278</mark>
 * <mark style="background-color:yellow;">ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA. </mark>[<mark style="background-color:yellow;">2026 Guideline on the Primary Prevention of Cardiovascular Disease</mark>](https://doi.org/10.1161/CIR.0000000000001498)<mark style="background-color:yellow;">. Circulation. Published online December 10, 2026</mark>
 * AHA/ACC/HFSA. [2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure](https://doi.org/10.1161/CIR.0000000000001063). Circulation 2022;145(18):e895-e1032
-* <mark style="background-color:red;">ESC.</mark> [<mark style="background-color:red;">2024 ESC Guidelines for the management of atrial fibrillation</mark>](https://doi.org/10.1093/eurheartj/ehae176)<mark style="background-color:red;">. Eur Heart J 2024;45:3314-3414</mark>
+* ESC. [2024 ESC Guidelines for the management of atrial fibrillation](https://doi.org/10.1093/eurheartj/ehae176). Eur Heart J 2024;45:3314-3414
 * ACC/AHA/ACCP/HRS. [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation](https://doi.org/10.1016/j.jacc.2023.08.017). J Am Coll Cardiol 2024;83(1):109-279
 * 대한심부전학회. [2022 심부전 진료지침](https://khfs.or.kr/uploaded/board/kspatientdata/_c2fc1eacbe3440d3e11d18be6b6e8fd20.pdf). 2022
 * Solomon SD, et al. [Finerenone in Heart Failure with Mildly Reduced or Preserved Ejection Fraction](https://doi.org/10.1056/NEJMoa2407107). N Engl J Med 2024;391(16):1475-1485
