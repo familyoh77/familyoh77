@@ -460,7 +460,7 @@ flowchart TD
 > **처방례 2. 산 관련 증상이 주된 경증-중등도 환자 - H2RA**
 >
 > ```
-> 가스터정 20 ㎎/T    1T  qd  (취침 전)   ×2주 후 평가
+> 가스터정 20 ㎎/T  1T  qd  (취침 전)  × 2주 후 평가
 > ```
 > 약제 정보: [<mark style="color:blue;">가스터정 20 ㎎</mark>](https://www.health.kr/drug/A11A0150B0001)
 >
@@ -469,7 +469,7 @@ flowchart TD
 > **처방례 3. NSAID 관련 미란성 위염 - PPI**
 >
 > ```
-> 에스코텐정 10 ㎎/T    1T  qd  (아침 식전 30~60분)   ×2주 후 평가
+> 에스코텐정 10 ㎎/T  1T  qd  (아침 식전 30~60분)  × 2주 후 평가
 > ```
 > 약제 정보: [<mark style="color:blue;">에스코텐정 10 ㎎</mark>](https://www.health.kr/drug/2021120100018)
 >
@@ -478,7 +478,7 @@ flowchart TD
 > **처방례 4. NSAID 불가피 복용 중 - 궤양 예방이 필요한 고위험 환자**
 >
 > ```
-> 넥시움정 20 ㎎/T    1T  qd  (아침 식전 30~60분)
+> 넥시움정 20 ㎎/T  1T  qd  아침 식전 30~60분  × 4주 후 NSAID 지속 필요성 재평가
 > ```
 > 약제 정보: [<mark style="color:blue;">넥시움정 20 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5271)
 >

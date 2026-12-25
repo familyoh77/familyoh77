@@ -446,8 +446,8 @@ flowchart TD
 > **처방례 1. 십이지장궤양 (경증,&#x20;**_**H. pylori**_**&#x20;음성 또는 제균 완료 후)**
 >
 > ```
-> 란스톤캡슐 15 ㎎/C    1C  qd  (아침 식전 1시간)             ×28일
-> 알마겔현탁액 15 ㎖/P   1P  식후 1시간 필요시 (최대 tid + 취침 시 1회)
+> 란스톤캡슐 15 ㎎/C  1C  qd  (아침 식전 1시간)  × 28일
+> 알마겔현탁액 15 ㎖/P  1P  식후 1시간 필요시 (최대 tid + 취침 시 1회)
 > ```
 > 약제 정보: [<mark style="color:blue;">란스톤캡슐 15 ㎎</mark>](https://www.health.kr/drug/A11AJJJJJ0494) · [<mark style="color:blue;">알마겔현탁액 1 g/15 ㎖</mark>](https://www.health.kr/drug/A11A0450A0370)
 >
@@ -456,7 +456,7 @@ flowchart TD
 > **처방례 2. 위궤양 (표준 치료)**
 >
 > ```
-> 판토록정 40 ㎎/T     1T  qd  (아침 식전 30~60분)          ×28일
+> 판토록정 40 ㎎/T  1T  qd  (아침 식전 30~60분)  × 28일
 > ```
 > 약제 정보: [<mark style="color:blue;">판토록정 40 ㎎</mark>](https://www.health.kr/drug/2010102700001)
 >
@@ -465,7 +465,7 @@ flowchart TD
 > **처방례 3. 위궤양 (허가된 P-CAB 선택)**
 >
 > ```
-> 케이캡정 50 ㎎/T     1T  qd  (식사 무관)           ×56일
+> 케이캡정 50 ㎎/T  1T  qd  (식사 무관)  × 56일
 > ```
 > 약제 정보: [<mark style="color:blue;">케이캡정 50 ㎎</mark>](https://www.health.kr/drug/2018070600004)
 >
@@ -474,8 +474,8 @@ flowchart TD
 > **처방례 4. 궤양 치유 후 NSAID 재투여가 불가피한 고위험 환자 - 재발 예방**
 >
 > ```
-> 쎄레브렉스캡슐 100 ㎎/C   1C  bid  (식사 무관)       ×28일
-> 넥시움정 20 ㎎/T        1T  qd   (아침 식전 30~60분)       ×28일
+> 쎄레브렉스캡슐 100 ㎎/C  1C  bid  (식사 무관)  × 28일
+> 넥시움정 20 ㎎/T  1T  qd  (아침 식전 30~60분)  × 28일
 > ```
 > 약제 정보: [<mark style="color:blue;">쎄레브렉스캡슐 100 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1345) · [<mark style="color:blue;">넥시움정 20 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5271)
 >
@@ -484,8 +484,8 @@ flowchart TD
 > **처방례 5. 지속적인 NSAID 투여가 필요한 소화성 궤양 고위험 환자의 예방 (허가된 P-CAB 병용)**
 >
 > ```
-> 낙센정 250 ㎎/T          1T  bid  pc               ×28일
-> 펙수클루정 20 ㎎/T       1T  qd   (식사 무관)      ×28일
+> 낙센정 250 ㎎/T  1T  bid  pc  × 28일
+> 펙수클루정 20 ㎎/T  1T  qd  (식사 무관)  × 28일
 > ```
 > 약제 정보: [<mark style="color:blue;">낙센정 250 ㎎</mark>](https://www.health.kr/drug/A11A0120A0286) · [<mark style="color:blue;">펙수클루정 20 ㎎</mark>](https://www.health.kr/drug/2025051300004)
 >
@@ -494,9 +494,9 @@ flowchart TD
 > **처방례 6. Clarithromycin 감수성 확인 환자 - Tegoprazan 기반 3제 (허가 용법)**
 >
 > ```
-> 케이캡정 50 ㎎/T             1T  bid  (식사 무관)       ×7일
-> 파목신캡슐 500 ㎎/C         2C  bid  (식후)            ×7일
-> 클래리시드정 250 ㎎/T        2T  bid  (식후)            ×7일
+> 케이캡정 50 ㎎/T  1T  bid  (식사 무관)  × 7일
+> 파목신캡슐 500 ㎎/C  2C  bid  (식후)  × 7일
+> 클래리시드필름코팅정 250 ㎎/T  2T  bid  (식후)  × 7일
 > ```
 > 약제 정보: [<mark style="color:blue;">케이캡정 50 ㎎</mark>](https://www.health.kr/drug/2018070600004) · [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284) · [<mark style="color:blue;">클래리시드필름코팅정 250 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO0791)
 >
@@ -510,10 +510,13 @@ flowchart TD
   * 위궤양은 통상 4\~8주, 십이지장궤양은 약에 따라 2\~4주부터 평가; 증상만으로 중단 시점을 정하지 않음; 장기 복용 후 중단 시 일시적 가슴쓰림 가능
 * **제산제** <mark style="color:blue;">\[알마겔현탁액]</mark> - lansoprazole 및 흡수에 영향을 받는 약과 2\~3시간 간격; 테트라사이클린계 항생제를 포함한 제균 치료 중에는 병용 금지
 * **제균 치료** - 요법에 따라 7\~14일 규칙적으로 복용, 임의 중단 금지; metronidazole 포함 시 복용 중과 마지막 복용 후 3일간 금주; 설사·복통·발진이 심하면 즉시 연락
+  * amoxicillin <mark style="color:blue;">\[파목신]</mark> : 페니실린 알레르기 확인
+  * clarithromycin <mark style="color:blue;">\[클래리시드]</mark> : domperidone·simvastatin·lovastatin·colchicine 병용 금기; QT 연장·부정맥 병력 확인; 두근거림·실신은 즉시 진료
   * bismuth는 변·혀를 검게 할 수 있으나, 타르 같은 변·토혈·어지럼·식은땀은 약 때문으로 단정하지 말고 즉시 진료
   * 항생제·bismuth 종료 최소 4주 후 확인검사(PPI/P-CAB은 검사 전 최소 2주 중단); 궤양 치유 치료를 검사 때문에 중단하지 말고 검사 시점을 조정
 * **추적 내시경** - 위궤양은 증상이 없어도 진단·치료 시작 후 약 6\~8주에 시행(위암 감별); 첫 검사에서 생검을 못 했으면 보통 2주 이내 조기 재검; 십이지장궤양은 증상이 없으면 필수 아님
 * **NSAID 복용 환자** - 증상이 없어도 점막 손상 가능; 식후 복용은 궤양을 예방하지 못하므로 처방된 PPI/P-CAB을 함께 복용(위험이 완전히 없어지지는 않음)
+  * celecoxib <mark style="color:blue;">\[쎄레브렉스]</mark> : 활동성 궤양·위장관 출혈, 허혈성 심질환·말초동맥질환·뇌혈관질환, NYHA II\~IV 심부전은 금기
   * 아스피린·항혈소판제·항응고제·스테로이드 병용 확인; 심뇌혈관질환 예방용 아스피린·항혈전제는 임의 중단 금지
 * **재진 기준**
   * 토혈·흑색변, 갑작스러운 심한 복통·복부 경직(천공), 어지럼·실신·빠른 맥박은 즉시 응급실

@@ -444,20 +444,21 @@ flowchart TD
 > **처방례 1. 바이러스성·비혈성 설사, 발열(-), 경증**
 >
 > ```
-> 로프민캡슐 2 ㎎/C　　　　　처음 2C, 이후 묽은 변마다 1C
-> 　　　　　　　　　　　(이 책의 일반 외래·자가 치료 한도 4C/일, 최대 2일)
+> 로프민캡슐 2 ㎎/C  처음 2C, 이후 묽은 변마다 1C  (최대 4C/일, 최대 2일)
+> 티로파정 100 ㎎/T  1T  bid~tid  단기간  (경련성 통증이 불편할 때만)
+>   또는 알피움정 50 ㎎/T  1T  bid~tid  (고령에서는 가능한 한 회피)
+> 조프란자이디스정 4 ㎎/T  1T  1회  (구토로 ORS가 어려울 때만; 허가 외 사용)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">로프민캡슐 2 ㎎</mark>](https://www.health.kr/drug/A11A1660A0057) · 선택 : [<mark style="color:blue;">티로파정 100 ㎎</mark>](https://www.health.kr/drug/A11A0430A0302) · [<mark style="color:blue;">알피움정 50 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO7809) · [<mark style="color:blue;">조프란자이디스정 4 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1538)
+> 약제 정보: [<mark style="color:blue;">로프민캡슐 2 ㎎</mark>](https://www.health.kr/drug/A11A1660A0057) · [<mark style="color:blue;">티로파정 100 ㎎</mark>](https://www.health.kr/drug/A11A0430A0302) · [<mark style="color:blue;">알피움정 50 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO7809) · [<mark style="color:blue;">조프란자이디스정 4 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1538)
 >
-> _✽ 성인 비염증성 물 설사에서 ORS 후 필요할 때 선택하는 증상 완화 예시. 경련성 통증이 불편하면 금기를 확인하여 티로파정 100 ㎎ 1T bid\~tid를 단기간 고려. 항콜린제인 알피움정 50 ㎎ 1T bid\~tid는 대안이며 고령에서는 가능한 한 회피. 이를 모두 병용하는 처방은 아님. ORS를 우선하며 loperamide는 혈변·발열 발생 시 즉시 중단. 구토가 심하면 QT 연장 위험 등을 확인한 후 조프란자이디스정 4 ㎎(구강붕해정) 추가 고려. 프로바이오틱스는 일상적으로 권고하지 않으며, 기대 이득과 균주별 근거를 검토하여 제한적으로 고려._
+> _✽ 성인 비염증성 물 설사에서 ORS 후 필요할 때 선택하는 증상 완화 예시이며, 모두 병용하는 처방은 아님. 진경제는 금기를 확인하여 한 가지만 사용하며, 알피움정은 항콜린제임. ORS를 우선하며 loperamide는 혈변·발열 발생 시 즉시 중단. 조프란자이디스정(구강붕해정)은 QT 연장 위험 등을 확인한 후 사용. 프로바이오틱스는 일상적으로 권고하지 않으며, 기대 이득과 균주별 근거를 검토하여 제한적으로 고려._
 
 > **처방례 2. 여행자설사, 중등증 (발열 없음, 비혈성)**
 >
 > ```
-> 지스로맥스정 250 ㎎/T　　2T　qd × 3일
-> 로프민캡슐 2 ㎎/C　　　　　처음 2C, 이후 묽은 변마다 1C
-> 　　　　　　　　　　　(이 책의 일반 외래·자가 치료 한도 4C/일, 최대 2일)
+> 지스로맥스정 250 ㎎/T  2T  qd × 3일
+> 로프민캡슐 2 ㎎/C  처음 2C, 이후 묽은 변마다 1C  (최대 4C/일, 최대 2일)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">지스로맥스정 250 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5794) · [<mark style="color:blue;">로프민캡슐 2 ㎎</mark>](https://www.health.kr/drug/A11A1660A0057)
@@ -467,8 +468,8 @@ flowchart TD
 > **처방례 3. 경험적 항생제 적응증에 해당하는 침습성 설사 (활력징후 안정, 경구 가능)**
 >
 > ```
-> 지스로맥스정 250 ㎎/T　　2T　qd × 3일
-> 타이레놀정 500 ㎎/T　1T　6시간 간격 필요시 (이 예시 최대 4T/일)
+> 지스로맥스정 250 ㎎/T  2T  qd × 3일
+> 타이레놀정 500 ㎎/T  1T  6시간 간격 필요시 (이 예시 최대 4T/일)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">지스로맥스정 250 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5794) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
@@ -478,7 +479,7 @@ flowchart TD
 > **처방례 4. 확인된 초발&#x20;**_**C. difficile**_**&#x20;감염 (비전격성)**
 >
 > ```
-> 반코진캡슐 125 ㎎/C　1C  qid  ×10일
+> 반코진캡슐 125 ㎎/C  1C  qid  × 10일
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">반코진캡슐 125 ㎎</mark>](https://www.health.kr/drug/2020082800001)
@@ -492,9 +493,12 @@ flowchart TD
 * **수분 보충** - 가장 중요한 치료; 묽은 변을 볼 때마다 ORS 한 컵(200\~250 ㎖)부터 추가, 구토 시 1\~2분마다 한두 모금씩; 심장·신장 질환으로 수분 제한 중이면 정한 양을 따름
 * **loperamide** <mark style="color:blue;">\[로프민]</mark> - 처음 2캡슐, 이후 묽은 변마다 1캡슐; 첫 복용분 포함 1일 최대 4캡슐(8 ㎎), 최대 2일
   * 혈변·발열은 즉시 중단하고 내원(염증성·침습성 설사에서 악화); 변이 정상화되거나 복부 팽만·변비·통증 악화가 생기면 중단
+* **진경제** <mark style="color:blue;">\[티로파]</mark>·<mark style="color:blue;">\[알피움]</mark> - 경련성 통증이 있을 때만 한 가지를 단기간 복용; 알피움은 항콜린제로 녹내장·배뇨장애 확인
+* **ondansetron** <mark style="color:blue;">\[조프란자이디스]</mark> - 혀 위에서 녹여 복용; QT 연장 위험 약물 확인; 두근거림·실신은 즉시 진료
 * **항생제** - 처방 용법·기간 준수, 임의 중단·연장·두 배 복용 금지; 호흡곤란·입술/혀 부종·실신은 중단하고 즉시 119·응급실, 새 황달·심한 전신 발진은 중단하고 당일 평가
-  * azithromycin : ondansetron 등 QT 연장 약물과 임의 병용 금지
+  * azithromycin <mark style="color:blue;">\[지스로맥스]</mark> : ondansetron 등 QT 연장 약물과 임의 병용 금지
   * metronidazole·tinidazole : 복용 중과 종료 후 최소 3일간 금주; warfarin 등 병용약 확인
+* **acetaminophen** <mark style="color:blue;">\[타이레놀]</mark> - 최소 6시간 간격, 1일 4정 이내(처방례 기준); 동일 성분 중복 확인
 * **경구 vancomycin(CDI)** <mark style="color:blue;">\[반코진]</mark> - 1일 4회·10일 준수, 호전되어도 임의 중단 금지; cholestyramine 등 담즙산 결합제와 임의 병용 금지
   * 심한 팽만·복통, 발열·어지럼·소변량 감소, 재발은 바로 알림; 완치 확인용 대변 검사는 보통 불필요
 * **프로바이오틱스** <mark style="color:blue;">\[비오플]</mark> 등 - 급성 설사에 필수 약이 아님; _S. boulardii_ 제품은 항진균제와 병용 금지

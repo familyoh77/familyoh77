@@ -306,10 +306,10 @@ flowchart TD
 > **처방례 1. 급성 내치핵 (Grade I\~II, 출혈·불편감)**
 >
 > ```
-> 베니톨정 500 ㎎/정   3정   bid   × 4일   아침·저녁 식사 시
->               → 2정   bid   × 3일   아침·저녁 식사 시
-> 타이레놀정500밀리그람 500 ㎎/정   1~2정   tid   prn   × 3~5일   (통증 시; 최소 6시간 간격, 하루 최대 3 g)
-> 아기오과립 6 g/포   1포   qd   저녁 식후   (변비 동반 시)
+> 베니톨정 500 ㎎/T  3T  bid  × 4일  아침·저녁 식사 시
+>   → 2T  bid  × 3일  아침·저녁 식사 시
+> 타이레놀정 500 ㎎/T  1~2T  tid  prn  × 3~5일  (통증 시; 최소 6시간 간격, 하루 최대 3 g)
+> 아기오과립 6 g/P  1P  qd  저녁 식후  (변비 동반 시)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">베니톨정 500 ㎎</mark>](https://www.health.kr/drug/A11A2261A0497) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002) · [<mark style="color:blue;">아기오과립 6 g</mark>](https://www.health.kr/drug/A11A1310A0185)
@@ -321,10 +321,10 @@ flowchart TD
 > **처방례 2. 급성 내치핵 (변비 동반)**
 >
 > ```
-> 치센캡슐 300 ㎎/캡슐   1캡슐   bid   점심·저녁 식사 시   × 7일   (증상 완화 목적)
-> 푸레파인연고   적량   항문 주위 도포   bid~tid   (증상 완화 목적; 약 7일 내 재평가)
-> 타이레놀정500밀리그람 500 ㎎/정   1~2정   tid   prn   (통증 시; 최소 6시간 간격, 하루 최대 3 g)
-> 마그밀정 500 ㎎/정   1정   bid   (변비 조절; 대변 상태에 따라 조절)
+> 치센캡슐 300 ㎎/C  1C  bid  점심·저녁 식사 시  × 7일  (증상 완화 목적)
+> 푸레파인연고  적량  항문 주위 도포  bid~tid  (증상 완화 목적; 약 7일 내 재평가)
+> 타이레놀정 500 ㎎/T  1~2T  tid  prn  × 3~5일  (통증 시; 최소 6시간 간격, 하루 최대 3 g)
+> 마그밀정 500 ㎎/T  1T  bid  (변비 조절; 대변 상태에 따라 조절)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">치센캡슐 300 ㎎</mark>](https://www.health.kr/drug/2017032200005) · [<mark style="color:blue;">푸레파인연고</mark>](https://www.health.kr/drug/2017071800005) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002) · [<mark style="color:blue;">마그밀정 500 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1168)
@@ -340,9 +340,9 @@ flowchart TD
 > **처방례 3. 혈전성 외치핵 (보존적 관리)**
 >
 > ```
-> 타이레놀정500밀리그람 500 ㎎/정   1~2정   tid   prn   × 3~5일   (최소 6시간 간격, 하루 최대 3 g)
-> 또는 애니펜정400㎎ 400 ㎎/정     1정   bid~tid   pc   × 3~5일   (출혈 없고 금기가 없을 때만 선택)
-> 치센캡슐 300 ㎎/캡슐   2캡슐   bid   점심·저녁 식사 시   × 7일   (필요시 보조적 증상 완화 목적)
+> 타이레놀정 500 ㎎/T  1~2T  tid  prn  × 3~5일  (최소 6시간 간격, 하루 최대 3 g)
+> 또는 애니펜정 400 ㎎/T  1T  bid~tid  pc  × 3~5일  (출혈 없고 금기가 없을 때만 선택)
+> 치센캡슐 300 ㎎/C  2C  bid  점심·저녁 식사 시  × 7일  (필요시 보조적 증상 완화 목적)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002) · [<mark style="color:blue;">애니펜정 400 ㎎</mark>](https://www.health.kr/drug/2018062100013) · [<mark style="color:blue;">치센캡슐 300 ㎎</mark>](https://www.health.kr/drug/2017032200005)
@@ -358,8 +358,8 @@ flowchart TD
 > **처방례 4. 임부 치핵 (후기 임신, Grade I\~II)**
 >
 > ```
-> 타이레놀정500밀리그람 500 ㎎/정   1~2정   tid   prn   (통증 시; 최소 6시간 간격, 하루 최대 3 g)
-> 아기오과립 6 g/포   1포   qd   저녁 식후   (변비 동반 시)
+> 타이레놀정 500 ㎎/T  1~2T  tid  prn  × 3~5일  (통증 시; 최소 6시간 간격, 하루 최대 3 g)
+> 아기오과립 6 g/P  1P  qd  저녁 식후  (변비 동반 시)
 >    ※ 물 1~2컵과 함께 복용
 > ```
 >

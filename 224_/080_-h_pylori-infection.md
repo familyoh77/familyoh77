@@ -383,10 +383,10 @@ P-CAB 기반 3제의 허가 기간은 성분별로 다름. tegoprazan은 bid × 
 > **처방례 1. 동시 치료 10일 (경험적 초치료)**
 >
 > ```
-> 판토록 40 ㎎/T   1T   bid   (아침·저녁 식전 1시간)
-> 클래리시드 필름코팅 250 ㎎/T   2T   bid   (아침·저녁 식후)
-> 파목신 500 ㎎/C   2C   bid   (아침·저녁 식후)
-> 후라시닐 250 ㎎/T   2T   bid   (아침·저녁 식후)
+> 판토록정 40 ㎎/T  1T  bid  (아침·저녁 식전 1시간)
+> 클래리시드필름코팅정 250 ㎎/T  2T  bid  (아침·저녁 식후)
+> 파목신캡슐 500 ㎎/C  2C  bid  (아침·저녁 식후)
+> 후라시닐정 250 ㎎/T  2T  bid  (아침·저녁 식후)
 > ※ 총 10일; metronidazole 복용 중 및 종료 후 최소 3일까지 금주
 > ```
 > 약제 정보: [<mark style="color:blue;">판토록정 40 ㎎</mark>](https://www.health.kr/drug/2010102700001) · [<mark style="color:blue;">클래리시드필름코팅정 250 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO0791) · [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284) · [<mark style="color:blue;">후라시닐정 250 ㎎</mark>](https://www.health.kr/drug/A11A0100A0080)
@@ -396,9 +396,9 @@ P-CAB 기반 3제의 허가 기간은 성분별로 다름. tegoprazan은 bid × 
 > **처방례 2. PPI 표준 3제 7일 (clarithromycin 감수성 확인)**
 >
 > ```
-> 판토록 40 ㎎/T   1T   bid   (아침·저녁 식전 1시간)
-> 클래리시드 필름코팅 250 ㎎/T   2T   bid   (아침·저녁 식후)
-> 파목신 500 ㎎/C   2C   bid   (아침·저녁 식후)
+> 판토록정 40 ㎎/T  1T  bid  (아침·저녁 식전 1시간)
+> 클래리시드필름코팅정 250 ㎎/T  2T  bid  (아침·저녁 식후)
+> 파목신캡슐 500 ㎎/C  2C  bid  (아침·저녁 식후)
 > ※ 총 7일; clarithromycin 감수성 확인이 전제
 > ```
 > 약제 정보: [<mark style="color:blue;">판토록정 40 ㎎</mark>](https://www.health.kr/drug/2010102700001) · [<mark style="color:blue;">클래리시드필름코팅정 250 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO0791) · [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284)
@@ -408,10 +408,10 @@ P-CAB 기반 3제의 허가 기간은 성분별로 다름. tegoprazan은 bid × 
 > **처방례 3. 고전적 bismuth 4제 14일 (구제요법 예)**
 >
 > ```
-> 판토록 40 ㎎/T   1T   bid   (아침·저녁 식전 1시간)
-> 데놀 300 ㎎/T(산화비스무트로서 120 ㎎)   1T   qid   (매 식전 30분·늦은 저녁; 개별 시간표)
-> 후라시닐 250 ㎎/T   2T   tid   (매 식후)
-> 테라싸이클린캡슐 250 ㎎/C   2C   qid   (식전 1시간 또는 식후 2시간에 분할)
+> 판토록정 40 ㎎/T  1T  bid  (아침·저녁 식전 1시간)
+> 데놀정 300 ㎎/T(산화비스무트로서 120 ㎎)  1T  qid  (매 식전 30분·늦은 저녁; 개별 시간표)
+> 후라시닐정 250 ㎎/T  2T  tid  (매 식후)
+> 테라싸이클린캡슐 250 ㎎/C  2C  qid  (식전 1시간 또는 식후 2시간에 분할)
 > ※ 총 14일; metronidazole 복용 중 및 종료 후 최소 3일까지 금주
 > ※ 약제별 공복 복용 조건이 달라 개별 복약 시간표 안내. Tetracycline 마지막 복용은 취침 직전을 피하고, 충분한 물과 복용 후 30분 이상 눕지 않기
 > ※ 유제품·제산제·철분제와 2시간 이상 간격
@@ -423,9 +423,9 @@ P-CAB 기반 3제의 허가 기간은 성분별로 다름. tegoprazan은 bid × 
 > **처방례 4. Levofloxacin 3제 14일 (구제요법)**
 >
 > ```
-> 판토록 40 ㎎/T   1T   bid   (아침·저녁 식전 1시간)
-> 크라비트 500 ㎎/T   1T   qd   (아침 식후)
-> 파목신 500 ㎎/C   2C   bid   (아침·저녁 식후)
+> 판토록정 40 ㎎/T  1T  bid  (아침·저녁 식전 1시간)
+> 크라비트정 500 ㎎/T  1T  qd  (아침 식후)
+> 파목신캡슐 500 ㎎/C  2C  bid  (아침·저녁 식후)
 > ※ 총 14일; 이전 fluoroquinolone 투여력이 없거나 감수성 확인 시, 신기능·금기 점검 후 사용
 > ※ 철·아연·칼슘 제제, Al/Mg 제산제와 전후 2시간 간격
 > ```
@@ -436,9 +436,9 @@ P-CAB 기반 3제의 허가 기간은 성분별로 다름. tegoprazan은 bid × 
 > **처방례 5. Tegoprazan 기반 3제 7일**
 >
 > ```
-> 케이캡 50 ㎎/T   1T   bid   (아침·저녁)
-> 클래리시드 필름코팅 250 ㎎/T   2T   bid   (아침·저녁 식후)
-> 파목신 500 ㎎/C   2C   bid   (아침·저녁 식후)
+> 케이캡정 50 ㎎/T  1T  bid  (아침·저녁)
+> 클래리시드필름코팅정 250 ㎎/T  2T  bid  (아침·저녁 식후)
+> 파목신캡슐 500 ㎎/C  2C  bid  (아침·저녁 식후)
 > ※ 총 7일; clarithromycin 감수성 확인
 > ```
 > 약제 정보: [<mark style="color:blue;">케이캡정 50 ㎎</mark>](https://www.health.kr/drug/2018070600004) · [<mark style="color:blue;">클래리시드필름코팅정 250 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO0791) · [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284)
@@ -448,9 +448,9 @@ P-CAB 기반 3제의 허가 기간은 성분별로 다름. tegoprazan은 bid × 
 > **처방례 6. Fexuprazan 기반 3제 14일**
 >
 > ```
-> 펙수클루 40 ㎎/T   1T   bid   (아침·저녁)
-> 클래리시드 필름코팅 250 ㎎/T   2T   bid   (아침·저녁 식후)
-> 파목신 500 ㎎/C   2C   bid   (아침·저녁 식후)
+> 펙수클루정 40 ㎎/T  1T  bid  (아침·저녁)
+> 클래리시드필름코팅정 250 ㎎/T  2T  bid  (아침·저녁 식후)
+> 파목신캡슐 500 ㎎/C  2C  bid  (아침·저녁 식후)
 > ※ 총 14일; clarithromycin 감수성 확인
 > ```
 > 약제 정보: [<mark style="color:blue;">펙수클루정 40 ㎎</mark>](https://www.health.kr/drug/2022010300016) · [<mark style="color:blue;">클래리시드필름코팅정 250 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO0791) · [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284)
@@ -465,10 +465,11 @@ P-CAB 기반 3제의 허가 기간은 성분별로 다름. tegoprazan은 bid × 
 * **PPI·P-CAB** - PPI는 대부분 아침·저녁 식전 30\~60분, P-CAB은 식사와 무관
 * **amoxicillin** <mark style="color:blue;">\[파목신]</mark> - 식사와 무관, 속이 불편하면 식후; 페니실린 알레르기 사전 확인
 * **clarithromycin** <mark style="color:blue;">\[클래리시드]</mark> - 일반정은 식사와 무관, 속이 불편하면 식후; 금속 맛은 치료 종료 후 소실
+  * 병용 금기 : domperidone, simvastatin·lovastatin, colchicine, ticagrelor 등; QT 연장·부정맥 병력, 임신·수유, 신기능 확인
 * **metronidazole** <mark style="color:blue;">\[후라시닐]</mark> - 식후 복용; 복용 중과 종료 후 최소 3일까지 금주(홍조·두근거림·구역)
 * **bismuth** <mark style="color:blue;">\[데놀]</mark> - 1일 4회 식전 30분·늦은 저녁 등 시간표에 따름; 전후 30분간 음식·음료·제산제를 피함; 대변·혀가 검게 변할 수 있음
 * **tetracycline** <mark style="color:blue;">\[테라싸이클린]</mark> - 식전 1시간 또는 식후 2시간, 충분한 물(200 ㎖ 이상)로 복용하고 30분 이상 눕지 않음, 취침 직전 금지; 우유·제산제·철분제와 2시간 이상 간격
-* **levofloxacin** <mark style="color:blue;">\[크라비트]</mark> - 철·아연·칼슘 보충제, Al/Mg 제산제와 전후 2시간 이상 간격; 힘줄 통증·부종, 손발 저림·화끈거림·감각 저하는 중단하고 운동을 피하며 즉시 연락; 스테로이드·당뇨병 약 복용 확인
+* **levofloxacin** <mark style="color:blue;">\[크라비트]</mark> - 철·아연·칼슘 보충제, Al/Mg 제산제와 전후 2시간 이상 간격; 힘줄 통증·부종, 손발 저림·화끈거림·감각 저하는 중단하고 운동을 피하며 즉시 연락; 스테로이드·당뇨병 약, QT 연장 위험 약물 복용 확인
 * **확인 검사** - 항생제 종료 최소 4주 후 UBT 또는 대변 항원검사; 검사 전 항생제·bismuth 최소 4주, PPI·P-CAB 최소 2주 중단(궤양 치유에 필요하면 끊지 말고 검사 일정 조정); 혈액 항체 검사는 판정에 사용하지 않음
 * **이상반응 대처** - 경미한 복통·설사·구역은 계속 복용하며 대부분 종료 후 회복
   * 호흡곤란·입술/혀 부종·실신, 물집·점막 병변을 동반한 광범위 발진은 중단하고 즉시 119·응급실; 심한 두근거림, 감각 저하·보행장애·착란은 중단하고 즉시 진료

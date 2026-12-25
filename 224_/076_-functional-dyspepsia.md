@@ -414,7 +414,7 @@ flowchart TD
 > **처방례 1. Epigastric pain syndrome (EPS)**
 >
 > ```
-> 오엠피정 20 ㎎/T   1T   qd   아침 식전 30~60분   ×4주 후 평가   (FD: 허가 외 사용·보험주의)
+> 오엠피정 20 ㎎/T  1T  qd  아침 식전 30~60분  × 4주 후 평가  (FD: 허가 외 사용·보험주의)
 > ```
 > 약제 정보: [<mark style="color:blue;">오엠피정 20 ㎎</mark>](https://www.health.kr/drug/A11A0120A0565)
 >
@@ -423,7 +423,7 @@ flowchart TD
 > **처방례 2. Postprandial distress syndrome (PDS)**
 >
 > ```
-> 가스모틴정 5 ㎎/T    3T   #3   식전 또는 식후   ×2주 후 평가
+> 가스모틴정 5 ㎎/T  3T  #3  식전 또는 식후  × 2주 후 평가
 > ```
 > 약제 정보: [<mark style="color:blue;">가스모틴정 5 ㎎</mark>](https://www.health.kr/drug/A11AIIIII0006)
 >
@@ -432,7 +432,7 @@ flowchart TD
 > **처방례 3. 초기 치료 불응 / 통증 과민 우세**
 >
 > ```
-> 에트라빌정 10 ㎎/T    1T   qd   취침 시   ×2주(초기)   (허가 외 사용)
+> 에트라빌정 10 ㎎/T  1T  qd  취침 시  × 2주(초기)  (허가 외 사용)
 > ```
 > 약제 정보: [<mark style="color:blue;">에트라빌정 10 ㎎</mark>](https://www.health.kr/drug/A11A0570B0082)
 >

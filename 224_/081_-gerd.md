@@ -606,8 +606,8 @@ flowchart TD
 > **처방례 1. NERD / 경증·간헐적 증상**
 >
 > ```
-> 가스터정 20 ㎎/T   1T   bid   × 2주
-> 알마겔현탁액 15 ㎖/P(almagate 1 g)   1P   식후 30분~1시간 필요시
+> 가스터정 20 ㎎/T  1T  bid  × 2주
+> 알마겔현탁액 15 ㎖/P(almagate 1 g)  1P  식후 30분~1시간 필요시
 > ```
 > 약제 정보: [<mark style="color:blue;">가스터정 20 ㎎</mark>](https://www.health.kr/drug/A11A0150B0001) · [<mark style="color:blue;">알마겔현탁액 1 g/15 ㎖</mark>](https://www.health.kr/drug/A11A0450A0370)
 >
@@ -616,8 +616,8 @@ flowchart TD
 > **처방례 2. ERD (중등증, PPI 기반)**
 >
 > ```
-> 덱실란트디알캡슐 60 ㎎/C   1C   qd (식사 무관)   × 8주
-> 거드액 1.25 g/25 ㎖   1P   tid (공복, 잔여 증상 시 선택적 추가)
+> 덱실란트디알캡슐 60 ㎎/C  1C  qd (식사 무관)  × 8주
+> 거드액 1.25 g/25 ㎖  1P  tid (공복, 잔여 증상 시 선택적 추가)
 > ```
 > 약제 정보: [<mark style="color:blue;">덱실란트디알캡슐 60 ㎎</mark>](https://www.health.kr/drug/2012102300008) · [<mark style="color:blue;">거드액 1.25 g/25 ㎖</mark>](https://www.health.kr/drug/2018120300069)
 >
@@ -626,8 +626,8 @@ flowchart TD
 > **처방례 3. ERD (P-CAB - 중증 EE 또는 PPI 불충분 반응)**
 >
 > ```
-> 케이캡정 50 ㎎/T   1T   qd (식사 무관)   × 4주 후 평가(필요시 4주 추가)
-> 알마겔현탁액 15 ㎖/P(almagate 1 g)   1P   식후 30분~1시간 필요시
+> 케이캡정 50 ㎎/T  1T  qd (식사 무관)  × 4주 후 평가(필요시 4주 추가)
+> 알마겔현탁액 15 ㎖/P(almagate 1 g)  1P  식후 30분~1시간 필요시
 > ```
 > 약제 정보: [<mark style="color:blue;">케이캡정 50 ㎎</mark>](https://www.health.kr/drug/2018070600004) · [<mark style="color:blue;">알마겔현탁액 1 g/15 ㎖</mark>](https://www.health.kr/drug/A11A0450A0370)
 >
@@ -636,8 +636,8 @@ flowchart TD
 > **처방례 4. 최적 PPI에도 지속되는 야간 증상**
 >
 > ```
-> 넥시움정 40 ㎎/T   1T   qd   아침 식전 30~60분
-> 가스터정 20 ㎎/T   1T   취침 시   (단기 또는 필요시)
+> 넥시움정 40 ㎎/T  1T  qd  아침 식전 30~60분
+> 가스터정 20 ㎎/T  1T  취침 시  (단기 또는 필요시)
 > ```
 > 약제 정보: [<mark style="color:blue;">넥시움정 40 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5272) · [<mark style="color:blue;">가스터정 20 ㎎</mark>](https://www.health.kr/drug/A11A0150B0001)
 >
@@ -649,6 +649,7 @@ flowchart TD
 
 * **PPI** - 대부분 식전 30\~60분 복용; <mark style="color:blue;">\[덱실란트디알]</mark>·<mark style="color:blue;">\[에소메졸디알]</mark>은 식사와 무관; 장용·서방 제형은 씹거나 부수지 않고, 캡슐 개봉·분산은 해당 제품에서 허용하는 방법만 사용; atazanavir·rilpivirine 병용 금기, nelfinavir는 esomeprazole·dexlansoprazole 등에서 병용 금기; sofosbuvir/velpatasvir 병용은 권장하지 않음
 * **P-CAB** <mark style="color:blue;">\[케이캡]</mark>·<mark style="color:blue;">\[펙수클루]</mark>·<mark style="color:blue;">\[자큐보]</mark> - 식사와 무관; atazanavir·nelfinavir·rilpivirine 병용 금기, sofosbuvir/velpatasvir 등 그 밖의 위산 의존성 흡수 약물 병용 확인
+* **H2RA** <mark style="color:blue;">\[가스터]</mark> - 경증·간헐적 증상에 1\~2주, 야간 증상에는 취침 전 단기간 또는 필요시 복용; 연속 복용하면 효과가 줄 수 있음; 신기능 저하 시 용량 조절
 * **중단·감량** - NERD·LA A/B는 조절 후 감량·필요시 투여 가능; LA C/D·바렛 식도·소화성 협착은 지속 치료 계획 수립; 장기 PPI 중단 시 일시적 반동 증상 안내
 * **장기 복용** - 적응증과 최소 유효 용량 정기 재평가; Mg·Vit B12·신기능 검사는 위험인자나 임상적 의심이 있을 때 선택적으로 시행
 * **omeprazole·esomeprazole과 clopidogrel** - 항혈소판 효과가 감소할 수 있으므로 병용을 피하고 pantoprazole 등 대안 고려

@@ -551,6 +551,7 @@ flowchart TD
 > ```
 > 마이락스산 17 g/P  1P  qd  (비급여)
 > 레졸로정 2 ㎎/T  1T  qd  (비급여; 식사와 무관)
+> 또는 레졸로정 1 ㎎/T  1T  qd  (≥65세 시작 용량; 중증 신장애·간장애)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">마이락스산 17 g/포</mark>](https://www.health.kr/drug/A11AOOOOO8335) · [<mark style="color:blue;">레졸로정 2 ㎎</mark>](https://www.health.kr/drug/2012103000010) · [<mark style="color:blue;">레졸로정 1 ㎎</mark>](https://www.health.kr/drug/2012103000009)
@@ -581,7 +582,7 @@ flowchart TD
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
 * **부피 형성 하제** <mark style="color:blue;">\[아기오]</mark> 등 - 반드시 200 ㎖ 이상의 물과 함께 씹지 말고 복용, 취침 직전·누운 자세 금지; 삼킴곤란·장폐색은 금기; 다른 하제·지사제와 임의 병용 금지
-  * 소량으로 시작하여 7\~10일에 걸쳐 증량; 초기 팽만·가스는 수일 내 감소, 대개 2\~3일 내 반응; 약 1주 후에도 개선이 없으면 중단하고 상담
+  * 소량으로 시작하여 불편감을 보며 증량; 초기 팽만·가스는 수일 내 감소, 대개 2\~3일 내 반응; 약 1주 후에도 반응이 전혀 없으면 중단하고 상담
   * 흉통·삼킴곤란·구토·숨참은 중단하고 즉시 평가
 * **마그네슘 하제** <mark style="color:blue;">\[마그밀]</mark>·<mark style="color:blue;">\[마그밀에스]</mark> - 신장애·설사 환자 금기; tetracycline계 항생제와 병용 금지; quinolone계 항생제·철분·갑상선약·골다공증약과 간격 확인, 다량의 우유·칼슘제 병용 확인
   * 고마그네슘혈증(호흡곤란·심한 졸림·근육 약화·저혈압)이 의심되면 중단하고 즉시 진료
