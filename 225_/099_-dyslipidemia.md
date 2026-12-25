@@ -109,7 +109,7 @@ _\*정량적으로 개수를 세는 위험인자가 아니라, 경계/중등도�
 
 * 대부분 무증상 - 건강검진 등 우연한 혈액 검사에서 발견되는 경우가 대부분
 * 중증 고중성지방혈증(TG ≥1,000 ㎎/㎗) 시사 소견
-  * 급성 췌장염(심와부 통증, 오심, 구토) - TG가 이보다 낮아도 배제하지 않음
+  * 급성 췌장염(심와부 통증, 구역, 구토) - TG가 이보다 낮아도 배제하지 않음
   * eruptive xanthoma(발진성 황색종) : 몸통·사지 신전부의 다발성 황색 구진
   * lipemia retinalis(안저 검사 시 혈관이 우유빛으로 관찰됨)
 * 가족성 고콜레스테롤혈증(FH) 등 중증·유전성 이상지질혈증 시사 소견
@@ -788,7 +788,7 @@ _<mark style="color:$info;">Ref. 한국지질·동맥경화학회 2026; ACC/AHA 
 > **처방례 1. 경도-중등도 고콜레스테롤혈증 (중등도위험군)**
 >
 > ```
-> 리바로정2밀리그램  2 ㎎/정  1정  qd
+> 리바로정 2 ㎎/T  1T  qd
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">리바로정 2 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO5664)
@@ -798,7 +798,7 @@ _<mark style="color:$info;">Ref. 한국지질·동맥경화학회 2026; ACC/AHA 
 > **처방례 2. 관상동맥질환에서 statin+ezetimibe 병용**
 >
 > ```
-> 로수젯정10/10밀리그램 (ezetimibe/rosuvastatin 10/10 ㎎/정)  1정  qd
+> 로수젯정 10/10 ㎎/T  1T  qd
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">로수젯정 10/10 ㎎</mark>](https://www.health.kr/drug/2015061500050)
@@ -808,8 +808,8 @@ _<mark style="color:$info;">Ref. 한국지질·동맥경화학회 2026; ACC/AHA 
 > **처방례 3. 최대 내약 용량 statin+ezetimibe로 목표 미도달 시 (급여상 초고위험군 ASCVD)**
 >
 > ```
-> 크레스토정20밀리그램  20 ㎎/정  1정  qd (기존 내약 유지용량)
-> 이지트롤정  10 ㎎/정  1정  qd
+> 크레스토정 20 ㎎/T  1T  qd (기존 내약 유지용량)
+> 이지트롤정 10 ㎎/T  1T  qd
 > 레파타주프리필드펜 (140 ㎎/1 ㎖/펜)  1펜  2주마다 피하주사
 > ```
 >
@@ -820,7 +820,7 @@ _<mark style="color:$info;">Ref. 한국지질·동맥경화학회 2026; ACC/AHA 
 > **처방례 4. 중증 고중성지방혈증 (TG ≥500 ㎎/㎗, 췌장염 위험)**
 >
 > ```
-> 리피딜슈프라정  160 ㎎/정  1정  qd (식후 즉시)
+> 리피딜슈프라정 160 ㎎/T  1T  qd (식후 즉시)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">리피딜슈프라정 160 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO2588)
@@ -830,7 +830,7 @@ _<mark style="color:$info;">Ref. 한국지질·동맥경화학회 2026; ACC/AHA 
 > **처방례 5. 혼합형 이상지질혈증 (LDL 높음 + TG 200\~499 ㎎/㎗)**
 >
 > ```
-> 리피토정20밀리그램  20 ㎎/정  1정  qd
+> 리피토정 20 ㎎/T  1T  qd
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">리피토정 20 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1504)
@@ -843,14 +843,16 @@ _<mark style="color:$info;">Ref. 한국지질·동맥경화학회 2026; ACC/AHA 
 
 * **statin 복용 시점** - 매일 같은 시간에 복용(순응도가 LDL 목표 달성에 직접 영향)
   * 저녁 : simvastatin, lovastatin(저녁 식사와 함께), pravastatin, fluvastatin 속방형; 시간 무관 : atorvastatin, rosuvastatin, pitavastatin, fluvastatin 서방형
-  * fluvastatin 서방형(레스콜엑스엘) : 통째로 복용, 분할·분쇄 금지
+  * fluvastatin 서방형 <mark style="color:blue;">\[레스콜엑스엘]</mark> : 통째로 복용, 분할·분쇄 금지
+  * 임신·수유 중 금기; 임신 계획이 있으면 미리 상담
 * **statin 상호작용** - simvastatin·lovastatin·atorvastatin은 자몽 다량 섭취를 피함; fibrate, cyclosporine, macrolide계 항생제, azole계 항진균제를 새로 처방받을 때 statin 복용 사실을 알림
 * **근육 증상** - 새로운 근육통·근력 저하는 조기 상담; 갈색뇨·소변 감소가 동반되면 중단하고 응급 평가(횡문근융해증 감별); 임의 증량·다른 statin과 중복 금지
-* **fenofibrate(리피딜슈프라)** - 식후 즉시 복용; 다른 제형과 ㎎ 단위로 임의 교체 금지
+* **ezetimibe** <mark style="color:blue;">\[이지트롤]</mark>·<mark style="color:blue;">\[로수젯]</mark> - 식사와 무관; 로수젯은 rosuvastatin 복합제이므로 다른 statin과 중복하지 않음; cholestyramine과는 간격을 둠
+* **fenofibrate** <mark style="color:blue;">\[리피딜슈프라]</mark> - 식후 즉시 복용; 중증 신장애, 간장애, 담낭질환은 금기; 다른 제형과 ㎎ 단위로 임의 교체 금지
 * **warfarin 복용자** - fibrate 시작·중단 시 INR 재확인
-* **cholestyramine(에픽콜레스티라민)** - 물·음료에 잘 섞어 복용(마른 가루 금지); 다른 경구약은 최소 1시간 전 또는 4\~6시간 후 복용
-* **bempedoic acid(넥스레톨)** - 통풍 증상, 힘줄 통증·부기가 생기면 중단하고 상담; simvastatin ＞20 ㎎/d, pravastatin ＞40 ㎎/d와는 병용을 피함(simvastatin ＞40 ㎎/d는 금기)
-* **주사제** - 레파타·프랄런트는 교육 후 자가주사 가능; 렉비오는 의료기관에서 최초, 3개월 후, 이후 6개월마다 투여하며 다음 투여일 안내
+* **cholestyramine** <mark style="color:blue;">\[에픽콜레스티라민]</mark> - 물·음료에 잘 섞어 복용(마른 가루 금지); 다른 경구약은 최소 1시간 전 또는 4\~6시간 후 복용
+* **bempedoic acid** <mark style="color:blue;">\[넥스레톨]</mark> - 통풍 증상, 힘줄 통증·부기가 생기면 중단하고 상담; simvastatin ＞20 ㎎/d, pravastatin ＞40 ㎎/d와는 병용을 피함(simvastatin ＞40 ㎎/d는 금기)
+* **주사제** - <mark style="color:blue;">\[레파타]</mark>·<mark style="color:blue;">\[프랄런트]</mark>는 교육 후 자가주사 가능(레파타는 2주마다 투여); <mark style="color:blue;">\[렉비오]</mark>는 의료기관에서 최초, 3개월 후, 이후 6개월마다 투여하며 다음 투여일 안내
 * **복용 누락** - 두 배로 복용하지 않고 약제별 안내에 따름
 * **재진 기준**
   * 즉시(119·응급실) : 갈색뇨·소변 감소를 동반한 심한 근육통, 등으로 뻗치는 심한 복통·지속적인 구토(급성 췌장염), 흉통, 편측 마비·언어 장애

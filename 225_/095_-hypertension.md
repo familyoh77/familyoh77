@@ -788,7 +788,7 @@ DM·CKD·HMOD?"]
 * 효과 : 심박동 감소, 심박출량 감소
 * 단순 고혈압의 뇌졸중 예방 근거는 다른 1차 약제보다 불리할 수 있음(주로 atenolol 자료); 심근경색 후·HFrEF 등 적응증에서의 이득과 구분
 * 적응증 : 협심증, 심근경색 후, 박출률감소심부전(HFrEF), 심방세동의 치료 및 심박수 조절이 필요한 고혈압 환자에서 1차 적응증으로 권고
-* 세대 구분 : 적응증으로 사용 시 2세대 β1-선택성 베타차단제(bisoprolol, metoprolol 등) 또는 3세대 혈관확장성 베타차단제(carvedilol, nebivolol)를 우선 고려
+* 세대 구분 : 적응증으로 사용 시 2세대 β1-선택성 β-차단제(bisoprolol, metoprolol 등) 또는 3세대 혈관확장성 β-차단제(carvedilol, nebivolol)를 우선 고려
 * 부작용 : 서맥, 전도 장애, 좌심실부전, 기관지 경련 악화, 레이노 현상, 파행 악화, 코막힘, 발기부전, 피로, 우울, 악몽, 흥분; 지질/당 대사 영향
 * 주의/금기 : 심한 서맥, 2\~3도 전도 장애, 비대상성 HFrEF 등; 기관지천식·COPD, 말초혈관질환, 레이노병, 당뇨병에서는 약제의 선택성과 임상 상황을 고려하여 신중히 사용
   * 갑작스런 중단 시 급성 관상동맥 질환과 혈압의 상승을 유발하므로 tapering 필요
@@ -1009,7 +1009,7 @@ _\*어느 단계에서든 적응증(angina, post-myocardial infarction, systolic
 
 #### <mark style="color:$primary;">상황별 약제 선택</mark>
 
-<table><thead><tr><th width="167">상황</th><th width="116">ACEI/ARB</th><th width="106">베타차단제</th><th width="106">칼슘차단제</th><th width="88">이뇨제</th><th>기타</th></tr></thead><tbody><tr><td>심부전 (HFrEF)</td><td>○</td><td>○</td><td></td><td>○</td><td>ARNI 우선*</td></tr><tr><td>좌심실비대</td><td>○</td><td></td><td>○</td><td></td><td></td></tr><tr><td>관상동맥질환</td><td>○</td><td>○</td><td>○</td><td></td><td></td></tr><tr><td>만성콩팥병</td><td>○</td><td></td><td></td><td></td><td>SGLT2i*</td></tr><tr><td>뇌졸중</td><td>○</td><td></td><td>○</td><td>○</td><td></td></tr><tr><td>노인 ISH</td><td>○</td><td></td><td>○</td><td>○</td><td></td></tr><tr><td>심근경색 후</td><td>○</td><td>○</td><td></td><td></td><td></td></tr><tr><td>심방세동 예방/조절</td><td>○ (예방)</td><td>○ (조절)</td><td></td><td></td><td></td></tr><tr><td>당뇨병 + 알부민뇨</td><td>○ (1차)</td><td></td><td>○</td><td>○</td><td>SGLT2i*</td></tr></tbody></table>
+<table><thead><tr><th width="167">상황</th><th width="116">ACEI/ARB</th><th width="106">β-차단제</th><th width="106">칼슘차단제</th><th width="88">이뇨제</th><th>기타</th></tr></thead><tbody><tr><td>심부전 (HFrEF)</td><td>○</td><td>○</td><td></td><td>○</td><td>ARNI 우선*</td></tr><tr><td>좌심실비대</td><td>○</td><td></td><td>○</td><td></td><td></td></tr><tr><td>관상동맥질환</td><td>○</td><td>○</td><td>○</td><td></td><td></td></tr><tr><td>만성콩팥병</td><td>○</td><td></td><td></td><td></td><td>SGLT2i*</td></tr><tr><td>뇌졸중</td><td>○</td><td></td><td>○</td><td>○</td><td></td></tr><tr><td>노인 ISH</td><td>○</td><td></td><td>○</td><td>○</td><td></td></tr><tr><td>심근경색 후</td><td>○</td><td>○</td><td></td><td></td><td></td></tr><tr><td>심방세동 예방/조절</td><td>○ (예방)</td><td>○ (조절)</td><td></td><td></td><td></td></tr><tr><td>당뇨병 + 알부민뇨</td><td>○ (1차)</td><td></td><td>○</td><td>○</td><td>SGLT2i*</td></tr></tbody></table>
 
 _\*ARNI(심부전 동반 시 ACEI/ARB보다 우선), SGLT2i(CKD·심부전·알부민뇨) <mark style="color:$info;">\[2026 대한고혈압학회]</mark>_
 
@@ -1019,7 +1019,7 @@ _\*ARNI(심부전 동반 시 ACEI/ARB보다 우선), SGLT2i(CKD·심부전·알�
 
 ### <mark style="color:orange;">고혈압 약제의 대표적 부작용</mark>
 
-<table data-header-hidden><thead><tr><th width="172"></th><th></th></tr></thead><tbody><tr><td><strong>약제</strong></td><td><strong>부작용</strong></td></tr><tr><td>Thiazide</td><td>통풍, 요산↑, Ca↑, K↓, Na↓, 이상지질혈증, 내당능장애, 발기 장애</td></tr><tr><td>베타차단제</td><td>천식, 방실 차단, 서맥, 이상지질혈증, 내당능장애, 발기 장애</td></tr><tr><td>칼슘차단제</td><td>말초 부종, 두통, 안면 홍조, 잇몸 비대</td></tr><tr><td>ACEI, ARB</td><td>K↑, 양측 신동맥 협착증에서 급성 신부전, 이상 미각, Plt↓, 혈관 부종, 발진</td></tr><tr><td>알도스테론차단제</td><td>급성 신부전, K↑, 여성형유방증(남성의 경우)</td></tr></tbody></table>
+<table data-header-hidden><thead><tr><th width="172"></th><th></th></tr></thead><tbody><tr><td><strong>약제</strong></td><td><strong>부작용</strong></td></tr><tr><td>Thiazide</td><td>통풍, 요산↑, Ca↑, K↓, Na↓, 이상지질혈증, 내당능장애, 발기 장애</td></tr><tr><td>β-차단제</td><td>천식, 방실 차단, 서맥, 이상지질혈증, 내당능장애, 발기 장애</td></tr><tr><td>칼슘차단제</td><td>말초 부종, 두통, 안면 홍조, 잇몸 비대</td></tr><tr><td>ACEI, ARB</td><td>K↑, 양측 신동맥 협착증에서 급성 신부전, 이상 미각, Plt↓, 혈관 부종, 발진</td></tr><tr><td>알도스테론차단제</td><td>급성 신부전, K↑, 여성형유방증(남성의 경우)</td></tr></tbody></table>
 
 ## <mark style="color:green;">기타 고혈압 관련 약제</mark>
 
@@ -1450,64 +1450,62 @@ _<mark style="color:$info;">\[2026 대한고혈압학회]</mark> SGLT2i - 심부
 > **처방례 1. 1기 고혈압, 단독요법**
 >
 > ```
-> 노바스크정5밀리그람 (amlodipine 5 ㎎/정)  1정  qd (아침)
+> 노바스크정 5 ㎎/T  1T  qd (아침)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">노바스크정 5㎎</mark>](https://www.health.kr/drug/A11ABBBBB0949)
+> 약제 정보: [<mark style="color:blue;">노바스크정 5 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB0949)
 >
 > _✽CCB 단독으로 시작; 2\~4주 후 혈압 재평가. 말초 부종 발생 시 ACEI/ARB로 전환 또는 병용 고려._
 
 > **처방례 2. 1기 고혈압, 고위험군 (당뇨병 동반 + 미세알부민뇨)**
 >
 > ```
-> 미카르디스정40밀리그램 (telmisartan 40 ㎎/정)  1정  qd (아침)
+> 미카르디스정 40 ㎎/T  1T  qd (아침)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">미카르디스정 40㎎</mark>](https://www.health.kr/drug/A11AGGGGA5249)
+> 약제 정보: [<mark style="color:blue;">미카르디스정 40 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5249)
 >
 > _✽2026년 대한고혈압학회 기준 - 당뇨병 동반 고혈압은 모두 목표 혈압 ＜130/80 ㎜Hg. 알부민뇨 동반 시 ARB 또는 ACEI 1차 선택. 시작·증량 2\~4주 후 eGFR·K 확인; CKD·고령·저혈량 등 고위험이면 1\~2주 내 확인. ACEI/ARB 관련 혈관부종 병력에서는 미카르디스를 사용하지 않음. ADA 2027은 ≥140/90 ㎜Hg이면 2제로 시작하도록 권고하므로 혈압 수준·노쇠도에 따라 초기 병용을 고려하고, 단독요법으로 목표 미달이면 amlodipine 추가._
 
 > **처방례 3. 2기 고혈압, 단독요법 미조절 후 2제 병용 전환 (CCB + ARB)**
 >
 > ```
-> 엑스포지정5/160밀리그램 (amlodipine/valsartan 5/160 ㎎/정)  1정  qd (아침)
->     → 4주 후 혈압 미달 시 엑스포지정10/160밀리그램으로 증량 또는
->       3제 복합제로 교체 고려 (처방례 4 참조)
+> 엑스포지정 5/160 ㎎/T  1T  qd (아침)
+> → 4주 후 혈압 미달 시: 엑스포지정 10/160 ㎎/T  1T  qd (아침)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">엑스포지정 5/160㎎</mark>](https://www.health.kr/drug/A11APPPPP1064) · [<mark style="color:blue;">엑스포지정 10/160㎎</mark>](https://www.health.kr/drug/A11APPPPP1062)
+> 약제 정보: [<mark style="color:blue;">엑스포지정 5/160 ㎎</mark>](https://www.health.kr/drug/A11APPPPP1064) · [<mark style="color:blue;">엑스포지정 10/160 ㎎</mark>](https://www.health.kr/drug/A11APPPPP1062)
 >
-> _✽확인한 엑스포지의 적응증은 amlodipine 또는 valsartan 단독요법 미조절 환자임. 위 예는 amlodipine 5 ㎎ 또는 valsartan 160 ㎎ 단독요법에서 전환하는 처방이며, 지침의 초기 병용 권고를 이 제품의 초치료 허가로 해석하지 않음. 단일제형복합제 선택으로 순응도 향상. 말초 부종은 체액 과다와 구분하여 CCB 감량·변경을 고려하고, 부종만을 이유로 이뇨제를 추가하지 않음._
+> _✽확인한 엑스포지의 적응증은 amlodipine 또는 valsartan 단독요법 미조절 환자임. 위 예는 amlodipine 5 ㎎ 또는 valsartan 160 ㎎ 단독요법에서 전환하는 처방이며, 지침의 초기 병용 권고를 이 제품의 초치료 허가로 해석하지 않음. 단일제형복합제 선택으로 순응도 향상. 4주 후 혈압 미달 시 증량하거나 3제 복합제로 교체를 고려함(처방례 4). 말초 부종은 체액 과다와 구분하여 CCB 감량·변경을 고려하고, 부종만을 이유로 이뇨제를 추가하지 않음._
 
 > **처방례 4. 2기 고혈압, 2제 미조절 후 3제 병용 전환**
 >
 > ```
-> 세비카에이치씨티정5/40/12.5밀리그램
->   (amlodipine/olmesartan/HCTZ 5/40/12.5 ㎎/정)  1정  qd (아침)
+> 세비카에이치씨티정 5/40/12.5 ㎎/T  1T  qd (아침)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">세비카에이치씨티정 5/40/12.5㎎</mark>](https://www.health.kr/drug/2012091400003)
+> 약제 정보: [<mark style="color:blue;">세비카에이치씨티정 5/40/12.5 ㎎</mark>](https://www.health.kr/drug/2012091400003)
 >
-> _✽기존 2제 치료의 성분·용량과 목표 혈압을 확인한 후 전환하는 예이며, 초치료로 3제 복합제를 바로 투여하는 처방이 아님. 3제 복합제로 순응도 유지. eGFR, K, Na 정기 모니터링 필요. 3제 요법에도 불량 시 난치성(혹은 저항성) 고혈압 평가 및 의뢰 고려._
+> _✽세비카에이치씨티는 amlodipine/olmesartan/HCTZ 복합제임. 기존 2제 치료의 성분·용량과 목표 혈압을 확인한 후 전환하는 예이며, 초치료로 3제 복합제를 바로 투여하는 처방이 아님. 3제 복합제로 순응도 유지. eGFR, K, Na 정기 모니터링 필요. 3제 요법에도 불량 시 난치성(혹은 저항성) 고혈압 평가 및 의뢰 고려._
 
 > **처방례 5. 고혈압 + 만성콩팥병 (eGFR 35\~59, 미세알부민뇨)**
 >
 > ```
-> ramipril 1.25 ㎎ po qd (초기 성분 용량; 실제 제형·분할 가능 여부에 맞춰 조제)
-> 노바스크정5밀리그람 (amlodipine 5 ㎎/정)  1정  qd (아침)
+> 트리테이스정 2.5 ㎎/T  ½T (1.25 ㎎)  qd
+> 노바스크정 5 ㎎/T  1T  qd (아침)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">노바스크정 5㎎</mark>](https://www.health.kr/drug/A11ABBBBB0949)
+> 약제 정보: [<mark style="color:blue;">트리테이스정 2.5 ㎎</mark>](https://www.health.kr/drug/A11A0740A0369) · [<mark style="color:blue;">노바스크정 5 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB0949)
 >
-> _✽CKD stage 3 + 알부민뇨: ACEI 또는 ARB를 우선 선택하고 필요시 CCB 등을 추가. 1\~2주 내 K·Cr 확인 후 서서히 증량. CrCl 20\~50 ㎖/min이면 초기 1.25 ㎎ qd, 최대 5 ㎎/d; eGFR과 CrCl을 동일시하지 않음._
+> _✽트리테이스는 ramipril 제제임. CKD stage 3 + 알부민뇨: ACEI 또는 ARB를 우선 선택하고 필요시 CCB 등을 추가. 1\~2주 내 K·Cr 확인 후 서서히 증량. CrCl 20\~50 ㎖/min이면 초기 1.25 ㎎ qd, 최대 5 ㎎/d; eGFR과 CrCl을 동일시하지 않음._
 
 > **처방례 6. 고령자 (75세) 수축기 단독 고혈압**
 >
 > ```
-> 후루덱스서방정 (indapamide 1.5 ㎎/정)  1정  qd (아침)
+> 후루덱스서방정 1.5 ㎎/T  1T  qd (아침)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">후루덱스서방정 1.5㎎</mark>](https://www.health.kr/drug/A11A0760A0079)
+> 약제 정보: [<mark style="color:blue;">후루덱스서방정 1.5 ㎎</mark>](https://www.health.kr/drug/A11A0760A0079)
 >
 > _✽기립성 저혈압 모니터링. 시작 2\~4주 후(고위험이면 1\~2주 내) Na·K·Cr 확인. DBP가 낮으면 증상·기립혈압·관상동맥질환·관류 상태를 함께 평가하여 조정; DBP ＜70만으로 자동 감량·중단하지 않음. 서방정은 쪼개지 않고 복용._
 
@@ -1517,16 +1515,23 @@ _<mark style="color:$info;">\[2026 대한고혈압학회]</mark> SGLT2i - 심부
 
 * **규칙적 복용** - 혈압이 정상처럼 느껴져도 매일 같은 시간에 복용; 임의 중단 시 급격한 혈압 상승·심혈관 사고 위험
 * **복용 누락** - 다음 복용 시간이 가까우면 건너뛰고 두 배로 복용하지 않음
-* **이뇨제(thiazide, furosemide)** - 1일 1회면 대개 아침 복용, 2회면 두 번째 복용은 취침 직전을 피함; 근육 경련·피로·불규칙 맥박(탈수·저칼륨혈증)은 알림
-* **ACEI·ARB** - 임신 중 금기; 입술·혀·목·안면 부종이나 호흡곤란(혈관부종)은 중단하고 즉시 응급실
+* **이뇨제(thiazide, furosemide)** <mark style="color:blue;">\[후루덱스서방]</mark> 등 - 1일 1회면 대개 아침 복용, 2회면 두 번째 복용은 취침 직전을 피함; 근육 경련·피로·불규칙 맥박(탈수·저칼륨혈증)은 알림
+  * 서방정은 쪼개거나 씹지 않음; 시작 후 Na·K·Cr 검사 일정 준수
+* **ACEI·ARB** <mark style="color:blue;">\[트리테이스]</mark>·<mark style="color:blue;">\[미카르디스]</mark> 등 - 임신 중 금기; 입술·혀·목·안면 부종이나 호흡곤란(혈관부종)은 중단하고 즉시 응급실
   * ACEI의 마른기침은 상담하여 약 변경 가능(ARB는 드묾)
-* **CCB** - 발목 부종은 일반적으로 위험하지 않으나 심하면 알림; 자몽 주스와의 상호작용 주의(특히 felodipine, nifedipine)
+  * 시작·증량 후 K·Cr 검사 일정 준수
+* **CCB** <mark style="color:blue;">\[노바스크]</mark> 등 - 발목 부종은 일반적으로 위험하지 않으나 심하면 알림; 자몽 주스와의 상호작용 주의(특히 felodipine, nifedipine)
+* **복합제** <mark style="color:blue;">\[엑스포지]</mark>·<mark style="color:blue;">\[세비카에이치씨티]</mark> - 포함된 성분(CCB, ARB, 이뇨제)의 주의를 모두 적용; 같은 계열의 단일제와 중복 복용하지 않음
 * **β-차단제** - 갑자기 중단하면 혈압 반등·협심증 악화 가능, 중단 시 서서히 감량; 천식·COPD 사전 확인
 * **MRA·칼륨 보존성 이뇨제** <mark style="color:blue;">\[알닥톤]</mark> 등 - ACEI/ARB 병용 시 고칼륨혈증 위험; 칼륨 보충제·칼륨소금 임의 사용 금지, 시작·증량 후 채혈 일정 준수
 * **성기능 저하** - 일부 이뇨제·β-차단제와 관련될 수 있음; 임의 중단하지 말고 대체약 상담
 * **가정혈압** - 아침(기상 후 1시간 이내, 복용 전)과 저녁(취침 전 1시간 이내)에 5분 이상 안정 후 측정·기록
 * **생활 습관** - 저염식(1일 소금 5 g 이하, 나트륨 2,000 ㎎ 이하), 절주 또는 금주, 금연(전자담배 포함), 규칙적 운동 병행
 * **기립성 저혈압 동반 시** - 소금·물을 임의로 늘리거나 혈압약을 중단하지 말고, 누운 혈압·선 혈압과 증상을 기록하여 상담
+* **재진 기준**
+  * 흉통, 호흡곤란, 편측 마비, 언어 장애, 시야 이상, 의식 변화, 심한 두통은 혈압 수치와 관계없이 즉시 119
+  * 안정 후 다시 재어도 수축기 180 또는 이완기 110 ㎜Hg 이상이면 증상이 없어도 당일 진료
+  * 어지럼·낙상, 심한 근력 저하·두근거림(칼륨 이상)은 당일 연락
 
 ***
 

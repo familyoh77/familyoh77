@@ -380,9 +380,9 @@ CHAMPION-AF는 항응고 가능한 환자에서 LAAO가 DOAC 대비 심혈관 �
 > 엘리퀴스정 5 ㎎/T  1T  bid
 > ```
 >
-> _✽ 콩코르정의 AF 심박수 조절은 허가 외 사용. HFrEF 신규 시작은 안정된 상태에서 ½정(1.25 ㎎)부터 최소 2주 간격으로 증량(처방례 2에도 적용)_
->
 > 약제 정보: [<mark style="color:blue;">콩코르정 2.5 ㎎</mark>](https://www.health.kr/drug/A11AJJJJJ0165) · [<mark style="color:blue;">엘리퀴스정 5 ㎎</mark>](https://www.health.kr/drug/2013022800002)
+>
+> _✽ 콩코르정의 AF 심박수 조절은 허가 외 사용. HFrEF 신규 시작은 안정된 상태에서 ½정(1.25 ㎎)부터 최소 2주 간격으로 증량(처방례 2에도 적용)_
 
 > **처방례 2. 고령·신기능 저하 - 심박수 조절 + DOAC**
 >
@@ -393,9 +393,9 @@ CHAMPION-AF는 항응고 가능한 환자에서 LAAO가 DOAC 대비 심혈관 �
 > 프라닥사캡슐 110 ㎎/C  1C  bid
 > ```
 >
-> _✽ dabigatran 110 ㎎ bid는 75세 이상 또는 CrCl 30 이상\~50 미만 ㎖/min 등 출혈 위험 증가 시 고려. CrCl ＜30 ㎖/min은 금기_
->
 > 약제 정보: [<mark style="color:blue;">콩코르정 2.5 ㎎</mark>](https://www.health.kr/drug/A11AJJJJJ0165) · [<mark style="color:blue;">프라닥사캡슐 110 ㎎</mark>](https://www.health.kr/drug/2011022100003)
+>
+> _✽ dabigatran 110 ㎎ bid는 75세 이상 또는 CrCl 30 이상\~50 미만 ㎖/min 등 출혈 위험 증가 시 고려. CrCl ＜30 ㎖/min은 금기_
 
 > **처방례 3. 신규 진단 발작성 AF - 조기 리듬 조절 의뢰 전 항응고**
 >
@@ -405,13 +405,13 @@ CHAMPION-AF는 항응고 가능한 환자에서 LAAO가 DOAC 대비 심혈관 �
 > 자렐토정 20 ㎎/T  1T  qd  식사와 함께
 > ```
 >
+> 약제 정보: [<mark style="color:blue;">자렐토정 20 ㎎</mark>](https://www.health.kr/drug/2012030200002)
+>
 > _✽ CHA₂DS₂-VASc 1점(남성)은 항응고를 고려할 수 있는 구간으로, 추가 위험인자·출혈 위험·환자 선호를 함께 평가하여 결정. 위험인자가 전혀 없으면 항응고제 없이 의뢰만 진행_
 >
 > _✽ 이 예시는 급여 인정 대상이 아님(위험인자 1가지). 전환술·절제술이 예정되어 진료기록부에 확인되면 별도 인정기간 적용_
 >
 > _✽ 항부정맥제 또는 카테터 절제술을 통한 조기 리듬 조절 여부는 순환기내과와 상의_
->
-> 약제 정보: [<mark style="color:blue;">자렐토정 20 ㎎</mark>](https://www.health.kr/drug/2012030200002)
 
 {% hint style="warning" %}
 **DOAC 처방 전 필수 확인**
@@ -432,13 +432,14 @@ CHAMPION-AF는 항응고 가능한 환자에서 LAAO가 DOAC 대비 심혈관 �
 * **DOAC 공통** - 임의로 중단하면 뇌졸중 위험 증가; 수술·시술·발치 전 복용 약과 마지막 복용 시각을 알리고 중단·재개 계획 확인
   * 멈추지 않는 출혈, 흑색변·토혈, <mark style="background-color:red;">다량의 혈뇨(혈괴·요폐 동반 포함),</mark> 갑작스러운 심한 두통·시야 이상·언어 장애, 두부 외상(겉으로 출혈이 없어도 해당)은 즉시 평가<mark style="background-color:red;">; 그 밖의 육안적 혈뇨는 당일 평가</mark>
   * NSAID·아스피린·건강기능식품은 새로 복용하기 전 상담; 임신 계획·가능성 확인; 과다 월경·지속적인 질 출혈은 바로 알리고, 심하거나 실신·심한 어지럼이 동반되면 응급실
+* **apixaban** <mark style="color:blue;">\[엘리퀴스]</mark> - 1일 2회, 식사와 무관; 1일 1회로 줄여 복용하지 않음
 * **rivaroxaban** <mark style="color:blue;">\[자렐토]</mark> - AF 용량 15 ㎎·20 ㎎은 음식과 함께 복용
 * **dabigatran** <mark style="color:blue;">\[프라닥사]</mark> - 캡슐을 열거나 씹지 않음(흡수 증가로 출혈 위험); 원래 블리스터에 보관하고 다른 약통에 옮기지 않음
 * **복용 누락** - 두 배로 복용하지 않음
   * dabigatran : 다음 복용까지 6시간 이상 남았으면 복용, 6시간 미만이면 건너뜀
   * apixaban : 기억나는 즉시 복용하고 1일 2회 일정 유지; 다음 복용이 임박했거나 복용 여부가 불확실하면 확인
   * rivaroxaban·edoxaban(1일 1회) : 당일 중이면 복용, 다음날로 넘어가면 보충하지 않음
-* **심박수 조절제** <mark style="color:blue;">\[콩코르]</mark>·<mark style="color:blue;">\[헤르벤]</mark>·<mark style="color:blue;">\[이솦틴]</mark> - 갑자기 중단 금지; 헤르벤·이솦틴 서방제는 부수거나 씹지 않음; 지나친 서맥·심한 어지럼·실신·호흡곤란은 즉시 진료
+* **심박수 조절제** <mark style="color:blue;">\[콩코르]</mark>·<mark style="color:blue;">\[헤르벤]</mark>·<mark style="color:blue;">\[이솦틴]</mark> - 갑자기 중단 금지; β-차단제는 천식·COPD 확인; 헤르벤·이솦틴 서방제는 부수거나 씹지 않음; 지나친 서맥·심한 어지럼·실신·호흡곤란은 즉시 진료
 * **digoxin** <mark style="color:blue;">\[디고신]</mark> - 정한 용량·횟수 준수, 두 배 복용 금지; 식욕 저하·구역·구토, 흐리거나 노란 시야, 심한 어지럼·느린 맥박은 독성 신호로 바로 진료; 신기능·전해질 검사 일정 준수
 
 ***

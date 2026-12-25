@@ -511,8 +511,8 @@ _✽최대 용량은 통상 외래 목표가 아님. furosemide 600 ㎎/d 등 �
 > **처방례 1. Stage A - T2DM + 심혈관 고위험군**
 >
 > ```
-> 다파엔정10밀리그램  10 ㎎/정  1정  qd
-> (또는 자디앙정10밀리그램  10 ㎎/정  1정  qd)
+> 다파엔정 10 ㎎/T  1T  qd
+> (또는 자디앙정 10 ㎎/T  1T  qd)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">다파엔정 10 ㎎</mark>](https://www.health.kr/drug/2023013100015) · [<mark style="color:blue;">자디앙정 10 ㎎</mark>](https://www.health.kr/drug/2014081300012)
@@ -522,8 +522,8 @@ _✽최대 용량은 통상 외래 목표가 아님. furosemide 600 ㎎/d 등 �
 > **처방례 2. Stage B - LVEF ≤40%, 최근 MI**
 >
 > ```
-> 카프릴정12.5밀리그람  12.5 ㎎/정  ½정  tid   식사 1시간 전 (captopril 6.25 ㎎/회; 내약성에 따라 증량)
-> 콩코르정2.5밀리그램  2.5 ㎎/정  ½정 (1.25 ㎎)  qd   (혈역학 안정 시 시작·증량)
+> 카프릴정 12.5 ㎎/T  ½T  tid  식사 1시간 전 (captopril 6.25 ㎎/회; 내약성에 따라 증량)
+> 콩코르정 2.5 ㎎/T  ½T (1.25 ㎎)  qd  (혈역학 안정 시 시작·증량)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">카프릴정 12.5 ㎎</mark>](https://www.health.kr/drug/A11A0930A0235) · [<mark style="color:blue;">콩코르정 2.5 ㎎</mark>](https://www.health.kr/drug/A11AJJJJJ0165)
@@ -535,11 +535,11 @@ _✽최대 용량은 통상 외래 목표가 아님. furosemide 600 ㎎/d 등 �
 >
 > ```
 > ⚠️ ACEI 마지막 복용 후 반드시 36시간 경과 후 엔트레스토 개시
-> 엔트레스토필름코팅정50밀리그램  50 ㎎/정  1정  bid   (→ 제품 100→200 ㎎ bid 목표)
-> 콩코르정2.5밀리그램  2.5 ㎎/정  ½정 (1.25 ㎎)  qd    (→ 10 ㎎ qd 목표)
-> 알닥톤필름코팅정25밀리그램  25 ㎎/정  1정  qd
-> 다파엔정10밀리그램  10 ㎎/정  1정  qd
-> 라식스정  40 ㎎/정  ½정 (20 ㎎)  qd    (체액 과부하 시)
+> 엔트레스토필름코팅정 50 ㎎/T  1T  bid  (→ 제품 100→200 ㎎ bid 목표)
+> 콩코르정 2.5 ㎎/T  ½T (1.25 ㎎)  qd  (→ 10 ㎎ qd 목표)
+> 알닥톤필름코팅정 25 ㎎/T  1T  qd
+> 다파엔정 10 ㎎/T  1T  qd
+> 라식스정 40 ㎎/T  ½T (20 ㎎)  qd  (체액 과부하 시)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">엔트레스토필름코팅정 50 ㎎</mark>](https://www.health.kr/drug/2016041500013) · [<mark style="color:blue;">콩코르정 2.5 ㎎</mark>](https://www.health.kr/drug/A11AJJJJJ0165) · [<mark style="color:blue;">알닥톤필름코팅정 25 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO3515) · [<mark style="color:blue;">다파엔정 10 ㎎</mark>](https://www.health.kr/drug/2023013100015) · [<mark style="color:blue;">라식스정 40 ㎎</mark>](https://www.health.kr/drug/A11A0740A0095)
@@ -549,13 +549,13 @@ _✽최대 용량은 통상 외래 목표가 아님. furosemide 600 ㎎/d 등 �
 > **처방례 4. Stage C - HFrEF + AF, 심박수 조절 및 항응고 적응증이 있는 유지 치료**
 >
 > ```
-> 엔트레스토필름코팅정100밀리그램  100 ㎎/정  1정  bid   (기존 내약 용량을 복용 중인 유지 처방례)
-> 콩코르정5밀리그램  5 ㎎/정  1정  qd
-> 알닥톤필름코팅정25밀리그램  25 ㎎/정  1정  qd
-> 다파엔정10밀리그램  10 ㎎/정  1정  qd
-> 디고신정  0.25 ㎎/정  ½정 (0.125 ㎎)  qd   (AF 심박수 조절)
-> 엘리퀴스정5밀리그램  5 ㎎/정  1정  bid  (AF 항응고)
-> 라식스정  40 ㎎/정  ½정 (20 ㎎)  qd
+> 엔트레스토필름코팅정 100 ㎎/T  1T  bid  (기존 내약 용량을 복용 중인 유지 처방례)
+> 콩코르정 5 ㎎/T  1T  qd
+> 알닥톤필름코팅정 25 ㎎/T  1T  qd
+> 다파엔정 10 ㎎/T  1T  qd
+> 디고신정 0.25 ㎎/T  ½T (0.125 ㎎)  qd  (AF 심박수 조절)
+> 엘리퀴스정 5 ㎎/T  1T  bid  (AF 항응고)
+> 라식스정 40 ㎎/T  ½T (20 ㎎)  qd
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">엔트레스토필름코팅정 100 ㎎</mark>](https://www.health.kr/drug/2016041500011) · [<mark style="color:blue;">콩코르정 5 ㎎</mark>](https://www.health.kr/drug/A11AFFFFF0258) · [<mark style="color:blue;">알닥톤필름코팅정 25 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO3515) · [<mark style="color:blue;">다파엔정 10 ㎎</mark>](https://www.health.kr/drug/2023013100015) · [<mark style="color:blue;">디고신정 0.25 ㎎</mark>](https://www.health.kr/drug/A11A0100A0034) · [<mark style="color:blue;">엘리퀴스정 5 ㎎</mark>](https://www.health.kr/drug/2013022800002) · [<mark style="color:blue;">라식스정 40 ㎎</mark>](https://www.health.kr/drug/A11A0740A0095)
@@ -565,9 +565,9 @@ _✽최대 용량은 통상 외래 목표가 아님. furosemide 600 ㎎/d 등 �
 > **처방례 5. HFpEF (LVEF ≥50%, 고혈압·비만 동반)**
 >
 > ```
-> 자디앙정10밀리그램  10 ㎎/정  1정  qd
-> 케렌디아정10밀리그램  10 ㎎/정  1정  qd   (예: eGFR 45, K 4.5 mmol/L)
-> 라식스정  40 ㎎/정  ½정 (20 ㎎)  qd   (체액 과부하 시)
+> 자디앙정 10 ㎎/T  1T  qd
+> 케렌디아정 10 ㎎/T  1T  qd  (예: eGFR 45, K 4.5 mmol/L)
+> 라식스정 40 ㎎/T  ½T (20 ㎎)  qd  (체액 과부하 시)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">자디앙정 10 ㎎</mark>](https://www.health.kr/drug/2014081300012) · [<mark style="color:blue;">케렌디아정 10 ㎎</mark>](https://www.health.kr/drug/2022051100011) · [<mark style="color:blue;">라식스정 40 ㎎</mark>](https://www.health.kr/drug/A11A0740A0095)
@@ -596,13 +596,16 @@ _✽최대 용량은 통상 외래 목표가 아님. furosemide 600 ㎎/d 등 �
 * **약물 전반** - EF가 좋아져도 임의 중단 금지(심기능이 다시 악화될 수 있음)
 * **이뇨제** <mark style="color:blue;">\[라식스]</mark> 등 - 아침 복용(야간 빈뇨 감소); 2\~3일 내 체중이 2 ㎏ 이상 늘면 바로 연락
 * **β-차단제** <mark style="color:blue;">\[콩코르]</mark> 등 - 초기 어지럼·피로는 점차 호전 가능; 심한 어지럼·실신·숨참 악화는 바로 평가; 임의 중단 금지
-* **ACEI** <mark style="color:blue;">\[레니프릴]</mark> 등 - 마른기침은 ARNI나 ARB로 교체 가능, 저혈압·어지럼은 알림; 입술·혀·목 부종이나 호흡곤란은 중단하고 즉시 응급실
+* **ACEI** <mark style="color:blue;">\[카프릴]</mark>·<mark style="color:blue;">\[레니프릴]</mark> 등 - captopril은 식사 1시간 전 복용; 마른기침은 ARNI나 ARB로 교체 가능, 저혈압·어지럼은 알림; 입술·혀·목 부종이나 호흡곤란은 중단하고 즉시 응급실
 * **sacubitril/valsartan** <mark style="color:blue;">\[엔트레스토]</mark> - ACEI와 서로 전환할 때 양방향 모두 최소 36시간 간격; 기존 ARB와 병용 금지; 입술·혀·목 부종이나 호흡곤란은 즉시 응급실
-* **MRA** <mark style="color:blue;">\[알닥톤]</mark> 등 - 정기적인 칼륨 검사; 칼륨 함유 소금 대체제·칼륨 보충제 임의 사용 금지; 고칼륨혈증이 있어도 칼륨 결합제를 병용하며 유지할 수 있으므로 임의 중단하지 않고 상의
+* **MRA** - 정기적인 칼륨 검사; 칼륨 함유 소금 대체제·칼륨 보충제 임의 사용 금지; 고칼륨혈증이 있어도 칼륨 결합제를 병용하며 유지할 수 있으므로 임의 중단하지 않고 상의
+  * spironolactone <mark style="color:blue;">\[알닥톤]</mark> : 유방 통증·여성형유방은 상담
+  * finerenone <mark style="color:blue;">\[케렌디아]</mark> : 시작·증량 4주 후 K·eGFR 검사; itraconazole, clarithromycin 등 강한 CYP3A4 억제제 병용 금기; 자몽을 피함; spironolactone과 병용하지 않음
 * **SGLT2i** <mark style="color:blue;">\[다파엔]</mark>·<mark style="color:blue;">\[자디앙]</mark> - 생식기·요로 감염 주의; 오랜 금식이 필요한 예정 수술·시술은 최소 3일 전부터 중단
   * 구토·탈수로 식사를 못 하면 일시 중단과 재개 시점 안내; 구역·복통·숨참은 혈당이 높지 않아도 케톤산증 가능성으로 즉시 진료
-* **digoxin** - 심한 서맥·어지럼·실신, 구역·시야 흐림·황녹색 시야·두근거림은 임의로 조절하지 말고 즉시 연락
+* **digoxin** <mark style="color:blue;">\[디고신]</mark> - 심한 서맥·어지럼·실신, 구역·시야 흐림·황녹색 시야·두근거림은 임의로 조절하지 말고 즉시 연락
 * **항응고제** <mark style="color:blue;">\[엘리퀴스]</mark> 등 - 정한 횟수 준수, 임의 중단 금지; 흑색변·토혈·멎지 않는 출혈, 두부 외상은 즉시 평가; 치과 치료·수술 전 중단·재개 계획 안내
+* **재진 기준** - 쉬어도 심한 호흡곤란, 분홍색 거품 가래, 실신, 지속되는 흉통, 의식 변화는 즉시 119; 2\~3일 내 체중 2 ㎏ 이상 증가, 부종 악화, 누우면 숨참, 뚜렷한 소변량 감소는 당일 진료
 
 ***
 
