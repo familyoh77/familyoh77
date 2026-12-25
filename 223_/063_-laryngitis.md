@@ -96,8 +96,8 @@
 **급성·응급 질환**
 
 * 후두개염/성문상염 : 인두 소견에 비해 현저히 심한 인후통·연하통, 고열, 침 흘림, 먹먹한 목소리(hot-potato voice), 독성 병색, 진행 시 stridor; 초기에는 고열·호흡기 증상이 없을 수 있음
-  * 대처 : 특히 소아 또는 기도폐쇄가 의심되는 환자에서는 설압자를 이용한 강제 인두 진찰 등 불필요한 자극을 피하고 편한 자세를 유지하며 응급 기도 평가 <mark style="color:$info;">\[RCH, Merck Manual]</mark>
-  * 대처 : 기도가 안정적이면 전문기관에서 연성 경비 후두경으로 평가하며, 기도가 불안정하면 후두경이나 영상검사를 위해 기도 확보를 지연하지 않음 <mark style="color:$info;">\[RCH, Br J Gen Pract 2015]</mark>
+  * 대처 : 특히 소아 또는 기도폐쇄가 의심되는 환자에서는 설압자를 이용한 강제 인두 진찰 등 불필요한 자극을 피하고 편한 자세를 유지하며 응급 기도 평가
+  * 대처 : 기도가 안정적이면 전문기관에서 연성 경비 후두경으로 평가하며, 기도가 불안정하면 후두경이나 영상검사를 위해 기도 확보를 지연하지 않음
 * 크루프(croup) : 주로 소아; 개 짖는 기침(barking cough), 흡기성 협착음(stridor)
   * 대처 : 일반 후두염과 달리 중증도에 따라 스테로이드 등으로 별도 치료
 * 성대 출혈 : 격렬한 발성·심한 기침 직후 갑작스러운 심한 음성 변화·실성, 통증이 없을 수도 있음
@@ -148,7 +148,7 @@ flowchart TD
     H -- "ICS·ACEI 또는 <br/>건조 유발 약물" --> K["•흡입법·<br/>원인 약물 점검<br/>•ACEI는 ARB 등 <br/>대체 고려"]
     H -- "원인 불명 <br/>단독 음성 변화" --> M["•음성 위생과 추적<br/>•4주 내 미호전 시 <br/>후두경"]
     I --> N["•일상적 항생제/<br/>전신 스테로이드 <br/>불필요<br/>•동반 인두염의<br/>GAS 검사 양성 시 치료<br/>•2주 내 미호전 시 <br/>재평가"]
-    J --> O["•있으면 GERD 별도 치료<br/>•없으면 비역류성 원인 <br/>우선 평가 후 <br/>필요시 역류검사<br/>•단독 dysphonia를<br/>증상만으로 LPR로 진단하지 않음"]
+    J --> O["•있으면 GERD <br/>별도 치료<br/>•없으면 <br/>비역류성 원인 <br/>우선 평가 후 <br/>필요시 역류검사"]
     K --> P["원인 약물 조정, <br/>지속 시 후두경"]
 
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
@@ -169,7 +169,7 @@ flowchart TD
 
 <p align="center"><strong>후두염 및 음성 변화 - Symptom Phenotype 기반 진단·치료 알고리듬</strong></p>
 
-<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Stachler RJ 2018 Otolaryngol Head Neck Surg, NHS Laryngitis, CDC, IDSA 2025)</mark></em></p>
+<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Stachler RJ 2018 Otolaryngol Head Neck Surg;</mark></em> <br><em><mark style="color:$info;">Linder JA 2026 Clin Infect Dis; NHS Laryngitis; CDC GAS Pharyngitis)</mark></em></p>
 
 ***
 
@@ -178,7 +178,7 @@ flowchart TD
 ### <mark style="color:orange;">치료 방침</mark>
 
 * 음성 보존과 원인·악화 요인 제거가 치료의 기본
-* 통증·기침 등은 대증 치료 (☞ [약물 치료](#drug-treatment))
+* 통증·기침 등은 대증 치료 (☞ [약물 치료](063_-laryngitis.md#drug-treatment))
 * 경과 관찰 : 2주 내 호전되지 않으면 재평가, dysphonia가 4주 이내에 호전되지 않으면 후두경 검사
 * 일상적으로 처방하지 않는 약제
   * 항생제 : 대부분의 급성 후두염은 바이러스성이므로 후두경 시행 여부와 관계없이 dysphonia에 일상적으로 처방하지 않음 <mark style="color:$info;">\[Otolaryngol Head Neck Surg 2018, Cochrane 2015]</mark>
@@ -242,6 +242,7 @@ flowchart TD
 >
 > ```
 > 부루펜 200 ㎎/T  1회 1~2T, 1일 3회, 식후 필요시 × 3~5일
+> 코데닝  1회 2T, 1일 3회, 식후 × 3~5일
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://www.health.kr/drug/A11A0500A0097) · [<mark style="color:blue;">코데닝정</mark>](https://www.health.kr/drug/A11ABBBBB1574)
@@ -254,6 +255,7 @@ flowchart TD
 > ```
 > 파목신 500 ㎎/C  1회 1C, 1일 2회 × 10일
 > 부루펜 200 ㎎/T  1회 1~2T, 1일 3회, 식후 필요시 × 3~5일
+> 코푸시럽 20 ㎖/P  1회 1P, 필요시(1일 최대 4회, 식후 및 취침 시) × 3~5일
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284) · [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://www.health.kr/drug/A11A0500A0097) · [<mark style="color:blue;">코푸시럽 20 ㎖</mark>](https://www.health.kr/drug/2019101600062)
@@ -275,7 +277,7 @@ flowchart TD
 * **ibuprofen** <mark style="color:blue;">\[부루펜]</mark> - 식후 복용, 다른 NSAID와 중복 금지
   * 주요 금기 : 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, 아스피린·NSAID 과민반응 병력, 심한 혈액이상·신장장애·간장애·심장기능부전·고혈압, 임신 말기 3개월(임신 20주 이후에는 태아 신기능 장애·양수과소증 위험 때문에 원칙적으로 피함)
   * 심혈관질환 병력자·고령자는 주의; 항혈전제 복용, 탈수·신기능 저하는 투여 필요성을 신중히 평가
-* **dihydrocodeine 복합 진해거담제** - 기침이 일상을 방해할 때만 사용; 구강·인후 건조로 목소리 불편이 악화될 수 있음; 운전·위험한 기계 조작·음주 금지; 다른 진해거담제·감기약·항히스타민제·진정제와 병용 금지
+* **dihydrocodeine 복합 진해거담제** <mark style="color:blue;">\[코데닝정]</mark>·<mark style="color:blue;">\[코푸시럽]</mark> - 기침이 일상을 방해할 때만 사용; 구강·인후 건조로 목소리 불편이 악화될 수 있음; 운전·위험한 기계 조작·음주 금지; 다른 진해거담제·감기약·항히스타민제·진정제와 병용 금지
   * 금기 : 12세 미만, 수유부, 녹내장, 전립선비대 등 하부요로폐색, MAO 억제제 복용 중이거나 중단 후 2주 이내
   * 18세 미만의 비만·폐쇄성 수면무호흡·중증 폐질환 환자에서는 투여를 피함
   * 복용 전 확인 : 임신, 호흡기질환·수면무호흡·고혈압·심장질환·갑상선질환·당뇨병
