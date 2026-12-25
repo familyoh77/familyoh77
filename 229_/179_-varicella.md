@@ -254,7 +254,7 @@ graph TD
 
 ### <mark style="color:orange;">가려움증</mark>
 
-* 외용제 : calamine/zinc oxide 필요시 또는 1일 수회 도포(눈·구강 등 점막에는 도포하지 않음) <mark style="color:blue;">[칼라민](../%EB%B9%84%EB%B3%B4%ED%97%98/)</mark>
+* 외용제 : calamine/zinc oxide 필요시 또는 1일 수회 도포(눈·구강 등 점막에는 도포하지 않음)
 * 경구 H1-항히스타민제 : 야간 소양증에는 진정성 1세대 제제가 도움이 될 수 있으나 연령·체중에 맞춰 투여 (☞ [항히스타민제](../231_/212_-antihistamines.md))
   * hydroxyzine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">유시락스시럽</mark>](https://www.health.kr/drug/A11ABBBBB2522)<mark style="color:blue;">]</mark> : 최소 유효용량을 최단 기간 사용. 졸림·항콜린성 이상반응에 주의하며, QT 연장·유의한 서맥·저칼륨/저마그네슘혈증 또는 QT 연장 약물 병용 시 금기. 급성 폐쇄각 녹내장, 포르피린증, 심혈관계 질환·급성 심장사 가족력 및 백당 함유 시럽의 관련 유전성 당 대사 이상도 금기 여부 확인
     * 고령자에서는 권장하지 않으며 불가피한 경우 감량하고 1일 50 ㎎을 넘지 않음. 간장애·중등도 이상 신장애에서도 감량 필요
@@ -281,7 +281,7 @@ graph TD
   * 성인 수두 1 g tid ×5\~7d는 허가 외 사용이므로 근거·허가·급여를 확인하고 환자에게 설명
 * **famciclovir** : 수두 적응증이 없고(대상포진·생식기포진에 한정) 근거가 제한적이므로 일상적인 수두 치료 선택지로 권고하지 않음
 * acyclovir·valaciclovir 또는 구성성분에 대한 과민반응 병력이 있으면 사용하지 않음
-* acyclovir·valaciclovir는 신기능에 따라 감량하고 충분한 수분 섭취를 유지함. 고령자·신장애 환자에서는 급성 신손상과 혼돈·환각 등 신경독성에 특히 주의
+* acyclovir·valaciclovir는 신기능에 따라 감량하고 충분한 수분 섭취를 유지함. 고령자·신장애 환자에서는 급성콩팥손상과 혼돈·환각 등 신경독성에 특히 주의
 * 2세 미만 수두의 경구 acyclovir·valaciclovir는 위 허가 대상에 포함되지 않음. 소아 신장애에서 성인 대상포진 감량표를 그대로 적용하지 않으며, 발트렉스는 CrCl ＜50 ㎖/min/1.73 ㎡ 소아 투여 자료가 없음. <mark style="color:$info;">\[메노바·발트렉스 허가사항]</mark>
 
 ***
@@ -304,51 +304,38 @@ graph TD
 
 ## <mark style="color:purple;">처방례</mark>
 
-> **처방례 1.** 6세, 체중 20 ㎏, 만성 피부질환 등 경구 항바이러스제 적응증이 있는 정상 면역 소아(발진 후 24시간 이내, 신기능 정상)
+> **처방례 1. 6세, 체중 20 ㎏, 만성 피부질환 등 경구 항바이러스제 적응증이 있는 정상 면역 소아(발진 후 24시간 이내, 신기능 정상)**
 >
 > ```
-> 메노바 200 ㎎/T  8T #4 ×5d
-> ※ 1회 2T(400 ㎎), 1일 4회; 정제를 안전하게 삼킬 수 있는 경우
->
-> 세토펜 현탁액 32 ㎎/㎖  1회 8 ㎖ q4~6hr PRN ×3d
-> ※ 1회 256 ㎎(12.8 ㎎/㎏); 최대 5회/d, 투여 전 잘 흔듦
->
-> 유시락스시럽 2 ㎎/㎖  1회 5 ㎖ tid PRN ×3d
-> ※ 소아 용법은 허가 외 사용; 1일 최대 30 ㎎(1.5 ㎎/㎏/d)
-> ※ 심한 소양증에 한해 필요시 사용, 졸림·QT 위험 및 병용약 확인
->
-> 칼라민 로션 30 ㎖  병변에 필요시 1일 수회 도포 (비보험)
-> ※ 눈·구강 등 점막에는 도포하지 않음
+> 메노바정 200 ㎎/T  2T  qid × 5일
+> 세토펜현탁액 32 ㎎/㎖  8 ㎖(256 ㎎)  q4~6h  필요시 × 3일  (1일 최대 5회)
+> 유시락스시럽 2 ㎎/㎖  5 ㎖  tid  필요시 × 3일  (허가 외 사용)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">메노바 200 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1184) · [<mark style="color:blue;">세토펜 현탁액 32 ㎎/㎖</mark>](https://www.health.kr/drug/A11A0610B0025) · [<mark style="color:blue;">유시락스시럽 2 ㎎/㎖</mark>](https://www.health.kr/drug/A11ABBBBB2522)
+> 약제 정보: [<mark style="color:blue;">메노바정 200 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1184) · [<mark style="color:blue;">세토펜현탁액 32 ㎎/㎖</mark>](https://www.health.kr/drug/A11A0610B0025) · [<mark style="color:blue;">유시락스시럽 2 ㎎/㎖</mark>](https://www.health.kr/drug/A11ABBBBB2522)
+>
+> _✽정제를 안전하게 삼킬 수 있는 경우의 예시임. 세토펜현탁액은 1회 12.8 ㎎/㎏에 해당하며 투여 전 잘 흔듦. 유시락스시럽은 심한 소양증에 한해 사용하고(1일 최대 30 ㎎, 1.5 ㎎/㎏/d) 졸림·QT 위험과 병용약을 확인함. 칼라민 로션(비보험)은 눈·구강 등 점막을 피해 필요시 1일 수회 도포함._
 
-> **처방례 2.** 정상 면역 성인 비합병 수두(신기능 정상) - valaciclovir 허가 외 사용
+> **처방례 2. 정상 면역 성인 비합병 수두(신기능 정상) - valaciclovir 허가 외 사용**
 >
 > ```
-> 발트렉스 500 ㎎/T  2T tid ×5d
-> ※ 1회 1 g(2T), 1일 3회; 신기능에 따라 감량
-> ※ 통상 5~7일; 병변이 계속 생기거나 호전이 느리면 재평가 후 기간 결정
->
-> 타이레놀 500 ㎎/T  1~2T q6~8hr PRN ×3d
-> ※ 일반적으로 최대 3,000 ㎎/d
->
-> 페니라민 2 ㎎/T  2T hs PRN ×3d
-> ※ 졸림·항콜린성 이상반응에 주의
+> 발트렉스정 500 ㎎/T  2T  tid × 5일
+> 타이레놀정 500 ㎎/T  1~2T  q6~8h  필요시 × 3일  (1일 최대 3,000 ㎎)
+> 페니라민정 2 ㎎/T  2T  hs  필요시 × 3일
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">발트렉스 500 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0036) · [<mark style="color:blue;">타이레놀 500 ㎎</mark>](https://www.health.kr/drug/2021082400002) · [<mark style="color:blue;">페니라민 2 ㎎</mark>](https://www.health.kr/drug/A11A0450A0085)
+> 약제 정보: [<mark style="color:blue;">발트렉스정 500 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0036) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002) · [<mark style="color:blue;">페니라민정 2 ㎎</mark>](https://www.health.kr/drug/A11A0450A0085)
 >
-> _✽성인 수두에서 valaciclovir 1 g tid는 허가 외 사용이다(허가는 정상 면역 2세 이상 18세 미만 소아 수두로 한정). 발진 후 24시간 이내 시작할 때 효과가 가장 크며, 처방 전 환자에게 허가 외 사용임을 설명하고 급여 인정 여부를 확인한다._
+> _✽신기능에 따라 감량하고 통상 5\~7일 투여하며, 병변이 계속 생기거나 호전이 느리면 재평가 후 기간을 정함. 페니라민은 졸림·항콜린성 이상반응에 주의함. 성인 수두에서 valaciclovir 1 g tid는 허가 외 사용임(허가는 정상 면역 2세 이상 18세 미만 소아 수두로 한정). 발진 후 24시간 이내 시작할 때 효과가 가장 크며, 처방 전 환자에게 허가 외 사용임을 설명하고 급여 인정 여부를 확인함._
 
 ***
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **해열·진통제** - acetaminophen 우선; ibuprofen 등 NSAID는 피함(중증 세균성 피부·연조직 감염과의 연관성 보고); 소아·청소년은 aspirin/acetylsalicylic acid 금지(Reye 증후군)
+* **해열·진통제** - acetaminophen <mark style="color:blue;">\[세토펜현탁액]</mark>·<mark style="color:blue;">\[타이레놀]</mark> 우선; ibuprofen 등 NSAID는 피함(중증 세균성 피부·연조직 감염과의 연관성 보고); 소아·청소년은 aspirin/acetylsalicylic acid 금지(Reye 증후군)
   * 장기 aspirin/salicylate를 처방받은 경우 임의로 중단하지 말고 주치의와 즉시 상의
-* **항바이러스제** - 발진 후 24시간 이내 시작할 때 가장 효과적; 정해진 횟수와 기간을 지키고 수분 섭취(심부전·투석 등은 허용량에 따름); 소변량 감소, 심한 구역, 혼돈·환각은 즉시 진료
-* **진정성 항히스타민제** (hydroxyzine, chlorpheniramine) - 졸릴 수 있어 복용 후 운전·위험한 작업을 피함
+* **항바이러스제** <mark style="color:blue;">\[메노바]</mark>·<mark style="color:blue;">\[발트렉스]</mark> - 발진 후 24시간 이내 시작할 때 가장 효과적; 정해진 횟수와 기간을 지키고 수분 섭취(심부전·투석 등은 허용량에 따름); 소변량 감소, 심한 구역, 혼돈·환각은 즉시 진료
+* **진정성 항히스타민제** (hydroxyzine <mark style="color:blue;">\[유시락스]</mark>, chlorpheniramine <mark style="color:blue;">\[페니라민]</mark>) - 졸릴 수 있어 복용 후 운전·위험한 작업을 피함
 * **재진 기준**
   * 숨참, 심한 기침·흉통, 의식 변화, 경련, 심한 두통·경부강직, 보행 이상, 병변 주위가 빠르게 붉어지고 붓거나 고름(침습성 세균감염 의심)은 즉시 내원
   * 약을 시작한 뒤 발진이 갑자기 악화되고 심한 점막 헐음·피부 통증·벗겨짐이 동반되면 중단하고 즉시 진료

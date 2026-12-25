@@ -113,7 +113,7 @@
 * 새로 발생한 사지 근력저하, 보행장애, 척수병증 의심 `운동신경·척수 침범`
 * 천수 대상포진에 요폐, 대소변 장애 또는 회음부 감각저하 동반 `천수 신경계 합병증`
 * 중증 면역저하자에서 파종성·출혈괴사성 병변 또는 빠른 진행 `중증 면역저하`
-* 항바이러스제 복용 중 새 착란·환각·의식저하·경련 또는 뚜렷한 소변량 감소 `약물 신경독성` `급성 신손상` `CNS 감염`
+* 항바이러스제 복용 중 새 착란·환각·의식저하·경련 또는 뚜렷한 소변량 감소 `약물 신경독성` `급성콩팥손상` `CNS 감염`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
@@ -282,7 +282,7 @@ flowchart TD
 * Famciclovir는 투석 간격을 고려하여 48시간마다 투여하며, 대상포진 권장용량은 투석 직후 250 ㎎임
 * 치료 시작 전과 필요시 치료 중 CrCl·수분상태를 확인함. 특히 고령·탈수·기존 신장질환·신독성 약물 병용 시 주의하며, 혼돈·환각·떨림·의식저하가 나타나면 약물 축적을 즉시 평가함
 * 약제 감량은 제품별 CrCl 기준을 따르며 검사실 eGFR과 동일한 수치로 간주하지 않음; famciclovir 제품설명서는 청소율 단위를 ㎖/min/1.73 ㎡로 표기하면서 Cockcroft–Gault 계산식을 제시하므로 제품 원문과 환자 체격을 함께 확인
-* 위 표는 성인 대상포진 용법에 한정한 요약이며, 고령·급성 신손상·신기능 변동 또는 투석 환자에서는 제품설명서 확인이 필요
+* 위 표는 성인 대상포진 용법에 한정한 요약이며, 고령·급성콩팥손상·신기능 변동 또는 투석 환자에서는 제품설명서 확인이 필요
 
 {% hint style="danger" %}
 **⚠️ Brivudine 안전성 경고**\
@@ -358,7 +358,7 @@ brivudine 종료 후 최소 4주가 지난 뒤 fluoropyrimidine 또는 flucytosi
 * amitriptyline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에트라빌</mark>](https://www.health.kr/drug/A11A0570B0082)<mark style="color:blue;">]</mark>은 심근경색 회복 초기·녹내장·전립선비대 등 배뇨장애·부정맥·급성 섬망·MAO 억제제 투여 중 등에서 금기임. 저용량 허가 외 사용에도 해당 금기를 적용하며 단순 부작용 관찰로 대체하지 않음; 다른 TCA에는 해당 제품의 허가사항을 별도 적용(☞ [통증](001_-pain.md))
 * TCA의 신경병성 통증 치료는 허가 외 사용임; 부정맥·QT 연장 위험, 녹내장·요폐 및 항콜린 부작용을 확인. acetaminophen 제품의 TCA 병용 금기에도 유의하며 tramadol 병용 시 세로토닌증후군·경련 위험이 증가함
 
-<table><thead><tr><th width="150">약제</th><th width="230">시작 및 증량 예시</th><th>주요 주의사항</th></tr></thead><tbody><tr><td><strong>lidocaine patch</strong><br><mark style="color:blue;">[리도탑 카타플라스마]</mark></td><td>통증 부위의 손상되지 않은 피부에 1\~3매<br>최대 12시간 부착 후 12시간 휴약</td><td>열린 상처·활성 수포 위에 부착하지 않음<br>찜질팩·전기장판 등 외부 열원 회피<br>국소 피부반응</td></tr><tr><td><strong>gabapentin</strong><br><mark style="color:blue;">[뉴론틴 등]</mark></td><td>300 ㎎ hs → 300 ㎎ bid → 300 ㎎ tid<br>고령자는 [<mark style="color:blue;">100</mark>](https://www.health.kr/drug/A11ABBBBB1033)\~300 ㎎ hs부터 더 천천히 증량<br>통상 900\~1,800 ㎎/day, 필요시 최대 3,600 ㎎/day</td><td>신기능에 따른 감량 필수<br>졸림, 어지럼, 부종, 낙상</td></tr><tr><td><strong>pregabalin</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">리리카</mark>](https://www.health.kr/drug/A11AOOOOO8537)<mark style="color:blue;"> 등]</mark></td><td>75 ㎎ bid로 시작<br>3\~7일 후 [<mark style="color:blue;">150 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO8538) bid까지 증량 가능<br>필요시 이후 7일 간격으로 최대 [<mark style="color:blue;">300 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO9637) bid<br>고령·쇠약자는 더 낮게 시작</td><td>신기능에 따른 감량 필수<br>졸림, 어지럼, 부종, 체중증가</td></tr><tr><td><strong>amitriptyline</strong><br><mark style="color:blue;">[에트라빌]</mark></td><td>10\~[<mark style="color:blue;">25 ㎎</mark>](https://www.health.kr/drug/A11A0570A0148) hs로 시작<br>1\~2주 간격으로 서서히 증량</td><td>항콜린작용, 기립저혈압, 진정, QT 연장<br>고령자는 가능한 한 회피하거나 매우 저용량 사용</td></tr><tr><td><strong>nortriptyline</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">센시발</mark>](https://www.health.kr/drug/A11A1130A0032)<mark style="color:blue;">]</mark></td><td>10\~[<mark style="color:blue;">25 ㎎</mark>](https://www.health.kr/drug/A11A1130A0033) hs로 시작<br>1\~2주 간격으로 서서히 증량</td><td>amitriptyline보다 항콜린·진정 작용이 상대적으로 적지만 고령자 주의<br>센시발 금기 : 녹내장·요폐, 최근 심근경색, 중증 전도장애, MAO 억제제/다른 TCA 병용 등</td></tr><tr><td><strong>capsaicin 0.075% cream</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">다이악센</mark>](https://www.health.kr/drug/A11AMMMMM0570)<mark style="color:blue;">]</mark></td><td>소량 1일 3\~4회(4시간 이상 간격)<br>수 주간 규칙적으로 사용</td><td>초기 작열감·발적, 점막·손상 피부 회피<br>피부 상처가 치유된 뒤 사용<br>도포 후 손 씻기, 가열·온수욕·붕대 밀폐 회피</td></tr><tr><td><strong>tramadol ± acetaminophen</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">울트라셋</mark>](https://www.health.kr/drug/2020052200012)<mark style="color:blue;"> 등]</mark></td><td>다른 치료가 불충분한 중증 통증의 단기 구조요법</td><td>진정, 낙상, 변비, 의존성, 경련, 세로토닌증후군<br>신·간기능 및 병용약물 확인</td></tr></tbody></table>
+<table><thead><tr><th width="150">약제</th><th width="230">시작 및 증량 예시</th><th>주요 주의사항</th></tr></thead><tbody><tr><td><strong>lidocaine patch</strong><br><mark style="color:blue;">[<a href="https://www.health.kr/drug/2019111900017">뉴도탑카타플라스마</a>]</mark></td><td>통증 부위의 손상되지 않은 피부에 1\~3매<br>최대 12시간 부착 후 12시간 휴약</td><td>열린 상처·활성 수포 위에 부착하지 않음<br>찜질팩·전기장판 등 외부 열원 회피<br>국소 피부반응</td></tr><tr><td><strong>gabapentin</strong><br><mark style="color:blue;">[뉴론틴 등]</mark></td><td>300 ㎎ hs → 300 ㎎ bid → 300 ㎎ tid<br>고령자는 [<mark style="color:blue;">100</mark>](https://www.health.kr/drug/A11ABBBBB1033)\~300 ㎎ hs부터 더 천천히 증량<br>통상 900\~1,800 ㎎/day, 필요시 최대 3,600 ㎎/day</td><td>신기능에 따른 감량 필수<br>졸림, 어지럼, 부종, 낙상</td></tr><tr><td><strong>pregabalin</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">리리카</mark>](https://www.health.kr/drug/A11AOOOOO8537)<mark style="color:blue;"> 등]</mark></td><td>75 ㎎ bid로 시작<br>3\~7일 후 [<mark style="color:blue;">150 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO8538) bid까지 증량 가능<br>필요시 이후 7일 간격으로 최대 [<mark style="color:blue;">300 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO9637) bid<br>고령·쇠약자는 더 낮게 시작</td><td>신기능에 따른 감량 필수<br>졸림, 어지럼, 부종, 체중증가</td></tr><tr><td><strong>amitriptyline</strong><br><mark style="color:blue;">[에트라빌]</mark></td><td>10\~[<mark style="color:blue;">25 ㎎</mark>](https://www.health.kr/drug/A11A0570A0148) hs로 시작<br>1\~2주 간격으로 서서히 증량</td><td>항콜린작용, 기립저혈압, 진정, QT 연장<br>고령자는 가능한 한 회피하거나 매우 저용량 사용</td></tr><tr><td><strong>nortriptyline</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">센시발</mark>](https://www.health.kr/drug/A11A1130A0032)<mark style="color:blue;">]</mark></td><td>10\~[<mark style="color:blue;">25 ㎎</mark>](https://www.health.kr/drug/A11A1130A0033) hs로 시작<br>1\~2주 간격으로 서서히 증량</td><td>amitriptyline보다 항콜린·진정 작용이 상대적으로 적지만 고령자 주의<br>센시발 금기 : 녹내장·요폐, 최근 심근경색, 중증 전도장애, MAO 억제제/다른 TCA 병용 등</td></tr><tr><td><strong>capsaicin 0.075% cream</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">다이악센</mark>](https://www.health.kr/drug/A11AMMMMM0570)<mark style="color:blue;">]</mark></td><td>소량 1일 3\~4회(4시간 이상 간격)<br>수 주간 규칙적으로 사용</td><td>초기 작열감·발적, 점막·손상 피부 회피<br>피부 상처가 치유된 뒤 사용<br>도포 후 손 씻기, 가열·온수욕·붕대 밀폐 회피</td></tr><tr><td><strong>tramadol ± acetaminophen</strong><br><mark style="color:blue;">[</mark>[<mark style="color:blue;">울트라셋</mark>](https://www.health.kr/drug/2020052200012)<mark style="color:blue;"> 등]</mark></td><td>다른 치료가 불충분한 중증 통증의 단기 구조요법</td><td>진정, 낙상, 변비, 의존성, 경련, 세로토닌증후군<br>신·간기능 및 병용약물 확인</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">Gabapentinoid 신기능 조절</mark>
 
@@ -414,59 +414,59 @@ brivudine 종료 후 최소 4주가 지난 뒤 fluoropyrimidine 또는 flucytosi
 아래는 성인 예시 처방임. 항바이러스제와 gabapentinoid는 신기능에 따라 감량하고, 고령·저체중·간질환·과음 위험에서는 acetaminophen 총량을 낮춤.
 {% endhint %}
 
-> **처방례 1.** 정상 면역 성인의 급성 대상포진
+> **처방례 1. 정상 면역 성인의 급성 대상포진**
 >
 > ```
-> 팜비어 250 ㎎/T　3T　#3　×7일
-> 타이레놀 500 ㎎/T　1~2T q6~8h 필요시 ×3일
-> ※ 일반적으로 최대 3,000 ㎎/day; 복합제 함량 합산
+> 팜비어정 250 ㎎/T  1T  tid × 7일
+> 타이레놀정 500 ㎎/T  1~2T  q6~8h  필요시 × 3일  (1일 최대 3,000 ㎎, 복합제 함량 합산)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">팜비어 250 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO8275) · [<mark style="color:blue;">타이레놀 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
+> 약제 정보: [<mark style="color:blue;">팜비어정 250 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO8275) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
-> _✽ Famciclovir 250 ㎎ tid는 허가 용법입니다. 발진 발생 72시간 이내 시작을 원칙으로 하며, 신기능에 따라 감량합니다. 진통제는 속방형 예시이며, [타이레놀8시간이알서방정 650 ㎎](https://www.health.kr/drug/2022020300026)을 사용할 때의 허가 용법은 1회 2정, 최소 8시간 간격, 24시간 최대 6정입니다._
+> _✽ Famciclovir 250 ㎎ tid는 허가 용법임. 발진 발생 72시간 이내 시작을 원칙으로 하며, 신기능에 따라 감량함. 진통제는 속방형 예시이며, [타이레놀8시간이알서방정 650 ㎎](https://www.health.kr/drug/2022020300026)을 사용할 때의 허가 용법은 1회 2정, 최소 8시간 간격, 24시간 최대 6정임._
 
-> **처방례 2.** Valacyclovir를 선택한 급성 대상포진
+> **처방례 2. Valacyclovir를 선택한 급성 대상포진**
 >
 > ```
-> 발트렉스 500 ㎎/T　6T　#3　×7일
-> 부루펜 200 ㎎/T　3T　#3　필요시, 단기간
+> 발트렉스정 500 ㎎/T  2T  tid × 7일
+> 부루펜정 200 ㎎/T  1T  tid  필요시, 단기간
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">발트렉스 500 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0036) · [<mark style="color:blue;">부루펜 200 ㎎</mark>](https://www.health.kr/drug/A11A0500A0097)
+> 약제 정보: [<mark style="color:blue;">발트렉스정 500 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0036) · [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://www.health.kr/drug/A11A0500A0097)
 >
-> _✽ 발트렉스 500 ㎎은 1회 2정씩 1일 3회 복용합니다. 부루펜은 위장관궤양·출혈 병력, 기관지천식 병력 등 금기가 없고 신장·심혈관·위장관 위험이 낮은 환자에서 최저 유효용량으로 단기간 사용합니다. 덱시부프로펜 서방제([맥시부펜이알](https://www.health.kr/drug/A11AKP07K0077))는 일반정의 tid 용법과 혼용하지 않습니다._
+> _✽ 발트렉스 500 ㎎은 1회 2정씩 1일 3회 복용함. 부루펜은 위장관궤양·출혈 병력, 기관지천식 병력 등 금기가 없고 신장·심혈관·위장관 위험이 낮은 환자에서 최저 유효용량으로 단기간 사용함. 덱시부프로펜 서방제([맥시부펜이알](https://www.health.kr/drug/A11AKP07K0077))는 일반정의 tid 용법과 혼용하지 않음._
 
-> **처방례 3.** 국소 이질통이 동반된 PHN
+> **처방례 3. 국소 이질통이 동반된 PHN**
 >
 > ```
-> 에트라빌 10 ㎎/T　1T　취침 전
-> 리도탑 카타플라스마 5매/P　통증 부위에 1일 최대 3매, 12시간 부착 후 12시간 휴약
+> 에트라빌정 10 ㎎/T  1T  취침 전
+> 뉴도탑카타플라스마 700 ㎎/매  1~3매  1일 1회, 통증 부위에 최대 12시간 부착  (이후 12시간 휴약)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">에트라빌 10 ㎎</mark>](https://www.health.kr/drug/A11A0570B0082)
+> 약제 정보: [<mark style="color:blue;">에트라빌정 10 ㎎</mark>](https://www.health.kr/drug/A11A0570B0082) · [<mark style="color:blue;">뉴도탑카타플라스마 700 ㎎</mark>](https://www.health.kr/drug/2019111900017)
 >
-> _✽ Amitriptyline의 PHN 치료는 허가 외 사용입니다. 고령·쇠약 환자에서는 lidocaine 단독 또는 신기능에 맞춘 저용량 gabapentinoid를 우선 고려하며, TCA 사용 시 항콜린·기립저혈압·부정맥 위험을 평가합니다. 타이레놀은 TCA 병용 금기이므로 처방례 1의 acetaminophen을 그대로 추가하지 않습니다._
+> _✽ Amitriptyline의 PHN 치료는 허가 외 사용임. 고령·쇠약 환자에서는 lidocaine 단독 또는 신기능에 맞춘 저용량 gabapentinoid를 우선 고려하며, TCA 사용 시 항콜린·기립저혈압·부정맥 위험을 평가함. acetaminophen은 TCA와 병용 금기이므로 처방례 1의 타이레놀을 함께 쓰지 않음._
 
-> **처방례 4.** 정상 신기능 성인의 PHN
+> **처방례 4. 정상 신기능 성인의 PHN**
 >
 > ```
-> 리리카 75 ㎎/C　2C　#2
+> 리리카캡슐 75 ㎎/C  1C  bid
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">리리카 75 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO8537)
+> 약제 정보: [<mark style="color:blue;">리리카캡슐 75 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO8537)
 >
-> _✽ 3\~7일 후 효과·졸림·어지럼·부종을 평가하여 필요시 서서히 증량하고, 신기능에 따라 초기 용량을 조정합니다. 본문 신기능별 최대용량을 적용하며 갑자기 중단하지 않습니다._
+> _✽ 3\~7일 후 효과·졸림·어지럼·부종을 평가하여 필요시 서서히 증량하고, 신기능에 따라 초기 용량을 조정함. 본문 신기능별 최대용량을 적용하며 갑자기 중단하지 않음._
 
 ***
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **항바이러스제** - 처방 기간(보통 7일) 동안 정해진 횟수로 복용; 남은 약을 다음 재발 때 복용하지 않음; 신기능 저하 시 용량·간격 조절 확인
+* **항바이러스제** <mark style="color:blue;">\[팜비어]</mark>·<mark style="color:blue;">\[발트렉스]</mark> - 처방 기간(보통 7일) 동안 정해진 횟수로 복용; 남은 약을 다음 재발 때 복용하지 않음; 신기능 저하 시 용량·간격 조절 확인
   * 소변량 감소, 새로운 혼란·환각·심한 졸림은 즉시 진료
-* **신경통약** - 졸리거나 어지러우면 운전·음주를 피하고 낙상 주의; 갑자기 중단하지 않고 감량 일정에 따름
-* **lidocaine 패취** <mark style="color:blue;">\[리도탑]</mark> - 12시간 붙이고 12시간 뗌; 물집·상처 위에 붙이지 않고 찜질팩·전기장판으로 데우지 않음
-* **amitriptyline** - 복용 중 타이레놀 등 acetaminophen 제품을 함께 복용하지 않음
+* **ibuprofen** <mark style="color:blue;">\[부루펜]</mark> - 통증이 있을 때 단기간 복용; 위궤양, 천식, 신기능 저하 확인
+* **신경통약** <mark style="color:blue;">\[리리카]</mark> - 졸리거나 어지러우면 운전·음주를 피하고 낙상 주의; 갑자기 중단하지 않고 감량 일정에 따름
+* **lidocaine 패취** <mark style="color:blue;">\[뉴도탑]</mark> - 12시간 붙이고 12시간 뗌; 물집·상처 위에 붙이지 않고 찜질팩·전기장판으로 데우지 않음
+* **amitriptyline** <mark style="color:blue;">\[에트라빌]</mark> - 복용 중 타이레놀 등 acetaminophen 제품을 함께 복용하지 않음
 * **전파 예방** - 모든 병변이 딱지로 변할 때까지 덮고 손 위생; 수두 면역이 없는 임신부, 신생아, 중증 면역저하자와의 접촉을 피함
 * **재진 기준**
   * 눈 통증·충혈·시력저하, 안면마비, 청력저하·현훈, 심한 두통·의식 변화, 새 근력저하, 호흡곤란, 전신 발진은 즉시 재평가
@@ -500,7 +500,7 @@ brivudine 종료 후 최소 4주가 지난 뒤 fluoropyrimidine 또는 flucytosi
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
 * [건강보험심사평가원](https://www.hira.or.kr/) - Lidocaine 패취제(고시 제2016-31호), Pregabalin 일반형 경구제(고시 제2019-191호) 등
-* KCD9\_251216(6).xlsx - 저장된 KCD-9 상병분류기호(전체·완전코드) 실물 대조
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
@@ -533,7 +533,7 @@ brivudine 종료 후 최소 4주가 지난 뒤 fluoropyrimidine 또는 flucytosi
 * 통증약은 처방된 용법에 따라 복용하고, 아세트아미노펜(타이레놀 등)의 하루 총량과 소염진통제의 사용 기간을 지킵니다.
   * **에트라빌(아미트리프틸린)을 먹는 동안에는 타이레놀 등 아세트아미노펜이 든 약을 함께 먹지 마십시오.** 감기약에도 들어 있을 수 있으니 확인하십시오.
   * 신경통약을 먹고 졸리거나 어지러우면 운전과 술을 피하고 넘어지지 않게 주의하십시오. 갑자기 끊지 말고 안내받은 대로 줄이십시오.
-* 리도탑은 12시간 붙인 뒤 12시간 떼어 두십시오. 물집이나 상처 위에 붙이지 말고, 찜질팩이나 전기장판으로 데우지 마십시오.
+* 뉴도탑은 12시간 붙인 뒤 12시간 떼어 두십시오. 물집이나 상처 위에 붙이지 말고, 찜질팩이나 전기장판으로 데우지 마십시오.
 * 신장이 좋지 않으면 항바이러스제 용량을 조절해야 하므로 미리 알리십시오.
 
 #### <mark style="color:$primary;">이럴 때는 즉시 병원을 방문하세요</mark>

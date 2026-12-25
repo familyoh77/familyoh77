@@ -269,7 +269,7 @@ flowchart TD
   * 해외 지침의 범위는 1회 TMP/SMX 160/800\~320/1,600 ㎎ bid(셉트린정 2\~4정/회에 해당)
   * 셉트린정 허가 용법의 중증 감염 최대용량은 1회 3정임. 질병관리청 2026 확정적 치료 표의 1회 4정 bid도 이 허가용량과 구분함. **1회 4정 bid는 허가용량 밖**이므로 통상 처방례로 제시하지 않음
   * 셉트린정의 피부농양·연조직염 치료는 **허가 외 사용**
-* Doxycycline 100 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">신일모노독시엠</mark>](https://health.kr/drug/A11A2070A0389)<mark style="color:blue;">]</mark> - 해당 품목의 피부농양·연조직염 치료는 **허가 외 사용**
+* Doxycycline 100 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark> - 해당 품목의 피부농양·연조직염 치료는 **허가 외 사용**
 * Minocycline 초회 200 ㎎, 이후 100 ㎎ q12h <mark style="color:blue;">\[</mark>[<mark style="color:blue;">미노씬</mark>](https://health.kr/drug/A11AOOOOO7422)<mark style="color:blue;">]</mark> - 대체 선택
   * 50 ㎎ 캡슐로 초회 4개, 이후 1회 2개; 피부농양·연조직염 치료는 **허가 외 사용**
 * Clindamycin 300\~450 ㎎ qid <mark style="color:blue;">\[훌그램]</mark> - 대체 선택(감수성 확인 시; 150 ㎎ 캡슐 1회 2\~3개)
@@ -281,7 +281,7 @@ TMP/SMX와 doxycycline·minocycline의 β-용혈성 사슬알균 치료 신뢰�
 #### <mark style="color:$primary;">경구 항-MRSA 약제의 주요 주의사항</mark>
 
 * TMP/SMX: 임부·임신하고 있을 가능성이 있는 여성·수유부·G6PD 결핍 및 생후 2개월 미만에 금기임. **Methotrexate와 병용금기**임. 신기능·혈청 K를 확인하고 ACEi/ARB·spironolactone 등과의 고칼륨혈증, warfarin 병용 시 INR 상승을 추적함. CrCl 15\~30 ㎖/min은 통상 용량의 1/2, 15 ㎖/min 이하는 투여가 권장되지 않음(셉트린정 허가 용법); 혈중 농도를 모니터할 수 없는 중증 신부전은 금기임
-* Doxycycline·minocycline: 이 챕터의 통상적 피부감염 치료에서 임부·수유부 및 12세 미만 소아에게 사용하지 않음. 신일모노독시엠·미노씬에는 신부전·중증 간기능 이상과 레티노이드 병용도 금기로 명시되어 있으며 미노씬은 SLE 환자도 금기임. Doxycycline 100 ㎎ bid는 SSTI 지침 용법으로, 통상 유지량 1일 100 ㎎ 및 중증 감염의 100 ㎎ q12h 용법과 구분함. 철·칼슘·마그네슘·제산제 등과 복용 간격을 둠
+* Doxycycline·minocycline: 이 챕터의 통상적 피부감염 치료에서 임부·수유부 및 12세 미만 소아에게 사용하지 않음. 모노신·미노씬에는 신부전·중증 간기능 이상과 레티노이드 병용도 금기로 명시되어 있으며 미노씬은 SLE 환자도 금기임. Doxycycline 100 ㎎ bid는 SSTI 지침 용법으로, 통상 유지량 1일 100 ㎎ 및 중증 감염의 100 ㎎ q12h 용법과 구분함. 철·칼슘·마그네슘·제산제 등과 복용 간격을 둠
   * 충분한 물과 함께 앉거나 선 자세로 복용하고 취침 직전 복용을 피함; minocycline은 어지럼·전정계 이상반응에 주의
 * Clindamycin: 치료 중 또는 종료 후 지속적·심한 설사나 혈변이 있으면 C. difficile 감염 평가
 
@@ -358,8 +358,8 @@ TMP/SMX와 doxycycline·minocycline의 β-용혈성 사슬알균 치료 신뢰�
 
 ## <mark style="color:red;">질병코드</mark>
 
-* **L03의 KCD-9 대표 명칭은 연조직염**이며 급성 림프관염도 포함함. 엑셀에서 L03·L03.0·L03.1·L03.3은 불완전코드이므로 진료기록의 부위에 맞는 완전코드를 선택함
-* ‘봉와직염’은 임상에서 사용하는 병기 표현이며 아래 표는 엑셀 명칭을 따름
+* **L03의 KCD-9 대표 명칭은 연조직염**이며 급성 림프관염도 포함함. L03·L03.0·L03.1·L03.3은 불완전코드이므로 진료기록의 부위에 맞는 완전코드를 선택함
+* ‘봉와직염’은 임상에서 사용하는 병기 표현이며 아래 표는 KCD-9 명칭을 따름
 
 <table><thead><tr><th>코드</th><th>KCD-9 명칭</th></tr></thead><tbody><tr><td>L03.00</td><td>손가락의 연조직염</td></tr><tr><td>L03.01</td><td>발가락의 연조직염</td></tr><tr><td>L03.10</td><td>팔의 연조직염</td></tr><tr><td>L03.11</td><td>다리의 연조직염</td></tr><tr><td>L03.2</td><td>얼굴의 연조직염</td></tr><tr><td>L03.30</td><td>흉벽의 연조직염</td></tr><tr><td>L03.31</td><td>복벽의 연조직염</td></tr><tr><td>L03.32</td><td>배꼽의 연조직염</td></tr><tr><td>L03.33</td><td>사타구니의 연조직염</td></tr><tr><td>L03.34</td><td>등[둔부를 제외한 모든 부분]의 연조직염</td></tr><tr><td>L03.35</td><td>둔부의 연조직염</td></tr><tr><td>L03.36</td><td>회음의 연조직염</td></tr><tr><td>L03.38</td><td>몸통의 기타 및 상세불명 연조직염</td></tr><tr><td>L03.8</td><td>기타 부위의 연조직염</td></tr><tr><td>L03.9</td><td>상세불명의 연조직염</td></tr></tbody></table>
 
@@ -374,7 +374,6 @@ TMP/SMX와 doxycycline·minocycline의 β-용혈성 사슬알균 치료 신뢰�
 
 * 단독은 A46으로 별도 분류하며 피부농양·괴사성 감염은 확진 질환에 해당하는 코드를 적용함
 * 부위가 확인되면 L03.9를 관행적으로 선택하지 않으며, KCD-9에 없는 ICD-10-CM의 좌우 세분코드를 가져오지 않음
-* 대조 자료: 저장된 **KCD9_251216(6).xlsx**, ‘상병분류기호(전체)’ 및 ‘상병분류기호(완전코드)’ 시트(2026-10-30 확인)
 
 ***
 
@@ -383,20 +382,20 @@ TMP/SMX와 doxycycline·minocycline의 β-용혈성 사슬알균 치료 신뢰�
 > **처방례 1. 경증 비화농성 연조직염, 정상 신기능**
 >
 > ```
-> 팔렉신 500 ㎎/C 4C  #4 × 5일
+> 팔렉신캡슐 500 ㎎/C  1C  qid × 5일
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">팔렉신 500 ㎎</mark>](https://health.kr/drug/A11A0570A0301)
+> 약제 정보: [<mark style="color:blue;">팔렉신캡슐 500 ㎎</mark>](https://health.kr/drug/A11A0570A0301)
 >
 > _✽Cephalexin 500 ㎎ qid. 해열·진통제는 증상이 있을 때만 별도로 선택함. 48\~72시간 후 재평가하고 5일까지 호전이 불충분하면 진단과 치료 기간을 재검토함._
 
 > **처방례 2. 경증 비화농성 연조직염, 복약 횟수 단순화**
 >
 > ```
-> 듀리세프 500 ㎎/C 2C  #2 × 5일
+> 듀리세프캡슐 500 ㎎/C  1C  bid × 5일
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">듀리세프 500 ㎎</mark>](https://www.health.kr/drug/A11A0930A0171)
+> 약제 정보: [<mark style="color:blue;">듀리세프캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0930A0171)
 >
 > _✽Cefadroxil 500 ㎎ bid(1일 1 g), 정상 신기능 성인 기준. 신장애에서는 용량·투여 간격을 조절함. 5일은 비복잡성 연조직염이 호전하는 경우의 지침 요법임. 해열·진통제는 증상이 있을 때만 별도로 선택함. β-lactam 즉시형 과민반응과 신기능을 확인하고 48\~72시간 후 재평가함._
 
@@ -410,6 +409,7 @@ TMP/SMX와 doxycycline·minocycline의 β-용혈성 사슬알균 치료 신뢰�
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
 * **항생제 복용** - 정해진 횟수와 기간에 맞추어 복용; 피부색과 부종은 시작한 뒤에도 며칠간 남을 수 있음
+  * cephalexin <mark style="color:blue;">\[팔렉신]</mark>, cefadroxil <mark style="color:blue;">\[듀리세프]</mark> : 페니실린·세팔로스포린 알레르기 확인
 * **재발 예방** - 발가락 사이의 무좀·균열과 만성 부종을 함께 관리
 * **재진 기준**
   * **즉시 응급실** : 빠른 확산, 매우 심한 통증, 출혈성 물집·검붉거나 검은 피부색, 의식 변화·실신·호흡곤란
@@ -439,6 +439,7 @@ TMP/SMX와 doxycycline·minocycline의 β-용혈성 사슬알균 치료 신뢰�
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 

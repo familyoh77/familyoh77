@@ -229,7 +229,7 @@ flowchart TD
 * L21.8 기타 지루피부염 Other seborrhoeic dermatitis
 * L21.9 상세불명의 지루피부염 Seborrhoeic dermatitis, unspecified
 
-* KCD9_251216(6).xlsx의 「상병분류기호(전체)」 및 「상병분류기호(완전코드)」와 대조(2026-10-30). 엑셀의 L210·L211·L218·L219에 표시용 소수점을 붙임. L21은 완전코드 시트에 없으며 L21.0·L21.1·L21.8·L21.9 중 해당 세부코드로 기록함.
+* L21은 불완전코드이므로 L21.0·L21.1·L21.8·L21.9 중 해당 세부코드로 기록함.
 
 ***
 
@@ -240,8 +240,7 @@ flowchart TD
 > **처방례 1. 경증\~중등도 두피 지루피부염**
 >
 > ```
-> 노비프록스액(시클로피록스올아민 1.5%) 190 g/병  주 2~3회 샴푸
-> 약 2주 후 반응 평가; 무호전 시 중지·상담, 호전 시 지속 여부 결정
+> 노비프록스액 1.5% 190 g/병  주 2~3회 샴푸
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">노비프록스액 1.5%</mark>](https://www.health.kr/drug/A11APPPPP1032)
@@ -251,9 +250,8 @@ flowchart TD
 > **처방례 2. 염증·가려움이 심한 두피 flare**
 >
 > ```
-> 노비프록스액(시클로피록스올아민 1.5%) 190 g/병  주 2~3회 샴푸
-> 약 2주 후 반응 평가; 무호전 시 중지·상담, 호전 시 지속 여부 결정
-> 더모베이트액  건조한 두피 병변에 얇게 qd ×7일
+> 노비프록스액 1.5% 190 g/병  주 2~3회 샴푸
+> 더모베이트액 0.05%  건조한 두피 병변에 얇게  qd × 7일
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">노비프록스액 1.5%</mark>](https://www.health.kr/drug/A11APPPPP1032) · [<mark style="color:blue;">더모베이트액 0.05%</mark>](https://www.health.kr/drug/2018032700006)
@@ -263,7 +261,7 @@ flowchart TD
 > **처방례 3. 반복성 얼굴 지루피부염**
 >
 > ```
-> 코모졸크림(ketoconazole 2%)  병변에 얇게 qd ×2~4주
+> 코모졸크림 2%  병변에 얇게  qd × 2~4주
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">코모졸크림 2%</mark>](https://www.health.kr/drug/A11A1560A0178)
@@ -273,7 +271,7 @@ flowchart TD
 > **처방례 4. 치료 불응성 또는 광범위 중등도\~중증**
 >
 > ```
-> 스포라녹스캡슐 100 ㎎  1회 2캡슐 qd 식사 직후 ×7일
+> 스포라녹스캡슐 100 ㎎/C  2C  qd  식사 직후 × 7일
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">스포라녹스캡슐 100 ㎎</mark>](https://www.health.kr/drug/2021071200003)
@@ -291,6 +289,7 @@ flowchart TD
 * **국소 스테로이드** - 얼굴·간찰부는 저역가를 보통 5\~7일, 두피는 중증도에 맞는 역가를 짧게 사용; <mark style="color:blue;">\[더모베이트액]</mark> 같은 초고역가는 심한 악화에 제한, 2주 이상 연속·주 50 ㎖ 이상 사용을 피함
   * 반복·장기 사용 시 피부 위축, 모세혈관확장, steroid rosacea/periorificial dermatitis 위험; 남은 약을 임의로 쓰지 않음
   * 얼굴에 반복 재발하면 calcineurin 억제제(pimecrolimus, tacrolimus) 고려
+* **itraconazole** <mark style="color:blue;">\[스포라녹스]</mark> - 식사 직후 복용; 심부전 병력, 간질환, 임신은 금기; 병용약 확인
 * **경과·악화 요인** - 재발이 흔하지만 조절되는 만성 질환; 계절(겨울\~이른 봄), 스트레스, 수면 부족으로 악화 가능; 헤어스프레이·포마드·염색제 등 자극 요인은 중단·변경
 * **재진 기준**
   * 갑자기 광범위하고 심하게 악화되면 기저 면역저하 질환 감별
@@ -321,7 +320,7 @@ flowchart TD
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
-* KCD9_251216(6).xlsx. 상병분류기호(전체)·상병분류기호(완전코드), L21 계열 대조.
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 * FDA 승인 Zoryve topical foam 0.3% 처방정보(DailyMed, 2026년 9월 개정). 9세 이상 지루피부염, 1일 1회, 중등도\~중증 간장애 금기·가연성 주의 등 국외 허가자료. 국내 허가·유통을 확정한 자료가 아님.
 * EMA Protopic product information 및 Elidel SmPC. 성분별 보습제 사용법 등 국외 복약지도 참고자료.
 * Rupatadine 10 ㎎ tablets SmPC. Itraconazole 등 강력한 CYP3A4 억제제 병용 회피에 관한 국외 안전성 보완 자료.

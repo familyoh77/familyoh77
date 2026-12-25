@@ -257,7 +257,7 @@ graph TD
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
 * B85.0 머릿니에 의한 이감염증 Pediculosis due to Pediculus humanus capitis
 * B85.1 몸니에 의한 이감염증 Pediculosis due to Pediculus humanus corporis
@@ -274,33 +274,20 @@ graph TD
 > **처방례 1. 활동성 머릿니 감염**
 >
 > ```
-> 라이센드플러스액 160 g/병 (일반의약품)
-> 건조된 두피·모발에 충분히 도포, 10분 유지 후 따뜻한 물로 거품을 내어 세척
-> 참빗으로 이·서캐 제거
+> 라이센드플러스액 160 g/병  마른 두피·모발에 충분히 도포, 10분 후 세척
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">라이센드플러스액 (피레트린엑스 0.66% + 피페로닐부톡시드 4%, 160 g/병)</mark>](https://www.health.kr/drug/A11AKP08F1359)
+> 약제 정보: [<mark style="color:blue;">라이센드플러스액</mark>](https://www.health.kr/drug/A11AKP08F1359)
 >
-> _✽ 10분을 초과하지 않음. 국내 허가사항상 완치되지 않으면 10일 후 반복하며, 살란 효과가 불충분하므로 1주 전후 재평가하여 2차 치료 필요성을 판단함. 1회량은 짧은 모발 28\~60 g, 어깨선 정도 60\~85 g, 긴 모발 85\~110 g임. 중간 길이의 2회 총량은 120\~170 g, 긴 모발은 170\~220 g으로 160 g 한 병이 부족할 수 있어 필요한 병수를 산정함. 동거인 검사 및 같은 침대를 쓰는 사람의 동시 치료를 시행함._
+> _✽ 따뜻한 물로 거품을 내어 씻고 참빗으로 이·서캐를 제거함. 10분을 초과하지 않음. 국내 허가사항상 완치되지 않으면 10일 후 반복하며, 살란 효과가 불충분하므로 1주 전후 재평가하여 2차 치료 필요성을 판단함. 1회량은 짧은 모발 28\~60 g, 어깨선 정도 60\~85 g, 긴 모발 85\~110 g임. 중간 길이의 2회 총량은 120\~170 g, 긴 모발은 170\~220 g으로 160 g 한 병이 부족할 수 있어 필요한 병수를 산정함. 동거인 검사 및 같은 침대를 쓰는 사람의 동시 치료를 시행함._
 
-> **처방례 2. 몸니 — 의복·생활환경 관리 우선**
+> **처방례 2. 사면발니 - 눈·점막 침범 없는 경우**
 >
 > ```
-> 정기적인 목욕 및 깨끗한 의복으로 교체
-> 의복·침구를 뜨거운 물로 세탁 후 고온 건조
+> 라이센드플러스액 160 g/병  마른 음모·이환 체모에 충분히 도포, 10분 후 세척  (완치되지 않으면 10일 후 반복)
 > ```
 >
-> _✽ 생활 여건 개선과 접촉자 관리가 핵심이며 지속 감염 시 구제제 추가를 판단함. 발열·전신 증상이 있으면 이매개 감염증을 평가하고 필요한 치료를 병행함._
-
-> **처방례 3. 사면발니 — 눈·점막 침범 없는 경우**
->
-> ```
-> 라이센드플러스액 160 g/병 (일반의약품)
-> 건조된 음모·이환 체모에 충분히 도포, 10분 후 세척
-> 완치되지 않은 경우 국내 제품 지시에 따라 10일 후 반복
-> ```
->
-> 약제 정보: [<mark style="color:blue;">라이센드플러스액 (피레트린엑스 0.66% + 피페로닐부톡시드 4%, 160 g/병)</mark>](https://www.health.kr/drug/A11AKP08F1359)
+> 약제 정보: [<mark style="color:blue;">라이센드플러스액</mark>](https://www.health.kr/drug/A11AKP08F1359)
 >
 > _✽ 최근 1개월 성 접촉자를 동시에 치료하고 다른 성매개감염을 검사함. 환자·파트너 치료와 환경 처리 완료, 지속 감염 배제 전까지 성 접촉을 피함. 눈썹·속눈썹에는 피부용 구제제를 바르지 않고 안과 평가를 의뢰함._
 
@@ -327,7 +314,7 @@ graph TD
 * [CDC. Treatment of Head Lice (2024)](https://www.cdc.gov/lice/treatment/index.html)
 * [CDC. About Head Lice](https://www.cdc.gov/lice/about/head-lice.html)
 * [CDC. About Body Lice (2024)](https://www.cdc.gov/lice/about/body-lice.html)
-* [CDC. STI Treatment Guidelines: Ectoparasitic Infections — Pediculosis Pubis (2021)](https://www.cdc.gov/std/treatment-guidelines/ectoparasitic.htm)
+* [CDC. STI Treatment Guidelines: Ectoparasitic Infections - Pediculosis Pubis (2021)](https://www.cdc.gov/std/treatment-guidelines/ectoparasitic.htm)
 * [CDC. Treatment of Pubic Lice (2024)](https://www.cdc.gov/lice/treatment/pubic-lice.html)
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>

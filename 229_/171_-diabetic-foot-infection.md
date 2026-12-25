@@ -28,7 +28,7 @@
 ## <mark style="color:green;">임상 양상</mark>
 
 * 국소 : 홍반, 통증, 압통, 온감, 경화, 농성 분비물
-* 전신 : 식욕 저하, 오심/구토, 발열, 오한, 정신 상태 변화
+* 전신 : 식욕 저하, 구역/구토, 발열, 오한, 정신 상태 변화
 
 #### <mark style="color:$primary;">IWGDF/IDSA 감염 진단 및 중증도 분류 (2023)</mark>
 
@@ -215,7 +215,7 @@ flowchart TB
 
 > 아래 용량은 정상 신·간기능 성인의 예임. 신기능·간기능, 체중, 투석 여부, 약물상호작용에 따라 조절하고 중등증 이상은 병원 프로토콜 및 감염 전문의 자문을 우선함. 지침상 권고와 허가·급여 인정은 구분함.
 
-<table><thead><tr><th width="170">임상 상황</th><th width="180">주요 표적</th><th>예시</th></tr></thead><tbody><tr><td>경증, 최근 항생제·내성균 위험 없음</td><td>MSSA, 사슬알균</td><td>cephalexin 500 ㎎ po qid <mark style="color:blue;">[<a href="https://health.kr/drug/A11A0570A0301">팔렉신</a>]</mark> 또는 amoxicillin/clavulanate 500/125 ㎎ po tid <mark style="color:blue;">[<a href="https://health.kr/drug/A11A1130A0289">오구멘틴</a>]</mark></td></tr><tr><td>경증, 즉시형 β-lactam 알레르기</td><td>MSSA, 사슬알균</td><td>clindamycin 300\~450 ㎎ po q6h (qid; 150 ㎎ 캡슐 2\~3개/회) <mark style="color:blue;">[<a href="https://health.kr/drug/A11A1270A0184">훌그램</a>]</mark>. 지역 내 내성률과 <em>C. difficile</em> 위험 확인</td></tr><tr><td>경증 + MRSA 위험</td><td>MRSA + 사슬알균</td><td>doxycycline 100 ㎎ po bid <mark style="color:blue;">[<a href="https://health.kr/drug/A11A2070A0389">신일모노독시엠</a>]</mark> <strong>+ cephalexin 500 ㎎ po qid</strong>, 또는 TMP/SMX 160/800 ㎎ po bid (<mark style="color:blue;">[<a href="https://health.kr/drug/A11A0500A0065">셉트린정</a>]</mark> 80/400 ㎎ 2T/회; <strong>피부·연조직 감염은 허가 외 사용</strong>) <strong>+ cephalexin 500 ㎎ po qid</strong>. 즉시형 β-lactam 알레르기에서는 감수성 자료와 환자 위험에 따라 대체 약제를 선택</td></tr><tr><td>중등증·중증, 녹농균·ESBL 위험 낮음</td><td>G(+), G(-), 필요시 혐기성균</td><td>ampicillin/sulbactam 3 g IV q6h <mark style="color:blue;">[유박신주]</mark>, 또는 ceftriaxone 2 g IV q24h <mark style="color:blue;">[<a href="https://www.health.kr/drug/2018031900021">트리악손주</a>]</mark> + metronidazole 500 ㎎ IV/po q8h, 또는 대체 요법으로 ertapenem 1 g IV q24h <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11AOOOOO0568">인반즈주</a>]</mark> 등</td></tr><tr><td>중증·괴사/허혈 또는 녹농균 위험</td><td>광범위 G(+), G(-), 혐기성균 ± 녹농균</td><td>piperacillin/tazobactam 4.5 g IV q6h 등의 병원 요법; <a href="https://www.health.kr/drug/2012070400002">타조신</a> 허가 통상 용법은 4.5 g q8h이고 감염 정도·부위에 따라 1일 18 g까지 증량 가능. 연장주입은 병원 프로토콜에 따름. ESBL 위험이 높으면 배양·지역 역학에 따라 carbapenem 고려</td></tr><tr><td>MRSA 위험 추가</td><td>위 요법 + MRSA</td><td>vancomycin(AUC 기반 TDM 및 신기능 조절) <mark style="color:blue;">[반코마이신주]</mark>, linezolid 600 ㎎ <a href="https://health.kr/drug/A11AIIIII0010">IV</a>/<a href="https://health.kr/drug/A11AIIIII0009">po</a> q12h <mark style="color:blue;">[자이복스]</mark> 또는 daptomycin 4 ㎎/㎏ IV q24h (복합성 피부·연조직 감염 허가 용량; 황색포도구균 균혈증은 6 ㎎/㎏ q24h) 중 하나를 상황에 맞게 추가·대체</td></tr></tbody></table>
+<table><thead><tr><th width="170">임상 상황</th><th width="180">주요 표적</th><th>예시</th></tr></thead><tbody><tr><td>경증, 최근 항생제·내성균 위험 없음</td><td>MSSA, 사슬알균</td><td>cephalexin 500 ㎎ po qid <mark style="color:blue;">[<a href="https://health.kr/drug/A11A0570A0301">팔렉신</a>]</mark> 또는 amoxicillin/clavulanate 500/125 ㎎ po tid <mark style="color:blue;">[<a href="https://health.kr/drug/A11A1130A0289">오구멘틴</a>]</mark></td></tr><tr><td>경증, 즉시형 β-lactam 알레르기</td><td>MSSA, 사슬알균</td><td>clindamycin 300\~450 ㎎ po q6h (qid; 150 ㎎ 캡슐 2\~3개/회) <mark style="color:blue;">[<a href="https://health.kr/drug/A11A1270A0184">훌그램</a>]</mark>. 지역 내 내성률과 <em>C. difficile</em> 위험 확인</td></tr><tr><td>경증 + MRSA 위험</td><td>MRSA + 사슬알균</td><td>doxycycline 100 ㎎ po bid <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11A1590B0042">모노신</a>]</mark> <strong>+ cephalexin 500 ㎎ po qid</strong>, 또는 TMP/SMX 160/800 ㎎ po bid (<mark style="color:blue;">[<a href="https://health.kr/drug/A11A0500A0065">셉트린정</a>]</mark> 80/400 ㎎ 2T/회; <strong>피부·연조직 감염은 허가 외 사용</strong>) <strong>+ cephalexin 500 ㎎ po qid</strong>. 즉시형 β-lactam 알레르기에서는 감수성 자료와 환자 위험에 따라 대체 약제를 선택</td></tr><tr><td>중등증·중증, 녹농균·ESBL 위험 낮음</td><td>G(+), G(-), 필요시 혐기성균</td><td>ampicillin/sulbactam 3 g IV q6h <mark style="color:blue;">[유박신주]</mark>, 또는 ceftriaxone 2 g IV q24h <mark style="color:blue;">[<a href="https://www.health.kr/drug/2018031900021">트리악손주</a>]</mark> + metronidazole 500 ㎎ IV/po q8h, 또는 대체 요법으로 ertapenem 1 g IV q24h <mark style="color:blue;">[<a href="https://www.health.kr/drug/A11AOOOOO0568">인반즈주</a>]</mark> 등</td></tr><tr><td>중증·괴사/허혈 또는 녹농균 위험</td><td>광범위 G(+), G(-), 혐기성균 ± 녹농균</td><td>piperacillin/tazobactam 4.5 g IV q6h 등의 병원 요법; <a href="https://www.health.kr/drug/2012070400002">타조신</a> 허가 통상 용법은 4.5 g q8h이고 감염 정도·부위에 따라 1일 18 g까지 증량 가능. 연장주입은 병원 프로토콜에 따름. ESBL 위험이 높으면 배양·지역 역학에 따라 carbapenem 고려</td></tr><tr><td>MRSA 위험 추가</td><td>위 요법 + MRSA</td><td>vancomycin(AUC 기반 TDM 및 신기능 조절) <mark style="color:blue;">[반코마이신주]</mark>, linezolid 600 ㎎ <a href="https://health.kr/drug/A11AIIIII0010">IV</a>/<a href="https://health.kr/drug/A11AIIIII0009">po</a> q12h <mark style="color:blue;">[자이복스]</mark> 또는 daptomycin 4 ㎎/㎏ IV q24h (복합성 피부·연조직 감염 허가 용량; 황색포도구균 균혈증은 6 ㎎/㎏ q24h) 중 하나를 상황에 맞게 추가·대체</td></tr></tbody></table>
 
 중등증에서 모든 환자에게 광범위 그람음성균·혐기성균 표적이 필요한 것은 아님. 최근 항생제·내성균 위험이 없고 괴사·허혈이 없는 경우에는 더 좁은 요법을 선택할 수 있음. 혐기성균 표적은 특히 허혈·괴사·가스 형성 병변에서 필요함. Ertapenem은 녹농균·장알균을 표적하지 않으며, 위 β-lactam 요법은 MRSA를 표적하지 않음. Ertapenem은 더 좁은 약제가 적절한 경우의 일률적인 우선 선택제가 아님.
 
@@ -225,14 +225,14 @@ MRSA 위험은 특히 과거 MRSA 감염·집락 및 해당 병변의 배양 결
 
 * Cephalexin 500 ㎎ qid는 지침 용법임. 팔렉신 허가 성인 용량은 1일 1\~4 g, 통상 500 ㎎ bid\~tid이며 신기능에 따라 조절함. Amoxicillin/clavulanate는 경증에서도 복합균 가능성 등을 판단하여 선택하고, 단순 MSSA·연쇄구균 감염에는 더 좁은 약제를 우선 고려함. 페니실린 알레르기는 원인 약물·반응 유형과 중증도를 확인하며, 확인된 aminopenicillin 알레르기나 중증 지연형 반응에서 관련 β-lactam을 임의로 투여하지 않음
 * Clindamycin: 150 ㎎ 캡슐 2\~3개 q6h가 300\~450 ㎎ qid에 해당함. Erythromycin 내성·clindamycin 감수성 균주에서는 D-test를 확인하고 양성이면 사용하지 않음. 훌그램 허가사항은 β-용혈성 사슬알균 감염에 최소 10일 이상 투여가 바람직하다고 기재하므로, 지침의 1\~2주 범위와 함께 원인균·반응을 고려함. 지속적·심한 설사나 혈변은 C. difficile 감염 평가 대상임
-* Doxycycline: 신일모노독시엠의 **족부 연조직 감염 치료는 허가 외 사용**임. 100 ㎎ bid는 지침 용법이며 통상 유지량 1일 100 ㎎ 및 중증 감염 시 100 ㎎ q12h 용법과 구분함. 해당 품목은 신부전·중증 간기능 이상·중증 근무력증·레티노이드 병용, 임부·수유부 및 통상적 치료에서 12세 미만 소아에 금기임. 신부전 환자에게 국외의 ‘신기능 용량조절 불필요’ 문구만으로 처방하지 않음. 충분한 물과 함께 복용하고 바로 눕지 않으며 철·칼슘·마그네슘·제산제와 간격을 둠
+* Doxycycline: 모노신의 **족부 연조직 감염 치료는 허가 외 사용**임. 100 ㎎ bid는 지침 용법이며 통상 유지량 1일 100 ㎎ 및 중증 감염 시 100 ㎎ q12h 용법과 구분함. 해당 품목은 신부전·중증 간기능 이상·중증 근무력증·레티노이드 병용, 임부·수유부 및 통상적 치료에서 12세 미만 소아에 금기임. 신부전 환자에게 국외의 ‘신기능 용량조절 불필요’ 문구만으로 처방하지 않음. 충분한 물과 함께 복용하고 바로 눕지 않으며 철·칼슘·마그네슘·제산제와 간격을 둠
 * TMP/SMX: 셉트린 1정은 TMP/SMX 80/400 ㎎이고 160/800 ㎎ bid는 1회 2정, 1일 총 4정임. 족부 연조직 감염 치료는 허가 외 사용임. CrCl 15\~30 ㎖/min은 통상 용량의 1/2로 감량하는 범위이나, **≤15 ㎖/min에서는 투여가 권장되지 않음**; 혈중 농도를 모니터할 수 없는 중증 신부전은 금기임. 임부·임신하고 있을 가능성이 있는 여성·수유부·G6PD 결핍·현저한 간세포 손상·중증 혈액질환·포르피린증 및 생후 2개월 미만에 금기이며 **methotrexate와 병용하지 않음**. 신기능·혈청 K를 확인하고 ACEi/ARB·spironolactone의 고칼륨혈증, sulfonylurea의 저혈당, warfarin의 INR 상승을 추적함
-* Piperacillin/tazobactam: 신기능에 따라 용량·간격을 조정함. Vancomycin 병용 시 급성 신손상 위험 증가가 보고되어 신기능을 면밀히 추적함. 허가 점적주입 시간은 30분이며, 연장주입 요법은 별도의 병원 프로토콜로 관리함
+* Piperacillin/tazobactam: 신기능에 따라 용량·간격을 조정함. Vancomycin 병용 시 급성콩팥손상 위험 증가가 보고되어 신기능을 면밀히 추적함. 허가 점적주입 시간은 30분이며, 연장주입 요법은 별도의 병원 프로토콜로 관리함
 * Ertapenem: 인반즈의 DFI 적응증은 **성인에서 골수염을 동반하지 않은 경우**임. 허가사항의 성인 CrCl ≤30 ㎖/min/1.73㎡에서는 500 ㎎ q24h로 감량하고 투석 시 별도 보충 용량을 확인함. Valproate/divalproex 병용은 혈중 농도 저하·돌발 발작 위험 때문에 권장되지 않으며, 단순 valproate 증량으로 상호작용이 해소되지 않을 수 있음
 * Linezolid: 자이복스의 DFI 적응증은 **골수염이 동반되지 않은 경우**임. 골수염의 장기 치료를 이 적응증과 동일하게 설명하지 않음. CBC(특히 혈소판)를 매주 확인하고, MAO 억제제·세로토닌성 약물의 병용금기·상호작용과 인슐린·혈당강하제 병용 시 저혈당을 평가함. 허가 최대 투여기간은 28일이며 초과 투여의 안전성·유효성은 확립되지 않음
 * Daptomycin: CK를 최소 주 1회 확인하며(신기능 저하·statin 병용 등은 더 자주), 근육 증상·신기능을 모니터링하고 statin의 일시 중단 여부를 검토함. 골수염에서의 약제·용량은 감염 전문의가 별도로 결정함
 
-<mark style="color:$info;">Ref. 팔렉신·훌그램·신일모노독시엠·셉트린·타조신·인반즈·자이복스 품목정보; 답토마이신 약제 평가 자료.</mark>
+<mark style="color:$info;">Ref. 팔렉신·훌그램·모노신·셉트린·타조신·인반즈·자이복스 품목정보; 답토마이신 약제 평가 자료.</mark>
 
 ### <mark style="color:orange;">치료 기간</mark>
 
@@ -268,9 +268,9 @@ MRSA 위험은 특히 과거 MRSA 감염·집락 및 해당 병변의 배양 결
 
 <table><thead><tr><th>코드</th><th>한글 명칭</th><th>영문 명칭</th></tr></thead><tbody><tr><td>E10.70</td><td>당뇨병성 족부궤양을 동반한 1형 당뇨병</td><td>Type 1 diabetes mellitus, with diabetic foot ulcer</td></tr><tr><td>E10.71</td><td>당뇨병성 족부궤양 및 괴저를 동반한 1형 당뇨병</td><td>Type 1 diabetes mellitus, with diabetic foot ulcer and gangrene</td></tr><tr><td>E10.72</td><td>기타 및 상세불명의 당뇨병성 족부합병증을 동반한 1형 당뇨병</td><td>Type 1 diabetes mellitus, with other and unspecified diabetic foot complications</td></tr><tr><td>E11.70</td><td>당뇨병성 족부궤양을 동반한 2형 당뇨병</td><td>Type 2 diabetes mellitus, with diabetic foot ulcer</td></tr><tr><td>E11.71</td><td>당뇨병성 족부궤양 및 괴저를 동반한 2형 당뇨병</td><td>Type 2 diabetes mellitus, with diabetic foot ulcer and gangrene</td></tr><tr><td>E11.72</td><td>기타 및 상세불명의 당뇨병성 족부합병증을 동반한 2형 당뇨병</td><td>Type 2 diabetes mellitus, with other and unspecified diabetic foot complications</td></tr></tbody></table>
 
-* KCD-9(2026-01-01 시행), `KCD9_251216(6).xlsx`의 ‘상병분류기호(완전코드)’와 대조함. 위 6개 코드 및 한글 명칭은 원문과 일치함.
+* 위 6개는 모두 완전코드임.
 * 당뇨병 유형과 실제 족부합병증을 기록하여 선택함. 궤양이 없는 족부감염에 ‘족부궤양’ 코드를 일률적으로 적용하지 않으며, 감염 중증도와 궤양의 위치·깊이는 진료기록에 별도로 명시함.
-* 동반 질환이 확인되면 병변에 맞는 추가 코드를 검토함: L03.01 발가락의 연조직염, L03.11 다리의 연조직염; 골수염은 급·만성 및 부위에 따라 M86.-의 완전코드 선택(예: M86.17 기타 급성 골수염, 발목 및 발 / M86.97 상세불명의 골수염, 발목 및 발). 모두 위 엑셀과 대조함. 이 예시를 모든 환자에게 자동 병기하지 않음.
+* 동반 질환이 확인되면 병변에 맞는 추가 코드를 검토함: L03.01 발가락의 연조직염, L03.11 다리의 연조직염; 골수염은 급·만성 및 부위에 따라 M86.-의 완전코드 선택(예: M86.17 기타 급성 골수염, 발목 및 발 / M86.97 상세불명의 골수염, 발목 및 발). 이 예시를 모든 환자에게 자동 병기하지 않음.
 * KCD-9의 L97은 ‘달리 분류되지 않은 다리의 궤양’이며, 미국 ICD-10-CM의 L97 부위·깊이 세분코드를 그대로 옮기지 않음. 추가코드 적용은 KCD 분류지침과 실제 진단에 따름.
 
 ***
@@ -280,7 +280,7 @@ MRSA 위험은 특히 과거 MRSA 감염·집락 및 해당 병변의 배양 결
 > **처방례 1. 안정된 경증 감염 - MRSA 위험 없음**
 >
 > ```
-> 팔렉신캡슐 500 ㎎  1C  qid  7일
+> 팔렉신캡슐 500 ㎎/C  1C  qid × 7일
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">팔렉신캡슐 500 ㎎</mark>](https://health.kr/drug/A11A0570A0301)
@@ -290,24 +290,13 @@ MRSA 위험은 특히 과거 MRSA 감염·집락 및 해당 병변의 배양 결
 > **처방례 2. 안정된 경증 감염 - MRSA 위험 있음**
 >
 > ```
-> 신일모노독시엠캡슐 100 ㎎  1C  bid  7일
-> 팔렉신캡슐 500 ㎎  1C  qid  7일
+> 모노신정 100 ㎎/T  1T  bid × 7일
+> 팔렉신캡슐 500 ㎎/C  1C  qid × 7일
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">신일모노독시엠캡슐 100 ㎎</mark>](https://health.kr/drug/A11A2070A0389) · [<mark style="color:blue;">팔렉신캡슐 500 ㎎</mark>](https://health.kr/drug/A11A0570A0301)
+> 약제 정보: [<mark style="color:blue;">모노신정 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042) · [<mark style="color:blue;">팔렉신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0301)
 >
 > _✽MRSA와 사슬알균을 함께 표적하는 예임. Doxycycline의 족부 연조직 감염 치료는 허가 외 사용이며 신부전 등 위 금기를 적용함. 48시간 이내 초기 반응을 확인하고 배양 결과·임상 반응·알레르기·지역 감수성에 따라 약제와 기간을 조정함._
-
-> **처방례 3. 중등증 감염 - 그람음성균·혐기성균 표적이 필요한 경우**
->
-> ```
-> 트리악손주 2 g  IV  q24h
-> Metronidazole 500 ㎎  IV/po  q8h
-> ```
->
-> 약제 정보: [<mark style="color:blue;">트리악손주 2 g</mark>](https://www.health.kr/drug/2018031900021)
->
-> _✽심부 침범 또는 홍반 ≥2 ㎝인 중등증 감염 중 허혈·괴사 등으로 그람음성균·혐기성균 표적이 필요한 경우의 병원 치료 예임. 모든 중등증 감염에 metronidazole을 추가하지 않음. 배양 검체 채취, 배농·변연절제와 혈관 평가 및 입원 필요성 평가를 우선함. 항생제 투여 때문에 응급 이송이나 감염원 조절을 지연하지 않으며, 배양 결과에 따라 표적 치료로 전환함. 녹농균 위험 요인이 있으면 항균범위 확대를 고려함._
 
 > 위 처방례는 연조직 감염의 예이며, 골수염·중증 감염에는 그대로 적용하지 않음.
 
@@ -316,6 +305,8 @@ MRSA 위험은 특히 과거 MRSA 감염·집락 및 해당 병변의 배양 결
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
 * **항생제** - 정해진 간격과 기간 준수; 심한 설사·혈변은 당일 알림; 새 전신 발진·물집·입안 헐음은 중단하고 즉시 진료, 호흡곤란·입술/혀 부종·실신은 즉시 119 또는 응급실
+  * cephalexin <mark style="color:blue;">\[팔렉신]</mark> : 페니실린·세팔로스포린 알레르기 확인
+  * doxycycline <mark style="color:blue;">\[모노신]</mark> : 충분한 물과 함께 복용; 임신·수유 중 금기
 * **압력 제거·창상 관리** - 처방된 압력 제거 장치, 체중 부하 범위, 드레싱 방법 준수; 감각이 둔하면 통증이 없어도 감염이 악화될 수 있음
 * **발 점검** - 매일 직접 또는 거울로 확인; 굳은살을 깎거나 물집을 터뜨리지 않음
 * **재진 기준**
@@ -346,7 +337,7 @@ MRSA 위험은 특히 과거 MRSA 감염·집락 및 해당 병변의 배양 결
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
-* `KCD9_251216(6).xlsx` - 상병분류기호(완전코드) 시트에서 코드·한영 명칭 대조
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 * [심평원 답토마이신 약제 평가 자료](https://common.health.kr/shared/docs/healthkr/boh_result/%ED%9A%8C%EC%9D%98%EC%9E%90%EB%A3%8C_%EB%8B%B5%ED%86%A0%EB%A7%88%EC%9D%B4%EC%8B%A0.pdf) - 복합성 연조직 감염과 황색포도구균 균혈증의 용량 구분
 
 ***

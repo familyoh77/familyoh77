@@ -356,7 +356,7 @@ flowchart TD
 
 <table><thead><tr><th width="100">KCD-9</th><th width="220">한글명</th><th>영문명</th></tr></thead><tbody><tr><td>B35.0</td><td>수염 및 두피 백선</td><td>Tinea barbae and tinea capitis</td></tr><tr><td>B35.1</td><td>손발톱백선</td><td>Tinea unguium</td></tr><tr><td>B35.2</td><td>손백선</td><td>Tinea manuum</td></tr><tr><td>B35.3</td><td>발백선</td><td>Tinea pedis</td></tr><tr><td>B35.4</td><td>체부백선</td><td>Tinea corporis</td></tr><tr><td>B35.6</td><td>사타구니백선</td><td>Tinea inguinalis [Tinea cruris]</td></tr><tr><td>B35.8</td><td>기타 피부백선증</td><td>Other dermatophytoses</td></tr><tr><td>B35.9</td><td>상세불명의 백선증</td><td>Dermatophytosis, unspecified</td></tr><tr><td>B36.0</td><td>어루러기</td><td>Pityriasis versicolor</td></tr></tbody></table>
 
-* 저장된 KCD9_251216(6).xlsx의 「상병분류기호(완전코드)」와 대조함. B35.8에는 육아종성 백선증이 포함되며, B36.0 어루러기는 피부사상균증과 구분함.
+* B35.8에는 육아종성 백선증이 포함되며, B36.0 어루러기는 피부사상균증과 구분함.
 
 ***
 
@@ -365,90 +365,92 @@ flowchart TD
 * 경구 terbinafine 상품 예는 **[무조날정125㎎](https://www.health.kr/drug/2014032400003)**으로 정리함. 2026-10-23 인천세종병원 약제팀이 [라미실정125㎎](https://www.health.kr/drug/A11ABBBBB1104) 공급중단에 따른 대체를 공지함. 해당 공지를 전국의 허가취하 확정으로 확대 해석하지 않으며, 처방 시 제품별 공급·허가·급여상태를 재확인함. 라미실크림은 경구 정제와 별도 품목임.
 
 {% hint style="info" %}
-경구 항진균제 처방 전에는 가능하면 KOH 등으로 진단을 확인하고 간질환·신장기능·심부전·임신 가능성 및 병용약을 검토한다. 단순 국소 백선에는 경구제와 국소제를 일률적으로 병용하지 않는다.
+경구 항진균제 처방 전에는 가능하면 KOH 등으로 진단을 확인하고 간질환·신장기능·심부전·임신 가능성 및 병용약을 검토함. 단순 국소 백선에는 경구제와 국소제를 일률적으로 병용하지 않음.
 {% endhint %}
 
 > **처방례 1. 경증 지간형 발백선**
 >
 > ```
-> 라미실크림1% 15 g/tube　bid ×1주
+> 라미실크림 1% 15 g/tube  bid × 1주
 > ```
->>
-> 약제 정보: [<mark style="color:blue;">라미실크림1%</mark>](https://www.health.kr/drug/A11ABBBBB1105)
-
+>
+> 약제 정보: [<mark style="color:blue;">라미실크림 1%</mark>](https://www.health.kr/drug/A11ABBBBB1105)
+>
 > _✽발가락 사이를 씻은 뒤 완전히 건조하고 얇게 도포_
 
 > **처방례 2. 광범위 각화형 발백선, KOH 양성**
 >
 > ```
-> 무조날정125㎎ 2T　qd ×2~6주
-> 유리아크림　필요시 qd~bid
+> 무조날정 125 ㎎/T  2T  qd × 2~6주
+> 유리아크림 20%  qd~bid  필요시
 > ```
->>
-> 약제 정보: [<mark style="color:blue;">무조날정125㎎</mark>](https://www.health.kr/drug/2014032400003) · [<mark style="color:blue;">유리아크림 200 ㎎/g</mark>](https://www.health.kr/drug/A11A2140A0132)
-
+>
+> 약제 정보: [<mark style="color:blue;">무조날정 125 ㎎</mark>](https://www.health.kr/drug/2014032400003) · [<mark style="color:blue;">유리아크림 20%</mark>](https://www.health.kr/drug/A11A2140A0132)
+>
 > _✽국내 허가 치료기간은 2\~6주; 균열·미란 부위에는 urea 자극에 주의하고 2주 후 임상 반응 및 간독성 증상을 재평가_
 
 > **처방례 3. 국소 몸백선**
 >
 > ```
-> 라미실크림1% 15 g/tube　qd ×1~2주
+> 라미실크림 1% 15 g/tube  qd × 1~2주
+> 또는 카네스텐크림 1% 20 g/tube  bid~tid × 3~4주
 > ```
->>
-> 약제 정보: [<mark style="color:blue;">라미실크림1%</mark>](https://www.health.kr/drug/A11ABBBBB1105) · [<mark style="color:blue;">카네스텐크림 1%</mark>](https://www.health.kr/drug/A11A1380A0031)
-
-> _✽또는 카네스텐크림 20 g/tube bid\~tid ×3\~4주로 대체 가능; 제품별 추가 치료기간 확인_
+>
+> 약제 정보: [<mark style="color:blue;">라미실크림 1%</mark>](https://www.health.kr/drug/A11ABBBBB1105) · [<mark style="color:blue;">카네스텐크림 1%</mark>](https://www.health.kr/drug/A11A1380A0031)
+>
+> _✽제품별 추가 치료기간을 확인함_
 
 > **처방례 4. 샅백선**
 >
 > ```
-> 라미실크림1% 15 g/tube　qd ×1~2주
+> 라미실크림 1% 15 g/tube  qd × 1~2주
 > ```
->>
-> 약제 정보: [<mark style="color:blue;">라미실크림1%</mark>](https://www.health.kr/drug/A11ABBBBB1105)
-
+>
+> 약제 정보: [<mark style="color:blue;">라미실크림 1%</mark>](https://www.health.kr/drug/A11ABBBBB1105)
+>
 > _✽동반 발백선·손발톱백선 확인; 스테로이드 복합제는 routine으로 처방하지 않음_
 
 > **처방례 5. 두부백선, 체중 20\~40 ㎏ 소아**
 >
 > ```
-> 무조날정125㎎ 1T　qd ×4주
-> 니조랄2%액 100 ㎖/병　두피에 주 2회 ×2~4주 (보조요법, 허가 외)
+> 무조날정 125 ㎎/T  1T  qd × 4주
+> 니조랄2%액 100 ㎖/병  두피에 주 2회 × 2~4주  (보조요법, 허가 외)
 > ```
->>
-> 약제 정보: [<mark style="color:blue;">무조날정125㎎</mark>](https://www.health.kr/drug/2014032400003) · [<mark style="color:blue;">니조랄2%액</mark>](https://www.health.kr/drug/2018052500004)
-
+>
+> 약제 정보: [<mark style="color:blue;">무조날정 125 ㎎</mark>](https://www.health.kr/drug/2014032400003) · [<mark style="color:blue;">니조랄2%액</mark>](https://www.health.kr/drug/2018052500004)
+>
 > _✽Trichophyton 감염을 확인·의심할 때 고려; 2주 내 반응·안전성 확인 및 4주 후 재평가. Kerion은 당일 평가, Microsporum 의심·반응 불충분 시 조기 피부과 평가. 샴푸는 보조요법이며 소아 허가 제한을 제품별로 확인. 치료 연장은 허가 외 임상 판단_
 
 > **처방례 6. 광범위 몸백선, 국소치료 실패 및 KOH 양성**
 >
 > ```
-> 스포라녹스캡슐 100 ㎎ 1C　qd ×15일, 충분한 식사 직후
+> 스포라녹스캡슐 100 ㎎/C  1C  qd  충분한 식사 직후 × 15일
 > ```
->>
+>
 > 약제 정보: [<mark style="color:blue;">스포라녹스캡슐 100 ㎎</mark>](https://www.health.kr/drug/2021071200003)
-
+>
 > _✽심부전·간질환·CYP3A4 병용약 확인_
 
 > **처방례 7. 어루러기, 국소 병변**
 >
 > ```
-> 니조랄2%액 100 ㎖/병　병변에 도포 후 3~5분 뒤 세척 qd ×최대 3일
+> 니조랄2%액 100 ㎖/병  병변에 바르고 3~5분 후 세척  qd × 최대 3일
 > ```
->>
+>
 > 약제 정보: [<mark style="color:blue;">니조랄2%액</mark>](https://www.health.kr/drug/2018052500004)
-
+>
 > _✽색소 회복에는 수주\~수개월이 걸릴 수 있음을 설명_
 
 ***
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **국소 항진균제** - 씻고 완전히 말린 뒤 병변과 주변 1\~2 ㎝까지 얇게 도포; 가려움과 홍반이 먼저 좋아져도 정해진 기간을 지킴
+* **국소 항진균제** <mark style="color:blue;">\[라미실크림]</mark>·<mark style="color:blue;">\[카네스텐크림]</mark> - 씻고 완전히 말린 뒤 병변과 주변 1\~2 ㎝까지 얇게 도포; 가려움과 홍반이 먼저 좋아져도 정해진 기간을 지킴
 * **스테로이드 복합제** - 스테로이드가 섞인 무좀약이나 피부염 연고를 임의로 추가하지 않음(tinea incognito)
 * **전파 예방** - 수건·양말·신발·의복·면도기·빗을 함께 사용하지 않음
 * **경구 항진균제** - 심한 피로, 식욕저하, 구역, 우상복부 통증, 황달, 진한 소변, 광범위한 발진·물집·입안 헐음, 숨참·다리 부종은 중단하고 즉시 진료
-  * terbinafine 복용 중 맛이나 냄새가 달라지거나 사라지면 중단하고 알림
+  * terbinafine <mark style="color:blue;">\[무조날]</mark> : 복용 중 맛이나 냄새가 달라지거나 사라지면 중단하고 알림
+  * itraconazole <mark style="color:blue;">\[스포라녹스]</mark> : 식사 직후 복용; 심부전 병력은 금기; 병용약 확인
   * 임신 계획·가능성은 처방 전 확인; fluconazole은 제품별 피임기간 준수(확인 품목은 마지막 복용 후 약 1개월까지)
 * **재진 기준**
   * 두피에 비늘과 탈모가 생기거나 병변이 붓고 고름이 나면 진료
@@ -477,7 +479,7 @@ flowchart TD
 * [건강보험심사평가원](https://www.hira.or.kr/) : 실제 처방 시 품목별 최신 급여상태·기준 조회
 * [인천세종병원 약제팀. 라미실정125mg 공급중단에 따른 대체약제 안내. 2026-10-23](https://incheon.sejongh.co.kr/pharmacy/1587) : 공급 관련 실무 공지; 허가취하 확정 자료와 구분
 * 국외 안전성 보완 확인: Viatris. Diflucan 150 mg hard capsules, UK SmPC, §4.6(피임·임신 계획). 국내 확인 품목의 허가사항과 다름.
-* 저장 자료: KCD9_251216(6).xlsx, 「상병분류기호(완전코드)」·「삭제코드」·「신설코드」 대조
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 * 확인일: 2026-10-30. 국내 허가사항과 해외 SmPC가 다른 경우 국내 선택 품목의 최신 허가사항을 우선함.
 
 ***

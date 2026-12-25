@@ -400,72 +400,74 @@ graph TD
 아래 용법은 성인 예시임. 제품별 허가사항, 연령·성별, 임신 가능성, 기저질환 및 병용약물을 확인함. 경구 minoxidil과 spironolactone의 탈모 치료는 허가 외 사용임.
 {% endhint %}
 
-> **처방례 1.** 남성형 탈모 - finasteride
+> **처방례 1. 남성형 탈모 - finasteride**
 >
 > ```
-> 프로페시아 1 ㎎/T  1T  qd
+> 프로페시아정 1 ㎎/T  1T  qd
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">프로페시아 1 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0386)
+> 약제 정보: [<mark style="color:blue;">프로페시아정 1 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0386)
 >
 > _✽허가 범위: 만 18\~41세 성인 남성. 성기능·기분 변화, 임신부의 분쇄정 접촉 금지, PSA 해석 주의를 설명함._
 
-> **처방례 2.** 남성형 탈모 - dutasteride
+> **처방례 2. 남성형 탈모 - dutasteride**
 >
 > ```
-> 아보다트 0.5 ㎎/C  1C  qd
+> 아보다트연질캡슐 0.5 ㎎/C  1C  qd
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">아보다트 0.5 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO4032)
+> 약제 정보: [<mark style="color:blue;">아보다트연질캡슐 0.5 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO4032)
 >
 > _✽허가 범위: 만 18\~50세 성인 남성. 캡슐을 씹거나 열지 않고 그대로 복용함._
 
-> **처방례 3.** 남성형 탈모 - 국소 minoxidil
+> **처방례 3. 남성형 탈모 - 국소 minoxidil**
 >
 > ```
-> 마이녹실 5% 액  0.5~1 ㎖  bid, 최대 2 ㎖/day
+> 마이녹실액 5%  0.5~1 ㎖  bid  (1일 최대 2 ㎖)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">마이녹실 5% 액</mark>](https://www.health.kr/drug/A11A3060A0346)
+> 약제 정보: [<mark style="color:blue;">마이녹실액 5%</mark>](https://www.health.kr/drug/A11A3060A0346)
 >
 > _✽완전히 마른 두피의 탈모 부위에 도포함. 성별 적응증과 정확한 용량은 선택 제품의 허가사항을 확인함._
 
-> **처방례 4.** 여성형 탈모 - 국내 3% 액제 예
+> **처방례 4. 여성형 탈모 - 국소 minoxidil**
 >
 > ```
-> 마이녹실 3% 액  0.5 ㎖  bid, 최대 1.3 ㎖/day
+> 마이녹실액 3%  0.5 ㎖  bid  (1일 최대 1.3 ㎖)
+> 또는 로게인5%폼에어로졸  1 g  qd  (1일 최대 1 g)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">마이녹실 3% 액</mark>](https://www.health.kr/drug/A11A3060A0247) · [<mark style="color:blue;">로게인5%폼에어로졸</mark>](https://www.health.kr/drug/2016101400005)
+> 약제 정보: [<mark style="color:blue;">마이녹실액 3%</mark>](https://www.health.kr/drug/A11A3060A0247) · [<mark style="color:blue;">로게인5%폼에어로졸</mark>](https://www.health.kr/drug/2016101400005)
 >
-> _✽임신·수유 중 사용을 피함. 로게인5%폼에어로졸은 여성 1 g qd(최대 1 g/day)로 선택할 수 있음. 여성용 5% foam과 남성용 5% 액제의 용법을 혼동하지 않음._
+> _✽임신·수유 중 사용을 피함. 여성용 5% foam과 남성용 5% 액제의 용법을 혼동하지 않음._
 
-> **처방례 5.** 여성형 탈모 - spironolactone 선택 예
+> **처방례 5. 여성형 탈모 - spironolactone 선택 예**
 >
 > ```
-> 알닥톤 25 ㎎/T  1T  qd
+> 알닥톤필름코팅정 25 ㎎/T  1T  qd
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">알닥톤 25 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO3515)
+> 약제 정보: [<mark style="color:blue;">알닥톤필름코팅정 25 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO3515)
 >
 > _✽허가 외 사용. 혈압·K·신기능·병용약물과 임신 가능성·수유 여부를 확인함. 고칼륨혈증·중증 신기능장애 등 금기에서는 사용하지 않으며, 선별 환자에서 필요시 50\~100 ㎎/day 전후로 단계적으로 적정함._
 
-> **처방례 6.** 저용량 경구 minoxidil 선택 예
+> **처방례 6. 저용량 경구 minoxidil 선택 예**
 >
 > ```
-> 성인 여성: minoxidil 1.25 ㎎  qd
-> 성인 남성: minoxidil 2.5 ㎎  qd
+> 현대미녹시딜정 2.5 ㎎/T  여성 ½T, 남성 1T  qd  (허가 외 사용)
 > ```
 >
-> _✽국제 Delphi 합의에서 가장 흔히 선택된 시작 용량의 예이며 탈모 치료는 허가 외 사용임. 연령·혈압·동반질환에 따라 더 낮게 시작할 수 있음. 2.5 ㎎ 제제를 사용하면 여성 1.25 ㎎은 1/2정, 남성 2.5 ㎎은 1정에 해당함. 5 ㎎ 제제는 각각 1/4정과 1/2정이 필요하며, 분할선이 없는 정제의 미세 분할·조제 시 용량 정확성을 확인함. 투여 전 금기·심혈관 위험·병용약물을 평가하여 이상반응과 중단 기준을 설명함._
+> 약제 정보: [<mark style="color:blue;">현대미녹시딜정 2.5 ㎎</mark>](https://www.health.kr/drug/2025111200005)
+>
+> _✽국제 Delphi 합의에서 가장 흔히 선택된 시작 용량(여성 1.25 ㎎, 남성 2.5 ㎎)의 예이며 탈모 치료는 허가 외 사용임. 연령·혈압·동반질환에 따라 더 낮게 시작할 수 있음. 5 ㎎ 제제는 각각 1/4정과 1/2정이 필요하며, 분할선이 없는 정제의 미세 분할·조제 시 용량 정확성을 확인함. 투여 전 금기·심혈관 위험·병용약물을 평가하여 이상반응과 중단 기준을 설명함._
 
 ***
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
 * **치료 기간** - 효과 판정에 대개 최소 4\~6개월, 충분한 평가에 6\~12개월 필요; 1\~2개월 만에 임의로 중단하지 않음
-* **국소 minoxidil** - 모발이 아니라 완전히 마른 두피에 도포; 초기 2\~8주 사이 일시적으로 탈락이 증가할 수 있으며, 심하거나 2주 넘게 지속되면 상담
-* **finasteride, dutasteride** - 성기능 변화, 유방 압통·비대, 기분 변화는 진료; 우울감·자살사고가 나타나면 finasteride 1 ㎎을 즉시 중단하고 진료
+* **국소 minoxidil** <mark style="color:blue;">\[마이녹실]</mark> - 모발이 아니라 완전히 마른 두피에 도포; 초기 2\~8주 사이 일시적으로 탈락이 증가할 수 있으며, 심하거나 2주 넘게 지속되면 상담
+* **finasteride** <mark style="color:blue;">\[프로페시아]</mark>**, dutasteride** <mark style="color:blue;">\[아보다트]</mark> - 성기능 변화, 유방 압통·비대, 기분 변화는 진료; 우울감·자살사고가 나타나면 finasteride 1 ㎎을 즉시 중단하고 진료
   * PSA 검사 시 복용 사실과 기간을 알림
   * 임신 중·임신 가능성이 있는 여성은 복용하지 않고 부서진 정제·누출된 캡슐과 접촉하지 않음
   * 복용 중 헌혈 금지, 마지막 복용 후 finasteride 4주, dutasteride 6개월 뒤 헌혈 가능
@@ -473,7 +475,7 @@ graph TD
   * 임신부·임신 가능 여성과 소아가 약액이나 묻은 두피·표면에 닿지 않게 하고, 닿으면 즉시 씻음
   * 경구 finasteride·dutasteride나 같은 부위의 다른 외용제를 임의로 병용하지 않음; 기분 변화·우울감은 중단하고 진료
 * **alfatradiol** <mark style="color:blue;">\[엘크라넬알파액]</mark> - 두피 자극, 두통, 폐경 후 출혈은 중단하고 진료(폐경 후 출혈은 원인 평가)
-* **경구 minoxidil, spironolactone** - 탈모 치료는 허가 외 사용임을 설명
+* **경구 minoxidil** <mark style="color:blue;">\[현대미녹시딜]</mark>**, spironolactone** <mark style="color:blue;">\[알닥톤]</mark> - 탈모 치료는 허가 외 사용임을 설명
   * minoxidil : 흉통, 호흡곤란, 실신, 심한 두근거림, 급격한 체중 증가·부종은 즉시 중단하고 평가
   * spironolactone : 월경 이상·유방 압통·어지럼 가능; 임신 계획과 피임, K·신기능 추적 필요성 설명
 * **재진 기준**

@@ -233,7 +233,7 @@ flowchart TD
 
 {% hint style="info" %}
 **임신·수유 중 국소 치료: 임상 권고와 품목 허가를 구분**\
-국외 지침에서는 azelaic acid·BPO를 우선 대안으로 고려하며 필요 시 국소 clindamycin·erythromycin 병용을 허용함. 그러나 **[크레오신티외용액](https://www.health.kr/drug/A11AKP08G0894)은 임부·임신 가능 여성 및 수유부 금기**이므로 임신 중 사용할 수 있는 국소 항생제로 일괄 안내하지 않음. Azelaic acid도 임부에서는 유익성이 위험성을 상회할 때만 사용하고 수유 시 주의함. Salicylic acid는 필요 시 작은 부위에 단기간 사용을 고려하되 제품의 금기·상담 사항을 확인하고 넓은 부위·밀폐 도포는 피함. Clascoterone은 임부 금기. 국소 retinoid는 임신 중·임신 계획 중 사용하지 않으며, tretinoin은 수유부도 금기임. Dapsone·국소 minocycline은 임신·수유 안전성 자료와 허가사항을 확인한 후 판단함. 수유 중 허용되는 외용제라도 유방·유두나 영아가 접촉하는 부위에는 도포하지 않음.
+국외 지침에서는 azelaic acid·BPO를 우선 대안으로 고려하며 필요시 국소 clindamycin·erythromycin 병용을 허용함. 그러나 **[크레오신티외용액](https://www.health.kr/drug/A11AKP08G0894)은 임부·임신 가능 여성 및 수유부 금기**이므로 임신 중 사용할 수 있는 국소 항생제로 일괄 안내하지 않음. Azelaic acid도 임부에서는 유익성이 위험성을 상회할 때만 사용하고 수유 시 주의함. Salicylic acid는 필요시 작은 부위에 단기간 사용을 고려하되 제품의 금기·상담 사항을 확인하고 넓은 부위·밀폐 도포는 피함. Clascoterone은 임부 금기. 국소 retinoid는 임신 중·임신 계획 중 사용하지 않으며, tretinoin은 수유부도 금기임. Dapsone·국소 minocycline은 임신·수유 안전성 자료와 허가사항을 확인한 후 판단함. 수유 중 허용되는 외용제라도 유방·유두나 영아가 접촉하는 부위에는 도포하지 않음.
 {% endhint %}
 
 #### <mark style="color:$primary;">Retinoid</mark>
@@ -331,16 +331,16 @@ flowchart TD
 * 대상 : 중등증\~중증의 광범위 염증성 병변(농포, 결절)에서는 국소 항생제 실패를 기다리지 않고 비항생제 국소제(BPO±retinoid)와 함께 시작할 수 있음
 * 투여 기간 : 원칙적으로 약 12주(3개월) 이내로 제한하고 12주에 평가함. 완전히 호전되면 중단하고 비항생제 국소 유지요법으로 전환. EuroGuiDerm 2025 개정 지침은 3개월 초과 사용을 예외로 제한함. NICE의 최대 12주 추가 권고는 부분 호전이 지속되고 연장이 필요한 경우에 선택적으로 적용하며, 반복 연장으로 isotretinoin·적절한 여성의 호르몬 치료·전문 진료를 지연하지 않음. 6개월 초과는 더욱 예외적으로 제한하며 최소 3개월마다 재평가함. <mark style="color:$info;">[EuroGuiDerm 2025](https://doi.org/10.1111/jdv.70331); [NICE NG198](https://www.nice.org.uk/guidance/ng198/chapter/recommendations)</mark>
 * 정해진 비율로 tapering하지 않으며, 호전 후 국소 항생제를 유지요법으로 사용하지 않음
-* tetracycline계 부작용 : 위장 장애(오심, 구토, 설사, 식도염), 칸디다 감염 등 균교대증, 광과민(특히 doxycycline), 치아 착색. Doxycycline은 충분한 물과 복용하고 30분 이상 눕지 않으며, 위장장애가 있으면 음식과 함께 복용할 수 있으나 철분·칼슘·마그네슘·제산제와는 시간차를 둠
+* tetracycline계 부작용 : 위장 장애(구역, 구토, 설사, 식도염), 칸디다 감염 등 균교대증, 광과민(특히 doxycycline), 치아 착색. Doxycycline은 충분한 물과 복용하고 30분 이상 눕지 않으며, 위장장애가 있으면 음식과 함께 복용할 수 있으나 철분·칼슘·마그네슘·제산제와는 시간차를 둠
 * 임신 중·임신 계획 중·수유 중에는 tetracycline계를 피함. doxycycline 경구제와 [미노씬](https://www.health.kr/drug/A11AOOOOO7422)은 **12세 미만 금기**; 일반 tetracycline의 8세 기준을 이들 제품에 적용하지 않음. Isotretinoin 등 전신 retinoid와 병용 금기
 * Azithromycin은 내성 우려와 불확실한 유효성 때문에 여드름의 통상적인 대체 항생제로 선택하지 않음. EMA는 2025년 중등도 여드름 적응증 삭제를 권고하였고, EuroGuiDerm 개정 지침도 이를 반영함. Tetracycline 사용이 불가능하면 비항생제 치료·적절한 여성의 호르몬 치료 또는 전문 진료를 우선 검토하고, 다른 경구 항생제는 임신 여부·허가사항·내성 위험에 따라 개별 판단함. <mark style="color:$info;">[EMA 2025](https://www.ema.europa.eu/en/medicines/human/referrals/azithromycin-containing-medicinal-products-systemic-use)</mark>
 * TMP/SMX는 Stevens-Johnson 증후군, 독성 표피 괴사, 급성 호흡부전 등 중증 이상반응 위험이 있어 1차 선택으로 사용하지 않음(AAD 2024). Tetracycline 사용이 불가능하거나 난치성인 경우에 한해 위험·편익을 평가하여 제한적으로 고려
 
 **종류**
 
-* doxycycline : 여드름 지침 용량은 보통 100 ㎎ qd, 중증도에 따라 100 ㎎ bid 고려 <mark style="color:blue;">\[독시사이클린]</mark>. 일반 감염증 허가용량과 여드름 지침 용량을 구분하며 실제 처방 품목의 용법을 확인
+* doxycycline : 여드름 지침 용량은 보통 100 ㎎ qd, 중증도에 따라 100 ㎎ bid 고려 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark>. 일반 감염증 허가용량과 여드름 지침 용량을 구분하며 실제 처방 품목의 용법을 확인
   * 저용량(20 ㎎ bid, 서방형 40 ㎎ qd)은 일부 연구에서 중등도 염증성 여드름에 효과가 보고되었으나 해당 제형은 유통 확인 안 됨
-* minocycline : doxycycline을 사용할 수 없는 경우 등의 대안; 현훈, 자가면역간염, 피부 과색소침착, 약물유발루푸스 등 잠재적 부작용에 대한 우려로 조건부 권고; 보통 50 ㎎ bid 또는 100 ㎎ qd, 필요 시 최대 100 ㎎ bid <mark style="color:blue;">\[미노씬]</mark>
+* minocycline : doxycycline을 사용할 수 없는 경우 등의 대안; 현훈, 자가면역간염, 피부 과색소침착, 약물유발루푸스 등 잠재적 부작용에 대한 우려로 조건부 권고; 보통 50 ㎎ bid 또는 100 ㎎ qd, 필요시 최대 100 ㎎ bid <mark style="color:blue;">\[미노씬]</mark>
   * 미노씬 금기 : 임부·수유부, 12세 미만, **신부전·중증 간기능부전·SLE**, retinoid 제제 투여, tetracycline계 과민반응. 단순 감량·모니터링으로 금기를 대체하지 않음
   * 위 용량은 여드름 임상 용량이며 미노씬의 일반 감염증 허가용량(초회 200 ㎎ 후 12시간마다 100 ㎎)과 구분. 허가 용법은 식전 1시간 또는 식후 2시간, 충분한 물과 복용
 * sarecycline : 비교적 좁은 항균 범위의 tetracycline계로 AAD 2024 조건부 권고; 다른 tetracycline계보다 안전하다고 일률적으로 단정하지 않으며 국내 허가·유통 확인 필요
@@ -367,7 +367,7 @@ flowchart TD
 * 금기 : 무뇨, 급성 신부전·중증 신기능장애, 중증 간부전, 고칼륨혈증, Addison병, 칼륨보급성 약물 또는 다른 칼륨보존성이뇨제 병용 등. 이러한 경우 단순히 K/Cr를 모니터링하면서 투여하는 것으로 대체하지 않음
 * ACEI/ARB, NSAID, TMP/SMX, 칼륨 함유 소금 대용제 등은 고칼륨혈증 위험을 높임. DUR 병용금기 약물(예: 경구·주사 tacrolimus, lithium, mitotane 등)도 확인함
 * 치료 전 혈압·신기능·혈청 K와 병용약물을 평가함. 경도 신기능 저하·고칼륨혈증 위험 약물 병용 등 허용 가능한 위험군은 추적 K/Cr 검사. 국외 여드름 지침에서는 건강한 젊은 여성의 반복 K 검사의 유용성이 낮다고 보나, 허가사항은 연용 시 정기적인 전해질 검사를 명시함. 허가 외 여드름 치료에서는 이 차이와 개인 위험도를 고려하여 검사 계획을 정함(위험군: 연령 증가, 동반질환, 신기능에 영향 주는 약물)
-* spironolactone : 25\~50 ㎎ qd로 시작하여 반응·내약성에 따라 50\~100 ㎎/d(필요 시 최대 200 ㎎/d)로 점증 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">알닥톤</mark>](https://www.health.kr/drug/A11AOOOOO3515)<mark style="color:blue;">]</mark>; **여드름 허가 외**
+* spironolactone : 25\~50 ㎎ qd로 시작하여 반응·내약성에 따라 50\~100 ㎎/d(필요시 최대 200 ㎎/d)로 점증 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">알닥톤</mark>](https://www.health.kr/drug/A11AOOOOO3515)<mark style="color:blue;">]</mark>; **여드름 허가 외**
   * 치료 전 혈압·신기능·혈청 K와 병용약물을 확인; 추적 검사는 허가 문구와 국외 여드름 지침의 차이 및 개인 위험도에 따라 계획함. 반응은 3\~6개월에 걸쳐 나타날 수 있으며 효과적인 피임을 안내
 
 #### <mark style="color:$primary;">Isotretinoin</mark>
@@ -451,51 +451,51 @@ flowchart TD
 > **처방례 1. 면포성 또는 경증 여드름**
 >
 > ```
-> 디페린 겔 0.1% 15 g/tb   세안 후 건조된 피부에 얇게  qhs
+> 디페린겔 0.1% 15 g/tube  세안 후 건조된 피부에 얇게  qhs
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">디페린 겔 0.1% (15 g)</mark>](https://www.health.kr/drug/A11ABBBBB2172)
+> 약제 정보: [<mark style="color:blue;">디페린겔 0.1%</mark>](https://www.health.kr/drug/A11ABBBBB2172)
 >
 > _✽자극이 있으면 주 2\~3회 또는 격일로 시작하여 점차 매일 도포로 늘림_
 
 > **처방례 2. 경증\~중등증 염증성 여드름**
 >
 > ```
-> 에피듀오 겔 0.1%/2.5% 15 g/tb   환부 전체에 얇게  qhs
+> 에피듀오겔 0.1%/2.5% 15 g/tube  환부 전체에 얇게  qhs
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">에피듀오 겔 0.1%/2.5% (15 g)</mark>](https://www.health.kr/drug/2009100800001)
+> 약제 정보: [<mark style="color:blue;">에피듀오겔 0.1%/2.5%</mark>](https://www.health.kr/drug/2009100800001)
 >
 > _✽또는 clindamycin/BPO 복합제(듀악겔)로 대체 가능; 국소 clindamycin(항생제) 단독 처방은 하지 않음_
 
 > **처방례 3. 중등증\~중증의 광범위 염증성 여드름**
 >
 > ```
-> 독시사이클린 100 ㎎/T 1T   qd  ×12주
-> 에피듀오 겔 0.1%/2.5% 15 g/tb   환부 전체에 얇게  qhs
+> 모노신정 100 ㎎/T  1T  qd × 12주
+> 에피듀오겔 0.1%/2.5% 15 g/tube  환부 전체에 얇게  qhs
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">에피듀오 겔 0.1%/2.5% (15 g)</mark>](https://www.health.kr/drug/2009100800001)
+> 약제 정보: [<mark style="color:blue;">모노신정 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042) · [<mark style="color:blue;">에피듀오겔 0.1%/2.5%</mark>](https://www.health.kr/drug/2009100800001)
 >
 > _✽중증도·병변 범위 및 내약성에 따라 100 ㎎ bid를 고려할 수 있음. 12주 후 완전 호전 시 doxycycline을 중단하고 비항생제 국소제(retinoid±BPO)를 유지; 부분 호전 시 3개월 초과 사용의 필요성·지속적인 호전 여부·대안 치료를 평가한 뒤 예외적으로 연장하며, NICE 기준 추가 기간도 최대 12주 이내로 제한. Doxycycline은 충분한 물과 함께 복용하고 복용 후 30분 이상 눕지 않으며, 철분·칼슘·마그네슘·제산제와 시간차를 두고 광과민에 주의_
 
 > **처방례 4. 성인 여성의 하악부·호르몬 연관 여드름**
 >
 > ```
-> 알닥톤 25 ㎎/T 1T   qd
+> 알닥톤필름코팅정 25 ㎎/T  1T  qd
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">알닥톤 25 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO3515)
+> 약제 정보: [<mark style="color:blue;">알닥톤필름코팅정 25 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO3515)
 >
 > _✽여드름 치료는 허가 외 사용. 25\~50 ㎎/d로 시작하여 반응·내약성에 따라 50\~100 ㎎/d로 점증. 남성 여드름에는 통상 사용하지 않음. 임신 중 사용하지 않으며 임신 계획·수유 여부도 확인. 무뇨·급성 신부전·중증 신기능장애·고칼륨혈증 등 금기에 해당하면 사용하지 않음. 치료 전 K/Cr 확인 및 위험도에 따른 추적 검사. 피임이 필요하면 복합 경구피임제 병용을 고려하되 VTE 위험·흡연·편두통 조짐을 평가 후 선택_
 
 > **처방례 5. Isotretinoin - 피부과 전문 진료 권장**
 >
 > ```
-> 이소티논 연질캡슐 10 ㎎   1일 총 3C (30 ㎎), 식사와 함께 (60 ㎏ 성인 시작 예)
+> 이소티논연질캡슐 10 ㎎/C  1일 총 3C(30 ㎎)  식사와 함께  (60 ㎏ 성인 시작 예)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">이소티논 연질캡슐 10 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO2288)
+> 약제 정보: [<mark style="color:blue;">이소티논연질캡슐 10 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO2288)
 >
 > _✽내약성과 반응에 따라 40\~60 ㎎/d로 증량. 임신 가능 환자는 복용 1개월 전부터 복용 중 및 종료 후 최소 1개월까지 상보적인 두 가지 피임법, 치료 전 음성 임신검사 2회, 매월 검사 및 종료 후 5주까지 검사·상담을 확인하며, tetracycline·Vit A 병용 및 헌혈을 금함. 허가사항에 따라 치료 전·시작 1개월 후·이후 3개월 간격 TG/LFT 검사(위험도에 따라 조정). 30일분 이내 처방·7일 이내 조제와 임신예방 프로그램 준수_
 
@@ -503,8 +503,8 @@ flowchart TD
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **국소 retinoid** (tretinoin, adapalene, tazarotene, trifarotene) - 세안 후 완전히 마른 피부에 얇게 도포, 얼굴 전체에 대개 콩알 크기; tretinoin은 세안 20\~30분 후 바르면 자극 감소; 자극이 심하면 격일 또는 주 2\~3회로 줄였다가 매일로 늘림
-  * 낮에는 자외선 차단; 일반 tretinoin과 BPO는 저녁·아침으로 나누고, adapalene/BPO 복합제는 1일 1회, 다른 retinoid는 제품별 지시에 따름
+* **국소 retinoid** (tretinoin, adapalene <mark style="color:blue;">\[디페린겔]</mark>, tazarotene, trifarotene) - 세안 후 완전히 마른 피부에 얇게 도포, 얼굴 전체에 대개 콩알 크기; tretinoin은 세안 20\~30분 후 바르면 자극 감소; 자극이 심하면 격일 또는 주 2\~3회로 줄였다가 매일로 늘림
+  * 낮에는 자외선 차단; 일반 tretinoin과 BPO는 저녁·아침으로 나누고, adapalene/BPO 복합제 <mark style="color:blue;">\[에피듀오겔]</mark>은 1일 1회, 다른 retinoid는 제품별 지시에 따름
   * 임신 중·계획 중 사용 금지, tretinoin은 수유 중에도 금지; 중단 후 피임 대기기간을 경구 isotretinoin과 일률적으로 같게 적용하지 않음
 * **benzoyl peroxide** - 의복·침구 탈색 가능, 흰색 수건 권장; 눈·입 주위·점막을 피하고 자외선 차단; 고온 다습한 곳(여름철 차량 내부 등)에 장기간 보관하지 않음
 * **국소 항생제·기타**
@@ -512,9 +512,10 @@ flowchart TD
   * <mark style="color:blue;">\[듀악]</mark> : 항생제 복합제이므로 장기 유지용으로 쓰지 않음
   * <mark style="color:blue;">\[윈레비]</mark> : 임신 중 사용하지 않음; 1회 최대 약 1 g 1일 2회, 조제 후 180일 또는 첫 개봉 후 1개월 중 빠른 날짜에 폐기
   * <mark style="color:blue;">\[클리어틴2%]</mark> : 당뇨병·혈액순환장애, 자극되거나 감염된 피부에는 사용하지 않음
-* **경구 항생제** (doxycycline 등) - 충분한 물과 함께 복용하고 30분 이상 눕지 않음; 철분제, 칼슘·마그네슘 함유 제산제와 최소 2\~3시간 간격; 광과민 주의
+* **경구 항생제** (doxycycline <mark style="color:blue;">\[모노신]</mark> 등) - 충분한 물과 함께 복용하고 30분 이상 눕지 않음; 철분제, 칼슘·마그네슘 함유 제산제와 최소 2\~3시간 간격; 광과민 주의
   * doxycycline·<mark style="color:blue;">\[미노씬]</mark>은 12세 미만 금기, 임신·수유·신장질환·간질환 확인; 12주 후 재평가하고 임의로 연장하거나 국소 항생제만으로 유지하지 않음
-* **isotretinoin** - **임신 예방** : 복용 1개월 전부터 종료 후 최소 1개월까지 상보적인 두 가지 피임법; 치료 전 두 번, 치료 중 매월 임신검사, 종료 후 5주까지 검사·상담; 임신이 의심되면 즉시 중단하고 내원
+* **spironolactone** <mark style="color:blue;">\[알닥톤]</mark> - 허가 외 사용임을 설명; 임신 중 금기, 피임 확인; 칼륨·신기능 검사
+* **isotretinoin** <mark style="color:blue;">\[이소티논]</mark> - **임신 예방** : 복용 1개월 전부터 종료 후 최소 1개월까지 상보적인 두 가지 피임법; 치료 전 두 번, 치료 중 매월 임신검사, 종료 후 5주까지 검사·상담; 임신이 의심되면 즉시 중단하고 내원
   * 복용 중 및 종료 후 최소 1개월간 헌혈 금지, 다른 사람에게 나누어 주지 않음
   * tetracycline계 항생제·비타민 A 보충제 병용 금지; 복용 중 및 종료 후 5\~6개월간 박피·레이저·왁스제모를 피함
   * 입술·피부·눈 건조에 보습제·인공눈물 준비; 우울감 발생·악화는 중단하고 바로 연락; 심한 두통·시력장애·구토, 심한 복통·출혈성 설사는 즉시 알림

@@ -352,7 +352,7 @@ flowchart TD
 * L23.5에는 고무·플라스틱·시멘트 등에 의한 알레르기성 접촉피부염이 포함됨. 고무 첨가제 ACD와 latex 즉시형 접촉두드러기는 별개로 판단
 * 광독성/광알레르기·광접촉피부염은 원인과 임상형에 맞게 L56.0·L56.1·L56.2 등을 검토하며 일괄 L23.9로 분류하지 않음
 * 음식·약물의 **섭취 후 발생한 전신 발진**은 피부 접촉에 의한 코드와 구분하여 L27 등 관련 분류를 별도로 검토
-* 대조 자료: 저장된 **KCD9_251216(6).xlsx**, 「상병분류기호(전체)」·「상병분류기호(완전코드)」. 영문 ICD-10-CM 명칭·코드를 국내 정식 명칭 대신 사용하지 않음
+* 영문 ICD-10-CM 명칭·코드를 국내 정식 명칭 대신 사용하지 않음
 
 ***
 
@@ -363,33 +363,31 @@ flowchart TD
 > **처방례 1. 경증 국소 자극 접촉피부염**
 >
 > ```
-> 하티손로션2.5%(hydrocortisone)　잘 흔들어 환부에 얇게 도포  qd~bid ×5~7일
-> 지르텍 10 ㎎/T　1T  qd(취침 전)  prn - 의미 있는 가려움이 있는 경우
+> 하티손로션 2.5%  잘 흔들어 환부에 얇게  qd~bid × 5~7일
+> 지르텍정 10 ㎎/T  1T  qd  취침 전, 가려움이 있을 때
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">하티손로션 2.5%</mark>](https://www.health.kr/drug/A11AOOOOO4638) · [<mark style="color:blue;">지르텍 10 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB2527)
+> 약제 정보: [<mark style="color:blue;">하티손로션 2.5%</mark>](https://www.health.kr/drug/A11AOOOOO4638) · [<mark style="color:blue;">지르텍정 10 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB2527)
 >
 > _✽경증 자극 접촉피부염은 원인 회피 및 보습만으로도 호전되는 경우가 많으며, 저역가 국소 스테로이드는 단기간만 사용_
 
 > **처방례 2. 손·몸통의 중등도 접촉피부염**
 >
 > ```
-> 모리코트크림 0.1%(mometasone furoate)　환부에 얇게 도포  qd  ×1~2주
-> 가려움이 의미 있으면 지르텍 10 ㎎/T　1T  qd(취침 전)  prn
-> 야간 소양증·수면장애가 주증상이면 위 항히스타민제 대신
-> 아디팜 10 ㎎/T　1~2T  hs  prn  단기간
+> 모리코트크림 0.1%  환부에 얇게  qd × 1~2주
+> 지르텍정 10 ㎎/T  1T  qd  취침 전, 가려움이 있을 때
+> 또는 아디팜정 10 ㎎/T  1~2T  hs  필요시, 단기간  (야간 가려움·수면장애가 심할 때 지르텍정 대신)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">모리코트크림 0.1%</mark>](https://www.health.kr/drug/A11AOOOOO0860) · [<mark style="color:blue;">지르텍 10 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB2527) · [<mark style="color:blue;">아디팜 10 ㎎</mark>](https://www.health.kr/drug/A11AFFFFF0070)
+> 약제 정보: [<mark style="color:blue;">모리코트크림 0.1%</mark>](https://www.health.kr/drug/A11AOOOOO0860) · [<mark style="color:blue;">지르텍정 10 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB2527) · [<mark style="color:blue;">아디팜정 10 ㎎</mark>](https://www.health.kr/drug/A11AFFFFF0070)
 >
 > _✽성인의 손·몸통 병변 예이며 얼굴·눈꺼풀 처방으로 적용하지 않음. 모리코트크림은 하루 1회이며 밀봉붕대법을 삼감. Cetirizine은 의미 있는 가려움에 선택적으로 추가하는 예시이며, 지르텍정의 “습진·피부염에서 하이드로코티손 외용제 병용” 허가 조건과 모메타손 병용을 동일하게 기술하지 않음. 습윤 작업 관련이면 보호장갑·보습 등 비약물 조치를 함께 교육; 반응이 불충분하거나 초기부터 ACD·직업성 피부염이 강하게 의심되면 patch test 의뢰를 고려_
 
 > **처방례 3. 안면·눈꺼풀 등 얇은 피부 부위 접촉피부염**
 >
 > ```
-> 하티손로션1%(hydrocortisone)　잘 흔들어 환부에 얇게 도포  qd  ×5~7일
-> 반복 병변에서 선택적으로 프로토픽연고 0.1%(tacrolimus)
-> 환부에 얇게 도포  bid  (성인 steroid-sparing 요법, 접촉피부염에는 허가 외)
+> 하티손로션 1%  잘 흔들어 환부에 얇게  qd × 5~7일
+> 또는 프로토픽연고 0.1%  환부에 얇게  bid  (반복 병변, 성인, 허가 외)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">하티손로션 1%</mark>](https://www.health.kr/drug/A11AOOOOO4636) · [<mark style="color:blue;">프로토픽연고 0.1%</mark>](https://www.health.kr/drug/A11AJJJJJ0725)
@@ -399,8 +397,7 @@ flowchart TD
 > **처방례 4. 이차 세균감염이 동반된 접촉피부염**
 >
 > ```
-> 에스로반연고 2%(mupirocin)　환부에  bid~tid  ×7일
-> 기저 피부염의 항염 치료는 감염 범위·중증도를 평가하여 국소 스테로이드 병행 고려
+> 에스로반연고 2%  환부에 얇게  bid~tid × 7일
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">에스로반연고 2%</mark>](https://www.health.kr/drug/A11A2190A0223)
@@ -410,27 +407,26 @@ flowchart TD
 > **처방례 5. 중증 광범위 ACD/옻 피부염**
 >
 > ```
-> Prednisolone 0.5~1 ㎎/㎏/d로 시작 (통상 최대 40~60 ㎎/d 범위)
-> 중증 옻 피부염은 임상 반응에 따라 총 14~21일에 걸쳐 치료·감량
-> 다른 중증 ACD는 반응과 노출 제거 여부에 따라 기간을 개별화
-> 병변 부위에 맞는 국소 스테로이드 병용
-> 야간 소양증 심하면 아디팜 10 ㎎/T　1~2T  hs  prn  단기간 고려
+> 소론도정 5 ㎎/T  6~8T(30~40 ㎎)  qd  아침 식후  (60 ㎏ 예; 옻 피부염은 총 14~21일에 걸쳐 감량)
+> 아디팜정 10 ㎎/T  1~2T  hs  필요시, 단기간  (야간 가려움이 심할 때)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">아디팜 10 ㎎</mark>](https://www.health.kr/drug/A11AFFFFF0070)
+> 약제 정보: [<mark style="color:blue;">소론도정 5 ㎎</mark>](https://www.health.kr/drug/A11A4290B0015) · [<mark style="color:blue;">아디팜정 10 ㎎</mark>](https://www.health.kr/drug/A11AFFFFF0070)
 >
-> _✽중증 Toxicodendron 피부염에서 짧은 투여 후 재악화를 줄이기 위한 처방 예. 모든 ACD에 14\~21일 투여를 적용하지 않으며, 최적 기간에 대한 고품질 비교근거는 제한적임_
+> _✽0.5\~1 ㎎/㎏/d(통상 최대 40\~60 ㎎/d 범위)로 시작하고, 다른 중증 ACD는 반응과 노출 제거 여부에 따라 기간을 정함. 병변 부위에 맞는 국소 스테로이드를 병용함. 중증 Toxicodendron 피부염에서 짧은 투여 후 재악화를 줄이기 위한 처방 예. 모든 ACD에 14\~21일 투여를 적용하지 않으며, 최적 기간에 대한 고품질 비교근거는 제한적임_
 
 ***
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
 * **원인 회피** - 국소 치료만으로는 재노출 시 재발; 노출력을 바탕으로 구체적 회피 대상(성분명·제품명) 안내; patch test 양성 결과지를 보관하고 구매 시 성분표 확인
-* **국소 스테로이드** - 처방된 역가와 기간을 초과하지 않음; <mark style="color:blue;">\[하티손로션]</mark>은 잘 흔들어 7일 이내, 호전이 없으면 재평가
+* **국소 스테로이드** - 처방된 역가와 기간을 초과하지 않음; <mark style="color:blue;">\[하티손로션]</mark>은 잘 흔들어 7일 이내, 호전이 없으면 재평가; <mark style="color:blue;">\[모리코트크림]</mark>은 1일 1회
   * 얼굴·눈꺼풀·간찰부는 저역가만 짧게 사용(피부 위축, 모세혈관확장, 스테로이드 여드름 위험); 손바닥·발바닥은 상대적으로 고역가가 필요할 수 있음
-* **tacrolimus, pimecrolimus** - 초기 화끈거림·따가움은 대개 며칠 사용하면서 감소함을 설명하여 임의 중단을 줄임
-* **항히스타민제** - 가려움 완화의 보조요법으로 피부염 자체를 치료하지 않음; 진정성 제제는 운전·기계조작·낙상(특히 고령자) 주의
-  * hydroxyzine은 임신 가능성·수유, QT 연장 약물 병용 확인; 심계항진·실신은 중단하고 즉시 평가
+* **tacrolimus** <mark style="color:blue;">\[프로토픽연고]</mark>**, pimecrolimus** - 초기 화끈거림·따가움은 대개 며칠 사용하면서 감소함을 설명하여 임의 중단을 줄임
+* **항히스타민제** <mark style="color:blue;">\[지르텍]</mark> - 가려움 완화의 보조요법으로 피부염 자체를 치료하지 않음; 진정성 제제는 운전·기계조작·낙상(특히 고령자) 주의
+  * hydroxyzine <mark style="color:blue;">\[아디팜]</mark> : 임신·임신 가능성·수유, QT 연장 위험이 있으면 금기; 심계항진·실신은 중단하고 즉시 평가
+* **prednisolone** <mark style="color:blue;">\[소론도]</mark> - 아침 식후 복용, 감량 일정 준수; 당뇨병·고혈압·위궤양·감염 확인
+* **mupirocin** <mark style="color:blue;">\[에스로반연고]</mark> - 감염이 명확한 부위에만 단기간 도포; 신질환·임신·수유 중 금기
 * **재진 기준**
   * 노출 직후 호흡곤란·목 부종·실신(두드러기가 없어도 해당), 통증성 물집·움푹 팬 상처의 급속한 확산, 넓은 피부 벗겨짐·입안 물집은 즉시 응급 평가
   * 화농, 발열, 통증 악화, 빠르게 번지는 홍반은 당일 평가
@@ -458,6 +454,7 @@ flowchart TD
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
 * [EMA. Protopic product information](https://www.ema.europa.eu/en/medicines/human/EPAR/protopic). 보습제 도포 간격 등 국외 복약지도 참고자료.
 * [EMA. Ketoprofen topical - referral](https://www.ema.europa.eu/en/medicines/human/referrals/ketoprofen-topical). 사용 중·중단 후 2주 광보호 등 국외 안전성 자료.
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 

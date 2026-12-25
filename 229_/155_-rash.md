@@ -204,7 +204,6 @@ _<mark style="color:$info;">Ref. [NICE CG57: Atopic eczema](https://www.nice.org
 * R21 발진 및 기타 비특이성 피부발진 Rash and other nonspecific skin eruption
   * 원인 질환이 아직 확인되지 않은 비특이적 발진에 사용함. 원인이 확인되면 해당 질환의 코드를 적용함.
 
-_<mark style="color:$info;">확인 자료: 저장된 KCD9_251216(6).xlsx의 「상병분류기호(전체)」 및 「상병분류기호(완전코드)」 시트와 대조함. R21의 코드·한글명·영문명 및 완전코드 수록을 확인함.</mark>_
 
 ***
 
@@ -252,7 +251,7 @@ _<mark style="color:$info;">확인 자료: 저장된 KCD9_251216(6).xlsx의 「�
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
-* 저장된 KCD9_251216(6).xlsx - R21의 공식 코드·명칭 및 완전코드 수록 여부를 직접 대조함.
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
