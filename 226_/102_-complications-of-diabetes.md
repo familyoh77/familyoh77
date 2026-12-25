@@ -450,7 +450,7 @@ graph TD
 * 약물 치료의 목적은 증상 완화이며, 진행된 신경 손상을 되돌리거나 신경병증의 경과를 바꾸지는 못함
 * 초기 약물 : gabapentinoid(pregabalin, gabapentin), SNRI(duloxetine), TCA 등에서 동반 질환, 부작용, 비용에 따라 선택 (☞ [통증](../220_/001_-pain.md))
 * Gabapentinoid : 저용량으로 시작하여 신기능에 맞추어 증량. 어지럼, 졸음, 부종, 낙상에 주의
-* Duloxetine : 오심을 줄이기 위해 30 ㎎ qd로 시작하여 보통 1주 후 60 ㎎ qd로 증량
+* Duloxetine : 구역을 줄이기 위해 30 ㎎ qd로 시작하여 보통 1주 후 60 ㎎ qd로 증량
   * 금기 : 간질환, CrCl ＜30 또는 투석, MAO 억제제 병용, 조절되지 않는 협우각 녹내장, 조절되지 않는 고혈압
 * TCA : 항콜린·심장 부작용으로 ≥65세, 전립선 비대, 녹내장, 심혈관질환에서 신중 사용
 * 병용요법 : 적절한 용량·기간에도 부분 반응이면 서로 다른 기전의 약제(gabapentinoid + SNRI 또는 TCA) 병용 고려
@@ -539,7 +539,7 @@ graph TD
 * 10년 누적 발생률 : T1DM 5.2%, T2DM 1%
 * 위험인자 : T1DM, 여성, 긴 유병기간
 * 혈당이 조절되어도 지속될 수 있음
-* 임상 양상 : 조기/지속 포만감, 오심, 복부 팽만, (수 시간 후 소화 안 된 음식물) 구토 → 장기 지속 시 저체중·영양실조
+* 임상 양상 : 조기/지속 포만감, 구역, 복부 팽만, (수 시간 후 소화 안 된 음식물) 구토 → 장기 지속 시 저체중·영양실조
 * 음식 흡수와 식사 인슐린 작용 시점이 어긋나 식후 초기 저혈당과 뒤늦은 고혈당이 반복될 수 있음
 * GLP-1 RA 투여 후 위마비 증상이 드러날 수 있음
 
@@ -569,7 +569,7 @@ graph TD
     * 추체외로 증상, 지연성 운동장애에 주의. 파킨슨병, 뇌전증, 지연성 운동장애 병력은 금기
   * domperidone : 구역·구토에 단기간 사용. QT 연장, 심장질환, 전해질 이상, 상호작용을 평가. metoclopramide 또는 ondansetron과 병용 금기
   * erythromycin : 허가 외 사용. 빠른 내성(tachyphylaxis)으로 단기간만 효과가 있으며 QT 연장과 상호작용에 주의
-* Antiemetics : ondansetron 등으로 오심·구토 완화를 고려(허가 외 사용). 위배출을 개선하지는 않음
+* Antiemetics : ondansetron 등으로 구역·구토 완화를 고려(허가 외 사용). 위배출을 개선하지는 않음
 * 영양 유지가 어렵거나 반복 입원이 필요하면 소화기·영양팀에 의뢰하여 경장영양, 선택적 내시경/수술 치료를 검토. 유문 보툴리눔 독소 주사는 일상적으로 권하지 않음
 
 ***
@@ -753,32 +753,32 @@ graph TD
 > 리리카캡슐 75 ㎎/C  1C  bid  (1일 150 ㎎)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">리리카캡슐 75 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO8537) (pregabalin)
+> 약제 정보: [<mark style="color:blue;">리리카캡슐 75 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO8537)
 >
 > _✽CrCl ≥60인 성인의 시작 용량. 졸음·어지럼 위험이 크면 75 ㎎ hs 등 더 낮은 용량으로 시작. 3\~7일 후 반응과 내약성에 따라 300 ㎎/d까지 증량하며 통상 150\~300 ㎎/d로 유지. CrCl 30\~＜60은 75 ㎎/d, 15\~＜30은 25\~50 ㎎/d로 시작. 초기 부작용은 조기에 확인하고, 효과는 적절한 용량·기간의 치료 후 평가._
 
 > **처방례 2. 당뇨병말초신경병증 - 통증 중등도 (SNRI 선택)**
 >
 > ```
-> 드록틴캡슐 30 ㎎/C  1C  qd  (보통 1주 후 60 ㎎으로 증량)
+> 드록틴캡슐 30 ㎎/C  1C  qd × 1주
+> → 드록틴캡슐 60 ㎎/C  1C  qd
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">드록틴캡슐 30 ㎎</mark>](https://www.health.kr/drug/2014052800008) · [<mark style="color:blue;">드록틴캡슐 60 ㎎</mark>](https://www.health.kr/drug/2014051500004) (duloxetine)
+> 약제 정보: [<mark style="color:blue;">드록틴캡슐 30 ㎎</mark>](https://www.health.kr/drug/2014052800008) · [<mark style="color:blue;">드록틴캡슐 60 ㎎</mark>](https://www.health.kr/drug/2014051500004)
 >
-> _✽초기 오심을 줄이기 위해 30 ㎎ qd로 시작. 60 ㎎/d를 초과해도 추가 이득은 확립되지 않음. 간질환, CrCl ＜30, 투석은 금기. 우울·불안 동반 시 추가 이점._
+> _✽초기 구역을 줄이기 위해 30 ㎎ qd로 시작. 60 ㎎/d를 초과해도 추가 이득은 확립되지 않음. 간질환, CrCl ＜30, 투석은 금기. 우울·불안 동반 시 추가 이점._
 
 > **처방례 3. T2DM+CKD - 최대내약 ACEI/ARB 사용 중 알부민뇨 지속, eGFR 45\~＜60, K ≤4.8인 경우**
 >
 > ```
-> 다파엔정 10 ㎎/T                 1T  qd  (식사 무관)
-> 케렌디아정 10 ㎎/T               1T  qd  (식사 무관)
+> 다파엔정 10 ㎎/T  1T  qd  (식사 무관)
+> 케렌디아정 10 ㎎/T  1T  qd  (식사 무관)
 > 다이아벡스엑스알서방정 1,000 ㎎/T  1T  qd  석식과 함께 (기존 복용 유지)
-> ACEI 또는 ARB                    기존 최대내약 용량 유지 (두 계열 병용 금지)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">다파엔정 10 ㎎</mark>](https://www.health.kr/drug/2023013100015) (dapagliflozin) · [<mark style="color:blue;">케렌디아정 10 ㎎</mark>](https://www.health.kr/drug/2022051100011) (finerenone) · [<mark style="color:blue;">다이아벡스엑스알서방정 1,000 ㎎</mark>](https://www.health.kr/drug/2010031900002) (metformin)
+> 약제 정보: [<mark style="color:blue;">다파엔정 10 ㎎</mark>](https://www.health.kr/drug/2023013100015) · [<mark style="color:blue;">케렌디아정 10 ㎎</mark>](https://www.health.kr/drug/2022051100011) · [<mark style="color:blue;">다이아벡스엑스알서방정 1,000 ㎎</mark>](https://www.health.kr/drug/2010031900002)
 >
-> _✽eGFR 45\~＜60이므로 finerenone은 10 ㎎으로 시작(eGFR ≥60은 20 ㎎), metformin 서방정은 최대 1,000 ㎎/d이며 eGFR ＜45로 낮아지면 중단. Finerenone 시작·증량 4주 후 K·eGFR 확인, 이후 정기 추적; K ＞5.5 또는 eGFR ＜15이면 중단. SGLT2i와 finerenone의 동시 시작은 uACR ≥100, eGFR 30\~90에서 고려. Finerenone 급여는 uACR ＞300 ㎎/g(또는 요시험지봉 ≥1+) 및 eGFR 25\~＜75에서 인정됨._
+> _✽사용 중인 ACEI 또는 ARB는 최대내약 용량으로 유지하고 두 계열을 병용하지 않음. eGFR 45\~＜60이므로 finerenone은 10 ㎎으로 시작(eGFR ≥60은 20 ㎎), metformin 서방정은 최대 1,000 ㎎/d이며 eGFR ＜45로 낮아지면 중단. Finerenone 시작·증량 4주 후 K·eGFR 확인, 이후 정기 추적; K ＞5.5 또는 eGFR ＜15이면 중단. SGLT2i와 finerenone의 동시 시작은 uACR ≥100, eGFR 30\~90에서 고려. Finerenone 급여는 uACR ＞300 ㎎/g(또는 요시험지봉 ≥1+) 및 eGFR 25\~＜75에서 인정됨._
 
 > **처방례 4. T2DM+CKD - 신장 이득이 입증된 GLP-1 RA 추가**
 >
@@ -787,9 +787,9 @@ graph TD
 > 이후 0.5 ㎎  주 1회로 증량, 최소 4주 후 1 ㎎  주 1회
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">오젬픽프리필드펜 1.5 ㎖(1.34 ㎎/㎖)</mark>](https://www.health.kr/drug/2022042900013) · [<mark style="color:blue;">오젬픽프리필드펜 3 ㎖</mark>](https://www.health.kr/drug/2026012800015) (semaglutide)
+> 약제 정보: [<mark style="color:blue;">오젬픽프리필드펜 1.5 ㎖(1.34 ㎎/㎖)</mark>](https://www.health.kr/drug/2022042900013) · [<mark style="color:blue;">오젬픽프리필드펜 3 ㎖</mark>](https://www.health.kr/drug/2026012800015)
 >
-> _✽FLOW에서 신장 복합 결과와 심혈관 사망 감소가 확인된 용량은 1 ㎎/주이며, 0.25 ㎎은 유지 용량이 아님. 갑상선 수질암의 개인력·가족력, 다발성 내분비종양증 2형(MEN 2), T1DM은 금기. 시작 전 망막병증 상태를 확인. SGLT2i와 병용할 수 있으며, eGFR ＜20으로 낮아졌다는 이유만으로 기존 SGLT2i를 중단하지 않음. 급여는 개별 고시의 선행 요법, A1C, 병용 조건을 충족해야 하며 CKD 동반만으로는 인정되지 않음. 급여 범위를 벗어난 T2DM에는 비급여나 전액 본인부담으로도 인정되지 않으므로, 투여 전 급여 기준 충족 여부를 확인._
+> _✽FLOW에서 신장 복합 결과와 심혈관 사망 감소가 확인된 용량은 1 ㎎/주이며, 0.25 ㎎은 유지 용량이 아님. 갑상선 수질암의 개인력·가족력, 다발내분비샘종양 2형(MEN2), T1DM은 금기. 시작 전 망막병증 상태를 확인. SGLT2i와 병용할 수 있으며, eGFR ＜20으로 낮아졌다는 이유만으로 기존 SGLT2i를 중단하지 않음. 급여는 개별 고시의 선행 요법, A1C, 병용 조건을 충족해야 하며 CKD 동반만으로는 인정되지 않음. 급여 범위를 벗어난 T2DM에는 비급여나 전액 본인부담으로도 인정되지 않으므로, 투여 전 급여 기준 충족 여부를 확인._
 
 > **처방례 5. 당뇨병망막병증 - 도베실레이트의 선택적 보조 사용**
 >
@@ -797,7 +797,7 @@ graph TD
 > 일성독시움정 250 ㎎/T  2T  bid  식후
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">일성독시움정 250 ㎎</mark>](https://www.health.kr/drug/A11A1130A0224) (calcium dobesilate)
+> 약제 정보: [<mark style="color:blue;">일성독시움정 250 ㎎</mark>](https://www.health.kr/drug/A11A1130A0224)
 >
 > _✽용량 범위(500\~1,000 ㎎/d)의 상한 예시. 표준 안과 치료를 대체하지 않으며, DME 예방 효과는 입증되지 않음. 신부전 시 주의하며, 드문 무과립구증 관련 발열, 인후통, 구강 감염이 생기면 중단 후 CBC 등 평가._
 
@@ -807,12 +807,13 @@ graph TD
 
 ### <mark style="color:$success;">핵심 복약 지도</mark> <a href="#medication-counseling" id="medication-counseling"></a>
 
-* **pregabalin·gabapentin** - 초기 졸음·어지럼 가능, 운전·기계 조작 주의; 갑자기 끊지 말고 상담 후 감량
-* **duloxetine** - 초기 메스꺼움은 대개 1\~2주 내 호전; 급격히 끊으면 금단증상 가능, 천천히 감량
-* **finerenone** - 고칼륨혈증 위험, 정기 혈액 검사 필수; 자몽·자몽 주스를 피하고 칼륨 보충제, 칼륨 함유 소금 대체품, 새 약은 복용 전 상의
-* **SGLT2i** - 혈당이 높지 않아도 구역·구토, 복통, 심한 피로, 호흡곤란이 있으면 중단하고 즉시 내원(정상혈당 DKA 가능); 금식·탈수·급성 중증질환 시 보류, 계획 수술 전 중단 일정 확인; 극저탄수화물식·케톤식을 피함; 소변량 증가, 생식기 진균감염 주의
-* **semaglutide** - 초기 메스꺼움·구토는 천천히 증량하면 줄어듦; 갑작스러운 시력 저하 시 투여를 멈추고 즉시 안과 진료; 지속되는 심한 복통(췌장염 의심), 반복 구토·탈수 시 중단하고 즉시 연락
-* **calcium dobesilate** - 발열, 인후통, 입안 염증이 생기면 복용을 중단하고 내원
+* **pregabalin** <mark style="color:blue;">\[리리카]</mark>**·gabapentin** - 초기 졸음·어지럼 가능, 운전·기계 조작 주의; 갑자기 끊지 말고 상담 후 감량
+* **duloxetine** <mark style="color:blue;">\[드록틴]</mark> - 간질환, CrCl ＜30은 금기; 초기 구역은 대개 1\~2주 내 호전; 급격히 끊으면 금단증상 가능, 천천히 감량
+* **finerenone** <mark style="color:blue;">\[케렌디아]</mark> - itraconazole, clarithromycin 등 강한 CYP3A4 억제제 병용 금기; 고칼륨혈증 위험, 정기 혈액 검사 필수; 자몽·자몽 주스를 피하고 칼륨 보충제, 칼륨 함유 소금 대체품, 새 약은 복용 전 상의
+* **SGLT2i** <mark style="color:blue;">\[다파엔]</mark> 등 - 혈당이 높지 않아도 구역·구토, 복통, 심한 피로, 호흡곤란이 있으면 중단하고 즉시 내원(정상혈당 DKA 가능); 금식·탈수·급성 중증질환 시 보류, 계획 수술 전 중단 일정 확인; 극저탄수화물식·케톤식을 피함; 소변량 증가, 생식기 진균감염 주의
+* **metformin** <mark style="color:blue;">\[다이아벡스]</mark> - 식사와 함께 복용; eGFR ＜45이면 중단; 구토·설사·탈수 시 보류하고 연락
+* **semaglutide** <mark style="color:blue;">\[오젬픽]</mark> - 갑상선 수질암·MEN2의 개인력·가족력은 금기; 초기 구역·구토는 천천히 증량하면 줄어듦; 갑작스러운 시력 저하 시 투여를 멈추고 즉시 안과 진료; 지속되는 심한 복통(췌장염 의심), 반복 구토·탈수 시 중단하고 즉시 연락
+* **calcium dobesilate** <mark style="color:blue;">\[일성독시움]</mark> - 발열, 인후통, 입안 염증이 생기면 복용을 중단하고 내원
 
 ***
 

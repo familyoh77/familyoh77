@@ -447,9 +447,9 @@ flowchart TD
 * 약제별 상세 (☞ [항우울제, 항불안제](../231_/213_-antidepressants-and-anxiolytics.md))
 * paroxetine : 7.5\~25 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">세로자트</mark>](https://www.health.kr/drug/A11ACCCCC0411)<mark style="color:blue;">]</mark> (✽미국에서 VMS에 승인된 제제는 paroxetine mesylate 7.5 ㎎; 국내 제제의 VMS 치료는 허가 외 사용)
 * venlafaxine 서방형 : 37.5 ㎎/d ×1주 후 통상 75 ㎎/d; VMS만을 위해 고용량을 일률적으로 사용하지 않으며 혈압·중단 증상에 주의 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">이팩사</mark>](https://www.health.kr/drug/A11ADDDDD0700)<mark style="color:blue;">]</mark>
-* desvenlafaxine : 시작 25\~50 ㎎/d, VMS 연구 용량 통상 [100](https://www.health.kr/drug/2014020700003)\~150 ㎎/d; 오심·혈압·신기능·제품별 함량을 고려 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">프리스틱</mark>](https://www.health.kr/drug/2014020700002)<mark style="color:blue;">]</mark>
+* desvenlafaxine : 시작 25\~50 ㎎/d, VMS 연구 용량 통상 [100](https://www.health.kr/drug/2014020700003)\~150 ㎎/d; 구역·혈압·신기능·제품별 함량을 고려 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">프리스틱</mark>](https://www.health.kr/drug/2014020700002)<mark style="color:blue;">]</mark>
 * escitalopram : 10(시작)\~20 ㎎/d; 민감·고령 환자는 5 ㎎/d 시작, 고령자 최대 10 ㎎/d(QT 연장에 대한 유럽 규제 권고 반영) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">렉사프로</mark>](https://www.health.kr/drug/A11AOOOOO5474)<mark style="color:blue;">]</mark>
-* SSRI/SNRI 공통 : 오심, 성 기능 장애, 저나트륨혈증·출혈 위험, 세로토닌성 약물 상호작용에 주의. 효과·내약성을 보고 조정하고 중단 시 서서히 감량
+* SSRI/SNRI 공통 : 구역, 성 기능 장애, 저나트륨혈증·출혈 위험, 세로토닌성 약물 상호작용에 주의. 효과·내약성을 보고 조정하고 중단 시 서서히 감량
 * tamoxifen 병용 시 강한 CYP2D6 억제제인 paroxetine·fluoxetine은 피하고 venlafaxine·escitalopram 등 고려. fluoxetine은 VMS 효과도 일관되지 않아 우선 선택하지 않음
 
 #### <mark style="color:$primary;">Clonidine</mark>
@@ -570,7 +570,7 @@ flowchart TD
 > **처방례 4. GSM(질 위축)만 있는 경우 - 국소 요법**
 >
 > ```
-> 오베스틴질좌제 0.5 ㎎  1개  취침 시 질내 삽입  매일 ×3주 → 이후 주 2회 유지
+> 오베스틴질좌제 0.5 ㎎  1개  취침 시 질내 삽입  매일 × 3주 → 이후 주 2회 유지
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">오베스틴질좌제 0.5 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB2502)
@@ -580,13 +580,13 @@ flowchart TD
 > **처방례 5. HT를 사용할 수 없거나 원하지 않는 VMS - 비호르몬 요법**
 >
 > ```
-> 이팩사엑스알서방캡슐 37.5 ㎎  1C  qd  식사와 함께 ×1주
-> → 반응·내약성에 따라 75 ㎎/d로 증량
+> 이팩사엑스알서방캡슐 37.5 ㎎/C  1C  qd  식사와 함께 × 1주
+> → 이팩사엑스알서방캡슐 75 ㎎/C  1C  qd  식사와 함께  (반응·내약성에 따라)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">이팩사엑스알서방캡슐 37.5 ㎎</mark>](https://www.health.kr/drug/A11ADDDDD0700) · [<mark style="color:blue;">이팩사엑스알서방캡슐 75 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1493)
 >
-> _✽venlafaxine 서방형; VMS에는 허가 외 사용. 처방 전 혈압·신기능·병용약을 평가하고 오심·혈압 상승·중단 증상에 주의; 중단 시 감량. tamoxifen 사용자는 paroxetine·fluoxetine 대신 이 약 또는 escitalopram 등을 고려_
+> _✽venlafaxine 서방형; VMS에는 허가 외 사용. 처방 전 혈압·신기능·병용약을 평가하고 구역·혈압 상승·중단 증상에 주의; 중단 시 감량. tamoxifen 사용자는 paroxetine·fluoxetine 대신 이 약 또는 escitalopram 등을 고려_
 
 ***
 
@@ -595,10 +595,12 @@ flowchart TD
 * **자궁내막 보호** - 자궁이 있으면 전신 estrogen에 progestogen 병합; CEE/bazedoxifene(TSEC)과 저용량 질 국소 estrogen에는 통상 추가하지 않음
 * **HT 용량·재평가** - 자연 폐경은 최소 유효 용량으로 조정, POI·젊은 수술폐경은 충분한 용량 필요; 효과는 대개 수 주 이내, 3개월 후와 매년 유효성·부작용을 재평가하여 지속 여부 결정
 * **투여 경로** - 비만·흡연·혈전 위험·고중성지방혈증 평가; 경피 제형은 일부 위험이 낮을 수 있으나 전신 HT 금기가 없어지지 않음
+* **경구 HT** <mark style="color:blue;">\[페모스톤]</mark>·<mark style="color:blue;">\[프로기노바28]</mark> - 매일 같은 시간, 휴약 없이 복용; 페모스톤은 흰색 14정 후 회색 14정 순서를 지키며 주기적 출혈이 있을 수 있음
+* **tibolone** <mark style="color:blue;">\[리비알]</mark> - 매일 같은 시간에 복용; 12시간 넘게 잊었으면 건너뜀; 유방암, 원인 불명 질 출혈, 혈전색전증 병력은 금기; ≥60세는 뇌졸중 위험 확인
 * **경피 겔** - 지정된 피부에 바르고 손을 씻은 뒤 충분히 건조; 제품별 시간 동안 소아·타인과의 피부 접촉을 피하고 유방·외음부에 바르지 않음
 * **부정 출혈** - HT 시작 후 6개월 이내, 용량·제제 변경 후 3개월 이내의 소량 출혈은 흔하며 자궁내막 조직검사가 필수는 아님
   * 이 기간을 벗어난 출혈은 신속히 재내원; 초기라도 많거나 오래 지속되거나 암 위험인자가 있으면 기다리지 않고 평가
-* **venlafaxine 서방캡슐** - 음식과 함께 일정한 시간에 통째로 복용; 갑자기 중단하지 않고 감량 계획 상의; 혈압 상승·심한 어지럼은 알리고 졸리면 운전·위험 작업을 피함
+* **venlafaxine 서방캡슐** <mark style="color:blue;">\[이팩사엑스알서방]</mark> - 음식과 함께 일정한 시간에 통째로 복용; 갑자기 중단하지 않고 감량 계획 상의; 혈압 상승·심한 어지럼은 알리고 졸리면 운전·위험 작업을 피함
 * **질 국소 제형** - 초기 투여 기간과 유지 빈도가 제품마다 다르므로 같은 용법을 일괄 적용하지 않음; 증상이 지속·재발할 수 있어 유지치료와 재평가 필요, 휴약은 제품 허가사항에 따름
   * 오베스틴질좌제는 통상 매일 약 3주 후 주 2회; 프레미나질크림은 처방된 g 용량을 지키며 오베스틴질좌제의 유지법을 적용하지 않음
   * 블리셀겔은 전신 estrogen 병용을 피함; 일부 질크림은 라텍스·고무 콘돔/피임용 격막을 약화시킬 수 있음

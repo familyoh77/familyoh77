@@ -134,11 +134,15 @@
 
 * 갑상선중독발작이 임상적으로 의심되는 경우, 체온·심혈관계·중추신경계·위장관/간 증상과 유발 인자 유무를 점수화하여 위험도를 정량적으로 평가할 수 있음 <mark style="color:$info;">\[ATA 2016]</mark>
 
-<table data-search="false"><thead><tr><th width="166.66668701171875">항목</th><th width="358.09521484375">소견</th><th>점수</th></tr></thead><tbody><tr><td><strong>체온 조절 장애 (℃)</strong></td><td>37.2~37.7</td><td>5</td></tr><tr><td></td><td>37.8~38.3</td><td>10</td></tr><tr><td></td><td>38.4~38.8</td><td>15</td></tr><tr><td></td><td>38.9~39.3</td><td>20</td></tr><tr><td></td><td>39.4~39.9</td><td>25</td></tr><tr><td></td><td>≥40.0</td><td>30</td></tr><tr><td><strong>빈맥 (회/분)</strong></td><td>100~109</td><td>5</td></tr><tr><td></td><td>110~119</td><td>10</td></tr><tr><td></td><td>120~129</td><td>15</td></tr><tr><td></td><td>130~139</td><td>20</td></tr><tr><td></td><td>≥140</td><td>25</td></tr><tr><td><strong>심방세동</strong></td><td>있음</td><td>10</td></tr><tr><td><strong>심부전</strong></td><td>경증(말초부종)</td><td>5</td></tr><tr><td></td><td>중등도(기저부 수포음)</td><td>10</td></tr><tr><td></td><td>중증(폐부종)</td><td>15</td></tr><tr><td><strong>위장관·간 기능이상</strong></td><td>중등도(설사, 복통, 오심/구토)</td><td>10</td></tr><tr><td></td><td>중증(황달)</td><td>20</td></tr><tr><td><strong>중추신경계 증상</strong></td><td>경증(초조)</td><td>10</td></tr><tr><td></td><td>중등도(섬망, 정신병, 극도의 무기력)</td><td>20</td></tr><tr><td></td><td>중증(경련, 혼수)</td><td>30</td></tr><tr><td><strong>유발 인자</strong></td><td>없음</td><td>0</td></tr><tr><td></td><td>있음(감염, 수술, 요오드 노출, 외상, 임의 중단 등)</td><td>10</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="166.66668701171875">항목</th><th width="358.09521484375">소견</th><th>점수</th></tr></thead><tbody><tr><td><strong>체온 조절 장애 (℃)</strong></td><td>37.2~37.7</td><td>5</td></tr><tr><td></td><td>37.8~38.3</td><td>10</td></tr><tr><td></td><td>38.4~38.8</td><td>15</td></tr><tr><td></td><td>38.9~39.3</td><td>20</td></tr><tr><td></td><td>39.4~39.9</td><td>25</td></tr><tr><td></td><td>≥40.0</td><td>30</td></tr><tr><td><strong>빈맥 (회/분)</strong></td><td>100~109</td><td>5</td></tr><tr><td></td><td>110~119</td><td>10</td></tr><tr><td></td><td>120~129</td><td>15</td></tr><tr><td></td><td>130~139</td><td>20</td></tr><tr><td></td><td>≥140</td><td>25</td></tr><tr><td><strong>심방세동</strong></td><td>있음</td><td>10</td></tr><tr><td><strong>심부전</strong></td><td>경증(말초부종)</td><td>5</td></tr><tr><td></td><td>중등도(기저부 수포음)</td><td>10</td></tr><tr><td></td><td>중증(폐부종)</td><td>15</td></tr><tr><td><strong>위장관·간 기능이상</strong></td><td>중등도(설사, 복통, 구역/구토)</td><td>10</td></tr><tr><td></td><td>중증(황달)</td><td>20</td></tr><tr><td><strong>중추신경계 증상</strong></td><td>경증(초조)</td><td>10</td></tr><tr><td></td><td>중등도(섬망, 정신병, 극도의 무기력)</td><td>20</td></tr><tr><td></td><td>중증(경련, 혼수)</td><td>30</td></tr><tr><td><strong>유발 인자</strong></td><td>없음</td><td>0</td></tr><tr><td></td><td>있음(감염, 수술, 요오드 노출, 외상, 임의 중단 등)</td><td>10</td></tr></tbody></table>
 
 * 판정 : 총점 ≥45점 - 갑상선중독발작 강력 시사; 25\~44점 - 임박한 갑상선중독발작(impending storm) 시사; ＜25점 - 갑상선중독발작 가능성 낮음
 * 각 영역에서 해당하는 최고 점수 하나를 선택하고 합산하며, 심방세동·심부전·유발 인자는 별도로 더함(해당 소견이 없으면 0점). 패혈증 등도 높은 점수를 만들 수 있으므로 감별이 필요하며, 중추신경계 이상은 특히 중요한 임상 소견임
 * 점수와 무관하게 임상적으로 갑상선중독발작이 강력히 의심되면 지체 없이 응급 이송 및 치료를 시작할 것
+
+{% hint style="danger" %}
+**이송 전 조치** : 진단 확정을 기다리지 말고 119 신고와 상급기관 이송을 우선함. 기다리는 동안 산소 투여, 정맥로 확보, 심전도·혈압·체온 감시, 외부 냉각을 시행하고 해열에는 acetaminophen을 사용함(aspirin 금기). 저박출 심부전·쇼크에서는 β-차단제가 순환 허탈을 유발할 수 있으므로 이송 병원에서 혈역학을 평가한 뒤 투여함
+{% endhint %}
 
 ***
 
@@ -272,10 +276,10 @@ flowchart TD
 * 흔한 부작용(1\~5%) : 피부 발진, 두드러기, 관절통, 발열; 경미한 발진·가려움은 항갑상선제 중단 없이 항히스타민제로 조절 가능하나, 발진 없이 지속되는 전신 가려움은 간손상을 의심하여 LFT 확인
 * 무과립구증 : 발생률 약 0.1\~0.5%, 복용 초기 3개월에 흔하지만 이후에도 발생 가능; 인후통·발열·구강 궤양 발생 시 즉시 약을 중단하고 당일 CBC(백혈구 분획·ANC 포함) 시행. 확인되면 해당 약제를 재투여하지 않으며 다른 thionamide로 단순 교체하지 않고 전문기관에서 RAIT·수술 등 대안을 결정함 <mark style="color:$info;">\[ETA 2018]</mark>
   * ANC ＜500/㎣이면 즉시 전문기관 의뢰·입원 평가; 발열·감염이 있으면 신속히 항생제 치료
-* 간손상 : PTU는 중증 간세포 손상·급성 간부전, MMI는 담즙울체성 손상이 대표적이나 두 약제 모두 중증 손상 가능. 황달·진한 소변·회색변·복통·오심 발생 시 즉시 중단하고 당일 LFT 평가
+* 간손상 : PTU는 중증 간세포 손상·급성 간부전, MMI는 담즙울체성 손상이 대표적이나 두 약제 모두 중증 손상 가능. 황달·진한 소변·회색변·복통·구역 발생 시 즉시 중단하고 당일 LFT 평가
 
 {% hint style="danger" %}
-**Propylthiouracil 중증 간독성 경고** : PTU는 드물게 전격성 간부전을 유발할 수 있어 소아에서는 일반적으로 PTU를 회피하고 MMI를 우선 사용함. 비임신 성인도 MMI가 우선이며, 임신 16주 이전에는 PTU를 우선 고려함. 소아의 예외적 PTU 사용은 대안이 없을 때 전문기관에서 판단함. 투여 전 기초 LFT를 확인하고, 황달·진한 소변·회색변·복통·식욕부진·오심·심한 피로 또는 발진 없는 전신 가려움이 발생하면 즉시 약을 중단하고 LFT를 시행함. 무증상 환자의 정기적 LFT가 중증 간손상을 예방한다는 근거는 확립되지 않음
+**Propylthiouracil 중증 간독성 경고** : PTU는 드물게 전격성 간부전을 유발할 수 있어 소아에서는 일반적으로 PTU를 회피하고 MMI를 우선 사용함. 비임신 성인도 MMI가 우선이며, 임신 16주 이전에는 PTU를 우선 고려함. 소아의 예외적 PTU 사용은 대안이 없을 때 전문기관에서 판단함. 투여 전 기초 LFT를 확인하고, 황달·진한 소변·회색변·복통·식욕부진·구역·심한 피로 또는 발진 없는 전신 가려움이 발생하면 즉시 약을 중단하고 LFT를 시행함. 무증상 환자의 정기적 LFT가 중증 간손상을 예방한다는 근거는 확립되지 않음
 {% endhint %}
 
 * **급성췌장염(MMI)** : 의심 증상이면 즉시 중단·평가. MMI/carbimazole 관련 췌장염 병력이 있으면 MMI 재투여 금기.
@@ -315,7 +319,7 @@ flowchart TD
 #### <mark style="color:$primary;">스테로이드</mark>
 
 * 작용 : T4의 T3로의 전환 억제 (✽T3가 T4보다 3\~4배 효력이 강함)
-* 용법은 적용 상황에 따라 다름 : 중등도\~중증 활동성 Graves' orbitopathy 시 methylprednisolone IV 적용; 갑상선중독발작 시 hydrocortisone IV 투여(☞ 처방례 3); 아급성 갑상선염·AIT type 2는 아래 「원인별·동반 질환별 보완 치료」 참조
+* 용법은 적용 상황에 따라 다름 : 중등도\~중증 활동성 Graves' orbitopathy 시 methylprednisolone IV 적용; 갑상선중독발작 시 hydrocortisone IV 투여(이송 병원에서 시행); 아급성 갑상선염·AIT type 2는 아래 「원인별·동반 질환별 보완 치료」 참조
 
 #### <mark style="color:$primary;">Cholestyramine</mark>
 
@@ -524,8 +528,8 @@ flowchart TD
 > **처방례 1. MMI 30 ㎎/d가 필요한 성인 Graves병 (초기 치료 예)**
 >
 > ```
-> 부광메티마졸정 5 ㎎/T  6T　#3
-> 인데놀정 10 ㎎/T  3T　#3
+> 부광메티마졸정 5 ㎎/T  6T  #3
+> 인데놀정 10 ㎎/T  3T  #3
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">부광메티마졸정 5 ㎎</mark>](https://www.health.kr/drug/A11A1310A0130) · [<mark style="color:blue;">인데놀정 10 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB0903)
@@ -535,36 +539,22 @@ flowchart TD
 > **처방례 2. PTU가 필요한 임신 16주 이전 Graves병 (초기 치료 예)**
 >
 > ```
-> 안티로이드정 50 ㎎/T  6T　#3
+> 안티로이드정 50 ㎎/T  6T  #3
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">안티로이드정 50 ㎎</mark>](https://www.health.kr/drug/A11A1310A0133)
 >
 > _✽임부의 허가 시작 용량은 150\~300 ㎎/d, 3\~4회 분할; 이 예는 상단 용량이므로 경증에 일률 적용하지 않음. 용량은 질환 중증도와 free T4에 따라 최소 유효 용량으로 조절; 비임신 성인에서는 경미한 MMI 불내성 등 선택된 경우에 고려; 무과립구증·중증 알레르기 반응 후 단순 대체하지 않으며 중증 간손상 후에도 전문의가 대안을 판단; 투여 전 기초 LFT를 확인하고 간독성 의심 증상 발생 시 즉시 중단·검사_
 
-> **처방례 3. 갑상선중독발작 의심 시 상급기관 이송 전 초기 처치**
->
-> ```
-> 즉시 응급의료체계 활성화 및 상급기관 이송
-> 산소·정맥로·심전도·혈압·체온 감시, 외부 냉각 및 acetaminophen 해열(aspirin 금기)
-> 하이드로코르티손 100 ㎎ 정맥 투여 고려
-> ```
->
-> _✽진단 확정을 기다리지 말고 이송하는 것이 최우선. 심부전·쇼크·저박출 상태에서는 β-차단제가 순환 허탈을 유발할 수 있어 일률적인 고용량 propranolol 선투여를 피하고, 혈역학을 평가한 뒤 중환자 감시하에 단시간 작용 esmolol 등으로 신중히 적정함. 고용량 항갑상선제와 그 1시간 이후 요오드제 등 정규 치료는 응급실·중환자실에서 시행_
-
-**참고 : 입원 후 갑상선중독발작 단계별 표준 치료 (교육용 요약)**
-
-<table><thead><tr><th width="140">단계</th><th width="180">약제</th><th>목적·비고</th></tr></thead><tbody><tr><td><strong>1. 교감신경 항진 억제</strong></td><td>혈역학 평가 후 β-차단제 선택·적정</td><td>안정 환자는 propranolol 등을 사용; 저박출 심부전·쇼크에서는 순환 허탈 위험으로 일률적 고용량 투여를 피하고 중환자 감시하에 단시간 작용 esmolol 등을 신중히 적정</td></tr><tr><td><strong>2. 호르몬 신규 합성 차단</strong></td><td>PTU 또는 MMI(고용량)</td><td>PTU는 T4→T3 전환 억제 효과도 있어 중증에서 선호되기도 함</td></tr><tr><td><strong>3. 호르몬 방출 차단(요오드제)</strong></td><td>SSKI 또는 Lugol 용액</td><td>항갑상선제 투여 1시간 이후 시작(먼저 투여 시 신규 합성 기질 공급 위험)</td></tr><tr><td><strong>4. 말초 전환 억제·부신 지지</strong></td><td>Hydrocortisone 정맥</td><td>T4→T3 전환 억제 및 상대적 부신기능부전 대비</td></tr><tr><td><strong>5. 유발 요인 치료·전신 관리</strong></td><td>해열·수액·감염원 치료 등</td><td>유발 인자(감염, 수술 등) 확인 및 동시 치료</td></tr><tr><td><strong>6. 불응성 중증 예</strong></td><td>Cholestyramine, 혈장교환술 고려</td><td>표준 치료에 반응 없는 중증·불응성 예에서 3차 옵션</td></tr></tbody></table>
-
 ***
 
 ### <mark style="color:$success;">핵심 복약 지도</mark> <a href="#medication-counseling" id="medication-counseling"></a>
 
-* **항갑상선제(methimazole, PTU)** - 매일 같은 시간에 복용; 임의로 용량을 조절하거나 중단하지 않음
+* **항갑상선제(methimazole** <mark style="color:blue;">\[부광메티마졸]</mark>**, PTU** <mark style="color:blue;">\[안티로이드]</mark>**)** - 매일 같은 시간에 복용; 임의로 용량을 조절하거나 중단하지 않음
   * **무과립구증** : 인후통·발열·입안 궤양 발생 시 즉시 중단하고 당일 CBC(백혈구 분획·ANC 포함); 정상 확인과 주치의 지시 전까지 재복용 금지
   * **간독성** : 황달·진한 소변·심한 피로감은 즉시 중단하고 당일 평가
   * **임신·수유** : 임신 계획·확인, 수유 중이면 즉시 알림; 변경·중단은 주치의와 결정, 수유 중 사용은 허가사항과 차이가 있음을 설명
-* **β-차단제** - 심계항진·떨림을 완화하는 보조 약제로 갑상선 기능 자체를 치료하지 않음; 갑자기 중단하면 반동성 빈맥 가능; 천식·COPD·중증 서맥 병력은 복용 전 확인
+* **β-차단제** <mark style="color:blue;">\[인데놀]</mark> - 심계항진·떨림을 완화하는 보조 약제로 갑상선 기능 자체를 치료하지 않음; 갑자기 중단하면 반동성 빈맥 가능; 천식·COPD·중증 서맥 병력은 복용 전 확인
 * **재진 기준**
   * 두근거림이 심해지거나 숨이 차면 즉시 내원; 시력·색각 저하는 즉시 응급 안과 진료
   * 새 복시·빠른 안구돌출은 신속한 안과 진료
