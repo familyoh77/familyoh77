@@ -174,7 +174,7 @@ flowchart TD
     EQ --->|"MELD 20 초과"| G["입원; 감염·HBV·출혈·신기능 등 금기 평가"]
     G --> GQ["주요 스테로이드 금기?"]
     GQ --->|"주요 금기 있음"| H["원인 치료 후 재평가; 필요시 간이식 평가"]
-    GQ --->|"금기 없음"| I["prednisolone 40 ㎎/d; IV NAC 5일 병용"]
+    GQ --->|"금기 없음"| I["입원 병원에서 스테로이드·NAC 치료"]
     I ---> J["Day 4 또는 7 Lille 평가"]
     J --> JQ["Lille 결과?"]
     JQ --->|"0.45 이하"| K["반응·안전성에 따라 계획한 치료 완료"]
@@ -281,36 +281,18 @@ flowchart TD
 
 ## <mark style="color:green;">약물 치료</mark>
 
-### <mark style="color:orange;">스테로이드 (중증 알코올 연관 간염)</mark>
+### <mark style="color:orange;">스테로이드·N-acetylcysteine (중증 알코올 연관 간염)</mark>
 
-* 적응증 : **MELD ＞20**인 중증 AH; mDF ≥32는 보조적 기준으로 사용할 수 있음. ACG 2024 기준 MELD 25\~39 범위에서 최대 이득
-* 주요 금기/보류 사유 : 조절되지 않은 감염·패혈증, 활동성 위장관 출혈, 중증 신부전/AKI, 조절되지 않는 당뇨병, 치료되지 않은 HBV 감염 등\
-  ✽ 감염·출혈·신기능 이상은 원인 치료 후 스테로이드 투여를 재평가할 수 있으나, 투여 여부는 위험-이득을 개별적으로 판단
-* 예방적 항생제 : 입원한 중증 AH 환자에게 일률적으로 투여하지 않음 <mark style="color:$info;">\[ACG 2024]</mark>
-* HBV 재활성화 예방 : 시작 전 HBsAg·total anti-HBc를 검사하고, 하나라도 양성이면 HBV DNA를 측정함. HBsAg 양성 또는 HBV DNA 검출이면 항바이러스제 예방투여를 스테로이드 시작 전 또는 동시에 시작하고, anti-HBc만 양성이면 예방투여 또는 면밀한 추적을 선택함 (☞ [B형간염](091_hbv-infection.md))
+* 의뢰 대상 : **MELD ＞20**인 중증 AH(mDF ≥32는 보조적 기준). 외래에서 투여를 시작하지 않고 위 「기본 치료」의 의뢰 기준에 따라 즉시 의뢰함
+* 의뢰할 때 전달할 정보 : 스테로이드의 주요 금기/보류 사유인 감염·패혈증, 활동성 위장관 출혈, 중증 신부전/AKI, 조절되지 않는 당뇨병, 치료되지 않은 HBV 감염 여부
+  * HBsAg·total anti-HBc 결과가 있으면 함께 전달함. HBsAg 또는 HBV DNA 양성이면 스테로이드 시작 전 또는 동시에 항바이러스제 예방투여가 필요함 (☞ [B형간염](091_hbv-infection.md))
+* 입원 치료 개요 : 감염 등 금기를 평가한 뒤 prednisolone을 최대 4주 투여하고, 보조요법으로 IV NAC(허가 외 사용)를 병용할 수 있음 <mark style="color:$info;">\[ACG 2024]</mark>
+  * 4일 또는 7일째 Lille score로 반응을 평가하여 ＞0.45(비반응)이면 스테로이드를 중단하고 조기 간이식을 평가함
+* 퇴원 후 추적 : 스테로이드 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">소론도</mark>](https://www.health.kr/drug/A11A4290B0015)<mark style="color:blue;">]</mark> 복용 중에는 입원 병원의 감량·중단 계획을 확인하고, 혈당과 감염 징후를 추적함
 
 {% hint style="danger" %}
-**스테로이드 시작 전 감염 평가 필수** : 중증 AH에서는 감염이 무증상·비전형적일 수 있으므로 병력·신체진찰·배양검사·흉부영상 등을 포함한 체계적인 감염 선별을 시행하고, 복수가 있으면 진단적 복수천자로 SBP를 평가함. 검사 범위는 임상 상태에 따라 결정하되 발열이 없다는 이유만으로 감염 선별을 생략하지 않음. 투여 중 감염 징후를 면밀히 모니터링
+**감염은 무증상·비전형적일 수 있음** : 중증 AH에서는 발열이 없어도 감염을 배제하지 않음. 스테로이드 복용 중 발열·오한·기침·복통·복부 팽만이 생기면 입원 치료 병원으로 즉시 다시 의뢰함
 {% endhint %}
-
-<table><thead><tr><th width="402.42108154296875">임상 상황</th><th align="center">prednisolone</th></tr></thead><tbody><tr><td><strong>중증 AH (MELD ＞20) + 스테로이드 금기 없음</strong></td><td align="center">✅ 고려/권장</td></tr><tr><td><strong>감염 치료 완료 후 안정화</strong></td><td align="center">⚠️ 신중 가능</td></tr><tr><td><strong>조절되지 않는 패혈증</strong></td><td align="center">❌ 보류</td></tr><tr><td><strong>활동성 GI 출혈</strong></td><td align="center">❌ 지혈 후 재평가</td></tr><tr><td><strong>중증 AKI / HRS-AKI</strong></td><td align="center">⚠️ 보류 후 원인 치료·재평가</td></tr><tr><td><strong>MELD 25~39</strong></td><td align="center">✅ 최대 이득</td></tr><tr><td><strong>MELD ＞50</strong></td><td align="center">⚠️ 이득 제한적; 위험·이득을 신중히 평가</td></tr><tr><td><strong>Lille ≤0.45 (Day 4 또는 7 반응)</strong></td><td align="center">✅ 4주 유지</td></tr><tr><td><strong>Lille ＞0.45 (비반응)</strong></td><td align="center">❌ 중단, 간이식 평가</td></tr></tbody></table>
-
-* prednisolone : 40 ㎎/d po × 4주 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">소론도</mark>](https://www.health.kr/drug/A11A4290B0015)<mark style="color:blue;">]</mark>\
-  ✽ 위 용법은 전통적인 고정용량 치료이며, Day 4 또는 7 비반응 시 조기 중단. **4주 치료를 마친 뒤** 중단·감량 방식의 우열을 확정할 근거는 제한적이므로 노출 기간·부신억제 위험·기관 프로토콜에 따라 결정
-* methylprednisolone : 32 ㎎/d IV (경구 불가 시; 반응에 따라 최대 4주) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">메치솔주</mark>](https://www.health.kr/drug/A11A0720A0501)<mark style="color:blue;">]</mark>
-* 반응 평가 : **Day 4 또는 Day 7 Lille score** 계산 → Lille ＞0.45 시 지속 이득 가능성이 낮아 **스테로이드 중단 권고**
-  * 비반응 환자는 감염 및 AKI 발생 위험이 특히 높음 - 조기 완화 치료 및 간이식 평가 병행
-
-{% hint style="info" %}
-**치료 중 감량요법의 새로운 근거 - STASH 2025** : 중증 AH 254명에서 prednisolone 40 ㎎/d 4주 유지와, 첫 주 40 ㎎/d 후 매주 10 ㎎/d씩 감량하는 40→30→20→10 ㎎/d 요법을 비교. 90일 감염 발생은 감량군 19.7% vs 고정용량군 33.1%로 감소했으며, 사망률의 유의한 차이는 확인되지 않음. 공개형 시험·환자군 등의 한계가 있어 표준 처방을 일괄 대체하지 않고 전문기관에서 선택적으로 고려. 이는 4주 치료 종료 후 감량 문제와 다름 <mark style="color:$info;">\[Am J Gastroenterol 2025]</mark>
-{% endhint %}
-
-### <mark style="color:orange;">N-acetylcysteine, NAC (중증, 스테로이드 병용)</mark>
-
-* ACG 2024는 중증 AH에서 스테로이드의 보조요법으로 **IV NAC 병용을 강하게 권고**(중등도 근거). 단기 생존 개선 근거가 있으나 장기 생존 이득은 확립되지 않았고, 학회별 권고 차이가 있음 <mark style="color:$info;">\[ACG 2024]</mark>
-* 5일 IV 투여 : 원 연구는 Day 1에 150 ㎎/㎏을 30분, 50 ㎎/㎏을 4시간, 100 ㎎/㎏을 16시간에 걸쳐 투여하고 Day 2\~5에는 100 ㎎/㎏/d를 투여함. 일부 기관의 첫 주입 1시간 방식은 원 연구와 다른 변형법임 <mark style="color:$info;">\[N Engl J Med 2011]</mark>
-* 주입 과민반응·기관지경련·저혈압 및 수액 과부하에 주의; 복수·저나트륨혈증·신기능 저하 시 희석액·총 수액량을 개별 조정
-* AH에 대한 NAC 병용은 **허가 외 사용**임. 정맥주사용 제형의 농도·투여 경로를 확인하여 병원 프로토콜에 따라 사용하며, 흡입용·경구용 제형으로 대체하지 않음
 
 ### <mark style="color:orange;">스테로이드 금기 시의 치료 방침</mark>
 
@@ -431,10 +413,6 @@ flowchart TD
   * ALD의 간경직도 컷오프와 위양성 해석
 * Crabb DW, et al. [Standard Definitions and Common Data Elements for Clinical Trials in Patients With Alcoholic Hepatitis: Recommendation From the NIAAA Alcoholic Hepatitis Consortia](https://doi.org/10.1053/j.gastro.2016.02.042). Gastroenterology 2016;150(4):785-790
   * NIAAA의 probable AH 진단 기준
-* Nguyen-Khac E, et al. [Glucocorticoids plus N-Acetylcysteine in Severe Alcoholic Hepatitis](https://doi.org/10.1056/NEJMoa1101214). N Engl J Med 2011;365(19):1781-1789
-  * NAC 주입 원법과 단기·장기 결과
-* Kulkarni AV, et al. [Infections in Standard or Tapered Dose of Prednisolone for Alcohol-Associated Hepatitis: A Randomized Trial (STASH Trial)](https://doi.org/10.14309/ajg.0000000000003416). Am J Gastroenterol 2025;120(12):2821-2831
-  * 치료 중 감량과 감염 위험
 * Gawrieh S, et al. [Randomized trial of anakinra plus zinc vs. prednisone for severe alcohol-associated hepatitis](https://pubmed.ncbi.nlm.nih.gov/38342441/). J Hepatol 2024;80(5):684-693
   * IL-1 억제제 병용과 스테로이드의 비교
 * Lee BP, et al. [Outcomes of Early Liver Transplantation for Patients With Severe Alcoholic Hepatitis](https://doi.org/10.1053/j.gastro.2018.04.009). Gastroenterology 2018;155(2):422-430
