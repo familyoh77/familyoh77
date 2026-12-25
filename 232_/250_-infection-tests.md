@@ -19,7 +19,9 @@
 * 성인 패혈증 의심 시 항생제 시작은 임상 평가로 결정하며 PCT 결과를 기다리지 않음 <mark style="color:$info;">\[SSC 2026]</mark>
 * 성인 패혈증·패혈성 쇼크에서 감염원 조절이 충분하고 적정 치료 기간이 불명확하면 PCT 추세와 임상 소견을 함께 보아 항생제 중단을 판단 <mark style="color:$info;">\[SSC 2026]</mark>
 * 생후 90일 이하 영아 발열의 위험 분류 (☞ 발열)
-* 임상적으로 의심되고 영상으로 확인된 성인 지역사회획득폐렴은 초기 PCT 수치와 관계없이 경험적 항생제를 시작 <mark style="color:$info;">\[ATS/IDSA 2019]</mark>
+* 임상적으로 의심되고 영상으로 확인된 성인 CAP에서 초기 PCT가 낮다는 이유만으로 경험적 항생제를 보류하지 않음 <mark style="color:$info;">[ATS/IDSA 2019]</mark>
+  * ATS 2025의 조건부 예외 : 동반 질환이 없는 안정적인 외래 환자에서 호흡기 바이러스 양성 및 세균 동시 감염 가능성이 낮으면 경험적 항생제를 쓰지 않을 수 있음. PCT 단독 기준이 아니며 면밀한 추적이 필요
+* 입원 CAP에서 치료 실패가 우려되면 치료 시작 3~4일 후 CRP 또는 PCT 재측정을 고려 <mark style="color:$info;">[NICE NG250]</mark>
 
 **검사 방법**
 
@@ -76,6 +78,7 @@
 * RADT : 특이도 ≥95%, 민감도는 제품에 따라 약 70\~90%
   * 양성이면 GAS 인두염으로 판단하고 항생제 치료
   * 음성 : 3세 이상 소아·청소년은 인후 배양으로 확인, 성인은 통상 배양하지 않음
+* RADT 대신 검증된 신속 분자검사를 사용할 수 있음; 소아·청소년 RADT 음성 후 확인 배양이 양성이면 접촉하여 치료할 수 있도록 결과 추적 체계를 마련
 * 검증된 고감도 NAAT가 음성이면 확인 배양을 생략할 수 있음 (제품·기관 기준에 따름)
 * 항연쇄구균 항체(ASO, anti-DNase B) : 과거 감염을 반영하므로 급성기 진단에 쓰지 않음
 
@@ -105,14 +108,15 @@
 
 <table><thead><tr><th width="300">항목</th><th>점수</th></tr></thead><tbody><tr><td><strong>발열 ＞38℃</strong></td><td>+1</td></tr><tr><td><strong>기침 없음</strong></td><td>+1</td></tr><tr><td><strong>압통이 있는 전경부 림프절 비대</strong></td><td>+1</td></tr><tr><td><strong>편도 부종 또는 삼출물</strong></td><td>+1</td></tr><tr><td><strong>나이</strong></td><td>3~14세 +1, 15~44세 0, ≥45세 −1</td></tr></tbody></table>
 
-* FeverPAIN (각 1점) : 24시간 이내 발열, 편도 삼출물, 증상 발생 3일 이내 내원, 심한 편도 염증, 기침·콧물 없음
+* FeverPAIN (A·C·G군 연쇄구균 가능성 추정; 각 1점) : 24시간 이내 발열, 편도 삼출물, 증상 발생 3일 이내 내원, 심한 편도 염증, 기침·콧물 없음
 
 **해석·절단값**
 
 * McIsaac : ≤1점 저위험, 2\~3점 중간위험, 4\~5점 고위험 <mark style="color:$info;">\[IDSA 2025]</mark>
+* IDSA의 위험 분류에서 2점은 중간위험이지만 아래 질병관리청 성인 검사 적용 기준과 동일한 의미는 아님
 * 성인(19세 이상) 국내 전략 <mark style="color:$info;">\[질병관리청 2026]</mark>
   * ＜3점 : 일반적으로 검사·항생제 없이 대증 치료
-  * ≥3점 : RADT 시행, 양성이면 항생제; 검사를 할 수 없으면 경험적 항생제 고려
+  * ≥3점 : RADT 시행(검증된 신속 NAAT 대체 가능), 양성이면 항생제; 검사를 할 수 없으면 경험적 항생제 고려
 * 밀접 접촉, 류마티스열 병력 또는 합병증 의심은 점수와 별도로 평가
 * 소아·청소년에는 성인의 '＜3점 무검사' 전략과 '검사 불가 시 경험적 치료' 전략을 그대로 적용하지 않음
 * FeverPAIN (검사 없이 쓰는 NICE 전략) : 0\~1점 항생제 없음, 2\~3점 항생제 없음 또는 지연 처방, 4\~5점 즉시 또는 지연 처방
@@ -140,10 +144,13 @@
 * 유행기의 합병증 없는 저위험 외래 환자로 결과가 처치를 바꾸지 않으면 생략할 수 있음
 * 검사법 선택 : 비중증 외래는 분자검사 또는 디지털 판독 신속항원검사, 입원·중증은 신속 분자검사 또는 RT-PCR 우선 <mark style="color:$info;">\[WHO 2024]</mark>
 
+* 입원·중증 또는 고위험 환자에서 임상적으로 항바이러스제가 필요하면 검사 결과를 기다려 치료를 지연하지 않음
+
 **검사 방법**
 
 * 키트·장비에 맞는 비강 또는 비인두 면봉 채취 - 채취 방법이 정확도에 큰 영향을 줌
 * 가능한 한 일찍 채취 - 발병 후 3\~4일 이내에 양성 가능성이 높음
+* 중증 하기도 질환에서 상기도 분자검사가 음성이어도 의심이 지속되면 하기도 검체(기관흡인액 등) 분자검사 고려; 면역저하자의 지속 감염·치료 불응 시 전문기관 내성검사 검토
 * 결과 시간 : RAT 수 분, 신속 분자검사 약 15\~30분, RT-PCR 약 45분\~수 시간
 
 **해석·절단값**
@@ -639,6 +646,36 @@
 
 ***
 
+## <mark style="color:green;">폐렴의 요항원 검사 (폐렴구균·Legionella)</mark>
+
+**언제 시행하는가**
+
+* 비중증 CAP에 일률적으로 시행하지 않음. 중증 CAP에서 폐렴구균 및 Legionella 요항원 검사 고려
+* Legionella : 여행·집단 발생 등 역학적 위험에서 검사; 중증이면 하기도 검체 배양 또는 NAAT 병행
+
+**해석**
+
+* 항생제 투여 후에도 항원이 검출될 수 있으며 감수성 정보를 제공하지 않음
+* Legionella 요항원은 주로 L. pneumophila 혈청군 1 검출; 음성으로 다른 혈청군·균종을 배제하지 못함
+
+***
+
+## <mark style="color:green;">혈액 배양</mark>
+
+**언제 시행하는가**
+
+* 패혈증·균혈증·감염성 심내막염 의심, 중증 CAP, MRSA·녹농균 위험이 있는 입원 CAP 등에 선택
+* 합병증 없는 외래 CAP나 일반 상기도감염에서 일률적으로 시행하지 않음
+
+**검사 방법·해석**
+
+* 성인은 통상 서로 다른 말초 정맥에서 2세트 이상(각 세트 호기성·혐기성, 총 20~30 ㎖/세트)을 채취. 검사실·환자군에 따라 조정
+* 항생제 시작 전에 채취하되 패혈증 등 응급 치료를 지연하지 않음
+* 피부 소독·충분한 채혈량이 중요; 단일 병에서 피부 상재균이 자라면 오염 가능성을 검토하되 진성 감염 가능성을 임상상과 함께 판단
+* 반복 채혈은 병원체·감염원 및 임상 경과에 따라 결정
+
+***
+
 ## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
 ### <mark style="color:orange;">임상 근거</mark>
@@ -675,6 +712,11 @@
 * CDC. Measles Surveillance Manual 2025; Laboratory Testing for Mumps.
 * Mitchell KB, et al. Academy of Breastfeeding Medicine Clinical Protocol #36: The Mastitis Spectrum. Breastfeed Med 2022.
 * 질병관리청. 예방접종 대상 감염병의 역학과 관리 / 성인 예방접종 안내서.
+
+* [ATS. Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline. 2025.](https://doi.org/10.1164/rccm.202507-1692ST)
+* [NICE. Pneumonia: diagnosis and management (NG250).](https://www.nice.org.uk/guidance/NG250/chapter/recommendations)
+* [CDC. Influenza molecular assays.](https://www.cdc.gov/flu/hcp/testing-methods/molecular-assays.html)
+* [CDC. Collecting blood cultures in adults.](https://www.cdc.gov/lab-quality/php/preventing-adult-blood-culture-contamination/collect.html)
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 

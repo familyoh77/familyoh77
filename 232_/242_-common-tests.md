@@ -460,6 +460,13 @@
 
 * 급성 흉통·호흡곤란에서 기흉, 폐렴, 흉수, 폐울혈 등 흉부 원인이 의심될 때. 가능하면 서서 PA·측면 촬영, 이동이 어렵다면 이동식 AP 촬영
 
+* 급성 기침(＜3주) : 활력징후와 청진이 정상인 단순 상기도감염·기관지염에서 일률적 촬영은 불필요. 폐렴 의심, 저산소증, 객혈, 국소 폐 소견 또는 임상적 위험이 있으면 촬영
+* 아급성 기침(3~8주) : 병력·진찰 및 흉부 X선으로 다른 원인을 평가; 성인 만성 기침(＞8주)에서는 흉부 X선과 폐활량측정이 기본. 소아는 기침 ＞4주이면 별도 평가
+* 2주 이상 원인 불명의 기침, 결핵 접촉 또는 객혈·체중 감소 등 결핵 의심 시 흉부 X선과 객담 결핵균 검사를 고려; 기간이 짧거나 X선이 정상이어도 의심이 높으면 검사
+* 폐렴 의심 시 영상으로 확인할 수 있으면 촬영. 48~72시간 내 호전되지 않거나 악화되면 임상 재평가 후 영상 반복 또는 추가 검사 고려
+* CAP 회복 후 일률적 추적 촬영은 하지 않으며, 증상 지속·악화, 폐암 위험(흡연, 50세 초과 등), 설명되지 않는 체중 감소 등에서는 약 6주 후 촬영을 고려
+* 전형적인 천식·COPD의 진단 자체에 X선이 필수는 아니나 다른 질환·합병증 감별에 선택적으로 시행
+
 **검사 방법·해석**
 
 * 폐야·흉막·심장 크기·종격동을 확인하고 이전 영상과 비교. 정상이더라도 PE나 급성 대동맥증후군을 배제할 수 없으므로 임상적 의심에 맞춰 평가
@@ -684,6 +691,9 @@
 * Ko CW, et al. AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia. Gastroenterology 2020.
 * 2026 ESC Guidelines for the management of heart failure - 철결핍 정의.
 * Steffel J, et al. 2021 EHRA Practical Guide on the Use of Non-Vitamin K Antagonist Oral Anticoagulants. Europace 2021.
+
+* [Revised Korean Cough Guidelines, 2020. Tuberc Respir Dis 2021.](https://www.e-trd.org/upload/pdf/trd-2021-0038.pdf)
+* [NICE. Pneumonia: diagnosis and management (NG250).](https://www.nice.org.uk/guidance/NG250/chapter/recommendations)
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 

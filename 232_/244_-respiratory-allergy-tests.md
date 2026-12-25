@@ -1,7 +1,7 @@
 # 호흡기·알레르기 검사 Respiratory & Allergy Tests
 
 {% hint style="info" %}
-작성 예정 : ABGA·VBG, 객담 그람염색·배양, 폐용적·DLCO, FVC·NIF/MIP(신경근육 질환), COAT, 객혈의 흉부 CT·CTA 및 기관지내시경
+작성 예정 : FVC·NIF/MIP(신경근육 질환), COAT
 {% endhint %}
 
 ## <mark style="color:green;">폐활량측정 Spirometry</mark>
@@ -19,7 +19,8 @@
 * 천식 : 진단 시, 조절제 치료 시작 3\~6개월 후, 이후 최소 1\~2년마다 <mark style="color:$info;">\[GINA 2026]</mark>
 * COPD : 진단과 기류 폐쇄 중증도(GOLD grade) 평가, 증상 변화 시 재평가
 * 만성 기침, 설명되지 않는 호흡곤란, 흡연·직업 노출이 있으면서 호흡기 증상이 있는 경우
-* 증상이 없는 성인의 COPD 선별 목적으로는 시행하지 않음 <mark style="color:$info;">\[USPSTF 2022]</mark>
+* 무증상 성인의 일률적 COPD 선별은 권고하지 않음; 증상·노출 위험에 따른 적극적 환자 발견(case finding)은 별개임 <mark style="color:$info;">\[USPSTF 2022]</mark>
+* 국가건강검진의 폐기능검사(2026년부터 만 56세·66세)는 선별 정책이며, 이상 결과는 임상 평가와 기관지확장제 투여 후 폐활량측정으로 확인
 * 급성 중증 호흡곤란에서 검사 때문에 처치·이송을 지연하지 않음
 
 **검사 방법**
@@ -29,6 +30,7 @@
   2. 멈추지 않고 최대한 빠르고 세게 내쉼
   3. 강제호기 종료 기준에 닿을 때까지 계속 내쉼. FVC 종료 기준은 호기말 평탄부(마지막 1초 용적 변화 ≤25 ㎖), 호기 15초 도달, 또는 재현성 범위 안에서 충분한 FVC 확보 중 하나이며, 일률적인 최소 호기 시간은 두지 않음
 * 허용 가능한 측정을 각각 3회 이상 얻는 것이 목표. 각 지표에서 가장 큰 두 FEV₁ 및 FVC의 차이가 6세 초과에서 ≤150 ㎖인지 확인(6세 이하는 100 ㎖ 또는 최고값의 10% 중 큰 값) <mark style="color:$info;">\[ATS/ERS 2019]</mark>
+* COPD 의심 시 기관지확장제 투여 전 폐활량측정으로 선별하고, FEV₁/FVC ＜0.70이면 투여 후 측정하여 확진. 투여 전 비율이 ≥0.70이어도 FEV₁ 저하나 강한 임상적 의심이 있으면 투여 후 검사·추적 고려
 * 기관지확장제 반응 검사 : salbutamol 400 ㎍(MDI + spacer)을 흡입하고 10\~15분 뒤 재측정
 * 기관지확장제를 쓰고 있으면 검사 목적에 따라 중단 후 시행
   * SABA ≥4시간, formoterol·salmeterol 24시간, indacaterol·vilanterol 36시간, LAMA 36\~48시간 <mark style="color:$info;">\[GINA 2026]</mark>
@@ -36,7 +38,7 @@
 
 **해석·절단값**
 
-* COPD : 적절한 증상·노출의 임상 맥락에서 기관지확장제 투여 후 FEV₁/FVC ＜0.70 <mark style="color:$info;">\[GOLD 2026]</mark>
+* COPD : 적절한 증상·노출의 임상 맥락에서 기관지확장제 투여 후 FEV₁/FVC ＜0.70 <mark style="color:$info;">\[GOLD 2027]</mark>
   * 고정비 0.70은 고령에서 과잉진단, 젊은 성인에서 과소진단할 수 있어 정상 하한(LLN)·z-score를 함께 고려
   * 기관지확장제 투여 후 FEV₁/FVC가 0.60\~0.80이면 다른 날 재검하여 지속 여부를 확인
   * PRISm : 기관지확장제 투여 후 FEV₁/FVC ≥0.70이면서 FEV₁ ＜80% 예측치 - 정상 폐기능과 구분해 추적
@@ -50,6 +52,8 @@
   * 성인 : FEV₁ 또는 FVC가 기저치 대비 ≥12% 및 ≥200 ㎖ 증가 (≥15% 및 ≥400 ㎖이면 진단 확신이 더 높음)
   * 소아·청소년 : FEV₁이 예측치 대비 ≥12% 증가
   * 반응이 없다고 천식을 배제하지 않음 - 증상이 없을 때는 폐기능이 정상일 수 있음
+* 4주간 ICS 포함 치료 후 성인의 FEV₁이 기저치보다 ≥12% 및 ≥200 ㎖, 소아·청소년의 FEV₁이 예측치 대비 ≥12% 증가하면 천식을 지지. 방문 간 FEV₁ 변동도 같은 절단값으로 평가하되 진단 근거는 상대적으로 약함
+* 이미 ICS를 사용하는 환자는 과거 객관적 진단 자료를 확인하고 증상 시 재검 또는 전문 평가를 고려. 폐기능이 충분하고 안정적인 경우에 한해 감독하 치료 단계 조정과 재검으로 진단을 확인하며, 임의로 ICS를 중단하지 않음
 * 예측치 대비 백분율(% predicted)
   * 관용적으로 80% 이상을 정상으로 보나, 현행 해석은 결과지에 함께 표시되는 정상 하한(LLN, 같은 조건 정상인의 하위 5%)과 비교하도록 권고
 
@@ -101,6 +105,8 @@
 * 천식 악화 평가 (personal best 또는 예측치 대비) <mark style="color:$info;">\[GINA 2026]</mark>
 
 <table><thead><tr><th width="120">PEF</th><th width="150">임상 범주</th><th>대응</th></tr></thead><tbody><tr><td><strong>＞70%</strong></td><td>경증 소견에 부합</td><td>다른 소견과 함께 판단; 치료 후 반응 평가</td></tr><tr><td><strong>50~70%</strong></td><td>중등도</td><td>즉시 흡입 기관지확장제·전신 스테로이드 판단, 1시간 이내 재평가</td></tr><tr><td><strong>＜50%</strong></td><td>중증 또는 생명 위협</td><td>치료를 지연하지 말고 즉각 처치·이송</td></tr></tbody></table>
+
+* 급성 악화는 초기 치료 후 약 1시간에 PEF와 증상·활력징후를 재평가. 가정 행동계획은 안정 시 개인 최고치(personal best)를 기준으로 개별화
 
 > _PEF 하나로 악화 중증도를 결정하지 않음. 의식 저하, 청색증, silent chest는 PEF와 관계없이 즉각 처치·이송 대상이며 PEF 측정이 이를 지연해서는 안 됨._
 
@@ -192,9 +198,9 @@
 
 **해석·절단값**
 
-<table><thead><tr><th width="100">구분</th><th width="120">성인</th><th width="140">소아 (12세 이하)</th><th>해석</th></tr></thead><tbody><tr><td><strong>낮음</strong></td><td>＜25 ppb</td><td>＜20 ppb</td><td>호산구성 염증과 스테로이드 반응 가능성 낮음</td></tr><tr><td><strong>중간</strong></td><td>25~50 ppb</td><td>20~35 ppb</td><td>임상 맥락과 함께 신중히 해석</td></tr><tr><td><strong>높음</strong></td><td>＞50 ppb</td><td>＞35 ppb</td><td>호산구성 염증 시사; 증상이 있으면 스테로이드 반응 가능성 높음</td></tr></tbody></table>
+<table><thead><tr><th width="100">구분</th><th width="120">성인</th><th width="140">소아</th><th>해석</th></tr></thead><tbody><tr><td><strong>낮음</strong></td><td>＜25 ppb</td><td>＜20 ppb</td><td>호산구성 염증과 스테로이드 반응 가능성 낮음</td></tr><tr><td><strong>중간</strong></td><td>25~50 ppb</td><td>20~35 ppb</td><td>임상 맥락과 함께 신중히 해석</td></tr><tr><td><strong>높음</strong></td><td>＞50 ppb</td><td>＞35 ppb</td><td>호산구성 염증 시사; 증상이 있으면 스테로이드 반응 가능성 높음</td></tr></tbody></table>
 
-> _스테로이드를 쓰지 않는 비흡연자 기준 [ATS 2011]._
+> _ATS 2011의 염증·치료 반응 해석 기준. 특히 12세 미만에서는 연령을 고려하며 GINA 진단 절단값(아래)과 구분._
 
 * 천식 의심 환자의 진단 경로별 기준
   * 천식을 시사하는 병력이 있을 때 성인 ≥50 ppb, 5\~16세 ≥35 ppb이면 천식으로 진단 <mark style="color:$info;">\[NICE NG245]</mark>
@@ -256,9 +262,9 @@
   * GINA : 전형적인 증상이 있으나 폐활량측정이나 PEF를 할 수 없거나 결과가 음성이면, 국가·지역 참고구간을 넘는 혈중 호산구는 제2형 천식 진단을 지지 <mark style="color:$info;">\[GINA 2026]</mark>
   * 중증 천식 : ≥150/㎕를 T2 염증 지표로 사용 <mark style="color:$info;">\[GINA 2026]</mark>
   * 생물학적 제제의 급여기준 절단값은 약제별로 다름 (☞ 천식)
-* COPD <mark style="color:$info;">\[GOLD 2026]</mark>
+* COPD <mark style="color:$info;">\[GOLD 2027]</mark>
 
-<table><thead><tr><th width="140">혈중 호산구</th><th width="180">ICS의 악화 예방 효과</th><th>임상적 의미</th></tr></thead><tbody><tr><td><strong>＜100/㎕</strong></td><td>낮음</td><td>ICS 추가 효과가 거의 없을 가능성; 폐렴 위험도 함께 고려</td></tr><tr><td><strong>100~299/㎕</strong></td><td>수치에 따라 증가</td><td>LABA+LAMA 중 악화가 생기면 ICS 추가 고려</td></tr><tr><td><strong>≥300/㎕</strong></td><td>가장 높음</td><td>Group E 초치료로 LABA+LAMA+ICS 고려</td></tr></tbody></table>
+<table><thead><tr><th width="140">혈중 호산구</th><th width="180">ICS의 악화 예방 효과</th><th>임상적 의미</th></tr></thead><tbody><tr><td><strong>＜100/㎕</strong></td><td>낮음</td><td>ICS 추가 효과가 거의 없을 가능성; 폐렴 위험도 함께 고려</td></tr><tr><td><strong>100~299/㎕</strong></td><td>수치에 따라 증가</td><td>LABA+LAMA 중 악화가 생기면 ICS 추가 고려</td></tr><tr><td><strong>≥300/㎕</strong></td><td>가장 높음</td><td>Group E 초기 치료로 LABA+LAMA+ICS 고려</td></tr></tbody></table>
 
 > _COPD에서 호산구 수만으로 ICS를 결정하지 않으며 악화 병력과 함께 해석._
 
@@ -286,6 +292,8 @@
 * 호흡곤란·흉통·발열 등 급성 증상의 초기 평가 (활력징후의 일부)
 * 폐렴·COVID-19·천식·COPD 악화의 중증도 판정과 의뢰 결정
 * 산소 투여 시 목표 범위 적정
+* 일반 성인의 급성 호흡기 증상에서 실내공기 SpO₂ ＜90%는 즉각 조치, 90~92%는 당일 평가 기준으로 사용. 평소 기저치·측정 신뢰도와 증상을 함께 보며, 천식·COVID-19 등 질환별 더 엄격한 평가 기준을 우선 적용
+  * COPD : SpO₂ ≤92% 또는 호흡부전·우심부전 의심 시 ABG 고려. 고탄산혈증 위험 환자는 산소 치료 개시·변경 후 30~60분에 혈액가스 재평가
 * 장기산소요법 평가, 6분보행검사 중 탈포화 확인
 
 **검사 방법**
@@ -302,7 +310,7 @@
   * 급성 천식(성인·청소년, 6\~11세) : 92\~95%
 * 질환별 중증도 기준의 예
   * 천식 악화 : 실내공기 ＜92%이면 중증 <mark style="color:$info;">\[GINA 2026]</mark>
-  * COVID-19 : 실내공기 ≤94% 또는 기저치보다 의미 있는 저하는 중증 진행 기준 (☞ 코로나19)
+  * COVID-19 : 실내공기 ≤94% 또는 기저치보다 의미 있는 저하는 중증 진행 위험 평가 기준 (☞ 코로나19)
 * 장기산소요법 평가 (ATS 2020의 안정기 기준) : 실내공기에서 반복 확인된 SpO₂ ≤88% (또는 PaO₂ ≤55 ㎜Hg) <mark style="color:$info;">\[ATS 2020]</mark>
   * COPD에서 (PaO₂ 56~59 ㎜Hg 또는 SpO₂ 89%)에 부종, Hct ≥55%, ECG상 P pulmonale 중 하나 이상이 동반된 경우도 평가 대상
   * 급성 악화 중 한 번 측정한 값으로 결정하지 않음
@@ -374,6 +382,7 @@
 
 * 연령·성별·키·코스 길이·산소 사용의 영향을 받으므로 예측치와 환자 자신의 변화를 함께 해석
 * 만성 호흡기질환에서 의미 있는 최소 변화는 약 25\~33 m <mark style="color:$info;">\[ERS/ATS 2014]</mark>
+* 1분 앉았다 일어서기 검사(1-min STS)는 공간이 제한될 때 운동 능력 평가의 대안; COPD에서 의미 있는 최소 변화는 약 3회. 동일한 조건에서 반복하고 산소포화도·증상을 평가하며 6MWT를 모든 목적으로 대체하지는 않음
 * 단일 거리나 탈포화 절단값을 모든 질환의 보편적 기준으로 쓰지 않음
 
 **위양성·위음성**
@@ -392,6 +401,7 @@
 **언제 시행하는가**
 
 * 국가폐암검진 : 54\~74세, 30갑년 이상 현재 흡연자 및 보건복지부장관 고시 고위험군 - 2년마다 저선량 CT
+* 국가검진 기존 참여자 중 금연자는 금연 후 15년 이내이고 연령 상한을 넘지 않는 등 해당 연도 대상 조건을 확인
 * USPSTF : 50\~80세, 20 pack-year 이상이며 현재 흡연 또는 금연 후 15년 이내 - 매년 (국내 급여 대상 아님)
 * 기침·객혈·호흡곤란·흉통·체중 감소 등 증상이 있으면 검진이 아니라 진단 목적의 흉부 영상
 
@@ -441,18 +451,21 @@
   1. 물로 입안을 헹굼
   2. 깊게 숨을 두 번 들이쉬고 내쉰 뒤, 다시 깊게 들이쉬고 기침하여 3 ㎖ 이상의 가래를 모음
   3. 냉장 보관하고 가래통이 햇빛에 노출되지 않게 함
-* 환기가 잘 되는 곳이나 외부에서 채취
-* 가래가 나오지 않으면 유도객담 : 고장성(3\~4.5%) 식염수를 네뷸라이저로 15\~30분 흡입 후 채취
+* 최초 평가에서 적어도 1개 객담으로 NAAT(Xpert 등)를 도말·배양과 함께 시행. 전염성 결핵 의심 시 공기주의를 적용하고 지정된 격리 채담 공간 또는 안전한 실외에서 채취
+* 가래가 나오지 않으면 적절한 공기주의 시설에서 유도객담을 고려하며, 여전히 검체 확보가 어렵거나 의심이 지속되면 전문기관에서 기관지내시경 검체 채취 등을 고려
 * 조직 검체 : 배양용 조직은 포르말린에 넣지 않고 멸균 용기에 따로 제출
 
 **해석·절단값**
 
 * NAAT 양성 : 결핵 진단에 도움이 되며, 결핵 신고·치료 판단의 근거
 * NAAT 음성 : 결핵을 배제하지 못함 - 배양 결과와 임상 경과로 판단
-* 도말 양성 + NAAT 음성 : NTM 가능성 - 다른 검체로 NAAT를 재검하고 배양·균 동정으로 최종 판단
+* 도말 양성 + NAAT 음성 : NTM 가능성 및 PCR 억제·검체 문제를 고려 - 다른 검체로 NAAT 재검, 배양·균 동정으로 판단. 도말·NAAT 음성이어도 의심이 높으면 흉부 CT·추가 객담(유도객담 등)·전문 평가를 고려
 * Xpert Ultra trace : 과거 치료력이 있거나 사전확률이 낮으면 사균 DNA 가능성을 고려하여 배양·임상 소견과 함께 해석
 * RIF 내성이 나왔으나 내성 가능성이 낮은 상황이면 다른 검사로 확인
 * 모든 결핵 환자의 첫 배양 균주는 최소 INH·RIF 감수성검사를 시행
+* 내성 위험이나 치료 반응 지연 시 신속·통상 감수성검사를 확대하고 3개월 이후 배양 양성 지속 시 감수성검사를 재평가
+* 치료 추적은 객담 도말·배양을 이용(배양 연속 2회 음성 확인까지 매월 및 치료 종료 시 등 지침에 따른 추적); NAAT는 사균 DNA를 검출할 수 있어 치료 반응 판정용으로 사용하지 않음
+* 치료 전 CBC·간기능·Cr 등을 기록하고 동반 질환·약제·증상에 맞춰 추적. EMB 사용 전 및 치료 중 시력·색각 확인
 * 결핵 환자·의사환자를 진단하면 24시간 이내 관할 보건소에 신고
 
 **위양성·위음성**
@@ -460,6 +473,8 @@
 * 위음성 : 객담 질 불량(침), 균량이 적은 초기·소아 결핵, 폐외 결핵 검체(흉수·뇌척수액·소변 등 - NAAT 민감도 낮음), 퀴놀론 사용 후
 * 위양성 : 과거 결핵의 잔존 DNA(NAAT), 검체 오염
 * 객담에서 NTM이 나와도 곧 NTM 폐질환은 아님 - 임상·영상·미생물 기준을 함께 충족해야 진단
+
+* NTM 폐질환의 미생물 기준 : 별개 객담에서 동일 균종 ≥2회 배양 양성(일부 균종은 아종까지 일치), 또는 기관지 세척액/BAL ≥1회 양성, 또는 합당한 조직 소견과 배양 근거. 임상·영상 기준 충족 및 다른 질환 배제가 필요하며 기준 충족만으로 치료 필요성을 확정하지 않음 <mark style="color:$info;">[ATS/ERS/ESCMID/IDSA 2020]</mark>
 
 **급여**
 
@@ -501,12 +516,13 @@
 
 **해석·절단값**
 
-<table><thead><tr><th width="160">검사</th><th>양성 기준</th></tr></thead><tbody><tr><td><strong>TST</strong></td><td>경결 ≥10 ㎜ (HIV 감염인 ≥5 ㎜); 경결 ≥15 ㎜ 또는 수포·괴사 동반은 강양성</td></tr><tr><td><strong>QuantiFERON</strong></td><td>Nil ≤8.0 IU/㎖이면서 TB1−Nil 또는 TB2−Nil ≥0.35 IU/㎖이고 Nil 값의 ≥25%; Nil ＞8.0 IU/㎖이면 미결정</td></tr><tr><td><strong>T-SPOT</strong></td><td>검사실·제조사 판정 기준(양성·음성·경계·무효)</td></tr></tbody></table>
+<table><thead><tr><th width="160">검사</th><th>양성 기준</th></tr></thead><tbody><tr><td><strong>TST</strong></td><td>경결 ≥10 ㎜ (HIV 감염인 ≥5 ㎜); 경결 ≥15 ㎜ 또는 수포·괴사 동반은 강양성</td></tr><tr><td><strong>QuantiFERON</strong></td><td>Nil ≤8.0 IU/㎖이면서 TB1−Nil 또는 TB2−Nil ≥0.35 IU/㎖이고 Nil 값의 ≥25%; Nil ＞8.0 IU/㎖이면 미결정; TB 항원 양성 기준 미충족 시 Mitogen−Nil ≥0.50 IU/㎖이면 음성, ＜0.50 IU/㎖이면 미결정</td></tr><tr><td><strong>T-SPOT</strong></td><td>검사실·제조사 판정 기준(양성·음성·경계·무효)</td></tr></tbody></table>
 
 * 접촉자의 TST 양전 : 마지막 접촉 후 8주 이상 지나 시행한 2차 TST에서 <mark style="color:$info;">\[결핵 진료지침 2024]</mark>
   * 5세 이상 정상 면역 : ≥10 ㎜이면서 1차보다 ≥6 ㎜ 증가
   * 5세 미만 또는 면역저하자 : 1차보다 ≥6 ㎜ 증가
   * BCG 미접종 접촉자는 2차 검사에서 1차 결과와 무관하게 경결 ≥5 ㎜이면 양성(양전) 판정 <mark style="color:$info;">[질병관리청 2026]</mark>
+* 접촉 당시 검사 음성이면 마지막 노출 8~10주 후 재검. 기저 2단계 TST(증폭 효과 확인)와 최근 접촉 후 재검(양전 확인)은 다른 목적이며, 과거 양성 기록이 확인되면 감염 확인을 위한 반복 검사는 통상 불필요
 * IGRA 미결정 결과는 음성으로 해석하지 않고 재검하거나 다른 검사를 고려
 * 양성이면 활동성 결핵을 배제(증상·흉부 X선·필요시 객담 검사)한 뒤 LTBI 치료를 결정
 
@@ -540,7 +556,7 @@
 
 * 환자가 직접 작성하는 설문; 진료 전 대기 중에 작성하게 하면 편리
 * ACT·CAT는 저작권이 있는 척도이므로 공식 양식이나 온라인 자가검사를 사용
-* mMRC 단계 <mark style="color:$info;">\[GOLD 2026]</mark>
+* mMRC 단계 <mark style="color:$info;">\[GOLD 2027]</mark>
   * 0 : 힘든 운동을 할 때만 숨참
   * 1 : 평지를 빨리 걷거나 약간의 오르막을 걸을 때 숨참
   * 2 : 숨이 차서 평지에서 동년배보다 천천히 걷거나, 자기 속도로 걸어도 멈추어 쉬어야 함
@@ -549,8 +565,9 @@
 
 **해석·절단값**
 
-* COPD 증상 부담 : mMRC ≥2 또는 CAAT/CAT ≥10이면 '증상 많음' <mark style="color:$info;">\[GOLD 2026]</mark>
+* COPD 증상 부담 : mMRC ≥2 또는 CAAT/CAT ≥10이면 '증상 많음' <mark style="color:$info;">\[GOLD 2027]</mark>
   * CAAT/CAT 총점 : ≤9점 경미, 10\~20점 중간, 21\~30점 심함, ≥31점 매우 심함
+* GOLD ABE : 지난 1년 중등도 또는 중증 악화 ≥1회이면 E; 해당 악화가 없으면 증상 부담에 따라 A(mMRC 0~1 또는 CAAT/CAT ＜10) 또는 B(mMRC ≥2 또는 CAAT/CAT ≥10)로 분류. 현재 악화 중증도와 구분
 * ACT : 20\~25점 잘 조절됨, 16\~19점 조절 안 됨, 5\~15점 매우 조절 안 됨; 의미 있는 변화는 3점 이상
 
 **위양성·위음성**
@@ -577,7 +594,7 @@
 
 * CURB-65 : 다음 항목마다 1점 (CRB-65는 BUN을 뺀 4항목)
   1. Confusion : 사람·장소·시간에 대한 새로운 착란
-  2. Urea : 혈중 요소 ＞7 mmol/L (BUN으로 약 ＞19.6 ㎎/㎗)
+  2. Urea : 혈중 요소 ＞7 mmol/L (BUN ＞19.6 ㎎/㎗)
   3. Respiratory rate ≥30회/분
   4. Blood pressure : SBP ＜90 또는 DBP ≤60 ㎜Hg
   5. 나이 ≥65세
@@ -589,7 +606,9 @@
 
 * PSI : Class I(초기 임상 선별)·Class II(≤70점) 외래 치료 가능, Class III(71\~90점) 관찰·단기 입원 또는 선별적 외래, Class IV\~V(≥91점) 입원
 * ATS/IDSA 중증 CAP 기준 : 주 기준 1개 또는 부 기준 ≥3개이면 중환자 치료 필요성을 평가. CURB-65·PSI의 입원 판단과 적용 목적을 구분
-  * 외래 치료가 가능한 저위험군을 더 많이 골라내지만 계산이 복잡함 - 외래에서는 CRB-65로 먼저 선별
+  * 주 기준 : 혈압상승제가 필요한 패혈성 쇼크, 침습적 기계환기가 필요한 호흡부전
+  * 부 기준 : 호흡수 ≥30회/분, PaO₂/FiO₂ ≤250, 다엽 침윤, 착란·지남력 장애, BUN ≥20 ㎎/㎗, 감염 관련 백혈구 ＜4,000/㎕, 혈소판 ＜100,000/㎕, 중심체온 ＜36℃, 적극적 수액 소생이 필요한 저혈압
+* PSI는 외래 치료가 가능한 저위험군을 더 많이 골라내지만 계산이 복잡함 - 외래에서는 CRB-65로 먼저 선별
 
 **위양성·위음성**
 
@@ -668,6 +687,134 @@
 
 ***
 
+## <mark style="color:green;">혈액가스 검사 (ABGA·VBG)</mark>
+
+**무엇을 보는가**
+
+* ABGA : 동맥혈 pH·PaCO₂·PaO₂ 및 HCO₃⁻를 통해 환기·산소화·산염기 상태 평가
+* VBG : 정맥혈 pH·HCO₃⁻ 및 CO₂의 초기 평가에 유용하나 동맥 산소화·정확한 PaCO₂를 대체하지 못함
+
+**언제 시행하는가**
+
+* 급성 호흡부전, COPD 악화에서 SpO₂ ≤92% 또는 고탄산혈증 의심, 중증 천식 악화에서 치료 반응 불량·악화 시
+* 산소 투여 중 고탄산혈증이 우려되거나 NIV 필요성을 평가할 때
+
+**검사 방법·해석**
+
+* 채혈 당시 산소 공급 방식·유량 또는 FiO₂를 기록; 산소 치료를 지연하거나 필요한 산소를 중단하여 채혈하지 않음
+* PaCO₂ ＞45 ㎜Hg는 고탄산혈증, pH ＜7.35와 동반되면 호흡성 산증 가능. 만성 고탄산혈증에서는 HCO₃⁻ 보상과 평소 수치를 함께 평가
+* COPD 악화에서 초기 최적 치료 후에도 pH ＜7.35 및 PaCO₂ ＞6.5 kPa(약 49 ㎜Hg)가 지속되면 NIV 평가 <mark style="color:$info;">[BTS/ICS 2016]</mark>
+* 천식 중증 악화에서 정상 또는 상승하는 PaCO₂는 환기 저하·호흡근 피로를 시사할 수 있음
+* VBG로 선별하더라도 저산소혈증, 쇼크, NIV 판단 등에는 ABGA가 필요할 수 있음
+
+***
+
+## <mark style="color:green;">객담 그람염색·배양 및 감수성검사</mark>
+
+**언제 시행하는가**
+
+* 합병증 없는 급성 기관지염·외래 CAP에는 일률적으로 시행하지 않음
+* 중증 또는 입원 CAP에서 MRSA·녹농균 위험, 해당 병원체 과거 분리 또는 최근 입원 및 정맥 항생제(90일 이내) 등 내성 위험이 있으면 시행
+* COPD 악화 중 중증 기류 제한·빈번한 악화·기계환기 또는 내성균 위험, 기관지확장증·치료 불응 시 선택
+
+**검사 방법·해석**
+
+* 가능하면 항생제 전에 심부 객담을 채취하며 치료를 지연하지 않음; 침이 섞인 검체는 재채취. 그람염색의 편평상피세포·호중구와 검사실 검체 적합도 기준 확인
+* 배양 결과는 균량·검체 품질·영상·임상상과 함께 해석; 집락화와 감염을 구분하고 감수성 결과로 항생제 조정
+* 결핵·NTM은 별도 항산균 검사, 바이러스 및 일부 비정형 세균은 별도 분자검사 등이 필요
+
+***
+
+## <mark style="color:green;">폐용적·폐확산능 (TLC·RV·DLCO)</mark>
+
+**무엇을 보는가**
+
+* TLC : 총폐용량, RV : 잔기량; 폐용적 및 과팽창·공기 가둠을 평가
+* DLCO : 폐포-모세혈관 사이 일산화탄소 전달 능력
+
+**언제 시행하는가**
+
+* 낮은 FVC와 보존된 FEV₁/FVC에서 제한성 장애 확인, 혼합 장애 감별
+* 설명되지 않는 호흡곤란, 폐기종·간질성 폐질환·폐혈관질환 의심, 일부 수술 전 평가
+
+**해석·절단값**
+
+* TLC ＜LLN(z-score ＜−1.645) : 제한성 환기장애. FVC 감소만으로 확정하지 않음
+* RV/TLC가 정상 상한을 넘으면 공기 가둠을 시사
+* DLCO ＜LLN은 폐기종·ILD·폐혈관질환·빈혈 등에서 나타남. 헤모글로빈, 흡연·COHb, 폐포용적 및 검사 품질을 함께 해석 <mark style="color:$info;">[ERS/ATS 2022]</mark>
+
+***
+
+## <mark style="color:green;">진단 목적 흉부 CT·HRCT·CTA 및 기관지내시경</mark>
+
+**언제 시행하는가 / 검사 순서**
+
+* 객혈 : 기도·순환 안정화 우선. 안정적이면 흉부 X선 후 조영증강 CT 또는 객혈 원인·출혈 혈관 평가용 CTA를 고려. 생명 위협 객혈에서는 영상 때문에 기도 확보·응급 이송을 지연하지 않음
+* 재발·지속 객혈, 폐암 위험, 비정상 X선, 반복되는 동일 부위 폐렴 또는 폐결핵 의심이 지속되는 경우 CT를 고려
+* HRCT : 간질성 폐질환·기관지확장증 및 소기도 질환 등 폐실질의 정밀 평가. 정상 흉부 X선과 정상 진찰인 만성 기침에서 일률적 CT는 권고하지 않음
+* 폐색전증 : 임상 사전확률·D-dimer 등 진단 경로에 따라 CTPA(폐동맥 조영)를 선택; 객혈의 기관지동맥 등 출혈 혈관 평가용 CTA와 목적·프로토콜이 다름
+* 기관지내시경 : 기도 내 병변·조직검사·BAL 검체, 이물, 지속·원인 불명 객혈 또는 기도 보호·출혈 처치에 활용. 안정 환자는 CT로 병변을 먼저 국소화하는 경우가 많으나 불안정 환자의 기도 처치가 우선
+* 무증상 고위험군 저선량 CT는 검진용이며 증상 환자의 진단 CT와 구분
+
+***
+
+## <mark style="color:green;">COPD 악화의 현재 중증도 (GOLD·Rome)</mark>
+
+**무엇을 보는가 / 해석**
+
+* 현재 악화의 중증도 평가로, 과거 치료·의료이용에 따른 ABE 악화 병력 분류와 구분
+* 중등증 지표 : 호흡곤란 VAS ≥5/10, 호흡수 ≥24회/분, 맥박 ≥95회/분, 안정 시 SpO₂ ＜92% 또는 평소보다 ＞3%p 감소, CRP ≥10 ㎎/L(측정한 경우); 최소 3개 해당 시 중등증
+* GOLD 2027 중증 평가 : 위 임상 항목과 함께 PaO₂ ≤60 ㎜Hg 및/또는 PaCO₂ ＞45 ㎜Hg이면서 pH ＜7.35인 혈액가스 이상을 평가. Rome 원안과 혈액가스 기술 차이가 있음
+* 검사 미시행·낮은 점수만으로 중증 악화를 배제하지 않음. 심부전·폐렴·폐색전증·기흉 등 감별 및 기도·환기 상태가 우선
+
+***
+
+## <mark style="color:green;">소아 천식 악화 점수 (PRAM)</mark>
+
+**무엇을 보는가 / 언제 시행하는가**
+
+* 2~17세 소아·청소년의 급성 천식 악화에서 산소화·호흡 노력·공기 유입·천명을 합산(0~12점); 초기와 치료 후 반복 평가
+
+**검사 방법·해석**
+
+* SpO₂ ≥95% / 92~94% / ＜92% : 0 / 1 / 2점
+* 흉골상부 함몰 및 사각근 수축 : 각각 없음 0점, 있음 2점
+* 공기 유입 정상 / 폐기저부 감소 / 폐첨부와 기저부 감소 / 거의 없거나 없음 : 0 / 1 / 2 / 3점
+* 천명 없음 / 호기 천명 / 흡기 천명(호기 천명 동반 여부 무관) / 청진기 없이 들리는 천명 또는 공기 유입이 거의 없는 무음 : 0 / 1 / 2 / 3점
+* GINA 2026 : 1~3점 경증, 4~7점 중등증, 8~10점 중증, 11~12점 생명 위협. 0점은 점수화된 이상 소견이 없음을 뜻함
+* 의식 저하·청색증·심한 호흡 노력·silent chest 등은 점수 측정으로 즉각 처치를 지연하지 않음
+
+***
+
+## <mark style="color:green;">알파-1 항트립신 및 객담 호산구</mark>
+
+**알파-1 항트립신 (AAT)**
+
+* COPD가 진단되면 적어도 한 번 AAT 결핍 선별을 고려; 조기 폐기종·가족력·설명되지 않는 간질환에서 특히 중요
+* 혈청 AAT 정량 후 낮거나 의심이 지속되면 표현형·유전자형 검사로 확인. 급성기 반응물질이므로 감염·염증 시 정상처럼 측정될 수 있고 검사실 참고구간으로 해석
+
+**객담 호산구**
+
+* 유도객담의 호산구 비율 ≥3%는 호산구성 기도 염증을 지지. 만성 기침에서 가변적 기류 제한·기도 과민성이 없으면 비천식성 호산구성 기관지염을 고려
+* FeNO·혈중 호산구는 대리 지표이며 객담 호산구를 완전히 대체하지 못함. 유도객담은 기관지수축 위험이 있어 전문기관에서 시행
+
+***
+
+## <mark style="color:green;">흉수 검사 (흉수천자·Light 기준·pH)</mark>
+
+**언제 시행하는가**
+
+* 원인 불명의 새 흉수, 폐렴 관련 흉수·농흉, 악성 흉수 등이 의심될 때 초음파 유도 진단적 흉수천자 고려
+
+**검사 방법·해석**
+
+* 흉수와 혈청의 단백·LDH 비교. Light 기준 중 하나 이상이면 삼출액 : 흉수/혈청 단백 ＞0.5, 흉수/혈청 LDH ＞0.6, 흉수 LDH가 혈청 LDH 정상 상한의 2/3 초과
+* 감염 의심 시 세포수·감별, 그람염색·배양, pH·포도당; 악성 의심 시 세포검사, 결핵 의심 시 ADA·항산균 검사 등 선택
+* 명백한 농이거나 폐렴 관련 흉수 pH ≤7.20이면 배액 필요성 신속 평가. pH ＞7.20~＜7.40이면 LDH ＞900 IU/L, 낮은 포도당·영상의 격벽·흉수 양·지속 발열 등을 함께 판단; pH ≥7.40이면 즉각 배액 필요성이 낮음 <mark style="color:$info;">[BTS 2023]</mark>
+* pH는 혈액가스 분석용 주사기에 공기·국소마취제 오염 없이 채취하여 신속 분석. 이뇨제 사용 심부전에서 삼출액처럼 분류될 수 있음
+
+***
+
 ## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
 ### <mark style="color:orange;">임상 근거</mark>
@@ -679,11 +826,9 @@
 * NICE, BTS, SIGN. Asthma: diagnosis, monitoring and chronic asthma management (NG245). 2024.
 * 대한결핵 및 호흡기학회. 천식 진료지침 4차 개정. 2020.
 * [Parker SM, et al. British Thoracic Society Clinical Statement on chronic cough in adults. Thorax 2023;78(Suppl 6):s3-s19.](https://thorax.bmj.com/content/78/Suppl_6/s3)
-* Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention. 2026.
 * 한국보건의료연구원. 의료기술재평가보고서 - 호기산화질소 측정(NECA-R-24-001-30). 2025.
 * [Stanojevic S, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60:2101499.](https://doi.org/10.1183/13993003.01499-2021)
 * Graham BL, et al. Standardization of Spirometry 2019 Update. An Official American Thoracic Society and European Respiratory Society Technical Statement. Am J Respir Crit Care Med 2019;200(8):e70-e88.
-* Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for the Diagnosis, Management, and Prevention of COPD. 2026.
 * US Preventive Services Task Force. Screening for Chronic Obstructive Pulmonary Disease. JAMA 2022;327(18):1806-1811.
 * Crapo RO, et al. Guidelines for methacholine and exercise challenge testing - 1999. Am J Respir Crit Care Med 2000;161(1):309-329.
 * Holland AE, et al. An official European Respiratory Society/American Thoracic Society technical standard: field walking tests in chronic respiratory disease. Eur Respir J 2014;44(6):1428-1446.
@@ -691,6 +836,13 @@
 * Jacobs SS, et al. Home Oxygen Therapy for Adults with Chronic Lung Disease. An Official American Thoracic Society Clinical Practice Guideline. Am J Respir Crit Care Med 2020;202(10):e121-e141.
 * 질병관리청, 대한결핵 및 호흡기학회. 결핵 진료지침 5판. 2024.
 * Cardona V, et al. World Allergy Organization Anaphylaxis Guidance 2020. World Allergy Organ J 2020; Golden DBK, et al. Anaphylaxis: a 2023 practice parameter update (AAAAI/ACAAI).
+
+* [GOLD. Global Strategy for the Diagnosis, Management, and Prevention of COPD. 2027.](https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf)
+* [GINA. Global Strategy for Asthma Management and Prevention. 2026.](https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf)
+* [BTS/ICS. Guideline for the ventilatory management of acute hypercapnic respiratory failure in adults. Thorax 2016.](https://thorax.bmj.com/content/71/Suppl_2/ii1)
+* [BTS. Guideline for pleural disease. Thorax 2023.](https://doi.org/10.1136/thorax-2023-220304)
+* [ATS/ERS/ESCMID/IDSA. Treatment of Nontuberculous Mycobacterial Pulmonary Disease. Clin Infect Dis 2020.](https://doi.org/10.1093/cid/ciaa241)
+* [QIAGEN. QuantiFERON-TB Gold Plus instructions for use.](https://www.quantiferon.com/)
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
