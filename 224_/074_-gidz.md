@@ -5,7 +5,7 @@
 * 성인의 복통·소화불량·삼킴곤란·구역/구토·설사·트림·복부 팽만을 증상과 위험도에 따라 감별함
 * 증상의 위치·변화 양상은 중요한 진단 단서이지만, 단독으로 원인 질환을 확정하지 않음
 * 소아의 연령별 진단기준과 응급평가는 별도로 적용함
-* 복통의 원인별 감별과 응급 평가는 [복통](003_-abdominal-pain.md) 챕터를 참고함
+* 복통의 원인별 감별과 응급 평가 (☞ [복통](003_-abdominal-pain.md))
 
 ## <mark style="color:green;">원인 및 위험인자</mark>
 
@@ -17,21 +17,21 @@
 * 약물 관련성을 평가할 때는 일반약·건강기능식품·한약·하제도 확인함
 * 약물 투여와 증상 발생의 시간 관계를 확인하되, 필요한 약제의 감량·중단은 적응증과 대체 치료를 함께 고려
 
-<table data-search="false"><thead><tr><th width="215">증상</th><th>흔한 원인 약물</th></tr></thead><tbody><tr><td><strong>GERD 악화</strong></td><td>칼슘채널차단제(CCB), 질산염제(nitrates), 항콜린제, theophylline</td></tr><tr><td><strong>약물 유발 식도염</strong></td><td>bisphosphonate, doxycycline, 철분제, KCl, NSAIDs</td></tr><tr><td><strong>위궤양 / 위장관 출혈</strong></td><td>NSAIDs, aspirin; 항혈소판제·항응고제·SSRI·전신 스테로이드 병용 시 출혈 위험 증가</td></tr><tr><td><strong>설사</strong></td><td>metformin, Mg 제제, 항생제, PPI, colchicine, acarbose, SSRI, olmesartan, 하제, mycophenolate, 면역관문억제제</td></tr><tr><td><strong>변비</strong></td><td>opioid, 항콜린제, 철분제, Ca, verapamil, 5-HT3 길항제(ondansetron)</td></tr><tr><td><strong>오심 / 구토</strong></td><td>GLP-1 계열 약제, opioid, digoxin, levodopa, 항암제, 항생제</td></tr><tr><td><strong>조기 포만감 / 위배출 지연</strong></td><td>GLP-1 계열 약제, opioid, 항콜린제</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="215">증상</th><th>흔한 원인 약물</th></tr></thead><tbody><tr><td><strong>GERD 악화</strong></td><td>칼슘채널차단제(CCB), 질산염제(nitrates), 항콜린제, theophylline</td></tr><tr><td><strong>약제 유발성 식도염</strong></td><td>bisphosphonate, doxycycline, clindamycin, pinaverium, 철분제, KCl, NSAIDs</td></tr><tr><td><strong>위궤양 / 위장관 출혈</strong></td><td>NSAIDs, aspirin; 항혈소판제·항응고제·SSRI·전신 스테로이드 병용 시 출혈 위험 증가</td></tr><tr><td><strong>설사</strong></td><td>metformin, Mg 제제, 항생제, PPI, colchicine, acarbose, SSRI, olmesartan, 하제, mycophenolate, 면역관문억제제</td></tr><tr><td><strong>변비</strong></td><td>opioid, 항콜린제, 철분제, Ca, verapamil, 5-HT3 길항제(ondansetron)</td></tr><tr><td><strong>구역 / 구토</strong></td><td>GLP-1 계열 약제, opioid, digoxin, levodopa, 항암제, 항생제</td></tr><tr><td><strong>조기 포만감 / 위배출 지연</strong></td><td>GLP-1 계열 약제, opioid, 항콜린제</td></tr></tbody></table>
 
 {% hint style="info" %}
-GLP-1 계열 약제, 즉 GLP-1 수용체 작용제(예: semaglutide, liraglutide)와 GLP-1/GIP 이중 작용제(예: tirzepatide)는 오심, 구토, 조기 포만감, 위배출 지연, 설사 또는 변비를 유발할 수 있음. 당뇨병·비만 치료제의 투여 여부와 시작·증량 시점을 병력 청취에 포함함. 증상이 지속되거나 심하면 단순 약물 부작용으로 단정하지 않고 탈수, 담낭질환, 췌장염, 장폐색 등 다른 원인을 평가하며, 처방 의료진과 감량·일시 중단 여부를 협의함.
+GLP-1 계열 약제, 즉 GLP-1 수용체 작용제(예: semaglutide, liraglutide)와 GLP-1/GIP 이중 작용제(예: tirzepatide)는 구역, 구토, 조기 포만감, 위배출 지연, 설사 또는 변비를 유발할 수 있음. 당뇨병·비만 치료제의 투여 여부와 시작·증량 시점을 병력 청취에 포함함. 증상이 지속되거나 심하면 단순 약물 부작용으로 단정하지 않고 탈수, 담낭질환, 췌장염, 장폐색 등 다른 원인을 평가하며, 처방 의료진과 감량·일시 중단 여부를 협의함.
 {% endhint %}
 
 ## <mark style="color:green;">임상 양상</mark>
 
 ### <mark style="color:orange;">질환에 따른 주요 증상</mark>
 
-<table data-search="false"><thead><tr><th width="198">질환</th><th>주요 증상 및 특징</th></tr></thead><tbody><tr><td><strong>기능성 소화불량</strong></td><td>증상을 설명할 구조적·전신성·대사성 질환이 없으면서 일상생활에 지장을 주는 식후 포만감, 조기 포만감, 상복부 통증, 상복부 작열감 중 하나 이상이며 PDS 또는 EPS 기준을 충족함. 연구용 기간 기준은 진단 최소 6개월 전 시작·최근 3개월간 기준 충족; 임상에서는 필요한 평가와 증상 양상을 바탕으로 판단</td></tr><tr><td><strong>식후곤란증후군(PDS)</strong></td><td>일상생활에 지장을 주는 식후 포만감 및/또는 조기 포만감이 주 2일 이상(Rome V); 상복부 팽만·트림·구역 동반 가능. 구역이 주증상이거나 구토가 지속되면 PDS 진단에서 제외하고 다른 구역·구토 질환 및 위마비 평가</td></tr><tr><td><strong>상복부통증증후군(EPS)</strong></td><td>일상생활에 지장을 주는 상복부 통증 및/또는 작열감이 주 1일 이상이며 PDS 기준은 충족하지 않음(Rome V). 구역이 주증상이거나 구토가 지속되면 다른 질환 평가</td></tr><tr><td><strong>위식도역류질환(GERD)</strong></td><td>흉골 뒤 작열감(heartburn)과 산 역류가 전형적 증상이며, 작열감이 목 쪽으로 상승할 수 있음</td></tr><tr><td><strong>위출구 폐색, 위마비</strong></td><td>식후 포만감, 조기 포만감, 오심·구토; 충분한 금식 후에도 유발되는 진수음(succussion splash)은 위 내용물 저류를 시사할 수 있으나 특이도는 제한적</td></tr><tr><td><strong>장폐색</strong></td><td>산통성 복통, 복부 팽만, 구토, 가스·대변 배출 감소/중단; 초기에는 고음성·증가된 장음이 들릴 수 있으나 진행하면 감소 또는 소실 가능. 장음만으로 폐색 여부를 판단하지 않으며, 부분 폐색에서는 대변·가스 배출이 일부 남을 수 있음</td></tr><tr><td><strong>장마비</strong></td><td>복부 팽만, 오심·구토, 가스·대변 배출 감소, 감소된 장음; 기계적 폐색과 감별 필요</td></tr><tr><td><strong>장허혈</strong></td><td>초기에는 복부 진찰 소견에 비해 매우 심한 통증(pain out of proportion)이 나타날 수 있으나, 진행하면 압통·복막자극징후 발생</td></tr><tr><td><strong>내장성 복통</strong></td><td>위치가 불명확한 정중선 주변 또는 광범위한 통증; 자율신경 증상 동반 가능</td></tr><tr><td><strong>췌장염, 담낭염</strong></td><td>구토로 호전되지 않는 지속적 상복부 또는 우상복부 통증; 각각 등 또는 우견갑부로 방사 가능</td></tr><tr><td><strong>복막 자극</strong></td><td>움직임·기침으로 악화되는 통증, 불수의적 guarding, rigidity, 반발압통; 고령자·면역저하자에서는 소견이 뚜렷하지 않을 수 있음</td></tr><tr><td><strong>복벽 통증</strong></td><td>국소적으로 명확한 압통; 복근을 긴장시킬 때 통증이 유지·증가하는 Carnett 징후가 시사적</td></tr><tr><td><strong>삼투성 설사</strong></td><td>금식 시 감소하거나 호전</td></tr><tr><td><strong>분비성 설사</strong></td><td>금식 중에도 지속되는 다량의 수양성 설사</td></tr><tr><td><strong>염증성 설사</strong></td><td>혈변·점액변, 발열, 복통, 배변 절박감; 감염성 장염과 IBD 등 감별</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="198">질환</th><th>주요 증상 및 특징</th></tr></thead><tbody><tr><td><strong>기능성 소화불량</strong></td><td>증상을 설명할 구조적·전신성·대사성 질환이 없으면서 일상생활에 지장을 주는 식후 충만감, 조기 포만감, 상복부 통증, 상복부 작열감 중 하나 이상이며 PDS 또는 EPS 기준을 충족함. 연구용 기간 기준은 진단 최소 6개월 전 시작·최근 3개월간 기준 충족; 임상에서는 필요한 평가와 증상 양상을 바탕으로 판단</td></tr><tr><td><strong>식후곤란증후군(PDS)</strong></td><td>일상생활에 지장을 주는 식후 충만감 및/또는 조기 포만감이 주 2일 이상(Rome V); 상복부 팽만·트림·구역 동반 가능. 구역이 주증상이거나 구토가 지속되면 PDS 진단에서 제외하고 다른 구역·구토 질환 및 위마비 평가</td></tr><tr><td><strong>상복부통증증후군(EPS)</strong></td><td>일상생활에 지장을 주는 상복부 통증 및/또는 작열감이 주 1일 이상이며 PDS 기준은 충족하지 않음(Rome V). 구역이 주증상이거나 구토가 지속되면 다른 질환 평가</td></tr><tr><td><strong>위식도역류질환(GERD)</strong></td><td>흉골 뒤 작열감(heartburn)과 산 역류가 전형적 증상이며, 작열감이 목 쪽으로 상승할 수 있음</td></tr><tr><td><strong>위출구 폐색, 위마비</strong></td><td>식후 충만감, 조기 포만감, 구역·구토; 충분한 금식 후에도 유발되는 진수음(succussion splash)은 위 내용물 저류를 시사할 수 있으나 특이도는 제한적</td></tr><tr><td><strong>장폐색</strong></td><td>산통성 복통, 복부 팽만, 구토, 가스·대변 배출 감소/중단; 초기에는 고음성·증가된 장음이 들릴 수 있으나 진행하면 감소 또는 소실 가능. 장음만으로 폐색 여부를 판단하지 않으며, 부분 폐색에서는 대변·가스 배출이 일부 남을 수 있음</td></tr><tr><td><strong>장마비</strong></td><td>복부 팽만, 구역·구토, 가스·대변 배출 감소, 감소된 장음; 기계적 폐색과 감별 필요</td></tr><tr><td><strong>장허혈</strong></td><td>초기에는 복부 진찰 소견에 비해 매우 심한 통증(pain out of proportion)이 나타날 수 있으나, 진행하면 압통·복막자극징후 발생</td></tr><tr><td><strong>내장성 복통</strong></td><td>위치가 불명확한 정중선 주변 또는 광범위한 통증; 자율신경 증상 동반 가능</td></tr><tr><td><strong>췌장염, 담낭염</strong></td><td>구토로 호전되지 않는 지속적 상복부 또는 우상복부 통증; 각각 등 또는 우견갑부로 방사 가능</td></tr><tr><td><strong>복막 자극</strong></td><td>움직임·기침으로 악화되는 통증, 불수의적 guarding, rigidity, 반발압통; 고령자·면역저하자에서는 소견이 뚜렷하지 않을 수 있음</td></tr><tr><td><strong>복벽 통증</strong></td><td>국소적으로 명확한 압통; 복근을 긴장시킬 때 통증이 유지·증가하는 Carnett 징후가 시사적</td></tr><tr><td><strong>삼투성 설사</strong></td><td>금식 시 감소하거나 호전</td></tr><tr><td><strong>분비성 설사</strong></td><td>금식 중에도 지속되는 다량의 수양성 설사</td></tr><tr><td><strong>염증성 설사</strong></td><td>혈변·점액변, 발열, 복통, 배변 절박감; 감염성 장염과 IBD 등 감별</td></tr></tbody></table>
 
 ### <mark style="color:orange;">증상 및 병력에 따른 감별</mark>
 
-<table data-search="false"><thead><tr><th width="288">증상 / 소견</th><th>시사 진단</th></tr></thead><tbody><tr><td>삼킴곤란, 삼킴 통증</td><td>구인두 또는 식도 질환; 진행성 고형식 삼킴곤란은 구조적 병변 우선 배제</td></tr><tr><td>설명되지 않는 흉부 통증</td><td>심장 원인을 먼저 평가한 후 GERD·식도 운동장애·기능성 흉통 고려</td></tr><tr><td>목의 덩어리 느낌(globus sensation)</td><td>인후두 또는 식도 질환, 기능성 globus</td></tr><tr><td>스트레스로 악화</td><td>DGBI에서 흔하지만 기질성 질환을 배제하지 않음</td></tr><tr><td>잠에서 깰 정도의 통증·설사</td><td>기질성 질환 가능성을 높임</td></tr><tr><td>불수의적 복부 근육 경직, 반발압통</td><td>복막 자극</td></tr><tr><td>발열</td><td>감염·염증 질환; 종양열 등도 감별</td></tr><tr><td>어지럼증과 이명을 동반한 구역/구토</td><td>전정계 질환</td></tr><tr><td>체중 감소, 피로감</td><td>종양, 염증 질환, 흡수장애, 내분비·대사 질환, 우울증</td></tr><tr><td>기립성 저혈압</td><td>실혈, 탈수, 패혈증, 자율신경계 이상</td></tr><tr><td>선홍색 또는 적갈색 혈변</td><td>대개 하부위장관 출혈; 혈역학적 불안정을 동반한 대량 혈변에서는 상부위장관 출혈도 고려</td></tr><tr><td>하부위장관 출혈(고령)</td><td>게실 출혈, 혈관이형성증, 대장암, 허혈성 대장염</td></tr><tr><td>하부위장관 출혈(청년)</td><td>항문 질환, 감염성 장염, 염증성 장질환</td></tr><tr><td>흑색변(melena)</td><td>대개 상부위장관 출혈; 소장 또는 우측 대장 출혈도 가능. 철분·bismuth 등에 의한 검은 변과 구분</td></tr><tr><td>복통이 배변과 연관됨</td><td>IBS 시사</td></tr><tr><td>반복적 복부 팽만</td><td>DGBI, 변비, 음식 불내성; 위험인자가 있을 때 SIBO 등 고려</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="288">증상 / 소견</th><th>시사 진단</th></tr></thead><tbody><tr><td><strong>삼킴곤란, 삼킴 통증</strong></td><td>구인두 또는 식도 질환; 진행성 고형식 삼킴곤란은 구조적 병변 우선 배제</td></tr><tr><td><strong>설명되지 않는 흉부 통증</strong></td><td>심장 원인을 먼저 평가한 후 GERD·식도 운동장애·기능성 흉통 고려</td></tr><tr><td><strong>목의 덩어리 느낌(globus sensation)</strong></td><td>인후두 또는 식도 질환, 기능성 globus</td></tr><tr><td><strong>스트레스로 악화</strong></td><td>DGBI에서 흔하지만 기질성 질환을 배제하지 않음</td></tr><tr><td><strong>잠에서 깰 정도의 통증·설사</strong></td><td>기질성 질환 가능성을 높임</td></tr><tr><td><strong>불수의적 복부 근육 경직, 반발압통</strong></td><td>복막 자극</td></tr><tr><td><strong>발열</strong></td><td>감염·염증 질환; 종양열 등도 감별</td></tr><tr><td><strong>어지럼증과 이명을 동반한 구역/구토</strong></td><td>전정계 질환</td></tr><tr><td><strong>체중 감소, 피로감</strong></td><td>종양, 염증 질환, 흡수장애, 내분비·대사 질환, 우울증</td></tr><tr><td><strong>기립성 저혈압</strong></td><td>실혈, 탈수, 패혈증, 자율신경계 이상</td></tr><tr><td><strong>선홍색 또는 적갈색 혈변</strong></td><td>대개 하부위장관 출혈; 혈역학적 불안정을 동반한 대량 혈변에서는 상부위장관 출혈도 고려</td></tr><tr><td><strong>하부위장관 출혈(고령)</strong></td><td>게실 출혈, 혈관이형성증, 대장암, 허혈성 대장염</td></tr><tr><td><strong>하부위장관 출혈(청년)</strong></td><td>항문 질환, 감염성 장염, 염증성 장질환</td></tr><tr><td><strong>흑색변(melena)</strong></td><td>대개 상부위장관 출혈; 소장 또는 우측 대장 출혈도 가능. 철분·bismuth 등에 의한 검은 변과 구분</td></tr><tr><td><strong>복통이 배변과 연관됨</strong></td><td>IBS 시사</td></tr><tr><td><strong>반복적 복부 팽만</strong></td><td>DGBI, 변비, 음식 불내성; 위험인자가 있을 때 SIBO 등 고려</td></tr></tbody></table>
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
@@ -41,8 +41,8 @@ GLP-1 계열 약제, 즉 GLP-1 수용체 작용제(예: semaglutide, liraglutide
 * 토혈·혈변·흑색변과 혈역학적 불안정, 실신 또는 의식 변화 `중증 위장관 출혈`
 * 진찰 소견에 비해 매우 심한 갑작스러운 복통, 또는 쇼크를 동반한 복통 `급성 장간막허혈` `대동맥 질환`
 * 심한 복통과 복부 팽만·지속 구토·가스/대변 배출 감소 또는 중단 `장폐색` `교액`
-* 지속적 담즙성 구토 또는 분변성 구토 `기계적 폐색`
-* 침도 삼키지 못하거나 침을 흘리는 급성 음식 매복 `완전 식도 폐색`
+* 심한 복통·복부 팽만을 동반한 지속적 담즙성 구토, 또는 분변성 구토 `기계적 폐색`
+* 침도 삼키지 못하거나 침을 흘리는 급성 음식물 매복 `완전 식도 폐색`
 * 감염 의심과 저혈압·의식 변화·호흡곤란·저관류, 또는 원인 불명의 쇼크 `패혈증` `쇼크`
 * 흉부 압박감·식은땀·호흡곤란을 동반한 상복부 불편감·구역 `급성 관상동맥증후군`
 * 임신 가능성이 있는 여성의 복통과 실신·쇼크 또는 질출혈 `자궁외임신`
@@ -50,7 +50,7 @@ GLP-1 계열 약제, 즉 GLP-1 수용체 작용제(예: semaglutide, liraglutide
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* **(당일)** 침은 삼킬 수 있으나 지속되는 급성 음식 매복 `불완전 식도 폐색`
+* **(당일)** 침은 삼킬 수 있으나 지속되는 급성 음식물 매복 `불완전 식도 폐색`
 * **(당일)** 혈역학적으로 안정적이나 새로 발생한 토혈·흑색변, 또는 지속·반복되는 유의한 혈변 `위장관 출혈`
 * **(당일)** 탈수·전해질 이상 또는 경구 섭취 곤란을 동반한 심한 구역·구토 `탈수` `대사 이상`
 * **(당일)** 발열과 황달·우상복부 통증 `급성 담관염`
@@ -59,20 +59,23 @@ GLP-1 계열 약제, 즉 GLP-1 수용체 작용제(예: semaglutide, liraglutide
 * 무통성 황달 또는 체중 감소를 동반한 새로운 상복부·등 통증 `췌담도 악성종양`
 * 체중 감소·발열·빈혈을 동반한 반복 야간 설사 또는 야간 증상 `염증성 장질환` `분비성 설사`
 * 복부 종괴 촉지 `위장관 종양` `농양`
+* 50세 이상에서 새로 발생한 배변 습관 변화 `대장암`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
 * 40세 이상에서 새로 발생한 소화불량 `위암`
-* 50세 이상에서 새로 발생한 배변 습관 변화 `대장암`
 * 적절한 경험적 치료에도 지속되는 소화불량, 반복 복통 또는 만성 설사 `기질성 질환`
 * _H. pylori_ 제균 실패 또는 제균 여부 미확인 `H. pylori 감염`
 * 조직검사상 위축성 위염·장상피화생
-* 체부 우세 위축성 위염, 또는 원인 불명의 비타민 B12 결핍·철결핍 `자가면역 위염`
+* 체부 우세 위축성 위염, 원인 불명의 비타민 B12 결핍, 또는 출혈·종양이 배제된 원인 불명의 철결핍 `자가면역 위염`
 * 위암·대장암 직계가족력이 있는 환자의 새로 발생하거나 지속되는 위장관 증상 `위암` `대장암`
 * 삶의 질 저하가 크거나 초기 치료에 반응하지 않는 DGBI
 
 {% hint style="info" %}
-**급성 음식 매복**은 완전 폐색이면 가능하면 2시간 이내, 늦어도 6시간 이내, 불완전 폐색이면 24시간 이내에 내시경 처치함 <mark style="color:$info;">\[Endoscopy 2016]</mark>. **급성 장간막허혈**이 의심되면 CT 혈관조영술을 지연하지 않으며, 정상 lactate로 배제하지 않음 <mark style="color:$info;">\[World J Emerg Surg 2022]</mark>. **40세 이상에서 새로 발생한 소화불량**은 연령만으로 응급·당일 검사 대상이 되지 않음. **야간 복통** 하나만으로 기질성 질환을 확정하거나 일률적으로 긴급 검사를 시행하지 않으며, 반복되는 야간 설사, 진행성 경과, 출혈·체중 감소 등 동반 소견을 함께 평가함
+* **급성 음식물 매복**은 완전 폐색이면 가능하면 2시간 이내, 늦어도 6시간 이내, 불완전 폐색이면 24시간 이내에 내시경 처치함 <mark style="color:$info;">\[Endoscopy 2016]</mark>
+* **급성 장간막허혈**이 의심되면 CT 혈관조영술을 지연하지 않으며, 정상 lactate로 배제하지 않음 <mark style="color:$info;">\[World J Emerg Surg 2022]</mark>
+* **40세 이상에서 새로 발생한 소화불량**은 연령만으로 응급·당일 검사 대상이 되지 않음
+* **야간 복통** 하나만으로 기질성 질환을 확정하거나 일률적으로 긴급 검사를 시행하지 않으며, 반복되는 야간 설사, 진행성 경과, 출혈·체중 감소 등 동반 소견을 함께 평가함
 {% endhint %}
 
 ## <mark style="color:green;">진단</mark>
@@ -88,15 +91,15 @@ GLP-1 계열 약제, 즉 GLP-1 수용체 작용제(예: semaglutide, liraglutide
 
 #### <mark style="color:$primary;">Step 2 - 해부학적 위치 분류</mark>
 
-<table data-search="false"><thead><tr><th width="200">부위</th><th>주요 감별 질환</th></tr></thead><tbody><tr><td>식도</td><td>GERD, 식도염(호산구성 식도염 포함), 식도 협착·종양, 식도 운동장애</td></tr><tr><td>상복부</td><td>기능성 소화불량, 위염, 소화성 궤양(PUD), 췌담도 질환</td></tr><tr><td>우상복부</td><td>담석증, 담낭염, 담관염, 간질환</td></tr><tr><td>등으로 방사되는 상복부</td><td>췌장염, 췌장질환, 대동맥 질환</td></tr><tr><td>우하복부</td><td>충수염, 크론병(Crohn disease), 비뇨생식기·부인과 질환(난소 염전, 골반염증질환, 자궁외임신)</td></tr><tr><td>좌하복부</td><td>게실염, 대장염, 비뇨생식기·부인과 질환(난소 염전, 골반염증질환, 자궁외임신)</td></tr><tr><td>전반적 복통</td><td>장염, 장폐색, 장허혈, 복막염, DGBI</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="200">부위</th><th>주요 감별 질환</th></tr></thead><tbody><tr><td><strong>식도</strong></td><td>GERD, 식도염(호산구성 식도염 포함), 식도 협착·종양, 식도 운동장애</td></tr><tr><td><strong>상복부</strong></td><td>기능성 소화불량, 위염, 소화성 궤양(PUD), 췌담도 질환</td></tr><tr><td><strong>우상복부</strong></td><td>담석증, 담낭염, 담관염, 간질환</td></tr><tr><td><strong>등으로 방사되는 상복부</strong></td><td>췌장염, 췌장질환, 대동맥 질환</td></tr><tr><td><strong>우하복부</strong></td><td>충수염, 우측 대장 게실염, 크론병(Crohn disease), 비뇨생식기·부인과 질환(난소 염전, 골반염증질환, 자궁외임신)</td></tr><tr><td><strong>좌하복부</strong></td><td>게실염, 대장염, 비뇨생식기·부인과 질환(난소 염전, 골반염증질환, 자궁외임신)</td></tr><tr><td><strong>전반적 복통</strong></td><td>장염, 장폐색, 장허혈, 복막염, DGBI</td></tr></tbody></table>
 
 {% hint style="warning" %}
-**상복부 불편감·오심**은 급성 관상동맥증후군, 하엽 폐렴, 폐색전증, 대동맥 질환, 당뇨병케톤산증 등 비위장관 질환으로 나타날 수 있음. **고령자·당뇨병 환자·심혈관 위험군**에서는 ECG ± troponin을, 임신 가능성이 있는 여성의 복통·구토에서는 임신반응검사를 임상적으로 고려함
+**상복부 불편감·구역**은 급성 관상동맥증후군, 하엽 폐렴, 폐색전증, 대동맥 질환, 당뇨병케토산증 등 비위장관 질환으로 나타날 수 있음. **고령자·당뇨병 환자·심혈관 위험군**에서는 ECG ± troponin을, 임신 가능성이 있는 여성의 복통·구토에서는 임신반응검사를 임상적으로 고려함
 {% endhint %}
 
 #### <mark style="color:$primary;">Step 3 - 시간 및 유발·완화 패턴 평가</mark>
 
-<table data-search="false"><thead><tr><th width="375">발생 양상</th><th>시사 진단</th></tr></thead><tbody><tr><td>갑작스러운 심한 통증</td><td>천공, 장허혈, 대동맥 질환, 담석 산통·요관 산통</td></tr><tr><td>급성 발현 후 수 시간\~수일 지속</td><td>감염성 위장염, 충수염, 담낭염, 급성 췌장염, 장폐색</td></tr><tr><td>수 주\~수개월 반복</td><td>DGBI, 소화성 궤양, 염증성 장질환, 담석 질환, 신생물</td></tr><tr><td>식후 악화</td><td>PDS, 담낭 질환, 위마비, 만성 장허혈; 위궤양에서도 가능</td></tr><tr><td>공복·야간 악화, 음식 또는 제산제로 일시 호전</td><td>십이지장궤양에서 가능하나 진단적 특이도는 낮음</td></tr><tr><td>복통이 배변과 연관되거나 배변 빈도·형태 변화 동반</td><td>IBS</td></tr><tr><td>금식 중에도 지속되는 야간 설사</td><td>분비성·염증성 설사 등 기질성 질환 가능성</td></tr><tr><td>수면 중 통증·설사로 각성</td><td>기질성 질환 가능성을 높이지만 단독 진단 기준은 아님</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="375">발생 양상</th><th>시사 진단</th></tr></thead><tbody><tr><td><strong>갑작스러운 심한 통증</strong></td><td>천공, 장허혈, 대동맥 질환, 담석 산통·요관 산통</td></tr><tr><td><strong>급성 발현 후 수 시간\~수일 지속</strong></td><td>감염성 위장염, 충수염, 담낭염, 급성 췌장염, 장폐색</td></tr><tr><td><strong>수 주\~수개월 반복</strong></td><td>DGBI, 소화성 궤양, 염증성 장질환, 담석 질환, 신생물</td></tr><tr><td><strong>식후 악화</strong></td><td>PDS, 담낭 질환, 위마비, 만성 장허혈; 위궤양에서도 가능</td></tr><tr><td><strong>공복·야간 악화, 음식 또는 제산제로 일시 호전</strong></td><td>십이지장궤양에서 가능하나 진단적 특이도는 낮음</td></tr><tr><td><strong>복통이 배변과 연관되거나 배변 빈도·형태 변화 동반</strong></td><td>IBS</td></tr><tr><td><strong>금식 중에도 지속되는 야간 설사</strong></td><td>분비성·염증성 설사 등 기질성 질환 가능성</td></tr><tr><td><strong>수면 중 통증·설사로 각성</strong></td><td>기질성 질환 가능성을 높이지만 단독 진단 기준은 아님</td></tr></tbody></table>
 
 {% hint style="info" %}
 **식사·배변과의 연관성 및 통증 위치**는 가능성을 시사할 뿐 진단적 특이도가 제한적임.\
@@ -119,9 +122,9 @@ GLP-1 계열 약제, 즉 GLP-1 수용체 작용제(예: semaglutide, liraglutide
 
 **Rome V를 반영한 성인 DGBI 주요 분류·대표 질환**
 
-* 식도 기능성 질환 : 기능성 흉통, 기능성 삼킴곤란, 기능성 가슴쓰림, 역류과민성
-* 위십이지장 기능성 질환 : 기능성 소화불량(FD: PDS, EPS), 과다 트림 질환(위상부·위 트림), 트림불능증후군(inability to belch syndrome; Rome V 신설), 구역·구토 질환(만성 구역·구토 증후군, 주기성 구토 증후군, 칸나비노이드 과다구토증후군), 반추증후군
-* 장 질환 : 과민성 장 증후군(IBS), 만성 변비(chronic constipation; 기존 기능성 변비), 기능성 설사, 기능성 복부 팽만(functional abdominal bloating)¹⁾
+* 식도 기능성 질환 : 기능성 흉통, 기능성 가슴쓰림, 역류과민성, globus, 기능성 삼킴곤란
+* 위십이지장 기능성 질환 : 기능성 소화불량(FD: PDS, EPS), 과다 트림 질환(위상부·위 트림), 트림불능증후군(inability to belch syndrome; Rome V 신설), 구역·구토 질환(만성 구역·구토증후군, 주기성 구토증후군, 칸나비노이드 과다구토증후군), 되새김증후군
+* 장 질환 : 과민대장증후군(IBS), 만성 변비(chronic constipation; 기존 기능성 변비), 기능성 설사, 기능성 복부 팽만(functional abdominal bloating)¹⁾
 * 중추매개 위장관 통증 장애 : 중추매개 복통증후군(CAPS), 성인 복부 편두통(abdominal migraine)²⁾, 마약성 장증후군/오피오이드 유발 위장관 통각과민
 * 항문직장 질환 : 배변협동장애(dyssynergic defecation)
 
@@ -132,7 +135,7 @@ GLP-1 계열 약제, 즉 GLP-1 수용체 작용제(예: semaglutide, liraglutide
 {% hint style="info" %}
 **Rome V 핵심 변화**
 
-* **성인 식후곤란증후군(PDS)** : 일상생활에 지장을 주는 식후 포만감 및/또는 정상 식사량을 끝내기 어렵게 하는 조기 포만감이 주 2일 이상. 위의 식후 포만감 및/또는 조기 포만감 기준을 충족하는 환자에서는, 식후 2시간 이내 식사로 유발·악화되는 상복부 통증·작열감도 PDS 증상의 일부로 포함될 수 있음
+* **성인 식후곤란증후군(PDS)** : 일상생활에 지장을 주는 식후 충만감 및/또는 정상 식사량을 끝내기 어렵게 하는 조기 포만감이 주 2일 이상. 위의 식후 충만감 및/또는 조기 포만감 기준을 충족하는 환자에서는, 식후 2시간 이내 식사로 유발·악화되는 상복부 통증·작열감도 PDS 증상의 일부로 포함될 수 있음
 * **성인 상복부통증증후군(EPS)** : 일상생활에 지장을 주는 상복부 통증 및/또는 작열감이 주 1일 이상이며 PDS 기준은 충족하지 않음. Rome IV의 PDS-EPS 중복 분류와 구분함. 구역이 주증상이거나 구토가 지속되면 PDS·EPS 진단에서 제외함
 * FD의 연구용 기간 기준은 최소 6개월 전 시작, 최근 3개월간 기준 충족임. 임상에서는 적절한 평가 후 진단·치료하며 연구용 기간을 채우기 위해 진료를 늦추지 않음
 * **성인 IBS** : 지속적이지 않고 반복되는 복통 또는 복부 불편감이 최근 3개월 동안 평균 월 3일 이상이며, 배변과의 관련성·배변 빈도 변화·대변 형태 변화 중 2개 이상과 연관. 증상은 진단 최소 6개월 전에 시작됨; 월경과만 관련된 통증은 해당하지 않음.\
@@ -143,9 +146,9 @@ _<mark style="color:$info;">Ref. Rome Foundation. Rome V Criteria. 2026; Gastrod
 
 #### <mark style="color:$primary;">Step 5 - 경험적 치료 vs 조기 검사</mark>
 
-<table><thead><tr><th width="322">상황</th><th>접근</th></tr></thead><tbody><tr><td>40세 미만 소화불량 + alarm feature 없음</td><td><em>H. pylori</em> test-and-treat 또는 제한된 기간의 경험적 치료 고려</td></tr><tr><td>40세 이상 새로 발생한 소화불량</td><td>조기 상부위장관 내시경 권고</td></tr><tr><td>전형적 GERD 증상 + alarm feature 없음</td><td>경험적 PPI 또는 P-CAB 치료(4\~8주) 가능</td></tr><tr><td>Alarm feature 존재</td><td>증상과 의심 질환에 맞추어 조기 내시경·영상·혈액검사</td></tr><tr><td>지속 구토 / 탈수</td><td>전해질·신기능 평가 및 폐색 등 원인에 따른 영상검사</td></tr><tr><td>만성 설사</td><td>수양성·혈성·지방성 양상을 구분하여 필요한 혈액·대변검사를 선택하고 약물·감염·염증·흡수장애 평가; 수양성 설사에서는 분변 calprotectin/lactoferrin, Giardia, 셀리악병, 담즙산 설사와 현미경적 대장염을 고려</td></tr></tbody></table>
+<table><thead><tr><th width="322">상황</th><th>접근</th></tr></thead><tbody><tr><td><strong>40세 미만 소화불량 + alarm feature 없음</strong></td><td><em>H. pylori</em> test-and-treat 또는 제한된 기간의 경험적 치료 고려</td></tr><tr><td><strong>40세 이상 새로 발생한 소화불량</strong></td><td>조기 상부위장관 내시경 권고</td></tr><tr><td><strong>전형적 GERD 증상 + alarm feature 없음</strong></td><td>경험적 PPI 또는 P-CAB 치료(4\~8주) 가능</td></tr><tr><td><strong>Alarm feature 존재</strong></td><td>증상과 의심 질환에 맞추어 조기 내시경·영상·혈액검사</td></tr><tr><td><strong>지속 구토 / 탈수</strong></td><td>전해질·신기능 평가 및 폐색 등 원인에 따른 영상검사</td></tr><tr><td><strong>만성 설사</strong></td><td>수양성·혈성·지방성 양상을 구분하여 필요한 혈액·대변검사를 선택하고 약물·감염·염증·흡수장애 평가; 수양성 설사에서는 분변 calprotectin/lactoferrin, Giardia, 셀리악병, 담즙산 설사와 현미경적 대장염을 고려</td></tr></tbody></table>
 
-_<mark style="color:$info;">Ref. Clinical Practice Guidelines for Functional Dyspepsia in Korea. J Neurogastroenterol Motil. 2020; Second Asian Consensus Report on Functional Dyspepsia (2025): Updated Recommendations. 2026; 2020 Seoul Consensus on GERD. J Neurogastroenterol Motil. 2021; AGA chronic diarrhea guideline. 2019.</mark>_
+_<mark style="color:$info;">Ref. Clinical Practice Guidelines for Functional Dyspepsia in Korea. J Neurogastroenterol Motil. 2020; Second Asian Consensus Report on Functional Dyspepsia (2025): Updated Recommendations. J Gastroenterol Hepatol. 2026; 2020 Seoul Consensus on GERD. J Neurogastroenterol Motil. 2021; 2025 Focused Update of the Seoul Consensus on GERD. J Neurogastroenterol Motil. 2026; AGA chronic diarrhea guideline. Gastroenterology. 2019.</mark>_
 
 ### <mark style="color:orange;">기본 평가와 표적 검사</mark>
 
@@ -163,24 +166,39 @@ _<mark style="color:$info;">Ref. Clinical Practice Guidelines for Functional Dys
 * 식도 증상은 음식이 내려가다 걸리는 느낌이 전형적이지만, 환자가 지목하는 위치만으로 병변 위치를 확정하지 않음
 * 처음부터 고형식·액체 모두에서 증상이 발생하는 경우 운동장애를 시사
 * 고형식에서 시작하여 진행하는 증상은 협착·종양 등 구조적 병변을 시사
-* 반복 음식 매복·고형식 삼킴곤란, 특히 아토피 병력이 있으면 호산구성 식도염(EoE)을 고려. 육안상 식도가 정상이어도 식도 조직검사가 필요할 수 있으며, 의심 시 식도 2부위 이상에서 6개 이상 생검함
+* 반복 음식물 매복·고형식 삼킴곤란, 특히 아토피 병력이 있으면 호산구성 식도염(EoE)을 고려. 육안상 식도가 정상이어도 식도 조직검사가 필요할 수 있으며, 의심 시 식도 2부위 이상에서 6개 이상 생검함
 
 ### <mark style="color:orange;">만성 설사의 평가</mark>
 
-* 4주 이상 지속되는 설사는 수양성·염증성/혈성·지방성 양상, 체중 변화, 식이·약물, 항생제·입원·여행·수술력을 확인. 고령자·변비 환자는 분변 매복에 의한 넘침설사도 고려
-* 기능성 설사/IBS-D가 의심되는 만성 수양성 설사에서는 분변 calprotectin 또는 lactoferrin으로 IBD 선별을 고려. CRP·ESR만으로 IBD를 배제하지 않음
-* Giardia 분변항원 또는 PCR 검사를 고려. 다중 PCR 위장관 패널을 사용할 때는 Giardia 포함 여부를 확인. 세균·바이러스 패널과 기생충 패널이 별도로 구성될 수 있음. 다른 기생충 검사는 여행·노출 위험에 따라 선택하고, 항생제·의료기관 노출 후 새로 발생한 설사에서는 \_C. difficile\_을 고려
-* 셀리악병(celiac disease) 검사는 글루텐 섭취 중 tTG-IgA와 total IgA를 이용. IgA 결핍 시 IgG 기반 검사로 보완하고, 양성이거나 임상적 의심이 높으면 전문 평가 및 십이지장 생검을 고려. 검사 전에 임의로 글루텐 제한 식이를 시작하지 않음. 국내 유병률은 매우 낮으므로 검사 전 가능성을 고려
-* 담즙산 설사(회장 질환·절제, 담낭절제 후 또는 원발성)와 현미경적 대장염을 고려. 후자는 대장내시경 외관이 정상일 수 있어 의심 시 우측·좌측 대장 생검이 필요함. 국내에서는 담즙산 설사의 확진 검사(SeHCAT, 혈청 7α-C4)를 일반적으로 이용하기 어려워 담즙산 결합제의 경험적 치료를 고려할 수 있음. 반응만으로 확진하거나 무반응만으로 배제하지 않으며, 용량·복약 순응도·내약성과 다른 원인을 함께 평가
-* 혈변·체중 감소·빈혈·저알부민혈증, 지방변·흡수장애, 면역저하 또는 중요한 가족력이 있으면 의심 질환에 따른 평가를 확대. AGA 2019의 제한 검사 권고는 경고 징후가 없는 정상 면역 성인의 만성 수양성 설사에 대한 것으로, 모든 만성 설사에 동일하게 적용하지 않음
+* 4주 이상 지속되는 설사는 수양성·염증성/혈성·지방성 양상, 체중 변화, 식이·약물, 항생제·입원·여행·수술력을 확인
+  * 고령자·변비 환자는 분변 매복에 의한 범람 설사(overflow diarrhea)도 고려
+* 기능성 설사/IBS-D가 의심되는 만성 수양성 설사에서는 분변 calprotectin 또는 lactoferrin으로 IBD 선별을 고려
+  * CRP·ESR만으로 IBD를 배제하지 않음
+* Giardia 대변 항원 또는 PCR 검사를 고려
+  * 다중 PCR 위장관 패널을 사용할 때는 Giardia 포함 여부를 확인. 세균·바이러스 패널과 기생충 패널이 별도로 구성될 수 있음
+  * 다른 기생충 검사는 여행·노출 위험에 따라 선택
+* 항생제·의료기관 노출 후 새로 발생한 설사에서는 _C. difficile_ 감염을 고려
+* 셀리악병(celiac disease) 검사는 글루텐 섭취 중 tTG-IgA와 total IgA를 이용
+  * IgA 결핍 시 IgG 기반 검사로 보완하고, 양성이거나 임상적 의심이 높으면 전문 평가 및 십이지장 생검을 고려
+  * 검사 전에 임의로 글루텐 제한 식이를 시작하지 않음
+  * 국내 유병률은 매우 낮으므로 검사 전 가능성을 고려
+* 담즙산 설사(회장 질환·절제, 담낭절제 후 또는 원발성)를 고려
+  * 국내에서는 확진 검사(SeHCAT, 혈청 7α-C4)를 일반적으로 이용하기 어려워 담즙산 결합제의 경험적 치료를 고려할 수 있음
+  * 반응만으로 확진하거나 무반응만으로 배제하지 않으며, 용량·복약 순응도·내약성과 다른 원인을 함께 평가
+* 현미경적 대장염을 고려. 대장내시경 외관이 정상일 수 있어 의심 시 우측·좌측 대장 생검이 필요함
+* 혈변·체중 감소·빈혈·저알부민혈증, 지방변·흡수장애, 면역저하 또는 중요한 가족력이 있으면 의심 질환에 따른 평가를 확대
+  * AGA 2019의 제한 검사 권고는 경고 징후가 없는 정상 면역 성인의 만성 수양성 설사에 대한 것으로, 모든 만성 설사에 동일하게 적용하지 않음
 
 ### <mark style="color:orange;">구역·구토의 감별 진단</mark>
 
-<table data-search="false"><thead><tr><th width="296">발생 양상·동반 소견</th><th>주요 감별 진단</th></tr></thead><tbody><tr><td>급성, 설사·복통 동반</td><td>감염성 위장염, 식중독</td></tr><tr><td>급성, 심한 복통·복부 팽만</td><td>장폐색, 장허혈, 충수염, 담낭염, 췌장염 등 급성 복부질환</td></tr><tr><td>약물 시작·증량 후</td><td>GLP-1 계열 약제, opioid, 항생제, digoxin, levodopa, 항암제 등</td></tr><tr><td>가임기 여성</td><td>임신; 복통·출혈 동반 시 자궁외임신 등 산부인과 응급질환</td></tr><tr><td>두통·시야 또는 신경학적 증상 동반</td><td>편두통, 두개내압 상승, 중추신경계 질환</td></tr><tr><td>현훈·이명 동반</td><td>말초 또는 중추 전정계 질환</td></tr><tr><td>대사 이상·전신질환 소견</td><td>DKA, 요독증, 부신기능저하, 고칼슘혈증, 갑상선질환 등</td></tr><tr><td>만성 식후 포만감·조기 포만감</td><td>위마비, 위출구 폐색, 기능성 소화불량</td></tr><tr><td>삽화성 반복 구토, 사이에는 호전</td><td>주기성 구토증후군, 편두통 관련 구토</td></tr><tr><td>식후 최근 섭취한 음식이 구역·헛구역질 없이 반복적으로 입으로 올라옴</td><td>반추증후군(rumination syndrome); GERD의 역류 및 실제 구토와 구분</td></tr><tr><td>장기간 cannabis 사용, 뜨거운 목욕으로 일시 호전</td><td>칸나비노이드 과다구토증후군(cannabinoid hyperemesis syndrome); 뜨거운 목욕 반응만으로 확진하지 않으며 대마 중단 후 호전 여부가 중요함</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="296">발생 양상·동반 소견</th><th>주요 감별 진단</th></tr></thead><tbody><tr><td><strong>급성, 설사·복통 동반</strong></td><td>감염성 위장염, 식중독</td></tr><tr><td><strong>급성, 심한 복통·복부 팽만</strong></td><td>장폐색, 장허혈, 충수염, 담낭염, 췌장염 등 급성 복부질환</td></tr><tr><td><strong>약물 시작·증량 후</strong></td><td>GLP-1 계열 약제, opioid, 항생제, digoxin, levodopa, 항암제 등</td></tr><tr><td><strong>가임기 여성</strong></td><td>임신; 복통·출혈 동반 시 자궁외임신 등 산부인과 응급질환</td></tr><tr><td><strong>두통·시야 또는 신경학적 증상 동반</strong></td><td>편두통, 두개내압 상승, 중추신경계 질환</td></tr><tr><td><strong>현훈·이명 동반</strong></td><td>말초 또는 중추 전정계 질환</td></tr><tr><td><strong>대사 이상·전신질환 소견</strong></td><td>DKA, 요독증, 부신기능저하, 고칼슘혈증, 갑상선질환 등</td></tr><tr><td><strong>만성 식후 충만감·조기 포만감</strong></td><td>위마비, 위출구 폐색, 기능성 소화불량</td></tr><tr><td><strong>삽화성 반복 구토, 사이에는 호전</strong></td><td>주기성 구토증후군, 편두통 관련 구토</td></tr><tr><td><strong>식후 최근 섭취한 음식이 구역·헛구역질 없이 반복적으로 입으로 올라옴</strong></td><td>되새김증후군(rumination syndrome); GERD의 역류 및 실제 구토와 구분</td></tr><tr><td><strong>장기간 cannabis 사용, 뜨거운 목욕으로 일시 호전</strong></td><td>칸나비노이드 과다구토증후군(cannabinoid hyperemesis syndrome); 뜨거운 목욕 반응만으로 확진하지 않으며 대마 중단 후 호전 여부가 중요함</td></tr></tbody></table>
 
-* 구토는 능동적 배출이며 대개 구역·헛구역질을 동반함. 수동적 역류·반추와 구분하고, 원인이 불명확한 지속 증상은 약물·대사·기계적 폐색을 먼저 평가함
-* 위마비는 증상만으로 진단하지 않음. 기계적 폐색을 배제하고 객관적 위배출 지연을 확인해야 함. AGA 2025는 의심 환자에서 4시간 위배출검사를 2시간 검사보다 권고함. 검사 전 혈당과 위배출에 영향을 주는 약물의 조정 여부를 검사실 프로토콜에 따라 확인함. 국내에서는 위배출 신티그래피 시행 기관이 제한적임
-* 내시경에서 음식물이 남아 있다는 사실만으로 위마비를 확진하지 않음. 약물·금식 상태·폐색 등도 고려함
+* 구토는 능동적 배출이며 대개 구역·헛구역질을 동반함. 수동적 역류·되새김와 구분하고, 원인이 불명확한 지속 증상은 약물·대사·기계적 폐색을 먼저 평가함
+* 위마비는 증상만으로 진단하지 않음. 기계적 폐색을 배제하고 객관적 위배출 지연을 확인해야 함
+  * AGA 2025는 의심 환자에서 4시간 위배출검사를 2시간 검사보다 권고함
+  * 검사 전 혈당과 위배출에 영향을 주는 약물의 조정 여부를 검사실 프로토콜에 따라 확인함
+  * 국내에서는 위배출 신티그래피 시행 기관이 제한적임
+  * 내시경에서 음식물이 남아 있다는 사실만으로 위마비를 확진하지 않음. 약물·금식 상태·폐색 등도 고려함
 
 ### <mark style="color:orange;">상부위장관 내시경(Upper GI Endoscopy) 적응증</mark> <a href="#upper-gi-endoscopy" id="upper-gi-endoscopy"></a>
 
@@ -197,15 +215,18 @@ _<mark style="color:$info;">Ref. Clinical Practice Guidelines for Functional Dys
 **GLP-1 계열 약제 투여 환자의 내시경 전 주의사항**
 
 * GLP-1 계열 약제는 상부위장관 내시경 시 위 내용물 잔류와 검사 중단·재검사 가능성을 높일 수 있음. 다만 위 내용물 잔류 증가가 임상적으로 유의한 흡인 위험 증가로 직접 이어지는지는 아직 불확실함
-* 증량기·고용량, 오심·구토·복부 팽만, 위배출 지연 질환, opioid 병용은 잔류 위험을 높임. 증상이 없어도 잔류물이 있을 수 있음
+* 증량기·고용량, 구역·구토·복부 팽만, 위배출 지연 질환, opioid 병용은 잔류 위험을 높임. 증상이 없어도 잔류물이 있을 수 있음
 * 검사 전 1회 투여를 보류하면 내시경 관찰을 방해하는 위 잔류물이 줄었다는 소규모 무작위 연구 결과가 있음(주 1회 제제는 마지막 투여 후 7\~13일, 매일 제제는 최소 1일 비투여). 국내 당뇨병 환자에서도 GLP-1 제제 사용 시 위점막 관찰 불량과 재검사가 증가하였음 <mark style="color:$info;">\[JAMA Intern Med 2026; World J Diabetes 2025]</mark>
 * 흡인 감소는 입증되지 않았고 지침 간 권고도 일치하지 않으므로 보류를 일률적 표준으로 적용하지 않음. 약제 유지 또는 보류는 혈당 조절 상태와 투여 목적을 고려하여 검사기관과 상의해 정함 <mark style="color:$info;">\[Clin Gastroenterol Hepatol 2025; Br J Anaesth 2025]</mark>
 * 검사 전 24시간 고형식을 피하고 맑은 유동식만 섭취하는 방법이 합리적임. 이후 금식 시간은 검사기관 지침에 따름
-* 당뇨병 환자는 식이 제한·약제 보류 기간에 혈당을 확인하고 필요시 혈당강하제를 조정함. 오심·구토 등 증상이 심하면 선택적 내시경은 연기를 고려함
+* 당뇨병 환자는 식이 제한·약제 보류 기간에 혈당을 확인하고 필요시 혈당강하제를 조정함. 구역·구토 등 증상이 심하면 선택적 내시경은 연기를 고려함
 {% endhint %}
 
 {% hint style="info" %}
-40세 미만이고 alarm feature가 없는 소화불량에서는 _H. pylori_ 요소호기검사(UBT) 또는 분변항원검사에 따른 **test-and-treat** 전략이나 제한된 기간의 경험적 치료를 고려할 수 있음. 다만 우리나라는 위암 고발생 지역이므로 위험도와 임상 경과에 따라 내시경 문턱을 낮춤. _H. pylori_ 검사 전 PPI/P-CAB는 최소 2주, 항생제와 bismuth는 최소 4주 중단함. 제균 치료 후에는 항생제·bismuth 종료 최소 4주 후, PPI/P-CAB 중단 최소 2주 후 UBT·분변항원검사 또는 적절한 생검검사로 제균 성공을 확인함. 혈청항체검사는 제균 성공 확인에 사용하지 않음
+* 40세 미만이고 alarm feature가 없는 소화불량에서는 _H. pylori_ 요소호기검사(UBT) 또는 대변 항원검사에 따른 **test-and-treat** 전략이나 제한된 기간의 경험적 치료를 고려할 수 있음
+* 우리나라는 위암 고발생 지역이므로 위험도와 임상 경과에 따라 내시경 문턱을 낮춤
+* _H. pylori_ 검사 전 PPI/P-CAB는 최소 2주, 항생제와 bismuth는 최소 4주 중단함
+* 제균 치료 후에는 항생제·bismuth 종료 최소 4주 후, PPI/P-CAB 중단 최소 2주 후 UBT·대변 항원검사 또는 적절한 생검검사로 제균 성공을 확인함. 혈청항체검사는 제균 성공 확인에 사용하지 않음 (☞ [헬리코박터 감염](080_-h_pylori-infection.md))
 {% endhint %}
 
 #### <mark style="color:$primary;">우리나라 위암 국가검진</mark>
@@ -215,7 +236,11 @@ _<mark style="color:$info;">Ref. Clinical Practice Guidelines for Functional Dys
 * 75세 이상은 건강 상태·기대여명·검진 이득과 위해를 고려하여 개별 결정함. 이 근거 기반 권고안의 연령 범위와 국가검진사업의 행정상 대상 기준은 구분함
 * 무증상 인구의 검진 주기는 증상 환자의 진단 내시경 시기와 동일한 개념이 아님
 * 위축성 위염·장상피화생 환자의 추적 간격은 병변 범위, 조직학적 중증도(OLGA/OLGIM), 위암 가족력, _H. pylori_ 상태 및 내시경 질에 따라 개별화
-* 광범위 장상피화생, 불완전형 장상피화생, OLGA/OLGIM III-IV 또는 위암 직계가족력 등 고위험 소견이 있으면 전문 평가로 추적 간격을 개별화함. 국내 2023 지침은 2년보다 짧은 추적 간격의 이득을 판단할 근거가 불충분하여 찬반 권고를 제시하지 못했으므로, 위 소견만으로 일률적인 연 1회 검사를 권고하지 않음. 2026년 출판 APAGE 권고는 OLGA/OLGIM III-IV에서 2년 간격 추적을 조건부 권고함. 국가검진과 병변별 감시 내시경의 목적을 구분하고 국내 검진 일정·개별 위험도를 함께 고려함. 조직학적 이형성·종양 의심 병변은 별도 진단·치료 경로를 적용
+* 광범위 장상피화생, 불완전형 장상피화생, OLGA/OLGIM III-IV 또는 위암 직계가족력 등 고위험 소견이 있으면 전문 평가로 추적 간격을 개별화함
+  * 국내 2023 지침은 2년보다 짧은 추적 간격의 이득을 판단할 근거가 불충분하여 찬반 권고를 제시하지 못했으므로, 위 소견만으로 일률적인 연 1회 검사를 권고하지 않음
+  * 2026년 출판 APAGE 권고는 OLGA/OLGIM III-IV에서 2년 간격 추적을 조건부 권고함
+  * 국가검진과 병변별 감시 내시경의 목적을 구분하고 국내 검진 일정·개별 위험도를 함께 고려함
+* 조직학적 이형성·종양 의심 병변은 별도 진단·치료 경로를 적용
 
 ***
 
@@ -223,21 +248,29 @@ _<mark style="color:$info;">Ref. Clinical Practice Guidelines for Functional Dys
 flowchart TD
     A["위장관 증상"] --> B["Red Flags의 즉각 조치<br/>항목에 해당?"]
     B -- "예" --> C["응급 평가·안정화<br/>및 즉시 의뢰"]
-    B -- "아니오" --> D["Red Flags의 당일~수일 내 평가<br/>항목에 해당?"]
+    B -- "아니오" --> D["Red Flags의 당일~수일 내<br/>평가 항목에 해당?"]
     D -- "예" --> E["긴급도에 따라<br/>당일~수일 내 원인 평가"]
     D -- "아니오" --> F["Red Flags의 조기 평가 및<br/>추적 항목에 해당?"]
     F -- "예" --> G["조기 원인 평가<br/>및 추적 계획"]
     F -- "아니오" --> H["<u>병력·진찰</u><br/>•주증상·위치·시간 양상<br/>•약물·식이·위험인자"]
     H --> I["증상별 필요한 검사<br/>및 원인 평가"]
     I --> J["검사·증상 양상에 따라<br/>진단·치료 단계로"]
-    classDef question fill:#fff9c4,stroke:#ffe082
-    classDef test fill:#e8f5e9,stroke:#81c784
-    classDef next fill:#e8eaf6,stroke:#9fa8da
-    class B,D,F question
-    class E,G,H,I test
-    class J next
-    style A fill:#eeeeee,stroke:#888888,stroke-width:2px
-    style C fill:#ffdddd,stroke:#d32f2f,stroke-width:2px
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef followup fill:#d0e8ff,stroke:#1a6abf
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    classDef lab fill:#e8f8e8,stroke:#4caf50
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    class A start
+    class B,D,F decision
+    class C emergency
+    class E caution
+    class G followup
+    class H plain
+    class I lab
+    class J care
 ```
 
 > _치료 중 증상이 지속·악화하거나 새로운 경고 징후가 생기면 처음 단계부터 다시 평가_
@@ -255,7 +288,9 @@ flowchart TD
 ### <mark style="color:orange;">트림 및 복부 팽만의 평가 및 관리</mark>
 
 {% hint style="info" %}
-**bloating**은 주관적 팽만감, **distention**은 객관적 복부 팽창을 의미. 두 증상이 반드시 함께 존재하지는 않음. 난치성 복부 팽창에서는 횡격막-복벽 불협응(abdominophrenic dyssynergia, APD)을 고려. 횡격막 호흡 훈련과 함께 전문기관의 복흉부 근육 재교육 biofeedback을 고려할 수 있으며, 변비·배변협동장애에 대한 골반저 biofeedback과 구분함. 새로 생겨 지속·진행하는 팽만은 복수·복부/골반 종괴·난소 질환 등 비위장관 원인도 평가
+* **bloating**은 주관적 팽만감, **distension**은 객관적 복부 팽창을 의미. 두 증상이 반드시 함께 존재하지는 않음
+* 난치성 복부 팽창에서는 횡격막-복벽 불협응(abdominophrenic dyssynergia, APD)을 고려. 횡격막 호흡 훈련과 함께 전문기관의 복흉부 근육 재교육 biofeedback을 고려할 수 있으며, 변비·배변협동장애에 대한 골반저 biofeedback과 구분함
+* 새로 생겨 지속·진행하는 팽만은 복수·복부/골반 종괴·난소 질환 등 비위장관 원인도 평가
 {% endhint %}
 
 #### <mark style="color:$primary;">트림</mark>
@@ -275,8 +310,8 @@ flowchart TD
 * 경고 징후를 먼저 평가하며, 변비·음식 불내성이 있어도 기질성 질환을 함께 고려
   * 설명되지 않는 체중 감소는 10%라는 수치에 도달해야만 경고 징후가 되는 것이 아님
 * 원인별 평가·치료 경로는 상호 배타적이지 않음. 필요한 경로를 병행하고, 초기 치료 후에도 증상이 지속·악화하면 다시 평가
-* SIBO(small intestinal bacterial overgrowth) 호흡검사 기질은 포도당(glucose) 또는 락툴로오스(lactulose)임. 유당(lactose) 호흡검사는 유당 흡수장애 평가에 이용하며 SIBO 검사와 구분
-  * 소장 흡인액 배양은 호흡검사와 별개의 선택적 검사임
+* SIBO(small intestinal bacterial overgrowth) 호기검사 기질은 포도당(glucose) 또는 락툴로오스(lactulose)임. 유당(lactose) 호기검사는 유당 흡수장애 평가에 이용하며 SIBO 검사와 구분
+  * 소장 흡인액 배양은 호기검사와 별개의 선택적 검사임
   * 팽만만으로 SIBO를 진단하거나 항생제를 일률적으로 투여하지 않음
 * 셀리악병 평가가 필요하면 글루텐을 제한하기 전에 검사함
   * NCGS(nonceliac gluten sensitivity) 의심 시 셀리악병·밀 알레르기 등 다른 원인을 먼저 평가하며, 반응에 따라 식이를 개별화함
@@ -289,13 +324,13 @@ flowchart TD
 
 <figure><img src="../.gitbook/assets/074_belching_algorithm_v3.png" alt="트림 의심 환자의 평가와 유형별 관리 알고리듬"><figcaption></figcaption></figure>
 
-<p align="center"><strong>트림 및 트림 불능의 평가·관리</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌: Moshiree B, et al. Gastroenterology. 2023;165(3):791-800.e3, Fig. 4;</mark></em><br><em><mark style="color:$info;">Rome V: Törnblom H, et al. Gastroenterology. 2026;170(6):1240-1260;</mark></em><br><em><mark style="color:$info;">Katz PO, et al. Am J Gastroenterol. 2022;117(1):27-56)</mark></em></p>
+<p align="center"><strong>트림 및 트림 불능의 평가·관리</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Moshiree B, et al. Gastroenterology. 2023;165(3):791-800.e3, Fig. 4;</mark></em><br><em><mark style="color:$info;">Rome V: Törnblom H, et al. Gastroenterology. 2026;170(6):1240-1260;</mark></em><br><em><mark style="color:$info;">Katz PO, et al. Am J Gastroenterol. 2022;117(1):27-56)</mark></em></p>
 
 ***
 
 <figure><img src="../.gitbook/assets/074_bloating_algorithm_v2.png" alt="경고 징후를 먼저 평가하는 복부 팽만감 및 복부 팽창 알고리듬"><figcaption></figcaption></figure>
 
-<p align="center"><strong>복부 팽만감·복부 팽창의 평가와 관리</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌: Moshiree B, et al. Gastroenterology. 2023;165(3):791-800.e3, Fig. 5;</mark></em><br><em><mark style="color:$info;">Pimentel M, et al. Am J Gastroenterol. 2020;115(2):165-178;</mark></em><br><em><mark style="color:$info;">Rome V: Corsetti M, et al. Gastroenterology. 2026;170(6):1261-1282;</mark></em><br><em><mark style="color:$info;">Melchior C, et al. United European Gastroenterol J. 2025;13(9):1613-1651)</mark></em></p>
+<p align="center"><strong>복부 팽만감·복부 팽창의 평가와 관리</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Moshiree B, et al. Gastroenterology. 2023;165(3):791-800.e3, Fig. 5;</mark></em><br><em><mark style="color:$info;">Pimentel M, et al. Am J Gastroenterol. 2020;115(2):165-178;</mark></em><br><em><mark style="color:$info;">Rome V: Corsetti M, et al. Gastroenterology. 2026;170(6):1261-1282;</mark></em><br><em><mark style="color:$info;">Melchior C, et al. United European Gastroenterol J. 2025;13(9):1613-1651)</mark></em></p>
 
 > _<mark style="color:$info;">APD = abdominophrenic dyssynergia; ARM = anorectal manometry; BET = balloon expulsion test; CBT = 인지행동치료; FODMAP = fermentable oligosaccharides, disaccharides, monosaccharides and polyols; HRIM = high-resolution impedance manometry; NCGS = nonceliac gluten sensitivity; R-CPD = retrograde cricopharyngeal dysfunction; SIBO = small intestinal bacterial overgrowth; TLESR = transient lower esophageal sphincter relaxation; VH = visceral hypersensitivity</mark>_
 
@@ -306,10 +341,10 @@ flowchart TD
 1. 병력·신체진찰과 impedance-pH 검사는 위상부 트림(supragastric belching; 공기가 위까지 도달하지 않고 식도로 들어왔다가 배출됨)과 위 트림(gastric belching)의 감별에 도움이 됨
 2. Supragastric belching에는 인지행동치료, 횡격막 호흡, 언어치료(speech therapy) 등 장-뇌 행동치료를 단독 또는 병합하여 고려. Central neuromodulator는 별도의 약물 치료 선택지로 고려할 수 있음
 3. 원발성 복부 팽만/팽창에는 증상 기반 Rome 진단기준을 사용함. AGA 2023 원문은 당시 Rome IV를 인용하였음. Rome V에서는 진단명을 기능성 복부 팽만(functional abdominal bloating)으로 변경하였으나, 진단기준에는 반복되는 주관적 팽만 및/또는 눈에 보이는 복부 팽창이 포함됨. 이 증상이 평균 주 1회 이상 나타나는 주증상이어야 하며, IBS·만성 변비·기능성 설사·PDS 기준을 충족하지 않아야 함(최소 6개월 전 시작, 최근 3개월간 기준 충족)
-4. 탄수화물 효소 결핍은 식이 제한 및/또는 호흡 검사로 평가할 수 있음. SIBO 위험이 있는 일부 환자에서는 소장 흡인액 배양 또는 glucose/lactulose 기반 수소 호흡검사를 선택적으로 고려. 호흡 검사는 위양성·위음성 및 장 통과시간의 영향을 고려하여 해석하며, 팽만만으로 SIBO를 진단하지 않음
+4. 탄수화물 효소 결핍은 식이 제한 및/또는 호기검사로 평가할 수 있음. SIBO 위험이 있는 일부 환자에서는 소장 흡인액 배양 또는 glucose/lactulose 기반 수소 호기검사를 선택적으로 고려. 호기검사는 위양성·위음성 및 장 통과시간의 영향을 고려하여 해석하며, 팽만만으로 SIBO를 진단하지 않음
 5. 복부 팽만 환자에서 셀리악병 혈청검사를 고려할 수 있음. 만성 설사·철결핍·체중 감소·가족력 등 위험도를 함께 평가하며, 검사 방법과 양성 후 접근은 진단 절을 따름
 6. Alarm feature, 최근 증상 악화 또는 비정상 신체진찰 소견이 있을 때 복부 영상 또는 상부위장관 내시경을 선택. 안정적인 단독 팽만에서 두 검사를 일상적으로 시행하지 않음
-7. Gastric emptying study는 복부 팽만에 일상적으로 시행하지 않으며, 오심·구토가 동반된 경우 고려
+7. Gastric emptying study는 복부 팽만에 일상적으로 시행하지 않으며, 구역·구토가 동반된 경우 고려
 8. 변비 연관 복부 팽만 또는 배출 장애 환자에서는 골반저 질환을 배제하기 위한 anorectal physiology test를 고려
 9. Low-FODMAP 등 제한 식이는 가능하면 위장관 영양 전문 영양사의 지도하에 시행하고, 반응 확인 후 불필요한 장기 제한을 피함
 10. AGA 2023은 복부 팽만/팽창 치료 목적으로 probiotics 사용을 권고하지 않음
@@ -330,7 +365,7 @@ flowchart TD
 * **복통과 배변의 연관성** : IBS를 시사하지만 다른 질환을 배제하지 않음
 * **진행성 삼킴곤란** : 구조적 식도 질환 배제 필요; 내시경 평가 대상
 * **산통성 복통 + 팽만 + 구토 + 가스/대변 배출 중단** : 장폐색 가능성; 부분 폐색에서는 일부 배변이 남을 수 있음
-* **식후 조기 포만감 + 오심/구토** : 기계적 폐색을 먼저 배제한 후 위마비 의심 시 표준화된 4시간 고형식 위배출검사 고려
+* **식후 조기 포만감 + 구역/구토** : 기계적 폐색을 먼저 배제한 후 위마비 의심 시 표준화된 4시간 고형식 위배출검사 고려
 * **증상 기반 기준 충족 + 적절한 기본 평가에서 원인 불명** : DGBI를 적극적으로 진단하고 brain-gut 접근 고려
 * **GLP-1 계열 약제 시작·증량 후 위장관 증상** : 약물 관련성을 평가하되 지속적·중증 증상에서는 다른 원인을 함께 배제하고 처방 의료진과 용량 조정을 협의
 
@@ -355,12 +390,12 @@ flowchart TD
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **복용약 확인** - 새로 시작하거나 증량한 약과 증상의 시간 관계 확인; 처방약·일반약·건강기능식품·한약·하제를 함께 확인하고, 필요한 약의 감량·중단은 처방 의료진과 협의
+* **복용약 확인** - 새로 시작하거나 증량한 약과 증상의 시간 관계 확인; 처방약·일반약·건강기능식품·한약·하제를 함께 확인하고, 필요한 약의 감량·중단은 주치의와 협의
 * **GLP-1 계열 약제** - 내시경 예약 시 사용 사실을 알리도록 안내; 검사 전 식이·약제 보류는 내시경·마취기관 지침과 혈당 조절 상태에 따라 결정
-* _**H. pylori**_ **검사 전 휴약** - 요소호기·분변항원검사 전 PPI/P-CAB 최소 2주, 항생제·bismuth 최소 4주 중단; 중단 일정과 대체 치료는 의료진과 협의
+* _**H. pylori**_ **검사 전 휴약** - 요소호기·대변 항원검사 전 PPI/P-CAB 최소 2주, 항생제·bismuth 최소 4주 중단; 중단 일정과 대체 치료는 주치의와 협의
   * 제균 성공 확인은 항생제·bismuth 종료 최소 4주 후 시행하며 위 휴약 조건도 충족해야 함; 혈청항체검사는 제균 확인용이 아님
-* **팽만** - 팽만만으로 항생제나 prokinetic을 반복 사용하지 않음; 중추 신경조절약물·baclofen 등은 적응증과 환자별 위험 검토, 처방 시 최신 품목정보·급여기준 확인
-* **음식 매복·장폐색 의심** - 물·음식·경구약을 억지로 삼키게 하거나 구토를 유도하지 않고 긴급 평가; 경고 징후를 증상약으로 가리고 평가를 미루지 않음
+* **팽만** - 팽만만으로 항생제나 prokinetic을 반복 사용하지 않음; 중추 신경조절약물·baclofen 등은 적응증과 환자별 위험을 검토
+* **음식물 매복·장폐색 의심** - 물·음식·경구약을 억지로 삼키게 하거나 구토를 유도하지 않고 긴급 평가; 경고 징후를 증상약으로 가리고 평가를 미루지 않음
 
 ***
 
@@ -368,108 +403,76 @@ flowchart TD
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-*   Drossman DA, et al. Disorders of Gut-Brain Interaction and the Rome V Process. Gastroenterology. 2026;170(6):1083-1098. - Rome V 개정 과정과 DGBI 분류
-
-    [https://doi.org/10.1053/j.gastro.2026.02.014](https://doi.org/10.1053/j.gastro.2026.02.014)
-*   Rome Foundation. Rome V Criteria. 2026. - DGBI 분류 및 PDS·IBS 등 증상 기반 진단기준
-
-    [https://theromefoundation.org/rome-v-criteria/](https://theromefoundation.org/rome-v-criteria/)
-*   Oh JH, et al. Clinical Practice Guidelines for Functional Dyspepsia in Korea. J Neurogastroenterol Motil. 2020;26(1):29-50. - 국내 소화불량 평가 및 40세 이상 내시경 접근
-
-    [https://pubmed.ncbi.nlm.nih.gov/31917913/](https://pubmed.ncbi.nlm.nih.gov/31917913/)
-*   Mahadeva S, et al. Second Asian Consensus Report on Functional Dyspepsia (2025): Updated Recommendations. J Gastroenterol Hepatol. 2026;41(3):832-853. doi:10.1111/jgh.70222. - 아시아 지역 기능성 소화불량 진단·치료 원칙
-
-    [https://pubmed.ncbi.nlm.nih.gov/41656163/](https://pubmed.ncbi.nlm.nih.gov/41656163/)
-*   Jung HK, et al. 2020 Seoul Consensus on the Diagnosis and Management of Gastroesophageal Reflux Disease. J Neurogastroenterol Motil. 2021;27(4):453-481. - 국내 GERD 진단과 경험적 PPI/P-CAB 치료
-
-    [https://doi.org/10.5056/jnm21077](https://doi.org/10.5056/jnm21077)
-*   Moshiree B, et al. AGA Clinical Practice Update on Evaluation and Management of Belching, Abdominal Bloating, and Distention: Expert Review. Gastroenterology. 2023;165(3):791-800.e3. doi:10.1053/j.gastro.2023.04.039. - 트림·복부 팽만·팽창의 평가와 행동·식이·약물 접근
-
-    [https://gastro.org/clinical-guidance/evaluation-and-management-of-belching-abdominal-bloating-and-distention/](https://gastro.org/clinical-guidance/evaluation-and-management-of-belching-abdominal-bloating-and-distention/)
-*   Staller K, et al. AGA Clinical Practice Guideline on Management of Gastroparesis. Gastroenterology. 2025;169(5):828-861. doi:10.1053/j.gastro.2025.08.004. - 위마비 의심 시 4시간 위배출검사
-
-    [https://pubmed.ncbi.nlm.nih.gov/40976635/](https://pubmed.ncbi.nlm.nih.gov/40976635/)
-*   Smalley W, et al. AGA Clinical Practice Guidelines on the Laboratory Evaluation of Functional Diarrhea and Diarrhea-Predominant Irritable Bowel Syndrome in Adults. Gastroenterology. 2019. - 만성 수양성 설사에서 선별 검사와 감별
-
-    [https://pubmed.ncbi.nlm.nih.gov/31302098/](https://pubmed.ncbi.nlm.nih.gov/31302098/)
-*   국립암센터. 국가 위암 검진 권고안(2025). 2026년 개정안 발표. - 위내시경 단독 1차 검진, 2년 간격 및 고령자 개별 판단
-
-    [https://www.cancer.go.kr/download.do?uuid=aee14bea-4026-4bbd-8e96-476903584660.pdf](https://www.cancer.go.kr/download.do?uuid=aee14bea-4026-4bbd-8e96-476903584660.pdf)
-*   Kang SJ, et al. Clinical Practice Guideline for Gastritis in Korea. J Korean Med Sci. 2023;38(13):e115. doi:10.3346/jkms.2023.38.e115. - 위축성 위염·장상피화생의 평가; 2년 미만 추적 간격에 대한 근거 불충분
-
-    [https://pubmed.ncbi.nlm.nih.gov/37012690/](https://pubmed.ncbi.nlm.nih.gov/37012690/)
-*   Kindel TL, et al. Multi-society Clinical Practice Guidance for the Safe Use of Glucagon-like Peptide-1 Receptor Agonists in the Perioperative Period. Clin Gastroenterol Hepatol. 2025;23(12):2083-2085. doi:10.1016/j.cgh.2024.10.003. Epub 2024 Oct 29. - 위험 평가, 약제 지속과 24시간 유동식 등 시술 전 관리
-
-    [https://pubmed.ncbi.nlm.nih.gov/39480373/](https://pubmed.ncbi.nlm.nih.gov/39480373/)
-*   Oprea AD, et al. Perioperative Management of Patients Taking Glucagon-Like Peptide 1 Receptor Agonists: Society for Perioperative Assessment and Quality Improvement (SPAQI) Multidisciplinary Consensus Statement. Br J Anaesth. 2025;135(1):48-78. doi:10.1016/j.bja.2025.04.001. - GLP-1 작용제 사용 환자의 식이·금식 및 시술 전후 관리
-
-    [https://pubmed.ncbi.nlm.nih.gov/40379536/](https://pubmed.ncbi.nlm.nih.gov/40379536/)
-*   Oh YE, et al. Effect of Glucagon-Like Peptide-1 Receptor Agonists on Gastric Mucosal Visibility During Upper Endoscopy in Asian Patients With Diabetes. World J Diabetes. 2025;16(12):112694. doi:10.4239/wjd.v16.i12.112694. - 국내 당뇨병 환자에서 위점막 가시성 및 검사 중단·재검사와의 연관성
-
-    [https://pubmed.ncbi.nlm.nih.gov/41480609/](https://pubmed.ncbi.nlm.nih.gov/41480609/)
-*   Ahmad AI, et al. Holding vs Continuing GLP-1/GIP Agonists Before Upper Endoscopy: The OCULUS Randomized Clinical Trial. JAMA Intern Med. 2026;186(5):578-584. doi:10.1001/jamainternmed.2026.0027. - 용량 1회 보류와 잔류 위 내용물; 흡인 사건에 관한 결론의 한계
-
-    [https://pubmed.ncbi.nlm.nih.gov/41837981/](https://pubmed.ncbi.nlm.nih.gov/41837981/)
-*   Chey WD, et al. ACG Clinical Guideline: Treatment of Helicobacter pylori Infection. Am J Gastroenterol. 2024. - 제균 확인 시점 및 PPI/P-CAB·항생제·bismuth 중단 간격
-
-    [https://doi.org/10.14309/ajg.0000000000002968](https://doi.org/10.14309/ajg.0000000000002968)
-*   UEG/ESNM. European Guideline on Chronic Nausea and Vomiting. United European Gastroenterol J. 2025;13:427-471. - 구토·역류·반추 구분 및 운동장애 평가
-
-    [https://pubmed.ncbi.nlm.nih.gov/39754724/](https://pubmed.ncbi.nlm.nih.gov/39754724/)
-*   Camilleri M, et al. ACG Clinical Guideline: Gastroparesis. Am J Gastroenterol. 2022. - 내시경 잔류 음식만으로 위마비를 확진할 수 없음
-
-    [https://pmc.ncbi.nlm.nih.gov/articles/PMC9373497/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9373497/)
-*   Miehlke S, et al. European Guidelines on Microscopic Colitis: UEG and EMCG. United European Gastroenterol J. 2021;9:13-37. - 정상 내시경 외관에서도 우측·좌측 대장 생검
-
-    [https://pubmed.ncbi.nlm.nih.gov/33619914/](https://pubmed.ncbi.nlm.nih.gov/33619914/)
-*   Rubio-Tapia A, et al. ACG Guidelines Update: Diagnosis and Management of Celiac Disease. Am J Gastroenterol. 2023. - 혈청검사·IgA 결핍·생검 평가
-
-    [https://pubmed.ncbi.nlm.nih.gov/36602836/](https://pubmed.ncbi.nlm.nih.gov/36602836/)
-*   Dhar A, et al. BSG and BSPGHAN Joint Consensus Guidelines on the Diagnosis and Management of Eosinophilic Oesophagitis in Children and Adults. Gut. 2022. - 삼킴곤란·음식 매복에서 정상 육안 소견에도 식도 생검 고려
-
-    [https://pmc.ncbi.nlm.nih.gov/articles/PMC9279848/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9279848/)
-*   Birk M, et al. Removal of Foreign Bodies in the Upper Gastrointestinal Tract in Adults: ESGE Clinical Guideline. Endoscopy. 2016;48(5):489-496. - 완전 식도 폐색의 응급 내시경과 음식 매복의 처치 시한
-
-    [https://pubmed.ncbi.nlm.nih.gov/26862844/](https://pubmed.ncbi.nlm.nih.gov/26862844/)
-*   Ko CW, et al. AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia. Gastroenterology. 2020. - 성인 남성·폐경 후 여성의 상부·하부위장관 평가
-
-    [https://pubmed.ncbi.nlm.nih.gov/32810434/](https://pubmed.ncbi.nlm.nih.gov/32810434/)
-*   Bala M, et al. Acute Mesenteric Ischemia: Updated Guidelines of the World Society of Emergency Surgery. World J Emerg Surg. 2022;17:54. - 의심 시 CT 혈관조영술, 정상 lactate의 배제 한계
-
-    [https://doi.org/10.1186/s13017-022-00443-x](https://doi.org/10.1186/s13017-022-00443-x)
-*   Törnblom H, et al. Gastroduodenal Disorders. Gastroenterology. 2026;170(6):1240-1260. - Rome V PDS·EPS 및 트림불능증후군
-
-    [https://doi.org/10.1053/j.gastro.2026.01.038](https://doi.org/10.1053/j.gastro.2026.01.038)
-*   Corsetti M, et al. Bowel Disorders. Gastroenterology. 2026;170(6):1261-1282. - Rome V IBS·만성 변비·기능성 복부 팽만
-
-    [https://doi.org/10.1053/j.gastro.2026.02.003](https://doi.org/10.1053/j.gastro.2026.02.003)
-*   Fukudo S, et al. Centrally Mediated Disorders of Gastrointestinal Pain. Gastroenterology. 2026;170(6):1283-1302. - 성인 복부 편두통과 중추매개 통증 장애
-
-    [https://doi.org/10.1053/j.gastro.2025.12.038](https://doi.org/10.1053/j.gastro.2025.12.038)
-*   Staller K, et al. Epidemiologic, Clinical, and Psychological Characteristics of Individuals With Self-Reported Irritable Bowel Syndrome Based on the Rome V vs Rome IV Criteria. Clin Gastroenterol Hepatol. Published online July 30, 2026. - 영국 자가보고 IBS 성인의 기준별 특성과 추적 안정성
-
-    [https://doi.org/10.1016/j.cgh.2026.07.022](https://doi.org/10.1016/j.cgh.2026.07.022)
-*   Melchior C, et al. European Consensus on Functional Bloating and Abdominal Distension - An ESNM/UEG Recommendations for Clinical Management. United European Gastroenterol J. 2025;13(9):1613-1651. - APD biofeedback 및 probiotics 근거; 2026년 정정 반영 원문 참조
-
-    [https://doi.org/10.1002/ueg2.70098](https://doi.org/10.1002/ueg2.70098)
-*   Leung WK, et al. Asian Pacific Association of Gastroenterology Task Force Recommendations on Surveillance for Helicobacter pylori Associated Gastric Premalignant Conditions. Gut. 2026;75(4):685-704. Epub 2025 Oct 7. - 위험도에 따른 위 전암성 병변 감시
-
-    [https://doi.org/10.1136/gutjnl-2025-335823](https://doi.org/10.1136/gutjnl-2025-335823)
-*   Katz PO, et al. ACG Clinical Guideline: Guidelines for the Diagnosis and Management of Gastroesophageal Reflux Disease. Am J Gastroenterol. 2022;117(1):27-56. - 트림 환자의 GERD 치료·baclofen·항역류수술 적용 조건
-
-    [https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/](https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/)
-*   Pimentel M, et al. ACG Clinical Guideline: Small Intestinal Bacterial Overgrowth. Am J Gastroenterol. 2020;115(2):165-178. - 포도당·락툴로오스 호흡검사 및 선택적 치료
-
-    [https://doi.org/10.14309/ajg.0000000000000501](https://doi.org/10.14309/ajg.0000000000000501)
-*   Sadowski DC, et al. Canadian Association of Gastroenterology Clinical Practice Guideline on the Management of Bile Acid Diarrhea. J Can Assoc Gastroenterol. 2020. - 담즙산 결합제 경험적 치료의 한계
-
-    [https://pmc.ncbi.nlm.nih.gov/articles/PMC6985689/](https://pmc.ncbi.nlm.nih.gov/articles/PMC6985689/)
+* Drossman DA, et al. [Disorders of Gut-Brain Interaction and the Rome V Process](https://doi.org/10.1053/j.gastro.2026.02.014). Gastroenterology 2026;170(6):1083-1098
+  * Rome V 개정 과정과 DGBI 분류
+* Rome Foundation. [Rome V Criteria](https://theromefoundation.org/rome-v-criteria/). 2026
+  * DGBI 분류 및 PDS·IBS 등 증상 기반 진단기준
+* Oh JH, et al. [Clinical Practice Guidelines for Functional Dyspepsia in Korea](https://pubmed.ncbi.nlm.nih.gov/31917913/). J Neurogastroenterol Motil 2020;26(1):29-50
+  * 국내 소화불량 평가 및 40세 이상 내시경 접근
+* Mahadeva S, et al. [Second Asian Consensus Report on Functional Dyspepsia (2025): Updated Recommendations](https://doi.org/10.1111/jgh.70222). J Gastroenterol Hepatol 2026;41(3):832-853
+  * 아시아 지역 기능성 소화불량 진단·치료 원칙
+* Jung HK, et al. [2020 Seoul Consensus on the Diagnosis and Management of Gastroesophageal Reflux Disease](https://doi.org/10.5056/jnm21077). J Neurogastroenterol Motil 2021;27(4):453-481
+  * 국내 GERD 진단과 경험적 PPI/P-CAB 치료
+* Huh CW, et al. [2025 Focused Update of the Seoul Consensus on Gastroesophageal Reflux Disease: Evidence-based Recommendations on Acid Suppressive Therapy](https://doi.org/10.5056/jnm25128). J Neurogastroenterol Motil 2026;32(1):7-18
+  * 비미란성·경증 미란성 역류질환의 초기 PPI 또는 P-CAB 4\~8주 치료
+* Moshiree B, et al. [AGA Clinical Practice Update on Evaluation and Management of Belching, Abdominal Bloating, and Distention: Expert Review](https://doi.org/10.1053/j.gastro.2023.04.039). Gastroenterology 2023;165(3):791-800.e3
+  * 트림·복부 팽만·팽창의 평가와 행동·식이·약물 접근
+* Staller K, et al. [AGA Clinical Practice Guideline on Management of Gastroparesis](https://doi.org/10.1053/j.gastro.2025.08.004). Gastroenterology 2025;169(5):828-861
+  * 위마비 의심 시 4시간 위배출검사
+* Smalley W, et al. [AGA Clinical Practice Guidelines on the Laboratory Evaluation of Functional Diarrhea and Diarrhea-Predominant Irritable Bowel Syndrome in Adults](https://pubmed.ncbi.nlm.nih.gov/31302098/). Gastroenterology 2019;157(3):851-854
+  * 만성 수양성 설사에서 선별 검사와 감별
+* 국립암센터. [국가 위암 검진 권고안(2025)](https://www.cancer.go.kr/download.do?uuid=aee14bea-4026-4bbd-8e96-476903584660.pdf). 2026년 발표
+  * 위내시경 단독 1차 검진, 2년 간격 및 고령자 개별 판단
+* Kang SJ, et al. [Clinical Practice Guideline for Gastritis in Korea](https://doi.org/10.3346/jkms.2023.38.e115). J Korean Med Sci 2023;38(13):e115
+  * 위축성 위염·장상피화생의 평가; 2년 미만 추적 간격에 대한 근거 불충분
+* Kindel TL, et al. [Multi-society Clinical Practice Guidance for the Safe Use of Glucagon-like Peptide-1 Receptor Agonists in the Perioperative Period](https://doi.org/10.1016/j.cgh.2024.10.003). Clin Gastroenterol Hepatol 2025;23(12):2083-2085
+  * 위험 평가, 약제 지속과 24시간 유동식 등 시술 전 관리
+* Oprea AD, et al. [Perioperative Management of Patients Taking Glucagon-Like Peptide 1 Receptor Agonists: Society for Perioperative Assessment and Quality Improvement (SPAQI) Multidisciplinary Consensus Statement](https://doi.org/10.1016/j.bja.2025.04.001). Br J Anaesth 2025;135(1):48-78
+  * GLP-1 작용제 사용 환자의 식이·금식 및 시술 전후 관리
+* Oh YE, et al. [Effect of Glucagon-Like Peptide-1 Receptor Agonists on Gastric Mucosal Visibility During Upper Endoscopy in Asian Patients With Diabetes](https://doi.org/10.4239/wjd.v16.i12.112694). World J Diabetes 2025;16(12):112694
+  * 국내 당뇨병 환자에서 위점막 가시성 및 검사 중단·재검사와의 연관성
+* Ahmad AI, et al. [Holding vs Continuing GLP-1/GIP Agonists Before Upper Endoscopy: The OCULUS Randomized Clinical Trial](https://doi.org/10.1001/jamainternmed.2026.0027). JAMA Intern Med 2026;186(5):578-584
+  * 용량 1회 보류와 잔류 위 내용물; 흡인 사건에 관한 결론의 한계
+* Chey WD, et al. [ACG Clinical Guideline: Treatment of Helicobacter pylori Infection](https://doi.org/10.14309/ajg.0000000000002968). Am J Gastroenterol 2024;119(9):1730-1753
+  * 제균 확인 시점 및 PPI/P-CAB·항생제·bismuth 중단 간격
+* Malagelada C, et al. [European Guideline on Chronic Nausea and Vomiting - A UEG and ESNM Consensus for Clinical Management](https://pubmed.ncbi.nlm.nih.gov/39754724/). United European Gastroenterol J 2025;13(3):427-471
+  * 구토·역류·되새김 구분 및 운동장애 평가
+* Camilleri M, et al. [ACG Clinical Guideline: Gastroparesis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9373497/). Am J Gastroenterol 2022;117(8):1197-1220
+  * 내시경 잔류 음식만으로 위마비를 확진할 수 없음
+* Miehlke S, et al. [European Guidelines on Microscopic Colitis: UEG and EMCG](https://pubmed.ncbi.nlm.nih.gov/33619914/). United European Gastroenterol J 2021;9(1):13-37
+  * 정상 내시경 외관에서도 우측·좌측 대장 생검
+* Rubio-Tapia A, et al. [ACG Guidelines Update: Diagnosis and Management of Celiac Disease](https://pubmed.ncbi.nlm.nih.gov/36602836/). Am J Gastroenterol 2023;118(1):59-76
+  * 혈청검사·IgA 결핍·생검 평가
+* Dhar A, et al. [BSG and BSPGHAN Joint Consensus Guidelines on the Diagnosis and Management of Eosinophilic Oesophagitis in Children and Adults](https://pmc.ncbi.nlm.nih.gov/articles/PMC9279848/). Gut 2022;71(8):1459-1487
+  * 삼킴곤란·음식물 매복에서 정상 육안 소견에도 식도 생검 고려
+* Birk M, et al. [Removal of Foreign Bodies in the Upper Gastrointestinal Tract in Adults: ESGE Clinical Guideline](https://pubmed.ncbi.nlm.nih.gov/26862844/). Endoscopy 2016;48(5):489-496
+  * 완전 식도 폐색의 응급 내시경과 음식물 매복의 처치 시한
+* Ko CW, et al. [AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia](https://pubmed.ncbi.nlm.nih.gov/32810434/). Gastroenterology 2020;159(3):1085-1094
+  * 성인 남성·폐경 후 여성의 상부·하부위장관 평가
+* Bala M, et al. [Acute Mesenteric Ischemia: Updated Guidelines of the World Society of Emergency Surgery](https://doi.org/10.1186/s13017-022-00443-x). World J Emerg Surg 2022;17:54
+  * 의심 시 CT 혈관조영술, 정상 lactate의 배제 한계
+* Törnblom H, et al. [Gastroduodenal Disorders](https://doi.org/10.1053/j.gastro.2026.01.038). Gastroenterology 2026;170(6):1240-1260
+  * Rome V PDS·EPS 및 트림불능증후군
+* Corsetti M, et al. [Bowel Disorders](https://doi.org/10.1053/j.gastro.2026.02.003). Gastroenterology 2026;170(6):1261-1282
+  * Rome V IBS·만성 변비·기능성 복부 팽만
+* Fukudo S, et al. [Centrally Mediated Disorders of Gastrointestinal Pain](https://doi.org/10.1053/j.gastro.2025.12.038). Gastroenterology 2026;170(6):1283-1302
+  * 성인 복부 편두통과 중추매개 통증 장애
+* Staller K, et al. [Epidemiologic, Clinical, and Psychological Characteristics of Individuals With Self-Reported Irritable Bowel Syndrome Based on the Rome V vs Rome IV Criteria](https://doi.org/10.1016/j.cgh.2026.07.022). Clin Gastroenterol Hepatol 2026 (온라인 게재 2026-07-30)
+  * 영국 자가보고 IBS 성인의 기준별 특성과 추적 안정성
+* Melchior C, et al. [European Consensus on Functional Bloating and Abdominal Distension - An ESNM/UEG Recommendations for Clinical Management](https://doi.org/10.1002/ueg2.70098). United European Gastroenterol J 2025;13(9):1613-1651
+  * APD biofeedback 및 probiotics 근거; 2026년 정정 반영 원문 참조
+* Leung WK, et al. [Asian Pacific Association of Gastroenterology Task Force Recommendations on Surveillance for Helicobacter pylori Associated Gastric Premalignant Conditions](https://doi.org/10.1136/gutjnl-2025-335823). Gut 2026;75(4):685-704
+  * 위험도에 따른 위 전암성 병변 감시
+* Katz PO, et al. [ACG Clinical Guideline: Guidelines for the Diagnosis and Management of Gastroesophageal Reflux Disease](https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/). Am J Gastroenterol 2022;117(1):27-56
+  * 트림 환자의 GERD 치료·baclofen·항역류수술 적용 조건
+* Pimentel M, et al. [ACG Clinical Guideline: Small Intestinal Bacterial Overgrowth](https://doi.org/10.14309/ajg.0000000000000501). Am J Gastroenterol 2020;115(2):165-178
+  * 포도당·락툴로오스 호기검사 및 선택적 치료
+* Sadowski DC, et al. [Canadian Association of Gastroenterology Clinical Practice Guideline on the Management of Bile Acid Diarrhea](https://pmc.ncbi.nlm.nih.gov/articles/PMC6985689/). J Can Assoc Gastroenterol 2020;3(1):e10-e27
+  * 담즙산 결합제 경험적 치료의 한계
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-*   건강보험심사평가원. 제9차 한국표준질병·사인분류 관련 상병마스터 반영 안내(2026년 시행). - 국내 상병코드 확인
-
-    [https://www.hira.or.kr/rc/drug/insuadtcrtr/bbsView.do?brdBltNo=53037\&brdScnBltNo=4\&pgmid=HIRAA030069000400](https://www.hira.or.kr/rc/drug/insuadtcrtr/bbsView.do?brdBltNo=53037\&brdScnBltNo=4\&pgmid=HIRAA030069000400)
+* 건강보험심사평가원. [제9차 한국표준질병·사인분류 관련 상병마스터 반영 안내(2026년 시행)](https://www.hira.or.kr/rc/drug/insuadtcrtr/bbsView.do?brdBltNo=53037\&brdScnBltNo=4\&pgmid=HIRAA030069000400) - 상병코드 확인
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
 * 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
@@ -486,7 +489,7 @@ flowchart TD
 * 피가 섞인 변을 보면서 어지럽거나 쓰러질 것 같은 경우
 * 갑자기 참기 힘들 만큼 배가 아픈 경우
 * 배가 부풀어 오르고 계속 토하며, 방귀나 대변이 나오지 않는 경우
-* 음식이 목이나 가슴에 걸려 침도 삼키지 못하는 경우
+* 음식이 목이나 가슴에 걸린 느낌이 계속되거나 침도 삼키지 못하는 경우. 물이나 음식으로 밀어 내거나 억지로 토하지 마십시오.
 * 명치가 답답하면서 가슴 압박감, 식은땀, 숨찬 증상이 함께 있는 경우
 * 임신 가능성이 있는 여성이 배가 아프면서 어지럽거나 질출혈이 있는 경우
 * 열이 나면서 눈이나 피부가 노랗게 되고 오른쪽 윗배가 아픈 경우
@@ -495,24 +498,25 @@ flowchart TD
 
 * 계속 토하여 물도 제대로 마시지 못하거나, 소변이 줄고 심하게 어지러운 경우
 * 지속·반복되는 뚜렷한 혈변이 새로 생긴 경우. 어지럼·실신·식은땀 등이 동반되면 바로 응급실로 가십시오.
-* 침은 삼킬 수 있지만 음식이 걸린 느낌이 계속되는 경우. 물이나 음식으로 밀어 내거나 억지로 토하지 말고, 당일 내시경 처치가 가능한 기관에서 진료받으십시오. 침도 삼킬 수 없으면 바로 응급실로 가십시오.
 
 #### <mark style="color:$primary;">며칠 안에 진료가 필요한 증상</mark>
 
 * 음식을 삼키기 어렵거나 삼킬 때 아픈 증상이 새로 생기거나 점점 심해지는 경우
 * 이유 없이 체중이 줄거나 빈혈이 있다는 말을 들은 경우
 * 밤에 자다가 설사나 복통 때문에 반복해서 깨는 경우
+* 열이나 통증 없이 눈이나 피부가 노랗게 되는 경우
 * 배에서 덩어리가 만져지는 경우
+* 50세 이상에서 배변 습관이 새로 바뀐 경우
 
 #### <mark style="color:$primary;">조기에 진료를 예약할 상황</mark>
 
-* 다른 위험 증상이 없더라도 40세 이상에서 소화불량이 새로 생기거나, 50세 이상에서 배변 습관이 새로 바뀐 경우
+* 다른 위험 증상이 없더라도 40세 이상에서 소화불량이 새로 생긴 경우
 * 연령만으로 응급검사가 필요한 것은 아니지만, 증상이 지속되면 검진 예정일까지 기다리지 말고 진료를 받으십시오.
 
 #### <mark style="color:$primary;">검사 전에 알아둘 점</mark>
 
 * 비만이나 당뇨병 치료를 위해 GLP-1 계열 약제(주사 또는 먹는 약)를 쓰고 있다면 위내시경 예약 시 꼭 알려 주십시오. 위에 음식이 남아 검사가 어려울 수 있어, 검사 전 식사나 약 사용을 따로 안내받을 수 있습니다.
-* 헬리코박터 검사 전에는 PPI 또는 P-CAB 계열 위산억제제를 보통 2주 이상, 항생제와 비스무트 제제는 4주 이상 중단해야 합니다. 다른 위장약의 중단 여부와 기간은 검사기관의 안내를 따르십시오. 약을 끊기 전에 담당 의사와 상의하십시오.
+* 헬리코박터 검사 전에는 PPI 또는 P-CAB 계열 위산억제제를 보통 2주 이상, 항생제와 비스무트 제제는 4주 이상 중단해야 합니다. 다른 위장약의 중단 여부와 기간은 검사기관의 안내를 따르십시오. 약을 끊기 전에 주치의와 상의하십시오.
 * 제균 치료가 성공했는지는 항생제와 비스무트 제제를 끝내고 최소 4주가 지난 뒤 확인합니다. 피검사(항체검사)로는 확인할 수 없습니다.
 * 새로 먹기 시작했거나 양을 늘린 약, 일반약, 건강기능식품, 한약, 변비약이 있으면 모두 알려 주십시오. 필요한 약을 임의로 끊지는 마십시오.
 
