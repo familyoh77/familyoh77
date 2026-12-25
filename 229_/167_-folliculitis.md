@@ -254,7 +254,7 @@ flowchart TD
   * ciprofloxacin : 500 ㎎ bid, 통상 7일을 예로 고려하고 중증·복합감염에서만 750 ㎎ bid 또는 14일까지의 치료 필요성을 개별 판단 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">베아신</mark>](https://www.health.kr/drug/2016040100009)<mark style="color:blue;">]</mark>; 경구 치료가 적절한 안정된 성인에서 감수성 확인 후 선택하고 반응에 따라 기간을 조정
   * 베아신정 500 ㎎은 1회 1정; 750 ㎎ 증량은 중증 복합감염에서 별도로 판단함
   * 위 용법은 녹농균 피부·연조직 감염 치료를 참고한 예이며, 단순 hot-tub 모낭염의 표준 항생제 요법을 의미하지 않음
-  * 건염·건파열, 말초신경병증 등 중대한 이상반응 위험과 신기능을 확인; **18세 미만 성장기 청소년, 간질 및 quinolone 관련 힘줄장애 병력에는 금기**임. 중증 근무력증에서는 사용을 피함. Tizanidine 병용은 금기이며, ciprofloxacin-ketoprofen 병용금기도 확인함. Ketoprofen 경구·주사 진통제 사용 여부를 확인하고, 피부 외용제는 제품·제형별 허가사항과 DUR 적용 범위를 별도로 조회함 (☞ [통증](001_-pain.md)). 철분·칼슘·마그네슘 함유제와 투여 간격을 둠
+  * 건염·건파열, 말초신경병증 등 중대한 이상반응 위험과 신기능을 확인; **18세 미만 성장기 청소년, 간질 및 quinolone 관련 힘줄장애 병력에는 금기**임. 중증 근무력증에서는 사용을 피함. Tizanidine 병용은 금기이며, ciprofloxacin-ketoprofen 병용금기도 확인함. Ketoprofen 경구·주사 진통제 사용 여부를 확인하고, 피부 외용제는 제품·제형별 허가사항과 DUR 적용 범위를 별도로 조회함 (☞ [통증](../220_/001_-pain.md)). 철분·칼슘·마그네슘 함유제와 투여 간격을 둠
   * 전신독성·패혈증 또는 중증 면역저하에서는 경구 처방에 그치지 않고 병원 평가 및 정주 치료를 고려
 
 #### <mark style="color:$primary;">여드름 환자의 Gram-negative folliculitis</mark>

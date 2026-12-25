@@ -240,7 +240,7 @@ flowchart TD
 * 얼굴·눈꺼풀·목·굴곡부·서혜부 등 피부가 얇은 부위는 저역가를 짧게 사용하거나 TCI로 전환함.
 * 두껍고 태선화된 병변에는 중·고역가 제제를 제한된 기간 사용할 수 있음.
 * 급성 악화가 호전되면 도포 빈도를 줄이거나 낮은 역가로 전환할 수 있음. 재발이 잦은 부위는 proactive therapy를 고려함.
-* 대표 제제 : 중간 역가 hydrocortisone butyrate 0.1% <mark style="color:blue;">\[로코이드연고]</mark>·mometasone furoate 0.1% <mark style="color:blue;">\[모리코트크림]</mark>, 초고역가 clobetasol propionate 0.05% <mark style="color:blue;">\[</mark>[<mark style="color:blue;">베타베이트크림</mark>](https://www.health.kr/drug/A11A1590B0021)<mark style="color:blue;">]</mark>. **KADA 2025 기준 mometasone 0.1% 연고는 Class II(고역가), 크림은 Class III\~IV(중간 역가)**로 구분함. AAFP 등 다른 표와의 분류 차이는 [국소 스테로이드](../231_/211_-topical-corticosteroids.md) 챕터 참조. 단순 hydrocortisone과 hydrocortisone butyrate의 역가를 동일하게 간주하지 않음. <mark style="color:$info;">\[KADA 2025 Table 2]</mark>
+* 대표 제제 : 중간 역가 hydrocortisone butyrate 0.1%·mometasone furoate 0.1% <mark style="color:blue;">\[모리코트크림]</mark>, 초고역가 clobetasol propionate 0.05% <mark style="color:blue;">\[</mark>[<mark style="color:blue;">베타베이트크림</mark>](https://www.health.kr/drug/A11A1590B0021)<mark style="color:blue;">]</mark>. **KADA 2025 기준 mometasone 0.1% 연고는 Class II(고역가), 크림은 Class III\~IV(중간 역가)**로 구분함. AAFP 등 다른 표와의 분류 차이는 [국소 스테로이드](../231_/211_-topical-corticosteroids.md) 챕터 참조. 단순 hydrocortisone과 hydrocortisone butyrate의 역가를 동일하게 간주하지 않음. <mark style="color:$info;">\[KADA 2025 Table 2]</mark>
 * 베타베이트크림은 1일 1\~2회 사용하되 **2주 이상 연속 치료·주 50 g 이상 사용을 피하고 치료면적은 체표면적의 20% 이내로 제한함. 24개월 미만은 금기이며, 24개월 이상\~18세 미만도 사용이 권장되지 않음**. 초고역가 제제를 얼굴·눈꺼풀·간찰부의 기본 치료나 유지요법으로 사용하지 않음. <mark style="color:$info;">\[베타베이트크림 허가사항]</mark>
 
 {% hint style="warning" %}

@@ -119,14 +119,14 @@ _표의 수치는 해당 부위 전체에 바를 때 필요한 성인 손가락 
 <tbody>
 <tr><td><strong>Class I — 초고역가</strong></td><td>clobetasol propionate 0.05% 크림·연고·액제<br>diflucortolone valerate 0.3% 연고<br>halobetasol propionate 0.05% 크림·연고</td><td>clobetasol: <mark style="color:blue;">[베타베이트크림]</mark>, <mark style="color:blue;">[더모베이트액]</mark><br>diflucortolone: <mark style="color:blue;">[디푸코연고0.3%]</mark><br>halobetasol은 역가 참고 성분이며 국내 제품을 제시한 것은 아님</td></tr>
 <tr><td><strong>Class II — 고역가</strong></td><td>betamethasone dipropionate 0.05% 연고<br>desoximetasone 0.25% 크림·연고<br>fluocinonide 0.05% 크림·액제<br>halcinonide 0.1% 크림·연고<br><strong>mometasone furoate 0.1% 연고</strong></td><td>fluocinonide: <mark style="color:blue;">[스테파론액]</mark><br>halcinonide는 성분·역가 참고용이며 현재 처방용 상품 예를 제시하지 않음<br>mometasone <strong>연고와 크림을 구분함</strong>; 연고 제품의 현재 허가·공급을 별도 확인</td></tr>
-<tr><td><strong>Class III~V — 중간 역가</strong></td><td>methylprednisolone aceponate 0.1% 크림<br><strong>mometasone furoate 0.1% 크림</strong><br>triamcinolone acetonide 0.1% 크림·연고<br><strong>hydrocortisone butyrate 0.1% 크림·연고</strong><br>fluticasone propionate 0.05% 크림</td><td>methylprednisolone aceponate: <mark style="color:blue;">[아드반탄크림]</mark><br>mometasone: <mark style="color:blue;">[모리코트크림]</mark>, <mark style="color:blue;">[에로콤크림]</mark><br>hydrocortisone butyrate: <mark style="color:blue;">[로코이드연고]</mark><br>fluticasone은 성분·역가 참고용이며 현재 처방용 상품 예를 제시하지 않음</td></tr>
+<tr><td><strong>Class III~V — 중간 역가</strong></td><td>methylprednisolone aceponate 0.1% 크림<br><strong>mometasone furoate 0.1% 크림</strong><br>triamcinolone acetonide 0.1% 크림·연고<br><strong>hydrocortisone butyrate 0.1% 크림·연고</strong><br>fluticasone propionate 0.05% 크림</td><td>methylprednisolone aceponate: <mark style="color:blue;">[아드반탄크림]</mark><br>mometasone: <mark style="color:blue;">[모리코트크림]</mark>, <mark style="color:blue;">[에로콤크림]</mark><br>hydrocortisone butyrate·fluticasone은 성분·역가 참고용이며 현재 처방용 상품 예를 제시하지 않음</td></tr>
 <tr><td><strong>Class VI~VII — 저역가</strong></td><td>alclometasone dipropionate 0.05% 크림·연고<br>desonide 0.05% 크림·로션<br>fluocinolone acetonide 0.01% 크림·액제<br>triamcinolone acetonide 0.025% 크림·로션<br>hydrocortisone 1% 또는 2.5% 크림·연고·로션<br>hydrocortisone acetate 0.5~1% 크림·연고</td><td>alclometasone은 성분·역가 참고용이며 현재 처방용 상품 예를 제시하지 않음<br>desonide: <mark style="color:blue;">[데스오웬로션0.05%]</mark><br>hydrocortisone 계열: <mark style="color:blue;">[락티케어에취씨로션]</mark> 등; 제품의 성분·농도를 구분</td></tr>
 </tbody>
 </table>
 
 * **분류체계 차이**: AAFP 2021은 mometasone 연고·크림·로션을 중간 역가로 묶지만, KADA 2025는 **0.1% 연고를 Class II, 크림을 Class III\~IV**로 구분함. 본 장은 후자를 따르며 같은 농도라는 이유로 두 제형을 동일하게 사용하지 않음. 로션을 연고와 자동으로 같은 class로 간주하지 않음. <mark style="color:$info;">[Ann Dermatol 2025; Am Fam Physician 2021]</mark>
 * **역가와 연령 허가는 별개임**: 디푸코연고0.3%는 **4세 이하 및 얼굴에 금기**임. 저역가라도 영아·기저귀발진에 자동으로 사용할 수 있는 것은 아니며 제품별 금기를 확인함.
-* **단순 hydrocortisone과 hydrocortisone butyrate는 다름**: <mark style="color:blue;">\[로코이드연고]</mark>는 저역가 hydrocortisone 1%와 같은 제제가 아님.
+* **단순 hydrocortisone과 hydrocortisone butyrate는 다름**: hydrocortisone butyrate 0.1%는 중간 역가로, 저역가 hydrocortisone 1%와 같은 제제가 아님.
 * Betamethasone dipropionate는 제형·기제 및 augmented 여부에 따라 class가 달라짐. 베타베이트크림은 이름과 달리 **clobetasol propionate 0.05%** 제제임.
 
 ### <mark style="color:orange;">국내 사용 제제의 추가 확인</mark>

@@ -253,7 +253,7 @@ graph TD
 ### <mark style="color:orange;">기타</mark>
 
 * 경구 steroid : 통상 사용하지 않음; 구제 완료 후에도 심한 가려움이 지속되는 예외적 경우에 전문의 판단하에 단기간 고려
-* 항생제 : 2차 세균 감염(농, 통증, 열감, 확산성 발적 등) 시 사용; 예방적으로 일률 처방하지 않음 (☞ [피부감염](165_-skin-and-soft-tissue-infection.md))
+* 항생제 : 2차 세균 감염(농, 통증, 열감, 확산성 발적 등) 시 사용; 예방적으로 일률 처방하지 않음 (☞ [피부감염](165_-skin-soft-tissue-infection.md))
 
 ## <mark style="color:green;">시술 및 기타 처치</mark>
 
