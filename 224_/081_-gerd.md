@@ -268,7 +268,7 @@ flowchart TD
 
 ## <mark style="background-color:$warning;">Management</mark>
 
-### <mark style="color:orange;">치료 원칙</mark>
+### <mark style="color:orange;">치료 방침</mark>
 
 * 생활습관 개선 + 약물 치료 병행
 * 전형적 증상이 있고 경고 증상이 없으면 진단적 검사 없이 역류 질환으로 간주하고 경험적 약물 치료

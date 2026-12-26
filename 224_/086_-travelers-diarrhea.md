@@ -123,7 +123,7 @@ flowchart TD
 
 ## <mark style="background-color:$warning;">Management</mark>
 
-### <mark style="color:orange;">치료 원칙</mark>
+### <mark style="color:orange;">치료 방침</mark>
 
 * 수분 보충이 모든 단계의 1순위 : 경증 설사도 탈수로 악화될 수 있음. 경증은 물·이온음료·국물·짭짤한 크래커 등 선호 음료로 즉시 시작하고, 수분 손실이 많으면 포장 ORS(경구수액)를 사용. 고령자·소아·트레킹 중·고온 환경에서 특히 중요
 

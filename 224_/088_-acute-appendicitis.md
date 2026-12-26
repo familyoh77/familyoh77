@@ -171,7 +171,7 @@ flowchart TD
 
 ## <mark style="background-color:$warning;">Management</mark>
 
-### <mark style="color:orange;">치료 원칙</mark>
+### <mark style="color:orange;">치료 방침</mark>
 
 * 복잡성 vs. 비복잡성 분류에 따라 치료 방침 결정
 * 복강경 충수절제술이 근치적 표준 치료이며, SAGES 지침도 비복잡성 충수염에서 수술을 조건부로 우선 제안 <mark style="color:$info;">\[SAGES 2024]</mark>

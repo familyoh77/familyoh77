@@ -242,7 +242,7 @@ flowchart TD
 
 ## <mark style="background-color:$warning;">Management</mark>
 
-### <mark style="color:orange;">치료 원칙</mark>
+### <mark style="color:orange;">치료 방침</mark>
 
 * 대부분 자연 호전 - 수분·전해질 보충과 대증 치료가 핵심
 * 항생제는 치료 이득이 기대되는 특정 세균·기생충 감염, 중증·전신 증상 또는 면역저하자에서 선별적으로 고려
