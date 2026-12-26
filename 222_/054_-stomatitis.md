@@ -624,7 +624,7 @@ flowchart TD
 >
 > 약제 정보: [<mark style="color:blue;">지나시드건조시럽 80 ㎎/㎖</mark>](https://www.health.kr/drug/A11A1070A0295) · [<mark style="color:blue;">세토펜현탁액 32 ㎎/㎖</mark>](https://www.health.kr/drug/A11A0610B0025)
 >
-> _✽체중 15 ㎏ 예시. 1일 최대 5회 및 75 ㎎/㎏/d 이내; 다른 acetaminophen 함유 약제와 중복하지 않음_
+> _✽체중 15 ㎏ 예시. 1일 최대 5회 및 75 ㎎/㎏/d 이내; 다른 acetaminophen 함유 약제와 중복하지 않음_ (☞ [발열](../220_/011_-fever.md#antipyretics))
 >
 > _✽증상 시작 72시간 이내, 섭취 곤란·심한 통증이 있을 때 고려. 15 ㎎/㎏/회(최대 200 ㎎/회) 기준이며 허가 용법(1일 5회 × 5일, 중증 초감염 연장 가능)과 신기능을 확인. 차가운 유동식을 자주 조금씩 주어 탈수를 예방하고, 경구 섭취가 불가능하면 즉시 의뢰_
 

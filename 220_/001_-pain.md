@@ -877,7 +877,7 @@ flowchart TD
 > _&#xB2;⁾ Castellsague 2012의 상부위장관 합병증(출혈·천공·폐색) pooled RR._\
 > _&#xD3C9;가 지표와 연구 집단이 달라 수치를 같은 척도로 직접 비교하거나 현재 처방 용량의 절대위험으로 해석하지 않음_
 >
-> _³⁾ 소아 : 국제 지침 기준 1회 5\~10 ㎎/㎏ q6\~8h PRN, 최대 40 ㎎/㎏/d (생후 ≥6개월에서 사용)._\
+> _³⁾ 소아 : 국제 지침 기준 1회 5\~10 ㎎/㎏(최대 400 ㎎) q6\~8h PRN, 최대 40 ㎎/㎏/d (생후 ≥6개월에서 사용)._\
 > _<mark style="color:blue;">\[</mark>_[_<mark style="color:blue;">어린이부루펜시럽</mark>_](https://health.kr/drug/2019101800001)_<mark style="color:blue;">]</mark>(20 ㎎/㎖)은 1회 0.25\~0.5 ㎖/㎏; 연령별 허가 용량과 1회·1일 상한은 발열 챕터 참조_ (☞ [발열](011_-fever.md#antipyretics))
 
 <p align="center"><em><mark style="color:$info;">Ref. Tawfik AG et al. Nonsteroidal Anti-Inflammatory Drugs and Risk of Gastrointestinal Bleeding: A Systematic Review and Meta-Analysis. Clin Pharmacol Ther. 2026;119(1):46-62. / Castellsague J et al. Individual NSAIDs and Upper Gastrointestinal Complications. Drug Saf. 2012;35(12):1127-46.</mark></em></p>

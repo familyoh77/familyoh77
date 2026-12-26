@@ -223,21 +223,22 @@ flowchart TD
 * 통증·불편감 완화를 위해 한 가지만 필요시 사용; acetaminophen과 NSAID의 일률적 교차·병용 투여는 용량·간격 오류 위험 때문에 권고하지 않음
 * 소아·청소년에게 aspirin을 투여하지 않음(Reye 증후군 위험)
 * acetaminophen
-  * 소아 : 1회 10\~15 ㎎/㎏ q4\~6h prn; 최대 5회/d 및 75 ㎎/㎏/d(4 g/d 초과 금지)
-    * <mark style="color:blue;">\[</mark>[<mark style="color:blue;">세토펜현탁액</mark>](https://health.kr/drug/A11A0610B0025)<mark style="color:blue;">]</mark>(32 ㎎/㎖) : 1회 약 0.31\~0.47 ㎖/㎏; 생후 ＜4개월은 진료 후 개별 결정
+  * 소아 : 10\~15 ㎎/㎏ q4\~6h prn; 최대 5회/d 및 75 ㎎/㎏/d
+    * 체중 계산량이 1회 최대 1 g·1일 최대 4 g을 초과하지 않도록 함
+    * [세토펜현탁액](https://www.health.kr/drug/A11A0610B0025)(32 ㎎/㎖) : 1회 약 0.31\~0.47 ㎖/㎏; 실용적으로 0.4 ㎖/㎏/회; 연령별 허가 용량 ☞ [발열](../220_/011_-fever.md#antipyretics)
   * 금기 : 소화성궤양, 심한 간장애·신장애·심장기능저하·혈액 이상, aspirin 천식 또는 그 병력, 바르비탈계 약물·삼환계 항우울제(TCA) 복용
   * 감기약 등 복합제에 든 acetaminophen까지 합산
 * ibuprofen
-  * 소아 : 생후 ≥6개월에서 1회 5\~10 ㎎/㎏ q6\~8h prn; 최대 40 ㎎/㎏/d
-    * <mark style="color:blue;">\[</mark>[<mark style="color:blue;">어린이부루펜시럽</mark>](https://health.kr/drug/2019101800001)<mark style="color:blue;">]</mark>(20 ㎎/㎖) : 1회 0.25\~0.5 ㎖/㎏; 연령별 1일 최대량(예: 3\~6세 600 ㎎)을 넘지 않는지 확인
+  * 소아 : 5\~10 ㎎/㎏ q6\~8h prn; 최대 40 ㎎/㎏/d. 일반적으로 생후 ≥6개월에서 사용
+    * 체중 계산량이 1회 400 ㎎을 초과하지 않도록 함
+    * [어린이부루펜시럽](https://health.kr/drug/2019101800001)(20 ㎎/㎖) : 1회 0.25\~0.5 ㎖/㎏; 연령별 허가 용량 ☞ [발열](../220_/011_-fever.md#antipyretics)
   * 금기 : 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, aspirin·다른 NSAID 과민반응, 심한 간장애·신장애·심장기능부전·고혈압·혈액 이상, 고용량 methotrexate 병용 등
   * 탈수, 수분 섭취 불량, 신기능 저하에서는 보류하고 수분 상태를 재평가
 * dexibuprofen
   * 소아 : 생후 ≥6개월에서 1회 5\~7 ㎎/㎏ q4\~6h prn; 최대 4회/d 및 28 ㎎/㎏/d
-    * <mark style="color:blue;">\[</mark>[<mark style="color:blue;">맥시부펜시럽</mark>](https://health.kr/drug/2019102900054)<mark style="color:blue;">]</mark>(12 ㎎/㎖) : 1회 0.4\~0.6 ㎖/㎏
+    * [맥시부펜시럽](https://health.kr/drug/2019102900054)(12 ㎎/㎖) : 1회 0.4\~0.6 ㎖/㎏ (☞ [발열](../220_/011_-fever.md#antipyretics))
   * 허가 적응증은 급성 상기도 감염으로 인한 발열의 해열이므로 수족구병의 발열·구강 통증에는 허가 외 사용임
   * 금기·주의는 ibuprofen에 준하며, ibuprofen과 함께 사용하지 않음
-* 제품별 연령·체중 용량 : ☞ [발열](../220_/011_-fever.md#antipyretics)
 
 {% hint style="danger" %}
 **소아 구강 국소마취제 비권고**\

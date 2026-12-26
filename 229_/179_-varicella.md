@@ -264,10 +264,12 @@ graph TD
 
 ### <mark style="color:orange;">해열·진통제</mark>
 
-* acetaminophen <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">, </mark>[<mark style="color:blue;">세토펜</mark>](https://www.health.kr/drug/A11A0610B0025)<mark style="color:blue;">]</mark>
+* acetaminophen <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>
   * 성인 속방형 : 500\~1,000 ㎎ q6\~8hr PRN; 일반적으로 최대 3,000 ㎎/d, 정상 성인 최대 4,000 ㎎/d를 넘지 않음. 고령·쇠약·저체중 또는 경증 간질환 등에서는 금기 여부를 먼저 확인하고 더 낮은 한도를 개별 결정하며 복합제 함량도 합산
   * 타이레놀은 심한 간장애·신장애·심장기능저하, 소화성궤양, aspirin 천식/병력, TCA·바르비탈계 약물 복용 등에서 금기; 음주 및 병용약 확인
-  * 소아(소아용 액제의 용량표는 4개월 이상) : 10\~15 ㎎/㎏/dose q4\~6hr PRN, 최대 5회/d 및 75 ㎎/㎏/d(단, 성인 최대용량을 넘지 않음)
+  * 소아 : 10\~15 ㎎/㎏ q4\~6h prn; 최대 5회/d 및 75 ㎎/㎏/d
+    * 체중 계산량이 1회 최대 1 g·1일 최대 4 g을 초과하지 않도록 함
+    * [세토펜현탁액](https://www.health.kr/drug/A11A0610B0025)(32 ㎎/㎖) : 1회 약 0.31\~0.47 ㎖/㎏; 실용적으로 0.4 ㎖/㎏/회; 연령별 허가 용량 ☞ [발열](../220_/011_-fever.md#antipyretics)
 * **피함 : ibuprofen 등 NSAID** - 중증 세균성 피부·연조직 감염과의 연관성이 보고됨
 * **금기 : 소아·청소년의 aspirin/acetylsalicylic acid** - Reye syndrome 위험
 

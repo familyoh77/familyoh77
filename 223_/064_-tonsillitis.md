@@ -80,7 +80,7 @@
 
 #### <mark style="color:$primary;">1단계 : 바이러스 시사 소견 확인</mark>
 
-<table><thead><tr><th width="163.5294189453125">바이러스 시사 소견</th><th width="409.1763916015625">임상 의의</th></tr></thead><tbody><tr><td><strong>기침</strong></td><td>GAS 가능성 ↓</td></tr><tr><td><mark style="background-color:red;"><strong>콧물·코막힘</strong></mark></td><td>바이러스성 상기도 감염 시사</td></tr><tr><td><strong>결막염</strong></td><td><mark style="background-color:red;">adenovirus 등 바이러스 감염 시사</mark></td></tr><tr><td><strong>쉰 목소리(애성)</strong></td><td>후두 침범 → 세균성 편도염과 구분</td></tr><tr><td><strong>구내 궤양·수포</strong></td><td>herpes, herpangina 등 바이러스 감별</td></tr></tbody></table>
+<table><thead><tr><th width="163.5294189453125">바이러스 시사 소견</th><th width="409.1763916015625">임상 의의</th></tr></thead><tbody><tr><td><strong>기침</strong></td><td>GAS 가능성 ↓</td></tr><tr><td><strong>콧물·코막힘</strong></td><td>바이러스성 상기도 감염 시사</td></tr><tr><td><strong>결막염</strong></td><td>adenovirus 등 바이러스 감염 시사</td></tr><tr><td><strong>쉰 목소리(애성)</strong></td><td>후두 침범 → 세균성 편도염과 구분</td></tr><tr><td><strong>구내 궤양·수포</strong></td><td>herpes, herpangina 등 바이러스 감별</td></tr></tbody></table>
 
 * 명확한 바이러스 시사 소견이 있으면 GAS 가능성이 낮으므로, 고위험 요인이 없는 한 GAS 검사와 항생제 없이 대증 치료
 
@@ -246,15 +246,16 @@ flowchart TD
 * 임신 20주 이후에는 태아 신기능 장애·양수과소증 위험이 있어 원칙적으로 사용을 피함
 * ibuprofen
   * 성인 : 200\~400 ㎎ q6\~8h 필요시 복용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0097)<mark style="color:blue;">]</mark>
-  * 소아 : 5\~10 ㎎/㎏ q6\~8h(1회 최대 400 ㎎), 최대 40 ㎎/㎏/d; 일반적으로 생후 6개월 이상에서 사용(허가사항에 명시된 금기 연령은 없음)
-    * <mark style="color:blue;">\[</mark>[<mark style="color:blue;">어린이부루펜시럽</mark>](https://health.kr/drug/2019101800001)<mark style="color:blue;">]</mark> 20 ㎎/㎖. 1회 0.25\~0.5 ㎖/㎏ q6\~8h; 허가사항에는 만 1세 이상에서 용법 제시; 연령별 허가 용량 ☞ [발열](../220_/011_-fever.md#antipyretics)
+  * 소아 : 5\~10 ㎎/㎏ q6\~8h prn; 최대 40 ㎎/㎏/d. 일반적으로 생후 ≥6개월에서 사용
+    * 체중 계산량이 1회 400 ㎎을 초과하지 않도록 함
+    * [어린이부루펜시럽](https://health.kr/drug/2019101800001)(20 ㎎/㎖) : 1회 0.25\~0.5 ㎖/㎏; 연령별 허가 용량 ☞ [발열](../220_/011_-fever.md#antipyretics)
 * naproxen sodium : 초회 550 ㎎ 후 275 ㎎ q6\~8h (최대 1,375 ㎎/d) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아나프록스</mark>](https://health.kr/drug/A11ABBBBB2070)<mark style="color:blue;">]</mark>
   * 인후통·편도염은 제품 허가 적응증에 직접 열거되어 있지 않음
 
 ##### <mark style="color:cyan;">Acetaminophen</mark>
 
 * 항염 효과는 없으나 위장 장애, CKD, 고령, 임신부에서 아래 금기를 확인한 뒤 NSAID 대안으로 고려
-* 금기 : 현재의소화성궤양, 심한 간장애·신장애·심장기능저하, 아스피린 천식 또는 그 병력, TCA·바르비탈계 약물 복용 등
+* 금기 : 현재의 소화성궤양, 심한 간장애·신장애·심장기능저하, 아스피린 천식 또는 그 병력, TCA·바르비탈계 약물 복용 등
   * 소화성궤양 병력만 있거나 경도 신기능 저하이면 신중 투여 (☞ [통증](../220_/001_-pain.md))
 * 성인 : 500 ㎎ q4\~6h 또는 1,000 ㎎ q6h 필요시(1일 3\~4회), 최대 4 g/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>
   * 감량 : 반복·장기 사용에서는 3 g/d 이하 권장; 만성 간질환, 과량 음주, 영양불량·저체중에서는 2 g/d 이하 등 개별 조정
@@ -262,7 +263,8 @@ flowchart TD
     * 씹거나 쪼개거나 분쇄하지 말고 그대로 삼킴
     * 1일 3 g 이하로 제한할 환자에게는 속방형을 사용하여 용량을 조정
     * 허가사항에 따라 ibuprofen·naproxen 등 다른 소염진통제와의 병용은 피함
-* 소아 : 10\~15 ㎎/㎏ q4\~6h, 최대 5회/d 및 75 ㎎/㎏/d(성인 최대량을 넘기지 않음); 허가사항에 명시된 금기 연령은 없음
+* 소아 : 10\~15 ㎎/㎏ q4\~6h prn; 최대 5회/d 및 75 ㎎/㎏/d
+  * 체중 계산량이 1회 최대 1 g·1일 최대 4 g을 초과하지 않도록 함
   * [세토펜현탁액](https://www.health.kr/drug/A11A0610B0025)(32 ㎎/㎖) : 1회 약 0.31\~0.47 ㎖/㎏; 실용적으로 0.4 ㎖/㎏/회; 연령별 허가 용량 ☞ [발열](../220_/011_-fever.md#antipyretics)
 
 #### <mark style="color:$primary;">스테로이드 (routine 사용하지 않음)</mark>
@@ -279,8 +281,6 @@ flowchart TD
 
 ### <mark style="color:orange;">항생제</mark>
 
-> _<mark style="color:$info;">Ref. 질병관리청 2026(성인); 소아 용량은 IDSA 2012; azithromycin은 허가 용법</mark>_
-
 * 1차 선택제는 amoxicillin : GAS는 β-lactamase를 생성하지 않아 단독으로 충분하고, 스펙트럼이 좁아 장내 세균총에 미치는 영향이 적음
   * amoxicillin/clavulanate는 불필요하게 광범위하므로 단순 급성 GAS 편도염에는 사용하지 않음
 * EBV 전염단핵구증 의심 시 amoxicillin(복합제 포함)·ampicillin·cefadroxil은 금기(☞ 위 「감별」 EBV 전염단핵구증)
@@ -289,6 +289,8 @@ flowchart TD
 * 투여 기간 : 10일(azithromycin은 3\~5일); 증상이 호전되어도 끝까지 복용
 
 #### <mark style="color:$primary;">GAS 급성 편도염</mark>
+
+> _<mark style="color:$info;">Ref. 질병관리청 2026(성인); 소아 용량은 IDSA 2012; azithromycin은 허가 용법</mark>_
 
 ##### <mark style="color:cyan;">1차 선택</mark>
 
@@ -300,7 +302,7 @@ flowchart TD
 
 ##### <mark style="color:cyan;">페니실린에 대한 경증 비즉시형 반응 (단순 반구진 발진 등)</mark>
 
-**1세대 세팔로스포린** (1차)
+**1세대 세팔로스포린**
 
 * 제외 : SJS/TEN·DRESS 등 중증 피부반응 또는 약물 유발 장기 손상 병력(☞ 아래 「페니실린 즉시형 알레르기 또는 중증 지연형 반응」)
 * 원인 약제가 amoxicillin·ampicillin이면 cephalexin·cefadroxil과 측쇄가 같거나 비슷하여 교차 과민반응이 생길 수 있으므로 신중히 선택
@@ -382,14 +384,12 @@ _<mark style="color:$info;">(Ref. Korean J Lab Med 2010; J Med Microbiol 2019; J
 * 수면장애 동반 adenotonsillar hypertrophy 소아에서 절제 후 유의한 성장 증가 보고
 * 경증 수면 호흡 장애 소아(PATS 시험)에서 조기 편도·아데노이드절제술은 증상·삶의 질을 개선했으나, 12개월 실행기능·주의력에서는 유의한 차이가 없었음 <mark style="color:$info;">\[JAMA 2023]</mark>
 * 편도·아데노이드 절제 후 면역기능이 임상적으로 유의하게 지속 저하된다는 근거는 부족함 <mark style="color:$info;">\[Int J Pediatr Otorhinolaryngol 2015]</mark>
-* 성인 재발성 급성 편도염 : 적응증을 충족한 환자에서 편도절제술은 보존 치료보다 24개월간 인후통 부담을 줄였고 비용 효과적이었음(NATTINA)
-* 수술 여부는 감염 빈도 외에 증상의 중증도, 합병증, 삶의 질, 등교·근무 지장, 수술 후 약 2주간의 심한 통증과 출혈·재입원 위험을 함께 고려하여 공동 의사결정
-
-> _<mark style="color:$info;">Ref. Lancet 2023 (NATTINA); Evidence-Based Interventions 2024</mark>_
+* 성인 재발성 급성 편도염 : 적응증을 충족한 환자에서 편도절제술은 보존 치료보다 24개월간 인후통 부담을 줄였고 비용 효과적이었음(NATTINA) <mark style="color:$info;">\[Lancet 2023]</mark>
+* 수술 여부는 감염 빈도 외에 증상의 중증도, 합병증, 삶의 질, 등교·근무 지장, 수술 후 약 2주간의 심한 통증과 출혈·재입원 위험을 함께 고려하여 공동 의사결정 <mark style="color:$info;">\[Evidence-Based Interventions 2024]</mark>
 
 #### <mark style="color:$primary;">편도절제술 적응증</mark>
 
-* 아래 빈도·에피소드 기록 기준은 AAO-HNS 소아 지침의 것이며, 성인은 EBI 권고를 함께 참고
+* 아래 빈도·에피소드 기록 기준은 AAO-HNS 소아 지침의 것이며, 성인은 Evidence-Based Interventions(EBI) 권고를 함께 참고
 * 일상생활·등교·근무에 지장을 주는 급성 편도염이 적절한 치료에도 다음 빈도로 발생하고 의무기록으로 확인된 경우 : ① 최근 1년 동안 ≥7회, 또는 ② 최근 2년 동안 매년 ≥5회, 또는 ③ 최근 3년 동안 매년 ≥3회
   * 각 에피소드 기록 기준 : 인후통 및 다음 중 하나 이상; ① 경부 림프절병증, ② 편도 삼출물, ③ GAS 검사 양성, ④ 체온 ＞38.3℃
 * 위 적응증에 해당하지 않더라도 다음 경우에는 절제술 검토
@@ -398,7 +398,7 @@ _<mark style="color:$info;">(Ref. Korean J Lab Med 2010; J Med Microbiol 2019; J
   * ≥2회 편도주위농양 병력 (성인의 경우 1회 후에도 개별 검토 가능)
   * 편도비대와 폐쇄성 수면 호흡 장애가 있는 소아에서 성장 장애, 저조한 학업 성취도, 야뇨, 천식, 행동 장애 등이 동반된 경우
     * 2세 미만 또는 비만, Down 증후군, 두개안면 이상, 신경근질환, 겸상적혈구병, 점액다당류증 등 고위험군이거나, 수술 필요성이 불확실하거나, 진찰 소견과 보고된 중증도가 불일치하면 수술 전 수면다원검사 권고
-    * 수면다원검사로 확인된 폐쇄성 수면무호흡증에서는 편도절제술 권고; 수술 후에도 수면 호흡 장애가 지속·재발할 수 있음을 설명
+    * 수면다원검사로 확인된 폐쇄성 수면무호흡증(OSA)에서는 편도절제술 권고; 수술 후에도 수면 호흡 장애가 지속·재발할 수 있음을 설명
     * 수술 후 야간 입원 관찰 : 3세 미만 또는 중증 OSA(폐쇄성 AHI ≥10회/hr 또는 최저 산소포화도 ＜80%)인 소아
 
 > _<mark style="color:$info;">Ref. AAO-HNS 2019</mark>_
