@@ -873,8 +873,8 @@ class E,N,H decision;
 > **처방례 1. 급성 말초성 어지럼증 - 심한 구역/구토의 단기 대증치료**
 >
 > ```
-> 보나링에이정 50 ㎎/T  0.5~1T  bid~tid prn  (최대 2~3일; 협우각형 녹내장·배뇨장애·뇌전증·MAO 억제제 병용 금기, 낙상 주의)
-> [대안] 맥페란정 3.84 ㎎/T  1T  tid prn  식전  (투여 간격 ≥6시간; 최대 5일)
+> 보나링에이정 50 ㎎/T  ½~1T  bid~tid  필요시  (최대 2~3일; 협우각형 녹내장·배뇨장애·뇌전증·MAO 억제제 병용 금기, 낙상 주의)
+> [대안] 맥페란정 3.84 ㎎/T  1T  tid  식전  필요시  (투여 간격 ≥6시간; 최대 5일)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">보나링에이정 50 ㎎</mark>](https://www.health.kr/drug/A11A0950A0043) · [<mark style="color:blue;">맥페란정 3.84 ㎎</mark>](https://www.health.kr/drug/A11A0570A0089)
@@ -886,16 +886,18 @@ class E,N,H decision;
 > **처방례 2. BPPV - 재발 예방 (정복술 후 혈청 25(OH)D ＜20 ng/㎖)**
 >
 > ```
-> 비타민 D3 400 IU  1캡슐  bid
+> 비타민 D3 400 IU  bid  (총 800 IU/일; 복합제 또는 건강기능식품)
 > [필요시] 탄산칼슘 500 ㎎  bid  (1회 원소칼슘 200 ㎎; 식이섭취·골다공증·결석 위험 등을 고려)
 > ```
 >
 > _✽ 허가·출시된 경구용 비타민 D 단일 의약품은 결핍 치료 및 예방 목적의 1,000 IU 이상 함량이므로, 400 IU 제품은 복합제 또는 건강기능식품에서 선택해야 함_
+>
+> _✽ 복합제를 선택하면 칼슘 함량을 확인하여 탄산칼슘과 중복되지 않게 함_
 
 > **처방례 3. 급성단측전정병증 - 급성기**
 >
 > ```
-> 보나링에이정 50 ㎎/T  0.5~1T  bid prn  (최대 2~3일; 협우각형 녹내장·배뇨장애·뇌전증·MAO 억제제 병용 금기, 낙상 주의)
+> 보나링에이정 50 ㎎/T  ½~1T  bid  필요시  (최대 2~3일; 협우각형 녹내장·배뇨장애·뇌전증·MAO 억제제 병용 금기, 낙상 주의)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">보나링에이정 50 ㎎</mark>](https://www.health.kr/drug/A11A0950A0043)
@@ -928,7 +930,7 @@ class E,N,H decision;
 >
 > 약제 정보: [<mark style="color:blue;">렉사프로정 5 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO5475) · [<mark style="color:blue;">렉사프로정 10 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO5474) · [<mark style="color:blue;">이팩사엑스알서방캡슐 37.5 ㎎</mark>](https://www.health.kr/drug/A11ADDDDD0700) · [<mark style="color:blue;">이팩사엑스알서방캡슐 75 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1493)
 >
-> _✽ SSRI/SNRI의 PPPD 사용은 국내 허가 외이며 효과를 입증한 위약대조 RCT는 없음. 전정재활·CBT와 함께 개별적으로 시도하고 반응·부작용 및 유지기간을 재평가함. Escitalopram은 초기 불안 악화·성기능 이상·저나트륨혈증·QT 연장, venlafaxine은 혈압 상승·오심·중단증후군에 주의하며 고령자는 더 낮은 용량에서 시작하는 것을 고려함._
+> _✽ SSRI/SNRI의 PPPD 사용은 국내 허가 외이며 효과를 입증한 위약대조 RCT는 없음. 전정재활·CBT와 함께 개별적으로 시도하고 반응·부작용 및 유지기간을 재평가함. Escitalopram은 초기 불안 악화·성기능 이상·저나트륨혈증·QT 연장, venlafaxine은 혈압 상승·구역·중단증후군에 주의하며 고령자는 더 낮은 용량에서 시작하는 것을 고려함._
 
 ***
 

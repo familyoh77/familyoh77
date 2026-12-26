@@ -443,7 +443,7 @@ carbidopa/levodopa 치료 시작 전과 치료 중 주기적으로, 그리고 �
 * tolcapone : 치명적 간독성 위험 때문에 다른 COMT 억제제로 충분히 조절되지 않는 경우에만 제한적으로 고려하고 간기능 모니터링 필수
 * opicapone : 50 ㎎ qd(취침 전, levodopa/DDCI와 최소 1시간 간격; 투여 전 1시간부터 투여 후 1시간까지 공복 유지) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">온젠티스</mark>](https://health.kr/drug/2019112700012)<mark style="color:blue;">]</mark>
   * 1일 1회 복용으로 편의성 우수
-  * 금기 : 크롬친화세포종 등 카테콜아민 분비 종양, 신경이완제 악성증후군·비외상성 횡문근융해증 병력, 파킨슨병 치료제 외 MAO 억제제 병용
+  * 금기 : 갈색세포종 등 카테콜아민 분비 종양, 신경이완제 악성증후군·비외상성 횡문근융해증 병력, 파킨슨병 치료제 외 MAO 억제제 병용
   * 중등증 간장애(Child-Pugh B)는 용량 조절이 필요할 수 있고, 중증 간장애(Child-Pugh C)에서는 권장되지 않음
 
 #### <mark style="color:$primary;">Amantadine</mark>
@@ -573,74 +573,104 @@ carbidopa/levodopa 치료 시작 전과 치료 중 주기적으로, 그리고 �
 > **처방례 1. 일상 기능에 영향을 주는 초기 운동 증상 - levodopa/carbidopa**
 >
 > ```
-> 퍼킨정 25-100 ㎎/T  1T  tid (아침·점심·저녁)
+> 퍼킨정 25-100 ㎎/T  1T  tid  (아침·점심·저녁)
 > → 반응과 내약성에 따라 레보도파 총 1일 용량을 조정(매일 또는 격일로 100~125 ㎎씩 증량 가능; 고령·기립성 저혈압 등에서는 더 천천히 적정)
-> ※ 금기 : 폐쇄각 녹내장, 비선택적 MAO 억제제 투여 중(휴약기간 준수), 미진단 피부 병변·흑색종 병력; haloperidol·metoclopramide 병용 회피
-> ※ 구역이 우려되면 0.5T tid로 시작하여 증량할 수 있음
-> ※ 모든 연령에서 운동 증상 개선 효과가 가장 커 일반적으로 초기 우선 치료로 고려
-> ※ 구역이 있으면 소량의 비단백성 음식과 복용할 수 있음
-> ※ 갑작스러운 중단 금지 (고열·심한 경직을 동반한 파킨슨증-고열 증후군 위험)
-> ※ 레보도파로서 1일 1,500 ㎎ 초과 금지
-> ※ 치료 전·중 비타민 B6 평가 및 결핍 증상 모니터링(본문 경고 참조)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">퍼킨정 25-100 ㎎</mark>](https://health.kr/drug/A11A0920A0216)
+>
+> _✽ 금기 : 폐쇄각 녹내장, 비선택적 MAO 억제제 투여 중(휴약기간 준수), 미진단 피부 병변·흑색종 병력; haloperidol·metoclopramide 병용 회피_
+>
+> _✽ 구역이 우려되면 0.5T tid로 시작하여 증량할 수 있음_
+>
+> _✽ 모든 연령에서 운동 증상 개선 효과가 가장 커 일반적으로 초기 우선 치료로 고려_
+>
+> _✽ 구역이 있으면 소량의 비단백성 음식과 복용할 수 있음_
+>
+> _✽ 갑작스러운 중단 금지 (고열·심한 경직을 동반한 파킨슨증-고열 증후군 위험)_
+>
+> _✽ 레보도파로서 1일 1,500 ㎎ 초과 금지_
+>
+> _✽ 치료 전·중 비타민 B6 평가 및 결핍 증상 모니터링(본문 경고 참조)_
 
 > **처방례 2. 일부 젊은 환자의 초기 치료 - 도파민 작용제**
 >
 > ```
 > 미라프정 0.125 ㎎/T  1T  tid
-> ※ 신기능 정상 기준: 1주 0.125 ㎎ tid → 2주 0.25 ㎎ tid → 3주 0.5 ㎎ tid; 반응이 충분하면 더 증량하지 않으며 내약성에 따라 천천히 적정
-> ※ 신기능 저하 시 1회 용량과 투여 횟수 조정; 속방형과 서방형 용법을 혼동하지 않음
-> ※ 인지 저하·환각·충동조절장애·심한 졸림·고령에서는 피함
-> ※ 충동 조절 장애(도박, 과식, 과소비, 과성욕)와 갑작스러운 수면을 환자·보호자에게 안내
-> ※ 갑작스러운 수면 위험이 있어 운전 제한 안내
-> ※ 갑작스러운 중단 금지; DAWS를 피하도록 서서히 감량
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">미라프정 0.125 ㎎</mark>](https://health.kr/drug/2015031700013) · [<mark style="color:blue;">미라프정 0.25 ㎎</mark>](https://health.kr/drug/2014061100005) · [<mark style="color:blue;">미라프정 0.5 ㎎</mark>](https://health.kr/drug/2015031700014)
+>
+> _✽ 신기능 정상 기준: 1주 0.125 ㎎ tid → 2주 0.25 ㎎ tid → 3주 0.5 ㎎ tid; 반응이 충분하면 더 증량하지 않으며 내약성에 따라 천천히 적정_
+>
+> _✽ 신기능 저하 시 1회 용량과 투여 횟수 조정; 속방형과 서방형 용법을 혼동하지 않음_
+>
+> _✽ 인지 저하·환각·충동조절장애·심한 졸림·고령에서는 피함_
+>
+> _✽ 충동 조절 장애(도박, 과식, 과소비, 과성욕)와 갑작스러운 수면을 환자·보호자에게 안내_
+>
+> _✽ 갑작스러운 수면 위험이 있어 운전 제한 안내_
+>
+> _✽ 갑작스러운 중단 금지; DAWS를 피하도록 서서히 감량_
 
 > **처방례 3. 경증 초기 운동 증상 - MAO-B 억제제 단독요법**
 >
 > ```
-> 아질렉트정 1 ㎎/T  1T  qd (아침)
-> ※ meperidine, tramadol, methadone, dextromethorphan(감기약·기침약), 다른 MAO 억제제 등 금기 약물과 각 제품의 휴약기간을 확인
-> ※ 항우울제(SSRI/SNRI/TCA) 병용은 피함; 이 약 중단 후 14일 이상 지나서 항우울제 시작, fluoxetine 중단 후에는 5주 이상 지나서 이 약 시작
-> ※ 중등증·중증 간장애 금기, 경증 간장애 주의
-> ※ 운동 동요가 있어 levodopa 보조로 쓸 때는 0.5 ㎎ qd로 시작하여 내약성·반응에 따라 1 ㎎ qd까지 증량 가능
+> 아질렉트정 1 ㎎/T  1T  qd  (아침)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">아질렉트정 1 ㎎</mark>](https://www.health.kr/drug/2013091600006) · [<mark style="color:blue;">아질렉트정 0.5 ㎎</mark>](https://health.kr/drug/2018090400002)
+>
+> _✽ meperidine, tramadol, methadone, dextromethorphan(감기약·기침약), 다른 MAO 억제제 등 금기 약물과 각 제품의 휴약기간을 확인_
+>
+> _✽ 항우울제(SSRI/SNRI/TCA) 병용은 피함; 이 약 중단 후 14일 이상 지나서 항우울제 시작, fluoxetine 중단 후에는 5주 이상 지나서 이 약 시작_
+>
+> _✽ 중등증·중증 간장애 금기, 경증 간장애 주의_
+>
+> _✽ 운동 동요가 있어 levodopa 보조로 쓸 때는 0.5 ㎎ qd로 시작하여 내약성·반응에 따라 1 ㎎ qd까지 증량 가능_
 
 > **처방례 4. Levodopa + COMT 억제제 병용 (wearing-off 발생 시)**
 >
 > ```
 > 스타레보필름코팅정 100/25/200 ㎎/T  1T  tid
-> ※ 기존 levodopa/carbidopa 100/25 ㎎ tid 치료 중 wearing-off가 발생하고 dyskinesia는 없는 환자에서 스타레보로 변경하는 처방 예; 초기 단독 시작용 처방이 아님
-> ※ 함량 순서: levodopa/carbidopa/entacapone
-> ※ 기존 dyskinesia가 있거나 levodopa가 800 ㎎/d 이상이면 스타레보로 바로 변경하는 것은 권장되지 않음; entacapone을 별도로 추가하면서 levodopa 용량을 먼저 조정
-> ※ 기존 levodopa 1회 용량과 복용 횟수에 맞는 함량을 선택하고, 추가 entacapone으로 dyskinesia가 발생하면 levodopa를 감량
-> ※ entacapone 성분으로 인해 소변이 적갈색이나 주황색으로 변할 수 있음 (정상 반응)
-> ※ 정제를 쪼개거나 부수지 말고 통째로 복용; 이 함량의 최대는 1일 10정
-> ※ 설사, dyskinesia 발생 시 용량 조절 또는 신경과 의뢰
-> ※ entacapone의 병용금기 확인: selegiline 10 ㎎/d 이하를 제외한 MAO-B 억제제와의 병용은 피함
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">스타레보필름코팅정 100/25/200 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO4880)
+>
+> _✽ 기존 levodopa/carbidopa 100/25 ㎎ tid 치료 중 wearing-off가 발생하고 dyskinesia는 없는 환자에서 스타레보로 변경하는 처방 예; 초기 단독 시작용 처방이 아님_
+>
+> _✽ 함량 순서: levodopa/carbidopa/entacapone_
+>
+> _✽ 기존 dyskinesia가 있거나 levodopa가 800 ㎎/d 이상이면 스타레보로 바로 변경하는 것은 권장되지 않음; entacapone을 별도로 추가하면서 levodopa 용량을 먼저 조정_
+>
+> _✽ 기존 levodopa 1회 용량과 복용 횟수에 맞는 함량을 선택하고, 추가 entacapone으로 dyskinesia가 발생하면 levodopa를 감량_
+>
+> _✽ entacapone 성분으로 인해 소변이 적갈색이나 주황색으로 변할 수 있음 (정상 반응)_
+>
+> _✽ 정제를 쪼개거나 부수지 말고 통째로 복용; 이 함량의 최대는 1일 10정_
+>
+> _✽ 설사, dyskinesia 발생 시 용량 조절 또는 신경과 의뢰_
+>
+> _✽ entacapone의 병용금기 확인: selegiline 10 ㎎/d 이하를 제외한 MAO-B 억제제와의 병용은 피함_
 
 > **처방례 5. 파킨슨병 치매 (경증\~중등도)**
 >
 > ```
-> 엑셀론캡슐 1.5 ㎎/C  1C  bid (아침·저녁 식사와 함께)
+> 엑셀론캡슐 1.5 ㎎/C  1C  bid  (아침·저녁 식사와 함께)
 > → 최소 4주 간격으로 3 ㎎ bid → 4.5 ㎎ bid → 6 ㎎ bid까지 내약성에 따라 증량
-> ※ 구역·구토, 떨림 악화가 흔하므로 증량 시 운동 증상과 체중을 확인
-> ※ 3일 이상 복용을 중단했다면 1.5 ㎎ bid부터 다시 적정
-> ※ 중증 간장애 금기
-> ※ 서맥·방실차단, 소화성 궤양, 천식에서 주의; β-차단제 병용 시 서맥 확인
-> ※ 항콜린제는 rivastigmine과 효과가 상쇄되고 인지 저하를 악화시키므로 가능한 한 중단
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">엑셀론캡슐 1.5 ㎎</mark>](https://health.kr/drug/A11ABBBBB1422) · [<mark style="color:blue;">엑셀론캡슐 3 ㎎</mark>](https://health.kr/drug/A11ABBBBB1423) · [<mark style="color:blue;">엑셀론캡슐 4.5 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1424) · [<mark style="color:blue;">엑셀론캡슐 6 ㎎</mark>](https://health.kr/drug/A11ABBBBB1425)
+>
+> _✽ 구역·구토, 떨림 악화가 흔하므로 증량 시 운동 증상과 체중을 확인_
+>
+> _✽ 3일 이상 복용을 중단했다면 1.5 ㎎ bid부터 다시 적정_
+>
+> _✽ 중증 간장애 금기_
+>
+> _✽ 서맥·방실차단, 소화성 궤양, 천식에서 주의; β-차단제 병용 시 서맥 확인_
+>
+> _✽ 항콜린제는 rivastigmine과 효과가 상쇄되고 인지 저하를 악화시키므로 가능한 한 중단_
 
 ***
 
@@ -650,7 +680,7 @@ carbidopa/levodopa 치료 시작 전과 치료 중 주기적으로, 그리고 �
   * 단백질 음식은 약효 변동이 있을 때만 영양 상태를 해치지 않는 범위에서 섭취 시간 조정
   * carbidopa·benserazide 함유제 복용 중 Vit B6 수치를 확인할 수 있음; 보충제를 임의로 고용량 복용하지 않음
 * **도파민 작용제** (<mark style="color:blue;">\[미라프]</mark>, <mark style="color:blue;">\[리큅]</mark> 등) - 갑작스러운 수면이나 심한 졸림이 한 번이라도 생기면 운전·위험 작업 중단; 충동 조절 문제(도박, 과식, 과소비 등)를 가족과 함께 관찰하고 즉시 연락; 갑자기 중단하면 금단 증상(불안, 발한, 약물 갈망)이 생길 수 있으므로 서서히 감량
-* **MAO-B 억제제** (selegiline <mark style="color:blue;">\[마오비]</mark>, rasagiline, safinamide) - dextromethorphan 함유 기침약, tramadol 병용 금지; 감기약·코막힘약·항우울제를 새로 사용할 때 약 목록 확인; selegiline은 아침 또는 점심에만 복용(불면)
+* **MAO-B 억제제** (selegiline <mark style="color:blue;">\[마오비]</mark>, rasagiline <mark style="color:blue;">\[아질렉트]</mark>, safinamide) - dextromethorphan 함유 기침약, tramadol 병용 금지; 감기약·코막힘약·항우울제를 새로 사용할 때 약 목록 확인; selegiline은 아침 또는 점심에만 복용(불면)
 * **COMT 억제제** - entacapone(<mark style="color:blue;">\[콤탄]</mark>, <mark style="color:blue;">\[스타레보]</mark>)은 소변이 적갈색·주황색으로 변할 수 있으나 대개 무해; opicapone <mark style="color:blue;">\[온젠티스]</mark>은 취침 전 levodopa와 최소 1시간 간격, 복용 전후 각 1시간 금식
 * **rivastigmine** <mark style="color:blue;">\[엑셀론캡슐]</mark> - 아침·저녁 식사와 함께 복용; 3일 이상 거르면 원래 용량으로 재개하지 않고 연락
 * **피해야 할 약** - levosulpiride, metoclopramide 등 일부 위장약은 파킨슨 증상을 악화시키므로 다른 병원에서 파킨슨병이 있음을 알림

@@ -281,15 +281,15 @@ class L care;
 * 첫 투여에 충분한 반응이 없으면(zolmitriptan의 증상 지속 시 재투여는 예외) 동일 발작에서 반복 투여하기보다 다음 발작에서 용량·제형 조정, 다른 triptan 또는 다른 계열 치료로의 변경을 고려
 * 제제별 효과는 대체로 유사하나 발현 속도, 반감기, 재발률과 제형이 다르므로 발작 특성, 구역·구토 여부, 이전 반응과 비용을 함께 고려하여 선택
 * 부작용 : 흉부 압박감, 홍조, 더운 느낌, 쇠약, 어지럼증, 감각 이상(예: 팔/다리 저림)
-  * 흉부 압박감(triptan sensation) : 심혈관 질환이 없어도 발생 가능하나, 심혈관 고위험군에서는 실제 혈관 수축 위험이 있으므로 구분 필요
+  * 흉부 압박감(triptan sensation) : 심혈관질환이 없어도 발생 가능하나, 심혈관 고위험군에서는 실제 혈관 수축 위험이 있으므로 구분 필요
 * 금기
-  * 허혈성 심혈관 질환, 뇌혈관 질환, 말초혈관 질환, 조절되지 않는 고혈압
+  * 허혈성 심혈관질환, 뇌혈관 질환, 말초혈관 질환, 조절되지 않는 고혈압
   * 반신마비편두통, 뇌간조짐편두통
   * ergotamine 또는 다른 triptan과 허가된 금지 간격 내 병용
 * 주의
   * MAO 억제제와의 병용 제한은 제제별 확인
-  * SSRI/SNRI 병용 시 세로토닌 증후군 가능성은 매우 낮으나 증상 발생 시 주의 관찰
-  * <mark style="color:blue;">이미그란</mark>(sumatriptan)은 허가사항상 SSRI·clomipramine·리튬 병용 금기임; 다른 triptan도 제품별로 확인 필요
+  * <mark style="color:blue;">이미그란</mark>(sumatriptan)은 허가사항상 SSRI·clomipramine·리튬 병용 금기임; 다른 triptan은 제품별로 확인
+  * 병용이 허용되는 triptan은 SSRI/SNRI 병용 시 세로토닌 증후군 가능성은 매우 낮으나 증상 발생 시 주의 관찰
 
 <table data-search="false"><thead><tr><th width="219">성분명 [상품명]</th><th width="367">용량·최소 재투여 간격 [허가 최대]</th><th>반감기 (h)</th></tr></thead><tbody><tr><td><strong>sumatriptan</strong> <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB1485"><mark style="color:blue;">이미그란</mark></a><mark style="color:blue;">]</mark></td><td>50 ㎎; 최소 2시간 후 재투여 [300 ㎎/d]¹⁾²⁾</td><td>2</td></tr><tr><td><strong>rizatriptan</strong>³⁾</td><td>5~10 ㎎; 최소 2시간 후 재투여 [30 ㎎/d]⁴⁾</td><td>2~3</td></tr><tr><td><strong>zolmitriptan</strong> <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AMMMMM2196"><mark style="color:blue;">조믹</mark></a><mark style="color:blue;">]</mark></td><td>초회 2.5 ㎎, 효과가 부족하면 이후 발작에서 5 ㎎.<br>최소 2시간 후 재투여 [10 ㎎/d]²⁾</td><td>3</td></tr><tr><td><strong>almotriptan</strong> <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AKP08C0251"><mark style="color:blue;">알모그란</mark></a><mark style="color:blue;">]</mark></td><td>12.5 ㎎; 최소 2시간 후 재투여 [25 ㎎/d]</td><td>3~4</td></tr><tr><td><strong>eletriptan</strong>³⁾</td><td>20~40 ㎎; 최소 2시간 후 재투여 [80 ㎎/d]</td><td>4</td></tr><tr><td><strong>naratriptan</strong> <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AJJJJJ0032"><mark style="color:blue;">나라믹</mark></a><mark style="color:blue;">]</mark></td><td>2.5 ㎎; 최소 4시간 후 재투여 [5 ㎎/d]</td><td>6</td></tr><tr><td><strong>frovatriptan</strong> <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2009071505961"><mark style="color:blue;">미가드</mark></a><mark style="color:blue;">]</mark></td><td>2.5 ㎎; 최소 2시간 후 재투여 [5 ㎎/d]</td><td>25</td></tr></tbody></table>
 
@@ -303,7 +303,7 @@ class L care;
 ### <mark style="color:orange;">Gepants (CGRP receptor antagonist)</mark>
 
 * 기전 : CGRP 수용체 차단 → 삼차신경 통증 전달 억제; triptan과 달리 혈관 수축 작용 없음
-* 심혈관 질환 등 triptan 금기 환자에서 대안으로 고려
+* 심혈관질환 등 triptan 금기 환자에서 대안으로 고려
 * rimegepant와 atogepant는 급성기 치료와 예방 치료에 모두 사용 가능; ubrogepant는 급성기 전용
 * 약물과용두통(MOH) 위험은 낮은 것으로 보이나 장기·고빈도 사용 자료가 제한적이므로 허가된 용법을 준수
 * 부작용 : 구역, 복통/소화불량(rimegepant), 변비·피로/졸림(atogepant)
@@ -610,60 +610,66 @@ flowchart TD
 > **처방례 1. 급성 편두통 (경증)**
 >
 > ```
-> 부루펜정400㎎  1회 1T (두통 발생 시 즉시; 필요시 6~8시간 후 반복, 최대 3회/d)
-> 맥페란정  1회 1~2T (구역 동반 시)
-> ※ 맥페란 재투여 간격 ≥6시간, 최대 5일
-> ※ 이 예시의 상한은 1회 2정, 1일 3회(최대 6정/일). 체중별 허가 상한과 신·간기능에 따른 감량 기준을 우선 적용
+> 부루펜정 400 ㎎/T  1회 1T  (두통 발생 시 즉시; 필요시 6~8시간 후 반복, 최대 3회/d)
+> 맥페란정 3.84 ㎎/T  1회 1~2T  (구역 동반 시)
 > ```
 >
-> 약제 정보: [부루펜정·400 ㎎](https://www.health.kr/drug/A11A0500A0131) · [맥페란정·3.84 ㎎](https://www.health.kr/drug/A11A0570A0089)
+> 약제 정보: [<mark style="color:blue;">부루펜정 400 ㎎</mark>](https://www.health.kr/drug/A11A0500A0131) · [<mark style="color:blue;">맥페란정 3.84 ㎎</mark>](https://www.health.kr/drug/A11A0570A0089)
+>
+> _✽맥페란 재투여 간격 ≥6시간, 최대 5일_
+>
+> _✽이 예시의 상한은 1회 2정, 1일 3회(최대 6정/일). 체중별 허가 상한과 신·간기능에 따른 감량 기준을 우선 적용_
 >
 > _✽경증\~중등도에서 400 ㎎으로 시작하는 예시임. 반응이 불충분하면 다른 계열로 전환을 고려. 제품별 금기·병용약과 위장관·신장·심혈관 위험을 확인. 단순진통제는 월 15일 미만으로 사용(약물과용두통 예방)_
 
 > **처방례 2. 급성 편두통 (중등증\~중증, triptan)**
 >
 > ```
-> 이미그란정50㎎  1회 1T (두통 발생 초기 즉시 복용; 첫 복용으로 호전된 뒤 재발하면 첫 복용 2시간 후부터 1T 추가, 급여 대상 기준 충족 시 최대 200 ㎎/일)
-> 맥페란정  1회 1~2T (구역 동반 시)
-> ※ 맥페란 재투여 간격 ≥6시간, 최대 5일
-> ※ 이 예시의 상한은 1회 2정, 1일 3회(최대 6정/일). 체중별 허가 상한과 신·간기능에 따른 감량 기준을 우선 적용
+> 이미그란정 50 ㎎/T  1회 1T  (두통 발생 초기 즉시 복용; 첫 복용으로 호전된 뒤 재발하면 첫 복용 2시간 후부터 1T 추가, 급여 대상 기준 충족 시 최대 200 ㎎/일)
+> 맥페란정 3.84 ㎎/T  1회 1~2T  (구역 동반 시)
 > ```
 >
-> 약제 정보: [이미그란정·50 ㎎](https://www.health.kr/drug/A11ABBBBB1485) · [맥페란정·3.84 ㎎](https://www.health.kr/drug/A11A0570A0089)
+> 약제 정보: [<mark style="color:blue;">이미그란정 50 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1485) · [<mark style="color:blue;">맥페란정 3.84 ㎎</mark>](https://www.health.kr/drug/A11A0570A0089)
+>
+> _✽맥페란 재투여 간격 ≥6시간, 최대 5일_
+>
+> _✽이 예시의 상한은 1회 2정, 1일 3회(최대 6정/일). 체중별 허가 상한과 신·간기능에 따른 감량 기준을 우선 적용_
 >
 > _✽두통 없이 조짐(aura)만 있는 단계에서는 복용하지 않고, 조짐이 남아 있더라도 두통이 실제로 시작되면 복용; 허혈성 심혈관·뇌혈관 질환, 조절되지 않는 고혈압, 반신마비편두통·뇌간조짐편두통에서는 금기. 트립탄·복합진통제는 월 10일 미만으로 사용. 이미그란은 MAO 억제제(중단 후 2주 이내 포함)·SSRI·clomipramine·리튬 투여 환자에게 금기_
 
 > **처방례 3. 편두통 예방 (β-차단제)**
 >
 > ```
-> 인데놀정10㎎  1회 2T  1일 2회 (아침, 저녁; 총 40 ㎎/일)
+> 인데놀정 10 ㎎/T  1회 2T  1일 2회 (아침, 저녁; 총 40 ㎎/일)
 > ```
 >
-> 약제 정보: [인데놀정·10 ㎎](https://www.health.kr/drug/A11ABBBBB0903)
+> 약제 정보: [<mark style="color:blue;">인데놀정 10 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB0903)
 >
 > _✽편두통 예방은 허가 외 사용. 시작 용량(40 ㎎/d); 효과 및 내약성에 따라 2\~4주마다 평가하며 최대 160 ㎎/d까지 점진적 증량_
+>
+> _✽천식·COPD·기관지경련 위험, 현저한 서맥, 저혈압, 2\~3도 방실차단, 울혈성 심부전, 이형 협심증, 임부·임신 가능성이 있는 여성·수유부, thioridazine·rizatriptan 병용 환자에게는 투여하지 않음_
 
 > **처방례 4. 편두통 예방 (항경련제)**
 >
 > ```
-> 토파맥스정25㎎  1회 1T  취침 전 × 1~2주
+> 토파맥스정 25 ㎎/T  1회 1T  취침 전 × 1~2주
 > 이후 1주 이상 간격으로 25 ㎎/일씩 증량; 목표 100 ㎎/일을 2회 분복
 > (내약성에 따라 50 ㎎/일 등 더 낮은 용량 사용)
 > ```
 >
-> 약제 정보: [토파맥스정·25 ㎎](https://www.health.kr/drug/2020080600008)
+> 약제 정보: [<mark style="color:blue;">토파맥스정 25 ㎎</mark>](https://www.health.kr/drug/2020080600008)
 >
 > _✽저용량으로 시작해 서서히 증량(신결석·인지기능 부작용 최소화 목적). 임부와 매우 효과적인 피임법을 사용하지 않는 가임기 여성에게는 투여 금기 - 투여 전 임신검사, 치료 중 매우 효과적인 피임법 사용_
 
 > **처방례 5. 편두통 예방 (항우울제)**
 >
 > ```
-> 에트라빌정10㎎  1회 1T  취침 전 (편두통 예방은 허가 외 사용, 급여 인정[고시 제2018-18호])
+> 에트라빌정 10 ㎎/T  1회 1T  취침 전 (편두통 예방은 허가 외 사용, 급여 인정[고시 제2018-18호])
 > ```
 >
-> 약제 정보: [에트라빌정·10 ㎎](https://www.health.kr/drug/A11A0570B0082)
+> 약제 정보: [<mark style="color:blue;">에트라빌정 10 ㎎</mark>](https://www.health.kr/drug/A11A0570B0082)
 >
-> _✽저용량 취침 전 투여로 시작하며 졸림·입마름·변비·소변 저류 등 항콜린성 부작용에 주의. 고령자, BPH, 녹내장, 심장 전도장애 환자에서는 신중 사용; 우울증 동반 시 특히 유용할 수 있음. TCA 복용 중에는 acetaminophen을 병용하지 않고 돌발 두통의 급성기 약제를 별도로 선택_ (☞ [통증](../220_/001_-pain.md) 참조)
+> _✽저용량 취침 전 투여로 시작하며 졸림·입마름·변비·소변 저류 등 항콜린성 부작용에 주의. 고령자에서는 신중히 사용하며, 녹내장, 전립선비대 등에 의한 배뇨장애, 부정맥, 심근경색 회복 초기, MAO 억제제 복용 환자에게는 투여하지 않음; 우울증 동반 시 특히 유용할 수 있음. TCA 복용 중에는 acetaminophen을 병용하지 않고 돌발 두통의 급성기 약제를 별도로 선택_ (☞ [통증](../220_/001_-pain.md) 참조)
 
 ***
 
@@ -672,11 +678,12 @@ flowchart TD
 * **triptan** (<mark style="color:blue;">\[이미그란]</mark>, <mark style="color:blue;">\[조믹]</mark>, <mark style="color:blue;">\[나라믹]</mark> 등) - 두통이 시작되면 즉시 복용; 두통 없이 조짐만 있는 단계에서는 복용하지 않으며, 조짐이 남아 있어도 두통이 시작되면 복용
   * 호전 후 재발하면 약제별로 정해진 간격이 지난 뒤 추가 복용; 첫 복용의 효과가 부족하면 처방된 재복용 지침을 따름(조믹은 첫 복용 최소 2시간 후 추가하도록 처방 가능)
   * 협심증·심근경색·뇌졸중 병력, 조절되지 않는 고혈압 확인; 다른 triptan·맥각제와 임의 병용 금지; 지속적이거나 심한 흉통·호흡곤란 시 추가 복용하지 않고 즉시 응급 평가
-  * SSRI 병용 확인 : 세로토닌 증후군 가능성은 매우 낮으나 이상 증상 발생 시 즉시 알리도록 안내
+  * 병용 금기 확인 : 이미그란은 SSRI·clomipramine·리튬·MAO 억제제(중단 후 2주 이내 포함) 복용자에게 투여하지 않음; 다른 triptan은 제품별로 확인
 * **lasmiditan** <mark style="color:blue;">\[레이보우]</mark> - 졸음이 없더라도 복용 후 최소 8시간 운전·기계 조작 금지; 24시간 내 추가 복용과 음주 금지; 월 10일 미만 사용; 심장질환·고혈압·서맥은 복용 전 확인
-* **metoclopramide** <mark style="color:blue;">\[맥페란]</mark> - 목·턱 경직, 안구 편위 등 이상 움직임이 생기면 중단하고 즉시 진료
+* **metoclopramide** <mark style="color:blue;">\[맥페란]</mark> - 최소 6시간 간격, 5일 이내; 목·턱 경직, 안구 편위 등 이상 움직임이 생기면 중단하고 즉시 진료
 * **예방약** - 권장 내약 용량에서 8\~12주 후 효과 평가; 임의로 중단하지 않으며, 특히 propranolol <mark style="color:blue;">\[인데놀]</mark>은 갑자기 중단하지 않음
-  * topiramate <mark style="color:blue;">\[토파맥스]</mark> : 충분한 수분 섭취(신결석); 가임기 여성은 시작 전 임신검사와 치료 중 매우 효과적인 피임; 갑작스러운 시력 저하·눈 통증은 즉시 응급 진료
+  * topiramate <mark style="color:blue;">\[토파맥스]</mark> : 충분한 수분 섭취(신결석 예방); 가임기 여성은 투여 전 임신검사, 치료 중 매우 효과적인 피임법 사용; 임신을 계획하거나 확인하면 즉시 상의; 갑작스러운 눈 통증·시력 저하는 즉시 안과 또는 응급실
+  * amitriptyline <mark style="color:blue;">\[에트라빌]</mark> : 취침 전 복용; 졸음·입마름·변비·기립성 어지럼에 주의; 운전·음주를 피함; 녹내장, 배뇨장애, 부정맥, 심근경색 회복 초기, MAO 억제제 복용 환자는 투여 금기; acetaminophen과 병용 금기; 임의 증량·중단 금지
 * **약물과용두통 예방** - triptan·복합진통제는 월 10일 미만, 단순진통제는 월 15일 미만; 서로 다른 계열을 번갈아 복용한 날도 합산하여 월 10일 이상이면 상의
 * **재진 기준** - 갑자기 생긴 마비·언어장애·한쪽 눈 시력 소실(사라졌어도 해당), 회복되지 않는 새로운 신경 증상, 처음이거나 평소보다 심한 위약, 1시간을 넘는 비운동성 조짐 증상은 즉시 응급실
   * 반복 구토로 물·약을 먹지 못하거나 의식이 흐려지면 즉시 응급실; 72시간을 넘는 두통, 처음이거나 평소와 다른 시각·감각 증상이 완전히 사라진 경우는 당일 진료

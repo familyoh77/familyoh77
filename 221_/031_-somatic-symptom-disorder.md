@@ -110,7 +110,7 @@ Long COVID, ME/CFS, POTS 등은 증상이 겹칠 수 있으나 각각 평가하�
 
 ### <mark style="color:orange;">감별</mark>
 
-<table data-search="false"><thead><tr><th width="170.90478515625">감별 질환</th><th>주요 단서</th></tr></thead><tbody><tr><td><strong>갑상선 기능 이상</strong></td><td>피로, 체중 변화, 한열 불내성, 두근거림</td></tr><tr><td><strong>SLE 등 염증성·</strong><br><strong>자가면역 질환</strong></td><td>관절염, 발진, 광과민성, 발열, 객관적 다장기 이상</td></tr><tr><td><strong>다발성 경화증 등</strong> <br><strong>신경계 질환</strong></td><td>객관적 국소 신경학적 결손, 재발-완화 또는 진행성 경과</td></tr><tr><td><strong>부갑상선기능항진증·</strong><br><strong>전해질 이상</strong></td><td>근위부 근력저하, 결석, 변비, 고칼슘혈증 등 임상 단서</td></tr><tr><td><strong>당뇨병</strong></td><td>다음, 다뇨, 체중 감소, 말초신경병증</td></tr><tr><td><a href="030_-autonomic-dysfunction.md#postural-orthostatic-tachycardia-syndrome-pots"><strong>기립빈맥증후군</strong></a><br><strong>(POTS)</strong></td><td>기립 시 어지럼·두근거림·피로·인지 저하가 ≥3개월 지속되고 누우면 호전. 기립 10분 이내 심박수가 누운자세의 기저치 대비 성인 ≥30회/분(12~19세 ≥40회/분) 지속적으로 증가. 유의한 기립성 저혈압과 빈맥의 다른 원인을 배제</td></tr><tr><td><strong>Long COVID</strong></td><td>SARS-CoV-2 감염 후 지속하거나 재발하는 다장기 증상</td></tr><tr><td><strong>ME/CFS</strong></td><td>6개월을 초과하는 현저한 기능 저하와 피로, 활동 후 증상 악화(PEM), 개운하지 않은 수면, 인지 저하 또는 기립불내성. 감염 선행은 필수 요건이 아님 <mark style="color:$info;">\[IOM/NAM 2015]</mark></td></tr><tr><td><strong>약물 부작용·</strong><br><strong>다약제</strong></td><td>스타틴 근육통, 항콜린제, β차단제 피로, 약물 금단; 증상 시작과 약물 변경 시점의 관련성</td></tr><tr><td><strong>부신기능저하증</strong></td><td>피로, 식욕 부진, 체중 감소, 복통, 저혈압·저나트륨·고칼륨; 스테로이드 중단력</td></tr><tr><td><strong>빈혈·철결핍</strong></td><td>피로, 운동 시 호흡곤란, 두근거림; CBC·페리틴</td></tr><tr><td><strong>폐쇄성 수면무호흡증</strong></td><td>피로, 두통, 인지 저하; 코골이·무호흡 목격</td></tr><tr><td><strong>고령 신규 발생 증상</strong></td><td>악성종양·다발성 골수종·초기 파킨슨병 등; 연령과 새 증상 자체가 사전확률을 높임</td></tr><tr><td><strong>우울·불안·공황·PTSD</strong></td><td>신체 증상이 두드러질 수 있으므로 핵심 정신증상과 시간 경과를 별도 평가</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="170.90478515625">감별 질환</th><th>주요 단서</th></tr></thead><tbody><tr><td><strong>갑상선 기능 이상</strong></td><td>피로, 체중 변화, 한열 불내성, 두근거림</td></tr><tr><td><strong>SLE 등 염증성·</strong><br><strong>자가면역 질환</strong></td><td>관절염, 발진, 광과민성, 발열, 객관적 다장기 이상</td></tr><tr><td><strong>다발성 경화증 등</strong> <br><strong>신경계 질환</strong></td><td>객관적 국소 신경학적 결손, 재발-완화 또는 진행성 경과</td></tr><tr><td><strong>부갑상선기능항진증·</strong><br><strong>전해질 이상</strong></td><td>근위부 근력저하, 결석, 변비, 고칼슘혈증 등 임상 단서</td></tr><tr><td><strong>당뇨병</strong></td><td>다음, 다뇨, 체중 감소, 말초신경병증</td></tr><tr><td><a href="030_-autonomic-dysfunction.md#postural-orthostatic-tachycardia-syndrome-pots"><strong>기립빈맥증후군</strong></a><br><strong>(POTS)</strong></td><td>기립 시 어지럼·두근거림·피로·인지 저하가 ≥3개월 지속되고 누우면 호전. 기립 10분 이내 심박수가 누운자세의 기저치 대비 성인 ≥30회/분(12~19세 ≥40회/분) 지속적으로 증가. 유의한 기립성 저혈압과 빈맥의 다른 원인을 배제</td></tr><tr><td><strong>Long COVID</strong></td><td>SARS-CoV-2 감염 후 지속하거나 재발하는 다장기 증상</td></tr><tr><td><strong>ME/CFS</strong></td><td>6개월을 초과하는 현저한 기능 저하와 피로, 활동 후 증상 악화(PEM), 개운하지 않은 수면, 인지 저하 또는 기립불내성. 감염 선행은 필수 요건이 아님 <mark style="color:$info;">\[IOM/NAM 2015]</mark></td></tr><tr><td><strong>약물 부작용·</strong><br><strong>다약제</strong></td><td>스타틴 근육통, 항콜린제, β-차단제 피로, 약물 금단; 증상 시작과 약물 변경 시점의 관련성</td></tr><tr><td><strong>부신기능저하증</strong></td><td>피로, 식욕 부진, 체중 감소, 복통, 저혈압·저나트륨·고칼륨; 스테로이드 중단력</td></tr><tr><td><strong>빈혈·철결핍</strong></td><td>피로, 운동 시 호흡곤란, 두근거림; CBC·페리틴</td></tr><tr><td><strong>폐쇄성 수면무호흡증</strong></td><td>피로, 두통, 인지 저하; 코골이·무호흡 목격</td></tr><tr><td><strong>고령 신규 발생 증상</strong></td><td>악성종양·다발성 골수종·초기 파킨슨병 등; 연령과 새 증상 자체가 사전확률을 높임</td></tr><tr><td><strong>우울·불안·공황·PTSD</strong></td><td>신체 증상이 두드러질 수 있으므로 핵심 정신증상과 시간 경과를 별도 평가</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">MUS · SSD · FNSD의 비교</mark>
 
@@ -527,7 +527,7 @@ classDef emergency fill:#f8d7da,stroke:#dc3545
   * 질병불안장애 적응증은 미허가이며, 약물 근거는 주로 DSM-IV 건강염려증 연구에서 나옴 <mark style="color:$info;">\[Am J Psychiatry 2017]</mark>
 * 통증 우세형 : 먼저 통증 질환을 진단하고 비약물치료를 포함한 질환별 치료 시행
   * duloxetine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">듀로셉톨</mark>](https://www.health.kr/drug/2014063000023)<mark style="color:blue;">]</mark> 또는 TCA는 해당 통증 적응증과 제품별 금기·부작용을 확인한 경우에 고려
-  * duloxetine 금기 : 간질환, 중증 신장애(CrCl ＜30 ㎖/분) 또는 투석이 필요한 말기 신질환, 조절되지 않는 고혈압, 조절되지 않는 협우각 녹내장 및 정신질환 치료용 MAO 억제제 관련 병용·휴약기간 금기
+  * duloxetine 금기 : 간질환, 중증 신장애(CrCl ＜30 ㎖/min) 또는 투석이 필요한 말기 신질환, 조절되지 않는 고혈압, 조절되지 않는 협우각 녹내장 및 정신질환 치료용 MAO 억제제 관련 병용·휴약기간 금기
   * linezolid 또는 정맥주사용 methylene blue 투여 중에는 duloxetine 투여를 시작하지 않음. fluvoxamine 등 강력한 CYP1A2 억제제와 병용하지 않음 (☞ [통증](../220_/001_-pain.md), [우울증](027_-depression.md))
   * TCA는 통증 적응증이 없으면 허가 외 사용임
 * POTS·기립성 저혈압이 동반되면 빈맥·기립 혈압·증상에 미치는 영향을 고려하여 약제를 선택
@@ -586,36 +586,50 @@ classDef emergency fill:#f8d7da,stroke:#dc3545
 >
 > ```
 > 렉사프로정 10 ㎎/T  1T  qd  조식 후
-> ※ 초기 부작용에 민감하면 내약성을 고려해 5 ㎎ qd로 시작 가능. 20 ㎎/d로 증량할 때는 최소 1주 간격
-> ※ 1~2주에 활성화·자살 위험·조증 전환·부작용 평가. 우울장애 환자가 18~25세이거나 자살 위험이 높으면 시작·증량 1주 후 확인. 4~6주에 표적 질환의 반응 평가
-> ※ 고령자(65세 초과)는 초회량을 절반(5 ㎎)으로 하고 더 낮은 최대 용량을 고려(용량 의존적 QT 연장)
-> ※ 간장애 또는 CYP2C19 저대사자는 5 ㎎/d를 처음 2주간 투여하고 반응에 따라 10 ㎎/d까지 증량. 중증 간장애는 특히 신중하게 조절
-> ※ 선천성 QT 연장증후군·확인된 QT 간격 연장·QT 연장 약물 병용은 금기. 전해질 이상 확인
-> ※ DUR 병용금기 : domperidone·hydroxyzine·haloperidol·pimozide
-> ※ 유지기간과 감량 속도는 동반 질환의 경과와 항우울제 지침에 따라 결정
 > ```
 >
-> 약제 정보: [렉사프로정 10 ㎎](https://www.health.kr/drug/A11AOOOOO5474) · [렉사프로정 5 ㎎](https://www.health.kr/drug/A11AOOOOO5475)
+> 약제 정보: [<mark style="color:blue;">렉사프로정 10 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO5474) · [<mark style="color:blue;">렉사프로정 5 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO5475)
+>
+> _✽ 초기 부작용에 민감하면 내약성을 고려해 5 ㎎ qd로 시작 가능. 20 ㎎/d로 증량할 때는 최소 1주 간격_
+>
+> _✽ 1\~2주에 활성화·자살 위험·조증 전환·부작용 평가. 우울장애 환자가 18\~25세이거나 자살 위험이 높으면 시작·증량 1주 후 확인. 4\~6주에 표적 질환의 반응 평가_
+>
+> _✽ 고령자(65세 초과)는 초회량을 절반(5 ㎎)으로 하고 더 낮은 최대 용량을 고려(용량 의존적 QT 연장)_
+>
+> _✽ 간장애 또는 CYP2C19 저대사자는 5 ㎎/d를 처음 2주간 투여하고 반응에 따라 10 ㎎/d까지 증량. 중증 간장애는 특히 신중하게 조절_
+>
+> _✽ 선천성 QT 연장증후군·확인된 QT 간격 연장·QT 연장 약물 병용은 금기. 전해질 이상 확인_
+>
+> _✽ DUR 병용금기 : domperidone·hydroxyzine·haloperidol·pimozide_
+>
+> _✽ 유지기간과 감량 속도는 동반 질환의 경과와 항우울제 지침에 따라 결정_
 
 > **처방례 2. 섬유근육통 또는 NSAID 반응이 불충분한 골관절염 통증이 동반된 경우**
 >
 > ```
 > 듀로셉톨캡슐 30 ㎎/C  1C  qd  1주
 > 이후 듀로셉톨캡슐 60 ㎎/C  1C  qd
-> ※ 주요우울장애·범불안장애·당뇨병성 말초신경병증성 통증은 통상 60 ㎎ qd로 시작
->   - 주요우울장애·범불안장애 : 일부 환자에서 30 ㎎ qd를 1주 투여한 뒤 증량
->   - 당뇨병성 말초신경병증성 통증 : 내약성 우려 또는 신장애가 있으면 저용량 시작을 고려
-> ※ 식사와 관계없이 복용 가능; 구역이 있으면 식후 복용 고려
-> ※ 장용캡슐은 통째로 삼키며 씹거나 부수거나 열어 과립을 흩어 복용하지 않음
-> ※ 혈압은 시작 전과 치료 중 확인. 섬유근육통·골관절염 통증은 통상 60 ㎎/d를 목표로 하며, 이를 초과해도 추가 이득이 입증되지 않음
-> ※ 간질환, CrCl ＜30 ㎖/분 또는 투석이 필요한 말기 신질환, 조절되지 않는 고혈압, 조절되지 않는 협우각 녹내장에 투여 금기
-> ※ 정신질환 치료용 MAO 억제제 병용 금기. MAO 억제제를 중단한 뒤 최소 14일 후 duloxetine을 시작하고, duloxetine을 중단한 뒤 최소 5일 후 MAO 억제제를 시작
-> ※ linezolid·정맥주사용 methylene blue 투여 중 시작 금기. fluvoxamine 등 강력한 CYP1A2 억제제와 병용하지 않음
-> ※ 과음, 출혈 위험 및 다른 세로토닌성 약물과의 상호작용 확인
-> ※ 갑자기 중단하지 않고 임상상태에 따라 점진적으로 감량
 > ```
 >
-> 약제 정보: [듀로셉톨캡슐 30 ㎎](https://www.health.kr/drug/2014063000023) · [듀로셉톨캡슐 60 ㎎](https://www.health.kr/drug/2014063000024)
+> 약제 정보: [<mark style="color:blue;">듀로셉톨캡슐 30 ㎎</mark>](https://www.health.kr/drug/2014063000023) · [<mark style="color:blue;">듀로셉톨캡슐 60 ㎎</mark>](https://www.health.kr/drug/2014063000024)
+>
+> _✽ 주요우울장애·범불안장애·당뇨병성 말초신경병증성 통증은 통상 60 ㎎ qd로 시작. 주요우울장애·범불안장애는 일부 환자에서 30 ㎎ qd를 1주 투여한 뒤 증량하며, 당뇨병성 말초신경병증성 통증은 내약성 우려 또는 신장애가 있으면 저용량 시작을 고려_
+>
+> _✽ 식사와 관계없이 복용 가능; 구역이 있으면 식후 복용 고려_
+>
+> _✽ 장용캡슐은 통째로 삼키며 씹거나 부수거나 열어 과립을 흩어 복용하지 않음_
+>
+> _✽ 혈압은 시작 전과 치료 중 확인. 섬유근육통·골관절염 통증은 통상 60 ㎎/d를 목표로 하며, 이를 초과해도 추가 이득이 입증되지 않음_
+>
+> _✽ 간질환, CrCl ＜30 ㎖/min 또는 투석이 필요한 말기 신질환, 조절되지 않는 고혈압, 조절되지 않는 협우각 녹내장에 투여 금기_
+>
+> _✽ 정신질환 치료용 MAO 억제제 병용 금기. MAO 억제제를 중단한 뒤 최소 14일 후 duloxetine을 시작하고, duloxetine을 중단한 뒤 최소 5일 후 MAO 억제제를 시작_
+>
+> _✽ linezolid·정맥주사용 methylene blue 투여 중 시작 금기. fluvoxamine 등 강력한 CYP1A2 억제제와 병용하지 않음_
+>
+> _✽ 과음, 출혈 위험 및 다른 세로토닌성 약물과의 상호작용 확인_
+>
+> _✽ 갑자기 중단하지 않고 임상상태에 따라 점진적으로 감량_
 >
 > _금기·상호작용 (☞_ [_통증_](../220_/001_-pain.md)_,_ [_우울증_](027_-depression.md)_)_
 

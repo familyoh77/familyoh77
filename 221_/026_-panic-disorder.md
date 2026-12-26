@@ -451,12 +451,13 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
 >
 > ```
 > 렉사프로정 5 ㎎/T  1T  qd  조식 후  (첫 1주)
-> → 내약성 확인 후 10 ㎎ qd로 증량; 반응에 따라 최대 20 ㎎/d
+> → 내약성 확인 후 렉사프로정 10 ㎎/T  1T  qd로 증량; 반응에 따라 최대 20 ㎎/d
 > 자낙스정 0.25 ㎎/T  1T  필요시  (1일 2회 이내; 3~7일 이내 사용·재평가)
-> ※ 금기 : 선천성 QT 연장 증후군·확인된 QT 연장, QT 연장 약물 및 pimozide 병용, 정신질환 치료용 MAO 억제제 병용(전환 시 휴약기간 준수), linezolid·정맥주사용 methylene blue 투여 중 시작
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">렉사프로정·5 ㎎</mark>](https://health.kr/drug/A11AOOOOO5475) · [<mark style="color:blue;">자낙스정·0.25 ㎎</mark>](https://health.kr/drug/A11ABBBBB0920)
+> 약제 정보: [<mark style="color:blue;">렉사프로정 5 ㎎</mark>](https://health.kr/drug/A11AOOOOO5475) · [<mark style="color:blue;">렉사프로정 10 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO5474) · [<mark style="color:blue;">자낙스정 0.25 ㎎</mark>](https://health.kr/drug/A11ABBBBB0920)
+>
+> _✽ 금기 : 선천성 QT 연장 증후군·확인된 QT 연장, QT 연장 약물 및 pimozide 병용, 정신질환 치료용 MAO 억제제 병용(전환 시 휴약기간 준수), linezolid·정맥주사용 methylene blue 투여 중 시작_
 >
 > _✽ 투약 초기 불안 일시 악화(jitteriness syndrome) 가능 - 저용량 시작 이유 설명_
 >
@@ -476,10 +477,11 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
 >
 > ```
 > 렉사프로정 10 ㎎/T  1T  qd  조식 후
-> ※ 금기 : 선천성 QT 연장 증후군·확인된 QT 연장, QT 연장 약물 및 pimozide 병용, 정신질환 치료용 MAO 억제제 병용(전환 시 휴약기간 준수), linezolid·정맥주사용 methylene blue 투여 중 시작
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">렉사프로정·10 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO5474)
+> 약제 정보: [<mark style="color:blue;">렉사프로정 10 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO5474)
+>
+> _✽ 금기 : 선천성 QT 연장 증후군·확인된 QT 연장, QT 연장 약물 및 pimozide 병용, 정신질환 치료용 MAO 억제제 병용(전환 시 휴약기간 준수), linezolid·정맥주사용 methylene blue 투여 중 시작_
 >
 > _✽ 충분한 반응 또는 관해 후 6\~12개월 유지; 재발력·잔류 증상이 있으면 12\~24개월 이상 개별화_
 >
@@ -489,10 +491,10 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
 >
 > ```
 > 이팩사엑스알서방캡슐 37.5 ㎎/C  1C  qd  조식 후  (첫 7일)
-> → 8일째부터 75 ㎎으로 증량; 내약성과 반응에 따라 7일 이상의 간격으로 증량, 최대 225 ㎎/d
+> → 8일째부터 이팩사엑스알서방캡슐 75 ㎎/C  1C  qd로 증량; 내약성과 반응에 따라 7일 이상의 간격으로 증량, 최대 225 ㎎/d
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">이팩사엑스알서방캡슐·37.5 ㎎</mark>](https://health.kr/drug/A11ADDDDD0700)
+> 약제 정보: [<mark style="color:blue;">이팩사엑스알서방캡슐 37.5 ㎎</mark>](https://health.kr/drug/A11ADDDDD0700) · [<mark style="color:blue;">이팩사엑스알서방캡슐 75 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1493)
 >
 > _✽ 용량 의존성 혈압 상승 가능 - 혈압 정기 모니터링_
 >
@@ -502,10 +504,10 @@ WHO mhGAP 3판(2023)은 **CBT** 원리에 기반한 단기 구조화 심리중�
 >
 > ```
 > 푸록틴캡슐 10 ㎎/C  1C  qd  조식 후  (첫 1주)
-> → 1주 후 20 ㎎으로 증량
+> → 1주 후 푸록틴캡슐 20 ㎎/C  1C  qd로 증량
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">푸록틴캡슐·10 ㎎</mark>](https://health.kr/drug/A11AJJJJJ0181)
+> 약제 정보: [<mark style="color:blue;">푸록틴캡슐 10 ㎎</mark>](https://health.kr/drug/A11AJJJJJ0181) · [<mark style="color:blue;">푸록틴캡슐 20 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB0367)
 >
 > _✽ 공황장애 적응증 없음(허가 외 사용); 사용 근거와 대안을 설명하고 제품 허가사항 확인_
 >

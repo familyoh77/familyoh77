@@ -209,7 +209,7 @@
 * 갑상선질환·빈혈·대사질환·영양결핍·약물 부작용 가능성 또는 치료 전 기초치가 필요한 경우 혈액검사 고려
   * TSH, CBC, 전해질, 간·신장기능, 혈당, 임신검사, vitamin B12/folate
 * ECG : 심혈관 위험, QT 연장 약물 또는 TCA 사용 시 고려
-* EEG, 뇌영상 검사 : 일상적으로 시행하지 않고 신경학적 이상, 비전형적 경과, 인지저하 또는 다른 신경계 질환이 의심될 때 시행
+* EEG, 뇌영상검사 : 일상적으로 시행하지 않고 신경학적 이상, 비전형적 경과, 인지저하 또는 다른 신경계 질환이 의심될 때 시행
 
 ### <mark style="color:orange;">우울 척도 문진표</mark>
 
@@ -429,7 +429,7 @@ class Ref caution
   * 다약제 복용 환자와 고령자에서 상호작용·내약성에 주의
 * 고령자에서 SIADH에 의한 저나트륨혈증 주의 : 고령, 여성, 저체중, 낮은 기초 Na·과거 저나트륨혈증, thiazide 등 이뇨제, carbamazepine·oxcarbazepine 또는 다른 SIADH 유발약물 병용 시 위험 증가
   * 고위험 환자는 투약 전 Na를 확인하고 시작·증량 후 1\~2주경 재검을 고려
-  * 오심, 두통, 의식 혼탁, 보행 불안정 등이 발생하면 즉시 평가
+  * 구역, 두통, 의식 혼탁, 보행 불안정 등이 발생하면 즉시 평가
 * 출혈 위험 : NSAID·aspirin·항응고제 병용 시 위장관 출혈 위험↑
   * 고위험군은 PPI 병용 고려
 * escitalopram, sertraline : 약물 상호 작용이 적음
@@ -478,7 +478,7 @@ class Ref caution
 #### <mark style="color:$primary;">TCA</mark>
 
 * 부작용 및 과용 시 치명적 손상 위험을 고려하여 2차 선택
-* 주의 : 고령(부작용 증가), 갑상선항진증, 심혈관 질환, 간질환, 당뇨병(혈당 상승) 등. 약제별 금기를 먼저 확인하고 투여 가능한 환자에서 신중히 사용
+* 주의 : 고령(부작용 증가), 갑상선항진증, 심혈관질환, 간질환, 당뇨병(혈당 상승) 등. 약제별 금기를 먼저 확인하고 투여 가능한 환자에서 신중히 사용
 * amitriptyline([<mark style="color:blue;">에트라빌</mark>](https://www.health.kr/drug/A11A0570A0148)) 금기 : 심근경색 회복 초기, 녹내장, 전립선비대 등 배뇨장애, 부정맥, 급성 섬망, 중추신경억제제·알코올 급성 중독, 대뇌손상·무과립구증, MAO 억제제 투여 중인 환자 등
   * TCA 과민증·첨가제 관련 금기도 확인하며, 다른 TCA는 해당 제품의 허가사항을 각각 적용(☞ [통증](../220_/001_-pain.md))
 * 부작용 : 입마름, 시야 흐림, 변비, 요 정체, 빈맥, 혼돈
@@ -511,7 +511,7 @@ class Ref caution
 * agomelatine : 25 ㎎ qd 취침 전, 2주 후 반응이 부족하면 50 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아고틴</mark>](https://health.kr/drug/2024122700008)<mark style="color:blue;">]</mark>
   * melatonin MT1/MT2 수용체 작용제·5-HT2C 수용체 길항제
   * 간기능검사 : 시작 전과 약 3·6·12·24주(증량 후 같은 일정 반복). 투여 전 ALT/AST ＞정상 상한의 3배이면 시작하지 않음. 치료 중 ALT/AST 상승 시 48시간 이내 재검. 다만 정상 상한의 3배를 초과하거나 간손상 의심 증상이 있으면 재검을 기다리지 않고 즉시 중단하며, 정상화될 때까지 추적함
-  * 금기 : 간장애·간경변·활동성 간질환, 강력한 CYP1A2 억제제(fluvoxamine, ciprofloxacin) 병용, 75세 이상
+  * 금기 : 간장애·간경변증·활동성 간질환, 강력한 CYP1A2 억제제(fluvoxamine, ciprofloxacin) 병용, 75세 이상
 * vilazodone : serotonin partial agonist & reuptake inhibitor(SPARI); 10\~40 ㎎/d (미허가)
 
 #### <mark style="color:$primary;">대체 요법</mark>
@@ -631,7 +631,7 @@ class Ref caution
 
 #### <mark style="color:$primary;">동반 질환에 따른 항우울제의 선택</mark>
 
-<table data-search="false"><thead><tr><th>동반 질환</th><th>선호 1순위</th><th>선호 2순위</th><th>선호 3순위</th></tr></thead><tbody><tr><td><strong>당뇨</strong></td><td>escitalopram</td><td>sertraline</td><td>bupropion</td></tr><tr><td><strong>고혈압</strong></td><td>escitalopram</td><td>sertraline</td><td>tianeptine</td></tr><tr><td><strong>갑상선 질환</strong></td><td>escitalopram</td><td>sertraline</td><td>fluoxetine</td></tr><tr><td><strong>간/신장 질환</strong></td><td>escitalopram</td><td>sertraline</td><td>tianeptine</td></tr><tr><td><strong>뇌전증</strong></td><td>escitalopram</td><td>sertraline</td><td>tianeptine</td></tr><tr><td><strong>파킨슨병</strong></td><td>escitalopram</td><td>sertraline</td><td>bupropion</td></tr><tr><td><strong>만성통증</strong></td><td>duloxetine</td><td>milnacipran</td><td>venlafaxine</td></tr><tr><td><strong>심혈관 질환</strong></td><td>sertraline</td><td>escitalopram</td><td>tianeptine</td></tr><tr><td><strong>부정맥</strong></td><td>sertraline</td><td>escitalopram</td><td>fluoxetine</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th>동반 질환</th><th>선호 1순위</th><th>선호 2순위</th><th>선호 3순위</th></tr></thead><tbody><tr><td><strong>당뇨</strong></td><td>escitalopram</td><td>sertraline</td><td>bupropion</td></tr><tr><td><strong>고혈압</strong></td><td>escitalopram</td><td>sertraline</td><td>tianeptine</td></tr><tr><td><strong>갑상선 질환</strong></td><td>escitalopram</td><td>sertraline</td><td>fluoxetine</td></tr><tr><td><strong>간/신장 질환</strong></td><td>escitalopram</td><td>sertraline</td><td>tianeptine</td></tr><tr><td><strong>뇌전증</strong></td><td>escitalopram</td><td>sertraline</td><td>tianeptine</td></tr><tr><td><strong>파킨슨병</strong></td><td>escitalopram</td><td>sertraline</td><td>bupropion</td></tr><tr><td><strong>만성통증</strong></td><td>duloxetine</td><td>milnacipran</td><td>venlafaxine</td></tr><tr><td><strong>심혈관질환</strong></td><td>sertraline</td><td>escitalopram</td><td>tianeptine</td></tr><tr><td><strong>부정맥</strong></td><td>sertraline</td><td>escitalopram</td><td>fluoxetine</td></tr></tbody></table>
 
 * 이 표와 아래 두 표(약물 안전성·약물 부작용)는 전문가 설문의 선호 순위이며, 치료 단계나 권고등급을 의미하지 않음
 * 간·신장질환에서는 중증도와 약제별 금기·감량 기준을 우선 적용함. sertraline은 중등도\~중증 간장애에 투여하지 않음
@@ -646,7 +646,7 @@ class Ref caution
 
 #### <mark style="color:$primary;">약물 부작용에 따른 항우울제의 선택</mark>
 
-<table><thead><tr><th width="176">항목</th><th width="133">선호 1순위</th><th width="135">선호 2순위</th><th width="129">선호 3순위</th></tr></thead><tbody><tr><td><strong>성기능 장애</strong></td><td>bupropion</td><td>mirtazapine</td><td>vortioxetine</td></tr><tr><td><strong>졸림, 진정작용</strong></td><td>bupropion</td><td>fluoxetine</td><td>tianeptine</td></tr><tr><td><strong>체중 증가</strong></td><td>bupropion</td><td>fluoxetine</td><td>vortioxetine</td></tr><tr><td><strong>항콜린성 부작용</strong></td><td>escitalopram</td><td>sertraline</td><td>agomelatine</td></tr><tr><td><strong>수면장애(불면)</strong></td><td>mirtazapine</td><td>agomelatine</td><td>paroxetine</td></tr><tr><td><strong>소화기장애(오심/구토)</strong></td><td>mirtazapine</td><td>tianeptine</td><td>agomelatine</td></tr></tbody></table>
+<table><thead><tr><th width="176">항목</th><th width="133">선호 1순위</th><th width="135">선호 2순위</th><th width="129">선호 3순위</th></tr></thead><tbody><tr><td><strong>성기능 장애</strong></td><td>bupropion</td><td>mirtazapine</td><td>vortioxetine</td></tr><tr><td><strong>졸림, 진정작용</strong></td><td>bupropion</td><td>fluoxetine</td><td>tianeptine</td></tr><tr><td><strong>체중 증가</strong></td><td>bupropion</td><td>fluoxetine</td><td>vortioxetine</td></tr><tr><td><strong>항콜린성 부작용</strong></td><td>escitalopram</td><td>sertraline</td><td>agomelatine</td></tr><tr><td><strong>수면장애(불면)</strong></td><td>mirtazapine</td><td>agomelatine</td><td>paroxetine</td></tr><tr><td><strong>소화기장애(구역/구토)</strong></td><td>mirtazapine</td><td>tianeptine</td><td>agomelatine</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">항우울제 처방 시작 템플릿</mark>
 
@@ -808,62 +808,80 @@ RCT 메타분석에서 중단 1주 후 평균 증상 수의 차이는 작았고 
 >
 > ```
 > 렉사프로정 5 ㎎/T  1T  qd  조식 후  (첫 1~2주)
-> → 1~2주 후 10 ㎎/d로 증량
-> ※ 금기 : 선천성 QT 연장 증후군·확인된 QT 연장, QT 연장 약물 및 pimozide 병용, 정신질환 치료용 MAO 억제제 병용(전환 시 휴약기간 준수), linezolid·정맥주사용 methylene blue 투여 중 시작
-> ※ 1차 판정 4~6주, 최종 판정 6~8주(최대 12주)
-> ※ 18~25세 또는 자살 위험이 높은 환자: 시작·증량 1주 이내 검토 후 필요에 따라 자주 모니터링
-> ※ 고령자 중 저체중, 낮은 기초 Na·과거 저나트륨혈증, 이뇨제 등 위험약물 병용 시 투약 전 Na 확인 및 시작·증량 1~2주 후 재검 고려
-> ※ 관해 후 최소 6~12개월 유지; 중단 시 복용 기간·용량·약제 및 과거 중단 증상에 따라 수 주~수개월에 걸쳐 단계적으로 감량
+> → 1~2주 후 렉사프로정 10 ㎎/T  1T  qd로 증량
 > ```
 >
-> 약제 정보: [렉사프로정·5 ㎎](https://health.kr/drug/A11AOOOOO5475)
+> 약제 정보: [<mark style="color:blue;">렉사프로정 5 ㎎</mark>](https://health.kr/drug/A11AOOOOO5475) · [<mark style="color:blue;">렉사프로정 10 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO5474)
+>
+> _✽ 금기 : 선천성 QT 연장 증후군·확인된 QT 연장, QT 연장 약물 및 pimozide 병용, 정신질환 치료용 MAO 억제제 병용(전환 시 휴약기간 준수), linezolid·정맥주사용 methylene blue 투여 중 시작_
+>
+> _✽ 1차 판정 4\~6주, 최종 판정 6\~8주(최대 12주)_
+>
+> _✽ 18\~25세 또는 자살 위험이 높은 환자: 시작·증량 1주 이내 검토 후 필요에 따라 자주 모니터링_
+>
+> _✽ 고령자 중 저체중, 낮은 기초 Na·과거 저나트륨혈증, 이뇨제 등 위험약물 병용 시 투약 전 Na 확인 및 시작·증량 1\~2주 후 재검 고려_
+>
+> _✽ 관해 후 최소 6\~12개월 유지; 중단 시 복용 기간·용량·약제 및 과거 중단 증상에 따라 수 주\~수개월에 걸쳐 단계적으로 감량_
 
 > **처방례 2. SNRI 선택 - SSRI 불내성 또는 기존 반응이 확인된 경우**
 >
 > ```
-> 이팩사엑스알서방캡슐 37.5 ㎎  1C  qd  조식 후  (첫 4~7일)
-> → 내약성 확인 후 75 ㎎ qd로 증량; 2주 후 추가 개선이 필요하면 150 ㎎/d 고려
+> 이팩사엑스알서방캡슐 37.5 ㎎/C  1C  qd  조식 후  (첫 4~7일)
+> → 내약성 확인 후 이팩사엑스알서방캡슐 75 ㎎/C  1C  qd로 증량; 2주 후 추가 개선이 필요하면 150 ㎎/d 고려
 > → 이후 1회 증량폭 75 ㎎/d 이하, 적어도 4일 이상 간격으로 조절(최대 225 ㎎/d)
-> ※ 고용량 시 용량 의존적 혈압 상승 가능(특히 venlafaxine) - 혈압 모니터링
-> ※ discontinuation syndrome 위험 높음 - 갑작스러운 중단 금지, 반드시 서서히 감량
 > ```
 >
-> 약제 정보: [이팩사엑스알서방캡슐·37.5 ㎎](https://health.kr/drug/A11ADDDDD0700)
+> 약제 정보: [<mark style="color:blue;">이팩사엑스알서방캡슐 37.5 ㎎</mark>](https://health.kr/drug/A11ADDDDD0700) · [<mark style="color:blue;">이팩사엑스알서방캡슐 75 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1493)
+>
+> _✽ 고용량 시 용량 의존적 혈압 상승 가능(특히 venlafaxine) - 혈압 모니터링_
+>
+> _✽ discontinuation syndrome 위험 높음 - 갑작스러운 중단 금지, 반드시 서서히 감량_
 
 > **처방례 3. 수면장애 동반**
 >
 > ```
 > 레메론정 15 ㎎/T  1T  hs
-> ※ 졸림, 체중 증가 부작용 사전 설명
-> ※ 수면 개선 효과는 수일 내 나타나나 항우울 효과는 2~4주 소요
-> ※ 저용량에서 진정이 두드러질 수 있으나 개인차가 크며, 증량하면 진정이 반드시 감소한다고 단정하지 않음
 > ```
 >
-> 약제 정보: [레메론정·15 ㎎](https://health.kr/drug/A11ABBBBB1118)
+> 약제 정보: [<mark style="color:blue;">레메론정 15 ㎎</mark>](https://health.kr/drug/A11ABBBBB1118)
+>
+> _✽ 졸림, 체중 증가 부작용 사전 설명_
+>
+> _✽ 수면 개선 효과는 수일 내 나타나나 항우울 효과는 2\~4주 소요_
+>
+> _✽ 저용량에서 진정이 두드러질 수 있으나 개인차가 크며, 증량하면 진정이 반드시 감소한다고 단정하지 않음_
 
 > **처방례 4. 신경성 폭식증 동반**
 >
 > ```
 > 푸록틴캡슐 20 ㎎/C  1C  qd  아침
 > → 내약성을 보며 60 ㎎ qd로 증량
-> ※ 신경성 폭식증의 근거·허가 용량은 60 ㎎/d이며, 20 ㎎/d를 치료용량으로 유지하지 않음
-> ※ 다른 약물과의 상호 작용(CYP2D6 억제) 주의
 > ```
 >
-> 약제 정보: [푸록틴캡슐·20 ㎎](https://health.kr/drug/A11ABBBBB0367)
+> 약제 정보: [<mark style="color:blue;">푸록틴캡슐 20 ㎎</mark>](https://health.kr/drug/A11ABBBBB0367)
+>
+> _✽ 신경성 폭식증의 근거·허가 용량은 60 ㎎/d이며, 20 ㎎/d를 치료용량으로 유지하지 않음_
+>
+> _✽ 다른 약물과의 상호 작용(CYP2D6 억제) 주의_
 
 > **처방례 5. 고령자**
 >
 > ```
 > 렉사프로정 5 ㎎/T  1T  qd  조식 후
-> ※ 금기 : 선천성 QT 연장 증후군·확인된 QT 연장, QT 연장 약물 및 pimozide 병용, 정신질환 치료용 MAO 억제제 병용(전환 시 휴약기간 준수), linezolid·정맥주사용 methylene blue 투여 중 시작
-> ※ 5 ㎎/d로 시작, 통상 10 ㎎/d 이내 (QT 연장)
-> ※ 투약 전·시작 1~2주 후 Na 확인 (SIADH 고위험군)
-> ※ NSAID·항혈소판제 병용 시 위장관 출혈 위험 - PPI 고려
-> ※ 낙상 위험 평가; paroxetine·TCA 등 항콜린성 약제 회피
+> → 필요시 렉사프로정 10 ㎎/T  1T  qd  (통상 10 ㎎/d 이내)
 > ```
 >
-> 약제 정보: [렉사프로정·5 ㎎](https://health.kr/drug/A11AOOOOO5475)
+> 약제 정보: [<mark style="color:blue;">렉사프로정 5 ㎎</mark>](https://health.kr/drug/A11AOOOOO5475) · [<mark style="color:blue;">렉사프로정 10 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO5474)
+>
+> _✽ 금기 : 선천성 QT 연장 증후군·확인된 QT 연장, QT 연장 약물 및 pimozide 병용, 정신질환 치료용 MAO 억제제 병용(전환 시 휴약기간 준수), linezolid·정맥주사용 methylene blue 투여 중 시작_
+>
+> _✽ 5 ㎎/d로 시작, 통상 10 ㎎/d 이내 (QT 연장)_
+>
+> _✽ 투약 전·시작 1\~2주 후 Na 확인 (SIADH 고위험군)_
+>
+> _✽ NSAID·항혈소판제 병용 시 위장관 출혈 위험 - PPI 고려_
+>
+> _✽ 낙상 위험 평가; paroxetine·TCA 등 항콜린성 약제 회피_
 
 ***
 
