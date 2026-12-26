@@ -13,23 +13,23 @@
 #### <mark style="color:$primary;">분류</mark>
 
 * 급성 : 수일 내 발생하는 감염·염증
-* 재발성(recurrent) : 급성 에피소드의 반복
-  * 편도 절제 적응증 평가 대상
+* 재발성(recurrent) : 급성 에피소드의 반복; 빈도에 따라 편도 절제를 고려 (☞ [편도절제술](064_-tonsillitis.md#tonsillectomy) 적응증)
 * 만성(chronic) : <mark style="background-color:red;">인두 불편감, 구취, tonsillar crypt(편도와)의 찌꺼기나 편도결석이 지속·반복되는 상태; 합의된</mark> 기간·진단 기준은 없음
 
 ## <mark style="color:green;">원인</mark>
 
 #### <mark style="color:$primary;">급성 편도염</mark>
 
-* 바이러스 : <mark style="background-color:red;">대부분을 차지</mark>; adenovirus, rhinovirus, coronavirus(SARS-CoV-2 포함), influenza virus, enterovirus(coxsackievirus), HSV, EBV, CMV, HIV 등
-* 세균 : <mark style="background-color:red;">GAS(Group A β-hemolytic Streptococcus, GABHS;</mark> _S. pyogenes_)가 가장 중요
-  * 전체 급성 인두염의 약 20\~30%(소아) / 5\~15%(성인) 차지
-* 기타 세균 : group C/G streptococcus, _Fusobacterium necrophorum_, _N. gonorrhoeae_, _C. diphtheriae_, _M. pneumoniae_ 등
+* 바이러스 : 대부분을 차지
+  * adenovirus, rhinovirus, coronavirus(SARS-CoV-2 포함), influenza virus, enterovirus(coxsackievirus), HSV, EBV, CMV, HIV 등
+* 세균
+  * GAS(Group A β-hemolytic Streptococcus, GABHS; _S. pyogenes_) : 가장 중요; 급성 인두염의 약 20\~30%(소아), 5\~15%(성인) 차지
+  * 기타 : group C/G streptococcus, _Fusobacterium necrophorum_, _N. gonorrhoeae_, _C. diphtheriae_, _M. pneumoniae_ 등
 
 #### <mark style="color:$primary;">재발성·만성 편도염</mark>
 
 * 재발성 급성 편도염에서는 GAS 재감염, 치료 순응도, 보균 상태에서의 바이러스 감염, tonsillar crypt 내 biofilm 등을 고려
-* 만성 인두 증상은 <mark style="background-color:red;">GERD/인후두역류, 후비루·알레르기, 흡연·건조 등 비감염성 원인으로도 나타날 수 있으므로 감별이 필요함</mark>
+* 만성 인두 증상은 GERD/인후두역류, 후비루·알레르기, 흡연·건조 등 비감염성 원인으로도 나타날 수 있으므로 감별이 필요함
 
 ## <mark style="color:green;">임상 양상</mark>
 
@@ -52,37 +52,37 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 호흡곤란 또는 흡기성 협착음(stridor)  `후두 부종` `심경부 감염`
-* 침을 삼키지 못하고 흘림  `후두개염` `심경부 감염`
-* 경부 강직 + 발열  `수막염` `심경부 감염`
-* <mark style="background-color:red;">인두·편도에 단단히 부착된 회백색 위막(특히 예방접종 미완료·유행 지역 여행력)</mark>  `디프테리아`
-* 의식 변화, 저혈압 또는 쇼크 징후  `패혈증` `연쇄알균 독성 쇼크 증후군`
-* 인후통이 일시적으로 호전된 뒤 고열·오한과 함께 다시 악화(특히 편측 경부 통증·종창 또는 흉막성 흉통 동반)  `Lemierre 증후군`
-* EBV 전염단핵구증 환자의 갑작스러운 좌상복부 또는 왼쪽 어깨 통증  `비장 파열`
+* 호흡곤란 또는 흡기성 협착음(stridor) `후두 부종` `심경부 감염`
+* 침을 삼키지 못하고 흘림 `후두개염` `심경부 감염`
+* 경부 강직 + 발열 `수막염` `심경부 감염`
+* <mark style="background-color:red;">인두·편도에 단단히 부착된 회백색 위막(특히 예방접종 미완료·유행 지역 여행력)</mark> `디프테리아`
+* 의식 변화, 저혈압 또는 쇼크 징후 `패혈증` `연쇄알균 독성 쇼크 증후군`
+* 인후통이 일시적으로 호전된 뒤 고열·오한과 함께 다시 악화(특히 편측 경부 통증·종창 또는 흉막성 흉통 동반) `Lemierre 증후군`
+* EBV 전염단핵구증 환자의 갑작스러운 좌상복부 또는 왼쪽 어깨 통증 `비장 파열`
 * 편도절제술 후 구강·인두 출혈(특히 술후 5\~10일)
 
-<mark style="color:$warning;">**당일\~수일 내 평가**</mark>
+<mark style="color:$warning;">**당일 평가**</mark>
 
-* **(당일)** 심해지는 편측 인후통(특히 목젖의 반대측 편위, hot potato voice 또는 trismus 동반; 기도 폐쇄 소견 없음)  `편도주위농양`
-* **(당일)** 전신 증상 악화(경구 섭취 불량, 고열 지속)  `탈수` `화농성 합병증`
-* **(당일)** GAS 감염 후 수 주(무도병은 수개월) 뒤 이동성 다발관절염, 흉통·<mark style="background-color:red;">경미한 호흡곤란</mark>·두근거림, 무도병 또는 특징적 발진  `급성 류마티스열`
-* **(당일)** GAS 감염 1\~3주 후 콜라색 소변, 눈꺼풀·하지 부종 또는 혈압 상승  `연쇄알균 감염 후 사구체신염`
-* **(당일)** 항생제 치료에도 48\~72시간 내 호전 없는 세균성 편도염  `화농성 합병증` `비-GAS 원인`
-* 빠르게 진행하는 일측성 편도 비대, 궤양·출혈, 경부 종괴, 체중 감소 또는 지속적 편측 귀 방사통  `림프종` `편도 악성 종양`
+* 심해지는 편측 인후통(특히 목젖의 반대측 편위, hot potato voice 또는 trismus 동반; 기도 폐쇄 소견 없음) `편도주위농양`
+* 전신 증상 악화(경구 섭취 불량, 고열 지속) `탈수` `화농성 합병증`
+* GAS 감염 후 수 주(무도병은 수개월) 뒤 이동성 다발관절염, 흉통·경미한 호흡곤란·두근거림, 무도병 또는 특징적 발진 `급성 류마티스열`
+* GAS 감염 1\~3주 후 콜라색 소변, 눈꺼풀·하지 부종 또는 혈압 상승 `연쇄알균 감염 후 사구체신염`
+* 항생제 치료에도 48\~72시간 내 호전 없는 세균성 편도염 `화농성 합병증` `비-GAS 원인`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 항생제 치료를 완료한 뒤에도 반복되는 편도염  `재발성 편도염`
-* 반복되는 증상성 편도결석으로 생활에 불편이 있는 경우  `편도결석`
-* 소아에서 편도·아데노이드 비대, 코골이, 구강 호흡, 수면무호흡 또는 성장·학업·행동 문제가 동반된 경우  `폐쇄성 수면 호흡 장애`
+* **(수일 내)** 빠르게 진행하는 일측성 편도 비대, 궤양·출혈, 경부 종괴, 체중 감소 또는 지속적 편측 귀 방사통 `림프종` `편도암`
+* 항생제 치료를 완료한 뒤에도 반복되는 편도염 `재발성 편도염`
+* 반복되는 증상성 편도결석으로 생활에 불편이 있는 경우 `편도결석`
+* 소아에서 편도·아데노이드 비대, 코골이, 구강 호흡, 수면무호흡 또는 성장·학업·행동 문제가 동반된 경우 `폐쇄성 수면 호흡 장애`&#x20;
 
 ## <mark style="color:green;">진단</mark>
 
 #### <mark style="color:$primary;">1단계 : 바이러스 시사 소견 확인</mark>
 
-<table><thead><tr><th width="163.5294189453125">바이러스 시사 소견</th><th width="409.1763916015625">임상 의의</th></tr></thead><tbody><tr><td><strong>기침</strong></td><td>GAS 가능성 ↓</td></tr><tr><td><strong><mark style="background-color:red;">콧물·코막힘</mark></strong></td><td>바이러스성 상기도 감염 시사</td></tr><tr><td><strong>결막염</strong></td><td><mark style="background-color:red;">adenovirus 등 바이러스 감염 시사</mark></td></tr><tr><td><strong>쉰 목소리(애성)</strong></td><td>후두 침범 → 세균성 편도염과 구분</td></tr><tr><td><strong>구내 궤양·수포</strong></td><td>herpes, herpangina 등 바이러스 감별</td></tr></tbody></table>
+<table><thead><tr><th width="163.5294189453125">바이러스 시사 소견</th><th width="409.1763916015625">임상 의의</th></tr></thead><tbody><tr><td><strong>기침</strong></td><td>GAS 가능성 ↓</td></tr><tr><td><mark style="background-color:red;"><strong>콧물·코막힘</strong></mark></td><td>바이러스성 상기도 감염 시사</td></tr><tr><td><strong>결막염</strong></td><td><mark style="background-color:red;">adenovirus 등 바이러스 감염 시사</mark></td></tr><tr><td><strong>쉰 목소리(애성)</strong></td><td>후두 침범 → 세균성 편도염과 구분</td></tr><tr><td><strong>구내 궤양·수포</strong></td><td>herpes, herpangina 등 바이러스 감별</td></tr></tbody></table>
 
-> _<mark style="background-color:red;">명확한 바이러스 시사 소견이 있으면 GAS 가능성이 낮으므로, 고위험 요인이 없는 한 GAS 검사와 항생제 없이 대증 치료</mark>_
+* 명확한 바이러스 시사 소견이 있으면 GAS 가능성이 낮으므로, 고위험 요인이 없는 한 GAS 검사와 항생제 없이 대증 치료
 
 #### <mark style="color:$primary;">2단계 : McIsaac 점수 (GAS 예측)</mark>
 
@@ -99,7 +99,7 @@
 >
 > _고위험군 주의 : <mark style="background-color:red;">GAS 밀접 접촉, 류마티스열 병력, 면역저하 또는 국소·전신 합병증이 의심되면 점수와 무관하게 검사·추가 평가를 고려함. 합병증이 의심되면 GAS 검사를 기다리지 않고 의뢰함</mark>_
 
-<p align="center"><em><mark style="color:$info;">Ref. 질병관리청 2026; IDSA 2025</mark></em></p>
+<p align="center"><em><mark style="color:$info;">저자 재작성 (참고 문헌 : 질병관리청 2026; IDSA 2025)</mark></em></p>
 
 ### <mark style="color:orange;">검사</mark>
 
@@ -110,7 +110,8 @@
   * 음성 후 확인 배양 필요 여부는 검사 제품의 검증 성능·사용설명서와 기관 기준에 따름
   * <mark style="background-color:red;">보균자도 검출되므로</mark> McIsaac 점수 등으로 검사 대상을 선별하는 것이 더 중요함
 * 인후 배양 검사 : GAS 진단 표준; 결과 24\~48시간 소요
-* CBC : EBV가 의심되거나 중증도 평가가 필요할 때 선택적으로 시행; 이형림프구(atypical lymphocyte) ＞10%는 EBV를 시사하지만 단독 확진 소견은 아님
+* CBC : EBV가 의심되거나 중증도 평가가 필요할 때 선택적으로 시행
+  * 이형림프구(atypical lymphocyte) ＞10%는 EBV를 시사하지만 단독 확진 소견은 아님
 * EBV 검사 : 필요시 EBV VCA IgM·VCA IgG·EBNA 항체 조합을 임상 시점에 맞춰 판정
   * heterophile antibody(Monospot)는 위양성·위음성이 있고 특히 발병 초기·어린 소아에서 민감도가 낮아 일반적인 EBV 확진검사로 사용하지 않음
 
@@ -120,7 +121,7 @@
 
 * <mark style="background-color:red;">림프종 : 빠르게 진행하는 일측성 편도 비대, 궤양·출혈</mark>; 야간 발한, 발열, 체중 감소, 전신 림프절병증 <mark style="background-color:red;">동반 가능</mark>
 * <mark style="background-color:red;">편도암 : 성인의 지속적인 일측성 편도 비대·궤양, 통증 없는 경부 종괴, 편측 귀 방사통; HPV 감염, 흡연·음주가 위험인자</mark>
-* <mark style="background-color:red;">대처 : 이비인후과에 의뢰하여 조직 검사 여부를 평가</mark>
+* <mark style="background-color:red;">대처 :</mark> 수일 내 이비인후과에 의뢰하여 조직 검사 여부를 평가
 
 #### <mark style="color:$primary;">EBV 전염단핵구증</mark>
 
@@ -156,44 +157,6 @@
 ***
 
 ```mermaid
-flowchart TD
-    A["급성 편도염 의심"] --> B["Red Flags의 즉각 조치 <br/>항목에 해당?"]
-    B -- "예" --> C["즉각 조치"]
-    B -- "아니오" --> D["Red Flags의 당일~수일 내 <br/>평가 항목에 해당?"]
-    D -- "예" --> E["해당 긴급도에 따른 <br/>평가·의뢰"]
-    D -- "아니오" --> F["GAS 밀접 접촉·류마티스열 <br/>병력 등 고위험 요인?"]
-    F -- "예" --> N["RADT 시행"]
-    F -- "아니오" --> G["명확한 바이러스 <br/>시사 소견?"]
-    G -- "예" --> H["항생제 없이 <br/>대증 치료"]
-    G -- "아니오" --> I["연령?"]
-    I -- "3세 미만 <br/>(점수 미적용)" --> J["항생제 없이 <br/>대증 치료"]
-    I -- "3세 이상" --> K["McIsaac 점수?"]
-    K -- "≥3점" --> N
-    K -- "2점" --> L["소아·청소년에서 <br/>GAS 의심?"]
-    K -- "≤1점" --> M["항생제 없이 <br/>대증 치료"]
-    L -- "예" --> N
-    L -- "아니오 <br/>또는 성인" --> M
-    N -- "양성" --> O["항생제 치료 <br/>(amoxicillin 10일 또는 <br/>알레르기·EBV에 따른 대체제)"]
-    N -- "음성·3세 이상 <br/>소아·청소년" --> P["인후 배양 확인"]
-    N -- "음성·성인" --> Q["항생제 없이 <br/>대증 치료"]
-    N -- "음성·3세 미만" --> R["임상적 의심에 따라 <br/>배양 여부 판단"]
-    P -- "양성" --> O
-    P -- "음성" --> Q
-
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef decision fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef caution fill:#fdebd0,stroke:#e67e22
-    classDef lab fill:#e8f8e8,stroke:#4caf50
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    classDef plain fill:#ECECFF,stroke:#9370DB
-    class A start
-    class B,D,F,G,I,K,L decision
-    class C emergency
-    class E caution
-    class N,P lab
-    class H,J,M,O,Q care
-    class R plain
 ```
 
 <p align="center"><strong>급성 편도염 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : 질병관리청 2026; IDSA 2025)</mark></em></p>
@@ -205,6 +168,8 @@ flowchart TD
 > _<mark style="background-color:red;">검사를 시행할 수 없으면, 성인은 McIsaac ≥3점에 한해 경험적 항생제를 제한적으로 고려하고 소아·청소년은 검사 가능 기관과 추적 계획을 정함</mark>_
 >
 > _<mark style="background-color:red;">치료 후 호전이 없으면 재평가하며(항생제 사용 시 48\~72시간 기준), 악화·합병증 징후가 있으면 즉시 재평가함</mark>_
+>
+> _조기 평가 및 추적 항목에 해당하면 위 흐름과 함께 원인 평가·의뢰를 진행하며, 종양이 의심되면 수일 내 이비인후과에 의뢰함_
 
 ***
 
@@ -222,7 +187,7 @@ flowchart TD
 * <mark style="background-color:red;">항생제 시작 48\~72시간 후에도 호전이 없으면 화농성 합병증을 먼저 평가한 뒤 나머지를 확인</mark>
 
 1. 편도주위농양 : 편측 편도 비대·목젖의 반대측 편위·trismus 발생 여부 확인
-2. Lemierre 증후군 : 일시적 호전 후 고열·오한 재발<mark style="background-color:red;"> 시 경부 통증·종창 또는 흉통이 없어도 의심하고, 조영 증강 CT를 긴급 시행하거나 즉시 전원</mark>
+2. Lemierre 증후군 : 일시적 호전 후 고열·오한 재발 <mark style="background-color:red;">시 경부 통증·종창 또는 흉통이 없어도 의심하고, 조영 증강 CT를 긴급 시행하거나 즉시 전원</mark>
 3. 복약 순응도 : 처방 지시대로 복용 중인지 확인
 4. EBV 가능성 : 전염단핵구증 임상 양상 재검토; 필요시 EBV 특이항체 검사 시행
 5. 다른 병원체·재감염·GAS 보균 가능성 : 배양 결과와 임상 양상 확인
@@ -326,7 +291,7 @@ flowchart TD
   * 소아 : 7 ㎎/㎏/회 tid (최대 300 ㎎/회) × 10일
   * GAS 치료 지침의 용법으로, 허가 용법(성인 6시간 간격, 소아 8\~20 ㎎/㎏/d를 3\~4회 분할)과 차이가 있음
   * <mark style="background-color:red;">허가사항은 다른 항생제를 쓰기 어려운 중증 감염으로 사용을 제한하며, 경미한 세균 감염에는 투여하지 않도록 함</mark>
-  * <mark style="background-color:red;">치료 중 심한 설사가 생기면 중단하고 _C. difficile_ 감염을 평가; 종료 후 수 주 이내에 생긴 경우에도 평가</mark>
+  * <mark style="background-color:red;">치료 중 심한 설사가 생기면 중단하고</mark> <mark style="background-color:red;"></mark>_<mark style="background-color:red;">C. difficile</mark>_ <mark style="background-color:red;"></mark><mark style="background-color:red;">감염을 평가; 종료 후 수 주 이내에 생긴 경우에도 평가</mark>
 * azithromycin : 1일차 500 ㎎ 후 250 ㎎ qd × 4일(총 1.5 g) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지스로맥스</mark>](https://health.kr/drug/A11AGGGGA5794)<mark style="color:blue;">]</mark>
   * 허가 용법이자 CDC 요법. <mark style="background-color:red;">질병관리청 2026은</mark> 500 ㎎ qd × 5일을 제시하나 허가 용량을 초과함 (☞ [급성 인두염](061_-acute-pharyngitis.md))
   * 소아 : 1일차 10 ㎎/㎏ 후 5 ㎎/㎏ qd × 4일, 또는 10 ㎎/㎏ qd × 3일; 체중 ＞45 ㎏은 성인 용량 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지스로맥스건조시럽</mark>](https://health.kr/drug/A11A0310A0245)<mark style="color:blue;">]</mark>(조제 후 40 ㎎/㎖)
