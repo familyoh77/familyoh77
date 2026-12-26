@@ -1,4 +1,4 @@
-# 편도 주위 농양 Peritonsillar Abscess
+# 편도주위농양 Peritonsillar Abscess
 
 ## <mark style="color:green;">일반 사항</mark>
 
@@ -10,11 +10,11 @@
 
 ## <mark style="color:green;">원인</mark>
 
-#### <mark style="color:orange;">병태생리</mark>
+#### <mark style="color:$primary;">병태생리</mark>
 
 * 급성 편도염의 편도주위 확산 또는 Weber 점액선(편도 상극 부위 소타액선) 감염(가설) → 편도주위 연조직염 → 농양 형성
 
-#### <mark style="color:orange;">원인균</mark>
+#### <mark style="color:$primary;">원인균</mark>
 
 * 대부분 호기성·혐기성 균주의 복합 감염
   * 호기성 : Group A Streptococcus (GAS, _S. pyogenes_), _Streptococcus anginosus_ group, _S. aureus_, _H. influenzae_
@@ -22,7 +22,7 @@
 * _F. necrophorum_ : 청소년·젊은 성인에서 상대적으로 많으며, Lemierre 증후군의 주요 원인균
 * _S. anginosus_ group : _F. necrophorum_ 검출 환자보다 평균 연령이 높음 <mark style="color:$info;">\[Sci Rep 2026]</mark>
 
-#### <mark style="color:orange;">위험인자</mark>
+#### <mark style="color:$primary;">위험인자</mark>
 
 * 흡연, 반복성 편도염
 
@@ -109,7 +109,7 @@
 
 #### <mark style="color:$primary;">PTA vs 중증 편도염 vs 급성 후두개염 감별</mark>
 
-<table data-search="false"><thead><tr><th width="105">항목</th><th>편도주위농양 (PTA)</th><th>중증 편도염</th><th>급성 후두개염</th></tr></thead><tbody><tr><td><strong>발병 양상</strong></td><td>점진적 (수일)</td><td>급성</td><td>급격할 수 있음</td></tr><tr><td><strong>통증 부위</strong></td><td>편측, 매우 심함</td><td>대개 양측</td><td>구강 소견에 비해 삼킴 통증이 매우 심함</td></tr><tr><td><strong>Trismus</strong></td><td>흔함</td><td>드묾</td><td>대개 없음</td></tr><tr><td><strong>음성 변화</strong></td><td>Muffled “hot potato” voice</td><td>경미할 수 있음</td><td>먹먹하거나 쉰 음성</td></tr><tr><td><strong>침흘림</strong></td><td>가능</td><td>드묾</td><td>분비물 처리 곤란 시 발생</td></tr><tr><td><strong>호흡곤란</strong></td><td>드묾 (진행 시 발생)</td><td>대개 없음</td><td>기도 폐쇄 위험</td></tr><tr><td><strong>Stridor</strong></td><td>비전형적</td><td>비전형적</td><td>나타나면 중증 기도 폐쇄 시사</td></tr><tr><td><strong>자세</strong></td><td>특별한 자세 없음</td><td>정상</td><td>Tripod position 가능</td></tr><tr><td><strong>구강 시진</strong></td><td>연구개 부종 + anterior pillar bulging + 목젖 반대측 편위</td><td>양측 편도 비대 ±<br>삼출물</td><td>구강 소견이 정상 또는 경미할 수 있음</td></tr><tr><td><strong>기도 위험도</strong></td><td>진행 정도에 따라 다름</td><td>대개 낮음</td><td>매우 높음 - 즉시 대응</td></tr><tr><td><strong>진단 확인</strong></td><td>Aspiration / 초음파; 필요시 조영 증강 CT</td><td>임상 진단</td><td>기도가 안정적이면 ENT의 flexible nasolaryngoscopy; X-ray/CT는 보조 검사</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="105">항목</th><th>편도주위농양 (PTA)</th><th>중증 편도염</th><th>급성 후두개염</th></tr></thead><tbody><tr><td><strong>발병 양상</strong></td><td>점진적 (수일)</td><td>급성</td><td>급격할 수 있음</td></tr><tr><td><strong>통증 부위</strong></td><td>편측, 매우 심함</td><td>대개 양측</td><td>구강 소견에 비해 삼킴 통증이 매우 심함</td></tr><tr><td><strong>Trismus</strong></td><td>흔함</td><td>드묾</td><td>대개 없음</td></tr><tr><td><strong>음성 변화</strong></td><td>Muffled “hot potato” voice</td><td>경미할 수 있음</td><td>먹먹하거나 쉰 음성</td></tr><tr><td><strong>침흘림</strong></td><td>가능</td><td>드묾</td><td>분비물 처리 곤란 시 발생</td></tr><tr><td><strong>호흡곤란</strong></td><td>드묾 (진행 시 발생)</td><td>대개 없음</td><td>기도 폐쇄 위험</td></tr><tr><td><strong>Stridor</strong></td><td>비전형적</td><td>비전형적</td><td>나타나면 중증 기도 폐쇄 시사</td></tr><tr><td><strong>자세</strong></td><td>특별한 자세 없음</td><td>정상</td><td>Tripod position 가능</td></tr><tr><td><strong>구강 시진</strong></td><td>연구개 부종 + anterior pillar bulging + 목젖 반대측 편위</td><td>양측 편도 비대 ±<br>삼출물</td><td>구강 소견이 정상 또는 경미할 수 있음</td></tr><tr><td><strong>기도 위험도</strong></td><td>진행 정도에 따라 다름</td><td>대개 낮음</td><td>매우 높음 - 즉시 대응</td></tr><tr><td><strong>진단 확인</strong></td><td>Aspiration / 초음파; 필요시 조영 증강 CT</td><td>임상 진단</td><td>기도가 안정적이면 <mark style="background-color:red;">이비인후과에서</mark> flexible nasolaryngoscopy; X-ray/CT는 보조 검사</td></tr></tbody></table>
 
 {% hint style="danger" %}
 **급성 후두개염(epiglottitis)은 성인에서도 발생하며, 구강 소견이 정상에 가까워 PTA로 오인될 수 있음.** 구강 소견에 비해 심한 삼킴 통증, 분비물 처리 곤란, 호흡곤란 또는 협착음이 있으면 즉시 기도 평가와 이비인후과 협진이 필요함. 기도가 불안정하면 영상검사나 인두 검사보다 기도 확보를 먼저 시행함
@@ -233,7 +233,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">Incision & Drainage (I\&D)</mark>
 
-* 전문과에서 시행하며, 일차 배농법으로 선택할 수 있음
+* <mark style="background-color:red;">전문과에서 시행</mark>
 * needle aspiration으로 배농이 불충분한 경우, 다방성 농양, 재축적, 또는 적절한 항생제 치료에 반응하지 않는 경우 특히 고려
 
 #### <mark style="color:$primary;">배농 후 관찰 및 귀가</mark>
@@ -286,8 +286,8 @@ flowchart TD
 * 대안 : ceftriaxone 1\~2 g qd IV <mark style="color:blue;">\[</mark>[<mark style="color:blue;">트리악손주</mark>](https://www.health.kr/drug/2019102200040)<mark style="color:blue;">]</mark> + metronidazole 500 ㎎ q8h IV <mark style="color:blue;">\[</mark>[<mark style="color:blue;">메트리날주</mark>](https://health.kr/drug/2018032200012)<mark style="color:blue;">]</mark>
 * 중증 즉시형 β-lactam 알레르기 : clindamycin 600\~900 ㎎ q8h IV <mark style="color:blue;">\[</mark>[<mark style="color:blue;">훌그램주</mark>](https://health.kr/drug/A11A1270A0224)<mark style="color:blue;">]</mark>
   * 중증 감염이나 치료 실패 시 감염내과·이비인후과 자문 및 배양 결과에 따라 조정
-* 호전되고 경구 섭취가 가능하면 경구 항생제(amoxicillin/clav. 또는 amoxicillin/sulbactam
-  * β-lactam 알레르기는 clindamycin)로 전환하여 정맥·경구 합산 통상 총 10일 투여
+* 호전되고 경구 섭취가 가능하면 경구 항생제로 전환하여 정맥·경구 합산 통상 총 10일 투여
+  * <mark style="background-color:red;">amoxicillin/clav. 또는 amoxicillin/sulbactam; β-lactam 알레르기는 clindamycin</mark>
 
 ## <mark style="color:green;">지지 치료</mark>
 
@@ -299,7 +299,7 @@ flowchart TD
 
 ### <mark style="color:orange;">진통제</mark>
 
-##### <mark style="color:$primary;">NSAID</mark>
+##### <mark style="color:cyan;">NSAID</mark>
 
 * ibuprofen : 400 ㎎ tid\~qid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0131)<mark style="color:blue;">]</mark>
   * 주요 금기 : 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, 아스피린·NSAID 과민반응 병력, 심한 간·신장·심장기능장애, 심한 고혈압
@@ -307,18 +307,19 @@ flowchart TD
   * 금기 : 소화성궤양, 아스피린·NSAID로 유발된 천식·과민반응 병력, 심한 간·신장·심장기능장애, 심한 고혈압
   * 신중 투여 : 소화성궤양 병력, 기관지천식
 * PTA에서는 삼킴곤란으로 탈수가 흔하므로, 수분 상태와 신기능을 먼저 평가하고 탈수·급성콩팥손상 위험이 있으면 NSAID를 피함
+* <mark style="background-color:red;">임신 20주 이후에는 원칙적으로 사용을 피함</mark>
 * 고령, 항응고제·항혈소판제 또는 전신 스테로이드 병용 등 위장관 위험이 높으면 PPI 병용; PPI를 병용해도 위의 금기는 그대로 적용됨
   * 저위험 성인의 단기 사용에는 PPI가 필요하지 않음
 
-##### <mark style="color:$primary;">Acetaminophen</mark>
+##### <mark style="color:cyan;">Acetaminophen</mark>
 
-* acetaminophen : 500 ㎎ q4\~6h 또는 1,000 ㎎ q6h prn; 최대 4 g/d, 반복·장기 사용에서는 3 g/d 이하 권장
+* acetaminophen : 500 ㎎ q4\~6h 또는 1,000 ㎎ q6h prn; 최대 4 g/d, 반복·장기 사용에서는 3 g/d 이하 권장 <mark style="color:blue;background-color:red;">\[</mark>[<mark style="color:blue;background-color:red;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;background-color:red;">]</mark>
   * acetaminophen ER 650 ㎎ <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀ER</mark>](https://health.kr/drug/2022020300026)<mark style="color:blue;">]</mark> : 12세 이상에서 필요시 1회 2정 q8h, 24시간 최대 6정(3,900 ㎎). 씹거나 쪼개거나 분쇄하지 않고 그대로 삼킴. 하루 3 g 이하로 제한해야 하면 속방형으로 변경하여 용량 조정
   * 타이레놀ER은 다른 소염진통제와 병용하지 않고 단독으로 사용; 반응이 부족하면 통증 원인을 재평가한 뒤 다른 진통제로 변경
   * 금기 : 소화성궤양, 심한 간장애·신장애·심장기능저하, 아스피린 천식 또는 그 병력, TCA·바르비탈계 약물 복용, 음주 (☞ [통증](../220_/001_-pain.md))
   * 감기약 등 acetaminophen 함유 제제의 용량을 모두 합산하여 1일 최대량을 지킴
 
-##### <mark style="color:$primary;">중증 통증</mark>
+##### <mark style="color:cyan;">중증 통증</mark>
 
 * 기도 위험, 농양 진행, 배농 불충분을 먼저 재평가하고, 필요하면 tramadol 등 경구 opioid를 단기간 병용
   * opioid는 진정·호흡 억제 위험이 있으므로 기도 폐쇄가 우려되면 투여하지 않음
@@ -334,7 +335,7 @@ flowchart TD
 
 ## <mark style="color:green;">편도절제술</mark>
 
-* interval tonsillectomy : 재발성 PTA(특히 2회 이상), 반복성 편도염 병력, 편도 비대로 인한 기도 문제 또는 종양 의심 시 전문과 상담
+* interval tonsillectomy : 재발성 PTA(특히 2회 이상), 반복성 편도염 병력, 편도 비대로 인한 기도 문제 또는 종양 의심 시 전문과 상담 <mark style="background-color:red;">(☞ [편도 절제](064_-tonsillitis.md#tonsillectomy))</mark>
 * 수술 시점은 급성 염증이 가라앉은 뒤 환자 상태와 전문과 판단에 따라 결정
 * 급성기 편도절제술(quinsy tonsillectomy)은 선택된 환자에서 시행할 수 있으나 routine 치료는 아님
   * I\&D보다 재발은 적으나 수술 후 출혈 위험이 더 크므로, 시행 여부는 전문과에서 결정 <mark style="color:$info;">\[Am J Otolaryngol 2025; Sci Rep 2026]</mark>
@@ -366,13 +367,13 @@ flowchart TD
 >
 > ```
 > 훌그램캡슐 150 ㎎/C  8C  #4  (1회 2C = 300 ㎎, qid × 10일)
-> 아나프록스정 275 ㎎/T  3T  #3  (tid pc)
+> 부루펜정 400 ㎎/T  3T  #3  (tid pc)
 > 덱사메타손주 5 ㎎/㎖ (1 ㎖/A)  8 ㎎ (1.6 ㎖)  IV 1회  (중등도 이상 통증·삼킴곤란 또는 뚜렷한 trismus 시 선택적)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">훌그램캡슐 150 ㎎</mark>](https://health.kr/drug/A11A1270A0184) · [<mark style="color:blue;">아나프록스정 275 ㎎</mark>](https://health.kr/drug/A11ABBBBB2070) · [<mark style="color:blue;">덱사메타손주 5 ㎎/㎖</mark>](https://health.kr/drug/A11A0490A0019)
+> 약제 정보: [<mark style="color:blue;">훌그램캡슐 150 ㎎</mark>](https://health.kr/drug/A11A1270A0184) · [<mark style="color:blue;background-color:red;">부루펜정 400 ㎎</mark>](https://www.health.kr/drug/A11A0500A0131) · [<mark style="color:blue;">덱사메타손주 5 ㎎/㎖</mark>](https://health.kr/drug/A11A0490A0019)
 >
-> _✽clindamycin은 지역 내성률을 고려하고, 위장 장애(구역·설사)와 C. difficile 장염 가능성을 안내. 경증 비즉시형 반응이면 병력을 재평가하여 cephalosporin 사용 가능 여부를 판단. 아나프록스는 물을 마실 수 있고 탈수가 없는지 확인한 뒤 투여하며, 허가 적응증 범위와 급여 적용을 확인._
+> _✽clindamycin은 지역 내성률을 고려하고, 위장 장애(구역·설사)와 C. difficile 장염 가능성을 안내. 경증 비즉시형 반응이면 병력을 재평가하여 cephalosporin 사용 가능 여부를 판단. <mark style="background-color:red;">부루펜은 물을 마실 수 있고 탈수가 없는지 확인한 뒤 투여.</mark>_
 
 > **처방례 3. 연조직염(배농 불필요) 단계 - 초기 경구 치료, 24\~48시간 내 재평가 예정**
 >
@@ -417,8 +418,6 @@ flowchart TD
   * 초음파 진단 정확도(구강 내·경부)
 * Voruz F, et al. [Diagnosis of Peritonsillar Abscess - A Prospective Study Comparing Clinical with CT Findings in 133 Consecutive Patients](https://doi.org/10.3390/diagnostics15020228). Diagnostics 2025;15:228
   * 임상 소견과 조영 CT의 진단 성능
-* Chang BA, et al. [Needle aspiration versus incision and drainage for the treatment of peritonsillar abscess](https://doi.org/10.1002/14651858.CD006287.pub4). Cochrane Database Syst Rev 2016;12:CD006287
-  * 두 배농법의 재발 비교와 근거 확실성
 * MSD Manual Professional Edition. [How To Drain a Peritonsillar Abscess](https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/how-to-do-throat-procedures/how-to-drain-a-peritonsillar-abscess). 2025
   * 천자 방향·위치와 깊이 제한, 바늘 가드 고정, 배농 후 관찰
 * University of Iowa. [Peritonsillar Abscess (PTA) Management](https://iowaprotocols.medicine.uiowa.edu/protocols/peritonsillar-abscess-pta-management). 2023
@@ -428,7 +427,9 @@ flowchart TD
 * Loggarfve M, et al. [Efficacy of beta-lactam monotherapy versus clindamycin or addition of metronidazole in peritonsillar abscess - an observational cohort study with a focus on Fusobacterium necrophorum](https://pubmed.ncbi.nlm.nih.gov/42546922/). Clin Microbiol Infect 2026. doi:10.1016/j.cmi.2026.07.044
   * 889명 후향적 연구의 30일 재발 비교; 약제 동등성 또는 배농 생략을 입증한 연구는 아님
 * van de Loo J, et al. [The microbiological spectrum and clinical course of adolescents and adults with peritonsillar abscesses](https://pmc.ncbi.nlm.nih.gov/articles/PMC13434115/). Sci Rep 2026;16:23994
-  * 321명 후향적 코호트의 원인균 분포·연령 특성·감수성, I\&D와 편도절제술의 재발·합병증
+  * 321명 후향적 코호트의 <mark style="background-color:red;">원인균 분포·연령 특성,</mark> I\&D와 편도절제술의 재발·합병증
+* <mark style="background-color:red;">Voruz F, et al. [A randomized clinical trial of peritonsillar abscess treatment comparing drainage and tonsillectomy](https://pubmed.ncbi.nlm.nih.gov/41192203/). Am J Otolaryngol 2025;46(6):104745</mark>
+  * <mark style="background-color:red;">성인 41명의 단일기관 시험; 48시간 치료 성공률과 수술 후 출혈</mark>
 * Lee YJ, et al. [The Efficacy of Corticosteroids in the Treatment of Peritonsillar Abscess: A Meta-Analysis](https://synapse.koreamed.org/articles/1157561). Clin Exp Otorhinolaryngol 2016;9(2):89-97
   * 스테로이드 병용의 단기 증상 개선과 근거의 한계
 * CDC. [Laboratory Testing for Epstein-Barr Virus (EBV)](https://www.cdc.gov/epstein-barr/php/laboratories/)
