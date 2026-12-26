@@ -294,11 +294,12 @@ flowchart TD
 
 ##### <mark style="color:cyan;">1차 선택</mark>
 
-* amoxicillin :
-  * 성인 : 500 ㎎ bid 또는 1,000 ㎎ qd × 10일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">파목신</mark>](https://health.kr/drug/A11A0570A0284)<mark style="color:blue;">]</mark>
-  * 소아 : 50 ㎎/㎏ qd 또는 25 ㎎/㎏/회 bid (최대 1 g/d) × 10일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">파목신시럽</mark>](https://health.kr/drug/A11A0570A0207)<mark style="color:blue;">]</mark>(조제 후 amoxicillin 25 ㎎/㎖)
-  * 위 용법은 GAS 치료 지침 권장 요법이며, 허가 용법(성인·20 ㎏ 이상 250\~500 ㎎ tid, 20 ㎏ 미만 20\~40 ㎎/㎏/d를 3회 분할)과 차이가 있음
-  * 액상 제형을 구하기 어렵거나 사용할 수 없으면 cefadroxil 건조시럽(☞ 아래 1세대 세팔로스포린) 등을 대안으로 고려
+**Amoxicillin**
+
+* 성인 : 500 ㎎ bid 또는 1,000 ㎎ qd × 10일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">파목신</mark>](https://health.kr/drug/A11A0570A0284)<mark style="color:blue;">]</mark>
+* 소아 : 50 ㎎/㎏ qd 또는 25 ㎎/㎏/회 bid (최대 1 g/d) × 10일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">파목신시럽</mark>](https://health.kr/drug/A11A0570A0207)<mark style="color:blue;">]</mark>(조제 후 amoxicillin 25 ㎎/㎖)
+* 위 용법은 GAS 치료 지침 권장 요법이며, 허가 용법(성인·20 ㎏ 이상 250\~500 ㎎ tid, 20 ㎏ 미만 20\~40 ㎎/㎏/d를 3회 분할)과 차이가 있음
+* 액상 제형을 구하기 어렵거나 사용할 수 없으면 cefadroxil 건조시럽(☞ 아래 1세대 세팔로스포린) 등을 대안으로 고려
 
 ##### <mark style="color:cyan;">페니실린에 대한 경증 비즉시형 반응 (단순 반구진 발진 등)</mark>
 
