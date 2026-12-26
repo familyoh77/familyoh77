@@ -160,7 +160,7 @@ flowchart TD
 
 ## <mark style="background-color:$warning;">Management</mark>
 
-### <mark style="color:orange;">치료 원칙</mark>
+### <mark style="color:orange;">치료 방침</mark>
 
 * 치료 원칙 : 기도 평가 + 배농(needle aspiration 또는 I\&D)을 통한 감염원 조절 + 항생제 + 수분·통증 조절
   * 임상적으로 의미 있는 농양에는 배농과 항생제 병행이 전통적인 표준 치료
