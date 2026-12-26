@@ -358,8 +358,7 @@ flowchart TD
   * 2정씩 1일 3회는 3,900 ㎎이므로 3 g/d 이하로 제한하려는 환자에게는 맞지 않음
 * **소아** : 10\~15 ㎎/㎏ q4\~6h prn; 최대 5회/d 및 75 ㎎/㎏/d
   * 체중 계산량이 1회 최대 1 g·1일 최대 4 g을 초과하지 않도록 함
-  * [세토펜현탁액](https://www.health.kr/drug/A11A0610B0025)(32 ㎎/㎖) : 1회 약 0.31\~0.47 ㎖/㎏; 실용적으로 0.4 ㎖/㎏/회
-    * 연령별 허가 용량 : ☞ [발열](011_-fever.md#antipyretics)
+  * [세토펜현탁액](https://www.health.kr/drug/A11A0610B0025)(32 ㎎/㎖) : 1회 약 0.31\~0.47 ㎖/㎏; 실용적으로 0.4 ㎖/㎏/회; 연령별 허가 용량 ☞ [발열](011_-fever.md#antipyretics)
 
 ### <mark style="color:orange;">NSAID</mark>
 
@@ -830,7 +829,7 @@ flowchart TD
   * COX-2 억제제 선택 (단, aspirin과 병용 시 COX-2 억제제의 위장관 보호 이점은 감소함)
   * [misoprostol](../224_/073_-gidrugs.md#prostaglandin-e-analogue) : 위궤양 예방 효과; 설사·복통 등 발생 가능; 200 ㎍ qid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">싸이토텍</mark>](https://www.health.kr/drug/A11A4340A0040)<mark style="color:blue;">]</mark>
     * NSAID 유발 궤양 예방 목적의 사용에서 임부 또는 현재 임신하고 있을 가능성이 있는 여성은 투여 금기(자궁수축·유산 위험)
-    * 가임 여성은 NSAID 유발 궤양 고위험군에서 치료 시작 전 2주 이내 혈청 임신검사 음성 확인, 확실한 피임법 시행, 약제의 위해 및 피임 실패 등에 대한 구두·서면 경고 등 허가사항의 조건을 모두 충족할 때만 사용; 정상 월경 주기의 제2~3일에 투여 시작
+    * 가임 여성은 NSAID 유발 궤양 고위험군에서 치료 시작 전 2주 이내 혈청 임신검사 음성 확인, 확실한 피임법 시행, 약제의 위해 및 피임 실패 등에 대한 구두·서면 경고 등 허가사항의 조건을 모두 충족할 때만 사용; 정상 월경 주기의 제2\~3일에 투여 시작
     * 설사를 줄이기 위해 식사 시와 취침 시 복용하며 마그네슘 함유 제산제 병용을 피함
   *   [PPI](../224_/073_-gidrugs.md#proton-pump-inhibitor-ppi) : NSAID 관련 궤양 치료와 고위험 환자의 궤양 예방을 구분함. 약물 관련 소화성궤양 지침은 장기 NSAID가 필요한 고위험 환자에서 저용량 PPI 예방을 권고하며, 고용량 치료 용량을 일률적으로 적용하지 않음 <mark style="color:$info;">\[약물 관련 소화성궤양 지침 2020] (</mark>☞ [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20221201\&sno=8\&mtgMtrRegSno=0007))
 
@@ -878,7 +877,7 @@ flowchart TD
 > _&#xB2;⁾ Castellsague 2012의 상부위장관 합병증(출혈·천공·폐색) pooled RR._\
 > _&#xD3C9;가 지표와 연구 집단이 달라 수치를 같은 척도로 직접 비교하거나 현재 처방 용량의 절대위험으로 해석하지 않음_
 >
-> _³⁾ 소아 : 국제 지침 기준 1회 5\~10 ㎎/㎏ q6\~8h PRN, 최대 40 ㎎/㎏/d (생후 ≥6개월에서 사용)._ \
+> _³⁾ 소아 : 국제 지침 기준 1회 5\~10 ㎎/㎏ q6\~8h PRN, 최대 40 ㎎/㎏/d (생후 ≥6개월에서 사용)._\
 > _<mark style="color:blue;">\[</mark>_[_<mark style="color:blue;">어린이부루펜시럽</mark>_](https://health.kr/drug/2019101800001)_<mark style="color:blue;">]</mark>(20 ㎎/㎖)은 1회 0.25\~0.5 ㎖/㎏; 연령별 허가 용량과 1회·1일 상한은 발열 챕터 참조_ (☞ [발열](011_-fever.md#antipyretics))
 
 <p align="center"><em><mark style="color:$info;">Ref. Tawfik AG et al. Nonsteroidal Anti-Inflammatory Drugs and Risk of Gastrointestinal Bleeding: A Systematic Review and Meta-Analysis. Clin Pharmacol Ther. 2026;119(1):46-62. / Castellsague J et al. Individual NSAIDs and Upper Gastrointestinal Complications. Drug Saf. 2012;35(12):1127-46.</mark></em></p>

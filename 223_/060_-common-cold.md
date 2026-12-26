@@ -512,12 +512,10 @@ class Z,END followup
 
 * acetaminophen : 10\~15 ㎎/㎏ q4\~6h prn; 최대 5회/d 및 75 ㎎/㎏/d
   * 체중 계산량이 1회 최대 1 g·1일 최대 4 g을 초과하지 않도록 함
-  * [세토펜현탁액](https://www.health.kr/drug/A11A0610B0025)(32 ㎎/㎖) : 1회 약 0.31\~0.47 ㎖/㎏; 실용적으로 0.4 ㎖/㎏/회
-    * 연령별 허가 용량 : ☞ [발열](../220_/011_-fever.md#antipyretics)
+  * [세토펜현탁액](https://www.health.kr/drug/A11A0610B0025)(32 ㎎/㎖) : 1회 약 0.31\~0.47 ㎖/㎏; 실용적으로 0.4 ㎖/㎏/회; 연령별 허가 용량 ☞ [발열](../220_/011_-fever.md#antipyretics)
 * ibuprofen : 5\~10 ㎎/㎏ q6\~8h prn; 최대 40 ㎎/㎏/d. 일반적으로 생후 ≥6개월에서 사용
   * 체중 계산량이 1회 400 ㎎을 초과하지 않도록 함
-  * [어린이부루펜시럽](https://health.kr/drug/2019101800001)(20 ㎎/㎖) : 1회 0.25\~0.5 ㎖/㎏
-    * 연령별 허가 용량 : ☞ [발열](../220_/011_-fever.md#antipyretics)
+  * [어린이부루펜시럽](https://health.kr/drug/2019101800001)(20 ㎎/㎖) : 1회 0.25\~0.5 ㎖/㎏; 연령별 허가 용량 ☞ [발열](../220_/011_-fever.md#antipyretics)
 
 {% hint style="danger" %}
 **소아에서 aspirin 사용 금지** : 인플루엔자 또는 수두가 의심되는 소아·청소년에서 aspirin 투여 시 라이 증후군(Reye syndrome; 간부전·뇌병증) 위험이 있어 금기. acetaminophen을 사용할 수 있으며, ibuprofen은 생후 6개월 이상에서 탈수·신질환 등 금기를 확인하여 사용
