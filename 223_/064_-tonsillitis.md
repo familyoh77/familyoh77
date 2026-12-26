@@ -161,28 +161,28 @@
 
 <p align="center"><strong>급성 편도염 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : 질병관리청 2026; IDSA 2025)</mark></em></p>
 
-> _<mark style="background-color:red;">3세 미만에서 RADT가 음성이면 임상적 의심에 따라 배양 여부를 판단하고, 배양 양성이면 항생제, 음성이면 대증 치료</mark>_
+> _<mark style="background-color:red;">3세 미만에서 RADT가 음성이면 임상적 의심에 따라 배양 여부를 판단하고, 배양 양성이면 항생제, 음성이면 대증 치료.</mark>_
 >
-> _<mark style="background-color:red;">RADT 대신 NAAT를 사용할 수 있음. NAAT 음성 후 확인 배양 여부는 제품 성능과 기관 기준에 따름</mark>_
+> _<mark style="background-color:red;">RADT 대신 NAAT를 사용할 수 있음. NAAT 음성 후 확인 배양 여부는 제품 성능과 기관 기준에 따름.</mark>_
 >
-> _<mark style="background-color:red;">검사를 시행할 수 없으면, 성인은 McIsaac ≥3점에 한해 경험적 항생제를 제한적으로 고려하고 소아·청소년은 검사 가능 기관과 추적 계획을 정함</mark>_
+> _<mark style="background-color:red;">검사를 시행할 수 없으면, 성인은 McIsaac ≥3점에 한해 경험적 항생제를 제한적으로 고려하고 소아·청소년은 검사 가능 기관과 추적 계획을 정함.</mark>_
 >
-> _<mark style="background-color:red;">치료 후 호전이 없으면 재평가하며(항생제 사용 시 48\~72시간 기준), 악화·합병증 징후가 있으면 즉시 재평가함</mark>_
+> _<mark style="background-color:red;">치료 후 호전이 없으면 재평가하며(항생제 사용 시 48\~72시간 기준), 악화·합병증 징후가 있으면 즉시 재평가함.</mark>_
 >
-> _조기 평가 및 추적 항목에 해당하면 위 흐름과 함께 원인 평가·의뢰를 진행하며, 종양이 의심되면 수일 내 이비인후과에 의뢰함_
+> _조기 평가 및 추적 항목에 해당하면 위 흐름과 함께 원인 평가·의뢰를 진행하며, 종양이 의심되면 수일 내 이비인후과에 의뢰함._
 
 ***
 
 ## <mark style="background-color:$warning;">Management</mark>
 
-### <mark style="color:orange;">치료 원칙</mark>
+### <mark style="color:orange;">치료 방침</mark>
 
 * 명확한 바이러스 시사 소견이 있으면 고위험 요인이 없는 한 검사·항생제 없이 대증 치료
-* GAS가 확인되면 항생제 종류별 권장 기간을 완료 (penicillin/amoxicillin은 10일)
-* <mark style="background-color:red;">증상이 호전되면 치료 후 추적검사(test of cure)는 통상 불필요</mark>
-* <mark style="background-color:red;">무증상 가족 접촉자의 routine 검사·치료는 불필요하며, GAS 보균자도 원칙적으로 치료 대상이 아님</mark>
+* 무증상 가족 접촉자의 routine 검사·치료는 불필요하며, GAS 보균자도 원칙적으로 치료 대상이 아님
+* GAS 감염이 확인되면 항생제 종류별 권장 기간을 완료
+* 증상이 호전되면 치료 후 추적검사(test of cure)는 통상 불필요
 
-<mark style="color:cyan;">**치료 실패 평가 (48\~72시간 재평가)**</mark>
+**치료 실패 평가 (48\~72시간 재평가)**
 
 * <mark style="background-color:red;">항생제 시작 48\~72시간 후에도 호전이 없으면 화농성 합병증을 먼저 평가한 뒤 나머지를 확인</mark>
 
