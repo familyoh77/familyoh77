@@ -65,10 +65,10 @@
 
 ### <mark style="color:orange;">임상 단서에 따른 원인 접근</mark>
 
-<table data-search="false"><thead><tr><th width="94">임상 범주</th><th>핵심 단서</th><th>동반 증상</th><th>주요 원인</th><th>1차 접근</th></tr></thead><tbody><tr><td><strong>위장관</strong></td><td>식후 악화, 트림, 속쓰림, 과식</td><td>복부 팽만, 구역</td><td>GERD, gastric distension, 위배출 지연</td><td>생활 교정 ± PPI; 위배출 지연·구역 시 metoclopramide 고려</td></tr><tr><td><strong>신경계</strong></td><td>지속적 딸꾹질 + 신경학적 단서</td><td>심한 두통, 복시, 구음장애, 보행실조, 국소 신경학적 결손, 의식 변화</td><td>brainstem lesion, stroke, 기타 CNS disease</td><td>급성 신경학적 결손·뇌졸중 의심 시 즉시 응급 이송; 그 외 Brain MRI 등 신경계 원인 평가 + 필요시 대증치료</td></tr><tr><td><strong>약물 관련</strong></td><td>약물 시작·증량·변경·재투여와 시간적 연관</td><td>대개 비특이</td><td>스테로이드, benzodiazepine, propofol, opioid 등</td><td>원인 약물 확인 후 중단·감량·교체 가능성 검토</td></tr><tr><td><strong>흉부</strong></td><td>기침, 흉통, 호흡곤란</td><td>발열 가능</td><td>pneumonia, MI, mediastinal/other mass</td><td>ACS 의심 시 즉시 응급 이송(이송을 지연하지 않는 범위에서 12유도 ECG)<br/>그 외 CXR ± CT 등 원인 평가</td></tr><tr><td><strong>대사/전신</strong></td><td>전신 상태 변화</td><td>쇠약, confusion, 탈수</td><td>uremia, electrolyte imbalance, metabolic disorder</td><td>기본 혈액검사 및 원인 교정</td></tr><tr><td><strong>수술/시술 관련</strong></td><td>수술·내시경·마취 직후 발생</td><td>원인 시술에 따라 다양</td><td>vagal/phrenic irritation, 마취 관련 약물</td><td>원인 확인 + 대증치료</td></tr><tr><td><strong>기능성/심인성 가능성</strong></td><td>기질적 원인을 충분히 배제한 뒤 스트레스와 명확한 시간적 연관</td><td>불안, 스트레스</td><td>functional/psychogenic</td><td>reassurance; 필요한 경우 제한적 단기 보조치료</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="94">임상 범주</th><th>핵심 단서</th><th>동반 증상</th><th>주요 원인</th><th>1차 접근</th></tr></thead><tbody><tr><td><strong>위장관</strong></td><td>식후 악화, 트림, 가슴쓰림, 과식</td><td>복부 팽만, 구역</td><td>GERD, gastric distension, 위배출 지연</td><td>생활 교정 ± PPI; 위배출 지연·구역 시 metoclopramide 고려</td></tr><tr><td><strong>신경계</strong></td><td>지속적 딸꾹질 + 신경학적 단서</td><td>심한 두통, 복시, 구음장애, 보행실조, 국소 신경학적 결손, 의식 변화</td><td>brainstem lesion, stroke, 기타 CNS disease</td><td>급성 신경학적 결손·뇌졸중 의심 시 즉시 응급 이송; 그 외 Brain MRI 등 신경계 원인 평가 + 필요시 대증치료</td></tr><tr><td><strong>약물 관련</strong></td><td>약물 시작·증량·변경·재투여와 시간적 연관</td><td>대개 비특이</td><td>스테로이드, benzodiazepine, propofol, opioid 등</td><td>원인 약물 확인 후 중단·감량·교체 가능성 검토</td></tr><tr><td><strong>흉부</strong></td><td>기침, 흉통, 호흡곤란</td><td>발열 가능</td><td>pneumonia, MI, mediastinal/other mass</td><td>ACS 의심 시 즉시 응급 이송(이송을 지연하지 않는 범위에서 12유도 ECG)<br/>그 외 CXR ± CT 등 원인 평가</td></tr><tr><td><strong>대사/전신</strong></td><td>전신 상태 변화</td><td>쇠약, confusion, 탈수</td><td>uremia, electrolyte imbalance, metabolic disorder</td><td>기본 혈액검사 및 원인 교정</td></tr><tr><td><strong>수술/시술 관련</strong></td><td>수술·내시경·마취 직후 발생</td><td>원인 시술에 따라 다양</td><td>vagal/phrenic irritation, 마취 관련 약물</td><td>원인 확인 + 대증치료</td></tr><tr><td><strong>기능성/심인성 가능성</strong></td><td>기질적 원인을 충분히 배제한 뒤 스트레스와 명확한 시간적 연관</td><td>불안, 스트레스</td><td>functional/psychogenic</td><td>reassurance; 필요한 경우 제한적 단기 보조치료</td></tr></tbody></table>
 
 * 수면 중 지속 여부는 기질적 원인 가능성을 판단하는 보조 단서이며, 단독으로 중추성 원인을 진단하거나 병변 위치를 특정하지는 못함
-* 식후 악화·속쓰림 → 위장관 원인 평가
+* 식후 악화·가슴쓰림 → 위장관 원인 평가
 * 최근 약물 변화와 시간적 연관 → 약물 유발 가능성 평가
 * 흉통·호흡기 증상 → 흉부·심혈관 원인 평가
 * 신경학적 증상 → CNS 병변 평가
@@ -311,31 +311,31 @@ flowchart TD
 > **처방례 1. 선호 약제 - 신기능 정상, CNS 부작용 위험 낮은 경우**
 >
 > ```
-> 프렉스정5㎎ 1T tid → 3~5일 후 반응과 내약성을 보며 10 ㎎ tid까지 증량 가능
+> 프렉스정 5 ㎎/T  1T  tid → 3~5일 후 반응과 내약성을 보며 10 ㎎ tid까지 증량 가능
 > ```
 >
-> 약제 정보: [프렉스정5㎎](https://health.kr/drug/A11A1291A0307)
+> 약제 정보: [<mark style="color:blue;">프렉스정 5 ㎎</mark>](https://health.kr/drug/A11A1291A0307)
 >
 > _✽ baclofen 단독 투여. 고령자·신기능 저하 환자에서는 더 낮은 용량으로 시작하며, eGFR ＜30 ㎖/min/1.73㎡ 또는 투석 환자, 65세 이상에서 eGFR ＜60 ㎖/min/1.73㎡이면 사용을 피함_
 
 > **처방례 2. 선호 대안 - 신경인성 원인 의심 또는 baclofen 부작용 우려 시**
 >
 > ```
-> 뉴론틴캡슐300㎎ 1C hs → 반응과 내약성을 보며 점진적으로 증량
+> 뉴론틴캡슐 300 ㎎/C  1C  hs → 반응과 내약성을 보며 점진적으로 증량
 > ```
 >
-> 약제 정보: [뉴론틴캡슐·300 ㎎](https://www.health.kr/drug/A11ABBBBB1034)
+> 약제 정보: [<mark style="color:blue;">뉴론틴캡슐 300 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1034)
 >
 > _✽ gabapentin 단독 투여. 신기능에 따라 감량 및 투여 간격 조정_
 
 > **처방례 3. 위장관 유발 요인 - 위배출 지연·구역 등이 동반된 경우**
 >
 > ```
-> 맥페란정 1T tid 식전 → 필요시 2T tid까지 조정
+> 맥페란정 3.84 ㎎/T  1T  tid  식전 → 필요시 2T  tid까지 조정
 > (최대 6T/일, 체중에 따른 상한 및 신·간기능 감량 적용, 투여 간격 최소 6시간, 5일 이내)
 > ```
 >
-> 약제 정보: [맥페란정·메토클로프라미드 3.84 ㎎](https://health.kr/drug/A11A0570A0089)
+> 약제 정보: [<mark style="color:blue;">맥페란정 3.84 ㎎</mark>](https://health.kr/drug/A11A0570A0089)
 >
 > _✽ 5일 이내 단기간 사용. domperidone과는 병용금기이며, 다른 dopamine antagonist와 병용 시 EPS·NMS 위험 증가_
 

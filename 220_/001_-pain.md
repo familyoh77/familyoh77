@@ -45,7 +45,7 @@ Red flag가 없더라도 임상적으로 중증 질환이 의심되면 해당 �
 * 저혈압·쇼크 징후, 저산소증·심한 호흡곤란, 청색증, 의식 변화 또는 실신 등 생리적 불안정 `쇼크` `호흡부전` `순환 붕괴`
 * 갑자기 시작되어 수 초\~수분 내 최고 강도에 도달한 이전과 다른 통증, 특히 흉부·등·복부·두부 통증 `ACS` `대동맥 박리` `지주막하출혈` `장기 파열/천공`
 * 통증과 함께 새로 발생한 편측 마비, 언어·시야 장애, 보행 불능, 경련 또는 의식 변화 `뇌졸중` `경련성 질환`
-* 흉부·상복부·등·턱·팔 통증에 호흡곤란, 식은땀, 오심 또는 실신이 동반되는 경우 `ACS` `대동맥 박리` `폐색전증`
+* 흉부·상복부·등·턱·팔 통증에 호흡곤란, 식은땀, 구역 또는 실신이 동반되는 경우 `ACS` `대동맥 박리` `폐색전증`
 * 갑작스러운 사지 통증과 창백·냉감·맥박 저하·감각 또는 운동 저하 `급성 사지 허혈`
 * 진찰 소견에 비해 현저히 심한 통증, 빠르게 증가하는 부종·긴장 또는 신경혈관 이상 `구획 증후군`
 * 복막 자극 징후, 토혈·혈변 등 활동성 출혈, 박동성 종괴 또는 장기 파열·폐색이 의심되는 소견 `복막염` `소화관 출혈` `대동맥류 파열` `장 폐색/천공`
@@ -349,7 +349,7 @@ flowchart TD
 * 용량 : 모든 acetaminophen 함유 제품을 합산하여 일반 성인의 허용 최대 4 g/d. 반복·장기 사용에서는 3 g/d 이하를 보수적으로 권장
   * 감기약·두통약·수면제 등에도 포함된 경우가 많으므로 주의 - 누적 용량으로 계산
   * 고령·쇠약·저체중·영양불량·지속적인 과음 등에서는 위험요인의 정도·체중·사용기간에 따라 감량
-  * 간경변에서는 임상 지침상 통상 최대 2 g/d 범위로 제한
+  * 간경변증에서는 임상 지침상 통상 최대 2 g/d 범위로 제한
   * 고령 또는 신기능 저하만을 이유로 일률적인 상한을 적용하지 않음
   * 단, 심한 간장애·심한 신장애는 투여 금기이므로 감량 사용과 구분 <mark style="color:$info;">\[AASLD 2022]</mark>
 * **속방형** (≥12세) : 500 ㎎ q4\~6h PRN 또는 1,000 ㎎ q6h PRN [타이레놀정500㎎](https://www.health.kr/drug/2021082400002)
@@ -619,7 +619,7 @@ flowchart TD
 #### <mark style="color:$primary;">SNRI, SSRI</mark>
 
 * TCA와 SNRI(duloxetine)는 neuropathic pain의 대표적인 1차 치료제로, 두 약물군 모두 임상적으로 의미 있는 진통 효과가 있음. 약물군 간 우열은 일관되지 않음
-  * TCA는 항콜린성·심혈관계 부작용 및 과량복용 독성을, duloxetine은 오심·혈압 상승 및 간·신기능 등을 고려하여 환자 특성에 따라 선택
+  * TCA는 항콜린성·심혈관계 부작용 및 과량복용 독성을, duloxetine은 구역·혈압 상승 및 간·신기능 등을 고려하여 환자 특성에 따라 선택
   * 고령·심혈관질환 위험이 높으면 duloxetine 등 SNRI 우선 고려
 * duloxetine
   * 통증 적응증 : 당뇨병성 말초신경병증성 통증, 섬유근육통, NSAID에 반응이 적절하지 않은 골관절염 통증
@@ -782,12 +782,12 @@ flowchart TD
 #### <mark style="color:$primary;">주의/금기</mark>
 
 * 궤양 위험인자가 있는 환자 : 고령(≥65세), 소화성 궤양 또는 위장관 출혈 병력, IBD, 출혈 경향(혈소판 기능 장애, 항응고 치료 포함), NSAID 복합 또는 고용량 투여, 스테로이드 투여
-* 심혈관 질환(MI, 뇌졸중, 정맥혈전증, 조절되지 않는 고혈압), 간/신 장애
+* 심혈관질환(MI, 뇌졸중, 정맥혈전증, 조절되지 않는 고혈압), 간/신 장애
   * [쎄레브렉스](https://www.health.kr/drug/A11ABBBBB1345)는 확립된 허혈성 심장질환·말초동맥질환·뇌혈관질환 및 NYHA II\~IV 울혈성 심부전에서 투여 금기임; 임부·수유부, 활동성 궤양/출혈, 중증 신장애(CrCl ＜30 ㎖/min) 등 제품별 금기도 우선 적용함
 * aspirin/NSAID 과민반응 병력에서는 교차반응 위험; aspirin 천식 또는 그 병력은 주요 금기
   * [부루펜](https://www.health.kr/drug/A11A0500A0097) 등 일부 제품은 기관지천식 및 그 병력 전체가 금기임; 제품별 금기와 일반적인 위험인자를 구분함
   * dexibuprofen([애니펜](https://www.health.kr/drug/A11AEEEEE0492))은 기관지천식 또는 그 병력, 임신 6개월 이상, 크론병·궤양성대장염 등 염증성장질환, 위장관 외 부위의 출혈, 이전 NSAID 치료로 인한 위장관 출혈·천공 병력 등에서도 금기임. 위장관 궤양·병력, 심한 간·신장·심장기능장애 등 공통 금기도 확인하며, ibuprofen의 임신 말기 3개월 금기와 구분함
-* 탈수·경구 섭취 저하에서는 급성 신손상 위험이 증가하므로 경구 NSAID를 피하거나 최소화하고 acetaminophen 등 대안을 고려
+* 탈수·경구 섭취 저하에서는 급성콩팥손상 위험이 증가하므로 경구 NSAID를 피하거나 최소화하고 acetaminophen 등 대안을 고려
 * 임신 20주 이후에는 태아 신기능 저하·양수과소증 위험 때문에 원칙적으로 회피. <mark style="color:blue;">부루펜</mark>은 임신 말기 3개월 투여 금기; FDA의 30주 이후 회피 기준과 국내 허가 문구를 구분 <mark style="color:$info;">\[FDA NSAIDs 임신 안전성 경고]</mark>
 * 수유 중 ibuprofen은 국제 자료에서 사용 가능한 약으로 평가되지만, <mark style="color:blue;">부루펜</mark>은 약물 투여의 중요성을 고려하여 수유를 중단하거나 약물 투여를 중단하도록 안내함. 허가와 국제 수유 안전성 평가를 구분하여 대체약·수유 계획을 결정하고, 다른 NSAID에도 제품별 제한을 확인함(☞ [유방염](../230_/200_-mastitis.md) · [림프관염](../230_/201_-lymphangitis.md) · [압박 궤양/손상](../230_/203_-pressure-injury.md))
 * 수두에서는 ibuprofen 사용을 피하는 것이 바람직하며, 뎅기열이 의심되거나 배제되지 않은 여행 후 발열에서는 aspirin·ibuprofen 등 NSAID를 피함
@@ -804,9 +804,9 @@ flowchart TD
 * 비선택적 NSAID는 혈소판 응집을 가역적으로 억제하며 지속시간은 약제·반감기에 따라 다름
 * aspirin은 비가역적 억제로 혈소판 수명(약 7\~10일) 동안 영향이 지속됨
 * 선택적 COX-2 억제제는 혈소판 응집 영향이 적음
-* 심혈관 질환, 간염(특히 sulindac, diclofenac), 신 독성/신부전, 천식 악화, 체액 저류(부종, 혈압↑)
+* 심혈관질환, 간염(특히 sulindac, diclofenac), 신 독성/신부전, 천식 악화, 체액 저류(부종, 혈압↑)
   * 신 독성 위험인자 : ＞60세, 신장 질환력, 심부전, 복수, 이뇨제 사용
-  * eGFR ＜30 ㎖/min/1.73m²에서는 전신 NSAID를 원칙적으로 피하고, 품목별 신장애 금기는 허가사항을 확인; 단기간 사용도 급성 신손상 위험을 고려
+  * eGFR ＜30 ㎖/min/1.73m²에서는 전신 NSAID를 원칙적으로 피하고, 품목별 신장애 금기는 허가사항을 확인; 단기간 사용도 급성콩팥손상 위험을 고려
   * 전신 NSAID는 심근경색·뇌졸중 등 심혈관 사건 위험을 높일 수 있으며, 위험 정도는 약제·용량·사용 기간과 환자의 기저 위험에 따라 다름
     * naproxen이 상대적으로 심혈관 위험이 낮음. 단, naproxen은 GI 출혈 위험이 ibuprofen보다 높음(GI 출혈 위험 비교표 참조)
 
@@ -834,11 +834,11 @@ flowchart TD
     * 설사를 줄이기 위해 식사 시와 취침 시 복용하며 마그네슘 함유 제산제 병용을 피함
   *   [PPI](../224_/073_-gidrugs.md#proton-pump-inhibitor-ppi) : NSAID 관련 궤양 치료와 고위험 환자의 궤양 예방을 구분함. 약물 관련 소화성궤양 지침은 장기 NSAID가 필요한 고위험 환자에서 저용량 PPI 예방을 권고하며, 고용량 치료 용량을 일률적으로 적용하지 않음 <mark style="color:$info;">\[약물 관련 소화성궤양 지침 2020] (</mark>☞ [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20221201\&sno=8\&mtgMtrRegSno=0007))
 
-      <table data-search="false"><thead><tr><th width="217">성분·용량</th><th>NSAID·aspirin 관련 허가 적응증</th></tr></thead><tbody><tr><td>esomeprazole 20 ㎎ qd</td><td>NSAID 관련 상부 위장관 증상의 단기 치료; 지속적인 NSAID 투여가 필요한 환자의 위궤양 치료 및 위·십이지장궤양 예방</td></tr><tr><td>lansoprazole 15 ㎎ qd</td><td>NSAID 유발성 위궤양의 발생위험 감소. 위궤양 치료는 30 ㎎ qd로 구분</td></tr><tr><td>pantoprazole 20 ㎎ qd</td><td>지속적으로 NSAID를 투여해야 하는 환자의 NSAID 유발성 위·십이지장궤양 예방</td></tr><tr><td>rabeprazole 5 ㎎ qd</td><td>위·십이지장궤양 과거력이 있는 환자에서 1일 100 ㎎ 이하 저용량 aspirin 투여에 의한 위·십이지장궤양 예방. 일반 NSAID의 증상치료·궤양 예방 적응증으로 확대하지 않음</td></tr></tbody></table>
-  * 임상 지침의 예방 권고와 품목별 허가·급여 조건을 구분하여 적용. 상부 위장관 증상치료와 궤양 예방은 별도 적응증임
+      <table data-search="false"><thead><tr><th width="217">성분·용량</th><th>NSAID·aspirin 관련 허가 적응증</th></tr></thead><tbody><tr><td>esomeprazole 20 ㎎ qd</td><td>NSAID 관련 상부위장관 증상의 단기 치료; 지속적인 NSAID 투여가 필요한 환자의 위궤양 치료 및 위·십이지장궤양 예방</td></tr><tr><td>lansoprazole 15 ㎎ qd</td><td>NSAID 유발성 위궤양의 발생위험 감소. 위궤양 치료는 30 ㎎ qd로 구분</td></tr><tr><td>pantoprazole 20 ㎎ qd</td><td>지속적으로 NSAID를 투여해야 하는 환자의 NSAID 유발성 위·십이지장궤양 예방</td></tr><tr><td>rabeprazole 5 ㎎ qd</td><td>위·십이지장궤양 과거력이 있는 환자에서 1일 100 ㎎ 이하 저용량 aspirin 투여에 의한 위·십이지장궤양 예방. 일반 NSAID의 증상치료·궤양 예방 적응증으로 확대하지 않음</td></tr></tbody></table>
+  * 임상 지침의 예방 권고와 품목별 허가·급여 조건을 구분하여 적용. 상부위장관 증상치료와 궤양 예방은 별도 적응증임
   * [H2-blocker](../224_/073_-gidrugs.md#h2-h2-receptor-antagonist-h2ra) : 고용량(상용량의 2배 용량)으로 NSAID에 의한 소화성 궤양 예방 효과
 * 제품별 투여 금기를 먼저 확인함. <mark style="color:blue;">부루펜</mark>은 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, 아스피린/NSAID 과민반응 병력, 심한 신·간·심장기능 장애 등에서 금기임. PPI 병용으로 해당 금기를 해소하지 않으며, 이 금기를 모든 NSAID에 일률적으로 확대하지 않고 제품별로 적용함
-* PPI는 주로 상부 위장관 위험을 줄이며 NSAID의 신장·심혈관 위험 또는 모든 위장관 출혈 위험을 제거하지 않음. OA에서 NICE NG226은 경구 NSAID 사용 중 위장 보호 병용을 권고하며, 아래는 일반적인 고위험군 평가 기준임
+* PPI는 주로 상부위장관 위험을 줄이며 NSAID의 신장·심혈관 위험 또는 모든 위장관 출혈 위험을 제거하지 않음. OA에서 NICE NG226은 경구 NSAID 사용 중 위장 보호 병용을 권고하며, 아래는 일반적인 고위험군 평가 기준임
 
 {% hint style="info" %}
 **경구 NSAID 사용 시 PPI 병용 적응증**: 다음 중 하나 이상 해당 시 PPI 병용 권장\
@@ -875,7 +875,7 @@ flowchart TD
 <table data-search="false"><thead><tr><th width="201.73678588867188">성분명 (상품명)</th><th width="205.15786743164062">용량 (주로 골관절염; 예외는 비고 참조)</th><th width="73.31573486328125">위장관 위험 추정치¹⁾</th><th width="265.6842346191406">비고</th></tr></thead><tbody><tr><td><strong>Salicylates</strong></td><td></td><td></td><td></td></tr><tr><td>aspirin <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1380A0008"><mark style="color:blue;">바이엘아스피린</mark></a><mark style="color:blue;">]</mark> 500 ㎎</td><td>500~1,000 ㎎, 최소 4시간 간격<br>최대 4 g/d</td><td></td><td>만 15세 이상 해열·진통 허가 용량; 일반적인 1차 진통제로 routine 사용하지 않음. 혈소판 응집 억제 (7~10일). 소아·청소년 바이러스 감염 시 해열·진통 목적으로 사용하지 않음(라이 증후군); 가와사키병 등 특수 적응증은 전문의 처방에 따름</td></tr><tr><td><strong>Anthranilic acids</strong></td><td></td><td></td><td></td></tr><tr><td>morniflumate <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AOOOOO3566"><mark style="color:blue;">모니플루</mark></a><mark style="color:blue;">]</mark></td><td>700 ㎎ bid</td><td></td><td></td></tr><tr><td><strong>Arylacetic acids</strong></td><td></td><td></td><td></td></tr><tr><td>aceclofenac <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0431A0045"><mark style="color:blue;">에어탈</mark></a><mark style="color:blue;">]</mark></td><td>100 ㎎ bid</td><td>1.43²⁾</td><td>허혈성 심장질환·말초동맥질환·뇌혈관질환 및 울혈성 심부전(NYHA II~IV)은 금기. 중증 간·신장애 등 제품별 금기를 확인하고 최소 유효 용량·최단 기간 사용(☞ <a href="../228_/137_-lower-back-pain.md">요통</a>)</td></tr><tr><td>diclofenac <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0130A0217"><mark style="color:blue;">디페인</mark></a><mark style="color:blue;">]</mark></td><td>초회 100 ㎎/d; 완화 후 또는 장기 투여 시 75~100 ㎎/d, 2~3회 분할</td><td>3.42</td><td>CYP2C9 대사; NYHA II~IV 울혈성 심부전, 허혈성 심장질환, 말초동맥질환·뇌혈관질환 금기</td></tr><tr><td>etodolac 서방형 <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0380A0502"><mark style="color:blue;">로딘엑스엘</mark></a><mark style="color:blue;">]</mark></td><td>400~1,000 ㎎ qd</td><td></td><td>상대적 COX-2 선택성</td></tr><tr><td>indomethacin</td><td>25~50 ㎎ tid</td><td>5.52</td><td></td></tr><tr><td>ketorolac <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0071A0045"><mark style="color:blue;">케토라신</mark></a><mark style="color:blue;">]</mark></td><td>10 ㎎ q4~6h 필요시<br>최대 40 ㎎/d</td><td>20.67</td><td>GI 위험 가장 높음; 급성 통증에 단기 사용하며 골관절염 등 만성 통증에 장기 처방하지 않음. 케토라신정은 최대 7일, 케토란주 등 주사제는 최대 2일로 구분; 최소 유효량을 최단기간 사용하고 제품별 금기 확인(☞ <a href="003_-abdominal-pain.md">복통</a>)</td></tr><tr><td>sulindac <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0380B0170"><mark style="color:blue;">크리돌</mark></a><mark style="color:blue;">]</mark></td><td>100~200 ㎎ bid</td><td>2.89²⁾</td><td>간 독성 부작용 주의; "신 장애 시 선호"라는 과거 근거는 확립된 임상 권고가 아니며, CKD/신장 위험 환자는 NSAID 자체를 최소화</td></tr><tr><td><strong>Arylpropionic acids</strong></td><td></td><td></td><td></td></tr><tr><td>dexibuprofen <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AEEEEE0492"><mark style="color:blue;">애니펜</mark></a><mark style="color:blue;">]</mark></td><td>300 ㎎ bid~qid</td><td></td><td></td></tr><tr><td>ibuprofen <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0500A0097"><mark style="color:blue;">부루펜</mark></a><mark style="color:blue;">]</mark></td><td>200~600 ㎎ tid~qid<br>(허가상 1일 최고 3.2 g).<br>소아³⁾ : <mark style="color:blue;">[</mark><a href="https://health.kr/drug/2019101800001"><mark style="color:blue;">어린이부루펜시럽</mark></a><mark style="color:blue;">]</mark></td><td>2.28</td><td>경증~중등도 통증·감기: 200~<a href="https://www.health.kr/drug/A11A0500A0131">400</a> ㎎ tid~qid; 고용량은 관절염 등 적응증에 따라 최소 유효 용량·최단 기간 사용. GI 위험은 용량·사용기간에 따라 증가<br></td></tr><tr><td>ketoprofen</td><td>50 ㎎ qid~100 ㎎ bid</td><td>4.84</td><td></td></tr><tr><td>loxoprofen <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB1088"><mark style="color:blue;">동화록소닌</mark></a><mark style="color:blue;">]</mark></td><td>60 ㎎ bid~tid</td><td></td><td></td></tr><tr><td>naproxen <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0120A0286"><mark style="color:blue;">낙센</mark></a><mark style="color:blue;">]</mark></td><td>250~500 ㎎ bid</td><td>4.31</td><td>심혈관 위험이 상대적으로 낮을 수 있으나 안전한 대안으로 단정하지 않음. 급성 골격근장애·건염·윤활낭염: 초회 500 ㎎ 후 250 ㎎ q6~8h, 초회량 포함 최대 1,250 ㎎/d. 급성 <a href="../228_/152_-gout.md">통풍</a>: 초회 750 ㎎ 후 250 ㎎ q8h</td></tr><tr><td>zaltoprofen <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB1314"><mark style="color:blue;">솔레톤</mark></a><mark style="color:blue;">]</mark></td><td>80 ㎎ tid</td><td></td><td></td></tr><tr><td><strong>Oxicams</strong></td><td></td><td></td><td>드물게 Stevens Johnson 증후군</td></tr><tr><td>meloxicam <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2009071505416"><mark style="color:blue;">모빅</mark></a><mark style="color:blue;">]</mark></td><td>7.5~<a href="https://www.health.kr/drug/2009071505417">15</a> ㎎ qd</td><td>6.85</td><td>상대적 COX-2 선택성, 혈소판 응집에 대한 영향 적음; 추정치의 신뢰구간이 넓어 정밀도에 제한이 있음</td></tr><tr><td>piroxicam <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0470A0342"><mark style="color:blue;">브렉신</mark></a><mark style="color:blue;">]</mark></td><td>10~20 ㎎ qd</td><td>9.24</td><td>20 ㎎ 매일 복용 시 심한 GI 독성</td></tr><tr><td><strong>Coxibs</strong></td><td></td><td></td><td></td></tr><tr><td>celecoxib <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB1345"><mark style="color:blue;">쎄레브렉스</mark></a><mark style="color:blue;">]</mark></td><td><a href="https://www.health.kr/drug/A11ABBBBB1345">100</a> ㎎ bid, <a href="https://www.health.kr/drug/A11ABBBBB1346">200</a> ㎎ qd</td><td>1.16</td><td>GI 위험은 상대적으로 낮으나 출혈 위험은 남음; 혈소판 응집 영향은 적음. OA 200 ㎎ qd/100 ㎎ bid, RA 100~200 ㎎ bid를 구분. 확립된 심혈관질환·NYHA II~IV 심부전은 금기</td></tr><tr><td>etoricoxib <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2014122400008"><mark style="color:blue;">알콕시아</mark></a><mark style="color:blue;">]</mark></td><td>30 ㎎ qd<br>허가 최대 30 ㎎/d; 허가 적응증은 OA만</td><td></td><td>NYHA II~IV 울혈성 심부전, 허혈성 심장질환, 말초동맥질환·뇌혈관질환, 조절되지 않는 고혈압(SBP ≥140 ㎜Hg 또는 DBP ≥90 ㎜Hg), 부종·체액 저류 금기</td></tr><tr><td><strong>Others</strong></td><td></td><td></td><td></td></tr><tr><td>nabumetone <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A3300A0234"><mark style="color:blue;">프로닥</mark></a><mark style="color:blue;">]</mark></td><td>1,000 ㎎ hs; 필요시 아침 500~1,000 ㎎ 추가 (최대 2,000 ㎎/d)</td><td></td><td>slow onset, 혈소판 응집에 대한 영향 적음; 고령자는 최대 1,000 ㎎/d</td></tr><tr><td>nimesulide <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0210A0543"><mark style="color:blue;">메수리드</mark></a><mark style="color:blue;">]</mark></td><td>50~100 ㎎ bid (최대 15d)</td><td>3.83²⁾</td><td>급성 통증·원발월경통의 2차 치료제; 골관절염 적응증 없음. 간장애, 간독성 반응 병력, 알코올·간독성 약물 병용, 발열·인플루엔자 유사 증상 금기</td></tr><tr><td>talniflumate <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0720A0491"><mark style="color:blue;">소말겐</mark></a><mark style="color:blue;">]</mark></td><td>370 ㎎ tid</td><td></td><td></td></tr></tbody></table>
 
 > _¹⁾ 비사용 대비 위험 추정치. 별도 표시가 없는 수치는 Tawfik 2026의 GI 출혈 pooled OR._\
-> _&#xB2;⁾ Castellsague 2012의 상부 위장관 합병증(출혈·천공·폐색) pooled RR._\
+> _&#xB2;⁾ Castellsague 2012의 상부위장관 합병증(출혈·천공·폐색) pooled RR._\
 > _&#xD3C9;가 지표와 연구 집단이 달라 수치를 같은 척도로 직접 비교하거나 현재 처방 용량의 절대위험으로 해석하지 않음_
 >
 > _³⁾ 소아 : 국제 지침 기준 1회 5\~10 ㎎/㎏ q6\~8h PRN, 최대 40 ㎎/㎏/d (생후 ≥6개월에서 사용)._ \
@@ -905,13 +905,13 @@ flowchart TD
 
 ### <mark style="color:orange;">위험 요인별 진통제 선택</mark> <a href="#risk-based-analgesic-selection" id="risk-based-analgesic-selection"></a>
 
-<table><thead><tr><th width="122">위험 요인</th><th width="270">권장 사항 및 약제</th><th>주의 및 금기</th></tr></thead><tbody><tr><td>심혈관 위험</td><td>국소 외용제 등 전신 노출이 낮은 대안 우선. 확립된 심혈관질환·심부전에서는 경구 NSAID 회피; 위험인자만 있고 불가피하면 naproxen을 상대적으로 고려</td><td>쎄레브렉스는 확립된 허혈성 심장질환·말초동맥질환·뇌혈관질환 및 NYHA II~IV 울혈성 심부전에서 투여 금기임. 금기에 해당하지 않는 위험인자 보유 환자도 최소 유효 용량·최단 기간 사용. PRECISION은 심혈관질환이 있거나 위험이 증가한 환자의 약제 간 비열등성 연구이며 금기 완화 근거로 적용하지 않음</td></tr><tr><td>신장애 위험</td><td>국소 외용제 우선</td><td>eGFR ＜30 ㎖/min/1.73m²에서는 전신 NSAID를 원칙적으로 피하고, 품목별 신장애 금기는 허가사항을 확인; 이뇨제 병용 주의</td></tr><tr><td>위장관 위험</td><td>심혈관·신장 위험과 금기를 함께 확인하여 celecoxib 및 PPI 병용 고려</td><td>ketorolac 피함, 고령자 주의</td></tr><tr><td>간 장애 위험</td><td>acetaminophen (간경변에서는 통상 ≤2 g/d; 심한 간장애는 금기)</td><td>간장애의 정도와 제품별 금기를 먼저 확인함; sulindac·diclofenac은 간독성에 특히 유의하고 다른 NSAID도 신중 사용함</td></tr></tbody></table>
+<table><thead><tr><th width="122">위험 요인</th><th width="270">권장 사항 및 약제</th><th>주의 및 금기</th></tr></thead><tbody><tr><td>심혈관 위험</td><td>국소 외용제 등 전신 노출이 낮은 대안 우선. 확립된 심혈관질환·심부전에서는 경구 NSAID 회피; 위험인자만 있고 불가피하면 naproxen을 상대적으로 고려</td><td>쎄레브렉스는 확립된 허혈성 심장질환·말초동맥질환·뇌혈관질환 및 NYHA II~IV 울혈성 심부전에서 투여 금기임. 금기에 해당하지 않는 위험인자 보유 환자도 최소 유효 용량·최단 기간 사용. PRECISION은 심혈관질환이 있거나 위험이 증가한 환자의 약제 간 비열등성 연구이며 금기 완화 근거로 적용하지 않음</td></tr><tr><td>신장애 위험</td><td>국소 외용제 우선</td><td>eGFR ＜30 ㎖/min/1.73m²에서는 전신 NSAID를 원칙적으로 피하고, 품목별 신장애 금기는 허가사항을 확인; 이뇨제 병용 주의</td></tr><tr><td>위장관 위험</td><td>심혈관·신장 위험과 금기를 함께 확인하여 celecoxib 및 PPI 병용 고려</td><td>ketorolac 피함, 고령자 주의</td></tr><tr><td>간 장애 위험</td><td>acetaminophen (간경변증에서는 통상 ≤2 g/d; 심한 간장애는 금기)</td><td>간장애의 정도와 제품별 금기를 먼저 확인함; sulindac·diclofenac은 간독성에 특히 유의하고 다른 NSAID도 신중 사용함</td></tr></tbody></table>
 
 ## <mark style="color:green;">주요 통증 약물의 상호작용·병용 금기 및 주의</mark>
 
 * 품목별 허가상 금기, DUR 병용 금기 및 임상적 고위험 병용을 구분하여 표시
 
-<table data-search="false"><thead><tr><th width="151">약물군</th><th>병용 주의/금기 약물</th><th>주요 위험</th><th>임상적 대처 방안</th></tr></thead><tbody><tr><td><strong>acetaminophen</strong></td><td>삼환계 항우울제(TCA), 바르비탈계 약물</td><td>투여 금기</td><td>acetaminophen 단일제 대부분에 해당; 투여하지 않음</td></tr><tr><td><strong>tizanidine</strong></td><td>ciprofloxacin, fluvoxamine</td><td>노출 증가에 따른 심한 저혈압·진정</td><td>병용 금기; 다른 근이완제 또는 병용약 대안 검토</td></tr><tr><td><strong>duloxetine</strong></td><td>ciprofloxacin(경구·전신제), fluvoxamine</td><td>CYP1A2 억제로 duloxetine 노출 증가</td><td>병용 회피·항생제 대안 검토. fluvoxamine 등 강력한 CYP1A2 저해제는 병용하지 않음</td></tr><tr><td><strong>ketoprofen</strong><br>(경구·주사제)</td><td>ciprofloxacin(경구·전신제)</td><td>DUR 병용 금기 조합</td><td>병용하지 않음. 피부 외용제·점안·점이제는 제품·제형별 허가사항과 DUR 범위 별도 확인</td></tr><tr><td><strong>celecoxib</strong></td><td>fluconazole</td><td>CYP2C9 억제로 celecoxib 노출 증가</td><td>병용 시작 시 권장용량의 절반 투여; 이상반응 관찰</td></tr><tr><td><strong>fentanyl</strong></td><td>fluconazole</td><td>제거 지연·농도 상승에 따른 호흡억제 위험</td><td>대안·감량 및 호흡·진정 감시를 개별 판단; 모든 opioid에 일괄 금기로 적용하지 않음</td></tr><tr><td><strong>carbamazepine</strong></td><td>fluconazole</td><td>농도 상승·독성 위험</td><td>혈중농도·임상반응을 확인하고 필요시 용량 조절</td></tr><tr><td><strong>Opioids</strong>¹⁾</td><td>Benzodiazepines</td><td>호흡 저하, 사망 위험</td><td>가급적 병용 회피; 대안이 없어 불가피하면 최소 용량·최단 기간 및 호흡·진정 감시</td></tr><tr><td><strong>tramadol</strong></td><td>SSRIs, SNRIs, TCAs</td><td>세로토닌 증후군, 발작 위험 (TCAs는 경련 역치 저하 추가)</td><td>항우울제 병용 시 세로토닌 증상 및 경련 징후 관찰</td></tr><tr><td><strong>tramadol</strong></td><td>bupropion(금연약 포함)</td><td>발작 위험 및 CYP2D6 억제에 따른 tramadol 노출 증가·M1 감소</td><td>대체 진통제 우선 검토; 병용·중단 시 효과·발작·호흡 및 진정 상태 재평가</td></tr><tr><td><strong>tramadol</strong></td><td>dapoxetine(프릴리지)</td><td>세로토닌 증후군 위험; dapoxetine 허가상 병용 금기</td><td>병용하지 않음. tramadol 중단 후 dapoxetine 시작까지 최소 14일, dapoxetine 중단 후 tramadol 시작까지 최소 7일</td></tr><tr><td><strong>tramadol</strong></td><td>MAO 억제제<br>MAO-B 억제제 포함</td><td>세로토닌 증후군, 고혈압 위기</td><td>병용 금기. MAO 억제제 중단 후 최소 14일 경과 후 사용</td></tr><tr><td><strong>항콜린성 TCA</strong></td><td>고형 potassium citrate 서방정(유로시트라케이)</td><td>위장관 정체·점막 손상; 해당 칼륨 제제 허가상 금기</td><td>병용하지 않고 대안 검토. 제형별 허가사항을 구분</td></tr><tr><td><strong>NSAIDs</strong></td><td>warfarin</td><td>위장관 출혈 위험 (INR 변화 여부와 무관)</td><td>NSAID 회피·대안 검토 우선; 불가피하면 PPI 등 위장 보호와 출혈 감시·INR 추적</td></tr><tr><td><strong>NSAIDs</strong></td><td>DOAC²⁾</td><td>위장관 출혈 위험</td><td>NSAID 회피·대안 검토 우선; 불가피하면 위장 보호·출혈 감시. DOAC는 routine INR 추적 대상 아님</td></tr><tr><td><strong>NSAIDs</strong></td><td>스테로이드</td><td>위궤양/천공 위험</td><td>가능한 한 병용 회피가 우선; 불가피 시 위장관 위험 재평가 후 PPI 예방 및 최소 용량·최단 기간 병용</td></tr><tr><td><strong>NSAIDs</strong></td><td>ACEI/ARB + Diuretics (Triple Whammy³⁾)</td><td>급성 신손상</td><td>신기능(eGFR) 및 혈압 모니터링 필수. 3제 병용은 가급적 회피</td></tr><tr><td><strong>NSAIDs</strong></td><td>저용량 aspirin</td><td>심혈관 보호 효과 감소 (ibuprofen에서 특히 문제)</td><td>가급적 병용 회피. 속방형 저용량 aspirin 81 ㎎과 단회 ibuprofen 400 ㎎ 자료의 30분/8시간 간격은 본문 참조; 장용 aspirin·반복 투여에 일률 적용하지 않음</td></tr><tr><td><strong>Gabapentinoid</strong></td><td>Opioids</td><td>과도한 진정, 호흡 억제</td><td>각각의 시작 용량을 평소보다 감량</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="151">약물군</th><th>병용 주의/금기 약물</th><th>주요 위험</th><th>임상적 대처 방안</th></tr></thead><tbody><tr><td><strong>acetaminophen</strong></td><td>삼환계 항우울제(TCA), 바르비탈계 약물</td><td>투여 금기</td><td>acetaminophen 단일제 대부분에 해당; 투여하지 않음</td></tr><tr><td><strong>tizanidine</strong></td><td>ciprofloxacin, fluvoxamine</td><td>노출 증가에 따른 심한 저혈압·진정</td><td>병용 금기; 다른 근이완제 또는 병용약 대안 검토</td></tr><tr><td><strong>duloxetine</strong></td><td>ciprofloxacin(경구·전신제), fluvoxamine</td><td>CYP1A2 억제로 duloxetine 노출 증가</td><td>병용 회피·항생제 대안 검토. fluvoxamine 등 강력한 CYP1A2 저해제는 병용하지 않음</td></tr><tr><td><strong>ketoprofen</strong><br>(경구·주사제)</td><td>ciprofloxacin(경구·전신제)</td><td>DUR 병용 금기 조합</td><td>병용하지 않음. 피부 외용제·점안·점이제는 제품·제형별 허가사항과 DUR 범위 별도 확인</td></tr><tr><td><strong>celecoxib</strong></td><td>fluconazole</td><td>CYP2C9 억제로 celecoxib 노출 증가</td><td>병용 시작 시 권장용량의 절반 투여; 이상반응 관찰</td></tr><tr><td><strong>fentanyl</strong></td><td>fluconazole</td><td>제거 지연·농도 상승에 따른 호흡억제 위험</td><td>대안·감량 및 호흡·진정 감시를 개별 판단; 모든 opioid에 일괄 금기로 적용하지 않음</td></tr><tr><td><strong>carbamazepine</strong></td><td>fluconazole</td><td>농도 상승·독성 위험</td><td>혈중농도·임상반응을 확인하고 필요시 용량 조절</td></tr><tr><td><strong>Opioids</strong>¹⁾</td><td>Benzodiazepines</td><td>호흡 저하, 사망 위험</td><td>가급적 병용 회피; 대안이 없어 불가피하면 최소 용량·최단 기간 및 호흡·진정 감시</td></tr><tr><td><strong>tramadol</strong></td><td>SSRIs, SNRIs, TCAs</td><td>세로토닌 증후군, 발작 위험 (TCAs는 경련 역치 저하 추가)</td><td>항우울제 병용 시 세로토닌 증상 및 경련 징후 관찰</td></tr><tr><td><strong>tramadol</strong></td><td>bupropion(금연약 포함)</td><td>발작 위험 및 CYP2D6 억제에 따른 tramadol 노출 증가·M1 감소</td><td>대체 진통제 우선 검토; 병용·중단 시 효과·발작·호흡 및 진정 상태 재평가</td></tr><tr><td><strong>tramadol</strong></td><td>dapoxetine(프릴리지)</td><td>세로토닌 증후군 위험; dapoxetine 허가상 병용 금기</td><td>병용하지 않음. tramadol 중단 후 dapoxetine 시작까지 최소 14일, dapoxetine 중단 후 tramadol 시작까지 최소 7일</td></tr><tr><td><strong>tramadol</strong></td><td>MAO 억제제<br>MAO-B 억제제 포함</td><td>세로토닌 증후군, 고혈압 위기</td><td>병용 금기. MAO 억제제 중단 후 최소 14일 경과 후 사용</td></tr><tr><td><strong>항콜린성 TCA</strong></td><td>고형 potassium citrate 서방정(유로시트라케이)</td><td>위장관 정체·점막 손상; 해당 칼륨 제제 허가상 금기</td><td>병용하지 않고 대안 검토. 제형별 허가사항을 구분</td></tr><tr><td><strong>NSAIDs</strong></td><td>warfarin</td><td>위장관 출혈 위험 (INR 변화 여부와 무관)</td><td>NSAID 회피·대안 검토 우선; 불가피하면 PPI 등 위장 보호와 출혈 감시·INR 추적</td></tr><tr><td><strong>NSAIDs</strong></td><td>DOAC²⁾</td><td>위장관 출혈 위험</td><td>NSAID 회피·대안 검토 우선; 불가피하면 위장 보호·출혈 감시. DOAC는 routine INR 추적 대상 아님</td></tr><tr><td><strong>NSAIDs</strong></td><td>스테로이드</td><td>위궤양/천공 위험</td><td>가능한 한 병용 회피가 우선; 불가피 시 위장관 위험 재평가 후 PPI 예방 및 최소 용량·최단 기간 병용</td></tr><tr><td><strong>NSAIDs</strong></td><td>ACEI/ARB + Diuretics (Triple Whammy³⁾)</td><td>급성콩팥손상</td><td>신기능(eGFR) 및 혈압 모니터링 필수. 3제 병용은 가급적 회피</td></tr><tr><td><strong>NSAIDs</strong></td><td>저용량 aspirin</td><td>심혈관 보호 효과 감소 (ibuprofen에서 특히 문제)</td><td>가급적 병용 회피. 속방형 저용량 aspirin 81 ㎎과 단회 ibuprofen 400 ㎎ 자료의 30분/8시간 간격은 본문 참조; 장용 aspirin·반복 투여에 일률 적용하지 않음</td></tr><tr><td><strong>Gabapentinoid</strong></td><td>Opioids</td><td>과도한 진정, 호흡 억제</td><td>각각의 시작 용량을 평소보다 감량</td></tr></tbody></table>
 
 > _¹⁾Opioid + Benzodiazepine 조합은 중추신경계 억제를 심화시켜 치명적인 호흡 정지를 유발할 수 있음. 환자가 기존에 수면제나 불안 해소제를 복용 중인지 반드시 확인_\
 > _&#xB2;⁾DOAC : rivaroxaban, apixaban, dabigatran 등 직접 경구항응고제_\
@@ -952,21 +952,21 @@ _✽ 표의 상병코드는 대표 분류의 예시이며, 실제 청구 시 해
 > **처방례 1. 급성 통증**
 >
 > ```
-> 부루펜정 200 ㎎/T 1회 2T, 1일 3회, 필요시 (1일 최대 6T)
+> 부루펜정 200 ㎎/T  1회 2T, 1일 3회, 필요시  (1일 최대 6T)
 > ```
 >
-> 약제 정보: [부루펜정 200 ㎎](https://www.health.kr/drug/A11A0500A0097)
+> 약제 정보: [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://www.health.kr/drug/A11A0500A0097)
 >
 > _✽급성 국소 근골격 손상에서 국소 NSAID 효과가 불충분하거나 적용이 어려운 경우의 경구 선택지; 위장관·심혈관·신장 위험 및 제품별 금기를 확인하여 최소 유효 용량으로 단기(수일) 사용_
 
 > **처방례 2. 신경병증성 통증 - TCA 저용량 시작**
 >
 > ```
-> 에트라빌정 10 ㎎/T 1회 1T, 취침 전
+> 에트라빌정 10 ㎎/T  1회 1T, 취침 전
 > ※ 저용량으로 시작하고 효과·졸음·항콜린성 부작용을 평가하여 조정
 > ```
 >
-> 약제 정보: [에트라빌정 10 ㎎](https://www.health.kr/drug/A11A0570B0082)
+> 약제 정보: [<mark style="color:blue;">에트라빌정 10 ㎎</mark>](https://www.health.kr/drug/A11A0570B0082)
 >
 > _✽통증에 대한 저용량 시작 예이며, 우울증 치료 용량은 이보다 훨씬 높음; 우울증 동반 시 별도 평가·적정 용량 치료 필요(☞_ [_우울증_](../221_/027_-depression.md)_)_
 >
@@ -979,20 +979,20 @@ _✽ 표의 상병코드는 대표 분류의 예시이며, 실제 청구 시 해
 > **3-1. 골관절염 통증에서 celecoxib 선택**
 >
 > ```
-> 쎄레브렉스캡슐 200 ㎎/C 1회 1C, 1일 1회
+> 쎄레브렉스캡슐 200 ㎎/C  1회 1C, 1일 1회
 > ```
 >
-> 약제 정보: [쎄레브렉스캡슐 200 ㎎](https://www.health.kr/drug/A11ABBBBB1346)
+> 약제 정보: [<mark style="color:blue;">쎄레브렉스캡슐 200 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1346)
 >
 > _✽쎄레브렉스 200 ㎎ qd는 OA·강직척추염의 허가 용법 예시이며 RA는 100\~200 ㎎ bid로 구분함. 만성 비특이적 요통 자체의 사용은 허가 외임. 쎄레브렉스는 확립된 허혈성 심장질환·말초동맥질환·뇌혈관질환 및 NYHA II\~IV 울혈성 심부전에서 투여 금기임; GI 고위험군에서는 금기 확인 후 PPI 등 위장 보호를 검토함_
 >
 > **3-2. 속방형 opioid로 효과·내약성을 확인한 환자의 서방형 전환**
 >
 > ```
-> 울트라셋이알세미서방정 1회 2T, 12시간 간격 (1일 총 4T)
+> 울트라셋이알세미서방정 37.5/325 ㎎/T  1회 2T, 12시간 간격  (1일 총 4T)
 > ```
 >
-> 약제 정보: [울트라셋이알세미서방정 37.5/325 ㎎](https://www.health.kr/drug/2022032500003)
+> 약제 정보: [<mark style="color:blue;">울트라셋이알세미서방정 37.5/325 ㎎</mark>](https://www.health.kr/drug/2022032500003)
 >
 > _✽울트라셋이알세미서방정 1정은 tramadol 37.5 ㎎ + acetaminophen 325 ㎎이며, 위 예의 1일 총량은 각각 150 ㎎·1,300 ㎎임. 전환 시 기존 투여량에 맞춤; 씹거나 쪼개거나 부수지 않음_
 >
@@ -1008,7 +1008,8 @@ _✽ 표의 상병코드는 대표 분류의 예시이며, 실제 청구 시 해
 * **NSAID** - 가능하면 식후에 복용하되 위장관 궤양·출혈을 완전히 예방하지는 못함을 설명; 심장·신장질환, 위궤양 병력, 탈수·섭취 저하 확인; 부종·혈압 상승·소변량 감소 시 즉시 연락; 장기 복용 시 정기 혈액검사
   * 임신 : 임의 복용 금지; 임신 20주 이후에는 원칙적으로 피하고(태아 신기능 저하·양수 감소), <mark style="color:blue;">\[부루펜]</mark>은 임신 말기 3개월에 사용하지 않음
   * 심근경색·뇌졸중 예방용 저용량 aspirin 복용자는 ibuprofen을 임의로 추가하지 않음
-* **acetaminophen 속방형** <mark style="color:blue;">\[타이레놀]</mark> - 성인 1회 500 ㎎ 4\~6시간 간격 또는 1,000 ㎎ 6시간 간격; 감기약·두통약·수면제·복합 진통제를 합산하여 4 g/d 이하, 반복·장기 사용은 3 g/d 이하 권장; 쇠약·저체중·영양불량·지속적 과음은 감량, 간경변은 통상 2 g/d 이하; 식사와 무관하게 복용 가능
+  * celecoxib <mark style="color:blue;">\[쎄레브렉스]</mark> : 확립된 허혈성 심장질환·말초동맥질환·뇌혈관질환, NYHA II\~IV 울혈성 심부전은 투여 금기
+* **acetaminophen 속방형** <mark style="color:blue;">\[타이레놀]</mark> - 성인 1회 500 ㎎ 4\~6시간 간격 또는 1,000 ㎎ 6시간 간격; 감기약·두통약·수면제·복합 진통제를 합산하여 4 g/d 이하, 반복·장기 사용은 3 g/d 이하 권장; 쇠약·저체중·영양불량·지속적 과음은 감량, 간경변증은 통상 2 g/d 이하; 식사와 무관하게 복용 가능
   * 심한 간장애·신장애는 투여 금기(감량하여 복용하지 않음); 삼환계 항우울제(<mark style="color:blue;">\[에트라빌]</mark> 등)·바르비탈계 복용, aspirin 천식 병력은 복용 전 확인
   * warfarin 복용자가 수일 이상 규칙적으로 복용하면 INR 확인
   * 발진·물집·점막 손상 등 과민반응 시 중단하고 즉시 진료
@@ -1016,6 +1017,7 @@ _✽ 표의 상병코드는 대표 분류의 예시이며, 실제 청구 시 해
 * **opioid** (tramadol, codeine 등; <mark style="color:blue;">\[울트라셋]</mark>·<mark style="color:blue;">\[마이폴]</mark> 등 복합제 포함) - 졸음·어지럼이 생길 수 있으므로 운전·기계 조작을 삼감; 임의 증량·중단 금지; 변비가 흔하므로 처방된 하제를 함께 사용하고 배변 상태 확인(심장·신장질환자는 수분 제한 범위 준수)
   * 호흡이 느려지거나 깨우기 어려우면 즉시 119; 처방된 naloxone이 있으면 교육받은 대로 사용
   * fentanyl·buprenorphine 패취 : 열이 나면 연락하고, 부착 부위에 온찜질·전기장판 등 직접적인 열을 가하지 않음
+* **amitriptyline** <mark style="color:blue;">\[에트라빌]</mark> - 취침 전 복용; 졸음·입마름·변비·기립성 어지럼에 주의; 운전·음주를 피함; 녹내장, 배뇨장애, 부정맥, 심근경색 회복 초기, MAO 억제제 복용 환자는 투여 금기; acetaminophen과 병용 금기; 임의 증량·중단 금지
 * **gabapentin·pregabalin** - 갑자기 중단하지 않고 계획에 따라 서서히 감량; 졸음·어지럼 시 운전을 피하고 음주를 삼감; 수면제·진정제·opioid 병용 확인; gabapentin은 알루미늄·마그네슘 함유 제산제 복용 후 최소 2시간 뒤 복용
 * **재진 기준** - 대소변 조절 장애 또는 안장 부위 감각 저하는 즉시 응급실; 새로운 근력·감각 저하, 발열·오한을 동반한 심한 척추 통증은 바로 진료; 치료에도 통증·움직임이 계속 나빠지면 재진
 
@@ -1038,7 +1040,7 @@ _✽ 표의 상병코드는 대표 분류의 예시이며, 실제 청구 시 해
 * [Castellsague J, et al. Individual NSAIDs and Upper Gastrointestinal Complications: A Systematic Review and Meta-Analysis of Observational Studies (the SOS Project). Drug Saf. 2012;35(12):1127-1146.](https://pubmed.ncbi.nlm.nih.gov/23137151/) - 본문 NSAID 비교표에서 2026년 리뷰에 포함되지 않은 약제의 과거 위험 추정 자료
 * [García Rodríguez LA, Tacconelli S, Patrignani P. Role of dose potency in the prediction of risk of myocardial infarction associated with nonsteroidal anti-inflammatory drugs in the general population. J Am Coll Cardiol. 2008;52(20):1628-1636.](https://doi.org/10.1016/j.jacc.2008.08.041) - 본문 COX 선택성 도표 출처
 * Patrignani P, et al. Ther Clin Risk Manag. 2008;4(5):983-997. - COX 선택성 도표 수치(Table 1)
-* [Rogal SS, et al. AASLD Practice Guidance: Palliative care and symptom-based management in decompensated cirrhosis. Hepatology. 2022;76(3):819-853.](https://doi.org/10.1002/hep.32378) - 간경변에서 acetaminophen의 통상 최대 2 g/d 사용; 국내 제품의 심한 간장애 금기와 구분
+* [Rogal SS, et al. AASLD Practice Guidance: Palliative care and symptom-based management in decompensated cirrhosis. Hepatology. 2022;76(3):819-853.](https://doi.org/10.1002/hep.32378) - 간경변증에서 acetaminophen의 통상 최대 2 g/d 사용; 국내 제품의 심한 간장애 금기와 구분
 * [MacIntyre IM, et al. Regular Acetaminophen Use and Blood Pressure in People With Hypertension: The PATH-BP Trial. Circulation. 2022;145(6):416-423.](https://doi.org/10.1161/CIRCULATIONAHA.121.056015) - 고혈압 환자에서 4 g/d, 2주 투여 시 혈압 상승; 단기 간헐적 사용에 그대로 확대하지 않음
 * [Watkins PB, et al. Aminotransferase elevations in healthy adults receiving 4 grams of acetaminophen daily: a randomized controlled trial. JAMA. 2006;296(1):87-93.](https://doi.org/10.1001/jama.296.1.87) - 건강한 성인의 acetaminophen 4 g/d 반복 투여와 ALT 상승
 * [Zhang Q, et al. Interaction between acetaminophen and warfarin in adults receiving long-term oral anticoagulants: a randomized controlled trial. Eur J Clin Pharmacol. 2011;67(3):309-314.](https://doi.org/10.1007/s00228-010-0975-2) - acetaminophen 2\~3 g/d 반복 투여에 따른 INR 상승과 모니터링

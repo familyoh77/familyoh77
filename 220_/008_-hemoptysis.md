@@ -262,7 +262,7 @@ flowchart TD
 > **처방례 1. 소량 객혈 - 지역사회획득폐렴(CAP)이 임상적으로 의심되는 경우**
 >
 > ```
-> 파목신 500 ㎎/C 2C tid × 5일 (= amoxicillin 1 g tid)
+> 파목신캡슐 500 ㎎/C  2C  tid × 5일  (= amoxicillin 1 g tid)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284)
@@ -276,7 +276,7 @@ flowchart TD
 > **처방례 2. 소량 혈담을 동반한 기관지염 - 자극성 마른기침에 선택적 증상 완화**
 >
 > ```
-> 드로피진 60 ㎎/T 1T tid, 적어도 6시간 간격 (필요시, 단기간)
+> 드로피진정 60 ㎎/T  1T  tid, 적어도 6시간 간격  필요시, 단기간
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">드로피진정 60 ㎎</mark>](https://www.health.kr/drug/A11APPPPP1126)
@@ -288,11 +288,13 @@ flowchart TD
 > **처방례 3. tranexamic acid 흡입 (nebulizer)**
 >
 > ```
-> tranexamic acid 500 ㎎/5 ㎖ nebulizer 흡입 q8h (의료기관 내 허가 외 사용)
+> 트렌자민주500mg 500 ㎎/5 ㎖  1앰플  nebulizer 흡입  q8h  (의료기관 내 허가 외 사용)
 > 예: 2일 투여 후 반응 평가(TXA-NEB 2025); 기간은 기관 protocol에 따라 조정
 > ※ 사용 주사제의 농도·첨가제·무균 조제·흡입 장비 적합성 확인
 > ※ 희석 여부(NS 혼합 등)는 제품 농도 및 기관별 protocol에 따름
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">트렌자민주500mg 500 ㎎/5 ㎖</mark>](https://www.health.kr/drug/A11AGGGGA4349)
 >
 > _✽ 객혈에 대한 흡입 투여는 허가 외 사용(off-label); 비생명위협성 객혈에서 효과를 보고한 소규모 RCT들이 있으나 최적 용량·장기 안전성 근거는 제한적. 국소 지혈 보조를 기대할 때 고려하며, 생명을 위협하는 객혈에서는 기도 확보·CTA·기관지내시경·BAE를 지연해서는 안 됨. TXA-NEB에서 객혈 빈도·양의 감소는 전체 분석에서 1일째에만 유의하였고, 저자들은 확정적 시술 전 가교 치료(bridging therapy)로서의 역할을 제시함_
 >
@@ -306,6 +308,7 @@ flowchart TD
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
+* **amoxicillin** <mark style="color:blue;">\[파목신]</mark> - 페니실린 알레르기 확인; 처방 기간 준수, 임의 중단 금지; 심한 설사·발진 시 연락; 호흡곤란, 입술·혀 부종은 즉시 119 또는 응급실
 * **tranexamic acid** <mark style="color:blue;">\[트란사민]</mark> - 출혈 원인·중증도와 금기를 평가한 뒤 필요한 경우에만 단기 지혈 보조로 사용; 결핵·종양 등 원인 평가를 지연시키지 않음
   * 활동성 혈전색전증, 중증 신부전, thrombin 투여 중에는 투여하지 않음; DVT·PE 병력 또는 고위험 상태에서는 신중 투여
   * 혈뇨, 특히 상부요로 출혈에서는 혈괴에 의한 요로폐쇄 가능성을 설명

@@ -8,7 +8,7 @@
   * 림프 배액 장애
   * 신장의 Na·수분 정체 증가
 * 감별 대상
-  * 전신 부종 : 심장(정맥 울혈), 간(문맥압항진, 유효동맥혈량 감소 및 Na 정체), 신장(Na 정체), 저알부민혈증
+  * 전신 부종 : 심장(정맥 울혈), 간(문맥고혈압, 유효동맥혈량 감소 및 Na 정체), 신장(Na 정체), 저알부민혈증
   * 국소 부종 : DVT, 정맥부전, 림프부종, 연조직염
 * 원인 감별 포인트 : 발생 부위, 좌우 대칭 여부, 발생 속도, pitting 여부, 동반 증상(호흡곤란, 복수, 황달 등)
 * 새로 발생한 원인 불명의 편측 하지 부종에서는 통증·압통 여부와 관계없이 DVT 가능성을 평가
@@ -30,11 +30,11 @@
   * 안정된 외래 환자는 NP로 먼저 평가하되, 수치가 낮아도 임상적 의심이 높으면 심초음파를 시행
   * 저Na혈증, 신기능 저하, 간 효소 상승은 진행된 울혈에서 동반될 수 있으나 비특이적
 
-#### <mark style="color:$primary;">간경변</mark>
+#### <mark style="color:$primary;">간경변증</mark>
 
 * 원인 간질환 병력을 확인(예: MASLD, 바이러스성 간염, 알코올 관련 간질환)
 * 동반 소견 : 복수, 황달, 손바닥 홍반, Dupuytren's contracture, spider angioma, 여성형유방증 등 간질환 소견
-  * 진행된 비대상성 간경변에서는 저혈압이 동반될 수 있음
+  * 진행된 비대상성 간경변증에서는 저혈압이 동반될 수 있음
 * 호흡곤란이 있으면 대량 복수·hepatic hydrothorax뿐 아니라 hepatopulmonary syndrome, portopulmonary hypertension 및 동반 심폐질환을 평가
 * 검사 : CBC, AST/ALT, ALP/GGT, bilirubin, albumin, PT/INR, Cr/eGFR 및 Na/K를 평가
   * 진행된 간질환에서는 저알부민혈증, 응고 이상, 저Na혈증 등이 동반될 수 있음
@@ -98,7 +98,7 @@
 * 갑자기 발생하거나 안정 시에도 심한 호흡곤란, 저산소증 또는 분홍빛 거품 가래 `폐부종`
 * 편측 하지 부종과 함께 갑작스러운 호흡곤란, 흉통, 객혈, 실신·저혈압 또는 설명되지 않는 빈맥 `PE`
 * 입술·혀·목 부종과 쉰 목소리, 연하곤란, 천명 또는 호흡곤란 `기도 침범 혈관부종`
-* 간경변·문맥압항진이 의심되는 환자의 토혈·흑변 또는 활동성 위장관 출혈, 특히 저혈압·빈맥·실신/의식 변화 동반 `정맥류 출혈`
+* 간경변증·문맥고혈압이 의심되는 환자의 토혈·흑색변 또는 활동성 위장관 출혈, 특히 저혈압·빈맥·실신/의식 변화 동반 `정맥류 출혈`
 * 간경변성 복수 환자에서 발열, 새로 발생한 복통·압통, 의식 변화 또는 혈역학적 불안정 `자발성 세균성 복막염`
 * 전체 하지의 급격하고 심한 종창과 심한 통증·청색증, 감각저하 또는 운동 이상 `phlegmasia cerulea dolens` `사지 허혈`
 * 통증이 피부 소견에 비해 현저하거나 빠르게 확산하는 부종·발적과 수포, 피부 괴사, 염발음 또는 전신 독성 소견 `괴사성 연조직감염`
@@ -140,7 +140,7 @@
 * 새로 발생한 원인 불명의 편측 하지 부종 → DVT (통증 유무와 관계없음)
 * 호흡곤란 동반 → 심부전·폐부종, PE, 신부전성 체액 과부하, 폐질환
 * 아침 안면 부종 → 신장질환·신증후군, 저알부민혈증
-* 복수 + 하지 부종 → 간경변, 우심부전, 악성종양, 결핵, 췌장질환 등
+* 복수 + 하지 부종 → 간경변증, 우심부전, 악성종양, 결핵, 췌장질환 등
 * 만성 + 피부 변화 → 정맥/림프 부전
 * 약물 시작 후 → 약물 유발 부종
 
@@ -174,7 +174,7 @@
 
 #### <mark style="color:$primary;">원인별 부종의 특징 비교</mark>
 
-<table><thead><tr><th width="110">구분</th><th>주요 부위</th><th>심화 시간</th><th>동반 증상</th></tr></thead><tbody><tr><td><strong>심부전</strong></td><td>하지(심장보다 낮은 위치);<br>ascending edema</td><td>저녁(활동 후)</td><td>호흡곤란, 경정맥 확장, orthopnea</td></tr><tr><td><strong>신증후군</strong></td><td>안면(눈가) 및 전신;<br>periorbital edema</td><td>아침(기상 직후)</td><td>거품뇨, 단백뇨, 저알부민혈증</td></tr><tr><td><strong>간경변</strong></td><td>복수 + 하지</td><td>비교적 일정</td><td>황달, 손바닥 홍반, 여성형유방증</td></tr><tr><td><strong>특발성 부종</strong></td><td>안면, 손, 하지</td><td>하지 부종·체중 증가는 저녁에 심함;<br>아침 안면·손 부종 가능</td><td>일중 체중 변동, 기립 후 악화, 월경 전 악화 가능</td></tr></tbody></table>
+<table><thead><tr><th width="110">구분</th><th>주요 부위</th><th>심화 시간</th><th>동반 증상</th></tr></thead><tbody><tr><td><strong>심부전</strong></td><td>하지(심장보다 낮은 위치);<br>ascending edema</td><td>저녁(활동 후)</td><td>호흡곤란, 경정맥 확장, orthopnea</td></tr><tr><td><strong>신증후군</strong></td><td>안면(눈가) 및 전신;<br>periorbital edema</td><td>아침(기상 직후)</td><td>거품뇨, 단백뇨, 저알부민혈증</td></tr><tr><td><strong>간경변증</strong></td><td>복수 + 하지</td><td>비교적 일정</td><td>황달, 손바닥 홍반, 여성형유방증</td></tr><tr><td><strong>특발성 부종</strong></td><td>안면, 손, 하지</td><td>하지 부종·체중 증가는 저녁에 심함;<br>아침 안면·손 부종 가능</td><td>일중 체중 변동, 기립 후 악화, 월경 전 악화 가능</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">만성 하지 부종의 특징 비교</mark>
 
@@ -432,7 +432,7 @@ flowchart TD
     HF3 -- "저혈압 또는 <br/>용적 고갈 위험" --> HF4["Loop 용량 <br/>감량 고려"]
     CI --> CI0["긴장성 복수?"]
     CI0 -- "예" ---> CI2["신속히 의뢰하여 <br/>대량 복수천자<br/>• 한 번에 5 L 초과 <br/>제거 시 제거한 <br/>복수 총량 1 L당<br/>albumin 6~8 g 정주"]
-    CI0 -- "아니오" ---> CI1["<u>복수 이뇨제 선택</u><br/>• 첫 grade 2 복수: <br/>spironolactone <br/>단독 가능<br/>• 재발성 또는 신속한 <br/>이뇨 필요 시 병합 고려<br/>• 병합 시작 예: <br/>spironolactone <br/>100 ㎎/d + <br/>furosemide 40 ㎎/d"]
+    CI0 -- "아니오" ---> CI1["<u>복수 이뇨제 선택</u><br/>• 첫 grade 2 복수: <br/>spironolactone <br/>단독 가능<br/>• 재발성 또는 신속한 <br/>이뇨 필요시 병합 고려<br/>• 병합 시작 예: <br/>spironolactone <br/>100 ㎎/d + <br/>furosemide 40 ㎎/d"]
     CI1 -- "단독요법 <br/>반응 불충분" --> CI4["Furosemide <br/>추가 고려"]
     CI1 -- "고K혈증 발생" --> CI5["K·신기능 재평가<br/>• Spironolactone <br/>감량·중단 또는<br/>furosemide <br/>추가 여부 결정<br/>• 중증이면 <br/>spironolactone <br/>중단 및 신속 평가"]
     CI1 -- "통증성 여성형유방증·<br/>유방통으로 지속 곤란" --> CI3["Amiloride 대체를 <br/>전문의와 상의"]
@@ -516,7 +516,7 @@ flowchart TD
 * 더운 환경을 피함
 * leg elevation : 하지 부종에 대하여 심장 높이 이상으로 30분씩 하루 3\~4회
 * 저염식 : 과도한 염분 섭취를 피함
-  * 심부전·신장질환·간경변 등 Na·수분 저류성 부종에서는 원인 질환과 혈청 Na·용적 상태에 맞게 저염식·수분 조절을 적용
+  * 심부전·신장질환·간경변증 등 Na·수분 저류성 부종에서는 원인 질환과 혈청 Na·용적 상태에 맞게 저염식·수분 조절을 적용
   * 정맥부전·림프부종·lipedema에는 원인과 증상에 따라 압박·거상·운동 등을 적용
 * 적정 체중 유지, 섭식 장애 교정
 * 동반된 우울·불안 또는 섭식 장애 등이 있으면 별도로 평가·치료
@@ -547,7 +547,7 @@ flowchart TD
 ### <mark style="color:orange;">부종 관련 건강보조제 및 정맥순환개선제</mark>
 
 * 아래 성분들은 만성 정맥질환에 의한 증상 완화에 보조적으로 고려
-  * 심부전·신부전·간경변·저알부민혈증에 의한 부종에는 치료 효과가 입증되지 않았고 권장되지 않음
+  * 심부전·신부전·간경변증·저알부민혈증에 의한 부종에는 치료 효과가 입증되지 않았고 권장되지 않음
 * 부종의 원인 감별 없이 건강보조제를 복용하면 근본 치료가 지연될 수 있음
 
 <table><thead><tr><th width="158">성분</th><th width="148">적용 부종 유형</th><th>근거 수준</th><th>허가 제품 예 및 주요 주의사항</th></tr></thead><tbody><tr><td><strong>MPFF (micronized purified flavonoid fraction)</strong></td><td>증상이 있는 하지정맥류</td><td>조건부·중등도 (SVS/AVF/AVLS 2023: Grade 2B);<br>ESVS 2022는 개별 약제의 근거를 전제로 venoactive drugs를 Class IIa, Level A로 고려</td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A2261A0497"><mark style="color:blue;">베니톨</mark></a><mark style="color:blue;">]</mark><br>MPFF 500 ㎎</td></tr><tr><td><strong>Diosmin 단일성분</strong></td><td>정맥성 증상</td><td>제제별 근거가 이질적이며 MPFF의 Grade 2B를 그대로 적용할 수 없음</td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2017032200005"><mark style="color:blue;">치센</mark></a><mark style="color:blue;">]</mark><br>diosmin 300 ㎎</td></tr><tr><td><strong>Red vine leaf extract</strong><br><strong>(포도엽 건조엑스)</strong></td><td>정맥 관련 통증·무거움·부종감</td><td>조건부·낮음~매우 낮음 (SVS/AVF/AVLS 2023: Grade 2C)</td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AOOOOO9611"><mark style="color:blue;">안탁스</mark></a><mark style="color:blue;">]*</mark><br>포도엽 건조엑스 180 ㎎</td></tr><tr><td><strong>HCSE (horse chestnut seed extract)</strong></td><td>정맥 관련 증상</td><td>조건부·낮음~매우 낮음 (SVS/AVF/AVLS 2023: Grade 2C)</td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2017030700001"><mark style="color:blue;">베노스타신</mark></a><mark style="color:blue;">]</mark><br>표준화 경구 추출물. 생종자·비표준화 제품은 독성 우려</td></tr></tbody></table>
@@ -577,10 +577,10 @@ flowchart TD
 > **처방례 1. 심부전에 의한 체액 과부하 - 안정된 외래 환자**
 >
 > ```
-> 라식스정 40 ㎎/T 0.5~1T qAM
+> 라식스정 40 ㎎/T  ½~1T  qAM
 > ```
 >
-> 약제 정보: <mark style="color:blue;">\[</mark>[<mark style="color:blue;">라식스정</mark>](https://www.health.kr/drug/A11A0740A0095)<mark style="color:blue;">]</mark> 40 ㎎
+> 약제 정보: [<mark style="color:blue;">라식스정 40 ㎎</mark>](https://www.health.kr/drug/A11A0740A0095)
 >
 > _✽ 체중·혈압·Cr/eGFR·Na/K를 추적하며 euvolemia 도달 후 최소 유효 용량으로 조절_
 >
@@ -589,11 +589,11 @@ flowchart TD
 > **처방례 2. 간경변성 복수 - 재발성 복수 등 병합요법이 적절한 안정된 외래 환자**
 >
 > ```
-> 알닥톤필름코팅정 25 ㎎/T 4T qAM
-> 라식스정 40 ㎎/T 1T qAM
+> 알닥톤필름코팅정 25 ㎎/T  4T  qAM
+> 라식스정 40 ㎎/T  1T  qAM
 > ```
 >
-> 약제 정보: <mark style="color:blue;">\[</mark>[<mark style="color:blue;">알닥톤필름코팅정</mark>](https://www.health.kr/drug/A11AOOOOO3515)<mark style="color:blue;">]</mark> 25 ㎎ · <mark style="color:blue;">\[</mark>[<mark style="color:blue;">라식스정</mark>](https://www.health.kr/drug/A11A0740A0095)<mark style="color:blue;">]</mark> 40 ㎎
+> 약제 정보: [<mark style="color:blue;">알닥톤필름코팅정 25 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO3515) · [<mark style="color:blue;">라식스정 40 ㎎</mark>](https://www.health.kr/drug/A11A0740A0095)
 >
 > _✽ 병합 시작 용량은 spironolactone 100 ㎎/d와 furosemide 40 ㎎/d임. Na·K·Cr, 혈압과 체중을 추적하며 저Na혈증·AKI·저혈압·간성뇌증 발생 시 감량·중단하고 재평가_
 >
@@ -601,17 +601,17 @@ flowchart TD
 >
 > _✽ 체중 감소 속도는 말초 부종이 없으면 0.5 ㎏/d, 있으면 1 ㎏/d를 넘지 않도록 조절_
 >
-> _✽ 새로 진단된 grade 2 이상 복수가 있거나, 복수 악화로 입원했거나, 감염·간경변 합병증이 의심되면 진단적 복수천자를 포함한 원인 평가를 먼저 시행. 첫 grade 2 복수에서는 spironolactone 단독으로 시작할 수 있음_
+> _✽ 새로 진단된 grade 2 이상 복수가 있거나, 복수 악화로 입원했거나, 감염·간경변증 합병증이 의심되면 진단적 복수천자를 포함한 원인 평가를 먼저 시행. 첫 grade 2 복수에서는 spironolactone 단독으로 시작할 수 있음_
 >
 > _✽ 긴장성 복수에서는 대량 복수천자(LVP)가 1차 치료임. 한 번에 5 L를 초과하여 제거하면 제거한 복수 총량 1 L당 albumin 6\~8 g 정주_
 
 > **처방례 3. 특발성 부종증후군 - 심장·간·신장·정맥/림프질환 및 약물 원인을 충분히 배제한 경우**
 >
 > ```
-> 알닥톤필름코팅정 25 ㎎/T 1T bid 아침·점심
+> 알닥톤필름코팅정 25 ㎎/T  1T  bid  아침·점심
 > ```
 >
-> 약제 정보: <mark style="color:blue;">\[</mark>[<mark style="color:blue;">알닥톤필름코팅정</mark>](https://www.health.kr/drug/A11AOOOOO3515)<mark style="color:blue;">]</mark> 25 ㎎
+> 약제 정보: [<mark style="color:blue;">알닥톤필름코팅정 25 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO3515)
 >
 > _✽ 시작 전 K, Cr/eGFR, 혈압을 확인하고 시작 또는 증량 후 통상 1주 이내 재검한 뒤 주기적으로 추적_
 >
@@ -622,10 +622,10 @@ flowchart TD
 > **처방례 4. 만성 정맥부전**
 >
 > ```
-> 안탁스캡슐 180 ㎎/C 2C qd 아침 식전
+> 안탁스캡슐 180 ㎎/C  2C  qd  아침 식전
 > ```
 >
-> 약제 정보: <mark style="color:blue;">\[</mark>[<mark style="color:blue;">안탁스캡슐</mark>](https://www.health.kr/drug/A11AOOOOO9611)<mark style="color:blue;">]</mark> 180 ㎎
+> 약제 정보: [<mark style="color:blue;">안탁스캡슐 180 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO9611)
 >
 > _✽ 약 6주 투여 후에도 개선이 없으면 중단하고 원인을 재평가하며, 복용기간은 3개월을 넘기지 않음_
 
@@ -635,6 +635,7 @@ flowchart TD
 
 * **이뇨제 공통** <mark style="color:blue;">\[라식스]</mark>, <mark style="color:blue;">\[알닥톤]</mark>, <mark style="color:blue;">\[다이크로짇]</mark> - 야간뇨를 막기 위해 일반적으로 저녁 이전에 복용; 기립성 저혈압에 주의하여 천천히 움직임; 매일 아침 식전·소변 후 같은 조건에서 체중 측정
   * 시작·증량 후 예정된 전해질·신장기능 검사 시행; 심한 근력 저하, 두근거림, 실신, 소변량 감소가 생기면 즉시 진료
+  * 간경변성 복수 : 평소와 다른 심한 졸림·의식 혼탁·행동 변화(간성뇌증), 발열 또는 새로 발생한 복통(자발성 세균성 복막염 의심)은 즉시 응급실; 구토·설사로 탈수가 의심되면 이뇨제를 계속 복용하기 전에 주치의에게 연락
 * **spironolactone** <mark style="color:blue;">\[알닥톤]</mark> - 고칼륨혈증 위험이 있으므로 칼륨 보충제, 칼륨 함유 저나트륨 소금, NSAID를 임의로 사용하지 않음; 남성에서 유방이 커지거나 아프면 알리도록 안내
 * **특발성 부종증후군의 이뇨제 중단** - 심장·간·신장질환 등 지속 적응증이 없음을 확인한 뒤 계획에 따라 감량·중단하며, 임의로 중단하거나 다시 복용하지 않음
   * 중단 후 일시적으로 체중·부종이 증가할 수 있으므로 2\~4주간 체중·혈압·증상 관찰; 호흡곤란, 소변량 감소, 빠른 악화는 즉시 재평가

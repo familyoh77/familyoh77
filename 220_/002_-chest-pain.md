@@ -4,7 +4,7 @@
 
 * 흉통의 정의 : 가슴 통증뿐 아니라 가슴·어깨·팔·목·상복부·턱의 압박감, 조임, 무거움, 작열감을 포함
   * 고령자·당뇨병 환자에서는 흉통이 뚜렷하지 않을 수 있고 호흡곤란, 실신, 메스꺼움, 심한 피로감 등 협심증 동등 증상(anginal equivalents)이 두드러질 수 있음. 특히 75세 초과 환자에서 호흡곤란, 실신, 급성 섬망 또는 설명되지 않는 낙상이 있으면 ACS(acute coronary syndrome)를 고려
-  * 여성에서도 흉통은 ACS의 가장 흔한 증상이며 남성과 비슷한 빈도로 나타나지만, 오심, 호흡곤란, 피로 등의 동반 증상이 더 흔할 수 있으므로 이를 비심장성으로 오인하지 않도록 주의
+  * 여성에서도 흉통은 ACS의 가장 흔한 증상이며 남성과 비슷한 빈도로 나타나지만, 구역, 호흡곤란, 피로 등의 동반 증상이 더 흔할 수 있으므로 이를 비심장성으로 오인하지 않도록 주의
 * 흉통 환자 진단의 관건은 Red flags 및 ACS 등 응급 의뢰 필요 여부를 판단하는 것임
   * 심장 기원 가능성이 낮으면 다른 원인 감별
 * 흉통은 원인 가능성에 따라 '심장성', '심장성 가능', '비심장성'으로 기술함
@@ -319,8 +319,8 @@ flowchart TD
   * Levine's sign(증상을 묘사할 때 가슴 위에 주먹을 얹음)은 제한적인 보조 소견
     * Levine's sign : 특이도는 비교적 높은 편(78\~86%)이나 민감도가 매우 낮음(≤38%)이고 양성 예측도도 55%를 넘지 않음 - 있으면 허혈 가능성을 높이는 소견이지만, 없다고 해서 허혈을 배제할 수는 없음
 * **가능성 낮음** : 압박에 의해 재현됨, 예리한 느낌, 위치가 명확, 흉막 통증 느낌, 통증 부위 감염(연조직염, 대상포진 등), 왼쪽 유방 아래의 둔하고 지속되는 통증, 체위 변화에 영향받는 통증
-* 여성에서의 ACS 증상 : 여성에서도 흉통이 가장 흔하며, 오심·호흡곤란·피로 등의 동반 증상이 남성보다 더 흔할 수 있음. 아래 증상만 나타나더라도 전체 임상 맥락에 따라 ACS 가능성을 평가
-  * 어지럼증, 실신, 오심, 구토, 턱·등 통증, 호흡곤란, 견갑골 사이 통증, 두근거림, 피로
+* 여성에서의 ACS 증상 : 여성에서도 흉통이 가장 흔하며, 구역·호흡곤란·피로 등의 동반 증상이 남성보다 더 흔할 수 있음. 아래 증상만 나타나더라도 전체 임상 맥락에 따라 ACS 가능성을 평가
+  * 어지럼증, 실신, 구역, 구토, 턱·등 통증, 호흡곤란, 견갑골 사이 통증, 두근거림, 피로
 
 #### <mark style="color:$primary;">협심증을 시사하는 주요 증상 특징</mark>
 
@@ -336,7 +336,7 @@ flowchart TD
 
 * 병력 청취 시 아래 7가지 항목을 체계적으로 확인
 
-<table data-search="false"><thead><tr><th width="192">항목</th><th>허혈성 심질환을 시사하는 소견</th><th>허혈성 심질환 가능성이 낮은 소견</th></tr></thead><tbody><tr><td><strong>성상 (Nature)</strong></td><td>흉골하 불편감 (압박·무거움·조임·쥐어짜는 느낌·압박감·수축감)</td><td>흡기 시 악화되고 반듯이 누웠을 때 심해지는 예리한 통증 → 허혈성 질환보다 급성 심낭염 가능성 시사</td></tr><tr><td><strong>시작·기간 (Onset &#x26; Duration)</strong></td><td>수 분에 걸쳐 점차 강도가 증가</td><td>수 초 단위의 순간적 통증 → 허혈성 질환 가능성 낮음; 갑자기 최대 강도로 시작되는 찢어지는 흉통 (등·복부로 방사) → AAS 강력 시사</td></tr><tr><td><strong>위치·방사 (Location &#x26; Radiation)</strong></td><td>흉골하; 특징적 방사통 (좌측 팔·목·턱·상복부)</td><td>매우 국소적으로 한 점에 한정된 통증, 배꼽 아래로 방사되는 통증 → 심근 허혈 가능성 낮음</td></tr><tr><td><strong>중증도 (Severity)</strong></td><td>-</td><td>"생애 최악의 통증"이라고 표현되는 찢어지는 흉통, 특히 고혈압 환자·이첨판 대동맥판·대동맥 확장 병력자 → AAS 시사</td></tr><tr><td><strong>유발·악화 인자 (Precipitating factors)</strong></td><td>운동 또는 정신적 스트레스로 유발; 휴식 시 또는 최소 활동에서 발생하는 협심증 증상 → ACS 시사</td><td>자세 변화에 의한 흉통 → 대개 비허혈성 (근골격계)</td></tr><tr><td><strong>완화 인자 (Relieving factors)</strong></td><td>니트로글리세린 반응*</td><td>-</td></tr><tr><td><strong>동반 증상 (Associated symptoms)</strong></td><td>호흡곤란·두근거림·발한·어지럼증·실신 전조·상복부 통증·식사와 무관한 속쓰림·오심·구토; 당뇨·여성·고령 환자에서는 좌측 흉통·우측 흉통·찌르는 통증·인후부/복부 불편감이 나타날 수 있음</td><td>-</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="192">항목</th><th>허혈성 심질환을 시사하는 소견</th><th>허혈성 심질환 가능성이 낮은 소견</th></tr></thead><tbody><tr><td><strong>성상 (Nature)</strong></td><td>흉골하 불편감 (압박·무거움·조임·쥐어짜는 느낌·압박감·수축감)</td><td>흡기 시 악화되고 반듯이 누웠을 때 심해지는 예리한 통증 → 허혈성 질환보다 급성 심낭염 가능성 시사</td></tr><tr><td><strong>시작·기간 (Onset &#x26; Duration)</strong></td><td>수 분에 걸쳐 점차 강도가 증가</td><td>수 초 단위의 순간적 통증 → 허혈성 질환 가능성 낮음; 갑자기 최대 강도로 시작되는 찢어지는 흉통 (등·복부로 방사) → AAS 강력 시사</td></tr><tr><td><strong>위치·방사 (Location &#x26; Radiation)</strong></td><td>흉골하; 특징적 방사통 (좌측 팔·목·턱·상복부)</td><td>매우 국소적으로 한 점에 한정된 통증, 배꼽 아래로 방사되는 통증 → 심근 허혈 가능성 낮음</td></tr><tr><td><strong>중증도 (Severity)</strong></td><td>-</td><td>"생애 최악의 통증"이라고 표현되는 찢어지는 흉통, 특히 고혈압 환자·이첨판 대동맥판·대동맥 확장 병력자 → AAS 시사</td></tr><tr><td><strong>유발·악화 인자 (Precipitating factors)</strong></td><td>운동 또는 정신적 스트레스로 유발; 휴식 시 또는 최소 활동에서 발생하는 협심증 증상 → ACS 시사</td><td>자세 변화에 의한 흉통 → 대개 비허혈성 (근골격계)</td></tr><tr><td><strong>완화 인자 (Relieving factors)</strong></td><td>니트로글리세린 반응*</td><td>-</td></tr><tr><td><strong>동반 증상 (Associated symptoms)</strong></td><td>호흡곤란·두근거림·발한·어지럼증·실신 전조·상복부 통증·식사와 무관한 가슴쓰림·구역·구토; 당뇨·여성·고령 환자에서는 좌측 흉통·우측 흉통·찌르는 통증·인후부/복부 불편감이 나타날 수 있음</td><td>-</td></tr></tbody></table>
 
 > _\*진단 기준으로는 사용 불가 (식도 연축도 반응함)_
 
@@ -562,7 +562,7 @@ flowchart TD
 
 ### <mark style="color:orange;">주요 원인 비교</mark>
 
-<table data-search="false"><thead><tr><th width="120">구분</th><th width="200">심근허혈</th><th width="190">GERD</th><th>근골격</th></tr></thead><tbody><tr><td><strong>통증 성상</strong></td><td>압박감, 조임, 무거움</td><td>작열감(burning), 쓰림</td><td>쑤심, 찌름, 국소 통증</td></tr><tr><td><strong>위치</strong></td><td>흉골 뒤 (retrosternal)</td><td>흉골 뒤/상복부</td><td>국소 (손가락으로 짚음)</td></tr><tr><td><strong>방사</strong></td><td>팔, 턱, 등</td><td>드묾</td><td>대개 없음</td></tr><tr><td><strong>유발</strong></td><td>운동, 스트레스</td><td>식후, 눕기</td><td>움직임, 자세</td></tr><tr><td><strong>완화</strong></td><td>휴식, NTG</td><td>제산제, 직립</td><td>휴식, 자세 변경</td></tr><tr><td><strong>지속 시간</strong></td><td>수분~30분+</td><td>수분~수 시간</td><td>수 초~수 시간</td></tr><tr><td><strong>동반 증상</strong></td><td>발한, 호흡곤란, 오심</td><td>신물, 트림</td><td>압통, 근육통</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="120">구분</th><th width="200">심근허혈</th><th width="190">GERD</th><th>근골격</th></tr></thead><tbody><tr><td><strong>통증 성상</strong></td><td>압박감, 조임, 무거움</td><td>작열감(burning), 쓰림</td><td>쑤심, 찌름, 국소 통증</td></tr><tr><td><strong>위치</strong></td><td>흉골 뒤 (retrosternal)</td><td>흉골 뒤/상복부</td><td>국소 (손가락으로 짚음)</td></tr><tr><td><strong>방사</strong></td><td>팔, 턱, 등</td><td>드묾</td><td>대개 없음</td></tr><tr><td><strong>유발</strong></td><td>운동, 스트레스</td><td>식후, 눕기</td><td>움직임, 자세</td></tr><tr><td><strong>완화</strong></td><td>휴식, NTG</td><td>제산제, 직립</td><td>휴식, 자세 변경</td></tr><tr><td><strong>지속 시간</strong></td><td>수분~30분+</td><td>수분~수 시간</td><td>수 초~수 시간</td></tr><tr><td><strong>동반 증상</strong></td><td>발한, 호흡곤란, 구역</td><td>신물, 트림</td><td>압통, 근육통</td></tr></tbody></table>
 
 * 위 심근허혈 열은 주로 안정형 협심증의 양상이며, ACS는 휴식 시에도 발생하고 지속·반복될 수 있음
 * 작열감(burning)은 허혈에서도 나타날 수 있으며, 제산제·NTG 반응만으로 원인을 확정할 수 없음
@@ -578,7 +578,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">생명 위협 급성 흉통 감별</mark>
 
-<table><thead><tr><th width="144">질환</th><th width="172">통증/시작</th><th>주요 단서</th><th>초기 대응</th></tr></thead><tbody><tr><td><strong>ACS</strong></td><td>압박·조임·무거움; 수분에 걸쳐 증가 가능</td><td>팔·턱·등 방사, 발한, 오심, 호흡곤란; ECG 허혈 변화 또는 hs-cTn 동적 상승</td><td>즉각 조치 기준에 해당하면 즉시 이송. 외래 hs-cTn 결과를 기다리지 않으며 가능하면 이송 전 ECG를 시행. STEMI이면 재관류 가능 병원으로 직접 이송.<br/>즉시 이송 사유가 없고 현재 무통이며 시간·ECG 기준을 충족하면 연속 ECG·hs-cTn 평가 가능 병원으로 당일 직접 의뢰</td></tr><tr><td><strong>AAS</strong></td><td>갑자기 최대 강도; 찢어지거나 칼로 베는 듯한 통증</td><td>등·복부로 이동, pulse/BP 비대칭, 새 AR 잡음, 신경학적 결손</td><td>즉각 이송; 고위험이면 D-dimer로 CTA를 지연하지 않음</td></tr><tr><td><strong>Pulmonary embolism</strong></td><td>갑작스러운 pleuritic pain ± pressure</td><td>호흡곤란, 빈맥, 저산소, DVT 소견, 최근 수술·고정</td><td>혈역학 평가; 사전확률에 따라 PERC/D-dimer/CTPA 전략</td></tr><tr><td><strong>Tension pneumothorax</strong></td><td>갑작스러운 편측 pleuritic pain</td><td>심한 호흡곤란, 편측 호흡음 감소/소실, 저혈압; 기관 변위는 후기 소견</td><td>임상적으로 의심되면 즉시 감압 후 흉관 삽입으로 연결</td></tr><tr><td><strong>Cardiac tamponade</strong></td><td>흉통 또는 흉부 불편감 + 호흡곤란</td><td>저혈압·빈맥·JVP 상승, muffled heart sound, pulsus paradoxus, 심초음파 소견</td><td>즉각 응급 평가·이송; 혈역학적 불안정 시 긴급 배액 필요</td></tr><tr><td><strong>Esophageal rupture</strong></td><td>심한 구토/구역질 후 갑작스러운 흉통</td><td>피하기종, 호흡곤란, 발열/패혈증, 쇼크</td><td>금식, 즉각 응급 이송 및 외과적 평가</td></tr></tbody></table>
+<table><thead><tr><th width="144">질환</th><th width="172">통증/시작</th><th>주요 단서</th><th>초기 대응</th></tr></thead><tbody><tr><td><strong>ACS</strong></td><td>압박·조임·무거움; 수분에 걸쳐 증가 가능</td><td>팔·턱·등 방사, 발한, 구역, 호흡곤란; ECG 허혈 변화 또는 hs-cTn 동적 상승</td><td>즉각 조치 기준에 해당하면 즉시 이송. 외래 hs-cTn 결과를 기다리지 않으며 가능하면 이송 전 ECG를 시행. STEMI이면 재관류 가능 병원으로 직접 이송.<br/>즉시 이송 사유가 없고 현재 무통이며 시간·ECG 기준을 충족하면 연속 ECG·hs-cTn 평가 가능 병원으로 당일 직접 의뢰</td></tr><tr><td><strong>AAS</strong></td><td>갑자기 최대 강도; 찢어지거나 칼로 베는 듯한 통증</td><td>등·복부로 이동, pulse/BP 비대칭, 새 AR 잡음, 신경학적 결손</td><td>즉각 이송; 고위험이면 D-dimer로 CTA를 지연하지 않음</td></tr><tr><td><strong>Pulmonary embolism</strong></td><td>갑작스러운 pleuritic pain ± pressure</td><td>호흡곤란, 빈맥, 저산소, DVT 소견, 최근 수술·고정</td><td>혈역학 평가; 사전확률에 따라 PERC/D-dimer/CTPA 전략</td></tr><tr><td><strong>Tension pneumothorax</strong></td><td>갑작스러운 편측 pleuritic pain</td><td>심한 호흡곤란, 편측 호흡음 감소/소실, 저혈압; 기관 변위는 후기 소견</td><td>임상적으로 의심되면 즉시 감압 후 흉관 삽입으로 연결</td></tr><tr><td><strong>Cardiac tamponade</strong></td><td>흉통 또는 흉부 불편감 + 호흡곤란</td><td>저혈압·빈맥·JVP 상승, muffled heart sound, pulsus paradoxus, 심초음파 소견</td><td>즉각 응급 평가·이송; 혈역학적 불안정 시 긴급 배액 필요</td></tr><tr><td><strong>Esophageal rupture</strong></td><td>심한 구토/구역질 후 갑작스러운 흉통</td><td>피하기종, 호흡곤란, 발열/패혈증, 쇼크</td><td>금식, 즉각 응급 이송 및 외과적 평가</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">ACS 의심 시 처치</mark>
 
@@ -603,7 +603,7 @@ flowchart TD
   * 재관류 목표시간은 위 ECG 검사 참조
 
 {% hint style="warning" %}
-**코카인·메스암페타민 급성 중독이 동반된 흉통** : 다행감·빈맥·고혈압 등 급성 중독 징후가 있는 ACS 환자에서는 관상동맥 연축 악화 위험 때문에 β차단제를 투여하지 않음. Benzodiazepine 단독 또는 nitroglycerin 병용으로 고혈압·빈맥을 조절 <mark style="color:$info;">\[2014 AHA/ACC NSTE-ACS Guideline]</mark>. 급성 중독 징후가 없는 최근 사용력만 있는 경우는 일반 ACS 처치를 따름
+**코카인·메스암페타민 급성 중독이 동반된 흉통** : 다행감·빈맥·고혈압 등 급성 중독 징후가 있는 ACS 환자에서는 관상동맥 연축 악화 위험 때문에 β-차단제를 투여하지 않음. Benzodiazepine 단독 또는 nitroglycerin 병용으로 고혈압·빈맥을 조절 <mark style="color:$info;">\[2014 AHA/ACC NSTE-ACS Guideline]</mark>. 급성 중독 징후가 없는 최근 사용력만 있는 경우는 일반 ACS 처치를 따름
 {% endhint %}
 
 #### <mark style="color:$primary;">PE 의심 시 처치</mark>
@@ -619,7 +619,7 @@ flowchart TD
 #### <mark style="color:$primary;">대동맥 박리 의심 시 처치</mark>
 
 * 통증 조절 + 즉각 이송이 우선
-* 혈압·심박수 조절 : β차단제로 anti-impulse 치료
+* 혈압·심박수 조절 : β-차단제로 anti-impulse 치료
   * 목표 심박수 : HR 60\~80회/분 <mark style="color:$info;">\[2022 ACC/AHA]</mark>. 2024 ESC는 HR ≤60회/분 제시
   * 목표 수축기혈압 : SBP ＜120 ㎜Hg 또는 장기 관류를 유지하는 최저 혈압
   * Labetalol IV 또는 Esmolol IV - 혈역학적 모니터링이 가능한 응급환경에서 사용
@@ -642,27 +642,27 @@ flowchart TD
 
 > **처방례 1. ACS 의심 환자 중 즉시 이송 대상의 초기 처치**
 >
-> **즉시 응급 이송을 먼저 준비하고, 이송을 늦추지 않는 범위에서 초기 처치를 병행합니다.**
+> **즉시 응급 이송을 먼저 준비하고, 이송을 늦추지 않는 범위에서 초기 처치를 병행함.**
 >
 > ```
-> 바이엘아스피린정 500 ㎎ 0.5T 1회 씹어서 복용
+> 바이엘아스피린정 500 ㎎/T  ½T  1회  씹어서 복용
 >   ※ 비장용정 우선 사용 (저용량 장용정은 통째로 삼키면 흡수가 지연됨)
 > ```
 >
-> 약제 정보: [바이엘아스피린정 500 ㎎](https://www.health.kr/drug/A11A1380A0008)
+> 약제 정보: [<mark style="color:blue;">바이엘아스피린정 500 ㎎</mark>](https://www.health.kr/drug/A11A1380A0008)
 >
 > _✽ 아스피린 부하의 허가 외 사용 근거와 질산염의 제형별 허가·금기 사항은 위 `ACS 의심 시 처치` 참조_
 >
-> _✽ Aspirin 250 ㎎(500 ㎎ 비장용정 0.5T)은 권장 부하량 162\~325 ㎎ 범위에 해당함. 500 ㎎ 1정을 대체 부하량으로 안내하지 않으며, 분할·투여는 의료진이 확인함. 대동맥 박리 의심 또는 활동성 중대 출혈이 있으면 투여하지 않고 즉시 이송_
+> _✽ Aspirin 250 ㎎(500 ㎎ 비장용정 ½T)은 권장 부하량 162\~325 ㎎ 범위에 해당함. 500 ㎎ 1정을 대체 부하량으로 안내하지 않으며, 분할·투여는 의료진이 확인함. 대동맥 박리 의심 또는 활동성 중대 출혈이 있으면 투여하지 않고 즉시 이송_
 
 > **처방례 2. 응급 질환을 배제한 GERD 의심 흉통 (전형적 가슴쓰림·산 역류 동반 시)**
 >
 > ```
-> 넥시움정 20 ㎎ 1T qd 아침 식사 30~60분 전 (4주 후 재평가)
-> 알마겔에프현탁액 15 ㎖(1포) 식후 30분~1시간 및 취침 전 PRN; 1일 최대 4회
+> 넥시움정 20 ㎎/T  1T  qd  아침 식사 30~60분 전  (4주 후 재평가)
+> 알마겔에프현탁액 15 ㎖/P  1P  식후 30분~1시간 및 취침 전  필요시  (1일 최대 4회)
 > ```
 >
-> 약제 정보: [넥시움정 20 ㎎](https://www.health.kr/drug/A11AGGGGA5271) · [알마겔에프현탁액 15 ㎖/포](https://www.health.kr/drug/A11A0450A0468)
+> 약제 정보: [<mark style="color:blue;">넥시움정 20 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5271) · [<mark style="color:blue;">알마겔에프현탁액 15 ㎖/포</mark>](https://www.health.kr/drug/A11A0450A0468)
 >
 > _✽ 넥시움은 지속적인 산 분비 억제를 위한 약제이며, 알마겔에프는 가슴쓰림의 빠른 완화를 위해 필요시 병용하는 제산제임_
 >
@@ -675,11 +675,11 @@ flowchart TD
 > **처방례 3. 응급 질환을 배제한 근골격성 흉통**
 >
 > ```
-> 아나프록스정 275 ㎎ 초회 2T, 이후 1T q8h PRN
+> 아나프록스정 275 ㎎/T  초회 2T, 이후 1T  q8h  필요시
 > (초회량 포함 24시간 최대 4정; 3~5일 내 재평가)
 > ```
 >
-> 약제 정보: [아나프록스정 275 ㎎](https://www.health.kr/drug/A11ABBBBB2070)
+> 약제 정보: [<mark style="color:blue;">아나프록스정 275 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB2070)
 >
 > _✽ NSAID 사용이 적절한 환자의 단기 소염·진통 치료 예. 최소 유효 용량을 최단 기간 사용하며, 통증이 호전되면 중단_
 >
@@ -711,7 +711,7 @@ flowchart TD
 * \[2021 AHA/ACC] [Gulati M, et al. 2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain. Circulation. 2021;144(22):e368-e454.](https://doi.org/10.1161/CIR.0000000000001029) - 흉통 표현·초기 ECG·troponin 평가와 위험도별 진단 경로; 본문 그림·표 출처
 * \[2022 ACC ECDP] [Kontos MC, et al. 2022 ACC Expert Consensus Decision Pathway on the Evaluation and Disposition of Acute Chest Pain in the Emergency Department. J Am Coll Cardiol. 2022;80(20):1925-1960.](https://doi.org/10.1016/j.jacc.2022.08.750) - 단일 채혈 급성 심근경색 배제 조건과 검사법별 절단값(§5.4.1)
 * \[2025 ACC/AHA/ACEP/NAEMSP/SCAI ACS Guideline] [Rao SV, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes. Circulation. 2025;151(13):e771-e862.](https://doi.org/10.1161/CIR.0000000000001309) - ACS 의심·확진 시 항혈소판 치료, 재관류와 초기 처치 · 단일 hs-cTn을 사용하는 검증된 진료 경로에서 증상 시작 후 최소 3시간이 지난 시점에 채혈하는 근거
-* \[2014 AHA/ACC NSTE-ACS Guideline] [Amsterdam EA, et al. 2014 AHA/ACC Guideline for the Management of Patients With Non-ST-Elevation Acute Coronary Syndromes. Circulation. 2014;130(25):e344-e426.](https://doi.org/10.1161/CIR.0000000000000134) - 코카인·메스암페타민 관련 흉통의 β차단제 주의
+* \[2014 AHA/ACC NSTE-ACS Guideline] [Amsterdam EA, et al. 2014 AHA/ACC Guideline for the Management of Patients With Non-ST-Elevation Acute Coronary Syndromes. Circulation. 2014;130(25):e344-e426.](https://doi.org/10.1161/CIR.0000000000000134) - 코카인·메스암페타민 관련 흉통의 β-차단제 주의
 * [Byrne RA, et al. 2023 ESC Guidelines for the management of acute coronary syndromes. Eur Heart J. 2023;44(38):3720-3826.](https://doi.org/10.1093/eurheartj/ehad191) - hs-cTn 0/1h·0/2h 알고리듬과 observe zone 추가 채혈; 검사법별 절단값은 보충자료 Table S4
 * [Thygesen K, et al. Fourth Universal Definition of Myocardial Infarction (2018). Circulation. 2018;138(20):e618-e651.](https://doi.org/10.1161/CIR.0000000000000617) - 후벽 유도 V7\~V9의 ST 상승 판정 기준과 연령 예외
 * [Mills NL, et al. Fifth Universal Definition of Myocardial Infarction (2026). J Am Coll Cardiol. 2026;88(11):1314-1368.](https://doi.org/10.1016/j.jacc.2026.07.025) - 심근손상·심근경색의 정의, 일차성·이차성·시술 관련 MI 분류, 성별 특이 troponin 기준과 MINOCA 작업 진단

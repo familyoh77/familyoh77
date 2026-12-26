@@ -431,7 +431,7 @@ flowchart TD
 * 복합제 중에는 acetaminophen을 함유하고 있는 경우가 많으므로 성분표를 확인하고 이를 합산하여 복용량을 결정해야 함
 * 일반 성인의 허용 최대 4 g/d. 반복·장기 사용에서는 3 g/d 이하를 보수적으로 권장
   * 고령·쇠약·저체중·영양불량·지속적인 과음 등에서는 위험요인의 정도·체중·사용기간에 따라 감량; 고령 또는 신기능 저하만을 이유로 일률적인 2 g/d 상한을 적용하지 않음
-  * 간경변에서는 임상 지침상 통상 최대 2 g/d 범위로 제한. 단, 심한 간장애·심한 신장애는 수록 제품의 투여 금기이므로 감량 사용과 구분 <mark style="color:$info;">\[AASLD 2022]</mark>
+  * 간경변증에서는 임상 지침상 통상 최대 2 g/d 범위로 제한. 단, 심한 간장애·심한 신장애는 수록 제품의 투여 금기이므로 감량 사용과 구분 <mark style="color:$info;">\[AASLD 2022]</mark>
 * 속방형 : 500 ㎎ q4\~6h PRN 또는 1,000 ㎎ q6h PRN
   * 제품 허가 용법 : 만 12세 이상에서 필요시 1회 1\~2정, 4\~6시간 간격으로 1일 3\~4회, 1일 최대 8정(4 g) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>(500 ㎎)
 * 서방형 : 12세 이상에서 650 ㎎ × 2정 q8h PRN; 24시간 최대 6정(3,900 ㎎) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀8시간이알</mark>](https://health.kr/drug/2022020300026)<mark style="color:blue;">]</mark>
@@ -464,7 +464,7 @@ flowchart TD
 * 부루펜의 주요 금기 : 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, aspirin/NSAID 과민반응 또는 그 병력, 심한 신·간·심장기능 장애 등 (☞ [통증](001_-pain.md))
   * 시럽 등 다른 품목은 금기 항목이 다를 수 있으므로 해당 제품의 허가사항을 적용
 * 신기능 주의
-  * 탈수·섭취 저하, 신장질환 또는 심부전이 있으면 급성 신손상 위험에 주의하고 acetaminophen 등 대안을 우선 고려
+  * 탈수·섭취 저하, 신장질환 또는 심부전이 있으면 급성콩팥손상 위험에 주의하고 acetaminophen 등 대안을 우선 고려
   * eGFR ＜30 ㎖/min/1.73㎡에서는 전신 NSAID를 원칙적으로 피함(심한 신장애 금기)
 * 수두 : 침습성 A군 연쇄구균 피부·연조직 감염과의 연관성이 보고되어 ibuprofen 사용을 피함
 * 임신 : 20주 이후에는 태아 신기능 저하·양수과소증 위험 때문에 원칙적으로 회피하며, 부루펜은 임신 말기 3개월 투여 금기
@@ -480,7 +480,7 @@ flowchart TD
   * 7\~10세 : 1회 150\~200 ㎎(7.5\~10 ㎖); 최대 800 ㎎(40 ㎖)/d
   * 11\~14세 : 1회 200\~250 ㎎(10\~12.5 ㎖); 최대 1,000 ㎎(50 ㎖)/d
   * 허가 용량표는 1세부터 제시하며, 만 ＜2세는 투여 전 의사와 상담하도록 명시
-* 체중으로 계산한 1회량과 1일 총량이 연령별 상한을 넘지 않는지 확인
+* 체중으로 계산한 1회량과 1일 총량이 제품의 권장용량과 1일 최대용량을 벗어나지 않는지 확인
 
 #### <mark style="color:$primary;">Dexibuprofen</mark>
 
@@ -511,11 +511,11 @@ flowchart TD
 > **처방례 1. 간독성 위험요인이 없는 성인의 단기 감염성 발열 - acetaminophen 서방정**
 >
 > ```
-> 타이레놀8시간이알서방정 650 ㎎/T 2T q8h PRN, 24시간 최대 6T(3,900 ㎎)
+> 타이레놀8시간이알서방정 650 ㎎/T  2T  q8h  필요시  (24시간 최대 6T(3,900 ㎎))
 > ※ 반드시 통째로 삼키고 씹거나 쪼개지 말 것; 효과가 늦게 느껴져도 추가 복용하지 않음
 > ```
 >
-> 약제 정보: [타이레놀8시간이알서방정·650 ㎎](https://health.kr/drug/2022020300026)
+> 약제 정보: [<mark style="color:blue;">타이레놀8시간이알서방정 650 ㎎</mark>](https://health.kr/drug/2022020300026)
 >
 > _✽ 불편감(distress)이 있을 때만 사용하며 다음 복용까지 최소 8시간 간격을 둠. 다른 acetaminophen 함유 제품을 추가하지 않음; 이 서방정의 24시간 상한은 6정(3,900 ㎎)_
 >
@@ -524,16 +524,16 @@ flowchart TD
 > **처방례 2. 소아 발열 (5\~6세, 체중 20 ㎏ 기준) - acetaminophen 또는 ibuprofen**
 >
 > ```
-> 세토펜현탁액 32 ㎎/㎖ 7.5 ㎖ (240 ㎎, 12 ㎎/㎏) q4~6h PRN, 이 처방례에서는 1일 최대 4회
+> 세토펜현탁액 32 ㎎/㎖  7.5 ㎖(240 ㎎, 12 ㎎/㎏)  q4~6h  필요시  (이 처방례에서는 1일 최대 4회)
 > 또는
-> 어린이부루펜시럽 20 ㎎/㎖ 7 ㎖ (140 ㎎, 약 7 ㎎/㎏) q6~8h PRN, 1일 최대 4회
+> 어린이부루펜시럽 20 ㎎/㎖  7 ㎖(140 ㎎, 약 7 ㎎/㎏)  q6~8h  필요시  (1일 최대 4회)
 > ```
 >
-> 약제 정보: [세토펜현탁액·32 ㎎/㎖](https://www.health.kr/drug/A11A0610B0025) · [어린이부루펜시럽·20 ㎎/㎖](https://health.kr/drug/2019101800001)
+> 약제 정보: [<mark style="color:blue;">세토펜현탁액 32 ㎎/㎖</mark>](https://www.health.kr/drug/A11A0610B0025) · [<mark style="color:blue;">어린이부루펜시럽 20 ㎎/㎖</mark>](https://health.kr/drug/2019101800001)
 >
 > _✽ 두 약 중 하나를 선택하여 사용하며, 동시 투여는 하지 않음; 한 약제로 불편감이 충분히 완화되지 않을 때만 다른 약제로 변경을 고려하고, routine 교대 투여는 권장하지 않음_
 >
-> _✽ acetaminophen 10\~15 ㎎/㎏ q4\~6h(1일 최대 5회, 75 ㎎/㎏/d), ibuprofen 5\~10 ㎎/㎏ q6\~8h(최대 40 ㎎/㎏/d) 범위 내에서 제품 농도·체중에 맞게 조정하되 해당 제품의 연령별 허가 상한도 구분하여 적용; acetaminophen의 체중 계산량이 성인 1회량·1일 최대량을 넘지 않도록 함; 탈수·섭취 저하 또는 신장질환이 있으면 ibuprofen은 급성 신손상 위험에 주의_
+> _✽ acetaminophen 10\~15 ㎎/㎏ q4\~6h(1일 최대 5회, 75 ㎎/㎏/d), ibuprofen 5\~10 ㎎/㎏ q6\~8h(최대 40 ㎎/㎏/d) 범위 내에서 제품 농도·체중에 맞게 조정하되 해당 제품의 연령·체중별 권장용량과 1일 최대용량을 확인하여 적용; acetaminophen의 체중 계산량이 성인 1회량·1일 최대량을 넘지 않도록 함; 탈수·섭취 저하 또는 신장질환이 있으면 ibuprofen은 급성콩팥손상 위험에 주의_
 >
 > _✽ 뎅기열이 의심되거나 배제되지 않은 여행 후 발열에는 출혈 위험 때문에 ibuprofen 대신 acetaminophen을 우선 사용_
 
@@ -545,7 +545,7 @@ flowchart TD
   * fentanyl·buprenorphine 패취 사용 중 열이 나면 연락하고, 부착 부위에 온찜질·전기장판 등 직접적인 열을 가하지 않음
 * **acetaminophen 속방형** <mark style="color:blue;">\[타이레놀]</mark> - 성인 1회 500 ㎎ 4\~6시간 간격 또는 1,000 ㎎ 6시간 간격; 모든 함유 제품을 합산하여 4 g/d 이하, 반복·장기 사용은 3 g/d 이하 권장; 식사와 무관하게 복용 가능
   * 타이레놀정 500 ㎎은 필요시 1회 1\~2정을 4\~6시간 간격으로, 1일 4회·총 8정 이하; 지시 없이 열 때문에 3일 이상 계속 복용하지 않음
-  * 쇠약·저체중·영양불량·지속적 과음은 감량, 간경변은 통상 2 g/d 이하; 심한 간장애·신장애는 투여 금기(감량하여 복용하지 않음)
+  * 쇠약·저체중·영양불량·지속적 과음은 감량, 간경변증은 통상 2 g/d 이하; 심한 간장애·신장애는 투여 금기(감량하여 복용하지 않음)
   * 감기약·두통약·수면제, <mark style="color:blue;">\[울트라셋]</mark>·<mark style="color:blue;">\[마이폴]</mark> 등과의 성분 중복 확인; 마이폴은 ibuprofen·codeine도 함유하므로 ibuprofen을 추가하지 않고 어린이에게 임의로 먹이지 않음
   * 과량 복용했거나 총량을 알 수 없으면 증상이 없어도 즉시 의료기관에 연락하거나 응급실 방문
   * 술을 마신 상태에서는 복용하지 않으며, 매일 3잔 이상 음주자는 복용 전 상의; 삼환계 항우울제(<mark style="color:blue;">\[에트라빌]</mark> 등)·바르비탈계 복용, aspirin 천식 병력 확인; warfarin 복용자가 수일 이상 규칙적으로 복용하면 INR 확인
@@ -590,7 +590,7 @@ flowchart TD
 * [NICE. Neutropenic sepsis: prevention and management in people with cancer. CG151. 2012.](https://www.nice.org.uk/guidance/cg151/chapter/recommendations) - 항암 치료 중 호중구감소성 패혈증이 의심될 때의 즉시 의뢰와 치료
 * [Wright WF, et al. State-of-the-Art Review: Contemporary Ambulatory Approach to Adult Fever of Unknown Origin. Clin Infect Dis. 2026;82(6):909-926.](https://doi.org/10.1093/cid/ciag158) - 성인 외래 불명열의 단계별 평가와 임상 단서에 따른 추가 검사
 * [Barletta JF, et al. Society of Critical Care Medicine guidelines for the treatment of heat stroke. Crit Care Med. 2025;53(2):e490-e500.](https://sccm.org/clinical-resources/guidelines/guidelines/guideline-for-the-treatment-of-heat-stroke) - 열사병의 적극적 냉각·초기 치료; 감염성 발열의 해열과 구분
-* [Rogal SS, et al. AASLD Practice Guidance: Palliative care and symptom-based management in decompensated cirrhosis. Hepatology. 2022;76(3):819-853.](https://doi.org/10.1002/hep.32378) - 간경변에서 acetaminophen의 통상 최대 2 g/d 사용; 수록 제품의 심한 간장애 금기와 구분
+* [Rogal SS, et al. AASLD Practice Guidance: Palliative care and symptom-based management in decompensated cirrhosis. Hepatology. 2022;76(3):819-853.](https://doi.org/10.1002/hep.32378) - 간경변증에서 acetaminophen의 통상 최대 2 g/d 사용; 수록 제품의 심한 간장애 금기와 구분
 * [Zhang Q, et al. Interaction between acetaminophen and warfarin in adults receiving long-term oral anticoagulants: a randomized controlled trial. Eur J Clin Pharmacol. 2011;67(3):309-314.](https://doi.org/10.1007/s00228-010-0975-2) - acetaminophen 2\~3 g/d 반복 투여에 따른 INR 상승과 모니터링
 * [U.S. Food and Drug Administration. FDA recommends avoiding use of NSAIDs in pregnancy at 20 weeks or later because they can result in low amniotic fluid.](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic) - 임신 20주 이후 태아 신기능·양수과소증 위험; 수록 제품의 임신 후기 금기와 구분
 * [U.S. Food and Drug Administration. Concomitant Use of Ibuprofen and Aspirin: Potential for Attenuation of the Anti-Platelet Effect of Aspirin. 2006.](https://www.fda.gov/media/76636/download) - 속방형 aspirin 81 ㎎과 ibuprofen 400 ㎎의 투약 간격 자료 및 장용·반복 투여의 한계
@@ -625,7 +625,7 @@ flowchart TD
 
 <table><thead><tr><th>해열제(제품 농도)</th><th>복용 간격</th><th>1일 최대 횟수·용량</th></tr></thead><tbody><tr><td>아세트아미노펜(세토펜현탁액 32 ㎎/㎖)</td><td>4~6시간</td><td>5회, 75 ㎎/㎏</td></tr><tr><td>이부프로펜(어린이부루펜시럽 20 ㎎/㎖)</td><td>6~8시간</td><td>4회, 40 ㎎/㎏</td></tr><tr><td>덱시부프로펜(맥시부펜시럽 12 ㎎/㎖)</td><td>4~6시간</td><td>4회, 28 ㎎/㎏</td></tr></tbody></table>
 
-* 위 표는 체중 기준 상한이며, 제품별 연령·체중별 상한과 처방 용량을 넘지 마십시오. 이부프로펜·덱시부프로펜은 생후 6개월 미만에게 임의로 먹이지 마십시오.
+* 위 표는 체중 기준 1일 최대량이며, 제품의 연령·체중별 권장용량과 처방 용량을 지키십시오. 이부프로펜·덱시부프로펜은 생후 6개월 미만에게 임의로 먹이지 마십시오.
 
 #### <mark style="color:$primary;">해열제를 복용할 때 주의하세요</mark>
 

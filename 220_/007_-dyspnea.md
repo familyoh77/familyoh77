@@ -125,8 +125,8 @@ SpO₂는 절대값 단독보다 평소 기저치 대비 저하, 측정 신뢰�
 * 항암 치료 관련 : 면역관문억제제 관련 폐렴(immune checkpoint inhibitor-associated pneumonitis), bleomycin 등에 의한 폐독성
 * ticagrelor : 투약 초기 호흡곤란이 흔하며(PLATO에서 약 14%) 대개 경도·일시적임
 * 기관지경련 유발 약물
-  * β차단제 : 특히 비선택적 β차단제(점안제 포함)는 천식·COPD를 악화시킬 수 있음
-    * COPD의 경우 심혈관 적응증이 있는 심장선택적 β차단제까지 일률적으로 회피하지 않음
+  * β-차단제 : 특히 비선택적 β-차단제(점안제 포함)는 천식·COPD를 악화시킬 수 있음
+    * COPD의 경우 심혈관 적응증이 있는 심장선택적 β-차단제까지 일률적으로 회피하지 않음
   * aspirin·NSAID : AERD(aspirin-exacerbated respiratory disease) 환자에서 기관지경련을 유발할 수 있음
 
 ## <mark style="color:green;">진단</mark>
@@ -317,7 +317,7 @@ SpO₂는 절대값 단독보다 평소 기저치 대비 저하, 측정 신뢰�
 
 #### <mark style="color:$primary;">약물 복용력</mark>
 
-* SGLT2 억제제 복용 중 호흡곤란, 복통·오심 또는 Kussmaul 호흡 → euglycemic DKA 의심
+* SGLT2 억제제 복용 중 호흡곤란, 복통·구역 또는 Kussmaul 호흡 → euglycemic DKA 의심
   * 혈중 β-hydroxybutyrate를 우선 측정하고 산증 여부를 평가
   * 소변 케톤 음성만으로 배제하지 않음
   * DKA 의심 시 SGLT2 억제제를 중단하고 즉시 응급 평가
@@ -536,13 +536,13 @@ flowchart TD
 > **처방례 1. 기존 협심증의 전형적 발작 - 기존 처방 또는 의료진 평가에 따른 설하 투여**
 >
 > ```
-> 명문니트로글리세린설하정 0.6 ㎎ 1정 설하
+> 명문니트로글리세린설하정 0.6 ㎎/T  1T  설하
 > ※ 새로 발생하거나 평소와 다른 흉통·호흡곤란이면 즉시 119 호출; 약효를 기다리며 이송을 지연하지 않음
 > ※ 기존 협심증의 전형적 발작에서 1회 투여 후 5분 내 완전 호전이 없으면 119 호출
 > ※ (기존 협심증의 전형적 발작에 한해) 혈압·금기를 확인하고, 구급대 도착을 기다리는 동안 5분 간격으로 총 3회까지 투여 가능
 > ```
 >
-> 약제 정보: <mark style="color:blue;">\[</mark>[<mark style="color:blue;">명문니트로글리세린설하정</mark>](https://www.health.kr/drug/A11ABBBBB0474)<mark style="color:blue;">]</mark> 0.6 ㎎
+> 약제 정보: [<mark style="color:blue;">명문니트로글리세린설하정 0.6 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB0474)
 >
 > _✽ **금기·주의 :** 저혈압·쇼크, 녹내장, 중증 빈혈, 두부외상·뇌출혈, 질산염제제 과민반응, 최근 PDE5 억제제 사용(avanafil 12시간, sildenafil·vardenafil 24시간, tadalafil 48시간 이내; udenafil·mirodenafil 등도 병용 금기), riociguat 병용. 명문니트로글리세린설하정은 허가사항상 급성 심근경색이 금기이므로, ACS가 의심되면 이 처방례를 적용하지 않고 119 이송과 응급 진료 지침에 따름_
 >
@@ -554,18 +554,19 @@ flowchart TD
 > ▶천식 악화 - 벤토린에보할러 100 ㎍/분무, MDI + spacer
 > 경증: 4분무, 필요하면 30~60분 뒤 1회 반복
 > 중등도: 4~6분무, 필요하면 20~30분 간격으로 초기 총 3회까지
-> 중증·생명위협: 즉시 이송 준비, 6~10분무 또는 벤토린네뷸 2.5 ㎎/2.5 ㎖ 2앰플(salbutamol 5 ㎎) nebulizer
+> 중증·생명위협: 즉시 이송 준비, 6~10분무 또는 벤토린네뷸 2.5 ㎎/2.5 ㎖  2앰플(salbutamol 5 ㎎)  nebulizer
 > ※ 중증은 필요하면 20~30분 간격으로 반복하며 지속 감시
-> ipratropium 병용 시: 아트로벤트흡입액유디비 0.5 ㎎/2 ㎖ 1바이알 nebulizer (성인)
+> ipratropium 병용 시: 아트로벤트흡입액유디비 0.5 ㎎/2 ㎖  1바이알  nebulizer (성인)
 > ※ 중증 악화에서는 병용, 중등도 악화 또는 초기 SABA 반응 불충분 시 추가 고려
 > ※ ipratropium의 반복 투여는 반응·응급 진료 지침 및 제품별 용법에 따름
 >
 > ▶COPD 악화 - SABA ± SAMA를 중증도·반응에 따라 조절
-> ipratropium 병용 시: 아트로벤트흡입액유디비 0.5 ㎎/2 ㎖ 1바이알 nebulizer
+> 벤토린네뷸 2.5 ㎎/2.5 ㎖  1~2앰플(salbutamol 2.5~5 ㎎)  nebulizer
+> ipratropium 병용 시: 아트로벤트흡입액유디비 0.5 ㎎/2 ㎖  1바이알  nebulizer
 > ※ salbutamol과 병용하며, 반복 투여는 중증도·반응 및 해당 치료 경로에 따라 결정
 > ```
 >
-> 약제 정보: <mark style="color:blue;">\[</mark>[<mark style="color:blue;">벤토린에보할러</mark>](https://www.health.kr/drug/A11ABBBBB1232)<mark style="color:blue;">]</mark> 100 ㎍/분무 · <mark style="color:blue;">\[</mark>[<mark style="color:blue;">벤토린네뷸</mark>](https://www.health.kr/drug/A11ABBBBB1231)<mark style="color:blue;">]</mark> 2.5 ㎎/2.5 ㎖ · <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아트로벤트흡입액유디비</mark>](https://www.health.kr/drug/A11ABBBBB1384)<mark style="color:blue;">]</mark> 0.5 ㎎/2 ㎖
+> 약제 정보: [<mark style="color:blue;">벤토린에보할러 100 ㎍/분무</mark>](https://www.health.kr/drug/A11ABBBBB1232) · [<mark style="color:blue;">벤토린네뷸 2.5 ㎎/2.5 ㎖</mark>](https://www.health.kr/drug/A11ABBBBB1231) · [<mark style="color:blue;">아트로벤트흡입액유디비 0.5 ㎎/2 ㎖</mark>](https://www.health.kr/drug/A11ABBBBB1384)
 >
 > _✽ **흡입 용량·방법 :** 천식의 salbutamol 반복 흡입량은 GINA 2026의 의료진 감시하 급성 악화 치료 예시이며, ipratropium 네뷸라이저 성인 용량은 BTS/SIGN에 근거함 (<mark style="color:blue;">벤토린</mark> 제품의 통상 자가 사용량과 구분함). salbutamol pMDI는 매 분무 직전에 흔들고, spacer로 한 번에 1분무씩 흡입한 뒤 다음 분무를 시행. 네뷸라이저가 필요한 중증 상황이라면 해당 제형·용량으로 대체_
 >
@@ -576,10 +577,12 @@ flowchart TD
 > **처방례 3. 아나필락시스 의심(상기도 폐쇄 증상 동반)**
 >
 > ```
-> 에피네프린(1 ㎎/㎖) 0.01 ㎎/㎏ IM, 성인 최대 0.5 ㎎/회 대퇴 외측 근육주사, 즉시
-> ※ 투여 즉시 119 호출(호전 여부를 기다리지 않음)
-> ※ 5분 후에도 기도·호흡·순환 문제가 지속되면 반복 투여
+> 대한에피네프린주사액 1 ㎎/㎖  0.01 ㎎/㎏(0.01 ㎖/㎏)  대퇴부 전외측 IM  즉시  (성인 1회 최대 0.5 ㎎(0.5 ㎖))
 > ```
+>
+> 약제 정보: [<mark style="color:blue;">대한에피네프린주사액 1 ㎎/㎖</mark>](https://www.health.kr/drug/A11ABBBBB2756)
+>
+> _✽ 투여 즉시 119를 호출하며 호전 여부를 기다리지 않음. 5분 후에도 기도·호흡·순환 문제가 지속되면 반복 투여함_
 >
 > _✽ **자동주사기·진단상 주의 :** 자동주사기 사용 시 제품별 허가 체중 구간에 따라 용량 선택(0.15 ㎎ 또는 0.3 ㎎ 등); 피부 증상(두드러기 등)이 없어도 아나필락시스를 배제하지 않음_
 >
