@@ -5,7 +5,7 @@
 * 이 챕터는 개별 약물군의 적응증·용량이 아니라, **여러 질환·약물 챕터를 가로지르는 고위험 상호작용**을 처방 시점에 빠르게 확인하기 위한 참조 목록임
 * CYP3A는 임상에서 사용되는 다수 약물의 대사에 관여하며, 강력한 억제제 또는 유도제를 추가·중단할 때 임상적으로 중요한 상호작용이 발생할 수 있음
 * 대사효소 억제는 기질 약물 또는 활성 대사체의 노출을 변화시켜 **독성을 증가**시키거나 **치료 효과를 감소**시킬 수 있음
-  * 활성 대사체가 필요한 전구약물에서는 효소 억제로 오히려 효과가 감소할 수 있음 — CYP2D6 억제 → codeine·tramadol 진통 효과 감소, tamoxifen 활성화 감소; CYP2C19 억제 → clopidogrel 활성화 감소
+  * 활성 대사체가 필요한 전구약물에서는 효소 억제로 오히려 효과가 감소할 수 있음 - CYP2D6 억제 → codeine·tramadol 진통 효과 감소, tamoxifen 활성화 감소; CYP2C19 억제 → clopidogrel 활성화 감소
 * 제품명은 예시이며 함량·제형·유통 상태를 확인함. **처방 시 최신 품목정보/급여기준 조회**; 병용금기·회피·용량 조절·감시를 구분하고 국내 허가사항과 DUR을 함께 확인함
 * 효소 유도는 투여 즉시가 아니라 수일에 걸쳐 발현하며, 유도제 중단 후에도 일정 기간 지속할 수 있으므로 **병용 시작뿐 아니라 중단 시에도** 기질 약물의 효과와 독성을 재평가해야 함
 
@@ -80,16 +80,16 @@ flowchart TD
 <tr><td>opioid + benzodiazepine/Z-drug/가바펜티노이드</td><td>호흡억제, 과도한 진정</td><td>고령, 호흡기질환, 다른 중추신경 억제제 병용</td><td>병용 최소화; 불가피 시 최소 유효용량·모니터링</td></tr>
 <tr><td>QT 연장 약물의 중복</td><td>Torsades de pointes</td><td>저칼륨·저마그네슘혈증, 서맥, 구조적 심질환</td><td>중복 처방 회피; 전해질 교정, 필요시 ECG 확인</td></tr>
 <tr><td>MAO 억제제·linezolid·정맥 methylene blue + serotonergic 약물(SSRI/SNRI/tramadol 등)</td><td>세로토닌 증후군</td><td>-</td><td>통상 회피·금기 및 약물별 휴약기간 확인. Linezolid·정맥 methylene blue가 응급으로 필요하면 대체 가능성·감염 위험을 평가하고 serotonergic 약물 중단과 감시를 전문진료와 결정</td></tr>
-<tr><td>ACE 억제제/ARB + 이뇨제 + NSAID (triple whammy)</td><td>급성 신손상</td><td>탈수, 고령, 기존 신기능 저하</td><td>가능한 한 회피; 불가피 시 체액 상태에 맞춘 탈수 예방과 creatinine·K 추적; 심부전·신부전 환자에게 일률적으로 음료량을 늘리지 않음</td></tr>
+<tr><td>ACE 억제제/ARB + 이뇨제 + NSAID (triple whammy)</td><td>급성콩팥손상</td><td>탈수, 고령, 기존 신기능 저하</td><td>가능한 한 회피; 불가피 시 체액 상태에 맞춘 탈수 예방과 creatinine·K 추적; 심부전·신부전 환자에게 일률적으로 음료량을 늘리지 않음</td></tr>
 <tr><td>RAAS 억제제/MRA + 칼륨제제·칼륨 대체소금·trimethoprim</td><td>고칼륨혈증</td><td>신기능 저하</td><td>병용 시 혈중 K 모니터링</td></tr>
-<tr><td>β차단제 + verapamil/diltiazem</td><td>서맥, 방실차단, 심부전 악화</td><td>기존 전도장애·심부전</td><td>서맥·전도장애 또는 HFrEF에서는 회피; 선택적 적응증으로 불가피하면 심장 전문진료와 ECG·심박수·혈압 추적</td></tr>
+<tr><td>β-차단제 + verapamil/diltiazem</td><td>서맥, 방실차단, 심부전 악화</td><td>기존 전도장애·심부전</td><td>서맥·전도장애 또는 HFrEF에서는 회피; 선택적 적응증으로 불가피하면 심장 전문진료와 ECG·심박수·혈압 추적</td></tr>
 <tr><td>Warfarin + TMP/SMX·metronidazole·azole 항진균제 등</td><td>INR 상승·출혈; rifampicin 등 유도제는 INR 저하 가능</td><td>감염·섭취 저하·다약제</td><td>추가·중단 시 INR를 조기에 재확인하고 이후 안정될 때까지 추적; 조정 시점·용량은 환자별 결정</td></tr>
 <tr><td>항응고제/항혈소판제 + NSAID, 또는 불필요한 항혈전제 중복</td><td>위장관·기타 출혈</td><td>고령, 궤양 병력, CKD</td><td>중복 적응증과 기간을 확인하고 NSAID 회피·대체; PPI가 모든 출혈 위험을 없애지는 않음</td></tr>
 <tr><td>ACE 억제제 + sacubitril/valsartan</td><td>혈관부종</td><td>이전 ACE 억제제 관련 혈관부종</td><td>병용금기; 양방향 전환 시 최소 36시간 간격. Sacubitril/valsartan에는 ARB가 포함되므로 별도 ARB도 중복하지 않음</td></tr>
-<tr><td>Cholinesterase 억제제(donepezil 등) + β차단제/verapamil·diltiazem/digoxin 등</td><td>서맥·방실차단·실신</td><td>고령, 기존 전도장애, 원인 불명 낙상·실신</td><td>일률적 병용금기로 취급하지 않고 적응증·기저 맥박·전도장애와 병용약을 검토. 시작·증량 시 맥박·증상을 추적하고 위험요인이나 증상이 있으면 ECG 확인; 실신·심한 서맥은 Red Flags에 따라 평가. 033·215장 참조</td></tr>
+<tr><td>Cholinesterase 억제제(donepezil 등) + β-차단제/verapamil·diltiazem/digoxin 등</td><td>서맥·방실차단·실신</td><td>고령, 기존 전도장애, 원인 불명 낙상·실신</td><td>일률적 병용금기로 취급하지 않고 적응증·기저 맥박·전도장애와 병용약을 검토. 시작·증량 시 맥박·증상을 추적하고 위험요인이나 증상이 있으면 ECG 확인; 실신·심한 서맥은 Red Flags에 따라 평가. 033·215장 참조</td></tr>
 <tr><td>Digoxin + amiodarone·verapamil 등 P-gp 억제제</td><td>Digoxin 노출 증가·서맥·부정맥</td><td>CKD, 고령, 저칼륨혈증</td><td>감량 필요성 검토, ECG·신기능·K 및 적절한 시점의 혈중농도 추적</td></tr>
 <tr><td>Nirmatrelvir/ritonavir + clopidogrel 또는 ticagrelor</td><td>Clopidogrel 활성 대사체 감소에 따른 항혈소판 효과 저하; ticagrelor 노출 증가에 따른 출혈</td><td>최근 관상동맥 스텐트·급성관상동맥증후군</td><td>국내 DUR 병용금기이며 허가사항에서도 병용 회피를 안내함. 항혈소판제를 임의 중단하지 않으며 항바이러스제 대체 또는 항혈소판 전략을 관련 전문진료와 결정</td></tr>
-<tr><td>강력한 CYP3A 억제제(ritonavir 등) + 전신 tacrolimus/cyclosporine 또는 sirolimus/everolimus</td><td>면역억제제 독성, 신손상·신경독성</td><td>장기이식, 신기능 저하; 단기간 항바이러스 치료에서도 발생 가능</td><td>팍스로비드와 이 면역억제제들은 국내 DUR 병용금기이므로 대체 항바이러스 치료를 우선 검토함. 허가사항의 농도 감시하 병용 문구를 외래 임의 병용의 근거로 삼지 않음. 예외적 치료가 불가피하면 이식 전문진료에서 국내 기준을 확인하고 치료 중·종료 후 보류·감량·재개와 빈번한 혈중농도 추적을 직접 관리함</td></tr>
+<tr><td>강력한 CYP3A 억제제(ritonavir 등) + 전신 tacrolimus/cyclosporine 또는 sirolimus/everolimus</td><td>면역억제제 독성, 콩팥손상·신경독성</td><td>장기이식, 신기능 저하; 단기간 항바이러스 치료에서도 발생 가능</td><td>팍스로비드와 이 면역억제제들은 국내 DUR 병용금기이므로 대체 항바이러스 치료를 우선 검토함. 허가사항의 농도 감시하 병용 문구를 외래 임의 병용의 근거로 삼지 않음. 예외적 치료가 불가피하면 이식 전문진료에서 국내 기준을 확인하고 치료 중·종료 후 보류·감량·재개와 빈번한 혈중농도 추적을 직접 관리함</td></tr>
 <tr><td>Ritonavir 등 강력한 CYP3A 억제제 + fluticasone/budesonide/triamcinolone 등</td><td>의인성 쿠싱증후군·부신억제</td><td>흡입·비강·주사 등 투여경로도 포함; 반복·장기 노출</td><td>투여경로와 누적 노출을 확인하고 적응증에 맞는 대체 스테로이드 등을 검토. 단기간 팍스로비드 병용의 위험은 상대적으로 낮지만, 국소 투여라는 이유만으로 상호작용을 배제하지 않음</td></tr>
 <tr><td>Azathioprine/6-mercaptopurine + allopurinol 또는 febuxostat</td><td>심한 골수억제·감염</td><td>Thiopurine 대사능 저하, 신기능 저하</td><td>Febuxostat 병용은 국내 DUR 병용금기. Allopurinol 병용은 전문진료에서 thiopurine을 크게 감량하고 CBC 등 추적을 전제로 결정; 이뮤란정 허가사항은 상용량의 1/4로 감량하도록 함. 이 수치를 다른 제품에 자동 적용하지 않음</td></tr>
 <tr><td>Valproate + carbapenem(meropenem, ertapenem 등)</td><td>Valproate 농도 급감·발작 조절 소실</td><td>기존 뇌전증; 정주 valproate도 해당</td><td>병용 회피하고 대체 항균제를 우선 검토. 농도 측정이나 valproate 증량만으로 보정하기 어려움; carbapenem이 필수이면 신경과·감염 전문진료와 대체/추가 항발작약 및 종료 후 관리 계획을 결정</td></tr>
@@ -105,7 +105,7 @@ flowchart TD
 
 ***
 
-## <mark style="color:green;">CYP3A 억제제·유도제</mark>
+## <mark style="color:green;">CYP3A 억제제·유도제</mark> <a href="#cyp3a" id="cyp3a"></a>
 
 ### <mark style="color:orange;">강력한 억제제 (Strong Inhibitors)</mark>
 
@@ -119,8 +119,8 @@ flowchart TD
 
 * 민감 기질 약물의 전신 노출(AUC)을 대조군의 2배 이상 5배 미만으로 증가시킬 수 있는 약제
 * 심혈관계 약물 : diltiazem <mark style="color:blue;">\[헤르벤정]</mark>, verapamil <mark style="color:blue;">\[이솝틴정]</mark>, dronedarone <mark style="color:blue;">\[멀택정]</mark>
-* 항균제 : erythromycin — 처방 가능한 국내 품목·제형을 확인
-* 항진균제 : fluconazole <mark style="color:blue;">\[디플루칸캡슐]</mark>, <mark style="color:blue;">\[푸루나캡슐]</mark> — CYP3A·CYP2C9 중등도 억제 외에 CYP2C19 강력 억제도 함께 고려
+* 항균제 : erythromycin - 처방 가능한 국내 품목·제형을 확인
+* 항진균제 : fluconazole <mark style="color:blue;">\[디플루칸캡슐]</mark>, <mark style="color:blue;">\[푸루나캡슐]</mark> - CYP3A·CYP2C9 중등도 억제 외에 CYP2C19 강력 억제도 함께 고려
 * 자몽 주스(Grapefruit juice) : 대개 중등도 장관 CYP3A 억제이지만 농축도·섭취량·제품에 따라 강력 억제도 가능. Felodipine·simvastatin 등 경구 기질 노출을 높일 수 있으므로 처방약별 회피 지침을 확인; 약과 몇 시간 간격을 두는 것만으로 해결되지 않을 수 있음
 
 ### <mark style="color:orange;">그 밖의 억제제 분류 시 주의</mark>
@@ -191,13 +191,13 @@ flowchart TD
 
 ### <mark style="color:orange;">QT 연장</mark>
 
-* 여러 QT 연장 약물의 중복, 저칼륨·저마그네슘혈증, 서맥, 구조적 심질환 동반 시 위험 증가 — 개별 약물보다 이런 위험 요인을 함께 평가
+* 여러 QT 연장 약물의 중복, 저칼륨·저마그네슘혈증, 서맥, 구조적 심질환 동반 시 위험 증가 - 개별 약물보다 이런 위험 요인을 함께 평가
 * Domperidone은 강력한 CYP3A 억제제 또는 QT 연장 약물과 병용금기이며, fluconazole과의 국내 DUR 금기도 확인됨. 단순히 ECG를 추적하거나 복용 시간을 나누는 방식으로 금기를 대체하지 않음
 
 ### <mark style="color:orange;">중추신경 억제·호흡억제</mark>
 
 * opioid + benzodiazepine/Z-drug, opioid + gabapentin/pregabalin
-* 진정성 항히스타민제·알코올 병용 시 추가 위험 — 고령, 호흡기질환, 신기능 저하에서 특히 주의
+* 진정성 항히스타민제·알코올 병용 시 추가 위험 - 고령, 호흡기질환, 신기능 저하에서 특히 주의
 
 ### <mark style="color:orange;">세로토닌 독성</mark>
 
@@ -212,9 +212,9 @@ flowchart TD
 * 항응고제·항혈소판제·NSAID 중복과 SSRI/SNRI 병용은 출혈 위험을 높일 수 있음. 적응증·기간·궤양 병력·신기능을 함께 검토
 * Warfarin은 억제제·유도제 및 감염·식사량 변화의 영향을 함께 받으므로 새 약의 추가·중단 시 INR 추적 계획을 세움
 
-### <mark style="color:orange;">신손상·고칼륨혈증</mark>
+### <mark style="color:orange;">콩팥손상·고칼륨혈증</mark>
 
-* Triple whammy(ACE 억제제/ARB + 이뇨제 + NSAID) — 절대적 병용금기라기보다 가능한 한 회피하고, 불가피하면 탈수 예방과 creatinine·K 추적
+* Triple whammy(ACE 억제제/ARB + 이뇨제 + NSAID) - 절대적 병용금기라기보다 가능한 한 회피하고, 불가피하면 탈수 예방과 creatinine·K 추적
 * RAAS 억제제/MRA + 칼륨제제·trimethoprim·NSAID → 고칼륨혈증. 심부전·당뇨병성 만성콩팥병 등에서 근거에 따라 사용하는 ACE 억제제 또는 ARB와 MRA의 병용까지 일괄 금기로 처리하지 않음
 * Finerenone·eplerenone과 강력한 CYP3A 억제제는 병용금기. Finerenone은 중등도·약한 억제제 추가·변경 시에도 K를 추가 추적하며, 강력·중등도 유도제와의 병용을 피함(국내 DUR 금기 성분은 해당 분류를 적용)
 
@@ -230,7 +230,7 @@ flowchart TD
 * Nitrate·NO 공여제(nicorandil 등) + PDE5 억제제는 병용금기임. 마지막 복용 시각을 확인하며 sildenafil·vardenafil 후 최소 24시간, tadalafil 후 최소 48시간은 nitrate를 회피함. **이 시간이 경과했다고 안전한 병용이 보장되는 것은 아님**; 신·간기능 저하·억제제 병용 등에서는 더 오래 영향을 받을 수 있음. 특히 sildenafil은 24시간 후 nitrate 투여의 안전성이 확립되지 않았으며, 생명위협 상황에서 nitrate가 불가피하면 응급·심장 전문진료에서 혈역학 감시하에 판단함
 * Riociguat와 PDE5 억제제도 중증 저혈압 위험 때문에 병용금기임; α차단제·다른 혈압강하제와 PDE5 억제제는 같은 금기로 묶지 않고 용량·혈압·증상을 개별 평가함
 * ACE 억제제와 sacubitril/valsartan은 병용금기이며 양방향 전환 시 최소 36시간 간격; ACE 억제제+ARB 등 불필요한 이중 RAAS 차단도 회피
-* β차단제 + verapamil/diltiazem, digoxin·amiodarone 추가 시 → 서맥·방실차단 위험 증가 — 기존 전도장애·심부전 환자에서 특히 주의
+* β-차단제 + verapamil/diltiazem, digoxin·amiodarone 추가 시 → 서맥·방실차단 위험 증가 - 기존 전도장애·심부전 환자에서 특히 주의
 * Cholinesterase 억제제(donepezil 등)는 단독으로도 서맥·실신을 유발할 수 있으며, 위 서맥 유발 약물과 병용 시 위험 증가를 평가함. 약효를 상쇄할 수 있는 항콜린제의 불필요한 중복도 검토; 고령자 처방 적정성 평가는 [고령 환자 진료](215_-elderly.md) 참조
 
 ***
@@ -238,7 +238,7 @@ flowchart TD
 ## <mark style="color:green;">상호작용 확인 경로</mark>
 
 * 건강보험심사평가원(HIRA) DUR 병용금기·연령금기 정보 확인
-* 식약처 의약품안전나라의 최신 허가사항 확인 — 병용 회피·용량 조절 기준은 해당 제품 허가사항이 우선
+* 식약처 의약품안전나라의 최신 허가사항 확인 - 병용 회피·용량 조절 기준은 해당 제품 허가사항이 우선
 * 일반의약품, 건강기능식품, 한약·생약, 흡연 및 음주 여부 확인
 * 새 약물의 추가뿐 아니라 **중단 시에도** 상호작용 재평가
 
@@ -250,17 +250,16 @@ DUR은 병용·연령·임부금기, 중복, 용량·투여기간 주의 등 다
 
 ***
 
-## <mark style="color:green;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
 * 약물상호작용의 가능성만으로 중독·유해작용 코드를 부여하지 않음. 실제 임상 진단과 투여 적정성·과량·오투약 여부를 기록하고 유해작용과 중독을 구분함
-* 저장된 **KCD9_251216(6).xlsx**의 「상병분류기호(전체)」 시트와 코드·한글명·영문명·완전코드 여부·주상병 사용 제한을 대조함(2026-01-01 시행 KCD-9)
 
 <table><thead><tr><th>코드</th><th>한글명</th><th>영문명</th><th>적용 시 유의사항</th></tr></thead><tbody>
 <tr><td>Z71.8</td><td>기타 명시된 상담을 위해 보건서비스와 접하고 있는 사람</td><td>Persons encountering health services for other specified counselling</td><td>이상반응 없이 구체적인 복약·상호작용 상담을 시행한 경우 고려; 해당 질환 진료를 대체하는 코드는 아님</td></tr>
 <tr><td>T88.7</td><td>약물 또는 약제의 상세불명의 유해작용</td><td>Unspecified adverse effect of drug or medicament</td><td>상세한 유해작용이 확인되지 않은 경우 고려; 구체적 임상 진단이 있으면 이를 우선 검토</td></tr>
 <tr><td>T50.9</td><td>기타 및 상세불명의 약물, 약제 및 생물학적 물질에 의한 중독</td><td>Poisoning by other and unspecified drugs, medicaments and biological substances</td><td>중독이 확인되고 약물 종류가 기타 또는 상세불명인 경우; 정상 치료 중 유해작용에 일률 적용하지 않음</td></tr>
 <tr><td>E87.5</td><td>고칼륨혈증</td><td>Hyperkalaemia</td><td>실제 고칼륨혈증 진단 시</td></tr>
-<tr><td>N17.9</td><td>상세불명의 급성 신부전</td><td>Acute renal failure, unspecified</td><td>급성 신손상 평가 후 상세 유형이 확정되지 않은 급성 신부전 진단 시</td></tr>
+<tr><td>N17.9</td><td>상세불명의 급성 신부전</td><td>Acute renal failure, unspecified</td><td>급성콩팥손상 평가 후 상세 유형이 확정되지 않은 급성 신부전 진단 시</td></tr>
 <tr><td>D68.3</td><td>순환 항응고제에 의한 출혈장애</td><td>Haemorrhagic disorder due to circulating anticoagulants</td><td>항응고제 관련 출혈장애에 해당하는 경우; 항혈소판제 복용 또는 출혈 위험만으로 부여하지 않음</td></tr>
 <tr><td>Y44.2</td><td>치료용으로 사용시 유해작용을 나타내는 항응고제</td><td>Anticoagulants causing adverse effects in therapeutic use</td><td>항응고제의 치료용 사용에 따른 유해작용의 외인 코드; 주상병 사용 불가</td></tr>
 <tr><td>Y57.9</td><td>치료용으로 사용시 유해작용을 나타내는 상세불명의 약물 또는 약제</td><td>Drug or medicament, unspecified causing adverse effects in therapeutic use</td><td>유해작용 원인 약물이 상세불명인 경우의 외인 코드; 주상병 사용 불가. 원인 성분을 알면 해당 약물군 코드 검토</td></tr>
@@ -284,34 +283,34 @@ DUR은 병용·연령·임부금기, 중복, 용량·투여기간 주의 등 다
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* [Medsafe. Donepezil: Syncope, Heart Block and Beta-adrenergic Blockade. 2013.](https://medsafe.govt.nz/profs/PUArticles/Sept2013Donepezil.htm) — β차단제·diltiazem 병용과 서맥·실신·전도장애 감시
-* [FDA. Examples of Drugs that Interact with CYP Enzymes and Transporter Systems](https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems) — 효소 억제·유도 강도와 수송체 분류
-* [NHS SPS. Managing interactions with methotrexate](https://sps.nhs.uk/articles/managing-interactions-with-methotrexate/) — 저용량 MTX와 trimethoprim/co-trimoxazole; 중단 후 지연 골수독성 가능
-* [NHS SPS. Using clopidogrel with proton pump inhibitors](https://sps.nhs.uk/articles/using-clopidogrel-with-proton-pump-inhibitors-ppis/) — omeprazole·esomeprazole 회피 및 임상결과의 불확실성
-* [NHS SPS. Considering drug interactions with smoking](https://sps.nhs.uk/articles/considering-drug-interactions-with-smoking/) — 금연·흡연 재개 및 니코틴대체요법 전환 시 평가
-* [MHRA. Carbapenems: concomitant use with valproic acid not recommended](https://www.gov.uk/drug-safety-update/carbapenems-concomitant-use-with-valproic-acid-not-recommended) — valproate 농도 급감; 증량·농도 측정만으로 보정하기 어려움
-* [질병관리청. 2026년도 코로나바이러스감염증-19 관리지침](https://kdca.go.kr/bbs/kdca/55/309272/download.do) — 팍스로비드 병용금기 및 마바캄텐 추가 확인
-* [FDA. Gabapentin and pregabalin: serious breathing problems](https://www.fda.gov/safety/medical-product-safety-information/neurontin-gralise-horizant-gabapentin-and-lyrica-lyrica-cr-pregabalin-drug-safety-communication) — opioid 등 중추신경 억제제 병용 시 호흡억제 위험
-* [MHRA. GLP-1 medicines for weight loss and diabetes: what you need to know.](https://www.gov.uk/government/publications/glp-1-medicines-for-weight-loss-and-diabetes-what-you-need-to-know/glp-1-medicines-for-weight-loss-and-diabetes-what-you-need-to-know) — tirzepatide와 경구피임제; 시작·매 증량 후 4주 추가 피임
-* [KSSMA Guideline on Erectile Dysfunction. World J Mens Health. 2013;31:83–102](https://wjmh.org/DOIx.php?id=10.5534/wjmh.2013.31.2.83) — nitrate·nicorandil과 PDE5 억제제 병용금기 및 회피 간격
+* [Medsafe. Donepezil: Syncope, Heart Block and Beta-adrenergic Blockade. 2013.](https://medsafe.govt.nz/profs/PUArticles/Sept2013Donepezil.htm) - β-차단제·diltiazem 병용과 서맥·실신·전도장애 감시
+* [FDA. Examples of Drugs that Interact with CYP Enzymes and Transporter Systems](https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems) - 효소 억제·유도 강도와 수송체 분류
+* [NHS SPS. Managing interactions with methotrexate](https://sps.nhs.uk/articles/managing-interactions-with-methotrexate/) - 저용량 MTX와 trimethoprim/co-trimoxazole; 중단 후 지연 골수독성 가능
+* [NHS SPS. Using clopidogrel with proton pump inhibitors](https://sps.nhs.uk/articles/using-clopidogrel-with-proton-pump-inhibitors-ppis/) - omeprazole·esomeprazole 회피 및 임상결과의 불확실성
+* [NHS SPS. Considering drug interactions with smoking](https://sps.nhs.uk/articles/considering-drug-interactions-with-smoking/) - 금연·흡연 재개 및 니코틴대체요법 전환 시 평가
+* [MHRA. Carbapenems: concomitant use with valproic acid not recommended](https://www.gov.uk/drug-safety-update/carbapenems-concomitant-use-with-valproic-acid-not-recommended) - valproate 농도 급감; 증량·농도 측정만으로 보정하기 어려움
+* [질병관리청. 2026년도 코로나바이러스감염증-19 관리지침](https://kdca.go.kr/bbs/kdca/55/309272/download.do) - 팍스로비드 병용금기 및 마바캄텐 추가 확인
+* [FDA. Gabapentin and pregabalin: serious breathing problems](https://www.fda.gov/safety/medical-product-safety-information/neurontin-gralise-horizant-gabapentin-and-lyrica-lyrica-cr-pregabalin-drug-safety-communication) - opioid 등 중추신경 억제제 병용 시 호흡억제 위험
+* [MHRA. GLP-1 medicines for weight loss and diabetes: what you need to know.](https://www.gov.uk/government/publications/glp-1-medicines-for-weight-loss-and-diabetes-what-you-need-to-know/glp-1-medicines-for-weight-loss-and-diabetes-what-you-need-to-know) - tirzepatide와 경구피임제; 시작·매 증량 후 4주 추가 피임
+* [KSSMA Guideline on Erectile Dysfunction. World J Mens Health. 2013;31:83–102](https://wjmh.org/DOIx.php?id=10.5534/wjmh.2013.31.2.83) - nitrate·nicorandil과 PDE5 억제제 병용금기 및 회피 간격
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처 의약품안전나라](https://nedrug.mfds.go.kr/) — 국내 제품별 최신 허가사항·DUR 확인. 주요 확인 품목: 팍스로비드정(202302166), 콜킨정(198801219), 이뮤란정(199203272), 페브릭정80밀리그램(200904445), 씬지록신정75마이크로그램(201706147), 돔페리움엠정(201207597), 케렌디아정40밀리그램(202601915), 티자리드정1밀리그람(201001737), 마운자로바이알주2.5밀리그램/0.5밀리리터(202503264). 국외 감량표를 국내 제품에 자동 적용하지 않음
-* [건강보험심사평가원 DUR](https://www.hira.or.kr/ra/medi/form.do?pgmid=HIRAA030029000000) — 국내 병용금기·주의 정보
-* [GSK. Lamictal prescribing information](https://gskpro.com/content/dam/global/hcpportal/en_US/Prescribing_Information/Lamictal/pdf/LAMICTAL-PI-MG.PDF) — valproate·에스트로겐 함유 피임제와의 상호작용; 국외 허가자료
-* 저장된 KCD9_251216(6).xlsx, 「상병분류기호(전체)」 — 본문 질병코드 8개와 주상병 사용 제한 직접 대조
-* [Pfizer. Paxlovid prescribing information](https://www.pfizermedical.com/paxlovid/drug-interactions) — ritonavir의 CYP·수송체 상호작용; 국외 허가자료
-* [Colchicine tablets prescribing information](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd93a40f-92ab-47ac-9083-b8a7a0b18ad6) — 신·간장애와 CYP3A/P-gp 억제제; 국외 허가자료
-* [Sacubitril/valsartan prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f) — ACE 억제제와 양방향 36시간 전환 간격; 국외 허가자료
-* [Tramadol prescribing information](https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f7f9ab10-de24-2bfa-e053-6394a90a4d17&type=display) — CYP2D6 억제제 병용·중단; 국외 허가자료
-* [Pfizer. Viagra prescribing information](https://labeling.pfizer.com/ShowLabeling.aspx?id=652) — sildenafil 복용 24시간 후에도 nitrate 투여 안전성이 확립되지 않음; 국외 허가자료
-* [Cialis prescribing information](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bcd8f8ab-81a2-4891-83db-24a0b0e25895) — 생명위협 상황에서 nitrate가 필요한 경우 최소 48시간 경과 및 면밀한 혈역학 감시; 국외 허가자료
-* [Ciprofloxacin prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0) — 다가 양이온에 의한 흡수 감소; 국외 허가자료
-* [Sporanox capsules prescribing information](https://www.janssenlabels.com/package-insert/product-monograph/prescribing-information/SPORANOX-Capsules-pi.pdf) — 위산도 감소에 따른 itraconazole 캡슐 흡수 저하; 국외 허가자료
-* [Microgynon 30 SmPC](https://www.medicines.org.uk/emc/product/1130/smpc) — 효소 유도제와 피임 효과 감소; 국외 허가자료
-* [Fluoxetine prescribing information](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a9ed97dd-8041-4a02-889c-dcb8b2805f36) — MAO 억제제 전환 방향별 휴약기간과 linezolid·정맥 methylene blue 응급 병용 관리; 국외 허가자료
-* [Levothyroxine prescribing information](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=46bc9ab7-7251-490e-b16a-56200d6f26b4) — 칼슘·철 제제와의 복용 간격; 국외 허가자료
+* [식품의약품안전처 의약품안전나라](https://nedrug.mfds.go.kr/) - 국내 제품별 최신 허가사항·DUR 확인. 주요 확인 품목: 팍스로비드정(202302166), 콜킨정(198801219), 이뮤란정(199203272), 페브릭정80밀리그램(200904445), 씬지록신정75마이크로그램(201706147), 돔페리움엠정(201207597), 케렌디아정40밀리그램(202601915), 티자리드정1밀리그람(201001737), 마운자로바이알주2.5밀리그램/0.5밀리리터(202503264). 국외 감량표를 국내 제품에 자동 적용하지 않음
+* [건강보험심사평가원 DUR](https://www.hira.or.kr/ra/medi/form.do?pgmid=HIRAA030029000000) - 국내 병용금기·주의 정보
+* [GSK. Lamictal prescribing information](https://gskpro.com/content/dam/global/hcpportal/en_US/Prescribing_Information/Lamictal/pdf/LAMICTAL-PI-MG.PDF) - valproate·에스트로겐 함유 피임제와의 상호작용; 국외 허가자료
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
+* [Pfizer. Paxlovid prescribing information](https://www.pfizermedical.com/paxlovid/drug-interactions) - ritonavir의 CYP·수송체 상호작용; 국외 허가자료
+* [Colchicine tablets prescribing information](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd93a40f-92ab-47ac-9083-b8a7a0b18ad6) - 신·간장애와 CYP3A/P-gp 억제제; 국외 허가자료
+* [Sacubitril/valsartan prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000dc81d-ab91-450c-8eae-8eb74e72296f) - ACE 억제제와 양방향 36시간 전환 간격; 국외 허가자료
+* [Tramadol prescribing information](https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f7f9ab10-de24-2bfa-e053-6394a90a4d17&type=display) - CYP2D6 억제제 병용·중단; 국외 허가자료
+* [Pfizer. Viagra prescribing information](https://labeling.pfizer.com/ShowLabeling.aspx?id=652) - sildenafil 복용 24시간 후에도 nitrate 투여 안전성이 확립되지 않음; 국외 허가자료
+* [Cialis prescribing information](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bcd8f8ab-81a2-4891-83db-24a0b0e25895) - 생명위협 상황에서 nitrate가 필요한 경우 최소 48시간 경과 및 면밀한 혈역학 감시; 국외 허가자료
+* [Ciprofloxacin prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0) - 다가 양이온에 의한 흡수 감소; 국외 허가자료
+* [Sporanox capsules prescribing information](https://www.janssenlabels.com/package-insert/product-monograph/prescribing-information/SPORANOX-Capsules-pi.pdf) - 위산도 감소에 따른 itraconazole 캡슐 흡수 저하; 국외 허가자료
+* [Microgynon 30 SmPC](https://www.medicines.org.uk/emc/product/1130/smpc) - 효소 유도제와 피임 효과 감소; 국외 허가자료
+* [Fluoxetine prescribing information](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a9ed97dd-8041-4a02-889c-dcb8b2805f36) - MAO 억제제 전환 방향별 휴약기간과 linezolid·정맥 methylene blue 응급 병용 관리; 국외 허가자료
+* [Levothyroxine prescribing information](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=46bc9ab7-7251-490e-b16a-56200d6f26b4) - 칼슘·철 제제와의 복용 간격; 국외 허가자료
 
 {% hint style="info" %}
 **검토 기준일: 2026년 11월 3일.** 국내 허가사항의 병용 회피·모니터링 문구와 DUR 병용금기 분류가 다르게 표현될 수 있으므로 두 정보를 함께 확인함.

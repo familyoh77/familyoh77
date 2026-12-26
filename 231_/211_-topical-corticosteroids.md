@@ -69,7 +69,7 @@ _응급 위험 징후 외에도 당일~수일 내 평가가 필요한 항목은 
   * mometasone furoate, methylprednisolone aceponate 등 1일 1회 사용 제제는 허가 용법을 따름.
   * 효과가 충분한데 도포 횟수를 늘려도 추가 이득은 적고 사용량과 부작용 위험이 증가할 수 있음.
 * 일반적인 최대 연속 사용기간의 참고 기준(1일 1\~2회 도포, AAFP 2021)
-  * 초고역가(super-high potency): 해외 문헌상 최대 약 3주이나 **국내 제품의 더 짧은 제한이 우선**함. 예를 들어 clobetasol propionate 0.05% 제제인 <mark style="color:blue;">\[베타베이트크림]</mark>·<mark style="color:blue;">\[더모베이트액]</mark>은 2주 이상의 연속 치료와 주당 50 g(액제 50 mL) 이상 사용을 피하도록 허가되어 있음; 24개월 미만은 금기임
+  * 초고역가(super-high potency): 해외 문헌상 최대 약 3주이나 **국내 제품의 더 짧은 제한이 우선**함. 예를 들어 clobetasol propionate 0.05% 제제인 <mark style="color:blue;">\[베타베이트크림]</mark>·<mark style="color:blue;">\[더모베이트액]</mark>은 2주 이상의 연속 치료와 주당 50 g(액제 50 ㎖) 이상 사용을 피하도록 허가되어 있음; 24개월 미만은 금기임
   * 고역가·중간 역가(high/medium potency): 최대 약 12주
   * 저역가(low potency): 일률적으로 정해진 최대 사용기간은 없음
 * 위 기간은 모든 부위·환자에서 안전을 보장하는 절대 기준이 아님. 소아·고령자, 얼굴·눈꺼풀·외음부·간찰부, 넓은 면적, 손상된 피부 또는 밀폐 부위에서는 더 낮은 역가와 짧은 기간을 사용하고 주기적으로 재평가함.
@@ -117,10 +117,10 @@ _표의 수치는 해당 부위 전체에 바를 때 필요한 성인 손가락 
 <table>
 <thead><tr><th>분류</th><th>대표 성분·농도·제형</th><th>국내 제품 예 또는 확인 사항</th></tr></thead>
 <tbody>
-<tr><td><strong>Class I — 초고역가</strong></td><td>clobetasol propionate 0.05% 크림·연고·액제<br>diflucortolone valerate 0.3% 연고<br>halobetasol propionate 0.05% 크림·연고</td><td>clobetasol: <mark style="color:blue;">[베타베이트크림]</mark>, <mark style="color:blue;">[더모베이트액]</mark><br>diflucortolone: <mark style="color:blue;">[디푸코연고0.3%]</mark><br>halobetasol은 역가 참고 성분이며 국내 제품을 제시한 것은 아님</td></tr>
-<tr><td><strong>Class II — 고역가</strong></td><td>betamethasone dipropionate 0.05% 연고<br>desoximetasone 0.25% 크림·연고<br>fluocinonide 0.05% 크림·액제<br>halcinonide 0.1% 크림·연고<br><strong>mometasone furoate 0.1% 연고</strong></td><td>fluocinonide: <mark style="color:blue;">[스테파론액]</mark><br>halcinonide는 성분·역가 참고용이며 현재 처방용 상품 예를 제시하지 않음<br>mometasone <strong>연고와 크림을 구분함</strong>; 연고 제품의 현재 허가·공급을 별도 확인</td></tr>
-<tr><td><strong>Class III~V — 중간 역가</strong></td><td>methylprednisolone aceponate 0.1% 크림<br><strong>mometasone furoate 0.1% 크림</strong><br>triamcinolone acetonide 0.1% 크림·연고<br><strong>hydrocortisone butyrate 0.1% 크림·연고</strong><br>fluticasone propionate 0.05% 크림</td><td>methylprednisolone aceponate: <mark style="color:blue;">[아드반탄크림]</mark><br>mometasone: <mark style="color:blue;">[모리코트크림]</mark>, <mark style="color:blue;">[에로콤크림]</mark><br>hydrocortisone butyrate·fluticasone은 성분·역가 참고용이며 현재 처방용 상품 예를 제시하지 않음</td></tr>
-<tr><td><strong>Class VI~VII — 저역가</strong></td><td>alclometasone dipropionate 0.05% 크림·연고<br>desonide 0.05% 크림·로션<br>fluocinolone acetonide 0.01% 크림·액제<br>triamcinolone acetonide 0.025% 크림·로션<br>hydrocortisone 1% 또는 2.5% 크림·연고·로션<br>hydrocortisone acetate 0.5~1% 크림·연고</td><td>alclometasone은 성분·역가 참고용이며 현재 처방용 상품 예를 제시하지 않음<br>desonide: <mark style="color:blue;">[데스오웬로션0.05%]</mark><br>hydrocortisone 계열: <mark style="color:blue;">[락티케어에취씨로션]</mark> 등; 제품의 성분·농도를 구분</td></tr>
+<tr><td><strong>Class I - 초고역가</strong></td><td>clobetasol propionate 0.05% 크림·연고·액제<br>diflucortolone valerate 0.3% 연고<br>halobetasol propionate 0.05% 크림·연고</td><td>clobetasol: <mark style="color:blue;">[베타베이트크림]</mark>, <mark style="color:blue;">[더모베이트액]</mark><br>diflucortolone: <mark style="color:blue;">[디푸코연고0.3%]</mark><br>halobetasol은 역가 참고 성분이며 국내 제품을 제시한 것은 아님</td></tr>
+<tr><td><strong>Class II - 고역가</strong></td><td>betamethasone dipropionate 0.05% 연고<br>desoximetasone 0.25% 크림·연고<br>fluocinonide 0.05% 크림·액제<br>halcinonide 0.1% 크림·연고<br><strong>mometasone furoate 0.1% 연고</strong></td><td>fluocinonide: <mark style="color:blue;">[스테파론액]</mark><br>halcinonide는 성분·역가 참고용이며 현재 처방용 상품 예를 제시하지 않음<br>mometasone <strong>연고와 크림을 구분함</strong>; 연고 제품의 현재 허가·공급을 별도 확인</td></tr>
+<tr><td><strong>Class III~V - 중간 역가</strong></td><td>methylprednisolone aceponate 0.1% 크림<br><strong>mometasone furoate 0.1% 크림</strong><br>triamcinolone acetonide 0.1% 크림·연고<br><strong>hydrocortisone butyrate 0.1% 크림·연고</strong><br>fluticasone propionate 0.05% 크림</td><td>methylprednisolone aceponate: <mark style="color:blue;">[아드반탄크림]</mark><br>mometasone: <mark style="color:blue;">[모리코트크림]</mark><br>hydrocortisone butyrate·fluticasone은 성분·역가 참고용이며 현재 처방용 상품 예를 제시하지 않음</td></tr>
+<tr><td><strong>Class VI~VII - 저역가</strong></td><td>alclometasone dipropionate 0.05% 크림·연고<br>desonide 0.05% 크림·로션<br>fluocinolone acetonide 0.01% 크림·액제<br>triamcinolone acetonide 0.025% 크림·로션<br>hydrocortisone 1% 또는 2.5% 크림·연고·로션<br>hydrocortisone acetate 0.5~1% 크림·연고</td><td>alclometasone은 성분·역가 참고용이며 현재 처방용 상품 예를 제시하지 않음<br>desonide: <mark style="color:blue;">[데스오웬로션0.05%]</mark><br>hydrocortisone 계열: <mark style="color:blue;">[락티케어에취씨로션]</mark> 등; 제품의 성분·농도를 구분</td></tr>
 </tbody>
 </table>
 
@@ -305,9 +305,9 @@ _0.03%는 만 2세 이상, 0.1%는 만 16세 이상부터 사용 가능함. 만 
 
 ***
 
-## <mark style="color:green;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
-국소 스테로이드의 사용 자체에 진단코드를 부여하지 않으며, 실제 진단된 피부질환을 가장 구체적인 코드로 기재함. 아래는 대표 예이며, 부위·원인·중증도가 확인되면 해당 세부코드를 우선함. 저장된 **KCD9_251216(6).xlsx**의 전체·완전코드 시트와 대조함(2026-11-03).
+국소 스테로이드의 사용 자체에 진단코드를 부여하지 않으며, 실제 진단된 피부질환을 가장 구체적인 코드로 기재함. 아래는 대표 예이며, 부위·원인·중증도가 확인되면 해당 세부코드를 우선함.
 
 <table>
 <thead><tr><th>코드</th><th>KCD-9 한글명</th><th>적용 시 유의점</th></tr></thead>
@@ -322,7 +322,7 @@ _0.03%는 만 2세 이상, 0.1%는 만 16세 이상부터 사용 가능함. 만 
 <tr><td>L40.08</td><td>기타 및 상세불명의 보통건선</td><td>다른 건선 유형을 모두 이 코드로 묶지 않음</td></tr>
 <tr><td>E24.2</td><td>약물유발 쿠싱증후군</td><td>임상적으로 진단된 이상반응에 사용</td></tr>
 <tr><td>E27.3</td><td>약물유발 부신피질부전</td><td>임상적으로 진단된 이상반응에 사용; 검사상 HPA축 억제만으로 자동 부여하지 않음</td></tr>
-<tr><td>Y56.0</td><td>치료용으로 사용시 유해작용을 나타내는 달리 분류되지 않은 국소 항진균제, 항감염제 및 항염증제</td><td>치료적 사용에 의한 유해작용의 추가 외인코드; 엑셀상 주상병 사용 불가</td></tr>
+<tr><td>Y56.0</td><td>치료용으로 사용시 유해작용을 나타내는 달리 분류되지 않은 국소 항진균제, 항감염제 및 항염증제</td><td>치료적 사용에 의한 유해작용의 추가 외인코드; 주상병 사용 불가</td></tr>
 </tbody>
 </table>
 
@@ -369,8 +369,7 @@ _이상반응의 임상 진단을 먼저 코딩하고 필요한 외인코드를 
 * [건강보험심사평가원](https://www.hira.or.kr/). 허가사항과 별개로 품목별 급여기준·등재·시행일 확인.
 * European Medicines Agency. [Protopic: product information](https://www.ema.europa.eu/en/medicines/human/EPAR/protopic). 국외 허가자료; 보습제와 2시간 간격 등 국내 안내와 구분하여 참고함.
 * MHRA. [Topical steroids: new labelling and a reminder of severe side effects, including topical steroid withdrawal reactions](https://www.gov.uk/drug-safety-update/topical-steroids-introduction-of-new-labelling-and-a-reminder-of-the-possibility-of-severe-side-effects-including-topical-steroid-withdrawal-reactions). 2024-05-29. 금단 반응·장기 과량 사용의 위험.
-
-* 저장된 KCD9_251216(6).xlsx. 「상병분류기호(전체)」·「상병분류기호(완전코드)」의 코드·한글명·완전코드구분·주상병사용구분 대조(2026-11-03).
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 

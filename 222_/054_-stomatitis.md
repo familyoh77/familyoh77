@@ -165,7 +165,7 @@
 * 임상 양상에 따라 Zn(영양 결핍·흡수장애 의심 시), ESR/CRP, 셀리악병 혈청검사(tTG-IgA + total IgA), HIV 검사 등을 선택하고 복통·설사·체중 감소, 생식기·눈·피부 병변이 있으면 관련 전문과 의뢰
 * 성접촉력·면역저하·여행/노출력이 있는 단일 무통성 또는 비전형 궤양에서는 매독, mpox, 결핵, 심부 진균감염 등 감염성 원인을 선택적으로 평가
 
-##### <mark style="color:cyan;">조직·미생물 검사</mark>
+##### <mark style="color:cyan;">조직·미생물 검사</mark> <a href="#oral-ulcer-biopsy" id="oral-ulcer-biopsy"></a>
 
 * 원인 불명 궤양이 2주 이상 지속되거나 원인 제거 후에도 낫지 않으면 전문 평가 및 필요시 생검을 검토
 * 3주를 초과하여 지속되는 원인 불명 구강 궤양은 신속히 의뢰 <mark style="color:$info;">\[NICE NG12]</mark>

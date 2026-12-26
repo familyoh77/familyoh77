@@ -68,7 +68,7 @@
 
 ***
 
-## <mark style="color:green;">안구건조 검사 (OSDI-6·눈물막 파괴 시간·안구 표면 염색·Schirmer)</mark>
+## <mark style="color:green;">눈마름 검사 (OSDI-6·눈물막 파괴 시간·안구 표면 염색·Schirmer)</mark>
 
 **무엇을 보는가**
 
@@ -414,7 +414,7 @@
 
 * 입마름, 마른 음식을 삼키기 어려움, 구강작열감, 다발성 치경부 우식, 반복 구강 칸디다증
 * Fox 4문항은 환자가 느끼는 증상, CODS는 구강 진찰 소견, sialometry는 실제 타액 분비량을 평가
-* 안구건조·침샘 종창·관절통 동반 시 쇼그렌병 평가
+* 눈마름·침샘 종창·관절통 동반 시 쇼그렌병 평가
 
 **검사 방법**
 
@@ -424,14 +424,14 @@
 * sialometry : 측정 1\~2시간 전 금식·금연·양치 금지
   * 비자극 전타액 : 5\~15분간 자연스럽게 흘린 침을 모음
   * 자극 전타액 : 파라핀 왁스를 씹으며 5분간 모음
-* 원인 검사는 병력·진찰에 따라 선택하며 일괄 패널로 시행하지 않음 : 당뇨·탈수·신장질환 의심 시 혈당·HbA1c·신기능·전해질, 쇼그렌병 의심 시 ANA·anti-SSA(Ro) ± anti-SSB(La)·CBC·ESR/CRP 등을 선택하고, 면역글로불린·혈청 단백 전기영동은 확진 후 기초 평가 또는 전문과 협진 시 고려. TSH·HCV·HIV·IgG4는 각각의 임상 단서·위험 인자가 있을 때
+* 원인 검사는 병력·진찰에 따라 선택하며 일괄 패널로 시행하지 않음 : 당뇨·탈수·신장질환 의심 시 혈당·HbA1c·신기능·전해질, 쇼그렌병 의심 시 ANA·anti-SSA(Ro) ± anti-SSB(La)·CBC·ESR/CRP 등을 선택하고, 면역글로불린·혈청 단백 전기영동은 확진 후 기초 평가 또는 전문과 협진 시 고려. TSH·HCV·HIV·IgG4는 각각의 임상 단서·위험인자가 있을 때
 * 침샘 초음파는 종괴·결석·반복 종창 및 쇼그렌병의 보조 평가에 활용하나 2016 ACR/EULAR 분류기준 점수 항목은 아님. 영상·입술 소타액선 생검은 원인에 따라 전문과에서 선택
 
 **해석·절단값**
 
-* 비자극 전타액 ≤0.1 ㎖/분, 자극 전타액 ≤0.7 ㎖/분 : 타액분비저하
+* 비자극 전타액 ≤0.1 ㎖/min, 자극 전타액 ≤0.7 ㎖/min : 타액분비저하
 * CODS : 점수가 높을수록 임상적 건조 소견이 많음 (1\~3 경도, 4\~6 중등도, 7\~10 중증). 타액 분비량 자체를 측정하지 않으며, 낮은 점수만으로 저분비·쇼그렌병을 배제하지 않음
-* 쇼그렌병 2016 ACR/EULAR 분류기준 : anti-SSA(Ro) 양성 3점, 입술 소타액선 생검의 focal lymphocytic sialadenitis 및 focus score ≥1 foci/4 ㎟ 3점, 적어도 한쪽 눈의 Ocular Staining Score ≥5(또는 van Bijsterveld ≥4) 1점, 적어도 한쪽 눈의 Schirmer I ≤5 ㎜/5분 1점, 비자극 전타액 ≤0.1 ㎖/분 1점 - 합 ≥4점이면 분류기준 충족
+* 쇼그렌병 2016 ACR/EULAR 분류기준 : anti-SSA(Ro) 양성 3점, 입술 소타액선 생검의 focal lymphocytic sialadenitis 및 focus score ≥1 foci/4 ㎟ 3점, 적어도 한쪽 눈의 Ocular Staining Score ≥5(또는 van Bijsterveld ≥4) 1점, 적어도 한쪽 눈의 Schirmer I ≤5 ㎜/5분 1점, 비자극 전타액 ≤0.1 ㎖/min 1점 - 합 ≥4점이면 분류기준 충족
 * 위 분류기준은 원문의 안구·구강 건조 선별 문항 중 하나 이상 또는 ESSDAI상 임상 의심이 있는 환자에게 적용. 모든 환자에서 건조 증상 3개월이 필수는 아니며, 임상 진단을 대체하지 않음
 * 제외조건 : 두경부 방사선 치료력, HCV RNA PCR 양성의 활동성 C형간염, AIDS, sarcoidosis, amyloidosis, GVHD, IgG4 연관 질환. 항콜린성 약물의 영향과 안전한 조정 가능성을 확인한 뒤 객관적 건조 검사를 해석 <mark style="color:$info;">[ACR/EULAR 2016]</mark>
 
@@ -646,7 +646,7 @@
 * 약물·외상·수포 병력·감염 위험·식이와 체중 변화, 장·생식기·피부·눈 증상을 확인하고 구강 전체와 경부 림프절을 시진·촉진
 * 선택적 1차 검사 : CBC with differential·ANC, ferritin, B12, folate. 병력에 따라 ESR/CRP, 셀리악병 혈청검사(tTG-IgA+total IgA), HIV·매독 등으로 확장. 전형적 아프타에 광범위 감염·자가면역 패널을 일괄 처방하지 않음
 * 주기적 발열·아프타·인두염·경부 림프절병증은 PFAPA와 주기성 호중구감소증 등을 감별. 발작 중·사이 CBC·ANC를 확인하고 주기성 호중구감소증이 의심되면 전문의와 상의하여 약 6주간 주 2회 이상의 연속 CBC를 시행. 한두 차례 정상 ANC로 배제하지 않음 <mark style="color:$info;">[HemaSphere 2023]</mark>
-* 감염 검사는 의심 병원체에 맞춰 병변 NAAT·진균 도말·배양 등을 선택. HSV 검사 필요 시 활동성 병변 바닥에서 채취하고, 아프타와 HSV를 혈청 항체 양성만으로 구분하지 않음
+* 감염 검사는 의심 병원체에 맞춰 병변 NAAT·진균 도말·배양 등을 선택. HSV 검사 필요시 활동성 병변 바닥에서 채취하고, 아프타와 HSV를 혈청 항체 양성만으로 구분하지 않음
 * 성접촉력·면역저하·여행력이 있는 단일 무통성 또는 비전형 궤양은 매독 혈청검사·HIV 검사와 병변 NAAT(HSV·mpox) 등을 선택하고, 결핵·심부 진균감염도 감별
 * 원인 불명 또는 원인 제거 후에도 2주 이상 낫지 않는 병변은 전문 평가·생검 여부를 판단. 원인 불명의 구강 궤양이 3주를 초과하여 지속되면 구강암 감별을 위해 신속히 의뢰 <mark style="color:$info;">[NICE NG12]</mark>. 경결·종괴·쉽게 출혈하는 병변, 홍반증·적백반증, 경부 림프절 종대 등 악성 의심 소견은 기간과 무관하게 신속 평가·생검을 검토 <mark style="color:$info;">[ADA Oral Cancer]</mark>
 * 면역매개 수포성 질환이 의심되면 병리검사와 직접면역형광검사의 검체 위치·운반액이 다르므로 채취 전 전문과·검사실과 조정
@@ -665,7 +665,7 @@
 * 구강 작열감은 증상이며 국소·전신 원인이 확인되면 해당 질환으로 진단. BMS는 원인을 설명할 병변·질환을 배제한 뒤 판단
 * 통증 위치·하루 지속시간·기간·약물·치과 시술력·외상력, 입마름·미각 변화와 구강 점막·치아·보철물·뇌신경 감각을 평가. NRS/VAS로 통증을 기록하고 필요시 우울·불안을 선별
 * 혈액검사는 병력·진찰에 따라 CBC·ferritin/TSAT·혈당 또는 HbA1c·B12·folate, 결핍 위험 시 아연, 갑상선 의심 시 TSH±free T4를 선택. 모든 환자에게 일률적 광범위 검사를 요구하지 않음
-* 객관적 건조·침샘 종대·안구건조가 있으면 sialometry와 쇼그렌병 평가. 칸디다 소견이 있으면 도말·배양, 특정 재료 노출과 관련되면 첩포검사, 지속·의심 점막 병변은 전문 평가·생검을 선택
+* 객관적 건조·침샘 종대·눈마름가 있으면 sialometry와 쇼그렌병 평가. 칸디다 소견이 있으면 도말·배양, 특정 재료 노출과 관련되면 첩포검사, 지속·의심 점막 병변은 전문 평가·생검을 선택
 
 **진단 기준·한계**
 
@@ -742,7 +742,7 @@
 
 * [Chung F, et al. STOP-Bang Questionnaire: A Practical Approach to Screen for Obstructive Sleep Apnea. Chest 2016.](https://journal.chestnet.org/article/S0012-3692%2815%2900018-5/fulltext)
 * [Winkelman JW, et al. Treatment of restless legs syndrome and periodic limb movement disorder: an AASM clinical practice guideline. J Clin Sleep Med 2025.](https://doi.org/10.5664/jcsm.11390)
-* [American Diabetes Association. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2026. Diabetes Care 2026.](https://doi.org/10.2337/dc26-S012)
+* [American Diabetes Association. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes-2026. Diabetes Care 2026.](https://doi.org/10.2337/dc26-S012)
 * Kapur VK, et al. Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea: AASM. J Clin Sleep Med 2017;13:479-504.
 * [Am J Ophthalmol 2025a] Wolffsohn JS, et al. TFOS DEWS III: Diagnostic Methodology. Am J Ophthalmol. 2025;279:387-450. https://doi.org/10.1016/j.ajo.2025.05.033
 * Lieberthal AS, et al. The Diagnosis and Management of Acute Otitis Media. Pediatrics 2013;131:e964-e999.

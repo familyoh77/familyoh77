@@ -266,7 +266,7 @@ flowchart TD
 #### <mark style="color:$primary;">SNRI</mark>
 
 * BMS 자체에 대한 근거는 제한적
-* 주요우울장애·범불안장애·당뇨병성 말초신경병증성 통증 등 별도로 진단한 허가 적응증이 동반될 때 고려 (☞ [항우울제](../231_/213_-antidepressants-and-anxiolytics.md#serotonin-norepinephrine-reuptake-inhibitor-snri))
+* 주요우울장애·범불안장애·당뇨병성 말초신경병증성 통증 등 별도로 진단한 허가 적응증이 동반될 때 고려 (☞ [항우울제](../231_/213_-antidepressants-and-anxiolytics.md#snri))
   * 그 밖의 신경병증성 통증에 쓰는 것은 별도의 허가 외 사용
 * duloxetine 30 ㎎ qd 시작 → 내약성과 적응증에 따라 [60](https://www.health.kr/drug/2014063000024) ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">듀로셉톨</mark>](https://www.health.kr/drug/2014063000023)<mark style="color:blue;">]</mark>
   * 주요우울장애·범불안장애·당뇨병성 말초신경병증성 통증의 통상 권장 용량은 60 ㎎ qd이며, 내약성이 우려되는 환자에서는 30 ㎎으로 시작할 수 있음

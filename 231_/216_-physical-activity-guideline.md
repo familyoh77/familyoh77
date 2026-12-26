@@ -31,7 +31,7 @@
 * **%HRmax 방식** : 목표심박수 = 추정 최대심박수 × 권고 강도
 * **심박수예비량(HRR, Karvonen) 방식** : 목표심박수 = (최대심박수-안정 시 심박수) × 권고 강도 + 안정 시 심박수
 * **`%HRmax`와 `%HRR`은 서로 다른 척도이므로 동일한 강도 백분율을 서로 바꾸어 대입하지 않음** (예: %HRmax 60%와 %HRR 60%는 서로 다른 목표심박수를 의미함)
-* β차단제, non-DHP 칼슘통로차단제, 심방세동, 심박조율기, 자율신경병증 등에서는 심박수 반응이 달라질 수 있으므로 RPE·증상 및 필요 시 운동부하검사 결과에 따라 개별화함
+* β-차단제, non-DHP 칼슘통로차단제, 심방세동, 심박조율기, 자율신경병증 등에서는 심박수 반응이 달라질 수 있으므로 RPE·증상 및 필요시 운동부하검사 결과에 따라 개별화함
 
 ### <mark style="color:orange;">안전한 운동을 위한 유의 사항</mark>
 
@@ -43,18 +43,18 @@
 * 급격한 운동량 증가와 익숙하지 않은 고강도 운동을 피하고, 반복사용 손상을 줄이기 위해 활동 종류를 적절히 섞음
 * 적절한 신발·보호장비를 사용하고, 고온다습·혹한·대기오염이 심한 환경에서는 시간과 강도를 줄이거나 실내 운동으로 변경함
 * 더운 환경이나 장시간 운동 시 수분 섭취와 휴식 계획을 세움. 심부전·진행된 콩팥병 등 수분 제한이 필요한 환자에게 일률적으로 많은 물을 마시도록 권하지 않음
-* 근력운동 중 숨을 참는 발살바 호흡을 피하고, 힘을 쓸 때 내쉬고 이완할 때 들이마심 — 무거운 중량을 들며 숨을 참으면 흉강내압이 급격히 상승해 정맥환류 감소와 혈압 급변동을 유발할 수 있음
+* 근력운동 중 숨을 참는 발살바 호흡을 피하고, 힘을 쓸 때 내쉬고 이완할 때 들이마심 - 무거운 중량을 들며 숨을 참으면 흉강내압이 급격히 상승해 정맥환류 감소와 혈압 급변동을 유발할 수 있음
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 지속되거나 심한 흉통·흉부 압박감, 운동 중 실신, 청색증 또는 안정해도 호전되지 않는 심한 호흡곤란 — 즉시 운동 중단 및 응급 평가·처치  `급성 심혈관질환`
-* 한쪽 마비·감각저하, 언어장애, 새로 발생한 심한 균형장애 — 119를 통한 응급 평가  `뇌졸중 의심`
+* 지속되거나 심한 흉통·흉부 압박감, 운동 중 실신, 청색증 또는 안정해도 호전되지 않는 심한 호흡곤란 - 즉시 운동 중단 및 응급 평가·처치  `급성 심혈관질환`
+* 한쪽 마비·감각저하, 언어장애, 새로 발생한 심한 균형장애 - 119를 통한 응급 평가  `뇌졸중 의심`
 * 의식변화·경련·스스로 처치할 수 없는 중증 저혈당 또는 구토·복통·이상호흡을 동반한 케톤산증 의심  `당뇨병 응급상황`
-* 더운 환경에서 운동 후 의식혼란·경련·의식저하 — 119 요청과 동시에 신속 냉각  `열사병 의심`
+* 더운 환경에서 운동 후 의식혼란·경련·의식저하 - 119 요청과 동시에 신속 냉각  `열사병 의심`
 * 임신·산후의 심한 호흡곤란·흉통·실신 또는 심한 질출혈  `산과·심폐 응급상황`
-* 항암치료 중 38.0℃ 이상의 발열, 특히 호중구감소증이 알려졌거나 의심되는 경우 — 즉시 담당 의료기관 또는 응급실로 연락·방문  `감염·호중구감소성 발열 의심`
+* 항암치료 중 38.0℃ 이상의 발열, 특히 호중구감소증이 알려졌거나 의심되는 경우 - 즉시 담당 의료기관 또는 응급실로 연락·방문  `감염·호중구감소성 발열 의심`
 
 <mark style="color:$warning;">**당일~수일 내 평가**</mark>
 
@@ -68,14 +68,14 @@
 * 임신 중 질출혈, 규칙적이고 통증성인 자궁수축, 양수 유출, 종아리 통증·부종  `산과 합병증·혈전증 의심`
 * 급성 관절 손상, 체중을 싣기 어려운 통증 또는 빠르게 증가하는 부종  `중대한 근골격 손상 의심`
 * 암 치료 중 원인 불명의 새로운 뼈 통증 또는 급성 사지 부종  `병적골절·심부정맥혈전·림프부종 악화 의심`
-* 익숙하지 않은 고강도 운동 후 예상보다 심한 근육통·근력저하·근육 부종 또는 차·콜라색 소변 — 지체하지 말고 의료기관 평가; 소변량 감소·전신상태 악화 시 응급실 평가  `횡문근융해증 의심`
+* 익숙하지 않은 고강도 운동 후 예상보다 심한 근육통·근력저하·근육 부종 또는 차·콜라색 소변 - 지체하지 말고 의료기관 평가; 소변량 감소·전신상태 악화 시 응급실 평가  `횡문근융해증 의심`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
 * 운동 후 통증·부종·과도한 피로가 24\~48시간 이상 지속되거나 반복됨  `운동량·손상 평가`
 * 점진적인 운동능력 감소, 반복사용 손상 또는 자세·강도 조절이 필요한 경우  `체력·기능 평가`
 * 만성질환·약물 변경 후 기존 운동처방이 맞지 않거나 목표 설정에 어려움이 있는 경우  `운동처방 재평가`
-* 활동 후 수시간~다음 날부터 피로·통증·인지장애 등 전신 증상이 악화되어 오래 지속됨 — 활동을 감량하고 원인 평가 및 개별 활동 계획 수립  `운동 후 증상 악화 의심`
+* 활동 후 수시간~다음 날부터 피로·통증·인지장애 등 전신 증상이 악화되어 오래 지속됨 - 활동을 감량하고 원인 평가 및 개별 활동 계획 수립  `운동 후 증상 악화 의심`
 
 ### <mark style="color:orange;">운동 시작·증량 전 평가 알고리듬</mark>
 
@@ -88,7 +88,7 @@ flowchart TD
     B -- "아니오" --> C{"당일 평가 징후 또는 불안정 질환?"}
     C -- "예" --> F["운동 보류 · 당일 평가 및 안정화"]
     C -- "아니오" --> D{"기저질환·합병증 또는 새로운 고강도 운동?"}
-    D -- "예" --> G["임상평가 · 필요 시 검사·재활 의뢰"]
+    D -- "예" --> G["임상평가 · 필요시 검사·재활 의뢰"]
     D -- "아니오" --> H["현재 체력에 맞춘 FITT-VP 처방"]
     G -- "안전성·안정성 확인 후" --> H
     H --> I{"활동 후 전신 증상 악화?"}
@@ -103,7 +103,7 @@ flowchart TD
 ## <mark style="background-color:$warning;">Management</mark>
 
 {% hint style="info" %}
-**운동처방의 기본 원칙 — FITT-VP**\
+**운동처방의 기본 원칙 - FITT-VP**\
 빈도(Frequency)·강도(Intensity)·시간(Time)·종류(Type)에 더하여 총운동량(Volume)과 증량 방식(Progression)을 명시함. 현재 활동량·건강상태·목표와 선호도에 맞추어 개별화하고, 저강도·짧은 시간에서 시작하여 반응에 따라 조정함. PEM이 있으면 고정된 증량 계획을 적용하지 않음
 {% endhint %}
 
@@ -141,7 +141,7 @@ flowchart TD
 
 ### <mark style="color:orange;">균형·유연성·다중복합 운동</mark>
 
-* 유연성 운동은 주요 근육·힘줄을 통증 없이 당기는 범위에서 10\~30초 유지하고 2\~4회 반복하여 주 2\~3일 이상 시행할 수 있음. 고령자는 필요 시 30\~60초 유지함
+* 유연성 운동은 주요 근육·힘줄을 통증 없이 당기는 범위에서 10\~30초 유지하고 2\~4회 반복하여 주 2\~3일 이상 시행할 수 있음. 고령자는 필요시 30\~60초 유지함
 * 고령자는 유산소·근력운동과 함께 기능적 균형과 근력을 강조하는 다중복합 신체활동을 주 3일 이상 시행함
 * 운동 예 : 스트레칭, 요가, 태극권, 앉았다 일어서기, 뒤로 걷기, 발뒤꿈치와 발끝을 이어 걷기
 * 생활 속에서는 안전한 지지물 가까이에서 한 발 서기, 앉았다 일어서기 등을 할 수 있음. 낙상위험이 높으면 보호자·전문가의 감독하에 시행함
@@ -155,7 +155,7 @@ flowchart TD
 
 ### <mark style="color:orange;">운동 후 증상 악화(PEM)가 있는 경우</mark>
 
-* **ME/CFS 또는 PEM이 있는 Long COVID**에서는 일반적인 150\~300분/주 목표나 고정된 단계적 증량을 일률적으로 적용하지 않음. 증상을 악화시키지 않는 에너지 한도 내 활동 조절(pacing)을 우선하고, 필요 시 해당 질환에 경험이 있는 재활 전문가와 계획함 <mark style="color:$info;">[NICE NG206; CDC Long COVID Clinical Guidance]</mark> (☞ [만성피로증후군](../230_/194_-cfs.md))
+* **ME/CFS 또는 PEM이 있는 Long COVID**에서는 일반적인 150\~300분/주 목표나 고정된 단계적 증량을 일률적으로 적용하지 않음. 증상을 악화시키지 않는 에너지 한도 내 활동 조절(pacing)을 우선하고, 필요시 해당 질환에 경험이 있는 재활 전문가와 계획함 <mark style="color:$info;">[NICE NG206; CDC Long COVID Clinical Guidance]</mark> (☞ [만성피로증후군](../230_/194_-cfs.md))
 
 ### <mark style="color:orange;">고령자</mark>
 
@@ -174,7 +174,7 @@ flowchart TD
 
 * 금기가 없는 임신부는 중강도 유산소 신체활동 ≥150분/주를 여러 날에 나누어 시행하고 근육 강화 활동을 포함할 수 있음. WHO 2020·ACOG 804는 산후 여성에게도 ≥150분/주를 권고하되 회복 상태에 따라 점진적으로 접근하도록 함
 * 임신 전부터 고강도 유산소 운동을 규칙적으로 했고 임신에 합병증이 없으면 의료진과 상의하여 지속할 수 있음. 비활동자가 임신 중 새로 고강도 운동을 시작하지는 않음
-* 임신 20주 이후에는 장시간 바로 누운 자세의 운동을 피함. 어지럼·오심·호흡곤란이 생기면 운동을 중단하고 옆으로 누움
+* 임신 20주 이후에는 장시간 바로 누운 자세의 운동을 피함. 어지럼·구역·호흡곤란이 생기면 운동을 중단하고 옆으로 누움
 * 넘어지거나 복부 충격을 받을 위험이 큰 운동, 스쿠버다이빙, 고온다습한 환경에서의 운동은 피함
 * 산후에는 가벼운 걷기·골반저근 운동부터 재개하고, 절개·회음부 상처가 충분히 회복되고 활동으로 오로가 늘지 않는지 확인하여 중강도 이상 운동으로 진행함. 골반저근 운동은 매일 시행하며 요실금·골반 통증·하강감이 있으면 평가함
 * **산후 첫 1년의 별도 지침(CSEP 2025)**은 유산소·저항 활동을 포함한 중강도~고강도 신체활동 ≥120분/주를 주 ≥4일에 나누어 시행하도록 권고함. 금기가 없으면 산후 첫 12주 내 중강도 이상 활동의 시작·복귀를 목표로 하되, 정해진 날짜가 아니라 상처·출혈·증상과 회복 정도에 따라 점진적으로 접근함. 이는 WHO·ACOG의 150분 목표와 구분하여 적용함 <mark style="color:$info;">[Br J Sports Med 2025]</mark>
@@ -221,11 +221,11 @@ flowchart TD
 
 * 빠르게 걷기 이상의 운동을 새로 시작할 때에는 현재 활동량, 심혈관질환, 심한 고혈압, 심한 망막병증·자율신경병증·말초신경병증 및 발질환 여부를 평가함
 * 무증상 당뇨병 환자에게 연령이나 유병기간만으로 일률적인 운동부하검사를 시행하지 않음
-* 새로 감소한 운동능력, 흉통·호흡곤란·실신·운동 관련 부정맥 등 심혈관질환 의심 소견, 알려진 심혈관질환, 자율신경병증 또는 익숙하지 않은 고강도 운동 계획이 있으면 임상적으로 평가하여 필요 시 검사함
+* 새로 감소한 운동능력, 흉통·호흡곤란·실신·운동 관련 부정맥 등 심혈관질환 의심 소견, 알려진 심혈관질환, 자율신경병증 또는 익숙하지 않은 고강도 운동 계획이 있으면 임상적으로 평가하여 필요시 검사함
 
 **혈당 관리**
 
-아래 표는 주로 **1형당뇨병 또는 인슐린 치료 환자**를 위한 참고 기준임(ADA 2016 운동 성명). 인슐린분비촉진제 사용자도 저혈당 예방을 개별화하되, 이를 모든 2형당뇨병 환자에게 동일하게 적용하여 탄수화물을 보충하지 않음. 운동 전후와 필요 시 운동 중 혈당 또는 CGM 추세를 확인하고, 운동의 종류·강도·시간, 인슐린 작용상태와 이전 반응에 따라 탄수화물과 약물을 개별 조절함.
+아래 표는 주로 **1형당뇨병 또는 인슐린 치료 환자**를 위한 참고 기준임(ADA 2016 운동 성명). 인슐린분비촉진제 사용자도 저혈당 예방을 개별화하되, 이를 모든 2형당뇨병 환자에게 동일하게 적용하여 탄수화물을 보충하지 않음. 운동 전후와 필요시 운동 중 혈당 또는 CGM 추세를 확인하고, 운동의 종류·강도·시간, 인슐린 작용상태와 이전 반응에 따라 탄수화물과 약물을 개별 조절함.
 
 <table><thead><tr><th width="140">운동 전 혈당</th><th>탄수화물 섭취 또는 조치</th></tr></thead><tbody><tr><td><strong>＜70 mg/dL 또는 저혈당 증상</strong></td><td>운동을 보류하고 의식이 명료하며 삼킬 수 있으면 빠르게 흡수되는 탄수화물 약 15 g으로 치료한 뒤 15분 후 재측정. 혈당이 여전히 낮으면 반복하고, 회복·안정화 후 운동 재개 여부를 판단. 의식 저하·연하 불가이면 경구 투여하지 말고 glucagon 및 응급 대응</td></tr><tr><td><strong>70 이상～90 mg/dL 미만</strong></td><td>운동 종류와 인슐린 작용상태에 따라 빠르게 흡수되는 탄수화물 15\~30 g을 고려하고 재측정하여 혈당이 안정·상승하는지 확인함. 예를 들어 탄수화물 약 15 g은 포도당 캔디 3\~4알 또는 과일주스 반 컵에 해당할 수 있으나, 제품별 함량이 다르므로 영양표시를 확인함. 저혈당이 없고 혈당이 안정적인 일부 환자의 30분 미만 저항·인터벌운동에서는 사전 탄수화물을 생략할 수 있으나, 낮거나 하강 중인 혈당을 고강도 운동으로 교정하려 하지 않음. 중강도 장시간 운동은 추가 탄수화물이 필요할 수 있음</td></tr><tr><td><strong>90 이상～150 mg/dL 미만</strong></td><td>대부분의 유산소운동에서는 운동 시작과 함께 탄수화물이 필요할 수 있으며, 운동 형태·시간·인슐린 작용상태에 따라 개별화함</td></tr><tr><td><strong>150 이상～250 mg/dL 미만</strong></td><td>대체로 운동을 시작할 수 있으며, 혈당이 150 mg/dL 미만으로 내려갈 때까지 추가 탄수화물은 보류함</td></tr><tr><td><strong>250 이상～350 mg/dL 미만</strong></td><td>케톤을 확인함. 중등도 이상 소변 케톤 또는 혈중 케톤 ≥1.5 mmol/L이면 운동하지 않음. 케톤이 없고 전신상태가 양호하면 저\~중강도 운동은 가능하나, 혈당이 250 mg/dL 미만이 될 때까지 고강도 운동은 피함</td></tr><tr><td><strong>≥350 mg/dL</strong></td><td>일반 외래 자가운동은 연기하고 케톤·수분 상태·인슐린 부족·급성질환을 평가함. 개인별 수분 보충·교정 인슐린 계획으로 혈당을 먼저 교정한 뒤 재평가함. 중등도 이상 소변 케톤 또는 혈중 케톤 ≥1.5 mmol/L이면 운동하지 않음. 이는 일반 외래 자가운동을 위한 보수적 기준이며, ADA 2016의 케톤 음성 시 선택적 저강도 운동 허용을 일률적으로 적용하지 않음</td></tr></tbody></table>
 
@@ -233,7 +233,7 @@ flowchart TD
 * CGM을 사용하는 1형당뇨병 성인은 센서 포도당뿐 아니라 추세 화살표, 활성 인슐린, 저혈당 위험도, 운동 종류와 지속시간을 함께 고려함. 운동 전·중 목표 센서 포도당과 탄수화물 섭취량은 저혈당 위험군과 추세 화살표에 따라 달라지므로 15·25·35 g 같은 단일 규칙을 모든 환자에게 일률적으로 적용하지 않으며, 검증된 운동용 CGM 알고리듬과 개인별 이전 반응에 따라 조절함. 기기별 추세 화살표의 정의가 다를 수 있으므로 사용 중인 기기의 지침도 확인함 <mark style="color:$info;">[Diabetologia 2020]</mark>
 * 저혈당 증상과 CGM 값이 맞지 않거나 센서 값이 빠르게 변할 때는 가능한 경우 혈당계로 확인하며, 증상이 뚜렷하면 확인을 기다리느라 처치를 지연하지 않음
 * **자동 인슐린 주입(AID) 시스템** 사용 시 혈당 하강이 예상되는 계획 운동은 보통 1\~2시간 전에 높은 목표혈당·운동 모드를 설정하도록 교육함. 운동으로 혈당이 오르는 경우에는 같은 설정이 적절하지 않을 수 있음. 기기별 기능, 활성 인슐린과 식사 시점을 고려하고, 일반 혈당표를 그대로 기기 조작 지침으로 사용하지 않음 <mark style="color:$info;">[Diabetologia 2025]</mark>
-* 1형당뇨병·인슐린 결핍 또는 SGLT2 억제제 사용자는 혈당이 높지 않아도 오심·복통·구토·비정상 호흡이 있으면 케톤산증을 의심하고 운동을 중단해 평가함
+* 1형당뇨병·인슐린 결핍 또는 SGLT2 억제제 사용자는 혈당이 높지 않아도 구역·복통·구토·비정상 호흡이 있으면 케톤산증을 의심하고 운동을 중단해 평가함
 * 운동 후 지연성 저혈당은 흔히 6\~15시간 후 발생하고 최대 48시간까지 위험이 이어질 수 있으므로, 특히 오후·저녁 또는 장시간 운동 후에는 취침 전·야간을 포함한 CGM/혈당 관찰과 탄수화물·인슐린 조정 계획을 마련함 <mark style="color:$info;">[Diabetes Care 2016]</mark>
 * 운동 후 24시간 동안 일률적으로 음식 섭취를 늘리지 않고, 혈당 추세와 운동 반응에 따라 탄수화물·인슐린을 조절함
 * 고강도·무산소 운동은 일시적으로 혈당을 올릴 수 있음
@@ -257,7 +257,7 @@ flowchart TD
 ### <mark style="color:orange;">암 생존자·치료 중인 암환자</mark>
 
 * 진단·치료 단계와 관계없이 금기가 없다면 침상안정보다 활동을 유지하도록 권고함 <mark style="color:$info;">[Med Sci Sports Exerc 2019]</mark>
-* 목표는 일반 성인과 동일 — 중강도 유산소 150분/주 + 저항운동 주 2일 이상. 치료 관련 제한에 따라 종류·강도를 개별화하며 저강도·짧은 시간에서 시작해 점진적으로 늘림
+* 목표는 일반 성인과 동일 - 중강도 유산소 150분/주 + 저항운동 주 2일 이상. 치료 관련 제한에 따라 종류·강도를 개별화하며 저강도·짧은 시간에서 시작해 점진적으로 늘림
 * 항암화학요법·방사선치료 중에도 운동의 안전성과 효과가 보고되어 있음. 금기가 없고 피로의 교정 가능한 원인이 평가된 환자에서 운동은 암 관련 피로(cancer-related fatigue)를 예방·완화하기 위한 근거 기반의 주요 비약물 중재이며, 불필요한 장기 침상안정보다 허용 범위 내 활동 유지를 권고함 <mark style="color:$info;">[Med Sci Sports Exerc 2019; J Clin Oncol 2024]</mark>
 * 유방암·대장암·전립선암 생존자에서 신체활동과 낮은 사망 위험의 연관성이 보고됨. 암종·병기별로 근거 수준이 다름 <mark style="color:$info;">[CA Cancer J Clin 2022]</mark>
 * **CHALLENGE 무작위시험(2025)** : 수술·보조항암치료를 마친 고위험 2기 또는 3기 결장암 환자에서 3년 구조화 운동 프로그램은 무병생존을 개선했으며 전체생존 개선을 뒷받침하는 결과를 보였음. 근골격계 이상사건이 더 많았고, 모든 암종·치료 단계에 같은 효과를 일반화하지 않음 <mark style="color:$info;">[N Engl J Med 2025]</mark>
@@ -308,8 +308,8 @@ flowchart TD
 > **운동처방 예시 1. 비활동 성인 (시작 단계)**
 >
 > ```
-> 걷기(저강도 본 운동)   10~15분  주 3~4회
-> 준비운동·정리운동      전후 각각 5분 별도
+> 걷기(저강도 본 운동)  10~15분  주 3~4회
+> 준비운동·정리운동  전후 각각 5분 별도
 > ```
 >
 > _✽처음부터 권고량 전체를 채우려 하지 말고 현재보다 조금 더 움직이는 것을 목표로 하며, 2\~4주 간격으로 반응을 확인해 빈도·시간을 늘려 중강도 150분/주에 접근함. PEM이 있는 환자는 위 예시의 증량 일정을 적용하지 않음_
@@ -317,8 +317,8 @@ flowchart TD
 > **운동처방 예시 2. 건강한 성인 (표준 유지)**
 >
 > ```
-> 빠르게 걷기 또는 자전거(중강도)   30분          주 5회
-> 전신 근력운동(저항밴드·아령)      8~12회×1~3세트  주 2회
+> 빠르게 걷기 또는 자전거(중강도)  30분  주 5회
+> 전신 근력운동(저항밴드·아령)  8~12회×1~3세트  주 2회
 > ```
 >
 > _✽유산소 150분/주는 중강도 본 운동 시간이며 저강도 준비·정리운동은 별도로 시행함. 근력 2일/주를 병행하며, 고강도 운동을 안전하게 수행할 체력과 건강상태를 갖추었다면 유산소 부분을 고강도 75\~150분/주로 대체할 수 있음_
@@ -327,7 +327,7 @@ flowchart TD
 >
 > ```
 > 다중복합 운동(앉았다 일어서기, 뒤로 걷기 등)  10~15분  주 3회
-> 저강도 걷기 또는 수중운동                    15~20분  주 3~5회
+> 저강도 걷기 또는 수중운동  15~20분  주 3~5회
 > ```
 >
 > _✽낙상 위험이 높으면 보호자·전문가 감독하에 안전한 지지물 가까이에서 시행함. 뒤로 걷기가 불안정하면 지지물을 잡고 앉았다 일어서기·체중 이동 등으로 대체함. 기능적 균형·근력 강화를 포함하되 유산소활동도 능력에 맞게 병행함_
@@ -335,8 +335,8 @@ flowchart TD
 > **운동처방 예시 4. 2형당뇨병 (인슐린 사용)**
 >
 > ```
-> 중강도 유산소운동   30분  주 5회 (연속 2일을 초과하여 쉬지 않음)
-> 저항운동            주 2~3회 (비연속일)
+> 중강도 유산소운동  30분  주 5회 (연속 2일을 초과하여 쉬지 않음)
+> 저항운동  주 2~3회 (비연속일)
 > ```
 >
 > _✽운동 전 혈당 90\~150 mg/dL이면 탄수화물이 필요할 수 있음; 저혈당 대비 빠른 흡수 탄수화물 휴대, 오후·저녁 운동 후 지연성 저혈당 주의_
@@ -344,12 +344,12 @@ flowchart TD
 > **운동처방 예시 5. 임신 중 (금기 없음)**
 >
 > ```
-> 걷기·수영·고정식 자전거(중강도)   30분  주 5회 (합 150분/주)
+> 걷기·수영·고정식 자전거(중강도)  30분  주 5회 (합 150분/주)
 > ```
 >
-> _✽한 번에 30분이 어려우면 나누어 누적함. 임신 20주 이후 장시간 바로 누운 자세 운동은 피함; 어지럼·오심·호흡곤란 발생 시 중단 후 옆으로 누움_
+> _✽한 번에 30분이 어려우면 나누어 누적함. 임신 20주 이후 장시간 바로 누운 자세 운동은 피함; 어지럼·구역·호흡곤란 발생 시 중단 후 옆으로 누움_
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
 <table><thead><tr><th width="100">KCD-9</th><th>공식 한글명</th><th>공식 영문명</th></tr></thead><tbody><tr><td>Z72.3</td><td>육체운동결여에 관련된 문제</td><td>Problems related to lack of physical exercise</td></tr></tbody></table>
 
@@ -362,8 +362,8 @@ Z72.3은 신체활동 부족이 임상적으로 확인되어 이를 진단·상�
 ### <mark style="color:$success;">핵심 운동상담 지도</mark>
 
 * **운동처방 상담(FITT-VP)** - 현재 활동량·목표·선호도를 확인한 뒤 강도보다 빈도·시간부터 늘림; 강도는 심박수보다 말하기 검사·운동자각도(RPE)를 우선 활용
-* **β차단제** 등 심박수에 영향을 주는 약 - 심박수 기반 강도 설정이 부정확할 수 있음
-* **인슐린·인슐린분비촉진제** - 운동 전후와 필요 시 운동 중 혈당 또는 CGM 확인; 약물 감량·보충 탄수화물 계획을 미리 정함
+* **β-차단제** 등 심박수에 영향을 주는 약 - 심박수 기반 강도 설정이 부정확할 수 있음
+* **인슐린·인슐린분비촉진제** - 운동 전후와 필요시 운동 중 혈당 또는 CGM 확인; 약물 감량·보충 탄수화물 계획을 미리 정함
   * 빠르게 흡수되는 탄수화물 합계 약 15 g(예: 포도당 캔디 3\~4알, 과일주스 반 컵; 영양표시 확인)을 휴대하고 동반자에게 대처법을 알림
   * 운동 후 지연성 저혈당(특히 오후·저녁 운동)에 대비해 취침 전 혈당 확인
   * AID 사용자는 혈당이 내려가는 운동의 운동 모드를 보통 1\~2시간 전에 설정하는 등 기기별 교육
@@ -381,13 +381,13 @@ Z72.3은 신체활동 부족이 임상적으로 확인되어 이를 진단·상�
 
 * 보건복지부·한국건강증진개발원. 한국인을 위한 신체활동 지침서, 2023 개정판. [질병관리청 자료실](https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/helthEdcRecsroom/helthEdcRecsroomView.do?phledu_recsroom_sn=1931)
 * WHO. Guidelines on physical activity and sedentary behaviour. 2020. [지침](https://www.who.int/publications/i/item/9789240015128); 5세 미만은 [2019 지침](https://www.who.int/publications/i/item/9789241550536)을 구분하여 적용함.
-* U.S. Department of Health and Human Services. Physical Activity Guidelines for Americans, 2nd ed. 2018. [원문](https://health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf) — 상대적 노력도 0\~10 척도 포함.
+* U.S. Department of Health and Human Services. Physical Activity Guidelines for Americans, 2nd ed. 2018. [원문](https://health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf) - 상대적 노력도 0\~10 척도 포함.
 * 대한당뇨병학회. 2025 Clinical Practice Guidelines for Diabetes Management in Korea. Diabetes Metab J. 2025;49:582–783. [doi:10.4093/dmj.2025.0469](https://doi.org/10.4093/dmj.2025.0469)
-* ADA. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1):S89–S131. [doi:10.2337/dc26-S005](https://doi.org/10.2337/dc26-S005)
-* Colberg SR, et al. Physical Activity/Exercise and Diabetes: A Position Statement of the ADA. Diabetes Care. 2016;39:2065–2079. [doi:10.2337/dc16-1728](https://doi.org/10.2337/dc16-1728) — 운동 전 혈당 표·케톤·지연성 저혈당의 상세 근거.
+* ADA. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes-2026. Diabetes Care. 2026;49(Suppl 1):S89–S131. [doi:10.2337/dc26-S005](https://doi.org/10.2337/dc26-S005)
+* Colberg SR, et al. Physical Activity/Exercise and Diabetes: A Position Statement of the ADA. Diabetes Care. 2016;39:2065–2079. [doi:10.2337/dc16-1728](https://doi.org/10.2337/dc16-1728) - 운동 전 혈당 표·케톤·지연성 저혈당의 상세 근거.
 * Moser O, et al. Glucose management for exercise using CGM/isCGM systems in type 1 diabetes: EASD/ISPAD position statement. Diabetologia. 2020. [doi:10.1007/s00125-020-05263-9](https://doi.org/10.1007/s00125-020-05263-9)
 * Currier BS, et al. ACSM Position Stand: Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews. Med Sci Sports Exerc. 2026;58:851–872. [doi:10.1249/MSS.0000000000003897](https://doi.org/10.1249/MSS.0000000000003897)
-* Davies MJ, et al. Management of type 2 diabetes, 2026: ADA/EASD consensus report. Diabetologia. Published online October 2, 2026. [doi:10.1007/s00125-026-06855-7](https://doi.org/10.1007/s00125-026-06855-7) — 24시간 생활행동과 운동의 통합 관리.
+* Davies MJ, et al. Management of type 2 diabetes, 2026: ADA/EASD consensus report. Diabetologia. Published online October 2, 2026. [doi:10.1007/s00125-026-06855-7](https://doi.org/10.1007/s00125-026-06855-7) - 24시간 생활행동과 운동의 통합 관리.
 * Moser O, et al. The use of automated insulin delivery around physical activity and exercise in type 1 diabetes: EASD/ISPAD position statement. Diabetologia. 2025;68:255–280 (온라인 발표 2024.12.10). [doi:10.1007/s00125-024-06308-z](https://doi.org/10.1007/s00125-024-06308-z)
 * Myers J, et al. Exercise Prescriptions for Cardiovascular Health in Adults: 2026 ACC Scientific Statement. J Am Coll Cardiol. Published online October 15, 2026. [doi:10.1016/j.jacc.2026.09.008](https://doi.org/10.1016/j.jacc.2026.09.008)
 * ESC. 2026 ESC Guidelines for the management of heart failure. Eur Heart J. 2026;47:5346–5457. [doi:10.1093/eurheartj/ehag100](https://doi.org/10.1093/eurheartj/ehag100)
@@ -401,16 +401,16 @@ Z72.3은 신체활동 부족이 임상적으로 확인되어 이를 진단·상�
 * American Cancer Society. Nutrition and physical activity guideline for cancer survivors. 2022. [doi:10.3322/caac.21719](https://doi.org/10.3322/caac.21719)
 * ASCO–Society for Integrative Oncology. Management of Fatigue in Adult Survivors of Cancer: Guideline Update. 2024. [doi:10.1200/JCO.24.00541](https://doi.org/10.1200/JCO.24.00541)
 * Courneya KS, et al. Structured Exercise after Adjuvant Chemotherapy for Colon Cancer. N Engl J Med. 2025;393:13–25. [doi:10.1056/NEJMoa2502760](https://doi.org/10.1056/NEJMoa2502760)
-* NICE. NG206: ME/CFS—diagnosis and management. [에너지 관리·운동 권고](https://www.nice.org.uk/guidance/ng206/chapter/recommendations) — 에너지 한도 내 조절과 고정된 증량 회피.
+* NICE. NG206: ME/CFS-diagnosis and management. [에너지 관리·운동 권고](https://www.nice.org.uk/guidance/ng206/chapter/recommendations) - 에너지 한도 내 조절과 고정된 증량 회피.
 
 * CDC. Long COVID Clinical Guidance. [PEM 및 개별 관리](https://www.cdc.gov/long-covid/hcp/clinical-guidance/index.html)
-* CDC/NIOSH. [Heat-related illnesses](https://www.cdc.gov/niosh/heat-stress/about/illnesses.html); [Signs and Symptoms of Rhabdomyolysis](https://www.cdc.gov/niosh/rhabdo/signs-symptoms/index.html) — 운동 관련 열사병·횡문근융해증 경고.
+* CDC/NIOSH. [Heat-related illnesses](https://www.cdc.gov/niosh/heat-stress/about/illnesses.html); [Signs and Symptoms of Rhabdomyolysis](https://www.cdc.gov/niosh/rhabdo/signs-symptoms/index.html) - 운동 관련 열사병·횡문근융해증 경고.
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * 이 장의 운동량·혈당 조정 표는 임상 권고이며 의약품의 품목허가나 심장재활 급여 기준을 뜻하지 않음. 약물을 처방·조정할 때는 **처방 시 최신 품목정보/급여기준 조회** 원칙에 따라 [의약품안전나라](https://nedrug.mfds.go.kr/)의 성분·제품별 허가사항을 확인하고, 심장재활 급여는 실제 시행 시점의 건강보험심사평가원 고시를 확인함.
 
-* 질병코드 확인: 저장된 KCD9_251216(6).xlsx, ‘상병분류기호(전체)’ 및 ‘상병분류기호(완전코드)’의 Z723 항목 대조(2026-11-03).
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 

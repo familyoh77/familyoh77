@@ -562,7 +562,7 @@ graph TD
 * 식이 조절 : 저지방·저섬유 음식으로 소량·자주(4\~5끼), 작은 입자 식사(small-particle diet); 탄산음료, 알코올, 흡연 회피
 * 회피 약물 : GLP-1 RA(중단 전 심혈관·신장 이득을 함께 고려), opioid, 항콜린제, TCA
   * DPP-4 억제제는 위배출에 임상적으로 유의한 영향이 없어 회피 대상이 아님  <mark style="color:$info;">\[KDA 2025]</mark>
-* 위장운동촉진제 (☞ [위장운동촉진제](../224_/073_-gidrugs.md#gi-prokinetic-agent)) : metoclopramide 또는 erythromycin을 초기 약제로 제안하며, domperidone은 일차 약제로 권하지 않음  <mark style="color:$info;">\[AGA 2025]</mark>
+* 위장운동촉진제 (☞ [위장운동촉진제](../224_/073_-gidrugs.md#prokinetics)) : metoclopramide 또는 erythromycin을 초기 약제로 제안하며, domperidone은 일차 약제로 권하지 않음  <mark style="color:$info;">\[AGA 2025]</mark>
   * metoclopramide <mark style="color:blue;">\[</mark>[<mark style="color:blue;">맥페란</mark>](https://www.health.kr/drug/A11A0570A0089)<mark style="color:blue;">]</mark> : 염산염으로 1일 10\~30 ㎎을 2\~3회 분할, 식전. 투여 간격 ≥6시간, **최대 치료기간 5일**
     * 허가 적응증은 구역·구토이며, 해외의 위마비 용법(1일 4회, 최대 12주)을 그대로 적용하지 않음
     * 신기능 저하 시 감량 : CrCl 15\~60 ㎖/min은 최대 50%, ≤15 ㎖/min은 최대 75%

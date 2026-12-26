@@ -394,7 +394,7 @@ flowchart TD
 * HEART score는 원래 뚜렷한 STEMI가 아닌, 진단이 불확실한 흉통 환자를 대상으로 개발·검증된 도구임
   * 새로운 진단적 ST elevation 또는 그 밖의 고위험 허혈성 ECG 변화(예: 새 LBBB 동반 Sgarbossa 양성)가 있으면 HEART score로 저위험 여부를 판단하지 않고 즉시 ACS/STEMI 평가 경로로 전환할 것
 
-### <mark style="color:orange;">폐색전증 평가 도구</mark>
+### <mark style="color:orange;">폐색전증 평가 도구</mark> <a href="#pe-assessment" id="pe-assessment"></a>
 
 #### <mark style="color:$primary;">진단 가능성 평가 및 배제</mark>
 
@@ -471,7 +471,7 @@ flowchart TD
 
 <p align="center"><em><mark style="color:$info;">Ref. Harrison's Principles of internal medicine 20th ed. 2018. Table 11-1.</mark></em></p>
 
-### <mark style="color:orange;">비심폐성 흉통의 평가 및 감별</mark>
+### <mark style="color:orange;">비심폐성 흉통의 평가 및 감별</mark> <a href="#noncardiac" id="noncardiac"></a>
 
 #### <mark style="color:$primary;">식도·위장관 원인</mark>
 

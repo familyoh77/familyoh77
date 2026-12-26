@@ -97,25 +97,7 @@
 
 #### <mark style="color:$primary;">감염병별 백신 접종 방법</mark>
 
-| 종류                                              | 백신 접종 방법                                                        |
-| ----------------------------------------------- | --------------------------------------------------------------- |
-| B형간염(HepB)                                      | 영아: 대퇴부 전외측 근육주사; 소아·성인: 삼각근 근육주사                               |
-| 결핵(BCG, 피내용)                                    | 상완외측면 피내주사                                                      |
-| DTaP, DTaP-IPV, DTaP-IPV/Hib, DTaP-IPV-Hib-HepB | 영아: 대퇴부 전외측 근육주사; 소아: 삼각근 근육주사                                  |
-| Td/Tdap                                         | 삼각근 근육주사                                                        |
-| 폴리오(IPV)                                        | 영아: 대퇴부 전외측 근육주사 또는 대퇴부 외측 피하주사; 소아·성인: 삼각근 근육주사 또는 상완 외측면 피하주사 |
-| b형 헤모필루스 인플루엔자(Hib)                             | 영아: 대퇴부 전외측 근육주사; 소아·성인: 삼각근 근육주사                               |
-| 폐렴구균 PCV                                        | 영아: 대퇴부 전외측 근육주사; 소아·성인: 삼각근 근육주사                               |
-| 폐렴구균 PPSV23                                     | 대퇴부 전외측 또는 삼각근 근육주사, 혹은 대퇴부 외측 또는 상완 외측면 피하주사                   |
-| 로타바이러스(RV)                                      | 경구투여                                                            |
-| MMR·수두                                          | 상완외측면 피하주사                                                      |
-| A형간염(HepA)                                      | 영아: 대퇴부 전외측 근육주사; 소아·성인: 삼각근 근육주사                               |
-| 일본뇌염 불활성화·약독화 생백신                               | 상완외측면 피하주사                                                      |
-| 사람유두종바이러스(HPV)                                  | 삼각근 근육주사                                                        |
-| 인플루엔자 불활성화 백신(IIV)                              | 영아: 대퇴부 전외측 근육주사; 소아·성인: 삼각근 근육주사                               |
-| 장티푸스 불활성화 백신(ViCPS)                             | 삼각근 근육주사 또는 상완 외측면 피하주사                                         |
-| 장티푸스 약독화 생백신(Ty21a)                             | 경구투여                                                            |
-| 신증후군출혈열(HFRS)                                   | 삼각근 근육주사 또는 상완 외측면 피하주사                                         |
+<table><thead><tr><th width="350">종류</th><th>백신 접종 방법</th></tr></thead><tbody><tr><td>B형간염(HepB)</td><td>영아: 대퇴부 전외측 근육주사; 소아·성인: 삼각근 근육주사</td></tr><tr><td>결핵(BCG, 피내용)</td><td>상완외측면 피내주사</td></tr><tr><td>DTaP, DTaP-IPV, DTaP-IPV/Hib, DTaP-IPV-Hib-HepB</td><td>영아: 대퇴부 전외측 근육주사; 소아: 삼각근 근육주사</td></tr><tr><td>Td/Tdap</td><td>삼각근 근육주사</td></tr><tr><td>폴리오(IPV)</td><td>영아: 대퇴부 전외측 근육주사 또는 대퇴부 외측 피하주사; 소아·성인: 삼각근 근육주사 또는 상완 외측면 피하주사</td></tr><tr><td>b형 헤모필루스 인플루엔자(Hib)</td><td>영아: 대퇴부 전외측 근육주사; 소아·성인: 삼각근 근육주사</td></tr><tr><td>폐렴구균 PCV</td><td>영아: 대퇴부 전외측 근육주사; 소아·성인: 삼각근 근육주사</td></tr><tr><td>폐렴구균 PPSV23</td><td>대퇴부 전외측 또는 삼각근 근육주사, 혹은 대퇴부 외측 또는 상완 외측면 피하주사</td></tr><tr><td>로타바이러스(RV)</td><td>경구투여</td></tr><tr><td>MMR·수두</td><td>상완외측면 피하주사</td></tr><tr><td>A형간염(HepA)</td><td>영아: 대퇴부 전외측 근육주사; 소아·성인: 삼각근 근육주사</td></tr><tr><td>일본뇌염 불활성화·약독화 생백신</td><td>상완외측면 피하주사</td></tr><tr><td>사람유두종바이러스(HPV)</td><td>삼각근 근육주사</td></tr><tr><td>인플루엔자 불활성화 백신(IIV)</td><td>영아: 대퇴부 전외측 근육주사; 소아·성인: 삼각근 근육주사</td></tr><tr><td>장티푸스 불활성화 백신(ViCPS)</td><td>삼각근 근육주사 또는 상완 외측면 피하주사</td></tr><tr><td>장티푸스 약독화 생백신(Ty21a)</td><td>경구투여</td></tr><tr><td>신증후군출혈열(HFRS)</td><td>삼각근 근육주사 또는 상완 외측면 피하주사</td></tr></tbody></table>
 
 ### <mark style="color:orange;">이상 반응</mark> {#adverse-events}
 
@@ -135,7 +117,7 @@
 * 증상 : 보통 경미한 비특이적 발열, malaise, 근육통, 두통, 식욕 감소
 * 발생 : 생백신·비생백신 모두에서 가능하며, 발생 시점과 빈도는 제품별로 다름
 * 경과 : 생백신은 대략 접종 7\~21일(백신 바이러스의 잠복기에 해당) 후 발생하는 경향이 있으나 백신 종류별로 시점 차이가 크므로 아래 "예방접종 후 이상반응의 발생 시점 예시"를 함께 참고; 불활성화 백신의 전신 반응은 대개 접종 후 수 시간\~수일 이내로 더 이르게 발생
-* 치료법 : 충분한 수분 공급, 편안한 옷차림, 필요 시 연령·체중에 맞는 해열진통제. 해열을 위한 일상적인 미지근한 물 닦기·목욕이나 예방적 해열제 투여는 권고하지 않음
+* 치료법 : 충분한 수분 공급, 편안한 옷차림, 필요시 연령·체중에 맞는 해열진통제. 해열을 위한 일상적인 미지근한 물 닦기·목욕이나 예방적 해열제 투여는 권고하지 않음
 
 #### <mark style="color:$primary;">중증 알레르기 반응(anaphylaxis)</mark>
 
@@ -172,7 +154,7 @@
 * 접종 부위의 빠르게 커지는 발적·부종·통증, 봉와직염 의심 소견 또는 심한 국소 반응 → 당일 평가함. 넓은 종창만으로 Arthus 반응을 확정하지 않음  <mark style="color:$warning;">[당일~수일 내 평가]</mark>
 * DTaP 접종 후 ≥40.5℃의 고열, 3시간 이상 달래지지 않는 울음, 이미 회복된 저긴장성 저반응 삽화 또는 종료된 경련 → 당일 평가하고 이후 접종 계획에 필요한 병력을 기록함. 현재 의식·호흡·순환 이상 또는 경련이 있으면 위 즉각 조치 기준 적용함  <mark style="color:$warning;">[당일~수일 내 평가]</mark>
 * 호흡기·순환기 침범 없이 두드러기만 있는 경우 → 당일 평가 및 관찰함. 진행성 또는 다기관 증상이 동반되면 아나필락시스 기준으로 재평가함  <mark style="color:$warning;">[당일~수일 내 평가]</mark>
-* 임신부·중증 면역저하자에서 예상보다 심한 전신 반응, 지속되는 감각 이상이나 위약 → 당일 평가하고 필요 시 전문 진료함  <mark style="color:$warning;">[당일~수일 내 평가]</mark>
+* 임신부·중증 면역저하자에서 예상보다 심한 전신 반응, 지속되는 감각 이상이나 위약 → 당일 평가하고 필요시 전문 진료함  <mark style="color:$warning;">[당일~수일 내 평가]</mark>
 
 **조기 평가 및 추적**
 
@@ -315,7 +297,7 @@
 
 <mark style="color:cyan;">**보건의료인 예방접종**</mark>
 
-<table><thead><tr><th width="145">백신</th><th width="237">대상</th><th>접종·검사 원칙</th></tr></thead><tbody><tr><td>B형간염</td><td>혈액·체액 노출 위험이 있고 면역의 증거가 없는 보건의료인</td><td>기본접종 완료 1~2개월 후 anti-HBs 검사. &#x3C;10 mIU/mL이면 추가접종 또는 재접종 일정을 시행하고 다시 검사함. 두 차례 완전 접종 후에도 &#x3C;10이면 비반응자로 교육하고 노출 시 HBIG 지침을 적용함.</td></tr><tr><td>인플루엔자</td><td>모든 보건의료인</td><td>매 절기 1회</td></tr><tr><td>Tdap/Td</td><td>모든 보건의료인</td><td>Tdap 미접종자는 1회 접종 후 Td 또는 Tdap을 10년마다 접종함. 임신 때마다 임신 27~36주에 Tdap 1회</td></tr><tr><td>MMR</td><td>홍역·유행성이하선염·풍진 면역의 증거가 없는 보건의료인</td><td>MMR 2회(최소 4주 간격). 풍진만의 면역 확보 목적이면 최소 1회가 필요하지만 의료기관 노출 위험 때문에 통상 2회 접종력을 확인함.</td></tr><tr><td>수두</td><td>수두 면역의 증거가 없는 보건의료인</td><td>4~8주 간격 2회</td></tr><tr><td>코로나19</td><td>해당 절기 권고·기관 감염관리 기준에 해당하는 보건의료인</td><td>해당 절기 제품·횟수·간격 적용</td></tr></tbody></table>
+<table><thead><tr><th width="145">백신</th><th width="237">대상</th><th>접종·검사 원칙</th></tr></thead><tbody><tr><td>B형간염</td><td>혈액·체액 노출 위험이 있고 면역의 증거가 없는 보건의료인</td><td>기본접종 완료 1~2개월 후 anti-HBs 검사. &#x3C;10 mIU/㎖이면 추가접종 또는 재접종 일정을 시행하고 다시 검사함. 두 차례 완전 접종 후에도 &#x3C;10이면 비반응자로 교육하고 노출 시 HBIG 지침을 적용함.</td></tr><tr><td>인플루엔자</td><td>모든 보건의료인</td><td>매 절기 1회</td></tr><tr><td>Tdap/Td</td><td>모든 보건의료인</td><td>Tdap 미접종자는 1회 접종 후 Td 또는 Tdap을 10년마다 접종함. 임신 때마다 임신 27~36주에 Tdap 1회</td></tr><tr><td>MMR</td><td>홍역·유행성이하선염·풍진 면역의 증거가 없는 보건의료인</td><td>MMR 2회(최소 4주 간격). 풍진만의 면역 확보 목적이면 최소 1회가 필요하지만 의료기관 노출 위험 때문에 통상 2회 접종력을 확인함.</td></tr><tr><td>수두</td><td>수두 면역의 증거가 없는 보건의료인</td><td>4~8주 간격 2회</td></tr><tr><td>코로나19</td><td>해당 절기 권고·기관 감염관리 기준에 해당하는 보건의료인</td><td>해당 절기 제품·횟수·간격 적용</td></tr></tbody></table>
 
 * 면역의 증거와 접종 후 항체검사 필요성은 백신마다 다름
 * MMR·수두 백신을 적절히 완료한 뒤 일률적으로 항체검사를 반복하지 않음
@@ -422,7 +404,7 @@ _\*목/겨드랑이의 림프절이 비대해 질 수 있으나(단순 비화농
 #### <mark style="color:$primary;">접종 대상 및 방법</mark>
 
 * 대상 : ① 모든 신생아, ② 면역의 증거¹⁾가 없는 성인²⁾
-  * ¹⁾_연령에 맞는 완전접종 기록 또는 적절한 시점의 anti-HBs ≥10 mIU/mL 등을 확인함. 현재 HBsAg 양성자는 감염 평가·관리가 필요하며 백신으로 치료하지 않음_
+  * ¹⁾_연령에 맞는 완전접종 기록 또는 적절한 시점의 anti-HBs ≥10 mIU/㎖ 등을 확인함. 현재 HBsAg 양성자는 감염 평가·관리가 필요하며 백신으로 치료하지 않음_
   * ²⁾_국내 성인 접종은 면역의 증거와 노출 위험을 바탕으로 판단함. 만성 간질환·혈액투석·HIV 감염, 혈액·체액 노출 위험이 있는 의료인, HBsAg 양성자의 가족·성접촉자 등은 특히 접종 필요성을 확인함. 미국의 60세 연령 구분을 국내 접종 제한으로 적용하지 않음_
 
 <table><thead><tr><th width="91">차수</th><th width="135">권장 시기</th><th width="130">최소 연령</th><th>이전 접종과 최소간격</th></tr></thead><tbody><tr><td>1차</td><td>출생 시</td><td>출생</td><td>-</td></tr><tr><td>2차</td><td>1차 후 1개월</td><td>생후 4주</td><td>4주</td></tr><tr><td>3차</td><td>1차 후 6개월</td><td>생후 24주</td><td>2차 후 8주이며, 1차 후 16주 이상</td></tr></tbody></table>
@@ -475,7 +457,7 @@ _\*목/겨드랑이의 림프절이 비대해 질 수 있으나(단순 비화농
 
 #### <mark style="color:$primary;">**항체 검사 및 추가 접종**</mark>
 
-* 항체 검사¹⁾ : 정상 면역 일반인의 접종 후 anti-HBs 검사는 일률적으로 권고하지 않음. 접종 전 감염·면역 확인(HBsAg·anti-HBs·필요 시 anti-HBc)과 접종 후 반응 확인은 목적이 다르며, 고위험군에서는 목적에 맞는 검사를 선택함
+* 항체 검사¹⁾ : 정상 면역 일반인의 접종 후 anti-HBs 검사는 일률적으로 권고하지 않음. 접종 전 감염·면역 확인(HBsAg·anti-HBs·필요시 anti-HBc)과 접종 후 반응 확인은 목적이 다르며, 고위험군에서는 목적에 맞는 검사를 선택함
 * 추가 접종 : 정상 면역자에서 적절한 시점에 anti-HBs ≥10 mIU/㎖의 접종반응이 확인되었다면 의료인이라도 이후 항체가가 감소했다는 이유만으로 정기 추가접종하지 않음. 혈액투석·면역저하자는 별도 추적 기준 적용²⁾
   * _¹⁾접종 후 반응 확인의 주요 대상 : HBsAg 양성 또는 상태 미상 산모의 영아, 혈액·체액 노출 위험 의료인, 혈액투석 환자, HIV 감염 등 면역저하자, HBsAg 양성자의 성접촉자 등. 영아의 검사 시점과 투석·면역저하자의 추적은 별도 기준 적용함_\
     _&#xB2;⁾백신에 대한 면역 기억(immunologic memory)과 B형간염의 긴 잠복기로 인해 스스로 항체가가 상승되는 자가증폭(autoboosting) 현상이 나타남_
@@ -504,7 +486,7 @@ _\*목/겨드랑이의 림프절이 비대해 질 수 있으나(단순 비화농
 
 * 대상 : 모든 12\~23개월아, 면역의 증거가 없는 20~39세 성인 및 다음 위험군. 40세 이상은 항체검사 후 음성이면 접종을 고려함
   * A형간염 바이러스 감염 고위험: A형간염의 유행 지역 여행자나 장기 체류자, 남성 동성애자, 불법 약물 사용자, 직업적 노출 위험(실험실 종사자, 의료인, 군인)
-  * A형간염 바이러스 감염 시 중증 발병 위험 : 면역저하자, 만성 신질환, 장기 이식, B형/C형간염 감염, 만성 간질환, 지방간, 간 효소 수치 상승(≥2배, ≥6개월), 자가면역 간염, 고령자(특히 40세 이상)
+  * A형간염 바이러스 감염 시 중증 발병 위험 : 면역저하자, 만성콩팥병, 장기 이식, B형/C형간염 감염, 만성 간질환, 지방간, 간 효소 수치 상승(≥2배, ≥6개월), 자가면역 간염, 고령자(특히 40세 이상)
   * 기타 : A형간염 감염 고위험/중증 위험의 임신부, A형간염 유행 지역 출신으로 국내 이주 후 면역력이 확인되지 않은 경우, A형간염 감염자와 접촉할 기회가 많은 직업
   * 접종 대상자 중 ＜40세는 항체 검사 없이 접종하고, ≥40세에서는 기존 면역 가능성과 비용효과성을 고려하여 항체 검사 후 음성 시 접종할 수 있음. 이는 감염 시 중증화 위험을 정하는 절대 연령 기준과는 다른 개념임
 * 권장 접종 일정
@@ -561,13 +543,7 @@ _\*목/겨드랑이의 림프절이 비대해 질 수 있으나(단순 비화농
 
 * A형간염 환자와 밀접 접촉한 뒤 2주 이내에 시행하며, 예방조치 때문에 항체검사가 지연되지 않도록 한다. 백신과 면역글로불린을 함께 투여할 때는 서로 다른 부위에 근육주사함.
 
-| 대상            | 노출 후 2주 이내                                  | 2주 이후       |
-| ------------- | ------------------------------------------- | ----------- |
-| 생후 12개월 미만    | 면역글로불린 0.1 ㎖/㎏                              | 일반적으로 조치 없음 |
-| 만 1\~40세      | A형간염 백신                                     | 일반적으로 조치 없음 |
-| 만 41세 이상      | A형간염 백신; 감염 시 중증화 위험이 높으면 면역글로불린 0.1 ㎖/㎏ 병용 | 일반적으로 조치 없음 |
-| 백신 금기         | 면역글로불린 0.1 ㎖/㎏                              | 일반적으로 조치 없음 |
-| 면역저하자·만성 간질환자 | A형간염 백신＋면역글로불린 0.1 ㎖/㎏                      | 일반적으로 조치 없음 |
+<table><thead><tr><th width="200">대상</th><th width="360">노출 후 2주 이내</th><th>2주 이후</th></tr></thead><tbody><tr><td>생후 12개월 미만</td><td>면역글로불린 0.1 ㎖/㎏</td><td>일반적으로 조치 없음</td></tr><tr><td>만 1~40세</td><td>A형간염 백신</td><td>일반적으로 조치 없음</td></tr><tr><td>만 41세 이상</td><td>A형간염 백신; 감염 시 중증화 위험이 높으면 면역글로불린 0.1 ㎖/㎏ 병용</td><td>일반적으로 조치 없음</td></tr><tr><td>백신 금기</td><td>면역글로불린 0.1 ㎖/㎏</td><td>일반적으로 조치 없음</td></tr><tr><td>면역저하자·만성 간질환자</td><td>A형간염 백신＋면역글로불린 0.1 ㎖/㎏</td><td>일반적으로 조치 없음</td></tr></tbody></table>
 
 * 표의 면역글로불린 0.1 ㎖/㎏은 CDC의 A형간염 예방용 근육주사 면역글로불린 기준임. 국내 확보 가능한 제제의 농도·적응증·투여 경로를 확인하며 IVIG에 이 부피 용량을 그대로 적용하지 않음
 * 노출 후 2주가 지나면 백신과 면역글로불린의 해당 노출에 대한 예방 효과는 불확실하다. 다만 지속 노출이 예상되면 장기 예방을 위해 백신을 접종할 수 있다.
@@ -764,12 +740,7 @@ _\*목/겨드랑이의 림프절이 비대해 질 수 있으나(단순 비화농
    * 추가 : 4\~6세; IPV 또는 DTaP-IPV
    * 용법 : 0.5 ㎖; 영아- 대퇴부 전외측 IM, 큰 소아- 삼각근 IM or SC (☞ [접종방법](210_-vaccination.md#administration))
 
-| 차수 | 권장 시기        | 최소 연령  | 이전 접종과 최소간격 |
-| -- | ------------ | ------ | ----------- |
-| 1차 | 생후 2개월       | 생후 6주  | -           |
-| 2차 | 생후 4개월       | 생후 10주 | 4주          |
-| 3차 | 생후 6\~18개월 | 생후 14주 | ＜4세는 4주; ≥4세에서 최종 접종이면 2차 후 6개월 |
-| 4차 | 4\~6세      | 4세     | 3차 후 6개월    |
+<table><thead><tr><th width="90">차수</th><th width="180">권장 시기</th><th width="150">최소 연령</th><th>이전 접종과 최소간격</th></tr></thead><tbody><tr><td>1차</td><td>생후 2개월</td><td>생후 6주</td><td>-</td></tr><tr><td>2차</td><td>생후 4개월</td><td>생후 10주</td><td>4주</td></tr><tr><td>3차</td><td>생후 6~18개월</td><td>생후 14주</td><td>＜4세는 4주; ≥4세에서 최종 접종이면 2차 후 6개월</td></tr><tr><td>4차</td><td>4~6세</td><td>4세</td><td>3차 후 6개월</td></tr></tbody></table>
 
 2. 성인 (≥18세) : 기본접종을 완료하지 않았거나 접종력이 불명확하면 3회 일정을 완료. 기본접종을 완료한 성인 중 폴리오바이러스 노출 위험이 증가한 여행자¹⁾·실험실 종사자·의료인²⁾은 평생 1회 IPV 추가접종을 고려.
    *   _¹⁾폴리오 발생국 및 출국 요건은 수시로 바뀌므로 WHO·CDC의 여행 시점 국가별 정보를 확인함_
@@ -1141,7 +1112,7 @@ _\*목/겨드랑이의 림프절이 비대해 질 수 있으나(단순 비화농
 
 **주의(개별 위험-이득 평가; 접종을 일률적으로 피하지 않음)**
 
-* ≥5세의 천식, 만성 폐/심혈관 질환(고혈압 제외), 당뇨병, 신경/근육 질환, 신/간질환
+* ≥5세의 천식, 만성 폐/심혈관질환(고혈압 제외), 당뇨병, 신경/근육 질환, 신/간질환
 * 가임기 비임신 여성은 접종 후 4주간 임신을 피하도록 안내
 
 #### <mark style="color:$primary;">이상 반응</mark>
@@ -1467,7 +1438,7 @@ _\*목/겨드랑이의 림프절이 비대해 질 수 있으나(단순 비화농
 #### <mark style="color:$primary;">금기 및 주의 사항</mark>
 
 * 일반적 금기 사항 (☞ [금기](210_-vaccination.md#contraindications))
-* 임신 : 주사용 Vi 다당 백신은 자료는 부족하나 이론적 위험이 없어 필요 시 접종 가능; 경구용 Ty21a 생백신은 회피
+* 임신 : 주사용 Vi 다당 백신은 자료는 부족하나 이론적 위험이 없어 필요시 접종 가능; 경구용 Ty21a 생백신은 회피
 * 수유 : 주사용 백신 접종 가능, 접종을 이유로 수유를 중단하지 않음
 * HIV 감염을 포함한 면역저하자(활동성 암, 장기이식, 면역억제 치료 등)는 주사용 불활성화 백신을 사용함. CDC 여행지침상 Ty21a는 HIV 감염자에게도 금기이며, CD4 ≥200/µL만으로 경구 생백신을 허용하지 않음
 * 면역억제 치료 예정자는 가능하면 치료 시작 전 또는 면역 회복 후에 접종
@@ -1499,7 +1470,7 @@ _\*목/겨드랑이의 림프절이 비대해 질 수 있으나(단순 비화농
 
 <mark style="color:cyan;">**교차 접종**</mark>
 
-* 주사용 불활화 백신과 경구용 생백신은 작용 기전·제형이 달라 상호 교차접종 개념이 적용되지 않으며, 필요 시 이전 제품과 관계없이 해당 제품의 접종 일정을 새로 적용
+* 주사용 불활화 백신과 경구용 생백신은 작용 기전·제형이 달라 상호 교차접종 개념이 적용되지 않으며, 필요시 이전 제품과 관계없이 해당 제품의 접종 일정을 새로 적용
 
 <mark style="color:cyan;">**동시 접종**</mark>
 
@@ -1628,7 +1599,7 @@ WHO(2026)는 면역원성·방어 지속기간·영유아 적용성이 우수한
 
 <mark style="color:cyan;">**국내 RSV 예방요법 요약**</mark>
 
-<table><thead><tr><th width="157">예방수단</th><th width="237">국내 허가 대상</th><th>국내 적용 원칙</th></tr></thead><tbody><tr><td>장기지속 단클론항체<br><mark style="color:blue;">[베이포투스]</mark></td><td><ul><li>첫 RSV 유행철의 모든 신생아·영아</li><li>두 번째 유행철의 생후 24개월 이하 고위험 소아</li></ul></td><td>첫 유행철에는 1회 투여. ＜5 ㎏은 50 ㎎, ≥5 ㎏은 100 ㎎ IM. 두 번째 유행철 고위험 소아는 200 ㎎을 100 ㎎씩 서로 다른 두 부위에 IM</td></tr><tr><td>임신부용 백신<br><mark style="color:blue;">[아브리스보]</mark></td><td>임신 28~36주 임신부</td><td>0.5 mL IM 1회. 모체 접종을 통해 생후 6개월까지 영아의 RSV 하기도질환 예방을 목적으로 함</td></tr><tr><td>성인용 백신<br><mark style="color:blue;">[아렉스비]</mark><br><mark style="color:blue;">[아브리스보]</mark><br><mark style="color:blue;">[엠레스비아]</mark></td><td><ul><li>60세 이상 성인</li><li>18~59세 중 RSV 하기도질환 위험이 높은 성인</li></ul></td><td>0.5 mL IM 1회. 대한감염학회는 75세 이상 전체와 50~74세 고위험군을 우선 권고하며, 국내 유행 전 늦여름~초가을 접종을 고려</td></tr></tbody></table>
+<table><thead><tr><th width="157">예방수단</th><th width="237">국내 허가 대상</th><th>국내 적용 원칙</th></tr></thead><tbody><tr><td>장기지속 단클론항체<br><mark style="color:blue;">[베이포투스]</mark></td><td><ul><li>첫 RSV 유행철의 모든 신생아·영아</li><li>두 번째 유행철의 생후 24개월 이하 고위험 소아</li></ul></td><td>첫 유행철에는 1회 투여. ＜5 ㎏은 50 ㎎, ≥5 ㎏은 100 ㎎ IM. 두 번째 유행철 고위험 소아는 200 ㎎을 100 ㎎씩 서로 다른 두 부위에 IM</td></tr><tr><td>임신부용 백신<br><mark style="color:blue;">[아브리스보]</mark></td><td>임신 28~36주 임신부</td><td>0.5 ㎖ IM 1회. 모체 접종을 통해 생후 6개월까지 영아의 RSV 하기도질환 예방을 목적으로 함</td></tr><tr><td>성인용 백신<br><mark style="color:blue;">[아렉스비]</mark><br><mark style="color:blue;">[아브리스보]</mark><br><mark style="color:blue;">[엠레스비아]</mark></td><td><ul><li>60세 이상 성인</li><li>18~59세 중 RSV 하기도질환 위험이 높은 성인</li></ul></td><td>0.5 ㎖ IM 1회. 대한감염학회는 75세 이상 전체와 50~74세 고위험군을 우선 권고하며, 국내 유행 전 늦여름~초가을 접종을 고려</td></tr></tbody></table>
 
 ***
 
@@ -1754,7 +1725,7 @@ _<mark style="color:$info;">2026\~2027절기 사업계획 기준. 대상·제품
 #### <mark style="color:$primary;">Doxycycline</mark>
 
 * 대상 지역 : 다제 내성 원충 출현 지역
-* 예방 용량(국제 여행의학 기준) : 성인 100 ㎎ qd, 소아 2.2 ㎎/㎏ qd(최대 100 ㎎/d). CDC는 ≥8세에 사용하지만 **국내 일반적인 doxycycline 제제는 12세 미만 금기**이므로 8\~11세 예방 처방에 그대로 적용하지 않음. 국내 제품의 말라리아 예방 적응증·제형·허가사항을 확인함 <mark style="color:blue;">\[영풍독시사이클린정100밀리그램]</mark>
+* 예방 용량(국제 여행의학 기준) : 성인 100 ㎎ qd, 소아 2.2 ㎎/㎏ qd(최대 100 ㎎/d). CDC는 ≥8세에 사용하지만 **국내 일반적인 doxycycline 제제는 12세 미만 금기**이므로 8\~11세 예방 처방에 그대로 적용하지 않음. <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신정 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark>은 말라리아 예방 적응증이 없어 허가 외 사용에 해당함
 * 복용 기간 : 출발 1\~2일전\~위험 지역 이탈 후 4주간
 * 충분한 물로 복용하고 최소 30분간 눕지 않음. 철·칼슘·마그네슘 제제/제산제와 복용 간격을 두고 광과민에 대비함
 * 금기(국내 일반적인 제제) : 임부·임신 가능성이 있는 여성·수유부, 12세 미만 소아, 해당 성분 또는 tetracycline계 약물에 중증 과민반응 병력. 국제 지침과 국내 허가가 다르면 국내 사용 제품의 허가사항을 우선 확인함
@@ -1769,7 +1740,7 @@ _<mark style="color:$info;">2026\~2027절기 사업계획 기준. 대상·제품
     * ✽5\~＜11 ㎏ 예방 용량은 CDC 여행지침의 미국 허가 외 사용 기준임. 국내 제품의 예방 적응증·체중 기준과 소아정 유통 여부를 확인함. 소아정이 없으면 성인정을 임의로 분할하지 않고 정확한 조제 가능 여부 또는 대체약을 검토함
 * 복용 기간 : 출발 1\~2일전\~위험 지역 이탈 후 7일간; 음식/우유와 함께 복용
 * 부작용 : 복통, 구역, 구토, 두통
-* 금기 : 예방요법에서는 중증 신장애(CrCl ＜30 mL/min), 제품 성분에 중증 과민반응 병력
+* 금기 : 예방요법에서는 중증 신장애(CrCl ＜30 ㎖/min), 제품 성분에 중증 과민반응 병력
 * 임신 : 안전성 자료가 제한되어 다른 예방약을 우선하되, 대체약을 사용할 수 없고 말라리아 노출 위험이 큰 경우 개별적으로 이득과 위험을 평가
 * 수유 : 수유아의 체중이 ＜5 ㎏이면 권고하지 않음. 뇌전증은 일반적인 절대 금기가 아님
 
@@ -1948,13 +1919,7 @@ _<mark style="color:$info;">2026\~2027절기 사업계획 기준. 대상·제품
 
 #### <mark style="color:$primary;">노출 전·후 예방 조치</mark>
 
-| 상황                          | 백신 일정                          | HRIG           | 추가 조치                                    |
-| --------------------------- | ------------------------------ | -------------- | ---------------------------------------- |
-| 노출 전 예방접종(질병관리청 현재 안내) | 0일, 7일(총 2회) | 투여하지 않음 | 지속 노출 위험이 ≥3년이면 21일 또는 28일에 3차를 접종할 수 있음. 위험도별 항체검사·추가접종 및 국내 시행기관 기준 확인 |
-| 노출 전 예방접종(ACIP 지속위험 관리) | 0일, 7일(총 2회) | 투여하지 않음 | 위험군에 따라 주기적 항체검사 또는 1~3년 사이 항체검사/3주~3년 사이 추가접종을 적용함. 단기 노출 예방과 장기 위험 관리를 구분 |
-| 노출 후: 과거 완전 접종력 없음, 면역기능 정상 | 0·3·7·14일(총 4회, 질병관리청 현행 안내) | 0일에 20 IU/㎏ 1회(적응 시) | HRIG 적응증은 노출 범주·면역상태로 판정. 적응 시 가능한 양을 상처에 침윤하고 남은 양은 백신과 다른 부위에 IM |
-| 노출 후: 과거 완전 접종력 없음, 면역기능 저하 | 0·3·7·14·28일(총 5회, 질병관리청 현행 안내) | 0일에 20 IU/㎏ 1회 | 접종 완료 후 항체반응 확인 및 전문가 협의 |
-| 노출 후: 과거 WHO 인정 일정 완전 접종    | 0일, 3일(총 2회)                   | 투여하지 않음        | 불완전하거나 확인되지 않는 접종력은 미접종자로 관리             |
+<table><thead><tr><th width="160">상황</th><th width="170">백신 일정</th><th width="140">HRIG</th><th>추가 조치</th></tr></thead><tbody><tr><td>노출 전 예방접종(질병관리청 현재 안내)</td><td>0일, 7일(총 2회)</td><td>투여하지 않음</td><td>지속 노출 위험이 ≥3년이면 21일 또는 28일에 3차를 접종할 수 있음. 위험도별 항체검사·추가접종 및 국내 시행기관 기준 확인</td></tr><tr><td>노출 전 예방접종(ACIP 지속위험 관리)</td><td>0일, 7일(총 2회)</td><td>투여하지 않음</td><td>위험군에 따라 주기적 항체검사 또는 1~3년 사이 항체검사/3주~3년 사이 추가접종을 적용함. 단기 노출 예방과 장기 위험 관리를 구분</td></tr><tr><td>노출 후: 과거 완전 접종력 없음, 면역기능 정상</td><td>0·3·7·14일(총 4회, 질병관리청 현행 안내)</td><td>0일에 20 IU/㎏ 1회(적응 시)</td><td>HRIG 적응증은 노출 범주·면역상태로 판정. 적응 시 가능한 양을 상처에 침윤하고 남은 양은 백신과 다른 부위에 IM</td></tr><tr><td>노출 후: 과거 완전 접종력 없음, 면역기능 저하</td><td>0·3·7·14·28일(총 5회, 질병관리청 현행 안내)</td><td>0일에 20 IU/㎏ 1회</td><td>접종 완료 후 항체반응 확인 및 전문가 협의</td></tr><tr><td>노출 후: 과거 WHO 인정 일정 완전 접종</td><td>0일, 3일(총 2회)</td><td>투여하지 않음</td><td>불완전하거나 확인되지 않는 접종력은 미접종자로 관리</td></tr></tbody></table>
 
 * 노출 범주: 정상 피부를 핥거나 동물을 만진 정도(Ⅰ)는 통상 PEP 불필요. 출혈 없는 경미한 긁힘·찰과상(Ⅱ)은 상처 처치와 백신, 피부를 뚫는 교상·할큄·상처/점막의 타액 접촉·박쥐 직접 노출(Ⅲ)은 미접종자에서 상처 처치·백신·HRIG를 평가함. 면역저하자는 추가 예방 필요성을 전문기관과 즉시 협의함
 * HRIG(광견병 면역글로불린)은 가능한 한 상처 전체와 그 주변에 충분히 침윤시키는 것을 우선함. 해부학적으로 침윤이 어려운 만큼 남은 양이 있으면 백신 접종 부위와 떨어진 부위에 근육주사하며, 백신과 같은 주사기 또는 같은 부위에 함께 투여하지 않음.
@@ -1972,14 +1937,14 @@ _<mark style="color:$info;">2026\~2027절기 사업계획 기준. 대상·제품
 
 ***
 
-## 질병코드
+## <mark style="color:red;">질병코드</mark>
 
-* 사용자 보유 KCD9_251216(6).xlsx의 「상병분류기호(전체)」 및 「상병분류기호(완전코드)」와 직접 대조함. **Z23~Z27은 모두 불완전코드**이므로 기록·청구 시 감염병·백신에 맞는 완전코드를 선택함. 미국 ICD-10-CM의 모든 백신에 대한 단일 Z23 관행을 국내 KCD에 적용하지 않음
+* **Z23\~Z27은 모두 불완전코드**이므로 기록·청구 시 감염병·백신에 맞는 완전코드를 선택함. 미국 ICD-10-CM의 모든 백신에 대한 단일 Z23 관행을 국내 KCD에 적용하지 않음
 
 <table><thead><tr><th>코드</th><th>KCD-9 한글명</th><th>이 장의 적용 예</th></tr></thead><tbody><tr><td>Z23.0</td><td>콜레라에 대한 예방접종의 필요</td><td>콜레라</td></tr><tr><td>Z23.1</td><td>장티푸스-파라티푸스[TAB]에 대한 예방접종의 필요</td><td>장티푸스</td></tr><tr><td>Z23.2</td><td>결핵[BCG]에 대한 예방접종의 필요</td><td>BCG</td></tr><tr><td>Z23.5</td><td>파상풍에 대한 예방접종의 필요</td><td>파상풍 단독</td></tr><tr><td>Z23.6</td><td>디프테리아에 대한 예방접종의 필요</td><td>디프테리아 단독</td></tr><tr><td>Z23.7</td><td>백일해에 대한 예방접종의 필요</td><td>백일해 단독</td></tr><tr><td>Z23.8</td><td>기타 단일 세균성 질환에 대한 예방접종의 필요</td><td>폐렴구균·Hib·수막구균 등</td></tr><tr><td>Z24.0</td><td>회색질척수염에 대한 예방접종의 필요</td><td>IPV</td></tr><tr><td>Z24.1</td><td>절지동물매개바이러스뇌염에 대한 예방접종의 필요</td><td>일본뇌염</td></tr><tr><td>Z24.2</td><td>광견병에 대한 예방접종의 필요</td><td>공수병</td></tr><tr><td>Z24.3</td><td>황열병에 대한 예방접종의 필요</td><td>황열</td></tr><tr><td>Z24.4</td><td>홍역에 대한 예방접종의 필요</td><td>홍역 단독</td></tr><tr><td>Z24.5</td><td>풍진에 대한 예방접종의 필요</td><td>풍진 단독</td></tr><tr><td>Z24.6</td><td>바이러스간염에 대한 예방접종의 필요</td><td>A형·B형간염</td></tr><tr><td>Z25.0</td><td>볼거리에 대한 예방접종의 필요</td><td>유행성이하선염 단독</td></tr><tr><td>Z25.1</td><td>인플루엔자에 대한 예방접종의 필요</td><td>인플루엔자</td></tr><tr><td>Z25.8</td><td>기타 명시된 단일 바이러스질환에 대한 예방접종의 필요</td><td>수두·대상포진·HPV·로타바이러스·신증후군출혈열·RSV·엠폭스 등 명시된 단일 바이러스질환</td></tr><tr><td>Z27.1</td><td>디프테리아-파상풍-백일해[DTP]가 복합된 예방접종의 필요</td><td>DTaP·Tdap 등 DTP 복합</td></tr><tr><td>Z27.3</td><td>회색질척수염을 동반한 디프테리아-파상풍-백일해 [DTP+Polio]에 대한 예방접종의 필요</td><td>DTaP-IPV</td></tr><tr><td>Z27.4</td><td>홍역-유행성 이하선염-풍진[MMR]에 대한 예방접종의 필요</td><td>MMR</td></tr><tr><td>Z27.8</td><td>감염성 질환의 기타 복합에 대한 예방접종의 필요</td><td>Td·DTaP-IPV/Hib·6가 등 기타 복합</td></tr><tr><td>U11.9</td><td>상세불명의 코로나19에 대한 예방접종의 필요</td><td>코로나19 예방접종</td></tr><tr><td>Z29.1</td><td>예방적 면역요법</td><td>면역글로불린·nirsevimab 등 예방적 면역요법</td></tr><tr><td>Z29.2</td><td>기타 예방적 화학요법</td><td>말라리아 등 약물 예방요법</td></tr></tbody></table>
 
 * 표의 적용 예는 코드명에 따른 분류 예시이며 개별 사업의 전산 등록·청구 지침을 대체하지 않음. RSV 단클론항체는 백신과 구분하여 Z29.1 등 적절한 기록 코드를 검토하고 제품별 급여·사업 기준을 별도 확인함
-* 백신 이상반응은 실제 임상 진단과 외인코드를 구분함. 코로나19 백신의 유해작용 외인코드 U12.9는 엑셀에서 주상병 사용 불가로 표시되어 있으므로 단독 주상병으로 사용하지 않음
+* 백신 이상반응은 실제 임상 진단과 외인코드를 구분함. 코로나19 백신의 유해작용 외인코드 U12.9는 주상병 사용 불가 코드이므로 단독 주상병으로 사용하지 않음
 
 ### 비용지원 확인
 
@@ -2012,37 +1977,37 @@ _<mark style="color:$info;">2026\~2027절기 사업계획 기준. 대상·제품
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* 대한감염학회. [성인예방접종 2026년 개정안](https://www.ksid.or.kr/content/info/vaccine_rule_2026.php), [RSV 백신](https://www.ksid.or.kr/introduce/file/vaccine_rule_2026_01.pdf), [폐렴사슬알균 백신](https://www.ksid.or.kr/introduce/file/vaccine_rule_2026_02.pdf) — 국내 성인 임상 권고
-* CDC. [MMR](https://www.cdc.gov/measles/hcp/vaccine-considerations/index.html), [홍역 임상 개요·노출 후 예방](https://www.cdc.gov/measles/hcp/clinical-overview/index.html), [수두](https://www.cdc.gov/chickenpox/hcp/vaccine-considerations/index.html), [파상풍 상처 관리](https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html), [성인 일정 주석](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) — 국외 보완 기준
-* CDC Yellow Book 2026. [Malaria](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html) — 여행자 예방약의 용량·기간·G6PD 검사
+* 대한감염학회. [성인예방접종 2026년 개정안](https://www.ksid.or.kr/content/info/vaccine_rule_2026.php), [RSV 백신](https://www.ksid.or.kr/introduce/file/vaccine_rule_2026_01.pdf), [폐렴사슬알균 백신](https://www.ksid.or.kr/introduce/file/vaccine_rule_2026_02.pdf) - 국내 성인 임상 권고
+* CDC. [MMR](https://www.cdc.gov/measles/hcp/vaccine-considerations/index.html), [홍역 임상 개요·노출 후 예방](https://www.cdc.gov/measles/hcp/clinical-overview/index.html), [수두](https://www.cdc.gov/chickenpox/hcp/vaccine-considerations/index.html), [파상풍 상처 관리](https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html), [성인 일정 주석](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) - 국외 보완 기준
+* CDC Yellow Book 2026. [Malaria](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html) - 여행자 예방약의 용량·기간·G6PD 검사
 
 
-* CDC. [Vaccine administration](https://www.cdc.gov/vaccines/hcp/imz-best-practices/vaccine-administration.html), [Timing and spacing](https://www.cdc.gov/vaccines/hcp/imz-best-practices/timing-spacing-immunobiologics.html), [Contraindications and precautions](https://www.cdc.gov/vaccines/hcp/imz-best-practices/contraindications-precautions.html), [Child and adolescent schedule notes](https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-notes.html) — 국외 보완 기준
-* CDC. [Influenza ACIP recommendations](https://www.cdc.gov/flu/hcp/acip/), [Meningococcal risk indications](https://www.cdc.gov/meningococcal/hcp/vaccine-recommendations/risk-indications.html) — 국외 금기·위험군 기준
+* CDC. [Vaccine administration](https://www.cdc.gov/vaccines/hcp/imz-best-practices/vaccine-administration.html), [Timing and spacing](https://www.cdc.gov/vaccines/hcp/imz-best-practices/timing-spacing-immunobiologics.html), [Contraindications and precautions](https://www.cdc.gov/vaccines/hcp/imz-best-practices/contraindications-precautions.html), [Child and adolescent schedule notes](https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-notes.html) - 국외 보완 기준
+* CDC. [Influenza ACIP recommendations](https://www.cdc.gov/flu/hcp/acip/), [Meningococcal risk indications](https://www.cdc.gov/meningococcal/hcp/vaccine-recommendations/risk-indications.html) - 국외 금기·위험군 기준
 * AAP Committee on Infectious Diseases. [Recommendations for Prevention and Control of Influenza in Children, 2026-2027: Policy Statement](https://doi.org/10.1542/peds.2026-078778). Pediatrics. 2026;158(5):e2026078778. - 접종 후 열성 경련, 금기·주의 사항
-* IDSA. [2026–2027 Seasonal RTI vaccinations in immunocompromised patients](https://www.idsociety.org/practice-guideline/Seasonal-RTI-Vaccinations-in-Immunocompromised-Patients/) — 면역저하자 접종 시점 참고
-* GSK. [Shingrix 장기 추적 자료](https://us.gsk.com/en-us/media/press-releases/new-long-term-data-show-shingrix-continues-to-provide-high-protection-against-shingles/) — 제품별 장기 효과
-* WHO. [Typhoid vaccines: position paper, August 2026](https://www.who.int/publications/i/item/who-wer10132-166-180); CDC Yellow Book. [Typhoid and paratyphoid fever](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html), [Long-term travelers](https://www.cdc.gov/yellow-book/hcp/travel-for-work-other/long-term-travelers-and-expatriates.html) — 여행의학 참고
-* EMA. [Dukoral product information](https://www.ema.europa.eu/en/documents/product-information/dukoral-epar-product-information_en.pdf) — 연령별 추가접종 간격
-* 질병관리청 국가건강정보포털. [공수병](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6760); CDC. [Rabies post-exposure prophylaxis](https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html), [Rabies biologics](https://www.cdc.gov/rabies/hcp/clinical-care/biologics.html) — 국내 노출 전 안내와 국제 노출 후 참고 일정(현행 국내 PEP는 아래 질병관리청 자료도 참조)
+* IDSA. [2026–2027 Seasonal RTI vaccinations in immunocompromised patients](https://www.idsociety.org/practice-guideline/Seasonal-RTI-Vaccinations-in-Immunocompromised-Patients/) - 면역저하자 접종 시점 참고
+* GSK. [Shingrix 장기 추적 자료](https://us.gsk.com/en-us/media/press-releases/new-long-term-data-show-shingrix-continues-to-provide-high-protection-against-shingles/) - 제품별 장기 효과
+* WHO. [Typhoid vaccines: position paper, August 2026](https://www.who.int/publications/i/item/who-wer10132-166-180); CDC Yellow Book. [Typhoid and paratyphoid fever](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html), [Long-term travelers](https://www.cdc.gov/yellow-book/hcp/travel-for-work-other/long-term-travelers-and-expatriates.html) - 여행의학 참고
+* EMA. [Dukoral product information](https://www.ema.europa.eu/en/documents/product-information/dukoral-epar-product-information_en.pdf) - 연령별 추가접종 간격
+* 질병관리청 국가건강정보포털. [공수병](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6760); CDC. [Rabies post-exposure prophylaxis](https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html), [Rabies biologics](https://www.cdc.gov/rabies/hcp/clinical-care/biologics.html) - 국내 노출 전 안내와 국제 노출 후 참고 일정(현행 국내 PEP는 아래 질병관리청 자료도 참조)
 
 
-* WHO. [말라리아 백신](https://www.who.int/news-room/questions-and-answers/item/q-a-on-rts-s-malaria-vaccine) — 유행지역 소아의 백신 권고와 여행자 화학예방의 구분
+* WHO. [말라리아 백신](https://www.who.int/news-room/questions-and-answers/item/q-a-on-rts-s-malaria-vaccine) - 유행지역 소아의 백신 권고와 여행자 화학예방의 구분
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* 질병관리청. [2026년 국가예방접종 지침(의료기관용), 10.2. 수정본](https://www.kdca.go.kr/bbs/kdca/55/310147/download.do) — 국내 실시기준·단축인정·접종 후 관찰
-* 질병관리청 예방접종도우미. [인플루엔자](https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=134&menuLv=1), [코로나19](https://nip.kdca.go.kr/irhp/covd/goCov19Vcnt.do?menuCd=47&menuLv=4) — 2026~2027절기 사업 일정·용량·대상
-* 질병관리청. [인플루엔자 국가예방접종 조기 시행 안내](https://m.korea.kr/news/policyNewsView.do?newsId=148972079&pWise=mSub&pWiseSub=RT5) — 2026~2027절기 어린이·임신부 및 어르신의 변경 시작일
-* 식품의약품안전처. [의약품안전나라](https://nedrug.mfds.go.kr/) — 실제 사용 제품의 최신 허가 대상·용량·금기·주의사항 확인
-* SK바이오사이언스. [스카이조스터 제품정보](https://www.skbioscience.com/kr/business/products_01_01?id=2) — 약 0.5 ㎖ 피하주사, 용해 후 사용시간
-* 한국MSD. [가다실9 제품정보·FAQ](https://gardasil9.co.kr/faq/) — 국내 성별·연령 허가범위 및 4가 완료 후 9가 접종 가능 조건
-* 영풍제약. [영풍독시사이클린정100밀리그램 제품정보](https://www.yppharm.co.kr/eng/bbs/board.php?bo_table=product_02&wr_id=136) — 국내 연령·금기 확인; 말라리아 예방은 국내 제품 적응증을 별도로 확인함
+* 질병관리청. [2026년 국가예방접종 지침(의료기관용), 10.2. 수정본](https://www.kdca.go.kr/bbs/kdca/55/310147/download.do) - 국내 실시기준·단축인정·접종 후 관찰
+* 질병관리청 예방접종도우미. [인플루엔자](https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=134&menuLv=1), [코로나19](https://nip.kdca.go.kr/irhp/covd/goCov19Vcnt.do?menuCd=47&menuLv=4) - 2026~2027절기 사업 일정·용량·대상
+* 질병관리청. [인플루엔자 국가예방접종 조기 시행 안내](https://m.korea.kr/news/policyNewsView.do?newsId=148972079&pWise=mSub&pWiseSub=RT5) - 2026~2027절기 어린이·임신부 및 어르신의 변경 시작일
+* 식품의약품안전처. [의약품안전나라](https://nedrug.mfds.go.kr/) - 실제 사용 제품의 최신 허가 대상·용량·금기·주의사항 확인
+* SK바이오사이언스. [스카이조스터 제품정보](https://www.skbioscience.com/kr/business/products_01_01?id=2) - 약 0.5 ㎖ 피하주사, 용해 후 사용시간
+* 한국MSD. [가다실9 제품정보·FAQ](https://gardasil9.co.kr/faq/) - 국내 성별·연령 허가범위 및 4가 완료 후 9가 접종 가능 조건
+* 약학정보원. [모노신정 100 ㎎](https://www.health.kr/drug/A11A1590B0042) - 국내 연령·금기 확인; 말라리아 예방은 허가 외 사용
 
-* 질병관리청. [공수병 예방 및 관리](https://www.kdca.go.kr/bbs/kdca/50/307644/download.do) — 국내 PrEP·PEP 일정과 노출 범주
-* 질병관리청 예방접종도우미. [엠폭스 접종 안내](https://nip.kdca.go.kr/irhp/mpox/goRsrv.do) — 국내 대상·경로별 용량·횟수 및 노출 후 접종
-* 식품의약품안전처. [의약품안전나라](https://nedrug.mfds.go.kr/) — 하브릭스주(200108708: 만 18세부터 1 ㎖), 아박심80U소아용주(200610732: 2025.2.21. 취하), 아박심160U성인용주(201109676: 만 16세 이상), 아브리스보주(202602372)의 허가사항 확인
-* KCD9_251216(6).xlsx. 사용자 보유 KCD-9 엑셀, 「상병분류기호(전체)」·「상병분류기호(완전코드)」 — 예방접종 및 예방적 면역·화학요법 코드 직접 대조
+* 질병관리청. [공수병 예방 및 관리](https://www.kdca.go.kr/bbs/kdca/50/307644/download.do) - 국내 PrEP·PEP 일정과 노출 범주
+* 질병관리청 예방접종도우미. [엠폭스 접종 안내](https://nip.kdca.go.kr/irhp/mpox/goRsrv.do) - 국내 대상·경로별 용량·횟수 및 노출 후 접종
+* 식품의약품안전처. [의약품안전나라](https://nedrug.mfds.go.kr/) - 하브릭스주(200108708: 만 18세부터 1 ㎖), 아박심80U소아용주(200610732: 2025.2.21. 취하), 아박심160U성인용주(201109676: 만 16세 이상), 아브리스보주(202602372)의 허가사항 확인
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 
 ***
@@ -2065,7 +2030,7 @@ _<mark style="color:$info;">2026\~2027절기 사업계획 기준. 대상·제품
 #### <mark style="color:$primary;">접종 후 어떻게 관리하나요?</mark>
 
 * **접종 후 20~30분간 병원(또는 접종 장소)에서 머무르십시오.** 알레르기 병력이 있으면 최소 30분 관찰합니다. 귀가 후에도 호흡곤란·부종·의식 저하가 생기면 즉시 응급진료를 받으십시오.
-* **접종 부위 통증·붓기·미열은 흔한 반응입니다.** 대부분 1\~3일 이내 좋아지며, 냉찜질과 필요 시 해열진통제로 편하게 지낼 수 있습니다. 수일 내 호전되지 않으면 상담하고, 빠르게 악화하거나 고열·심한 처짐이 있으면 당일 진료를 받으십시오. MMR은 1~2주 후 발열·발진이 생길 수 있고 BCG 접종 부위는 수 주에 걸쳐 변하므로 별도 안내를 따르십시오.
+* **접종 부위 통증·붓기·미열은 흔한 반응입니다.** 대부분 1\~3일 이내 좋아지며, 냉찜질과 필요시 해열진통제로 편하게 지낼 수 있습니다. 수일 내 호전되지 않으면 상담하고, 빠르게 악화하거나 고열·심한 처짐이 있으면 당일 진료를 받으십시오. MMR은 1~2주 후 발열·발진이 생길 수 있고 BCG 접종 부위는 수 주에 걸쳐 변하므로 별도 안내를 따르십시오.
 * **접종 부위를 문지르지 마십시오.** 마른 솜이나 거즈로 몇 초간 가볍게 눌러 주십시오. 피가 잘 멎지 않는 질환이 있으면 미리 알리고 2분 이상 지그시 눌러 주십시오.
 * **MMR·수두 접종 후에는 4주간 임신을 피하십시오.** 다른 생백신은 제품별로 정한 피임 기간을 의료진에게 확인하십시오.
 

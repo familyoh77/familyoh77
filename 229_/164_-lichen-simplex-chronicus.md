@@ -191,7 +191,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">TCA</mark>
 
-(☞ [TCA](../231_/213_-antidepressants-and-anxiolytics.md#tricyclic-antidepressant-tca))
+(☞ [TCA](../231_/213_-antidepressants-and-anxiolytics.md#tca))
 
 * amitriptyline : 10\~25 ㎎ hs <mark style="color:blue;">\[[에트라빌](https://www.health.kr/drug/A11A0570B0082)]</mark>; LSC/소양증에는 허가 외 사용
 * 에트라빌은 심근경색 회복 초기·녹내장·전립선비대 등 배뇨장애·부정맥·급성 섬망·MAO 억제제 투여 중 등에서 금기임. 저용량 허가 외 사용에도 해당 금기를 적용하며 단순 부작용 관찰로 대체하지 않음; 다른 TCA는 해당 제품의 허가사항을 따름

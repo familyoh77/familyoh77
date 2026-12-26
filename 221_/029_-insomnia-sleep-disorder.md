@@ -726,7 +726,7 @@ flowchart TD
 
 * [5 ㎎](https://health.kr/drug/2026062400007) qd 취침 직전 <mark style="color:blue;">\[데이비고]</mark>, 반응·내약성에 따라 최대 [10 ㎎](https://www.health.kr/drug/2026062400008); 최소 7시간의 수면 가능 시간 확보
 * 향정신성의약품으로 마약류 관리 규정을 적용
-* 강력한 또는 중등도 [CYP3A 억제제](../231_/220_-caution_drugs.md#cyp3a4-억제제)(예: clarithromycin, itraconazole, fluconazole, diltiazem)와 병용 회피; 약한 CYP3A 억제제 병용 시 최대 5 ㎎
+* 강력한 또는 중등도 [CYP3A 억제제](../231_/220_-caution_drugs.md#cyp3a)(예: clarithromycin, itraconazole, fluconazole, diltiazem)와 병용 회피; 약한 CYP3A 억제제 병용 시 최대 5 ㎎
 * 중등도 간장애 환자에서 최대 5 ㎎, 중증 간장애에서는 회피
 * 강력한·중등도 CYP3A 유도제(예: rifampin, carbamazepine)와도 병용하지 않음. 식사와 함께 또는 식사 직후 복용하면 입면 효과가 지연될 수 있음
 * 한밤중에 깨어 업무 등 활동을 해야 할 가능성이 있으면 복용하지 않음

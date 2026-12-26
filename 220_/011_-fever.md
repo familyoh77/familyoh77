@@ -46,7 +46,7 @@
 * 재귀열(relapsing fever) : 한 질환의 경과에서 무열기를 사이에 두고 발열이 다시 나타나는 양상 (예: 삼일열말라리아의 재발)
 * 이중 매일열(double quotidian fever) : 하루에 체온이 두 차례 뚜렷하게 치솟는 양상 (예: 성인형 스틸병)
 * 이상성 발열(biphasic fever) : 한 질환의 경과 중 열이 일시적으로 가라앉았다가 다시 오르는 양상 (예: 황열, 뎅기열, 렙토스피라증, 일부 엔테로바이러스 감염)
-* 주기열(periodic fever) : 발열이 비교적 일정한 간격으로 반복되는 양상 (예: [PFAPA syndrome](../222_/054_-stomatitis.md#pfapa))
+* 주기열(periodic fever) : 발열이 비교적 일정한 간격으로 반복되는 양상 (예: [PFAPA syndrome](../222_/054_-stomatitis.md#oral-ulcer-biopsy))
 
 #### <mark style="color:$primary;">발열 치료에 대한 논란</mark>
 

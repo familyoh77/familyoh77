@@ -241,7 +241,7 @@
 
 **언제 시행하는가**
 
-* 3개월 이상 지속되는 광범위 통증 + 피로·수면 장애·인지 증상
+* 3개월 이상 지속되는 광범위 통증 + 피로·수면장애·인지 증상
 
 **검사 방법**
 
@@ -498,7 +498,7 @@
 
 **언제 시행하는가**
 
-* SSRI·SNRI·MAOI·linezolid·tramadol·meperidine·methadone·fentanyl·dextromethorphan·lithium·triptan·St. John's wort 등 병용·증량 후 초조, 발한, 떨림, 설사, 빈맥, 발열
+* SSRI·SNRI·MAO 억제제·linezolid·tramadol·meperidine·methadone·fentanyl·dextromethorphan·lithium·triptan·St. John's wort 등 병용·증량 후 초조, 발한, 떨림, 설사, 빈맥, 발열
 
 **검사 방법**
 
@@ -661,7 +661,7 @@
 
 * [Endocrine Society. Vitamin D for the Prevention of Disease, 2024.](https://support.endocrine.org/clinical-practice-guidelines/vitamin-d-for-prevention-of-disease)
 * [ESCEO/IOF/IFCC consensus on bone turnover markers, 2025.](https://pmc.ncbi.nlm.nih.gov/articles/PMC12064614/)
-* [ADA. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2026. Diabetes Care 2026.](https://doi.org/10.2337/dc26-S012)
+* [ADA. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes-2026. Diabetes Care 2026.](https://doi.org/10.2337/dc26-S012)
 * [Herman WH, et al. Use of the Michigan Neuropathy Screening Instrument in the DCCT/EDIC cohort. Diabet Med 2012;29:937-944.](https://pubmed.ncbi.nlm.nih.gov/22417277/)
 * [Wolfe F, et al. 2016 revisions to the 2010/2011 fibromyalgia diagnostic criteria. Semin Arthritis Rheum 2016;46:319-329.](https://doi.org/10.1016/j.semarthrit.2016.08.012)
 * [Aletaha D, et al. 2010 rheumatoid arthritis classification criteria: an ACR/EULAR collaborative initiative. Arthritis Rheum 2010;62:2569-2581.](https://doi.org/10.1002/art.27584)

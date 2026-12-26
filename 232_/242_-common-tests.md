@@ -30,7 +30,7 @@
 * 65세 초과는 WHO 별도 절단값이 없음 - 검사실 참고범위와 임상 맥락으로 판단하고 정상 노화로 넘기지 않음
 * RPI = (망상적혈구% × 환자 Hct ÷ 정상 Hct) ÷ 성숙보정계수(Hct에 따라 1\~3) : ＜2 생성 부적절, 약 2\~3 이상 출혈·용혈에 대한 적절한 반응
 
-<table><thead><tr><th width="150">MCV</th><th width="300">주요 원인</th><th>진단 단서</th></tr></thead><tbody><tr><td><strong>소구성 (＜80 fL)</strong></td><td>철결핍, 염증성 빈혈, thalassemia, 드물게 sideroblastic anemia·납중독</td><td>철 검사, CRP/ESR, RBC 수·Mentzer index, 필요 시 Hb 전기영동·유전검사</td></tr><tr><td><strong>정구성 (80~100 fL)</strong></td><td>급성 출혈, CKD, 염증, 용혈, 내분비질환, 초기·혼합 결핍, 골수질환</td><td>망상적혈구 반응이 첫 분기</td></tr><tr><td><strong>대구성 (＞100 fL)</strong></td><td>B12·엽산 결핍, 알코올, 간질환, 갑상선저하증, 약물, 망상적혈구 증가, MDS</td><td>대난원적혈구·과분엽 호중구는 거대적아구성 과정 시사</td></tr></tbody></table>
+<table><thead><tr><th width="150">MCV</th><th width="300">주요 원인</th><th>진단 단서</th></tr></thead><tbody><tr><td><strong>소구성 (＜80 fL)</strong></td><td>철결핍, 염증성 빈혈, thalassemia, 드물게 sideroblastic anemia·납중독</td><td>철 검사, CRP/ESR, RBC 수·Mentzer index, 필요시 Hb 전기영동·유전검사</td></tr><tr><td><strong>정구성 (80~100 fL)</strong></td><td>급성 출혈, CKD, 염증, 용혈, 내분비질환, 초기·혼합 결핍, 골수질환</td><td>망상적혈구 반응이 첫 분기</td></tr><tr><td><strong>대구성 (＞100 fL)</strong></td><td>B12·엽산 결핍, 알코올, 간질환, 갑상선저하증, 약물, 망상적혈구 증가, MDS</td><td>대난원적혈구·과분엽 호중구는 거대적아구성 과정 시사</td></tr></tbody></table>
 
 * Mentzer index = MCV(fL) ÷ RBC(10⁶/㎕) : ＜13 thalassemia trait, ≥13 철결핍 쪽 - 선별 보조지표
 
@@ -150,7 +150,7 @@
   * 안정된 환자 : CBC·CrCl·간기능 최소 연 1회
   * ≥75세(특히 dabigatran)·허약 : 약 4개월마다
   * CrCl ≤60 ㎖/min : 신기능 재검 간격 CrCl ÷ 10개월 이내 (예 : CrCl 40이면 4개월). 고령·허약 기준도 해당하면 더 짧은 간격을 선택
-  * 탈수·감염·급성 신손상, 출혈, 새 상호작용 약물 : 예정일을 기다리지 않고 재평가
+  * 탈수·감염·급성콩팥손상, 출혈, 새 상호작용 약물 : 예정일을 기다리지 않고 재평가
 
 **해석·절단값**
 
@@ -193,13 +193,13 @@
 
 * 하기도감염 항생제 판단 <mark style="color:$info;">\[NICE 2023]</mark>
 
-<table><thead><tr><th width="150">CRP</th><th>대응</th></tr></thead><tbody><tr><td><strong>＜20 ㎎/L</strong></td><td>항생제를 통상 처방하지 않음</td></tr><tr><td><strong>20~100 ㎎/L</strong></td><td>임상 소견·위험 인자와 종합하여 지연(back-up) 처방 고려</td></tr><tr><td><strong>＞100 ㎎/L</strong></td><td>항생제 처방; 폐렴·중증 세균 감염 가능성과 추가 검사·의뢰 필요성 평가</td></tr></tbody></table>
+<table><thead><tr><th width="150">CRP</th><th>대응</th></tr></thead><tbody><tr><td><strong>＜20 ㎎/L</strong></td><td>항생제를 통상 처방하지 않음</td></tr><tr><td><strong>20~100 ㎎/L</strong></td><td>임상 소견·위험인자와 종합하여 지연(back-up) 처방 고려</td></tr><tr><td><strong>＞100 ㎎/L</strong></td><td>항생제 처방; 폐렴·중증 세균 감염 가능성과 추가 검사·의뢰 필요성 평가</td></tr></tbody></table>
 
 * 이미 세균성 CAP가 의심되는 환자에서 낮은 CRP만으로 항생제를 보류하지 않음
 
 **위양성·위음성**
 
-* 낮게 나오는 경우 : 증상 발생 초기(12시간 이내), 고령자·면역 저하자, 중증 간부전, tocilizumab 등 IL-6 억제제 사용
+* 낮게 나오는 경우 : 증상 발생 초기(12시간 이내), 고령자·면역저하자, 중증 간부전, tocilizumab 등 IL-6 억제제 사용
 * 감염 없이 높은 경우 : 수술·외상·화상, 자가면역질환, 악성 종양, 심근경색, 비만(경도 상승)
 
 **급여**
@@ -255,15 +255,15 @@
 
 **해석·절단값**
 
-* CKD : eGFR ＜60 ㎖/min/1.73㎡ 또는 알부민뇨 등 신손상 표지가 3개월 이상 지속
+* CKD : eGFR ＜60 ㎖/min/1.73㎡ 또는 알부민뇨 등 콩팥손상 표지가 3개월 이상 지속
 * GFR 병기 : G1 ≥90, G2 60\~89, G3a 45\~59, G3b 30\~44, G4 15\~29, G5 ＜15
 * 약물 용량은 해당 약의 허가 기준(eGFR인지 CrCl인지)을 확인 - NOAC은 CrCl 기준
   * Gabapentin·pregabalin은 Cockcroft–Gault CrCl(㎖/min)과 해당 품목 허가사항에 따라 용량을 조절
-  * 신손상 위험이 있으면 전신 NSAID 시작 전에 Cr/eGFR·K를 확인하고, ACE 억제제·ARB 및 이뇨제 병용 등 고위험군은 시작 후 1~2주 이내 재검을 고려. eGFR ＜30 ㎖/min/1.73㎡에서는 전신 NSAID를 원칙적으로 피하고 품목별 금기는 허가사항 확인
+  * 콩팥손상 위험이 있으면 전신 NSAID 시작 전에 Cr/eGFR·K를 확인하고, ACE 억제제·ARB 및 이뇨제 병용 등 고위험군은 시작 후 1~2주 이내 재검을 고려. eGFR ＜30 ㎖/min/1.73㎡에서는 전신 NSAID를 원칙적으로 피하고 품목별 금기는 허가사항 확인
 
 **위양성·위음성**
 
-* 급성 신손상·탈수 등 혈청 Cr이 빠르게 변하면 eGFR과 추정 CrCl이 부정확할 수 있음. 시간에 따른 Cr·요량·체액 상태를 함께 평가하고 안정 후 재검
+* 급성콩팥손상·탈수 등 혈청 Cr이 빠르게 변하면 eGFR과 추정 CrCl이 부정확할 수 있음. 시간에 따른 Cr·요량·체액 상태를 함께 평가하고 안정 후 재검
 * 크레아티닌 : 근육량, 고기 섭취, cimetidine·trimethoprim(세뇨관 분비 억제)의 영향
 * cystatin C : 갑상선기능 이상, 고용량 스테로이드, 염증·비만의 영향
 * Cockcroft-Gault는 비만에서 실제 체중을 쓰면 과대평가, 고령·저체중에서는 오차가 큼
@@ -325,7 +325,7 @@
 * ALT·AST : 간세포 손상 (ALT가 간 특이적, AST는 근육·적혈구에도 있음)
 * ALP·GGT : 담즙정체 (ALP는 뼈·태반에도 있어 GGT로 간 기원 확인)
 * 빌리루빈(총·직접) : 빌리루빈 처리·배설 이상 평가. 간접형 증가는 용혈·포합 장애, 직접형 증가는 간세포 손상·담즙정체 등을 시사
-* albumin·PT/INR : 간 합성 기능의 간접 지표. 혈소판 감소는 진행된 간질환에서 문맥압항진의 단서
+* albumin·PT/INR : 간 합성 기능의 간접 지표. 혈소판 감소는 진행된 간질환에서 문맥고혈압의 단서
 
 **언제 시행하는가**
 
@@ -341,13 +341,13 @@
 * ALT 정상 상한 : 대한간학회 남 34 IU/L, 여 30 IU/L <mark style="color:$info;">\[대한간학회 2026]</mark> - 검사실 정상 범위 안이어도 고위험군은 섬유화 평가
 * 양상별 주요 원인
 
-<table><thead><tr><th width="210">양상</th><th>주요 원인</th></tr></thead><tbody><tr><td><strong>경미한 상승 (＜5배)</strong></td><td>MASLD·알코올(가장 흔함), 약물·허브, B·C형간염, 혈색소증, 자가면역간염, Wilson병, α₁-antitrypsin 결핍; 간외 원인 - 갑상선 이상, 셀리악병, 용혈, 근육질환</td></tr><tr><td><strong>현저한 상승 (＞1,000 U/L)</strong></td><td>허혈성 간염, 급성 바이러스 간염, 약물(acetaminophen 등), 급성 담도 폐쇄 초기</td></tr><tr><td><strong>AST/ALT ＞1.5~2</strong></td><td>알코올 간질환, 진행된 섬유화·간경변 (단독 진단 기준은 아님)</td></tr><tr><td><strong>ALP·GGT 상승</strong></td><td>담도 폐쇄, 원발 담즙성 담관염, 침윤성 간질환, 약물 - 초음파로 담관 확장 확인</td></tr><tr><td><strong>ALP 단독 상승 + GGT 정상</strong></td><td>뼈(성장기, 골절, Paget병, 골전이), 임신</td></tr><tr><td><strong>간접 빌리루빈 단독 상승</strong></td><td>Gilbert 증후군 (금식·질병 시 상승, 다른 간기능 정상), 용혈</td></tr></tbody></table>
+<table><thead><tr><th width="210">양상</th><th>주요 원인</th></tr></thead><tbody><tr><td><strong>경미한 상승 (＜5배)</strong></td><td>MASLD·알코올(가장 흔함), 약물·허브, B·C형간염, 혈색소증, 자가면역간염, Wilson병, α₁-antitrypsin 결핍; 간외 원인 - 갑상선 이상, 셀리악병, 용혈, 근육질환</td></tr><tr><td><strong>현저한 상승 (＞1,000 U/L)</strong></td><td>허혈성 간염, 급성 바이러스 간염, 약물(acetaminophen 등), 급성 담도 폐쇄 초기</td></tr><tr><td><strong>AST/ALT ＞1.5~2</strong></td><td>알코올 간질환, 진행된 섬유화·간경변증 (단독 진단 기준은 아님)</td></tr><tr><td><strong>ALP·GGT 상승</strong></td><td>담도 폐쇄, 원발 담즙성 담관염, 침윤성 간질환, 약물 - 초음파로 담관 확장 확인</td></tr><tr><td><strong>ALP 단독 상승 + GGT 정상</strong></td><td>뼈(성장기, 골절, Paget병, 골전이), 임신</td></tr><tr><td><strong>간접 빌리루빈 단독 상승</strong></td><td>Gilbert 증후군 (금식·질병 시 상승, 다른 간기능 정상), 용혈</td></tr></tbody></table>
 
 * 경미한 상승의 1차 감별 검사 : HBsAg, anti-HCV, CBC·혈소판, albumin, 철·TIBC·ferritin, 대사 위험(허리둘레·혈당·지질), 복부 초음파
 
 **위양성·위음성**
 
-* 간효소가 정상이어도 MASH·진행된 섬유화·간경변이 있을 수 있음 - 간효소로 섬유화 정도를 판단하지 않음
+* 간효소가 정상이어도 MASH·진행된 섬유화·간경변증이 있을 수 있음 - 간효소로 섬유화 정도를 판단하지 않음
 * 격한 운동·근육 손상은 AST(± ALT)를 올림 - CK로 확인
 * GGT는 비만·약물·음주에서 비특이적으로 오르며 정상이어도 음주를 배제하지 못함
 
@@ -537,7 +537,7 @@
 
 * 예방약·근이완제 등은 약제·동반 질환·투여량에 맞춰 선택적으로 검사. 모든 두통 환자에게 같은 검사 묶음을 시행하지 않음
 
-<table><thead><tr><th width="170">약제</th><th>투여 전·치료 중 검사</th></tr></thead><tbody><tr><td>Topiramate</td><td>투여 전과 치료 중 혈청 중탄산염(검사실 total CO₂ 포함) 확인을 권장. 고염소혈증성 정상 음이온차 대사성 산증 가능. 지속적인 저하·과호흡·설명되지 않는 피로 등이 있으면 전해질·신기능 및 필요시 혈액가스로 평가</td></tr><tr><td>Valproate·divalproex</td><td>시작 전 간기능·CBC/혈소판·응고검사. 간기능은 특히 첫 6개월 동안, 혈소판·응고검사는 치료 중 주기적으로 확인. 설명되지 않는 기면·구토·의식 변화 시 간기능이 정상이더라도 암모니아 측정</td></tr><tr><td>Amitriptyline·nortriptyline 등 TCA</td><td>제품정보에 따라 치료 중 정기 CBC 확인. 발열·인두통·인플루엔자양 증상이 생기면 신속히 평가하고 혈구 이상이 확인되면 중단. 심질환·서맥·전해질 이상·QT 연장 약물 병용 등 위험 요인이 있으면 투여 전·치료 중 ECG 고려</td></tr><tr><td>ACE 억제제·ARB</td><td>시작 전 Cr/eGFR·K, 시작·증량 후 1~2주 이내 재검. 고령·CKD·탈수·이뇨제/NSAID 병용 등에서는 더 이른 확인을 고려하고 이후 위험도에 따라 추적</td></tr><tr><td>Verapamil (군발두통 예방)</td><td>투여 전 ECG로 PR 간격·방실전도·심박수 확인. 매 증량 후 및 유지 용량 도달 후에도 정기 ECG 추적을 계획하며 서맥·실신·새 전도장애 시 즉시 재평가. 단일한 보편적 추적 간격으로 고정하지 않고 전문진료 계획에 따름</td></tr><tr><td>Tizanidine</td><td>원인 불명의 구역·식욕부진·피로 등 간기능 장애 의심 증상이 있으면 간기능 검사. 국내 품목은 ≥12 ㎎/일 투여 또는 해당 증상이 있는 환자에서 초기 4개월간 매월 검사를 권고. AST 또는 ALT가 지속적으로 정상 상한의 3배를 넘으면 중단. 근육연축의 통상 저용량 단기 투여 모두에 월별 검사를 확대하지 않음</td></tr><tr><td>NSAID·gabapentin·pregabalin</td><td>NSAID의 신손상 위험에 따른 Cr/eGFR·K 추적과 gabapentinoid의 Cockcroft–Gault CrCl별 용량 조절은 기존 신기능 지표 항목을 적용</td></tr></tbody></table>
+<table><thead><tr><th width="170">약제</th><th>투여 전·치료 중 검사</th></tr></thead><tbody><tr><td>Topiramate</td><td>투여 전과 치료 중 혈청 중탄산염(검사실 total CO₂ 포함) 확인을 권장. 고염소혈증성 정상 음이온차 대사성 산증 가능. 지속적인 저하·과호흡·설명되지 않는 피로 등이 있으면 전해질·신기능 및 필요시 혈액가스로 평가</td></tr><tr><td>Valproate·divalproex</td><td>시작 전 간기능·CBC/혈소판·응고검사. 간기능은 특히 첫 6개월 동안, 혈소판·응고검사는 치료 중 주기적으로 확인. 설명되지 않는 기면·구토·의식 변화 시 간기능이 정상이더라도 암모니아 측정</td></tr><tr><td>Amitriptyline·nortriptyline 등 TCA</td><td>제품정보에 따라 치료 중 정기 CBC 확인. 발열·인두통·인플루엔자양 증상이 생기면 신속히 평가하고 혈구 이상이 확인되면 중단. 심질환·서맥·전해질 이상·QT 연장 약물 병용 등 위험 요인이 있으면 투여 전·치료 중 ECG 고려</td></tr><tr><td>ACE 억제제·ARB</td><td>시작 전 Cr/eGFR·K, 시작·증량 후 1~2주 이내 재검. 고령·CKD·탈수·이뇨제/NSAID 병용 등에서는 더 이른 확인을 고려하고 이후 위험도에 따라 추적</td></tr><tr><td>Verapamil (군발두통 예방)</td><td>투여 전 ECG로 PR 간격·방실전도·심박수 확인. 매 증량 후 및 유지 용량 도달 후에도 정기 ECG 추적을 계획하며 서맥·실신·새 전도장애 시 즉시 재평가. 단일한 보편적 추적 간격으로 고정하지 않고 전문진료 계획에 따름</td></tr><tr><td>Tizanidine</td><td>원인 불명의 구역·식욕부진·피로 등 간기능 장애 의심 증상이 있으면 간기능 검사. 국내 품목은 ≥12 ㎎/일 투여 또는 해당 증상이 있는 환자에서 초기 4개월간 매월 검사를 권고. AST 또는 ALT가 지속적으로 정상 상한의 3배를 넘으면 중단. 근육연축의 통상 저용량 단기 투여 모두에 월별 검사를 확대하지 않음</td></tr><tr><td>NSAID·gabapentin·pregabalin</td><td>NSAID의 콩팥손상 위험에 따른 Cr/eGFR·K 추적과 gabapentinoid의 Cockcroft–Gault CrCl별 용량 조절은 기존 신기능 지표 항목을 적용</td></tr></tbody></table>
 
 * Topiramate·valproate 제제를 편두통 예방에 사용하는 가임기 여성은 투여 전 임신검사와 해당 임신예방 요건을 확인
 

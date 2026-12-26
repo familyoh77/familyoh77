@@ -247,7 +247,7 @@ AKI에서는 체액 고갈과 울혈을 구분함. 심부전·폐부종 환자�
 * BUN/Cr ratio : **두 수치를 모두 ㎎/㎗로 표시했을 때** 대략 10\~20:1; urea 수치 또는 서로 다른 단위에 그대로 적용하지 않음
   * ＞20:1은 저관류를 시사할 수 있으나 상부위장관 출혈·고단백 식이·고용량 steroid·이화항진 등에서도 상승. 이 비율만으로 신전성 AKI와 콩팥 자체 손상을 구분하거나 수액 반응성을 판단하지 않음
 
-#### <mark style="color:$primary;">크레아티닌·추정 크레아티닌 청소율 (CrCl, Cockcroft–Gault)</mark>
+#### <mark style="color:$primary;">크레아티닌·추정 크레아티닌 청소율 (CrCl, Cockcroft–Gault)</mark> <a href="#cockcroft-gault" id="cockcroft-gault"></a>
 
 * Cr은 근육 대사산물로서 사구체에서 여과되고 일부는 세뇨관에서 분비됨. GFR 외에도 근육량·육류·크레아틴 보충제·운동·약물·측정 간섭에 영향받음
 * 근감소·절단·영양실조에서는 Cr이 낮아 eGFRcr이 실제 기능을 과대평가할 수 있음. trimethoprim·cobicistat·dolutegravir 등은 세뇨관 Cr 분비를 억제해 실제 GFR 감소 없이 Cr을 올릴 수 있으나, 실제 AKI와 동반될 가능성을 임상적으로 평가

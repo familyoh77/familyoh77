@@ -1,10 +1,10 @@
 # 신경 검사 Neurological Tests
 
-## <mark style="color:green;">두통의 영상 검사 적응증 (SNNOOP10·Ottawa SAH rule)</mark>
+## <mark style="color:green;">두통의 영상검사 적응증 (SNNOOP10·Ottawa SAH rule)</mark>
 
 **무엇을 보는가**
 
-* 이차성 두통(출혈·종양·감염·혈관 질환 등)을 시사하는 경고 징후와 영상 검사의 필요성·종류
+* 이차성 두통(출혈·종양·감염·혈관 질환 등)을 시사하는 경고 징후와 영상검사의 필요성·종류
 
 **언제 시행하는가**
 
@@ -36,7 +36,7 @@
 
 ***
 
-## <mark style="color:green;">두통의 뇌영상 선택 (CT·CTA·MRI·MRA·CTV·MRV)</mark>
+## <mark style="color:green;">두통의 뇌영상 선택 (CT·CTA·MRI·MRA·CTV·MRV)</mark> <a href="#brain-imaging-selection" id="brain-imaging-selection"></a>
 
 **무엇을 보는가**
 

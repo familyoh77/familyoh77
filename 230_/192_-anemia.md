@@ -279,7 +279,7 @@ flowchart TB
 * 안정적인 비출혈 성인에게 수혈하기로 결정했다면 보통 1단위 투여 후 증상·Hb와 추가 수혈 필요성을 재평가함.
 * 수혈 여부는 증상, 출혈 속도, 심혈관질환, 치료 목표와 환자 선호를 함께 고려하여 결정함.
 
-### <mark style="color:orange;">Vitamin B12 결핍 Cobalamin Deficiency</mark>
+### <mark style="color:orange;">Vitamin B12 결핍 Cobalamin Deficiency</mark> <a href="#vitamin-b12-cobalamin-deficiency" id="vitamin-b12-cobalamin-deficiency"></a>
 
 #### <mark style="color:$primary;">일반 사항</mark>
 

@@ -176,7 +176,7 @@ SpO₂는 절대값 단독보다 평소 기저치 대비 저하, 측정 신뢰�
 
 * 임상적 사전확률과 함께 폐색전증 배제 여부를 판단하는 혈액검사
 * 적용 원칙 : 임상적 사전확률에 따라 단계적으로 적용
-  * 저위험(임상적 판단 ＜15%) : PERC rule이 모두 음성이면 D-dimer 없이 [PE 배제](002_-chest-pain.md#perc-rule-for-pulmonary-embolism-pe) 가능; 하나라도 양성이면 D-dimer 시행
+  * 저위험(임상적 판단 ＜15%) : PERC rule이 모두 음성이면 D-dimer 없이 [PE 배제](002_-chest-pain.md#pe-assessment) 가능; 하나라도 양성이면 D-dimer 시행
   * 중간 사전확률 : D-dimer를 우선 시행하여 배제 여부 판단
   * 높은 사전확률 : D-dimer로 영상검사를 지연시키지 않고 바로 CTPA(CT Pulmonary Angiography) 등 영상검사 진행
   * 임신부 : 일반 Wells·PERC를 그대로 적용하지 않고 임신부에 검증된 별도 진단 경로 적용
@@ -281,7 +281,7 @@ SpO₂는 절대값 단독보다 평소 기저치 대비 저하, 측정 신뢰�
   * estrogen 치료
   * DVT 위험인자 : 과거 VTE 병력, 암, 비만, 하지 외상
 * 사전 확률·검사 경로 평가
-  * [Wells score](002_-chest-pain.md#wells-score) : 사전확률을 평가하여 D-dimer 또는 CTPA 등 영상검사 경로 결정 (☞ [흉통](002_-chest-pain.md))
+  * [Wells score](002_-chest-pain.md#pe-assessment) : 사전확률을 평가하여 D-dimer 또는 CTPA 등 영상검사 경로 결정 (☞ [흉통](002_-chest-pain.md))
 
 #### <mark style="color:$primary;">호흡기 상태</mark>
 

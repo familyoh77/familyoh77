@@ -59,7 +59,7 @@
 * 정상 면역자의 재발성 구강 내 HSV는 흔하지 않으며, 주로 경구개·부착치은 등 각화점막에 발생
 * 동일 수염 부위에 반복되는 단형성 수포·농포성 모낭염에서는 herpetic sycosis를 감별
 
-### <mark style="color:orange;">생식기 헤르페스</mark>
+### <mark style="color:orange;">생식기 헤르페스</mark> <a href="#herpes-genitalis" id="herpes-genitalis"></a>
 
 #### <mark style="color:$primary;">첫 임상 발현</mark>
 

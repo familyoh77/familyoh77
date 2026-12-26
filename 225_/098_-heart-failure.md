@@ -76,7 +76,7 @@ _✽심부전 증상 : 호흡곤란(dyspnea), 피로(fatigue), 운동 내성 저
 * 적절한 치료에도 지속되는 낮은 LVEF·증상  `기기 치료 적응증`
 * 유전성 심근병증 환자의 1촌 가족  `가족성 심근병증`
 
-## <mark style="color:green;">진단</mark><a href="#Dx" id="Dx"></a>
+## <mark style="color:green;">진단</mark><a href="#dx" id="dx"></a>
 
 ### <mark style="color:orange;">환자 초기 평가</mark>
 

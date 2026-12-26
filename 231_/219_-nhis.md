@@ -34,13 +34,7 @@
 * 암성 통증은 별도의 암성통증 관련 기준을 적용함.
 * 비암성 통증은 NSAID의 환자별 최대 용량에도 반응하지 않는 심한 통증 등 고시 조건을 충족하고 허가사항 범위 내에서 투여함. NSAID 금기·불내약이 있는 환자에게 급여 요건만을 이유로 위험한 NSAID 투여를 강요하지 않음.
 
-| 약제                    | 비암성 통증 중 개별 제한 적응증           | 급여 인정 용량 상한                         |
-| --------------------- | ---------------------------- | ----------------------------------- |
-| Oxycodone 단일·복합 경구제   | 골관절염, 하부요통, 신경병증성 통증, 만성 췌장염 | Oxycodone 60 ㎎/d                    |
-| Hydromorphone 서방형 경구제 | 골관절염, 하부요통                   | Hydromorphone 24 ㎎/d                |
-| Tapentadol            | 골관절염, 하부요통, 신경병증성 통증         | 300 ㎎/d                             |
-| Fentanyl 패취제          | 골관절염, 하부요통, 신경병증성 통증, 만성 췌장염 | 37.5 µg/h(통상 72시간마다 교체하는 제제의 방출속도임) |
-| Morphine 경구제          | 해당 허가·고시 기준 적용               | 90 ㎎/d                              |
+<table><thead><tr><th width="220">약제</th><th width="250">비암성 통증 중 개별 제한 적응증</th><th>급여 인정 용량 상한</th></tr></thead><tbody><tr><td>Oxycodone 단일·복합 경구제</td><td>골관절염, 하부요통, 신경병증성 통증, 만성 췌장염</td><td>Oxycodone 60 ㎎/d</td></tr><tr><td>Hydromorphone 서방형 경구제</td><td>골관절염, 하부요통</td><td>Hydromorphone 24 ㎎/d</td></tr><tr><td>Tapentadol</td><td>골관절염, 하부요통, 신경병증성 통증</td><td>300 ㎎/d</td></tr><tr><td>Fentanyl 패취제</td><td>골관절염, 하부요통, 신경병증성 통증, 만성 췌장염</td><td>37.5 µg/h(통상 72시간마다 교체하는 제제의 방출속도임)</td></tr><tr><td>Morphine 경구제</td><td>해당 허가·고시 기준 적용</td><td>90 ㎎/d</td></tr></tbody></table>
 
 * 수술 후 통증에 인정하되 고시에서 정한 서방형 제제 및 fentanyl 패취제는 제외함. 1회 처방은 최대 30일이며 속효성 제제는 단기간 투여가 원칙임.
 * 위 용량을 초과하는 경우 고시에 따라 약값 전액을 환자가 부담함. **급여 인정 용량은 임상적으로 안전한 시작 용량이나 권장 용량이 아님.** 특히 fentanyl 패취제를 opioid 비내성 환자의 급성 통증에 시작하지 않음.
@@ -57,7 +51,7 @@
 * 고시의 benzodiazepine 감량 예시는 «4\~16주 동안 1\~2주마다 10\~25% 감량»이나, 이를 모든 장기 복용자에게 적용하지 않음.
 
 {% hint style="info" %}
-**임상 근거 보완 — 급여 문구와 구분** : ASAM 등 공동지침(2025)은 benzodiazepine 감량을 대체로 2\~4주마다 5\~10% 감량으로 시작하고, 통상 2주에 25%를 넘기지 않도록 제안함. 장기·고용량 복용, 고령, 금단 증상이 있으면 더 느리게 조정하며 수개월 이상 필요할 수 있음. 갑자기 중단하지 않음. 이 임상 권고가 국내 급여 고시 문구를 개정한 것은 아님.
+**임상 근거 보완 - 급여 문구와 구분** : ASAM 등 공동지침(2025)은 benzodiazepine 감량을 대체로 2\~4주마다 5\~10% 감량으로 시작하고, 통상 2주에 25%를 넘기지 않도록 제안함. 장기·고용량 복용, 고령, 금단 증상이 있으면 더 느리게 조정하며 수개월 이상 필요할 수 있음. 갑자기 중단하지 않음. 이 임상 권고가 국내 급여 고시 문구를 개정한 것은 아님.
 {% endhint %}
 
 #### \[일반원칙] 경구용 뇌대사개선제 (2018. 12. 1. 일반원칙 및 후속 조치)
@@ -110,14 +104,7 @@
 
 각 약제의 허가사항 및 급여 대상 질환을 전제로 하며, **아래 두 평가축(MMSE와 CDR 또는 GDS)을 함께 충족**해야 함.
 
-| 약제                   | 시작 시 MMSE | 시작 시 CDR 또는 GDS      | 주요 대상                      |
-| -------------------- | --------- | -------------------- | -------------------------- |
-| Donepezil 경구제 5·10 ㎎ | ≤26점      | CDR 1\~3 또는 GDS 3\~7 | 알츠하이머 치매(뇌혈관질환 동반 포함)      |
-| Donepezil 경구제 23 ㎎   | ≤20점      | CDR 2\~3 또는 GDS 4\~7 | 중등도·중증 알츠하이머 치매            |
-| Galantamine 경구제      | 10\~26점   | CDR 1\~2 또는 GDS 3\~5 | 경도·중등도 알츠하이머 치매            |
-| Rivastigmine 캡슐      | 10\~26점   | CDR 1\~2 또는 GDS 3\~5 | 경도·중등도 알츠하이머 치매            |
-| Rivastigmine 패취      | ≤26점      | CDR 1\~3 또는 GDS 3\~7 | 경도\~중증 알츠하이머 치매, 제형별 허가 확인 |
-| Memantine 경구제        | ≤20점      | CDR 2\~3 또는 GDS 4\~7 | 중등도·중증 알츠하이머 치매            |
+<table><thead><tr><th width="200">약제</th><th width="130">시작 시 MMSE</th><th width="190">시작 시 CDR 또는 GDS</th><th>주요 대상</th></tr></thead><tbody><tr><td>Donepezil 경구제 5·10 ㎎</td><td>≤26점</td><td>CDR 1~3 또는 GDS 3~7</td><td>알츠하이머 치매(뇌혈관질환 동반 포함)</td></tr><tr><td>Donepezil 경구제 23 ㎎</td><td>≤20점</td><td>CDR 2~3 또는 GDS 4~7</td><td>중등도·중증 알츠하이머 치매</td></tr><tr><td>Galantamine 경구제</td><td>10~26점</td><td>CDR 1~2 또는 GDS 3~5</td><td>경도·중등도 알츠하이머 치매</td></tr><tr><td>Rivastigmine 캡슐</td><td>10~26점</td><td>CDR 1~2 또는 GDS 3~5</td><td>경도·중등도 알츠하이머 치매</td></tr><tr><td>Rivastigmine 패취</td><td>≤26점</td><td>CDR 1~3 또는 GDS 3~7</td><td>경도~중증 알츠하이머 치매, 제형별 허가 확인</td></tr><tr><td>Memantine 경구제</td><td>≤20점</td><td>CDR 2~3 또는 GDS 4~7</td><td>중등도·중증 알츠하이머 치매</td></tr></tbody></table>
 
 * 근거 시행일: donepezil 2019. 7. 21., galantamine·rivastigmine·memantine 2019. 2. 1.의 해당 기준을 토대로 함. 패취·복합제 등 다른 제형은 별도 고시를 확인함.
 * 통상 6\~12개월 간격으로 재평가함. 시작 시 MMSE 상한을 재평가에서 초과해도 지속 투여를 인정함. Memantine은 시작 시 MMSE ≤20점 조건을 적용함.
@@ -137,7 +124,7 @@
 * 항갑상선과산화효소항체(구 항마이크로좀항체)·항갑상선글로불린항체는 T3·T4·TSH 이상으로 시행하는 경우 등 해당 기준을 확인함.
 * **2023. 1. 1. 개정(제2022-283호):** 누323나(1) 항목 신설에 따른 검사 분류·문구 정비임. 이를 정신질환 환자 모두에게 반복 갑상선검사를 인정한 개정으로 해석하지 않음.
 
-#### 뇌·뇌혈관·경부혈관 MRI — 두통·어지럼 (2023. 10. 1. 개정; 2024. 8. 1. 정정)
+#### 뇌·뇌혈관·경부혈관 MRI - 두통·어지럼 (2023. 10. 1. 개정; 2024. 8. 1. 정정)
 
 * 제2023-134호에서 두통·어지럼의 의학적 필요도에 따른 대상·횟수·복합촬영 기준을 구체화함. 이후 연령 문구 정비 및 제2024-159호의 문구 누락 정정을 반영한 원문을 적용함.
 * 벼락두통, 발살바·성행위로 유발 또는 악화되는 두통, 소아의 새로운 심한 두통 또는 수개월간 악화되는 두통, 암·면역억제 환자의 새로운 두통 등이 고시상 대상임. 중추성 어지럼 및 군발두통 등 삼차자율신경계 두통·조짐편두통의 해당 항목은 특징적인 신경학적 이상 증상 조건도 확인함.
@@ -163,7 +150,7 @@
 
 ### <mark style="color:orange;">Part Ⅳ. 호흡기계 질환</mark>
 
-#### Omalizumab 주사제 <mark style="color:blue;">\[졸레어주사 등]</mark> — 알레르기성 천식 (2026. 1. 1.)
+#### Omalizumab 주사제 <mark style="color:blue;">\[졸레어주사 등]</mark> - 알레르기성 천식 (2026. 1. 1.)
 
 * 12세 이상: 고용량 ICS-LABA 및 LAMA에도 조절되지 않는 중증 지속성 알레르기성 천식으로, ① 치료 전 IgE ≥76 IU/㎖, ② 통년성 흡입 알레르겐에 대한 피부 또는 시험관 내 검사 양성, ③ FEV1 ＜예측치 80%, ④ 이전 12개월에 전신 스테로이드가 필요한 악화 ≥2회를 모두 충족해야 함.
 * 6\~11세: 고용량 ICS-LABA에도 조절되지 않으면서 위 ①·②·④를 충족해야 함. 성인의 LAMA·FEV1 조건을 자동 적용하지 않음.
@@ -302,7 +289,7 @@
 #### \[일반원칙] 경구용 항혈전제(항혈소판제 및 heparinoid) (2018. 5. 1.)
 
 * 혈전 예방·치료는 aspirin 우선이며, 효과 불충분·사용 불가 또는 심뇌혈관질환 2차 예방 등에서 해당 질환에 허가된 항혈소판제 1종을 인정함.
-* STEMI·ACS·재발성 또는 중증 뇌졸중·스텐트 등 고위험군의 2제 병용은 해당 조건에 인정함. 통상 1년 이내이며, 초과 필요 시 투여소견에 따라 사례별로 인정함.
+* STEMI·ACS·재발성 또는 중증 뇌졸중·스텐트 등 고위험군의 2제 병용은 해당 조건에 인정함. 통상 1년 이내이며, 초과 필요시 투여소견에 따라 사례별로 인정함.
 * Aspirin 포함 2제는 모두 인정하는 예외가 있으며, 그 밖의 2제는 저렴한 약제의 약값 전액 본인부담 등 조건을 확인함.
 * 관상동맥 스텐트 후 aspirin+clopidogrel+cilostazol 3제는 당뇨병 재협착 예방·재협착 병변·다혈관 다수 스텐트 등 고시 대상에 한함. Cilostazol 급여는 6개월까지 등 개별 제한을 적용함.
 * PCI를 시행했거나 예정인 ACS의 aspirin+prasugrel, ACS의 aspirin+ticagrelor 90 ㎎ 제제는 해당 1년 기준을 적용함.
@@ -320,13 +307,7 @@
 
 #### \[일반원칙] 이상지질혈증 치료제(고시 명칭: 고지혈증치료제) (2014. 3. 1.)
 
-| 구분                                          | 고시상 약제 개시 기준                             |
-| ------------------------------------------- | ---------------------------------------- |
-| 순수 고LDL-C, 위험인자 0\~1개                       | LDL-C ≥160 ㎎/㎗                           |
-| 순수 고LDL-C, 위험인자 ≥2개                         | LDL-C ≥130 ㎎/㎗                           |
-| 관상동맥병 또는 동등 위험(해당 PAD·복부대동맥류·증상성 경동맥질환·당뇨병) | LDL-C ≥100 ㎎/㎗                           |
-| 급성관상동맥증후군                                   | LDL-C ≥70 ㎎/㎗                            |
-| 순수 고TG                                      | TG ≥500 ㎎/㎗, 또는 위험인자·당뇨병이 있고 TG ≥200 ㎎/㎗ |
+<table><thead><tr><th width="380">구분</th><th>고시상 약제 개시 기준</th></tr></thead><tbody><tr><td>순수 고LDL-C, 위험인자 0~1개</td><td>LDL-C ≥160 ㎎/㎗</td></tr><tr><td>순수 고LDL-C, 위험인자 ≥2개</td><td>LDL-C ≥130 ㎎/㎗</td></tr><tr><td>관상동맥병 또는 동등 위험(해당 PAD·복부대동맥류·증상성 경동맥질환·당뇨병)</td><td>LDL-C ≥100 ㎎/㎗</td></tr><tr><td>급성관상동맥증후군</td><td>LDL-C ≥70 ㎎/㎗</td></tr><tr><td>순수 고TG</td><td>TG ≥500 ㎎/㎗, 또는 위험인자·당뇨병이 있고 TG ≥200 ㎎/㎗</td></tr></tbody></table>
 
 * 위험인자: 흡연, 고혈압, HDL-C ＜40 ㎎/㎗, 조기 관상동맥병 가족력(남 ＜55세·여 ＜65세), 연령(남 ≥45세·여 ≥55세)임. HDL-C ≥60 ㎎/㎗이면 고시상 위험인자 수에서 1개를 뺌.
 * 복합형은 LDL-C·TG 각각의 조건을 충족할 때 각각에 작용하는 약제 1종씩 인정함. Ezetimibe·PCSK9 억제제 등은 개별 기준을 함께 확인함.
@@ -340,14 +321,14 @@
 
 ### <mark style="color:orange;">Part Ⅶ. 내분비계 질환</mark>
 
-#### 갑상선 기능검사 — 누323·누325 (2021. 12. 1. 기준 및 2023. 1. 1. 문구 정비)
+#### 갑상선 기능검사 - 누323·누325 (2021. 12. 1. 기준 및 2023. 1. 1. 문구 정비)
 
 * 기능장애 의심, 진단·치료에 시행하는 free T3, T4, free T4, T3, TSH 중 3종 이내 인정함. 3종 초과 시 해당 규정에 따라 본인부담률 90%를 적용함.
 * 누325나 TSH 간이검사는 기능장애 의심 시 선별 목적으로 1회 인정하는 조건 등을 적용함.
 * 급여상 최대 3종이 모든 환자에게 3종 검사를 반드시 시행하라는 뜻은 아님.
 * 제2021-291호의 3종·초과분 90% 기준과 제2022-283호(2023. 1. 1.)의 검사 분류 정비를 구분함. 정신건강의학과 상병의 별도 기준은 Part Ⅱ를 함께 확인함.
 
-#### 갑상선자극면역글로불린검사\[생물발광법] — 누321나주2 (2021. 12. 1.)
+#### 갑상선자극면역글로불린검사\[생물발광법] - 누321나주2 (2021. 12. 1.)
 
 * 갑상선중독증에서 기존 고시상 검사로 항진증 진단이 어려운 경우, 그레이브스병의 기능항진·저하 반복, 안병증 경과관찰 또는 약제 중단 전 재발평가, 그레이브스병 병력 임신부의 임신 3기와 해당 신생아, 산모 자가면역 갑상선질환이 있고 선별검사에서 저하증이 의심되는 신생아 등 고시 대상에 인정함.
 * 진단 시 1회, 추적검사는 연 1회이며 횟수 초과 시 본인부담률 90% 적용 규정을 확인함. 다른 TRAb 검사법과 수가·인정 조건을 혼동하지 않음.
@@ -385,29 +366,26 @@
 * 시작 시 선행처방·HbA1c·BMI 등 자료를 제출하고 3개월마다 HbA1c를 평가함. 1회 처방은 첫 3개월 최대 4\~6주분, 이후 최대 3개월분임.
 * 비만 적응증의 다른 semaglutide 제품이나 tirzepatide에 같은 급여를 적용하지 않음.
 
-#### Glucagon — 중증 저혈당 구조약 (2026. 1. 1. 신설)
+#### Glucagon - 중증 저혈당 구조약 (2026. 1. 1. 신설)
 
-| 제형·상품명                                               | 제2025-224호의 급여 대상                         |
-| ---------------------------------------------------- | ----------------------------------------- |
-| 비강 제제 <mark style="color:blue;">\[바크시미나잘스프레이]</mark> | 식약처장이 인정한 범위 내 **4세 이상 당뇨병 환자의 심각한 저혈당증** |
-| 주사제 <mark style="color:blue;">\[글루카겐하이포키트주]</mark>   | 식약처장이 인정한 범위 내 **당뇨병을 가진 소아·성인의 중증 저혈당증** |
+<table><thead><tr><th width="310">제형·상품명</th><th>제2025-224호의 급여 대상</th></tr></thead><tbody><tr><td>비강 제제 <mark style="color:blue;">[바크시미나잘스프레이]</mark></td><td>식약처장이 인정한 범위 내 <strong>4세 이상 당뇨병 환자의 심각한 저혈당증</strong></td></tr><tr><td>주사제 <mark style="color:blue;">[글루카겐하이포키트주]</mark></td><td>식약처장이 인정한 범위 내 <strong>당뇨병을 가진 소아·성인의 중증 저혈당증</strong></td></tr></tbody></table>
 
 * 주사제의 성인 위장관 운동 억제라는 진단보조 목적은 위 중증 저혈당 급여대상과 구분하며, 해당 기준 외에는 약값 전액 본인부담 규정을 적용함. 제형별 연령·사용법을 확인함.
 
-#### Empagliflozin 경구제 <mark style="color:blue;">\[자디앙정10밀리그램 등]</mark> — 비당뇨 적응증 (2026. 8. 1.)
+#### Empagliflozin 경구제 <mark style="color:blue;">\[자디앙정10밀리그램 등]</mark> - 비당뇨 적응증 (2026. 8. 1.)
 
 * 제2형 당뇨병은 당뇨병용제 일반원칙을 적용하며, **비당뇨 환자의 심부전·CKD는 별도 고시**를 적용함.
 * 만성 심부전(NYHA II\~IV): LVEF ≤40%에서 안정적인 표준치료 중이거나, LVEF ＞40%에서 심부전 증상·징후와 객관적 이완기능·충만압 이상 또는 최근 12개월 심부전 악화 응급실 방문·입원 등 조건을 확인함. 다른 심부전 표준치료와 병용함.
 * **2026년 CKD 급여 확대:** 최대 내약 ACE 억제제 또는 ARB를 4주 이상 안정적으로 투여 중이고, 고시의 eGFR 범위 및 단백뇨 조건을 충족하는 경우임. eGFR 20 이상\~45 미만과 eGFR 45 이상\~90 범위의 요건이 다르며, 후자는 uACR ≥200 ㎎/g 또는 uPCR ≥300 ㎎/g 등 원문 조건을 확인함. 다른 CKD 표준치료와 병용함.
 * 정확한 범위의 경계값·약제 불내약 예외·투여소견은 [개별 고시](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260801\&mtgMtrRegSno=0007\&sno=1)를 적용함. Dapagliflozin 등 다른 성분에 이 기준을 자동 적용하지 않음.
 
-#### 당화알부민검사 — 누309 (2020. 7. 1. 및 산정횟수 행정해석)
+#### 당화알부민검사 - 누309 (2020. 7. 1. 및 산정횟수 행정해석)
 
 * HbA1c로 정확한 혈당 조절 상태 파악이 어려우면서 급격한 혈당 변화, 단기 약물반응 평가, 큰 혈당 변동, CKD·투석, 임신당뇨병, 적혈구 수명 이상, 만성 간질환, 혈당-HbA1c 불일치, insulin 치료 중인 당뇨병 등 해당 조건에 시행함.
 * 고시의 수치 조건: 3개월 이내 HbA1c 변화 ≥1%p, 단기 약물반응 평가에서 HbA1c ≥9%, 공복-식후 2시간 혈당 차 ≥100 ㎎/㎗ 또는 식후 혈당 간 변동 ≥50 ㎎/㎗ 등 해당 조건을 확인함.
 * 연 2회 이내이며 초과 시 본인부담률 90% 규정을 적용함. 산정 연도는 2023. 1. 1. 진료분부터 매년 1월 1일\~12월 31일 기준으로 적용하는 행정해석을 함께 확인함.
 
-#### HbA1c — 누306 (2021. 1. 1.)
+#### HbA1c - 누306 (2021. 1. 1.)
 
 * 당뇨병 진단·추적관찰에 연 6회 이내 인정함. 실제 검사 주기는 임상 필요에 따라 정하며 연 6회가 일률적인 권장 횟수는 아님.
 
@@ -423,7 +401,7 @@
 
 ### <mark style="color:orange;">Part Ⅷ. 신장·비뇨생식계 질환</mark>
 
-#### 미량알부민 정량검사 — 누300나 (2018. 6. 1.)
+#### 미량알부민 정량검사 - 누300나 (2018. 6. 1.)
 
 * 요 일반검사에서 요단백이 검출되지 않아 시행하는 경우로, ① 당뇨병성 신증이 의심되는 당뇨병 환자, ② 비만·당뇨병·이상지질혈증·뇌졸중 등 심혈관 위험인자가 있는 고혈압 환자 등 고시 조건을 확인함.
 * 고시 발령일 2018. 5. 31.과 시행일을 구분함. 임상적인 CKD 선별·위험도 평가의 UACR 권고와 특정 수가의 인정 조건은 구분함.
@@ -448,7 +426,7 @@
 * 슬관절 재투여는 효과가 확인되고 1주기 후 최소 6개월 경과 등 해당 기준을 적용함. 견관절주위염의 1주기 인정 여부도 해당 성분·함량에 한하여 판단함.
 * 치료 목적으로 관절천자와 같은 부위에 약물을 주입하는 경우, 관절천자 소정점수 30% 가산 및 같은 부위 관절강내 주사료 별도 불인정 등 해당 산정 규정도 확인함.
 
-#### 슬관절강내 주입용 치료재료 — 폴리뉴클레오티드나트륨·콜라겐
+#### 슬관절강내 주입용 치료재료 - 폴리뉴클레오티드나트륨·콜라겐
 
 * 기본 대상은 방사선학적 KL I\~III 슬관절 골관절염임.
 *
@@ -478,7 +456,7 @@
 * 최대 24개월이며 생애 반복 급여하지 않음. Teriparatide acetate와 교체 급여는 인정하지 않음. 제형·염별 기간과 용량을 혼동하지 않음.
 * 고시상 골절 부위: 대퇴골·척추·요골·상완골·골반골·천골·발목임. 중심골은 요추·대퇴이며 Ward's triangle·trochanter를 제외함.
 
-#### 비타민 D 검사 — 누490나·다 (2026. 10. 1.)
+#### 비타민 D 검사 - 누490나·다 (2026. 10. 1.)
 
 * 흡수장애, 해당 약물(항경련제·일부 항결핵제·항레트로바이러스제·ketoconazole·cholestyramine 등) 투여, 간부전·간경변, CKD, 악성종양, 구루병, 골다공증(2차성 원인 감별 포함), 골연화증, 체표면적 ≥40% 화상, 부갑상선기능 이상, 칼슘·인 대사 이상 등 고시 대상에 시행함.
 * D2·D3·총 비타민 D·25-OH-vitamin D(total) 중 1종만 인정함. 진단 전 1회, 투약 3\~6개월 후 효과판정 1회, 지속 치료 추적 시 연 2회 기준을 적용함.
@@ -490,7 +468,7 @@
 * 골흡수표지자·골형성표지자를 각 1종씩, 약물치료 시작 전 1회 및 치료 후 효과판정 시 연 2회 이내 인정하는 기준을 적용함.
 * 검사법·세부 수가 및 다른 기관을 포함한 산정 이력은 청구 시 확인함.
 
-#### 골밀도검사 — 다334 (2024. 1. 1.)
+#### 골밀도검사 - 다334 (2024. 1. 1.)
 
 **18세 이상 급여 대상**
 
@@ -511,12 +489,7 @@
 * 칼슘·estrogen 등의 고시 기준은 T-score ≤−1.0 등 해당 조건임. 제제별 임상 적응증·금기를 우선 확인함.
 * Bisphosphonate·raloxifene·bazedoxifene·활성형 vitamin D₃·elcatonin 등 고시 대상은 아래 조건을 적용함. **Denosumab·romosozumab·teriparatide 등은 개별 고시도 함께 적용함.**
 
-| 대상                | 기준                                                  | 기본 인정기간 |
-| ----------------- | --------------------------------------------------- | ------- |
-| 중심골 DXA           | 요추·대퇴(Ward's triangle·trochanter 제외), T-score ≤−2.5 | 1년      |
-| QCT               | ≤80 ㎎/㎤                                             | 1년      |
-| 위 검사 이외           | T-score ≤−3.0                                       | 6개월     |
-| 영상으로 확인된 골다공증성 골절 | 대퇴골·척추·요골·상완골·골반골·천골·발목                             | 3년      |
+<table><thead><tr><th width="220">대상</th><th width="390">기준</th><th>기본 인정기간</th></tr></thead><tbody><tr><td>중심골 DXA</td><td>요추·대퇴(Ward's triangle·trochanter 제외), T-score ≤−2.5</td><td>1년</td></tr><tr><td>QCT</td><td>≤80 ㎎/㎤</td><td>1년</td></tr><tr><td>위 검사 이외</td><td>T-score ≤−3.0</td><td>6개월</td></tr><tr><td>영상으로 확인된 골다공증성 골절</td><td>대퇴골·척추·요골·상완골·골반골·천골·발목</td><td>3년</td></tr></tbody></table>
 
 * 추적검사에서 T-score ≤−2.5 또는 QCT ≤80 ㎎/㎤이고 치료가 계속 필요하면 해당 기준에 따라 지속 급여함.
 * **2024. 5. 1. 급여 확대:** 중심골 DXA ≤−2.5로 치료를 시작한 raloxifene·bazedoxifene·bisphosphonate 환자에서 추적 T-score가 **−2.5 초과\~−2.0 이하**이면 1년 추가, 이후 같은 범위이면 1년 더 추가하는 등 **최대 2년 연장** 조건을 적용함. 모든 성분·모든 시작 조건에 무제한 연장하지 않음. Denosumab도 해당 개별 고시를 확인함.
@@ -553,15 +526,7 @@
 * **개정 이력:** ferric carboxymaltose \[페린젝트주]는 2024. 5. 1. 신규 급여가 적용되었고, 제2025-102호(2025. 7. 1.)에서 일반 환자의 신속 투여 필요성 관련 문구를 정비함. 2025년 문구 정비를 모든 환자의 급여 확대나 혈액검사 수치 변경으로 설명하지 않음.
 * 청구 시 매월 혈액검사·철결핍 확인 결과 및 투여소견을 첨부하는 조건을 적용함.
 
-| 대상                   | 고시의 주요 조건                                                                            |
-| -------------------- | ------------------------------------------------------------------------------------ |
-| 일반 철결핍성 빈혈           | Hb ≤10 g/㎗(임신부 ≤11), 경구 투여 곤란, ferritin ＜30 ng/㎖ 또는 TSAT ＜20%                        |
-| 수술·출산 등 출혈로 신속 투여 필요 | Hb ≤10 g/㎗ 등 해당 조건                                                                   |
-| 비투석 CKD              | Hb ≤10 g/㎗에서 시작, 유지 Hb 11 g/㎗까지; 경구 곤란 및 ferritin ＜100 또는 TSAT ＜20%                  |
-| 혈액투석 CKD             | Hb ≤11 g/㎗ 및 ferritin ＜200 또는 TSAT ＜20%                                              |
-| 복막투석 CKD             | Hb ≤11 g/㎗, 경구 곤란 및 ferritin ＜100 또는 TSAT ＜20%                                       |
-| 투석 CKD의 EPO 저항성      | 충분한 EPO에도 호전 없음, ferritin ＜300 또는 TSAT ＜30% 등                                        |
-| 항암화학요법 중 비골수성 악성종양   | Hb ≤10 g/㎗ 및 경구 곤란+ferritin ＜100 또는 TSAT ＜20%, 또는 EPO 저항성+ferritin ＜300 또는 TSAT ＜30% |
+<table><thead><tr><th width="250">대상</th><th>고시의 주요 조건</th></tr></thead><tbody><tr><td>일반 철결핍성 빈혈</td><td>Hb ≤10 g/㎗(임신부 ≤11), 경구 투여 곤란, ferritin ＜30 ng/㎖ 또는 TSAT ＜20%</td></tr><tr><td>수술·출산 등 출혈로 신속 투여 필요</td><td>Hb ≤10 g/㎗ 등 해당 조건</td></tr><tr><td>비투석 CKD</td><td>Hb ≤10 g/㎗에서 시작, 유지 Hb 11 g/㎗까지; 경구 곤란 및 ferritin ＜100 또는 TSAT ＜20%</td></tr><tr><td>혈액투석 CKD</td><td>Hb ≤11 g/㎗ 및 ferritin ＜200 또는 TSAT ＜20%</td></tr><tr><td>복막투석 CKD</td><td>Hb ≤11 g/㎗, 경구 곤란 및 ferritin ＜100 또는 TSAT ＜20%</td></tr><tr><td>투석 CKD의 EPO 저항성</td><td>충분한 EPO에도 호전 없음, ferritin ＜300 또는 TSAT ＜30% 등</td></tr><tr><td>항암화학요법 중 비골수성 악성종양</td><td>Hb ≤10 g/㎗ 및 경구 곤란+ferritin ＜100 또는 TSAT ＜20%, 또는 EPO 저항성+ferritin ＜300 또는 TSAT ＜30%</td></tr></tbody></table>
 
 * 표의 ferritin 단위는 ng/㎖, Hb 단위는 g/㎗임. **Ferric carboxymaltose&#x20;**<mark style="color:blue;">**\[페린젝트주]**</mark>**는 고시의 투석 중 CKD 항목에서 제외됨.** 모든 정맥 철분제에 같은 급여를 적용하지 않음.
 * Hb·ferritin 수치의 급여 조건과 개별 환자의 철분 보충 목표·용량·투여속도는 구분함.
@@ -586,39 +551,11 @@
 
 기간은 2021. 10. 25.\~2026. 10. 25.임. 다음은 본문에 반영한 27개 항목의 이력이며, 과거 고시가 후속 개정으로 바뀐 경우 현재 기준은 해당 본문·원문을 적용함. 법원 집행정지일·적용 개시일은 고시 자체의 시행일과 구분함.
 
-| 번호 | 시행·적용일             | 항목                  | 변경의 성격·본문 반영                                                 |
-| -- | ------------------ | ------------------- | ------------------------------------------------------------ |
-| 1  | 2026. 10. 1.       | 비타민 D 검사            | 제2026-196호: 정밀분광-질량분석의 25-OH-vitamin D(total) 추가; 대상·횟수 유지   |
-| 2  | 2026. 10. 1.       | 지텍정                 | 제2026-192호: 급성·만성 위염의 위점막 병변 개선에 신설                          |
-| 3  | 2026. 8. 1.        | Empagliflozin       | 제2026-159호: 비당뇨 만성 신장병 급여 범위 확대                              |
-| 4  | 2026. 6. 1.        | 당뇨병용제               | 제2026-117호: 해당 SGLT2 억제제·TZD 및 metformin 복합제군·성분 추가          |
-| 5  | 2026. 6. 1.        | 마비렛·엡클루사            | 제2026-117호: 개별 급여기준 변경; 소아 허가 외 조항·체중별 용량은 원문 적용             |
-| 6  | 2026. 3. 1.        | 골다공증 치료제            | 제2026-42호: 스테로이드 관련 denosumab 후 경구 bisphosphonate 전환 최대 12개월 |
-| 7  | 2026. 2. 1.        | 오젬픽                 | 제2026-24호: 제2형 당뇨병의 개별 기준 신설                                 |
-| 8  | 2026. 1. 1.        | Glucagon 주사·비강 제제   | 제2025-224호: 중증 저혈당 구조약의 제형별 기준 신설                            |
-| 9  | 2026. 1. 1.        | 중증 천식 생물학적 제제       | 제2025-224호: 해당 약제 기준 변경; 약제별 조건 구분                           |
-| 10 | 2025. 11. 1.       | 만성 B형간염 치료제         | 제2025-177호: TAF 대상 확대·내성 시 투여표 정비                            |
-| 11 | 2025. 9. 21.       | Choline alfoscerate | 제2020-183호 집행정지 해제에 따른 실제 기준 적용 개시                           |
-| 12 | 2025. 7. 1.        | 철분주사제               | 제2025-102호: 일반 환자의 신속 투여 필요성 관련 문구 정비                        |
-| 13 | 2025. 2. 26. 법원 결정 | 슬관절강내 PN·콜라겐        | 제2024-184호·183호 집행정지 공지; 변경 전 기준 적용 및 후속 결정 확인               |
-| 14 | 2024. 5. 1.        | 골다공증 지속치료           | 해당 약제에서 T-score 호전 후 조건부 최대 2년 추가 인정                         |
-| 15 | 2024. 5. 1.        | 페린젝트주               | 고함량 정맥 철분제의 신규 급여 적용                                         |
-| 16 | 2024. 5. 1.        | 중증 아토피피부염 약제        | 제2024-72호: tralokinumab 신설·기존 약제 변경; 후속 개정 반영                |
-| 17 | 2024. 3. 1.        | Evolocumab          | 제2024-37호: 주요 ASCVD에 복부대동맥류 추가                               |
-| 18 | 2023. 10. 1.       | 두통·어지럼의 뇌 MRI       | 제2023-134호: 대상·횟수·복합촬영 기준 구체화; 2024. 8. 1. 문구 정정 대조          |
-| 19 | 2023. 4. 1.        | 향정신성 약물             | 제2023-58호: zaleplon 추가·1회 4주 이내                              |
-| 20 | 2023. 2. 21.       | Oxiracetam          | 임상재평가 결과에 따른 해당 품목 급여중지                                      |
-| 21 | 2023. 1. 1.        | 당화알부민검사             | 보험급여과-6271호: 연 2회 산정기간을 1월\~12월로 변경                          |
-| 22 | 2023. 1. 1.        | 정신건강의학과 상병의 갑상선검사   | 제2022-283호: 검사 분류·문구 정비                                      |
-| 23 | 2022. 12. 1.       | PPI                 | 제2022-268호: esomeprazole 10 ㎎ 등재에 따른 정비·허가 외 제균 대상 제외        |
-| 24 | 2022. 11. 1.       | 간장용제                | 제2022-250호: 항바이러스제 병용 관련 성분 추가                               |
-| 25 | 2022. 3. 1.        | 척추 MRI              | 제2022-51호: 급여 범위 확대; 2024. 1. 1. 연령 문구 정비 대조                 |
-| 26 | 2022. 2. 15.       | 경부 초음파              | 제2022-32호: 갑상선·부갑상선 및 기타 경부 초음파 적용                           |
-| 27 | 2021. 12. 1.       | 갑상선 기능·항체검사 등       | 제2021-291호: 3종·초과분 90% 등 정비; 기능검사의 2023년 문구 정비와 구분           |
+<table><thead><tr><th width="80">번호</th><th width="180">시행·적용일</th><th width="180">항목</th><th>변경의 성격·본문 반영</th></tr></thead><tbody><tr><td>1</td><td>2026. 10. 1.</td><td>비타민 D 검사</td><td>제2026-196호: 정밀분광-질량분석의 25-OH-vitamin D(total) 추가; 대상·횟수 유지</td></tr><tr><td>2</td><td>2026. 10. 1.</td><td>지텍정</td><td>제2026-192호: 급성·만성 위염의 위점막 병변 개선에 신설</td></tr><tr><td>3</td><td>2026. 8. 1.</td><td>Empagliflozin</td><td>제2026-159호: 비당뇨 만성 신장병 급여 범위 확대</td></tr><tr><td>4</td><td>2026. 6. 1.</td><td>당뇨병용제</td><td>제2026-117호: 해당 SGLT2 억제제·TZD 및 metformin 복합제군·성분 추가</td></tr><tr><td>5</td><td>2026. 6. 1.</td><td>마비렛·엡클루사</td><td>제2026-117호: 개별 급여기준 변경; 소아 허가 외 조항·체중별 용량은 원문 적용</td></tr><tr><td>6</td><td>2026. 3. 1.</td><td>골다공증 치료제</td><td>제2026-42호: 스테로이드 관련 denosumab 후 경구 bisphosphonate 전환 최대 12개월</td></tr><tr><td>7</td><td>2026. 2. 1.</td><td>오젬픽</td><td>제2026-24호: 제2형 당뇨병의 개별 기준 신설</td></tr><tr><td>8</td><td>2026. 1. 1.</td><td>Glucagon 주사·비강 제제</td><td>제2025-224호: 중증 저혈당 구조약의 제형별 기준 신설</td></tr><tr><td>9</td><td>2026. 1. 1.</td><td>중증 천식 생물학적 제제</td><td>제2025-224호: 해당 약제 기준 변경; 약제별 조건 구분</td></tr><tr><td>10</td><td>2025. 11. 1.</td><td>만성 B형간염 치료제</td><td>제2025-177호: TAF 대상 확대·내성 시 투여표 정비</td></tr><tr><td>11</td><td>2025. 9. 21.</td><td>Choline alfoscerate</td><td>제2020-183호 집행정지 해제에 따른 실제 기준 적용 개시</td></tr><tr><td>12</td><td>2025. 7. 1.</td><td>철분주사제</td><td>제2025-102호: 일반 환자의 신속 투여 필요성 관련 문구 정비</td></tr><tr><td>13</td><td>2025. 2. 26. 법원 결정</td><td>슬관절강내 PN·콜라겐</td><td>제2024-184호·183호 집행정지 공지; 변경 전 기준 적용 및 후속 결정 확인</td></tr><tr><td>14</td><td>2024. 5. 1.</td><td>골다공증 지속치료</td><td>해당 약제에서 T-score 호전 후 조건부 최대 2년 추가 인정</td></tr><tr><td>15</td><td>2024. 5. 1.</td><td>페린젝트주</td><td>고함량 정맥 철분제의 신규 급여 적용</td></tr><tr><td>16</td><td>2024. 5. 1.</td><td>중증 아토피피부염 약제</td><td>제2024-72호: tralokinumab 신설·기존 약제 변경; 후속 개정 반영</td></tr><tr><td>17</td><td>2024. 3. 1.</td><td>Evolocumab</td><td>제2024-37호: 주요 ASCVD에 복부대동맥류 추가</td></tr><tr><td>18</td><td>2023. 10. 1.</td><td>두통·어지럼의 뇌 MRI</td><td>제2023-134호: 대상·횟수·복합촬영 기준 구체화; 2024. 8. 1. 문구 정정 대조</td></tr><tr><td>19</td><td>2023. 4. 1.</td><td>향정신성 약물</td><td>제2023-58호: zaleplon 추가·1회 4주 이내</td></tr><tr><td>20</td><td>2023. 2. 21.</td><td>Oxiracetam</td><td>임상재평가 결과에 따른 해당 품목 급여중지</td></tr><tr><td>21</td><td>2023. 1. 1.</td><td>당화알부민검사</td><td>보험급여과-6271호: 연 2회 산정기간을 1월~12월로 변경</td></tr><tr><td>22</td><td>2023. 1. 1.</td><td>정신건강의학과 상병의 갑상선검사</td><td>제2022-283호: 검사 분류·문구 정비</td></tr><tr><td>23</td><td>2022. 12. 1.</td><td>PPI</td><td>제2022-268호: esomeprazole 10 ㎎ 등재에 따른 정비·허가 외 제균 대상 제외</td></tr><tr><td>24</td><td>2022. 11. 1.</td><td>간장용제</td><td>제2022-250호: 항바이러스제 병용 관련 성분 추가</td></tr><tr><td>25</td><td>2022. 3. 1.</td><td>척추 MRI</td><td>제2022-51호: 급여 범위 확대; 2024. 1. 1. 연령 문구 정비 대조</td></tr><tr><td>26</td><td>2022. 2. 15.</td><td>경부 초음파</td><td>제2022-32호: 갑상선·부갑상선 및 기타 경부 초음파 적용</td></tr><tr><td>27</td><td>2021. 12. 1.</td><td>갑상선 기능·항체검사 등</td><td>제2021-291호: 3종·초과분 90% 등 정비; 기능검사의 2023년 문구 정비와 구분</td></tr></tbody></table>
 
 ***
 
-### <mark style="color:red;">질병코드·보험 적용</mark>
+## <mark style="color:red;">질병코드·보험 적용</mark>
 
 * 이 장 자체에 대응하는 단일 질병코드는 없음. 실제 질환·검사 또는 치료 목적에 맞는 KCD 코드와 급여 인정 조건을 적용함. 급여 요건을 맞추기 위해 사실과 다른 진단명을 부여하지 않음.
 * 상품명은 예시이며 현재 허가·유통·급여 여부를 각각 확인함. «허가 외 급여 인정»은 같은 약제의 모든 허가 외 사용을 인정한다는 뜻이 아님.
@@ -627,31 +564,31 @@
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* [ASAM 등. Joint Clinical Practice Guideline on Benzodiazepine Tapering, 2025](https://www.asam.org/quality-care/clinical-guidelines/benzodiazepine-tapering) — 임상 감량 권고이며 국내 급여 고시와 구분함.
+* [ASAM 등. Joint Clinical Practice Guideline on Benzodiazepine Tapering, 2025](https://www.asam.org/quality-care/clinical-guidelines/benzodiazepine-tapering) - 임상 감량 권고이며 국내 급여 고시와 구분함.
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [건강보험심사평가원. 보험인정기준 검색](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrList.do?pgmid=HIRAA030069000400) — 진료일 현재 시행본·행정해석·집행정지 공지 확인.
-* [건강보험심사평가원. 약제 급여 세부사항 통합 자료, 2026년 10월 공개](https://www.hira.or.kr/ebooksc/2026/10/BZ202610074155599.pdf) — 본문 쪽수 기준: 일반원칙 69\~122, 신경정신 129\~170, omalizumab 305\~307, evolocumab 332\~333, ginkgo 351\~352, PPI 389\~390, prucalopride 400, teriparatide 421\~423, 철분 464\~466, oseltamivir 684\~685 등. 개정 연혁은 2026. 7. 1. 시행분까지임.
-* [당뇨병용제: 고시 제2026-117호, 2026. 6. 1.](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?brdScnBltNo=4\&isPopupYn=Y\&mtgHmeDd=20260601\&mtgMtrRegSno=13\&sno=1) — 성분별 병용표는 첨부 원문 확인.
+* [건강보험심사평가원. 보험인정기준 검색](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrList.do?pgmid=HIRAA030069000400) - 진료일 현재 시행본·행정해석·집행정지 공지 확인.
+* [건강보험심사평가원. 약제 급여 세부사항 통합 자료, 2026년 10월 공개](https://www.hira.or.kr/ebooksc/2026/10/BZ202610074155599.pdf) - 본문 쪽수 기준: 일반원칙 69\~122, 신경정신 129\~170, omalizumab 305\~307, evolocumab 332\~333, ginkgo 351\~352, PPI 389\~390, prucalopride 400, teriparatide 421\~423, 철분 464\~466, oseltamivir 684\~685 등. 개정 연혁은 2026. 7. 1. 시행분까지임.
+* [당뇨병용제: 고시 제2026-117호, 2026. 6. 1.](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?brdScnBltNo=4\&isPopupYn=Y\&mtgHmeDd=20260601\&mtgMtrRegSno=13\&sno=1) - 성분별 병용표는 첨부 원문 확인.
 * [비타민 D 검사: 고시 제2026-196호, 2026. 10. 1.](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261001\&mtgMtrRegSno=0002\&sno=1)
-* [당화알부민 산정횟수: 보험급여과-6271호 행정해석](https://www.hira.or.kr/bbsDummy.do?brdBltNo=10029\&brdScnBltNo=4\&pgmid=HIRAA020002000100) — 2023. 1. 1. 적용.
+* [당화알부민 산정횟수: 보험급여과-6271호 행정해석](https://www.hira.or.kr/bbsDummy.do?brdBltNo=10029\&brdScnBltNo=4\&pgmid=HIRAA020002000100) - 2023. 1. 1. 적용.
 * [골다공증 치료제: 고시 제2026-42호, 2026. 3. 1.](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260301\&mtgMtrRegSno=0001\&sno=1)
 * [Evolocumab: 고시 제2024-37호, 2024. 3. 1.](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20240301\&mtgMtrRegSno=0004\&sno=1)
 * [콜린알포세레이트: 고시 제2020-183호 집행정지 해제 안내, 2025. 9. 21. 적용](https://www.hira.or.kr/rc/drug/insuadtcrtr/bbsView.do?brdBltNo=52982\&brdScnBltNo=4\&isPopupYn=Y\&pgmid=HIRAA030069000400)
 * [옥시라세탐 급여중지 안내, 2023. 2. 21.](https://www.hira.or.kr/bbsDummy.do?brdBltNo=10133\&brdScnBltNo=4\&pgmid=HIRAA020002000100)
-* [골밀도검사: 심평원 2026. 9. 15. 공개 안내](https://www.hira.or.kr/bbsDummy.do?brdBltNo=47807\&brdScnBltNo=4\&pgmid=HIRAA010006011100) — 고시 제2023-293호, 2024. 1. 1. 시행.
+* [골밀도검사: 심평원 2026. 9. 15. 공개 안내](https://www.hira.or.kr/bbsDummy.do?brdBltNo=47807\&brdScnBltNo=4\&pgmid=HIRAA010006011100) - 고시 제2023-293호, 2024. 1. 1. 시행.
 * [슬관절강내 폴리뉴클레오티드나트륨 기준 및 집행정지 안내](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250701\&mtgMtrRegSno=0001\&sno=1)
 * [슬관절강내 콜라겐 기준 및 집행정지 안내](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?brdBltNo=\&brdScnBltNo=4\&mtgHmeDd=20250701\&mtgMtrRegSno=2\&sno=1)
-* [건강보험심사평가원. 행위·치료재료 세부사항 및 심사지침, 2024년 7월판](https://repository.hira.or.kr/bitstream/2019.oak/3277/2/%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC%EC%9D%98%20%EC%A0%81%EC%9A%A9%EA%B8%B0%EC%A4%80%20%EB%B0%8F%20%EB%B0%A9%EB%B2%95%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%84%B8%EB%B6%80%EC%82%AC%ED%95%AD%EA%B3%BC%20%EC%8B%AC%EC%82%AC%EC%A7%80%EC%B9%A8\(2024%EB%85%84%207%EC%9B%94%ED%8C%90\).pdf) — 골표지자 등 행위 기준 대조; 이후 개정 별도 확인.
-* [건강보험심사평가원. 2026년 심사내역 재점검 업무 안내(대한당뇨병학회 공개본)](https://diabetes.or.kr/bbs/download.php?code=insurance\&number=3088) — 비타민 D·HbA1c·골밀도검사 등의 횟수 기준 확인.
+* [건강보험심사평가원. 행위·치료재료 세부사항 및 심사지침, 2024년 7월판](https://repository.hira.or.kr/bitstream/2019.oak/3277/2/%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC%EC%9D%98%20%EC%A0%81%EC%9A%A9%EA%B8%B0%EC%A4%80%20%EB%B0%8F%20%EB%B0%A9%EB%B2%95%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%84%B8%EB%B6%80%EC%82%AC%ED%95%AD%EA%B3%BC%20%EC%8B%AC%EC%82%AC%EC%A7%80%EC%B9%A8\(2024%EB%85%84%207%EC%9B%94%ED%8C%90\).pdf) - 골표지자 등 행위 기준 대조; 이후 개정 별도 확인.
+* [건강보험심사평가원. 2026년 심사내역 재점검 업무 안내(대한당뇨병학회 공개본)](https://diabetes.or.kr/bbs/download.php?code=insurance\&number=3088) - 비타민 D·HbA1c·골밀도검사 등의 횟수 기준 확인.
 * [향정신성 약물: 고시 제2023-58호, 2023. 4. 1.](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20230401\&mtgMtrRegSno=0002\&sno=3)
 * [정신건강의학과 상병의 갑상선 기능검사: 제2022-283호, 2023. 1. 1.](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20230101\&mtgMtrRegSno=0003\&sno=2)
 * [뇌·뇌혈관·경부혈관 MRI: 제2023-134호, 2023. 10. 1.](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20230717\&mtgMtrRegSno=0001\&sno=1)
 * [뇌·뇌혈관·경부혈관 MRI: 제2024-159호, 2024. 8. 1. 정정](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?brdBltNo=\&brdScnBltNo=4\&mtgHmeDd=20240730\&mtgMtrRegSno=6\&sno=4)
 * [중증 천식 생물학적 제제 변경·glucagon 신설: 제2025-224호, 2026. 1. 1.](https://www.hira.or.kr/rc/drug/insuadtcrtr/bbsView.do?brdBltNo=53046\&brdScnBltNo=4\&pgmid=HIRAA030069000400)
 * [Glucagon 비강 제제: 제2025-224호, 2026. 1. 1.](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260101\&mtgMtrRegSno=0004\&sno=1)
-* [오젬픽 신설 등: 제2026-24호, 2026. 2. 1.](https://www.hira.or.kr/rc/drug/insuadtcrtr/bbsView.do?brdBltNo=53076\&brdScnBltNo=4\&pgmid=HIRAA030069000400) — 오젬픽·glucagon 세부사항은 약제 통합본 본문 537\~539쪽도 대조함.
+* [오젬픽 신설 등: 제2026-24호, 2026. 2. 1.](https://www.hira.or.kr/rc/drug/insuadtcrtr/bbsView.do?brdBltNo=53076\&brdScnBltNo=4\&pgmid=HIRAA030069000400) - 오젬픽·glucagon 세부사항은 약제 통합본 본문 537\~539쪽도 대조함.
 * [지텍정: 제2026-192호, 2026. 10. 1.](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261001\&mtgMtrRegSno=0002\&sno=2)
 * [PPI: 제2022-268호, 2022. 12. 1.](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?brdBltNo=\&brdScnBltNo=4\&mtgHmeDd=20221201\&mtgMtrRegSno=7\&sno=8)
 * [간장용제: 제2022-250호, 2022. 11. 1.](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20221101\&mtgMtrRegSno=0001\&sno=4)
@@ -662,13 +599,13 @@
 * [경부 초음파: 제2022-32호, 2022. 2. 15.](https://www.hira.or.kr/bbsDummy.do?brdBltNo=9433\&brdScnBltNo=4\&pageIndex=1\&pgmid=HIRAA020002000100)
 * [갑상선 양성결절 추적 초음파: 심평원 공개 사례](https://www.hira.or.kr/bbsDummy.do?brdBltNo=45681\&brdScnBltNo=4\&pgmid=HIRAA010002080200)
 * [갑상선 기능·항체검사 등: 제2021-291호, 2021. 12. 1.](https://www.hira.or.kr/bbsDummy.do?brdBltNo=9217\&brdScnBltNo=4\&pageIndex=1\&pgmid=HIRAA020002000100)
-* [갑상선 기능검사: 심평원 청구길라잡이 2023년판](https://www.hira.or.kr/ebooksc/2023/07/BZ202307058814745.pdf) — 제2022-283호, 2023. 1. 1. 문구 정비 확인.
+* [갑상선 기능검사: 심평원 청구길라잡이 2023년판](https://www.hira.or.kr/ebooksc/2023/07/BZ202307058814745.pdf) - 제2022-283호, 2023. 1. 1. 문구 정비 확인.
 * [척추 MRI 급여 확대: 제2022-51호, 2022. 3. 1.](https://www.hira.or.kr/bbsDummy.do?brdBltNo=9489\&brdScnBltNo=4\&pageIndex=1\&pgmid=HIRAA020002000100)
 * [척추 MRI: 제2023-293호, 2024. 1. 1. 문구 정비](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20231229\&mtgMtrRegSno=0030\&sno=6)
 * [골다공증 지속치료 확대·페린젝트 신규 급여: 보건복지부, 2024. 5. 1.](https://www.mohw.go.kr/board.es?act=view\&bid=0027\&list_no=1481216\&mid=a10503010100)
 * [철분주사제: 제2025-102호, 2025. 7. 1.](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250701\&mtgMtrRegSno=0030\&sno=2)
 * [아토피피부염 약제 신설·변경 등: 제2024-72호, 2024. 5. 1.](https://www.hira.or.kr/rc/drug/insuadtcrtr/bbsView.do?brdBltNo=52643\&brdScnBltNo=4\&pgmid=HIRAA030069000400)
 * [Tralokinumab: 제2025-102호, 2025. 7. 1.](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?brdScnBltNo=4\&mtgHmeDd=20250701\&mtgMtrRegSno=23\&sno=2)
-* [식품의약품안전처. 의약품안전나라](https://nedrug.mfds.go.kr/) — 제품별 최신 허가·금기·안전성 조치 확인.
+* [식품의약품안전처. 의약품안전나라](https://nedrug.mfds.go.kr/) - 제품별 최신 허가·금기·안전성 조치 확인.
 
 _✽검토일: 2026. 10. 25. 실제 처방·검사·청구 시 진료일의 시행 기준을 확인함._

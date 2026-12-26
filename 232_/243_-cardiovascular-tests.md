@@ -107,7 +107,7 @@
 **무엇을 보는가**
 
 * 누운 자세에서 일어설 때의 혈압·맥박 변화
-* 기립성 저혈압(OH)과 체위 기립성 빈맥 증후군(POTS)을 진료실에서 진단하는 기본 검사
+* 기립성 저혈압(OH)과 기립빈맥증후군(POTS)을 진료실에서 진단하는 기본 검사
 
 **언제 시행하는가**
 
@@ -135,7 +135,7 @@
   * 1분에 이미 기준을 충족하면 3분까지 기다릴 필요 없음
   * 파킨슨병 MDS 진단 기준의 수축기 ≥30 또는 이완기 ≥15 ㎜Hg 감소는 발병 5년 이내 중증 자율신경부전을 시사하는 red flag 평가용이며, 일반 OH 판정의 20/10 기준과 용도가 다름
 * 초기형 OH : 기립 15초 이내 SBP ＞40 또는 DBP ＞20 ㎜Hg 일시적 감소. 객관적 확인에는 능동 기립 중 연속 혈압을 측정
-* 신경인성 OH 시사 : ΔHR/ΔSBP ＜0.5 회/분/㎜Hg. ΔSBP는 양의 혈압 감소량으로 계산하며 β차단제, 심방세동, 서맥성 부정맥, 심박동기 등이 있으면 심박 반응의 해석에 주의
+* 신경인성 OH 시사 : ΔHR/ΔSBP ＜0.5 회/분/㎜Hg. ΔSBP는 양의 혈압 감소량으로 계산하며 β-차단제, 심방세동, 서맥성 부정맥, 심박동기 등이 있으면 심박 반응의 해석에 주의
 * POTS : 다음을 모두 충족 <mark style="color:$info;">\[CMAJ 2022]</mark>
   1. 누운 자세 기준값보다 기립 10분 이내 심박수가 ≥30회/분(12\~19세 ≥40회/분) 지속 증가 - 1분 이상 간격으로 2회 이상 확인
   2. 지속성 OH 없음. 기립 직후 일시적인 초기형 OH만으로 POTS를 배제하지 않음
@@ -884,7 +884,7 @@
 
 <table><thead><tr><th width="210">CHA₂DS₂-VASc 항목</th><th width="70">점수</th><th>내용</th></tr></thead><tbody><tr><td><strong>C 심부전</strong></td><td>1</td><td>임상적 심부전 또는 유의한 좌심실 기능 저하 (국내 지침은 비후성 심근병증 포함)</td></tr><tr><td><strong>H 고혈압</strong></td><td>1</td><td>고혈압 또는 강압제 복용</td></tr><tr><td><strong>A₂ 나이 ≥75세</strong></td><td>2</td><td></td></tr><tr><td><strong>D 당뇨병</strong></td><td>1</td><td></td></tr><tr><td><strong>S₂ 뇌졸중</strong></td><td>2</td><td>뇌졸중·TIA·전신 혈전색전증 과거력</td></tr><tr><td><strong>V 혈관질환</strong></td><td>1</td><td>심근경색, 말초동맥질환, 대동맥 죽상경화반</td></tr><tr><td><strong>A 나이 65~74세</strong></td><td>1</td><td></td></tr><tr><td><strong>Sc 여성</strong></td><td>1</td><td>CHA₂DS₂-VA에서는 제외</td></tr></tbody></table>
 
-<table><thead><tr><th width="210">HAS-BLED 항목</th><th width="70">점수</th><th>내용</th></tr></thead><tbody><tr><td><strong>H 고혈압</strong></td><td>1</td><td>조절되지 않는 고혈압 (수축기 ＞160 ㎜Hg)</td></tr><tr><td><strong>A 신·간기능 이상</strong></td><td>각 1</td><td>신기능 : 투석·신이식·Cr ＞2.26 ㎎/㎗; 간기능 : 간경변 또는 빌리루빈 ＞정상상한 2배이면서 AST/ALT/ALP ＞정상상한 3배</td></tr><tr><td><strong>S 뇌졸중</strong></td><td>1</td><td>뇌졸중 과거력</td></tr><tr><td><strong>B 출혈</strong></td><td>1</td><td>출혈 병력 또는 출혈 소인</td></tr><tr><td><strong>L 불안정한 INR</strong></td><td>1</td><td>와파린 복용 시 TTR ＜60%</td></tr><tr><td><strong>E 고령</strong></td><td>1</td><td>대한부정맥학회 2024 : ≥65세 또는 취약한 환자. 원래 HAS-BLED 도구 : ＞65세</td></tr><tr><td><strong>D 약물·음주</strong></td><td>각 1</td><td>항혈소판제·NSAID 병용, 과음(사용한 판본의 정의 적용)</td></tr></tbody></table>
+<table><thead><tr><th width="210">HAS-BLED 항목</th><th width="70">점수</th><th>내용</th></tr></thead><tbody><tr><td><strong>H 고혈압</strong></td><td>1</td><td>조절되지 않는 고혈압 (수축기 ＞160 ㎜Hg)</td></tr><tr><td><strong>A 신·간기능 이상</strong></td><td>각 1</td><td>신기능 : 투석·신이식·Cr ＞2.26 ㎎/㎗; 간기능 : 간경변증 또는 빌리루빈 ＞정상상한 2배이면서 AST/ALT/ALP ＞정상상한 3배</td></tr><tr><td><strong>S 뇌졸중</strong></td><td>1</td><td>뇌졸중 과거력</td></tr><tr><td><strong>B 출혈</strong></td><td>1</td><td>출혈 병력 또는 출혈 소인</td></tr><tr><td><strong>L 불안정한 INR</strong></td><td>1</td><td>와파린 복용 시 TTR ＜60%</td></tr><tr><td><strong>E 고령</strong></td><td>1</td><td>대한부정맥학회 2024 : ≥65세 또는 취약한 환자. 원래 HAS-BLED 도구 : ＞65세</td></tr><tr><td><strong>D 약물·음주</strong></td><td>각 1</td><td>항혈소판제·NSAID 병용, 과음(사용한 판본의 정의 적용)</td></tr></tbody></table>
 
 **해석·절단값**
 
@@ -946,7 +946,7 @@
   * 0~3점은 저위험 참고값. 기관의 검증된 임상 경로에서 비허혈성 ECG와 필요한 반복 troponin 등을 함께 확인하여 처분을 결정
   * 원점수의 troponin 배점 : 검사법 정상 상한(ULN) 이하 0점, ULN 초과~3배 이하 1점, ＞3배 2점. 기관별 hs-cTn 기반 경로의 기준을 적용
   * 새 허혈성 ECG 변화나 임상 고위험 소견이 있으면 점수로 응급 ACS 평가를 늦추지 않음
-* Marburg Heart Score·INTERCHEST : 1차 진료 흉통 환자의 관상동맥질환 가능성을 추정하는 도구
+* Marburg Heart Score·INTERCHEST : 일차진료 흉통 환자의 관상동맥질환 가능성을 추정하는 도구
   * Marburg Heart Score ≤2점은 낮은 가능성, ≥3점이면 추가 평가를 고려
     * 각 1점 : 남성 ≥55세 또는 여성 ≥65세, 혈관질환 병력, 압박으로 통증이 재현되지 않음, 운동 시 악화, 환자가 심장 원인이라고 생각함
   * INTERCHEST ＜2점은 낮은 가능성, ≥2점이면 추가 평가를 고려

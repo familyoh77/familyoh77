@@ -42,7 +42,7 @@
 * 이미 원인평가를 받았고 진행하지 않는 ADL/IADL 제한·보행 장애 → 기능 추적·재활 계획 조정  `만성 기능 제한`
 * 전신상태가 안정적인 비의도적 체중감소 → 감소율·기간·동반 증상에 따라 조기 원인평가; 최근 1개월 ≥5% 감소 또는 새로 발생·진행하는 명확한 기능 저하는 위 당일~수일 내 평가 단계 적용. 상세 기준은 「체중 감소」(013장) 참조  `비의도적 체중감소`
 * ADL·IADL의 독립성은 유지되나 복잡한 업무의 효율이 서서히 낮아지거나 경미한 실수가 늘어남 → 인지·감각·기분·약물 등 원인평가 및 기능 추적; 빠른 진행이나 안전 문제는 위 단계 적용  `인지·기능 변화`
-* 다약제(통상 ≥5종) 또는 고위험 약물 복용 중이나 급성 위해 징후 없음 → 약물조정(medication reconciliation)과 처방 적정성 검토; 이득보다 위해가 큰 약물은 필요 시 단계적으로 감량  `다약제`
+* 다약제(통상 ≥5종) 또는 고위험 약물 복용 중이나 급성 위해 징후 없음 → 약물조정(medication reconciliation)과 처방 적정성 검토; 이득보다 위해가 큰 약물은 필요시 단계적으로 감량  `다약제`
 * SARC-F ≥4점, 종아리둘레 감소 또는 근력 저하 → 근감소증 추가 평가  `근감소증`
 * 낙상은 없으나 서 있거나 걸을 때 불안정하거나 넘어질까 걱정함 → 객관적 보행·균형 평가와 맞춤 운동  `보행·균형 저하`
 * 청력·시력 저하, 요실금, 변비, 구강 문제, 사회적 고립 또는 돌봄자 부담이 확인됨 → 해당 영역 평가·중재  `노인증후군`
@@ -283,7 +283,7 @@ graph TD
 1. 처방약, 다른 의료기관 약, 일반약, 한약·건강기능식품을 실제 복용법과 함께 확인
 2. 각 약의 현재 적응증, 효과, 복용기간과 순응도를 확인
 3. 중복, 상호작용, 항콜린 부담, 진정·낙상 위험 및 신기능에 맞지 않는 용량을 확인
-   * 비만이 동반되면 체중 증가에 기여할 수 있는 약물(glucocorticoid, insulin·SU, 항정신병제, 일부 항우울제·β차단제)을 대체 가능 여부와 함께 검토; 계열 내에서도 체중 영향이 다르므로 적응증과 개별 약제 확인 [EASO 고령자 비만 입장문](https://doi.org/10.1159/000549751)
+   * 비만이 동반되면 체중 증가에 기여할 수 있는 약물(glucocorticoid, insulin·SU, 항정신병제, 일부 항우울제·β-차단제)을 대체 가능 여부와 함께 검토; 계열 내에서도 체중 영향이 다르므로 적응증과 개별 약제 확인 [EASO 고령자 비만 입장문](https://doi.org/10.1159/000549751)
 4. 누락된 필수 치료(underprescribing)도 함께 확인
 5. 중단 우선순위를 환자·돌봄자와 결정하고 한 번에 너무 많은 약을 바꾸지 않음
 6. 금단·반동 위험이 있는 약은 단계적으로 감량하고 추적 시점과 재시작 기준을 정함
@@ -299,7 +299,7 @@ graph TD
 
 ### <mark style="color:orange;">대표적 고위험 약물과 덜 위험한 접근</mark>
 
-<table><thead><tr><th width="150">약물·상황</th><th>주요 위험</th><th>검토할 접근</th></tr></thead><tbody><tr><td>Benzodiazepine 전 계열</td><td>인지저하, 섬망, 낙상·골절, 의존; 단시간 작용제도 장시간 작용제보다 안전하지 않음</td><td>적응증 재평가, CBT-I 등 비약물 치료, 장기복용자는 점진적 감량</td></tr><tr><td>Z-drug</td><td>섬망, 낙상·골절, 이상수면행동; 수면효과는 제한적</td><td>CBT-I 우선, 불면 유형과 동반질환에 따라 약물 개별화</td></tr><tr><td>Trazodone</td><td>졸림, 기립저혈압, 실신·낙상; 불면증 효과 근거 제한</td><td>‘안전한 수면제’로 간주하지 않음. Beers 기준의 독립 PIM 항목은 아니나 만성 불면증 단독 치료에서는 통상 권하지 않으므로 관행적 사용을 재평가; 우울증 등 별도 적응증의 치료와 구분</td></tr><tr><td>강한 항콜린제</td><td>혼돈, 변비, 구강건조, 시야흐림, 요폐, 낙상</td><td>전체 항콜린 부담은 Anticholinergic Cognitive Burden(ACB), Anticholinergic Risk Scale(ARS), Anticholinergic Drug Scale(ADS) 등으로 보조 평가할 수 있으나 척도 간 약물 분류가 다르고 단일 표준도구는 확립되어 있지 않음</td></tr><tr><td>Doxepin ＞6 ㎎/day·amitriptyline</td><td>강한 항콜린·진정·기립저혈압</td><td>Doxepin ≤6 ㎎/day는 고용량과 구분; 적응증별 다른 치료 검토</td></tr><tr><td>수면 목적의 저용량 quetiapine</td><td>Beers 기준 노인 PIM; 대사이상, 기립저혈압, 낙상, 뇌졸중·사망 위험(치매 환자)</td><td>불면증에 대한 허가 외 사용을 관행적으로 지속하지 않으며 CBT-I 등 비약물 치료 우선</td></tr><tr><td>저용량 amitriptyline(신경병증성 통증·편두통 예방)</td><td>항콜린·진정·기립저혈압; 고용량보다는 낮지만 존재</td><td>적응증을 재확인하고 gabapentinoid·SNRI 등과 비교하되, 이들 약물도 진정·낙상·저나트륨혈증 또는 신기능별 용량조절 등 별도의 위해가 있으므로 환자별로 선택</td></tr><tr><td>NSAID 장기 사용</td><td>위장관 출혈, 신손상, 혈압·심부전 악화</td><td>비약물 치료, acetaminophen, 국소 NSAID 등을 환자별로 검토</td></tr><tr><td>아편유사제</td><td>진정, 섬망, 호흡억제, 변비, 낙상</td><td>최저 유효용량·최단기간, 변비 예방, naloxone 필요성 및 다른 중추신경억제제 병용 검토</td></tr><tr><td>항정신병제의 치매 행동증상 사용</td><td>뇌졸중, 인지악화, 사망 증가</td><td>통증·섬망·환경 원인을 교정하고 비약물 중재 우선; 위해 위험이 큰 경우에만 제한적 사용</td></tr><tr><td>Cholinesterase 억제제(donepezil·rivastigmine·galantamine)</td><td>서맥·실신, 식욕저하·오심·체중감소</td><td>시작·증량 전후 맥박·체중·섭취량과 증상을 확인. β차단제·verapamil/diltiazem·digoxin 등과 병용 시 서맥·전도장애 위험을 함께 검토; 적응증·효과와 위해를 평가하고 임의로 중단하지 않음</td></tr><tr><td>Oxybutynin 등 방광 항무스카린제</td><td>항콜린 부담과 인지·요폐·변비 위험; 서방형·경피형도 위험이 없어지지 않음</td><td>방광훈련·골반저운동 우선; mirabegron 등은 혈압·상호작용 확인</td></tr><tr><td>Sulfonylurea</td><td>지속성 저혈당; glimepiride·glyburide는 장시간 작용</td><td>가능하면 저혈당 위험이 낮은 계열 검토; 불가피하면 단시간형과 국내 지침 확인</td></tr><tr><td>Sliding-scale insulin 단독</td><td>효과적 기저조절 없이 저혈당·변동성 증가</td><td>기저 인슐린을 포함한 단순한 요법과 개별화된 혈당목표 검토</td></tr></tbody></table>
+<table><thead><tr><th width="150">약물·상황</th><th>주요 위험</th><th>검토할 접근</th></tr></thead><tbody><tr><td>Benzodiazepine 전 계열</td><td>인지저하, 섬망, 낙상·골절, 의존; 단시간 작용제도 장시간 작용제보다 안전하지 않음</td><td>적응증 재평가, CBT-I 등 비약물 치료, 장기복용자는 점진적 감량</td></tr><tr><td>Z-drug</td><td>섬망, 낙상·골절, 이상수면행동; 수면효과는 제한적</td><td>CBT-I 우선, 불면 유형과 동반질환에 따라 약물 개별화</td></tr><tr><td>Trazodone</td><td>졸림, 기립저혈압, 실신·낙상; 불면증 효과 근거 제한</td><td>‘안전한 수면제’로 간주하지 않음. Beers 기준의 독립 PIM 항목은 아니나 만성 불면증 단독 치료에서는 통상 권하지 않으므로 관행적 사용을 재평가; 우울증 등 별도 적응증의 치료와 구분</td></tr><tr><td>강한 항콜린제</td><td>혼돈, 변비, 구강건조, 시야흐림, 요폐, 낙상</td><td>전체 항콜린 부담은 Anticholinergic Cognitive Burden(ACB), Anticholinergic Risk Scale(ARS), Anticholinergic Drug Scale(ADS) 등으로 보조 평가할 수 있으나 척도 간 약물 분류가 다르고 단일 표준도구는 확립되어 있지 않음</td></tr><tr><td>Doxepin ＞6 ㎎/day·amitriptyline</td><td>강한 항콜린·진정·기립저혈압</td><td>Doxepin ≤6 ㎎/day는 고용량과 구분; 적응증별 다른 치료 검토</td></tr><tr><td>수면 목적의 저용량 quetiapine</td><td>Beers 기준 노인 PIM; 대사이상, 기립저혈압, 낙상, 뇌졸중·사망 위험(치매 환자)</td><td>불면증에 대한 허가 외 사용을 관행적으로 지속하지 않으며 CBT-I 등 비약물 치료 우선</td></tr><tr><td>저용량 amitriptyline(신경병증성 통증·편두통 예방)</td><td>항콜린·진정·기립저혈압; 고용량보다는 낮지만 존재</td><td>적응증을 재확인하고 gabapentinoid·SNRI 등과 비교하되, 이들 약물도 진정·낙상·저나트륨혈증 또는 신기능별 용량조절 등 별도의 위해가 있으므로 환자별로 선택</td></tr><tr><td>NSAID 장기 사용</td><td>위장관 출혈, 콩팥손상, 혈압·심부전 악화</td><td>비약물 치료, acetaminophen, 국소 NSAID 등을 환자별로 검토</td></tr><tr><td>아편유사제</td><td>진정, 섬망, 호흡억제, 변비, 낙상</td><td>최저 유효용량·최단기간, 변비 예방, naloxone 필요성 및 다른 중추신경억제제 병용 검토</td></tr><tr><td>항정신병제의 치매 행동증상 사용</td><td>뇌졸중, 인지악화, 사망 증가</td><td>통증·섬망·환경 원인을 교정하고 비약물 중재 우선; 위해 위험이 큰 경우에만 제한적 사용</td></tr><tr><td>Cholinesterase 억제제(donepezil·rivastigmine·galantamine)</td><td>서맥·실신, 식욕저하·구역·체중감소</td><td>시작·증량 전후 맥박·체중·섭취량과 증상을 확인. β-차단제·verapamil/diltiazem·digoxin 등과 병용 시 서맥·전도장애 위험을 함께 검토; 적응증·효과와 위해를 평가하고 임의로 중단하지 않음</td></tr><tr><td>Oxybutynin 등 방광 항무스카린제</td><td>항콜린 부담과 인지·요폐·변비 위험; 서방형·경피형도 위험이 없어지지 않음</td><td>방광훈련·골반저운동 우선; mirabegron 등은 혈압·상호작용 확인</td></tr><tr><td>Sulfonylurea</td><td>지속성 저혈당; glimepiride·glyburide는 장시간 작용</td><td>가능하면 저혈당 위험이 낮은 계열 검토; 불가피하면 단시간형과 국내 지침 확인</td></tr><tr><td>Sliding-scale insulin 단독</td><td>효과적 기저조절 없이 저혈당·변동성 증가</td><td>기저 인슐린을 포함한 단순한 요법과 개별화된 혈당목표 검토</td></tr></tbody></table>
 
 {% hint style="warning" %}
 **‘덜 위험한 대안’은 ‘안전한 약’이라는 뜻이 아닙니다.** Duloxetine도 기립저혈압·실신·낙상·저나트륨혈증을 일으킬 수 있고 중증 신기능 저하에서 피해야 합니다. Gabapentinoid는 신기능에 따라 감량하며 아편유사제와 병용 시 진정·호흡억제 위험을 평가합니다.
@@ -308,14 +308,14 @@ graph TD
 ### <mark style="color:orange;">신기능과 용량 조절</mark>
 
 * 약물 허가사항이 요구하는 신기능 지표를 확인함. Cockcroft–Gault로 추정한 CrCl과 CKD-EPI/MDRD의 eGFR은 같은 값이 아니며 임의로 대체하지 않음
-* 근육량이 매우 적은 환자는 creatinine 기반 신기능이 과대평가될 수 있음. 용량 결정 경계값에 가깝거나 치료범위가 좁은 약물을 쓰는 경우 cystatin C 병합 추정식(eGFRcr-cys) 또는 측정 GFR을 고려(KDIGO 2024). 급성신손상에서는 안정상태 추정식의 한계도 고려
+* 근육량이 매우 적은 환자는 creatinine 기반 신기능이 과대평가될 수 있음. 용량 결정 경계값에 가깝거나 치료범위가 좁은 약물을 쓰는 경우 cystatin C 병합 추정식(eGFRcr-cys) 또는 측정 GFR을 고려(KDIGO 2024). 급성콩팥손상에서는 안정상태 추정식의 한계도 고려
 
-<table><thead><tr><th width="130">약물</th><th>조절 원칙</th></tr></thead><tbody><tr><td>Baclofen</td><td>AGS Beers 2023은 고령자의 eGFR ＜60 mL/min에서 뇌병증 위험 때문에 회피 권고. 불가피한 경우 최저 유효용량과 의식·신경학적 독성을 면밀히 관찰; 국내 품목허가도 확인</td></tr><tr><td>Pregabalin</td><td>CrCl과 적응증별 국내 첨부문서의 1일 총용량·투여횟수 표에 따라 조절. 단순히 ‘50%/75% 감량’ 또는 임의 격일투여로 표준화하지 않음</td></tr><tr><td>Gabapentin</td><td>CrCl 구간별 1일 총용량과 투여횟수를 조절하고 졸림·어지럼·근간대성 경련을 관찰</td></tr><tr><td>Duloxetine</td><td>중증 신기능 저하(GFR ＜30 mL/min)에서는 피함; 간질환·기립저혈압·낙상·저나트륨혈증도 고려</td></tr><tr><td>Tramadol</td><td>CrCl ＜30 mL/min에서 속방형은 투여간격을 늘리고 1일 최대 200 ㎎, 서방형은 피함. 국내 제품 첨부문서와 환자 연령·병용약을 확인</td></tr><tr><td>NSAID</td><td>진행된 CKD에서는 원칙적으로 피하고, 사용이 불가피하면 최저용량·최단기간 및 신기능·칼륨·체액상태를 추적</td></tr><tr><td>Metformin</td><td>eGFR ＜30 mL/min/1.73m²에서는 사용하지 않음. eGFR 30～44에서 신규 시작을 권하지 않는 국내 합의·허가 기준과, eGFR ≥30에서 사용하되 30～44에서는 1일 1,000 ㎎으로 감량하는 ADA/KDIGO 합의 권고를 구분. 기존 투여도 이득·위험과 해당 제품 허가사항에 따라 감량·중단 여부 결정. 국내 허가사항은 제품·제형 및 복합제에 따라 eGFR 45 미만을 금기 또는 중단 기준으로 정한 경우가 있으므로 해당 제품의 최신 허가사항을 반드시 확인</td></tr></tbody></table>
+<table><thead><tr><th width="130">약물</th><th>조절 원칙</th></tr></thead><tbody><tr><td>Baclofen</td><td>AGS Beers 2023은 고령자의 eGFR ＜60 ㎖/min에서 뇌병증 위험 때문에 회피 권고. 불가피한 경우 최저 유효용량과 의식·신경학적 독성을 면밀히 관찰; 국내 품목허가도 확인</td></tr><tr><td>Pregabalin</td><td>CrCl과 적응증별 국내 첨부문서의 1일 총용량·투여횟수 표에 따라 조절. 단순히 ‘50%/75% 감량’ 또는 임의 격일투여로 표준화하지 않음</td></tr><tr><td>Gabapentin</td><td>CrCl 구간별 1일 총용량과 투여횟수를 조절하고 졸림·어지럼·근간대성 경련을 관찰</td></tr><tr><td>Duloxetine</td><td>중증 신기능 저하(GFR ＜30 ㎖/min)에서는 피함; 간질환·기립저혈압·낙상·저나트륨혈증도 고려</td></tr><tr><td>Tramadol</td><td>CrCl ＜30 ㎖/min에서 속방형은 투여간격을 늘리고 1일 최대 200 ㎎, 서방형은 피함. 국내 제품 첨부문서와 환자 연령·병용약을 확인</td></tr><tr><td>NSAID</td><td>진행된 CKD에서는 원칙적으로 피하고, 사용이 불가피하면 최저용량·최단기간 및 신기능·칼륨·체액상태를 추적</td></tr><tr><td>Metformin</td><td>eGFR ＜30 ㎖/min/1.73m²에서는 사용하지 않음. eGFR 30～44에서 신규 시작을 권하지 않는 국내 합의·허가 기준과, eGFR ≥30에서 사용하되 30～44에서는 1일 1,000 ㎎으로 감량하는 ADA/KDIGO 합의 권고를 구분. 기존 투여도 이득·위험과 해당 제품 허가사항에 따라 감량·중단 여부 결정. 국내 허가사항은 제품·제형 및 복합제에 따라 eGFR 45 미만을 금기 또는 중단 기준으로 정한 경우가 있으므로 해당 제품의 최신 허가사항을 반드시 확인</td></tr></tbody></table>
 
 * Benzodiazepine + 아편유사제, 아편유사제 + gabapentinoid는 과량복용·호흡억제 위험 때문에 원칙적으로 피함. 후자는 아편유사제에서 전환하거나 용량을 줄이기 위한 제한적 예외에서도 면밀히 관찰
 * 항경련제(gabapentinoid 포함), 항우울제, 항정신병제, benzodiazepine, Z-drug, 아편유사제, 골격근이완제 중 중추신경계 작용 약물 ≥3종 동시 사용은 낙상·골절 위험 때문에 피하고 개수를 최소화
 * 처방 시 최신 품목정보/급여기준 조회
-* NSAID + ACE inhibitor/ARB + 이뇨제의 병용은 급성신손상 위험을 높이므로 특히 탈수·급성질환 시 주의
+* NSAID + ACE inhibitor/ARB + 이뇨제의 병용은 급성콩팥손상 위험을 높이므로 특히 탈수·급성질환 시 주의
 * Digoxin은 심부전·심방세동의 1차 선택으로 시작하지 않으며, 사용 시 대개 0.125 ㎎/day를 초과하지 않고 신기능·체중·상호작용을 반영
 
 ***
@@ -374,7 +374,7 @@ _✽AWGS 2025에서 근감소증은 근육량 감소와 악력 저하가 함께 
 ## <mark style="color:green;">비만과 근감소성 비만</mark>
 
 * 체중이 많아도 영양불량·근감소증이 동반될 수 있음. BMI만으로 영양·근육 상태를 판단하지 않음
-* 비만과 근력 저하가 동반되면 악력·이동능력을 평가하고 필요 시 DXA 또는 검증된 BIA로 체성분 확인. 근감소성 비만은 과도한 지방과 근육량·근기능 저하가 함께 있는 상태이며 BMI·BIA의 단일 수치만으로 확진하지 않음
+* 비만과 근력 저하가 동반되면 악력·이동능력을 평가하고 필요시 DXA 또는 검증된 BIA로 체성분 확인. 근감소성 비만은 과도한 지방과 근육량·근기능 저하가 함께 있는 상태이며 BMI·BIA의 단일 수치만으로 확진하지 않음
 * 위 AWGS 근감소증 기준은 유지하되 ESPEN/EASO 근감소성 비만 합의문의 진단 틀과 동일한 것으로 간주하지 않음; 사용한 기준과 측정방법을 명시
 * 감량 여부는 연령만으로 결정하지 않고 비만 관련 건강 문제와 환자 목표를 평가. 영양불량·비의도적 체중감소 또는 심한 허약이 있으면 영양·기능 회복을 우선
 * 감량 치료 중 식사량·근력·보행·낙상을 추적. 체중은 줄어도 섭취·기능이 악화되면 감량 강도와 약물치료를 재평가
@@ -435,25 +435,25 @@ _✽AWGS 2025에서 근감소증은 근육량 감소와 악력 저하가 함께 
 
 ***
 
-### <mark style="color:red;">질병코드</mark>
+## <mark style="color:red;">질병코드</mark>
 
 KCD-9(2026-01-01 시행) 기준. 부위별 완전코드와 임상기록에 따라 적용함.
 
 R29.6 달리 분류되지 않은 넘어지는 경향
 
-R54 노쇠 — 포괄적 임상개념인 frailty와 완전히 동일한 의미로 간주하지 않음
+R54 노쇠 - 포괄적 임상개념인 frailty와 완전히 동일한 의미로 간주하지 않음
 
-M62.5 달리 분류되지 않은 근육 소모 및 위축 — 상위 범주. 포함용어에 ‘근감소증’이 명시되어 있음. 실제 적용 시 기록한 부위에 맞는 완전코드를 선택
+M62.5 달리 분류되지 않은 근육 소모 및 위축 - 상위 범주. 포함용어에 ‘근감소증’이 명시되어 있음. 실제 적용 시 기록한 부위에 맞는 완전코드를 선택
 
-* M62.50 근감소증, 여러부위 — 엑셀의 포함용어; 대표 명칭은 ‘달리 분류되지 않은 근육 소모 및 위축, 여러 부위’
-* M62.59 근감소증, 상세불명 부분 — 부위가 상세불명일 때의 포함용어; 여러부위가 확인된 경우와 구분
+* M62.50 근감소증, 여러부위 - 포함용어; 대표 명칭은 ‘달리 분류되지 않은 근육 소모 및 위축, 여러 부위’
+* M62.59 근감소증, 상세불명 부분 - 부위가 상세불명일 때의 포함용어; 여러부위가 확인된 경우와 구분
 * 미국 ICD-10-CM의 M62.84를 국내 코드로 그대로 적용하지 않음
 
-W19 상세불명의 낙상 — 외인 상위 범주. 손상이 있으면 해당 손상 진단코드와 함께 사용하며, 발생 기전이 확인되면 해당 외인코드를 우선 선택. 장소에 따른 세부코드를 사용하고 필요 시 활동 코드를 추가함(예: W19.9 상세불명의 낙상, 상세불명 장소)
+W19 상세불명의 낙상 - 외인 상위 범주. 손상이 있으면 해당 손상 진단코드와 함께 사용하며, 발생 기전이 확인되면 해당 외인코드를 우선 선택. 장소에 따른 세부코드를 사용하고 필요시 활동 코드를 추가함(예: W19.9 상세불명의 낙상, 상세불명 장소)
 
 ***
 
-### <mark style="color:purple;">탈처방 사례 및 감량 예시</mark>
+## <mark style="color:purple;">탈처방 사례 및 감량 예시</mark>
 
 > **사례 1. 장기복용 Benzodiazepine의 단계적 감량 예시**
 >
@@ -471,7 +471,7 @@ W19 상세불명의 낙상 — 외인 상위 범주. 손상이 있으면 해당 
 > ```
 > 적응증과 치료기간을 재평가한 뒤 다음 중 한 방법을 환자별로 선택
 > - 저용량 PPI로 감량
-> - 중단 후 필요 시(on-demand) 복용
+> - 중단 후 필요시(on-demand) 복용
 > - 바로 중단하고 증상 재발 시 제산제 또는 H2RA로 단기간 대응
 > 중단 후 일시적인 반동성 위산과다로 증상이 악화될 수 있음을 미리 설명
 > 증상이 지속되면 최저 유효용량으로 재개하고 진단·적응증을 다시 평가
@@ -494,28 +494,29 @@ W19 상세불명의 낙상 — 외인 상위 범주. 손상이 있으면 해당 
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* [NICE NG249. Falls: assessment and prevention. 2025.](https://www.nice.org.uk/guidance/ng249/chapter/Recommendations) — 포괄 평가 대상과 낙상 위험 예측도구의 한계
-* [CDC STEADI 임상 평가 자료](https://www.cdc.gov/steadi/hcp/clinical-resources/index.html) — TUG, 30초 의자 일어서기와 균형검사
-* [World Falls Guidelines 2022](https://doi.org/10.1093/ageing/afac205) — 낙상 위험분류, 심혈관 평가와 운동
-* [NICE NG232, 권고 1.5.13](https://www.nice.org.uk/guidance/NG232/chapter/recommendations) — 항응고·항혈소판제 복용자의 두부외상
-* [Dalhousie University. Clinical Frailty Scale](https://www.dal.ca/sites/gmr/our-tools/clinical-frailty-scale.html) — 기저 허약과 척도 적용
-* [American Geriatrics Society 2023 updated AGS Beers Criteria](https://doi.org/10.1111/jgs.18372) — 고령자 부적절 약물, 약물·증후군 상호작용과 신기능 관련 주의
-* [AGS Beers Criteria Alternatives Panel. J Am Geriatr Soc. 2025;73:2657–2677.](https://doi.org/10.1111/jgs.19500) — 고위험 약물의 대안 치료
-* [KDIGO 2024 CKD Guideline](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf) — 신기능 추정이 부정확한 상황의 약물 용량 결정
-* [O’Mahony D, et al. STOPP/START criteria, version 3. Eur Geriatr Med. 2023;14:625–632.](https://doi.org/10.1007/s41999-023-00777-y) — 부적절 처방과 필수 치료 누락 평가
-* [Brunner E, et al. Joint Clinical Practice Guideline on Benzodiazepine Tapering. 2025.](https://doi.org/10.1007/s11606-025-09499-2) — 개별화된 감량과 금단 대응
-* [VA/DoD. Chronic Insomnia Disorder and Obstructive Sleep Apnea. 2025.](https://www.healthquality.va.gov/guidelines/CD/insomnia/) — CBT-I와 만성 불면증 약물 권고
-* [Chen LK, et al. AWGS 2025 Consensus Update. Nat Aging. 2025;5:2164–2175.](https://doi.org/10.1038/s43587-025-01004-y) — 근감소증 분류, 연령별 절단값과 악력 측정
-* [Malmstrom TK, Morley JE. SARC-F: a simple questionnaire to rapidly diagnose sarcopenia. 2013.](https://pubmed.ncbi.nlm.nih.gov/23810110/) — 원 문항과 채점 기준
-* [4AT 공식 자료](https://www.the4at.com/) — 섬망 선별과 번역판
-* [Volkert D, et al. S3 guideline Clinical nutrition and hydration in older persons. 2025.](https://doi.org/10.1055/a-2548-7209) — 영양 선별과 수분 관리
-* [ADA/KDIGO 당뇨병·CKD 합의 2022](https://doi.org/10.2337/dci22-0027) — metformin의 eGFR별 지침 권고; 국내 제품 허가와 구분
+* [NICE NG249. Falls: assessment and prevention. 2025.](https://www.nice.org.uk/guidance/ng249/chapter/Recommendations) - 포괄 평가 대상과 낙상 위험 예측도구의 한계
+* [CDC STEADI 임상 평가 자료](https://www.cdc.gov/steadi/hcp/clinical-resources/index.html) - TUG, 30초 의자 일어서기와 균형검사
+* [World Falls Guidelines 2022](https://doi.org/10.1093/ageing/afac205) - 낙상 위험분류, 심혈관 평가와 운동
+* [NICE NG232, 권고 1.5.13](https://www.nice.org.uk/guidance/NG232/chapter/recommendations) - 항응고·항혈소판제 복용자의 두부외상
+* [Dalhousie University. Clinical Frailty Scale](https://www.dal.ca/sites/gmr/our-tools/clinical-frailty-scale.html) - 기저 허약과 척도 적용
+* [American Geriatrics Society 2023 updated AGS Beers Criteria](https://doi.org/10.1111/jgs.18372) - 고령자 부적절 약물, 약물·증후군 상호작용과 신기능 관련 주의
+* [AGS Beers Criteria Alternatives Panel. J Am Geriatr Soc. 2025;73:2657–2677.](https://doi.org/10.1111/jgs.19500) - 고위험 약물의 대안 치료
+* [KDIGO 2024 CKD Guideline](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf) - 신기능 추정이 부정확한 상황의 약물 용량 결정
+* [O’Mahony D, et al. STOPP/START criteria, version 3. Eur Geriatr Med. 2023;14:625–632.](https://doi.org/10.1007/s41999-023-00777-y) - 부적절 처방과 필수 치료 누락 평가
+* [Brunner E, et al. Joint Clinical Practice Guideline on Benzodiazepine Tapering. 2025.](https://doi.org/10.1007/s11606-025-09499-2) - 개별화된 감량과 금단 대응
+* [VA/DoD. Chronic Insomnia Disorder and Obstructive Sleep Apnea. 2025.](https://www.healthquality.va.gov/guidelines/CD/insomnia/) - CBT-I와 만성 불면증 약물 권고
+* [Chen LK, et al. AWGS 2025 Consensus Update. Nat Aging. 2025;5:2164–2175.](https://doi.org/10.1038/s43587-025-01004-y) - 근감소증 분류, 연령별 절단값과 악력 측정
+* [Malmstrom TK, Morley JE. SARC-F: a simple questionnaire to rapidly diagnose sarcopenia. 2013.](https://pubmed.ncbi.nlm.nih.gov/23810110/) - 원 문항과 채점 기준
+* [4AT 공식 자료](https://www.the4at.com/) - 섬망 선별과 번역판
+* [Volkert D, et al. S3 guideline Clinical nutrition and hydration in older persons. 2025.](https://doi.org/10.1055/a-2548-7209) - 영양 선별과 수분 관리
+* [ADA/KDIGO 당뇨병·CKD 합의 2022](https://doi.org/10.2337/dci22-0027) - metformin의 eGFR별 지침 권고; 국내 제품 허가와 구분
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처 의약품안전나라](https://nedrug.mfds.go.kr/) — 국내 제품별 적응증·용량·금기·신기능 조정과 DUR 확인; 국외 권고를 국내 품목허가와 동일하게 취급하지 않음
-* [한국도로교통공단 적성검사·면허갱신 안내](https://www.safedriving.or.kr/diGuide/selectDiGuide01.do?menuCd=MN-PO-1211) — 고령 운전자 관련 국내 제도
-* [노인복지법 제39조의6](https://www.law.go.kr/법령/노인복지법/제39조의6); [연명의료결정법 제19조](https://www.law.go.kr/법령/호스피스ㆍ완화의료및임종과정에있는환자의연명의료결정에관한법률/제19조) — 신고의무와 연명의료중단등결정 이행 시 준수사항
+* [식품의약품안전처 의약품안전나라](https://nedrug.mfds.go.kr/) - 국내 제품별 적응증·용량·금기·신기능 조정과 DUR 확인; 국외 권고를 국내 품목허가와 동일하게 취급하지 않음
+* [한국도로교통공단 적성검사·면허갱신 안내](https://www.safedriving.or.kr/diGuide/selectDiGuide01.do?menuCd=MN-PO-1211) - 고령 운전자 관련 국내 제도
+* [노인복지법 제39조의6](https://www.law.go.kr/법령/노인복지법/제39조의6); [연명의료결정법 제19조](https://www.law.go.kr/법령/호스피스ㆍ완화의료및임종과정에있는환자의연명의료결정에관한법률/제19조) - 신고의무와 연명의료중단등결정 이행 시 준수사항
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
