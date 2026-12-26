@@ -73,7 +73,7 @@
   * [인후두역류 Laryngopharyngeal Reflux, LPR](223_/062_-laryngopharyngeal-reflux.md)
   * [후두염 Laryngitis](223_/063_-laryngitis.md)
   * [편도염 Tonsillitis](223_/064_-tonsillitis.md)
-  * [편도 주위 농양 Peritonsillar Abscess](223_/065_-peritonsillar-abscess.md)
+  * [편도주위농양 Peritonsillar Abscess](223_/065_-peritonsillar-abscess.md)
   * [급성 기관지염 Acute Bronchitis](223_/066_-acute-bronchitis.md)
   * [만성 기관지염 Chronic Bronchitis](223_/067_-chronic-bronchitis.md)
   * [폐렴 Pneumonia](223_/068_-pneumonia.md)
