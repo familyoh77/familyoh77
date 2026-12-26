@@ -157,6 +157,43 @@
 ***
 
 ```mermaid
+flowchart TD
+    A["급성 편도염 의심"] --> B["Red Flags의 즉각 조치 <br/>항목에 해당?"]
+    B -- "예" --> C["즉각 조치"]
+    B -- "아니오" --> D["Red Flags의 당일 평가 <br/>항목에 해당?"]
+    D -- "예" --> E["당일 평가"]
+    D -- "아니오" --> F["GAS 밀접 접촉·류마티스열 <br/>병력 등 고위험 요인?"]
+    F -- "예" --> N["RADT 시행"]
+    F -- "아니오" --> G["명확한 바이러스 <br/>시사 소견?"]
+    G -- "예" --> H["항생제 없이 <br/>대증 치료"]
+    G -- "아니오" --> I["연령?"]
+    I -- "3세 미만 <br/>(점수 미적용)" --> J["항생제 없이 <br/>대증 치료"]
+    I -- "3세 이상" --> K["McIsaac 점수?"]
+    K -- "≥3점" --> N
+    K -- "2점" --> L["소아·청소년에서 <br/>GAS 의심?"]
+    K -- "≤1점" --> M["항생제 없이 <br/>대증 치료"]
+    L -- "예" --> N
+    L -- "아니오 <br/>또는 성인" --> M
+    N -- "양성" --> O["항생제 치료 <br/>(amoxicillin 10일 또는 <br/>알레르기·EBV에 따른 대체제)"]
+    N -- "음성·3세 이상 <br/>소아·청소년" --> P["인후 배양 확인"]
+    N -- "음성·성인" --> Q["항생제 없이 <br/>대증 치료"]
+    N -- "음성·3세 미만" --> R["임상적 의심에 따라 <br/>배양 여부 판단"]
+    P -- "양성" --> O
+    P -- "음성" --> Q
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef lab fill:#e8f8e8,stroke:#4caf50
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    class A start
+    class B,D,F,G,I,K,L decision
+    class C emergency
+    class E caution
+    class N,P lab
+    class H,J,M,O,Q care
+    class R plain
 ```
 
 <p align="center"><strong>급성 편도염 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : 질병관리청 2026; IDSA 2025)</mark></em></p>
