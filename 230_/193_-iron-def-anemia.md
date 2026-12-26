@@ -160,7 +160,7 @@ flowchart TD
 
 ## <mark style="background-color:$warning;">Management</mark>
 
-### <mark style="color:orange;">치료 원칙</mark>
+### <mark style="color:orange;">치료 방침</mark>
 
 1. 혈역학적 불안정과 활동성 출혈이 있으면 응급처치와 수혈 필요성을 먼저 판단함.
 2. 철분치료와 동시에 출혈·흡수장애 등 원인을 교정함. 대장내시경이 임박해 단기간 보류할 상황 등을 제외하면 원인검사가 끝날 때까지 철분치료를 지연하지 않음.

@@ -158,7 +158,7 @@ flowchart TD
 
 ## <mark style="background-color:$warning;">Management</mark>
 
-### <mark style="color:orange;">치료 원칙</mark>
+### <mark style="color:orange;">치료 방침</mark>
 
 * 병변 범위와 수포성 여부, 환자의 전신 상태에 따라 **국소 또는 경구 항생제 중 하나를 선택**
 * **경구 항생제와 국소 항생제를 일상적으로 병용하지 않음**

@@ -120,7 +120,7 @@ graph TD
 ## <mark style="background-color:$warning;">Management</mark>
 
 
-### <mark style="color:orange;">치료 원칙</mark>
+### <mark style="color:orange;">치료 방침</mark>
 
 1. 증상이 없고 합병증 위험이 낮으면 관찰과 원인 교정만으로 충분함.
 2. 치료의 핵심은 병변 자체의 반복 제거가 아니라 **마찰 감소와 압력 재분배**(off-loading)임.

@@ -237,7 +237,7 @@ flowchart TD
 
 ## <mark style="background-color:$warning;">Management</mark>
 
-### <mark style="color:orange;">치료 원칙</mark>
+### <mark style="color:orange;">치료 방침</mark>
 
 1. **괴사성/심부 감염을 먼저 배제**
 2. **화농성 여부 확인**
