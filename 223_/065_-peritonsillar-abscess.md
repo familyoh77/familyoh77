@@ -1,4 +1,4 @@
-# 편도 주위 농양 Peritonsillar Abscess
+# 편도주위농양 Peritonsillar Abscess
 
 ## <mark style="color:green;">일반 사항</mark>
 
@@ -20,7 +20,7 @@
   * 호기성 : Group A Streptococcus (GAS, _S. pyogenes_), _Streptococcus anginosus_ group, _S. aureus_, _H. influenzae_
   * 혐기성 : _Fusobacterium necrophorum_, _Peptostreptococcus_ spp., _Prevotella_ spp.
 * _F. necrophorum_ : 청소년·젊은 성인에서 상대적으로 많으며, Lemierre 증후군의 주요 원인균
-* _S. anginosus_ group : _F. necrophorum_ 검출 환자보다 평균 연령이 높음 <mark style="color:$info;">\[Sci Rep 2026]</mark>
+* _S. anginosus_ group : 검출 환자의 평균 연령이 _F. necrophorum_ 검출 환자보다 높음 <mark style="color:$info;">\[Sci Rep 2026]</mark>
 
 ### <mark style="color:orange;">위험인자</mark>
 
@@ -51,7 +51,7 @@
 * 고열이 지속되면서 편측 경부 통증·종창, 흉막성 흉통, 호흡곤란 또는 혈담 동반 `Lemierre 증후군`
 * 구강 내 출혈·객혈 또는 편도 부위 박동성 종괴 `경동맥 침식` `가성동맥류`
 * 흉골 뒤 통증, 경부 하부·흉벽 부종 `하행 괴사성 종격동염`
-* 저혈압, 빈맥, 의식 변화 `패혈증`
+* 저혈압, 새로 발생한 의식 변화, 현저한 빈맥, 말초 관류 저하 `패혈증`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
@@ -148,7 +148,7 @@ flowchart TD
     P -- "예" --> I["항생제, 진통제, <br/>수분 보충"]
     I --> M["24~48시간 내 <br/>재평가에서 호전?"]
     M -- "예" --> N["항생제 기간 완료, <br/>재발 시 절제술 상담"]
-    M -- "아니오 또는 <br/>그 전에 악화" --> J3["당일 이비인후과 재평가 <br/>(영상, 추가 배농)"]
+    M -- "아니오 또는 <br/>그 전에 악화" --> J3["당일 이비인후과 재평가 <br/>(영상, 추가 배농, <br/>입원 여부)"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
     classDef emergency fill:#f8d7da,stroke:#dc3545
@@ -166,8 +166,8 @@ flowchart TD
 ```
 
 > ¹⁾_비복잡성 PTA이고 전문의가 약물 단독 치료가 가능하다고 판단하며, 치료 실패 시 즉시 배농할 수 있는 경우._\
-> ²⁾_기도가 안정적이고 활동성 출혈이 없으며, 경구 섭취와 24\~48시간 내 추적이 가능하고 입원 기준에 해당하지 않는 경우._\
-> _&#xD3C9;가나 치료 중 Red Flags의 즉각 조치 항목이 나타나면 즉시 응급 이송._
+> ²⁾_기도가 안정적이고 활동성 출혈이 없으며, 경구 섭취와 24\~48시간 내 추적이 가능하고 입원 기준에 해당하지 않는 경우. 배농한 환자는 약 1시간 이상 관찰한 뒤 판단._\
+> _평가나 치료 중 Red Flags의 즉각 조치 항목이 나타나면 즉시 응급 이송._
 
 <p align="center"><strong>편도주위농양 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Ann Emerg Med 2023; Otolaryngol Head Neck Surg 2020;</mark></em><br><em><mark style="color:$info;">Acad Emerg Med 2023; Diagnostics 2025)</mark></em></p>
 
@@ -223,7 +223,7 @@ flowchart TD
 1. 시술자와 환자가 마주 앉고 적절한 조명으로 시야 확보
 2. 연구개를 촉진하여 파동(fluctuance)이 가장 뚜렷한 부위 확인 - 보통 편도 상극(superior pole)
 3. 마취제 스프레이 도포 → 수 분 후 1\~2% lidocaine ± epinephrine으로 점막 국소 마취(25-G)
-4. 설압자로 혀를 누르고 18-G 바늘 부착 10 ㎖ 주사기를 편도 상극의 전주 상외측에 삽입·흡인
+4. 설압자로 혀를 누르고 18-G 바늘 부착 10 ㎖ 주사기를 앞서 확인한 부위(보통 편도 상극의 전주 상외측)에 삽입·흡인
    * 고름이 나오면 더 이상 흡인되지 않을 때까지 계속
    * 고름이 나오지 않거나 위치가 불확실하면 맹검 천자를 반복하지 말고 초음파 유도, CT 또는 의뢰
 
@@ -240,7 +240,8 @@ flowchart TD
 
 * 배농 후 약 1시간 이상 출혈·흡인·기도 안정성과 경구 수분 섭취를 관찰하고, 상태에 따라 관찰을 연장
 * 호흡이 안정되고 패혈증이 없으며 활동성 출혈 없이 경구 수분과 약물을 섭취할 수 있을 때 외래 치료 고려
-* 귀가 환자는 24\~48시간 내 재평가하되, 배농이 불확실하거나 위험인자가 남아 있으면 24시간 내 재평가
+* 배농이 불충분하거나 불확실하면 당일 이비인후과 재평가
+* 귀가 환자는 24\~48시간 내 재평가하되, 재축적이나 악화가 우려되면 24시간 내 재평가
   * 그 전에 호흡곤란·출혈·갑작스러운 경부 부종이 있으면 즉시 응급실, 통증이 악화되면 당일 내원하도록 교육
 
 ## <mark style="color:green;">항생제</mark>
@@ -249,9 +250,9 @@ flowchart TD
 * 목표 균주 : GAS 및 _Streptococcus anginosus_ group, _Fusobacterium necrophorum_ 등 구강 혐기성균
 * 다균성 감염을 고려하여 amoxicillin/clav.가 기본 경구제로 흔히 사용됨
   * 북유럽에서는 충분히 배농된 면역 정상 환자에서 penicillin V 단독요법이 표준으로 쓰임
-* amoxicillin/clav. 등 penicillin계에는 metronidazole이나 clindamycin을 routine으로 추가할 필요가 없음; cephalosporin은 혐기성균 치료를 위해 metronidazole과 병용
-  * 체계적 고찰에서 metronidazole 추가의 이득은 확인되지 않았고 이상반응 증가가 시사됨 <mark style="color:$info;">\[J Laryngol Otol 2023]</mark>
-  * 스웨덴 후향적 연구(889명)에서 30일 이내 인두편도염·PTA 재발은 β-lactam 단독군(96% penicillin)이 clindamycin군 또는 metronidazole 추가군보다 많지 않았음; 약제 간 동등성이나 배농 생략을 뒷받침하는 결과는 아님 <mark style="color:$info;">\[Clin Microbiol Infect 2026]</mark>
+* amoxicillin/clav. 등 β-lactam/β-lactamase 억제제 복합제에는 metronidazole이나 clindamycin을 routine으로 추가할 필요가 없음
+* penicillin에 metronidazole을 추가한 이득은 체계적 고찰에서 확인되지 않았고 이상반응 증가가 시사됨 <mark style="color:$info;">\[J Laryngol Otol 2023]</mark>
+* cefuroxime·ceftriaxone은 혐기성균 치료를 위해 metronidazole과 병용
 * 투여 기간 : 통상 총 10일을 기준으로 하며 중증도·배농 적절성·임상 반응에 따라 조정
   * 중증 또는 반응이 느린 경우 10\~14일 고려. 최적 기간은 확립되지 않음
   * 심경부 감염, Lemierre 증후군 등 합병증이 있으면 전문과에서 항생제와 기간을 별도로 결정
@@ -284,17 +285,17 @@ flowchart TD
 
 * 1차 : ampicillin/sulbactam 3 g q6h IV <mark style="color:blue;">\[</mark>[<mark style="color:blue;">유박신주 1.5 g</mark>](https://www.health.kr/drug/2012072400001)<mark style="color:blue;">]</mark>
 * 대안 : ceftriaxone 1\~2 g qd IV <mark style="color:blue;">\[</mark>[<mark style="color:blue;">트리악손주</mark>](https://www.health.kr/drug/2019102200040)<mark style="color:blue;">]</mark> + metronidazole 500 ㎎ q8h IV <mark style="color:blue;">\[</mark>[<mark style="color:blue;">메트리날주</mark>](https://health.kr/drug/2018032200012)<mark style="color:blue;">]</mark>
-* 중증 즉시형 β-lactam 알레르기 : clindamycin 600\~900 ㎎ q8h IV <mark style="color:blue;">\[</mark>[<mark style="color:blue;">훌그램주</mark>](https://health.kr/drug/A11A1270A0224)<mark style="color:blue;">]</mark>
+* 중증 즉시형 β-lactam 알레르기 : clindamycin 600\~900 ㎎ q8h (희석 후 점적 IV; 직접 정맥주입 금지) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">훌그램주</mark>](https://health.kr/drug/A11A1270A0224)<mark style="color:blue;">]</mark>
   * 중증 감염이나 치료 실패 시 감염내과·이비인후과 자문 및 배양 결과에 따라 조정
 * 호전되고 경구 섭취가 가능하면 경구 항생제로 전환하여 정맥·경구 합산 통상 총 10일 투여
-  * amoxicillin/clav. 또는 amoxicillin/sulbactam; β-lactam 알레르기는 clindamycin
+  * 약제는 위의 「경구 (외래)」에 따라 선택하며 알레르기 병력, 전염단핵구증 동반 여부, 배양 결과를 고려
 
 ## <mark style="color:green;">지지 치료</mark>
 
 #### <mark style="color:$primary;">수분 보충</mark>
 
 * 삼킬 수 있으면 물이나 찬 음료를 조금씩 자주 마시게 함
-* 중증 탈수이거나 마시지 못하면 등장성 수액을 정맥 투여하고 입원 고려
+* 중증 탈수이거나 경구 섭취가 불가능하면 등장성 수액을 정맥 투여하고 입원 치료 의뢰
 * 침을 삼키지 못하면 경구 투여를 중단하고 즉시 응급 이송
 
 #### <mark style="color:$primary;">진통제</mark>
@@ -302,22 +303,22 @@ flowchart TD
 ##### <mark style="color:cyan;">NSAID</mark>
 
 * ibuprofen : 400 ㎎ tid\~qid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0131)<mark style="color:blue;">]</mark>
-  * 주요 금기 : 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, 아스피린·NSAID 과민반응 병력, 심한 간·신장·심장기능장애, 심한 고혈압
-* naproxen sodium : 275 ㎎ tid 또는 550 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아나프록스</mark>](https://health.kr/drug/A11ABBBBB2070)<mark style="color:blue;">]</mark> (보험주의)
-  * 금기 : 소화성궤양, 아스피린·NSAID로 유발된 천식·과민반응 병력, 심한 간·신장·심장기능장애, 심한 고혈압
+  * 주요 금기 : 성분 과민반응, 위장관 궤양·출혈 또는 그 병력, 심한 혈액이상, 기관지천식 또는 그 병력, 아스피린·NSAID 과민반응 병력, 심한 간·신장·심장기능장애, 심한 고혈압
+* naproxen sodium : 초회 550 ㎎ 후 275 ㎎ q6\~8h (최대 1,375 ㎎/d) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아나프록스</mark>](https://health.kr/drug/A11ABBBBB2070)<mark style="color:blue;">]</mark> (보험주의)
+  * 주요 금기 : 성분 과민반응, 소화성궤양, 심한 혈액이상, 아스피린·NSAID로 유발된 천식·과민반응 병력, 심한 간·신장·심장기능장애, 심한 고혈압
   * 신중 투여 : 소화성궤양 병력, 기관지천식
+  * PTA는 허가 적응증에 따로 열거되어 있지 않음
 * PTA에서는 삼킴곤란으로 탈수가 흔하므로, 수분 상태와 신기능을 먼저 평가하고 탈수·급성콩팥손상 위험이 있으면 NSAID를 피함
-* 임신 20주 이후에는 원칙적으로 사용을 피함
-* 고령, 항응고제·항혈소판제 또는 전신 스테로이드 병용 등 위장관 위험이 높으면 PPI 병용; PPI를 병용해도 위의 금기는 그대로 적용됨
-  * 저위험 성인의 단기 사용에는 PPI가 필요하지 않음
+* 고령, 항응고제·항혈소판제 또는 전신 스테로이드 지속 병용 등 위장관 위험이 높으면 PPI 병용; PPI를 병용해도 위의 금기는 그대로 적용됨
+  * 저위험 성인의 NSAID 단기 사용(스테로이드 단회 병용 포함)에는 예방적 PPI가 필요하지 않음
 
 ##### <mark style="color:cyan;">Acetaminophen</mark>
 
 * acetaminophen : 500 ㎎ q4\~6h 또는 1,000 ㎎ q6h prn; 최대 4 g/d, 반복·장기 사용에서는 3 g/d 이하 권장 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>
   * acetaminophen ER 650 ㎎ <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀ER</mark>](https://health.kr/drug/2022020300026)<mark style="color:blue;">]</mark> : 12세 이상에서 필요시 1회 2정 q8h, 24시간 최대 6정(3,900 ㎎). 씹거나 쪼개거나 분쇄하지 않고 그대로 삼킴. 하루 3 g 이하로 제한해야 하면 속방형으로 변경하여 용량 조정
-  * 타이레놀ER은 다른 소염진통제와 병용하지 않고 단독으로 사용; 반응이 부족하면 통증 원인을 재평가한 뒤 다른 진통제로 변경
-  * 금기 : 소화성궤양, 심한 간장애·신장애·심장기능저하, 아스피린 천식 또는 그 병력, TCA·바르비탈계 약물 복용, 음주 (☞ [통증](../220_/001_-pain.md))
-  * 감기약 등 acetaminophen 함유 제제의 용량을 모두 합산하여 1일 최대량을 지킴
+  * acetaminophen은 제형에 관계없이 다른 소염진통제와의 병용을 피함; 반응이 부족하면 통증 원인을 재평가한 뒤 다른 진통제로 변경
+  * 금기 : 성분 과민반응, 현재의 소화성궤양, 심한 혈액이상·간장애·신장애·심장기능저하, 아스피린 천식 또는 그 병력, TCA·바르비탈계 약물 복용, 음주 상태 (☞ [통증](../220_/001_-pain.md))
+  * 감기약 등 다른 acetaminophen 함유 제제와 중복 복용하지 않도록 하고, 이미 복용했으면 합산하여 1일 최대량을 넘지 않게 함
 
 ##### <mark style="color:cyan;">중증 통증</mark>
 
@@ -328,17 +329,17 @@ flowchart TD
 
 * 첫 24시간의 삼킴 통증과 개구 장애를 줄일 수 있음 <mark style="color:$info;">\[Clin Exp Otorhinolaryngol 2016]</mark>; 재발·합병증 감소 효과는 불확실하여 routine으로 투여하지 않음
 * 적응증 : 항생제와 필요한 배농을 시행하면서, 중등도 이상의 통증·삼킴곤란 또는 뚜렷한 trismus가 있을 때 단회 투여 고려
-* 금기 : 단순포진, 대상포진, 수두, 유효한 항균제가 없는 감염증, 전신 진균 감염증
+* 주요 금기 : 단순포진, 대상포진, 수두, 유효한 항균제가 없는 감염증, 전신 진균 감염증
   * 조절되지 않는 당뇨병·면역저하 환자에서는 투여를 신중히 결정
 * dexamethasone : 임상 근거에 따른 보조요법으로 8 ㎎ IV 1회 또는 10 ㎎ 점적 IV 1회 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">덱사메타손주</mark>](https://health.kr/drug/A11A0490A0019)<mark style="color:blue;">]</mark>
-  * 허가 용량 범위이나 PTA는 허가 적응증에 따로 열거되어 있지 않음; 투여 근거는 진료기록부에 기재하고, 급여 여부는 별도로 확인
+  * 1회 용량은 허가 범위이나 PTA에 대한 단회 보조요법은 허가 적응증·용법에 따로 열거되어 있지 않음; 투여 근거는 진료기록부에 기재하고, 급여 여부는 별도로 확인
 
 ## <mark style="color:green;">편도절제술</mark>
 
 * interval tonsillectomy : 재발성 PTA(특히 2회 이상), 반복성 편도염 병력, 편도 비대로 인한 기도 문제 또는 종양 의심 시 전문과 상담 (☞ [편도 절제](064_-tonsillitis.md#tonsillectomy))
 * 수술 시점은 급성 염증이 가라앉은 뒤 환자 상태와 전문과 판단에 따라 결정
 * 급성기 편도절제술(quinsy tonsillectomy)은 선택된 환자에서 시행할 수 있으나 routine 치료는 아님
-  * I\&D보다 재발은 적으나 수술 후 출혈 위험이 더 크므로, 시행 여부는 전문과에서 결정 <mark style="color:$info;">\[Am J Otolaryngol 2025; Sci Rep 2026]</mark>
+  * I\&D보다 동측 재발이 적었다는 후향적 보고가 있으나 <mark style="color:$info;">\[Sci Rep 2026]</mark>, 무작위시험에서 수술 후 출혈이 더 많았으므로 <mark style="color:$info;">\[Am J Otolaryngol 2025]</mark> 시행 여부는 전문과에서 결정
 
 ***
 
@@ -361,7 +362,7 @@ flowchart TD
 >
 > 약제 정보: [<mark style="color:blue;">오구멘틴정 625 ㎎</mark>](https://www.health.kr/drug/A11A1130A0289) · [<mark style="color:blue;">타이레놀8시간이알서방정 650 ㎎</mark>](https://health.kr/drug/2022020300026) · [<mark style="color:blue;">덱사메타손주 5 ㎎/㎖</mark>](https://health.kr/drug/A11A0490A0019)
 >
-> _✽배농 후 출혈·기도 안정과 경구 수분 섭취가 가능함을 확인한 뒤 처방. 타이레놀8시간이알서방정은 금기를 먼저 확인하고 다른 소염진통제 없이 단독으로 사용하며, 하루 3 g 이하로 제한해야 하면 속방형으로 변경(2정씩 하루 3회는 3,900 ㎎). 통증 조절이 불충분하면 기도·농양 상태를 먼저 재평가. 스테로이드 투여 근거는 진료기록부에 기재._
+> _✽배농 후 출혈·기도 안정과 경구 수분 섭취가 가능함을 확인한 뒤 처방. 타이레놀8시간이알서방정은 금기를 먼저 확인하고 다른 소염진통제와의 병용을 피하며, 하루 3 g 이하로 제한해야 하면 속방형으로 변경(2정씩 하루 3회는 3,900 ㎎). 통증 조절이 불충분하면 기도·농양 상태를 먼저 재평가. 스테로이드 투여 근거는 진료기록부에 기재._
 
 > **처방례 2. 성인, 배농 성공 후 외래 치료 - 중증 즉시형 페니실린/아목시실린 알레르기**
 >
@@ -373,7 +374,7 @@ flowchart TD
 >
 > 약제 정보: [<mark style="color:blue;">훌그램캡슐 150 ㎎</mark>](https://health.kr/drug/A11A1270A0184) · [<mark style="color:blue;">부루펜정 400 ㎎</mark>](https://www.health.kr/drug/A11A0500A0131) · [<mark style="color:blue;">덱사메타손주 5 ㎎/㎖</mark>](https://health.kr/drug/A11A0490A0019)
 >
-> _✽clindamycin은 지역 내성률을 고려하고, 위장 장애(구역·설사)와 C. difficile 장염 가능성을 안내. 경증 비즉시형 반응이면 병력을 재평가하여 cephalosporin 사용 가능 여부를 판단. 부루펜은 물을 마실 수 있고 탈수가 없는지 확인한 뒤 투여._
+> _✽clindamycin은 지역 내성률을 고려하고, 위장 장애(구역·설사)와 C. difficile 장염 가능성을 안내. 경증 비즉시형 반응이면 병력을 재평가하여 cephalosporin 사용 가능 여부를 판단. 부루펜은 물을 마실 수 있고 탈수가 없는지 확인한 뒤 투여하며, 다른 NSAID나 acetaminophen과 병용하지 않음._
 
 > **처방례 3. 연조직염(배농 불필요) 단계 - 초기 경구 치료, 24\~48시간 내 재평가 예정**
 >
@@ -384,7 +385,7 @@ flowchart TD
 >
 > 약제 정보: [<mark style="color:blue;">오구멘틴정 625 ㎎</mark>](https://www.health.kr/drug/A11A1130A0289) · [<mark style="color:blue;">부루펜정 400 ㎎</mark>](https://www.health.kr/drug/A11A0500A0131)
 >
-> _✽24\~48시간 내 반드시 재평가하여 호전되면 항생제 총기간을 정하고, PTA로 진행하면 배농 필요성과 항생제 기간을 다시 결정. 통증이 심해지면 기도·농양 진행 여부를 먼저 재평가. 부루펜은 물을 마실 수 있고 탈수가 없는지 확인한 뒤 투여하며, 다른 NSAID나 타이레놀ER과 병용하지 않음. 전염단핵구증이 의심되면 EBV 특이 항체검사를 고려하고, 확인되거나 강하게 의심되면 오구멘틴을 중단하고 세균성 감염이 동반된 경우에만 다른 항생제로 변경._
+> _✽24\~48시간 내 반드시 재평가하여 호전되면 항생제 총기간을 정하고, PTA로 진행하면 배농 필요성과 항생제 기간을 다시 결정. 통증이 심해지면 기도·농양 진행 여부를 먼저 재평가. 부루펜은 물을 마실 수 있고 탈수가 없는지 확인한 뒤 투여하며, 다른 NSAID나 acetaminophen과 병용하지 않음. 전염단핵구증이 의심되면 EBV 특이 항체검사를 고려하고, 확인되거나 강하게 의심되면 오구멘틴을 중단하고 세균성 감염이 동반된 경우에만 다른 항생제로 변경._
 
 ***
 
@@ -393,11 +394,12 @@ flowchart TD
 * **항생제 공통** - 처방 기간·용법 준수, 임의 중단·연장 금지; 부작용이 있거나 24\~48시간 내 호전이 없으면 임의로 바꾸지 말고 연락
 * **amoxicillin/clavulanate** <mark style="color:blue;">\[오구멘틴]</mark> - 식사 시작 시 복용; 페니실린계 알레르기 사전 확인; 구역·구토·설사가 흔하며, 심한 설사나 복통이 지속되면 즉시 내원
 * **clindamycin** <mark style="color:blue;">\[훌그램]</mark> - 식사와 무관; 충분한 물(200 ㎖ 이상)로 복용하고 30분간 눕지 않음; 잦은 묽은 설사·혈변은 즉시 중단하고 내원(C. difficile 장염 가능성)
-* **NSAID** <mark style="color:blue;">\[부루펜]</mark>·<mark style="color:blue;">\[아나프록스]</mark> - 식후 복용, 두 가지 병용 금지; 소화성궤양·위장 출혈 병력, 천식·아스피린 과민반응, 심한 고혈압·심장·간·신장질환, 탈수·섭취 불량, 항응고제 복용, 임신 여부 사전 확인; 토혈·혈변·흑색변은 중단하고 즉시 내원
-* **acetaminophen** <mark style="color:blue;">\[타이레놀ER]</mark> - 필요시 1회 2정, 최소 8시간 간격, 24시간 최대 6정; 씹거나 쪼개거나 분쇄 금지; 동일 성분 중복 확인
+* **metronidazole** - 투여 기간 중 및 종료 후 최소 3일간 금주(disulfiram 유사반응 위험); warfarin 병용 시 INR 모니터링 및 필요시 warfarin 용량 조정; 최근 2주 이내 disulfiram 복용 환자는 투여 금기
+* **NSAID** <mark style="color:blue;">\[부루펜]</mark>·<mark style="color:blue;">\[아나프록스]</mark> - 식후 복용, 두 가지 병용 금지; 소화성궤양·위장 출혈 병력, 천식·아스피린 과민반응, 심한 고혈압·심장·간·신장질환, 탈수·섭취 불량, 항응고제·항혈소판제 복용, 임신 여부 사전 확인; 토혈·혈변·흑색변은 중단하고 즉시 내원
+* **acetaminophen** <mark style="color:blue;">\[타이레놀ER]</mark> - 필요시 1회 2정, 최소 8시간 간격, 24시간 최대 6정; 씹거나 쪼개거나 분쇄 금지; 동일 성분 중복 복용 금지
   * 하루 3 g 이하로 제한하는 환자는 2정씩 하루 3회 복용하면 제한을 넘으므로 용량·제형 조정
-  * 현재 소화성궤양, 심한 간·신장·심장질환, 아스피린 천식 또는 그 병력, TCA·바르비탈계 약물 복용, 음주 여부 사전 확인
-  * NSAID나 다른 제형을 임의로 추가하지 않도록 안내
+  * 성분 과민반응, 현재 소화성궤양, 심한 혈액이상·간·신장·심장질환, 아스피린 천식 또는 그 병력, TCA·바르비탈계 약물 복용, 음주 여부 사전 확인
+  * NSAID와의 병용을 피하고 다른 acetaminophen 제제를 추가하지 않도록 안내; 복용 중 금주
 * **dexamethasone** <mark style="color:blue;">\[덱사메타손주]</mark> - 단회 투여하며 일상적으로 반복 투여하지 않음; 단순포진, 대상포진, 수두 등 금기 사전 확인; 당뇨병 환자는 일시적 혈당 상승 가능
 * **재진 기준**
   * 즉시 응급실 : 호흡곤란·목이 막히는 느낌, 침을 삼키지 못하고 흘림, 입안 출혈·객혈, 목·턱 주위의 갑작스러운 단단한 부종, 인후통 호전 후 고열·오한 발생 또는 재발, 고열 지속과 함께 편측 경부 통증·종창 또는 흉막성 흉통
@@ -424,8 +426,6 @@ flowchart TD
   * 항생제 용량·치료 기간 및 배농·퇴원 기준
 * Moen CM, et al. [A systematic review of the role of penicillin versus penicillin plus metronidazole in the management of peritonsillar abscess](https://pubmed.ncbi.nlm.nih.gov/37194922/). J Laryngol Otol 2023;137(9):992-996
   * metronidazole의 일률적인 추가 투여에 대한 근거 검토
-* Loggarfve M, et al. [Efficacy of beta-lactam monotherapy versus clindamycin or addition of metronidazole in peritonsillar abscess - an observational cohort study with a focus on Fusobacterium necrophorum](https://pubmed.ncbi.nlm.nih.gov/42546922/). Clin Microbiol Infect 2026. doi:10.1016/j.cmi.2026.07.044
-  * 889명 후향적 연구의 30일 재발 비교; 약제 동등성 또는 배농 생략을 입증한 연구는 아님
 * van de Loo J, et al. [The microbiological spectrum and clinical course of adolescents and adults with peritonsillar abscesses](https://pmc.ncbi.nlm.nih.gov/articles/PMC13434115/). Sci Rep 2026;16:23994
   * 321명 후향적 코호트의 원인균 분포·연령 특성, I\&D와 편도절제술의 재발·합병증
 * Voruz F, et al. [A randomized clinical trial of peritonsillar abscess treatment comparing drainage and tonsillectomy](https://pubmed.ncbi.nlm.nih.gov/41192203/). Am J Otolaryngol 2025;46(6):104745
@@ -468,13 +468,15 @@ flowchart TD
 
 * **오구멘틴** : 식사를 시작할 때 복용하십시오. 페니실린 계열 알레르기가 있으면 처방 전에 반드시 알려 주십시오. 심한 설사나 복통이 계속되면 즉시 내원하십시오.
 * **훌그램** : 식사와 관계없이 충분한 물(200 ㎖ 이상)과 함께 복용하고 30분간 눕지 마십시오. 묽은 설사가 잦거나 피가 섞이면 즉시 중단하고 내원하십시오.
+* **메트로니다졸** : 이 항생제를 처방받았다면 치료 중과 치료가 끝난 뒤 최소 3일간 술을 마시지 마십시오. 혈전이 생기는 것을 막는 약(와파린)을 복용 중이면 미리 알려 주십시오.
 * **소염진통제(부루펜, 아나프록스)** : 식후에 한 가지만 복용하십시오.
   * 처방 전에 알려 주십시오 : 위궤양·위장 출혈을 앓은 적이 있음, 천식, 아스피린·소염진통제 알레르기, 고혈압, 심장·간·신장질환, 물을 잘 마시지 못함, 혈전이 생기는 것을 막는 약(항혈전제) 복용, 임신
   * 피를 토하거나, 피가 섞인 변 또는 자장면처럼 검고 끈적한 변이 나오면 약을 중단하고 즉시 진료받으십시오.
 * **타이레놀ER** : 아플 때 1회 2정씩 최소 8시간 간격으로 복용하고 24시간 동안 6정을 넘기지 마십시오. 씹거나 쪼개지 말고 그대로 삼키십시오.
-  * 처방 전에 알려 주십시오 : 현재 위궤양이 있음, 심한 간·신장·심장질환, 아스피린으로 생긴 천식, 우울증 약 등 다른 약 복용, 음주
+  * 처방 전에 알려 주십시오 : 아세트아미노펜 알레르기, 현재 위·십이지장궤양이 있음, 심한 혈액·간·신장·심장질환, 아스피린으로 생긴 천식, 우울증 약 등 다른 약 복용, 음주
+  * 술을 마신 상태에서는 복용하지 말고, 복용하는 동안 술을 마시지 마십시오.
   * 하루 용량을 3 g 이하로 제한받았다면 복용 전에 용량을 확인하십시오.
-* 진통제를 임의로 추가하지 말고, 감기약에 아세트아미노펜이 들어 있는지 확인하십시오.
+* 진통제를 임의로 추가하지 마십시오. 감기약에 아세트아미노펜이 들어 있다면 타이레놀과 함께 복용하지 마십시오.
 
 #### <mark style="color:$primary;">집에서 어떻게 관리하나요?</mark>
 
