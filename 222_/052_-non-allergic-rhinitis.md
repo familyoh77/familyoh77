@@ -411,7 +411,7 @@ class LAR,AR,Pheno diagnosis
 > **처방례 1. 특발성 비염 - 비내 스테로이드 단독**
 >
 > ```
-> [아바미스나잘] 27.5 ㎍/puff   각 비강 2 puffs   qd   (매일 일정한 시간)
+> 아바미스나잘 27.5 ㎍/puff  각 비강 2 puffs  qd  (매일 일정한 시간)
 > → 증상 조절 후 각 비강 1 puff qd로 감량
 > ```
 >
@@ -422,18 +422,18 @@ class LAR,AR,Pheno diagnosis
 > **처방례 2. 혼합형 비염 - 눈 증상이 동반된 경우**
 >
 > ```
-> [아바미스나잘] 27.5 ㎍/puff   각 비강 2 puffs   qd
-> [씨잘] 5 ㎎/T   1T   qd   저녁
+> 아바미스나잘 27.5 ㎍/puff  각 비강 2 puffs  qd
+> 씨잘정 5 ㎎/T  1T  qd  저녁
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">아바미스나잘 27.5 ㎍/분무</mark>](https://www.health.kr/drug/A11AKP08G2622) · [<mark style="color:blue;">씨잘 5 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO3892)
+> 약제 정보: [<mark style="color:blue;">아바미스나잘 27.5 ㎍/분무</mark>](https://www.health.kr/drug/A11AKP08G2622) · [<mark style="color:blue;">씨잘정 5 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO3892)
 >
 > _✽ 병력과 알레르기검사에서 임상적으로 관련된 알레르기 성분이 확인된 혼합형 비염에 한정. INCS에 경구 2세대 항히스타민제를 더하는 병용은 추가 이득이 적어 초기에 일상적으로는 권고되지 않으며 <mark style="color:$info;">\[Rhinitis 2020]</mark>, 눈 가려움 등 알레르기 증상이 뚜렷할 때 선택적으로 사용. 코 증상이 INCS 단독으로 조절되지 않으면 처방례 5(INCS+INAH)를 우선 고려. 1세대 항히스타민제는 진정·인지기능 저하·낙상·항콜린 부작용 때문에 일상적으로 사용하지 않음. <mark style="color:blue;">씨잘</mark>은 신장애에서 eGFR에 따라 투여 간격을 늘리고(30\~＜60 ㎖/min: 격일, 15\~＜30 ㎖/min: 3일마다), eGFR ＜15 ㎖/min 또는 혈액투석에서는 사용하지 않음. 졸음이 나타날 수 있으므로 운전에 주의하고 음주를 피함_
 
 > **처방례 3. 미각 비염 - 비내 항콜린제**
 >
 > ```
-> [리노벤트] 42 ㎍/puff   각 비강 1 puff   증상이 예상되는 식사 15~30분 전 (하루 최대 3회)
+> 리노벤트 42 ㎍/puff  각 비강 1 puff  증상이 예상되는 식사 15~30분 전 (하루 최대 3회)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">리노벤트 42 ㎍/분무</mark>](https://www.health.kr/drug/A11A3780A0297)
@@ -443,7 +443,7 @@ class LAR,AR,Pheno diagnosis
 > **처방례 4. 약물 반동성 비염 - 비내 스테로이드 전환**
 >
 > ```
-> [아바미스나잘] 27.5 ㎍/puff   각 비강 2 puffs   qd
+> 아바미스나잘 27.5 ㎍/puff  각 비강 2 puffs  qd
 > (기존 울혈 제거 분무제는 중단; 즉시 중단이 어려우면 개별 감량)
 > ```
 >
@@ -454,8 +454,8 @@ class LAR,AR,Pheno diagnosis
 > **처방례 5. 단독요법에 반응이 불충분한 중등증\~중증 비염 - 비내 항히스타민/스테로이드 복합제**
 >
 > ```
-> [딜라스틴나잘] (azelastine hydrochloride 137 ㎍ / fluticasone propionate 50 ㎍/puff)
->    각 비강 1 puff   bid   (아침·저녁)
+> 딜라스틴나잘 (azelastine hydrochloride 137 ㎍ / fluticasone propionate 50 ㎍/puff)
+>    각 비강 1 puff  bid  (아침·저녁)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">딜라스틴나잘 137 ㎍/50 ㎍/분무</mark>](https://www.health.kr/drug/2015022700005)
@@ -469,6 +469,7 @@ class LAR,AR,Pheno diagnosis
 * **비내 스테로이드** - 충분한 효과 판단까지 2\~4주간 매일 같은 시간대에 규칙적으로 사용; 비중격을 피해 눈 바깥쪽을 향해 분무하고 이후 코를 세게 풀지 않음
   * 사용할 때마다 흔들고, 처음이나 오래 쉰 뒤에는 시험 분무(<mark style="color:blue;">\[아바미스나잘]</mark>·<mark style="color:blue;">\[딜라스틴나잘]</mark>은 최초 6회)
   * <mark style="color:blue;">\[딜라스틴나잘]</mark> 등 항히스타민 복합제 : 졸리면 운전·기계 조작 금지, 금주
+* **levocetirizine** <mark style="color:blue;">\[씨잘]</mark> - 동반된 알레르기비염의 증상 조절에 사용, 저녁에 복용; 졸리면 운전 금지, 금주; 신기능 저하 확인
 * **비강 혈관수축제** <mark style="color:blue;">\[오트리빈]</mark> 등 - 연속 3일 이내, 길어도 5일 초과 금지; 쉬었다가 반복해도 반동성 코막힘 위험 증가; 장기·반복 사용력과 중단 시 악화 경험 확인
 * **ipratropium 비강 분무(미각 비염)** <mark style="color:blue;">\[리노벤트]</mark> - 유발 식사 15\~30분 전 각 비강 1회, 필요할 때만 사용하되 하루 3회 이내; 눈에 들어가지 않게 함
   * 전립선비대증·폐쇄각 녹내장 사전 확인; 눈 통증·시야 흐림·빛 주위 무지개·소변이 나오지 않으면 중단하고 즉시 진료; 반복되는 코피·심한 건조감은 상의

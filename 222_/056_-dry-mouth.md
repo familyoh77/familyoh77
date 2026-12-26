@@ -164,7 +164,7 @@
 
 * 원인 범주와 잔여 침샘 기능에 따라 치료 방향을 결정
 
-<table data-search="false"><thead><tr><th width="133">원인 범주</th><th>주요 단서</th><th>핵심 평가</th><th>우선 조치</th></tr></thead><tbody><tr><td><strong>약물 유발</strong></td><td>다약제 복용; 신규 약물 투여 후 증상 시작; 항콜린 부담↑</td><td>처방·OTC 약물 검토</td><td>가능하면 원인 약물 교체·감량; 전체 약물 최적화</td></tr><tr><td><strong>자가면역 (쇼그렌병)</strong></td><td>안구 건조, 관절통·피로감 또는 반복 이하선 종창</td><td>anti-SSA, ANA 등 선택 검사</td><td>류마티스내과 의뢰; 잔여 침샘 기능이 있으면 pilocarpine 고려</td></tr><tr><td><strong>치료 관련</strong></td><td>두경부 방사선 치료력; 조혈모세포이식(GVHD); ICI 투여 후 급성 발생</td><td>치료력 확인; 잔여 침샘 기능</td><td>원 치료과 협진; 불소 전략 즉시 시작; 잔여 기능이 있으면 pilocarpine(방사선 후)</td></tr><tr><td><strong>대사·전신</strong></td><td>다음·다뇨 (당뇨); 탈수; CKD</td><td>혈당/HbA1c; 신기능·전해질</td><td>기저 질환·체액 상태 교정</td></tr><tr><td><strong>폐쇄·구조</strong></td><td>식사 중 통증·종창 (결석); 편측 지속 종창 (종양 등)</td><td>타액선 초음파 ± CT/MRI</td><td>영상 검사; 이비인후과·구강악안면외과 의뢰</td></tr><tr><td><strong>분비량 정상인 구강 건조</strong></td><td>구강 소견·분비량 정상</td><td>구강 호흡, 약물, 타액 성상, 점막질환·구강작열감증후군 재평가</td><td>원인별 치료; 필요시 구강내과·정신건강 평가</td></tr><tr><td><strong>환경·구강 호흡</strong></td><td>코막힘·코골이; 건조 환경; OSA 의심</td><td>비강 검진; 수면 평가</td><td>비강 호흡 교정; 가습 및 CPAP 최적화</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="133">원인 범주</th><th>주요 단서</th><th>핵심 평가</th><th>우선 조치</th></tr></thead><tbody><tr><td><strong>약물 유발</strong></td><td>다약제 복용; 신규 약물 투여 후 증상 시작; 항콜린 부담↑</td><td>처방·OTC 약물 검토</td><td>가능하면 원인 약물 교체·감량; 전체 약물 최적화</td></tr><tr><td><strong>자가면역 (쇼그렌병)</strong></td><td>안구 건조, 관절통·피로감 또는 반복 이하선 종창</td><td>anti-SSA, ANA 등 선택 검사</td><td>류마티스내과 의뢰; 잔여 침샘 기능이 있으면 pilocarpine 고려</td></tr><tr><td><strong>치료 관련</strong></td><td>두경부 방사선 치료력; 조혈모세포이식(GVHD); ICI 투여 후 급성 발생</td><td>치료력 확인; 잔여 침샘 기능</td><td>원 치료과 협진; 불소 전략 즉시 시작; 잔여 기능이 있으면 pilocarpine(방사선 후)</td></tr><tr><td><strong>대사·전신</strong></td><td>다음·다뇨 (당뇨); 탈수; CKD</td><td>혈당/HbA1c; 신기능·전해질</td><td>기저 질환·체액 상태 교정</td></tr><tr><td><strong>폐쇄·구조</strong></td><td>식사 중 통증·종창 (결석); 편측 지속 종창 (종양 등)</td><td>타액선 초음파 ± CT/MRI</td><td>영상검사; 이비인후과·구강악안면외과 의뢰</td></tr><tr><td><strong>분비량 정상인 구강 건조</strong></td><td>구강 소견·분비량 정상</td><td>구강 호흡, 약물, 타액 성상, 점막질환·구강작열감증후군 재평가</td><td>원인별 치료; 필요시 구강내과·정신건강 평가</td></tr><tr><td><strong>환경·구강 호흡</strong></td><td>코막힘·코골이; 건조 환경; OSA 의심</td><td>비강 검진; 수면 평가</td><td>비강 호흡 교정; 가습 및 CPAP 최적화</td></tr></tbody></table>
 
 ***
 
@@ -371,8 +371,7 @@ graph TD
 > **처방례 1. 경증 - 인공 침**
 >
 > ```
-> 제로바액  40 ㎖/병  구강 또는 인후에 1~2회 직접 분무
->                       구강 내 습기 유지에 필요한 만큼 사용
+> 제로바액 40 ㎖/병  구강 또는 인후에 1~2회 직접 분무, 구강 내 습기 유지에 필요한 만큼 사용
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">제로바액 40 ㎖</mark>](https://www.health.kr/drug/2013011600008)
@@ -382,8 +381,8 @@ graph TD
 > **처방례 2. 두경부 방사선 치료 후 - pilocarpine 추가**
 >
 > ```
-> 제로바액  40 ㎖/병  필요시 구강 또는 인후에 1~2회 직접 분무
-> 살라겐정  5 ㎎  1일 3회
+> 제로바액 40 ㎖/병  구강 또는 인후에 1~2회 직접 분무  필요시
+> 살라겐정 5 ㎎/T  1T  1일 3회
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">제로바액 40 ㎖</mark>](https://www.health.kr/drug/2013011600008) · [<mark style="color:blue;">살라겐정 5 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB2588)
@@ -393,18 +392,18 @@ graph TD
 > **처방례 3. 쇼그렌병 동반 - 류마티스내과 협진 후**
 >
 > ```
-> 제로바액  40 ㎖/병  필요시 구강 또는 인후에 1~2회 직접 분무
-> 살라겐정  5 ㎎  1일 4회
+> 제로바액 40 ㎖/병  구강 또는 인후에 1~2회 직접 분무  필요시
+> 살라겐정 5 ㎎/T  1T  1일 4회
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">살라겐정 5 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB2588) · [<mark style="color:blue;">제로바액 40 ㎖</mark>](https://www.health.kr/drug/2013011600008)
+> 약제 정보: [<mark style="color:blue;">제로바액 40 ㎖</mark>](https://www.health.kr/drug/2013011600008) · [<mark style="color:blue;">살라겐정 5 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB2588)
 >
 > _✽ 잔여 침샘 기능이 있는 유의한 구강 건조에서 pilocarpine을 고려하며 6주 후 반응과 내약성을 평가. 전신 치료는 장기 침범과 질병 활성도에 따라 류마티스내과에서 결정하며, hydroxychloroquine을 구강 건조 자체의 치료제로 일상적으로 사용하지 않음. 안구 건조는 안과 협진 및 별도 치료 필요. 중등도 간장애에서는 초기 5 ㎎ bid로 시작하고 중증 간장애에서는 사용을 권장하지 않음. 천식, pilocarpine 과민증, 급성 홍채염, 폐쇄각녹내장에서는 금기._
 
 > **처방례 4. 약물 유발성 - 원인 약물 교체 불가 시**
 >
 > ```
-> 제로바액  40 ㎖/병  필요시 구강 또는 인후에 1~2회 직접 분무
+> 제로바액 40 ㎖/병  구강 또는 인후에 1~2회 직접 분무  필요시
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">제로바액 40 ㎖</mark>](https://www.health.kr/drug/2013011600008)

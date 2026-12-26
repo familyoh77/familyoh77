@@ -277,7 +277,7 @@ _✽최근 ESBL 생성균 분리력이나 패혈증 등 내성·중증 위험이
 * **ciprofloxacin** <mark style="color:blue;">\[베아신]</mark>**, levofloxacin** <mark style="color:blue;">\[크라비트]</mark> - 제산제와 철·아연·칼슘 보충제의 동시 복용을 피하고 간격 확인; 힘줄 통증·부종, 저림은 중단하고 즉시 상담
   * ciprofloxacin은 tizanidine과 병용 금기, ketoprofen 등 NSAID 병용 금기 확인
 * **TMP/SMX** <mark style="color:blue;">\[셉트린]</mark> - 신기능과 칼륨 상승 위험(특히 ACEI·ARB·spironolactone 병용), warfarin 상호작용 확인; 새 발진은 점막 병변이 없어도 중단하고 신속히 평가, 발열·점막 병변 동반 시 즉시 평가
-* **cefpodoxime** <mark style="color:blue;">\[바난]</mark> - 식후 복용; 제산제·위산 억제제와 함께 복용하면 흡수 감소
+* **cefpodoxime** <mark style="color:blue;">\[바난]</mark> - 식후 복용; 제산제·H₂ 수용체 길항제 병용 시 흡수 감소; 병용약 확인
 * **알레르기** - 항생제 복용 중 호흡곤란·얼굴 부종·심한 발진은 중단하고 즉시 진료
 * **진통·해열제** - acetaminophen <mark style="color:blue;">\[타이레놀8시간이알]</mark> 우선(제품별 금기 확인); 서방정은 부수거나 씹지 않고 다른 acetaminophen 함유제와 중복 복용하지 않음
   * 탈수·저혈압·AKI·중증 패혈증에서는 신기능 악화 위험으로 NSAID를 피하거나 신중히 사용

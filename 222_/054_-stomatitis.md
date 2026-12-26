@@ -561,85 +561,87 @@ flowchart TD
 > **처방례 1. 아프타 궤양 - 경증**
 >
 > ```
-> 오라메디연고 6 g/tube       소량 병소 도포 qid × 1주
-> 카미스타드엔겔 10 g/tube    0.5 ㎝ 병소 도포 tid (12세 이상)
+> 오라메디연고 6 g/tube  소량 병소 도포  qid × 1주
+> 카미스타드엔겔 10 g/tube  0.5 ㎝ 병소 도포  tid  (12세 이상)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">오라메디연고 0.1%</mark>](https://www.health.kr/drug/A11A0071B0011) · [<mark style="color:blue;">카미스타드엔겔 리도카인염산염수화물 20 ㎎/g·카밀레화틴크 185 ㎎/g</mark>](https://health.kr/drug/2015111800007)
+> 약제 정보: [<mark style="color:blue;">오라메디연고 0.1%</mark>](https://www.health.kr/drug/A11A0071B0011) · [<mark style="color:blue;">카미스타드엔겔</mark>](https://health.kr/drug/2015111800007)
 >
 > _✽triamcinolone 국소 연고가 1차 선택. 식후 및 취침 시 적용. 2주 이상 사용 시 입안 칸디다증 주의. 국소 마취제는 통증 부위에 소량만 사용하고 감각 저하·삼킴 이상이 있으면 회복될 때까지 음식·음료 섭취를 피함. 소아에서는 경구 진통제와 수분 공급이 기본이며 연령상 사용 가능한 국소 마취제라도 일상적으로 처방하지 않음_
 
 > **처방례 2. 아프타 궤양 - 중등도/다발성**
 >
 > ```
-> 아프타치 0.025 ㎎/T        1T 흰색 면을 병소에 부착 bid × 1주
-> 삼아탄툼액 100 ㎖/병      15 ㎖ 가글 bid~tid (12세 이하에는 적합하지 않음)
+> 아프타치정 0.025 ㎎/T  1T 흰색 면을 병소에 부착  bid × 1주
+> 삼아탄툼액 100 ㎖/병  15 ㎖ 가글  bid~tid  (12세 이하에는 적합하지 않음)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">아프타치 0.025 ㎎</mark>](https://www.health.kr/drug/A11AKP07L0147) · [<mark style="color:blue;">삼아탄툼액 0.15%</mark>](https://www.health.kr/drug/A11A0610A0166)
+> 약제 정보: [<mark style="color:blue;">아프타치정 0.025 ㎎</mark>](https://www.health.kr/drug/A11AKP07L0147) · [<mark style="color:blue;">삼아탄툼액 0.15%</mark>](https://www.health.kr/drug/A11A0610A0166)
 >
 > _✽다발성·심한 통증일 때 부착형 triamcinolone + 국소 소염·진통 가글을 고려. 1주 후 치유 여부 재평가. 삼아탄툼액은 12세 이하 소아에는 적합하지 않음. 자극감이 있으면 소량의 물로 희석하고 의사의 감독 없이 7일 이상 연속 사용하지 않음_
 
 > **처방례 3. 아프타 궤양 - 국소제 실패/심한 중증**
 >
 > ```
-> 소론도 5 ㎎/T             10~30 ㎎/d × 5~7일
-> 오라메디연고 6 g/tube     소량 병소 도포 qid
+> 소론도정 5 ㎎/T  2~6T(10~30 ㎎)  qd 아침 식후 × 5~7일
+> 오라메디연고 6 g/tube  소량 병소 도포  qid
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">소론도 5 ㎎</mark>](https://www.health.kr/drug/A11A4290B0015) · [<mark style="color:blue;">오라메디연고 0.1%</mark>](https://www.health.kr/drug/A11A0071B0011)
+> 약제 정보: [<mark style="color:blue;">소론도정 5 ㎎</mark>](https://www.health.kr/drug/A11A4290B0015) · [<mark style="color:blue;">오라메디연고 0.1%</mark>](https://www.health.kr/drug/A11A0071B0011)
 >
 > _✽감염·악성·전신질환을 재평가한 뒤, 광범위하고 섭취를 방해하는 중증 flare에 한해 고려하는 허가 외 치료. 1회의 단기 치료 과정(5\~7일) 후에는 대개 tapering이 필요하지 않으나 최근 반복 투여·장기 복용력에 따라 개별 결정. 반복 재발 시 CBC·ferritin·엽산·B12 등 평가_
 
 > **처방례 4. 국소 치료 불응성 중증 재발성 아프타 궤양 - 전문의 감독하 전신 치료 예**
 >
 > ```
-> 콜킨 0.6 ㎎/T   1T qd, 필요시 bid로 증량
+> 콜킨정 0.6 ㎎/T  1T  qd, 필요시 bid로 증량
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">콜킨 0.6 ㎎</mark>](https://www.health.kr/drug/A11A1291A0210)
+> 약제 정보: [<mark style="color:blue;">콜킨정 0.6 ㎎</mark>](https://www.health.kr/drug/A11A1291A0210)
 >
 > _✽단순히 연 3회 이상 재발한다는 이유만으로 시작하지 않음. 거의 연속적인 궤양·major/complex aphthosis 또는 국소 치료 실패 시 고려하는 허가 외 사용. 시작 전 CBC·신기능·간기능과 병용약을 확인하고 투여 초기에 재검. 금기 : 중증 위장관·간·신·심·혈액질환, 간장애 또는 신장애 환자에서 강력한 CYP3A4 억제제 또는 P-gp 억제제 병용, clarithromycin·nirmatrelvir/ritonavir 병용(DUR). 설사·호중구감소증·간효소 상승·근병증에 주의_
 
 > **처방례 5. 헤르페스 잇몸구내염 - 성인 초감염/첫 임상 발현**
 >
 > ```
-> 발트렉스 500 ㎎/T      2T bid × 7~10일
-> 카미스타드엔겔         0.5 ㎝ 병소 도포 tid (12세 이상)
-> 타이레놀 500 ㎎/T      1T q6h prn       발열·통증
-> ※ 소화성궤양·심한 간/신장애·aspirin 천식 병력·TCA 복용 등 투여 금기를 확인; 다른 acetaminophen 함유 제품과 중복 복용하지 않음
+> 발트렉스정 500 ㎎/T  2T  bid × 7~10일
+> 카미스타드엔겔  0.5 ㎝ 병소 도포  tid  (12세 이상)
+> 타이레놀정 500 ㎎/T  1T  q6h  필요시  발열·통증
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">발트렉스 500 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0036) · [<mark style="color:blue;">카미스타드엔겔 리도카인염산염수화물 20 ㎎/g·카밀레화틴크 185 ㎎/g</mark>](https://health.kr/drug/2015111800007) · [<mark style="color:blue;">타이레놀 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
+> 약제 정보: [<mark style="color:blue;">발트렉스정 500 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0036) · [<mark style="color:blue;">카미스타드엔겔</mark>](https://health.kr/drug/2015111800007) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
+>
+> _✽소화성궤양·심한 간/신장애·aspirin 천식 병력·TCA 복용 등 투여 금기를 확인; 다른 acetaminophen 함유 제품과 중복 복용하지 않음_
 >
 > _✽성기포진 첫 임상 발현 치료 권고를 참고한 용법으로 valacyclovir의 초감염 잇몸구내염 치료는 허가 외 사용. 가능한 조기에 시작하되, 중증 초감염은 병변이 진행된 뒤에도 치료 고려. 신기능에 따라 감량. 재발성 구순포진에는 별도의 단기요법을 적용하며 초감염과 혼용하지 않음. **활동성 HSV 병변에 항바이러스제 없이 스테로이드 단독 사용 금지**_
 
 > **처방례 6. 헤르페스 잇몸구내염 - 소아 중증 초감염 (예: 체중 15 ㎏, 2세 이상)**
 >
 > ```
-> 지나시드건조시럽 80 ㎎/㎖   2.5 ㎖(200 ㎎) 1일 5회 × 7일
-> 세토펜현탁액 32 ㎎/㎖       5 ㎖(160 ㎎) q4~6h prn   발열·통증
-> ※ 체중 15 ㎏ 예시. 1일 최대 5회 및 75 ㎎/㎏/d 이내; 다른 acetaminophen 함유 약제와 중복하지 않음
+> 지나시드건조시럽 80 ㎎/㎖  2.5 ㎖(200 ㎎) 1일 5회 × 7일
+> 세토펜현탁액 32 ㎎/㎖  5 ㎖(160 ㎎) q4~6h  필요시  발열·통증
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">지나시드건조시럽 80 ㎎/㎖</mark>](https://www.health.kr/drug/A11A1070A0295) · [<mark style="color:blue;">세토펜현탁액 32 ㎎/㎖</mark>](https://www.health.kr/drug/A11A0610B0025)
+>
+> _✽체중 15 ㎏ 예시. 1일 최대 5회 및 75 ㎎/㎏/d 이내; 다른 acetaminophen 함유 약제와 중복하지 않음_
 >
 > _✽증상 시작 72시간 이내, 섭취 곤란·심한 통증이 있을 때 고려. 15 ㎎/㎏/회(최대 200 ㎎/회) 기준이며 허가 용법(1일 5회 × 5일, 중증 초감염 연장 가능)과 신기능을 확인. 차가운 유동식을 자주 조금씩 주어 탈수를 예방하고, 경구 섭취가 불가능하면 즉시 의뢰_
 
 > **처방례 7. 재발성 구순포진 - 성인**
 >
 > ```
-> 발트렉스 500 ㎎/T      4T씩 12시간 간격으로 2회, 1일만 투여
+> 발트렉스정 500 ㎎/T  4T씩 12시간 간격으로 2회, 1일만 투여
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">발트렉스 500 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0036)
+> 약제 정보: [<mark style="color:blue;">발트렉스정 500 ㎎</mark>](https://www.health.kr/drug/A11ACCCCC0036)
 >
 > _✽전구 증상(따끔거림·열감)이 나타나자마자 복용 시작. 구진·수포·궤양 발생 후 시작한 경우 유효성이 확립되지 않음. 신기능 저하 시 감량. 초감염 잇몸구내염에는 적용하지 않음_
 
 > **처방례 8. 치은염**
 >
 > ```
-> 헥사메딘액 0.12% 100 ㎖/병    15 ㎖ 1일 2회 약 1분간 가글
+> 헥사메딘액 0.12% 100 ㎖/병  15 ㎖ 1일 2회 약 1분간 가글
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">헥사메딘액 0.12%</mark>](https://www.health.kr/drug/2017121200005)
@@ -650,14 +652,15 @@ flowchart TD
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **acetaminophen** <mark style="color:blue;">\[타이레놀]</mark> - 처방 용량만 복용, 동일 성분 중복 확인; 위궤양, 심한 간·콩팥 질환, 진통제 유발 천식 병력, 삼환계 항우울제 복용 확인; 금기에 해당하면 용량을 줄여서도 복용하지 않음
+* **acetaminophen** <mark style="color:blue;">\[타이레놀]</mark> - 처방 용량만 복용, 동일 성분 중복 확인; 금기에 해당하면 용량을 줄여서도 복용하지 않음
+  * 금기 : 소화성궤양, 심한 간·콩팥·심장 기능 저하, 심한 혈액 이상, 아스피린 천식 또는 그 병력, 삼환계 항우울제·바르비탈계 약물 복용
 * **국소 스테로이드** <mark style="color:blue;">\[오라메디연고]</mark> 등 - 식후·취침 전, 물기를 닦고 소량 도포 후 30분간 음식·음료 금지; 보통 2주 초과 금지; 하얀 막(칸디다증)이 생기면 중단하고 내원
 * **부착형 정제** <mark style="color:blue;">\[아프타치정]</mark> - 물기를 닦고 흰색 면을 궤양에 대어 2\~3초간 누름; 붙어 있는 동안 과도한 혀 움직임·뜨거운 음료 금지
 * **국소 마취 겔** - 병소에만 소량 도포, 식전 사용을 일률적으로 하지 않음; 입안·목의 감각이 둔하면 회복될 때까지 음식·음료 금지; 과량·반복 도포와 삼킴 주의
   * <mark style="color:blue;">\[카미스타드엔겔]</mark> : 1일 3회; 12세 미만·임신부·수유부 금기
   * <mark style="color:blue;">\[페리톡겔]</mark> : 5개월 미만 금기, 소아는 보호자 감독; 20분 이상 지나도 통증이 지속되면 1회 추가, 이후 3시간 이상 간격
 * **chlorhexidine** <mark style="color:blue;">\[헥사메딘액]</mark> - 약 1분간 헹군 뒤 뱉음; 양치 후 충분히 헹구고 약 30분 간격, 사용 후 30분간 음식·음료 금지; 치아·혀·보철물 착색 가능(보철물은 잘 지워지지 않을 수 있음)
-* **<mark style="color:blue;">\[삼아탄툼액]</mark>** - 삼키지 않고 뱉음; 자극되면 소량의 물로 희석; 12세 이하 부적합, 의사 감독 없이 7일 이상 연속 사용 금지
+* **<mark style="color:blue;">\[삼아탄툼액]</mark>** - 삼키지 않고 뱉음; 자극되면 소량의 물로 희석; 12세 이하 부적합, 주치의 지시 없이 7일 이상 연속 사용 금지
 * **prednisolone** <mark style="color:blue;">\[소론도]</mark> - 처방 용량·기간 준수; 5\~7일 단기 치료 후에는 대개 감량이 필요 없으나, 반복·장기 복용 중이면 정한 일정에 따라 감량
 * **colchicine** <mark style="color:blue;">\[콜킨]</mark> - 심한 설사, 근육통·근력 저하, 손발 저림은 즉시 내원
 * **항바이러스제** <mark style="color:blue;">\[발트렉스]</mark>·<mark style="color:blue;">\[지나시드건조시럽]</mark> 등 - 재발성은 전구 단계(따끔거림·열감)에 시작할수록 효과적, 심한 초감염은 이후에도 판단에 따라 치료; 충분한 물로 복용, 신기능 저하 확인; 시럽은 계량 용기로 투여

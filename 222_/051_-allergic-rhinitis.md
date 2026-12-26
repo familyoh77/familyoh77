@@ -121,7 +121,7 @@
   * 항히스타민제를 적절한 기간 동안 중단한 뒤 시행(2세대 경구 항히스타민제는 대개 3\~7일 전 중단; INCS·LTRA는 중단 불필요), 중단하기 어렵거나 광범위한 피부질환·피부묘기증이 있으면 혈청 특이 IgE 검사를 고려
 * 혈청 특이 IgE 검사 : 항히스타민제와 피부 상태의 영향을 받지 않음. 민감도·특이도는 알레르겐과 검사법에 따라 달라 피부단자검사보다 일률적으로 낮지 않음; 병력과 함께 해석
 * 다중 알레르겐 동시검사(MAST 등) : 간편하나 ImmunoCAP 등 단일 특이 IgE 정량검사보다 민감도가 낮을 수 있어, 음성이라도 병력상 의심이 강하면 피부단자검사 또는 정량검사로 확인
-* 코 내시경·영상 검사 : 비전형 증상, 치료 무반응, 비용종·종양 의심 시
+* 코 내시경·영상검사 : 비전형 증상, 치료 무반응, 비용종·종양 의심 시
 
 {% hint style="info" %}
 식품 알레르기 병력이 없는 환자에게 **식품 알레르겐 검사**를 routine으로 시행하지 않음
@@ -392,7 +392,7 @@ flowchart TD
   * fluticasone p.+azelastine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">딜라스틴나잘</mark>](https://www.health.kr/drug/2015022700005)<mark style="color:blue;">]</mark> : 1 puff bid; 1 puff에 fluticasone p. 50 ㎍+azelastine hydrochloride 137 ㎍
     * ≥6세 중등증\~중증의 계절성 또는 통년성 AR
   * mometasone f.+olopatadine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리알트리스나잘</mark>](https://www.health.kr/drug/2022093000004)<mark style="color:blue;">]</mark> : 12세 이상 2 puffs bid, 6\~11세 1 puff bid; 1 puff에 mometasone f. 25 ㎍+olopatadine 600 ㎍
-    * 계절성 AR에 허가(통년성 AR은 허가 적응증이 아님); 6\~11세는 2주를 초과한 사용경험이 없음(허가문구) - 지속 사용 필요 시 재평가
+    * 계절성 AR에 허가(통년성 AR은 허가 적응증이 아님); 6\~11세는 2주를 초과한 사용경험이 없음(허가문구) - 지속 사용 필요시 재평가
   * mometasone f.+azelastine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모테손플러스나잘</mark>](https://www.health.kr/drug/2012111900010)<mark style="color:blue;">]</mark> : 1 puff bid; 1 puff에 mometasone f. 50 ㎍+azelastine hydrochloride 140 ㎍
     * ≥12세 통년성 AR에 허가(계절성 AR은 허가 적응증이 아님)
   * 졸음이 나타날 수 있으므로 운전·위험한 기계 조작에 주의하고, 졸음이 있으면 피함
@@ -496,7 +496,7 @@ flowchart TD
 
 * 심한 코막힘에서 금기·주의사항을 확인한 뒤 예외적으로 단기간 사용하며, 규칙적인 장기 병용은 피함
 * 부작용 : 불면, 식욕 부진, 초조, 두근거림, 혈압 상승, 진전, 어지럼, 두통, 소변 저류
-* pseudoephedrine 금기 : 고혈압을 포함한 심혈관질환·심한 관동맥질환, 갑상선기능항진증, 당뇨병, 수유부, 중증 신장애, 크롬친화세포종, 폐쇄각녹내장, MAO 억제제 투여 중 또는 중단 후 2주 이내, 다른 교감신경흥분제 또는 β-차단제 투여 중인 환자
+* pseudoephedrine 금기 : 고혈압을 포함한 심혈관질환·심한 관동맥질환, 갑상선기능항진증, 당뇨병, 수유부, 중증 신장애, 갈색세포종, 폐쇄각녹내장, MAO 억제제 투여 중 또는 중단 후 2주 이내, 다른 교감신경흥분제 또는 β-차단제 투여 중인 환자
 * 신중 투여 : 전립선비대증·방광 기능 이상, 고령, 신장애·중증 간부전, 안압 상승, 디기탈리스 복용
 * 가역적 후뇌병증 증후군(PRES)/가역적 뇌혈관수축 증후군(RCVS) 경고 : 갑작스러운 심한 두통·번개두통, 시각장애, 혼돈·발작 등이 발생하면 즉시 중단하고 응급 평가
 * 발열·홍반·다수의 작은 농포(급성 전신 발진성 농포증, AGEP) 등 중증 피부반응 발생 시에도 중단·평가
@@ -618,28 +618,28 @@ flowchart TD
 > **처방례 1. 경증, 간헐적 - 경구 항히스타민 단독**
 >
 > ```
-> [알레그라] 120 ㎎/T   1T   qd 식전
+> 알레그라정 120 ㎎/T  1T  qd 식전
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">알레그라 120 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1393)
+> 약제 정보: [<mark style="color:blue;">알레그라정 120 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1393)
 >
 > _✽fexofenadine은 진정 가능성이 매우 낮지만 첫 복용 후 개인 반응을 확인. 물로 복용하고 자몽·오렌지·사과 주스와 함께 복용하지 않으며 알루미늄·마그네슘 함유 제산제와는 약 2시간 간격을 둠. 신부전에서는 시작 용량을 60 ㎎ qd로 조정함. 예상되는 알레르겐 노출 전에 복용하면 예방에 도움이 될 수 있음. 코막힘이 심하면 INCS를 우선 고려하고, pseudoephedrine은 금기·주의사항을 확인한 뒤 예외적으로 단기간 사용_
 
 > **처방례 2. 경증, 간헐적 - 심한 코막힘의 선택적 단기 병용**
 >
 > ```
-> [올로윈] 5 ㎎/T   1회 1T   bid(아침·취침 전)
-> [슈다페드] 60 ㎎/T   1회 0.5T(30 ㎎)   bid   × 5일
+> 올로윈정 5 ㎎/T  1회 1T  bid(아침·취침 전)
+> 슈다페드정 60 ㎎/T  1회 ½T(30 ㎎)  bid × 5일
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">올로윈 5 ㎎</mark>](https://www.health.kr/drug/A11AKP08G1095) · [<mark style="color:blue;">슈다페드 60 ㎎</mark>](https://www.health.kr/drug/A11A0500A0112)
+> 약제 정보: [<mark style="color:blue;">올로윈정 5 ㎎</mark>](https://www.health.kr/drug/A11AKP08G1095) · [<mark style="color:blue;">슈다페드정 60 ㎎</mark>](https://www.health.kr/drug/A11A0500A0112)
 >
 > _✽olopatadine은 안구 증상에도 효과적이며, 일부에서 졸음이 생길 수 있으므로 첫 복용 후 운전·기계조작에 주의. 슈다페드는 성인 일반 허가용법보다 투여 횟수를 줄인 1회 30 ㎎ bid의 단기 예로, 심한 코막힘이 있을 때 5일 이내만 사용하고 불면·혈압 상승에 주의;_ _**고혈압을 포함한 심혈관질환·당뇨병·갑상선기능항진증·폐쇄각녹내장·수유 등 금기에서는 사용하지 않음**; 고령·전립선 비대에서는 신중 투여_
 
 > **처방례 3. 경증\~중등증, 지속적 - INCS 단독**
 >
 > ```
-> [아바미스나잘] 27.5 ㎍/puff   각 비강 2 puffs   qd   (증상 조절 후 1 puff qd로 감량)
+> 아바미스나잘 27.5 ㎍/puff  각 비강 2 puffs  qd  (증상 조절 후 1 puff qd로 감량)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">아바미스나잘 27.5 ㎍/분무</mark>](https://www.health.kr/drug/A11AKP08G2622)
@@ -649,19 +649,19 @@ flowchart TD
 > **처방례 4. 지속적 - 코 증상 조절 후 유지 용량 INCS + 안구 증상 등 추가 이득이 있는 경우 경구 항히스타민**
 >
 > ```
-> [아바미스나잘] 27.5 ㎍/puff   각 비강 1 puff   qd
-> [씨잘] 5 ㎎/T   1T   qd   저녁
+> 아바미스나잘 27.5 ㎍/puff  각 비강 1 puff  qd
+> 씨잘정 5 ㎎/T  1T  qd  저녁
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">아바미스나잘 27.5 ㎍/분무</mark>](https://www.health.kr/drug/A11AKP08G2622) · [<mark style="color:blue;">씨잘 5 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO3892)
+> 약제 정보: [<mark style="color:blue;">아바미스나잘 27.5 ㎍/분무</mark>](https://www.health.kr/drug/A11AKP08G2622) · [<mark style="color:blue;">씨잘정 5 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO3892)
 >
 > _✽아바미스 각 비강 1 puff qd는 코 증상 조절 후 유지 용량임. 조절 전에는 각 비강 2 puffs qd로 시작하고 반응에 따라 감량함. levocetirizine은 일부 환자에서 졸음이 생길 수 있으므로 첫 복용 후 운전·기계조작에 주의. OAH 추가는 안구 증상 등 환자별 이득을 고려하고, 효과가 부족하면 INCS+INAH 고정 복합제로 전환 가능. 신장애에서는 eGFR에 따라 투여 간격을 늘리고, eGFR ＜15 또는 혈액투석에서는 사용하지 않음_
 
 > **처방례 5. 중등증 이상, 빠른 조절이 필요한 경우 - INCS+INAH 복합제**
 >
 > ```
-> [딜라스틴나잘] (azelastine hydrochloride 137 ㎍ / fluticasone propionate 50 ㎍/puff)
->    각 비강 1 puff   bid
+> 딜라스틴나잘 (azelastine hydrochloride 137 ㎍ / fluticasone propionate 50 ㎍/puff)
+>    각 비강 1 puff  bid
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">딜라스틴나잘 137 ㎍/50 ㎍/분무</mark>](https://www.health.kr/drug/2015022700005)
@@ -671,33 +671,33 @@ flowchart TD
 > **처방례 6. 중등증, 지속적 - 비내 스프레이 사용 곤란 환자의 경구 치료**
 >
 > ```
-> [노타민] 10 ㎎/T   1T   qd   저녁
+> 노타민정 10 ㎎/T  1T  qd  저녁
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">노타민 10 ㎎</mark>](https://www.health.kr/drug/A11A0850A0380)
+> 약제 정보: [<mark style="color:blue;">노타민정 10 ㎎</mark>](https://www.health.kr/drug/A11A0850A0380)
 >
 > _✽경구 2세대 항히스타민제를 우선 사용. AR에서는 다른 치료에 반응이 불충분하거나 내약성이 없는 경우에 한해 montelukast를 선택적으로 고려하며, 경구 치료 선호와 동반 천식·NERD를 함께 평가. OAH+LTRA routine 병용은 권고하지 않음. 처방 시 신경정신계 부작용 위험을 설명_
 
 > **처방례 7. 매우 심하거나 난치성인 경우 - 단기 경구 스테로이드 + INCS**
 >
 > ```
-> [소론도] 5 ㎎/T   1회 6T   qd 아침   × 5일
-> [아바미스나잘] 27.5 ㎍/puff   각 비강 2 puffs   qd
-> [알레그라] 120 ㎎/T   1T   qd 식전
+> 소론도정 5 ㎎/T  6T  qd 아침 식후 × 5일
+> 아바미스나잘 27.5 ㎍/puff  각 비강 2 puffs  qd
+> 알레그라정 120 ㎎/T  1T  qd 식전
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">소론도 5 ㎎</mark>](https://www.health.kr/drug/A11A4290B0015) · [<mark style="color:blue;">아바미스나잘 27.5 ㎍/분무</mark>](https://www.health.kr/drug/A11AKP08G2622) · [<mark style="color:blue;">알레그라 120 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1393)
+> 약제 정보: [<mark style="color:blue;">소론도정 5 ㎎</mark>](https://www.health.kr/drug/A11A4290B0015) · [<mark style="color:blue;">아바미스나잘 27.5 ㎍/분무</mark>](https://www.health.kr/drug/A11AKP08G2622) · [<mark style="color:blue;">알레그라정 120 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1393)
 >
 > _✽적절한 비내 치료에도 조절되지 않는 매우 심하거나 난치성인 경우에만 예외적으로 사용. 경구 스테로이드는 5\~7일 단기 사용하며 이 처방에서는 tapering 불필요. 증상 완화 후 INCS로 유지_
 
 > **처방례 8. 천식 동반 알레르기비염의 비염 치료**
 >
 > ```
-> [아바미스나잘] 27.5 ㎍/puff   각 비강 2 puffs   qd   (증상 조절 후 1 puff qd로 감량)
-> [씨투스] 50 ㎎/T   1T   bid   아침·저녁 식후
+> 아바미스나잘 27.5 ㎍/puff  각 비강 2 puffs  qd  (증상 조절 후 1 puff qd로 감량)
+> 씨투스정 50 ㎎/T  1T  bid  아침·저녁 식후
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">아바미스나잘 27.5 ㎍/분무</mark>](https://www.health.kr/drug/A11AKP08G2622) · [<mark style="color:blue;">씨투스 50 ㎎</mark>](https://www.health.kr/drug/2016032200010)
+> 약제 정보: [<mark style="color:blue;">아바미스나잘 27.5 ㎍/분무</mark>](https://www.health.kr/drug/A11AKP08G2622) · [<mark style="color:blue;">씨투스정 50 ㎎</mark>](https://www.health.kr/drug/2016032200010)
 >
 > _✽pranlukast는 천식이 동반된 일부 환자에서 비염 증상에도 도움이 될 수 있음. pranlukast에서 불안·흥분·불면 등이 보고됨. 다른 류코트리엔 길항제에서는 인과관계가 명확하지 않으나 우울증·자살생각·공격적 행동 등이 보고되어 투여 후 정신·행동 변화를 관찰. 이 처방은 동반 천식 자체의 치료를 대체하지 않으며, 천식은 진단·중증도에 따라 ICS를 포함한 흡입 치료로 별도 관리_
 
@@ -708,11 +708,14 @@ flowchart TD
 * **비내 스테로이드** - 첫날부터 효과가 시작될 수 있으나 최대 효과까지 수일\~2주 이상 걸리므로 꾸준히 사용; 꽃가루 시즌에는 1\~2주 전부터 시작하면 도움이 될 수 있음
   * 고개를 15\~30도 숙이고 반대쪽 손으로 비중격을 피해 눈 바깥쪽을 향해 분무; 분무 후 15분간 코를 풀지 않으며, 코 세척은 분무 전에 시행
   * 통증·자극이 지속되거나 코피가 반복되면 상의
+* **azelastine/fluticasone 비강 분무** <mark style="color:blue;">\[딜라스틴나잘]</mark> - 졸리면 운전·기계 조작 금지, 금주; 쓴맛을 줄이려면 고개를 약간 숙이고 약하게 들이마심
 * **2세대 항히스타민제** - <mark style="color:blue;">\[씨잘]</mark>·<mark style="color:blue;">\[지르텍]</mark> 등은 졸음을 유발할 수 있으므로 복용 후 반응을 확인하고, 졸리면 운전·기계 조작 금지; 항히스타민제 두 가지를 임의로 병용하지 않음; 코막힘에는 단독 효과가 제한적
   * <mark style="color:blue;">\[지르텍]</mark>·<mark style="color:blue;">\[씨잘]</mark> : 장기 매일 복용 후 중단 시 드물게 심한 전신 가려움; 발생하면 상의
   * <mark style="color:blue;">\[알레그라]</mark> : 식전에 물로 복용; 자몽·오렌지·사과 주스와 함께 복용하지 않고, 알루미늄·마그네슘 함유 제산제와 약 2시간 간격
 * **pranlukast** <mark style="color:blue;">\[씨투스]</mark> - 하루 2회 아침·저녁 식후 복용; 불안·흥분·불면·우울감·공격적 행동·자살생각(소아는 성격 변화·악몽·이유 없는 울음 포함)이 새로 생기거나 악화되면 중단하고 즉시 연락; 천식의 흡입 스테로이드를 대신하지 않음
-* **pseudoephedrine** <mark style="color:blue;">\[슈다페드]</mark> - 처방된 단기간(이 처방에서는 5일 이내)만 사용; 고혈압·심장질환·당뇨병·갑상선기능항진증·녹내장·신장질환·수유·전립선비대증과 병용약 사전 확인(일부는 금기)
+* **prednisolone** <mark style="color:blue;">\[소론도]</mark> - 아침 식후, 처방된 기간만 복용; 당뇨병·고혈압·소화성궤양·녹내장 병력 확인; 남은 약 재사용 금지
+* **pseudoephedrine** <mark style="color:blue;">\[슈다페드]</mark> - 처방된 단기간(이 처방에서는 5일 이내)만 사용; 전립선비대증은 복용 전 상담
+  * 금기 : 고혈압·허혈성 심장질환 등 심혈관질환, 갑상선기능항진증, 당뇨병, 폐쇄각 녹내장, 갈색세포종, 중증 신장애, 수유부, MAO 억제제(selegiline·rasagiline 등) 복용 중 또는 중단 후 2주 이내, 다른 교감신경흥분제 또는 β-차단제 투여 중
   * 두근거림·불면·배뇨 곤란은 중단하고 알림; 갑작스러운 매우 심한 두통·시야 이상·혼돈·경련은 중단하고 즉시 응급 평가
 * **비강 혈관수축제** <mark style="color:blue;">\[오트리빈]</mark> 등 - 연속 3일 이내, 길어도 5일 초과 금지(반동성 코막힘); 어린이에게 임의 사용 금지
 * **비강 세척** - 하루 1\~2회; 증류수·멸균수 또는 팔팔 끓는 상태로 1분 이상 유지한 뒤 식힌 물만 사용하고 수돗물은 그대로 쓰지 않음

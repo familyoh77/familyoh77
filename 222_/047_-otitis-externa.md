@@ -15,7 +15,7 @@
 * Chronic OE : 6주 이상 지속 (일부는 3개월 기준을 사용); 피부질환·접촉 알레르기·습기·기계적 자극이 관여
 * Eczematous OE : 아토피·건선·SLE·습진 등 피부 질환과 관련; 진균 중복 감염 주의
 * Necrotizing OE : 심부 조직·측두골로 염증 확대(골수염·연조직염). 즉시 의뢰 필요; 'Malignant OE'보다 'Necrotizing OE'가 선호 명칭임 <mark style="color:$info;">\[BMJ Open 2023]</mark>
-* Otomycosis : 진균 감염. 항생제 남용 후, 당뇨·면역 저하 시 빈발
+* Otomycosis : 진균 감염. 항생제 남용 후, 당뇨·면역저하 시 빈발
 
 ## <mark style="color:green;">원인</mark>
 
@@ -25,7 +25,7 @@
   * 주 원인 - _P. aeruginosa_(가장 흔함), _S. aureus_(농양·Furunculosis), 그람(-) 막대균
 * 진균 : 전체 OE의 약 10% 차지
   * _Aspergillus_(균사·솜털 모양 잔재물, 일부 균종에서 흑색 점), _Candida_(흰색 크림상 분비물)
-  * 열대기후, 항생제 장기사용, 당뇨병, 면역 저하 시 더 흔함
+  * 열대기후, 항생제 장기사용, 당뇨병, 면역저하 시 더 흔함
 * 바이러스
   * 외이도·귓바퀴의 수포는 herpes zoster oticus를 시사
   * 안면신경 마비가 동반되면 Ramsay Hunt 증후군
@@ -60,7 +60,7 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 당뇨·면역 저하·고령 환자에서 소견에 비해 불균형적으로 심한 이통(특히 야간 악화) 또는 치료 무반응 `괴사성 외이염`
+* 당뇨·면역저하·고령 환자에서 소견에 비해 불균형적으로 심한 이통(특히 야간 악화) 또는 치료 무반응 `괴사성 외이염`
 * 외이도 바닥의 육아조직(granulation tissue) 또는 뼈 노출 `괴사성 외이염`
 * 안면신경 마비, 연하곤란, 쉰 목소리 `괴사성 외이염(두개저 골수염)`
 * 외이·귓바퀴 수포 + 새로 생긴 안면신경 마비 `Ramsay Hunt 증후군`
@@ -90,13 +90,13 @@
 ### <mark style="color:orange;">진단 기준</mark>
 
 * 급성 외이염 : 최근 3주 이내에 급격히(대략 48시간 이내) 발생 + 외이도 염증 증상(이통, 가려움, 충만감, 난청, 턱 통증) + 외이도 염증 징후(이주·귓바퀴 압통 또는 외이도의 미만성 부종·발적) <mark style="color:$info;">\[AAO-HNSF 2014]</mark>
-* 관리 수정 인자 확인 : 고막 천공·고막튜브, 당뇨병, 면역 저하, 두경부 방사선 치료력 <mark style="color:$info;">\[AAO-HNSF 2014]</mark>
+* 관리 수정 인자 확인 : 고막 천공·고막튜브, 당뇨병, 면역저하, 두경부 방사선 치료력 <mark style="color:$info;">\[AAO-HNSF 2014]</mark>
   * 부종·분비물로 고막이 보이지 않으면 천공 가능성을 배제할 수 없으므로 비이독성 제제 선택
 * 초기 미합병 OE에서 일상적인 배양은 필요하지 않음
 
 ### <mark style="color:orange;">외이 이루의 감별</mark>
 
-<table data-search="false"><thead><tr><th width="135">원인</th><th>진단상 단서</th><th>치료</th></tr></thead><tbody><tr><td><strong>세균성</strong><br><strong>외이염</strong></td><td>화농성 분비물, 부종·발적, 이주 압통, 물 노출·면봉 사용력</td><td>외이도 청소, 국소 항균제 ± 스테로이드; 외이 밖 확장·고위험 숙주에서만 경구 항생제</td></tr><tr><td><strong>진균성</strong><br><strong>외이염</strong></td><td>솜털 모양 잔재물(일부 흑점), <em>Candida</em>는 흰색 크림상 분비물; 가려움 위주, 항균 치료 무반응</td><td>잔재물 청소 + 국소 항진균제; 불필요한 국소 항생제 중단, <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11AOOOOO3520"><mark style="color:blue;">실로덱스</mark></a><mark style="color:blue;">]</mark> 금기</td></tr><tr><td><strong>중이염</strong><br><strong>(고막 천공)</strong></td><td>급성 중이염 후 갑작스러운 이루와 통증 감소, 고막 천공; 이주 압통은 대개 없음</td><td>급성은 AOM 치료(경구 항생제), 만성은 귀 청소·비이독성 점이제 후 무반응·진주종 의심 시 의뢰 (☞ <a href="049_1-aom.md">급성 중이염</a>, <a href="048_-otitis-media.md">중이염</a>)</td></tr><tr><td><strong>피부염</strong></td><td>알레르기·자극성 피부염 병력, 가려움 위주, 분비물 적음</td><td>원인 제거, 국소 스테로이드; 2차 감염 시 항생제 추가</td></tr><tr><td><strong>이물</strong></td><td>이물 관찰·삽입력(소아·지적장애인)</td><td>이물 제거; 외이도 손상 정도·감염 여부에 따라 항생제 이용액 필요성 평가</td></tr><tr><td><strong>외이도</strong><br><strong>손상</strong></td><td>면봉·머리핀 사용력, 출혈성 이루</td><td>손상·감염 위험에 따라 항생제 이용액(고막 손상 의심 시 비이독성 제제); 측두골 골절이 의심되면 측두골 CT (☞ <a href="049_-ear-injury.md">귀 손상</a>)</td></tr><tr><td><strong>괴사성</strong><br><strong>외이염*</strong></td><td>소견에 비해 심한 통증(야간 악화), 외이도 육아조직, 당뇨·고령·면역 저하, 국소 치료 무반응</td><td>즉시 의뢰; 가능하면 항생제 시작 전 배양, 조영증강 측두골 CT·조영 전후 MRI를 상황에 따라 선택·병행</td></tr><tr><td><strong>Ramsay Hunt 증후군 /</strong><br><strong>이성 대상포진</strong></td><td>외이·귓바퀴 수포, 이통 ± 안면신경 마비</td><td>항바이러스제(안면신경 마비 시 스테로이드 병용, 즉시 의뢰) (☞ <a href="../229_/180_-herpes-zoster.md">대상포진</a>)</td></tr><tr><td><strong>종양·진주종</strong></td><td>편측 종괴·폴립, 출혈성 이루, 치료 무반응의 만성 이루</td><td>측두골 CT; 이비인후과 의뢰</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="135">원인</th><th>진단상 단서</th><th>치료</th></tr></thead><tbody><tr><td><strong>세균성</strong><br><strong>외이염</strong></td><td>화농성 분비물, 부종·발적, 이주 압통, 물 노출·면봉 사용력</td><td>외이도 청소, 국소 항균제 ± 스테로이드; 외이 밖 확장·고위험 숙주에서만 경구 항생제</td></tr><tr><td><strong>진균성</strong><br><strong>외이염</strong></td><td>솜털 모양 잔재물(일부 흑점), <em>Candida</em>는 흰색 크림상 분비물; 가려움 위주, 항균 치료 무반응</td><td>잔재물 청소 + 국소 항진균제; 불필요한 국소 항생제 중단, <mark style="color:blue;">[</mark><a href="https://health.kr/drug/A11AOOOOO3520"><mark style="color:blue;">실로덱스</mark></a><mark style="color:blue;">]</mark> 금기</td></tr><tr><td><strong>중이염</strong><br><strong>(고막 천공)</strong></td><td>급성 중이염 후 갑작스러운 이루와 통증 감소, 고막 천공; 이주 압통은 대개 없음</td><td>급성은 AOM 치료(경구 항생제), 만성은 귀 청소·비이독성 점이제 후 무반응·진주종 의심 시 의뢰 (☞ <a href="049_1-aom.md">급성 중이염</a>, <a href="048_-otitis-media.md">중이염</a>)</td></tr><tr><td><strong>피부염</strong></td><td>알레르기·자극성 피부염 병력, 가려움 위주, 분비물 적음</td><td>원인 제거, 국소 스테로이드; 2차 감염 시 항생제 추가</td></tr><tr><td><strong>이물</strong></td><td>이물 관찰·삽입력(소아·지적장애인)</td><td>이물 제거; 외이도 손상 정도·감염 여부에 따라 항생제 이용액 필요성 평가</td></tr><tr><td><strong>외이도</strong><br><strong>손상</strong></td><td>면봉·머리핀 사용력, 출혈성 이루</td><td>손상·감염 위험에 따라 항생제 이용액(고막 손상 의심 시 비이독성 제제); 측두골 골절이 의심되면 측두골 CT (☞ <a href="049_-ear-injury.md">귀 손상</a>)</td></tr><tr><td><strong>괴사성</strong><br><strong>외이염*</strong></td><td>소견에 비해 심한 통증(야간 악화), 외이도 육아조직, 당뇨·고령·면역저하, 국소 치료 무반응</td><td>즉시 의뢰; 가능하면 항생제 시작 전 배양, 조영증강 측두골 CT·조영 전후 MRI를 상황에 따라 선택·병행</td></tr><tr><td><strong>Ramsay Hunt 증후군 /</strong><br><strong>이성 대상포진</strong></td><td>외이·귓바퀴 수포, 이통 ± 안면신경 마비</td><td>항바이러스제(안면신경 마비 시 스테로이드 병용, 즉시 의뢰) (☞ <a href="../229_/180_-herpes-zoster.md">대상포진</a>)</td></tr><tr><td><strong>종양·진주종</strong></td><td>편측 종괴·폴립, 출혈성 이루, 치료 무반응의 만성 이루</td><td>측두골 CT; 이비인후과 의뢰</td></tr></tbody></table>
 
 > _<mark style="color:$info;">\*</mark>Necrotizing OE (구 용어: 악성 외이염/malignant OE)_
 
@@ -107,7 +107,7 @@
 * 성인 이통은 귀 자체 이상 없이 발생하는 연관통(referred otalgia)이 더 흔함 <mark style="color:$info;">\[Am Fam Physician 2026]</mark>
 * 감별 : 치아/턱관절(TMJ), 인두·편도, 부비동, 이하선, 갑상선, 경추, 삼차신경통, 대상포진(Ramsay Hunt 증후군)
 
-<table data-search="false"><thead><tr><th width="126">질환</th><th>핵심 통증 특징</th><th>결정적 진찰 소견</th><th>동반 증상</th><th>진단 포인트</th></tr></thead><tbody><tr><td><strong>외이염 (OE)</strong></td><td>귓바퀴를 당기거나 이주(tragus)를 누르면 심한 통증</td><td>외이도 발적·부종·압통, 분비물</td><td>가려움, 이루, 귀 먹먹함</td><td>tragus tenderness</td></tr><tr><td><strong>급성</strong><br><strong>중이염</strong></td><td>깊은 귀 통증, 박동성 통증, 감기 후 발생 흔함</td><td>고막 팽륭·중이삼출, mobility 감소; 발적만으로는 진단 불가</td><td>발열, 청력저하</td><td>pinna manipulation은 대개 무통</td></tr><tr><td><strong>삼출성</strong><br><strong>중이염</strong></td><td>통증보다 답답함·먹먹함이 주된 호소</td><td>고막 함몰, air-fluid level</td><td>청력저하, 자가음강조</td><td>pain보다 fullness dominant</td></tr><tr><td><strong>괴사성</strong><br><strong>외이염</strong></td><td>매우 심한 지속성 통증, 특히 야간 악화</td><td>외이도 육아조직, 심한 압통</td><td>당뇨, 면역 저하, 안면마비</td><td>pain out of proportion</td></tr><tr><td><strong>Ramsay Hunt 증후군</strong></td><td>심한 이통 + burning pain</td><td>외이·귓바퀴 수포</td><td>안면신경 마비, 어지럼</td><td>vesicle + facial palsy</td></tr><tr><td><strong>턱관절 장애 (TMD)</strong></td><td>씹을 때 아픔, 턱 움직임 시 악화</td><td>TMJ 압통, clicking</td><td>이갈이, 턱 뻣뻣함</td><td>귀 진찰 정상</td></tr><tr><td><strong>치성 통증</strong></td><td>씹을 때 찌르는 통증, 편측</td><td>충치, 치주염, percussion pain</td><td>치통, 잇몸 부종</td><td>귀 진찰 정상</td></tr><tr><td><strong>편도염 /</strong><br><strong>인두염</strong></td><td>삼킬 때 귀까지 퍼지는 통증</td><td>인두 발적, 편도 비대</td><td>인후통, 발열</td><td>referred otalgia (설인신경)</td></tr><tr><td><strong>경추성 통증</strong></td><td>목 움직임에 따라 변함</td><td>cervical tenderness</td><td>목·어깨 통증</td><td>귀 진찰 정상</td></tr><tr><td><strong>두경부암</strong></td><td>지속적·편측·점진적 악화</td><td>초기 귀 진찰 정상 가능</td><td>체중감소, 흡연·음주, HPV 관련 위험, 연하통</td><td>정상 귀 + 지속 통증 = red flag (연령과 무관하게 의심 유지, 특히 ≥50세)</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="126">질환</th><th>핵심 통증 특징</th><th>결정적 진찰 소견</th><th>동반 증상</th><th>진단 포인트</th></tr></thead><tbody><tr><td><strong>외이염 (OE)</strong></td><td>귓바퀴를 당기거나 이주(tragus)를 누르면 심한 통증</td><td>외이도 발적·부종·압통, 분비물</td><td>가려움, 이루, 귀 먹먹함</td><td>tragus tenderness</td></tr><tr><td><strong>급성</strong><br><strong>중이염</strong></td><td>깊은 귀 통증, 박동성 통증, 감기 후 발생 흔함</td><td>고막 팽륭·중이삼출, mobility 감소; 발적만으로는 진단 불가</td><td>발열, 청력저하</td><td>pinna manipulation은 대개 무통</td></tr><tr><td><strong>삼출성</strong><br><strong>중이염</strong></td><td>통증보다 답답함·먹먹함이 주된 호소</td><td>고막 함몰, air-fluid level</td><td>청력저하, 자가음강조</td><td>pain보다 fullness dominant</td></tr><tr><td><strong>괴사성</strong><br><strong>외이염</strong></td><td>매우 심한 지속성 통증, 특히 야간 악화</td><td>외이도 육아조직, 심한 압통</td><td>당뇨, 면역저하, 안면마비</td><td>pain out of proportion</td></tr><tr><td><strong>Ramsay Hunt 증후군</strong></td><td>심한 이통 + burning pain</td><td>외이·귓바퀴 수포</td><td>안면신경 마비, 어지럼</td><td>vesicle + facial palsy</td></tr><tr><td><strong>턱관절 장애 (TMD)</strong></td><td>씹을 때 아픔, 턱 움직임 시 악화</td><td>TMJ 압통, clicking</td><td>이갈이, 턱 뻣뻣함</td><td>귀 진찰 정상</td></tr><tr><td><strong>치성 통증</strong></td><td>씹을 때 찌르는 통증, 편측</td><td>충치, 치주염, percussion pain</td><td>치통, 잇몸 부종</td><td>귀 진찰 정상</td></tr><tr><td><strong>편도염 /</strong><br><strong>인두염</strong></td><td>삼킬 때 귀까지 퍼지는 통증</td><td>인두 발적, 편도 비대</td><td>인후통, 발열</td><td>referred otalgia (설인신경)</td></tr><tr><td><strong>경추성 통증</strong></td><td>목 움직임에 따라 변함</td><td>cervical tenderness</td><td>목·어깨 통증</td><td>귀 진찰 정상</td></tr><tr><td><strong>두경부암</strong></td><td>지속적·편측·점진적 악화</td><td>초기 귀 진찰 정상 가능</td><td>체중감소, 흡연·음주, HPV 관련 위험, 연하통</td><td>정상 귀 + 지속 통증 = red flag (연령과 무관하게 의심 유지, 특히 ≥50세)</td></tr></tbody></table>
 
 ***
 
@@ -201,7 +201,7 @@ flowchart TD
 * 직접 시야 하에서 suction, dry mopping, 포셉/큐렛을 이용한 변연절제(debridement)를 우선 권장
   * 고막 천공 여부 불확실 시 irrigation은 피함
   * 과산화수소·온수 세척은 고막 확인 후 보조적으로만 고려
-  * 당뇨·면역 저하 환자에서는 외이도 세척(irrigation)을 피하고 직시하 흡인으로 청소 (NOE 유발 위험)
+  * 당뇨·면역저하 환자에서는 외이도 세척(irrigation)을 피하고 직시하 흡인으로 청소 (NOE 유발 위험)
 * 진균 감염에서는 외이도 청소가 치료의 중요한 부분이며, 잔재물·진균 덩어리가 있거나 약물 전달을 방해하면 직시하 흡인·건식 청소·변연절제(debridement)로 제거
 * Ear wick(심지) : 외이도가 심하게 부어 국소 약제 전달이 어려울 때 삽입
   * 압축 스펀지 심지(Merocel/Pope wick, hydroxylated polyvinyl acetate) 또는 거즈 심지 사용
@@ -237,11 +237,11 @@ flowchart TD
 * ibuprofen : 성인 경증·중등도 이통에서 [200](https://health.kr/drug/A11A0500A0097)\~[400 ㎎](https://www.health.kr/drug/A11A0500A0131), 1일 3\~4회 필요시 <mark style="color:blue;">\[부루펜]</mark>
   * 최소 유효 용량·최단기간 사용하며, 관절염 등의 고용량을 외이염의 통상 진통 용량으로 적용하지 않음
   * 금기 : 위장관 궤양·출혈 또는 그 병력, 심한 신장애·간장애·심부전·고혈압, 기관지천식 또는 그 병력
-  * 다른 NSAID 중복, 항응고제·저용량 aspirin 병용 및 탈수 시 신손상 위험도 평가(☞ [통증](../220_/001_-pain.md))
+  * 다른 NSAID 중복, 항응고제·저용량 aspirin 병용 및 탈수 시 콩팥손상 위험도 평가(☞ [통증](../220_/001_-pain.md))
 * acetaminophen 속방형 : 성인 500\~1,000 ㎎ q6h prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>. 일반 성인은 모든 함유 제품을 합산하여 1일 4,000 ㎎을 초과하지 않으며, 반복·장기 사용은 통상 3 g/d 이하를 보수적으로 권장(☞ [통증](../220_/001_-pain.md))
   * 서방형 650 ㎎은 1회 2정, 최소 8시간 간격, 24시간 최대 6정(3,900 ㎎) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀ER</mark>](https://health.kr/drug/2022020300026)<mark style="color:blue;">]</mark>. 통째로 삼키며, 하루 2\~3 g 이하로 제한해야 하는 환자에게 2정씩 tid 처방을 그대로 적용하지 않음
   * 소화성궤양, 심한 간장애·신장애·심장기능저하, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 복용 등 acetaminophen 제품 공통의 금기를 먼저 확인. 감량으로 금기가 해소되는 것으로 설명하지 않음
-  * 고령·쇠약·저체중·영양불량·지속적인 과음 등에서는 체중·위험요인·사용기간에 따라 감량하며, 고령만으로 일률적인 2 g/d 상한을 적용하지 않음. 간경변은 통상 2 g/d 이하로 제한하되 심한 간장애의 투여 금기와 구분(☞ [통증](../220_/001_-pain.md)). 다른 acetaminophen 함유 감기약·진통제와 중복 복용하지 않음
+  * 고령·쇠약·저체중·영양불량·지속적인 과음 등에서는 체중·위험요인·사용기간에 따라 감량하며, 고령만으로 일률적인 2 g/d 상한을 적용하지 않음. 간경변증은 통상 2 g/d 이하로 제한하되 심한 간장애의 투여 금기와 구분(☞ [통증](../220_/001_-pain.md)). 다른 acetaminophen 함유 감기약·진통제와 중복 복용하지 않음
 * 통증이 심한 경우 초기 2\~3일 규칙적으로 복용
 
 #### <mark style="color:$primary;">항히스타민제</mark>
@@ -331,13 +331,13 @@ flowchart TD
 
 * 염증이 외이 밖으로 확장 : 외이도 밖으로 퍼지는 발적·부종·압통 ± 발열·전신 증상
 * 국소 약물 전달이 불가능한 경우 : 심한 부종·협착이 있으면 먼저 청소·wick으로 약물 전달을 확보할 수 있는지 평가하고, 확보할 수 없을 때 적용
-* 당뇨병·면역 저하 : 전신 치료 필요성과 NOE 위험을 높이는 인자로, 혈당 조절·면역 저하 정도·감염 범위를 함께 평가
+* 당뇨병·면역저하 : 전신 치료 필요성과 NOE 위험을 높이는 인자로, 혈당 조절·면역저하 정도·감염 범위를 함께 평가
 
 **균 배양 검사 적응증**
 
 * 아래 경우에 고려
   * 재발·지속 또는 48\~72시간 치료 무반응
-  * 면역 저하자 (당뇨, HIV, 항암치료 중)
+  * 면역저하자 (당뇨, HIV, 항암치료 중)
   * Necrotizing OE 의심
   * 항생제 치료 실패 후 진균 OE 의심
 
@@ -427,21 +427,23 @@ flowchart TD
 > **처방례 1. 성인 세균성 OE - 중등증, 고막 정상 확인**
 >
 > ```
-> 세트락살플러스점이액 10 ㎖/병  4~6 drops q8h  × 7d
-> 타이레놀8시간이알서방정 650 ㎎/T  1회 2T q8h prn, 1일 최대 6T  × 3d
-> ※ 1회 2정, 최소 8시간 간격; 1일 총 3,900 ㎎. 해당 제품 금기에 해당하지 않는 성인의 단기 처방례
-> ※ 하루 2~3 g 이하 감량 대상에게 그대로 적용하지 않음; 필요하면 속방형 등으로 용량 개별화. 다른 acetaminophen 함유 제품 추가 금지
+> 세트락살플러스점이액 10 ㎖/병  4~6 drops  q8h × 7일
+> 타이레놀8시간이알서방정 650 ㎎/T  1회 2T  q8h  필요시, 1일 최대 6T × 3일
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">세트락살플러스점이액 0.3%/0.025%</mark>](https://health.kr/drug/A11AOOOOO7764) · [<mark style="color:blue;">타이레놀8시간이알서방정 650 ㎎</mark>](https://health.kr/drug/2022020300026)
+>
+> _✽1회 2정, 최소 8시간 간격; 1일 총 3,900 ㎎. 해당 제품 금기에 해당하지 않는 성인의 단기 처방례_
+>
+> _✽하루 2\~3 g 이하 감량 대상에게 그대로 적용하지 않음; 필요하면 속방형 등으로 용량 개별화. 다른 acetaminophen 함유 제품 추가 금지_
 >
 > _✽고막 천공이 없음을 확인한 후 투여(천공 시 안전성 미확립). 투여 전 약병을 손으로 1\~2분 따뜻하게 하고 흔들 것. 점이 후 약 30초 자세 유지; 개봉 후 30일이 지난 약은 사용하지 않음. 통증이 줄면 진통제는 필요시로 감량. 48\~72시간 내 호전 없으면 재내원_
 
 > **처방례 2. 성인 세균성 OE - 고막 확인 불가 또는 천공·고막튜브 의심**
 >
 > ```
-> 실로덱스점이현탁액 7.5 ㎖/병  4 drops bid  × 7d
-> 부루펜정 200 ㎎/T  1회 2T tid prn  × 3d
+> 실로덱스점이현탁액 7.5 ㎖/병  4 drops  bid × 7일
+> 부루펜정 200 ㎎/T  1회 2T  tid  필요시 × 3일
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">실로덱스점이현탁액 0.3%/0.1%</mark>](https://health.kr/drug/A11AOOOOO3520) · [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://health.kr/drug/A11A0500A0097)
@@ -458,12 +460,12 @@ flowchart TD
 >
 > _✽고막이 정상임을 확인하고, 의사가 필요한 잔재물 청소·변연절제(debridement) 후 클로트리마졸 크림을 외이도에 얇게 도포함. 추가 도포는 의사의 지시에 따르며, 고막 천공·확인 불가 환자에게 크림 자가 도포를 일반화하지 않음. 불필요한 국소 항생제 지속 사용은 중단하고, 1\~2주 후 재진하여 잔재물 재청소. 충분한 청소·국소 치료에도 지속되면 이비인후과 의뢰 및 배양을 고려함._
 >
-> _피부용 clotrimazole 크림을 외이도 내 진균증에 사용하는 것은 점이용 허가 제형과 구분되는 허가 외 사용임. 적응증·제형 차이를 설명하고 사용 근거를 기록함._
+> _✽피부용 clotrimazole 크림을 외이도 내 진균증에 사용하는 것은 점이용 허가 제형과 구분되는 허가 외 사용임. 적응증·제형 차이를 설명하고 사용 근거를 기록함._
 
 > **처방례 4. 성인 습진성 OE**
 >
 > ```
-> 데스오웬로션0.05% 120 ㎖/병  소량 bid  × 7d
+> 데스오웬로션0.05% 120 ㎖/병  소량  bid × 7일
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">데스오웬로션0.05%</mark>](https://health.kr/drug/A11ABBBBB1069)
@@ -473,15 +475,18 @@ flowchart TD
 > **처방례 5. 성인 외이염 - 외이 밖으로 염증 확장 (전신 항생제 필요)**
 >
 > ```
-> 에펙신이용액 5 ㎖/병  6~10 drops bid 이욕  × 7~10d
-> ※ 처방량은 실제 점적량·투여기간 및 양측 투여 여부에 따라 충분히 산정함.
-> 베아신정 500 ㎎/T  2T #2  × 7d
-> 타이레놀정 500 ㎎/T  1회 1T tid prn  × 3d
-> ※ tizanidine·agomelatine·ketoprofen·dexketoprofen·domperidone 전신제 병용 금기, 신기능 확인. duloxetine 복용 중이면 대안 검토(☞ 통증)
-> ※ acetaminophen은 제품별 금기와 다른 함유 약물 중복 확인; ciprofloxacin과 NSAID 병용 시 경련 위험에 주의
+> 에펙신이용액 5 ㎖/병  6~10 drops  bid 이욕 × 7~10일
+> 베아신정 500 ㎎/T  2T #2 × 7일
+> 타이레놀정 500 ㎎/T  1회 1T  tid  필요시 × 3일
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">에펙신이용액 0.3%</mark>](https://health.kr/drug/A11A0341A0014) · [<mark style="color:blue;">베아신정 500 ㎎</mark>](https://health.kr/drug/2016040100009) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://health.kr/drug/2021082400002)
+>
+> _✽처방량은 실제 점적량·투여기간 및 양측 투여 여부에 따라 충분히 산정함_
+>
+> _✽tizanidine·agomelatine·ketoprofen·dexketoprofen·domperidone 전신제 병용 금기, 신기능 확인. duloxetine 복용 중이면 대안 검토(☞ 통증)_
+>
+> _✽acetaminophen은 제품별 금기와 다른 함유 약물 중복 확인; ciprofloxacin과 NSAID 병용 시 경련 위험에 주의_
 >
 > _✽외이도 밖으로 퍼지는 발적·부종·압통 ± 발열·전신 증상이 있는 경우 해당. ciprofloxacin 단독으로 P. aeruginosa와 S. aureus 커버가 충분한지 감염 범위·위험요인에 따라 평가하고, 포도알균·연쇄구균성 연조직염이 우세하면 cephalexin 추가 또는 변경을 고려. 48\~72시간 내 호전 없으면 그 시점에 원인·복약 순응도·국소 약물 전달을 재평가하고 이비인후과 의뢰를 고려; 빠르게 진행하거나 NOE·심부 확장이 의심되면 즉시 의뢰 및 CT/MRI (단순 미합병 외이염에는 영상검사 불필요). 약물 안전성은_ [_통증_](../220_/001_-pain.md) _참조_
 
@@ -491,10 +496,11 @@ flowchart TD
 
 * **점이 방법** - 약병을 손으로 1\~2분 쥐어 체온 정도로 데움(차가우면 어지럼); 아픈 귀를 위로 하고 점이한 뒤 이주를 몇 차례 누르고 제품별 시간 동안 자세 유지(<mark style="color:blue;">\[에펙신]</mark> 약 10분, <mark style="color:blue;">\[실로덱스]</mark> 60초, <mark style="color:blue;">\[세트락살플러스]</mark> 약 30초); 가족이 넣어 주는 것이 더 정확함
 * **제품별 관리** - 실로덱스·세트락살플러스는 사용 직전 흔듦; 실로덱스는 치료 후 폐기, 세트락살플러스는 개봉 후 30일까지만 사용; 점이약을 눈에 넣지 않음
+* **외이도에 바르는 크림·로션** - 고막이 정상임을 확인한 뒤 사용; <mark style="color:blue;">\[카네스텐크림]</mark>은 진료 시 도포가 기본이며 임의로 추가 도포하지 않음; <mark style="color:blue;">\[데스오웬로션]</mark>은 흔든 뒤 얇게 도포하고 귀를 막지 않으며, 호전되면 중단
 * **고막 천공·고막튜브** - 사전 확인 필수; 겐타마이신·토브라마이신·네오마이신 등은 이독성으로 사용 금지; 오플록사신 단일제와 시프로플록사신/덱사메타손은 사용 가능, 다른 복합제는 고막 상태 확인 후 사용
 * **치료 기간** - 처방 횟수·기간 준수; 48\~72시간 내 통증이 줄기 시작해야 하며, 7일 후에도 증상이 남으면 재진하여 변경·연장 결정; 귀 심지를 넣었으면 24\~48시간 안에 재진
 * **acetaminophen** <mark style="color:blue;">\[타이레놀ER]</mark> - 650 ㎎ 2정씩 하루 3회면 총 3,900 ㎎이므로 하루 2\~3 g 이하 제한 대상에게는 적용하지 않음; 동일 성분 중복 확인, 서방정은 씹거나 부수지 않음
-* **진통제 처방 전 확인** - 위궤양, 심한 간·콩팥 질환, 천식 병력, 항우울제·다른 진통제 복용 여부; 금기에 해당하면 용량을 줄여서도 복용하지 않음
+* **진통제 처방 전 확인** - 소화성궤양, 심한 간·콩팥 질환, 천식 병력, 항우울제·다른 진통제 복용 여부; 금기에 해당하면 용량을 줄여서도 복용하지 않음
 * **경구 ciprofloxacin** - 티자니딘 <mark style="color:blue;">\[솝튼]</mark> 등 근이완제, 케토프로펜 함유 진통제·붙이는 약, 돔페리돈, 둘록세틴 복용 여부와 뇌전증·힘줄 질환 병력 확인
   * 제산제·철분·칼슘·아연을 먼저 복용했다면 최소 6시간 후, ciprofloxacin을 먼저 복용했다면 최소 4시간 후 상대 약 복용; 우유·요구르트·칼슘 강화 음료만으로 삼키지 않음(일반 식사는 가능)
   * 힘줄 통증·부종, 저림·감각 이상, 심한 설사는 중단하고 진료
@@ -589,4 +595,4 @@ flowchart TD
 * 통증이 얼굴·턱·목으로 퍼지거나 귀 앞뒤에 멍울이 만져지면 진료받으십시오.
 * 귀 주변 피부가 붉게 부어오르거나 열이 나면 당일 진료를 받으십시오.
 * 얼굴 한쪽이 처지거나 마비되는 느낌, 삼킴 곤란 또는 새로 쉰 목소리가 생기면 **즉시 응급실로 가십시오.**
-* 당뇨·면역 저하·65세 이상이거나 머리·목에 방사선 치료를 받은 분은 밤에 깰 정도로 귀가 아프거나 48\~72시간 치료해도 통증이 줄지 않으면 즉시 이비인후과 진료를 받으십시오(야간·휴일에는 응급실).
+* 당뇨·면역저하·65세 이상이거나 머리·목에 방사선 치료를 받은 분은 밤에 깰 정도로 귀가 아프거나 48\~72시간 치료해도 통증이 줄지 않으면 즉시 이비인후과 진료를 받으십시오(야간·휴일에는 응급실).

@@ -48,7 +48,7 @@
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
 * 항생제 점안 후 24\~48시간 또는 대증 치료 5\~7일 후에도 호전 없음
-* 면역 저하자의 경증 결막염(통증·시력저하·각막 소견이 있으면 당일 평가)
+* 면역저하자의 경증 결막염(통증·시력저하·각막 소견이 있으면 당일 평가)
 * 3주 이상 지속되는 결막염 또는 치료에 반응하지 않는 지속성 편측 결막염, 특히 고령자 `클라미디아 결막염` `눈꺼풀 피지선암` `물사마귀`
 
 ## <mark style="color:green;">알레르기 결막염 (Allergic Conjunctivitis)</mark> <a href="#allergic-conjunctivitis" id="allergic-conjunctivitis"></a>
@@ -582,7 +582,7 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 
 **Chlamydial conjunctivitis**
 
-* doxycycline (1차 선택) : 100 ㎎ bid ×7d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">독시사이클린</mark>](https://health.kr/drug/A11A2500A0389)<mark style="color:blue;">]</mark>
+* doxycycline (1차 선택) : 100 ㎎ bid ×7d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark>
   * 금기 : 임부·수유부, 12세 미만 소아, 신부전, 중증 간기능 이상, 중증 근육무력증, 레티노이드 제제(isotretinoin 등) 병용
 * azithromycin : 1 g 1회 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지스로맥스</mark>](https://health.kr/drug/A11AGGGGA5794)<mark style="color:blue;">]</mark> (대안; 임신부 1차)
 * levofloxacin : 500 ㎎ qd ×7d (대안)
@@ -604,9 +604,9 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 > **처방례 1. 알레르기 결막염**
 >
 > ```
-> 파타놀 점안액(0.1%) 5 ㎖/병  환측 1방울 bid (6~8시간 간격)
->     또는 파타데이 점안액(0.2%) 3 ㎖/병  1방울 qd
-> 지르텍 10 ㎎/T  1T qd 저녁 (알레르기비염 동반 등 경구 치료 필요시 선택적 추가)
+> 파타놀 점안액(0.1%) 5 ㎖/병  환측 1방울  bid  (6~8시간 간격)
+> 또는 파타데이 점안액(0.2%) 3 ㎖/병  1방울  qd
+> 지르텍정 10 ㎎/T  1T  qd 저녁 (알레르기비염 동반 등 경구 치료 필요시 선택적 추가)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">파타놀점안액 0.1%</mark>](https://health.kr/drug/A11ADDDDD0694) · [<mark style="color:blue;">파타데이점안액 0.2%</mark>](https://health.kr/drug/A11AKP08G0734) · [<mark style="color:blue;">지르텍정 10 ㎎</mark>](https://health.kr/drug/A11ABBBBB2527)
@@ -616,7 +616,7 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 > **처방례 1-1. 안과적 평가 후 중증 또는 1차 치료 반응 불충분 시**
 >
 > ```
-> 오큐메토론 점안액(0.1%) 5 ㎖/병  1방울 qid (단기; 2일 내 재평가, 이후 기간·감량은 안과 지시)
+> 오큐메토론 점안액(0.1%) 5 ㎖/병  1방울  qid  (단기; 2일 내 재평가, 이후 기간·감량은 안과 지시)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">오큐메토론점안액 0.1%</mark>](https://health.kr/drug/A11ABBBBB0296)
@@ -640,7 +640,7 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 > **처방례 3. 세균 결막염**
 >
 > ```
-> 토브라 점안액(0.3%) 5 ㎖/병  환측 1~2방울 4시간마다 ×5~7일
+> 토브라 점안액(0.3%) 5 ㎖/병  환측 1~2방울 4시간마다 × 5~7일
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">토브라점안액 0.3%</mark>](https://health.kr/drug/A11A0430A0270)
@@ -651,10 +651,10 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 > **처방례 4. 클라미디아 결막염 (경구)**
 >
 > ```
-> 독시사이클린정 100 ㎎/T  1T bid ×7d
+> 모노신정 100 ㎎/T  1T  bid × 7일
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">독시사이클린정 100 ㎎</mark>](https://health.kr/drug/A11A2500A0389)
+> 약제 정보: [<mark style="color:blue;">모노신정 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042)
 >
 > _✽대안: azithromycin 1 g 1회(임신부 1차) 또는 levofloxacin 500 ㎎ qd ×7d. 치료 후 약 3개월에 재감염 확인을 위한 STI 재검사(생식기 등 NAAT) 권고. 비임신 성인은 순응도 문제·지속 증상·재감염 의심 시 test-of-cure를 고려하며, 임신부는 치료 4주 후 test-of-cure. 최근 60일 이내 성 파트너 평가·치료 필요_
 
@@ -662,10 +662,10 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 >
 > ```
 > 트리악손주사 1 g(바이알, Type I)  IM × 1회
->     클라미디아 배제 안 되면: 독시사이클린정 100 ㎎/T  1T bid ×7d 병용
+>    클라미디아 배제 안 되면: 모노신정 100 ㎎/T  1T  bid × 7일 병용
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">트리악손주사 1 g(Type I 바이알)</mark>](https://health.kr/drug/2019102200040) · [<mark style="color:blue;">독시사이클린정 100 ㎎</mark>](https://health.kr/drug/A11A2500A0389)
+> 약제 정보: [<mark style="color:blue;">트리악손주사 1 g(Type I 바이알)</mark>](https://health.kr/drug/2019102200040) · [<mark style="color:blue;">모노신정 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042)
 >
 > _✽즉시 안과 의뢰 및 감염내과/STI 전문가 협의. 가능하면 치료 전 결막 검체 Gram 염색·배양·감수성검사를 시행하되 치료를 지연하지 않음. 생리식염수 1회 세척을 고려하며, 이후 분비물 관리와 추가 세척은 안과 판단에 따름. 결막 NAAT는 검사실에서 검증된 경우 사용하고 소변·질/자궁경부 또는 노출 부위 임균·클라미디아 NAAT를 함께 시행. HIV·매독 등 동반 STI 검사 및 최근 60일 이내 성 파트너 평가·치료. 임신부에서 클라미디아가 배제되지 않으면 doxycycline 대신 azithromycin 1 g 1회 사용. Type I 1 g 바이알은 제품 설명서에 따라 1% lidocaine 3.5 ㎖로 용해하여 깊게 근육주사하고, lidocaine으로 조제한 액은 정맥주사하지 않음(국소마취제 과민·금기 확인). Type II(트랜스퍼 장치 장착)는 점적 정맥주사용이므로 IM 처방에 사용하지 않음_
 
@@ -710,7 +710,8 @@ ARIA-EAACI 2024\~2025 개정 지침 <mark style="color:$info;">\[ARIA-EAACI 2026
 * **스테로이드 점안제** - 임의 연장·남은 약 재사용 금지, 중단·감량은 처방 지시에 따름; 단기 사용에도 안압 상승 가능, 장기·반복 사용 시 백내장 위험; 통증·시력 저하 시 중단하고 즉시 내원
 * **콘택트렌즈** - 점안 후에도 재착용하지 않음; 증상 소실 및 치료 종료 후, 필요하면 안과 확인 후 재개
 * **cetirizine** <mark style="color:blue;">\[지르텍]</mark> - 졸리면 운전·기계 조작을 피하고, 음주·진정제 병용 금지; 신기능에 따라 감량 또는 금기
-* **doxycycline** - 충분한 물로 복용하고 30분 이상 눕지 않음; 철분·칼슘·마그네슘 보충제 및 제산제와 동시 복용 금지; 광과민 주의
+* **doxycycline** <mark style="color:blue;">\[모노신]</mark> - 충분한 물로 복용하고 30분 이상 눕지 않음; 철분·칼슘·마그네슘 보충제 및 제산제와 동시 복용 금지; 광과민 주의
+  * 임신·수유 중, 12세 미만, 신부전, 중증 간기능 이상, 중증근무력증, 레티노이드 제제 복용 중에는 투여하지 않음
 * **경구 항생제 이상반응** - 입술·혀·목 부종이나 호흡곤란 시 두드러기가 없어도 중단하고 119; 물집·피부 벗겨짐·점막 미란 시 중단하고 즉시 응급실; 발진만 있으면 중단하고 당일 상의
 * **클라미디아·임균 감염** - 점안제만으로 치료되지 않음; 성 파트너도 평가·치료; 단회 치료 후 7일 또는 7일 요법 완료 및 증상 소실까지, 파트너도 치료를 마칠 때까지 성접촉 금지
 * **전파 예방** - 손 위생, 수건·베개·눈 화장품 공유 금지; 유행각결막염은 발병 후 약 2주간 전염력이 강하므로 다중이용시설과 밀접접촉을 피하고, 등교·출근 시점은 증상과 해당 기관 규정에 따라 결정
