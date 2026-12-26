@@ -105,7 +105,7 @@
 
 #### <mark style="color:$primary;">질환별 감별표</mark>
 
-<table data-search="false"><thead><tr><th width="130">질환</th><th>시사하는 소견</th><th>비고</th></tr></thead><tbody><tr><td><strong>폐렴</strong></td><td>빈맥(≥100/분), 빈호흡(≥24/분), 체온 ≥38℃ 중 하나 또는 국소 폐음 이상</td><td>흉부 X선 고려</td></tr><tr><td><strong>COVID-19</strong><br><strong>·인플루엔자</strong></td><td>급성 발열·근육통·인후통, 유행 또는 노출력</td><td>결과가 치료·감염 관리에 영향을 주면 항원검사 또는 PCR</td></tr><tr><td><strong>백일해</strong></td><td>발작성 기침, 흡기성 whoop, 기침 후 구토, 환자 접촉력</td><td>기침 2주 미만도 가능; 시기별 PCR·배양</td></tr><tr><td><strong>천식</strong></td><td>반복 기침·wheezing, 운동/알레르겐 유발, 기관지확장제 반응</td><td>안정 후 폐기능 검사 등으로 확인</td></tr><tr><td><strong>감기(URI)</strong></td><td>콧물·코막힘·재채기 등 코 증상 우세, 기침 경미</td><td>상기도 증상 우세</td></tr><tr><td><strong>COPD 악화</strong></td><td>기저 COPD, 호흡곤란·기침·객담이 평소보다 악화</td><td>폐렴·심부전·폐색전증 등 감별</td></tr><tr><td><strong>GERD</strong></td><td>식후·야간 기침, 속쓰림, 목이물감</td><td>동반 증상과 전체 임상상에 따라 평가</td></tr><tr><td><strong>약제 유발 기침</strong></td><td>ACEI 복용력; 투여 시작 후 수시간~수개월 뒤 발생할 수 있음</td><td>대체 약제 검토; 중단 후 경과 관찰</td></tr><tr><td><strong>결핵</strong></td><td>원인 불명 또는 호전 없는 2주 이상 기침, 접촉력·발한·체중 감소·혈담; 고위험군은 기간과 무관하게 평가</td><td>흉부 X선, 객담 항산균 도말·배양·핵산증폭검사</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="130">질환</th><th>시사하는 소견</th><th>비고</th></tr></thead><tbody><tr><td><strong>폐렴</strong></td><td>빈맥(≥100/분), 빈호흡(≥24/분), 체온 ≥38℃ 중 하나 또는 국소 폐음 이상</td><td>흉부 X선 고려</td></tr><tr><td><strong>COVID-19</strong><br><strong>·인플루엔자</strong></td><td>급성 발열·근육통·인후통, 유행 또는 노출력</td><td>결과가 치료·감염 관리에 영향을 주면 항원검사 또는 PCR</td></tr><tr><td><strong>백일해</strong></td><td>발작성 기침, 흡기성 whoop, 기침 후 구토, 환자 접촉력</td><td>기침 2주 미만도 가능; 시기별 PCR·배양</td></tr><tr><td><strong>천식</strong></td><td>반복 기침·wheezing, 운동/알레르겐 유발, 기관지확장제 반응</td><td>안정 후 폐기능 검사 등으로 확인</td></tr><tr><td><strong>감기(URI)</strong></td><td>콧물·코막힘·재채기 등 코 증상 우세, 기침 경미</td><td>상기도 증상 우세</td></tr><tr><td><strong>COPD 악화</strong></td><td>기저 COPD, 호흡곤란·기침·객담이 평소보다 악화</td><td>폐렴·심부전·폐색전증 등 감별</td></tr><tr><td><strong>GERD</strong></td><td>식후·야간 기침, 가슴쓰림, 목이물감</td><td>동반 증상과 전체 임상상에 따라 평가</td></tr><tr><td><strong>약제 유발 기침</strong></td><td>ACEI 복용력; 투여 시작 후 수시간~수개월 뒤 발생할 수 있음</td><td>대체 약제 검토; 중단 후 경과 관찰</td></tr><tr><td><strong>결핵</strong></td><td>원인 불명 또는 호전 없는 2주 이상 기침, 접촉력·발한·체중 감소·혈담; 고위험군은 기간과 무관하게 평가</td><td>흉부 X선, 객담 항산균 도말·배양·핵산증폭검사</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">질환별 임상 소견</mark>
 
@@ -204,7 +204,7 @@ flowchart TD
   * 복합 성분(acetaminophen·pseudoephedrine·chlorpheniramine 등)과 총용량을 확인 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀콜드에스</mark>](https://www.health.kr/drug/2021101800010)<mark style="color:blue;">]</mark>, <mark style="color:blue;">\[</mark>[<mark style="color:blue;">코푸시럽에스</mark>](https://www.health.kr/drug/A11A0450A0177)<mark style="color:blue;">]</mark> (코푸시럽에스는 코푸시럽과 성분이 다름)
 * levodropropizine : 60 ㎎ tid(적어도 6시간 간격; 어지럼·졸림 가능) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">드로피진</mark>](https://www.health.kr/drug/A11APPPPP1126)<mark style="color:blue;">]</mark>
   * 허가 적응증 : 급·만성기관지염에서의 기침
-  * 주요 금기 : 기관지 점액 분비 증가·점액섬모기능이상, 중증 간장애. 중증 심부전·신장부전 및 고령자는 신중 투여
+  * 주요 금기 : 기관지 점액 분비 증가·점액섬모기능 이상, 중증 간장애, 임부·수유부. 중증 심부전·신장부전 및 고령자는 신중 투여
 * codeine·dihydrocodeine 함유 진해제 : 급성 기관지염에서 routine 사용을 권고하지 않음 - 효과 근거가 약하고 호흡 억제(특히 고령자)·변비·남용 우려. 심한 기침으로 수면이 어려울 때 성인에서 단기간 제한적으로 사용
   * 제품 예 : <mark style="color:blue;">\[</mark>[<mark style="color:blue;">코데닝</mark>](https://www.health.kr/drug/A11ABBBBB1574)<mark style="color:blue;">]</mark>, <mark style="color:blue;">\[</mark>[<mark style="color:blue;">코대원포르테시럽</mark>](https://www.health.kr/drug/2019110600026)<mark style="color:blue;">]</mark> - 모두 dihydrocodeine 함유 복합제임
   * 두 제품 모두 methylephedrine·chlorpheniramine도 함유하므로 고혈압·심혈관질환·갑상선질환·당뇨병 환자와 고령자에는 신중 투여
@@ -224,7 +224,7 @@ flowchart TD
   * COPD 악화 예방 연구의 고용량을 단순 급성 기관지염에 적용하지 않음. 위·십이지장궤양 환자에는 금기
 * erdosteine : 300 ㎎ bid\~tid; 경증\~중등도 간장애에서 1일 300 ㎎ 상한 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">엘도스</mark>](https://www.health.kr/drug/A11A0431A0054)<mark style="color:blue;">]</mark>
   * 급성 호흡기질환에서 연속 10일 이상 투여하지 않음
-  * 금기 : 간경변·중증 간장애·CrCl ＜25 ㎖/min·소화성궤양
+  * 금기 : 간경변증·중증 간장애·CrCl ＜25 ㎖/min·소화성궤양
 * 진해제와 점액 용해제 모두 효과 근거가 제한적이므로 일률적으로 함께 처방하지 않음
 
 ### <mark style="color:orange;">코 울혈 제거제</mark>
@@ -233,7 +233,7 @@ flowchart TD
 * 비내 제제 : phenylephrine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">시네프린나잘</mark>](https://www.health.kr/drug/2011040500003)<mark style="color:blue;">]</mark>, xylometazoline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오트리빈멘톨분무제</mark>](https://www.health.kr/drug/A11ALLLLL0153)<mark style="color:blue;">]</mark> (연속 3일 이내 원칙, 길어도 5일을 넘기지 않음)
 * pseudoephedrine : 60 ㎎/T ½\~1T tid\~qid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">슈다페드</mark>](https://www.health.kr/drug/A11A0500A0112)<mark style="color:blue;">]</mark>
   * 성인 최대 240 ㎎/d; 복합 감기약과 pseudoephedrine 단일제 중복 복용 시 과량 투여 주의
-  * 금기 : 고혈압 포함 심혈관질환, 갑상선기능항진증·당뇨병·중증 신장애·폐쇄각녹내장·크롬친화세포종; MAO 억제제 복용 중·중단 후 2주 이내 및 다른 교감신경흥분제·β차단제 병용. 전립선비대·방광 기능 이상 등은 신중 투여
+  * 금기 : 고혈압 포함 심혈관질환, 갑상선기능항진증·당뇨병·중증 신장애·폐쇄각녹내장·갈색세포종; MAO 억제제 복용 중·중단 후 2주 이내 및 다른 교감신경흥분제·β-차단제 병용. 전립선비대·방광 기능 이상 등은 신중 투여
 
 ### <mark style="color:orange;">기관지확장제 (β2-agonist)</mark>
 
@@ -324,18 +324,18 @@ _Mycoplasma pneumonia&#x65;_&#xC758; 국내 macrolide 내성은 주로 소아 �
 > **처방례 1. 바이러스성 기관지염 - 기침·발열 동반, 경증**
 >
 > ```
-> 드로피진 60 ㎎/T  필요시 1T  (tid, 적어도 6시간 간격)
-> 타이레놀 500 ㎎/T  필요시 1~2T  (q6~8h prn)
+> 드로피진정 60 ㎎/T  1T  tid(최소 6시간 간격)  필요시
+> 타이레놀정 500 ㎎/T  1~2T  q6~8h  필요시
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">드로피진 60 ㎎</mark>](https://www.health.kr/drug/A11APPPPP1126) · [<mark style="color:blue;">타이레놀 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
+> 약제 정보: [<mark style="color:blue;">드로피진정 60 ㎎</mark>](https://www.health.kr/drug/A11APPPPP1126) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
 > _✽ 바이러스성 기관지염 1차 치료 : 항생제 없이 필요한 경우에만 단기 대증 치료. 기침이 평균 3주 지속될 수 있음을 사전 설명. 점액 용해제는 routine으로 추가하지 않음. 진해제는 기침으로 수면·일상에 지장이 있을 때에만 단기간 처방함._
 
 > **처방례 2. 기관지 경련·wheezing 동반 (objective bronchospasm 확인 시)**
 >
 > ```
-> 벤토린 에보할러 100 ㎍/puff  필요시 1~2 puff  (q4~6h prn, 24시간 최대 8 puff)
+> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  q4~6h  필요시  (24시간 총 8 puffs 이내)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
@@ -345,11 +345,11 @@ _Mycoplasma pneumonia&#x65;_&#xC758; 국내 macrolide 내성은 주로 소아 �
 > **처방례 3. 백일해 확진 또는 강력 의심 - 성인**
 >
 > ```
-> 지스로맥스 250 ㎎/T  2T  qd  (1일차)
-> 지스로맥스 250 ㎎/T  1T  qd  (2~5일차)
+> 지스로맥스정 250 ㎎/T  2T  qd  (1일차)
+> 지스로맥스정 250 ㎎/T  1T  qd  (2~5일차)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">지스로맥스 250 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5794)
+> 약제 정보: [<mark style="color:blue;">지스로맥스정 250 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5794)
 >
 > _✽ 통상 성인은 기침 시작 3주 이내 치료를 고려하며, 첫 1\~2주 치료는 증상 중증도를 줄일 수 있음. 유효 항생제 치료 시작 후 5일까지 등교·출근 제한 등 격리하고 밀접 접촉자 중 예방요법 대상을 평가. 제2급 감염병으로 신고._
 
@@ -359,7 +359,7 @@ _Mycoplasma pneumonia&#x65;_&#xC758; 국내 macrolide 내성은 주로 소아 �
 
 * **항생제를 처방하지 않은 경우** - 바이러스가 원인으로 판단되어 항생제가 효과 없음을 설명; 기침은 평균 약 3주 지속되고 더 길어질 수 있으며, 처방약은 증상 완화 목적
 * **acetaminophen** <mark style="color:blue;">\[타이레놀]</mark> - 필요할 때만 복용, 하루 최대 4,000 ㎎(500 ㎎ 8정); 감기약·복합 진통제와 성분 중복 확인; 소화성궤양, 심한 간·신장질환, aspirin 천식, TCA·바르비탈계 약물 복용, 음주 여부 확인
-* **levodropropizine** <mark style="color:blue;">\[드로피진]</mark> - 기침이 수면·일상에 지장을 줄 때만 단기간 복용, 최소 6시간 간격; 어지럼·졸림 가능; 임신·임신 가능성·수유·심한 간질환 확인; 처방 기간 후에도 심하면 임의로 연장하지 말고 재진
+* **levodropropizine** <mark style="color:blue;">\[드로피진]</mark> - 마른기침이 수면·일상을 방해할 때만 단기간 복용, 최소 6시간 간격; 어지럼·졸림 가능, 음주·운전 주의; 기관지 점액 분비 증가, 점액섬모기능 이상, 임신·수유, 중증 간장애는 금기; 처방 기간 후에도 심하면 임의로 연장하지 말고 재진
 * **salbutamol** <mark style="color:blue;">\[벤토린 에보할러]</mark> - 천명·기도 폐쇄가 확인된 경우에만 사용(단순 기침에는 사용하지 않음); 사용법을 직접 시연하고 고령자·흡입이 서툰 환자는 spacer 사용 (☞ [사용법](#medication-guide)); 24시간 최대 8회 분무(8 puffs), 더 자주 필요하거나 효과가 짧아지면 바로 재진; 손 떨림·빈맥이 흔하고 심계항진도 나타날 수 있음
 * **항생제를 처방한 경우** - 처방 기간 완료, 위장 불편 시 음식과 함께; 신기능 저하 시 용량 조절 필요 여부 확인; macrolide는 심장질환·QT 연장 위험과 병용 약물 확인; 심한 설사·두드러기·발진은 중단하고 진료; 입술·혀·목 부종, 호흡곤란, 빠르게 진행하는 발진·물집은 중단하고 119·응급실
 * **백일해** - 항생제 시작 후 5일까지 등교·출근 제한, 영아·임신부 접촉 회피; 적절히 치료해도 기침은 수 주간 지속될 수 있음

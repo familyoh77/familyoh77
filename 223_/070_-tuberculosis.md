@@ -157,7 +157,7 @@ graph TD
 
 ***
 
-### <mark style="color:orange;">영상 검사</mark>
+### <mark style="color:orange;">영상검사</mark>
 
 * 흉부 X선 : 정상 면역 시 주로 상엽, 면역저하 시 하엽 침범; 고령자에서는 하엽 또는 비전형적 폐렴 양상으로 나타날 수 있음
   * 환자의 \~⅓에서 비전형적 소견을 보임; 흉부 X선 단독으로 결핵 유무를 판단하지 않음
@@ -377,7 +377,7 @@ graph TD
 * 역설적 반응 : 치료 도중(흔히 치료 시작 후 수주\~3개월 사이) 치료 실패 없이 면역 반응 증가로 임상 증상 및 영상 소견이 일시적으로 악화되는 현상(고열, 림프절염 발생/악화, CNS 병변 악화, 폐결핵 병변 악화, 흉수 증가)
   * 항결핵제를 적절히 복용 중이며 객담 검사 음성이고 다른 질환의 가능성이 거의 없으면 기존 치료를 유지
 * 치료 종결 시점에 결핵 후 폐 질환에 대하여 평가
-  * 호흡곤란이 있거나 영상 검사에서 유의미한 후유증이 관찰되면 치료 종결 시점 혹은 종결 후 6개월 이내에 폐기능 검사 권고
+  * 호흡곤란이 있거나 영상검사에서 유의미한 후유증이 관찰되면 치료 종결 시점 혹은 종결 후 6개월 이내에 폐기능 검사 권고
 
 #### <mark style="color:$primary;">초치료 결과 분류</mark>
 
@@ -810,59 +810,59 @@ graph TD
 > **처방례 1. 활동성 폐결핵 초치료 - 집중 치료기 (체중 60 ㎏ 성인의 예)**
 >
 > ```
-> 유한짓 100 ㎎/T              3T qd 공복
-> 리포덱스 600 ㎎/T            1T qd 공복
-> 피라진아미드 500 ㎎/T        3T qd 공복 또는 식후
-> 마이암부톨 제피 400 ㎎/T     3T qd 공복 또는 식후
-> 피리독신 50 ㎎/T             1T qd
+> 유한짓정 100 ㎎/T  3T  qd 공복
+> 리포덱스정 600 ㎎/T  1T  qd 공복
+> 유한피라진아미드정 500 ㎎/T  3T  qd 공복 또는 식후
+> 마이암부톨제피정 400 ㎎/T  3T  qd 공복 또는 식후
+> 신일피리독신정 50 ㎎/T  1T  qd
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">유한짓 100 ㎎</mark>](https://www.health.kr/drug/A11A0450A0093) · [<mark style="color:blue;">리포덱스 600 ㎎</mark>](https://www.health.kr/drug/A11A0120A0400) · [<mark style="color:blue;">피라진아미드 500 ㎎</mark>](https://www.health.kr/drug/A11A0450A0295) · [<mark style="color:blue;">마이암부톨 제피 400 ㎎</mark>](https://www.health.kr/drug/A11A0450A0151) · [<mark style="color:blue;">피리독신 50 ㎎</mark>](https://www.health.kr/drug/A11A2070B0077)
+> 약제 정보: [<mark style="color:blue;">유한짓정 100 ㎎</mark>](https://www.health.kr/drug/A11A0450A0093) · [<mark style="color:blue;">리포덱스정 600 ㎎</mark>](https://www.health.kr/drug/A11A0120A0400) · [<mark style="color:blue;">유한피라진아미드정 500 ㎎</mark>](https://www.health.kr/drug/A11A0450A0295) · [<mark style="color:blue;">마이암부톨제피정 400 ㎎</mark>](https://www.health.kr/drug/A11A0450A0151) · [<mark style="color:blue;">신일피리독신정 50 ㎎</mark>](https://www.health.kr/drug/A11A2070B0077)
 >
 > _✽ 2개월 집중 치료기(4제 요법). 체중 60 ㎏ 기준(EMB 20 ㎎/㎏, PZA 25 ㎎/㎏). 진단·치료 시 24시간 이내 관할 보건소에 신고하며, 신고를 기다리느라 치료를 지연하지 않음. 약제감수성검사 결과에 따라 처방 조정. PZA·EMB는 공복이 어려우면 식후로 변경 가능. pyridoxine은 임신·영양실조·알코올 남용·고령·당뇨병·만성콩팥병 등 말초신경염 위험군에서 병용._
 
 > **처방례 2. 활동성 폐결핵 초치료 - 유지 치료기 (체중 60 ㎏, 약제감수성 확인 후)**
 >
 > ```
-> 유한짓 100 ㎎/T              3T qd 공복
-> 리포덱스 600 ㎎/T            1T qd 공복
-> 피리독신 50 ㎎/T             1T qd
+> 유한짓정 100 ㎎/T  3T  qd 공복
+> 리포덱스정 600 ㎎/T  1T  qd 공복
+> 신일피리독신정 50 ㎎/T  1T  qd
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">유한짓 100 ㎎</mark>](https://www.health.kr/drug/A11A0450A0093) · [<mark style="color:blue;">리포덱스 600 ㎎</mark>](https://www.health.kr/drug/A11A0120A0400) · [<mark style="color:blue;">피리독신 50 ㎎</mark>](https://www.health.kr/drug/A11A2070B0077)
+> 약제 정보: [<mark style="color:blue;">유한짓정 100 ㎎</mark>](https://www.health.kr/drug/A11A0450A0093) · [<mark style="color:blue;">리포덱스정 600 ㎎</mark>](https://www.health.kr/drug/A11A0120A0400) · [<mark style="color:blue;">신일피리독신정 50 ㎎</mark>](https://www.health.kr/drug/A11A2070B0077)
 >
 > _✽ 체중 60 ㎏ 성인의 예시. INH·RIF 감수성이 확인되어 EMB를 제외한 4개월 HR 유지기 처방임. 감수성이 아직 확인되지 않았다면 EMB를 유지하며, 고정용량복합제는 체중별 목표 용량에 맞추어 선택함. pyridoxine은 말초신경염 위험군에서 병용._
 
 > **처방례 3. 잠복결핵감염 (LTBI) 치료 - 4R 요법 (표준)**
 >
 > ```
-> (체중 ≥50 ㎏) 리포덱스 600 ㎎/T     1T qd 공복
-> (체중 ＜50 ㎏) 리포덱스 450 ㎎/T     1T qd 공복
+> (체중 ≥50 ㎏) 리포덱스정 600 ㎎/T  1T  qd 공복
+> (체중 ＜50 ㎏) 리포덱스정 450 ㎎/T  1T  qd 공복
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">리포덱스 600 ㎎</mark>](https://www.health.kr/drug/A11A0120A0400) · [<mark style="color:blue;">리포덱스 450 ㎎</mark>](https://www.health.kr/drug/A11A0120A0399)
+> 약제 정보: [<mark style="color:blue;">리포덱스정 600 ㎎</mark>](https://www.health.kr/drug/A11A0120A0400) · [<mark style="color:blue;">리포덱스정 450 ㎎</mark>](https://www.health.kr/drug/A11A0120A0399)
 >
 > _✽ 총 4개월(120회)을 160일 이내 완료. 기저 간기능 검사 후 시작하며 활동성 결핵 배제가 필수. 소변·땀의 오렌지색 변색을 미리 설명하고 경구 피임약 등 약물상호작용을 확인._
 
 > **처방례 4. 잠복결핵감염 (LTBI) 치료 - 3HR 요법 (체중 60 ㎏ 성인의 예)**
 >
 > ```
-> 유한짓 100 ㎎/T              3T qd 공복
-> 리포덱스 600 ㎎/T            1T qd 공복   (체중 ≥50 ㎏)
+> 유한짓정 100 ㎎/T  3T  qd 공복
+> 리포덱스정 600 ㎎/T  1T  qd 공복  (체중 ≥50 ㎏)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">유한짓 100 ㎎</mark>](https://www.health.kr/drug/A11A0450A0093) · [<mark style="color:blue;">리포덱스 600 ㎎</mark>](https://www.health.kr/drug/A11A0120A0400)
+> 약제 정보: [<mark style="color:blue;">유한짓정 100 ㎎</mark>](https://www.health.kr/drug/A11A0450A0093) · [<mark style="color:blue;">리포덱스정 600 ㎎</mark>](https://www.health.kr/drug/A11A0120A0400)
 >
 > _✽ 총 3개월(90회)을 4개월 이내 완료. 활동성 결핵 배제와 기저 간기능 검사 후 시작. 체중이 다르면 INH 5 ㎎/㎏/d(최대 300 ㎎)와 RIF 체중별 용량을 확인하여 조정하고, RIF 약물상호작용을 확인. INH 말초신경염 위험군에서는 pyridoxine 25\~50 ㎎/d 병용._
 
 > **처방례 5. 잠복결핵감염 (LTBI) 치료 - 9H 요법 (체중 60 ㎏, RIF 사용 불가 시)**
 >
 > ```
-> 유한짓 100 ㎎/T              3T qd 공복
-> 피리독신 50 ㎎/T             1T qd
+> 유한짓정 100 ㎎/T  3T  qd 공복
+> 신일피리독신정 50 ㎎/T  1T  qd
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">유한짓 100 ㎎</mark>](https://www.health.kr/drug/A11A0450A0093) · [<mark style="color:blue;">피리독신 50 ㎎</mark>](https://www.health.kr/drug/A11A2070B0077)
+> 약제 정보: [<mark style="color:blue;">유한짓정 100 ㎎</mark>](https://www.health.kr/drug/A11A0450A0093) · [<mark style="color:blue;">신일피리독신정 50 ㎎</mark>](https://www.health.kr/drug/A11A2070B0077)
 >
 > _✽ 총 9개월 투여 (12개월 내 완료). 체중이 다르면 INH 5 ㎎/㎏/d(최대 300 ㎎)를 확인하여 조정. RIF와 상호작용이 중요한 약제(일부 항레트로바이러스제, DOAC, 이식 면역억제제 등)를 복용하여 rifamycin 단기요법을 쓰기 어려운 환자에서 선택. 간독성 위험군(만성 간질환, 알코올 남용, 고령)에서는 매달 간기능 검사 시행. pyridoxine은 말초신경염 위험군에서 병용._
 
@@ -874,6 +874,7 @@ graph TD
 * **복용 시점** - INH·RIF는 식사 1시간 전 또는 식후 2시간에 공복 복용; RIF는 1일 총용량을 한꺼번에 복용하고 나누지 않음; 위장 장애가 심하면 간독성을 먼저 평가한 뒤 복용 시간 조정
 * **복용 누락** - 다음에 두 배로 복용하지 않음; 누락 횟수와 마지막 복용일을 알리고 재개 방법 확인
 * **간독성** - 황달·짙은 소변·극심한 피로는 즉시 내원, 기준에 해당하는 간손상은 간독성 약제를 즉시 보류; 치료 기간 중 금주
+* **PZA** <mark style="color:blue;">\[피라진아미드]</mark> - 투여 전 고요산혈증(허가상 금기)·통풍 병력(신중 투여) 확인; 치료 중 무증상 요산 상승은 흔하며 임의로 약을 중단하지 않음; 갑작스러운 관절 통증·부종이 발생하면 즉시 연락하여 투여 지속 여부 평가
 * **EMB 시신경병증** - 시력 저하·색각 변화는 EMB를 즉시 중단하고 당일 안과 평가
 * **중증 피부 반응** - 전신 발진·점막 침범은 즉시 내원; 호흡곤란, 물집·피부 벗겨짐이 동반되면 즉시 응급실
 * **RIF 상호작용** - 처방약·일반약·건강기능식품 모두 확인; 호르몬 피임제(추가 또는 대체 피임법 상의)·항응고제·이식 면역억제제·스테로이드·theophylline·<mark style="color:blue;">\[팍스로비드]</mark> 등 새 약의 시작·중단 전 확인

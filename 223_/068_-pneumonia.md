@@ -94,7 +94,7 @@
 
 ## <mark style="color:green;">진단</mark>
 
-* 임상 소견 또는 영상 검사만으로 폐렴의 바이러스와 세균 원인을 구별하는 것은 어려움
+* 임상 소견 또는 영상검사만으로 폐렴의 바이러스와 세균 원인을 구별하는 것은 어려움
 * 경험적 항생제 치료가 효과적이기 때문에 외래에서의 CAP 원인균 감별을 위한 일률적인 실험실 검사는 권고하지 않음
 
 #### <mark style="color:$primary;">Diehr Rule - 성인 폐렴의 임상 진단 Tool</mark>
@@ -109,14 +109,14 @@
 
 <table><thead><tr><th width="300">주 기준 (Major criteria)</th><th>부 기준 (Minor criteria)</th></tr></thead><tbody><tr><td>• Vasopressor가 필요한 septic shock<br>• 침습적 mechanical ventilation이 필요한 호흡부전</td><td>• 호흡수 ≥30/분<br>• PaO₂/FiO₂ ratio ≤250<br>• Multilobar infiltrates<br>• Confusion/disorientation<br>• 요독증 (BUN ≥20 ㎎/㎗)<br>• Leukopenia (WBC ＜4,000/㎕, 항암 치료 등이 아닌 감염으로 인한 경우)<br>• Thrombocytopenia (PLT ＜100,000/㎕)<br>• Hypothermia (중심 체온 ＜36℃)<br>• 적극적인 수분 공급이 필요한 저혈압</td></tr></tbody></table>
 
-### <mark style="color:orange;">영상 검사</mark>
+### <mark style="color:orange;">영상검사</mark>
 
 * 흉부 X선 : 병력·진찰 소견만으로 폐렴을 확진하거나 배제하기 어려우므로 폐렴이 의심되면 가능한 경우 흉부 X선 촬영을 권장; 특히 진단이 불확실하거나, vital sign 이상이 있거나, 고령 환자에서는 초기 CXR이 진단 정확도를 높임
   * consolidation, air bronchogram, pleural effusion과 폐쇄성 병변 여부를 확인
 * 폐 초음파 (POCUS) : 숙련된 검사자가 표준화된 방법으로 시행할 수 있다면 CXR의 대안 또는 보조 검사로 활용 가능 <mark style="color:$info;">\[ATS 2025 조건부 권고, 낮은 근거]</mark>
   * consolidation(tissue sign), dynamic air bronchogram, pleural effusion 등을 확인할 수 있으나 B-line은 폐렴·폐부종·간질성 폐질환 등에서 나타나는 비특이적 소견이며, 심부 병변이나 폐쇄성 병변·종양·폐색전증 같은 대체 진단 평가에는 한계가 있음
 * 재평가 : 치료 중 악화하거나 48\~72시간에 호전이 없으면 즉시 영상 재평가(CXR 또는 POCUS, 필요시 CT)
-* 추적 영상 : 5\~7일 내 회복되어 치료에 반응하는 환자에서는 일률적인 추적 흉부 영상 검사를 권고하지 않음
+* 추적 영상 : 5\~7일 내 회복되어 치료에 반응하는 환자에서는 일률적인 추적 흉부 영상검사를 권고하지 않음
   * F/U X선 검사 대상 : 증상 지속·악화, 동일 부위 반복, 설명되지 않는 체중 감소, 흡연·50세 초과 등 폐암 위험이 있거나 초기 영상에서 폐쇄성 병변이 의심되는 경우 약 6주 후 고려
   * 영상에서 병변 소실은 수 주가 걸리며, 고령·다엽 침범·흡연자에서는 12주까지 늦어질 수 있음
 
@@ -478,8 +478,8 @@ flowchart TD
 > **처방례 1. 경증 CAP - 동반 질환 없음 (amoxicillin 선택)**
 >
 > ```
-> 파목신캡슐 500 ㎎/C   2C   tid   ×5d   (= amoxicillin 1 g tid)
-> 부루펜정 400 ㎎/T      1T   tid 필요시
+> 파목신캡슐 500 ㎎/C  2C  tid × 5일  (= amoxicillin 1 g tid)
+> 부루펜정 400 ㎎/T  1T  tid  필요시
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284) · [<mark style="color:blue;">부루펜정 400 ㎎</mark>](https://www.health.kr/drug/A11A0500A0131)
@@ -489,30 +489,30 @@ flowchart TD
 > **처방례 2. 경증 CAP - 동반 질환 없음, amoxicillin을 사용할 수 없는 경우 (doxycycline 선택)**
 >
 > ```
-> 모노신 100 ㎎/T        1T   bid   ×5d
-> 타이레놀정 500 ㎎/T    1T   tid 필요시
+> 모노신정 100 ㎎/T  1T  bid × 5일
+> 타이레놀정 500 ㎎/T  1T  tid  필요시
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">모노신 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
+> 약제 정보: [<mark style="color:blue;">모노신정 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
 > _✽amoxicillin을 사용할 수 없을 때의 대안. 폐렴구균의 tetracycline 내성이 높으므로 48\~72시간 임상 반응을 반드시 확인. penicillin 알레르기는 유형을 확인하여 cephalosporin 등 다른 대체 약제와 비교. 신부전·중증 간기능장애는 금기. 식도 자극 예방을 위해 충분한 물(200 ㎖ 이상)과 함께 복용하고 복용 후 30분간 눕지 않도록 안내._
 
 > **처방례 3. 외래 CAP - 동반 질환 있음 (병용요법)**
 >
 > ```
-> 오구멘틴정 625 ㎎/T    1T   tid   ×5d
-> 모노신 100 ㎎/T        1T   bid   ×5d
+> 오구멘틴정 625 ㎎/T  1T  tid × 5일
+> 모노신정 100 ㎎/T  1T  bid × 5일
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">오구멘틴정 625 ㎎</mark>](https://www.health.kr/drug/A11A1130A0289) · [<mark style="color:blue;">모노신 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042)
+> 약제 정보: [<mark style="color:blue;">오구멘틴정 625 ㎎</mark>](https://www.health.kr/drug/A11A1130A0289) · [<mark style="color:blue;">모노신정 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042)
 >
-> _✽외래 치료가 가능한 안정된 환자 중 동반 질환이 있는 CAP. amox/clav+doxycycline 병용의 5일 예시이며 doxycycline 대신 macrolide를 병용할 수 있음. 모노신은 신부전·중증 간기능장애 등이 금기이므로 만성 신질환 동반 시 확인. 임상 안정성과 원인균·합병증에 따라 기간 조정. 해열·진통제가 필요하면 천식, 소화성궤양, 심혈관질환, 신·간기능 저하, 탈수와 제품별 금기를 확인하여 선택. 중등증·불안정 소견이 있으면 입원 평가를 우선._
+> _✽외래 치료가 가능한 안정된 환자 중 동반 질환이 있는 CAP. amox/clav+doxycycline 병용의 5일 예시이며 doxycycline 대신 macrolide를 병용할 수 있음. 모노신은 신부전·중증 간기능장애 등이 금기이므로 만성콩팥병 동반 시 확인. 임상 안정성과 원인균·합병증에 따라 기간 조정. 해열·진통제가 필요하면 천식, 소화성궤양, 심혈관질환, 신·간기능 저하, 탈수와 제품별 금기를 확인하여 선택. 중등증·불안정 소견이 있으면 입원 평가를 우선._
 
 > **처방례 4. 외래 CAP - 동반 질환 있음 (Respiratory FQ 단독요법)**
 >
 > ```
-> 아벨록스정 400 ㎎/T    1T   qd    ×5d
-> 타이레놀정 500 ㎎/T    1T   tid 필요시
+> 아벨록스정 400 ㎎/T  1T  qd × 5일
+> 타이레놀정 500 ㎎/T  1T  tid  필요시
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">아벨록스정 400 ㎎</mark>](https://health.kr/drug/A11AGGGGA2033) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
@@ -528,7 +528,10 @@ flowchart TD
 * **amoxicillin/clavulanate** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오구멘틴</mark>](https://www.health.kr/drug/A11A1130A0289)<mark style="color:blue;">]</mark> - 식사 시작 시 복용(위장 자극 감소); 설사가 심하면 즉시 연락
 * **doxycycline** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark> - 신부전 여부 확인(금기); 물 200 ㎖ 이상으로 복용하고 30분간 눕지 않음(식도 자극 방지); 제산제·철분제와 간격을 두고 복용; 광과민 주의
 * **fluoroquinolone** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">크라비트</mark>](https://health.kr/drug/A11AOOOOO7621)<mark style="color:blue;">]</mark>·<mark style="color:blue;">\[</mark>[<mark style="color:blue;">아벨록스</mark>](https://health.kr/drug/A11AGGGGA2033)<mark style="color:blue;">]</mark>·<mark style="color:blue;">\[</mark>[<mark style="color:blue;">팩티브</mark>](https://health.kr/drug/A11AKKKKK0502)<mark style="color:blue;">]</mark> - 제산제, 철분·아연·마그네슘·칼슘 보충제와 제품별 권장 간격 준수; 힘줄 통증·말초 감각 이상·심한 신경계 증상은 중단하고 즉시 상담
-* **macrolide** <mark style="color:blue;">\[지스로맥스]</mark>·<mark style="color:blue;">\[클래리시드]</mark> - 심장질환·QT 연장 위험과 고지혈증약 등 병용약 사전 확인; 두근거림·어지럼·실신은 즉시 진료
+* **macrolide** <mark style="color:blue;">\[지스로맥스]</mark>·<mark style="color:blue;">\[클래리시드]</mark> - 심장질환·QT 연장 위험 및 병용약 확인; domperidone 병용 금기; 클래리시드는 simvastatin·lovastatin·ticagrelor·colchicine 등도 병용 금기; 두근거림·심한 어지럼은 즉시 진료, 실신은 즉시 응급실
+* **NSAID** <mark style="color:blue;">\[부루펜]</mark> - 발열·통증이 있을 때만 식후 복용; 다른 NSAID와 중복 금지; 소화성궤양·위장관 출혈, 기관지천식 또는 그 병력, 탈수, 신기능 저하 등 제품별 금기·주의사항 확인
+* **acetaminophen** <mark style="color:blue;">\[타이레놀]</mark> - 필요시 복용; 감기약과 동일 성분 중복 금지
+  * 금기 : 소화성궤양, 심한 간·콩팥·심장 기능 저하, 심한 혈액 이상, 아스피린 천식 또는 그 병력, 삼환계 항우울제·바르비탈계 약물 복용
 * **dihydrocodeine 복합제** <mark style="color:blue;">\[코푸시럽]</mark>·<mark style="color:blue;">\[코데닝]</mark> - 기침이 수면을 방해할 때만 단기간 복용; 졸림·변비, 음주·운전 금지; 다른 감기약·항히스타민제·진정제와 병용 금지; 숨이 느려지거나 깨우기 어려우면 즉시 응급 진료
 * **수분·휴식** - 심부전·신질환 등 수분 제한 사유가 없으면 탈수되지 않게 섭취
 * **재진 기준** - 호흡곤란·청색증·의식 변화가 생기거나 악화, 다량 객혈, 안정 시 산소포화도 ＜90%(평소 수치가 낮은 환자는 평소보다 현저한 저하)는 즉시 응급실; 새로 생긴 혈담(소량 포함)은 당일 진료; 48\~72시간 후에도 뚜렷한 호전이 없거나 발열이 지속되면 당일 재평가

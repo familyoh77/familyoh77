@@ -87,7 +87,7 @@
 * EBV 단핵구증(전염단핵구증) 의심·진단 환자의 갑작스러운 좌상복부 또는 왼쪽 어깨 통증, 실신·저혈압 등 `비장 파열`
 
 {% hint style="danger" %}
-**후두개염 의심 시 주의** : 환자를 눕히거나 불필요하게 자극하지 않고 즉각 이송. 특히 소아에서 설압자를 이용한 무리한 인두 시진은 급성 기도 폐쇄를 촉발할 수 있음. 영상 검사는 안정된 환자에서만 보조적으로 고려하며 기도 확보를 지연해서는 안 됨
+**후두개염 의심 시 주의** : 환자를 눕히거나 불필요하게 자극하지 않고 즉각 이송. 특히 소아에서 설압자를 이용한 무리한 인두 시진은 급성 기도 폐쇄를 촉발할 수 있음. 영상검사는 안정된 환자에서만 보조적으로 고려하며 기도 확보를 지연해서는 안 됨
 {% endhint %}
 
 <mark style="color:$warning;">**당일 평가**</mark>
@@ -172,7 +172,7 @@
 
 #### <mark style="color:$primary;">증상·병력에 따른 감별</mark>
 
-<table data-search="false"><thead><tr><th width="164">원인·상태</th><th>특징적 소견</th><th>감별점 및 처치</th></tr></thead><tbody><tr><td><strong>바이러스성</strong><br><strong>인두염</strong></td><td>기침·콧물·쉰 소리 동반; 발열의 정도는 다양</td><td>가장 흔함; 항생제 불필요; 대증 치료</td></tr><tr><td><strong>GAS 인두염</strong></td><td>삼출성 편도, 전경부 림프절 비대·압통, 고열; 기침 없음</td><td>연령별 전략으로 검사 대상 선별; RADT·NAAT 또는 배양 양성이면 amoxicillin 10일(또는 알레르기에 따른 대체제)</td></tr><tr><td><strong>EBV 단핵구증</strong><br><strong>(전염단핵구증)</strong></td><td>심한 편도 비대·삼출, 후경부 림프절, 비장비대, 극심한 피로; 주로 청소년·청년</td><td>•EBV 특이 항체(VCA IgM/IgG, EBNA)로 판정; heterophile Ab는 신속 선별용(위양성·위음성 가능, 특히 소아; CDC는 일률적 사용 미권고)<br>•amoxicillin·ampicillin·cefadroxil 금기; aminopenicillin 투여 후 발진이 반드시 영구적 페니실린 알레르기를 뜻하지는 않음 <mark style="color:$info;">[Cleve Clin J Med 2025]</mark><br>•비장 파열 위험 - 증상 시작 후 최소 3주간 운동 제한, 회복 후 가벼운 비접촉 운동부터 단계적 재개; 접촉 스포츠는 개별 평가 <mark style="color:$info;">[CDC; AFP 2023]</mark></td></tr><tr><td><strong>급성 HIV 감염</strong></td><td>성 위험 노출 후 발열, 인후통, 발진, 전신 림프절병증, 점막 궤양 등 단핵구증 유사 증상</td><td>HIV Ag/Ab 검사; 급성 감염이 의심되나 음성 또는 불확정이면 HIV RNA 검사 시행</td></tr><tr><td><strong>편도주위농양</strong></td><td>편측 편도 돌출, 목젖 편위, trismus, "hot potato" voice</td><td>당일 이비인후과 의뢰 및 흡인·배농 여부 평가; 기도 폐쇄 소견이 있으면 즉각 이송 (☞ <a href="065_-peritonsillar-abscess.md">편도주위농양</a>)</td></tr><tr><td><strong>급성 후두개염</strong></td><td>연하 장애·침 흘림, 경부 과신전 체위, stridor; 성인에서도 발생</td><td>즉각 이송 및 기도 평가; 안정된 경우에만 영상 검사를 보조적으로 고려</td></tr><tr><td><strong>COVID-19·</strong><br><strong>인플루엔자</strong></td><td>인후통, 발열, 기침, 근육통 등; 증상만으로 감별 어려움</td><td>유행 상황, 고위험군 여부 및 항바이러스제 치료 가능 기간을 고려하여 검사</td></tr><tr><td><strong>디프테리아</strong></td><td>회백색 위막(편도·인두), bull neck, 저음 쉰 소리</td><td>예방접종 미비·해외 노출 시 고려; 위막을 억지로 떼지 않고 비말격리, 즉시 이송·신고(제1급 감염병). 가능하면 투약 전 검체 채취하되 결과를 기다리지 않고 항독소·항생제 치료; 항독소는 국가 비축 의약품으로 신고 후 질병관리청과 협의하여 국립중앙의료원을 통해 확보 <mark style="color:$info;">[질병관리청 예방접종 대상 감염병 2025]</mark></td></tr><tr><td><strong>임균성 인두염</strong></td><td>구강성교 병력; 무증상이기도 함</td><td>인두 NAAT/배양 및 동반 STI 검사; 국내 STI 지침에 따라 ceftriaxone 치료 후 완치판정 검사</td></tr><tr><td><em><strong>F. necrophorum</strong></em></td><td>주로 청소년·젊은 성인; 심한 인두염 후 일시 호전 뒤 고열·오한, 편측 경부 통증</td><td>Lemierre 증후군 의심 시 즉각 이송, 혈액배양 및 경부 영상 평가</td></tr><tr><td><em><strong>A. haemolyticum</strong></em></td><td>10~20대 청소년·청년; GAS 유사 인후통 + 성홍열 모양 발진; GAS RADT 음성</td><td>배양 등으로 확인; 감수성 및 임상 상황에 따라 항생제 선택</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="164">원인·상태</th><th>특징적 소견</th><th>감별점 및 처치</th></tr></thead><tbody><tr><td><strong>바이러스성</strong><br><strong>인두염</strong></td><td>기침·콧물·쉰 소리 동반; 발열의 정도는 다양</td><td>가장 흔함; 항생제 불필요; 대증 치료</td></tr><tr><td><strong>GAS 인두염</strong></td><td>삼출성 편도, 전경부 림프절 비대·압통, 고열; 기침 없음</td><td>연령별 전략으로 검사 대상 선별; RADT·NAAT 또는 배양 양성이면 amoxicillin 10일(또는 알레르기에 따른 대체제)</td></tr><tr><td><strong>EBV 단핵구증</strong><br><strong>(전염단핵구증)</strong></td><td>심한 편도 비대·삼출, 후경부 림프절, 비장비대, 극심한 피로; 주로 청소년·청년</td><td>•EBV 특이 항체(VCA IgM/IgG, EBNA)로 판정; heterophile Ab는 신속 선별용(위양성·위음성 가능, 특히 소아; CDC는 일률적 사용 미권고)<br>•amoxicillin·ampicillin·cefadroxil 금기; aminopenicillin 투여 후 발진이 반드시 영구적 페니실린 알레르기를 뜻하지는 않음 <mark style="color:$info;">[Cleve Clin J Med 2025]</mark><br>•비장 파열 위험 - 증상 시작 후 최소 3주간 운동 제한, 회복 후 가벼운 비접촉 운동부터 단계적 재개; 접촉 스포츠는 개별 평가 <mark style="color:$info;">[CDC; AFP 2023]</mark></td></tr><tr><td><strong>급성 HIV 감염</strong></td><td>성 위험 노출 후 발열, 인후통, 발진, 전신 림프절병증, 점막 궤양 등 단핵구증 유사 증상</td><td>HIV Ag/Ab 검사; 급성 감염이 의심되나 음성 또는 불확정이면 HIV RNA 검사 시행</td></tr><tr><td><strong>편도주위농양</strong></td><td>편측 편도 돌출, 목젖 편위, trismus, "hot potato" voice</td><td>당일 이비인후과 의뢰 및 흡인·배농 여부 평가; 기도 폐쇄 소견이 있으면 즉각 이송 (☞ <a href="065_-peritonsillar-abscess.md">편도주위농양</a>)</td></tr><tr><td><strong>급성 후두개염</strong></td><td>연하 장애·침 흘림, 경부 과신전 체위, stridor; 성인에서도 발생</td><td>즉각 이송 및 기도 평가; 안정된 경우에만 영상검사를 보조적으로 고려</td></tr><tr><td><strong>COVID-19·</strong><br><strong>인플루엔자</strong></td><td>인후통, 발열, 기침, 근육통 등; 증상만으로 감별 어려움</td><td>유행 상황, 고위험군 여부 및 항바이러스제 치료 가능 기간을 고려하여 검사</td></tr><tr><td><strong>디프테리아</strong></td><td>회백색 위막(편도·인두), bull neck, 저음 쉰 소리</td><td>예방접종 미비·해외 노출 시 고려; 위막을 억지로 떼지 않고 비말격리, 즉시 이송·신고(제1급 감염병). 가능하면 투약 전 검체 채취하되 결과를 기다리지 않고 항독소·항생제 치료; 항독소는 국가 비축 의약품으로 신고 후 질병관리청과 협의하여 국립중앙의료원을 통해 확보 <mark style="color:$info;">[질병관리청 예방접종 대상 감염병 2025]</mark></td></tr><tr><td><strong>임균성 인두염</strong></td><td>구강성교 병력; 무증상이기도 함</td><td>인두 NAAT/배양 및 동반 STI 검사; 국내 STI 지침에 따라 ceftriaxone 치료 후 완치판정 검사</td></tr><tr><td><em><strong>F. necrophorum</strong></em></td><td>주로 청소년·젊은 성인; 심한 인두염 후 일시 호전 뒤 고열·오한, 편측 경부 통증</td><td>Lemierre 증후군 의심 시 즉각 이송, 혈액배양 및 경부 영상 평가</td></tr><tr><td><em><strong>A. haemolyticum</strong></em></td><td>10~20대 청소년·청년; GAS 유사 인후통 + 성홍열 모양 발진; GAS RADT 음성</td><td>배양 등으로 확인; 감수성 및 임상 상황에 따라 항생제 선택</td></tr></tbody></table>
 
 ***
 
@@ -358,32 +358,35 @@ graph TD
 > **처방례 1. 성인의 바이러스성 인두염 (세균 감염 가능성 낮음)**
 >
 > ```
-> 부루펜 200 ㎎/T        1회 1~2T, 1일 3회, 식후 필요시 × 3~5일
+> 부루펜정 200 ㎎/T  1회 1~2T, 1일 3회, 식후 필요시 × 3~5일
+> 코데닝정  1회 2T, 1일 3회, 식후 × 3~5일  (심한 기침으로 수면·일상에 지장이 있는 안정된 성인에서만 선택적 추가)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">부루펜 200 ㎎</mark>](https://www.health.kr/drug/A11A0500A0097) · [<mark style="color:blue;">코데닝정</mark>](https://www.health.kr/drug/A11ABBBBB1574)
+> 약제 정보: [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://www.health.kr/drug/A11A0500A0097) · [<mark style="color:blue;">코데닝정</mark>](https://www.health.kr/drug/A11ABBBBB1574)
 >
-> _✽ 진통·해열 목적으로 ibuprofen을 필요시 사용. 일상을 방해하는 기침이 있을 때만 코데닝 1회 2T, 1일 3회 식후 × 3\~5일을 선택적으로 추가; 콧물만으로 추가하지 않음. 졸림·호흡억제·구강 및 인후 건조에 주의; 12세 미만, 수유부, 녹내장, 전립선비대 등 하부요로폐색, MAO 억제제 복용 중 또는 중단 후 2주 이내에는 금기. 항생제 불필요._
+> _✽ 진통·해열 목적으로 ibuprofen을 필요시 사용. 콧물만으로 코데닝정을 추가하지 않음. 항생제 불필요._
+>
+> _✽ 코데닝정 : 졸림·호흡 억제·변비·구강 건조에 주의하며 음주와 진정제 병용을 피함. 가래가 많은 기침에는 신중 투여하고, 호흡 상태가 불안정하면 피함. 12세 미만, 수유부, 녹내장, 전립선비대 등 하부요로폐색, MAO 억제제 복용 중 또는 중단 후 2주 이내에는 금기; 18세 미만의 비만·폐쇄성 수면무호흡증·중증 폐질환에서는 피함_
 
 > **처방례 2. 성인의 RADT 양성 등으로 확인된 GAS 인두염**
 >
 > ```
-> 파목신 500 ㎎/C        1회 1C, 1일 2회 × 10일
-> 애니펜 300 ㎎/T       1회 1T, 1일 2~3회, 식후 필요시 × 3~5일
+> 파목신캡슐 500 ㎎/C  1회 1C, 1일 2회 × 10일
+> 애니펜정 300 ㎎/T  1회 1T, 1일 2~3회, 식후 필요시 × 3~5일
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">파목신 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284) · [<mark style="color:blue;">애니펜정 300 ㎎</mark>](https://www.health.kr/drug/A11AEEEEE0492)
+> 약제 정보: [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284) · [<mark style="color:blue;">애니펜정 300 ㎎</mark>](https://www.health.kr/drug/A11AEEEEE0492)
 >
 > _✽ 19세 이상 성인에서 RADT·NAAT 등 GAS 검사를 시행할 수 없는 경우에는 변형 Centor ≥3점에서 경험적 항생제를 고려할 수 있음. amoxicillin은 음식과 관계없이 복용 가능하나 위장 불편 시 식후 복용. bid는 GAS 인두염 지침 요법으로 제품 허가사항의 일반 투여 횟수(tid)와 다름(항생제 표 각주 1 참조). 애니펜은 dexibuprofen 300 ㎎ 정제로, 허가 용법은 1회 1T, 1일 2\~4회이며 최대 4T(1,200 ㎎)/일을 초과하지 않음. 다른 NSAID와 중복 복용하지 않음. 증상 호전 후에도 10일 완료 필수. 치료 중 뚜렷이 악화되거나 48\~72시간 후에도 반응이 없으면 재평가. Probiotics는 균주·용량별 근거가 달라 일률적으로 병용하지 않으며 선택적으로 고려._
 
 > **처방례 3. 성인의 GAS 인두염 + 페니실린 즉시형 알레르기(아나필락시스 병력)**
 >
 > ```
-> 지스로맥스 250 ㎎/T    첫날 1회 2T, 2~5일째 1회 1T, 1일 1회 × 5일
-> 애니펜 300 ㎎/T       1회 1T, 1일 2~3회, 식후 필요시 × 3~5일
+> 지스로맥스정 250 ㎎/T  첫날 1회 2T, 2~5일째 1회 1T, 1일 1회 × 5일
+> 애니펜정 300 ㎎/T  1회 1T, 1일 2~3회, 식후 필요시 × 3~5일
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">지스로맥스 250 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5794) · [<mark style="color:blue;">애니펜정 300 ㎎</mark>](https://www.health.kr/drug/A11AEEEEE0492)
+> 약제 정보: [<mark style="color:blue;">지스로맥스정 250 ㎎</mark>](https://www.health.kr/drug/A11AGGGGA5794) · [<mark style="color:blue;">애니펜정 300 ㎎</mark>](https://www.health.kr/drug/A11AEEEEE0492)
 >
 > _✽ 허가 용법(총 1.5 g)이자 CDC 요법. 질병관리청 2026 실무지침은 500 ㎎ qd ×5일을 제시하나 허가 용량을 초과함. **2001\~2002년 진주 지역 연구에서 erythromycin 내성률이 약 45%로 보고되었으나 현재 전국 내성률을 뜻하지 않음.** 지역·시기별 변동을 고려하여 치료 반응을 주의 깊게 관찰(항생제 표 각주 4·5 참조). domperidone 등 병용금기 약물과 QT 연장 약물 병용 여부를 확인함. 애니펜은 최대 4T(1,200 ㎎)/일을 초과하지 않으며 다른 NSAID와 중복 복용하지 않음. clindamycin도 내성 및 C. difficile 감염 위험이 있어 일률적인 우선 대체제로 사용하지 않음._
 
@@ -393,14 +396,18 @@ graph TD
 
 * **항생제** - 증상이 나아져도 약제에 따라 처방된 5\~10일 과정을 완료; 페니실린 알레르기 병력은 처방 전 확인
   * 입술·혀 부종이나 호흡곤란, 물집·점막 미란은 즉시 응급실; 새 발진만 있으면 중단하고 당일 연락
+* **azithromycin** <mark style="color:blue;">\[지스로맥스]</mark> - 심장질환·QT 연장 위험 및 병용약 확인; domperidone 병용 금기; 새로 발생한 두근거림·심한 어지럼은 즉시 진료, 실신은 즉시 응급실
 * **등교·출근** - 적절한 항생제 시작 후 최소 12\~24시간이 지나고, 해열제 없이 발열이 없으며 전신 상태가 양호할 때 복귀; 성홍열·의료인·집단 유행 상황은 24시간 기준
 * **NSAID** - 식사 후 복용, 다른 NSAID(ibuprofen·dexibuprofen 등)와 중복 금지; 고령자는 최소 용량·단기간
   * 위장관 출혈·궤양 병력, 콩팥 기능 저하, 탈수, 임신 20주 이후에는 부적절; 기관지천식 또는 그 병력을 금기로 정한 제품이 있으므로 제품별 확인
 * **acetaminophen** - NSAID가 부적절할 때 대안으로 고려하되 자동 대체하지 않음; 복합 감기약·진통제의 동일 성분 중복 금지
   * 금기 : 아스피린 천식 또는 그 병력, 활동성 소화성궤양, 심한 간·신장애, TCA·바르비탈계 약물 복용 등
 * **복합 진해거담제** - 일상을 방해하는 기침에만 선택적으로 사용; 졸림, 구강·인후 건조 주의; 음주·운전, 다른 진정성 약물과의 중복 금지
-* **dexamethasone** - 단회 투여이므로 추가 복용 불필요; 당뇨병 환자는 당일 혈당 상승 가능성 안내
-* **재진 기준** - 항생제 복용 중 뚜렷하게 악화되거나 2\~3일이 지나도 호전이 없는 경우
+* **dexamethasone** - 단회 투여하며 일상적으로 반복 투여하지 않음; 당뇨병 환자는 일시적 혈당 상승 가능
+* **재진 기준**
+  * 호흡곤란, 침을 삼키지 못하고 흘림, 목의 빠른 부종, 인후통이 호전된 뒤 고열·오한과 목 통증·부종이 다시 생기면 즉시 응급실
+  * 개구장애, 한쪽으로 심해지는 인후통, 먹먹한 목소리, 수분 섭취가 어려움은 당일 진료
+  * 항생제 복용 중 뚜렷하게 악화되거나 2\~3일 후에도 호전이 없으면 당일 진료
 
 ***
 

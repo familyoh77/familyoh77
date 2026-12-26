@@ -93,7 +93,7 @@
 
 ### <mark style="color:orange;">감별</mark>
 
-<table data-search="false"><thead><tr><th width="159">질환</th><th>주요 감별점</th><th>확인 방법</th></tr></thead><tbody><tr><td><strong>급성 기관지염</strong></td><td>급성 경과, 상기도 감염 후 발생, 대부분 자연 호전</td><td>임상 경과, 필요시 폐렴 배제</td></tr><tr><td><strong>COPD</strong></td><td>노출력, 지속 호흡곤란·기침·객담, 지속성 기류 제한</td><td>기관지확장제 투여 후 spirometry</td></tr><tr><td><strong>천식</strong></td><td>증상과 기류 제한의 변동성, 야간·새벽 악화, 유발인자</td><td>Spirometry 가역성, PEF 변동성 등</td></tr><tr><td><strong>천식과 COPD 동반</strong></td><td>천식의 임상적 특징과 COPD의 지속성 기류 제한이 함께 존재</td><td>각 질환의 진단기준으로 평가; 호산구만으로 진단하지 않음</td></tr><tr><td><strong>비천식성 호산구성 기관지염</strong></td><td>기류 폐쇄·기도과민성 없이 지속되는 기침과 기도 호산구성 염증</td><td>필요시 유도객담 호산구, 기도과민성 검사; 혈중 호산구만으로 확진하지 않음</td></tr><tr><td><strong>상기도기침증후군(UACS)</strong></td><td>비강 증상, 후비루감, 목 이물감·헛기침</td><td>비강·인후두 평가, 원인별 치료 반응</td></tr><tr><td><strong>위식도 역류 질환(GERD)</strong></td><td>속쓰림·산 역류, 식후 또는 누울 때 악화</td><td>전형적 역류증상 평가; 필요시 추가검사</td></tr><tr><td><strong>기관지확장증</strong></td><td>만성 다량 농성 객담, 반복 폐렴, 객혈</td><td>흉부 HRCT, 객담 배양</td></tr><tr><td><strong>폐결핵</strong><br><strong>·비결핵항산균증</strong></td><td>체중 감소, 야간 발한, 혈담, 노출력 또는 구조적 폐질환</td><td>흉부 영상, 객담 도말·배양·분자검사</td></tr><tr><td><strong>폐암</strong></td><td>새로운 기침 변화, 혈담, 체중 감소, 쉰 목소리, 흡연력</td><td>흉부 CT, 필요시 기관지경·조직검사</td></tr><tr><td><strong>심부전</strong></td><td>기좌호흡, 야간 호흡곤란, 부종, 수포음</td><td>BNP/NT-proBNP, 심전도, 심초음파 등</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="159">질환</th><th>주요 감별점</th><th>확인 방법</th></tr></thead><tbody><tr><td><strong>급성 기관지염</strong></td><td>급성 경과, 상기도 감염 후 발생, 대부분 자연 호전</td><td>임상 경과, 필요시 폐렴 배제</td></tr><tr><td><strong>COPD</strong></td><td>노출력, 지속 호흡곤란·기침·객담, 지속성 기류 제한</td><td>기관지확장제 투여 후 spirometry</td></tr><tr><td><strong>천식</strong></td><td>증상과 기류 제한의 변동성, 야간·새벽 악화, 유발인자</td><td>Spirometry 가역성, PEF 변동성 등</td></tr><tr><td><strong>천식과 COPD 동반</strong></td><td>천식의 임상적 특징과 COPD의 지속성 기류 제한이 함께 존재</td><td>각 질환의 진단기준으로 평가; 호산구만으로 진단하지 않음</td></tr><tr><td><strong>비천식성 호산구성 기관지염</strong></td><td>기류 폐쇄·기도과민성 없이 지속되는 기침과 기도 호산구성 염증</td><td>필요시 유도객담 호산구, 기도과민성 검사; 혈중 호산구만으로 확진하지 않음</td></tr><tr><td><strong>상기도기침증후군(UACS)</strong></td><td>비강 증상, 후비루감, 목 이물감·헛기침</td><td>비강·인후두 평가, 원인별 치료 반응</td></tr><tr><td><strong>위식도 역류 질환(GERD)</strong></td><td>가슴쓰림·산 역류, 식후 또는 누울 때 악화</td><td>전형적 역류증상 평가; 필요시 추가검사</td></tr><tr><td><strong>기관지확장증</strong></td><td>만성 다량 농성 객담, 반복 폐렴, 객혈</td><td>흉부 HRCT, 객담 배양</td></tr><tr><td><strong>폐결핵</strong><br><strong>·비결핵항산균증</strong></td><td>체중 감소, 야간 발한, 혈담, 노출력 또는 구조적 폐질환</td><td>흉부 영상, 객담 도말·배양·분자검사</td></tr><tr><td><strong>폐암</strong></td><td>새로운 기침 변화, 혈담, 체중 감소, 쉰 목소리, 흡연력</td><td>흉부 CT, 필요시 기관지경·조직검사</td></tr><tr><td><strong>심부전</strong></td><td>기좌호흡, 야간 호흡곤란, 부종, 수포음</td><td>BNP/NT-proBNP, 심전도, 심초음파 등</td></tr></tbody></table>
 
 ***
 
@@ -163,7 +163,7 @@ class J caution
 * 급성 악화 중 보조요법으로 추가하면 치료 성공·증상 개선이 일부 결과에서 중등도 확실성으로 보고되었으나, 연구 간 약제·용량 차이가 커서 효과 크기와 장기 경과 개선은 제한적으로 해석함 <mark style="color:$info;">\[Eur Respir Rev 2023]</mark>
 * erdosteine : 점액용해·항산화 작용
   * 300 ㎎ bid\~tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">엘도스</mark>](https://www.health.kr/drug/A11A0431A0054)<mark style="color:blue;">]</mark>; 경증·중등도 간장애에서는 1일 300 ㎎ 한도
-  * 금기 : 중증 신장애(CrCl ＜25 ㎖/min), 중증 간장애·간경변, 소화성궤양, 시스타티오닌 합성효소 결핍
+  * 금기 : 중증 신장애(CrCl ＜25 ㎖/min), 중증 간장애·간경변증, 소화성궤양, 시스타티오닌 합성효소 결핍
   * 급성 호흡기질환에는 연속 10일 이상 투여하지 않음
   * 만성 질환에서는 임상적 이득과 이상반응을 재평가하며 기간을 개별화
 * N-acetylcysteine(NAC) : 점액용해·항산화 작용
@@ -233,7 +233,7 @@ class J caution
 
 * 비폐쇄성 만성 기관지염의 악화에 routine으로 사용하지 않음
 * COPD의 중등도·중증 급성 악화에서 회복 기간과 치료 실패를 줄이기 위해 사용
-* prednisolone : 40 ㎎ 1일 1회 × 5일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">소론도</mark>](https://www.health.kr/drug/a11a4290b0015)<mark style="color:blue;">]</mark> <mark style="color:$info;">\[GOLD 2027]</mark>
+* prednisolone : 40 ㎎ 1일 1회 × 5일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">소론도</mark>](https://www.health.kr/drug/A11A4290B0015)<mark style="color:blue;">]</mark> <mark style="color:$info;">\[GOLD 2027]</mark>
   * NICE는 30 ㎎ 1일 1회 × 5일 권고 <mark style="color:$info;">\[NICE NG115]</mark>
 * 혈중 호산구 ≥300/μL를 급성기 전신 스테로이드의 확정적 투여 기준으로 사용하지 않음
 * 5일 단기요법은 일반적으로 감량 없이 종료할 수 있으나, 최근 반복 투여·장기 스테로이드 복용·부신기능저하 위험은 별도 평가
@@ -271,18 +271,18 @@ J44.1은 급성 악화를 동반한 COPD 코드임. 폐활량검사와 임상 �
 > **처방례 1. 비폐쇄성 만성 기관지염 - 불편한 객담에 대한 단기 시험**
 >
 > ```
-> 엘도스캡슐 300 ㎎/C   2C  #2  × 14일
+> 엘도스캡슐 300 ㎎/C  2C  #2 × 14일
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">엘도스 300 ㎎</mark>](https://www.health.kr/drug/A11A0431A0054)
+> 약제 정보: [<mark style="color:blue;">엘도스캡슐 300 ㎎</mark>](https://www.health.kr/drug/A11A0431A0054)
 >
 > _✽ 금연·노출 회피와 다른 원인 평가가 우선임. 중증 신·간장애 등 금기와 간장애 시 감량 기준을 확인하고, 임상적 이득이 없으면 관성적으로 장기 처방하지 않음._
 
 > **처방례 2. COPD 급성 악화 - 기관지 경련, 항생제 적응증 없음**
 >
 > ```
-> 벤토린 에보할러                       1~2 puffs  prn
-> 아트로벤트흡입액유디비 500 ㎍/2 ㎖   1A  qid  (네뷸라이저)
+> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  필요시  (24시간 총 8 puffs 이내)
+> 아트로벤트흡입액유디비 500 ㎍/2 ㎖  1바이알  qid  (네뷸라이저)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232) · [<mark style="color:blue;">아트로벤트흡입액유디비 500 ㎍/2 ㎖</mark>](https://www.health.kr/drug/A11ABBBBB1384)
@@ -292,22 +292,22 @@ J44.1은 급성 악화를 동반한 COPD 코드임. 폐활량검사와 임상 �
 > **처방례 3. COPD 급성 악화 - 항생제 적응증 충족**
 >
 > ```
-> 파목신캡슐 500 ㎎/C   3C  #3  × 5일
-> 벤토린 에보할러      1~2 puffs  prn
+> 파목신캡슐 500 ㎎/C  3C  #3 × 5일
+> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  필요시  (24시간 총 8 puffs 이내)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">파목신 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
+> 약제 정보: [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
 >
 > _✽ 객담 농성 증가와 함께 호흡곤란·발열·객담량 증가 중 하나 이상이 있을 때의 예임(1차 약제 선택은 COPD 챕터 기준). 페니실린 과민증을 확인하고, 중등도 이상 악화에서는 전신 스테로이드 필요성을 별도로 판단함. 최근 항생제, 과거 배양 결과와 지역 내성률을 고려함. 48\~72시간 후 호전이 없으면 폐렴·내성균·기관지확장증 등 다른 원인을 재평가함._
 
 > **처방례 4. COPD 중등도 급성 악화 - 전신 스테로이드 추가**
 >
 > ```
-> 소론도 5 ㎎/T         8T  #1  qAM  × 5일
-> 벤토린 에보할러       1~2 puffs  prn
+> 소론도정 5 ㎎/T  8T  qd 아침 식후 × 5일
+> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  필요시  (24시간 총 8 puffs 이내)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">소론도 5 ㎎</mark>](https://www.health.kr/drug/a11a4290b0015) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
+> 약제 정보: [<mark style="color:blue;">소론도정 5 ㎎</mark>](https://www.health.kr/drug/A11A4290B0015) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
 >
 > _✽ prednisolone은 40 ㎎을 아침에 1회 복용함. 항생제는 별도의 적응증이 있을 때만 추가함. 당뇨병, 최근 반복 스테로이드 투여 및 부작용 위험을 확인함._
 
@@ -318,7 +318,7 @@ J44.1은 급성 악화를 동반한 COPD 코드임. 폐활량검사와 임상 �
 * **항생제 공통** - 처방 용량·기간 준수, 남은 약을 보관하거나 나누지 않음; 과민반응 병력 확인; 심한 설사·두드러기·발진은 중단하고 진료; 입술·혀·목 부종, 호흡곤란, 빠르게 진행하는 발진·물집은 중단하고 119·응급실
 * **amoxicillin** <mark style="color:blue;">\[파목신]</mark> - 페니실린 과민증 확인; 식사와 무관, 위장 불편이 있으면 식후 복용
 * **doxycycline** <mark style="color:blue;">\[모노신]</mark> - 신부전 여부 확인(금기); 충분한 물로 복용하고 직후 눕지 않음; 광과민 주의; 철분제·칼슘제·제산제와 시간 간격
-* **clarithromycin** <mark style="color:blue;">\[클래리시드]</mark> - 심장질환·QT 연장 위험과 고지혈증약 등 병용약 사전 확인; 두근거림·어지럼·실신은 즉시 진료
+* **clarithromycin** <mark style="color:blue;">\[클래리시드]</mark> - QT 연장·심실성 부정맥 병력은 금기; simvastatin·lovastatin·domperidone·ticagrelor·colchicine 등 병용 금기; 두근거림·심한 어지럼은 즉시 진료, 실신은 즉시 응급실
 * **prednisolone** <mark style="color:blue;">\[소론도]</mark> - 1일 용량을 아침 식후 한 번에 복용; 통상 5일의 단기 사용, 임의 연장 금지; 당뇨병 환자는 혈당 확인 강화
 * **salbutamol** <mark style="color:blue;">\[벤토린 에보할러]</mark> - 사용법을 직접 시연하고 pMDI 사용이 어려우면 스페이서 사용 (☞ [사용법](#medication-guide)); 24시간 최대 8회 분무(8 puffs), 더 자주 필요하거나 효과가 짧으면 즉시 진료; 손 떨림·두근거림 가능
 * **ipratropium** <mark style="color:blue;">\[아트로벤트흡입액유디비]</mark> - 가정용 네뷸라이저로만 사용(벤토린 에보할러와 사용법이 다름), 가능하면 마우스피스로 흡입 (☞ [사용법](#medication-guide)); 폐쇄각 녹내장·전립선비대증 확인

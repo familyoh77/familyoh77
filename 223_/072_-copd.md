@@ -9,7 +9,7 @@
   * → \[병리] small airway disorder or abnormality, emphysema, systemic effect
   * → \[결과] airflow obstruction, resp Sx.
 * 유병률 : 국민건강영양조사 자료(2017, 기관지확장제 투여 전 고정비 기준)에서 ≥40세 13.7%, ≥65세 남성 46.8%로 보고됨
-* 흔히 다른 만성 질환 동반 : 심혈관 질환, 근골격 이상, 대사증후군, 골다공증, 우울, 불안, 폐암
+* 흔히 다른 만성 질환 동반 : 심혈관질환, 근골격 이상, 대사증후군, 골다공증, 우울, 불안, 폐암
 * 흡입 약물은 증상과 악화를 줄이고 일부 고위험군에서 사망 위험 감소 가능성을 보이지만, 기류 폐쇄를 정상화하지는 못함. 금연, 예방접종, 신체 활동 및 호흡 재활을 함께 시행하는 것이 중요
 * "경증(mild)"은 폐활량검사상 기류 폐쇄 정도(GOLD 1)에만 쓰며, 질병 부담이 작다는 뜻이 아님. 50세 미만 환자는 "COPD in young individuals"로 부르며 진단이 늦어지기 쉬움
 
@@ -88,7 +88,7 @@
   * 50세 미만에서 반복 측정한 고정비가 ≥0.7인데 COPD가 의심되면 LLN 또는 z-score와 비교하여 판단함
   * 기관지확장제 반응성의 크기는 시간에 따라 변하며 천식과 COPD를 확실히 구분하거나 장기 치료 반응을 예측하지 못함
 * 초기 평가 항목 : 기류 폐쇄 정도, 증상 양상/불편 정도, 악화 병력, 혈중 호산구 수, 동반 질환
-* 초치료 후 증상이 지속되면 폐 용적, 확산능, 운동 검사, 폐 영상 검사 등 추가 고려
+* 초치료 후 증상이 지속되면 폐 용적, 확산능, 운동 검사, 폐 영상검사 등 추가 고려
 
 {% hint style="info" %}
 **COPD 선별 검사** : COPD 고위험군(α-1 antitrypsin 결핍, 직업적 toxin 노출 등)을 제외한 무증상 성인에 대한 COPD 선별 검사는 시행하지 않을 것을 권고 <mark style="color:$info;">\[USPSTF 2022]</mark>
@@ -471,7 +471,7 @@ GOLD grade는 기류 폐쇄 정도와 예후 평가에 사용하며 약물 치�
 * carbocisteine : 초기 750 ㎎ tid, 증상 호전 후 375 ㎎ qid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리나치올</mark>](https://www.health.kr/drug/A11A3060A0189)<mark style="color:blue;">]</mark> (500 ㎎ 제형은 500 ㎎ tid 허가)
   * 금기 : 위·십이지장궤양
 * erdosteine : COPD 악화 예방 연구 용량 300 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">엘도스</mark>](https://www.health.kr/drug/A11A0431A0054)<mark style="color:blue;">]</mark>
-  * 중증 신장애(CrCl ＜25 ㎖/min)·중증 간장애·간경변·소화성궤양·시스타티오닌 합성효소 결핍 등 금기. 경증\~중등도 간장애에서는 1일 300 ㎎을 초과하지 않음
+  * 중증 신장애(CrCl ＜25 ㎖/min)·중증 간장애·간경변증·소화성궤양·시스타티오닌 합성효소 결핍 등 금기. 경증\~중등도 간장애에서는 1일 300 ㎎을 초과하지 않음
   * 급성 호흡기질환의 연속 10일 이상 투여 제한을 만성질환의 일률적 투여 상한으로 해석하지 않음. 만성 치료는 임상적 이득·이상반응을 재평가하여 개별화함
 * 객담 배출 능력을 확인하고 진해제를 일률적으로 병용하지 않음. 임상적 이득이 없으면 중단함 (☞ [만성 기관지염](067_-chronic-bronchitis.md))
 
@@ -625,7 +625,7 @@ flowchart TD
 
 **전신 스테로이드**
 
-* 임상적으로 유의한 중등증·중증 악화에서 prednisolone 40 ㎎/d ×5일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">소론도</mark>](https://www.health.kr/drug/a11a4290b0015)<mark style="color:blue;">]</mark> <mark style="color:$info;">\[GOLD 2027]</mark>; NICE는 30 ㎎/d ×5일 권고 <mark style="color:$info;">\[NICE NG115]</mark>
+* 임상적으로 유의한 중등증·중증 악화에서 prednisolone 40 ㎎/d ×5일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">소론도</mark>](https://www.health.kr/drug/A11A4290B0015)<mark style="color:blue;">]</mark> <mark style="color:$info;">\[GOLD 2027]</mark>; NICE는 30 ㎎/d ×5일 권고 <mark style="color:$info;">\[NICE NG115]</mark>
 
 **산소 공급**
 
@@ -752,7 +752,7 @@ flowchart TD
 * 가정 산소치료 시 pulse oximetry와 임상 상태를 모니터링하고, 장기 산소치료 항목의 일정에 따라 산소 필요성과 처방 유량을 재평가
   * 가정 산소치료 : 만성 중증 휴식 저산소혈증이 있는 환자에서 장기 공급(≥15시간/일) 시 생존율 향상 효과
 * 연 1회 이상 spirometry 시행
-* 심혈관 질환, 골다공증, 우울증, 폐암 동반 시 예후 불량
+* 심혈관질환, 골다공증, 우울증, 폐암 동반 시 예후 불량
 
 #### <mark style="color:$primary;">입원 악화 후 퇴원 및 추적관리</mark>
 
@@ -764,16 +764,16 @@ flowchart TD
 
 <p align="center"><em><mark style="color:$info;">Ref. GOLD 2027, Fig 4.11</mark></em></p>
 
-#### <mark style="color:$primary;">심혈관 질환 동반</mark>
+#### <mark style="color:$primary;">심혈관질환 동반</mark>
 
-* 고혈압(약 50%), 심부전(약 30%), 관상동맥 질환, 심방세동이 흔하며 COPD 환자의 약 20%가 심혈관 질환으로 사망함. 모든 COPD 환자에서 주요 심혈관 질환을 확인하고 해당 지침에 따라 치료함 <mark style="color:$info;">\[GOLD 2027]</mark>
+* 고혈압(약 50%), 심부전(약 30%), 관상동맥 질환, 심방세동이 흔하며 COPD 환자의 약 20%가 심혈관질환으로 사망함. 모든 COPD 환자에서 주요 심혈관질환을 확인하고 해당 지침에 따라 치료함 <mark style="color:$info;">\[GOLD 2027]</mark>
   * 혈압은 매 진료 때 측정함
   * 심부전이 의심되면 NT-proBNP를 측정하고 이상 시 심초음파를 시행함. NT-proBNP는 음성 예측도가 높으나 양성 예측도는 일반 인구보다 낮음
   * SGLT2 억제제는 심부전 유형과 관계없이 적응이 되며, COPD 악화 중에도 심부전 치료제를 유지함
   * 흉부 CT의 관상동맥 석회화는 관상동맥 질환 선별에 활용할 수 있음. 일반 인구용 심혈관 위험 계산식은 COPD에서 위험을 과소평가할 수 있음
 
 {% hint style="info" %}
-**Beta-blocker와 COPD** : COPD 환자에서 심부전, 허혈성 심질환, 부정맥 등 심혈관 적응증이 있는 경우, 심장 선택적 β₁-차단제(bisoprolol, metoprolol 등)는 안전하게 사용 가능하며 금기가 아님. β₂-수용체 차단이 적어 기관지 수축 위험이 낮음. 심혈관 질환은 COPD 사망의 주요 원인이므로 적응증이 있다면 적극적으로 투여 고려. 단, 심혈관 적응증이 없는 COPD에서 악화 예방 목적으로 β-차단제를 사용하지 않음(bisoprolol은 악화를 줄이지 못했고, metoprolol은 입원이 필요한 악화를 늘림) <mark style="color:$info;">\[JAMA 2024; N Engl J Med 2019]</mark>
+**Beta-blocker와 COPD** : COPD 환자에서 심부전, 허혈성 심질환, 부정맥 등 심혈관 적응증이 있는 경우, 심장 선택적 β₁-차단제(bisoprolol, metoprolol 등)는 안전하게 사용 가능하며 금기가 아님. β₂-수용체 차단이 적어 기관지 수축 위험이 낮음. 심혈관질환은 COPD 사망의 주요 원인이므로 적응증이 있다면 적극적으로 투여 고려. 단, 심혈관 적응증이 없는 COPD에서 악화 예방 목적으로 β-차단제를 사용하지 않음(bisoprolol은 악화를 줄이지 못했고, metoprolol은 입원이 필요한 악화를 늘림) <mark style="color:$info;">\[JAMA 2024; N Engl J Med 2019]</mark>
 {% endhint %}
 
 ***
@@ -801,7 +801,7 @@ J42(상세불명의 만성 기관지염)는 비폐쇄성 만성 기관지염에�
 >
 > ```
 > 인크루즈 엘립타 62.5 ㎍/puff  1 puff  qd
-> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  prn (24시간 총 8 puffs 이내)
+> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  필요시  (24시간 총 8 puffs 이내)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">인크루즈 엘립타 62.5 ㎍</mark>](https://www.health.kr/drug/2015062600010) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
@@ -812,7 +812,7 @@ J42(상세불명의 만성 기관지염)는 비폐쇄성 만성 기관지염에�
 >
 > ```
 > 아노로 엘립타 25/62.5 ㎍/puff  1 puff  qd
-> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  prn (24시간 총 8 puffs 이내)
+> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  필요시  (24시간 총 8 puffs 이내)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">아노로 엘립타 25/62.5 ㎍</mark>](https://www.health.kr/drug/2014071100015) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
@@ -823,7 +823,7 @@ J42(상세불명의 만성 기관지염)는 비폐쇄성 만성 기관지염에�
 >
 > ```
 > 아노로 엘립타 25/62.5 ㎍/puff  1 puff  qd
-> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  prn (24시간 총 8 puffs 이내)
+> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  필요시  (24시간 총 8 puffs 이내)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">아노로 엘립타 25/62.5 ㎍</mark>](https://www.health.kr/drug/2014071100015) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
@@ -834,7 +834,7 @@ J42(상세불명의 만성 기관지염)는 비폐쇄성 만성 기관지염에�
 >
 > ```
 > 트렐리지 엘립타 100/62.5/25 ㎍/puff  1 puff  qd
-> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  prn (24시간 총 8 puffs 이내)
+> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  필요시  (24시간 총 8 puffs 이내)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">트렐리지 엘립타 100/62.5/25 ㎍</mark>](https://www.health.kr/drug/2018051400010) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
@@ -844,12 +844,12 @@ J42(상세불명의 만성 기관지염)는 비폐쇄성 만성 기관지염에�
 > **처방례 5. 급성 악화 - 외래 치료 (경·중등도)**
 >
 > ```
-> 소론도정 5 ㎎  8T  qd pc  #5d
-> 클래리시드필름코팅정 500 ㎎  1T  bid  #5d  (항생제 적응 충족 시)
-> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  prn (24시간 총 8 puffs 이내)
+> 소론도정 5 ㎎/T  8T  qd 아침 식후 × 5일
+> 클래리시드필름코팅정 500 ㎎/T  1T  bid × 5일  (항생제 적응증 충족 시)
+> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  필요시  (24시간 총 8 puffs 이내)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">소론도 5 ㎎</mark>](https://www.health.kr/drug/a11a4290b0015) · [<mark style="color:blue;">클래리시드필름코팅정 500 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1594) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
+> 약제 정보: [<mark style="color:blue;">소론도정 5 ㎎</mark>](https://www.health.kr/drug/A11A4290B0015) · [<mark style="color:blue;">클래리시드필름코팅정 500 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1594) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
 >
 > _✽ 임상적으로 유의한 급성 악화에서는 전신 스테로이드 5일 단기 요법을 사용하며, GOLD 기준 prednisolone 40 ㎎/d를 아침 식후 복용함(NICE는 30 ㎎/d). 항생제는 화농성 가래를 포함한 증상 조합, 이전 객담 배양 또는 기계환기 필요 등을 근거로 결정하며 CRP 상승만으로 시작하지 않음. Clarithromycin은 신기능에 따른 감량, QT 연장 위험 및 simvastatin 등 병용금기 약제를 확인함. 벤토린은 위 외래 자가 사용 상한을 적용하며, 그 이상이 필요하면 임의 증량하지 않고 재평가함. 의료진 감시하 급성기 반복 투여는 별도 프로토콜로 시행함. 48\~72시간 내 반응을 확인하고 회복 후 장시간 유지치료를 최적화함._
 
@@ -861,12 +861,18 @@ J42(상세불명의 만성 기관지염)는 비폐쇄성 만성 기관지염에�
   * 최대 흡기 유속(PIF)이 낮으면(근력 저하, 고령, 중증 악화 중) pMDI+spacer, SMI 또는 네뷸라이저로 전환 고려
 * **ICS 포함 흡입제** - 사용 후 물로 입을 헹구고 뱉음(입안 칸디다증, 구내염 예방)
 * **유지제와 응급제 구분** - LAMA/LABA는 증상이 없어도 매일 사용하고 중단하지 않음; SABA는 증상이 갑자기 심해질 때 사용
+* **SABA** <mark style="color:blue;">\[벤토린 에보할러]</mark> - 24시간 최대 8회 분무(8 puffs); 더 자주 필요하거나 효과가 짧아지면 즉시 진료
+* **LAMA 포함 흡입제** <mark style="color:blue;">\[인크루즈]</mark>·<mark style="color:blue;">\[아노로]</mark>·<mark style="color:blue;">\[트렐리지]</mark> - 폐쇄각 녹내장·전립선비대증·요저류 확인; 중증 우유 단백질 알레르기는 금기; 입마름 가능; 갑작스러운 눈 통증·시야 흐림이나 배뇨 곤란이 생기면 중단하고 즉시 진료
 * **전신 스테로이드 단기 요법** - 1일 용량을 아침 식후 복용; 통상 5일 요법은 감량 없이 종료 가능하나 최근 반복 투여·장기 복용·부신기능저하 위험은 별도 평가; 혈당 상승(당뇨병 환자 주의), 수면장애·기분 변화 안내
 * **항생제** - 처방 용량·기간 준수, 남은 약을 다음 악화 때 임의 복용 금지; 2\~3일 내 호전이 없거나 악화되면 재평가
-  * 심한 설사·혈변·황달·실신/심계항진은 즉시 연락; 호흡곤란·안면부종 등 중증 알레르기 반응은 응급 평가
+  * 심한 설사·혈변·황달은 즉시 연락; 호흡곤란·안면부종 등 중증 알레르기 반응은 응급 평가
+* **clarithromycin** <mark style="color:blue;">\[클래리시드]</mark> - QT 연장·심실성 부정맥 병력은 금기; simvastatin·lovastatin·domperidone·ticagrelor·colchicine 등 병용 금기; 두근거림·심한 어지럼은 즉시 진료, 실신은 즉시 응급실
 * **가정 산소** - 처방 유량과 사용시간 준수, 임의로 유량을 높이지 않음; 처방 유량에서도 목표 산소포화도를 유지하지 못함, 졸림·의식 변화·심한 호흡곤란은 즉시 진료; 사용 공간의 금연·화기 금지
 * **roflumilast** <mark style="color:blue;">\[닥사스]</mark> - 복용 초기 설사·구역이 흔함, 체중 정기 측정; 유의한 체중 감소, 심한 복통, 새로 생기거나 악화된 불면·불안·우울·자살 생각은 즉시 알림
 * **theophylline** - 유효 농도와 독성 농도의 차이가 적어 임의 용량 변경 금지; clarithromycin·erythromycin·ciprofloxacin 등과 상호작용하고, 금연 시 청소율이 감소할 수 있음
+* **재진 기준**
+  * 안정 시 심한 호흡곤란, 청색증, 의식 혼탁·심한 졸림, 지속되는 압박성 흉통 또는 호흡곤란을 동반한 갑작스러운 흉통, 다량 객혈, 새로 확인된 안정 시 산소포화도 ＜90%(만성 저산소혈증 환자는 평소보다 현저한 저하)는 즉시 응급실
+  * 즉각 조치 기준에 해당하지 않는 산소포화도 저하(새로 확인된 안정 시 90\~92% 또는 평소보다 3%p 초과 저하), 평소보다 뚜렷하게 악화된 호흡곤란, 새로 발생한 혈담·하지 부종, 치료 48\~72시간 후에도 호전이 없거나 악화되면 당일 진료
 
 ***
 
@@ -875,7 +881,7 @@ J42(상세불명의 만성 기관지염)는 비폐쇄성 만성 기관지염에�
 ### <mark style="color:orange;">임상 근거</mark>
 
 * GOLD. [Global Strategy for the Diagnosis, Management, and Prevention of COPD. 2027 Report](https://goldcopd.org/2027-gold-report-and-pocket-guide/)(v1.1, 20 November 2026).
-  * 진단 기준·pre-COPD, ABE 평가, 초기·추적 약물치료, 생물학적 제제, 비약물 치료, 심혈관 질환 및 급성 악화 관리. 한글 재구성 자료: Fig. 2.14(46쪽), 3.8(66쪽), 3.9(67쪽), 3.10(71쪽), 4.2(106쪽), 4.11(120쪽); 쪽수는 본문 인쇄 쪽수이며 PDF 페이지는 각각 57, 77, 78, 82, 117, 131쪽임
+  * 진단 기준·pre-COPD, ABE 평가, 초기·추적 약물치료, 생물학적 제제, 비약물 치료, 심혈관질환 및 급성 악화 관리. 한글 재구성 자료: Fig. 2.14(46쪽), 3.8(66쪽), 3.9(67쪽), 3.10(71쪽), 4.2(106쪽), 4.11(120쪽); 쪽수는 본문 인쇄 쪽수이며 PDF 페이지는 각각 57, 77, 78, 82, 117, 131쪽임
 * Halpin DMG, et al. [Joint statement from GOLD/GLI regarding the use of spirometry to define airflow obstruction and diagnose COPD](https://doi.org/10.1183/13993003.02574-2025). Eur Respir J. 2026;67(4):2502574.
   * 고정비와 LLN의 해석, 0.60\~0.80 재검 기준
 * US Preventive Services Task Force. [Screening for Chronic Obstructive Pulmonary Disease](https://doi.org/10.1001/jama.2022.5692). JAMA. 2022;327(18):1806-1811.

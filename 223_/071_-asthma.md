@@ -250,7 +250,7 @@
 **FeNO 해석 시 주의**: ① 흡연자 및 기관지 수축 상태에서는 수치가 낮게 측정될 수 있음, ② 급성 바이러스 감염 시 일시적으로 높아질 수 있음, ③ FeNO와 혈중 호산구는 성별·연령(FeNO는 측정 기기·장소)에 따라 차이가 크며, 혈중 호산구는 이른 아침에 높고 FeNO는 아침에 낮게 측정됨, ④ 흡연자는 FeNO가 낮고 혈중 호산구가 높게 측정될 수 있음. 단독 수치보다 임상 증상·호산구·IgE와 함께 종합 해석 필요
 {% endhint %}
 
-#### <mark style="color:$primary;">영상 검사</mark>
+#### <mark style="color:$primary;">영상검사</mark>
 
 * 흉부 X선 : 정상 또는 과팽창 소견
   * 다른 질환 배제 목적으로 시행 - 폐렴, 기흉 등 합병증 의심 시 시행
@@ -812,7 +812,7 @@ flowchart LR
 * 부작용
   * 단기 사용 : 당 대사 이상, 혈압 상승, 식욕 증가, 체액 저류, 감정 변화, 불면, 소화성 궤양; 성인에서 패혈증·혈전색전증 위험 증가
   * 장기 사용 : 고혈압, 당뇨병, HPA axis 억제, 백내장, 녹내장, 골다공증 (✽3개월 이상 사용 시 골다공증 예방 조치 필요)
-* prednisolone : 성인 40\~50 ㎎/d × 5\~7d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">소론도</mark>](https://www.health.kr/drug/a11a4290b0015)<mark style="color:blue;">]</mark>; 2주 미만 사용은 일반적으로 tapering 불필요
+* prednisolone : 성인 40\~50 ㎎/d × 5\~7d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">소론도</mark>](https://www.health.kr/drug/A11A4290B0015)<mark style="color:blue;">]</mark>; 2주 미만 사용은 일반적으로 tapering 불필요
 * 주사제 : 경구 투여는 정맥 투여와 효과가 유사하므로, 가능한 한 경구를 우선함
   * 정맥 투여 적응증 : 심한 호흡곤란으로 삼키기 어렵거나 구토로 경구 투여가 곤란한 경우, 비침습적 환기 또는 기관삽관이 필요한 경우
   * 용량 : hydrocortisone 총 200 ㎎/d IV 분할 투여(예: 50 ㎎ q6h)
@@ -1345,7 +1345,7 @@ flowchart TD
 > **처방례 1. Step 1\~2 - AIR 요법 (Track 1, 선호)**
 >
 > ```
-> 심비코트 터부헬러 160/4.5 ㎍/puff  1 puff  prn
+> 심비코트 터부헬러 160/4.5 ㎍/puff  1 puff  필요시
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">심비코트 터부헬러 160/4.5 ㎍</mark>](https://www.health.kr/drug/A11APPPPP2291)
@@ -1356,7 +1356,7 @@ flowchart TD
 >
 > ```
 > 풀미코트 터부헬러 200 ㎍/puff  1 puff  bid
-> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  prn (24시간 총 8 puffs 이내)
+> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  필요시  (24시간 총 8 puffs 이내)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">풀미코트 터부헬러 200 ㎍/dose</mark>](https://www.health.kr/drug/A11ABBBBB1675) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
@@ -1367,7 +1367,7 @@ flowchart TD
 >
 > ```
 > 심비코트 터부헬러 160/4.5 ㎍/puff  1 puff  bid  (유지)
-> 심비코트 터부헬러 160/4.5 ㎍/puff  1 puff  prn  (완화)
+> 심비코트 터부헬러 160/4.5 ㎍/puff  1 puff  필요시  (완화)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">심비코트 터부헬러 160/4.5 ㎍</mark>](https://www.health.kr/drug/A11APPPPP2291)
@@ -1378,7 +1378,7 @@ flowchart TD
 >
 > ```
 > 심비코트 터부헬러 160/4.5 ㎍/puff  2 puffs  bid  (유지)
-> 심비코트 터부헬러 160/4.5 ㎍/puff  1 puff  prn  (완화)
+> 심비코트 터부헬러 160/4.5 ㎍/puff  1 puff  필요시  (완화)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">심비코트 터부헬러 160/4.5 ㎍</mark>](https://www.health.kr/drug/A11APPPPP2291)
@@ -1389,7 +1389,7 @@ flowchart TD
 >
 > ```
 > 렐바 엘립타 100/25 ㎍/puff  1 puff  qd
-> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  prn (24시간 총 8 puffs 이내)
+> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  필요시  (24시간 총 8 puffs 이내)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">렐바 엘립타 100/25 ㎍</mark>](https://www.health.kr/drug/2014070200002) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
@@ -1399,12 +1399,12 @@ flowchart TD
 > **처방례 6. 급성 악화 외래 단기 처치 (Track 2 예시)**
 >
 > ```
-> 소론도정 5 ㎎  8T  qd pc  #5d
+> 소론도정 5 ㎎/T  8T  qd 아침 식후 × 5일
 > 심비코트 터부헬러 160/4.5 ㎍/puff  2 puffs  bid  (2~4주간 증량 후 재평가)
-> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  prn (24시간 총 8 puffs 이내)
+> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  필요시  (24시간 총 8 puffs 이내)
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">소론도 5 ㎎</mark>](https://www.health.kr/drug/a11a4290b0015) · [<mark style="color:blue;">심비코트 터부헬러 160/4.5 ㎍</mark>](https://www.health.kr/drug/A11APPPPP2291) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
+> 약제 정보: [<mark style="color:blue;">소론도정 5 ㎎</mark>](https://www.health.kr/drug/A11A4290B0015) · [<mark style="color:blue;">심비코트 터부헬러 160/4.5 ㎍</mark>](https://www.health.kr/drug/A11APPPPP2291) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
 >
 > _✽중증 악화는 즉시 이송. 초기 처치 후 외래에서 관리할 수 있다고 판단된 성인의 단기 처방 예시이며, SABA 반응·SpO₂·PEF/FEV₁과 가정 내 관리 여건을 확인함. 벤토린은 증상 시만 사용하며, 의료기관에서 시행하는 초기 반복 투여 용량과 구분함. 3시간 이내 다시 필요하거나 허가 최대량 이상이 필요하면 당일 재평가하고, 반응 불충분·빠른 악화는 즉시 응급 진료. prednisolone은 아침 식후 복용하며 5일 사용 시 tapering 불필요. 가능하면 Track 1 MART로 전환을 고려하고 성인 2\~7일 내 재진._
 
@@ -1423,6 +1423,7 @@ flowchart TD
 * **흡입기 사용법** - 매 방문 시 재확인
   * MDI : 서스펜션 제형(살부타몰, budesonide-formoterol 등)은 **매번 흡입 직전에 흔듦**(흔든 뒤 30초 이상 지나면 용량이 크게 달라질 수 있음) <mark style="color:$info;">\[GINA 2026]</mark>; 5초간 천천히 흡입 후 5\~10초간 호흡 정지; spacer 사용 시 효과 향상
   * DPI : 로딩을 확인하고 빠르고 강하게 흡입
+* **prednisolone** <mark style="color:blue;">\[소론도]</mark> - 1일 용량을 아침 식후 한 번에 5일간 복용; 일반적인 5일 단기 요법은 감량 없이 종료 가능하나 장기 복용·최근 반복 투여·부신기능저하 위험은 별도 평가; 혈당 상승·불면·기분 변화 가능; 임의 연장·재복용 금지
 * **NSAID** - 과거 이상 반응이나 AERD/NERD가 있으면 피함; 과거 반응이 없어도 <mark style="color:blue;">\[부루펜]</mark>·<mark style="color:blue;">\[애니펜]</mark>처럼 천식 또는 그 병력이 금기인 제품이 있으므로 감기약·진통제 임의 복용 금지
 * **montelukast** - 새로 생긴 악몽·불면·행동 변화·우울은 중단하고 즉시 연락; 급성 호흡곤란의 완화제를 대신하지 않음
 * **악화 예방** - 확인된 트리거(담배 연기, 증상 관련성이 확인된 알레르겐, 찬 공기, 강한 냄새 등) 회피; 매년 인플루엔자 예방접종; 서면 천식 행동 지침 지참
