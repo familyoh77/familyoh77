@@ -146,9 +146,9 @@ flowchart TD
     style Urgent fill:#f96,stroke:#e65100,stroke-width:2px
 ```
 
-<p align="center"><strong>모낭염 감별 및 치료 접근 알고리듬</strong></p>
-
 > _호전되면 유발인자를 교정하고 재발을 예방함. 치료 불응·재발 또는 탈모/흉터가 있으면 진단을 재평가하고 배양·진균검사/생검을 검토하여 피부과에 의뢰함_
+
+<p align="center"><strong>모낭염 감별 및 치료 접근 알고리듬</strong></p>
 
 ***
 

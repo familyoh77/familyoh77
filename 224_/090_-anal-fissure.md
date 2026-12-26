@@ -124,9 +124,9 @@ flowchart TD
     class N,I plain
 ```
 
-<p align="center"><strong>항문열창 진단 및 단계적 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : ASCRS 2023; ACPGBI 2023)</mark></em></p>
-
 > _통증·출혈이 악화되거나 약물 이상반응이 있으면 위 평가 시점까지 기다리지 않음. CCB 불내성이면 NTG로 변경을 먼저 고려할 수 있음. 국소 증상완화제는 약 7일 사용해도 호전이 없으면 재평가._
+
+<p align="center"><strong>항문열창 진단 및 단계적 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : ASCRS 2023; ACPGBI 2023)</mark></em></p>
 
 ***
 

@@ -177,11 +177,11 @@ graph TD
     %% 변경 표시 끝
 ```
 
+> _혈당 단위는 ㎎/㎗. 포도당·glucagon 용량은 성인 기준; 소아는 개별 처방에 따름. 경구 처치를 반복해도 회복되지 않으면 응급 평가_
+
 <p align="center"><strong>저혈당 대처 알고리듬</strong></p>
 
 <p align="center"><em><mark style="color:$info;background-color:yellow;">저자 재구성 (참고 문헌 : ADA Standards of Care in Diabetes, Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises, 2027; KDA 당뇨병 진료지침 제9판, 2025; JBDS, 2023)</mark></em></p>
-
-> _혈당 단위는 ㎎/㎗. 포도당·glucagon 용량은 성인 기준; 소아는 개별 처방에 따름. 경구 처치를 반복해도 회복되지 않으면 응급 평가_
 
 ***
 

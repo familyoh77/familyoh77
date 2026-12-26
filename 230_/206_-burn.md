@@ -125,9 +125,9 @@ flowchart TD
     class L followup
 ```
 
-<p align="center"><strong>초기 평가 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : American Burn Association Guidelines for Burn Patient Referral; Royal Children's Hospital Melbourne CPG 2026; NSW ACI 2026)</mark></em></p>
-
 > _열화상 냉각은 손상 후 3시간 이내 총 20분이며, 냉각 때문에 응급조치·이송을 지연하지 않음_
+
+<p align="center"><strong>초기 평가 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : American Burn Association Guidelines for Burn Patient Referral; Royal Children's Hospital Melbourne CPG 2026; NSW ACI 2026)</mark></em></p>
 
 ***
 

@@ -279,8 +279,6 @@ flowchart TD
     class Vagal,AFhf,AFnormal,Reassure,Sinus treatment
 ```
 
-<p align="center"><strong>두근거림 - 확인된 리듬별 초기 관리 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AHA Adult Advanced Life Support 2025, ESC AF Guideline 2024,</mark></em><br><em><mark style="color:$info;">ACC/AHA/ACCP/HRS AF Guideline 2023, ESC Ventricular Arrhythmia Guideline 2022,</mark></em><br><em><mark style="color:$info;">ESC SVT Guideline 2019, REVERT trial 2015 등)</mark></em></p>
-
 > _AF/LVEF ≤40% 분기의 β-차단제 및/또는 digoxin은 혈역학적으로 안정된 만성 rate control 상황에 한함; 급성 대상부전 심부전은 LVEF와 관계없이 즉각 조치 대상으로 별도 접근._
 >
 > _뇌졸중 위험·항응고 필요성 및 조기 리듬 조절 적합성은 LVEF 확인 여부와 관계없이 평가. 응급 소견이 있으면 안정화와 이송을 우선._
@@ -288,6 +286,8 @@ flowchart TD
 > _혈역학적 불안정을 일으킨 빈맥성 부정맥은 응급 동기화 심율동전환의 대상이며, 지속성 다형성 VT에는 즉시 비동기화 전기충격을 적용._
 >
 > _혈역학적으로 안정되어 보여도 지속성 wide-QRS 빈맥은 VT 가능성을 우선 고려하여 감시하에 응급 평가·이송하며, 기원이 확인되지 않은 wide-QRS 빈맥에 경험적 verapamil·diltiazem 투여는 피함._
+
+<p align="center"><strong>두근거림 - 확인된 리듬별 초기 관리 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AHA Adult Advanced Life Support 2025, ESC AF Guideline 2024,</mark></em><br><em><mark style="color:$info;">ACC/AHA/ACCP/HRS AF Guideline 2023, ESC Ventricular Arrhythmia Guideline 2022,</mark></em><br><em><mark style="color:$info;">ESC SVT Guideline 2019, REVERT trial 2015 등)</mark></em></p>
 
 ***
 

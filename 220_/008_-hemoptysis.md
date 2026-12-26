@@ -156,9 +156,9 @@ flowchart TD
     class FU followup
 ```
 
-<p align="center"><strong>객혈 관리 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : ACR Appropriateness Criteria® Hemoptysis 2020,</mark></em><br><em><mark style="color:$info;">Society of Chest Imaging and Interventions Consensus Guidelines 2023,</mark></em><br><em><mark style="color:$info;">2018 Korean Clinical Imaging Guideline for Hemoptysis 등)</mark></em></p>
-
 > _<mark style="color:$info;">Red Flags의 당일 평가 항목에 해당하면 알고리듬 경로와 관계없이 당일 평가. 단, 편도주위농양 등 구인두 감염이나 편도절제술 후의 구강·인두 출혈은 양이 적어도 즉각 조치 대상임</mark>_
+
+<p align="center"><strong>객혈 관리 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : ACR Appropriateness Criteria® Hemoptysis 2020,</mark></em><br><em><mark style="color:$info;">Society of Chest Imaging and Interventions Consensus Guidelines 2023,</mark></em><br><em><mark style="color:$info;">2018 Korean Clinical Imaging Guideline for Hemoptysis 등)</mark></em></p>
 
 ***
 

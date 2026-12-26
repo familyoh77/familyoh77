@@ -132,9 +132,9 @@ flowchart TD
     class L,M2,M3 followup
 ```
 
-<p align="center"><strong>일광화상 중증도 평가 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : American Burn Association Guidelines for Burn Patient Referral; American Academy of Dermatology. How to treat sunburn)</mark></em></p>
-
 > _외래 관리 중 감염·악화 소견이 생기면 시점과 관계없이 Red Flags 기준으로 재평가_
+
+<p align="center"><strong>일광화상 중증도 평가 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : American Burn Association Guidelines for Burn Patient Referral; American Academy of Dermatology. How to treat sunburn)</mark></em></p>
 
 ***
 

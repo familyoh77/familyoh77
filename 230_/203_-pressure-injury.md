@@ -236,9 +236,9 @@ flowchart TD
     class C3,C5 followup
 ```
 
-<p align="center"><strong>압박 손상 평가 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : NPIAP/EPUAP/PPPIA International Guideline 4th ed. 2026; Wound Repair Regen 2024)</mark></em></p>
-
 > _② 상처 처치의 모든 경로에서 ③ 압력 관리와 추적을 함께 시행함_
+
+<p align="center"><strong>압박 손상 평가 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : NPIAP/EPUAP/PPPIA International Guideline 4th ed. 2026; Wound Repair Regen 2024)</mark></em></p>
 
 ***
 

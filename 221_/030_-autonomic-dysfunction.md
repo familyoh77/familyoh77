@@ -320,8 +320,6 @@ flowchart TD
     class O,D,A,PT diagnosis
 ```
 
-<p align="center"><strong>자율신경기능장애 일차진료 접근 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Freeman R 2011 Clin Auton Res; Sheldon RS 2015 Heart Rhythm;</mark></em><br><em><mark style="color:$info;">Fanciulli A 2018 Clin Auton Res; Chung TH 2026 JAMA; Virameteekul S 2026 JAMA Neurol)</mark></em></p>
-
 > _POTS의 심박수 증가는 최소 1분 간격으로 2회 이상 측정에서 지속되어야 하며, 기립 증상은 누우면 호전되는 양상이어야 함._
 >
 > _신경인성 OH 감별에는 ΔHR/ΔSBP ＜0.5를 보조적으로 사용하되, β-차단제·부정맥·심박조율기 등 교란 요인을 확인하고 반응이 불명확하면 병인 판단을 유보._
@@ -329,6 +327,8 @@ flowchart TD
 > _누운자세 고혈압에서는 수축기혈압 ≥30 ㎜Hg 감소 기준을 고려할 수 있음._
 >
 > _Initial OH는 능동 기립 중 연속혈압으로 확인하며 POTS와 공존 가능. 10분 검사 음성이라도 지연성 OH가 의심되면 관찰을 연장._
+
+<p align="center"><strong>자율신경기능장애 일차진료 접근 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Freeman R 2011 Clin Auton Res; Sheldon RS 2015 Heart Rhythm;</mark></em><br><em><mark style="color:$info;">Fanciulli A 2018 Clin Auton Res; Chung TH 2026 JAMA; Virameteekul S 2026 JAMA Neurol)</mark></em></p>
 
 ***
 

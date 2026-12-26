@@ -219,9 +219,9 @@ nOH·nSH·허가 및 금기 반영
     class BP,HR,Other plain
 ```
 
-<p align="center"><strong>기립성 저혈압 진단 및 관리 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Wieling W 2022 Lancet Neurol; Juraschek SP 2024 Hypertension)</mark></em></p>
-
 > _당일 평가 항목은 Red Flags 「당일\~수일 내 평가」 중 (당일) 표시 항목을 말함_
+
+<p align="center"><strong>기립성 저혈압 진단 및 관리 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Wieling W 2022 Lancet Neurol; Juraschek SP 2024 Hypertension)</mark></em></p>
 
 ***
 

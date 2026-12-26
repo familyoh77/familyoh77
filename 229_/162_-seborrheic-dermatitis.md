@@ -106,9 +106,9 @@ flowchart TD
     style Urgent fill:#f8d7da,stroke:#dc3545
 ```
 
-<p align="center"><strong>지루피부염 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Naldi L, et al. J Eur Acad Dermatol Venereol 2026; LeFevre NM, et al. Am Fam Physician 2025)</mark></em></p>
-
 > _[노비프록스액](https://www.health.kr/drug/A11APPPPP1032)은 약 2주 무호전 시 중지·상담. TCI는 국소 calcineurin 억제제이며 지루피부염에는 허가 외 사용._
+
+<p align="center"><strong>지루피부염 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Naldi L, et al. J Eur Acad Dermatol Venereol 2026; LeFevre NM, et al. Am Fam Physician 2025)</mark></em></p>
 
 ***
 

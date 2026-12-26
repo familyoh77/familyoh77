@@ -218,11 +218,11 @@ graph TD
     class F followup
 ```
 
+> _경과 관찰 중 증상이 지속적으로 악화하거나 위험 소견이 새로 발생하면 4주를 기다리지 않고 재평가함._
+
 <p align="center"><strong>목쉼 평가 및 관리 알고리듬</strong></p>
 
 <p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AAO-HNSF Clinical Practice Guideline: Hoarseness (Dysphonia), Otolaryngol Head Neck Surg 2018;158(1 Suppl):S1-S42)</mark></em></p>
-
-> _경과 관찰 중 증상이 지속적으로 악화하거나 위험 소견이 새로 발생하면 4주를 기다리지 않고 재평가함._
 
 ***
 

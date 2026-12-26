@@ -197,12 +197,12 @@ flowchart TD
     class R5 diagnosis
 ```
 
+> ¹⁾_점상 고에코 병소(미세석회화), 비평행 방향성(taller-than-wide), 불규칙한 경계(침상 또는 소엽성)_\
+> _전형적 K-TIRADS 2 유형은 우선 적용하며, 기도 위급 증상·명백한 침범·의심 림프절은 이 분류와 별도로 신속 평가함_
+
 <p align="center"><strong>K-TIRADS 기반 갑상선결절 악성 위험 계층화 알고리듬</strong></p>
 
 <p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : KSThR 2021; KTA 2024)</mark></em></p>
-
-> ¹⁾_점상 고에코 병소(미세석회화), 비평행 방향성(taller-than-wide), 불규칙한 경계(침상 또는 소엽성)_\
-> _전형적 K-TIRADS 2 유형은 우선 적용하며, 기도 위급 증상·명백한 침범·의심 림프절은 이 분류와 별도로 신속 평가함_
 
 ***
 

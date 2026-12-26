@@ -107,9 +107,9 @@ flowchart TD
     style A fill:#eeeeee,stroke:#888888,stroke-width:2px
 ```
 
-<p align="center"><strong>진단 및 치료 알고리듬</strong></p>
-
 > _국소 steroid 치료는 1\~2주에 반응과 부작용을 확인함. 의미 있는 호전이 있으면 횟수·역가를 감량하거나 중단하고 보습과 행동 교정을 유지함. 호전이 없으면 진단·도포법·기저 원인을 재평가하고 의뢰를 고려함._
+
+<p align="center"><strong>진단 및 치료 알고리듬</strong></p>
 
 ***
 

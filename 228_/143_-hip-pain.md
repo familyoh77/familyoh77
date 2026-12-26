@@ -264,11 +264,11 @@ flowchart TD
     style E fill:#fff3cd,stroke:#c88b00
 ```
 
+> _✽초기 보존적 치료 후 성인은 2\~4주 내 재평가하고 호전이 없으면 추가 평가·의뢰. 소아는 ☞ 소아·청소년의 고관절 통증_
+
 <p align="center"><strong>고관절 통증 초기 평가 알고리듬</strong></p>
 
 <p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AFP 2014; ACR 2024; J Bone Jt Infect 2023; POSNA; RCH; NOGG 2024)</mark></em></p>
-
-> _✽초기 보존적 치료 후 성인은 2\~4주 내 재평가하고 호전이 없으면 추가 평가·의뢰. 소아는 ☞ 소아·청소년의 고관절 통증_
 
 ***
 

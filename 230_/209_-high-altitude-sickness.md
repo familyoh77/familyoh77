@@ -166,9 +166,9 @@ flowchart TD
     class L followup
 ```
 
-<p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">Ref. [WMS 2024]</mark></em></p>
-
 > _같은 고도의 다른 사람보다 현저한 운동 시 호흡곤란·운동능력 저하에 기침이 동반되면 안정 시 호흡곤란이 없어도 HAPE를 의심. HACE와 HAPE는 함께 발생할 수 있으므로 어느 분기에서도 다른 질환의 동반 여부를 확인_
+
+<p align="center"><strong>진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">Ref. [WMS 2024]</mark></em></p>
 
 ***
 

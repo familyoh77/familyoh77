@@ -175,11 +175,11 @@ flowchart TD
     class G,N care
 ```
 
+> _TRAb 음성만으로 Graves병을 배제하지 않음. 동위원소 검사는 임신 중 금기이며 수유 중에는 핵종별 수유 중단 계획이 필요함_
+
 <p align="center"><strong>갑상선중독증 진단 알고리듬</strong></p>
 
 <p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : ATA 2016; ETA 2018)</mark></em></p>
-
-> _TRAb 음성만으로 Graves병을 배제하지 않음. 동위원소 검사는 임신 중 금기이며 수유 중에는 핵종별 수유 중단 계획이 필요함_
 
 ***
 
@@ -231,11 +231,11 @@ flowchart TD
     class H,K followup
 ```
 
+> _TRAb 음성만으로 중단하지 않고 충분한 치료 기간·정상 갑상선기능·임상 경과를 확인함. TRAb 지속 양성 또는 재발 시에도 안정적인 저용량 MMI 장기 치료가 선택지임. 임신 중 약제 선택 및 중단은 아래 「임신/수유 중 관리」를 따름_
+
 <p align="center"><strong>Graves병 치료 알고리듬</strong></p>
 
 <p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : ETA 2018)</mark></em></p>
-
-> _TRAb 음성만으로 중단하지 않고 충분한 치료 기간·정상 갑상선기능·임상 경과를 확인함. TRAb 지속 양성 또는 재발 시에도 안정적인 저용량 MMI 장기 치료가 선택지임. 임신 중 약제 선택 및 중단은 아래 「임신/수유 중 관리」를 따름_
 
 ***
 

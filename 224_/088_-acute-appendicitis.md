@@ -163,9 +163,9 @@ flowchart TD
     class A start
 ```
 
-<p align="center"><strong>성인 급성 충수염 진단·초기 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : WSES 2025; IDSA 2024)</mark></em></p>
-
 > _소아는 초음파 우선 후 MRI 또는 CT, 임신부는 초음파 후 MRI를 우선 고려. 임상 점수만으로 충수염을 확진하거나 배제하지 않음. 저위험 추적 중에도 통증 악화·국소화·발열·구토 시 당일 응급 평가. 35세 이상 성인의 충수주위 농양을 비수술적으로 먼저 치료한 경우 6\~12주 후 interval appendectomy 권고 및 종양 평가 계획을 확인._
+
+<p align="center"><strong>성인 급성 충수염 진단·초기 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : WSES 2025; IDSA 2024)</mark></em></p>
 
 ***
 

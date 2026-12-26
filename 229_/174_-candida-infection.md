@@ -110,9 +110,9 @@ flowchart TD
     style A fill:#eeeeee,stroke:#888888,stroke-width:2px
 ```
 
-<p align="center"><strong>칸디다 감염 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : IDSA 2016; CDC STI 2021; ECMM/ISHAM/ASM 2025)</mark></em></p>
-
 > _치료 실패·재발·비전형 소견이 있으면 진단을 재평가하고 배양·균종 동정 및 필요시 의뢰함. 그렇지 않으면 정해진 치료를 완료하고 위험인자를 관리함. 검출 부위와 숙주에 따라 예외가 있으며, 무증상 칸디다뇨의 고위험 상황과 C. auris 집락의 감염관리는 본문 참조._
+
+<p align="center"><strong>칸디다 감염 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : IDSA 2016; CDC STI 2021; ECMM/ISHAM/ASM 2025)</mark></em></p>
 
 ***
 

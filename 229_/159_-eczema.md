@@ -102,9 +102,9 @@ flowchart TD
     style Emergency fill:#f8d7da,stroke:#dc3545
 ```
 
-<p align="center"><strong>손습진 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : 2020 Korean Consensus Guidelines for CHE, Ann Dermatol 2021; Bauer A, et al. JDDG 2023; delgocitinib 허가자료)</mark></em></p>
-
 > _delgocitinib 실패가 광선치료·alitretinoin 시작의 필수 조건은 아님._
+
+<p align="center"><strong>손습진 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : 2020 Korean Consensus Guidelines for CHE, Ann Dermatol 2021; Bauer A, et al. JDDG 2023; delgocitinib 허가자료)</mark></em></p>
 
 ***
 

@@ -311,9 +311,9 @@ flowchart TD
     class K followup
 ```
 
-<p align="center"><strong>피로 평가 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : NICE NG206·NG12; CDC NAM/IOM 2015;</mark></em> <br><em><mark style="color:$info;">Latimer KM, et al. Am Fam Physician 2023)</mark></em></p>
-
 > _ME/CFS·Long COVID 의심 환자도 즉각·당일·조기 평가 소견이 없으면 중증도·기능 저하에 따라 2\~4주 내 재평가. 추적 중 새 위험징후가 발생하거나 증상이 악화하면 평가 시점을 앞당김_
+
+<p align="center"><strong>피로 평가 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : NICE NG206·NG12; CDC NAM/IOM 2015;</mark></em> <br><em><mark style="color:$info;">Latimer KM, et al. Am Fam Physician 2023)</mark></em></p>
 
 ***
 

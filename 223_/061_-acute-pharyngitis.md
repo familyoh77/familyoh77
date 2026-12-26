@@ -219,8 +219,6 @@ flowchart TD
     class E,E0 followup
 ```
 
-<p align="center"><strong>급성 인두염 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : 질병관리청 2026; IDSA 2025; CDC)</mark></em></p>
-
 > _고위험군 : 급성 류마티스열 과거력, GAS 환자와의 가정 내 접촉, 성홍열·국소 합병증 의심._
 >
 > _조기 평가 및 추적 항목만 해당하는 경우에는 일반 진료 흐름과 함께 원인 평가·추적 계획을 수립함._
@@ -236,6 +234,8 @@ flowchart TD
 > _3점 미만의 고위험군에서 GAS 검사가 불가능한 경우에는 검사 가능한 의료기관 의뢰 또는 임상 상황에 따른 개별 평가를 고려함._
 >
 > _인플루엔자·COVID-19 등 다른 원인에 대한 검사와 특이 치료 필요성은 별도로 판단함._
+
+<p align="center"><strong>급성 인두염 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : 질병관리청 2026; IDSA 2025; CDC)</mark></em></p>
 
 ***
 

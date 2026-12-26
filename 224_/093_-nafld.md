@@ -247,10 +247,10 @@ flowchart TD
     class C,C2,G,H,I care
 ```
 
-<p align="center"><strong>지방간질환 의심 환자 위험 평가 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AASLD 2023; 대한간학회 2025)</mark></em></p>
-
 > _ELF 경계값은 본문의 AASLD 경로를 적용함._\
 > _T2DM과 비만이 함께 있으면 FIB-4 1.0\~＜1.3에서도 VCTE 또는 ELF로 2차 평가를 고려함 [ADA 2027]_
+
+<p align="center"><strong>지방간질환 의심 환자 위험 평가 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : AASLD 2023; 대한간학회 2025)</mark></em></p>
 
 ***
 
