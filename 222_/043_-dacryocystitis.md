@@ -285,7 +285,7 @@ flowchart TD
 * **amoxicillin/clavulanate** <mark style="color:blue;">\[오구멘틴]</mark> - 식사 시작 시 복용(흡수 증가, 소화 장애 감소)
 * **cefpodoxime** <mark style="color:blue;">\[바난]</mark> - 식후 복용; 제산제·H₂ 수용체 길항제 병용 시 흡수 감소; 병용약 확인
 * **levofloxacin** <mark style="color:blue;">\[크라비트]</mark> - 제산제·철분제·칼슘 보충제와 2시간 이상 간격; 발목·발꿈치 통증 시 중단하고 연락; 광과민 주의, 당뇨병 환자는 저혈당 주의
-* **TMP/SMX** <mark style="color:blue;">\[셉트린]</mark> - methotrexate 병용 금기; 임신·수유 중 금기; 충분한 수분 섭취; 발진이 생기면 즉시 중단하고 당일 진료; 물집·입안 헐음·발열을 동반한 발진은 즉시 응급실
+* **TMP/SMX** <mark style="color:blue;">\[셉트린]</mark> - methotrexate 병용 금기; 임신·수유 중 금기; 충분한 수분 섭취; 발진이 생기면 즉시 중단하고 당일 진료
 * **doxycycline** <mark style="color:blue;">\[모노신]</mark> - 충분한 물과 함께 앉거나 서서 복용하고 최소 30분간 눕지 않음, 취침 직전 복용 금지; 제산제·철분제·칼슘제와 2시간 이상 간격; 광과민 주의
   * 임신·수유 중, 12세 미만, 신부전, 중증 간기능 이상, 중증근무력증, 레티노이드 제제 복용 중에는 투여하지 않음
 * **clindamycin** <mark style="color:blue;">\[훌그램]</mark> - 복용 중 또는 종료 후 수 주 내 하루 3회 이상 묽은 설사, 심한 복통·혈변·발열은 중단하고 즉시 연락; 지사제 임의 복용 금지

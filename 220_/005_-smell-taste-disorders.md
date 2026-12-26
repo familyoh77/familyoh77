@@ -74,7 +74,7 @@
 
 * 미각 이상과 연관될 수 있으며 일부 약물은 구강 건조 또는 아연 대사 변화가 관여할 수 있음
 
-<table><thead><tr><th width="134">세부 분류</th><th width="217">약물</th><th>특징 및 비고</th></tr></thead><tbody><tr><td><strong>ACE 억제제</strong></td><td>captopril, enalapril</td><td>미각 저하·왜곡의 대표적 원인 계열; captopril이 가장 잘 알려짐</td></tr><tr><td><strong>ARB</strong></td><td>losartan</td><td>미각 이상 보고(ACE 억제제보다 드묾)</td></tr><tr><td><strong>칼슘채널차단제</strong></td><td>diltiazem, nifedipine</td><td>미각·후각 이상 보고; 구강 건조 동반 가능</td></tr><tr><td><strong>이뇨제</strong></td><td>hydrochlorothiazide, spironolactone, amiloride</td><td>일부에서 미각 이상 보고; thiazide계는 요중 아연 배설 증가로 아연 결핍에 기여 가능</td></tr><tr><td><strong>베타차단제</strong></td><td>propranolol</td><td>미각 저하 및 구강 건조 보고</td></tr></tbody></table>
+<table><thead><tr><th width="134">세부 분류</th><th width="217">약물</th><th>특징 및 비고</th></tr></thead><tbody><tr><td><strong>ACE 억제제</strong></td><td>captopril, enalapril</td><td>미각 저하·왜곡의 대표적 원인 계열; captopril이 가장 잘 알려짐</td></tr><tr><td><strong>ARB</strong></td><td>losartan</td><td>미각 이상 보고(ACE 억제제보다 드묾)</td></tr><tr><td><strong>칼슘채널차단제</strong></td><td>diltiazem, nifedipine</td><td>미각·후각 이상 보고; 구강 건조 동반 가능</td></tr><tr><td><strong>이뇨제</strong></td><td>hydrochlorothiazide, spironolactone, amiloride</td><td>일부에서 미각 이상 보고; thiazide계는 요중 아연 배설 증가로 아연 결핍에 기여 가능</td></tr><tr><td><strong>β-차단제</strong></td><td>propranolol</td><td>미각 저하 및 구강 건조 보고</td></tr></tbody></table>
 
 <mark style="color:cyan;">**3. 신경/정신계 약물**</mark>
 

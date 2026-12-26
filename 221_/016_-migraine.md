@@ -455,7 +455,8 @@ flowchart TD
   * amitriptyline은 편두통 예방에 급여 인정(고시 [제2018-18호](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20180201\&sno=1\&mtgMtrRegSno=0006))
 * amitriptyline : 10\~50 ㎎/d hs <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에트라빌</mark>](https://www.health.kr/drug/A11A0570B0082)<mark style="color:blue;">]</mark>
   * 부작용 : 졸음, 입마름, 변비, 소변 저류, 심장 전도 장애, 체중 증가
-  * 주의/금기 : 고령, BPH, 녹내장, 발작, 심장 질환
+  * 금기 : 녹내장, 전립선비대 등에 의한 배뇨장애, 부정맥, 심근경색 회복 초기, MAO 억제제 복용
+  * 신중 투여 : 고령, 발작 병력, 그 밖의 심장질환
   * 대안 : nortriptyline 10\~75 ㎎/d hs <mark style="color:blue;">\[</mark>[<mark style="color:blue;">센시발</mark>](https://www.health.kr/drug/A11A1130A0032)<mark style="color:blue;">]</mark> - amitriptyline의 활성 대사체로 항콜린 부작용이 다소 적어 내약성이 우수하나 편두통 예방에 대한 직접 근거는 amitriptyline보다 약함
 * venlafaxine XR : 37.5\~150 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">이팩사 XR</mark>](https://www.health.kr/drug/A11ADDDDD0700)<mark style="color:blue;">]</mark>
   * 부작용 : 구역, 혈압 상승
@@ -746,7 +747,7 @@ flowchart TD
 #### <mark style="color:$primary;">처방받은 약별 주의사항</mark>
 
 * **트립탄(이미그란, 조믹, 나라믹 등)** : 시야 이상 같은 조짐만 있을 때는 먹지 말고, 두통이 시작되면 복용하십시오
-  * 협심증·심근경색·뇌졸중 병력이 있거나 혈압이 조절되지 않으면 복용 전에 알려 주십시오. 항우울제를 복용 중일 때도 알려 주십시오
+  * 협심증·심근경색·뇌졸중 병력이 있거나 혈압이 조절되지 않으면 복용 전에 알려 주십시오. 이미그란은 일부 항우울제(SSRI, 클로미프라민), 리튬, MAO 억제제와 함께 복용할 수 없습니다. 복용 중인 약을 모두 알려 주십시오
   * 추가 복용은 처방받은 간격을 지키고, 다른 트립탄과 함께 복용하지 마십시오
   * 복용 후 심하거나 계속되는 가슴 통증·호흡곤란이 생기면 더 먹지 말고 즉시 응급실로 가십시오
 * **레이보우** : 졸리지 않더라도 복용 후 최소 8시간은 운전이나 기계 조작을 하지 마십시오. 24시간 안에 다시 먹지 말고 술을 피하십시오

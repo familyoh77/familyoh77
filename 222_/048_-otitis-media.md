@@ -403,7 +403,7 @@ flowchart TD
 ## <mark style="color:$warning;">Management</mark> <a href="#management-raom" id="management-raom"></a>
 
 * 치료 후 재출현 : AOM 진단·최근 사용 약제·복약·현재 중증도 확인 후 항생제 선택
-  * 최근 30일 내 amoxicillin 복용 시 amoxicillin/clavulanate 선택
+  * 각 급성 에피소드는 AOM 진단·치료 기준에 따르며, 최근 30일 내 amoxicillin 복용력이 있으면 amoxicillin/clavulanate를 우선 고려함 (☞ [급성 중이염](049_1-aom.md))
   * 반복·난치성은 배양 또는 의뢰 고려
 * 시간 간격만으로 기존 균의 재발과 다른 균의 재감염을 구분할 수 없음
   * 2주 이후라는 이유만으로 다른 균주로 간주하지 않음
