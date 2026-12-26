@@ -177,10 +177,12 @@
 ***
 
 ```mermaid
-graph TD
-    A["인후통 환자"] --> B["Red Flags 해당?"]
-    B -- "즉각 조치 또는 <br/>당일 평가 항목" --> C["해당 긴급도에 따른 <br/>조치 및 평가"]
-    B -- "없음 또는 <br/>조기 평가 및 <br/>추적 항목만" --> D["명백한 바이러스 소견?"]
+flowchart TD
+    A["인후통 환자"] --> B["Red Flags의 즉각 조치 <br/>항목에 해당?"]
+    B -- "예" --> C["즉각 조치"]
+    B -- "아니오" --> B2["Red Flags의 당일 평가 <br/>항목에 해당?"]
+    B2 -- "예" --> C2["당일 평가"]
+    B2 -- "아니오" --> D["명백한 바이러스 소견?"]
     D -- "있음" --> E0["대증 치료와 <br/>경과 관찰"]
     D -- "없음" --> F["연령별 검사 전략"]
     F -- "≥19세" --> G["변형 Centor와 노출력 평가"]
@@ -201,16 +203,20 @@ graph TD
     H -- "양성" --> I
     L -- "음성" --> E
     I --> M["amoxicillin 10일 <br/>또는 알레르기에 <br/>따른 대체제"]
-    style A fill:#eeeeee,stroke:#888888,stroke-width:2px
+
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
-    class B,D,F,G,J,K decision
     classDef emergency fill:#f8d7da,stroke:#dc3545
-    class C emergency
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    class I0,I,M care
+    classDef caution fill:#fdebd0,stroke:#e67e22
     classDef lab fill:#e8f8e8,stroke:#4caf50
-    class H,H0,L lab
+    classDef care fill:#e3f2ff,stroke:#2196f3
     classDef followup fill:#d0e8ff,stroke:#1a6abf
+    class A start
+    class B,B2,D,F,G,J,K decision
+    class C emergency
+    class C2 caution
+    class H,H0,L lab
+    class I0,I,M care
     class E,E0 followup
 ```
 
