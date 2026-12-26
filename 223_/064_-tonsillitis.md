@@ -181,18 +181,7 @@
 * 무증상 가족 접촉자의 routine 검사·치료는 불필요하며, GAS 보균자도 원칙적으로 치료 대상이 아님
 * GAS 감염이 확인되면 항생제 종류별 권장 기간을 완료
 * 증상이 호전되면 치료 후 추적검사(test of cure)는 통상 불필요
-
-**치료 실패 평가 (48\~72시간 재평가)**
-
-* <mark style="background-color:red;">항생제 시작 48\~72시간 후에도 호전이 없으면 화농성 합병증을 먼저 평가한 뒤 나머지를 확인</mark>
-
-1. 편도주위농양 : 편측 편도 비대·목젖의 반대측 편위·trismus 발생 여부 확인
-2. Lemierre 증후군 : 일시적 호전 후 고열·오한 재발 <mark style="background-color:red;">시 경부 통증·종창 또는 흉통이 없어도 의심하고, 조영 증강 CT를 긴급 시행하거나 즉시 전원</mark>
-3. 복약 순응도 : 처방 지시대로 복용 중인지 확인
-4. EBV 가능성 : 전염단핵구증 임상 양상 재검토; 필요시 EBV 특이항체 검사 시행
-5. 다른 병원체·재감염·GAS 보균 가능성 : 배양 결과와 임상 양상 확인
-   * <mark style="background-color:red;">임상적으로 의미 있는 GAS의 penicillin 내성은 보고되지 않았으므로(β-lactam 감수성 저하 분리주는 드물게 보고) 내성보다 위의 원인들을 먼저 확인</mark>
-   * 필요시 2차 항생제 또는 이비인후과 의뢰
+* <mark style="background-color:red;">항생제 시작 48\~72시간 후에도 호전이 없으면 화농성 합병증과 다른 원인을 먼저 평가한 뒤 항생제 변경 여부를 결정</mark>
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
@@ -260,6 +249,7 @@
 * EBV 전염단핵구증 의심 시 amoxicillin(복합제 포함)·ampicillin·cefadroxil<mark style="background-color:red;">은 금기(☞ 위 「감별」 EBV 전염단핵구증)</mark>
 * '검사 기반 처방' 원칙 : <mark style="background-color:red;">RADT·NAAT 또는 배양에서 양성이면 처방</mark>
   * <mark style="background-color:red;">경험적 항생제는 GAS 검사를 시행할 수 없는 McIsaac ≥3점의 성인에서만 제한적으로 고려</mark>
+* <mark style="background-color:red;">투여 기간 : 10일(azithromycin은 3\~5일); 증상이 호전되어도 끝까지 복용</mark>
 
 #### <mark style="color:$primary;">GAS 급성 편도염</mark>
 
@@ -291,7 +281,7 @@
   * 소아 : 7 ㎎/㎏/회 tid (최대 300 ㎎/회) × 10일
   * GAS 치료 지침의 용법으로, 허가 용법(성인 6시간 간격, 소아 8\~20 ㎎/㎏/d를 3\~4회 분할)과 차이가 있음
   * <mark style="background-color:red;">허가사항은 다른 항생제를 쓰기 어려운 중증 감염으로 사용을 제한하며, 경미한 세균 감염에는 투여하지 않도록 함</mark>
-  * <mark style="background-color:red;">치료 중 심한 설사가 생기면 중단하고</mark> <mark style="background-color:red;"></mark>_<mark style="background-color:red;">C. difficile</mark>_ <mark style="background-color:red;"></mark><mark style="background-color:red;">감염을 평가; 종료 후 수 주 이내에 생긴 경우에도 평가</mark>
+  * <mark style="background-color:red;">치료 중 심한 설사가 생기면 중단하고</mark> _<mark style="background-color:red;">C. difficile</mark>_ <mark style="background-color:red;">감염을 평가; 종료 후 수 주 이내에 생긴 경우에도 평가</mark>
 * azithromycin : 1일차 500 ㎎ 후 250 ㎎ qd × 4일(총 1.5 g) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지스로맥스</mark>](https://health.kr/drug/A11AGGGGA5794)<mark style="color:blue;">]</mark>
   * 허가 용법이자 CDC 요법. <mark style="background-color:red;">질병관리청 2026은</mark> 500 ㎎ qd × 5일을 제시하나 허가 용량을 초과함 (☞ [급성 인두염](061_-acute-pharyngitis.md))
   * 소아 : 1일차 10 ㎎/㎏ 후 5 ㎎/㎏ qd × 4일, 또는 10 ㎎/㎏ qd × 3일; 체중 ＞45 ㎏은 성인 용량 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지스로맥스건조시럽</mark>](https://health.kr/drug/A11A0310A0245)<mark style="color:blue;">]</mark>(조제 후 40 ㎎/㎖)
@@ -315,8 +305,22 @@ _<mark style="color:$info;">(Ref. Korean J Lab Med 2010; J Med Microbiol 2019; J
 
 * 만성 인두 불편감·편도결석만으로 항생제를 처방하지 않음
 * 재발한 각 급성 에피소드에서 바이러스 감염, GAS 재감염·보균 및 다른 병원체 여부를 재평가
-* 2차 약제도 EBV 감염 여부와 위의 페니실린 알레르기 유형별 기준에 따라 선택하고, β-lactam은 신기능에 따라 용량 또는 투여 간격을 조절
-* <mark style="background-color:red;">1차 항생제를 제대로 복용했는데도 48\~72시간 내 호전이 없고 농양 등 합병증이 배제되면, 배양 결과와 최근 항생제 사용을 고려하여 다음 중에서 선택</mark>
+
+**치료 실패 평가**
+
+* <mark style="background-color:red;">항생제 시작 48\~72시간 후에도 호전이 없으면 화농성 합병증을 먼저 평가한 뒤 나머지를 확인</mark>
+
+1. 편도주위농양 : 편측 편도 비대·목젖의 반대측 편위·trismus 발생 여부 확인
+2. Lemierre 증후군 : 일시적 호전 후 고열·오한 재발 <mark style="background-color:red;">시 경부 통증·종창 또는 흉통이 없어도 의심하고, 조영 증강 CT를 긴급 시행하거나 즉시 전원</mark>
+3. 복약 순응도 : 처방 지시대로 복용 중인지 확인
+4. EBV 가능성 : 전염단핵구증 임상 양상 재검토; 필요시 EBV 특이항체 검사 시행
+5. 다른 병원체·재감염·GAS 보균 가능성 : 배양 결과와 임상 양상 확인
+   * <mark style="background-color:red;">임상적으로 의미 있는 GAS의 penicillin 내성은 보고되지 않았으므로(β-lactam 감수성 저하 분리주는 드물게 보고) 내성보다 위의 원인들을 먼저 확인</mark>
+
+**2차 약제**
+
+* EBV 감염 여부와 위의 페니실린 알레르기 유형별 기준에 따라 선택하고, β-lactam은 신기능에 따라 용량 또는 투여 간격을 조절
+* <mark style="background-color:red;">위의 원인이 배제되면 배양 결과와 최근 항생제 사용을 고려하여 다음 중에서 선택하거나 이비인후과에 의뢰</mark>
   * amoxicillin/clavulanate : 625 ㎎ tid × 10일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오구멘틴</mark>](https://www.health.kr/drug/A11A1130A0289)<mark style="color:blue;">]</mark>
   * 1세대 세팔로스포린 : cephalexin 또는 cefadroxil<mark style="background-color:red;">(용량은 위와 같음)</mark>
   * 3세대 세팔로스포린 : cefpodoxime 100 ㎎ bid × 10일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">바난</mark>](https://health.kr/drug/A11A0100A0334)<mark style="color:blue;">]</mark> 또는 cefdinir 100 ㎎ tid × 10일(허가 용량; 질병관리청 2026의 경구 항생제 목록은 300 ㎎ bid) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">애니세프</mark>](https://health.kr/drug/A11APPPPP0614)<mark style="color:blue;">]</mark>
