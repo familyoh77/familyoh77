@@ -258,8 +258,8 @@ flowchart TD
 > **처방례 1. 전형적 경증 비화농성**
 >
 > ```
-> 파목신캡슐 500 ㎎/C   1C     tid       × 5일
-> 타이레놀정 500 ㎎/T   1~2T   tid prn   × 3일
+> 파목신캡슐 500 ㎎/C  1C  tid × 5일
+> 타이레놀정 500 ㎎/T  1~2T  tid  필요시 × 3일
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://health.kr/drug/A11A0570A0284) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://health.kr/drug/2021082400002)
@@ -269,8 +269,8 @@ flowchart TD
 > **처방례 2. 감염된 상처, MSSA 동반 가능성**
 >
 > ```
-> 팔렉신캡슐 500 ㎎/C   1C     qid       × 5일
-> 애니펜정 300 ㎎/T     1T     tid prn   × 3일
+> 팔렉신캡슐 500 ㎎/C  1C  qid × 5일
+> 애니펜정 300 ㎎/T  1T  tid  필요시 × 3일
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">팔렉신캡슐 500 ㎎</mark>](https://health.kr/drug/A11A0570A0301) · [<mark style="color:blue;">애니펜정 300 ㎎</mark>](https://health.kr/drug/A11AEEEEE0492)
@@ -280,7 +280,7 @@ flowchart TD
 > **처방례 3. 정주 치료가 필요하고 1일 1회 투여를 선택한 성인**
 >
 > ```
-> 트리악손주사 1 g/V   1~2V   IV/IM   q24h
+> 트리악손주사 1 g/V  1~2V  IV/IM  q24h
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">트리악손주사 1 g</mark>](https://health.kr/drug/2019102200040)
@@ -291,9 +291,11 @@ flowchart TD
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **항생제 복용** - 정해진 간격과 기간(전형적인 경증 5일 기본, 호전이 불충분하면 7\~10일까지 연장) 준수; amoxicillin, cephalexin은 음식과 관계없이 복용; 남은 약을 재사용하거나 나누지 않음
+* **항생제 복용** - 정해진 간격과 기간(전형적인 경증 5일 기본, 호전이 불충분하면 7\~10일까지 연장) 준수; amoxicillin <mark style="color:blue;">\[파목신]</mark>, cephalexin <mark style="color:blue;">\[팔렉신]</mark>은 음식과 관계없이 복용; 남은 약을 재사용하거나 나누지 않음
   * 호흡곤란, 얼굴·입술 부종, 전신 두드러기는 즉시 중단하고 응급 진료; 심한 설사, 혈변, 지속되는 복통은 항생제 관련 장염 평가
-* **NSAID** - ibuprofen과 dexibuprofen은 같은 계열이므로 함께 복용하지 않음; 위장관 출혈·검은 변·소변량 감소는 중단하고 진료; 임신·수유 확인
+* **cephalexin** <mark style="color:blue;">\[팔렉신]</mark> - 페니실린·세팔로스포린 알레르기 확인; 신기능 저하 시 감량
+* **ceftriaxone** <mark style="color:blue;">\[트리악손]</mark> - 매일 내원하여 투여; 세팔로스포린·페니실린 알레르기 확인
+* **NSAID** - ibuprofen과 dexibuprofen <mark style="color:blue;">\[애니펜]</mark>은 같은 계열이므로 함께 복용하지 않음; 위장관 출혈·검은 변·소변량 감소는 중단하고 진료; 임신·수유 확인
 * **재평가** - 24\~48시간 이내 임상 경과 확인; 초기의 가벼운 홍반 증가나 남은 홍반만으로 치료 실패로 판단하지 않음
   * 48\~72시간에 호전이 시작되지 않으면 진단, 순응도, 농양·이물, 결절성 림프관염, 내성균 재평가
   * **괴사성근막염·패혈증이 의심되면 영상검사를 기다리느라 외과적 평가를 지연하지 않음**

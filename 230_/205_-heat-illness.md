@@ -37,7 +37,7 @@
   * 열 생성 증가 : amphetamine, methylphenidate, cocaine, MDMA, 마황(ephedra), 갑상선호르몬 과량
   * 피부혈류·심박출 반응 저하 : β-blocker
   * 발한 증가·수분 소실 위험 : SSRI, SNRI 등 일부 항우울제(위험은 성분·환자 상태에 따라 다름)
-  * 탈수·저혈압·신손상 위험 : 이뇨제, ACE 억제제/ARB, ARNI, 하제, NSAID(이뇨제와 ACE 억제제/ARB·ARNI 병용 시 위험 증가)
+  * 탈수·저혈압·콩팥손상 위험 : 이뇨제, ACE 억제제/ARB, ARNI, 하제, NSAID(이뇨제와 ACE 억제제/ARB·ARNI 병용 시 위험 증가)
   * 탈수 시 독성 증가 또는 인지·갈증 저하 : lithium, benzodiazepine, opioid
   * 알코올 남용
 
@@ -69,7 +69,7 @@
 * 반복되는 구토·설사로 경구 섭취가 불가능함  `중등도 이상 탈수`
 * 운동 중 실신 또는 반복 실신  `심장성 실신` `부정맥`
 * 심한 근육통·근력저하, 갈색뇨 또는 핍뇨  `횡문근융해` `열손상`
-* 급성 신손상·간손상·유의한 전해질 이상·응고 이상이 검사에서 확인됨  `열손상`
+* 급성콩팥손상·간손상·유의한 전해질 이상·응고 이상이 검사에서 확인됨  `열손상`
 * 고령자·영유아·임신부·심혈관질환·신장질환 등 고위험군의 중등도 이상 증상  `열탈진` `열손상`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
@@ -86,7 +86,7 @@
 
 ### <mark style="color:orange;">아형 감별</mark>
 
-<table><thead><tr><th width="140">아형</th><th width="110">중심체온</th><th width="130">CNS 이상</th><th width="220">핵심 소견</th><th>치료 방향</th></tr></thead><tbody><tr><td><strong>열부종</strong></td><td>정상</td><td>없음</td><td>손·발목 등 의존 부위의 경미한 부종</td><td>거상, 필요시 압박 스타킹</td></tr><tr><td><strong>열경련</strong></td><td>정상~경도 상승</td><td>없음</td><td>큰 근육(종아리·허벅지·복부)의 통증성 경련</td><td>안정·스트레칭·경구 전해질</td></tr><tr><td><strong>과호흡 관련 손발연축</strong></td><td>정상~경도 상승</td><td>없음</td><td>입 주위·손발 저림 또는 연축</td><td>안심시키고 느린 호흡 유도; 봉지 재호흡 금지</td></tr><tr><td><strong>열실신</strong></td><td>정상~경도 상승</td><td>짧은 실신 후 완전 회복</td><td>장시간 기립 또는 자세 변화 후 실신</td><td>눕히고 다리 거상; 심장성 실신 감별</td></tr><tr><td><strong>열탈진</strong></td><td>보통 ＜40℃</td><td>없음</td><td>쇠약·구역·다량 발한·빈맥·두통</td><td>적극적 냉각 + 경구 또는 필요시 IV 수분</td></tr><tr><td><strong>열손상</strong></td><td>가변적</td><td>없음</td><td>횡문근융해·급성 신손상·간손상 등 표적장기 손상</td><td>응급실 평가 및 추적검사</td></tr><tr><td><strong>열사병</strong></td><td>흔히 약 40℃ 이상<br>(사전 냉각 시 예외)</td><td>있음(혼돈~혼수)</td><td>다기관부전 가능; 발한이 있을 수도 있음</td><td>119 요청과 동시에 즉시 전신 냉각</td></tr></tbody></table>
+<table><thead><tr><th width="140">아형</th><th width="110">중심체온</th><th width="130">CNS 이상</th><th width="220">핵심 소견</th><th>치료 방향</th></tr></thead><tbody><tr><td><strong>열부종</strong></td><td>정상</td><td>없음</td><td>손·발목 등 의존 부위의 경미한 부종</td><td>거상, 필요시 압박 스타킹</td></tr><tr><td><strong>열경련</strong></td><td>정상~경도 상승</td><td>없음</td><td>큰 근육(종아리·허벅지·복부)의 통증성 경련</td><td>안정·스트레칭·경구 전해질</td></tr><tr><td><strong>과호흡 관련 손발연축</strong></td><td>정상~경도 상승</td><td>없음</td><td>입 주위·손발 저림 또는 연축</td><td>안심시키고 느린 호흡 유도; 봉지 재호흡 금지</td></tr><tr><td><strong>열실신</strong></td><td>정상~경도 상승</td><td>짧은 실신 후 완전 회복</td><td>장시간 기립 또는 자세 변화 후 실신</td><td>눕히고 다리 거상; 심장성 실신 감별</td></tr><tr><td><strong>열탈진</strong></td><td>보통 ＜40℃</td><td>없음</td><td>쇠약·구역·다량 발한·빈맥·두통</td><td>적극적 냉각 + 경구 또는 필요시 IV 수분</td></tr><tr><td><strong>열손상</strong></td><td>가변적</td><td>없음</td><td>횡문근융해·급성콩팥손상·간손상 등 표적장기 손상</td><td>응급실 평가 및 추적검사</td></tr><tr><td><strong>열사병</strong></td><td>흔히 약 40℃ 이상<br>(사전 냉각 시 예외)</td><td>있음(혼돈~혼수)</td><td>다기관부전 가능; 발한이 있을 수도 있음</td><td>119 요청과 동시에 즉시 전신 냉각</td></tr></tbody></table>
 
 ### <mark style="color:orange;">검사</mark>
 
@@ -209,7 +209,7 @@ flowchart TD
 
 ### <mark style="color:orange;">열손상</mark>
 
-* 열탈진과 유사한 임상 양상에 횡문근융해, 급성 신손상, 간손상 또는 응고 이상 등 표적장기 손상이 동반되지만 뚜렷한 CNS 기능 이상은 없는 상태
+* 열탈진과 유사한 임상 양상에 횡문근융해, 급성콩팥손상, 간손상 또는 응고 이상 등 표적장기 손상이 동반되지만 뚜렷한 CNS 기능 이상은 없는 상태
   * 일부 운동성 열 질환 분류에서 열탈진과 열사병 사이에 두는 범주이며, 모든 지침이 독립된 진단명으로 채택한 것은 아님
   * 혼돈·이상행동 등이 있었다가 냉각 후 회복되었다면 열손상으로 낮춰 분류하지 않음
 * 단순 열탈진으로 관리하지 말고 응급실 평가와 추적검사를 시행
@@ -341,7 +341,7 @@ flowchart TD
 {% hint style="danger" %}
 **⚠️ 해열제는 열사병 치료에 사용하지 않음**
 
-* 열사병은 체온 설정점이 상승하는 감염성 발열과 기전이 다르므로 acetaminophen, ibuprofen, aspirin은 체온을 낮추지 못하며, 간손상·신손상·응고장애를 악화시킬 수 있음 <mark style="color:$info;">\[SCCM 2025]</mark>
+* 열사병은 체온 설정점이 상승하는 감염성 발열과 기전이 다르므로 acetaminophen, ibuprofen, aspirin은 체온을 낮추지 못하며, 간손상·콩팥손상·응고장애를 악화시킬 수 있음 <mark style="color:$info;">\[SCCM 2025]</mark>
 * dantrolene도 권고되지 않음 <mark style="color:$info;">\[SCCM 2025]</mark>
 {% endhint %}
 

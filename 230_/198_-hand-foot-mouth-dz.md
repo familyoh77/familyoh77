@@ -268,7 +268,7 @@ lidocaine 함유 구강 국소제는 소아 감염성 구강궤양에서 경구 
 > **처방례 1. 15 ㎏ 소아 - acetaminophen**
 >
 > ```
-> 세토펜현탁액 32 ㎎/㎖   1회 6 ㎖   q4~6h prn  (최대 5회/d)   총 90 ㎖
+> 세토펜현탁액 32 ㎎/㎖  1회 6 ㎖  q4~6h  필요시  (1일 최대 5회)  총 90 ㎖
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">세토펜현탁액 32 ㎎/㎖</mark>](https://health.kr/drug/A11A0610B0025)
@@ -278,7 +278,7 @@ lidocaine 함유 구강 국소제는 소아 감염성 구강궤양에서 경구 
 > **처방례 2. 15 ㎏ 소아, 탈수 없음 - dexibuprofen (허가 외 사용)**
 >
 > ```
-> 맥시부펜시럽 12 ㎎/㎖   1회 6 ㎖   q4~6h prn  (최대 4회/d)   75 ㎖ 1병
+> 맥시부펜시럽 12 ㎎/㎖  1회 6 ㎖  q4~6h  필요시  (1일 최대 4회)  75 ㎖ 1병
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">맥시부펜시럽 12 ㎎/㎖</mark>](https://health.kr/drug/2019102900054)
@@ -291,7 +291,7 @@ lidocaine 함유 구강 국소제는 소아 감염성 구강궤양에서 경구 
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **해열·진통제** - acetaminophen 또는 ibuprofen/dexibuprofen 중 한 가지를 필요시 사용; 두 계열을 정기적으로 교차·병용하지 않음; 1회 용량과 1일 최대 횟수를 체중 기준으로 재확인
+* **해열·진통제** <mark style="color:blue;">\[세토펜현탁액]</mark>·<mark style="color:blue;">\[맥시부펜시럽]</mark> - acetaminophen 또는 ibuprofen/dexibuprofen 중 한 가지를 필요시 사용; 두 계열을 정기적으로 교차·병용하지 않음; 1회 용량과 1일 최대 횟수를 체중 기준으로 재확인
   * 탈수가 의심되면 ibuprofen/dexibuprofen을 보류하고 수분 상태 평가
 * **탈수 예방** - 차갑고 부드러운 음식·음료를 소량씩 자주 제공; 소변량, 눈물, 입안 건조로 탈수를 확인하는 방법 교육
 * **사용하지 않을 약** - 국소 lidocaine·benzocaine 구강제를 소아에게 임의로 사용하지 않음; 가려움이 심하지 않으면 항히스타민제는 대개 불필요

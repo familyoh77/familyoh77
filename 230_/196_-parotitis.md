@@ -307,8 +307,8 @@ flowchart TD
 > **처방례 1. 성인 외래 경증\~중등도 세균성 이하선염**
 >
 > ```
-> 오구멘틴정 625 ㎎/T   1T     tid        × 7~10일
-> 부루펜정 200 ㎎/T     1~2T   tid prn
+> 오구멘틴정 625 ㎎/T  1T  tid × 7~10일
+> 부루펜정 200 ㎎/T  1~2T  tid  필요시
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">오구멘틴정 625 ㎎</mark>](https://health.kr/drug/A11A1130A0289) · [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://health.kr/drug/A11A0500A0097)
@@ -320,8 +320,8 @@ flowchart TD
 > **처방례 2. 성인, 감수성 균 확인 후 혐기성균·치성 감염 가능성이 낮은 경우**
 >
 > ```
-> 팔렉신캡슐 500 ㎎/C   1C     qid        × 7~10일
-> 부루펜정 200 ㎎/T     1~2T   tid prn
+> 팔렉신캡슐 500 ㎎/C  1C  qid × 7~10일
+> 부루펜정 200 ㎎/T  1~2T  tid  필요시
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">팔렉신캡슐 500 ㎎</mark>](https://health.kr/drug/A11A0570A0301) · [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://health.kr/drug/A11A0500A0097)
@@ -331,8 +331,8 @@ flowchart TD
 > **처방례 3. 성인, 즉시형 페니실린 과민반응 등으로 다른 적절한 항생제를 사용할 수 없는 경우**
 >
 > ```
-> 훌그램캡슐 150 ㎎/C   2C     qid        × 7~10일
-> 부루펜정 200 ㎎/T     1~2T   tid prn
+> 훌그램캡슐 150 ㎎/C  2C  qid × 7~10일
+> 부루펜정 200 ㎎/T  1~2T  tid  필요시
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">훌그램캡슐 150 ㎎</mark>](https://health.kr/drug/A11A1270A0184) · [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://health.kr/drug/A11A0500A0097)
@@ -342,7 +342,7 @@ flowchart TD
 > **처방례 4. 성인 바이러스성 이하선염**
 >
 > ```
-> 부루펜정 200 ㎎/T     1~2T   tid prn
+> 부루펜정 200 ㎎/T  1~2T  tid  필요시
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://health.kr/drug/A11A0500A0097)
@@ -354,8 +354,9 @@ flowchart TD
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
 * **항생제 복용** - 임의로 중단·연장하지 않음; 심한 설사·혈변·수포성 발진·호흡곤란은 중단하고 즉시 진료
-* **amoxicillin/clavulanate** - 식사 시작 시 복용; 시럽은 흔들어 복용하고 조제 후 냉장보관하여 7일 이내 사용, 더 길면 새로 조제
-* **clindamycin** - 충분한 물과 함께 복용하고 직후 눕지 않음; 복용 중 또는 종료 후 심한 수양성 설사·혈변·복통은 C. difficile 감염 평가, 지사제를 임의로 복용하지 않음
+* **amoxicillin/clavulanate** <mark style="color:blue;">\[오구멘틴]</mark> - 식사 시작 시 복용; 시럽은 흔들어 복용하고 조제 후 냉장보관하여 7일 이내 사용, 더 길면 새로 조제
+* **cephalexin** <mark style="color:blue;">\[팔렉신]</mark> - 페니실린·세팔로스포린 알레르기 확인; 신기능 저하 시 감량
+* **clindamycin** <mark style="color:blue;">\[훌그램]</mark> - 충분한 물과 함께 복용하고 직후 눕지 않음; 복용 중 또는 종료 후 심한 수양성 설사·혈변·복통은 C. difficile 감염 평가, 지사제를 임의로 복용하지 않음
 * **침 분비 자극** - 세균성·폐쇄성은 무설탕 껌·사탕, 통증·부종이 심해지면 중단하고 폐쇄 여부 재평가; **볼거리는 신맛 사탕·레몬·신 음식을 피함**; 어린 소아에게 단단한 사탕을 주지 않음
 * **자가 관리** - 충분한 수분 섭취(탈수는 침 정체와 감염 위험을 높임), 온찜질·부드러운 마사지, 저작·연하가 어려우면 부드러운 음식
 * **재진 기준**
