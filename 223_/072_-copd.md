@@ -663,9 +663,11 @@ flowchart TD
 
 * amoxicillin : 500 ㎎ tid ×5일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">파목신</mark>](https://www.health.kr/drug/A11A0570A0284)<mark style="color:blue;">]</mark>
 * doxycycline : 첫날 100 ㎎ bid, 이후 100 ㎎ qd × 4일(총 5일) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark>
-  * 중증 감염에서의 100 ㎎ bid 유지와 구분하고 신부전·임부·수유부·12세 미만 등 금기를 확인함
+  * 중증 감염에서의 100 ㎎ bid 유지 요법과 구분함
+  * 주요 금기 : 신부전, 중증 간기능 이상, 중증 근무력증, isotretinoin 등 레티노이드 병용, 임부·수유부, 12세 미만
 * clarithromycin : 500 ㎎ bid ×5일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">클래리시드</mark>](https://www.health.kr/drug/A11ABBBBB1594)<mark style="color:blue;">]</mark>
-  * 신기능에 따른 감량, QT 연장 위험 및 병용약 상호작용을 확인. 특히 simvastatin 등 병용금기 약제 확인
+  * 신기능에 따른 감량과 병용약 상호작용을 확인
+  * 주요 금기 : QT 연장·심실성 부정맥 병력, 저칼륨혈증·저마그네슘혈증, 중증 간장애; simvastatin·lovastatin, domperidone, ticagrelor, ivabradine, colchicine 등과 병용 금기
 
 **대체제**
 
@@ -851,7 +853,7 @@ J42(상세불명의 만성 기관지염)는 비폐쇄성 만성 기관지염에�
 >
 > 약제 정보: [<mark style="color:blue;">소론도정 5 ㎎</mark>](https://www.health.kr/drug/A11A4290B0015) · [<mark style="color:blue;">클래리시드필름코팅정 500 ㎎</mark>](https://www.health.kr/drug/A11ABBBBB1594) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
 >
-> _✽ 임상적으로 유의한 급성 악화에서는 전신 스테로이드 5일 단기 요법을 사용하며, GOLD 기준 prednisolone 40 ㎎/d를 아침 식후 복용함(NICE는 30 ㎎/d). 항생제는 화농성 가래를 포함한 증상 조합, 이전 객담 배양 또는 기계환기 필요 등을 근거로 결정하며 CRP 상승만으로 시작하지 않음. Clarithromycin은 신기능에 따른 감량, QT 연장 위험 및 simvastatin 등 병용금기 약제를 확인함. 벤토린은 위 외래 자가 사용 상한을 적용하며, 그 이상이 필요하면 임의 증량하지 않고 재평가함. 의료진 감시하 급성기 반복 투여는 별도 프로토콜로 시행함. 48\~72시간 내 반응을 확인하고 회복 후 장시간 유지치료를 최적화함._
+> _✽ 임상적으로 유의한 급성 악화에서는 전신 스테로이드 5일 단기 요법을 사용하며, GOLD 기준 prednisolone 40 ㎎/d를 아침 식후 복용함(NICE는 30 ㎎/d). 항생제는 화농성 가래를 포함한 증상 조합, 이전 객담 배양 또는 기계환기 필요 등을 근거로 결정하며 CRP 상승만으로 시작하지 않음. clarithromycin은 신기능에 따른 감량, 주요 금기(QT 연장·심실성 부정맥 병력, 저칼륨혈증·저마그네슘혈증, 중증 간장애), simvastatin 등 병용 금기 약제를 확인함. 벤토린은 위 외래 자가 사용 상한을 적용하며, 그 이상이 필요하면 임의 증량하지 않고 재평가함. 의료진 감시하 급성기 반복 투여는 별도 프로토콜로 시행함. 48\~72시간 내 반응을 확인하고 회복 후 장시간 유지치료를 최적화함._
 
 ***
 
@@ -866,7 +868,9 @@ J42(상세불명의 만성 기관지염)는 비폐쇄성 만성 기관지염에�
 * **전신 스테로이드 단기 요법** - 1일 용량을 아침 식후 복용; 통상 5일 요법은 감량 없이 종료 가능하나 최근 반복 투여·장기 복용·부신기능저하 위험은 별도 평가; 혈당 상승(당뇨병 환자 주의), 수면장애·기분 변화 안내
 * **항생제** - 처방 용량·기간 준수, 남은 약을 다음 악화 때 임의 복용 금지; 2\~3일 내 호전이 없거나 악화되면 재평가
   * 심한 설사·혈변·황달은 즉시 연락; 호흡곤란·안면부종 등 중증 알레르기 반응은 응급 평가
-* **clarithromycin** <mark style="color:blue;">\[클래리시드]</mark> - QT 연장·심실성 부정맥 병력은 금기; simvastatin·lovastatin·domperidone·ticagrelor·colchicine 등 병용 금기; 두근거림·심한 어지럼은 즉시 진료, 실신은 즉시 응급실
+* **clarithromycin** <mark style="color:blue;">\[클래리시드]</mark> - 금기와 병용약 확인; 두근거림·심한 어지럼은 즉시 진료, 실신은 즉시 응급실
+  * 금기 : QT 연장·심실성 부정맥 병력, 저칼륨혈증·저마그네슘혈증, 중증 간장애
+  * 병용 금기 : simvastatin, lovastatin, domperidone, ticagrelor, ivabradine, colchicine 등
 * **가정 산소** - 처방 유량과 사용시간 준수, 임의로 유량을 높이지 않음; 처방 유량에서도 목표 산소포화도를 유지하지 못함, 졸림·의식 변화·심한 호흡곤란은 즉시 진료; 사용 공간의 금연·화기 금지
 * **roflumilast** <mark style="color:blue;">\[닥사스]</mark> - 복용 초기 설사·구역이 흔함, 체중 정기 측정; 유의한 체중 감소, 심한 복통, 새로 생기거나 악화된 불면·불안·우울·자살 생각은 즉시 알림
 * **theophylline** - 유효 농도와 독성 농도의 차이가 적어 임의 용량 변경 금지; clarithromycin·erythromycin·ciprofloxacin 등과 상호작용하고, 금연 시 청소율이 감소할 수 있음

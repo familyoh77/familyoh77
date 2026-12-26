@@ -276,7 +276,8 @@ flowchart TD
 * doxycycline : 100 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark> <mark style="color:$info;">\[ATS/IDSA 2019]</mark>
   * amoxicillin을 사용할 수 없을 때의 대안 <mark style="color:$info;">\[KDCA 2026]</mark>
   * 2018년 국내 지침은 폐렴구균의 높은 tetracycline 내성을 이유로 단독요법을 권하지 않음 <mark style="color:$info;">\[Infect Chemother 2018]</mark>. 투여 시 48\~72시간 임상 반응을 반드시 확인
-  * 신기능 관련 : 모노신은 신부전 금기이므로, 일반적인 doxycycline의 신기능 조정 불필요 원칙을 그대로 적용하지 않음
+  * 주요 금기 : 신부전, 중증 간기능 이상, 중증 근무력증, isotretinoin 등 레티노이드 병용, 임부·수유부
+    * 신부전 환자에게는 감량하여 쓰지 않고 다른 약제를 선택함
 * penicillin 알레르기 : 알레르기 유형에 따라 cephalosporin(cefpodoxime, cefuroxime) 또는 respiratory FQ(결핵 가능성 평가 후)를 고려
   * 단, SJS/TEN·DRESS 등 중증 지연형 반응 병력이 있으면 β-lactam으로 경험적으로 대체하지 않고 전문 평가
 * Macrolide (azithromycin, clarithromycin)는 높은 내성률을 고려하여 경험적 단독 1차 선택에서 제외. 지역 폐렴구균 macrolide 내성률이 ＜25%임이 확인된 경우에만 단독요법 고려
@@ -299,11 +300,12 @@ flowchart TD
 * 병용 약제
   * macrolide : azithromycin 500 ㎎ 1일 후 250 ㎎ qd ×4일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지스로맥스</mark>](https://health.kr/drug/A11AGGGGA5794)<mark style="color:blue;">]</mark> 또는 clarithromycin 500 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">클래리시드</mark>](https://health.kr/drug/A11ABBBBB1594)<mark style="color:blue;">]</mark>
     * 폐렴구균의 높은 macrolide 내성은 단독요법을 피하는 근거이며, β-lactam 병용 시 macrolide는 비전형균 치료를 위해 사용
-    * azithromycin·clarithromycin은 QT 연장 병력·저칼륨혈증·QT 연장 약물 병용 등 위험을 확인. clarithromycin은 CYP3A4를 억제하므로 simvastatin·lovastatin과 병용하지 않음
+    * azithromycin 투여 전 확인 : QT 연장 병력, 저칼륨혈증, QT 연장 약물 병용 등
+    * clarithromycin 주요 금기 : QT 연장·심실성 부정맥 병력, 저칼륨혈증·저마그네슘혈증, 중증 간장애; simvastatin·lovastatin, domperidone, ticagrelor, ivabradine, colchicine 등과 병용 금기
     * azithromycin 신기능 조정 : 통상 용량 조정 불필요. 단, GFR ＜10 ㎖/min에서는 신중 투여
     * clarithromycin 신기능 조정 : 일반정은 CrCl ≤30 ㎖/min에서 1일 용량을 절반으로 감량(본문의 500 ㎎ bid 요법은 250 ㎎ bid로 감량). 서방정과 구분
   * doxycycline : 100 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark>
-    * 금기 : 신부전, 중증 간기능장애, 임부·수유부, 레티노이드 병용 등
+    * 주요 금기 : 신부전, 중증 간기능 이상, 중증 근무력증, isotretinoin 등 레티노이드 병용, 임부·수유부
 
 **또는 단독요법 : Respiratory FQ**
 
@@ -495,7 +497,7 @@ flowchart TD
 >
 > 약제 정보: [<mark style="color:blue;">모노신정 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042) · [<mark style="color:blue;">타이레놀정 500 ㎎</mark>](https://www.health.kr/drug/2021082400002)
 >
-> _✽amoxicillin을 사용할 수 없을 때의 대안. 폐렴구균의 tetracycline 내성이 높으므로 48\~72시간 임상 반응을 반드시 확인. penicillin 알레르기는 유형을 확인하여 cephalosporin 등 다른 대체 약제와 비교. 신부전·중증 간기능장애는 금기. 식도 자극 예방을 위해 충분한 물(200 ㎖ 이상)과 함께 복용하고 복용 후 30분간 눕지 않도록 안내._
+> _✽amoxicillin을 사용할 수 없을 때의 대안. 폐렴구균의 tetracycline 내성이 높으므로 48\~72시간 임상 반응을 반드시 확인. penicillin 알레르기는 유형을 확인하여 cephalosporin 등 다른 대체 약제와 비교. 신부전, 중증 간기능 이상, 중증 근무력증, 레티노이드 병용은 금기. 식도 자극 예방을 위해 충분한 물(200 ㎖ 이상)과 함께 복용하고 복용 후 30분간 눕지 않도록 안내._
 
 > **처방례 3. 외래 CAP - 동반 질환 있음 (병용요법)**
 >
@@ -506,7 +508,7 @@ flowchart TD
 >
 > 약제 정보: [<mark style="color:blue;">오구멘틴정 625 ㎎</mark>](https://www.health.kr/drug/A11A1130A0289) · [<mark style="color:blue;">모노신정 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042)
 >
-> _✽외래 치료가 가능한 안정된 환자 중 동반 질환이 있는 CAP. amox/clav+doxycycline 병용의 5일 예시이며 doxycycline 대신 macrolide를 병용할 수 있음. 모노신은 신부전·중증 간기능장애 등이 금기이므로 만성콩팥병 동반 시 확인. 임상 안정성과 원인균·합병증에 따라 기간 조정. 해열·진통제가 필요하면 천식, 소화성궤양, 심혈관질환, 신·간기능 저하, 탈수와 제품별 금기를 확인하여 선택. 중등증·불안정 소견이 있으면 입원 평가를 우선._
+> _✽외래 치료가 가능한 안정된 환자 중 동반 질환이 있는 CAP. amox/clav+doxycycline 병용의 5일 예시이며 doxycycline 대신 macrolide를 병용할 수 있음. 모노신은 신부전, 중증 간기능 이상, 중증 근무력증, 레티노이드 병용 등이 금기이므로 투여 전 확인. 임상 안정성과 원인균·합병증에 따라 기간 조정. 해열·진통제가 필요하면 천식, 소화성궤양, 심혈관질환, 신·간기능 저하, 탈수와 제품별 금기를 확인하여 선택. 중등증·불안정 소견이 있으면 입원 평가를 우선._
 
 > **처방례 4. 외래 CAP - 동반 질환 있음 (Respiratory FQ 단독요법)**
 >
@@ -526,9 +528,11 @@ flowchart TD
 * **항생제 공통** - 처방 용량·기간 준수, 임의 중단·연장 금지
 * **amoxicillin** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">파목신</mark>](https://www.health.kr/drug/A11A0570A0284)<mark style="color:blue;">]</mark> - 식후 복용하면 위장 자극 감소; 설사가 심하면 즉시 연락
 * **amoxicillin/clavulanate** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오구멘틴</mark>](https://www.health.kr/drug/A11A1130A0289)<mark style="color:blue;">]</mark> - 식사 시작 시 복용(위장 자극 감소); 설사가 심하면 즉시 연락
-* **doxycycline** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark> - 신부전 여부 확인(금기); 물 200 ㎖ 이상으로 복용하고 30분간 눕지 않음(식도 자극 방지); 제산제·철분제와 간격을 두고 복용; 광과민 주의
+* **doxycycline** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark> - 신부전·중증 간기능 이상·중증 근무력증 및 레티노이드 복용 여부 확인(금기); 물 200 ㎖ 이상으로 복용하고 30분간 눕지 않음(식도 자극 방지); 제산제·철분제와 간격을 두고 복용; 광과민 주의
 * **fluoroquinolone** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">크라비트</mark>](https://health.kr/drug/A11AOOOOO7621)<mark style="color:blue;">]</mark>·<mark style="color:blue;">\[</mark>[<mark style="color:blue;">아벨록스</mark>](https://health.kr/drug/A11AGGGGA2033)<mark style="color:blue;">]</mark>·<mark style="color:blue;">\[</mark>[<mark style="color:blue;">팩티브</mark>](https://health.kr/drug/A11AKKKKK0502)<mark style="color:blue;">]</mark> - 제산제, 철분·아연·마그네슘·칼슘 보충제와 제품별 권장 간격 준수; 힘줄 통증·말초 감각 이상·심한 신경계 증상은 중단하고 즉시 상담
-* **macrolide** <mark style="color:blue;">\[지스로맥스]</mark>·<mark style="color:blue;">\[클래리시드]</mark> - 심장질환·QT 연장 위험 및 병용약 확인; domperidone 병용 금기; 클래리시드는 simvastatin·lovastatin·ticagrelor·colchicine 등도 병용 금기; 두근거림·심한 어지럼은 즉시 진료, 실신은 즉시 응급실
+* **macrolide** <mark style="color:blue;">\[지스로맥스]</mark>·<mark style="color:blue;">\[클래리시드]</mark> - 심장질환·QT 연장 위험 및 병용약 확인; domperidone 병용 금기; 두근거림·심한 어지럼은 즉시 진료, 실신은 즉시 응급실
+  * 클래리시드 금기 : QT 연장·심실성 부정맥 병력, 저칼륨혈증·저마그네슘혈증, 중증 간장애
+  * 클래리시드 병용 금기 : simvastatin, lovastatin, domperidone, ticagrelor, ivabradine, colchicine 등
 * **NSAID** <mark style="color:blue;">\[부루펜]</mark> - 발열·통증이 있을 때만 식후 복용; 다른 NSAID와 중복 금지; 소화성궤양·위장관 출혈, 기관지천식 또는 그 병력, 탈수, 신기능 저하 등 제품별 금기·주의사항 확인
 * **acetaminophen** <mark style="color:blue;">\[타이레놀]</mark> - 필요시 복용; 감기약과 동일 성분 중복 금지
   * 금기 : 소화성궤양, 심한 간·콩팥·심장 기능 저하, 심한 혈액 이상, 아스피린 천식 또는 그 병력, 삼환계 항우울제·바르비탈계 약물 복용
@@ -585,6 +589,7 @@ flowchart TD
 #### <mark style="color:$primary;">항생제를 처방받았다면</mark>
 
 * 아목시실린(파목신)은 식후에, 아목시실린/클라불란산(오구멘틴)은 식사를 시작할 때 복용하면 속이 덜 불편합니다. 설사가 심하면 즉시 알려 주세요.
+* 독시사이클린을 처방받았다면 신장·간질환이나 근무력증이 있는지, 이소트레티노인(여드름약)을 복용 중인지 미리 알려 주세요.
 * 독시사이클린은 물 200 ㎖ 이상과 함께 복용하고 30분간 눕지 마세요. 제산제나 철분제는 흡수를 줄이므로 시간 간격을 두고 드세요. 햇빛에 민감해질 수 있으니 외출할 때 자외선을 차단하세요.
 * 크라비트·아벨록스·팩티브는 제산제나 철분·아연·마그네슘·칼슘 보충제와 함께 먹으면 흡수가 줄어듭니다. 복용 간격을 확인하세요. 힘줄 통증, 손발 저림, 심한 어지럼·혼란 같은 신경 증상이 생기면 중단하고 즉시 상담하세요.
 * 기침약(코푸시럽, 코데닝)을 처방받았다면 기침 때문에 잠들기 어려울 때만 드세요. 졸릴 수 있으므로 운전과 음주를 피하고, 다른 감기약·수면제와 함께 드시지 마세요. 숨이 느려지거나 깨우기 어려우면 즉시 응급 진료를 받으세요.
