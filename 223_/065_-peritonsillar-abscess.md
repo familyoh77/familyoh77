@@ -1,22 +1,30 @@
-# 편도주위농양 Peritonsillar Abscess
+# 편도 주위 농양 Peritonsillar Abscess
 
 ## <mark style="color:green;">일반 사항</mark>
 
-* 편도주위농양 (Peritonsillar Abscess, PTA) : 구개 편도의 capsule과 인두 수축근 사이의 편도주위 공간에 고름이 축적된 상태
-  * 편도주위 연조직염 (Peritonsillar Cellulitis) : 같은 부위에 감염·염증은 있으나 고름이 고이지 않은 단계 - 조기 발견 시 항생제 단독으로 치료 가능
+* 편도주위농양 (Peritonsillar Abscess, PTA) : 구개 편도의 capsule과 인두 수축근 사이의 편도주위 공간에 고름이 축적된 상태 - 배농과 항생제 병행이 표준 치료
+* 편도주위 연조직염 (Peritonsillar Cellulitis) : 같은 부위에 감염·염증은 있으나 고름이 고이지 않은 단계 - 배농 없이 항생제로 치료
 * 성인의 두경부 심부 감염 중 가장 흔한 형태
 * 주로 20\~40세의 젊은 성인에 호발하며 청소년에서도 흔함
 * 합병증 : 기도 폐쇄, 부인두(인두옆) 공간 농양, 후인두 농양, 하행 괴사성 종격동염, 내경정맥 패혈성 혈전정맥염 (Lemierre 증후군), 경동맥 침식·가성동맥류에 의한 출혈, 흡인성 폐렴, 패혈증
 
 ## <mark style="color:green;">원인</mark>
 
-* 유발 기전(가설) : 급성 편도염의 편도주위 확산 또는 Weber 점액선(편도 상극 부위 소타액선) 감염 → 편도주위 연조직염 → 농양 형성으로 진행
-* 위험인자 : 흡연, 반복성 편도염
+#### <mark style="color:orange;">병태생리</mark>
+
+* 급성 편도염의 편도주위 확산 또는 Weber 점액선(편도 상극 부위 소타액선) 감염(가설) → 편도주위 연조직염 → 농양 형성
+
+#### <mark style="color:orange;">원인균</mark>
+
 * 대부분 호기성·혐기성 균주의 복합 감염
-* 호기성 균주 : Group A Streptococcus (GAS, _S. pyogenes_), _Streptococcus anginosus_ group, _S. aureus_, _H. influenzae_
-* 혐기성 균주 : _Fusobacterium necrophorum_, _Peptostreptococcus_ spp., _Prevotella_ spp.
-  * _F. necrophoru&#x6D;_&#xC740; 청소년·젊은 성인에서 상대적으로 많으며, _S. anginosus_ group 검출 환자는 _F. necrophorum_ 검출 환자보다 평균 연령이 높았음 <mark style="color:$info;">\[Sci Rep 2026]</mark>
-  * _F. necrophorum_ 감염은 Lemierre 증후군(내경정맥 패혈성 혈전정맥염 + 전이성 패혈 색전, 주로 폐)의 주요 원인균임을 유념
+  * 호기성 : Group A Streptococcus (GAS, _S. pyogenes_), _Streptococcus anginosus_ group, _S. aureus_, _H. influenzae_
+  * 혐기성 : _Fusobacterium necrophorum_, _Peptostreptococcus_ spp., _Prevotella_ spp.
+* _F. necrophorum_ : 청소년·젊은 성인에서 상대적으로 많으며, Lemierre 증후군의 주요 원인균
+* _S. anginosus_ group : _F. necrophorum_ 검출 환자보다 평균 연령이 높음 <mark style="color:$info;">\[Sci Rep 2026]</mark>
+
+#### <mark style="color:orange;">위험인자</mark>
+
+* 흡연, 반복성 편도염
 
 ## <mark style="color:green;">임상 양상</mark>
 
@@ -33,32 +41,32 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 분비물을 삼키지 못하는 심한 침흘림, 빠르게 진행하는 구강저·경부 부종  `기도 폐쇄`
-* 협착음(stridor), 호흡곤란, 저산소혈증·청색증, tripod position  `기도 폐쇄` `급성 후두개염`
-* 의식 저하 또는 호흡 피로 징후  `호흡부전`
-* 악하 공간 부종·경결, 혀 거상  `Ludwig's angina`
-* 경부 강직·운동 제한, 하악각 아래 경부 종창  `후인두 농양` `부인두 농양`
-* 영상에서 부인두·후인두 등 심부 경부 공간으로의 확산  `심경부 감염`
-* <mark style="background-color:red;">인후통이 호전된 뒤 고열·오한이 새로 생기거나 재발</mark>  `Lemierre 증후군`
-* <mark style="background-color:red;">고열이 지속되면서 편측 경부 통증·종창, 흉막성 흉통, 호흡곤란 또는 혈담 동반</mark>  `Lemierre 증후군`
-* 구강 내 출혈·객혈 또는 편도 부위 박동성 종괴  `경동맥 침식` `가성동맥류`
-* 흉골 뒤 통증, 경부 하부·흉벽 부종  `하행 괴사성 종격동염`
-* 저혈압, 빈맥, 의식 변화  `패혈증`
+* 분비물을 삼키지 못하는 심한 침흘림, 빠르게 진행하는 구강저·경부 부종 `기도 폐쇄`
+* 협착음(stridor), 호흡곤란, 저산소혈증·청색증, tripod position `기도 폐쇄` `급성 후두개염`
+* 의식 저하 또는 호흡 피로 징후 `호흡부전`
+* 악하 공간 부종·경결, 혀 거상 `Ludwig's angina`
+* 경부 강직·운동 제한, 하악각 아래 경부 종창 `후인두 농양` `부인두 농양`
+* 영상에서 부인두·후인두 등 심부 경부 공간으로의 확산 `심경부 감염`
+* <mark style="background-color:red;">인후통이 호전된 뒤 고열·오한이 새로 생기거나 재발</mark> `Lemierre 증후군`
+* <mark style="background-color:red;">고열이 지속되면서 편측 경부 통증·종창, 흉막성 흉통, 호흡곤란 또는 혈담 동반</mark> `Lemierre 증후군`
+* 구강 내 출혈·객혈 또는 편도 부위 박동성 종괴 `경동맥 침식` `가성동맥류`
+* 흉골 뒤 통증, 경부 하부·흉벽 부종 `하행 괴사성 종격동염`
+* 저혈압, 빈맥, 의식 변화 `패혈증`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
 * PTA 의심(특히 소아, 조절되지 않는 당뇨병 또는 면역저하 환자)
-* 심한 개구 장애로 구강 내 관찰·시술이 불가능  `하극·심부 농양`
-* 경구 수분·약물 섭취 불가  `탈수`
-* 양측성 편도주위 팽윤  `양측성 PTA`
-* 배농 후 24\~48시간에도 개구 장애·발열·인후통 미호전 또는 그 전 악화  `배농 불충분` `다방성 농양`
-* 항생제 치료 중 편측 팽윤·삼킴 통증 진행  `연조직염의 농양 진행`
+* 심한 개구 장애로 구강 내 관찰·시술이 불가능 `하극·심부 농양`
+* 경구 수분·약물 섭취 불가 `탈수`
+* 양측성 편도주위 팽윤 `양측성 PTA`
+* 배농 후 24\~48시간에도 개구 장애·발열·인후통 미호전 또는 그 전 악화 `배농 불충분` `다방성 농양`
+* 항생제 치료 중 편측 팽윤·삼킴 통증 진행 `연조직염의 농양 진행`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* <mark style="background-color:red;">PTA 2회 이상 발생, 또는 PTA 회복 후 반복성 편도염</mark>  `재발성 PTA`
-* 항생제에 반응하지 않는 편측 편도 비대·무통성 궤양  `편도 종양`
-* 양측 편도 비대 + 후경부 림프절병증·비장비대 또는 amoxicillin 투여 후 발진  `전염단핵구증`
+* <mark style="background-color:red;">PTA 2회 이상 발생, 또는 PTA 회복 후 반복성 편도염</mark> `재발성 PTA`
+* 항생제에 반응하지 않는 편측 편도 비대·무통성 궤양 `편도 종양`
+* 양측 편도 비대 + 후경부 림프절병증·비장비대 또는 amoxicillin 투여 후 발진 `전염단핵구증`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -75,7 +83,7 @@
 
 #### <mark style="color:$primary;">초음파 및 진단적 흡인</mark>
 
-<mark style="color:cyan;">**초음파검사**</mark>
+**초음파검사**
 
 * 농양 cavity 확인 및 needle aspiration 유도에 유용
 * 구강 내 초음파 (Intraoral ultrasound) : 농양 vs 연조직염 감별 시 우선 고려할 수 있는 영상
@@ -83,18 +91,19 @@
   * 민감도 91%, 특이도 75%로 <mark style="background-color:red;">농양 배제에 비교적 유용하나, 특이도가 중등도여서 확진에는 한계</mark> <mark style="color:$info;">\[Acad Emerg Med 2023]</mark>
 * 경부 초음파 : 민감도 80%, 특이도 81%로 심한 trismus 등 구강 내 접근이 어려울 때 대안 <mark style="color:$info;">\[Acad Emerg Med 2023]</mark>
 
-<mark style="color:cyan;">**고름 흡인**</mark>
+**고름 흡인**
 
 * 진단 겸 치료법
 * 고름이 흡인되지 않아도 연조직염으로 단정하지 말고, <mark style="background-color:red;">천자 위치 오류, 작은 농양, 다방성 농양, 하극·후방 농양을 고려하여</mark> 초음파·CT 또는 이비인후과 평가
 
 #### <mark style="color:$primary;">CT (조영 증강)</mark>
 
-* 적응증
-  * <mark style="background-color:red;">진단이 불확실하거나 초기 흡인에 실패한 경우</mark>
-  * <mark style="background-color:red;">심한 trismus로 구강 내 평가가 어렵고 초음파도 시행할 수 없는 경우</mark>
-  * <mark style="background-color:red;">하극·후방 농양 의심</mark>
-  * <mark style="background-color:red;">부인두·후인두 농양, Ludwig's angina 등 심부 확산 의심</mark>
+**적응증**
+
+* <mark style="background-color:red;">진단이 불확실하거나 초기 흡인에 실패한 경우</mark>
+* <mark style="background-color:red;">심한 trismus로 구강 내 평가가 어렵고 초음파도 시행할 수 없는 경우</mark>
+* <mark style="background-color:red;">하극·후방 농양 의심</mark>
+* <mark style="background-color:red;">부인두·후인두 농양, Ludwig's angina 등 심부 확산 의심</mark>
 
 ### <mark style="color:orange;">감별</mark>
 
@@ -120,48 +129,13 @@
 ***
 
 ```mermaid
-flowchart TD
-    A["편도주위농양 의심"] --> B["Red Flags의 즉각 조치 <br/>항목에 해당?"]
-    B -- "예" --> C["즉각 조치 <br/>(기도 확보 준비, <br/>응급 이송)"]
-    B -- "아니오" --> D["전형적 소견이며 <br/>숙련된 시술 가능?"]
-    D -- "예" --> G["needle aspiration <br/>또는 절개 배농"]
-    D -- "아니오" --> E["초음파, 필요시 조영 CT <br/>또는 이비인후과 의뢰"]
-    E --> Q["평가 결과?"]
-    Q -- "농양 확인" --> R["약물 단독 <br/>치료 대상¹⁾?"]
-    Q -- "연조직염에 <br/>합당" --> P
-    Q -- "농양 미확인, <br/>임상적 의심 지속" --> J1["당일 이비인후과 평가 <br/>(영상 재평가, 배농)"]
-    R -- "아니오" --> G
-    R -- "예" --> P["외래 치료 가능²⁾?"]
-    G --> H["충분한 배농?"]
-    H -- "예" --> P
-    H -- "아니오" --> J2["당일 이비인후과 재평가 <br/>(영상, 추가 배농)"]
-    P -- "아니오" --> W["전원 또는 <br/>입원 치료"]
-    P -- "예" --> I["항생제, 진통제, <br/>수분 보충"]
-    I --> M["24~48시간 내 <br/>재평가에서 호전?"]
-    M -- "예" --> N["항생제 기간 완료, <br/>재발 시 절제술 상담"]
-    M -- "아니오 또는 <br/>그 전에 악화" --> J3["당일 이비인후과 재평가 <br/>(영상, 추가 배농)"]
-
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef decision fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef caution fill:#fdebd0,stroke:#e67e22
-    classDef lab fill:#e8f8e8,stroke:#4caf50
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    classDef followup fill:#d0e8ff,stroke:#1a6abf
-    class A start
-    class B,D,Q,R,H,P,M decision
-    class C emergency
-    class J1,J2,J3,W caution
-    class E lab
-    class G,I care
-    class N followup
 ```
-
-<p align="center"><strong>편도주위농양 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;background-color:red;">저자 재구성 (참고 문헌 : Ann Emerg Med 2023; Otolaryngol Head Neck Surg 2020; Acad Emerg Med 2023; Diagnostics 2025)</mark></em></p>
 
 > ¹⁾_<mark style="background-color:red;">비복잡성 PTA이고 전문의가 약물 단독 치료가 가능하다고 판단하며, 치료 실패 시 즉시 배농할 수 있는 경우.</mark>_\
 > ²⁾_<mark style="background-color:red;">기도가 안정적이고 활동성 출혈이 없으며, 경구 섭취와 24\~48시간 내 추적이 가능하고 입원 기준에 해당하지 않는 경우.</mark>_\
 > _<mark style="background-color:red;">평가나 치료 중 Red Flags의 즉각 조치 항목이 나타나면 즉시 응급 이송.</mark>_
+
+<p align="center"><strong>편도주위농양 진단 및 치료 알고리듬</strong><br><em><mark style="color:$info;background-color:red;">저자 재구성 (참고 문헌 : Ann Emerg Med 2023; Otolaryngol Head Neck Surg 2020;</mark></em> <br><em><mark style="color:$info;background-color:red;">Acad Emerg Med 2023; Diagnostics 2025)</mark></em></p>
 
 ***
 
@@ -169,15 +143,15 @@ flowchart TD
 
 ### <mark style="color:orange;">치료 방침</mark>
 
-* 치료 원칙 : 기도 평가 + 배농(needle aspiration 또는 I\&D)을 통한 감염원 조절 + 항생제 + 수분·통증 조절
-  * 임상적으로 의미 있는 농양에는 배농과 항생제 병행이 전통적인 표준 치료
-  * <mark style="background-color:red;">약물 단독 치료는 다음을 모두 충족하는 비복잡성 PTA에서만 고려</mark>
-    * <mark style="background-color:red;">기도 위험, 심부 확산, 패혈증, 현저한 trismus가 없음</mark>
-    * <mark style="background-color:red;">전문의가 약물 단독 치료가 가능하다고 판단</mark>
-    * <mark style="background-color:red;">치료 실패 시 즉시 배농할 수 있고 24\~48시간 내 추적 가능</mark>
 * PTA가 의심되면 당일 평가하여 배농 여부와 치료 계획을 결정하고, 배농이 필요하지만 직접 시행하기 어려우면 당일 의뢰
+* 기도 상태를 먼저 평가한 뒤 배농, 항생제, 수분 보충, 통증 조절을 시행
+* 배농(needle aspiration 또는 I\&D)과 항생제 병행이 표준 치료
+* 약물 단독 치료는 다음을 모두 충족하는 비복잡성 PTA에서만 고려
+  * 기도 위험, 심부 확산, 패혈증, 현저한 trismus가 없음
+  * 전문의가 약물 단독 치료가 가능하다고 판단
+  * 치료 실패 시 즉시 배농할 수 있고 24\~48시간 내 추적 가능
 
-<mark style="color:cyan;">**입원 기준**</mark>
+##### <mark style="color:cyan;">입원 기준</mark>
 
 * 기도 폐쇄 위험 또는 심경부 감염 확산 의심
 * 심한 탈수 또는 경구 섭취 불가
@@ -241,15 +215,7 @@ flowchart TD
 * interval tonsillectomy : 재발성 PTA(특히 2회 이상), 반복성 편도염 병력, 편도 비대로 인한 기도 문제 또는 종양 의심 시 전문과 상담
 * 수술 시점은 급성 염증이 가라앉은 뒤 환자 상태와 전문과 판단에 따라 결정
 * 급성기 편도절제술(quinsy tonsillectomy)은 선택된 환자에서 시행할 수 있으나 routine 치료는 아님
-
-{% hint style="info" %}
-<mark style="background-color:red;">**2025년 무작위시험** : 단일기관, CT로 확인된 1 ㎝ 이상의 비복잡성 편측 농양 성인 41명</mark>\
-<mark style="background-color:red;">∘ 48시간 치료 성공률은 즉시 편도절제술군이 국소마취 I\&D군보다 높았음(100% vs 75%; I\&D 실패 5명 중 4명은 농양 위치 확인 실패)</mark>\
-<mark style="background-color:red;">∘ 수술 후 출혈은 절제술군 7/21명, 배농군 0/20명이었고, 절제술군 5명은 지혈 재수술을 받음</mark> <mark style="color:$info;">\[Am J Otolaryngol 2025]</mark>\
-<mark style="background-color:red;">**2026년 후향적 코호트** : 단일기관 321명; 동측 재발은 I\&D 후 더 많았고(8.6% vs 0%), 수술 합병증은 편도절제술 후 더 많았음(13.6% vs 1.7%)</mark> <mark style="color:$info;">\[Sci Rep 2026]</mark>
-
-<mark style="background-color:red;">두 연구 모두 단일기관 자료이므로 표준 치료를 바꿀 근거로는 부족하며, 재발 감소 효과와 출혈 위험을 함께 고려하여 전문과에서 결정함</mark>
-{% endhint %}
+  * I\&D보다 재발은 적으나 수술 후 출혈 위험이 더 크므로, 시행 여부는 전문과에서 결정 <mark style="color:$info;">\[Am J Otolaryngol 2025; Sci Rep 2026]</mark>
 
 ## <mark style="color:green;">항생제</mark>
 
@@ -281,7 +247,7 @@ flowchart TD
 * 경험적 항생제가 원칙이며 routine 배양의 임상적 이득은 제한적임
 * 재발성 PTA, 면역저하, 중증 감염 또는 초기 적절한 치료에도 반응이 없을 때는 흡인액의 그람 염색·호기성/혐기성 배양 및 감수성 검사를 고려
 * <mark style="background-color:red;">독일 단일기관 입원 환자 코호트</mark> <mark style="color:$info;">\[Sci Rep 2026]</mark>
-  * <mark style="background-color:red;">_F. necrophorum_ 28명 중 27명(96.4%)이 penicillin과 ampicillin/sulbactam에, 28명 모두 clindamycin에 감수성을 보임; 국내 감수성률로 일반화하기는 어려움</mark>
+  * _<mark style="background-color:red;">F. necrophorum</mark>_ <mark style="background-color:red;"></mark><mark style="background-color:red;">28명 중 27명(96.4%)이 penicillin과 ampicillin/sulbactam에, 28명 모두 clindamycin에 감수성을 보임; 국내 감수성률로 일반화하기는 어려움</mark>
   * <mark style="background-color:red;">감수성 결과나 임상 경과에 따라 항생제를 변경·강화한 환자는 전체의 3.1%</mark>
 
 ### <mark style="color:orange;">경구 (외래)</mark>
@@ -291,7 +257,7 @@ flowchart TD
 * 중증 즉시형 페니실린 알레르기 : clindamycin 300\~450 ㎎ q6h <mark style="color:blue;">\[</mark>[<mark style="color:blue;">훌그램 150 ㎎</mark>](https://health.kr/drug/A11A1270A0184)<mark style="color:blue;">]</mark>; 지역 내성률과 _C. difficile_ 감염 위험 고려
 * 경증 비즉시형 페니실린 <mark style="background-color:red;">반응 : 병력을 재평가한 뒤 cephalosporin + metronidazole 고려(예: cefuroxime axetil 500 ㎎ bid + metronidazole 500 ㎎ tid)</mark>
 * <mark style="background-color:red;">중증 지연형 반응(SJS/TEN, DRESS, 약물 유발 장기 손상 등) : cephalosporin을 포함한 β-lactam을 피하고 clindamycin 등을 선택; 전문과 평가 병행</mark>
-* <mark style="background-color:red;">azithromycin은 _Fusobacterium_ 및 구강 혐기성균에 대한 효과를 신뢰하기 어려워 PTA의 대체제로 권고하지 않음</mark>
+* <mark style="background-color:red;">azithromycin은</mark> <mark style="background-color:red;"></mark>_<mark style="background-color:red;">Fusobacterium</mark>_ <mark style="background-color:red;"></mark><mark style="background-color:red;">및 구강 혐기성균에 대한 효과를 신뢰하기 어려워 PTA의 대체제로 권고하지 않음</mark>
 
 ### <mark style="color:orange;">정맥 주사 (입원)</mark>
 
@@ -426,8 +392,6 @@ flowchart TD
   * 889명 후향적 연구의 30일 재발 비교; 약제 동등성 또는 배농 생략을 입증한 연구는 아님
 * van de Loo J, et al. [The microbiological spectrum and clinical course of adolescents and adults with peritonsillar abscesses](https://pmc.ncbi.nlm.nih.gov/articles/PMC13434115/). Sci Rep 2026;16:23994
   * 321명 후향적 코호트의 원인균 분포·연령 특성·감수성, I\&D와 편도절제술의 재발·합병증
-* Voruz F, et al. [A randomized clinical trial of peritonsillar abscess treatment comparing drainage and tonsillectomy](https://pubmed.ncbi.nlm.nih.gov/41192203/). Am J Otolaryngol 2025;46(6):104745
-  * 성인 41명의 단일기관 시험; 48시간 성공률과 수술 후 출혈을 함께 해석
 * Lee YJ, et al. [The Efficacy of Corticosteroids in the Treatment of Peritonsillar Abscess: A Meta-Analysis](https://synapse.koreamed.org/articles/1157561). Clin Exp Otorhinolaryngol 2016;9(2):89-97
   * 스테로이드 병용의 단기 증상 개선과 근거의 한계
 * CDC. [Laboratory Testing for Epstein-Barr Virus (EBV)](https://www.cdc.gov/epstein-barr/php/laboratories/)
@@ -477,7 +441,7 @@ flowchart TD
 #### <mark style="color:$primary;">집에서 어떻게 관리하나요?</mark>
 
 * 충분한 수분 섭취 : 물, 보리차, 이온 음료 등을 자주 마셔 탈수를 예방하십시오.
-* 배농 부위에서 피가 나지 않고 주치의가 허용한 경우, <mark style="background-color:red;">따뜻한 소금물(물 1컵\[약 250 ㎖]에 소금 ½ 작은술\[약 3 g])로 **가볍게 가글**하면</mark> 인후 불편감 완화에 도움이 될 수 있습니다.
+* 배농 부위에서 피가 나지 않고 주치의가 허용한 경우, <mark style="background-color:red;">따뜻한 소금물(물 1컵\[약 250 ㎖]에 소금 ½ 작은술\[약 3 g])로</mark> <mark style="background-color:red;"></mark><mark style="background-color:red;">**가볍게 가글**</mark><mark style="background-color:red;">하면</mark> 인후 불편감 완화에 도움이 될 수 있습니다.
 * 부드럽고 삼키기 쉬운 음식 위주로 드십시오 (죽, 요구르트, 부드러운 면류 등).
 * **충분한 휴식**을 취하십시오. 고열이 있는 동안은 무리한 활동을 삼가십시오.
 * 흡연은 편도주위농양 발생과 연관되어 있으므로 금연하십시오.
