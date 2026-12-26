@@ -352,7 +352,7 @@ flowchart TD
 * 월경 시작 또는 직전부터 출혈이 많은 기간 동안 사용
 * ibuprofen : 400 ㎎ tid <mark style="color:blue;">[부루펜](https://www.health.kr/drug/A11A0500A0131)</mark>
 * naproxen sodium : 275 ㎎ tid <mark style="color:blue;">[아나프록스](https://www.health.kr/drug/A11ABBBBB2070)</mark>
-* 소화성 궤양, 신기능 저하, NSAID 과민증 등 금기/주의 확인; 다른 NSAID와 중복하지 않음. 부루펜은 국내 허가상 기관지천식 또는 그 병력 자체가 금기이며, 위장관궤양·출혈 또는 그 병력, 심한 간·신장·심장기능장애·고혈압 등 제품별 금기를 적용함(☞ [통증](001_-pain.md))
+* 소화성 궤양, 신기능 저하, NSAID 과민증 등 금기/주의 확인; 다른 NSAID와 중복하지 않음. 부루펜은 국내 허가상 기관지천식 또는 그 병력 자체가 금기이며, 위장관궤양·출혈 또는 그 병력, 심한 간·신장·심장기능장애·고혈압 등 제품별 금기를 적용함(☞ [통증](../220_/001_-pain.md))
 * VWD·혈소판 기능장애 등 출혈장애가 확인되었거나 의심되는 HMB에서는 NSAID를 일상적으로 사용하지 않고 혈액내과와 상의; 항응고제 복용 시에도 출혈 위험을 확인
 
 #### <mark style="color:$primary;">출혈장애·항응고제 관련 HMB</mark>

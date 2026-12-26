@@ -303,7 +303,7 @@ classDef blue fill:#d0e8ff,stroke:#1a6abf
 
 * 항생제 : 급성 세균성 전립선염은 중증도·내성 위험·이전 배양 결과에 따라 초기 정맥 또는 경구 요법을 선택하고 감수성 결과에 맞춰 조정. 만성 세균성 전립선염은 감수성과 금기 사항을 고려해 fluoroquinolone을 우선 고려
 * 통증·발열 : acetaminophen 또는 단기간 NSAID. NSAID는 신기능 저하·탈수·위장관 출혈·심혈관 위험을 평가하고 최소 유효 용량·기간 사용
-* 배뇨 증상 개선 : α-blocker(tamsulosin, alfuzosin, silodosin) (☞ [BPH](124_-benign-prostatic-hyperplasia-bph.md))
+* 배뇨 증상 개선 : α-blocker(tamsulosin, alfuzosin, silodosin) (☞ [BPH](124_-bph.md))
 
 #### <mark style="color:$primary;">Ⅰ. 급성 세균성 전립선염 (ABP)</mark>
 
@@ -358,7 +358,7 @@ classDef blue fill:#d0e8ff,stroke:#1a6abf
   * 아래 α-차단제의 CP/CPPS 목적 사용은 국내 BPH 적응증과 구분되는 허가 외 사용임
   * tamsulosin : 0.2 ㎎ qd 식후 복용으로 시작하여 반응·내약성에 따라 0.4 ㎎ qd 고려 <mark style="color:blue;">[하루날디](https://www.health.kr/drug/A11AOOOOO9776)</mark>. 기립저혈압·어지럼·사정 장애에 유의; 백내장 수술 예정 시 과거·현재 복용력을 안과에 알림
   * alfuzosin : 서방정 10 ㎎ qd 저녁식사 직후 <mark style="color:blue;">[자트랄엑스엘](https://www.health.kr/drug/A11AJJJJJ0228)</mark>; 씹거나 부수지 않음
-* BPH 동반 시 : 전립선 비대·LUTS가 있는 경우 5ARI 고려(CP/CPPS 자체의 치료제가 아니라 동반된 BPH/LUTS를 겨냥한 것임에 유의; 근거 수준 낮음 <mark style="color:$info;">[AUA 2025, Expert Opinion]</mark>); 6개월 이상 반응을 평가하고 효과가 있으면 BPH 경과에 따라 지속 (☞ [BPH](124_-benign-prostatic-hyperplasia-bph.md))
+* BPH 동반 시 : 전립선 비대·LUTS가 있는 경우 5ARI 고려(CP/CPPS 자체의 치료제가 아니라 동반된 BPH/LUTS를 겨냥한 것임에 유의; 근거 수준 낮음 <mark style="color:$info;">[AUA 2025, Expert Opinion]</mark>); 6개월 이상 반응을 평가하고 효과가 있으면 BPH 경과에 따라 지속 (☞ [BPH](124_-bph.md))
   * finasteride : 5 ㎎ qd <mark style="color:blue;">[프로스카](https://www.health.kr/drug/A11ABBBBB0944)</mark>
   * dutasteride : 0.5 ㎎ qd <mark style="color:blue;">[아보다트](https://www.health.kr/drug/A11AOOOOO4032)</mark>
 
