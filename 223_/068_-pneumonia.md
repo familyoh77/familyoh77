@@ -65,14 +65,10 @@
 * 바이러스 또는 비전형적 세균 시사 : 마른기침, 두통, 근육통, 영상 소견에 비해 경미한 청진 소견
 * 임상 양상이나 영상 소견만으로는 원인을 확실히 구별하기 어려움
 
-#### <mark style="color:$primary;">마이코플라스마 폐렴</mark>
+**마이코플라스마 폐렴**
 
 * 마른기침, 가벼운 인두염, 미열, 오한, 설사 등 가벼운 증상으로 시작
 * 호흡곤란은 드묾, 초기에 청진 소견이 뚜렷하지 않음
-
-{% hint style="warning" %}
-**국내&#x20;**_**M. pneumoniae**_**&#x20;macrolide 내성 주의** : 국내 보고(2017\~2022년)의 평균 macrolide 내성률은 69.7%임 <mark style="color:$info;">\[KDCA 2026]</mark>. 성인에서는 지역 역학과 임상 반응을 함께 보고 판단하며, macrolide 치료 후 48\~72시간에도 호전이 없으면 진단·중증도·합병증을 재평가한 뒤 doxycycline 또는 respiratory fluoroquinolone 전환을 고려
-{% endhint %}
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
@@ -108,61 +104,98 @@
 * 임상 소견 또는 영상검사만으로 바이러스와 세균 원인을 구별하기는 어려움
 * 경험적 항생제가 대체로 효과적이므로 외래 CAP에서는 원인균 검사를 일상적으로 시행하지 않음
 
-#### <mark style="color:$primary;">Diehr Rule - 성인 폐렴의 임상 진단 Tool</mark>
+### <mark style="color:orange;">성인 폐렴의 임상 진단 Tool</mark>
+
+#### <mark style="color:$primary;">Diehr Rule</mark>
 
 * 배점 : 콧물 −2점, 인후통 −1점, 근육통 +1점, 야간 발한 +1점, 가래(하루 종일) +1점, 호흡수 ＞25/분 +2점, 체온 ≥37.8℃ +2점
 * 판정 : 점수가 높을수록 폐렴 가능성 증가 (1점≒8.8%, 2점≒10.3%, 3점≒25.0%, ≥4점≒29.4%; 원 연구 집단의 관찰값)
 * 단독 사용보다 임상 판단의 보조 도구로 활용 <mark style="color:$info;">\[J Chronic Dis 1984]</mark>
 
-#### <mark style="color:$primary;">중증 CAP 진단 기준 (ATS/IDSA)</mark>
-
-* 주 기준 ≥1개 또는 부 기준 ≥3개 충족 시 중증 CAP
-
-<table><thead><tr><th width="300">주 기준 (Major criteria)</th><th>부 기준 (Minor criteria)</th></tr></thead><tbody><tr><td>• Vasopressor가 필요한 septic shock<br>• 침습적 mechanical ventilation이 필요한 호흡부전</td><td>• 호흡수 ≥30/분<br>• PaO₂/FiO₂ ratio ≤250<br>• Multilobar infiltrates<br>• Confusion/disorientation<br>• 요독증 (BUN ≥20 ㎎/㎗)<br>• Leukopenia (WBC ＜4,000/㎕, 항암 치료 등이 아닌 감염으로 인한 경우)<br>• Thrombocytopenia (PLT ＜100,000/㎕)<br>• Hypothermia (중심 체온 ＜36℃)<br>• 적극적인 수분 공급이 필요한 저혈압</td></tr></tbody></table>
-
 ### <mark style="color:orange;">영상검사</mark>
 
-* 흉부 X선 : 병력·진찰만으로는 폐렴을 확진하거나 배제하기 어려우므로, 폐렴이 의심되면 가능한 한 촬영함
-  * 특히 진단이 불확실하거나 vital sign 이상이 있는 환자, 고령 환자에서는 초기 CXR이 진단 정확도를 높임
-  * consolidation, air bronchogram, pleural effusion과 폐쇄성 병변 여부를 확인
-  * 초기 영상이 음성이어도 폐렴이 강하게 의심되면 반복 촬영 또는 CT 고려
-* 폐 초음파 (POCUS) : 숙련된 검사자가 표준화된 방법으로 시행할 수 있다면 CXR의 대안 또는 보조 검사로 활용 가능 <mark style="color:$info;">\[ATS 2025 조건부 권고, 낮은 근거]</mark>
-  * 확인 가능한 소견 : consolidation(tissue sign), dynamic air bronchogram, pleural effusion 등
-  * 한계 : B-line은 폐부종·간질성 폐질환 등에서도 나타나는 비특이적 소견이며, 심부 병변과 폐쇄성 병변·종양·폐색전증 등은 평가하기 어려움
-* 재평가 : 치료 중 악화하거나 48\~72시간에 호전이 없으면 즉시 영상 재평가(CXR 또는 POCUS, 필요시 CT)
-* 추적 영상 : 치료에 반응하여 5\~7일 내 회복되는 환자에서는 일상적으로 시행하지 않음
-  * 약 6주 후 추적 X선 고려 : 회복 중이나 증상이 남아 있거나, 흡연·50세 초과 등 폐암 위험인자가 있는 경우
-  * 증상 악화, 설명되지 않는 체중 감소, 동일 부위 반복, 폐쇄성 병변·종양 의심 : 6주를 기다리지 않고 조기에 재평가하며 필요시 흉부 CT
-  * 영상에서 병변 소실은 수 주가 걸리며, 고령·다엽 침범·흡연자에서는 12주까지 늦어질 수 있음
+**흉부 X선**&#x20;
+
+* 병력·진찰만으로는 폐렴을 확진하거나 배제하기 어려우므로, 폐렴이 의심되면 가능한 한 촬영을함
+* 진단이 불확실하거나 vital sign 이상이 있는 환자, 고령 환자에서는 초기 CXR이 진단 정확도를 높임
+* consolidation, air bronchogram, pleural effusion과 폐쇄성 병변 여부를 확인
+* 유의미한 흉막 삼출이 있으면 농흉 감별과 배액 여부 결정을 위해 thoracentesis 의뢰
+* 초기 영상이 음성이어도 폐렴이 강하게 의심되면 반복 촬영 또는 CT 고려
+
+**폐 초음파**
+
+* 숙련된 검사자가 표준화된 방법으로 시행할 수 있다면 CXR의 대안 또는 보조 검사로 활용 가능 <mark style="color:$info;">\[ATS 2025 조건부 권고, 낮은 근거]</mark>
+* 확인 가능한 소견 : consolidation(tissue sign), dynamic air bronchogram, pleural effusion 등
+* 한계 : B-line은 폐부종·간질성 폐질환 등에서도 나타나는 비특이적 소견이며, 심부 병변과 폐쇄성 병변·종양·폐색전증 등은 평가하기 어려움
+
+**재평가**
+
+* 치료 중 악화하거나 48\~72시간에 호전이 없으면 즉시 영상 재평가(CXR 또는 POCUS, 필요시 CT)
+
+**추적 영상**
+
+* 치료에 반응하여 5\~7일 내 회복되는 환자에서는 일상적으로 시행하지 않음
+* 약 6주 후 추적 X선 고려 : 회복 중이나 증상이 남아 있거나, 흡연·50세 초과 등 폐암 위험인자가 있는 경우
+* 증상 악화, 설명되지 않는 체중 감소, 동일 부위 반복, 폐쇄성 병변·종양 의심 : 6주를 기다리지 않고 조기에 재평가하며 필요시 흉부 CT
+* 영상에서 병변 소실은 수 주가 걸리며, 고령·다엽 침범·흡연자에서는 12주까지 늦어질 수 있음
 
 ### <mark style="color:orange;">실험실 검사</mark>
 
 * 대상 : 중등증 이상의 증상 또는 예상과 다른 진행 시 고려
-* WBC : 백혈구 증가·호중구 우세는 세균 감염을 지지할 수 있으나 바이러스와 세균을 확정적으로 구별하지 못함
+* **WBC** : 백혈구 증가·호중구 우세는 세균 감염을 지지할 수 있으나 바이러스와 세균을 확정적으로 구별하지 못함
   * 감염으로 인한 WBC ＜4,000/㎕는 중증 CAP 부 기준
-* CRP (항생제 처방 결정에는 현장진단검사, point-of-care CRP)
-  * 16세 이상에서 진찰 후에도 하기도감염의 항생제 필요성이 불확실할 때 활용 <mark style="color:$info;">\[NICE NG237]</mark>
-    * ＜20 ㎎/L : 항생제를 처방하지 않는 것이 원칙
-    * 20\~100 ㎎/L : 지연(back-up) 처방 고려
-    * ＞100 ㎎/L : 즉시 처방
+* **CRP** (항생제 처방 결정에는 현장진단검사, point-of-care CRP)
+  * 16세 이상에서 임상 평가 후에도 하기도감염의 항생제 필요성이 불확실할 때 보조적으로 활용
+  * CRP 수치별 해석 <mark style="color:$info;">\[NICE NG237]</mark>
+    * ＜20 ㎎/L : 항생제를 통상 처방하지 않음
+    * 20\~100 ㎎/L : 임상 소견·위험인자와 종합하여 back-up 항생제 여부 판단
+    * ＞100 ㎎/L : 즉시 항생제 처방 권고
   * 이미 세균성 CAP가 의심되면 CRP가 낮다는 이유만으로 항생제를 보류하지 않음
-  * 소아와 확진된 COVID-19는 위 기준의 적용 대상이 아님
+  * 감염 초기, 고령자, 면역저하자에서는 낮은 CRP만으로 폐렴을 배제하지 않음
+  * 임신·산후기에는 CRP 반응이 다를 수 있음
   * 중증도·영상 소견과 함께 해석
-* Procalcitonin (PCT)
+  * 소아와 확진된 COVID-19는 위 기준의 적용 대상이 아님
+* **Procalcitonin** (PCT)
   * 세균 감염에서 상승하는 바이오마커로, 항생제 중단 판단과 치료 반응 평가에 보조적으로 사용
   * PCT가 낮아도 세균성 폐렴일 수 있으므로 항생제 시작·보류는 임상 판단에 따름
   * 입원 환자에서 치료 실패가 우려되면 치료 3\~4일째 CRP 또는 PCT를 측정하여 높거나 충분히 감소하지 않으면 재평가 <mark style="color:$info;">\[NICE NG250]</mark>
-* 가래 그람염색·배양 및 혈액배양 : 외래와 비중증 입원 CAP에서 일률적으로 시행하지 않음 <mark style="color:$info;">\[ATS/IDSA 2019]</mark>
-  * 중증 CAP, MRSA·녹농균 경험적 치료, 과거 호흡기 분리력 또는 최근 90일 내 입원하면서 비경구 항생제를 투여받은 경우에는 항생제 투여 전에 시행
-  * 질병관리청은 입원 환자에게 객담 그람염색·배양과 결핵균 검사를, 중증이면 혈액배양과 소변 항원검사를 추가하도록 함 <mark style="color:$info;">\[KDCA 2026]</mark>
-  * 중증에서는 검사 때문에 항생제 투여를 늦추지 않음
+* **가래 그람염색·배양 및 혈액배양**
+  * 목적
+    * 그람염색·배양, 혈액배양 : 원인균과 항생제 감수성을 확인하여, 경험적 항생제를 원인균에 맞게 바꾸거나 범위를 좁힘
+    * 결핵균 검사(핵산증폭검사, AFB 도말/배양) : 폐렴과 비슷하게 나타나는 폐결핵을 감별
+  * 외래와 비중증 입원 CAP : 일상적으로 시행하지 않음 <mark style="color:$info;">\[ATS/IDSA 2019]</mark>
+  * 시행 대상 <mark style="color:$info;">\[ATS/IDSA 2019]</mark>
+    * 중증 CAP
+    * MRSA·녹농균에 대한 경험적 치료를 하는 경우
+    * 과거 MRSA·녹농균이 분리된 경우(특히 호흡기 검체)
+    * 최근 90일 내 입원하면서 비경구 항생제를 투여받은 경우
+  * 질병관리청 : 입원 환자는 가래 그람염색·배양과 결핵균 검사, 중증이면 혈액배양과 소변 항원검사를 추가 <mark style="color:$info;">\[KDCA 2026]</mark>
+  * 검체는 항생제 투여 전에 채취하되, 중증에서는 검사 때문에 투여를 늦추지 않음
   * 공동(cavity)이 있으면 결핵균 핵산증폭검사·AFB 도말/배양을 우선 고려하고, 숙주·노출·영상에 따라 진균 검사를 선택
-* _S. pneumoniae_ 소변 항원 : routine 검사하지 않으며 중증 CAP에서 고려
-* _Legionella_ 소변 항원 : 중증 CAP 또는 여행·유행 등 역학적 위험이 있을 때 고려
+* **소변 항원검사** : _S. pneumoniae_, _Legionella_
+  * _Legionell&#x61;_&#xB294; 여행·유행 등 역학적 위험이 있으면 비중증에서도 고려
   * 중증이면 하기도 검체 배양 또는 핵산증폭검사 병행 고려
-* influenza 검사 : 지역사회 유행 시 신속 분자검사를 권장하며 신속 항원검사보다 선호
+* **influenza 검사** : 지역사회 유행 시 신속 분자검사를 권장하며 신속 항원검사보다 선호
   * SARS-CoV-2·RSV 등 검사는 유행 상황과 치료·격리 결정에 따라 시행
-* 중증, 치료 실패 시 기관지경 검사, 유의미한 흉막 삼출액이 있는 경우 thoracentesis 고려
+
+### <mark style="color:orange;">중증 CAP의 기준과 검사</mark>
+
+* 외래에서 중증이 의심되면 검사를 기다리지 않고 즉시 입원 의뢰하며, 아래 검사는 병원에서 시행
+
+#### <mark style="color:$primary;">중증 CAP 진단 기준 (ATS/IDSA)</mark>
+
+* 주 기준 ≥1개 또는 부 기준 ≥3개 충족 시 중증 CAP
+
+<table><thead><tr><th width="300">주 기준 (Major criteria)</th><th>부 기준 (Minor criteria)</th></tr></thead><tbody><tr><td>• Vasopressor가 필요한 septic shock<br>• 침습적 mechanical ventilation이 필요한 호흡부전<br><br><br><br><br><br><br></td><td>• 호흡수 ≥30/분<br>• PaO₂/FiO₂ ratio ≤250<br>• Multilobar infiltrates<br>• Confusion/disorientation<br>• 요독증 (BUN ≥20 ㎎/㎗)<br>• Leukopenia (WBC ＜4,000/㎕, 항암 치료 등이 아닌 감염으로 인한 경우)<br>• Thrombocytopenia (PLT ＜100,000/㎕)<br>• Hypothermia (중심 체온 ＜36℃)<br>• 적극적인 수분 공급이 필요한 저혈압</td></tr></tbody></table>
+
+* 외래에서 입원 여부를 결정할 때는 CRB-65, CURB-65 또는 PSI를 사용(☞「입원 치료 결정을 위한 Clinical Rules」)
+
+#### <mark style="color:$primary;">중증에서 추가하는 검사</mark>
+
+* 가래 그람염색·배양, 혈액배양 : 항생제 투여 전에 채취하되, 검사 때문에 투여를 늦추지 않음
+* 소변 항원검사 : _S. pneumoniae_, _Legionella_
+* _Legionella_ : 하기도 검체 배양 또는 핵산증폭검사 병행 고려
+* 기관지경 검사 : 치료에 반응하지 않거나 원인이 불분명하면 고려
 
 ### <mark style="color:orange;">감별</mark>
 
@@ -352,8 +385,8 @@ IDSA는 10개 권고 중 8개에 동의했으나, 동반 질환이 있는 외래
 #### <mark style="color:$primary;">확인된 Mycoplasma pneumoniae / Chlamydia pneumoniae</mark>
 
 * _M. pneumoniae_ : 성인에서는 macrolide, doxycycline 100 ㎎ bid, respiratory FQ 중에서 선택 <mark style="color:$info;">\[CDC]</mark>
-  * macrolide 사용 여부는 감수성·지역 역학 및 임상 반응으로 결정
-  * macrolide 치료에도 호전되지 않으면 진단·중증도·합병증과 내성 가능성을 재평가한 뒤 doxycycline 등으로 변경을 고려; respiratory FQ는 결핵 가능성 평가 후 선택
+  * 국내 macrolide 내성률이 높으므로(2017\~2022년 평균 69.7%) <mark style="color:$info;">\[KDCA 2026]</mark>, macrolide는 감수성·지역 역학과 임상 반응을 보고 사용
+  * macrolide 치료 후 48\~72시간에도 호전이 없으면 진단·중증도·합병증과 내성 가능성을 재평가한 뒤 doxycycline 등으로 변경을 고려; respiratory FQ는 결핵 가능성 평가 후 선택
 * _C. pneumoniae_ : azithromycin을 우선 선택; 대체제는 doxycycline 또는 respiratory FQ <mark style="color:$info;">\[CDC]</mark>
 
 ### <mark style="color:orange;">NICE 지침 (NG250, 2025; 2026.1 일부 갱신)</mark>
@@ -380,45 +413,6 @@ IDSA는 10개 권고 중 8개에 동의했으나, 동반 질환이 있는 외래
 ***
 
 ```mermaid
-flowchart TD
-    A["항생제 치료 또는 보류<br/>48~72시간 후"] --> P["항생제 투여 여부?"]
-    P -- "보류" --> Q["임상 반응?"]
-    Q -- "호전" --> R["항생제 없이 <br/>경과 관찰 지속"]
-    Q -- "호전 없음/악화" --> J
-    P -- "투여" --> B["임상 반응?"]
-    B -- "명확한 호전<br/>(해열, 증상 개선)" --> C["현 처방 유지"]
-    C --> D["임상 안정 기준과<br/>최소 치료 기간 충족?"]
-    D -- "예" --> E["항생제 중단 고려"]
-    D -- "아니오" --> F["현 처방 유지하며 <br/>재평가"]
-    B -- "부분 호전<br/>임상적으로는 안정" --> G["복약 순응도·흡수 확인<br/>24~48시간 면밀히 추적<br/>(호전 없으면 재평가)"]
-    B -- "호전 없음/악화" --> J["즉시 재평가"]
-    J --> X["Red Flags의 즉각 조치<br/>항목에 해당?"]
-    X -- "예" --> Y["즉각 조치"]
-    X -- "아니오" --> K["산소화·CXR/POCUS<br/>필요시 CT·배양"]
-    K --> L["원인 재평가"]
-    L -- "흉막 삼출·<br/>농흉·폐농양" --> M["병원 평가,<br/>합병증별 치료<br/>(필요시 배액)"]
-    L -- "진단 오류 가능" --> N["폐색전증, 심부전, <br/>결핵, 악성 종양 등 <br/>감별"]
-    L -- "항생제 보류 중<br/>세균 감염 의심" --> U["외래 치료 가능 시<br/>경험적 항생제 시작<br/>(필요시 병원 의뢰)"]
-    L -- "항생제 투여 중<br/>내성·흡수·용량 문제" --> O["검사 결과와 위험인자에 따라<br/>표적 조정 또는 입원 치료"]
-    L -- "세균 감염 가능성 낮고<br/>합병증 없이 안정" --> V["항생제 필요성 재평가 및<br/>임상 경과 면밀히 추적"]
-    L -- "원인 불명·불안정" --> W["병원 평가·의뢰"]
-
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef decision fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef caution fill:#fdebd0,stroke:#e67e22
-    classDef lab fill:#e8f8e8,stroke:#4caf50
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    classDef followup fill:#d0e8ff,stroke:#1a6abf
-    classDef plain fill:#ECECFF,stroke:#9370DB
-    class A start
-    class P,Q,B,D,X,L decision
-    class Y emergency
-    class J,M,O,W caution
-    class K lab
-    class N plain
-    class C,E,U care
-    class F,G,R,V followup
 ```
 
 > _악화하면 48\~72시간을 기다리지 않고 즉시 재평가함_
@@ -475,7 +469,7 @@ flowchart TD
 **2. 숙주 요인 (Host Problem)**
 
 * 치료가 적절하더라도 반응이 부족할 수 있는 상황
-  * 국소 부위 폐쇄 (이물질, 종양에 의한 폐쇄)
+  * 국소 부위 폐쇄 (이물질, 종양에 의한 폐쇄) - 의심되면 흉부 CT, 기관지경 검사 의뢰
   * 면역저하 (HIV, 고용량 스테로이드, 항암 치료)
   * 폐렴 합병증 : 농흉, 폐렴 주위 삼출액, 폐농양
 
