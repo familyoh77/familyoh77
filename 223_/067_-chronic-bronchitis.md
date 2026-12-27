@@ -33,7 +33,7 @@
 ### <mark style="color:orange;">위험인자 및 관련 요인</mark>
 
 * 흡연 : 가장 중요한 교정 가능 위험인자. 궐련 외 전자담배·가열담배 등 흡입 노출도 확인
-* 대기 오염 : 실내 조리·난방 연기, 실외 미세먼지·대기오염
+* 대기 오염 : 실내 조리·난방 연기, 실외 미세먼지 등
 * 직업성 분진·흄(fume)·화학물질 : 광업, 용접, 목공, 섬유·건설업 등
 * 소아기 중증 호흡기 감염 및 폐 성장 저하 병력
 * 폐결핵 병력(결핵 후 폐손상) : 기류 제한·기관지확장증의 위험인자이며, 결핵 유병률이 높았던 우리나라에서 특히 중요함
@@ -106,9 +106,9 @@
 
 * 만성 기관지염의 진단 기준은 아니며, 기류 제한 유무를 확인하여 COPD 동반 여부를 구분하기 위해 시행
 * 기관지확장제 투여 후 FEV₁/FVC <mark style="color:$info;">\[GOLD 2027]</mark>
-  * ＜0.70 : COPD의 만성 기관지염 표현형으로 평가
-  * ≥0.70 : 비폐쇄성 만성 기관지염. FEV₁ ＜80% 예측치이면 PRISm으로 평가
-  * <mark style="background-color:red;">0.60\~0.80 : 경계 범위이므로 다른 날 재검하여 확인</mark>
+  * ＜0.70 : 증상·노출력을 함께 평가하여 COPD가 확인되면 COPD의 만성 기관지염 표현형으로 분류
+  * ≥0.70 : 다른 원인을 배제하고 진단 기준에 맞으면 비폐쇄성 만성 기관지염으로 분류. FEV₁ ＜80% 예측치이면 PRISm으로 평가
+  * 0.60\~0.80 : 경계 범위이므로 다른 날 재검하여 확인
 * 투여 전 검사의 해석, 정상하한치(LLN) 적용 등 COPD 확진 과정은 COPD 챕터를 따름 (☞ [COPD](072_-copd.md))
 
 #### <mark style="color:$primary;">영상검사</mark>
@@ -128,8 +128,8 @@
 
 #### <mark style="color:$primary;">객담 검사</mark>
 
-* 주된 목적은 폐결핵 배제이며, 만성 기관지염의 진단을 위해 routine으로 시행하지 않음
-* 폐결핵 : 뚜렷한 원인 없이 기침과 객담이 2주 이상 지속되거나 흉부 X선, 증상, 위험인자에서 의심되면 항산균 도말·배양, 결핵균 핵산증폭검사 시행 (☞ [결핵](070_-tuberculosis.md))
+* 폐결핵 배제가 주된 목적이며, 비결핵항산균 폐질환이나 세균 감염이 의심될 때도 시행함. 만성 기관지염의 진단을 위해 routine으로 시행하지 않음
+* 폐결핵 : 뚜렷한 원인 없이 기침이 2주 이상 지속되면 흉부 X선으로 평가하고, 영상, 증상, 위험인자에서 결핵이 의심되면 항산균 도말·배양, 결핵균 핵산증폭검사 시행 (☞ [결핵](070_-tuberculosis.md))
 * 비결핵항산균 폐질환 : 의심되면 항산균 배양·균종 동정을 시행하고, 임상·영상 소견과 미생물학적 기준을 종합하여 진단
 * 일반 세균 배양 : 반복되는 농성 객담, 기관지확장증 또는 초기 치료 실패 시 고려
 
@@ -154,14 +154,14 @@
 * 증상 : CAAT(Chronic Airways Assessment Test; 기존 CAT와 문항·점수 호환) ≥10 또는 mMRC ≥2이면 증상 부하가 높은 것으로 보고 유지치료 선택과 추적에 활용
 * 악화 위험 <mark style="color:$info;">\[GOLD 2027]</mark>
   * 유지치료 시작 전 : 최근 1년 내 중등도 또는 중증 악화가 ≥1회이면 ABE 분류상 E군 (☞ [COPD](072_-copd.md))
-  * 유지치료 중 : ABE로 다시 분류하지 않고 <mark style="background-color:red;">COPD 챕터의</mark> 추적 치료 알고리듬에 따라 조정
+  * 유지치료 중 : ABE로 다시 분류하지 않고 COPD 챕터의 추적 치료 알고리듬에 따라 조정
 
 ### <mark style="color:orange;">급성 악화 시 평가</mark>
 
 * **감별** : 악화처럼 보이거나 악화와 함께 발생할 수 있음
   * 모든 환자 : 폐렴, 폐색전증, 심부전, 급성 관상동맥증후군, 부정맥, 기흉
-  * 기류 제한이 확인되지 않은 환자 : 위 질환과 함께 급성 기관지염, 천식, 기관지확장증 악화를 먼저 평가하고, ECOPD 진단은 폐활량검사로 COPD를 확인한 뒤에 내림
-* **ECOPD 중증도** : 현재의 임상 상태로 평가함
+  * 기류 제한이 확인되지 않은 환자 : 위 질환과 함께 급성 기관지염, 천식, 기관지확장증 악화를 먼저 평가함. 급성기 처치 후 안정되면 폐활량검사로 COPD 여부를 확인함
+* **ECOPD 중증도** : 현재의 임상 상태로 평가하며, 분류 기준은 COPD 챕터를 따름
   * 기본 평가 : 호흡곤란 정도, 호흡수, 심박수, SpO₂, 의식상태
   * 필요시 추가 : CRP, 동맥혈 가스 분석
 
@@ -172,13 +172,18 @@ flowchart TD
 A["만성 기침 + 객담"] --> B["Red Flags의 즉각 조치 또는<br/>당일 평가 항목에 해당?"]
 B -- "예" --> C["즉각 조치 또는<br/>당일 평가"]
 B -- "아니오" --> D["병력·진찰<br/>흉부 X선, spirometry"]
-D --> E["기관지확장제 투여 후<br/>FEV₁/FVC ＜0.70?"]
-E -- "아니오" --> G0["비폐쇄성<br/>만성 기관지염 가능"] --> G["•정의, 다른 원인,<br/>PRISm 확인<br/>•≤0.80이면 다른 날 재검"]
-E -- "예" --> F["•증상, 노출력,<br/>검사 품질 검토<br/>•≥0.60이면 다른 날 재검"]
+D --> E["기관지확장제 투여 후<br/>FEV₁/FVC?"]
+E -- "＞0.80" --> G0["비폐쇄성<br/>만성 기관지염 가능"]
+E -- "0.60~0.80" --> R["다른 날 재검"]
+E -- "＜0.60" --> F["증상, 노출력,<br/>검사 품질 검토"]
+R -- "≥0.70" --> G0
+R -- "＜0.70" --> F
+G0 --> G["정의, 다른 원인,<br/>PRISm 확인"]
 G --> H["•금연·노출 회피<br/>•원인 질환 치료"]
 G --> J["LABA/LAMA, ICS,<br/>장기 macrolide는<br/>routine 사용하지 않음"]
 H --> I["객담 불편 지속 시<br/>점액용해제 제한적 시험"]
-F -- "＜0.60 또는<br/>재검에서도 ＜0.70" --> K0["COPD 확인"] --> K["•금연·노출 회피<br/>•COPD 유지치료 및<br/>급성 악화 관리"]
+F --> K0["COPD 확인"]
+K0 --> K["•금연·노출 회피<br/>•COPD 유지치료 및<br/>급성 악화 관리"]
 classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
 classDef decision fill:#fff9c4,stroke:#ffe082
 classDef emergency fill:#f8d7da,stroke:#dc3545
@@ -192,14 +197,12 @@ class A start
 class B,E decision
 class C emergency
 class J caution
-class D lab
+class D,R lab
 class F,G plain
 class H,I care
 class K followup
 class K0,G0 diagnosis
 ```
-
-> _<mark style="background-color:red;">재검에서 ≥0.70이면 비폐쇄성 만성 기관지염으로 평가하고, 증상 변화에 따라 폐기능을 추적함</mark>_
 
 <p align="center"><strong>만성 기관지염 진단·치료 알고리듬</strong></p>
 
@@ -217,7 +220,7 @@ class K0,G0 diagnosis
   * 다른 원인과 동반 질환을 치료함
   * COPD 흡입제, 전신 스테로이드, 항생제를 경험적으로 장기 투여하지 않음
   * 추적 : 금연 여부와 증상 변화를 확인하고, 호흡곤란이 생기거나 증상이 진행하면 폐기능 검사를 재검하여 COPD로의 진행을 확인
-* COPD가 확인된 환자 : 유지치료, 악화 후 추적, 유지치료 강화는 COPD 챕터를 따름
+* COPD가 확인된 환자 : 유지치료와 단계 조정, 악화 후 추적은 COPD 챕터를 따름
 * 활동성 폐결핵이 의심되면 환자에게 마스크를 착용하도록 하고 다른 환자와의 접촉을 최소화하면서 당일 평가함
 * [예방접종](../231_/210_-vaccination.md) : 연령·기저질환별 접종 권고에 따라 인플루엔자, 코로나19, 폐렴구균, RSV 등 접종 여부 확인
 
@@ -228,7 +231,7 @@ class K0,G0 diagnosis
 * 수분 섭취 : 탈수를 피할 정도로 섭취; 심부전·신장질환 등으로 수분을 제한하는 환자는 기저질환 지침을 우선
 * 객담 배출 교육 : 효과적인 기침법
   * 매일 다량의 객담이 있으면 기관지확장증 등 원인을 평가하고, 필요시 oscillating PEP 등 기도청결요법 고려
-* 흡입제를 쓰는 COPD·천식 환자에서 기기별 사용법과 순응도를 <mark style="background-color:red;">확인하고, 필요시 교육함</mark>
+* 흡입제를 쓰는 COPD·천식 환자에서 기기별 사용법과 순응도를 확인하고, 필요시 교육함
 * 호흡 재활 : 기능 제한이 있는 COPD에서 고려하며, 특히 입원이 필요한 악화 후에는 조기에 시작
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
@@ -248,7 +251,7 @@ class K0,G0 diagnosis
   * 투여 기간 : 급성 호흡기질환에는 연속 10일 이상 투여하지 않음; 만성 질환에서는 이득과 이상반응을 재평가하며 조정
   * 금기 : 중증 신장애(CrCl ＜25 ㎖/min), 중증 간장애·간경변증, 소화성궤양, 시스타티오닌 합성효소 결핍
   * 경증·중등도 간장애에서는 1일 300 ㎎ 한도
-* **N-acetylcysteine**(NAC) : 급성질환 200 ㎎ tid, 만성질환 200 ㎎ bid(식전 복용) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">뮤테란</mark>](https://www.health.kr/drug/A11A1530A0114)<mark style="color:blue;">]</mark>
+* **N-acetylcysteine**(NAC) : 식전 복용. 급성질환 200 ㎎ tid, 만성질환 200 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">뮤테란</mark>](https://www.health.kr/drug/A11A1530A0114)<mark style="color:blue;">]</mark>
   * 금기 : 과민반응, 위·십이지장궤양, 해당 제형의 유당 관련 유전 질환
   * 신중 투여 : 천식(기관지연축 위험), 객담을 스스로 뱉어 내기 어려운 환자
   * amoxicillin·doxycycline 등 경구 항생제와는 ≥2시간 간격을 둠
@@ -275,8 +278,8 @@ class K0,G0 diagnosis
 **COPD 만성 기관지염 표현형의 추가 치료** : 적절한 유지 흡입치료에도 악화가 반복되는 COPD에서 호흡기내과와 협의하여 고려함. 악화 횟수 등 세부 적응 기준, 허가·급여 기준, 용법은 COPD 챕터를 따름
 
 * roflumilast : 만성 기관지염 증상과 FEV₁ ＜50% 예측치를 동반하고 이전 중증 악화 병력이 있는 COPD에서 추가 고려
-* dupilumab, mepolizumab : 삼제요법에도 악화가 지속되고 혈중 호산구 ≥300 cells/㎕인 COPD에서 추가 고려
-* <mark style="background-color:red;">생물학적 제제는 모두</mark> 비폐쇄성 만성 기관지염이나 급성 악화의 구제치료에는 사용하지 않음
+* dupilumab(만성 기관지염 동반 환자), mepolizumab(만성 기관지염 동반 여부와 무관) : 삼제요법에도 악화가 지속되고 혈중 호산구 ≥300 cells/㎕인 COPD에서 추가 고려
+* 생물학적 제제는 모두 비폐쇄성 만성 기관지염이나 급성 악화의 구제치료에는 사용하지 않음
 {% endhint %}
 
 ### <mark style="color:orange;">급성 악화 시</mark>
@@ -296,14 +299,13 @@ class K0,G0 diagnosis
 
 ## <mark style="color:red;">질병코드</mark>
 
-* J41 단순성 및 점액화농성 만성 기관지염 Simple and mucopurulent chronic bronchitis
 * J41.0 단순 만성 기관지염 Simple chronic bronchitis
 * J41.1 점액화농성 만성 기관지염 Mucopurulent chronic bronchitis
 * J41.8 단순 및 점액화농성 혼합형 만성 기관지염 Mixed simple and mucopurulent chronic bronchitis
 * J42 상세불명의 만성 기관지염 Unspecified chronic bronchitis
 
 {% hint style="danger" %}
-- J44.1은 급성 악화를 동반한 상세불명의 COPD 코드임. 폐활량검사와 임상 소견으로 COPD가 확인되지 않은 환자에게 보험 적용을 목적으로 추가하지 않음
+- J44.1-은 급성 악화를 동반한 상세불명의 COPD 코드이며, 중증도에 따라 5단위까지 기재함. 폐활량검사와 임상 소견으로 COPD가 확인되지 않은 환자에게 보험 적용을 목적으로 추가하지 않음
 - COPD가 확인된 만성 기관지염 표현형은 J44.- 코드를 사용함
 {% endhint %}
 
@@ -319,7 +321,7 @@ class K0,G0 diagnosis
 >
 > 약제 정보: [<mark style="color:blue;">엘도스캡슐 300 ㎎</mark>](https://www.health.kr/drug/A11A0431A0054)
 >
-> _✽ 금연·노출 회피와 다른 원인 평가가 우선임. 중증 신·간장애, 소화성궤양 등 금기를 확인하며, 경증·중등도 간장애에서는 1일 300 ㎎을 넘지 않음. 14일 투여 후 객담 불편이 줄지 않으면 연장하지 않음._
+> _✽ 금연·노출 회피와 다른 원인 평가가 우선임. 중증 신·간장애, 소화성궤양 등 금기를 확인함. 간장애가 없는 성인의 예이며, 경증·중등도 간장애에서는 1일 300 ㎎을 넘지 않음. 14일 투여 후 객담 불편이 줄지 않으면 연장하지 않음._
 
 ***
 
@@ -346,8 +348,8 @@ class K0,G0 diagnosis
 
 * GOLD. [Global Strategy for Prevention, Diagnosis and Management of COPD: 2027 Report](https://goldcopd.org/2027-gold-report-and-pocket-guide/). 2026
   * 만성 기관지염의 역학·예후, pre-COPD·PRISm, COPD 확인과 악화 위험 평가, 점액용해제·roflumilast·생물학적 제제의 적용 대상
-* <mark style="background-color:red;">Ramos FL, et al.</mark> [Clinical issues of mucus accumulation in COPD](https://doi.org/10.2147/COPD.S38938)<mark style="background-color:red;">. Int J Chron Obstruct Pulmon Dis 2014;9:139-150</mark>
-  * <mark style="background-color:red;">만성 기관지염·COPD의 점액 과다 분비와 배출 저하 기전, 금연의 효과</mark>
+* Ramos FL, et al. [Clinical issues of mucus accumulation in COPD](https://doi.org/10.2147/COPD.S38938). Int J Chron Obstruct Pulmon Dis 2014;9:139-150
+  * 만성 기관지염·COPD의 점액 과다 분비와 배출 저하 기전, 금연의 효과
 * Han MK, et al. [Bronchodilators in Tobacco-Exposed Persons with Symptoms and Preserved Lung Function](https://doi.org/10.1056/NEJMoa2204752). N Engl J Med 2022;387(13):1173-1184
   * RETHINC 무작위시험; 폐기능이 보존된 유증상 흡연 노출군에서 이중 기관지확장제의 증상 개선 효과가 입증되지 않음
 * Poole P, et al. [Mucolytic agents versus placebo for chronic bronchitis or chronic obstructive pulmonary disease](https://doi.org/10.1002/14651858.CD001287.pub6). Cochrane Database Syst Rev 2019;(5):CD001287
@@ -371,7 +373,7 @@ class K0,G0 diagnosis
 {% hint style="info" %}
 **만성 기관지염은 원인 확인과 금연이 핵심입니다**
 
-만성 기관지염은 다른 원인 없이 기침과 가래가 2년 연속으로 해마다 3개월 이상 지속되는 상태입니다. 폐 기능이 정상일 수도 있지만 일부에서는 COPD와 함께 나타나므로 폐활량검사로 확인하는 것이 중요합니다.
+만성 기관지염은 다른 원인 없이 기침과 가래가 2년 연속으로 해마다 3개월 이상 지속되는 상태입니다. 폐기능이 정상일 수도 있지만 일부에서는 COPD와 함께 나타나므로 폐활량검사로 확인하는 것이 중요합니다.
 
 2년이 될 때까지 기다리지 말고 다음의 경우 진료받으십시오.
 
@@ -387,13 +389,13 @@ class K0,G0 diagnosis
 
 #### <mark style="color:$primary;">증상이 갑자기 나빠지면 어떻게 하나요?</mark>
 
-* 평소보다 숨이 차거나 기침·가래가 갑자기 늘고 가래가 누렇거나 초록색으로 진해지면 진료받으십시오.
-* 증상 악화는 바이러스·세균 감염, 대기오염 또는 다른 심폐질환으로 생길 수 있습니다.
+* 평소보다 숨이 차거나, 기침이나 가래가 갑자기 늘거나, 가래가 누렇거나 초록색으로 변하면 진료받으십시오.
+* 증상 악화는 바이러스·세균 감염, 대기 오염 또는 다른 심폐질환으로 생길 수 있습니다.
 * 누런 가래가 있다고 모두 항생제가 필요한 것은 아닙니다. 진찰 후 폐렴 여부와 항생제 필요성을 판단합니다.
 
 #### <mark style="color:$primary;">자가 행동 계획(Action Plan)</mark>
 
-<table><thead><tr><th width="90">상태</th><th width="220">신호</th><th>대처</th></tr></thead><tbody><tr><td>평소</td><td>평소 수준의 기침·가래·호흡</td><td>금연, 노출 회피, 처방된 유지치료와 예방접종</td></tr><tr><td>경고</td><td>가래 양 증가·누렇게 진해짐, 숨참·기침 악화, 발열</td><td>주치의에게 연락하고, 아래 당일 진료 항목에 해당하면 그날 진료</td></tr><tr><td>위험</td><td>안정 시 심한 숨참, 청색증, 의식 변화, 다량이거나 늘어나는 객혈, 심한 가슴 통증, 산소포화도의 뚜렷한 저하</td><td>즉시 119 또는 응급실</td></tr></tbody></table>
+<table><thead><tr><th width="90">상태</th><th width="220">신호</th><th>대처</th></tr></thead><tbody><tr><td><strong>평소</strong></td><td>평소 수준의 기침·가래·호흡</td><td>금연, 노출 회피, 처방된 유지치료와 예방접종</td></tr><tr><td><strong>경고</strong></td><td>가래 양 증가·누렇게 진해짐, 숨참·기침 악화, 발열</td><td>주치의에게 연락하고, 아래 당일 진료 항목에 해당하면 그날 진료</td></tr><tr><td><strong>위험</strong></td><td>안정 시 심한 숨참, 청색증, 의식 변화, 다량이거나 늘어나는 객혈, 심한 가슴 통증, 산소포화도의 뚜렷한 저하</td><td>즉시 119 또는 응급실</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">일상생활에서 어떻게 관리하나요?</mark>
 
