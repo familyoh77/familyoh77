@@ -143,7 +143,7 @@ flowchart TD
     A["기침 환자"] --> B["Red Flags의<br/>즉각 조치 항목에 해당?"]
     B -- "예" --> C["즉각 조치"]
     B -- "아니오" --> D["Red Flags의<br/>당일 평가 항목에 해당?"]
-    D -- "예" --> E["<u>원인별 평가</u><br/>필요시 흉부 X선,<br/>인플루엔자·COVID-19·<br/>백일해 검사<br/>배제되면 기침 기간에<br/>따라 평가"]
+    D -- "예" --> E["<u>원인별 평가</u><br/>•필요시 흉부 X선,<br/>인플루엔자·COVID-19·<br/>백일해 검사<br/>•배제되면 기침 기간에<br/>따라 평가"]
     D -- "아니오" ---> F["기침 기간?"]
     F -- "성인 ＜3주<br/>소아 ≤4주" --> G["급성 기침"] --> G1["아래 알고리듬 2로 <br/>진행"]
     F -- "성인 3주 이상~8주 이하" --> PIC["아급성 기침"] --> PIC1["흉부 X선; <br/>PIC·백일해·천식 등 감별"]
@@ -158,10 +158,10 @@ flowchart TD
     classDef plain fill:#ECECFF,stroke:#9370DB
     classDef diagnosis fill:#fde8f0,stroke:#e91e8c
     classDef followup fill:#d0e8ff,stroke:#1a6abf
-    class A start
+    class G1,A start
     class B,D,F,PH decision
     class C emergency
-    class E,CC,G1,PIC1 plain
+    class E,CC,PIC1 plain
     class PIC,G diagnosis
     class P2,PIC2 followup
 ```
