@@ -413,7 +413,7 @@ class Z,END followup
 * guaifenesin, bromhexine 등 일부 성분의 연구가 있으나 결과와 임상적 유용성이 일관되지 않음
 * 만성 기도 질환이 동반된 경우에는 감기가 아니라 해당 질환과 객담 양상에 따라 선택
 * 이하 용량은 성인 기준
-* N-acetylcysteine·erdosteine의 금기·용량 제한은 만성 기관지염 챕터 참조 (☞ [거담제 및 점액용해제](067_-chronic-bronchitis.md#mucolytics))
+* N-acetylcysteine·erdosteine의 금기·용량 제한은 만성 기관지염 챕터 참조 (☞ [점액용해제 및 진해제](067_-chronic-bronchitis.md#mucolytics))
 
 ##### <mark style="color:cyan;">분비 촉진제 (Expectorant)</mark>
 
