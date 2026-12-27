@@ -153,7 +153,7 @@
 
 * 증상 : CAAT(Chronic Airways Assessment Test; 기존 CAT와 문항·점수 호환) ≥10 또는 mMRC ≥2이면 증상 부하가 높은 것으로 보고 유지치료 선택과 추적에 활용
 * 악화 위험 <mark style="color:$info;">\[GOLD 2027]</mark>
-  * 유지치료 시작 전 : 최근 1년 내 중등도 또는 중증 악화가 ≥1회이면 ABE 분류상 E군 (☞ COPD)
+  * 유지치료 시작 전 : 최근 1년 내 중등도 또는 중증 악화가 ≥1회이면 ABE 분류상 E군 (☞ [COPD](072_-copd.md))
   * 유지치료 중 : ABE로 다시 분류하지 않고 추적 치료 알고리듬에 따라 조정
 
 ### <mark style="color:orange;">급성 악화 시 평가</mark>
@@ -161,7 +161,7 @@
 * **감별** : 악화처럼 보이거나 악화와 함께 발생할 수 있음
   * 모든 환자 : 폐렴, 폐색전증, 심부전, 급성 관상동맥증후군, 부정맥, 기흉
   * 기류 제한이 확인되지 않은 환자 : 위 질환과 함께 급성 기관지염, 천식, 기관지확장증 악화를 먼저 평가하고, ECOPD 진단은 폐활량검사로 COPD를 확인한 뒤에 내림
-* **ECOPD 중증도** : 현재의 임상 상태로 평가함 (☞ COPD)
+* **ECOPD 중증도** : 현재의 임상 상태로 평가함 (☞ [COPD](072_-copd.md))
   * 기본 평가 : 호흡곤란 정도, 호흡수, 심박수, SpO₂, 의식상태
   * 필요시 추가 : CRP, 동맥혈 가스 분석
 
@@ -178,12 +178,8 @@ flowchart TD
     G --> H["금연·노출 회피<br/>원인 질환 치료"]
     G --> J["LABA/LAMA, ICS,<br/>장기 macrolide는<br/>routine 사용하지 않음"]
     H --> I["객담 불편 지속 시<br/>점액용해제 제한적 시험"]
-    F -- "COPD 확인" --> K["급성 증상 악화?"]
-    K -- "아니오" --> M["증상, 악화력, 호산구에 따라<br/>유지 흡입치료"]
-    K -- "예" --> L["ECOPD 중증도·감별 평가<br/>중증이면 즉각 조치"]
-    L --> N["SABA ± SAMA<br/>기존 유지 흡입제 지속"]
-    N --> O["항생제 : 다음 중 하나<br/>농성 객담 + 추가 증상<br/>이전 악화 시 배양 양성<br/>기계환기 필요"]
-    N --> Q["전신 스테로이드 :<br/>중등도·중증 악화"]
+    F -- "COPD 확인" --> K["금연·노출 회피<br/>COPD 챕터에 따라<br/>유지치료 및 급성 악화 관리"]
+
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
     classDef emergency fill:#f8d7da,stroke:#dc3545
@@ -192,17 +188,17 @@ flowchart TD
     classDef plain fill:#ECECFF,stroke:#9370DB
     classDef care fill:#e3f2ff,stroke:#2196f3
     class A start
-    class B,E,K decision
+    class B,E decision
     class C emergency
     class J caution
     class D lab
-    class F,G,L plain
-    class H,I,M,N,O,Q care
+    class F,G plain
+    class H,I,K care
 ```
 
 <p align="center"><strong>만성 기관지염 진단·치료 알고리듬</strong></p>
 
-<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : GOLD 2027; NICE NG114·NG115)</mark></em></p>
+<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : GOLD 2027)</mark></em></p>
 
 ***
 
@@ -274,78 +270,18 @@ flowchart TD
 **COPD 만성 기관지염 표현형의 추가 치료** : 적절한 유지 흡입치료에도 악화가 반복되는 COPD에서 호흡기내과와 협의하여 고려함. 악화 횟수 등 세부 적응 기준, 허가·급여 기준, 용법은 COPD 챕터를 따름
 
 * roflumilast : 만성 기관지염 증상과 FEV₁ ＜50% 예측치를 동반하고 이전 중증 악화 병력이 있는 COPD에서 추가 고려
-* dupilumab, mepolizumab : 삼제요법에도 악화가 지속되고 혈중 호산구 ≥300/μL인 COPD에서 추가 고려.&#x20;
+* dupilumab, mepolizumab : 삼제요법에도 악화가 지속되고 혈중 호산구 ≥300 cells/㎕인 COPD에서 추가 고려
 * 생물학적 제제 모두 비폐쇄성 만성 기관지염이나 급성 악화의 구제치료에는 사용하지 않음
 {% endhint %}
 
-### <mark style="color:orange;">기관지확장제 - COPD 급성 악화 시</mark>
+### <mark style="color:orange;">급성 악화 시</mark>
 
-* SABA를 초기 기관지확장제로 사용하고 임상 상황에 따라 SAMA 병용 (☞ [COPD](072_-copd.md))
-* 기존 유지 흡입제(LABA/LAMA ± ICS)는 특별한 중단 사유가 없으면 악화 중에도 계속 사용함
-* salbutamol : 100 ㎍/puff, 1\~2 puffs prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">벤토린 에보할러</mark>](https://www.health.kr/drug/A11ABBBBB1232)<mark style="color:blue;">]</mark>
-  * 외래 자가 사용은 24시간 최대 8회 분무(8 puffs); 더 자주 필요하거나 효과 지속시간이 3시간 이하로 짧아지면 즉시 재평가
-  * 의료진 감시하의 급성 악화 반복 투여는 별도 프로토콜에 따름
-  * 금기 : 성분·교감신경흥분성 아민류 과민증, 비후성 심근병증
-  * 다른 SABA 흡입제, propranolol 등 비선택적 β 차단제와 병용하지 않음
-  * 반복 투여 시 빈맥·부정맥·저칼륨혈증에 유의함
-* ipratropium : 네뷸라이저용 500 ㎍/2 ㎖, 성인 1회 100\~500 ㎍ qid 흡입 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아트로벤트흡입액유디비</mark>](https://www.health.kr/drug/A11ABBBBB1384)<mark style="color:blue;">]</mark>
-  * 금기 : 폐쇄각 녹내장, 전립선비대증, 아트로핀 계열 약물 과민증
-  * 마스크 흡입 시 약물이 눈에 들어가면 급성 폐쇄각 녹내장이 유발·악화될 수 있으므로, 가능하면 마우스피스 사용
-  * LAMA 유지치료 중 단기간 병용할 때는 배뇨 곤란, 눈 통증·시야 흐림 등 항콜린성 이상반응을 관찰하며, 장기 병용은 권하지 않음
-* 중증 악화 또는 pMDI 사용이 어려운 상황에서는 네뷸라이저 제형을 고려
-
-{% hint style="info" %}
-**COPD 급성 악화의 산소요법** <mark style="color:$info;">\[BTS 2017]</mark>
-
-* 저산소혈증이 있으면 혈액가스 결과를 기다리지 않고 SpO₂ 88\~92%를 목표로 조절 산소를 투여하고, 이후 혈액가스와 임상 반응에 따라 조정함
-* 호흡성 산증, 의식 변화, 호흡 피로가 있으면 비침습환기 등 환기 보조가 필요한지 평가함
-{% endhint %}
-
-### <mark style="color:orange;">항생제 - COPD 급성 악화에서 선택적 사용</mark>
-
-* 비폐쇄성 만성 기관지염의 단순 증상 악화나 객담 색 변화만으로 항생제를 routine 처방하지 않음
-* COPD 급성 악화에서 다음 중 하나에 해당하면 항생제 투여 <mark style="color:$info;">\[GOLD 2027]</mark>
-  * 객담 농성 증가와 함께 호흡곤란 증가·발열·객담량 증가 중 ≥1개가 동반됨
-  * 이전 급성 악화 시 객담배양 양성 병력이 있음
-    * 과거 균종·감수성, 집락화 가능성, 현재 감염 소견을 종합하여 처방 여부와 약제를 결정함
-  * 비침습 또는 침습 기계환기가 필요함
-* CRP는 항생제 필요성 판단에 참고하며, procalcitonin만으로 투여·보류를 결정하지 않음 <mark style="color:$info;">\[GOLD 2027]</mark>
-* 약제 선택 시 고려 사항 : 악화의 중증도, 최근 항생제 사용, 과거 배양 결과, 지역 내성률, 알레르기, 동반 질환
-* 객담배양은 잦은 악화, 중증 기류 제한, 기계환기, 기관지확장증, 과거 _Pseudomonas_ 검출 또는 치료 실패 시 시행
-* 외래 치료 기간은 통상 5일 이내이며(약제별 요법을 따름), 48\~72시간 후 반응을 확인함
-* 인플루엔자·코로나19 : 유행 상황과 노출력을 고려하여 검사 (☞ [인플루엔자](069_-influenza.md), [코로나19](070_1_-covid-19.md))
-  * 만성 폐질환자는 인플루엔자 고위험군이므로, 임상적으로 의심되면 검사 결과를 기다리지 않고 항바이러스제를 시작함
-* 약제 선택·용량은 COPD 챕터의 기준을 따름 (☞ [COPD](072_-copd.md))
-  * 1차 : amoxicillin, doxycycline 또는 clarithromycin 경구 5일 <mark style="color:$info;">\[NICE NG114]</mark>
-    * doxycycline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark> 주요 금기 : 신부전, 중증 간기능 이상, 중증 근무력증, isotretinoin 등 레티노이드 병용
-    * clarithromycin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">클래리시드</mark>](https://www.health.kr/drug/A11ABBBBB1594)<mark style="color:blue;">]</mark> 주요 금기 : QT 연장·심실성 부정맥 병력, 저칼륨혈증·저마그네슘혈증, 중증 간장애; simvastatin·lovastatin, domperidone, ticagrelor, ivabradine, colchicine 등과 병용 금기
-  * 대체 : 치료 실패 위험이 높으면 amoxicillin/clavulanate 등을 고려
-    * fluoroquinolone : 다른 적절한 대안이 없을 때만 선택
-      * 스테로이드와의 병용은 피함(건염·건파열 위험)
-      * 결핵 진단을 지연시킬 수 있으므로 투여 전 결핵 가능성을 평가함
-  * 예방 목적으로 macrolide를 복용 중이면 다른 계열을 선택
-  * _Pseudomonas_ 위험이 높으면 배양 결과와 중증도에 맞춰 결정
-
-### <mark style="color:orange;">전신 스테로이드 - COPD 급성 악화</mark>
-
-* 비폐쇄성 만성 기관지염의 악화에 routine으로 사용하지 않음
-* COPD의 중등도·중증 급성 악화에서 회복 기간과 치료 실패를 줄이기 위해 사용
-* prednisolone : 40 ㎎ 1일 1회 × 5일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">소론도</mark>](https://www.health.kr/drug/A11A4290B0015)<mark style="color:blue;">]</mark> <mark style="color:$info;">\[GOLD 2027]</mark>
-  * NICE는 30 ㎎ 1일 1회 × 5일 권고 <mark style="color:$info;">\[NICE NG115]</mark>
-  * 주요 금기 : 유효한 항균제가 없는 감염증, 전신 진균 감염증, 단순포진·대상포진·수두, 생백신 투여 환자
-  * 결핵성 질환 환자에게는 원칙적으로 투여하지 않으며, 꼭 필요한 경우에만 신중히 투여함
-* 악화의 임상적 중증도를 중심으로 투여 여부를 판단하며, 혈중 호산구 수만으로 결정하지 않음
-* 5일 투여 후 감량 없이 종료함; 최근 반복 투여했거나 장기 복용 중인 환자는 부신기능저하 위험을 평가하여 감량 여부를 결정
+* 비폐쇄성 만성 기관지염 : 항생제와 전신 스테로이드를 routine으로 사용하지 않으며, 객담 색 변화만으로 항생제를 처방하지 않음
+* COPD가 확인된 환자 : 기관지확장제, 항생제, 전신 스테로이드, 산소의 적응증과 용법은 COPD 챕터를 따름 (☞ [COPD](072_-copd.md))
 
 ### <mark style="color:orange;">Macrolide 장기 예방 요법</mark>
 
-* 기류 제한이 없는 만성 기관지염에는 권고하지 않음
-* 대상 : 적절한 COPD 유지 흡입치료에도 악화가 지속되는 환자 중 현재 흡연하지 않는 환자에서, 호흡기내과 협진하에 장기 azithromycin을 고려(허가 외 사용) <mark style="color:$info;">\[GOLD 2027]</mark>
-* 시작 전 평가 : 심전도(QTc), 간기능, 청각 증상·위험, 약물상호작용, 객담 항산균 검사(결핵·비결핵항산균증 확인)
-  * 비결핵항산균 폐질환이 확인되었거나 평가 중이면 시작하지 않음(macrolide 단독 투여 시 내성 발현 위험) <mark style="color:$info;">\[BTS 2020]</mark>
-* 사용 중 추적 : 임상적 이득, QTc, 간기능, 청각 이상, 내성균, 비결핵항산균
-* azithromycin 250 ㎎ qd 또는 500 ㎎ 주 3회
-  * 연구 기간은 최대 1년으로, 1년을 넘는 투여의 효과·안전성 근거는 없음
+* 기류 제한이 없는 만성 기관지염에는 권고하지 않음. 악화가 반복되는 COPD에서의 적용 대상, 시작 전 평가, 용법은 COPD 챕터를 따름 (☞ [COPD](072_-copd.md))
 
 ## <mark style="color:green;">시술 및 기타 처치</mark>
 
@@ -380,55 +316,10 @@ flowchart TD
 >
 > _✽ 금연·노출 회피와 다른 원인 평가가 우선임. 중증 신·간장애, 소화성궤양 등 금기를 확인하며, 경증·중등도 간장애에서는 1일 300 ㎎을 넘지 않음. 14일 투여 후 객담 불편이 줄지 않으면 연장하지 않음._
 
-> **처방례 2. COPD 급성 악화 - 기관지 경련, 항생제 적응증 없음**
->
-> ```
-> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  필요시  (24시간 총 8 puffs 이내)
-> 아트로벤트흡입액유디비 500 ㎍/2 ㎖  1바이알  qid  (네뷸라이저)
-> ```
->
-> 약제 정보: [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232) · [<mark style="color:blue;">아트로벤트흡입액유디비 500 ㎍/2 ㎖</mark>](https://www.health.kr/drug/A11ABBBBB1384)
->
-> _✽ 항생제 적응증(객담 농성 증가와 추가 증상, 이전 악화 시 객담배양 양성, 기계환기 필요)이 없는 경증 악화의 예임. 아트로벤트흡입액유디비는 가정용 네뷸라이저가 있는 환자에게 처방하며, 전립선비대증과 폐쇄각 녹내장을 확인함. 벤토린이 점점 더 자주 필요하거나 효과 지속시간이 3시간 이하로 짧아지면 임의로 늘리지 않고 즉시 재평가함._
-
-> **처방례 3. COPD 급성 악화 - 항생제 적응증 충족**
->
-> ```
-> 파목신캡슐 500 ㎎/C  3C  #3 × 5일
-> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  필요시  (24시간 총 8 puffs 이내)
-> ```
->
-> 약제 정보: [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
->
-> _✽ 객담 농성 증가와 함께 호흡곤란, 발열, 객담량 증가 중 하나 이상이 있을 때의 예임(약제 선택은 COPD 챕터 기준). 페니실린 과민증을 확인하고, 중증 신장애에서는 투여 간격을 연장함. 중등도 이상 악화이면 전신 스테로이드를 함께 고려함. 치료 중 뚜렷하게 악화되거나 48\~72시간 후에도 호전이 없으면 폐렴, 내성균, 기관지확장증 등을 재평가함._
-
-> **처방례 4. COPD 중등도 급성 악화 - 전신 스테로이드 추가**
->
-> ```
-> 소론도정 5 ㎎/T  8T  qd 아침 식후 × 5일
-> 벤토린 에보할러 100 ㎍/puff  1~2 puffs  필요시  (24시간 총 8 puffs 이내)
-> ```
->
-> 약제 정보: [<mark style="color:blue;">소론도정 5 ㎎</mark>](https://www.health.kr/drug/A11A4290B0015) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
->
-> _✽ 항생제는 별도의 적응증이 있을 때만 추가함. 투여 전 주요 금기, 결핵 등 동반 감염, 당뇨병, 최근 반복 투여 여부를 확인함._
-
 ***
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **항생제 공통** - 처방 용량·기간 준수, 남은 약을 보관하거나 나누지 않음; 과민반응 병력 확인
-  * 심한 설사·두드러기·발진은 중단하고 진료
-  * 입술·혀·목 부종, 호흡곤란, 빠르게 진행하는 발진·물집은 중단하고 119·응급실
-* **amoxicillin** <mark style="color:blue;">\[파목신]</mark> - 페니실린 과민증 확인; 식사와 무관, 위장 불편이 있으면 식후 복용
-* **doxycycline** <mark style="color:blue;">\[모노신]</mark> - 신부전·중증 간기능 이상·중증 근무력증 및 레티노이드 복용 여부 확인(금기); 충분한 물로 복용하고 직후 눕지 않음; 광과민 주의; 철분제·칼슘제·제산제와 시간 간격
-* **clarithromycin** <mark style="color:blue;">\[클래리시드]</mark> - 금기와 병용약 확인; 두근거림·심한 어지럼은 즉시 진료, 실신은 즉시 응급실
-  * 금기 : QT 연장·심실성 부정맥 병력, 저칼륨혈증·저마그네슘혈증, 중증 간장애
-  * 병용 금기 : simvastatin, lovastatin, domperidone, ticagrelor, ivabradine, colchicine 등
-* **prednisolone** <mark style="color:blue;">\[소론도]</mark> - 1일 용량을 아침 식후 한 번에 복용; 통상 5일의 단기 사용, 임의 연장 금지; 수두·대상포진 등 동반 감염, 결핵, 최근 생백신 접종 여부 확인; 당뇨병 환자는 혈당 확인 강화
-* **salbutamol** <mark style="color:blue;">\[벤토린 에보할러]</mark> - 사용법을 직접 시연하고 pMDI 사용이 어려우면 스페이서 사용 (☞ [사용법](067_-chronic-bronchitis.md#medication-guide)); 24시간 최대 8회 분무(8 puffs), 더 자주 필요하거나 효과 지속시간이 3시간 이하로 짧아지면 즉시 진료; 손 떨림·두근거림 가능
-* **ipratropium** <mark style="color:blue;">\[아트로벤트흡입액유디비]</mark> - 가정용 네뷸라이저로만 사용(벤토린 에보할러와 사용법이 다름), 가능하면 마우스피스로 흡입 (☞ [사용법](067_-chronic-bronchitis.md#medication-guide)); 폐쇄각 녹내장·전립선비대증 확인
-  * 약이 눈에 들어가지 않게 함; 눈 통증·시야 흐림·불빛 주위 무지개·배뇨 곤란은 중단하고 즉시 진료
 * **erdosteine** <mark style="color:blue;">\[엘도스]</mark> - 객담 배출을 돕는 약; 소화성궤양, 간·신장질환 확인(경증·중등도 간장애에서는 1일 300 ㎎ 한도); 탈수되지 않게 수분 섭취(수분 제한 중이면 지시에 따름); 일정 기간 후에도 개선이 없으면 계속 복용하지 말고 상의
 * **재진 기준**
   * 119·즉시 응급실
@@ -449,13 +340,7 @@ flowchart TD
 ### <mark style="color:orange;">임상 근거</mark>
 
 * GOLD. [Global Strategy for Prevention, Diagnosis and Management of COPD: 2027 Report](https://goldcopd.org/2027-gold-report-and-pocket-guide/). 2026
-  * COPD 진단, pre-COPD·PRISm, 악화 평가, 항생제·스테로이드, 점액용해제·roflumilast·생물학적 제제 및 유지치료 재평가 기준
-* NICE. [Chronic obstructive pulmonary disease in over 16s: diagnosis and management (NG115)](https://www.nice.org.uk/guidance/ng115). 2018(2019 개정)
-  * COPD 관리 및 prednisolone 30 ㎎/일 5일 요법
-* NICE. [Chronic obstructive pulmonary disease (acute exacerbation): antimicrobial prescribing (NG114)](https://www.nice.org.uk/guidance/ng114). 2018
-  * COPD 악화의 선택적 항생제 사용, 약제 선택 시 고려 요소와 치료 기간
-* Smith D, et al. [British Thoracic Society guideline for the use of long-term macrolides in adults with respiratory disease](https://doi.org/10.1136/thoraxjnl-2019-213929). Thorax 2020;75(5):370-404
-  * 장기 macrolide 요법의 안전성 평가 및 비결핵항산균 내성 예방
+  * 만성 기관지염의 역학·예후, pre-COPD·PRISm, COPD 확인과 악화 위험 평가, 점액용해제·roflumilast·생물학적 제제의 적용 대상
 * Han MK, et al. [Bronchodilators in Tobacco-Exposed Persons with Symptoms and Preserved Lung Function](https://doi.org/10.1056/NEJMoa2204752). N Engl J Med 2022;387(13):1173-1184
   * RETHINC 무작위시험; 폐기능이 보존된 유증상 흡연 노출군에서 이중 기관지확장제의 증상 개선 효과가 입증되지 않음
 * Poole P, et al. [Mucolytic agents versus placebo for chronic bronchitis or chronic obstructive pulmonary disease](https://doi.org/10.1002/14651858.CD001287.pub6). Cochrane Database Syst Rev 2019;(5):CD001287
@@ -464,10 +349,6 @@ flowchart TD
   * erdosteine 600 ㎎/일의 COPD 악화 감소(경증 악화 감소에 의한 효과이며, 중등도·중증 악화는 유의한 차이 없음)
 * Papadopoulou E, et al. [Mucolytics for acute exacerbations of chronic obstructive pulmonary disease: a meta-analysis](https://doi.org/10.1183/16000617.0141-2022). Eur Respir Rev 2023;32(167):220141
   * 급성 악화 중 점액용해제 보조요법의 치료 성공·증상 개선과 한계
-* Sandhaus RA, et al. [The Diagnosis and Management of Alpha-1 Antitrypsin Deficiency in the Adult](https://journal.copdfoundation.org/jcopdf/id/1115/The-Diagnosis-and-Management-of-Alpha-1-Antitrypsin-Deficiency-in-the-Adult). Chronic Obstr Pulm Dis 2016;3(3):668-682
-  * Alpha-1 Foundation 지침; 연령·인종과 관계없이 COPD 환자의 α₁-antitrypsin 결핍 검사 권고
-* O'Driscoll BR, et al. [BTS guideline for oxygen use in adults in healthcare and emergency settings](https://doi.org/10.1136/thoraxjnl-2016-209729). Thorax 2017;72(Suppl 1):ii1-ii90
-  * 고탄산혈증 위험 환자의 조절 산소 투여와 혈액가스 평가
 * 국립암센터. [국가암검진사업](https://www1.ncc.re.kr/main.ncc?uri=manage01_4)
   * 국가폐암검진의 연령·흡연력·검진 주기 및 기존 수검자의 금연 후 조건
 
@@ -517,29 +398,6 @@ flowchart TD
 
 #### <mark style="color:$primary;">처방받은 약은 이렇게 사용하세요</mark> <a href="#medication-guide" id="medication-guide"></a>
 
-* **항생제**
-  * 처방된 용량과 기간을 지키고, 남은 약을 보관하거나 나누지 마십시오.
-  * 항생제에 알레르기가 있었거나, 간·신장질환이 있거나, 다른 약을 복용 중이면 복용 전에 주치의에게 알려 주십시오.
-  * 심한 설사, 두드러기, 발진이 생기면 복용을 중단하고 진료받으십시오.
-  * 입술·혀·목이 붓거나, 숨이 차거나, 발진이 빠르게 번지거나 물집이 생기면 복용을 중단하고 즉시 119를 부르거나 응급실로 가십시오.
-  * **파목신** : 식사와 관계없이 복용할 수 있으며, 속이 불편하면 식후에 복용하십시오.
-  * **모노신** : 충분한 물과 함께 복용하고 바로 눕지 마십시오. 햇빛에 민감해질 수 있습니다. 철분제·칼슘제·제산제와는 시간 간격을 두십시오. 근무력증이 있거나 이소트레티노인(여드름약)을 복용 중이면 미리 알려 주십시오.
-  * **클래리시드** : 심장병(부정맥)이 있거나 고지혈증약 등 다른 약을 복용 중이면 미리 알려 주십시오. 두근거림이나 심한 어지럼이 생기면 즉시 진료받고, 실신하면 즉시 119를 부르거나 응급실로 가십시오.
-* **스테로이드(소론도)**
-  * 아침 식후에 하루 용량을 한 번에 복용하고, 임의로 기간을 늘리지 마십시오.
-  * 수두·대상포진에 걸렸거나, 결핵을 앓고 있거나 앓은 적이 있거나, 최근 생백신을 맞았다면 복용 전에 주치의에게 알려 주십시오.
-  * 당뇨병이 있으면 혈당을 더 자주 확인하십시오.
-* **벤토린 에보할러**
-  * 흔든 뒤 숨을 충분히 내쉬고, 천천히 깊게 들이마시기 시작하면서 한 번 분사하십시오. 가능하면 약 10초간 숨을 참으십시오.
-  * 두 번 흡입할 때는 약 30초 기다린 뒤 같은 방법으로 반복하십시오.
-  * 24시간에 총 8번을 넘기지 마십시오. 더 자주 필요하거나 효과가 3시간 이하로 짧아지면 즉시 진료받으십시오.
-  * 일주일에 한 번 금속통을 빼고 플라스틱 통만 따뜻한 물로 씻어 완전히 말리십시오. 금속통은 물에 담그지 마십시오.
-* **아트로벤트흡입액유디비**
-  * 녹내장이나 전립선비대증이 있으면 사용 전에 주치의에게 알려 주십시오.
-  * 네뷸라이저 약물통에 넣고 앉아서 마우스피스로 편안히 호흡하십시오. 약이 눈에 들어가지 않게 하십시오.
-  * 남은 약은 버리고, 기구는 제조사 지침대로 씻어 말리십시오.
-  * 눈 통증, 시야 흐림, 불빛 주위 무지개, 소변보기 어려움이 생기면 중단하고 즉시 진료받으십시오.
-* **흡입제 공통** : 흡입 직후 쌕쌕거림이나 숨참이 오히려 심해지면 사용을 멈추고 즉시 진료받으십시오. 숨이 심하게 차면 즉시 119를 부르거나 응급실로 가십시오.
 * **가래약(엘도스)** : 가래를 묽게 하여 배출을 돕습니다. 위·십이지장궤양이나 간·신장질환이 있으면 미리 알려 주십시오. 일정 기간 써도 좋아지지 않으면 계속 복용하지 말고 상의하십시오.
 
 #### <mark style="color:$primary;">이럴 때는 즉시 119를 부르거나 응급실로 가세요</mark>
