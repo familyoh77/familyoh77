@@ -111,7 +111,7 @@
 
 ### <mark style="color:orange;">영상검사</mark>
 
-**흉부 X선**&#x20;
+**흉부 X선**
 
 * 병력·진찰만으로는 폐렴을 확진하거나 배제하기 어려우므로, 폐렴이 의심되면 가능한 한 촬영함
 * 진단이 불확실하거나 vital sign 이상이 있는 환자, 고령 환자에서는 초기 CXR이 진단 정확도를 높임
@@ -232,15 +232,9 @@
 * 외래에서는 BUN을 제외한 CRB-65를 활용할 수 있고, 검사 가능한 경우 CURB-65 또는 PSI를 적용
 * 점수와 함께 산소화·경구 섭취 가능성·돌봄 여건을 평가하여 결정
 * 배점 : 각 항목에 1점씩 부여
-* CRB-65 판정 및 조치 (중증도 점수와 관계없이 Red Flags의 즉각 조치 항목을 우선 적용)
-  * 0점 = 대체로 외래 치료
-  * 1점 = 산소화·경구 섭취·동반 질환·돌봄 여건을 평가하여 외래 치료(악화 시 재방문 기준 안내) 또는 당일 병원 평가 결정; 연령만으로 1점인 안정된 환자는 외래 치료 가능
-  * 2점 = 당일 병원 평가·의뢰
-  * 3\~4점 = 긴급 입원 평가
-* CURB-65 판정 및 조치
-  * 0\~1점 = 대체로 외래 치료
-  * 2점 = 입원 평가
-  * ≥3점 = 입원 및 필요시 중환자 치료 평가
+* &#x20;판정 및 조치 (중증도 점수와 관계없이 Red Flags의 즉각 조치 항목을 우선 적용)
+
+<table><thead><tr><th width="268">CURB-65</th><th>CRB-65</th></tr></thead><tbody><tr><td><ul><li>0~1점 = 대체로 외래 치료</li><li>2점 = 입원 평가</li><li>≥3점 = 입원 및 필요시 중환자 치료 평가<br><br></li></ul></td><td><ul><li>0점 = 대체로 외래 치료</li><li>1점 = 산소화·경구 섭취·동반 질환·돌봄 여건을 평가하여 외래 치료(악화 시 재방문 기준 안내) 또는 당일 병원 평가 결정; 연령만으로 1점인 안정된 환자는 외래 치료 가능</li><li>2점 = 당일 병원 평가·의뢰</li><li>3~4점 = 긴급 입원 평가</li></ul></td></tr></tbody></table>
 
 #### <mark style="color:$primary;">PSI (Pneumonia Severity Index)</mark>
 
@@ -252,34 +246,124 @@
   * ≤70점(Class II) = 대체로 외래 치료 가능
   * 71\~90점(Class III) = 관찰·단기 입원 또는 선별적 외래 치료 고려
   * ≥91점(Class IV\~V) = 입원 권장
-* PSI는 CURB-65와 사망 예측력이 비슷하지만, 외래 치료가 가능한 저위험군을 더 많이 선별하고 검증 자료가 많아 ATS/IDSA에서 우선 권고됨
+* PSI는 CURB-65와 사망 예측력이 비슷하지만, 외래 치료가 가능한 저위험군을 더 많이 선별하고 검증 자료가 많아 ATS/IDSA에서 우선 권고됨 (☞ [PSI/PORT Score 계산기](https://www.mdcalc.com/psi-port-score-pneumonia-severity-index-cap))
   * 계산이 복잡하므로 외래에서는 CRB-65로 먼저 선별하고 필요시 PSI를 적용하는 것이 실용적
-
-<p align="center"><em><mark style="color:$info;">Ref.</mark></em> <a href="https://www.mdcalc.com/psi-port-score-pneumonia-severity-index-cap"><em><mark style="color:$info;">MDCalc. PSI/PORT Score</mark></em></a></p>
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
 ### <mark style="color:orange;">항생제</mark>
 
-* 세균성 CAP 또는 세균 동시감염이 의심되면 경험적 항생제를 조기 투여
+* 세균성 CAP 또는 세균 동시 감염이 의심되면 경험적 항생제를 조기 투여
 * 호흡기 바이러스 양성 CAP(임상·영상 소견이 CAP에 합당) <mark style="color:$info;">\[ATS 2025 조건부 권고, 매우 낮은 근거]</mark>
   * 동반 질환 없는 안정된 외래 환자 : 세균 감염 가능성이 낮고 추적 관찰이 가능하면 경험적 항생제를 투여하지 않을 것을 제안
   * 동반 질환이 있는 외래 환자, 입원 환자(비중증·중증) : 세균 동시감염을 고려하여 경험적 항생제 투여를 제안
+    * IDSA는 이 중 동반 질환이 있는 외래 환자와 비중증 입원 환자에 대한 권고에 동의하지 않음 <mark style="color:$info;">\[Clin Infect Dis 2026]</mark>. 세균 동시감염 가능성과 항생제 위해를 환자별로 판단
 * 선택 : 임상 양상으로 추정한 원인균만으로 정하지 않고 다음을 종합하여 경험적으로 선택
   * 치료 장소(외래, 입원 또는 ICU)와 중증도, 동반 질환
   * 최근 항생제 사용, 지역 내성, MRSA·녹농균 위험인자
   * 바이러스 검사 결과, 약물 금기
 * 이하 성인 용량과 처방례는 정상 신기능 기준임
-  * 신기능 저하 시 약제별 감량·투여 간격 조정을 적용하며, 투석 환자는 별도 용법을 따름
-  * 모노신은 신부전에서 금기이므로 감량하지 않고 다른 약제를 선택
+  * 신기능 저하 시 약제별 금기를 먼저 확인하고, 감량 또는 투여 간격 조정을 적용함
+  * 투석 환자는 별도 용법을 따름
 
-{% hint style="info" %}
-2025 focused update는 ATS 단독 지침이며 2019 ATS/IDSA 공동 지침을 네 가지 쟁점에서 보완함. 바이러스 양성 CAP의 항생제 권고는 근거 수준이 매우 낮으므로 세균 동시감염 가능성과 항생제 위해를 환자별로 판단
+{% hint style="danger" %}
+**한국 임상 환경 특이사항 (Korea-Specific)**
 
-IDSA는 10개 권고 중 8개에 동의했으나, 동반 질환이 있는 외래 환자와 비중증 입원 환자에서 바이러스 양성일 때의 경험적 항생제 권고에 동의하지 않아 이 지침을 승인하지 않았음 <mark style="color:$info;">\[Clin Infect Dis 2026]</mark>
+* **Macrolide 단독 치료 비권장** : 국내 _S. pneumonia&#x65;_&#xC758; macrolide 내성률이 높아 경험적 단독요법으로 권장하지 않음
+* **Fluoroquinolone(FQ) 사용 전 결핵 가능성 평가** : FQ는 결핵 증상을 일시적으로 억제하여 진단을 늦출 수 있음. 아급성 경과, 체중 감소, 야간 발한, 상엽 병변 등이 있으면 객담 결핵균 검사를 시행하고 가능하면 평가가 끝날 때까지 FQ를 보류
+* **흡인성 폐렴** : 표준 CAP 항생제로 치료하고, 혐기성균 약제는 폐농양·농흉 동반 시에만 추가 고려
+* **MRSA /&#x20;**_**P. aeruginosa**_**&#x20;위험인자** : 과거 호흡기 검체 분리력이 가장 중요한 위험인자; 최근 90일 내 입원 및 비경구 항생제 투여력이 그 다음 <mark style="color:$info;">\[ATS/IDSA 2019]</mark>
+  * 질병관리청은 입원 환자의 항생제 선택 시 90일 이내 입원력 또는 정주 항생제 사용력을 확인하도록 함 <mark style="color:$info;">\[KDCA 2026]</mark>
+  * 비중증 입원 CAP에서 과거 해당 균의 호흡기 분리력은 없으나 최근 입원·비경구 항생제 투여력과 지역적으로 검증된 위험인자가 있으면, 배양 검사를 시행하고 추가 항생제는 결과에 따라 결정 <mark style="color:$info;">\[ATS/IDSA 2019]</mark>\
+    •MRSA : 신속 비강 PCR 음성이면 추가 치료하지 않고, 양성이면 배양과 함께 추가 치료\
+    •녹농균 : 배양 양성 시 추가 치료
 {% endhint %}
 
-**투여 기간 및 중단 기준**
+#### <mark style="color:$primary;">경험적 항생제 - 동반 질환 없음</mark>
+
+* 대상 : 동반 질환과 MRSA·_P. aeruginosa_ 위험인자가 모두 없는 외래 환자
+* **amoxicillin** : 1 g tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">파목신</mark>](https://www.health.kr/drug/A11A0570A0284)<mark style="color:blue;">]</mark> <mark style="color:$info;">\[KDCA 2026]</mark>
+  * 허가 기본 용법은 250\~500 ㎎ tid이며 연령·증상에 따라 증감
+  * NICE는 500 ㎎ tid ×5일을 권고하며 중증도에 따라 고용량을 고려 <mark style="color:$info;">\[NICE NG250]</mark>
+  * 신기능 조정 : GFR 10\~30 ㎖/min은 500 ㎎ q12h, ＜10은 q24h <mark style="color:$info;">\[KDCA 2026]</mark>
+* **doxycycline** : 100 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark>&#x20;
+  * amoxicillin을 사용할 수 없을 때의 대안 <mark style="color:$info;">\[KDCA 2026]</mark>
+  * 2018년 국내 지침은 폐렴구균의 높은 tetracycline 내성을 이유로 단독요법을 권하지 않으므로 <mark style="color:$info;">\[Infect Chemother 2018]</mark>, 투여 시 48\~72시간 임상 반응을 반드시 확인
+  * 주요 금기 : 신부전, 중증 간기능 이상, 중증 근무력증, isotretinoin 등 레티노이드 병용, 임부·수유부
+    * 신부전 환자에게는 다른 약제를 선택함; 신부전에 이르지 않은 신장애에서는 신중 투여하며 필요시 감량
+* penicillin 알레르기 : 알레르기 유형에 따라 cefpodoxime 또는 respiratory FQ(결핵 가능성 평가 후)를 고려
+  * SJS/TEN·DRESS 등 중증 지연형 반응 병력이 있으면 β-lactam을 피하고 전문 평가
+* amoxicillin과 doxycycline을 모두 사용할 수 없으면 알레르기 유형·약물 금기·결핵 가능성에 따라 대체 항생제 선택 또는 의뢰
+* macrolide(azithromycin, clarithromycin) : 국내 폐렴구균 내성률이 높아 단독으로 쓰지 않으며, 비전형균 치료가 필요하면 β-lactam과 병용
+
+#### <mark style="color:$primary;">경험적 항생제 - 동반 질환 있음</mark>
+
+* 동반 질환 : 만성 심장·폐·간·신질환, 당뇨병, 알코올 남용, 악성 종양, 무비증
+* 항생제 선택 : β-lactam(택 1) + 병용 약제(택 1) <mark style="color:$info;">\[ATS/IDSA 2019]</mark>
+  * 우선 선택 : amoxicillin/clavulanate(500/125 ㎎ tid 또는 875/125 ㎎ bid) + azithromycin <mark style="color:$info;">\[KDCA 2026]</mark>
+* 병용이 어려우면 : levofloxacin 750 ㎎ qd <mark style="color:$info;">\[KDCA 2026]</mark>
+
+##### <mark style="color:cyan;">β-lactam</mark>
+
+* **amoxicillin/clavulanate** : 500/125 ㎎ tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오구멘틴</mark>](https://www.health.kr/drug/A11A1130A0289)<mark style="color:blue;">]</mark> 또는 875/125 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아모크라듀오정1000㎎</mark>](https://www.health.kr/drug/A11AKKKKK0176)<mark style="color:blue;">]</mark>
+  * 신기능 조정 : 500/125 ㎎ 일반정은 CrCl 10\~＜30 ㎖/min에서 q12h, ＜10에서 q24h; <mark style="color:blue;">아모크라듀오정</mark> 875/125 ㎎은 GFR ≤30 ㎖/min인 환자에게 투여하지 않음
+  * 주요 금기 : 이 약 또는 β-lactam 과민반응 병력, 이 약 또는 penicillin에 의한 황달·간기능장애 병력, 전염단핵구증·림프성백혈병 등
+* **cefpodoxime** : 200 ㎎ bid 식후 (100 ㎎ 2정) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">바난</mark>](https://www.health.kr/drug/A11A0100A0334)<mark style="color:blue;">]</mark> <mark style="color:$info;">\[ATS/IDSA 2019]</mark>
+  * 기본 용법은 100 ㎎ bid이며 중증이거나 효과가 불충분하면 200 ㎎ bid로 증량
+  * 신기능 조정 : CrCl ＜30 ㎖/min인 비투석 환자는 동일 1회 용량을 q24h로 투여(해외 허가·임상 기준). <mark style="color:blue;">바난</mark> 제품정보는 중증 신장애에서 신중 투여하도록 하나 구체적인 CrCl 절단점은 제시하지 않음
+
+##### <mark style="color:cyan;">병용 약제</mark>
+
+**Macrolide**&#x20;
+
+* : 비전형균 치료를 위해 β-lactam과 병용
+* **azithromycin** : 첫날 500 ㎎, 이후 250 ㎎ qd ×4일(총 5일) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지스로맥스</mark>](https://www.health.kr/drug/A11AGGGGA5794)<mark style="color:blue;">]</mark>
+  * 병용 금기 : 에르고트 제제, domperidone
+  * 투여 전 확인 : QT 연장 병력, 저칼륨혈증, QT 연장 약물 병용 등
+  * 신기능 : 용량 조정 불필요. GFR ＜10 ㎖/min에서는 신중 투여
+* **clarithromycin** : 500 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">클래리시드</mark>](https://www.health.kr/drug/A11ABBBBB1594)<mark style="color:blue;">]</mark>
+  * 주요 금기 : QT 연장·심실성 부정맥 병력, 저칼륨혈증·저마그네슘혈증, 중증 간장애
+  * 병용 금기 : simvastatin, lovastatin, domperidone, ticagrelor, ivabradine, colchicine, 에르고트 제제 등
+  * 신기능 : CrCl ≤30 ㎖/min에서 250 ㎎ bid로 감량(일반정 기준, 서방정은 별도 용법)
+* **doxycycline** : 100 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark>&#x20;
+  * 금기와 신기능은 「동반 질환 없음」 참조
+
+**또는 단독요법 : Respiratory FQ**
+
+* FQ는 힘줄·신경·대동맥·QT 관련 중대한 이상반응 때문에 β-lactam 병용요법을 쓸 수 없을 때 선택
+* 대동맥류·대동맥박리의 병력이나 위험인자가 있으면 대체 치료제가 없는 경우에만 사용
+* 전신 스테로이드와의 병용은 건염·건파열 위험을 높이므로 피함; 고령자·신기능 저하 환자에서 특히 주의
+* 결핵 가능성 평가 후 선택
+* 공통 금기 : 퀴놀론계 과민반응 병력, 퀴놀론계로 인한 건염·건파열 병력, 소아·성장기 청소년
+* 중증 근무력증 병력이 있는 환자에게도 투여하지 않음(근력 약화 악화)
+* 급여기준 : [moxifloxacin](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20210201\&sno=5\&mtgMtrRegSno=0013), [levofloxacin](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260101\&sno=1\&mtgMtrRegSno=0012) 경구제는 허가사항 범위 내에서 1차 약제 투여로 호전되지 않을 때가 원칙이나, 폐렴은 심부 장기 감염에 해당하여 1차 투여도 인정. 중증 폐렴은 β-lactam과 병용도 인정
+* **moxifloxacin** : 400 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아벨록스</mark>](https://www.health.kr/drug/A11AGGGGA2033)<mark style="color:blue;">]</mark> (허가 CAP 권장 기간 10일)
+  * 신기능 조정 : 신장애에서 용량 조정 불필요
+  * 추가 금기 : QT 연장 질환, 전해질 이상(특히 교정되지 않은 저칼륨혈증), 서맥·부정맥 병력, 좌심실 박출률이 감소한 심부전, QT 연장 약물(IA·III군 항부정맥제, 항정신병약, 삼환계 항우울제 등) 병용, 중증 간장애 또는 아미노전달효소 정상의 5배 이상
+  * DUR 병용 금기 : domperidone, haloperidol, hydroxyzine, ribociclib
+* **levofloxacin** : 750 ㎎ 경구 qd ([500 ㎎](https://www.health.kr/drug/A11AOOOOO7621) 1정 + [250 ㎎](https://www.health.kr/drug/A11AOOOOO7622) 1정) <mark style="color:blue;">\[크라비트]</mark> <mark style="color:$info;">\[KDCA 2026]</mark> (허가 CAP 용법은 500 ㎎ qd ×7일)
+  * 신기능 조정(750 ㎎ 요법) : CrCl 20\~49 ㎖/min은 750 ㎎ q48h, 10\~19 ㎖/min 또는 혈액·복막투석은 초회 750 ㎎ 후 500 ㎎ q48h. 500 ㎎ 요법에는 적용하지 않음 (☞ [COPD](072_-copd.md))
+  * 추가 금기 : 뇌전증
+  * QT 연장 병력·전해질 이상·QT 연장 약물 병용 시 신중 투여
+  * DUR 병용 금기 : domperidone, haloperidol, hydroxyzine
+* **gemifloxacin** : 320 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">팩티브</mark>](https://www.health.kr/drug/A11AKKKKK0502)<mark style="color:blue;">]</mark> (허가 CAP 권장 기간 7일, 중증은 최대 14일)
+  * CrCl ＜40 ㎖/min 또는 혈액·복막투석 환자는 160 ㎎ qd로 감량; CrCl ≥40 ㎖/min에서는 용량 조정 불필요
+  * QT 연장 병력·전해질 이상·IA/III군 항부정맥제 병용 시 신중 투여; 발진이 나타나면 투여 중단
+  * DUR 병용 금기 : haloperidol
+
+#### <mark style="color:$primary;">확인된 Mycoplasma pneumoniae / Chlamydia pneumoniae</mark>
+
+_**M. pneumoniae**_&#x20;
+
+* 성인에서는 macrolide, doxycycline 100 ㎎ bid, respiratory FQ 중에서 선택 <mark style="color:$info;">\[CDC]</mark>
+* 국내 macrolide 내성률이 높으므로(2017\~2022년 평균 69.7%) <mark style="color:$info;">\[KDCA 2026]</mark>, macrolide는 감수성·지역 역학과 임상 반응을 보고 사용
+* macrolide 치료 후 48\~72시간에도 호전이 없으면 진단·중증도·합병증과 내성 가능성을 재평가한 뒤 doxycycline 등으로 변경을 고려; respiratory FQ는 결핵 가능성 평가 후 선택
+
+_**C. pneumoniae**_&#x20;
+
+* azithromycin을 우선 선택; 대체제는 doxycycline 또는 respiratory FQ <mark style="color:$info;">\[CDC]</mark>
+
+#### <mark style="color:$primary;">투여 기간 및 중단 기준</mark>
 
 * 매일 임상 안정성을 평가하며 다음을 모두 충족하면 중단 시점을 결정
   * 체온 ≤37.8℃, 심박수 ＜100/분, 호흡수 ＜24/분, SBP ≥90 ㎜Hg, SpO₂ ≥90% 또는 PaO₂ ≥60 ㎜Hg (room air 또는 환자의 평상시 산소 요구량), 정상 의식 <mark style="color:$info;">\[ATS 2025 Table 6]</mark>
@@ -295,116 +379,6 @@ IDSA는 10개 권고 중 8개에 동의했으나, 동반 질환이 있는 외래
 * 재평가 : 치료 시작 48\~72시간 내 호전이 없거나 언제든 악화하면 즉시 재평가
   * 호전 중인 환자는 경과에 따라 종료 후 방문 여부를 결정
 
-{% hint style="danger" %}
-**한국 임상 환경 특이사항 (Korea-Specific)**
-
-* **Macrolide 단독 치료 비권장** : 국내 _S. pneumonia&#x65;_&#xC758; macrolide 내성률이 높아 경험적 단독요법으로 권장하지 않음
-* **Fluoroquinolone(FQ) 사용 전 결핵 가능성 평가** : FQ는 결핵 증상을 일시적으로 억제하여 진단을 늦출 수 있음. 아급성 경과, 체중 감소, 야간 발한, 상엽 병변 등이 있으면 객담 결핵균 검사를 시행하고 가능하면 평가가 끝날 때까지 FQ를 보류
-* **흡인성 폐렴** : 표준 CAP 항생제로 치료하고, 혐기성균 약제는 폐농양·농흉 동반 시에만 추가 고려
-* **MRSA /&#x20;**_**P. aeruginosa**_**&#x20;위험인자** : 과거 호흡기 검체 분리력이 가장 중요한 위험인자; 최근 90일 내 입원 및 비경구 항생제 투여력이 그 다음 <mark style="color:$info;">\[ATS/IDSA 2019]</mark>
-  * 질병관리청은 입원 환자의 항생제 선택 시 90일 이내 입원력 또는 정주 항생제 사용력을 확인하도록 함 <mark style="color:$info;">\[KDCA 2026]</mark>
-  * 비중증 입원 CAP에서 과거 해당 균의 호흡기 분리력은 없으나 최근 입원·비경구 항생제 투여력과 지역적으로 검증된 위험인자가 있으면, 배양 검사를 시행하고 추가 항생제는 결과에 따라 결정 <mark style="color:$info;">\[ATS/IDSA 2019]</mark>
-    * MRSA : 신속 비강 PCR 음성이면 추가 치료하지 않고, 양성이면 배양과 함께 추가 치료
-    * 녹농균 : 배양 양성 시 추가 치료
-{% endhint %}
-
-#### <mark style="color:$primary;">동반 질환 없음 (MRSA /</mark> _<mark style="color:$primary;">P. aeruginosa</mark>_ <mark style="color:$primary;">위험인자 없음)</mark>
-
-* amoxicillin : 1 g tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">파목신</mark>](https://www.health.kr/drug/A11A0570A0284)<mark style="color:blue;">]</mark> <mark style="color:$info;">\[ATS/IDSA 2019]</mark>
-  * NICE는 500 ㎎ tid ×5일을 권고하며 중증도에 따라 고용량을 고려 <mark style="color:$info;">\[NICE NG250]</mark>
-  * 허가 기본 용법은 250\~500 ㎎ tid이며 연령·증상에 따라 증감
-  * 신기능 조정 : GFR 10\~30 ㎖/min은 250\~500 ㎎ q12h, ＜10은 q24h(미국 허가 자료). 파목신 제품정보는 중증 신장애에서 투여 간격을 연장하도록 함
-* doxycycline : 100 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark> <mark style="color:$info;">\[ATS/IDSA 2019]</mark>
-  * amoxicillin을 사용할 수 없을 때의 대안 <mark style="color:$info;">\[KDCA 2026]</mark>
-  * 2018년 국내 지침은 폐렴구균의 높은 tetracycline 내성을 이유로 단독요법을 권하지 않으므로 <mark style="color:$info;">\[Infect Chemother 2018]</mark>, 투여 시 48\~72시간 임상 반응을 반드시 확인
-  * 주요 금기 : 신부전, 중증 간기능 이상, 중증 근무력증, isotretinoin 등 레티노이드 병용, 임부·수유부
-    * 신부전 환자에게는 다른 약제를 선택함
-    * 신부전에 이르지 않은 신장애에서는 신중 투여하며 필요시 감량
-* penicillin 알레르기 : 알레르기 유형에 따라 cefpodoxime 또는 respiratory FQ(결핵 가능성 평가 후)를 고려
-  * SJS/TEN·DRESS 등 중증 지연형 반응 병력이 있으면 β-lactam을 피하고 전문 평가
-* macrolide(azithromycin, clarithromycin) : 내성률이 높아 경험적 단독 1차 선택에서 제외하며, 지역 폐렴구균 macrolide 내성률이 ＜25%로 확인된 경우에만 단독요법 고려
-* amoxicillin과 doxycycline을 모두 사용할 수 없으면 알레르기 유형·약물 금기·결핵 가능성에 따라 대체 항생제 선택 또는 의뢰
-
-#### <mark style="color:$primary;">동반 질환 있음</mark>
-
-* 동반 질환 : 만성 심장·폐·간·신질환, 당뇨병, 알코올 남용, 악성 종양, 무비증
-
-**β-lactam (택 1) + 병용 약제 (택 1)**
-
-* 질병관리청 권고 <mark style="color:$info;">\[KDCA 2026]</mark>
-  * 우선 : amoxicillin/clavulanate(500/125 ㎎ tid 또는 875/125 ㎎ bid) + azithromycin
-  * 병용이 어려우면 : levofloxacin
-* β-lactam
-  * amoxicillin/clavulanate : 500/125 ㎎ tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오구멘틴</mark>](https://www.health.kr/drug/A11A1130A0289)<mark style="color:blue;">]</mark> 또는 875/125 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아모크라듀오정1000㎎</mark>](https://www.health.kr/drug/A11AKKKKK0176)<mark style="color:blue;">]</mark>
-    * ATS/IDSA 2019에 제시된 서방형 2,000/125 ㎎ bid는 일반 제형의 정수를 늘려 대체할 수 없음
-    * 신기능 조정 : 500/125 ㎎ 일반정은 CrCl 10\~＜30 ㎖/min에서 q12h, ＜10에서 q24h; 아모크라듀오정 875/125 ㎎은 GFR ≤30 ㎖/min인 환자에게 투여하지 않음
-    * 주요 금기 : 이 약 또는 β-lactam 과민반응 병력, 이 약 또는 penicillin에 의한 황달·간기능장애 병력, 전염단핵구증·림프성백혈병 등
-  * cefpodoxime : 200 ㎎ bid 식후 (100 ㎎ 2정) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">바난</mark>](https://www.health.kr/drug/A11A0100A0334)<mark style="color:blue;">]</mark> <mark style="color:$info;">\[ATS/IDSA 2019]</mark>
-    * 기본 용법은 100 ㎎ bid이며 중증이거나 효과가 불충분하면 200 ㎎ bid로 증량
-    * 신기능 조정 : CrCl ＜30 ㎖/min인 비투석 환자는 동일 1회 용량을 q24h로 투여(해외 허가·임상 기준). 바난 제품정보는 중증 신장애에서 신중 투여하도록 하나 구체적인 CrCl 절단점은 제시하지 않음
-* 병용 약제
-  * macrolide : azithromycin 첫날 500 ㎎, 이후 250 ㎎ qd ×4일(총 5일) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지스로맥스</mark>](https://www.health.kr/drug/A11AGGGGA5794)<mark style="color:blue;">]</mark> 또는 clarithromycin 500 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">클래리시드</mark>](https://www.health.kr/drug/A11ABBBBB1594)<mark style="color:blue;">]</mark>
-    * macrolide는 비전형균 치료를 위해 β-lactam과 병용함(폐렴구균 내성 때문에 단독요법은 피함)
-    * azithromycin 투여 전 확인 : QT 연장 병력, 저칼륨혈증, QT 연장 약물 병용 등
-    * azithromycin : 에르고트 제제와 병용하지 않음; domperidone 병용 금기(DUR)
-    * clarithromycin 주요 금기 : QT 연장·심실성 부정맥 병력, 저칼륨혈증·저마그네슘혈증, 중증 간장애; simvastatin·lovastatin, domperidone, ticagrelor, ivabradine, colchicine, 에르고트 제제 등과 병용 금기
-    * azithromycin 신기능 조정 : 통상 용량 조정 불필요. 단, GFR ＜10 ㎖/min에서는 신중 투여
-    * clarithromycin 신기능 조정 : 일반정은 CrCl ≤30 ㎖/min에서 1일 용량을 절반으로 감량(본문의 500 ㎎ bid 요법은 250 ㎎ bid로 감량). 서방정과 구분
-  * doxycycline : 100 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark>
-    * 주요 금기 : 신부전, 중증 간기능 이상, 중증 근무력증, isotretinoin 등 레티노이드 병용, 임부·수유부
-    * 신부전에 이르지 않은 신장애에서는 신중 투여하며 필요시 감량
-
-**또는 단독요법 : Respiratory FQ**
-
-* FQ는 힘줄·신경·대동맥·QT 관련 중대한 이상반응 때문에 β-lactam 병용요법을 쓸 수 없을 때 선택
-* 대동맥류·대동맥박리의 병력이나 위험인자가 있으면 대체 치료제가 없는 경우에만 사용
-* 전신 스테로이드와의 병용은 건염·건파열 위험을 높이므로 피함; 고령자·신기능 저하 환자에서 특히 주의
-* 결핵 가능성 평가 후 선택
-* 공통 금기 : 퀴놀론계 과민반응 병력, 퀴놀론계로 인한 건염·건파열 병력, 소아·성장기 청소년
-* 중증 근무력증 병력이 있는 환자에게도 투여하지 않음(근력 약화 악화)
-* 급여기준 : moxifloxacin·levofloxacin 경구제는 허가사항 범위 내에서 1차 약제 투여로 호전되지 않을 때가 원칙이나, 폐렴은 심부 장기 감염에 해당하여 1차 투여도 인정. 중증 폐렴은 β-lactam과 병용도 인정
-* moxifloxacin 400 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아벨록스</mark>](https://www.health.kr/drug/A11AGGGGA2033)<mark style="color:blue;">]</mark> (허가 CAP 권장 기간 10일)
-  * 신기능 조정 : 신장애에서 용량 조정 불필요
-  * 추가 금기 : QT 연장 질환, 전해질 이상(특히 교정되지 않은 저칼륨혈증), 서맥·부정맥 병력, 좌심실 박출률이 감소한 심부전, QT 연장 약물(IA·III군 항부정맥제, 항정신병약, 삼환계 항우울제 등) 병용, 중증 간장애 또는 아미노전달효소 정상의 5배 이상
-  * DUR 병용 금기 : domperidone, haloperidol, hydroxyzine, ribociclib
-* levofloxacin 750 ㎎ 경구 qd ([500 ㎎](https://www.health.kr/drug/A11AOOOOO7621) 1정 + [250 ㎎](https://www.health.kr/drug/A11AOOOOO7622) 1정) <mark style="color:blue;">\[크라비트]</mark> <mark style="color:$info;">\[KDCA 2026]</mark> (허가 CAP 용법은 500 ㎎ qd ×7일)
-  * 신기능 조정(750 ㎎ 요법) : CrCl 20\~49 ㎖/min은 750 ㎎ q48h, 10\~19 ㎖/min 또는 혈액·복막투석은 초회 750 ㎎ 후 500 ㎎ q48h. 500 ㎎ 요법에는 적용하지 않음 (☞ [COPD](072_-copd.md))
-  * 추가 금기 : 뇌전증
-  * QT 연장 병력·전해질 이상·QT 연장 약물 병용 시 신중 투여
-  * DUR 병용 금기 : domperidone, haloperidol, hydroxyzine
-* gemifloxacin 320 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">팩티브</mark>](https://www.health.kr/drug/A11AKKKKK0502)<mark style="color:blue;">]</mark> (허가 CAP 권장 기간 7일, 중증은 최대 14일)
-  * CrCl ＜40 ㎖/min 또는 혈액·복막투석 환자는 160 ㎎ qd로 감량; CrCl ≥40 ㎖/min에서는 용량 조정 불필요
-  * QT 연장 병력·전해질 이상·IA/III군 항부정맥제 병용 시 신중 투여; 발진이 나타나면 투여 중단
-  * DUR 병용 금기 : haloperidol
-
-#### <mark style="color:$primary;">확인된 Mycoplasma pneumoniae / Chlamydia pneumoniae</mark>
-
-* _M. pneumoniae_ : 성인에서는 macrolide, doxycycline 100 ㎎ bid, respiratory FQ 중에서 선택 <mark style="color:$info;">\[CDC]</mark>
-  * 국내 macrolide 내성률이 높으므로(2017\~2022년 평균 69.7%) <mark style="color:$info;">\[KDCA 2026]</mark>, macrolide는 감수성·지역 역학과 임상 반응을 보고 사용
-  * macrolide 치료 후 48\~72시간에도 호전이 없으면 진단·중증도·합병증과 내성 가능성을 재평가한 뒤 doxycycline 등으로 변경을 고려; respiratory FQ는 결핵 가능성 평가 후 선택
-* _C. pneumoniae_ : azithromycin을 우선 선택; 대체제는 doxycycline 또는 respiratory FQ <mark style="color:$info;">\[CDC]</mark>
-
-### <mark style="color:orange;">NICE 지침 (NG250, 2025; 2026.1 일부 갱신)</mark>
-
-* 중증도 : 임상 판단과 CRB-65(일차진료)·CURB-65(병원) 점수를 함께 사용하여 저위험·중등도·고위험으로 판단
-  * CRB-65 점수와 사망 위험 : 0점 = 낮음(＜1%), 1\~2점 = 중간(1\~10%), 3\~4점 = 높음(＞10%)
-  * CURB-65 점수와 사망 위험 : 0\~1점 = 낮음(＜3%), 2점 = 중간(3\~15%), 3\~5점 = 높음(＞15%)
-* 치료 장소 : 사망 위험 구간과 별도로 판단
-  * 일차진료 : CRB-65 0점이면 일차진료에서 치료, 1점이면 일차진료 치료 또는 의뢰를 임상적으로 판단, ≥2점이면 병원 의뢰
-  * 병원 : CURB-65 0\~1점이면 귀가 후 일차진료 추적, 2점이면 가상 병동(원격 모니터링)·당일 응급진료·재택 입원 또는 입원 고려, ≥3점이면 입원 또는 중환자 치료 고려
-  * 어느 경우든 악화 시 재방문 기준을 안내함(safety-netting)
-* 아래는 영국 NICE의 성인 요법이며, 실제 선택 시에는 앞서 제시한 국내 내성·금기 사항을 함께 적용
-
-<table><thead><tr><th width="96">항목</th><th>1차 선택</th><th>대체</th></tr></thead><tbody><tr><td><strong>저위험</strong></td><td>amoxicillin 500 ㎎ tid ×5d</td><td>(penicillin 알레르기, 비전형 병원체 의심) doxycycline 200 ㎎ 1일 → 100 ㎎ qd ×4d, 또는 clarithromycin 500 ㎎ bid ×5d</td></tr><tr><td><strong>중등도</strong></td><td>amoxicillin 500 ㎎ tid ×5d, 비전형 병원체 의심 시 clarithromycin 500 ㎎ bid ×5d 추가</td><td>(penicillin 알레르기) doxycycline 또는 clarithromycin</td></tr><tr><td><strong>고위험</strong></td><td>amoxicillin/clavulanate 500/125 ㎎ tid(경구) 또는 1.2 g tid(정맥)* + clarithromycin 500 ㎎ bid</td><td>(penicillin 알레르기) levofloxacin 500 ㎎ bid</td></tr></tbody></table>
-
-> _\*정맥 항생제는 48시간 이내에 재평가하여 가능하면 경구로 전환_
-
-**투여 기간 및 중단**
-
-* 성인은 5일 후 항생제 중단을 원칙으로 하되, 미생물학적 결과상 연장이 필요하거나 임상적으로 불안정하면 예외
-* 불안정 : 최근 48시간 내 발열, 또는 다음 소견 중 2개 이상 - SBP ＜90 ㎜Hg, 심박수 ＞100/분, 호흡수 ＞24/분, room air SpO₂ ＜90%
-* 저산소혈증·저혈압 등 중대한 이상은 하나만 있어도 안전성을 재평가하고 입원 필요성을 판단
-
 ***
 
 ```mermaid
@@ -416,13 +390,40 @@ IDSA는 10개 권고 중 8개에 동의했으나, 동반 질환이 있는 외래
 
 ***
 
+#### <mark style="color:$primary;">NICE 지침</mark>&#x20;
+
+* <mark style="color:$info;">NG250, 2025; 2026.1 일부 갱신</mark>
+* 중증도 : 임상 판단과 CRB-65(일차진료)·CURB-65(병원) 점수를 함께 사용하여 저위험·중등도·고위험으로 판단
+  * CRB-65 점수와 사망 위험 : 0점 = 낮음(＜1%), 1\~2점 = 중간(1\~10%), 3\~4점 = 높음(＞10%)
+  * CURB-65 점수와 사망 위험 : 0\~1점 = 낮음(＜3%), 2점 = 중간(3\~15%), 3\~5점 = 높음(＞15%)
+* 치료 장소 : 사망 위험 구간과 별도로 판단
+  * 일차진료 : CRB-65 0점이면 일차진료에서 치료, 1점이면 일차진료 치료 또는 의뢰를 임상적으로 판단, ≥2점이면 병원 의뢰
+  * 병원 : CURB-65 0\~1점이면 귀가 후 일차진료 추적, 2점이면 가상 병동(원격 모니터링)·당일 응급진료·재택 입원 또는 입원 고려, ≥3점이면 입원 또는 중환자 치료 고려
+  * 어느 경우든 악화 시 재방문 기준을 안내함(safety-netting)
+* 아래는 영국 NICE의 성인 요법이며, 실제 선택 시에는 앞서 제시한 국내 내성·금기 사항을 함께 적용
+  * 저위험
+    * 1차 : amoxicillin 500 ㎎ tid ×5일
+    * 대체(penicillin 알레르기 또는 비전형 병원체 의심) : doxycycline 첫날 200 ㎎, 이후 100 ㎎ qd ×4일(총 5일) 또는 clarithromycin 500 ㎎ bid ×5일
+  * 중등도
+    * 1차 : amoxicillin 500 ㎎ tid ×5일; 비전형 병원체가 의심되면 clarithromycin 500 ㎎ bid ×5일 추가
+    * 대체(penicillin 알레르기) : doxycycline 또는 clarithromycin(용법은 저위험과 같음)
+  * 고위험
+    * 1차 : amoxicillin/clavulanate 500/125 ㎎ tid(경구) 또는 1.2 g tid(정맥) + clarithromycin 500 ㎎ bid
+      * 정맥 항생제는 48시간 이내에 재평가하여 가능하면 경구로 전환
+    * 대체(penicillin 알레르기) : levofloxacin 500 ㎎ bid
+* 투여 기간 및 중단
+  * 성인은 5일 후 항생제 중단을 원칙으로 하되, 미생물학적 결과상 연장이 필요하거나 임상적으로 불안정하면 예외
+  * 불안정 : 최근 48시간 내 발열, 또는 다음 소견 중 2개 이상 - SBP ＜90 ㎜Hg, 심박수 ＞100/분, 호흡수 ＞24/분, room air SpO₂ ＜90%
+  * 저산소혈증·저혈압 등 중대한 이상은 하나만 있어도 안전성을 재평가하고 입원 필요성을 판단
+
 ### <mark style="color:orange;">항바이러스제</mark>
 
 * influenza 관련 폐렴·진행성 질환 또는 입원 환자는 발병 48시간 초과 시에도 oseltamivir를 신속히 시작
-* 경구·경관 투여나 흡수가 불가능한 경우 대안을 개별 평가 (☞ [인플루엔자](069_-influenza.md))
+  * 경구·경관 투여나 흡수가 불가능한 경우 대안을 개별 평가 (☞ [인플루엔자](069_-influenza.md))
 * SARS-CoV-2 : 중증 진행 고위험군에서는 증상 발생 후 허용된 기간 내 항바이러스 치료 고려 (☞ [코로나19](070_1_-covid-19.md))
-* acyclovir 정맥 투여 : 면역저하 환자의 HSV 폐렴에서 전문의 판단하에 고려. CMV 폐렴의 표준 치료제가 아니며 CMV 폐렴은 ganciclovir 기반 전문 치료가 필요
-* ribavirin : 중증 면역저하자의 RSV 하기도감염 등 제한된 상황에서 전문의 판단하에 고려
+* **acyclovir** : 정맥 투여; 면역저하 환자의 HSV 폐렴에서 전문의 판단하에 고려
+  * CMV 폐렴의 표준 치료제가 아니며 CMV 폐렴은 ganciclovir 기반 전문 치료가 필요
+* **ribavirin** : 중증 면역저하자의 RSV 하기도감염 등 제한된 상황에서 전문의 판단하에 고려
 
 ### <mark style="color:orange;">전신 스테로이드</mark>
 
@@ -440,40 +441,35 @@ IDSA는 10개 권고 중 8개에 동의했으나, 동반 질환이 있는 외래
 
 ### <mark style="color:orange;">해열·진통제</mark>
 
-* acetaminophen : 500\~1,000 ㎎ q6\~8h prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>
+* 발열·통증으로 불편할 때만 사용하며, NSAID는 한 가지만 선택(☞ 발열)
+* **acetaminophen** : 500 ㎎ q4\~6h 또는 1,000 ㎎ q6h prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>
   * 1일 최대 : 일반 제형 4 g; 타이레놀ER은 650 ㎎ 2정 q8h, 6정(3.9 g)
-  * 고령·간질환 환자는 감량
+  * 감량 : 고령·쇠약·저체중·영양불량·지속적인 과음; 간경변증은 최대 2 g/d(심한 간장애는 금기)
   * 주요 금기 : 알코올을 복용한 사람, 소화성궤양, 심한 혈액이상, 심한 간·신장·심장기능저하, aspirin 천식 또는 그 병력, 바르비탈계 약물·삼환계 항우울제(TCA) 복용
-* ibuprofen : 200\~400 ㎎ tid\~qid prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0131)<mark style="color:blue;">]</mark>
-  * 주요 금기 : 소화성궤양·위장관 출혈 또는 그 병력, 기관지천식 또는 그 병력, aspirin·다른 NSAID에 대한 천식·두드러기 등 과민반응 병력, 심한 고혈압, 중증 신장·심장·간기능장애
-  * 그 밖에 심한 혈액이상, CABG 전후 통증 치료에는 금기; 항암요법의 고용량 methotrexate와 병용하지 않음
-  * 고령, 탈수, 경증 신기능 저하에서는 신중 투여
-* dexibuprofen : 300 ㎎ tid prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">애니펜</mark>](https://www.health.kr/drug/A11AEEEEE0492)<mark style="color:blue;">]</mark> (1일 최대 1,200 ㎎)
-  * 주요 공통 금기는 위와 같음. 크론병·궤양성대장염 등 염증성장질환, 위장관 외 부위의 출혈, 이전 NSAID 치료로 인한 위장관 출혈·천공 병력도 금기
+* **ibuprofen** : 200\~400 ㎎ tid\~qid prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0131)<mark style="color:blue;">]</mark>
+  * 주요 금기 : 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, aspirin·NSAID 과민반응 병력, 심한 고혈압, 심한 신장·심장·간기능장애 등
+  * 주의 : 고령, 탈수, 신기능 저하, 심부전, 저용량 aspirin 복용 중이면 acetaminophen을 우선 고려
+* **dexibuprofen** : 300 ㎎ tid prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">애니펜</mark>](https://www.health.kr/drug/A11AEEEEE0492)<mark style="color:blue;">]</mark> (1일 최대 1,200 ㎎)
+  * ibuprofen의 금기에 더해 크론병·궤양성대장염 등 염증성장질환, 위장관 외 부위의 출혈도 금기
 
 ## <mark style="color:green;">치료에 반응하지 않는 폐렴의 원인</mark>
 
-**1. 진단 오류 (Diagnostic Error)**
-
-* 폐렴으로 오인하기 쉬운 질환; 항생제 반응이 없으면 반드시 재검토
-  * 울혈성 심부전, 폐색전증, 심근경색
-  * 악성 종양, 사르코이드증, 혈관염 (예: 육아종증 다발혈관염, GPA)
-  * 약제 유발성 폐질환, 호산구성 폐렴, 과민성 폐렴
-  * 폐출혈, 폐쇄성 폐렴, 신부전
-
-**2. 숙주 요인 (Host Problem)**
-
-* 치료가 적절하더라도 반응이 부족할 수 있는 상황
-  * 국소 부위 폐쇄 (이물질, 종양에 의한 폐쇄) - 의심되면 흉부 CT, 기관지경 검사 의뢰
-  * 면역저하 (HIV, 고용량 스테로이드, 항암 치료)
-  * 폐렴 합병증 : 농흉, 폐렴 주위 삼출액, 폐농양
-
-**3. 병원체·약제 요인 (Pathogen / Drug Issue)**
-
-* 항생제 선택이나 병원체에 문제가 있는 경우
-  * 약제 요인 : 부적절한 약제 선택·용량·용법, 약물열, 약물상호작용
-  * 병원체 요인 : 내성균, 병원 내 중복 감염, 흔치 않은 원인균 (_Mycobacterium_, _Nocardia_, 진균, 바이러스, 혐기균)
-  * 전이성 감염 : 심내막염, 수막염, 관절염, 심낭염, 복막염
+1. **진단 오류 (Diagnostic Error)**
+   * 폐렴으로 오인하기 쉬운 질환; 항생제 반응이 없으면 반드시 재검토
+     * 울혈성 심부전, 폐색전증, 심근경색
+     * 악성 종양, 사르코이드증, 혈관염 (예: 육아종증 다발혈관염, GPA)
+     * 약제 유발성 폐질환, 호산구성 폐렴, 과민성 폐렴
+     * 폐출혈, 폐쇄성 폐렴, 신부전
+2. &#x20;**숙주 요인 (Host Problem)**
+   * 치료가 적절하더라도 반응이 부족할 수 있는 상황
+     * 국소 부위 폐쇄 (이물질, 종양에 의한 폐쇄) - 의심되면 흉부 CT, 기관지경 검사 의뢰
+     * 면역저하 (HIV, 고용량 스테로이드, 항암 치료)
+     * 폐렴 합병증 : 농흉, 폐렴 주위 삼출액, 폐농양
+3. &#x20;**병원체·약제 요인 (Pathogen / Drug Issue)**
+   * 항생제 선택이나 병원체에 문제가 있는 경우
+     * 약제 요인 : 부적절한 약제 선택·용량·용법, 약물열, 약물상호작용
+     * 병원체 요인 : 내성균, 병원 내 중복 감염, 흔치 않은 원인균 (_Mycobacterium_, _Nocardia_, 진균, 바이러스, 혐기균)
+     * 전이성 감염 : 심내막염, 수막염, 관절염, 심낭염, 복막염
 
 {% hint style="info" %}
 **항생제 실패 패턴별 감별 단서**
@@ -501,10 +497,7 @@ IDSA는 10개 권고 중 8개에 동의했으나, 동반 질환이 있는 외래
 * J15 달리 분류되지 않은 세균성 폐렴 Bacterial pneumonia, NEC
 * J15.7 폐렴마이코플라스마에 의한 폐렴 Pneumonia due to Mycoplasma pneumoniae
 * J16 달리 분류되지 않은 기타 감염성 병원체에 의한 폐렴 Pneumonia due to other infectious organisms, NEC
-* J16.0 클라미디아폐렴 Chlamydial pneumonia
-* J18 상세불명 병원체의 폐렴 Pneumonia, organism unspecified
 * J18.9 상세불명의 폐렴 Pneumonia, unspecified
-* J69 고체 및 액체에 의한 폐렴 Pneumonitis due to solids and liquids
 * J69.0 음식 또는 구토물에 의한 폐렴 Pneumonitis due to food and vomit
 
 ***
