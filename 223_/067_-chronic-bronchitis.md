@@ -168,6 +168,36 @@
 ***
 
 ```mermaid
+flowchart TD
+    A["만성 기침 + 객담"] --> B["Red Flags의 즉각 조치 또는<br/>당일 평가 항목에 해당?"]
+    B -- "예" --> C["즉각 조치 또는 당일 평가"]
+    B -- "아니오" --> D["병력·진찰<br/>흉부 X선, spirometry"]
+    D --> E["기관지확장제 투여 후<br/>FEV₁/FVC ＜0.70?"]
+    E -- "아니오" --> G["비폐쇄성 만성 기관지염 가능<br/>정의, 다른 원인, PRISm 확인<br/>0.70~0.80이면 다른 날 재검"]
+    E -- "예" --> F["증상, 노출력, 검사 품질 검토<br/>0.60~0.80이면 다른 날 재검"]
+    G --> H["금연·노출 회피<br/>원인 질환 치료"]
+    G --> J["LABA/LAMA, ICS,<br/>장기 macrolide는<br/>routine 사용하지 않음"]
+    H --> I["객담 불편 지속 시<br/>점액용해제 제한적 시험"]
+    F -- "COPD 확인" --> K["급성 증상 악화?"]
+    K -- "아니오" --> M["증상, 악화력, 호산구에 따라<br/>유지 흡입치료"]
+    K -- "예" --> L["ECOPD 중증도·감별 평가<br/>중증이면 즉각 조치"]
+    L --> N["SABA ± SAMA<br/>기존 유지 흡입제 지속"]
+    N --> O["항생제 : 다음 중 하나<br/>농성 객담 + 추가 증상<br/>이전 악화 시 배양 양성<br/>기계환기 필요"]
+    N --> Q["전신 스테로이드 :<br/>중등도·중증 악화"]
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef lab fill:#e8f8e8,stroke:#4caf50
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    class A start
+    class B,E,K decision
+    class C emergency
+    class J caution
+    class D lab
+    class F,G,L plain
+    class H,I,M,N,O,Q care
 ```
 
 <p align="center"><strong>만성 기관지염 진단·치료 알고리듬</strong></p>
