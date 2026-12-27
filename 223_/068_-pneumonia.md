@@ -103,7 +103,7 @@
 
 * 경험적 항생제가 대체로 효과적이므로 외래 CAP에서는 원인균 검사를 일상적으로 시행하지 않음
 
-### <mark style="color:orange;">폐렴 가능성 - Diehr Rule</mark>
+### <mark style="color:orange;">폐렴의 임상 진단 Tool - Diehr Rule</mark>
 
 * 배점 : 콧물 −2점, 인후통 −1점, 근육통 +1점, 야간 발한 +1점, 가래(하루 종일) +1점, 호흡수 ＞25/분 +2점, 체온 ≥37.8℃ +2점
 * 판정 : 점수가 높을수록 폐렴 가능성 증가 (1점≒8.8%, 2점≒10.3%, 3점≒25.0%, ≥4점≒29.4%; 원 연구 집단의 관찰값)
@@ -215,9 +215,8 @@ flowchart TD
     D -- "아니오" --> F["바이러스 양성이고 <br/>동반 질환 없으며 <br/>세균 가능성 낮음?"]
     F -- "예" --> G["항생제 보류 및 <br/>항바이러스 적응증 평가"]
     F -- "아니오" --> H["CAP 동반 질환?"]
-    H -- "없음" --> I["amoxicillin <br/>(사용할 수 없으면 <br/>doxycycline)<br/>둘 다 불가하면 <br/>대체 항생제 또는 의뢰"]
-    H -- "있음" --> J["(amox/clav 또는 <br/>cefpodoxime) + <br/>(macrolide 또는 <br/>doxycycline)<br/>병용이 어려우면 <br/>respiratory FQ"]
-
+    H -- "없음" --> I["•amoxicillin <br/>(사용할 수 없으면 <br/>doxycycline)<br/>•둘 다 불가하면 <br/>대체 항생제 또는 의뢰"]
+    H -- "있음" --> J["•(amox/clav 또는 <br/>cefpodoxime) + <br/>(macrolide 또는 <br/>doxycycline)<br/>•병용이 어려우면 <br/>respiratory FQ"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
     classDef emergency fill:#f8d7da,stroke:#dc3545
@@ -227,7 +226,9 @@ flowchart TD
     class B,R,S,T,D,F,H decision
     class C1 emergency
     class C2,C3,C4,E caution
-    class G,I,J care
+    class I,J care
+    classDef followup fill:#d0e8ff,stroke:#1a6abf
+    class G followup
 ```
 
 > _항생제 보류 또는 투여 후 48\~72시간에 임상 경과를 확인하되 악화하면 즉시 재평가하고, 이후 조치는 알고리듬 2와 3을 따름_
@@ -313,7 +314,7 @@ flowchart TD
   * 허가 기본 용법은 250\~500 ㎎ tid이며 연령·증상에 따라 증감
   * NICE는 500 ㎎ tid ×5일을 권고하며 중증도에 따라 고용량을 고려 <mark style="color:$info;">\[NICE NG250]</mark>
   * 신기능 조정 : GFR 10\~30 ㎖/min은 500 ㎎ q12h, ＜10은 q24h <mark style="color:$info;">\[KDCA 2026]</mark>
-* **doxycycline** : 100 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark>&#x20;
+* **doxycycline** : 100 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark>
   * amoxicillin을 사용할 수 없을 때의 대안 <mark style="color:$info;">\[KDCA 2026]</mark>
   * 2018년 국내 지침은 폐렴구균의 높은 tetracycline 내성을 이유로 단독요법을 권하지 않으므로 <mark style="color:$info;">\[Infect Chemother 2018]</mark>, 투여 시 48\~72시간 임상 반응을 반드시 확인
   * 주요 금기 : 신부전, 중증 간기능 이상, 중증 근무력증, isotretinoin 등 레티노이드 병용, 임부·수유부
@@ -340,7 +341,7 @@ flowchart TD
 
 ##### <mark style="color:cyan;">병용 약제</mark>
 
-**Macrolide**&#x20;
+**Macrolide**
 
 * 비전형균 치료를 위해 β-lactam과 병용
 * **azithromycin** : 첫날 500 ㎎, 이후 250 ㎎ qd ×4일(총 5일) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지스로맥스</mark>](https://www.health.kr/drug/A11AGGGGA5794)<mark style="color:blue;">]</mark>
@@ -382,13 +383,13 @@ flowchart TD
 
 #### <mark style="color:$primary;">확인된 Mycoplasma pneumoniae / Chlamydia pneumoniae</mark>
 
-_**M. pneumoniae**_&#x20;
+_**M. pneumoniae**_
 
 * 성인에서는 macrolide, doxycycline 100 ㎎ bid, respiratory FQ 중에서 선택 <mark style="color:$info;">\[CDC]</mark>
 * 국내 macrolide 내성률이 높으므로(2017\~2022년 평균 69.7%) <mark style="color:$info;">\[KDCA 2026]</mark>, macrolide는 감수성·지역 역학과 임상 반응을 보고 사용
 * macrolide 치료 후 48\~72시간에도 호전이 없으면 진단·중증도·합병증과 내성 가능성을 재평가한 뒤 doxycycline 등으로 변경을 고려; respiratory FQ는 결핵 가능성 평가 후 선택
 
-_**C. pneumoniae**_&#x20;
+_**C. pneumoniae**_
 
 * azithromycin을 우선 선택; 대체 약제는 doxycycline 또는 respiratory FQ <mark style="color:$info;">\[CDC]</mark>
 
@@ -475,7 +476,7 @@ flowchart TD
 
 ***
 
-#### <mark style="color:$primary;">NICE 지침</mark>&#x20;
+#### <mark style="color:$primary;">NICE 지침</mark>
 
 * <mark style="color:$info;">NG250, 2025; 2026.1 일부 갱신</mark>
 * 중증도 : 임상 판단과 CRB-65(일차진료)·CURB-65(병원) 점수를 함께 사용하여 저위험·중등도·고위험으로 판단
