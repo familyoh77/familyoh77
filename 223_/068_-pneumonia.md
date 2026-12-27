@@ -532,7 +532,7 @@ flowchart TD
 * **fluoroquinolone** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">크라비트</mark>](https://health.kr/drug/A11AOOOOO7621)<mark style="color:blue;">]</mark>·<mark style="color:blue;">\[</mark>[<mark style="color:blue;">아벨록스</mark>](https://health.kr/drug/A11AGGGGA2033)<mark style="color:blue;">]</mark>·<mark style="color:blue;">\[</mark>[<mark style="color:blue;">팩티브</mark>](https://health.kr/drug/A11AKKKKK0502)<mark style="color:blue;">]</mark> - 제산제, 철분·아연·마그네슘·칼슘 보충제와 제품별 권장 간격 준수; 힘줄 통증·말초 감각 이상·심한 신경계 증상은 중단하고 즉시 상담
 * **macrolide** <mark style="color:blue;">\[지스로맥스]</mark>·<mark style="color:blue;">\[클래리시드]</mark> - 심장질환·QT 연장 위험 및 병용약 확인; domperidone 병용 금기; 두근거림·심한 어지럼은 즉시 진료, 실신은 즉시 응급실
   * 클래리시드 금기 : QT 연장·심실성 부정맥 병력, 저칼륨혈증·저마그네슘혈증, 중증 간장애
-  * 클래리시드 병용 금기 : simvastatin, lovastatin, domperidone, ticagrelor, ivabradine, colchicine 등
+  * 클래리시드 병용 금기 : simvastatin, lovastatin, domperidone, ticagrelor, ivabradine, colchicine, 에르고트 제제 등
 * **NSAID** <mark style="color:blue;">\[부루펜]</mark> - 발열·통증이 있을 때만 식후 복용; 다른 NSAID와 중복 금지; 소화성궤양·위장관 출혈, 기관지천식 또는 그 병력, 탈수, 신기능 저하 등 제품별 금기·주의사항 확인
 * **acetaminophen** <mark style="color:blue;">\[타이레놀]</mark> - 필요시 복용; 감기약과 동일 성분 중복 금지
   * 금기 : 소화성궤양, 심한 간·콩팥·심장 기능 저하, 심한 혈액 이상, 아스피린 천식 또는 그 병력, 삼환계 항우울제·바르비탈계 약물 복용

@@ -870,7 +870,7 @@ J42(상세불명의 만성 기관지염)는 비폐쇄성 만성 기관지염에�
   * 심한 설사·혈변·황달은 즉시 연락; 호흡곤란·안면부종 등 중증 알레르기 반응은 응급 평가
 * **clarithromycin** <mark style="color:blue;">\[클래리시드]</mark> - 금기와 병용약 확인; 두근거림·심한 어지럼은 즉시 진료, 실신은 즉시 응급실
   * 금기 : QT 연장·심실성 부정맥 병력, 저칼륨혈증·저마그네슘혈증, 중증 간장애
-  * 병용 금기 : simvastatin, lovastatin, domperidone, ticagrelor, ivabradine, colchicine 등
+  * 병용 금기 : simvastatin, lovastatin, domperidone, ticagrelor, ivabradine, colchicine, 에르고트 제제 등
 * **가정 산소** - 처방 유량과 사용시간 준수, 임의로 유량을 높이지 않음; 처방 유량에서도 목표 산소포화도를 유지하지 못함, 졸림·의식 변화·심한 호흡곤란은 즉시 진료; 사용 공간의 금연·화기 금지
 * **roflumilast** <mark style="color:blue;">\[닥사스]</mark> - 복용 초기 설사·구역이 흔함, 체중 정기 측정; 유의한 체중 감소, 심한 복통, 새로 생기거나 악화된 불면·불안·우울·자살 생각은 즉시 알림
 * **theophylline** - 유효 농도와 독성 농도의 차이가 적어 임의 용량 변경 금지; clarithromycin·erythromycin·ciprofloxacin 등과 상호작용하고, 금연 시 청소율이 감소할 수 있음
