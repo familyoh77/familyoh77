@@ -3,17 +3,24 @@
 ## <mark style="color:green;">일반 사항</mark>
 
 * 폐렴 : 감염에 의해 terminal bronchiole 이하 폐 실질에 염증과 새로운 침윤이 발생하는 질환
-  * 약물·방사선·과민반응 등에 의한 비감염성 폐장염(pneumonitis)과 구분
-* 적용 범위 : 이하 항생제·중증도·치료 기간 권고는 주로 정상 면역 성인의 지역사회획득폐렴(CAP)에 적용
-  * 소아, 중증 면역저하자, 병원획득폐렴은 별도 지침에 따라 평가·치료
+
+{% hint style="info" %}
+**폐렴과 폐장염(pneumonitis)의 구분** : 폐장염은 흔히 비감염성 원인에 의한 폐 실질의 염증을 가리킴
+
+* 약물, 방사선, 과민반응 등에 의한 폐장염
+* 화학적 흡인성 폐장염(chemical pneumonitis) : 위 내용물의 급성 흡인에 의한 화학적 손상. 초기에는 감염이 아니지만 이후 세균 감염이 동반될 수 있음
+{% endhint %}
+
 * 경과 : 적절히 치료해도 증상별 회복 속도가 다름
   * 발열은 대개 1주 이내, 기침·호흡곤란은 수 주에 걸쳐 호전되고, 피로는 수개월 지속될 수 있음
   * 영상학적 음영은 임상 증상보다 늦게 소실됨
 * 재발성 폐렴 : 각 발병 사이 임상적·영상학적 호전이 확인된 별개 폐렴의 반복
   * 동일 부위 반복 시 기관지 폐쇄·이물·종양, 서로 다른 부위 반복 시 흡인·면역저하·기관지확장증 등을 평가
+* cf. 이 챕터의 중증도 평가, 항생제 선택, 치료 기간은 면역저하가 없는 성인의 지역사회획득폐렴(community-acquired pneumonia, CAP) 기준임
+  * 소아, 중증 면역저하자, 병원획득폐렴은 해당 지침에 따라 평가·치료
 
 {% hint style="info" %}
-성인 CAP에서는 바이러스의 역할이 커졌지만 세균, 특히 <em>S. pneumoniae</em>는 여전히 중요한 원인임. 바이러스 검사가 양성이어도 세균 동시감염이 있을 수 있으므로 치료 장소·중증도·동반 질환과 세균 감염 가능성을 함께 보고 항생제 필요성을 판단함. 일시적으로 호전된 뒤 발열·호흡기 증상이 다시 악화되면 2차 세균성 폐렴을 고려
+성인 CAP에서는 바이러스의 역할이 커졌지만 세균, 특히 _S. pneumonia&#x65;_&#xB294; 여전히 중요한 원인임. 바이러스 검사가 양성이어도 세균 동시감염이 있을 수 있으므로 치료 장소·중증도·동반 질환과 세균 감염 가능성을 함께 보고 항생제 필요성을 판단함. 일시적으로 호전된 뒤 발열·호흡기 증상이 다시 악화되면 2차 세균성 폐렴을 고려
 {% endhint %}
 
 ## <mark style="color:green;">원인</mark>
@@ -23,9 +30,9 @@
 * 세균 감염
   * 전형적 세균 : _S. pneumoniae_, _H. influenzae_, _S. aureus_, GAS, _M. catarrhalis_
   * 비전형적 세균 : _Legionella_ sp., _M. pneumoniae_, _C. pneumoniae_
-* 흡인 : 감염성 흡인성 폐렴과 화학적 흡인성 폐장염(chemical pneumonitis)을 구분
+* 흡인 : 구강·인두 분비물에 섞인 세균이 폐로 들어가 감염성 흡인성 폐렴을 일으
 
-### <mark style="color:orange;">상황별 주요 원인 세균</mark>
+##### <mark style="color:cyan;">상황별 주요 원인 세균</mark>
 
 <table><thead><tr><th width="211">상황</th><th>주요 원인균·해석</th></tr></thead><tbody><tr><td><strong>COPD, 흡연</strong></td><td><em>S. pneumoniae</em>, <em>H. influenzae</em>, <em>M. catarrhalis</em>. COPD·흡연만으로 녹농균 위험군으로 분류하지 않음</td></tr><tr><td><strong>기관지확장증, 과거 녹농균 호흡기 분리력</strong></td><td><em>P. aeruginosa</em> 가능성 증가</td></tr><tr><td><strong>인플루엔자 후 악화</strong></td><td><em>S. pneumoniae</em>, <em>S. aureus</em> 등 2차 세균성 폐렴</td></tr><tr><td><strong>오염된 급수·배관·냉각탑 에어로졸 노출, 여행</strong></td><td><em>Legionella</em></td></tr><tr><td><strong>흡인 위험·불량한 치아 위생</strong></td><td>일반 CAP 원인균과 구강 내 혼합 세균. 폐농양·농흉 시 혐기성균 고려</td></tr><tr><td><strong>보호시설 거주</strong></td><td>MRSA·녹농균 치료 여부는 과거 분리력과 최근 입원·비경구 항생제 투여력을 확인하여 결정</td></tr></tbody></table>
 
@@ -52,12 +59,11 @@
 * 전신 : 빈맥, 발열, 피로, 두통, 근육통
   * 고령에서는 발열 등의 임상 증상이 뚜렷하지 않을 수 있음
 
-#### <mark style="color:$primary;">임상 양상에 따른 원인 추정의 한계</mark>
+**임상 양상에 따른 원인 추정**
 
-* 급격한 고열·화농성 가래·국소 crackle은 세균성 폐렴을 시사
-* 마른기침·두통·근육통과 함께 초기에 청진 이상이 없거나 경미한 경우(영상 소견에 비해 청진 소견이 적음)는 바이러스 또는 비전형적 세균을 시사
-* 임상 양상만으로 전형적 세균·비전형적 세균·바이러스를 구별하기 어려우므로 항생제 계열은 다음 항목을 종합하여 선택함
-  * 치료 장소와 중증도, 동반 질환, 최근 항생제 사용, 지역 내성, MRSA·녹농균 위험인자, 바이러스 검사 결과, 약물 금기
+* 세균성 폐렴 시사 : 급격한 고열, 화농성 가래, 국소 crackle
+* 바이러스 또는 비전형적 세균 시사 : 마른기침, 두통, 근육통, 영상 소견에 비해 경미한 청진 소견
+* 임상 양상이나 영상 소견만으로는 원인을 확실히 구별하기 어려움
 
 #### <mark style="color:$primary;">마이코플라스마 폐렴</mark>
 
@@ -65,37 +71,37 @@
 * 호흡곤란은 드묾, 초기에 청진 소견이 뚜렷하지 않음
 
 {% hint style="warning" %}
-<strong>국내 <em>M. pneumoniae</em> macrolide 내성 주의</strong> : 국내 보고(2017\~2022년)의 평균 macrolide 내성률은 69.7%임 <mark style="color:$info;">\[KDCA 2026]</mark>. 성인에서는 지역 역학과 임상 반응을 함께 보고 판단하며, macrolide 치료 후 48\~72시간에도 호전이 없으면 진단·중증도·합병증을 재평가한 뒤 doxycycline 또는 respiratory fluoroquinolone 전환을 고려
+**국내&#x20;**_**M. pneumoniae**_**&#x20;macrolide 내성 주의** : 국내 보고(2017\~2022년)의 평균 macrolide 내성률은 69.7%임 <mark style="color:$info;">\[KDCA 2026]</mark>. 성인에서는 지역 역학과 임상 반응을 함께 보고 판단하며, macrolide 치료 후 48\~72시간에도 호전이 없으면 진단·중증도·합병증을 재평가한 뒤 doxycycline 또는 respiratory fluoroquinolone 전환을 고려
 {% endhint %}
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 호흡수 ≥30/분, 늑간 함몰, 청색증  `중증 폐렴` `호흡부전`
-* 새로 확인된 안정 시 SpO₂ ＜90% 또는 빠르게 악화하는 저산소혈증(만성 저산소혈증·재택 산소치료 환자는 평소 수치와 비교)  `급성 호흡부전`
-* 수축기혈압 ＜90 ㎜Hg 또는 심박수 ≥125/분  `패혈증` `패혈성 쇼크`
-* 의식 저하 또는 혼란  `중증 폐렴` `패혈증`
-* 객혈 + 기도 유지 곤란·저산소혈증·혈역학적 불안정 또는 지속적 다량 출혈  `생명위협 객혈`
-* 치료 중 호흡곤란·산소화·의식·혈압이 악화됨  `치료 실패` `중증 폐렴`
+* 호흡수 ≥30/분, 늑간 함몰, 청색증 `중증 폐렴` `호흡부전`
+* 새로 확인된 안정 시 SpO₂ ＜90% 또는 빠르게 악화하는 저산소혈증(만성 저산소혈증·재택 산소치료 환자는 평소 수치와 비교) `급성 호흡부전`
+* 수축기혈압 ＜90 ㎜Hg 또는 심박수 ≥125/분 `패혈증` `패혈성 쇼크`
+* 의식 저하 또는 혼란 `중증 폐렴` `패혈증`
+* 객혈 + 기도 유지 곤란·저산소혈증·혈역학적 불안정 또는 지속적 다량 출혈 `생명위협 객혈`
+* 치료 중 호흡곤란·산소화·의식·혈압이 악화됨 `치료 실패` `중증 폐렴`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* 즉각 조치 기준에 해당하지 않으나 새로 확인된 안정 시 SpO₂ 90\~92% 또는 평소보다 의미 있는 저하  `저산소혈증`
-* CRB-65 ≥2점 또는 PSI ≥91점  `중등증 이상 폐렴`
-* 치료 48\~72시간 후에도 뚜렷한 호전이 없음  `치료 실패` `농흉` `진단 오류`
-* 즉각 조치 소견 없이 흉막성 흉통과 빈맥이 있으나 CXR 소견이 경미함  `폐색전증`
-* 심한 구토, 경구 섭취 곤란, 탈수  `경구 치료 실패`
-* 흉부 X선상 다엽 침범 또는 흉막 삼출  `중증 폐렴` `농흉`
-* 새로 발생한 소량 객혈·혈담  `폐결핵` `폐암` `폐색전증`
-* 증상(발열·야간 발한·체중 감소 등), 위험인자(결핵 접촉·과거 결핵·면역억제 등)와 상엽 공동 등 영상 소견을 종합하여 활동성 폐결핵이 의심됨  `폐결핵`
-* CRB-65 1점 또는 PSI 71\~90점이면서 산소화·경구 섭취·돌봄 여건이 불확실함  `중등증 폐렴`
-* 면역저하 또는 고령(≥65세) 환자의 중등증 이상 증상  `중증 폐렴`
+* 즉각 조치 기준에 해당하지 않으나 새로 확인된 안정 시 SpO₂ 90\~92% 또는 평소보다 의미 있는 저하 `저산소혈증`
+* CRB-65 ≥2점 또는 PSI ≥91점 `중등증 이상 폐렴`
+* 치료 48\~72시간 후에도 뚜렷한 호전이 없음 `치료 실패` `농흉` `진단 오류`
+* 즉각 조치 소견 없이 흉막성 흉통과 빈맥이 있으나 CXR 소견이 경미함 `폐색전증`
+* 심한 구토, 경구 섭취 곤란, 탈수 `경구 치료 실패`
+* 흉부 X선상 다엽 침범 또는 흉막 삼출 `중증 폐렴` `농흉`
+* 새로 발생한 소량 객혈·혈담 `폐결핵` `폐암` `폐색전증`
+* 증상(발열·야간 발한·체중 감소 등), 위험인자(결핵 접촉·과거 결핵·면역억제 등)와 상엽 공동 등 영상 소견을 종합하여 활동성 폐결핵이 의심됨 `폐결핵`
+* CRB-65 1점 또는 PSI 71\~90점이면서 산소화·경구 섭취·돌봄 여건이 불확실함 `중등증 폐렴`
+* 면역저하 또는 고령(≥65세) 환자의 중등증 이상 증상 `중증 폐렴`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 다른 경고 소견 없이 원인 불명으로 2주 이상 지속되는 기침  `폐결핵`
-* 임상·영상학적 호전 후 같은 부위 또는 다른 부위에 폐렴이 반복됨  `기관지 폐쇄` `흡인` `면역저하`
+* 다른 경고 소견 없이 원인 불명으로 2주 이상 지속되는 기침 `폐결핵`
+* 임상·영상학적 호전 후 같은 부위 또는 다른 부위에 폐렴이 반복됨 `기관지 폐쇄` `흡인` `면역저하`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -167,33 +173,6 @@
 ***
 
 ```mermaid
-flowchart TD
-    A["외래 성인 CAP 의심"] --> B["Red Flags의 즉각 조치 <br/>항목에 해당?"]
-    B -- "예" --> C1["즉각 조치"]
-    B -- "아니오" --> R["CRB-65 외의 <br/>당일 평가 항목에 해당?"]
-    R -- "예" --> C4["당일 평가 <br/>(필요시 병원 의뢰)"]
-    R -- "아니오" --> S["CRB-65 점수?"]
-    S -- "≥2점" --> C2["당일 병원 평가 <br/>(3~4점은 긴급)"]
-    S -- "0~1점" --> T["산소화·섭취·돌봄 <br/>및 추적 확보?"]
-    T -- "아니오" --> C3["당일 병원 평가"]
-    T -- "예" --> D["MRSA·녹농균 위험 <br/>또는 결핵 의심?"]
-    D -- "예" --> E["배양·결핵 검사 및 <br/>입원·의뢰 고려"]
-    D -- "아니오" --> F["바이러스 양성이고 <br/>동반 질환 없으며 <br/>세균 가능성 낮음?"]
-    F -- "예" --> G["항생제 보류 및 <br/>항바이러스 적응증 평가"]
-    F -- "아니오" --> H["CAP 동반 질환?"]
-    H -- "없음" --> I["amoxicillin <br/>(사용할 수 없으면 <br/>doxycycline)<br/>둘 다 불가하면 <br/>대체 항생제 또는 의뢰"]
-    H -- "있음" --> J["(amox/clav 또는 <br/>cefpodoxime) + <br/>(macrolide 또는 <br/>doxycycline)<br/>병용이 어려우면 <br/>respiratory FQ"]
-
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef decision fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef caution fill:#fdebd0,stroke:#e67e22
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    class A start
-    class B,R,S,T,D,F,H decision
-    class C1 emergency
-    class C2,C3,C4,E caution
-    class G,I,J care
 ```
 
 > _항생제 보류 또는 투여 후 48\~72시간에 임상 경과를 확인하되 악화하면 즉시 재평가하고, 이후 조치는 「48\~72시간 재평가 및 항생제 조정」 알고리듬을 따름_
@@ -258,7 +237,10 @@ flowchart TD
 * 호흡기 바이러스 양성 CAP(임상·영상 소견이 CAP에 합당) <mark style="color:$info;">\[ATS 2025 조건부 권고, 매우 낮은 근거]</mark>
   * 동반 질환 없는 안정된 외래 환자 : 세균 감염 가능성이 낮고 추적 관찰이 가능하면 경험적 항생제를 투여하지 않을 것을 제안
   * 동반 질환이 있는 외래 환자, 입원 환자(비중증·중증) : 세균 동시감염을 고려하여 경험적 항생제 투여를 제안
-* 선택 : 치료 장소(외래, 입원 또는 ICU), 위험인자, 지역의 항생제 내성 패턴에 따름
+* 선택 : 임상 양상으로 추정한 원인균만으로 정하지 않고 다음을 종합하여 경험적으로 선택
+  * 치료 장소(외래, 입원 또는 ICU)와 중증도, 동반 질환
+  * 최근 항생제 사용, 지역 내성, MRSA·녹농균 위험인자
+  * 바이러스 검사 결과, 약물 금기
 * 이하 성인 용량과 처방례는 정상 신기능 기준임
   * 신기능 저하 시 약제별 감량·투여 간격 조정을 적용하며, 투석 환자는 별도 용법을 따름
   * 모노신은 신부전에서 금기이므로 감량하지 않고 다른 약제를 선택
@@ -288,7 +270,7 @@ IDSA는 10개 권고 중 8개에 동의했으나, 동반 질환이 있는 외래
 {% hint style="danger" %}
 **한국 임상 환경 특이사항 (Korea-Specific)**
 
-* **Macrolide 단독 치료 비권장** : 국내 <em>S. pneumoniae</em>의 macrolide 내성률이 높아 경험적 단독요법으로 권장하지 않음
+* **Macrolide 단독 치료 비권장** : 국내 _S. pneumonia&#x65;_&#xC758; macrolide 내성률이 높아 경험적 단독요법으로 권장하지 않음
 * **Fluoroquinolone(FQ) 사용 전 결핵 가능성 평가** : FQ는 결핵 증상을 일시적으로 억제하여 진단을 늦출 수 있음. 아급성 경과, 체중 감소, 야간 발한, 상엽 병변 등이 있으면 객담 결핵균 검사를 시행하고 가능하면 평가가 끝날 때까지 FQ를 보류
 * **흡인성 폐렴** : 표준 CAP 항생제로 치료하고, 혐기성균 약제는 폐농양·농흉 동반 시에만 추가 고려
 * **MRSA /&#x20;**_**P. aeruginosa**_**&#x20;위험인자** : 과거 호흡기 검체 분리력이 가장 중요한 위험인자; 최근 90일 내 입원 및 비경구 항생제 투여력이 그 다음 <mark style="color:$info;">\[ATS/IDSA 2019]</mark>
@@ -324,7 +306,6 @@ IDSA는 10개 권고 중 8개에 동의했으나, 동반 질환이 있는 외래
 * 질병관리청 권고 <mark style="color:$info;">\[KDCA 2026]</mark>
   * 우선 : amoxicillin/clavulanate(500/125 ㎎ tid 또는 875/125 ㎎ bid) + azithromycin
   * 병용이 어려우면 : levofloxacin
-
 * β-lactam
   * amoxicillin/clavulanate : 500/125 ㎎ tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오구멘틴</mark>](https://www.health.kr/drug/A11A1130A0289)<mark style="color:blue;">]</mark> 또는 875/125 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아모크라듀오정1000㎎</mark>](https://www.health.kr/drug/A11AKKKKK0176)<mark style="color:blue;">]</mark>
     * ATS/IDSA 2019에 제시된 서방형 2,000/125 ㎎ bid는 일반 제형의 정수를 늘려 대체할 수 없음
@@ -541,7 +522,7 @@ flowchart TD
 
 ## <mark style="color:purple;">처방례</mark>
 
-> _진해제는 심한 기침으로 수면이 어려운 안정된 성인에서만 단기간 고려함 : [코푸시럽](https://www.health.kr/drug/2019101600062) 20 ㎖/P 1회 1포 또는 [코데닝정](https://www.health.kr/drug/A11ABBBBB1574) 1회 2T_ (☞ [감기](060_-common-cold.md#antitussive))
+> _진해제는 심한 기침으로 수면이 어려운 안정된 성인에서만 단기간 고려함 :_ [_코푸시럽_](https://www.health.kr/drug/2019101600062) _20 ㎖/P 1회 1포 또는_ [_코데닝정_](https://www.health.kr/drug/A11ABBBBB1574) _1회 2T_ (☞ [감기](060_-common-cold.md#antitussive))
 >
 > _금기 : 12세 미만, 수유부, 녹내장, 하부요로폐색, MAO 억제제 복용 중 또는 중단 후 2주 이내_
 >
@@ -653,9 +634,9 @@ flowchart TD
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
 * [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
-* 건강보험심사평가원. [Levofloxacin 경구제](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260101&mtgMtrRegSno=0012&sno=1) · [Moxifloxacin 경구제](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?brdBltNo=&brdScnBltNo=4&mtgHmeDd=20210201&mtgMtrRegSno=13&sno=5)
+* 건강보험심사평가원. [Levofloxacin 경구제](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260101\&mtgMtrRegSno=0012\&sno=1) · [Moxifloxacin 경구제](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?brdBltNo=\&brdScnBltNo=4\&mtgHmeDd=20210201\&mtgMtrRegSno=13\&sno=5)
   * 폐렴에서의 급여 인정 기준
-* 질병관리청. [코로나19 국가예방접종 사업안내](https://cert.kdca.go.kr/irhp/covd/goCov19Vcnt.do?menuCd=47&menuLv=4)
+* 질병관리청. [코로나19 국가예방접종 사업안내](https://cert.kdca.go.kr/irhp/covd/goCov19Vcnt.do?menuCd=47\&menuLv=4)
 * 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
