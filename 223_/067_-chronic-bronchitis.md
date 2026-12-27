@@ -108,7 +108,7 @@
 * 기관지확장제 투여 후 FEV₁/FVC <mark style="color:$info;">\[GOLD 2027]</mark>
   * ＜0.70 : COPD의 만성 기관지염 표현형으로 평가
   * ≥0.70 : 비폐쇄성 만성 기관지염. FEV₁ ＜80% 예측치이면 PRISm으로 평가
-  * 0.60\~0.80은 경계 범위이므로 다른 날 재검하여 확인
+  * <mark style="background-color:red;">0.60\~0.80 : 경계 범위이므로 다른 날 재검하여 확인</mark>
 * 투여 전 검사의 해석, 정상하한치(LLN) 적용 등 COPD 확진 과정은 COPD 챕터를 따름 (☞ [COPD](072_-copd.md))
 
 #### <mark style="color:$primary;">영상검사</mark>
@@ -154,7 +154,7 @@
 * 증상 : CAAT(Chronic Airways Assessment Test; 기존 CAT와 문항·점수 호환) ≥10 또는 mMRC ≥2이면 증상 부하가 높은 것으로 보고 유지치료 선택과 추적에 활용
 * 악화 위험 <mark style="color:$info;">\[GOLD 2027]</mark>
   * 유지치료 시작 전 : 최근 1년 내 중등도 또는 중증 악화가 ≥1회이면 ABE 분류상 E군 (☞ [COPD](072_-copd.md))
-  * 유지치료 중 : ABE로 다시 분류하지 않고 추적 치료 알고리듬에 따라 조정
+  * 유지치료 중 : ABE로 다시 분류하지 않고 <mark style="background-color:red;">COPD 챕터의</mark> 추적 치료 알고리듬에 따라 조정
 
 ### <mark style="color:orange;">급성 악화 시 평가</mark>
 
@@ -173,8 +173,8 @@ A["만성 기침 + 객담"] --> B["Red Flags의 즉각 조치 또는<br/>당일 
 B -- "예" --> C["즉각 조치 또는<br/>당일 평가"]
 B -- "아니오" --> D["병력·진찰<br/>흉부 X선, spirometry"]
 D --> E["기관지확장제 투여 후<br/>FEV₁/FVC ＜0.70?"]
-E -- "아니오" --> G0["비폐쇄성 만성 기관지염 <br/>가능"] --> G["•정의, 다른 원인, PRISm 확인 •≤0.80이면 다른 날 재검"]
-E -- "예" --> F["•증상, 노출력, 검사 품질 검토 •≥0.60이면 다른 날 재검"]
+E -- "아니오" --> G0["비폐쇄성<br/>만성 기관지염 가능"] --> G["•정의, 다른 원인,<br/>PRISm 확인<br/>•≤0.80이면 다른 날 재검"]
+E -- "예" --> F["•증상, 노출력, 검사 품질 검토<br/>•≥0.60이면 다른 날 재검"]
 G --> H["•금연·노출 회피<br/>•원인 질환 치료"]
 G --> J["LABA/LAMA, ICS,<br/>장기 macrolide는<br/>routine 사용하지 않음"]
 H --> I["객담 불편 지속 시<br/>점액용해제 제한적 시험"]
@@ -198,6 +198,8 @@ class H,I care
 class K followup
 class K0,G0 diagnosis
 ```
+
+> _<mark style="background-color:red;">재검에서 ≥0.70이면 비폐쇄성 만성 기관지염으로 평가하고, 증상 변화에 따라 폐기능을 추적함</mark>_
 
 <p align="center"><strong>만성 기관지염 진단·치료 알고리듬</strong></p>
 
@@ -226,7 +228,7 @@ class K0,G0 diagnosis
 * 수분 섭취 : 탈수를 피할 정도로 섭취; 심부전·신장질환 등으로 수분을 제한하는 환자는 기저질환 지침을 우선
 * 객담 배출 교육 : 효과적인 기침법
   * 매일 다량의 객담이 있으면 기관지확장증 등 원인을 평가하고, 필요시 oscillating PEP 등 기도청결요법 고려
-* 흡입제를 쓰는 COPD·천식 환자에서 기기별 사용법과 순응도를 확인 및 필요시 교육
+* 흡입제를 쓰는 COPD·천식 환자에서 기기별 사용법과 순응도를 <mark style="background-color:red;">확인하고, 필요시 교육함</mark>
 * 호흡 재활 : 기능 제한이 있는 COPD에서 고려하며, 특히 입원이 필요한 악화 후에는 조기에 시작
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
@@ -274,7 +276,7 @@ class K0,G0 diagnosis
 
 * roflumilast : 만성 기관지염 증상과 FEV₁ ＜50% 예측치를 동반하고 이전 중증 악화 병력이 있는 COPD에서 추가 고려
 * dupilumab, mepolizumab : 삼제요법에도 악화가 지속되고 혈중 호산구 ≥300 cells/㎕인 COPD에서 추가 고려
-* 생물학적 제제 모두 비폐쇄성 만성 기관지염이나 급성 악화의 구제치료에는 사용하지 않음
+* <mark style="background-color:red;">생물학적 제제는 모두</mark> 비폐쇄성 만성 기관지염이나 급성 악화의 구제치료에는 사용하지 않음
 {% endhint %}
 
 ### <mark style="color:orange;">급성 악화 시</mark>
@@ -344,6 +346,8 @@ class K0,G0 diagnosis
 
 * GOLD. [Global Strategy for Prevention, Diagnosis and Management of COPD: 2027 Report](https://goldcopd.org/2027-gold-report-and-pocket-guide/). 2026
   * 만성 기관지염의 역학·예후, pre-COPD·PRISm, COPD 확인과 악화 위험 평가, 점액용해제·roflumilast·생물학적 제제의 적용 대상
+* <mark style="background-color:red;">Ramos FL, et al.</mark> [Clinical issues of mucus accumulation in COPD](https://doi.org/10.2147/COPD.S38938)<mark style="background-color:red;">. Int J Chron Obstruct Pulmon Dis 2014;9:139-150</mark>
+  * <mark style="background-color:red;">만성 기관지염·COPD의 점액 과다 분비와 배출 저하 기전, 금연의 효과</mark>
 * Han MK, et al. [Bronchodilators in Tobacco-Exposed Persons with Symptoms and Preserved Lung Function](https://doi.org/10.1056/NEJMoa2204752). N Engl J Med 2022;387(13):1173-1184
   * RETHINC 무작위시험; 폐기능이 보존된 유증상 흡연 노출군에서 이중 기관지확장제의 증상 개선 효과가 입증되지 않음
 * Poole P, et al. [Mucolytic agents versus placebo for chronic bronchitis or chronic obstructive pulmonary disease](https://doi.org/10.1002/14651858.CD001287.pub6). Cochrane Database Syst Rev 2019;(5):CD001287
