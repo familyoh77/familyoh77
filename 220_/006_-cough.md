@@ -4,6 +4,7 @@
 
 * 기침은 일차 진료에서 가장 흔한 주소 중 하나로, 기도 내 이물·분비물 제거를 위한 방어 반사이지만, 지속 시 삶의 질을 크게 저하시킴
 * 성인은 지속 기간에 따라 급성(＜3주), 아급성(3주 이상\~8주 이하), 만성(＞8주)으로 분류하며, 이에 따라 원인과 접근법이 달라짐
+  * 만성 기침의 기준은 지침에 따라 '8주 이상' 또는 '8주 초과'로 다르게 표기됨; 이 책은 '8주 초과'로 통일함 <mark style="color:$info;">\[CHEST 2018; Tuberc Respir Dis 2021]</mark>
 * 만성 기침의 흔한 원인 : 천식(cough-variant asthma 포함), 상기도기침증후군(UACS), 비천식성 호산구성 기관지염(NAEB), 위식도역류질환(GERD)
   * 실제로 위식도역류가 기침에 기여하더라도 이를 임상적으로 확인하기는 쉽지 않으며, 특히 전형적 역류 증상이 없는 환자에서는 PPI의 기침 개선 효과가 제한적임
 * 흡연 관련 만성 기침은 금연 후 대부분 호전하므로 금연 상담을 우선 시행
@@ -645,6 +646,7 @@ flowchart TD
 * [Stachler RJ, et al. Clinical Practice Guideline: Hoarseness (Dysphonia) (Update). Otolaryngol Head Neck Surg. 2018;158(1_suppl):S1-S42.](https://doi.org/10.1177/0194599817751030) - 쉰 목소리의 후두경 평가 시점(4주 이내 미호전, 심각한 원인이 의심되면 기간과 무관)
 * [NICE. Suspected cancer: recognition and referral. NG12.](https://www.nice.org.uk/guidance/ng12) - 45세 이상에서 지속되는 원인 불명의 쉰 목소리의 후두암 의심 의뢰
 * [NICE. Cough (acute): antimicrobial prescribing. NG120.](https://www.nice.org.uk/guidance/ng120/chapter/Recommendations) - 급성 기침의 항생제 사용과 고위험군 평가
+* [Irwin RS, et al. Classification of Cough as a Symptom in Adults and Management Algorithms: CHEST Guideline and Expert Panel Report. Chest. 2018;153(1):196-209.](https://doi.org/10.1016/j.chest.2017.10.016) - 성인 기침의 기간별 분류(급성·아급성·만성)와 진단 접근
 * [대한결핵 및 호흡기학회. 2020 개정 기침진료지침.](https://new.lungkorea.org/board/guide/view/10883) - 원문 지침 및 COAT 원본 양식(표 2, 최근 3일 기준)
 * [Koo HK, et al. Development and validation of the COugh Assessment Test (COAT). Respirology. 2019;24(6):551-557.](https://doi.org/10.1111/resp.13462) - COAT 5문항·채점 및 타당도 검증
 * [Joo H, et al. Revised Korean Cough Guidelines, 2020: Recommendations and Summary Statements. Tuberc Respir Dis. 2021;84(4):263-273.](https://doi.org/10.4046/trd.2021.0038) - 대한결핵 및 호흡기학회 개정 기침진료지침 2020의 요약 논문; 본문 급성·아급성 기침 알고리듬 출처
