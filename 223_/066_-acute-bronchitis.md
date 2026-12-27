@@ -10,7 +10,7 @@
 
 #### <mark style="color:$primary;">기침 기간에 따른 분류 (성인)</mark>
 
-<table><thead><tr><th width="120">기간</th><th width="113">분류</th><th>감별 질환</th></tr></thead><tbody><tr><td><strong>＜3주</strong></td><td>급성 기침</td><td>감기·급성 기관지염(흔함), 폐렴·인플루엔자·COVID-19·천식 악화</td></tr><tr><td><strong>≥3주~≤8주</strong></td><td>아급성 기침</td><td><mark style="background-color:red;">감염 후 기침(PIC, 흔함)</mark>, 백일해·천식·<mark style="background-color:red;">상기도기침증후군(UACS)</mark>·GERD</td></tr><tr><td><strong>＞8주</strong></td><td>만성 기침</td><td>천식·UACS·GERD·<mark style="background-color:red;">ACEI 유발 기침</mark>·결핵</td></tr></tbody></table>
+<table><thead><tr><th width="120">기간</th><th width="113">분류</th><th>감별 질환</th></tr></thead><tbody><tr><td><strong>＜3주</strong></td><td>급성 기침</td><td>감기·급성 기관지염(흔함), 폐렴·인플루엔자·COVID-19·천식 악화</td></tr><tr><td><strong>≥3주~≤8주</strong></td><td>아급성 기침</td><td>감염 후 기침(PIC, 흔함), 백일해·천식·상기도기침증후군(UACS)·GERD</td></tr><tr><td><strong>＞8주</strong></td><td>만성 기침</td><td>천식·UACS·GERD·ACEI 유발 기침·결핵</td></tr></tbody></table>
 
 {% hint style="info" %}
 **Post-Infectious Cough (**[**PIC**](060_-common-cold.md#postinfectious-cough-pic)**)** : 성인에서 호흡기 감염 후 3주 이상\~8주 이하 지속되는 아급성 기침 <mark style="color:$info;">\[CMAJ 2024; ERS 2020]</mark>\
@@ -97,30 +97,30 @@
 ##### <mark style="color:cyan;">흉부 X선</mark>
 
 * 비정상 활력징후, 저산소혈증, 국소 폐 소견, 객혈, 호흡곤란, 전신 상태 악화 또는 결핵·종양 위험이 있을 때 시행
-* <mark style="background-color:red;">활력징후가 정상이고 국소 폐 소견, 저산소혈증, 위험 소견이 없는 건강한 성인의 급성 기침(＜3주)에는 통상 시행하지 않음</mark>
+* 활력징후가 정상이고 국소 폐 소견, 저산소혈증, 위험 소견이 없는 건강한 성인의 급성 기침(＜3주)에는 통상 시행하지 않음
 * 성인의 아급성 기침(3주 이상\~8주 이하) : 병력·신체진찰과 함께 흉부 X선을 초기 평가에 포함 <mark style="color:$info;">\[Tuberc Respir Dis 2021]</mark>
   * 이미 촬영한 영상이 있으면 그 결과와 이후 경과를 보고 재촬영 여부를 결정
 * 고령자·면역저하자는 정상 체온 또는 비전형적 증상으로 폐렴이 나타날 수 있어 낮은 역치로 고려
 
-##### <mark style="color:cyan;background-color:red;">백일해 검사</mark>
+##### <mark style="color:cyan;">백일해 검사</mark>
 
-* <mark style="background-color:red;">의심되면 비인두 검체로 PCR 또는 배양 시행; 검사 때문에 치료를 지연하지 않음</mark>
-* <mark style="background-color:red;">검체 : 후비인두 도말 또는 비인두 흡인물(인두·전비강 도말은 부적합)</mark> <mark style="color:$info;">\[CDC]</mark><mark style="background-color:red;">; 질병관리청은 가래도 인정</mark>
-* <mark style="background-color:red;">시기 : 가능하면 항생제 시작 전에 채취</mark>
-  * <mark style="background-color:red;">PCR : 기침 시작 후 3주 이내에 가장 민감하고 4주째부터 위음성이 늘어남; 항생제 투여 5일 이후에는 통상 권장하지 않음</mark> <mark style="color:$info;">\[CDC]</mark>
-  * <mark style="background-color:red;">배양 : 기침 시작 후 2주 이내가 가장 적합</mark>
-  * <mark style="background-color:red;">질병관리청 권고 : 비인두 도말은 증상 발생 3주 이내, 비인두 흡인물·가래는 2주 이내</mark> <mark style="color:$info;">\[질병관리청 2026]</mark>
+* 의심되면 비인두 검체로 PCR 또는 배양 시행; 검사 때문에 치료를 지연하지 않음
+* 검체 : 후비인두 도말 또는 비인두 흡인물(인두·전비강 도말은 부적합) \[CDC]; 질병관리청은 가래도 인정
+* 시기 : 가능하면 항생제 시작 전에 채취
+  * PCR : 기침 시작 후 3주 이내에 가장 민감하고 4주째부터 위음성이 늘어남; 항생제 투여 5일 이후에는 통상 권장하지 않음 \[CDC]
+  * 배양 : 기침 시작 후 2주 이내가 가장 적합
+  * 질병관리청 권고(2026) : 비인두 도말은 증상 발생 3주 이내, 비인두 흡인물·가래는 2주 이내&#x20;
 
 {% hint style="info" %}
 **급성 호흡기감염에서 CRP point-of-care** <mark style="color:$info;">\[NICE NG237]</mark>
 
-* <mark style="background-color:red;">대상 : 16세 이상에서 임상 평가 후에도 하기도감염의 항생제 필요성이 불확실할 때 보조적으로 활용</mark>
-  * <mark style="background-color:red;">합병증 없는 급성 기관지염의 routine 검사, 소아, 확진된 COVID-19에는 적용하지 않음</mark>
-* <mark style="background-color:red;">해석</mark>
-  * <mark style="background-color:red;">＜20 ㎎/L : 항생제를 통상 처방하지 않음</mark>
-  * <mark style="background-color:red;">20\~100 ㎎/L : 임상 소견·위험인자와 종합하여 back-up 항생제 여부 판단</mark>
-  * <mark style="background-color:red;">＞100 ㎎/L : 즉시 항생제 처방 권고; 폐렴·중증 세균 감염 가능성과 추가 검사·의뢰 필요성 평가</mark>
-* <mark style="background-color:red;">주의 : 초기 폐렴, 고령자, 면역저하자에서는 낮은 CRP만으로 폐렴을 배제하지 않음; 임신·산후기에는 CRP 반응이 다를 수 있음</mark>
+* 대상 : 16세 이상에서 임상 평가 후에도 하기도감염의 항생제 필요성이 불확실할 때 보조적으로 활용.\
+  합병증 없는 급성 기관지염의 routine 검사, 소아, 확진된 COVID-19에는 적용하지 않음
+* **CRP 수치별 해석**\
+  ＜20 ㎎/L : 항생제를 통상 처방하지 않음.\
+  20\~100 ㎎/L : 임상 소견·위험인자와 종합하여 back-up 항생제 여부 판단.\
+  ＞100 ㎎/L : 즉시 항생제 처방 권고; 폐렴·중증 세균 감염 가능성과 추가 검사·의뢰 필요성 평가.
+* 주의 : 초기 폐렴, 고령자, 면역저하자에서는 낮은 CRP만으로 폐렴을 배제하지 않음; 임신·산후기에는 CRP 반응이 다를 수 있음
 {% endhint %}
 
 ### <mark style="color:orange;">감별</mark>
@@ -129,9 +129,9 @@
 
 <table data-search="false"><thead><tr><th width="130">질환</th><th>시사하는 소견</th><th>비고</th></tr></thead><tbody><tr><td><strong>폐렴</strong></td><td>빈맥(≥100/분), 빈호흡(≥24/분), 체온 ≥38℃ 중 하나 또는 국소 폐음 이상</td><td>흉부 X선 고려</td></tr><tr><td><strong>COVID-19</strong><br><strong>·인플루엔자</strong></td><td>급성 발열·근육통·인후통, 유행 또는 노출력</td><td>결과가 치료·감염 관리에 영향을 주면 항원검사 또는 PCR</td></tr><tr><td><strong>백일해</strong></td><td>발작성 기침, 흡기성 whoop, 기침 후 구토, 환자 접촉력</td><td>기침 2주 미만도 가능; 시기별 PCR·배양</td></tr><tr><td><strong>천식</strong></td><td>반복 기침·wheezing, 운동/알레르겐 유발, 기관지확장제 반응</td><td>안정 후 <mark style="background-color:red;">폐기능검사</mark> 등으로 확인</td></tr><tr><td><strong>감기(URI)</strong></td><td>콧물·코막힘·재채기 등 코 증상 우세</td><td>기침이 두드러지면 급성 기관지염 고려</td></tr><tr><td><strong>COPD 악화</strong></td><td>기저 COPD, 호흡곤란·기침·객담이 평소보다 악화</td><td>폐렴·심부전·폐색전증 등 감별</td></tr><tr><td><strong>GERD</strong></td><td>식후·야간 기침, 가슴쓰림, 목이물감</td><td>동반 증상과 전체 임상상에 따라 평가</td></tr><tr><td><strong>약제 유발 기침</strong></td><td>ACEI 복용력; 투여 시작 후 수시간~수개월 뒤 발생할 수 있음</td><td>대체 약제 검토; 중단 후 경과 관찰</td></tr><tr><td><strong>결핵</strong></td><td>원인 불명 또는 호전 없는 2주 이상 기침, 접촉력·발한·체중 감소·혈담; 고위험군은 기간과 무관하게 평가</td><td>흉부 X선, 객담 항산균 도말·배양·핵산증폭검사</td></tr></tbody></table>
 
-#### <mark style="color:$primary;background-color:red;">급성 기관지염·폐렴·천식 악화의 비교</mark>
+#### <mark style="color:$primary;">급성 기관지염·폐렴·천식 악화의 비교</mark>
 
-<table data-search="false"><thead><tr><th width="105">소견</th><th>급성 기관지염</th><th>폐렴</th><th>천식 악화</th></tr></thead><tbody><tr><td><strong>핵심 병태</strong></td><td>대개 바이러스성 기도 염증</td><td>폐 실질 감염</td><td>가변적 기류 제한</td></tr><tr><td><strong>발병</strong></td><td>URI 후 점진적</td><td>급성·아급성; 전신 상태 악화 가능</td><td>반복적 / trigger 기반</td></tr><tr><td><strong>기침</strong></td><td>건성 또는 습성</td><td>건성 또는 습성</td><td>건성 ± 야간·운동 유발 기침</td></tr><tr><td><strong>가래 양상</strong>*</td><td>점액성·화농성 혼재</td><td>화농성·혈성 객담 가능</td><td>점액성·희고 끈적함</td></tr><tr><td><strong>발열</strong></td><td>없음 또는 미열</td><td>흔하지만 고령자·면역저하자에서는 없을 수 있음</td><td>드묾</td></tr><tr><td><strong>호흡곤란</strong></td><td>없거나 경미</td><td>가능</td><td>발작적</td></tr><tr><td><strong>청진</strong></td><td>diffuse rhonchi / wheeze (기침 후 변할 수 있음)</td><td>focal crackle·기관지 호흡음·egophony 등</td><td>diffuse wheeze; 심한 경우 호흡음 감소</td></tr><tr><td><strong><mark style="background-color:red;">활력징후</mark></strong></td><td>대개 정상</td><td>빈호흡·빈맥·발열 가능</td><td>중증도에 따라 빈호흡·빈맥</td></tr><tr><td><strong>SpO₂</strong></td><td>대개 정상</td><td>감소 가능</td><td>중증 시 감소</td></tr><tr><td><strong>흉부 X선</strong></td><td>침윤 없음</td><td>새로운 침윤</td><td>대개 정상</td></tr><tr><td><strong>치료 방향</strong></td><td>설명·대증 치료</td><td>중증도 평가 및 원인에 따른 치료</td><td>기관지확장제 등 천식 지침에 따른 치료</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="105">소견</th><th>급성 기관지염</th><th>폐렴</th><th>천식 악화</th></tr></thead><tbody><tr><td><strong>핵심 병태</strong></td><td>대개 바이러스성 기도 염증</td><td>폐 실질 감염</td><td>가변적 기류 제한</td></tr><tr><td><strong>발병</strong></td><td>URI 후 점진적</td><td>급성·아급성; 전신 상태 악화 가능</td><td>반복적 / trigger 기반</td></tr><tr><td><strong>기침</strong></td><td>건성 또는 습성</td><td>건성 또는 습성</td><td>건성 ± 야간·운동 유발 기침</td></tr><tr><td><strong>가래 양상</strong>*</td><td>점액성·화농성 혼재</td><td>화농성·혈성 객담 가능</td><td>점액성·희고 끈적함</td></tr><tr><td><strong>발열</strong></td><td>없음 또는 미열</td><td>흔하지만 고령자·면역저하자에서는 없을 수 있음</td><td>드묾</td></tr><tr><td><strong>호흡곤란</strong></td><td>없거나 경미</td><td>가능</td><td>발작적</td></tr><tr><td><strong>청진</strong></td><td>diffuse rhonchi / wheeze (기침 후 변할 수 있음)</td><td>focal crackle·기관지 호흡음·egophony 등</td><td>diffuse wheeze; 심한 경우 호흡음 감소</td></tr><tr><td><mark style="background-color:red;"><strong>활력징후</strong></mark></td><td>대개 정상</td><td>빈호흡·빈맥·발열 가능</td><td>중증도에 따라 빈호흡·빈맥</td></tr><tr><td><strong>SpO₂</strong></td><td>대개 정상</td><td>감소 가능</td><td>중증 시 감소</td></tr><tr><td><strong>흉부 X선</strong></td><td>침윤 없음</td><td>새로운 침윤</td><td>대개 정상</td></tr><tr><td><strong>치료 방향</strong></td><td>설명·대증 치료</td><td>중증도 평가 및 원인에 따른 치료</td><td>기관지확장제 등 천식 지침에 따른 치료</td></tr></tbody></table>
 
 > _\*녹색 또는 노란 가래 색만으로 바이러스와 세균 감염을 감별하거나 병원체를 판별할 수 없음_
 
@@ -140,16 +140,34 @@
 ```mermaid
 ```
 
-<p align="center"><strong><mark style="background-color:red;">알고리듬 1. 기침 환자의 초기 평가</mark></strong></p>
+<p align="center"><strong>알고리듬 1. 기침 환자의 초기 평가</strong></p>
 
-<p align="center"><em><mark style="color:$info;background-color:red;">저자 재구성 (참고 문헌 : NICE NG237; CDC Pertussis; ERS 2020; Tuberc Respir Dis 2021)</mark></em></p>
+<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : NICE NG237; CDC Pertussis; ERS 2020; Tuberc Respir Dis 2021)</mark></em></p>
 
 ```mermaid
+flowchart TD
+    G["급성 기침<br/>(성인 ＜3주, 소아 ≤4주)<br/>급성 기관지염 등 고려"] --> H["특정 치료가<br/>필요한 원인?"]
+    H --> AV0["인플루엔자·<br/>COVID-19"] --> AV["•고위험군·치료 시기 평가<br/>•항바이러스제 고려"]
+    H --> P0["백일해 의심"] --> P["•PCR·배양<br/>± macrolide<br/>•격리·신고·접촉자 관리"]
+H -- "없음" --> SUP0["급성 기관지염"] --> SUP["대증 치료<br/>- 항생제 통상 불필요<br/>(전신 상태 불량·합병증<br/>고위험군은 예외)"] 
+SUP --> SX["천명·기류 제한?"]
+    SX -- "예" --> AIR["<u>천식·COPD 평가</u><br/>해당 지침에 따라 치료"]
+    SX -- "아니오" --> FU["예상 경과·<br/>재진 기준 설명"]
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef followup fill:#d0e8ff,stroke:#1a6abf
+    class G start
+    class H,SX decision
+    class AV,P,SUP care
+    class FU,AIR followup
+    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+    class AV0,P0,SUP0 diagnosis
 ```
 
-<p align="center"><strong><mark style="background-color:red;">알고리듬 2. 급성 기침의 원인 확인과 치료</mark></strong></p>
+<p align="center"><strong>알고리듬 2. 급성 기침의 원인 확인과 치료</strong></p>
 
-<p align="center"><em><mark style="color:$info;background-color:red;">저자 재구성 (참고 문헌 : NICE NG120; CDC Pertussis)</mark></em></p>
+<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : NICE NG120; CDC Pertussis)</mark></em></p>
 
 ***
 
@@ -157,27 +175,9 @@
 
 ### <mark style="color:orange;">치료 방침</mark>
 
-* 대부분 바이러스 감염이므로 지지 치료와 대증 치료가 중심이며, 항생제는 통상 필요하지 않음
+* 대부분 바이러스 감염이므로 지지 치료와 대증 치료가 중심
+* 합병증 없는 급성 기관지염에는 항생제를 사용하지 않음(사용 대상은 아래 항생제 항목 참조)
 * 천식·COPD 악화 등 별도 적응증이 없는 급성 기관지염에는 경구·흡입 스테로이드를 사용하지 않음 <mark style="color:$info;">\[NICE NG120]</mark>
-
-#### <mark style="color:$primary;">항생제 스튜어드십</mark>
-
-* 합병증 없는 급성 기관지염은 항생제 적응증이 아님 : 기침 기간은 평균 약 0.5일 줄어드는 데 그치고 이상반응(NNTH 24)과 내성균 위험이 늘어남 <mark style="color:$info;">\[Cochrane 2017]</mark>
-* 정상 면역 성인의 합병증 없는 급성 기관지염은 대부분 바이러스성이며 세균성 원인은 드묾
-  * 화농성 가래만으로 세균성 원인을 추정하거나 항생제를 처방하지 않음
-* 백일해 확진 또는 강력 의심 시에는 시기·전파 위험을 고려하여 macrolide 사용
-  * 초기 치료는 증상 중증도를 줄일 수 있고 발작성 기침이 확립된 후에는 주로 전파 차단 목적(아래 참조)
-* 고령·면역저하·기저 심폐질환 등 합병증 고위험군에서 전신 상태가 좋지 않거나 경과가 악화되면 폐렴·COPD 악화·기관지확장증 악화 등 구체적 진단을 재평가
-  * 폐렴 여부 또는 항생제 필요성이 불확실하면 흉부 X선과 필요시 CRP를 활용(항생제 고려 대상은 아래 항생제 항목 참조)
-  * COPD 급성 악화는 급성 기관지염의 항생제 예외가 아닌 별도 진단이며, 항생제 적응증과 약제는 COPD 지침에 따름
-
-{% hint style="danger" %}
-**항생제를 처방하지 않을 때의 설명과 safety-netting**
-
-"현재는 바이러스성 기관지염일 가능성이 높아 항생제가 필요하지 않습니다. 기침은 평균 약 3주 지속되며 더 오래 이어질 수도 있습니다. 숨이 차거나 전신 상태가 나빠지면 바로 진료받으십시오. 38℃ 이상의 열이 새로 나거나 지속·재발하면 당일 진료받고, 기침이 예상보다 오래가면 다시 내원하십시오."
-
-재진 기준을 함께 설명하면 환자 만족도를 유지하면서 항생제 처방을 줄이는 데 효과적임
-{% endhint %}
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
@@ -197,125 +197,185 @@
 
 ### <mark style="color:orange;">해열·진통제</mark>
 
-* ibuprofen : 200\~400 ㎎ q6\~8h prn; 가능한 최저 유효 용량·최단 기간 사용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0131)<mark style="color:blue;">]</mark>
-  * 주요 금기 : 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, aspirin·NSAID 과민반응 병력, 심한 간·신장장애·심장기능부전·고혈압, 임신 말기 3개월
-  * 신중 투여 : 고령자·신기능 저하·심혈관질환; 임신 20주 이후 태아 신장기능장애·양수과소증 및 동맥관 수축에 주의 (☞ [통증](../220_/001_-pain.md))
-* acetaminophen : 500\~1,000 ㎎ q6\~8h prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>; 일반 성인 일일 최대 4,000 ㎎. 간질환·쇠약한 고령자는 금기가 없으면 더 낮은 상한 적용; 타 감기약·복합 진통제와 중복 주의
-  * 주요 금기 : 소화성궤양, 심한 간·신장애, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 복용, 알코올을 섭취한 사람 등 (☞ [통증](../220_/001_-pain.md))
-  * acetaminophen ER 650 ㎎ : 1회 2정 q8h, 24시간 최대 6정(3,900 ㎎) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀ER</mark>](https://www.health.kr/drug/2022020300026)<mark style="color:blue;">]</mark>
+**Ibuprofen**
+
+* 200\~400 ㎎ q6\~8h prn; 가능한 최저 유효 용량·최단 기간 사용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0131)<mark style="color:blue;">]</mark>
+* 주요 금기 : 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, aspirin·NSAID 과민반응 병력, 심한 간·신장장애·심장기능부전·고혈압, 임신 말기 3개월
+* 신중 투여 : 고령자·신기능 저하·심혈관질환; 임신 20주 이후 태아 신장기능장애·양수과소증 및 동맥관 수축에 주의 (☞ [통증](../220_/001_-pain.md))
+* 소아(생후 ≥6개월) : 5\~10 ㎎/㎏ q6\~8h prn; 최대 40 ㎎/㎏/d(1회 400 ㎎을 넘지 않음)
+  * \[[어린이부루펜시럽](https://www.health.kr/drug/2019101800001)] (20 ㎎/㎖; 통상0.25\~0.5 ㎖/㎏/회)
+
+**Acetaminophen**&#x20;
+
+* 500\~1,000 ㎎ q6\~8h prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>; 일반 성인 일일 최대 4,000 ㎎. 간질환·쇠약한 고령자는 금기가 없으면 더 낮은 상한 적용; 타 감기약·복합 진통제와 중복 주의
+* 주요 금기 : 소화성궤양, 심한 간·신장애, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 복용, 알코올을 섭취한 사람 등 (☞ [통증](../220_/001_-pain.md))
+* acetaminophen ER 650 ㎎ : 1회 2정 q8h, 24시간 최대 6정(3,900 ㎎) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀ER</mark>](https://www.health.kr/drug/2022020300026)<mark style="color:blue;">]</mark>
+* 소아 : 10\~15 ㎎/㎏ q4\~6h prn; 최대 5회/d 및 75 ㎎/㎏/d(1회 1 g, 1일 4 g을 넘지 않음)&#x20;
+  * \[[세토펜현탁액](https://www.health.kr/drug/A11A0610B0025)] (32 ㎎/㎖; 통상 0.4 ㎖/㎏/회)
 
 ### <mark style="color:orange;">진해제</mark>
 
 * 효과 근거가 제한적이므로 수면·일상생활을 방해하는 심한 기침에만 단기간 사용 <mark style="color:$info;">\[NICE NG120]</mark>
-  * dextromethorphan은 연구 결과가 일관되지 않고 근거의 질이 매우 낮음; codeine의 뚜렷한 효과는 확인되지 않음
-* dextromethorphan : 15\~30 ㎎ q6\~8h prn; 일일 최대 120 ㎎(해외 단일제 기준, 단기 사용). 과량·남용, 졸림 주의
-  * MAO 억제제 복용 중·중단 후 2주 이내에는 사용하지 않음. 다른 세로토닌성 약물 병용 시 serotonin syndrome 위험에 주의
-  * 복합제 : 제품별 용법·용량을 따르고, 총용량과 중복 성분(acetaminophen·pseudoephedrine·chlorpheniramine 등), 향정신성의약품 해당 여부를 확인 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀콜드에스</mark>](https://www.health.kr/drug/2021101800010)<mark style="color:blue;">]</mark>, <mark style="color:blue;">\[</mark>[<mark style="color:blue;">코푸시럽에스</mark>](https://www.health.kr/drug/A11A0450A0177)<mark style="color:blue;">]</mark> (코푸시럽에스는 코푸시럽과 성분이 다름)
-* levodropropizine : 60 ㎎ tid(적어도 6시간 간격; 어지럼·졸림 가능) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">드로피진</mark>](https://www.health.kr/drug/A11APPPPP1126)<mark style="color:blue;">]</mark>
-  * 허가 적응증 : 급·만성기관지염에서의 기침
-  * 주요 금기 : 기관지 점액 분비 증가, 점액섬모기능 이상, 중증 간장애
-  * 신중 투여 : 중증 심부전, 중증 신장부전, 고령자
-* codeine·dihydrocodeine 함유 진해제 : 다른 대증 치료로 조절되지 않는 심한 기침에서만 위험인자를 확인한 뒤 성인에게 단기간 사용
-  * 효과 근거가 약하고 호흡 억제(특히 고령자), 변비, 남용 우려가 있음
-  * <mark style="color:blue;">\[</mark>[<mark style="color:blue;">코데닝</mark>](https://www.health.kr/drug/A11ABBBBB1574)<mark style="color:blue;">]</mark>, <mark style="color:blue;">\[</mark>[<mark style="color:blue;">코대원포르테시럽</mark>](https://www.health.kr/drug/2019110600026)<mark style="color:blue;">]</mark> : dihydrocodeine, methylephedrine, chlorpheniramine을 함유한 복합제
-    * 금기 : ＜12세, 녹내장, 전립선비대 등 하부요로폐색성 질환, MAO 억제제 복용 중·중단 후 2주 이내
-    * 투여를 피함 : 12\~18세 미만 중 비만, 폐쇄성 수면무호흡증, 중증 폐질환
-    * 신중 투여 : 고혈압, 심혈관질환, 갑상선질환, 당뇨병, 고령자
-    * 다른 진해거담제·감기약·항히스타민제·진정제와 병용하지 않음; 다른 진해제를 복용 중이면 교체하여 사용
-* 생약 제제 : 항생제 대체가 아닌 대증 치료임을 설명
-  * _Pelargonium sidoides_ <mark style="color:blue;">\[</mark>[<mark style="color:blue;">움카민시럽</mark>](https://www.health.kr/drug/2018020100039)<mark style="color:blue;">]</mark> : 성인 9 ㎖ tid, 식전 30분 복용, 최대 3주
-    * 급성 기관지염에서 액제의 증상 완화 효과가 보고되었으나 근거의 질이 낮고, 정제의 효과는 확인되지 않음 <mark style="color:$info;">\[Cochrane 2013]</mark>
-    * 금기 : 출혈 경향, 항응고제 복용, 중증 간·신질환
-  * ivy leaf 제제 : 근거 불충분
-* 임신·수유 관련 투여 기준은 일러두기 및 품목별 허가사항을 확인함
+* dextromethorphan은 연구 결과가 일관되지 않고 근거의 질이 매우 낮음; codeine의 뚜렷한 효과는 확인되지 않음
+
+**Dextromethorphan**&#x20;
+
+* 15\~30 ㎎ q6\~8h prn; 일일 최대 120 ㎎(해외 단일제 기준, 단기 사용)
+* 과량·남용, 졸림 주의
+* MAO 억제제 복용 중·중단 후 2주 이내에는 사용하지 않음
+  * 다른 세로토닌성 약물 병용 시 serotonin syndrome 위험에 주의
+* 복합제 : 제품별 용법·용량을 따르고, 총용량과 중복 성분(acetaminophen, pseudoephedrine, chlorpheniramine 등), 향정신성의약품 해당 여부를 확인 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀콜드에스</mark>](https://www.health.kr/drug/2021101800010)<mark style="color:blue;">]</mark>, <mark style="color:blue;">\[</mark>[<mark style="color:blue;">코푸시럽에스</mark>](https://www.health.kr/drug/A11A0450A0177)<mark style="color:blue;">]</mark>(<mark style="color:blue;">코푸시럽에스</mark>는 <mark style="color:blue;">코푸시럽</mark>과 성분이 다름)
+
+**Levodropropizine**&#x20;
+
+* 60 ㎎ tid(적어도 6시간 간격; 어지럼·졸림 가능) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">드로피진</mark>](https://www.health.kr/drug/A11APPPPP1126)<mark style="color:blue;">]</mark>
+* 허가 적응증 : 급·만성기관지염에서의 기침
+* 주요 금기 : 기관지 점액 분비 증가, 점액섬모기능 이상, 중증 간장애
+* 신중 투여 : 중증 심부전, 중증 신장부전, 고령자
+
+**Codeine·dihydrocodeine 함유 진해제**&#x20;
+
+* 다른 대증 치료로 조절되지 않는 심한 기침에서만 위험인자를 확인한 뒤 성인에게 단기간 사용
+* 효과 근거가 약하고 호흡 억제(특히 고령자), 변비, 남용 우려가 있음
+* <mark style="color:blue;">\[</mark>[<mark style="color:blue;">코데닝</mark>](https://www.health.kr/drug/A11ABBBBB1574)<mark style="color:blue;">]</mark>, <mark style="color:blue;">\[</mark>[<mark style="color:blue;">코푸시럽</mark>](https://www.health.kr/drug/2019101600062)<mark style="color:blue;">]</mark> : dihydrocodeine, methylephedrine, chlorpheniramine을 함유한 복합제
+  * 금기 : ＜12세, 녹내장, 전립선비대 등 하부요로폐색성 질환, MAO 억제제 복용 중·중단 후 2주 이내
+  * 투여 회피 : 12\~18세 미만 중 비만, 폐쇄성 수면무호흡증, 중증 폐질환
+  * 신중 투여 : 고혈압, 심혈관질환, 갑상선질환, 당뇨병, 고령자
+  * 다른 진해거담제·감기약·항히스타민제·진정제와 병용하지 않음; 다른 진해제를 복용 중이면 교체하여 사용
+
+**생약 제제**&#x20;
+
+* 항생제 대체가 아닌 대증 치료임을 설명
+* _Pelargonium sidoides_ <mark style="color:blue;">\[</mark>[<mark style="color:blue;">움카민시럽</mark>](https://www.health.kr/drug/2018020100039)<mark style="color:blue;">]</mark> : 성인 9 ㎖ tid, 식전 30분 복용, 최대 3주
+  * 급성 기관지염에서 액제의 증상 완화 효과가 보고되었으나 근거의 질이 낮고, 정제의 효과는 확인되지 않음 <mark style="color:$info;">\[Cochrane 2013]</mark>
+  * 금기 : 출혈 경향, 항응고제 복용, 중증 간·신질환
+* ivy leaf 제제 : 근거 불충분
 
 ### <mark style="color:orange;">점액 용해제</mark>
 
 * 단순 급성 기관지염에는 권하지 않음 <mark style="color:$info;">\[NICE NG120]</mark>. 객담 배출이 뚜렷이 곤란할 때만 제품별 적응증에 따라 선택
-* ambroxol : 30 ㎎ tid(계속 치료 시 30 ㎎ bid) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">뮤코펙트</mark>](https://www.health.kr/drug/2009071505405)<mark style="color:blue;">]</mark>
+* **ambroxol** : 30 ㎎ tid(계속 치료 시 30 ㎎ bid) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">뮤코펙트</mark>](https://www.health.kr/drug/2009071505405)<mark style="color:blue;">]</mark>
   * 금기 : 심한 신장애·심한 간장애
-* N-acetylcysteine(NAC) : 급성질환 200 ㎎ tid(만성질환은 200 ㎎ bid) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">뮤테란</mark>](https://www.health.kr/drug/A11A1530A0114)<mark style="color:blue;">]</mark>
+* N-**acetylcysteine**(NAC) : 급성질환 200 ㎎ tid(만성질환은 200 ㎎ bid) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">뮤테란</mark>](https://www.health.kr/drug/A11A1530A0114)<mark style="color:blue;">]</mark>
   * 식전 복용; 경구 항생제와 함께 처방하면 2시간 이상 간격을 둠
   * 금기 : 위·십이지장궤양
-* erdosteine : 300 ㎎ bid\~tid; 경증\~중등도 간장애에서 1일 300 ㎎ 상한 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">엘도스</mark>](https://www.health.kr/drug/A11A0431A0054)<mark style="color:blue;">]</mark>
+* **erdosteine** : 300 ㎎ bid\~tid; 경증\~중등도 간장애에서 1일 300 ㎎ 상한 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">엘도스</mark>](https://www.health.kr/drug/A11A0431A0054)<mark style="color:blue;">]</mark>
   * 급성 호흡기질환에서 연속 10일 이상 투여하지 않음
   * 금기 : 간경변증·중증 간장애·CrCl ＜25 ㎖/min·소화성궤양
 * 진해제와 점액 용해제는 증상에 따라 한 가지를 선택; 병용하면 가래 배출이 어려워질 수 있음
-* 급여기준([심평원](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901\&mtgMtrRegSno=0022\&sno=1)) : 급성 기관지염에서 경구 진해거담제는 시럽제를 포함하여 3종 이내 인정
+* [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901\&mtgMtrRegSno=0022\&sno=1) : 급성 기관지염에서 경구 진해거담제는 시럽제를 포함하여 3종 이내 인정
 
 ### <mark style="color:orange;">코 울혈 제거제</mark>
 
 * 부비동 증상 동반 시 제한적 사용 (☞ [감기](060_-common-cold.md#decongestant))
-* 비내 제제 : phenylephrine <mark style="color:blue;">\[</mark>[<mark style="color:blue;">시네프린나잘</mark>](https://www.health.kr/drug/2011040500003)<mark style="color:blue;">]</mark>, xylometazoline <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오트리빈멘톨분무제</mark>](https://www.health.kr/drug/A11ALLLLL0153)<mark style="color:blue;">]</mark> (연속 3일 이내 원칙, 길어도 5일을 넘기지 않음)
-* pseudoephedrine : 60 ㎎/T ½\~1T tid\~qid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">슈다페드</mark>](https://www.health.kr/drug/A11A0500A0112)<mark style="color:blue;">]</mark>
+* 비내 제제 : **phenylephrine** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">시네프린나잘</mark>](https://www.health.kr/drug/2011040500003)<mark style="color:blue;">]</mark>, **xylometazoline** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오트리빈멘톨분무제</mark>](https://www.health.kr/drug/A11ALLLLL0153)<mark style="color:blue;">]</mark> (연속 3일 이내 원칙, 길어도 5일을 넘기지 않음)
+* **pseudoephedrine** : 60 ㎎/T ½\~1T tid\~qid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">슈다페드</mark>](https://www.health.kr/drug/A11A0500A0112)<mark style="color:blue;">]</mark>
   * 성인 최대 240 ㎎/d; 복합 감기약과 pseudoephedrine 단일제 중복 복용 시 과량 투여 주의
-  * 금기 : 고혈압 포함 심혈관질환, 갑상선기능항진증·당뇨병·중증 신장애·폐쇄각녹내장·갈색세포종; MAO 억제제 복용 중·중단 후 2주 이내 및 다른 교감신경흥분제·β-차단제 병용. 전립선비대·방광 기능 이상 등은 신중 투여
+  * 금기 : 고혈압 포함 심혈관질환, 갑상선기능항진증, 당뇨병, 중증 신장애, 폐쇄각녹내장, 갈색세포종; MAO 억제제 복용 중·중단 후 2주 이내 및 다른 교감신경흥분제·β-차단제 병용
+  * 신중 투여 : 전립선비대·방광 기능 이상
 
 ### <mark style="color:orange;">기관지확장제 (β2-agonist)</mark>
 
-* 천식·COPD 등 기저 기도질환이 없는 단순 급성 기침에는 사용하지 않음 <mark style="color:$info;">\[NICE NG120]</mark>
+**사용 원칙**
+
+* 천식·COPD 등 기저 기도 질환이 없는 단순 급성 기침에는 사용하지 않음 <mark style="color:$info;">\[NICE NG120]</mark>
 * 천명·가변적 기류 제한이 있으면 천식·COPD 등을 평가하고 해당 지침에 따라 사용
-  * 급성 기관지염에서는 기류 제한이 있는 일부 환자에게만 도움이 될 가능성이 있음 <mark style="color:$info;">\[Cochrane 2015]</mark>
-* 흡입제(경구제보다 우선) : salbutamol(albuterol) 100 ㎍/puff, 1\~2 puff q4\~6h prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">벤토린 에보할러</mark>](https://www.health.kr/drug/A11ABBBBB1232)<mark style="color:blue;">]</mark>
-  * 외래 자가 사용은 24시간 최대 8회 분무
-  * 급성 악화 시 반복 투여는 천식 챕터를 따름 (☞ [천식](071_-asthma.md))
-* salbutamol 주요 금기 : 성분 또는 교감신경흥분성 아민류 과민증, 비후성 심근병증
-* 진전·심계항진·빈맥·저칼륨혈증 등에 주의
-* 반응이 불충분하거나 위 최대량보다 더 자주 또는 반복적으로 필요하면 진단 재평가
+* 급성 기관지염에서는 기류 제한이 있는 일부 환자에게만 도움이 될 가능성이 있음 <mark style="color:$info;">\[Cochrane 2015]</mark>
+* 경구제보다 흡입제를 우선 사용
+
+**Salbutamol(albuterol) 흡입제**&#x20;
+
+* 100 ㎍/puff, 1\~2 puff q4\~6h prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">벤토린 에보할러</mark>](https://www.health.kr/drug/A11ABBBBB1232)<mark style="color:blue;">]</mark>
+* 최대량 : 외래 자가 사용은 24시간 8회 분무까지; 급성 악화 시 반복 투여는 [천식](071_-asthma.md) 챕터를 따름
+* 주요 금기 : 성분 또는 교감신경흥분성 아민류 과민증, 비후성 심근병증
+* 이상반응 : 진전, 심계항진, 빈맥, 저칼륨혈증 등
+* 반응이 불충분하거나 최대량보다 더 자주 필요하면 진단을 재평가
 
 ### <mark style="color:orange;">항생제</mark>
 
-* 합병증 없는 급성 기관지염 자체에는 항생제를 쓰지 않음. 다음 경우에만 고려
-  * 폐렴·COPD 급성 악화·기관지확장증 악화·급성 세균성 부비동염 등 다른 진단 : 해당 질환 지침에 따름
-  * 백일해 확진·강력 의심 : 아래 참조
+##### <mark style="color:$primary;">항생제 사용 기준</mark>
+
+* 합병증 없는 급성 기관지염에는 항생제를 사용하지 않음
+  * 정상 면역 성인에서는 대부분 바이러스성이며 세균성 원인은 드묾; 화농성 가래만으로 세균성 원인을 추정하지 않음
+  * 항생제는 기침 기간을 평균 약 0.5일 줄이는 데 그치고 이상반응(NNTH 24)과 내성균 위험을 늘림 <mark style="color:$info;">\[Cochrane 2017]</mark>
+* 다음 경우에는 항생제를 투여하거나 투여를 고려
   * 전신 상태가 매우 나쁜 경우 : 폐렴·패혈증 여부와 응급 의뢰 필요성을 평가하고, 필요한 항생제를 지체 없이 투여
   * 합병증 고위험군(아래 중 하나) : 즉시 또는 back-up 항생제 처방 고려 <mark style="color:$info;">\[NICE NG120]</mark>
     * 중대한 심장·폐·신장·간·신경근육 질환, 면역저하, 낭포성 섬유증
     * 65세 초과이면서 다음 중 2개 이상(80세 초과는 1개 이상) : 최근 1년 내 입원, 당뇨병, 울혈성 심부전, 경구 스테로이드 복용
+  * 백일해로 확진되었거나 강하게 의심되는 경우 : macrolide 투여(아래 백일해 항목 참조)
+  * 폐렴, COPD 급성 악화, 기관지확장증 악화, 급성 세균성 부비동염 등 별도 진단 : 해당 질환 지침에 따름
 * back-up 항생제 : 바로 복용하지 않고 증상이 빠르게 또는 뚜렷이 악화할 때 시작하도록 설명; Red Flags가 생기면 복용 여부와 관계없이 바로 진료
-* 고위험군의 성인 항생제(5일 요법) <mark style="color:$info;">\[NICE NG120]</mark>
-  * 1차 : doxycycline 200 ㎎ 1일차, 이후 100 ㎎ qd × 4일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark>
-    * 주요 금기 : 신부전, 중증 간기능 이상, 중증 근무력증, isotretinoin 등 레티노이드 병용, 임부·수유부
-  * 대안 : amoxicillin 500 ㎎ tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">파목신</mark>](https://www.health.kr/drug/A11A0570A0284)<mark style="color:blue;">]</mark> - 임신부에서 우선; 페니실린 과민반응, 전염단핵구증에는 금기; 중증 신장애에서는 투여 간격 조절
-  * 대안 : clarithromycin 250\~500 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">클래리시드</mark>](https://www.health.kr/drug/A11ABBBBB1594)<mark style="color:blue;">]</mark> - 금기, 상호작용, 신기능별 용량은 아래 백일해 항목 참조
+* 고위험군의 전신 상태가 좋지 않거나 경과가 악화되면 폐렴 등 별도 진단을 재평가; 폐렴 여부나 항생제 필요성이 불확실하면 흉부 X선과 필요시 CRP 활용
+
+{% hint style="danger" %}
+**항생제를 처방하지 않을 때의 설명과 safety-netting**
+
+"현재는 바이러스성 기관지염일 가능성이 높아 항생제가 필요하지 않습니다. 기침은 평균 약 3주 지속되며 더 오래 이어질 수도 있습니다. 숨이 차거나 전신 상태가 나빠지면 바로 진료받으십시오. 38℃ 이상의 열이 새로 나거나 지속·재발하면 당일 진료받고, 기침이 예상보다 오래가면 다시 내원하십시오."
+
+재진 기준을 함께 설명하면 환자 만족도를 유지하면서 항생제 처방을 줄이는 데 효과적임
+{% endhint %}
+
+##### <mark style="color:$primary;">고위험군의 항생제 (성인)</mark>
+
+* 투여 기간 : 5일 <mark style="color:$info;">\[NICE NG120]</mark>
+* 1차 : doxycycline 200 ㎎ 1일차, 이후 100 ㎎ qd × 4일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark>
+  * 주요 금기 : 신부전, 중증 간기능 이상, 중증 근무력증, isotretinoin 등 레티노이드 병용, 임부·수유부
+* 대안 : amoxicillin 500 ㎎ tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">파목신</mark>](https://www.health.kr/drug/A11A0570A0284)<mark style="color:blue;">]</mark> - 임신부에서 우선; 페니실린 과민반응, 전염단핵구증에는 금기; 중증 신장애에서는 투여 간격 조절
+* 대안 : clarithromycin 250\~500 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">클래리시드</mark>](https://www.health.kr/drug/A11ABBBBB1594)<mark style="color:blue;">]</mark> - 금기, 상호작용, 신기능별 용량은 아래 백일해 항목 참조
 
 #### <mark style="color:$primary;">백일해 (Pertussis)</mark>
 
-* 백일해 확진·강력 의심
-  * 첫 1\~2주, 특히 발작성 기침 전 치료가 증상 중증도를 줄이는 데 가장 유리
-  * 통상 1세 이상은 기침 시작 3주 이내, 1세 미만 영아와 임신부(특히 분만 임박)는 6주 이내 치료 고려
+* 치료 대상 : 확진된 환자, 또는 전형적 증상(발작성 기침, 흡기성 whoop, 기침 후 구토)과 접촉력·유행 상황을 종합하여 강하게 의심되는 환자
   * 강하게 의심되거나 중증화 고위험 환자·고위험 접촉자가 있으면 검사 결과를 기다리느라 치료를 지연하지 않음 <mark style="color:$info;">\[CDC]</mark>
   * 감염력이 소실된 늦은 시기에 남아 있는 기침만을 이유로 항생제를 반복하지 않음
-* 성인 항생제 용법
-  * azithromycin : 500 ㎎ 1일차, 이후 250 ㎎ qd × 4일 (총 5일) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지스로맥스</mark>](https://www.health.kr/drug/A11AGGGGA5794)<mark style="color:blue;">]</mark>
-    * QT 연장 위험 확인; 병용 금기 : 에르고트 제제, domperidone, haloperidol
-  * clarithromycin : 500 ㎎ bid × 7일 <mark style="color:blue;">\[클래리시드]</mark>
-    * 병용 금기 : simvastatin, lovastatin, colchicine, domperidone, ticagrelor, ivabradine 등; 일부 칼슘통로차단제와의 상호작용 주의
-    * 투여 금기 : QT 연장·심실성 부정맥(torsades de pointes 포함) 병력, 저칼륨혈증, 저마그네슘혈증, 중증 간장애 등
-    * CrCl ≤30 ㎖/min이면 용량을 ½로 감량
-  * TMP/SMX : 160/800 ㎎ bid × 14일 (80/400 ㎎ 2T bid) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">셉트린</mark>](https://www.health.kr/drug/A11A0500A0065)<mark style="color:blue;">]</mark>
-    * 대상 : macrolide 금기, 또는 내성이 의심되거나 확인된 경우
-      * 최근 내성 유행 지역 여행력, 치료 후 호전 부족 또는 악화, 내성검사 결과를 종합하여 판단
-    * 백일해 치료에는 지침에 근거한 허가 외 사용
-    * 금기 : 임신부·수유부, 생후 2개월 미만, G6PD 결핍, 설폰아미드·trimethoprim 과민반응, 중증 혈액질환, 심한 간장애, 혈중 농도를 측정할 수 없는 중증 신장애, methotrexate 병용
-    * CrCl ＞15\~30 ㎖/min은 ½로 감량, ≤15는 권장하지 않음; ARB·ACEI·칼륨보존이뇨제 등과 병용 시 혈청 칼륨 확인
+* 치료 시기와 목적
+  * 첫 1\~2주, 특히 발작성 기침 전 치료가 증상 중증도를 줄이는 데 가장 유리
+  * 발작성 기침이 확립된 후의 치료는 주로 전파 차단이 목적
+  * 통상 1세 이상은 기침 시작 3주 이내, 1세 미만 영아와 임신부(특히 분만 임박)는 6주 이내 치료 고려
 * 격리 : 강하게 의심되면 확진 전부터 시행
   * 기간 : 유효 항생제를 5일간 복용할 때까지; 치료하지 않으면 기침 시작 후 21일까지
   * 등교·등원·출근 제한, 마스크 착용, 기침 예절, 영아·임신부 접촉 회피; 입원 시에는 비말주의(droplet precautions)
 * 신고 : 제2급 감염병으로 환자·의사환자 진단 시 24시간 이내 관할 보건소에 신고
-* 접촉자 관리 : 마지막 접촉 후 21일간 증상 관찰; 예방접종 미완료자는 연령에 맞게 접종
-* 노출 후 예방요법(치료와 같은 약제·용법) : 무증상 접촉자는 검사 결과가 아니라 노출력과 위험도로 결정 <mark style="color:$info;">\[CDC]</mark>
+* 접촉자 관리 : 마지막 접촉 후 21일간 증상 관찰; 예방접종 미완료자는 연령에 맞게 접종; 예방요법 대상 여부 확인(아래 참조)
+
+##### <mark style="color:cyan;">성인 항생제 요법</mark>
+
+**Azithromycin**&#x20;
+
+* 500 ㎎ 1일차, 이후 250 ㎎ qd × 4일 (총 5일) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지스로맥스</mark>](https://www.health.kr/drug/A11AGGGGA5794)<mark style="color:blue;">]</mark>
+* QT 연장 위험 확인; 병용 금기 : 에르고트 제제, domperidone, haloperidol
+
+**Clarithromycin**&#x20;
+
+* 500 ㎎ bid × 7일 <mark style="color:blue;">\[클래리시드]</mark>
+* 병용 금기 : simvastatin, lovastatin, colchicine, domperidone, ticagrelor, ivabradine 등; 일부 칼슘통로차단제와의 상호작용 주의
+* 투여 금기 : QT 연장·심실성 부정맥(torsades de pointes 포함) 병력, 저칼륨혈증, 저마그네슘혈증, 중증 간장애 등
+* CrCl ≤30 ㎖/min이면 용량을 ½로 감량
+
+**TMP/SMX**&#x20;
+
+* 160/800 ㎎ bid × 14일 (80/400 ㎎ 2T bid) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">셉트린</mark>](https://www.health.kr/drug/A11A0500A0065)<mark style="color:blue;">]</mark>
+* 대상 : macrolide 금기, 또는 내성이 의심되거나 확인된 경우
+  * 최근 내성 유행 지역 여행력, 치료 후 호전 부족 또는 악화, 내성검사 결과를 종합하여 판단
+* 백일해 치료에는 지침에 근거한 허가 외 사용
+* 금기 : 임신부·수유부, 생후 2개월 미만, G6PD 결핍, 설폰아미드·trimethoprim 과민반응, 중증 혈액질환, 심한 간장애, 혈중 농도를 측정할 수 없는 중증 신장애, methotrexate 병용
+* CrCl ＞15\~30 ㎖/min은 ½로 감량, ≤15는 권장하지 않음; ARB·ACEI·칼륨보존이뇨제 등과 병용 시 혈청 칼륨 확인
+
+<mark style="color:cyan;">**노출 후 예방요법**</mark>
+
+* 대상 : 무증상 접촉자는 검사 결과가 아니라 노출력과 위험도로 결정 <mark style="color:$info;">\[CDC]</mark>
   * [질병관리청 접촉자 관리 기준](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6676)을 우선 적용 : 밀접 접촉자는 예방접종력과 관계없이 권장하며, 영아, 임신부, 영아와 접촉할 가능성이 있는 사람은 반드시 시행
-  * 시기 : 동거 접촉자는 지표 환자의 기침 시작 후 21일 이내, 고위험군과 그 접촉자는 노출 후 21일 이내
-    * 고위험군 : 1세 미만 영아, 면역저하, 약물 치료 중인 중등도 이상 천식 등
-    * 고위험군의 접촉자 : 임신 제3삼분기 여성, 신생아중환자실·어린이집·분만실 등의 접촉자
+  * 고위험군 : 1세 미만 영아, 면역저하, 약물 치료 중인 중등도 이상 천식 등
+  * 고위험군의 접촉자 : 임신 제3삼분기 여성, 신생아중환자실·어린이집·분만실 등의 접촉자
   * 학교 등 집단 유행에서는 고위험 노출자를 선별하여 시행
+* 시기 : 동거 접촉자는 지표 환자의 기침 시작 후 21일 이내, 고위험군과 그 접촉자는 노출 후 21일 이내
+* 약제 : 치료와 같은 약제·용법을 사용
+  * clarithromycin, TMP/SMX는 임부·수유부 금기에 유의
   * 지표 환자가 macrolide 내성균 감염으로 확인되면 금기가 없는 한 TMP/SMX 우선
-  * 급여기준([심평원](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250201\&sno=4\&mtgMtrRegSno=8\&brdScnBltNo=4)) : 확진 환자 접촉 후 21일 이내에 투여하는 다음 대상에 인정; 그 외는 약값 전액 본인부담
-    * 생후 12개월 미만 영아, 중등증 이상 천식·만성 폐질환 환자, 이들의 동거인, 임신 제3삼분기
-    * TMP/SMX는 위 대상 중 azithromycin·clarithromycin을 쓸 수 없는 경우에 인정
-    * clarithromycin·TMP/SMX는 임부·수유부 금기에 유의
-    * 백일해 치료의 급여는 이 기준과 별개로 품목별 허가사항에 따라 확인
+* [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20250201\&sno=4\&mtgMtrRegSno=8\&brdScnBltNo=4) : 확진 환자 접촉 후 21일 이내에 투여하는 다음 대상에 인정; 그 외는 약값 전액 본인부담
+  * 생후 12개월 미만 영아, 중등증 이상 천식·만성 폐질환 환자, 이들의 동거인, 임신 제3삼분기
+  * TMP/SMX는 위 대상 중 azithromycin·clarithromycin을 쓸 수 없는 경우에 인정
 
 {% hint style="info" %}
 **국내 백일해 현황** <mark style="color:$info;">\[PHWR 2026; Emerg Infect Dis 2024; J Korean Med Sci 2026; CDC]</mark>
@@ -332,23 +392,33 @@
 
 ### <mark style="color:orange;">항바이러스제</mark>
 
-* 인플루엔자 의심 시 유행 상황·중증도·합병증 위험과 발병 시점을 평가하며, 처방례·복약 지도는 인플루엔자 챕터를 따름 (☞ [인플루엔자](069_-influenza.md))
-  * 고위험군·진행성 또는 중증 환자·입원 환자 : 48시간이 지났더라도 가능한 한 빨리 치료하며, 검사 결과를 기다리느라 지연하지 않음 <mark style="color:$info;">\[CDC]</mark>
-  * 합병증 위험이 낮은 경증 외래 환자 : 증상 발생 48시간 이내이면 임상 판단으로 고려
-* oseltamivir (성인) : 75 ㎎ bid × 5일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타미플루</mark>](https://www.health.kr/drug/A11AGGGGA5141)<mark style="color:blue;">]</mark>
-  * 신기능 저하 시 치료 용량 : CrCl ＞30\~60 ㎖/min → 30 ㎎ bid, CrCl ＞10\~30 ㎖/min → 30 ㎎ qd; CrCl ≤10 ㎖/min은 투석 여부·방법에 따라 별도 조절하며 비투석 말기 신부전에서는 권고하지 않음 <mark style="color:$info;">\[CDC]</mark>
-  * 음식과 관계없이 복용 가능하나, 음식과 함께 복용하면 구역·구토를 줄일 수 있음
-* 신속항원검사(RAT) 양성 또는 임상 진단으로 처방; 유행기·고위험군에서는 음성이더라도 임상 판단으로 처방 가능
-* SARS-CoV-2 감염 가능성이 있고 고위험군이면 치료 가능 기간 내 검사와 항바이러스제 적합성·약물상호작용 평가 (☞ [코로나19](070_1_-covid-19.md))
+* 인플루엔자와 COVID-19가 의심될 때만 항바이러스제를 고려; 그 외 바이러스에 의한 급성 기관지염에는 사용하지 않음
 
-### <mark style="color:orange;">감염 후 기침과 흡입 치료</mark>
+##### <mark style="color:cyan;">인플루엔자</mark>
+
+* 진단 : 신속항원검사(RAT) 양성 또는 임상 진단; 유행기·고위험군에서는 음성이더라도 임상 판단으로 처방 가능
+* 치료 대상
+  * 고위험군, 중증 또는 진행성 환자, 입원 환자 : 48시간이 지났더라도 가능한 한 빨리 치료하며, 검사 결과를 기다리느라 지연하지 않음 <mark style="color:$info;">\[CDC]</mark>
+  * 합병증 위험이 낮은 경증 외래 환자 : 증상 발생 48시간 이내이면 임상 판단으로 고려
+* 약제 : oseltamivir 75 ㎎ bid × 5일(성인) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타미플루</mark>](https://www.health.kr/drug/A11AGGGGA5141)<mark style="color:blue;">]</mark>; 신기능 저하 시 감량
+* 신기능별 용량, 다른 약제, 처방례, 복약 지도는 [인플루엔자](069_-influenza.md) 챕터 참조&#x20;
+
+##### <mark style="color:cyan;">COVID-19</mark>
+
+* 고위험군에서 의심되면 치료 가능 기간 안에 검사하고, 항바이러스제 적합성과 약물상호작용을 평가
+  * 치료 시작 기한 : 팍스로비드는 증상 발생 후 5일 이내, 외래 remdesivir는 7일 이내
+* 약제 선택과 용량은 [코로나19](070_1_-covid-19.md) 챕터 참조&#x20;
+
+### <mark style="color:orange;">감염 후 기침(PIC)과 흡입 치료</mark>
 
 * 단순 PIC는 대부분 자연 호전하며, ICS·기관지확장제의 이득이 입증되지 않았고 부작용·비용 부담이 있음 <mark style="color:$info;">\[CMAJ 2024]</mark>
-* 우선 reassurance, 유발 자극 회피, 경과 관찰 및 재진 기준을 설명함. 대증약은 필요한 경우 단기간 선택하고 호전 시 중단을 검토함
+* 우선 reassurance, 유발 자극 회피, 경과 관찰 및 재진 기준을 설명함
+  * 대증약은 필요한 경우 단기간 선택하고 호전 시 중단을 검토함
 * 천명, 반복되는 야간·운동 유발 기침, 가역적 기류 제한, 호산구성 염증은 천식·CVA·NAEB를 시사함
   * 폐기능검사, 호산구성 염증 평가 등을 선택하여 확인하고 해당 질환 지침에 따라 치료
   * 천명이나 가역적 기류 제한이 없어도 CVA·NAEB일 수 있음
-* 성인 8주 초과, 소아 4주 초과이면 만성 기침으로 재평가; 새로운 Red Flags가 생기면 기간과 관계없이 재평가
+* 성인 8주 초과, 소아 4주 초과이면 만성 기침으로 재평가
+  * 새로운 Red Flags가 생기면 기간과 관계없이 재평가
 
 ***
 
@@ -358,7 +428,6 @@
 * J20.0 폐렴마이코플라스마에 의한 급성 기관지염 Acute bronchitis due to Mycoplasma pneumoniae
 * J20.9 상세불명의 급성 기관지염 Acute bronchitis, unspecified
 * J68.0 화학물질, 가스, 훈증기 및 물김에 의한 기관지염 및 폐렴 Bronchitis and pneumonitis due to chemicals, gases, fumes and vapours
-* A37.0 보르데텔라 페르투시스에 의한 백일해 Whooping cough due to Bordetella pertussis
 * A37.9 상세불명의 백일해 Whooping cough, unspecified
 
 ***
