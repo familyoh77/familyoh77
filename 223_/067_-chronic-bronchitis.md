@@ -169,31 +169,34 @@
 
 ```mermaid
 flowchart TD
-    A["만성 기침 + 객담"] --> B["Red Flags의 즉각 조치 또는<br/>당일 평가 항목에 해당?"]
-    B -- "예" --> C["즉각 조치 또는 당일 평가"]
-    B -- "아니오" --> D["병력·진찰<br/>흉부 X선, spirometry"]
-    D --> E["기관지확장제 투여 후<br/>FEV₁/FVC ＜0.70?"]
-    E -- "아니오" --> G["비폐쇄성 만성 기관지염 가능<br/>정의, 다른 원인, PRISm 확인<br/>0.70~0.80이면 다른 날 재검"]
-    E -- "예" --> F["증상, 노출력, 검사 품질 검토<br/>0.60~0.80이면 다른 날 재검"]
-    G --> H["금연·노출 회피<br/>원인 질환 치료"]
-    G --> J["LABA/LAMA, ICS,<br/>장기 macrolide는<br/>routine 사용하지 않음"]
-    H --> I["객담 불편 지속 시<br/>점액용해제 제한적 시험"]
-    F -- "COPD 확인" --> K["금연·노출 회피<br/>COPD 챕터에 따라<br/>유지치료 및 급성 악화 관리"]
-
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef decision fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef caution fill:#fdebd0,stroke:#e67e22
-    classDef lab fill:#e8f8e8,stroke:#4caf50
-    classDef plain fill:#ECECFF,stroke:#9370DB
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    class A start
-    class B,E decision
-    class C emergency
-    class J caution
-    class D lab
-    class F,G plain
-    class H,I,K care
+A["만성 기침 + 객담"] --> B["Red Flags의 즉각 조치 또는<br/>당일 평가 항목에 해당?"]
+B -- "예" --> C["즉각 조치 또는<br/>당일 평가"]
+B -- "아니오" --> D["병력·진찰<br/>흉부 X선, spirometry"]
+D --> E["기관지확장제 투여 후<br/>FEV₁/FVC ＜0.70?"]
+E -- "아니오" --> G0["비폐쇄성 만성 기관지염 <br/>가능"] --> G["•정의, 다른 원인, PRISm 확인 •≤0.80이면 다른 날 재검"]
+E -- "예" --> F["•증상, 노출력, 검사 품질 검토 •≥0.60이면 다른 날 재검"]
+G --> H["•금연·노출 회피<br/>•원인 질환 치료"]
+G --> J["LABA/LAMA, ICS,<br/>장기 macrolide는<br/>routine 사용하지 않음"]
+H --> I["객담 불편 지속 시<br/>점액용해제 제한적 시험"]
+F -- "＜0.60 또는<br/>재검에서도 ＜0.70" --> K0["COPD 확인"] --> K["•금연·노출 회피<br/>•COPD 유지치료 및<br/>급성 악화 관리"]
+classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+classDef decision fill:#fff9c4,stroke:#ffe082
+classDef emergency fill:#f8d7da,stroke:#dc3545
+classDef caution fill:#fdebd0,stroke:#e67e22
+classDef lab fill:#e8f8e8,stroke:#4caf50
+classDef plain fill:#ECECFF,stroke:#9370DB
+classDef care fill:#e3f2ff,stroke:#2196f3
+classDef followup fill:#d0e8ff,stroke:#1a6abf
+classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+class A start
+class B,E decision
+class C emergency
+class J caution
+class D lab
+class F,G plain
+class H,I care
+class K followup
+class K0,G0 diagnosis
 ```
 
 <p align="center"><strong>만성 기관지염 진단·치료 알고리듬</strong></p>
@@ -277,11 +280,11 @@ flowchart TD
 ### <mark style="color:orange;">급성 악화 시</mark>
 
 * 비폐쇄성 만성 기관지염 : 항생제와 전신 스테로이드를 routine으로 사용하지 않으며, 객담 색 변화만으로 항생제를 처방하지 않음
-* COPD가 확인된 환자 : 기관지확장제, 항생제, 전신 스테로이드, 산소의 적응증과 용법은 COPD 챕터를 따름 (☞ [COPD](072_-copd.md))
+* COPD가 확인된 환자 : 기관지확장제, 항생제, 전신 스테로이드, 산소의 적응증과 용법은 COPD 챕터를 따름
 
 ### <mark style="color:orange;">Macrolide 장기 예방 요법</mark>
 
-* 기류 제한이 없는 만성 기관지염에는 권고하지 않음. 악화가 반복되는 COPD에서의 적용 대상, 시작 전 평가, 용법은 COPD 챕터를 따름 (☞ [COPD](072_-copd.md))
+* 기류 제한이 없는 만성 기관지염에는 권고하지 않음. 악화가 반복되는 COPD에서의 적용 대상, 시작 전 평가, 용법은 COPD 챕터를 따름
 
 ## <mark style="color:green;">시술 및 기타 처치</mark>
 
