@@ -2,25 +2,24 @@
 
 ## <mark style="color:green;">일반 사항</mark>
 
-* influenza 바이러스 감염에 의한, 갑자기 시작되는 전신 증상 및 호흡기 증상을 특징으로 하는 급성 호흡기 질환
+* influenza 바이러스 감염에 의한, 갑자기 시작되는 전신 및 호흡기 증상을 특징으로 하는 급성 호흡기 질환
 * 전염 경로 : 감염자가 기침·재채기·대화·호흡할 때 배출하는 호흡기 입자(비말 및 작은 입자)를 통해 주로 전파; 오염된 손·물체를 통한 접촉 전파도 가능
 * 잠복기 : 1\~4일 (평균 2일)
-* 증상 기간 : 전신 증상(발열·근육통) 3\~7일; 기침·피로감은 2주 이상 지속될 수 있으나 대체로 점차 호전됨
+* 증상 기간 : 전신 증상(발열·근육통) 3\~7일
+  * 기침·피로감은 2주 이상 지속될 수 있으나 대체로 점차 호전됨
 * 전염 기간 : 증상 발생 약 1일 전부터 발생 후 5\~7일까지; 면역저하자·소아에서는 10일 이상 연장 가능
 * 유행 시기 : 겨울\~봄에 주로 유행하며 절기에 따라 두 차례의 유행 정점을 보이기도 함
   * 최근 절기에는 9\~10월부터 조기 유행하는 등 유행 시기와 규모가 절기별로 크게 달라질 수 있음
 * 역학 : 모든 연령에서 발생하며 소아에서 감염률이 높음(국내 유행은 7\~18세 학령기가 주도)
   * 중증 합병증은 영유아·고령자·임신부·기저 질환자에서 흔함
 * 전파 위험이 높은 환경 : 학교, 요양원, 군대, 교도소 등 밀집·집단생활 환경
-* 2026-2027절기부터 유행주의보는 의사환자 분율이 해당 절기 유행기준을 넘고 인플루엔자 바이러스 검출률이 5% 이상일 때 전문가 자문을 거쳐 발령함
+* 유행주의보 : 2026-2027절기부터 의사환자 분율이 해당 절기 유행기준을 넘고 인플루엔자 바이러스 검출률이 5% 이상일 때 전문가 자문을 거쳐 발령함
 
 ### <mark style="color:orange;">합병증</mark>
 
 * 호흡기계 : <mark style="background-color:red;">일차성</mark> 인플루엔자 폐렴, <mark style="background-color:red;">이차성</mark> 세균성 폐렴(_S. pneumoniae_ 가장 흔함; _H. influenzae_, _S. aureus_(괴사성 폐렴 포함)), 기관지염, 부비동염, 중이염
-* 신경계 : 열성경련(소아), 인플루엔자 관련 뇌병증/뇌염(IAE; 급성 괴사성 뇌병증 ANE 포함), 횡단 척수염, 길랭-바레증후군
-  * IAE는 기저 질환 없는 소아에서도 발생하며, ANE는 <mark style="background-color:red;">신경학적 악화가 빠르고 사망률이 높음</mark>
-  * <mark style="background-color:red;">2024-25절기 미국에서 보고된 소아 IAE 109례 중</mark> 55%가 기저 질환이 없었고 19%가 사망<mark style="background-color:red;">함</mark>(ANE는 41%) <mark style="color:$info;">\[MMWR 2025]</mark>
-* 심장 : 심근염·심낭염; <mark style="background-color:red;">심근염이 의심되거나 확인되면 운동을 제한하고 전문 평가를 의뢰함</mark>
+* 신경계 : 열성경련(소아), 인플루엔자 관련 뇌병증/뇌염, 횡단 척수염, 길랭-바레증후군
+* 심장 : 심근염·심낭염
 * 근골격계 : 근염(소아 B형 감염 후 종아리 통증·보행 거부로 나타나는 양성 급성 소아 근염이 흔함), 횡문근 융해증
 * 기타 : 기저 심혈관질환자에서 급성 심근경색(AMI) <mark style="background-color:red;">유발 가능</mark>; 아스피린 복용 소아·청소년에서 Reye 증후군
 
@@ -85,33 +84,33 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* <mark style="background-color:red;">안정 시 호흡곤란 또는 심한 호흡곤란</mark>, 청색증, 새로 확인된 안정 시 SpO₂ ＜90% 또는 빠르게 악화하는 저산소혈증(만성 저산소혈증 환자는 평소 수치와 비교)  `인플루엔자 폐렴` `호흡부전`
-* 성인에서 안정 시 지속되는 빈호흡(RR ≥30회/분); 소아는 연령별 기준 적용  `인플루엔자 폐렴` `호흡부전`
-* 의식 변화(혼돈, 섬망, 깨우기 어려움), 지속적·반복적 환각 또는 위험한 이상 행동, 반응 저하, 경련  `인플루엔자 관련 뇌병증/뇌염`
-* 객혈 + 기도 유지 곤란·저산소혈증·혈역학적 불안정 또는 지속적 다량 출혈  `생명위협 객혈`
-* 저혈압 또는 쇼크 징후  `패혈성 쇼크` `세균성 중복 감염`
-* 중증 탈수 징후(현저한 소변량 감소, 심한 기립성 현기증, 영유아의 심한 처짐·눈물 감소 등)  `중증 탈수`
-* 새로 발생한 흉부 압박감·흉통이 지속·반복되거나 호흡곤란·식은땀을 동반함(통증이 경미해도 해당)  `급성 관상동맥 증후군` `심근염`
-* 실신 또는 급격한 전신 상태 악화  `심근염` `패혈증`
-* <mark style="background-color:red;">진한 소변에 현저한 소변량 감소 또는 전신 상태 악화를 동반함</mark>  `횡문근 융해증` `급성콩팥손상`
-* 생후 3개월 미만 영아의 38℃ 이상 발열(처짐·수유 저하·호흡곤란 동반 여부와 무관)  `중증 세균 감염` `패혈증`
+* <mark style="background-color:red;">안정 시 호흡곤란 또는 심한 호흡곤란</mark>, 청색증, 새로 확인된 안정 시 SpO₂ ＜90% 또는 빠르게 악화하는 저산소혈증(만성 저산소혈증 환자는 평소 수치와 비교) `인플루엔자 폐렴` `호흡부전`
+* 성인에서 안정 시 지속되는 빈호흡(RR ≥30회/분); 소아는 연령별 기준 적용 `인플루엔자 폐렴` `호흡부전`
+* 의식 변화(혼돈, 섬망, 깨우기 어려움), 지속적·반복적 환각 또는 위험한 이상 행동, 반응 저하, 경련 `인플루엔자 관련 뇌병증/뇌염`
+* 객혈 + 기도 유지 곤란·저산소혈증·혈역학적 불안정 또는 지속적 다량 출혈 `생명위협 객혈`
+* 저혈압 또는 쇼크 징후 `패혈성 쇼크` `세균성 중복 감염`
+* 중증 탈수 징후(현저한 소변량 감소, 심한 기립성 현기증, 영유아의 심한 처짐·눈물 감소 등) `중증 탈수`
+* 새로 발생한 흉부 압박감·흉통이 지속·반복되거나 호흡곤란·식은땀을 동반함(통증이 경미해도 해당) `급성 관상동맥 증후군` `심근염`
+* 실신 또는 급격한 전신 상태 악화 `심근염` `패혈증`
+* <mark style="background-color:red;">진한 소변에 현저한 소변량 감소 또는 전신 상태 악화를 동반함</mark> `횡문근 융해증` `급성콩팥손상`
+* 생후 3개월 미만 영아의 38℃ 이상 발열(처짐·수유 저하·호흡곤란 동반 여부와 무관) `중증 세균 감염` `패혈증`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* 즉각 조치 기준에 해당하지 않으나 새로 확인된 안정 시 SpO₂ 90\~92% 또는 평소보다 의미 있는 저하  `인플루엔자 폐렴`
-* 새로 발생한 소량 객혈·혈담  `세균성 폐렴` `폐결핵`
-* 새로 발생한 심계항진 또는 경미하고 일시적인 흉통(지속·반복이나 호흡곤란 동반 없음)  `심근염` `부정맥`
-* 의식·반응이 정상인 소아의 일시적 환각·이상 행동  `인플루엔자 관련 뇌병증/뇌염` `약물 관련 신경정신계 이상반응`
-* 지속적 구토로 경구 수분·약물 섭취 불가  `탈수`
-* 초기 호전 후 재악화·재발열, 새로 발생하거나 증가한 화농성 객담 또는 국소 수포음  `세균성 중복 감염` `세균성 폐렴`
-* 고위험군에서 증상 악화 또는 예상보다 더딘 호전  `합병증 동반 인플루엔자`
-* 회복기 운동 시 새로 발생한 경미한 호흡곤란·심계항진 또는 운동능력 저하  `심근염`
-* 심한 근육통·근력 저하, 진한 소변 또는 소아의 보행 거부  `근염` `횡문근 융해증`
+* 즉각 조치 기준에 해당하지 않으나 새로 확인된 안정 시 SpO₂ 90\~92% 또는 평소보다 의미 있는 저하 `인플루엔자 폐렴`
+* 새로 발생한 소량 객혈·혈담 `세균성 폐렴` `폐결핵`
+* 새로 발생한 심계항진 또는 경미하고 일시적인 흉통(지속·반복이나 호흡곤란 동반 없음) `심근염` `부정맥`
+* 의식·반응이 정상인 소아의 일시적 환각·이상 행동 `인플루엔자 관련 뇌병증/뇌염` `약물 관련 신경정신계 이상반응`
+* 지속적 구토로 경구 수분·약물 섭취 불가 `탈수`
+* 초기 호전 후 재악화·재발열, 새로 발생하거나 증가한 화농성 객담 또는 국소 수포음 `세균성 중복 감염` `세균성 폐렴`
+* 고위험군에서 증상 악화 또는 예상보다 더딘 호전 `합병증 동반 인플루엔자`
+* 회복기 운동 시 새로 발생한 경미한 호흡곤란·심계항진 또는 운동능력 저하 `심근염`
+* 심한 근육통·근력 저하, 진한 소변 또는 소아의 보행 거부 `근염` `횡문근 융해증`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 항바이러스제 투여 48\~72시간 후에도 호전 없음  `폐렴` `세균성 중복 감염` `다른 진단`
-* 기침·피로감이 2주 이상 지속되면서 호전되지 않거나 악화(발열·야간 발한·체중 감소나 결핵 위험인자가 있으면 당일 평가)  `폐렴` `기저 질환 악화` `감염 후 기침` `폐결핵`
+* 항바이러스제 투여 48\~72시간 후에도 호전 없음 `폐렴` `세균성 중복 감염` `다른 진단`
+* 기침·피로감이 2주 이상 지속되면서 호전되지 않거나 악화(발열·야간 발한·체중 감소나 결핵 위험인자가 있으면 당일 평가) `폐렴` `기저 질환 악화` `감염 후 기침` `폐결핵`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -190,34 +189,6 @@
 ***
 
 ```mermaid
-flowchart TD
-    A["인플루엔자 의심 또는 진단"] --> R["Red Flags의 즉각 조치 <br/>항목에 해당?"]
-    R -- "예" --> X["즉각 조치"]
-    X --> C["경구·경관 투여 <br/>가능?"]
-    R -- "아니오" --> B["입원 필요 또는 <br/>중증·진행성 경과?"]
-    B -- "예" --> C
-    C -- "예" --> D["<u>Oseltamivir 즉시 시작</u><br/>•RAT 음성·결과 대기로 <br/>지연하지 않음<br/>•발병 48시간 초과도 치료¹⁾"]
-    C -- "아니오" --> E["<u>Peramivir IV 고려</u>²⁾<br/>(전문과 협의)"]
-    B -- "아니오" --> F["합병증 고위험군?"]
-    F -- "예" --> G["<u>Oseltamivir 1차</u><br/>•발병 48시간 초과도 고려<br/>•대안 : baloxavir³⁾"]
-    F -- "아니오" --> H["증상 발생 <br/>48시간 이내?"]
-    H -- "예" --> I["<u>Oseltamivir</u>⁴⁾ <u>또는 <br/>baloxavir</u>³⁾ 고려<br/>(shared decision)"]
-    H -- "아니오" --> K["생후 6개월 미만 영아 <br/>또는 고위험자와 <br/>동거하는 소아?"]
-    K -- "예" --> L["<u>Oseltamivir</u>⁴⁾ 고려"]
-    K -- "아니오" --> J["대증 치료와 <br/>경과 관찰"]
-
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef decision fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef caution fill:#fdebd0,stroke:#e67e22
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    classDef followup fill:#d0e8ff,stroke:#1a6abf
-    class A start
-    class R,B,C,F,H,K decision
-    class X emergency
-    class E caution
-    class D,G,I,L care
-    class J followup
 ```
 
 > ¹⁾_<mark style="background-color:red;">호흡·순환 보조 치료가 필요한 위중 환자는 감염내과·중환자의학과와 개별 결정함</mark>_\
@@ -296,7 +267,7 @@ flowchart TD
 * Cap-dependent endonuclease inhibitor (baloxavir) : A·B형 모두에 효과; 바이러스 복제 초기 단계 차단 → 24시간 내 바이러스 부하 신속 감소
 * M2 inhibitor (amantadine, rimantadine) : A형에만 효과; 내성 빈발로 현재 권고하지 않음
 * 투여 시기 : 증상 발생 후 가능한 한 빨리<mark style="background-color:red;">(48시간 이내) 시작; 24시간 이내에 시작하면 효과가 가장 큼</mark>
-  * 입원·중증 환자<mark style="background-color:red;"> : 발병 48시간을 초과해도</mark> 즉시 투여<mark style="background-color:red;">; 근거는</mark> 주로 관찰연구이며, 위중 환자의 무작위시험에서는 이득이 확인되지 않음
+  * 입원·중증 환자 <mark style="background-color:red;">: 발병 48시간을 초과해도</mark> 즉시 투여<mark style="background-color:red;">; 근거는</mark> 주로 관찰연구이며, 위중 환자의 무작위시험에서는 이득이 확인되지 않음
   * <mark style="background-color:red;">비고위험군 : 48시간 이내이고 증상이 뚜렷하거나 환자 선호가 높으면 증상 완화·질병 기간 단축을 목적으로 shared decision에 따라 투여</mark>
   * <mark style="background-color:red;">oseltamivir 허가사항은 초기 증상 발현 48시간 이내 투여 시작이며, 고위험군·중증·입원 환자에서 이후 시작하는 치료는 임상 지침에 근거함</mark>
 * 효과 : 합병증 없는 외래 환자에서 조기에 투여하면 평균 증상 기간을 약 1일 단축; <mark style="background-color:red;">고위험·입원 환자에서는 조기 투여가 합병증·입원기간·사망 위험 감소와 연관됨(관찰연구)</mark>
@@ -386,7 +357,7 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">보건복�
 * 용법 : 10 ㎎ (<mark style="background-color:red;">5 ㎎씩 2회 흡입</mark>) bid × 5일; 치료는 ≥7세
   * 중증·입원 환자에서는 근거가 부족하여 <mark style="background-color:red;">권고하지 않음</mark>
 * <mark style="background-color:red;">금기·주의</mark>
-  * 천식·COPD 등 기도 질환자<mark style="background-color:red;"> : 기관지경련 위험 때문에</mark> 권고하지 않음
+  * 천식·COPD 등 기도 질환자 <mark style="background-color:red;">: 기관지경련 위험 때문에</mark> 권고하지 않음
   * <mark style="background-color:red;">유단백(milk protein) 알레르기 환자 : 제형에 유당이 포함되어 있어 금기(단순 유당불내증은 해당하지 않음)</mark>
 * <mark style="color:blue;">\[</mark>[<mark style="color:blue;">리렌자로타디스크</mark>](https://www.health.kr/drug/A11ACCCCC0352)<mark style="color:blue;">]</mark> 5 ㎎/흡입 (포장당 20회 흡입, 치료 5일분); 공급 여부 미확인
 
@@ -641,7 +612,7 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">보건복�
   * <mark style="background-color:red;">안정 시 호흡곤란 또는 심한 호흡곤란</mark>, 지속·반복되는 흉부 압박감·흉통, 의식 변화·경련·다량 객혈 또는 중증 탈수는 즉시 응급실; 소아의 환각·이상 행동은 즉시 내원
   * 지속적 구토로 수분·약물 섭취 불가, 심한 근육통·근력 저하, 진한 소변 또는 소아의 보행 거부, 새로 생긴 소량 객혈·혈담은 당일 진료
   * 항바이러스제 투여 48\~72시간 후에도 호전이 없으면 재평가(폐렴·세균성 중복 감염·탈수 등); 그전에 악화하거나 호전 후 재악화하면 기다리지 않고 재평가(응급도는 Red Flags에 따름)
-  * 회복 중 새로운 흉통·호흡곤란·심계항진·실신·<mark style="background-color:red;">운동능력 저하는</mark> 심근염 평가 고려(ECG + troponin)
+  * 회복 중 새로운 흉통·호흡곤란·심계항진·실신·운동능력 저하는 심근염 평가 고려(ECG + troponin); 심근염이 배제될 때까지 운동 제한
   * 기침·피로감이 2주 이상 지속되며 호전이 없거나 악화되면 합병증·결핵 등 다른 원인 평가
 
 ***
@@ -660,13 +631,13 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">보건복�
   * 진단검사, 경험적 치료, 세균 동시감염 및 시설 집단발생 관리
 * AAP Committee on Infectious Diseases. [Recommendations for Prevention and Control of Influenza in Children, 2026-2027: Policy Statement](https://doi.org/10.1542/peds.2026-078778). Pediatrics 2026;158(5):e2026078778
   * 소아 고위험군, 항바이러스제 치료·노출 후 예방 대상과 용량; 국내 허가와 구분
-* REMAP-CAP Investigators. [Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial](https://doi.org/10.1016/S0140-6736%2826%2902249-X). Lancet 2026 (온라인 2026.12.16)
+* REMAP-CAP Investigators. [Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial](https://doi.org/10.1016/S0140-6736\(26\)02249-X). Lancet 2026 (온라인 2026.12.16)
   * 호흡·순환 보조 치료가 필요한 위중 환자에서 oseltamivir 5일·10일과 항바이러스제 미투여의 비교
 * NICE. [NG143: Fever in under 5s: assessment and initial management](https://www.nice.org.uk/guidance/ng143/chapter/recommendations)
   * <mark style="background-color:red;">소아 발열에서 미온수 마사지·찜질을 권고하지 않음</mark>
 * Gao Y, et al. [Antiviral Medications for Treatment of Nonsevere Influenza: A Systematic Review and Network Meta-Analysis](https://doi.org/10.1001/jamainternmed.2024.7193). JAMA Intern Med 2025;185(3):293-301
   * WHO 2024 <mark style="background-color:red;">비중증</mark> 환자 권고의 근거 메타분석
-* Ison MG, et al. [Early treatment with baloxavir marboxil in high-risk adolescent and adult outpatients with uncomplicated influenza (CAPSTONE-2)](https://doi.org/10.1016/S1473-3099%2820%2930004-9). Lancet Infect Dis 2020;20(10):1204-1214
+* Ison MG, et al. [Early treatment with baloxavir marboxil in high-risk adolescent and adult outpatients with uncomplicated influenza (CAPSTONE-2)](https://doi.org/10.1016/S1473-3099\(20\)30004-9). Lancet Infect Dis 2020;20(10):1204-1214
   * 고위험 외래 환자에서 baloxavir와 oseltamivir 비교
 * Monto AS, et al. [Efficacy of Baloxavir Treatment in Preventing Transmission of Influenza](https://doi.org/10.1056/NEJMoa2413156). N Engl J Med 2025;392(16):1582-1593
   * CENTERSTONE; 가정 내 검사 확인 전파 감소와 연구의 한계
