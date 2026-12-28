@@ -661,7 +661,7 @@ flowchart TD
   * levofloxacin 750 ㎎ qd 요법에서는 크라비트 500 ㎎과 250 ㎎을 하루 한 번 함께 복용
   * 제산제·철분제 등과의 간격 : 크라비트는 전후 2시간, 아벨록스는 4시간 전 또는 8시간 후, 팩티브는 전후 3시간
   * 힘줄 통증·말초 감각 이상·심한 신경계 증상은 중단하고 즉시 상담; 갑작스러운 심한 가슴·등·복부 통증은 즉시 응급실
-* **macrolide** <mark style="color:blue;">\[지스로리스]</mark>·<mark style="color:blue;">\[</mark>[<mark style="color:blue;">클래리시드</mark>](https://www.health.kr/drug/A11ABBBBB1594)<mark style="color:blue;">]</mark> - 심장질환·QT 연장 위험 및 병용약 확인; 지스로맥스는 domperidone·haloperidol 병용 금기, 에르고트 제제와 병용하지 않음; 두근거림·심한 어지럼은 즉시 진료, 실신은 즉시 응급실
+* **macrolide** <mark style="color:blue;">\[지스로맥스]</mark>·<mark style="color:blue;">\[</mark>[<mark style="color:blue;">클래리시드</mark>](https://www.health.kr/drug/A11ABBBBB1594)<mark style="color:blue;">]</mark> - 심장질환·QT 연장 위험 및 병용약 확인; 지스로맥스는 domperidone·haloperidol 병용 금기, 에르고트 제제와 병용하지 않음; 두근거림·심한 어지럼은 즉시 진료, 실신은 즉시 응급실
   * 클래리시드 금기 : QT 연장·심실성 부정맥 병력, 저칼륨혈증·저마그네슘혈증, 중증 간장애
   * 클래리시드 병용 금기 : simvastatin, lovastatin, domperidone, ticagrelor, ivabradine, colchicine, 에르고트 제제 등
 * **NSAID** <mark style="color:blue;">\[부루펜]</mark> - 발열·통증이 있을 때만 식후 복용; 다른 NSAID와 중복 금지; 소화성궤양·위장관 출혈 또는 그 병력, 기관지천식 또는 그 병력, 탈수, 신기능 저하 확인
