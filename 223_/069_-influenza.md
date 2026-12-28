@@ -241,8 +241,8 @@ flowchart TD
 
 1. **즉시 투여 권장**
    * 입원, 중증(severe)·진행성 경과 → 임상적으로 인플루엔자가 의심되면 RAT가 음성이거나 검사 결과가 나오기 전이라도 oseltamivir 시작; 발병 48시간 초과여도 치료
-     * 호흡·순환 보조 치료가 필요한 위중(critically ill) 환자는 감염내과·중환자의학과와 개별 결정 <mark style="background-color:red;">- 무작위시험에서 생존 이득이 없고 위해 가능성이 제시되어 권고가 재검토 중임</mark> <mark style="color:$info;">\[Lancet 2026]</mark>
-       * <mark style="background-color:red;">외래 환자와 위중하지 않은 입원 환자에 대한 권고는 바뀌지 않음</mark> <mark style="color:$info;">\[CDC]</mark>
+     * 호흡·순환 보조 치료가 필요한 위중(critically ill) 환자는 감염내과·중환자의학과와 개별 결정 - 무작위시험에서 생존 이득이 없고 위해 가능성이 제시되어 권고가 재검토 중임 <mark style="color:$info;">\[Lancet 2026]</mark>
+       * 외래 환자와 위중하지 않은 입원 환자에 대한 권고는 바뀌지 않음 <mark style="color:$info;">\[CDC]</mark>
    * 고위험군 외래 환자 (≥65세, ＜5세, 임신부, 면역저하, 만성 질환 등) → 검사 결과를 기다리지 않고 가능한 한 빨리 시작; 발병 48시간 초과여도 고려 가능
      * AAP는 ＜5세와 고위험 소아에서 증상 기간과 관계없이 치료를 권고함 <mark style="color:$info;">\[AAP 2026]</mark>
 2. **선택적 투여 가능**
@@ -406,7 +406,7 @@ flowchart TD
 
 **성인 신기능 저하 시 용량 조절**
 
-<table><thead><tr><th width="227">신기능</th><th>치료 용량</th><th>예방 용량</th></tr></thead><tbody><tr><td>CrCl <strong>＞60</strong> ㎖/min</td><td>75 ㎎ bid</td><td>75 ㎎ qd</td></tr><tr><td>CrCl <strong>＞30~60</strong> ㎖/min</td><td>30 ㎎ bid</td><td>30 ㎎ qd</td></tr><tr><td>CrCl <strong>＞10~30</strong> ㎖/min</td><td>30 ㎎ qd</td><td>30 ㎎ qod</td></tr><tr><td><strong>혈액투석</strong>(HD), <br>CrCl <strong>≤10</strong> ㎖/min</td><td>30 ㎎을 각 투석 직후 투여(치료기간 5일 이내)¹⁾</td><td>초회 30 ㎎ 후 격회 투석 직후 30 ㎎²⁾</td></tr><tr><td>지속성 외래<strong>복막투석</strong>(CAPD), <br>CrCl <strong>≤10</strong> ㎖/min</td><td>투석 교환 직후 30 ㎎ 단회</td><td>투석 교환 직후 30 ㎎, 이후 주 1회²⁾</td></tr><tr><td><strong>투석하지 않는 ESRD</strong></td><td colspan="2">권고하지 않음</td></tr></tbody></table>
+<table><thead><tr><th width="227">신기능</th><th>치료 용량</th><th>예방 용량</th></tr></thead><tbody><tr><td>CrCl <strong>＞60</strong> ㎖/min</td><td>75 ㎎ bid</td><td>75 ㎎ qd</td></tr><tr><td>CrCl <strong>＞30~60</strong> ㎖/min</td><td>30 ㎎ bid</td><td>30 ㎎ qd</td></tr><tr><td>CrCl <strong>＞10~30</strong> ㎖/min</td><td>30 ㎎ qd</td><td>30 ㎎ qod</td></tr><tr><td><strong>혈액투석</strong>(HD),<br>CrCl <strong>≤10</strong> ㎖/min</td><td>30 ㎎을 각 투석 직후 투여(치료기간 5일 이내)¹⁾</td><td>초회 30 ㎎ 후 격회 투석 직후 30 ㎎²⁾</td></tr><tr><td>지속성 외래<strong>복막투석</strong>(CAPD),<br>CrCl <strong>≤10</strong> ㎖/min</td><td>투석 교환 직후 30 ㎎ 단회</td><td>투석 교환 직후 30 ㎎, 이후 주 1회²⁾</td></tr><tr><td><strong>투석하지 않는 ESRD</strong></td><td colspan="2">권고하지 않음</td></tr></tbody></table>
 
 > ¹⁾_증상이 투석 사이에 발생하면 초회 용량을 즉시 투여할 수 있으며, 이후 투석 후 용량은 별도로 투여_
 >
@@ -434,14 +434,16 @@ flowchart TD
   * 임신부·수유부, 중증·입원 환자, 중증 면역저하자에게는 권고하지 않음
 * 부작용 : 설사, 기관지염, 구역, 두통 등; 과민반응·중증 피부반응에 유의
 * 주의 : 다가 양이온 함유 제산제·완하제·보충제(칼슘, 철, 마그네슘, 아연, 셀레늄 등), 유제품·칼슘 강화 음료와 함께 복용하지 않음; 일반 음식과는 복용 가능 <mark style="color:$info;">\[CDC]</mark>
-* 용량 : 만 1세 이상에서 치료 또는 노출 후 예방으로 아래 용량을 1회 경구 투여 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">조플루자</mark>](https://www.health.kr/drug/2019112500013)<mark style="color:blue;">]</mark>(비급여)
-
-<table><thead><tr><th width="190">연령</th><th width="150">체중</th><th>단회 용량 (치료·노출 후 예방)</th></tr></thead><tbody><tr><td rowspan="3"><strong>만 1세 이상~12세 미만</strong></td><td>10~＜20 ㎏</td><td>10 ㎎ (치료만)*</td></tr><tr><td>20~＜40 ㎏</td><td>20 ㎎</td></tr><tr><td>≥40 ㎏</td><td>40 ㎎</td></tr><tr><td rowspan="2"><strong>만 12세 이상 및 성인</strong></td><td>40~＜80 ㎏</td><td>40 ㎎</td></tr><tr><td>≥80 ㎏</td><td>80 ㎎</td></tr></tbody></table>
-
-> _\*＜20 ㎏ 소아는 예방 용량이 없으므로 예방 목적으로 투여하지 않음_
->
-> _소량 투여에는_ <mark style="color:blue;">\[</mark>[<mark style="color:blue;">조플루자현탁용과립</mark>](https://www.health.kr/drug/2021022500034)<mark style="color:blue;">]</mark> _2 ㎎/㎖를 이용할 수 있으며(10 ㎎=5 ㎖, 20 ㎎=10 ㎖), 정제를 분할하여 소아 용량을 만들지 않음. 현탁액은 흔들지 말고 돌려 섞어 즉시 투여하며, 30℃ 이하에서 2시간이 지나면 폐기함._\
-> _&#xD45C;에 없는 연령·체중 조합에 대해서는 전문가 평가(국내 소아 용량은 일부 해외 지침과 다름)_
+* 용량 : 치료 또는 노출 후 예방으로 1회 경구 투여
+  * 만 12세 이상 및 성인 : 40\~＜80 ㎏ 40 ㎎, ≥80 ㎏ 80 ㎎
+  * 만 1세 이상\~12세 미만 : 10\~＜20 ㎏ 10 ㎎(치료만), 20\~＜40 ㎏ 20 ㎎, ≥40 ㎏ 40 ㎎
+    * ＜20 ㎏ 소아는 예방 용량이 없으므로 예방 목적으로 투여하지 않음
+  * 위에 없는 연령·체중 조합(예 : 만 12세 이상이면서 ＜40 ㎏)은 전문가 평가
+* 제형 (비급여)
+  * <mark style="color:blue;">\[</mark>[<mark style="color:blue;">조플루자</mark>](https://www.health.kr/drug/2019112500013)<mark style="color:blue;">]</mark> 40 ㎎/T
+  * <mark style="color:blue;">\[</mark>[<mark style="color:blue;">조플루자현탁용과립</mark>](https://www.health.kr/drug/2021022500034)<mark style="color:blue;">]</mark> 2 ㎎/㎖ : 10 ㎎(5 ㎖), 20 ㎎(10 ㎖) 투여 또는 정제를 삼키기 어려운 경우
+    * 20 ㎎ 정제는 허가 취소됨(2026-10-23); 40 ㎎ 정제를 분할하여 소아 용량을 만들지 않음
+    * 현탁액은 흔들지 말고 돌려 섞고, 조제 후 즉시 투여하며, 30℃ 이하에서 2시간이 지나면 폐기
 
 **Baloxavir 내성 및 병용 요법 주의**
 
@@ -462,16 +464,13 @@ flowchart TD
     * 참고 : 미국의 생후 6개월\~12세 용량은 12 ㎎/㎏(최대 600 ㎎) <mark style="color:$info;">\[CDC]</mark>
   * 초기 증상 발현 48시간 이내 투여 시작
 * 부작용 : 중증 피부 반응, 설사, 호중구 감소, 단백뇨
-* 성인 신기능 저하 : CrCl ＜50 ㎖/min이면 아래 표에 따라 감량
-* 소아 신기능 저하 : 용량 조절 자료가 없으므로 성인 감량표를 쓰지 않고 전문가와 협의
+* 성인 신기능 저하 : CrCl ＜50 ㎖/min이면 감량
+  * CrCl ≥30\~＜50 ㎖/min : 100 ㎎ (600 ㎎ 요법은 200 ㎎)
+  * CrCl ≥10\~＜30 ㎖/min : 50 ㎎ (600 ㎎ 요법은 100 ㎎)
+  * CrCl ＜10 ㎖/min 또는 투석 : 신장내과와 협의
+* 소아 신기능 저하 : 용량 조절 자료가 없으므로 성인 감량 기준을 쓰지 않고 전문가와 협의
 * 임신·수유 중에는 oseltamivir를 우선하며, 경구·경관 투여가 불가능하고 이득이 위험을 상회할 때 개별 고려
 * 중증·입원 환자 투여, 발병 48시간 초과 투여, 반복 투여는 근거와 허가 범위(단회 요법)를 확인하여 감염내과와 개별 결정; 경구·경관 투여가 가능하면 oseltamivir를 우선함
-
-**성인 신기능별 단회 용량**
-
-<table><thead><tr><th width="160">CrCl (㎖/min)</th><th width="180">기본 300 ㎎ 요법</th><th>기본 600 ㎎ 요법</th></tr></thead><tbody><tr><td><strong>≥50</strong></td><td>300 ㎎</td><td>600 ㎎</td></tr><tr><td><strong>≥30~＜50</strong></td><td>100 ㎎</td><td>200 ㎎</td></tr><tr><td><strong>≥10~＜30</strong></td><td>50 ㎎</td><td>100 ㎎</td></tr></tbody></table>
-
-* CrCl ＜10 ㎖/min 또는 투석 환자는 위 표를 적용하지 않고, 투석 방식·일정을 고려하여 신장내과와 협의
 
 ## <mark style="color:green;">예방</mark>
 
@@ -695,7 +694,7 @@ flowchart TD
 * Ison MG, et al. [Early treatment with baloxavir marboxil in high-risk adolescent and adult outpatients with uncomplicated influenza (CAPSTONE-2)](https://doi.org/10.1016/S1473-3099\(20\)30004-9). Lancet Infect Dis 2020;20(10):1204-1214
   * 고위험 외래 환자에서 baloxavir와 oseltamivir 비교
 * Monto AS, et al. [Efficacy of Baloxavir Treatment in Preventing Transmission of Influenza](https://doi.org/10.1056/NEJMoa2413156). N Engl J Med 2025;392(16):1582-1593
-  * <mark style="background-color:red;">baloxavir의 가정 내 전파 감소 효과(CENTERSTONE)</mark>
+  * baloxavir의 가정 내 전파 감소 효과(CENTERSTONE)
 * Antoon JW, et al. [Influenza With and Without Oseltamivir Treatment and Neuropsychiatric Events Among Children and Adolescents](https://doi.org/10.1001/jamaneurol.2025.1995). JAMA Neurol 2025;82(10):1013-1021
   * 인플루엔자 및 oseltamivir 치료와 중대한 신경정신계 사건의 연관성을 분석한 코호트
 * CDC. [Rapid Influenza Diagnostic Tests](https://www.cdc.gov/flu/hcp/testing-methods/clinician_guidance_ridt.html)
