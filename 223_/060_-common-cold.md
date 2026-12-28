@@ -307,7 +307,11 @@ class Z,END followup
 * 기전 : 약한 NMDA 수용체 대항제
 * 효과 : 성인에서 기침 빈도 소폭 감소가 보고되었으나 일관되지 않고, 소아에서는 위약 대비 효과가 없음
   * 오피오이드성 진해제보다 호흡 억제·의존 위험은 낮음
-* 국내 유통은 주로 복합제이므로 제품별 dextromethorphan 함량과 허가 용법을 확인
+* 주로 복합제로 시판 : <mark style="color:blue;">\[</mark>[<mark style="color:blue;">코푸시럽에스</mark>](https://www.health.kr/drug/A11A0450A0177)<mark style="color:blue;">]</mark> 성인 1회 20 ㎖ tid\~qid, 식후 및 취침 시
+  * 10 ㎖ 중 : dextromethorphan 7.5 ㎎/methylephedrine 13.1 ㎎/chlorpheniramine 1.5 ㎎/ammonium chloride 0.1 g
+  * dihydrocodeine이 든 코푸시럽과 다른 제품임
+  * 다른 진해거담제·감기약·항히스타민제·진정제와 병용하지 않음
+  * 그 밖의 복합제는 제품별 함량과 용법, acetaminophen 등 중복 성분을 확인
 * 다른 진해제와 중복하지 않음
 * MAO 억제제 병용 금기 및 serotonergic 약물 병용 시 serotonin syndrome 위험, 고용량 남용 가능성에 주의
 
