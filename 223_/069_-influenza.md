@@ -508,7 +508,7 @@ flowchart TD
 
 **Oseltamivir** (예방 허가 ≥1세; CDC는 생후 ≥3개월에서 권고)
 
-<table><thead><tr><th width="150">연령</th><th width="191">체중</th><th width="165">예방 용량 (1회, qd)</th></tr></thead><tbody><tr><td colspan="2"><strong>3개월~＜1세</strong> (허가 외; CDC·AAP 권고)</td><td>3 ㎎/㎏ (AAP는 9~11개월에서 3.5 ㎎/㎏)</td></tr><tr><td rowspan="4"><strong>1~12세</strong></td><td>≤15 ㎏</td><td>30 ㎎</td></tr><tr><td>＞15~23 ㎏</td><td>45 ㎎</td></tr><tr><td>＞23~40 ㎏</td><td>60 ㎎</td></tr><tr><td>＞40 ㎏</td><td>75 ㎎</td></tr><tr><td colspan="2"><strong>≥13세</strong></td><td>75 ㎎</td></tr></tbody></table>
+<table><thead><tr><th width="146">연령</th><th width="162">체중</th><th width="336">예방 용량 (1회, qd)</th></tr></thead><tbody><tr><td colspan="2"><strong>3개월~＜1세</strong> (허가 외; CDC·AAP 권고)</td><td>3 ㎎/㎏ (AAP는 9~11개월에서 3.5 ㎎/㎏)</td></tr><tr><td rowspan="4"><strong>1~12세</strong></td><td>≤15 ㎏</td><td>30 ㎎</td></tr><tr><td>＞15~23 ㎏</td><td>45 ㎎</td></tr><tr><td>＞23~40 ㎏</td><td>60 ㎎</td></tr><tr><td>＞40 ㎏</td><td>75 ㎎</td></tr><tr><td colspan="2"><strong>≥13세</strong></td><td>75 ㎎</td></tr></tbody></table>
 
 * 성인 신기능 저하 시 감량 : CrCl ＞30\~60 ㎖/min → 30 ㎎ qd; CrCl ＞10\~30 ㎖/min → 30 ㎎ qod
 
