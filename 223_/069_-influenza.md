@@ -200,14 +200,14 @@ flowchart TD
     X --> C["경구·경관 투여 <br/>가능?"]
     R -- "아니오" --> B["입원 필요 또는 <br/>중증·진행성 경과?"]
     B -- "예" --> C
-    C -- "예" --> D["<u>Oseltamivir 즉시 시작</u><br/>•RAT 음성·결과 대기로 <br/>지연하지 않음<br/>•발병 48시간 초과도 치료¹⁾"]
+    C -- "예" --> D["<u>Oseltamivir 즉시 시작</u><br/>•RAT 음성·결과 대기로 <br/>지연하지 않음<br/>•발병 48시간 <br/>초과 시에도 치료¹⁾"]
     C -- "아니오" --> E["<u>Peramivir IV 고려</u>²⁾<br/>(전문과 협의)"]
     B -- "아니오" --> F["합병증 고위험군?"]
-    F -- "예" --> G["<u>Oseltamivir 1차</u><br/>•발병 48시간 초과도 고려<br/>•대안 : baloxavir³⁾"]
+    F -- "예" --> G["<u>Oseltamivir 1차</u><br/>•발병 48시간 <br/>초과 시에도 고려<br/>•대안 : baloxavir³⁾"]
     F -- "아니오" --> H["증상 발생 <br/>48시간 이내?"]
     H -- "예" --> I["<u>Oseltamivir</u>⁴⁾ <u>또는 <br/>baloxavir</u>³⁾ 고려<br/>(shared decision)"]
     H -- "아니오" --> K["생후 6개월 미만 영아 <br/>또는 고위험자와 <br/>동거하는 소아?"]
-    K -- "예" --> L["<u>Oseltamivir</u>⁴⁾ 고려"]
+    K -- "예" --> L["<u>Oseltamivir</u>⁴⁾ <br/>고려"]
     K -- "아니오" --> J["대증 치료와 <br/>경과 관찰"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
@@ -244,13 +244,13 @@ flowchart TD
      * 호흡·순환 보조 치료가 필요한 위중(critically ill) 환자는 권고가 재검토 중이므로 감염내과·중환자의학과와 개별 결정 (☞ 아래 「Oseltamivir」의 REMAP-CAP)
    * 고위험군 외래 환자 (≥65세, ＜5세, 임신부, 면역저하, 만성 질환 등) → 검사 결과를 기다리지 않고 가능한 한 빨리 시작; 발병 48시간 초과여도 고려 가능
      * AAP는 <mark style="background-color:red;">＜5세와</mark> 고위험 소아에서 증상 기간과 관계없이 치료를 권고함 <mark style="color:$info;">\[AAP 2026]</mark>
-2. **선택적 투여 가능**&#x20;
-   * 비고위험군 + 증상 발생 48시간 이내 + 증상이 뚜렷하거나 환자 선호 높음 \
+2. **선택적 투여 가능**
+   * 비고위험군 + 증상 발생 48시간 이내 + 증상이 뚜렷하거나 환자 선호 높음\
      → shared decision; 질병 기간 약 1일 단축
-   * 가족 중 생후 ＜6개월 영아나 고위험자가 있는 소아 \
+   * 가족 중 생후 ＜6개월 영아나 고위험자가 있는 소아\
      → 발병 48시간을 초과해도 oseltamivir 고려 <mark style="color:$info;">\[AAP 2026]</mark>
    * 10세 이상 소아는 oseltamivir 허가사항의 경고를 확인(☞ <mark style="background-color:red;">아래 「Oseltamivir」</mark>)
-3. **일반적으로 투여하지 않음**&#x20;
+3. **일반적으로 투여하지 않음**
    * 비고위험군 + 합병증 없는 경증(mild) + 증상 발생 ＞48시간 또는 회복 단계\
      → 대증 치료 중심(위 2번의 동거 소아는 예외)
 
@@ -263,7 +263,9 @@ flowchart TD
 {% hint style="info" %}
 **지침별 권고 차이**
 
-* 비중증 고위험 외래 환자 : CDC·IDSA·AAP는 oseltamivir를 포함한 조기 항바이러스제 치료를 권고하나, WHO 2024는 oseltamivir를 권고하지 않고 baloxavir를 조건부로 권고함(☞ 아래 「항바이러스제」)
+* 비중증 고위험 외래 환자 : CDC·IDSA·AAP는 oseltamivir를 포함한 조기 항바이러스제 치료를 권고하나, WHO 2024는 oseltamivir를 권고하지 않고 baloxavir를 조건부로 권고함
+  * WHO 권고의 근거 : oseltamivir는 고위험군 입원을 거의 줄이지 못했고, baloxavir는 입원 감소 가능성이 제시됨(근거 확실성 낮음) <mark style="color:$info;">\[JAMA Intern Med 2025]</mark>
+* 비고위험군 : CDC 등은 발병 48시간 이내 선택적 치료를 허용하나, WHO 2024는 항바이러스제를 권고하지 않음
 * 중증·입원 환자 : 네 지침 모두 oseltamivir를 우선함(위중 환자는 아래 「Oseltamivir」의 REMAP-CAP 참조)
 * 실제 처방은 허가·급여기준, 환자 위험도, 임신 여부, 중증도를 함께 고려하여 결정함
 {% endhint %}
@@ -300,7 +302,7 @@ flowchart TD
 * **아스피린·살리실산 함유 제제** : 18세 이하(19세 미만)에게 해열 목적으로 사용하지 않음(Reye 증후군)
   * 다른 질환으로 장기 처방받는 소아·청소년은 임의로 중단하지 않고 주치의와 상의함
 
-**기침**&#x20;
+**기침**
 
 * 진해제는 효과가 제한적이며, 증상에 따라 1종만 단기간 사용 (☞ [<mark style="background-color:red;">감기</mark>](060_-common-cold.md#antitussive))
 * **levodropropizine** : 60 ㎎ tid, 최소 6시간 간격 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">드로피진</mark>](https://www.health.kr/drug/A11APPPPP1126)<mark style="color:blue;">]</mark>; 급·만성기관지염 외에는 허가 외 사용(보험주의)
@@ -310,10 +312,10 @@ flowchart TD
 * **dihydrocodeine 복합제** : 1회 2T tid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">코데닝</mark>](https://www.health.kr/drug/A11ABBBBB1574)<mark style="color:blue;">]</mark>; 심한 기침이 있는 안정된 성인에서만 선택적으로 사용
   * 금기 : ＜12세, 수유부, 녹내장, 하부요로폐색성 질환 등
   * 호흡 억제·졸림·변비에 주의
-* **두 복합제 공통** : methylephedrine(교감신경흥분제)과 chlorpheniramine(항히스타민제)을 함유함
-  * 다른 감기약·항히스타민제·진정제·교감신경흥분제와 병용하지 않음
-  * MAO 억제제 복용 중 또는 중단 후 2주 이내에는 금기
-  * 고혈압·심혈관질환자와 고령자는 신중 투여
+
+{% hint style="info" %}
+**dextromethorphan, dihydrocodeine 복합제** 모두 methylephedrine(교감신경흥분제)과 chlorpheniramine(항히스타민제)을 함유함. 따라서 다른 감기약·항히스타민제·진정제·교감신경흥분제와 병용하지 않으며, MAO 억제제 복용 중 또는 중단 후 2주 이내에는 금기, 고혈압·심혈관질환자와 고령자는 신중 투여
+{% endhint %}
 
 **인후통**
 
@@ -327,7 +329,7 @@ flowchart TD
 **코막힘**
 
 * **xylometazoline** : 각 비공에 1회 1번 분무 bid\~tid, 최소 8시간 간격 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오트리빈멘톨 0.1%</mark>](https://www.health.kr/drug/A11ALLLLL0153)<mark style="color:blue;">]</mark>; 연속 3일 이내 원칙, 길어도 5일을 넘기지 않음(반동성 비염)
-  * 금기 : ＜12세, 폐쇄각녹내장, 전립선비대증, MAO 억제제 복용 중 또는 중단 후 2주 이내 등; 고혈압·심장질환은 신중 투여
+  * 금기 : ＜12세, 폐쇄각녹내장, 전립선비대증, MAO 억제제 복용 중 또는 중단 후 2주 이내 등; 고혈압·심장질환자는 신중 투여
 
 **구역·구토**
 
@@ -357,29 +359,18 @@ flowchart TD
 
 **보험주의**
 
-* [oseltamivir](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20171101\&sno=1\&mtgMtrRegSno=0047) 경구제·[zanamivir](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20171101\&sno=1\&mtgMtrRegSno=0048) 흡입제는 허가사항과 급여기준을 충족하는 경우 급여
+* [oseltamivir](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20171101\&sno=1\&mtgMtrRegSno=0047) 경구제, [zanamivir](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20171101\&sno=1\&mtgMtrRegSno=0048) 흡입제는 허가사항과 급여기준을 충족하는 경우 급여
   * 신속항원검사 또는 PCR 양성이면 유행주의보 발령이나 고위험군 여부와 관계없이 인정 가능
   * 외래 : 원칙적으로 초기 증상(기침·두통·인후통 등 2개 이상의 증상 및 고열) 발생 48시간 이내 투여
   * 입원 : 의사 판단에 따라 48시간 이후에도 인정 가능
-* 유행주의보 발령 시 아래 표의 대상은 검사 없이 임상 증상과 의사 판단으로 급여 가능(임상적 고위험군과 급여 대상은 같지 않음)
+* 유행주의보 발령 시 아래 표의 대상은 검사 없이 임상 증상과 의사 판단으로 급여 가능 (☞ [질병관리청 2026-2027절기 유행주의보 발령 자료](https://www.kdca.go.kr/bbs/kdca/42/312593/artclView.do))
+  * 급여 대상은 임상적 고위험군과 같지 않음
 
 <table><thead><tr><th width="117">약제</th><th width="188">검사 없이 인정하는 소아 연령</th><th width="188">임신·출산 관련 기준</th><th>그 밖의 주요 대상</th></tr></thead><tbody><tr><td><strong>Oseltamivir</strong></td><td>생후 2주 이상~만 9세 이하</td><td>임신 또는 출산 2주 이내 산모</td><td>만 65세 이상, 면역저하, 대사·심장·폐·신장·간·혈액 질환, 신경계 질환·신경발달 장애, 장기간 아스피린 치료 중인 만 19세 이하 등</td></tr><tr><td><strong>Zanamivir</strong></td><td>만 7세 이상~12세 이하</td><td>임신 3개월 이상 임신부 또는 출산 2주 이내 산모</td><td>만 65세 이상 및 위 기저 질환자 등; 흡입 적합성 확인</td></tr></tbody></table>
 
-* 고위험 외래 환자의 발병 48시간 초과 치료는 임상적으로 권고되더라도 급여가 인정되지 않을 수 있음
+* 고위험 외래 환자에서 발병 48시간 이후에 시작하는 치료는 임상적으로 권고되더라도 급여가 인정되지 않을 수 있음
 * 예방 투여의 급여 여부는 치료 급여기준과 별도로 확인
-* baloxavir·peramivir는 비급여
-
-_<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">보건복지부 고시 제2017-193호</mark>_](https://www.hira.or.kr/rc/drug/insuadtcrtr/bbsView.do?brdBltNo=50859\&brdScnBltNo=4\&isPopupYn=Y\&pageIndex=72\&pgmid=HIRAA030069000410)_<mark style="color:$info;">; 질병관리청 2026-2027절기 유행주의보 발령 자료의 약제별 세부인정기준. 실제 청구 시 최신 고시 확인</mark>_
-
-{% hint style="info" %}
-**WHO 2024 인플루엔자 진료 지침 주요 업데이트**
-
-• 비중증 고위험군 : baloxavir 조건부 권고\
-• 비중증 저위험군 : baloxavir 조건부 반대 권고\
-• 모든 비중증 환자 : oseltamivir·zanamivir 강한 반대 권고, peramivir 조건부 반대 권고\
-• 중증 환자 : oseltamivir 조건부 권고; peramivir·zanamivir 조건부 반대 권고\
-• 근거 : 비중증 환자 네트워크 메타분석에서 oseltamivir는 고위험군 입원을 거의 줄이지 못했고, baloxavir는 입원 감소 가능성이 제시됨(근거 확실성 낮음) <mark style="color:$info;">\[JAMA Intern Med 2025]</mark>
-{% endhint %}
+* baloxavir, peramivir는 비급여
 
 #### <mark style="color:$primary;">Oseltamivir</mark>
 
@@ -410,7 +401,7 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">보건복�
 
 * <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타미플루</mark>](https://www.health.kr/drug/A11AGGGGA5141)<mark style="color:blue;">]</mark> 30, 45, 75 ㎎/캡슐 / <mark style="color:blue;">\[</mark>[<mark style="color:blue;">한미플루현탁용분말</mark>](https://health.kr/drug/2018092000014)<mark style="color:blue;">]</mark> 6 ㎎/㎖
 
-<table><thead><tr><th width="101">연령</th><th width="120">체중</th><th width="113">치료 용량 (1회)</th></tr></thead><tbody><tr><td colspan="2"><strong>생후 2주~1세 미만 만삭아</strong></td><td>3 ㎎/㎏</td></tr><tr><td rowspan="4"><strong>1~12세</strong></td><td>≤15 ㎏</td><td>30 ㎎</td></tr><tr><td>＞15~23 ㎏</td><td>45 ㎎</td></tr><tr><td>＞23~40 ㎏</td><td>60 ㎎</td></tr><tr><td>＞40 ㎏</td><td>75 ㎎</td></tr><tr><td colspan="2"><strong>≥13세</strong> (고도 비만 포함)</td><td>75 ㎎</td></tr></tbody></table>
+<table><thead><tr><th width="121">연령</th><th width="160">체중</th><th width="168">치료 용량 (1회)</th></tr></thead><tbody><tr><td colspan="2"><strong>생후 2주~1세 미만 만삭아</strong></td><td>3 ㎎/㎏</td></tr><tr><td rowspan="4"><strong>1~12세</strong></td><td>≤15 ㎏</td><td>30 ㎎</td></tr><tr><td>＞15~23 ㎏</td><td>45 ㎎</td></tr><tr><td>＞23~40 ㎏</td><td>60 ㎎</td></tr><tr><td>＞40 ㎏</td><td>75 ㎎</td></tr><tr><td colspan="2"><strong>≥13세</strong> (고도 비만 포함)</td><td>75 ㎎</td></tr></tbody></table>
 
 * **임신부** : 임신 주수와 관계없이 인플루엔자 치료의 우선 선택제; 비임신 성인과 같은 용량 사용
   * 수유 중에도 우선 고려 가능
@@ -421,9 +412,9 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">보건복�
   * 생후 3개월 미만 예방은 위급한 상황 등을 제외하면 일반적으로 권고하지 않음
   * 미숙아에게는 만삭아의 체중당 용량을 쓰지 않고, 월경 후 연령과 허가사항·소아과 지침에 따라 조정
 
-<mark style="color:cyan;">**성인 신기능 저하 시 용량 조절**</mark>
+**성인 신기능 저하 시 용량 조절**
 
-<table><thead><tr><th>신기능</th><th>치료 용량</th><th>예방 용량</th></tr></thead><tbody><tr><td><strong>CrCl ＞60 ㎖/min</strong></td><td>75 ㎎ bid</td><td>75 ㎎ qd</td></tr><tr><td><strong>CrCl ＞30~60 ㎖/min</strong></td><td>30 ㎎ bid</td><td>30 ㎎ qd</td></tr><tr><td><strong>CrCl ＞10~30 ㎖/min</strong></td><td>30 ㎎ qd</td><td>30 ㎎ qod</td></tr><tr><td><strong>혈액투석(HD), CrCl ≤10 ㎖/min</strong></td><td>30 ㎎을 각 투석 직후 투여(치료기간 5일 이내)¹⁾</td><td>초회 30 ㎎ 후 격회 투석 직후 30 ㎎²⁾</td></tr><tr><td><strong>지속성 외래복막투석(CAPD), CrCl ≤10 ㎖/min</strong></td><td>투석 교환 직후 30 ㎎ 단회</td><td>투석 교환 직후 30 ㎎, 이후 주 1회²⁾</td></tr><tr><td><strong>투석하지 않는 ESRD</strong></td><td colspan="2">권고하지 않음</td></tr></tbody></table>
+<table><thead><tr><th width="227">신기능</th><th>치료 용량</th><th>예방 용량</th></tr></thead><tbody><tr><td>CrCl <strong>＞60</strong> ㎖/min</td><td>75 ㎎ bid</td><td>75 ㎎ qd</td></tr><tr><td>CrCl <strong>＞30~60</strong> ㎖/min</td><td>30 ㎎ bid</td><td>30 ㎎ qd</td></tr><tr><td>CrCl <strong>＞10~30</strong> ㎖/min</td><td>30 ㎎ qd</td><td>30 ㎎ qod</td></tr><tr><td><strong>혈액투석</strong>(HD), <br>CrCl <strong>≤10</strong> ㎖/min</td><td>30 ㎎을 각 투석 직후 투여(치료기간 5일 이내)¹⁾</td><td>초회 30 ㎎ 후 격회 투석 직후 30 ㎎²⁾</td></tr><tr><td>지속성 외래<strong>복막투석</strong>(CAPD), <br>CrCl <strong>≤10</strong> ㎖/min</td><td>투석 교환 직후 30 ㎎ 단회</td><td>투석 교환 직후 30 ㎎, 이후 주 1회²⁾</td></tr><tr><td><strong>투석하지 않는 ESRD</strong></td><td colspan="2">권고하지 않음</td></tr></tbody></table>
 
 > ¹⁾_증상이 투석 사이에 발생하면 초회 용량을 즉시 투여할 수 있으며, 이후 투석 후 용량은 별도로 투여_
 >
@@ -444,23 +435,14 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">보건복�
 
 #### <mark style="color:$primary;">Baloxavir marboxil</mark>
 
-* 기전 : cap-dependent endonuclease 억제 → mRNA 전사 차단
-  * neuraminidase inhibitor와 다른 바이러스 단백질을 표적으로 하며, 임상적으로 유의한 교차내성은 확인되지 않음
-* 특징 : 고위험 외래 환자 연구에서 단회 투여로 oseltamivir 5일 요법보다 바이러스 부하를 빠르게 감소시켰고, 전체 증상 개선 시간은 비슷했음 <mark style="color:$info;">\[Lancet Infect Dis 2020]</mark>
-  * 인플루엔자 B형 하위군에서는 oseltamivir보다 증상 개선 시간이 24시간 이상 짧았음
-* CENTERSTONE RCT : 합병증 저위험 5\~64세 지표환자를 발병 48시간 이내 치료하고 가정 내 전파를 placebo와 비교함 <mark style="color:$info;">\[N Engl J Med 2025]</mark>
-  * 검사로 확인된 전파는 감소(9.5% vs 13.4%), 증상성 전파 감소는 유의하지 않음
-  * baloxavir군에서 내성 평가가 가능했던 지표환자 208명 중 15명(7.2%)에서 치료 중 내성 변이 발생
-  * 유전체 기반 사후 분석(탐색적)에서도 전파 감소가 지지됨 <mark style="color:$info;">\[Clin Infect Dis 2026]</mark>
-  * 집단생활자라는 이유만으로 baloxavir를 우선 처방하지 않음
-* 적용 대상 : 합병증 없는 비중증 인플루엔자에서 증상 발생 48시간 이내이고, 단회 복용이 유리한 경우 또는 인플루엔자 B형 등에서 고려
-  * 임신부·수유부, 중증·입원 환자 및 중증 면역저하자에게는 권고하지 않음
-* 허가 : 성인 및 만 1세 이상 소아의 인플루엔자 A형 또는 B형 감염증 치료 및 노출 후 예방
-* 부작용 : 임상시험에서 위약보다 뚜렷하게 흔한 이상반응은 없었으며 설사, 기관지염, 구역, 두통 등이 보고됨
-  * 시판 후 과민반응·중증 피부반응에 유의
-* 주의 : 다가 양이온을 함유한 제산제·완하제, 경구 보충제(칼슘, 철, 마그네슘, 아연, 셀레늄 등)와 함께 복용하지 않음(허가사항에 복용 간격 기준은 없음)
-  * 유제품·칼슘 강화 음료와도 함께 복용하지 않음; 일반 음식과는 복용 가능 <mark style="color:$info;">\[CDC]</mark>
-* 용량 : 아래 용량을 1회 경구 투여 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">조플루자</mark>](https://www.health.kr/drug/2019112500013)<mark style="color:blue;">]</mark>(비급여)
+* 기전 : cap-dependent endonuclease 억제 → 바이러스 mRNA 전사 차단; neuraminidase inhibitor와 유의한 교차내성은 확인되지 않음
+* 효과 : 고위험 외래 환자에서 단회 투여의 증상 개선 시간이 oseltamivir 5일 요법과 비슷했고, B형에서는 24시간 이상 짧았음 <mark style="color:$info;">\[Lancet Infect Dis 2020]</mark>
+  * 가정 내 전파도 줄였으나(9.5% vs placebo 13.4%), 증상성 전파 감소는 유의하지 않음 <mark style="color:$info;">\[N Engl J Med 2025]</mark>
+* 적용 대상 : 증상 발생 48시간 이내의 합병증 없는 비중증 환자에서, 단회 복용이 유리하거나 B형일 때 고려
+  * 임신부·수유부, 중증·입원 환자, 중증 면역저하자에게는 권고하지 않음
+* 부작용 : 설사, 기관지염, 구역, 두통 등; 과민반응·중증 피부반응에 유의
+* 주의 : 다가 양이온 함유 제산제·완하제·보충제(칼슘, 철, 마그네슘, 아연, 셀레늄 등), 유제품·칼슘 강화 음료와 함께 복용하지 않음; 일반 음식과는 복용 가능 <mark style="color:$info;">\[CDC]</mark>
+* 용량 : 만 1세 이상에서 치료 또는 노출 후 예방으로 아래 용량을 1회 경구 투여 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">조플루자</mark>](https://www.health.kr/drug/2019112500013)<mark style="color:blue;">]</mark>(비급여)
 
 <table><thead><tr><th width="190">연령</th><th width="150">체중</th><th>단회 용량 (치료·노출 후 예방)</th></tr></thead><tbody><tr><td rowspan="3"><strong>만 1세 이상~12세 미만</strong></td><td>10~＜20 ㎏</td><td>10 ㎎ (치료만)*</td></tr><tr><td>20~＜40 ㎏</td><td>20 ㎎</td></tr><tr><td>≥40 ㎏</td><td>40 ㎎</td></tr><tr><td rowspan="2"><strong>만 12세 이상 및 성인</strong></td><td>40~＜80 ㎏</td><td>40 ㎎</td></tr><tr><td>≥80 ㎏</td><td>80 ㎎</td></tr></tbody></table>
 
