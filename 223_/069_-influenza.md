@@ -88,8 +88,8 @@
 <mark style="color:$danger;">**즉각 조치**</mark>
 
 * 안정 시 호흡곤란 또는 심한 호흡곤란, 청색증, 새로 확인된 안정 시 SpO₂ ＜90% 또는 빠르게 악화하는 저산소혈증(만성 저산소혈증 환자는 평소 수치와 비교) `인플루엔자 폐렴` `호흡부전`
-* <mark style="background-color:red;">안정 시 지속되는 빈호흡(성인 RR ≥30회/분, 소아는 연령별 기준 적용) 또는 소아의 흉벽 함몰</mark> `인플루엔자 폐렴` `호흡부전`
-* 의식 변화(혼돈, 섬망, 깨우기 어려움), <mark style="background-color:red;">지속적·반복적 환각·이상 행동, 위험한 이상 행동</mark>, 반응 저하, 경련 `인플루엔자 관련 뇌병증/뇌염`
+* 안정 시 지속되는 빈호흡(성인 RR ≥30회/분, 소아는 연령별 기준 적용) 또는 소아의 흉벽 함몰 `인플루엔자 폐렴` `호흡부전`
+* 의식 변화(혼돈, 섬망, 깨우기 어려움), 지속적·반복적 환각·이상 행동, 위험한 이상 행동, 반응 저하, 경련 `인플루엔자 관련 뇌병증/뇌염`
 * 객혈 + 기도 유지 곤란·저산소혈증·혈역학적 불안정 또는 지속적 다량 출혈 `생명위협 객혈`
 * 저혈압 또는 쇼크 징후 `패혈성 쇼크` `세균성 중복 감염`
 * 중증 탈수 징후(현저한 소변량 감소, 심한 기립성 현기증, 영유아의 심한 처짐·눈물 감소 등) `중증 탈수`
@@ -103,7 +103,7 @@
 * 즉각 조치 기준에 해당하지 않으나 새로 확인된 안정 시 SpO₂ 90\~92% 또는 평소보다 의미 있는 저하 `인플루엔자 폐렴`
 * 새로 발생한 소량 객혈·혈담 `세균성 폐렴` `폐결핵`
 * 새로 발생한 심계항진 또는 경미하고 일시적인 흉통(지속·반복이나 호흡곤란 동반 없음) `심근염` `부정맥`
-* <mark style="background-color:red;">위험한 행동 없이 일시적 환각·이상 행동을 보였으나 현재 의식·반응이 정상인 소아</mark> `인플루엔자 관련 뇌병증/뇌염` `약물 관련 신경정신계 이상반응`
+* 위험한 행동 없이 일시적 환각·이상 행동을 보였으나 현재 의식·반응이 정상인 소아 `인플루엔자 관련 뇌병증/뇌염` `약물 관련 신경정신계 이상반응`
 * 지속적 구토로 경구 수분·약물 섭취 불가 `탈수`
 * 초기 호전 후 재악화·재발열, 새로 발생하거나 증가한 화농성 객담 또는 국소 수포음 `세균성 중복 감염` `세균성 폐렴`
 * 고위험군에서 증상 악화 또는 예상보다 더딘 호전 `합병증 동반 인플루엔자`
@@ -180,13 +180,13 @@
 
 #### <mark style="color:$primary;">독감 vs 감기 임상 양상</mark>
 
-<table data-search="false"><thead><tr><th width="104">증상</th><th width="260">독감 (인플루엔자)</th><th width="260">감기 (일반 상기도감염)</th></tr></thead><tbody><tr><td><strong>발열</strong></td><td>흔함, 갑작스러운 발열(고열 가능)</td><td>± (미열)</td></tr><tr><td><strong>기침</strong></td><td>흔함, 심함</td><td>흔함</td></tr><tr><td><strong>근육통</strong></td><td>흔함, <strong>심함</strong></td><td>± 경미</td></tr><tr><td><strong>두통</strong></td><td>흔함</td><td>±</td></tr><tr><td><strong>피로감</strong></td><td><strong>중증</strong>, 초기부터</td><td>± 경증</td></tr><tr><td><strong>인후통</strong></td><td>±</td><td>흔함</td></tr><tr><td><strong>코막힘</strong></td><td>±</td><td>흔함</td></tr><tr><td><strong>재채기</strong></td><td>±</td><td>흔함</td></tr><tr><td><strong>발병 양상</strong></td><td><strong>갑작스러움</strong> (수 시간~1일)</td><td>서서히 (1~3일)</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="104">증상</th><th width="260">독감 (인플루엔자)</th><th width="260">감기 (일반 상기도감염)</th></tr></thead><tbody><tr><td><strong>발열</strong></td><td>흔함, 갑작스러운 발열(고열 가능)</td><td>± (미열)</td></tr><tr><td><strong>기침</strong></td><td>흔함, 심함</td><td>흔함</td></tr><tr><td><strong>근육통</strong></td><td>흔함, <mark style="color:red;"><strong>심함</strong></mark></td><td>± 경미</td></tr><tr><td><strong>두통</strong></td><td>흔함</td><td>±</td></tr><tr><td><strong>피로감</strong></td><td><mark style="color:red;"><strong>중증</strong></mark>, 초기부터</td><td>± 경증</td></tr><tr><td><strong>인후통</strong></td><td>±</td><td>흔함</td></tr><tr><td><strong>코막힘</strong></td><td>±</td><td>흔함</td></tr><tr><td><strong>재채기</strong></td><td>±</td><td>흔함</td></tr><tr><td><strong>발병 양상</strong></td><td><mark style="color:red;"><strong>갑작스러움</strong></mark> (수 시간~1일)</td><td>서서히 (1~3일)</td></tr></tbody></table>
 
 * 독감은 감기보다 전신 증상이 강하며, 근육통·피로감이 호흡기 증상을 압도함
 
 #### <mark style="color:$primary;">독감 vs 세균성 폐렴 vs 코로나19 임상 양상</mark>
 
-<table data-search="false"><thead><tr><th width="150">특징</th><th>인플루엔자</th><th>세균성 폐렴</th><th>코로나19</th></tr></thead><tbody><tr><td><strong>발병 양상</strong></td><td><strong>급성</strong> (수 시간~1일)</td><td>급성~아급성 (원인균에 따라 다양)</td><td>다양 (흔히 점진적)</td></tr><tr><td><strong>발열</strong></td><td>흔함, 고열</td><td>흔함</td><td>다양</td></tr><tr><td><strong>근육통</strong></td><td><strong>심함</strong> (특징적)</td><td>경미~중등도</td><td>중등도</td></tr><tr><td><strong>피로감</strong></td><td><strong>매우 심함</strong>, 초기부터</td><td>중등도</td><td>흔함</td></tr><tr><td><strong>기침</strong></td><td>흔함 (dry)</td><td>흔함</td><td>흔함</td></tr><tr><td><strong>객담</strong></td><td>보통 없음</td><td>흔함 (화농성)</td><td>±</td></tr><tr><td><strong>호흡곤란</strong></td><td>초기에는 드묾</td><td>흔함</td><td>다양 (중증도에 따라)</td></tr><tr><td><strong>청진</strong></td><td>대개 정상</td><td>crackle, focal finding</td><td>정상~diffuse crackle</td></tr><tr><td><strong>콧물/인후통</strong></td><td>±</td><td>드묾</td><td>흔함</td></tr><tr><td><strong>후각/미각 저하</strong></td><td>드묾</td><td>없음</td><td>특징적 (초기 변이에서)</td></tr><tr><td><strong>GI 증상</strong></td><td>소아에서 흔함</td><td>드묾</td><td>비교적 흔함</td></tr><tr><td><strong>핵심 단서</strong></td><td>고열 + 심한 근육통 + 갑작스러운 발병</td><td>호흡곤란 + focal crackle + CXR 침윤</td><td>상기도 증상 + 노출력; 후각 저하</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="150">특징</th><th>인플루엔자</th><th>세균성 폐렴</th><th>코로나19</th></tr></thead><tbody><tr><td><strong>발병 양상</strong></td><td><mark style="color:red;"><strong>급성</strong></mark> (수 시간~1일)</td><td>급성~아급성 (원인균에 따라 다양)</td><td>다양 (흔히 점진적)</td></tr><tr><td><strong>발열</strong></td><td>흔함, 고열</td><td>흔함</td><td>다양</td></tr><tr><td><strong>근육통</strong></td><td><mark style="color:red;"><strong>심함</strong></mark> (특징적)</td><td>경미~중등도</td><td>중등도</td></tr><tr><td><strong>피로감</strong></td><td><mark style="color:red;"><strong>매우 심함</strong></mark>, 초기부터</td><td>중등도</td><td>흔함</td></tr><tr><td><strong>기침</strong></td><td>흔함 (dry)</td><td>흔함</td><td>흔함</td></tr><tr><td><strong>객담</strong></td><td>보통 없음</td><td>흔함 (화농성)</td><td>±</td></tr><tr><td><strong>호흡곤란</strong></td><td>초기에는 드묾</td><td>흔함</td><td>다양 (중증도에 따라)</td></tr><tr><td><strong>청진</strong></td><td>대개 정상</td><td>crackle, focal finding</td><td>정상~diffuse crackle</td></tr><tr><td><strong>콧물/인후통</strong></td><td>±</td><td>드묾</td><td>흔함</td></tr><tr><td><strong>후각/미각 저하</strong></td><td>드묾</td><td>없음</td><td>특징적 (초기 변이에서)</td></tr><tr><td><strong>GI 증상</strong></td><td>소아에서 흔함</td><td>드묾</td><td>비교적 흔함</td></tr><tr><td><strong>핵심 단서</strong></td><td>고열 + 심한 근육통 + 갑작스러운 발병</td><td>호흡곤란 + focal crackle + CXR 침윤</td><td>상기도 증상 + 노출력; 후각 저하</td></tr></tbody></table>
 
 {% hint style="warning" %}
 인플루엔자와 코로나19는 임상 양상이 크게 중복되므로 증상만으로 감별할 수 없으며, 후각·미각 저하도 현재 유행하는 변이에서는 일관된 특징이 아님. 검사 결과와 지역사회 유행 상황을 함께 판단함
@@ -296,7 +296,7 @@ flowchart TD
 * **NSAID** (필요시, 한 가지만 선택)
   * ibuprofen : 200\~400 ㎎ q6\~8h prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0131)<mark style="color:blue;">]</mark>
   * dexibuprofen : 300 ㎎ tid prn, 최대 1,200 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">애니펜</mark>](https://www.health.kr/drug/A11AEEEEE0492)<mark style="color:blue;">]</mark>
-  * 주요 금기 : 위장관 궤양·출혈 <mark style="background-color:red;">또는 그 병력</mark>, 기관지천식 또는 그 병력, 아스피린·NSAID 과민반응, 심한 신·간·심장기능 장애, 심한 고혈압·혈액 이상 등
+  * 주요 금기 : 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, 아스피린·NSAID 과민반응, 심한 신·간·심장기능 장애, 심한 고혈압·혈액 이상 등
   * 고령·탈수·신기능 저하 환자는 AKI 위험에 주의; 중증·입원 환자에게 보조 치료 목적으로 일상적으로 사용하지 않음
 * **소아** (체중별 임상 용량이며, 제품의 연령별 허가 용량과 1일 최대량을 함께 확인 ☞ [발열](../220_/011_-fever.md#antipyretics))
   * acetaminophen : 10\~15 ㎎/㎏ q4\~6h prn, 최대 5회/d 및 75 ㎎/㎏/d(1회 1 g, 1일 4 g을 넘지 않음); [세토펜현탁액](https://www.health.kr/drug/A11A0610B0025)(32 ㎎/㎖) 1회 약 0.4 ㎖/㎏
@@ -388,7 +388,7 @@ flowchart TD
 
 * **허가사항의 경고** : 타미플루는 10세 이상 소아에서 합병증·과거병력 등으로 고위험환자로 판단되는 경우가 아니면 원칙적으로 사용하지 않음 <mark style="color:$info;">\[의약품안전나라]</mark>
   * 해외 지침은 비고위험 소아·청소년에게도 선택적 투여를 허용하므로, 처방 전에 이 경고를 확인하고 이상 행동의 위험을 환자와 보호자에게 설명함
-  * <mark style="background-color:red;">투여 중 환각·이상 행동·섬망·경련 등이 나타나면 투여를 중단하고 평가함</mark>
+  * 투여 중 환각·이상 행동·섬망·경련 등이 나타나면 투여를 중단하고 평가함
 * 5\~17세 대규모 코호트에서 oseltamivir 치료군은 미치료군보다 중대한 신경정신계 사건이 적었음(관찰연구이므로 예방 효과로 해석하지 않음) <mark style="color:$info;">\[JAMA Neurol 2025]</mark>
 * 보호자 안내 : 적어도 2일간 소아·청소년을 혼자 두지 않고 창문·문 등 사고 위험을 관리함; 증상이 지속되면 관찰을 이어감
 {% endhint %}
@@ -610,7 +610,7 @@ flowchart TD
 >
 > _✽체중별 용량: ＞15\~23 ㎏ → 45 ㎎ bid. 5일 치료에 필요한 총량은 75 ㎖이므로 50 ㎖ 병은 2병 필요. 조제 후 2\~8℃에서 17일, 25℃ 이하에서 10일까지 보관 가능._\
 > _✽세토펜현탁액 7.5 ㎖ = 240 ㎎(12 ㎎/㎏). 연령별 허가 용량은 ☞_ [_발열_](../220_/011_-fever.md#antipyretics)\
-> _✽소아에서 환각·이상 행동 발생 시 <mark style="background-color:red;">투약을 중단하고 아이를 혼자 두지 않으며 즉시 주치의에게 연락하도록</mark> 보호자에게 설명<mark style="background-color:red;">(응급도는 Red Flags 참조)</mark>. **인플루엔자 해열 목적으로 18세 이하(19세 미만)에게 아스피린·살리실산 함유 제제를 사용하지 않음 (Reye 증후군).**_
+> _✽소아에서 환각·이상 행동 발생 시 투약을 중단하고 아이를 혼자 두지 않으며 즉시 주치의에게 연락하도록 보호자에게 설명(응급도는 Red Flags 참조). **인플루엔자 해열 목적으로 18세 이하(19세 미만)에게 아스피린·살리실산 함유 제제를 사용하지 않음 (Reye 증후군).**_
 
 > **처방례 4. baloxavir 단회 투여 (체중 40\~＜80 ㎏ 성인; 인플루엔자 B형 또는 단회 복용 선호)**
 >
@@ -655,9 +655,9 @@ flowchart TD
 
 * **oseltamivir** <mark style="color:blue;">\[타미플루]</mark> - 식사 중 또는 직후 복용(구역·구토 감소); 치료는 1일 2회 5일, 호전되어도 완료; 예방 목적, 신기능 저하·투석, 면역저하에서는 횟수·기간이 다름
   * 복용 누락 : 다음 복용까지 2시간을 초과하여 남아 있으면 즉시 복용, 2시간 이내이면 건너뜀; 두 배 복용 금지
-* **baloxavir** <mark style="color:blue;">\[조플루자]</mark> - 연령·체중별 용량을 1회 복용; 칼슘·철·마그네슘·아연·셀레늄 보충제, 다가 양이온 함유 제산제·완하제, 유제품·칼슘 강화 음료와 함께 복용하지 않음(일반 음식은 가능)<mark style="background-color:red;">; 현탁액은 흔들지 말고 돌려 섞어 조제 후 즉시 복용(2시간이 지나면 폐기)</mark>
-* **소아·청소년 이상 행동** - 독감 자체로도 생길 수 있어 항바이러스제 복용 여부와 관계없이 적어도 2일간 혼자 두지 않고 창문·문 등 사고 위험 관리; <mark style="background-color:red;">환각·이상 행동이 나타나면 oseltamivir를 중단하고 즉시 주치의에게 연락; 지속·반복되거나 위험한 행동 또는 의식 변화가 있으면 즉시 응급실, 일시적이고 의식·반응이 정상이면 당일 진료</mark>
-* **NSAID** <mark style="color:blue;">\[애니펜]</mark> - 발열·통증이 있을 때만 식후 복용; 다른 NSAID와 중복 금지; 소화성궤양·위장관 출혈 <mark style="background-color:red;">또는 그 병력</mark>, 기관지천식 또는 그 병력, <mark style="background-color:red;">심장질환, 고혈압,</mark> 탈수, 신기능 저하 등 제품별 금기·주의사항 확인
+* **baloxavir** <mark style="color:blue;">\[조플루자]</mark> - 연령·체중별 용량을 1회 복용; 칼슘·철·마그네슘·아연·셀레늄 보충제, 다가 양이온 함유 제산제·완하제, 유제품·칼슘 강화 음료와 함께 복용하지 않음(일반 음식은 가능); 현탁액은 흔들지 말고 돌려 섞어 조제 후 즉시 복용(2시간이 지나면 폐기)
+* **소아·청소년 이상 행동** - 독감 자체로도 생길 수 있어 항바이러스제 복용 여부와 관계없이 적어도 2일간 혼자 두지 않고 창문·문 등 사고 위험 관리; 환각·이상 행동이 나타나면 oseltamivir를 중단하고 즉시 주치의에게 연락; 지속·반복되거나 위험한 행동 또는 의식 변화가 있으면 즉시 응급실, 일시적이고 의식·반응이 정상이면 당일 진료
+* **NSAID** <mark style="color:blue;">\[애니펜]</mark> - 발열·통증이 있을 때만 식후 복용; 다른 NSAID와 중복 금지; 소화성궤양·위장관 출혈 또는 그 병력, 기관지천식 또는 그 병력, 심장질환, 고혈압, 탈수, 신기능 저하 등 제품별 금기·주의사항 확인
 * **acetaminophen** <mark style="color:blue;">\[타이레놀]</mark>·<mark style="color:blue;">\[세토펜현탁액]</mark> - 필요시 복용; 감기약과 동일 성분 중복 금지
   * 주요 금기 : 소화성궤양, 심한 간·콩팥·심장 기능 저하, 심한 혈액 이상, 아스피린 천식 또는 그 병력, 삼환계 항우울제·바르비탈계 약물 복용
   * 술을 마신 상태에서는 복용하지 않고 복용 중에도 음주를 피함; 매일 3잔 이상 음주자는 복용 전 상의
@@ -666,7 +666,7 @@ flowchart TD
 * **dihydrocodeine 복합제** <mark style="color:blue;">\[코데닝]</mark> - 기침이 수면·일상을 방해할 때만 단기간 복용; 졸림·변비, 음주·운전 금지; 다른 감기약·항히스타민제·진정제와 병용 금지; 숨이 느려지거나 깨우기 어려우면 즉시 응급 진료
 * **등교·출근** - 해열제 없이 정상 체온이 된 뒤 최소 24시간, 해열제를 복용했다면 마지막 복용 후 48시간 동안 발열이 없고 증상이 나아질 때까지 제한; 복귀 후에도 고위험군과의 근접 접촉 주의
 * **재진 기준**
-  * 안정 시 호흡곤란 또는 심한 호흡곤란, 지속·반복되는 흉부 압박감·흉통, 의식 변화·경련·다량 객혈 또는 중증 탈수는 즉시 응급실; <mark style="background-color:red;">소아의 지속·반복되는 환각·이상 행동이나 위험한 이상 행동도 즉시 응급실</mark>
+  * 안정 시 호흡곤란 또는 심한 호흡곤란, 지속·반복되는 흉부 압박감·흉통, 의식 변화·경련·다량 객혈 또는 중증 탈수는 즉시 응급실; 소아의 지속·반복되는 환각·이상 행동이나 위험한 이상 행동도 즉시 응급실
   * 지속적 구토로 수분·약물 섭취 불가, 심한 근육통·근력 저하, 진한 소변 또는 소아의 보행 거부, 새로 생긴 소량 객혈·혈담은 당일 진료
   * 항바이러스제 투여 48\~72시간 후에도 호전이 없으면 재평가(폐렴·세균성 중복 감염·탈수 등); 그전에 악화하거나 호전 후 재악화하면 기다리지 않고 재평가(응급도는 Red Flags에 따름)
   * 회복 중 새로운 흉통·호흡곤란·심계항진·실신·운동능력 저하는 심근염 평가 고려(ECG + troponin); 심근염이 배제될 때까지 운동 제한
@@ -704,8 +704,8 @@ flowchart TD
   * 신속항원검사의 민감도·특이도, 검체 채취 시기, 유행률에 따른 양성·음성예측도 및 음성 결과 해석
 * CDC. [Overview of Influenza Testing Methods](https://www.cdc.gov/flu/hcp/testing-methods/)
   * 분자검사 성능과 바이러스 RNA 검출 결과 해석
-* <mark style="background-color:red;">CDC.</mark> [<mark style="background-color:red;">Interim Clinical Considerations for the Use of Seasonal Influenza Vaccines in the United States</mark>](https://www.cdc.gov/flu/hcp/vax-summary/seasonal-influenza-vaccines.html)<mark style="background-color:red;">. 2026.9.1</mark>
-  * <mark style="background-color:red;">약독화 생백신 접종 전후 항바이러스제 투여 간격과 재접종</mark>
+* CDC. [Interim Clinical Considerations for the Use of Seasonal Influenza Vaccines in the United States](https://www.cdc.gov/flu/hcp/vax-summary/seasonal-influenza-vaccines.html). 2026.9.1
+  * 약독화 생백신 접종 전후 항바이러스제 투여 간격과 재접종
 * CDC. [Infection Prevention and Control Strategies for Seasonal Influenza in Healthcare Settings](https://www.cdc.gov/flu/hcp/infection-control/healthcare-settings.html). 2026
   * 의료기관 비말주의 기간과 병실 출입 시 마스크 착용
 * Gulati M, et al. [2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain](https://www.jacc.org/doi/10.1016/j.jacc.2021.07.053). J Am Coll Cardiol 2021;78(22):e187-e285
@@ -755,7 +755,7 @@ flowchart TD
   * 당뇨병·심장병·폐 질환·면역저하 등 만성 질환자
   * 심근경색·뇌졸중 등 심혈관·신경계 질환이 있는 분
   * 증상이 심하거나 빠르게 나빠지는 경우
-* 항바이러스제는 <mark style="background-color:red;">가능한 한 빨리, 특히</mark> **증상 발생 후 48시간 이내**에 <mark style="background-color:red;">복용을 시작할 때 효과가 큽니다. 다만</mark> 위에 해당하는 분은 48시간이 지났더라도 치료가 도움이 될 수 있으므로 바로 진료받으십시오.
+* 항바이러스제는 가능한 한 빨리, 특히 **증상 발생 후 48시간 이내**에 복용을 시작할 때 효과가 큽니다. 다만 위에 해당하는 분은 48시간이 지났더라도 치료가 도움이 될 수 있으므로 바로 진료받으십시오.
 
 #### <mark style="color:$primary;">항바이러스제는 이렇게 복용하세요</mark>
 
@@ -766,14 +766,14 @@ flowchart TD
   * 물약(현탁액)은 먹기 전에 흔드십시오. 냉장고에서 17일, 25℃ 이하 실온에서 10일까지만 보관할 수 있습니다.
 * **조플루자**
   * 처방된 용량을 한 번만 복용합니다.
-  * <mark style="background-color:red;">물약(현탁액)은 타미플루와 달리 흔들지 말고 돌려 섞은 뒤 바로 먹이십시오. 약을 만든 후 2시간이 지나면 남은 약을 버리고, 보관했다가 다시 먹이지 마십시오.</mark>
+  * 물약(현탁액)은 타미플루와 달리 흔들지 말고 돌려 섞은 뒤 바로 먹이십시오. 약을 만든 후 2시간이 지나면 남은 약을 버리고, 보관했다가 다시 먹이지 마십시오.
   * 칼슘·철·마그네슘·아연·셀레늄 보충제, 제산제·변비약, 유제품·칼슘 강화 음료와 함께 먹지 마십시오. 일반 음식과는 함께 먹을 수 있습니다.
   * 임신 중이거나 수유 중이면 처방받기 전에 주치의에게 알리십시오.
 
 #### <mark style="color:$primary;">어린이·청소년은 혼자 두지 마세요</mark>
 
 * 독감에 걸리면 약을 먹지 않아도 환각이나 이상 행동이 나타날 수 있습니다. 타미플루가 원인이라고 확정된 것은 아닙니다.
-* <mark style="background-color:red;">타미플루 등 오셀타미비르 성분의 약을 복용하는 중 환각이나 이상 행동이 나타나면 복용을 중단하고 즉시 주치의에게 연락하십시오.</mark>
+* 타미플루 등 오셀타미비르 성분의 약을 복용하는 중 환각이나 이상 행동이 나타나면 복용을 중단하고 즉시 주치의에게 연락하십시오.
 * 항바이러스제 복용 여부와 관계없이 적어도 2일간은 혼자 있지 않게 하고, 창문과 문 주변의 사고를 막아 주십시오. 증상이 계속되면 더 지켜보십시오.
 
 #### <mark style="color:$primary;">학교와 직장에는 언제 갈 수 있나요?</mark>
