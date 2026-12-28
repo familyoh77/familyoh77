@@ -138,7 +138,7 @@
   * 치료에 반응하지 않을 때
   * 인플루엔자 관련 합병증이 의심될 때
 * 검사법 선택 : 검사가 필요한 비중증 의심 환자는 분자검사 또는 디지털 판독 신속항원검사, 입원·중증 의심 환자는 신속 분자검사 또는 RT-PCR 우선 <mark style="color:$info;">\[WHO 2024]</mark>
-* 코로나19·인플루엔자 동시 유행기에는 임상 양상과 지역 유행 상황에 따라 콤보 신속항원검사(코로나19 + 인플루엔자 A/B)를 고려 (☞ [<mark style="background-color:red;">코로나19</mark>](070_1_-covid-19.md))
+* 코로나19·인플루엔자 동시 유행기에는 임상 양상과 지역 유행 상황에 따라 콤보 신속항원검사(코로나19 + 인플루엔자 A/B)를 고려
   * 소아·고령자에서는 RSV와의 감별도 고려(multiplex PCR 선택 가능)
   * 한쪽 검사가 양성이어도 동시 감염을 배제하지 않음
   * 두 감염이 모두 확진되고 각각 치료 적응증을 충족하면 항바이러스 치료를 함께 고려하고, 허가·급여 조건과 약물상호작용을 확인함 <mark style="color:$info;">\[CDC]</mark>
@@ -241,15 +241,16 @@ flowchart TD
 
 1. **즉시 투여 권장**
    * 입원, 중증(severe)·진행성 경과 → 임상적으로 인플루엔자가 의심되면 RAT가 음성이거나 검사 결과가 나오기 전이라도 oseltamivir 시작; 발병 48시간 초과여도 치료
-     * 호흡·순환 보조 치료가 필요한 위중(critically ill) 환자는 권고가 재검토 중이므로 감염내과·중환자의학과와 개별 결정 (☞ 아래 「Oseltamivir」의 REMAP-CAP)
+     * 호흡·순환 보조 치료가 필요한 위중(critically ill) 환자는 감염내과·중환자의학과와 개별 결정 <mark style="background-color:red;">- 무작위시험에서 생존 이득이 없고 위해 가능성이 제시되어 권고가 재검토 중임</mark> <mark style="color:$info;">\[Lancet 2026]</mark>
+       * <mark style="background-color:red;">외래 환자와 위중하지 않은 입원 환자에 대한 권고는 바뀌지 않음</mark> <mark style="color:$info;">\[CDC]</mark>
    * 고위험군 외래 환자 (≥65세, ＜5세, 임신부, 면역저하, 만성 질환 등) → 검사 결과를 기다리지 않고 가능한 한 빨리 시작; 발병 48시간 초과여도 고려 가능
-     * AAP는 <mark style="background-color:red;">＜5세와</mark> 고위험 소아에서 증상 기간과 관계없이 치료를 권고함 <mark style="color:$info;">\[AAP 2026]</mark>
+     * AAP는 ＜5세와 고위험 소아에서 증상 기간과 관계없이 치료를 권고함 <mark style="color:$info;">\[AAP 2026]</mark>
 2. **선택적 투여 가능**
    * 비고위험군 + 증상 발생 48시간 이내 + 증상이 뚜렷하거나 환자 선호 높음\
      → shared decision; 질병 기간 약 1일 단축
    * 가족 중 생후 ＜6개월 영아나 고위험자가 있는 소아\
      → 발병 48시간을 초과해도 oseltamivir 고려 <mark style="color:$info;">\[AAP 2026]</mark>
-   * 10세 이상 소아는 oseltamivir 허가사항의 경고를 확인(☞ <mark style="background-color:red;">아래 「Oseltamivir」</mark>)
+   * 10세 이상 소아는 oseltamivir 허가사항의 경고를 확인(☞ 아래 「Oseltamivir」)
 3. **일반적으로 투여하지 않음**
    * 비고위험군 + 합병증 없는 경증(mild) + 증상 발생 ＞48시간 또는 회복 단계\
      → 대증 치료 중심(위 2번의 동거 소아는 예외)
@@ -266,7 +267,7 @@ flowchart TD
 * 비중증 고위험 외래 환자 : CDC·IDSA·AAP는 oseltamivir를 포함한 조기 항바이러스제 치료를 권고하나, WHO 2024는 oseltamivir를 권고하지 않고 baloxavir를 조건부로 권고함
   * WHO 권고의 근거 : oseltamivir는 고위험군 입원을 거의 줄이지 못했고, baloxavir는 입원 감소 가능성이 제시됨(근거 확실성 낮음) <mark style="color:$info;">\[JAMA Intern Med 2025]</mark>
 * 비고위험군 : CDC 등은 발병 48시간 이내 선택적 치료를 허용하나, WHO 2024는 항바이러스제를 권고하지 않음
-* 중증·입원 환자 : 네 지침 모두 oseltamivir를 우선함(위중 환자는 아래 「Oseltamivir」의 REMAP-CAP 참조)
+* 중증·입원 환자 : 네 지침 모두 oseltamivir를 우선함(<mark style="background-color:red;">위중 환자는 위 투여 기준 참조</mark>)
 * 실제 처방은 허가·급여기준, 환자 위험도, 임신 여부, 중증도를 함께 고려하여 결정함
 {% endhint %}
 
@@ -284,19 +285,19 @@ flowchart TD
 
 ### <mark style="color:orange;">대증 치료</mark>
 
-* <mark style="background-color:red;">별도 표시가 없으면 성인 용량이며, 불편한 증상에만 단기간 사용</mark>
+* 별도 표시가 없으면 성인 용량이며, 불편한 증상에만 단기간 사용
 
 **발열·근육통·두통**
 
 * **acetaminophen** (1차) : 500\~1,000 ㎎ q6h prn, 최대 4 g/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>
-  * 금기 : 소화성궤양, 심한 간·신장애, <mark style="background-color:red;">아스피린</mark> 천식 또는 그 병력, TCA·바르비탈계 약물 복용, 알코올을 복용한 사람 등 (☞ [<mark style="background-color:red;">통증</mark>](../220_/001_-pain.md))
+  * 금기 : 소화성궤양, 심한 간·신장애, 아스피린 천식 또는 그 병력, TCA·바르비탈계 약물 복용, 알코올을 복용한 사람 등 (☞ [통증](../220_/001_-pain.md))
   * 금기가 없는 고령·쇠약·저체중·간질환 환자는 감량
 * **NSAID** (필요시, 한 가지만 선택)
   * ibuprofen : 200\~400 ㎎ q6\~8h prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0131)<mark style="color:blue;">]</mark>
   * dexibuprofen : 300 ㎎ tid prn, 최대 1,200 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">애니펜</mark>](https://www.health.kr/drug/A11AEEEEE0492)<mark style="color:blue;">]</mark>
-  * 금기 : 위장관 궤양·출혈, 기관지천식 또는 그 병력, <mark style="background-color:red;">아스피린</mark>·NSAID 과민반응, 심한 신·간·심장기능 장애 등
+  * 금기 : 위장관 궤양·출혈, 기관지천식 또는 그 병력, 아스피린·NSAID 과민반응, 심한 신·간·심장기능 장애 등
   * 고령·탈수·신기능 저하 환자는 AKI 위험에 주의; 중증·입원 환자에게 보조 치료 목적으로 일상적으로 사용하지 않음
-* **소아** (연령별 허가 용량 ☞ [<mark style="background-color:red;">발열</mark>](../220_/011_-fever.md#antipyretics))
+* **소아** (연령별 허가 용량 ☞ [발열](../220_/011_-fever.md#antipyretics))
   * acetaminophen : 10\~15 ㎎/㎏ q4\~6h prn, 최대 5회/d 및 75 ㎎/㎏/d(1회 1 g, 1일 4 g을 넘지 않음); [세토펜현탁액](https://www.health.kr/drug/A11A0610B0025)(32 ㎎/㎖) 1회 약 0.4 ㎖/㎏
   * ibuprofen (생후 ≥6개월) : 5\~10 ㎎/㎏ q6\~8h prn, 최대 40 ㎎/㎏/d(1회 400 ㎎을 넘지 않음); [어린이부루펜시럽](https://www.health.kr/drug/2019101800001)(20 ㎎/㎖) 1회 0.25\~0.5 ㎖/㎏; 탈수가 있으면 피함
 * **아스피린·살리실산 함유 제제** : 18세 이하(19세 미만)에게 해열 목적으로 사용하지 않음(Reye 증후군)
@@ -304,7 +305,7 @@ flowchart TD
 
 **기침**
 
-* 진해제는 효과가 제한적이며, 증상에 따라 1종만 단기간 사용 (☞ [<mark style="background-color:red;">감기</mark>](060_-common-cold.md#antitussive))
+* 진해제는 효과가 제한적이며, 증상에 따라 1종만 단기간 사용 (☞ [감기](060_-common-cold.md#antitussive))
 * **levodropropizine** : 60 ㎎ tid, 최소 6시간 간격 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">드로피진</mark>](https://www.health.kr/drug/A11APPPPP1126)<mark style="color:blue;">]</mark>; 급·만성기관지염 외에는 허가 외 사용(보험주의)
   * 금기 : 기관지 점액 분비 증가, 점액섬모기능 이상, 중증 간장애 등
 * **dextromethorphan 복합제** : 1회 20 ㎖ tid\~qid, 식후 및 취침 시 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">코푸시럽에스</mark>](https://www.health.kr/drug/A11A0450A0177)<mark style="color:blue;">]</mark>
@@ -380,15 +381,6 @@ flowchart TD
   * 중증·장기 경과 또는 면역저하 환자 : 임상 경과와 필요시 하기도 검체 RT-PCR 결과를 바탕으로 치료기간을 개별 결정
   * 고용량 투여는 권고하지 않음
 * 부작용 : 구역, 구토 (식사와 함께 복용 시 감소)
-
-{% hint style="warning" %}
-**위중(critically ill) 환자의 oseltamivir - REMAP-CAP** <mark style="color:$info;">\[Lancet 2026]</mark>
-
-* 호흡 또는 순환 보조 치료(기계환기, 승압제 등)를 받는 12세 이상 인플루엔자 환자 442명의 공개 무작위시험. 90일 사망률은 oseltamivir 5일 20%, 10일 19%, 항바이러스제 미투여 14%로, 생존 이득이 없었고 위해 신호가 관찰됨
-* 해석의 제한 : 증상 시작 후 중앙값 5일에 배정, 군 간 침습적 환기 비율의 차이, 작은 대조군(124명)
-  * 위해의 인과관계가 확립된 것은 아니며, 대상의 99% 이상이 성인이어서 위중 소아에 대한 근거는 부족함
-* CDC는 외래 환자, 위중하지 않은 입원 성인, 입원 소아에 대한 권고를 바꾸지 않았으며, 위중 환자에 대한 권고는 검토 중임 <mark style="color:$info;">\[CDC]</mark>
-{% endhint %}
 
 {% hint style="info" %}
 **신경정신계 이상** : 인플루엔자 자체로도, 항바이러스제 치료 중에도 환각·이상 행동·경련 등이 발생할 수 있으며, oseltamivir와의 인과관계는 확립되지 않음. 투약 여부와 관계없이 소아·청소년을 관찰하고 뇌병증/뇌염을 감별함
@@ -703,9 +695,7 @@ flowchart TD
 * Ison MG, et al. [Early treatment with baloxavir marboxil in high-risk adolescent and adult outpatients with uncomplicated influenza (CAPSTONE-2)](https://doi.org/10.1016/S1473-3099\(20\)30004-9). Lancet Infect Dis 2020;20(10):1204-1214
   * 고위험 외래 환자에서 baloxavir와 oseltamivir 비교
 * Monto AS, et al. [Efficacy of Baloxavir Treatment in Preventing Transmission of Influenza](https://doi.org/10.1056/NEJMoa2413156). N Engl J Med 2025;392(16):1582-1593
-  * CENTERSTONE; 가정 내 검사 확인 전파 감소와 연구의 한계
-* Lauring AS, et al. [Whole Genome Sequencing of Influenza Virus Transmission Pairs Confirms the Efficacy of Baloxavir in Reducing Household Transmission](https://doi.org/10.1093/cid/ciag489). Clin Infect Dis 2026;83(5):e1043-e1050
-  * CENTERSTONE의 유전체 기반 탐색적 사후 분석
+  * <mark style="background-color:red;">baloxavir의 가정 내 전파 감소 효과(CENTERSTONE)</mark>
 * Antoon JW, et al. [Influenza With and Without Oseltamivir Treatment and Neuropsychiatric Events Among Children and Adolescents](https://doi.org/10.1001/jamaneurol.2025.1995). JAMA Neurol 2025;82(10):1013-1021
   * 인플루엔자 및 oseltamivir 치료와 중대한 신경정신계 사건의 연관성을 분석한 코호트
 * CDC. [Rapid Influenza Diagnostic Tests](https://www.cdc.gov/flu/hcp/testing-methods/clinician_guidance_ridt.html)
