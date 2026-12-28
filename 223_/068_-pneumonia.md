@@ -203,8 +203,8 @@
 ```mermaid
 flowchart TD
     A["외래 성인 CAP 의심"] --> B["Red Flags의 즉각 조치 <br/>항목에 해당?"]
-    B -- "예" --> C1["즉각 조치"]
     B -- "아니오" --> R["CRB-65 외의 <br/>당일 평가 항목에 해당?"]
+    B -- "예" --> C1["즉각 조치"]
     R -- "예" --> C4["당일 평가 <br/>(필요시 병원 의뢰)"]
     R -- "아니오" --> S["CRB-65 점수?"]
     S -- "≥2점" --> C2["당일 병원 평가 <br/>(3~4점은 긴급)"]
@@ -417,7 +417,7 @@ flowchart TD
     P -- "투여" --> B["임상 반응?"]
     Q -- "호전" --> R["항생제 없이 <br/>경과 관찰 지속"]
     Q -- "호전 없음/악화" --> J1["즉시 재평가<br/>(알고리듬 3)"]
-    B -- "명확한 호전<br/>(해열, 증상 개선)" --> D["임상 안정 기준과<br/>최소 치료 기간 충족?"]
+    B -- "명확한 호전<br/>(해열, 증상 개선)" --> D["임상 안정 기준과<br/>최소 치료 기간 <br/>충족?"]
     B -- "부분 호전<br/>임상적으로는 안정" --> G["복약 순응도·흡수 확인<br/>24~48시간 면밀히 추적<br/>(호전 없으면 알고리듬 3)"]
     B -- "호전 없음/악화" --> J2["즉시 재평가<br/>(알고리듬 3)"]
     D -- "예" --> E["항생제 중단 고려"]
@@ -448,7 +448,7 @@ flowchart TD
     X -- "아니오" --> K["산소화·CXR/POCUS<br/>필요시 CT·배양"]
     K --> L["원인 재평가"]
     L -- "흉막 삼출·<br/>농흉·폐농양" --> M["병원 평가,<br/>합병증별 치료<br/>(필요시 배액)"]
-    L -- "원인 불명·<br/>불안정" --> W["병원 평가·의뢰"]
+    L -- "원인 불명·<br/>불안정" --> W["병원 평가·<br/>의뢰"]
     L -- "진단 오류 가능" --> N["폐색전증, 심부전, <br/>결핵, 악성 종양 등 <br/>감별"]
     L -- "합병증이나 <br/>다른 진단 <br/>소견 없음" --> P["세균 감염 가능성과<br/>항생제 투여 여부?"]
     P -- "투여 중, <br/>세균 감염 여전히 의심<br/>(내성·흡수·용량 문제)" --> O["검사 결과와 <br/>위험인자에 따라<br/>표적 조정 또는 <br/>입원 치료"]
@@ -654,18 +654,18 @@ flowchart TD
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
 * **항생제 공통** - 처방 전 항생제 알레르기 병력 확인; 처방 용량·기간 준수, 임의 중단·연장 금지
-* **amoxicillin** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">파목신</mark>](https://www.health.kr/drug/A11A0570A0284)<mark style="color:blue;">]</mark> - 식후 복용하면 위장 자극 감소; 설사가 심하거나 피가 섞이면 즉시 연락
-* **amoxicillin/clavulanate** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오구멘틴</mark>](https://www.health.kr/drug/A11A1130A0289)<mark style="color:blue;">]</mark> - 식사 시작 시 복용(위장 자극 감소); 설사가 심하거나 피가 섞이면 즉시 연락
-* **doxycycline** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark> - 신부전·중증 간기능 이상·중증 근무력증 및 레티노이드 복용 여부 확인(금기); 물 200 ㎖ 이상으로 복용하고 30분간 눕지 않음(식도 자극 방지); 제산제·철분제와 간격을 두고 복용; 광과민 주의
+* **amoxicillin** <mark style="color:blue;">\[파목신]</mark> - 식후 복용하면 위장 자극 감소; 설사가 심하거나 피가 섞이면 즉시 연락
+* **amoxicillin/clavulanate** <mark style="color:blue;">\[오구멘틴]</mark> - 식사 시작 시 복용(위장 자극 감소); 설사가 심하거나 피가 섞이면 즉시 연락
+* **doxycycline** <mark style="color:blue;">\[모노신]</mark> - 신부전·중증 간기능 이상·중증 근무력증 및 레티노이드 복용 여부 확인(금기); 물 200 ㎖ 이상으로 복용하고 30분간 눕지 않음(식도 자극 방지); 제산제·철분제와 간격을 두고 복용; 광과민 주의
 * **fluoroquinolone** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">크라비트</mark>](https://www.health.kr/drug/A11AOOOOO7621)<mark style="color:blue;">]</mark>·<mark style="color:blue;">\[</mark>[<mark style="color:blue;">아벨록스</mark>](https://www.health.kr/drug/A11AGGGGA2033)<mark style="color:blue;">]</mark>·<mark style="color:blue;">\[</mark>[<mark style="color:blue;">팩티브</mark>](https://www.health.kr/drug/A11AKKKKK0502)<mark style="color:blue;">]</mark> - 중증 근무력증 병력·DUR 병용 금기 확인; 당뇨병 약 복용자는 혈당 이상 주의
   * levofloxacin 750 ㎎ qd 요법에서는 크라비트 500 ㎎과 250 ㎎을 하루 한 번 함께 복용
   * 제산제·철분제 등과의 간격 : 크라비트는 전후 2시간, 아벨록스는 4시간 전 또는 8시간 후, 팩티브는 전후 3시간
   * 힘줄 통증·말초 감각 이상·심한 신경계 증상은 중단하고 즉시 상담; 갑작스러운 심한 가슴·등·복부 통증은 즉시 응급실
-* **macrolide** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지스로맥스</mark>](https://www.health.kr/drug/A11AGGGGA5794)<mark style="color:blue;">]</mark>·<mark style="color:blue;">\[</mark>[<mark style="color:blue;">클래리시드</mark>](https://www.health.kr/drug/A11ABBBBB1594)<mark style="color:blue;">]</mark> - 심장질환·QT 연장 위험 및 병용약 확인; 지스로맥스는 domperidone·haloperidol 병용 금기, 에르고트 제제와 병용하지 않음; 두근거림·심한 어지럼은 즉시 진료, 실신은 즉시 응급실
+* **macrolide** <mark style="color:blue;">\[지스로리스]</mark>·<mark style="color:blue;">\[</mark>[<mark style="color:blue;">클래리시드</mark>](https://www.health.kr/drug/A11ABBBBB1594)<mark style="color:blue;">]</mark> - 심장질환·QT 연장 위험 및 병용약 확인; 지스로맥스는 domperidone·haloperidol 병용 금기, 에르고트 제제와 병용하지 않음; 두근거림·심한 어지럼은 즉시 진료, 실신은 즉시 응급실
   * 클래리시드 금기 : QT 연장·심실성 부정맥 병력, 저칼륨혈증·저마그네슘혈증, 중증 간장애
   * 클래리시드 병용 금기 : simvastatin, lovastatin, domperidone, ticagrelor, ivabradine, colchicine, 에르고트 제제 등
-* **NSAID** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0131)<mark style="color:blue;">]</mark> - 발열·통증이 있을 때만 식후 복용; 다른 NSAID와 중복 금지; 소화성궤양·위장관 출혈 또는 그 병력, 기관지천식 또는 그 병력, 탈수, 신기능 저하 확인
-* **acetaminophen** <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark> - 필요시 복용; 감기약과 동일 성분 중복 금지; 술을 마신 상태에서는 복용하지 않고 복용 중에도 음주를 피함; 매일 3잔 이상 음주자는 복용 전 상의
+* **NSAID** <mark style="color:blue;">\[부루펜]</mark> - 발열·통증이 있을 때만 식후 복용; 다른 NSAID와 중복 금지; 소화성궤양·위장관 출혈 또는 그 병력, 기관지천식 또는 그 병력, 탈수, 신기능 저하 확인
+* **acetaminophen** <mark style="color:blue;">\[타이레놀]</mark> - 필요시 복용; 감기약과 동일 성분 중복 금지; 술을 마신 상태에서는 복용하지 않고 복용 중에도 음주를 피함; 매일 3잔 이상 음주자는 복용 전 상의
   * 이 약에 대한 과민증, 소화성궤양, 심한 간·신장·심장기능저하, 심한 혈액이상, aspirin 천식 또는 그 병력, 삼환계 항우울제(에트라빌 등)·바르비탈계 복용은 금기이므로 복용 전 확인
 * **dihydrocodeine 복합제** <mark style="color:blue;">\[코푸시럽]</mark>·<mark style="color:blue;">\[코데닝]</mark> - 기침이 수면을 방해할 때만 단기간 복용; 졸림·변비, 음주·운전 금지; 다른 감기약·항히스타민제·진정제와 병용 금지; 숨이 느려지거나 깨우기 어려우면 즉시 응급 진료
 * **수분·휴식** - 심부전·신질환 등 수분 제한 사유가 없으면 탈수되지 않게 섭취
