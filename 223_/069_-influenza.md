@@ -138,7 +138,7 @@
   * 치료에 반응하지 않을 때
   * 인플루엔자 관련 합병증이 의심될 때
 * 검사법 선택 : 검사가 필요한 비중증 의심 환자는 분자검사 또는 디지털 판독 신속항원검사, 입원·중증 의심 환자는 신속 분자검사 또는 RT-PCR 우선 <mark style="color:$info;">\[WHO 2024]</mark>
-* 코로나19·인플루엔자 동시 유행기에는 임상 양상과 지역 유행 상황에 따라 콤보 신속항원검사(코로나19 + 인플루엔자 A/B)를 고려
+* 코로나19·인플루엔자 동시 유행기에는 임상 양상과 지역 유행 상황에 따라 콤보 신속항원검사(코로나19 + 인플루엔자 A/B)를 고려 (☞ [<mark style="background-color:red;">코로나19</mark>](070_1_-covid-19.md))
   * 소아·고령자에서는 RSV와의 감별도 고려(multiplex PCR 선택 가능)
   * 한쪽 검사가 양성이어도 동시 감염을 배제하지 않음
   * 두 감염이 모두 확진되고 각각 치료 적응증을 충족하면 항바이러스 치료를 함께 고려하고, 허가·급여 조건과 약물상호작용을 확인함 <mark style="color:$info;">\[CDC]</mark>
@@ -164,7 +164,6 @@
 #### <mark style="color:$primary;">기타 검사</mark>
 
 * RT-PCR(다중 호흡기 바이러스 PCR 포함) : 비인두 또는 제품별 적합 검체 사용
-  * 매우 높은 민감도·특이도, 검사법에 따라 약 45분\~수 시간 후 판정
   * 분자검사 지속 양성만으로 감염성 바이러스가 존재하거나 바이러스 증식이 계속된다고 판단하지 않음 <mark style="color:$info;">\[CDC]</mark>
 * 직간접 면역형광법 : 수 시간 후 판정
 * 바이러스 배양 : 수일 후 판정; 역학 연구·항바이러스제 내성 연구에 이용
@@ -186,7 +185,7 @@
 
 #### <mark style="color:$primary;">독감 vs 세균성 폐렴 vs 코로나19 임상 양상</mark>
 
-<table data-search="false"><thead><tr><th width="150">특징</th><th>인플루엔자</th><th>세균성 폐렴</th><th>코로나19</th></tr></thead><tbody><tr><td><strong>발병 양상</strong></td><td><strong>급성</strong> (수 시간~1일)</td><td>급성~아급성 (원인균에 따라 다양)</td><td>다양 (흔히 점진적)</td></tr><tr><td><strong>발열</strong></td><td>흔함, 고열</td><td>흔함</td><td>다양</td></tr><tr><td><strong>근육통</strong></td><td><strong>심함</strong> (특징적)</td><td>경미~중등도</td><td>중등도</td></tr><tr><td><strong>피로감</strong></td><td><strong>매우 심함</strong>, 초기부터</td><td>중등도</td><td>흔함</td></tr><tr><td><strong>기침</strong></td><td>흔함 (dry)</td><td>흔함</td><td>흔함</td></tr><tr><td><strong>객담</strong></td><td>보통 없음</td><td>흔함 (화농성)</td><td>±</td></tr><tr><td><strong>호흡곤란</strong></td><td>초기에는 드묾</td><td>흔함</td><td><mark style="background-color:red;">다양 (중증도에 따라)</mark></td></tr><tr><td><strong>청진</strong></td><td>대개 정상</td><td>crackle, focal finding</td><td>정상~diffuse crackle</td></tr><tr><td><strong>콧물/인후통</strong></td><td>±</td><td>드묾</td><td>흔함</td></tr><tr><td><strong>후각/미각 저하</strong></td><td>드묾</td><td>없음</td><td>특징적 (초기 변이에서)</td></tr><tr><td><strong>GI 증상</strong></td><td>소아에서 흔함</td><td>드묾</td><td>비교적 흔함</td></tr><tr><td><strong>핵심 단서</strong></td><td>고열 + 심한 근육통 + 갑작스러운 발병</td><td>호흡곤란 + focal crackle + CXR 침윤</td><td>상기도 증상 + 노출력; 후각 저하</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="150">특징</th><th>인플루엔자</th><th>세균성 폐렴</th><th>코로나19</th></tr></thead><tbody><tr><td><strong>발병 양상</strong></td><td><strong>급성</strong> (수 시간~1일)</td><td>급성~아급성 (원인균에 따라 다양)</td><td>다양 (흔히 점진적)</td></tr><tr><td><strong>발열</strong></td><td>흔함, 고열</td><td>흔함</td><td>다양</td></tr><tr><td><strong>근육통</strong></td><td><strong>심함</strong> (특징적)</td><td>경미~중등도</td><td>중등도</td></tr><tr><td><strong>피로감</strong></td><td><strong>매우 심함</strong>, 초기부터</td><td>중등도</td><td>흔함</td></tr><tr><td><strong>기침</strong></td><td>흔함 (dry)</td><td>흔함</td><td>흔함</td></tr><tr><td><strong>객담</strong></td><td>보통 없음</td><td>흔함 (화농성)</td><td>±</td></tr><tr><td><strong>호흡곤란</strong></td><td>초기에는 드묾</td><td>흔함</td><td>다양 (중증도에 따라)</td></tr><tr><td><strong>청진</strong></td><td>대개 정상</td><td>crackle, focal finding</td><td>정상~diffuse crackle</td></tr><tr><td><strong>콧물/인후통</strong></td><td>±</td><td>드묾</td><td>흔함</td></tr><tr><td><strong>후각/미각 저하</strong></td><td>드묾</td><td>없음</td><td>특징적 (초기 변이에서)</td></tr><tr><td><strong>GI 증상</strong></td><td>소아에서 흔함</td><td>드묾</td><td>비교적 흔함</td></tr><tr><td><strong>핵심 단서</strong></td><td>고열 + 심한 근육통 + 갑작스러운 발병</td><td>호흡곤란 + focal crackle + CXR 침윤</td><td>상기도 증상 + 노출력; 후각 저하</td></tr></tbody></table>
 
 {% hint style="warning" %}
 인플루엔자와 코로나19는 임상 양상이 크게 중복되므로 증상만으로 감별할 수 없으며, 후각·미각 저하도 현재 유행하는 변이에서는 일관된 특징이 아님. 검사 결과와 지역사회 유행 상황을 함께 판단함
@@ -244,13 +243,13 @@ flowchart TD
    * 입원, 중증(severe)·진행성 경과 → 임상적으로 인플루엔자가 의심되면 RAT가 음성이거나 검사 결과가 나오기 전이라도 oseltamivir 시작; 발병 48시간 초과여도 치료
      * 호흡·순환 보조 치료가 필요한 위중(critically ill) 환자는 권고가 재검토 중이므로 감염내과·중환자의학과와 개별 결정 (☞ 아래 「Oseltamivir」의 REMAP-CAP)
    * 고위험군 외래 환자 (≥65세, ＜5세, 임신부, 면역저하, 만성 질환 등) → 검사 결과를 기다리지 않고 가능한 한 빨리 시작; 발병 48시간 초과여도 고려 가능
-     * AAP는 ＜5세과 고위험 소아에서 증상 기간과 관계없이 치료를 권고함 <mark style="color:$info;">\[AAP 2026]</mark>
+     * AAP는 <mark style="background-color:red;">＜5세와</mark> 고위험 소아에서 증상 기간과 관계없이 치료를 권고함 <mark style="color:$info;">\[AAP 2026]</mark>
 2. **선택적 투여 가능**&#x20;
    * 비고위험군 + 증상 발생 48시간 이내 + 증상이 뚜렷하거나 환자 선호 높음 \
      → shared decision; 질병 기간 약 1일 단축
    * 가족 중 생후 ＜6개월 영아나 고위험자가 있는 소아 \
      → 발병 48시간을 초과해도 oseltamivir 고려 <mark style="color:$info;">\[AAP 2026]</mark>
-   * 10세 이상 소아는 oseltamivir 허가사항의 경고를 확인(☞ 아래「Oseltamivir」)
+   * 10세 이상 소아는 oseltamivir 허가사항의 경고를 확인(☞ <mark style="background-color:red;">아래 「Oseltamivir」</mark>)
 3. **일반적으로 투여하지 않음**&#x20;
    * 비고위험군 + 합병증 없는 경증(mild) + 증상 발생 ＞48시간 또는 회복 단계\
      → 대증 치료 중심(위 2번의 동거 소아는 예외)
@@ -283,19 +282,19 @@ flowchart TD
 
 ### <mark style="color:orange;">대증 치료</mark>
 
-* 성인 용량 기준이며, 불편한 증상에만 단기간 사용
+* <mark style="background-color:red;">별도 표시가 없으면 성인 용량이며, 불편한 증상에만 단기간 사용</mark>
 
 **발열·근육통·두통**
 
 * **acetaminophen** (1차) : 500\~1,000 ㎎ q6h prn, 최대 4 g/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>
-  * 금기 : 소화성궤양, 심한 간·신장애, aspirin 천식 또는 그 병력, TCA·바르비탈계 약물 복용, 알코올을 복용한 사람 등 (☞ 통증)
+  * 금기 : 소화성궤양, 심한 간·신장애, <mark style="background-color:red;">아스피린</mark> 천식 또는 그 병력, TCA·바르비탈계 약물 복용, 알코올을 복용한 사람 등 (☞ [<mark style="background-color:red;">통증</mark>](../220_/001_-pain.md))
   * 금기가 없는 고령·쇠약·저체중·간질환 환자는 감량
 * **NSAID** (필요시, 한 가지만 선택)
   * ibuprofen : 200\~400 ㎎ q6\~8h prn <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0131)<mark style="color:blue;">]</mark>
   * dexibuprofen : 300 ㎎ tid prn, 최대 1,200 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">애니펜</mark>](https://www.health.kr/drug/A11AEEEEE0492)<mark style="color:blue;">]</mark>
-  * 금기 : 위장관 궤양·출혈, 기관지천식 또는 그 병력, aspirin·NSAID 과민반응, 심한 신·간·심장기능 장애 등
+  * 금기 : 위장관 궤양·출혈, 기관지천식 또는 그 병력, <mark style="background-color:red;">아스피린</mark>·NSAID 과민반응, 심한 신·간·심장기능 장애 등
   * 고령·탈수·신기능 저하 환자는 AKI 위험에 주의; 중증·입원 환자에게 보조 치료 목적으로 일상적으로 사용하지 않음
-* **소아** (연령별 허가 용량 ☞ 발열)
+* **소아** (연령별 허가 용량 ☞ [<mark style="background-color:red;">발열</mark>](../220_/011_-fever.md#antipyretics))
   * acetaminophen : 10\~15 ㎎/㎏ q4\~6h prn, 최대 5회/d 및 75 ㎎/㎏/d(1회 1 g, 1일 4 g을 넘지 않음); [세토펜현탁액](https://www.health.kr/drug/A11A0610B0025)(32 ㎎/㎖) 1회 약 0.4 ㎖/㎏
   * ibuprofen (생후 ≥6개월) : 5\~10 ㎎/㎏ q6\~8h prn, 최대 40 ㎎/㎏/d(1회 400 ㎎을 넘지 않음); [어린이부루펜시럽](https://www.health.kr/drug/2019101800001)(20 ㎎/㎖) 1회 0.25\~0.5 ㎖/㎏; 탈수가 있으면 피함
 * **아스피린·살리실산 함유 제제** : 18세 이하(19세 미만)에게 해열 목적으로 사용하지 않음(Reye 증후군)
@@ -303,7 +302,7 @@ flowchart TD
 
 **기침**&#x20;
 
-* 진해제는 효과가 제한적이며, 증상에 따라 1종만 단기간 사용 (☞ [감기](060_-common-cold.md))
+* 진해제는 효과가 제한적이며, 증상에 따라 1종만 단기간 사용 (☞ [<mark style="background-color:red;">감기</mark>](060_-common-cold.md#antitussive))
 * **levodropropizine** : 60 ㎎ tid, 최소 6시간 간격 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">드로피진</mark>](https://www.health.kr/drug/A11APPPPP1126)<mark style="color:blue;">]</mark>; 급·만성기관지염 외에는 허가 외 사용(보험주의)
   * 금기 : 기관지 점액 분비 증가, 점액섬모기능 이상, 중증 간장애 등
 * **dextromethorphan 복합제** : 1회 20 ㎖ tid\~qid, 식후 및 취침 시 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">코푸시럽에스</mark>](https://www.health.kr/drug/A11A0450A0177)<mark style="color:blue;">]</mark>
@@ -727,8 +726,6 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">보건복�
   * CENTERSTONE의 유전체 기반 탐색적 사후 분석
 * Antoon JW, et al. [Influenza With and Without Oseltamivir Treatment and Neuropsychiatric Events Among Children and Adolescents](https://doi.org/10.1001/jamaneurol.2025.1995). JAMA Neurol 2025;82(10):1013-1021
   * 인플루엔자 및 oseltamivir 치료와 중대한 신경정신계 사건의 연관성을 분석한 코호트
-* Fazal A, et al. [Pediatric Influenza-Associated Encephalopathy and Acute Necrotizing Encephalopathy - United States, 2024-25 Influenza Season](https://www.cdc.gov/mmwr/volumes/74/wr/mm7436a1.htm). MMWR Morb Mortal Wkly Rep 2025;74(36):556-564
-  * 소아 인플루엔자 관련 뇌병증·급성 괴사성 뇌병증 사례 분석
 * CDC. [Rapid Influenza Diagnostic Tests](https://www.cdc.gov/flu/hcp/testing-methods/clinician_guidance_ridt.html)
   * 신속항원검사의 민감도·특이도, 검체 채취 시기, 유행률에 따른 양성·음성예측도 및 음성 결과 해석
 * CDC. [Overview of Influenza Testing Methods](https://www.cdc.gov/flu/hcp/testing-methods/)

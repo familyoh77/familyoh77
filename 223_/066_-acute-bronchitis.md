@@ -290,7 +290,7 @@ flowchart TD
 * **erdosteine** : 300 ㎎ bid\~tid; 경증\~중등도 간장애에서 1일 300 ㎎ 상한 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">엘도스</mark>](https://www.health.kr/drug/A11A0431A0054)<mark style="color:blue;">]</mark>
   * 급성 호흡기질환에서 연속 10일 이상 투여하지 않음
   * 금기 : 간경변증·중증 간장애·CrCl ＜25 ㎖/min·소화성궤양
-* 진해제와 점액 용해제는 증상에 따라 한 가지를 선택; 병용하면 가래 배출이 어려워질 수 있음
+* <mark style="background-color:red;">진해제와 점액 용해제는 모두 효과가 제한적이므로 증상에 따라 한 가지만 선택; 기침 힘이 약한 환자(신경근육 질환, 심한 쇠약 등)에게는 진해제를 피함</mark>
 * [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20130901\&mtgMtrRegSno=0022\&sno=1) : 급성 기관지염에서 경구 진해거담제는 시럽제를 포함하여 3종 이내 인정
 
 ### <mark style="color:orange;">코 울혈 제거제</mark>
