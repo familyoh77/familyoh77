@@ -23,7 +23,7 @@ _✽이 Heat map(위험도)은 말기 신부전 진행 위험뿐 아니라 심�
 _✽G1·G2의 A1은 다른 콩팥 손상 증거가 없으면 CKD가 아님._
 
 {% hint style="info" %}
-본서의 알부민뇨 구간은 A1 ＜30, A2 30\~＜300, A3 ≥300 ㎎/g으로 통일함(ADA 2026 표기). KDIGO 2024의 분류표는 A2 30\~300, A3 ＞300으로 표기하므로 정확히 300 ㎎/g에서 경계 표기가 다름. 치료·급여의 개별 문턱값(예: ≥200, ＞300, ＞700)은 해당 기준대로 적용함.
+본서의 알부민뇨 구간은 A1 ＜30, A2 30\~＜300, A3 ≥300 ㎎/g으로 통일함(ADA 2027 표기). KDIGO 2024의 분류표는 A2 30\~300, A3 ＞300으로 표기하므로 정확히 300 ㎎/g에서 경계 표기가 다름. 치료·급여의 개별 문턱값(예: ≥200, ＞300, ＞700)은 해당 기준대로 적용함.
 {% endhint %}
 
 ## <mark style="color:green;">원인 및 위험인자</mark>
@@ -76,35 +76,37 @@ _✽G1·G2의 A1은 다른 콩팥 손상 증거가 없으면 CKD가 아님._
 
 ✽ G1\~G3에서는 뚜렷한 증상 없이 비특이적이거나 경미한 소견(예: A2 수준의 알부민뇨, 경도의 혈압 상승)만 있는 경우가 많으며, 위 증상들은 대개 G4\~G5에서 뚜렷해짐 - 선별 검사 없이는 진행 후에야 발견되는 경우가 많음
 
-### 🚩 Red Flags
+### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 급격한 s-Cr 상승에 핍뇨·무뇨·혈역학적 불안정·중증 전해질 이상 또는 폐–콩팥증후군 소견 동반 → 중증 AKI/급속진행사구체신염 가능성  <mark style="color:$danger;">[응급]</mark>
-* 중증 고칼륨혈증(K ≥6.5 mmol/L) 또는 심전도 이상(peaked T wave, widened QRS 등) 동반 고칼륨혈증  <mark style="color:$danger;">[응급]</mark>
-* 체액 과다에 의한 급성 폐부종/호흡곤란  <mark style="color:$danger;">[응급]</mark>
-* 의식 변화, 발작 → 요독성 뇌증  <mark style="color:$danger;">[응급]</mark>
-* 흉막성 흉통(누우면 악화, 앉아서 앞으로 숙이면 완화) 또는 심낭 마찰음 → 요독성 심낭염  <mark style="color:$danger;">[응급]</mark>
-* Kussmaul 호흡(깊고 빠른 호흡), 혈역학적 불안정 또는 의식 변화를 동반한 산증 → 중증 대사성 산증; 무기력·구역 단독은 비특이적이므로 검사·임상상으로 판단  <mark style="color:$danger;">[응급]</mark>
+* 급격한 s-Cr 상승에 핍뇨·무뇨·혈역학적 불안정·중증 전해질 이상 또는 폐-콩팥증후군 소견 동반  `중증 AKI` `급속진행사구체신염`
+* K ≥6.5 mmol/L 또는 심전도 이상(peaked T wave, widened QRS 등)을 동반한 K 상승  `중증 고칼륨혈증`
+* 체액 과다와 함께 급성 호흡곤란  `급성 폐부종`
+* 의식 변화, 발작  `요독성 뇌증`
+* 흉막성 흉통(누우면 악화, 앉아서 앞으로 숙이면 완화) 또는 심낭 마찰음  `요독성 심낭염`
+* Kussmaul 호흡(깊고 빠른 호흡), 혈역학적 불안정 또는 의식 변화를 동반한 산증  `중증 대사성 산증`
+* 혈괴에 의한 요폐·혈역학적 불안정·중증 출혈을 동반한 육안혈뇨  `혈괴 요폐` `중증 출혈`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* AKI 기준에 해당하는 Cr 상승(48시간 내 ≥0.3 ㎎/㎗ 또는 7일 내 ≥1.5배), G5 신규 발견 또는 G4에서 급격한 악화·요독 증상 동반 → **당일 평가**  <mark style="color:$warning;">[신속 평가]</mark>
-* 신규 eGFR ＜30(안정된 G4 포함) → 급성 악화·전해질 이상 여부를 확인하고 수일 내 신장내과 의뢰 계획  <mark style="color:$warning;">[신속 평가]</mark>
-* K 6.0\~6.4 mmol/L → **당일** 심전도·재검 및 급성 악화 여부 평가; AKI·증상·심전도 이상이 있으면 즉각 조치  <mark style="color:$warning;">[신속 평가]</mark>
-* 새로 발생한 육안적 혈뇨 → 가능한 원인에 따라 당일~수일 내 평가; 혈괴에 의한 요폐·혈역학적 불안정·중증 출혈이 동반되면 즉각 조치  <mark style="color:$warning;">[신속 평가]</mark>
-* 혈뇨와 (uACR ≥300 ㎎/g 또는 uPCR ≥500 ㎎/g) 동반, 지속 uACR ＞700 ㎎/g, 적혈구 원주 또는 설명되지 않는 지속 RBC ＞20/HPF → 신장내과 의뢰  <mark style="color:$warning;">[신속 평가]</mark>
-* 이뇨제를 포함한 적절한 3제 치료에도 조절되지 않는 고혈압 → 순응도·가정혈압·이차 원인 평가; 특히 4제 이상에도 조절되지 않으면 신장내과 의뢰  <mark style="color:$warning;">[신속 평가]</mark>
-* 지속 eGFR ＞20% 감소(혈역학적 작용 약물 시작 후 ＞30%) 또는 유의한 알부민뇨 환자에서 uACR 2배 이상 증가 → 가역적 원인 평가·의뢰  <mark style="color:$warning;">[신속 평가]</mark>
-* 전신 질환 또는 유전 질환이 의심되는 소견 동반 (예: SLE, ANCA 관련 혈관염 시사 소견)  <mark style="color:$warning;">[신속 평가]</mark>
-* 갑자기 발생한 신증후군 (nephrotic syndrome, 신증후군 범위 단백뇨 + 저알부민혈증 ± 부종)  <mark style="color:$warning;">[신속 평가]</mark>
-* 지속되거나 진행하는 산-염기 및 전해질 이상  <mark style="color:$warning;">[신속 평가]</mark>
+* **(당일)** 48시간 내 ≥0.3 ㎎/㎗ 또는 7일 내 ≥1.5배의 Cr 상승  `AKI`
+* **(당일)** G5 신규 발견, 또는 G4에서 급격한 악화·요독 증상 동반  `AKI` `콩팥기능상실`
+* **(당일)** K 6.0\~6.4 mmol/L  `고칼륨혈증`
+* 신규 eGFR ＜30(안정된 G4 포함)  `AKI` `진행된 CKD`
+* 새로 발생한 육안혈뇨  `요로 악성종양` `사구체질환`
+* 혈뇨를 동반한 uACR ≥300 ㎎/g 또는 uPCR ≥500 ㎎/g, 지속적인 uACR ＞700 ㎎/g, 적혈구 원주 또는 설명되지 않는 지속적 RBC ＞20/HPF  `사구체질환`
+* 이뇨제를 포함한 적절한 3제 치료에도 조절되지 않는 고혈압  `저항성 고혈압` `이차성 고혈압`
+* 지속적인 eGFR ＞20% 감소(혈역학적 작용 약물 시작 후 ＞30%), 또는 유의한 알부민뇨 환자에서 uACR 2배 이상 증가  `진행성 CKD`
+* 전신 질환 또는 유전 질환을 시사하는 소견 동반  `SLE` `ANCA 관련 혈관염` `유전성 콩팥질환`
+* 갑자기 발생한 신증후군(nephrotic syndrome, 신증후군 범위 단백뇨 + 저알부민혈증 ± 부종)
+* 지속되거나 진행하는 산-염기 및 전해질 이상  `CKD 합병증`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* G3 이상에서 원인 평가·교정 후에도 빈혈이 지속되거나 진행하는 경우  <mark style="color:$info;">[조기 평가]</mark>
-* 칼슘·인 이상과 Vit D 결핍 등 교정 가능한 인자를 교정했음에도 PTH가 지속적으로 상승하거나 점진적으로 증가하는 경우  <mark style="color:$info;">[조기 평가]</mark>
-* 원인 미상의 안정된 G3, 또는 중등도 증가 알부민뇨(A2) 지속 → 원인·진행 위험 평가; 혈뇨·활성 요침사·진행성 기능 저하 동반 시 상위 단계로 평가  <mark style="color:$info;">[조기 평가]</mark>
+* G3 이상에서 원인 평가·교정 후에도 지속되거나 진행하는 빈혈  `신성 빈혈`
+* 칼슘·인 이상과 Vit D 결핍 등 교정 가능한 인자를 교정했음에도 지속되거나 점진적으로 증가하는 PTH 상승  `CKD-MBD`
+* 원인 미상의 안정된 G3, 또는 중등도 증가 알부민뇨(A2) 지속  `CKD 진행 위험`
 
 ✽ 신장 전문의 진료 이후 치료 계획이 수립된 환자는 1차 의료기관에서 정기적인 추적을 담당할 수 있음
 
@@ -157,6 +159,7 @@ _✽uACR/uPCR 수치와 침사 소견은 원인 질환을 확정하지 않으므
 * 모든 CKD 환자에서 혈압, eGFR, uACR을 최소 연 1회 추적하고, 진행 위험과 치료 변경 여부에 따라 더 자주 검사
 * G1, G2에서는 CKD 원인 질환 조절 및 악화 요인 감시; G3 이후부터는 빈혈, 골대사(부갑상선호르몬, 칼슘, 인), 전해질 이상 및 심혈관계 질환 등 합병증 관찰
 * 아래 표처럼 G 병기(eGFR)와 A 병기(알부민뇨)를 함께 적용하여 추적 간격을 결정
+* 신규 eGFR ＜30(안정된 G4 포함)은 급성 악화·전해질 이상 여부를 확인하고 수일 내 신장내과 의뢰 계획을 세움
 * 추적 eGFR이 이전보다 ＞20% 변하거나 uACR이 2배 이상 증가하면 검사 변동만으로 보기 어려우므로 원인 평가. RAAS 차단제·SGLT2 억제제 등 혈역학적 약물 시작 후 eGFR이 ＞30% 감소한 경우에도 평가
 
 #### <mark style="color:$primary;">eGFR·uACR의 G × A 병기별 추적 빈도</mark>
@@ -275,6 +278,7 @@ _✽함량은 1회 섭취량·품종·조리법에 따라 달라 아래 목록�
 
 * **혈압 목표** : 대한고혈압학회 2026은 고혈압 동반 비투석 성인 CKD에서 알부민뇨 여부와 무관하게 내약 시 ＜130/80 ㎜Hg를 권고하고, 표준화 측정 시 수축기 ＜120 ㎜Hg를 고려. KDIGO 2024 및 대한신장학회 2025는 표준화된 진료실 수축기 ＜120 ㎜Hg를 제안함. 이 수치를 비표준 진료실 혈압에 그대로 적용하지 않으며, 가정혈압·기립혈압을 함께 확인하고 노쇠·낙상 위험·증상성 기립성 저혈압·기대여명에 따라 완화 <mark style="color:$info;">\[대한고혈압학회 2026; 대한신장학회 2025; KDIGO 2024]</mark> (☞ [고혈압](../225_/095_-hypertension.md))
 * ACEI·ARB·DRI 중 두 가지 이상을 병용하지 않음
+* 이뇨제를 포함한 적절한 3제 치료에도 혈압이 조절되지 않으면 순응도·가정혈압·이차 원인을 평가하고, 4제 이상에도 조절되지 않으면 신장내과 의뢰
 * [ACEI or ARB](../225_/095_-hypertension.md#renin-angiotensin) : 비당뇨병성 CKD의 A3에서는 권고, A2에서는 사용을 제안하며, 당뇨병성 CKD의 A2\~A3에서 권고 <mark style="color:$info;">\[KDIGO]</mark>
   * A1에서는 고혈압·박출률 감소 심부전 등 별도 적응증이 있을 때 사용. eGFR이 30 미만이라는 이유만으로 이미 사용 중인 ACEI/ARB를 일률적으로 중단하지 않음
   * 근거가 확인된 최대 허가·내약 용량을 목표로 단계적 증량
@@ -316,7 +320,7 @@ _✽함량은 1회 섭취량·품종·조리법에 따라 달라 아래 목록�
 
 * **FIND-CKD(2026)** : RAS 억제제를 사용 중인 비당뇨병성 CKD(eGFR 25~＜90, uACR 200~3,500 ㎎/g) 성인 1,584명에서 finerenone은 32개월간 연간 eGFR 감소를 완화(군 간 차이 0.7 ㎖/min/1.73㎡/년)하고 콩팥·심혈관 복합 사건을 감소시킴(HR 0.77, 95% CI 0.60~0.99). 콩팥 사건만의 복합 결과는 CI가 1을 포함하였으며, 고칼륨혈증은 증가. **2026-11-11 확인 품목허가에서 비당뇨병성 CKD 자체의 신장 보호 목적 사용은 허가 외이며, 기존 제2형 당뇨병 동반 CKD 급여를 적용하지 않음** <mark style="color:$info;">\[FIND-CKD 2026; 국내 허가사항]</mark>
 
-_✽KDIGO 2027 CKD 약물치료 집중 개정안은 2026-11-11 현재 공개 검토 종료 후 수정 중인 초안이며 확정 지침으로 인용하지 않음. 본문은 KDIGO 2024 확정 지침에 이후 발표된 개별 연구·ADA 2026·국내 지침을 구분하여 반영._
+_✽KDIGO 2027 CKD 약물치료 집중 개정안은 2026-11-11 현재 공개 검토 종료 후 수정 중인 초안이며 확정 지침으로 인용하지 않음. 본문은 KDIGO 2024 확정 지침에 이후 발표된 개별 연구·ADA 2027·국내 지침을 구분하여 반영._
 
 #### <mark style="color:$primary;">혈당 관리</mark>
 
@@ -326,11 +330,12 @@ _✽KDIGO 2027 CKD 약물치료 집중 개정안은 2026-11-11 현재 공개 검
 * G4~G5·투석 및 ESA 치료 중에는 HbA1c의 신뢰도가 낮아질 수 있어 자가혈당·연속혈당측정(CGM)을 함께 활용. 신기능 감소에 따라 인슐린·설포닐우레아의 저혈당 위험을 재평가
   * <mark style="background-color:yellow;">투석 환자를 포함한 당뇨병 동반 CKD에서 CGM 및/또는 AID는 목표 범위 내 시간을 늘리고 혈당 변동을 줄이며 삶의 질 개선에 도움이 될 수 있음. AID는 인슐린 치료가 필요하고 안전하게 사용할 수 있는 환자에서 고려</mark>  <mark style="color:$info;background-color:yellow;">\[ADA 2027]</mark>
 * SGLT2 억제제, GLP-1 수용체 작용제는 혈당 조절과 별개로 신장·심혈관 보호 효과가 있어 당뇨병 동반 CKD에서 우선 고려되는 계열임
-* [GLP-1 수용체 작용제](../226_/101_-dmdrugs.md#glp-1-ra-glucagon-like-peptide-1-receptor-agonist) : 제2형 당뇨병 동반 CKD에서 신장·심혈관 이득이 입증된 제제를 개별 HbA1c와 별개로 고려할 수 있음. semaglutide는 FLOW에서 주요 콩팥 사건 위험 감소가 확인됨. metformin+SGLT2 억제제 치료 실패를 필수 선행조건으로 단정하지 않으며, 비당뇨병 CKD 전체에 같은 근거를 확대하지 않음 <mark style="color:$info;">\[FLOW 2024; ADA 2026]</mark>
+* [GLP-1 수용체 작용제](../226_/101_-dmdrugs.md#glp-1-ra-glucagon-like-peptide-1-receptor-agonist) : 제2형 당뇨병 동반 CKD에서 신장·심혈관 이득이 입증된 제제를 개별 HbA1c와 별개로 고려할 수 있음. semaglutide는 FLOW에서 주요 콩팥 사건 위험 감소가 확인됨. metformin+SGLT2 억제제 치료 실패를 필수 선행조건으로 단정하지 않으며, 비당뇨병 CKD 전체에 같은 근거를 확대하지 않음 <mark style="color:$info;">\[FLOW 2024; ADA 2027]</mark>
 
 #### <mark style="color:$primary;">고칼륨혈증 관리</mark>
 
 * K를 안전한 범위로 유지
+* K 6.0\~6.4 mmol/L이면 당일 심전도(ECG)·재검으로 급성 악화 여부를 확인하고, AKI·증상·심전도 이상이 있으면 즉각 조치
 * 가성 고칼륨혈증을 확인하고 식이·변비·산증·원인 약물을 교정하며, 체액 상태에 따라 이뇨제·칼륨 결합제를 고려. ACEI/ARB는 가능한 유지하되 치료로 조절되지 않으면 감량·중단함. finerenone은 K ＞5.5 mmol/L 시 일시 중단 기준을 적용하며, SGLT2 억제제를 고칼륨혈증 유발 약물로 일괄 취급하지 않음 <mark style="color:$info;">\[KDIGO 2024; 대한신장학회 2025 고혈압콩팥병 진료지침]</mark>
 * 칼륨 결합제
   * polystyrene sulfonate calcium : 경구·직장 투여 제제. **국내 [카리메트](https://health.kr/drug/A11A0720A0460) 허가상 고칼슘혈증·부갑상선기능항진증·다발골수종·사르코이드증/전이성 암종·폐색성 장질환 등은 금기**. 심한 변비·지속 복통·구토 시 중단하고 장폐색·천공을 평가; 장운동 저하 시 피함. K·Ca를 감시하고 K ≤5.0 mmol/L이면 중단. 소르비톨 병용을 피하며 특히 소르비톨 현탁액의 직장 투여는 사용하지 않음 카리메트
@@ -633,8 +638,7 @@ _✽N18은 상위 분류이며 병기에 맞는 완전코드를 선택함. 국�
 * 대한신장학회. 2025 고혈압콩팥병 진료지침. [지침](https://ksn.or.kr/bbs/skin/publication/download.php?code=guideline_k&number=2252)
 * KDIGO Anemia Work Group. KDIGO 2026 Clinical Practice Guideline for the Management of Anemia in Chronic Kidney Disease. Kidney Int. 2026;109(Suppl 1S):S1–S99. [지침](https://kdigo.org/guidelines/anemia-in-ckd/)
 * de Boer IH, et al. Diabetes Management in Chronic Kidney Disease: A Consensus Report by the ADA and KDIGO. Diabetes Care. 2022;45:3075–3090. [합의 보고서](https://kdigo.org/wp-content/uploads/2018/03/ADA-KDIGO-Consensus-Report-Diabetes-CKD-Diabetes-Care-2022.pdf)
-* American Diabetes Association Professional Practice Committee. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes-2026. Diabetes Care. 2026;49(Suppl 1):S246–S260. [DOI](https://doi.org/10.2337/dc26-S011)
-* <mark style="background-color:yellow;">American Diabetes Association Professional Practice Committee for Diabetes. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Suppl 1).</mark> [DOI](https://doi.org/10.2337/dc27-S011)
+* <mark style="background-color:yellow;">American Diabetes Association Professional Practice Committee for Diabetes. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Suppl 1):S279-S295.</mark> [DOI](https://doi.org/10.2337/dc27-S011)
 * Agarwal R, et al. Finerenone with Empagliflozin in Chronic Kidney Disease and Type 2 Diabetes. N Engl J Med. 2025;393:533–543. [DOI](https://doi.org/10.1056/NEJMoa2410659) - 병용 시 단기 uACR 감소 근거.
 * Heerspink HJL, et al. Finerenone in Persons with Chronic Kidney Disease without Diabetes. N Engl J Med. 2026;395:533–545. [DOI](https://doi.org/10.1056/NEJMoa2604625) - FIND-CKD; 국내 비당뇨병성 CKD 허가와 구분.
 * KDIGO. CKD 약물치료 집중 개정 현황. 2027 집중 개정안은 2026-11-11 현재 공개 검토 종료 후 수정 중인 초안. [개정 현황](https://kdigo.org/guidelines/ckd-evaluation-and-management/)

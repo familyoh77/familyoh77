@@ -12,7 +12,7 @@
 _uACR=소변 알부민/크레아티닌비, uPCR=소변 총단백/크레아티닌비. A1~A3는 알부민뇨 분류임. 성인 uPCR ＜150, 150~＜500, ≥500 ㎎/g은 총단백 배설 증가 정도를 구분하는 대략적인 참고 구간이며, uACR과 일대일 환산할 수 없음. 시험지봉 등급만으로 A1~A3를 판정하지 않음. 소아·임신부는 아래 별도 기준을 적용함._
 
 {% hint style="info" %}
-본서의 알부민뇨 구간은 A1 ＜30, A2 30\~＜300, A3 ≥300 ㎎/g으로 통일함(ADA 2026 표기). KDIGO 2024의 분류표는 A2 30\~300, A3 ＞300으로 표기하므로 정확히 300 ㎎/g에서 경계 표기가 다름. 치료·급여의 개별 문턱값(예: ≥200, ＞300, ＞700)은 해당 기준대로 적용함.
+본서의 알부민뇨 구간은 A1 ＜30, A2 30\~＜300, A3 ≥300 ㎎/g으로 통일함(ADA 2027 표기). KDIGO 2024의 분류표는 A2 30\~300, A3 ＞300으로 표기하므로 정확히 300 ㎎/g에서 경계 표기가 다름. 치료·급여의 개별 문턱값(예: ≥200, ＞300, ＞700)은 해당 기준대로 적용함.
 {% endhint %}
 
 <p align="center"><em><mark style="color:$info;">Ref. 대한의학회, 일차의료용 근거기반 만성콩팥병 임상진료지침, 2022, 표 2; KDIGO 2012 CKD Guideline, Chapter 1, Table 7(총단백 배설 구간 참고 기준); KDIGO 2024 CKD Guideline.</mark></em></p>
@@ -109,34 +109,36 @@ _✽임신, 심부전, 고혈압 또는 약물 노출과 동반된 단백뇨는 
 * 대부분 무증상이며 정기 검진의 요검사에서 우연히 발견됨
 * 신증후군 수준의 단백뇨에서는 안면·하지 부종, 거품뇨(foamy urine), 체중 증가가 나타날 수 있음
 * 저알부민혈증이 심하면 복수, 흉막삼출 등 체강내 삼출이 동반될 수 있음
-* 기저 사구체 질환에 따라 육안적 혈뇨, 고혈압이 동반될 수 있음
+* 기저 사구체 질환에 따라 육안혈뇨, 고혈압이 동반될 수 있음
 
-### 🚩Red Flags
+### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 단백뇨·부종과 함께 호흡곤란·저산소증 → 폐부종 등 급성 합병증  <mark style="color:$danger;">[응급]</mark>
-* 갑작스러운 편측 하지 부종통·흉통·호흡곤란 → 심부정맥혈전증·폐색전증; 옆구리 통증·혈뇨·콩팥 기능 악화 → 신정맥혈전증 고려  <mark style="color:$danger;">[응급]</mark>
-* 단백뇨·혈뇨 또는 적혈구원주와 함께 급격한 콩팥 기능 저하·핍뇨 → 급속진행사구체신염 등; 육안적 혈뇨가 없어도 배제하지 않음  <mark style="color:$danger;">[응급]</mark>
-* SBP ≥180 또는 DBP ≥110 ㎜Hg이면서 신경학적 이상·흉통·폐부종·급격한 콩팥 기능 저하 등 급성 표적장기손상 의심 → 고혈압성 응급  <mark style="color:$danger;">[응급]</mark>
-* 신증후군 환자에서 발열·심한 복통·복막자극징후·패혈증 소견 → 복막염 등 중증 감염  <mark style="color:$danger;">[응급]</mark>
-* 임신부에서 지속되는 SBP ≥160 또는 DBP ≥110 ㎜Hg, 심한 두통·시야 이상·상복부 통증·호흡곤란 → 중증 임신성 고혈압질환 평가  <mark style="color:$danger;">[응급]</mark>
+* 단백뇨·부종과 함께 호흡곤란·저산소증  `폐부종`
+* 갑작스러운 편측 하지 부종통·흉통·호흡곤란  `심부정맥혈전증` `폐색전증`
+* 단백뇨 환자의 옆구리 통증·혈뇨·콩팥 기능 악화  `신정맥혈전증`
+* 단백뇨·혈뇨 또는 적혈구 원주와 함께 급격한 콩팥 기능 저하·핍뇨(육안혈뇨가 없어도 해당)  `급속진행사구체신염`
+* SBP ≥180 또는 DBP ≥110 ㎜Hg이면서 신경학적 이상·흉통·폐부종·급격한 콩팥 기능 저하 등 급성 표적장기손상 의심  `고혈압성 응급`
+* 신증후군 환자의 발열·심한 복통·복막자극징후·패혈증 소견  `복막염` `중증 감염`
+* 임신부에서 지속되는 SBP ≥160 또는 DBP ≥110 ㎜Hg, 심한 두통·시야 이상·상복부 통증·호흡곤란  `중증 임신성 고혈압질환`
 
-<mark style="color:$warning;">**당일~수일 내 평가**</mark>
+<mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* 신증후군 신규 발생(신증후군 범위 단백뇨·저알부민혈증 ± 부종)  <mark style="color:$warning;">[신속 의뢰]</mark>
-* 혈뇨와 함께 uACR ≥300 ㎎/g 또는 uPCR ≥500 ㎎/g 확인 → 사구체 질환 의심  <mark style="color:$warning;">[신속 의뢰]</mark>
-* 지속적으로 uACR ＞700 ㎎/g, 적혈구원주 또는 설명되지 않는 RBC ＞20/HPF → 신장내과 의뢰; AKI·전신증상이 있으면 **당일** 평가  <mark style="color:$warning;">[신속 의뢰]</mark>
-* 임신부에서 신규 단백뇨 → **당일** 산과 평가. 임신 20주 이후 새 고혈압이 동반되면 전자간증 평가; 단백뇨만으로 확진하지 않으며 단백뇨가 없어도 장기손상 소견에 따라 전자간증 가능  <mark style="color:$warning;">[당일 평가]</mark>
-* 콩팥 기능이 빠르게 악화하거나 전신질환 소견을 동반한 단백뇨 → 증상·요침사·전해질에 따라 당일 평가  <mark style="color:$warning;">[신속 평가]</mark>
-* SBP ≥180 또는 DBP ≥110 ㎜Hg이나 급성 표적장기손상이 명확하지 않음 → 안정 후 재측정하고 **당일** 평가  <mark style="color:$warning;">[당일 평가]</mark>
+* **(당일)** 임신부의 신규 단백뇨, 특히 임신 20주 이후 새 고혈압 동반  `전자간증`
+* **(당일)** 콩팥 기능이 빠르게 악화하거나 AKI·전신질환 소견을 동반한 단백뇨  `사구체신염` `전신질환의 콩팥 침범`
+* **(당일)** SBP ≥180 또는 DBP ≥110 ㎜Hg이나 급성 표적장기손상이 명확하지 않음  `급성 중증 고혈압`
+* 새로 발생한 신증후군(신증후군 범위 단백뇨·저알부민혈증 ± 부종)
+* 혈뇨와 함께 uACR ≥300 ㎎/g 또는 uPCR ≥500 ㎎/g  `사구체질환`
+* 지속적인 uACR ＞700 ㎎/g, 적혈구 원주 또는 설명되지 않는 RBC ＞20/HPF  `사구체질환`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 시험지봉 양성 → uACR/uPCR 정량 확인 및 혈압·eGFR·요침사 평가  <mark style="color:$info;">[정량 확인]</mark>
-* 안정적 A2가 지속됨 → 원인·eGFR·치료 변화에 따라 통상 3~6개월 간격 추적  <mark style="color:$info;">[추적]</mark>
-* 안정적 eGFR ＜30, 원인 불명·유전성 콩팥질환 의심, 또는 CKD G3~G5에서 KFRE 5년 콩팥기능상실 위험 3~5% 이상 → 위험도에 따른 신장내과 협진; 응급성은 임상상으로 결정  <mark style="color:$info;">[전문 평가]</mark>
-* 소아·청소년에서 반복한 아침 첫 소변의 알부민뇨·단백뇨가 의뢰 기준을 충족 → 소아신장 전문가 의뢰  <mark style="color:$info;">[전문 평가]</mark>
+* 시험지봉 단백 양성  `만성콩팥병` `일시적 단백뇨`
+* 안정적으로 지속되는 A2 알부민뇨  `만성콩팥병`
+* 안정적인 eGFR ＜30, 또는 CKD G3\~G5에서 KFRE 5년 콩팥기능상실 위험 3\~5% 이상  `진행 고위험 CKD`
+* 원인 불명의 콩팥질환 또는 콩팥질환의 가족력  `유전성 콩팥질환`
+* 소아·청소년에서 반복한 아침 첫 소변의 알부민뇨·단백뇨가 의뢰 기준을 충족  `소아 콩팥질환`
 
 _✽의뢰 시점은 위 기준과 증상·혈압·전해질·진행 속도를 함께 고려한 임상적 분류임. KDIGO의 의뢰 문턱값 자체가 일률적인 응급도나 당일 의뢰를 뜻하지는 않음._
 
@@ -200,7 +202,7 @@ _✽시험지봉 검사는 소변 농축도와 제품별 판독 기준에 영향
 
 * 임신성 고혈압질환 평가에서 dipstick ≥1+이면 임의뇨 uPCR 또는 uACR로 정량; 아침 첫 소변을 기다리거나 24시간뇨를 일률적으로 채집하지 않음
 * NICE NG133은 유의한 단백뇨 기준으로 uPCR ≥30 ㎎/mmol 또는 uACR ≥8 ㎎/mmol을 사용하며, 아침 첫 소변을 정량검사에 사용하지 않도록 권고함. 본문의 일반 CKD 기준(㎎/g)과 단위·문턱값이 다름에 주의
-* 혈압·증상·혈소판·간기능·콩팥 기능·태아 상태를 함께 평가하고, 임신 20주 이전 단백뇨는 기존 콩팥질환 가능성도 검토. 임신 중 ACEI/ARB는 사용하지 않음
+* 혈압·증상·혈소판·간기능·콩팥 기능·태아 상태를 함께 평가하고, 임신 20주 이전 단백뇨는 기존 콩팥질환 가능성도 검토. 임신 20주 이후 새 고혈압에 장기손상 소견이 있으면 단백뇨가 없어도 전자간증 가능. 임신 중 ACEI/ARB는 사용하지 않음
 
 ### <mark style="color:orange;">선별 검사</mark>
 
@@ -209,7 +211,7 @@ _✽시험지봉 검사는 소변 농축도와 제품별 판독 기준에 영향
   * CKD 진단 목적이면 최소 3개월 이상의 지속성을 확인하되, A3·혈뇨·eGFR 저하·신증후군 등 고위험 소견이 있으면 반복 확인을 기다리지 않고 평가·의뢰
 * 시험지봉 검사상 단백뇨이지만 uACR/uPCR이 정상이면 소변 농축도와 검사 오차를 확인하고, 위험도에 따라 아침 첫 소변으로 재검
 * 만성콩팥병 위험도가 높은 환자(예: 당뇨병, 고혈압) : 처음부터 uACR과 eGFR을 함께 평가
-  * 제2형 당뇨병은 진단 시부터, 제1형 당뇨병은 유병기간 ≥5년부터 적어도 매년 uACR·eGFR 검사; 확진 CKD에서는 위험도에 따라 연 1~4회 또는 더 자주 평가 <mark style="color:$info;">[ADA 2026]</mark>
+  * 제2형 당뇨병은 진단 시부터, 제1형 당뇨병은 유병기간 ≥5년부터 적어도 매년 uACR·eGFR 검사; 확진 CKD에서는 위험도에 따라 연 1~4회 또는 더 자주 평가 <mark style="color:$info;">[ADA 2027]</mark>
   * 필요시 사구체성, 세뇨관성, 또는 범람성 단백뇨 감별을 위한 소변 단백 전기영동검사 시행
   * 위험인자가 없는 무증상 일반 인구의 일률적 시험지봉 선별검사는 임상적 이득이 확립되지 않음 (☞ [예방적 소변 검사의 한계](109_-kidneydz.md))
 
@@ -259,7 +261,7 @@ flowchart TD
 
 * 원인 치료, 혈압/당뇨병 관리
 * 관리 목표 : 알부민뇨 감소를 치료 반응·위험 감소의 지표로 사용하되 모든 환자에게 하나의 절대 목표를 적용하지 않음
-  * 당뇨병 동반 CKD에서 uACR ≥300 ㎎/g이면 기저 대비 ≥30% 감소를 목표로 치료 반응 평가 <mark style="color:$info;">[ADA 2026, 11.2]</mark>
+  * 당뇨병 동반 CKD에서 uACR ≥300 ㎎/g이면 기저 대비 ≥30% 감소를 목표로 치료 반응 평가 <mark style="color:$info;">[ADA 2027, 11.3]</mark>
   * IgA 신증 : 단백뇨 ≥0.5 g/d(또는 이에 상응하는 uPCR)인 성인에서 IgA 신증이 의심되면 신장내과 의뢰하여 생검을 고려. 확진 후 단백뇨 목표는 ＜0.5 g/d, 가능하면 ＜0.3 g/d이며 eGFR 안정화를 함께 목표로 함 <mark style="color:$info;">\[KDIGO IgAN 2025]</mark>
   * <mark style="color:$info;">\[KDIGO]</mark> 알부민뇨 정도(A1\~A3)와 eGFR(G1\~G5)을 함께 고려한 위험도(heat map) 기반으로 치료 강도와 추적 간격 결정
 * 혈압 목표 : 대한고혈압학회 2026은 고혈압 동반 비투석 성인 CKD에서 내약 시 ＜130/80 ㎜Hg를 권고하며, 표준화된 진료실 측정에서는 SBP ＜120 ㎜Hg를 고려함. KDIGO 2024·대한신장학회 2025도 표준화 측정 기준 내약 시 SBP ＜120 ㎜Hg를 제안(2B). 일상 진료실·가정혈압에 이 문턱을 그대로 적용하지 않으며, 연령·허약·기립성 저혈압·낙상 위험에 따라 개별화 (☞ [고혈압](../225_/095_-hypertension.md))
@@ -298,7 +300,7 @@ flowchart TD
 * eGFR 20\~45 ㎖/min/1.73㎡이면서 uACR ＜200 ㎎/g인 성인 CKD에서도 치료 고려
 * CKD 신보호 용량은 dapagliflozin·empagliflozin 모두 10 ㎎ qd. 종류 : dapagliflozin [다파엔](https://health.kr/drug/2023013100015), empagliflozin [자디앙](https://health.kr/drug/2014081300012) (☞ [당뇨병](../226_/101_-dmdrugs.md#sglt2i-sodium-glucose-cotransporter-2-inhibitor))
 * 투여 시작 후에는 eGFR이 20 미만으로 감소해도 내약성이 좋으면 신대체요법(KRT) 개시 전까지 유지 가능(practice point). 예상되는 작은 초기 eGFR 감소만으로 중단하지 않으며 체액 감소·증상·큰 감소는 별도 평가
-* 장기 금식·수술·중증 급성질환에서는 일시 중단. 계획 수술 전 dapagliflozin·empagliflozin은 적어도 3일 전부터 중단하고, 식사·수분 섭취 및 전신 상태가 회복되고 케톤산증 위험 요인이 해소된 뒤 재시작 <mark style="color:$info;">[ADA 2026, 입원 진료]</mark>
+* 장기 금식·수술·중증 급성질환에서는 일시 중단. 계획 수술 전 dapagliflozin·empagliflozin은 적어도 3일 전부터 중단하고, 식사·수분 섭취 및 전신 상태가 회복되고 케톤산증 위험 요인이 해소된 뒤 재시작 <mark style="color:$info;">[ADA 2027, 입원 진료]</mark>
 * 생식기 진균감염·체액 감소·정상혈당 케톤산증 교육. 제1형 당뇨병의 단백뇨에 일률적으로 사용하지 않으며, 다낭콩팥병·최근 면역억제치료 등 근거·허가가 제한된 상황은 전문 평가
 * 국내 CKD 급여(비당뇨 환자 기준, eGFR 단위 ㎖/min/1.73㎡) : 두 약제 모두 ACEI 또는 ARB 최대 내약 용량을 4주 이상 안정적으로 투여 중이어야 함. 당뇨병 환자는 당뇨병용제 일반원칙을 별도 적용
   * dapagliflozin 10 ㎎ qd [다파엔] : eGFR 25\~75, dipstick ≥1+ 또는 uACR ≥200 ㎎/g <mark style="color:$info;">\[심평원 고시 제2025-102호]</mark>
@@ -311,7 +313,7 @@ flowchart TD
 * 국내 제2형 당뇨병 동반 CKD 용량(심부전 용법과 구별) : eGFR 25\~＜60이면 10 ㎎ qd, ≥60이면 [20 ㎎](https://www.health.kr/drug/2022051100010) qd로 시작; ＜25이면 시작하지 않음. K ≤4.8 mmol/L에서 시작 권장, 4.8＜K≤5.0에서는 첫 4주 내 추가 모니터링을 전제로 고려; K ＞5.0이면 시작하지 않음
 * 시작·재시작·용량 조절 4주 후 K·eGFR 확인. K ≤4.8이고 이전 대비 eGFR 감소가 ＜30%이면 10→20 ㎎ 증량; 4.8＜K≤5.5이면 현 용량 유지. K ＞5.5이면 중단하고 ≤5.0이면 10 ㎎ qd로 재시작
 * 금기·상호작용 : 강력한 CYP3A4 억제제(clarithromycin·itraconazole 등), 애디슨병 등. 다른 MRA·칼륨보존 이뇨제·칼륨 보충제 병용은 피하고, verapamil·diltiazem·trimethoprim 병용 시 K 추가 검사; 자몽·자몽주스 회피, 중증 간장애에서는 투여 회피 <mark style="color:$info;">[국내 finerenone 허가사항]</mark>
-* finerenone은 ACEI 또는 ARB 및 SGLT2 억제제에 추가 가능. ADA 2026은 RAS 억제제를 사용 중인 제2형 당뇨병에서 uACR ≥100 ㎎/g, eGFR 30~90이면 SGLT2 억제제와 finerenone의 동시 시작도 고려하도록 제시함. CONFIDENCE(2025)의 병용 이득은 180일 uACR 감소 근거이며 추가 신부전·사망 감소의 확증은 아님; 국내 급여 인정 범위와 별도 판단 <mark style="color:$info;">[ADA 2026, 11.9; CONFIDENCE 2025]</mark>
+* finerenone은 ACEI 또는 ARB 및 SGLT2 억제제에 추가 가능. ADA 2027은 RAS 억제제를 사용 중인 제2형 당뇨병에서 uACR ≥100 ㎎/g, eGFR 30~90이면 SGLT2 억제제와 finerenone의 동시 시작도 고려하도록 제시함. CONFIDENCE(2025)의 병용 이득은 180일 uACR 감소 근거이며 추가 신부전·사망 감소의 확증은 아님; 국내 급여 인정 범위와 별도 판단 <mark style="color:$info;">[ADA 2027, 11.14; CONFIDENCE 2025]</mark>
 * 국내 당뇨병 동반 CKD 급여 : ACEI 또는 ARB 최대 내약 용량을 4주 이상 안정적으로 투여 중이며, ① uACR ＞300 ㎎/g 또는 dipstick ≥1+, ② eGFR 25\~＜75 ㎖/min/1.73㎡를 모두 충족하는 제2형 당뇨병 성인. 지속적인 증상이 있는 만성 심부전(NYHA II\~IV)은 이 CKD 급여기준에서 제외하며, eGFR ＜15이면 중단함 <mark style="color:$info;">\[심평원 고시 제2024-20호]</mark>
 
 {% hint style="info" %}
@@ -320,13 +322,13 @@ flowchart TD
 * 국내 finerenone에는 만성 심부전(LVEF ≥40%) 적응증도 있으나, 본 항목은 제2형 당뇨병 동반 CKD의 용량·칼륨 기준임. 심부전의 최대 40 ㎎ 용량 및 칼륨 조절표를 CKD 처방에 적용하지 않음 (☞ [심부전](../225_/098_-heart-failure.md))
 * **FIND-CKD(2026)** : RAS 억제제를 사용 중인 비당뇨병 CKD(eGFR 25~＜90, uACR 200~≤3,500 ㎎/g) 성인 1,584명에서 finerenone이 32개월 eGFR 감소를 늦춤(연간 기울기 차이 0.7 ㎖/min/1.73㎡). 콩팥·심혈관 복합 결과 HR 0.77(95% CI 0.60~0.99)이었으나 콩팥 결과 단독 HR 0.78의 95% CI는 0.60~1.01이었으며 고칼륨혈증에 주의. 이 연구만으로 비당뇨병 단백뇨의 국내 허가·급여가 확대된 것으로 해석하지 않음
 * **FINE-ONE(2026)** : 제1형 당뇨병 CKD에서 6개월 uACR이 위약 대비 25% 더 감소했으나 장기 콩팥기능상실·사망 감소를 검증한 연구는 아님. 제1형 당뇨병 CKD 적응증으로 자동 확대하지 않음
-* KDIGO 약물치료 focused update는 현재 **2027 지침 공개검토 종료 후 수정** 단계이므로 확정 권고로 인용하지 않음. 본문의 확정 지침 근거는 KDIGO 2024와 ADA 2026임
+* KDIGO 약물치료 focused update는 현재 **2027 지침 공개검토 종료 후 수정** 단계이므로 확정 권고로 인용하지 않음. 본문의 확정 지침 근거는 KDIGO 2024와 ADA 2027임
 {% endhint %}
 
 ### <mark style="color:orange;">GLP-1 수용체 작용제</mark>
 
 * semaglutide : FLOW에서 제2형 당뇨병 동반 CKD의 주요 콩팥 사건 위험 감소가 확인됨; 기저 SGLT2 억제제 사용 하위군은 규모가 작아 병용의 추가적인 임상 결과 이득을 확정하는 근거로 해석하지 않음
-* 제2형 당뇨병 동반 CKD에서는 신장·심혈관 이득이 입증된 GLP-1 수용체 작용제를 혈당·체중·장기 보호 목표에 따라 고려하며, metformin+SGLT2 억제제 치료 실패를 필수 선행조건으로 단정하지 않음. 비당뇨병 CKD 전체로 효과를 확대하지 않음 <mark style="color:$info;">\[FLOW 2024; ADA 2026]</mark>
+* 제2형 당뇨병 동반 CKD에서는 신장·심혈관 이득이 입증된 GLP-1 수용체 작용제를 혈당·체중·장기 보호 목표에 따라 고려하며, metformin+SGLT2 억제제 치료 실패를 필수 선행조건으로 단정하지 않음. 비당뇨병 CKD 전체로 효과를 확대하지 않음 <mark style="color:$info;">\[FLOW 2024; ADA 2027]</mark>
 
 ***
 
@@ -414,8 +416,8 @@ _✽R80은 상위 분류이며 완전코드 R80.0 또는 R80.8을 사용함. R80
 * KDIGO CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(Suppl 4S):S117–S314. [지침](https://kdigo.org/guidelines/ckd-evaluation-and-management/)
 * Lee EM, et al. Highlights of the 2026 Korean Society of Hypertension guidelines for the management of hypertension. [논문](https://pmc.ncbi.nlm.nih.gov/articles/PMC13197191/)
 * 대한신장학회. 2025 고혈압콩팥병 진료지침. [지침](https://ksn.or.kr/bbs/skin/publication/download.php?code=guideline_k&number=2252)
-* American Diabetes Association Professional Practice Committee. 16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2026. [DOI](https://doi.org/10.2337/dc26-S016) - SGLT2 억제제 수술 전 중단.
-* American Diabetes Association Professional Practice Committee. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes-2026. Diabetes Care. 2026;49(Suppl 1):S246–S260. [DOI](https://doi.org/10.2337/dc26-S011)
+* American Diabetes Association Professional Practice Committee for Diabetes. 16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Suppl 1):S383-S399. [DOI](https://doi.org/10.2337/dc27-S016) - SGLT2 억제제 수술 전 중단.
+* American Diabetes Association Professional Practice Committee for Diabetes. 11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes-2027. Diabetes Care. 2027;50(Suppl 1):S279-S295. [DOI](https://doi.org/10.2337/dc27-S011)
 * Agarwal R, et al. Finerenone with Empagliflozin in Chronic Kidney Disease and Type 2 Diabetes. N Engl J Med. 2025;393:533–543. [DOI](https://doi.org/10.1056/NEJMoa2410659) - 병용 시 단기 uACR 감소 근거.
 * Perkovic V, et al. Effects of Semaglutide on Chronic Kidney Disease in Patients with Type 2 Diabetes. N Engl J Med. 2024;391:109–121. [DOI](https://doi.org/10.1056/NEJMoa2403347)
 * KDIGO. KDIGO 2025 Clinical Practice Guideline for the Management of Nephrotic Syndrome in Children. Kidney Int. 2025;107(Suppl 5S):S241–S289. [지침](https://kdigo.org/guidelines/nephrotic-syndrome-in-children/)
