@@ -537,7 +537,7 @@
 
 * 선별 : 모든 임신부, 고유병 지역 출생자, 가족·성 접촉자, 주사 약물 사용자, 투석 환자, HIV·HCV 감염자, 원인 불명 간효소 상승, 혈액·체액 노출 직종 등
 * 면역억제 치료·항암 치료 전 (HBV 재활성화 위험 평가)
-* HBsAg 양성이면 HBeAg/anti-HBe, HBV DNA, 간기능, 혈소판, AFP, 간 초음파로 상태를 평가하고 HAV·HCV·HDV·HIV 중복감염을 확인
+* HBsAg 양성이면 HBeAg/anti-HBe, HBV DNA, 간기능, 혈소판, AFP, 간 초음파로 상태를 평가하고 HAV·HCV·HDV·HIV 중복 감염을 확인
 
 **검사 방법**
 

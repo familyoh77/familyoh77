@@ -307,7 +307,7 @@ flowchart TD
 > ⁶⁾_clindamycin 300 ㎎ tid ×10일은 GAS 인두염의 지침 권고 요법(질병관리청 2026·CDC)으로, 훌그램 허가사항의 일반 투여 간격(6시간마다)과 다름_
 
 {% hint style="info" %}
-**페니실린 치료 무반응·재발 시** : GAS의 β-lactam 감수성 저하 분리주 보고는 있으나 <mark style="color:$info;">\[Clin Infect Dis 2020]</mark> penicillin·cephalosporin에 대한 임상적 내성은 확인되지 않음 <mark style="color:$info;">\[CDC]</mark>. 따라서 약제를 바로 변경하기보다 복약 순응도, 재감염, GAS 보균자에서의 바이러스 동시감염, EBV·_F. necrophorum_ 등 다른 원인과 편도주위농양 등 화농성 합병증을 먼저 평가. 진성 치료 실패로 판단되면 배양·임상 상황에 따라 amoxicillin/clavulanate <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오구멘틴</mark>](https://www.health.kr/drug/A11A1130A0289)<mark style="color:blue;">]</mark> 500/125 ㎎ tid ×10일, 1세대 세팔로스포린 또는 clindamycin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">훌그램</mark>](https://www.health.kr/drug/A11A1270A0184)<mark style="color:blue;">]</mark> 등을 고려. 단순 GAS 인두염 1차 치료에는 광범위 항생제를 사용하지 않음
+**페니실린 치료 무반응·재발 시** : GAS의 β-lactam 감수성 저하 분리주 보고는 있으나 <mark style="color:$info;">\[Clin Infect Dis 2020]</mark> penicillin·cephalosporin에 대한 임상적 내성은 확인되지 않음 <mark style="color:$info;">\[CDC]</mark>. 따라서 약제를 바로 변경하기보다 복약 순응도, 재감염, GAS 보균자에서의 바이러스 동시 감염, EBV·_F. necrophorum_ 등 다른 원인과 편도주위농양 등 화농성 합병증을 먼저 평가. 진성 치료 실패로 판단되면 배양·임상 상황에 따라 amoxicillin/clavulanate <mark style="color:blue;">\[</mark>[<mark style="color:blue;">오구멘틴</mark>](https://www.health.kr/drug/A11A1130A0289)<mark style="color:blue;">]</mark> 500/125 ㎎ tid ×10일, 1세대 세팔로스포린 또는 clindamycin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">훌그램</mark>](https://www.health.kr/drug/A11A1270A0184)<mark style="color:blue;">]</mark> 등을 고려. 단순 GAS 인두염 1차 치료에는 광범위 항생제를 사용하지 않음
 {% endhint %}
 
 {% hint style="info" %}

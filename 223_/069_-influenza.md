@@ -76,7 +76,7 @@
 * 고령자 : 기력 저하·식욕 부진·섬망(delirium) 등으로 나타날 수 있으며, 고열은 없는 경우가 많음
   * 유행 시기에 이러한 증상이 있으면 인플루엔자를 고려함
 
-**인플루엔자 관련 세균 동시감염·이차성 폐렴 의심 신호** (Bacterial Coinfection/Superinfection)
+**인플루엔자 관련 세균 동시 감염·이차성 폐렴 의심 신호** (Bacterial Coinfection/Superinfection)
 
 * 초기부터 광범위 폐렴, 호흡부전, 저혈압이 나타나는 경우
 * 초기 호전 후 재악화·재발열 또는 지속적 발열과 함께 다음 중 하나 이상 동반 : ① 화농성 객담 증가, ② 흉막성 흉통, ③ 국소 수포음, ④ 산소포화도 감소, ⑤ WBC 상승
@@ -685,7 +685,7 @@ flowchart TD
 * Vandvik PO, et al. [Summary of WHO clinical practice guidelines for influenza](https://www.bmj.com/content/392/bmj-2025-087397). BMJ 2026;392:e087397
   * WHO 2024 지침의 요약이며 별도의 WHO 2026 신규 지침은 아님
 * Uyeki TM, et al. [Clinical Practice Guidelines by the Infectious Diseases Society of America: 2018 Update on Diagnosis, Treatment, Chemoprophylaxis, and Institutional Outbreak Management of Seasonal Influenza](https://www.idsociety.org/practice-guideline/influenza/). Clin Infect Dis 2019;68(6):e1-e47
-  * 진단검사, 경험적 치료, 세균 동시감염 및 시설 집단발생 관리
+  * 진단검사, 경험적 치료, 세균 동시 감염 및 시설 집단발생 관리
 * AAP Committee on Infectious Diseases. [Recommendations for Prevention and Control of Influenza in Children, 2026-2027: Policy Statement](https://doi.org/10.1542/peds.2026-078778). Pediatrics 2026;158(5):e2026078778
   * 소아 고위험군, 항바이러스제 치료·노출 후 예방 대상과 용량; 국내 허가와 구분
 * REMAP-CAP Investigators. [Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial](https://doi.org/10.1016/S0140-6736\(26\)02249-X). Lancet 2026 (온라인 2026.12.16)

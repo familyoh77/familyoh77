@@ -99,7 +99,7 @@
 * CBC, AST/ALT, ALP, GGT, Bilirubin, Albumin, Cr, PT/INR, AFP
 * 초기 간 초음파 : 간경변증·간세포암종 동반 여부 평가; 이후 위험도에 따른 감시와 구분
 * 급성 간염 의심 시 IgM anti-HBc 추가. 과거 HBsAg·ALT·HBV DNA와 병력을 확인하여 만성 B형간염의 급성 악화와 감별
-* HBsAg, total anti-HBc, HBeAg/anti-HBe, HBV DNA 정량(RT-PCR), anti-HCV, IgG anti-HAV; HDV·HIV 중복감염 평가를 고려
+* HBsAg, total anti-HBc, HBeAg/anti-HBe, HBV DNA 정량(RT-PCR), anti-HCV, IgG anti-HAV; HDV·HIV 중복 감염 평가를 고려
 * 예방접종·면역상태 평가가 필요한 경우 anti-HBs를 함께 검사
 * 유전자형 검사 : 대부분 C형이므로 일반적인 치료 결정 목적으로는 권고하지 않음
 * 간섬유화 평가 : 혈청 지표(FIB-4 등)·간경직도 등 비침습적 간섬유화 검사를 우선 시행하고, 필요시 간 생검을 고려
@@ -248,7 +248,7 @@ AASLD는 남성 35 U/L, 여성 25 U/L을 정상 상한치로 제시하며, 실�
 * 과거 lamivudine·adefovir·telbivudine 노출이 있는 경우 : **TAF 또는 TDF 권고**; ETV 단독 사용은 피함
 * 임신 중 또는 임신 준비 중 : **TAF 또는 TDF 권고**
 * TDF 치료 중 eGFR 감소, 저인산혈증 또는 골다공증이 발생하면 TAF, ETV 또는 BSV로 변경 고려
-* 모든 초치료에서 HIV 중복감염 여부를 확인하고, HIV/HBV 동시감염이면 HIV에 효과적인 완전한 항레트로바이러스 치료가 필요함
+* 모든 초치료에서 HIV 중복 감염 여부를 확인하고, HIV/HBV 동시 감염이면 HIV에 효과적인 완전한 항레트로바이러스 치료가 필요함
 
 **Low genetic barrier (현재 1차 치료로 권고하지 않음)**
 
@@ -431,20 +431,20 @@ flowchart TD
 * 산모 자체의 만성간염 치료 적응증이 있으면 출산 후에도 치료 지속. 예방 목적 약제 중단 시 산후 간염 악화를 고려하여 초기 6개월간 ALT·HBV DNA를 1\~3개월 간격으로 추적
 * 수직감염 예방 TDF/TAF의 구체적 급여 조건은 「보험 적용」 항목 참조
 
-### <mark style="color:orange;">HIV·HCV 중복감염</mark>
+### <mark style="color:orange;">HIV·HCV 중복 감염</mark>
 
 * HIV 동반 : HBV 활성 약제 2종(TDF 또는 TAF + emtricitabine 또는 lamivudine)을 포함하는 완전한 항레트로바이러스요법으로 치료. ETV나 tenofovir만을 HIV 치료 없이 단독 투여하지 않음
 * HCV 직접작용 항바이러스제(DAA) 시작 전 HBsAg·anti-HBc·anti-HBs 평가. HBV 치료 대상이면 항바이러스제 병용; 치료 비대상인 HBsAg 양성자는 **예방적 항바이러스제 투여 또는 약 4주 간격 HBV DNA·ALT 추적**을 선택하고, DAA 종료 후에도 재활성화를 확인. HBsAg(-)/anti-HBc(+)이면 ALT 상승 시 HBsAg·HBV DNA를 검사 (☞ [C형간염](092_hcv-infection.md))
 
-### <mark style="color:orange;">D형간염(HDV) 중복감염</mark>
+### <mark style="color:orange;">D형간염(HDV) 중복 감염</mark>
 
 #### <mark style="color:$primary;">병태생리 및 역학</mark>
 
 * HDV는 HBsAg을 피막으로 이용하는 결함성(defective) RNA 바이러스; HBsAg(+) 환자에서만 감염 성립
 * 감염 양상
-  * 동시감염(coinfection) : 급성 HBV + 급성 HDV 동시 감염; 간부전 위험 높으나 대부분 자연 회복
-  * 중복감염(superinfection) : 만성 HBV 보유자에게 HDV 추가 감염; 만성 D형간염으로 진행 위험 매우 높음, 예후 불량
-* HBsAg(+) 환자에서 HDV 중복감염을 고려해야 하며, 특히 HBV DNA가 낮은데 ALT가 상승하거나 고위험 노출이 있는 경우 anti-HDV 또는 HDV RNA 검사를 고려
+  * 동시 감염(coinfection) : 급성 HBV + 급성 HDV 동시 감염; 간부전 위험 높으나 대부분 자연 회복
+  * 중복 감염(superinfection) : 만성 HBV 보유자에게 HDV 추가 감염; 만성 D형간염으로 진행 위험 매우 높음, 예후 불량
+* HBsAg(+) 환자에서 HDV 중복 감염을 고려해야 하며, 특히 HBV DNA가 낮은데 ALT가 상승하거나 고위험 노출이 있는 경우 anti-HDV 또는 HDV RNA 검사를 고려
 * 임상적으로 가장 중증의 바이러스 간염 형태; 간경변증·간세포암종 진행 위험이 HBV 단독 감염보다 현저히 높음
 
 #### <mark style="color:$primary;">진단</mark>

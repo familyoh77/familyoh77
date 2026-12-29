@@ -632,7 +632,7 @@
 
 **검사 방법**
 
-<table><thead><tr><th width="190">검사</th><th width="260">특징</th><th>주의</th></tr></thead><tbody><tr><td><strong>피부단자검사 (SPT)</strong></td><td>민감도가 높고 여러 알레르겐을 즉시(15~20분) 평가</td><td>2세대 경구 항히스타민제 대개 3~7일 전 중단 (비강 스테로이드·LTRA는 중단 불필요); 광범위 피부질환·피부묘기증이면 혈청검사</td></tr><tr><td><strong>혈청 특이 IgE 정량 (ImmunoCAP 등)</strong></td><td>약물·피부 상태의 영향을 받지 않음</td><td>정확도는 알레르겐과 검사법에 따라 다름</td></tr><tr><td><strong>다중 알레르겐 동시검사 (MAST 등)</strong></td><td>간편하게 여러 항목 동시 측정</td><td>단일 정량검사보다 민감도가 낮을 수 있음 - 음성이어도 병력상 의심이 강하면 SPT·정량검사로 확인</td></tr></tbody></table>
+<table><thead><tr><th width="190">검사</th><th width="260">특징</th><th>주의</th></tr></thead><tbody><tr><td><strong>피부단자검사 (SPT)</strong></td><td>민감도가 높고 여러 알레르겐을 즉시(15~20분) 평가</td><td>2세대 경구 항히스타민제 대개 3~7일 전 중단 (비강 스테로이드·LTRA는 중단 불필요); 광범위 피부질환·피부묘기증이면 혈청검사</td></tr><tr><td><strong>혈청 특이 IgE 정량 (ImmunoCAP 등)</strong></td><td>약물·피부 상태의 영향을 받지 않음</td><td>정확도는 알레르겐과 검사법에 따라 다름</td></tr><tr><td><strong>다중 알레르겐 동시 검사 (MAST 등)</strong></td><td>간편하게 여러 항목 동시 측정</td><td>단일 정량검사보다 민감도가 낮을 수 있음 - 음성이어도 병력상 의심이 강하면 SPT·정량검사로 확인</td></tr></tbody></table>
 
 * 총 IgE, 말초혈액 호산구, 비강 분비물 호산구 도말은 진단 가치가 낮아 일상적으로 시행하지 않음
 
