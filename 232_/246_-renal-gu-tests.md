@@ -43,15 +43,15 @@
 
 ***
 
-## <mark style="color:green;">현미경적 혈뇨의 위험도 평가 (방광경·요로조영 CT)</mark>
+## <mark style="color:green;">현미경혈뇨의 위험도 평가 (방광경·요로조영 CT)</mark>
 
 **무엇을 보는가**
 
-* 성인 무증상 현미경적 혈뇨(MH)에서 요로상피암 위험을 층화하여 방광경·상부요로 영상의 범위를 정함
+* 성인 무증상 현미경혈뇨(MH)에서 요로상피암 위험을 층화하여 방광경·상부요로 영상의 범위를 정함
 
 **언제 시행하는가**
 
-* AUA/SUFU 2025에서는 적절히 채취한 소변 1회의 요침사에서 RBC ≥3/HPF이면 현미경적 혈뇨로 정의. 감염·월경 등 일시적 원인이 확인되면 원인 해소 후 재검해 지속 여부를 확인
+* AUA/SUFU 2025에서는 적절히 채취한 소변 1회의 요침사에서 RBC ≥3/HPF이면 현미경혈뇨로 정의. 감염·월경 등 일시적 원인이 확인되면 원인 해소 후 재검해 지속 여부를 확인
 * 현재 진행 중인 육안혈뇨는 위험도 분류를 적용하지 않고 비뇨의학과 포괄 평가 (통증 유무와 무관)
 
 **검사 방법**
@@ -616,7 +616,7 @@
 * AHA/ACC et al. 2025 Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults. Circulation 2025. doi:10.1161/CIR.0000000000001356.
 * KDIGO. 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int 2024;105(4S):S117-S314.
 * KDIGO. Clinical Practice Guideline for Acute Kidney Injury. Kidney Int Suppl 2012;2:1-138.
-* 대한신장학회. 현미경적 혈뇨 진료지침. 2023.
+* 대한신장학회. 현미경혈뇨 진료지침. 2023.
 * Barocas DA, et al. Microhematuria: AUA/SUFU Guideline (2020; 2025 Amendment). J Urol.
 * EAU Guidelines on Urolithiasis. 2026.
 * AUA Guideline: Medical Management of Kidney Stones. 2026.
