@@ -184,7 +184,7 @@
 
 * 독감은 감기보다 전신 증상이 강하며, 근육통·피로감이 호흡기 증상을 압도함
 
-#### <mark style="color:$primary;">독감 vs 세균성 폐렴 vs 코로나19 임상 양상</mark>
+#### <mark style="color:$primary;">독감 vs 세균성 폐렴 vs 코로나19 임상 양상</mark> <a href="#flu-pneumonia-covid" id="flu-pneumonia-covid"></a>
 
 <table data-search="false"><thead><tr><th width="150">특징</th><th>인플루엔자</th><th>세균성 폐렴</th><th>코로나19</th></tr></thead><tbody><tr><td><strong>발병 양상</strong></td><td><mark style="color:red;"><strong>급성</strong></mark> (수 시간~1일)</td><td>급성~아급성 (원인균에 따라 다양)</td><td>다양 (흔히 점진적)</td></tr><tr><td><strong>발열</strong></td><td>흔함, 고열</td><td>흔함</td><td>다양</td></tr><tr><td><strong>근육통</strong></td><td><mark style="color:red;"><strong>심함</strong></mark> (특징적)</td><td>경미~중등도</td><td>중등도</td></tr><tr><td><strong>피로감</strong></td><td><mark style="color:red;"><strong>매우 심함</strong></mark>, 초기부터</td><td>중등도</td><td>흔함</td></tr><tr><td><strong>기침</strong></td><td>흔함 (dry)</td><td>흔함</td><td>흔함</td></tr><tr><td><strong>객담</strong></td><td>보통 없음</td><td>흔함 (화농성)</td><td>±</td></tr><tr><td><strong>호흡곤란</strong></td><td>초기에는 드묾</td><td>흔함</td><td>다양 (중증도에 따라)</td></tr><tr><td><strong>청진</strong></td><td>대개 정상</td><td>crackle, focal finding</td><td>정상~diffuse crackle</td></tr><tr><td><strong>콧물/인후통</strong></td><td>±</td><td>드묾</td><td>흔함</td></tr><tr><td><strong>후각/미각 저하</strong></td><td>드묾</td><td>없음</td><td>특징적 (초기 변이에서)</td></tr><tr><td><strong>GI 증상</strong></td><td>소아에서 흔함</td><td>드묾</td><td>비교적 흔함</td></tr><tr><td><strong>핵심 단서</strong></td><td>고열 + 심한 근육통 + 갑작스러운 발병</td><td>호흡곤란 + focal crackle + CXR 침윤</td><td>상기도 증상 + 노출력; 후각 저하</td></tr></tbody></table>
 
