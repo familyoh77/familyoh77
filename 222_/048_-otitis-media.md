@@ -32,7 +32,7 @@
 
 아래 예방 항목은 주로 AOM·rAOM 위험 감소에 관한 내용이며, OME·CSOM 자체의 예방 효과와 구분함. 접종 일정·제제별 허가사항은 [예방접종](../231_/210_-vaccination.md) 참조.
 
-* [폐렴구균 백신](../231_/210_-vaccination.md#pneumococcal-pneumonia) : 2025년 10월부터 PCV20(20가)이 소아 국가예방접종(NIP)에 신규 도입됨; 기존 PCV13으로 접종을 시작한 소아는 PCV20으로 교차접종 가능하며, PCV15로 시작한 경우 동일 백신으로 접종 완료 권장
+* [폐렴구균 백신](../231_/210_-vaccination.md#pneumococcal-pneumonia) : 2025년 10월부터 PCV20(20가)이 소아 국가예방접종(NIP)에 신규 도입됨; 기존 PCV13으로 접종을 시작한 소아는 PCV20으로 교차 접종 가능하며, PCV15로 시작한 경우 동일 백신으로 접종 완료 권장
   * 효과 : PCV7 연구에서 저위험 영아의 전체 원인 AOM은 약 6% 상대 감소; 고위험군에서는 예방 효과가 확립되지 않음(상대 감소율 −5%, 95% CI −25%\~12%) <mark style="color:$info;">\[Cochrane 2020]</mark>. 이 수치를 PCV20의 예방 효과로 적용하지 않으며, PCV20의 소아 AOM 특이 장기 데이터는 축적 중
 * [인플루엔자 백신](../231_/210_-vaccination.md#influenza) : 호흡기 질환 시즌 동안 influenza 관련 AOM 감소에 도움
 * [RSV 예방](../231_/210_-vaccination.md#rsv-respiratory-syncytial-virus) : 단일클론항체·모체면역 백신의 본래 목적은 영아 RSV 하기도질환 예방이며, AOM 예방 자체가 적응증은 아님
