@@ -501,6 +501,7 @@ flowchart TD
 * 투석 유보를 고려할 수 있는 상황
   * 투석을 시작해도 기대여명이 길지 않은 경우
   * 노쇠(frailty)로 전신 쇠약이 심한 경우
+  * 환자의 이상·위험 행동으로 투석이 위해가 될 것으로 예상되는 경우
   * 환자가 투석보다 보존적 치료를 원하는 경우
 * 투석 중단을 고려할 수 있는 상황
   * 의사결정능력이 있는 환자의 자발적 결정
@@ -518,7 +519,7 @@ flowchart TD
 * 투석 중단은 말기콩팥병의 자연 경과에 따라 사망에 이르는 것으로, 약물로 사망을 유도하는 안락사와 다르며 치료 포기를 의미하지 않음
 * 임종 과정에 있는 유지투석 환자 : 사전연명의료의향서·연명의료계획서 작성 여부를 확인하고 연명의료결정법의 절차에 따라 투석 중단을 이행
 * 임종 과정에 해당하지 않는 환자 : 연명의료결정법의 절차가 그대로 적용되지 않을 수 있으므로 신장내과·완화의료팀 및 필요시 의료기관윤리위원회와 협의
-* 결정 이후에도 콩팥지지의료를 지속하며, 요독성 가려움, 수면장애, 불안, 통증 등의 증상 관리가 중심이 됨. 투석 중단 후 생존 기간은 잔여 콩팥 기능과 임상 상태에 따라 다름
+* 결정 이후에도 콩팥지지의료를 지속하며, 요독성 가려움, 수면장애, 불안, 통증 등의 증상 관리가 중심이 됨. 투석 중단 후 생존 기간은 평균 7\~10일이며, 잔여 콩팥 기능과 임상 상태에 따라 드물게 수 주까지 이어짐
 {% endhint %}
 
 ### <mark style="color:orange;">투석·신장이식 환자 진료 시 유의사항</mark>
@@ -725,7 +726,7 @@ flowchart TD
 * Lee EM, et al. [Highlights of the 2026 Korean Society of Hypertension guidelines for the management of hypertension: what's new and what has changed](https://doi.org/10.5646/ch.2026.32.e31). Clin Hypertens 2026;32:e31
 * 대한신장학회. [2025 고혈압콩팥병 진료지침](https://ksn.or.kr/bbs/skin/publication/download.php?code=guideline_k&number=2252). 2025
 * 대한신장학회. [만성콩팥병-투석전문의 팩트시트 2026](https://ksn.or.kr/bbs/skin/publication/download.php?code=Factsheet&number=2358). 2026
-* 대한신장학회 윤리위원회. [고령 말기콩팥병 환자의 투석 유보와 중단에 대한 권고안](https://www.ksnnews.or.kr/article/1065575891648292). 2024
+* 대한신장학회 윤리위원회. [고령 말기콩팥병 환자의 투석 유보와 중단에 대한 권고안](https://ksn.or.kr/bbs/skin/publication/download.php?code=g_guideline&number=2192). 2024
 * Agarwal R, et al. [Finerenone with Empagliflozin in Chronic Kidney Disease and Type 2 Diabetes](https://doi.org/10.1056/NEJMoa2410659). N Engl J Med 2025;393:533-543 (CONFIDENCE)
 * Heerspink HJL, et al. [Finerenone in Persons with Chronic Kidney Disease without Diabetes](https://doi.org/10.1056/NEJMoa2604625). N Engl J Med 2026;395:533-545 (FIND-CKD)
 * Heerspink HJL, et al. [Finerenone in Type 1 Diabetes and Chronic Kidney Disease](https://doi.org/10.1056/NEJMoa2512854). N Engl J Med 2026;394:947-957 (FINE-ONE)
