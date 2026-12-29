@@ -1613,6 +1613,9 @@ WHO(2026)는 면역원성·방어 지속기간·영유아 적용성이 우수한
 * 2026\~2027절기 국가예방접종 무료 지원 대상
   * 65세 이상(1961.12.31. 이전 출생자)
   * 생후 6개월 이상 면역저하자
+    * <mark style="background-color:red;">생후 6개월\~4세 : 만성 폐·심장·간·신장질환, 신경근육질환, 일상생활에 자주 도움이 필요한 장애(중증 뇌성마비, 다운증후군 등)도 포함</mark>
+    * <mark style="background-color:red;">5\~11세 : 위 만성질환은 대상 목록에 없음</mark>
+    * <mark style="background-color:red;">생후 6개월\~11세 : 목록에 없어도 이에 준하여 의사가 접종이 필요하다고 판단하면 접종 가능</mark>
   * 생후 6개월 이상 감염취약시설 입원·입소자
 * 감염취약시설 **종사자는 종사자라는 이유만으로 국가사업 대상에 포함되지 않음**. 연령·면역저하 등 다른 지원 기준에 해당하는지와 기관 감염관리 방침을 별도로 확인
 
@@ -1623,7 +1626,7 @@ WHO(2026)는 면역원성·방어 지속기간·영유아 적용성이 우수한
 #### <mark style="color:$primary;">접종 시기 및 방법</mark>
 
 * 12세 이상 국가사업 대상자는 2026년 10월부터 연령별 시작일에 맞춰 접종. <mark style="background-color:red;">생후 6개월\~11세 고위험군(면역저하자, 감염취약시설 입원·입소자)은 2026.11.11.\~2027.4.30.에 접종</mark>
-* 이전 절기 백신 접종력과 관계없이 해당 절기 XFG 백신 접종을 권고하며, **가장 최근 코로나19 백신 접종일로부터 최소 3개월(90일)** 간격을 둠
+* <mark style="background-color:red;">12세 이상과 12세 미만 기초접종 완료자는</mark> 이전 절기 백신 접종력과 관계없이 해당 절기 XFG 백신 접종을 권고하며, **가장 최근 코로나19 백신 접종일로부터 최소 3개월(90일)** 간격을 둠. <mark style="background-color:red;">12세 미만 기초접종 미완료자는 아래의 기초접종 일정을 적용함</mark>
 * 이전 코로나19 감염력이 있어도 접종 가능. 확진일은 백신 간 최소접종간격의 기준이 아니며, 자연면역과 재감염 위험을 고려하여 확진일로부터 약 3개월까지 접종을 연기할 수 있음. 유행 상황·중증 위험이 높으면 더 일찍 접종 가능
 * <mark style="background-color:red;">생후 6개월\~11세 고위험군 : 모더나 0.25 ㎖(25 ㎍)를 과거 접종력에 따라 이번 절기에 1\~2회 접종</mark>
   * <mark style="background-color:red;">기초접종 미완료자</mark>
@@ -1632,6 +1635,7 @@ WHO(2026)는 면역원성·방어 지속기간·영유아 적용성이 우수한
     * <mark style="background-color:red;">현재 6개월\~4세로 영유아용 화이자 1회 접종 : 모더나 2회</mark>
     * <mark style="background-color:red;">현재 6개월\~4세로 영유아용 화이자 2회 접종 : 8주 후 모더나 1회</mark>
     * <mark style="background-color:red;">현재 5\~11세로 과거 영유아용 화이자 1\~2회 접종 : 모더나 1회</mark>
+    * <mark style="background-color:red;">현재 5\~11세로 소아용 화이자 1회 접종 : 남은 접종 횟수와 최소접종간격을 질병관리청에 확인 후 접종</mark>
   * <mark style="background-color:red;">기초접종 완료자(모더나 2회, 소아용 화이자 2회 또는 영유아용 화이자 3회) : 마지막 접종 후 최소 3개월 간격을 두고 연 1회, 면역저하자는 연 2회</mark>
   * 교차 접종의 최소간격은 이전 제품 일정과 현행 실시기준을 확인함
 * 절기 용량 : 12세 이상은 화이자 0.3 ㎖(30 ㎍) 또는 모더나 0.5 ㎖(50 ㎍), 6개월~11세는 모더나 0.25 ㎖(25 ㎍) IM. 영유아는 대퇴부 전외측, 소아·성인은 삼각근 사용(☞ [접종방법](210_-vaccination.md#administration)). 기초접종 완료자의 절기 접종 횟수와 면역저하자의 추가접종은 연령군별 최신 실시기준·사업 공고를 적용함. 국내 사업계획은 면역저하자 연 2회 접종과 6개월 후 추가접종을 안내함. 별도 실시기준의 최소간격 90일은 통상적인 권장 간격과 구분함. 연령·면역상태별 추가접종 시행 시점은 후속 공고를 확인함
@@ -2006,7 +2010,7 @@ _<mark style="color:$info;">2026\~2027절기 사업계획 기준. 대상·제품
 
 * 질병관리청. [2026년 국가예방접종 지침(의료기관용), 10.2. 수정본](https://www.kdca.go.kr/bbs/kdca/55/310147/download.do) - 국내 실시기준·단축인정·접종 후 관찰
 * 질병관리청 예방접종도우미. [인플루엔자](https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=134&menuLv=1), [코로나19](https://nip.kdca.go.kr/irhp/covd/goCov19Vcnt.do?menuCd=47&menuLv=4) - 2026~2027절기 사업 일정·용량·대상
-* 질병관리청. [<mark style="background-color:red;">고위험군 소아·영유아 코로나19 국가예방접종 시작 안내</mark>](https://www.kdca.go.kr/bbs/kdca/41/313363/artclView.do)<mark style="background-color:red;">. 2026.11.5 - 생후 6개월\~11세 접종 기간·백신·횟수 및 간격</mark>
+* 질병관리청. [<mark style="background-color:red;">고위험군 소아·영유아 코로나19 국가예방접종 시작 안내</mark>](https://www.kdca.go.kr/bbs/kdca/41/313363/artclView.do)<mark style="background-color:red;">. 2026.11.5 - 생후 6개월\~11세 접종 대상 범위·기간·백신·횟수 및 간격</mark>
 * 질병관리청. [인플루엔자 국가예방접종 조기 시행 안내](https://m.korea.kr/news/policyNewsView.do?newsId=148972079&pWise=mSub&pWiseSub=RT5) - 2026~2027절기 어린이·임신부 및 어르신의 변경 시작일
 * 식품의약품안전처. [의약품안전나라](https://nedrug.mfds.go.kr/) - 실제 사용 제품의 최신 허가 대상·용량·금기·주의사항 확인
 * SK바이오사이언스. [스카이조스터 제품정보](https://www.skbioscience.com/kr/business/products_01_01?id=2) - 약 0.5 ㎖ 피하주사, 용해 후 사용시간
