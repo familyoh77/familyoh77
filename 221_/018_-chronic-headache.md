@@ -195,6 +195,7 @@ class L followup;
   * acetaminophen·aspirin·NSAID는 비마약성 진통제 한 약물군으로 합산하여 ≥15일/월 기준을 적용
   * 서로 다른 급성기 약물군(ergotamine·triptan·비마약성 진통제·opioid)을 번갈아 또는 함께 사용하고 개별 약물군은 과용 기준에 미달하더라도, 합계 ≥10일/월이면 복수 약물군 과용을 고려. 같은 날 여러 약을 썼으면 전체 사용일수에서는 1일로 계산
 * MOH는 기저 두통질환을 대체하는 개념이 아니며, 만성편두통·긴장형두통 등과 각각의 기준을 충족하면 함께 진단
+* 위험인자(영향이 큰 순) : 두통 ≥7일/월, 편두통, 항불안제·진통제(다른 질환에 사용한 경우 포함)·진정수면제의 잦은 사용, 불안·우울 병력(특히 근골격계·위장관 증상 동반), 신체활동 부족, 최근 1년간 2주를 초과한 병가, 편타손상(환자 보고), 흡연 <mark style="color:$info;">(약한 권고)</mark> <mark style="color:$info;">\[VA/DoD 2023]</mark>
 
 **진단 기준**
 
@@ -438,6 +439,7 @@ class L followup;
 
 * \[ICHD-3] [Headache Classification Committee of the International Headache Society (IHS). The International Classification of Headache Disorders, 3rd edition. Cephalalgia. 2018;38(1):1-211.](https://ichd-3.org/) - 두통의 분류·진단 기준 및 약물과용 기준
 * \[AAN/AHS 2026] [Potrebic S, et al. Pharmacologic Treatment for Migraine Prevention in Adults: Practice Guideline Recommendations. Headache. 2026;66(9):2173-2184.](https://doi.org/10.1111/head.70199) - 예방치료 대상·약제 선택 및 약물과용 동반 환자의 치료
+* \[VA/DoD 2023] [Department of Veterans Affairs/Department of Defense. VA/DoD Clinical Practice Guideline for the Management of Headache. 2023.](https://www.healthquality.va.gov/guidelines/Pain/headache/index.asp) - 약물과용두통 위험인자
 * [Diener HC, et al. European Academy of Neurology guideline on the management of medication-overuse headache. Eur J Neurol. 2020;27(7):1102-1116.](https://doi.org/10.1111/ene.14268) - 과용 약물 중단·감량과 예방치료
 * [Mollan SP, et al. Idiopathic intracranial hypertension: consensus guidelines on management. J Neurol Neurosurg Psychiatry. 2018;89(10):1088-1100.](https://doi.org/10.1136/jnnp-2017-317440) - 유두부종·두개내압 상승 의심 환자의 평가와 시력 보호
 * [NHS Specialist Pharmacy Service. Lithium monitoring.](https://www.sps.nhs.uk/monitorings/lithium-monitoring/) - 혈중농도 채혈 시점·추적 및 독성 평가

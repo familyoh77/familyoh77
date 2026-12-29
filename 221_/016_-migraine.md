@@ -72,6 +72,7 @@
 * 비교적 흔히 보고되는 요인 : 알코올, 카페인 과다 섭취 또는 갑작스러운 중단, 식사 거름
 * 음식 영향은 개인차가 크고 근거가 일관되지 않으므로 특정 음식 또는 첨가제(숙성 치즈, 가공육, 초콜릿, MSG, 인공감미료 등)를 일률적으로 제한하지 않으며, 반복적으로 연관성이 확인되는 경우에만 제한
 * 두통일기로 시간적 연관성이 반복 확인되는 음식만 개인별로 조절하며, 음식에 대한 갈망 자체가 편두통 전구증상일 수도 있음
+* 두통 예방을 위해 제한할 음식을 정하는 목적으로 식품 특이 IgG 항체검사를 시행하지 않을 것을 제안 <mark style="color:$info;">(약한 권고)</mark> <mark style="color:$info;">\[VA/DoD 2023]</mark>
 
 ## <mark style="color:green;">임상 양상</mark>
 
@@ -235,6 +236,8 @@ class L care;
 * 조용하고 어두운 방에서 휴식, 두통 부위 냉찜질 또는 온찜질(환자의 선호와 반응에 따라)
 * 유발 인자 조절 : 과로, 개인별로 반복 확인된 음식, 장시간 공복, 탈수
 * 생활 습관 개선 : 수면 환경 개선, 규칙적 생활(수면, 식사, 운동, 스트레칭 등)
+* 운동 : 편두통 예방을 위해 규칙적 유산소 운동 또는 점진적 근력 강화 운동을 제안 <mark style="color:$info;">(약한 권고)</mark> <mark style="color:$info;">\[VA/DoD 2023]</mark>
+* 물리치료 : 편두통 관리를 위해 제안 <mark style="color:$info;">(약한 권고)</mark> <mark style="color:$info;">\[VA/DoD 2023]</mark>
 * 행동 치료 : 이완 훈련, 인지행동 요법, 바이오피드백
 * [두통일기](015_-headache.md#headache-diary) 작성 : 발작 날짜·지속시간·강도·동반 증상, 급성기 약 복용일, 의심 유발 인자, 월경 주기를 기록
   * 유발 인자 확인, 약물과용(사용일수) 감시, 예방 치료 필요성과 반응 평가에 활용
@@ -475,7 +478,7 @@ flowchart TD
 * 편두통 예방은 모두 허가 외 사용
 * 시작 전 및 시작·증량 후 1\~2주 이내 Cr/eGFR·K 확인. 이후 위험도에 따라 추적
 * 삽화편두통 예방에 telmisartan의 근거를 낮은 확실성으로 평가. 치료하지 않은 고혈압이 동반된 편두통 환자에게는 enalapril·nifedipine·telmisartan으로 두 질환을 함께 치료할 수 있음을 안내할 수 있음. 널리 사용되는 candesartan은 해당 지침의 분석 기준상 근거 불충분 <mark style="color:$info;">\[AAN/AHS 2026]</mark>
-  * 대한두통학회는 candesartan(근거수준 I, 약한 찬성)과 lisinopril(근거수준 IV, 약한 찬성)을 고려할 수 있는 약제로 제시하고 nifedipine·telmisartan은 권고하지 않아 지침 간 차이가 있음 <mark style="color:$info;">\[Headache Pain Res 2025]</mark>
+  * 대한두통학회는 candesartan(근거수준 I, 약한 찬성)과 lisinopril(근거수준 IV, 약한 찬성)을 고려할 수 있는 약제로 제시하고 nifedipine·telmisartan은 사용하지 않을 것을 권고하여(근거수준 I, 강한 반대) 지침 간 차이가 있음 <mark style="color:$info;">\[Headache Pain Res 2025]</mark>
   * AAN/AHS 2026의 체계적 고찰은 2024년 6월까지의 연구를 바탕으로 함. 이후 발표된 삽화편두통 무작위시험에서 candesartan 16 ㎎/d가 위약보다 월 편두통일수를 유의하게 줄였음 <mark style="color:$info;">\[Lancet Neurol 2025]</mark>; 국내 지침과 동반 고혈압을 종합하여 선택
 * candesartan : 4\~16 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아타칸</mark>](https://www.health.kr/drug/A11ABBBBB1383)<mark style="color:blue;">]</mark>
   * 부작용 : 저혈압, 고칼륨혈증, 신기능 악화
@@ -496,7 +499,13 @@ flowchart TD
 * memantine(NMDA 수용체 길항제) : 5\~20 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">에빅사</mark>](https://www.health.kr/drug/A11AOOOOO2372)<mark style="color:blue;">]</mark>; 편두통 예방은 허가 외이며 근거가 제한적임. 5 ㎎/d부터 통상 1주 간격으로 5 ㎎/d씩 점진 증량하는 안전성 원칙을 참고하되 전문의가 개별화하고, CrCl별 감량을 적용(☞ [통증](../220_/001_-pain.md) 참조)
 * cyproheptadine(항히스타민)
 * zonisamide(항전간) : 50\~100 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">엑세그란</mark>](https://www.health.kr/drug/A11A0150A0558)<mark style="color:blue;">]</mark>
-* 대체 요법(근거 제한적) : Mg 600 ㎎/d, riboflavin 400 ㎎/d, feverfew(MIG-99) 6.25 ㎎ tid, coenzyme Q10 100 ㎎ tid
+
+#### <mark style="color:$primary;">보충제</mark>
+
+* 경구 마그네슘 : 편두통 예방에 제안 <mark style="color:$info;">(약한 권고)</mark> <mark style="color:$info;">\[VA/DoD 2023]</mark>
+  * 연구 용량 예 : 원소 마그네슘 600 ㎎/d(구연산마그네슘 제형) <mark style="color:$info;">\[Cephalalgia 1996]</mark>
+  * 신기능 저하 시 고마그네슘혈증 위험. 마그네슘 하제는 신장애 환자에게 금기(☞ [변비](../224_/082_-constipation.md))
+* riboflavin, feverfew, coenzyme Q10 : 예방 효과에 대한 근거가 불충분하여 찬반 권고 없음 <mark style="color:$info;">\[VA/DoD 2023]</mark>
 
 ### <mark style="color:orange;">CGRP 표적 예방치료</mark>
 
@@ -698,11 +707,13 @@ flowchart TD
 * \[ICHD-3] [Headache Classification Committee of the International Headache Society (IHS). The International Classification of Headache Disorders, 3rd edition. Cephalalgia. 2018;38(1):1-211.](https://ichd-3.org/) - 두통의 분류·진단 기준 및 약물과용 기준
 * \[AAN/AHS 2026] [Potrebic S, et al. Pharmacologic Treatment for Migraine Prevention in Adults: Practice Guideline Recommendations. Headache. 2026;66(9):2173-2184.](https://doi.org/10.1111/head.70199) - 예방치료 대상·약제 선택 및 약물과용 동반 환자의 치료
 * \[AHS ED 2025] [Robblee J, et al. 2025 guideline update to acute treatment of migraine for adults in the emergency department: The American Headache Society evidence assessment of parenteral pharmacotherapies. Headache. 2026;66(1):53-76.](https://doi.org/10.1111/head.70016) - 응급실 비경구 치료·신경차단술; status migrainosus만의 근거와 구분
+* \[VA/DoD 2023] [Department of Veterans Affairs/Department of Defense. VA/DoD Clinical Practice Guideline for the Management of Headache. 2023.](https://www.healthquality.va.gov/guidelines/Pain/headache/index.asp) - 편두통 예방의 운동·물리치료·마그네슘 권고와 IgG 검사 반대 권고
 * \[J Clin Neurol 2012] [Kim BK, et al. Prevalence and impact of migraine and tension-type headache in Korea. J Clin Neurol. 2012;8(3):204-211.](https://doi.org/10.3988/jcn.2012.8.3.204) - 2009 Korean Headache Survey의 국내 편두통 유병률
 * \[J Clin Neurol 2021] [Kim KM, et al. Prevalence, disability, and management patterns of migraine in Korea: nationwide survey data from 2009 and 2018. J Clin Neurol. 2021;17(1):77-85.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7840323/) - 2018 Korean Sleep-Headache Survey의 국내 편두통 유병률
 * \[Headache Pain Res 2025] [Kim BS, et al. Evidence-based recommendations on pharmacologic treatment for migraine prevention: a clinical practice guideline from the Korean Headache Society. Headache Pain Res. 2025;26(1):5-20.](https://doi.org/10.62087/hpr.2024.0019) - 예방치료 약제별 근거수준·권고 등급
 * [Puledda F, et al. International Headache Society global practice recommendations for the acute pharmacological treatment of migraine. Cephalalgia. 2024;44(8):3331024241252666.](https://pubmed.ncbi.nlm.nih.gov/39133176/) - 편두통 급성기 약제 선택·단계적 치료 및 과용 방지
 * \[Cochrane 2013] [Derry S, Moore RA. Paracetamol (acetaminophen) with or without an antiemetic for acute migraine headaches in adults. Cochrane Database Syst Rev. 2013;(4):CD008040.](https://doi.org/10.1002/14651858.CD008040.pub3) - acetaminophen 단독·metoclopramide 병용의 급성기 효과와 sumatriptan 비교
+* \[Cephalalgia 1996] [Peikert A, et al. Prophylaxis of migraine with oral magnesium: results from a prospective, multi-center, placebo-controlled and double-blind randomized study. Cephalalgia. 1996;16(4):257-263.](https://doi.org/10.1046/j.1468-2982.1996.1604257.x) - 경구 마그네슘의 연구 용량
 * \[AHS 2024] [Charles AC, et al. Calcitonin gene-related peptide-targeting therapies are a first-line option for the prevention of migraine: An American Headache Society position statement update. Headache. 2024;64(4):333-341.](https://doi.org/10.1111/head.14692) - CGRP 표적 예방치료의 초기 선택; 국내 급여 기준과 구분
 * \[Lancet Neurol 2025] [Øie LR, et al. Candesartan versus placebo for migraine prevention in patients with episodic migraine: a randomised, triple-blind, placebo-controlled, phase 2 trial. Lancet Neurol. 2025;24(10):817-827.](https://doi.org/10.1016/S1474-4422\(25\)00269-8) - 삽화편두통에서 candesartan 예방 효과
 * [NICE. Headaches in over 12s: diagnosis and management (CG150). Updated 2025.](https://www.nice.org.uk/guidance/cg150/chapter/recommendations) - 일차진료의 진단·급성기 치료·예방 권고
