@@ -311,7 +311,7 @@ flowchart TD
   * CT가 초기 평가에 유용하며, 필요시 대장내시경으로 확인
   * Acute mesenteric ischemia(CTA가 핵심)와는 구분되는 질환임
 * Nephrolithiasis : 편측 옆구리 통증, 등 통증
-  * 발열/패혈증 소견 + 요로폐쇄(수신증) 동반 시 비뇨기과적 응급(infected obstructed kidney)
+  * 발열/패혈증 소견 + 요로폐쇄(수신증) 동반 시 비뇨의학과적 응급(infected obstructed kidney)
 * Pyelonephritis : 편측 옆구리 통증, 늑골척추각 압통, 빈뇨, 급뇨, 배뇨통, 혈뇨, 발열, 오한, 구역
 * Cystitis : 치골상부 통증; 배뇨통, 빈뇨, 급뇨, 혈뇨
 * Acute urinary retention : 치골상부 통증
@@ -343,7 +343,7 @@ flowchart TD
     G --> O["옆구리·요로 증상"]
     O --> P["UA ± <br/>비조영 CT/초음파"]
     P --> Q["발열/패혈증 + 폐쇄"]
-    Q --> R["감염성 요로폐쇄<br/>즉시 비뇨기과 감압"]
+    Q --> R["감염성 요로폐쇄<br/>즉시 비뇨의학과 감압"]
     G --> S["갑작스러운 <br/>편측 골반통 <br/>+ 구역/구토"]
     S --> T["<u>난소염전 고려</u><br/>• 경질초음파 + <br/>응급 산부인과 평가"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
@@ -544,7 +544,7 @@ flowchart TD
 
 **요관 결석의 감염 동반 폐쇄 놓침**
 
-* 통증이 호전되었다고 폐쇄·감염이 배제되는 것은 아님. 발열/패혈증 + 요로폐쇄는 응급 감압이 필요한 비뇨기과적 응급 상황
+* 통증이 호전되었다고 폐쇄·감염이 배제되는 것은 아님. 발열/패혈증 + 요로폐쇄는 응급 감압이 필요한 비뇨의학과적 응급 상황
 
 **복벽 통증을 복강 내 질환으로 오진**
 
