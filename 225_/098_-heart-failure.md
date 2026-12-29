@@ -38,7 +38,7 @@ _✽심부전 증상 : 호흡곤란(dyspnea), 피로(fatigue), 운동 내성 저
 <table><thead><tr><th width="180">병인군</th><th>대표 질환·상태</th></tr></thead><tbody><tr><td><strong>허혈성 심근병증</strong></td><td>허혈성 심질환, 심근경색, 관상동맥질환</td></tr><tr><td><strong>고혈압성 심근병증</strong></td><td>고혈압성 심장질환</td></tr><tr><td><strong>판막성 심근병증</strong></td><td>석회화 대동맥판질환, 퇴행성 승모판질환, 류마티스성·선천성 판막질환</td></tr><tr><td><strong>부정맥 관련 심근병증</strong></td><td>조절되지 않는 AF, 빈맥·PVC·심실비동기·우심실 조율 유발 심근병증</td></tr><tr><td><strong>침윤성 심근병증</strong></td><td>심장 아밀로이드증, 혈색소침착증, Fabry병, 당원축적병, 종양 침윤</td></tr><tr><td><strong>감염성 심근병증</strong></td><td>바이러스성 심근염, Chagas병, HIV, Lyme병</td></tr><tr><td><strong>염증성 심근병증</strong></td><td>자가면역질환, sarcoidosis, 과민반응</td></tr><tr><td><strong>독성 심근병증</strong></td><td>약제 유발 심장독성, 알코올·코카인·암페타민 등 물질 사용</td></tr><tr><td><strong>유전성 심근병증</strong></td><td>비후성·확장성·제한성·부정맥유발성 심근병증, 비확장성 좌심실 심근병증</td></tr><tr><td><strong>심낭질환</strong></td><td>수축성 심낭염</td></tr><tr><td><strong>대사·영양결핍 관련</strong></td><td>비만, 당뇨병, 갑상선질환, thiamine·selenium 결핍, 선천성 대사 이상</td></tr><tr><td><strong>임신 관련 심근병증</strong></td><td>주산기 심근병증</td></tr><tr><td><strong>스트레스 유발 심근병증</strong></td><td>Takotsubo 심근병증</td></tr><tr><td><strong>폐질환·우심부전 관련</strong></td><td>COPD, 간질성 폐질환, 진폐증, 폐동맥고혈압</td></tr><tr><td><strong>선천성 심근병증</strong></td><td>체순환 우심실 부전, Fontan 순환, 교정된 Fallot 4징</td></tr><tr><td><strong>고박출성 심부전</strong></td><td>중증 빈혈, 큰 동정맥루·동정맥기형, 갑상선기능항진증, thiamine 결핍 등</td></tr><tr><td><strong>기타</strong></td><td>신경근육질환, 심내막심근섬유증, Löffler 심내막염 등</td></tr><tr><td><strong>특발성</strong></td><td>원인을 확인하지 못한 심근병증</td></tr></tbody></table>
 
 * 심부전의 원인과 유병 양상은 지역·이주·의료 접근성·사회경제적 환경에 따라 달라질 수 있으므로 환자의 출신 지역과 노출력도 함께 고려함
-* 심장 아밀로이드증 의심 단서(놓치기 쉬우나 치료 가능) : 고령 + 좌심실비대(LVH) 소견인데 심전도 전압은 낮거나 정상인 경우(전압-질량 불일치), 양측 수근관증후군 병력, NP가 임상 중증도에 비해 불균형하게 높은 경우 → 순환기내과에서 혈청·소변 면역고정검사와 혈청 유리경쇄 검사로 AL형을 먼저 또는 뼈스캔과 병행하여 평가하고, PYP/DPD/HMDP 뼈스캔·심장 MRI 등을 시행함. 단클론성 단백질이 있으면 뼈스캔 양성만으로 ATTR형을 확진하지 않으며 조직검사 등을 검토함. ATTR 확진 후에는 TTR 유전자 검사로 유전형·야생형을 구분함
+* 심장 아밀로이드증 의심 단서(놓치기 쉬우나 치료 가능) : 고령 + 좌심실비대(LVH) 소견인데 심전도 전압은 낮거나 정상인 경우(전압-질량 불일치), 양측 수근관증후군·요추관협착증·상완이두근건 파열 병력, 다발신경병증·자율신경 이상, NP가 임상 중증도에 비해 불균형하게 높은 경우 → 순환기내과에서 혈청·소변 면역고정검사와 혈청 유리경쇄 검사로 AL형을 먼저 또는 뼈스캔과 병행하여 평가하고, PYP/DPD/HMDP 뼈스캔·심장 MRI 등을 시행함. 단클론성 단백질이 있으면 뼈스캔 양성만으로 ATTR형을 확진하지 않으며 조직검사 등을 검토함. ATTR 확진 후에는 TTR 유전자 검사로 유전형·야생형을 구분함
 
 ### <mark style="color:orange;">위험인자</mark>
 
@@ -335,6 +335,8 @@ _✽일반 성인 용량이며 혈압·신기능·체중·내약성에 따라 �
 
 _✽K/eGFR의 단위는 각각 mmol/L, ㎖/min/1.73 ㎡임. 고령·CKD·병용약 변경·탈수 시 더 일찍 또는 자주 검사함._
 
+_✽ACEI/ARB/ARNI·MRA·SGLT2i 시작 후 Cr 상승이 기저치 대비 ＜50%이고 eGFR ＞15이면 대체로 허용 범위이며, 일시적 eGFR 감소만으로 중단하지 않음. Cr ＞30% 상승 시의 원인 평가는 약제를 유지하면서 시행할 수 있음. 급성 신손상으로 eGFR ＜15이면 일시 중단이 필요할 수 있음_  <mark style="color:$info;">\[ESC 2026]</mark>
+
 #### <mark style="color:$primary;">ACEI</mark>
 
 * 작용 : RAAS 억제를 통한 preload·afterload 감소, 심실 재형성 억제
@@ -475,7 +477,8 @@ _✽최대 용량은 통상 외래 목표가 아님. furosemide 600 ㎎/d 등 �
 **권고하지 않음 또는 회피**
 
 * Non-DHP CCB(verapamil·diltiazem) : HFrEF에서 피함(음성 변력작용 및 HF 악화 가능); DHP CCB(amlodipine·felodipine)는 HF 치료 목적은 아니나 병존 고혈압·협심증 등에 필요시 사용 가능(mortality benefit 없음)
-* Class IC 항부정맥제 : HFrEF에서 사망 위험 증가
+* Class IC 항부정맥제(flecainide·propafenone)·dronedarone : HFrEF에서 사망 위험 증가로 회피
+* TCA : 저혈압·HF 악화·부정맥 위험이 있어 우울증 치료에는 피함. 약물이 필요하면 sertraline·escitalopram이 비교적 안전하나, HF 환자에서 위약보다 우월한 효과는 뚜렷하지 않음
 * TZD : HFrEF에서 HF 증상 악화 및 입원 위험 증가
 * cilostazol : 울혈성 심부전에서 금기 (☞ [항혈전제, 항응고제](../231_/214_-anti-thrombotics-anti-coagulants.md))
 * fludrocortisone : 수분 저류로 심부전을 악화시킬 수 있어 기립성 저혈압 치료 목적으로는 피함 (☞ [기립성 저혈압](096_-orthostatic-hypotension.md))
