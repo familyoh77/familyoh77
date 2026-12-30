@@ -164,7 +164,7 @@
 
 #### <mark style="color:$primary;">항산균 도말 및 배양 검사</mark>
 
-* 목적 : 결핵균 확인, 전염성 평가(도말), 약제감수성검사용 균주 확보(배양)
+* 목적 : 결핵균 확인, 전염성 평가(도말), 약제감수성검사용 균주 확보(배양<mark style="background-color:red;">; ☞ 「활동성 결핵 치료」의 「약제감수성검사」</mark>)
 * 3회(최소 2회) 채담하며, 1회차는 즉시, 2·3회차는 아침 기상 직후 시행
 
 #### <mark style="color:$primary;">결핵균 핵산증폭검사 (NAAT; Tb-PCR)</mark>
@@ -185,24 +185,6 @@
 * 대상 : 폐외 결핵 진단 또는 치료 반응 평가가 필요한 경우
 * 조직 검체에 대해 항산균 배양 검사와 Tb-PCR 검사를 함께 시행
 * 배양용 조직은 포르말린에 넣지 않고 멸균 용기에 별도로 제출함
-
-### <mark style="color:orange;">약제감수성검사 (Drug Susceptibility Testing, DST)</mark>
-
-* <mark style="background-color:red;">목적 : 결핵균의 항결핵제 내성 여부를 확인하여 효과적인 치료 약제를 선택함</mark>
-* <mark style="background-color:red;">신속감수성검사 (Molecular DST) : 약제 내성과 관련된 유전자 변이를 검출하는 분자생물학적 검사; 수 시간\~수일 이내에 결과 확인 가능</mark>
-  * <mark style="background-color:red;">Xpert MTB/RIF 및 Ultra : RIF 내성 확인(INH 내성은 확인할 수 없음)</mark>
-  * <mark style="background-color:red;">LPA (line probe assay) : INH·RIF 내성 확인</mark>
-  * <mark style="background-color:red;">퀴놀론 신속감수성검사(이차 약제 LPA 등) : fluoroquinolone 내성 확인</mark>
-* <mark style="background-color:red;">통상감수성검사 (Phenotypic DST) : 항결핵제가 포함된 배지에서 결핵균의 증식 여부를 확인하는 검사; 다양한 항결핵제에 대한 감수성을 평가할 수 있으나 결과 확인까지 수주 이상 소요됨</mark>
-
-**검사 대상과 재검사**
-
-* <mark style="background-color:red;">모든 결핵 환자의 첫 배양 균주에 대해 신속감수성검사(INH, RIF)와 통상감수성검사를 함께 시행함</mark>
-  * <mark style="background-color:red;">도말 양성이면 배양을 기다리지 않고 객담 검체로 신속감수성검사를 시행할 수 있음</mark>
-* <mark style="background-color:red;">INH 또는 RIF 내성이 확인되면 fluoroquinolone 및 내성결핵 치료에 필요한 약제의 감수성검사를 추가 시행함</mark>
-* <mark style="background-color:red;">치료 3개월 후에도 배양 양성이 지속되거나 음전 후 다시 양전되면 약제감수성검사를 반복함</mark> <mark style="color:$info;">\[결핵 진료지침 2024]</mark>
-  * <mark style="background-color:red;">NTM 여부도 함께 확인함</mark>
-* <mark style="background-color:red;">감수성검사 결과를 기다리느라 필요한 결핵 치료를 지연하지 않으며, 결과에 따라 치료 처방을 조정함</mark>
 
 ### <mark style="color:orange;">면역학적 검사</mark>
 
@@ -368,7 +350,25 @@
 
 * 병력 청취 : 항결핵제 부작용 발생 위험 평가, 임신 가능성
 * 기저 검사 : 시력, CBC, LFT(AST, ALT, ALP, 빌리루빈), RFT(Cr)<mark style="background-color:red;">; 필요시 HIV, B형/C형 간염, 당뇨 검사</mark>
-* 약제감수성검사 : 치료 시작 시 얻은 배양 양성 결핵균에 대해 시행
+* <mark style="background-color:red;">약제감수성검사 : 첫 배양 균주로 시행 (☞ 아래 「약제감수성검사」)</mark>
+
+### <mark style="color:orange;">약제감수성검사 (Drug Susceptibility Testing, DST)</mark>
+
+* <mark style="background-color:red;">목적 : 결핵균의 항결핵제 내성 여부를 확인하여 효과적인 치료 약제를 선택함</mark>
+* <mark style="background-color:red;">신속감수성검사 (Molecular DST) : 약제 내성과 관련된 유전자 변이를 검출하는 분자생물학적 검사; 수 시간\~수일 이내에 결과 확인 가능</mark>
+  * <mark style="background-color:red;">Xpert MTB/RIF 및 Ultra : RIF 내성 확인(INH 내성은 확인할 수 없음)</mark>
+  * <mark style="background-color:red;">LPA (line probe assay) : INH·RIF 내성 확인</mark>
+  * <mark style="background-color:red;">퀴놀론 신속감수성검사(이차 약제 LPA 등) : fluoroquinolone 내성 확인</mark>
+* <mark style="background-color:red;">통상감수성검사 (Phenotypic DST) : 항결핵제가 포함된 배지에서 결핵균의 증식 여부를 확인하는 검사; 다양한 항결핵제에 대한 감수성을 평가할 수 있으나 결과 확인까지 수주 이상 소요됨</mark>
+
+**검사 대상과 재검사**
+
+* <mark style="background-color:red;">모든 결핵 환자의 첫 배양 균주에 대해 신속감수성검사(INH, RIF)와 통상감수성검사를 함께 시행함</mark>
+  * <mark style="background-color:red;">도말 양성이면 배양을 기다리지 않고 객담 검체로 신속감수성검사를 시행할 수 있음</mark>
+* <mark style="background-color:red;">INH 또는 RIF 내성이 확인되면 fluoroquinolone 및 내성결핵 치료에 필요한 약제의 감수성검사를 추가 시행함</mark>
+* <mark style="background-color:red;">치료 3개월 후에도 배양 양성이 지속되거나 음전 후 다시 양전되면 약제감수성검사를 반복함</mark> <mark style="color:$info;">\[결핵 진료지침 2024]</mark>
+  * <mark style="background-color:red;">NTM 여부도 함께 확인함</mark>
+* <mark style="background-color:red;">감수성검사 결과를 기다리느라 필요한 결핵 치료를 지연하지 않으며, 결과에 따라 치료 처방을 조정함</mark>
 
 ### <mark style="color:orange;">초치료 (New patient)</mark>
 
