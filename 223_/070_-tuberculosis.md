@@ -8,7 +8,7 @@
 * 경과 : 감염된 사람의 대부분은 면역 기전에 의해 결핵균이 억제되어 잠복결핵감염 상태로 지내며, 그중 일부에서 향후 결핵이 발병함; 나머지 일부는 감염 후 균이 지속적으로 증식하여 결핵으로 진행함
   * 결핵 발병 위험은 감염 후 첫 2년간 가장 높음
 * 역학 : 2025년 한 해 신고된 결핵 환자는 17,070명(인구 10만 명당 33.5명)이며, 65세 이상이 62.5%를 차지함(65세 이상 인구 10만 명당 101.5명)
-  * 잠복결핵감염률 추정치 : 33.2% (2016년 국민건강영양조사, TST 경결 ≥10 ㎜ 비율); BCG·NTM에 의한 위양성 등으로 실제 LTBI 유병률과 차이가 있을 수 있음
+  * 잠복결핵감염률 추정치 : 33.2% (2016년 국민건강영양조사, TST 경결 ≥10 ㎜ 비율); BCG와 NTM에 의한 위양성 등으로 실제 LTBI 유병률과 차이가 있을 수 있음
 * 신고 : 결핵 환자 또는 결핵 의사환자를 진단·치료하거나 환자가 사망한 경우(검안 포함) 24시간 이내 [질병보건통합관리시스템](https://is.kdca.go.kr)에 등록하거나, 신고기관 소재지 관할 보건소에 팩스로 신고
 
 {% hint style="info" %}
@@ -386,7 +386,7 @@ graph TD
 * 기저 검사 : 시력, CBC, LFT(AST, ALT, ALP, 빌리루빈), RFT(Cr); 필요시 HIV, B형/C형 간염, 당뇨 검사
 * 약제감수성검사 : 첫 배양 균주로 시행 (☞ 아래 「약제감수성검사」)
 
-### <mark style="color:orange;">약제감수성검사 (Drug Susceptibility Testing, DST)</mark>
+#### <mark style="color:$primary;">약제감수성검사 (Drug Susceptibility Testing, DST)</mark>
 
 * 목적 : 결핵균의 항결핵제 내성 여부를 확인하여 효과적인 치료 약제를 선택함
 * 신속감수성검사 (Molecular DST) : 약제 내성과 관련된 유전자 변이를 검출하는 분자생물학적 검사; 수 시간\~수일 이내에 결과 확인 가능
@@ -436,8 +436,8 @@ graph TD
 <table data-search="false"><thead><tr><th width="204">검사법 / 개월</th><th width="50">기저</th><th width="47">1</th><th width="47">2</th><th width="47">3</th><th width="47">4</th><th width="47">5</th><th width="47">6</th><th width="47">7</th><th width="47">8</th><th width="50">종결</th></tr></thead><tbody><tr><td><strong>미생물검사</strong></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>객담 항산균 도말·배양검사</td><td>●</td><td>●</td><td>●</td><td>○</td><td>○</td><td></td><td></td><td></td><td></td><td>○</td></tr><tr><td>Xpert MTB/RIF 검사</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>신속감수성검사</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>통상감수성검사</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>흉부 X선/기타영상검사</td><td>●</td><td>○</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>●</td></tr><tr><td><strong>임상적 평가</strong></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>체중</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td></td></tr><tr><td>증상·약물순응도 평가</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td></td></tr><tr><td>시력평가</td><td>●</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td><strong>검사실 검사</strong></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>CBC</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td>간기능</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td>신기능</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td>HIV</td><td>○</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>B/C형 간염</td><td>○</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>당뇨</td><td>○</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>폐기능 검사</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>○</td></tr></tbody></table>
 
 > _● 반드시 시행, ○ 필요시 시행_\
-> _종결 : 6개월 또는 9개월 치료를 마치는 시점_\
-> _통상감수성검사 : 치료 시작 시 채취한 검체의 첫 배양 양성 균주로 시행하며, 결과 확인까지 수주 이상 소요됨_
+> _&#xC885;결 : 6개월 또는 9개월 치료를 마치는 시점_\
+> _&#xD1B5;상감수성검사 : 치료 시작 시 채취한 검체의 첫 배양 양성 균주로 시행하며, 결과 확인까지 수주 이상 소요됨_
 
 <p align="center"><em><mark style="color:$info;">Ref. 결핵 진료지침 2024, 표 5</mark></em></p>
 
