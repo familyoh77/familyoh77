@@ -81,8 +81,8 @@
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* <mark style="background-color:red;">치료 4개월 이후 배양 양성</mark> `치료 실패 의심` `약제 내성`
-* <mark style="background-color:red;">이전 치료 실패력</mark> `약제 내성 위험`
+* 치료 4개월 이후 배양 양성 `치료 실패 의심` `약제 내성`
+* 이전 치료 실패력 `약제 내성 위험`
 * HIV 감염인 또는 면역억제제 투여 중 발생한 결핵 `면역저하 동반 결핵`
 * 다른 경고 소견 없이 원인 불명으로 2주 이상 지속되는 기침 `폐결핵`
 * 치료 2개월 시점의 객담 배양 양성 지속 `치료 반응 지연` `약제 내성`
@@ -114,7 +114,7 @@
 
 ### <mark style="color:orange;">진단 및 조치</mark>
 
-* 폐결핵 의심 시 흉부 X선, 객담 항산균 도말 및 배양 검사, <mark style="background-color:red;">TB-PCR</mark> 검사를 시행하고 결과에 따라 조치
+* 폐결핵 의심 시 흉부 X선, 객담 항산균 도말 및 배양 검사, TB-PCR 검사를 시행하고 결과에 따라 조치
 * 결핵 환자·의사환자로 진단하면 24시간 이내 신고 (☞ 위 「일반 사항」)
 
 ***
@@ -212,12 +212,12 @@ graph TD
 * 자동화된 real-time PCR 검사로, MTB DNA와 RIF 내성 변이를 2시간 내에 진단
 * 재치료·중증 결핵·HIV 감염 등 신속한 진단과 RIF 내성 확인이 필요한 경우 특히 유용함
 * Xpert Ultra : 기존 Xpert보다 민감도 향상(특히 도말 음성·소아·저균량 결핵)
-* <mark style="background-color:red;">RIF 내성이 검출되면 추가 감수성검사를 시행하고 전문 의료기관에 의뢰함; 내성 가능성이 낮은 상황에서는 재검 또는 다른 감수성검사로 확인함</mark>
+* RIF 내성이 검출되면 추가 감수성검사를 시행하고 전문 의료기관에 의뢰함; 내성 가능성이 낮은 상황에서는 재검 또는 다른 감수성검사로 확인함
 
 ### <mark style="color:orange;">조직 검사</mark>
 
 * 대상 : 폐외 결핵 진단 또는 치료 반응 평가가 필요한 경우
-* 조직 검체에 대해 항산균 배양 검사와 <mark style="background-color:red;">TB-PCR</mark> 검사를 함께 시행
+* 조직 검체에 대해 항산균 배양 검사와 TB-PCR 검사를 함께 시행
 * 배양용 조직은 포르말린에 넣지 않고 멸균 용기에 별도로 제출함
 
 ### <mark style="color:orange;">면역학적 검사</mark>
@@ -437,7 +437,7 @@ graph TD
 
 > _● 반드시 시행, ○ 필요시 시행_\
 > _종결 : 6개월 또는 9개월 치료를 마치는 시점_\
-> _<mark style="background-color:red;">통상감수성검사 : 치료 시작 시 채취한 검체의 첫 배양 양성 균주로 시행하며, 결과 확인까지 수주 이상 소요됨</mark>_
+> _통상감수성검사 : 치료 시작 시 채취한 검체의 첫 배양 양성 균주로 시행하며, 결과 확인까지 수주 이상 소요됨_
 
 <p align="center"><em><mark style="color:$info;">Ref. 결핵 진료지침 2024, 표 5</mark></em></p>
 
@@ -450,7 +450,7 @@ graph TD
   * 항결핵제를 적절히 복용 중이며 객담 검사 음성이고 다른 질환의 가능성이 거의 없으면 기존 치료를 유지
 * 결핵 후 폐 질환 평가 : 치료 종결 시점에 호흡곤란 등의 증상과 영상검사의 후유증을 확인 (☞ 아래 「결핵 후 폐 질환」)
   * 호흡곤란이 있거나 유의미한 후유증이 관찰되면 치료 종결 시점 또는 종결 후 6개월 이내에 폐기능 검사 권고
-* 약제감수성 결핵을 충분히 치료한 환자는 치료 종결 후 정기 추적검사가 필요하지 않으나 재발 고위험군<mark style="background-color:red;">(광범위 병변, 면역저하, 치료 중단·낮은 순응도, 비표준 처방)</mark>은 1\~2년간 추적하며, 결핵 의심 증상이 다시 생기면 즉시 평가함
+* 약제감수성 결핵을 충분히 치료한 환자는 치료 종결 후 정기 추적검사가 필요하지 않으나 재발 고위험군(광범위 병변, 면역저하, 치료 중단·낮은 순응도, 비표준 처방)은 1\~2년간 추적하며, 결핵 의심 증상이 다시 생기면 즉시 평가함
 
 #### <mark style="color:$primary;">초치료 결과 분류</mark>
 
@@ -624,7 +624,7 @@ graph TD
 ##### <mark style="color:cyan;">격리</mark>
 
 * 격리 개시 : 전염력 의심 때부터
-* 환자 : 전염성 결핵이 의심되면 즉시 수술용 마스크를 착용하게 하고 다른 환자와 분리함; <mark style="background-color:red;">격리 중 불가피하게 외출할 때도 착용</mark>
+* 환자 : 전염성 결핵이 의심되면 즉시 수술용 마스크를 착용하게 하고 다른 환자와 분리함; 격리 중 불가피하게 외출할 때도 착용
 * 의료진 : 전염성 결핵 의심 또는 확진 환자를 진료·시술할 때 적합성 검사를 거친 N95급 호흡보호구를 착용
 
 ##### <mark style="color:cyan;">입원 명령</mark>
@@ -749,7 +749,7 @@ graph TD
 
 ## <mark style="color:green;">잠복결핵감염 (LTBI)</mark> <a href="#ltbi" id="ltbi"></a>
 
-* <mark style="background-color:red;">치료하지 않은 정상 면역능 LTBI 환자의 5\~10%에서 일생 동안 활동성 결핵이 발생</mark> (이들 중 ½은 감염 후 2년 이내에 발생)
+* 치료하지 않은 정상 면역능 LTBI 환자의 5\~10%에서 일생 동안 활동성 결핵이 발생 (이들 중 ½은 감염 후 2년 이내에 발생)
 
 #### <mark style="color:$primary;">선별 검사 대상</mark>
 
@@ -926,7 +926,7 @@ class CT0 diagnosis
 * 전염원의 약제감수성 결과가 있으면 이를 참고하여 선택
   * INH 단독 내성 환자의 접촉자 : 4R
   * RIF 단독 내성(통상감수성검사로 확인) 환자의 접촉자 : 9H
-  * MDR/RR-TB 환자의 <mark style="background-color:red;">가족·밀접접촉자</mark>(RIF 내성만 확인되고 INH 감수성을 모르는 경우 포함) 중 LTBI로 진단된 환자 : <mark style="background-color:red;">결핵 전문가에게 의뢰(levofloxacin 6개월 요법 권고; 지표환자의 levofloxacin 내성이 확인된 경우 이 요법에서 제외)</mark>
+  * MDR/RR-TB 환자의 가족·밀접접촉자(RIF 내성만 확인되고 INH 감수성을 모르는 경우 포함) 중 LTBI로 진단된 환자 : 결핵 전문가에게 의뢰(levofloxacin 6개월 요법 권고; 지표환자의 levofloxacin 내성이 확인된 경우 이 요법에서 제외)
 * 치료 완료 기준 : 다음 기간 내에 처방 약제의 80% 이상 복용
   * 4R 6개월, 3HR 4개월, 9H 12개월
   * 잠복결핵감염 검진사업의 치료판정에서는 각각 160일, 120일, 360일
@@ -1053,7 +1053,7 @@ class CT0 diagnosis
 * 질병관리청. [2027 국가결핵관리지침](https://www.kdca.go.kr/bbs/kdca/55/313744/artclView.do). 2026
   * 신고(27\~28쪽), 가족접촉자 조사(55\~59쪽), 전염성 추정 기간(77\~78쪽)
   * 접촉자의 LTBI 검사와 치료·추적 관리(103\~116쪽), 내성 결핵 접촉자(113, 115쪽)
-  * 약제감수성검사(122, 337쪽), 등교·출근 제한과 해제(160\~163쪽), <mark style="background-color:red;">입원 명령</mark>(171\~173쪽)
+  * 약제감수성검사(122, 337쪽), 등교·출근 제한과 해제(160\~163쪽), 입원 명령(171\~173쪽)
   * LTBI 치료·추적검사와 치료판정(244\~246쪽), 산정특례(250\~251쪽), 고용상 불이익 금지(254, 416쪽)
   * 결핵 고위험국가(284쪽), 의무기관 종사자 검진(413\~415쪽)
 * 질병관리청. [결핵 및 잠복결핵감염관리 표준상담 사례집](https://www.kdca.go.kr/bbs/kdca/49/312883/artclView.do). 2026
@@ -1063,7 +1063,7 @@ class CT0 diagnosis
 * Saukkonen JJ, et al. [Updates on the Treatment of Drug-Susceptible and Drug-Resistant Tuberculosis: An Official ATS/CDC/ERS/IDSA Clinical Practice Guideline](https://doi.org/10.1164/rccm.202410-2096ST). Am J Respir Crit Care Med 2025;211(1):15-33
   * 4개월 rifapentine-moxifloxacin 요법
 * Nahid P, et al. [ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis](https://www.idsociety.org/practice-guideline/treatment-of-drug-susceptible-tb/). Clin Infect Dis 2016;63(7):e147-e195
-  * <mark style="background-color:red;">간독성 후 단계적 약제 재투여, 비만·신질환 환자의 용량 및 특수 상황의 치료</mark>
+  * 간독성 후 단계적 약제 재투여, 비만·신질환 환자의 용량 및 특수 상황의 치료
 * CDC. [Tuberculosis Clinical Care for Children](https://www.cdc.gov/tb/hcp/clinical-care/children.html)
   * 소아 접촉자의 창기간 예방치료와 추적 평가
 * CDC. [Core Curriculum on Tuberculosis: What the Clinician Should Know. 7th ed.](https://www.cdc.gov/tb/media/Core_Curriculum_TB_eBook.pdf) 2021
