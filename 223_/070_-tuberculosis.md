@@ -118,37 +118,6 @@
 ***
 
 ```mermaid
-graph TD
-    Start["결핵 의심"]
-    Step1["3회(최소 2회)의 객담<br/>AFB 도말 및 배양 검사<br/>+ 1회의 Xpert MTB/RIF<br/>또는 NAAT"]
-    Case1["AFB (+)<br/>Xpert MTB/RIF (+)<br/>또는 NAAT (+)"]
-    Case2["AFB (-)<br/>Xpert MTB/RIF (+)<br/>또는 NAAT (+)"]
-    Case3["AFB (+)<br/>Xpert MTB/RIF (-)<br/>또는 NAAT (-)"]
-    Case4["AFB (-)<br/>Xpert MTB/RIF (-)<br/>또는 NAAT (-)"]
-    Result1["결핵으로 진단"]
-    Result2["결핵으로 진단¹⁾"]
-    Result3["NTM으로 추정²⁾"]
-    Result4["임상적 판단³⁾"]
-    Start --> Step1
-    Step1 --> Case1
-    Step1 --> Case2
-    Step1 --> Case3
-    Step1 --> Case4
-    Case1 --> Result1
-    Case2 --> Result2
-    Case3 --> Result3
-    Case4 --> Result4
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef lab fill:#e8f8e8,stroke:#4caf50
-    classDef decision fill:#fff9c4,stroke:#ffe082
-    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
-    classDef plain fill:#ECECFF,stroke:#9370DB
-    class Start start
-    class Step1 lab
-    class Case1,Case2,Case3,Case4 decision
-    class Result1,Result2,Result3 diagnosis
-    class Result4 plain
-
 ```
 
 > _NAAT=nucleic acid amplification test; NTM=nontuberculous mycobacteria (비결핵 항산균)_
@@ -184,12 +153,11 @@ graph TD
 
 ##### <mark style="color:cyan;">채담 방법</mark>
 
-* <mark style="background-color:red;">도말·배양, NAAT에 공통으로 적용</mark>
-
 1. 음식물과 세균을 제거하기 위해 물로 입안을 헹구어 냄
 2. 두 번 깊게 숨을 들이쉰 후 서서히 내쉼 → 깊게 숨을 들이쉰 후 세게 숨을 내쉼 → 다시 깊게 숨을 들이쉰 후 기침을 하면서 가래통에 충분한 양(≥3 ㎖)의 가래를 모음
 3. 보관 : 냉장 보관, 가래통이 햇빛에 노출되지 않도록 함(종이로 감싸거나 봉투에 담음)
 
+* <mark style="background-color:red;">도말·배양, NAAT에 공통으로 적용</mark>
 * 전염 위험을 감안하여 외부와 환기가 잘 되는 곳에서 시행
 * 유도객담 채취 : 가래가 잘 나오지 않는 경우 고려; 네뷸라이저로 멸균 고장성 식염수(3\~5%)를 통상 15\~30분간 흡입하여 기침을 유도한 후 가래를 얻음
   * 에어로졸 발생에 따른 공기주의 감염관리 조치가 가능한 환경에서 시행함
@@ -318,15 +286,11 @@ graph TD
   * 신기능 저하·투석 : 용량 또는 투여 간격 조정
   * 소아 : 연령·체중에 따른 별도 용량 적용
 
-<table><thead><tr><th width="150">성분명 (약어)</th><th width="258">1일 용량</th><th width="91">복용</th><th>주요 부작용</th></tr></thead><tbody><tr><td><strong>isoniazid</strong><br>(INH, H)</td><td>5 ㎎/㎏ (최대 300 ㎎)</td><td>공복</td><td>간독성, 말초신경염, 피부 과민 반응</td></tr><tr><td><strong>rifampicin</strong><br>(RIF, R)</td><td>10 ㎎/㎏ (최대 600 ㎎)<br>＜50 ㎏ : 450 ㎎<br>≥50 ㎏ : 600 ㎎</td><td>공복</td><td>간독성, 위장장애, 독감 유사 증상, 혈소판 감소증, 체액 색소 변화</td></tr><tr><td><strong>ethambutol</strong><br>(EMB, E)</td><td>15~20 ㎎/㎏ (최대 1,600 ㎎)</td><td>공복 또는 식후</td><td>시신경병증(시력 저하, 색각 변화)</td></tr><tr><td><strong>pyrazinamide</strong><br>(PZA, Z)</td><td>20~30 ㎎/㎏ (최대 2,000 ㎎)<br>＜50 ㎏ : 1,000 ㎎<br>50~＜70 ㎏ : 1,500 ㎎<br>≥70 ㎏ : 2,000 ㎎</td><td>공복 또는 식후</td><td>간독성, 관절통, 위장장애</td></tr><tr><td><strong>rifabutin</strong><br>(RFB)</td><td>5 ㎎/㎏ (최대 300 ㎎)</td><td>공복 또는 식후</td><td>간독성, 호중구 감소증, 포도막염</td></tr></tbody></table>
+<table><thead><tr><th width="150">성분명 (약어)</th><th width="258">1일 용량</th><th width="91">복용</th><th>주요 부작용</th></tr></thead><tbody><tr><td><strong>isoniazid</strong><br>(INH, H)</td><td>5 ㎎/㎏ (최대 300 ㎎)</td><td>공복</td><td>간독성, 말초신경염, 피부 과민 반응</td></tr><tr><td><strong>rifampicin</strong><br>(RIF, R)</td><td>10 ㎎/㎏ (최대 600 ㎎)<br>•＜50 ㎏ : 450 ㎎<br>•≥50 ㎏ : 600 ㎎</td><td>공복</td><td>간독성, 위장장애, 독감 유사 증상, 혈소판 감소증, 체액 색소 변화</td></tr><tr><td><strong>ethambutol</strong><br>(EMB, E)</td><td>15~20 ㎎/㎏ (최대 1,600 ㎎)</td><td>식사 무관</td><td>시신경병증(시력 저하, 색각 변화)</td></tr><tr><td><strong>pyrazinamide</strong><br>(PZA, Z)</td><td>20~30 ㎎/㎏ (최대 2,000 ㎎)<br>•＜50 ㎏ : 1,000 ㎎<br>•50~＜70 ㎏ : 1,500 ㎎<br>•≥70 ㎏ : 2,000 ㎎</td><td>식사 무관</td><td>간독성, 관절통, 위장장애</td></tr><tr><td><strong>rifabutin</strong><br>(RFB)</td><td>5 ㎎/㎏ (최대 300 ㎎)</td><td>식사 무관</td><td>간독성, 호중구 감소증, 포도막염</td></tr></tbody></table>
 
 * EMB : 치료 전과 치료 중 정기적으로 시력·색각 검사를 시행함. 신기능 저하 또는 고용량 투여 시 독성 위험 증가
-* EMB·PZA : 저체중·비만에서는 체중 구간의 예시 대신 실제 체중당 용량으로 계산하고 최대 용량을 확인함
+* EMB, PZA : 저체중·비만에서는 체중 구간의 예시 대신 실제 체중당 용량으로 계산하고 최대 용량을 확인함
 * 체중을 매달 확인하여 용량을 재평가함
-
-{% hint style="warning" %}
-**내성결핵 약제** : MDR/RR-TB는 약제감수성과 단기 전경구요법의 적응증을 평가하여 전문기관에서 치료함. 현재 핵심 약제는 bedaquiline, linezolid, fluoroquinolone 등이며, 주사제는 전문가가 제한적으로 선택함
-{% endhint %}
 
 #### <mark style="color:$primary;">Isoniazid (INH)</mark>
 
@@ -335,8 +299,8 @@ graph TD
   * 예방 : 위 위험군에서 pyridoxine 25\~50 ㎎/d 병용 (50 ㎎/T <mark style="color:blue;">\[</mark>[<mark style="color:blue;">피리독신</mark>](https://www.health.kr/drug/A11A2070B0077)<mark style="color:blue;">]</mark>)
 * 금기 : 중증 간장애, 급성 간질환 병력, INH에 의한 중증 반응(약물 유발 간염, 약물열, 관절염 등) 병력
 * 약물상호작용
-  * phenytoin·carbamazepine : 농도가 상승할 수 있음; RIF 병용 시에는 반대로 감소할 수 있으므로 혈중 농도와 증상을 확인
-  * 경구 ketoconazole : 병용금기
+  * phenytoin, carbamazepine : 농도가 상승할 수 있음
+  * 경구 ketoconazole : 병용 금기
 
 #### <mark style="color:$primary;">Rifampicin (RIF)</mark>
 
@@ -349,17 +313,16 @@ graph TD
 
 **Rifampicin의 주요 약물상호작용**
 
-<table data-search="false"><thead><tr><th width="259">약제</th><th width="161">상호작용 결과</th><th>임상적 주의사항</th></tr></thead><tbody><tr><td><strong>DOAC</strong> (rivaroxaban, apixaban, dabigatran 등)</td><td>노출량 현저히 감소</td><td>병용을 피하고 대체 항응고 전략을 검토; dabigatran은 병용금기</td></tr><tr><td><strong>tacrolimus / cyclosporine</strong></td><td>농도 현저히 감소</td><td>이식 거부 위험; 전문가 협진과 치료약물농도 모니터링 필요</td></tr><tr><td><strong>Azole 항진균제</strong></td><td>성분별 노출량 감소</td><td>ketoconazole, voriconazole, isavuconazole은 병용금기; 그 밖의 성분은 병용 가능 여부와 대체제를 확인</td></tr><tr><td><strong>HIV 항레트로바이러스제</strong></td><td>요법별로 상호작용 상이</td><td>darunavir, bictegravir, cabotegravir, lenacapavir, doravirine, rilpivirine 등 다수가 병용금기; 항레트로바이러스 요법과 rifamycin 선택·용량을 감염 전문가와 조정</td></tr><tr><td><strong>호르몬 피임제</strong></td><td>피임 효과 감소</td><td>비호르몬성 또는 추가 피임법 사용</td></tr><tr><td><strong>warfarin</strong></td><td>항응고 효과 감소</td><td>INR을 면밀히 추적하고 용량 조정</td></tr><tr><td><strong>일부 혈당강하제·CCB·항경련제</strong></td><td>약효 감소 가능</td><td>nifedipine은 병용금기; 약제별 상호작용 확인 및 임상 지표 모니터링</td></tr><tr><td><strong>전신 스테로이드</strong> (prednisolone 등)</td><td>노출량 현저히 감소</td><td>천식·COPD 악화, 부신기능저하 등에서 치료 반응을 확인하고 용량 조정 검토</td></tr><tr><td><strong>theophylline</strong></td><td>농도 감소</td><td>혈중 농도와 증상을 추적하여 용량 조정; RIF 중단 후에는 농도 상승에 주의</td></tr><tr><td><strong>nirmatrelvir/ritonavir</strong> <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2023071700001"><mark style="color:blue;">팍스로비드</mark></a><mark style="color:blue;">]</mark></td><td>농도 현저히 감소, 항바이러스 효과 상실 가능</td><td>병용금기; RIF 중단 직후에도 효소 유도가 남으므로 다른 코로나19 치료제 검토</td></tr><tr><td><strong>기타 병용금기 약제</strong></td><td>농도 현저히 감소</td><td>C형간염 DAA(sofosbuvir, glecaprevir/pibrentasvir 등), bedaquiline, dronedarone, finerenone, tamoxifen, lurasidone, praziquantel, 다수의 표적항암제</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="211">약제</th><th width="161">상호작용 결과</th><th>임상적 주의사항</th></tr></thead><tbody><tr><td><strong>DOAC</strong> (rivaroxaban, apixaban, dabigatran 등)</td><td>노출량 현저히 감소</td><td>병용을 피하고 대체 항응고 전략을 검토; dabigatran은 병용 금기</td></tr><tr><td><strong>tacrolimus /</strong> <br><strong>cyclosporine</strong></td><td>농도 현저히 감소</td><td>이식 거부 위험; 전문가 협진과 치료약물농도 모니터링 필요</td></tr><tr><td><strong>Azole 항진균제</strong></td><td>성분별 노출량 감소</td><td>ketoconazole, voriconazole, isavuconazole은 병용 금기; 그 밖의 성분은 병용 가능 여부와 대체제를 확인</td></tr><tr><td><strong>HIV 항레트로바이러스제</strong></td><td>요법별로 상호작용 상이</td><td>darunavir, bictegravir, cabotegravir, lenacapavir, doravirine, rilpivirine 등 다수가 병용 금기; 항레트로바이러스 요법과 rifamycin 선택·용량을 감염 전문가와 조정</td></tr><tr><td><strong>호르몬 피임제</strong></td><td>피임 효과 감소</td><td>비호르몬성 또는 추가 피임법 사용</td></tr><tr><td><strong>warfarin</strong></td><td>항응고 효과 감소</td><td>INR을 면밀히 추적하고 용량 조정</td></tr><tr><td><strong>일부 혈당강하제·CCB·항경련제</strong></td><td>약효 감소 가능</td><td>nifedipine은 병용 금기; 약제별 상호작용 확인 및 임상 지표 모니터링</td></tr><tr><td><strong>전신 스테로이드</strong> <br>(prednisolone 등)</td><td>노출량 현저히 감소</td><td>천식·COPD 악화, 부신기능저하 등에서 치료 반응을 확인하고 용량 조정 검토</td></tr><tr><td><strong>theophylline</strong></td><td>농도 감소</td><td>혈중 농도와 증상을 추적하여 용량 조정; RIF 중단 후에는 농도 상승에 주의</td></tr><tr><td><strong>nirmatrelvir/ritonavir</strong> <br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2023071700001"><mark style="color:blue;">팍스로비드</mark></a><mark style="color:blue;">]</mark></td><td>농도 현저히 감소, 항바이러스 효과 상실 가능</td><td>병용 금기; RIF 중단 직후에도 효소 유도가 남으므로 다른 코로나19 치료제 검토</td></tr><tr><td><strong>기타 병용 금기 약제</strong></td><td>농도 현저히 감소</td><td>C형간염 DAA(sofosbuvir, glecaprevir/pibrentasvir 등), bedaquiline, dronedarone, finerenone, tamoxifen, lurasidone, praziquantel, 다수의 표적항암제</td></tr></tbody></table>
 
-* 표 이외의 병용금기 약제는 제품 허가사항과 DUR에서 확인함
+* 표 이외의 병용 금기 약제는 제품 허가사항과 DUR에서 확인함
 * RIF를 중단할 때도 병용약의 용량, 혈중 농도, INR 등을 재평가함
 
 #### <mark style="color:$primary;">Ethambutol (EMB)</mark>
 
 * 400 ㎎/T <mark style="color:blue;">\[</mark>[<mark style="color:blue;">마이암부톨 제피</mark>](https://www.health.kr/drug/A11A0450A0151)<mark style="color:blue;">]</mark>
-* 금기 : 이 약 또는 구성성분에 대한 과민반응 병력, 시신경염
+* 금기 : 이 약 또는 구성 성분에 대한 과민반응 병력, 시신경염
 * 당뇨병, 알코올 중독, 영유아 : 원칙적으로 투여하지 않으며, 꼭 필요하면 위험·편익을 평가하고 시력 검사를 강화함
-* 고용량 재치료(25 ㎎/㎏/d) : 60일 후 15 ㎎/㎏/d로 감량함. 표준 용량 초치료에서는 치료 요법과 약제감수성에 따라 감량 여부를 결정함
 * 시신경병증 부작용 : 시력 저하, 적록 색각 이상, 중심 암점, 주변 시야 장애
   * 용량·투여 기간과 관련. 신기능 저하 또는 ≥25 ㎎/㎏/d 투여 시 위험 증가
   * 시력 모니터링 : 치료 전 기저 시력·색각 검사, 매 방문 시 시각 증상 확인
@@ -380,15 +343,11 @@ graph TD
 #### <mark style="color:$primary;">Rifabutin (RFB)</mark>
 
 * 150 ㎎/C <mark style="color:blue;">\[</mark>[<mark style="color:blue;">마이코부틴</mark>](https://www.health.kr/drug/A11AOOOOO4084)<mark style="color:blue;">]</mark>
-* 목적 : RIF의 약물상호작용 때문에 RIF를 쓰기 어려울 때 대체하는 rifamycin계 약제
-* 항레트로바이러스제 등 병용약에 따라 용량을 조정함. RIF 내성 결핵에서는 교차내성 가능성을 고려하여 전문가가 결정함
+* 용도 : 약물상호작용 때문에 RIF를 쓰기 어려울 때 대체하는 rifamycin계 약제
+* 항레트로바이러스제 등 병용약에 따라 용량을 조정함
+* RIF 내성 결핵에서는 교차내성 가능성을 고려하여 전문가가 결정함
 * CrCl ＜30 ㎖/min : 용량을 절반으로 감량
 * 부작용 : 간독성, 호중구 감소증, 혈소판 감소증, 포도막염. 혈액검사, 간기능, 시각 증상을 확인함
-
-#### <mark style="color:$primary;">주사 항결핵제</mark>
-
-* 내성결핵에서는 전경구요법을 우선하며, amikacin 등 주사제는 감수성·대안·독성 위험을 평가하여 결핵 전문가가 제한적으로 선택
-* 이명, 청력 저하, 어지럼 또는 신기능 악화가 발생하면 즉시 투여 지속 여부를 재평가하고 청력·전정기능·신기능 검사를 시행함
 
 ## <mark style="color:green;">활동성 결핵 치료</mark>
 
@@ -426,10 +385,10 @@ graph TD
 
 #### <mark style="color:$primary;">기저 및 치료 중 추구 검사</mark>
 
-<table data-search="false"><thead><tr><th width="221.7894287109375">검사법</th><th width="55.368499755859375">기저</th><th width="43.789398193359375">1¹⁾</th><th width="44.842132568359375">2</th><th width="44.8421630859375">3</th><th width="44.84210205078125">4</th><th width="44.84210205078125">5</th><th width="44.84210205078125">6</th><th width="44.84210205078125">7</th><th width="44.8421630859375">8</th><th width="49.05267333984375">9²⁾</th></tr></thead><tbody><tr><td><strong>미생물검사</strong></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>객담 항산균 도말·배양검사</td><td>●</td><td>●</td><td>●</td><td>○</td><td>○</td><td></td><td></td><td></td><td></td><td>○</td></tr><tr><td>Xpert MTB/RIF 검사</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>신속감수성검사</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>통상감수성검사</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>흉부 X선/기타영상검사</td><td>●</td><td>○</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>●</td></tr><tr><td><strong>임상적 평가</strong></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>체중</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td></td></tr><tr><td>증상·약물순응도 평가</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td></td></tr><tr><td>시력평가</td><td>●</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td><strong>검사실 검사</strong></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>CBC</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td>간기능</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td>신기능</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td>HIV</td><td>○</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>B/C형 간염</td><td>○</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>당뇨</td><td>○</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>폐기능 검사</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>○</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="221.7894287109375">검사법 / 개월</th><th width="55.368499755859375">기저</th><th width="43.789398193359375">1</th><th width="44.842132568359375">2</th><th width="44.8421630859375">3</th><th width="44.84210205078125">4</th><th width="44.84210205078125">5</th><th width="44.84210205078125">6</th><th width="44.84210205078125">7</th><th width="44.8421630859375">8</th><th width="49.05267333984375">9</th></tr></thead><tbody><tr><td><strong>미생물검사</strong></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>객담 항산균 도말·배양검사</td><td>●</td><td>●</td><td>●</td><td>○</td><td>○</td><td></td><td></td><td></td><td></td><td>○</td></tr><tr><td>Xpert MTB/RIF 검사</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>신속감수성검사</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>통상감수성검사</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>흉부 X선/기타영상검사</td><td>●</td><td>○</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>●</td></tr><tr><td><strong>임상적 평가</strong></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>체중</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td></td></tr><tr><td>증상·약물순응도 평가</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td></td></tr><tr><td>시력평가</td><td>●</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td><strong>검사실 검사</strong></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>CBC</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td>간기능</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td>신기능</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td>HIV</td><td>○</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>B/C형 간염</td><td>○</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>당뇨</td><td>○</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>폐기능 검사</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>○</td></tr></tbody></table>
 
 > _● 반드시 시행, ○ 필요시 시행_\
-> _&#xB9;⁾치료 중 (단위: 개월), ²⁾치료 종결 (6개월 혹은 9개월 치료 종결 시점에 해당)_
+> _&#xC885;결 : 6개월 또는 9개월 치료를 마치는 시점_
 >
 > _도말 또는 배양 양성 환자는 2회 연속 음성이 나올 때까지 매달 객담 도말·배양검사를 시행하고, 치료 종결 시에도 시행함_
 
@@ -437,13 +396,13 @@ graph TD
 
 #### <mark style="color:$primary;">치료 효과 평가</mark>
 
-* 가래 도말 또는 배양 양성 환자 : 치료 시작 후 2회 연속 음성이 나올 때까지 매달 도말·배양 검사 시행, 치료 종결 시점에 마지막 가래 검사 시행
+* 객담 도말 또는 배양 양성 환자 : 도말과 배양이 모두 2회 연속 음성으로 나올 때까지 매달 두 검사를 함께 시행하고, 치료 종결 시점에 마지막 객담 검사(도말 및 배양)를 시행
 * 흉부 X선 단독으로 치료 반응을 평가하지 않음
-* 임상적으로 치료 실패가 의심되는 경우 : 추가 가래 도말·배양 및 신속감수성검사 → 배양 양성 시 이 결핵균에 대해 약제감수성검사 추가 시행
+* 임상적으로 치료 실패가 의심되는 경우에는 추가 가래 도말·배양 및 신속감수성검사 → 배양 양성 시 이 결핵균에 대해 약제감수성검사 추가 시행
 * 역설적 반응 : 치료 도중(흔히 치료 시작 후 수주\~3개월 사이) 치료 실패 없이 면역 반응 증가로 임상 증상 및 영상 소견이 일시적으로 악화되는 현상(고열, 림프절염 발생/악화, CNS 병변 악화, 폐결핵 병변 악화, 흉수 증가)
   * 항결핵제를 적절히 복용 중이며 객담 검사 음성이고 다른 질환의 가능성이 거의 없으면 기존 치료를 유지
-* 치료 종결 시점에 결핵 후 폐 질환에 대하여 평가
-  * 호흡곤란이 있거나 영상검사에서 유의미한 후유증이 관찰되면 치료 종결 시점 혹은 종결 후 6개월 이내에 폐기능 검사 권고
+* 결핵 후 폐 질환 평가 : 치료 종결 시점에 호흡곤란 등의 증상과 영상검사의 후유증을 확인 (☞ 아래 「결핵 후 폐 질환」)
+  * 호흡곤란이 있거나 유의미한 후유증이 관찰되면 치료 종결 시점 또는 종결 후 6개월 이내에 폐기능 검사 권고
 
 #### <mark style="color:$primary;">초치료 결과 분류</mark>
 
@@ -458,7 +417,8 @@ graph TD
 
 #### <mark style="color:$primary;">결핵 후 폐 질환 (Post-TB Lung Disease, PTLD)</mark>
 
-* 치료 종결 ≠ 폐기능 회복 : 세균학적 치료 성공 후에도 상당수 환자에서 만성 폐기능 손상이 남음
+* 치료 종결이 곧 폐기능 회복을 의미하지는 않음
+  * 세균학적 치료 성공 후에도 상당수 환자에서 만성 폐기능 손상이 남음
 * 주요 후유증 : 기관지 확장증, 만성 기류 제한(COPD 유사 패턴), 파괴폐(destroyed lung), 반복 세균 감염, 객혈, 제한성 환기 장애, 만성 저산소혈증
 * 감별 : 치료 종결 후 새로운 증상이나 영상 변화가 나타나면 재발 결핵, NTM 폐질환, 만성 폐 아스페르길루스증, 폐암, 기관지 확장증의 감염성 악화를 감별함
 * 위험인자 : 치료 지연, 중증 병변, 공동 형성, 반복 결핵, 흡연, 당뇨병
@@ -540,19 +500,19 @@ graph TD
 
 #### <mark style="color:$primary;">내성 결핵</mark>
 
-**INH 단독 내성 결핵**
+##### <mark style="color:cyan;">INH 단독 내성 결핵</mark>
 
 * INH 내성이 확인된 시점부터 INH를 중단하고 RIF·EMB·PZA·levofloxacin으로 6개월 치료
 * 공동이 없고 배균량이 적은 경우 PZA를 3개월 이내로 단축할 수 있으나 RIF·EMB·levofloxacin은 6개월 유지
 * 전체 치료 기간은 levofloxacin 투여 6개월을 기준으로 함; 공동·양측성 침범 등 병변이 광범위하면 6개월 초과 치료를 고려할 수 있음
 * PZA 또는 fluoroquinolone 동반 내성과 추가 RIF 내성 여부를 신속히 확인하고 전문가와 처방을 조정
 
-**RIF 단독 내성 결핵**
+##### <mark style="color:cyan;">RIF 단독 내성 결핵</mark>
 
 * Xpert 등에서 RIF 내성이 확인되면 우선 RR-TB로 진단하고, 신속 및 통상 약제감수성검사로 RIF 단독내성과 MDR-TB를 감별
 * RIF 단독내성도 MDR/RR-TB 치료 범주에 따라 단기 전경구요법 또는 개별화 장기요법을 선택하므로 전문 의료기관에 의뢰
 
-**다제 내성 (MDR) 결핵 및 광범위 약제 내성 (XDR) 결핵**
+##### <mark style="color:cyan;">다제 내성 (MDR) 결핵 및 광범위 약제 내성 (XDR) 결핵</mark>
 
 * 정의 : RR-TB는 RIF 내성, MDR-TB는 최소 INH와 RIF에 동시 내성, pre-XDR-TB는 MDR/RR-TB + fluoroquinolone 내성, XDR-TB는 pre-XDR-TB + bedaquiline 또는 linezolid 내성
 * 전문 의료기관에 의뢰
@@ -562,6 +522,11 @@ graph TD
   * MDR-END : levofloxacin + delamanid + linezolid + pyrazinamide, 총 40주(배양 음전이 치료 시작 후 3\~6개월 사이이면 52주)
 * 국내 2024 지침에서는 fluoroquinolone 내성 MDR-TB(pre-XDR-TB)에 적응증을 충족하면 6개월 BPaL 요법을 우선 고려함. WHO 2026의 중증도별 요법은 아래 참고
 * 18\~20개월 개별화 장기요법은 단기요법의 적응증을 충족하지 않거나 내성·부작용·치료 반응으로 단기요법을 유지할 수 없는 경우에 사용
+
+##### <mark style="color:cyan;">주사 항결핵제</mark>
+
+* 내성결핵에서는 전경구요법을 우선하며, amikacin 등 주사제는 감수성·대안·독성 위험을 평가하여 결핵 전문가가 제한적으로 선택
+* 이명, 청력 저하, 어지럼 또는 신기능 악화가 발생하면 즉시 투여 지속 여부를 재평가하고 청력·전정기능·신기능 검사를 시행함
 
 {% hint style="info" %}
 **내성결핵 단기요법의 적용**
@@ -833,8 +798,8 @@ graph TD
 > ```
 > 유한짓정 100 ㎎/T  3T  qd 공복
 > 리포덱스정 600 ㎎/T  1T  qd 공복
-> 유한피라진아미드정 500 ㎎/T  3T  qd 공복 또는 식후
-> 마이암부톨제피정 400 ㎎/T  3T  qd 공복 또는 식후
+> 유한피라진아미드정 500 ㎎/T  3T  qd 식사 무관
+> 마이암부톨제피정 400 ㎎/T  3T  qd 식사 무
 > 신일피리독신정 50 ㎎/T  1T  qd
 > ```
 >
