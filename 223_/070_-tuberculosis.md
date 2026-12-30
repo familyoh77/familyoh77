@@ -9,7 +9,7 @@
   * 결핵 발병 위험은 감염 후 첫 2년간 가장 높음
 * 역학 : 2025년 한 해 신고된 결핵 환자는 17,070명(인구 10만 명당 33.5명)이며, 65세 이상이 62.5%를 차지함(65세 이상 인구 10만 명당 101.5명)
   * 잠복결핵감염률 : 33.2% (2016년 국민건강영양조사, TST ≥10 ㎜ 기준)
-* 신고 : 결핵 환자 또는 결핵 의사환자를 <mark style="background-color:red;">진단·치료하거나 환자가 사망한 경우(검안 포함)</mark> 24시간 이내 [질병보건통합관리시스템](https://is.kdca.go.kr)에 등록하거나, 신고기관 소재지 관할 보건소에 팩스로 신고
+* 신고 : 결핵 환자 또는 결핵 의사환자를 진단·치료하거나 환자가 사망한 경우(검안 포함) 24시간 이내 [질병보건통합관리시스템](https://is.kdca.go.kr)에 등록하거나, 신고기관 소재지 관할 보건소에 팩스로 신고
 
 {% hint style="info" %}
 전염력은 객담 도말 양성, 공동성 병변, 기침 강도, 균량과 밀접하게 연관됨. PCR(Xpert/NAAT) (+), 도말 (-)인 환자는 전염력이 상대적으로 낮을 수 있음. 전염력은 임상 소견을 종합하여 최종 판단함
@@ -18,7 +18,7 @@
 ### <mark style="color:orange;">용어 정의</mark>
 
 * **초감염 결핵 (Primary tuberculosis)** : 결핵균에 처음 감염된 후 균이 억제되지 않고 지속적으로 증식하여 발병하는 결핵; 주로 소아에서 발생하며, 소아 결핵의 대부분은 초감염 후 1년 이내에 발병함
-* **활동성 결핵** : 결핵 병변에서 결핵균이 증식하면서 병을 일으키고 있는 상태. <mark style="background-color:red;">초감염, LTBI의 재활성화 또는 재감염에 의함</mark>. 다음의 두 부류로 분류
+* **활동성 결핵** : 결핵 병변에서 결핵균이 증식하면서 병을 일으키고 있는 상태. 초감염, LTBI의 재활성화 또는 재감염에 의함. 다음의 두 부류로 분류
   1. 도말, 배양, PCR 검사 등 세균학적으로 진단된 결핵
   2. 세균학적으로 진단되지는 않았지만 증상, 영상검사, 조직검사 등으로 진단된 결핵
 * **전염성 결핵** : 다음 중 하나 이상에 해당
@@ -32,7 +32,7 @@
     1. TST 또는 IGRA로 결핵균 감염을 확인
     2. 병력·증상·흉부 X선으로 활동성 결핵을 배제 (결핵 의심 증상이나 흉부 X선 이상이 있으면 세균학적 검사 추가)
 * **재활성화 결핵 (Reactivation TB)** : LTBI 상태에서 면역 기전이 약해지면서 결핵균이 활성화되어 결핵이 발병한 상태
-  * <mark style="background-color:red;">치료하지 않은 정상 면역능 LTBI 환자의 5\~10%에서 일생 동안 결핵이 발병하며</mark>, 발병 사례의 ½이 감염 후 첫 2년 내 발생
+  * 치료하지 않은 정상 면역능 LTBI 환자의 5\~10%에서 일생 동안 결핵이 발병하며, 발병 사례의 ½이 감염 후 첫 2년 내 발생
   * 발병 위험은 HIV 감염·TNF 길항제 사용·투석 등에서 크게 높고, 당뇨병에서는 약 3배 높음
 * **자연 치유된 결핵 병변 (Spontaneously healed TB lesion)** : 흉부 X선에서 과거 결핵에 합당한 섬유화 등이 있으면서 활동성 결핵이 배제되고 결핵이나 LTBI 치료 경력이 없는 경우
   * 결핵 발병 위험이 높으므로 활동성 결핵을 배제한 뒤 HIV 감염, 장기이식 관련 면역억제제 또는 TNF 길항제 사용 등 고위험군에서는 LTBI 검사 없이 치료할 수 있고, 그 외에는 LTBI 검사 결과와 치료의 위험·편익을 고려하여 결정
@@ -57,7 +57,7 @@
 <mark style="color:$danger;">**즉각 조치**</mark>
 
 * 다량이거나 증가하는 객혈, 또는 기도 유지 곤란·저산소혈증·혈역학적 불안정을 동반한 객혈 `생명위협 객혈` `공동성 폐결핵` `결핵 후 기관지 확장증`
-* 급격히 진행하는 호흡부전, 안정 시 SpO₂ ＜90% 또는 <mark style="background-color:red;">성인 호흡수 ≥30회/분</mark>
+* 급격히 진행하는 호흡부전, 안정 시 SpO₂ ＜90% 또는 성인 호흡수 ≥30회/분
 * 극심한 두통, 의식 변화, 경부 강직, 광선 공포증 `결핵성 수막염`
 * 고열·전신 소모와 흉부 X선의 미만성 좁쌀 음영 `속립성 결핵`
 * 심낭 삼출과 저혈압·경정맥 팽대 등 쇼크 전구 증상 `결핵성 심낭염` `심장눌림증`
@@ -72,7 +72,7 @@
 * 새로 발생한 소량 객혈·혈담 `공동성 폐결핵` `결핵 후 기관지 확장증` `폐암`
 * 안정 시 SpO₂ 90\~92% (만성 저산소혈증 환자는 평소 수치와 비교)
 * 중증 면역저하자에서 뇌·척추·복막·신장 침범을 시사하는 증상 `폐외 결핵`
-* <mark style="background-color:red;">RIF 내성 검출</mark> `MDR/RR-TB`
+* RIF 내성 검출 `MDR/RR-TB`
 * 항결핵제 복용 중 황달, 콜라색 소변, 지속되는 구역·구토·식욕 부진, 심한 피로 `약물 유발 간손상`
 * 간염 증상을 동반한 ALT ≥3×ULN 또는 증상 없는 ALT ≥5×ULN `약물 유발 간손상`
 * 항결핵제 복용 중 새로 생긴 자반·점상출혈·멍 `RIF 유발 혈소판 감소`
@@ -81,7 +81,8 @@
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* <mark style="background-color:red;">치료 4개월 이후 배양 양성 또는 이전 치료 실패력</mark> `치료 실패 의심`
+* <mark style="background-color:red;">치료 4개월 이후 배양 양성</mark> `치료 실패 의심` `약제 내성`
+* <mark style="background-color:red;">이전 치료 실패력</mark> `약제 내성 위험`
 * HIV 감염인 또는 면역억제제 투여 중 발생한 결핵 `면역저하 동반 결핵`
 * 다른 경고 소견 없이 원인 불명으로 2주 이상 지속되는 기침 `폐결핵`
 * 치료 2개월 시점의 객담 배양 양성 지속 `치료 반응 지연` `약제 내성`
@@ -106,14 +107,14 @@
 ### <mark style="color:orange;">검사 대상</mark>
 
 * 환자 접촉자 (☞ [접촉자 관리](070_-tuberculosis.md#contact-investigation))
-* <mark style="background-color:red;">뚜렷한 원인 없이 2주 이상 기침이 지속되면 객담 유무와 관계없이 결핵 가능성을 고려하여 검사</mark>
+* 뚜렷한 원인 없이 2주 이상 기침이 지속되면 객담 유무와 관계없이 결핵 가능성을 고려하여 검사
 * 결핵 검진 대상자 : 해당 사업·시설의 기준에 따라 정기 흉부 X선 검진을 시행
   * ≥65세 : 사업 대상 여부와 개인별 결핵 위험을 확인하여 검진 여부와 주기를 결정
 * 고령자·당뇨병·면역저하자에서는 기침이 경미하거나 없더라도 설명되지 않는 흉부 X선 이상이 있으면 결핵 평가를 시행함
 
 ### <mark style="color:orange;">진단 및 조치</mark>
 
-* 폐결핵 의심 시 흉부 X선, 객담 항산균 도말 및 배양 검사, Tb-PCR 검사를 시행하고 결과에 따라 조치
+* 폐결핵 의심 시 흉부 X선, 객담 항산균 도말 및 배양 검사, <mark style="background-color:red;">TB-PCR</mark> 검사를 시행하고 결과에 따라 조치
 * 결핵 환자·의사환자로 진단하면 24시간 이내 신고 (☞ 위 「일반 사항」)
 
 ***
@@ -153,13 +154,13 @@ graph TD
 
 > _NAAT=nucleic acid amplification test; NTM=nontuberculous mycobacteria (비결핵 항산균)_
 >
-> ¹⁾_과거 결핵 치료력이 있거나 사전 확률이 낮은 경우, Xpert Ultra trace 결과는 사균 DNA 검출 가능성을 고려하여 배양과 임상 소견으로 해석함. <mark style="background-color:red;">trace에서는 RIF 내성을 판정할 수 없음</mark>_
+> ¹⁾_과거 결핵 치료력이 있거나 사전 확률이 낮은 경우, Xpert Ultra trace 결과는 사균 DNA 검출 가능성을 고려하여 배양과 임상 소견으로 해석함. trace에서는 RIF 내성을 판정할 수 없음_
 >
 > ²⁾_NTM으로 추정되더라도 다른 검체로 NAAT를 재검하고 PCR 억제 여부를 확인하며, 배양·균 동정 결과로 최종 판단함_
 >
 > ³⁾_도말(-) 폐결핵 : 임상 또는 영상 소견에서 폐결핵이 의심되지만 도말과 NAAT가 음성이고, 퀴놀론·아미노글리코시드 등 항결핵 효과가 있는 약제를 제외한 광범위 항생제 치료에 반응이 없거나 CT·유도객담·기관지내시경·조직검사 등에서 활동성 결핵을 시사하여 진료의사가 전기간 치료를 결정한 경우 임상적으로 진단할 수 있음. 배양 결과와 치료 반응을 추후 확인함_
 >
-> _<mark style="background-color:red;">Xpert에서 RIF 내성이 검출되면 전문 의료기관에 의뢰하고 다른 감수성검사로 확인함</mark>_
+> _Xpert에서 RIF 내성이 검출되면 전문 의료기관에 의뢰하고 다른 감수성검사로 확인함_
 
 <p align="center"><strong>폐결핵 진단 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : 결핵 진료지침 2024)</mark></em></p>
 
@@ -191,7 +192,7 @@ graph TD
 3. 보관 : 냉장 보관, 객담통이 햇빛에 노출되지 않도록 함(종이로 감싸거나 봉투에 담음)
 
 * 도말·배양, NAAT에 공통으로 적용
-* 전염 위험을 감안하여 <mark style="background-color:red;">외부와 환기가 잘 되는 채담실에서 시행; 없으면 주위에 사람이 없는 실외에서 시행</mark>
+* 전염 위험을 감안하여 외부와 환기가 잘 되는 채담실에서 시행; 없으면 주위에 사람이 없는 실외에서 시행
 * 유도객담 채취 : 객담이 잘 나오지 않는 경우 고려; 네뷸라이저로 멸균 고장성 식염수(3\~5%)를 통상 15\~30분간 흡입하여 기침을 유도한 후 객담을 얻음
   * 에어로졸 발생에 따른 공기주의 감염관리 조치가 가능한 환경에서 시행함
 
@@ -200,7 +201,7 @@ graph TD
 * 목적 : 결핵균 확인, 전염성 평가(도말), 약제감수성검사용 균주 확보(배양; ☞ 「활동성 결핵 치료」의 「약제감수성검사」)
 * 3회(최소 2회) 채담하며, 1회차는 즉시, 2·3회차는 아침 기상 직후 시행
 
-#### <mark style="color:$primary;">결핵균 핵산증폭검사 (NAAT; Tb-PCR)</mark>
+#### <mark style="color:$primary;">결핵균 핵산증폭검사 (NAAT; TB-PCR)</mark>
 
 * 결핵이 의심되는 모든 환자에서 초기 검체로 1회 시행; 항산균 증식이 확인되면 결핵균과 NTM 감별 검사를 시행
 * 위양성을 감안하여 결핵이 의심되지 않는 경우에는 시행하지 않음
@@ -211,12 +212,12 @@ graph TD
 * 자동화된 real-time PCR 검사로, MTB DNA와 RIF 내성 변이를 2시간 내에 진단
 * 재치료·중증 결핵·HIV 감염 등 신속한 진단과 RIF 내성 확인이 필요한 경우 특히 유용함
 * Xpert Ultra : 기존 Xpert보다 민감도 향상(특히 도말 음성·소아·저균량 결핵)
-* RIF 내성 가능성이 낮은 상황에서 내성으로 나오면 다른 검사로 확인 필요
+* <mark style="background-color:red;">RIF 내성이 검출되면 추가 감수성검사를 시행하고 전문 의료기관에 의뢰함; 내성 가능성이 낮은 상황에서는 재검 또는 다른 감수성검사로 확인함</mark>
 
 ### <mark style="color:orange;">조직 검사</mark>
 
 * 대상 : 폐외 결핵 진단 또는 치료 반응 평가가 필요한 경우
-* 조직 검체에 대해 항산균 배양 검사와 Tb-PCR 검사를 함께 시행
+* 조직 검체에 대해 항산균 배양 검사와 <mark style="background-color:red;">TB-PCR</mark> 검사를 함께 시행
 * 배양용 조직은 포르말린에 넣지 않고 멸균 용기에 별도로 제출함
 
 ### <mark style="color:orange;">면역학적 검사</mark>
@@ -301,7 +302,7 @@ graph TD
 * 치료 실패, 중증 폐외 결핵, 중증 간질환자는 결핵 전문가에게, 다제내성 결핵은 전문 의료기관에 의뢰
 * 소아·청소년 결핵은 결핵 전문가에게 의뢰
   * 생후 3개월 이상 16세 미만의 비중증 약제감수성 결핵에는 WHO가 4개월 2HRZ(E)/2HR 요법을 권고함
-  * 비중증 : 말초 림프절 결핵, 기도 폐쇄가 없는 흉곽 내 림프절 결핵, 단순 흉막염, <mark style="background-color:red;">균량이 적으며</mark> 속립성 음영이 없고 한 엽 이내에 국한된 비공동성 병변
+  * 비중증 : 말초 림프절 결핵, 기도 폐쇄가 없는 흉곽 내 림프절 결핵, 단순 흉막염, 균량이 적으며 속립성 음영이 없고 한 엽 이내에 국한된 비공동성 병변
 * 금연·금주 (특히 항결핵제의 간독성을 고려하여 치료 기간 중 금주)
 
 ## <mark style="color:green;">항결핵제 개요</mark>
@@ -313,7 +314,7 @@ graph TD
 <table><thead><tr><th width="150">성분명 (약어)</th><th width="258">1일 용량</th><th width="91">복용</th><th>주요 부작용</th></tr></thead><tbody><tr><td><strong>isoniazid</strong><br>(INH, H)</td><td>5 ㎎/㎏ (최대 300 ㎎)</td><td>공복</td><td>간독성, 말초신경염, 피부 과민 반응</td></tr><tr><td><strong>rifampicin</strong><br>(RIF, R)</td><td>10 ㎎/㎏ (최대 600 ㎎)<br>•＜50 ㎏ : 450 ㎎<br>•≥50 ㎏ : 600 ㎎</td><td>공복</td><td>간독성, 위장 장애, 독감 유사 증상, 혈소판 감소증, 체액 색소 변화</td></tr><tr><td><strong>ethambutol</strong><br>(EMB, E)</td><td>15~20 ㎎/㎏ (최대 1,600 ㎎)<br>•＜50 ㎏ : 800 ㎎<br>•50~＜70 ㎏ : 1,200 ㎎<br>•≥70 ㎏ : 1,600 ㎎</td><td>식사 무관</td><td>시신경병증(시력 저하, 색각 변화)</td></tr><tr><td><strong>pyrazinamide</strong><br>(PZA, Z)</td><td>20~30 ㎎/㎏ (최대 2,000 ㎎)<br>•＜50 ㎏ : 1,000 ㎎<br>•50~＜70 ㎏ : 1,500 ㎎<br>•≥70 ㎏ : 2,000 ㎎</td><td>식사 무관</td><td>간독성, 관절통, 위장 장애</td></tr><tr><td><strong>rifabutin</strong><br>(RFB)</td><td>5 ㎎/㎏ (최대 300 ㎎)</td><td>식사 무관</td><td>간독성, 호중구 감소증, 포도막염</td></tr></tbody></table>
 
 * EMB : 치료 전과 치료 중 정기적으로 시력·색각 검사를 시행함. 신기능 저하 또는 고용량 투여 시 독성 위험 증가
-* EMB, PZA : <mark style="background-color:red;">저체중이면 실제 체중당 용량으로 계산; 비만이면 최적 용량이 확립되지 않아 이상체중 또는 제지방체중을 고려하여 전문가와 결정함. 최대 용량을 넘지 않음</mark>
+* EMB, PZA : 저체중이면 실제 체중당 용량으로 계산; 비만이면 최적 용량이 확립되지 않아 이상체중 또는 제지방체중을 고려하여 전문가와 결정함. 최대 용량을 넘지 않음
 * 체중을 매달 확인하여 용량을 재평가함
 
 #### <mark style="color:$primary;">Isoniazid (INH)</mark>
@@ -321,7 +322,7 @@ graph TD
 * 100 ㎎/T <mark style="color:blue;">\[</mark>[<mark style="color:blue;">유한짓</mark>](https://www.health.kr/drug/A11A0450A0093)<mark style="color:blue;">]</mark>
 * 부작용 : 말초신경염 - Vit B6 결핍과 관련. 통상 용량(≤300 ㎎/d)에서는 흔하지 않으나 임신, 영양실조, 알코올 남용, 고령, 뇌전증 병력, 만성콩팥병, 당뇨병, HIV 감염에서 더 흔함
   * 예방 : 위 위험군에서 pyridoxine 25\~50 ㎎/d 병용 (50 ㎎/T <mark style="color:blue;">\[</mark>[<mark style="color:blue;">피리독신</mark>](https://www.health.kr/drug/A11A2070B0077)<mark style="color:blue;">]</mark>)
-* 금기 : <mark style="background-color:red;">이 약에 대한 과민반응</mark>, 중증 간장애, 급성 간질환 병력, INH에 의한 중증 반응(약물 유발 간염, 약물열, 관절염 등) 병력
+* 금기 : 이 약에 대한 과민반응, 중증 간장애, 급성 간질환 병력, INH에 의한 중증 반응(약물 유발 간염, 약물열, 관절염 등) 병력
 * 약물상호작용
   * phenytoin, carbamazepine : 농도가 상승할 수 있음
   * 경구 ketoconazole : 병용 금기
@@ -337,7 +338,7 @@ graph TD
 
 **Rifampicin의 주요 약물상호작용**
 
-<table data-search="false"><thead><tr><th width="211">약제</th><th width="161">상호작용 결과</th><th>임상적 주의사항</th></tr></thead><tbody><tr><td><strong>DOAC</strong> (rivaroxaban, apixaban, dabigatran 등)</td><td>노출량 현저히 감소</td><td>병용을 피하고 대체 항응고 전략을 검토; dabigatran은 병용 금기</td></tr><tr><td><strong>tacrolimus /</strong><br><strong>cyclosporine</strong></td><td>농도 현저히 감소</td><td>이식 거부 위험; 전문가 협진과 치료약물농도 모니터링 필요</td></tr><tr><td><strong>Azole 항진균제</strong></td><td>성분별 노출량 감소</td><td>ketoconazole, voriconazole, isavuconazole은 병용 금기; 그 밖의 성분은 병용 가능 여부와 대체제를 확인</td></tr><tr><td><strong>HIV 항레트로바이러스제</strong></td><td>요법별로 상호작용 상이</td><td><mark style="background-color:red;">darunavir 등 protease inhibitor</mark>, bictegravir, cabotegravir, lenacapavir, doravirine, rilpivirine 등 다수가 병용 금기; 항레트로바이러스 요법과 rifamycin 선택·용량을 감염 전문가와 조정</td></tr><tr><td><strong>호르몬 피임제</strong></td><td>피임 효과 감소</td><td>비호르몬성 또는 추가 피임법 사용</td></tr><tr><td><strong>warfarin</strong></td><td>항응고 효과 감소</td><td>INR을 면밀히 추적하고 용량 조정</td></tr><tr><td><strong>항경련제</strong> (phenytoin, carbamazepine, valproate), <strong>benzodiazepine</strong></td><td>농도 감소</td><td>항경련제는 혈중 농도와 증상을 추적하여 용량 조정; INH는 phenytoin·carbamazepine 농도를 높이므로 병용 중 어느 하나를 시작·중단할 때도 재평가</td></tr><tr><td><strong>일부 혈당강하제·CCB</strong></td><td>약효 감소 가능</td><td>nifedipine은 병용 금기; 약제별 상호작용 확인 및 임상 지표 모니터링</td></tr><tr><td><strong>전신 스테로이드</strong><br>(prednisolone 등)</td><td>노출량 현저히 감소</td><td>천식·COPD 악화, 부신기능저하 등에서 치료 반응을 확인하고 용량 조정 검토</td></tr><tr><td><strong>theophylline</strong></td><td>농도 감소</td><td>혈중 농도와 증상을 추적하여 용량 조정; RIF 중단 후에는 농도 상승에 주의</td></tr><tr><td><strong>nirmatrelvir/ritonavir</strong><br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2023071700001"><mark style="color:blue;">팍스로비드</mark></a><mark style="color:blue;">]</mark></td><td>농도 현저히 감소, 항바이러스 효과 상실 가능</td><td>병용 금기; RIF 중단 직후에도 효소 유도가 남으므로 다른 코로나19 치료제 검토</td></tr><tr><td><strong>기타 병용 금기 약제</strong></td><td>농도 현저히 감소</td><td>C형간염 DAA(sofosbuvir, glecaprevir/pibrentasvir 등), bedaquiline, dronedarone, finerenone, tamoxifen, lurasidone, praziquantel, 다수의 표적항암제</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="211">약제</th><th width="161">상호작용 결과</th><th>임상적 주의사항</th></tr></thead><tbody><tr><td><strong>DOAC</strong> (rivaroxaban, apixaban, dabigatran 등)</td><td>노출량 현저히 감소</td><td>병용을 피하고 대체 항응고 전략을 검토; dabigatran은 병용 금기</td></tr><tr><td><strong>tacrolimus /</strong><br><strong>cyclosporine</strong></td><td>농도 현저히 감소</td><td>이식 거부 위험; 전문가 협진과 치료약물농도 모니터링 필요</td></tr><tr><td><strong>Azole 항진균제</strong></td><td>성분별 노출량 감소</td><td>ketoconazole, voriconazole, isavuconazole은 병용 금기; 그 밖의 성분은 병용 가능 여부와 대체제를 확인</td></tr><tr><td><strong>HIV 항레트로바이러스제</strong></td><td>요법별로 상호작용 상이</td><td>darunavir 등 protease inhibitor, bictegravir, cabotegravir, lenacapavir, doravirine, rilpivirine 등 다수가 병용 금기; 항레트로바이러스 요법과 rifamycin 선택·용량을 감염 전문가와 조정</td></tr><tr><td><strong>호르몬 피임제</strong></td><td>피임 효과 감소</td><td>비호르몬성 또는 추가 피임법 사용</td></tr><tr><td><strong>warfarin</strong></td><td>항응고 효과 감소</td><td>INR을 면밀히 추적하고 용량 조정</td></tr><tr><td><strong>항경련제</strong> (phenytoin, carbamazepine, valproate), <strong>benzodiazepine</strong></td><td>농도 감소</td><td>항경련제는 혈중 농도와 증상을 추적하여 용량 조정; INH는 phenytoin·carbamazepine 농도를 높이므로 병용 중 어느 하나를 시작·중단할 때도 재평가</td></tr><tr><td><strong>일부 혈당강하제·CCB</strong></td><td>약효 감소 가능</td><td>nifedipine은 병용 금기; 약제별 상호작용 확인 및 임상 지표 모니터링</td></tr><tr><td><strong>전신 스테로이드</strong><br>(prednisolone 등)</td><td>노출량 현저히 감소</td><td>천식·COPD 악화, 부신기능저하 등에서 치료 반응을 확인하고 용량 조정 검토</td></tr><tr><td><strong>theophylline</strong></td><td>농도 감소</td><td>혈중 농도와 증상을 추적하여 용량 조정; RIF 중단 후에는 농도 상승에 주의</td></tr><tr><td><strong>nirmatrelvir/ritonavir</strong><br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2023071700001"><mark style="color:blue;">팍스로비드</mark></a><mark style="color:blue;">]</mark></td><td>농도 현저히 감소, 항바이러스 효과 상실 가능</td><td>병용 금기; RIF 중단 직후에도 효소 유도가 남으므로 다른 코로나19 치료제 검토</td></tr><tr><td><strong>기타 병용 금기 약제</strong></td><td>농도 현저히 감소</td><td>C형간염 DAA(sofosbuvir, glecaprevir/pibrentasvir 등), bedaquiline, dronedarone, finerenone, tamoxifen, lurasidone, praziquantel, 다수의 표적항암제</td></tr></tbody></table>
 
 * 표 이외의 병용 금기 약제는 제품 허가사항과 DUR에서 확인함
 * RIF를 중단할 때도 병용약의 용량, 혈중 농도, INR 등을 재평가함
@@ -369,8 +370,8 @@ graph TD
 
 * 150 ㎎/C <mark style="color:blue;">\[</mark>[<mark style="color:blue;">마이코부틴</mark>](https://www.health.kr/drug/A11AOOOOO4084)<mark style="color:blue;">]</mark>
 * 용도 : 약물상호작용 때문에 RIF를 쓰기 어려울 때 대체하는 rifamycin계 약제
-  * <mark style="background-color:red;">RIF 과민반응으로 중단한 환자에게는 RFB로 대체하지 않음</mark>
-* 금기 : <mark style="background-color:red;">이 약 또는 rifamycin계 약제에 대한 과민반응 병력, 임부·수유부, 소아</mark>
+  * RIF 과민반응으로 중단한 환자에게는 RFB로 대체하지 않음
+* 금기 : 이 약 또는 rifamycin계 약제에 대한 과민반응 병력, 임부·수유부, 소아
 * 항레트로바이러스제 등 병용약에 따라 용량을 조정함
 * RIF 내성 결핵에서는 교차내성 가능성을 고려하여 전문가가 결정함
 * CrCl ＜30 ㎖/min : 용량을 절반으로 감량
@@ -381,7 +382,7 @@ graph TD
 
 ### <mark style="color:orange;">치료 전 조치</mark>
 
-* 병력 청취 : <mark style="background-color:red;">과거 결핵 치료력과 부작용, 기저질환, 병용약, 음주, 임신 가능성</mark>
+* 병력 청취 : 과거 결핵 치료력과 부작용, 기저질환, 병용약, 음주, 임신 가능성
 * 기저 검사 : 시력, CBC, LFT(AST, ALT, ALP, 빌리루빈), RFT(Cr); 필요시 HIV, B형/C형 간염, 당뇨 검사
 * 약제감수성검사 : 첫 배양 균주로 시행 (☞ 아래 「약제감수성검사」)
 
@@ -392,7 +393,7 @@ graph TD
   * Xpert MTB/RIF 및 Ultra : RIF 내성 확인(INH 내성은 확인할 수 없음)
   * LPA (line probe assay) : INH·RIF 내성 확인
   * 퀴놀론 신속감수성검사(이차 약제 LPA 등) : fluoroquinolone 내성 확인
-  * <mark style="background-color:red;">내성 변이가 검출되지 않아도 내성을 배제할 수 없으므로(특히 INH) 통상감수성검사 결과와 함께 판단함</mark>
+  * 내성 변이가 검출되지 않아도 내성을 배제할 수 없으므로(특히 INH) 통상감수성검사 결과와 함께 판단함
 * 통상감수성검사 (Phenotypic DST) : 항결핵제가 포함된 배지에서 결핵균의 증식 여부를 확인하는 검사; 다양한 항결핵제에 대한 감수성을 평가할 수 있으나 결과 확인까지 수주 이상 소요됨
 
 **검사 대상과 재검사**
@@ -400,7 +401,7 @@ graph TD
 * 모든 결핵 환자의 첫 배양 균주에 대해 신속감수성검사(INH, RIF)와 통상감수성검사를 함께 시행함
   * 도말 양성이면 배양을 기다리지 않고 객담 검체로 신속감수성검사를 시행할 수 있음
 * INH 또는 RIF 내성이 확인되면 fluoroquinolone 및 내성 결핵 치료에 필요한 약제의 감수성검사를 추가 시행함
-* 치료 3개월 후에도 배양 양성이 지속되거나 음전 후 다시 양전되면 <mark style="background-color:red;">최근 배양 균주로 신속·통상감수성검사를 반복함</mark> <mark style="color:$info;">\[결핵 진료지침 2024]</mark>
+* 치료 3개월 후에도 배양 양성이 지속되거나 음전 후 다시 양전되면 최근 배양 균주로 신속·통상감수성검사를 반복함 <mark style="color:$info;">\[결핵 진료지침 2024]</mark>
   * NTM 여부도 함께 확인함
 * 감수성검사 결과를 기다리느라 필요한 결핵 치료를 지연하지 않으며, 결과에 따라 치료 처방을 조정함
 
@@ -435,7 +436,8 @@ graph TD
 <table data-search="false"><thead><tr><th width="204">검사법 / 개월</th><th width="50">기저</th><th width="47">1</th><th width="47">2</th><th width="47">3</th><th width="47">4</th><th width="47">5</th><th width="47">6</th><th width="47">7</th><th width="47">8</th><th width="50">종결</th></tr></thead><tbody><tr><td><strong>미생물검사</strong></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>객담 항산균 도말·배양검사</td><td>●</td><td>●</td><td>●</td><td>○</td><td>○</td><td></td><td></td><td></td><td></td><td>○</td></tr><tr><td>Xpert MTB/RIF 검사</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>신속감수성검사</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>통상감수성검사</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>흉부 X선/기타영상검사</td><td>●</td><td>○</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>●</td></tr><tr><td><strong>임상적 평가</strong></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>체중</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td></td></tr><tr><td>증상·약물순응도 평가</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td></td></tr><tr><td>시력평가</td><td>●</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td><strong>검사실 검사</strong></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>CBC</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td>간기능</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td>신기능</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td>HIV</td><td>○</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>B/C형 간염</td><td>○</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>당뇨</td><td>○</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>폐기능 검사</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>○</td></tr></tbody></table>
 
 > _● 반드시 시행, ○ 필요시 시행_\
-> _&#xC885;결 : 6개월 또는 9개월 치료를 마치는 시점_
+> _종결 : 6개월 또는 9개월 치료를 마치는 시점_\
+> _<mark style="background-color:red;">통상감수성검사 : 치료 시작 시 채취한 검체의 첫 배양 양성 균주로 시행하며, 결과 확인까지 수주 이상 소요됨</mark>_
 
 <p align="center"><em><mark style="color:$info;">Ref. 결핵 진료지침 2024, 표 5</mark></em></p>
 
@@ -448,7 +450,7 @@ graph TD
   * 항결핵제를 적절히 복용 중이며 객담 검사 음성이고 다른 질환의 가능성이 거의 없으면 기존 치료를 유지
 * 결핵 후 폐 질환 평가 : 치료 종결 시점에 호흡곤란 등의 증상과 영상검사의 후유증을 확인 (☞ 아래 「결핵 후 폐 질환」)
   * 호흡곤란이 있거나 유의미한 후유증이 관찰되면 치료 종결 시점 또는 종결 후 6개월 이내에 폐기능 검사 권고
-* <mark style="background-color:red;">약제감수성 결핵을 충분히 치료한 환자는 치료 종결 후 정기 추적검사가 필요하지 않으나 재발 고위험군은 1\~2년간 추적하며, 결핵 의심 증상이 다시 생기면 즉시 평가함</mark>
+* 약제감수성 결핵을 충분히 치료한 환자는 치료 종결 후 정기 추적검사가 필요하지 않으나 재발 고위험군<mark style="background-color:red;">(광범위 병변, 면역저하, 치료 중단·낮은 순응도, 비표준 처방)</mark>은 1\~2년간 추적하며, 결핵 의심 증상이 다시 생기면 즉시 평가함
 
 #### <mark style="color:$primary;">초치료 결과 분류</mark>
 
@@ -480,13 +482,13 @@ graph TD
 * 증상 : 전신 쇠약감, 구역, 구토, 우상복부 불쾌감, 가려움, 황달
 * 추적 : 고령, 간질환 기왕력, 알코올 남용자는 정기적으로 간 효소 검사
 * 조치
-  * 간염 증상 + ALT ≥3×ULN, <mark style="background-color:red;">황달</mark>, 또는 증상과 관계없이 ALT ≥5×ULN : INH·RIF·PZA를 즉시 중단
-  * <mark style="background-color:red;">황달이나 간염 증상 없이</mark> ALT ＜5×ULN : 투약을 유지하면서 증상과 간 효소를 추적
+  * 간염 증상 + ALT ≥3×ULN, 황달, 또는 증상과 관계없이 ALT ≥5×ULN : INH·RIF·PZA를 즉시 중단
+  * 황달이나 간염 증상 없이 ALT ＜5×ULN : 투약을 유지하면서 증상과 간 효소를 추적
   * 바이러스 간염, 음주, 한약 복용 등 다른 원인을 확인
 * 재투여
   * 시기 : 간염 증상이 호전되고 ALT ≤2×ULN으로 감소한 뒤(치료 전부터 높았으면 기저 수준에 가까워진 뒤)
   * 순서 : RIF를 먼저 투여하고, 1주 후 간기능이 안정적이면 INH를 추가
-  * PZA : 중증 간염이었거나 원인으로 의심되면 재투여를 피하고, <mark style="background-color:red;">INH·RIF를 다시 쓸 수 있으면 9HR(E)를 고려</mark>
+  * PZA : 중증 간염이었거나 원인으로 의심되면 재투여를 피하고, INH·RIF를 다시 쓸 수 있으면 9HR(E)를 고려
 * 중증 결핵으로 간기능 회복 전에 치료가 필요하면, 전문가가 약제감수성과 장기 기능을 고려하여 간독성이 적은 유효 약제 조합으로 치료함. 단일 약제로 대체하지 않음 <mark style="color:$info;">\[Clin Infect Dis 2016]</mark>
 
 #### <mark style="color:$primary;">위장 장애</mark>
@@ -503,7 +505,7 @@ graph TD
 
 * 조치
   * 가려움을 동반한 국소 발진 : 투약을 유지하면서 항히스타민제 사용
-  * <mark style="background-color:red;">전신에 퍼지거나 가려움이 심한 발진 : 항결핵제를 중단하고 필요시 항히스타민제·스테로이드를 사용</mark>
+  * 전신에 퍼지거나 가려움이 심한 발진 : 항결핵제를 중단하고 필요시 항히스타민제·스테로이드를 사용
   * 자반·점상출혈 : 혈소판 수치를 확인하고 RIF를 중단
   * 점막 침범·수포·피부 박리 또는 발열·장기 침범을 동반한 전신 발진 : 모든 항결핵제를 즉시 중단하고 응급 평가
 * 재투여 : 아래 「재투여 원칙」 참조
@@ -575,7 +577,7 @@ graph TD
 * Xpert 등에서 RIF 내성이 확인되면 우선 RR-TB로 진단하고, 신속 및 통상 약제감수성검사로 RIF 단독 내성과 MDR-TB를 감별
 * RIF 단독 내성도 MDR/RR-TB 치료 범주에 따라 단기 전경구요법 또는 개별화 장기요법을 선택하므로 전문 의료기관에 의뢰
 
-##### <mark style="color:cyan;">다제 내성(MDR) 결핵 및 광범위 약제 내성(XDR) 결핵</mark>
+##### <mark style="color:cyan;">다제내성(MDR) 결핵 및 광범위약제내성(XDR) 결핵</mark>
 
 * 정의
   * RR-TB : RIF 내성
@@ -605,11 +607,11 @@ graph TD
 #### <mark style="color:$primary;">신질환자</mark>
 
 * INH, RIF, moxifloxacin : 일반적으로 용량·간격 조절이 필요하지 않음
-* EMB·PZA (CrCl ＜30 ㎖/min 또는 혈액투석) : <mark style="background-color:red;">매일 투여하지 않고 주 3회 투여</mark>
-  * <mark style="background-color:red;">1회 용량 :</mark> PZA 25\~35 ㎎/㎏, EMB 20\~25 ㎎/㎏ <mark style="color:$info;">\[Clin Infect Dis 2016]</mark>
+* EMB·PZA (CrCl ＜30 ㎖/min 또는 혈액투석) : 매일 투여하지 않고 주 3회 투여
+  * 1회 용량 : PZA 25\~35 ㎎/㎏, EMB 20\~25 ㎎/㎏ <mark style="color:$info;">\[Clin Infect Dis 2016]</mark>
   * 신장애는 PZA 허가사항의 금기이므로 결핵 전문가와 협의하여 결정함
 * 기타 약제 : 신기능과 투석 여부에 따라 조정
-* <mark style="background-color:red;">혈액투석 환자</mark> : 투석 직후 항결핵제 투여
+* 혈액투석 환자 : 투석 직후 항결핵제 투여
 
 #### <mark style="color:$primary;">폐외 결핵</mark>
 
@@ -622,8 +624,8 @@ graph TD
 ##### <mark style="color:cyan;">격리</mark>
 
 * 격리 개시 : 전염력 의심 때부터
-* 환자 : <mark style="background-color:red;">전염성 결핵이 의심되면 즉시 수술용 마스크를 착용하게 하고 다른 환자와 분리함</mark>; 외출이 불가피하면 수술용 마스크를 착용
-* 의료진 : <mark style="background-color:red;">전염성 결핵 의심 또는 확진 환자</mark>를 진료·시술할 때 적합성 검사를 거친 N95급 호흡보호구를 착용
+* 환자 : 전염성 결핵이 의심되면 즉시 수술용 마스크를 착용하게 하고 다른 환자와 분리함; <mark style="background-color:red;">격리 중 불가피하게 외출할 때도 착용</mark>
+* 의료진 : 전염성 결핵 의심 또는 확진 환자를 진료·시술할 때 적합성 검사를 거친 N95급 호흡보호구를 착용
 
 ##### <mark style="color:cyan;">입원 명령</mark>
 
@@ -660,7 +662,7 @@ graph TD
 * 조건 : 결핵관리 전담간호사 등과 연계한 외래 치료가 가능하고, 환기가 잘 되는 독립된 공간이 있으며, 집에 6세 미만 소아나 면역저하자가 없음
 * 낮은 약제 순응도, 통원 치료 불가능, 지속적 균 배출(내성 결핵)에서는 더 오래 주의함
 
-**PCR 양성 지속** : PCR은 사균(dead bacilli)의 DNA를 수개월간 검출할 수 있으므로, <mark style="background-color:red;">PCR 음전은 격리 해제의 조건이 아니며, 위 해제 기준에 따라 판단함</mark>
+**PCR 양성 지속** : PCR은 사균(dead bacilli)의 DNA를 수개월간 검출할 수 있으므로, PCR 음전은 격리 해제의 조건이 아니며, 위 해제 기준에 따라 판단함
 {% endhint %}
 
 ### <mark style="color:orange;">BCG 접종</mark>
@@ -703,7 +705,7 @@ graph TD
 2. 결핵이 의심되면 객담 등 추가 검사와 임상 평가 → 활동성 결핵으로 진단되면 결핵 치료
 3. 활동성 결핵이 배제되면 LTBI 검사(TST 또는 IGRA)
    * 양성 : 치료 적응증 평가
-   * 음성 : <mark style="background-color:red;">모든 가족접촉자, 그리고 집단시설 접촉자 중 감염 또는 발병 위험이 높은 사람</mark>은 마지막 접촉(또는 지표환자의 전염성 소실) 8\~10주 후 재검
+   * 음성 : 모든 가족접촉자, 그리고 집단시설 접촉자 중 감염 또는 발병 위험이 높은 사람은 마지막 접촉(또는 지표환자의 전염성 소실) 8\~10주 후 재검
 4. 흉부 X선 추적검사 : LTBI 진단 여부와 관계없이 모든 접촉자에서 3개월 후 시행
 
 * LTBI로 진단되었으나 치료하지 않거나 중단한 접촉자 : 그 시점부터 1년간 3개월 간격으로 흉부 X선 검사를 시행하고, 결핵 의심 증상이 있으면 즉시 검사함 <mark style="color:$info;">\[2027 국가결핵관리지침]</mark>
@@ -715,10 +717,10 @@ graph TD
 * 생후 ≥3개월, ＜24개월 : 1차 TST가 음성이어도 INH를 투여함\
   • 마지막 접촉(또는 지표환자의 전염성 소실) 8\~10주 후 2차 TST로 지속 여부를 결정함
 * 생후 ＜3개월 : INH를 먼저 투여하고 생후 3개월 이후에 TST를 시행함\
-  • <mark style="background-color:red;">산모가 결핵 환자인 신생아는 선천성 결핵 여부를 확인함</mark>\
+  • 산모가 결핵 환자인 신생아는 선천성 결핵 여부를 확인함\
   • 생후 28일 초과, 3개월 미만 : 생후 3개월 이상이면서 마지막 접촉(또는 전염성 소실) 후 8주 이상 지난 시점에 시행\
   • 음성 : 활동성 결핵이 배제되면 INH를 중단하고, BCG 미접종자는 BCG 접종\
-  • 양성 : 활동성 결핵을 다시 배제하고 LTBI 치료를 지속. <mark style="background-color:red;">BCG 미접종자는 LTBI 치료 완료 후 BCG를 접종하지 않음</mark>
+  • 양성 : 활동성 결핵을 다시 배제하고 LTBI 치료를 지속. BCG 미접종자는 LTBI 치료 완료 후 BCG를 접종하지 않음
 * HIV 감염인 : 마지막 접촉 10주 후 검사가 음성이어도 치료를 계속함
 * 장기이식 관련 면역억제제·TNF 길항제 사용 등 중증 면역저하 접촉자도 창기간 예방치료 여부를 전문가와 판단함
 * 지표환자가 내성 결핵이면 약제를 전문가가 결정함
@@ -741,13 +743,13 @@ graph TD
 * 이후 주기적 LTBI 검사 : 가능한 한 기저 검사와 같은 방법으로 1회 시행함
 * LTBI 치료 대상 : LTBI 양성인 1·2·3군 종사자, 2년 이내 양전, 흉부 X선상 과거 치료력 없이 자연 치유된 병변 + LTBI 양성
 * 법정 매년 대상 외 1·2·3군 종사자의 추가 주기적 LTBI 검진은 위험도에 따라 각 기관에서 결정함
-* 고용상 불이익 금지 : <mark style="background-color:red;">비전염성 결핵이라는 이유만으로 취업을 거부할 수 없으며, 2027. 4. 21.부터 LTBI에도 적용됨</mark> (결핵예방법 제13조제4항)
+* 고용상 불이익 금지 : 비전염성 결핵이라는 이유만으로 취업을 거부할 수 없으며, 2027. 4. 21.부터 LTBI에도 적용됨 (결핵예방법 제13조제4항)
 
 <table><thead><tr><th width="71.25">군</th><th>해당 부서</th></tr></thead><tbody><tr><td><strong>1군</strong></td><td><strong>호흡기 결핵 환자와 접촉 가능성이 높은 곳</strong> - 호흡기/감염 내과 외래·병동, 기관지 내시경실, 결핵균 검사실, 폐기능 검사실, 흉부 영상 촬영실, 내과 중환자실, 응급실, 소아호흡기알레르기 클리닉</td></tr><tr><td><strong>2군</strong></td><td><strong>면역 약한 환자 접촉</strong> - 신생아실, 분만의료기관, 조산원, 산후조리원, 장기 이식 병동, 혈액암 병동, 투석실, HIV 관련 부서</td></tr><tr><td><strong>3군</strong></td><td><strong>호흡기 감염 우려 부서</strong> - 치과, 흉부외과, 마취과, 부검/해부 병리 업무</td></tr></tbody></table>
 
 ## <mark style="color:green;">잠복결핵감염 (LTBI)</mark> <a href="#ltbi" id="ltbi"></a>
 
-* LTBI 양성 환자는 평생에 걸쳐 5\~10%에서 활동성 결핵이 발생 (이들 중 ½은 감염 후 2년 이내에 발생)
+* <mark style="background-color:red;">치료하지 않은 정상 면역능 LTBI 환자의 5\~10%에서 일생 동안 활동성 결핵이 발생</mark> (이들 중 ½은 감염 후 2년 이내에 발생)
 
 #### <mark style="color:$primary;">선별 검사 대상</mark>
 
@@ -924,18 +926,13 @@ class CT0 diagnosis
 * 전염원의 약제감수성 결과가 있으면 이를 참고하여 선택
   * INH 단독 내성 환자의 접촉자 : 4R
   * RIF 단독 내성(통상감수성검사로 확인) 환자의 접촉자 : 9H
-  * <mark style="background-color:red;">MDR/RR-TB 환자의 밀접접촉자(RIF 내성만 확인되고 INH 감수성을 모르는 경우 포함) 중 LTBI로 진단된 환자</mark> : 활동성 결핵을 배제하고 결핵 전문가에게 의뢰(levofloxacin 6개월 요법 <mark style="background-color:red;">권고</mark>)
+  * MDR/RR-TB 환자의 <mark style="background-color:red;">가족·밀접접촉자</mark>(RIF 내성만 확인되고 INH 감수성을 모르는 경우 포함) 중 LTBI로 진단된 환자 : <mark style="background-color:red;">결핵 전문가에게 의뢰(levofloxacin 6개월 요법 권고; 지표환자의 levofloxacin 내성이 확인된 경우 이 요법에서 제외)</mark>
 * 치료 완료 기준 : 다음 기간 내에 처방 약제의 80% 이상 복용
   * 4R 6개월, 3HR 4개월, 9H 12개월
   * 잠복결핵감염 검진사업의 치료판정에서는 각각 160일, 120일, 360일
   * 80%는 복약이 불완전했을 때 완료로 인정하는 기준이며, 환자에게는 목표 횟수(4R 120회, 3HR 90회, 9H 270회)를 모두 복용하도록 안내함
 
-| 요법      | 처방               | 기간                   | 국내 권고  | <mark style="background-color:red;">성인 용량</mark> 및 비고   |
-| ------- | ---------------- | -------------------- | ------ | ------------------------------------------------------- |
-| **4R**  | rifampicin 단독    | <p>4개월<br>(120회)</p> | 우선 권고  | 10 ㎎/㎏/d; ＜50 ㎏ 450 ㎎, ≥50 ㎏ 600 ㎎, 최대 600 ㎎. 약물상호작용 확인 |
-| **3HR** | INH + rifampicin | <p>3개월<br>(90회)</p>  | 우선 권고  | INH 5 ㎎/㎏/d(최대 300 ㎎) + RIF 10 ㎎/㎏/d(최대 600 ㎎)          |
-| **9H**  | INH 단독           | <p>9개월<br>(270회)</p> | 선택적 고려 | 5 ㎎/㎏/d, 최대 300 ㎎. 치료기간이 길고 간독성·완료율을 고려                 |
-| **6H**  | INH 단독           | <p>6개월<br>(180회)</p> | 제한적 대안 | 9H 완료가 어렵거나 특별한 경우 고려하되 예방효과가 낮을 수 있음                   |
+<table><thead><tr><th width="73">요법</th><th width="117">처방</th><th width="91">기간</th><th width="108">국내 권고</th><th>성인 용량 및 비고</th></tr></thead><tbody><tr><td><strong>4R</strong></td><td>rifampicin 단독</td><td>4개월<br>(120회)</td><td>우선 권고</td><td>10 ㎎/㎏/d; ＜50 ㎏ 450 ㎎, ≥50 ㎏ 600 ㎎, 최대 600 ㎎. 약물상호작용 확인</td></tr><tr><td><strong>3HR</strong></td><td>INH + rifampicin</td><td>3개월<br>(90회)</td><td>우선 권고</td><td>INH 5 ㎎/㎏/d(최대 300 ㎎) + RIF 10 ㎎/㎏/d(최대 600 ㎎)</td></tr><tr><td><strong>9H</strong></td><td>INH 단독</td><td>9개월<br>(270회)</td><td>선택적 고려</td><td>5 ㎎/㎏/d, 최대 300 ㎎. 치료기간이 길고 간독성·완료율을 고려</td></tr><tr><td><strong>6H</strong></td><td>INH 단독</td><td>6개월<br>(180회)</td><td>제한적 대안</td><td>9H 완료가 어렵거나 특별한 경우 고려하되 예방효과가 낮을 수 있음</td></tr></tbody></table>
 
 <p align="center"><em><mark style="color:$info;">Ref. 결핵 진료지침 2024; 2027 국가결핵관리지침</mark></em></p>
 
@@ -970,7 +967,7 @@ class CT0 diagnosis
 > 리포덱스정 600 ㎎/T  1T  qd 공복
 > 유한피라진아미드정 500 ㎎/T  3T  qd 식사 무관
 > 마이암부톨제피정 400 ㎎/T  3T  qd 식사 무관
-> 신일피리독신정 50 ㎎/T  1T  qd
+> 신일피리독신정 50 ㎎/T  1T  qd  (말초신경염 위험군)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">유한짓정 100 ㎎</mark>](https://www.health.kr/drug/A11A0450A0093) · [<mark style="color:blue;">리포덱스정 600 ㎎</mark>](https://www.health.kr/drug/A11A0120A0400) · [<mark style="color:blue;">유한피라진아미드정 500 ㎎</mark>](https://www.health.kr/drug/A11A0450A0295) · [<mark style="color:blue;">마이암부톨제피정 400 ㎎</mark>](https://www.health.kr/drug/A11A0450A0151) · [<mark style="color:blue;">신일피리독신정 50 ㎎</mark>](https://www.health.kr/drug/A11A2070B0077)
@@ -982,14 +979,14 @@ class CT0 diagnosis
 > ```
 > 유한짓정 100 ㎎/T  3T  qd 공복
 > 리포덱스정 600 ㎎/T  1T  qd 공복
-> 신일피리독신정 50 ㎎/T  1T  qd
+> 신일피리독신정 50 ㎎/T  1T  qd  (말초신경염 위험군)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">유한짓정 100 ㎎</mark>](https://www.health.kr/drug/A11A0450A0093) · [<mark style="color:blue;">리포덱스정 600 ㎎</mark>](https://www.health.kr/drug/A11A0120A0400) · [<mark style="color:blue;">신일피리독신정 50 ㎎</mark>](https://www.health.kr/drug/A11A2070B0077)
 >
 > _✽ 체중 60 ㎏ 성인의 예시. INH·RIF 감수성이 확인되어 EMB를 제외한 4개월 HR 유지기 처방임. 감수성이 아직 확인되지 않았다면 EMB를 유지하며, 고정용량복합제는 체중별 목표 용량에 맞추어 선택함. pyridoxine은 말초신경염 위험군에서 병용._
 
-> **처방례 3. 잠복결핵감염 (LTBI) 치료 - 4R 요법 (표준,&#x20;**<mark style="background-color:red;">**성인**</mark>**)**
+> **처방례 3. 잠복결핵감염 (LTBI) 치료 - 4R 요법 (표준, 성인)**
 >
 > ```
 > (체중 ≥50 ㎏) 리포덱스정 600 ㎎/T  1T  qd 공복
@@ -1015,7 +1012,7 @@ class CT0 diagnosis
 >
 > ```
 > 유한짓정 100 ㎎/T  3T  qd 공복
-> 신일피리독신정 50 ㎎/T  1T  qd
+> 신일피리독신정 50 ㎎/T  1T  qd  (말초신경염 위험군)
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">유한짓정 100 ㎎</mark>](https://www.health.kr/drug/A11A0450A0093) · [<mark style="color:blue;">신일피리독신정 50 ㎎</mark>](https://www.health.kr/drug/A11A2070B0077)
@@ -1029,10 +1026,10 @@ class CT0 diagnosis
 * **규칙적 복용** - 매일 같은 시간에 빠짐없이 복용; 호전되어도 임의로 중단하면 내성균이 생겨 치료가 매우 어려워질 수 있음을 반드시 설명
 * **복용 시점** - INH·RIF는 식사 1시간 전 또는 식후 2시간에 공복 복용; RIF는 1일 총용량을 한꺼번에 복용하고 나누지 않음; 위장 장애가 심하면 간독성을 먼저 평가한 뒤 복용 시간 조정
 * **복용 누락** - 다음에 두 배로 복용하지 않음; 누락 횟수와 마지막 복용일을 알리고 재개 방법 확인
-* **간독성** - 황달·콜라색 소변·지속되는 구역·구토·식욕 부진·심한 피로는 <mark style="background-color:red;">다음 항결핵제 복용을 보류하고 당일 진료</mark>; 기준에 해당하는 간손상은 간독성 약제를 즉시 보류; 황달과 함께 의식 변화 또는 출혈 경향이 있으면 즉시 응급실; 치료 기간 중 금주
+* **간독성** - 황달·콜라색 소변·지속되는 구역·구토·식욕 부진·심한 피로는 다음 항결핵제 복용을 보류하고 당일 진료; 기준에 해당하는 간손상은 간독성 약제를 즉시 보류; 황달과 함께 의식 변화 또는 출혈 경향이 있으면 즉시 응급실; 치료 기간 중 금주
 * **PZA** - 투여 전 고요산혈증(허가사항의 금기)·통풍 병력(신중 투여) 확인; 치료 중 무증상 요산 상승은 흔하며 임의로 약을 중단하지 않음; 갑작스러운 심한 관절 통증·부종은 당일 진료하여 투여 지속 여부 평가
 * **EMB 시신경병증** - 시력 저하·색각 변화는 EMB를 즉시 중단하고 당일 안과 평가; 나머지 항결핵제는 주치의 지시에 따라 계속 복용
-* **피부 반응·출혈** - 새로운 발진·자반·점상출혈·멍은 당일 진료; 호흡곤란·얼굴 또는 혀 부종·실신, 점막 침범·물집·피부 벗겨짐 또는 발열·장기 침범을 동반한 전신 발진은 <mark style="background-color:red;">항결핵제를 즉시 중단하고 응급실로 안내</mark>
+* **피부 반응·출혈** - 새로운 발진·자반·점상출혈·멍은 당일 진료; 호흡곤란·얼굴 또는 혀 부종·실신, 점막 침범·물집·피부 벗겨짐 또는 발열·장기 침범을 동반한 전신 발진은 항결핵제를 즉시 중단하고 응급실로 안내
 * **RIF 상호작용** - 처방약·일반약·건강기능식품 모두 확인; 호르몬 피임제(추가 또는 대체 피임법 상의)·항응고제·이식 면역억제제·스테로이드·theophylline·nirmatrelvir/ritonavir 등 새 약의 시작·중단 전 확인; RIF 시작·중단 시에도 병용약 재평가
 * **RIF 체액 변색** - 소변·눈물·땀이 오렌지색으로 변하는 것은 정상; 소프트 콘택트렌즈는 착색되므로 착용을 피함
 * **pyridoxine** - 당뇨병, 임신, 영양실조, 알코올 남용, 고령, 만성콩팥병, HIV 감염 등 위험군에서 INH 복용 시 25\~50 ㎎/d 병용(말초신경염 예방)
@@ -1056,7 +1053,7 @@ class CT0 diagnosis
 * 질병관리청. [2027 국가결핵관리지침](https://www.kdca.go.kr/bbs/kdca/55/313744/artclView.do). 2026
   * 신고(27\~28쪽), 가족접촉자 조사(55\~59쪽), 전염성 추정 기간(77\~78쪽)
   * 접촉자의 LTBI 검사와 치료·추적 관리(103\~116쪽), 내성 결핵 접촉자(113, 115쪽)
-  * <mark style="background-color:red;">약제감수성검사(122, 337쪽)</mark>, 등교·출근 제한과 해제(160\~163쪽), 입원명령(171\~173쪽)
+  * 약제감수성검사(122, 337쪽), 등교·출근 제한과 해제(160\~163쪽), <mark style="background-color:red;">입원 명령</mark>(171\~173쪽)
   * LTBI 치료·추적검사와 치료판정(244\~246쪽), 산정특례(250\~251쪽), 고용상 불이익 금지(254, 416쪽)
   * 결핵 고위험국가(284쪽), 의무기관 종사자 검진(413\~415쪽)
 * 질병관리청. [결핵 및 잠복결핵감염관리 표준상담 사례집](https://www.kdca.go.kr/bbs/kdca/49/312883/artclView.do). 2026
@@ -1066,7 +1063,7 @@ class CT0 diagnosis
 * Saukkonen JJ, et al. [Updates on the Treatment of Drug-Susceptible and Drug-Resistant Tuberculosis: An Official ATS/CDC/ERS/IDSA Clinical Practice Guideline](https://doi.org/10.1164/rccm.202410-2096ST). Am J Respir Crit Care Med 2025;211(1):15-33
   * 4개월 rifapentine-moxifloxacin 요법
 * Nahid P, et al. [ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis](https://www.idsociety.org/practice-guideline/treatment-of-drug-susceptible-tb/). Clin Infect Dis 2016;63(7):e147-e195
-  * 간독성 후 단계적 약제 재투여 및 특수 상황의 치료
+  * <mark style="background-color:red;">간독성 후 단계적 약제 재투여, 비만·신질환 환자의 용량 및 특수 상황의 치료</mark>
 * CDC. [Tuberculosis Clinical Care for Children](https://www.cdc.gov/tb/hcp/clinical-care/children.html)
   * 소아 접촉자의 창기간 예방치료와 추적 평가
 * CDC. [Core Curriculum on Tuberculosis: What the Clinician Should Know. 7th ed.](https://www.cdc.gov/tb/media/Core_Curriculum_TB_eBook.pdf) 2021
@@ -1094,7 +1091,7 @@ class CT0 diagnosis
 * 매일 같은 시간에 복용하는 습관을 들이세요. 빠뜨렸다고 다음에 두 배로 먹지 말고 치료기관에 재개 방법을 확인하세요
 * 당뇨병, 임신, 영양 부족, 만성콩팥병, HIV 감염 등이 있으면 손발 저림을 예방하기 위해 비타민 B6(피리독신)를 함께 처방할 수 있습니다
 * 보건소에서 복약 확인과 치료 관련 지원을 받을 수 있습니다
-* <mark style="background-color:red;">치료를 마친 뒤에도 기침, 피 섞인 가래, 열, 체중 감소가 다시 생기면 진료를 받으세요</mark>
+* 치료를 마친 뒤에도 기침, 피 섞인 가래, 열, 체중 감소가 다시 생기면 진료를 받으세요
 
 #### <mark style="color:$primary;">전파 예방 수칙</mark>
 
@@ -1114,7 +1111,7 @@ class CT0 diagnosis
 #### <mark style="color:$primary;">이럴 때는 즉시 응급실로 가세요</mark>
 
 * 기침할 때 피가 많이 나오거나 양이 점점 늘어날 때
-* 숨쉬기가 갑자기 힘들어지거나 얼굴·혀가 붓거나 실신할 때 - <mark style="background-color:red;">약을 더 먹지 말고 바로 가세요</mark>
+* 숨쉬기가 갑자기 힘들어지거나 얼굴·혀가 붓거나 실신할 때 - 약을 더 먹지 말고 바로 가세요
 * 심한 두통과 함께 의식이 흐려지거나 목이 뻣뻣해질 때
 * 발진과 함께 입안·눈이 헐거나 물집·피부 벗겨짐이 생기거나 온몸에 발진이 퍼지면서 열이 날 때 - 약 복용을 멈추고 바로 응급실로 가세요
 * 눈 흰자위가 노래지면서 의식이 흐려지거나 출혈이 생길 때
@@ -1122,7 +1119,7 @@ class CT0 diagnosis
 #### <mark style="color:$primary;">이럴 때는 당일 진료를 받으세요</mark>
 
 * 적은 양이라도 가래에 피가 새로 섞여 나올 때
-* 눈 흰자위가 노래지거나 소변이 콜라색이거나 구역·구토·식욕 부진·심한 피로가 계속될 때 - <mark style="background-color:red;">다음 약은 먹지 말고 당일 진료를 받으세요. 주치의가 다시 먹으라고 할 때까지 복용하지 마세요</mark>
+* 눈 흰자위가 노래지거나 소변이 콜라색이거나 구역·구토·식욕 부진·심한 피로가 계속될 때 - 다음 약은 먹지 말고 당일 진료를 받으세요. 주치의가 다시 먹으라고 할 때까지 복용하지 마세요
 * 시력이 떨어지거나 빨간색과 초록색을 구별하기 어려울 때 - 에탐부톨(마이암부톨)을 멈추고 당일 안과 진료를 받으세요. 나머지 약은 주치의 지시에 따라 복용하세요
 * 새로운 발진, 멍, 붉은 반점이 생기거나 관절이 갑자기 심하게 붓고 아플 때
 
