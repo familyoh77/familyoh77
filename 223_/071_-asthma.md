@@ -135,15 +135,15 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 청진상 호흡음 소실(silent chest)  `임박한 호흡부전`
-* 의식 혼탁, 반응 저하  `생명을 위협하는 천식 악화`
-* 청색증 또는 SpO₂ ＜92%(실내 공기)  `중증 천식 악화`
-* 단어로만 말함, 앞으로 기울여 앉음, 호흡수 ≥30회/분, 현저한 보조호흡근 사용  `중증 천식 악화`
-* 호흡곤란과 동반된 서맥  `임박한 호흡부전`
-* 심한 호흡곤란과 동반된 심박수 ＞120회/분  `중증 천식 악화`
-* PEF ＜50%(예측치 또는 개인 최고치)  `중증 천식 악화`
-* 급작스러운 천식 증상과 함께 두드러기·혈관부종 또는 저혈압  `아나필락시스`
-* 알레르겐(알려졌거나 강하게 의심됨) 노출 후 수 분\~수 시간 내 발생한 기관지수축 또는 후두 증상 - 피부 증상이 없어도 해당하며, 꽃가루 등 흡입 알레르겐에 의한 단독 기관지수축은 제외  `아나필락시스` <mark style="color:$info;">\[WAO 2020]</mark>
+* 청진상 호흡음 소실(silent chest) `임박한 호흡부전`
+* 의식 혼탁, 반응 저하 `생명을 위협하는 천식 악화`
+* 청색증 또는 SpO₂ ＜92%(실내 공기) `중증 천식 악화`
+* 단어로만 말함, 앞으로 기울여 앉음, 호흡수 ≥30회/분, 현저한 보조호흡근 사용 `중증 천식 악화`
+* 호흡곤란과 동반된 서맥 `임박한 호흡부전`
+* 심한 호흡곤란과 동반된 심박수 ＞120회/분 `중증 천식 악화`
+* PEF ＜50%(예측치 또는 개인 최고치) `중증 천식 악화`
+* 급작스러운 천식 증상과 함께 두드러기·혈관부종 또는 저혈압 `아나필락시스`
+* 알레르겐(알려졌거나 강하게 의심됨) 노출 후 수 분\~수 시간 내 발생한 기관지수축 또는 후두 증상 - 피부 증상이 없어도 해당하며, 꽃가루 등 흡입 알레르겐에 의한 단독 기관지수축은 제외 `아나필락시스` <mark style="color:$info;">\[WAO 2020]</mark>
 
 {% hint style="danger" %}
 **Silent chest (청진상 호흡음 소실)** = 임박한 호흡부전(impending respiratory failure) 징후. wheezing 감소가 호전처럼 보일 수 있으나, 폐포 환기가 극감한 상태임. 즉시 응급 이송.\
@@ -154,18 +154,18 @@
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* **(당일)** 평소보다 심한 호흡곤란·천명이 지속되거나 짧은 시간 내 반복됨  `급성 천식 악화`
-* **(당일)** 완화제 필요량의 급격한 증가  `천식 악화`
-* 야간 각성 및 일상 활동 제한의 뚜렷한 증가  `천식 조절 악화`
-* 최근 악화 후 회복기에 다시 증가하는 호흡곤란·천명  `재발성 천식 악화`
+* **(당일)** 평소보다 심한 호흡곤란·천명이 지속되거나 짧은 시간 내 반복됨 `급성 천식 악화`
+* **(당일)** 완화제 필요량의 급격한 증가 `천식 악화`
+* 야간 각성 및 일상 활동 제한의 뚜렷한 증가 `천식 조절 악화`
+* 최근 악화 후 회복기에 다시 증가하는 호흡곤란·천명 `재발성 천식 악화`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 최적화된 Step 4 치료에도 3개월 이상 조절되지 않음  `difficult-to-treat 천식`  `중증 천식`
-* 연간 ≥2회 중증 악화  `악화 고위험 천식`
-* FEV₁이 예측치의 ＜60%로 지속됨  `지속적 기류 제한`  `천식-COPD 병존`
-* 직장에서 악화되고 휴가 중 호전됨  `직업성 천식`
-* 증상이 있을 때도 가변적 기류 제한이 입증되지 않음  `유발성 성문폐쇄` `COPD` `심부전`
+* 최적화된 Step 4 치료에도 3개월 이상 조절되지 않음 `difficult-to-treat 천식` `중증 천식`
+* 연간 ≥2회 중증 악화 `악화 고위험 천식`
+* FEV₁이 예측치의 ＜60%로 지속됨 `지속적 기류 제한` `천식-COPD 병존`
+* 직장에서 악화되고 휴가 중 호전됨 `직업성 천식`
+* 증상이 있을 때도 가변적 기류 제한이 입증되지 않음 `유발성 성문폐쇄` `COPD` `심부전`
 
 {% hint style="warning" %}
 과거 ICU 입원·기도 삽관, 최근 1년 내 입원·응급실 방문, 현재 사용 중이거나 최근 중단한 경구 스테로이드(OCS), SABA 과사용은 천식 관련 사망의 고위험인자임.\
@@ -275,61 +275,6 @@
 ***
 
 ```mermaid
-flowchart TD
-    Start["천식 의심<br/>만성 또는 반복적인<br/>호흡기 증상"]
-    Q4["중증 급성 악화 또는<br/>아나필락시스 징후가<br/>있는가?"]
-    Urgent["<u>즉시 응급 이송</u><br/>•이송 전 급성 악화<br/>치료 시작<br/>•아나필락시스이면<br/>에피네프린 IM 먼저"]
-    Q1["천식의 전형적인<br/>증상인가?"]
-    Q2["병력·신체검사가<br/>천식에 합당한가?"]
-    Q3["이미 ICS 포함 치료를<br/>받고 있는가?"]
-    Step1["위의 「ICS를 이미<br/>사용 중인 환자의<br/>진단 확인」에 따라 평가"]
-    Q7["대체 진단이<br/>확인되는가?"]
-    ResultAlt["대체 진단 치료"]
-    Q5["Spirometry 또는 PEF<br/>검사가 가능한가?"]
-    Q6["기관지확장제 전후<br/>검사에서 가변적 호기<br/>기류 제한이 있는가?"]
-    ResultAsthma3["<u>천식 진단</u><br/>ICS 포함 치료 시작"]
-    Repeat["•증상 시 반복 검사<br/>•기관지유발검사<br/>•바이오마커<br/>•대체 진단 검토"]
-    Q9["재평가 후 가변적 호기<br/>기류 제한이 있는가?"]
-    Refer["상급 의뢰"]
-    Empirical["다른 진단 가능성이<br/>낮으면 경험적<br/>ICS 포함 치료"]
-    Q8["1~3개월 후 증상과<br/>폐 기능(PEF 또는<br/>spirometry)이<br/>호전되는가?"]
-    ResultAsthma2["<u>천식으로 치료 지속</u><br/>가능한 시점에<br/>객관적 진단 근거 확인"]
-    Refer2["상급 의뢰"]
-    Start --> Q4
-    Q4 -- "예" --> Urgent
-    Q4 -- "아니오" --> Q1
-    Q1 -- "예" --> Q2
-    Q1 -- "아니오" --> Q7
-    Q2 -- "예" --> Q3
-    Q2 -- "아니오" --> Q7
-    Q7 -- "예" --> ResultAlt
-    Q7 -- "아니오" --> Q5
-    Q3 -- "예" --> Step1
-    Q3 -- "아니오" --> Q5
-    Q5 -- "예" --> Q6
-    Q5 -- "아니오" --> Empirical
-    Q6 -- "예" --> ResultAsthma3
-    Q6 -- "아니오" --> Repeat
-    Repeat --> Q9
-    Q9 -- "예" --> ResultAsthma3
-    Q9 -- "아니오" --> Refer
-    Empirical --> Q8
-    Q8 -- "예" --> ResultAsthma2
-    Q8 -- "아니오" --> Refer2
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef decision fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef lab fill:#e8f8e8,stroke:#4caf50
-    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    classDef plain fill:#ECECFF,stroke:#9370DB
-    class Start start
-    class Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9 decision
-    class Urgent emergency
-    class Repeat lab
-    class ResultAsthma3 diagnosis
-    class Empirical,ResultAlt,ResultAsthma2 care
-    class Step1,Refer,Refer2 plain
 ```
 
 <p align="center"><strong>천식 진단 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : GINA 2026 Box 1-1)</mark></em></p>
@@ -426,19 +371,6 @@ flowchart TD
 ***
 
 ```mermaid
-flowchart LR
-    Assess["<u>1. 평가(Assess)</u><br/>•진단, 증상 조절, 향후 위험<br/>•동반 질환<br/>•흡입 기술, 순응도<br/>•환자·보호자의<br/>선호와 목표"]
-    Adjust["<u>2. 치료 조정(Adjust)</u><br/>•위험인자·동반 질환 관리<br/>•비-약물 전략<br/>•ICS 포함 약물 치료<br/>•교육, 기술 훈련,<br/>서면 행동계획"]
-    Review["<u>3. 반응 검토(Review)</u><br/>•증상, 악화, 부작용<br/>•동반 질환, 폐 기능<br/>•환자·보호자의 만족도<br/>•조절 불량이 지속되면<br/>T2 바이오마커 평가 고려"]
-    Assess --> Adjust
-    Adjust --> Review
-    Review -- "반응과 목표에<br/>따라 반복" --> Assess
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    classDef followup fill:#d0e8ff,stroke:#1a6abf
-    classDef plain fill:#ECECFF,stroke:#9370DB
-    class Adjust care
-    class Review followup
-    class Assess plain
 ```
 
 <p align="center"><strong>개별화된 천식 관리 주기</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : GINA 2026 Box 3-3; 대한결핵 및 호흡기학회. 천식 진료지침 2026. 그림 4-2)</mark></em></p>
@@ -661,11 +593,11 @@ flowchart LR
 
 **성인·청소년의 ICS 1일 총 계량 용량**
 
-<table data-search="false"><thead><tr><th width="338">성분·제형 [상품명]</th><th>저용량 (㎍/d)</th><th>중간용량 (㎍/d)</th><th>고용량 (㎍/d)</th></tr></thead><tbody><tr><td><strong>beclomethasone dipropionate¹⁾<br>pMDI, standard particle</strong></td><td>200~500</td><td>＞500~1,000</td><td>＞1,000</td></tr><tr><td><strong>beclomethasone dipropionate¹⁾<br>DPI/pMDI, extrafine particle²⁾</strong></td><td>100~200</td><td>＞200~400</td><td>＞400</td></tr><tr><td><strong>budesonide [DPI/pMDI]<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB1675"><mark style="color:blue;">풀미코트 터부헬러</mark></a><mark style="color:blue;">]</mark></strong></td><td>200~400</td><td>＞400~800</td><td>＞800</td></tr><tr><td><strong>ciclesonide¹⁾ [pMDI, extrafine]<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AKP08E0011"><mark style="color:blue;">알베스코</mark></a> (<a href="https://www.health.kr/drug/A11AKP08E0012">160 ㎍</a>)<mark style="color:blue;">]</mark></strong></td><td>80~160</td><td>＞160~320</td><td>＞320</td></tr><tr><td><strong>fluticasone propionate [DPI/pMDI]<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB0928"><mark style="color:blue;">후릭소타이드 디스커스</mark></a> (<a href="https://www.health.kr/drug/A11ABBBBB0930">100 ㎍</a>)<mark style="color:blue;">]</mark>, <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AOOOOO2780"><mark style="color:blue;">후릭소타이드주니어 에보할러</mark></a><mark style="color:blue;">]</mark></strong></td><td>100~250</td><td>＞250~500</td><td>＞500</td></tr><tr><td><strong>fluticasone furoate [DPI]</strong></td><td colspan="2">100</td><td>200</td></tr><tr><td><strong>mometasone furoate [DPI]</strong></td><td>기기별 상이</td><td>기기별 상이</td><td>기기별 상이</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="338">성분·제형 [상품명]</th><th>저용량 (㎍/d)</th><th>중간용량 (㎍/d)</th><th>고용량 (㎍/d)</th></tr></thead><tbody><tr><td><strong>beclomethasone dipropionate¹⁾</strong><br><strong>pMDI, standard particle</strong></td><td>200~500</td><td>＞500~1,000</td><td>＞1,000</td></tr><tr><td><strong>beclomethasone dipropionate¹⁾</strong><br><strong>DPI/pMDI, extrafine particle²⁾</strong></td><td>100~200</td><td>＞200~400</td><td>＞400</td></tr><tr><td><strong>budesonide [DPI/pMDI]</strong><br><mark style="color:blue;"><strong>[</strong></mark><a href="https://www.health.kr/drug/A11ABBBBB1675"><mark style="color:blue;"><strong>풀미코트 터부헬러</strong></mark></a><mark style="color:blue;"><strong>]</strong></mark></td><td>200~400</td><td>＞400~800</td><td>＞800</td></tr><tr><td><strong>ciclesonide¹⁾ [pMDI, extrafine]</strong><br><mark style="color:blue;"><strong>[</strong></mark><a href="https://www.health.kr/drug/A11AKP08E0011"><mark style="color:blue;"><strong>알베스코</strong></mark></a> <strong>(</strong><a href="https://www.health.kr/drug/A11AKP08E0012"><strong>160 ㎍</strong></a><strong>)</strong><mark style="color:blue;"><strong>]</strong></mark></td><td>80~160</td><td>＞160~320</td><td>＞320</td></tr><tr><td><strong>fluticasone propionate [DPI/pMDI]</strong><br><mark style="color:blue;"><strong>[</strong></mark><a href="https://www.health.kr/drug/A11ABBBBB0928"><mark style="color:blue;"><strong>후릭소타이드 디스커스</strong></mark></a> <strong>(</strong><a href="https://www.health.kr/drug/A11ABBBBB0930"><strong>100 ㎍</strong></a><strong>)</strong><mark style="color:blue;"><strong>]</strong></mark><strong>, </strong><mark style="color:blue;"><strong>[</strong></mark><a href="https://www.health.kr/drug/A11AOOOOO2780"><mark style="color:blue;"><strong>후릭소타이드주니어 에보할러</strong></mark></a><mark style="color:blue;"><strong>]</strong></mark></td><td>100~250</td><td>＞250~500</td><td>＞500</td></tr><tr><td><strong>fluticasone furoate [DPI]</strong></td><td colspan="2">100</td><td>200</td></tr><tr><td><strong>mometasone furoate [DPI]</strong></td><td>기기별 상이</td><td>기기별 상이</td><td>기기별 상이</td></tr></tbody></table>
 
 > _MDI = metered-dose inhaler, DPI = dry powder inhaler_\
-> _¹⁾폐에서 활성 대사체로 전환되는 prodrug_\
-> _²⁾<mark style="color:blue;">\[</mark>[<mark style="color:blue;">포스터</mark>](https://www.health.kr/drug/A11AKP08K0124)<mark style="color:blue;">]</mark>(beclomethasone-formoterol)의 beclomethasone은 extrafine 제형_
+> _&#xB9;⁾폐에서 활성 대사체로 전환되는 prodrug_\
+> _&#xB2;⁾<mark style="color:blue;">\[</mark>_[_<mark style="color:blue;">포스터</mark>_](https://www.health.kr/drug/A11AKP08K0124)_<mark style="color:blue;">]</mark>(beclomethasone-formoterol)의 beclomethasone은 extrafine 제형_
 >
 > _이 표는 저·중간·고용량의 범주이며 약제 간 등가용량표가 아님. 표의 수치는 **계량용량(metered dose)** 기준이며, 복합 흡입제는 해당 제품의 성분 함량에 맞추어 해석함. 예: <mark style="color:blue;">\[심비코트 터부헬러]</mark> 160/4.5 ㎍은 전달용량 표기이며 계량용량은 200/6 ㎍_
 >
@@ -693,7 +625,7 @@ flowchart LR
 
 **ICS-LABA 복합제**
 
-<table><thead><tr><th width="161">성분명</th><th>상품명 [제형] (단위 ㎍)</th><th>기본 용법</th></tr></thead><tbody><tr><td><strong>fluticasone<br>-vilanterol</strong></td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2014070200002"><mark style="color:blue;">렐바 엘립타</mark></a><mark style="color:blue;">]</mark> [DPI: 100/25, <a href="https://www.health.kr/drug/2014070200001">200/25</a>]</td><td>1 puff qd</td></tr><tr><td><strong>fluticasone<br>-formoterol</strong></td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2013103000011"><mark style="color:blue;">플루티폼 흡입제</mark></a><mark style="color:blue;">]</mark> [MDI: 50/5, <a href="https://www.health.kr/drug/2013103000010">125/5</a>, <a href="https://www.health.kr/drug/2013103000009">250/10</a>]</td><td>2 puffs bid</td></tr><tr><td><strong>budesonide<br>-formoterol*</strong></td><td><mark style="color:blue;">[심비코트 터부헬러]</mark> [DPI: <a href="https://www.health.kr/drug/A11APPPPP2289">80/4.5</a>, 160/4.5, <a href="https://www.health.kr/drug/A11AOOOOO2386">320/9</a>]</td><td>1~2 puffs bid</td></tr><tr><td><strong>budesonide<br>-formoterol*</strong></td><td><mark style="color:blue;">[심비코트 라피헬러]</mark> [pMDI: 80/2.25, <a href="https://www.health.kr/drug/2015060300022">160/4.5</a>]</td><td>유지요법은 함량별 허가용법 적용; 160/4.5는 유지요법 전용. 80/2.25는 ≥12세 AIR-only·MART에 사용 가능하며 증상 시 2 puffs; 터부헬러의 1 puff와 구분</td></tr><tr><td><strong>beclomethasone<br>-formoterol*</strong></td><td><mark style="color:blue;">[포스터]</mark> [MDI(HFA): 100/6, <a href="https://www.health.kr/drug/2021043000016">200/6</a>]<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2017011600006"><mark style="color:blue;">포스터넥스트할러</mark></a><mark style="color:blue;">]</mark> [DPI: 100/6, <a href="https://www.health.kr/drug/2021043000015">200/6</a>]</td><td>1~2 puffs bid; 200/6은 MART·AIR에 사용하지 않음</td></tr></tbody></table>
+<table><thead><tr><th width="161">성분명</th><th>상품명 [제형] (단위 ㎍)</th><th>기본 용법</th></tr></thead><tbody><tr><td><strong>fluticasone</strong><br><strong>-vilanterol</strong></td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2014070200002"><mark style="color:blue;">렐바 엘립타</mark></a><mark style="color:blue;">]</mark> [DPI: 100/25, <a href="https://www.health.kr/drug/2014070200001">200/25</a>]</td><td>1 puff qd</td></tr><tr><td><strong>fluticasone</strong><br><strong>-formoterol</strong></td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2013103000011"><mark style="color:blue;">플루티폼 흡입제</mark></a><mark style="color:blue;">]</mark> [MDI: 50/5, <a href="https://www.health.kr/drug/2013103000010">125/5</a>, <a href="https://www.health.kr/drug/2013103000009">250/10</a>]</td><td>2 puffs bid</td></tr><tr><td><strong>budesonide</strong><br><strong>-formoterol*</strong></td><td><mark style="color:blue;">[심비코트 터부헬러]</mark> [DPI: <a href="https://www.health.kr/drug/A11APPPPP2289">80/4.5</a>, 160/4.5, <a href="https://www.health.kr/drug/A11AOOOOO2386">320/9</a>]</td><td>1~2 puffs bid</td></tr><tr><td><strong>budesonide</strong><br><strong>-formoterol*</strong></td><td><mark style="color:blue;">[심비코트 라피헬러]</mark> [pMDI: 80/2.25, <a href="https://www.health.kr/drug/2015060300022">160/4.5</a>]</td><td>유지요법은 함량별 허가용법 적용; 160/4.5는 유지요법 전용. 80/2.25는 ≥12세 AIR-only·MART에 사용 가능하며 증상 시 2 puffs; 터부헬러의 1 puff와 구분</td></tr><tr><td><strong>beclomethasone</strong><br><strong>-formoterol*</strong></td><td><mark style="color:blue;">[포스터]</mark> [MDI(HFA): 100/6, <a href="https://www.health.kr/drug/2021043000016">200/6</a>]<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2017011600006"><mark style="color:blue;">포스터넥스트할러</mark></a><mark style="color:blue;">]</mark> [DPI: 100/6, <a href="https://www.health.kr/drug/2021043000015">200/6</a>]</td><td>1~2 puffs bid; 200/6은 MART·AIR에 사용하지 않음</td></tr></tbody></table>
 
 > _\*MART 근거는 지정 budesonide-formoterol 및 beclomethasone-formoterol 제형에 있고, AIR-only의 직접 근거는 주로 budesonide-formoterol에서 확립됨. beclomethasone-formoterol AIR-only는 직접 연구가 없으며 허가용법도 아님._
 >
@@ -743,7 +675,7 @@ flowchart LR
 
 #### <mark style="color:$primary;">생물학적 제제 (Step 5)</mark>
 
-<table><thead><tr><th width="127">기전</th><th width="299">성분명 [상품명]</th><th>주요 고려 상황</th></tr></thead><tbody><tr><td><strong>Anti-IgE</strong></td><td>omalizumab <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2016053000001"><mark style="color:blue;">졸레어</mark></a> (<a href="https://www.health.kr/drug/2017062700009">75 ㎎</a>)<mark style="color:blue;">]</mark>, <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2024062500004"><mark style="color:blue;">옴리클로</mark></a><mark style="color:blue;">]</mark>(바이오시밀러)</td><td>임상적으로 관련된 알레르겐 감작이 확인된 중증 알레르기성 천식</td></tr><tr><td><strong>Anti-IL-5</strong></td><td>mepolizumab <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2025032500011"><mark style="color:blue;">누칼라</mark></a><mark style="color:blue;">]</mark>, reslizumab <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2017090500002"><mark style="color:blue;">싱케어</mark></a><mark style="color:blue;">]</mark></td><td>중증 호산구성 천식</td></tr><tr><td><strong>Anti-IL-5<br>(장기 작용)</strong></td><td>depemokimab</td><td>중증 호산구성 천식; 26주 간격 투여. 미허가</td></tr><tr><td><strong>Anti-IL-5Rα</strong></td><td>benralizumab <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2019061000028"><mark style="color:blue;">파센라</mark></a><mark style="color:blue;">]</mark></td><td>중증 호산구성 천식</td></tr><tr><td><strong>Anti-IL-4Rα</strong></td><td>dupilumab <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2018040200003"><mark style="color:blue;">듀피젠트</mark></a> (<a href="https://www.health.kr/drug/2020050700018">200 ㎎</a>)<mark style="color:blue;">]</mark></td><td>중증 호산구성/T2 천식 또는 유지 OCS 의존</td></tr><tr><td><strong>Anti-TSLP</strong></td><td>tezepelumab <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2023122200004"><mark style="color:blue;">테즈파이어</mark></a><mark style="color:blue;">]</mark></td><td>허가사항에서 T2 바이오마커 제한이 없는 중증 천식</td></tr></tbody></table>
+<table><thead><tr><th width="127">기전</th><th width="299">성분명 [상품명]</th><th>주요 고려 상황</th></tr></thead><tbody><tr><td><strong>Anti-IgE</strong></td><td>omalizumab <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2016053000001"><mark style="color:blue;">졸레어</mark></a> (<a href="https://www.health.kr/drug/2017062700009">75 ㎎</a>)<mark style="color:blue;">]</mark>, <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2024062500004"><mark style="color:blue;">옴리클로</mark></a><mark style="color:blue;">]</mark>(바이오시밀러)</td><td>임상적으로 관련된 알레르겐 감작이 확인된 중증 알레르기성 천식</td></tr><tr><td><strong>Anti-IL-5</strong></td><td>mepolizumab <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2025032500011"><mark style="color:blue;">누칼라</mark></a><mark style="color:blue;">]</mark>, reslizumab <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2017090500002"><mark style="color:blue;">싱케어</mark></a><mark style="color:blue;">]</mark></td><td>중증 호산구성 천식</td></tr><tr><td><strong>Anti-IL-5</strong><br><strong>(장기 작용)</strong></td><td>depemokimab</td><td>중증 호산구성 천식; 26주 간격 투여. 미허가</td></tr><tr><td><strong>Anti-IL-5Rα</strong></td><td>benralizumab <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2019061000028"><mark style="color:blue;">파센라</mark></a><mark style="color:blue;">]</mark></td><td>중증 호산구성 천식</td></tr><tr><td><strong>Anti-IL-4Rα</strong></td><td>dupilumab <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2018040200003"><mark style="color:blue;">듀피젠트</mark></a> (<a href="https://www.health.kr/drug/2020050700018">200 ㎎</a>)<mark style="color:blue;">]</mark></td><td>중증 호산구성/T2 천식 또는 유지 OCS 의존</td></tr><tr><td><strong>Anti-TSLP</strong></td><td>tezepelumab <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2023122200004"><mark style="color:blue;">테즈파이어</mark></a><mark style="color:blue;">]</mark></td><td>허가사항에서 T2 바이오마커 제한이 없는 중증 천식</td></tr></tbody></table>
 
 {% hint style="info" %}
 **tezepelumab**: anti-TSLP 단클론항체. 허가사항에서 호산구·FeNO·IgE에 따른 제한 없이 사용할 수 있으나, 일반적으로 혈중 호산구와 FeNO가 높을수록 악화 감소 효과가 더 큼 <mark style="color:$info;">\[GINA 2026]</mark>
@@ -758,7 +690,7 @@ flowchart LR
 {% hint style="info" %}
 **급여 및 교체투여** : omalizumab·mepolizumab·reslizumab·benralizumab·dupilumab은 중증 천식의 성분별 기준을 충족하면 급여가 인정됨. tezepelumab <mark style="color:blue;">\[테즈파이어]</mark>은 비급여임
 
-**Omalizumab 급여기준(알레르기성 천식)** (☞ [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260101&sno=1&mtgMtrRegSno=0007))
+**Omalizumab 급여기준(알레르기성 천식)** (☞ [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260101\&sno=1\&mtgMtrRegSno=0007))
 
 * 만 ≥12세 : 고용량 ICS-LABA와 LAMA에도 조절되지 않는 중증 지속성 천식으로 다음을 모두 충족
   * 치료 전 IgE ≥76 IU/㎖
@@ -768,7 +700,7 @@ flowchart LR
 * 만 6\~＜12세 : 고용량 ICS-LABA에도 조절되지 않고, FEV₁을 제외한 위 조건을 모두 충족
 * 평가 : 투여 16주째 반응평가 소견서를 제출하면 지속투여 인정, 이후 3\~6개월마다 평가
 
-**Dupilumab 급여기준(중증 제2형 염증성 천식)** (☞ [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260801&sno=1&mtgMtrRegSno=0005))
+**Dupilumab 급여기준(중증 제2형 염증성 천식)** (☞ [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260801\&sno=1\&mtgMtrRegSno=0005))
 
 * 만 ≥12세 : 고용량 ICS-LABA와 LAMA에도 조절되지 않고 다음 중 하나에 해당
   * 치료 전 12개월 내 혈중 호산구 ≥150/㎕ 또는 FeNO ≥25 ppb이고, 같은 기간 전신 스테로이드가 필요한 급성 악화 ≥4회
@@ -928,7 +860,7 @@ flowchart LR
 * 아래 Track 1/2 및 Step 1\~5 용량은 성인·청소년(≥12세) 기준. 6\~11세는 별도의 소아 치료표를 적용하며, 만 5세 이하는 별도의 진단·치료 접근이 필요
 * 현대 성인·청소년 천식 치료는 완화제 선택에 따라 Track 1과 Track 2로 구조화
 
-<table><thead><tr><th width="88">전략</th><th width="160">완화제</th><th width="160">유지 치료</th><th>핵심 원리</th></tr></thead><tbody><tr><td><strong>Track 1<br>(선호)</strong></td><td>저용량 ICS-formoterol<br>(AIR 요법)</td><td>•Step 1~2: 없음<br>•Step 3~5: ICS-formoterol(MART)</td><td>•증상 시마다 ICS도 함께 투여<br>•SABA 기반 전략보다 중증 악화 감소<br>•단일 흡입기 전략 가능(MART)</td></tr><tr><td><strong>Track 2<br>(대체)</strong></td><td>ICS-SABA 또는<br>SABA</td><td>ICS 또는<br>ICS-LABA</td><td>•SABA만으로 천식을 치료하지 않음<br>•매일 유지 ICS 순응도가 낮으면 위험<br>•Track 1이 불가능하거나 비선호인 경우 선택</td></tr></tbody></table>
+<table><thead><tr><th width="88">전략</th><th width="160">완화제</th><th width="160">유지 치료</th><th>핵심 원리</th></tr></thead><tbody><tr><td><strong>Track 1</strong><br><strong>(선호)</strong></td><td>저용량 ICS-formoterol<br>(AIR 요법)</td><td>•Step 1~2: 없음<br>•Step 3~5: ICS-formoterol(MART)</td><td>•증상 시마다 ICS도 함께 투여<br>•SABA 기반 전략보다 중증 악화 감소<br>•단일 흡입기 전략 가능(MART)</td></tr><tr><td><strong>Track 2</strong><br><strong>(대체)</strong></td><td>ICS-SABA 또는<br>SABA</td><td>ICS 또는<br>ICS-LABA</td><td>•SABA만으로 천식을 치료하지 않음<br>•매일 유지 ICS 순응도가 낮으면 위험<br>•Track 1이 불가능하거나 비선호인 경우 선택</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">Step별 Track 1 / Track 2 약물 흐름</mark>
 
@@ -949,39 +881,6 @@ flowchart LR
 ***
 
 ```mermaid
-flowchart TD
-    Assess["<u>치료 선택 및 재평가</u><br/>•진단, 증상 조절, 악화 위험<br/>•흡입기 사용법, 순응도<br/>•동반 질환"]
-    subgraph Routes["치료 전략 선택"]
-        direction LR
-        subgraph Track1["1안(Track 1) · ICS-formoterol 완화제"]
-            direction TB
-            T12["<u>Step 1~2 : AIR-only</u><br/>필요시 저용량<br/>ICS-formoterol<br/>(유지 투여 없음)"]
-            T13["<u>Step 3 : 저용량 MART</u><br/>저용량<br/>ICS-formoterol 유지<br/>+ 동일 흡입기 필요시"]
-            T14["<u>Step 4 : 중간용량 MART</u><br/>중간용량<br/>ICS-formoterol 유지<br/>+ 동일 흡입기 필요시"]
-            T12 -- "조절 불충분" --> T13
-            T13 -- "조절 불충분" --> T14
-        end
-        subgraph Track2["2안(Track 2) · SABA 완화제"]
-            direction TB
-            T21["<u>Step 1</u><br/>SABA 사용 때마다<br/>저용량 ICS 함께 사용"]
-            T22["<u>Step 2</u><br/>저용량 ICS 유지<br/>+ SABA 필요시"]
-            T23["<u>Step 3</u><br/>저용량 ICS-LABA 유지<br/>+ SABA 필요시"]
-            T24["<u>Step 4</u><br/>중간용량 ICS-LABA 유지<br/>+ SABA 필요시"]
-            T21 -- "조절 불충분" --> T22
-            T22 -- "조절 불충분" --> T23
-            T23 -- "조절 불충분" --> T24
-        end
-        Track1 ~~~ Track2
-    end
-    Step5["<u>Step 5 : 전문가 의뢰</u><br/>•진단, 흡입 기술,<br/>순응도 재확인<br/>•표현형 평가<br/>•LAMA, 생물학적 제제<br/>추가 고려<br/>•유지 OCS는 최후 수단"]
-    Assess -- "환자 상태에 맞는<br/>단계에서 시작" --> Routes
-    Routes -- "최적화된 Step 4에도<br/>조절 불충분" --> Step5
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    classDef plain fill:#ECECFF,stroke:#9370DB
-    class Assess start
-    class T12,T13,T14,T21,T22,T23,T24 care
-    class Step5 plain
 ```
 
 > _화살표는 조절 불충분 시 단계 상향을 검토한다는 의미임. 모든 환자가 Step 1부터 순서대로 시작하는 것은 아니며, 초기 증상·폐 기능·악화 위험에 맞는 단계에서 시작_
@@ -1004,25 +903,25 @@ flowchart TD
 
 * <mark style="color:blue;">\[심비코트 터부헬러]</mark> 160/4.5 및 <mark style="color:blue;">\[심비코트 라피헬러]</mark> 80/2.25의 AIR-only·MART는 만 12세 이상, <mark style="color:blue;">\[포스터]</mark> 100/6 HFA 및 <mark style="color:blue;">\[포스터넥스트할러]</mark> 100/6 DPI의 MART는 만 18세 이상에 적용. 아래 표는 GINA 용량이 아닌 허가용법임
 
-<table><thead><tr><th width="252">약제·함량</th><th width="297">유지(MART)</th><th width="203">증상 시(AIR)</th></tr></thead><tbody><tr><td><strong><mark style="color:blue;">[심비코트 터부헬러]</mark> 160/4.5 ㎍<br>budesonide-formoterol</strong></td><td>•Step 3: 1 puff bid(2 puffs qd도 가능)<br>•Step 4: 2 puffs bid</td><td>1 puff prn</td></tr><tr><td><strong><mark style="color:blue;">[심비코트 라피헬러]</mark> 80/2.25 ㎍<br>budesonide-formoterol</strong></td><td>•기본 유지: 2 puffs bid 또는 4 puffs qd<br>•일부 환자: 4 puffs bid</td><td>2 puffs prn</td></tr><tr><td><strong><mark style="color:blue;">[포스터]</mark> 100/6 ㎍ HFA(pMDI)<br><mark style="color:blue;">[포스터넥스트할러]</mark> 100/6 ㎍ DPI<br>beclomethasone-formoterol</strong></td><td>1 puff bid<br>유지·완화 합계 최대 8 puffs/d</td><td>1 puff prn<br>MART에 한해 허가</td></tr><tr><td><strong>Step 1~2(AIR-only)<br><mark style="color:blue;">[심비코트 터부헬러]</mark> 160/4.5 ㎍</strong></td><td>유지 없음</td><td>1 puff prn</td></tr><tr><td><strong>Step 1~2(AIR-only)<br><mark style="color:blue;">[심비코트 라피헬러]</mark> 80/2.25 ㎍</strong></td><td>유지 없음</td><td>2 puffs prn</td></tr></tbody></table>
+<table><thead><tr><th width="252">약제·함량</th><th width="297">유지(MART)</th><th width="203">증상 시(AIR)</th></tr></thead><tbody><tr><td><mark style="color:blue;"><strong>[심비코트 터부헬러]</strong></mark><strong> 160/4.5 ㎍</strong><br><strong>budesonide-formoterol</strong></td><td>•Step 3: 1 puff bid(2 puffs qd도 가능)<br>•Step 4: 2 puffs bid</td><td>1 puff prn</td></tr><tr><td><mark style="color:blue;"><strong>[심비코트 라피헬러]</strong></mark><strong> 80/2.25 ㎍</strong><br><strong>budesonide-formoterol</strong></td><td>•기본 유지: 2 puffs bid 또는 4 puffs qd<br>•일부 환자: 4 puffs bid</td><td>2 puffs prn</td></tr><tr><td><mark style="color:blue;"><strong>[포스터]</strong></mark><strong> 100/6 ㎍ HFA(pMDI)</strong><br><mark style="color:blue;"><strong>[포스터넥스트할러]</strong></mark><strong> 100/6 ㎍ DPI</strong><br><strong>beclomethasone-formoterol</strong></td><td>1 puff bid<br>유지·완화 합계 최대 8 puffs/d</td><td>1 puff prn<br>MART에 한해 허가</td></tr><tr><td><strong>Step 1~2(AIR-only)</strong><br><mark style="color:blue;"><strong>[심비코트 터부헬러]</strong></mark><strong> 160/4.5 ㎍</strong></td><td>유지 없음</td><td>1 puff prn</td></tr><tr><td><strong>Step 1~2(AIR-only)</strong><br><mark style="color:blue;"><strong>[심비코트 라피헬러]</strong></mark><strong> 80/2.25 ㎍</strong></td><td>유지 없음</td><td>2 puffs prn</td></tr></tbody></table>
 
 > _beclomethasone-formoterol AIR-only는 직접 연구되지 않았으며, 위 포스터 HFA 및 포스터넥스트할러의 허가용법은 MART임. 심비코트 터부헬러 160/4.5의 60회/통·120회/통은 통당 사용 횟수만 다르며, 1회 흡입용량과 용법은 동일_
 
-* **<mark style="color:blue;">\[심비코트 터부헬러]</mark> 160/4.5(≥12세)**
+* <mark style="color:blue;">**\[심비코트 터부헬러]**</mark>**&#x20;160/4.5(≥12세)**
   * 증상 시 : 1 puff, 수 분 후에도 지속되면 1 puff 추가. 한 번의 증상 완화 과정에서 최대 6회
   * 유지+완화 합계 : 통상 1일 8회 이하, 예외적으로 일시적 12회까지(formoterol 전달용량 54 ㎍)
   * **1일 8회 이상 필요하면 원인과 유지치료를 재평가**, 24시간 12회를 초과해 필요하면 당일 진료
-* **<mark style="color:blue;">\[심비코트 라피헬러]</mark> 80/2.25(≥12세)**
+* <mark style="color:blue;">**\[심비코트 라피헬러]**</mark>**&#x20;80/2.25(≥12세)**
   * 증상 시 : 2 puffs, 수 분 후에도 지속되면 2 puffs 추가. 한 번의 증상 완화 과정에서 최대 12 puffs
   * MART의 유지 용량 : 2 puffs bid 또는 4 puffs qd(일부 환자는 4 puffs bid)
   * 유지+완화 합계 : 통상 1일 16 puffs 이하, 예외적으로 일시적 24 puffs까지
   * **1일 16 puffs 이상 필요하면 원인과 유지치료를 재평가**, 24시간 24 puffs를 초과해 필요하면 당일 진료
-* **<mark style="color:blue;">\[포스터]</mark> 100/6 HFA, <mark style="color:blue;">\[포스터넥스트할러]</mark> 100/6 DPI(≥18세, MART)**
+* <mark style="color:blue;">**\[포스터]**</mark>**&#x20;100/6 HFA,&#x20;**<mark style="color:blue;">**\[포스터넥스트할러]**</mark>**&#x20;100/6 DPI(≥18세, MART)**
   * 유지 1 puff bid + 증상 시 1 puff, 유지+완화 합계 1일 최대 8 puffs. 이를 초과해 필요하면 당일 진료
   * GINA가 제시하는 유지 2 puffs bid와 1일 1회 감량은 MART 허가용법에 없음
 * **모든 제품** : 반응이 불충분하거나 급속히 악화하면 횟수와 관계없이 즉시 응급 진료. 제품별 용법과 진료 기준을 서면 행동계획에 적음
 * **완화제로 사용하지 않는 제품** : 심비코트 터부헬러 320/9, 라피헬러 160/4.5, 포스터·포스터넥스트할러 200/6
-* 급여 : budesonide-formoterol 흡입제는 부분조절 이상 단계의 천식에 인정하며, 3\~6개월마다 평가 결과를 기재함 (☞ [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20151101&mtgMtrRegSno=0009&sno=1)). 증상이 드문 환자의 AIR-only는 허가용법이어도 급여 범위를 벗어날 수 있음
+* 급여 : budesonide-formoterol 흡입제는 부분조절 이상 단계의 천식에 인정하며, 3\~6개월마다 평가 결과를 기재함 (☞ [급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20151101\&mtgMtrRegSno=0009\&sno=1)). 증상이 드문 환자의 AIR-only는 허가용법이어도 급여 범위를 벗어날 수 있음
 
 {% hint style="info" %}
 **"최대 용량" 표현 변경** <mark style="color:$info;">\[GINA 2026]</mark> : ICS-formoterol과 ICS-SABA의 "최대 투여 횟수"를 "24시간 내 지정된 횟수를 초과해 필요하면 당일 진료"로 바꾸어 표현함. 그 횟수까지 흡입을 계속하라는 뜻이 아니라 진료가 필요한 시점을 알리는 기준임
@@ -1166,68 +1065,21 @@ flowchart TD
 <table data-search="false"><thead><tr><th width="230">약물 치료</th><th>악화된 천식을 위해 단기(1~4주) 변경</th></tr></thead><tbody><tr><td colspan="2"><strong>평소 사용 완화제 증량</strong></td></tr><tr><td>저용량 ICS-FMT¹⁾</td><td>필요시 사용 저용량 ICS-FMT의 사용 빈도를 늘림¹⁾; 12세 이상 심비코트 터부헬러 160/4.5는 유지+완화 총 8회/일 이상(라피헬러 80/2.25는 16회 이상) 필요하면 재평가; 24시간에 각각 12회/24회 초과 필요 시 당일 진료; 반응 부족·급속 악화 시 즉시 응급 진료</td></tr><tr><td>SABA</td><td>서면 행동계획에 따라 필요시 사용; pMDI는 스페이서 사용. 반복 투여에도 반응이 부족하거나 빠르게 악화하면 즉시 응급 진료</td></tr><tr><td>ICS-SABA</td><td>필요시 ICS-SABA 사용 빈도 늘림²⁾</td></tr><tr><td colspan="2"><strong>평소의 유지 치료를 늘림</strong></td></tr><tr><td>유지-완화 ICS-FMT¹⁾</td><td>기존 ICS-FMT 용량을 유지하고, 필요시 완화용 ICS-FMT 용량을 늘림¹⁾</td></tr><tr><td>유지 ICS+ 완화 SABA</td><td>성인에서 ICS 4배 증량 고려(1~2주)</td></tr><tr><td>유지 ICS-FMT<br>+ 완화 SABA¹⁾</td><td>성인에서 ICS 성분의 단기 증량 고려. 복합 흡입제 전체를 기계적으로 4배 늘려 LABA가 과량이 되지 않도록 제품별 허가 최대량을 확인하고, 필요시 별도 ICS 추가 등을 처방¹⁾</td></tr><tr><td><p>유지 ICS + 다른 LABA</p><p>+ 완화 SABA</p></td><td>가능한 경우 ICS + 다른 LABA 고용량 제형으로 단계 높임. 성인에서는 별도의 ICS를 추가하여 ICS 용량 4배 증량 고려</td></tr><tr><td colspan="2"><strong>경구 스테로이드 추가 및 진료</strong></td></tr><tr><td><p>경구 스테로이드</p><p>(prednisone 또는 prednisolone)</p></td><td>심한 악화(예: PEF 또는 FEV₁ 개인 최고치 또는 예측치의 ＜60%) 또는 2~3일간 치료에 반응이 없는 경우 OCS 추가; 아침 복용 권장. 성인·청소년(≥12세): prednisolone 40~50 ㎎/일, 보통 5~7일간; 2주 미만 처방 시 tapering 불필요</td></tr></tbody></table>
 
 > _¹⁾ICS-FMT = ICS-formoterol; 증상 완화용(AIR-only) 또는 유지 및 완화요법(MART)의 일부로 사용_\
-> _²⁾budesonide-salbutamol 100/100 ㎍(전달 용량 80/90 ㎍) 2회 흡입. 24시간 6회 투여(총 12 inhalations)를 초과해 필요하면 당일 의료기관에 연락_
+> _&#xB2;⁾budesonide-salbutamol 100/100 ㎍(전달 용량 80/90 ㎍) 2회 흡입. 24시간 6회 투여(총 12 inhalations)를 초과해 필요하면 당일 의료기관에 연락_
 
 <p align="center"><em><mark style="color:$info;">Ref. GINA. Global strategy for asthma management and prevention. 2026. Box 9-2.</mark></em></p>
 
 ***
 
 ```mermaid
-flowchart TD
-    Start["천식 환자의<br/>급성 악화 증상<br/>(성인·청소년·6~11세)"]
-    B["•천식에 의한 증상인지 확인<br/>•사망 위험 요인 확인"]
-    AN["아나필락시스 징후가<br/>동반되는가?"]
-    EP["<u>즉시 응급 이송</u><br/>•에피네프린 IM 먼저<br/>•필요시 흡입 기관지확장제"]
-    SV["악화의 중증도는?"]
-    C["<u>경증</u>¹⁾<br/>•문장으로 대화,<br/>누울 수 있음<br/>•호흡수 정상~약간 증가<br/>•보조호흡근 사용 없음<br/>•SpO₂ ≥94%²⁾<br/>•PEF ＞70%³⁾"]
-    D["<u>중등증</u>¹⁾<br/>•구 단위로 대화,<br/>앉는 것을 선호<br/>•호흡수 증가(＜30회/분)<br/>•보조호흡근 사용,<br/>호기 천명<br/>•SpO₂ ≥92%²⁾<br/>•PEF 50~70%³⁾"]
-    E["<u>중증·생명 위협</u>(하나라도)<br/>•단어로만 말하거나 말하기·<br/>마시기·눕기 불가<br/>•호흡수 ≥30회/분<br/>•현저한 보조호흡근 사용<br/>•SpO₂ ＜92%²⁾<br/>•PEF ＜50%³⁾<br/>•호흡곤란 + 서맥<br/>•심한 호흡곤란 +<br/>HR ＞120회/분<br/>•silent chest, 기면,<br/>혼동, 청색증"]
-    H1["•salbutamol 4 puffs 또는<br/>budesonide-formoterol<br/>160/4.5 2 puffs⁴⁾<br/>•필요하면 30~60분 후<br/>1회 반복"]
-    H2["•salbutamol 4~6 puffs<br/>(네뷸 2.5 ㎎),<br/>20~30분 간격 최대 3회<br/>•필요시 ipratropium 네뷸<br/>500 ㎍(성인)⁵⁾<br/>•경구 스테로이드 시작"]
-    F["<u>즉시 이송하면서 치료</u><br/>•salbutamol 6~10 puffs<br/>(네뷸 5 ㎎),<br/>20~30분마다 반복<br/>•ipratropium 네뷸<br/>500 ㎍(성인)⁵⁾<br/>•전신 스테로이드<br/>•산소(목표 SpO₂ 92~95%²⁾)<br/>•지속 모니터링"]
-    R1["1시간 이내 재평가⁶⁾"]
-    R2["1시간 이내 재평가⁶⁾"]
-    F1["응급 이송"]
-    K1["퇴원 평가 및 준비"]
-    K2["퇴원 평가 및 준비"]
-    Start --> B
-    B --> AN
-    AN -- "예" --> EP
-    AN -- "아니오" --> SV
-    SV --> C
-    SV --> D
-    SV --> E
-    C --> H1
-    D --> H2
-    E --> F
-    H1 --> R1
-    H2 --> R2
-    R1 -- "호전" --> K1
-    R1 -- "악화 또는<br/>호전 없음" --> F1
-    R2 -- "악화 또는<br/>호전 없음" --> F1
-    R2 -- "호전" --> K2
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef decision fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef caution fill:#fdebd0,stroke:#e67e22
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    classDef followup fill:#d0e8ff,stroke:#1a6abf
-    classDef plain fill:#ECECFF,stroke:#9370DB
-    class Start start
-    class AN,SV,R1,R2 decision
-    class EP,E,F,F1 emergency
-    class D caution
-    class H1,H2 care
-    class K1,K2 followup
-    class B,C plain
 ```
 
 > _¹⁾소견 중 가장 높은 중증도를 적용함. 성인 호흡수는 Red Flags 공통 기준(≥30회/분)을 사용함(GINA는 ＞30회/분). 2\~17세는 PRAM 등 임상 점수를 함께 평가함(경증 1\~3점, 중등증 4\~7점, 중증 8\~10점, 생명 위협 11\~12점)_\
-> _²⁾실내 공기, 치료 전 측정. 임신부의 산소 목표는 SpO₂ ≥95%임. 피부색이 어두우면 맥박산소측정기가 과대 측정할 수 있음_\
-> _³⁾개인 최고치 또는 예측치 대비_\
-> _⁴⁾6\~11세에서는 SABA+spacer를 기본으로 선택함_\
-> _⁵⁾소아 ipratropium 용량 및 반복 투여는 ☞ 속효성 항콜린제_\
-> _⁶⁾SpO₂, 호흡수, 보조호흡근 사용, 공기 유입, PEF_
+> _&#xB2;⁾실내 공기, 치료 전 측정. 임신부의 산소 목표는 SpO₂ ≥95%임. 피부색이 어두우면 맥박산소측정기가 과대 측정할 수 있음_\
+> _&#xB3;⁾개인 최고치 또는 예측치 대비_\
+> _&#x2074;⁾6\~11세에서는 SABA+spacer를 기본으로 선택함_\
+> _&#x2075;⁾소아 ipratropium 용량 및 반복 투여는 ☞ 속효성 항콜린제_\
+> _&#x2076;⁾SpO₂, 호흡수, 보조호흡근 사용, 공기 유입, PEF_
 
 <p align="center"><strong>일차의료에서의 천식 악화 관리</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : GINA 2026 Box 9-4)</mark></em></p>
 
@@ -1569,11 +1421,11 @@ flowchart TD
   * 새 증상 발생 시 중단·연락 안내
 * FDA. [AIRSUPRA 허가사항](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/214070Orig1s001correctedlbl.pdf).
   * 18세 이상 천식의 증상 완화제 적응증
-* 건강보험심사평가원. [Budesonide + formoterol fumarate 흡입제 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20151101&mtgMtrRegSno=0009&sno=1). <mark style="background-color:red;">고시 제2015-184호(2015.11.1. 시행)</mark>
+* 건강보험심사평가원. [Budesonide + formoterol fumarate 흡입제 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20151101\&mtgMtrRegSno=0009\&sno=1). <mark style="background-color:red;">고시 제2015-184호(2015.11.1. 시행)</mark>
   * 부분조절 이상 단계의 천식 및 3\~6개월 간격 평가 결과 기재
-* 건강보험심사평가원. [Omalizumab 주사제(품명: 졸레어주사 등)](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260101&sno=1&mtgMtrRegSno=0007). 고시 제2025-224호(2026.1.1. 게시)
+* 건강보험심사평가원. [Omalizumab 주사제(품명: 졸레어주사 등)](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260101\&sno=1\&mtgMtrRegSno=0007). 고시 제2025-224호(2026.1.1. 게시)
   * omalizumab 투여대상·반응평가·병용 및 교체투여 급여기준
-* 건강보험심사평가원. [Dupilumab 주사제(품명: 듀피젠트프리필드주300밀리그램 등)](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260801&sno=1&mtgMtrRegSno=0005). 고시 제2026-159호(2026.8.1. 시행)
+* 건강보험심사평가원. [Dupilumab 주사제(품명: 듀피젠트프리필드주300밀리그램 등)](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260801\&sno=1\&mtgMtrRegSno=0005). 고시 제2026-159호(2026.8.1. 시행)
   * 중증 제2형 염증성 천식의 급여·반응평가·교체 및 장기처방 기준
 * 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
