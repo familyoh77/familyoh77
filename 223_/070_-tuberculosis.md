@@ -9,7 +9,7 @@
   * 결핵 발병 위험은 감염 후 첫 2년간 가장 높음
 * 역학 : 2025년 한 해 신고된 결핵 환자는 17,070명(인구 10만 명당 33.5명)이며, 65세 이상이 62.5%를 차지함(65세 이상 인구 10만 명당 101.5명)
   * 잠복결핵감염률 : 33.2% (2016년 국민건강영양조사, TST ≥10 ㎜ 기준)
-* 신고 : 결핵 환자 또는 결핵 의사환자를 진단·치료한 경우 24시간 이내 [질병보건통합관리시스템](https://is.kdca.go.kr) 또는 신고기관 소재지 관할 보건소에 팩스로 신고
+* 신고 : 결핵 환자 또는 결핵 의사환자를 진단·치료한 경우 24시간 이내 [질병보건통합관리시스템](https://is.kdca.go.kr)<mark style="background-color:red;">에 등록하거나,</mark> 신고기관 소재지 관할 보건소에 팩스로 신고
 
 {% hint style="info" %}
 전염력은 객담 도말 양성, 공동성 병변, 기침 강도, 균량과 밀접하게 연관됨. PCR(Xpert/NAAT) (+), 도말 (-)인 환자는 전염력이 상대적으로 낮을 수 있음. 전염력은 임상 소견을 종합하여 최종 판단함
@@ -22,7 +22,7 @@
   1. 도말, 배양, PCR 검사 등 세균학적으로 진단된 결핵
   2. 세균학적으로 진단되지는 않았지만 증상, 영상검사, 조직검사 등으로 진단된 결핵
 * **전염성 결핵** : 다음 중 하나 이상에 해당
-  1. 호흡기 검체의 도말, 배양, PCR 등의검사에서 양성
+  1. 호흡기 검체의 도말, 배양, <mark style="background-color:red;">PCR 등의 검사</mark>에서 양성
   2. 흉부 X선상 공동 관찰
   3. 주치의가 전염성이 있다고 판단하는 경우(검사 결과 무관)
 * **잠복결핵감염 (Latent TB infection,** [**LTBI**](070_-tuberculosis.md#ltbi)**)** : 체내에 소수의 살아 있는 결핵균이 존재하지만 임상 증상이 없고 균이 외부로 배출되지 않아 타인에게 전파되지 않는 상태
@@ -43,14 +43,13 @@
 * ≥65세, 청소년, 마른 체형(이상 체중의 ＜90%)
 * 면역저하자 및 만성질환자 : 신부전, 당뇨병, 규폐증, HIV 감염, 위절제술 또는 공회장우회술 시행 또는 예정, 면역억제제·TNF 길항제 또는 장기간 스테로이드(prednisone ≥15 ㎎/d × ≥1달) 사용 또는 예정
 * 취약 계층 : 광부, 알코올/마약 중독자, 노숙인, 북한이탈주민
-* 결핵 발생률이 높은 국가에서 입국한 외국인 (예: 러시아, 중국, 몽골, 인도, 인도네시아, 말레이시아, 베트남, 태국, 필리핀, 우즈베키스탄)
 * 결핵 고위험국가에서 입국한 외국인 : 법무부·질병관리청 지정 35개국(예: 중국, 베트남, 필리핀, 인도네시아, 몽골, 태국, 우즈베키스탄, 인도, 말레이시아, 러시아) <mark style="color:$info;">\[2026 국가결핵관리지침]</mark>
   * 미국 CDC 기준으로는 한국 출생자도 결핵 감염 고위험군에 해당함
 
 ## <mark style="color:green;">임상 양상</mark>
 
 * 결핵 초기에는 무증상이 많음
-* 폐 증상 : 지속되는 기침, 수포음(rale), 호흡곤란(진행 시·흉수 발생 시),  [객혈](../220_/008_-hemoptysis.md)(공동 형성 시)
+* 폐 증상 : 지속되는 기침, 수포음(rale), 호흡곤란(진행 시·흉수 발생 시), [객혈](../220_/008_-hemoptysis.md)(공동 형성 시)
 * 전신 증상 : 발열, 야간 발한, 체중 감소, 무력감, 식욕 부진, 무통성 림프절 부종
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
@@ -99,7 +98,7 @@
 * 고령자의 무열성·무기침 결핵
 * 당뇨병 환자의 비전형 흉부 X선 소견
 * 체중 감소 없는 초기 결핵
-* COVID-19 이후 지속되는 기침·체중 감소·비전형 폐침윤
+* <mark style="background-color:red;">코로나19</mark> 이후 지속되는 기침·체중 감소·비전형 폐침윤
 * 스테로이드 또는 면역억제제 투여 중 또는 투여 후 악화
 {% endhint %}
 
@@ -164,14 +163,6 @@ graph TD
 
 ***
 
-### <mark style="color:orange;">결핵(TB) vs 비결핵 항산균(NTM) 감별</mark>
-
-<table data-search="false"><thead><tr><th width="150">특징</th><th>결핵 (TB)</th><th>비결핵 항산균 (NTM)</th></tr></thead><tbody><tr><td><strong>전염성</strong></td><td>전염성 폐결핵·후두결핵 등에서 있음</td><td>거의 없음 (사람 간 전파 드묾)</td></tr><tr><td><strong>접촉자 조사</strong></td><td>호흡기 결핵 등 지침의 대상에서 시행</td><td>불필요</td></tr><tr><td><strong>법정 신고</strong></td><td>필수</td><td>불필요</td></tr><tr><td><strong>상엽 공동</strong></td><td>흔함</td><td>가능 (<em>M. kansasii</em> 등)</td></tr><tr><td><strong>면역저하 시 위험</strong></td><td>위험 ↑↑</td><td>위험 ↑</td></tr><tr><td><strong>PCR (MTB)</strong></td><td>양성이면 진단에 도움; 음성으로 배제 불가</td><td>음성</td></tr><tr><td><strong>치료</strong></td><td>표준 4제 요법 (지침 기반)</td><td>균종별 상이 (MAC, <em>M. kansasii</em> 등)</td></tr><tr><td><strong>격리</strong></td><td>전염성 호흡기 결핵 의심·확진 시 필요</td><td>불필요</td></tr></tbody></table>
-
-* 객담에서 NTM이 검출되어도 곧 NTM 폐질환은 아니며, 임상·영상·미생물 기준을 함께 충족해야 진단함
-
-***
-
 ### <mark style="color:orange;">영상검사</mark>
 
 * 흉부 X선
@@ -191,7 +182,9 @@ graph TD
 
 ### <mark style="color:orange;">객담 검사</mark>
 
-##### <mark style="color:cyan;">가래 채담 방법</mark>
+##### <mark style="color:cyan;">채담 방법</mark>
+
+* <mark style="background-color:red;">도말·배양, NAAT에 공통으로 적용</mark>
 
 1. 음식물과 세균을 제거하기 위해 물로 입안을 헹구어 냄
 2. 두 번 깊게 숨을 들이쉰 후 서서히 내쉼 → 깊게 숨을 들이쉰 후 세게 숨을 내쉼 → 다시 깊게 숨을 들이쉰 후 기침을 하면서 가래통에 충분한 양(≥3 ㎖)의 가래를 모음
@@ -200,25 +193,38 @@ graph TD
 * 전염 위험을 감안하여 외부와 환기가 잘 되는 곳에서 시행
 * 유도객담 채취 : 가래가 잘 나오지 않는 경우 고려; 네뷸라이저로 멸균 고장성 식염수(3\~5%)를 통상 15\~30분간 흡입하여 기침을 유도한 후 가래를 얻음
   * 에어로졸 발생에 따른 공기주의 감염관리 조치가 가능한 환경에서 시행함
-* 도말·배양, NAAT에 공통으로 적용
 
-#### <mark style="color:$primary;">가래 항산균 도말 및 배양 검사</mark>
+#### <mark style="color:$primary;">항산균 도말 및 배양 검사</mark>
 
 * 목적 : 결핵균 확인, 전염성 평가(도말), 약제감수성검사용 균주 확보(배양)
-* 도말·배양은 3회(최소 2회) 채담하며, 1회차는 즉시, 2·3회차는 아침 기상 직후 시행
+* <mark style="background-color:red;">3회(최소 2회) 채담하며</mark>, 1회차는 즉시, 2·3회차는 아침 기상 직후 시행
 
-#### <mark style="color:$primary;">가래 결핵균 핵산증폭검사 (NAAT; Tb-PCR)</mark>
+#### <mark style="color:$primary;">결핵균 핵산증폭검사 (NAAT; Tb-PCR)</mark>
 
 * 결핵이 의심되는 모든 환자에서 초기 검체로 1회 시행; 항산균 증식이 확인되면 결핵균과 NTM 감별 검사를 시행
 * 위양성을 감안하여 결핵이 의심되지 않는 경우에는 시행하지 않음
 * 폐외 결핵 검체(흉수, 뇌척수액, 소변 등)는 검체 종류에 따라 민감도가 낮으며, 음성이어도 폐외 결핵을 배제하지 않음
 
-##### <mark style="color:cyan;">**Xpert**</mark><mark style="color:$primary;">®</mark> <mark style="color:cyan;">**MTB/RIF, Xpert MTB/RIF Ultra**</mark>
+##### <mark style="color:cyan;">Xpert® MTB/RIF, Xpert® MTB/RIF Ultra</mark>
 
 * 자동화된 real-time PCR 검사로, MTB DNA와 RIF 내성 변이를 2시간 내에 진단
 * 재치료·중증 결핵·HIV 감염 등 신속한 진단과 RIF 내성 확인이 필요한 경우 특히 유용함
 * Xpert Ultra : 기존 Xpert보다 민감도 향상(특히 도말 음성·소아·저균량 결핵)
 * RIF 내성 가능성이 낮은 상황에서 내성으로 나오면 다른 검사로 확인 필요
+
+### <mark style="color:orange;">조직 검사</mark>
+
+* 대상 : 폐외 결핵 진단 또는 치료 반응 평가가 필요한 경우
+* 조직 검체에 대해 항산균 배양 검사와 Tb-PCR 검사를 함께 시행
+* 배양용 조직은 포르말린에 넣지 않고 멸균 용기에 별도로 제출함
+
+### <mark style="color:orange;">약제감수성검사</mark>
+
+* 모든 결핵 환자의 첫 배양 분리 균주에 대하여 최소한 INH 및 RIF에 대해 시행
+* INH 또는 RIF 내성이 확인되면 fluoroquinolone과 내성결핵 치료에 사용할 핵심 약제에 대해 가능한 신속 분자감수성검사와 통상감수성검사를 확대 시행
+* 치료 3개월 후에도 배양 양성이 지속되거나 음전 후 다시 양전되면 최근 배양 균주에 대해 신속감수성검사와 통상감수성검사를 반복함 <mark style="color:$info;">\[결핵 진료지침 2024]</mark>
+  * 치료 중 항산균이 다시 검출되면 NTM 여부도 확인함
+* 신속감수성검사 : 치료 시작 시 INH/RIF에 대해 시행하고, 재치료·치료 실패·내성결핵 접촉력 등에서는 추가 내성 여부를 조기에 확인
 
 ### <mark style="color:orange;">면역학적 검사</mark>
 
@@ -230,7 +236,7 @@ graph TD
 #### <mark style="color:$primary;">투베르쿨린 검사 (Tuberculin Skin Test, TST)</mark>
 
 * 장점 : 저렴하고 검사 경험이 풍부하며, 최근 감염 및 발병 위험 평가에 활용 가능
-* 단점 : BCG·일부 NTM에 의한 위양성, 면역저하·중증 질환 등에 의한 위음성, 활동성 결핵과 LTBI 구별 불가, 2회 방문 및 시술·판독자 간 변이
+* 단점 : BCG·일부 NTM에 의한 위양성, 면역저하·중증 질환 등에 의한 위음성, 2회 방문 및 시술·판독자 간 변이
 * 적용 제외 대상
   * 과거 활동성 결핵 또는 LTBI 치료력이 있거나, 이전 TST/IGRA 양성이 확인된 경우
   * 과거 TST 후 수포·괴사·아나필락시스 등 중증 반응이 있었던 경우
@@ -278,27 +284,19 @@ graph TD
 
 * 원리 : 결핵균에 감작된 T 림프구를 결핵균 항원으로 자극하여 분비되는 인터페론 감마를 측정
 * 장점 : BCG 접종의 영향을 받지 않고 특이도가 높으며 1회 방문으로 완료
-* 단점 : 활동성 결핵과 LTBI 구별 불가, 까다로운 검체 관리(튜브 온도 관리, 채취 후 배양까지 시간 제한), 소아에서의 임상 자료 부족, 고비용
+* 단점 : 까다로운 검체 관리(튜브 온도 관리, 채취 후 배양까지 시간 제한), 소아에서의 임상 자료 부족, 고비용
 * 연령별 검사 선택
-  * 5\~18세 : TST 또는 IGRA
   * 만 ＜5세 : TST를 원칙으로 함
+  * 5\~18세 : TST 또는 IGRA
   * 전 연령(만 ＜5세 포함) : BCG를 1세 이후 접종했거나 2회 이상 접종했으면 IGRA
 * 제품 및 검사방법 : [<mark style="color:blue;">QuantiFERON</mark>](https://www.qiagen.com/us/tb-testing/what-is-quantiferon/how-does-qft-work), [<mark style="color:blue;">T-SPOT</mark>](https://www.revvity.com/category/automate-t-spottb-workflow)
   * QuantiFERON-TB Gold Plus® 검사 시 주의 : QFT-Plus는 Nil, TB1, TB2, Mitogen의 4개 튜브를 사용함. 채혈량, 혼합, 보관 온도 및 배양 시작 시간은 검사실과 해당 키트의 최신 제조사 지침을 따름
 
-### <mark style="color:orange;">약제감수성검사</mark>
+### <mark style="color:orange;">결핵(TB) vs 비결핵 항산균(NTM) 감별</mark>
 
-* 모든 결핵 환자의 첫 배양 분리 균주에 대하여 최소한 INH 및 RIF에 대해 시행
-* INH 또는 RIF 내성이 확인되면 fluoroquinolone과 내성결핵 치료에 사용할 핵심 약제에 대해 가능한 신속 분자감수성검사와 통상감수성검사를 확대 시행
-* 치료 3개월 후에도 배양 양성이 지속되거나 음전 후 다시 양전되면 최근 배양 균주에 대해 신속감수성검사와 통상감수성검사를 반복함 <mark style="color:$info;">\[결핵 진료지침 2024]</mark>
-  * 치료 중 항산균이 다시 검출되면 NTM 여부도 확인함
-* 신속감수성검사 : 치료 시작 시 INH/RIF에 대해 시행하고, 재치료·치료 실패·내성결핵 접촉력 등에서는 추가 내성 여부를 조기에 확인
+<table data-search="false"><thead><tr><th width="150">특징</th><th>결핵 (TB)</th><th>비결핵 항산균 (NTM)</th></tr></thead><tbody><tr><td><strong>전염성</strong></td><td>전염성 폐결핵·후두결핵 등에서 있음</td><td>거의 없음 (사람 간 전파 드묾)</td></tr><tr><td><strong>접촉자 조사</strong></td><td>호흡기 결핵 등 지침의 대상에서 시행</td><td>불필요</td></tr><tr><td><strong>법정 신고</strong></td><td>필수</td><td>불필요</td></tr><tr><td><strong>상엽 공동</strong></td><td>흔함</td><td>가능 (<em>M. kansasii</em> 등)</td></tr><tr><td><strong>면역저하 시 위험</strong></td><td>위험 ↑↑</td><td>위험 ↑</td></tr><tr><td><strong>PCR (MTB)</strong></td><td>양성이면 진단에 도움; 음성으로 배제 불가</td><td>음성</td></tr><tr><td><strong>치료</strong></td><td>표준 4제 요법 (지침 기반)</td><td>균종별 상이 (MAC, <em>M. kansasii</em> 등)</td></tr><tr><td><strong>격리</strong></td><td>전염성 호흡기 결핵 의심·확진 시 필요</td><td>불필요</td></tr></tbody></table>
 
-### <mark style="color:orange;">조직 검사</mark>
-
-* 대상 : 폐외 결핵 진단 또는 치료 반응 평가가 필요한 경우
-* 조직 검체에 대해 항산균 배양 검사와 Tb-PCR 검사를 함께 시행
-* 배양용 조직은 포르말린에 넣지 않고 멸균 용기에 별도로 제출함
+* 객담에서 NTM이 검출되어도 곧 NTM 폐질환은 아니며, 임상·영상·미생물 기준을 함께 충족해야 진단함
 
 ***
 
@@ -909,8 +907,9 @@ graph TD
 
 * 질병관리청·대한결핵 및 호흡기학회. [결핵 진료지침. 제5판](https://www.kdca.go.kr/bbs/kdca/55/228178/artclView.do). 2024
   * 진단, 약제감수성·내성결핵 및 잠복결핵감염 치료
-* 질병관리청. [2025 결핵환자 신고현황 연보](https://tbzero.kdca.go.kr/tbzero/board/boardView.do?boardSeq=9425\&leftMenuId=3\&paramMenuId=34\&utm_source=chatgpt.com) 2026
-* 질병관리청. [결핵 고위험군 잠복결핵감염 검진 안내](https://www.kdca.go.kr/bbs/kdca/46/304317/download.do?utm_source=chatgpt.com) 2025
+* 질병관리청. [2025 결핵환자 신고현황 연보](https://tbzero.kdca.go.kr/tbzero/board/boardView.do?boardSeq=9425\&leftMenuId=3\&paramMenuId=34). 2026
+  * <mark style="background-color:red;">결핵 환자 신고 수와 연령별 분포</mark>
+* 질병관리청. [결핵 고위험군 잠복결핵감염 검진 안내](https://www.kdca.go.kr/bbs/kdca/46/304317/download.do). 2025
   * 2016년 국민건강영양조사 잠복결핵감염률
 * 질병관리청. [2026 국가결핵관리지침](https://www.kdca.go.kr/bbs/kdca/55/309608/artclView.do). 2026
   * 신고, 접촉자 조사, 의료기관 종사자 관리, 잠복결핵감염 치료·추적검사, 내성결핵 접촉자 예방치료 및 산정특례
