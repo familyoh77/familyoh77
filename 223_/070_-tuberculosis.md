@@ -435,7 +435,7 @@ graph TD
 <table data-search="false"><thead><tr><th width="204">검사법 / 개월</th><th width="50">기저</th><th width="47">1</th><th width="47">2</th><th width="47">3</th><th width="47">4</th><th width="47">5</th><th width="47">6</th><th width="47">7</th><th width="47">8</th><th width="50">종결</th></tr></thead><tbody><tr><td><strong>미생물검사</strong></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>객담 항산균 도말·배양검사</td><td>●</td><td>●</td><td>●</td><td>○</td><td>○</td><td></td><td></td><td></td><td></td><td>○</td></tr><tr><td>Xpert MTB/RIF 검사</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>신속감수성검사</td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>통상감수성검사</td><td></td><td></td><td>●</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>흉부 X선/기타영상검사</td><td>●</td><td>○</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>●</td></tr><tr><td><strong>임상적 평가</strong></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>체중</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td></td></tr><tr><td>증상·약물순응도 평가</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td>●</td><td></td></tr><tr><td>시력평가</td><td>●</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td><strong>검사실 검사</strong></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>CBC</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td>간기능</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td>신기능</td><td>●</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td><td></td></tr><tr><td>HIV</td><td>○</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>B/C형 간염</td><td>○</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>당뇨</td><td>○</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>폐기능 검사</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>○</td></tr></tbody></table>
 
 > _● 반드시 시행, ○ 필요시 시행_\
-> _종결 : 6개월 또는 9개월 치료를 마치는 시점_
+> _&#xC885;결 : 6개월 또는 9개월 치료를 마치는 시점_
 
 <p align="center"><em><mark style="color:$info;">Ref. 결핵 진료지침 2024, 표 5</mark></em></p>
 
@@ -882,7 +882,7 @@ graph TD
 graph TD
     A["LTBI 검사 양성"] --> B["활동성 결핵 배제"]
     B -- "배제되지 않음" --> C["추가 평가 및<br/>전문가 의뢰"]
-    C -- "활동성 결핵 진단" --> CT["활동성 결핵 치료"]
+    C --> CT0["활동성 결핵 진단"] --> CT["활동성 결핵 치료"]
     B -- "배제 완료" --> P["치료 적응증과<br/>위험·편익 평가"]
     C -- "배제 확인 후" --> P
     P -- "치료 결정" --> D["기저 검사<br/>CBC·LFT·신기능·간염 검사"]
@@ -902,8 +902,12 @@ graph TD
     class A start
     class B,P,R,E decision
     class D lab
-    class C,CT,X,H,I,F,Y care
+    class CT,H,I,F care
     class N followup
+classDef caution fill:#fdebd0,stroke:#e67e22
+class C,X,Y caution
+classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+class CT0 diagnosis
 ```
 
 > _지표환자가 통상감수성검사에서 RIF 단독 내성(INH 감수성)으로 확인되면 9H_
@@ -926,7 +930,12 @@ graph TD
   * 잠복결핵감염 검진사업의 치료판정에서는 각각 160일, 120일, 360일
   * 80%는 복약이 불완전했을 때 완료로 인정하는 기준이며, 환자에게는 목표 횟수(4R 120회, 3HR 90회, 9H 270회)를 모두 복용하도록 안내함
 
-<table><thead><tr><th width="73">요법</th><th width="117">처방</th><th width="91">기간</th><th width="108">국내 권고</th><th><mark style="background-color:red;">성인 용량</mark> 및 비고</th></tr></thead><tbody><tr><td><strong>4R</strong></td><td>rifampicin 단독</td><td>4개월<br>(120회)</td><td>우선 권고</td><td>10 ㎎/㎏/d; ＜50 ㎏ 450 ㎎, ≥50 ㎏ 600 ㎎, 최대 600 ㎎. 약물상호작용 확인</td></tr><tr><td><strong>3HR</strong></td><td>INH + rifampicin</td><td>3개월<br>(90회)</td><td>우선 권고</td><td>INH 5 ㎎/㎏/d(최대 300 ㎎) + RIF 10 ㎎/㎏/d(최대 600 ㎎)</td></tr><tr><td><strong>9H</strong></td><td>INH 단독</td><td>9개월<br>(270회)</td><td>선택적 고려</td><td>5 ㎎/㎏/d, 최대 300 ㎎. 치료기간이 길고 간독성·완료율을 고려</td></tr><tr><td><strong>6H</strong></td><td>INH 단독</td><td>6개월<br>(180회)</td><td>제한적 대안</td><td>9H 완료가 어렵거나 특별한 경우 고려하되 예방효과가 낮을 수 있음</td></tr></tbody></table>
+| 요법      | 처방               | 기간                   | 국내 권고  | <mark style="background-color:red;">성인 용량</mark> 및 비고   |
+| ------- | ---------------- | -------------------- | ------ | ------------------------------------------------------- |
+| **4R**  | rifampicin 단독    | <p>4개월<br>(120회)</p> | 우선 권고  | 10 ㎎/㎏/d; ＜50 ㎏ 450 ㎎, ≥50 ㎏ 600 ㎎, 최대 600 ㎎. 약물상호작용 확인 |
+| **3HR** | INH + rifampicin | <p>3개월<br>(90회)</p>  | 우선 권고  | INH 5 ㎎/㎏/d(최대 300 ㎎) + RIF 10 ㎎/㎏/d(최대 600 ㎎)          |
+| **9H**  | INH 단독           | <p>9개월<br>(270회)</p> | 선택적 고려 | 5 ㎎/㎏/d, 최대 300 ㎎. 치료기간이 길고 간독성·완료율을 고려                 |
+| **6H**  | INH 단독           | <p>6개월<br>(180회)</p> | 제한적 대안 | 9H 완료가 어렵거나 특별한 경우 고려하되 예방효과가 낮을 수 있음                   |
 
 <p align="center"><em><mark style="color:$info;">Ref. 결핵 진료지침 2024; 2027 국가결핵관리지침</mark></em></p>
 
@@ -980,7 +989,7 @@ graph TD
 >
 > _✽ 체중 60 ㎏ 성인의 예시. INH·RIF 감수성이 확인되어 EMB를 제외한 4개월 HR 유지기 처방임. 감수성이 아직 확인되지 않았다면 EMB를 유지하며, 고정용량복합제는 체중별 목표 용량에 맞추어 선택함. pyridoxine은 말초신경염 위험군에서 병용._
 
-> **처방례 3. 잠복결핵감염 (LTBI) 치료 - 4R 요법 (표준, <mark style="background-color:red;">성인</mark>)**
+> **처방례 3. 잠복결핵감염 (LTBI) 치료 - 4R 요법 (표준,&#x20;**<mark style="background-color:red;">**성인**</mark>**)**
 >
 > ```
 > (체중 ≥50 ㎏) 리포덱스정 600 ㎎/T  1T  qd 공복
