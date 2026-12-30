@@ -268,7 +268,7 @@ graph TD
   * BCG 미접종 5세 미만 소아 접촉자 : 경결 ≥5 ㎜ <mark style="color:$info;">\[결핵 진료지침 2024, 277쪽]</mark>
 * 강양성 : 경결 ≥15 ㎜, 또는 경결 크기에 상관없이 수포(B)·소수포(V)·괴사(N) 동반
 * 지연 판독(72시간 이후) : 양성 기준에 해당하면 양성으로 판정; 음성이면 재검
-* 영유아 접촉자 : 연령, BCG 접종력, 접촉 위험도에 따른 소아 접촉자 알고리듬을 적용하고, 소아청소년과 또는 결핵 전문가와 상의 (☞ [상담 사례집](https://www.kdca.go.kr/bbs/kdca/49/312883/artclView.do) Q85\~90)
+* 영유아 접촉자 : 연령, BCG 접종력, 접촉 위험도에 따른 소아 접촉자 알고리듬을 적용하고, 결핵 전문가와 상의 (☞ [상담 사례집](https://www.kdca.go.kr/bbs/kdca/49/312883/artclView.do) Q85\~90)
 
 **투베르쿨린 연속검사 (serial TST)**
 
@@ -302,19 +302,23 @@ graph TD
 
 ## <mark style="background-color:$warning;">Management</mark>
 
+&#x20;&#x20;
+
 * 국내 성인 약제감수성 결핵의 표준치료는 원칙적으로 6개월 이상의 복합요법임
   * WHO의 일부 선택 환자 대상 4개월 rifapentine-moxifloxacin 요법은 국내 표준 처방으로 사용하지 않음
-* 생후 3개월 이상 16세 미만의 비중증 약제감수성 결핵(말초 림프절 결핵, 기도 폐쇄가 없는 흉곽 내 림프절 결핵, 단순 흉막염, 속립성 음영이 없고 한 엽 이내에 국한된 비공동성 병변)에는 WHO가 4개월 2HRZ(E)/2HR 요법을 권고하므로 소아청소년과 또는 결핵 전문가에게 의뢰
-* 다제 내성 결핵, 치료 실패, 중증 폐외 결핵, 중증 간질환자는 전문 의료기관에 의뢰
+* 치료 실패, 중증 폐외 결핵, 중증 간질환자는 결핵 전문가에게, 다제내성 결핵은 전문 의료기관에 의뢰
+* 소아·청소년 결핵은 결핵 전문가에게 의뢰
+  * 생후 3개월 이상 16세 미만의 비중증 약제감수성 결핵에는 WHO가 4개월 2HRZ(E)/2HR 요법을 권고함
+  * 비중증 : 말초 림프절 결핵, 기도 폐쇄가 없는 흉곽 내 림프절 결핵, 단순 흉막염, 속립성 음영이 없고 한 엽 이내에 국한된 비공동성 병변
 * 금연·금주 (특히 항결핵제의 간독성을 고려하여 치료 기간 중 금주)
 
 ## <mark style="color:green;">항결핵제 개요</mark>
 
-* 아래 표는 성인 약제감수성 결핵 치료 용량임 <mark style="color:$info;">\[결핵 진료지침 2024]</mark>
+* 아래 표는 성인 약제감수성 결핵의 1일 용량이며, 모두 1일 1회 투여함 <mark style="color:$info;">\[결핵 진료지침 2024]</mark>
   * 신기능 저하·투석 : 용량 또는 투여 간격 조정
   * 소아 : 연령·체중에 따른 별도 용량 적용
 
-<table><thead><tr><th width="164">성분명 (약어)</th><th>용량 및 투약 방법</th><th>주요 부작용</th></tr></thead><tbody><tr><td><strong>isoniazid</strong> (INH, H)</td><td>5 ㎎/㎏ qd(최대 300 ㎎), 공복</td><td>간독성, 말초신경염, 피부 과민 반응</td></tr><tr><td><strong>rifampicin</strong><br>(RIF, R)</td><td>10 ㎎/㎏ qd, 최대 600 ㎎/d(＜50 ㎏ 450 ㎎, ≥50 ㎏ 600 ㎎), 공복</td><td>간독성, 위장장애, 독감 유사 증상, 혈소판 감소증, 체액 색소 변화</td></tr><tr><td><strong>ethambutol</strong><br>(EMB, E)</td><td>15~20 ㎎/㎏ qd, 최대 1,600 ㎎/d; 공복 또는 식후, 실제 체중에 따라 용량 계산</td><td>시신경병증(시력 저하, 색각 변화)</td></tr><tr><td><strong>pyrazinamide</strong><br>(PZA, Z)</td><td>20~30 ㎎/㎏ qd, 최대 2,000 ㎎/d; 공복 또는 식후<br>체중별 예: ＜50 ㎏ 1,000 ㎎, 50~＜70 ㎏ 1,500 ㎎, ≥70 ㎏ 2,000 ㎎. 실제 체중당 용량 범위와 최대 용량을 확인하여 조정</td><td>간독성, 관절통, 위장 장애</td></tr><tr><td><strong>rifabutin</strong> (RFB)</td><td>5 ㎎/㎏ qd(최대 300 ㎎), 공복 또는 식후</td><td>간독성, 호중구 감소증, 포도막염</td></tr></tbody></table>
+<table><thead><tr><th width="150">성분명 (약어)</th><th width="258">1일 용량</th><th width="91">복용</th><th>주요 부작용</th></tr></thead><tbody><tr><td><strong>isoniazid</strong><br>(INH, H)</td><td>5 ㎎/㎏ (최대 300 ㎎)</td><td>공복</td><td>간독성, 말초신경염, 피부 과민 반응</td></tr><tr><td><strong>rifampicin</strong><br>(RIF, R)</td><td>10 ㎎/㎏ (최대 600 ㎎)<br>＜50 ㎏ : 450 ㎎<br>≥50 ㎏ : 600 ㎎</td><td>공복</td><td>간독성, 위장장애, 독감 유사 증상, 혈소판 감소증, 체액 색소 변화</td></tr><tr><td><strong>ethambutol</strong><br>(EMB, E)</td><td>15~20 ㎎/㎏ (최대 1,600 ㎎)</td><td>공복 또는 식후</td><td>시신경병증(시력 저하, 색각 변화)</td></tr><tr><td><strong>pyrazinamide</strong><br>(PZA, Z)</td><td>20~30 ㎎/㎏ (최대 2,000 ㎎)<br>＜50 ㎏ : 1,000 ㎎<br>50~＜70 ㎏ : 1,500 ㎎<br>≥70 ㎏ : 2,000 ㎎</td><td>공복 또는 식후</td><td>간독성, 관절통, 위장장애</td></tr><tr><td><strong>rifabutin</strong><br>(RFB)</td><td>5 ㎎/㎏ (최대 300 ㎎)</td><td>공복 또는 식후</td><td>간독성, 호중구 감소증, 포도막염</td></tr></tbody></table>
 
 * EMB : 치료 전과 치료 중 정기적으로 시력·색각 검사를 시행함. 신기능 저하 또는 고용량 투여 시 독성 위험 증가
 * EMB·PZA : 저체중·비만에서는 체중 구간의 예시 대신 실제 체중당 용량으로 계산하고 최대 용량을 확인함
