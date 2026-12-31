@@ -295,72 +295,13 @@
 3. 비전형적 호흡기 증상, 가변적 호기 기류 제한 미입증 → 대체 진단과 증상에 기여하는 동반 질환을 조사
 4. 호흡기 증상이 거의 없고 정상 폐 기능, 가변적 기류 제한 없음 → 임상적으로 안전한 경우 기관지확장제를 성분별 중단 시간만큼 중단한 뒤 재검하고 대체 진단 검토. 필요시 감독하에 ICS 포함 치료를 단계 감량하여 2\~4주 후 재평가
    * 증상·가변적 기류 제한이 나타나면 천식을 확인하고 이전의 최소 유효 치료로 복귀
-   * 최저 치료에서도 변화가 없으면 진단 재확인을 위한 유지 ICS 중단 또는 AIR-only 전환을 고려할 수 있으나, 일반적인 치료 감량과 구분하며 최소 12개월 면밀히 추적
+   * 최저 치료에서도 변화가 없으면 진단 재확인을 위해 유지 ICS를 중단하거나 AIR-only(유지 흡입제 없이 저용량 ICS-formoterol을 증상 시에만 사용; ☞ [완화 및 급성 악화 치료](071_-asthma.md#reliever))로 전환하는 것을 고려. 일반적인 치료 감량과는 구분하며, 최소 12개월 면밀히 추적
 5. 지속적인 호흡곤란 및 지속적 기류 제한(+) → 성인·청소년에서 1\~2개월간 ICS 포함 치료를 단계 증량한 후 증상과 폐 기능을 평가
    * 반응이 없으면 이전 용량으로 복귀·의뢰하며 천식과 COPD 특징의 병존 등을 고려
 
 ***
 
 ```mermaid
-flowchart TD
-    Start["천식 의심<br/>만성 또는 반복적인<br/>호흡기 증상"]
-    Q4["중증 급성 악화 또는<br/>아나필락시스 징후가<br/>있는가?"]
-    Urgent["<u>즉시 응급 이송</u><br/>•이송 전 급성 악화<br/>치료 시작<br/>•아나필락시스 시<br/>에피네프린 IM 먼저"]
-    Q1["천식의 전형적인<br/>증상인가?"]
-    Q2["병력·신체검사가<br/>천식에 합당한가?"]
-    Q3["이미 ICS 포함 치료를<br/>받고 있는가?"]
-    Step1["위의 「ICS를 이미<br/>사용 중인 환자의<br/>진단 확인」에 따라 평가"]
-    Q7["대체 진단이<br/>확인되는가?"]
-    ResultAlt["대체 진단 치료"]
-    Q5["Spirometry 또는 PEF<br/>검사가 가능한가?"]
-    Q6["기관지확장제 전후<br/>검사에서 가변적 호기<br/>기류 제한이 있는가?"]
-    ResultAsthma3["<u>천식 진단</u><br/>ICS 포함 치료 시작"]
-    Repeat["•증상 시 반복 검사<br/>•기관지유발검사<br/>•바이오마커<br/>•대체 진단 검토"]
-    Q9["재평가 후 가변적 호기<br/>기류 제한이 있는가?"]
-    Refer["상급 의뢰"]
-    Empirical["다른 진단 가능성이<br/>낮으면 경험적<br/>ICS 포함 치료"]
-    Q8["1~3개월 후 증상과<br/>폐 기능(PEF 또는<br/>spirometry)이<br/>호전되는가?"]
-    ResultAsthma2["<u>천식으로 치료 지속</u><br/>가능한 시점에<br/>객관적 진단 근거 확인"]
-    Refer2["상급 의뢰"]
-    Start --> Q4
-    Q4 -- "예" --> Urgent
-    Q4 -- "아니오" --> Q1
-    Q1 -- "예" --> Q2
-    Q1 -- "아니오" --> Q7
-    Q2 -- "예" --> Q3
-    Q2 -- "아니오" --> Q7
-    Q7 -- "아니오" --> Q5
-    Q7 -- "예" --> ResultAlt
-    Q3 -- "예" --> Step1
-    Q3 -- "아니오" --> Q5
-    Q5 -- "예" --> Q6
-    Q5 -- "아니오" --> Empirical
-    Q6 -- "예" --> ResultAsthma3
-    Q6 -- "아니오" --> Repeat
-    Repeat --> Q9
-    Q9 -- "예" --> ResultAsthma3
-    Q9 -- "아니오" --> Refer
-    Empirical --> Q8
-    Q8 -- "예" --> ResultAsthma2
-    Q8 -- "아니오" --> Refer2
-    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef decision fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#f8d7da,stroke:#dc3545
-    classDef lab fill:#e8f8e8,stroke:#4caf50
-    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    classDef plain fill:#ECECFF,stroke:#9370DB
-    class Start start
-    class Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9 decision
-    class Urgent emergency
-    class Repeat lab
-    class ResultAsthma3 diagnosis
-    class Empirical,ResultAlt care
-    class Step1 plain
-classDef caution fill:#fdebd0,stroke:#e67e22
-class Refer,Refer2 caution
-classDef followup fill:#d0e8ff,stroke:#1a6abf
-class ResultAsthma2 followup
 ```
 
 <p align="center"><strong>천식 진단 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : GINA 2026 Box 1-1)</mark></em></p>
@@ -447,10 +388,13 @@ class ResultAsthma2 followup
 * 목표 : 증상 조절, 비가역적 기류 제한/악화/사망 등 천식 관련 위험 최소화
 * 위험인자 관리, 약물 치료, 알레르겐 면역요법, 환경 관리, 환자 교육
 
-#### <mark style="color:$primary;">천식 관리 주기 (Assess → Adjust → Review)</mark>
+#### <mark style="color:$primary;">천식 관리 주기</mark>&#x20;
+
+* Assess → Adjust → Review
 
 1. **평가(Assess)** : 필요시 진단을 재확인하고, 증상 조절과 향후 악화·폐 기능 저하·약물 부작용의 위험, 동반 질환, 흡입기 사용법·치료 순응도, 환자 및 부모·돌봄제공자의 선호와 목표를 평가
 2. **치료 조정(Adjust treatment)** : 평가 결과에 따라 교정 가능한 위험인자와 동반 질환을 관리하고, 비-약물 전략과 ICS 포함 약물 치료를 조정
+   * 환자 선호, 흡입기 조작 능력, 사용 가능 여부, 비용을 고려하여 환자와 함께 치료를 결정
    * 모든 환자에게 흡입기 사용법·자가 관리 교육과 기술 훈련을 제공하고, 처방된 완화제에 맞는 서면 천식 행동계획을 작성·갱신
 3. **치료 반응 검토(Review response)** : 증상, 악화, 부작용, 동반 질환, 폐 기능 및 환자·부모·돌봄제공자의 만족도를 재평가하여 다음 치료에 반영
    * 천식이 계속 조절되지 않으면 제2형 염증 바이오마커(혈중 호산구, FeNO 등) 평가를 고려하고, 필요시 추가 검사·의뢰.
@@ -468,22 +412,21 @@ class ResultAsthma2 followup
 {% hint style="info" %}
 **재평가 시점**
 
-* 초기 치료 반응 검토 : 2\~3개월 후, 임상적으로 급하면 더 일찍
-* 일반 추적 방문 : 치료 시작 1\~3개월 후, 이후 3\~12개월 간격
-* 폐활량검사 : 진단 시, 치료 시작 3\~6개월 후, 이후 주기적으로 시행. 증상이 악화되거나 진단이 불확실하면 더 일찍 검사
+• 초기 치료 반응 검토 : 2\~3개월 후, 임상적으로 급하면 더 일찍\
+• 일반 추적 방문 : 치료 시작 1\~3개월 후, 이후 3\~12개월 간격\
+• 폐활량검사 : 진단 시, 치료 시작 3\~6개월 후, 이후 주기적으로 시행. 증상이 악화되거나 진단이 불확실하면 더 일찍 검사
 {% endhint %}
 
 #### <mark style="color:$primary;">교육</mark>
 
-* ① 진단 시, ② 치료·흡입기 변경 시, ③ 악화로 내원하거나 응급실·입원 치료 후 퇴실할 때, 그리고 ④ 매 추적 방문에서 교육을 반복
-  * 환자·보호자와 목표를 함께 정하고 이해한 내용을 환자가 다시 설명하게 하며 확인
-* 모든 환자에게 흡입제 교육 시행
-  * 유지제로 처방된 조절제는 증상이 없어도 지속하도록 격려
-  * AIR-only(Anti-inflammatory reliever only) : 매일 쓰는 유지 흡입제 없이 저용량 ICS-formoterol을 '증상이 있을 때만 사용'하는 요법. 흡입할 때마다 ICS가 함께 투여되어 SABA 단독 완화제보다 중증 악화를 줄임 (☞ [완화 및 급성 악화 치료](071_-asthma.md#reliever))
-    * 만 12세 이상 예: <mark style="color:blue;">\[</mark>[<mark style="color:blue;">심비코트 터부헬러</mark>](https://www.health.kr/drug/A11APPPPP2291)<mark style="color:blue;">]</mark> 160/4.5 ㎍은 증상 시 1 puff, 수 분 후에도 지속되면 1 puff 추가. <mark style="color:blue;">\[</mark>[<mark style="color:blue;">심비코트 라피헬러</mark>](https://www.health.kr/drug/2022011700006)<mark style="color:blue;">]</mark> 80/2.25 ㎍은 증상 시 2 puffs, 수 분 후에도 지속되면 2 puffs 추가. 처방에 따라 운동·알레르겐 노출 전에도 사용 가능; 제품별 1일 흡입 횟수·재평가 기준은 [AIR/MART 실제 용법](071_-asthma.md#air-mart) 참조
-  * 서면 행동계획 제공
-* 치료 선택은 환자 선호, 흡입기 조작 능력, 사용 가능 여부, 비용을 고려해 공동 의사결정으로 정함
-* 서면 행동계획에는 현재 유지제·완화제와 용법, 조절 악화의 신호, 완화제·유지제 증량 기준, 경구 스테로이드 시작 기준, 응급 진료가 필요한 기준을 포함. AIR/MART 적용 환자는 SABA 대신 ICS-formoterol 사용 횟수를 늘리도록 별도로 작성
+* 시기 : ① 진단 시, ② 치료·흡입기 변경 시, ③ 악화로 내원하거나 응급실·입원 치료 후 퇴실할 때, 그리고 ④ 매 추적 방문 시
+* 방법 : 환자·보호자와 목표를 함께 정하고, 이해한 내용을 환자가 다시 설명하게 하여 확인
+* 흡입제 : 모든 환자에게 사용법을 교육 (☞ [흡입기 교육·재점검 절차](071_-asthma.md#undefined-38))
+  * 유지제 : 증상이 없어도 매일 사용
+  * AIR-only(anti-inflammatory reliever only) : 저용량 ICS-formoterol을 증상이 있을 때만 사용 (☞ [AIR/MART 실제 용법](071_-asthma.md#air-mart))
+* 서면 행동계획 : 모든 환자에게 제공
+  * 포함할 내용 : 현재 유지제·완화제와 용법, 조절 악화의 신호, 완화제·유지제 증량 기준, 경구 스테로이드 시작 기준, 응급 진료가 필요한 기준
+  * AIR/MART 환자 : 악화 시 SABA 대신 ICS-formoterol 사용 횟수를 늘리도록 작성
 
 ## <mark style="color:green;">비-약물 치료, 위험인자 관리 및 예방</mark>
 
@@ -515,7 +458,7 @@ class ResultAsthma2 followup
   * 천식을 유발하면 보통 복용 30\~120분 후 콧물, 코막힘, 기관지수축이 나타남
   * 과거 이상반응이나 AERD/NERD가 있으면 피함
   * 과거 이상반응이 없으면 천식만으로 금기는 아님 <mark style="color:$info;">\[GINA 2026]</mark>
-  * [부루펜](https://www.health.kr/drug/A11A0500A0131) ([200 ㎎](https://www.health.kr/drug/A11A0500A0097))·[애니펜](https://www.health.kr/drug/A11AEEEEE0492) ([150 ㎎](https://www.health.kr/drug/A11AHHHHH0055)) 등은 기관지천식 또는 그 병력이 투여 금기이므로 사용하지 않음 (☞ [통증](../220_/001_-pain.md))
+  * [부루펜](https://www.health.kr/drug/A11A0500A0131) ·[애니펜](https://www.health.kr/drug/A11AEEEEE0492)  등은 기관지천식 또는 그 병력이 투여 금기이므로 사용하지 않음 (☞ [통증](../220_/001_-pain.md))
 * β-차단제 주의(점안액 포함)
   * 천식이 절대 금기는 아니며, 명확한 심혈관 적응증이 있으면 심장선택적 β₁-차단제를 저용량부터 면밀히 관찰하며 사용
 
@@ -819,6 +762,7 @@ class ResultAsthma2 followup
 
 * 작용 : formoterol에 의한 기관지 확장(즉각) + ICS에 의한 항염(지속) → 급성 악화 위험 감소
   * SABA 단독 대비 중증 악화 발생 유의미하게 감소
+* AIR-only : 유지 흡입제 없이 저용량 ICS-formoterol을 증상이 있을 때만 사용하는 요법. 흡입할 때마다 ICS가 함께 투여되어 SABA 단독 완화제보다 중증 악화를 줄임
 * 종류 : 근거가 확립된 지정 제형은 budesonide-formoterol 및 beclomethasone-formoterol임
   * fluticasone-formoterol은 MART/AIR로 사용하지 않음
 
