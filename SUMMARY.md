@@ -128,7 +128,7 @@
   * [혈뇨 Hematuria](227_/110_-hematuria.md)
   * [단백뇨 Proteinuria](227_/111_-proteinuria.md)
   * [만성콩팥병 Chronic Kidney Disease, CKD](227_/112_-chronic-kidney-disease-ckd.md)
-  * [요로 감염 Urinary Tract Infection](227_/113_-urinary-tract-infection.md)
+  * [요로감염 Urinary Tract Infection](227_/113_-urinary-tract-infection.md)
   * [무증상 세균뇨 Asymptomatic Bacteriuria](227_/114_-asymptomatic-bacteriuria.md)
   * [요도염 Urethritis](227_/115_-urethritis.md)
   * [성매개감염병 Sexually Transmitted Infection, STI](227_/115_-1.STI.md)

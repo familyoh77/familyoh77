@@ -1,4 +1,4 @@
-# 요로 감염 Urinary Tract Infection, UTI
+# 요로감염 Urinary Tract Infection, UTI
 
 ## <mark style="color:green;">일반 사항</mark>
 
@@ -603,6 +603,16 @@ flowchart TD
 > 약제 정보: [<mark style="color:blue;">유센스질크림 1 ㎎/g</mark>](https://www.health.kr/drug/2023011800013)
 >
 > _✽폐경비뇨생식기증후군이 동반된 환자에서 항생제 예방보다 먼저 고려. 유지 중 2\~3개월마다 4주 휴약하여 지속 필요성을 판단. 유방암 또는 그 병력이 있으면 금기_
+
+> **처방례 4. 재발성 방광염, 비항생제 예방 요법(methenamine)**
+>
+> ```
+> 유로렉스정 1 g/T  1T  bid
+> ```
+>
+> 약제 정보: [<mark style="color:blue;">유로렉스정 1 g</mark>](https://health.kr/drug/2023112900001)
+>
+> _✽급성 감염을 치료한 뒤 시작하는 예방약이며 비급여임. 원인균·감수성 정보를 이용할 수 없거나 사용할 수 있는 적절한 항생제가 없는 환자가 대상임. 신장애, 중증 간장애, 중증 탈수, 고인산혈증이 없고 TMP/SMX, 요 알칼리화제, 제산제, thiazide를 병용하지 않음을 확인하고 6개월 이내에 재평가_
 
 ***
 
