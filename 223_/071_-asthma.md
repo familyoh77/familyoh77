@@ -388,7 +388,7 @@
 * 목표 : 증상 조절, 비가역적 기류 제한/악화/사망 등 천식 관련 위험 최소화
 * 위험인자 관리, 약물 치료, 알레르겐 면역요법, 환경 관리, 환자 교육
 
-#### <mark style="color:$primary;">천식 관리 주기</mark>&#x20;
+#### <mark style="color:$primary;">천식 관리 주기</mark>
 
 * Assess → Adjust → Review
 
@@ -403,6 +403,19 @@
 ***
 
 ```mermaid
+flowchart LR
+    Assess["<u>1. 평가(Assess)</u><br/>•진단, 증상 조절, 향후 위험<br/>•동반 질환<br/>•흡입 기술, 순응도<br/>•환자·보호자의<br/>선호와 목표"]
+    Adjust["<u>2. 치료 조정(Adjust)</u><br/>•위험인자·동반 질환 관리<br/>•비-약물 전략<br/>•ICS 포함 약물 치료<br/>•교육, 기술 훈련,<br/>서면 행동계획"]
+    Review["<u>3. 반응 검토(Review)</u><br/>•증상, 악화, 부작용<br/>•동반 질환, 폐 기능<br/>•환자·보호자의 만족도<br/>•조절 불량이 지속되면<br/>T2 바이오마커 평가 고려"]
+    Assess --> Adjust
+    Adjust --> Review
+    Review -- "반응과 목표에<br/>따라 반복" --> Assess
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef followup fill:#d0e8ff,stroke:#1a6abf
+    class Assess plain
+    class Adjust care
+    class Review followup
 ```
 
 <p align="center"><strong>개별화된 천식 관리 주기</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : GINA 2026 Box 3-3; 대한결핵 및 호흡기학회. 천식 진료지침 2026. 그림 4-2)</mark></em></p>
@@ -421,12 +434,12 @@
 
 * 시기 : ① 진단 시, ② 치료·흡입기 변경 시, ③ 악화로 내원하거나 응급실·입원 치료 후 퇴실할 때, 그리고 ④ 매 추적 방문 시
 * 방법 : 환자·보호자와 목표를 함께 정하고, 이해한 내용을 환자가 다시 설명하게 하여 확인
-* 흡입제 : 모든 환자에게 사용법을 교육 (☞ [흡입기 교육·재점검 절차](071_-asthma.md#undefined-38))
+* 흡입제 : 모든 환자에게 사용법을 교육 (☞ [흡입기 교육·재점검 절차](071_-asthma.md#inhaler-education))
   * 유지제 : 증상이 없어도 매일 사용
   * AIR-only(anti-inflammatory reliever only) : 저용량 ICS-formoterol을 증상이 있을 때만 사용 (☞ [AIR/MART 실제 용법](071_-asthma.md#air-mart))
 * 서면 행동계획 : 모든 환자에게 제공
   * 포함할 내용 : 현재 유지제·완화제와 용법, 조절 악화의 신호, 완화제·유지제 증량 기준, 경구 스테로이드 시작 기준, 응급 진료가 필요한 기준
-  * AIR/MART 환자 : 악화 시 SABA 대신 ICS-formoterol 사용 횟수를 늘리도록 작성
+  * AIR/MART 환자(MART는 같은 흡입기를 유지와 완화에 함께 사용하는 요법) : 악화 시 SABA 대신 ICS-formoterol 사용 횟수를 늘리도록 작성
 
 ## <mark style="color:green;">비-약물 치료, 위험인자 관리 및 예방</mark>
 
@@ -458,7 +471,7 @@
   * 천식을 유발하면 보통 복용 30\~120분 후 콧물, 코막힘, 기관지수축이 나타남
   * 과거 이상반응이나 AERD/NERD가 있으면 피함
   * 과거 이상반응이 없으면 천식만으로 금기는 아님 <mark style="color:$info;">\[GINA 2026]</mark>
-  * [부루펜](https://www.health.kr/drug/A11A0500A0131) ·[애니펜](https://www.health.kr/drug/A11AEEEEE0492)  등은 기관지천식 또는 그 병력이 투여 금기이므로 사용하지 않음 (☞ [통증](../220_/001_-pain.md))
+  * [부루펜](https://www.health.kr/drug/A11A0500A0131)·[애니펜](https://www.health.kr/drug/A11AEEEEE0492) 등은 기관지천식 또는 그 병력이 투여 금기이므로 사용하지 않음 (☞ [통증](../220_/001_-pain.md))
 * β-차단제 주의(점안액 포함)
   * 천식이 절대 금기는 아니며, 명확한 심혈관 적응증이 있으면 심장선택적 β₁-차단제를 저용량부터 면밀히 관찰하며 사용
 
@@ -570,7 +583,7 @@
 
 #### <mark style="color:$primary;">흡입기 종류와 사용법 (Inhaler device)</mark>
 
-* 흡입 도구 종류 : pMDI, breath-actuated pMDI, DPI, soft mist inhaler, nebulizer
+* 흡입기 종류 : pMDI, breath-actuated pMDI, DPI, soft mist inhaler, nebulizer
   * 기기는 연령만으로 정하지 않고 흡입 협응·흡기 유속·인지 및 조작 능력을 실제 시연하여 선택
   * 어린 소아는 pMDI+spacer와 필요시 밀착 마스크를 사용 (☞ 흡입제 사용법: [의약품안전나라](https://nedrug.mfds.go.kr/pbp/CCBFC03/getItem?tchmtrId=SU201911240021), [동영상-아산병원](https://www.youtube.com/watch?v=a810wpL3rAM))
 
@@ -595,7 +608,7 @@
 
 <table><thead><tr><th width="238.4210205078125">환자 상황</th><th>흡입기 선택 원칙</th></tr></thead><tbody><tr><td><strong>손-흡입 동작의 협응이 어려움</strong></td><td>pMDI+spacer, breath-actuated MDI 또는 사용 가능한 soft mist inhaler 고려</td></tr><tr><td><strong>흡기 유속이 불충분함</strong></td><td>DPI를 피하고 pMDI+spacer 또는 필요시 nebulizer 고려</td></tr><tr><td><strong>악력·인지·시력 저하</strong></td><td>환자가 실제로 조작 가능한 기기를 시연 후 선택하고 보호자 도움 여부 확인</td></tr><tr><td><strong>흡기 유속과 조작 능력이 충분함</strong></td><td>DPI, pMDI 또는 soft mist inhaler 중 환자 선호·비용·환경 영향을 고려</td></tr><tr><td><strong>모든 환자</strong></td><td>처방 전 직접 사용하게 하고 매 방문 시 흡입 기술 재확인</td></tr></tbody></table>
 
-#### <mark style="color:$primary;">흡입기 교육·재점검 절차</mark>
+#### <mark style="color:$primary;">흡입기 교육·재점검 절차</mark> <a href="#inhaler-education" id="inhaler-education"></a>
 
 <table><thead><tr><th width="110">단계</th><th>진료실에서 할 일</th></tr></thead><tbody><tr><td><strong>선택</strong></td><td>사용 가능한 약제·기기, 흡기 유속·협응·손 기능·인지, 선호·비용을 함께 평가. 가능하면 서로 다른 사용법의 기기가 섞이지 않도록 단순화하고, pMDI에는 spacer 사용을 고려</td></tr><tr><td><strong>관찰</strong></td><td>“사용할 수 있습니까?”라고 묻는 데 그치지 않고 환자에게 실제로 흡입하는 모습을 보여 달라고 요청. 기기별 점검표로 중요한 오류를 확인</td></tr><tr><td><strong>교정</strong></td><td>의료진이 모형으로 시연한 뒤 환자가 다시 시행하게 하여 문제 동작을 중심으로 2~3회 반복 확인. 반복 교육 후에도 사용이 어려우면 다른 기기로 변경</td></tr><tr><td><strong>재확인</strong></td><td>매 방문·처방 변경 시 점검. 처음 교육 후 4~6주 이내에도 사용 오류가 다시 생길 수 있어 조기 재확인. 의사·간호사·약사도 처방 기기를 정확히 시연할 수 있어야 함</td></tr></tbody></table>
 
@@ -684,7 +697,7 @@
 
 #### <mark style="color:$primary;">지속성 항콜린제 (LAMA) 및 3제 복합 흡입기</mark>
 
-* 적용 : 중간용량 ICS-LABA에도 조절되지 않는 Step 4\~5 환자에서 추가 고려; ICS-LABA 대비 중증 악화 감소 효과는 biologic보다 제한적이나, biologic 적응증에 해당하지 않는 환자에서 유용 <mark style="color:$info;">\[GINA 2026]</mark>
+* 적용 : 중간용량 ICS-LABA에도 조절되지 않는 Step 4\~5 환자에서 추가 고려; ICS-LABA 대비 중증 악화 감소 효과는 biologic보다 제한적이나, biologic 적응증에 해당하지 않는 환자에서 유용
 * 부작용 : 입마름(드묾)
 * tiotropium mist inhaler : 2.5 ㎍/puff, 2 puffs qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">스피리바 레스피맷</mark>](https://www.health.kr/drug/2020012800032)<mark style="color:blue;">]</mark>
   * 허가 : 중증 악화 경험이 있는 ≥6세 중증 천식의 추가 유지요법. 성인은 budesonide ≥800 ㎍/d 상당의 ICS 및 다른 조절제 ≥1종과 병용
@@ -708,6 +721,16 @@
   * 성인·청소년은 FEV₁ ＞70% 예측치를 확인하고 제품별 연령·허가 범위를 적용
   * 구강·위장관 국소 이상반응 설명
 
+#### <mark style="color:$primary;">중증 천식의 T2 염증 평가</mark>
+
+* 최적화된 고용량 ICS-LABA에도 조절되지 않을 때 평가하며, 다음 중 하나라도 있으면 T2 염증이 남아 있음을 시사 <mark style="color:$info;">\[천식 진료지침 2026]</mark>
+  * 혈중 호산구 ≥150/㎕
+  * FeNO ≥20 ppb (성인 천식 진단에 쓰는 ＞50 ppb와 다름)
+  * 객담 호산구 ≥2% (전문기관 검사)
+  * 관련성이 확인된 알레르겐에 의한 증상 유발
+* 수치가 낮게 나오면 : OCS가 호산구와 FeNO를 낮출 수 있으므로 한 번의 결과로 비-T2 천식으로 판단하지 않음. OCS 투여 전 또는 종료 1\~2주 후에 다시 검사(최대 3회)
+* 혈중 호산구 ≥1,500/㎕ : EGPA 등 천식 외 원인을 평가하기 위해 의뢰. 기생충 노출 위험이 있으면 Strongyloides 등의 감염도 확인
+
 #### <mark style="color:$primary;">생물학적 제제 (Step 5)</mark>
 
 * 관련 전문의가 시작하는 치료로, 일차진료에서는 대상 환자를 찾아 의뢰하고 시작 후 유지치료를 함께 관리
@@ -719,15 +742,7 @@
 
 * 약제 선택 : 표현형, 악화력, 유지 OCS 필요성, 연령, 동반 질환, 투여 경로·간격, 급여기준을 종합하며, 한 가지 바이오마커만으로 정하지 않음
 * 급여 : 성분별 기준을 충족하면 인정 (☞ [omalizumab](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260101\&sno=1\&mtgMtrRegSno=0007), [dupilumab](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260801\&sno=1\&mtgMtrRegSno=0005)). tezepelumab은 비급여
-* 시작 후 : 유지 ICS-LABA를 임의로 중단하거나 AIR-only로 줄이지 않음. 반응은 약 3\~4개월 후 전문의가 평가
-
-#### <mark style="color:$primary;">중증 천식의 표현형 재평가 및 치료 반응 추적</mark>
-
-* 최적화된 고용량 ICS-LABA 사용 중에도 혈중 호산구 ≥150/㎕, FeNO ≥20 ppb, 객담 호산구 ≥2% 또는 임상적으로 관련된 알레르겐 유발 증상은 잔존 T2 염증을 시사함. 일반 천식 진단의 FeNO 기준 및 성분별 급여 절단값과 구분 <mark style="color:$info;">\[천식 진료지침 2026]</mark>
-* OCS는 혈중 호산구·FeNO를 낮출 수 있음. 한 번의 낮은 수치로 비-T2 천식을 확정하지 말고, 가능하면 OCS 투여 전, 종료 후 1\~2주 또는 최소 유지용량에서 최대 3회 재평가
-* 혈중 호산구 ≥1,500/㎕이면 EGPA 등 천식 외 원인을 평가하며, 기생충 노출 위험이 있으면 Strongyloides 등 감염도 검토
-* 생물학적 제제 시작 약 3\~4개월 후 악화 빈도, 증상·ACT, 폐 기능, OCS 용량 및 부작용으로 반응을 평가하고 이후 3\~6개월 간격으로 추적. 효과 불명확 시 전문가가 평가기간 연장 또는 교체를 판단; 급여기준의 성분별 최초·지속 평가 시점은 별도로 적용. 초기 시험 기간은 최소 4개월(depemokimab은 6개월)을 권장 <mark style="color:$info;">\[GINA 2026]</mark>
-* 반응이 좋으면 유지 OCS를 우선 감량하고 부신기능 저하 위험을 평가. 중증 천식에서 유지 ICS-LABA를 임의 중단하거나 곧바로 AIR-only로 줄이지 않음
+* 시작 후 : 반응은 약 3\~4개월 후 전문의가 평가. 유지 ICS-LABA는 임의로 중단하거나 AIR-only로 줄이지 않으며, 유지 OCS는 부신기능 저하 위험이 있으므로 전문의와 상의하여 감량
 
 ### <mark style="color:orange;">완화 및 급성 악화 치료</mark> <a href="#reliever" id="reliever"></a>
 
@@ -799,7 +814,7 @@
   * 정맥 투여 적응증 : 심한 호흡곤란으로 삼키기 어렵거나 구토로 경구 투여가 곤란한 경우, 비침습적 환기 또는 기관삽관이 필요한 경우
   * 용량 : hydrocortisone 총 200 ㎎/d IV 분할 투여(예: 50 ㎎ q6h)
   * 경구 투여가 가능해지면 prednisolone으로 전환하며, 주사·경구 투여 기간을 합하여 보통 5\~7일간 치료
-  * 근육주사는 경구 투여보다 우월하다는 근거가 없어 일상적으로 권고하지 않음 <mark style="color:$info;">\[GINA 2026]</mark>
+  * 근육주사는 경구 투여보다 우월하다는 근거가 없어 일상적으로 권고하지 않음
 
 ### <mark style="color:orange;">권고하지 않거나 사용이 제한되는 약제</mark>
 
@@ -833,7 +848,7 @@
 
 ### <mark style="color:orange;">천식 치료 약물 선택 원칙</mark>
 
-* 모든 천식 환자는 가능한 한 진단 초기부터 ICS 함유 치료를 받아야 함. SABA 단독 치료는 권고하지 않음 - 심한 악화 예방 불가, 빈번한 사용이 악화 위험 증가 <mark style="color:$info;">\[GINA 2026]</mark>
+* 모든 천식 환자는 가능한 한 진단 초기부터 ICS 함유 치료를 받아야 함. SABA 단독 치료는 권고하지 않음 - 심한 악화 예방 불가, 빈번한 사용이 악화 위험 증가
 * 대부분 저용량 ICS로 관리됨
 * 완화제로 SABA보다 ICS-formoterol을 우선 권고
 * 천식 증상으로 ≥1회/주 깨어나거나 대부분의 날에 증상 → Step 3 이상 치료 선택
@@ -957,7 +972,7 @@
 <p align="center"><em><mark style="color:$info;">Ref. GINA. Summary Guide for Asthma Management and Prevention. 2026. Tables 4, 7; Figure 8; Global strategy for asthma management and prevention. 2026. Boxes 4-8, 4-10, 4-12.</mark></em></p>
 
 * **GINA 2026 소아 AIR/MART 용량 예**: budesonide-formoterol 전달용량 80/4.5 ㎍(계량용량 100/6 ㎍) - Step 1\~2 AIR-only 1 puff prn; Step 3 MART 1 puff qd + 1 puff prn; Step 4 MART 1 puff bid + 1 puff prn. 유지+완화 합계가 24시간 총 8회를 초과해 필요하면 당일 진료
-  * AIR-only로 조절되지 않으면 다음 단계로 저용량 MART를 고려 <mark style="color:$info;">\[GINA 2026]</mark>
+  * AIR-only로 조절되지 않으면 다음 단계로 저용량 MART를 고려
   * Step 2의 AIR-only는 우선 선택지가 아닌 대안임 - 매일 저용량 ICS만큼 효과적인지 아직 확인되지 않음
   * 소아 AIR/MART에는 성인용 160/4.5가 아닌 80/4.5를 사용
 * **허가용법과의 차이** : <mark style="color:blue;">\[심비코트 터부헬러]</mark> 80/4.5의 6\~11세 허가용법은 유지요법 1\~2 puffs bid(최대 4 puffs/d)임. ＜12세의 MART는 권장되지 않으며 AIR-only 용법은 허가사항에 없음
@@ -1014,7 +1029,7 @@
 #### <mark style="color:$primary;">평가</mark>
 
 * **아나필락시스 여부를 먼저 확인**
-  * 동반 시 : 에피네프린 근육주사를 먼저 투여하고, 이송을 준비하면서 필요시 흡입 기관지확장제 투여 <mark style="color:$info;">\[GINA 2026]</mark>
+  * 동반 시 : 에피네프린 근육주사를 먼저 투여하고, 이송을 준비하면서 필요시 흡입 기관지확장제 투여
 * **아나필락시스가 아니면** SABA(또는 경증 시 ICS-formoterol) 투여를 시작하면서 중증도를 평가
   * 확인 항목 : 호흡곤란(말하기), 호흡수, 맥박수, 산소포화도, 폐 기능(PEF)
   * 경증 : 실내 공기 SpO₂ ≥94%, PEF ＞70%
@@ -1035,11 +1050,11 @@
 * 아래 용량과 알고리듬은 **GINA 2026의 일차의료 접근**임(성인·청소년·6\~11세, salbutamol 100 ㎍/puff)
   * ＜18세 : PRAM 등 검증된 임상 점수를 함께 평가
   * 6\~11세의 경증 악화 : SABA+spacer를 기본으로 선택. GINA가 함께 제시하는 budesonide-formoterol 160/4.5 2 puffs는 소아 허가용법 및 평상시 소아 AIR/MART 용법(80/4.5)과 다름
-* **흡입 방법** : pMDI+spacer로 **한 번에 1 puff씩** 투여하고(숨이 차서 호흡을 멈추기 어려우면 평상 호흡), salbutamol 등 서스펜션 제형은 **매 흡입(puff) 직전마다** 흔듦 <mark style="color:$info;">\[GINA 2026]</mark>
+* **흡입 방법** : pMDI+spacer로 **한 번에 1 puff씩** 투여하고(숨이 차서 호흡을 멈추기 어려우면 평상 호흡), salbutamol 등 서스펜션 제형은 **매 흡입(puff) 직전마다** 흔듦
   * 처음 한 번만 흔들면 새 흡입기에서는 예상의 3배 이상, 많이 쓴 흡입기에서는 부족한 용량이 전달될 수 있음. 흔든 뒤 30초만 지나도 전달 용량이 크게 달라짐
 * **경증**(문장으로 대화 가능, 누울 수 있음)
   * salbutamol 4 puffs 또는 budesonide-formoterol 160/4.5 ㎍ 2 puffs; 필요하면 30\~60분 후 1회 반복
-  * ICS-formoterol은 이후의 조절제 치료로 자연스럽게 이어지는 장점이 있음 <mark style="color:$info;">\[GINA 2026]</mark>
+  * ICS-formoterol은 이후의 조절제 치료로 자연스럽게 이어지는 장점이 있음
 * **중등증**(구 단위로 대화, 앉는 것을 선호)
   * salbutamol 4\~6 puffs 또는 네뷸라이저 2.5 ㎎ <mark style="color:blue;">\[벤토린 네뷸]</mark>; 필요하면 20\~30분 간격으로 최대 3회
   * 필요시 ipratropium 병용 : 성인 네뷸라이저 500 ㎍, 1바이알 (소아 용량·반복 투여 ☞ 속효성 항콜린제)
@@ -1051,14 +1066,14 @@
 * **경구 스테로이드** : 경구 투여가 가능하면 주사제와 효과 차이 없음
   * 성인·청소년(≥12세) : prednisolone 40\~50 ㎎/d, 보통 5\~7일
   * 6\~11세 : prednisolone 1\~2 ㎎/㎏/d(최대 40 ㎎) 3\~5일 또는 dexamethasone 0.3\~0.6 ㎎/㎏/d(최대 12 ㎎) 1\~2일
-* **산소** : 중증·생명 위협 악화 또는 실내 공기 SpO₂ ＜92%에서 투여, 목표 SpO₂ 92\~95% <mark style="color:$info;">\[GINA 2026]</mark>
+* **산소** : 중증·생명 위협 악화 또는 실내 공기 SpO₂ ＜92%에서 투여, 목표 SpO₂ 92\~95%
   * 맥박산소측정기가 없어도 중증 악화에는 <mark style="background-color:red;">산소를 투여</mark>
   * 임신부 : SpO₂ ≥95% 유지 (태아 저산소증 예방)
 * 1시간 이내에 반응 재평가(SpO₂, 호흡수, 보조호흡근 사용, 공기 유입, PEF) - 가능하면 spirometry(불가 시 PEF) 측정; 퇴원 전에도 재측정하여 천식 진단을 문서화
 * 악화되거나 호전 없으면 즉시 상위 기관으로 이송
 
 {% hint style="danger" %}
-**SABA 과다 투여 주의** <mark style="color:$info;">**\[GINA 2026]**</mark> : 반복 투여에도 호전이 없는 빈호흡·과호흡은 기도 수축이 아니라 SABA 과다 투여로 인한 젖산산증의 보상성 과호흡일 수 있음. 이를 악화로 오인해 SABA를 추가 투여하지 말고, 반응이 부적절하면 즉시 재평가하고 상위 기관 이송을 고려함. 권장 SABA 용량은 과거보다 보수적으로 조정됨
+**SABA 과다 투여 주의** : 반복 투여에도 호전이 없는 빈호흡·과호흡은 기도 수축이 아니라 SABA 과다 투여로 인한 젖산산증의 보상성 과호흡일 수 있음. 이를 악화로 오인해 SABA를 추가 투여하지 말고, 반응이 부적절하면 즉시 재평가하고 상위 기관 이송을 고려함. 권장 SABA 용량은 과거보다 보수적으로 조정됨
 {% endhint %}
 
 #### <mark style="color:$primary;">중증 악화에 대한 조치</mark>
@@ -1109,7 +1124,7 @@
 * 추적 진료 예약 : 성인 2\~7일 이내, 소아 2\~5일 이내; 추적 진료 때까지 약이 충분한지 확인
 
 {% hint style="info" %}
-**응급 진료·OCS 투여를 요한 급성 악화는 단 1회라 하더라도 치료 재평가가 필요한 "red flag"임** - 다음 악화를 예방하기 위해 흡입기 사용법, 순응도, 조절제 단계를 반드시 재점검 <mark style="color:$info;">\[GINA 2026]</mark>. 반복적인 OCS 사용을 피하기 위한 OCS stewardship 관점에서 biologic 적응증도 함께 평가
+**응급 진료·OCS 투여를 요한 급성 악화는 단 1회라 하더라도 치료 재평가가 필요한 "red flag"임** - 다음 악화를 예방하기 위해 흡입기 사용법, 순응도, 조절제 단계를 반드시 재점검. 반복적인 OCS 사용을 피하기 위한 OCS stewardship 관점에서 biologic 적응증도 함께 평가
 {% endhint %}
 
 #### <mark style="color:$primary;">추적 관찰 (FOLLOW UP)</mark>
@@ -1246,7 +1261,7 @@
 ### <mark style="color:orange;">비만</mark>
 
 * 과소 또는 과잉 진단 경향; 비만 환자의 천식은 조절이 보다 어려움
-* GLP-1 수용체 작용제(GLP-1 RA) : 비만 동반 천식에서 천식 지표 개선 가능성을 시사하는 관찰 연구 있음; 아직 근거 수준 낮아 천식 치료 목적의 처방 근거로는 이르며 향후 연구 필요 <mark style="color:$info;">\[GINA 2026]</mark>
+* GLP-1 수용체 작용제(GLP-1 RA) : 비만 동반 천식에서 천식 지표 개선 가능성을 시사하는 관찰 연구 있음; 아직 근거 수준 낮아 천식 치료 목적의 처방 근거로는 이르며 향후 연구 필요
 
 ### <mark style="color:orange;">고령자</mark>
 
