@@ -303,6 +303,65 @@
 ***
 
 ```mermaid
+flowchart TD
+    Start["천식 의심<br/>만성 또는 반복적인<br/>호흡기 증상"]
+    Q4["중증 급성 악화 또는<br/>아나필락시스 징후가<br/>있는가?"]
+    Urgent["<u>즉시 응급 이송</u><br/>•이송 전 급성 악화<br/>치료 시작<br/>•아나필락시스 시<br/>에피네프린 IM 먼저"]
+    Q1["천식의 전형적인<br/>증상인가?"]
+    Q2["병력·신체검사가<br/>천식에 합당한가?"]
+    Q3["이미 ICS 포함 치료를<br/>받고 있는가?"]
+    Step1["위의 「ICS를 이미<br/>사용 중인 환자의<br/>진단 확인」에 따라 평가"]
+    Q7["대체 진단이<br/>확인되는가?"]
+    ResultAlt["대체 진단 치료"]
+    Q5["Spirometry 또는 PEF<br/>검사가 가능한가?"]
+    Q6["기관지확장제 전후<br/>검사에서 가변적 호기<br/>기류 제한이 있는가?"]
+    ResultAsthma3["<u>천식 진단</u><br/>ICS 포함 치료 시작"]
+    Repeat["•증상 시 반복 검사<br/>•기관지유발검사<br/>•바이오마커<br/>•대체 진단 검토"]
+    Q9["재평가 후 가변적 호기<br/>기류 제한이 있는가?"]
+    Refer["상급 의뢰"]
+    Empirical["다른 진단 가능성이<br/>낮으면 경험적<br/>ICS 포함 치료"]
+    Q8["1~3개월 후 증상과<br/>폐 기능(PEF 또는<br/>spirometry)이<br/>호전되는가?"]
+    ResultAsthma2["<u>천식으로 치료 지속</u><br/>가능한 시점에<br/>객관적 진단 근거 확인"]
+    Refer2["상급 의뢰"]
+    Start --> Q4
+    Q4 -- "예" --> Urgent
+    Q4 -- "아니오" --> Q1
+    Q1 -- "예" --> Q2
+    Q1 -- "아니오" --> Q7
+    Q2 -- "예" --> Q3
+    Q2 -- "아니오" --> Q7
+    Q7 -- "아니오" --> Q5
+    Q7 -- "예" --> ResultAlt
+    Q3 -- "예" --> Step1
+    Q3 -- "아니오" --> Q5
+    Q5 -- "예" --> Q6
+    Q5 -- "아니오" --> Empirical
+    Q6 -- "예" --> ResultAsthma3
+    Q6 -- "아니오" --> Repeat
+    Repeat --> Q9
+    Q9 -- "예" --> ResultAsthma3
+    Q9 -- "아니오" --> Refer
+    Empirical --> Q8
+    Q8 -- "예" --> ResultAsthma2
+    Q8 -- "아니오" --> Refer2
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef lab fill:#e8f8e8,stroke:#4caf50
+    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    class Start start
+    class Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9 decision
+    class Urgent emergency
+    class Repeat lab
+    class ResultAsthma3 diagnosis
+    class Empirical,ResultAlt care
+    class Step1 plain
+classDef caution fill:#fdebd0,stroke:#e67e22
+class Refer,Refer2 caution
+classDef followup fill:#d0e8ff,stroke:#1a6abf
+class ResultAsthma2 followup
 ```
 
 <p align="center"><strong>천식 진단 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : GINA 2026 Box 1-1)</mark></em></p>
@@ -344,20 +403,14 @@
 
 ### <mark style="color:orange;">천식 조절 상태 및 중증도 평가</mark>
 
-#### <mark style="color:$primary;">위험인자 평가</mark>
+##### <mark style="color:cyan;">위험인자 평가</mark>
 
 * 진단 시 및 주기적으로 위험인자를 평가하고, 악화·치료 변경 후에는 다시 평가
 * 치료 시작 및 조절제 치료 3\~6개월 후 FEV₁ 측정, 이후 주기적으로 평가
 
-#### <mark style="color:$primary;">천식 조절 검사 (Asthma Control Test, ACT)</mark>
+##### <mark style="color:cyan;">천식 증상 관리 수준</mark>
 
-* 지난 4주간의 5개 항목(① 활동 제한, ② 호흡곤란 빈도, ③ 천식 증상으로 인한 야간 각성, ④ 완화제 사용 빈도, ⑤ 전반적 조절 자가평가)을 각 1\~5점으로 평가하는 자가 설문(총 5\~25점)
-* 판정 : 20\~25점 well controlled, 16\~19점 not well controlled, 5\~15점 very poorly controlled
-* 점수가 높을수록 양호; 유의미한 점수 차이는 최소 3점
-* 온라인 자가검사 : [Asthma Australia - Asthma Control Test](https://asthma.org.au/asthma-control-test/)
-
-#### <mark style="color:$primary;">천식 증상 관리 수준</mark>
-
+* 매 방문 시 진료 중에 빠르게 확인하는 선별 도구. 위험인자 평가와 함께 치료 단계 조정에 활용
 * 최근 4주 동안 다음 사항 유무
   1. 주간 천식 증상이 ＞2회/주 발생
   2. 천식 때문에 밤에 잠에서 깨어난 날이 있다
@@ -366,7 +419,15 @@
   4. 천식 때문에 활동에 제한이 있다(any activity limitation)
 * 판정 : 1개도 해당 없음 = 충분한 조절; 1\~2개 해당 = 부분 조절; 3\~4개 해당 = 조절 안 됨
 
-#### <mark style="color:$primary;">천식 중증도</mark>
+##### <mark style="color:cyan;">천식 조절 자가 문진표 (Asthma Control Test, ACT)</mark>
+
+* 치료 전후 비교와 경과 추적에 유용
+* ICS-formoterol 또는 ICS-SABA를 완화제로 쓰는 환자에서는 검증되지 않음 <mark style="color:$info;">\[GINA 2026]</mark>
+* 최근 4주간의 5개 항목(① 활동 제한, ② 호흡곤란 빈도, ③ 천식 증상으로 인한 야간 각성, ④ 완화제 사용 빈도, ⑤ 전반적 조절 자가평가)을 환자가 각 1\~5점으로 평가(총 5\~25점)
+* 판정 : 20\~25점 well controlled, 16\~19점 not well controlled, 5\~15점 very poorly controlled
+* 점수가 높을수록 양호; 유의미한 점수 차이는 최소 3점
+
+##### <mark style="color:cyan;">천식 중증도</mark>
 
 * 중증도는 최소 수개월 치료 후, 조절에 필요한 치료 강도를 바탕으로 후향적으로 평가
 * 치료가 어려운 천식(difficult-to-treat) : 중간·고용량 ICS와 두 번째 조절제(보통 LABA) 또는 유지 OCS를 처방했는데도 조절되지 않거나, 조절 유지에 고용량 치료가 필요한 천식
@@ -375,7 +436,7 @@
 <table><thead><tr><th width="119">구분</th><th>정의</th></tr></thead><tbody><tr><td><strong>경증 천식</strong></td><td>필요시 ICS-formoterol 또는 저용량 ICS 등 Step 1~2 치료로 조절</td></tr><tr><td><strong>중등증 천식</strong></td><td>저용량 <a href="071_-asthma.md#mart-maintenance-and-reliever-therapy">MART</a> 또는 저·중간용량 ICS-LABA 등 Step 3~4 치료로 조절</td></tr><tr><td><strong>중증 천식</strong></td><td>올바른 진단, 양호한 순응도·흡입 기술 및 동반 질환 관리에도 최적화된 고용량 ICS-LABA로 조절되지 않거나, 이를 감량하면 악화되는 천식</td></tr></tbody></table>
 
 {% hint style="warning" %}
-장기 천식 중증도와 급성 악화 중증도는 별개임. 평소 경증 천식 환자도 중증 또는 치명적 악화를 경험할 수 있음. '경증 천식'이라는 표현은 저위험으로 오인되어 SABA 단독 치료로 이어질 수 있으므로 환자 설명 시 사용을 피함
+'장기 천식 중증도'와 '급성 악화 중증도'는 별개임. 평소 경증 천식 환자도 중증 또는 치명적 악화를 경험할 수 있음. '경증 천식'이라는 표현은 저위험으로 오인되어 SABA 단독 치료로 이어질 수 있으므로 환자 설명 시 사용을 피함
 {% endhint %}
 
 ***
