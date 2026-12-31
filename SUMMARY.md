@@ -134,7 +134,7 @@
   * [성매개감염병 Sexually Transmitted Infection, STI](227_/115_-1.STI.md)
   * [임질 Gonorrhea](227_/115_-2.gonorrhea.md)
   * [매독 Syphilis](227_/115_-3.syphilis.md)
-  * [클라미디아감염증 Chlamydia Infecton](227_/115_-4.chlamydia.md)
+  * [클라미디아감염증 Chlamydia Infection](227_/115_-4.chlamydia.md)
   * [급성 방광염 Acute Cystitis](227_/118_-acute-cystitis.md)
   * [과민성 방광 Overactive bladder, OAB](227_/126_-overactive-bladder-oab.md)
   * [요실금 Urinary Incontinence](227_/125_-urinary-incontinence.md)
