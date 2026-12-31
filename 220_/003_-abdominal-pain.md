@@ -24,7 +24,7 @@
 * 활력징후 불안정 (저혈압, 빈맥, 빈호흡) `쇼크·저관류 의심`
 * 복부 강직, 반동 압통 `복막염`
 * 심방세동·혈관 질환 환자의 갑작스럽거나 심한 지속 복통, 특히 진찰 소견보다 심한 통증 `급성 장간막 허혈`
-* 발열·패혈증 소견과 요로폐쇄 동반 `감염성 요로폐쇄`
+* 발열·패혈증 소견과 요로 폐쇄 동반 `감염성 요로 폐쇄`
 * 급성 하복부·서혜부 통증과 음낭 압통·종창 또는 고환 위치 이상 `고환염전`
 * 대량 토혈·지속적 위장관 출혈, 또는 혈역학적 불안정·실신·복막자극이 동반된 출혈 `위장관 출혈`
 * 복통 또는 요통과 함께 박동성 복부 종괴가 만져지거나, 갑작스러운 복통 또는 요통에 저혈압 또는 실신이 동반되거나, 알려진 복부대동맥류 환자에서 새 복통 또는 요통이 발생한 경우(박동성 종괴가 없어도 해당). 고령·흡연력은 의심을 높이는 단서 `증상성 복부대동맥류(AAA)·파열 의심`
@@ -114,7 +114,7 @@
 
 * 연령, 임신 여부, 통증 위치, 의심 질환에 따라 US 또는 MRI를 우선 선택할 수 있음
 
-<table data-search="false"><thead><tr><th width="207">임상 상황</th><th width="150"></th><th>권장 영상</th></tr></thead><tbody><tr><td colspan="2"><strong>RUQ 통증</strong> (담낭·담도 의심)</td><td>초음파 우선</td></tr><tr><td colspan="2"><strong>LLQ 통증</strong> (게실염 의심)</td><td>CT</td></tr><tr><td colspan="2"><strong>옆구리 통증</strong> (요로 결석 의심) - 성인</td><td>비조영 CT (가장 정확); 임신에서는 초음파 우선</td></tr><tr><td rowspan="3"><strong>충수염</strong> 의심</td><td>비임신 성인</td><td>CT abdomen/pelvis with IV contrast 우선 (조영제 금기 등 상황에 따라 protocol 조정)</td></tr><tr><td>소아</td><td>초음파 우선. 비진단적이고 의심이 지속되면 MRI 또는 CT</td></tr><tr><td>임신</td><td>초음파 우선. 비진단적이면 비조영 MRI</td></tr><tr><td colspan="2"><strong>골반 통증</strong> (부인과 의심)</td><td>경질초음파</td></tr><tr><td colspan="2"><strong>미분화 급성 복통</strong> (고령·혈관 위험·diffuse pain)</td><td>CT</td></tr><tr><td colspan="2"><strong>급성 장간막 허혈</strong> 의심</td><td>lactate 결과를 기다리지 않고 응급 CTA</td></tr><tr><td rowspan="2"><strong>AAA</strong> 의심</td><td>혈역학적 불안정</td><td>지체하지 말고 즉시 수술/혈관외과 협진 및 응급 이송; bedside POCUS는 신속한 확인 용도로만 활용</td></tr><tr><td>혈역학적 안정</td><td>CT angiography</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="207">임상 상황</th><th width="150"></th><th>권장 영상</th></tr></thead><tbody><tr><td colspan="2"><strong>RUQ 통증</strong> (담낭·담도 의심)</td><td>초음파 우선</td></tr><tr><td colspan="2"><strong>LLQ 통증</strong> (게실염 의심)</td><td>CT</td></tr><tr><td colspan="2"><strong>옆구리 통증</strong> (요로결석 의심) - 성인</td><td>비조영 CT (가장 정확); 임신에서는 초음파 우선</td></tr><tr><td rowspan="3"><strong>충수염</strong> 의심</td><td>비임신 성인</td><td>CT abdomen/pelvis with IV contrast 우선 (조영제 금기 등 상황에 따라 protocol 조정)</td></tr><tr><td>소아</td><td>초음파 우선. 비진단적이고 의심이 지속되면 MRI 또는 CT</td></tr><tr><td>임신</td><td>초음파 우선. 비진단적이면 비조영 MRI</td></tr><tr><td colspan="2"><strong>골반 통증</strong> (부인과 의심)</td><td>경질초음파</td></tr><tr><td colspan="2"><strong>미분화 급성 복통</strong> (고령·혈관 위험·diffuse pain)</td><td>CT</td></tr><tr><td colspan="2"><strong>급성 장간막 허혈</strong> 의심</td><td>lactate 결과를 기다리지 않고 응급 CTA</td></tr><tr><td rowspan="2"><strong>AAA</strong> 의심</td><td>혈역학적 불안정</td><td>지체하지 말고 즉시 수술/혈관외과 협진 및 응급 이송; bedside POCUS는 신속한 확인 용도로만 활용</td></tr><tr><td>혈역학적 안정</td><td>CT angiography</td></tr></tbody></table>
 
 ## <mark style="color:green;">감별</mark> <a href="#differential-diagnosis" id="differential-diagnosis"></a>
 
@@ -311,7 +311,7 @@ flowchart TD
   * CT가 초기 평가에 유용하며, 필요시 대장내시경으로 확인
   * Acute mesenteric ischemia(CTA가 핵심)와는 구분되는 질환임
 * Nephrolithiasis : 편측 옆구리 통증, 등 통증
-  * 발열/패혈증 소견 + 요로폐쇄(수신증) 동반 시 비뇨의학과적 응급(infected obstructed kidney)
+  * 발열/패혈증 소견 + 요로 폐쇄(수신증) 동반 시 비뇨의학과적 응급(infected obstructed kidney)
 * Pyelonephritis : 편측 옆구리 통증, 늑골척추각 압통, 빈뇨, 급뇨, 배뇨통, 혈뇨, 발열, 오한, 구역
 * Cystitis : 치골상부 통증; 배뇨통, 빈뇨, 급뇨, 혈뇨
 * Acute urinary retention : 치골상부 통증
@@ -343,7 +343,7 @@ flowchart TD
     G --> O["옆구리·요로 증상"]
     O --> P["UA ± <br/>비조영 CT/초음파"]
     P --> Q["발열/패혈증 + 폐쇄"]
-    Q --> R["감염성 요로폐쇄<br/>즉시 비뇨의학과 감압"]
+    Q --> R["감염성 요로 폐쇄<br/>즉시 비뇨의학과 감압"]
     G --> S["갑작스러운 <br/>편측 골반통 <br/>+ 구역/구토"]
     S --> T["<u>난소염전 고려</u><br/>• 경질초음파 + <br/>응급 산부인과 평가"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
@@ -451,7 +451,7 @@ flowchart TD
 <table data-search="false"><thead><tr><th width="168">질환</th><th>핵심 단서</th></tr></thead><tbody><tr><td><strong>AAA 파열</strong></td><td>갑작스러운 복통·요통, 저혈압·실신, 알려진 AAA. 고령·흡연력에서 의심하며 박동성 종괴가 없어도 배제할 수 없음</td></tr><tr><td><strong>대동맥 박리</strong></td><td>흉통/등통 동반·사지 간 맥박·혈압 차이·신경학적 증상</td></tr><tr><td><strong>장간막 허혈</strong></td><td>AF·심혈관 병력·pain out of proportion</td></tr><tr><td><strong>GI 천공</strong></td><td>갑작스러운 극심한 통증·복막염 소견</td></tr><tr><td><strong>교액성 장폐쇄</strong></td><td>산통에서 지속통으로 전환·복막 자극 동반</td></tr><tr><td><strong>자궁외임신 파열</strong></td><td>가임기 여성·β-hCG 양성·혈역학적 불안정</td></tr><tr><td><strong>Acute MI</strong></td><td>상복부 통증·심혈관 위험인자·ECG 변화(초기에는 없을 수 있음)</td></tr></tbody></table>
 
 > _위는 대표적 예시이며 전체 목록이 아님._\
-> _&#xB09C;소·고환염전, 감염성 요로폐쇄, 급성 담관염+패혈증 등 부위별 세부 감별은 감별 섹션 참조_
+> _&#xB09C;소·고환염전, 감염성 요로 폐쇄, 급성 담관염+패혈증 등 부위별 세부 감별은 감별 섹션 참조_
 
 **Step 4. 통증 패턴 + 위치 기반 감별 → 검사 선택**
 
@@ -544,7 +544,7 @@ flowchart TD
 
 **요관 결석의 감염 동반 폐쇄 놓침**
 
-* 통증이 호전되었다고 폐쇄·감염이 배제되는 것은 아님. 발열/패혈증 + 요로폐쇄는 응급 감압이 필요한 비뇨의학과적 응급 상황
+* 통증이 호전되었다고 폐쇄·감염이 배제되는 것은 아님. 발열/패혈증 + 요로 폐쇄는 응급 감압이 필요한 비뇨의학과적 응급 상황
 
 **복벽 통증을 복강 내 질환으로 오진**
 
@@ -676,7 +676,7 @@ flowchart TD
 * \[ADA/EASD 등 2024] [Umpierrez GE, et al. Hyperglycemic Crises in Adults With Diabetes: A Consensus Report. Diabetes Care. 2024;47(8):1257-1275.](https://doi.org/10.2337/dci24-0032) - 혈중 β-hydroxybutyrate·산염기 평가
 * [Corsetti M, et al. Bowel Disorders. Gastroenterology. 2026;170(6):1261-1282.](https://doi.org/10.1053/j.gastro.2026.02.003) - Rome V 장질환 기준
 * [European Association for the Study of the Liver. EASL Clinical Practice Guidelines on the prevention, diagnosis and treatment of gallstones. J Hepatol. 2016;65:146-181.](https://easl.eu/wp-content/uploads/2018/10/Gallstones-English-report.pdf) - 담도 산통과 담낭염의 임상 양상
-* [European Association of Urology. EAU Guidelines on Urolithiasis.](https://uroweb.org/guidelines/urolithiasis/chapter/guidelines) - 결석 영상검사·산통·감염성 요로폐쇄
+* [European Association of Urology. EAU Guidelines on Urolithiasis.](https://uroweb.org/guidelines/urolithiasis/chapter/guidelines) - 결석 영상검사·산통·감염성 요로 폐쇄
 * [CDC. Confirming an Etiology in Foodborne Outbreaks.](https://www.cdc.gov/foodborne-outbreaks/php/confirming-cause/index.html) - 원인균별 잠복기와 임상 증상
 * Royal Children's Hospital Melbourne. Clinical Practice Guidelines: [Abdominal pain - acute](https://www.rch.org.au/clinicalguide/guideline_index/Abdominal_pain/); [Vomiting](https://www.rch.org.au/clinicalguide/guideline_index/Vomiting/) - 소아 급성 복통과 담즙성 구토의 응급 평가
 * [NICE. Ectopic pregnancy and miscarriage: diagnosis and initial management (NG126).](https://www.nice.org.uk/guidance/ng126) - 임신 위치 미상 추적 평가

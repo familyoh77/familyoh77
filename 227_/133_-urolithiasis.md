@@ -149,16 +149,16 @@
 
 ### <mark style="color:orange;">감별</mark>
 
-* dysuria : interstitial cystitis(pelvic pain syndrome), 전립선염, 요로 감염, 질염
+* dysuria : interstitial cystitis(pelvic pain syndrome), 전립선염, 요로감염, 질염
 * 발열, 오한 : 신우신염, infected obstructed system
-* 혈뇨 : BPH, 사구체 질환, 요로 감염, 요로상피암/전립선 종양
+* 혈뇨 : BPH, 사구체 질환, 요로감염, 요로상피암/전립선 종양
 * 구역, 구토 : 위장관 질환, 위장관 또는 요로 폐쇄, 통증에 대한 비특이적 반응
 * 통증, 압통
   * 복부 : 위장관 질환, 충수염, 담낭염; 고령자·혈관 위험군에서는 복부대동맥류 파열/대동맥 질환도 배제
   * 옆구리 : 대상포진, 근골격 질환, 신우신염, 담낭 연관통(우측)
   * 사타구니/골반 : 자궁외임신, 탈장, 난소 염전/기타 난소 질환, PID, pelvic pain syndrome, 전립선염, 고환 질환, 요도염, 질염
-  * 치골 상부 : interstitial cystitis, 복막염, 전립선염, 요로 감염
-* 빈뇨 : BPH, bladder spasms, 수분 과다 섭취, 고혈당, 요로 감염
+  * 치골 상부 : interstitial cystitis, 복막염, 전립선염, 요로감염
+* 빈뇨 : BPH, bladder spasms, 수분 과다 섭취, 고혈당, 요로감염
 
 ***
 
@@ -599,7 +599,7 @@ EAU는 특히 **5\~10 ㎜ 원위부 요관결석**에서 α-blocker의 이득이
 {% hint style="info" %}
 **작은 요관결석은 자연 배출될 수 있지만, 배출과 폐쇄 해소 확인이 필요합니다**
 
-요로 결석은 소변 속 성분이 뭉쳐 신장이나 요관에 돌처럼 굳어지는 질환입니다. 크기가 작을수록, 요관 아래쪽에 위치할수록 자연 배출 가능성이 높으나, 통증 조절과 경과 관찰이 중요합니다.
+요로결석은 소변 속 성분이 뭉쳐 신장이나 요관에 돌처럼 굳어지는 질환입니다. 크기가 작을수록, 요관 아래쪽에 위치할수록 자연 배출 가능성이 높으나, 통증 조절과 경과 관찰이 중요합니다.
 {% endhint %}
 
 #### <mark style="color:$primary;">왜 생기나요?</mark>

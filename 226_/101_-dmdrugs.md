@@ -177,7 +177,7 @@ _<mark style="color:$info;background-color:yellow;">Ref. KDA 당뇨병 진료지
 * 적응 : 심부전 또는 CKD(알부민뇨·eGFR 감소) 동반 시 A1C 수치와 무관하게 우선 사용 및 금기·부작용 없는 한 유지; ASCVD 동반 시 심혈관 이익 입증 약제 포함 우선
   * <mark style="background-color:yellow;">ASCVD가 있거나 위험이 높은 T2DM에서는 CKD 1차 예방을 위해서도 고려</mark> <mark style="color:$info;background-color:yellow;">\[ADA 2027]</mark>
 * 신기능에 따라 혈당 강하 효과와 시작·유지 기준이 달라지므로 성분별 기준(아래 표)을 확인
-* 부작용 : 요로 감염, 생식기 진균 감염, 케톤산증(T2DM에서 드묾; 상세 ☞ 아래 hint), 체액량 감소, 회음 괴사성 근막염(Fournier's Gangrene - 드묾)
+* 부작용 : 요로감염, 생식기 진균 감염, 케톤산증(T2DM에서 드묾; 상세 ☞ 아래 hint), 체액량 감소, 회음 괴사성 근막염(Fournier's Gangrene - 드묾)
 * 주의 : 신장애, 중증 간장애, 저혈압, 고령 (투여 중단 상황 ☞ 아래 hint)
 * 금기 : 투석, T1DM, 당뇨병케토산증; enavogliflozin은 중등증 이상의 간장애도 금기
 * <mark style="background-color:yellow;">회피 : DKA 병력. 재발 위험이 높으므로 새로 시작하지 않음</mark> <mark style="color:$info;background-color:yellow;">\[ADA 2027]</mark>

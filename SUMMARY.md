@@ -139,7 +139,7 @@
   * [과민성 방광 Overactive bladder, OAB](227_/126_-overactive-bladder-oab.md)
   * [요실금 Urinary Incontinence](227_/125_-urinary-incontinence.md)
   * [급성 신우신염 Acute Pyelonephritis, Uncomplicated](227_/119_-apn-uncomplicated.md)
-  * [요로 결석 Urolithiasis](227_/133_-urolithiasis.md)
+  * [요로결석 Urolithiasis](227_/133_-urolithiasis.md)
   * [음문질 감염증 Vulvovaginal Infections](227_/122_-vulvovaginal-infections.md)
   * [자궁경부염 Cervicitis](227_/123_-cervicitis.md)
   * [월경전증후군 Premenstrual Syndrome, PMS](227_/127_-premenstrual-syndrome-pms.md)

@@ -872,7 +872,7 @@ DM·CKD·HMOD?"]
 * 고혈압 단독의 1차 강압제로 대체하지 않으며, 심부전·CKD·제2형 당뇨병 등 약제별 허가 적응증에 따라 선택함. CKD의 시작 eGFR·알부민뇨 조건 및 급여는 성분별로 다름
 * 부가 강압 효과 : 평균 SBP 3\~5 ㎜Hg 감소
 * empagliflozin <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2014081300012" title="약학정보원: 자디앙정10mg" data-kpic-body="1">자디앙</a>]</mark>, dapagliflozin <mark style="color:blue;">\[<a href="https://www.health.kr/drug/2023013100015" title="약학정보원: 다파엔정10mg" data-kpic-body="1">다파엔</a>]</mark> (☞ [당뇨병](../226_/101_-dmdrugs.md#sglt2i-sodium-glucose-cotransporter-2-inhibitor))
-* 주의 : 체액 감소·증상성 저혈압(특히 고령·이뇨제 병용 시); 체액 상태·기립혈압을 확인하고 필요시 이뇨제 조정. 요로 감염, 생식기 진균 감염; eGFR ＜45에서 혈당 강하 효과 감소 (심혈관·신장 보호 효과는 유지); 케톤산증 주의
+* 주의 : 체액 감소·증상성 저혈압(특히 고령·이뇨제 병용 시); 체액 상태·기립혈압을 확인하고 필요시 이뇨제 조정. 요로감염, 생식기 진균 감염; eGFR ＜45에서 혈당 강하 효과 감소 (심혈관·신장 보호 효과는 유지); 케톤산증 주의
 
 ## <mark style="color:green;">항고혈압제 선택 Tips</mark>
 
