@@ -153,15 +153,17 @@ flowchart TD
 * 아래 처방례는 성인 기준이며 소아·청소년에는 그대로 적용하지 않음. 국내 [크라비트정](https://www.health.kr/drug/A11AOOOOO7621)은 소아 및 18세 이하 성장 중인 청소년에서 금기이며, doxycycline은 12세 미만 금기(테트라사이클린 계열의 전통적인 8세 기준과 구분)
 
 {% hint style="info" %}
-**Ceftriaxone 용량 - 지침별 차이**\
-CDC 2021 부고환염 요법 : ceftriaxone 500 ㎎ IM ×1회(체중 ≥150 ㎏이면 1 g IM) + doxycycline 100 ㎎ bid ×10일\
-2024 European 부고환-고환염 지침(2026년 출판) : 임균 등 STI 가능성이 높으면 ceftriaxone 1 g IM ×1회 + doxycycline 권고(azithromycin의 일률적 병용 비권고)\
-EAU 2026 : 임균 가능성이 높으면 ceftriaxone 1 g IM/IV ×1회 + doxycycline 10~14일 등\
-국내 성매개감염 진료지침 2023의 임균 감염 치료 용량 : ceftriaxone 500 ㎎ IM/IV 또는 1 g IV ×1회(부고환염 전용 요법은 아님). 아래 처방례는 **CDC 2021 부고환염 전용 요법**에 따르되, 증량 체중 기준은 다른 챕터와 같이 국내 학회 해설의 100 ㎏을 적용함. Doxycycline 10일과 단순 클라미디아 7일 요법의 차이도 질환에 따른 것임
+**Ceftriaxone 용량 - 이 장의 기준과 지침별 차이**\
+이 장의 기준(국내 성매개감염 진료지침 2023의 임균 감염 용량) : 500 ㎎ IM/IV 또는 1 g IV ×1회. 1 g은 IV를 권장하며, 체중 100 ㎏ 경계는 국내 학회 해설을 따름 (☞ [임질](115_-2.gonorrhea.md#drug-treatment))\
+국내 용량은 부고환염 전용 요법이 아니므로, 병용 약제와 기간(doxycycline 또는 levofloxacin ×10일)은 CDC 2021 부고환염 요법을 따름\
+국제 지침의 ceftriaxone 용량(임균 가능성이 높을 때, 각 1회)\
+∘ CDC 2021 : 500 ㎎ IM, 체중 ≥150 ㎏이면 1 g IM\
+∘ 2024 European 부고환-고환염 지침(2026년 출판) : 1 g IM. Doxycycline을 병용하고 azithromycin의 일률적 병용은 권고하지 않음\
+∘ EAU 2026 : 1 g IM/IV. 병용 doxycycline은 10\~14일
 {% endhint %}
 
-* STI(Chlamydia or Gonorrhea) 의심 : ceftriaxone 500 ㎎ IM ×1회(체중 ≥100 ㎏은 1 g IM) <mark style="color:blue;">[트리악손](https://www.health.kr/drug/A11A2140A0160)</mark> plus doxycycline 100 ㎎ bid ×10d <mark style="color:blue;">[모노신](https://www.health.kr/drug/A11A1590B0042)</mark>
-* Insertive anal sex 등으로 STI와 장내 균주가 모두 의심 : ceftriaxone 500 ㎎ IM ×1회(체중 ≥100 ㎏은 1 g IM) plus levofloxacin 500 ㎎ qd ×10d
+* STI(Chlamydia or Gonorrhea) 의심 : ceftriaxone 500 ㎎ IM/IV ×1회(체중 ≥100 ㎏은 1 g IV) <mark style="color:blue;">[트리악손](https://www.health.kr/drug/A11A2140A0160)</mark> plus doxycycline 100 ㎎ bid ×10d <mark style="color:blue;">[모노신](https://www.health.kr/drug/A11A1590B0042)</mark>
+* Insertive anal sex 등으로 STI와 장내 균주가 모두 의심 : ceftriaxone 500 ㎎ IM/IV ×1회(체중 ≥100 ㎏은 1 g IV) plus levofloxacin 500 ㎎ qd ×10d
 * 장내 균주만 의심 : 임균 가능성이 낮고 임균을 배제한 경우 levofloxacin 500 ㎎ qd ×10d <mark style="color:blue;">크라비트</mark> 단독. 요도 분비물이 없거나 그람염색이 음성이라는 이유만으로 무증상 임균 감염을 배제하지 말고 성접촉 병력·NAAT를 함께 고려; 배양·감수성 결과에 따라 조정
 * Mycoplasma genitalium이 검출되고 다른 원인 및 동반감염을 평가하여 관련 부고환염으로 판단한 경우 : moxifloxacin 400 ㎎ qd ×14d <mark style="color:blue;">[아벨록스](https://www.health.kr/drug/A11AGGGGA2033)</mark> (IUSTI 2021 및 BASHH 2025 복잡 감염 권고, Grade 1C). 균 검출만으로 부고환염의 원인이라고 단정하지 않으며 전문의와 상의하여 적용. 국내 아벨록스정 허가 적응증에 부고환염이 없어 허가 외 사용에 해당; QT 연장·저칼륨혈증·병용약 확인. BASHH 2025에서는 이 복잡 감염 요법 전에 doxycycline을 의무적으로 선행할 필요는 없다고 함. levofloxacin/ofloxacin은 M. genitalium 대체제로 권장하지 않음
 * 위 levofloxacin 500 ㎎ qd ×10일은 **CDC 부고환염 지침 요법**으로, 국내 크라비트정500㎎에는 부고환염이 별도 허가 적응증으로 명시되어 있지 않아 허가 외 사용임. 신기능·배양 감수성을 반영하며 국내 제품별 신기능 조정표를 따름; 만성 전립선염의 국내 허가 용법은 해당 챕터 참조 <mark style="color:$info;">[CDC 2021; 식약처 크라비트정500㎎]</mark>
@@ -231,15 +233,15 @@ EAU 2026 : 임균 가능성이 높으면 ceftriaxone 1 g IM/IV ×1회 + doxycycl
 > **처방례 1. STI(클라미디아/임균) 의심**
 >
 > ```
-> 트리악손주사 500 ㎎/V  1V  IM 1회  (체중 ＜100 ㎏)
-> 체중 ≥100 ㎏이면 트리악손주사 500 ㎎/V  2V(총 1 g)  IM 1회
+> 트리악손주사 500 ㎎/V  1V  IM 또는 IV 1회  (체중 ＜100 ㎏)
+> 체중 ≥100 ㎏이면 트리악손주사 500 ㎎/V  2V(총 1 g)  IV 1회
 > 모노신정 100 ㎎/T  1T  bid × 10일
 > 애니펜정 300 ㎎/T  1T  tid  필요시 × 3일
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">트리악손주사 500 ㎎</mark>](https://www.health.kr/drug/A11A2140A0160) · [<mark style="color:blue;">모노신정 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042) · [<mark style="color:blue;">애니펜정 300 ㎎</mark>](https://www.health.kr/drug/A11AEEEEE0492)
 >
-> _✽증량 기준은 국내 학회 해설의 체중 100 ㎏을 적용함(CDC는 150 ㎏). Lidocaine으로 조제한 IM 주사액은 IV 투여 금지. Ceftriaxone 500 ㎎ IM 1회 + doxycycline 100 ㎎ bid ×10d 병용(CDC 2021 부고환염 요법); 애니펜은 dexibuprofen으로 통증 조절용 NSAID_
+> _✽Ceftriaxone 용량과 경로는 국내 지침 기준(CDC는 500 ㎎ IM, 체중 ≥150 ㎏이면 1 g IM). Doxycycline ×10일 병용은 CDC 2021 부고환염 요법. Lidocaine으로 조제한 IM 주사액은 IV 투여 금지; 애니펜은 dexibuprofen으로 통증 조절용 NSAID_
 
 > **처방례 2. 장내 균주만 의심·임균 배제**
 >
@@ -255,15 +257,15 @@ EAU 2026 : 임균 가능성이 높으면 ceftriaxone 1 g IM/IV ×1회 + doxycycl
 > **처방례 3. STI + 장내 균주 동시 의심**
 >
 > ```
-> 트리악손주사 500 ㎎/V  1V  IM 1회  (체중 ＜100 ㎏)
-> 체중 ≥100 ㎏이면 트리악손주사 500 ㎎/V  2V(총 1 g)  IM 1회
+> 트리악손주사 500 ㎎/V  1V  IM 또는 IV 1회  (체중 ＜100 ㎏)
+> 체중 ≥100 ㎏이면 트리악손주사 500 ㎎/V  2V(총 1 g)  IV 1회
 > 크라비트정 500 ㎎/T  1T  qd × 10일
 > 부루펜정 200 ㎎/T  2T  tid  필요시 × 3일
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">트리악손주사 500 ㎎</mark>](https://www.health.kr/drug/A11A2140A0160) · [<mark style="color:blue;">크라비트정 500 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO7621) · [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://www.health.kr/drug/A11A0500A0097)
 >
-> _✽증량 기준은 국내 학회 해설의 체중 100 ㎏을 적용함(CDC는 150 ㎏). Levofloxacin은 국내 해당 제품의 부고환염 허가 외 사용. Ceftriaxone 500 ㎎ IM 1회 + levofloxacin 500 ㎎ qd ×10d 병용(CDC 2021 부고환염 요법); 임균·클라미디아와 장내세균이 모두 의심되는 경우(예: 삽입 항문성교). 국내 임균 지침과 유럽 부고환염 지침의 ceftriaxone 용량 차이는 상단 hint 참조_
+> _✽Ceftriaxone 용량과 경로는 국내 지침 기준(CDC는 500 ㎎ IM, 체중 ≥150 ㎏이면 1 g IM). Levofloxacin ×10일 병용은 CDC 2021 부고환염 요법이며, 국내 해당 제품의 부고환염 허가 외 사용. Lidocaine으로 조제한 IM 주사액은 IV 투여 금지; 임균·클라미디아와 장내세균이 모두 의심되는 경우(예: 삽입 항문성교). 유럽 지침과의 용량 차이는 「항생제」의 지침별 차이 참조_
 
 > **처방례 4. M. genitalium 관련 부고환염으로 판단된 경우**
 >
@@ -308,6 +310,7 @@ EAU 2026 : 임균 가능성이 높으면 ceftriaxone 1 g IM/IV ×1회 + doxycycl
 * Jensen JS, et al. [2021 European guideline on Mycoplasma genitalium infections](https://iusti.org/wp-content/uploads/2022/03/Jensen-et-al_Published.pdf). J Eur Acad Dermatol Venereol. 2022;36:641-650. doi:10.1111/jdv.17972.
 
 * 질병관리청·대한요로생식기감염학회. [성매개감염 진료지침 2023](https://stiguide.kr/wp-content/uploads/2023/04/Korean_STI_Guidelines_2023.pdf).
+* Yang HJ, et al. [2023 Korean Association of Urogenital Tract Infection and Inflammation guidelines for gonococcal infection](https://doi.org/10.4111/icu.20230265). Investig Clin Urol 2024;65(1):1-8.
 
 * BASHH. Soni S, et al. [Mycoplasma genitalium guideline 2025](https://www.bashh.org/_userfiles/pages/files/bashh_mgen_2025.pdf). Int J STD AIDS. 2026;37(6):576-588. doi:10.1177/09564624251359054 (온라인 2025).
 

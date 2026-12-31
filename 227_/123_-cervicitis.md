@@ -112,7 +112,7 @@ flowchart TD
     style A fill:#eeeeee,stroke:#888888,stroke-width:2px
 ```
 
-✽ CT = C. trachomatis, NG = N. gonorrhoeae, BV = 세균성 질증, TV = T. vaginalis. 결과 전 치료 판단은 STI 고위험·추적 불확실·NAAT 불가 여부에 따름. 비임신 성인에서 임균 병용 요법을 선택하면 이 장의 기준은 ceftriaxone 500 ㎎ IM 1회(체중 ≥100 ㎏은 1 g; CDC는 150 ㎏); WHO 2024는 1 g IM 1회를 권고하므로 아래 비교 참조. PID 의심 시 경부염의 7일 치료만으로 대체하지 않음. 임신 중에는 doxycycline 대신 임신에 적합한 원인균별 치료를 선택. 검사 음성이고 치료를 보류한 경우에도 경부염 소견의 호전 여부를 확인하며, 3개월 재검·파트너 추정 치료는 확인된 병원체에 따라 결정.
+✽ CT = C. trachomatis, NG = N. gonorrhoeae, BV = 세균성 질증, TV = T. vaginalis. 결과 전 치료 판단은 STI 고위험·추적 불확실·NAAT 불가 여부에 따름. 비임신 성인에서 임균 병용 요법을 선택하면 이 장의 기준은 국내 지침의 ceftriaxone 500 ㎎ IM/IV 1회(체중 ≥100 ㎏은 1 g IV 1회)이며, 국제 지침과의 차이는 「경험적 항생제 치료」 참조. PID 의심 시 경부염의 7일 치료만으로 대체하지 않음. 임신 중에는 doxycycline 대신 임신에 적합한 원인균별 치료를 선택. 검사 음성이고 치료를 보류한 경우에도 경부염 소견의 호전 여부를 확인하며, 3개월 재검·파트너 추정 치료는 확인된 병원체에 따라 결정.
 
 <p align="center"><strong>진단 및 경험적 치료 알고리듬</strong></p>
 
@@ -159,7 +159,9 @@ flowchart TD
 
 * 원칙 (CDC STI Treatment Guidelines, 2021) : 25세 미만 또는 새 파트너·STI 파트너 등의 감염 위험이 높거나, 추적관찰이 불확실하거나, NAAT가 불가능하면 결과 전 치료를 시작. 저위험이고 검사와 추적이 가능하면 결과 확인까지 보류 가능. 임균 약제 병용은 개별 위험도·지역 유병률에 따라 판단
 * doxycycline 100 ㎎ bid ×7일 - 1차 선택제
-* ceftriaxone 500 ㎎ IM 1회 병용 <mark style="color:blue;">[트리악손](https://www.health.kr/drug/A11A2140A0160)</mark> : 임균 감염 위험이 높은 경우(임균 감염 파트너, 최근 임균 노출 등) 또는 지역사회 임균 유병률이 높은 경우. 체중 ＜100 ㎏ 기준이며, ≥100 ㎏이면 1 g IM 1회(국내 학회 해설의 체중 기준; CDC는 150 ㎏). 국내 STI 2023은 500 ㎎ IM/IV 또는 1 g IV 1회로 제시함. WHO 2024는 성인·청소년(임신부 포함)의 생식기·직장·인두 임균 감염에 1 g IM 1회를 권고함. 이 장의 처방례는 국내 학회 해설의 체중 기준에 따른 IM 요법으로 통일하며, 국내 내성 자료·기관 지침에 따라 선택 <mark style="color:$info;">[국내 STI 2023; CDC 2021; WHO 2024]</mark>
+* ceftriaxone 500 ㎎ IM/IV 1회(체중 ≥100 ㎏은 1 g IV 1회) 병용 <mark style="color:blue;">[트리악손](https://www.health.kr/drug/A11A2140A0160)</mark> : 임균 감염 위험이 높은 경우(임균 감염 파트너, 최근 임균 노출 등) 또는 지역사회 임균 유병률이 높은 경우
+  * 국내 기준 : 국내 STI 2023은 500 ㎎ IM/IV 또는 1 g IV 1회를 제시하고 1 g은 IV를 권장함. 체중 100 ㎏ 경계는 국내 학회 해설을 따름 (☞ [임질](115_-2.gonorrhea.md#drug-treatment))
+  * 국제 지침 : CDC 2021은 500 ㎎ IM(체중 ≥150 ㎏이면 1 g IM), WHO 2024는 임신부를 포함하여 1 g IM 1회 <mark style="color:$info;">[국내 STI 2023; CDC 2021; WHO 2024]</mark>
 * azithromycin 1 g 경구 1회 <mark style="color:blue;">[지스로맥스](https://www.health.kr/drug/A11AGGGGA5794)</mark> - 비임신 성인 경부염 치료의 대안. doxycycline 복약순응도가 우려되는 경우 고려하되, 동반 직장 클라미디아 감염에서는 치료 효능이 낮을 수 있음. 임균 감염 치료를 대체하지 않음
 * 임균 확진 후 클라미디아가 배제되었다면 doxycycline을 일률적으로 병용하지 않음. 중증 cephalosporin 알레르기, 인두 임균 감염의 대체 치료 또는 치료 실패는 전문의와 협의
 * ✽트리악손 국내 제품정보의 임질 용법은 250 ㎎ IM 1회로 지침 용량과 다름. **현재 지침보다 낮은 250 ㎎을 허가 문구만 보고 선택하지 않으며**, 처방 시 지침 근거와 실제 품목의 허가·급여 기준을 구분해 확인
@@ -168,7 +170,7 @@ flowchart TD
 
 * Chlamydia 확진 또는 결과 전 치료가 필요한 경우 azithromycin 1 g 경구 1회 - 임신 중 권장 요법. doxycycline은 이 장의 임신부 처방에서 사용하지 않음
 * azithromycin 사용이 곤란하면 amoxicillin 500 ㎎ tid ×7일이 CDC 대안; 산과와 협의하고 국내 해당 품목의 허가·급여 확인
-* 임균 감염 확인 또는 강한 의심 시 ceftriaxone 500 ㎎ IM 1회(체중 ≥100 ㎏은 1 g). Chlamydia가 배제되지 않았다면 azithromycin 1 g 경구 1회도 함께 투여하고 산과 진료와 연계
+* 임균 감염 확인 또는 강한 의심 시 ceftriaxone 500 ㎎ IM/IV 1회(체중 ≥100 ㎏은 1 g IV 1회). Chlamydia가 배제되지 않았다면 azithromycin 1 g 경구 1회도 함께 투여하고 산과 진료와 연계
 * 임신 중 Chlamydia 감염이 확인된 경우 치료 완료 약 4주 후 NAAT로 test-of-cure 시행, 이후 3개월 후 재검. 재감염 위험이 지속되는 경우 임신 3분기에 재검
 
 ### <mark style="color:orange;">세균성 질증 동반</mark>
@@ -235,14 +237,14 @@ KCD-9 상병마스터 기준. 원인·침범 부위에 맞는 세분류를 선�
 > **처방례 2. 비임신 성인, 임균 동반 위험 높음 - 병용 요법**
 >
 > ```
-> 트리악손주사 500 ㎎/V  1V  IM 1회  (체중 ＜100 ㎏)
-> 체중 ≥100 ㎏이면 트리악손주사 500 ㎎/V  2V(총 1 g)  IM 1회
+> 트리악손주사 500 ㎎/V  1V  IM 또는 IV 1회  (체중 ＜100 ㎏)
+> 체중 ≥100 ㎏이면 트리악손주사 500 ㎎/V  2V(총 1 g)  IV 1회
 > 모노신정 100 ㎎/T  1T  bid × 7일
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">트리악손주사 500 ㎎</mark>](https://www.health.kr/drug/A11A2140A0160) · [<mark style="color:blue;">모노신정 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042)
 >
-> _✽증량 기준은 국내 학회 해설의 체중 100 ㎏을 적용함(CDC는 150 ㎏). WHO 2024는 체중 구분 없이 1 g IM 1회 권고. IM 가능한 바이알 제형을 사용하고 IV 전용 키트는 사용하지 않음; 리도카인으로 용해한 용액은 정맥 투여 금지. 국내 제품정보의 임질 250 ㎎ IM 용법과 차이가 있음. 임신 중에는 doxycycline을 사용하지 않고 임균·클라미디아 감염 상태에 따라 임신에 적합한 치료를 선택_
+> _✽Ceftriaxone 용량과 경로는 국내 지침 기준(CDC는 500 ㎎ IM, 체중 ≥150 ㎏이면 1 g IM; WHO는 1 g IM). IV 전용 키트는 IM으로 사용하지 않음; 리도카인으로 용해한 용액은 정맥 투여 금지. 국내 제품정보의 임질 250 ㎎ IM 용법과 차이가 있음. 임신 중에는 doxycycline을 사용하지 않고 임균·클라미디아 감염 상태에 따라 임신에 적합한 치료를 선택_
 
 > **처방례 3. 임신부 Chlamydia 감염 - Azithromycin**
 >
@@ -304,6 +306,7 @@ KCD-9 상병마스터 기준. 원인·침범 부위에 맞는 세분류를 선�
 ### <mark style="color:orange;">임상 근거</mark>
 
 * 질병관리청·대한요로생식기감염학회. 성매개감염 진료지침 2023. 임질·클라미디아·M. genitalium·트리코모나스 진단, 치료 및 추적. [지침 원문](https://stiguide.kr/wp-content/uploads/2023/04/Korean_STI_Guidelines_2023.pdf)
+* Yang HJ, et al. [2023 Korean Association of Urogenital Tract Infection and Inflammation guidelines for gonococcal infection](https://doi.org/10.4111/icu.20230265). Investig Clin Urol 2024;65(1):1-8.
 * CDC. Sexually Transmitted Infections Treatment Guidelines, 2021. [Urethritis and Cervicitis](https://www.cdc.gov/std/treatment-guidelines/urethritis-and-cervicitis.htm), [Gonococcal Infections Among Adolescents and Adults](https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm), [Chlamydial Infections](https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm).
 * CDC. Sexually Transmitted Infections Treatment Guidelines, 2021. [Mycoplasma genitalium](https://www.cdc.gov/std/treatment-guidelines/mycoplasmagenitalium.htm), [Trichomoniasis](https://www.cdc.gov/std/treatment-guidelines/trichomoniasis.htm), [Pelvic Inflammatory Disease](https://www.cdc.gov/std/treatment-guidelines/pid.htm).
 * BASHH. National guideline for the management of infection with Mycoplasma genitalium, 2025. 내성 기반 치료·fluoroquinolone 안전성·특수 상황. [지침 원문](https://www.bashh.org/_userfiles/pages/files/bashh_mgen_2025.pdf)
