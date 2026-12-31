@@ -326,19 +326,19 @@
 
 <mark style="color:cyan;">**6\~11세**</mark>
 
-<table data-search="false"><thead><tr><th>증상</th><th>상태(감별 질환)</th></tr></thead><tbody><tr><td><strong>재채기, 가려움, 코막힘, throat-clearing</strong></td><td>만성 상기도기침증후군</td></tr><tr><td><strong>증상이 갑자기 발생, 편측 쌕쌕거림</strong></td><td>이물 흡인</td></tr><tr><td><strong>재발성 감염, 가래 동반 기침</strong></td><td>기관지확장증, 지속성 세균성 기관지염, 선천면역이상</td></tr><tr><td><strong>재발성 감염, 가래 동반 기침, 부비동염</strong></td><td>원발성 섬모운동이상증, 선천면역이상</td></tr><tr><td><strong>심잡음</strong></td><td>선천심장병</td></tr><tr><td><strong>조산, 출생 때부터 증상</strong></td><td>기관지폐이형성증</td></tr><tr><td><strong>과도한 기침과 점액 생성, 위장관 증상</strong></td><td>낭성섬유증</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th>증상</th><th>상태(감별 질환)</th></tr></thead><tbody><tr><td>재채기, 가려움, 코막힘, throat-clearing</td><td>만성 상기도기침증후군</td></tr><tr><td>증상이 갑자기 발생, 편측 쌕쌕거림</td><td>이물 흡인</td></tr><tr><td>재발성 감염, 가래 동반 기침</td><td>기관지확장증, 지속성 세균성 기관지염, 선천면역이상</td></tr><tr><td>재발성 감염, 가래 동반 기침, 부비동염</td><td>원발성 섬모운동이상증, 선천면역이상</td></tr><tr><td>심잡음</td><td>선천심장병</td></tr><tr><td>조산, 출생 때부터 증상</td><td>기관지폐이형성증</td></tr><tr><td>과도한 기침과 점액 생성, 위장관 증상</td><td>낭성섬유증</td></tr></tbody></table>
 
 <mark style="color:cyan;">**12\~39세**</mark>
 
-<table data-search="false"><thead><tr><th>증상</th><th>상태(감별 질환)</th></tr></thead><tbody><tr><td><strong>재채기, 가려움, 코막힘, throat-clearing</strong></td><td>만성 상기도기침증후군</td></tr><tr><td><strong>연기·강한 냄새·음식으로 유발되는 기침·호흡곤란, stridor</strong></td><td>기침 과민성, GERD, 유발성 성문폐쇄</td></tr><tr><td><strong>어지럼, 감각 이상, 한숨</strong></td><td>과호흡·기능적 호흡장애</td></tr><tr><td><strong>재발성 감염, 가래 동반 기침</strong></td><td>기관지확장증, 지속성 세균성 기관지염</td></tr><tr><td><strong>과도한 기침과 점액 생성</strong></td><td>낭성섬유증</td></tr><tr><td><strong>심잡음</strong></td><td>심질환</td></tr><tr><td><strong>호흡곤란, 조기 폐기종 가족력</strong></td><td>알파1-항트립신 결핍증</td></tr><tr><td><strong>증상이 갑자기 발생</strong></td><td>이물 흡인</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th>증상</th><th>상태(감별 질환)</th></tr></thead><tbody><tr><td>재채기, 가려움, 코막힘, throat-clearing</td><td>만성 상기도기침증후군</td></tr><tr><td>연기·강한 냄새·음식으로 유발되는 기침·호흡곤란, stridor</td><td>기침 과민성, GERD, 유발성 성문폐쇄</td></tr><tr><td>어지럼, 감각 이상, 한숨</td><td>과호흡·기능적 호흡장애</td></tr><tr><td>재발성 감염, 가래 동반 기침</td><td>기관지확장증, 지속성 세균성 기관지염</td></tr><tr><td>과도한 기침과 점액 생성</td><td>낭성섬유증</td></tr><tr><td>심잡음</td><td>심질환</td></tr><tr><td>호흡곤란, 조기 폐기종 가족력</td><td>알파1-항트립신 결핍증</td></tr><tr><td>증상이 갑자기 발생</td><td>이물 흡인</td></tr></tbody></table>
 
 <mark style="color:cyan;">**≥40세**</mark>
 
-<table data-search="false"><thead><tr><th>증상</th><th>상태(감별 질환)</th></tr></thead><tbody><tr><td><strong>연기·강한 냄새·음식으로 유발되는 기침·호흡곤란, stridor</strong></td><td>기침 과민성, GERD, 유발성 성문폐쇄</td></tr><tr><td><strong>어지럼, 감각 이상, 한숨</strong></td><td>과호흡·기능적 호흡장애</td></tr><tr><td><strong>기침, 가래, 활동 시 호흡곤란, 흡연/유해물질 노출</strong></td><td>COPD</td></tr><tr><td><strong>재발성 감염, 가래 동반 기침</strong></td><td>기관지확장증, 지속성 세균성 기관지염</td></tr><tr><td><strong>활동 시 호흡곤란, 야간 증상, 발목 부종</strong></td><td>심부전</td></tr><tr><td><strong>ACE 억제제 복용력</strong></td><td>약물 유발성 기침</td></tr><tr><td><strong>활동 시 호흡곤란, 비생산성 기침, 곤봉지</strong></td><td>실질성 폐질환</td></tr><tr><td><strong>갑작스러운 호흡곤란, 흉통</strong></td><td>폐색전증</td></tr><tr><td><strong>기관지확장제에 반응 없는 호흡곤란</strong></td><td>중심기도 폐쇄</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th>증상</th><th>상태(감별 질환)</th></tr></thead><tbody><tr><td>연기·강한 냄새·음식으로 유발되는 기침·호흡곤란, stridor</td><td>기침 과민성, GERD, 유발성 성문폐쇄</td></tr><tr><td>어지럼, 감각 이상, 한숨</td><td>과호흡·기능적 호흡장애</td></tr><tr><td>기침, 가래, 활동 시 호흡곤란, 흡연/유해물질 노출</td><td>COPD</td></tr><tr><td>재발성 감염, 가래 동반 기침</td><td>기관지확장증, 지속성 세균성 기관지염</td></tr><tr><td>활동 시 호흡곤란, 야간 증상, 발목 부종</td><td>심부전</td></tr><tr><td>ACE 억제제 복용력</td><td>약물 유발성 기침</td></tr><tr><td>활동 시 호흡곤란, 비생산성 기침, 곤봉지</td><td>실질성 폐질환</td></tr><tr><td>갑작스러운 호흡곤란, 흉통</td><td>폐색전증</td></tr><tr><td>기관지확장제에 반응 없는 호흡곤란</td><td>중심기도 폐쇄</td></tr></tbody></table>
 
 <mark style="color:cyan;">**All ages**</mark>
 
-<table><thead><tr><th width="420">증상</th><th>상태(감별 질환)</th></tr></thead><tbody><tr><td><strong>만성 기침, 객혈, 호흡곤란, 피로, 발열, 야간 발한, 식욕 저하, 체중 감소, 때때로 편측 쌕쌕거림</strong></td><td>결핵</td></tr><tr><td><strong>발작적 기침, 때때로 stridor</strong></td><td>백일해</td></tr></tbody></table>
+<table><thead><tr><th width="420">증상</th><th>상태(감별 질환)</th></tr></thead><tbody><tr><td>만성 기침, 객혈, 호흡곤란, 피로, 발열, 야간 발한, 식욕 저하, 체중 감소, 때때로 편측 쌕쌕거림</td><td>결핵</td></tr><tr><td>발작적 기침, 때때로 stridor</td><td>백일해</td></tr></tbody></table>
 
 <p align="center"><em><mark style="color:$info;">Ref. GINA. Global strategy for asthma management and prevention. 2026. Box 1-3.</mark></em></p>
 
