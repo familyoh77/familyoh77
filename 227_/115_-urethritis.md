@@ -65,7 +65,7 @@
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
 * 파트너가 치료를 받지 않음  `재감염`
-* 골반·회음부·사정 관련 통증이 3개월 이상 지속  `만성 전립선염/만성 골반통 증후군`
+* 골반·회음부·사정 관련 통증이 3개월 이상 지속  `만성 전립선염/만성 골반통증증후군`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -95,7 +95,7 @@
 
 ### <mark style="color:orange;">감별</mark>
 
-<table data-search="false"><thead><tr><th width="200">질환</th><th>감별점</th></tr></thead><tbody><tr><td><strong>방광염</strong></td><td>빈뇨, 절박뇨, 치골상부 통증이 두드러짐. 소변검사와 요배양으로 확인하며, STI 위험이 있으면 NAAT도 시행</td></tr><tr><td><strong>급성 세균성 전립선염</strong></td><td>발열, 회음부 통증, 배뇨 곤란. 전립선 마사지는 금기</td></tr><tr><td><strong>만성 전립선염/만성 골반통 증후군</strong></td><td>골반·회음부·사정 관련 통증이 3개월 이상 지속. 감염의 근거 없이 항생제를 반복하지 않음</td></tr><tr><td><strong>귀두염</strong></td><td>귀두와 포피의 발적, 가려움이 주된 증상</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="200">질환</th><th>감별점</th></tr></thead><tbody><tr><td><strong>방광염</strong></td><td>빈뇨, 절박뇨, 치골상부 통증이 두드러짐. 소변검사와 요배양으로 확인하며, STI 위험이 있으면 NAAT도 시행</td></tr><tr><td><strong>급성 세균성 전립선염</strong></td><td>발열, 회음부 통증, 배뇨 곤란. 전립선 마사지는 금기</td></tr><tr><td><strong>만성 전립선염/만성 골반통증증후군</strong></td><td>골반·회음부·사정 관련 통증이 3개월 이상 지속. 감염의 근거 없이 항생제를 반복하지 않음</td></tr><tr><td><strong>귀두염</strong></td><td>귀두와 포피의 발적, 가려움이 주된 증상</td></tr></tbody></table>
 
 ### <mark style="color:orange;">여성에서 배뇨통이 지속될 때</mark>
 

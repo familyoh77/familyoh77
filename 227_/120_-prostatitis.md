@@ -314,9 +314,9 @@ flowchart TD
 
 #### <mark style="color:$primary;">STI가 의심될 때 추가하는 치료</mark>
 
-* STI 노출력, 요도 분비물 또는 NAAT 양성이면 전립선염 치료에 다음을 추가
-  * 임질 : ceftriaxone 1회. 체중 ＜100 ㎏은 500 ㎎ IM 또는 IV, ≥100 ㎏은 1 g IV (☞ [임질](115_-2.gonorrhea.md#drug-treatment)). ceftriaxone 2 g q24h로 치료 중이면 추가하지 않음
-  * 클라미디아 : doxycycline 100 ㎎ bid ×7일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark> (☞ [클라미디아감염증](115_-4.chlamydia.md#drug-treatment))
+* STI 노출력, 요도 분비물 또는 NAAT 양성이면 전립선염 치료에 다음을 추가. NAAT 검체는 투여 전에 채취
+  * 임질 : ceftriaxone 1회. 체중 ＜100 ㎏은 500 ㎎ IM 또는 IV, ≥100 ㎏은 1 g IV (투여 방법과 처방례 ☞ [임질](115_-2.gonorrhea.md#drug-treatment)). ceftriaxone 2 g q24h로 치료 중이면 추가하지 않음
+  * 클라미디아(확인되었거나 배제되지 않음) : doxycycline 100 ㎎ bid ×7일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark> (☞ [클라미디아감염증](115_-4.chlamydia.md#drug-treatment))
 * 위 용법은 요도 감염의 치료이므로 이것만으로 전립선염 치료를 끝내지 않음. 임균이나 클라미디아가 전립선염의 원인균이면 비뇨의학과·감염내과와 기간을 상의
 * 매독, HIV 검사와 성 파트너 치료를 함께 시행 (☞ [성매개감염병](115_-1.STI.md))
 
@@ -438,18 +438,7 @@ flowchart TD
 >
 > _✽48시간 내에 호전이 시작되는지 확인하고, 14일째 재평가하여 종료하거나 2주를 더 투여. 정주 항생제를 먼저 투여했으면 그 기간을 포함하여 계산. 건염·건파열 병력, 뇌전증, tizanidine·ketoprofen·domperidone 병용이 없음을 확인_
 
-> **처방례 2. 급성 세균성 전립선염에 임질·클라미디아 감염이 의심되어 추가하는 처방**
->
-> ```
-> 트리악손주사 500 ㎎/V  1V  IM 또는 IV 1회  (체중 ≥100 ㎏이면 2V  IV 1회)
-> 모노신정 100 ㎎/T  1T  bid × 7일
-> ```
->
-> 약제 정보: [<mark style="color:blue;">트리악손주사 500 ㎎</mark>](https://www.health.kr/drug/A11A2140A0160) · [<mark style="color:blue;">모노신정 100 ㎎</mark>](https://www.health.kr/drug/A11A1590B0042)
->
-> _✽전립선염 항생제에 **추가하는 처방**이며 이것만으로 치료를 끝내지 않음. 첫소변 NAAT를 먼저 채취하고 클라미디아가 배제되면 모노신정은 생략. IM용 lidocaine 희석액은 정맥으로 투여하지 않음. 매독·HIV 검사와 성 파트너 치료를 함께 시행_
-
-> **처방례 3. 만성 세균성 전립선염, levofloxacin 감수성이 확인된 경우**
+> **처방례 2. 만성 세균성 전립선염, levofloxacin 감수성이 확인된 경우**
 >
 > ```
 > 크라비트정 500 ㎎/T  1T  qd × 28일
@@ -460,7 +449,7 @@ flowchart TD
 >
 > _✽28일째 재평가하여 필요하면 6주까지 연장. CrCl ≤80 ㎖/min이면 크라비트를 감량. 부루펜은 통증이 있을 때만 단기간 복용하며, 위장관 궤양·출혈, 천식 또는 그 병력, 심한 신·간·심장기능 장애에는 금기. 재발하면 배양을 다시 시행하고 비뇨의학과 의뢰_
 
-> **처방례 4. CP/CPPS, 배뇨 증상이 우세한 경우**
+> **처방례 3. CP/CPPS, 배뇨 증상이 우세한 경우**
 >
 > ```
 > 하루날디정 0.2 ㎎/T  1T  qd × 4주  식후
@@ -470,7 +459,7 @@ flowchart TD
 >
 > _✽허가 외 사용. 기립성 저혈압이 없음을 확인. 효과가 부족하고 어지럼이 없으면 2T(0.4 ㎎)로 증량하고, 4\~6주 후 효과가 없으면 다른 치료로 전환_
 
-> **처방례 5. CP/CPPS, 신경병증성 통증 소견이 있는 경우**
+> **처방례 4. CP/CPPS, 신경병증성 통증 소견이 있는 경우**
 >
 > ```
 > 리리카캡슐 75 ㎎/C  1C  bid × 4주
