@@ -18,7 +18,7 @@
 #### <mark style="color:$primary;">감염성 원인</mark>
 
 * Chlamydia trachomatis, Neisseria gonorrhoeae, Trichomonas vaginalis
-* 세균성 질증·질내균총 이상이 동반되거나 경부염 소견과 관련될 수 있음 (☞ [외음질염](122_-vulvovaginal-infections.md))
+* 세균성 질증·질내균총 이상이 동반되거나 경부염 소견과 관련될 수 있음 (☞ [음문질 감염증](122_-vulvovaginal-infections.md))
 * Herpes simplex virus (특히 초발 HSV-2) - 수포·궤양성 병변 동반 시 고려
 * Mycoplasma genitalium - 지속·재발성 자궁경부염에서 고려되는 원인균. 모든 경부염 환자에게 일률적으로 검사하지는 않으며, 지속 증상이 있고 재노출·복약불이행 등이 배제된 경우 NAAT를 고려
 * 특히 STI 위험이 낮은 여성에서는 상당수에서 특정 병원체가 확인되지 않음
@@ -70,7 +70,7 @@
 
 * C. trachomatis, N. gonorrhoeae 검사 : NAAT 우선. 여성은 질 면봉 검체(자가 채취 또는 의료진 채취)가 선호되며, 자궁경부 검체 또는 첫 부분 소변(first-catch urine)도 가능. 가능하면 항생제 투여 전 채취하되 필요한 치료를 지연하지 않음\
   ✽국내 의료기관별 NAAT 접근성에 차이가 있을 수 있어, 가능한 경우 시행하고 여건상 어려운 경우 임상적 위험도에 따라 경험적 치료를 고려
-* 세균성 질증, trichomoniasis 평가 (☞ [외음질염](122_-vulvovaginal-infections.md))\
+* 세균성 질증, trichomoniasis 평가 (☞ [음문질 감염증](122_-vulvovaginal-infections.md))\
   ✽Trichomonas는 wet mount의 민감도가 낮으므로(약 50%), 의심 증상이 있으면서 wet mount가 음성이면 NAAT 또는 배양 등 추가검사를 시행
 * 생식기 궤양 등 HSV 감염을 시사하는 병변이 있는 경우 병변 PCR 등으로 평가; 자궁경부염 소견만으로 HSV 검사를 routine하게 시행할 근거는 부족
 * 자궁경부염이 의심되는 환자에서 HIV 및 매독 검사 시행
@@ -175,7 +175,7 @@ flowchart TD
 
 ### <mark style="color:orange;">세균성 질증 동반</mark>
 
-* 세균성 질증이 확인되면 해당 요법으로 치료(☞ [외음질염](122_-vulvovaginal-infections.md)). 모든 경부염에 metronidazole을 일률적으로 추가하지 않으며, PID 동반 시에는 PID 요법 적용
+* 세균성 질증이 확인되면 해당 요법으로 치료(☞ [음문질 감염증](122_-vulvovaginal-infections.md)). 모든 경부염에 metronidazole을 일률적으로 추가하지 않으며, PID 동반 시에는 PID 요법 적용
 
 ### <mark style="color:orange;">Trichomonas 동반</mark>
 
