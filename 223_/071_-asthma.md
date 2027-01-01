@@ -445,7 +445,7 @@ class ResultAsthma2 followup
 ### <mark style="color:orange;">치료 목표 및 관리 원칙</mark>
 
 * 목표 : 증상 조절, 비가역적 기류 제한/악화/사망 등 천식 관련 위험 최소화
-* <mark style="background-color:red;">치료 구성 :</mark> 위험인자 관리, 약물 치료, 알레르겐 면역요법, 환경 관리, 환자 교육
+* 치료 구성 : 환자 교육, 위험인자 관리 및 예방, 약물 치료
 
 #### <mark style="color:$primary;">천식 관리 주기</mark>
 
@@ -1097,7 +1097,7 @@ flowchart TD
   * 저용량 ICS-formoterol은 1회 사용 후 수 분 동안 호전되지 않으면 추가 흡입할 수 있고, SABA는 별도의 행동계획에 따른 용량·간격을 적용
 * <mark style="background-color:red;">즉시 119/응급 진료 :</mark> 말하기 힘든 호흡곤란, 의식 변화, 청색증, 빠른 악화, <mark style="background-color:red;">완화제를 반복해도 호전이 없는 경우</mark>
   * 반복 흡입 횟수를 채우기 위해 이송을 지연하지 않음
-* <mark style="background-color:red;">당일 진료 : 24시간 사용 횟수가 제품별 당일 진료 기준을 초과한 경우 (☞ </mark>[AIR/MART 실제 용법](071_-asthma.md#air-mart)<mark style="background-color:red;">)</mark>
+* <mark style="background-color:red;">당일 진료 : 24시간 사용 횟수가 제품별 당일 진료 기준을 초과한 경우 (☞</mark> [AIR/MART 실제 용법](071_-asthma.md#air-mart)<mark style="background-color:red;">)</mark>
 * 경미한 증상 증가라도 2\~3일 지속되면 치료를 재평가하되, 빠르게 악화하면 기다리지 않음
 
 #### <mark style="color:$primary;">평가</mark>
@@ -1259,7 +1259,7 @@ flowchart TD
 
 ### <mark style="color:orange;">천식 악화 시 자가 관리 방법</mark>
 
-<table data-search="false"><thead><tr><th width="230"><mark style="background-color:red;">평소 치료</mark></th><th><mark style="background-color:red;">악화 시 단기(1~4주) 조정 방법</mark></th></tr></thead><tbody><tr><td colspan="2"><strong>평소 사용 완화제 증량</strong></td></tr><tr><td>저용량 ICS-FMT¹⁾</td><td><mark style="background-color:red;">저용량 ICS-FMT의 사용 빈도를 늘림</mark>; 12세 이상 심비코트 터부헬러 160/4.5는 유지+완화 총 8회/일 이상(라피헬러 80/2.25는 16회 이상) 필요하면 재평가; 24시간에 각각 12회/24회 초과 필요 시 당일 진료; 반응 부족·급속 악화 시 즉시 응급 진료</td></tr><tr><td>SABA</td><td>서면 행동계획에 따라 필요시 사용; pMDI는 스페이서 사용. 반복 투여에도 반응이 부족하거나 빠르게 악화하면 즉시 응급 진료</td></tr><tr><td>ICS-SABA</td><td>필요시 ICS-SABA 사용 빈도 늘림²⁾</td></tr><tr><td colspan="2"><strong>평소의 유지 치료를 늘림</strong></td></tr><tr><td>유지-완화 ICS-FMT¹⁾</td><td>기존 ICS-FMT 용량을 유지하고, 필요시 완화용 ICS-FMT 용량을 늘림¹⁾</td></tr><tr><td>유지 ICS + 완화 SABA</td><td>성인에서 ICS 4배 증량 고려(1~2주)</td></tr><tr><td>유지 ICS-FMT<br>+ 완화 SABA¹⁾</td><td>성인에서 ICS 성분의 단기 증량 고려. 복합 흡입제 전체를 기계적으로 4배 늘려 LABA가 과량이 되지 않도록 제품별 허가 최대량을 확인하고, 필요시 별도 ICS 추가 등을 처방</td></tr><tr><td><p>유지 ICS + 다른 LABA</p><p>+ 완화 SABA</p></td><td>가능한 경우 ICS + 다른 LABA 고용량 제형으로 단계 높임. 성인에서는 별도의 ICS를 추가하여 ICS 용량 4배 증량 고려</td></tr><tr><td colspan="2"><strong>경구 스테로이드 추가 및 진료</strong></td></tr><tr><td><p>경구 스테로이드</p><p>(prednisone 또는 prednisolone)</p></td><td>심한 악화(예: PEF 또는 FEV₁ 개인 최고치 또는 예측치의 ＜60%) 또는 2~3일간 치료에 반응이 없는 경우 OCS 추가; 아침 복용 권장. 성인·청소년(≥12세): prednisolone 40~50 ㎎/일, 보통 5~7일간; 2주 미만 처방 시 tapering 불필요</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th>평소 치료</th><th>악화 시 단기(1~4주) 조정 방법</th></tr></thead><tbody><tr><td colspan="2"><strong>평소 사용 완화제 증량</strong></td></tr><tr><td>저용량 ICS-FMT¹⁾</td><td><mark style="background-color:red;">저용량 ICS-FMT의 사용 빈도를 늘림</mark>; 12세 이상 심비코트 터부헬러 160/4.5는 유지+완화 총 8회/일 이상(라피헬러 80/2.25는 16회 이상) 필요하면 재평가; 24시간에 각각 12회/24회 초과 필요 시 당일 진료; 반응 부족·급속 악화 시 즉시 응급 진료</td></tr><tr><td>SABA</td><td>서면 행동계획에 따라 필요시 사용; pMDI는 스페이서 사용. 반복 투여에도 반응이 부족하거나 빠르게 악화하면 즉시 응급 진료</td></tr><tr><td>ICS-SABA</td><td>필요시 ICS-SABA 사용 빈도 늘림²⁾</td></tr><tr><td colspan="2"><strong>평소의 유지 치료를 늘림</strong></td></tr><tr><td>유지-완화 ICS-FMT¹⁾</td><td>기존 ICS-FMT 용량을 유지하고, 필요시 완화용 ICS-FMT 용량을 늘림¹⁾</td></tr><tr><td>유지 ICS + 완화 SABA</td><td>성인에서 ICS 4배 증량 고려(1~2주)</td></tr><tr><td>유지 ICS-FMT<br>+ 완화 SABA¹⁾</td><td>성인에서 ICS 성분의 단기 증량 고려. 복합 흡입제 전체를 기계적으로 4배 늘려 LABA가 과량이 되지 않도록 제품별 허가 최대량을 확인하고, 필요시 별도 ICS 추가 등을 처방</td></tr><tr><td><p>유지 ICS + 다른 LABA</p><p>+ 완화 SABA</p></td><td>가능한 경우 ICS + 다른 LABA 고용량 제형으로 단계 높임. 성인에서는 별도의 ICS를 추가하여 ICS 용량 4배 증량 고려</td></tr><tr><td colspan="2"><strong>경구 스테로이드 추가 및 진료</strong></td></tr><tr><td><p>경구 스테로이드</p><p>(prednisone 또는 prednisolone)</p></td><td>심한 악화(예: PEF 또는 FEV₁ 개인 최고치 또는 예측치의 ＜60%) 또는 2~3일간 치료에 반응이 없는 경우 OCS 추가; 아침 복용 권장. 성인·청소년(≥12세): prednisolone 40~50 ㎎/일, 보통 5~7일간; 2주 미만 처방 시 tapering 불필요</td></tr></tbody></table>
 
 > _¹⁾ICS-FMT = ICS-formoterol; 증상 완화용(AIR-only) 또는 유지 및 완화요법(MART)의 일부로 사용_\
 > _&#xB2;⁾budesonide-salbutamol 100/100 ㎍(전달 용량 80/90 ㎍) 2회 흡입. 24시간 6회 투여(총 12 inhalations)를 초과해 필요하면 당일 의료기관에 연락_
@@ -1319,7 +1319,7 @@ flowchart TD
 
 > _BD = bronchodilator(기관지확장제). 2\~3개월 후 재검토; 반응 부적절하면 의뢰_
 
-<p align="center"><em><mark style="color:$info;">Ref. GINA. Global strategy for asthma management and prevention. 2026. Box 7-2;</mark></em> <br><em><mark style="color:$info;">GOLD. 2027 Report. Figures 3.8~3.10.</mark></em></p>
+<p align="center"><em><mark style="color:$info;">Ref. GINA. Global strategy for asthma management and prevention. 2026. Box 7-2;</mark></em><br><em><mark style="color:$info;">GOLD. 2027 Report. Figures 3.8~3.10.</mark></em></p>
 
 ### <mark style="color:orange;">천식과 COPD에서의 spirometry 특징</mark>
 
@@ -1347,8 +1347,10 @@ flowchart TD
   * 성인에서 새로 발병한 천식은 모든 사례에서 직업 노출 여부를 확인
 * 최초 노출 수 주\~수년 후 발생; 직장에서 악화, 휴가 시 호전
 * 보통 직업성 비염이 직업성 천식에 앞서 발생
-* 가능한 한 빨리 노출 제거, 약물 치료(일반 천식과 동일)
-* 근무일과 휴무일의 연속 PEF 측정으로 객관적으로 확인; <mark style="background-color:red;">특이 항원 기관지유발검사</mark> 등은 의뢰
+* 진단 : 근무일과 휴무일의 PEF를 연속 측정하여 비교하면 진단에 도움이 됨
+* 의뢰 : 직업성 천식이 의심되면 확진을 위해 의뢰 (특이 항원 기관지유발검사 등)
+  * 진단 결과가 직업 변경과 보상 문제로 이어질 수 있어 객관적 확인이 중요
+* 치료 : 가능한 한 빨리 노출 제거, 약물 치료(일반 천식과 동일)
 
 ### <mark style="color:orange;">운동 유발 기관지수축 (Exercise-induced Bronchoconstriction, EIB)</mark>
 
@@ -1405,7 +1407,7 @@ flowchart TD
 #### <mark style="color:$primary;">치료</mark>
 
 * 일반적인 경우와 같음; 다만 고령자의 특성, 기저 질환, 복용 약물 고려
-* <mark style="background-color:red;">β-차단제(점안제 포함) 사용 여부를 확인하고 적응증과 호흡기 부작용을 재평가 (☞ 「약물 주의」)</mark>
+* <mark style="background-color:red;">β-차단제(점안제 포함) 사용 여부를 확인하고 적응증과 호흡기 부작용을 재평가 (☞ 비-약물치료-약물 주의)</mark>
 * β₂-작용제와 digoxin 병용 시 저칼륨혈증·부정맥 위험에 주의
   * MAO 억제제·삼환계 항우울제 등은 심혈관 작용을 증강할 수 있으므로 성분별 상호작용 확인
 
