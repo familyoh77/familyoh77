@@ -724,7 +724,7 @@ flowchart LR
 * 수치가 낮게 나오면 : OCS가 호산구와 FeNO를 낮출 수 있으므로 한 번의 결과로 비-T2 천식으로 판단하지 않음. OCS 투여 전 또는 종료 1\~2주 후에 다시 검사(최대 3회)
 * 혈중 호산구 ≥1,500/㎕ : EGPA 등 천식 외 원인을 평가하기 위해 의뢰. 기생충 노출 위험이 있으면 Strongyloides 등의 감염도 확인
 
-#### <mark style="color:$primary;">생물학적 제제 (Step 5)</mark>
+#### <mark style="color:$primary;">생물학적 제제 (Step 5)</mark> <a href="#biologics" id="biologics"></a>
 
 * 관련 전문의가 시작하는 치료로, 일차진료에서는 대상 환자를 찾아 의뢰하고 시작 후 유지치료를 함께 관리
 * 의뢰 대상 : 흡입 기술, 순응도, 동반 질환을 교정하고 Step 4 치료를 3\~6개월 시행해도 조절되지 않는 환자, 악화가 반복되거나 유지 OCS가 필요한 환자
@@ -747,7 +747,7 @@ flowchart LR
 * <mark style="color:red;">AIR-only</mark> : 유지 흡입제 없이 저용량 ICS-formoterol을 증상이 있을 때만 사용하는 요법(Step 1\~2)
   * SABA 단독 치료보다 중증 악화가 적고, 매일 저용량 ICS 치료보다 응급실 방문·입원이 적음 <mark style="color:$info;">\[GINA 2026]</mark>
 * <mark style="color:red;">MART</mark> : 같은 ICS-formoterol 흡입기를 매일 유지제로 쓰면서 증상이 있을 때도 사용하는 요법(Step 3\~5)
-* 종류 : 근거가 확립된 지정 제형은 budesonide-formoterol 및 beclomethasone-formoterol임
+* 종류 : budesonide-formoterol(AIR-only, MART), beclomethasone-formoterol(MART)
   * fluticasone-formoterol은 MART/AIR로 사용하지 않음
 
 {% hint style="info" %}
@@ -775,13 +775,14 @@ flowchart LR
 * SABA는 기관지만 확장하고 기도 염증(airway inflammation)을 해결하지 못함
 * SABA 단독 사용은 심한 악화를 예방할 수 없으며, 규칙적·빈번한 사용이 악화 위험을 증가시킴
   * 증상 완화 중에도 염증이 지속되어 악화 위험이 유지됨 → ICS 병용이 필수
+* fenoterol은 저칼륨혈증·심혈관 부작용 및 천식 사망 위험과 관련되어 권고하지 않음
 
 **부작용**
 
 * 떨림, 빈맥 : 초기에 발생하며 빠르게 적응됨
 * 고용량에서 저칼륨혈증, 부정맥, 젖산산증과 그에 따른 과호흡 발생 가능 (☞ 급성 악화의 SABA 과다 투여 주의)
 
-<table><thead><tr><th width="123">성분명</th><th width="391">흡입제</th><th width="141">네뷸라이저용 액</th><th width="77">작용 (hr)</th></tr></thead><tbody><tr><td><strong>salbutamol</strong></td><td>1~2 puffs prn, 100 ㎍/puff 자가 사용은 24시간 총 8 puffs 이내; 의료진 감독하 급성 악화 초기 용량은 별도 <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB1232"><mark style="color:blue;">벤토린 에보할러</mark></a><mark style="color:blue;">]</mark></td><td>2.5 ㎎/2.5 ㎖/A<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB1231"><mark style="color:blue;">벤토린 네뷸</mark></a><mark style="color:blue;">]</mark></td><td>4~6</td></tr></tbody></table>
+<table><thead><tr><th width="123">성분명</th><th width="391">흡입제</th><th width="141">네뷸라이저용 액</th><th width="77">작용 (hr)</th></tr></thead><tbody><tr><td><strong>salbutamol</strong></td><td>1~2 puffs prn, 100 ㎍/puff<br>자가 사용은 24시간 총 8 puffs 이내; 의료진 감독하 급성 악화 초기 용량은 별도<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB1232"><mark style="color:blue;">벤토린 에보할러</mark></a><mark style="color:blue;">]</mark></td><td>2.5 ㎎/2.5 ㎖/A<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB1231"><mark style="color:blue;">벤토린 네뷸</mark></a><mark style="color:blue;">]</mark></td><td>4~6</td></tr></tbody></table>
 
 #### <mark style="color:$primary;">속효성 항콜린제 (Short-acting anticholinergics)</mark>
 
@@ -801,23 +802,19 @@ flowchart LR
   * 투여 4\~6시간 후 효과
 * 적용 : 중등증\~중증 급성 악화에 단기 사용
   * 유지 OCS는 전문가 평가 후 다른 치료에도 조절되지 않는 중증 천식에서 최후 수단으로만 고려
-* 전신 스테로이드 사용 중에도 ICS는 계속 사용함
-* 성인에서 평생 4\~5회의 OCS 단기 투여만으로도 골다공증·골절·당뇨병·심부전·백내장 등 장기 부작용 위험이 용량 의존적으로 증가 → 악화 후 치료 최적화로 반복 투여를 줄임 <mark style="color:$info;">\[GINA 2026]</mark>
-* 부작용
-  * 단기 사용 : 당 대사 이상, 혈압 상승, 식욕 증가, 체액 저류, 감정 변화, 불면, 소화성 궤양; 성인에서 패혈증·혈전색전증 위험 증가
-  * 장기 사용 : 고혈압, 당뇨병, HPA axis 억제, 백내장, 녹내장, 골다공증 (✽3개월 이상 사용 시 골다공증 예방 조치 필요)
 * prednisolone : 성인·청소년(≥12세) 40\~50 ㎎/d × 5\~7d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">소론도</mark>](https://www.health.kr/drug/A11A4290B0015)<mark style="color:blue;">]</mark>; 2주 미만 사용은 일반적으로 tapering 불필요
 * 주사제 : 경구 투여는 정맥 투여와 효과가 유사하므로, 가능한 한 경구를 우선함
   * 정맥 투여 적응증 : 심한 호흡곤란으로 삼키기 어렵거나 구토로 경구 투여가 곤란한 경우, 비침습적 환기 또는 기관삽관이 필요한 경우
   * 용량 : hydrocortisone 총 200 ㎎/d IV 분할 투여(예: 50 ㎎ q6h)
   * 경구 투여가 가능해지면 prednisolone으로 전환하며, 주사·경구 투여 기간을 합하여 보통 5\~7일간 치료
   * 근육주사는 경구 투여보다 우월하다는 근거가 없어 일상적으로 권고하지 않음
+* 전신 스테로이드 사용 중에도 ICS는 계속 사용함
+* 부작용
+  * 단기 사용 : 당 대사 이상, 혈압 상승, 식욕 증가, 체액 저류, 감정 변화, 불면, 소화성 궤양; 성인에서 패혈증·혈전색전증 위험 증가
+  * 장기 사용 : 고혈압, 당뇨병, HPA axis 억제, 백내장, 녹내장, 골다공증 (✽3개월 이상 사용 시 골다공증 예방 조치 필요)
+* 성인에서 평생 4\~5회의 OCS 단기 투여만으로도 골다공증·골절·당뇨병·심부전·백내장 등 장기 부작용 위험이 용량 의존적으로 증가 → 악화 후 치료 최적화로 반복 투여를 줄임 <mark style="color:$info;">\[GINA 2026]</mark>
 
 ### <mark style="color:orange;">권고하지 않거나 사용이 제한되는 약제</mark>
-
-{% hint style="danger" %}
-경구 SABA·경구 LABA와 theophylline은 흡입치료보다 효과가 낮고 전신 부작용 위험이 커 GINA에서 권고하지 않음. fenoterol은 저칼륨혈증·심혈관 부작용 및 천식 사망 위험과 관련되어 권고하지 않음
-{% endhint %}
 
 #### <mark style="color:$primary;">크로몰린제 (Chromone)</mark>
 
@@ -838,14 +835,14 @@ flowchart LR
 #### <mark style="color:$primary;">전신 β-작용제</mark>
 
 * 경구·경피 β-작용제는 흡입제보다 효과가 낮고 전신 부작용이 많아 권고하지 않음
-* 소아에 흔히 쓰이는 tulobuterol 경피 패취 <mark style="color:blue;">\[호쿠날린패취</mark> [0.5 ㎎](https://www.health.kr/drug/A11AOOOOO0704), [<mark style="color:blue;">2 ㎎</mark>](https://www.health.kr/drug/A11APPPPP2658)<mark style="color:blue;">]</mark>와 경구 procaterol <mark style="color:blue;">\[메프친</mark> [25 ㎍](https://www.health.kr/drug/A11A4270A0004), [<mark style="color:blue;">50 ㎍</mark>](https://www.health.kr/drug/A11A4270A0003) <mark style="color:blue;">]</mark>도 같은 이유로 천식 유지·완화 치료로 권하지 않음
+* 소아에 흔히 쓰이는 tulobuterol 경피 패취 <mark style="color:blue;">\[호쿠날린패취</mark> [0.5 ㎎](https://www.health.kr/drug/A11AOOOOO0704), [2 ㎎](https://www.health.kr/drug/A11APPPPP2658)<mark style="color:blue;">]</mark>와 경구 procaterol <mark style="color:blue;">\[메프친</mark> [25 ㎍](https://www.health.kr/drug/A11A4270A0004), [50 ㎍](https://www.health.kr/drug/A11A4270A0003)<mark style="color:blue;">]</mark>도 같은 이유로 천식 유지·완화 치료로 권하지 않음
 * 흡입제를 사용할 수 없어 예외적으로 쓰더라도 ICS를 반드시 병용
 
 ## <mark style="color:green;">단계별 치료법</mark>
 
 ### <mark style="color:orange;">천식 치료 약물 선택 원칙</mark>
 
-* 모든 천식 환자는 가능한 한 진단 초기부터 ICS 함유 치료를 받아야 함
+* 모든 천식 환자는 가능한 한 진단 초기부터 ICS 포함 치료를 받아야 함
 * 대부분 저용량 ICS로 관리됨
 * SABA 단독 치료는 권고하지 않음 - 심한 악화 예방 불가, 빈번한 사용이 악화 위험 증가
 * 완화제로 SABA보다 ICS-formoterol을 우선 권고
@@ -871,32 +868,62 @@ flowchart LR
 
 * 정의 : formoterol을 포함한 ICS 복합제 하나를 유지와 완화에 함께 사용하는 요법(Track 1의 Step 3\~5)
 * 장점 : SABA를 완화제로 쓰는 치료보다 중증 악화와 경구 스테로이드 단기 투여가 적음. 흡입기를 하나만 쓰므로 사용이 단순함
-* 적용 약제 : budesonide-formoterol <mark style="color:blue;">\[심비코트],</mark> beclomethasone-formoterol <mark style="color:blue;">\[포스터]</mark> - 사용 가능한 함량은 ☞ 아래AIR/MART 실제 용법
+* 적용 약제 : budesonide-formoterol <mark style="color:blue;">\[심비코트]</mark>, beclomethasone-formoterol <mark style="color:blue;">\[포스터]</mark> - 사용 가능한 함량은 ☞ [AIR/MART 실제 용법](071_-asthma.md#air-mart)
 
 #### <mark style="color:$primary;">Step별 Track 1 / Track 2 약물 흐름</mark>
 
-<table><thead><tr><th width="71">Step</th><th width="190">임상 상황(초기 치료 선택 기준)</th><th>Track 1(선호) 완화제: 저용량 ICS-formoterol</th><th>Track 2(대체) 완화제: ICS-SABA 또는 SABA</th></tr></thead><tbody><tr><td><strong>1~2</strong></td><td>증상이 드물거나 주 3~5일 미만이며 폐 기능이 정상 또는 경도 저하</td><td>필요시 저용량 ICS-formoterol(AIR-only; 유지 없음)<br><mark style="color:blue;">[심비코트 터부헬러 160/4.5]</mark> 1 puff prn<br>또는 <mark style="color:blue;">[심비코트 라피헬러 80/2.25]</mark> 2 puffs prn</td><td>•필요시 저용량 ICS-SABA 또는 SABA 사용 때마다 즉시 저용량 ICS 흡입<br>•Step 2에서는 매일 저용량 ICS + 완화제 가능<br><mark style="color:blue;">[풀미코트]</mark> 200 ㎍ bid + <mark style="color:blue;">[벤토린]</mark> prn</td></tr><tr><td><strong>3</strong></td><td>대부분의 날(예: 주 ≥4일) 증상, 주 ≥1회 야간 각성 또는 폐 기능 저하</td><td>저용량 ICS-formoterol 유지 + 동일 흡입기 prn(MART)<br><mark style="color:blue;">[심비코트 터부헬러 160/4.5]</mark> 1 puff bid + prn</td><td>•저용량 ICS-LABA 유지 + ICS-SABA 또는 SABA prn<br>•저용량 ICS + LTRA 또는 중간용량 ICS는 덜 효과적인 대안<br><mark style="color:blue;">[렐바 엘립타 100/25]</mark> qd + <mark style="color:blue;">[벤토린]</mark> prn</td></tr><tr><td><strong>4</strong></td><td>매일 증상·주 ≥1회 야간 각성과 폐 기능 저하 또는 최근 악화; 또는 Step 3에도 조절 불량</td><td>중간용량 ICS-formoterol MART<br><mark style="color:blue;">[심비코트 터부헬러 160/4.5]</mark> 2 puffs bid + 1 puff prn</td><td>•중간용량 ICS-LABA 유지 + ICS-SABA 또는 SABA prn<br>•필요시 LAMA 또는 LTRA 추가</td></tr><tr><td><strong>5</strong></td><td>최적화된 Step 4에도 조절 불량</td><td colspan="2">전문가 의뢰, 표현형 평가, LAMA·azithromycin 또는 생물학적 제제 추가; 유지 OCS는 최후 수단 (☞ Step 4~5 추가 고려 사항)</td></tr></tbody></table>
+<table><thead><tr><th width="71">Step</th><th width="190">임상 상황(초기 치료 선택 기준)</th><th>Track 1(선호) 완화제: 저용량 ICS-formoterol</th><th>Track 2(대체) 완화제: ICS-SABA 또는 SABA</th></tr></thead><tbody><tr><td><strong>1~2</strong></td><td>증상이 드물거나 주 3~5일 미만이며 폐 기능이 정상 또는 경도 저하</td><td>필요시 저용량 ICS-formoterol(AIR-only; 유지 없음)<br><mark style="color:blue;">[심비코트 터부헬러 160/4.5]</mark> 1 puff prn<br>또는 <mark style="color:blue;">[심비코트 라피헬러 80/2.25]</mark> 2 puffs prn</td><td>•Step 1: SABA 사용 때마다 즉시 저용량 ICS 흡입(또는 ICS-SABA)<br>•Step 2: 매일 저용량 ICS + 필요시 SABA(또는 ICS-SABA)<br><mark style="color:blue;">[풀미코트]</mark> 200 ㎍ bid + <mark style="color:blue;">[벤토린]</mark> prn</td></tr><tr><td><strong>3</strong></td><td>대부분의 날(예: 주 ≥4일) 증상, 주 ≥1회 야간 각성 또는 폐 기능 저하</td><td>저용량 ICS-formoterol 유지 + 동일 흡입기 prn(MART)<br><mark style="color:blue;">[심비코트 터부헬러 160/4.5]</mark> 1 puff bid + prn</td><td>•저용량 ICS-LABA 유지 + ICS-SABA 또는 SABA prn<br>•저용량 ICS + LTRA 또는 중간용량 ICS는 덜 효과적인 대안<br><mark style="color:blue;">[렐바 엘립타 100/25]</mark> qd + <mark style="color:blue;">[벤토린]</mark> prn</td></tr><tr><td><strong>4</strong></td><td>매일 증상·주 ≥1회 야간 각성과 폐 기능 저하 또는 최근 악화; 또는 Step 3에도 조절 불량</td><td>중간용량 ICS-formoterol MART<br><mark style="color:blue;">[심비코트 터부헬러 160/4.5]</mark> 2 puffs bid + 1 puff prn</td><td>•중간용량 ICS-LABA 유지 + ICS-SABA 또는 SABA prn<br>•필요시 LAMA 또는 LTRA 추가</td></tr><tr><td><strong>5</strong></td><td>최적화된 Step 4에도 조절 불량</td><td colspan="2">전문가 의뢰, 표현형 평가, LAMA·azithromycin 또는 생물학적 제제 추가; 유지 OCS는 최후 수단 (☞ Step 4~5 추가 고려 사항)</td></tr></tbody></table>
 
-> _salmeterol·vilanterol 등 formoterol 이외 LABA를 포함한 유지제에는 별도의 ICS-formoterol 완화제를 추가하지 않음. MART는 동일 ICS-formoterol 흡입기를 유지·완화에 함께 사용하는 요법임_
+> _salmeterol·vilanterol 등 formoterol 이외 LABA를 포함한 유지제에는 별도의 ICS-formoterol 완화제를 추가하지 않음._
 
 <p align="center"><em><mark style="color:$info;">Ref. GINA. Global strategy for asthma management and prevention. 2026. Boxes 4-4, 4-6;</mark></em><br><em><mark style="color:$info;">대한결핵 및 호흡기학회. 천식 진료지침 2026. 표 4-4, 그림 4-3</mark></em></p>
 
 ***
 
 ```mermaid
+flowchart TD
+    Assess["<u>치료 선택 및 재평가</u><br/>•진단, 증상 조절, 악화 위험<br/>•흡입기 사용법, 순응도<br/>•동반 질환"]
+    subgraph Routes["치료 전략 선택"]
+        direction LR
+        subgraph Track1["<u><b>Track 1 · ICS-formoterol 완화제</b></u>"]
+            direction TB
+            T12["<u>Step 1~2 : AIR-only</u><br/>필요시 저용량<br/>ICS-formoterol<br/>(유지 투여 없음)"]
+            T13["<u>Step 3 : 저용량 MART</u><br/>저용량<br/>ICS-formoterol 유지<br/>+ 동일 흡입기 필요시"]
+            T14["<u>Step 4 : 중간용량 MART</u><br/>중간용량<br/>ICS-formoterol 유지<br/>+ 동일 흡입기 필요시"]
+            T12 -- "조절 불충분" --> T13
+            T13 -- "조절 불충분" --> T14
+        end
+        subgraph Track2["<u><b>Track 2 · SABA 완화제</b></u>"]
+            direction TB
+            T21["<u>Step 1</u><br/>SABA 사용 때마다<br/>저용량 ICS 함께 사용"]
+            T22["<u>Step 2</u><br/>저용량 ICS 유지<br/>+ SABA 필요시"]
+            T23["<u>Step 3</u><br/>저용량 ICS-LABA 유지<br/>+ SABA 필요시"]
+            T24["<u>Step 4</u><br/>중간용량 ICS-LABA 유지<br/>+ SABA 필요시"]
+            T21 -- "조절 불충분" --> T22
+            T22 -- "조절 불충분" --> T23
+            T23 -- "조절 불충분" --> T24
+        end
+        Track1 ~~~ Track2
+    end
+    Step5["<u>Step 5 : 전문가 의뢰</u><br/>•진단, 흡입 기술,<br/>순응도 재확인<br/>•표현형 평가<br/>•LAMA, 생물학적 제제<br/>추가 고려<br/>•유지 OCS는 최후 수단"]
+    Assess -- "환자 상태에 맞는<br/>단계에서 시작" --> Routes
+    Routes -- "최적화된 Step 4에도<br/>조절 불충분" --> Step5
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    class Assess start
+    class T12,T21,T22 care
+    classDef caution3 fill:#fff3e0,stroke:#e65100
+    class T13,T23 caution3
+    classDef caution4 fill:#fdebd0,stroke:#e67e22
+    class T14,T24 caution4
+    style Step5 fill:#ffcdd2,stroke:#c62828
 ```
 
-> _화살표는 조절 불충분 시 단계 상향을 검토한다는 의미임. 모든 환자가 Step 1부터 순서대로 시작하는 것은 아니며, 초기 증상·폐 기능·악화 위험에 맞는 단계에서 시작._
+> _화살표는 조절 불충분 시 단계 상향을 검토한다는 의미이며, 초기 증상, 폐 기능, 악화 위험에 맞는 단계에서 시작._
 >
 > _단계 상향 전 흡입 기술, 순응도, 위험인자 및 동반 질환을 먼저 점검._
 >
-> _2안은 사용 가능한 SABA 기반 경로로 제시함. GINA 2026의 Track 2에는 ICS-SABA 완화제도 포함되나 미도입._
->
-> _2안에서도 SABA 단독으로 천식을 치료하지 않으며, ICS 포함 치료를 반드시 병행._
->
-> _3개월 이상 조절이 양호하고 폐 기능이 안정되면 위험인자를 평가하여 단계 감량 고려._
->
-> _MART 및 AIR-only는 해당 제품·함량·연령의 허가용법을 적용. 고용량 제형이나 3제 복합 흡입제를 완화제로 임의 사용하지 않음._
+> _Track 2의 완화제에는 ICS-SABA도 포함되나 미도입._
 
 <p align="center"><strong>증상 조절과 악화 위험 최소화를 위한 단계별 천식 치료</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : 대한결핵 및 호흡기학회. 천식 진료지침 2026. 그림 4-3; GINA 2026)</mark></em></p>
 
@@ -905,7 +932,7 @@ flowchart LR
 #### <mark style="color:$primary;">AIR/MART 실제 용법</mark> <a href="#air-mart" id="air-mart"></a>
 
 * <mark style="color:blue;">\[심비코트 터부헬러]</mark> 160/4.5 및 <mark style="color:blue;">\[심비코트 라피헬러]</mark> 80/2.25의 AIR-only·MART는 만 12세 이상, <mark style="color:blue;">\[포스터]</mark> 100/6 HFA 및 <mark style="color:blue;">\[포스터넥스트할러]</mark> 100/6 DPI의 MART는 만 18세 이상에 적용
-  * 아래 표는 GINA 지침 상의 용량이 아닌 허가용법임
+  * 아래 표는 GINA 지침의 용량이 아닌 허가용법임
 
 <table><thead><tr><th width="263">약제·함량</th><th width="308">유지(MART)</th><th width="124">증상 시(AIR)</th></tr></thead><tbody><tr><td><mark style="color:blue;"><strong>[심비코트 터부헬러]</strong></mark><strong> 160/4.5 ㎍</strong><br><strong>budesonide-formoterol</strong></td><td>•Step 3: 1 puff bid(2 puffs qd도 가능)<br>•Step 4: 2 puffs bid</td><td>1 puff prn</td></tr><tr><td><mark style="color:blue;"><strong>[심비코트 라피헬러]</strong></mark><strong> 80/2.25 ㎍</strong><br><strong>budesonide-formoterol</strong></td><td>•기본 유지: 2 puffs bid 또는 4 puffs qd<br>•일부 환자: 4 puffs bid</td><td>2 puffs prn</td></tr><tr><td><mark style="color:blue;"><strong>[포스터]</strong></mark><strong> 100/6 ㎍ HFA(pMDI)</strong><br><mark style="color:blue;"><strong>[포스터넥스트할러]</strong></mark><strong> 100/6 ㎍ DPI</strong><br><strong>beclomethasone-formoterol</strong></td><td>1 puff bid<br>유지·완화 합계 최대 8 puffs/d</td><td>1 puff prn<br>MART에 한해 허가</td></tr><tr><td><strong>Step 1~2(AIR-only)</strong><br><mark style="color:blue;"><strong>[심비코트 터부헬러]</strong></mark><strong> 160/4.5 ㎍</strong></td><td>유지 없음</td><td>1 puff prn</td></tr><tr><td><strong>Step 1~2(AIR-only)</strong><br><mark style="color:blue;"><strong>[심비코트 라피헬러]</strong></mark><strong> 80/2.25 ㎍</strong></td><td>유지 없음</td><td>2 puffs prn</td></tr></tbody></table>
 
@@ -938,14 +965,10 @@ flowchart LR
 * Step 4 : LAMA tiotropium mist inhaler 2 puffs qd <mark style="color:blue;">\[스피리바 레스피맷]</mark> 또는 LTRA 추가 고려
   * LAMA는 증상·삶의 질 개선이 크지 않고 악화 감소 효과도 생물학적 제제보다 작음
 * Step 5 : 의뢰(expert assessment, phenotyping, add-on therapy)
-  * 고용량 ICS-LABA 병합, LAMA 추가
+  * 고용량 ICS-LABA로 증량, LAMA 추가
   * azithromycin 추가 : 전문의 상담 후 성인에서 500 ㎎(250 ㎎ 2정) 주 3회 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지스로맥스</mark>](https://www.health.kr/drug/A11AGGGGA5794)<mark style="color:blue;">]</mark>, 적어도 6개월 평가
     * 투여 전 비결핵항산균 객담검사와 QTc 확인, 1개월 후 ECG 재검 및 항생제 내성 위험 고려
-  * 생물학적 제제 추가 : 최적화된 고용량 ICS-LABA에도 조절되지 않는 중증 천식에서 표현형·악화력
-    * 유지 OCS·동반 질환·연령·급여기준을 종합하여 선택
-    * 중증 호산구성 천식 → anti-IL-5/IL-5Rα 또는 dupilumab <mark style="color:blue;">\[듀피젠트]</mark> 고려
-    * 임상적으로 관련된 알레르겐 감작이 확인된 중증 알레르기성 천식 → omalizumab <mark style="color:blue;">\[졸레어]</mark>, <mark style="color:blue;">\[옴리클로]</mark> 고려
-    * T2 바이오마커 제한 없이 적응 가능한 중증 천식 → tezepelumab <mark style="color:blue;">\[테즈파이어]</mark> 고려
+  * 생물학적 제제 추가 : 고용량 ICS-LABA에도 조절되지 않는 중증 천식에서 전문의가 선택 (☞ [생물학적 제제](071_-asthma.md#biologics))
 
 ### <mark style="color:orange;">6\~11세 소아의 단계별 치료</mark>
 
@@ -958,7 +981,7 @@ flowchart LR
 
 **GINA 2026 소아 AIR/MART 용량 예**
 
-* budesonide-formoterol 전달용량 80/4.5 ㎍(계량용량 100/6 ㎍)&#x20;
+* budesonide-formoterol 전달용량 80/4.5 ㎍(계량용량 100/6 ㎍)
   * Step 1\~2 AIR-only 1 puff prn
   * Step 3 MART 1 puff qd + 1 puff prn
   * Step 4 MART 1 puff bid + 1 puff prn
@@ -967,13 +990,8 @@ flowchart LR
 * Step 2의 AIR-only는 우선 선택지가 아닌 대안임 - 매일 저용량 ICS만큼 효과적인지 아직 확인되지 않음
 * 소아 AIR/MART에는 성인용 160/4.5가 아닌 80/4.5를 사용
 * **허가용법과의 차이** : <mark style="color:blue;">\[심비코트 터부헬러]</mark> 80/4.5의 6\~11세 허가용법은 유지요법 1\~2 puffs bid(최대 4 puffs/d)임. ＜12세의 MART는 권장되지 않으며 AIR-only 용법은 허가사항에 없음
-* 만 5세 이하는 별도의 진단·치료 접근이 필요하므로 이 표를 적용하지 않음
 
 ## <mark style="color:green;">치료 단계 결정 및 조절</mark>
-
-<table><thead><tr><th width="64">단계</th><th width="220">현재 치료</th><th>단계 내림 원칙</th></tr></thead><tbody><tr><td><strong>5</strong></td><td>고용량 ICS-LABA + 유지 OCS 또는 추가 치료</td><td>전문의와 함께 유지 OCS를 우선 감량·가능하면 중단. 이후 다른 추가제를 개별적으로 재평가하며 유지 ICS 포함 치료를 지속</td></tr><tr><td><strong>4</strong></td><td>중간·고용량 ICS-LABA 또는 중간용량 MART</td><td>ICS 용량을 25~50% 감량하거나 저용량 MART로 전환; 제품 허가 용법을 유지</td></tr><tr><td><strong>3</strong></td><td>저용량 ICS-LABA 또는 저용량 MART</td><td>승인된 저용량·투여 횟수로 감량; MART는 제품의 허가된 유지용법 안에서 감량하고, 충분히 안정되면 AIR-only 전환 고려</td></tr><tr><td><strong>2</strong></td><td>저용량 ICS 유지</td><td>1일 1회 저용량으로 감량하거나 필요시 저용량 ICS-formoterol/AIR 또는 SABA 사용 때마다 ICS로 전환 고려</td></tr></tbody></table>
-
-<p align="center"><em><mark style="color:$info;">Ref. GINA. Global strategy for asthma management and prevention. 2026. Box 4-13.</mark></em></p>
 
 ### <mark style="color:orange;">단계 내림</mark>
 
@@ -987,11 +1005,15 @@ flowchart LR
   * 유지 ICS를 줄이더라도 AIR 등 ICS 포함 치료를 지속하며, 진단 재확인을 위한 일시적 감량·중단은 별도 감독하에 시행
 * 내림 직후 증상 재발 또는 폐 기능 저하 시 즉시 이전 단계로 복귀
 
+<table><thead><tr><th width="64">단계</th><th width="220">현재 치료</th><th>단계 내림 원칙</th></tr></thead><tbody><tr><td><strong>5</strong></td><td>고용량 ICS-LABA + 유지 OCS 또는 추가 치료</td><td>전문의와 함께 유지 OCS를 우선 감량·가능하면 중단. 이후 다른 추가제를 개별적으로 재평가하며 유지 ICS 포함 치료를 지속</td></tr><tr><td><strong>4</strong></td><td>중간·고용량 ICS-LABA 또는 중간용량 MART</td><td>ICS 용량을 25~50% 감량하거나 저용량 MART로 전환; 제품 허가 용법을 유지</td></tr><tr><td><strong>3</strong></td><td>저용량 ICS-LABA 또는 저용량 MART</td><td>승인된 저용량·투여 횟수로 감량; MART는 제품의 허가된 유지용법 안에서 감량하고, 충분히 안정되면 AIR-only 전환 고려</td></tr><tr><td><strong>2</strong></td><td>저용량 ICS 유지</td><td>1일 1회 저용량으로 감량하거나 필요시 저용량 ICS-formoterol/AIR 또는 SABA 사용 때마다 ICS로 전환 고려</td></tr></tbody></table>
+
+<p align="center"><em><mark style="color:$info;">Ref. GINA. Global strategy for asthma management and prevention. 2026. Box 4-13.</mark></em></p>
+
 ### <mark style="color:orange;">단계 올림</mark>
 
+* 올림 전 확인 : 부정확한 흡입제 사용, 불순응, 위험인자 노출(알레르겐, 흡연), 약물(NSAID, β-차단제), 동반 질환(알레르기비염), 잘못된 진단
 * 2\~3개월간의 적절한 ICS 포함 치료에도 증상 및/또는 악화가 지속되면 장기 단계 올림을 고려
 * 증량은 치료적 시도로 시행하고 2\~3개월 후 반응이 없으면 이전 단계로 복귀하여 대체 진단·다른 치료 또는 전문가 의뢰를 검토 <mark style="color:$info;">\[천식 진료지침 2026]</mark>
-* 올림 전 확인 : 부정확한 흡입제 사용, 불순응, 위험인자 노출(알레르겐, 흡연), 약물(NSAID, β-차단제), 동반 질환(알레르기비염), 잘못된 진단
 * 일시적 단계 올림 : 바이러스 감염 또는 계절성 알레르겐 노출 시 행동계획에 따라 유지 ICS를 1\~2주 증량한 후 복귀. MART 환자는 유지용량을 그대로 두고 완화 흡입을 늘림
 
 ## <mark style="color:green;">급성 악화 (Flare-up, Exacerbation, or Attack)</mark>
