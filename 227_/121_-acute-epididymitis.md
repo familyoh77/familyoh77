@@ -212,8 +212,8 @@ flowchart TD
   * 요도 분비물 염색이 음성이어도 무증상 임질은 배제되지 않으므로 성접촉 병력과 NAAT 결과를 함께 판단
 * levofloxacin 500 ㎎ qd ×10일 <mark style="color:blue;">\[크라비트]</mark> <mark style="color:$info;">\[CDC 2021]</mark>. EAU 2026은 10\~14일
 * fluoroquinolone 내성이 흔하므로 투여 전에 반드시 배양하고, 감수성 결과와 72시간 이내의 반응을 확인
-  * 국내 여성 단순 방광염에서 분리된 _E. coli_의 ciprofloxacin 감수성은 50.9%(2023년) <mark style="color:$info;">\[Antibiotics 2024]</mark>
-  * 이전 배양에서 내성이 확인되었거나 최근 fluoroquinolone을 사용했으면 다른 약제를 선택
+  * 여성 단순 방광염에서 분리된 _E. coli_의 ciprofloxacin 감수성은 50.9%(2023년) <mark style="color:$info;">\[Antibiotics 2024]</mark>
+  * 이전 배양에서 내성이 확인되었거나 최근 12개월 내 fluoroquinolone을 사용했으면 경험적으로 사용하지 않음
 
 #### <mark style="color:$primary;">Fluoroquinolone을 쓸 수 없을 때</mark>
 
@@ -250,10 +250,9 @@ flowchart TD
   * 병용 금기 : domperidone, haloperidol, hydroxyzine
   * 건염·건파열, 대동맥류·박리, 말초신경병증, 혈당 이상, 중증 근무력증 악화 위험을 확인. 스테로이드와의 병용은 건파열 위험을 높이므로 피함
   * 제산제, 철분, 칼슘, 아연과 전후 2시간 이상 간격을 둠. warfarin 병용 시 INR을 확인
-  * 신기능 저하 시 500 ㎎ qd 요법의 조정
-
-<table data-search="false"><thead><tr><th width="200">CrCl(㎖/min)</th><th>용량</th></tr></thead><tbody><tr><td><strong>50~80</strong></td><td>크라비트의 만성 세균성 전립선염 용량표는 20~49와 같은 감량을 제시. 미국 허가사항은 감량하지 않음</td></tr><tr><td><strong>20~49</strong></td><td>첫날 500 ㎎, 이후 250 ㎎ q24h</td></tr><tr><td><strong>10~19, 투석</strong></td><td>첫날 500 ㎎, 이후 250 ㎎ q48h</td></tr></tbody></table>
-
+  * 신기능 저하 시 용량 : 크라비트의 500 ㎎ 요법 용량표(만성 세균성 전립선염 등) 기준
+    * CrCl 20\~80 ㎖/min : 첫날 500 ㎎, 이후 250 ㎎ qd
+    * CrCl 10\~19 ㎖/min, 투석 : 첫날 500 ㎎, 이후 250 ㎎ q48h
 * **TMP/SMX**
   * 금기 : G6PD 결핍, 심한 간손상, 중증 혈액질환, 포르피린증, methotrexate 병용
   * ACEI, ARB, spironolactone 병용 시 고칼륨혈증, warfarin 병용 시 INR 상승에 주의
@@ -324,7 +323,7 @@ flowchart TD
 >
 > 약제 정보: [<mark style="color:blue;">크라비트정 500 ㎎</mark>](https://www.health.kr/drug/A11AOOOOO7621) · [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://www.health.kr/drug/A11A0500A0097)
 >
-> _✽투여 전 소변 배양을 시행하고 감수성 결과에 따라 조정. 뇌전증, 건염·건파열 병력, domperidone 병용 여부와 신기능을 확인. 경련 병력이 있으면 부루펜을 병용하지 않음_
+> _✽투여 전 소변 배양을 시행하고 감수성 결과에 따라 조정. 뇌전증, 건염·건파열 병력, domperidone 병용 여부를 확인. CrCl ≤80 ㎖/min이면 크라비트를 감량. 경련 병력이 있으면 부루펜을 병용하지 않음_
 
 > **처방례 3. 성매개 병원체와 장내세균이 모두 의심되는 경우**
 >
