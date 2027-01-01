@@ -4,7 +4,7 @@
 작성 예정 : FVC·NIF/MIP(신경근육 질환), COAT
 {% endhint %}
 
-## <mark style="color:green;">폐활량측정 Spirometry</mark>
+## <mark style="color:green;">폐활량측정 Spirometry</mark> <a href="#spirometry" id="spirometry"></a>
 
 **무엇을 보는가**
 
@@ -48,7 +48,7 @@
 
 > _GOLD grade는 기류 폐쇄 정도와 예후 평가용이며 약물 선택은 증상·악화 병력·혈중 호산구로 결정 (☞ COPD)._
 
-* 천식 : 기관지확장제 반응 양성 (GINA 초진 진단 기준: 성인 ≥18세, 소아·청소년 6~17세) <mark style="color:$info;">\[GINA 2026]</mark>
+* 천식 : 기관지확장제 반응 양성 (GINA 초진 진단 기준: 성인 ≥18세, 소아·청소년 6\~17세) <mark style="color:$info;">\[GINA 2026]</mark>
   * 성인 : FEV₁ 또는 FVC가 기저치 대비 ≥12% 및 ≥200 ㎖ 증가 (≥15% 및 ≥400 ㎖이면 진단 확신이 더 높음)
   * 소아·청소년 : FEV₁이 예측치 대비 ≥12% 증가
   * 반응이 없다고 천식을 배제하지 않음 - 증상이 없을 때는 폐기능이 정상일 수 있음
@@ -74,7 +74,7 @@
 
 ***
 
-## <mark style="color:green;">최대호기유량 Peak Expiratory Flow, PEF</mark>
+## <mark style="color:green;">최대호기유량 Peak Expiratory Flow, PEF</mark> <a href="#peak-expiratory-flow" id="peak-expiratory-flow"></a>
 
 **무엇을 보는가**
 
@@ -149,7 +149,7 @@
   * 과거 농도 기반 프로토콜의 예 : PC20 ＞16 ㎎/㎖ 정상, 4\~16 ㎎/㎖ 경계, ＜4 ㎎/㎖ 기도 과민성 <mark style="color:$info;">\[ATS 1999]</mark>
 * 만니톨·고장성 식염수·표준화된 과호흡 : FEV₁ ≥15% 감소이면 천식을 지지 (성인) <mark style="color:$info;">\[GINA 2026]</mark>
 * 운동 유발 : 성인 FEV₁이 기저치보다 ＞10% 및 ＞200 ㎖ 감소 <mark style="color:$info;">\[GINA 2026]</mark>
-  * 6~17세 : 운동 후 FEV₁이 예측치 대비 ＞12% 또는 PEF가 ＞15% 감소하면 천식 진단을 지지 <mark style="color:$info;">[GINA 2026]</mark>
+  * 6\~17세 : 운동 후 FEV₁이 예측치 대비 ＞12% 또는 PEF가 ＞15% 감소하면 천식 진단을 지지 <mark style="color:$info;">\[GINA 2026]</mark>
 * ICS를 쓰지 않는 증상 있는 환자에서 메타콜린 음성이면 현재 천식의 가능성이 낮음
 
 **위양성·위음성**
@@ -280,7 +280,7 @@
 
 ***
 
-## <mark style="color:green;">맥박산소측정 Pulse Oximetry, SpO₂</mark>
+## <mark style="color:green;">맥박산소측정 Pulse Oximetry, SpO₂</mark> <a href="#pulse-oximetry" id="pulse-oximetry"></a>
 
 **무엇을 보는가**
 
@@ -292,8 +292,8 @@
 * 호흡곤란·흉통·발열 등 급성 증상의 초기 평가 (활력징후의 일부)
 * 폐렴·COVID-19·천식·COPD 악화의 중증도 판정과 의뢰 결정
 * 산소 투여 시 목표 범위 적정
-* 일반 성인의 급성 호흡기 증상에서 실내공기 SpO₂ ＜90%는 즉각 조치, 90~92%는 당일 평가 기준으로 사용. 평소 기저치·측정 신뢰도와 증상을 함께 보며, 천식·COVID-19 등 질환별 더 엄격한 평가 기준을 우선 적용
-  * COPD : SpO₂ ≤92% 또는 호흡부전·우심부전 의심 시 ABG 고려. 고탄산혈증 위험 환자는 산소 치료 개시·변경 후 30~60분에 혈액가스 재평가
+* 일반 성인의 급성 호흡기 증상에서 실내공기 SpO₂ ＜90%는 즉각 조치, 90\~92%는 당일 평가 기준으로 사용. 평소 기저치·측정 신뢰도와 증상을 함께 보며, 천식·COVID-19 등 질환별 더 엄격한 평가 기준을 우선 적용
+  * COPD : SpO₂ ≤92% 또는 호흡부전·우심부전 의심 시 ABG 고려. 고탄산혈증 위험 환자는 산소 치료 개시·변경 후 30\~60분에 혈액가스 재평가
 * 장기산소요법 평가, 6분보행검사 중 탈포화 확인
 
 **검사 방법**
@@ -312,13 +312,13 @@
   * 천식 악화 : 실내공기 ＜92%이면 중증 <mark style="color:$info;">\[GINA 2026]</mark>
   * COVID-19 : 실내공기 ≤94% 또는 기저치보다 의미 있는 저하는 중증 진행 위험 평가 기준 (☞ 코로나19)
 * 장기산소요법 평가 (ATS 2020의 안정기 기준) : 실내공기에서 반복 확인된 SpO₂ ≤88% (또는 PaO₂ ≤55 ㎜Hg) <mark style="color:$info;">\[ATS 2020]</mark>
-  * COPD에서 (PaO₂ 56~59 ㎜Hg 또는 SpO₂ 89%)에 부종, Hct ≥55%, ECG상 P pulmonale 중 하나 이상이 동반된 경우도 평가 대상
+  * COPD에서 (PaO₂ 56\~59 ㎜Hg 또는 SpO₂ 89%)에 부종, Hct ≥55%, ECG상 P pulmonale 중 하나 이상이 동반된 경우도 평가 대상
   * 급성 악화 중 한 번 측정한 값으로 결정하지 않음
-* COPD 등 기저 저산소증 환자는 절대값보다 평소 기저치와의 차이를 봄
+* COPD 등 기저 저산소혈증 환자는 절대값보다 평소 기저치와의 차이를 봄
 
 **위양성·위음성**
 
-* 실제보다 높게 표시 (저산소증을 놓침)
+* 실제보다 높게 표시 (저산소혈증을 놓침)
   * 피부색이 짙은 환자 (occult hypoxemia)
   * CO 중독 - SpO₂가 정상 또는 높게 보이므로 co-oximetry로 확인
 * 산소 투여에도 SpO₂가 85% 부근에 머무는 경우 : 메트헤모글로빈혈증(dapsone, benzocaine 등 국소마취제, 질산염 등) → co-oximetry
@@ -327,7 +327,7 @@
 
 ***
 
-## <mark style="color:green;">폐초음파 Lung Ultrasound, LUS</mark>
+## <mark style="color:green;">폐초음파 Lung Ultrasound, LUS</mark> <a href="#lung-ultrasound" id="lung-ultrasound"></a>
 
 **무엇을 보는가**
 
@@ -374,7 +374,7 @@
 
 * 30 m 직선 복도를 왕복하며 6분 동안 뛰지 않고 최대한 빨리 걸음; 정해진 격려 문구만 사용 <mark style="color:$info;">\[ERS/ATS 2014]</mark>
 * 시작 전·종료 후 SpO₂, 심박수, 호흡곤란·피로(Borg 척도)를 기록; 필요하면 쉬어도 되며 시간은 계속 잼
-* 보행 중에는 SpO₂를 연속 측정하고 검사 중 최저값을 따로 기록 <mark style="color:$info;">[ERS/ATS 2014]</mark>
+* 보행 중에는 SpO₂를 연속 측정하고 검사 중 최저값을 따로 기록 <mark style="color:$info;">\[ERS/ATS 2014]</mark>
 * 시행하지 않는 경우 : 최근 1개월 이내 불안정 협심증·심근경색 등
 * 흉통, 견딜 수 없는 호흡곤란, 비틀거림, 심한 탈포화가 생기면 중단
 
@@ -474,7 +474,7 @@
 * 위양성 : 과거 결핵의 잔존 DNA(NAAT), 검체 오염
 * 객담에서 NTM이 나와도 곧 NTM 폐질환은 아님 - 임상·영상·미생물 기준을 함께 충족해야 진단
 
-* NTM 폐질환의 미생물 기준 : 별개 객담에서 동일 균종 ≥2회 배양 양성(일부 균종은 아종까지 일치), 또는 기관지 세척액/BAL ≥1회 양성, 또는 합당한 조직 소견과 배양 근거. 임상·영상 기준 충족 및 다른 질환 배제가 필요하며 기준 충족만으로 치료 필요성을 확정하지 않음 <mark style="color:$info;">[ATS/ERS/ESCMID/IDSA 2020]</mark>
+* NTM 폐질환의 미생물 기준 : 별개 객담에서 동일 균종 ≥2회 배양 양성(일부 균종은 아종까지 일치), 또는 기관지 세척액/BAL ≥1회 양성, 또는 합당한 조직 소견과 배양 근거. 임상·영상 기준 충족 및 다른 질환 배제가 필요하며 기준 충족만으로 치료 필요성을 확정하지 않음 <mark style="color:$info;">\[ATS/ERS/ESCMID/IDSA 2020]</mark>
 
 **급여**
 
@@ -521,8 +521,8 @@
 * 접촉자의 TST 양전 : 마지막 접촉 후 8주 이상 지나 시행한 2차 TST에서 <mark style="color:$info;">\[결핵 진료지침 2024]</mark>
   * 5세 이상 정상 면역 : ≥10 ㎜이면서 1차보다 ≥6 ㎜ 증가
   * 5세 미만 또는 면역저하자 : 1차보다 ≥6 ㎜ 증가
-  * BCG 미접종 접촉자는 2차 검사에서 1차 결과와 무관하게 경결 ≥5 ㎜이면 양성(양전) 판정 <mark style="color:$info;">[질병관리청 2026]</mark>
-* 접촉 당시 검사 음성이면 마지막 노출 8~10주 후 재검. 기저 2단계 TST(증폭 효과 확인)와 최근 접촉 후 재검(양전 확인)은 다른 목적이며, 과거 양성 기록이 확인되면 감염 확인을 위한 반복 검사는 통상 불필요
+  * BCG 미접종 접촉자는 2차 검사에서 1차 결과와 무관하게 경결 ≥5 ㎜이면 양성(양전) 판정 <mark style="color:$info;">\[질병관리청 2026]</mark>
+* 접촉 당시 검사 음성이면 마지막 노출 8\~10주 후 재검. 기저 2단계 TST(증폭 효과 확인)와 최근 접촉 후 재검(양전 확인)은 다른 목적이며, 과거 양성 기록이 확인되면 감염 확인을 위한 반복 검사는 통상 불필요
 * IGRA 미결정 결과는 음성으로 해석하지 않고 재검하거나 다른 검사를 고려
 * 양성이면 활동성 결핵을 배제(증상·흉부 X선·필요시 객담 검사)한 뒤 LTBI 치료를 결정
 
@@ -567,7 +567,7 @@
 
 * COPD 증상 부담 : mMRC ≥2 또는 CAAT/CAT ≥10이면 '증상 많음' <mark style="color:$info;">\[GOLD 2027]</mark>
   * CAAT/CAT 총점 : ≤9점 경미, 10\~20점 중간, 21\~30점 심함, ≥31점 매우 심함
-* GOLD ABE : 지난 1년 중등도 또는 중증 악화 ≥1회이면 E; 해당 악화가 없으면 증상 부담에 따라 A(mMRC 0~1 또는 CAAT/CAT ＜10) 또는 B(mMRC ≥2 또는 CAAT/CAT ≥10)로 분류. 현재 악화 중증도와 구분
+* GOLD ABE : 지난 1년 중등도 또는 중증 악화 ≥1회이면 E; 해당 악화가 없으면 증상 부담에 따라 A(mMRC 0\~1 또는 CAAT/CAT ＜10) 또는 B(mMRC ≥2 또는 CAAT/CAT ≥10)로 분류. 현재 악화 중증도와 구분
 * ACT : 20\~25점 잘 조절됨, 16\~19점 조절 안 됨, 5\~15점 매우 조절 안 됨; 의미 있는 변화는 3점 이상
 
 **위양성·위음성**
@@ -578,7 +578,7 @@
 
 ***
 
-## <mark style="color:green;">폐렴 중증도 점수 (CRB-65·CURB-65·PSI)</mark>
+## <mark style="color:green;">폐렴 중증도 점수 (CRB-65·CURB-65·PSI)</mark> <a href="#pneumonia-severity-scores" id="pneumonia-severity-scores"></a>
 
 **무엇을 보는가**
 
@@ -612,7 +612,7 @@
 
 **위양성·위음성**
 
-* 점수가 낮아도 입원이 필요한 경우 : 저산소증(SpO₂ ＜90%), 경구 섭취 불가, 돌봄 여건 불량, 중증 동반 질환 악화 - 점수는 임상 판단을 대체하지 않음
+* 점수가 낮아도 입원이 필요한 경우 : 저산소혈증(SpO₂ ＜90%), 경구 섭취 불가, 돌봄 여건 불량, 중증 동반 질환 악화 - 점수는 임상 판단을 대체하지 않음
 * 나이 비중이 커서 고령의 안정된 환자를 과대평가하고, 젊은 중증 환자를 과소평가할 수 있음
 
 ***
@@ -687,12 +687,12 @@
 
 ***
 
-## <mark style="color:green;">혈액가스 검사 (ABGA·VBG)</mark>
+## <mark style="color:green;">혈액가스 검사 (ABGA·VBG)</mark> <a href="#blood-gas" id="blood-gas"></a>
 
 **무엇을 보는가**
 
 * ABGA : 동맥혈 pH·PaCO₂·PaO₂ 및 HCO₃⁻를 통해 환기·산소화·산염기 상태 평가
-* VBG : 정맥혈 pH·HCO₃⁻ 및 CO₂의 초기 평가에 유용하나 동맥 산소화·정확한 PaCO₂를 대체하지 못함
+* VBG : 정맥혈 pH·HCO₃⁻ 및 CO₂의 초기 평가에 유용하나 동맥 산소화·정확한 PaCO₂를 대체하지 못함 <mark style="color:$info;">\[Thorax 2016]</mark>
 
 **언제 시행하는가**
 
@@ -703,7 +703,7 @@
 
 * 채혈 당시 산소 공급 방식·유량 또는 FiO₂를 기록; 산소 치료를 지연하거나 필요한 산소를 중단하여 채혈하지 않음
 * PaCO₂ ＞45 ㎜Hg는 고탄산혈증, pH ＜7.35와 동반되면 호흡성 산증 가능. 만성 고탄산혈증에서는 HCO₃⁻ 보상과 평소 수치를 함께 평가
-* COPD 악화에서 초기 최적 치료 후에도 pH ＜7.35 및 PaCO₂ ＞6.5 kPa(약 49 ㎜Hg)가 지속되면 NIV 평가 <mark style="color:$info;">[BTS/ICS 2016]</mark>
+* COPD 악화에서 초기 최적 치료 후에도 pH ＜7.35 및 PaCO₂ ＞6.5 kPa(약 49 ㎜Hg)가 지속되면 NIV 평가 <mark style="color:$info;">\[BTS/ICS 2016]</mark>
 * 천식 중증 악화에서 정상 또는 상승하는 PaCO₂는 환기 저하·호흡근 피로를 시사할 수 있음
 * VBG로 선별하더라도 저산소혈증, 쇼크, NIV 판단 등에는 ABGA가 필요할 수 있음
 
@@ -741,7 +741,7 @@
 
 * TLC ＜LLN(z-score ＜−1.645) : 제한성 환기장애. FVC 감소만으로 확정하지 않음
 * RV/TLC가 정상 상한을 넘으면 공기 가둠을 시사
-* DLCO ＜LLN은 폐기종·ILD·폐혈관질환·빈혈 등에서 나타남. 헤모글로빈, 흡연·COHb, 폐포용적 및 검사 품질을 함께 해석 <mark style="color:$info;">[ERS/ATS 2022]</mark>
+* DLCO ＜LLN은 폐기종·ILD·폐혈관질환·빈혈 등에서 나타남. 헤모글로빈, 흡연·COHb, 폐포용적 및 검사 품질을 함께 해석 <mark style="color:$info;">\[ERS/ATS 2022]</mark>
 
 ***
 
@@ -773,15 +773,15 @@
 
 **무엇을 보는가 / 언제 시행하는가**
 
-* 2~17세 소아·청소년의 급성 천식 악화에서 산소화·호흡 노력·공기 유입·천명을 합산(0~12점); 초기와 치료 후 반복 평가
+* 2\~17세 소아·청소년의 급성 천식 악화에서 산소화·호흡 노력·공기 유입·천명을 합산(0\~12점); 초기와 치료 후 반복 평가
 
 **검사 방법·해석**
 
-* SpO₂ ≥95% / 92~94% / ＜92% : 0 / 1 / 2점
+* SpO₂ ≥95% / 92\~94% / ＜92% : 0 / 1 / 2점
 * 흉골상부 함몰 및 사각근 수축 : 각각 없음 0점, 있음 2점
 * 공기 유입 정상 / 폐기저부 감소 / 폐첨부와 기저부 감소 / 거의 없거나 없음 : 0 / 1 / 2 / 3점
 * 천명 없음 / 호기 천명 / 흡기 천명(호기 천명 동반 여부 무관) / 청진기 없이 들리는 천명 또는 공기 유입이 거의 없는 무음 : 0 / 1 / 2 / 3점
-* GINA 2026 : 1~3점 경증, 4~7점 중등증, 8~10점 중증, 11~12점 생명 위협. 0점은 점수화된 이상 소견이 없음을 뜻함
+* GINA 2026 : 1\~3점 경증, 4\~7점 중등증, 8\~10점 중증, 11\~12점 생명 위협. 0점은 점수화된 이상 소견이 없음을 뜻함
 * 의식 저하·청색증·심한 호흡 노력·silent chest 등은 점수 측정으로 즉각 처치를 지연하지 않음
 
 ***
@@ -810,7 +810,7 @@
 
 * 흉수와 혈청의 단백·LDH 비교. Light 기준 중 하나 이상이면 삼출액 : 흉수/혈청 단백 ＞0.5, 흉수/혈청 LDH ＞0.6, 흉수 LDH가 혈청 LDH 정상 상한의 2/3 초과
 * 감염 의심 시 세포수·감별, 그람염색·배양, pH·포도당; 악성 의심 시 세포검사, 결핵 의심 시 ADA·항산균 검사 등 선택
-* 명백한 농이거나 폐렴 관련 흉수 pH ≤7.20이면 배액 필요성 신속 평가. pH ＞7.20~＜7.40이면 LDH ＞900 IU/L, 낮은 포도당·영상의 격벽·흉수 양·지속 발열 등을 함께 판단; pH ≥7.40이면 즉각 배액 필요성이 낮음 <mark style="color:$info;">[BTS 2023]</mark>
+* 명백한 농이거나 폐렴 관련 흉수 pH ≤7.20이면 배액 필요성 신속 평가. pH ＞7.20\~＜7.40이면 LDH ＞900 IU/L, 낮은 포도당·영상의 격벽·흉수 양·지속 발열 등을 함께 판단; pH ≥7.40이면 즉각 배액 필요성이 낮음 <mark style="color:$info;">\[BTS 2023]</mark>
 * pH는 혈액가스 분석용 주사기에 공기·국소마취제 오염 없이 채취하여 신속 분석. 이뇨제 사용 심부전에서 삼출액처럼 분류될 수 있음
 
 ***
@@ -832,6 +832,7 @@
 * US Preventive Services Task Force. Screening for Chronic Obstructive Pulmonary Disease. JAMA 2022;327(18):1806-1811.
 * Crapo RO, et al. Guidelines for methacholine and exercise challenge testing - 1999. Am J Respir Crit Care Med 2000;161(1):309-329.
 * Holland AE, et al. An official European Respiratory Society/American Thoracic Society technical standard: field walking tests in chronic respiratory disease. Eur Respir J 2014;44(6):1428-1446.
+* [McKeever TM, et al. Using venous blood gas analysis in the assessment of COPD exacerbations: a prospective cohort study. Thorax 2016;71(3):210-215.](https://thorax.bmj.com/content/71/3/210)
 * O'Driscoll BR, et al. BTS guideline for oxygen use in adults in healthcare and emergency settings. Thorax 2017;72(Suppl 1):ii1-ii90.
 * Jacobs SS, et al. Home Oxygen Therapy for Adults with Chronic Lung Disease. An Official American Thoracic Society Clinical Practice Guideline. Am J Respir Crit Care Med 2020;202(10):e121-e141.
 * 질병관리청, 대한결핵 및 호흡기학회. 결핵 진료지침 5판. 2024.

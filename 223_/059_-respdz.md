@@ -2,7 +2,7 @@
 
 ## <mark style="color:green;">초기 평가</mark>
 
-* 이 챕터는 성인 중심의 초기 진단 접근이며 소아에서는 연령별 활력징후·기침 기간·중증도 기준을 별도로 적용; 아래의 RR ≥30회/분 및 성인 폐렴 점수는 소아에 그대로 적용하지 않음
+* 이 챕터는 성인 중심의 초기 진단 접근이며 소아에서는 연령별 활력징후·기침 기간·중증도 기준을 별도로 적용하며, 아래의 RR ≥30회/분 기준과 성인 폐렴 점수는 성인에만 사용
 * 호흡기 증상을 주소로 내원한 환자는 먼저 '불안정 vs. 안정'을 판단한 뒤 증상 기반 진단 접근을 시작
 * 급성 호흡곤란·흉통·중증 의심 시에는 SpO₂·호흡수(RR)·활력징후·의식 수준·호흡노력을 즉시 확인하고, 심장 원인이 배제되지 않은 경우 ECG를 추가 (☞ [흉통](../220_/002_-chest-pain.md), [호흡곤란](../220_/007_-dyspnea.md))
 * 병력에서는 증상의 발생 속도와 경과, 흡연·전자담배, 직업·환경 노출, 감염 접촉·여행, 흡인 위험, 약물(ACEi·β-차단제·진정제 등), 면역억제, 심폐질환 및 혈전색전증 위험인자를 확인
@@ -46,14 +46,14 @@
 * 안정 상태에서 경계 또는 경도 SpO₂ 저하가 반복되나 즉각 위험이 낮음  `만성 저산소혈증` `수면 관련 저환기`
 
 {% hint style="info" %}
-**Red Flags 항목의 초기 검사** : 당일\~수일 내 평가 항목 중 **(당일)** 표시가 없는 흡연자의 폐암 의심 소견, 곤봉지·림프절병증과 쉰 목소리 관련 항목은 수일 내 평가 대상. 흡연자 연령 기준은 국내 기침진료지침을 따름 <mark style="color:$info;">\[Tuberc Respir Dis 2021]</mark>. 2주 기준은 결핵 선별, 8주(소아 4주) 기준은 만성 기침의 원인 평가를 위한 것으로, 만성 기침에서도 먼저 흉부 X선으로 결핵 등 구조적 이상을 확인. 성인 만성 기침은 흉부 X선 + spirometry(가능하면 기관지확장제 반응)로 평가하고, 이용 가능하면 FeNO·말초혈액 호산구 고려. 소아는 흉부 X선과 시행 가능한 연령에서 spirometry를 고려하고 지속적 습성 기침·이물 흡인 등을 감별. 쉰 목소리의 4주 기준은 후두염 챕터의 후두경 평가 시점과 같음 (☞ [후두염](063_-laryngitis.md)). 반복되는 경도 SpO₂ 저하는 평소 수치·기저 질환을 확인하고 필요시 운동·야간 저산소혈증 및 ABGA 평가 <mark style="color:$info;">\[ERS 2020]</mark>
+**Red Flags 항목의 초기 검사** : 당일\~수일 내 평가 항목 중 **(당일)** 표시가 없는 흡연자의 폐암 의심 소견, 곤봉지·림프절병증과 쉰 목소리 관련 항목은 수일 내 평가 대상. 흡연자 연령 기준은 국내 기침진료지침을 따름 <mark style="color:$info;">\[Tuberc Respir Dis 2021]</mark>. 2주 기준은 결핵 선별, 8주(소아 4주) 기준은 만성 기침의 원인 평가를 위한 것으로, 만성 기침에서도 먼저 흉부 X선으로 결핵 등 구조적 이상을 확인. 성인 만성 기침은 흉부 X선 + spirometry(가능하면 기관지확장제 반응)로 평가하고, 이용 가능하면 FeNO·말초혈액 호산구 고려 <mark style="color:$info;">\[ERS 2020]</mark>. 소아는 흉부 X선과 시행 가능한 연령에서 spirometry를 고려하고 지속적 습성 기침·이물 흡인 등을 감별. 쉰 목소리의 4주 기준은 후두염 챕터의 후두경 평가 시점과 같음 (☞ [후두염](063_-laryngitis.md)). 반복되는 경도 SpO₂ 저하는 평소 수치·기저 질환을 확인하고 필요시 운동·야간 저산소혈증 및 ABGA 평가
 {% endhint %}
 
 {% hint style="danger" %}
 **응급 처치 원칙**
 
 * 즉각 조치 대상은 기도·산소화·환기 및 혈역학을 평가·안정화하고 응급 이송. 긴장성 기흉이 임상적으로 의심되면 영상 때문에 처치를 지연하지 않고 숙련된 의료진이 즉시 감압 후 흉관 삽입. 아나필락시스이면 IM epinephrine 우선. 생명위협 객혈은 출혈량 수치보다 기도·산소화·혈역학 영향으로 판단
-* PaCO₂ 상승 + 산증은 기저 혈액가스·HCO₃⁻·임상 경과와 함께 해석하여 급성·급성-만성 호흡성 산증 및 혼합성 산염기 이상을 감별. 환기 지원이 가능한 환경에서 의식·기도 보호·호흡노력·원인·초기 치료 반응에 따라 NIV/침습 환기를 결정. COPD 악화에서 초기 최적 치료 후에도 pH ＜7.35 및 PaCO₂ ＞6.5 kPa(약 49 ㎜Hg)가 지속되면 NIV 적응증을 평가하며, 이 기준을 모든 원인에 일률 적용하지 않음 <mark style="color:$info;">\[BTS/ICS 2016]</mark>
+* PaCO₂ 상승 + 산증은 기저 혈액가스·HCO₃⁻·임상 경과와 함께 해석하여 급성·급성-만성 호흡성 산증 및 혼합성 산염기 이상을 감별. 환기 지원이 가능한 환경에서 의식·기도 보호·호흡노력·원인·초기 치료 반응에 따라 NIV/침습 환기를 결정. COPD 악화에서 초기 최적 치료 후에도 pH ＜7.35 및 PaCO₂ ＞6.5 kPa(약 49 ㎜Hg)가 지속되면 NIV 적응증을 평가 <mark style="color:$info;">\[BTS/ICS 2016]</mark>
 * 새로 발생한 안정 시 stridor는 호흡곤란·저산소혈증·침 흘림이 없어도 기도 위협으로 보고 즉각 조치
 {% endhint %}
 
@@ -85,7 +85,7 @@
 * 앉거나 설 때 호흡곤란과 SpO₂ 감소(platypnea-orthodeoxia) → 간폐증후군, 폐동정맥기형, 체위에 따라 증가하는 심방중격결손/난원공개존의 우-좌 단락 → 조영 심초음파 등 평가
 * Kussmaul 호흡(깊고 규칙적인 과호흡) → DKA, 요독증 등 대사성 산증 - 호흡기 질환 없이 발생 가능
 
-<table><thead><tr><th width="126">주 증상</th><th>주요 감별 질환</th><th>초기 감별 포인트</th></tr></thead><tbody><tr><td><a href="../220_/007_-dyspnea.md">호흡곤란</a><br>(dyspnea)</td><td>천식, COPD, 폐색전증, 심부전, 폐렴, 기흉, 빈혈·대사성 산증</td><td>발생 속도, 호흡노력, 체위·운동 영향, SpO₂, 흉통·부종·DVT 징후</td></tr><tr><td><a href="../220_/006_-cough.md">기침</a><br>(cough)</td><td>급성: 감기·기관지염·폐렴<br>아급성: 감염 후 기침·백일해<br>만성: 천식·호산구성 기도질환·GERD·상기도 질환·ACEi<br>기간 무관: 폐결핵</td><td>•성인: 급성 ＜3주, 아급성 3주 이상~8주 이하, 만성 ＞8주<br>•소아: 4주 초과 시 만성 기침 평가<br>•원인 불명의 기침이 2주 이상 지속되면 결핵 고려: CXR 및 임상 의심에 따라 객담 항산균 도말·배양·NAAT<br>•발작성 기침·기침 후 구토·whoop이면 백일해<br>•야간·운동·직업 노출, 흡연·약물</td></tr><tr><td><a href="../220_/008_-hemoptysis.md">혈담·객혈</a><br>(hemoptysis)</td><td>기관지확장증, 결핵·감염, 폐암, 폐색전증</td><td>진성 객혈 여부, 기도·산소화·혈역학 영향, 항응고제, 감염·암 위험</td></tr><tr><td><a href="../220_/002_-chest-pain.md">흉통</a> ±<br>호흡곤란</td><td>폐색전증, 기흉, 폐렴·흉막염, ACS, 대동맥질환, 심낭염</td><td>흉막성 여부만으로 양분하지 말고 발생 속도, 활력징후, ECG·troponin, PE 위험 평가</td></tr><tr><td><a href="061_-acute-pharyngitis.md">인후통</a>·<br>연하통</td><td>급성 인두염, 편도염, 편도주위농양, 후두개염</td><td>편측 소견, 삼출물, 개구장애, 침 흘림, 인두 소견에 비해 심한 통증</td></tr><tr><td><a href="../222_/058_-hoarseness.md">쉰 목소리</a></td><td>후두염, 인후두역류, 성대 병변·마비, 후두암</td><td>발생 시점, 지속 기간(4주), 연령·흡연력, 수술·삽관력, 경부 종괴</td></tr><tr><td>천명<br>(wheezing)</td><td>천식, COPD, 심부전, 이물 흡인, ILO</td><td>증상의 가변성, 흡기성/호기성, 편측성, 유발 요인, 기관지확장제 반응</td></tr><tr><td>Stridor</td><td>후두·성문 질환, 이물, 아나필락시스, 성문하 협착, 크룹</td><td>발생 속도, 흡기성/양상성, 음성 변화·침 흘림·알레르기·호흡곤란</td></tr><tr><td>비정상<br>호흡 패턴</td><td>Kussmaul(DKA·요독증), Cheyne-Stokes(심부전·CNS), 역설 호흡(호흡근 피로)</td><td>혈액가스·대사 지표, 의식 수준, 심기능·신경계 확인</td></tr></tbody></table>
+<table><thead><tr><th width="126">주 증상</th><th>주요 감별 질환</th><th>초기 감별 포인트</th></tr></thead><tbody><tr><td><strong><a href="../220_/007_-dyspnea.md">호흡곤란</a></strong><br>(dyspnea)</td><td>천식, COPD, 폐색전증, 심부전, 폐렴, 기흉, 빈혈·대사성 산증</td><td>발생 속도, 호흡노력, 체위·운동 영향, SpO₂, 흉통·부종·DVT 징후</td></tr><tr><td><strong><a href="../220_/006_-cough.md">기침</a></strong><br>(cough)</td><td>급성: 감기·기관지염·폐렴<br>아급성: 감염 후 기침·백일해<br>만성: 천식·호산구성 기도질환·GERD·상기도 질환·ACEi<br>기간 무관: 폐결핵</td><td>•성인: 급성 ＜3주, 아급성 3주 이상~8주 이하, 만성 ＞8주<br>•소아: 4주 초과 시 만성 기침 평가<br>•원인 불명의 기침이 2주 이상 지속되면 결핵 고려: CXR 및 임상 의심에 따라 객담 항산균 도말·배양·NAAT<br>•발작성 기침·기침 후 구토·whoop이면 백일해<br>•야간·운동·직업 노출, 흡연·약물</td></tr><tr><td><strong><a href="../220_/008_-hemoptysis.md">혈담·객혈</a></strong><br>(hemoptysis)</td><td>기관지확장증, 결핵·감염, 폐암, 폐색전증</td><td>진성 객혈 여부, 기도·산소화·혈역학 영향, 항응고제, 감염·암 위험</td></tr><tr><td><strong><a href="../220_/002_-chest-pain.md">흉통</a> ±</strong><br><strong>호흡곤란</strong></td><td>폐색전증, 기흉, 폐렴·흉막염, ACS, 대동맥질환, 심낭염</td><td>흉막성 여부만으로 양분하지 말고 발생 속도, 활력징후, ECG·troponin, PE 위험 평가</td></tr><tr><td><strong><a href="061_-acute-pharyngitis.md">인후통</a>·</strong><br><strong>연하통</strong></td><td>급성 인두염, 편도염, 편도주위농양, 후두개염</td><td>편측 소견, 삼출물, 개구장애, 침 흘림, 인두 소견에 비해 심한 통증</td></tr><tr><td><strong><a href="../222_/058_-hoarseness.md">쉰 목소리</a></strong></td><td>후두염, 인후두역류, 성대 병변·마비, 후두암</td><td>발생 시점, 지속 기간(4주), 연령·흡연력, 수술·삽관력, 경부 종괴</td></tr><tr><td><strong>천명</strong><br>(wheezing)</td><td>천식, COPD, 심부전, 이물 흡인, ILO</td><td>증상의 가변성, 흡기성/호기성, 편측성, 유발 요인, 기관지확장제 반응</td></tr><tr><td><strong>Stridor</strong></td><td>후두·성문 질환, 이물, 아나필락시스, 성문하 협착, 크룹</td><td>발생 속도, 흡기성/양상성, 음성 변화·침 흘림·알레르기·호흡곤란</td></tr><tr><td><strong>비정상</strong><br><strong>호흡 패턴</strong></td><td>Kussmaul(DKA·요독증), Cheyne-Stokes(심부전·CNS), 역설 호흡(호흡근 피로)</td><td>혈액가스·대사 지표, 의식 수준, 심기능·신경계 확인</td></tr></tbody></table>
 
 {% hint style="info" %}
 **Kussmaul 호흡** : 깊고 규칙적인 과호흡. 대사성 산증(특히 DKA, 요독증)에서 PaCO₂를 낮춰 pH를 보상하는 생리적 반응. 호흡기 소견 없이 깊은 과호흡이 있을 때는 혈당·전해질·신기능과 혈액가스를 확인
@@ -104,9 +104,7 @@
 
 ### <mark style="color:orange;">질환별 이학적 소견</mark>
 
-<table data-search="false"><thead><tr><th width="112">구분</th><th>기관지 천식
-(급성 악화)</th><th>기흉</th><th>흉막삼출
-(대량)</th><th>무기폐</th><th>폐렴 (경화)</th></tr></thead><tbody><tr><td><strong>시진</strong></td><td>호기 연장, 보조호흡근 사용, 과팽창 가능</td><td>환측 흉벽 움직임 감소 가능</td><td>환측 흉벽 지체 가능</td><td>흉벽 지체 가능</td><td>국소 흉벽 지체 가능</td></tr><tr><td><strong>촉진</strong><br>(성진동)</td><td>정상 또는 감소</td><td>감소/소실</td><td>감소/소실</td><td>폐쇄성은 감소; 개방 기관지·압박성은 증가 가능</td><td>개방 기관지가 유지된 경화에서 증가 가능</td></tr><tr><td><strong>타진</strong></td><td>정상 또는 과다 공명</td><td>과다 공명 가능</td><td>둔탁음</td><td>둔탁음 가능</td><td>둔탁음 가능</td></tr><tr><td><strong>청진</strong></td><td>호기 연장 + wheezing; silent chest는 중증</td><td>편측 호흡음 감소/소실</td><td>호흡음 감소/소실</td><td>호흡음 감소 또는 기관지 호흡음 ± crackle</td><td>기관지 호흡음·crackle·egophony 가능</td></tr><tr><td><strong>기관·종격동 편위</strong></td><td>없음</td><td>긴장성 기흉에서 건측 편위 가능 - 후기 소견</td><td>대량이면 건측 편위 가능</td><td>유의한 용적 감소 시 병변측 편위 가능</td><td>일반적으로 없음</td></tr><tr><td><strong>핵심 포인트</strong></td><td>다른 중증도 지표와 통합</td><td>혈역학적/호흡 불안정이면 긴장성 여부 우선</td><td>흉막강 병변</td><td>용적 감소·기관지 개방성 확인</td><td>임상 + 영상으로 확인</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="112">구분</th><th>기관지 천식<br>(급성 악화)</th><th>기흉</th><th>흉막삼출<br>(대량)</th><th>무기폐</th><th>폐렴 (경화)</th></tr></thead><tbody><tr><td><strong>시진</strong></td><td>호기 연장, 보조호흡근 사용, 과팽창 가능</td><td>환측 흉벽 움직임 감소 가능</td><td>환측 흉벽 지체 가능</td><td>흉벽 지체 가능</td><td>국소 흉벽 지체 가능</td></tr><tr><td><strong>촉진</strong><br>(성진동)</td><td>정상 또는 감소</td><td>감소/소실</td><td>감소/소실</td><td>폐쇄성은 감소; 개방 기관지·압박성은 증가 가능</td><td>개방 기관지가 유지된 경화에서 증가 가능</td></tr><tr><td><strong>타진</strong></td><td>정상 또는 과다 공명</td><td>과다 공명 가능</td><td>둔탁음</td><td>둔탁음 가능</td><td>둔탁음 가능</td></tr><tr><td><strong>청진</strong></td><td>호기 연장 + wheezing; silent chest는 중증</td><td>편측 호흡음 감소/소실</td><td>호흡음 감소/소실</td><td>호흡음 감소 또는 기관지 호흡음 ± crackle</td><td>기관지 호흡음·crackle·egophony 가능</td></tr><tr><td><strong>기관·종격동 편위</strong></td><td>없음</td><td>긴장성 기흉에서 건측 편위 가능 - 후기 소견</td><td>대량이면 건측 편위 가능</td><td>유의한 용적 감소 시 병변측 편위 가능</td><td>일반적으로 없음</td></tr><tr><td><strong>핵심 포인트</strong></td><td>다른 중증도 지표와 통합</td><td>혈역학적/호흡 불안정이면 긴장성 여부 우선</td><td>흉막강 병변</td><td>용적 감소·기관지 개방성 확인</td><td>임상 + 영상으로 확인</td></tr></tbody></table>
 
 {% hint style="info" %}
 **흉막 마찰음 (Pleural friction rub)** : 흡기·호기 양 시점에 들리는 가죽 문지르는 듯한 거친 음으로 흉막 표면의 염증을 시사. 흉막삼출이 많아져 두 흉막면이 분리되면 소실될 수 있음
@@ -116,11 +114,7 @@
 
 ## <mark style="color:green;">1차 영상 및 검사</mark>
 
-<table data-search="false"><thead><tr><th width="136">검사</th><th>적응증 및 해석 포인트</th></tr></thead><tbody><tr><td>ECG (심전도)</td><td>급성 호흡곤란에서 흉통·빈맥·실신·심장질환 가능성이 있으면 SpO₂·활력징후 평가와 함께 조기에 시행하여 부정맥, 허혈, 우심부하 등 평가. Sinus tachycardia나 S₁Q₃T₃는 PE의 비특이적 보조 소견이며 정상 ECG로 PE·ACS를 배제할 수 없음</td></tr><tr><td>흉부 X선</td><td>폐렴·기흉·흉막삼출·폐부종 등 의심 시 기본 영상. 정상 CXR로 폐색전증을 배제할 수 없으며, 정상 CXR에도 폐렴 임상 의심이 높으면 추가 영상 고려</td></tr><tr><td>Spirometry<br>± 기관지확장제 반응</td><td>안정기 기류제한의 객관적 평가. 천식은 가변적 증상 + 가변적 호기 기류를 확인(성인 기관지확장제 반응: FEV₁ 또는 FVC가 기저치보다 ≥12%이면서 ≥200 ㎖ 증가); 반응 음성만으로 천식을 배제하지 않음 <mark style="color:$info;">[GINA 2026]</mark>. COPD는 증상·노출력 등 적절한 임상 맥락에서 기관지확장제 투여 후 FEV₁/FVC ＜0.7을 확인하여 진단. 경계 결과(특히 0.60~0.80)는 별도 시점 재검으로 확인하며, LLN은 연령에 따른 과대·과소진단 가능성을 평가하는 데 참고 <mark style="color:$info;">[GOLD/GLI 2026]</mark>. 급성 중증 호흡곤란에서 강제호기검사로 처치·이송을 지연하지 않음</td></tr><tr><td>ABGA/VBGA</td><td>SpO₂-임상 불일치, 저산소혈증·환기부전, 산염기 이상 평가. VBG는 pH·HCO₃⁻ 평가 및 정맥혈 PCO₂(PvCO₂)를 이용한 고탄산혈증 선별에 활용 가능. PvCO₂를 PaCO₂와 동일하게 해석하지 않으며, 정확한 PaCO₂·PaO₂ 평가가 필요하면 ABGA 시행</td></tr><tr><td>CBC + CRP / PCT</td><td>감염·염증 및 빈혈의 보조 평가. 단일 CRP/PCT 수치로 세균성·바이러스성 폐렴을 확진·배제하거나 영상으로 확인된 CAP의 초기 항균제 필요성을 결정하지 않음</td></tr><tr><td>D-dimer</td><td>PE 사전확률이 낮거나 중간인 환자에서 배제 목적으로 사용; 50세 초과는 연령 ×10 ng/㎖ FEU의 연령보정 절단값 고려. 검사실 단위·분석법을 확인하며 FEU용 수치를 DDU에 그대로 적용하지 않음. 높은 사전확률에서는 D-dimer보다 즉시 적절한 영상검사</td></tr><tr><td>BNP / NT-proBNP</td><td>심장성 호흡곤란 감별의 보조 검사. 급성과 비급성 절단값이 다르며 비만·HFpEF·심방세동·연령·신기능을 함께 고려</td></tr><tr><td>High-sensitivity cardiac troponin</td><td>ACS 의심 시 증상 발생 시점과 serial change를 포함하여 해석. PE에서는 심근 손상·위험도 평가에 보조적으로 사용</td></tr><tr><td><a href="068_-pneumonia.md#undefined-7">CRB-65 / CURB-65 / PSI</a></td><td>성인 지역사회획득폐렴의 중증도·치료 장소 결정을 돕는 보조도구이며 폐렴 진단검사가 아님. BUN 측정이 어려운 일차진료에서는 CRB-65 활용 가능; 소아에는 적용하지 않음</td></tr></tbody></table>
-
-{% hint style="info" %}
-**6분보행검사 (6MWT)** : 초기 진단보다 안정기 기능 평가·치료 반응·운동 시 산소화 평가에 주로 사용. 보행거리와 SpO₂ 변화는 COPD·ILD·폐고혈압·심부전 등 질환과 검사 목적에 따라 해석하며, 단일 거리 또는 탈포화 절단값을 모든 질환의 보편적 예후 기준으로 사용하지 않음
-{% endhint %}
+<table data-search="false"><thead><tr><th width="136">검사</th><th>적응증 및 해석 포인트</th></tr></thead><tbody><tr><td><strong><a href="../232_/242_-common-tests.md">ECG (심전도)</a></strong></td><td>급성 호흡곤란에서 흉통·빈맥·실신·심장질환 가능성이 있으면 SpO₂·활력징후 평가와 함께 조기에 시행하여 부정맥, 허혈, 우심부하 등 평가. Sinus tachycardia나 S₁Q₃T₃는 PE의 비특이적 보조 소견이며 정상 ECG로 PE·ACS를 배제할 수 없음</td></tr><tr><td><strong><a href="../232_/242_-common-tests.md#chest-radiography">흉부 X선</a></strong></td><td>폐렴·기흉·흉막삼출·폐부종 등 의심 시 기본 영상. 정상 CXR로 폐색전증을 배제할 수 없으며, 정상 CXR에도 폐렴 임상 의심이 높으면 추가 영상 고려</td></tr><tr><td><strong><a href="../232_/244_-respiratory-allergy-tests.md#spirometry">Spirometry</a></strong><br><strong>± 기관지확장제 반응</strong></td><td>안정기 기류제한의 객관적 평가. 천식은 가변적 증상과 가변적 호기 기류(기관지확장제 반응 등)로 <mark style="color:$info;">[GINA 2026]</mark>, COPD는 적절한 임상 맥락에서 기관지확장제 투여 후 FEV₁/FVC ＜0.7로 진단 <mark style="color:$info;">[GOLD/GLI 2026]</mark>. 반응 음성만으로 천식을 배제하지 않으며, 경계 결과는 다른 날 재검. 급성 중증 호흡곤란에서 강제호기검사로 처치·이송을 지연하지 않음</td></tr><tr><td><strong><a href="../232_/244_-respiratory-allergy-tests.md#blood-gas">ABGA/VBG</a></strong></td><td>SpO₂-임상 불일치, 저산소혈증·환기부전, 산염기 이상 평가. VBG는 pH·HCO₃⁻ 평가와 고탄산혈증 선별에 활용할 수 있으나, 정확한 PaCO₂·PaO₂가 필요하면 ABGA 시행</td></tr><tr><td><strong><a href="../232_/242_-common-tests.md#cbc-differential">CBC</a> + <a href="../232_/242_-common-tests.md">CRP</a> / <a href="../232_/250_-infection-tests.md">PCT</a></strong></td><td>감염·염증 및 빈혈의 보조 평가. 단일 CRP/PCT 수치로 세균성·바이러스성 폐렴을 확진·배제하거나 영상으로 확인된 CAP의 초기 항균제 필요성을 결정하지 않음</td></tr><tr><td><strong><a href="../232_/243_-cardiovascular-tests.md#pe-diagnostic-pathways">D-dimer</a></strong></td><td>PE 사전확률이 낮거나 중간인 환자에서 배제 목적으로 사용; 50세 초과는 연령 ×10 ng/㎖ FEU의 연령보정 절단값 고려. 검사실 단위(FEU·DDU)와 분석법을 확인하고 해당 단위의 절단값을 사용. 높은 사전확률에서는 D-dimer보다 즉시 적절한 영상검사</td></tr><tr><td><strong><a href="../232_/243_-cardiovascular-tests.md">BNP / NT-proBNP</a></strong></td><td>심장성 호흡곤란 감별의 보조 검사. 급성과 비급성 절단값이 다르며 비만·HFpEF·심방세동·연령·신기능을 함께 고려</td></tr><tr><td><strong><a href="../232_/243_-cardiovascular-tests.md#high-sensitivity-troponin">High-sensitivity cardiac troponin</a></strong></td><td>ACS 의심 시 증상 발생 시점과 serial change를 포함하여 해석. PE에서는 심근 손상·위험도 평가에 보조적으로 사용</td></tr><tr><td><strong><a href="../232_/244_-respiratory-allergy-tests.md#pneumonia-severity-scores">CRB-65 / CURB-65 / PSI</a></strong></td><td>성인 지역사회획득폐렴의 중증도·치료 장소 결정을 돕는 보조도구이며 폐렴 진단검사가 아님 (☞ <a href="068_-pneumonia.md#undefined-7">폐렴</a>). BUN 측정이 어려운 일차진료에서는 CRB-65 활용 가능; 소아에는 적용하지 않음 <mark style="color:$info;">[NICE NG250]</mark></td></tr></tbody></table>
 
 ## <mark style="color:green;">Bedside 검사</mark>
 
@@ -128,15 +122,13 @@
 
 * SpO₂는 증상·호흡수·호흡노력·의식·기저 수치 및 경과와 함께 해석하고, 저관류·움직임·센서 위치·손발톱 도료 등 측정 오류를 먼저 확인
 * 대부분의 성인 급성 환자는 산소가 필요하면 SpO₂ 94\~98%를 목표로 적정. 단, 알려진 COPD 또는 고탄산혈증성 호흡부전 위험이 있으면 혈액가스 확인 전 88\~92%를 목표로 조절 산소 투여(소생 상황의 예외는 아래 참조) <mark style="color:$info;">\[BTS 2017]</mark>
-* 급성 천식(성인·청소년 및 6\~11세 소아)은 산소가 필요하면 SpO₂ 92\~95%를 목표로 적정; 일반 급성 환자의 목표 범위를 일률적으로 적용하지 않음 <mark style="color:$info;">\[GINA 2026]</mark>
-* 안정기·실내공기 호흡 상태에서 반복 확인된 PaO₂ ≤55 ㎜Hg 또는 SpO₂ ≤88%는 장기산소요법 평가 대상. COPD에서는 PaO₂ 56\~59 ㎜Hg 또는 SpO₂ 89%에 해당하면서 부종, Hct ≥55% 또는 ECG상 P pulmonale가 있는 경우도 평가 대상. 급성 악화 중 한 번 측정한 값만으로 결정하지 않고 안정 후 재평가 <mark style="color:$info;">\[ATS 2020]</mark>
+* 급성 천식(성인·청소년 및 6\~11세 소아)은 산소가 필요하면 SpO₂ 92\~95%를 목표로 적정 <mark style="color:$info;">\[GINA 2026]</mark>
+* 측정 방법·오류 원인과 장기산소요법 평가 기준은 임상 검사 파트에 정리 (☞ [맥박산소측정](../232_/244_-respiratory-allergy-tests.md#pulse-oximetry))
 
 {% hint style="danger" %}
 **SpO₂ 해석 주의 사항**
 
-**Occult hypoxemia** : 피부색이 짙은 환자에서는 실제 산소포화도보다 높게 표시되어 저산소혈증을 과소평가할 수 있음. 임상 소견과 불일치하거나 치료 결정에 정확한 산소화가 중요하면 ABGA로 확인
-
-**측정의 한계** : 말초 순환 저하, 움직임, 센서 부착 불량, 손발톱 도료 등은 측정 오차를 일으킬 수 있음. CO 중독에서는 SpO₂가 정상 또는 높게 보일 수 있으므로 의심하면 co-oximetry가 필요. 메트헤모글로빈혈증(dapsone, benzocaine 등 국소마취제, 질산염·아질산염 등 산화제 노출)에서는 SpO₂가 약 85% 부근에 머물고 산소 투여에도 표시값이 충분히 상승하지 않을 수 있으므로 co-oximetry로 확인. 빈혈에서는 SpO₂가 정상이어도 혈중 산소 함량과 조직 산소 전달이 부족할 수 있음
+**정상 SpO₂의 함정** : 피부색이 짙은 환자(occult hypoxemia)와 CO 중독에서는 실제보다 높게 표시되고, 메트헤모글로빈혈증에서는 산소 투여에도 약 85% 부근에 머물 수 있음. 빈혈에서는 SpO₂가 정상이어도 산소 전달이 부족할 수 있음. 임상 소견과 불일치하면 ABGA 또는 co-oximetry로 확인
 
 **고탄산혈증 위험 환자의 산소 투여** : 급성 환자에서 COPD가 알려져 있거나 비만저환기증후군·신경근육·흉벽 질환 등 위험이 있으면 과거 고탄산혈증 확인 여부와 무관하게 혈액가스 결과 전에는 대체로 88\~92%를 목표로 조절 산소 투여. 이후 pH·PaCO₂가 정상이고 과거 고탄산혈증성 호흡부전 및 낮은 평소 SpO₂가 없으면 94\~98%로 조정할 수 있으며, 산소 조정 후 30\~60분 내 혈액가스 재평가. 과도한 산소는 주로 V/Q 불균형 악화와 Haldane effect 등을 통해 PaCO₂를 상승시킬 수 있으나, 저산소혈증 환자에게 산소를 보류하지 않음. 단, 심정지·쇼크·임박한 심폐정지 등 소생이 필요한 상황에서는 초기 산소화·환기를 우선하고 긴급 혈액가스 결과와 임상 상태에 따라 산소 목표 및 환기 지원을 조정; 심폐소생술 중에는 가능한 최고 흡입산소농도를 사용 <mark style="color:$info;">\[BTS 2017]</mark>
 {% endhint %}
@@ -145,16 +137,14 @@
 
 * 급성 호흡곤란에서 흉부 X선·CT와 상호 보완적으로 사용하며 검사자 숙련도와 임상 맥락이 중요
 * 2025 ATS CAP 지침은 적절한 임상 숙련도가 있는 의료기관에서 성인 의심 CAP 진단에 lung ultrasound를 흉부 X선의 허용 가능한 대안으로 조건부 권고 <mark style="color:$info;">\[ATS 2025]</mark>
-
-<table><thead><tr><th width="160">POCUS 소견</th><th width="200">의미</th><th>대표 질환·주의점</th></tr></thead><tbody><tr><td><strong>A-line</strong><br>(수평 반향선)</td><td>검사 부위의 폐 aeration이 보존된 패턴</td><td>정상, 천식, COPD뿐 아니라 기흉에서도 가능; lung sliding 등과 통합</td></tr><tr><td><strong>다발성 B-line</strong><br>(수직 artifact)</td><td>Interstitial syndrome</td><td>심인성 폐부종, ILD, ARDS, 폐렴 등; 개수만이 아니라 양측성·분포·흉막선·심장 소견 평가</td></tr><tr><td><strong>Lung sliding 소실</strong></td><td>기흉 가능성을 높이는 소견 중 하나</td><td>단독 확진 소견 아님 - 무기폐, 주기관지 삽관, 흉막유착, 중증 폐질환 등에서도 소실 가능</td></tr><tr><td><strong>Lung point</strong></td><td>전형적인 경우 기흉에 매우 특이적</td><td>Pseudo-lung point에 주의하며, lung point가 없다고 기흉을 배제할 수 없음</td></tr><tr><td><strong>Consolidation +</strong><br><strong>air bronchogram</strong></td><td>폐실질 경화</td><td>Dynamic air bronchogram은 폐렴을, static air bronchogram·lung pulse는 무기폐를 더 지지</td></tr><tr><td><strong>흉막액</strong></td><td>무에코 또는 복합성 흉막강 액체</td><td>흉막삼출·농흉·혈흉; 양·격벽·주변 폐실질과 안전한 천자 위치 평가</td></tr></tbody></table>
+* Lung sliding 소실은 단독으로 기흉을 확진하지 않고, lung point가 없다고 기흉을 배제하지 않음. 다발성 B-line은 폐부종·ILD·폐렴에서 모두 나타나므로 분포와 심장 소견을 함께 평가
+* 소견별 의미와 주의점은 임상 검사 파트에 정리 (☞ [폐초음파](../232_/244_-respiratory-allergy-tests.md#lung-ultrasound))
 
 #### <mark style="color:$primary;">Peak Expiratory Flow (PEF) - 천식 악화 평가</mark>
 
-<table><thead><tr><th width="160">PEF (personal best 또는 예측치 대비)</th><th width="160">GINA 2026 임상 범주</th><th>평가 방향</th></tr></thead><tbody><tr><td>＞70%</td><td>경증 소견에 부합 가능</td><td>말하기·자세·RR·보조호흡근·SpO₂·공기 유입 및 치료 반응과 통합하여 판단; 흡입 기관지확장제 치료 후 반응 평가</td></tr><tr><td>50~70%</td><td>중등도 소견</td><td>즉시 흡입 기관지확장제 치료 및 전신 스테로이드 적용을 판단하고 1시간 이내 재평가; 악화·반응 불충분 시 상급 진료로 이송</td></tr><tr><td>＜50%</td><td>중증 또는 생명위협 소견</td><td>치료를 지연하지 말고 즉각 처치·이송; 측정이 불가능할 정도의 중증도 고려</td></tr></tbody></table>
-
-{% hint style="info" %}
-PEF 수치 하나로 천식 악화 중증도를 결정하지 않음. Drowsy/confused, cyanosis, silent/quiet chest는 PEF와 관계없이 즉각 처치·이송 대상이며, PEF 측정이 이를 지연해서는 안 됨. 치료 1시간 이내에 PEF·증상·SpO₂ 등을 재평가하고, 귀가는 PEF가 호전되어 ＞70%, 실내공기 SpO₂ ≥92%, 마지막 salbutamol 투여 후 최소 1\~2시간 경증 상태 유지 및 가정 내 관리 여건을 함께 확인하여 판단. 귀가 전 ICS 포함 유지 치료·흡입기 교육·행동계획·조기 추적을 마련 <mark style="color:$info;">\[GINA 2026]</mark>
-{% endhint %}
+* PEF(개인 최고치 또는 예측치 대비) ＞70%는 경증, 50\~70%는 중등도, ＜50%는 중증 또는 생명위협 소견에 해당 <mark style="color:$info;">\[GINA 2026]</mark>
+* PEF 수치 하나로 중증도를 결정하지 않음. 의식 저하·혼돈, 청색증, silent/quiet chest는 PEF와 관계없이 즉각 처치·이송하며, PEF 측정으로 처치를 지연하지 않음
+* 측정 방법과 해석은 임상 검사 파트, 치료 후 재평가와 귀가 기준은 천식 챕터에 정리 (☞ [최대호기유량](../232_/244_-respiratory-allergy-tests.md#peak-expiratory-flow), [천식](071_-asthma.md))
 
 ***
 
@@ -164,7 +154,7 @@ graph TD
     B -->|"Red Flags<br/>즉각 조치 항목 해당"| C["<b>즉각 처치 / 이송</b><br/>기도 · 산소화 · 환기<br/>원인별 응급 처치"]
     B --->|해당 없음| D["주 증상 + 발생 속도<br/>위험인자 분류"]
     D --->|호흡곤란| E["☞ 호흡곤란 챕터<br/>심장·폐·혈관·<br/>대사 원인"]
-    D -->|"성인 기침 ＜3주"| F["급성 기침<br/>Red Flags·폐렴·결핵<br/>가능성에 따라<br/>선별적 CXR·검사"]
+    D -->|"성인 ＜3주 또는<br/>소아 ≤4주 기침"| F["급성 기침<br/>Red Flags·폐렴·결핵<br/>가능성에 따라<br/>선별적 CXR·검사"]
     D -->|"성인 기침<br/>3주 이상~8주 이하"| F2["아급성 기침<br/>병력·진찰·CXR<br/>기존 적절한 영상 확인 후<br/>필요시 재촬영·추가 검사"]
     D -->|"성인 ＞8주 또는<br/>소아 ＞4주"| G["만성 기침<br/>원인 평가<br/>CXR + 시행 가능한<br/>spirometry<br/>성인: ±FeNO·호산구"]
     D -->|객혈| H["진성 객혈·<br/>중증도 확인<br/>CXR →<br/>적응증에 따라<br/>조영 CT/CTA·<br/>결핵 검사"]
@@ -195,7 +185,7 @@ class K,L,F2 lab
 
 ***
 
-### <mark style="color:orange;">흔한 진단 오류</mark>
+## <mark style="color:green;">흔한 진단 오류</mark>
 
 1. COPD 환자에서 곤봉지 무시 → COPD 자체의 전형 소견이 아니므로 폐암·기관지확장증·ILD 등 동반 질환을 우선 의심하고 흉부 영상검사 시행
 2. 정상 SpO₂만으로 안심 → 측정 오류·CO 중독·메트헤모글로빈혈증·빈혈을 고려하고 RR·의식·호흡노력·전신 상태와 통합; 불일치 시 ABGA/co-oximetry
@@ -205,7 +195,7 @@ class K,L,F2 lab
 6. 폐렴과 무기폐를 기관 편위만으로 구분 → 편위는 유의한 용적 감소 때만 나타날 수 있으며 기관지 개방성·영상·dynamic air bronchogram 등을 함께 평가
 7. COPD 환자에게 산소를 보류하거나 일반적인 악화에서 고농도 산소를 무조절 투여 → 저산소혈증은 즉시 교정하되 혈액가스 확인 전에는 대체로 88\~92%로 조절. 심정지·쇼크 등 소생 상황에서는 초기 산소화·환기를 우선하고 긴급 혈액가스 결과에 따라 조정
 8. 정상 청진으로 중증 호흡기 질환 배제 → PE·초기 폐렴·상기도 병변·천식의 silent chest 등에서는 청진이 정상 또는 미미할 수 있음
-9. 2주 이상 기침을 감기 후 기침으로만 판단 → 국내 결핵 유병 상황을 고려하여 흉부 X선과 필요시 객담 검사로 결핵을 확인
+9. 2주 이상 기침을 감기 후 기침으로만 판단 → 국내 결핵 유병 상황을 고려하여 흉부 X선과 필요시 객담 검사로 결핵을 확인 <mark style="color:$info;">\[질병관리청]</mark>
 
 ***
 
@@ -213,17 +203,17 @@ class K,L,F2 lab
 
 ### <mark style="color:orange;">진단별 항생제</mark>
 
-<table data-search="false"><thead><tr><th width="190">진단</th><th>항생제(성인 용량)</th><th width="150">기간</th></tr></thead><tbody><tr><td><strong><a href="060_-common-cold.md">감기</a>, <a href="069_-influenza.md">인플루엔자</a>, <a href="070_1_-covid-19.md">코로나19</a>, 합병증 없는 <a href="066_-acute-bronchitis.md">급성 기관지염</a>¹⁾</strong></td><td>쓰지 않음(세균 감염이 의심되면 별도 평가)</td><td>-</td></tr><tr><td><strong><a href="061_-acute-pharyngitis.md">GAS 인두염</a>·<a href="064_-tonsillitis.md">편도염</a></strong></td><td>amoxicillin 500 ㎎ bid 또는 1,000 ㎎ qd <mark style="color:blue;">[파목신]</mark></td><td>10일</td></tr><tr><td><strong><a href="065_-peritonsillar-abscess.md">편도주위농양</a>²⁾</strong></td><td>amoxicillin/clavulanate 625 ㎎ tid <mark style="color:blue;">[오구멘틴]</mark> + 배농 필요성 평가</td><td>통상 총 10일</td></tr><tr><td><strong><a href="068_-pneumonia.md">폐렴</a> - 동반 질환 없음³⁾</strong></td><td>amoxicillin 1 g tid <mark style="color:blue;">[파목신]</mark></td><td>5일(임상 안정성 확인)</td></tr><tr><td><strong><a href="068_-pneumonia.md">폐렴</a> - 동반 질환 있음⁴⁾</strong></td><td>β-lactam(amoxicillin/clavulanate 625 ㎎ tid <mark style="color:blue;">[오구멘틴]</mark>, cefpodoxime 또는 cefuroxime) + macrolide 또는 doxycycline <mark style="color:blue;">[모노신]</mark></td><td>5일(임상 안정성에 따라 조정)</td></tr><tr><td><strong><a href="072_-copd.md">COPD</a> 급성 악화 - 항생제 적응증 충족</strong></td><td>amoxicillin 500 ㎎ tid <mark style="color:blue;">[파목신]</mark>, doxycycline 1일차 100 ㎎ bid 이후 100 ㎎ qd <mark style="color:blue;">[모노신]</mark> 또는 clarithromycin 500 ㎎ bid <mark style="color:blue;">[클래리시드]</mark></td><td>5일</td></tr><tr><td><strong><a href="066_-acute-bronchitis.md">백일해</a></strong></td><td>azithromycin 1일차 500 ㎎, 이후 250 ㎎ qd <mark style="color:blue;">[지스로맥스]</mark> 또는 clarithromycin 500 ㎎ bid <mark style="color:blue;">[클래리시드]</mark></td><td>5일<br>7일</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="190">진단</th><th>항생제(성인 용량)</th><th width="150">기간</th></tr></thead><tbody><tr><td><strong><a href="060_-common-cold.md">감기</a>, <a href="069_-influenza.md">인플루엔자</a>, <a href="070_1_-covid-19.md">코로나19</a>, 합병증 없는 <a href="066_-acute-bronchitis.md">급성 기관지염</a>¹⁾</strong></td><td>쓰지 않음(세균 감염이 의심되면 별도 평가)</td><td>-</td></tr><tr><td><strong><a href="061_-acute-pharyngitis.md">GAS 인두염</a>·<a href="064_-tonsillitis.md">편도염</a></strong></td><td>amoxicillin 500 ㎎ bid 또는 1,000 ㎎ qd <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0570A0284"><mark style="color:blue;">파목신</mark></a><mark style="color:blue;">]</mark></td><td>10일</td></tr><tr><td><strong><a href="065_-peritonsillar-abscess.md">편도주위농양</a>²⁾</strong></td><td>amoxicillin/clavulanate 625 ㎎ tid <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1130A0289"><mark style="color:blue;">오구멘틴</mark></a><mark style="color:blue;">]</mark> + 배농 필요성 평가</td><td>통상 총 10일</td></tr><tr><td><strong><a href="068_-pneumonia.md">폐렴</a> - 동반 질환 없음³⁾</strong></td><td>amoxicillin 1 g tid <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0570A0284"><mark style="color:blue;">파목신</mark></a><mark style="color:blue;">]</mark><br>사용할 수 없으면 doxycycline 100 ㎎ bid <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1590B0042"><mark style="color:blue;">모노신</mark></a><mark style="color:blue;">]</mark></td><td>5일(임상 안정성 확인)</td></tr><tr><td><strong><a href="068_-pneumonia.md">폐렴</a> - 동반 질환 있음⁴⁾</strong></td><td>우선 선택 : amoxicillin/clavulanate 500/125 ㎎ tid <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1130A0289"><mark style="color:blue;">오구멘틴</mark></a><mark style="color:blue;">]</mark> + azithromycin 1일차 500 ㎎, 이후 250 ㎎ qd <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AGGGGA5794"><mark style="color:blue;">지스로맥스</mark></a><mark style="color:blue;">]</mark><br>대체 : β-lactam은 cefpodoxime 200 ㎎ bid <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0100A0334"><mark style="color:blue;">바난</mark></a><mark style="color:blue;">]</mark>, 병용 약제는 clarithromycin 500 ㎎ bid <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB1594"><mark style="color:blue;">클래리시드</mark></a><mark style="color:blue;">]</mark> 또는 doxycycline 100 ㎎ bid <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1590B0042"><mark style="color:blue;">모노신</mark></a><mark style="color:blue;">]</mark></td><td>5일(임상 안정성에 따라 조정)</td></tr><tr><td><strong><a href="072_-copd.md">COPD</a> 급성 악화 - 항생제 적응증 충족</strong></td><td>amoxicillin 500 ㎎ tid <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A0570A0284"><mark style="color:blue;">파목신</mark></a><mark style="color:blue;">]</mark>, doxycycline 1일차 100 ㎎ bid 이후 100 ㎎ qd <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11A1590B0042"><mark style="color:blue;">모노신</mark></a><mark style="color:blue;">]</mark> 또는 clarithromycin 500 ㎎ bid <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB1594"><mark style="color:blue;">클래리시드</mark></a><mark style="color:blue;">]</mark></td><td>5일</td></tr><tr><td><strong><a href="066_-acute-bronchitis.md">백일해</a></strong></td><td>azithromycin 1일차 500 ㎎, 이후 250 ㎎ qd <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AGGGGA5794"><mark style="color:blue;">지스로맥스</mark></a><mark style="color:blue;">]</mark> 또는 clarithromycin 500 ㎎ bid <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB1594"><mark style="color:blue;">클래리시드</mark></a><mark style="color:blue;">]</mark></td><td>5일<br>7일</td></tr></tbody></table>
 
 > _신기능이 정상인 성인 외래 환자 기준임. 알레르기, 신기능, 최근 항생제 사용, 임신, 병용약에 따른 선택과 용량 조정은 각 챕터를 따름. 같은 약이라도 질환별 용량·기간을 서로 바꾸어 적용하지 않음_\
 > ¹⁾_전신 상태가 매우 불량하거나 합병증 고위험군이면 예외적으로 항생제를 고려_\
 > ²⁾_경구 치료가 가능한 안정된 외래 환자에 해당하며, 당일 배농 필요성을 평가_\
 > ³⁾_호흡기 바이러스 양성이고 안정된 외래 환자는 세균 감염 가능성이 낮으면 항생제 보류를 고려할 수 있음_ <mark style="color:$info;">\[ATS 2025]</mark>\
-> ⁴⁾_병용요법을 쓸 수 없으면 respiratory FQ 단독요법을 제한적으로 고려하며, 투여 전 결핵 가능성을 평가_
+> ⁴⁾_병용요법을 쓸 수 없으면 levofloxacin 750 ㎎ qd 단독요법을 고려하며, 투여 전 결핵 가능성을 평가_
 
 ### <mark style="color:orange;">등교·출근 복귀 기준</mark>
 
-<table data-search="false"><thead><tr><th width="190">질환</th><th>복귀 기준</th></tr></thead><tbody><tr><td><strong><a href="061_-acute-pharyngitis.md">GAS 인두염</a>·<a href="064_-tonsillitis.md">편도염</a></strong></td><td>적절한 항생제 시작 후 최소 12~24시간이 지나고, 해열제 없이 발열이 없으며 전신 상태가 양호할 때. 성홍열·의료인·집단 유행 상황은 24시간 기준</td></tr><tr><td><strong><a href="069_-influenza.md">인플루엔자</a></strong></td><td>증상이 호전되고, 해열제 없이 정상 체온 회복 후 최소 24시간(해열제를 복용했다면 마지막 복용 후 48시간) 동안 발열이 없을 때</td></tr><tr><td><strong><a href="070_1_-covid-19.md">코로나19</a></strong></td><td>해열제 없이 발열이 없고 주요 증상이 호전된 뒤 최소 24시간(법적 의무가 아닌 권고)</td></tr><tr><td><strong><a href="066_-acute-bronchitis.md">백일해</a></strong></td><td>유효 항생제 치료 시작 후 5일(치료하지 않으면 기침 시작 후 21일)</td></tr><tr><td><strong><a href="070_-tuberculosis.md">결핵</a></strong></td><td>전염성 소실을 확인한 뒤 국가결핵관리지침의 기준에 따름</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="190">질환</th><th>복귀 기준</th></tr></thead><tbody><tr><td><strong><a href="061_-acute-pharyngitis.md">GAS 인두염</a>·<a href="064_-tonsillitis.md">편도염</a></strong></td><td>적절한 항생제 시작 후 최소 12~24시간이 지나고, 해열제 없이 발열이 없으며 전신 상태가 양호할 때. 성홍열·의료인·집단 유행 상황은 24시간 기준</td></tr><tr><td><strong><a href="069_-influenza.md">인플루엔자</a></strong></td><td>증상이 호전되고, 해열제 없이 정상 체온 회복 후 최소 24시간(해열제를 복용했다면 마지막 복용 후 48시간) 동안 발열이 없을 때</td></tr><tr><td><strong><a href="070_1_-covid-19.md">코로나19</a></strong></td><td>해열제 없이 발열이 없고 주요 증상이 호전된 뒤 최소 24시간(법적 의무가 아닌 권고). 복귀 후 5일간 마스크 착용 등 추가 예방 조치</td></tr><tr><td><strong><a href="066_-acute-bronchitis.md">백일해</a></strong></td><td>유효 항생제를 5일간 복용할 때까지(치료하지 않으면 기침 시작 후 21일)</td></tr><tr><td><strong><a href="070_-tuberculosis.md">결핵</a></strong></td><td>전염성 결핵은 효과적인 항결핵제 14일 이상 투여, 호흡기 증상 소실, 객담 도말 또는 배양 음전을 모두 충족하면 해제(예외 기준은 결핵 챕터 참조)</td></tr></tbody></table>
 
 > _기관·시설별 기준이 있으면 함께 확인함. 의료기관 종사자는 해당 기관의 감염관리 지침을 따름_
 
@@ -267,10 +257,6 @@ class K,L,F2 lab
 
   [https://pmc.ncbi.nlm.nih.gov/articles/PMC6942543/](https://pmc.ncbi.nlm.nih.gov/articles/PMC6942543/)
 
-* McKeever TM, et al. Using venous blood gas analysis in the assessment of COPD exacerbations: a prospective cohort study. Thorax. 2016;71(3):210-215. - COPD 악화에서 정맥혈 pH·HCO₃⁻의 활용과 PCO₂ 대체의 한계
-
-  [https://thorax.bmj.com/content/71/3/210](https://thorax.bmj.com/content/71/3/210)
-
 * BTS/ICS. Guideline for the ventilatory management of acute hypercapnic respiratory failure in adults. 2016. - 급성 고탄산혈증성 호흡부전 평가와 NIV 적용
 
   [https://doi.org/10.1136/thoraxjnl-2015-208209](https://doi.org/10.1136/thoraxjnl-2015-208209)
@@ -278,10 +264,6 @@ class K,L,F2 lab
 * ATS. Evaluation and Management of Obesity Hypoventilation Syndrome: An Official ATS Clinical Practice Guideline. 2019. - 비만저환기증후군의 정의와 진단 접근
 
   [https://doi.org/10.1164/rccm.201905-1071ST](https://doi.org/10.1164/rccm.201905-1071ST)
-
-* ATS. Home Oxygen Therapy for Adults with Chronic Lung Disease: An Official ATS Clinical Practice Guideline. 2020. - 안정기 중증 저산소혈증과 장기산소요법 평가 기준
-
-  [https://pmc.ncbi.nlm.nih.gov/articles/PMC7667898/](https://pmc.ncbi.nlm.nih.gov/articles/PMC7667898/)
 
 * GOLD/GLI. Joint statement from GOLD/GLI regarding the use of spirometry to define airflow obstruction and diagnose COPD. Eur Respir J. 2026;67(4):2502574. - 임상 맥락을 포함한 COPD 진단과 경계 결과 재평가
 
