@@ -302,6 +302,65 @@
 ***
 
 ```mermaid
+flowchart TD
+    Start["천식 의심<br/>만성 또는 반복적인<br/>호흡기 증상"]
+    Q4["중증 급성 악화 또는<br/>아나필락시스 징후가<br/>있는가?"]
+    Urgent["<u>즉시 응급 이송</u><br/>•이송 전 급성 악화<br/>치료 시작<br/>•아나필락시스 시<br/>에피네프린 IM 먼저"]
+    Q1["천식의 전형적인<br/>증상인가?"]
+    Q2["병력·신체검사가<br/>천식에 합당한가?"]
+    Q3["이미 ICS 포함 치료를<br/>받고 있는가?"]
+    Step1["위의 「ICS를 이미<br/>사용 중인 환자의<br/>진단 확인」에 따라 평가"]
+    Q7["대체 진단이<br/>확인되는가?"]
+    ResultAlt["대체 진단 치료"]
+    Q5["Spirometry 또는 PEF<br/>검사가 가능한가?"]
+    Q6["기관지확장제 전후<br/>검사에서 가변적 호기<br/>기류 제한이 있는가?"]
+    ResultAsthma3["<u>천식 진단</u><br/>ICS 포함 치료 시작"]
+    Repeat["•증상 시 반복 검사<br/>•기관지유발검사<br/>•바이오마커<br/>•대체 진단 검토"]
+    Q9["재평가 후 가변적 호기<br/>기류 제한이 있는가?"]
+    Refer["상급 의뢰"]
+    Empirical["다른 진단 가능성이<br/>낮으면 경험적<br/>ICS 포함 치료"]
+    Q8["1~3개월 후 증상과<br/>폐 기능(PEF 또는<br/>spirometry)이<br/>호전되는가?"]
+    ResultAsthma2["<u>천식으로 치료 지속</u><br/>가능한 시점에<br/>객관적 진단 근거 확인"]
+    Refer2["상급 의뢰"]
+    Start --> Q4
+    Q4 -- "예" --> Urgent
+    Q4 -- "아니오" --> Q1
+    Q1 -- "예" --> Q2
+    Q1 -- "아니오" --> Q7
+    Q2 -- "예" --> Q3
+    Q2 -- "아니오" --> Q7
+    Q7 -- "아니오" --> Q5
+    Q7 -- "예" --> ResultAlt
+    Q3 -- "예" --> Step1
+    Q3 -- "아니오" --> Q5
+    Q5 -- "예" --> Q6
+    Q5 -- "아니오" --> Empirical
+    Q6 -- "예" --> ResultAsthma3
+    Q6 -- "아니오" --> Repeat
+    Repeat --> Q9
+    Q9 -- "예" --> ResultAsthma3
+    Q9 -- "아니오" --> Refer
+    Empirical --> Q8
+    Q8 -- "예" --> ResultAsthma2
+    Q8 -- "아니오" --> Refer2
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef lab fill:#e8f8e8,stroke:#4caf50
+    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    class Start start
+    class Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9 decision
+    class Urgent emergency
+    class Repeat lab
+    class ResultAsthma3 diagnosis
+    class Empirical,ResultAlt care
+    class Step1 plain
+classDef caution fill:#fdebd0,stroke:#e67e22
+class Refer,Refer2 caution
+classDef followup fill:#d0e8ff,stroke:#1a6abf
+class ResultAsthma2 followup
 ```
 
 <p align="center"><strong>천식 진단 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : GINA 2026 Box 1-1)</mark></em></p>
@@ -410,12 +469,9 @@ flowchart LR
     Assess --> Adjust
     Adjust --> Review
     Review -- "반응과 목표에<br/>따라 반복" --> Assess
-    classDef plain fill:#ECECFF,stroke:#9370DB
-    classDef care fill:#e3f2ff,stroke:#2196f3
-    classDef followup fill:#d0e8ff,stroke:#1a6abf
-    class Assess plain
-    class Adjust care
-    class Review followup
+    style Assess fill:#fff,stroke:#333
+    style Adjust fill:#e3f2ff,stroke:#2196f3
+    style Review fill:#d0e8ff,stroke:#1a6abf
 ```
 
 <p align="center"><strong>개별화된 천식 관리 주기</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : GINA 2026 Box 3-3; 대한결핵 및 호흡기학회. 천식 진료지침 2026. 그림 4-2)</mark></em></p>
@@ -1024,8 +1080,8 @@ flowchart TD
 {% hint style="info" %}
 **국내 지침과 GINA 2026의 급성 악화 기준 차이**
 
-* 천식 진료지침 2026 : 중증 SpO₂ ＜90%, 성인 산소 목표 93\~95%, SABA 4\~10 puffs를 20분마다 최대 3회
-* GINA 2026 : 중증 SpO₂ ＜92%, 산소 목표 92\~95%, 중증도별로 나눈 더 적은 SABA 용량
+* **천식 진료지침 2026** : 중증 SpO₂ ＜90%, 성인 산소 목표 93\~95%, SABA 4\~10 puffs를 20분마다 최대 3회
+* **GINA 2026** : 중증 SpO₂ ＜92%, 산소 목표 92\~95%, 중증도별로 나눈 더 적은 SABA 용량
 * 이 책은 GINA 2026을 적용함. 단, 성인 호흡수는 Red Flags 공통 기준(≥30회/분)을 사용함
 {% endhint %}
 
@@ -1042,7 +1098,8 @@ flowchart TD
 #### <mark style="color:$primary;">평가</mark>
 
 * **아나필락시스 여부를 먼저 확인**
-  * 동반 시 : 에피네프린 근육주사를 먼저 투여하고, 이송을 준비하면서 필요시 흡입 기관지확장제 투여
+  * 동반 시 : 에피네프린을 먼저 대퇴부 전외측에 근육주사하고, 이송을 준비하면서 필요시 흡입 기관지확장제 투여 (☞ [아나필락시스](../230_/188_-anaphylaxis.md))
+  * 1 ㎎/㎖ 제제 0.01 ㎎/㎏(0.01 ㎖/㎏), 1회 최대 0.5 ㎎(0.5 ㎖); 반응이 부족하면 5분 후 반복
 * **아나필락시스가 아니면** SABA(또는 경증 시 ICS-formoterol) 투여를 시작하면서 중증도를 평가
   * 확인 항목 : 호흡곤란(말하기), 호흡수, 맥박수, 산소포화도, 폐 기능(PEF)
   * 경증 : 실내 공기 SpO₂ ≥94%, PEF ＞70%
@@ -1050,7 +1107,8 @@ flowchart TD
   * 중증 : SpO₂ ＜92% 또는 PEF ＜50% 등 (☞ 아래 알고리듬)
   * 소견이 서로 다르면 가장 심한 소견을 기준으로 판단하고, 생명 위협 징후가 있으면 수치와 관계없이 즉시 이송
 * **천식 외 원인 고려** : 기흉, ILO, 폐렴, 급성 심부전, 폐색전증 등
-* **감염 검사** : 유행 상황과 노출력을 고려하여 인플루엔자·코로나19 검사를 시행함. 만성 폐질환자는 인플루엔자 고위험군이므로, 임상적으로 의심되면 검사 결과를 기다리지 않고 항바이러스제를 시작함 (☞ [인플루엔자](069_-influenza.md), [코로나19](070_1_-covid-19.md))
+* **감염 검사** : 유행 상황과 노출력을 고려하여 인플루엔자·코로나19 검사를 시행함
+  * 만성 폐질환자는 인플루엔자 고위험군이므로, 임상적으로 의심되면 검사 결과를 기다리지 않고 항바이러스제를 시작함 (☞ [인플루엔자](069_-influenza.md), [코로나19](070_1_-covid-19.md))
   * 천식 환자에서 흡입용 zanamivir는 기관지경련 위험으로 사용하지 않음 <mark style="color:$info;">\[CDC]</mark>
 
 #### <mark style="color:$primary;">응급 이송</mark>
@@ -1060,27 +1118,31 @@ flowchart TD
 
 #### <mark style="color:$primary;">치료 시작</mark>
 
-* 아래 용량과 알고리듬은 **GINA 2026의 일차의료 접근**임(성인·청소년·6\~11세, salbutamol 100 ㎍/puff)
+* 아래 용량과 알고리듬은 GINA 2026의 일차의료 접근임(성인·청소년·6\~11세, salbutamol 100 ㎍/puff)
   * ＜18세 : PRAM 등 검증된 임상 점수를 함께 평가
-  * 6\~11세의 경증 악화 : SABA+spacer를 기본으로 선택. GINA가 함께 제시하는 budesonide-formoterol 160/4.5 2 puffs는 소아 허가용법 및 평상시 소아 AIR/MART 용법(80/4.5)과 다름
-* **흡입 방법** : pMDI+spacer로 **한 번에 1 puff씩** 투여하고(숨이 차서 호흡을 멈추기 어려우면 평상 호흡), salbutamol 등 서스펜션 제형은 **매 흡입(puff) 직전마다** 흔듦
+  * 6\~11세의 경증 악화 : SABA+spacer를 기본으로 선택
+    * GINA가 함께 제시하는 budesonide-formoterol 160/4.5 2 puffs는 소아 허가용법 및 평상시 소아 AIR/MART 용법(80/4.5)과 다름
+* **흡입 방법** : pMDI+spacer로 한 번에 1 puff씩 투여하고(숨이 차서 호흡을 멈추기 어려우면 평상 호흡), salbutamol 등 서스펜션 제형은 매 흡입(puff) 직전마다 흔듦
   * 처음 한 번만 흔들면 새 흡입기에서는 예상의 3배 이상, 많이 쓴 흡입기에서는 부족한 용량이 전달될 수 있음. 흔든 뒤 30초만 지나도 전달 용량이 크게 달라짐
-* **경증**(문장으로 대화 가능, 누울 수 있음)
-  * salbutamol 4 puffs 또는 budesonide-formoterol 160/4.5 ㎍ 2 puffs; 필요하면 30\~60분 후 1회 반복
+* **경증** (문장으로 대화 가능, 누울 수 있음)
+  * salbutamol 4 puffs 또는 budesonide-formoterol 160/4.5 ㎍ 2 puffs
+    * 필요하면 30\~60분 후 1회 반복
   * ICS-formoterol은 이후의 조절제 치료로 자연스럽게 이어지는 장점이 있음
-* **중등증**(구 단위로 대화, 앉는 것을 선호)
-  * salbutamol 4\~6 puffs 또는 네뷸라이저 2.5 ㎎ <mark style="color:blue;">\[벤토린 네뷸]</mark>; 필요하면 20\~30분 간격으로 최대 3회
+* **중등증** (구 단위로 대화, 앉는 것을 선호)
+  * salbutamol 4\~6 puffs 또는 네뷸라이저 2.5 ㎎ <mark style="color:blue;">\[벤토린 네뷸]</mark>
+    * 필요하면 20\~30분 간격으로 최대 3회
   * 필요시 ipratropium 병용 : 성인 네뷸라이저 500 ㎍, 1바이알 (소아 용량·반복 투여 ☞ 속효성 항콜린제)
   * 경구 스테로이드 시작
 * **중증·생명 위협** : 즉시 이송을 준비하면서 치료하고 지속 모니터링
-  * salbutamol 6\~10 puffs 또는 네뷸라이저 5 ㎎; 필요하면 20\~30분마다 반복
+  * salbutamol 6\~10 puffs 또는 네뷸라이저 5 ㎎
+    * 필요하면 20\~30분마다 반복
   * ipratropium 병용(용량은 중등증과 같음)
   * 산소, 전신 스테로이드 투여
 * **경구 스테로이드** : 경구 투여가 가능하면 주사제와 효과 차이 없음
   * 성인·청소년(≥12세) : prednisolone 40\~50 ㎎/d, 보통 5\~7일
   * 6\~11세 : prednisolone 1\~2 ㎎/㎏/d(최대 40 ㎎) 3\~5일 또는 dexamethasone 0.3\~0.6 ㎎/㎏/d(최대 12 ㎎) 1\~2일
 * **산소** : 중증·생명 위협 악화 또는 실내 공기 SpO₂ ＜92%에서 투여, 목표 SpO₂ 92\~95%
-  * 맥박산소측정기가 없어도 중증 악화에는 <mark style="background-color:red;">산소를 투여</mark>
+  * 맥박산소측정기가 없어도 중증 악화에는 산소를 투여
   * 임신부 : SpO₂ ≥95% 유지 (태아 저산소증 예방)
 * 1시간 이내에 반응 재평가(SpO₂, 호흡수, 보조호흡근 사용, 공기 유입, PEF) - 가능하면 spirometry(불가 시 PEF) 측정; 퇴원 전에도 재측정하여 천식 진단을 문서화
 * 악화되거나 호전 없으면 즉시 상위 기관으로 이송
@@ -1107,6 +1169,53 @@ flowchart TD
 ***
 
 ```mermaid
+flowchart TD
+    Start["천식 환자의<br/>급성 악화 증상<br/>(성인·청소년·6~11세)"]
+    B["•천식에 의한 증상인지 확인<br/>•사망 위험 요인 확인"]
+    AN["아나필락시스 징후가<br/>동반되는가?"]
+    EP["<u>즉시 응급 이송</u><br/>•에피네프린 IM 먼저<br/>•필요시 흡입 기관지확장제"]
+    SV["악화의 중증도는?"]
+    C["<u>경증</u>¹⁾<br/>•문장으로 대화,<br/>누울 수 있음<br/>•호흡수 정상~약간 증가<br/>•보조호흡근 사용 없음<br/>•SpO₂ ≥94%²⁾<br/>•PEF ＞70%³⁾"]
+    D["<u>중등증</u>¹⁾<br/>•구 단위로 대화,<br/>앉는 것을 선호<br/>•호흡수 증가(＜30회/분)<br/>•보조호흡근 사용,<br/>호기 천명<br/>•SpO₂ ≥92%²⁾<br/>•PEF 50~70%³⁾"]
+    E["<u>중증·생명 위협</u>(하나라도)<br/>•단어로만 말하거나 말하기·<br/>마시기·눕기 불가<br/>•호흡수 ≥30회/분<br/>•현저한 보조호흡근 사용<br/>•SpO₂ ＜92%²⁾<br/>•PEF ＜50%³⁾<br/>•호흡곤란 + 서맥<br/>•심한 호흡곤란 +<br/>HR ＞120회/분<br/>•silent chest, 기면,<br/>혼동, 청색증"]
+    H1["•salbutamol 4 puffs 또는<br/>budesonide-formoterol<br/>160/4.5 2 puffs⁴⁾<br/>•필요하면 30~60분 후<br/>1회 반복"]
+    H2["•salbutamol 4~6 puffs<br/>(네뷸 2.5 ㎎),<br/>20~30분 간격 최대 3회<br/>•필요시 ipratropium 네뷸<br/>500 ㎍(성인)⁵⁾<br/>•경구 스테로이드 시작"]
+    F["<u>즉시 이송하면서 치료</u><br/>•salbutamol 6~10 puffs<br/>(네뷸 5 ㎎),<br/>20~30분마다 반복<br/>•ipratropium 네뷸<br/>500 ㎍(성인)⁵⁾<br/>•전신 스테로이드<br/>•산소(목표 SpO₂ 92~95%²⁾)<br/>•지속 모니터링"]
+    R1["1시간 이내 재평가⁶⁾"]
+    R2["1시간 이내 재평가⁶⁾"]
+    F1["응급 이송"]
+    K1["퇴원 평가 및 준비"]
+    K2["퇴원 평가 및 준비"]
+    Start --> B
+    B --> AN
+    AN -- "예" --> EP
+    AN -- "아니오" --> SV
+    SV --> C
+    SV --> D
+    SV --> E
+    C --> H1
+    D --> H2
+    E --> F
+    H1 --> R1
+    H2 --> R2
+    R1 -- "호전" --> K1
+    R1 -- "악화 또는<br/>호전 없음" --> F1
+    R2 -- "악화 또는<br/>호전 없음" --> F1
+    R2 -- "호전" --> K2
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef followup fill:#d0e8ff,stroke:#1a6abf
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    class Start start
+    class AN,SV,R1,R2 decision
+    class EP,E,F,F1 emergency
+    class D caution
+    class H1,H2 care
+    class K1,K2 followup
+    class B,C plain
 ```
 
 > _¹⁾소견 중 가장 높은 중증도를 적용함. 성인 호흡수는 Red Flags 공통 기준(≥30회/분)을 사용함(GINA는 ＞30회/분). 2\~17세는 PRAM 등 임상 점수를 함께 평가함(경증 1\~3점, 중등증 4\~7점, 중증 8\~10점, 생명 위협 11\~12점)_\
@@ -1145,7 +1254,8 @@ flowchart TD
 * 성인 2\~7일 내, 소아 2\~5일 내 시행
 * 증상 및 징후 검토 : 악화가 호전되고 있는가? prednisolone을 계속해야 하는가?
 * 완화제 : 필요시 사용으로 감량
-* ICS 포함 치료 : 새로 시작하거나 단계를 올리고, 성인·청소년에서는 가능하면 GINA Track 1(ICS-formoterol MART)으로 전환. Track 2에서 일시적으로 올린 유지용량은 보통 2\~4주 후 이전 수준으로 감량하되, 장기간 조절 불량 배경에서 발생한 악화이고 흡입 기술·순응도가 양호하면 지속적인 단계 상향을 고려
+* ICS 포함 치료 : 새로 시작하거나 단계를 올리고, 성인·청소년에서는 가능하면 GINA Track 1(ICS-formoterol MART)으로 전환
+  * Track 2에서 일시적으로 올린 유지용량은 보통 2\~4주 후 이전 수준으로 감량하되, 장기간 조절 불량 배경에서 발생한 악화이고 흡입 기술·순응도가 양호하면 지속적인 단계 상향을 고려
 * 위험 요인 : 악화에 기여했을 수 있는 수정 가능한 요인(흡입기 사용법, 복약 순응도 등) 확인 및 교정
 * 행동계획 : 이해되었는가? 적절히 사용되었는가? 수정이 필요한가?
 * 지난 1년간 OCS 단기 투여가 1회를 넘으면 전문가 의뢰를 고려하고, 반복 악화·입원 또는 유지 OCS가 필요하면 조기에 의뢰
@@ -1157,7 +1267,7 @@ flowchart TD
 * 증상이 있을 때는 물론, 없을 때도 규칙적으로 증상 조절 여부, 위험인자, 약물 부작용 등을 평가
 * 진료 주기 : 치료 시작 1\~3개월 후 및 이후 매 3\~12개월
   * 악화 후에는 성인 2\~7일(소아 2\~5일) 내, 조절제 투여를 중단한 경우에는 3\~6주 후 F/U
-* 건강보험심사평가원 천식 적정성 평가는 폐기능검사 시행, 흡입 스테로이드 처방, 경구 스테로이드만 처방하는 비율 등을 평가함. 10차 평가에서 폐기능검사 시행률 41.5%, 흡입 스테로이드 처방 비율 51.8%, 경구 스테로이드만 처방받는 비율 19.5%로, 일차의료에서 폐기능검사와 ICS 처방의 개선 여지가 큼 <mark style="color:$info;">\[천식 진료지침 2026]</mark>
+* 건강보험심사평가원 천식 적정성 평가 항목 : 폐기능검사 시행, 흡입 스테로이드 처방, 흡입 스테로이드 없이 경구 스테로이드만 처방한 비율 등 <mark style="color:$info;">\[천식 진료지침 2026]</mark>
 
 ### <mark style="color:orange;">추적 방문에서 확인할 항목</mark>
 
@@ -1166,9 +1276,9 @@ flowchart TD
 * PEF 일지는 필요한 환자에서만 작성
   * 단기간 : 악화 회복 중이거나 치료를 변경한 후
   * 장기간 : 기류 제한을 잘 인지하지 못하는 환자, 갑작스러운 중증 악화 병력, 중증 천식
-* PEF 행동계획은 **안정 시 개인 최고치**를 기준으로 작성하고 1\~2년마다 또는 임상적으로 필요할 때 재확인
+* PEF 행동계획은 안정 시 개인 최고치를 기준으로 작성하고 1\~2년마다 또는 임상적으로 필요할 때 재확인
 
-<p align="center"><em><mark style="color:$info;">Ref. 대한결핵 및 호흡기학회. 천식 진료지침 2026. pp.107-108, 111-112, 186-187.</mark></em></p>
+<p align="center"><em><mark style="color:$info;">Ref. 대한결핵 및 호흡기학회. 천식 진료지침 2026.</mark></em></p>
 
 ### <mark style="color:orange;">치료에 잘 반응하지 않는 환자 - 조절 불량 체크리스트</mark>
 
@@ -1203,7 +1313,7 @@ flowchart TD
 
 > _BD = bronchodilator(기관지확장제). 2\~3개월 후 재검토; 반응 부적절하면 의뢰_
 
-<p align="center"><em><mark style="color:$info;">Ref. GINA. Global strategy for asthma management and prevention. 2026. Box 7-2; GOLD. 2027 Report. Figures 3.8~3.10.</mark></em></p>
+<p align="center"><em><mark style="color:$info;">Ref. GINA. Global strategy for asthma management and prevention. 2026. Box 7-2;</mark></em> <br><em><mark style="color:$info;">GOLD. 2027 Report. Figures 3.8~3.10.</mark></em></p>
 
 ### <mark style="color:orange;">천식과 COPD에서의 spirometry 특징</mark>
 
@@ -1241,7 +1351,7 @@ flowchart TD
 * 진단 : 운동 후 5, 10, 15, 30분에 FEV₁ 측정 → 운동 전 대비 ≥10% 감소 시 EIB를 지지(ATS 기준)
   * 천식 확진을 위한 GINA의 연령별 운동유발검사 기준과 구분
 
-<mark style="color:cyan;">**예방 및 치료**</mark>
+**예방 및 치료**
 
 * 운동 전 준비운동(warm-up)으로 운동 유발 기관지수축을 줄일 수 있음
 * 운동 15분 전 SABA 흡입 (매일 규칙적 단독 사용은 권고하지 않음). 평소 AIR/MART를 사용하는 환자는 처방된 저용량 ICS-formoterol을 운동 전에 사용할 수 있으며, 이 경우 별도 SABA는 통상 필요하지 않음
