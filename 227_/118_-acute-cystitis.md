@@ -186,7 +186,7 @@ flowchart TD
 ### <mark style="color:orange;">재발성 방광염의 예방</mark>
 
 * 증상이 생길 때마다 배양으로 감염을 확인하고, 급성 감염을 먼저 치료한 뒤 시작
-* 비항생제 예방을 먼저 시도하고, 효과가 없으면 항생제 예방을 고려. 제품별 용법과 금기 ☞ [재발성 UTI의 예방 요법](113_-urinary-tract-infection.md#drug-treatment)
+* 비항생제 예방을 먼저 시도하고, 효과가 없으면 항생제 예방을 고려. 제품별 용법, 금기와 처방례 ☞ [재발성 UTI의 예방 요법](113_-urinary-tract-infection.md#drug-treatment)
 * 비항생제 예방
   * 폐경 이행기·폐경 후 여성 : 질 estrogen
   * methenamine hippurate : 원인균·감수성 정보를 이용할 수 없거나 적절한 항생제가 없는 환자에서 선택
@@ -319,16 +319,6 @@ flowchart TD
 > 약제 정보: [<mark style="color:blue;">셉트린정 80/400 ㎎</mark>](https://www.health.kr/drug/A11A0500A0065)
 >
 > _✽임신 가능성, 수유, G6PD 결핍, 신기능과 ACEI·ARB·spironolactone·warfarin·methotrexate 병용 여부를 확인_
-
-> **처방례 4. 재발성 방광염, 성관계 후 1회 예방 요법**
->
-> ```
-> 보령니트로푸란토인캡슐 50 ㎎/C  2C  성관계 후 2시간 이내 1회, 음식과 함께
-> ```
->
-> 약제 정보: [<mark style="color:blue;">보령니트로푸란토인캡슐 50 ㎎</mark>](https://www.health.kr/drug/2018032600010)
->
-> _✽배양으로 확인된 재발이 성관계와 뚜렷하게 연관되고 비항생제 예방으로 조절되지 않는 환자에 대한 처방으로, 국제 지침에 근거한 허가 외 사용임. CrCl ≥60 ㎖/min과 G6PD 결핍 등 금기가 없음을 확인하고 6개월 이내에 재평가_
 
 ***
 
