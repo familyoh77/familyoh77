@@ -266,7 +266,7 @@ flowchart TD
 * A56.0 하부비뇨생식관의 클라미디아감염 Chlamydial infection of lower genitourinary tract
 * A59.00 편모충성 외음질염 Trichomonal vulvovaginitis
 * A59.08 기타 및 상세불명의 비뇨생식기계 편모충증 Other and unspecified urogenital trichomoniasis
-* A60.04† 여성 비뇨생식기관의 헤르페스바이러스감염 Herpesviral infection of female genitourinary tract
+* A60.04 여성 비뇨생식기관의 헤르페스바이러스감염(N77.0-N77.1\*) Herpesviral infection in female genitalia and urogenital tract organs(N77.0-N77.1\*)
 * N72 자궁경부의 염증성 질환 Inflammatory disease of cervix uteri
 * Z20.2 주로 성행위로 전파되는 감염에 접촉 및 노출 Contact with and exposure to infections with a predominantly sexual mode of transmission
 

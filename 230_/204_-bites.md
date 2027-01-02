@@ -192,11 +192,11 @@ flowchart TD
 
 ### <mark style="color:orange;">주요 특성</mark>
 
-* 고양이 물림 : 좁고 깊은 천공 상처가 흔하며 감염 위험이 높음. _Pasteurella multocida_가 빠르게 연조직염을 일으킬 수 있음
+* 고양이 물림 : 좁고 깊은 천공 상처가 흔하며 감염 위험이 높음. *Pasteurella multocida*가 빠르게 연조직염을 일으킬 수 있음
 * 사람 물림 : _Eikenella corrodens_, streptococci, _S. aureus_ 및 구강 혐기성균의 혼합감염이 흔함
 * 개 물림 : 압궤·열상 및 골절 위험이 있으며 _Pasteurella_, streptococci, staphylococci, 혐기성균을 고려함
 * _Capnocytophaga canimorsus_ : 특히 무비증·비장기능저하, 알코올사용장애·간경변 및 면역저하 환자에서 전격성 패혈증 위험이 있음
-* 설치류 : _Streptobacillus moniliformis_ 또는 _Spirillum minus_에 의한 쥐물음열(rat-bite fever)을 고려함
+* 설치류 : _Streptobacillus moniliformis_ 또는 *Spirillum minus*에 의한 쥐물음열(rat-bite fever)을 고려함
 
 ### <mark style="color:orange;">초기 평가</mark>
 

@@ -340,7 +340,7 @@ flowchart TD
 * **β-lactam 사용이 어려운 경우**
   * 경구 : Clindamycin 450 ㎎ qid
   * 정주/입원 : Clindamycin 600\~900 ㎎ q8h IV
-  * 비고 : [훌그램](https://health.kr/drug/A11A1270A0184)은 경미한 세균감염에 투여하지 않도록 경고하므로 경증에서는 알레르기 유형을 확인하여 대체 β-lactam 가능성을 먼저 평가; _C. difficile_ 관련 장염 등 주의; 배양에서 erythromycin-resistant/clindamycin-susceptible _S. aureus_가 확인되면 유도성 clindamycin 내성(D-test) 확인; D-test 양성이면 사용하지 않음
+  * 비고 : [훌그램](https://health.kr/drug/A11A1270A0184)은 경미한 세균감염에 투여하지 않도록 경고하므로 경증에서는 알레르기 유형을 확인하여 대체 β-lactam 가능성을 먼저 평가; _C. difficile_ 관련 장염 등 주의; 배양에서 erythromycin-resistant/clindamycin-susceptible *S. aureus*가 확인되면 유도성 clindamycin 내성(D-test) 확인; D-test 양성이면 사용하지 않음
 * **중등증 또는 경구치료가 부적절**
   * 정주/입원 : Cefazolin 2 g q8h IV, 또는 Ampicillin-sulbactam 3 g q6h IV, 또는 Nafcillin 2 g q4h IV
   * 비고 : 호전 시 조기 경구 전환 고려

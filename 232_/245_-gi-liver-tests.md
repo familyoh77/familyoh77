@@ -66,7 +66,7 @@
 
 **무엇을 보는가**
 
-* _H. pylori_의 현재 감염(활동성 감염) 여부와 제균 성공, 항생제 내성
+* *H. pylori*의 현재 감염(활동성 감염) 여부와 제균 성공, 항생제 내성
 
 <table><thead><tr><th width="190">검사</th><th width="250">장점</th><th>한계</th></tr></thead><tbody><tr><td><strong>요소호기검사 (UBT)</strong></td><td>민감도·특이도 ＞90%; 제균 확인의 국내 1차 선택. 국내에서 주로 쓰는 ¹³C-UBT는 비방사성</td><td>PPI·P-CAB, 항생제, bismuth 복용 시 위음성</td></tr><tr><td><strong>대변 항원 검사</strong></td><td>monoclonal 기반은 민감도·특이도 ＞90%; 제균 확인에 UBT와 동등한 대안</td><td>검체 취급·보관에 유의; 위음성 요인은 UBT와 같음</td></tr><tr><td><strong>혈청 항체</strong></td><td>산 억제제·항생제의 영향을 받지 않음</td><td>과거 감염과 현재 감염을 구별하지 못함; 제균 확인에 쓰지 않음</td></tr><tr><td><strong>급속요소분해효소검사 (RUT)</strong></td><td>내시경 중 빠르고 간단 (민감도 80~95%, 특이도 95~100%)</td><td>산 억제제·항생제·출혈 급성기에 위음성</td></tr><tr><td><strong>조직 검사</strong></td><td>위염 중증도·장상피화생 동시 평가</td><td>채취 부위에 따라 민감도 저하</td></tr><tr><td><strong>배양·DPO-PCR</strong></td><td>항생제 내성 확인 - DPO-PCR은 clarithromycin 내성 유전자(23S rRNA 변이) 검출</td><td>배양은 시간이 걸리고 복잡; PCR은 검사에 포함되지 않은 변이를 배제하지 못함</td></tr></tbody></table>
 
@@ -339,7 +339,7 @@
 * 대변 배양 : _Salmonella_, _Shigella_, _Campylobacter_, _Yersinia_, STEC 등 세균 - 항균제 감수성과 역학 조사 자료
 * 다중 PCR 패널(GI panel) : 세균·바이러스·원충을 동시에 수 시간 안에 검출
 * _C. difficile_ 검사 : GDH(항원), toxin A/B EIA, NAAT(독소 유전자 PCR)
-* 원충 : _Giardia_ 항원·PCR, _Cryptosporidium_·_Cyclospora_는 별도 항원·PCR·특수 염색
+* 원충 : _Giardia_ 항원·PCR, _Cryptosporidium_·*Cyclospora*는 별도 항원·PCR·특수 염색
 
 **언제 시행하는가**
 
@@ -374,7 +374,7 @@
 **위양성·위음성**
 
 * _C. difficile_ : 생후 12개월 이하 영아는 보균이 흔해 검사하지 않음, 1\~2세는 다른 원인 배제 후 제한적으로; 형성변·무증상 검사와 치료 후 완치 확인 검사는 하지 않음
-* 일반 충란 검사만으로는 _Cryptosporidium_·_Cyclospora_를 놓침
+* 일반 충란 검사만으로는 _Cryptosporidium_·*Cyclospora*를 놓침
 * 대변 백혈구·lactoferrin·잠혈만으로 세균성 원인을 확정하거나 항생제를 결정하지 않음
 * 항생제 투여 후 채취한 검체는 배양 위음성
 
