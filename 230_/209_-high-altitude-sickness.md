@@ -1,4 +1,4 @@
-# 고소증 High-altitude Illness, AMS/HACE/HAPE
+# 고소증 High Altitude Sickness
 
 ## <mark style="color:green;">일반 사항</mark>
 
@@ -20,7 +20,7 @@
 * 젊은 연령은 위험 증가와 연관될 수 있으나, 성별과 평소 체력은 예측력이 낮음 <mark style="color:$info;">\[WMS 2024]</mark>
 * 조절된 고혈압·당뇨병·경증 만성폐질환 등은 AMS 자체의 독립 위험인자가 아닐 수 있으나, 고지대 여행의 안전성은 별도로 평가함(「특수 상황」 참조)
 
-### <mark style="color:orange;">위험도 평가 <mark style="color:$info;">\[WMS 2024]</mark></mark>
+### <mark style="color:orange;">위험도 평가</mark> <mark style="color:orange;"></mark><mark style="color:$info;"><mark style="color:orange;">\[WMS 2024]<mark style="color:orange;"></mark>
 
 해발 1,200 m 미만에서 출발하는 비순응 여행자 기준. 여러 항목이 해당하면 가장 높은 위험 범주를 적용함
 
@@ -73,21 +73,21 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 운동실조, 혼돈, 졸림, 자기관리 불능 또는 의식저하  `HACE`
-* 안정 시 호흡곤란, 청색증, 현저한 저산소증 또는 분홍색 거품가래  `HAPE`
-* 같은 고도의 동행자보다 현저한 운동 시 호흡곤란·운동능력 저하에 기침이 동반됨  `초기 HAPE`
-* 중증 AMS, 빠르게 악화되는 AMS 또는 스스로 안전하게 하강할 수 없는 상태  `중증 AMS` `HACE`
-* 새 국소 신경학적 결손·경련, 또는 흉통·호흡곤란  `뇌졸중` `급성관상동맥증후군` `폐색전증` `기흉`
+* 운동실조, 혼돈, 졸림, 자기관리 불능 또는 의식저하 `HACE`
+* 안정 시 호흡곤란, 청색증, 현저한 저산소증 또는 분홍색 거품가래 `HAPE`
+* 같은 고도의 동행자보다 현저한 운동 시 호흡곤란·운동능력 저하에 기침이 동반됨 `초기 HAPE`
+* 중증 AMS, 빠르게 악화되는 AMS 또는 스스로 안전하게 하강할 수 없는 상태 `중증 AMS` `HACE`
+* 새 국소 신경학적 결손·경련, 또는 흉통·호흡곤란 `뇌졸중` `급성관상동맥증후군` `폐색전증` `기흉`
 
 <mark style="color:$warning;">**당일 평가**</mark>
 
-* 중등도 AMS, 반복 구토 또는 유의한 기능 저하  `중등도 AMS` `탈수`
-* 발열 또는 편측성 폐소견이 있으나 즉각 조치 기준에는 해당하지 않음  `폐렴` `기타 감염`
-* 고도 노출 후 증상이 발생한 환자에게 중요한 심폐질환, 중증 OSA, 임신 등 고위험 상태가 동반됨  `기저질환 악화`
+* 중등도 AMS, 반복 구토 또는 유의한 기능 저하 `중등도 AMS` `탈수`
+* 발열 또는 편측성 폐소견이 있으나 즉각 조치 기준에는 해당하지 않음 `폐렴` `기타 감염`
+* 고도 노출 후 증상이 발생한 환자에게 중요한 심폐질환, 중증 OSA, 임신 등 고위험 상태가 동반됨 `기저질환 악화`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* HACE·HAPE나 중증 소견이 없는 경증 AMS, 또는 당일 평가 후 현 고도 관찰이 가능하다고 판단된 중등도 AMS  `경증 AMS`
+* HACE·HAPE나 중증 소견이 없는 경증 AMS, 또는 당일 평가 후 현 고도 관찰이 가능하다고 판단된 중등도 AMS `경증 AMS`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -102,7 +102,7 @@
 
 > _임상 진단·치료 기준으로 단독 사용하지 않으며, 점수 평가나 6시간 경과를 기다리느라 응급처치를 미루지 않음_
 
-### <mark style="color:orange;">임상 중증도 분류 <mark style="color:$info;">\[WMS 2024]</mark></mark>
+### <mark style="color:orange;">임상 중증도 분류</mark> <mark style="color:orange;"></mark><mark style="color:$info;"><mark style="color:orange;">\[WMS 2024]<mark style="color:orange;"></mark>
 
 <table><thead><tr><th width="150">분류</th><th>증상·징후</th></tr></thead><tbody><tr><td><strong>경증 AMS</strong></td><td>두통과 하나 이상의 동반 증상(구역·구토, 피로·쇠약, 어지럼); 증상이 모두 경증이며 특징적인 신경학적 징후는 없음</td></tr><tr><td><strong>중등도~중증 AMS</strong></td><td>두통과 하나 이상의 동반 증상이 중등도~중증이며 기능 저하가 동반될 수 있음</td></tr><tr><td><strong>HACE</strong></td><td>운동실조, 중증 무기력, 의식·정신상태 변화 또는 뇌병증; AMS 점수와 별도로 판정</td></tr></tbody></table>
 

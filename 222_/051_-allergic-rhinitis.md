@@ -154,7 +154,7 @@
 
 ### <mark style="color:orange;">감별</mark> <a href="#ar-vs-nar" id="ar-vs-nar"></a>
 
-#### <mark style="color:$primary;">AR vs 비-알레르기비염(NAR)</mark>  <a href="#ar-vs-nar" id="ar-vs-nar"></a>
+#### <mark style="color:$primary;">AR vs 비-알레르기비염(NAR)</mark> <a href="#ar-vs-nar" id="ar-vs-nar"></a>
 
 <table data-search="false"><thead><tr><th width="147">임상 특징</th><th>AR</th><th>NAR</th></tr></thead><tbody><tr><td><strong>발병 연령</strong></td><td>소아·청년기(대개 20세 이전)</td><td>성인기(대개 20세 이후)</td></tr><tr><td><strong>주요 악화 요인</strong></td><td>임상적으로 관련된 알레르겐 노출; 계절성 또는 통년성</td><td>온도·습도 변화, 냄새·연기·매연 등 자극 물질, 음식, 약물·호르몬 등; 지속성 또는 간헐성</td></tr><tr><td><strong>알레르기 가족력</strong></td><td>흔함</td><td>상대적으로 적음</td></tr><tr><td><strong>눈·코·인두 가려움</strong></td><td>흔하고 특징적</td><td>드묾</td></tr><tr><td><strong>발작성 재채기</strong></td><td>흔함</td><td>덜 현저하나 가능</td></tr><tr><td><strong>콧물</strong></td><td>수양성 콧물 흔함</td><td>흔함; 일부 표현형의 주증상</td></tr><tr><td><strong>코막힘·후비루</strong></td><td>가능</td><td>흔함</td></tr><tr><td><strong>코 점막 소견</strong></td><td>창백·부종이 흔하나 비특이적</td><td>정상·발적·부종 등 다양하며 단독 감별 불가</td></tr><tr><td><strong>알레르기 검사</strong></td><td>병력과 일치하는 피부단자검사 또는 혈청 특이 IgE 양성</td><td>대개 음성*</td></tr></tbody></table>
 
@@ -474,9 +474,14 @@ flowchart TD
 
 **소아의 경구 항히스타민제 용량 (대표 품목)**
 
-<table><thead><tr><th>성분명 [상품명]</th><th>연령</th><th>용법·용량</th></tr></thead><tbody><tr><td>levocetirizine<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11APPPPP0967"><mark style="color:blue;">씨잘액 0.5 ㎎/㎖</mark></a><mark style="color:blue;">]</mark></td><td>1세 이상~2세 미만<br>2~5세<br>6세 이상</td><td>1.25 ㎎(2.5 ㎖) qd<br>1.25 ㎎(2.5 ㎖) bid<br>5 ㎎(10 ㎖) qd</td></tr><tr><td>cetirizine<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB2527"><mark style="color:blue;">지르텍정 10 ㎎</mark></a><mark style="color:blue;">]</mark></td><td>6세 이상</td><td>10 ㎎ qd(취침 전); 이상반응에 민감하면 5 ㎎ bid</td></tr><tr><td>fexofenadine<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AHHHHH0324"><mark style="color:blue;">알레그라정 30 ㎎</mark></a><mark style="color:blue;">]</mark></td><td>6~11세</td><td>30 ㎎ bid(식전, 물과 복용)</td></tr><tr><td>olopatadine<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AKP08G1095"><mark style="color:blue;">올로윈정 5 ㎎</mark></a><mark style="color:blue;">]</mark></td><td>10세 이상</td><td>5 ㎎ bid(아침·취침 전)</td></tr></tbody></table>
+| 성분명 \[상품명]                                                                                                                                                                                       | 연령                                  | 용법·용량                                                        |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------- | ------------------------------------------------------------ |
+| <p>levocetirizine<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11APPPPP0967"><mark style="color:blue;">씨잘액 0.5 ㎎/㎖</mark></a><mark style="color:blue;">]</mark></p> | <p>1세 이상~2세 미만<br>2~5세<br>6세 이상</p> | <p>1.25 ㎎(2.5 ㎖) qd<br>1.25 ㎎(2.5 ㎖) bid<br>5 ㎎(10 ㎖) qd</p> |
+| <p>cetirizine<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB2527"><mark style="color:blue;">지르텍정 10 ㎎</mark></a><mark style="color:blue;">]</mark></p>       | 6세 이상                               | 10 ㎎ qd(취침 전); 이상반응에 민감하면 5 ㎎ bid                            |
+| <p>fexofenadine<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AHHHHH0324"><mark style="color:blue;">알레그라정 30 ㎎</mark></a><mark style="color:blue;">]</mark></p>    | 6\~11세                              | 30 ㎎ bid(식전, 물과 복용)                                          |
+| <p>olopatadine<br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AKP08G1095"><mark style="color:blue;">올로윈정 5 ㎎</mark></a><mark style="color:blue;">]</mark></p>       | 10세 이상                              | 5 ㎎ bid(아침·취침 전)                                             |
 
-> _※ 제품별 허가 용법 기준; 씨잘액은 1세 미만 투여 금기, 지르텍정은 6세 미만 투여 금기. 알레그라정 30 ㎎의 비염 적응증은 계절성 알레르기비염이며, 신부전 소아에서는 30 ㎎ qd로 시작. 소아 신장애 환자는 약제별 용량 조절 기준 확인. 기타 약제 ☞ [항히스타민제](../231_/212_-antihistamines.md)_
+> _※ 제품별 허가 용법 기준; 씨잘액은 1세 미만 투여 금기, 지르텍정은 6세 미만 투여 금기. 알레그라정 30 ㎎의 비염 적응증은 계절성 알레르기비염이며, 신부전 소아에서는 30 ㎎ qd로 시작. 소아 신장애 환자는 약제별 용량 조절 기준 확인. 기타 약제 ☞_ [_항히스타민제_](../231_/212_-antihistamines.md)
 
 ### <mark style="color:orange;">α-Adrenergic Agonist (코 울혈 제거제)</mark>
 
@@ -785,7 +790,7 @@ flowchart TD
 * 침구(매트리스·베개·이불)를 알레르겐 차단 커버로 감싸십시오.
 * 침구는 주 1회 세탁하십시오. 가능하면 세탁기의 60℃ 이상 세탁 코스를 이용하고 뜨거운 물에 의한 화상에 주의하십시오.
 * 카펫·봉제 인형은 가급적 없애거나 줄이십시오.
-* 실내 습도를 40~50%로 유지하십시오 (진드기는 고습도에서 번식).
+* 실내 습도를 40\~50%로 유지하십시오 (진드기는 고습도에서 번식).
 {% endhint %}
 
 {% hint style="success" %}

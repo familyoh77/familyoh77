@@ -18,7 +18,7 @@
 * _Trichomonas vaginalis_ : 이성애 남성에서 드물게 원인이 됨 (☞ [트리코모나스증](115_-1.STI.md#trichomoniasis))
 * 기타 : HSV, 아데노바이러스, _Haemophilus_, _Neisseria meningitidis_
 * NGU의 약 절반에서는 원인균이 확인되지 않음
-* _Ureaplasma parvum_, *Mycoplasma hominis*는 무증상 집락화가 흔하므로 다중 PCR에서 검출되었다는 이유만으로 치료하지 않음 (☞ [다중 PCR의 해석](115_-1.STI.md))
+* _Ureaplasma parvum_, _Mycoplasma homini&#x73;_&#xB294; 무증상 집락화가 흔하므로 다중 PCR에서 검출되었다는 이유만으로 치료하지 않음 (☞ [다중 PCR의 해석](115_-1.STI.md))
 
 ### <mark style="color:orange;">비-감염성</mark>
 
@@ -46,26 +46,26 @@
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 갑작스러운 심한 편측 음낭 통증, 구역·구토, 고환 상승 또는 비정상 방향  `고환염전`
-* 비대칭 다발 관절통, 건초염, 관절염 또는 점상·농포성 피부 병변(발열이 없어도 해당)  `파종성 임균 감염` `화농성 관절염`
-* 발열·오한·옆구리 통증과 저혈압 또는 의식 변화  `요로패혈증`
-* 소변을 전혀 보지 못하고 하복부가 팽만하거나 아픔  `급성 요폐`
-* 임신 가능성이 있는 환자의 복통, 질출혈 또는 실신  `자궁외임신`
+* 갑작스러운 심한 편측 음낭 통증, 구역·구토, 고환 상승 또는 비정상 방향 `고환염전`
+* 비대칭 다발 관절통, 건초염, 관절염 또는 점상·농포성 피부 병변(발열이 없어도 해당) `파종성 임균 감염` `화농성 관절염`
+* 발열·오한·옆구리 통증과 저혈압 또는 의식 변화 `요로패혈증`
+* 소변을 전혀 보지 못하고 하복부가 팽만하거나 아픔 `급성 요폐`
+* 임신 가능성이 있는 환자의 복통, 질출혈 또는 실신 `자궁외임신`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* **(당일)** 발열·오한과 옆구리·회음부 통증  `신우신염` `급성 세균성 전립선염`
-* **(당일)** 점진적으로 발생한 편측 음낭 통증·압통(발열이 없어도 해당)  `급성 부고환염`
-* **(당일)** 하복통·골반통과 자궁경부 운동통, 자궁 압통 또는 부속기 압통(경증 포함)  `PID`
-* **(당일)** 임신부에서 STI 확진  `수직감염 위험`
-* **(당일)** 임질 치료 3\~5일 후에도 증상이 호전되지 않거나 악화  `치료 실패` `재감염`
-* 소변 줄기가 가늘어지거나 배뇨가 어려움, 육안혈뇨  `요도 협착` `요도 이물`
-* NGU 치료를 마친 뒤에도 증상 지속·재발  `M. genitalium 감염` `재감염`
+* **(당일)** 발열·오한과 옆구리·회음부 통증 `신우신염` `급성 세균성 전립선염`
+* **(당일)** 점진적으로 발생한 편측 음낭 통증·압통(발열이 없어도 해당) `급성 부고환염`
+* **(당일)** 하복통·골반통과 자궁경부 운동통, 자궁 압통 또는 부속기 압통(경증 포함) `PID`
+* **(당일)** 임신부에서 STI 확진 `수직감염 위험`
+* **(당일)** 임질 치료 3\~5일 후에도 증상이 호전되지 않거나 악화 `치료 실패` `재감염`
+* 소변 줄기가 가늘어지거나 배뇨가 어려움, 육안혈뇨 `요도 협착` `요도 이물`
+* NGU 치료를 마친 뒤에도 증상 지속·재발 `M. genitalium 감염` `재감염`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* 파트너가 치료를 받지 않음  `재감염`
-* 골반·회음부·사정 관련 통증이 3개월 이상 지속  `만성 전립선염/만성 골반통증증후군`
+* 파트너가 치료를 받지 않음 `재감염`
+* 골반·회음부·사정 관련 통증이 3개월 이상 지속 `만성 전립선염/만성 골반통증증후군`
 
 ## <mark style="color:green;">진단</mark>
 
@@ -84,9 +84,9 @@
   * 남성 : 첫소변. 약 2시간 소변을 참은 뒤 채취 <mark style="color:$info;">\[질병관리청 2023]</mark>
   * 여성 : 질 면봉을 우선 사용. 자가 채취도 가능
   * 노출 부위에 따라 인두·직장 검체를 추가
-* **_M. genitalium_ NAAT** : 지속·재발 요도염에서 시행하고, 가능하면 macrolide 내성검사를 함께 의뢰 <mark style="color:$info;">\[CDC 2021]</mark>
+* _**M. genitalium**_**&#x20;NAAT** : 지속·재발 요도염에서 시행하고, 가능하면 macrolide 내성검사를 함께 의뢰 <mark style="color:$info;">\[CDC 2021]</mark>
   * BASHH 2026은 증상이 있는 모든 NGU 남성에서 첫 진료 때부터 권고
-* **_T. vaginalis_ NAAT** : 여성과 성관계하는 남성의 지속·재발 요도염
+* _**T. vaginalis**_**&#x20;NAAT** : 여성과 성관계하는 남성의 지속·재발 요도염
 * **HSV NAAT** : 심한 배뇨통, 요도구염, 궤양이 있을 때
 * **임균 배양·항균제 감수성검사** : 임질 치료 실패가 의심되면 재치료 전에 시행
 * **동반 STI 검사** : 매독, HIV 검사를 시행하고 B형간염 면역 여부를 확인 (☞ [성매개감염병](115_-1.STI.md))
@@ -190,7 +190,7 @@ flowchart TD
 * **대체 요법** : azithromycin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지스로맥스</mark>](https://health.kr/drug/A11AGGGGA5794)<mark style="color:blue;">]</mark> - doxycycline이 금기이거나 7일간 복용하기 어려운 환자
   * 500 ㎎ 1회, 이후 250 ㎎ qd ×4일 또는 1 g 1회 <mark style="color:$info;">\[CDC 2021]</mark>
   * BASHH 2026은 1 g 1회 요법을 더 이상 권고하지 않고, 첫날 1 g, 이후 500 ㎎ qd ×2일을 제시
-  * *M. genitalium*의 macrolide 내성을 유발할 수 있으므로 꼭 필요할 때만 선택
+  * _M. genitaliu&#x6D;_&#xC758; macrolide 내성을 유발할 수 있으므로 꼭 필요할 때만 선택
 * levofloxacin은 NGU의 대체 요법으로 권고되지 않음 <mark style="color:$info;">\[CDC 2021]</mark>. 클라미디아가 확인된 경우에만 고려
 
 #### <mark style="color:$primary;">임질이 확인되었거나 배제되지 않은 요도염</mark>
@@ -210,11 +210,11 @@ flowchart TD
   1. 분비물이나 백혈구 증가 등 객관적 염증 소견을 다시 확인
   2. 복약 불이행이나 치료받지 않은 파트너와의 재노출이 있으면 초기 치료를 반복하고 파트너를 치료
   3. 임질이면 배양·감수성검사를 시행하고 감염내과에 의뢰
-  4. NGU이면 *M. genitalium*을 검사하고, 여성과 성관계하는 남성은 *T. vaginalis*도 검사
+  4. NGU이면 _M. genitaliu&#x6D;_&#xC744; 검사하고, 여성과 성관계하는 남성은 _T. vaginali&#x73;_&#xB3C4; 검사
 * 원인균이 확인되지 않거나 두 번째 치료 후에도 지속되면 비뇨의학과에 의뢰
 * BASHH 2026은 doxycycline 치료 후 지속되는 NGU에 azithromycin(첫날 1 g, 이후 500 ㎎ qd ×3일)과 metronidazole(400\~500 ㎎ bid ×7일)의 병용을 제시
 
-#### <mark style="color:$primary;"><em>M. genitalium</em> 감염</mark> <a href="#m-genitalium" id="m-genitalium"></a>
+#### _<mark style="color:$primary;">M. genitalium</mark>_ <mark style="color:$primary;"></mark><mark style="color:$primary;">감염</mark> <a href="#m-genitalium" id="m-genitalium"></a>
 
 * 합병증이 없는 요도 감염에 적용. PID, 부고환염, 임신부는 의뢰
 * **macrolide 감수성이 확인됨** : doxycycline 100 ㎎ bid ×7일 → azithromycin 첫날 1 g, 이후 500 ㎎ qd ×3일(총 2.5 g) <mark style="color:$info;">\[질병관리청 2023, CDC 2021]</mark>
@@ -239,7 +239,7 @@ flowchart TD
 
 * 증상이 없어지면 임질·클라미디아 이외의 NGU는 추가 검사가 필요하지 않음
 
-<table data-search="false"><thead><tr><th width="180">원인균</th><th width="230">재감염 검사</th><th>완치판정검사</th></tr></thead><tbody><tr><td><strong>임질</strong></td><td>약 3개월 후</td><td>인두 임질 : 7~14일 후<br>임신부 : 인두 외 부위의 NAAT는 3주 이후<br>대체 약제로 치료했거나 증상이 지속되는 환자</td></tr><tr><td><strong>클라미디아</strong></td><td>약 3개월 후</td><td>임신부, 복약이 불확실하거나 증상이 지속되는 환자 : 약 4주 후</td></tr><tr><td><strong><em>M. genitalium</em></strong></td><td>-</td><td>질병관리청 : 증상과 관계없이 모든 환자에서 3주 이후<br>CDC, BASHH : 증상이 없으면 불필요</td></tr><tr><td><strong>트리코모나스증</strong></td><td>여성 : 약 3개월 후</td><td>증상이 지속되면 3주 이후 NAAT</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="180">원인균</th><th width="230">재감염 검사</th><th>완치판정검사</th></tr></thead><tbody><tr><td><strong>임질</strong></td><td>약 3개월 후</td><td>인두 임질 : 7~14일 후<br>임신부 : 인두 외 부위의 NAAT는 3주 이후<br>대체 약제로 치료했거나 증상이 지속되는 환자</td></tr><tr><td><strong>클라미디아</strong></td><td>약 3개월 후</td><td>임신부, 복약이 불확실하거나 증상이 지속되는 환자 : 약 4주 후</td></tr><tr><td><em><strong>M. genitalium</strong></em></td><td>-</td><td>질병관리청 : 증상과 관계없이 모든 환자에서 3주 이후<br>CDC, BASHH : 증상이 없으면 불필요</td></tr><tr><td><strong>트리코모나스증</strong></td><td>여성 : 약 3개월 후</td><td>증상이 지속되면 3주 이후 NAAT</td></tr></tbody></table>
 
 ## <mark style="color:green;">시술 및 기타 처치</mark>
 
@@ -316,7 +316,7 @@ flowchart TD
   * 힘줄 통증·부종, 새로운 저림, 심한 불안·혼란, 두근거림·실신은 중단하고 즉시 진료
 * **성관계 재개** - 약을 모두 복용하고(1회 요법은 7일 경과), 증상이 없어지고, 파트너도 치료를 마친 뒤
 * **파트너** - 증상이 없어도 검사·치료; 대상 기간은 원인균에 따라 다름
-* **추적 검사** - 임질·클라미디아는 약 3개월 후 재감염 검사; *M. genitalium*은 3주 이후 완치판정검사
+* **추적 검사** - 임질·클라미디아는 약 3개월 후 재감염 검사; _M. genitaliu&#x6D;_&#xC740; 3주 이후 완치판정검사
 * **재진 기준**
   * 갑작스러운 음낭 통증, 발진을 동반한 관절통, 소변을 전혀 보지 못함, 임신 가능성이 있는 복통·질출혈은 즉시 진료
   * 발열과 옆구리·회음부 통증, 점차 심해지는 음낭 통증, 하복통·골반통은 당일 진료
