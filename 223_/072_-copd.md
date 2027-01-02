@@ -242,6 +242,8 @@
 
 ## <mark style="background-color:$warning;">Management</mark>
 
+&#x20;  &#x20;
+
 * 동반 질환 관리
 * 비-약물 치료 : 금연, 적절한 영양 및 수분 공급, 활동적 생활 및 운동, 적정 체중 유지, 백신 접종 (인플루엔자, 폐렴구균, RSV, Tdap, 대상포진, COVID-19), 호흡 재활 치료 (Group B, E)
 * 약물 치료 : 기본 치료제 - 흡입 기관지확장제
@@ -379,7 +381,7 @@
   * 다른 SABA 흡입제, propranolol 등 비선택적 β 차단제와 병용하지 않음
 * 흡입 SABA : salbutamol
 * 흡입 LABA : 1일 2회 - formoterol, salmeterol; 1일 1회 - indacaterol, olodaterol, vilanterol
-* <mark style="background-color:red;">salmeterol 함유 흡입제는 코로나19 치료제인 팍스로비드와 병용하지 않음.</mark> 투여 기간에는 formoterol 함유 제제로 바꾸거나 다른 코로나19 치료제를 선택함
+* <mark style="background-color:red;">salmeterol 함유 흡입제는 코로나19 치료제인</mark> <mark style="color:blue;background-color:red;">팍스로비드</mark><mark style="background-color:red;">와 병용하지 않음.</mark> 투여 기간에는 formoterol 함유 제제로 바꾸거나 다른 코로나19 치료제를 선택함
 
 <table><thead><tr><th width="74">분류</th><th width="263">성분명 [상품명]</th><th width="294">흡입제 용량</th><th width="101">작용 시간(hr)</th></tr></thead><tbody><tr><td><strong>SABA</strong></td><td>salbutamol <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB1232"><mark style="color:blue;">벤토린 에보할러</mark></a><mark style="color:blue;">]</mark></td><td>100 ㎍/puff 1~2 puffs prn<br>외래 자가 사용: 24시간 최대 8회 분무</td><td>4~6</td></tr><tr><td><strong>LABA</strong></td><td>indacaterol <mark style="color:blue;">[온브리즈 흡입용캡슐]</mark></td><td><a href="https://www.health.kr/drug/2010082700002">150</a> 또는 <a href="https://www.health.kr/drug/2010082700003">300 ㎍</a>/C qd</td><td>24</td></tr></tbody></table>
 
@@ -414,13 +416,13 @@
 
 #### <mark style="color:$primary;">흡입 스테로이드 (ICS)</mark>
 
-##### <mark style="color:cyan;">사용 원칙</mark>
+**사용 원칙**
 
 * ICS는 적응증이 있는 환자에서 LABA+LAMA+ICS(triple therapy) 형태로 사용함. COPD에서 ICS 단독 유지 치료는 하지 않음
 * ICS+LABA는 천식이 동반된 환자(천식 지침에 따름)나 기존 ICS+LABA로 안정된 환자에서 사용함
 * ICS를 규칙적으로 사용하면 폐렴 위험이 증가할 수 있음
 
-##### <mark style="color:cyan;">시작 기준</mark>
+**시작 기준**
 
 * 초치료 : Group E이면서 호산구 ≥300 cells/㎕이면 LABA+LAMA+ICS를 고려함
 * LABA+LAMA 치료 중 중등도 또는 중증 악화 : 호산구 ≥100 cells/㎕이면 ICS를 추가함. 호산구 수가 많을수록 효과가 큼
@@ -430,7 +432,7 @@
   * 피하는 쪽 : 반복되는 폐렴, 호산구 ＜100 cells/㎕, 항산균 감염 병력
   * 악화 병력은 지속성 기관지확장제 유지 치료 중에 발생한 것을 기준으로 함. 요인이 엇갈리면 악화 예방 효과와 폐렴 위험을 비교하여 결정함
 
-##### <mark style="color:cyan;">중단 기준</mark>
+**중단 기준**
 
 * 부적절하게 시작했거나 효과가 없는 경우, 유의한 부작용 또는 중증·반복 폐렴이 발생한 경우에 중단을 고려함
 * 호산구 ≥300 cells/㎕이면 중단 후 악화 위험이 커지므로 신중히 결정함
@@ -465,7 +467,7 @@
     * 연 ≥2회 급성 악화 또는 입원으로 이어진 악화 ≥1회(투여소견서 참조)
   * 트림보우넥스트할러(DPI) : 급여와 공급 여부가 확인되지 않음(2026-12 기준)
 
-<table><thead><tr><th width="430">성분명 [상품명]</th><th>용법</th></tr></thead><tbody><tr><td><strong>fluticasone furoate / umeclidinium / vilanterol</strong> <br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2018051400010"><mark style="color:blue;">트렐리지 엘립타</mark></a><mark style="color:blue;">]</mark> ¹⁾</td><td>100/62.5/25 ㎍ 1 puff qd</td></tr><tr><td><strong>budesonide / glycopyrronium / formoterol</strong> <br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2021111000002"><mark style="color:blue;">브레즈트리 에어로스피어</mark></a><mark style="color:blue;">]</mark> ²⁾</td><td>160/7.2/5.0 ㎍/puff, 2 puffs bid</td></tr><tr><td><strong>beclomethasone / formoterol / glycopyrronium</strong> <br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2019091900051"><mark style="color:blue;">트림보우</mark></a><mark style="color:blue;">]</mark></td><td>100/6/12.5 ㎍/puff, 2 puffs bid<br>(전달용량 약 87/5/9 ㎍)</td></tr><tr><td><strong>beclomethasone / formoterol / glycopyrronium</strong> <br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2026060200001"><mark style="color:blue;">트림보우넥스트할러</mark></a><mark style="color:blue;">]</mark> (DPI) ³⁾ </td><td>100/6/12.5 ㎍, 2 puffs bid</td></tr></tbody></table>
+<table><thead><tr><th width="430">성분명 [상품명]</th><th>용법</th></tr></thead><tbody><tr><td><strong>fluticasone furoate / umeclidinium / vilanterol</strong><br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2018051400010"><mark style="color:blue;">트렐리지 엘립타</mark></a><mark style="color:blue;">]</mark> ¹⁾</td><td>100/62.5/25 ㎍ 1 puff qd</td></tr><tr><td><strong>budesonide / glycopyrronium / formoterol</strong><br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2021111000002"><mark style="color:blue;">브레즈트리 에어로스피어</mark></a><mark style="color:blue;">]</mark> ²⁾</td><td>160/7.2/5.0 ㎍/puff, 2 puffs bid</td></tr><tr><td><strong>beclomethasone / formoterol / glycopyrronium</strong><br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2019091900051"><mark style="color:blue;">트림보우</mark></a><mark style="color:blue;">]</mark></td><td>100/6/12.5 ㎍/puff, 2 puffs bid<br>(전달용량 약 87/5/9 ㎍)</td></tr><tr><td><strong>beclomethasone / formoterol / glycopyrronium</strong><br><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2026060200001"><mark style="color:blue;">트림보우넥스트할러</mark></a><mark style="color:blue;">]</mark> (DPI) ³⁾</td><td>100/6/12.5 ㎍, 2 puffs bid</td></tr></tbody></table>
 
 > _¹⁾트렐리지 엘립타 : 100/62.5/25 ㎍이 COPD 적응 용량;_ [_200/62.5/25_](https://www.health.kr/drug/2022092700002) _㎍은 천식 용량_\
 > _&#xB2;⁾표기 함량은 1 puff 기준. 브레즈트리는 글리코피로늄 14.4 ㎍ 함량의 천식 허가 제품이 별도로 있으므로 COPD 처방 시 7.2 ㎍ 함량 확인. 표는 대표 예시이며 동일 성분이라도 함량·적응증이 제품별로 다를 수 있음._ _에너제어_ _(_[150/50/80](https://www.health.kr/drug/2020122800012)_,_ [_150/50/160 ㎍_](https://www.health.kr/drug/2020122800013)_) 흡입용캡슐은 천식 허가 제품이므로 COPD 허가 triple therapy 표에서 제외_\
@@ -549,7 +551,7 @@
 
 ### <mark style="color:orange;">초기 약물 치료 (Initial Pharmacological Treatment)</mark>
 
-<table><thead><tr><th width="107">GOLD Group</th><th width="257">기준(약물 치료를 받지 않은 환자)</th><th>초치료</th></tr></thead><tbody><tr><td><strong>Group A</strong></td><td>중등도·중증 악화 0회/년 + <br>mMRC 0~1 및 CAAT/CAT ＜10</td><td><strong>LAMA</strong>(불가 시 속효성 기관지확장제)</td></tr><tr><td><strong>Group B</strong></td><td>중등도·중증 악화 0회/년 + <br>mMRC ≥2 또는 CAAT/CAT ≥10</td><td><strong>LABA+LAMA</strong>(불가 시 LAMA 또는 LABA 단독)</td></tr><tr><td><strong>Group E</strong></td><td>중등도 또는 중증 악화 ≥1회/년</td><td>LABA+LAMA; eos ≥300이면 LABA+LAMA+ICS 우선 고려</td></tr></tbody></table>
+<table><thead><tr><th width="107">GOLD Group</th><th width="257">기준(약물 치료를 받지 않은 환자)</th><th>초치료</th></tr></thead><tbody><tr><td><strong>Group A</strong></td><td>중등도·중증 악화 0회/년 +<br>mMRC 0~1 및 CAAT/CAT ＜10</td><td><strong>LAMA</strong>(불가 시 속효성 기관지확장제)</td></tr><tr><td><strong>Group B</strong></td><td>중등도·중증 악화 0회/년 +<br>mMRC ≥2 또는 CAAT/CAT ≥10</td><td><strong>LABA+LAMA</strong>(불가 시 LAMA 또는 LABA 단독)</td></tr><tr><td><strong>Group E</strong></td><td>중등도 또는 중증 악화 ≥1회/년</td><td>LABA+LAMA; eos ≥300이면 LABA+LAMA+ICS 우선 고려</td></tr></tbody></table>
 
 <p align="center"><em><mark style="color:$info;">Ref. GOLD 2027, Fig 3.8</mark></em></p>
 
@@ -889,7 +891,7 @@ flowchart TD
   * 중등도 악화 후에는 6개월, 중증 악화 후에는 1년까지 증가함
   * 악화 후 추적 때 심혈관 증상을 확인함
 
-<table data-search="false"><thead><tr><th width="102">점검 항목</th><th>퇴원 후 1~4주</th><th>퇴원 후 12~16주</th></tr></thead><tbody><tr><td><strong>생활 적응·</strong><br><strong>지원</strong></td><td>가정환경에서 자가 관리 가능 여부 및 보호자·돌봄 지원 확인</td><td>생활 적응, 일상생활 수행 및 지원 필요성 재평가</td></tr><tr><td><strong><mark style="background-color:red;">유지 치료</mark>·</strong><br><strong>흡입기</strong></td><td>치료 목적·복용법 이해, 순응도·부작용 및 흡입기 사용법 재확인</td><td>치료 이해·순응도와 흡입기 사용법 재평가, 필요시 <mark style="background-color:red;">유지 치료</mark> 조정</td></tr><tr><td><strong>산소치료</strong></td><td>장기 산소치료의 필요성과 처방 유량 재평가</td><td>산소치료 지속 필요성과 처방 유량 재평가</td></tr><tr><td><strong>신체 활동·</strong><br><strong>호흡 재활</strong></td><td>활동 능력 기록 및 호흡 재활 대상 여부 평가·연계</td><td>활동 능력·일상생활 수행과 재활 참여 상태 확인</td></tr><tr><td><strong>증상</strong></td><td>CAAT/CAT 또는 mMRC로 기록</td><td>동일 도구로 재평가하여 경과 비교</td></tr><tr><td><strong>폐기능</strong></td><td>-</td><td>회복 상태에서 spirometry(FEV₁ 포함) 재평가</td></tr><tr><td><strong>동반 질환</strong></td><td>심혈관질환 등 동반 질환의 상태와 치료 점검</td><td>동반 질환 및 추가 평가 필요성 재확인</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="102">점검 항목</th><th>퇴원 후 1~4주</th><th>퇴원 후 12~16주</th></tr></thead><tbody><tr><td><strong>생활 적응·</strong><br><strong>지원</strong></td><td>가정환경에서 자가 관리 가능 여부 및 보호자·돌봄 지원 확인</td><td>생활 적응, 일상생활 수행 및 지원 필요성 재평가</td></tr><tr><td><mark style="background-color:red;"><strong>유지 치료</strong></mark><strong>·</strong><br><strong>흡입기</strong></td><td>치료 목적·복용법 이해, 순응도·부작용 및 흡입기 사용법 재확인</td><td>치료 이해·순응도와 흡입기 사용법 재평가, 필요시 <mark style="background-color:red;">유지 치료</mark> 조정</td></tr><tr><td><strong>산소치료</strong></td><td>장기 산소치료의 필요성과 처방 유량 재평가</td><td>산소치료 지속 필요성과 처방 유량 재평가</td></tr><tr><td><strong>신체 활동·</strong><br><strong>호흡 재활</strong></td><td>활동 능력 기록 및 호흡 재활 대상 여부 평가·연계</td><td>활동 능력·일상생활 수행과 재활 참여 상태 확인</td></tr><tr><td><strong>증상</strong></td><td>CAAT/CAT 또는 mMRC로 기록</td><td>동일 도구로 재평가하여 경과 비교</td></tr><tr><td><strong>폐기능</strong></td><td>-</td><td>회복 상태에서 spirometry(FEV₁ 포함) 재평가</td></tr><tr><td><strong>동반 질환</strong></td><td>심혈관질환 등 동반 질환의 상태와 치료 점검</td><td>동반 질환 및 추가 평가 필요성 재확인</td></tr></tbody></table>
 
 <p align="center"><em><mark style="color:$info;">Ref. GOLD 2027, Fig 4.11</mark></em></p>
 
@@ -993,7 +995,7 @@ flowchart TD
 >
 > 약제 정보: [<mark style="color:blue;">소론도정 5 ㎎</mark>](https://www.health.kr/drug/A11A4290B0015) · [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
 >
-> _✽ 평가 결과 응급실·입원 치료가 필요하지 않은 중등증 환자의 예임. 임상적으로 유의한 급성 악화에서는 전신 스테로이드 5일 단기 요법을 사용하며, GOLD 기준 prednisolone 40 ㎎/d를 아침 식후 복용함(NICE는 30 ㎎/d). 항생제는 화농성 객담을 포함한 증상 조합, 이전 객담 배양 또는 기계환기 필요 등을 근거로 결정하며 CRP 상승만으로 시작하지 않음. 파목신은 페니실린 과민증·전염단핵구증(금기)을 확인하고, 중증 신장애에서는 투여 간격을 연장함. 페니실린을 쓸 수 없으면 모노신 또는 클래리시드를 선택하고 금기와 병용 금기 약제를 확인함. 벤토린은 위 외래 자가 사용 상한을 적용하며, 그 이상이 필요하면 임의 증량하지 않고 재평가함. 의료진 감시하 급성기 반복 투여는 별도 프로토콜로 시행함. 48\~72시간 내 반응을 확인하고 회복 후 <mark style="background-color:red;">지속성 기관지확장제</mark> <mark style="background-color:red;">유지 치료</mark>를 최적화함._
+> _✽ 평가 결과 응급실·입원 치료가 필요하지 않은 중등증 환자의 예임. 임상적으로 유의한 급성 악화에서는 전신 스테로이드 5일 단기 요법을 사용하며, GOLD 기준 prednisolone 40 ㎎/d를 아침 식후 복용함(NICE는 30 ㎎/d). 항생제는 화농성 객담을 포함한 증상 조합, 이전 객담 배양 또는 기계환기 필요 등을 근거로 결정하며 CRP 상승만으로 시작하지 않음. 파목신은 페니실린 과민증·전염단핵구증(금기)을 확인하고, 중증 신장애에서는 투여 간격을 연장함. 페니실린을 쓸 수 없으면 모노신 또는 클래리시드를 선택하고 금기와 병용 금기 약제를 확인함. 벤토린은 위 외래 자가 사용 상한을 적용하며, 그 이상이 필요하면 임의 증량하지 않고 재평가함. 의료진 감시하 급성기 반복 투여는 별도 프로토콜로 시행함. 48\~72시간 내 반응을 확인하고 회복 후 <mark style="background-color:red;">지속성 기관지확장제</mark>_ _<mark style="background-color:red;">유지 치료</mark>를 최적화함._
 
 ***
 
