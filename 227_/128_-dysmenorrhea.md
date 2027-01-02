@@ -2,349 +2,405 @@
 
 ## <mark style="color:green;">일반 사항</mark>
 
-* 월경통(dysmenorrhea) : 월경과 관련하여 발생하는 통증
-* 원발성 월경통 (SOGC Guideline No. 345, 2025) : 골반의 기질적 병변 없이 월경과 연관되어 발생하는 경련성 하복부 통증으로, 대개 월경 시작 무렵 시작하여 2\~3일 지속
-* 여성 골반통의 흔한 원인. 유병률과 중증 비율은 연구 대상·정의에 따라 크게 다르며, 청소년·젊은 여성에서 흔함; 나이가 들면서 감소하는 경향이 있으나 통증의 중증도와 학업·직장·수면 등 일상 기능 손상 정도를 함께 평가
-* 분류
-  * 원발성 : 기질적 질환 없이 대개 초경 후 배란 주기가 자리 잡으면서 시작(보통 6\~12개월 이후); 나이가 들면서 완화되기도 하나 개인차가 있음
-  * 2차성 : 기저 골반 병리에 의해 발생. 자궁내막증은 청소년에서도 중요하며 초경 후 이른 시기부터 증상이 나타날 수 있음; 발병 연령만으로 원발성·2차성을 구분하지 않음
+* 정의 : 월경과 관련하여 발생하는 통증
+* 원발성 월경통 : 골반의 기질적 병변 없이 월경 시작 무렵 시작하는 경련성 하복부 통증. 대개 초경 후 배란 주기가 자리 잡는 6\~12개월 사이에 시작
+* 2차성 월경통 : 자궁내막증, 자궁선근증 등 골반 질환에 의해 발생. 자궁내막증은 초경 후 이른 시기에도 발생하므로 나이만으로 원발성과 2차성을 구분할 수 없음
+* 역학 : 청소년과 가임기 여성의 50\~90%가 경험하며, 10\~15%는 반복하여 결석하거나 결근함 <mark style="color:$info;">\[Am Fam Physician 2021]</mark>
+* 경과 : 나이가 들거나 출산한 뒤 줄어들기도 하지만 지속되는 환자가 많음
 
 {% hint style="info" %}
 **진료 범위**\
-본 챕터는 원발성 월경통의 1차 의료 관리에 초점을 둠. 자궁내막증에 의한 2차성 월경통·만성 골반통의 상세 진단·치료는 부인과 전문 영역이므로, 본 챕터에서는 감별과 의뢰 시점만 다룸(SOGC Guideline No. 345, 2025).
+이 장은 원발성 월경통의 일차진료를 다룸. 자궁내막증 등에 의한 2차성 월경통은 감별과 의뢰 시점까지만 기술함
 {% endhint %}
 
 ## <mark style="color:green;">원인</mark>
 
-#### <mark style="color:$primary;">원발성 월경통</mark>
+### <mark style="color:orange;">병태생리</mark>
 
-* 배란 주기 말 progesterone 감소 → 자궁내막의 arachidonic acid 대사 및 prostaglandin(PGF₂α, PGE₂) 생성 증가 → 자궁근 과수축·혈관수축 및 자궁 허혈 → 통증
-
-#### <mark style="color:$primary;">2차성 월경통</mark>
-
-* 기저 골반 병리로 발생 : 자궁내막증, 자궁선근증(adenomyosis), 자궁근종, 골반염(PID), 폐쇄성 생식관 기형·자궁경부 협착 등. 골반 유착은 만성 골반통의 감별에 포함하되 통증과의 인과관계를 단정하지 않음
-* 구리 자궁내장치(Cu-IUD)는 특히 삽입 초기 월경량·월경통을 증가시킬 수 있음; 새로 발생한 심한 통증은 단순한 장치 부작용으로 판단하기 전에 위치 이상·임신·감염 등을 평가
-  * ※ levonorgestrel 방출 자궁내시스템(LNG-IUS)은 월경통 및 자궁내막증 관련 통증을 감소시킬 수 있음
+* 원발성 : 배란 주기 말에 progesterone이 감소하면 자궁내막에서 prostaglandin(PGF₂α, PGE₂) 생성이 증가하고, 이로 인한 자궁근 과수축과 혈관 수축, 자궁 허혈이 통증을 일으킴
+* 2차성 : 자궁내막증(가장 흔함), 자궁선근증(adenomyosis), 자궁근종, 골반염(PID), 폐쇄성 생식관 기형, 자궁경부 협착 등
+* 자궁 내 장치
+  * 구리 IUD : 특히 삽입 초기에 월경량과 월경통이 증가할 수 있음. 새로 생긴 심한 통증은 위치 이상, 임신, 감염을 먼저 확인
+  * levonorgestrel 방출 자궁 내 시스템(LNG-IUS) : 반대로 월경통과 자궁내막증 관련 통증을 줄임
 
 ### <mark style="color:orange;">위험인자</mark>
 
-※ 관련성이 보고된 요인이며 개별 환자에서 인과관계를 뜻하지 않음
-
-#### <mark style="color:$primary;">원발성</mark>
-
-* 불규칙 월경, 과다 월경
-* 빠른 초경(＜12세)
-* 젊은 연령(＜30세)
-* 우울, 불안, 스트레스
-* 흡연, 음주
-* 출산력 없음
-* 가족력
-
-#### <mark style="color:$primary;">2차성</mark>
-
-* 골반 감염
-* 구리 자궁 내 장치(특히 삽입 초기)
-* 골반 기형
-* 자궁내막증 가족력
+* 원발성 <mark style="color:$info;">\[Am Fam Physician 2021, SOGC 2025]</mark>
+  * 나이 ＜30세, 초경 ＜12세, 긴 월경 주기, 월경과다, 출산 경험 없음
+  * 월경통의 가족력
+  * 흡연, 음주, 저체중(BMI ＜20 ㎏/㎡), 신체 활동 부족
+  * 우울, 불안, 스트레스
+* 2차성 : 골반 감염, 구리 IUD(특히 삽입 초기), 생식관 기형, 자궁내막증의 가족력
 
 ## <mark style="color:green;">임상 양상</mark>
 
-※ 원발성과 2차성 월경통의 증상은 상당 부분 중첩되지만, 발병 시기·진행 양상·동반 증상(성교통, 배변통, 비월경성 골반통)·치료 반응이 감별에 중요함
-
-* 하복부/치골 상부의 경련 또는 통증; 간혹 허리, 대퇴부로 방사통
-  * 통증은 월경 출혈 직전 또는 시작과 함께 발생, 경증\~중증 강도로 간헐적으로 발생; 1\~3일에 걸쳐 점차 감소(출혈 전후로 오래 지속되거나 월경 사이에도 아프면 2차성 원인 재평가)
-* 구역, 설사, 복부 팽만감/복통
-* 불안, 피로감, 두통, 어지럼, 몸살
+* 부위 : 하복부와 치골 상부의 경련성 통증. 허리나 대퇴부로 퍼질 수 있음
+* 경과 : 월경 직전이나 시작과 함께 발생하여 월경량이 가장 많을 때 심하고 2\~3일 지속
+* 동반 증상 : 구역, 구토, 설사, 복부 팽만감, 두통, 어지럼, 피로
+* 2차성을 시사하는 단서 : 원발성과 증상이 상당 부분 겹치므로 통증의 시기와 경과, 동반 증상을 확인 <mark style="color:$info;">\[RCH 2025]</mark>
+  * 초경 때부터 심한 통증, 또는 수년간 월경통이 없다가 새로 발생한 통증
+  * 점차 심해지는 통증, 월경 후반에 심해지거나 월경 기간 외에도 있는 통증
+  * 성교통, 배변통, 월경 때 반복되는 배뇨통이나 혈뇨, 난임
+  * 월경과다, 월경 사이 출혈, 성교 후 출혈
+  * 진통제와 호르몬 치료에 반응이 부족함
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 임신 가능성과 급성 골반통, 특히 편측 통증·질출혈·실신·저혈압 동반  `자궁외임신`
-* 갑작스러운 심한 편측 하복부 통증과 구역·구토 ± 부속기 압통  `난소·부속기 염전`
-* 고열·오한, 심한 골반통과 복막 자극 징후 또는 전신 상태 불량  `골반농양` `복막염` `패혈증`
-* 다량 질출혈과 실신·저혈압·빈맥 등 혈역학적 불안정 동반  `중증 출혈`
+* 임신 가능성이 있는 여성의 급성 골반통(특히 편측), 질 출혈 또는 실신  `자궁외임신`
+* 갑작스러운 심한 편측 하복통과 구역, 구토  `난소 염전`
+* 심한 하복통·골반통과 고열, 복막자극징후 또는 심한 전신 증상  `중증 PID` `난관-난소농양`
+* 다량의 질 출혈과 실신, 저혈압 또는 빈맥  `중증 출혈`
+* IUD 삽입 중이나 직후의 심한 통증 또는 출혈  `자궁 천공`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* **(당일)** 골반통과 자궁경부 운동통·자궁 압통·부속기 압통 ± 발열·비정상 질분비물  `PID`
-* **(당일)** IUD 삽입 후 새로 발생한 심한 통증  `위치 이상` `천공` `PID` `임신`
-* **(당일)** 초경 무렵부터의 주기적 통증에 급성 요폐·심한 통증 동반  `유출로 폐쇄`
-* 초경 무렵부터 심한 주기적 통증, 특히 원발성 무월경·월경혈 배출 장애 동반  `유출로 폐쇄`
+* **(당일)** 하복통·골반통과 자궁경부 운동통, 자궁 압통 또는 부속기 압통(발열이 없어도 해당)  `PID`
+* **(당일)** IUD 사용 중 새로 생긴 골반통, 발열 또는 화농성 분비물  `PID` `위치 이상` `자궁외임신`
+* **(당일)** 초경이 없는 청소년의 주기적 하복통과 급성 요폐  `폐쇄성 생식관 기형`
+* 초경이 없는 청소년의 주기적 하복통, 또는 초경 직후부터 심한 월경통  `폐쇄성 생식관 기형`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* NSAID·호르몬제의 적절한 사용에도 지속되는 통증, 또는 약물 금기·불내성으로 치료가 어려움  `2차성 월경통`
-* 수년간 무증상이다가 새로 발생하거나 진행성으로 악화되는 월경통  `2차성 월경통`
-* 성교통·배변통·비월경성 골반통, 주기적 배뇨통·혈뇨, 난임 또는 자궁내막증 가족력 동반  `자궁내막증`
-* 결석·결근 등 일상 기능 저하, 월경과다·월경 사이 출혈 또는 골반 종괴 동반  `자궁근종` `자궁선근증`
+* 성교통, 배변통, 월경 기간 외의 골반통, 월경 때 반복되는 배뇨통이나 혈뇨, 난임  `자궁내막증`
+* 통증으로 반복되는 결석이나 결근, 자궁내막증의 가족력을 동반한 심한 월경통  `자궁내막증`
+* 수년간 없다가 새로 생기거나 점차 심해지는 월경통  `자궁선근증` `자궁내막증`
+* 월경과다, 월경 사이 출혈 또는 골반 종괴를 동반한 월경통  `자궁근종` `자궁선근증`
+* NSAID와 호르몬제를 적절히 사용해도 지속되는 통증  `2차성 월경통`
 
 ## <mark style="color:green;">진단</mark>
 
-### <mark style="color:orange;">병력·진찰 및 검사</mark>
+* 통증이 전형적이고 2차성을 시사하는 단서가 없으면 원발성으로 추정하여 바로 치료를 시작. 내진과 초음파는 치료를 시작하기 위한 필수 조건이 아님 <mark style="color:$info;">\[SOGC 2025]</mark>
+* 약물에 반응해도 자궁내막증을 배제하거나 원발성으로 확정할 수 없음. 2차성 월경통도 같은 호르몬 치료에 호전되기 때문임
 
-* 전형적인 주기성 통증이고 2차성 원인을 시사하는 소견이 없으면 임상적으로 원발성 월경통을 추정하여 경험적 치료 시작 가능. 모든 환자에게 골반 내진·초음파를 일률적으로 요구하지 않음; 기본적인 활력징후·복부 진찰은 시행 <mark style="color:$info;">[SOGC 2025]</mark>
-* 초진 문진 : 초경·월경 주기/출혈량, 통증 시작·지속·진행, 월경 사이 통증, 성교통·배변통·배뇨통, 성생활·임신 가능성, STI 위험, 자궁내막증 가족력, 기존 약제의 실제 용량·시점·반응 및 일상 기능 영향을 확인. 통증 점수와 증상·월경 일기를 추적에 활용
-* 비전형적 경과, 2차성 원인 의심 또는 경험적 치료 반응 부족 시 골반 진찰·초음파 등 추가 평가. 청소년의 문진은 사생활을 보장하고, 내진과 질식 초음파는 필요성·수용 가능성·동의를 고려하여 시행
+### <mark style="color:orange;">병력과 진찰</mark>
 
-<table><thead><tr><th width="180">검사</th><th>대상·해석</th></tr></thead><tbody><tr><td>소변/혈청 임신 검사</td><td>임신 가능성이 있거나 급성·비전형적 골반통이면 우선 시행. 너무 이른 시기의 소변검사 음성만으로 임신을 완전히 배제하지 않으며 임상적으로 의심되면 혈청 hCG·초음파 등으로 평가</td></tr><tr><td>임질·클라미디아 NAAT 등</td><td>STI 위험·자궁경부염·PID 의심 시. 골반 진찰과 함께 판단하며, 결과를 기다리느라 PID 치료를 늦추지 않음</td></tr><tr><td>CBC ± ferritin</td><td>월경과다, 창백·피로 등 빈혈 의심 시 선택적으로 시행</td></tr><tr><td>골반 초음파</td><td>2차성 원인 의심·비정상 진찰 소견·치료 반응 부족 시 시행. 자궁내막증이 의심되면 진찰이 정상이더라도 초음파를 시행하며, 적절하고 환자가 동의하면 질식 검사, 부적절하거나 원하지 않으면 경복부 검사 등을 선택</td></tr><tr><td>전문 초음파·골반 MRI</td><td>심부 자궁내막증·자궁선근증·해부학적 이상 의심 또는 기본 초음파로 불명확한 경우 선택. 전문 초음파와 MRI 중 임상 질문·검사자 전문성·접근성을 고려</td></tr></tbody></table>
+* 월경 : 초경 나이, 주기와 양, 월경 사이 출혈
+* 통증 : 시작 시점, 지속 기간, 진행 여부, 월경 기간 외의 통증, 성교통, 배변통, 배뇨통
+* 영향 : 통증 점수, 결석·결근과 수면 등 일상생활의 지장. 증상과 월경을 일기로 기록하여 추적에 활용
+* 배경 : 성생활과 임신 가능성, 성매개감염 위험, IUD 사용, 자궁내막증의 가족력
+* 이전 치료 : 약제의 실제 용량과 복용 시점, 효과와 부작용
+* 진찰 : 활력징후와 복부 진찰을 시행. 2차성이 의심되거나 치료 반응이 부족하면 골반 진찰을 추가
+* 청소년 : 보호자 없이 대화할 시간을 마련. 내진과 질식 초음파는 꼭 필요하고 본인이 동의할 때만 시행
 
-* **초음파·MRI 음성으로 표재성 자궁내막증을 배제할 수 없음.** CA-125 등 생체표지자를 자궁내막증의 진단·배제 목적으로 일상적으로 검사하지 않음 <mark style="color:$info;">[ESHRE 2022, NICE NG73]</mark>
-* ACOG 2026은 병력·증상·진찰에 따른 자궁내막증의 임상적 추정 진단으로 경험적 약물치료를 시작하면서 영상 평가를 병행할 수 있음을 명시. 수술적 확진을 모든 환자의 치료 전제로 요구하지 않으며, 영상 음성·치료 실패·수술 선호 등에 따라 전문의가 복강경의 이득과 위험을 함께 논의 <mark style="color:$info;">[ACOG CPG No. 11, 2026; ESHRE 2022]</mark>
-* 약물에 반응한다고 해서 자궁내막증을 배제하거나 원발성 월경통으로 확정하지 않음
-* 난소·부속기 염전이 의심되면 초음파를 기다리느라 응급 의뢰를 지연하지 않음
-* STI 위험 환자의 골반통에서 다른 원인이 확인되지 않고 자궁경부 운동통·자궁 압통·부속기 압통 중 하나 이상이면 PID 경험적 치료를 시작; 발열이 없어도 배제할 수 없음 <mark style="color:$info;">[CDC STI Treatment Guidelines]</mark>
+### <mark style="color:orange;">검사</mark>
 
-#### <mark style="color:$primary;">재평가·부인과 의뢰</mark>
+* 임신 검사 : 임신 가능성이 있거나 통증이 급성 또는 비전형적이면 먼저 시행. 매우 이른 시기에는 소변검사가 음성일 수 있으므로 임신이 의심되면 혈청 hCG와 초음파로 확인
+* 임질·클라미디아 NAAT : 성매개감염 위험이 있거나 자궁경부염, PID가 의심될 때
+  * 성매개감염 위험이 있는 여성의 골반통에서 다른 원인이 확인되지 않고 자궁경부 운동통, 자궁 압통, 부속기 압통 중 하나 이상이 있으면 결과를 기다리지 않고 PID 치료를 시작 <mark style="color:$info;">\[CDC 2021]</mark> (☞ [임질](115_-2.gonorrhea.md#drug-treatment))
+* CBC, ferritin : 월경과다, 피로, 창백으로 빈혈이나 철결핍이 의심될 때
+* 골반 초음파 : 2차성이 의심되거나, 진찰 소견이 비정상이거나, 치료 반응이 부족할 때
+  * 자궁내막증이 의심되면 진찰이 정상이어도 시행 <mark style="color:$info;">\[NICE NG73]</mark>
+  * 질식 초음파가 기본이며, 적절하지 않거나 원하지 않으면 경복부 초음파로 대신함
+  * 난소 염전이 의심되면 초음파를 기다리지 않고 응급 의뢰
+* 골반 MRI, 전문 초음파 : 심부 자궁내막증, 자궁선근증, 생식관 기형이 의심되거나 기본 초음파로 판단하기 어려울 때
+* 자궁내막증 진단
+  * 병력과 진찰로 추정되면 영상검사와 함께 경험적 약물 치료를 시작. 복강경 확진이 치료의 전제 조건은 아님 <mark style="color:$info;">\[ACOG 2026]</mark>
+  * 초음파와 MRI가 정상이어도 표재성 자궁내막증은 배제할 수 없음
+  * CA-125 등 생체표지자는 진단이나 배제에 쓰지 않음 <mark style="color:$info;">\[ESHRE 2022, NICE NG73]</mark>
 
-* 초경 무렵부터 매우 심한 통증, 진행성·비월경성 통증, 비정상 출혈·종괴, 성교통·배변통·주기적 배뇨 증상 등 2차성 원인의 단서가 있으면 초기부터 평가·의뢰
-* 통증으로 일상 기능이 손상되거나 치료 금기·불내성, 지속·재발 증상이 있으면 검사와 치료를 진행하면서 의뢰; 초음파가 정상이어도 해당
-* 본 장의 실무적 추적 기준 : 치료 시작 후 **2\~3주기 내** 통증·결석/결근·이상반응·실제 복약을 재평가. 호르몬 치료의 효과는 대개 약 3개월의 경과를 보되, 악화·경고 증상·기능 손상이 있으면 일찍 추가 평가하며 정해진 기간을 채우도록 기다리지 않음
-* 자궁내막종·장/방광/요관 침범 등 심부 자궁내막증 의심, 청소년의 난치성 통증은 관련 경험이 있는 부인과로 의뢰 <mark style="color:$info;">[NICE NG73, ESHRE 2022]</mark>
+### <mark style="color:orange;">감별</mark>
 
-### <mark style="color:orange;">감별 진단</mark>
-
-* 증상이 상당 부분 중첩되는 원발성 월경통과, 기저 병리가 있는 2차성 월경통의 감별이 핵심
-
-<table><thead><tr><th width="140">질환</th><th width="230">핵심 감별 포인트</th><th>확인 검사</th></tr></thead><tbody><tr><td>자궁내막증</td><td>진행성 통증, 성교통·배변통·주기적 배뇨 증상; 청소년에서도 발생</td><td>골반 초음파 ± MRI; 영상검사 음성이라도 배제 안 됨(상세 원칙은 위 "검사" 참조)</td></tr><tr><td>자궁선근증(adenomyosis)</td><td>월경과다·압통성 자궁 비대; 젊은 연령에서도 가능</td><td>골반 초음파/MRI</td></tr><tr><td>자궁근종</td><td>월경과다, 골반 압박감, 촉진되는 종괴</td><td>골반 초음파</td></tr><tr><td>골반염(PID)</td><td>발열, 비정상 질분비물, 부속기 압통</td><td>골반 진찰, 임신 검사·임질/클라미디아 NAAT; 초음파는 농양·다른 원인 의심 시</td></tr><tr><td>골반 유착</td><td>골반 수술·감염 병력, 만성 골반통 양상</td><td>병력·진찰과 다른 원인 배제; 유착 확인만을 위한 복강경·유착박리술을 일률적으로 권하지 않음</td></tr><tr><td>Cu-IUD 또는 IUD malposition 관련</td><td>삽입 후 새로 발생하거나 악화된 통증</td><td>병력, 초음파로 위치 확인</td></tr><tr><td>뮐러관 기형(폐쇄성)</td><td>초경 직후부터 심한 주기적 통증, 원발성 무월경 또는 월경혈 배출 장애</td><td>골반 초음파/MRI</td></tr></tbody></table>
-
-* 비부인과적 감별 : 과민성 장증후군, 염증성 장질환, 방광통증증후군, 복벽·골반저 근육통 등. 급성 비전형적 통증은 충수염·요로결석 등도 평가
+* 자궁내막증 : 진행하는 통증, 성교통, 배변통, 월경 때의 배뇨 증상. 청소년에서도 발생
+* 자궁선근증 : 월경과다, 커지고 압통이 있는 자궁. 젊은 나이에도 가능. 초음파나 MRI로 확인
+* 자궁근종 : 월경과다, 골반 압박감, 만져지는 종괴. 초음파로 확인
+* PID : 질 분비물, 자궁경부 운동통, 자궁 압통, 부속기 압통. 발열은 없을 수 있음. 초음파는 농양이나 다른 원인이 의심될 때 시행
+* IUD 관련 통증 : 삽입 후 새로 생기거나 심해진 통증. 초음파로 위치를 확인
+* 폐쇄성 생식관 기형(뮐러관 기형 등) : 초경 직후부터 심한 통증, 또는 초경 없이 반복되는 주기적 통증. 초음파나 MRI로 확인
+* 골반 유착 : 골반 수술이나 감염 병력이 있는 만성 골반통. 유착이 있어도 통증의 원인이라고 단정할 수 없으며, 통증 치료를 위한 복강경 유착박리술은 권하지 않음 <mark style="color:$info;">\[ACOG 2020]</mark>
+* 비부인과 질환 : 과민대장증후군, 염증성 장질환, 방광통증증후군, 복벽·골반저 근육통. 급성이면 충수염, 요로결석도 확인
 
 ***
 
 ```mermaid
-graph TD
-    A["월경과 연관된 하복부 통증"] --> B{"응급 징후?"}
-    B -- "있음" --> C["즉시 평가·응급 의뢰"]
-    B -- "없음" --> D["임신 가능성 확인·필요시 검사"]
-    D -- "임신 확인·배제 불가" --> I["임신 관련 평가·원인별 진료"]
-    D -- "임신 배제 또는 가능성 없음" --> E{"2차성 원인 단서 또는 뚜렷한 기능 손상?"}
-    E -- "있음" --> F["진찰·초음파와 치료 병행, 부인과 의뢰"]
-    E -- "없음" --> G["원발성 월경통 추정, 경험적 치료"]
-    G --> H["온열·운동과 NSAID 또는 호르몬 치료"]
-    F --> O["감염·기질적 질환 등 원인별 치료"]
-    H --> J{"통증·일상 기능 호전?"}
-    J -- "예" --> K["치료 유지, 새 증상·재발 추적"]
-    J -- "아니오" --> L["복약 시점·용량·순응도 확인, 교체·병용"]
-    L --> M["지속 시 2차성 원인 재평가·부인과 의뢰"]
-    M --> N["정상 영상이어도 자궁내막증 배제 불가"]
+flowchart TD
+    A["월경과 함께<br/>반복되는 하복부 통증"] --> B["Red Flags의<br/>즉각 조치 항목에 해당?"]
+    B -- "예" --> C["즉각 조치"]
+    B -- "아니오" --> D["임신 가능성?"]
+    D -- "있음" --> D1["임신 검사"]
+    D1 -- "양성 또는<br/>배제 불가" --> I["임신 관련 평가"]
+    D1 -- "음성" --> E["2차성을 시사하는 단서가<br/>있거나 일상에 지장이 큼?"]
+    D -- "없음" --> E
+    E -- "예" --> F["진찰, 골반 초음파<br/>통증 치료를 함께 시작"]
+    F --> F1["원인별 치료<br/>필요시 부인과 의뢰¹⁾"]
+    E -- "아니오" --> G["원발성 월경통으로 추정"]
+    G --> H1["온열, 운동<br/>NSAID"]
+    G --> H2["피임을 원함<br/>금기 확인 후<br/>복합 경구피임제"]
+    H1 & H2 --> J["2~3주기 내 호전?"]
+    J -- "예" --> K["유지, 추적"]
+    J -- "아니오" --> L["복용 시점·용량 확인<br/>약제 교체 또는 병용"]
+    L -- "통증 지속" --> M["2차성 원인 재평가<br/>부인과 의뢰¹⁾"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef question fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#ffdddd,stroke:#d32f2f
-    classDef care fill:#e3f2fd,stroke:#64b5f6
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef lab fill:#e8f8e8,stroke:#4caf50
+    classDef diagnosis fill:#fde8f0,stroke:#e91e8c
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef followup fill:#d0e8ff,stroke:#1a6abf
     class A start
-    class B,E,J question
+    class B,D,E,J decision
     class C emergency
-    class D,I,F,G,H,O,K,L,M,N care
+    class I,F,F1,M caution
+    class D1 lab
+    class G diagnosis
+    class H1,H2,L care
+    class K followup
 ```
 
-<p align="center"><strong>일차진료 원발성 월경통 진단·치료 알고리듬</strong></p>
+> ¹⁾_초음파가 정상이어도 자궁내막증을 배제할 수 없으므로, 의심되면 의뢰_
 
-<p align="center"><em><mark style="color:$info;">저자 재구성(참고 문헌: SOGC 2025; ACOG 2026; NICE NG73); 초기 치료는 2~3주기 내 재평가하며 악화 시 앞당김</mark></em></p>
+<p align="center"><strong>월경통의 진단 및 치료 알고리듬</strong></p>
+
+<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : SOGC, Primary Dysmenorrhea 2025; ACOG, Diagnosis of Endometriosis 2026; NICE NG73, Endometriosis)</mark></em></p>
 
 ***
 
 ## <mark style="background-color:$warning;">Management</mark>
 
-{% hint style="info" %}
-**단계별 치료 전략 (Step-wise Approach)**
-{% endhint %}
+### <mark style="color:orange;">치료 방침</mark>
 
-<table><thead><tr><th>단계</th><th>핵심 치료·평가</th><th>대상</th></tr></thead><tbody><tr><td>초기</td><td>운동·국소 온열 및 NSAID/호르몬 치료 선택(피임 희망·금기·선호 고려)</td><td>전형적 원발성 월경통</td></tr><tr><td>반응 부족</td><td>NSAID 시점·용량·순응도 확인 후 교체·호르몬 치료 병용; 지속 시 2차성 원인 평가</td><td>초기 치료 효과 부족</td></tr><tr><td>재평가</td><td>2차성 원인 재평가, 골반 초음파 ± 추가 검사, 필요시 부인과 의뢰</td><td>초기부터 2차성 단서·기능 손상, 또는 적절한 치료에도 지속·재발</td></tr></tbody></table>
+* 목표 : 통증 완화와 일상 기능의 회복
+* 초기 : 온열과 운동을 권하고, NSAID와 호르몬 치료 중 하나를 선택하거나 함께 시작. 금기, 피임 필요, 임신 계획, 환자의 선호에 따라 결정
+  * 피임을 원하지 않음 : NSAID
+  * 피임을 원함 : 금기가 없으면 복합 경구피임제 또는 LNG-IUS
+  * 임신을 시도 중 : 호르몬 치료는 맞지 않으므로 온열과 진통제로 조절
+* 반응 부족 : NSAID의 복용 시점과 용량을 먼저 확인한 뒤 다른 NSAID로 교체하거나 호르몬 치료를 병용
+* 통증으로 일상에 지장이 크면 치료를 시작하면서 자궁내막증을 함께 평가
 
-* NSAID와 호르몬 치료는 금기·피임 필요·임신 계획·선호에 따라 선택하며 병용 가능. 병용을 위해 반드시 2~3개월의 단독요법을 먼저 마칠 필요는 없음
-* 치료 목표는 통증 완화와 일상 기능 회복; 임신을 시도 중이면 피임·월경 억제 치료와 목표가 달라 별도 상담
+### <mark style="color:orange;">추적과 의뢰</mark>
 
-## <mark style="color:green;">비약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
+* 치료를 시작하고 2\~3주기 내에 통증, 결석·결근, 부작용, 실제 복용 방법을 확인. 통증이 심해지거나 새 증상이 생기면 더 일찍 평가
+* 호르몬 치료의 효과는 약 3개월 후에 판정
+* 3\~6개월 안에 호전되지 않으면 순응도를 확인하고 2차성 원인을 평가 <mark style="color:$info;">\[ACOG 2018]</mark>
+* 부인과 의뢰 : 초음파가 정상이어도 해당
+  * 증상이 심하거나 지속·재발할 때, 골반 진찰에서 이상 소견이 있을 때
+  * 초기 치료가 효과 없거나, 금기나 부작용으로 쓸 수 없을 때
+  * 자궁내막종 또는 장, 방광, 요관을 침범한 자궁내막증이 의심될 때
+  * 청소년의 월경통이 치료에 반응하지 않을 때
 
-* 국소 온열 치료(온찜질) : 통증 완화에 도움이 되며 NSAID와 함께 사용 가능. 2026년 체계적 문헌고찰에서도 효과를 지지하나 연구의 이질성·편향 위험을 고려하여 NSAID보다 우월하다고 일반화하지 않음; 피부에 직접 고온을 오래 적용하지 말고 수면 중 사용을 피하여 저온화상 예방 <mark style="color:$info;">[Yuan et al. 2026]</mark>
-* 규칙적 운동 : 증상 개선에 권고됨 <mark style="color:$info;">[SOGC 2025, conditional recommendation, low-certainty evidence]</mark>
-* 경피적 전기신경자극(TENS) : 보조 요법으로 고려 가능. 2024년 Cochrane 리뷰에서 고주파·저주파 모두 통증 감소 가능성을 보였으나 근거 확실성은 제한적 <mark style="color:$info;">[Cochrane 2024]</mark>
-* 침·경혈 자극, 생강 보충 : 환자가 원할 때 보조적으로 고려할 수 있으나 근거 확실성은 낮음 <mark style="color:$info;">[SOGC 2025, conditional, low-certainty]</mark>
-  * 생강 보충제는 연구별 제형·용량이 달라 표준 처방 용량을 제시하기 어려움. 상호작용과 임신 가능성을 확인
-* 요가·마사지 : 도움이 될 수 있으나 표준 약물치료를 대체하도록 권할 만큼 확실한 근거는 부족
-* 예방
-  * 건강한 식습관을 권장할 수 있으나 특정 식이요법을 월경통 예방 목적으로 권고할 충분한 근거는 제한적
-  * 금연, 수면·스트레스 관리, 증상 일기 활용을 권장; 통증을 심리적 문제만으로 돌리지 않음
-  * 2차성 : 성매개감염 예방(☞ 골반염 관련 챕터 참조)
+## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
+
+* 온열 : 하복부 온찜질. 단독으로 또는 NSAID와 함께 사용
+  * NSAID와 비슷한 진통 효과를 보고한 메타분석이 있으나 근거 확실성은 낮음 <mark style="color:$info;">\[Front Med 2026]</mark>
+  * 저온화상을 막기 위해 피부에 직접 대지 않고, 붙인 채 잠들지 않도록 안내
+* 규칙적 운동 : 증상 개선을 위해 권고 <mark style="color:$info;">\[SOGC 2025]</mark>
+* 경피적 전기신경자극(TENS) : 보조 요법. 고주파와 저주파 모두 통증을 줄일 수 있으나 근거 확실성은 낮음 <mark style="color:$info;">\[Cochrane 2024]</mark>
+* 경혈 자극, 생강 : 환자가 원하면 보조 요법으로 고려 <mark style="color:$info;">\[SOGC 2025]</mark>. 생강은 연구마다 제형과 용량이 달라 표준 용량을 정하기 어려움
+* 요가, 마사지 : 도움이 될 수 있으나 약물 치료를 대신할 만한 근거는 부족함
+* 생활 관리 : 금연, 절주, 충분한 수면, 스트레스 관리. 월경통을 예방하는 것으로 확인된 식이요법은 없음
+* 2차성 월경통의 예방 : 성매개감염 예방 (☞ [성매개감염병](115_-1.STI.md))
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
 ### <mark style="color:orange;">NSAID</mark>
 
-* 작용 : prostaglandin 합성을 억제시켜 통증 및 월경량을 줄임
-* 주기가 예측 가능하면 월경 예정일 1\~2일 전, 예측하기 어렵다면 통증 또는 출혈 시작 즉시 투여; 통증이 심한 첫 2\~3일간 규칙적으로 복용
-* 개별 NSAID 간 임상적 우월성은 명확하지 않으므로 효과·부작용·복용 편의성을 고려하여 선택(Cochrane 리뷰상 COX-2 선택적 억제제가 기존 NSAID보다 더 효과적이라는 근거는 없음)
-* 적절히 투여해도 효과가 적으면 다른 NSAID로 교체할 수 있으나 두 종류의 전신 NSAID를 동시에 복용하지 않음
-* acetaminophen도 사용할 수 있으나 NSAID보다 효과가 낮을 가능성이 있음(직접 비교 근거의 확실성은 낮음); NSAID 금기·불내성 시 대안. 간질환·음주 및 복합제의 성분 중복을 확인 <mark style="color:$info;">[Cochrane 2015]</mark>
-  * [타이레놀](https://www.health.kr/drug/2021082400002) 일반정·[ER](https://www.health.kr/drug/2022020300026) 등은 소화성궤양, 심한 간·신장애·심장기능저하, 아스피린 천식 또는 그 병력, TCA·바르비탈계 약물 복용 환자 등에서 금기임. 궤양 병력과 현재 궤양, 감량 가능한 신기능 저하와 심한 신장애를 구분하며 NSAID 금기라는 이유로 자동 대체하지 않음(☞ [통증](../220_/001_-pain.md))
-* 임신 가능성, 소화성 궤양·위장관 출혈, 신기능 저하, 심혈관질환, 항응고제 복용, NSAID 과민반응·천식을 확인. 최저 유효 용량을 필요한 기간만 사용하고 여러 NSAID의 중복 복용을 피함
+* prostaglandin 합성을 억제하여 통증과 월경량을 줄임. 1차 선택제
+* 시작 시점 : 주기가 규칙적이면 월경 예정일 1\~2일 전, 불규칙하면 출혈이나 통증이 시작되는 즉시
+* 기간 : 통증이 심한 첫 2\~3일 동안 시간을 정해 규칙적으로 복용
+* NSAID 사이에 효과 차이는 뚜렷하지 않고, COX-2 억제제가 더 효과적이라는 근거도 없음 <mark style="color:$info;">\[Cochrane 2015]</mark>. 부작용과 복용 편의에 따라 선택하며, 효과가 부족하면 다른 NSAID로 교체
 
-#### <mark style="color:$primary;">대표 약제</mark>
+#### <mark style="color:$primary;">용법</mark>
 
-* ibuprofen : 성인 [400 ㎎](https://www.health.kr/drug/A11A0500A0131) q6\~8h(이 용법에서는 1,200\~1,600 ㎎/일). 국내 경증·중등도 통증 허가 용량은 1회 200\~400 ㎎, 1일 3\~4회 <mark style="color:blue;">[부루펜 200 ㎎](https://health.kr/drug/A11A0500A0097)</mark>
-* naproxen sodium : 성인 550 ㎎ 초회 → 275 ㎎ q6\~8h; 제품 허가상 1일 최대 1,375 ㎎(월경곤란증 용법). 식약처 DUR 용량주의는 1,350 ㎎으로 표시되어 차이가 있으므로 실제 처방 시 해당 품목 허가와 DUR을 함께 확인 <mark style="color:blue;">[아나프록스 275 ㎎](https://www.health.kr/drug/A11ABBBBB2070)</mark>
+* ibuprofen 400 ㎎ tid\~qid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0131)<mark style="color:blue;">]</mark>
+* naproxen sodium 첫 회 550 ㎎, 이후 275 ㎎씩 6\~8시간 간격 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">아나프록스</mark>](https://www.health.kr/drug/A11ABBBBB2070)<mark style="color:blue;">]</mark>
+  * 1일 4정(1,100 ㎎) 이내로 처방. 허가 용법의 1일 최대량은 1,375 ㎎(5정)이지만 DUR 용량주의 기준인 1,350 ㎎을 넘음
+* 청소년 : 연령과 체중에 따라 감량. ibuprofen 11\~14세는 1회 200\~250 ㎎ tid\~qid (☞ [발열](../220_/011_-fever.md#antipyretics))
 
-※ 위 용량·처방례는 성인 기준. 청소년·저체중 환자는 연령·체중 및 제품 허가사항에 따라 개별 조정. naproxen sodium과 naproxen의 함량 표기를 혼동하지 않음
+#### <mark style="color:$primary;">금기와 주의</mark>
 
-### <mark style="color:orange;">호르몬 치료</mark>
+* 금기 : 소화성궤양, 중증 신·간·심장 기능 장애, 중증 고혈압, 중증 혈액 이상, NSAID 과민반응이나 아스피린천식
+  * 부루펜은 기관지천식, 위장관 궤양·출혈의 병력이 있어도 금기
+* 항응고제, 저용량 aspirin, SSRI, 스테로이드를 복용 중이면 위장관 출혈 위험이 커지므로 필요성과 PPI 병용 여부를 검토 (☞ [통증](../220_/001_-pain.md))
+* 두 가지 NSAID를 함께 투여하지 않음. 일반의약품 진통제의 복용 여부를 확인
 
-* 복합호르몬 피임제(CHC; estrogen + progestin)는 원발성 월경통의 초기 치료 선택지. 피임을 원하는 환자에서 특히 유용하며, NSAID 금기·불내성 또는 반응 부족 시에도 고려
-* 자궁내막증에 의한 월경통에서는 CHC 또는 progestin 제제를 1차 약물 치료로 고려할 수 있으며, LNG-IUS도 효과적
-* 첫 주기부터 효과가 나타날 수 있으나 통증·출혈 양상과 이상반응을 약 3개월에 걸쳐 평가
-* **SOGC 2025는 CHC의 연속·연장 주기를 권고**(strong, high). Cochrane 2023에서도 연속요법이 주기요법보다 통증을 더 줄일 가능성을 보였으나 직접 비교 근거는 제한적. 초기 점상출혈을 설명하고 환자 선호·내약성 및 국내 제품별 허가 용법에 맞추어 선택; 24/4 요법은 짧은 휴약 주기요법이며 무휴약 연속요법과 구분 <mark style="color:$info;">[SOGC 2025, Cochrane 2023]</mark>
-* 복용 중 간헐적 출혈 발생 가능(특히 치료 시작 2\~3개월간)
-* 중단 시 금단 출혈 및 월경통 발생 가능
-* CHC 처방 전 혈압 측정 및 흡연·VTE/혈전성향증·전조(aura) 편두통·유방암·간질환·산후 상태·병용약을 확인. 전조 편두통·중증 고혈압(수축기 ≥160 또는 이완기 ≥100 mmHg) 등은 금기; 조절된 고혈압이나 수축기 140\~159 또는 이완기 90\~99 mmHg도 일반적으로 피함. [야즈](https://www.health.kr/drug/A11AKP08G3788)·야스민 국내 허가는 **35세 이상 흡연자 금기** <mark style="color:$info;">[CDC U.S. MEC 2024, 국내 허가사항]</mark>
-* estrogen 금기·불내성 시 LNG-IUS 또는 적절한 progestin 단독 제제를 검토하되, 현재 유방암 등에서는 progestin도 부적절할 수 있어 제제별 적합성을 확인
-* 자궁내막증 치료용 dienogest 단독제는 원발성 월경통의 일반적인 피임약과 구분하며 **피임 효과를 전제로 사용하지 않음**. 해당 치료는 부인과와 상의(☞ 피임·자궁내막증 관련 챕터)
+### <mark style="color:orange;">Acetaminophen</mark>
 
-#### <mark style="color:$primary;">대표 제제</mark>
+* 500\~1,000 ㎎을 4\~6시간 간격, 최대 4 g/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀</mark>](https://www.health.kr/drug/2021082400002)<mark style="color:blue;">]</mark>
+* NSAID를 쓸 수 없을 때의 대안. SOGC는 NSAID와 함께 1차 선택제로 제시하지만 <mark style="color:$info;">\[SOGC 2025]</mark>, 진통 효과는 NSAID가 더 나은 것으로 보고됨 <mark style="color:$info;">\[Cochrane 2015]</mark>
+* 금기 : 소화성궤양, 중증 간·신장애, 중증 심장기능저하, 아스피린천식, TCA 또는 바르비탈계 약물 복용, 음주한 사람 (☞ [통증](../220_/001_-pain.md))
+  * NSAID 금기와 겹치는 항목이 많으므로, NSAID를 쓸 수 없다고 바로 교체하지 말고 금기를 다시 확인
 
-* <mark style="color:blue;">야즈</mark> (28T)(비급여) : 활성정 1정에 drospirenone 3 ㎎ + ethinyl estradiol 0.02 ㎎. 경구피임약 사용을 원하는 여성의 월경곤란증 치료 적응증 보유; 연분홍색 활성정 24일 → 흰색 위약 4일, **28정 복용 후 다음 날 새 포장 시작**
-  * 월경 1일째 시작이 기본 선택. 국내 허가상 월경 1일 이후 시작하는 경우 첫 7일간 비호르몬적 추가 피임 필요; 복용 누락·구토 시 해당 제품 지침 적용
-* <mark style="color:blue;">[야스민](https://www.health.kr/drug/A11AKP08F0334)</mark> (21T)(비급여) : 1정에 drospirenone 3 ㎎ + ethinyl estradiol 0.03 ㎎. 국내 적응증은 피임; 월경통 단독 적응증 없음. 기본 용법은 21일간 복용 → 7일간 휴약 → 새 포장; 연장 주기는 제품 허가의 별도 지시 확인
-* <mark style="color:blue;">[미레나](https://www.health.kr/drug/A11ABBBBB1200)</mark> 자궁 내 시스템 : levonorgestrel 52 ㎎ LNG-IUS; 국내 허가상 월경과다·월경곤란증 치료에는 삽입 후 5년, 피임에는 8년간 유효. 삽입·교체는 숙련된 의료진이 시행. 공개 확인한 급여기준상 월경과다 확진 또는 월경주기당 1\~2일 일상생활이 불가능한 월경곤란증 등이 급여 대상이며 피임 목적은 비급여. 기준 밖 치료 사용의 약값 전액 본인부담과 구분하고 실제 청구 시 현행 고시 확인
+### <mark style="color:orange;">복합 경구피임제</mark> <a href="#coc" id="coc"></a>
 
-* drospirenone 함유 CHC의 주의 : levonorgestrel 함유 CHC보다 VTE 위험이 높을 수 있음. 고칼륨혈증 소인·신기능 장애·부신부전 및 ACE 억제제/ARB·칼륨보존 이뇨제 등의 병용을 확인. 칼륨을 높이는 약물(장기 NSAID 포함)을 계속 복용하는 환자는 첫 주기 혈청 칼륨 검사 등 허가사항에 따라 관리
+* 배란과 자궁내막 증식을 억제하여 월경통을 줄임. 1차 치료이며 특히 피임을 원하는 환자에게 적합. NSAID를 쓸 수 없거나 효과가 부족할 때도 선택
+* drospirenone 3 ㎎/ethinyl estradiol 0.02 ㎎ : 활성정 24일, 위약 4일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">야즈</mark>](https://www.health.kr/drug/A11AKP08G3788)<mark style="color:blue;">]</mark>. 비급여
+  * 경구피임제로 피임하려는 여성의 월경곤란증에 허가됨
+  * 월경 첫날 시작. 그 뒤에 시작하면 첫 7일간 비호르몬 피임을 병행
+* drospirenone 3 ㎎/ethinyl estradiol 0.03 ㎎ : 21일 복용, 7일 휴약 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">야스민</mark>](https://www.health.kr/drug/A11AKP08F0334)<mark style="color:blue;">]</mark>. 비급여. 허가 적응증은 피임
+* 연속·연장 복용 : 휴약이나 위약 없이 활성정을 이어서 복용하는 방법. 월경 횟수를 줄이며, 주기적 복용보다 통증을 더 줄일 수 있어 권고됨 <mark style="color:$info;">\[SOGC 2025, Cochrane 2023]</mark>
+  * 부정 출혈이 더 흔하므로 미리 설명. 불편한 출혈이 지속되면 3\~4일 휴약을 고려하되, 시작 후 첫 21일 이내에는 휴약하지 않고 한 달에 1회를 넘기지 않음 (☞ [피임](131_-contraception.md))
+  * 야스민은 휴약 없이 다음 포장을 이어 복용하여 월경을 늦출 수 있음. 야즈의 위약을 생략하는 복용법은 허가 외 사용
+* 금기 (☞ [피임](131_-contraception.md))
+  * 35세 이상 흡연자, 조짐편두통, 중증 고혈압(수축기 ≥160 또는 이완기 ≥100 ㎜Hg)
+  * 정맥·동맥 혈전증 또는 그 병력, 혈전성향증, 허혈성 심장질환, 뇌혈관질환
+  * 유방암·자궁내막암(의심, 병력 포함), 중증 간질환, 간종양, 원인 미상의 질 출혈
+  * 야즈, 야스민 : 중등도 이상의 신장애, 부신기능부전, C형간염 직접작용 항바이러스제 투여 중, 수유부
+* 수축기 140\~159 또는 이완기 90\~99 ㎜Hg이거나 약물로 조절 중인 고혈압도 다른 방법을 우선 <mark style="color:$info;">\[CDC MEC 2024]</mark>
+* drospirenone 제제는 levonorgestrel 제제보다 정맥혈전색전증 위험이 높을 수 있음
+* 칼륨 : ACE 억제제, ARB, spironolactone, NSAID 등을 장기간 함께 쓰면 첫 주기에 혈중 칼륨을 검사
+* 시작 전 혈압을 측정하고 흡연, 편두통의 조짐, 혈전 병력, 출산 시기, 복용 약물을 확인
+* 첫 주기부터 효과가 나타날 수 있으나 약 3개월 후에 판정. 초기 2\~3개월의 부정 출혈은 흔함. 중단하면 월경통이 재발할 수 있음
 
-### <mark style="color:orange;">보조 요법</mark>
+### <mark style="color:orange;">Progestogen 제제</mark>
 
-* 진경제는 원발성 월경통의 표준 1차 치료가 아니며, NSAID·호르몬 치료를 대체하지 않음. 다른 경련성 복통이 동반될 때 해당 원인을 평가한 후 개별적으로 고려
-* omega-3 fatty acid, magnesium, vitamin B1, zinc 등은 일부 연구에서 효과가 보고되었으나 근거의 질과 일관성이 부족하여 일상적으로 권고하기 어려움
+* LNG-IUS 52 ㎎ <mark style="color:blue;">\[</mark>[<mark style="color:blue;">미레나</mark>](https://www.health.kr/drug/A11ABBBBB1200)<mark style="color:blue;">]</mark> : 장기간 피임을 원하거나, 월경과다가 있거나, estrogen을 쓸 수 없는 환자에게 적합
+  * 월경곤란증에 허가되었으며 이 목적의 유효 기간은 5년(피임은 8년)
+  * 급여 : 월경과다로 확진되었거나, 월경 주기마다 1\~2일간 일상생활이 불가능한 월경곤란증. 피임 목적은 비급여
+  * 금기 : 임신, 골반·생식기 감염, 자궁강 변형, 유방암, 원인 미상의 질 출혈
+* estrogen을 쓸 수 없고 LNG-IUS를 원하지 않으면 etonogestrel 이식제도 고려. 피임제이며 월경통 치료는 허가 외 사용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">임플라논엔엑스티</mark>](https://www.health.kr/drug/A11AIIIII0018)<mark style="color:blue;">]</mark>
+* dienogest 단독제는 자궁내막증 치료제. 피임 효과를 기대할 수 없으므로 비호르몬 피임을 병행하며, 부인과와 상의하여 투여
+
+### <mark style="color:orange;">기타 약제</mark>
+
+* 진경제 : 원발성 월경통의 1차 치료제가 아님. 다른 경련성 복통이 있으면 원인을 평가한 뒤 고려
+* omega-3, magnesium, Vit B1, zinc : 일부 연구에서 효과가 보고되었으나 근거가 부족하여 권하지 않음
 
 ## <mark style="color:green;">시술 및 기타 처치</mark>
 
-* 원발성 월경통 자체에 수술을 일상적으로 시행하지 않음. 최적화된 약물 치료에도 통증이 지속되거나 2차성 원인이 강하게 의심되면 전문의가 진단·치료 목적 복강경 등의 필요성을 개별 판단 <mark style="color:$info;">[SOGC 2025, strong recommendation, moderate-certainty evidence]</mark>
-* 수술 여부 결정 전 2차성 원인 및 비부인과적 골반통 원인을 포함한 충분한 재평가 필요
-* GnRH 작용제·길항제 등은 원발성 월경통의 통상적 1차 치료가 아님. 자궁내막증 관련 난치성 통증에서 전문의가 저에스트로겐 부작용·골건강·add-back 요법 및 국내 허가·급여를 검토하여 선택
+* 원발성 월경통에는 수술을 하지 않는 것이 원칙. 약물 치료를 충분히 조정해도 통증이 지속되거나 2차성 원인이 강하게 의심될 때만 고려 <mark style="color:$info;">\[SOGC 2025]</mark>
+* 복강경 : 자궁내막증이 의심되나 영상검사가 정상이거나, 약물 치료가 효과 없거나 맞지 않을 때 부인과에서 시행 여부를 결정 <mark style="color:$info;">\[ESHRE 2022]</mark>
+* 수술을 결정하기 전에 골반 진찰과 함께 복벽 근육통 등 비부인과 원인을 다시 확인
+* GnRH 작용제와 길항제 : 자궁내막증의 난치성 통증에 부인과에서 사용. 원발성 월경통의 치료제가 아님
 
 ***
 
 ## <mark style="color:red;">질병코드</mark>
 
-N94.4 원발성 월경통
+* N94.4 원발성 월경통 Primary dysmenorrhoea
+* N94.5 이차성 월경통 Secondary dysmenorrhoea
+* N94.6 상세불명의 월경통 Dysmenorrhoea, unspecified
 
-N94.5 이차성 월경통
-
-N94.6 상세불명의 월경통
-
-※ 원발성·2차성 여부가 아직 확인되지 않았다면 상세불명 코드를 고려하고, 평가 후 진단에 맞게 갱신
+> _원발성인지 2차성인지 확인되지 않았으면 N94.6을 쓰고, 평가 후 진단에 맞게 변경_
 
 ***
 
 ## <mark style="color:purple;">처방례</mark>
 
-> **처방례 1. 급성 통증**
+> **처방례 1. 원발성 월경통**
 >
 > ```
-> 부루펜정 200 ㎎/T  2T  tid  (통증이 심한 첫 2~3일)
+> 부루펜정 400 ㎎/T  1T  tid  월경 1~2일 전 또는 통증 시작부터 2~3일째까지
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">부루펜정 200 ㎎</mark>](https://health.kr/drug/A11A0500A0097)
+> 약제 정보: [<mark style="color:blue;">부루펜정 400 ㎎</mark>](https://www.health.kr/drug/A11A0500A0131)
 >
-> _✽ 월경 주기가 예측되면 시작 1\~2일 전, 예측하기 어려우면 통증·출혈이 시작될 때 복용. 1회 400 ㎎, 1일 1,200 ㎎의 성인 예시. 다른 NSAID와 중복하지 않음_
+> _✽주기가 규칙적이면 월경 예정일 1\~2일 전부터, 불규칙하면 출혈이나 통증이 시작될 때부터 복용. 천식과 위장관 궤양·출혈의 병력, 임신 가능성을 확인. 다른 NSAID와 함께 복용하지 않음_
 
-> **처방례 2. 반복되는 원발성 월경통(피임 원함)**
+> **처방례 2. 피임을 원하는 월경통**
 >
 > ```
-> 야즈정 28정/포장  1T  qd (활성정 24일 + 위약 4일, 다음 날 새 포장)
+> 야즈정 28정/팩  1T  qd  매일 같은 시각
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">야즈정 drospirenone 3 ㎎/ethinyl estradiol 0.02 ㎎</mark>](https://health.kr/drug/A11AKP08G3788)
+> 약제 정보: [<mark style="color:blue;">야즈정 drospirenone 3 ㎎/ethinyl estradiol 0.02 ㎎</mark>](https://www.health.kr/drug/A11AKP08G3788)
 >
-> _✽ 피임을 원하고 복합호르몬제 금기가 없는 환자에서 선택; 충분한 효과 발현까지 수개월 소요될 수 있음을 설명_
+> _✽혈압, 흡연, 조짐편두통, 혈전 병력, 신기능, 복용 약물을 확인. 월경 첫날 시작하며, 그 뒤에 시작하면 첫 7일간 콘돔 등 비호르몬 피임을 병행. 약 3개월 후 효과를 판정_
 
-> **처방례 3. NSAID 단독 반응 부족 시 병용**
+> **처방례 3. NSAID만으로 조절되지 않는 월경통(피임을 원함)**
 >
 > ```
-> 부루펜정 400 ㎎/T  1T  tid (주기 예측 시 월경 시작 1~2일 전부터, 첫 2~3일)
-> 야즈정 28정/포장  1T  qd (활성정 24일 + 위약 4일, 다음 날 새 포장)
+> 부루펜정 400 ㎎/T  1T  tid  월경 1~2일 전 또는 통증 시작부터 2~3일째까지
+> 야즈정 28정/팩  1T  qd  매일 같은 시각
 > ```
 >
-> 약제 정보: [<mark style="color:blue;">부루펜정 400 ㎎</mark>](https://www.health.kr/drug/A11A0500A0131) · [<mark style="color:blue;">야즈정 drospirenone 3 ㎎/ethinyl estradiol 0.02 ㎎</mark>](https://health.kr/drug/A11AKP08G3788)
+> 약제 정보: [<mark style="color:blue;">부루펜정 400 ㎎</mark>](https://www.health.kr/drug/A11A0500A0131) · [<mark style="color:blue;">야즈정 drospirenone 3 ㎎/ethinyl estradiol 0.02 ㎎</mark>](https://www.health.kr/drug/A11AKP08G3788)
 >
-> _✽ NSAID 복약 시점·용량을 먼저 확인하고 병용을 고려. 피임 희망·CHC 금기를 확인하며, 지속 통증·기능 손상이 있으면 치료와 함께 2차성 원인을 평가_
+> _✽병용하기 전에 NSAID의 복용 시점과 용량이 적절했는지 확인. 부루펜은 처방례 1과 같은 시점에 시작하여 월경 무렵에만 복용. 부루펜을 매일 장기간 복용하게 되면 첫 주기에 혈중 칼륨을 검사. 병용해도 통증이 지속되면 2차성 원인을 평가_
 
 ***
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **NSAID** <mark style="color:blue;">\[부루펜]</mark> **복용 시점** - **월경이 규칙적이면 예정일 1\~2일 전부터, 불규칙하면 출혈이나 통증이 시작될 때 복용**; 통증이 심해질 때까지 기다리지 않고 첫 2\~3일간 처방대로 복용
-  * 위장 장애가 우려되면 식후 복용; 다른 소염진통제와 중복 복용하지 않음
-  * 올바른 시점부터 규칙적으로 사용해도 반응이 부족하면 임의로 증량하지 말고 재진(다른 NSAID·호르몬 치료 고려)
-  * 검은 변·토혈, 심한 복통, 얼굴/혀 부종·호흡곤란은 중단하고 즉시 진료; 심한 출혈·실신·호흡곤란은 응급 평가
-* **호르몬 피임제** <mark style="color:blue;">\[야즈]</mark> - 첫 주기부터 효과가 나타날 수 있으나 충분한 효과까지 수개월; 초기 2\~3개월의 간헐적 부정출혈로 임의 중단하지 않음
-  * 매일 정해진 순서로 복용하고 제품별 위약·휴약 일정 준수; 누락·복용 직후 구토 시 제품별 추가 피임 지침 확인
-  * 갑작스러운 호흡곤란·흉통, 한쪽 다리 부종, 새 신경학적 증상은 즉시 중단하고 응급 평가
+* **Ibuprofen** <mark style="color:blue;">\[부루펜]</mark> - 아프기 시작하면 바로, 주기가 규칙적이면 월경 예정일 1\~2일 전부터 복용; 심해질 때까지 참지 않고 첫 2\~3일간 규칙적으로 복용; 속이 불편하면 식후 복용; 다른 소염진통제와 함께 복용하지 않음; 효과가 부족하면 임의로 늘리지 않고 상의
+  * **금기** : 위장관 궤양·출혈 또는 천식(병력 포함), 아스피린·소염진통제 과민반응, 중증 신·간·심장질환
+  * 토혈, 혈변, 흑색변, 얼굴이나 혀의 부종, 호흡곤란은 중단하고 즉시 응급실
+* **Drospirenone/ethinyl estradiol** <mark style="color:blue;">\[야즈]</mark> - 분홍색 24정, 흰색 4정을 순서대로 복용하고 쉬는 날 없이 다음 포장을 시작; 효과는 약 3개월 후에 판정; 초기 2\~3개월의 부정 출혈은 흔하므로 임의로 중단하지 않음; 빠뜨리거나 구토·설사하면 추가 피임이 필요한지 확인
+  * **금기** : 35세 이상 흡연, 조짐편두통, 혈전 병력, 중증 고혈압, 중등도 이상의 신장애
+  * 한쪽 다리의 통증·부종, 흉통, 호흡곤란, 갑작스러운 심한 두통이나 마비는 중단하고 즉시 응급실
 * **재진 기준**
-  * **갑작스러운 심한 편측 하복부 통증** 또는 **실신·어지럼** 동반은 즉시 응급실
-  * 골반통에 발열·비정상 질분비물이 동반되면 당일 진료
-  * 초기 치료 후 2\~3주기 내 반응 확인, 올바르게 복용해도 호전이 없거나 부작용이 있으면 더 일찍 재진
-  * 점차 심해지는 통증, 새 성교통·배변통, 반복되는 성교 후 출혈·월경 사이 출혈은 조기 평가
+  * 갑작스러운 심한 하복통, 실신, 임신 가능성이 있는 통증이나 출혈은 즉시 응급실
+  * 골반통에 발열이나 비정상 질 분비물이 동반되면 당일 진료
+  * 2\~3주기 내에 치료 반응을 확인하며, 통증이 점차 심해지거나 성교통, 배변통, 월경 사이 출혈이 생기면 더 일찍 진료
 
 ***
 
 ## <mark style="color:green;">주요 참고문헌 및 확인 자료</mark>
 
-※ 임상·허가 자료 확인일 : 2026-11-11. 해외 지침의 권고와 국내 제품 허가·급여를 구분하여 적용
-
 ### <mark style="color:orange;">임상 근거</mark>
 
-* Burnett M. [SOGC Guideline No. 345: Primary Dysmenorrhea](https://doi.org/10.1016/j.jogc.2025.102840). J Obstet Gynaecol Can. 2025;47(5):102840.
-* ACOG. [Diagnosis of Endometriosis. Clinical Practice Guideline No. 11](https://doi.org/10.1097/AOG.0000000000006181). Obstet Gynecol. 2026;147(3):432–448.
-* ESHRE. [Guideline: endometriosis](https://doi.org/10.1093/hropen/hoac009). Hum Reprod Open. 2022;2022(2):hoac009.
-* NICE. [Endometriosis: diagnosis and management, NG73](https://www.nice.org.uk/guidance/ng73/chapter/Recommendations). 진단·의뢰 권고 2024 개정; 2025 관련 기술평가 링크 추가.
-* Marjoribanks J, et al. [Nonsteroidal anti-inflammatory drugs for dysmenorrhoea](https://doi.org/10.1002/14651858.CD001751.pub3). Cochrane Database Syst Rev. 2015;CD001751.
-* Schroll JB, et al. [Combined oral contraceptive pill for primary dysmenorrhoea](https://doi.org/10.1002/14651858.CD002120.pub4). Cochrane Database Syst Rev. 2023;CD002120.
-* Han S, et al. [TENS for pain control in women with primary dysmenorrhoea](https://doi.org/10.1002/14651858.CD013331.pub2). Cochrane Database Syst Rev. 2024;CD013331.
-* Yuan D, et al. [Heat therapy for primary dysmenorrhea: a systematic review and meta-analysis](https://doi.org/10.3389/fmed.2025.1730505). Front Med (Lausanne). 2026년 1월 온라인 출판(2025년 권호).
-* CDC. [U.S. MEC 2024: Combined Hormonal Contraceptives](https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html); [PID: STI Treatment Guidelines](https://www.cdc.gov/std/treatment-guidelines/pid.htm).
-* Royal Children's Hospital Melbourne. [Dysmenorrhoea](https://www.rch.org.au/clinicalguide/guideline_index/Dysmenorrhoea/) (2025년 10월 개정); [Adolescent gynaecology – lower abdominal pain](https://www.rch.org.au/clinicalguide/guideline_index/Adolescent_gynaecology_lower_abdominal_pain/).
-* ACOG. [Chronic Pelvic Pain, Practice Bulletin No. 218](https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/03/chronic-pelvic-pain). 2020; 2026 재확인.
-* Royal Children's Hospital Melbourne. [Adolescent gynaecology – heavy menstrual bleeding](https://www.rch.org.au/clinicalguide/guideline_index/Adolescent_Gynaecology_Menorrhagia/). 2025년 6월 개정.
+* Burnett M. [Guideline No. 345: Primary Dysmenorrhea](https://doi.org/10.1016/j.jogc.2025.102840). J Obstet Gynaecol Can 2025;47(5):102840
+* ACOG. [Diagnosis of Endometriosis: ACOG Clinical Practice Guideline No. 11](https://doi.org/10.1097/AOG.0000000000006181). Obstet Gynecol 2026;147(3):432-448
+* ACOG. [Dysmenorrhea and Endometriosis in the Adolescent: ACOG Committee Opinion No. 760](https://doi.org/10.1097/AOG.0000000000002978). Obstet Gynecol 2018;132(6):e249-e258
+* ACOG. [Chronic Pelvic Pain: ACOG Practice Bulletin No. 218](https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/03/chronic-pelvic-pain). Obstet Gynecol 2020;135(3):e98-e109
+* ESHRE. [ESHRE guideline: endometriosis](https://doi.org/10.1093/hropen/hoac009). Hum Reprod Open 2022;2022(2):hoac009
+* NICE. [Endometriosis: diagnosis and management (NG73)](https://www.nice.org.uk/guidance/ng73/chapter/Recommendations). 2017, 2024 개정
+* McKenna KA, et al. [Dysmenorrhea](https://www.aafp.org/pubs/afp/issues/2021/0800/p164.html). Am Fam Physician 2021;104(2):164-170
+* Marjoribanks J, et al. [Nonsteroidal anti-inflammatory drugs for dysmenorrhoea](https://doi.org/10.1002/14651858.CD001751.pub3). Cochrane Database Syst Rev 2015;7:CD001751
+* Schroll JB, et al. [Combined oral contraceptive pill for primary dysmenorrhoea](https://doi.org/10.1002/14651858.CD002120.pub4). Cochrane Database Syst Rev 2023;7:CD002120
+* Han S, et al. [Transcutaneous electrical nerve stimulation (TENS) for pain control in women with primary dysmenorrhoea](https://doi.org/10.1002/14651858.CD013331.pub2). Cochrane Database Syst Rev 2024;7:CD013331
+* Yuan D, et al. [Heat therapy for primary dysmenorrhea: a systematic review and meta-analysis](https://doi.org/10.3389/fmed.2025.1730505). Front Med (Lausanne) 2026;12:1730505
+* CDC. [U.S. Medical Eligibility Criteria for Contraceptive Use](https://www.cdc.gov/contraception/hcp/usmec/index.html). 2024
+* CDC. [Pelvic Inflammatory Disease: STI Treatment Guidelines](https://www.cdc.gov/std/treatment-guidelines/pid.htm). 2021
+* Royal Children's Hospital Melbourne. [Clinical Practice Guidelines: Dysmenorrhoea](https://www.rch.org.au/clinicalguide/guideline_index/Dysmenorrhoea/). 2025
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* 식품의약품안전처 의약품안전나라 : [부루펜정 200 ㎎](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=197700120), [야즈](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200807400), [야스민](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801550), [미레나](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801711).
-* 식품의약품안전처. [나프록센나트륨 DUR 용량주의](https://nedrug.mfds.go.kr/pbp/CCBAJ01/getInfo?durSeq=2909&typeCode=D). 1일 1,350 ㎎으로 제품 허가 상한 1,375 ㎎과 차이가 있어 병행 확인.
-* 종근당. [아나프록스정 제품정보·국내 허가 용법](https://www.ckdpharm.com/product/productView.do?prodCode=CKD0000045).
-* 바이엘. [비잔정 제품설명서 - 자궁내막증 적응증 및 피임 주의](https://www.bayer.com/sites/default/files/2020-11/244-5.pdf).
-* 건강보험심사평가원. [요양급여의 적용기준 및 방법에 관한 세부사항(약제), 2024년 7월판](https://www.hira.or.kr/ebooksc/2024/10/BZ202410100629690.pdf), Levonorgestrel 제제(고시 제2013-127호). 실제 적용 시 현행 고시 확인.
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* 건강보험심사평가원. [요양급여의 적용기준 및 방법에 관한 세부사항(약제), 2026년 10월판](https://www.hira.or.kr/ebooksc/2026/10/BZ202610074155599.pdf) - Levonorgestrel 제제(미레나), 고시 제2013-127호
+* 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
 
 ## <mark style="color:blue;">환자 안내서</mark>
 
 {% hint style="info" %}
-**월경통, 대부분은 치료로 충분히 조절됩니다**
+**월경통, 참지 말고 치료하십시오**
 
-월경통은 월경 전후 아랫배에 생기는 통증으로, 매우 흔한 증상입니다. 많은 경우 약물과 생활 관리로 조절할 수 있습니다. 일상생활을 방해하는 통증을 당연한 것으로 참고 지낼 필요는 없습니다.
+월경통은 많은 여성이 겪는 흔한 증상이며, 대부분 약과 생활 관리로 조절할 수 있습니다. 학교나 직장에 가기 어려울 정도의 통증을 당연하게 여기고 참을 필요는 없습니다.
 {% endhint %}
 
 #### <mark style="color:$primary;">왜 월경통이 생기나요?</mark>
 
-* 월경이 시작되면 자궁 내막에서 prostaglandin이라는 물질이 많이 나와 자궁근육을 강하게 수축시킵니다. 이 과정에서 하복부 경련과 통증이 생깁니다.
-* 원발성 월경통은 특별한 골반 질환 없이 발생하지만, 일상생활을 방해할 정도의 통증은 적극적으로 치료할 필요가 있습니다.
-* 일부는 자궁내막증 등 기저 질환에 의한 것(2차성 월경통)일 수 있습니다.
-* 초음파 등 영상검사에서 특별한 이상이 없다고 나오더라도 자궁내막증 등 초기 병변은 영상에서 잘 보이지 않을 수 있어, 통증이 지속된다면 재평가가 필요할 수 있습니다.
+* 월경이 시작될 때 자궁 안쪽에서 프로스타글란딘이라는 물질이 많이 나와 자궁을 강하게 수축시키기 때문입니다. 대부분은 특별한 병이 없이 생깁니다.
+* 일부는 자궁내막증 같은 질환 때문에 생깁니다. 초음파가 정상이어도 이런 질환이 있을 수 있으므로, 통증이 계속되면 다시 진료받으십시오.
 
 #### <mark style="color:$primary;">일상생활에서 어떻게 관리하나요?</mark>
 
-* **아랫배를 따뜻하게 해주세요.** 🌡️ 온찜질이 통증 완화에 도움이 됩니다. 피부에 직접 고온을 오래 대거나 찜질기·핫팩을 붙인 채 잠들지 마세요.
-* **규칙적으로 운동하세요.** 꾸준한 운동은 월경통 증상을 줄이는 데 도움이 됩니다.
-* 일부 환자에서는 카페인·알코올 등이 증상을 악화시킬 수 있으므로, 개인적으로 연관성이 뚜렷하면 줄여볼 수 있습니다.
-* 온찜질·운동 외에 생강, 침 치료 등을 보조적으로 시도해볼 수 있으나, 아직 근거가 충분하지 않아 효과에 개인차가 있을 수 있습니다.
+* **아랫배를 따뜻하게 하십시오.** 찜질기나 핫팩은 옷이나 수건 위에 대고, 붙인 채 잠들지 마십시오. 낮은 온도에서도 화상을 입을 수 있습니다.
+* **규칙적으로 운동하십시오.** 꾸준히 하면 월경통이 줄어드는 데 도움이 됩니다.
+* **담배를 끊고 술을 줄이십시오.** 잠도 충분히 주무십시오.
+* **월경 시작일과 통증 정도, 먹은 약을 적어 두십시오.** 진료할 때 큰 도움이 됩니다.
 
-#### <mark style="color:$primary;">약은 어떻게 써야 하나요?</mark>
+#### <mark style="color:$primary;">약은 어떻게 사용하나요?</mark>
 
-* **소염진통제는 월경 주기가 규칙적이면 예정일 1\~2일 전, 불규칙하면 출혈이나 통증이 시작될 때 복용하세요.** 통증이 심한 첫 2\~3일 동안 처방대로 드시고, 속이 불편하면 식사 후에 드세요. 효과가 부족해도 임의로 양을 늘리지 말고 다시 진료받으세요. 다른 소염진통제를 함께 먹지 말고 임신 가능성이 있으면 먼저 의료진과 상의하세요. 검은 변이나 피를 토하는 증상, 얼굴 부종·숨참이 생기면 복용을 중단하고 즉시 진료받으십시오.
-* 피임약(호르몬제)은 매일 정해진 순서와 일정대로 복용하세요. 효과가 충분히 나타나기까지 몇 달이 걸리거나 초기 소량 출혈이 있을 수 있습니다. 출혈이 많거나 지속되면 진료받고, 약을 빼먹거나 복용 직후 토했을 때는 제품별 대처법과 추가 피임 여부를 확인하세요.
-* 호르몬제를 복용하다 갑자기 숨이 차거나 가슴이 아프고, 한쪽 다리가 붓거나 갑자기 말이 어눌해지거나 한쪽 팔다리의 힘이 빠지면 복용을 중단하고 즉시 응급 진료를 받으세요.
+* **부루펜 등 소염진통제**
+  * 월경이 규칙적이면 예정일 1\~2일 전부터, 불규칙하면 피가 비치거나 아프기 시작할 때 바로 드십시오. 통증이 심해진 뒤에는 효과가 떨어집니다.
+  * 아픈 첫 2\~3일 동안은 처방받은 시간에 맞추어 드십시오. 속이 불편하면 식사 후에 드십시오.
+  * 약국에서 산 진통제나 감기약에도 같은 종류의 약이 들어 있을 수 있으니 함께 드시지 마십시오.
+  * 위궤양, 천식, 콩팥병, 간질환, 심장병이 있거나 임신 가능성이 있으면 드시기 전에 주치의에게 말씀하십시오.
+  * 효과가 부족하면 스스로 양을 늘리지 말고 주치의와 상의하십시오.
+* **야즈 등 피임약**
+  * 분홍색 24정을 먼저, 흰색 4정을 나중에 매일 같은 시각에 드십시오. 다 먹은 다음 날 바로 새 포장을 시작하십시오.
+  * 효과가 충분히 나타나기까지 석 달쯤 걸릴 수 있습니다. 처음 두세 달은 피가 조금씩 비칠 수 있으나 대개 줄어듭니다. 양이 많거나 계속되면 진료받으십시오.
+  * 약을 빠뜨리거나 먹은 뒤 토하거나 설사하면 주치의나 약사에게 추가 피임이 필요한지 물어보십시오.
+  * 담배를 피우거나, 편두통이나 고혈압이 있거나, 혈전이 생긴 적이 있으면 시작하기 전에 반드시 말씀하십시오.
 
-#### <mark style="color:$primary;">다시 진료받아야 할 때</mark>
+#### <mark style="color:$primary;">이럴 때는 즉시 응급실로 가세요</mark>
 
-* 치료 시작 후 2\~3번의 월경 주기 안에 다시 진료받아 효과를 확인하세요. 통증이 계속되거나 학교·직장생활에 지장이 크면 더 일찍 방문하세요.
-* 통증이 점점 심해지거나, 성관계나 배변 시 아픈 증상이 새로 생기거나, 성관계 후 또는 월경 사이에 출혈이 반복되는 경우
-* 열이 나거나 냄새 나는 질 분비물이 동반되면 당일 진료받으세요.
-* **갑자기 아랫배가 심하게 아프거나, 임신 가능성이 있으면서 통증·출혈·어지럼/실신이 있으면 즉시 응급실로 가세요.**
+* 갑자기 아랫배가 심하게 아프거나 정신을 잃을 때
+* 임신 가능성이 있는데 배가 아프거나 피가 날 때
+* 피가 많이 나면서 어지럽거나 기운이 없을 때
+* 소염진통제를 먹는 중에 피를 토하거나, 피가 섞인 변 또는 자장면처럼 검고 끈적한 변을 보거나, 얼굴이 붓고 숨이 찰 때
+* 피임약을 먹는 중에 한쪽 다리가 붓고 아프거나, 가슴이 아프고 숨이 차거나, 갑자기 머리가 심하게 아프거나, 말이 어눌해지고 팔다리에 힘이 빠질 때
+
+#### <mark style="color:$primary;">이럴 때는 병원을 방문하세요</mark>
+
+* **당일 진료**
+  * 아랫배가 아프면서 열이 나거나 냄새나는 질 분비물이 나올 때
+  * 자궁 내 장치를 사용하는 중에 새로 아랫배가 아플 때
+* **예약 진료**
+  * 치료를 시작하고 월경을 두세 번 하는 동안에도 통증이 줄지 않을 때. 학교나 직장생활이 힘들면 더 일찍 방문하십시오.
+  * 통증이 점점 심해지거나, 성관계나 배변 때 아플 때
+  * 월경이 아닌 때나 성관계 후에 피가 비칠 때
