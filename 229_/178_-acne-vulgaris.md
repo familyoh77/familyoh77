@@ -25,7 +25,7 @@
 ### <mark style="color:orange;">관련/악화 인자</mark>
 
 * 유전 : 가족력이 흔하며 조기 발병·중증 여드름과 연관됨. 가족력의 빈도는 연구 집단과 정의에 따라 달라 고정된 비율로 일반화하지 않음
-* 호르몬 관련 : 사춘기(androgen 활성 증가), 월경 전 악화, 임신·폐경 이행기의 호르몬 변화, 내분비 질환(다낭성난소증후군, 쿠싱증후군). 임신 중 경과는 개인차가 있어 호전 또는 악화될 수 있음
+* 호르몬 관련 : 사춘기(androgen 활성 증가), 월경 전 악화, 임신·폐경 이행기의 호르몬 변화, 내분비 질환(다낭난소증후군, 쿠싱증후군). 임신 중 경과는 개인차가 있어 호전 또는 악화될 수 있음
   * 하악 및 목의 전측방을 따라 분포하는 크고 깊은 염증 병변, menstrual flare, androgen 과다 징후(예: hirsutism, 불규칙 월경)는 호르몬 연관을 시사
 * 약물 : 스테로이드, testosterone·단백동화 스테로이드, 일부 progestin, lithium, iodine·bromide, isoniazid, phenytoin, 고용량 Vit B6/B12, EGFR 억제제 등; 약물 유발 여드름모양발진은 면포 없이 단형성 구진·농포로 나타날 수 있음
 * 더위, 습함, 열대 기후
@@ -112,7 +112,7 @@
 
 * 여드름 모양 발진이 나타날 수 있는 원발성 피부 질환·약물·전신 질환의 감별
 
-<table><thead><tr><th width="150">범주</th><th>예시</th></tr></thead><tbody><tr><td>원발성 피부 질환</td><td>주사(rosacea), 세균성·Malassezia 모낭염, 입주위피부염, 모공각화증; 면포 유무, 단형성·소양성 여부 및 분포로 감별</td></tr><tr><td>약물 유발</td><td>스테로이드, lithium, iodine</td></tr><tr><td>전신 질환</td><td>다낭성난소증후군, Cushing 증후군, 안드로겐 분비 종양; 반복 구강·생식기 궤양 등이 동반되면 Behçet병의 여드름모양 병변 고려</td></tr></tbody></table>
+<table><thead><tr><th width="150">범주</th><th>예시</th></tr></thead><tbody><tr><td>원발성 피부 질환</td><td>주사(rosacea), 세균성·Malassezia 모낭염, 입주위피부염, 모공각화증; 면포 유무, 단형성·소양성 여부 및 분포로 감별</td></tr><tr><td>약물 유발</td><td>스테로이드, lithium, iodine</td></tr><tr><td>전신 질환</td><td>다낭난소증후군, Cushing 증후군, 안드로겐 분비 종양; 반복 구강·생식기 궤양 등이 동반되면 Behçet병의 여드름모양 병변 고려</td></tr></tbody></table>
 
 * 장기간 tetracycline계 항생제 치료 중 코·입 주위 등 periorificial 부위에 갑자기 발생한 단형성 농포\~결절은 그람음성 모낭염을 시사 → 농포 배양검사
 * 몸통(trunk)의 소양성 단형성 구진·농포는 Malassezia(구 Pityrosporum) 모낭염을 시사할 수 있음. 모낭 내용물의 KOH 직접도말을 우선 고려하고, 진단이 불확실하거나 치료에 반응하지 않으면 피부과 의뢰 후 지질 함유 특수 배지를 이용한 배양 또는 조직검사를 고려

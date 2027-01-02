@@ -351,7 +351,7 @@ _서로 다른 범주에 속하면 높은 혈압 범주를 적용; 고혈압 범
 2. 이차성 고혈압 의심 병력
 3. 무증상 장기 손상\* 의심 병력
 4. 심혈관 질환 위험인자 유무
-   * <mark style="background-color:yellow;">성별 특이 위험인자 : 여성 - 임신 합병증(임신성 고혈압·전자간증·임신성 당뇨병·조산), 다낭성난소증후군, 조기 폐경·폐경 이행기; 남성 - 혈관성 발기부전</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
+   * <mark style="background-color:yellow;">성별 특이 위험인자 : 여성 - 임신 합병증(임신성 고혈압·전자간증·임신성 당뇨병·조산), 다낭난소증후군, 조기 폐경·폐경 이행기; 남성 - 혈관성 발기부전</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
 5. 동반 질환 병력
 6. 식이, 흡연, 음주, 신체 활동, 운동 및 수면 등의 생활 습관, 성격과 심리 상태
 7. 과거 고혈압의 유병 기간, 치료 여부, 결과 및 부작용

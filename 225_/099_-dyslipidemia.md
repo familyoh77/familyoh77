@@ -287,7 +287,7 @@ _<mark style="color:$info;">Ref.</mark>_ [_<mark style="color:$info;">한국지�
 #### <mark style="color:$primary;">1차 예방 (30\~79세, ASCVD 병력 없음)</mark>
 
 * 위험 평가에 [PREVENT-ASCVD 방정식](https://professional.heart.org/en/guidelines-and-statements/prevent-calculator) 사용(30\~79세 적용); 결과가 애매한 경우(경계 위험) 위험강화인자(조기 심혈관질환 가족력, 만성 염증질환, Lp(a) ≥125 nmol/L 또는 ≥50 ㎎/㎗, hs-CRP 연속 2회 ≥2 ㎎/L, ApoB ≥120 ㎎/㎗, **South Asian 혈통**, **임신 관련 위험인자**(임신성 고혈압·전자간증·임신성 당뇨·조산) 등) 또는 CAC score(30\~45세 [CAC](https://www.cac-tools.com/), 45세 이상 [MESA](https://mesa-nhlbi.org/researchers/tools/mesa-score-risk-calculator-nr))로 재평가
-* <mark style="background-color:yellow;">성별 특이 위험강화인자 : 여성 - 임신 합병증, 다낭성난소증후군, 조기 폐경, 폐경 이행기(폐경 시 위험도를 재평가하며 1차 예방만을 목적으로 폐경 호르몬 요법을 쓰지 않음); 남성 - 혈관성 발기부전. 위험강화인자가 없다는 이유로 위험도를 낮추어 평가하지 않음</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
+* <mark style="background-color:yellow;">성별 특이 위험강화인자 : 여성 - 임신 합병증, 다낭난소증후군, 조기 폐경, 폐경 이행기(폐경 시 위험도를 재평가하며 1차 예방만을 목적으로 폐경 호르몬 요법을 쓰지 않음); 남성 - 혈관성 발기부전. 위험강화인자가 없다는 이유로 위험도를 낮추어 평가하지 않음</mark> <mark style="color:$info;background-color:yellow;">\[2026 ACC/AHA 1차 예방]</mark>
 * LDL-C 70\~189 ㎎/㎗ 성인에서 위험도별 권고
   * 저위험(＜3%) : 생활습관 중재 우선; 단 30\~59세에서 LDL-C 160\~189 ㎎/㎗이거나 30년 위험 ≥10%이면 중강도 statin 고려(COR 2a) - 10년 위험은 낮지만 장기 누적 위험이 높은 젊은 환자에서 특히 중요
   * 경계위험(3\~＜5%) : 중강도 statin(30\~49% 감소) 고려, ＜100 ㎎/㎗ 목표
