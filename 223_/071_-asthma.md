@@ -1433,7 +1433,6 @@ flowchart TD
   * J45.09 상세불명의 주로 알레르기성 천식 Unspecified predominantly allergic asthma
 * J45.1 비알레르기천식 Nonallergic asthma
   * J45.10 운동유발성 천식, 기관지연축 Exercise-induced asthma, bronchospasm
-  * J45.11 기타 비알레르기천식, 간헐성 및 경증 지속성 Other nonallergic asthma, intermittent and mild persistent
   * J45.19 상세불명의 비알레르기천식 Unspecified nonallergic asthma
 * J45.8 혼합형 천식 Mixed asthma
   * J45.80 직업성 천식 Occupational asthma
