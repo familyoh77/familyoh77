@@ -67,7 +67,7 @@
 
 * 흔히 하부 경추 및 하부 요추의 apophyseal (facet) joint 이환
 * 경추 부위 퇴행성 변화가 신경근을 압박하면 목/어깨/상지 방사통, 상지 저림·위약감 동반 가능
-* 요추의 퇴행성 변화가 척추관협착증 또는 추간판탈출증에 의한 신경 압박을 동반하면 하지 방사통·감각 저하·근력 저하 및 neurogenic claudication(pseudoclaudication)이 발생할 수 있음 - 이는 facet OA 자체보다는 동반된 신경 압박 병변에 의한 소견임에 유의; 배뇨/배변 장애·안장마취 동반 시에는 마미증후군을 의심하여 즉시 의뢰
+* 요추의 퇴행성 변화가 척추관협착증 또는 추간판탈출증에 의한 신경 압박을 동반하면 하지 방사통·감각 저하·근력 저하 및 neurogenic claudication(pseudoclaudication)이 발생할 수 있음 - 이는 facet OA 자체보다는 동반된 신경 압박 병변에 의한 소견임에 유의; 배뇨/배변 장애·안장마취 동반 시에는 말총증후군을 의심하여 즉시 의뢰
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
@@ -75,7 +75,7 @@
 
 * 급성으로 발생한 비외상성 단관절 열감·발적·부종·심한 통증 → **발열 유무와 관계없이** 화농성(감염성) 관절염을 우선 배제; 의심 시 지체 없이 관절천자·관절액 배양을 포함한 응급 평가
 * 외상 직후 발생한 급격한 관절 부종·혈관절증(hemarthrosis), 변형 또는 체중 부하 불가 → 골절·탈구·주요 관절 내 손상 평가; 고령·골다공증에서는 가벼운 외상도 고려
-* 요통·하지 증상과 함께 새로 발생한 배뇨/배변 장애, 안장 감각 저하(saddle anesthesia), 진행성 하지 근력저하(편측도 가능) → 마미증후군(cauda equina syndrome) 의심; 척추관협착증·추간판탈출증 등 신경 압박 병변과의 감별이 핵심이며 OA(facet joint 변화) 자체에 의한 것이 아님에 유의
+* 요통·하지 증상과 함께 새로 발생한 배뇨/배변 장애, 안장 감각 저하(saddle anesthesia), 진행성 하지 근력저하(편측도 가능) → 말총증후군(cauda equina syndrome) 의심; 척추관협착증·추간판탈출증 등 신경 압박 병변과의 감별이 핵심이며 OA(facet joint 변화) 자체에 의한 것이 아님에 유의
 
 <mark style="color:$warning;">**당일~수일 내 평가**</mark>
 
@@ -553,7 +553,7 @@ M19.9 상세불명의 관절증 Arthrosis, unspecified
 13. NHS Specialist Pharmacy Service. [NSAIDs monitoring](https://www.sps.nhs.uk/monitorings/nsaids-monitoring/)
 14. Australian Commission on Safety and Quality in Health Care. [Osteoarthritis of the Knee Clinical Care Standard (2024)](https://www.safetyandquality.gov.au/clinical-care-standards/osteoarthritis-knee)
 15. NICE. Rheumatoid arthritis in adults: management. NG100 - 지속성 활막염의 조기 의뢰. [권고](https://www.nice.org.uk/guidance/ng100/chapter/recommendations)
-16. NICE. Suspected neurological conditions: recognition and referral. NG127 - 마미증후군 의심 시 즉시 의뢰. [권고](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16)
+16. NICE. Suspected neurological conditions: recognition and referral. NG127 - 말총증후군 의심 시 즉시 의뢰. [권고](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16)
 17. NICE. Spinal metastases and metastatic spinal cord compression. NG234, 2023. [권고](https://www.nice.org.uk/guidance/ng234/chapter/recommendations)
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>

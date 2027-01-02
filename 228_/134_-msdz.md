@@ -15,7 +15,7 @@
 * 급성 비외상성 단관절의 심한 통증, 부종, 열감 또는 수동운동 제한(발열이 없어도 해당)  `화농성 관절염`
 * 외상, 압박 손상 또는 격렬한 운동 후 손상 정도에 비해 심하고 지속되는 통증, 수동 신장 시 통증 악화, 팽팽한 부종, 감각이상  `급성 구획증후군`
 * 갑작스러운 심한 사지 통증 + 창백, 냉감, 맥박 감소·소실, 감각저하 또는 근력저하  `급성 사지 허혈`
-* 요통·하지통 + 새로 발생한 요폐, 배뇨·배변장애, 회음부 감각저하, 성기능 변화 또는 양측성이거나 진행하는 하지 근력저하  `마미증후군`
+* 요통·하지통 + 새로 발생한 요폐, 배뇨·배변장애, 회음부 감각저하, 성기능 변화 또는 양측성이거나 진행하는 하지 근력저하  `말총증후군`
 * 암 병력자의 새 척추 통증 + 신경근성 방사통, 보행장애, 하지 근력·감각저하 또는 배뇨·배변장애  `전이성 척수 압박`
 * 심한 국소 척추 통증 + 신경학적 결손 또는 패혈증 소견(발열이 없어도 가능)  `경막외농양` `척추 감염`
 * 급속히 진행하는 근력저하(특히 양측성), 또는 호흡곤란·삼킴곤란을 동반한 근력저하(통증 유무와 무관)  `신경근육질환` `중증 근염` `척수병증`
@@ -54,7 +54,7 @@
 
 * **화농성 관절염** : 발열이 없거나 혈액검사가 정상이어도 즉시 관절천자를 시행. 천자가 어려우면 즉시 가능한 기관으로 의뢰
 * **급성 구획증후군** : 맥박이 만져져도 의심되면 조이는 붕대와 부목을 풀고 즉시 정형외과 의뢰. 마비와 맥박 소실은 후기 소견
-* **마미증후군, 척수 압박** : 응급 MRI가 가능한 기관으로 즉시 의뢰. 항문 긴장도와 잔뇨량이 정상이어도 의뢰. 암 병력자의 척수 압박 의심은 24시간 이내 MRI <mark style="color:$info;">\[NICE NG234]</mark>
+* **말총증후군, 척수 압박** : 응급 MRI가 가능한 기관으로 즉시 의뢰. 항문 긴장도와 잔뇨량이 정상이어도 의뢰. 암 병력자의 척수 압박 의심은 24시간 이내 MRI <mark style="color:$info;">\[NICE NG234]</mark>
 * **척추 전이 의심** : 신경학적 증상이 없어도 24시간 이내에 전문과와 상의 <mark style="color:$info;">\[NICE NG234]</mark>
 * **거대세포동맥염** : 강하게 의심되면 확진 검사 전에 고용량 스테로이드를 시작하고 즉시 의뢰. 시각 증상이 없어도 24시간 이내 의뢰 <mark style="color:$info;">\[BSR 2020, EULAR 2025]</mark> (☞ [류마티스 질환](150_-rheumatoid-disease.md))
 * **횡문근융해증** : 소변색이 정상이어도 의심되면 CK, 콩팥기능, 전해질을 신속히 확인하고 응급 의뢰
@@ -356,7 +356,7 @@ flowchart TD
 * NICE. [Spinal metastases and metastatic spinal cord compression (NG234)](https://www.nice.org.uk/guidance/ng234/chapter/recommendations). 2023
   * 척추 전이와 척수 압박의 긴급도
 * NICE. [Suspected neurological conditions: recognition and referral (NG127)](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16)
-  * 급속히 진행하는 근력저하와 마미증후군의 의뢰
+  * 급속히 진행하는 근력저하와 말총증후군의 의뢰
 * BOA. [BOASt - Diagnosis and Management of Compartment Syndrome of the Extremities](https://www.boa.ac.uk/resource/boast-10-pdf.html). 2025
 * Mackie SL, et al. [British Society for Rheumatology guideline on diagnosis and treatment of giant cell arteritis](https://doi.org/10.1093/rheumatology/kez672). Rheumatology 2020;59(3):e1-e23
   * 강하게 의심되면 확진 전 치료 시작
