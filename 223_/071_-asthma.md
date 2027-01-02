@@ -1430,15 +1430,10 @@ flowchart TD
 
 * J45.0 주로 알레르기성 천식 Predominantly allergic asthma
   * J45.00 기침(이)형천식 Cough variant asthma
-  * J45.01 기타 알레르기천식, 간헐성 및 경증 지속성 Other allergic asthma, intermittent and mild persistent
-  * J45.02 기타 알레르기천식, 중등도 지속성 Other allergic asthma, moderate persistent
-  * J45.03 기타 알레르기천식, 중증 지속성 Other allergic asthma, severe persistent
   * J45.09 상세불명의 주로 알레르기성 천식 Unspecified predominantly allergic asthma
 * J45.1 비알레르기천식 Nonallergic asthma
   * J45.10 운동유발성 천식, 기관지연축 Exercise-induced asthma, bronchospasm
   * J45.11 기타 비알레르기천식, 간헐성 및 경증 지속성 Other nonallergic asthma, intermittent and mild persistent
-  * J45.12 기타 비알레르기천식, 중등도 지속성 Other nonallergic asthma, moderate persistent
-  * J45.13 기타 비알레르기천식, 중증 지속성 Other nonallergic asthma, severe persistent
   * J45.19 상세불명의 비알레르기천식 Unspecified nonallergic asthma
 * J45.8 혼합형 천식 Mixed asthma
   * J45.80 직업성 천식 Occupational asthma
@@ -1447,10 +1442,6 @@ flowchart TD
 * J45.9 상세불명의 천식 Asthma, unspecified
 * J46 천식지속상태 Status asthmaticus
 * J82.1 호산구성 천식 Eosinophilic asthma
-  * J82.10 호산구성 천식, 간헐성 및 경증 지속성 Eosinophilic asthma, intermittent and mild persistent
-  * J82.11 호산구성 천식, 중등도 지속성 Eosinophilic asthma, moderate persistent
-  * J82.12 호산구성 천식, 중증 지속성 Eosinophilic asthma, severe persistent
-  * J82.19 호산구성 천식, 상세불명 정도의 지속성 Eosinophilic asthma, unspecified persistent
 
 ***
 
