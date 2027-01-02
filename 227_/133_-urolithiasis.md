@@ -405,7 +405,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">Cystine stone</mark>
 
-* 비뇨의학과 또는 신장내과에서 치료. 소변량 ＞3 L/d, 저염식, 소변 알칼리화가 기본
+* 비뇨의학과 또는 신장내과에서 치료. 소변량 ＞3 L/d, 저염식, 소변 알칼리화가 기본(유로시트라케이는 허가 외 사용)
 * 이것으로 조절되지 않으면 전문의가 tiopronin 등 cystine 결합 약물을 고려
 
 #### <mark style="color:$primary;">Struvite stone</mark>
