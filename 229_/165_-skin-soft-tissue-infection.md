@@ -425,7 +425,7 @@ _✽Vancomycin의 AUC 기반 조절은 중증/침습성 MRSA 감염에서 근거
 
 * 깊은 국소 근육통·발열·압통이 있으면 당일 입원 평가. 혈역학적 불안정이나 괴사성 감염 단서가 있으면 즉각 응급 이송함
 * **MRI가 우선 영상검사**이며 CT·초음파를 상황에 따라 이용함. 혈액 및 농양 검체 배양을 시행하고 농양은 조기 배농함. 정상 CK나 피부 파동 부재로 배제하지 않음
-* 주요 원인균은 \_S. aureus\_임. 질병관리청 2026 실무지침의 경험적 선택지(ampicillin-sulbactam, piperacillin-tazobactam 등)와 MRSA 위험·중증도·지역 역학을 반영하여 정주요법을 선택함. 중증 또는 중등도\~중증 면역저하에서는 **vancomycin(또는 teicoplanin) + piperacillin-tazobactam 또는 meropenem/imipenem** 등을 고려하고, MSSA 확인 시 cefazolin/nafcillin 등으로 좁힘
+* 주요 원인균은 *S. aureus*임. 질병관리청 2026 실무지침의 경험적 선택지(ampicillin-sulbactam, piperacillin-tazobactam 등)와 MRSA 위험·중증도·지역 역학을 반영하여 정주요법을 선택함. 중증 또는 중등도\~중증 면역저하에서는 **vancomycin(또는 teicoplanin) + piperacillin-tazobactam 또는 meropenem/imipenem** 등을 고려하고, MSSA 확인 시 cefazolin/nafcillin 등으로 좁힘
 * 보통 **2\~3주 치료**를 고려하며 5일 연조직염 요법을 적용하지 않음. 경구 전환은 임상 호전과 신속한 균혈증 소실, 심내막염·전이성 농양 부재를 확인한 후 결정함. 지속 균혈증이면 잔존 농양·전이성 병소를 재평가함
 
 <mark style="color:$info;">Ref. 질병관리청 2026 실무지침, 화농성 근육염; IDSA 2014, IX.</mark>
