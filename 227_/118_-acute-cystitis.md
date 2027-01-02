@@ -199,7 +199,7 @@ flowchart TD
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
 * 아래는 비임신 성인 여성 기준임
-* 국내 여성 단순 방광염에서 분리된 _E. coli_의 감수성(2023년) : nitrofurantoin 98.9%, fosfomycin 96.8%, cefotaxime 82.4%, TMP/SMX 68.1%, ciprofloxacin 50.9% <mark style="color:$info;">\[Antibiotics 2024]</mark>
+* 국내 여성 단순 방광염에서 분리된 *E. coli*의 감수성(2023년) : nitrofurantoin 98.9%, fosfomycin 96.8%, cefotaxime 82.4%, TMP/SMX 68.1%, ciprofloxacin 50.9% <mark style="color:$info;">\[Antibiotics 2024]</mark>
   * 재발성 방광염에서는 fluoroquinolone 내성 70.3%, ESBL 양성 27.6%로 더 높았음
 
 ### <mark style="color:orange;">1차 약제</mark>
@@ -228,7 +228,7 @@ flowchart TD
 #### <mark style="color:$primary;">TMP/SMX</mark>
 
 * 160/800 ㎎(2정) bid ×3일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">셉트린</mark>](https://www.health.kr/drug/A11A0500A0065)<mark style="color:blue;">]</mark>
-* 국내 _E. coli_의 비감수성률(약 32%)이 EAU의 경험적 사용 기준(＜20%)보다 높으므로 감수성이 확인된 경우에 사용
+* 국내 *E. coli*의 비감수성률(약 32%)이 EAU의 경험적 사용 기준(＜20%)보다 높으므로 감수성이 확인된 경우에 사용
 * 신기능 : CrCl 15\~30 ㎖/min이면 용량을 ½로 줄이고, ≤15 ㎖/min이면 사용하지 않음
 * 금기 : 임부, 임신 가능성이 있는 여성, 수유부, G6PD 결핍, 심한 간손상, 중증 혈액질환, 포르피린증, methotrexate 병용
 * ACEI, ARB, spironolactone 병용 시 고칼륨혈증, warfarin 병용 시 INR 상승에 주의
@@ -252,7 +252,7 @@ flowchart TD
 ### <mark style="color:orange;">ESBL 생성균이 배양된 경우</mark>
 
 * 방광에 국한된 감염이면 carbapenem 주사가 필요하지 않은 경우가 많으므로, 감수성이 있는 nitrofurantoin 또는 TMP/SMX를 선택 <mark style="color:$info;">\[IDSA AMR Guidance 2026]</mark>
-* 경구 fosfomycin은 _E. coli_에만 대안으로 사용하고, _Klebsiella_ 등 다른 균종에는 다른 약제를 선택
+* 경구 fosfomycin은 *E. coli*에만 대안으로 사용하고, _Klebsiella_ 등 다른 균종에는 다른 약제를 선택
 * 전신 감염이나 전립선 침범이 있으면 nitrofurantoin과 fosfomycin 1회 요법을 사용하지 않음 (☞ [급성 신우신염](119_-apn-uncomplicated.md))
 
 ### <mark style="color:orange;">칸디다 방광염</mark>

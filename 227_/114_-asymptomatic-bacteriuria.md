@@ -198,7 +198,7 @@ flowchart TD
 * <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모누롤산</mark>](https://health.kr/drug/A11ACCCCC0199)<mark style="color:blue;">]</mark> 3 g 1회, 공복(식사 2\~3시간 전). 가능하면 취침 전 배뇨 후 복용
 * 임부의 중증 무증후성 세균뇨에 허가된 약제
 * 금기 : CrCl ≤10 ㎖/min, 혈액투석, 페닐케톤뇨증
-* ESBL 생성균에 대한 근거는 주로 _E. coli_에 해당하므로 _Klebsiella_ 등 다른 균종에는 다른 약제를 우선 선택 <mark style="color:$info;">\[IDSA AMR Guidance 2026]</mark>
+* ESBL 생성균에 대한 근거는 주로 *E. coli*에 해당하므로 _Klebsiella_ 등 다른 균종에는 다른 약제를 우선 선택 <mark style="color:$info;">\[IDSA AMR Guidance 2026]</mark>
   * 내성균이 검출되었다는 이유만으로 ASB를 치료하지는 않음
 
 {% hint style="danger" %}

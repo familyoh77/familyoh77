@@ -18,7 +18,7 @@
 * _Trichomonas vaginalis_ : 이성애 남성에서 드물게 원인이 됨 (☞ [트리코모나스증](115_-1.STI.md#trichomoniasis))
 * 기타 : HSV, 아데노바이러스, _Haemophilus_, _Neisseria meningitidis_
 * NGU의 약 절반에서는 원인균이 확인되지 않음
-* _Ureaplasma parvum_, _Mycoplasma hominis_는 무증상 집락화가 흔하므로 다중 PCR에서 검출되었다는 이유만으로 치료하지 않음 (☞ [다중 PCR의 해석](115_-1.STI.md))
+* _Ureaplasma parvum_, *Mycoplasma hominis*는 무증상 집락화가 흔하므로 다중 PCR에서 검출되었다는 이유만으로 치료하지 않음 (☞ [다중 PCR의 해석](115_-1.STI.md))
 
 ### <mark style="color:orange;">비-감염성</mark>
 
@@ -190,7 +190,7 @@ flowchart TD
 * **대체 요법** : azithromycin <mark style="color:blue;">\[</mark>[<mark style="color:blue;">지스로맥스</mark>](https://health.kr/drug/A11AGGGGA5794)<mark style="color:blue;">]</mark> - doxycycline이 금기이거나 7일간 복용하기 어려운 환자
   * 500 ㎎ 1회, 이후 250 ㎎ qd ×4일 또는 1 g 1회 <mark style="color:$info;">\[CDC 2021]</mark>
   * BASHH 2026은 1 g 1회 요법을 더 이상 권고하지 않고, 첫날 1 g, 이후 500 ㎎ qd ×2일을 제시
-  * _M. genitalium_의 macrolide 내성을 유발할 수 있으므로 꼭 필요할 때만 선택
+  * *M. genitalium*의 macrolide 내성을 유발할 수 있으므로 꼭 필요할 때만 선택
 * levofloxacin은 NGU의 대체 요법으로 권고되지 않음 <mark style="color:$info;">\[CDC 2021]</mark>. 클라미디아가 확인된 경우에만 고려
 
 #### <mark style="color:$primary;">임질이 확인되었거나 배제되지 않은 요도염</mark>
@@ -210,7 +210,7 @@ flowchart TD
   1. 분비물이나 백혈구 증가 등 객관적 염증 소견을 다시 확인
   2. 복약 불이행이나 치료받지 않은 파트너와의 재노출이 있으면 초기 치료를 반복하고 파트너를 치료
   3. 임질이면 배양·감수성검사를 시행하고 감염내과에 의뢰
-  4. NGU이면 _M. genitalium_을 검사하고, 여성과 성관계하는 남성은 _T. vaginalis_도 검사
+  4. NGU이면 *M. genitalium*을 검사하고, 여성과 성관계하는 남성은 *T. vaginalis*도 검사
 * 원인균이 확인되지 않거나 두 번째 치료 후에도 지속되면 비뇨의학과에 의뢰
 * BASHH 2026은 doxycycline 치료 후 지속되는 NGU에 azithromycin(첫날 1 g, 이후 500 ㎎ qd ×3일)과 metronidazole(400\~500 ㎎ bid ×7일)의 병용을 제시
 
@@ -316,7 +316,7 @@ flowchart TD
   * 힘줄 통증·부종, 새로운 저림, 심한 불안·혼란, 두근거림·실신은 중단하고 즉시 진료
 * **성관계 재개** - 약을 모두 복용하고(1회 요법은 7일 경과), 증상이 없어지고, 파트너도 치료를 마친 뒤
 * **파트너** - 증상이 없어도 검사·치료; 대상 기간은 원인균에 따라 다름
-* **추적 검사** - 임질·클라미디아는 약 3개월 후 재감염 검사; _M. genitalium_은 3주 이후 완치판정검사
+* **추적 검사** - 임질·클라미디아는 약 3개월 후 재감염 검사; *M. genitalium*은 3주 이후 완치판정검사
 * **재진 기준**
   * 갑작스러운 음낭 통증, 발진을 동반한 관절통, 소변을 전혀 보지 못함, 임신 가능성이 있는 복통·질출혈은 즉시 진료
   * 발열과 옆구리·회음부 통증, 점차 심해지는 음낭 통증, 하복통·골반통은 당일 진료

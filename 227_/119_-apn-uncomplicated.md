@@ -77,7 +77,7 @@
 
 * U/A : 모든 환자에서 시행. nitrite가 음성이어도 감염을 배제하지 못함. 농뇨가 없으면 선행 항생제와 요로 폐쇄를 확인하고 다른 진단을 검토
 * 소변 배양·감수성 검사 : 모든 환자에서 항생제를 투여하기 전에 중간뇨로 채취
-  * _S. aureus_가 분리되면 균혈증 여부를 평가
+  * *S. aureus*가 분리되면 균혈증 여부를 평가
 * 혈액 검사 : CBC, BUN, Cr, 전해질. 백혈구가 정상이어도 신우신염을 배제하지 못함. 패혈증이 의심되면 lactate를 추가
 * 혈액 배양 : 입원이 필요하거나 패혈증이 의심되는 환자, 면역저하 환자, 초기 치료에 반응하지 않는 환자에서 시행
   * 질병관리청 2026 지침은 전신 발열이 있으면 혈액 배양을 시행하도록 권고
@@ -201,7 +201,7 @@ flowchart TD
 
 ### <mark style="color:orange;">외래 환자의 초기 항생제</mark>
 
-* 국내 여성 단순 방광염에서 분리된 _E. coli_의 감수성(2023년) : cefotaxime 82.4%, TMP/SMX 68.1%, ciprofloxacin 50.9% <mark style="color:$info;">\[Antibiotics 2024]</mark>
+* 국내 여성 단순 방광염에서 분리된 *E. coli*의 감수성(2023년) : cefotaxime 82.4%, TMP/SMX 68.1%, ciprofloxacin 50.9% <mark style="color:$info;">\[Antibiotics 2024]</mark>
   * 신우신염 환자의 자료는 아니지만, 감수성을 모르는 상태에서 경구 fluoroquinolone이나 TMP/SMX만으로 시작하면 실패할 위험이 큼을 보여 줌
   * 국제 지침은 내성률이 ＜10%인 지역에서만 경구 fluoroquinolone 단독의 경험적 사용을 권고
 * 최근 배양에서 감수성이 확인된 경구 약제가 있으면 그 약제로 시작

@@ -302,7 +302,7 @@ flowchart TD
   * levofloxacin 500 ㎎ qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">크라비트</mark>](https://www.health.kr/drug/A11AOOOOO7621)<mark style="color:blue;">]</mark>
 * TMP/SMX 160/800 ㎎(2정) bid, 식후 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">셉트린</mark>](https://www.health.kr/drug/A11A0500A0065)<mark style="color:blue;">]</mark> : 감수성이 확인되었으나 fluoroquinolone을 쓸 수 없을 때
   * 금기와 신기능별 용량 ☞ [급성 신우신염](119_-apn-uncomplicated.md#drug-treatment)
-* 감수성을 모르는 상태에서 경구 항생제만으로 시작하면 실패할 위험이 큼. 여성 단순 방광염에서 분리된 _E. coli_의 ciprofloxacin 감수성은 50.9%(2023년) <mark style="color:$info;">\[Antibiotics 2024]</mark>
+* 감수성을 모르는 상태에서 경구 항생제만으로 시작하면 실패할 위험이 큼. 여성 단순 방광염에서 분리된 *E. coli*의 ciprofloxacin 감수성은 50.9%(2023년) <mark style="color:$info;">\[Antibiotics 2024]</mark>
 * nitrofurantoin은 전립선 조직 농도가 불충분하므로 사용하지 않음
 
 #### <mark style="color:$primary;">투여 기간</mark>

@@ -212,7 +212,7 @@ flowchart TD
   * 요도 분비물 염색이 음성이어도 무증상 임질은 배제되지 않으므로 성접촉 병력과 NAAT 결과를 함께 판단
 * levofloxacin 500 ㎎ qd ×10일 <mark style="color:blue;">\[크라비트]</mark> <mark style="color:$info;">\[CDC 2021]</mark>. EAU 2026은 10\~14일
 * fluoroquinolone 내성이 흔하므로 투여 전에 반드시 배양하고, 감수성 결과와 72시간 이내의 반응을 확인
-  * 여성 단순 방광염에서 분리된 _E. coli_의 ciprofloxacin 감수성은 50.9%(2023년) <mark style="color:$info;">\[Antibiotics 2024]</mark>
+  * 여성 단순 방광염에서 분리된 *E. coli*의 ciprofloxacin 감수성은 50.9%(2023년) <mark style="color:$info;">\[Antibiotics 2024]</mark>
   * 이전 배양에서 내성이 확인되었거나 최근 12개월 내 fluoroquinolone을 사용했으면 경험적으로 사용하지 않음
 
 #### <mark style="color:$primary;">Fluoroquinolone을 쓸 수 없을 때</mark>
