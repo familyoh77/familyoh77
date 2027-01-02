@@ -393,16 +393,16 @@ Amenamevir는 일본에서 2017년 대상포진, 2023년 재발성 단순포진�
 * B00.2 헤르페스바이러스 치은구내염 및 인두편도염 Herpesviral gingivostomatitis and pharyngotonsillitis
 * B00.3† 헤르페스바이러스수막염 Herpesviral meningitis (G02.0\*)
 * B00.4† 헤르페스바이러스뇌염 Herpesviral encephalitis (G05.1\*)
-* B00.50† 홍채섬모체염 Herpesviral iridocyclitis (H22.0\*)
-* B00.51† 각막염 Herpesviral keratitis (H19.1\*) - 각막결막염·각막내피염·각막상피염·간질각막염 포함
-* B00.52† 결막염 Herpesviral conjunctivitis (H13.1\*)
+* B00.50† 홍채섬모체염 Iridocyclitis (H22.0\*)
+* B00.51† 각막염 Keratitis (H19.1\*) - 각막결막염·각막내피염·각막상피염·간질각막염 포함
+* B00.52† 결막염 Conjunctivitis (H13.1\*)
 * B00.58 눈의 기타 헤르페스바이러스병 Other herpesviral disease of eye - 헤르페스바이러스성 눈꺼풀 피부염은 B00.58†와 H03.1\* 병기
-* B00.59 눈의 상세불명의 헤르페스바이러스병 Herpesviral disease of eye, unspecified
+* B00.59 눈의 상세불명의 헤르페스바이러스병 Unspecified herpesviral disease of eye
 * B00.7 파종성 헤르페스바이러스병 Disseminated herpesviral disease
 * B00.8 기타 형태의 헤르페스바이러스감염 Other forms of herpesviral infection - 생인손(herpetic whitlow)†: L99.8\*; 간염†: K77.0\*
 * B00.9 상세불명의 헤르페스바이러스감염 Herpesviral infection, unspecified
-* A60.01† 남성 비뇨생식기관의 헤르페스바이러스감염 Herpesviral infection of male genitourinary tract - N51.-\* 중 실제 침범 장기에 맞게 선택
-* A60.04† 여성 비뇨생식기관의 헤르페스바이러스감염 Herpesviral infection of female genitourinary tract - 외음 궤양 N77.0\*, 질염·외음염·외음질염 N77.1\* 등
+* A60.01† 남성 비뇨생식기관의 헤르페스바이러스감염 Herpesviral infection in male genitalia and urogenital tract organs (N51.-\*) - N51.-\* 중 실제 침범 장기에 맞게 선택
+* A60.04† 여성 비뇨생식기관의 헤르페스바이러스감염 Herpesviral infection in female genitalia and urogenital tract organs (N77.0-N77.1\*) - 외음 궤양 N77.0\*, 질염·외음염·외음질염 N77.1\* 등
 * A60.1 항문주위피부 및 직장의 헤르페스바이러스감염 Herpesviral infection of perianal skin and rectum
 * A60.9 상세불명의 항문생식기의 헤르페스바이러스감염 Anogenital herpesviral infection, unspecified
 * P35.2 선천성 헤르페스바이러스 \[단순헤르페스] 감염 Congenital herpesviral \[herpes simplex] infection
