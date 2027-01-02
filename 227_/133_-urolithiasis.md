@@ -2,226 +2,220 @@
 
 ## <mark style="color:green;">일반 사항</mark>
 
-* 신장부터 요도까지의 요로 계통에 발생하는 결석
-* urinary crystal이 결합하여 nidus를 만들고 calculus로 성장
-  * supersaturation과 dehydration이 salt 농도를 높이고 결정 응집을 촉진
-* 대부분 신장 유래, 드물게 bladder stone
-  * bladder stone 원인 : 장기간의 방광 도뇨관 유치, 불완전 방광 비움, 이물/약물 등
-* 호발 : 중년 남성; 여성에서의 발생률도 증가 추세
-* 아래 자연 배출 수치는 **요관결석**에 대한 자료이며 신장·방광 결석에 그대로 적용하지 않음
-* 자연 배출 가능성은 **결석의 크기와 위치에 따라 다름**
-  * 대략 상부 요관 49\~52%, 중부 58\~70%, 원위부 68\~83%에서 자연 배출
-  * ＜5 ㎜ 결석은 약 75%, 원위부 요관의 ＜5 ㎜ 결석은 약 89%에서 자연 배출
-  * 배출까지 대략 1\~4주 정도 소요될 수 있음(개인차가 큼); 결석이 클수록 자연 배출 가능성 감소
-* 유병률은 국가·연령·조사 방법에 따라 다름; 재발이 흔하여 첫 발생부터 재발 위험도 평가와 예방 교육이 필요함
+* 정의 : 콩팥에서 요도까지 요로에 생긴 결석. 대부분 콩팥에서 만들어지며, 방광결석은 드묾
+* 역학 : 중년 남성에서 호발하며 여성의 발생률도 증가 추세. 재발이 흔하므로 첫 결석부터 재발 위험을 평가하고 예방을 교육
+* 요관결석의 자연 배출 : 결석의 크기와 위치에 따라 다름 <mark style="color:$info;">\[EAU 2026]</mark>
+  * 위치별 : 상부 요관 49\~52%, 중부 58\~70%, 원위부 68\~83%
+  * 크기별 : ＜5 ㎜는 약 75%, ≥5 ㎜는 약 62%. 원위부의 ＜5 ㎜ 결석은 약 89%
+  * 배출까지 걸리는 기간은 평균 약 17일(6\~29일)
+* 방광결석 : 방광출구폐색, 신경인성 방광, 장기간의 도뇨관 유치, 방광 내 이물이 주된 원인
+
+## <mark style="color:green;">원인</mark>
+
+### <mark style="color:orange;">병태생리</mark>
+
+* 소변에서 칼슘, 옥살산, 요산 등이 과포화되면 결정이 생기고, 결정이 뭉쳐 핵(nidus)을 이룬 뒤 결석으로 자람
+* 탈수로 소변이 농축되거나, citrate처럼 결정화를 억제하는 물질이 줄거나, 소변 pH가 한쪽으로 치우치면 촉진됨
 
 ### <mark style="color:orange;">위험인자</mark>
 
-* 가족력, 본인의 신장 결석 병력
-* 식이 : 많은 동물성 단백질, 정제 탄수화물, 소금, 당 함유 음료 섭취
-* 신장 기형 : 말굽콩팥, 요관신우접합부 폐쇄
-* 불완전 방광 비움 : 신경인성 방광, BPH
-* 비만, 좌식 생활/직업
-* 고온 환경/여름철, 탈수
-* 흡수 장애 질환 : 크론병, 위장 우회술, 셀리악병, short bowel syndrome
-* 대사 질환 : 비만, 당뇨병, 인슐린 저항성, 통풍 등
-* 약물(기전별)
-  * carbonic anhydrase 억제 : topiramate, zonisamide, acetazolamide → alkaline urine/hypocitraturia, Ca phosphate stone 위험
-  * 약물 결정 형성 : 일부 antiretroviral protease inhibitor(예: indinavir), triamterene 등
-  * 소변 Ca 배설 증가 : loop diuretic(특히 장기간 투여 또는 미숙아에서 주의)
-  * 기타 보고된 약물 : probenecid, guaifenesin(거담제), ephedrine 등
+* 요로결석의 과거력, 가족력
+* 수분 섭취 부족, 고온 환경, 땀을 많이 흘리는 직업이나 계절
+* 식이 : 동물성 단백질, 소금, 당 함유 음료의 과다 섭취, 칼슘 섭취 부족
+* 대사 질환 : 비만, 당뇨병, 대사증후군, 통풍, 부갑상선기능항진증
+* 흡수장애 : 크론병, 셀리악병, 단장증후군, 비만수술 후
+* 구조 이상과 소변 정체 : 말굽콩팥, 요관신우접합부 폐쇄, 수질해면콩팥(medullary sponge kidney), 신경인성 방광, 전립선비대증
+* 약물
+  * 탄산탈수효소 억제 : topiramate, zonisamide, acetazolamide - 소변 pH가 오르고 citrate가 줄어 calcium phosphate stone 위험 증가
+  * 약물 자체의 결정 형성 : indinavir 등 protease 억제제, triamterene, sulfonamide, 과량의 guaifenesin·ephedrine
+  * 소변 칼슘 증가 : furosemide 등 loop 이뇨제, 칼슘·Vit D 보충제의 과량 복용
+  * 소변 옥살산 증가 : 고용량 Vit C
+  * 소변 요산 증가 : probenecid, benzbromarone
 
-***
-
-## <mark style="color:green;">원인 - 결석의 종류</mark>
-
-* Ca oxalate, Ca phosphate, struvite, uric acid, cystine; mixed stone
+### <mark style="color:orange;">결석의 종류</mark>
 
 #### <mark style="color:$primary;">Calcium stone</mark>
 
-* 가장 흔한 결석; 주로 Ca oxalate이며 Ca phosphate 또는 혼합 결석도 있음
-
-**원인**
-
-* 소변 : 적은 소변량, 소변 Ca↑, 소변 oxalate↑(CaOx stone), citrate↓, 높은 소변 pH(CaP stone)
-* 해부학적 이상 : medullary sponge kidney, horseshoe kidney
-* 식이 섭취 : 수분↓, Ca↓, oxalate↑, K↓, Na↑, sucrose↑, fructose↑, phytate↓, Vit C↑
-* 기저 질환 : 부갑상선기능항진증, 통풍, 비만, 당뇨병, distal renal tubular acidosis, IBD, 흡수장애를 유발하는 비만수술, short bowel syndrome
+* 가장 흔함. 대부분 calcium oxalate이며, calcium phosphate 또는 혼합 결석도 있음
+* 소변 이상 : 적은 소변량, 고칼슘뇨, 고옥살산뇨, 저구연산뇨, 고요산뇨. calcium phosphate stone은 높은 소변 pH
+* 관련 질환 : 부갑상선기능항진증, 원위 세뇨관산증(distal RTA), 염증성 장질환, 비만수술 후, 단장증후군
 
 #### <mark style="color:$primary;">Uric acid stone</mark>
 
-* 비율은 지역과 환자군에 따라 다름; 비만·당뇨병·대사증후군과 관련됨
-* 원인 : 산성뇨(pH ＜5.5)가 핵심 위험인자, hyperuricosuria/hyperuricemia가 동반될 수 있음
+* 전체 결석의 약 10% <mark style="color:$info;">\[EAU 2026]</mark>. 비만, 당뇨병, 대사증후군, 통풍과 관련
+* 핵심 원인은 산성뇨(pH ＜5.5)이며, 고요산뇨나 고요산혈증이 동반될 수 있음
 
-#### <mark style="color:$primary;">Struvite stone (Magnesium ammonium phosphate)</mark>
+#### <mark style="color:$primary;">Struvite stone (magnesium ammonium phosphate)</mark>
 
-* 감염 결석; 비율은 지역과 환자군에 따라 다름
-* 원인 : urease 생성 균(예: *Proteus*, *Klebsiella*, *Providencia*, 일부 *Pseudomonas* 등)에 의한 UTI, alkaline urine
+* urease를 만드는 균(*Proteus*, *Klebsiella*, *Providencia* 등)의 요로감염으로 소변이 알칼리화되어 생기는 감염석
+* 빠르게 자라 녹각석(staghorn calculus)이 될 수 있음. 녹각석은 모양을 가리키는 말이므로 성분은 분석으로 확인
 
 #### <mark style="color:$primary;">Cystine stone</mark>
 
-* 성인 요로결석의 약 1-2%, 소아 결석의 약 6-8%를 차지함; 환자군에 따라 다름 <mark style="color:$info;">[EAU Urolithiasis, 2026]</mark>
-* 원인 : cystinuria(autosomal recessive disorder에 기인)
-
-***
+* 성인 결석의 약 1\~2%, 소아 결석의 약 6\~8% <mark style="color:$info;">\[EAU 2026]</mark>
+* 상염색체 열성으로 유전하는 cystinuria가 원인. 어린 나이에 시작하여 반복
 
 ## <mark style="color:green;">임상 양상</mark>
 
-* 무증상 신결석이 흔하지만 **폐쇄 없이 혈뇨·불편감이 생기거나, 폐쇄가 있어도 통증이 없을 수 있음**
-* 신장/요관 결석 : 폐쇄 발생 시 간헐적인 극심한 급성 편측 옆구리 통증/압통
-* 결석이 하강함에 따라 통증 부위도 하강
-  * ureter로 하강하면 → 사타구니 방사통 발생
-  * 요관방광접합부에 끼어 있으면 → 방광 자극 증상(빈뇨, 절박뇨), 음경/외음부 방사통 발생
-  * 방광으로 들어가면 → 통증 감소
-* 혈뇨 : 육안혈뇨 또는 현미경혈뇨가 흔하나 **혈뇨가 없다고 요로결석을 배제할 수 없음**
-* 구역, 구토, 빈맥, 식은땀
-* **발열·오한 또는 전신 상태 악화가 동반되면 감염성 폐쇄 가능성을 우선 평가**; 고령자·면역저하자 등에서는 발열 없이도 중증 감염이 가능함
-* 결석의 크기와 증상 정도는 비례하지 않음
-
-***
+* 요관 산통 : 갑자기 시작하여 심해졌다 덜해지기를 반복하는 편측 옆구리 통증. 환자가 편한 자세를 찾지 못하고 계속 움직임
+* 결석이 내려가면서 통증 위치가 바뀜
+  * 상부 요관 : 옆구리, 상복부
+  * 중부·하부 요관 : 사타구니, 고환 또는 대음순으로 방사
+  * 요관방광접합부 : 빈뇨, 절박뇨, 음경 끝이나 외음부 통증
+  * 방광으로 떨어지면 통증이 갑자기 줄어듦
+* 동반 증상 : 구역, 구토, 식은땀, 빈맥
+* 혈뇨 : 육안혈뇨 또는 현미경혈뇨가 흔하지만, 혈뇨가 없어도 요로결석을 배제할 수 없음
+* 결석의 크기와 통증의 정도는 비례하지 않음. 콩팥결석은 대개 무증상이며, 폐쇄가 있어도 통증이 없을 수 있음
+* 발열, 오한 또는 전신 상태 악화가 있으면 감염성 요로 폐쇄부터 확인. 고령자와 면역저하자는 열 없이도 중증 감염일 수 있음
 
 ### <mark style="color:$danger;">🚩 Red Flags!</mark>
 
 <mark style="color:$danger;">**즉각 조치**</mark>
 
-* 요로 폐쇄와 UTI/sepsis 의심 소견 동반  `감염성 폐쇄`
-* 무뇨 또는 폐쇄에 의한 급성콩팥손상  `응급 감압 가능성`
-* 단일신의 폐쇄 또는 양측 요로 폐쇄  `신기능 소실 위험`
-* 저혈압·의식 변화 등 혈역학적 불안정  `패혈성 쇼크`  `다른 응급 질환 가능성`
+* 요로결석이 있거나 의심되는 환자의 발열, 오한 또는 요로감염 소견  `감염성 요로 폐쇄`
+* 저혈압, 의식 변화 등 혈역학적 불안정  `요로패혈증`
+* 무뇨 또는 급격한 신기능 저하  `폐쇄성 급성콩팥손상`
+* 단일신(이식신 포함)의 폐쇄 또는 양측 요로 폐쇄  `폐쇄성 급성콩팥손상`
+* 고령자나 혈관 질환 위험군에서 갑자기 발생한 심한 복부·옆구리 통증과 실신, 저혈압 또는 박동성 복부 종괴  `복부대동맥류 파열`
 
 <mark style="color:$warning;">**당일\~수일 내 평가**</mark>
 
-* **(당일)** 적절한 진통에도 조절되지 않는 통증 또는 지속 구토로 경구 섭취 불가  `보존적 치료 실패`
-* **(당일)** Cr 상승/신기능 악화  `신기능 손상`
-* **(당일)** 임신에서 폐쇄 또는 합병증 의심  `임신 중 결석 합병증`
-* 의미 있는 수신증·지속 폐쇄 또는 해부학적 이상과 동반된 폐쇄  `지속 폐쇄`
+* **(당일)** 진통제로 조절되지 않는 통증 또는 경구 섭취가 불가능한 반복 구토  `난치성 요관 산통`
+* **(당일)** 이전보다 상승한 s-Cr  `요로 폐쇄에 의한 신기능 저하`
+* **(당일)** 임신부의 요관 산통 또는 수신증을 동반한 옆구리 통증  `임신 중 요로결석`
+* **(당일)** 항응고제·항혈소판제 복용 중 새로 생긴 육안혈뇨  `출혈` `요로 악성종양`
+* 중등도 이상의 수신증, 지속되는 폐쇄 또는 해부학적 이상에 동반된 폐쇄  `지속성 요로 폐쇄`
+* 결석으로 설명되지 않거나 결석이 배출된 뒤에도 지속·반복되는 육안혈뇨  `요로 악성종양`
 
 <mark style="color:$info;">**조기 평가 및 추적**</mark>
 
-* ＞10 ㎜ 등 자연 배출 가능성이 낮은 요관결석  `적극적 치료 계획`
-* 보존적 치료/MET 약 30일 후에도 배출 미확인  `배출 실패 가능성`
-* 반복/재발·다발성·양측성 결석 또는 결석 크기 증가  `대사 평가 필요`
-* 지속·반복 육안혈뇨  `결석 외 원인 가능성`
-
-
-***
+* 자연 배출 가능성이 낮은 요관결석(＞10 ㎜ 등)  `지속성 요로 폐쇄`
+* 보존적 치료 시작 후 약 30일이 지나도 배출이 확인되지 않은 결석  `무증상 요로 폐쇄`
+* 재발성, 다발성, 양측성 결석 또는 크기가 커지는 결석  `대사 이상`
+* 소아와 ≤25세 성인의 결석, 가족력이 뚜렷한 반복 결석  `유전성 결석 질환`
 
 ## <mark style="color:green;">진단</mark>
 
-* 첫 번째 결석 발생 시에도 병력, 기본 혈액/소변검사 및 재발 위험도 평가
-* 배출 또는 제거된 결석을 확보할 수 있으면 **stone analysis 시행 권고**; 적외선 분광법 또는 X선 회절법을 이용하고, 예방 치료 중 재발하거나 성분 변화가 의심되면 재분석
-
 ### <mark style="color:orange;">실험실 검사</mark>
 
-* 소변 검사 : U/A(혈뇨, pH, pyuria 등), 감염 의심 시 소변 배양
-* 혈액 검사 : Cr/eGFR, 전해질, Ca(총 Ca는 albumin과 함께 해석 또는 ionized Ca), uric acid; 급성 산통 평가 시 CBC·CRP 포함 고려
-* 감염성 폐쇄/sepsis 의심 시 가능하면 항생제 투여 전에 소변·혈액 배양을 채취하되, 채취 때문에 항생제·감압을 지연하지 않음
-* 임신 가능성이 있으면 임신 여부 확인 후 영상검사·약물 선택
-* PTH : 고칼슘혈증 또는 부갑상선기능항진증 의심 시
-* 모든 환자에게 일률적인 상세 대사검사를 시행하지는 않으며, 재발 고위험군에서 specific metabolic evaluation 시행; AUA 2026은 소아 및 첫 결석 후에도 예방에 적극적으로 참여하려는 환자를 검사 대상으로 포함함
+* 소변검사(U/A) : 혈뇨, 농뇨, 아질산염, pH. 감염이 의심되면 소변 배양
+* 혈액검사 : s-Cr/eGFR, Na, K, Ca(총 칼슘은 albumin과 함께 해석하거나 이온화 칼슘 측정), 요산, CBC, CRP
+* PTH : 고칼슘혈증이 있거나 부갑상선기능항진증이 의심될 때
+* 임신 가능성이 있으면 영상검사와 약물을 선택하기 전에 임신 검사
+* 감염성 요로 폐쇄나 요로패혈증이 의심되면 항생제 투여 전에 소변·혈액 배양을 채취. 채취가 늦어지면 항생제와 감압을 먼저 시행
 
-#### <mark style="color:$primary;">대사 이상 검사(결석 평가)</mark>
+### <mark style="color:orange;">영상검사</mark>
 
-* 검사 대상 : 재발성 결석 또는 재발 위험이 높은 환자
-  * 가족력, 조기 발병, 다발성/양측성 결석, 기존 결석의 확대, 특정 성분(cystine, uric acid, infection stone, brushite 등), CKD·단일신, 해부학적/대사 질환 동반 등
-* 급성 발작이 가라앉고 안정된 상태에서 평소 식이·수분 섭취를 유지한 상태로 시행
-  * 급성 발작 후 최소 20일 이후, 가능하면 약 3개월 후 평가(안정 상태, 감염 없는 상태 확인)
-* 소아·≤25세 성인, 또는 유전성/대사성 질환이 의심되는 그 외 성인은 유전검사 상담을 고려함; 반복 결석·양측성·강한 가족력은 의심을 높이는 소견이며 혈액·24시간 소변 대사검사와 함께 평가함 <mark style="color:$info;">[EAU Urolithiasis, 2026]</mark>
-* 24시간 소변 : **연속 2회 채취**(EAU; AUA 2026은 1회 이상 허용)
-  * 요량, Cr, pH, Ca, Na, K, uric acid, oxalate, citrate 등; Cr로 채집의 완전성 확인
-* 혈액 : Cr/eGFR, Na, K, Ca, P, uric acid 등; 필요시 PTH, bicarbonate(특히 Ca phosphate stone·RTA 의심 시)
-* 결석을 확보할 수 있으면 성분 분석
+* 시기 : 요관 산통이 의심되면 24시간 이내 <mark style="color:$info;">\[NICE NG118]</mark>. 발열, 단일신 또는 진단이 불확실한 경우는 즉시
+* 초음파 : 수신증과 콩팥결석을 확인하는 첫 검사. 임신부와 소아에서 우선 선택
+* 저선량 비조영 CT : 요관결석의 가장 정확한 확진 검사. 결석의 위치, 크기, 밀도, 폐쇄 정도와 다른 급성 복통 원인을 함께 평가
+  * uric acid stone도 보이지만, indinavir 결석은 보이지 않음
+* 단순촬영(KUB) : 방사선 비투과 결석의 위치 확인과 추적에 이용
+  * 보임 : calcium stone
+  * 흐리게 보임 : struvite, cystine stone - KUB에서 보이지 않아도 배제할 수 없음
+  * 보이지 않음 : uric acid stone
+* 임신부 : 초음파 → MRI → 저선량 CT(최후 수단) 순서로 선택 <mark style="color:$info;">\[EAU 2026]</mark>
+* 배출 확인 : 결석을 회수하지 못했으면 통증이 없어져도 영상검사로 잔류 결석과 폐쇄를 확인. 72시간 이상 통증이 없던 환자의 26%에서 결석이 남아 있었음 <mark style="color:$info;">\[AUA 수술 2026]</mark>
 
-### <mark style="color:orange;">영상 검사</mark>
+### <mark style="color:orange;">결석 성분 분석</mark>
 
-* 초음파(US) : 초기 평가에 유용; hydronephrosis 확인, 임신·소아에서 우선 고려
-* 발열, 단일신 또는 진단 불확실 시 **즉시 영상 평가**; 진통·패혈증 처치를 지연하지 않음
-* Non-contrast CT(NCCT) : 급성 요관결석의 가장 정확한 확진검사; 가능한 경우 저선량 프로토콜 사용
-  * 결석의 위치·크기·밀도, 폐쇄 정도 및 다른 급성 복통 원인 평가
-  * KUB에서 보이지 않는 uric acid stone도 NCCT에서는 확인 가능; indinavir 등 일부 약물 결석은 CT에서도 보이지 않을 수 있음
-  * 임신 : US 우선 → 필요한 경우 MRI → 여전히 진단이 불확실하고 결과가 치료에 영향을 주면 전문의 판단 아래 저선량 CT를 최후 수단으로 고려
-* 복부 X선(KUB) : radiopaque stone의 위치 확인 및 선택적 추적에 이용
-  * radiopaque : Ca stone
-  * poor radiopacity : struvite, cystine stone; 약한 음영이므로 KUB 음성으로 배제하지 않음
-  * radiolucent : uric acid stone(Ca이 혼합되면 radiopaque)
-* ✽ IVP는 현재 routine 진단검사로 선호하지 않음
-* **통증 소실만으로 배출을 확정하지 않음**; 배출된 결석을 확보하지 못하면 영상으로 잔류 결석·폐쇄 평가 및 신기능 확인
+* 배출되었거나 제거한 결석은 첫 결석부터 성분을 분석(적외선 분광법 또는 X선 회절법)
+* 예방 치료 중 재발하거나, 결석이 없어진 뒤 일찍 재발하거나, 오랜 기간 후에 재발하면 다시 분석
+
+### <mark style="color:orange;">대사 검사</mark> <a href="#metabolic-evaluation" id="metabolic-evaluation"></a>
+
+* 목적 : 재발 위험이 높은 환자에서 원인이 되는 소변 이상을 찾아 식이와 예방 약물을 선택
+* 대상
+  * 재발성, 다발성, 양측성 결석 또는 크기가 커지는 결석
+  * 소아·청소년기에 시작한 결석, 뚜렷한 가족력
+  * uric acid, cystine, struvite, brushite stone
+  * 단일신, CKD, 해부학적 이상, 부갑상선기능항진증, 통풍, 흡수장애
+  * 첫 결석이라도 예방에 적극적인 환자 <mark style="color:$info;">\[AUA 내과 2026]</mark>
+* 시기 : 급성 발작 후 최소 20일, 가능하면 약 3개월 뒤에 평소의 식사와 수분 섭취를 유지한 상태에서 시행
+* 24시간 소변 : 연속 2회 채취(EAU 2026). AUA는 1회 이상으로 제시
+  * 소변량, pH, Cr, Ca, Na, K, 요산, oxalate, citrate. Cr으로 채집이 완전했는지 확인
+* 혈액 : s-Cr/eGFR, Na, K, Ca, P, 요산. calcium phosphate stone이거나 RTA가 의심되면 bicarbonate 추가
+* 유전 검사 상담 : 유전성·대사성 질환이 의심되는 소아와 성인. 특히 ≤25세, 2회 이상의 결석, 양측성 결석, 뚜렷한 가족력이 있을 때 <mark style="color:$info;">\[EAU 2026]</mark>
 
 ### <mark style="color:orange;">감별</mark>
 
-* dysuria : interstitial cystitis(pelvic pain syndrome), 전립선염, 요로감염, 질염
-* 발열, 오한 : 신우신염, infected obstructed system
-* 혈뇨 : BPH, 사구체 질환, 요로감염, 요로상피암/전립선 종양
-* 구역, 구토 : 위장관 질환, 위장관 또는 요로 폐쇄, 통증에 대한 비특이적 반응
-* 통증, 압통
-  * 복부 : 위장관 질환, 충수염, 담낭염; 고령자·혈관 위험군에서는 복부대동맥류 파열/대동맥 질환도 배제
-  * 옆구리 : 대상포진, 근골격 질환, 신우신염, 담낭 연관통(우측)
-  * 사타구니/골반 : 자궁외임신, 탈장, 난소 염전/기타 난소 질환, PID, pelvic pain syndrome, 전립선염, 고환 질환, 요도염, 질염
-  * 치골 상부 : interstitial cystitis, 복막염, 전립선염, 요로감염
-* 빈뇨 : BPH, bladder spasms, 수분 과다 섭취, 고혈당, 요로감염
+<table data-search="false"><thead><tr><th width="150">부위·증상</th><th>감별할 질환</th></tr></thead><tbody><tr><td><strong>옆구리 통증</strong></td><td>신우신염, 콩팥경색, 대상포진, 근골격 통증, 복부대동맥류 파열, 담낭 질환(우측)</td></tr><tr><td><strong>복부 통증</strong></td><td>충수염, 게실염, 담낭염, 장폐색, 복부대동맥류 파열, 장간막 허혈</td></tr><tr><td><strong>사타구니·골반 통증</strong></td><td>자궁외임신, 난소 염전, 골반염(PID), 탈장, 고환 염전, 부고환염, 전립선염</td></tr><tr><td><strong>빈뇨, 배뇨통</strong></td><td>방광염, 요도염, 질염, 전립선염, 방광통증증후군</td></tr><tr><td><strong>혈뇨</strong></td><td>요로감염, 요로 악성종양, 전립선비대증, 사구체질환 (☞ <a href="110_-hematuria.md">혈뇨</a>)</td></tr></tbody></table>
+
+* 임신 가능성이 있는 여성의 하복부 통증은 자궁외임신을, 고령자의 첫 옆구리 통증은 복부대동맥류를 먼저 배제
 
 ***
 
 ```mermaid
 flowchart TD
-    A["급성 요관 산통 의심"] --> B["진통·병력·진찰·소변·혈액검사"]
-    B --> C{"즉각 조치 항목·감염성 폐쇄 의심?"}
-    C -- "예" --> D["즉시 영상·비뇨의학과 평가"]
-    D --> E{"감염성 폐쇄?"}
-    E -- "예" --> F["배양·즉시 항생제·응급 감압"]
-    E -- "아니오" --> G["무뇨·단일신·양측 폐쇄·AKI 평가 및 신속 감압"]
-    C -- "아니오" --> H["US·NCCT로 결석·폐쇄 평가"]
-    H --> I{"요관결석 확인?"}
-    I -- "아니오" --> J["다른 진단 평가"]
-    I -- "예" --> K{"지속 폐쇄·난치성 통증·신기능 저하·낮은 배출 가능성?"}
-    K -- "예" --> L["비뇨의학과 평가·URS/SWL 등 치료"]
-    K -- "아니오" --> M["아래 보존적 치료·MET 경로"]
+    A["급성 요관 산통 의심"] --> B["진통제 투여와 함께<br/>병력, 진찰, 소변·혈액검사"]
+    B --> C["Red Flags의<br/>즉각 조치 항목에 해당?"]
+    C -- "예" --> D["즉각 조치<br/>응급실·비뇨의학과 의뢰,<br/>즉시 영상검사"]
+    D -- "감염성 요로 폐쇄" --> F["배양 채취, 즉시 항생제,<br/>응급 감압"]
+    D -- "무뇨, 단일신·양측 폐쇄,<br/>폐쇄성 급성콩팥손상" --> G["신속 감압"]
+    D -- "폐쇄 없음" --> G2["원인별 응급 처치"]
+    C -- "아니오" --> H["초음파 또는<br/>저선량 비조영 CT"]
+    H --> I["요관결석 확인?"]
+    I -- "아니오" --> J["다른 원인 감별"]
+    I -- "예" --> K["조절되지 않는 통증,<br/>지속 폐쇄, 신기능 저하 또는<br/>낮은 자연 배출 가능성?"]
+    K -- "예" --> L["비뇨의학과 의뢰<br/>URS, SWL 등"]
+    K -- "아니오" --> M["보존적 치료<br/>(아래 알고리듬)"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef question fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#ffdddd,stroke:#d32f2f
-    classDef care fill:#e3f2fd,stroke:#64b5f6
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef lab fill:#e8f8e8,stroke:#4caf50
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef plain fill:#ECECFF,stroke:#9370DB
     class A start
-    class C,E,I,K question
-    class F,G emergency
-    class B,D,H,J,L,M care
+    class C,I,K decision
+    class D,F,G,G2 emergency
+    class B,H lab
+    class J plain
+    class L caution
+    class M care
 ```
 
-<p align="center"><strong>급성 요관결석의 진단·치료 선택</strong></p>
+<p align="center"><strong>급성 요관 산통의 진단 및 초기 치료 알고리듬</strong></p>
 
-<p align="center"><em><mark style="color:$info;">저자 재구성(참고 문헌: EAU Urolithiasis 2026; AUA Surgical Management 2026)</mark></em></p>
+<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : EAU, Urolithiasis 2026; AUA, Surgical Management of Kidney and Ureteral Stones 2026)</mark></em></p>
 
 ***
 
 ```mermaid
 flowchart TD
-    A["합병증 없는 요관결석"] --> B["진통·정상 수분 섭취·결석 회수·재평가 일정"]
-    B --> C{"MET 적합·선택?"}
-    C -- "예" --> D["주로 원위부 5~10 ㎜·tamsulosin 0.4 ㎎ qd 식후 고려"]
+    A["합병증 없는 요관결석"] --> B["진통제, 결석 회수 방법 안내,<br/>1~2주 내 재평가 예약"]
+    B --> C["원위부 ≤10 ㎜?¹⁾"]
+    C -- "예" --> D["MET 권고<br/>tamsulosin 0.4 ㎎ qd"]
     C -- "아니오" --> E["경과 관찰"]
-    D --> F{"경과 악화?"}
+    D --> F["재평가<br/>통증, 체온, 소변량,<br/>s-Cr, 영상검사"]
     E --> F
-    F -- "예" --> G{"감염성 폐쇄 의심·무뇨·폐쇄성 AKI?"}
-    G -- "예" --> H["즉시 응급 평가·필요시 항생제·감압"]
-    G -- "아니오" --> I["난치성 통증·지속 구토 등 당일 전문 평가"]
-    F -- "아니오" --> J{"결석 배출 확인?"}
-    J -- "예" --> K["성분 분석·폐쇄 해소·재발 위험도 평가"]
-    J -- "아니오" --> L["예약된 영상·신기능 재평가"]
-    L --> M{"약 30일 미배출·지속 폐쇄 또는 증상?"}
-    M -- "예" --> N["보존적 치료 종료·제거 치료 상담"]
-    M -- "아니오" --> B
+    F -- "발열, 무뇨,<br/>급성콩팥손상" --> G["즉시 응급실"]
+    F -- "조절되지 않는 통증,<br/>반복 구토" --> H["MET 중단,<br/>당일 비뇨의학과"]
+    F -- "배출 확인" --> I["결석 성분 분석,<br/>재발 위험 평가"]
+    F -- "미배출" --> J["시작 후 약 30일 경과?"]
+    J -- "아니오" --> J2["치료 유지,<br/>예약일에 재평가"]
+    J -- "예" --> K["MET 종료,<br/>비뇨의학과에서<br/>제거 치료 상담"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
-    classDef question fill:#fff9c4,stroke:#ffe082
-    classDef emergency fill:#ffdddd,stroke:#d32f2f
-    classDef care fill:#e3f2fd,stroke:#64b5f6
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef caution fill:#fdebd0,stroke:#e67e22
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef lab fill:#e8f8e8,stroke:#4caf50
+    classDef care fill:#e3f2ff,stroke:#2196f3
+    classDef followup fill:#d0e8ff,stroke:#1a6abf
     class A start
-    class C,F,G,J,M question
-    class H emergency
-    class B,D,E,I,K,L,N care
+    class C,J decision
+    class G emergency
+    class H,K caution
+    class F lab
+    class B,D care
+    class E,I,J2 followup
 ```
 
-<p align="center"><strong>합병증 없는 요관결석의 보존적 치료·MET 추적 알고리듬</strong></p>
+> ¹⁾_MET의 이득은 5\~10 ㎜ 원위부 결석에서 가장 큼. 중부·근위부의 ≤10 ㎜ 결석은 이득이 불확실하다는 점을 설명한 뒤 선택_
 
-<p align="center"><em><mark style="color:$info;">저자 재구성(참고 문헌: EAU Urolithiasis 2026; AUA Surgical Management 2026)</mark></em></p>
+<p align="center"><strong>합병증 없는 요관결석의 보존적 치료 알고리듬</strong></p>
+
+<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : EAU, Urolithiasis 2026; AUA, Surgical Management of Kidney and Ureteral Stones 2026)</mark></em></p>
 
 ***
 
@@ -229,344 +223,324 @@ flowchart TD
 
 ### <mark style="color:orange;">치료 방침</mark>
 
-* 감염성 폐쇄, 무뇨, 단일신·양측 폐쇄, 폐쇄성 급성콩팥손상, 혈역학적 불안정 : 즉시 응급실·비뇨의학과 평가와 필요한 소생술·감압
+* 즉시 응급실·비뇨의학과 의뢰 : 감염성 요로 폐쇄, 무뇨, 단일신·양측 폐쇄, 폐쇄성 급성콩팥손상, 혈역학적 불안정
+  * 감염성 요로 폐쇄는 항생제만으로 조절되지 않으므로 응급 감압이 필요 (☞ [감압](#decompression))
 * 급성 통증 : NSAID를 1차 진통제로 사용
-* 적절한 환자에서 보존적 관찰 ± medical expulsive therapy(MET)
-* 감염성 폐쇄, 난치성 통증, 지속 폐쇄, 신기능 저하 등에서는 비뇨의학과 의뢰 및 적극적 치료
-* 재발 예방에서는 충분한 수분 섭취가 핵심
+* 합병증이 없고 자연 배출이 기대되는 요관결석 : 보존적 치료 ± 배출 촉진 요법(medical expulsive therapy, MET)
+* 비뇨의학과 의뢰 : 조절되지 않는 통증, 지속되는 폐쇄, 신기능 저하, 자연 배출 가능성이 낮은 결석, 약 30일 후에도 배출되지 않은 결석
+* 급성기 수액 : 탈수를 교정할 만큼만 투여. 과도한 수분 공급은 배출을 앞당기거나 통증을 줄이지 못함
+* 재발 예방 : 모든 환자에게 수분 섭취와 식이를 교육하고, 재발 위험이 높으면 대사 검사 결과에 따라 약물을 추가
 
-{% hint style="info" %}
-**MET 적용 범위**\
-EAU는 특히 **5\~10 ㎜ 원위부 요관결석**에서 α-blocker의 이득이 가장 뚜렷하다고 권고함. AUA 2026은 **≤10 ㎜ 원위부 요관결석에서 MET를 권고**하고, 중부·근위부 ≤10 ㎜에서도 선택적으로 고려할 수 있도록 보다 넓게 제시함
-{% endhint %}
+### <mark style="color:orange;">추적</mark>
 
-{% hint style="info" %}
-**급성 산통에서 과도한 수액/수분 공급은 도움이 되지 않음**\
-결석 배출을 촉진하거나 통증을 줄인다는 근거는 없으며, 재발 예방 목적의 충분한 수분 섭취(2.5\~3 L/d)와는 구분되는 개념
-{% endhint %}
+* 보존적 치료 중
+  * 1\~2주 내에 처음 재평가하고, 통증, 체온, 소변량, s-Cr과 영상검사(초음파, KUB 또는 저선량 비조영 CT)를 확인
+  * 발열, 무뇨는 즉시, 조절되지 않는 통증과 반복 구토는 당일 재평가
+  * 약 30일 후에도 배출되지 않으면 제거 치료를 상담. 지속되는 폐쇄나 신기능 저하가 있으면 기다리지 않음
+* 시술 후 : 약 4주 뒤 영상검사로 잔류 결석을 확인. ＞4 ㎜의 잔류 결석은 추가 치료를 고려 <mark style="color:$info;">\[EAU 2026]</mark>
+* 무증상 콩팥결석 : 연 1회 영상검사로 추적. 결석이 커지거나 통증, 감염, 폐쇄가 생기면 비뇨의학과 의뢰 <mark style="color:$info;">\[EAU 2026]</mark>
+* 예방 약물 투여 중 : 시작 8\~12주 후 24시간 소변을 재검하고, 정상이 되면 12개월마다 재검 <mark style="color:$info;">\[EAU 2026]</mark>
+* 결석 배출 후에도 지속·반복되는 육안혈뇨 : 결석 외의 원인을 평가 (☞ [혈뇨](110_-hematuria.md))
 
-***
+## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
-## <mark style="color:green;">비약물 치료 및 예방</mark>
+### <mark style="color:orange;">모든 결석</mark>
 
-* **재발 예방을 위한 hydration**
-  * 목표 소변량 : **24시간 ＞2.5 L**(EAU); 수분 섭취량과 실제 소변량을 구분함
-  * 일반적으로 수분 섭취량 2.5\~3 L/d 정도를 권고하되 체격, 활동량, 기후, 심·신장 기능에 따라 조절
-  * 수분은 물을 우선 권고; 알코올·당 함유 음료를 결석 예방을 위한 수분 공급원으로 권장하지 않음
-  * ✽심부전, 진행성 만성신장병 등 수분 제한이 필요한 환자에서는 목표 수분량을 개별화
-* 균형 잡힌 식단
-  * 식이 Ca : 1\~1.2 g/d 정도의 정상 섭취 유지(과도한 제한 금지)
-  * 소금(NaCl) 제한 : 대략 4\~5 g/d(나트륨 약 1.6\~2 g/d)
-  * 동물성 단백질 과다 섭취 제한 : 약 0.8\~1 g/㎏/d 범위 고려; 소아·고령자·영양불량 환자에서는 성장·근감소증 위험과 영양 요구량을 함께 평가하여 일률적인 저단백식을 피함
-  * 적정 체중 유지, 과도한 당/과당 섭취 제한
+* 수분 : 하루 2.5\~3 L를 나누어 섭취하여 소변량을 ＞2.5 L/d로 유지 <mark style="color:$info;">\[EAU 2026]</mark>
+  * 물을 우선 선택하고, 당 함유 음료와 술은 줄임
+  * 심부전이나 진행된 만성콩팥병 등으로 수분을 제한하는 환자는 목표량을 따로 정함
+* 칼슘 : 음식으로 1\~1.2 g/d 섭취. 칼슘을 줄이면 장에서 oxalate와 결합하는 칼슘이 부족하여 oxalate 흡수와 결석 위험이 오히려 증가
+* 소금 : 4\~5 g/d(나트륨 1.6\~2 g/d)로 제한
+* 동물성 단백질 : 0.8\~1 g/㎏/d. 소아, 고령자, 영양 불량 환자는 필요량을 먼저 확보
+* 과일과 채소를 충분히 섭취하고, 과당과 설탕을 줄이며, 적정 체중을 유지
 
-***
+### <mark style="color:orange;">결석 종류별 추가 식이</mark>
+
+* calcium oxalate stone
+  * oxalate가 많은 식품(시금치, 근대, 견과류, 초콜릿)의 과다 섭취와 고용량 Vit C 보충제를 피함
+  * 칼슘 보충제가 필요하면 식사와 함께 복용
+* 장성 고옥살산뇨(흡수장애, 비만수술 후) : 지방과 oxalate 섭취를 줄이고 식사와 함께 칼슘을 보충
+* uric acid stone : 내장육, 고기, 생선 등 퓨린이 많은 식품과 술을 줄임
+* cystine stone : 수분을 밤까지 나누어 섭취하여 소변량 ＞3 L/d를 유지하고, 소금과 동물성 단백질을 제한
 
 ## <mark style="color:green;">약물 치료</mark> <a href="#drug-treatment" id="drug-treatment"></a>
 
-### <mark style="color:orange;">배출 촉진 - Medical Expulsive Therapy(MET)</mark>
+### <mark style="color:orange;">통증 조절</mark>
 
-* α-blocker는 요관 평활근을 이완하여 적절한 환자에서 결석 배출을 촉진할 수 있음
-* EAU : 5\~10 ㎜ 원위부 요관결석에서 이득이 가장 뚜렷하며, 적극적 제거술 적응증이 없는 환자에서 고려
-* AUA 2026 : ≤10 ㎜ 원위부 요관결석에서 α-blocker MET를 권고, 중부·근위부 ≤10 ㎜에서는 선택적으로 고려 가능
-* **국내 요로결석에 대한 α-blocker 사용은 off-label**임을 설명
-* 부작용 : 기립성 저혈압·어지럼, 정액량 감소·무정액 사정 등. Tamsulosin 관련 사정 장애는 정액 방출 억제일 수 있어 모두 역행성사정으로 설명하지 않음(☞ [성기능장애](132_-sexual-dysfunction.md))
-* 감염, refractory pain, renal function deterioration 등이 발생하면 MET 중단 후 적극적 치료 평가
-* AUA 2026 기준 약 30일(4주)간 MET를 시행 후 재평가하되, 합병증 발생 시 기간을 기다리지 않고 즉시 재평가
+#### <mark style="color:$primary;">NSAID</mark>
 
-#### <mark style="color:$primary;">α1-차단제</mark>
-
-* tamsulosin : 0.4 ㎎ qd 식후 <mark style="color:blue;">[한미탐스](https://www.health.kr/drug/2016010500011)</mark> 0.4 ㎎
-  * 제품별 함량·제형 확인(하루날디정은 0.2 ㎎ 제형임)
-  * 선택한 캡슐은 통째로 복용; 기립성 저혈압 환자·중증 간장애 환자·임부/임신 가능성이 있는 여성에서는 금기, 혈압강하제·PDE5 억제제 병용 시 저혈압 주의 (☞ [전립선비대증](124_-bph.md#a1-a1-adrenoceptor-antagonist))
-  * 기존 PDE5i·다른 α-차단제 및 조루약(dapoxetine/clomipramine) 복용 여부도 확인; 여러 약을 동시에 시작하거나 증량할 때 기립성 저혈압·실신 위험을 함께 평가함
-
-### <mark style="color:orange;">통증 완화</mark>
-
-#### <mark style="color:$primary;">NSAID - 1차 선택</mark>
-
-* ibuprofen : 200\~[400 ㎎](https://www.health.kr/drug/A11A0500A0131) 1일 3-4회 필요시(예: 400 ㎎ tid) <mark style="color:blue;">[부루펜](https://www.health.kr/drug/A11A0500A0097)</mark>
-* dexibuprofen : 300 ㎎ tid 필요시 <mark style="color:blue;">[애니펜](https://www.health.kr/drug/A11AEEEEE0492)</mark>; 국내 허가 최대 1,200 ㎎/d
-* naproxen : 500 ㎎ bid <mark style="color:blue;">[낙센](https://www.health.kr/drug/A11A0120A0286)</mark>
-* 최소 유효용량을 최단기간 사용; 통증 소실 후 일률적인 장기 복용은 피함
-* **NSAID끼리 병용하지 않음**; [마이폴](https://www.health.kr/drug/A11AOOOOO1290)에 포함된 ibuprofen도 NSAID임
-* AKI·중증 신기능 저하 및 탈수에서는 NSAID에 의한 신기능 악화 위험을 특히 평가
-* 부루펜·애니펜 국내 허가상 **기관지천식 또는 그 병력, NSAID 과민반응 병력, 위장관궤양/출혈 관련 병력, 심한 간·신·심장기능장애·고혈압** 등은 금기이며 품목별 범위를 적용함. 애니펜은 **크론병·궤양성대장염, 임신 6개월 이상**도 금기
-* 임신 20주 이후 NSAID는 태아 신기능장애·양수과소증 위험으로 원칙적으로 피하고, 임신 중 약제 선택은 산과와 상의함; 국내 품목별 임부 금기를 우선 적용 <mark style="color:$info;">[국내 허가사항; FDA NSAID 안전성 정보]</mark>
-* 심한 급성 산통·구토로 경구 치료가 어렵다면 응급실에서 주사 진통·항구토 치료 및 감압/제거술 평가
+* 요관 산통의 1차 선택제. opioid보다 진통 효과가 좋고 추가 진통제의 필요도 줄임 <mark style="color:$info;">\[EAU 2026, NICE NG118]</mark>
+* 용법 : 다음 중 한 가지를 선택하여 단기간 투여
+  * dexibuprofen 300 ㎎ tid 필요시, 최대 1,200 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">애니펜</mark>](https://www.health.kr/drug/A11AEEEEE0492)<mark style="color:blue;">]</mark>
+  * ibuprofen 200\~[400 ㎎](https://www.health.kr/drug/A11A0500A0131) tid\~qid 필요시 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">부루펜</mark>](https://www.health.kr/drug/A11A0500A0097)<mark style="color:blue;">]</mark>
+  * naproxen 500 ㎎ bid 필요시, 최대 1,250 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">낙센</mark>](https://www.health.kr/drug/A11A0120A0286)<mark style="color:blue;">]</mark>
+* 구토로 경구 복용이 어려우면 ketorolac 주사를 선택 (용법과 금기 ☞ [복통](../220_/003_-abdominal-pain.md))
+* 금기 : 위장관 궤양·출혈 또는 그 병력, 기관지천식 또는 그 병력, NSAID 과민반응, 심한 신·간·심장기능 장애, 심한 고혈압. 애니펜은 크론병과 궤양성 대장염 포함
+* 급성콩팥손상, 탈수, 단일신의 폐쇄에서는 신기능을 악화시킬 수 있으므로 투여하지 않음
+* 임신부 : 임신 20주 이후에는 태아 신기능 저하와 양수과소증 위험이 있어 피함 <mark style="color:$info;">\[FDA 2020]</mark>. acetaminophen을 우선 선택하고 산부인과와 상의
 
 #### <mark style="color:$primary;">Acetaminophen</mark>
 
-* NSAID 금기 또는 추가 진통이 필요한 경우 제품별 허가사항을 확인한 뒤 고려. [타이레놀8시간이알](https://www.health.kr/drug/2022020300026)서방정은 다른 소염진통제와의 병용을 피하도록 되어 있으므로 NSAID에 일률적으로 추가하지 않음. 급성 심한 산통에서는 정맥주사 acetaminophen 등 의료기관 치료를 고려하며, 경구 ER 제품의 병용 문구를 모든 acetaminophen 제형의 절대적 병용금기로 확대하지 않음
-* acetaminophen 서방정 650 ㎎ : 1회 2정, 8시간 간격 필요시; **24시간 최대 6정(3,900 ㎎)** <mark style="color:blue;">타이레놀8시간이알</mark>
-* 타이레놀8시간이알은 국내 허가상 **다른 acetaminophen 함유제와 병용하지 않음**; 약제 변경 시에도 이미 복용한 전체 용량 확인. 간질환·과음·저체중/쇠약 환자는 더 낮은 한도를 개별 적용; 서방정은 쪼개거나 씹지 않음
-* 국내 타이레놀8시간이알 허가사항은 TCA(clomipramine·amitriptyline 등)·바르비탈계 복용자를 금기로 규정함. NSAID 금기라는 이유로 자동 대체하지 않으며 소화성궤양·심한 간·신장애·심한 심장기능저하·아스피린 천식 등 해당 제품의 금기도 적용함 <mark style="color:$info;">[타이레놀8시간이알 국내 허가사항]</mark>
+* NSAID를 쓸 수 없을 때 선택. 심한 산통에는 정맥주사가 적합하므로 응급실에 의뢰 <mark style="color:$info;">\[NICE NG118]</mark>
+* 서방정 1,300 ㎎(2정) q8h 필요시, 최대 3,900 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">타이레놀ER</mark>](https://www.health.kr/drug/2022020300026)<mark style="color:blue;">]</mark>
+  * 허가사항에 따라 다른 소염진통제와 함께 복용하지 않음. NSAID를 중단하고 교체
+* 금기 : 소화성 궤양, 심한 신·간·심장기능 장애, 아스피린 천식 또는 그 병력, TCA 또는 바르비탈계 약물 복용, 음주
+* 감기약과 복합진통제에 포함된 양을 합산. 저체중이거나 쇠약한 환자는 최대량을 줄임
+
+#### <mark style="color:$primary;">Opioid</mark>
+
+* NSAID와 acetaminophen을 쓸 수 없거나 효과가 부족할 때만 최저 용량으로 단기간 투여 <mark style="color:$info;">\[NICE NG118]</mark>
+* ibuprofen 200 ㎎/codeine 10 ㎎/acetaminophen 250 ㎎ 1캡슐 tid 필요시 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">마이폴</mark>](https://www.health.kr/drug/A11AOOOOO1290)<mark style="color:blue;">]</mark>
+  * NSAID가 들어 있으므로 기존 NSAID를 중단하고 교체. NSAID 금기 환자에게는 투여하지 않음
+  * 금기 : 12세 이하, 수유부, CYP2D6 초고속 대사자, 중증 호흡억제, 기관지천식, 중증 신·간장애, 소화성 궤양
+* hydrocodone 5 ㎎/acetaminophen 325 ㎎ 1정 q6h 필요시, 최대 8정/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">하이코돈</mark>](https://www.health.kr/drug/2012040200006)<mark style="color:blue;">]</mark>
+  * NSAID 금기이면서 acetaminophen만으로 부족할 때 선택
+  * 금기 : 중증 호흡억제, 두부 손상·두개내압 상승, 진통제나 감기약에 의한 천식 병력
+* 부작용 : 졸림, 호흡억제, 변비, 구역, 의존성. 음주와 benzodiazepine 등 진정제 병용을 피하고 운전하지 않음
+* opioid를 늘려도 통증이 지속되면 감압이나 결석 제거가 필요한지 당일 평가
+* meperidine은 구역과 구토가 많으므로 선택하지 않음
 
 #### <mark style="color:$primary;">진경제</mark>
 
-* NSAID에 추가해도 산통의 진통 효과를 개선하지 않으므로 **요로결석 산통 치료 목적으로 권장하지 않음**(EAU; NICE NG118)
+* NSAID에 추가해도 진통 효과가 커지지 않으므로 요관 산통에 투여하지 않음 <mark style="color:$info;">\[EAU 2026, NICE NG118]</mark>
 
-#### <mark style="color:$primary;">마약성 진통제</mark>
+#### <mark style="color:$primary;">항구토제</mark>
 
-* NSAID로 조절되지 않거나 NSAID를 사용할 수 없는 경우 선택적으로 고려; NICE는 이때 정맥주사 acetaminophen을 우선 제시하고, 이것도 불충분하거나 금기이면 opioid를 고려함
-* ibuprofen/codeine/acetaminophen <mark style="color:blue;">마이폴</mark> : 기존 NSAID에 추가하지 않고 **대체**할 때 선택적으로 고려; NSAID 금기 환자에게는 사용하지 않음
-* hydrocodone/acetaminophen <mark style="color:blue;">[하이코돈](https://www.health.kr/drug/2012040200006)</mark> 5/325 ㎎ : 함량을 명시하고 최저 용량·최단기간 사용; 간·신장 기능 및 호흡억제 위험에 따라 조절
-* 마이폴은 **중증 호흡억제·중증 간/신장애·기관지천식·수유부·CYP2D6 초고속 대사자** 등에서 금기; 단순히 NSAID가 포함되었다는 점만으로 안전성을 판단하지 않음
-* 졸림·호흡억제·변비·의존성 주의; 음주 및 benzodiazepine 등 진정제 병용을 피하고 운전 금지
-* 난치성 통증을 경구 opioid 증량만으로 관리하지 않으며 감압/제거술 적응증 재평가
-* meperidine은 구역/구토 등 부작용 때문에 가급적 피함
+* 구역, 구토가 심하면 투여. 구토가 반복되어 먹지 못하면 당일 응급실 또는 비뇨의학과 의뢰
 
-### <mark style="color:orange;">구역, 구토 조절</mark>
+### <mark style="color:orange;">배출 촉진 요법 (MET)</mark> <a href="#met" id="met"></a>
 
-* 필요시 항구토제 사용
-* 지속 구토로 경구 섭취가 불가능하면 **당일** 응급실/비뇨의학과 평가; 탈수 교정은 필요하지만 배출 촉진 목적의 강제 수액은 시행하지 않음
+* α1-차단제가 요관 평활근을 이완하여 결석 배출을 촉진
+* 적응증
+  * 원위부 요관결석 ≤10 ㎜ : 투여를 권고 <mark style="color:$info;">\[AUA 수술 2026, EAU 2026]</mark>. 5\~10 ㎜에서 이득이 가장 큼
+  * 중부·근위부 요관결석 ≤10 ㎜ : 이득이 불확실하다는 점을 설명한 뒤 선택 <mark style="color:$info;">\[AUA 수술 2026]</mark>
+  * 감염, 조절되지 않는 통증, 신기능 저하가 없는 환자에게만 투여
+* tamsulosin 0.4 ㎎ qd 식후, 약 30일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">한미탐스</mark>](https://www.health.kr/drug/2016010500011)<mark style="color:blue;">]</mark>
+  * 캡슐을 통째로 복용
+  * 금기 : 기립성 저혈압, 중증 간장애, 임부 또는 임신 가능성이 있는 여성
+  * clarithromycin, itraconazole, ritonavir 등 강력한 CYP3A4 억제제와 병용하지 않음
+  * 혈압강하제, PDE5 억제제, dapoxetine을 복용 중이면 기립성 저혈압과 실신 위험을 확인. 다른 α1-차단제를 복용 중이면 추가하지 않음
+* 요로결석에는 허가 외 사용임을 설명
+  * 보험주의 : 급여기준이 허가 외로 인정하는 적응증은 신경인성 방광이며, 요로결석은 포함되지 않음
+* 부작용 : 기립성 저혈압, 어지럼, 정액량 감소 또는 무정액 (☞ [성기능장애](132_-sexual-dysfunction.md)). 백내장 수술이 예정된 환자에게는 시작하지 않음 (☞ [전립선비대증](124_-bph.md#drug-treatment))
+* 발열, 조절되지 않는 통증, 신기능 저하가 생기면 중단하고 결석 제거 또는 감압을 위해 의뢰
 
-### <mark style="color:orange;">재발 예방 약물</mark>
+### <mark style="color:orange;">재발 예방 약물</mark> <a href="#prevention" id="prevention"></a>
 
-#### <mark style="color:$primary;">Calcium stone</mark>
+* 식이와 수분 섭취를 교정한 뒤에도 재발하거나 재발 위험이 높은 환자에게 투여. 24시간 소변 검사와 결석 성분에 따라 선택
+* 성분과 소변 검사 결과를 얻을 수 없는 재발성 결석 성인 환자에게는 thiazide, citrate 또는 allopurinol을 경험적으로 투여할 수 있음 <mark style="color:$info;">\[AUA 내과 2026]</mark>
 
-**식이**
+#### <mark style="color:$primary;">소변 pH 목표</mark> <a href="#urine-ph" id="urine-ph"></a>
 
-* Ca oxalate stone
-  * 과도한 oxalate 섭취 제한 : 시금치·대황·견과류·초콜릿 등
-  * 과도한 동물성 단백질, 소금, sucrose/fructose 섭취 제한
-  * 고용량 Vit C 보충제 피함
-  * 식이 calcium은 과도하게 제한하지 않음(Ca 섭취 부족 → 장내 oxalate 결합 Ca 감소 → oxalate 흡수↑ → 소변 oxalate↑ → 결석 형성↑ 가능)
-  * calcium 보충제가 필요한 경우 식사와 함께 복용하는 것이 oxalate 결합에 유리할 수 있음
-* Hypocitraturia : 과일·채소 섭취 증가 및 필요시 potassium citrate 고려
+<table data-search="false"><thead><tr><th width="230">결석 종류</th><th width="140">목표 소변 pH</th><th>비고</th></tr></thead><tbody><tr><td><strong>Uric acid stone의 용해</strong></td><td>6.5~7.2</td><td>＞7.2이면 calcium phosphate stone 위험 증가</td></tr><tr><td><strong>Uric acid stone의 재발 예방</strong></td><td>6.2~6.8</td><td>용해가 끝나면 이 범위로 낮춤</td></tr><tr><td><strong>Cystine stone</strong></td><td>＞7.5</td><td>비뇨의학과 또는 신장내과에서 조절</td></tr><tr><td><strong>저구연산뇨성 calcium oxalate stone</strong></td><td>6.0~7.0¹⁾</td><td>소변 citrate를 함께 확인</td></tr><tr><td><strong>Calcium phosphate stone</strong></td><td>정해진 목표 없음</td><td>소변 pH가 이미 높으므로 citrate 투여 중 pH 상승을 감시</td></tr><tr><td><strong>Struvite stone</strong></td><td>알칼리화하지 않음</td><td>감염과 결석 제거가 우선</td></tr></tbody></table>
 
-**약물** (재발성 결석에서 장기 예방 목적)
+> ¹⁾_유로시트라케이 허가사항의 목표. 나머지는 EAU 2026 기준_
 
-* Hypercalciuria 및 재발성 calcium stone
-  * 우선 sodium 섭취 제한
-  * 지속되는 hypercalciuria에서 thiazide 계열 고려
-    * hydrochlorothiazide : 25 ㎎ qd <mark style="color:blue;">[다이크로짇](https://www.health.kr/drug/A11A0450A0076)</mark>
-    * 24시간 소변 Ca·Na, 혈압·전해질 및 재발 상태를 확인한 뒤 증량/변경 판단; 필요시 25 ㎎ bid(50 ㎎/d) 또는 indapamide, chlorthalidone 등 장시간 작용 제제 고려(국내 제품 가용성·허가·급여 확인)
-    * CARI는 식이 교정 후 지속 고칼슘뇨·재발에서 조건부로 thiazide를 권고하며 장시간 작용 제제를 선호함; HCTZ 반응 불충분 시 자동 증량하지 않음
-    * 국내 hydrochlorothiazide의 결석 예방 사용은 허가 외임
-    * NOSTONE 시험(NEJM 2023)에서 HCTZ 12.5·25·50 ㎎/d의 복합 재발 지표는 위약보다 유의하게 감소하지 않았음. EAU 2026은 고칼슘뇨에서 thiazide를 계속 권고하므로, 식이 교정 후에도 고칼슘뇨·재발이 지속되는 환자에서 이득·위험을 상의하여 선택함
-    * 시작 전 혈압·Na·K·Cr/eGFR·요산·혈당 확인; **시작 또는 용량 조절 후 4주 이내 Na·K·Cr 재검**(위험군은 더 일찍), 안정 후 대체로 6-12개월마다 확인 <mark style="color:$info;">[AUA Medical Management 2026]</mark>
-    * 저나트륨혈증·저칼륨혈증·통풍·내당능 악화 주의; HCTZ 장기 복용 시 자외선 차단·피부 병변 확인
-    * 급성 통증기 약물이 아님; 단순히 소변 Ca가 감소했다는 이유만으로 임상적 재발 예방 효과를 단정하지 않음
-  * hypocitraturia가 동반되면 potassium citrate 병용 고려
-* Hypocitraturia
-  * potassium citrate <mark style="color:blue;">[유로시트라케이](https://www.health.kr/drug/A11AOOOOO9528)</mark> 10 mEq/정
-  * 국내 허가 초회량 : 요중 citrate 150 ㎎/d 이상인 경증·중등도는 **10 mEq tid(30 mEq/d)**, 150 ㎎/d 이하인 중증은 **총 60 mEq/d를 3-4회 분복**(예: 20 mEq tid). 국내 문구는 150 ㎎/d에서 두 범위가 겹치므로 그 값에서는 전체 대사 상태·신기능·반응에 따라 선택함
-  * 식사 중 또는 식후에 통째로 복용; urine citrate·pH에 따라 조절하되 **100 mEq/d 초과 투여하지 않음**
-  * 과도한 알칼리화는 Ca phosphate stone 위험을 높일 수 있어 pH 모니터링
-  * **고칼륨혈증, 만성 신부전, 급성 탈수, 중증 심부전/심근손상 등 칼륨 배설 저하 위험, 칼륨보존성 이뇨제 병용에서는 금기**; 연하·위장관 통과 장애, 항콜린제 투여, 위궤양 및 칼슘/감염 결석 관련 활동성 요로감염 등 금기도 확인
-  * 항콜린작용이 있는 clomipramine·amitriptyline 등과의 병용은 피함(고형 potassium citrate 서방정 허가상 항콜린제 병용 금기). Drospirenone 함유 피임약([슬린다](https://www.health.kr/drug/2024081400006)·[야스민](https://www.health.kr/drug/A11AKP08F0334)·[야즈](https://www.health.kr/drug/A11AKP08G3788) 등)도 고칼륨혈증 위험을 높일 수 있어 K·신기능 및 각 제품의 제한을 함께 평가함 <mark style="color:$info;">[유로시트라케이·drospirenone 제제 국내 허가사항]</mark>
-  * 투여 전 및 투여 중 혈청 K·Cr/eGFR 등 확인; ACE 억제제/ARB·NSAID 등 병용 시 고칼륨혈증 주의
-  * 허가사항은 전해질·Cr·CBC를 4개월마다 검사하도록 제시하며, 시작·증량 후 및 위험요인이 있으면 더 일찍 확인
-* Hyperuricosuric calcium oxalate stone : 식이 조절 후에도 재발하면 allopurinol을 선택적으로 고려; 고요산뇨·정상 칼슘뇨 환자의 근거가 중심이며, 혈청 요산 상승만으로 일률적으로 처방하지 않음. EAU는 고요산뇨에서 권고하지만 CARI 2026은 통풍이 없는 재발 결석에서 일상적 사용에 신중하므로 결석 성분·소변 대사 상태·이득과 위해를 함께 판단함
+* 측정 : 환자가 하루 중 여러 시점에 방금 본 소변으로 측정. 아침 한 번의 값만으로 용량을 조절하지 않음
 
-* Hyperoxaluria
-  * 장성(enteric) hyperoxaluria와 원발성(primary) hyperoxaluria는 접근이 다름
-  * enteric hyperoxaluria : oxalate 및 지방 과다 섭취 제한, 충분한 수분, 식사와 함께 calcium 섭취 ± alkaline citrate 고려
-  * primary hyperoxaluria 의심 시 전문의 평가; 일부 병형에서 pyridoxine 사용 가능
+#### <mark style="color:$primary;">Thiazide</mark>
+
+* 적응증 : 저염식 후에도 고칼슘뇨가 지속되는 재발성 calcium stone <mark style="color:$info;">\[EAU 2026, AUA 내과 2026]</mark>
+* hydrochlorothiazide 25 ㎎ qd로 시작, 최대 50 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">다이크로짇</mark>](https://www.health.kr/drug/A11A0450A0076)<mark style="color:blue;">]</mark>. 결석 예방에는 허가 외 사용
+  * 24시간 소변 칼슘과 나트륨, 혈압, 전해질을 확인한 뒤 증량 여부를 결정
+  * 작용 시간이 긴 indapamide, chlorthalidone도 선택할 수 있음 <mark style="color:$info;">\[EAU 2026, CARI 2026]</mark> (☞ [고혈압](../225_/095_-hypertension.md))
+* 효과의 한계 : NOSTONE 시험에서 hydrochlorothiazide 12.5\~50 ㎎/d는 위약보다 재발을 유의하게 줄이지 못함 <mark style="color:$info;">\[N Engl J Med 2023]</mark>. 고칼슘뇨가 확인된 환자에서 기대 효과와 부작용을 설명한 뒤 선택
+* 금기 : 고칼슘혈증, 저나트륨혈증, 저칼륨혈증, 무뇨, 급성·중증 신부전, 중증 간장애, 애디슨병, 설폰아미드계 과민증
+* 모니터링
+  * 시작 전 : 혈압, Na, K, Ca, s-Cr/eGFR, 요산, 혈당
+  * 시작 또는 증량 후 4주 이내 : Na, K, s-Cr. 고령자와 신기능 저하 환자는 1\~2주 이내
+  * 안정된 뒤 : 6\~12개월마다
+* 부작용 : 저나트륨혈증, 저칼륨혈증, 통풍, 혈당 상승, 비흑색종 피부암(장기 복용). 저칼륨혈증은 소변 citrate를 줄이므로 교정
+
+#### <mark style="color:$primary;">Potassium citrate</mark>
+
+* 적응증 : 저구연산뇨성 calcium oxalate stone, uric acid stone, calcium stone을 동반한 RTA
+* 용법 : 식사 중 또는 식후 30분 이내에 통째로 복용 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">유로시트라케이</mark>](https://www.health.kr/drug/A11AOOOOO9528)<mark style="color:blue;">]</mark> 10 mEq/정
+
+<table data-search="false"><thead><tr><th width="280">24시간 소변 citrate</th><th>초회량</th></tr></thead><tbody><tr><td><strong>＞150 ㎎/d (경증~중등도)</strong></td><td>1정 tid (30 mEq/d)</td></tr><tr><td><strong>≤150 ㎎/d (중증)</strong></td><td>2정 tid (60 mEq/d)</td></tr></tbody></table>
+
+* 목표 : 소변 citrate ＞320 ㎎/d(가능하면 640 ㎎/d에 가깝게), 소변 pH 6.0\~7.0. 최대 100 mEq/d
+* 금기
+  * 고칼륨혈증 또는 그 위험 : 만성 신부전, 급성 탈수, 조절되지 않는 당뇨병, 부신부전, 중증 심부전·심근손상
+  * 칼륨보존성 이뇨제 병용
+  * 위배출 지연, 식도 협착, 장폐색, 위궤양
+  * 항콜린제 병용. 항콜린 작용이 있는 TCA도 병용하지 않음
+  * 요소분해균에 의한 요로감염
+* 주의 : ACEI, ARB, NSAID, drospirenone 함유 피임약(☞ [피임](131_-contraception.md#interactions))을 함께 복용하면 K 상승 위험
+* 모니터링 : 24시간 소변 citrate와 pH, 전해질, s-Cr, CBC를 4개월마다 확인. 시작·증량 후와 고칼륨혈증 위험이 있는 환자는 더 일찍 K와 s-Cr을 확인
+* 심한 구토, 복통, 위장관 출혈이 생기면 즉시 중단하고 천공과 폐색을 확인
+
+#### <mark style="color:$primary;">Allopurinol</mark>
+
+* 적응증
+  * 고요산뇨가 있는 재발성 calcium oxalate stone <mark style="color:$info;">\[EAU 2026, AUA 내과 2026]</mark>. CARI 2026은 통풍이 없으면 일상적인 사용을 권하지 않으므로, 식이 교정 후에도 재발하는 환자에게 선택
+  * 알칼리화와 식이 교정 후에도 재발하고 고요산뇨가 지속되는 uric acid stone. 1차 치료는 알칼리화
+* 100 ㎎ qd로 시작, 100\~300 ㎎/d <mark style="color:blue;">\[</mark>[<mark style="color:blue;">자이로릭</mark>](https://www.health.kr/drug/A11A0500A0069)<mark style="color:blue;">]</mark>. 통풍이나 고요산혈증이 없으면 허가 외 사용
+  * CrCl 10\~20 ㎖/min은 100\~200 ㎎/d, ＜10 ㎖/min은 ≤100 ㎎/d
+* 투여 전 HLA-B\*58:01 검사를 시행하고, 양성이면 투여하지 않음 (☞ [통풍](../228_/152_-gout.md))
+* 발진, 발열, 점막 병변이 생기면 즉시 중단하고 평가
+
+### <mark style="color:orange;">결석 종류별 치료</mark>
+
+#### <mark style="color:$primary;">Calcium oxalate stone</mark>
+
+* 고칼슘뇨 : 저염식, 지속되면 thiazide. 저구연산뇨가 함께 있으면 potassium citrate 추가
+* 저구연산뇨 : 과일과 채소 섭취를 늘리고 potassium citrate 투여
+* 고요산뇨 : 동물성 단백질 제한, 지속되면 allopurinol
+* 고옥살산뇨 : 장성이면 저지방·저옥살산 식이와 칼슘 보충, 필요시 citrate 추가. 원발성이 의심되면 신장내과 의뢰
 
 #### <mark style="color:$primary;">Calcium phosphate stone</mark>
 
-* 부갑상선기능항진증, distal RTA 및 감염 여부를 평가·치료; 지속 고칼슘뇨에서는 저염식과 thiazide를 고려
-* 높은 소변 pH 자체가 위험인자이나 **distal RTA에서는 대사성 산증·저구연산염뇨 교정을 위한 알칼리 치료가 필요할 수 있음**; Ca phosphate stone이라는 이유만으로 citrate를 일률적으로 금지하지 않고 혈액·소변 반응을 추적
+* 부갑상선기능항진증, 원위 세뇨관산증, 요로감염을 찾아 치료
+* 고칼슘뇨가 지속되면 저염식과 thiazide
+* 원위 세뇨관산증은 산증과 저구연산뇨를 교정하기 위해 알칼리 치료가 필요하므로 신장내과에서 소변 pH를 보며 조절
 
 #### <mark style="color:$primary;">Uric acid stone</mark>
 
-**기존 결석의 용해(oral chemolysis)**
-
-* 순수 uric acid stone은 경구 알칼리화로 용해 가능
-* potassium citrate 또는 sodium bicarbonate로 알칼리화. **EAU 2026 §3.4.4는 pH 7.0~7.2**, 같은 지침의 **Fig. 4.7은 6.5~7.2**를 제시함. AUA 내과적 관리 2026은 6.5~7.0을 제시함. 단일 범위를 모든 환자에게 적용하지 않으며 전문의가 성분·용해 반응·Ca phosphate 위험에 따라 목표를 정함 <mark style="color:$info;">[EAU Urolithiasis 2026, §3.4.4 및 Fig. 4.7; AUA Medical Management 2026]</mark>
-* 환자가 **하루 여러 시점의 신선뇨 pH**를 자가 측정하고 미리 정한 조절 계획에 따라 복용하도록 교육; 아침 한 번 또는 24시간 평균 pH만으로 판단하지 않음
-* 지나친 알칼리화는 Ca phosphate stone 형성을 촉진할 수 있어 주의
-* 신우·요관 폐쇄를 동반한 uric acid stone에서는 **요로 배액과 함께 용해 치료**를 계획; 감염·신기능 악화 등 응급 소견이면 감압을 우선함
-* US/CT 등으로 실제 용해·폐쇄 해소를 확인; pH 교정만으로 치료 성공을 판단하지 않음
-* 위 pH 7.0\~7.2는 **EAU의 용해 목표**이며 유로시트라케이 국내 허가사항의 일반 pH 목표 6.0\~7.0과 구분함
-
-**재발 예방**
-
-* 충분한 수분 섭취 및 purine 과다 섭취 제한
-* 지속적인 산성뇨 교정을 위해 alkaline citrate 사용; 대체로 urine pH **6.0~6.5**를 목표로 개별화함(AUA 기준; EAU 2026 Fig. 4.7은 6.2~6.8 제시). 용해 목적의 높은 pH를 계속 유지하지 않음
-* 소변 pH·수분·식이를 교정한 뒤에도 고요산뇨와 재발이 지속되거나 통풍 적응증이 있으면 allopurinol 고려
-  * allopurinol : 100\~300 ㎎/d <mark style="color:blue;">[자이로릭](https://www.health.kr/drug/A11A0500A0069)</mark> - 저용량으로 시작하고 신기능에 따라 조절; 단순 산성뇨만 있는 환자의 1차 치료는 알칼리화임
-  * 발진·발열·점막 병변 발생 시 즉시 중단·평가; 한국인 등 HLA-B*58:01 위험군, 특히 CKD 동반 시 투여 전 검사 필요성 검토
+* 순수한 uric acid stone은 소변 알칼리화로 녹일 수 있음. 비뇨의학과와 상의하여 시작
+* potassium citrate 60 mEq/d로 시작하여 [목표 소변 pH](#urine-ph)에 맞추어 조절. 칼륨을 투여할 수 없으면 sodium bicarbonate를 선택
+* 요로 폐쇄가 있으면 배액과 함께 시행하고, 감염이 동반되면 감압을 먼저 시행
+* 초음파 또는 CT로 결석이 녹았는지와 폐쇄가 풀렸는지 확인
+* 용해 후에는 재발 예방 목표로 pH를 낮추어 유지
 
 #### <mark style="color:$primary;">Cystine stone</mark>
 
-* 성인 목표 소변량 **＞3 L/d**; 하루 동안 분산하여 수분 섭취하고 밤 동안의 농축도 줄이도록 교육
-* potassium citrate 등으로 알칼리화; **EAU는 urine pH ＞7.5, AUA 내과적 관리 2026은 7.0-7.5**를 제시함. 전문의가 소변 cystine·결석 재발·Ca phosphate 위험을 보며 목표를 정하고, ＞7.5를 모든 환자의 공통 기준으로 적용하지 않음 <mark style="color:$info;">[EAU 2026; AUA Medical Management 2026]</mark>
-* cystine stone에 대한 유로시트라케이 사용은 국내 허가 외임; 소금·동물성 단백질 제한 병행
-* 충분한 수분·알칼리화로 조절되지 않는 고위험 cystinuria에서는 **tiopronin** 등 cystine-binding thiol drug를 전문의 영역에서 고려
-* thiol drug 사용 전·중 요단백 및 약제별 혈액검사 등 모니터링; D-penicillamine은 부작용 때문에 제한적으로 사용
-* captopril은 시스틴 결석 예방을 위한 표준 치료로 권장하지 않음
+* 비뇨의학과 또는 신장내과에서 치료. 소변량 ＞3 L/d, 저염식, 소변 알칼리화가 기본
+* 이것으로 조절되지 않으면 전문의가 tiopronin 등 cystine 결합 약물을 고려
 
-#### <mark style="color:$primary;">Struvite / infection stone</mark>
+#### <mark style="color:$primary;">Struvite stone</mark>
 
-* 가능한 한 **완전한 결석 제거**와 감염원·요로 폐쇄/이물 교정이 핵심; 항생제만으로 잔류 감염 결석을 해결하기 어려움
-* 지속 세균뇨는 배양 결과에 따른 항생제로 치료; 제거 후 항생제 기간은 잔류 결석·감염 상태에 따라 개별화
-* 제거·감염 조절 후 혼합 결석의 대사 이상도 평가; 알칼리화제를 감염 결석 치료 목적으로 사용하지 않음
-* 녹각석(staghorn calculus)은 형태를 가리키며 모두 struvite인 것은 아니므로 성분 분석이 필요함
-
-#### <mark style="color:$primary;">결석 종류별 목표 urine pH</mark>
-
-<table><thead><tr><th width="180">결석/상황</th><th>urine pH 목표 또는 주의</th></tr></thead><tbody><tr><td>Uric acid stone 용해</td><td>EAU 2026 §3.4.4: 7.0~7.2, Fig. 4.7: 6.5~7.2; AUA 내과적 관리 2026: 6.5~7.0; 전문의가 개별화</td></tr><tr><td>Uric acid stone 재발 예방</td><td>대체로 6.0~6.5(AUA); EAU 2026 Fig. 4.7은 6.2~6.8; 개별화, 과도한 알칼리화 주의</td></tr><tr><td>Cystine stone</td><td>EAU ＞7.5; AUA 2026 7.0-7.5; 전문의가 개별화, 과도한 알칼리화 주의</td></tr><tr><td>Calcium oxalate + hypocitraturia</td><td>citrate 보충 시 과도한 pH 상승 주의</td></tr><tr><td>Calcium phosphate stone</td><td>높은 urine pH가 결석 형성을 촉진할 수 있어 과도한 알칼리화 주의</td></tr></tbody></table>
-
-***
+* 비뇨의학과 의뢰 : 결석을 완전히 제거하는 것이 치료의 핵심. 남은 결석은 감염과 재발의 원인
+* 배양 결과에 따라 항생제를 투여하고, 요로 폐쇄와 도뇨관 등 감염 원인을 교정
 
 ## <mark style="color:green;">시술 및 기타 처치</mark>
 
-### <mark style="color:orange;">적응증</mark>
+### <mark style="color:orange;">감압</mark> <a href="#decompression" id="decompression"></a>
 
-* 자연 배출 가능성이 낮은 결석(크기만으로 응급 감압을 결정하지 않음)
-* 적절한 진통에도 지속되는 통증
-* 지속적인 요로 폐쇄(단순 외래 관찰 대상으로 두지 않음)
-* 신기능 저하(renal failure, bilateral obstruction, solitary kidney의 폐쇄)
-* **감염성 폐쇄**에서는 즉시 항생제·응급 감압 후 감염을 조절하고 definitive stone treatment는 이후 시행; 폐쇄 없는 감염은 감염 정도에 따라 치료하며 모든 UTI를 일률적인 응급 감압 대상으로 보지 않음
-  * 감압은 ureteral stent 또는 percutaneous nephrostomy로 시행하며, 배양 결과를 기다리거나 항생제만으로 감압을 지연하지 않음
-* 시술 전 소변검사/배양으로 감염을 평가하고 UTI를 치료함. URS·PCNL은 주위시술기 예방적 항생제를 적용하며, 감염 소견 없는 SWL에서 일률적 항생제는 권장하지 않음
+* 적응증 : 감염성 요로 폐쇄, 무뇨, 단일신·양측 폐쇄에 의한 급성콩팥손상
+* 방법 : 요관 스텐트 또는 경피적 신루술. 두 방법의 효과는 비슷함 <mark style="color:$info;">\[EAU 2026]</mark>
+* 배양 채취 후 즉시 항생제를 시작하고, 배양 결과를 기다리지 않고 감압. 결석 제거는 감염이 조절된 뒤에 시행
 
-#### <mark style="color:$primary;">ESWL (SWL)</mark>
+### <mark style="color:orange;">결석 제거</mark>
 
-* 신결석 및 일부 요관결석에 적용
-* 성공률은 결석 크기·위치·밀도 및 환자 해부학 등에 따라 달라짐
-* 성공률이 낮아지는 상황 : 긴 피부-결석 거리, 큰 결석, 불리한 하부 신배 해부학, 고밀도(예: ＞1,000 HU)·단단한 결석 등; 원위 요관결석은 SWL도 선택지이나 URS의 1회 성공률이 더 높아 우선 고려 가능
-* 하부 신배 ＞1 ㎝ 또는 신결석 ＞2 ㎝에서는 RIRS/PCNL 등 내시경 치료를 우선 검토
-* 금기/부적합 : 임신, 교정되지 않은 출혈성 질환, 조절되지 않은 UTI, 결석 원위부의 해부학적 폐쇄, 충격파 경로에 인접한 동맥류 등
-* 잔류 결석이 있는 경우 임상적 의미에 따라 추적 관리
+* 적응증 : 자연 배출 가능성이 낮은 결석, 조절되지 않는 통증, 지속되는 폐쇄, 신기능 저하, 커지는 결석
+* 시술 전에 소변검사와 배양을 시행하고, 세균뇨가 있으면 치료 후 진행 <mark style="color:$info;">\[AUA 수술 2026]</mark>
 
-#### <mark style="color:$primary;">요관경하 결석제거술 (Ureteroscopy, URS)</mark>
+<table data-search="false"><thead><tr><th width="210">시술</th><th width="230">주된 대상</th><th>특징</th></tr></thead><tbody><tr><td><strong>체외충격파쇄석술 (SWL)</strong></td><td>콩팥결석 ＜2 ㎝, 요관결석</td><td>마취 부담과 합병증이 적으나 반복 시술이 필요할 수 있음. 단단한 결석(＞1,000 HU), 큰 결석, 하부 신배 ＞1 ㎝에서는 성공률이 낮음<br>금기 : 임신, 교정되지 않은 출혈 질환, 치료되지 않은 UTI, 결석 아래쪽의 해부학적 폐쇄, 결석 주위의 동맥류</td></tr><tr><td><strong>요관경하 결석제거술 (URS, RIRS)</strong></td><td>요관결석, 콩팥결석 ＜2 ㎝</td><td>한 번에 결석을 제거할 가능성이 SWL보다 높으나 합병증은 더 많음. 항혈전제를 중단할 수 없는 환자에서 우선 선택. 요관 스텐트를 넣었으면 제거 일정을 반드시 확인</td></tr><tr><td><strong>경피적 신쇄석술 (PCNL)</strong></td><td>콩팥결석 ＞2 ㎝, 녹각석</td><td>큰 콩팥결석의 1차 치료</td></tr></tbody></table>
 
-* 요관 및 일부 신결석에 적용
-* SWL보다 한 번의 시술로 stone-free가 될 가능성이 높으나 시술 관련 합병증은 더 많을 수 있음
-* **uncomplicated URS 후 routine ureteral stenting은 권장되지 않음**
-* 요관 손상, 잔류 결석, 감염 위험, 출혈, difficult access 등에서는 stent 선택적 사용; 삽입 시 제거 일정 안내 및 추적
-
-#### <mark style="color:$primary;">경피적 신쇄석술 (Percutaneous Nephrolithotomy, PCNL)</mark>
-
-* **＞2 ㎝ 신결석의 1차 치료**; staghorn/complex calculi 등에 특히 적합
-* PCNL이 불가능하거나 금기인 경우 flexible URS/RIRS 또는 SWL을 대안으로 고려할 수 있으나 추가 시술 가능성이 높아질 수 있음
-
-***
-
-## <mark style="color:green;">추적 관리</mark>
-
-* 보존적 치료 중
-  * 진단 시 재평가 일정을 정함; 외래에서는 실무적으로 1\~2주 내 초기 재평가를 고려하고 증상·결석 크기/위치·폐쇄 정도에 따라 조절(모든 환자에게 적용하는 지침상의 고정 간격은 아님)
-  * 통증·체온·섭취·소변량, 신기능 및 필요시 US/KUB/저선량 NCCT 확인; 통증이 없어져도 배출을 확인하지 못하면 잔류 폐쇄 평가
-  * 약 30일 MET 후 미배출이면 적극적 치료 상담; 지속 폐쇄·신기능 악화 등에서는 기다리지 않음
-  * 발열/UTI, refractory pain, renal function deterioration, 지속 구토가 발생하면 즉시 재평가
-  * 지속·반복 육안혈뇨는 결석 외 원인을 평가하고, 혈괴 요폐·빈혈·혈역학적 이상이 있으면 당일 또는 응급 평가
-* 적극적 치료 후 잔류 결석 평가 : 시술 종류와 임상 상황에 따라 US/KUB/NCCT 선택; 통상 약 4주 후 영상을 고려하되 증상·감염·폐쇄 의심 시 앞당김. 잔류 결석 ＞4 ㎜는 추가 치료를 적극 검토
-* 무증상 비폐쇄 신결석 : 크기·위치·성분·재발 위험에 따라 영상 추적; 성장·증상·감염·폐쇄 발생 시 치료 상담. 예방 치료 후 초기 영상은 대체로 6-12개월 간격을 고려하되 임상적 결석 활동도에 따라 조절 <mark style="color:$info;">[AUA Medical Management 2026]</mark>
-* 방광 결석 : BPH·신경인성 방광·도뇨관/이물 등 원인 평가 및 치료; 요관결석 MET를 그대로 적용하지 않음
-* 대사 예방 치료 후 : 약물 예방 치료 시작 8\~12주 후 24시간 소변 재검 → 이상 소견이 지속되면 치료 조정 후 재검; 정상화되면 대체로 연 1회 평가
+* 방광결석 : 결석을 제거하고 방광출구폐색 등 원인을 함께 치료. MET의 대상이 아님
 
 ***
 
 ## <mark style="color:red;">질병코드</mark>
 
-<table><thead><tr><th>코드</th><th>KCD-9 정식 명칭</th><th>적용 참고</th></tr></thead><tbody><tr><td>N20.0</td><td>신장의 결석</td><td>신결석</td></tr><tr><td>N20.1</td><td>요관의 결석</td><td>요관결석</td></tr><tr><td>N20.2</td><td>요관결석을 동반한 신장결석</td><td>신장·요관 모두 결석</td></tr><tr><td>N20.9</td><td>상세불명의 요로결석</td><td>위치 불명</td></tr><tr><td>N21.0</td><td>방광의 결석</td><td>방광결석</td></tr><tr><td>N21.1</td><td>요도결석</td><td>요도 위치</td></tr><tr><td>N21.8</td><td>기타 하부요로결석</td><td>해당 진단이 확인된 경우</td></tr><tr><td>N21.9</td><td>상세불명의 하부요로결석</td><td>하부요로로 확인되나 위치 불명</td></tr><tr><td>N13.2</td><td>신장 및 요관의 결석성 폐색을 동반한 수신증</td><td>결석성 폐색과 수신증 동반</td></tr><tr><td>N23</td><td>상세불명의 신장 급통증</td><td>원인 미확정 신산통</td></tr></tbody></table>
+* N20.0 신장의 결석 Calculus of kidney
+* N20.1 요관의 결석 Calculus of ureter
+* N20.2 요관결석을 동반한 신장결석 Calculus of kidney with calculus of ureter
+* N20.9 상세불명의 요로결석 Urinary calculus, unspecified
+* N21.0 방광의 결석 Calculus in bladder
+* N21.1 요도결석 Calculus in urethra
+* N21.9 상세불명의 하부요로결석 Calculus of lower urinary tract, unspecified
+* N13.2 신장 및 요관의 결석성 폐색을 동반한 수신증 Hydronephrosis with renal and ureteral calculous obstruction
+* N23 상세불명의 신장 급통증 Unspecified renal colic
 
-* 결석성 폐색에 의한 수신증이 확인되면 N13.2 적용을 검토함. 코드의 존재·명칭 확인과 주상병/부상병·중복 청구 결정은 구분하며 실제 확정 진단과 분류 지침에 따라 선택함.
+> _결석이 확인되기 전의 요관 산통은 N23, 결석에 의한 수신증이 확인되면 N13.2를 사용_
 
 ***
 
 ## <mark style="color:purple;">처방례</mark>
 
-✽성인 외래 예시이며 신기능·출혈 위험·임신 여부·병용약을 확인하고 개별 조절함. 난치성 산통·감염·무뇨·급성콩팥손상에서는 외래 경구 처방보다 당일/응급 평가를 우선함.
-
-> **처방례 1. 합병증 없는 급성 통증**
+> **처방례 1. 합병증 없는 급성 요관 산통**
 >
 > ```
-> 애니펜정 300 ㎎/T  1T  tid  통증 시 식후, 단기간
+> 애니펜정 300 ㎎/T  1T  tid × 5일  식후, 필요시
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">애니펜정 300 ㎎</mark>](https://www.health.kr/drug/A11AEEEEE0492)
 >
-> _✽애니펜은 dexibuprofen 제제임. NSAID는 한 가지만 사용하고 타이레놀 ER을 일률적으로 추가하지 않음. 통증 조절이 불충분하면 감염·폐쇄·신기능 악화 및 감압/제거술 적응증을 재평가하고, 의료기관에서 정맥주사 acetaminophen 등 제품별 허가사항에 맞는 추가 진통 전략을 검토함. 타이레놀 ER로 변경하는 경우에도 TCA·바르비탈계 복용 등 금기와 이미 복용한 acetaminophen 총량을 확인함._
+> _✽위장관 궤양·출혈, 천식 또는 그 병력, 염증성 장질환, 심한 신·간·심장기능 장애, 탈수가 없음을 확인. 복용해도 통증이 조절되지 않으면 약을 추가하지 않고 당일 재평가_
 
-> **처방례 2. MET(주로 5\~10 ㎜ 원위 요관결석)**
+> **처방례 2. 원위부 요관결석(5\~10 ㎜)의 MET**
 >
 > ```
-> 한미탐스캡슐 0.4 ㎎/C  1C  qd  식후
-> 애니펜정 300 ㎎/T  1T  tid  통증 시 식후, 단기간
+> 한미탐스캡슐 0.4 ㎎/C  1C  qd × 14일  식후
+> 애니펜정 300 ㎎/T  1T  tid × 5일  식후, 필요시
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">한미탐스캡슐 0.4 ㎎</mark>](https://www.health.kr/drug/2016010500011) · [<mark style="color:blue;">애니펜정 300 ㎎</mark>](https://www.health.kr/drug/A11AEEEEE0492)
 >
-> _✽tamsulosin의 요로결석 사용은 국내 허가 외. 약 30일 이내 재평가하되 중간 경과 확인을 계획하고, 감염·신기능 악화·난치성 통증이면 즉시 중단·의뢰. 기립성 저혈압 및 사정 장애 안내._
+> _✽한미탐스는 요로결석에 허가 외 사용. 1\~2주 후 재평가하여 배출되지 않았으면 연장하고, 총 약 30일 후에도 남아 있으면 비뇨의학과 의뢰. 기립성 저혈압, 임신 가능성, 강력한 CYP3A4 억제제와 다른 α1-차단제 복용이 없음을 확인_
 
-> **처방례 3. NSAID 단독 효과가 불충분하여 복합제로 대체하는 경우**
+> **처방례 3. NSAID만으로 통증 조절이 부족한 경우**
 >
 > ```
-> 마이폴캡슐  1C  tid  필요시 단기간  (기존 NSAID 중단)
+> 마이폴캡슐  1C  tid × 3일  필요시
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">마이폴캡슐</mark>](https://www.health.kr/drug/A11AOOOOO1290)
 >
-> _✽1캡슐에 acetaminophen 250 ㎎, ibuprofen 200 ㎎, codeine phosphate hydrate 10 ㎎이 들어 있음. 기존 NSAID에 추가하지 않음. NSAID 금기 환자에게 사용하지 않으며, acetaminophen 총량·졸림·호흡억제·변비를 확인함. 조절되지 않는 산통은 약제 변경만으로 지연하지 않고 감압/제거술 평가._
+> _✽ibuprofen 200 ㎎, codeine 10 ㎎, acetaminophen 250 ㎎의 복합제이므로 기존 NSAID를 중단하고 교체. NSAID 금기 환자에게는 투여하지 않음. 처방 전에 폐쇄, 감염, 신기능 저하가 없음을 다시 확인_
 
-> **처방례 3-1. NSAID 금기이며 acetaminophen만으로 부족한 경우**
+> **처방례 4. NSAID 금기이면서 acetaminophen만으로 부족한 경우**
 >
 > ```
-> 하이코돈정 5/325 ㎎/T  1T  q6h  필요시 단기간
+> 하이코돈정 5/325 ㎎/T  1T  q6h × 3일  필요시
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">하이코돈정 5/325 ㎎</mark>](https://www.health.kr/drug/2012040200006)
 >
-> _✽1정에 hydrocodone tartrate 5 ㎎, acetaminophen 325 ㎎이 들어 있음. 최저 용량의 예시. 중증 신·간장애에서는 축적 위험이 있어 별도 조절·평가가 필요하며, NSAID 금기라는 이유만으로 자동 선택하지 않음. 다른 opioid·진정제·음주와 병용하지 않으며 운전 금지. 복합제의 acetaminophen도 총량에 포함함._
+> _✽기존 acetaminophen 제제를 중단하고 교체. 신·간기능이 저하되면 간격을 늘림. 다른 opioid, 진정제, 음주와 병용하지 않고 운전하지 않도록 설명_
 
-> **처방례 4. 재발성 calcium stone + 지속 고칼슘뇨**
+> **처방례 5. 고칼슘뇨가 지속되는 재발성 calcium stone**
 >
 > ```
-> 다이크로짇정 25 ㎎/T  1T  qd  아침
+> 다이크로짇정 25 ㎎/T  1T  qd × 28일  아침
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">다이크로짇정 25 ㎎</mark>](https://www.health.kr/drug/A11A0450A0076)
 >
-> _✽다이크로짇은 hydrochlorothiazide 제제임. 저염식 후에도 고칼슘뇨·재발이 지속될 때 이득·위험을 상의하여 선택하는 국내 허가 외 처방. 혈압·Na·K·Cr·요산·혈당 확인. Citrate를 일률적으로 병용하지 않으며 저구연산염뇨 등 별도 적응증이 있을 때 추가함._
+> _✽허가 외 사용. 저염식 후에도 고칼슘뇨가 지속됨을 확인하고, 고칼슘혈증이 없는 환자에게 투여. 4주 이내에 Na, K, s-Cr을, 8\~12주 후 24시간 소변을 재검. 저구연산뇨가 함께 있으면 유로시트라케이 추가_
 
-> **처방례 4-1. 저구연산염뇨성 calcium oxalate stone**
+> **처방례 6. 저구연산뇨성 calcium oxalate stone(경증\~중등도)**
 >
 > ```
-> 유로시트라케이10mEq서방정  1T  tid  식사 중
-> → 중증 저구연산염뇨이면 2T  tid(60 mEq/d)로 시작 고려
+> 유로시트라케이10mEq서방정  1T  tid × 28일  식사 중
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">유로시트라케이10mEq서방정</mark>](https://www.health.kr/drug/A11AOOOOO9528)
 >
-> _✽24시간 urine citrate·pH와 혈청 K·신기능에 따라 조절; 100 mEq/d 초과 금지. 서방정이므로 포 단위로 쓰지 않으며 분할·분쇄·씹기 금지. 고칼륨혈증·만성 신부전·항콜린제 병용 등 금기 및 drospirenone 피임약 복용 확인._
+> _✽소변 citrate ≤150 ㎎/d인 중증은 2T tid로 시작. 고칼륨혈증, 만성 신부전, 칼륨보존성 이뇨제·항콜린제·TCA 복용이 없음을 확인. K, s-Cr과 24시간 소변 citrate, pH에 따라 조절_
 
-> **처방례 5. Uric acid stone - 경구 용해 치료**
+> **처방례 7. Uric acid stone의 경구 용해 치료**
 >
 > ```
-> 유로시트라케이10mEq서방정  2T  tid(60 mEq/d)  식사 중 또는 식후
+> 유로시트라케이10mEq서방정  2T  tid × 28일  식사 중
 > ```
 >
 > 약제 정보: [<mark style="color:blue;">유로시트라케이10mEq서방정</mark>](https://www.health.kr/drug/A11AOOOOO9528)
 >
-> _✽소변 pH 및 K·신기능에 따라 조절하며 100 mEq/d를 초과하지 않음. 초기 용량의 예시이며 전문의와 치료 계획 수립. pH 7.0\~7.2는 EAU §3.4.4 용해 목표(Fig. 4.7은 6.5\~7.2)이며 AUA 내과적 관리 2026은 6.5\~7.0을 제시함(국내 허가 일반 목표 6.0\~7.0과 구분). 자가 pH 및 영상으로 용해·폐쇄 해소 확인; 폐쇄 시 배액 병행, 감염성 폐쇄는 응급 감압을 우선함._
+> _✽비뇨의학과와 상의하여 시작. 소변 pH 6.5\~7.2를 목표로 조절하며 최대 100 mEq/d(10정). 폐쇄와 감염이 없음을 먼저 확인하고, K와 s-Cr을 추적하며 영상검사로 용해를 확인_
 
 ***
 
 ### <mark style="color:$success;">핵심 복약 지도</mark>
 
-* **NSAID** (<mark style="color:blue;">\[애니펜]</mark>, <mark style="color:blue;">\[부루펜]</mark> 등) - 처방된 용량으로 단기간 복용, 다른 NSAID와 중복 금지; 신기능 저하·탈수·소화성 궤양·항응고제 복용·임신 확인; 통증이 조절되지 않으면 증량하지 말고 당일 재평가(감압·결석 제거가 필요할 수 있음)
-* **α1-차단제(MET)** <mark style="color:blue;">\[한미탐스]</mark> 0.4 ㎎ 등 - 허가 외 사용(off-label)임을 설명; 1일 1회 식후 통째로 삼키고 열거나 씹지 않음; 약 30일(4주) 이내 배출 여부 확인, 중간 재평가 일정 준수
-  * 천천히 일어나고 심한 어지럼·실신은 중단하고 진료; 발열·소변량 감소·난치성 통증은 중단하고 즉시 평가
-  * 정액량 감소·무사정 가능(모두 역행성 사정은 아님), 임신 계획이 있으면 미리 알림
-  * 전립선약·혈압약·발기부전약·조루약 복용 확인; 다른 α-차단제를 임의로 추가하지 않음
-* **thiazide(재발 예방)** <mark style="color:blue;">\[다이크로짇]</mark> - 시작·증량 후 4주 이내 전해질·신기능 확인, 혈압·요산·혈당 추적
-* **citrate** <mark style="color:blue;">\[유로시트라케이]</mark> - 재발 예방과 요산결석 용해에 쓰이며 목적에 따라 용량·기간이 다름; 식사 중 또는 식후 30분 이내 통째로 삼키고 쪼개거나 씹지 않음
-  * 신부전·고칼륨혈증, 칼륨보존성 이뇨제, 항콜린작용 약물(<mark style="color:blue;">\[네노마]</mark> 등), drospirenone 피임약 복용은 처방 전 확인; 칼륨 보충제·칼륨 함유 소금 대체품을 임의로 추가하지 않음
-  * 혈청 K·신기능, 소변 pH·citrate 확인; 용해 치료는 pH 측정·용량 조절 계획을 따르고 영상 재검
-  * 심한 구토·복통·검은 변·토혈은 중단하고 즉시 평가
-* **acetaminophen 중복 주의** - <mark style="color:blue;">\[타이레놀8시간이알]</mark>은 다른 acetaminophen 함유제와 함께 복용하지 않음; <mark style="color:blue;">\[마이폴]</mark>(250 ㎎/캡슐), <mark style="color:blue;">\[하이코돈]</mark>(325 ㎎/정)에도 함유되어 진통제를 바꿀 때 이미 복용한 양을 합산
-  * 650 ㎎ 서방정은 24시간 6정(3,900 ㎎) 이내, 간질환·과음·쇠약 시 더 낮은 한도 지정
-  * 타이레놀8시간이알에 애니펜·부루펜·낙센 등을 임의로 추가하지 않음; 마이폴은 ibuprofen을 함유하므로 다른 NSAID와 함께 복용하지 않음
-* **opioid 함유제** (<mark style="color:blue;">\[마이폴]</mark>, <mark style="color:blue;">\[하이코돈]</mark>) - 졸림·호흡억제 가능, 운전·음주를 피하고 수면제·항불안제·다른 opioid를 임의로 병용하지 않음; 깨우기 어렵거나 호흡이 느려지면 즉시 119/응급실
+* **Dexibuprofen** <mark style="color:blue;">\[애니펜]</mark> - 통증이 있을 때만 식후 복용; 다른 소염진통제와 함께 복용하지 않음; 통증이 조절되지 않으면 양을 늘리지 말고 당일 진료
+  * **금기** : 위장관 궤양·출혈, 천식 또는 그 병력, 염증성 장질환, 심한 신·간·심장기능 장애
+* **Tamsulosin** <mark style="color:blue;">\[한미탐스]</mark> - 요로결석에는 허가 외 사용임을 설명; 식후 통째로 복용; 일어설 때 어지럼·실신 주의; 정액이 줄거나 나오지 않을 수 있음; 백내장 수술 전 복용 사실을 안과에 알림
+  * **병용 확인** : 전립선약, 혈압약, 발기부전약, 조루약, clarithromycin 등 강력한 CYP3A4 억제제
+* **Codeine, hydrocodone 복합제** <mark style="color:blue;">\[마이폴]</mark>, <mark style="color:blue;">\[하이코돈]</mark> - 졸림과 호흡억제가 생길 수 있으므로 운전, 음주, 수면제·항불안제 병용 금지; 변비 예방
+  * **성분 중복** : 두 약 모두 acetaminophen을, 마이폴은 ibuprofen도 함유하므로 감기약·진통제와 함께 복용하지 않음
+* **Hydrochlorothiazide** <mark style="color:blue;">\[다이크로짇]</mark> - 재발 예방약이므로 통증이 없어도 복용; 저염식을 함께 지켜야 효과가 있음; 햇빛 노출 주의; 첫 4주 이내 혈액검사
+* **Potassium citrate** <mark style="color:blue;">\[유로시트라케이]</mark> - 식사 중 또는 식후 30분 이내에 통째로 복용; 칼륨 보충제와 칼륨 함유 소금 대체품을 피함; 정기적으로 혈액·소변 검사
+  * **금기** : 고칼륨혈증, 신부전, 칼륨보존성 이뇨제·항콜린제·TCA 병용, 위궤양
+  * 심한 구토·복통, 검은 변, 토혈은 중단하고 즉시 진료
+* **Allopurinol** <mark style="color:blue;">\[자이로릭]</mark> - 발진, 발열, 입안 헐음이 생기면 즉시 중단하고 진료
+* **결석 회수** - 소변을 걸러 나온 결석을 가져오도록 안내; 통증이 없어져도 배출을 확인할 때까지 예약 진료를 지킴
 * **재진 기준**
-  * 발열·오한·전신 상태 악화(고령자·면역저하자는 열이 없어도 중증 감염 가능), 조절되지 않는 극심한 통증, 반복 구토, 소변량 급감·무뇨는 즉시 내원
-  * 약 30일(4주) 이내에 결석 배출이 확인되지 않으면 예약 재내원
+  * 발열·오한, 의식 변화, 소변이 거의 나오지 않음은 즉시 응급실
+  * 조절되지 않는 통증, 반복 구토는 당일 진료
+  * 결석이 나오지 않았으면 1\~2주 내 예약 진료, 약 30일 후에도 남아 있으면 비뇨의학과 의뢰
 
 ***
 
@@ -574,22 +548,23 @@ EAU는 특히 **5\~10 ㎜ 원위부 요관결석**에서 α-blocker의 이득이
 
 ### <mark style="color:orange;">임상 근거</mark>
 
-* [Medical Management of Kidney Stones: AUA Guideline (2026), Part I - 평가·식이](https://doi.org/10.1097/JU.0000000000005227)
-* [Medical Management of Kidney Stones: AUA Guideline (2026), Part II - 약물·추적](https://www.auajournals.org/doi/full/10.1097/JU.0000000000005228)
-* [CARI Guidelines - Pharmacological Prevention of Kidney Stones](https://www.cariguidelines.org/guidelines/kidney-stones/pharmacological-prevention-of-kidney-stones/)
-* [2020 ACR Guideline for the Management of Gout - allopurinol 투여 전 HLA-B*58:01 평가](https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/)
-
-* [EAU Guidelines on Urolithiasis, 2026 - 전체 지침 PDF](https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Urolithiasis-2026.pdf): 진단·응급 처치·MET·수술, 대사 평가·재발 예방.
-* [EAU Guidelines on Urolithiasis, 2026 - 대사 평가·재발 예방](https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention)
-* [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026)](https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/Surgical%20Stones%20Unabridged%202026.pdf)
-* [FDA. NSAIDs in pregnancy at 20 weeks or later](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic)
-* [NICE NG118. Renal and ureteric stones: assessment and management](https://www.nice.org.uk/guidance/ng118/chapter/recommendations)
-* [Dhayat NA, et al. Hydrochlorothiazide and Prevention of Kidney-Stone Recurrence. NEJM 2023;388:781-791.](https://pubmed.ncbi.nlm.nih.gov/36856614/)
+* EAU. [Guidelines on Urolithiasis](https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Urolithiasis-2026.pdf). 2026
+* AUA. [Surgical Management of Kidney and Ureteral Stones](https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/Surgical%20Stones%20Unabridged%202026.pdf). 2026
+  * 본문의 \[AUA 수술 2026]
+* Pearle MS, et al. [Medical Management of Kidney Stones: AUA Guideline (2026) Part I: Evaluation of Patients With Kidney Stones and Dietary Management of Patients With Calcium Stones](https://doi.org/10.1097/JU.0000000000005227). J Urol 2026;216(5):613-622
+  * 본문의 \[AUA 내과 2026] (Part I, II)
+* Pearle MS, et al. [Medical Management of Kidney Stones: AUA Guideline (2026) Part II: Treatment and Follow-Up of Kidney Stones](https://doi.org/10.1097/JU.0000000000005228). J Urol 2026;216(5):623-631
+* NICE. [Renal and ureteric stones: assessment and management (NG118)](https://www.nice.org.uk/guidance/ng118/chapter/recommendations)
+* CARI Guidelines. [Pharmacological Prevention of Kidney Stones](https://www.cariguidelines.org/guidelines/kidney-stones/pharmacological-prevention-of-kidney-stones/). 2026
+* Dhayat NA, et al. [Hydrochlorothiazide and Prevention of Kidney-Stone Recurrence](https://doi.org/10.1056/NEJMoa2209275). N Engl J Med 2023;388(9):781-791
+* FitzGerald JD, et al. [2020 American College of Rheumatology Guideline for the Management of Gout](https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/). Arthritis Care Res 2020;72(6):744-760
+  * allopurinol 투여 전 HLA-B\*58:01 검사
+* FDA. [FDA recommends avoiding use of NSAIDs in pregnancy at 20 weeks or later](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic). 2020
 
 ### <mark style="color:orange;">허가·급여 확인 자료</mark>
 
-* [식품의약품안전처 의약품안전나라](https://nedrug.mfds.go.kr/): 국내 품목별 효능·효과, 용법·용량, 금기·주의사항 확인 자료.
-* 본문 관련 국내 품목: 부루펜정, 애니펜정300밀리그램, 한미탐스캡슐0.4밀리그램, 유로시트라케이10mEq서방정, 타이레놀8시간이알서방정, 마이폴캡슐, 하이코돈정5밀리그램, 다이크로짇정.
+* [식품의약품안전처. 의약품안전나라 - 의약품 품목허가정보.](https://nedrug.mfds.go.kr/index) - 제품별 적응증·용법·금기 및 허가 상태 확인
+* 보건복지부. 요양급여의 적용기준 및 방법에 관한 세부사항(약제) - Tamsulosin HCl 경구제, 고시 제2013-127호
 * 통계청. [한국표준질병·사인분류(KCD-9)](https://www.koicd.kr/kcd/kcd9.do)
 
 ***
@@ -597,41 +572,56 @@ EAU는 특히 **5\~10 ㎜ 원위부 요관결석**에서 α-blocker의 이득이
 ## <mark style="color:blue;">환자 안내서</mark>
 
 {% hint style="info" %}
-**작은 요관결석은 자연 배출될 수 있지만, 배출과 폐쇄 해소 확인이 필요합니다**
+**작은 요관결석은 저절로 나올 수 있지만, 나왔는지 꼭 확인해야 합니다**
 
-요로결석은 소변 속 성분이 뭉쳐 신장이나 요관에 돌처럼 굳어지는 질환입니다. 크기가 작을수록, 요관 아래쪽에 위치할수록 자연 배출 가능성이 높으나, 통증 조절과 경과 관찰이 중요합니다.
+요로결석은 소변 속 성분이 뭉쳐 콩팥이나 요관에 돌처럼 굳은 것입니다. 크기가 작고 아래쪽에 있을수록 저절로 나올 가능성이 높습니다. 아프지 않아도 결석이 남아 소변 길을 막고 있을 수 있으므로 정해진 날에 검사를 받으십시오.
 {% endhint %}
 
-#### <mark style="color:$primary;">왜 생기나요?</mark>
+#### <mark style="color:$primary;">왜 결석이 생기나요?</mark>
 
-* 소변이 너무 진하거나(수분 섭취 부족) 특정 성분(칼슘, 옥살산, 요산 등)이 많이 배출되면 결정이 뭉쳐 돌이 됩니다.
-* 짠 음식, 동물성 단백질 과다 섭취, 설탕·과당이 많이 든 음료, 비만, 더운 날씨에서의 땀 배출 등이 위험을 높입니다.
-* 가족 중 결석이 있었던 경우 본인도 발생 위험이 높습니다.
+* 물을 적게 마시거나 땀을 많이 흘리면 소변이 진해져 결석이 생기기 쉽습니다.
+* 짠 음식, 고기, 단 음료를 많이 먹거나 체중이 많이 나가면 위험이 높아집니다.
+* 결석을 앓은 적이 있거나 가족 중에 결석 환자가 있으면 더 잘 생깁니다.
 
-#### <mark style="color:$primary;">일상생활에서 어떻게 관리하나요?</mark>
+#### <mark style="color:$primary;">결석이 나오기를 기다리는 동안 어떻게 하나요?</mark>
 
-* **물을 하루 2.5\~3 L 정도 충분히 드십시오.** 보통 하루 소변량 2.5 L 이상이 되도록 조절하고, 더운 날이나 땀을 많이 흘린 날에는 더 필요할 수 있습니다. 심부전·신장병으로 수분 제한을 안내받은 경우에는 담당 의사와 목표량을 정하십시오. 다만 물을 많이 마시는 것은 **재발 예방**에 도움이 되는 것이지, 지금 당장의 심한 통증을 줄이거나 결석을 빨리 내보내는 방법은 아닙니다.
-* **짠 음식과 고기·생선·달걀 등 동물성 단백질을 적당히 줄이십시오.**
-* 칼슘을 일부러 줄일 필요는 없습니다. 오히려 적당한 칼슘 섭취가 결석 예방에 도움이 됩니다.
-* 시금치, 근대 등 수산(oxalate)이 많은 채소나 초콜릿을 과도하게 섭취하지 않는 것이 좋습니다.
-* 적정 체중을 유지하고 규칙적으로 움직이십시오.
+* 물은 평소만큼 드십시오. 한꺼번에 많이 마셔도 결석이 빨리 나오거나 통증이 줄지 않습니다.
+* 소변을 체나 거즈에 걸러, 나온 결석을 모아 병원에 가져오십시오. 성분을 알면 재발을 막는 데 도움이 됩니다.
+* 통증이 없어져도 결석이 나왔다고 단정할 수 없습니다. 예약된 날에 검사를 받으십시오.
 
-#### <mark style="color:$primary;">약은 어떻게 써야 하나요?</mark>
+#### <mark style="color:$primary;">약은 어떻게 사용하나요?</mark>
 
-* 통증약은 처방된 용량으로 필요한 기간에만 복용하며, 다른 소염진통제를 추가하지 마십시오. 검은 변·피 토함·소변량 감소가 있으면 바로 진료를 받으십시오.
-* 배출을 돕는 약(한미탐스)은 하루 한 번 식후 캡슐을 통째로 삼키고 일어날 때 천천히 움직이십시오. 심한 어지럼·실신이 생기면 복용을 중단하고 진료를 받으십시오. 정액이 줄거나 나오지 않을 수 있으니 임신을 계획하고 있으면 미리 알리십시오. 전립선약·혈압약·발기부전약·조루약을 복용 중인 경우에도 알리십시오.
-* 마이폴·하이코돈 같은 진통제는 졸리거나 호흡이 느려질 수 있어 운전·음주를 피하고, 다른 진통제·수면제를 임의로 추가하지 마십시오. 두 약에는 타이레놀과 같은 성분(아세트아미노펜)이 들어 있으므로 타이레놀이나 감기약과 함께 드시지 마십시오. 깨우기 어렵거나 숨이 느려지면 즉시 응급 도움을 요청하십시오.
-* 재발 방지약은 정기검사로 효과와 부작용을 확인하며 복용합니다. 구연산염(citrate) 약은 요산결석을 녹이는 데에도 쓰이므로, 복용 목적·용량·기간은 처방한 의사의 안내를 따르십시오.
-* 유로시트라케이는 식사 중이나 식후 30분 안에 정제를 통째로 삼킵니다. 콩팥이 나쁘거나 칼륨이 높다는 말을 들은 적이 있으면, 또는 이뇨제나 피임약을 복용 중이면 처방 전에 알리십시오. 소변 pH 측정·용량 조절 계획을 따르고 칼륨 보충제를 임의로 더하지 마십시오. 심한 복통·구토·검은 변·피 토함이 생기면 복용을 중단하고 바로 진료받으십시오.
-* 가능하면 소변으로 나온 돌을 체로 걸러 모아 성분 검사를 받으십시오. **통증이 없어져도 결석이 나왔다고 단정할 수 없으므로 예약된 재검사를 받으십시오.**
+* **소염진통제(애니펜)** : 아플 때만 식사 후에 드십시오. 다른 소염진통제를 함께 드시지 마십시오. 위궤양, 천식, 콩팥병이 있거나 임신 중이면 미리 알려 주십시오.
+* **결석 배출을 돕는 약(한미탐스)** : 하루 한 번 식사 후에 캡슐을 통째로 삼키십시오. 어지러울 수 있으니 천천히 일어나십시오. 정액이 줄거나 나오지 않을 수 있으나 약을 끊으면 대개 회복됩니다. 전립선약, 혈압약, 발기부전약, 조루약을 복용 중이면 미리 알려 주십시오. 백내장 수술을 받을 예정이면 안과에 이 약을 복용했다고 알리십시오.
+* **마약성 진통제(마이폴, 하이코돈)** : 졸릴 수 있으니 운전하지 말고 술을 피하십시오. 타이레놀과 같은 성분이 들어 있으므로 타이레놀이나 감기약과 함께 드시지 마십시오. 수면제와 함께 드시면 위험합니다.
+* **재발을 막는 약**
+  * **다이크로짇** : 아프지 않아도 매일 드십시오. 싱겁게 먹어야 효과가 있습니다.
+  * **유로시트라케이** : 식사 중이나 식사 후 30분 안에 통째로 삼키십시오. 콩팥병이 있거나 이뇨제, 우울증약, 피임약을 복용 중이면 미리 알려 주십시오. 칼륨 영양제나 저염 소금(칼륨 소금)을 함께 드시지 마십시오.
+  * **자이로릭** : 피부 발진, 열, 입안이 허는 증상이 생기면 바로 약을 중단하고 진료를 받으십시오.
 
-#### <mark style="color:$primary;">이럴 때는 즉시 병원을 방문하세요</mark>
+#### <mark style="color:$primary;">재발을 막으려면 어떻게 하나요?</mark>
 
-* **발열·오한, 심한 무기력 또는 의식 변화 중 하나라도 생긴 경우**에는 즉시 진료받으십시오. 여러 증상이 함께 생길 때까지 기다리지 마십시오.
-* 진통제를 먹어도 **참기 힘든 통증**이거나 **구토가 반복**되는 경우
-* 소변이 거의 나오지 않는 경우
+* **물을 하루 2.5\~3 L 정도 나누어 드십시오.** 소변 색이 옅게 유지되는 정도가 좋습니다. 심장병이나 콩팥병으로 수분을 제한하고 있다면 주치의와 양을 정하십시오.
+* **싱겁게 드시고, 고기와 생선은 적당히 드십시오.**
+* **칼슘이 든 음식을 줄이지 마십시오.** 우유나 유제품을 적당히 먹으면 결석 예방에 도움이 됩니다.
+* 시금치, 근대, 견과류, 초콜릿을 한꺼번에 많이 드시지 마십시오. 고용량 비타민 C 영양제도 피하십시오.
+* 단 음료와 술을 줄이고, 과일과 채소를 충분히 드시고, 적정 체중을 유지하십시오.
 
-#### <mark style="color:$primary;">예약된 재검사도 중요합니다</mark>
+#### <mark style="color:$primary;">이럴 때는 즉시 응급실로 가십시오</mark>
 
-* 통증이 없어져도 결석 배출을 확인하지 못했다면 예약된 날짜에 재검사를 받으십시오. 약 30일간의 배출촉진요법에도 배출되지 않으면 제거 치료를 상의합니다.
-* 담당 의사가 정한 중간 재평가 일정을 지키고, 위 응급 증상이 있으면 예약일을 기다리지 마십시오.
+* 열이 나거나 오한이 들 때. 소변 길이 막힌 채 감염되면 매우 위험합니다.
+* 의식이 흐려지거나, 기운이 심하게 빠지거나, 쓰러질 것 같을 때
+* 소변이 거의 나오지 않을 때
+* 피를 토하거나, 피가 섞인 변 또는 자장면처럼 검고 끈적한 변을 볼 때
+* 진통제를 먹은 뒤 깨우기 어렵거나 숨이 느려질 때
+
+#### <mark style="color:$primary;">이럴 때는 병원을 방문하십시오</mark>
+
+* **당일 진료(밤이나 휴일에는 응급실)**
+  * 진통제를 먹어도 통증이 참기 힘들 때
+  * 계속 토해서 물이나 약을 먹지 못할 때
+  * 임신 중에 옆구리가 심하게 아플 때
+  * 혈전이 생기는 것을 막는 약(항혈전제)을 복용하는 중에 소변에 피가 보일 때
+* **예약 진료**
+  * 결석이 나왔을 때, 또는 아직 나오지 않았을 때
+  * 결석이 나온 뒤에도 소변에 피가 계속 보일 때는 예약일을 기다리지 말고 수일 내에 진료를 받으십시오.
