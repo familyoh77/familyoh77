@@ -93,7 +93,7 @@
   * 호흡곤란, 만성 기침·객담, 반복되는 하기도 감염이 있거나 위험인자에 노출된 사람 <mark style="color:$info;">\[GOLD 2027]</mark>
   * 폐암 검진 저선량 흉부 CT(LDCT)나 다른 흉부 영상에서 폐기종·기도 이상이 보이고 COPD 진단이 없는 사람 <mark style="color:$info;">\[GOLD 2027]</mark>
   * 국가건강검진 : 2026년부터 만 56세·66세에 폐기능검사가 포함됨 (☞ [질병관리청 국가건강검진](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6671)). 이상이 있으면 증상·위험인자를 확인하고 기관지확장제 투여 후 폐활량검사로 확진함
-  * 무증상 성인의 선별 검사는 권고하지 않음. α-1 antitrypsin 결핍이나 특정 직업적 독성 물질 노출이 있는 경우는 예외 <mark style="color:$info;">\[USPSTF 2022]</mark>
+  * 무증상 성인의 선별 검사는 권고하지 않음. α-1 antitrypsin 결핍이나 특정 직업적 독성 물질 노출이 있는 초고위험군은 이 권고의 대상이 아니므로 개별적으로 판단함 <mark style="color:$info;">\[USPSTF 2022]</mark>
 * 진단 : 증상 또는 위험인자 노출이 있는 임상 맥락에서 기관지확장제 투여 후 FEV₁/FVC ＜0.7
   * 첫 검사로 기관지확장제 투여 전 폐활량검사를 쓸 수 있음
     * 투여 전 FEV₁/FVC ＜0.7 → '투여 후 검사'와 임상 맥락으로 진단함
@@ -113,9 +113,9 @@
 * 초기 치료 후 증상이 지속되면 폐 용적, 확산능, 운동 검사, 폐 영상검사 등 추가 고려 (☞ 호흡기·알레르기 검사)
 
 {% hint style="info" %}
-**Pre-COPD** : 기관지확장제 투여 후 FEV₁/FVC ≥0.70이지만 위험인자 노출(흡연, 바이오매스, 직업 노출, 소아기 호흡기 질환)이 있으면서 호흡기 증상, CT상 구조 이상, 폐기능 이상 중 하나 이상이 있는 상태. 다음 군이 포함됨 <mark style="color:$info;">\[GOLD 2027]</mark>\
+**Pre-COPD** : 기관지확장제 투여 후 FEV₁/FVC ≥0.7이지만 위험인자 노출(흡연, 바이오매스, 직업 노출, 소아기 호흡기 질환)이 있으면서 호흡기 증상, CT상 구조 이상, 폐기능 이상 중 하나 이상이 있는 상태. 다음 군이 포함됨 <mark style="color:$info;">\[GOLD 2027]</mark>\
 1\. PRISm\
-2\. 경계성 기류 제한 : 투여 후 FEV₁/FVC ≥0.70이지만 LLN 미만, 또는 투여 전 ＜0.70·투여 후 ≥0.70\
+2\. 경계성 기류 제한 : 투여 후 FEV₁/FVC ≥0.7이지만 LLN 미만, 또는 투여 전 ＜0.7·투여 후 ≥0.7\
 3\. CT상 폐기종 또는 기관지벽 비후\
 4\. 만성 기침·객담이 있는 흡연자 또는 바이오매스 노출자\
 5\. 폐확산능만 단독으로 낮은 흡연자 또는 바이오매스 노출자\
@@ -123,7 +123,7 @@
 
 모두 COPD로 진행하는 것은 아니며, 금연·유해 노출 회피와 함께 현재 증상 및 동반 질환을 관리함. COPD로의 진행을 예방하기 위한 특정 약물 치료는 확립되지 않았음. 임상 평가와 폐활량검사로 추적함
 
-※ **PRISm (Preserved Ratio Impaired Spirometry)** : 기관지확장제 투여 후 FEV₁/FVC ≥0.70이면서 FEV₁ ＜80% 예측치인 상태. 정상 폐활량검사와 구분하며, 원인 평가와 필요시 폐 용적 검사 등을 고려함. 향후 기류 폐쇄·심혈관질환·사망 위험 증가와 관련되지만 모두 COPD로 진행하는 것은 아니므로 경과와 폐기능을 추적함 <mark style="color:$info;">\[GOLD 2027]</mark>
+※ **PRISm (Preserved Ratio Impaired Spirometry)** : 기관지확장제 투여 후 FEV₁/FVC ≥0.7이면서 FEV₁ ＜80% 예측치인 상태. 정상 폐활량검사와 구분하며, 원인 평가와 필요시 폐 용적 검사 등을 고려함. 향후 기류 폐쇄·심혈관질환·사망 위험 증가와 관련되지만 모두 COPD로 진행하는 것은 아니므로 경과와 폐기능을 추적함 <mark style="color:$info;">\[GOLD 2027]</mark>
 {% endhint %}
 
 ### <mark style="color:orange;">검사</mark>
@@ -131,7 +131,7 @@
 #### <mark style="color:$primary;">폐기능검사</mark>
 
 * 폐활량검사(spirometry; FEV₁, FVC) : COPD 진단에 필수
-  * 최대 호기 유속(PEFR)은 민감도는 높으나 특이도가 낮아 단독으로는 진단에 쓸 수 없음
+  * 최대 호기 유속(PEF)은 민감도는 높으나 특이도가 낮아 단독으로는 진단에 쓸 수 없음
 * 폐확산능(DLCO), 폐 용적 : 진단에 필수는 아님. 호흡곤란이 기류 폐쇄 정도에 비해 심하거나 폐 용적 감소술 대상을 평가할 때 전문의에게 의뢰하여 시행함
 
 #### <mark style="color:$primary;">혈액 검사</mark>
@@ -143,8 +143,8 @@
 <table><thead><tr><th width="155.4705810546875">혈중 호산구 (cells/㎕)</th><th width="176.11767578125">ICS 악화 예방 효과 가능성</th><th>임상적 의미</th></tr></thead><tbody><tr><td><strong>＜100</strong></td><td>낮음</td><td>ICS 추가 효과가 거의 없을 가능성; 세균 감염·폐렴 위험인자도 함께 평가</td></tr><tr><td><strong>100~299</strong></td><td>연속적으로 증가</td><td>LABA+LAMA 치료 중 악화가 발생하면 ICS 추가 고려</td></tr><tr><td><strong>≥300</strong></td><td>가장 높음</td><td>Group E 초치료로 triple therapy 고려; ICS 중단 시 악화 위험 증가</td></tr></tbody></table>
 
 * α-1 antitrypsin 결핍 선별 검사 : 조기 발병 폐기종뿐 아니라 일반적인 COPD의 임상 양상으로도 나타날 수 있으므로 모든 COPD 환자에게 권고함 <mark style="color:$info;">\[GOLD 2027]</mark>
-  * 결핍이 확인되면 가족 검사를 권하고, 보충 요법(augmentation) 대상인지 평가하도록 <mark style="background-color:red;">전문의에게 의뢰함</mark>
-  * 국내에서는 매우 드묾. 젊은 나이(＜45세) 발병, 비흡연자, 하부 폐 우세형 폐기종에서는 우선 시행함
+  * 결핍이 확인되면 가족 검사를 권하고, 보충 요법(augmentation) 대상인지 평가하도록 전문의에게 의뢰함
+  * 국내에서는 드물게 보고됨. 젊은 나이(＜45세) 발병, 비흡연자, 하부 폐 우세형 폐기종에서는 우선 시행함
 
 #### <mark style="color:$primary;">산소화 및 환기</mark>
 
@@ -180,7 +180,7 @@
 
 <table><thead><tr><th width="160">GOLD 단계</th><th width="210">중증도</th><th>기관지확장제 투여 후 FEV₁ 기준</th></tr></thead><tbody><tr><td><strong>GOLD 1</strong></td><td>Mild (경증)</td><td>FEV₁ ≥80% 예측치</td></tr><tr><td><strong>GOLD 2</strong></td><td>Moderate (중등도)</td><td>50% ≤ FEV₁ ＜80% 예측치</td></tr><tr><td><strong>GOLD 3</strong></td><td>Severe (중증)</td><td>30% ≤ FEV₁ ＜50% 예측치</td></tr><tr><td><strong>GOLD 4</strong></td><td>Very severe (매우 중증)</td><td>FEV₁ ＜30% 예측치</td></tr></tbody></table>
 
-* <mark style="background-color:red;">GOLD grade로</mark> 기류 폐쇄 정도와 예후를 평가함. 초기 약물 치료를 결정하는 기준은 아님
+* GOLD grade로 기류 폐쇄 정도와 예후를 평가함. 초기 약물 치료를 결정하는 기준은 아님
 
 #### <mark style="color:$primary;">ABE Assessment Tool</mark>
 
@@ -192,7 +192,7 @@
 <figure><img src="../.gitbook/assets/COPD ABE 평가도구.png" alt=""><figcaption><p><em>Ref. GOLD 2027, Figure 2.14</em></p></figcaption></figure>
 
 {% hint style="info" %}
-**GOLD 2027 주요 개정** : Group A 초치료가 "기관지확장제(<mark style="background-color:red;">지속성</mark> 선호)"에서 **LAMA**로 바뀜.
+**GOLD 2027 주요 개정** : Group A 초치료가 "기관지확장제(지속성 선호)"에서 **LAMA**로 바뀜.
 
 **GOLD 2026 주요 개정** : Group E 기준이 기존의 "중등도 악화 ≥2회 또는 입원이 필요한 중증 악화 ≥1회"에서 "중등도 또는 중증 악화 ≥1회"로 완화됨. Group B의 LABA+LAMA 초치료 권고는 이전 GOLD부터 유지되는 원칙이며, 모든 환자에게 즉각적 증상 완화를 위한 속효성 기관지확장제를 함께 처방. 다만 중등도 악화 1회군의 향후 악화 위험은 2회 이상군보다 낮으므로, 증상 부담·폐기능·동반 질환과 환자 선호를 함께 고려하여 치료 강화를 개별화함
 
@@ -242,8 +242,6 @@
 
 ## <mark style="background-color:$warning;">Management</mark>
 
-&#x20;  &#x20;
-
 * 동반 질환 관리
 * 비-약물 치료 : 금연, 적절한 영양 및 수분 공급, 활동적 생활 및 운동, 적정 체중 유지, 백신 접종 (인플루엔자, 폐렴구균, RSV, Tdap, 대상포진, COVID-19), 호흡 재활 치료 (Group B, E)
 * 약물 치료 : 기본 치료제 - 흡입 기관지확장제
@@ -255,16 +253,16 @@
 
 **초치료 (Initial)**
 
-* Group A - LAMA(불가 시 속효성 기관지확장제) / Group B - LABA+LAMA 병용 시작(병용 곤란 시 LAMA 또는 LABA 단독) / Group E - LABA+LAMA(eos ≥300이면 LABA+LAMA+ICS 우선 고려) → 모든 군에 rescue SABA 병용 처방
+* Group A - LAMA(불가 시 속효성 기관지확장제) / Group B - LABA+LAMA 병용 시작(병용 곤란 시 LAMA 또는 LABA 단독) / Group E - LABA+LAMA(eos ≥300이면 LABA+LAMA+ICS 고려) → 모든 군에 rescue SABA 병용 처방
 
 **추적 (Follow-up)**
 
 * 지속되는 문제(호흡곤란 또는 악화)에 따라 경로 분리
-* 호흡곤란 지속 : LABA 또는 LAMA(단독 사용 중이었다면) → LABA+LAMA → 흡입기 성분/기종 교체, 비약물 치료 강화, ensifentrine 추가 고려(미도입), 호흡곤란의 다른 원인 조사
+* 호흡곤란 지속 : LABA 또는 LAMA(단독 사용 중이었다면) → LABA+LAMA → 흡입기 성분/기종 교체, 비-약물 치료 강화, ensifentrine 추가 고려(미도입), 호흡곤란의 다른 원인 조사
 * 악화 발생
   * LABA 또는 LAMA 단독 중 : eos ＜300이면 LABA+LAMA, eos ≥300이면 LABA+LAMA+ICS로 증량
   * LABA+LAMA 중 : eos ≥100이면 LABA+LAMA+ICS로 증량
-  * eos ＜100이거나 LABA+LAMA+ICS에도 악화가 지속될 때
+  * LABA+LAMA에도 악화가 지속되면서 eos ＜100이거나, LABA+LAMA+ICS에도 악화가 지속될 때
     * roflumilast : FEV₁ ＜50%, 만성 기관지염, 이전 중증 악화/입원력이 모두 있는 경우
     * azithromycin : 현재 비흡연자
   * LABA+LAMA+ICS에도 중등도 ≥2회 또는 중증 ≥1회 악화가 있고 eos ≥300일 때 : dupilumab(만성 기관지염 동반) 또는 mepolizumab
@@ -275,41 +273,41 @@
 1. Diagnosis : 증상, 위험인자, spirometry (경계치 시 재검)
 2. Initial Assessment : ABE 평가(증상, 지난 1년 악화 병력), 별도의 GOLD spirometry grade, 혈중 호산구 수치, α-1 antitrypsin, 동반 질환
 3. Initial Management : 금연, 예방접종, 활동적 생활 습관 및 운동, 초기 약물 치료, 자가 관리 교육, 동반 질환 관리
-4. Review : 증상(<mark style="background-color:red;">CAAT/CAT</mark> 또는 mMRC), 악화, 흡연 상태, 다른 위험인자 노출, 흡입제 사용법 및 순응도, <mark style="background-color:red;">신체 활동</mark> 및 운동, <mark style="background-color:red;">호흡 재활</mark> 필요성, 자가 관리 기술, 산소, NIV, 폐 용적 감소 등, 예방접종, 동반 질환 관리, Spirometry (최소 매년)
+4. Review : 증상(CAAT/CAT 또는 mMRC), 악화, 흡연 상태, 다른 위험인자 노출, 흡입제 사용법 및 순응도, 신체 활동 및 운동, 호흡 재활 필요성, 자가 관리 기술, 산소, NIV, 폐 용적 감소 등, 예방접종, 동반 질환 관리, Spirometry (최소 매년)
 5. Adjust : 약물 치료, 비-약물 치료
 
 ## <mark style="color:green;">비-약물 치료 및 예방</mark> <a href="#non-drug-treatment" id="non-drug-treatment"></a>
 
-##### <mark style="color:cyan;">금연</mark>
+#### <mark style="color:$primary;">금연</mark>
 
 * COPD 진행을 늦추는 가장 효과적인 단일 중재
 * 모든 단계에서 상담과 금연 약물 치료를 적극 권고 (☞ [금연](../230_/190_-smoking.md))
 
-##### <mark style="color:cyan;">예방접종</mark>
+#### <mark style="color:$primary;">예방접종</mark>
 
 * 인플루엔자 : 매년 접종
   * 고령자에서는 접종 지침과 가용성에 따라 고용량 또는 면역증강 불활화 백신을 고려
-* 폐렴구균 : GOLD 2027은 COPD 환자에게 PCV20(<mark style="color:blue;">\[</mark>[<mark style="color:blue;">프리베나20</mark>](https://health.kr/drug/2024110100006)<mark style="color:blue;">]</mark>) 또는 PCV21(<mark style="color:blue;">\[</mark>[<mark style="color:blue;">캡박시브</mark>](https://health.kr/drug/2025082800003)<mark style="color:blue;">]</mark>) 1회 접종을 권고함 (☞ [예방접종-폐렴구균](../231_/210_-vaccination.md#pneumococcal-pneumonia))
+* 폐렴구균 : 단백결합백신(PCV)을 맞은 적이 없거나 접종력을 모르면 PCV20(<mark style="color:blue;">\[</mark>[<mark style="color:blue;">프리베나20</mark>](https://health.kr/drug/2024110100006)<mark style="color:blue;">]</mark>) 또는 PCV21(<mark style="color:blue;">\[</mark>[<mark style="color:blue;">캡박시브</mark>](https://health.kr/drug/2025082800003)<mark style="color:blue;">]</mark>)을 1회 접종함. 접종력이 있으면 추가 접종 여부와 간격을 확인함 (☞ [예방접종-폐렴구균](../231_/210_-vaccination.md#pneumococcal-pneumonia))
 * RSV : GOLD 2027이 참조하는 기준에서는 75세 이상 성인과, COPD 등 중증 RSV 위험인자가 있는 50\~74세 성인에게 1회 접종 권고 (☞ [예방접종-RSV](../231_/210_-vaccination.md#rsv-respiratory-syncytial-virus))
 * [대상포진](../231_/210_-vaccination.md#herpes-zoster)·[Tdap/Td](../231_/210_-vaccination.md#dtap-1)·[COVID-19](../231_/210_-vaccination.md#id-19-covid-19) : 연령, 과거 접종력, 위험도에 따른 예방접종 지침을 따름
 
-##### <mark style="color:cyan;">호흡 재활 치료</mark>
+#### <mark style="color:$primary;">호흡 재활 치료</mark>
 
 * 대상 : 진단 시 Group B, E 및 추적 중 호흡곤란이 지속되는 환자
 * 구성 : 운동 훈련(지구력·간헐·근력)이 핵심이며 교육·자가 관리·호흡법·영양·심리 지원을 포함한 다학제 프로그램
 * 기간 : 6\~12주, 주 2회 이상 감독하 운동. 센터 기반 외에 지역사회·가정·원격 재활도 대안이 될 수 있음
 * 효과 : 운동 능력·호흡곤란·삶의 질 개선, 입원 감소
-  * 악화로 입원한 환자에서 조기 재활의 사망 감소 효과는 연구마다 결과가 다름 <mark style="color:$info;">\[GOLD 2027]</mark>
+  * 악화로 입원한 환자의 조기 재활은 재입원과 사망을 줄일 수 있으나 연구마다 결과가 다르고, 장기적인 사망 감소 효과는 유의하지 않았음 <mark style="color:$info;">\[GOLD 2027]</mark>
 * 급성 악화 후 재활 시기
   * 외래 치료한 환자 : 가능한 한 빨리 활동을 재개하고 3\~4주에 재평가하여, 남은 문제가 있으면 운동 훈련·호흡 재활에 연계함
   * 입원한 환자 : 안정되면 입원 중 걷기와 근력 운동을 시행하고, 퇴원 후 4주 이내에 호흡 재활에 연계함
 * 지속되는 호흡곤란의 보조 요법 : 선풍기(휴대용 포함)로 얼굴에 바람을 쐬면 숨찬 느낌을 줄일 수 있음. 폐기능이나 산소포화도를 개선하지는 않으므로 기존 치료와 산소치료를 대신하지 않음 <mark style="color:$info;">\[GOLD 2027]</mark>
 
-##### <mark style="color:cyan;">장기 산소치료</mark>
+#### <mark style="color:$primary;">장기 산소치료</mark>
 
-* 적응증 : 안정 상태의 만성 중증 휴식 저산소혈증
+* 적응증 : 안정 상태에서 실내공기 호흡 시 만성 중증 휴식 저산소혈증
   * PaO₂ ≤55 ㎜Hg 또는 SpO₂ ≤88%
-  * PaO₂ 56\~59 ㎜Hg 또는 SpO₂ 89%이면서 부종, Hct ≥55%, ECG상 P pulmonale 중 하나 이상이 있는 경우
+  * (PaO₂ 56\~59 ㎜Hg 또는 SpO₂ 89%)이면서 부종, Hct ≥55%, ECG상 P pulmonale 중 하나 이상이 있는 경우
 * 하루 ≥15시간 사용 시 생존율 향상
 * 목표 : 안정기에는 SaO₂ ≥90%를 유지하도록 휴식·수면·활동 시 유량을 각각 처방함(급성 악화의 초기 목표는 SpO₂ 88\~92%)
 * 재평가
@@ -317,18 +315,18 @@
   * 악화 후 새로 시작한 경우 : 1\~4주 및 12\~16주에 산소 필요성과 처방을 재평가함
 * 중등도 휴식 저산소혈증이나 운동 시 중등도 탈포화만 있는 경우에는 장기 산소치료가 생존·입원을 개선하지 못하므로 적응증에 해당하지 않음. 운동 시 중증 저산소혈증의 이동용 산소는 별도로 평가함 <mark style="color:$info;">\[N Engl J Med 2016; ATS 2020a]</mark>
 
-##### <mark style="color:cyan;">장기 비-침습 양압 환기 (NIV)</mark>
+#### <mark style="color:$primary;">장기 비-침습 양압 환기 (NIV)</mark>
 
 * 최근 입원 후에도 현저한 주간 고탄산혈증이 지속되는 등 선택된 중증 COPD 환자에서 전문의 평가 후 고려. 환자 선정과 적절한 환기압 설정이 중요
 * 입원 악화 중의 고탄산혈증은 회복기에 호전될 수 있으므로 급성기 해소 후 2\~4주에 PaCO₂를 재평가하고, 장기 NIV 시작 전 폐쇄성 수면무호흡증을 평가함. 단, 입원 중 NIV를 이탈하지 못하는 환자는 장기 NIV 전환을 별도로 판단함 <mark style="color:$info;">\[ATS 2020b]</mark>
 
-##### <mark style="color:cyan;">Frailty 및 Sarcopenia 관리</mark>
+#### <mark style="color:$primary;">Frailty 및 Sarcopenia 관리</mark>
 
 * 고령 COPD 환자에서 frailty와 sarcopenia는 재입원율, 사망률, 운동 불내성과 강하게 연관됨
 * 평가 : 악력 측정, 보행 속도, SARC-F 설문 등으로 근감소증 선별
 * 중재 : 영양 보충(단백질 충분 섭취), 저항 운동 + 유산소 운동 병행, 호흡 재활과 통합
 
-##### <mark style="color:cyan;">기타 비-약물 치료</mark>
+#### <mark style="color:$primary;">기타 비-약물 치료</mark>
 
 * 영양 : 충분한 단백질 섭취와 근감소증 예방이 최우선; 저체중 환자에서 전반적 영양 보충 권고
   * 고지방/저탄수화물 식이는 일상적으로 권하지 않음
@@ -366,7 +364,7 @@
 
 #### <mark style="color:$primary;">흡입기 기종별 선택 원칙</mark>
 
-<table><thead><tr><th width="110">기종</th><th width="200">특징</th><th width="180">적합 대상</th><th>주의사항</th></tr></thead><tbody><tr><td><strong>DPI</strong></td><td>흡입으로 약물이 방출되어 분무-흡입 동조 불필요</td><td>충분히 빠르고 강하게 흡입 가능한 환자</td><td>중증 악화 중이거나 흡입 유속이 낮은 쇠약 고령자에서 불리</td></tr><tr><td><strong>pMDI</strong></td><td>가압 용기; 분무-흡입 동조 필요</td><td>동조 가능한 환자</td><td>동조가 어려우면 spacer 병용; 흔들기 여부는 제품별 사용법 확인</td></tr><tr><td><strong>SMI</strong></td><td>낮은 속도로 비교적 오래 분무</td><td>흡입 유속이 낮거나 pMDI 동조가 어려운 환자</td><td>제품별 초기 장전·카트리지 교체·세척법 교육</td></tr><tr><td><strong>네뷸라이저</strong></td><td>분무-흡입 동조 불필요</td><td>중증 악화 또는 휴대 흡입기 사용이 어려운 환자</td><td>기기 세척·오염 방지; <mark style="background-color:red;">유지 치료</mark> 시 편의성·비용 고려</td></tr></tbody></table>
+<table><thead><tr><th width="110">기종</th><th width="200">특징</th><th width="180">적합 대상</th><th>주의사항</th></tr></thead><tbody><tr><td><strong>DPI</strong></td><td>흡입으로 약물이 방출되어 분무-흡입 동조 불필요</td><td>충분히 빠르고 강하게 흡입 가능한 환자</td><td>중증 악화 중이거나 흡입 유속이 낮은 쇠약 고령자에서 불리</td></tr><tr><td><strong>pMDI</strong></td><td>가압 용기; 분무-흡입 동조 필요</td><td>동조 가능한 환자</td><td>동조가 어려우면 spacer 병용; 흔들기 여부는 제품별 사용법 확인</td></tr><tr><td><strong>SMI</strong></td><td>낮은 속도로 비교적 오래 분무</td><td>흡입 유속이 낮거나 pMDI 동조가 어려운 환자</td><td>제품별 초기 장전·카트리지 교체·세척법 교육</td></tr><tr><td><strong>네뷸라이저</strong></td><td>분무-흡입 동조 불필요</td><td>중증 악화 또는 휴대 흡입기 사용이 어려운 환자</td><td>기기 세척·오염 방지; 유지 치료 시 편의성·비용 고려</td></tr></tbody></table>
 
 * 흡입기 기종 변경 시에는 반드시 새 기종의 사용법을 재교육하고, 다음 방문에서 사용 상태를 확인
 * 잘못된 흡입 기술은 치료 실패의 흔한 원인임
@@ -381,7 +379,7 @@
   * 다른 SABA 흡입제, propranolol 등 비선택적 β 차단제와 병용하지 않음
 * 흡입 SABA : salbutamol
 * 흡입 LABA : 1일 2회 - formoterol, salmeterol; 1일 1회 - indacaterol, olodaterol, vilanterol
-* <mark style="background-color:red;">salmeterol 함유 흡입제는 코로나19 치료제인</mark> <mark style="color:blue;background-color:red;">팍스로비드</mark><mark style="background-color:red;">와 병용하지 않음.</mark> 투여 기간에는 formoterol 함유 제제로 바꾸거나 다른 코로나19 치료제를 선택함
+* salmeterol 함유 흡입제는 코로나19 치료제인 <mark style="color:blue;">팍스로비드</mark>와 병용하지 않음. 투여 기간과 종료 후 3일까지 ICS+formoterol 제제(심비코트, 포스터)로 바꾸거나 다른 코로나19 치료제를 선택함
 
 <table><thead><tr><th width="74">분류</th><th width="263">성분명 [상품명]</th><th width="294">흡입제 용량</th><th width="101">작용 시간(hr)</th></tr></thead><tbody><tr><td><strong>SABA</strong></td><td>salbutamol <mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11ABBBBB1232"><mark style="color:blue;">벤토린 에보할러</mark></a><mark style="color:blue;">]</mark></td><td>100 ㎍/puff 1~2 puffs prn<br>외래 자가 사용: 24시간 최대 8회 분무</td><td>4~6</td></tr><tr><td><strong>LABA</strong></td><td>indacaterol <mark style="color:blue;">[온브리즈 흡입용캡슐]</mark></td><td><a href="https://www.health.kr/drug/2010082700002">150</a> 또는 <a href="https://www.health.kr/drug/2010082700003">300 ㎍</a>/C qd</td><td>24</td></tr></tbody></table>
 
@@ -440,9 +438,6 @@
 
 #### <mark style="color:$primary;">ICS+LABA 흡입 복합제</mark>
 
-* 천식 동반 환자 또는 기존 ICS+LABA로 안정 유지 중인 환자에서 지속 가능
-  * 신규 COPD 단독 환자에서는 LABA+LAMA를 우선 고려
-
 <table><thead><tr><th width="230">성분명</th><th width="293">제품 및 COPD 허가 함량 예</th><th>용법</th></tr></thead><tbody><tr><td><strong>fluticasone furoate / vilanterol</strong></td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2014070200002"><mark style="color:blue;">렐바 엘립타</mark></a><mark style="color:blue;">]</mark> 100/25 ㎍¹⁾</td><td>1 puff qd</td></tr><tr><td><strong>budesonide / formoterol</strong></td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11APPPPP2291"><mark style="color:blue;">심비코트 터부헬러</mark></a><mark style="color:blue;">]</mark> 160/4.5 ㎍²⁾</td><td>2 puffs bid</td></tr><tr><td><strong>beclomethasone / formoterol</strong></td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/A11AKP08K0124"><mark style="color:blue;">포스터</mark></a><mark style="color:blue;">]</mark> 100/6 ㎍ (HFA)³⁾</td><td>2 puffs bid</td></tr><tr><td rowspan="2"><strong>fluticasone propionate / salmeterol</strong></td><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2019020700002"><mark style="color:blue;">콤포나</mark></a><mark style="color:blue;">]</mark> 250/50 ㎍⁴⁾</td><td>1 puff bid</td></tr><tr><td><mark style="color:blue;">[</mark><a href="https://www.health.kr/drug/2014012700021"><mark style="color:blue;">플루테롤</mark></a><mark style="color:blue;">]</mark> 250/50 ㎍⁴⁾</td><td>1C bid (전용 흡입기)</td></tr></tbody></table>
 
 > ¹⁾_정기적 기관지확장제 치료에도 악화 이력이 있고 FEV₁ ＜70% 예측치인 COPD._\
@@ -471,7 +466,7 @@
 
 > _¹⁾트렐리지 엘립타 : 100/62.5/25 ㎍이 COPD 적응 용량;_ [_200/62.5/25_](https://www.health.kr/drug/2022092700002) _㎍은 천식 용량_\
 > _&#xB2;⁾표기 함량은 1 puff 기준. 브레즈트리는 글리코피로늄 14.4 ㎍ 함량의 천식 허가 제품이 별도로 있으므로 COPD 처방 시 7.2 ㎍ 함량 확인. 표는 대표 예시이며 동일 성분이라도 함량·적응증이 제품별로 다를 수 있음._ _에너제어_ _(_[150/50/80](https://www.health.kr/drug/2020122800012)_,_ [_150/50/160 ㎍_](https://www.health.kr/drug/2020122800013)_) 흡입용캡슐은 천식 허가 제품이므로 COPD 허가 triple therapy 표에서 제외_\
-> _&#xB3;⁾트림보우넥스트할러는 2026-06 허가된 DPI 제형으로 <mark style="background-color:red;">ICS+LABA</mark> 또는 LABA+LAMA로 적절히 조절되지 않는 중증 COPD의 유지요법에 허가됨(pMDI인 트림보우는 천식·COPD 모두 허가). <mark style="background-color:red;">공급 여부는 확인되지 않음</mark>_
+> _&#xB3;⁾트림보우넥스트할러는 2026-06 허가된 DPI 제형으로 ICS+LABA 또는 LABA+LAMA로 적절히 조절되지 않는 중증 COPD의 유지요법에 허가됨(pMDI인 트림보우는 천식·COPD 모두 허가). 공급 여부는 확인되지 않음_
 
 #### <mark style="color:$primary;">전신 스테로이드</mark>
 
@@ -485,7 +480,7 @@
   * FEV₁을 개선하고 악화를 줄이나, 직접적인 기관지 확장 효과는 없음
 * 적용 : 최적 흡입치료에도 악화가 지속되며 FEV₁ ＜50%, 임상적 만성 기관지염 및 이전 중증 악화/입원력이 있는 환자에서 추가 고려
 * 부작용 : 설사, 구역, 복통, 식욕 감퇴, 두통, 체중 감소; 불면, 불안, 우울 및 자살 관련 이상반응 가능
-* <mark style="background-color:red;">모니터링 :</mark> 투여 전 체중과 정신건강 병력을 평가하고 치료 중 추적
+* 모니터링 : 투여 전 체중과 정신건강 병력을 평가하고 치료 중 추적
   * 저체중 환자는 특히 신중히 판단하며, 설명되지 않는 유의한 체중 감소 또는 새로운 정신과적 증상이 발생하면 중단 필요성을 포함하여 즉시 재평가
 * roflumilast : 500 ㎍(0.5 ㎎) qd <mark style="color:blue;">\[</mark>[<mark style="color:blue;">닥사스</mark>](https://www.health.kr/drug/2011051800005)<mark style="color:blue;">]</mark>
   * 허가 : 증상 악화 병력이 있고 만성 기관지염을 수반한 중증 COPD에서 기관지확장제의 부가 유지요법
@@ -507,7 +502,7 @@
 ### <mark style="color:orange;">생물학적 제제 (Biologic Therapy)</mark> <a href="#biologic-therapy" id="biologic-therapy"></a>
 
 {% hint style="info" %}
-**GOLD 2025\~2026 순차 도입** : LABA+LAMA+ICS(triple therapy)로도 악화가 지속되는 호산구 증가 COPD에서 생물학적 제제를 추가 고려함. 주요 임상시험은 최적 삼제요법에도 지난 1년 **중등도 악화 ≥2회 또는 중증 악화 ≥1회**, 혈중 호산구 ≥300 cells/㎕인 환자를 주로 대상으로 함. 이 조건은 시험 대상의 범위이며, Group E 기준(중등도·중증 악화 ≥1회)보다 엄격함. dupilumab은 GOLD 2025부터, mepolizumab 추가와 근거를 정리한 Fig 3.11 신설은 GOLD 2026부터 반영됨
+**GOLD 2025\~2026 순차 도입** : LABA+LAMA+ICS(triple therapy)로도 악화가 지속되는 호산구 증가 COPD에서 생물학적 제제를 추가 고려함. 주요 임상시험은 최적 삼제요법에도 지난 1년 **중등도 악화 ≥2회 또는 중증 악화 ≥1회**, 혈중 호산구 ≥300 cells/㎕인 환자를 주로 대상으로 함. 이 조건은 GOLD의 추적 치료 기준에도 반영되어 있으며, Group E 기준(중등도·중증 악화 ≥1회)보다 엄격함. dupilumab은 GOLD 2025부터, mepolizumab 추가와 근거를 정리한 Fig 3.11 신설은 GOLD 2026부터 반영됨
 {% endhint %}
 
 * dupilumab : IL-4/IL-13 수용체 공통 부위를 차단함
@@ -516,8 +511,8 @@
 * mepolizumab : 항 IL-5 단클론항체로 만성 기관지염 동반 여부와 관계없이 COPD(GOLD 2\~4)의 악화 감소 근거가 있음
   * 100 ㎎ 매 4주 피하주사 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">누칼라오토인젝터주</mark>](https://www.health.kr/drug/2025032500011)<mark style="color:blue;">]</mark> (☞ [천식 급여기준](https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701\&sno=1\&mtgMtrRegSno=0004))
 * dupilumab, mepolizumab 공통 사항
-  * 허가 : 혈중 호산구가 증가하고 LABA+LAMA+ICS로 적절히 조절되지 않는 성인 COPD의 추가 <mark style="background-color:red;">유지 치료</mark>. dupilumab은 ICS가 적절하지 않아 LABA+LAMA만 사용하는 경우도 포함함
-  * 허가 문구에는 GOLD의 ≥300 cells/㎕ 및 임상시험의 악화 횟수 조건이 명시되어 있지 않음
+  * 허가 : 혈중 호산구가 증가하고 LABA+LAMA+ICS로 적절히 조절되지 않는 성인 COPD의 추가 유지 치료. dupilumab은 ICS가 적절하지 않아 LABA+LAMA만 사용하는 경우도 포함함
+  * 허가 문구에는 GOLD의 ≥300 cells/㎕ 및 악화 횟수 조건이 명시되어 있지 않음
   * 급여 : COPD에는 적용되지 않음(2026-10 기준)
   * 급성 악화의 구제치료나 비폐쇄성 만성 기관지염에는 사용하지 않음
   * 전문의가 대상을 선정하고 치료 반응 및 과민반응을 평가함
@@ -537,7 +532,7 @@
 * N-acetylcysteine(NAC) : 200 ㎎ bid <mark style="color:blue;">\[</mark>[<mark style="color:blue;">뮤테란</mark>](https://www.health.kr/drug/A11A1530A0114)<mark style="color:blue;">]</mark>
   * 주로 ICS를 사용하지 않는 환자에서 근거가 제시됨. 일상적인 장기 투여는 권하지 않음
   * 만성질환 허가 용량(200 ㎎ bid)은 급성질환의 200 ㎎ tid와 다르며, COPD 악화 예방 연구의 600 ㎎ bid는 위 허가 용량을 초과함
-  * 경증\~중등도 COPD 968명의 2024년 무작위시험에서는 2년 투여로 전체 악화율·폐기능의 <mark style="background-color:red;">유의한 개선이 없었음</mark> <mark style="color:$info;">\[Nat Commun 2024]</mark>
+  * 경증\~중등도 COPD 968명의 2024년 무작위시험에서는 2년 투여로 전체 악화율·폐기능의 유의한 개선이 없었음 <mark style="color:$info;">\[Nat Commun 2024]</mark>
   * 과민반응·위십이지장궤양·해당 제형의 유당 관련 유전 질환 등 금기와 기관지연축에 유의
   * 아목시실린·독시사이클린 등 경구 항생제와는 허가사항에 따라 ≥2시간 간격을 둠
 
@@ -551,12 +546,12 @@
 
 ### <mark style="color:orange;">초기 약물 치료 (Initial Pharmacological Treatment)</mark>
 
-<table><thead><tr><th width="107">GOLD Group</th><th width="257">기준(약물 치료를 받지 않은 환자)</th><th>초치료</th></tr></thead><tbody><tr><td><strong>Group A</strong></td><td>중등도·중증 악화 0회/년 +<br>mMRC 0~1 및 CAAT/CAT ＜10</td><td><strong>LAMA</strong>(불가 시 속효성 기관지확장제)</td></tr><tr><td><strong>Group B</strong></td><td>중등도·중증 악화 0회/년 +<br>mMRC ≥2 또는 CAAT/CAT ≥10</td><td><strong>LABA+LAMA</strong>(불가 시 LAMA 또는 LABA 단독)</td></tr><tr><td><strong>Group E</strong></td><td>중등도 또는 중증 악화 ≥1회/년</td><td>LABA+LAMA; eos ≥300이면 LABA+LAMA+ICS 우선 고려</td></tr></tbody></table>
+<table><thead><tr><th width="107">GOLD Group</th><th width="257">기준(약물 치료를 받지 않은 환자)</th><th>초치료</th></tr></thead><tbody><tr><td><strong>Group A</strong></td><td>중등도·중증 악화 0회/년 +<br>mMRC 0~1 및 CAAT/CAT ＜10</td><td>LAMA(불가 시 속효성 기관지확장제)</td></tr><tr><td><strong>Group B</strong></td><td>중등도·중증 악화 0회/년 +<br>mMRC ≥2 또는 CAAT/CAT ≥10</td><td>LABA+LAMA(불가 시 LAMA 또는 LABA 단독)</td></tr><tr><td><strong>Group E</strong></td><td>중등도 또는 중증 악화 ≥1회/년</td><td>LABA+LAMA; eos ≥300이면 LABA+LAMA+ICS 고려</td></tr></tbody></table>
 
 <p align="center"><em><mark style="color:$info;">Ref. GOLD 2027, Fig 3.8</mark></em></p>
 
-* <mark style="background-color:red;">Group A에서 LAMA를 우선하는 이유 : GOLD 1\~2의 기류 폐쇄에서 호흡곤란을 개선한 근거가 있음</mark>
-* <mark style="background-color:red;">Group B에서 LABA+LAMA로 시작하는 이유 : CAAT/CAT ≥10인 환자에서 LAMA 단독보다 여러 지표에서 우수함이 RCT로 확인됨</mark>
+* Group A에서 LAMA를 우선하는 이유 : GOLD 1\~2의 기류 폐쇄에서 호흡곤란을 개선한 근거가 있음
+* Group B에서 LABA+LAMA로 시작하는 이유 : CAAT/CAT ≥10인 환자에서 LAMA 단독보다 여러 지표에서 우수함이 RCT로 확인됨
 
 ### <mark style="color:orange;">유지 약물 치료 조정 (Follow-up Pharmacological Treatment)</mark>
 
@@ -568,7 +563,7 @@
    * 현재의 치료와 향후 적응증에 맞춰 치료를 조정
    * 반응 평가, 조정 및 재평가
    * 이 권고는 진단 시의 ABE assessment에 의존하지 않음
-   * 천식이 없는 기존 <mark style="background-color:red;">ICS+LABA</mark> 사용자에서 악화가 발생하면 eos ≥100은 LABA+LAMA+ICS로 증량, eos ＜100은 LABA+LAMA로 전환을 고려함
+   * 천식이 없는 기존 ICS+LABA 사용자에서 악화가 발생하면 eos ≥100은 LABA+LAMA+ICS로 증량, eos ＜100은 LABA+LAMA로 전환을 고려함
      * 호흡곤란이 주 문제이면 과거 ICS 반응을 함께 평가함
      * 유의한 ICS 부작용 또는 중증·반복 폐렴에서는 ICS 중단의 이득과 위험을 별도로 평가함
 
@@ -578,7 +573,7 @@
 flowchart TD
     D0["호흡곤란이 주된 문제"] --> D1["LABA 또는 LAMA"]
     D1 -- "호흡곤란 지속" --> D2["LABA+LAMA¹⁾"]
-    D2 -- "호흡곤란 지속" --> D3["흡입기 기종 또는 성분 교체<br/>비약물 치료 시행·강화<br/>ensifentrine 추가 고려²⁾<br/>다른 원인 조사·치료"]
+    D2 -- "호흡곤란 지속" --> D3["흡입기 기종 또는 성분 교체<br/>비-약물 치료 시행·강화<br/>ensifentrine 추가 고려²⁾<br/>다른 원인 조사·치료"]
     E0["중등도·중증 악화 발생<br/>(호흡곤란 동반 포함)"] --> E1["LABA 또는 LAMA 사용 중"]
     E1 -- "eos ＜300" --> E2["LABA+LAMA¹⁾"]
     E2 -- "악화 지속,<br/>eos ≥100" --> E3
@@ -598,10 +593,10 @@ classDef followup fill:#d0e8ff,stroke:#1a6abf
 class D3 followup
 ```
 
-> _eos = blood eosinophil count (cells/㎕). 호흡곤란과 악화가 모두 문제이면 악화 경로를 따름_\
+> _eos = blood eosinophil count (cells/㎕). 현재 사용 중인 유지 치료에 해당하는 단계에서 시작함. 호흡곤란과 악화가 모두 문제이면 악화 경로를 따름_\
 > ¹⁾_single inhaler 권고_\
 > ²⁾_PDE3/4 억제제, 네뷸라이저 흡입; 미도입_\
-> ³⁾_dupilumab·mepolizumab은 성인 COPD 추가 <mark style="background-color:red;">유지 치료</mark>로 허가됨(mepolizumab 2026-10-22). 급여는 미적용(2026-10 기준). 악화 횟수와 호산구 수치는 임상시험 대상 기준이며 허가·급여 조건이 아님_
+> ³⁾_dupilumab·mepolizumab은 성인 COPD 추가 유지 치료로 허가됨(mepolizumab 2026-10-22). 급여는 미적용(2026-10 기준). 악화 횟수와 호산구 수치는 주요 임상시험에 근거한 GOLD 적용 기준이며 허가·급여 조건이 아님_
 
 <p align="center"><strong>COPD 유지 약물 치료 조정 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : GOLD 2027 Fig 3.9)</mark></em></p>
 
@@ -621,8 +616,8 @@ flowchart TD
     C4 --> D4["ICS 포함 치료 <br/>우선<br/>LABA 단독 <br/>금지"]
     C5 --> D5["영양 보충·<br/>근력·<br/>유산소 운동<br/>다학제 접근"]
     E2 -- "≥300" --> F2["초치료 :<br/>LABA+LAMA+ICS 고려<br/>LABA+LAMA 중 악화 :<br/>ICS 추가"]
-    E2 -- "100~299" --> G2["초치료 : LABA+LAMA<br/>치료 중 악화 : ICS 추가"]
-    E2 -- "＜100" --> H2["초치료 : LABA+LAMA<br/>치료 중 악화 :<br/>ICS 외 약제 평가"]
+    E2 -- "100~299" --> G2["초치료 : LABA+LAMA<br/>LABA+LAMA 중 악화 :<br/>ICS 추가"]
+    E2 -- "＜100" --> H2["초치료 : LABA+LAMA<br/>LABA+LAMA 중 악화 :<br/>ICS 외 약제 평가"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
     classDef plain fill:#ECECFF,stroke:#9370DB
@@ -634,7 +629,7 @@ flowchart TD
 ```
 
 > _금연, 예방접종, 흡입기 교육, 신체 활동, 동반 질환 관리는 모든 환자에게 공통으로 시행함._\
-> _&#xC2E0;규 환자는 ABE 초치료 기준, <mark style="background-color:red;">유지 치료</mark> 중 악화가 발생한 환자는 위의 유지 약물 치료 조정 알고리듬을 우선 적용함. 호흡곤란과 악화가 모두 문제이면 악화 경로를 우선함._\
+> _&#xC2E0;규 환자는 ABE 초치료 기준, 유지 치료 중 악화가 발생한 환자는 위의 유지 약물 치료 조정 알고리듬을 우선 적용함. 호흡곤란과 악화가 모두 문제이면 악화 경로를 우선함._\
 > _&#xD608;중 호산구 수만으로 ICS를 추가하지 않으며, 천식이 동반되면 호산구 수에 관계없이 ICS 포함 치료를 우선함._
 >
 > ¹⁾_평가 항목 : 호흡곤란(mMRC, CAAT/CAT), 악화 빈도, 혈중 호산구, 만성 기관지염, 폐기종/과팽창, 천식 소견, 쇠약/악액질_\
@@ -650,7 +645,7 @@ flowchart TD
 
 * 정의 : 호흡곤란 &/or 기침·객담이 14일 이내에 걸쳐 악화되는 사건
   * 빈호흡·빈맥을 동반할 수 있으며, 감염·대기 오염 등 기도 손상에 따른 국소·전신 염증 증가와 흔히 관련됨
-* 원인 : 기도 감염(가장 흔함 - 바이러스·세균 혼합), 대기 오염, 순응도 저하
+* 원인 : 기도 감염(가장 흔함; 주로 바이러스, 세균·혼합 감염도 있음), 대기 오염, 순응도 저하
 
 ### <mark style="color:orange;">임상 양상</mark>
 
@@ -698,7 +693,7 @@ flowchart TD
 #### <mark style="color:$primary;">기관지확장제</mark>
 
 * SABA ± SAMA 투여를 가능한 한 빨리 시작
-* 기존 <mark style="background-color:red;">지속성</mark> 기관지확장제 <mark style="background-color:red;">유지 치료</mark>는 특별한 중단 사유가 없으면 악화 중에도 계속하고, 중단했으면 안정되는 대로 재개함
+* 기존 지속성 기관지확장제 유지 치료는 특별한 중단 사유가 없으면 악화 중에도 계속하고, 중단했으면 안정되는 대로 재개함
 * 중증 악화 또는 pMDI+spacer 사용이 어려운 상황에서는 네뷸라이저 제형을 고려
   * 산소 구동보다 공기 구동 네뷸라이저를 우선함(산소 구동 시 PaCO₂가 상승할 수 있음). 필요한 산소는 별도로 조절하여 공급함 <mark style="color:$info;">\[GOLD 2027]</mark>
 
@@ -745,7 +740,7 @@ flowchart TD
 * 객담 화농성 증가가 있으면서 다음 중 1개 이상을 동반하면 항생제 투여 고려 - 호흡곤란 증가, 객담 양 증가, 발열 <mark style="color:$info;">\[GOLD 2027]</mark>
 * 다음 상황에서도 고려 - 이전 악화 시 객담 세균 배양 양성 병력, 침습적 또는 비침습적 기계환기 필요 <mark style="color:$info;">\[GOLD 2027]</mark>
   * 객담 배양 양성 병력이 있으면 과거 균종·감수성, 집락화 가능성, 현재 감염 소견을 종합하여 처방 여부와 약제를 결정함
-* <mark style="background-color:red;">CRP : 단독 처방 기준은 아니며 보조 지표로 사용함.</mark> PACE 연구의 COPD 악화 기준은 다음과 같음 <mark style="color:$info;">\[N Engl J Med 2019a]</mark>
+* CRP : 단독 처방 기준은 아니며 보조 지표로 사용함. PACE 연구의 COPD 악화 기준은 다음과 같음 <mark style="color:$info;">\[N Engl J Med 2019a]</mark>
   * ＜20 ㎎/L : 항생제 이득 가능성이 낮음
   * 20\~40 ㎎/L : 주로 화농성 객담이 있을 때 이득 가능성이 있음
   * ＞40 ㎎/L : 이득 가능성이 높음
@@ -764,7 +759,7 @@ flowchart TD
 
 * amoxicillin : 500 ㎎ tid ×5일 <mark style="color:blue;">\[</mark>[<mark style="color:blue;">파목신</mark>](https://www.health.kr/drug/A11A0570A0284)<mark style="color:blue;">]</mark>
   * 주요 금기 : 이 약 또는 페니실린계 과민증, 전염단핵구증; 중증 신장애에서는 투여 간격 연장
-* doxycycline : 첫날 100 ㎎ bid, 이후 100 ㎎ qd × 4일(총 5일) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark>
+* doxycycline : 첫날 200 ㎎(100 ㎎ bid), 이후 100 ㎎ qd × 4일(총 5일) <mark style="color:blue;">\[</mark>[<mark style="color:blue;">모노신</mark>](https://www.health.kr/drug/A11A1590B0042)<mark style="color:blue;">]</mark>
   * 중증 감염의 유지 용량(100 ㎎ bid)과 다름
     * 허가사항은 증상이 소실되고 해열된 뒤에도 24\~48시간 더 투여하도록 함
   * 주요 금기 : 신부전, 중증 간기능 이상, 중증 근무력증, isotretinoin 등 레티노이드 병용, 임부·수유부, 12세 미만
@@ -822,17 +817,17 @@ flowchart TD
     A["COPD 급성 악화 의심<br/>호흡곤란·기침·객담 증가"] --> B["초기 평가 및 처치<br/>의식, 호흡 노력,<br/>SpO₂, 혈역학<br/>동반·대체 원인 평가¹⁾"]
     B --> Q1["Red Flags의 즉각 조치<br/>항목에 해당?"]
     Q1 -- "아니오" --> Q2["중증도 평가²⁾<br/>호흡곤란 VAS, 호흡수,<br/>심박수, SpO₂,<br/>CRP ± ABG"]
-    Q1 -- "예" --> S1["즉각 조치<br/>응급실·중환자실 평가<br/>SABA ± SAMA<br/>조절 산소(SpO₂ 88~92%)<br/>전신 스테로이드<br/>항생제(적응 시)"]
-    Q2 -- "경증" --> M1["외래 치료<br/>SABA ± SAMA<br/>전신 스테로이드<br/>(유의한 악화 시)<br/>항생제(적응 시)<br/>48~72시간 내 반응 확인"]
+    Q1 -- "예" --> S1["즉각 조치<br/>응급실·중환자실 평가<br/>동반·대체 원인 처치<br/>저산소혈증 시 조절 산소<br/>(SpO₂ 88~92%)<br/>COPD 악화 :<br/>SABA ± SAMA,<br/>전신 스테로이드,<br/>항생제(적응 시)"]
+    Q2 -- "경증" --> M1["외래 치료<br/>SABA ± SAMA<br/>항생제(적응 시)<br/>48~72시간 내 반응 확인"]
     Q2 -- "중등증" --> M2["응급실·입원 필요성 평가<br/>SABA ± SAMA<br/>prednisolone 40 ㎎/d × 5일<br/>항생제(적응 시)<br/>저산소혈증 시 조절 산소"]
     Q2 -- "중증" --> S1
     M1 -- "호전" --> F1["회복 후 관리³⁾<br/>유지 치료 최적화<br/>흡입기 사용법·순응도 확인<br/>호흡 재활, 악화 예방 교육"]
     M2 -- "호전" --> F1
     S1 --> Q3["호흡보조가 필요한가?"]
-    Q3 -- "불필요" --> R1["조절 산소 유지<br/>면밀한 재평가"]
-    Q3 -- "저산소혈증 지속<br/>또는 NIV 곤란" --> R2["HFNT 고려<br/>산소화·ABG 재평가"]
-    Q3 -- "호흡성 산증 등<br/>NIV 적응증" --> R3["NIV<br/>산증·호흡 노력·<br/>산소화 재평가"]
     Q3 -- "즉시 삽관 필요" --> R4["기관삽관<br/>중환자실 치료"]
+    Q3 -- "호흡성 산증 등<br/>NIV 적응증, 적용 가능" --> R3["NIV<br/>산증·호흡 노력·<br/>산소화 재평가"]
+    Q3 -- "산증 없이 저산소혈증 지속<br/>또는 NIV 적용 곤란" --> R2["HFNT 고려<br/>산소화·ABG 재평가"]
+    Q3 -- "불필요" --> R1["필요시 조절 산소<br/>면밀한 재평가"]
     classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
     classDef decision fill:#fff9c4,stroke:#ffe082
     classDef emergency fill:#f8d7da,stroke:#dc3545
@@ -851,7 +846,7 @@ flowchart TD
 > ²⁾_위 「중증도 분류」 표에 따름. 만성 저산소혈증에서는 기저 혈액가스와 산소 처방을 함께 해석함_\
 > ³⁾_중증 환자도 안정되면 같은 회복 후 관리로 이행함_
 >
-> _외래·입원 치료 중 악화되거나 반응이 없으면 위험도부터 다시 평가함. HFNT 또는 NIV 중 악화되면 지체 없이 NIV 또는 기관삽관 필요성을 평가함_
+> _즉시 기관삽관이 필요한지 먼저 판단하고, 고탄산혈증성 호흡부전, 특히 호흡성 산증이 동반되면 NIV를 우선함. 외래·입원 치료 중 악화되거나 반응이 없으면 위험도부터 다시 평가함. HFNT 또는 NIV 중 악화되면 지체 없이 NIV 또는 기관삽관 필요성을 평가함_
 
 <p align="center"><strong>COPD 급성 악화 관리 알고리듬</strong><br><em><mark style="color:$info;">저자 재구성 (참고 문헌 : GOLD 2027)</mark></em></p>
 
@@ -859,7 +854,7 @@ flowchart TD
 
 ## <mark style="color:green;">시술 및 기타 처치</mark>
 
-* 폐 용적 감소 수술(LVRS) / 기관지경 폐 용적 감소술(BLVR) : 적절한 약물·비약물 치료 후에도 증상이 심하고 폐기종·과팽창이 있는 선택 환자에서 CT 분포, 측부 환기, 폐기능·운동능력 등을 종합하여 전문기관에서 평가함
+* 폐 용적 감소 수술(LVRS) / 기관지경 폐 용적 감소술(BLVR) : 적절한 약물·비-약물 치료 후에도 증상이 심하고 폐기종·과팽창이 있는 선택 환자에서 CT 분포, 측부 환기, 폐기능·운동 능력 등을 종합하여 전문기관에서 평가함
 * 폐 이식 : 최적 치료에도 진행하는 말기 COPD에서 고려함 <mark style="color:$info;">\[ISHLT 2021]</mark>
   * 의뢰 : BODE 5\~6이면서 추가 위험인자(잦은 악화, FEV₁ 20\~25% 예측치, 최근 24개월간 BODE 1점 초과 증가, CT상 폐동맥/대동맥 직경비 ＞1)가 있는 경우
   * 대기자 등록 : BODE 7\~10이면 고려하며, 악화·입원, 가스교환, 폐고혈압, 동반 질환, 연령을 종합하여 평가함
@@ -871,7 +866,7 @@ flowchart TD
 {% endhint %}
 
 * 치료 시작·변경 후에는 임상 중증도에 따라 조기에 재평가하고, 안정 후에는 통상 3\~12개월 간격으로 개별화하여 모니터링
-  * 증상, 악화, 치료 효과·부작용, 흡입기 사용, 순응도, 생활 습관 및 위험 요인 점검
+  * 증상, 악화, 치료 효과·부작용, 흡입기 사용, 순응도, 생활 습관 및 위험인자 점검
 * 폐렴 또는 다른 합병증이 의심되거나 증상과 폐기능이 불일치하면 흉부 X선 또는 필요시 chest CT 시행
 * 가정 산소치료 시 pulse oximetry와 임상 상태를 모니터링하고, 장기 산소치료 항목의 일정에 따라 산소 필요성과 처방 유량을 재평가
   * 가정 산소치료 : 만성 중증 휴식 저산소혈증이 있는 환자에서 장기 공급(≥15시간/일) 시 생존율 향상 효과
@@ -880,7 +875,7 @@ flowchart TD
 
 #### <mark style="color:$primary;">악화 후 추적관리</mark>
 
-* **외래 치료한 악화** : 48\~72시간에 치료 반응을 확인하고, 3\~4주에 증상과 활동 능력, 흡입기 사용법, <mark style="background-color:red;">유지 치료</mark>, 호흡 재활 필요성을 재평가함. <mark style="background-color:red;">유지 치료</mark> 중 중등도 이상 악화가 1회라도 발생했으면 치료 강화를 검토함
+* **외래 치료한 악화** : 48\~72시간에 치료 반응을 확인하고, 3\~4주에 증상과 활동 능력, 흡입기 사용법, 유지 치료, 호흡 재활 필요성을 재평가함. 유지 치료 중 중등도 이상 악화가 1회라도 발생했으면 치료 강화를 검토함
 * **입원 악화의 퇴원 전** : 임상·검사 결과를 검토하고 다음을 시행함
   * 유지 흡입치료 최적화 : 혈중 호산구가 증가되어 있으면 현재 치료·악화 병력·ICS 위해 요인을 함께 평가하여 LABA+LAMA+ICS를 고려함
   * 교육 : 흡입기 사용을 직접 확인하고, 전신 스테로이드·항생제의 종료 계획과 산소치료 필요성을 설명함
@@ -891,20 +886,20 @@ flowchart TD
   * 중등도 악화 후에는 6개월, 중증 악화 후에는 1년까지 증가함
   * 악화 후 추적 때 심혈관 증상을 확인함
 
-<table data-search="false"><thead><tr><th width="102">점검 항목</th><th>퇴원 후 1~4주</th><th>퇴원 후 12~16주</th></tr></thead><tbody><tr><td><strong>생활 적응·</strong><br><strong>지원</strong></td><td>가정환경에서 자가 관리 가능 여부 및 보호자·돌봄 지원 확인</td><td>생활 적응, 일상생활 수행 및 지원 필요성 재평가</td></tr><tr><td><mark style="background-color:red;"><strong>유지 치료</strong></mark><strong>·</strong><br><strong>흡입기</strong></td><td>치료 목적·복용법 이해, 순응도·부작용 및 흡입기 사용법 재확인</td><td>치료 이해·순응도와 흡입기 사용법 재평가, 필요시 <mark style="background-color:red;">유지 치료</mark> 조정</td></tr><tr><td><strong>산소치료</strong></td><td>장기 산소치료의 필요성과 처방 유량 재평가</td><td>산소치료 지속 필요성과 처방 유량 재평가</td></tr><tr><td><strong>신체 활동·</strong><br><strong>호흡 재활</strong></td><td>활동 능력 기록 및 호흡 재활 대상 여부 평가·연계</td><td>활동 능력·일상생활 수행과 재활 참여 상태 확인</td></tr><tr><td><strong>증상</strong></td><td>CAAT/CAT 또는 mMRC로 기록</td><td>동일 도구로 재평가하여 경과 비교</td></tr><tr><td><strong>폐기능</strong></td><td>-</td><td>회복 상태에서 spirometry(FEV₁ 포함) 재평가</td></tr><tr><td><strong>동반 질환</strong></td><td>심혈관질환 등 동반 질환의 상태와 치료 점검</td><td>동반 질환 및 추가 평가 필요성 재확인</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th width="102">점검 항목</th><th>퇴원 후 1~4주</th><th>퇴원 후 12~16주</th></tr></thead><tbody><tr><td><strong>생활 적응·</strong><br><strong>지원</strong></td><td>가정환경에서 자가 관리 가능 여부 및 보호자·돌봄 지원 확인</td><td>생활 적응, 일상생활 수행 및 지원 필요성 재평가</td></tr><tr><td><strong>유지 치료</strong><strong>·</strong><br><strong>흡입기</strong></td><td>치료 목적·복용법 이해, 순응도·부작용 및 흡입기 사용법 재확인</td><td>치료 이해·순응도와 흡입기 사용법 재평가, 필요시 유지 치료 조정</td></tr><tr><td><strong>산소치료</strong></td><td>장기 산소치료의 필요성과 처방 유량 재평가</td><td>산소치료 지속 필요성과 처방 유량 재평가</td></tr><tr><td><strong>신체 활동·</strong><br><strong>호흡 재활</strong></td><td>활동 능력 기록 및 호흡 재활 대상 여부 평가·연계</td><td>활동 능력·일상생활 수행과 재활 참여 상태 확인</td></tr><tr><td><strong>증상</strong></td><td>CAAT/CAT 또는 mMRC로 기록</td><td>동일 도구로 재평가하여 경과 비교</td></tr><tr><td><strong>폐기능</strong></td><td>-</td><td>회복 상태에서 spirometry(FEV₁ 포함) 재평가</td></tr><tr><td><strong>동반 질환</strong></td><td>심혈관질환 등 동반 질환의 상태와 치료 점검</td><td>동반 질환 및 추가 평가 필요성 재확인</td></tr></tbody></table>
 
 <p align="center"><em><mark style="color:$info;">Ref. GOLD 2027, Fig 4.11</mark></em></p>
 
 #### <mark style="color:$primary;">심혈관질환 동반</mark>
 
-* 고혈압(약 50%), 심부전(약 30%), 관상동맥 질환, 심방세동이 흔하며 COPD 환자의 약 20%가 심혈관질환으로 사망함 <mark style="color:$info;">\[GOLD 2027]</mark>
+* 고혈압(약 50%), 심부전(20\~30%), 관상동맥 질환, 심방세동이 흔하며 COPD 환자의 약 20%가 심혈관질환으로 사망함 <mark style="color:$info;">\[GOLD 2027]</mark>
 * 모든 COPD 환자에서 주요 심혈관질환을 확인하고 해당 지침에 따라 치료함
 * 혈압은 매 진료 때 측정함
 * 심부전이 의심되면 NT-proBNP를 측정하고 이상 시 심초음파를 시행함. NT-proBNP는 음성 예측도가 높으나 양성 예측도는 일반 인구보다 낮음
 * SGLT2 억제제는 심부전 유형과 관계없이 해당 심부전 지침에 따라 사용함
 * COPD 악화 중에도 심부전 치료제는 원칙적으로 유지하되, 저혈압·쇼크·급성콩팥손상·탈수·섭취 곤란이 있으면 조정함
   * SGLT2 억제제의 일시 중단 : 중증 질환, 장기 금식, 식사·수분 섭취 곤란·탈수, 급성콩팥손상 우려, 케톤혈증/케톤뇨 또는 케톤산증 의심, 예정 수술 3일 전(ertugliflozin은 4일 전) <mark style="color:$info;">\[ADA 2027]</mark>
-  * 재개 : 위험 요인이 해소되고 정상적으로 섭취할 수 있을 때
+  * 재개 : 중단 사유가 해소되고 정상적으로 섭취할 수 있을 때
 * 흉부 CT의 관상동맥 석회화는 관상동맥 질환 선별에 활용할 수 있음. 일반 인구용 심혈관 위험 계산식은 COPD에서 위험을 과소평가할 수 있음
 
 {% hint style="info" %}
@@ -961,9 +956,9 @@ flowchart TD
 >
 > 약제 정보: [<mark style="color:blue;">아노로 엘립타 25/62.5 ㎍</mark>](https://www.health.kr/drug/2014071100015) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
 >
-> _✽ Group E(중등도 또는 중증 악화 1회 이상/년 - GOLD 2026부터 기준 완화)에서는 LABA+LAMA 복합제가 1차 권고. 천식이 동반되지 않은 환자에서 초기 eos ＜300이면 ICS 없이 시작하지만, 치료 중 다시 중등도·중증 악화가 발생하면 eos ≥100에서는 triple therapy로 escalation함. eos ＜100 또는 triple therapy에도 악화가 지속되면 azithromycin(현재 비흡연자)이나, FEV₁＜50%+만성 기관지염+이전 중증 악화/입원력이 있는 경우 roflumilast를 고려함. Triple therapy에도 중등도 ≥2회 또는 중증 ≥1회 악화가 지속되고 eos ≥300이면 dupilumab(만성 기관지염 동반) 또는 mepolizumab을 고려함._
+> _✽ Group E(중등도 또는 중증 악화 1회 이상/년 - GOLD 2026부터 기준 완화)에서는 LABA+LAMA 복합제가 1차 권고. 천식이 동반되지 않은 환자에서 초기 eos ＜300이면 ICS 없이 시작하지만, 치료 중 다시 중등도·중증 악화가 발생하면 eos ≥100에서는 triple therapy로 escalation함. LABA+LAMA에도 악화가 지속되면서 eos ＜100이거나, triple therapy에도 악화가 지속되면 azithromycin(현재 비흡연자)이나, FEV₁ ＜50% + 만성 기관지염 + 이전 중증 악화/입원력이 있는 경우 roflumilast를 고려함. Triple therapy에도 중등도 ≥2회 또는 중증 ≥1회 악화가 지속되고 eos ≥300이면 dupilumab(만성 기관지염 동반) 또는 mepolizumab을 고려함._
 
-> **처방례 4. Group E - 중등도 또는 중증 악화 ≥1회/년, eos ≥300**
+> **처방례 4. Group E - 중등도 또는 중증 악화 ≥1회/년, eos ≥300 (triple therapy 허가·급여 조건 충족 시)**
 >
 > ```
 > 트렐리지 엘립타 100/62.5/25 ㎍/puff  1 puff  qd
@@ -983,7 +978,7 @@ flowchart TD
 >
 > 약제 정보: [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232) · [<mark style="color:blue;">아트로벤트흡입액유디비 500 ㎍/2 ㎖</mark>](https://www.health.kr/drug/A11ABBBBB1384)
 >
-> _✽ 항생제 적응증이 없는 경증 악화의 예임. 아트로벤트흡입액유디비는 가정용 네뷸라이저 사용이 가능한 환자에게 필요한 기간만 처방하며, 전립선비대증과 폐쇄각 녹내장은 금기임. LAMA <mark style="background-color:red;">유지 치료</mark> 중이면 SAMA의 단기간 병용 필요성을 평가하고 배뇨 곤란, 눈 통증·시야 흐림 등 항콜린성 이상반응을 관찰함. 벤토린이 점점 더 자주 필요하거나 효과 지속시간이 3시간 이하로 짧아지면 임의로 늘리지 않고 즉시 재평가함._
+> _✽ 항생제 적응증이 없는 경증 악화의 예임. 아트로벤트흡입액유디비는 가정용 네뷸라이저 사용이 가능한 환자에게 필요한 기간만 처방하며, 전립선비대증과 폐쇄각 녹내장은 금기임. LAMA 유지 치료 중이면 SAMA의 단기간 병용 필요성을 평가하고 배뇨 곤란, 눈 통증·시야 흐림 등 항콜린성 이상반응을 관찰함. 벤토린이 평소보다 자주 필요하면 당일 재평가하고, 효과 지속시간이 3시간 이하로 짧아지면 즉시 재평가함. 임의로 증량하지 않음._
 
 > **처방례 6. 급성 악화 - 외래 치료 (중등증)**
 >
@@ -995,7 +990,7 @@ flowchart TD
 >
 > 약제 정보: [<mark style="color:blue;">소론도정 5 ㎎</mark>](https://www.health.kr/drug/A11A4290B0015) · [<mark style="color:blue;">파목신캡슐 500 ㎎</mark>](https://www.health.kr/drug/A11A0570A0284) · [<mark style="color:blue;">벤토린 에보할러 100 ㎍/puff</mark>](https://www.health.kr/drug/A11ABBBBB1232)
 >
-> _✽ 평가 결과 응급실·입원 치료가 필요하지 않은 중등증 환자의 예임. 임상적으로 유의한 급성 악화에서는 전신 스테로이드 5일 단기 요법을 사용하며, GOLD 기준 prednisolone 40 ㎎/d를 아침 식후 복용함(NICE는 30 ㎎/d). 항생제는 화농성 객담을 포함한 증상 조합, 이전 객담 배양 또는 기계환기 필요 등을 근거로 결정하며 CRP 상승만으로 시작하지 않음. 파목신은 페니실린 과민증·전염단핵구증(금기)을 확인하고, 중증 신장애에서는 투여 간격을 연장함. 페니실린을 쓸 수 없으면 모노신 또는 클래리시드를 선택하고 금기와 병용 금기 약제를 확인함. 벤토린은 위 외래 자가 사용 상한을 적용하며, 그 이상이 필요하면 임의 증량하지 않고 재평가함. 의료진 감시하 급성기 반복 투여는 별도 프로토콜로 시행함. 48\~72시간 내 반응을 확인하고 회복 후 <mark style="background-color:red;">지속성 기관지확장제</mark>_ _<mark style="background-color:red;">유지 치료</mark>를 최적화함._
+> _✽ 평가 결과 응급실·입원 치료가 필요하지 않은 중등증 환자의 예임. 임상적으로 유의한 급성 악화에서는 전신 스테로이드 5일 단기 요법을 사용하며, GOLD 기준 prednisolone 40 ㎎/d를 아침 식후 복용함(NICE는 30 ㎎/d). 항생제는 화농성 객담을 포함한 증상 조합, 이전 객담 배양 또는 기계환기 필요 등을 근거로 결정하며 CRP 상승만으로 시작하지 않음. 파목신은 페니실린 과민증·전염단핵구증(금기)을 확인하고, 중증 신장애에서는 투여 간격을 연장함. 페니실린을 쓸 수 없으면 모노신 또는 클래리시드를 선택하고 금기와 병용 금기 약제를 확인함. 벤토린은 위 외래 자가 사용 상한을 적용하며, 그 이상이 필요하면 임의 증량하지 않고 재평가함. 의료진 감시하 급성기 반복 투여는 별도 프로토콜로 시행함. 48\~72시간 내 반응을 확인하고 회복 후 지속성 기관지확장제 유지 치료를 최적화함._
 
 ***
 
@@ -1005,7 +1000,7 @@ flowchart TD
   * 최대 흡기 유속(PIF)이 낮으면(근력 저하, 고령, 중증 악화 중) pMDI+spacer, SMI 또는 네뷸라이저로 전환 고려
 * **ICS 포함 흡입제** - 사용 후 물로 입을 헹구고 뱉음(입안 칸디다증 예방)
 * **유지제와 응급제 구분** - LAMA/LABA는 증상이 없어도 매일 사용하고 중단하지 않음; SABA는 증상이 갑자기 심해질 때 사용
-* **SABA** <mark style="color:blue;">\[벤토린 에보할러]</mark> - 24시간 최대 8회 분무(8 puffs); 더 자주 필요하거나 효과 지속시간이 3시간 이하로 짧아지면 즉시 진료; 손 떨림·두근거림 가능
+* **SABA** <mark style="color:blue;">\[벤토린 에보할러]</mark> - 24시간 최대 8회 분무(8 puffs); 평소보다 자주 필요하면 당일 진료, 효과 지속시간이 3시간 이하로 짧아지거나 처방대로 사용해도 호전되지 않거나 하루 최대량으로도 부족하면 즉시 진료; 손 떨림·두근거림 가능
 * **ipratropium** <mark style="color:blue;">\[아트로벤트흡입액유디비]</mark> - 가정에서는 처방된 네뷸라이저로 사용(벤토린 에보할러와 사용법이 다름), 가능하면 마우스피스로 흡입 (☞ [종류별 사용법](072_-copd.md#inhaler-technique)); 폐쇄각 녹내장·전립선비대증은 금기
   * 약이 눈에 들어가지 않게 함; 눈 통증·시야 흐림·불빛 주위 무지개·배뇨 곤란은 중단하고 즉시 진료
 * **LAMA 포함 흡입제** <mark style="color:blue;">\[인크루즈]</mark>·<mark style="color:blue;">\[아노로]</mark>·<mark style="color:blue;">\[트렐리지]</mark> - 폐쇄각 녹내장·전립선비대증·요저류 확인; 위 엘립타 제형은 중증 우유 단백질 알레르기 환자에게 금기; 입마름 가능; 갑작스러운 눈 통증·시야 흐림이나 배뇨 곤란이 생기면 중단하고 즉시 진료
@@ -1018,11 +1013,11 @@ flowchart TD
 * **clarithromycin** <mark style="color:blue;">\[클래리시드]</mark> - 금기와 병용약 확인; 두근거림·심한 어지럼은 즉시 진료, 실신은 즉시 응급실
   * 금기 : macrolide 과민증, QT 연장·심실성 부정맥 병력, 저칼륨혈증·저마그네슘혈증, 중증 간장애
   * 병용 금기 : simvastatin, lovastatin, domperidone, ticagrelor, ivabradine, ranolazine, colchicine, 에르고트 제제 등
-* **가정 산소** - 처방 유량과 사용시간 준수, 임의로 유량을 높이지 않음; 처방 유량에서도 목표 산소포화도를 유지하지 못함, 졸림·의식 변화·심한 호흡곤란은 즉시 진료; 사용 공간의 금연·화기 금지
+* **가정 산소** - 처방 유량과 사용시간 준수, 임의로 유량을 높이지 않음; 처방 유량에서도 목표 산소포화도를 유지하지 못하거나 심한 졸림·의식 변화·심한 호흡곤란이 있으면 즉시 응급실; 사용 공간의 금연·화기 금지
 * **roflumilast** <mark style="color:blue;">\[닥사스]</mark> - 복용 초기 설사·구역이 흔함, 체중 정기 측정; 유의한 체중 감소, 심한 복통, 새로 생기거나 악화된 불면·불안·우울·자살 생각은 즉시 알림
 * **theophylline** - 유효 농도와 독성 농도의 차이가 적어 임의 용량 변경 금지; clarithromycin·erythromycin·ciprofloxacin 등과 상호작용하고, 금연 시 청소율이 감소할 수 있음
 * **재진 기준**
-  * 안정 시 심한 호흡곤란, 청색증, 의식 혼탁·심한 졸림, 지속되는 압박성 흉통 또는 호흡곤란을 동반한 갑작스러운 흉통, 다량 또는 증가하는 객혈, 새로 확인된 안정 시 산소포화도 ＜90%(만성 저산소혈증 환자는 평소보다 현저한 저하)는 즉시 응급실
+  * 안정 시 심한 호흡곤란, 청색증, 의식 혼탁·심한 졸림, 지속되는 압박성 흉통 또는 호흡곤란을 동반한 갑작스러운 흉통, 다량 또는 증가하는 객혈, 새로 확인된 안정 시 산소포화도 ＜90%(만성 저산소혈증 환자는 평소보다 현저히 저하되거나 평소 산소 유량으로 목표를 유지하지 못하는 경우)는 즉시 응급실
   * 즉각 조치 기준에 해당하지 않는 산소포화도 저하(새로 확인된 안정 시 90\~92% 또는 평소보다 3%p 초과 저하), 평소보다 뚜렷하게 악화된 호흡곤란, 새로 발생한 혈담, 새로 발생하거나 악화된 하지 부종, 치료 48\~72시간 후에도 호전이 없거나 그 전에라도 악화되면 당일 진료
 
 ***
@@ -1032,19 +1027,19 @@ flowchart TD
 ### <mark style="color:orange;">임상 근거</mark>
 
 * GOLD. [Global Strategy for the Diagnosis, Management, and Prevention of COPD. 2027 Report](https://goldcopd.org/2027-gold-report-and-pocket-guide/)(v1.1, 20 November 2026).
-  * 진단 기준·pre-COPD, ABE 평가, 초기·추적 <mark style="background-color:red;">약물 치료</mark>, 생물학적 제제, <mark style="background-color:red;">비-약물 치료</mark>, 심혈관질환 및 급성 악화 관리. <mark style="background-color:red;">참고한 그림 :</mark> Fig. 2.14(46쪽), 3.8(66쪽), 3.9(67쪽), 3.10(71쪽), 4.2(106쪽), 4.11(120쪽)
+  * 진단 기준·pre-COPD, ABE 평가, 초기·추적 약물 치료, 생물학적 제제, 비-약물 치료, 심혈관질환 및 급성 악화 관리. 참고한 그림 : Fig. 2.14(46쪽), 3.8(66쪽), 3.9(67쪽), 3.10(71쪽), 4.2(106쪽), 4.11(120쪽)
 * Halpin DMG, et al. [Joint statement from GOLD/GLI regarding the use of spirometry to define airflow obstruction and diagnose COPD](https://doi.org/10.1183/13993003.02574-2025). Eur Respir J. 2026;67(4):2502574.
   * 고정비와 LLN의 해석, 0.60\~0.80 재검 기준
 * US Preventive Services Task Force. [Screening for Chronic Obstructive Pulmonary Disease](https://doi.org/10.1001/jama.2022.5692). JAMA. 2022;327(18):1806-1811.
   * 무증상 성인에 대한 COPD 선별 검사 비권고
 * US Preventive Services Task Force. [Screening for Lung Cancer](https://doi.org/10.1001/jama.2021.1117). JAMA. 2021;325(10):962-970.
   * 저선량 흉부 CT 폐암 선별 대상
-* <mark style="background-color:red;">Holland AE, et al.</mark> [<mark style="background-color:red;">An official European Respiratory Society/American Thoracic Society technical standard: field walking tests in chronic respiratory disease</mark>](https://doi.org/10.1183/09031936.00150314)<mark style="background-color:red;">. Eur Respir J. 2014;44(6):1428-1446.</mark>
-  * <mark style="background-color:red;">6분 보행 검사의 해석과 최소 임상 의미 차이 30 m</mark>
-* <mark style="background-color:red;">Kim AL, et al.</mark> [<mark style="background-color:red;">Reference Equations for the Six-Minute Walk Distance in Healthy Korean Adults, Aged 22-59 Years</mark>](https://doi.org/10.4046/trd.2014.76.6.269)<mark style="background-color:red;">. Tuberc Respir Dis. 2014;76(6):269-275.</mark>
-  * <mark style="background-color:red;">서양인 기준 6분 보행 거리 예측식의 한국인 과대평가</mark>
-* <mark style="background-color:red;">Crook S, et al.</mark> [<mark style="background-color:red;">A multicentre validation of the 1-min sit-to-stand test in patients with COPD</mark>](https://doi.org/10.1183/13993003.01871-2016)<mark style="background-color:red;">. Eur Respir J. 2017;49(3):1601871.</mark>
-  * <mark style="background-color:red;">1분 앉았다 일어서기 검사의 시행 방법, 6분 보행 검사와의 비교 및 최소 임상 의미 차이 3회</mark>
+* Holland AE, et al. [An official European Respiratory Society/American Thoracic Society technical standard: field walking tests in chronic respiratory disease](https://doi.org/10.1183/09031936.00150314). Eur Respir J. 2014;44(6):1428-1446.
+  * 6분 보행 검사의 해석과 최소 임상 의미 차이 30 m
+* Kim AL, et al. [Reference Equations for the Six-Minute Walk Distance in Healthy Korean Adults, Aged 22-59 Years](https://doi.org/10.4046/trd.2014.76.6.269). Tuberc Respir Dis. 2014;76(6):269-275.
+  * 서양인 기준 6분 보행 거리 예측식의 한국인 과대평가
+* Crook S, et al. [A multicentre validation of the 1-min sit-to-stand test in patients with COPD](https://doi.org/10.1183/13993003.01871-2016). Eur Respir J. 2017;49(3):1601871.
+  * 1분 앉았다 일어서기 검사의 시행 방법, 6분 보행 검사와의 비교 및 최소 임상 의미 차이 3회
 * Nordon C, et al. [The sustained increase of cardiovascular risk following COPD exacerbations: meta-analyses of the EXACOS-CV studies](https://doi.org/10.1183/23120541.01091-2024). ERJ Open Res. 2025;11(3):01091-2024.
   * COPD 악화 후 중증 심혈관 사건·사망 위험의 시기별 변화
 * 대한결핵 및 호흡기학회. [COPD 진료지침](https://new.lungkorea.org/board/guide/view/13792). 2024 개정.
@@ -1055,13 +1050,13 @@ flowchart TD
   * 항생제 선택·용량·기간 및 재평가
 * NICE. [Suspected acute respiratory infection in over 16s: assessment at first presentation and initial management](https://www.nice.org.uk/guidance/ng237). NG237.
   * 일반 하기도감염의 CRP 기준(20/100 ㎎/L)
-* \[ATS 2020b] Macrea M, et al. [Long-Term Noninvasive Ventilation in Chronic Stable Hypercapnic Chronic Obstructive Pulmonary Disease. An Official ATS Clinical Practice Guideline](https://doi.org/10.1164/rccm.202006-2382ST). Am J Respir Crit Care Med. 2020;202(4):e74-e87.
+* \[ATS 2020b] Macrea M, et al. [Long-Term Noninvasive Ventilation in Chronic Stable Hypercapnic Chronic Obstructive Pulmonary Disease. An Official American Thoracic Society Clinical Practice Guideline](https://doi.org/10.1164/rccm.202006-2382ST). Am J Respir Crit Care Med. 2020;202(4):e74-e87.
   * 장기 NIV의 회복기 2\~4주 재평가, OSA 선별 및 NIV 이탈 불가 환자의 예외
 * \[BTS/ICS 2016] Davidson AC, et al. [Guideline for the ventilatory management of acute hypercapnic respiratory failure in adults](https://doi.org/10.1136/thoraxjnl-2015-208209). Thorax. 2016;71(Suppl 2):ii1-ii35.
   * 급성 고탄산혈증성 호흡부전에서 초기 최적 치료 후 NIV 시작 기준
 * \[BTS 2017] O'Driscoll BR, et al. [BTS guideline for oxygen use in adults in healthcare and emergency settings](https://doi.org/10.1136/thoraxjnl-2016-209729). Thorax. 2017;72(Suppl 1):ii1-ii90.
   * 고탄산혈증 위험 환자의 조절 산소 투여와 혈액가스 평가
-* \[ATS 2020a] American Thoracic Society. [Home Oxygen Therapy for Adults with Chronic Lung Disease. An Official ATS Clinical Practice Guideline](https://doi.org/10.1164/rccm.202009-3608ST). Am J Respir Crit Care Med. 2020;202(10):e121-e141.
+* \[ATS 2020a] Jacobs SS, et al. [Home Oxygen Therapy for Adults with Chronic Lung Disease. An Official American Thoracic Society Clinical Practice Guideline](https://doi.org/10.1164/rccm.202009-3608ST). Am J Respir Crit Care Med. 2020;202(10):e121-e141.
   * 장기 산소치료·이동용 산소의 적응 및 산소 안전 교육
 * Long-Term Oxygen Treatment Trial Research Group. [A Randomized Trial of Long-Term Oxygen for COPD with Moderate Desaturation](https://doi.org/10.1056/NEJMoa1604344). N Engl J Med. 2016;375(17):1617-1627.
   * 중등도 휴식·운동 시 탈포화에서 장기 산소치료의 생존·입원 개선 미입증
@@ -1129,13 +1124,14 @@ flowchart TD
 * **사용량(벤토린 에보할러)** : 처방에 따라 한 번에 1\~2회 흡입하고, 24시간 동안 모두 합해 8회를 넘기지 마세요.
 * **사용법** : 매번 뿌리기 직전에 흔드세요. 두 번 흡입할 때는 약 30초 기다린 뒤 반복하세요.
 * **세척** : 일주일에 한 번 금속통을 빼고 플라스틱 통만 따뜻한 물로 씻어 완전히 말리세요.
-* **즉시 진료** : 평소보다 자주 필요하거나, 하루 최대량으로도 부족하거나, 효과가 3시간 이하로 짧아지거나, 사용해도 좋아지지 않을 때
+* **당일 진료** : 평소보다 자주 필요할 때
+* **즉시 진료** : 하루 최대량으로도 부족하거나, 효과가 3시간 이하로 짧아지거나, 사용해도 좋아지지 않을 때
 * **사용 중단 후 즉시 진료** : 흡입 직후 쌕쌕거림이나 숨참이 오히려 심해질 때
 * **즉시 응급실** : 숨쉬기가 매우 힘들거나 증상이 빠르게 나빠질 때
 
 #### <mark style="color:$primary;">숨이 찰 때 선풍기 바람 쐬기</mark>
 
-<mark style="background-color:red;">숨이 찰 때 작은 선풍기를 얼굴 가까이(약 15\~30 ㎝)에 두고 바람을 쐬면 숨찬 느낌이 줄 수 있습니다. 쉬어도 숨찬 증상이 가라앉지 않거나 평소보다 심하면 선풍기로 버티지 말고 바로 진료를 받으세요.</mark>
+숨이 찰 때 작은 선풍기를 얼굴 가까이(약 15\~30 ㎝)에 두고 바람을 쐬면 숨찬 느낌이 줄 수 있습니다. 쉬어도 숨찬 증상이 가라앉지 않거나 평소보다 심하면 선풍기로 버티지 말고 바로 진료를 받으세요.
 
 #### <mark style="color:$primary;">먹는 약과 가정 산소 사용 시</mark>
 
