@@ -2,7 +2,7 @@
 
 ## <mark style="color:green;">초기 평가</mark>
 
-* 이 챕터는 성인 중심의 초기 진단 접근이며 소아에서는 연령별 활력징후·기침 기간·중증도 기준을 별도로 적용하며, 아래의 RR ≥30회/분 기준과 성인 폐렴 점수는 성인에만 사용
+* <mark style="background-color:red;">이 챕터는 성인 중심의 초기 진단 접근임. 소아는 연령별 활력징후·기침 기간·중증도 기준을 따로 적용하고, 아래의 RR ≥30회/분 기준과 성인 폐렴 점수는 성인에만 사용</mark>
 * 호흡기 증상을 주소로 내원한 환자는 먼저 '불안정 vs. 안정'을 판단한 뒤 증상 기반 진단 접근을 시작
 * 급성 호흡곤란·흉통·중증 의심 시에는 SpO₂·호흡수(RR)·활력징후·의식 수준·호흡노력을 즉시 확인하고, 심장 원인이 배제되지 않은 경우 ECG를 추가 (☞ [흉통](../220_/002_-chest-pain.md), [호흡곤란](../220_/007_-dyspnea.md))
 * 병력에서는 증상의 발생 속도와 경과, 흡연·전자담배, 직업·환경 노출, 감염 접촉·여행, 흡인 위험, 약물(ACEi·β-차단제·진정제 등), 면역억제, 심폐질환 및 혈전색전증 위험인자를 확인
@@ -18,7 +18,7 @@
 * 갑작스러운 흉막성 흉통, 또는 급성 호흡곤란과 함께 실신·혈역학적 불안정  `폐색전증` `기흉` `급성 관상동맥증후군`
 * 성인에서 안정 시 지속되는 빈호흡(RR ≥30회/분; 1분 전체를 측정)  `중증 폐렴` `호흡부전` `폐색전증`
 * 새로 발생하거나 악화한 PaCO₂ 상승 + pH ＜7.35의 산증  `급성·급성-만성 환기부전`
-* 천식 악화에서 PEF ＜50%, 실내공기 SpO₂ ＜92% 또는 성인 RR ＞30회/분(GINA 중증도 기준; 공통 Red Flags의 RR ≥30회/분을 우선 적용)  `중증 천식 악화`
+* <mark style="background-color:red;">천식 악화에서 PEF ＜50% 또는 실내공기 SpO₂ ＜92%</mark>  `중증 천식 악화`
 * 새로 발생한 안정 시 stridor(호흡곤란이 없어도 해당)  `상기도 폐쇄` `후두개염` `이물 흡인`
 * 급성 호흡곤란·기관지경련·후두 증상 + 두드러기·혈관부종, 또는 알려진/가능성이 높은 원인 알레르겐(식품·약물·벌독 등) 노출 후 급성 기관지경련·후두 증상·저혈압(피부 증상 없이도 가능)  `아나필락시스`
 * 객혈 + 기도 유지 곤란·저산소혈증·혈역학적 불안정 또는 지속적 다량 출혈  `생명위협 객혈`
@@ -46,7 +46,15 @@
 * 안정 상태에서 경계 또는 경도 SpO₂ 저하가 반복되나 즉각 위험이 낮음  `만성 저산소혈증` `수면 관련 저환기`
 
 {% hint style="info" %}
-**Red Flags 항목의 초기 검사** : 당일\~수일 내 평가 항목 중 **(당일)** 표시가 없는 흡연자의 폐암 의심 소견, 곤봉지·림프절병증과 쉰 목소리 관련 항목은 수일 내 평가 대상. 흡연자 연령 기준은 국내 기침진료지침을 따름 <mark style="color:$info;">\[Tuberc Respir Dis 2021]</mark>. 2주 기준은 결핵 선별, 8주(소아 4주) 기준은 만성 기침의 원인 평가를 위한 것으로, 만성 기침에서도 먼저 흉부 X선으로 결핵 등 구조적 이상을 확인. 성인 만성 기침은 흉부 X선 + spirometry(가능하면 기관지확장제 반응)로 평가하고, 이용 가능하면 FeNO·말초혈액 호산구 고려 <mark style="color:$info;">\[ERS 2020]</mark>. 소아는 흉부 X선과 시행 가능한 연령에서 spirometry를 고려하고 지속적 습성 기침·이물 흡인 등을 감별. 쉰 목소리의 4주 기준은 후두염 챕터의 후두경 평가 시점과 같음 (☞ [후두염](063_-laryngitis.md)). 반복되는 경도 SpO₂ 저하는 평소 수치·기저 질환을 확인하고 필요시 운동·야간 저산소혈증 및 ABGA 평가
+**Red Flags 항목의 평가 시점과 초기 검사**
+
+* <mark style="background-color:red;">수일 내 평가 : 「당일\~수일 내 평가」 중 **(당일)** 표시가 없는 항목(흡연자의 폐암 의심 소견, 곤봉지·림프절병증, 쉰 목소리)</mark>
+* <mark style="background-color:red;">흡연자 연령 기준 : 국내 기침진료지침을 따름</mark> <mark style="color:$info;">\[Tuberc Respir Dis 2021]</mark>
+* <mark style="background-color:red;">기침 기간 기준 : 2주는 결핵 선별, 성인 8주·소아 4주는 만성 기침 원인 평가의 기준. 만성 기침도 먼저 흉부 X선으로 결핵 등 구조적 이상을 확인</mark>
+  * <mark style="background-color:red;">성인 : 흉부 X선 + spirometry(가능하면 기관지확장제 반응), 이용 가능하면 FeNO·말초혈액 호산구</mark> <mark style="color:$info;">\[ERS 2020]</mark>
+  * <mark style="background-color:red;">소아 : 흉부 X선과 시행 가능한 연령에서 spirometry, 지속적 습성 기침·이물 흡인 등을 감별</mark>
+* <mark style="background-color:red;">쉰 목소리 4주 기준 : 후두염 챕터의 후두경 평가 시점과 같음</mark> (☞ [후두염](063_-laryngitis.md))
+* <mark style="background-color:red;">반복되는 경도 SpO₂ 저하 : 평소 수치·기저 질환을 확인하고 필요시 운동·야간 저산소혈증 평가와 ABGA 시행</mark>
 {% endhint %}
 
 {% hint style="danger" %}
@@ -59,7 +67,7 @@
 
 #### <mark style="color:$primary;">질환별 SpO₂ 기준</mark>
 
-* Red Flags의 SpO₂ ＜90%를 공통 기준으로 하고, 다음 질환에서는 별도 기준을 적용함
+* <mark style="background-color:red;">Red Flags의 즉각 조치 SpO₂ 기준(공통 ＜90%)과 산소 투여 목표를 대상별로 정리함</mark>
 
 <table data-search="false"><thead><tr><th width="170">대상</th><th width="300">즉각 조치 기준(안정 시, 실내공기)</th><th>산소 투여 목표</th></tr></thead><tbody><tr><td><strong>일반 성인</strong></td><td>새로 확인된 SpO₂ ＜90% 또는 빠르게 악화</td><td>94~98%</td></tr><tr><td><strong><a href="071_-asthma.md">천식</a> 급성 악화</strong></td><td>SpO₂ ＜92%</td><td>92~95%</td></tr><tr><td><strong><a href="072_-copd.md">COPD</a>·만성 저산소혈증</strong></td><td>새로 확인된 SpO₂ ＜90%. 평소 수치가 낮은 환자는 평소보다 현저히 저하되거나 평소 산소 유량으로 목표 SpO₂를 유지하지 못하는 경우</td><td>88~92%</td></tr><tr><td><strong><a href="070_1_-covid-19.md">코로나19</a></strong></td><td>새로 확인된 SpO₂ ≤94% 또는 평소보다 의미 있는 저하. 만성 저산소혈증·재택 산소치료 환자는 평소 수치 및 산소 요구량과 비교</td><td>기저질환에 따라 위 기준 적용</td></tr></tbody></table>
 
@@ -78,18 +86,14 @@
 * 새로 발생한 흡기성 stridor → 후두·성문·성문하 협착, 이물, 아나필락시스 → 즉각 조치
 * 저산소혈증이 있으나 호흡곤란 호소가 적음 → 주관적 증상에 의존하지 않고 SpO₂·호흡수·의식·전신 상태와 원인 질환을 평가
 * SpO₂가 유지되어도 빠른 호흡수 → 폐색전증 초기, 대사성 산증, 통증·불안, 패혈증, 임박한 호흡부전 등 감별
-  * 빈호흡 자체를 곧바로 보상성 과호흡으로 단정하지 않음
+  * <mark style="background-color:red;">빈호흡을 곧바로 불안·과호흡증후군으로 단정하지 않음</mark>
 * 운동 유발 호흡곤란 → 운동유발 기관지수축(EIB), 심부전, 빈혈, 폐혈관질환, 운동부족
   * EIB는 증상만으로 진단하지 않고 운동 또는 기관지유발검사로 확인
 * 누우면 악화되고 앉으면 호전(orthopnea) → 좌심부전, 횡격막 기능장애, 심한 비만
 * 앉거나 설 때 호흡곤란과 SpO₂ 감소(platypnea-orthodeoxia) → 간폐증후군, 폐동정맥기형, 체위에 따라 증가하는 심방중격결손/난원공개존의 우-좌 단락 → 조영 심초음파 등 평가
-* Kussmaul 호흡(깊고 규칙적인 과호흡) → DKA, 요독증 등 대사성 산증 - 호흡기 질환 없이 발생 가능
+* <mark style="background-color:red;">Kussmaul 호흡(깊고 규칙적인 과호흡) → DKA·요독증 등 대사성 산증에서 PaCO₂를 낮춰 pH를 보상하는 반응으로 호흡기 질환 없이 발생 가능; 혈당·전해질·신기능·혈액가스 확인</mark>
 
 <table><thead><tr><th width="126">주 증상</th><th>주요 감별 질환</th><th>초기 감별 포인트</th></tr></thead><tbody><tr><td><strong><a href="../220_/007_-dyspnea.md">호흡곤란</a></strong><br>(dyspnea)</td><td>천식, COPD, 폐색전증, 심부전, 폐렴, 기흉, 빈혈·대사성 산증</td><td>발생 속도, 호흡노력, 체위·운동 영향, SpO₂, 흉통·부종·DVT 징후</td></tr><tr><td><strong><a href="../220_/006_-cough.md">기침</a></strong><br>(cough)</td><td>급성: 감기·기관지염·폐렴<br>아급성: 감염 후 기침·백일해<br>만성: 천식·호산구성 기도질환·GERD·상기도 질환·ACEi<br>기간 무관: 폐결핵</td><td>•성인: 급성 ＜3주, 아급성 3주 이상~8주 이하, 만성 ＞8주<br>•소아: 4주 초과 시 만성 기침 평가<br>•원인 불명의 기침이 2주 이상 지속되면 결핵 고려: CXR 및 임상 의심에 따라 객담 항산균 도말·배양·NAAT<br>•발작성 기침·기침 후 구토·whoop이면 백일해<br>•야간·운동·직업 노출, 흡연·약물</td></tr><tr><td><strong><a href="../220_/008_-hemoptysis.md">혈담·객혈</a></strong><br>(hemoptysis)</td><td>기관지확장증, 결핵·감염, 폐암, 폐색전증</td><td>진성 객혈 여부, 기도·산소화·혈역학 영향, 항응고제, 감염·암 위험</td></tr><tr><td><strong><a href="../220_/002_-chest-pain.md">흉통</a> ±</strong><br><strong>호흡곤란</strong></td><td>폐색전증, 기흉, 폐렴·흉막염, ACS, 대동맥질환, 심낭염</td><td>흉막성 여부만으로 양분하지 말고 발생 속도, 활력징후, ECG·troponin, PE 위험 평가</td></tr><tr><td><strong><a href="061_-acute-pharyngitis.md">인후통</a>·</strong><br><strong>연하통</strong></td><td>급성 인두염, 편도염, 편도주위농양, 후두개염</td><td>편측 소견, 삼출물, 개구장애, 침 흘림, 인두 소견에 비해 심한 통증</td></tr><tr><td><strong><a href="../222_/058_-hoarseness.md">쉰 목소리</a></strong></td><td>후두염, 인후두역류, 성대 병변·마비, 후두암</td><td>발생 시점, 지속 기간(4주), 연령·흡연력, 수술·삽관력, 경부 종괴</td></tr><tr><td><strong>천명</strong><br>(wheezing)</td><td>천식, COPD, 심부전, 이물 흡인, ILO</td><td>증상의 가변성, 흡기성/호기성, 편측성, 유발 요인, 기관지확장제 반응</td></tr><tr><td><strong>Stridor</strong></td><td>후두·성문 질환, 이물, 아나필락시스, 성문하 협착, 크룹</td><td>발생 속도, 흡기성/양상성, 음성 변화·침 흘림·알레르기·호흡곤란</td></tr><tr><td><strong>비정상</strong><br><strong>호흡 패턴</strong></td><td>Kussmaul(DKA·요독증), Cheyne-Stokes(심부전·CNS), 역설 호흡(호흡근 피로)</td><td>혈액가스·대사 지표, 의식 수준, 심기능·신경계 확인</td></tr></tbody></table>
-
-{% hint style="info" %}
-**Kussmaul 호흡** : 깊고 규칙적인 과호흡. 대사성 산증(특히 DKA, 요독증)에서 PaCO₂를 낮춰 pH를 보상하는 생리적 반응. 호흡기 소견 없이 깊은 과호흡이 있을 때는 혈당·전해질·신기능과 혈액가스를 확인
-{% endhint %}
 
 ### <mark style="color:orange;">급성 호흡기 감염의 비교</mark>
 
@@ -149,33 +153,36 @@
 ***
 
 ```mermaid
-graph TD
-    A["호흡기 증상 환자<br/>기침 · 호흡곤란 · 흉통<br/>객혈 · stridor"] --> B["초기 안정화 평가<br/>SpO₂ · RR · 활력징후<br/>의식 · 호흡노력"]
-    B -->|"Red Flags<br/>즉각 조치 항목 해당"| C["<b>즉각 처치 / 이송</b><br/>기도 · 산소화 · 환기<br/>원인별 응급 처치"]
-    B --->|해당 없음| D["주 증상 + 발생 속도<br/>위험인자 분류"]
-    D --->|호흡곤란| E["☞ 호흡곤란 챕터<br/>심장·폐·혈관·<br/>대사 원인"]
-    D -->|"성인 ＜3주 또는<br/>소아 ≤4주 기침"| F["급성 기침<br/>Red Flags·폐렴·결핵<br/>가능성에 따라<br/>선별적 CXR·검사"]
-    D -->|"성인 기침<br/>3주 이상~8주 이하"| F2["아급성 기침<br/>병력·진찰·CXR<br/>기존 적절한 영상 확인 후<br/>필요시 재촬영·추가 검사"]
-    D -->|"성인 ＞8주 또는<br/>소아 ＞4주"| G["만성 기침<br/>원인 평가<br/>CXR + 시행 가능한<br/>spirometry<br/>성인: ±FeNO·호산구"]
-    D -->|객혈| H["진성 객혈·<br/>중증도 확인<br/>CXR →<br/>적응증에 따라<br/>조영 CT/CTA·<br/>결핵 검사"]
-    D -->|흉통| I["ACS·PE·<br/>대동맥질환<br/>기흉·폐렴/<br/>흉막염 감별"]
-    C --->|stridor| J["상기도 폐쇄 평가<br/>아나필락시스이면<br/>IM epinephrine 우선"]
-    D --->|"비정상<br/>호흡 패턴"| K["혈액가스·혈당·<br/>전해질·신기능·<br/>심장/신경계 평가"]
-    I --> L["ECG·hs-cTn·<br/>CXR/POCUS<br/>PE 사전확률<br/>기반 검사"]
-style A fill:#eeeeee,stroke:#888888,stroke-width:2px
-style B fill:#fff9c4,stroke:#ffe082
-style D fill:#fff9c4,stroke:#ffe082
-style C fill:#f8d7da,stroke:#dc3545
-classDef caution fill:#fdebd0,stroke:#e67e22
-class J caution
-classDef lab fill:#e8f8e8,stroke:#4caf50
-class K,L,F2 lab
+flowchart TD
+    A["호흡기 증상<br>기침 · 호흡곤란 · 흉통<br>객혈 · stridor"] --> B["Red Flags의<br>즉각 조치 항목에 해당?"]
+    B -- "아니오" ---> D["주 증상?"]
+    B -- "예" --> C["즉각 처치 / 이송<br>기도 · 산소화 · 환기<br>혈역학 안정화<br>아나필락시스 :<br>IM epinephrine 우선"]
+    D -- "호흡곤란" --> E["☞ 호흡곤란 챕터<br>심장 · 폐 · 혈관 ·<br>대사 원인 감별"]
+    D -- "기침" --> F["기침 기간?"]
+    D -- "객혈" --> H["진성 객혈 · 중증도 확인<br>CXR → 적응증에 따라<br>조영 CT/CTA · 결핵 검사"]
+    D -- "흉통" --> I["ACS · PE · 대동맥질환<br>기흉 · 폐렴/흉막염 감별<br>ECG · hs-cTn · CXR/POCUS<br>PE 사전확률 기반 검사"]
+    D -- "비정상<br>호흡 패턴" --> K["혈액가스 · 혈당<br>전해질 · 신기능<br>심장/신경계 평가"]
+    F -- "성인 ＜3주<br>소아 ≤4주" --> F1["급성 기침<br>Red Flags · 폐렴 · 결핵<br>가능성에 따라<br>선별적 CXR"]
+    F -- "성인 3~8주" --> F2["아급성 기침<br>병력 · 진찰 · CXR"]
+    F -- "성인 ＞8주<br>소아 ＞4주" --> F3["만성 기침<br>CXR + spirometry<br>성인 : ± FeNO · 호산구"]
 
+    classDef start fill:#eeeeee,stroke:#888888,stroke-width:2px
+    classDef decision fill:#fff9c4,stroke:#ffe082
+    classDef emergency fill:#f8d7da,stroke:#dc3545
+    classDef lab fill:#e8f8e8,stroke:#4caf50
+    classDef plain fill:#ECECFF,stroke:#9370DB
+    class A start
+    class B,D,F decision
+    class C emergency
+    class H,I,K lab
+    class E,F1,F2,F3 plain
 ```
+
+> <mark style="background-color:red;">_원인 불명의 기침이 2주 이상 지속되면 기간 분기와 관계없이 결핵을 고려하여 CXR을 시행. 아급성 기침은 최근 적절한 영상이 있으면 재촬영 여부를 임상 경과로 판단_</mark>
 
 <p align="center"><strong>호흡기 증상 초기 진단 접근 알고리듬</strong></p>
 
-<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : GINA 2026; BTS 2017; ERS 2020; ATS 2025; AHA/ACC 2026)</mark></em></p>
+<p align="center"><em><mark style="color:$info;">저자 재구성 (참고 문헌 : Tuberc Respir Dis 2021; ERS 2020; AHA/ACC 2026)</mark></em></p>
 
 ***
 
