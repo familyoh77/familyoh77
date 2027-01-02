@@ -89,47 +89,41 @@
 
 ## <mark style="color:green;">진단</mark>
 
-* 의심 : 특징적 증상 및 반복되는 하기도 감염 병력 &/or 위험인자 노출력
+* 폐활량검사 대상
+  * 호흡곤란, 만성 기침·객담, 반복되는 하기도 감염이 있거나 위험인자에 노출된 사람 <mark style="color:$info;">\[GOLD 2027]</mark>
+  * 폐암 검진 저선량 흉부 CT(LDCT)나 다른 흉부 영상에서 폐기종·기도 이상이 보이고 COPD 진단이 없는 사람 <mark style="color:$info;">\[GOLD 2027]</mark>
+  * 국가건강검진 : 2026년부터 만 56세·66세에 폐기능검사가 포함됨 (☞ [질병관리청 국가건강검진](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6671)). 이상이 있으면 증상·위험인자를 확인하고 투여 후 폐활량검사로 확진함
+  * 무증상 성인의 선별 검사는 권고하지 않음. α-1 antitrypsin 결핍이나 특정 직업적 독성 물질 노출이 있는 경우는 예외 <mark style="color:$info;">\[USPSTF 2022]</mark>
 * 진단 : 증상 또는 위험인자 노출이 있는 임상 맥락에서 기관지확장제 투여 후 FEV₁/FVC ＜0.7
   * 첫 검사로 기관지확장제 투여 전 폐활량검사를 쓸 수 있음
-    * 투여 전 FEV₁/FVC ＜0.7 → 투여 후 검사와 임상 맥락으로 확진함
-    * 투여 전 ≥0.7 → 대개 투여 후 검사가 필요하지 않음; COPD가 강하게 의심되면(FEV₁ 저하, 심한 증상, 특히 투여 후 FVC가 주로 증가하는 용적 반응이 의심되는 경우) 투여 후 검사를 시행함
+    * 투여 전 FEV₁/FVC ＜0.7 → '투여 후 검사'와 임상 맥락으로 진단함
+    * 투여 전 ≥0.7 → 대개 투여 후 검사가 필요하지 않음
+      * FEV₁ 저하, 심한 증상, 특히 투여 후 FVC가 주로 증가하는 용적 반응이 의심되는 경우 등  COPD가 강하게 의심되면 '투여 후 검사'를 시행함
     * 투여 전 ＜0.7, 투여 후 ≥0.7 → 향후 COPD 발생 위험이 증가하므로 추적 관찰함
   * 투여 후 측정값의 해석
     * 단일 측정값이 0.60\~0.80 : 다른 날 재검하여 기류 폐쇄의 지속 여부를 확인함
     * ＜0.60 : 이후 0.7 이상으로 오를 가능성이 매우 낮음
-  * 고정비(FEV₁/FVC ＜0.7 기준)는 LLN에 비해 고령에서 과잉진단, 젊은 환자에서 과소진단할 수 있으나, 임상 맥락이 맞으면 고정비로 진단함 \[GOLD 2027]
-    * 50세 미만에서 반복 측정한 고정비가 ≥0.7인데 COPD가 의심되면 LLN 또는 z-score와 비교함
-  * 기관지확장제 반응성의 크기는 시간에 따라 변하며 천식과 COPD를 확실히 구분하거나 장기 치료 반응을 예측하지 못함
+  *   고정비(FEV₁/FVC ＜0.7 기준)는 고령에서 과잉진단, 젊은 환자에서 과소진단할 수 있으나, 임상 맥락이 맞으면 고정비로 진단함 <mark style="color:$info;">\[GOLD 2027]</mark>
+
+      * 젊은 환자에서 반복 측정한 FEV₁/FVC가 0.7 이상이어도 COPD가 의심되면 검사지의 LLN(lower limit of normal) 또는 z-score와 비교함
+
+      <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>고정비와 LLN</strong> : FEV₁/FVC는 나이가 들수록 정상적으로 낮아지므로, 0.7이라는 고정값을 쓰면 건강한 고령자는 기류 폐쇄로, 젊은 환자의 초기 기류 폐쇄는 정상으로 판정될 수 있음. LLN은 같은 나이·성별·키의 건강한 사람 중 하위 5%에 해당하는 값이며, FEV₁/FVC가 LLN보다 낮거나 z-score가 -1.645 미만이면 기류 폐쇄로 봄. 대부분의 폐활량계 결과지에 함께 표시됨</p></div>
+* 기관지확장제에 대한 반응의 크기는 시간에 따라 변하므로, 이것으로 천식과 COPD를 확실히 구분하거나 장기 치료 반응을 예측할 수 없음
 * 초기 평가 항목 : 기류 폐쇄 정도, 증상의 종류와 정도, 악화 병력, 혈중 호산구 수, 동반 질환
 * 초기 치료 후 증상이 지속되면 폐 용적, 확산능, 운동 검사, 폐 영상검사 등 추가 고려 (☞ 호흡기·알레르기 검사)
-*
-*
-*
 
 {% hint style="info" %}
-**COPD 선별 검사** : 호흡기 증상이 없는 성인에서 COPD 선별 검사를 권고하지 않음(Grade D). 단, α-1 antitrypsin 결핍 또는 특정 직업적 독성 물질 노출과 같은 초고위험군은 이 권고의 적용 대상이 아님 <mark style="color:$info;">\[USPSTF 2022]</mark>
-
-다만 증상이 있거나 위험인자에 노출된 사람에게는 적극적으로 COPD를 찾는 case-finding을 시행하며, 폐암 검진 LDCT나 다른 흉부 영상에서 폐기종·기도 이상이 보이고 COPD 진단이 없으면 폐활량검사를 시행함 <mark style="color:$info;">\[GOLD 2027]</mark>
-
-국가건강검진에는 2026년부터 만 56세·66세 대상 폐기능검사가 포함됨 (☞ [질병관리청 국가건강검진](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6671)). 이상 소견이 있으면 증상·위험인자를 확인하고 기관지확장제 투여 후 폐활량검사로 확진함
-{% endhint %}
-
-{% hint style="info" %}
-**Pre-COPD** : 기관지확장제 투여 후 FEV₁/FVC ≥0.70이지만 위험인자 노출(흡연, 바이오매스, 직업 노출, 소아기 호흡기 질환)이 있으면서 호흡기 증상, CT상 구조 이상, 폐기능 이상 중 하나 이상이 있는 상태. 다음 군이 포함됨 <mark style="color:$info;">\[GOLD 2027]</mark>
-
-1. PRISm
-2. 경계성 기류 제한 : 투여 후 FEV₁/FVC ≥0.70이지만 LLN 미만, 또는 투여 전 ＜0.70·투여 후 ≥0.70
-3. CT상 폐기종 또는 기관지벽 비후
-4. 만성 기침·객담이 있는 흡연자 또는 바이오매스 노출자
-5. 폐확산능만 단독으로 낮은 흡연자 또는 바이오매스 노출자
-6. FEV₁ 감소가 빠른(반복 측정에서 연 30\~40 ㎖ 이상) 흡연자 또는 바이오매스 노출자
+**Pre-COPD** : 기관지확장제 투여 후 FEV₁/FVC ≥0.70이지만 위험인자 노출(흡연, 바이오매스, 직업 노출, 소아기 호흡기 질환)이 있으면서 호흡기 증상, CT상 구조 이상, 폐기능 이상 중 하나 이상이 있는 상태. 다음 군이 포함됨 <mark style="color:$info;">\[GOLD 2027]</mark>\
+1\. PRISm\
+2\. 경계성 기류 제한 : 투여 후 FEV₁/FVC ≥0.70이지만 LLN 미만, 또는 투여 전 ＜0.70·투여 후 ≥0.70\
+3\. CT상 폐기종 또는 기관지벽 비후\
+4\. 만성 기침·객담이 있는 흡연자 또는 바이오매스 노출자\
+5\. 폐확산능만 단독으로 낮은 흡연자 또는 바이오매스 노출자\
+5\. FEV₁ 감소가 빠른(반복 측정에서 연 30\~40 ㎖ 이상) 흡연자 또는 바이오매스 노출자
 
 모두 COPD로 진행하는 것은 아니며, 금연·유해 노출 회피와 함께 현재 증상 및 동반 질환을 관리함. COPD로의 진행을 예방하기 위한 특정 약물 치료는 확립되지 않았음. 임상 평가와 폐활량검사로 추적함
-{% endhint %}
 
-{% hint style="info" %}
-**PRISm (Preserved Ratio Impaired Spirometry)** : 기관지확장제 투여 후 FEV₁/FVC ≥0.70이면서 FEV₁ ＜80% 예측치인 상태. 정상 폐활량검사와 구분하며, 원인 평가와 필요시 폐 용적 검사 등을 고려함. 향후 기류 폐쇄·심혈관질환·사망 위험 증가와 관련되지만 모두 COPD로 진행하는 것은 아니므로 경과와 폐기능을 추적함 <mark style="color:$info;">\[GOLD 2027]</mark>
+※ **PRISm (Preserved Ratio Impaired Spirometry)** : 기관지확장제 투여 후 FEV₁/FVC ≥0.70이면서 FEV₁ ＜80% 예측치인 상태. 정상 폐활량검사와 구분하며, 원인 평가와 필요시 폐 용적 검사 등을 고려함. 향후 기류 폐쇄·심혈관질환·사망 위험 증가와 관련되지만 모두 COPD로 진행하는 것은 아니므로 경과와 폐기능을 추적함 <mark style="color:$info;">\[GOLD 2027]</mark>
 {% endhint %}
 
 ### <mark style="color:orange;">검사</mark>
@@ -141,8 +135,9 @@
 
 <table><thead><tr><th width="176.4705810546875">혈중 호산구 (cells/㎕)</th><th width="194.11767578125">ICS 악화 예방 효과 가능성</th><th>임상적 의미</th></tr></thead><tbody><tr><td><strong>＜100</strong></td><td>낮음</td><td>ICS 추가 효과가 거의 없을 가능성; 세균 감염·폐렴 위험인자도 함께 평가</td></tr><tr><td><strong>100~299</strong></td><td>연속적으로 증가</td><td>LABA+LAMA 치료 중 악화가 발생하면 ICS 추가 고려</td></tr><tr><td><strong>≥300</strong></td><td>가장 높음</td><td>Group E 초치료로 triple therapy 고려; ICS 중단 시 악화 위험 증가</td></tr></tbody></table>
 
-* 산소화 및 환기 : pulse oximetry(SpO₂); SpO₂ ≤92%이거나 호흡부전·우심부전이 의심되면 ABG(PaO₂, PaCO₂, pH) 고려
-  * 야간 저산소혈증이 의심되는 경우 수면 중 평가
+* 산소화 및 환기 : 맥박산소측정법(SpO₂)으로 평가함
+  * SpO₂ ≤92%이거나 호흡부전·우심부전이 의심되면 ABG(PaO₂, PaCO₂, pH)를 고려함
+  * 야간 저산소혈증이 의심되면 수면 중에도 평가함
 * 흉부 X선 : hyperinflation, vascular marking 감소/bullae (emphysema), thickened bronchial marking (chronic bronchitis)
   * 특이적이지 않음, 다른 질환 감별에 이용
 * chest CT : <mark style="background-color:red;">GOLD는 가능한 경우 모든 COPD 환자의 초기 평가에서 1회 이상 흡기·호기 비조영 흉부 CT를 고려하도록 제안함</mark> <mark style="color:$info;">\[GOLD 2027]</mark>
@@ -150,17 +145,18 @@
   * <mark style="background-color:red;">시행 여부는 증상·악화 병력·동반 질환, 방사선 노출, 비용·급여 여부 등 임상 상황을 고려하여 결정함</mark>
   * 빈번한 악화(기관지확장증·비결핵항산균 감염 평가, 특히 장기 macrolide 시작 전), 최적 치료에도 지속되는 증상, 폐 용적 감소술 대상 평가에서는 권고됨
   * <mark style="background-color:red;">CT는 폐활량검사를 대체하지 않음</mark>
-* 저선량 흉부 CT (LDCT, 폐암 선별) : 국가폐암검진은 해당 연도 기준을 확인(일반적으로 만 54\~74세, 30갑년 이상 고위험군, 2년 주기). 미국 USPSTF는 50\~80세, ≥20갑년이면서 현재 흡연 또는 금연 후 15년 이내인 사람에게 매년 권고 <mark style="color:$info;">\[USPSTF 2021]</mark>
-  * COPD 자체만으로 선별검사 대상이 되는 것은 아님
+* 저선량 흉부 CT(LDCT) : 폐암 선별 목적. COPD가 있어도 연령·흡연력 기준에 해당해야 대상이 됨
+  * 국가폐암검진 : 만 54\~74세, ≥30갑년 흡연자에게 2년마다 시행(검진 후 금연한 경우 15년 이내 포함)
+  * USPSTF : 50\~80세, ≥20갑년이면서 현재 흡연 중이거나 금연 후 15년 이내인 사람에게 매년 권고 <mark style="color:$info;">\[USPSTF 2021]</mark>
 
-<table><thead><tr><th width="210">CT phenotype</th><th width="230">주요 특징</th><th>임상적 시사점</th></tr></thead><tbody><tr><td><strong>Emphysema-predominant</strong></td><td>저밀도 영역 증가, 혈관 감소</td><td>저체중, DLCO 감소; 적합한 선택 환자에서 LVRS/BLVR 평가</td></tr><tr><td><strong>Airway-predominant</strong></td><td>기관지벽 비후, 점액 저류</td><td>임상적 만성 기관지염 및 악화 병력 평가; CT 소견만으로 roflumilast 적응이 되지는 않음</td></tr><tr><td><strong>Mixed / normal CT</strong></td><td>두 유형 혼재 또는 경미한 변화</td><td>spirometry 중증도와 증상 불일치 시 다른 원인도 평가</td></tr></tbody></table>
+<table><thead><tr><th width="142">CT phenotype</th><th width="230">주요 특징</th><th>임상적 시사점</th></tr></thead><tbody><tr><td><strong>Emphysema-predominant</strong></td><td>저밀도 영역 증가, 혈관 감소</td><td>저체중, DLCO 감소; 적합한 선택 환자에서 LVRS/BLVR 평가</td></tr><tr><td><strong>Airway-predominant</strong></td><td>기관지벽 비후, 점액 저류</td><td>임상적 만성 기관지염 및 악화 병력 평가; CT 소견만으로 roflumilast 적응이 되지는 않음</td></tr><tr><td><strong>Mixed /</strong> <br><strong>normal CT</strong></td><td>두 유형 혼재 또는 경미한 변화</td><td>spirometry 중증도와 증상 불일치 시 다른 원인도 평가</td></tr></tbody></table>
 
-* DLCO (폐확산능) : 증상과 spirometry 중증도가 불일치할 때 폐기종 및 가스교환 장애 평가에 도움(DLCO 감소는 폐기종에 특이적이지 않음)
+* DLCO(폐확산능) : 증상과 spirometry 중증도가 불일치할 때 폐기종 및 가스교환 장애 평가에 도움(DLCO 감소는 폐기종에 특이적이지 않음)
   * 폐 용적 감소술 적응 평가에 참고
 * α-1 antitrypsin 결핍 선별 검사 : 모든 COPD 환자에게 일생에 최소 1회 시행 권고 <mark style="color:$info;">\[GOLD 2027]</mark>
   * 특히 젊은 나이 발병, 비흡연자, 하부 폐 우세형 폐기종인 경우 중요
 * 6분 보행 검사 (6MWT) : 기능 장애·예후 평가와 호흡 재활 반응 추적에 활용
-  * 연령·성별·신장·검사 코스·산소 사용의 영향을 받으므로 단일 절대 절단값보다 기준 예측치와 환자 내 변화를 함께 해석
+  * 연령, 성별, 신장, 검사 코스, 산소 사용의 영향을 받으므로 단일 절대 절단값보다 기준 예측치와 환자 내 변화를 함께 해석
 * 1분 앉았다 일어서기 검사(1-min STS) : 의자에서 1분간 일어선 횟수로 기능을 평가하는 간단한 검사로, 외래에서 시행 가능함(최소 임상 의미 차이 3회)
 * 신체 활동 평가 : "하루에 빠르게 걷는 시간이 몇 분입니까?"에 30분 미만이면 신체 활동 부족 가능성이 높음
 * CBC : 악화 시 WBC↑(neutrophilia), 만성 저산소혈증 시 RBC↑
